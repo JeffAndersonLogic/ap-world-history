@@ -157,8 +157,18 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "footer": "New political ideas about the individual, natural rights and the social contract.",
       "kc": "KC-5.3.I.A",
       "template": {
-        "pictureHeight": 300,
+        "pictureHeight": 210,
         "panels": [
+          {
+            "tag": "Thomas Hobbes",
+            "visual": {
+              "url": "../assets/images/topics/5-1/5.1%20Hobbes.jpg",
+              "alt": "Detail of a painted portrait of Thomas Hobbes as an old man, with long white hair, a grey moustache and a white collar, against a dark background",
+              "credit": "John Michael Wright, Thomas Hobbes (detail), c. 1669-1670 · National Portrait Gallery, London · Public domain painting",
+              "ratio": 0.9486740804106074,
+              "fit": "contain"
+            }
+          },
           {
             "tag": "John Locke",
             "visual": {
@@ -181,6 +191,10 @@ window.BEHISTORICAL_STUDENT_DECK = {
           }
         ],
         "rows": [
+          {
+            "label": "An older answer",
+            "text": "Hobbes, 1651: without a ruler, life is \"nasty, brutish, and short,\" so people should give one ruler unlimited power. Locke disagreed."
+          },
           {
             "label": "Natural rights",
             "text": "Born with rights no government gives. Locke, 1689 · \"lives, liberties and estates\""

@@ -457,11 +457,11 @@
     {
       "path": "assets/images/topics/5-1/5.1 Hobbes.jpg",
       "blobSha": "60df1c18580a243b681061086fbd18a01b1e11b8",
-      "reviewedAt": "2026-11-20",
+      "reviewedAt": "2026-11-29",
       "classification": "historical-portrait-reproduction",
       "sourceRef": "0d909e82c929fcf881d0c6fe9c6f70974d6e6724",
       "sourcePr": 175,
-      "status": "held-no-approved-story-beat",
+      "status": "placed",
       "dimensions": {
         "width": 1109,
         "height": 1169
@@ -470,12 +470,21 @@
       "provenance": [
         "https://www.npg.org.uk/collections/search/portraitExtended/mw03164/Thomas-Hobbes"
       ],
-      "placements": [],
-      "rationale": "Hobbes has no beat in the approved teacher presentation. Adding his political argument would change the story; hold pending a separately approved story revision.",
+      "placements": [
+        {
+          "topic": "5.1",
+          "teacherSlide": 8,
+          "phase": "answers",
+          "template": "frame-pair",
+          "purpose": "Identify Hobbes beside Locke and Montesquieu, for one added line on his argument for a ruler with unlimited power, the answer Locke disagreed with."
+        }
+      ],
+      "rationale": "Jeff asked on 2026-11-29 for Hobbes's portrait and one line on his beliefs on the New Answers slide. Hobbes is the foil: Leviathan (1651) used the social contract to argue for unlimited power, which Locke answered. The CED does not name him; the slide does not call him an Enlightenment thinker.",
       "limits": "Historical painted portrait, not an AI reconstruction. Original painting is public domain; uploader supplied no reproduction download source. No claim about an exact reproduction license or AI provenance metadata is inferred from absence of C2PA. Portrait is not evidence for the political argument and is not added to Evidence Lab.",
       "metadataCheck": {
         "c2paMarkerPresent": false
-      }
+      },
+      "reviewArtifacts": true
     }
   ]
 }

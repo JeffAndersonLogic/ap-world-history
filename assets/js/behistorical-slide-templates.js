@@ -682,10 +682,14 @@ function storySteps(s){
    frame-compare's half-width frames would leave a tall picture small. Each
    panel's visual gives `ratio` (its width over its height), and both are drawn
    at one shared height, so neither is cropped or letterboxed. Beside them go
-   up to three labeled rows and an optional line saying what the pair proves. */
+   up to three labeled rows and an optional line saying what the pair proves.
+   A third picture and a fourth row are allowed (Topic 5.1 sets Hobbes beside
+   Locke and Montesquieu, Jeff, 2026-11-29); a slide that uses them should set a
+   lower pictureHeight so the rows keep their width. Two pictures and three rows
+   render exactly as before. */
 function fPair(s){
-  const t=s.template||{},P=arr(t.panels).slice(0,2),rows=arr(t.rows).slice(0,3);
-  const H=Math.max(300,Math.min(520,num(t.pictureHeight,440)));
+  const t=s.template||{},P=arr(t.panels).slice(0,3),rows=arr(t.rows).slice(0,4);
+  const H=Math.max(P.length>2?200:300,Math.min(520,num(t.pictureHeight,440)));
   const cell=p=>{
     const v=p.visual||{},r=Math.max(.4,Math.min(1.6,num(v.ratio,.75)));
     const cap=!v.url?'':v.ai?`<span class="bht-tag bht-ai bht-pr-cap">${LABEL}</span>`:v.credit?`<span class="bht-tag bht-src bht-pr-cap">${esc(v.credit)}</span>`:'';
@@ -693,7 +697,7 @@ function fPair(s){
   };
   const body=rows.map(r=>`<div class="r"><div class="l">${esc(r.label)}</div><p>${rich(r.text)}</p></div>`).join('');
   const proves=t.proves?`<div class="bht-pr-proves"><div class="tg">${esc(t.provesLabel||'What it proves')}</div><p>${rich(t.proves)}</p></div>`:'';
-  return board('frame-pair',themeOf(t,'paper'),`<div class="bht-pr" style="--ph:${H}"><div class="bht-pr-pics">${P.map(cell).join('')}</div><div class="bht-pr-side${proves?' full':''}">${head(s)}<div class="bht-pr-rows">${body}</div>${proves}</div></div>`);
+  return board('frame-pair',themeOf(t,'paper'),`<div class="bht-pr${rows.length>3?' many':''}" style="--ph:${H}"><div class="bht-pr-pics">${P.map(cell).join('')}</div><div class="bht-pr-side${proves?' full':''}">${head(s)}<div class="bht-pr-rows">${body}</div>${proves}</div></div>`);
 }
 
 /* One claim and the branches that hold it up. Each branch has a name, a line
@@ -1661,6 +1665,14 @@ ol.bht-rm{gap:0}
 .bht-pr-rows .r{padding:12u 0;border-top:1u solid var(--rulec)}
 .bht-pr-rows .l{font:800 13u/1.3 'Montserrat',Helvetica,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--acc);margin-bottom:4u}
 .bht-pr-rows p{font-size:24u;line-height:1.35}
+.bht-pr.many{padding:36u 56u 32u;column-gap:36u}
+.bht-pr.many .bht-pr-side{gap:10u}
+.bht-pr.many .bht-pr-side .bht-h{font-size:34u;max-width:20ch}
+.bht-pr.many .bht-pr-rows{margin-top:2u}
+.bht-pr.many .bht-pr-rows .r{padding:7u 0}
+.bht-pr.many .bht-pr-rows p{font-size:21u;line-height:1.28}
+.bht-pr.many .bht-pr-proves{padding:12u 20u}
+.bht-pr.many .bht-pr-proves p{font-size:20u}
 .bht-pr-proves{margin-top:auto;background:#1a1c1d;color:#f5f0e7;border-radius:10u;padding:16u 22u;display:flex;flex-direction:column;gap:4u}
 .dark .bht-pr-proves{background:#f5f0e7;color:#151718}
 .bht-pr-proves .tg{font:900 18u/1.15 'Cinzel',Georgia,serif;color:#c9a46a}

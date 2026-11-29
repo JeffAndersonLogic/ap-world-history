@@ -50,7 +50,10 @@ setTemplate('close',{visual:Object.assign({},LIBERTY,{tagPos:'bl',fit:'contain'}
 })();
 
 /* PR #175, reviewed 2026-11-20: portrait references serve existing claims only.
- * Hobbes is held: no Hobbes beat exists in the approved story. No Evidence Lab change.
+ * Hobbes was held then, with no beat in the approved story. Jeff asked on 2026-11-29 for
+ * his portrait and one line on his beliefs on the New Answers slide: he is the foil,
+ * the social contract used to argue for unlimited power, which Locke answered.
+ * No Evidence Lab change.
  * CI preserves teacher and student screenshots for layout review. */
 (function(){
 'use strict';
@@ -59,18 +62,23 @@ const by=p=>T.slides.find(s=>s.phase===p);
 const local=n=>'../assets/images/topics/5-1/'+encodeURIComponent(n);
 const LOCKE={url:local('5.1 - Locke.jpg'),alt:'Painted bust of John Locke with long grey hair, wearing a white shirt and brown robe against a dark oval background',credit:'Godfrey Kneller, John Locke, 1697 · Hermitage · Public domain painting',ratio:984/1138,fit:'contain'};
 const MONTESQUIEU={url:local('5.1 Montesquieu.jpg'),alt:'Detail of an anonymous painted portrait of Montesquieu in left profile, with curled grey hair and a golden-brown draped garment',credit:'Anonymous, Montesquieu (detail), 18th century · Palace of Versailles · Public domain painting',ratio:752/909,fit:'contain'};
+const HOBBES={url:local('5.1 Hobbes.jpg'),alt:'Detail of a painted portrait of Thomas Hobbes as an old man, with long white hair, a grey moustache and a white collar, against a dark background',credit:'John Michael Wright, Thomas Hobbes (detail), c. 1669-1670 · National Portrait Gallery, London · Public domain painting',ratio:1109/1169,fit:'contain'};
 const s=by('answers'),old=s.template;
 s.kind='frame-pair';
 s.template={
-  pictureHeight:300,
-  panels:[{tag:'John Locke',visual:LOCKE},{tag:'Montesquieu',visual:MONTESQUIEU}],
-  rows:old.branches.map(b=>({label:b.label,text:b.note+'. '+b.items.join(' · ')})),
+  pictureHeight:210,
+  panels:[{tag:'Thomas Hobbes',visual:HOBBES},{tag:'John Locke',visual:LOCKE},{tag:'Montesquieu',visual:MONTESQUIEU}],
+  rows:[{label:'An older answer',text:'Hobbes, 1651: without a ruler, life is "nasty, brutish, and short," so people should give one ruler unlimited power. Locke disagreed.'}]
+    .concat(old.branches.map(b=>({label:b.label,text:b.note+'. '+b.items.join(' · ')}))),
   provesLabel:old.claimLabel,proves:old.claim
 };
+s.notes.keys.unshift('Hobbes, 1651: unlimited ruler; Locke disagreed');
+s.notes.land.push('Hobbes (added 2026-11-29 at Jeff\'s request, as the foil): Leviathan (1651), Chapter 13, says that without a common power to keep people in awe, the life of man is "solitary, poor, nasty, brutish, and short"; Chapters 17 and 18 argue that people covenant to give a sovereign power that is undivided and unlimited, and that subjects may not change or punish him. He wrote before the Enlightenment\'s main years and the CED does not name him. Use him to show that the social contract could argue for absolute power, which is what Locke (1689) answered: consent creates a government limited by the rights it exists to protect. Do not call Hobbes an Enlightenment thinker, and do not say he defended divine right; his argument for the ruler\'s power rests on fear and consent, not on God.');
+s.notes.land.push('The Hobbes picture is a detail of John Michael Wright\'s portrait, c. 1669-1670, National Portrait Gallery, London (NPG 225). It identifies the writer only.');
 s.notes.land.push('Portrait references added from PR #175, reviewed 2026-11-20. The pictures identify Locke and Montesquieu; their faces do not prove any political claim. Rousseau remains named in the social-contract row and is not pictured. All three original branches, their dates and examples, and the original governing claim are retained as rows beside a picture pair.');
 s.notes.land.push('Locke matches Godfrey Kneller\'s 1697 Hermitage portrait, documented in the National Portrait Gallery iconography catalogue: https://www.npg.org.uk/collections/search/personExtended/mp02773/john-locke?tab=iconography . Montesquieu matches a detail of the anonymous 18th-century Versailles portrait, MV 2976 / INV 9443 / LP 4053, catalogued by the French Ministry of Culture: https://pop.culture.gouv.fr/notice/joconde/000PE006017 . Use the catalogue\'s broad century, not an unsupported exact date. The uploader did not supply the reproduction download sources; do not invent them. No reconstruction or Evidence Lab assignment.');
 const q=by('locke');q.template=Object.assign({},q.template,{visual:LOCKE});
 q.notes.land.push('The Kneller portrait identifies the writer only. The unchanged Second Treatise passage, attribution and notice question remain the evidence for the claim. Portrait provenance and reproduction limits are recorded on the preceding slide.');
 by('preflight').notes.land=by('preflight').notes.land.map(text=>text.replace('Every picture is a real object of the period from the Metropolitan Museum of Art', 'The original five pictures are real objects of the period from the Metropolitan Museum of Art'));
-by('preflight').notes.land.push('Two additional historical portrait references identify Locke and Montesquieu; their credits, catalogue records and limits are in the New Answers notes. The portraits do not establish their political arguments. Hobbes is held because he has no beat in the approved story.');
+by('preflight').notes.land.push('Three historical portrait references identify Hobbes, Locke and Montesquieu; their credits, catalogue records and limits are in the New Answers notes. The portraits do not establish their political arguments. Hobbes was added on 2026-11-29 at Jeff\'s request, as the foil Locke answered; the CED does not name him.');
 })();

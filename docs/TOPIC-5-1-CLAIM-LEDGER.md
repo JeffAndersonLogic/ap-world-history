@@ -356,3 +356,15 @@ evidence, not tradition (KC-5.3.I.A had gone unassessed), and learning target 2 
 "became a major force in the 1800s" (KC-5.3.II.i) instead of "the idea that a state belongs to its
 people became loyalty to the nation". The rows above that quote the older Checkpoint 1 wording are
 kept as the record of what it said then.
+
+## Hobbes added to the New Answers slide (2026-11-29)
+
+Jeff asked for Hobbes's portrait and one line on his beliefs on the slide with Locke and Montesquieu.
+The line is the foil Locke answered: "Hobbes, 1651: without a ruler, life is 'nasty, brutish, and
+short,' so people should give one ruler unlimited power. Locke disagreed." **VERIFIED** against
+Leviathan (1651), Chapter 13 ("solitary, poor, nasty, brutish, and short") and Chapters 17 and 18 (the
+sovereign's power undivided and unlimited, not to be changed or punished by subjects). The slide does
+not call Hobbes an Enlightenment thinker and does not tie him to divine right; the CED does not name
+him. Portrait: John Michael Wright, c. 1669-1670, National Portrait Gallery, London (NPG 225), as
+recorded in `docs/presentation-image-ledger.json`. The shared frame-pair template now allows a third
+picture and a fourth row; two-picture, three-row slides render as before.
