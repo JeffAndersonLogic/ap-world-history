@@ -686,10 +686,12 @@ function storySteps(s){
    A third picture and a fourth row are allowed (Topic 5.1 sets Hobbes beside
    Locke and Montesquieu, Jeff, 2026-11-29); a slide that uses them should set a
    lower pictureHeight so the rows keep their width. Two pictures and three rows
-   render exactly as before. */
+   render exactly as before. Four pictures stack two by two (Topic 5.1 adds
+   Rousseau, Jeff, 2026-11-30); a four-picture slide should set pictureHeight
+   near 220 so both rows of portraits and their credits fit the board. */
 function fPair(s){
-  const t=s.template||{},P=arr(t.panels).slice(0,3),rows=arr(t.rows).slice(0,4);
-  const H=Math.max(P.length>2?200:300,Math.min(520,num(t.pictureHeight,440)));
+  const t=s.template||{},P=arr(t.panels).slice(0,4),rows=arr(t.rows).slice(0,4);
+  const H=Math.max(P.length>2?180:300,Math.min(520,num(t.pictureHeight,440)));
   const cell=p=>{
     const v=p.visual||{},r=Math.max(.4,Math.min(1.6,num(v.ratio,.75)));
     const cap=!v.url?'':v.ai?`<span class="bht-tag bht-ai bht-pr-cap">${LABEL}</span>`:v.credit?`<span class="bht-tag bht-src bht-pr-cap">${esc(v.credit)}</span>`:'';
@@ -697,7 +699,7 @@ function fPair(s){
   };
   const body=rows.map(r=>`<div class="r"><div class="l">${esc(r.label)}</div><p>${rich(r.text)}</p></div>`).join('');
   const proves=t.proves?`<div class="bht-pr-proves"><div class="tg">${esc(t.provesLabel||'What it proves')}</div><p>${rich(t.proves)}</p></div>`:'';
-  return board('frame-pair',themeOf(t,'paper'),`<div class="bht-pr${rows.length>3?' many':''}" style="--ph:${H}"><div class="bht-pr-pics">${P.map(cell).join('')}</div><div class="bht-pr-side${proves?' full':''}">${head(s)}<div class="bht-pr-rows">${body}</div>${proves}</div></div>`);
+  return board('frame-pair',themeOf(t,'paper'),`<div class="bht-pr${rows.length>3?' many':''}" style="--ph:${H}"><div class="bht-pr-pics${P.length>3?' grid':''}">${P.map(cell).join('')}</div><div class="bht-pr-side${proves?' full':''}">${head(s)}<div class="bht-pr-rows">${body}</div>${proves}</div></div>`);
 }
 
 /* One claim and the branches that hold it up. Each branch has a name, a line
@@ -1665,6 +1667,9 @@ ol.bht-rm{gap:0}
 .bht-pr-rows .r{padding:12u 0;border-top:1u solid var(--rulec)}
 .bht-pr-rows .l{font:800 13u/1.3 'Montserrat',Helvetica,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--acc);margin-bottom:4u}
 .bht-pr-rows p{font-size:24u;line-height:1.35}
+.bht-pr-pics.grid{display:grid;grid-template-columns:repeat(2,auto);gap:12u 16u;align-items:start}
+.bht-pr-pics.grid .k{gap:2u}
+.bht-pr-pics.grid .bht-tag.bht-pr-cap{font-size:9u;padding:2u 5u}
 .bht-pr.many{padding:36u 56u 32u;column-gap:36u}
 .bht-pr.many .bht-pr-side{gap:10u}
 .bht-pr.many .bht-pr-side .bht-h{font-size:34u;max-width:20ch}
