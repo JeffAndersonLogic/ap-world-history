@@ -2816,14 +2816,6 @@ function renderWritingMove(wm) {
       <p class="writing-move-avoid-label"><strong>Watch out for</strong></p>
       <ul class="writing-move-avoid">${m.avoid.map(a => `<li>${a}</li>`).join('')}</ul>
       ${m.onTheExam ? `<p class="writing-move-exam"><strong>On the AP Exam:</strong> ${m.onTheExam}</p>` : ''}
-      <div class="magicschool-bridge">
-        <h3>Practice with Yukichi</h3>
-        <p>Draft your response first. Bring the assignment question, the writing move <strong>${m.name}</strong>, and your draft to Yukichi for one next step.</p>
-        <div class="tool-row">
-          <a class="btn secondary" href="https://student.magicschool.ai/s/login?joinCode=SHUfAQ" target="_blank" rel="noopener">Open Yukichi</a>
-        </div>
-        <p>Return here and revise your own response before gathering your work for Canvas.</p>
-      </div>
     </details>`;
 }
 
@@ -2847,7 +2839,116 @@ function renderSkill() {
           <ul>${s.criteria.map(item => `<li>${item}</li>`).join('')}</ul>
         </div>` : ''}
     </article>
-    ${draftBlock('skill-builder-response', s.prompt, 'AP Skill Builder')}`;
+    ${draftBlock('skill-builder-response', s.prompt, 'AP Skill Builder')}
+    ${renderYukichiBridge('skill-builder-response')}`;
+}
+
+// Yukichi is a writing coach with his own room. Do not send this through the
+// Socrates classroom resolver. Named classrooms need their own writing room.
+function yukichiRoomUrl() {
+  return 'https://student.magicschool.ai/s/login?joinCode=SHUfAQ';
+}
+
+function yukichiTask(id) {
+  if (window.BHClassroom && window.BHClassroom.currentClassroom()) return null;
+  const source = id === 'primary-source-response';
+  if (!source && id !== 'skill-builder-response') return null;
+  const task = (source ? L.primarySource : L.skillBuilder) || {};
+  const move = (window.BEHISTORICAL_WRITING_MOVES || {})[(task.writingMove || {}).id];
+  if (!move) return null;
+  return { task, move, source, label: source ? 'Primary Source' : 'AP Skill Builder' };
+}
+
+function yukichiText(value) {
+  const el = document.createElement('div');
+  el.innerHTML = String(value || '').replace(/<br\s*\/?\s*>|<\/p>/gi, '\n');
+  return plainPrompt(el.textContent || '');
+}
+
+function buildYukichiPrompt(id) {
+  const context = yukichiTask(id);
+  const box = byId(id);
+  if (!context || !box || !box.value.trim()) return '';
+  const { task, move, source, label } = context;
+  const question = task.responsePrompt || (source ? (task.questions || []).join('\n') : task.prompt);
+  return [
+    'BeHistorical writing practice',
+    `Topic: ${yukichiText((L.meta || {}).topic)}`,
+    `Module: ${label}`,
+    `Writing move: ${move.name}`,
+    `Assignment question:\n${yukichiText(question)}`,
+    source ? `Source: ${yukichiText(task.attribution)}\nPassage:\n${yukichiText(task.text)}` : '',
+    source && task.sourceNote ? `Source note: ${yukichiText(task.sourceNote)}` : '',
+    (task.criteria || []).length ? `Assignment criteria:\n${task.criteria.map(yukichiText).join('\n')}` : '',
+    `My draft:\n${box.value.trim()}`,
+    'Help me practice this writing move. Name one specific strength, give one next step, and ask one question. I will revise my own answer.'
+  ].filter(Boolean).join('\n\n');
+}
+
+function renderYukichiBridge(id) {
+  const context = yukichiTask(id);
+  if (!context) return '';
+  return `
+    <div class="magicschool-bridge">
+      <h3>Writing Feedback with Yukichi</h3>
+      <p>Use this for the writing practice your teacher assigns today. Draft first, get one next step, then return and revise your response above.</p>
+      <div class="tool-row">
+        <button class="btn" type="button" id="${id}-yukichi-button" onclick="openYukichi('${id}')">Get Writing Feedback from Yukichi</button>
+        <a class="btn secondary" href="${yukichiRoomUrl()}" target="_blank" rel="noopener">Open Yukichi</a>
+      </div>
+      <p id="${id}-yukichi-status" role="status" aria-live="polite">The feedback button copies your assignment and draft, then opens Yukichi in a new tab. Paste the message there.</p>
+      <details id="${id}-yukichi-details">
+        <summary>View or manually copy your prepared message</summary>
+        <textarea id="${id}-yukichi-preview" aria-label="Prepared message for Yukichi" readonly rows="8" style="width:100%"></textarea>
+      </details>
+      <p><strong>Your revised response above is what goes to Canvas.</strong> One brief feedback-and-revision round is enough unless your teacher asks for more.</p>
+    </div>`;
+}
+
+function openYukichi(id) {
+  const status = byId(id + '-yukichi-status');
+  const prompt = buildYukichiPrompt(id);
+  if (!prompt) {
+    if (status) status.textContent = 'Write your own draft above before asking Yukichi for feedback.';
+    const box = byId(id);
+    if (box) box.focus();
+    return;
+  }
+  const preview = byId(id + '-yukichi-preview');
+  const button = byId(id + '-yukichi-button');
+  preview.value = prompt;
+  // Flush the draft before leaving, including a click inside the autosave delay.
+  BHDraftStore.set(draftKey(id), byId(id).value);
+  const manualCopy = () => {
+    byId(id + '-yukichi-details').open = true;
+    preview.focus();
+    preview.select();
+    status.textContent = 'Copy the selected message, click Open Yukichi, and paste it there. Your draft is still above.';
+  };
+  if (!navigator.clipboard || !navigator.clipboard.writeText) { manualCopy(); return; }
+  let copying;
+  try { copying = navigator.clipboard.writeText(prompt); }
+  catch (_) { manualCopy(); return; }
+  // Reserve the tab during the click, before the clipboard promise settles, so
+  // browsers do not treat the later navigation as an unsolicited popup.
+  let tab = null;
+  try { tab = window.open('about:blank', '_blank'); if (tab) tab.opener = null; }
+  catch (_) { /* The visible Open Yukichi link remains available. */ }
+  button.disabled = true;
+  status.textContent = 'Copying your message...';
+  return Promise.resolve(copying).then(() => {
+    if (tab && !tab.closed) {
+      try {
+        tab.location.replace(yukichiRoomUrl());
+        status.textContent = 'Message copied. Paste it into Yukichi, then return here and revise.';
+        return;
+      } catch (_) { /* Fall through to the normal link. */ }
+    }
+    status.textContent = 'Message copied. Click Open Yukichi, paste it there, then return here and revise.';
+  }).catch(() => {
+    if (tab) { try { tab.close(); } catch (_) { /* Already closed. */ } }
+    manualCopy();
+  }).finally(() => { button.disabled = false; });
 }
 
 // ── Checkpoints, with MagicSchool bridge ────────────────────────────────────
@@ -3104,7 +3205,8 @@ function renderPrimarySource() {
       </aside>
     </div>
     ${renderWritingMove(s.writingMove)}
-    ${draftBlock('primary-source-response', responsePrompt, 'Primary Source')}`;
+    ${draftBlock('primary-source-response', responsePrompt, 'Primary Source')}
+    ${renderYukichiBridge('primary-source-response')}`;
 }
 
 // ── Shared response/draft blocks ──────────────────────────────────────────────
