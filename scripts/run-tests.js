@@ -86,6 +86,7 @@ const SUITES = {
     ['scripts/test/topic-audit-coverage.test.js', 'topic audit records, coverage index, and the freshness check going quiet']
   ],
   browser: [
+    ['scripts/test/yukichi-bridge.browser.test.js', 'Yukichi: assignment and draft copy, source context, revision capture, and clipboard/popup fallbacks'],
     ['scripts/test/sync-page.test.js', 'backup on the real lesson pages: off by default, restore, typing, conflicts, Foundations'],
     ['scripts/test/class-pulse-submit.test.js', 'Class Pulse Submit: off as shipped, receipt fingerprint, kept out of Canvas, restored with the answer'],
     ['scripts/test/class-pulse-reader.test.js', 'Class Pulse Reader: one answer at a time, one retry, stops on a usage limit, keeps nothing'],
