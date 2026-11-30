@@ -1898,7 +1898,8 @@ section('Exam study guide Teach Me wiring');
   for (const g of TEACH_ME_GUIDES) {
     const guidePath = path.join(ROOT, g.file);
     const guide = read(guidePath);
-    const expectedActivities = g.topics + g.comparisons;
+    const expectedCards = g.cards || g.topics;
+    const expectedActivities = expectedCards + g.comparisons;
     totalChecks++;
     if (!guide) { err(guidePath, `${g.era} study guide is missing`); continue; }
     const promptAt = guide.indexOf('../assets/js/behistorical-coach-prompt.js');
@@ -1916,7 +1917,7 @@ section('Exam study guide Teach Me wiring');
     }
     const cardIds = [...guide.matchAll(/<div class="topic" id="topic-(\d+-\d+)"/g)].map(m => m[1]);
     totalChecks++;
-    if (cardIds.length !== g.topics) err(guidePath, `has ${cardIds.length} topic cards, expected ${g.topics}`);
+    if (cardIds.length !== expectedCards) err(guidePath, `has ${cardIds.length} topic cards, expected ${expectedCards}`);
     for (const topic of cardIds) {
       totalChecks++;
       if (!activityIds.includes(`topic-${topic}`)) {

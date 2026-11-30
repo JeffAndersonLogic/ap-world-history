@@ -31,7 +31,12 @@ const GUIDES = [
     fixture: 'socrates-teach-me-pastes-era-3.json', activities: 18,
     sample: 'topic-3-1', sampleChoices: 3,
     scopes: { 'topic-3-4': '3.4,3.1,3.2,3.3', 'topic-4-8': '4.8,4.1,4.3,4.4,4.5,4.7',
-      'compare-land-maritime': '3.1,3.4,4.4,4.5' } }
+      'compare-land-maritime': '3.1,3.4,4.4,4.5' } },
+  { era: 'Semester 1 Final', file: 'study-guides/semester-1-final-study-guide.html',
+    fixture: 'socrates-teach-me-pastes-final.json', activities: 35,
+    sample: 'topic-5-1', sampleChoices: 4,
+    scopes: { 'topic-1-7': '1.7,1.1,1.4,1.5,1.6', 'topic-4-8': '4.8,4.1,4.3,4.4,4.5,4.7',
+      'compare-divine-right-rights-of-man': '3.2,5.1,5.2' } }
 ];
 const UPDATE = process.argv.includes('--update');
 const EXE = process.env.PW_CHROME || chromium.executablePath();

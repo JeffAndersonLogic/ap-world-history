@@ -1240,6 +1240,7 @@ window.BEHISTORICAL_SCHEDULE = {
         'Bring your questions to MAP on Tuesday, December 15. It meets before your G4 final.'
       ],
       resources: [
+        { text: 'Semester 1 Final Study Guide', href: 'study-guides/semester-1-final-study-guide.html', desc: 'Every topic on the final, 1.1 to 5.3, with Teach Socrates.' },
         { text: 'Era 2 Exam Study Guide', href: 'study-guides/era-2-exam-study-guide.html', desc: 'Units 1 and 2, c. 1200 to c. 1450.' },
         { text: 'Era 3 Exam Study Guide', href: 'study-guides/era-3-exam-study-guide.html', desc: 'Units 3 and 4, c. 1450 to c. 1750.' },
         { text: 'Unit 5 eBook', href: 'ebook/unit-5.html', desc: 'Topics 5.1 to 5.3.' }
@@ -1264,6 +1265,7 @@ window.BEHISTORICAL_SCHEDULE = {
         'Bring your list of weakest topics to your second review day on Monday, December 14.'
       ],
       resources: [
+        { text: 'Semester 1 Final Study Guide', href: 'study-guides/semester-1-final-study-guide.html', desc: 'Every topic on the final, 1.1 to 5.3, with Teach Socrates.' },
         { text: 'Era 2 Exam Study Guide', href: 'study-guides/era-2-exam-study-guide.html', desc: 'Units 1 and 2, c. 1200 to c. 1450.' },
         { text: 'Era 3 Exam Study Guide', href: 'study-guides/era-3-exam-study-guide.html', desc: 'Units 3 and 4, c. 1450 to c. 1750.' },
         { text: 'Unit 5 eBook', href: 'ebook/unit-5.html', desc: 'Topics 5.1 to 5.3.' }
@@ -1293,6 +1295,7 @@ window.BEHISTORICAL_SCHEDULE = {
       homeworkDue: 'S1 and S2 Thursday, December 17; S3 and S4 Friday, December 18',
       note: 'Schedule change: today is a Silver Day, and tomorrow, Tuesday, December 15, is a Green Day.',
       resources: [
+        { text: 'Semester 1 Final Study Guide', href: 'study-guides/semester-1-final-study-guide.html', desc: 'Every topic on the final, 1.1 to 5.3, with Teach Socrates.' },
         { text: 'Era 2 Exam Study Guide', href: 'study-guides/era-2-exam-study-guide.html', desc: 'Units 1 and 2, c. 1200 to c. 1450.' },
         { text: 'Era 3 Exam Study Guide', href: 'study-guides/era-3-exam-study-guide.html', desc: 'Units 3 and 4, c. 1450 to c. 1750.' },
         { text: 'Unit 5 eBook', href: 'ebook/unit-5.html', desc: 'Topics 5.1 to 5.3.' }

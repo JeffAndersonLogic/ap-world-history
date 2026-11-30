@@ -11,13 +11,21 @@
 
 // Every study guide that feeds the Teach Me room, oldest era first. The counts
 // are what each guide must contain; a guide that loses a card fails the build.
+// `topics` is how many topic sections the guide adds to the knowledge file;
+// `cards` (when different) is how many topic cards the page itself shows.
 const TEACH_ME_GUIDES = [
   { era: 'Era 2', span: 'c. 1200 to c. 1450', units: 'Units 1 and 2',
     file: 'study-guides/era-2-exam-study-guide.html', topics: 14, comparisons: 6,
     comparisonTopics: ['1.7', '2.7'] },
   { era: 'Era 3', span: 'c. 1450 to c. 1750', units: 'Units 3 and 4',
     file: 'study-guides/era-3-exam-study-guide.html', topics: 12, comparisons: 6,
-    comparisonTopics: ['3.4', '4.8'] }
+    comparisonTopics: ['3.4', '4.8'] },
+  // The final guide copies its 1.1 to 4.8 cards from the two era guides
+  // (scripts/build-final-study-guide.js), so only its own Unit 5 cards and its
+  // cross-era comparisons are new knowledge; the rest is already above.
+  { era: 'Semester 1 Final', span: 'c. 1200 to c. 1900', units: 'Topics 5.1 to 5.3 and cross-era comparisons',
+    file: 'study-guides/semester-1-final-study-guide.html', topics: 3, cards: 29, comparisons: 6,
+    onlyTopics: ['5.1', '5.2', '5.3'], comparisonTopics: [] }
 ];
 
 const ENTITIES = {
@@ -58,7 +66,9 @@ function extractTeachMeKnowledge(html, expected) {
       .replace(/^Topic\s+\d\.\d\s*/i, '')
       .replace(title, '')
       .trim();
-    topics.push({ number: match[1].replace('-', '.'), title, body });
+    const number = match[1].replace('-', '.');
+    if (want.onlyTopics && !want.onlyTopics.includes(number)) continue;
+    topics.push({ number, title, body });
   }
 
   const comparisons = [];
@@ -83,6 +93,11 @@ function extractTeachMeKnowledge(html, expected) {
 
 const NUMBER_WORDS = ['no', 'one', 'two', 'three', 'four', 'five', 'six'];
 
+function listOf(items) {
+  if (items.length <= 2) return items.join(' and ');
+  return `${items.slice(0, -1).join(', ')}, and ${items[items.length - 1]}`;
+}
+
 function joinTopics(list) {
   if (list.length === 1) return `Topic ${list[0]}`;
   return `Topics ${list.slice(0, -1).join(', ')} and ${list[list.length - 1]}`;
@@ -100,7 +115,7 @@ function buildTeachMeKnowledgeDocument(guides) {
     '',
     `It covers ${NUMBER_WORDS[guides.length] || guides.length} exam study `
       + `guide${guides.length === 1 ? '' : 's'}: `
-      + guides.map(g => `${g.era} (${g.units})`).join(' and ') + '.',
+      + listOf(guides.map(g => `${g.era} (${g.units})`)) + '.',
     'Use the Topic title, Teaching focus, and Evidence scope in the student message',
     `to choose the relevant section. ${joinTopics(comparisonTopics)}, and the`,
     'cross-topic comparisons, may require more than one numbered topic section.',
