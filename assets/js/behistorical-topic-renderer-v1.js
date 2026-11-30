@@ -2816,6 +2816,14 @@ function renderWritingMove(wm) {
       <p class="writing-move-avoid-label"><strong>Watch out for</strong></p>
       <ul class="writing-move-avoid">${m.avoid.map(a => `<li>${a}</li>`).join('')}</ul>
       ${m.onTheExam ? `<p class="writing-move-exam"><strong>On the AP Exam:</strong> ${m.onTheExam}</p>` : ''}
+      <div class="magicschool-bridge">
+        <h3>Practice with Yukichi</h3>
+        <p>Draft your response first. Bring the assignment question, the writing move <strong>${m.name}</strong>, and your draft to Yukichi for one next step.</p>
+        <div class="tool-row">
+          <a class="btn secondary" href="https://student.magicschool.ai/s/login?joinCode=SHUfAQ" target="_blank" rel="noopener">Open Yukichi</a>
+        </div>
+        <p>Return here and revise your own response before gathering your work for Canvas.</p>
+      </div>
     </details>`;
 }
 

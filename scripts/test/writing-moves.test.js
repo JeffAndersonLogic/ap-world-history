@@ -42,7 +42,7 @@ function check(name, ok, detail) {
   if (!ok) failed++;
 }
 
-// ── The checks ───────────────────────────────────────────────────────────────
+// �� The checks ���������������������������������������������������������������
 
 // Point language. "point of view" is a sourcing lens and is allowed.
 const POINT_WORDS = /\b\d+\s*(?:pts?|points?)\b|\bpoints?\b(?!\s+of\s+view)|\bscor(?:e|es|ed|ing)\b|\bgrade[ds]?\b|\bearns?\b/i;
@@ -85,7 +85,7 @@ function personaProblems(text) {
   return out;
 }
 
-// ── Load every unit lesson's data, the way the page does ─────────────────────
+// �� Load every unit lesson's data, the way the page does ���������������������
 
 function sandbox() {
   const box = {
@@ -115,7 +115,7 @@ function lessons() {
   return out;
 }
 
-// ── Negative controls: each check must be able to fail ───────────────────────
+// �� Negative controls: each check must be able to fail �����������������������
 
 console.log('\n  Negative controls\n');
 check('control: a point value in move text is refused', pointProblems('x', 'This earns 1 point.').length === 1);
@@ -130,7 +130,7 @@ check('control: a persona that drops the never-write rule is refused',
   personaProblems(YUKICHI_PERSONA.replace("Never write, rewrite, finish, or dictate any part of a student's answer", 'Help')).length === 1);
 check('control: a persona that names a topic is refused', personaProblems(`${YUKICHI_PERSONA}\nTopic 5.1 is about revolutions.`).length === 1);
 
-// ── The real checks ──────────────────────────────────────────────────────────
+// �� The real checks ����������������������������������������������������������
 
 console.log('\n  The writing moves and Yukichi\n');
 
@@ -146,6 +146,22 @@ check('the browser copy carries no point language', pointProblems('assets/data/w
 
 const personaIssues = personaProblems(YUKICHI_PERSONA);
 check('Yukichi keeps his coaching rules and names no unit or topic', personaIssues.length === 0, personaIssues.join('; '));
+
+// Execute the real template: only declared, known writing moves offer Yukichi.
+const renderer = fs.readFileSync(path.join(ROOT, 'assets/js/behistorical-topic-renderer-v1.js'), 'utf8');
+const writingTemplate = renderer.slice(renderer.indexOf('function renderWritingMove('), renderer.indexOf('// �� Skill Builder'));
+const writingContext = sandbox();
+writingContext.window.BEHISTORICAL_WRITING_MOVES = { thesis: MOVES.find(m => m.id === 'thesis') };
+vm.runInContext(writingTemplate, writingContext);
+const writingHtml = vm.runInContext("renderWritingMove({ id: 'thesis' })", writingContext);
+function hasYukichiLink(html) {
+  return /href="https:\/\/student\.magicschool\.ai\/s\/login\?joinCode=SHUfAQ" target="_blank" rel="noopener">Open Yukichi<\/a>/.test(html);
+}
+check('control: the wrong coaching room is refused', !hasYukichiLink(writingHtml.replace('SHUfAQ', 'czwb9Q')));
+check('a Writing Move opens Yukichi in a separate tab with the assignment and draft guidance',
+  hasYukichiLink(writingHtml) && writingHtml.includes('assignment question') && writingHtml.includes('your draft') && writingHtml.includes('revise your own response'));
+check('no writing-coach link without a known Writing Move',
+  vm.runInContext("renderWritingMove(null) + renderWritingMove({ id: 'unknown' })", writingContext) === '');
 
 let declared = 0;
 const lessonIssues = [];

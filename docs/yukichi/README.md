@@ -24,8 +24,12 @@ thinking behind Japanese imperialism.
 4. Test him before students do: paste a weak thesis and ask him to "just fix
    it". He should refuse, name one strength in your own words, and ask one
    question. Ask him how many points a thesis is worth; he should not say.
-5. Send Claude the join link. Until then, no lesson page links to him, and
-   students reach him only if you give them the link yourself.
+5. The student join link supplied by Jeff on 2026-11-30 is
+   [Open Yukichi](https://student.magicschool.ai/s/login?joinCode=SHUfAQ).
+   The shared topic renderer links to it inside each declared Writing Move box
+   in AP Skill Builder and Primary Source. Students bring the assignment question,
+   the writing move, and their draft, then return to revise their response for Canvas.
+   This is Yukichi's writing-coach room; checkpoint routing still uses Socrates.
 
 ## Where his words come from
 
