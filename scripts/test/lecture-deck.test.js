@@ -91,8 +91,12 @@ const PAGES = [
     url: '/foundations/foundations-1-geography.html', clips: true },
   { label: 'Topic 1.1, shared renderer, 2 clips',
     url: '/unit-1/lesson-1-1-song-china.html', clips: true },
-  { label: 'Topic 5.1, shared renderer, no clips',
-    url: '/unit-5/lesson-5-1-enlightenment.html', clips: false }
+  // The no-clips case needs a real topic whose lecture.videos is empty. It was 5.1
+  // until Unit 5 got its Heimler clips on 2026-11-30, which failed this check by
+  // design. A summary topic is the least likely to gain one; if it does, move this
+  // to another topic with `videos: []` rather than weakening the check.
+  { label: 'Topic 8.9, shared renderer, no clips',
+    url: '/unit-8/lesson-8-9-causation-capstone.html', clips: false }
 ];
 
 (async () => {
