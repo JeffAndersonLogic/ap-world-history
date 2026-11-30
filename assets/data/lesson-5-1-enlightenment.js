@@ -125,6 +125,12 @@ window.BEHISTORICAL_LESSON = {
         url: "https://youtu.be/teTYdvjpSoM",
         youtubeId: "teTYdvjpSoM",
         prompt: "Use this clip to review how Enlightenment thinkers used reason and evidence to question kings and official churches. As you watch, write down one new idea about government (natural rights or the social contract) and one reform it later fed, such as ending slavery or votes for women."
+      },
+      {
+        title: "Do We Need Government? (The Social Contract) – 8-Bit Philosophy (Wisecrack)",
+        url: "https://youtu.be/ttu8va9_x1g",
+        youtubeId: "ttu8va9_x1g",
+        prompt: "This clip compares two answers about why people agree to be governed: Thomas Hobbes's older answer (1651), that people should give one ruler unlimited power, and Jean-Jacques Rousseau's Enlightenment answer (1762). As you watch, write down what each one says people give up and what they get in return. Then say which answer Locke would have argued against, and why."
       }
     ],
     segments: [
