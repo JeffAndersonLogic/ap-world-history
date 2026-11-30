@@ -68,6 +68,7 @@ const SUITES = {
     ['scripts/test/readings-golden.js', '58 unit readings vs the hand-authored originals'],
     ['scripts/test/socrates-contract.test.js', 'AI coach kit reproducible, persona unit-agnostic'],
     ['scripts/test/writing-moves.test.js', 'Writing moves and Yukichi: generated files reproduce, CED citations resolve, no point language, pages load the data'],
+    ['scripts/test/module-reading.test.js', 'Module reading layout: lossless paragraph/list structure and shared renderer copies'],
     ['scripts/test/readings-parse.test.js', '77 reading script blocks are valid JavaScript'],
     ['scripts/test/ap-practice-units12.test.js', 'Units 1-2 AP practice rigor and CED alignment'],
     ['scripts/test/ced-source.test.js', 'the story starts from the CED: lesson data, contracts, story maps and story drafts match the College Board source'],
@@ -86,6 +87,7 @@ const SUITES = {
     ['scripts/test/topic-audit-coverage.test.js', 'topic audit records, coverage index, and the freshness check going quiet']
   ],
   browser: [
+    ['scripts/test/module-reading.browser.test.js', 'Module reading clarity: source choices, response labels, text preservation and mobile layout'],
     ['scripts/test/yukichi-bridge.browser.test.js', 'Yukichi: assignment and draft copy, source context, revision capture, and clipboard/popup fallbacks'],
     ['scripts/test/sync-page.test.js', 'backup on the real lesson pages: off by default, restore, typing, conflicts, Foundations'],
     ['scripts/test/class-pulse-submit.test.js', 'Class Pulse Submit: off as shipped, receipt fingerprint, kept out of Canvas, restored with the answer'],

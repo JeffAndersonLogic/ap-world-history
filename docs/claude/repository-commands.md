@@ -5,6 +5,11 @@ Moved word for word from `CLAUDE.md` on 2026-10-16 so the rulebook every session
 
 Every script below also has an `npm run` alias; see `package.json`.
 
+- `npm run build:module-reading`, regenerate the shared module reading layout
+  in both lesson renderers; `--check` fails on drift. See
+  `docs/MODULE-READABILITY.md`. The module-reading offline and browser contracts
+  verify lossless text, source choices, response labels and mobile reflow.
+
 - `node scripts/validate.js`, run the full structural, capture-wiring, and image-integrity audit.
 - `node scripts/run-tests.js offline|browser|all [--strict]`, run a suite. Prints
   PASS, FAIL, or SKIP per check and exits 1 if anything failed.
