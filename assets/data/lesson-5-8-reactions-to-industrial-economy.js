@@ -117,7 +117,14 @@ window.BEHISTORICAL_LESSON = {
   lecture: {
     title: "Calls for Change",
     intro: "On notebook paper, draw four rows: workers, thinkers, reformers and governments, and the Ottoman and Qing courts. For each row, find the pressure that pushed people (the cause), what they wanted, and what happened (the effect).",
-    videos: [],
+    videos: [
+      {
+        title: "REACTIONS to the Industrial Revolution [AP World History Review—Unit 5 Topic 8]",
+        url: "https://youtu.be/9-uuyd2MFF0",
+        youtubeId: "9-uuyd2MFF0",
+        prompt: "Use this clip to review how people pushed back against the industrial economy. As you watch, note one way workers organized, one new idea about how society should work (such as socialism or Marx's communism), and one government outside Europe that tried to reform and who resisted it."
+      }
+    ],
     segments: [
       {
         title: "Workers Organize",

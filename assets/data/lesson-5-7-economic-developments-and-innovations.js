@@ -101,7 +101,14 @@ window.BEHISTORICAL_LESSON = {
   lecture: {
     title: "Freer Trade, Bigger Business",
     intro: "Use these cards to build three rows, one each for trade, business, and goods. For each row, find what it was like around 1750, what it was like by 1900, and one thing that carried on.",
-    videos: [],
+    videos: [
+      {
+        title: "The Economics of the Industrial Revolution [AP World History Review—Unit 5 Topic 7]",
+        url: "https://youtu.be/U42LG2ex3Bc",
+        youtubeId: "U42LG2ex3Bc",
+        prompt: "Use this clip to review how industrial capitalism changed trade and business. As you watch, explain how Adam Smith's ideas pushed countries away from mercantilism toward free trade, and name one new kind of business or banking practice that grew with global trade."
+      }
+    ],
     segments: [
       {
         title: "Trade: From Mercantilism to Free Trade",
