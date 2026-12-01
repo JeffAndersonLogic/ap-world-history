@@ -147,6 +147,25 @@ check('the browser copy carries no point language', pointProblems('assets/data/w
 const personaIssues = personaProblems(YUKICHI_PERSONA);
 check('Yukichi keeps his coaching rules and names no unit or topic', personaIssues.length === 0, personaIssues.join('; '));
 
+// Execute the real bridge. Its room and copy/open controls belong below the
+// draft; only a module with an authored, known Writing Move offers coaching.
+const renderer = fs.readFileSync(path.join(ROOT, 'assets/js/behistorical-topic-renderer-v1.js'), 'utf8');
+const writingTemplate = renderer.slice(renderer.indexOf('function yukichiRoomUrl('), renderer.indexOf('function renderCheckpoint('));
+const writingContext = sandbox();
+writingContext.L = { skillBuilder: { writingMove: { id: 'thesis' } } };
+writingContext.window.BEHISTORICAL_WRITING_MOVES = { thesis: MOVES.find(m => m.id === 'thesis') };
+vm.runInContext(writingTemplate, writingContext);
+const writingHtml = vm.runInContext("renderYukichiBridge('skill-builder-response')", writingContext);
+function hasYukichiLink(html) {
+  return /href="https:\/\/student\.magicschool\.ai\/s\/login\?joinCode=SHUfAQ" target="_blank" rel="noopener">Open Yukichi<\/a>/.test(html);
+}
+check('control: the wrong coaching room is refused', !hasYukichiLink(writingHtml.replace('SHUfAQ', 'czwb9Q')));
+check('an authored writing task offers copy/open coaching, a manual fallback and return-to-revise guidance',
+  hasYukichiLink(writingHtml) && writingHtml.includes('openYukichi(') && writingHtml.includes('readonly') && writingHtml.includes('return and revise'));
+check('checkpoints never receive the writing bridge', vm.runInContext("renderYukichiBridge('checkpoint-two-response')", writingContext) === '');
+check('no writing-coach link without a known Writing Move',
+  vm.runInContext("L.skillBuilder.writingMove.id = 'unknown'; renderYukichiBridge('skill-builder-response')", writingContext) === '');
+
 let declared = 0;
 const lessonIssues = [];
 for (const { topic, L, shell } of lessons()) {

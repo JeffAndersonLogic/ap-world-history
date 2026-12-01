@@ -78,7 +78,14 @@ window.BEHISTORICAL_LESSON = {
   lecture: {
     title: "How Much Changed?",
     intro: "On notebook paper, make two columns: what changed, and what kept going. Next to each change, write where or for whom it was biggest.",
-    videos: [],
+    videos: [
+      {
+        title: "ONE MINUTE Review of #apworld Unit 5",
+        url: "https://youtu.be/rjAJjHgQ92g",
+        youtubeId: "rjAJjHgQ92g",
+        prompt: "Heimler has no separate video for 5.10 and no full Unit 5 review, so this is his one-minute Unit 5 recap. As you watch, name one thing that changed between 1750 and 1900 (how goods were made, or who governed) and one thing that stayed the same."
+      }
+    ],
     segments: [
       {
         title: "Making: Factories and Coal",

@@ -85,7 +85,14 @@ window.BEHISTORICAL_LESSON = {
   lecture: {
     title: "Who Made the World's Goods?",
     intro: "Use these cards to follow where the factory went and what carried it there, how the world's shares of manufacturing changed, and what the old makers kept making.",
-    videos: [],
+    videos: [
+      {
+        title: "The SPREAD of INDUSTRIALIZATION from 1750-1900 [AP World History Review—Unit 5 Topic 4]",
+        url: "https://youtu.be/r3-y8uGI38k",
+        youtubeId: "r3-y8uGI38k",
+        prompt: "Use this clip to review how factory production spread beyond Britain. As you watch, note where it went (Western Europe, the United States, Russia, Japan) and what happened to the share of the world's manufactured goods made in places like India and China."
+      }
+    ],
     segments: [
       {
         title: "Where the Factory Went, and What Carried It",

@@ -115,7 +115,14 @@ window.BEHISTORICAL_LESSON = {
   lecture: {
     title: "How Revolutions Made Nations",
     intro: "Use these cards to see what caused each revolution, how each one helped another start or win, what the revolutions created, and how the nation became the new loyalty that joined some states together and pulled peoples away from empires.",
-    videos: [],
+    videos: [
+      {
+        title: "NATIONALISM and REVOLUTIONS, 1750-1900 [AP World History Review—Unit 5 Topic 2]",
+        url: "https://youtu.be/AD5YKzFgqEc",
+        youtubeId: "AD5YKzFgqEc",
+        prompt: "Use this clip to review why revolutions swept the Atlantic world and how nationalism reshaped states. As you watch, pick two revolutions and note for each the grievance, the idea or document people rallied around, and the new state it created."
+      }
+    ],
     segments: [
       {
         title: "The Recipe, and America's Revolution",

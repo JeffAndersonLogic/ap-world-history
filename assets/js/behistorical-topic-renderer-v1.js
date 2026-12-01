@@ -1,3 +1,138 @@
+// BEGIN INLINED MODULE READING
+/* Shared module reading layout. Formatting only: original prompt text, draft
+ * keys, coaching messages and Canvas records remain the authored originals. */
+(function (root, factory) {
+  const api = factory();
+  if (typeof module === 'object' && module.exports) module.exports = api;
+  if (root) root.BH_MODULE_READING = api;
+})(typeof window === 'object' ? window : null, function () {
+  'use strict';
+
+  function paragraphRanges(text, start, end) {
+    if (start >= end) return [];
+    const cuts = new Set([start, end]);
+    const part = text.slice(start, end);
+    const transitions = /[.!?]["\u201d\u2019']?\s+(?=(?:For EACH\b|For each\b|Then\b|Now\b|Write (?:a|an|your|one|two)\b|Answer each\b))/g;
+    for (const match of part.matchAll(transitions)) {
+      const trailingSpace = match[0].match(/\s+$/)[0].length;
+      cuts.add(start + match.index + match[0].length - trailingSpace);
+    }
+    for (const match of part.matchAll(/\n\s*\n/g)) cuts.add(start + match.index);
+    // Keep long prose readable at complete sentence boundaries. Never split
+    // abbreviations or decimal dates with a homemade period regex.
+    if (typeof Intl.Segmenter === 'function') {
+      const sections = [...cuts].sort((a, b) => a - b);
+      for (let i = 0; i < sections.length - 1; i++) {
+        const section = text.slice(sections[i], sections[i + 1]);
+        const sentences = new Intl.Segmenter('en', { granularity: 'sentence' }).segment(section);
+        let beginning = 0;
+        for (const sentence of sentences) {
+          if (sentence.index - beginning > 220 && sentence.index + sentence.segment.length - beginning > 420) {
+            cuts.add(sections[i] + sentence.index);
+            beginning = sentence.index;
+          }
+        }
+      }
+    }
+    const sorted = [...cuts].sort((a, b) => a - b);
+    return sorted.slice(0, -1).map((from, i) => ({ start: from, end: sorted[i + 1], kind: 'paragraph' }));
+  }
+
+  function segments(value) {
+    const text = String(value || '');
+    const markers = [...text.matchAll(/\((\d{1,2}|[a-z])\)\s+/g)];
+    let sequence = [];
+    for (let i = 0; i < markers.length; i++) {
+      const first = markers[i][1];
+      if (first !== '1' && first !== 'a') continue;
+      const candidate = [markers[i]];
+      for (let j = i + 1; j < markers.length; j++) {
+        const expected = first === '1' ? String(candidate.length + 1) : String.fromCharCode(97 + candidate.length);
+        if (markers[j][1] !== expected) break;
+        candidate.push(markers[j]);
+      }
+      if (candidate.length > 1) { sequence = candidate; break; }
+    }
+    if (!sequence.length) return paragraphRanges(text, 0, text.length);
+    const first = sequence[0].index;
+    const last = sequence[sequence.length - 1].index;
+    // A new instruction after the final choice belongs below the list, not
+    // inside the last source card. Sentence-length breaks alone do not end it.
+    const followup = text.slice(last).match(/[.!?]["\u201d\u2019']?\s+(?=(?:For EACH\b|For each\b|Then\b|Now\b|Write\b|Using the Writing Move\b|Answer each\b))/);
+    const listEnd = followup ? last + followup.index + followup[0].trimEnd().length : text.length;
+    const choices = /\b(?:choose|sources|documents|statements)\b/i.test(text.slice(Math.max(0, first - 200), first));
+    return [
+      ...paragraphRanges(text, 0, first),
+      ...sequence.map((match, i) => ({ start: match.index, end: sequence[i + 1] ? sequence[i + 1].index : listEnd, kind: choices ? 'choice' : 'item' })),
+      ...paragraphRanges(text, listEnd, text.length)
+    ];
+  }
+
+  function formatElement(element) {
+    if (element.dataset.readingLayout || element.querySelector('p,ul,ol,table,blockquote,textarea,button,[id]')) return;
+    const text = element.textContent;
+    const parts = segments(text);
+    if (parts.length < 2) return;
+    const doc = element.ownerDocument;
+    const walker = doc.createTreeWalker(element, 4); // SHOW_TEXT
+    const nodes = [];
+    let node, offset = 0;
+    while ((node = walker.nextNode())) { nodes.push({ node, start: offset, end: offset + node.length }); offset += node.length; }
+    if (!nodes.length) return;
+    const copy = (start, end) => {
+      const from = nodes.find(item => item.end > start) || nodes[nodes.length - 1];
+      const to = nodes.find(item => item.end >= end) || nodes[nodes.length - 1];
+      const range = doc.createRange();
+      range.setStart(from.node, Math.max(0, start - from.start));
+      range.setEnd(to.node, Math.min(to.node.length, end - to.start));
+      return range.cloneContents();
+    };
+    const phrasing = element.tagName === 'P' || element.tagName === 'SPAN';
+    const replacement = phrasing ? doc.createElement('div') : element.cloneNode(false);
+    if (phrasing) for (const attr of element.attributes) replacement.setAttribute(attr.name, attr.value);
+    replacement.classList.add('module-reading-text');
+    replacement.dataset.readingLayout = 'true';
+    let list = null;
+    for (const part of parts) {
+      if (part.kind === 'paragraph') {
+        list = null;
+        const p = doc.createElement('p');
+        p.append(copy(part.start, part.end));
+        replacement.append(p);
+      } else {
+        if (!list) {
+          list = doc.createElement('ol');
+          list.setAttribute('role', 'list');
+          list.className = 'module-reading-list' + (part.kind === 'choice' ? ' module-reading-choices' : '');
+          replacement.append(list);
+        }
+        const li = doc.createElement('li');
+        li.append(copy(part.start, part.end));
+        list.append(li);
+      }
+    }
+    element.replaceWith(replacement);
+  }
+
+  function enhance(root) {
+    if (!root) return;
+    root.classList.add('module-reading-layout');
+    root.querySelectorAll('.prompt-box > p, .card > p, .foundation-card > p, .dark-callout > p, .question, .coach-prompt > span').forEach(formatElement);
+    root.querySelectorAll('.prompt-box').forEach(box => {
+      const field = box.querySelector('textarea.response-area');
+      if (!field || !field.id || box.querySelector('.module-response-label')) return;
+      const label = box.ownerDocument.createElement('label');
+      label.htmlFor = field.id;
+      label.className = 'module-response-label';
+      label.textContent = 'Write your response';
+      field.before(label);
+    });
+  }
+
+  return { segments, enhance };
+});
+// END INLINED MODULE READING
+
 // behistorical-topic-renderer-v1.js
 // BeHistorical AP World History, Shared Topic Renderer
 // Updated: Capture reduced to 3 built touchpoints (First & 10, Checkpoint 1, Checkpoint 2), June 2026,
@@ -2480,6 +2615,7 @@ function openModule(id) {
   byId('pop-eyebrow').textContent = mod.label;
   byId('pop-title').textContent = mod.title;
   byId('pop-body').innerHTML = mod.render();
+  window.BH_MODULE_READING.enhance(byId('pop-body'));
   updateModuleNav();
   byId('pop-modal').querySelector('.pop-panel').scrollTop = 0;
   byId('pop-modal').classList.add('show');
@@ -2832,14 +2968,122 @@ function renderSkill() {
         ${(s.steps || []).map(step => `<div class="skill-step"><strong>${step.label}</strong>${step.text}</div>`).join('')}
       </div>
       ${renderWritingMove(s.writingMove)}
-      <div class="question"><strong>Skill Practice</strong><br>${s.prompt}</div>
-      ${(s.criteria || []).length ? `
-        <div class="ap-quality-check">
-          <h4>Before You Submit</h4>
-          <ul>${s.criteria.map(item => `<li>${item}</li>`).join('')}</ul>
-        </div>` : ''}
     </article>
-    ${draftBlock('skill-builder-response', s.prompt, 'AP Skill Builder')}`;
+    ${draftBlock('skill-builder-response', s.prompt, 'AP Skill Builder')}
+    ${(s.criteria || []).length ? `
+      <aside class="ap-quality-check">
+        <h4>Before You Submit</h4>
+        <ul>${s.criteria.map(item => `<li>${item}</li>`).join('')}</ul>
+      </aside>` : ''}
+    ${renderYukichiBridge('skill-builder-response')}`;
+}
+
+// Yukichi is a writing coach with his own room. Do not send this through the
+// Socrates classroom resolver. Named classrooms need their own writing room.
+function yukichiRoomUrl() {
+  return 'https://student.magicschool.ai/s/login?joinCode=SHUfAQ';
+}
+
+function yukichiTask(id) {
+  if (window.BHClassroom && window.BHClassroom.currentClassroom()) return null;
+  const source = id === 'primary-source-response';
+  if (!source && id !== 'skill-builder-response') return null;
+  const task = (source ? L.primarySource : L.skillBuilder) || {};
+  const move = (window.BEHISTORICAL_WRITING_MOVES || {})[(task.writingMove || {}).id];
+  if (!move) return null;
+  return { task, move, source, label: source ? 'Primary Source' : 'AP Skill Builder' };
+}
+
+function yukichiText(value) {
+  const el = document.createElement('div');
+  el.innerHTML = String(value || '').replace(/<br\s*\/?\s*>|<\/p>/gi, '\n');
+  return plainPrompt(el.textContent || '');
+}
+
+function buildYukichiPrompt(id) {
+  const context = yukichiTask(id);
+  const box = byId(id);
+  if (!context || !box || !box.value.trim()) return '';
+  const { task, move, source, label } = context;
+  const question = task.responsePrompt || (source ? (task.questions || []).join('\n') : task.prompt);
+  return [
+    'BeHistorical writing practice',
+    `Topic: ${yukichiText((L.meta || {}).topic)}`,
+    `Module: ${label}`,
+    `Writing move: ${move.name}`,
+    `Assignment question:\n${yukichiText(question)}`,
+    source ? `Source: ${yukichiText(task.attribution)}\nPassage:\n${yukichiText(task.text)}` : '',
+    source && task.sourceNote ? `Source note: ${yukichiText(task.sourceNote)}` : '',
+    (task.criteria || []).length ? `Assignment criteria:\n${task.criteria.map(yukichiText).join('\n')}` : '',
+    `My draft:\n${box.value.trim()}`,
+    'Help me practice this writing move. Name one specific strength, give one next step, and ask one question. I will revise my own answer.'
+  ].filter(Boolean).join('\n\n');
+}
+
+function renderYukichiBridge(id) {
+  const context = yukichiTask(id);
+  if (!context) return '';
+  return `
+    <div class="magicschool-bridge">
+      <h3>Writing Feedback with Yukichi</h3>
+      <p>Use this for the writing practice your teacher assigns today. Draft first, get one next step, then return and revise your response above.</p>
+      <div class="tool-row">
+        <button class="btn" type="button" id="${id}-yukichi-button" onclick="openYukichi('${id}')">Get Writing Feedback from Yukichi</button>
+        <a class="btn secondary" href="${yukichiRoomUrl()}" target="_blank" rel="noopener">Open Yukichi</a>
+      </div>
+      <p id="${id}-yukichi-status" role="status" aria-live="polite">The feedback button copies your assignment and draft, then opens Yukichi in a new tab. Paste the message there.</p>
+      <details id="${id}-yukichi-details">
+        <summary>View or manually copy your prepared message</summary>
+        <textarea id="${id}-yukichi-preview" aria-label="Prepared message for Yukichi" readonly rows="8" style="width:100%"></textarea>
+      </details>
+      <p><strong>Your revised response above is what goes to Canvas.</strong> One brief feedback-and-revision round is enough unless your teacher asks for more.</p>
+    </div>`;
+}
+
+function openYukichi(id) {
+  const status = byId(id + '-yukichi-status');
+  const prompt = buildYukichiPrompt(id);
+  if (!prompt) {
+    if (status) status.textContent = 'Write your own draft above before asking Yukichi for feedback.';
+    const box = byId(id);
+    if (box) box.focus();
+    return;
+  }
+  const preview = byId(id + '-yukichi-preview');
+  const button = byId(id + '-yukichi-button');
+  preview.value = prompt;
+  // Flush the draft before leaving, including a click inside the autosave delay.
+  BHDraftStore.set(draftKey(id), byId(id).value);
+  const manualCopy = () => {
+    byId(id + '-yukichi-details').open = true;
+    preview.focus();
+    preview.select();
+    status.textContent = 'Copy the selected message, click Open Yukichi, and paste it there. Your draft is still above.';
+  };
+  if (!navigator.clipboard || !navigator.clipboard.writeText) { manualCopy(); return; }
+  let copying;
+  try { copying = navigator.clipboard.writeText(prompt); }
+  catch (_) { manualCopy(); return; }
+  // Reserve the tab during the click, before the clipboard promise settles, so
+  // browsers do not treat the later navigation as an unsolicited popup.
+  let tab = null;
+  try { tab = window.open('about:blank', '_blank'); if (tab) tab.opener = null; }
+  catch (_) { /* The visible Open Yukichi link remains available. */ }
+  button.disabled = true;
+  status.textContent = 'Copying your message...';
+  return Promise.resolve(copying).then(() => {
+    if (tab && !tab.closed) {
+      try {
+        tab.location.replace(yukichiRoomUrl());
+        status.textContent = 'Message copied. Paste it into Yukichi, then return here and revise.';
+        return;
+      } catch (_) { /* Fall through to the normal link. */ }
+    }
+    status.textContent = 'Message copied. Click Open Yukichi, paste it there, then return here and revise.';
+  }).catch(() => {
+    if (tab) { try { tab.close(); } catch (_) { /* Already closed. */ } }
+    manualCopy();
+  }).finally(() => { button.disabled = false; });
 }
 
 // ── Checkpoints, with MagicSchool bridge ────────────────────────────────────
@@ -3096,7 +3340,8 @@ function renderPrimarySource() {
       </aside>
     </div>
     ${renderWritingMove(s.writingMove)}
-    ${draftBlock('primary-source-response', responsePrompt, 'Primary Source')}`;
+    ${draftBlock('primary-source-response', responsePrompt, 'Primary Source')}
+    ${renderYukichiBridge('primary-source-response')}`;
 }
 
 // ── Shared response/draft blocks ──────────────────────────────────────────────

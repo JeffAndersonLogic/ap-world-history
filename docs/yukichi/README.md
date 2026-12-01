@@ -24,8 +24,30 @@ thinking behind Japanese imperialism.
 4. Test him before students do: paste a weak thesis and ask him to "just fix
    it". He should refuse, name one strength in your own words, and ask one
    question. Ask him how many points a thesis is worth; he should not say.
-5. Send Claude the join link. Until then, no lesson page links to him, and
-   students reach him only if you give them the link yourself.
+5. Jeff supplied the [Yukichi room link](https://student.magicschool.ai/s/login?joinCode=SHUfAQ)
+   on 2026-11-30. Skill Builder and Primary Source modules with a declared
+   Writing Move offer **Get Writing Feedback from Yukichi** below the draft.
+   Students draft first; the button copies the question, move, criteria where
+   supplied, source passage and attribution for Primary Source, and current
+   draft, then opens the room. Students paste the message and return to revise.
+   Clipboard or popup restrictions leave a manual-copy message and normal link.
+   The prepared message is never included in Gather All My Work.
+
+## Classroom routine
+
+Yukichi is available in both writing modules; the teacher chooses which one
+gets a feedback round that day. Begin with one short feedback-and-revision
+round per topic, alternating thesis practice in Skill Builder and short-answer
+practice in Primary Source as appropriate. Completing both modules does not
+require two chatbot visits. Budget about 5 to 7 minutes for a round initially;
+this is a planning estimate, not a measured completion time.
+
+The first authored Writing Moves are in Topics 5.1 to 5.3. Other topics receive
+the same bridge when their writing moves are authored and declared. Checkpoint 1
+remains independent and Checkpoint 2 still opens Socrates. Named classrooms
+such as Kelly's do not get Jeff's Yukichi link; their own writing room must be
+configured before enabling it there. The link does not automatically insert the
+message or bring the MagicSchool conversation back into BeHistorical.
 
 ## Where his words come from
 
