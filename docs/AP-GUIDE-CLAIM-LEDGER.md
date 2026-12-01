@@ -55,3 +55,19 @@ merits before acting; where the proposed rewrite itself overreached, the disposi
 | B-gapA | short-answer | Question 3's non-text source has no routine | one sentence: read title, labels, dates; say what it shows | Fixed: third intro paragraph on the short-answer page |
 | B-gapB | document-based | the two-point document-evidence row has no model | a quote-versus-describe pair on a described document | Fixed: a fourth DBQ model, quote versus describe, on a described (not quoted) document |
 | B-gapC | long-essay mistakes | the new introduction is not addressed | do not copy the introduction as contextualization | Fixed as proposed |
+
+### Round 2, reviewer C: fresh combined review (2026-12-01)
+
+Clean on exam format, timings, the short-answer models, the worked question, the DBQ thesis and
+contextualization, and the LEQ thesis and evidence. The dashes on the rendered DBQ page are inside
+the College Board's quoted decision rules and stay.
+
+| # | Where | Finding | Proposed fix | Status |
+|---|---|---|---|---|
+| C1 | long-essay complexity | closing line says the methods differed, contradicting the modeled thesis | "The empires shared most of their methods, but on religion the same goal led them to opposite choices." | PENDING |
+| C2 | long-essay complexity | Rajput service came from marriage alliances and mansabdari ranks, not from ending the jizya | "and bringing Hindu Rajput nobles into his army and government" | PENDING |
+| C3 | document-based Document 5 | much of China's late 1500s silver came from Japan; "foreign ships" does not license "American silver" | name the Americas and Manila in the described document | PENDING |
+| C4 | document-based sourcing prompt | the Spanish adapted the mita from the Inca mit'a | "a labor system the Spanish adapted from the Inca" | PENDING |
+| C5 | writing-moves thesis step 4 | "at the start of your answer" conflicts with the clocks (context first); the rubric allows introduction or conclusion | "in your introduction" | PENDING |
+| C6 | short-answer masthead | "3 points" beside the section's weight reads as the whole section | "3 points a question" | PENDING |
+| C7 | hub howTo | says every page shows a rubric; multiple choice has none | "Every free-response page's" | PENDING |
