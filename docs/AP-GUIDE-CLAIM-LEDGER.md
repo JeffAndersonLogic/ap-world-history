@@ -81,3 +81,15 @@ This is the third round, the limit of the loop; both findings are fixed below.
 |---|---|---|---|---|
 | D1 | multiple-choice clock | 1 min a set plus 45 sec a question comes to 55 to 59 minutes for 14 to 18 sets, over the 55 allowed | 40 sec a question (51 to 55 minutes) | Fixed as proposed |
 | D2 | writing-moves contextualization avoid[2] | states a DBQ-only rule (p. 219) as if general, and brings back "evidence beyond the documents" on the long essay page | prefix "In a document-based answer," | Fixed as proposed |
+
+### Check against the private assessments (2026-12-01)
+
+The overlap test sees only graded prompts in this repository, so the practice items were also
+compared by hand with the private assessments in AndersonLogic-OS. One practice passage came too
+close to an unreleased assessment; at Jeff's choice, the short-answer passage and the
+multiple-choice worked question were moved to a practice passage on Meiji Japan (Topic 5.6,
+KC-5.2.II.A). The details are recorded privately in AndersonLogic-OS, not here.
+
+| # | Where | Disposition | Status |
+|---|---|---|---|
+| P1 | short-answer passage, multiple-choice worked question | moved to Meiji Japan; rescanned against the private assessments | Fixed |

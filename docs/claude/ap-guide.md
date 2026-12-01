@@ -40,6 +40,12 @@ hand-edit a generated page, deck or deck data file.
   used for a grade. `scripts/test/ap-guide.test.js` fails if any prompt or model shares eight
   words in a row with a graded prompt in `assets/data/skills-map.js`. A practice passage is
   always labeled as written for this guide and is never attributed to a real person.
+- **Check new practice items against the private assessments by hand, and never describe
+  them here.** The overlap test sees only graded prompts in this repository; the exams and
+  quizzes in AndersonLogic-OS are invisible to it. Before adding or changing a practice
+  passage, model or worked question, compare it with them and keep it off any source they
+  use. Record what was found in AndersonLogic-OS, never in this public repository, because a
+  note saying what an unreleased exam contains is itself a leak.
 - **No question bank and no full practice DBQ.** A bank would be an assessment (those live in
   AndersonLogic-OS); a seven-document set is class or AP Classroom work.
 - **No answer boxes, no capture, no script.** The guide is reference, like the eBook.

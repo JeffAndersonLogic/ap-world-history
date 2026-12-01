@@ -400,7 +400,7 @@ window.BEHISTORICAL_TEACHING = {
       "kind": "question",
       "eyebrow": "Weak and strong · A historian’s argument",
       "title": "Practice passage, written for this guide (not by a real historian):",
-      "subtitle": "The Mongol conquests were destructive, but once the empire was in place, it made long-distance travel across Eurasia safer than it had been for centuries. Mongol rulers protected merchants, kept up relay stations for official messengers, and moved skilled artisans from one part of their empire to another. In this way, an empire built by violence became a channel for the exchange of goods, ideas, and technologies.",
+      "subtitle": "Japan’s rapid industrialization after 1868 was not simply the work of private businesses. The new Meiji government built the country’s first railroads and telegraph lines, sent officials abroad to study Western factories, schools, and armies, and opened state-run model factories, such as a silk mill at Tomioka, before selling many of them to private owners. A government determined to resist Western pressure made itself the engine of Japan’s industrial growth.",
       "notes": {
         "keys": [
           "Practice prompt, never graded",
@@ -417,11 +417,11 @@ window.BEHISTORICAL_TEACHING = {
       "cards": [
         {
           "title": "Falls short",
-          "text": "The historian talks about the Mongols and trade."
+          "text": "The historian talks about Japan and factories."
         },
         {
           "title": "Works",
-          "text": "The historian argues that even though the Mongols conquered with great violence, their empire then made travel across Eurasia safer, which let goods, ideas, and technologies spread between regions."
+          "text": "The historian argues that Japan industrialized quickly after 1868 mainly because the Meiji government led the effort, building railroads, studying Western technology, and opening model factories, so that Japan would be strong enough to resist Western pressure."
         }
       ],
       "footer": "Decide what the weaker one is missing before reading why",
@@ -430,7 +430,7 @@ window.BEHISTORICAL_TEACHING = {
           "Students judge before you explain",
           "Then read the Why"
         ],
-        "story": "The verb is describe, so the answer has to give the argument’s important details, not its topic. The weaker one names the topic. The stronger one states the claim, both halves of it, in the student’s own words.",
+        "story": "The verb is describe, so the answer has to give the argument’s important details, not its topic. The weaker one names the topic. The stronger one states the claim, what drove industrialization and why, in the student’s own words.",
         "ask": "What is the weaker answer missing?"
       }
     },
@@ -442,11 +442,11 @@ window.BEHISTORICAL_TEACHING = {
       "cards": [
         {
           "title": "Falls short",
-          "text": "Marco Polo went to China."
+          "text": "Japan hired foreigners."
         },
         {
           "title": "Works",
-          "text": "Marco Polo, a merchant from Venice, traveled across Asia to the court of Kublai Khan in China in the late 1200s. He could make that long journey because Mongol rulers controlled most of the lands along his route, which supports the historian’s claim that Mongol rule made long-distance travel safer."
+          "text": "The Meiji government hired foreign engineers and teachers to train Japanese workers and help build railroads, factories, and schools, then replaced them with Japanese experts once they were trained. That supports the historian’s claim, because the government itself chose which Western skills Japan needed and paid to bring them in."
         }
       ],
       "footer": "Decide what the weaker one is missing before reading why",
@@ -455,7 +455,7 @@ window.BEHISTORICAL_TEACHING = {
           "Students judge before you explain",
           "Then read the Why"
         ],
-        "story": "Explain needs the how or why. The weaker one drops a name with no description and never connects it to the argument. The stronger one describes the evidence, then says exactly which part of the claim it supports.",
+        "story": "Explain needs the how or why. The weaker one is too vague to count as evidence and never connects to the argument. The stronger one describes the evidence, then says exactly which part of the claim it supports.",
         "ask": "What is the weaker answer missing?"
       }
     },
@@ -467,11 +467,11 @@ window.BEHISTORICAL_TEACHING = {
       "cards": [
         {
           "title": "Falls short",
-          "text": "The Mongols were very violent."
+          "text": "Not everything in Japan was done by the government."
         },
         {
           "title": "Works",
-          "text": "In 1258 Mongol armies sacked Baghdad, the Abbasid capital and a leading center of Islamic learning, and killed tens of thousands of its people. That challenges the argument, because the conquest did not just come before the exchange; in places like Baghdad it killed scholars and destroyed libraries that ideas would have traveled from."
+          "text": "In the 1880s the Meiji government sold many of its factories, and private family companies such as Mitsubishi and Mitsui grew into the giant businesses that ran much of Japan’s new industry. That challenges the argument, because it suggests private companies, not the government, carried out much of the growth once the government stepped back."
         }
       ],
       "footer": "Decide what the weaker one is missing before reading why",
@@ -480,7 +480,7 @@ window.BEHISTORICAL_TEACHING = {
           "Students judge before you explain",
           "Then read the Why"
         ],
-        "story": "The passage already admits the conquests were destructive, so repeating that does not challenge anything. The stronger one uses a specific event and explains why it cuts against the claim that the empire became a channel for ideas.",
+        "story": "The weaker one gestures at a challenge without any evidence. The stronger one uses a specific development and explains why it cuts against the claim that the government was the engine of growth.",
         "ask": "What is the weaker answer missing?"
       }
     },

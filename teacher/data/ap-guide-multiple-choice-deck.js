@@ -315,7 +315,7 @@ window.BEHISTORICAL_TEACHING = {
       "kind": "question",
       "eyebrow": "Worked question · MCQ",
       "title": "Read the source first",
-      "subtitle": "The Mongol conquests were destructive, but once the empire was in place, it made long-distance travel across Eurasia safer than it had been for centuries. Mongol rulers protected merchants, kept up relay stations for official messengers, and moved skilled artisans from one part of their empire to another. In this way, an empire built by violence became a channel for the exchange of goods, ideas, and technologies.",
+      "subtitle": "Japan’s rapid industrialization after 1868 was not simply the work of private businesses. The new Meiji government built the country’s first railroads and telegraph lines, sent officials abroad to study Western factories, schools, and armies, and opened state-run model factories, such as a silk mill at Tomioka, before selling many of them to private owners. A government determined to resist Western pressure made itself the engine of Japan’s industrial growth.",
       "footer": "Practice passage written for this guide",
       "notes": {
         "keys": [
@@ -333,19 +333,19 @@ window.BEHISTORICAL_TEACHING = {
       "cards": [
         {
           "title": "A",
-          "text": "The spread of Buddhism from India into China in the first centuries C.E."
+          "text": "The spread of Buddhism from Korea to Japan in the 500s C.E."
         },
         {
           "title": "B",
-          "text": "The spread of gunpowder and gunpowder weapons from China into Southwest Asia and Europe in the 1200s and 1300s"
+          "text": "The Meiji government’s hiring of foreign engineers and teachers to train Japanese workers in the 1870s and 1880s"
         },
         {
           "title": "C",
-          "text": "The growth of the Atlantic slave trade in the 1500s and 1600s"
+          "text": "British factory owners’ use of steam-powered textile machines in the late 1700s"
         },
         {
           "title": "D",
-          "text": "The founding of the Delhi Sultanate in northern India in 1206"
+          "text": "The growth of private Japanese companies such as Mitsubishi after the government sold many of its factories in the 1880s"
         }
       ],
       "footer": "Practice passage written for this guide",
@@ -366,28 +366,28 @@ window.BEHISTORICAL_TEACHING = {
       "cards": [
         {
           "title": "A",
-          "text": "True, and about exchange, but about a thousand years before the Mongols. Wrong time."
+          "text": "True, and about Japan, but more than a thousand years before the Meiji era, and about religion rather than industry. Wrong time and wrong process."
         },
         {
           "title": "B · best answer",
-          "text": "Right time, right region, and a technology moving along routes the Mongols controlled. This one fits the source and the stem."
+          "text": "Right time, right place, and the government itself driving industrial change. This one fits the source and the stem."
         },
         {
           "title": "C",
-          "text": "An exchange network, but across the Atlantic, not Eurasia, and long after the Mongol Empire broke apart. Wrong place and time."
+          "text": "About industrialization, but in Britain and almost a century earlier. Wrong place and time."
         },
         {
           "title": "D",
-          "text": "Right era, but it is about building a new state, one the Mongols raided but never conquered, not about exchange along their routes. Wrong process."
+          "text": "Right time and place, but it points to private business, so it weakens the argument instead of supporting it. Wrong for this stem."
         }
       ],
-      "footer": "All four choices are true statements. Each wrong one fails on time, place, or process, which is exactly what the four questions train you to check.",
+      "footer": "All four choices are true statements. Each wrong one fails on time, place, process, or what it shows, which is exactly what the four questions train you to check.",
       "notes": {
         "keys": [
           "Three of four are true",
           "Each fails on time, place, or process"
         ],
-        "story": "All four choices are true statements. Each wrong one fails on time, place, or process, which is exactly what the four questions train you to check."
+        "story": "All four choices are true statements. Each wrong one fails on time, place, process, or what it shows, which is exactly what the four questions train you to check."
       }
     },
     {

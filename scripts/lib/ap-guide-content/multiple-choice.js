@@ -62,12 +62,12 @@ module.exports = {
     sourceFrom: 'short-answer',
     stem: 'Which of the following would best support the argument in the passage?',
     choices: [
-      { letter: 'A', text: 'The spread of Buddhism from India into China in the first centuries C.E.', note: 'True, and about exchange, but about a thousand years before the Mongols. Wrong time.' },
-      { letter: 'B', text: 'The spread of gunpowder and gunpowder weapons from China into Southwest Asia and Europe in the 1200s and 1300s', note: 'Right time, right region, and a technology moving along routes the Mongols controlled. This one fits the source and the stem.', best: true },
-      { letter: 'C', text: 'The growth of the Atlantic slave trade in the 1500s and 1600s', note: 'An exchange network, but across the Atlantic, not Eurasia, and long after the Mongol Empire broke apart. Wrong place and time.' },
-      { letter: 'D', text: 'The founding of the Delhi Sultanate in northern India in 1206', note: 'Right era, but it is about building a new state, one the Mongols raided but never conquered, not about exchange along their routes. Wrong process.' }
+      { letter: 'A', text: 'The spread of Buddhism from Korea to Japan in the 500s C.E.', note: 'True, and about Japan, but more than a thousand years before the Meiji era, and about religion rather than industry. Wrong time and wrong process.' },
+      { letter: 'B', text: 'The Meiji government’s hiring of foreign engineers and teachers to train Japanese workers in the 1870s and 1880s', note: 'Right time, right place, and the government itself driving industrial change. This one fits the source and the stem.', best: true },
+      { letter: 'C', text: 'British factory owners’ use of steam-powered textile machines in the late 1700s', note: 'About industrialization, but in Britain and almost a century earlier. Wrong place and time.' },
+      { letter: 'D', text: 'The growth of private Japanese companies such as Mitsubishi after the government sold many of its factories in the 1880s', note: 'Right time and place, but it points to private business, so it weakens the argument instead of supporting it. Wrong for this stem.' }
     ],
-    takeaway: 'All four choices are true statements. Each wrong one fails on time, place, or process, which is exactly what the four questions train you to check.'
+    takeaway: 'All four choices are true statements. Each wrong one fails on time, place, process, or what it shows, which is exactly what the four questions train you to check.'
   },
 
   mistakes: [
