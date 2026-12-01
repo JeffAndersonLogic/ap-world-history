@@ -63,10 +63,10 @@ module.exports = {
     sourceFrom: 'short-answer',
     stem: 'Which of the following would best support the argument in the passage?',
     choices: [
-      { letter: 'A', text: 'The spread of Buddhism from India into China in the first centuries C.E.', note: 'True, and about exchange, but more than a thousand years before the Mongols. Wrong time.' },
-      { letter: 'B', text: 'The movement of gunpowder weapons from China into Southwest Asia and Europe in the 1200s and 1300s', note: 'Right time, right region, and a technology moving across the empire. This one fits the source and the stem.', best: true },
-      { letter: 'C', text: 'The growth of the Atlantic slave trade in the 1500s and 1600s', note: 'An exchange network, but the wrong ocean and centuries later. Wrong place and time.' },
-      { letter: 'D', text: 'The founding of the Delhi Sultanate in northern India', note: 'Right era, but it is about state building in a region the Mongols did not rule, not exchange across their empire. Wrong process.' }
+      { letter: 'A', text: 'The spread of Buddhism from India into China in the first centuries C.E.', note: 'True, and about exchange, but about a thousand years before the Mongols. Wrong time.' },
+      { letter: 'B', text: 'The spread of gunpowder and gunpowder weapons from China into Southwest Asia and Europe in the 1200s and 1300s', note: 'Right time, right region, and a technology moving along routes the Mongols controlled. This one fits the source and the stem.', best: true },
+      { letter: 'C', text: 'The growth of the Atlantic slave trade in the 1500s and 1600s', note: 'An exchange network, but across the Atlantic, not Eurasia, and long after the Mongol Empire broke apart. Wrong place and time.' },
+      { letter: 'D', text: 'The founding of the Delhi Sultanate in northern India in 1206', note: 'Right era, but it is about building a new state, one the Mongols raided but never conquered, not about exchange along their routes. Wrong process.' }
     ],
     takeaway: 'Three of the four choices are true statements. Each wrong one fails on time, place, or process, which is exactly what the four questions train you to check.'
   },

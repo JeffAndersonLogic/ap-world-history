@@ -690,7 +690,7 @@ window.BEHISTORICAL_TEACHING = {
         },
         {
           "title": "Works",
-          "text": "Because the writer owns a silver mine and is asking the king for more workers, he has every reason to present forced labor as necessary for the empire’s wealth and to leave out what the mita cost the people forced into it. That purpose is itself evidence for my claim: the silver that reached Europe and Asia was produced through coerced Indigenous labor, and the people profiting from it had reasons to play that down."
+          "text": "Because the writer owns a silver mine and is asking the king for more workers, he has strong reasons to present forced labor as necessary for the empire’s wealth and to leave out what the mita cost the people forced into it. That purpose is itself evidence for my claim: much of the silver that reached Europe and Asia was produced through coerced Indigenous labor, and the people profiting from it had reasons to play that down."
         }
       ],
       "footer": "Decide what the weaker one is missing before reading why",

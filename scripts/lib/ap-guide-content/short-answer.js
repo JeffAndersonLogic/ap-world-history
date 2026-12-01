@@ -61,13 +61,13 @@ module.exports = {
         {
           part: '(b) Explain how one piece of historical evidence not in the passage supports the historian’s argument.',
           weak: 'Marco Polo went to China.',
-          strong: 'Marco Polo, a merchant from Venice, traveled across Asia to the court of Kublai Khan in China in the late 1200s. He could make that long journey because the Mongols controlled and protected most of the route, which supports the historian’s claim that Mongol rule made long-distance travel safer.',
+          strong: 'Marco Polo, a merchant from Venice, traveled across Asia to the court of Kublai Khan in China in the late 1200s. He could make that long journey because Mongol rulers controlled most of the lands along his route, which supports the historian’s claim that Mongol rule made long-distance travel safer.',
           why: 'Explain needs the how or why. The weaker one drops a name with no description and never connects it to the argument. The stronger one describes the evidence, then says exactly which part of the claim it supports.'
         },
         {
           part: '(c) Explain one way that historical evidence could be used to challenge the historian’s argument.',
           weak: 'The Mongols were very violent.',
-          strong: 'In 1258 Mongol armies destroyed Baghdad, the Abbasid capital and a leading center of Islamic learning, and killed much of its population. That challenges the argument, because the conquest did not just come before the exchange; in places like Baghdad it wiped out the scholars and libraries that ideas would have traveled from.',
+          strong: 'In 1258 Mongol armies sacked Baghdad, the Abbasid capital and a leading center of Islamic learning, and killed tens of thousands of its people. That challenges the argument, because the conquest did not just come before the exchange; in places like Baghdad it killed scholars and destroyed libraries that ideas would have traveled from.',
           why: 'The passage already admits the conquests were destructive, so repeating that does not challenge anything. The stronger one uses a specific event and explains why it cuts against the claim that the empire became a channel for ideas.'
         }
       ]

@@ -78,7 +78,7 @@ module.exports = {
       parts: [
         {
           weak: 'Document 3 is biased because it was written by a mine owner.',
-          strong: 'Because the writer owns a silver mine and is asking the king for more workers, he has every reason to present forced labor as necessary for the empire’s wealth and to leave out what the mita cost the people forced into it. That purpose is itself evidence for my claim: the silver that reached Europe and Asia was produced through coerced Indigenous labor, and the people profiting from it had reasons to play that down.',
+          strong: 'Because the writer owns a silver mine and is asking the king for more workers, he has strong reasons to present forced labor as necessary for the empire’s wealth and to leave out what the mita cost the people forced into it. That purpose is itself evidence for my claim: much of the silver that reached Europe and Asia was produced through coerced Indigenous labor, and the people profiting from it had reasons to play that down.',
           why: '“Biased” names a problem and stops. The stronger one names the purpose specifically, explains how it shapes what the letter says and leaves out, and ties it back to the argument.'
         }
       ]

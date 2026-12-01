@@ -341,7 +341,7 @@ window.BEHISTORICAL_TEACHING = {
         },
         {
           "title": "B",
-          "text": "The movement of gunpowder weapons from China into Southwest Asia and Europe in the 1200s and 1300s"
+          "text": "The spread of gunpowder and gunpowder weapons from China into Southwest Asia and Europe in the 1200s and 1300s"
         },
         {
           "title": "C",
@@ -349,7 +349,7 @@ window.BEHISTORICAL_TEACHING = {
         },
         {
           "title": "D",
-          "text": "The founding of the Delhi Sultanate in northern India"
+          "text": "The founding of the Delhi Sultanate in northern India in 1206"
         }
       ],
       "footer": "Practice passage written for this guide",
@@ -370,19 +370,19 @@ window.BEHISTORICAL_TEACHING = {
       "cards": [
         {
           "title": "A",
-          "text": "True, and about exchange, but more than a thousand years before the Mongols. Wrong time."
+          "text": "True, and about exchange, but about a thousand years before the Mongols. Wrong time."
         },
         {
           "title": "B · best answer",
-          "text": "Right time, right region, and a technology moving across the empire. This one fits the source and the stem."
+          "text": "Right time, right region, and a technology moving along routes the Mongols controlled. This one fits the source and the stem."
         },
         {
           "title": "C",
-          "text": "An exchange network, but the wrong ocean and centuries later. Wrong place and time."
+          "text": "An exchange network, but across the Atlantic, not Eurasia, and long after the Mongol Empire broke apart. Wrong place and time."
         },
         {
           "title": "D",
-          "text": "Right era, but it is about state building in a region the Mongols did not rule, not exchange across their empire. Wrong process."
+          "text": "Right era, but it is about building a new state, one the Mongols raided but never conquered, not about exchange along their routes. Wrong process."
         }
       ],
       "footer": "Three of the four choices are true statements. Each wrong one fails on time, place, or process, which is exactly what the four questions train you to check.",

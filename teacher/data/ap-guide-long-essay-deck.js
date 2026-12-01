@@ -555,7 +555,7 @@ window.BEHISTORICAL_TEACHING = {
         },
         {
           "title": "Works",
-          "text": "The Ottoman sultans used the devshirme, taking Christian boys from the Balkans, converting them to Islam, and training them as Janissary soldiers or government officials. Because these men owed everything to the sultan rather than to a noble family, they made an army and a bureaucracy loyal to the ruler alone, which is exactly the method my thesis says many empires shared."
+          "text": "The Ottoman sultans used the devshirme, taking Christian boys from the Balkans, converting them to Islam, and training them as Janissary soldiers or government officials. Because these men owed everything to the sultan rather than to a noble family, they were meant to form an army and a bureaucracy loyal to the ruler alone, which is exactly the method my thesis says many empires shared."
         }
       ],
       "footer": "Decide what the weaker one is missing before reading why",
@@ -594,7 +594,7 @@ window.BEHISTORICAL_TEACHING = {
         },
         {
           "title": "Works",
-          "text": "Similar methods did not bring similar results. Akbar’s tolerance, including ending the tax on non-Muslims, helped a Muslim ruling class govern a mostly Hindu population, while the Safavids’ insistence on Shia Islam deepened their rivalry with the Sunni Ottomans. How a ruler used religion mattered as much as whether he used it."
+          "text": "Similar methods did not bring similar results. Akbar’s tolerance, including ending the tax on non-Muslims, helped a Muslim dynasty govern a mostly Hindu population, while the Safavids’ insistence on Shia Islam deepened their rivalry with the Sunni Ottomans. How a ruler used religion mattered as much as whether he used it."
         }
       ],
       "footer": "Decide what the weaker one is missing before reading why",

@@ -60,7 +60,7 @@ module.exports = {
       parts: [
         {
           weak: 'The Ottomans had a strong army.',
-          strong: 'The Ottoman sultans used the devshirme, taking Christian boys from the Balkans, converting them to Islam, and training them as Janissary soldiers or government officials. Because these men owed everything to the sultan rather than to a noble family, they made an army and a bureaucracy loyal to the ruler alone, which is exactly the method my thesis says many empires shared.',
+          strong: 'The Ottoman sultans used the devshirme, taking Christian boys from the Balkans, converting them to Islam, and training them as Janissary soldiers or government officials. Because these men owed everything to the sultan rather than to a noble family, they were meant to form an army and a bureaucracy loyal to the ruler alone, which is exactly the method my thesis says many empires shared.',
           why: 'The weaker one is a vague statement, not evidence. The stronger one describes a specific practice clearly enough that a reader knows exactly what it was, then says how it supports the claim.'
         }
       ]
@@ -71,7 +71,7 @@ module.exports = {
       parts: [
         {
           weak: 'However, not all empires were exactly the same.',
-          strong: 'Similar methods did not bring similar results. Akbar’s tolerance, including ending the tax on non-Muslims, helped a Muslim ruling class govern a mostly Hindu population, while the Safavids’ insistence on Shia Islam deepened their rivalry with the Sunni Ottomans. How a ruler used religion mattered as much as whether he used it.',
+          strong: 'Similar methods did not bring similar results. Akbar’s tolerance, including ending the tax on non-Muslims, helped a Muslim dynasty govern a mostly Hindu population, while the Safavids’ insistence on Shia Islam deepened their rivalry with the Sunni Ottomans. How a ruler used religion mattered as much as whether he used it.',
           why: 'A single “however” sentence is not complexity. The stronger one builds a real qualification into the argument, supports it with evidence from two empires, and says why it matters.'
         }
       ]

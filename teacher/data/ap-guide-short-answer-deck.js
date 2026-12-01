@@ -446,7 +446,7 @@ window.BEHISTORICAL_TEACHING = {
         },
         {
           "title": "Works",
-          "text": "Marco Polo, a merchant from Venice, traveled across Asia to the court of Kublai Khan in China in the late 1200s. He could make that long journey because the Mongols controlled and protected most of the route, which supports the historian’s claim that Mongol rule made long-distance travel safer."
+          "text": "Marco Polo, a merchant from Venice, traveled across Asia to the court of Kublai Khan in China in the late 1200s. He could make that long journey because Mongol rulers controlled most of the lands along his route, which supports the historian’s claim that Mongol rule made long-distance travel safer."
         }
       ],
       "footer": "Decide what the weaker one is missing before reading why",
@@ -471,7 +471,7 @@ window.BEHISTORICAL_TEACHING = {
         },
         {
           "title": "Works",
-          "text": "In 1258 Mongol armies destroyed Baghdad, the Abbasid capital and a leading center of Islamic learning, and killed much of its population. That challenges the argument, because the conquest did not just come before the exchange; in places like Baghdad it wiped out the scholars and libraries that ideas would have traveled from."
+          "text": "In 1258 Mongol armies sacked Baghdad, the Abbasid capital and a leading center of Islamic learning, and killed tens of thousands of its people. That challenges the argument, because the conquest did not just come before the exchange; in places like Baghdad it killed scholars and destroyed libraries that ideas would have traveled from."
         }
       ],
       "footer": "Decide what the weaker one is missing before reading why",
