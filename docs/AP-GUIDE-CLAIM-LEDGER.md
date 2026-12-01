@@ -30,3 +30,28 @@ overclaims in the DBQ sourcing model before students imitate them. No dashes fou
 | A25 | multiple-choice C note | "the wrong ocean": the passage is about overland Eurasia | "across the Atlantic, not Eurasia, and long after the Mongol Empire broke apart" | Fixed as proposed |
 | A26 | multiple-choice D note | "a region the Mongols did not rule": they raided Punjab, sacked Lahore (1241), held lands west of the Indus | "a state the Mongols raided but never conquered" | Fixed as proposed |
 | A27 | multiple-choice D | optional: add the date | "founded in 1206" | Fixed as proposed |
+
+### Round 1, reviewer B: AP rubric fidelity, time plans, readability (2026-12-01)
+
+Judged against the decision rules in `free-response.js`. Each finding was evaluated on its own
+merits before acting; where the proposed rewrite itself overreached, the disposition says so.
+
+| # | Where | Finding | Proposed fix | Status |
+|---|---|---|---|---|
+| B1 | multiple-choice takeaway | "Three of the four choices are true statements": all four are true, B included | "All four choices are true statements." | PENDING |
+| B2 | document-based blurb | "The single largest share of the exam": multiple choice is 40%, the DBQ 25% | "worth more than any other single question" | PENDING |
+| B3 | document-based thesis why; writing-moves complexity step 2 | a qualified thesis alone rarely earns complexity; the rubric needs more than a phrase or reference | why note: the limit is a start, it counts only when explained with evidence; move step: set it up in the thesis, develop it with evidence | PENDING |
+| B4 | document-based thesis strong | one 70-word sentence; its reasons explain why silver moved, not how it transformed the economy | two sentences, reasons about transformation | PENDING |
+| B5 | document-based sourcing | ties the letter to coerced labor, which is not the modeled thesis; "mita" never explained | explain the mita in the prompt; tie the purpose back to the thesis | PENDING |
+| B6 | long-essay evidence | one Ottoman example cannot show a shared method | add Safavid ghulams, or soften and tell students to do it at least twice | PENDING |
+| B7 | long-essay complexity | tolerance and forced Shia Islam are opposite methods, not similar ones; borderline for a reader | rewrite around "same goal, opposite methods" | PENDING |
+| B8 | multiple-choice clock | steps add up to 75 seconds, not about a minute; rereads the source per question against the page's own advice; nothing says to answer every question | per-set and per-question steps; never leave one blank | PENDING |
+| B9 | document-based, long-essay clock | per-step times are suggestions; LEQ "add or sharpen your complex point" invites the tacked-on sentence | say the step times are suggestions; decide the complex point while planning; check it is explained with evidence | PENDING |
+| B10 | long-essay rubric link and move card | "Evidence Beyond the Documents" on a page with no documents | name it "Specific Evidence" on the long essay page | PENDING |
+| B11 | multiple-choice intro | "Most wrong choices are not false": overclaim | "Many wrong choices are not false." | PENDING |
+| B12 | short-answer (c) | population claim | already fixed as A5 | PENDING |
+| B13 | long-essay samplesNote | "with the choice now inside the question" is opaque | "you choose which developments in the prompt to write about" | PENDING |
+| B14 | short-answer clock | for a historian, the date is when they wrote | add it to the first step | PENDING |
+| B-gapA | short-answer | Question 3's non-text source has no routine | one sentence: read title, labels, dates; say what it shows | PENDING |
+| B-gapB | document-based | the two-point document-evidence row has no model | a quote-versus-describe pair on a described document | PENDING |
+| B-gapC | long-essay mistakes | the new introduction is not addressed | do not copy the introduction as contextualization | PENDING |
