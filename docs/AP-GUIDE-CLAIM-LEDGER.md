@@ -93,3 +93,14 @@ KC-5.2.II.A). The details are recorded privately in AndersonLogic-OS, not here.
 | # | Where | Disposition | Status |
 |---|---|---|---|
 | P1 | short-answer passage, multiple-choice worked question | moved to Meiji Japan; rescanned against the private assessments | Fixed |
+
+### Review of the Meiji Japan practice content, reviewer E (2026-12-01)
+
+History clean (telegraph 1869, Tokyo to Yokohama railroad 1872, Iwakura Mission, Tomioka,
+factory sales from the 1880s, hired foreign experts, Buddhism from Korea, British steam mills).
+
+| # | Where | Finding | Proposed fix | Status |
+|---|---|---|---|---|
+| E1 | multiple-choice choice D | Mitsubishi grew on state assets and contracts (it bought the Nagasaki shipyard in 1887), so D can be read as supporting the passage | private growth not seeded by the state: the Osaka Spinning Company (1882) | PENDING |
+| E2 | short-answer (c) strong | repeats the passage's factory sales; Mitsubishi and Mitsui carry the same problem; "ran much of Japan's new industry" overstates | private cotton spinning, the Osaka Spinning Company | PENDING |
+| E3 | short-answer passage | "engine" is an unexplained metaphor for a struggling reader | "the engine, the main driving force," | PENDING |
