@@ -74,7 +74,7 @@ module.exports = {
       parts: [
         {
           weak: 'However, not all empires were exactly the same.',
-          strong: 'Religion shows that the same goal could call for opposite methods. Akbar kept power over a mostly Hindu population by tolerating other faiths, even ending the jizya, the tax on non-Muslims, so that Hindu Rajput nobles served him. The Safavid shahs did the reverse and imposed Shia Islam on Iran, which also strengthened their rule, because it gave their subjects a shared identity against the Sunni Ottomans. The empires were most alike in their goal and least alike in how they reached it.',
+          strong: 'Religion shows that the same goal could call for opposite methods. Akbar kept power over a mostly Hindu population by tolerating other faiths, even ending the jizya, the tax on non-Muslims, and bringing Hindu Rajput nobles into his army and government. The Safavid shahs did the reverse and imposed Shia Islam on Iran, which also strengthened their rule, because it gave their subjects a shared identity against the Sunni Ottomans. The empires shared most of their methods, but on religion the same goal led them to opposite choices.',
           why: 'A single “however” sentence is not complexity. The stronger one explains both a similarity and a difference, supports each with evidence from two empires, and says what the comparison shows. That is a full paragraph of argument, not a phrase.'
         }
       ]

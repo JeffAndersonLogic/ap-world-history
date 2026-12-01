@@ -22,7 +22,7 @@ module.exports = {
   howTo: [
     'Start with the question type you are practicing in class. Each page stands on its own.',
     'The writing moves on these pages are the same ones in your lessons’ Writing Move boxes, word for word.',
-    'Every “how it is read” section shows the College Board’s own rubric wording, with the points each part is worth, so you can plan your time on exam day.'
+    'Every free-response page’s “how it is read” section shows the College Board’s own rubric wording, with the points each part is worth, so you can plan your time on exam day.'
   ],
 
   pages: ['short-answer', 'document-based', 'long-essay', 'multiple-choice'],

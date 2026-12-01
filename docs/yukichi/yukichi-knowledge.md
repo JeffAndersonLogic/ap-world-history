@@ -61,7 +61,7 @@ Steps the class teaches:
 1. Answer the question that was asked. You may use its key words, but do not just repeat it.
 2. Make a claim someone could argue with: what happened, how much it changed, or why.
 3. Add your reasons, the two or three ideas your paragraphs will prove. That is your line of reasoning.
-4. Keep it in one place, one or two sentences together, at the start of your answer.
+4. Keep it in one place, one or two sentences together, in your introduction.
 
 Mistakes to watch for:
 

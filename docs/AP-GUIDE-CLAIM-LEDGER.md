@@ -64,10 +64,10 @@ the College Board's quoted decision rules and stay.
 
 | # | Where | Finding | Proposed fix | Status |
 |---|---|---|---|---|
-| C1 | long-essay complexity | closing line says the methods differed, contradicting the modeled thesis | "The empires shared most of their methods, but on religion the same goal led them to opposite choices." | PENDING |
-| C2 | long-essay complexity | Rajput service came from marriage alliances and mansabdari ranks, not from ending the jizya | "and bringing Hindu Rajput nobles into his army and government" | PENDING |
-| C3 | document-based Document 5 | much of China's late 1500s silver came from Japan; "foreign ships" does not license "American silver" | name the Americas and Manila in the described document | PENDING |
-| C4 | document-based sourcing prompt | the Spanish adapted the mita from the Inca mit'a | "a labor system the Spanish adapted from the Inca" | PENDING |
-| C5 | writing-moves thesis step 4 | "at the start of your answer" conflicts with the clocks (context first); the rubric allows introduction or conclusion | "in your introduction" | PENDING |
-| C6 | short-answer masthead | "3 points" beside the section's weight reads as the whole section | "3 points a question" | PENDING |
-| C7 | hub howTo | says every page shows a rubric; multiple choice has none | "Every free-response page's" | PENDING |
+| C1 | long-essay complexity | closing line says the methods differed, contradicting the modeled thesis | "The empires shared most of their methods, but on religion the same goal led them to opposite choices." | Fixed as proposed |
+| C2 | long-essay complexity | Rajput service came from marriage alliances and mansabdari ranks, not from ending the jizya | "and bringing Hindu Rajput nobles into his army and government" | Fixed as proposed |
+| C3 | document-based Document 5 | much of China's late 1500s silver came from Japan; "foreign ships" does not license "American silver" | name the Americas and Manila in the described document | Fixed: Document 5 now names silver from the Americas traded through Manila; the weak and strong models follow it |
+| C4 | document-based sourcing prompt | the Spanish adapted the mita from the Inca mit'a | "a labor system the Spanish adapted from the Inca" | Fixed as proposed |
+| C5 | writing-moves thesis step 4 | "at the start of your answer" conflicts with the clocks (context first); the rubric allows introduction or conclusion | "in your introduction" | Fixed as proposed |
+| C6 | short-answer masthead | "3 points" beside the section's weight reads as the whole section | "3 points a question" | Fixed as proposed |
+| C7 | hub howTo | says every page shows a rubric; multiple choice has none | "Every free-response page's" | Fixed as proposed |

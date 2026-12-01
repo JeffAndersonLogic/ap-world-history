@@ -371,7 +371,7 @@ window.BEHISTORICAL_TEACHING = {
         },
         {
           "label": "Step 4",
-          "text": "Keep it in one place, one or two sentences together, at the start of your answer."
+          "text": "Keep it in one place, one or two sentences together, in your introduction."
         }
       ],
       "footer": "Both the document-based question and the long essay ask for a thesis.",
@@ -686,7 +686,7 @@ window.BEHISTORICAL_TEACHING = {
       "phase": "model-3",
       "kind": "question",
       "eyebrow": "Weak and strong · Using a document as evidence",
-      "title": "Suppose Document 5 is a report from a Chinese official in the late 1500s, worried that the empire’s taxes are now paid in silver that arrives on foreign ships. (A described document, for practice. No real report is quoted here.)",
+      "title": "Suppose Document 5 is a report from a Chinese official in the late 1500s, worried that the empire’s taxes are now paid in silver that Chinese merchants bring home from Manila, where Spanish ships unload it from the Americas. (A described document, for practice. No real report is quoted here.)",
       "subtitle": "",
       "notes": {
         "keys": [
@@ -704,11 +704,11 @@ window.BEHISTORICAL_TEACHING = {
       "cards": [
         {
           "title": "Falls short",
-          "text": "Document 5 says that silver arrives on foreign ships."
+          "text": "Document 5 says that silver comes from Manila."
         },
         {
           "title": "Works",
-          "text": "In Document 5, a Chinese official worries that the empire now depends on silver brought by foreign ships to pay its taxes. That supports my claim that American silver transformed economies far from the mines, because even China’s own government came to rely on it."
+          "text": "In Document 5, a Chinese official worries that the empire now depends on silver from the Americas, traded through Manila, to pay its taxes. That supports my claim that American silver transformed economies far from the mines, because even China’s own government came to rely on it."
         }
       ],
       "footer": "Decide what the weaker one is missing before reading why",
@@ -725,7 +725,7 @@ window.BEHISTORICAL_TEACHING = {
       "phase": "model-4",
       "kind": "question",
       "eyebrow": "Weak and strong · Sourcing",
-      "title": "Suppose Document 3 is a letter from the owner of a silver mine in Spanish Peru to the king of Spain, asking for more Indigenous laborers under the mita, a Spanish system that forced Indigenous villages to send workers to the mines. (A described document, for practice. No real letter is quoted here.)",
+      "title": "Suppose Document 3 is a letter from the owner of a silver mine in Spanish Peru to the king of Spain, asking for more Indigenous laborers under the mita, a labor system the Spanish adapted from the Inca that forced Indigenous villages to send workers to the mines. (A described document, for practice. No real letter is quoted here.)",
       "subtitle": "",
       "notes": {
         "keys": [

@@ -414,7 +414,7 @@ function renderGuidePage(page, hub, pages) {
     `      <li><a href="#${id}"><span class="n">${String(i + 1).padStart(2, '0')}</span>${esc(label)}</a></li>\n`
   ).join('');
   const body = sections.map(([, , fn], i) => fn(page, String(i + 1).padStart(2, '0'), hub)).join('');
-  const meta = [part.weighting + ' of the exam', part.timing, total ? `${total} points` : `${part.questions} questions`]
+  const meta = [part.weighting + ' of the exam', part.timing, total ? `${total} points${page.id === 'short-answer' ? ' a question' : ''}` : `${part.questions} questions`]
     .map(m => `      <span>${esc(m)}</span>\n`).join('');
 
   return (

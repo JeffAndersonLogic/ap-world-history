@@ -28,7 +28,7 @@ window.BEHISTORICAL_WRITING_MOVES = {
       "Answer the question that was asked. You may use its key words, but do not just repeat it.",
       "Make a claim someone could argue with: what happened, how much it changed, or why.",
       "Add your reasons, the two or three ideas your paragraphs will prove. That is your line of reasoning.",
-      "Keep it in one place, one or two sentences together, at the start of your answer."
+      "Keep it in one place, one or two sentences together, in your introduction."
     ],
     "avoid": [
       "Repeating the question: “The Silk Roads affected Eurasia in many ways.”",
