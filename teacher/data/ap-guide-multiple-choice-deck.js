@@ -315,7 +315,7 @@ window.BEHISTORICAL_TEACHING = {
       "kind": "question",
       "eyebrow": "Worked question · MCQ",
       "title": "Read the source first",
-      "subtitle": "Japan’s rapid industrialization after 1868 was not simply the work of private businesses. The new Meiji government built the country’s first railroads and telegraph lines, sent officials abroad to study Western factories, schools, and armies, and opened state-run model factories, such as a silk mill at Tomioka, before selling many of them to private owners. A government determined to resist Western pressure made itself the engine of Japan’s industrial growth.",
+      "subtitle": "Japan’s rapid industrialization after 1868 was not simply the work of private businesses. The new Meiji government built the country’s first railroads and telegraph lines, sent officials abroad to study Western factories, schools, and armies, and opened state-run model factories, such as a silk mill at Tomioka, before selling many of them to private owners. A government determined to resist Western pressure made itself the engine, the main driving force, of Japan’s industrial growth.",
       "footer": "Practice passage written for this guide",
       "notes": {
         "keys": [
@@ -345,7 +345,7 @@ window.BEHISTORICAL_TEACHING = {
         },
         {
           "title": "D",
-          "text": "The growth of private Japanese companies such as Mitsubishi after the government sold many of its factories in the 1880s"
+          "text": "The growth of privately founded cotton-spinning companies, such as the Osaka Spinning Company (1882), into one of Japan’s leading industries by the 1890s"
         }
       ],
       "footer": "Practice passage written for this guide",
@@ -378,7 +378,7 @@ window.BEHISTORICAL_TEACHING = {
         },
         {
           "title": "D",
-          "text": "Right time and place, but it points to private business, so it weakens the argument instead of supporting it. Wrong for this stem."
+          "text": "Right time and place, but it shows private investors, not the government, building a leading industry, so it cuts against the argument instead of supporting it. Wrong for this stem."
         }
       ],
       "footer": "All four choices are true statements. Each wrong one fails on time, place, process, or what it shows, which is exactly what the four questions train you to check.",

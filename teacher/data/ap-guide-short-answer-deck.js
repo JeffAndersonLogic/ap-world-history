@@ -400,7 +400,7 @@ window.BEHISTORICAL_TEACHING = {
       "kind": "question",
       "eyebrow": "Weak and strong · A historian’s argument",
       "title": "Practice passage, written for this guide (not by a real historian):",
-      "subtitle": "Japan’s rapid industrialization after 1868 was not simply the work of private businesses. The new Meiji government built the country’s first railroads and telegraph lines, sent officials abroad to study Western factories, schools, and armies, and opened state-run model factories, such as a silk mill at Tomioka, before selling many of them to private owners. A government determined to resist Western pressure made itself the engine of Japan’s industrial growth.",
+      "subtitle": "Japan’s rapid industrialization after 1868 was not simply the work of private businesses. The new Meiji government built the country’s first railroads and telegraph lines, sent officials abroad to study Western factories, schools, and armies, and opened state-run model factories, such as a silk mill at Tomioka, before selling many of them to private owners. A government determined to resist Western pressure made itself the engine, the main driving force, of Japan’s industrial growth.",
       "notes": {
         "keys": [
           "Practice prompt, never graded",
@@ -471,7 +471,7 @@ window.BEHISTORICAL_TEACHING = {
         },
         {
           "title": "Works",
-          "text": "In the 1880s the Meiji government sold many of its factories, and private family companies such as Mitsubishi and Mitsui grew into the giant businesses that ran much of Japan’s new industry. That challenges the argument, because it suggests private companies, not the government, carried out much of the growth once the government stepped back."
+          "text": "Japan’s biggest new industries, cotton spinning and silk reeling, were built mostly by private owners. Private investors founded the Osaka Spinning Company in 1882, and its large steam-powered mill succeeded where small government-backed spinning mills had struggled. That challenges the argument, because it suggests private businesses, not the government, drove much of Japan’s industrial growth."
         }
       ],
       "footer": "Decide what the weaker one is missing before reading why",

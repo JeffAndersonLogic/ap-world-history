@@ -101,6 +101,6 @@ factory sales from the 1880s, hired foreign experts, Buddhism from Korea, Britis
 
 | # | Where | Finding | Proposed fix | Status |
 |---|---|---|---|---|
-| E1 | multiple-choice choice D | Mitsubishi grew on state assets and contracts (it bought the Nagasaki shipyard in 1887), so D can be read as supporting the passage | private growth not seeded by the state: the Osaka Spinning Company (1882) | PENDING |
-| E2 | short-answer (c) strong | repeats the passage's factory sales; Mitsubishi and Mitsui carry the same problem; "ran much of Japan's new industry" overstates | private cotton spinning, the Osaka Spinning Company | PENDING |
-| E3 | short-answer passage | "engine" is an unexplained metaphor for a struggling reader | "the engine, the main driving force," | PENDING |
+| E1 | multiple-choice choice D | Mitsubishi grew on state assets and contracts (it bought the Nagasaki shipyard in 1887), so D can be read as supporting the passage | private growth not seeded by the state: the Osaka Spinning Company (1882) | Fixed as proposed |
+| E2 | short-answer (c) strong | repeats the passage's factory sales; Mitsubishi and Mitsui carry the same problem; "ran much of Japan's new industry" overstates | private cotton spinning, the Osaka Spinning Company | Fixed as proposed |
+| E3 | short-answer passage | "engine" is an unexplained metaphor for a struggling reader | "the engine, the main driving force," | Fixed as proposed |
