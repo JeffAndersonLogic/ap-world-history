@@ -71,3 +71,13 @@ the College Board's quoted decision rules and stay.
 | C5 | writing-moves thesis step 4 | "at the start of your answer" conflicts with the clocks (context first); the rubric allows introduction or conclusion | "in your introduction" | Fixed as proposed |
 | C6 | short-answer masthead | "3 points" beside the section's weight reads as the whole section | "3 points a question" | Fixed as proposed |
 | C7 | hub howTo | says every page shows a rubric; multiple choice has none | "Every free-response page's" | Fixed as proposed |
+
+### Round 3, reviewer D: fresh combined review (2026-12-01)
+
+No must-fix. History, rubric fit, May 2027 format and the free-response time plans all clean.
+This is the third round, the limit of the loop; both findings are fixed below.
+
+| # | Where | Finding | Proposed fix | Status |
+|---|---|---|---|---|
+| D1 | multiple-choice clock | 1 min a set plus 45 sec a question comes to 55 to 59 minutes for 14 to 18 sets, over the 55 allowed | 40 sec a question (51 to 55 minutes) | PENDING |
+| D2 | writing-moves contextualization avoid[2] | states a DBQ-only rule (p. 219) as if general, and brings back "evidence beyond the documents" on the long essay page | prefix "In a document-based answer," | PENDING |
