@@ -372,7 +372,7 @@ window.BEHISTORICAL_TEACHING = {
       "cards": [
         {
           "title": "2 min",
-          "text": "Read the source line first: who made it, when, and where. Then read the source and all three parts before you write anything."
+          "text": "Read the source line first: who made it, when, and where. For a historian, the date is when they wrote, not when the history happened. Then read the source and all three parts before you write anything."
         },
         {
           "title": "1 min",

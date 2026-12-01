@@ -30,7 +30,8 @@ module.exports = {
 
   intro: [
     'Each short-answer question gives you a source and three parts, (a), (b) and (c). Every part has its own verb, and a reader checks each part separately. A strong answer to one part cannot rescue a missing answer to another, and a weak part does not cost you the others.',
-    'That makes this the most coachable section of the exam. You do not need an essay. You need three direct answers per question, each built around its verb and backed by one specific piece of evidence.'
+    'That makes this the most coachable section of the exam. You do not need an essay. You need three direct answers per question, each built around its verb and backed by one specific piece of evidence.',
+    'Question 3 gives you a picture, a map, or a chart instead of writing. Read its title, labels, and dates first, and say what it shows changing or what it argues before you answer the parts.'
   ],
 
   moves: ['saq', 'secondary-source'],
@@ -39,7 +40,7 @@ module.exports = {
     total: '40 minutes for all three questions',
     note: 'About 13 minutes a question. Watch the clock at each question, not just at the end.',
     steps: [
-      { time: '2 min', text: 'Read the source line first: who made it, when, and where. Then read the source and all three parts before you write anything.' },
+      { time: '2 min', text: 'Read the source line first: who made it, when, and where. For a historian, the date is when they wrote, not when the history happened. Then read the source and all three parts before you write anything.' },
       { time: '1 min', text: 'Circle the verb in each part (identify, describe, explain) and underline any limit, such as “one,” a date range, or “other than the one in the passage.”' },
       { time: '9 min', text: 'Write (a), (b) and (c) as three separate, labeled answers. Answer in your first sentence, add one specific piece of evidence, and for an explain part add the “because” sentence.' },
       { time: '1 min', text: 'Reread each part against its verb. Did a describe part give details? Did an explain part say how or why?' }

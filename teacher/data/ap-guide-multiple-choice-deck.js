@@ -290,20 +290,16 @@ window.BEHISTORICAL_TEACHING = {
       "title": "On the clock: 55 minutes for 55 questions",
       "cards": [
         {
-          "title": "30 sec",
-          "text": "Read the source line, then the source, and ask the four questions above."
+          "title": "1 min a set",
+          "text": "Read the source line and the source once, well, asking the four questions above. Do not reread it for every question."
         },
         {
-          "title": "15 sec",
-          "text": "Read the question stem and predict the kind of answer before you look at the choices."
-        },
-        {
-          "title": "30 sec",
-          "text": "Cross out choices from the wrong time, the wrong place, or the wrong process. Choose the one that fits both the source and the stem."
+          "title": "45 sec a question",
+          "text": "Read the stem and predict the kind of answer. Cross out choices from the wrong time, the wrong place, or the wrong process, then choose the one that fits both the source and the stem."
         },
         {
           "title": "Stuck?",
-          "text": "Choose your best remaining option, mark the question, and move on. Come back if time is left."
+          "text": "Never leave a question blank. Choose your best remaining option, mark it, and move on. Come back if time is left."
         }
       ],
       "footer": "About a minute a question, and about four minutes a set. Do not let one hard question take three.",
@@ -385,13 +381,13 @@ window.BEHISTORICAL_TEACHING = {
           "text": "Right era, but it is about building a new state, one the Mongols raided but never conquered, not about exchange along their routes. Wrong process."
         }
       ],
-      "footer": "Three of the four choices are true statements. Each wrong one fails on time, place, or process, which is exactly what the four questions train you to check.",
+      "footer": "All four choices are true statements. Each wrong one fails on time, place, or process, which is exactly what the four questions train you to check.",
       "notes": {
         "keys": [
           "Three of four are true",
           "Each fails on time, place, or process"
         ],
-        "story": "Three of the four choices are true statements. Each wrong one fails on time, place, or process, which is exactly what the four questions train you to check."
+        "story": "All four choices are true statements. Each wrong one fails on time, place, or process, which is exactly what the four questions train you to check."
       }
     },
     {

@@ -81,10 +81,10 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       "id": "move-evidence-beyond",
-      "label": "Evidence Beyond the Documents",
+      "label": "Specific Evidence",
       "range": "8:00-10:00",
       "minutes": 2,
-      "teacher": "Evidence Beyond the Documents",
+      "teacher": "Specific Evidence",
       "students": "Walk the steps.",
       "slide": 7
     },
@@ -372,7 +372,7 @@ window.BEHISTORICAL_TEACHING = {
       "phase": "move-evidence-beyond",
       "kind": "process",
       "eyebrow": "The moves · 3 of 5",
-      "title": "Evidence Beyond the Documents",
+      "title": "Specific Evidence",
       "subtitle": "Evidence is a specific historical example: a person, event, law, place, or number, described clearly enough that a reader knows exactly what you mean, and used to support your argument. In a document-based answer, you also bring in at least one piece the documents do not contain.",
       "steps": [
         {
@@ -391,7 +391,7 @@ window.BEHISTORICAL_TEACHING = {
       "footer": "The long essay is built on evidence you bring. The document-based question asks for at least one piece beyond the documents.",
       "notes": {
         "keys": [
-          "Evidence Beyond the Documents: 3 steps",
+          "Specific Evidence: 3 steps",
           "Same words as the Writing Move box"
         ],
         "avoid": "A name dropped with no description. Evidence from the wrong time period or place for the question. In a document-based answer, reusing your contextualization as your outside evidence."
@@ -439,7 +439,7 @@ window.BEHISTORICAL_TEACHING = {
         },
         {
           "label": "Step 2",
-          "text": "Build it into your thesis or a full paragraph."
+          "text": "Set it up in your thesis, then develop it with evidence in a full paragraph or across the essay."
         },
         {
           "label": "Step 3",
@@ -467,7 +467,7 @@ window.BEHISTORICAL_TEACHING = {
         },
         {
           "title": "4 min",
-          "text": "List every specific piece of evidence you know for the prompt. Keep the strongest three or four and decide what each one proves. That is your line of reasoning."
+          "text": "List every specific piece of evidence you know for the prompt. Keep the strongest three or four and decide what each one proves. That is your line of reasoning. Decide your complex point now, too."
         },
         {
           "title": "6 min",
@@ -479,10 +479,10 @@ window.BEHISTORICAL_TEACHING = {
         },
         {
           "title": "5 min",
-          "text": "Add or sharpen your complex point, then check the thesis still matches the paragraphs."
+          "text": "Check that your thesis matches your paragraphs and that your complex point is explained with evidence, not added as one sentence."
         }
       ],
-      "footer": "Start writing by minute 8. A plan is worth having only if it leaves time to write.",
+      "footer": "The step times are suggestions. Start writing by minute 8: a plan is worth having only if it leaves time to write.",
       "notes": {
         "keys": [
           "40 minutes",
@@ -555,7 +555,7 @@ window.BEHISTORICAL_TEACHING = {
         },
         {
           "title": "Works",
-          "text": "The Ottoman sultans used the devshirme, taking Christian boys from the Balkans, converting them to Islam, and training them as Janissary soldiers or government officials. Because these men owed everything to the sultan rather than to a noble family, they were meant to form an army and a bureaucracy loyal to the ruler alone, which is exactly the method my thesis says many empires shared."
+          "text": "The Ottoman sultans used the devshirme, taking Christian boys from the Balkans, converting them to Islam, and training them as Janissary soldiers or government officials. Because these men owed everything to the sultan rather than to a noble family, they were meant to form an army and a bureaucracy loyal to the ruler alone, one example of the method my thesis says many empires shared."
         }
       ],
       "footer": "Decide what the weaker one is missing before reading why",
@@ -564,7 +564,7 @@ window.BEHISTORICAL_TEACHING = {
           "Students judge before you explain",
           "Then read the Why"
         ],
-        "story": "The weaker one is a vague statement, not evidence. The stronger one describes a specific practice clearly enough that a reader knows exactly what it was, then says how it supports the claim.",
+        "story": "The weaker one is a vague statement, not evidence. The stronger one describes a specific practice clearly enough that a reader knows exactly what it was, then says how it supports the claim. One example cannot prove a method was shared, so the essay needs at least one more from another empire: the rubric asks for at least two pieces of evidence.",
         "ask": "What is the weaker answer missing?"
       }
     },
@@ -594,7 +594,7 @@ window.BEHISTORICAL_TEACHING = {
         },
         {
           "title": "Works",
-          "text": "Similar methods did not bring similar results. Akbar’s tolerance, including ending the tax on non-Muslims, helped a Muslim dynasty govern a mostly Hindu population, while the Safavids’ insistence on Shia Islam deepened their rivalry with the Sunni Ottomans. How a ruler used religion mattered as much as whether he used it."
+          "text": "Religion shows that the same goal could call for opposite methods. Akbar kept power over a mostly Hindu population by tolerating other faiths, even ending the jizya, the tax on non-Muslims, so that Hindu Rajput nobles served him. The Safavid shahs did the reverse and imposed Shia Islam on Iran, which also strengthened their rule, because it gave their subjects a shared identity against the Sunni Ottomans. The empires were most alike in their goal and least alike in how they reached it."
         }
       ],
       "footer": "Decide what the weaker one is missing before reading why",
@@ -603,7 +603,7 @@ window.BEHISTORICAL_TEACHING = {
           "Students judge before you explain",
           "Then read the Why"
         ],
-        "story": "A single “however” sentence is not complexity. The stronger one builds a real qualification into the argument, supports it with evidence from two empires, and says why it matters.",
+        "story": "A single “however” sentence is not complexity. The stronger one explains both a similarity and a difference, supports each with evidence from two empires, and says what the comparison shows. That is a full paragraph of argument, not a phrase.",
         "ask": "What is the weaker answer missing?"
       }
     },
@@ -628,6 +628,10 @@ window.BEHISTORICAL_TEACHING = {
         {
           "title": "Mistake 4",
           "text": "Ignoring the reasoning in the prompt. A comparison prompt needs both cases."
+        },
+        {
+          "title": "Mistake 5",
+          "text": "Copying the prompt’s introduction as your contextualization. Use it as a hint, then describe the broader context in your own words, with details it does not give."
         }
       ],
       "notes": {

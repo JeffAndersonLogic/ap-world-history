@@ -191,7 +191,7 @@ const MOVES = [
     what: 'Complex understanding means your argument goes beyond one simple answer. You explain more than one side of the history: both causes and effects, both similarities and differences, both changes and continuities, more than one perspective, or a connection to another time or place. It has to be part of your argument, not one tacked-on sentence.',
     steps: [
       'Pick one route: both sides (cause and effect, change and continuity), several perspectives, or a connection across time or place.',
-      'Build it into your thesis or a full paragraph.',
+      'Set it up in your thesis, then develop it with evidence in a full paragraph or across the essay.',
       'Support it with evidence, and explain why it matters to your answer.'
     ],
     avoid: [

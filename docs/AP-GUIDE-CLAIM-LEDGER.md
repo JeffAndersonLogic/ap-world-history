@@ -38,20 +38,20 @@ merits before acting; where the proposed rewrite itself overreached, the disposi
 
 | # | Where | Finding | Proposed fix | Status |
 |---|---|---|---|---|
-| B1 | multiple-choice takeaway | "Three of the four choices are true statements": all four are true, B included | "All four choices are true statements." | PENDING |
-| B2 | document-based blurb | "The single largest share of the exam": multiple choice is 40%, the DBQ 25% | "worth more than any other single question" | PENDING |
-| B3 | document-based thesis why; writing-moves complexity step 2 | a qualified thesis alone rarely earns complexity; the rubric needs more than a phrase or reference | why note: the limit is a start, it counts only when explained with evidence; move step: set it up in the thesis, develop it with evidence | PENDING |
-| B4 | document-based thesis strong | one 70-word sentence; its reasons explain why silver moved, not how it transformed the economy | two sentences, reasons about transformation | PENDING |
-| B5 | document-based sourcing | ties the letter to coerced labor, which is not the modeled thesis; "mita" never explained | explain the mita in the prompt; tie the purpose back to the thesis | PENDING |
-| B6 | long-essay evidence | one Ottoman example cannot show a shared method | add Safavid ghulams, or soften and tell students to do it at least twice | PENDING |
-| B7 | long-essay complexity | tolerance and forced Shia Islam are opposite methods, not similar ones; borderline for a reader | rewrite around "same goal, opposite methods" | PENDING |
-| B8 | multiple-choice clock | steps add up to 75 seconds, not about a minute; rereads the source per question against the page's own advice; nothing says to answer every question | per-set and per-question steps; never leave one blank | PENDING |
-| B9 | document-based, long-essay clock | per-step times are suggestions; LEQ "add or sharpen your complex point" invites the tacked-on sentence | say the step times are suggestions; decide the complex point while planning; check it is explained with evidence | PENDING |
-| B10 | long-essay rubric link and move card | "Evidence Beyond the Documents" on a page with no documents | name it "Specific Evidence" on the long essay page | PENDING |
-| B11 | multiple-choice intro | "Most wrong choices are not false": overclaim | "Many wrong choices are not false." | PENDING |
-| B12 | short-answer (c) | population claim | already fixed as A5 | PENDING |
-| B13 | long-essay samplesNote | "with the choice now inside the question" is opaque | "you choose which developments in the prompt to write about" | PENDING |
-| B14 | short-answer clock | for a historian, the date is when they wrote | add it to the first step | PENDING |
-| B-gapA | short-answer | Question 3's non-text source has no routine | one sentence: read title, labels, dates; say what it shows | PENDING |
-| B-gapB | document-based | the two-point document-evidence row has no model | a quote-versus-describe pair on a described document | PENDING |
-| B-gapC | long-essay mistakes | the new introduction is not addressed | do not copy the introduction as contextualization | PENDING |
+| B1 | multiple-choice takeaway | "Three of the four choices are true statements": all four are true, B included | "All four choices are true statements." | Fixed as proposed |
+| B2 | document-based blurb | "The single largest share of the exam": multiple choice is 40%, the DBQ 25% | "worth more than any other single question" | Fixed as proposed |
+| B3 | document-based thesis why; writing-moves complexity step 2 | a qualified thesis alone rarely earns complexity; the rubric needs more than a phrase or reference | why note: the limit is a start, it counts only when explained with evidence; move step: set it up in the thesis, develop it with evidence | Fixed: why note rewritten; the shared complexity move now reads "Set it up in your thesis, then develop it with evidence in a full paragraph or across the essay." Rebuilt the lesson data and Yukichi files; no taught lesson uses this move yet |
+| B4 | document-based thesis strong | one 70-word sentence; its reasons explain why silver moved, not how it transformed the economy | two sentences, reasons about transformation | Fixed in two sentences with reasons about transformation. The reviewer's own rewrite ("first currency traded on every inhabited continent", Spain building the Manila route) was not used: both overclaim |
+| B5 | document-based sourcing | ties the letter to coerced labor, which is not the modeled thesis; "mita" never explained | explain the mita in the prompt; tie the purpose back to the thesis | Fixed as proposed: the mita explained in the prompt; the purpose now tied to the modeled thesis |
+| B6 | long-essay evidence | one Ottoman example cannot show a shared method | add Safavid ghulams, or soften and tell students to do it at least twice | Fixed without new claims: "one example of the method", and the why note asks for a second example from another empire |
+| B7 | long-essay complexity | tolerance and forced Shia Islam are opposite methods, not similar ones; borderline for a reader | rewrite around "same goal, opposite methods" | Fixed as proposed, with the jizya named |
+| B8 | multiple-choice clock | steps add up to 75 seconds, not about a minute; rereads the source per question against the page's own advice; nothing says to answer every question | per-set and per-question steps; never leave one blank | Fixed: one minute a set, 45 seconds a question, never leave one blank. "A wrong answer costs nothing" not used: scoring of wrong answers is not in the CED file |
+| B9 | document-based, long-essay clock | per-step times are suggestions; LEQ "add or sharpen your complex point" invites the tacked-on sentence | say the step times are suggestions; decide the complex point while planning; check it is explained with evidence | Fixed: step times called suggestions, complex point decided while planning and checked at the end. The reviewer's "one shared 100-minute section" not stated: the CED gives per-question times |
+| B10 | long-essay rubric link and move card | "Evidence Beyond the Documents" on a page with no documents | name it "Specific Evidence" on the long essay page | Fixed: page-level moveNames renames the heading and link on the long essay page only; the move text is unchanged |
+| B11 | multiple-choice intro | "Most wrong choices are not false": overclaim | "Many wrong choices are not false." | Fixed as proposed |
+| B12 | short-answer (c) | population claim | already fixed as A5 | Already fixed as A5 |
+| B13 | long-essay samplesNote | "with the choice now inside the question" is opaque | "you choose which developments in the prompt to write about" | Fixed as proposed |
+| B14 | short-answer clock | for a historian, the date is when they wrote | add it to the first step | Fixed as proposed |
+| B-gapA | short-answer | Question 3's non-text source has no routine | one sentence: read title, labels, dates; say what it shows | Fixed: third intro paragraph on the short-answer page |
+| B-gapB | document-based | the two-point document-evidence row has no model | a quote-versus-describe pair on a described document | Fixed: a fourth DBQ model, quote versus describe, on a described (not quoted) document |
+| B-gapC | long-essay mistakes | the new introduction is not addressed | do not copy the introduction as contextualization | Fixed as proposed |

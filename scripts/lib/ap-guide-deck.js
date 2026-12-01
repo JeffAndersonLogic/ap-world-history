@@ -19,7 +19,7 @@ const fs = require('fs');
 const path = require('path');
 const CED = require('./ced-source/free-response');
 const { byId: MOVES } = require('./writing-moves');
-const { totalPoints, overviewPart, shownSkillText, exampleSource } = require('./ap-guide-page');
+const { totalPoints, overviewPart, shownSkillText, exampleSource, moveName } = require('./ap-guide-page');
 
 const SHELL = fs.readFileSync(path.join(__dirname, 'ap-guide-deck-shell.html'), 'utf8');
 
@@ -110,16 +110,17 @@ function slidesFor(page) {
 
   (page.moves || []).forEach((id, n, all) => {
     const m = MOVES[id];
+    const name = moveName(page, m);
     add({
       phase: `move-${id}`, kind: 'process', eyebrow: `The moves · ${n + 1} of ${all.length}`,
-      title: m.name, subtitle: strip(m.what),
+      title: name, subtitle: strip(m.what),
       steps: m.steps.slice(0, 4).map((s, k) => ({ label: `Step ${k + 1}`, text: strip(s) })),
       footer: strip(m.onTheExam),
       notes: {
-        keys: [`${m.name}: ${m.steps.length} steps`, 'Same words as the Writing Move box'],
+        keys: [`${name}: ${m.steps.length} steps`, 'Same words as the Writing Move box'],
         avoid: m.avoid.map(strip).join(' ')
       }
-    }, 2, m.name, 'Walk the steps.');
+    }, 2, name, 'Walk the steps.');
   });
 
   add({

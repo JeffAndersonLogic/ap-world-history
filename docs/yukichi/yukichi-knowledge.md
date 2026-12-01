@@ -256,7 +256,7 @@ Complex understanding means your argument goes beyond one simple answer. You exp
 Steps the class teaches:
 
 1. Pick one route: both sides (cause and effect, change and continuity), several perspectives, or a connection across time or place.
-2. Build it into your thesis or a full paragraph.
+2. Set it up in your thesis, then develop it with evidence in a full paragraph or across the essay.
 3. Support it with evidence, and explain why it matters to your answer.
 
 Mistakes to watch for:

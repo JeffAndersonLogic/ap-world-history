@@ -67,6 +67,13 @@ function movesForRow(page, row) {
   return page.moves.map(id => MOVES[id]).filter(m => m && m.ced.rows.includes(key));
 }
 
+/** A move's heading on this page. A page may rename a move's heading (the long
+ *  essay calls "Evidence Beyond the Documents" "Specific Evidence", having no
+ *  documents) but never its text. */
+function moveName(page, m) {
+  return (page.moveNames && page.moveNames[m.id]) || m.name;
+}
+
 function pointsLabel(n) {
   return n === 1 ? '1 point' : `up to ${n} points`;
 }
@@ -147,7 +154,7 @@ function renderRubric(page, num) {
   const total = totalPoints(page);
   const body = rows.map(row => {
     const moves = movesForRow(page, row)
-      .map(m => `<a href="#move-${esc(m.id)}">${esc(m.name)}</a>`).join(', ');
+      .map(m => `<a href="#move-${esc(m.id)}">${esc(moveName(page, m))}</a>`).join(', ');
     return (
       `      <div class="ag-row">\n` +
       `        <div class="ag-row-head"><span class="ag-row-cat">${esc(row.category)}</span><span class="ag-pts">${esc(pointsLabel(row.points))}</span></div>\n` +
@@ -229,7 +236,7 @@ function renderMoves(page, num) {
     if (!m) throw new Error(`${page.id}: no writing move "${id}"`);
     return (
       `    <article class="ag-move" id="move-${esc(m.id)}">\n` +
-      `      <h3>${esc(m.name)}</h3>\n` +
+      `      <h3>${esc(moveName(page, m))}</h3>\n` +
       `      <p>${m.what}</p>\n` +
       `      <div class="ag-move-cols">\n` +
       `        <div><b>Do this</b><ol>\n${m.steps.map(s => `          <li>${s}</li>\n`).join('')}        </ol></div>\n` +
@@ -491,4 +498,4 @@ function renderGuideHub(hub, pages) {
 
 function basename(p) { return String(p).split('/').pop(); }
 
-module.exports = { renderGuidePage, renderGuideHub, totalPoints, movesForRow, overviewPart, shownSkillText, exampleSource };
+module.exports = { moveName, renderGuidePage, renderGuideHub, totalPoints, movesForRow, overviewPart, shownSkillText, exampleSource };

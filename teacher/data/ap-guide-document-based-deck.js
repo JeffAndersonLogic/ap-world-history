@@ -4,7 +4,7 @@
 window.BEHISTORICAL_TEACHING = {
   "meta": {
     "topic": "AP Guide: DBQ",
-    "minutes": 30,
+    "minutes": 33,
     "title": "The Document-Based Question",
     "subtitle": "Seven documents, one argument. The documents are your evidence, not your outline: you decide what you are proving, then make them prove it.",
     "essentialQuestion": "Seven documents, one argument. The documents are your evidence, not your outline: you decide what you are proving, then make them prove it.",
@@ -171,39 +171,57 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       "id": "model-3",
-      "label": "Sourcing",
+      "label": "Using a document as evidence",
       "range": "25:30-26:30",
       "minutes": 1,
-      "teacher": "Sourcing",
+      "teacher": "Using a document as evidence",
       "students": "Read the prompt.",
       "slide": 17
     },
     {
       "id": "model-3-1",
-      "label": "Sourcing",
+      "label": "Using a document as evidence",
       "range": "26:30-28:30",
       "minutes": 2,
-      "teacher": "Sourcing",
+      "teacher": "Using a document as evidence",
       "students": "Judge weak against strong.",
       "slide": 18
     },
     {
+      "id": "model-4",
+      "label": "Sourcing",
+      "range": "28:30-29:30",
+      "minutes": 1,
+      "teacher": "Sourcing",
+      "students": "Read the prompt.",
+      "slide": 19
+    },
+    {
+      "id": "model-4-1",
+      "label": "Sourcing",
+      "range": "29:30-31:30",
+      "minutes": 2,
+      "teacher": "Sourcing",
+      "students": "Judge weak against strong.",
+      "slide": 20
+    },
+    {
       "id": "mistakes",
       "label": "Mistakes to avoid.",
-      "range": "28:30-29:30",
+      "range": "31:30-32:30",
       "minutes": 1,
       "teacher": "Mistakes to avoid.",
       "students": "Pick their own.",
-      "slide": 19
+      "slide": 21
     },
     {
       "id": "close",
       "label": "Hand off to the guide.",
-      "range": "29:30-30:00",
+      "range": "32:30-33:00",
       "minutes": 0.5,
       "teacher": "Hand off to the guide.",
       "students": "Open the guide.",
-      "slide": 20
+      "slide": 22
     }
   ],
   "quickLaunch": [
@@ -531,7 +549,7 @@ window.BEHISTORICAL_TEACHING = {
         },
         {
           "label": "Step 2",
-          "text": "Build it into your thesis or a full paragraph."
+          "text": "Set it up in your thesis, then develop it with evidence in a full paragraph or across the essay."
         },
         {
           "label": "Step 3",
@@ -578,7 +596,7 @@ window.BEHISTORICAL_TEACHING = {
           "text": "Check: four or more documents used, two sourced, one piece of outside evidence, and a thesis that still matches what your paragraphs proved."
         }
       ],
-      "footer": "The reading period is for planning. A plan written then saves more time than it costs.",
+      "footer": "The reading period is for planning. A plan written then saves more time than it costs. The step times are suggestions; the total is the College Board’s.",
       "notes": {
         "keys": [
           "60 minutes",
@@ -612,7 +630,7 @@ window.BEHISTORICAL_TEACHING = {
         },
         {
           "title": "Works",
-          "text": "Silver from the Americas transformed the global economy to a great extent, because mines such as Potosí produced enough silver for it to become a currency of trade across Europe, Asia, and the Americas, and because Ming China’s demand for silver pulled it across both the Atlantic and the Pacific; however, much of what was bought with that silver was still Asian goods, so older Asian centers of production stayed at the heart of the trade."
+          "text": "Silver from the Americas transformed the global economy to a great extent, because it gave merchants in the Americas, Europe, and Asia one currency they all accepted, and because China’s demand for it tied those three regions into a single trade that crossed both the Atlantic and the Pacific. However, the silver mostly paid for Asian goods, so older Asian centers of production stayed at the heart of the trade."
         }
       ],
       "footer": "Decide what the weaker one is missing before reading why",
@@ -621,7 +639,7 @@ window.BEHISTORICAL_TEACHING = {
           "Students judge before you explain",
           "Then read the Why"
         ],
-        "story": "The weaker one repeats the prompt. The stronger one answers “to what extent” (to a great extent), gives two reasons a reader can follow through the essay, and already qualifies its own claim, which sets up a complex argument from the first sentence.",
+        "story": "The weaker one repeats the prompt. The stronger one answers “to what extent” (to a great extent) and gives two reasons a reader can follow through the essay. Its last sentence admits a limit to the claim. That limit is a start toward complex understanding, but it only counts if the essay explains it with evidence.",
         "ask": "What is the weaker answer missing?"
       }
     },
@@ -667,8 +685,8 @@ window.BEHISTORICAL_TEACHING = {
     {
       "phase": "model-3",
       "kind": "question",
-      "eyebrow": "Weak and strong · Sourcing",
-      "title": "Suppose Document 3 is a letter from the owner of a silver mine in Spanish Peru to the king of Spain, asking for more Indigenous laborers under the mita system. (A described document, for practice. No real letter is quoted here.)",
+      "eyebrow": "Weak and strong · Using a document as evidence",
+      "title": "Suppose Document 5 is a report from a Chinese official in the late 1500s, worried that the empire’s taxes are now paid in silver that arrives on foreign ships. (A described document, for practice. No real report is quoted here.)",
       "subtitle": "",
       "notes": {
         "keys": [
@@ -681,6 +699,45 @@ window.BEHISTORICAL_TEACHING = {
     {
       "phase": "model-3-1",
       "kind": "grid",
+      "eyebrow": "Weak and strong · Using a document as evidence",
+      "title": "Using a document as evidence",
+      "cards": [
+        {
+          "title": "Falls short",
+          "text": "Document 5 says that silver arrives on foreign ships."
+        },
+        {
+          "title": "Works",
+          "text": "In Document 5, a Chinese official worries that the empire now depends on silver brought by foreign ships to pay its taxes. That supports my claim that American silver transformed economies far from the mines, because even China’s own government came to rely on it."
+        }
+      ],
+      "footer": "Decide what the weaker one is missing before reading why",
+      "notes": {
+        "keys": [
+          "Students judge before you explain",
+          "Then read the Why"
+        ],
+        "story": "The weaker one repeats the document and stops, so a reader cannot tell what it proves. The stronger one describes what the document says in the student’s own words and then says which part of the argument it supports. The rubric’s higher level asks for that with at least four documents.",
+        "ask": "What is the weaker answer missing?"
+      }
+    },
+    {
+      "phase": "model-4",
+      "kind": "question",
+      "eyebrow": "Weak and strong · Sourcing",
+      "title": "Suppose Document 3 is a letter from the owner of a silver mine in Spanish Peru to the king of Spain, asking for more Indigenous laborers under the mita, a Spanish system that forced Indigenous villages to send workers to the mines. (A described document, for practice. No real letter is quoted here.)",
+      "subtitle": "",
+      "notes": {
+        "keys": [
+          "Practice prompt, never graded",
+          "Read it twice"
+        ],
+        "ask": "What would a strong answer have to do?"
+      }
+    },
+    {
+      "phase": "model-4-1",
+      "kind": "grid",
       "eyebrow": "Weak and strong · Sourcing",
       "title": "Sourcing",
       "cards": [
@@ -690,7 +747,7 @@ window.BEHISTORICAL_TEACHING = {
         },
         {
           "title": "Works",
-          "text": "Because the writer owns a silver mine and is asking the king for more workers, he has strong reasons to present forced labor as necessary for the empire’s wealth and to leave out what the mita cost the people forced into it. That purpose is itself evidence for my claim: much of the silver that reached Europe and Asia was produced through coerced Indigenous labor, and the people profiting from it had reasons to play that down."
+          "text": "Because the writer owns a silver mine and is asking the king for more workers, he has strong reasons to present forced labor as necessary for the empire’s wealth and to leave out what the mita cost the people forced into it. That purpose is itself evidence for my claim: the request shows how much the global demand for silver drove Spanish colonial policy, reaching all the way to the villages forced to supply the mines."
         }
       ],
       "footer": "Decide what the weaker one is missing before reading why",

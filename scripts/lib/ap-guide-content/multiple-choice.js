@@ -31,7 +31,7 @@ module.exports = {
 
   intro: [
     'Every multiple-choice question on this exam is attached to a source, called a stimulus. The sets usually run three or four questions per source, and at least one set pairs two texts. The questions ask about the source itself and about the history around it.',
-    'Most wrong choices are not false. They are true statements from the wrong time, the wrong place, or the wrong process. Your job is to find the one that fits this source and this question.'
+    'Many wrong choices are not false. They are true statements from the wrong time, the wrong place, or the wrong process. Your job is to find the one that fits this source and this question.'
   ],
 
   routine: {
@@ -48,10 +48,9 @@ module.exports = {
     total: '55 minutes for 55 questions',
     note: 'About a minute a question, and about four minutes a set. Do not let one hard question take three.',
     steps: [
-      { time: '30 sec', text: 'Read the source line, then the source, and ask the four questions above.' },
-      { time: '15 sec', text: 'Read the question stem and predict the kind of answer before you look at the choices.' },
-      { time: '30 sec', text: 'Cross out choices from the wrong time, the wrong place, or the wrong process. Choose the one that fits both the source and the stem.' },
-      { time: 'Stuck?', text: 'Choose your best remaining option, mark the question, and move on. Come back if time is left.' }
+      { time: '1 min a set', text: 'Read the source line and the source once, well, asking the four questions above. Do not reread it for every question.' },
+      { time: '45 sec a question', text: 'Read the stem and predict the kind of answer. Cross out choices from the wrong time, the wrong place, or the wrong process, then choose the one that fits both the source and the stem.' },
+      { time: 'Stuck?', text: 'Never leave a question blank. Choose your best remaining option, mark it, and move on. Come back if time is left.' }
     ]
   },
 
@@ -68,7 +67,7 @@ module.exports = {
       { letter: 'C', text: 'The growth of the Atlantic slave trade in the 1500s and 1600s', note: 'An exchange network, but across the Atlantic, not Eurasia, and long after the Mongol Empire broke apart. Wrong place and time.' },
       { letter: 'D', text: 'The founding of the Delhi Sultanate in northern India in 1206', note: 'Right era, but it is about building a new state, one the Mongols raided but never conquered, not about exchange along their routes. Wrong process.' }
     ],
-    takeaway: 'Three of the four choices are true statements. Each wrong one fails on time, place, or process, which is exactly what the four questions train you to check.'
+    takeaway: 'All four choices are true statements. Each wrong one fails on time, place, or process, which is exactly what the four questions train you to check.'
   },
 
   mistakes: [

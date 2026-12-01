@@ -29,16 +29,19 @@ module.exports = {
   ],
 
   moves: ['thesis', 'contextualization', 'evidence-beyond', 'reasoning', 'complexity'],
+  // On a page with no documents, "Evidence Beyond the Documents" confuses. The
+  // move's text is unchanged; only its heading here is.
+  moveNames: { 'evidence-beyond': 'Specific Evidence' },
 
   clock: {
     total: '40 minutes',
-    note: 'Start writing by minute 8. A plan is worth having only if it leaves time to write.',
+    note: 'The step times are suggestions. Start writing by minute 8: a plan is worth having only if it leaves time to write.',
     steps: [
       { time: '3 min', text: 'Read the introduction and the prompt. Circle the reasoning (causes, effects, compare, change, continuity), the dates, and the places.' },
-      { time: '4 min', text: 'List every specific piece of evidence you know for the prompt. Keep the strongest three or four and decide what each one proves. That is your line of reasoning.' },
+      { time: '4 min', text: 'List every specific piece of evidence you know for the prompt. Keep the strongest three or four and decide what each one proves. That is your line of reasoning. Decide your complex point now, too.' },
       { time: '6 min', text: 'Write contextualization connected to the question, then your thesis: your claim and its reasons.' },
       { time: '22 min', text: 'Write one body paragraph per reason. In each, describe at least one specific piece of evidence and say how it shows the cause, the similarity or difference, or the change.' },
-      { time: '5 min', text: 'Add or sharpen your complex point, then check the thesis still matches the paragraphs.' }
+      { time: '5 min', text: 'Check that your thesis matches your paragraphs and that your complex point is explained with evidence, not added as one sentence.' }
     ]
   },
 
@@ -60,8 +63,8 @@ module.exports = {
       parts: [
         {
           weak: 'The Ottomans had a strong army.',
-          strong: 'The Ottoman sultans used the devshirme, taking Christian boys from the Balkans, converting them to Islam, and training them as Janissary soldiers or government officials. Because these men owed everything to the sultan rather than to a noble family, they were meant to form an army and a bureaucracy loyal to the ruler alone, which is exactly the method my thesis says many empires shared.',
-          why: 'The weaker one is a vague statement, not evidence. The stronger one describes a specific practice clearly enough that a reader knows exactly what it was, then says how it supports the claim.'
+          strong: 'The Ottoman sultans used the devshirme, taking Christian boys from the Balkans, converting them to Islam, and training them as Janissary soldiers or government officials. Because these men owed everything to the sultan rather than to a noble family, they were meant to form an army and a bureaucracy loyal to the ruler alone, one example of the method my thesis says many empires shared.',
+          why: 'The weaker one is a vague statement, not evidence. The stronger one describes a specific practice clearly enough that a reader knows exactly what it was, then says how it supports the claim. One example cannot prove a method was shared, so the essay needs at least one more from another empire: the rubric asks for at least two pieces of evidence.'
         }
       ]
     },
@@ -71,8 +74,8 @@ module.exports = {
       parts: [
         {
           weak: 'However, not all empires were exactly the same.',
-          strong: 'Similar methods did not bring similar results. Akbar’s tolerance, including ending the tax on non-Muslims, helped a Muslim dynasty govern a mostly Hindu population, while the Safavids’ insistence on Shia Islam deepened their rivalry with the Sunni Ottomans. How a ruler used religion mattered as much as whether he used it.',
-          why: 'A single “however” sentence is not complexity. The stronger one builds a real qualification into the argument, supports it with evidence from two empires, and says why it matters.'
+          strong: 'Religion shows that the same goal could call for opposite methods. Akbar kept power over a mostly Hindu population by tolerating other faiths, even ending the jizya, the tax on non-Muslims, so that Hindu Rajput nobles served him. The Safavid shahs did the reverse and imposed Shia Islam on Iran, which also strengthened their rule, because it gave their subjects a shared identity against the Sunni Ottomans. The empires were most alike in their goal and least alike in how they reached it.',
+          why: 'A single “however” sentence is not complexity. The stronger one explains both a similarity and a difference, supports each with evidence from two empires, and says what the comparison shows. That is a full paragraph of argument, not a phrase.'
         }
       ]
     }
@@ -82,10 +85,11 @@ module.exports = {
     'Telling the story in order instead of arguing. Every paragraph should prove part of your thesis.',
     'Covering the whole period thinly. A few developments, explained well, beat a list.',
     'Naming evidence without describing it: “the Janissaries” is a name; what they were and why they mattered is evidence.',
-    'Ignoring the reasoning in the prompt. A comparison prompt needs both cases.'
+    'Ignoring the reasoning in the prompt. A comparison prompt needs both cases.',
+    'Copying the prompt’s introduction as your contextualization. Use it as a hint, then describe the broader context in your own words, with details it does not give.'
   ],
 
-  samplesNote: 'For May 2027 the College Board reorganized this question: one required prompt with a short introduction, with the choice now inside the question. The rubric did not change, so scored samples from 2025 and earlier still show what each rubric row looks like when it is done well.',
+  samplesNote: 'For May 2027 the College Board reorganized this question: one required prompt with a short introduction. You no longer choose among prompts; instead, you choose which developments in the prompt to write about. The rubric did not change, so scored samples from 2025 and earlier still show what each rubric row looks like when it is done well.',
 
   videos: []
 };
