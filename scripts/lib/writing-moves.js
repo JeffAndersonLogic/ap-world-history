@@ -6,7 +6,9 @@
  * (Jeff, 2026-11-22) teaches students the rubric's vocabulary and what earns
  * credit, but never the point values.
  *
- * Read by three things, so they can never teach different words:
+ * Read by four things, so they can never teach different words (the fourth,
+ * added 2026-12-01, is scripts/build-ap-guide.js, which prints these moves
+ * word for word on the AP Exam Guide's DBQ, LEQ and SAQ pages):
  *   1. scripts/build-writing-moves.js writes assets/data/writing-moves.js,
  *      which the lesson renderer reads to draw a "Writing Move" box in the
  *      Skill Builder (Module 05) and Primary Source (Module 08).
@@ -28,7 +30,8 @@
  * a proposal Jeff has not yet approved beyond Unit 5.
  *
  * Student-facing: `name`, `what`, `steps`, `avoid`, `onTheExam`. Never write a
- * point value, a score, or "earns" into any of them.
+ * point value, a score, or "earns" into any of them. The AP Exam Guide prints
+ * point values beside these moves, from the CED rubric rows, never from here.
  */
 
 const MOVES = [

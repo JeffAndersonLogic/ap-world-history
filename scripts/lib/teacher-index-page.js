@@ -52,6 +52,22 @@ function renderTeacherIndex(tools, rosTopics, cohorts, interactiveTopics = []) {
       '      </details>\n';
   }).join('');
 
+  // The AP Exam Guide decks sit in the library as one more group, after the
+  // units, in the same row style as an overview deck.
+  const guide = tools.filter(t => t.kind === 'guide');
+  const guideGroup = guide.length ? (
+    '      <details class="tc-unit">\n' +
+    '        <summary><span><b>AP Exam Guide</b><small>' + guide.length + ' question-type ' + (guide.length === 1 ? 'deck' : 'decks') + '</small></span></summary>\n' +
+    '        <div class="tc-lesson-list">\n' + guide.map(t => (
+      '          <a class="tc-lesson-row tc-overview-row" href="' + esc(t.href) + '">\n' +
+      '            <span class="tc-topic-pill">' + esc(t.pill) + '</span>\n' +
+      '            <span class="tc-lesson-title">' + esc(t.title) + (t.note ? ' <small class="tc-undated">(' + esc(t.note) + ')</small>' : '') + '</span>\n' +
+      '            <span class="tc-open">Open <span aria-hidden="true">&rarr;</span></span>\n' +
+      '          </a>\n'
+    )).join('') + '        </div>\n' +
+    '      </details>\n'
+  ) : '';
+
   const primaryCards = primary.map(t => (
     '      <a class="tc-utility-card" href="' + esc(t.href) + '">\n' +
     '        <span class="tc-utility-kicker">Student work</span>\n' +
@@ -227,7 +243,7 @@ a{color:inherit}
         <p>Today opens automatically above. Use this compact library when you need a different lesson.</p>
       </div>
       <div class="tc-unit-stack">
-${teachingGroups}      </div>
+${teachingGroups}${guideGroup}      </div>
     </section>
     <section class="tc-utilities" aria-labelledby="teacher-utilities-heading">
       <div class="tc-section-head">

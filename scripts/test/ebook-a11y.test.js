@@ -77,9 +77,16 @@ function check(name, pass, detail) {
 // volume is added, and it does so silently, with the suite still reporting the
 // same confident green it did when the list was complete.
 const { VOLUMES } = require(path.join(ROOT, 'scripts', 'build-ebook.js'));
+// The AP Exam Guide is the eBook's sibling and inherits the same contract
+// (same page shell, same stylesheets), so it is held to the same checks here
+// rather than in a copy of this file. Its page list is the builder's own.
+const GUIDE = require(path.join(ROOT, 'scripts', 'build-ap-guide.js'));
+
 const PAGES = [
   ['ebook/index.html', 'library'],
-  ...VOLUMES.map(v => [v.outputFile, `volume "${v.id}"`])
+  ...VOLUMES.map(v => [v.outputFile, `volume "${v.id}"`]),
+  [GUIDE.HUB.outputFile, 'AP Exam Guide hub'],
+  ...GUIDE.PAGES.map(p => [p.outputFile, `AP Exam Guide "${p.id}"`])
 ];
 
 /**
