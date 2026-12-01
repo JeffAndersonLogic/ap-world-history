@@ -110,11 +110,12 @@ Caravanserai
 Credit, bills of exchange, and commercial practices
 Kashgar and Samarkand as major commercial cities
 Luxury goods such as silk and porcelain
+Rising demand for luxury goods, which led Chinese, Persian, and Indian artisans to make more textiles and porcelain for export
 Be able to explain
 How infrastructure reduced the logistical risks of overland trade
 Why credit reduced the need to transport large quantities of coin
 Why high-value, low-bulk luxury goods fit overland transportation
-Evidence anchors: caravanserai · credit and bills of exchange · Kashgar · Samarkand · silk · porcelain
+Evidence anchors: caravanserai · credit and bills of exchange · Kashgar · Samarkand · silk · porcelain · luxury demand
 
 ## Topic 2.2: The Mongol Empire: Conquest, Administration & Connectivity
 
@@ -141,12 +142,13 @@ Seasonal monsoon winds
 Lateen sails, improved ship designs, compass, and astrolabe
 Diasporic merchant communities
 Swahili city-states
+Zheng He's Ming treasure fleets (1405 to 1433), which sailed as far as East Africa
 Be able to explain
 How environmental knowledge shaped sailing schedules
 How maritime technologies supported long-distance commerce
 How merchant communities produced cultural interaction and syncretism
 How trade could contribute directly to state formation
-Evidence anchors: monsoon winds · lateen sail · compass · astrolabe · diasporic communities · Swahili city-states
+Evidence anchors: monsoon winds · lateen sail · compass · astrolabe · diasporic communities · Swahili city-states · Zheng He
 
 ## Topic 2.4: Trans-Saharan Trade Routes
 
@@ -168,11 +170,12 @@ Cultural syncretism
 Swahili culture as a blend of Bantu and Islamic/commercial influences
 Technological diffusion across Afro-Eurasia
 Gunpowder's westward movement from China
+More travelers who wrote about their journeys, such as Ibn Battuta
 Be able to explain
 How trade networks moved ideas and technologies as well as goods
 How local traditions could combine with incoming cultural influences
 Why diffusion usually involved adaptation rather than simple copying
-Evidence anchors: syncretism · Swahili culture · Bantu · technological diffusion · gunpowder · paper and printing
+Evidence anchors: syncretism · Swahili culture · Bantu · technological diffusion · gunpowder · paper and printing · Ibn Battuta
 
 ## Topic 2.6: Environmental Consequences of Connectivity
 
