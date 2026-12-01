@@ -49,7 +49,7 @@ module.exports = {
     note: 'About a minute a question, and about four minutes a set. Do not let one hard question take three.',
     steps: [
       { time: '1 min a set', text: 'Read the source line and the source once, well, asking the four questions above. Do not reread it for every question.' },
-      { time: '45 sec a question', text: 'Read the stem and predict the kind of answer. Cross out choices from the wrong time, the wrong place, or the wrong process, then choose the one that fits both the source and the stem.' },
+      { time: '40 sec a question', text: 'Read the stem and predict the kind of answer. Cross out choices from the wrong time, the wrong place, or the wrong process, then choose the one that fits both the source and the stem.' },
       { time: 'Stuck?', text: 'Never leave a question blank. Choose your best remaining option, mark it, and move on. Come back if time is left.' }
     ]
   },

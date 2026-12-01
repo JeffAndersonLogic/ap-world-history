@@ -122,7 +122,7 @@ Mistakes to watch for:
 
 - One sweeping sentence about all of history: “Throughout history, people have fought for power.”
 - Context with no connection to the question.
-- Using the same evidence here that you use later as your evidence beyond the documents.
+- In a document-based answer, using the same evidence here that you use later as your evidence beyond the documents.
 
 On the exam: Both the document-based question and the long essay ask for contextualization.
 

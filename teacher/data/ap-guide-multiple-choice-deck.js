@@ -294,7 +294,7 @@ window.BEHISTORICAL_TEACHING = {
           "text": "Read the source line and the source once, well, asking the four questions above. Do not reread it for every question."
         },
         {
-          "title": "45 sec a question",
+          "title": "40 sec a question",
           "text": "Read the stem and predict the kind of answer. Cross out choices from the wrong time, the wrong place, or the wrong process, then choose the one that fits both the source and the stem."
         },
         {

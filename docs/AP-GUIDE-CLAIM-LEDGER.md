@@ -79,5 +79,5 @@ This is the third round, the limit of the loop; both findings are fixed below.
 
 | # | Where | Finding | Proposed fix | Status |
 |---|---|---|---|---|
-| D1 | multiple-choice clock | 1 min a set plus 45 sec a question comes to 55 to 59 minutes for 14 to 18 sets, over the 55 allowed | 40 sec a question (51 to 55 minutes) | PENDING |
-| D2 | writing-moves contextualization avoid[2] | states a DBQ-only rule (p. 219) as if general, and brings back "evidence beyond the documents" on the long essay page | prefix "In a document-based answer," | PENDING |
+| D1 | multiple-choice clock | 1 min a set plus 45 sec a question comes to 55 to 59 minutes for 14 to 18 sets, over the 55 allowed | 40 sec a question (51 to 55 minutes) | Fixed as proposed |
+| D2 | writing-moves contextualization avoid[2] | states a DBQ-only rule (p. 219) as if general, and brings back "evidence beyond the documents" on the long essay page | prefix "In a document-based answer," | Fixed as proposed |

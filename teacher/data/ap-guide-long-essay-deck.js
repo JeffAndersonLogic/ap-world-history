@@ -365,7 +365,7 @@ window.BEHISTORICAL_TEACHING = {
           "Contextualization: 3 steps",
           "Same words as the Writing Move box"
         ],
-        "avoid": "One sweeping sentence about all of history: “Throughout history, people have fought for power.” Context with no connection to the question. Using the same evidence here that you use later as your evidence beyond the documents."
+        "avoid": "One sweeping sentence about all of history: “Throughout history, people have fought for power.” Context with no connection to the question. In a document-based answer, using the same evidence here that you use later as your evidence beyond the documents."
       }
     },
     {
