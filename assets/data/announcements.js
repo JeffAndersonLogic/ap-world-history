@@ -2359,26 +2359,22 @@ window.BEHISTORICAL_ANNOUNCEMENTS = {
       date: '2026-12-02',
       cohort: 'green',
       unit: 'Unit 5: Revolutions',
-      topic: 'Nationalism and Revolutions',
+      topic: 'Nationalism and Revolutions, Day 1 of 2',
       learningTargets: [
         { text: 'I can explain how a grievance, the words of a revolutionary document, and a chance to act came together to cause revolutions against kings and empires between 1750 and 1900.', label: 'Governance' },
-        { text: 'I can explain what the American, French, Haitian, and Spanish American revolutions created, including independent states in the Americas and new ideas about government such as liberalism and democracy, and how each revolution helped another one start or win.', label: 'Governance' },
-        { text: 'I can explain how a new loyalty to the nation, built on a shared language, religion, customs, and homeland, was used by governments and by nationalists to join some states together and to pull peoples away from empires.', label: 'Governance' }
+        { text: 'I can explain what the American, French, Haitian, and Spanish American revolutions created, including independent states in the Americas, and how each revolution helped another one start or win.', label: 'Governance' }
       ],
       successCriteria: [
         { text: 'I can choose one revolution (American, French, Haitian, or Spanish American) and name its grievance (such as British taxes, noble privilege and bread prices, slavery, or creoles shut out of high office), its words (America: the Declaration of Independence; France: the Declaration of the Rights of Man and of the Citizen; Haiti: that French declaration as free people of color claimed it, or Toussaint Louverture\'s proclamation of 1793; Spanish America: Bolívar\'s Letter from Jamaica, written five years into the fighting), and its chance (such as Britain\'s distance, a bankrupt king, a France in revolution, or Napoleon\'s invasion of Spain).', label: 'Governance' },
-        { text: 'I can name what one revolution created (such as the United States, a republic under its 1787 Constitution, Haiti in 1804, or the independent countries of Spanish America by 1826), explain one link in the chain (such as France\'s debt from the American war, or Haiti\'s help to Bolívar in 1816), and explain liberalism or democracy as a new idea about government.', label: 'Governance' },
-        { text: 'I can explain what a nation is (people who share a language, a religion, customs, and a homeland), give one example of a government using national loyalty (revolutionary France in 1793) or building a shared loyalty to hold back nationalism (Ottomanism), and give one example of nationalism joining states (Italy in 1861 or Germany in 1871) and one of it pulling a people away from an empire (Greece in 1830, or Serbia, Montenegro, or Romania in 1878).', label: 'Governance' }
+        { text: 'I can name what one revolution created (such as the United States, a republic under its 1787 Constitution, Haiti in 1804, or the independent countries of Spanish America by 1826) and explain one link in the chain (such as France\'s debt from the American war, or Haiti\'s help to Bolívar in 1816).', label: 'Governance' }
       ],
       modules: [
         { number: '02', title: 'First & 10 Reading' },
         { number: '05', title: 'AP Skill Builder' },
-        { number: '06', title: 'Checkpoint 1' },
-        { number: '08', title: 'Primary Source' },
-        { number: '10', title: 'Checkpoint 2' }
+        { number: '06', title: 'Checkpoint 1' }
       ],
       homework: [
-        { text: 'Finish Checkpoint 2, and any other required 5.2 module you did not complete in class.', due: 'Friday, December 4' }
+        { text: 'Submit Checkpoint 1 if you did not finish it in class. Next class starts with a look at the whole class\'s answers.', due: 'Friday, December 4' }
       ],
       homeworkDue: 'Friday, December 4',
       dueDate: '2026-12-04'
@@ -2388,82 +2384,68 @@ window.BEHISTORICAL_ANNOUNCEMENTS = {
       date: '2026-12-03',
       cohort: 'silver',
       unit: 'Unit 5: Revolutions',
-      topic: 'Nationalism and Revolutions',
+      topic: 'Nationalism and Revolutions, Day 1 of 2',
       learningTargets: [
         { text: 'I can explain how a grievance, the words of a revolutionary document, and a chance to act came together to cause revolutions against kings and empires between 1750 and 1900.', label: 'Governance' },
-        { text: 'I can explain what the American, French, Haitian, and Spanish American revolutions created, including independent states in the Americas and new ideas about government such as liberalism and democracy, and how each revolution helped another one start or win.', label: 'Governance' },
-        { text: 'I can explain how a new loyalty to the nation, built on a shared language, religion, customs, and homeland, was used by governments and by nationalists to join some states together and to pull peoples away from empires.', label: 'Governance' }
+        { text: 'I can explain what the American, French, Haitian, and Spanish American revolutions created, including independent states in the Americas, and how each revolution helped another one start or win.', label: 'Governance' }
       ],
       successCriteria: [
         { text: 'I can choose one revolution (American, French, Haitian, or Spanish American) and name its grievance (such as British taxes, noble privilege and bread prices, slavery, or creoles shut out of high office), its words (America: the Declaration of Independence; France: the Declaration of the Rights of Man and of the Citizen; Haiti: that French declaration as free people of color claimed it, or Toussaint Louverture\'s proclamation of 1793; Spanish America: Bolívar\'s Letter from Jamaica, written five years into the fighting), and its chance (such as Britain\'s distance, a bankrupt king, a France in revolution, or Napoleon\'s invasion of Spain).', label: 'Governance' },
-        { text: 'I can name what one revolution created (such as the United States, a republic under its 1787 Constitution, Haiti in 1804, or the independent countries of Spanish America by 1826), explain one link in the chain (such as France\'s debt from the American war, or Haiti\'s help to Bolívar in 1816), and explain liberalism or democracy as a new idea about government.', label: 'Governance' },
-        { text: 'I can explain what a nation is (people who share a language, a religion, customs, and a homeland), give one example of a government using national loyalty (revolutionary France in 1793) or building a shared loyalty to hold back nationalism (Ottomanism), and give one example of nationalism joining states (Italy in 1861 or Germany in 1871) and one of it pulling a people away from an empire (Greece in 1830, or Serbia, Montenegro, or Romania in 1878).', label: 'Governance' }
+        { text: 'I can name what one revolution created (such as the United States, a republic under its 1787 Constitution, Haiti in 1804, or the independent countries of Spanish America by 1826) and explain one link in the chain (such as France\'s debt from the American war, or Haiti\'s help to Bolívar in 1816).', label: 'Governance' }
       ],
       modules: [
         { number: '02', title: 'First & 10 Reading' },
         { number: '05', title: 'AP Skill Builder' },
-        { number: '06', title: 'Checkpoint 1' },
-        { number: '08', title: 'Primary Source' },
-        { number: '10', title: 'Checkpoint 2' }
+        { number: '06', title: 'Checkpoint 1' }
       ],
       homework: [
-        { text: 'Finish Checkpoint 2, and any other required 5.2 module you did not complete in class.', due: 'Monday, December 7' }
+        { text: 'Submit Checkpoint 1 if you did not finish it in class. Next class starts with a look at the whole class\'s answers.', due: 'Monday, December 7' }
       ],
       homeworkDue: 'Monday, December 7',
       dueDate: '2026-12-07'
     },
-    /* 2026-12-04  <-  lesson-5-3-industrial-revolution-begins.js */
+    /* 2026-12-04  <-  lesson-5-2-nationalism-and-revolutions.js */
     {
       date: '2026-12-04',
       cohort: 'green',
       unit: 'Unit 5: Revolutions',
-      topic: 'The Industrial Revolution Begins',
+      topic: 'Nationalism and Revolutions, Day 2 of 2',
       learningTargets: [
-        { text: 'I can explain how Britain\'s environment (its coal, iron, and timber, and its rivers, coast, and canals) and the things people built (better farming, growing towns, laws that protected property, resources from abroad, and saved-up capital) worked together to cause industrial production to grow, starting in Britain.', label: 'Humans and the Environment' },
-        { text: 'I can explain how the factory system gathered production in a single place and split the work into specialized jobs, and why that let a mill make more goods.', label: 'Humans and the Environment' }
+        { text: 'I can explain the new ideas about government the revolutions left behind, such as liberalism and democracy, and how a new loyalty to the nation, built on a shared language, religion, customs, and homeland, was used by governments and by nationalists to join some states together and to pull peoples away from empires.', label: 'Governance' }
       ],
       successCriteria: [
-        { text: 'I can explain two things nature gave Britain (such as coal and iron, the shortage of wood, or rivers, the coast, and canals) and two things people built (such as better farming, towns, patents, cotton from abroad, or saved-up money). For each one, I can say what it made cheaper or possible.', label: 'Humans and the Environment' },
-        { text: 'I can show one way two of them worked together.', label: 'Humans and the Environment' },
-        { text: 'I can describe the putting-out system, explain how a mill like Arkwright\'s at Cromford (1771) brought workers to water-powered machines in one building, explain how the work in a cotton mill was split into steps (carding, drawing, roving, and spinning) with each worker tending one, use Adam Smith\'s pin workshop (1776) to explain why splitting the work made more goods, and connect the factory to one environmental factor, such as the water that turned its wheel.', label: 'Humans and the Environment' }
+        { text: 'I can explain liberalism or democracy as a new idea about government, explain what a nation is (people who share a language, a religion, customs, and a homeland), give one example of a government using national loyalty (revolutionary France in 1793) or building a shared loyalty to hold back nationalism (Ottomanism), and give one example of nationalism joining states (Italy in 1861 or Germany in 1871) and one of it pulling a people away from an empire (Greece in 1830, or Serbia, Montenegro, or Romania in 1878).', label: 'Governance' }
       ],
       modules: [
         { number: '02', title: 'First & 10 Reading' },
-        { number: '05', title: 'AP Skill Builder' },
-        { number: '06', title: 'Checkpoint 1' },
         { number: '08', title: 'Primary Source' },
         { number: '10', title: 'Checkpoint 2' }
       ],
       homework: [
-        { text: 'Finish Checkpoint 2, and any other required 5.3 module you did not complete in class.', due: 'Tuesday, December 8' }
+        { text: 'Finish Checkpoint 2, and any other required 5.2 module you did not complete in class.', due: 'Tuesday, December 8' }
       ],
       homeworkDue: 'Tuesday, December 8',
       dueDate: '2026-12-10'
     },
-    /* 2026-12-07  <-  lesson-5-3-industrial-revolution-begins.js */
+    /* 2026-12-07  <-  lesson-5-2-nationalism-and-revolutions.js */
     {
       date: '2026-12-07',
       cohort: 'silver',
       unit: 'Unit 5: Revolutions',
-      topic: 'The Industrial Revolution Begins',
+      topic: 'Nationalism and Revolutions, Day 2 of 2',
       learningTargets: [
-        { text: 'I can explain how Britain\'s environment (its coal, iron, and timber, and its rivers, coast, and canals) and the things people built (better farming, growing towns, laws that protected property, resources from abroad, and saved-up capital) worked together to cause industrial production to grow, starting in Britain.', label: 'Humans and the Environment' },
-        { text: 'I can explain how the factory system gathered production in a single place and split the work into specialized jobs, and why that let a mill make more goods.', label: 'Humans and the Environment' }
+        { text: 'I can explain the new ideas about government the revolutions left behind, such as liberalism and democracy, and how a new loyalty to the nation, built on a shared language, religion, customs, and homeland, was used by governments and by nationalists to join some states together and to pull peoples away from empires.', label: 'Governance' }
       ],
       successCriteria: [
-        { text: 'I can explain two things nature gave Britain (such as coal and iron, the shortage of wood, or rivers, the coast, and canals) and two things people built (such as better farming, towns, patents, cotton from abroad, or saved-up money). For each one, I can say what it made cheaper or possible.', label: 'Humans and the Environment' },
-        { text: 'I can show one way two of them worked together.', label: 'Humans and the Environment' },
-        { text: 'I can describe the putting-out system, explain how a mill like Arkwright\'s at Cromford (1771) brought workers to water-powered machines in one building, explain how the work in a cotton mill was split into steps (carding, drawing, roving, and spinning) with each worker tending one, use Adam Smith\'s pin workshop (1776) to explain why splitting the work made more goods, and connect the factory to one environmental factor, such as the water that turned its wheel.', label: 'Humans and the Environment' }
+        { text: 'I can explain liberalism or democracy as a new idea about government, explain what a nation is (people who share a language, a religion, customs, and a homeland), give one example of a government using national loyalty (revolutionary France in 1793) or building a shared loyalty to hold back nationalism (Ottomanism), and give one example of nationalism joining states (Italy in 1861 or Germany in 1871) and one of it pulling a people away from an empire (Greece in 1830, or Serbia, Montenegro, or Romania in 1878).', label: 'Governance' }
       ],
       modules: [
         { number: '02', title: 'First & 10 Reading' },
-        { number: '05', title: 'AP Skill Builder' },
-        { number: '06', title: 'Checkpoint 1' },
         { number: '08', title: 'Primary Source' },
         { number: '10', title: 'Checkpoint 2' }
       ],
       homework: [
-        { text: 'Finish Checkpoint 2, and any other required 5.3 module you did not complete in class.', due: 'Wednesday, December 9' }
+        { text: 'Finish Checkpoint 2, and any other required 5.2 module you did not complete in class.', due: 'Wednesday, December 9' }
       ],
       homeworkDue: 'Wednesday, December 9',
       dueDate: '2026-12-11'
@@ -2472,10 +2454,10 @@ window.BEHISTORICAL_ANNOUNCEMENTS = {
     {
       date: '2026-12-10',
       cohort: 'green',
-      unit: 'Units 1 to 4 and Topics 5.1 to 5.3',
+      unit: 'Units 1 to 4 and Topics 5.1 and 5.2',
       topic: 'Semester 1 Final Review',
       learningTargets: [
-        { text: 'I can identify which concepts from Units 1 to 4 and Topics 5.1 to 5.3 I need to review before my Semester 1 Final.' },
+        { text: 'I can identify which concepts from Units 1 to 4 and Topics 5.1 and 5.2 I need to review before my Semester 1 Final.' },
         { text: 'I can explain the major developments of each unit and connect them across time, from c. 1200 to the start of the Industrial Revolution.' }
       ],
       successCriteria: [
@@ -2483,7 +2465,7 @@ window.BEHISTORICAL_ANNOUNCEMENTS = {
         { text: 'I can explain at least one development from each unit using specific historical evidence.' }
       ],
       homework: [
-        { text: 'Review Units 1 to 4 and Topics 5.1 to 5.3 for your Semester 1 Final, starting with the topics you marked as weakest today.', due: 'Tuesday, December 15' },
+        { text: 'Review Units 1 to 4 and Topics 5.1 and 5.2 for your Semester 1 Final, starting with the topics you marked as weakest today.', due: 'Tuesday, December 15' },
         { text: 'Bring your questions to MAP on Tuesday, December 15. It meets before your G4 final.', due: 'Tuesday, December 15' }
       ],
       homeworkDue: 'Tuesday, December 15',
@@ -2493,10 +2475,10 @@ window.BEHISTORICAL_ANNOUNCEMENTS = {
     {
       date: '2026-12-11',
       cohort: 'silver',
-      unit: 'Units 1 to 4 and Topics 5.1 to 5.3',
+      unit: 'Units 1 to 4 and Topics 5.1 and 5.2',
       topic: 'Semester 1 Final Review',
       learningTargets: [
-        { text: 'I can identify which concepts from Units 1 to 4 and Topics 5.1 to 5.3 I need to review before my Semester 1 Final.' },
+        { text: 'I can identify which concepts from Units 1 to 4 and Topics 5.1 and 5.2 I need to review before my Semester 1 Final.' },
         { text: 'I can explain the major developments of each unit and connect them across time, from c. 1200 to the start of the Industrial Revolution.' }
       ],
       successCriteria: [
@@ -2504,7 +2486,7 @@ window.BEHISTORICAL_ANNOUNCEMENTS = {
         { text: 'I can explain at least one development from each unit using specific historical evidence.' }
       ],
       homework: [
-        { text: 'Review Units 1 to 4 and Topics 5.1 to 5.3 for your Semester 1 Final, starting with the topics you marked as weakest today.', due: 'Monday, December 14' },
+        { text: 'Review Units 1 to 4 and Topics 5.1 and 5.2 for your Semester 1 Final, starting with the topics you marked as weakest today.', due: 'Monday, December 14' },
         { text: 'Bring your list of weakest topics to your second review day on Monday, December 14.', due: 'Monday, December 14' }
       ],
       homeworkDue: 'Monday, December 14',
@@ -2514,10 +2496,10 @@ window.BEHISTORICAL_ANNOUNCEMENTS = {
     {
       date: '2026-12-14',
       cohort: 'silver',
-      unit: 'Units 1 to 4 and Topics 5.1 to 5.3',
+      unit: 'Units 1 to 4 and Topics 5.1 and 5.2',
       topic: 'Semester 1 Final Review',
       learningTargets: [
-        { text: 'I can identify which concepts from Units 1 to 4 and Topics 5.1 to 5.3 I need to review before my Semester 1 Final.' },
+        { text: 'I can identify which concepts from Units 1 to 4 and Topics 5.1 and 5.2 I need to review before my Semester 1 Final.' },
         { text: 'I can explain the major developments of each unit and connect them across time, from c. 1200 to the start of the Industrial Revolution.' }
       ],
       successCriteria: [
@@ -2525,7 +2507,7 @@ window.BEHISTORICAL_ANNOUNCEMENTS = {
         { text: 'I can explain at least one development from each unit using specific historical evidence.' }
       ],
       homework: [
-        { text: 'Keep reviewing Units 1 to 4 and Topics 5.1 to 5.3 for your Semester 1 Final, focusing on the topics you are still least sure of.', due: 'S1 and S2 Thursday, December 17; S3 and S4 Friday, December 18' },
+        { text: 'Keep reviewing Units 1 to 4 and Topics 5.1 and 5.2 for your Semester 1 Final, focusing on the topics you are still least sure of.', due: 'S1 and S2 Thursday, December 17; S3 and S4 Friday, December 18' },
         { text: 'Office hours run 12:40 to 3:40 on Wednesday, December 16 and Thursday, December 17, in person, through Canvas, or by email.', due: 'S1 and S2 Thursday, December 17; S3 and S4 Friday, December 18' }
       ],
       homeworkDue: 'S1 and S2 Thursday, December 17; S3 and S4 Friday, December 18',
@@ -2536,12 +2518,12 @@ window.BEHISTORICAL_ANNOUNCEMENTS = {
     {
       date: '2026-12-15',
       cohort: 'green',
-      unit: 'Units 1 to 4 and Topics 5.1 to 5.3',
+      unit: 'Units 1 to 4 and Topics 5.1 and 5.2',
       topic: 'Semester 1 Final Exam',
       learningTargets: [
         { text: 'I can explain and compare how states formed, kept power, and connected through trade from c. 1200 to c. 1450.' },
         { text: 'I can explain how land-based and maritime empires expanded, ruled, and changed societies from c. 1450 to c. 1750.' },
-        { text: 'I can explain the ideas behind the revolutions of 1750 to 1900, their causes and effects, and how environmental factors helped start industrialization.' }
+        { text: 'I can explain the ideas behind the revolutions of 1750 to 1900, and their causes and effects.' }
       ],
       successCriteria: [
         { text: 'I can support my claims with specific historical evidence from more than one region.' },
@@ -2554,12 +2536,12 @@ window.BEHISTORICAL_ANNOUNCEMENTS = {
     {
       date: '2026-12-17',
       cohort: 'silver',
-      unit: 'Units 1 to 4 and Topics 5.1 to 5.3',
+      unit: 'Units 1 to 4 and Topics 5.1 and 5.2',
       topic: 'Semester 1 Final Exam',
       learningTargets: [
         { text: 'I can explain and compare how states formed, kept power, and connected through trade from c. 1200 to c. 1450.' },
         { text: 'I can explain how land-based and maritime empires expanded, ruled, and changed societies from c. 1450 to c. 1750.' },
-        { text: 'I can explain the ideas behind the revolutions of 1750 to 1900, their causes and effects, and how environmental factors helped start industrialization.' }
+        { text: 'I can explain the ideas behind the revolutions of 1750 to 1900, and their causes and effects.' }
       ],
       successCriteria: [
         { text: 'I can support my claims with specific historical evidence from more than one region.' },
@@ -2572,12 +2554,12 @@ window.BEHISTORICAL_ANNOUNCEMENTS = {
     {
       date: '2026-12-18',
       cohort: 'silver',
-      unit: 'Units 1 to 4 and Topics 5.1 to 5.3',
+      unit: 'Units 1 to 4 and Topics 5.1 and 5.2',
       topic: 'Semester 1 Final Exam',
       learningTargets: [
         { text: 'I can explain and compare how states formed, kept power, and connected through trade from c. 1200 to c. 1450.' },
         { text: 'I can explain how land-based and maritime empires expanded, ruled, and changed societies from c. 1450 to c. 1750.' },
-        { text: 'I can explain the ideas behind the revolutions of 1750 to 1900, their causes and effects, and how environmental factors helped start industrialization.' }
+        { text: 'I can explain the ideas behind the revolutions of 1750 to 1900, and their causes and effects.' }
       ],
       successCriteria: [
         { text: 'I can support my claims with specific historical evidence from more than one region.' },
@@ -2594,7 +2576,7 @@ window.BEHISTORICAL_ANNOUNCEMENTS = {
     { date: '2026-10-08', title: 'Eras 2 Exam, c. 1200 to c. 1450', detail: 'Covers Units 1 and 2 in full: state building across six Unit 1 regions, plus the three Afro-Eurasian trade networks of Unit 2 and their cultural, environmental, and comparative consequences. PSAT scheduling shift: Tuesday, October 6 is not a Green or Silver day; Green takes the exam Wednesday, October 7, and Silver takes it Thursday, October 8.', type: 'Exam', greenDate: '2026-10-07', silverDate: '2026-10-08' },
     { date: '2026-10-29', title: 'Unit 3 Quiz', detail: 'Covers Topics 3.1 to 3.4, land-based empires, c. 1450 to c. 1750: how empires expanded, how rulers administered and justified their rule, how belief systems shaped and divided them, and how to compare them. In class Wednesday, October 28 for Green and Thursday, October 29 for Silver.', type: 'Quiz', greenDate: '2026-10-28', silverDate: '2026-10-29' },
     { date: '2026-11-24', title: 'Era 3 Exam, c. 1450 to c. 1750', detail: 'Covers Units 3 and 4, c. 1450 to c. 1750. In class Monday, November 23 for Green and Tuesday, November 24 for Silver.', type: 'Exam', greenDate: '2026-11-23', silverDate: '2026-11-24' },
-    { date: '2026-12-18', title: 'Semester 1 Final Exam', detail: 'Covers Units 1 to 4 and Topics 5.1 to 5.3. G4: Tuesday, December 15, in the G4 block. S1 and S2: Thursday, December 17. S3 and S4: Friday, December 18.', type: 'Exam' }
+    { date: '2026-12-18', title: 'Semester 1 Final Exam', detail: 'Covers Units 1 to 4 and Topics 5.1 and 5.2. G4: Tuesday, December 15, in the G4 block. S1 and S2: Thursday, December 17. S3 and S4: Friday, December 18.', type: 'Exam' }
   ],
 
   reminders: [

@@ -287,7 +287,11 @@ ${String(teacherBriefingHref)}
   }
   var cohortInfo = COHORTS[found.cohort] || { label: found.cohort };
   var todayKicker = '<div class="tc-today-kicker">Today &middot; Live Schedule</div>';
-  var topicSuffix = found.topic ? ' &middot; Topic ' + esc(found.topic) : '';
+  // A topic taught over two days says which day this is (Jeff, 2026-12-01),
+  // so a Day 2 opens the deck knowing to start at Day 2's BeReady.
+  var dayEntry = (sched.days || []).filter(function(d){ return d && d.date === found.date && d.cohort === found.cohort && d.topic === found.topic; })[0];
+  var partSuffix = dayEntry && dayEntry.part ? ', Day ' + esc(dayEntry.part) : '';
+  var topicSuffix = found.topic ? ' &middot; Topic ' + esc(found.topic) + partSuffix : '';
   var head = todayKicker + '<h2>' + esc(cohortInfo.label || 'Today') + topicSuffix + '</h2>';
 
   if (found.kind === 'noclass') {

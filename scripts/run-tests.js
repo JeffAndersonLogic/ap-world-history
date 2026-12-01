@@ -83,6 +83,7 @@ const SUITES = {
     ['scripts/test/image-check-throttle.test.js', 'rate limiting is not reported as a broken image'],
     ['scripts/test/evidence-image-surgery.test.js', 'Module 07 image candidates splice the right bytes'],
     ['scripts/test/schedule-cohorts.test.js', 'green/silver alternation, due dates, generated board and Canvas events'],
+    ['scripts/test/topic-parts.test.js', 'a topic taught over two class days: numbered days, each day\'s targets on the board, one Canvas event per day and one assignment'],
     ['scripts/test/teacher-today.test.js', 'the Today panel routes a date to the right teacher surface'],
     ['scripts/test/topic-audit-coverage.test.js', 'topic audit records, coverage index, and the freshness check going quiet']
   ],

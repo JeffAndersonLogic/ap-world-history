@@ -253,10 +253,15 @@ const assignments = fs.readFileSync(path.join(ROOT, 'docs', 'canvas', 'assignmen
 // Both rooms sit the same assignment, because Canvas has one per topic. A
 // topic whose two days name different modules cannot be expressed as one
 // object, and the assignment would silently print the first room's list.
+// A topic taught over two days (`part`, scripts/lib/topic-parts.js) names its
+// modules per day, so the rooms are compared day by day: both cohorts' Day 1
+// must agree, and both cohorts' Day 2. Its one assignment then shows the
+// days' lists together, in day order.
 const requiredByTopic = new Map();
 for (const d of days) {
-  const key = String(d.topic || '').trim();
-  if (!key) continue;
+  const topic = String(d.topic || '').trim();
+  if (!topic) continue;
+  const key = d.part ? `${topic}|${d.part}` : topic;
   const list = d.modules ? [].concat(d.modules).map((m) => String(m).trim().padStart(2, '0')).join(',') : '';
   if (!requiredByTopic.has(key)) requiredByTopic.set(key, []);
   requiredByTopic.get(key).push({ date: d.date, list });
@@ -277,7 +282,18 @@ if (listDisagree.length) {
 // Every topic with a required list must have an assignment printed, and every
 // module it names must appear in that assignment's DO THESE row. A list the
 // generator silently dropped is a student told to do less than is graded.
-const topicsWithList = [...requiredByTopic].filter(([, e]) => e[0].list);
+const byAssignment = new Map();
+for (const [key, entries] of requiredByTopic) {
+  const [topic, part] = key.split('|');
+  if (!byAssignment.has(topic)) byAssignment.set(topic, []);
+  byAssignment.get(topic).push({ part: Number(part || 0), entries });
+}
+const topicsWithList = [...byAssignment].map(([topic, parts]) => {
+  parts.sort((a, b) => a.part - b.part);
+  const seen = [];
+  for (const p of parts) for (const m of (p.entries[0].list ? p.entries[0].list.split(',') : [])) if (!seen.includes(m)) seen.push(m);
+  return [topic, [{ date: parts[0].entries[0].date, list: seen.join(',') }]];
+}).filter(([, e]) => e[0].list);
 const listNotPrinted = [];
 for (const [key, entries] of topicsWithList) {
   const heading = `## Topic ${key}`;

@@ -46,7 +46,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
     },
     {
       "kind": "road-map",
-      "eyebrow": "Today's Road Map",
+      "eyebrow": "Day 1 of 2 · Today's Road Map",
       "title": "Where we are going today.",
       "template": {
         "question": "What does it take to start a revolution?",
@@ -68,28 +68,20 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "text": "The chain, and the words compared"
           },
           {
-            "label": "V",
-            "text": "New ways to govern"
-          },
-          {
-            "label": "VI",
-            "text": "The nation redraws the map"
-          },
-          {
             "label": "✓",
-            "text": "Put it together: how revolutions made nations",
+            "text": "Put it together: what it takes to start a revolution",
             "key": true
           }
         ],
         "thenLabel": "Then",
-        "then": "Skill Builder · Checkpoint 1 · Primary Source · Checkpoint 2"
+        "then": "Skill Builder · Checkpoint 1"
       }
     },
     {
       "kind": "action",
-      "eyebrow": "Module 02 · First & 10",
+      "eyebrow": "Module 02 · First & 10 · Part 1",
       "title": "Read for three ingredients.",
-      "subtitle": "In each revolution, find the grievance, the words and the chance. Then watch how each revolution helped another one start or win.",
+      "subtitle": "Read the first five sections, through \"An Empire With No King,\" and answer questions 1 and 2. In each revolution, find the grievance, the words and the chance.",
       "action": {
         "label": "Open First & 10",
         "url": "first-and-10-topic-5-2-nationalism-and-revolutions-capture.html?v=response-id-fix-v1"
@@ -295,6 +287,47 @@ window.BEHISTORICAL_STUDENT_DECK = {
       }
     },
     {
+      "kind": "timeline",
+      "eyebrow": "III · Haiti and Spanish America · Haiti, the Order of Events",
+      "title": "Who freed Haiti?",
+      "footer": "Toussaint died in a French prison in 1803. Dessalines fought on, and yellow fever and the war destroyed the French army.",
+      "kc": "KC-5.3.III.B",
+      "template": {
+        "range": [
+          1790,
+          1806
+        ],
+        "tick": 2,
+        "events": [
+          {
+            "year": 1791,
+            "label": "Aug 1791",
+            "text": "The enslaved rise up in the northern plain."
+          },
+          {
+            "year": 1793,
+            "label": "1793",
+            "text": "Toussaint: \"Liberty and Equality\" in Saint-Domingue."
+          },
+          {
+            "year": 1794,
+            "label": "Feb 1794",
+            "text": "France ends slavery in its colonies. Toussaint then joins France."
+          },
+          {
+            "year": 1802,
+            "label": "1802",
+            "text": "Napoleon brings back slavery in Guadeloupe and sends an army."
+          },
+          {
+            "year": 1804,
+            "label": "1 Jan 1804",
+            "text": "Dessalines declares independence: Haiti."
+          }
+        ]
+      }
+    },
+    {
       "kind": "ledger",
       "eyebrow": "III · Haiti and Spanish America · Haiti's Effects",
       "title": "One revolution's effects reached other countries.",
@@ -434,6 +467,155 @@ window.BEHISTORICAL_STUDENT_DECK = {
         },
         "claimLabel": "Your turn",
         "claim": "Use the frame: Both ... argue that ..., but ..., because ... **What happened in Spanish America that might make Bolívar doubt?**"
+      }
+    },
+    {
+      "kind": "close-retell",
+      "eyebrow": "Put It Together · Day 1 in One Sentence",
+      "title": "What does it take to start a revolution?",
+      "template": {
+        "frame": "A revolution needed a ___, the ___ to name it, and a ___, and each one helped another start or ___ in the Atlantic world.",
+        "words": [
+          "grievance",
+          "words",
+          "chance",
+          "win"
+        ],
+        "prompt": "Fill it in from memory. Then put one revolution's example in each blank."
+      }
+    },
+    {
+      "kind": "launch-pad",
+      "eyebrow": "Day 1 Work Time · Modules 05, 06",
+      "title": "Now you do the history.",
+      "footer": "In this order. Submit Checkpoint 1 before next class: we will look at the class's answers together.",
+      "template": {
+        "modules": [
+          {
+            "code": "Module 05",
+            "name": "Skill Builder",
+            "note": "Compare two sources, then write a thesis.",
+            "url": "../unit-5/lesson-5-2-nationalism-and-revolutions.html#modules"
+          },
+          {
+            "code": "Module 06",
+            "name": "Checkpoint 1",
+            "note": "On your own, no coach. Then submit it.",
+            "url": "../unit-5/lesson-5-2-nationalism-and-revolutions.html#modules"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "frame-subtitle",
+      "eyebrow": "Day 1 · The Landing",
+      "title": "Grievance + words + a chance = revolution.",
+      "subtitle": "Toussaint Louverture, as a French printmaker imagined him in 1802. Next class: what did the revolutions create?",
+      "template": {
+        "visual": {
+          "url": "../assets/images/topics/5-2/toussaint-louverture-on-horseback-1802.jpg",
+          "alt": "A hand-colored print of a Black general in a blue coat with gold braid, a red sash and a plumed hat, raising a curved sword as his brown horse rears; a lighthouse and the sea behind him; below, the words Toussaint Louverture, Chef des Noirs Insurgés de Saint Domingue",
+          "credit": "Toussaint Louverture on Horseback, hand-colored etching, France, 1802 · Metropolitan Museum of Art · Public domain",
+          "ratio": 0.663,
+          "fit": "contain",
+          "tagPos": "bl"
+        }
+      }
+    },
+    {
+      "kind": "beready-recall",
+      "eyebrow": "Day 2 of 2 · BeReady · No Notes",
+      "title": "Pull it back from memory.",
+      "template": {
+        "questions": [
+          {
+            "label": "Topic 5.2, Day 1",
+            "text": "A revolution needed three things. What were they?"
+          },
+          {
+            "label": "Topic 5.2, Day 1",
+            "text": "How did the American Revolution help cause the French Revolution?"
+          },
+          {
+            "label": "Topic 5.2, Day 1",
+            "text": "In Saint-Domingue, who acted first: France, or the enslaved?"
+          }
+        ],
+        "turn": "Last class: **what it took to start a revolution.** Today: what did the revolutions leave behind?"
+      }
+    },
+    {
+      "kind": "story-steps",
+      "eyebrow": "Day 2 · Class Pulse · Checkpoint 1",
+      "title": "Checkpoint 1, read together.",
+      "footer": "No names and no one's words: what the class did well, and what to fix.",
+      "template": {
+        "steps": [
+          {
+            "label": "Criterion 1",
+            "text": "The grievance, the words and the chance, with a detail for each."
+          },
+          {
+            "label": "Criterion 2",
+            "text": "What the revolution created."
+          },
+          {
+            "label": "Criterion 3",
+            "text": "One link to another revolution.",
+            "key": true
+          }
+        ]
+      }
+    },
+    {
+      "kind": "frame-subtitle",
+      "eyebrow": "Day 2 · The Question",
+      "title": "What did the revolutions create?",
+      "subtitle": "The Bastille, 14 July 1789, etched a year later. The revolutions broke the old order. What did they put in its place?",
+      "template": {
+        "visual": {
+          "url": "../assets/images/topics/5-2/storming-of-the-bastille-thevenin-1790.jpg",
+          "alt": "Black-and-white etching of a fight at the gate of a stone fortress: a crowd of men, some in uniform, push forward with muskets and pikes through smoke, a cannon tipped over on the left, wounded men lying on the paving stones, and a man on the right raising a flag on a pole beneath the fortress's round tower",
+          "credit": "Charles Thévenin, The Storming of the Bastille, July 14, 1789, etching, 1790 · Cleveland Museum of Art · Public domain",
+          "ratio": 1.384,
+          "position": "50% 45%",
+          "tagPos": "bl"
+        }
+      }
+    },
+    {
+      "kind": "road-map",
+      "eyebrow": "Day 2 of 2 · Today's Road Map",
+      "title": "Where we are going today.",
+      "template": {
+        "question": "What did the revolutions create?",
+        "stops": [
+          {
+            "label": "V",
+            "text": "New ways to govern"
+          },
+          {
+            "label": "VI",
+            "text": "The nation redraws the map"
+          },
+          {
+            "label": "✓",
+            "text": "Put it together: how revolutions made nations",
+            "key": true
+          }
+        ],
+        "thenLabel": "Then",
+        "then": "Primary Source · Checkpoint 2"
+      }
+    },
+    {
+      "kind": "action",
+      "eyebrow": "Module 02 · First & 10 · Part 2",
+      "title": "Read for what they created.",
+      "subtitle": "Open the same reading. Read the last two sections, \"New Ways to Govern, and a New Loyalty\" and \"Nationalism Redraws the Map,\" and answer question 3.",
+      "action": {
+        "label": "Open First & 10",
+        "url": "first-and-10-topic-5-2-nationalism-and-revolutions-capture.html?v=response-id-fix-v1"
       }
     },
     {
@@ -615,6 +797,32 @@ window.BEHISTORICAL_STUDENT_DECK = {
       }
     },
     {
+      "kind": "case-file",
+      "eyebrow": "VI · The Nation · Beyond Europe",
+      "title": "The idea reaches the Philippines.",
+      "kc": "KC-5.3.II.iii",
+      "template": {
+        "tag": "Case",
+        "place": "The Spanish Philippines",
+        "date": "1880s to 1896",
+        "rows": [
+          {
+            "label": "Grievance",
+            "text": "Filipinos do not have equal rights with **Spaniards**."
+          },
+          {
+            "label": "Words",
+            "text": "Writers of the **Propaganda Movement**, among them José Rizal, demand equal rights."
+          },
+          {
+            "label": "Then",
+            "text": "Spain executes Rizal in **1896**, during a revolution against its rule."
+          }
+        ],
+        "proves": "The idea of the nation reached beyond Europe and the Americas."
+      }
+    },
+    {
       "kind": "cause-chain",
       "eyebrow": "Put It Together · The Whole Topic",
       "title": "How revolutions made nations.",
@@ -665,23 +873,11 @@ window.BEHISTORICAL_STUDENT_DECK = {
     },
     {
       "kind": "launch-pad",
-      "eyebrow": "Work Time · Modules 05, 06, 08, 10",
+      "eyebrow": "Day 2 Work Time · Modules 08, 10",
       "title": "Now you do the history.",
-      "footer": "In this order. Checkpoint 2 not finished in class? It is homework.",
+      "footer": "In this order. Skill Builder not finished on Day 1? Do it first. Checkpoint 2 not finished in class? It is homework.",
       "template": {
         "modules": [
-          {
-            "code": "Module 05",
-            "name": "Skill Builder",
-            "note": "Compare two sources, then write a thesis.",
-            "url": "../unit-5/lesson-5-2-nationalism-and-revolutions.html#modules"
-          },
-          {
-            "code": "Module 06",
-            "name": "Checkpoint 1",
-            "note": "On your own, no coach.",
-            "url": "../unit-5/lesson-5-2-nationalism-and-revolutions.html#modules"
-          },
           {
             "code": "Module 08",
             "name": "Primary Source",
