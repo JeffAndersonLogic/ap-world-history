@@ -85,7 +85,14 @@ window.BEHISTORICAL_LESSON = {
   lecture: {
     title: "Coal, Water, and One Roof",
     intro: "Use these cards to see what nature gave Britain, what people built on top of it, how the factors worked together, and what the factory changed about work.",
-    videos: [],
+    videos: [
+      {
+        title: "How the INDUSTRIAL REVOLUTION Began [AP World History Review—Unit 5 Topic 3]",
+        url: "https://youtu.be/qMQvfN0psQA",
+        youtubeId: "qMQvfN0psQA",
+        prompt: "Use this clip to review why industrialization began in Britain. As you watch, list three conditions Britain had (such as coal and iron, rivers and canals, more food, or money to invest) and explain how the factory system changed the way goods were made."
+      }
+    ],
     segments: [
       {
         title: "What Nature Gave: Coal, Iron, Wood, and Water",

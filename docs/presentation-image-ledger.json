@@ -485,6 +485,37 @@
         "c2paMarkerPresent": false
       },
       "reviewArtifacts": true
+    },
+    {
+      "path": "assets/images/topics/5-1/5.1 Rousseau.jpg",
+      "blobSha": "7fb935cc35acae881cb222f0b112c100a5f8d478",
+      "reviewedAt": "2026-11-30",
+      "classification": "historical-portrait-reproduction",
+      "status": "placed",
+      "dimensions": {
+        "width": 960,
+        "height": 1149
+      },
+      "observedSubject": "Color print of a middle-aged man in a curled grey wig, white cravat and buttoned grey-brown coat inside an oval frame; the sheet is signed 'Peint par Garneray' and 'Gravé par P. M. Alix'. Matches the Met's record for Alix's Jean-Jacques Rousseau.",
+      "provenance": [
+        "https://www.metmuseum.org/art/collection/search/639443",
+        "https://images.metmuseum.org/CRDImages/dp/original/DP842928.jpg"
+      ],
+      "placements": [
+        {
+          "topic": "5.1",
+          "teacherSlide": 8,
+          "phase": "answers",
+          "template": "frame-pair",
+          "purpose": "Identify Rousseau, already named in the social-contract row, as the fourth portrait in a two-by-two grid with Hobbes, Locke and Montesquieu."
+        }
+      ],
+      "rationale": "Jeff asked on 2026-11-30 for Rousseau's picture on the New Answers slide, the portraits stacked two by two. Wikimedia Commons was rate limited (HTTP 429), so the portrait comes from the Met's open-access collection, which the deck's other originals also use.",
+      "limits": "Pierre Michel Alix, after Garneray, color aquatint, 1791, Met 1975.616.11, public domain (Open Access, isPublicDomain true). Made after Rousseau's death in 1778, so it identifies the writer and is not a likeness from life. Cropped to the oval from the Met's 2705x3555 original and resized to 960 wide; the engraved name below the oval is cut off. Not evidence for any political claim; not added to the Evidence Lab.",
+      "metadataCheck": {
+        "c2paMarkerPresent": false
+      },
+      "reviewArtifacts": true
     }
   ]
 }

@@ -43,4 +43,8 @@ setTemplate('america',{visual:TEAPOT});
 setTemplate('haiti',{visual:TOUSSAINT});
 setTemplate('versailles',{visual:MIRRORS});
 setTemplate('close',{visual:Object.assign({},DURAND,{tagPos:'bl'})});
+// Two class days (2026-12-01): Day 1 lands on the Toussaint print; Day 2 asks
+// its question over the Bastille again, on purpose, as a callback to Day 1.
+setTemplate('close1',{visual:Object.assign({},TOUSSAINT,{tagPos:'bl'})});
+setTemplate('question2',{visual:Object.assign({},BASTILLE,{tagPos:'bl'})});
 })();

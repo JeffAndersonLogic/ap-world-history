@@ -157,7 +157,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "footer": "New political ideas about the individual, natural rights and the social contract.",
       "kc": "KC-5.3.I.A",
       "template": {
-        "pictureHeight": 210,
+        "pictureHeight": 222,
         "panels": [
           {
             "tag": "Thomas Hobbes",
@@ -186,6 +186,16 @@ window.BEHISTORICAL_STUDENT_DECK = {
               "alt": "Detail of an anonymous painted portrait of Montesquieu in left profile, with curled grey hair and a golden-brown draped garment",
               "credit": "Anonymous, Montesquieu (detail), 18th century · Palace of Versailles · Public domain painting",
               "ratio": 0.8272827282728272,
+              "fit": "contain"
+            }
+          },
+          {
+            "tag": "Jean-Jacques Rousseau",
+            "visual": {
+              "url": "../assets/images/topics/5-1/5.1%20Rousseau.jpg",
+              "alt": "Color print of Jean-Jacques Rousseau inside an oval frame: a middle-aged man with a curled grey wig, a slight smile, a white cravat and a buttoned grey-brown coat, against a grey-green background",
+              "credit": "Pierre Michel Alix, after Garneray, Jean-Jacques Rousseau, color aquatint, 1791 · Metropolitan Museum of Art · Public domain",
+              "ratio": 0.835509138381201,
               "fit": "contain"
             }
           }

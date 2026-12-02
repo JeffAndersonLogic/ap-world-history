@@ -59,7 +59,9 @@ const TOOLS = [
   // entry that has gained dates, so the flag cannot outlive the reason for it.
   { kind: 'lesson', unit: '5', key: '5.1', title: 'The Enlightenment', href: 'topic-5-1-os.html' },
   { kind: 'lesson', unit: '5', key: '5.2', title: 'Nationalism and Revolutions', href: 'topic-5-2-os.html' },
-  { kind: 'lesson', unit: '5', key: '5.3', title: 'The Industrial Revolution Begins', href: 'topic-5-3-os.html' },
+  // 5.3 lost its December dates on 2026-12-01, when 5.2 became two class
+  // days and Jeff moved 5.3 to next semester, so it is undated again.
+  { kind: 'lesson', unit: '5', key: '5.3', title: 'The Industrial Revolution Begins', href: 'topic-5-3-os.html', undated: true },
   { kind: 'lesson', unit: '5', key: '5.4', title: 'Industrialization Spreads in the Period from 1750 to 1900', href: 'topic-5-4-os.html', undated: true },
   { kind: 'lesson', unit: '5', key: '5.5', title: 'Technology of the Industrial Age', href: 'topic-5-5-os.html', undated: true },
   { kind: 'lesson', unit: '5', key: '5.6', title: "Industrialization: Government's Role from 1750 to 1900", href: 'topic-5-6-os.html', undated: true },

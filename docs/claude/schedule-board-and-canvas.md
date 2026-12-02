@@ -151,6 +151,29 @@ carries a `beInTheRoom` field at all: those are two different tests in the
 renderer, a topic with the field and no url really does show a Module 10 after a
 Module 08, and quietly renumbering it here would stop matching the cards.
 
+## A topic taught over two class days
+
+Added 2026-12-01, when Jeff split Topic 5.2 ("WAY too much content to cover in one class
+period"). A topic can run over more than one meeting per cohort. Each of its schedule days
+carries **`part`** (1, 2, ...) and may carry **`targets`**, the numbers of the lesson's
+learning targets and success criteria that day shows (`targets: [1, 2]` on Day 1,
+`targets: [3]` on Day 2). The wording stays in the lesson data; the schedule only picks.
+`modules` is that day's list, so Day 1 and Day 2 name different work.
+
+- **The TODAY board** titles the day "Nationalism and Revolutions, Day 1 of 2" and shows
+  only that day's targets and modules.
+- **Canvas** gets one calendar event per day (`APW - 5.2 Day 1 - ...`), because an event
+  carries one date per section, each with its own overview (`OVERVIEWS['5.2 Day 1']`), and
+  **one assignment for the topic**: every target, the days' modules in order, taught on
+  both days and due after the last. Students gather the whole topic into one submission.
+- **The Teaching OS deck stays one deck**, with `meta.days` naming the slide each day starts
+  on; see "Topics taught over two days" in `docs/TEACHING-OS.md`.
+- **The teacher command center's Today panel** says "Topic 5.2, Day 2".
+
+The shared rules are `scripts/lib/topic-parts.js`, read by both builders.
+`scripts/test/topic-parts.test.js` checks them with negative controls and checks the real
+board and Canvas files; `schedule-cohorts.test.js` compares the two rooms day by day.
+
 ## The wordmark in Canvas
 
 The supplied Globe O artwork is now the canonical brand (Jeff, 2026-10-30).

@@ -62,6 +62,7 @@ const vm = require('vm');
 const { cohort: lookupCohort } = require('./lib/cohorts.js');
 const { unitModules, foundationsModules } = require('./lib/module-list.js');
 const { renderPastePage, anchorFor } = require('./lib/canvas-paste-page.js');
+const { partLabel, pickNumbered, partProblems } = require('./lib/topic-parts');
 
 const ROOT = path.resolve(__dirname, '..');
 const OUT = path.join(ROOT, 'docs', 'canvas', 'calendar-events.md');
@@ -199,6 +200,10 @@ const OVERVIEWS = {
   '4.8': "Last class ended with a question: trade, work, and the social ladder all moved between 1450 and 1750, so which change mattered most, and what stayed the same? Today you answer it with an argument. Follow the new trade in sugar, silver, and cloth all the way to the people: the workers it needed, the society of masters and slaves it built on Barbados, and the villages it changed in Africa. Then name what stayed the same, connect your evidence, and write a thesis.",
   '5.1': "Last unit ended with a question: by 1750 the oceans were joined and states were stronger than ever, so who do those states belong to? Today you meet the writers who asked every king, church, and noble the same question: by what right? You will learn their new answers, natural rights, the social contract, and religious toleration, see how the ideas spread before the Atlantic revolutions, and follow them into the 1800s, as reformers ended slavery and serfdom, widened the vote, and women demanded equal rights. Then you decide how much had really changed by 1900.",
   '5.2': "By 1789 the new ideas about rights were everywhere educated people read, but ideas alone never overthrew a king. Today you find out what else it took: a grievance, the words to name it, and a chance to act, in America, France, Haiti, and Spanish America, and you see how each revolution helped another one start or win. Then you follow what they left behind, new countries, new ideas about government, and a new loyalty to the nation that joined Italy and Germany together and broke the Balkans away from the Ottoman Empire.",
+  // A two-day topic's events, one per day, keyed by topic and day (Jeff,
+  // 2026-12-01). The topic's one assignment keeps the whole overview above.
+  '5.2 Day 1': "By 1789 the new ideas about rights were everywhere educated people read, but ideas alone never overthrew a king. Today you find out what else it took: a grievance, the words to name it, and a chance to act, in America, France, Haiti, and Spanish America, and you see how each revolution helped another one start or win. Next class, you follow what the revolutions left behind.",
+  '5.2 Day 2': "Last class you saw what it took to start a revolution. Today you follow what the revolutions left behind: new countries, new ideas about government such as liberalism and democracy, and a new loyalty to the nation that joined Italy and Germany together and broke the Balkans away from the Ottoman Empire. Class opens with a look at the whole class's Checkpoint 1 answers.",
   '5.3': "Even before Paris argued about rights, a different revolution had begun in Britain: a change in how things were made. Today you find out why it began there. Nature gave Britain coal, iron, and water close together, and a shortage of wood that pushed it to coal. People built the rest: better farms, growing towns, laws that protected property, cotton from abroad, and money to invest. Then you see what the factory changed: it put the work in one place and gave each worker one small job.",
   '5.4': "The factory did not stay in Britain. Today you follow where it went and what carried it there: skilled people like Samuel Slater, who built spinning machines in America from memory, then British machines and investors' money, to other parts of Europe, the United States, Russia, and Japan. Then you find out what happened to India and China, which made most of the world's goods in 1750. They kept making cloth and ships, but their share of the world's goods shrank.",
   '5.5': "Factories needed power, and most coal was still burned for heat. Today you follow how machines unlocked the energy stored in coal and then oil, from Newcomen's mine pump and Watt's engine to the first cars. Then you see what that energy made: cheap steel, new dyes, electric power, and precise machines. Finally you trace how railroads, steamships, and the telegraph reached the middle of continents, and how that led to more trade and more migration.",
@@ -520,7 +525,7 @@ function band(topic) {
     lines.push(
       `        <span style="display: inline-block; padding-right: 22px;">${seal(c)}` +
       `<span style="padding-left: 8px; font-weight: bold; letter-spacing: 0.12em; text-transform: uppercase; color: ${c.onDark};">${esc(c.label)}</span>` +
-      `<span style="padding-left: 8px; color: ${PAPER};">${esc(longDate(m.date))}</span></span>`
+      `<span style="padding-left: 8px; color: ${PAPER};">${esc(m.taught || longDate(m.date))}</span></span>`
     );
   });
   lines.push('    </div>', '</div>');
@@ -973,8 +978,15 @@ function build() {
     }
 
     const code = found ? found.key : (entry.topicTitle || entry.date);
-    const targets = found ? found.learningTargets : (entry.learningTargets || []);
-    const criteria = found ? found.successCriteria : (entry.successCriteria || []);
+    const targetsAll = found ? found.learningTargets : (entry.learningTargets || []);
+    const criteriaAll = found ? found.successCriteria : (entry.successCriteria || []);
+    // A topic taught over two days: each day's event shows only that day's
+    // targets, picked by number (scripts/lib/topic-parts.js); the topic's one
+    // assignment shows them all.
+    const say = (m) => warn(`${entry.date} (${code}): ${m}`);
+    const targets = found ? pickNumbered(targetsAll, entry.targets, say) : targetsAll;
+    const criteria = found ? pickNumbered(criteriaAll, entry.targets, say) : criteriaAll;
+    const part = found && entry.part ? Number(entry.part) : 0;
 
     // A day with no `topic` is an assessment or a flex day. It has no targets
     // of its own by design, so it gets a sentence rather than a warning and an
@@ -1039,6 +1051,10 @@ function build() {
       title: entry.topicTitle || (found ? found.title : ''),
       targets,
       criteria,
+      targetsAll,
+      criteriaAll,
+      part,
+      partLabel: part ? partLabel(entry, calendar) : '',
       modules: allModules,
       required,
       hasRequired: Boolean(entry.modules),
@@ -1059,10 +1075,14 @@ function build() {
      wrong date. */
   const topics = [];
   const byCode = new Map();
+  for (const p of partProblems(calendar)) warn(p);
   for (const day of days) {
-    let topic = byCode.get(day.code);
+    // A two-day topic is one event per day (Canvas gives an event one date
+    // per section), so its days fold by topic and part.
+    const eventKey = day.part ? `${day.code}|${day.part}` : day.code;
+    let topic = byCode.get(eventKey);
     if (!topic) {
-      let overview = OVERVIEWS[day.code];
+      let overview = (day.part && OVERVIEWS[`${day.code} Day ${day.part}`]) || OVERVIEWS[day.code];
       if (!overview) {
         overview = day.title || day.code ? esc((index.get(String(day.code).toLowerCase()) || {}).subtitle || '') : '';
         warn(`${day.code}: no OVERVIEW prose written. Falling back to the lesson subtitle; add an entry to OVERVIEWS in scripts/build-canvas-events.js.`);
@@ -1073,10 +1093,15 @@ function build() {
         unit: day.unit,
         title: day.title,
         heading: day.isTopicDay
-          ? `Topic ${day.code}${day.title ? ': ' + day.title : ''}`
+          ? `Topic ${day.code}${day.partLabel ? ', ' + day.partLabel : ''}${day.title ? ': ' + day.title : ''}`
           : (day.title || day.code),
+        part: day.part,
+        partLabel: day.partLabel,
+        topicHeading: day.isTopicDay ? `Topic ${day.code}${day.title ? ': ' + day.title : ''}` : (day.title || day.code),
+        targetsAll: day.targetsAll,
+        criteriaAll: day.criteriaAll,
         overview,
-        assignmentOverview: ASSIGNMENT_OVERVIEWS[day.code] || overview,
+        assignmentOverview: ASSIGNMENT_OVERVIEWS[day.code] || (day.part && OVERVIEWS[day.code]) || overview,
         targets: day.targets,
         criteria: day.criteria,
         modules: day.modules,
@@ -1096,7 +1121,7 @@ function build() {
           : 'See the targets for the topics this assessment covers.',
         meetings: []
       };
-      byCode.set(day.code, topic);
+      byCode.set(eventKey, topic);
       topics.push(topic);
     }
 
@@ -1220,7 +1245,7 @@ function build() {
     out.push(`## ${topic.heading}`);
     out.push('');
     // A day with no topic number (a work day, an exam) has its title as its code; say it once.
-    const eventTitle = `APW - ${topic.code}${topic.title && topic.title !== topic.code ? ' - ' + topic.title : ''}`;
+    const eventTitle = `APW - ${topic.code}${topic.part ? ' Day ' + topic.part : ''}${topic.title && topic.title !== topic.code ? ' - ' + topic.title : ''}`;
     out.push(`**Event title:** \`${eventTitle}\``);
     out.push('');
     out.push('**Assign to, one row per section:**');
@@ -1237,9 +1262,9 @@ function build() {
     out.push('```');
     out.push('');
     eventEntries.push({
-      anchor: anchorFor(topic.code),
+      anchor: anchorFor(topic.part ? `${topic.code}-day-${topic.part}` : topic.code),
       unit: topic.unit,
-      navLabel: /^(\d+\.\d+|F\d+)$/i.test(topic.code) ? topic.code : topic.heading,
+      navLabel: topic.part ? `${topic.code} Day ${topic.part}` : /^(\d+\.\d+|F\d+)$/i.test(topic.code) ? topic.code : topic.heading,
       heading: topic.heading,
       titleLabel: 'Event title',
       title: eventTitle,
@@ -1313,7 +1338,39 @@ function build() {
   const splitAssessmentTitles = new Set((schedule.assessments || [])
     .filter((a) => a && a.greenDate && a.silverDate)
     .map((a) => a.title));
-  const assignmentTopics = topics.filter((t) => !splitAssessmentTitles.has(t.code));
+  /* A two-day topic has one event per day but one assignment: the students
+     gather every module of the topic into one Canvas submission. Its parts
+     merge here: every target, the days' required modules in order, and each
+     section taught on every day of the topic and due after the last. */
+  const merged = [];
+  const partsByCode = new Map();
+  for (const t of topics) {
+    if (!t.part) { merged.push(t); continue; }
+    if (!partsByCode.has(t.code)) {
+      const whole = Object.assign({}, t, {
+        part: 0, partLabel: '', heading: t.topicHeading, overview: OVERVIEWS[t.code] || t.overview,
+        targets: t.targetsAll, criteria: t.criteriaAll,
+        required: [], hasRequired: true, meetings: [], parts: []
+      });
+      partsByCode.set(t.code, whole);
+      merged.push(whole);
+    }
+    partsByCode.get(t.code).parts.push(t);
+  }
+  for (const whole of partsByCode.values()) {
+    whole.parts.sort((a, b) => a.part - b.part);
+    for (const p of whole.parts) {
+      whole.hasRequired = whole.hasRequired && p.hasRequired;
+      for (const m of p.required) if (!whole.required.some((r) => r.number === m.number)) whole.required.push(m);
+    }
+    const last = whole.parts[whole.parts.length - 1];
+    whole.homework = last.homework;
+    whole.meetings = last.meetings.map((m) => Object.assign({}, m, {
+      taught: whole.parts.map((p) => (p.meetings.find((x) => x.cohort.key === m.cohort.key) || {}).date)
+        .filter(Boolean).map(longDate).join(' and ')
+    }));
+  }
+  const assignmentTopics = merged.filter((t) => !splitAssessmentTitles.has(t.code));
   const built = assignmentTopics.filter((t) => t.hasRequired && t.required.length);
   const pending = assignmentTopics.filter((t) => !(t.hasRequired && t.required.length));
 
@@ -1395,7 +1452,7 @@ function build() {
     asg.push('| Section | Taught | Due |');
     asg.push('| --- | --- | --- |');
     for (const m of topic.meetings) {
-      asg.push(`| ${m.cohort.label} | ${longDate(m.date)} | ${m.due || 'no later meeting'} |`);
+      asg.push(`| ${m.cohort.label} | ${m.taught || longDate(m.date)} | ${m.due || 'no later meeting'} |`);
     }
     asg.push('');
     const assignmentHtml = buildAssignment(topic);
@@ -1411,7 +1468,7 @@ function build() {
       meta: [['Required', requiredLine],
         ['Assignment name', 'Not generated: it must match PowerSchool character for character. See Section 2 of CANVAS-BUILD-GUIDE.md.']],
       rowHeads: ['Section', 'Taught', 'Due'],
-      rows: topic.meetings.map((m) => [m.cohort.label, longDate(m.date), m.due || 'no later meeting']),
+      rows: topic.meetings.map((m) => [m.cohort.label, m.taught || longDate(m.date), m.due || 'no later meeting']),
       html: assignmentHtml
     });
   }

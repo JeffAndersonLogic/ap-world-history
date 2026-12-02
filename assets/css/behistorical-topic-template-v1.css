@@ -373,3 +373,69 @@
   .evidence-entry-grid { grid-template-columns: 1fr; }
   .ap-alignment { border-radius: 14px; }
 }
+
+/* Student reading layout, shared by every Unit and Foundations module.
+   Separate reading, numbered choices and writing without changing the task. */
+.module-reading-layout {
+  --module-reading-measure: 74ch;
+  --module-reading-gap: 1.25rem;
+}
+.module-reading-layout > * + * { margin-top: 24px; }
+.module-reading-layout :is(.card,.foundation-card,.prompt-box) { padding: clamp(18px,3vw,28px); }
+.module-reading-layout :is(.card,.foundation-card,.prompt-box) > :is(h3,h4) { margin-bottom: 16px; }
+.module-reading-layout :is(.card,.foundation-card,.prompt-box) > p,
+.module-reading-layout .module-reading-text > p,
+.module-reading-layout blockquote {
+  max-width: var(--module-reading-measure);
+  line-height: 1.8;
+  overflow-wrap: break-word;
+}
+.module-reading-layout :is(.card,.foundation-card,.prompt-box) > p,
+.module-reading-layout .module-reading-text > p { margin: 0 0 var(--module-reading-gap); }
+.module-reading-layout .module-reading-text > p:last-child { margin-bottom: 0; }
+.module-reading-layout .module-reading-text { margin: 0 0 var(--module-reading-gap); }
+.module-reading-layout :is(.card,.foundation-card) > :last-child { margin-bottom: 0; }
+.module-reading-layout .module-reading-list {
+  display: grid;
+  gap: 16px;
+  padding: 0;
+  margin: 20px 0;
+  list-style: none;
+}
+.module-reading-layout .module-reading-list > li {
+  min-width: 0;
+  padding: 18px 20px;
+  border: 1px solid var(--paper-line,#d8d0c2);
+  border-left: 5px solid var(--burnished-bronze,#8c5a2b);
+  border-radius: 12px;
+  background: var(--clean-paper,#fffdf8);
+  color: var(--ink,#1a1c1d);
+  line-height: 1.75;
+  overflow-wrap: break-word;
+}
+.module-reading-layout .module-reading-choices {
+  grid-template-columns: repeat(auto-fit,minmax(min(100%,15rem),1fr));
+}
+.module-reading-layout .module-response-label {
+  display: block;
+  margin: 24px 0 12px;
+  padding-top: 20px;
+  border-top: 2px solid var(--paper-line,#d8d0c2);
+  color: var(--oxidized-brown,#6b3e1f);
+  font-family: "Montserrat",Inter,Arial,sans-serif;
+  font-weight: 800;
+  font-size: .9rem;
+  line-height: 1.5;
+}
+.module-reading-layout textarea.response-area { line-height: 1.75; min-height: 190px; }
+.module-reading-layout .question { margin-block: 16px; line-height: 1.8; }
+.module-reading-layout .question > strong:first-child { display: block; margin-bottom: 8px; }
+.module-reading-layout :is(.skill-step,.coach-prompt,.checkpoint-focus) { line-height: 1.75; }
+.module-reading-layout :is(.writing-move-steps,.writing-move-avoid,.ap-quality-check ul) li + li { margin-top: 10px; }
+.module-reading-layout .confidence-block { margin-top: 20px; }
+@media(max-width:620px) {
+  .module-reading-layout .module-reading-choices { grid-template-columns: minmax(0,1fr); }
+  .module-reading-layout .prompt-box { padding: 14px; }
+  .module-reading-layout .module-reading-list > li { padding: 14px 12px; }
+  .module-reading-layout > * + * { margin-top: 20px; }
+}

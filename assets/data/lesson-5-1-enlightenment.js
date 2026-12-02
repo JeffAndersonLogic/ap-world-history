@@ -119,7 +119,20 @@ window.BEHISTORICAL_LESSON = {
   lecture: {
     title: "By What Right?",
     intro: "Use these cards to see how a new way of finding out what is true led writers to question every old authority, the new answers they gave, how the ideas spread before the revolutions, and how reformers pressed the same words further between 1750 and 1900.",
-    videos: [],
+    videos: [
+      {
+        title: "The ENLIGHTENMENT, Explained [AP World History Review—Unit 5 Topic 1]",
+        url: "https://youtu.be/teTYdvjpSoM",
+        youtubeId: "teTYdvjpSoM",
+        prompt: "Use this clip to review how Enlightenment thinkers used reason and evidence to question kings and official churches. As you watch, write down one new idea about government (natural rights or the social contract) and one reform it later fed, such as ending slavery or votes for women."
+      },
+      {
+        title: "Do We Need Government? (The Social Contract) – 8-Bit Philosophy (Wisecrack)",
+        url: "https://youtu.be/ttu8va9_x1g",
+        youtubeId: "ttu8va9_x1g",
+        prompt: "This clip compares two answers about why people agree to be governed: Thomas Hobbes's older answer (1651), that people should give one ruler unlimited power, and Jean-Jacques Rousseau's Enlightenment answer (1762). As you watch, write down what each one says people give up and what they get in return. Then say which answer Locke would have argued against, and why."
+      }
+    ],
     segments: [
       {
         title: "The Old Answer and a New Way of Knowing",

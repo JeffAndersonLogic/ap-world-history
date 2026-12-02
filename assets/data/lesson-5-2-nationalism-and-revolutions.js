@@ -40,12 +40,12 @@ window.BEHISTORICAL_LESSON = {
       theme: "Governance"
     },
     {
-      target: "I can explain what the American, French, Haitian, and Spanish American revolutions created, including independent states in the Americas and new ideas about government such as liberalism and democracy, and how each revolution helped another one start or win.",
+      target: "I can explain what the American, French, Haitian, and Spanish American revolutions created, including independent states in the Americas, and how each revolution helped another one start or win.",
       kc: 'KC-5.3.III.B',
       theme: "Governance"
     },
     {
-      target: "I can explain how a new loyalty to the nation, built on a shared language, religion, customs, and homeland, was used by governments and by nationalists to join some states together and to pull peoples away from empires.",
+      target: "I can explain the new ideas about government the revolutions left behind, such as liberalism and democracy, and how a new loyalty to the nation, built on a shared language, religion, customs, and homeland, was used by governments and by nationalists to join some states together and to pull peoples away from empires.",
       kc: 'KC-5.3.II.iii',
       theme: "Governance"
     }
@@ -57,12 +57,12 @@ window.BEHISTORICAL_LESSON = {
       theme: "Governance"
     },
     {
-      criteria: "I can name what one revolution created (such as the United States, a republic under its 1787 Constitution, Haiti in 1804, or the independent countries of Spanish America by 1826), explain one link in the chain (such as France's debt from the American war, or Haiti's help to Bolívar in 1816), and explain liberalism or democracy as a new idea about government.",
+      criteria: "I can name what one revolution created (such as the United States, a republic under its 1787 Constitution, Haiti in 1804, or the independent countries of Spanish America by 1826) and explain one link in the chain (such as France's debt from the American war, or Haiti's help to Bolívar in 1816).",
       kc: 'KC-5.3.III.B',
       theme: "Governance"
     },
     {
-      criteria: "I can explain what a nation is (people who share a language, a religion, customs, and a homeland), give one example of a government using national loyalty (revolutionary France in 1793) or building a shared loyalty to hold back nationalism (Ottomanism), and give one example of nationalism joining states (Italy in 1861 or Germany in 1871) and one of it pulling a people away from an empire (Greece in 1830, or Serbia, Montenegro, or Romania in 1878).",
+      criteria: "I can explain liberalism or democracy as a new idea about government, explain what a nation is (people who share a language, a religion, customs, and a homeland), give one example of a government using national loyalty (revolutionary France in 1793) or building a shared loyalty to hold back nationalism (Ottomanism), and give one example of nationalism joining states (Italy in 1861 or Germany in 1871) and one of it pulling a people away from an empire (Greece in 1830, or Serbia, Montenegro, or Romania in 1878).",
       kc: 'KC-5.3.II.iii',
       theme: "Governance"
     }
@@ -115,7 +115,14 @@ window.BEHISTORICAL_LESSON = {
   lecture: {
     title: "How Revolutions Made Nations",
     intro: "Use these cards to see what caused each revolution, how each one helped another start or win, what the revolutions created, and how the nation became the new loyalty that joined some states together and pulled peoples away from empires.",
-    videos: [],
+    videos: [
+      {
+        title: "NATIONALISM and REVOLUTIONS, 1750-1900 [AP World History Review—Unit 5 Topic 2]",
+        url: "https://youtu.be/AD5YKzFgqEc",
+        youtubeId: "AD5YKzFgqEc",
+        prompt: "Use this clip to review why revolutions swept the Atlantic world and how nationalism reshaped states. As you watch, pick two revolutions and note for each the grievance, the idea or document people rallied around, and the new state it created."
+      }
+    ],
     segments: [
       {
         title: "The Recipe, and America's Revolution",

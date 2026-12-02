@@ -69,6 +69,7 @@ const SUITES = {
     ['scripts/test/socrates-contract.test.js', 'AI coach kit reproducible, persona unit-agnostic'],
     ['scripts/test/final-study-guide.test.js', 'Semester 1 Final Study Guide: reproducible, era cards byte-identical, every topic has Teach Me'],
     ['scripts/test/writing-moves.test.js', 'Writing moves and Yukichi: generated files reproduce, CED citations resolve, no point language, pages load the data'],
+    ['scripts/test/module-reading.test.js', 'Module reading layout: lossless paragraph/list structure and shared renderer copies'],
     ['scripts/test/readings-parse.test.js', '77 reading script blocks are valid JavaScript'],
     ['scripts/test/ap-practice-units12.test.js', 'Units 1-2 AP practice rigor and CED alignment'],
     ['scripts/test/ced-source.test.js', 'the story starts from the CED: lesson data, contracts, story maps and story drafts match the College Board source'],
@@ -83,10 +84,13 @@ const SUITES = {
     ['scripts/test/image-check-throttle.test.js', 'rate limiting is not reported as a broken image'],
     ['scripts/test/evidence-image-surgery.test.js', 'Module 07 image candidates splice the right bytes'],
     ['scripts/test/schedule-cohorts.test.js', 'green/silver alternation, due dates, generated board and Canvas events'],
+    ['scripts/test/topic-parts.test.js', 'a topic taught over two class days: numbered days, each day\'s targets on the board, one Canvas event per day and one assignment'],
     ['scripts/test/teacher-today.test.js', 'the Today panel routes a date to the right teacher surface'],
     ['scripts/test/topic-audit-coverage.test.js', 'topic audit records, coverage index, and the freshness check going quiet']
   ],
   browser: [
+    ['scripts/test/module-reading.browser.test.js', 'Module reading clarity: source choices, response labels, text preservation and mobile layout'],
+    ['scripts/test/yukichi-bridge.browser.test.js', 'Yukichi: assignment and draft copy, source context, revision capture, and clipboard/popup fallbacks'],
     ['scripts/test/sync-page.test.js', 'backup on the real lesson pages: off by default, restore, typing, conflicts, Foundations'],
     ['scripts/test/class-pulse-submit.test.js', 'Class Pulse Submit: off as shipped, receipt fingerprint, kept out of Canvas, restored with the answer'],
     ['scripts/test/class-pulse-reader.test.js', 'Class Pulse Reader: one answer at a time, one retry, stops on a usage limit, keeps nothing'],

@@ -65,7 +65,11 @@ jobs:
     # passing runs to about 35 and 39 of the 45 minutes. Raised before it bites,
     # with room for the next topics' decks. A limit is for a hung run, and a full
     # passing run must fit inside it with room to spare.
-    timeout-minutes: 60
+    # 90, not 60 (2026-11-30): the browser suite itself took 54 to 59 minutes on
+    # every run that day, and three runs from three branches were cancelled at
+    # 60 with the suite still going, one of them Unit 5's videos partway into the
+    # last step. Same rule as each raise before it.
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
 
