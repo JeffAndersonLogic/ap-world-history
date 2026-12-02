@@ -121,6 +121,18 @@ window.BEHISTORICAL_LESSON = {
         url: "https://youtu.be/AD5YKzFgqEc",
         youtubeId: "AD5YKzFgqEc",
         prompt: "Use this clip to review why revolutions swept the Atlantic world and how nationalism reshaped states. As you watch, pick two revolutions and note for each the grievance, the idea or document people rallied around, and the new state it created."
+      },
+      {
+        title: "What caused the French Revolution? - Tom Mullaney | TED-Ed",
+        url: "https://youtu.be/PBn7iWzrKoI",
+        youtubeId: "PBn7iWzrKoI",
+        prompt: "Use this clip to see the recipe at work in one country. As you watch, write down France's grievance (who paid and who did not), the document the revolutionaries rallied around, and the chance that let the revolution start in 1789."
+      },
+      {
+        title: "Revolutions 101 | National Geographic",
+        url: "https://youtu.be/856kcVieUgU",
+        youtubeId: "856kcVieUgU",
+        prompt: "Use this clip to compare revolutions side by side. As you watch, note what the American, French and Latin American revolutions had in common, then name one way one of them was different. The clip also covers Russia in 1917, which belongs to Unit 7, not this topic."
       }
     ],
     segments: [
