@@ -50,7 +50,7 @@ window.BEHISTORICAL_LESSON = {
 
   successCriteria: [
     {
-      criteria: "I can explain two things nature gave Britain (such as coal and iron, the shortage of wood, or rivers, the coast, and canals) and two things people built (such as better farming, towns, patents, cotton from abroad, or saved-up money). For each one, I can say what it made cheaper or possible. I can show one way two of them worked together.",
+      criteria: "I can explain two things nature gave Britain (such as coal and iron, the shortage of wood, or its waterways: rivers and the coast, extended by canals that people dug) and two things people built (such as better farming, towns, patents, cotton from abroad, or saved-up money). For each one, I can say what it made cheaper or possible. I can show one way two of them worked together.",
       kc: "KC-5.1.I.A",
       theme: "Humans and the Environment"
     },

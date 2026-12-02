@@ -2463,7 +2463,7 @@ window.BEHISTORICAL_ANNOUNCEMENTS = {
         { text: 'I can explain how the factory system gathered production in a single place and split the work into specialized jobs, and why that let a mill make more goods.', label: 'Humans and the Environment' }
       ],
       successCriteria: [
-        { text: 'I can explain two things nature gave Britain (such as coal and iron, the shortage of wood, or rivers, the coast, and canals) and two things people built (such as better farming, towns, patents, cotton from abroad, or saved-up money). For each one, I can say what it made cheaper or possible.', label: 'Humans and the Environment' },
+        { text: 'I can explain two things nature gave Britain (such as coal and iron, the shortage of wood, or its waterways: rivers and the coast, extended by canals that people dug) and two things people built (such as better farming, towns, patents, cotton from abroad, or saved-up money). For each one, I can say what it made cheaper or possible.', label: 'Humans and the Environment' },
         { text: 'I can show one way two of them worked together.', label: 'Humans and the Environment' },
         { text: 'I can describe the putting-out system, explain how a mill like Arkwright\'s at Cromford (1771) brought workers to water-powered machines in one building, explain how the work in a cotton mill was split into steps (carding, drawing, roving, and spinning) with each worker tending one, use Adam Smith\'s pin workshop (1776) to explain why splitting the work made more goods, and connect the factory to one environmental factor, such as the water that turned its wheel.', label: 'Humans and the Environment' }
       ],
@@ -2491,7 +2491,7 @@ window.BEHISTORICAL_ANNOUNCEMENTS = {
         { text: 'I can explain how the factory system gathered production in a single place and split the work into specialized jobs, and why that let a mill make more goods.', label: 'Humans and the Environment' }
       ],
       successCriteria: [
-        { text: 'I can explain two things nature gave Britain (such as coal and iron, the shortage of wood, or rivers, the coast, and canals) and two things people built (such as better farming, towns, patents, cotton from abroad, or saved-up money). For each one, I can say what it made cheaper or possible.', label: 'Humans and the Environment' },
+        { text: 'I can explain two things nature gave Britain (such as coal and iron, the shortage of wood, or its waterways: rivers and the coast, extended by canals that people dug) and two things people built (such as better farming, towns, patents, cotton from abroad, or saved-up money). For each one, I can say what it made cheaper or possible.', label: 'Humans and the Environment' },
         { text: 'I can show one way two of them worked together.', label: 'Humans and the Environment' },
         { text: 'I can describe the putting-out system, explain how a mill like Arkwright\'s at Cromford (1771) brought workers to water-powered machines in one building, explain how the work in a cotton mill was split into steps (carding, drawing, roving, and spinning) with each worker tending one, use Adam Smith\'s pin workshop (1776) to explain why splitting the work made more goods, and connect the factory to one environmental factor, such as the water that turned its wheel.', label: 'Humans and the Environment' }
       ],

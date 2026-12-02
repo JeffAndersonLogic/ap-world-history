@@ -60,7 +60,7 @@ const UNIT5_CARDS = [
     know: [
       'Revolutionary documents that carried Enlightenment ideas: the Declaration of Independence (1776), the Declaration of the Rights of Man and of the Citizen (1789), and Bolívar’s Letter from Jamaica (1815)',
       'The American Revolution and its republic as a model for the revolutions that followed',
-      'The Haitian Revolution (Haiti independent in 1804) and the Latin American independence movements (Spanish America independent by 1826)',
+      'The Haitian Revolution (Haiti independent in 1804) and the Latin American independence movements (most of Spanish America independent by 1826; Spain kept Cuba and Puerto Rico)',
       'Discontent with kings and empires encouraging new ideas about government, including democracy and liberalism',
       'Nationalism: a shared sense of belonging built on language, religion, customs, and homeland, sometimes used by governments to build unity, as with Ottomanism',
       'Nationalists joining states together (Italy, 1861; Germany, 1871) and pulling peoples away from empires (Greece, 1830; Serbia, Montenegro, and Romania, 1878)'
@@ -75,7 +75,7 @@ const UNIT5_CARDS = [
   {
     topic: '5.3', title: 'Industrial Revolution Begins',
     know: [
-      'What nature gave Britain: coal and iron, rivers, a long coast, and canals, plus a shortage of wood that made coal valuable',
+      'What nature gave Britain: coal and iron; rivers and a long coast, extended by canals that people dug; and a shortage of wood that made coal valuable',
       'What people built: better farming, growing towns, laws that protected private property, resources from abroad such as cotton, and saved-up capital to invest',
       'The putting-out system, in which families made goods at home for merchants',
       'The factory system: Arkwright’s mill at Cromford (1771) brought workers to water-powered machines in one building',
