@@ -873,11 +873,17 @@ window.BEHISTORICAL_STUDENT_DECK = {
     },
     {
       "kind": "launch-pad",
-      "eyebrow": "Day 2 Work Time · Modules 08, 10",
+      "eyebrow": "Day 2 Work Time · Modules 07, 08, 10",
       "title": "Now you do the history.",
       "footer": "In this order. Skill Builder not finished on Day 1? Do it first. Checkpoint 2 not finished in class? It is homework.",
       "template": {
         "modules": [
+          {
+            "code": "Module 07",
+            "name": "Evidence Lab",
+            "note": "Two cards: what each shows about a cause or an effect, and what it cannot tell you.",
+            "url": "../unit-5/lesson-5-2-nationalism-and-revolutions.html#modules"
+          },
           {
             "code": "Module 08",
             "name": "Primary Source",

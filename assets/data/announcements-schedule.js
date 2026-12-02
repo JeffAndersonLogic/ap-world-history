@@ -1177,8 +1177,9 @@ window.BEHISTORICAL_SCHEDULE = {
     // Canvas event show that day (they stay written once, in the lesson data).
     // Day 1: the revolutions, sections I to IV; 02 (sections 1 to 5), 05, 06.
     // Day 2: opens with Class Pulse on Checkpoint 1, then sections V and VI;
-    // 02 (sections 6 and 7), 08, 10. Canvas gets one event per day and one
-    // assignment for the topic (scripts/build-canvas-events.js).
+    // 02 (sections 6 and 7), 07 (Jeff, 2026-12-02), 08, 10. Canvas gets one
+    // event per day and one assignment for the topic
+    // (scripts/build-canvas-events.js).
     // 5.3's first days, Green Friday December 4 and Silver Monday December 7,
     // became Day 2 (2026-12-01).
     {
@@ -1205,7 +1206,7 @@ window.BEHISTORICAL_SCHEDULE = {
       topic: '5.2',
       part: 2,
       targets: [3],
-      modules: ['02', '08', '10'],
+      modules: ['02', '07', '08', '10'],
       homework: 'Finish Checkpoint 2, and any other required 5.2 module you did not complete in class.'
     },
     {
@@ -1214,7 +1215,7 @@ window.BEHISTORICAL_SCHEDULE = {
       topic: '5.2',
       part: 2,
       targets: [3],
-      modules: ['02', '08', '10'],
+      modules: ['02', '07', '08', '10'],
       homework: 'Finish Checkpoint 2, and any other required 5.2 module you did not complete in class.'
     },
 

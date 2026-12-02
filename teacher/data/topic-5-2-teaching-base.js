@@ -114,7 +114,7 @@ window.BEHISTORICAL_TEACHING = {
   // schedule's (assets/data/announcements-schedule.js).
   outline: {
     // One list per day, in day order: the schedule's modules for Day 1, then Day 2.
-    required: ['02 First & 10, sections 1 to 5 (Day 1)', '05 Skill Builder (Day 1)', '06 Checkpoint 1 (Day 1)', '02 First & 10, sections 6 and 7 (Day 2)', '08 Primary Source (Day 2)', '10 Checkpoint 2 (Day 2)'],
+    required: ['02 First & 10, sections 1 to 5 (Day 1)', '05 Skill Builder (Day 1)', '06 Checkpoint 1 (Day 1)', '02 First & 10, sections 6 and 7 (Day 2)', '07 Evidence Lab (Day 2)', '08 Primary Source (Day 2)', '10 Checkpoint 2 (Day 2)'],
     sections: [
       { label: 'I', title: 'The recipe: grievance, words, a chance', kc: 'Learning Objective C', points: [
         'Many people read Locke and went on obeying their kings',
@@ -232,7 +232,7 @@ window.BEHISTORICAL_TEACHING = {
     { id: 'philippines', label: 'Beyond Europe: the Philippines', range: 'Day 2 · 37-39', minutes: 2, teacher: 'The same idea in a Spanish colony in Asia.', students: 'Find the grievance and the words.', slide: 32 },
     { id: 'retell', label: 'How Revolutions Made Nations', range: 'Day 2 · 39-44', minutes: 5, teacher: 'Students redraw the chain from memory, both days; correct the three myths here.', students: 'Retell the whole topic.', slide: 33 },
     { id: 'synthesis', label: 'Say It in One Sentence', range: 'Day 2 · 44-46', minutes: 2, teacher: 'The objective, answered.', students: 'Fill the sentence from memory.', slide: 34 },
-    { id: 'worktime', label: 'Day 2 Work Time', range: 'Day 2 · 46-84', minutes: 38, teacher: 'Modules 08 and 10: the Primary Source as three short answers, then Checkpoint 2. Students still finishing the Skill Builder do that first. Checkpoint 2 finishes at home if needed.', students: 'Primary Source, then Checkpoint 2.', slide: 35 },
+    { id: 'worktime', label: 'Day 2 Work Time', range: 'Day 2 · 46-84', minutes: 38, teacher: 'Modules 07, 08 and 10: the Evidence Lab on two cards, the Primary Source as three short answers, then Checkpoint 2. Students still finishing the Skill Builder do that first. Checkpoint 2 finishes at home if needed.', students: 'Evidence Lab, Primary Source, then Checkpoint 2.', slide: 35 },
     { id: 'close', label: 'Landing Sentence', range: 'Day 2 · 84-86', minutes: 2, teacher: 'Land the answer and hand off to 5.3.', students: 'Say the topic in one sentence.', slide: 36 }
   ],
 
@@ -842,7 +842,7 @@ window.BEHISTORICAL_TEACHING = {
           'Early finishers: Saint-Domingue Constitution'
         ],
         land: [
-          'Day 1\'s required modules, from the schedule: 02 (the reading, Part 1), 05 and 06. Day 2 carries 08 and 10.',
+          'Day 1\'s required modules, from the schedule: 02 (the reading, Part 1), 05 and 06. Day 2 carries 07, 08 and 10.',
           'The Skill Builder (Module 05) practices the CED\'s suggested skill, 3.C, compare the arguments of two sources. It models the comparison on the 1789 declaration and Toussaint\'s 1793 proclamation, the pair on slide 17, then has students choose a pair, the Declaration of Independence with the Letter from Jamaica or with the 1789 declaration, and write three sentences: each argument in their own words, one way the two agree and one way they differ, and what caused the difference. Circulate for the "because": the difference explained by what caused each document. It ends with a second thesis rep: "What caused the revolutions of 1750 to 1900?" The Writing Move box is folded this time, with a model on a Unit 3 question (how rulers made power look legitimate). Ask: "Which two causes is your thesis promising to prove?"',
           'Checkpoint 1 (Module 06), with no coach, is the diagnostic for Targets 1 and 2: one revolution\'s grievance, words and chance; what it created; and how it helped another revolution start or win, or was helped by one. Liberalism and democracy moved to Checkpoint 2 with the split, because they are Day 2\'s story.',
           'Class Pulse reads only submitted work. Remind students to press Submit on Checkpoint 1 before they leave, or tonight: Day 2 opens with Class Pulse on it.',
@@ -1254,11 +1254,12 @@ window.BEHISTORICAL_TEACHING = {
       }
     },
     {
-      phase: 'worktime', kind: 'launch-pad', eyebrow: 'Day 2 Work Time · Modules 08, 10',
+      phase: 'worktime', kind: 'launch-pad', eyebrow: 'Day 2 Work Time · Modules 07, 08, 10',
       title: 'Now you do the history.',
       footer: 'In this order. Skill Builder not finished on Day 1? Do it first. Checkpoint 2 not finished in class? It is homework.',
       template: {
         modules: [
+          { code: 'Module 07', name: 'Evidence Lab', note: 'Two cards: what each shows about a cause or an effect, and what it cannot tell you.', url: '../unit-5/lesson-5-2-nationalism-and-revolutions.html#modules' },
           { code: 'Module 08', name: 'Primary Source', note: 'The Letter from Jamaica: three short answers.', url: '../unit-5/lesson-5-2-nationalism-and-revolutions.html#modules' },
           { code: 'Module 10', name: 'Checkpoint 2', note: 'Draft, work with Socrates, revise.', url: '../unit-5/lesson-5-2-nationalism-and-revolutions.html#modules' }
         ]
@@ -1266,18 +1267,19 @@ window.BEHISTORICAL_TEACHING = {
       notes: {
         minutes: 38,
         keys: [
-          'Two modules today, in order',
+          'Three modules today, in order',
           'Day 1 leftovers first: Skill Builder, Checkpoint 1 revision',
+          'Evidence Lab: two cards, cause or effect, and a limit',
           'Primary Source: (a), (b), (c), one answer each',
           'Checkpoint 2: new ideas, the nation, joins and pulls away',
           'Checkpoint 2 unfinished = homework',
           'Then Gather All My Work into Canvas'
         ],
         land: [
-          'Day 2\'s required modules, from the schedule: 02 (the reading, Part 2), 08 and 10. Day 1 carried 05 and 06. Students who did not finish the Skill Builder on Day 1 finish it first, and anyone whose Checkpoint 1 the class review showed a gap revises it.',
+          'Day 2\'s required modules, from the schedule: 02 (the reading, Part 2), 07, 08 and 10 (Jeff added 07 on 2026-12-02). Day 1 carried 05 and 06. Students who did not finish the Skill Builder on Day 1 finish it first, and anyone whose Checkpoint 1 the class review showed a gap revises it.',
           'The Primary Source (Module 08), the Letter from Jamaica, is short-answer practice: (a) identify and describe the grievance in Passage 2 (Spain denied creoles their rights and kept them in "a sort of permanent infancy" in public affairs, shut out of governing); (b) explain what Passage 3 suggests about the government he wanted (something other than a wholly representative government, with more authority at the center); (c) explain one way Passage 3 differs from the Declaration of Independence\'s "consent of the governed" and what caused it (Bolívar thought people kept out of governing under Spain were not ready for it, and he had watched Venezuela\'s first republic fall). Ask: "Which part is your explain, and where is its because?"',
           'Checkpoint 2 (Module 10): draft, Socrates, revise. It assesses Target 3 (KC-5.3.IV.A.i, II.ii and II.iii) and declares Causation. Since the two-day split it opens with one sentence on liberalism or democracy as a new idea about government (moved from Checkpoint 1, because it is Day 2\'s story). A strong answer then explains the nation as shared language, religion, customs and homeland; names how a government used shared loyalty (France 1793; Ottomanism as an attempt to hold back nationalism); names a unification (Italy 1861 and 1870, or Germany 1871) and a people pulled away from the Ottoman Empire (Greece 1830, or Serbia, Montenegro and Romania 1878); and says how: nationalists wanted one state with borders to match the nation. The Ottoman Empire itself lasted to 1922; avoid "nationalism broke the Ottoman Empire apart" for this period. The revised answer in the box is what goes to Canvas; if it is not finished in class, it is homework.',
-          'Early finishers: the Evidence Lab (Module 07). Its six cards are three real objects (the "No Stamp Act" teapot, Thévenin\'s 1790 Bastille etching, the 1802 French print of Toussaint) and three verified excerpts (the Declaration of Independence, Toussaint\'s 1793 proclamation, and Bismarck\'s 1862 "iron and blood" remarks). For two cards, students say what kind of source it is, what it shows about a cause or an effect of the revolutions, and what it cannot tell them: the Toussaint print is a French printmaker\'s view, not a Haitian one.',
+          'The Evidence Lab (Module 07), required since 2026-12-02, comes first. Its six cards are three real objects (the "No Stamp Act" teapot, Thévenin\'s 1790 Bastille etching, the 1802 French print of Toussaint) and three verified excerpts (the Declaration of Independence, Toussaint\'s 1793 proclamation, and Bismarck\'s 1862 "iron and blood" remarks). For two cards, students say what kind of source it is, what it shows about a cause or an effect of the revolutions, and what it cannot tell them: the Toussaint print is a French printmaker\'s view, not a Haitian one.',
           'The whole topic goes to Canvas as one assignment: Gather All My Work on the lesson page collects every module\'s answers, Day 1\'s and Day 2\'s.'
         ],
         ask: 'In the Primary Source, which part is your explain, and where is its because? In Checkpoint 2, what is the cause, and what are its effects?',

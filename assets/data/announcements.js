@@ -2418,6 +2418,7 @@ window.BEHISTORICAL_ANNOUNCEMENTS = {
       ],
       modules: [
         { number: '02', title: 'First & 10 Reading' },
+        { number: '07', title: 'Evidence Lab' },
         { number: '08', title: 'Primary Source' },
         { number: '10', title: 'Checkpoint 2' }
       ],
@@ -2441,6 +2442,7 @@ window.BEHISTORICAL_ANNOUNCEMENTS = {
       ],
       modules: [
         { number: '02', title: 'First & 10 Reading' },
+        { number: '07', title: 'Evidence Lab' },
         { number: '08', title: 'Primary Source' },
         { number: '10', title: 'Checkpoint 2' }
       ],
