@@ -2425,7 +2425,7 @@ window.BEHISTORICAL_ANNOUNCEMENTS = {
         { text: 'Finish Checkpoint 2, and any other required 5.2 module you did not complete in class.', due: 'Tuesday, December 8' }
       ],
       homeworkDue: 'Tuesday, December 8',
-      dueDate: '2026-12-10'
+      dueDate: '2026-12-08'
     },
     /* 2026-12-07  <-  lesson-5-2-nationalism-and-revolutions.js */
     {
@@ -2448,16 +2448,72 @@ window.BEHISTORICAL_ANNOUNCEMENTS = {
         { text: 'Finish Checkpoint 2, and any other required 5.2 module you did not complete in class.', due: 'Wednesday, December 9' }
       ],
       homeworkDue: 'Wednesday, December 9',
+      dueDate: '2026-12-09'
+    },
+    /* 2026-12-08  <-  lesson-5-3-industrial-revolution-begins.js */
+    {
+      date: '2026-12-08',
+      cohort: 'green',
+      unit: 'Unit 5: Revolutions',
+      topic: 'The Industrial Revolution Begins',
+      learningTargets: [
+        { text: 'I can explain how Britain\'s environment (its coal, iron, and timber, and its rivers, coast, and canals) and the things people built (better farming, growing towns, laws that protected property, resources from abroad, and saved-up capital) worked together to cause industrial production to grow, starting in Britain.', label: 'Humans and the Environment' },
+        { text: 'I can explain how the factory system gathered production in a single place and split the work into specialized jobs, and why that let a mill make more goods.', label: 'Humans and the Environment' }
+      ],
+      successCriteria: [
+        { text: 'I can explain two things nature gave Britain (such as coal and iron, the shortage of wood, or rivers, the coast, and canals) and two things people built (such as better farming, towns, patents, cotton from abroad, or saved-up money). For each one, I can say what it made cheaper or possible.', label: 'Humans and the Environment' },
+        { text: 'I can show one way two of them worked together.', label: 'Humans and the Environment' },
+        { text: 'I can describe the putting-out system, explain how a mill like Arkwright\'s at Cromford (1771) brought workers to water-powered machines in one building, explain how the work in a cotton mill was split into steps (carding, drawing, roving, and spinning) with each worker tending one, use Adam Smith\'s pin workshop (1776) to explain why splitting the work made more goods, and connect the factory to one environmental factor, such as the water that turned its wheel.', label: 'Humans and the Environment' }
+      ],
+      modules: [
+        { number: '02', title: 'First & 10 Reading' },
+        { number: '05', title: 'AP Skill Builder' },
+        { number: '06', title: 'Checkpoint 1' },
+        { number: '08', title: 'Primary Source' },
+        { number: '10', title: 'Checkpoint 2' }
+      ],
+      homework: [
+        { text: 'Finish Checkpoint 2, and any other required 5.3 module you did not complete in class.', due: 'Thursday, December 10' }
+      ],
+      homeworkDue: 'Thursday, December 10',
+      dueDate: '2026-12-10'
+    },
+    /* 2026-12-09  <-  lesson-5-3-industrial-revolution-begins.js */
+    {
+      date: '2026-12-09',
+      cohort: 'silver',
+      unit: 'Unit 5: Revolutions',
+      topic: 'The Industrial Revolution Begins',
+      learningTargets: [
+        { text: 'I can explain how Britain\'s environment (its coal, iron, and timber, and its rivers, coast, and canals) and the things people built (better farming, growing towns, laws that protected property, resources from abroad, and saved-up capital) worked together to cause industrial production to grow, starting in Britain.', label: 'Humans and the Environment' },
+        { text: 'I can explain how the factory system gathered production in a single place and split the work into specialized jobs, and why that let a mill make more goods.', label: 'Humans and the Environment' }
+      ],
+      successCriteria: [
+        { text: 'I can explain two things nature gave Britain (such as coal and iron, the shortage of wood, or rivers, the coast, and canals) and two things people built (such as better farming, towns, patents, cotton from abroad, or saved-up money). For each one, I can say what it made cheaper or possible.', label: 'Humans and the Environment' },
+        { text: 'I can show one way two of them worked together.', label: 'Humans and the Environment' },
+        { text: 'I can describe the putting-out system, explain how a mill like Arkwright\'s at Cromford (1771) brought workers to water-powered machines in one building, explain how the work in a cotton mill was split into steps (carding, drawing, roving, and spinning) with each worker tending one, use Adam Smith\'s pin workshop (1776) to explain why splitting the work made more goods, and connect the factory to one environmental factor, such as the water that turned its wheel.', label: 'Humans and the Environment' }
+      ],
+      modules: [
+        { number: '02', title: 'First & 10 Reading' },
+        { number: '05', title: 'AP Skill Builder' },
+        { number: '06', title: 'Checkpoint 1' },
+        { number: '08', title: 'Primary Source' },
+        { number: '10', title: 'Checkpoint 2' }
+      ],
+      homework: [
+        { text: 'Finish Checkpoint 2, and any other required 5.3 module you did not complete in class.', due: 'Friday, December 11' }
+      ],
+      homeworkDue: 'Friday, December 11',
       dueDate: '2026-12-11'
     },
     /* 2026-12-10  <-  written by hand in the schedule */
     {
       date: '2026-12-10',
       cohort: 'green',
-      unit: 'Units 1 to 4 and Topics 5.1 and 5.2',
+      unit: 'Units 1 to 4 and Topics 5.1 to 5.3',
       topic: 'Semester 1 Final Review',
       learningTargets: [
-        { text: 'I can identify which concepts from Units 1 to 4 and Topics 5.1 and 5.2 I need to review before my Semester 1 Final.' },
+        { text: 'I can identify which concepts from Units 1 to 4 and Topics 5.1 to 5.3 I need to review before my Semester 1 Final.' },
         { text: 'I can explain the major developments of each unit and connect them across time, from c. 1200 to the start of the Industrial Revolution.' }
       ],
       successCriteria: [
@@ -2465,7 +2521,7 @@ window.BEHISTORICAL_ANNOUNCEMENTS = {
         { text: 'I can explain at least one development from each unit using specific historical evidence.' }
       ],
       homework: [
-        { text: 'Review Units 1 to 4 and Topics 5.1 and 5.2 for your Semester 1 Final, starting with the topics you marked as weakest today.', due: 'Tuesday, December 15' },
+        { text: 'Review Units 1 to 4 and Topics 5.1 to 5.3 for your Semester 1 Final, starting with the topics you marked as weakest today.', due: 'Tuesday, December 15' },
         { text: 'Bring your questions to MAP on Tuesday, December 15. It meets before your G4 final.', due: 'Tuesday, December 15' }
       ],
       homeworkDue: 'Tuesday, December 15',
@@ -2475,10 +2531,10 @@ window.BEHISTORICAL_ANNOUNCEMENTS = {
     {
       date: '2026-12-11',
       cohort: 'silver',
-      unit: 'Units 1 to 4 and Topics 5.1 and 5.2',
+      unit: 'Units 1 to 4 and Topics 5.1 to 5.3',
       topic: 'Semester 1 Final Review',
       learningTargets: [
-        { text: 'I can identify which concepts from Units 1 to 4 and Topics 5.1 and 5.2 I need to review before my Semester 1 Final.' },
+        { text: 'I can identify which concepts from Units 1 to 4 and Topics 5.1 to 5.3 I need to review before my Semester 1 Final.' },
         { text: 'I can explain the major developments of each unit and connect them across time, from c. 1200 to the start of the Industrial Revolution.' }
       ],
       successCriteria: [
@@ -2486,7 +2542,7 @@ window.BEHISTORICAL_ANNOUNCEMENTS = {
         { text: 'I can explain at least one development from each unit using specific historical evidence.' }
       ],
       homework: [
-        { text: 'Review Units 1 to 4 and Topics 5.1 and 5.2 for your Semester 1 Final, starting with the topics you marked as weakest today.', due: 'Monday, December 14' },
+        { text: 'Review Units 1 to 4 and Topics 5.1 to 5.3 for your Semester 1 Final, starting with the topics you marked as weakest today.', due: 'Monday, December 14' },
         { text: 'Bring your list of weakest topics to your second review day on Monday, December 14.', due: 'Monday, December 14' }
       ],
       homeworkDue: 'Monday, December 14',
@@ -2496,10 +2552,10 @@ window.BEHISTORICAL_ANNOUNCEMENTS = {
     {
       date: '2026-12-14',
       cohort: 'silver',
-      unit: 'Units 1 to 4 and Topics 5.1 and 5.2',
+      unit: 'Units 1 to 4 and Topics 5.1 to 5.3',
       topic: 'Semester 1 Final Review',
       learningTargets: [
-        { text: 'I can identify which concepts from Units 1 to 4 and Topics 5.1 and 5.2 I need to review before my Semester 1 Final.' },
+        { text: 'I can identify which concepts from Units 1 to 4 and Topics 5.1 to 5.3 I need to review before my Semester 1 Final.' },
         { text: 'I can explain the major developments of each unit and connect them across time, from c. 1200 to the start of the Industrial Revolution.' }
       ],
       successCriteria: [
@@ -2507,7 +2563,7 @@ window.BEHISTORICAL_ANNOUNCEMENTS = {
         { text: 'I can explain at least one development from each unit using specific historical evidence.' }
       ],
       homework: [
-        { text: 'Keep reviewing Units 1 to 4 and Topics 5.1 and 5.2 for your Semester 1 Final, focusing on the topics you are still least sure of.', due: 'S1 and S2 Thursday, December 17; S3 and S4 Friday, December 18' },
+        { text: 'Keep reviewing Units 1 to 4 and Topics 5.1 to 5.3 for your Semester 1 Final, focusing on the topics you are still least sure of.', due: 'S1 and S2 Thursday, December 17; S3 and S4 Friday, December 18' },
         { text: 'Office hours run 12:40 to 3:40 on Wednesday, December 16 and Thursday, December 17, in person, through Canvas, or by email.', due: 'S1 and S2 Thursday, December 17; S3 and S4 Friday, December 18' }
       ],
       homeworkDue: 'S1 and S2 Thursday, December 17; S3 and S4 Friday, December 18',
@@ -2518,12 +2574,12 @@ window.BEHISTORICAL_ANNOUNCEMENTS = {
     {
       date: '2026-12-15',
       cohort: 'green',
-      unit: 'Units 1 to 4 and Topics 5.1 and 5.2',
+      unit: 'Units 1 to 4 and Topics 5.1 to 5.3',
       topic: 'Semester 1 Final Exam',
       learningTargets: [
         { text: 'I can explain and compare how states formed, kept power, and connected through trade from c. 1200 to c. 1450.' },
         { text: 'I can explain how land-based and maritime empires expanded, ruled, and changed societies from c. 1450 to c. 1750.' },
-        { text: 'I can explain the ideas behind the revolutions of 1750 to 1900, and their causes and effects.' }
+        { text: 'I can explain the ideas behind the revolutions of 1750 to 1900, their causes and effects, and how environmental factors helped start industrialization.' }
       ],
       successCriteria: [
         { text: 'I can support my claims with specific historical evidence from more than one region.' },
@@ -2536,12 +2592,12 @@ window.BEHISTORICAL_ANNOUNCEMENTS = {
     {
       date: '2026-12-17',
       cohort: 'silver',
-      unit: 'Units 1 to 4 and Topics 5.1 and 5.2',
+      unit: 'Units 1 to 4 and Topics 5.1 to 5.3',
       topic: 'Semester 1 Final Exam',
       learningTargets: [
         { text: 'I can explain and compare how states formed, kept power, and connected through trade from c. 1200 to c. 1450.' },
         { text: 'I can explain how land-based and maritime empires expanded, ruled, and changed societies from c. 1450 to c. 1750.' },
-        { text: 'I can explain the ideas behind the revolutions of 1750 to 1900, and their causes and effects.' }
+        { text: 'I can explain the ideas behind the revolutions of 1750 to 1900, their causes and effects, and how environmental factors helped start industrialization.' }
       ],
       successCriteria: [
         { text: 'I can support my claims with specific historical evidence from more than one region.' },
@@ -2554,12 +2610,12 @@ window.BEHISTORICAL_ANNOUNCEMENTS = {
     {
       date: '2026-12-18',
       cohort: 'silver',
-      unit: 'Units 1 to 4 and Topics 5.1 and 5.2',
+      unit: 'Units 1 to 4 and Topics 5.1 to 5.3',
       topic: 'Semester 1 Final Exam',
       learningTargets: [
         { text: 'I can explain and compare how states formed, kept power, and connected through trade from c. 1200 to c. 1450.' },
         { text: 'I can explain how land-based and maritime empires expanded, ruled, and changed societies from c. 1450 to c. 1750.' },
-        { text: 'I can explain the ideas behind the revolutions of 1750 to 1900, and their causes and effects.' }
+        { text: 'I can explain the ideas behind the revolutions of 1750 to 1900, their causes and effects, and how environmental factors helped start industrialization.' }
       ],
       successCriteria: [
         { text: 'I can support my claims with specific historical evidence from more than one region.' },
@@ -2576,7 +2632,7 @@ window.BEHISTORICAL_ANNOUNCEMENTS = {
     { date: '2026-10-08', title: 'Eras 2 Exam, c. 1200 to c. 1450', detail: 'Covers Units 1 and 2 in full: state building across six Unit 1 regions, plus the three Afro-Eurasian trade networks of Unit 2 and their cultural, environmental, and comparative consequences. PSAT scheduling shift: Tuesday, October 6 is not a Green or Silver day; Green takes the exam Wednesday, October 7, and Silver takes it Thursday, October 8.', type: 'Exam', greenDate: '2026-10-07', silverDate: '2026-10-08' },
     { date: '2026-10-29', title: 'Unit 3 Quiz', detail: 'Covers Topics 3.1 to 3.4, land-based empires, c. 1450 to c. 1750: how empires expanded, how rulers administered and justified their rule, how belief systems shaped and divided them, and how to compare them. In class Wednesday, October 28 for Green and Thursday, October 29 for Silver.', type: 'Quiz', greenDate: '2026-10-28', silverDate: '2026-10-29' },
     { date: '2026-11-24', title: 'Era 3 Exam, c. 1450 to c. 1750', detail: 'Covers Units 3 and 4, c. 1450 to c. 1750. In class Monday, November 23 for Green and Tuesday, November 24 for Silver.', type: 'Exam', greenDate: '2026-11-23', silverDate: '2026-11-24' },
-    { date: '2026-12-18', title: 'Semester 1 Final Exam', detail: 'Covers Units 1 to 4 and Topics 5.1 and 5.2. G4: Tuesday, December 15, in the G4 block. S1 and S2: Thursday, December 17. S3 and S4: Friday, December 18.', type: 'Exam' }
+    { date: '2026-12-18', title: 'Semester 1 Final Exam', detail: 'Covers Units 1 to 4 and Topics 5.1 to 5.3. G4: Tuesday, December 15, in the G4 block. S1 and S2: Thursday, December 17. S3 and S4: Friday, December 18.', type: 'Exam' }
   ],
 
   reminders: [

@@ -1179,12 +1179,8 @@ window.BEHISTORICAL_SCHEDULE = {
     // Day 2: opens with Class Pulse on Checkpoint 1, then sections V and VI;
     // 02 (sections 6 and 7), 08, 10. Canvas gets one event per day and one
     // assignment for the topic (scripts/build-canvas-events.js).
-    // Topic 5.3 moves to next semester (Jeff, 2026-12-01); its days here,
-    // Green Friday December 4 and Silver Monday December 7, became Day 2.
-    // The next meetings after Day 2, Green Tuesday December 8 and Silver
-    // Wednesday December 9, are Intro to the SAQ and not on this schedule yet,
-    // so Day 2's due dates are typed. Delete both homeworkDue lines once those
-    // days are added and the builder will derive the same dates.
+    // 5.3's first days, Green Friday December 4 and Silver Monday December 7,
+    // became Day 2 (2026-12-01).
     {
       date: '2026-12-02',
       cohort: 'green',
@@ -1210,8 +1206,7 @@ window.BEHISTORICAL_SCHEDULE = {
       part: 2,
       targets: [3],
       modules: ['02', '08', '10'],
-      homework: 'Finish Checkpoint 2, and any other required 5.2 module you did not complete in class.',
-      homeworkDue: 'Tuesday, December 8'
+      homework: 'Finish Checkpoint 2, and any other required 5.2 module you did not complete in class.'
     },
     {
       date: '2026-12-07',
@@ -1220,8 +1215,28 @@ window.BEHISTORICAL_SCHEDULE = {
       part: 2,
       targets: [3],
       modules: ['02', '08', '10'],
-      homework: 'Finish Checkpoint 2, and any other required 5.2 module you did not complete in class.',
-      homeworkDue: 'Wednesday, December 9'
+      homework: 'Finish Checkpoint 2, and any other required 5.2 module you did not complete in class.'
+    },
+
+    /* ---- Topic 5.3, Industrial Revolution Begins ------ */
+    // Jeff, 2026-12-02: 5.3 stays this semester and on the Semester 1 Final.
+    // With 5.2 over two days it moves to Green Tuesday December 8 and Silver
+    // Wednesday December 9, the days that were to be Intro to the SAQ; the
+    // SAQ intro moves to next semester. Its homework is due at the next
+    // meeting, each cohort's first review day, which the builder derives.
+    {
+      date: '2026-12-08',
+      cohort: 'green',
+      topic: '5.3',
+      modules: ['02', '05', '06', '08', '10'],
+      homework: 'Finish Checkpoint 2, and any other required 5.3 module you did not complete in class.'
+    },
+    {
+      date: '2026-12-09',
+      cohort: 'silver',
+      topic: '5.3',
+      modules: ['02', '05', '06', '08', '10'],
+      homework: 'Finish Checkpoint 2, and any other required 5.3 module you did not complete in class.'
     },
 
     /* ---- Semester 1 Finals Week ------------------------- */
@@ -1243,9 +1258,9 @@ window.BEHISTORICAL_SCHEDULE = {
       date: '2026-12-10',
       cohort: 'green',
       topicTitle: 'Semester 1 Final Review',
-      unit: 'Units 1 to 4 and Topics 5.1 and 5.2',
+      unit: 'Units 1 to 4 and Topics 5.1 to 5.3',
       learningTargets: [
-        'I can identify which concepts from Units 1 to 4 and Topics 5.1 and 5.2 I need to review before my Semester 1 Final.',
+        'I can identify which concepts from Units 1 to 4 and Topics 5.1 to 5.3 I need to review before my Semester 1 Final.',
         'I can explain the major developments of each unit and connect them across time, from c. 1200 to the start of the Industrial Revolution.'
       ],
       successCriteria: [
@@ -1253,14 +1268,14 @@ window.BEHISTORICAL_SCHEDULE = {
         'I can explain at least one development from each unit using specific historical evidence.'
       ],
       homework: [
-        'Review Units 1 to 4 and Topics 5.1 and 5.2 for your Semester 1 Final, starting with the topics you marked as weakest today.',
+        'Review Units 1 to 4 and Topics 5.1 to 5.3 for your Semester 1 Final, starting with the topics you marked as weakest today.',
         'Bring your questions to MAP on Tuesday, December 15. It meets before your G4 final.'
       ],
       resources: [
         { text: 'Semester 1 Final Study Guide', href: 'study-guides/semester-1-final-study-guide.html', desc: 'Every topic on the final, 1.1 to 5.3, with Teach Socrates.' },
         { text: 'Era 2 Exam Study Guide', href: 'study-guides/era-2-exam-study-guide.html', desc: 'Units 1 and 2, c. 1200 to c. 1450.' },
         { text: 'Era 3 Exam Study Guide', href: 'study-guides/era-3-exam-study-guide.html', desc: 'Units 3 and 4, c. 1450 to c. 1750.' },
-        { text: 'Unit 5 eBook', href: 'ebook/unit-5.html', desc: 'Topics 5.1 and 5.2.' }
+        { text: 'Unit 5 eBook', href: 'ebook/unit-5.html', desc: 'Topics 5.1 to 5.3.' }
       ],
       canvasEventIn: 'docs/canvas/finals-week-semester-1.md'
     },
@@ -1268,9 +1283,9 @@ window.BEHISTORICAL_SCHEDULE = {
       date: '2026-12-11',
       cohort: 'silver',
       topicTitle: 'Semester 1 Final Review',
-      unit: 'Units 1 to 4 and Topics 5.1 and 5.2',
+      unit: 'Units 1 to 4 and Topics 5.1 to 5.3',
       learningTargets: [
-        'I can identify which concepts from Units 1 to 4 and Topics 5.1 and 5.2 I need to review before my Semester 1 Final.',
+        'I can identify which concepts from Units 1 to 4 and Topics 5.1 to 5.3 I need to review before my Semester 1 Final.',
         'I can explain the major developments of each unit and connect them across time, from c. 1200 to the start of the Industrial Revolution.'
       ],
       successCriteria: [
@@ -1278,14 +1293,14 @@ window.BEHISTORICAL_SCHEDULE = {
         'I can explain at least one development from each unit using specific historical evidence.'
       ],
       homework: [
-        'Review Units 1 to 4 and Topics 5.1 and 5.2 for your Semester 1 Final, starting with the topics you marked as weakest today.',
+        'Review Units 1 to 4 and Topics 5.1 to 5.3 for your Semester 1 Final, starting with the topics you marked as weakest today.',
         'Bring your list of weakest topics to your second review day on Monday, December 14.'
       ],
       resources: [
         { text: 'Semester 1 Final Study Guide', href: 'study-guides/semester-1-final-study-guide.html', desc: 'Every topic on the final, 1.1 to 5.3, with Teach Socrates.' },
         { text: 'Era 2 Exam Study Guide', href: 'study-guides/era-2-exam-study-guide.html', desc: 'Units 1 and 2, c. 1200 to c. 1450.' },
         { text: 'Era 3 Exam Study Guide', href: 'study-guides/era-3-exam-study-guide.html', desc: 'Units 3 and 4, c. 1450 to c. 1750.' },
-        { text: 'Unit 5 eBook', href: 'ebook/unit-5.html', desc: 'Topics 5.1 and 5.2.' }
+        { text: 'Unit 5 eBook', href: 'ebook/unit-5.html', desc: 'Topics 5.1 to 5.3.' }
       ],
       canvasEventIn: 'docs/canvas/finals-week-semester-1.md'
     },
@@ -1294,9 +1309,9 @@ window.BEHISTORICAL_SCHEDULE = {
       cohort: 'silver',
       repeatsCohort: 'Finals week memo: Monday, December 14 changed from Green to Silver.',
       topicTitle: 'Semester 1 Final Review',
-      unit: 'Units 1 to 4 and Topics 5.1 and 5.2',
+      unit: 'Units 1 to 4 and Topics 5.1 to 5.3',
       learningTargets: [
-        'I can identify which concepts from Units 1 to 4 and Topics 5.1 and 5.2 I need to review before my Semester 1 Final.',
+        'I can identify which concepts from Units 1 to 4 and Topics 5.1 to 5.3 I need to review before my Semester 1 Final.',
         'I can explain the major developments of each unit and connect them across time, from c. 1200 to the start of the Industrial Revolution.'
       ],
       successCriteria: [
@@ -1304,7 +1319,7 @@ window.BEHISTORICAL_SCHEDULE = {
         'I can explain at least one development from each unit using specific historical evidence.'
       ],
       homework: [
-        'Keep reviewing Units 1 to 4 and Topics 5.1 and 5.2 for your Semester 1 Final, focusing on the topics you are still least sure of.',
+        'Keep reviewing Units 1 to 4 and Topics 5.1 to 5.3 for your Semester 1 Final, focusing on the topics you are still least sure of.',
         'Office hours run 12:40 to 3:40 on Wednesday, December 16 and Thursday, December 17, in person, through Canvas, or by email.'
       ],
       // Silver's next meeting is December 17, but S3 and S4 sit their final
@@ -1315,7 +1330,7 @@ window.BEHISTORICAL_SCHEDULE = {
         { text: 'Semester 1 Final Study Guide', href: 'study-guides/semester-1-final-study-guide.html', desc: 'Every topic on the final, 1.1 to 5.3, with Teach Socrates.' },
         { text: 'Era 2 Exam Study Guide', href: 'study-guides/era-2-exam-study-guide.html', desc: 'Units 1 and 2, c. 1200 to c. 1450.' },
         { text: 'Era 3 Exam Study Guide', href: 'study-guides/era-3-exam-study-guide.html', desc: 'Units 3 and 4, c. 1450 to c. 1750.' },
-        { text: 'Unit 5 eBook', href: 'ebook/unit-5.html', desc: 'Topics 5.1 and 5.2.' }
+        { text: 'Unit 5 eBook', href: 'ebook/unit-5.html', desc: 'Topics 5.1 to 5.3.' }
       ],
       canvasEventIn: 'docs/canvas/finals-week-semester-1.md'
     },
@@ -1323,15 +1338,14 @@ window.BEHISTORICAL_SCHEDULE = {
       date: '2026-12-15',
       cohort: 'green',
       topicTitle: 'Semester 1 Final Exam',
-      unit: 'Units 1 to 4 and Topics 5.1 and 5.2',
+      unit: 'Units 1 to 4 and Topics 5.1 to 5.3',
       // Written 2026-11-02 in the shape of the Era exam entries. The third
-      // target is the CED's Unit 5 Learning Objectives A and C, the ones
-      // Topics 5.1 and 5.2 carry (scripts/lib/ced-source/unit-5.js). Objective
-      // D (industrialization, 5.3) left with 5.3 on 2026-12-01.
+      // target is the CED's Unit 5 Learning Objectives A, C and D, the ones
+      // Topics 5.1 to 5.3 carry (scripts/lib/ced-source/unit-5.js).
       learningTargets: [
         'I can explain and compare how states formed, kept power, and connected through trade from c. 1200 to c. 1450.',
         'I can explain how land-based and maritime empires expanded, ruled, and changed societies from c. 1450 to c. 1750.',
-        'I can explain the ideas behind the revolutions of 1750 to 1900, and their causes and effects.'
+        'I can explain the ideas behind the revolutions of 1750 to 1900, their causes and effects, and how environmental factors helped start industrialization.'
       ],
       successCriteria: [
         'I can support my claims with specific historical evidence from more than one region.',
@@ -1344,11 +1358,11 @@ window.BEHISTORICAL_SCHEDULE = {
       date: '2026-12-17',
       cohort: 'silver',
       topicTitle: 'Semester 1 Final Exam',
-      unit: 'Units 1 to 4 and Topics 5.1 and 5.2',
+      unit: 'Units 1 to 4 and Topics 5.1 to 5.3',
       learningTargets: [
         'I can explain and compare how states formed, kept power, and connected through trade from c. 1200 to c. 1450.',
         'I can explain how land-based and maritime empires expanded, ruled, and changed societies from c. 1450 to c. 1750.',
-        'I can explain the ideas behind the revolutions of 1750 to 1900, and their causes and effects.'
+        'I can explain the ideas behind the revolutions of 1750 to 1900, their causes and effects, and how environmental factors helped start industrialization.'
       ],
       successCriteria: [
         'I can support my claims with specific historical evidence from more than one region.',
@@ -1362,11 +1376,11 @@ window.BEHISTORICAL_SCHEDULE = {
       cohort: 'silver',
       repeatsCohort: 'Finals week memo: S3 and S4 finals fall on Friday, the day after S1 and S2.',
       topicTitle: 'Semester 1 Final Exam',
-      unit: 'Units 1 to 4 and Topics 5.1 and 5.2',
+      unit: 'Units 1 to 4 and Topics 5.1 to 5.3',
       learningTargets: [
         'I can explain and compare how states formed, kept power, and connected through trade from c. 1200 to c. 1450.',
         'I can explain how land-based and maritime empires expanded, ruled, and changed societies from c. 1450 to c. 1750.',
-        'I can explain the ideas behind the revolutions of 1750 to 1900, and their causes and effects.'
+        'I can explain the ideas behind the revolutions of 1750 to 1900, their causes and effects, and how environmental factors helped start industrialization.'
       ],
       successCriteria: [
         'I can support my claims with specific historical evidence from more than one region.',
@@ -1443,7 +1457,7 @@ window.BEHISTORICAL_SCHEDULE = {
       // per period, in docs/canvas/finals-week-semester-1.md.
       date: '2026-12-18',
       title: 'Semester 1 Final Exam',
-      detail: 'Covers Units 1 to 4 and Topics 5.1 and 5.2. G4: Tuesday, December 15, in the G4 block. S1 and S2: Thursday, December 17. S3 and S4: Friday, December 18.',
+      detail: 'Covers Units 1 to 4 and Topics 5.1 to 5.3. G4: Tuesday, December 15, in the G4 block. S1 and S2: Thursday, December 17. S3 and S4: Friday, December 18.',
       type: 'Exam'
     }
   ],
