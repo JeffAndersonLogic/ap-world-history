@@ -115,7 +115,7 @@ module.exports = {
       name: 'Water: Moving Heavy Things and Turning Wheels',
       navLabel: 'Water',
       dates: '1700s to 1761 &nbsp;·&nbsp; What nature gave, improved',
-      thesis: `Before railways, the cheapest way to move something heavy was to float it, and the fastest way to power a machine was a water wheel. Britain had coast, rivers and fast streams, and people added canals.`,
+      thesis: `Before railways, the cheapest way to move something heavy was to float it, and the strongest steady power for a machine was a water wheel. Britain had coast, rivers and fast streams, and people added canals.`,
       parts: [
         {
           heading: 'Coast, rivers and streams',

@@ -241,7 +241,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "title": "Three things made the risk worth taking.",
       "kc": "KC-5.1.I.A",
       "template": {
-        "caption": "Cotton, engraved after Maria Sibylla Merian, London, 1807",
+        "caption": "Cotton, a hand-colored etching after Maria Sibylla Merian, London, 1807",
         "steps": [
           {
             "label": "Laws",
@@ -548,7 +548,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "launch-pad",
       "eyebrow": "Work Time · Modules 05, 06, 08, 10",
       "title": "Now you explain the process.",
-      "footer": "In this order. Checkpoint 2 not finished in class? It is homework.",
+      "footer": "In this order. Not finished in class? Finish Checkpoint 2, and any other required module, at home.",
       "template": {
         "modules": [
           {
