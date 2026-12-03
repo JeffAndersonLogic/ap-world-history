@@ -211,7 +211,8 @@ before the business made a profit, at a time when a carpenter earned no more tha
 **How the factors worked together.** None of these made an industrial revolution by itself. Watch them
 combine in one place. The Bridgewater Canal needed coal under the ground at Worsley (nature), water to
 float it on (nature, improved), an act of Parliament that allowed the canal to be built (law), the duke's own money and borrowing (capital), and a fast-growing town to sell the coal to
-(urbanization). Cheap coal then made Manchester an even better place to build mills. Each factor made
+(urbanization). Cheap coal helped Manchester grow, and once steam engines drove machines (Topic 5.5), it
+made the town an even better place to build mills. Each factor made
 the others pay off.
 
 **The factory: one place.** In 1771, Richard Arkwright and his partners built a cotton-spinning mill at

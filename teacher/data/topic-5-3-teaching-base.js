@@ -135,7 +135,7 @@ window.BEHISTORICAL_TEACHING = {
       { label: 'IV', title: 'How the factors combined', kc: 'KC-5.1.I.A', points: [
         'Bridgewater Canal: coal, water, a law, capital, a town',
         'Acts of 1759 and 1760; the duke borrowed to pay his workmen',
-        'Cheap coal drew mills to Manchester; the mills grew the town',
+        'Cheap coal grew Manchester; once steam came, it drew mills too',
         'No single factor is the cause',
         'Take one away: what fails without it?'
       ], skill: 'You model 1.B Developments and Processes out loud with the frame "the factor, which meant ___, so ___" on an everyday example, a new bus line (slide 13). Then pairs practice it on the five factors people built: take one away (slide 14).' },
@@ -551,7 +551,7 @@ window.BEHISTORICAL_TEACHING = {
     {
       phase: 'canal', kind: 'equation', eyebrow: 'IV · How the Factors Combined',
       kc: 'KC-5.1.I.A', title: 'Five factors, one canal.',
-      footer: 'Cheap coal made Manchester a better place for mills, and the mills made the town grow faster still.',
+      footer: 'Cheap coal helped Manchester grow, and once steam drove the machines, it drew mills there too.',
       template: {
         terms: [
           { word: 'Coal', note: 'under the ground at Worsley' },
@@ -872,7 +872,7 @@ window.BEHISTORICAL_TEACHING = {
           'Checkpoint 2 (Module 10) asks students to describe the putting-out system; explain how Cromford gathered production in one place, how a mill split the work into steps, and why Smith\'s pin workshop shows that splitting work made more goods; and connect the factory to one environmental factor. It assesses Target 2 (KC-5.1.I.C) and declares Causation: draft, Socrates, revise. If it is not finished in class, it is homework.',
           'A strong Checkpoint 2 answer: before, under putting-out, work was spread across many homes; Cromford (1771) brought workers to water-powered machines in one building, at the mill\'s hours; inside, the work was split into steps (carding, drawing, roving, spinning), each with its own machine and workers; Smith\'s ten men made about forty-eight thousand pins a day by splitting the work, where Smith said ten untrained men working separately certainly could not make twenty each, perhaps not one; so the factory made more goods with less skilled, cheaper labor.',
           'Early finishers: the Evidence Lab (Module 07, required when the deck was built, now the early-finisher option). Its cards are four real objects (de Loutherbourg\'s Coalbrookdale by Night, 1801; the cotton plant engraved after Merian, 1807; Allom\'s mule-spinning room, 1834; the power-loom weaving shed, 1835) and two verified excerpts (Smith\'s pin workshop, 1776; the patent clause of the Statute of Monopolies, 1624). Students choose two cards and say what kind of source each is, what it shows about a cause or about the factory system, and what it cannot tell them: the mill engravings were made to show the industry at its best, so they leave out noise, heat and danger.',
-          'The Primary Source (Module 08), Smith\'s pin workshop and Ure\'s definition of a factory, is short-answer practice: (a) describe what splitting the work did, with Smith\'s numbers (ten men, about forty-eight thousand pins a day; working separately, certainly not twenty each, perhaps not one); (b) explain one way Ure\'s factory differs from Smith\'s workshop (machines driven continuously by one central power, where Smith describes hand work); (c) explain how one place and split-up work let a mill make more goods. Ask: "Which part is your describe, and did you give details, not just a name?"'
+          'The Primary Source (Module 08), Smith\'s pin workshop and Ure\'s definition of a factory, is short-answer practice: (a) describe what splitting the work did, with Smith\'s numbers (ten men, about forty-eight thousand pins a day; working separately, certainly not twenty each, perhaps not one); (b) explain one way Ure\'s factory differs from Smith\'s workshop (machines driven continuously by one central power, where Smith describes hand work); (c), a sourcing part (2.B Sourcing and Situation, added 2026-12-03 so it no longer repeats Checkpoint 2), explain one way Ure\'s admiration for factories might affect how he describes one (he calls the work "tending with assiduous skill," careful and hard-working, and names "adult and young" workers with no word about hours, noise or danger; a strong answer names his point of view and ties it to a word in Passage 3). Ask: "Which part is your describe, and did you give details, not just a name?"'
         ],
         ask: 'What is the cause in your answer, and what is the effect?',
         listenFor: 'Mill Partners: water at Cromford, and one step for each worker, tied to a factor. Checkpoint 2: the factory system (one place, one job each) as the cause; more goods, made faster by workers with less training, as the effect.'

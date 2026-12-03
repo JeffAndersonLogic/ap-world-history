@@ -291,7 +291,13 @@ const approvedUnit4Rewrite = !fromDisk && fs.existsSync(unit4SourcePath)
 // takeaway says the ideas led many people to see "the people" as a nation; question 2 asks what
 // document de Gouges was rewriting, not what she was "arguing against". Against the blob
 // d019d0ae only those 5.1 sentences changed.
-const APPROVED_UNIT5_REWRITE_BLOB = '587255eb53c21ce8d25f3aa74b1545c87141b079';
+// 2026-12-03: the Topic 5.3 pre-teaching audit (docs/topic-audits/topic-5-3-2026-12-03.md),
+// its second open recommendation, accepted by Jeff the same day. Spinning mills of the 1770s and
+// 1780s ran on water, so "Cheap coal then made Manchester an even better place to build mills"
+// now reads "Cheap coal helped Manchester grow. Later, once steam engines drove the machines, it
+// made the town an even better place to build mills" (docs/TOPIC-5-3-CLAIM-LEDGER.md, "Decisions
+// on the 2026-12-03 audit"). Against the blob 587255eb only that 5.3 sentence changed.
+const APPROVED_UNIT5_REWRITE_BLOB = '345145cb740172ed14849e206b6ab649eae807f7';
 const unit5SourcePath = path.join(ROOT, 'scripts', 'lib', 'reading-content', 'unit-5.js');
 const approvedUnit5Rewrite = !fromDisk && fs.existsSync(unit5SourcePath)
   && gitBlobSha(fs.readFileSync(unit5SourcePath, 'utf8')) === APPROVED_UNIT5_REWRITE_BLOB;

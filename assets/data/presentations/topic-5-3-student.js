@@ -270,7 +270,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "equation",
       "eyebrow": "IV · How the Factors Combined",
       "title": "Five factors, one canal.",
-      "footer": "Cheap coal made Manchester a better place for mills, and the mills made the town grow faster still.",
+      "footer": "Cheap coal helped Manchester grow, and once steam drove the machines, it drew mills there too.",
       "kc": "KC-5.1.I.A",
       "template": {
         "terms": [
