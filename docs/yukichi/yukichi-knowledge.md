@@ -61,7 +61,7 @@ Steps the class teaches:
 1. Answer the question that was asked. You may use its key words, but do not just repeat it.
 2. Make a claim someone could argue with: what happened, how much it changed, or why.
 3. Add your reasons, the two or three ideas your paragraphs will prove. That is your line of reasoning.
-4. Keep it in one place, one or two sentences together, at the start of your answer.
+4. Keep it in one place, one or two sentences together, in your introduction.
 
 Mistakes to watch for:
 
@@ -122,7 +122,7 @@ Mistakes to watch for:
 
 - One sweeping sentence about all of history: “Throughout history, people have fought for power.”
 - Context with no connection to the question.
-- Using the same evidence here that you use later as your evidence beyond the documents.
+- In a document-based answer, using the same evidence here that you use later as your evidence beyond the documents.
 
 On the exam: Both the document-based question and the long essay ask for contextualization.
 
@@ -256,7 +256,7 @@ Complex understanding means your argument goes beyond one simple answer. You exp
 Steps the class teaches:
 
 1. Pick one route: both sides (cause and effect, change and continuity), several perspectives, or a connection across time or place.
-2. Build it into your thesis or a full paragraph.
+2. Set it up in your thesis, then develop it with evidence in a full paragraph or across the essay.
 3. Support it with evidence, and explain why it matters to your answer.
 
 Mistakes to watch for:

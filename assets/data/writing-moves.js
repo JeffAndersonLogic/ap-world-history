@@ -28,7 +28,7 @@ window.BEHISTORICAL_WRITING_MOVES = {
       "Answer the question that was asked. You may use its key words, but do not just repeat it.",
       "Make a claim someone could argue with: what happened, how much it changed, or why.",
       "Add your reasons, the two or three ideas your paragraphs will prove. That is your line of reasoning.",
-      "Keep it in one place, one or two sentences together, at the start of your answer."
+      "Keep it in one place, one or two sentences together, in your introduction."
     ],
     "avoid": [
       "Repeating the question: “The Silk Roads affected Eurasia in many ways.”",
@@ -65,7 +65,7 @@ window.BEHISTORICAL_WRITING_MOVES = {
     "avoid": [
       "One sweeping sentence about all of history: “Throughout history, people have fought for power.”",
       "Context with no connection to the question.",
-      "Using the same evidence here that you use later as your evidence beyond the documents."
+      "In a document-based answer, using the same evidence here that you use later as your evidence beyond the documents."
     ],
     "onTheExam": "Both the document-based question and the long essay ask for contextualization."
   },
@@ -140,7 +140,7 @@ window.BEHISTORICAL_WRITING_MOVES = {
     "what": "Complex understanding means your argument goes beyond one simple answer. You explain more than one side of the history: both causes and effects, both similarities and differences, both changes and continuities, more than one perspective, or a connection to another time or place. It has to be part of your argument, not one tacked-on sentence.",
     "steps": [
       "Pick one route: both sides (cause and effect, change and continuity), several perspectives, or a connection across time or place.",
-      "Build it into your thesis or a full paragraph.",
+      "Set it up in your thesis, then develop it with evidence in a full paragraph or across the essay.",
       "Support it with evidence, and explain why it matters to your answer."
     ],
     "avoid": [
