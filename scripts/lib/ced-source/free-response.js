@@ -11,7 +11,10 @@
  * Fall 2026, transcribed 2026-11-22 from the PDF at
  * https://apcentral.collegeboard.org/media/pdf/ap-world-history-modern-course-and-exam-description.pdf
  * (Course Framework V.1 p. 14; Exam Information V.1 pp. 195, 197, 198, 200,
- * 218 to 222; Scoring Guidelines V.1 p. 224). Not from any file in this
+ * 218 to 222; Scoring Guidelines V.1 p. 224). The exam overview table
+ * (p. 195), the multiple-choice section (p. 197), the long-essay note (p. 198)
+ * and the multiple-choice column of p. 199 were added on 2026-12-01 from the
+ * same PDF, for the AP Exam Guide. Not from any file in this
  * repository and not from memory. The PDF's text layer drops the spaces
  * between some words ("Makeahistorically"); those spaces were restored by
  * reading the page, and nothing else was changed. Checked on 2026-11-22 by
@@ -26,9 +29,12 @@
  * College Board says the rubrics did not change.
  *
  * Point values are recorded here because they are part of the rubric, and the
- * builder needs them to know which criteria are separate. They are TEACHER
- * information: no student-facing surface prints them, and
- * scripts/test/writing-moves.test.js fails the push if one does.
+ * builder needs them to know which criteria are separate. Lessons never print
+ * them (scripts/test/writing-moves.test.js fails the push if one does). The one
+ * student surface that does is the AP Exam Guide, ap-guide/, which shows the
+ * rubric as the College Board publishes it so students can plan their time on
+ * exam day (Jeff, 2026-12-01); scripts/test/ap-guide.test.js checks every row
+ * it prints against this file.
  *
  * Deliberately NOT transcribed: the CED's sample questions, their answer
  * choices and the multiple-choice answer key on p. 217. An answer key never
@@ -87,8 +93,28 @@ module.exports = {
       ] }
   ],
 
+  // Exam Information V.1, p. 195, "Exam Overview". Added 2026-12-01 for the
+  // AP Exam Guide, from the same Fall 2026 PDF.
+  overview: {
+    page: 195,
+    text: 'The AP World History Exam assesses student understanding of the historical thinking skills and learning objectives outlined in the course framework. The exam is 3 hours and 15 minutes long and students are required to answer 55 multiple-choice questions, 3 short-answer questions, 1 document-based question, and 1 long essay question.',
+    parts: [
+      { section: 'I', part: 'Part A', type: 'Multiple-choice questions', questions: 55, weighting: '40%', timing: '55 minutes' },
+      { section: 'I', part: 'Part B', type: 'Short-answer questions', questions: 3, weighting: '20%', timing: '40 minutes',
+        detail: ['Question 1: Secondary source', 'Question 2: Primary source', 'Question 3: Primary or Secondary Source (Non-text)'] },
+      { section: 'II', part: 'Question 1', type: 'Document-based', questions: 1, weighting: '25%', timing: '60 minutes (includes 15-minute reading period)' },
+      { section: 'II', part: 'Question 2', type: 'Long essay', questions: 1, weighting: '15%', timing: '40 minutes' }
+    ]
+  },
+
   // Exam Information V.1, pp. 195 and 197 to 198.
   sections: {
+    // p. 197, Section I Part A. Added 2026-12-01.
+    multipleChoice: {
+      page: 197,
+      text: 'The first part of Section I of the AP World History Exam includes 55 multiple-choice questions typically appearing in sets of three to four questions, each with one or more stimuli, including primary texts, secondary texts, images (artwork, photos, posters, cartoons, etc.), charts or other quantitative data, and maps. Additionally, there will be at least one set of paired text-based stimuli. Multiple-choice questions require analysis of the provided stimulus sources and of the historical developments and processes described in the sources.',
+      weighting: '40%', timing: '55 minutes'
+    },
     shortAnswer: {
       page: 197,
       text: 'The second part of Section I of the AP Exam includes three required short-answer questions. Students must answer all three short-answer questions. Short-answer question 1 includes a secondary text source, short-answer question 2 includes a primary text source, and short-answer question 3 includes a primary or secondary non-text source. The three questions will cover historical developments and processes between the years of 1200 and 2001, and each of the questions will focus on a different historical period.',
@@ -118,8 +144,29 @@ module.exports = {
         'Demonstrate a complex understanding of a historical development related to the prompt through sophisticated argumentation and/or effective use of evidence.'
       ],
       scope: 'The long essay question is required and covers approximately half of the chronological scope of the course.',
+      // p. 198. Added 2026-12-01.
+      note: 'Responses to the long essay question are not expected to address the entire time period specified in the prompt. Responses may choose to focus on one (or more) historical development(s) referenced in the prompt.',
       weighting: '15%', timing: '40 minutes'
     }
+  },
+
+  // Exam Information V.1, p. 199, "How Student Learning Is Assessed on the AP
+  // Exam", the multiple-choice column only. Added 2026-12-01 for the guide's
+  // multiple-choice page. Checked on 2026-12-01 sentence by sentence against
+  // the PDF's text layer, with a negative control. Skill 3's row reads
+  // "ability arguments" in the PDF itself (the words "to analyze" are missing
+  // there); it is kept as printed, and the guide paraphrases rather than quotes
+  // that row.
+  multipleChoiceSkills: {
+    page: 199,
+    rows: [
+      { skill: '1', text: 'Multiple-choice questions assess students’ ability to identify and explain historical developments and processes.' },
+      { skill: '2', text: 'Multiple-choice questions assess students’ ability to analyze sourcing and situation of primary and secondary sources. Students will need to identify and explain a source\'s point of view, purpose, historical situation and audience, including its significance. Additionally, students will need to explain how the sourcing and situation might limit the use(s) of a source.' },
+      { skill: '3', text: 'Multiple-choice questions assess students’ ability arguments in primary and secondary sources, including identifying and describing claims and evidence used. Additionally, students will need to compare arguments and explain how claims or evidence support, modify, or refute a source\'s argument.' },
+      { skill: '4', text: 'Multiple-choice questions assess students’ ability to identify and describe a historical context for a specific historical development or process as well as explain how a specific development or process is situated within a broader historical context.' },
+      { skill: '5', text: 'Multiple-choice questions assess students’ ability to analyze patterns and connections between and among historical developments and processes using historical reasoning (e.g., comparison, causation, continuity and change).' },
+      { skill: '6', text: 'No multiple-choice questions explicitly assess the argumentation skill.' }
+    ]
   },
 
   // Exam Information V.1, p. 200, "Task Verbs Used in Free-Response Questions".
@@ -136,6 +183,10 @@ module.exports = {
   // Scoring Guidelines V.1, p. 224, the short-answer General Scoring Notes.
   shortAnswerNotes: {
     page: 224,
+    // p. 224's sample scoring guidelines mark each of the parts (a), (b) and
+    // (c) "1 point". Recorded 2026-12-01 as the structure only; the sample
+    // question and its acceptable answers are not transcribed.
+    pointsPerPart: 1,
     notes: [
       'Each point is earned independently.',
       'Describe: Provide the relevant characteristics of a specified topic. Description requires more than simply mentioning an isolated term.',

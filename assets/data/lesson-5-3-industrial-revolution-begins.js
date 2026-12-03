@@ -182,13 +182,13 @@ window.BEHISTORICAL_LESSON = {
     // the questions are reshaped into the exam's short-answer form, three
     // separate parts, each built on one task verb (CED p. 200), each answered
     // on its own. Writing Move box text: scripts/lib/writing-moves.js.
-    skill: 'Developments and Processes (1.B), practiced as a short-answer question',
+    skill: 'Developments and Processes (1.B) and Sourcing and Situation (2.B), practiced as a short-answer question',
     questions: [
       "(a) Describe what Smith says happened when ten men split the work of making pins (Passages 1 and 2). Use his numbers.",
       "(b) Explain ONE way the factory Ure defines in Passage 3 differs from Smith's pin workshop.",
-      "(c) Explain how gathering workers in one place and splitting the work into steps let a mill make more goods."
+      "(c) Ure admired factories. Explain ONE way that might affect how he describes a factory in Passage 3."
     ],
-    responsePrompt: "Answer each part on its own, labeled (a), (b), and (c). (a) Describe what Smith says splitting the work did, with his numbers. (b) Explain ONE way Ure's factory differs from Smith's workshop. (c) Explain how one place and split-up work let a mill make more goods.",
+    responsePrompt: "Answer each part on its own, labeled (a), (b), and (c). (a) Describe what Smith says splitting the work did, with his numbers. (b) Explain ONE way Ure's factory differs from Smith's workshop. (c) Explain ONE way Ure's admiration for factories might affect how he describes one.",
     writingMove: { id: 'saq' }
   },
 

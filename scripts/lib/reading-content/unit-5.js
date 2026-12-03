@@ -952,7 +952,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "The Bridgewater Canal needed coal under the ground at Worsley (nature). It needed water to float the coal on (nature, improved by people). It needed acts of Parliament, passed in 1759 and 1760, to allow it to be built (law). It needed the Duke's money, and he borrowed more to pay his workers (capital). And it needed a growing town to buy the coal (urbanization). Cheap coal then made Manchester an even better place to build mills, and the new mills made the town grow faster still."
+            "html": "The Bridgewater Canal needed coal under the ground at Worsley (nature). It needed water to float the coal on (nature, improved by people). It needed acts of Parliament, passed in 1759 and 1760, to allow it to be built (law). It needed the Duke's money, and he borrowed more to pay his workers (capital). And it needed a growing town to buy the coal (urbanization). Cheap coal helped Manchester grow. Later, once steam engines drove the machines, it made the town an even better place to build mills, and the new mills made the town grow faster still."
           },
           {
             "type": "p",

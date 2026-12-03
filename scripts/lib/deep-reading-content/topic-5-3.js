@@ -115,7 +115,7 @@ module.exports = {
       name: 'Water: Moving Heavy Things and Turning Wheels',
       navLabel: 'Water',
       dates: '1700s to 1761 &nbsp;·&nbsp; What nature gave, improved',
-      thesis: `Before railways, the cheapest way to move something heavy was to float it, and the fastest way to power a machine was a water wheel. Britain had coast, rivers and fast streams, and people added canals.`,
+      thesis: `Before railways, the cheapest way to move something heavy was to float it, and the strongest steady power for a machine was a water wheel. Britain had coast, rivers and fast streams, and people added canals.`,
       parts: [
         {
           heading: 'Coast, rivers and streams',
@@ -128,7 +128,7 @@ module.exports = {
           heading: 'Canals: water improved by people',
           blocks: [
             { p: `Where nature had put no river, people dug one. A <span class="kt">canal</span> is a waterway dug by hand. The Duke of Bridgewater owned coal mines at Worsley, a few miles from Manchester. In <span class="num">1759</span> and <span class="num">1760</span> Parliament passed acts allowing him to build a canal. In <span class="num">1761</span> it opened from Worsley to Stretford, on the edge of Manchester, and the price of coal in Manchester soon fell by about half. By <span class="num">1765</span> it reached the town itself.` },
-            { p: `Other canal builders followed. Within a few decades canals linked coalfields, industrial towns and ports across England. Cheap fuel and cheap carriage drew mills to the places the water reached.` },
+            { p: `Other canal builders followed. Within a few decades canals linked coalfields, industrial towns and ports across England. Cheap fuel and cheap carriage helped towns grow wherever the water reached, and once steam engines drove the machines, they drew mills there too.` },
             { note: {
               kind: 'misconception',
               label: 'Common mistake to avoid',
@@ -233,7 +233,7 @@ module.exports = {
         {
           heading: 'How the factors combined',
           blocks: [
-            { p: `None of these factors made an industrial revolution by itself. Watch five of them meet in one project. The Bridgewater Canal needed coal under the ground at Worsley (nature). It needed water to float the coal on (nature, improved by people). It needed acts of Parliament, passed in <span class="num">1759</span> and <span class="num">1760</span>, to allow it to be built (law). It needed the duke's money, and he had to borrow more to pay his workmen (capital). And it needed a growing town to buy the coal (urbanization). Cheap coal then made Manchester an even better place to build mills, and the new mills made the town grow faster still.` }
+            { p: `None of these factors made an industrial revolution by itself. Watch five of them meet in one project. The Bridgewater Canal needed coal under the ground at Worsley (nature). It needed water to float the coal on (nature, improved by people). It needed acts of Parliament, passed in <span class="num">1759</span> and <span class="num">1760</span>, to allow it to be built (law). It needed the duke's money, and he had to borrow more to pay his workmen (capital). And it needed a growing town to buy the coal (urbanization). Cheap coal helped Manchester grow. Later, once steam engines drove the machines, it made the town an even better place to build mills, and the new mills made the town grow faster still.` }
           ]
         }
       ],

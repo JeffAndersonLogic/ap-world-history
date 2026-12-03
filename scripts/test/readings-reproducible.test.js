@@ -31,6 +31,7 @@ const SUITES = [
   ['scripts/build-unit9.js', 'Unit 9 readings, data, shells and rooms'],
   ['scripts/build-deep-readings.js', 'deep readings vs scripts/lib/deep-reading-content/*'],
   ['scripts/build-ebook.js', 'eBook volumes vs the same chapter modules'],
+  ['scripts/build-ap-guide.js', 'AP Exam Guide pages vs the CED source, the writing moves and ap-guide-content/*'],
   ['scripts/build-student-decks.js', 'legacy Teach Mode student decks vs their teacher decks, notes stripped'],
   ['scripts/build-teaching-os-student-decks.js', 'Teaching OS student decks vs canonical teacher presentation data'],
   ['scripts/build-key-concepts.js', 'Key Concept band data vs each lesson\'s collegeBoardKeyConcepts'],

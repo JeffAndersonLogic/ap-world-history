@@ -69,6 +69,7 @@ const SUITES = {
     ['scripts/test/socrates-contract.test.js', 'AI coach kit reproducible, persona unit-agnostic'],
     ['scripts/test/final-study-guide.test.js', 'Semester 1 Final Study Guide: reproducible, era cards byte-identical, every topic has Teach Me'],
     ['scripts/test/writing-moves.test.js', 'Writing moves and Yukichi: generated files reproduce, CED citations resolve, no point language, pages load the data'],
+    ['scripts/test/ap-guide.test.js', 'AP Exam Guide: CED rubric rows, shared writing moves, no model echoes a graded prompt, College Board links only'],
     ['scripts/test/module-reading.test.js', 'Module reading layout: lossless paragraph/list structure and shared renderer copies'],
     ['scripts/test/readings-parse.test.js', '77 reading script blocks are valid JavaScript'],
     ['scripts/test/ap-practice-units12.test.js', 'Units 1-2 AP practice rigor and CED alignment'],
