@@ -18,7 +18,7 @@
  * factory put the work under one roof.
  * Retelling slide: the equation (phase 'retell').
  *
- * Class dates: Green Friday 2026-12-04, Silver Monday 2026-12-07.
+ * Class dates: Green Tuesday 2026-12-08, Silver Wednesday 2026-12-09 (moved 2026-12-02, when 5.2 became two days).
  * Required modules, from the schedule (Jeff, 2026-11-08, under his rule of
  * 2026-10-23: 02, 06 and 10 on every topic, plus at least one chosen): 02 First
  * & 10, 05 Skill Builder, 06 Checkpoint 1 and 10 Checkpoint 2. The deck
@@ -518,7 +518,7 @@ window.BEHISTORICAL_TEACHING = {
       phase: 'risk', kind: 'story-scene', eyebrow: 'III · What People Built · Laws, Resources, Money',
       kc: 'KC-5.1.I.A', title: 'Three things made the risk worth taking.',
       template: {
-        caption: 'Cotton, engraved after Maria Sibylla Merian, London, 1807',
+        caption: 'Cotton, a hand-colored etching after Maria Sibylla Merian, London, 1807',
         steps: [
           { label: 'Laws', text: 'A 1624 law kept patents: an inventor\'s sole right for up to fourteen years. Arkwright\'s came in 1769.' },
           { label: 'Cotton', text: 'It will not grow in Britain. By the 1780s most was grown by enslaved people in the Caribbean and South America.' },
@@ -731,7 +731,7 @@ window.BEHISTORICAL_TEACHING = {
         keys: [
           'Ten men, about eighteen steps',
           'Forty-eight thousand pins a day',
-          'Alone: perhaps not twenty each',
+          'Alone: certainly not twenty each, perhaps not one',
           'A hand workshop, not a mill',
           'Smith only for specialization; free trade is 5.7'
         ],
@@ -844,7 +844,7 @@ window.BEHISTORICAL_TEACHING = {
     {
       phase: 'worktime', kind: 'launch-pad', eyebrow: 'Work Time · Modules 05, 06, 08, 10',
       title: 'Now you explain the process.',
-      footer: 'In this order. Checkpoint 2 not finished in class? It is homework.',
+      footer: 'In this order. Not finished in class? Finish Checkpoint 2, and any other required module, at home.',
       template: {
         modules: [
           { code: 'Module 05', name: 'Skill Builder', note: 'One factor as a process, then a thesis.', url: '../unit-5/lesson-5-3-industrial-revolution-begins.html#modules' },
@@ -861,7 +861,7 @@ window.BEHISTORICAL_TEACHING = {
           'Checkpoint 1: no coach',
           'Primary Source: (a), (b), (c), one answer each',
           'Checkpoint 2: the factory\'s two changes',
-          'Checkpoint 2 unfinished = homework',
+          'Unfinished required modules = homework',
           'Early finishers: Mill Partners, or Evidence Lab'
         ],
         land: [
@@ -870,9 +870,9 @@ window.BEHISTORICAL_TEACHING = {
           'The Skill Builder (Module 05), required again, practices the CED\'s suggested skill, 1.B Developments and Processes. It models the frame on an everyday example, a new bus line, and asks students to explain one factor people built as a process, then to write a thesis answering "How did environmental factors help cause industrialization in Britain from 1750 to 1900?" (the Writing Move box is folded; its model is on a Unit 4 question about maritime empires). Listen for a claim and two reasons, such as coal and iron lying close together, and rivers and canals. Circulate for the connecting words, "which meant" and "so": ask "Read me your which meant," and listen for a mechanism, not a repeat of the factor. If a student needs the frame, give it aloud (slide 13): "The factor, which meant ___, so ___."',
           'Checkpoint 1 (Module 06), with no coach, is the diagnostic. It assesses Target 1: two environmental factors and two factors people built, each with what it made cheaper or possible, and one way two of them worked together. Give feedback in the room. Ask which factor was hardest to explain as a process; listen for a factor, a "which meant" and a "so."',
           'Checkpoint 2 (Module 10) asks students to describe the putting-out system; explain how Cromford gathered production in one place, how a mill split the work into steps, and why Smith\'s pin workshop shows that splitting work made more goods; and connect the factory to one environmental factor. It assesses Target 2 (KC-5.1.I.C) and declares Causation: draft, Socrates, revise. If it is not finished in class, it is homework.',
-          'A strong Checkpoint 2 answer: before, under putting-out, work was spread across many homes; Cromford (1771) brought workers to water-powered machines in one building, at the mill\'s hours; inside, the work was split into steps (carding, drawing, roving, spinning), each with its own machine and workers; Smith\'s ten men made about forty-eight thousand pins a day by splitting the work, where Smith thought ten men working separately, without training, might not make twenty each; so the factory made more goods with less skilled, cheaper labor.',
+          'A strong Checkpoint 2 answer: before, under putting-out, work was spread across many homes; Cromford (1771) brought workers to water-powered machines in one building, at the mill\'s hours; inside, the work was split into steps (carding, drawing, roving, spinning), each with its own machine and workers; Smith\'s ten men made about forty-eight thousand pins a day by splitting the work, where Smith said ten untrained men working separately certainly could not make twenty each, perhaps not one; so the factory made more goods with less skilled, cheaper labor.',
           'Early finishers: the Evidence Lab (Module 07, required when the deck was built, now the early-finisher option). Its cards are four real objects (de Loutherbourg\'s Coalbrookdale by Night, 1801; the cotton plant engraved after Merian, 1807; Allom\'s mule-spinning room, 1834; the power-loom weaving shed, 1835) and two verified excerpts (Smith\'s pin workshop, 1776; the patent clause of the Statute of Monopolies, 1624). Students choose two cards and say what kind of source each is, what it shows about a cause or about the factory system, and what it cannot tell them: the mill engravings were made to show the industry at its best, so they leave out noise, heat and danger.',
-          'The Primary Source (Module 08), Smith\'s pin workshop and Ure\'s definition of a factory, is short-answer practice: (a) describe what splitting the work did, with Smith\'s numbers (ten men, about forty-eight thousand pins a day; working separately, perhaps not twenty each); (b) explain one way Ure\'s factory differs from Smith\'s workshop (machines driven continuously by one central power, where Smith describes hand work); (c) explain how one place and split-up work let a mill make more goods. Ask: "Which part is your describe, and did you give details, not just a name?"'
+          'The Primary Source (Module 08), Smith\'s pin workshop and Ure\'s definition of a factory, is short-answer practice: (a) describe what splitting the work did, with Smith\'s numbers (ten men, about forty-eight thousand pins a day; working separately, certainly not twenty each, perhaps not one); (b) explain one way Ure\'s factory differs from Smith\'s workshop (machines driven continuously by one central power, where Smith describes hand work); (c) explain how one place and split-up work let a mill make more goods. Ask: "Which part is your describe, and did you give details, not just a name?"'
         ],
         ask: 'What is the cause in your answer, and what is the effect?',
         listenFor: 'Mill Partners: water at Cromford, and one step for each worker, tied to a factor. Checkpoint 2: the factory system (one place, one job each) as the cause; more goods, made faster by workers with less training, as the effect.'
