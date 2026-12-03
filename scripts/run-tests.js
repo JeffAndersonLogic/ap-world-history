@@ -50,6 +50,7 @@ const SUITES = {
     ['scripts/test/canvas-zip.test.js', 'zip reader + CLI/browser CSV parity'],
     ['scripts/test/canvas-paste-page.test.js', 'Canvas paste pages carry the .md blocks byte for byte'],
     ['scripts/test/readings-reproducible.test.js', 'generated readings match the content model'],
+    ['scripts/test/builder-check.test.js', 'builder --check catches a hand edit, names the file and writes nothing'],
     ['scripts/test/save-health.test.js', 'a failed draft save is counted, not lost'],
     ['scripts/test/sync-engine.test.js', 'backup engine: restore, never overwrite, never write empty, bounded writes, sign-in domains'],
     ['scripts/test/class-pulse-engine.test.js', 'Class Pulse reader: every topic\'s checkpoint contract verbatim, no identifiers sent, fail-closed replies'],

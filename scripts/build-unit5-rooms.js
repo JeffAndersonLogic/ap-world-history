@@ -488,9 +488,11 @@ const scenarios = [
   }
 ];
 
-fs.mkdirSync(OUT, { recursive: true });
+// `--check` compares instead of writing, and exits 1 on any difference.
+const out = require('./lib/generated-output').create();
 for (const scenario of scenarios) {
   const destination = path.join(OUT, scenario.file);
-  fs.writeFileSync(destination, renderRoomPage(scenario), 'utf8');
-  console.log(`Wrote ${path.relative(ROOT, destination)}`);
+  const changed = out.write(destination, renderRoomPage(scenario));
+  if (!out.check) console.log(`${changed ? 'Wrote' : 'Unchanged'} ${path.relative(ROOT, destination)}`);
 }
+out.finish('Unit 5 BeInTheRoom pages');

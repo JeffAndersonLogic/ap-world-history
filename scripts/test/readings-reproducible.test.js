@@ -36,7 +36,15 @@ const SUITES = [
   ['scripts/build-teaching-os-student-decks.js', 'Teaching OS student decks vs canonical teacher presentation data'],
   ['scripts/build-key-concepts.js', 'Key Concept band data vs each lesson\'s collegeBoardKeyConcepts'],
   ['scripts/build-run-of-show.js', 'Run of Show pacing pages vs each topic\'s runOfShow block'],
-  ['scripts/build-teacher-index.js', 'teacher command center vs its declared tools and Run of Show topics']
+  ['scripts/build-teacher-index.js', 'teacher command center vs its declared tools and Run of Show topics'],
+  // These six ignored --check, and rewrote their files instead, until 2026-12-03.
+  // scripts/test/builder-check.test.js proves each one can fail.
+  ['scripts/build-unit3-rooms.js', 'Unit 3 BeInTheRoom pages vs their scenarios'],
+  ['scripts/build-unit4-rooms.js', 'Unit 4 BeInTheRoom pages vs their scenarios'],
+  ['scripts/build-unit5-rooms.js', 'Unit 5 BeInTheRoom pages vs their scenarios'],
+  ['scripts/build-unit7-rooms.js', 'Unit 7 BeInTheRoom pages vs their scenarios'],
+  ['scripts/build-skills-map.js', 'skills map and its copy inlined in the Skills Lens vs the lesson data'],
+  ['scripts/build-instructional-maps.js', 'Map & Geography SVGs vs scripts/lib/instructional-map-specs.js']
 ];
 
 let failed = 0;

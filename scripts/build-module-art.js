@@ -1,6 +1,14 @@
 #!/usr/bin/env node
 'use strict';
 
+// This builder has no --check mode, because its Unit 5 output has drifted from what is committed (found 2026-12-03), so a real check would fail until that art is rebuilt on purpose.
+// Refuse the flag rather than ignore it: until 2026-12-03 an ignored --check
+// meant a builder rewrote its files when asked only to compare them.
+if (process.argv.includes('--check')) {
+  console.error('build-module-art.js has no --check mode, so it wrote nothing. Run it without --check to rebuild.');
+  process.exit(2);
+}
+
 /**
  * Builds deterministic, local artwork for every module card and media fallback.
  * The artwork is intentionally diagrammatic: it is historically neutral,

@@ -10,18 +10,18 @@
  * each one is generated from a topic-specific spec, they can never be off-topic.
  *
  *   node scripts/build-instructional-maps.js
+ *   node scripts/build-instructional-maps.js --check   compare only, exit 1 on drift
  */
 
-const fs = require('fs');
 const path = require('path');
 const { renderMap } = require('./lib/map-render');
 const specs = require('./lib/instructional-map-specs');
+const out = require('./lib/generated-output').create();
 
 const ROOT = path.resolve(__dirname, '..');
 const OUTPUT = path.join(ROOT, 'assets', 'images', 'instructional-maps');
 
 function main() {
-  fs.mkdirSync(OUTPUT, { recursive: true });
   const seen = new Set();
   const crowded = [];
   for (const spec of specs) {
@@ -30,7 +30,7 @@ function main() {
     if (!spec.title || !spec.code) throw new Error(`instructional map ${spec.id} needs a title and code`);
     const { svg, forced } = renderMap(spec);
     if (forced > 0) crowded.push(`${spec.id} (${forced} label${forced === 1 ? '' : 's'})`);
-    fs.writeFileSync(path.join(OUTPUT, `${spec.id}.svg`), svg);
+    out.write(path.join(OUTPUT, `${spec.id}.svg`), svg);
   }
   if (crowded.length) {
     console.error('Labels could not be placed without overlapping on:');
@@ -38,7 +38,8 @@ function main() {
     console.error('Reduce the highlights, flows, or points in the spec for those maps.');
     process.exit(1);
   }
-  console.log(`Built ${specs.length} instructional maps in assets/images/instructional-maps.`);
+  if (out.check) return out.finish(`${specs.length} instructional maps`);
+  console.log(`Built ${specs.length} instructional maps in assets/images/instructional-maps (${out.written.length} changed).`);
 }
 
 main();

@@ -1,5 +1,13 @@
 #!/usr/bin/env node
 'use strict';
+
+// This builder has no --check mode, because nothing compares its output yet.
+// Refuse the flag rather than ignore it: until 2026-12-03 an ignored --check
+// meant a builder rewrote its files when asked only to compare them.
+if (process.argv.includes('--check')) {
+  console.error('build-inline-fonts.js has no --check mode, so it wrote nothing. Run it without --check to rebuild.');
+  process.exit(2);
+}
 //
 // build-inline-fonts.js
 //

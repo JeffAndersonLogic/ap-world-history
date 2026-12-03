@@ -1,5 +1,13 @@
 #!/usr/bin/env node
 'use strict';
+
+// This builder has no --check mode, because it rasterizes in a browser, so its PNGs are not byte-reproducible.
+// Refuse the flag rather than ignore it: until 2026-12-03 an ignored --check
+// meant a builder rewrote its files when asked only to compare them.
+if (process.argv.includes('--check')) {
+  console.error('build-logo-on-dark.js has no --check mode, so it wrote nothing. Run it without --check to rebuild.');
+  process.exit(2);
+}
 // Light-lettered BeHistorical marks for dark surfaces, made from the supplied
 // artwork: the wordmark every dark header uses, and the full "AP World
 // History" lockup on the classroom board.

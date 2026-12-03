@@ -1,5 +1,13 @@
 #!/usr/bin/env node
 'use strict';
+
+// This builder has no --check mode, because it rasterizes in a browser, so its PNGs are not byte-reproducible.
+// Refuse the flag rather than ignore it: until 2026-12-03 an ignored --check
+// meant a builder rewrote its files when asked only to compare them.
+if (process.argv.includes('--check')) {
+  console.error('build-slide-graphics.js has no --check mode, so it wrote nothing. Run it without --check to rebuild.');
+  process.exit(2);
+}
 // Finished slide graphics: a picture that carries its own title, labels and
 // key, shown whole by the frame-full template (see "Slide templates" in
 // docs/TEACHING-OS.md). Each source is one HTML page in
