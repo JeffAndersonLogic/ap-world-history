@@ -1,0 +1,364 @@
+{
+ "topic": "5.2",
+ "unit": 5,
+ "label": "Topic 5.2 · Lecture",
+ "scenes": [
+  {
+   "id": "intro",
+   "type": "card",
+   "label": "Topic 5.2 · Nationalism and Revolutions",
+   "html": "<div class=\"eye\">AP World History · Unit 5 · Recorded in class, Thursday, December 3</div><h1>Topic 5.2 Lecture:<br>Slides 6 to 11</h1><div class=\"sub\">This is the lecture from class, with each slide shown beside my notes.</div><ol><li>You will hear the lecture while the slide it is about shows on the left.</li><li>The notes on the right change as the lecture moves to a new point.</li><li>When a <span class=\"gold\">Check yourself</span> card appears, <span class=\"gold\">pause the video</span> and answer before you go on.</li><li>A <span class=\"gold\">Clarification</span> box corrects or sharpens something said in the recording. Trust the box.</li></ol>",
+   "dur": 14
+  },
+  {
+   "id": "recipe",
+   "slide": 5,
+   "label": "Slide 5",
+   "heading": "Before you start: the recipe",
+   "chip": "Recorded in class",
+   "notes": "<p style=\"font-size:23px;line-height:1.5;margin-bottom:18px\">The big question: <strong>What does it take to start a revolution?</strong> A revolution needs three ingredients at the same time:</p><ul><li><strong>Grievance:</strong> people feel wronged, and they feel their rights are being trampled.</li><li><strong>Words:</strong> a document that names the problems and explains why change is justified.</li><li><strong>A chance:</strong> the timing and the circumstances make action possible.</li></ul>",
+   "matters": "<strong>Watch for all three</strong> on every slide that follows.",
+   "mattersLabel": "Keep in mind",
+   "audio": [
+    0.0,
+    138.4
+   ]
+  },
+  {
+   "id": "s6a",
+   "slide": 6,
+   "label": "Slide 6",
+   "heading": "A republic with no king",
+   "chip": "Recorded in class",
+   "notes": "<ul><li><strong>The backstory.</strong> In the Seven Years' War (in North America it is called the French and Indian War), Britain fought France and France's Native American allies.</li><li>France lost and was pushed out of North America in 1763. Britain won, but it was left with an enormous war debt and kept soldiers stationed in the colonies.</li></ul>",
+   "matters": "The American Revolution worked, and its success became a model and an inspiration for the revolutions that came after it.",
+   "mattersLabel": "Why it matters",
+   "page": "America, part 1 of 7",
+   "audio": [
+    138.4,
+    314.0
+   ]
+  },
+  {
+   "id": "s6b",
+   "slide": 6,
+   "label": "Slide 6",
+   "heading": "A republic with no king",
+   "chip": "Recorded in class",
+   "notes": "<ul><li>Colonies were required to house and supply British soldiers (the <strong>Quartering Act</strong>), mostly in inns, barracks and empty buildings.</li><li>Britain decided the colonists should help pay for the soldiers and the war debt, with new taxes.</li></ul>",
+   "matters": "The American Revolution worked, and its success became a model and an inspiration for the revolutions that came after it.",
+   "mattersLabel": "Why it matters",
+   "page": "America, part 2 of 7",
+   "audio": [
+    314.0,
+    388.5
+   ]
+  },
+  {
+   "id": "s6c",
+   "slide": 6,
+   "label": "Slide 6",
+   "heading": "A republic with no king",
+   "chip": "Recorded in class",
+   "notes": "<ul><li><strong>The grievance.</strong> The <strong>Stamp Act</strong> of 1765 required a paid tax stamp on legal papers, newspapers and other printed documents.</li><li>Later came taxes on imported goods such as tea. Colonists protested, most famously at the Boston Tea Party (1773).</li></ul>",
+   "fix": "The Stamp Act taxed printed paper (legal papers, newspapers, pamphlets), not personal letters. The later taxes were on imported goods such as glass, paper, paint and tea, not only luxuries.",
+   "matters": "The American Revolution worked, and its success became a model and an inspiration for the revolutions that came after it.",
+   "mattersLabel": "Why it matters",
+   "page": "America, part 3 of 7",
+   "audio": [
+    388.5,
+    465.8
+   ]
+  },
+  {
+   "id": "s6d",
+   "slide": 6,
+   "label": "Slide 6",
+   "heading": "A republic with no king",
+   "chip": "Recorded in class",
+   "notes": "<ul><li>The colonists were reading Enlightenment writers such as Locke and Montesquieu.</li><li>The core complaint was <strong>taxation without representation</strong>: the colonists had no members in Parliament, the body that voted for these taxes.</li></ul>",
+   "matters": "The American Revolution worked, and its success became a model and an inspiration for the revolutions that came after it.",
+   "mattersLabel": "Why it matters",
+   "page": "America, part 4 of 7",
+   "audio": [
+    465.8,
+    549.8
+   ]
+  },
+  {
+   "id": "s6e",
+   "slide": 6,
+   "label": "Slide 6",
+   "heading": "A republic with no king",
+   "chip": "Recorded in class",
+   "notes": "<ul><li><strong>The words.</strong> The Declaration of Independence (1776) lists the colonists' grievances against the British government.</li><li>It was not really a resignation letter to King George. Its main audience was <strong>the rest of the world</strong>. It explained why breaking away from Britain was justified.</li><li>It also announced that the new nation could act on its own, including making alliances and trading with other countries.</li></ul>",
+   "matters": "The American Revolution worked, and its success became a model and an inspiration for the revolutions that came after it.",
+   "mattersLabel": "Why it matters",
+   "page": "America, part 5 of 7",
+   "audio": [
+    549.8,
+    705.8
+   ]
+  },
+  {
+   "id": "s6f",
+   "slide": 6,
+   "label": "Slide 6",
+   "heading": "A republic with no king",
+   "chip": "Recorded in class",
+   "notes": "<ul><li><strong>The chance.</strong> Britain was an ocean away, and with the French army gone since 1763, the colonists no longer needed Britain to protect them.</li><li><strong>What it created.</strong> France joined the war on the colonists' side in 1778 (the Marquis de Lafayette is the best-known French volunteer). The colonies won independence by 1783.</li><li>A constitution written in 1787 created a <strong>republic</strong>: a country governed by elected representatives, with no king.</li></ul>",
+   "matters": "The American Revolution worked, and its success became a model and an inspiration for the revolutions that came after it.",
+   "mattersLabel": "Why it matters",
+   "page": "America, part 6 of 7",
+   "audio": [
+    705.8,
+    816.8
+   ]
+  },
+  {
+   "id": "s6g",
+   "slide": 6,
+   "label": "Slide 6",
+   "heading": "A republic with no king",
+   "chip": "Recorded in class",
+   "notes": "<p style=\"font-size:23px;line-height:1.5;margin-bottom:14px\"><strong style=\"color:#6b3e1f\">Key Concept 5.3.III.B</strong> (the strip across the top of the slide):</p><p style=\"font-size:22px;line-height:1.55;font-style:italic\">Colonial subjects in the Americas led a series of rebellions inspired by democratic ideals. The American Revolution, and its successful establishment of a republic, the United States of America, was a model and inspiration for a number of the revolutions that followed.</p>",
+   "matters": "The American Revolution worked, and its success became a model and an inspiration for the revolutions that came after it.",
+   "mattersLabel": "Why it matters",
+   "page": "America, part 7 of 7",
+   "audio": [
+    816.8,
+    851.8
+   ]
+  },
+  {
+   "id": "s6-check",
+   "slide": 6,
+   "label": "Slide 6",
+   "heading": "A republic with no king",
+   "chip": "Pause and answer",
+   "chipRead": true,
+   "check": "For the American Revolution, name the grievance, the words and the chance.",
+   "matters": "The American Revolution worked, and its success became a model and an inspiration for the revolutions that came after it.",
+   "mattersLabel": "Why it matters",
+   "dur": 9
+  },
+  {
+   "id": "s7",
+   "slide": 7,
+   "label": "Slide 7",
+   "heading": "The words, 1776",
+   "chip": "Recorded in class",
+   "notes": "<ul><li>The Declaration made its case with Enlightenment ideas from <strong>John Locke</strong>.</li><li>A government gets its power from the <strong>consent of the governed</strong> (the agreement of the people).</li><li>When a government destroys the people's rights, the people have the right to change it or get rid of it.</li></ul>",
+   "matters": "Power comes from the people's consent, so the people may abolish a government that breaks the deal.",
+   "mattersLabel": "The idea in one sentence",
+   "audio": [
+    851.8,
+    900.8
+   ]
+  },
+  {
+   "id": "s7-check",
+   "slide": 7,
+   "label": "Slide 7",
+   "heading": "The words, 1776",
+   "chip": "Pause and answer",
+   "chipRead": true,
+   "check": "Who was the Declaration really written for, and why would the colonists want those readers to hear this argument?",
+   "matters": "Power comes from the people's consent, so the people may abolish a government that breaks the deal.",
+   "mattersLabel": "The idea in one sentence",
+   "dur": 9
+  },
+  {
+   "id": "s8a",
+   "slide": 8,
+   "label": "Slide 8",
+   "heading": "France, the bill comes due",
+   "chip": "Recorded in class",
+   "notes": "<ul><li>The American Revolution set off a chain: one revolution's effect becomes the next one's cause.</li><li><strong>The bill.</strong> France had fought war after war, and helping the Americans win cost a fortune.</li></ul>",
+   "matters": "One effect of the American Revolution (France's debt) became a cause of the French Revolution.",
+   "mattersLabel": "Notice the chain",
+   "page": "France, part 1 of 5",
+   "audio": [
+    900.8,
+    958.9
+   ]
+  },
+  {
+   "id": "s8b",
+   "slide": 8,
+   "label": "Slide 8",
+   "heading": "France, the bill comes due",
+   "chip": "Recorded in class",
+   "notes": "<ul><li>By 1788 the king's government was nearly bankrupt and needed new tax money.</li><li><strong>The Estates-General.</strong> The king called the Estates-General, a meeting of representatives from France's three \"estates\" (social groups). It had not met since 1614.</li></ul>",
+   "fix": "France's debt came mostly from its wars, above all the American war. The royal court's spending was real, but it was a small share of the debt.",
+   "matters": "One effect of the American Revolution (France's debt) became a cause of the French Revolution.",
+   "mattersLabel": "Notice the chain",
+   "page": "France, part 2 of 5",
+   "audio": [
+    958.9,
+    1027.9
+   ]
+  },
+  {
+   "id": "s8c",
+   "slide": 8,
+   "label": "Slide 8",
+   "heading": "France, the bill comes due",
+   "chip": "Recorded in class",
+   "notes": "<p style=\"font-size:22px;line-height:1.5;margin-bottom:12px\"><strong>The grievance.</strong> The clergy and the nobles paid little tax, ordinary people paid most of it, and bread prices soared after a bad harvest in 1788.</p><table><tr><th>Estate</th><th>Who</th><th>Share (roughly)</th></tr><tr><td><strong>First</strong></td><td>The clergy (Church leaders)</td><td>About 1%</td></tr><tr><td><strong>Second</strong></td><td>The nobles</td><td>About 2%</td></tr><tr><td><strong>Third</strong></td><td>Everyone else: peasants, city workers, lawyers, merchants, bankers</td><td>About 97%</td></tr></table>",
+   "matters": "One effect of the American Revolution (France's debt) became a cause of the French Revolution.",
+   "mattersLabel": "Notice the chain",
+   "page": "France, part 3 of 5",
+   "audio": [
+    1027.9,
+    1150.2
+   ]
+  },
+  {
+   "id": "s8d",
+   "slide": 8,
+   "label": "Slide 8",
+   "heading": "France, the bill comes due",
+   "chip": "Recorded in class",
+   "notes": "<ul><li><strong>The voting problem.</strong> Each estate got <strong>one vote</strong>. That meant the two privileged estates could always outvote the 97%, two to one.</li><li>The Third Estate demanded a vote for every representative instead.</li></ul>",
+   "fix": "The fight in 1789 was over <em>how</em> the Estates-General would vote: one vote per estate, or one vote per representative. It was not a series of 2-to-1 votes on the king's tax plan.",
+   "matters": "One effect of the American Revolution (France's debt) became a cause of the French Revolution.",
+   "mattersLabel": "Notice the chain",
+   "page": "France, part 4 of 5",
+   "audio": [
+    1150.2,
+    1248.9
+   ]
+  },
+  {
+   "id": "s8e",
+   "slide": 8,
+   "label": "Slide 8",
+   "heading": "France, the bill comes due",
+   "chip": "Recorded in class",
+   "notes": "<ul><li><strong>June 1789.</strong> The Third Estate declared itself the <strong>National Assembly</strong>. Locked out of their meeting hall, they met on an indoor tennis court and swore the <strong>Tennis Court Oath</strong>.</li><li><strong>July 14, 1789:</strong> a Paris crowd stormed the Bastille, a royal fortress and prison (the picture on slide 2).</li><li><strong>August 1789:</strong> the <strong>Declaration of the Rights of Man and of the Citizen</strong>, France's own \"words.\"</li></ul>",
+   "fix": "The Tennis Court Oath was a promise not to break up until France had a constitution.",
+   "matters": "One effect of the American Revolution (France's debt) became a cause of the French Revolution.",
+   "mattersLabel": "Notice the chain",
+   "page": "France, part 5 of 5",
+   "audio": [
+    1248.9,
+    1343.4
+   ]
+  },
+  {
+   "id": "s8-check",
+   "slide": 8,
+   "label": "Slide 8",
+   "heading": "France, the bill comes due",
+   "chip": "Pause and answer",
+   "chipRead": true,
+   "check": "How did helping the Americans win end up helping cause a revolution in France?",
+   "matters": "One effect of the American Revolution (France's debt) became a cause of the French Revolution.",
+   "mattersLabel": "Notice the chain",
+   "dur": 9
+  },
+  {
+   "id": "s9",
+   "slide": 9,
+   "label": "Slide 9",
+   "heading": "A kingdom, then a republic, then an empire",
+   "chip": "Recorded in class",
+   "notes": "<ul><li>The revolution split into rival groups that fought each other for control.</li><li>France abolished its monarchy and became a republic in 1792. The king was executed in 1793, and the <strong>Terror</strong> began: thousands accused of being enemies of the revolution were executed by guillotine.</li><li>A general, <strong>Napoleon Bonaparte</strong>, took power in 1799, restored order, and in 1804 crowned himself emperor.</li></ul>",
+   "matters": "The Americans broke away from an empire. France was not breaking away from anyone. It was remaking its own kingdom, and it ended up with an emperor.",
+   "mattersLabel": "Compare",
+   "audio": [
+    1343.4,
+    1392.8
+   ]
+  },
+  {
+   "id": "s9-check",
+   "slide": 9,
+   "label": "Slide 9",
+   "heading": "A kingdom, then a republic, then an empire",
+   "chip": "Pause and answer",
+   "chipRead": true,
+   "check": "Put these in order: republic, empire, kingdom. Why is it surprising that France's revolution ended with an emperor?",
+   "matters": "The Americans broke away from an empire. France was not breaking away from anyone. It was remaking its own kingdom, and it ended up with an emperor.",
+   "mattersLabel": "Compare",
+   "dur": 9
+  },
+  {
+   "id": "s10a",
+   "slide": 10,
+   "label": "Slide 10",
+   "heading": "Haiti, 1791 to 1804",
+   "chip": "Touched on briefly",
+   "notes": "<ul><li><strong>Chance.</strong> With France in revolution and the colony's planters divided against each other, the enslaved of Saint-Domingue (the colony that became Haiti) rose up in August 1791.</li><li>We only touched on this slide in class. We will study Haiti in depth on Monday.</li></ul>",
+   "fix": "The uprising began in August 1791, eight years before Napoleon took power (1799). The chaos that gave them their chance was the French Revolution itself.",
+   "matters": "The French Revolution's own words were claimed by the people France had left out.",
+   "mattersLabel": "Notice",
+   "page": "Haiti, part 1 of 2",
+   "audio": [
+    1392.8,
+    1441.8
+   ]
+  },
+  {
+   "id": "s10b",
+   "slide": 10,
+   "label": "Slide 10",
+   "heading": "Haiti, 1791 to 1804",
+   "chip": "Touched on briefly",
+   "notes": "<ul><li><strong>Grievance.</strong> Saint-Domingue was France's most valuable colony, built on enslaved labor growing sugar and coffee.</li><li><strong>Words.</strong> Free people of color claimed the rights promised in France's 1789 Declaration. In 1793 <strong>Toussaint Louverture</strong> called for \"Liberty and Equality.\"</li><li><strong>What it created.</strong> France ended slavery in 1794. Napoleon's army was later defeated, and Haiti declared independence on January 1, 1804.</li></ul>",
+   "fix": "About 80 percent understates it: there were more than five enslaved people for every free person.",
+   "matters": "The French Revolution's own words were claimed by the people France had left out.",
+   "mattersLabel": "Notice",
+   "page": "Haiti, part 2 of 2",
+   "audio": [
+    1441.8,
+    1497.8
+   ]
+  },
+  {
+   "id": "s10-check",
+   "slide": 10,
+   "label": "Slide 10",
+   "heading": "Haiti, 1791 to 1804",
+   "chip": "Pause and answer",
+   "chipRead": true,
+   "check": "Which revolution's words did the people of Saint-Domingue use, and how did France's chaos give them their chance?",
+   "matters": "The French Revolution's own words were claimed by the people France had left out.",
+   "mattersLabel": "Notice",
+   "dur": 9
+  },
+  {
+   "id": "s11",
+   "slide": 11,
+   "label": "Slide 11",
+   "heading": "Who freed Haiti?",
+   "chip": "No recording · pause and read",
+   "chipRead": true,
+   "notesTitle": "Not reached in class: read this",
+   "notes": "<ul><li>France ended slavery in its colonies in 1794, and Toussaint then joined the French side.</li><li>But that freedom was not safe. In 1802 Napoleon brought slavery back in Guadeloupe, another French colony, and sent an army to Saint-Domingue.</li><li>Toussaint was captured and died in a French prison in 1803. His general, <strong>Jean-Jacques Dessalines</strong>, fought on. Yellow fever and the war destroyed the French army, and Dessalines declared independence as <strong>Haiti</strong> on January 1, 1804.</li></ul>",
+   "matters": "France's 1794 law did not last. Haitians won their freedom by fighting for it, led first by Toussaint and finally by Dessalines.",
+   "mattersLabel": "The answer to the slide's question",
+   "dur": 45
+  },
+  {
+   "id": "s11-check",
+   "slide": 11,
+   "label": "Slide 11",
+   "heading": "Who freed Haiti?",
+   "chip": "Pause and answer",
+   "chipRead": true,
+   "check": "Why is \"France freed Haiti's enslaved people in 1794\" an incomplete answer?",
+   "matters": "France's 1794 law did not last. Haitians won their freedom by fighting for it, led first by Toussaint and finally by Dessalines.",
+   "mattersLabel": "The answer to the slide's question",
+   "dur": 9
+  },
+  {
+   "id": "close",
+   "type": "card",
+   "label": "Topic 5.2 · Put it together",
+   "html": "<div class=\"eye\">Put it together</div><h1>Grievance + words + a chance = revolution.</h1><div class=\"sub\">And each revolution helped set off the next one: America helped cause France, and France's revolution gave Haiti both the words and the chance.</div><div class=\"box\"><span class=\"gold\">Try it:</span> In one sentence, explain what it takes to start a revolution, using one example from today.</div><div class=\"box\"><span class=\"gold\">Coming Monday:</span> nationalism, the Haitian Revolution in depth, and the independence movements in Latin America.</div>",
+   "dur": 25
+  }
+ ]
+}
