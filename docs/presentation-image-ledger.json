@@ -516,6 +516,23 @@
         "c2paMarkerPresent": false
       },
       "reviewArtifacts": true
+    },
+    {
+      "path": "assets/images/topics/4-8/4.8 - Potosi.jpg",
+      "blobSha": "5079d891ccc7c4ddb3796195293133d64aceef08",
+      "sourceRef": "3994d7246348c0f58b23189c801a5b7143b4694d",
+      "reviewedAt": "2026-12-03",
+      "classification": "ai-reconstruction",
+      "dimensions": {
+        "width": 1376,
+        "height": 768
+      },
+      "metadataCheck": "C2PA manifest present; generator mark bottom right.",
+      "observedSubject": "A huge bare mountain, the Cerro Rico, under storm clouds, its slopes cut with mine openings and lines of people climbing paths; in front, workers in ponchos carry heavy sacks down a trail; below, a town of stone houses with a church tower, smoke from furnaces, riders and a llama train.",
+      "limits": "AI generated: a scene-setter, never evidence and never in the Evidence Lab. Buildings, clothing and the density of paths are invented composites. The real Potosí source is the 1553 Cieza de León woodcut (4-4/potosi-cieza-1553.jpg). Label with ai:true. At 1376x768 it suits a letterbox or background frame, not a full-screen projector slide.",
+      "rationale": "Jeff uploaded it on 2026-10-30 (JeffAndersonLogic-patch-25) for Topic 4.8, into the 4-4 folder by mistake. An unshipped session (claude/sharp-pasteur-uag20v) proposed it for the 4.8 landing slide, replacing the Cieza woodcut there. Saved here on 2026-12-03 at Jeff's request so that branch can be deleted; not yet placed.",
+      "status": "held",
+      "placements": []
     }
   ]
 }
