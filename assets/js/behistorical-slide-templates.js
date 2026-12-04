@@ -904,7 +904,8 @@ function launchPad(s){
    place on the axis and ends in arrows both ways, because a spectrum runs on
    past its last label. Under it, one column per position: its name, what it
    wants (`wants`), then, under the shared `valuesLabel` strip, up to five
-   things it values. Three to six positions; keep each `wants` to about twenty
+   things it values. An optional `note` prints under the columns, for a
+   footnote marked with an asterisk in a name or value. Three to six positions; keep each `wants` to about twenty
    words and each value to a short phrase, or the five columns crowd. */
 function spectrum(s){
   const t=s.template||{},P=arr(t.positions).slice(0,6),n=Math.max(1,P.length);
@@ -914,7 +915,8 @@ function spectrum(s){
   const wants=cells(p=>`<p class="wt">${rich(p.wants)}</p>`);
   const vals=cells(p=>`<ul>${arr(p.values).slice(0,5).map(v=>`<li>${rich(v)}</li>`).join('')}</ul>`);
   const vl=`<div class="vl"><span>${esc(t.valuesLabel||'They value')}</span></div>`;
-  return board('spectrum',themeOf(t,'paper'),pad(head(s)+grow(`<div class="bht-spx" style="--n:${n}"><div class="band">${band}</div>${names}${wants}${vl}${vals}</div>`)+foot(s.footer),'tight'));
+  const note=t.note?`<p class="bht-spx-note">${rich(t.note)}</p>`:'';
+  return board('spectrum',themeOf(t,'paper'),pad(head(s)+grow(`<div class="bht-spx" style="--n:${n}"><div class="band">${band}</div>${names}${wants}${vl}${vals}</div>`)+note+foot(s.footer),'tight'));
 }
 
 const KINDS={
@@ -1915,6 +1917,7 @@ a.bht-lp-mod:hover,a.bht-lp-mod:focus-visible{background:rgba(201,164,106,.16);o
 .bht-spx .vl span{font:800 14u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--acc)}
 .bht-spx ul{list-style:none;margin:0;padding:0 2u;display:flex;flex-direction:column;gap:3u;min-height:0}
 .bht-spx li{font-size:16u;line-height:1.25;color:var(--fg);padding-left:16u;position:relative;overflow-wrap:break-word}
+.bht-spx-note{font-size:17u;line-height:1.35;color:var(--sub);margin:8u 0 0;padding-top:8u;border-top:1u solid var(--rulec)}
 .bht-spx li:before{content:'';position:absolute;left:0;top:.5em;width:7u;height:7u;background:var(--acc)}
 `.replace(/(-?)(\d+(?:\.\d+)?)u\b/g,'calc($1$2*var(--u))')
  /* The sign goes inside calc(): -7u used to become -calc(7*var(--u)), which

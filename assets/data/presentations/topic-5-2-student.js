@@ -659,10 +659,10 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "spectrum",
       "eyebrow": "V · New Ways to Govern · The Political Spectrum",
       "title": "Left, right, and center.",
-      "footer": "The words come from France, 1789: in the National Assembly, the king's supporters sat on the right, reformers on the left.",
       "kc": "KC-5.3.IV.A.i",
       "template": {
         "valuesLabel": "Support the values of",
+        "note": "*In the 1800s these labels meant something different. Free markets and little government interference were **liberal** ideas then, and **conservatives** defended kings, the established church and the old social order.",
         "positions": [
           {
             "place": "Extreme Left",
@@ -677,7 +677,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "place": "Left",
-            "name": "Liberals",
+            "name": "Liberals*",
             "wants": "Change through peaceful and legal means, through government policy.",
             "values": [
               "Human rights",
@@ -692,12 +692,12 @@ window.BEHISTORICAL_STUDENT_DECK = {
               "Human rights, with some limits",
               "Personal liberty, with some controls",
               "Equality, with some inequality",
-              "Working with other countries, while defending national interests"
+              "International cooperation, while defending national interests"
             ]
           },
           {
             "place": "Right",
-            "name": "Conservatives",
+            "name": "Conservatives*",
             "wants": "Usually content with things as they are: keep existing traditions and the social order.",
             "values": [
               "Little government interference",

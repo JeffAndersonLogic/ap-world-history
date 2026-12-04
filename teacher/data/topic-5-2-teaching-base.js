@@ -1039,14 +1039,14 @@ window.BEHISTORICAL_TEACHING = {
     {
       phase: 'spectrum', kind: 'spectrum', eyebrow: 'V · New Ways to Govern · The Political Spectrum',
       kc: 'KC-5.3.IV.A.i', title: 'Left, right, and center.',
-      footer: 'The words come from France, 1789: in the National Assembly, the king\'s supporters sat on the right, reformers on the left.',
       template: {
         valuesLabel: 'Support the values of',
+        note: '*In the 1800s these labels meant something different. Free markets and little government interference were **liberal** ideas then, and **conservatives** defended kings, the established church and the old social order.',
         positions: [
           { place: 'Extreme Left', name: 'Radicals', wants: 'Immediate, fundamental change. Extreme radicals favor change through violence.', values: ['Human rights', 'Egalitarianism (equality for all)', 'Freedom', 'Internationalism'] },
-          { place: 'Left', name: 'Liberals', wants: 'Change through peaceful and legal means, through government policy.', values: ['Human rights', 'Personal liberty'] },
-          { place: 'Center', name: 'Moderates', wants: 'Gradual change.', values: ['Human rights, with some limits', 'Personal liberty, with some controls', 'Equality, with some inequality', 'Working with other countries, while defending national interests'] },
-          { place: 'Right', name: 'Conservatives', wants: 'Usually content with things as they are: keep existing traditions and the social order.', values: ['Little government interference', 'Few limits on personal freedom', 'Private property', 'Law and order', 'Some elitism'] },
+          { place: 'Left', name: 'Liberals*', wants: 'Change through peaceful and legal means, through government policy.', values: ['Human rights', 'Personal liberty'] },
+          { place: 'Center', name: 'Moderates', wants: 'Gradual change.', values: ['Human rights, with some limits', 'Personal liberty, with some controls', 'Equality, with some inequality', 'International cooperation, while defending national interests'] },
+          { place: 'Right', name: 'Conservatives*', wants: 'Usually content with things as they are: keep existing traditions and the social order.', values: ['Little government interference', 'Few limits on personal freedom', 'Private property', 'Law and order', 'Some elitism'] },
           { place: 'Extreme Right', name: 'Reactionaries', wants: 'A return to the "good old days." Extreme reactionaries favor change through violence.', values: ['Authoritarian rule', 'Inequality', 'Private property', 'Preserving and advancing national interests'] }
         ]
       },
@@ -1061,8 +1061,8 @@ window.BEHISTORICAL_TEACHING = {
         ],
         land: [
           'Jeff\'s political spectrum chart, rebuilt in the deck\'s style on 2026-12-04 (his request). The five positions, what each wants and the values listed are his chart\'s, lightly reworded for a ninth grader ("thorough violence" read as "through violence"; "egalitarianism" glossed).',
-          'Where the words come from: in the late summer of 1789 the National Assembly\'s deputies began to sit by opinion, supporters of the king\'s power to the right of the president\'s chair and those who wanted bigger change to the left. The seating stuck, and so did the words. A Day 1 callback: this is the Assembly the Third Estate declared in June 1789 (slide 9).',
-          'Caution for the room: the chart describes the spectrum as it is usually taught today. In the 1800s the labels sat differently. Free markets and "little government interference" were liberal ideas then (laissez-faire, which the course meets in the industrial topics), and conservatives defended kings, established churches and the old social order, as the great powers did at the Congress of Vienna in 1815. That is why slide 27 says the College Board means "19th-century liberalism," not today\'s American meaning of "liberal."',
+          'Say it aloud (it was the slide footer until the asterisk note needed the room): where the words come from. In the late summer of 1789 the National Assembly\'s deputies began to sit by opinion, supporters of the king\'s power to the right of the president\'s chair and those who wanted bigger change to the left. The seating stuck, and so did the words. A Day 1 callback: this is the Assembly the Third Estate declared in June 1789 (slide 9).',
+          'The asterisk note on the slide (Jeff, 2026-12-04) is this caution: the chart describes the spectrum as it is usually taught today. In the 1800s the labels sat differently. Free markets and "little government interference" were liberal ideas then (laissez-faire, which the course meets in the industrial topics), and conservatives defended kings, established churches and the old social order, as the great powers did at the Congress of Vienna in 1815. That is why slide 27 says the College Board means "19th-century liberalism," not today\'s American meaning of "liberal."',
           'Placing this topic\'s people: the Paris crowd at the Bastille and the Jacobins of the Terror acted like radicals (immediate, fundamental change, by force); the liberals at Frankfurt in 1848 wanted a constitution and a parliament (slide 31); Bismarck, a Prussian conservative, united Germany by war from the top.'
         ],
         ask: 'Where on this line would you put the crowd that stormed the Bastille? Where would you put a French noble who wanted the king\'s full power back?',
