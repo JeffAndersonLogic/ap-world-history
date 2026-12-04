@@ -44,7 +44,9 @@ const SUITES = [
   ['scripts/build-unit5-rooms.js', 'Unit 5 BeInTheRoom pages vs their scenarios'],
   ['scripts/build-unit7-rooms.js', 'Unit 7 BeInTheRoom pages vs their scenarios'],
   ['scripts/build-skills-map.js', 'skills map and its copy inlined in the Skills Lens vs the lesson data'],
-  ['scripts/build-instructional-maps.js', 'Map & Geography SVGs vs scripts/lib/instructional-map-specs.js']
+  ['scripts/build-instructional-maps.js', 'Map & Geography SVGs vs scripts/lib/instructional-map-specs.js'],
+  // Since 2026-12-04, after Unit 5's art was found stale and 11 slots had none.
+  ['scripts/build-module-art.js', 'module card and fallback art vs each lesson\'s modules, lecture and evidence slots']
 ];
 
 let failed = 0;

@@ -11,7 +11,8 @@
  * six builders could not: they ignored the flag, rewrote their files, and
  * exited 0, so a hand edit was silently reverted instead of reported. This
  * test is the negative control for those six (and for the shared helper,
- * scripts/lib/generated-output.js, that fixed them).
+ * scripts/lib/generated-output.js, that fixed them), and for the module-art
+ * builder, which joined them on 2026-12-04.
  *
  * For each builder it damages one generated file the way a hand edit would,
  * runs `--check`, and requires all three: exit 1, the file named in the
@@ -74,8 +75,23 @@ const CASES = [
   ['scripts/build-unit7-rooms.js', 'beintheroom/unit-7/the-petrograd-order.html', appendSpace],
   ['scripts/build-skills-map.js', 'assets/data/skills-map.js', appendSpace],
   ['scripts/build-skills-map.js', 'teacher/skills-lens.html', insideLensBlock],
-  ['scripts/build-instructional-maps.js', 'assets/images/instructional-maps/topic-4-2-voyages.svg', appendSpace]
+  ['scripts/build-instructional-maps.js', 'assets/images/instructional-maps/topic-4-2-voyages.svg', appendSpace],
+  ['scripts/build-module-art.js', 'assets/images/module-art/unit-5/topic-5-3/evidence-06.svg', appendSpace]
 ];
+
+// A slot whose art is missing altogether, the failure found in Unit 5 on
+// 2026-12-04, must count as drift too, and --check must not quietly create it.
+{
+  const rel = 'assets/images/module-art/unit-5/topic-5-3/evidence-06.svg';
+  const file = path.join(ROOT, rel);
+  originals.set(file, fs.readFileSync(file));
+  fs.unlinkSync(file);
+  const res = spawnSync(process.execPath, ['scripts/build-module-art.js', '--check'], { cwd: ROOT, encoding: 'utf8' });
+  const said = `${res.stdout}${res.stderr}`;
+  check('scripts/build-module-art.js --check fails when a slot has no art at all', res.status === 1 && said.includes(rel), said.trim());
+  check('  and does not create the missing file', !fs.existsSync(file));
+  restoreAll();
+}
 
 const run = (script) => spawnSync(process.execPath, [script, '--check'], { cwd: ROOT, encoding: 'utf8' });
 
