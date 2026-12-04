@@ -264,5 +264,13 @@ window.BH_SLIDE_TEMPLATE_EXAMPLES.push(
     template:{modules:[{code:'Module 06',name:'Checkpoint 1',note:'On your own, no coach.',url:'../unit-4/lesson-4-4-maritime-empires-established.html#modules'},{code:'Module 08',name:'Primary Source',note:'Afonso I\'s full letter, 1526.',url:'../unit-4/lesson-4-4-maritime-empires-established.html#modules'},{code:'Module 09',name:'BeInTheRoom',note:'The Goa Fort Council.',url:'../beintheroom/unit-4/the-goa-fort-council.html'},{code:'Module 10',name:'Checkpoint 2',note:'Draft, work with Socrates, revise.',url:'../unit-4/lesson-4-4-maritime-empires-established.html#modules'}]}}}
 );
 
+
+/* Round 11, 2026-12-04 (Jeff): a spectrum, built from his political spectrum
+   chart for Topic 5.2. */
+window.BH_SLIDE_TEMPLATE_EXAMPLES.push(
+  {round:11,group:'Comparison',name:'Spectrum',note:'Three to six positions on one axis, read left to right: a band naming each position\'s place, then each position\'s name, what it wants, and under one shared strip up to five things it values. Keep each want to about twenty words and each value to a short phrase.',slide:{
+    kind:'spectrum',eyebrow:'Topic 5.2 · The Political Spectrum',title:'Left, right, and center.',footer:'The words come from France, 1789: in the National Assembly, the king\'s supporters sat on the right, reformers on the left.',
+    template:{valuesLabel:'Support the values of',positions:[{place:'Left',name:'Liberals',wants:'Change through peaceful and legal means, through government policy.',values:['Human rights','Personal liberty']},{place:'Center',name:'Moderates',wants:'Gradual change.',values:['Human rights, with some limits','Personal liberty, with some controls']},{place:'Right',name:'Conservatives',wants:'Keep existing traditions and the social order.',values:['Law and order','Private property','Some elitism']}]}}}
+);
 })();
 

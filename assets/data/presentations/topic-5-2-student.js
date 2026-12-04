@@ -656,6 +656,72 @@ window.BEHISTORICAL_STUDENT_DECK = {
       }
     },
     {
+      "kind": "spectrum",
+      "eyebrow": "V · New Ways to Govern · The Political Spectrum",
+      "title": "Left, right, and center.",
+      "footer": "The words come from France, 1789: in the National Assembly, the king's supporters sat on the right, reformers on the left.",
+      "kc": "KC-5.3.IV.A.i",
+      "template": {
+        "valuesLabel": "Support the values of",
+        "positions": [
+          {
+            "place": "Extreme Left",
+            "name": "Radicals",
+            "wants": "Immediate, fundamental change. Extreme radicals favor change through violence.",
+            "values": [
+              "Human rights",
+              "Egalitarianism (equality for all)",
+              "Freedom",
+              "Internationalism"
+            ]
+          },
+          {
+            "place": "Left",
+            "name": "Liberals",
+            "wants": "Change through peaceful and legal means, through government policy.",
+            "values": [
+              "Human rights",
+              "Personal liberty"
+            ]
+          },
+          {
+            "place": "Center",
+            "name": "Moderates",
+            "wants": "Gradual change.",
+            "values": [
+              "Human rights, with some limits",
+              "Personal liberty, with some controls",
+              "Equality, with some inequality",
+              "Working with other countries, while defending national interests"
+            ]
+          },
+          {
+            "place": "Right",
+            "name": "Conservatives",
+            "wants": "Usually content with things as they are: keep existing traditions and the social order.",
+            "values": [
+              "Little government interference",
+              "Few limits on personal freedom",
+              "Private property",
+              "Law and order",
+              "Some elitism"
+            ]
+          },
+          {
+            "place": "Extreme Right",
+            "name": "Reactionaries",
+            "wants": "A return to the \"good old days.\" Extreme reactionaries favor change through violence.",
+            "values": [
+              "Authoritarian rule",
+              "Inequality",
+              "Private property",
+              "Preserving and advancing national interests"
+            ]
+          }
+        ]
+      }
+    },
+    {
       "kind": "cause-chain",
       "eyebrow": "VI · The Nation · From the People to the Nation",
       "title": "A state belongs to its people. Which people?",
@@ -689,38 +755,41 @@ window.BEHISTORICAL_STUDENT_DECK = {
       }
     },
     {
-      "kind": "split-mirror",
+      "kind": "frame-pair",
       "eyebrow": "VI · The Nation · Nationalism Joins States",
       "title": "Two nations, many states, one country each.",
-      "footer": "Nationalists sought the unification of fragmented regions.",
       "kc": "KC-5.3.II.iii",
       "template": {
-        "left": {
-          "name": "Italy"
-        },
-        "right": {
-          "name": "Germany"
-        },
         "rows": [
           {
-            "label": "Before",
-            "left": "Several states, some ruled by Austria",
-            "right": "More than thirty states"
+            "label": "Italy",
+            "text": "**Cavour**, **Garibaldi**, Piedmont; wars and uprisings → **Italy, 1861**"
           },
           {
-            "label": "Led by",
-            "left": "Cavour, Garibaldi, the kingdom of Piedmont",
-            "right": "Bismarck and Prussia"
+            "label": "Germany",
+            "text": "**Bismarck**, Prussia; three wars → **German Empire, 1871**"
+          }
+        ],
+        "panels": [
+          {
+            "visual": {
+              "url": "../assets/images/topics/5-2/unification-of-italy-1858-1870-map.jpg",
+              "alt": "A color map titled The Unification of Italy, 1858 to 1870. Purple shows the Kingdom of Sardinia in 1858, Piedmont in the northwest and the island of Sardinia; orange shows the lands added to Sardinia in 1859 to 1860, from Lombardy and Tuscany down to the Kingdom of the Two Sicilies; light purple shows Venetia, added to Italy in 1866; pink shows Rome, added in 1870; Savoy and Nice are marked as going to France in 1860",
+              "credit": "Map · The Unification of Italy, 1858 to 1870 · textbook map, supplied by Mr. Anderson",
+              "ratio": 0.927
+            },
+            "tag": "Italy, 1858 to 1870",
+            "text": "Purple: Piedmont-Sardinia in 1858."
           },
           {
-            "label": "How",
-            "left": "Wars and uprisings, 1859 to 1860",
-            "right": "Three wars, 1864 to 1871"
-          },
-          {
-            "label": "Result",
-            "left": "Kingdom of Italy, 1861; Rome added, 1870",
-            "right": "German Empire, 18 January 1871"
+            "visual": {
+              "url": "../assets/images/topics/5-2/unification-of-germany-1865-1871-map.jpg",
+              "alt": "A color map titled The Unification of Germany, 1865 to 1871. Peach shows Prussia in 1865, in two separate pieces, east and west; dark orange shows lands Prussia annexed in 1866, such as Hanover and Schleswig-Holstein; orange shows states that joined Prussia in the North German Confederation in 1867, such as Saxony; yellow shows the south German states, such as Bavaria, that joined to form the German Empire in 1871; lavender shows Alsace and Lorraine, conquered from France in 1871; a purple line outlines the German Empire of 1871",
+              "credit": "Map · The Unification of Germany, 1865 to 1871 · textbook map, supplied by Mr. Anderson",
+              "ratio": 0.864
+            },
+            "tag": "Germany, 1865 to 1871",
+            "text": "Peach: Prussia in 1865."
           }
         ]
       }
@@ -731,7 +800,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "title": "Not by speeches, but by iron and blood.",
       "kc": "KC-5.3.II.iii",
       "template": {
-        "caption": "The Hall of Mirrors at Versailles, etched in 1684",
+        "caption": null,
         "steps": [
           {
             "label": "1848",
@@ -751,13 +820,29 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "text": "The German Empire is proclaimed in Louis XIV's Hall of Mirrors."
           }
         ],
-        "visual": {
-          "url": "../assets/images/topics/5-2/hall-of-mirrors-leclerc-1684.jpg",
-          "alt": "A small black-and-white etching of a long palace hall with a curved painted ceiling, chandeliers, tall arched windows on the right and statues between them; courtiers in long coats and gowns stroll and talk along the polished floor; at the bottom, the words La Grande Gallerie de Versailles",
-          "credit": "Sébastien Leclerc I, Galerie des Glaces at Versailles, etching, 1684 · Metropolitan Museum of Art · Public domain",
-          "ratio": 0.672,
-          "fit": "contain"
-        }
+        "visual": null,
+        "pictures": [
+          {
+            "visual": {
+              "url": "../assets/images/topics/5-2/otto-von-bismarck-portrait.jpg",
+              "alt": "A black-and-white portrait of an older man with a bald head under a spiked military helmet with an eagle badge, a thick white mustache and heavy-lidded eyes, in a dark uniform coat with gold braid on the shoulder",
+              "credit": "Otto von Bismarck · supplied by Mr. Anderson · source not recorded",
+              "ratio": 0.735,
+              "fit": "contain"
+            },
+            "caption": "Otto von Bismarck, Prussia's chief minister"
+          },
+          {
+            "visual": {
+              "url": "../assets/images/topics/5-2/hall-of-mirrors-leclerc-1684.jpg",
+              "alt": "A small black-and-white etching of a long palace hall with a curved painted ceiling, chandeliers, tall arched windows on the right and statues between them; courtiers in long coats and gowns stroll and talk along the polished floor; at the bottom, the words La Grande Gallerie de Versailles",
+              "credit": "Sébastien Leclerc I, Galerie des Glaces at Versailles, etching, 1684 · Metropolitan Museum of Art · Public domain",
+              "ratio": 0.672,
+              "fit": "contain"
+            },
+            "caption": "The Hall of Mirrors at Versailles, etched in 1684"
+          }
+        ]
       }
     },
     {

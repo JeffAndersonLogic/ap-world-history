@@ -67,7 +67,10 @@
  * from facts already in this deck's notes or the story draft: Haiti's order of
  * events (12), the Day 1 sentence, Work Time and landing (19 to 21), the Day 2
  * BeReady, Class Pulse, question, road map and reading (22 to 26), and the
- * Philippines (32), which was a sentence in slide 31's notes. 26 slides to 36.
+ * Philippines (33), which was a sentence in slide 32's notes. 26 slides to 36.
+ * On 2026-12-04 Jeff's political spectrum chart became slide 28 (kind
+ * 'spectrum', after the new ways to govern), so Day 2 runs 22 to 37, and his
+ * Italy and Germany maps and Bismarck portrait went onto slides 30 and 31.
  */
 window.BEHISTORICAL_TEACHING = {
   meta: {
@@ -88,7 +91,7 @@ window.BEHISTORICAL_TEACHING = {
 
   priorities: {
     must: [
-      'Two class days. Day 1 (slides 2 to 21): sections I to IV, then the Skill Builder and Checkpoint 1; students read the First & 10 through "An Empire With No King." Day 2 (slides 22 to 36): Class Pulse on Checkpoint 1, sections V and VI, then the Primary Source and Checkpoint 2; students read the last two sections. Open the Run of Show and click Day 2\'s BeReady to start there.',
+      'Two class days. Day 1 (slides 2 to 21): sections I to IV, then the Skill Builder and Checkpoint 1; students read the First & 10 through "An Empire With No King." Day 2 (slides 22 to 37): Class Pulse on Checkpoint 1, sections V and VI, then the Primary Source and Checkpoint 2; students read the last two sections. Open the Run of Show and click Day 2\'s BeReady to start there.',
       'Answer both halves of the objective: causes AND effects. Every revolution on the slides ends on what it created.',
       'Teach the recipe and use it on every case: a grievance (KC-5.3.IV.A.i\'s "discontent with monarchist and imperial rule"), the words (KC-5.3.I.B\'s documents) and a chance. Ideas are one cause, not the cause.',
       'Show the chain: the American war bankrupts France; the 1789 declaration is claimed in Saint-Domingue; Napoleon\'s invasion of Spain opens Spanish America; Haiti arms Bolívar (KC-5.3.III.B, "a model and inspiration").',
@@ -103,7 +106,7 @@ window.BEHISTORICAL_TEACHING = {
     could: [
       'Point students who want more depth to the eBook chapter, "How Revolutions Made Nations."',
       'Send students who finish Work Time early to the Saint-Domingue Constitution (Module 09) or the Evidence Lab (Module 07).',
-      'For a class that is ahead: the CED\'s other examples, the Māori King movement and the New Zealand Wars, and Lola Rodríguez de Tió\'s poems for Puerto Rico (slide 31 notes).'
+      'For a class that is ahead: the CED\'s other examples, the Māori King movement and the New Zealand Wars, and Lola Rodríguez de Tió\'s poems for Puerto Rico (slide 32 notes).'
     ]
   },
 
@@ -225,15 +228,16 @@ window.BEHISTORICAL_TEACHING = {
     { id: 'roadmap2', label: 'Road Map', range: 'Day 2 · 15-16', minutes: 1, teacher: 'Show today\'s two sections before the reading.', students: 'See where the story is going.', slide: 25 },
     { id: 'first10b', label: 'First & 10, Part 2', range: 'Day 2 · 16-24', minutes: 8, teacher: 'Module 02: students read the last two sections, "New Ways to Govern, and a New Loyalty" and "Nationalism Redraws the Map," and answer question 3.', students: 'Find what the revolutions created.', slide: 26 },
     { id: 'ideas', label: 'New Ways to Govern', range: 'Day 2 · 24-27', minutes: 3, teacher: 'Republic, liberalism, democracy.', students: 'Say what each one wants.', slide: 27 },
-    { id: 'nation', label: 'From the People to the Nation', range: 'Day 2 · 27-29', minutes: 2, teacher: 'Which people? The nation.', students: 'Name what a nation shares.', slide: 28 },
-    { id: 'unify', label: 'Uniting Italy and Germany', range: 'Day 2 · 29-32', minutes: 3, teacher: 'Nationalism joins states.', students: 'Compare the two.', slide: 29 },
-    { id: 'versailles', label: 'Versailles, 1871', range: 'Day 2 · 32-34', minutes: 2, teacher: 'Iron and blood, then the Hall of Mirrors.', students: 'Say why the place matters.', slide: 30 },
-    { id: 'break', label: 'Nation Against Empire', range: 'Day 2 · 34-37', minutes: 3, teacher: 'Nationalism pulls peoples away from an empire, and the empire answers.', students: 'Say why Ottomanism failed.', slide: 31 },
-    { id: 'philippines', label: 'Beyond Europe: the Philippines', range: 'Day 2 · 37-39', minutes: 2, teacher: 'The same idea in a Spanish colony in Asia.', students: 'Find the grievance and the words.', slide: 32 },
-    { id: 'retell', label: 'How Revolutions Made Nations', range: 'Day 2 · 39-44', minutes: 5, teacher: 'Students redraw the chain from memory, both days; correct the three myths here.', students: 'Retell the whole topic.', slide: 33 },
-    { id: 'synthesis', label: 'Say It in One Sentence', range: 'Day 2 · 44-46', minutes: 2, teacher: 'The objective, answered.', students: 'Fill the sentence from memory.', slide: 34 },
-    { id: 'worktime', label: 'Day 2 Work Time', range: 'Day 2 · 46-84', minutes: 38, teacher: 'Modules 07, 08 and 10: the Evidence Lab on two cards, the Primary Source as three short answers, then Checkpoint 2. Students still finishing the Skill Builder do that first. Checkpoint 2 finishes at home if needed.', students: 'Evidence Lab, Primary Source, then Checkpoint 2.', slide: 35 },
-    { id: 'close', label: 'Landing Sentence', range: 'Day 2 · 84-86', minutes: 2, teacher: 'Land the answer and hand off to 5.3.', students: 'Say the topic in one sentence.', slide: 36 }
+    { id: 'spectrum', label: 'Left, Right and Center', range: 'Day 2 · 27-29', minutes: 2, teacher: 'Where the new ideas sit on one line, and where the words left and right came from.', students: 'Place the Bastille crowd and a king\'s noble on the line.', slide: 28 },
+    { id: 'nation', label: 'From the People to the Nation', range: 'Day 2 · 29-31', minutes: 2, teacher: 'Which people? The nation.', students: 'Name what a nation shares.', slide: 29 },
+    { id: 'unify', label: 'Uniting Italy and Germany', range: 'Day 2 · 31-34', minutes: 3, teacher: 'Nationalism joins states.', students: 'Compare the two.', slide: 30 },
+    { id: 'versailles', label: 'Versailles, 1871', range: 'Day 2 · 34-36', minutes: 2, teacher: 'Iron and blood, then the Hall of Mirrors.', students: 'Say why the place matters.', slide: 31 },
+    { id: 'break', label: 'Nation Against Empire', range: 'Day 2 · 36-39', minutes: 3, teacher: 'Nationalism pulls peoples away from an empire, and the empire answers.', students: 'Say why Ottomanism failed.', slide: 32 },
+    { id: 'philippines', label: 'Beyond Europe: the Philippines', range: 'Day 2 · 39-41', minutes: 2, teacher: 'The same idea in a Spanish colony in Asia.', students: 'Find the grievance and the words.', slide: 33 },
+    { id: 'retell', label: 'How Revolutions Made Nations', range: 'Day 2 · 41-46', minutes: 5, teacher: 'Students redraw the chain from memory, both days; correct the three myths here.', students: 'Retell the whole topic.', slide: 34 },
+    { id: 'synthesis', label: 'Say It in One Sentence', range: 'Day 2 · 46-48', minutes: 2, teacher: 'The objective, answered.', students: 'Fill the sentence from memory.', slide: 35 },
+    { id: 'worktime', label: 'Day 2 Work Time', range: 'Day 2 · 48-84', minutes: 36, teacher: 'Modules 07, 08 and 10: the Evidence Lab on two cards, the Primary Source as three short answers, then Checkpoint 2. Students still finishing the Skill Builder do that first. Checkpoint 2 finishes at home if needed.', students: 'Evidence Lab, Primary Source, then Checkpoint 2.', slide: 36 },
+    { id: 'close', label: 'Landing Sentence', range: 'Day 2 · 84-86', minutes: 2, teacher: 'Land the answer and hand off to 5.3.', students: 'Say the topic in one sentence.', slide: 37 }
   ],
 
   quickLaunch: [
@@ -268,10 +272,10 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'CED pp. 100 to 101. One learning objective, C (Governance): explain causes and effects of the various revolutions in the period from 1750 to 1900. The reasoning process is Causation (p. 95); the suggested skill is 3.C, compare the arguments or main ideas of two sources.',
           'Key Concepts: KC-5.3 (an intense period of revolution and rebellion against existing governments, leading to new nation-states around the world); KC-5.3.IV.A.i (discontent with monarchist and imperial rule encouraged new systems of government and ideologies, including democracy and 19th-century liberalism); KC-5.3.III.B (colonial subjects in the Americas rebelled; the American Revolution and its republic were a model; the American, Haitian and Latin American revolutions created independent states); KC-5.3.I.B (Enlightenment ideas, as reflected in the Declaration of Independence, the Declaration of the Rights of Man and of the Citizen, and Bolívar\'s Letter from Jamaica, influenced resistance); KC-5.3.II.ii (a new sense of commonality based on language, religion, social customs and territory, sometimes harnessed by governments); KC-5.3.II.iii (national communities linked identity with borders; nationalists challenged boundaries or sought unification).',
-          'The CED\'s illustrative examples, beside KC-5.3.II.iii: the Propaganda Movement in the Philippines; Maori nationalism and the New Zealand wars; Puerto Rico, the writings of Lola Rodríguez de Tió; German and Italian unifications; Balkan nationalisms; Ottomanism. This deck uses the unifications (slides 29 and 30), the Balkans and Ottomanism (slide 31) and the Propaganda Movement (slide 32); slide 31\'s notes carry Māori nationalism and Rodríguez de Tió for a class that is ahead. The CED\'s sample activity (p. 97) is a Socratic seminar on the three documents; slides 17 and 18 and the Skill Builder are a short version of it.',
+          'The CED\'s illustrative examples, beside KC-5.3.II.iii: the Propaganda Movement in the Philippines; Maori nationalism and the New Zealand wars; Puerto Rico, the writings of Lola Rodríguez de Tió; German and Italian unifications; Balkan nationalisms; Ottomanism. This deck uses the unifications (slides 30 and 31), the Balkans and Ottomanism (slide 32) and the Propaganda Movement (slide 33); slide 32\'s notes carry Māori nationalism and Rodríguez de Tió for a class that is ahead. The CED\'s sample activity (p. 97) is a Socratic seminar on the three documents; slides 17 and 18 and the Skill Builder are a short version of it.',
           'Owns: the revolutions, their causes and effects, the three documents, the new systems and ideologies, and nationalism. Bridge only: the Enlightenment ideas themselves (5.1, named not retaught), abolition and serfdom as long reform movements and de Gouges (5.1), France\'s 1848 vote for all men (5.1). Hand-off: the industrial revolution (5.3).',
-          'Two class days (Jeff, 2026-12-01). Day 1, slides 2 to 21: sections I to IV, then the Skill Builder and Checkpoint 1; students read the First & 10 through "An Empire With No King" and answer questions 1 and 2. Checkpoint 1 must be submitted before Day 2. Day 2, slides 22 to 36: Class Pulse on Checkpoint 1, then sections V and VI, then the Primary Source and Checkpoint 2; students read the last two sections and answer question 3. On Day 2, open the Run of Show and click Day 2 \u00b7 BeReady.',
-          'Three myths, in the outline\'s Watch for list and corrected on the retelling slide (33) if they come up; the second also on slide 12: "the Enlightenment caused the revolutions"; "France gave Haiti its freedom"; "nationalism only built countries."',
+          'Two class days (Jeff, 2026-12-01). Day 1, slides 2 to 21: sections I to IV, then the Skill Builder and Checkpoint 1; students read the First & 10 through "An Empire With No King" and answer questions 1 and 2. Checkpoint 1 must be submitted before Day 2. Day 2, slides 22 to 37: Class Pulse on Checkpoint 1, then sections V and VI, then the Primary Source and Checkpoint 2; students read the last two sections and answer question 3. On Day 2, open the Run of Show and click Day 2 \u00b7 BeReady.',
+          'Three myths, in the outline\'s Watch for list and corrected on the retelling slide (34) if they come up; the second also on slide 12: "the Enlightenment caused the revolutions"; "France gave Haiti its freedom"; "nationalism only built countries."',
           'Every picture is a real object of the period, public domain: Charles Thévenin\'s etching of the storming of the Bastille (1790, Cleveland Museum of Art); a "No Stamp Act" teapot made in England for the American market (1766 to 1775, Metropolitan Museum of Art); a French print of Toussaint Louverture on horseback (1802, the Met); Sébastien Leclerc\'s etching of the Hall of Mirrors at Versailles (1684, the Met); Asher B. Durand\'s engraving of John Trumbull\'s Declaration of Independence (1820 to 1823, the Met). None is AI-generated.'
         ],
         ask: 'What is the one sentence I want every student to leave with?',
@@ -300,7 +304,7 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'No notes. Take fast answers and do not reteach.',
           'Accept: "By what right?"; the consent of the people (Locke\'s social contract); the nation ("the principle of all sovereignty resides essentially in the nation," Article 3 of the 1789 declaration, which 5.1 quoted).',
-          'The bridge is 5.1\'s hand-off in the unit story map. Prompt 2 returns on slide 8 (the Declaration of Independence); prompt 3 returns on slide 9, and on Day 2 on slide 28 (the nation).'
+          'The bridge is 5.1\'s hand-off in the unit story map. Prompt 2 returns on slide 8 (the Declaration of Independence); prompt 3 returns on slide 9, and on Day 2 on slide 29 (the nation).'
         ],
         ask: 'If the ideas were everywhere by 1789, why did revolutions break out in some places and not others?',
         listenFor: 'Something else had to be true there: people angry about something, a chance to act. That is today\'s recipe.',
@@ -533,7 +537,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         land: [
           'Dates (Britannica): monarchy abolished 21 September 1792; Louis XVI executed 21 January 1793, before the Terror; the Terror from September 1793 to July 1794, about 17,000 official executions and many more deaths in prison; Napoleon\'s coup of 18 Brumaire, November 1799; crowned emperor 2 December 1804.',
-          'What France created, for the effects half: the end of noble privilege, a republic, and then an empire whose armies carried the revolution\'s laws (the Napoleonic Code) across Europe and also made many Europeans resent French rule. That resentment is one root of the nationalism on slides 28 to 31 (Day 2).',
+          'What France created, for the effects half: the end of noble privilege, a republic, and then an empire whose armies carried the revolution\'s laws (the Napoleonic Code) across Europe and also made many Europeans resent French rule. That resentment is one root of the nationalism on slides 29 to 32 (Day 2).',
           'The footer is the 3.C contrast for slide 17: the 1789 declaration is not a declaration of independence.'
         ],
         ask: 'The revolution began against a king. How did it end up with an emperor?',
@@ -813,7 +817,7 @@ window.BEHISTORICAL_TEACHING = {
           'This is Checkpoint 1 in one sentence'
         ],
         land: [
-          'Day 1\'s recap, not the topic\'s retelling slide: that is slide 33, on Day 2, when the story is whole.',
+          'Day 1\'s recap, not the topic\'s retelling slide: that is slide 34, on Day 2, when the story is whole.',
           'A strong version with one case: Spanish America had a grievance (creoles kept out of the top offices), the words (the Letter from Jamaica) and a chance (Napoleon took Spain\'s king in 1808), and Haiti, the last revolution\'s creation, helped it win in 1816.',
           'This sentence is Checkpoint 1\'s answer in short: Work Time is next.'
         ],
@@ -973,7 +977,7 @@ window.BEHISTORICAL_TEACHING = {
           'Read the two headers aloud before the reading. Sections I to IV were Day 1; V and VI finish the story, and the retelling slide (33) puts both days together.'
         ],
         ask: 'What do you think "the nation" means?',
-        listenFor: 'Any guess; return to it on slide 28.'
+        listenFor: 'Any guess; return to it on slide 29.'
       }
     },
     {
@@ -1033,6 +1037,40 @@ window.BEHISTORICAL_TEACHING = {
       }
     },
     {
+      phase: 'spectrum', kind: 'spectrum', eyebrow: 'V · New Ways to Govern · The Political Spectrum',
+      kc: 'KC-5.3.IV.A.i', title: 'Left, right, and center.',
+      footer: 'The words come from France, 1789: in the National Assembly, the king\'s supporters sat on the right, reformers on the left.',
+      template: {
+        valuesLabel: 'Support the values of',
+        positions: [
+          { place: 'Extreme Left', name: 'Radicals', wants: 'Immediate, fundamental change. Extreme radicals favor change through violence.', values: ['Human rights', 'Egalitarianism (equality for all)', 'Freedom', 'Internationalism'] },
+          { place: 'Left', name: 'Liberals', wants: 'Change through peaceful and legal means, through government policy.', values: ['Human rights', 'Personal liberty'] },
+          { place: 'Center', name: 'Moderates', wants: 'Gradual change.', values: ['Human rights, with some limits', 'Personal liberty, with some controls', 'Equality, with some inequality', 'Working with other countries, while defending national interests'] },
+          { place: 'Right', name: 'Conservatives', wants: 'Usually content with things as they are: keep existing traditions and the social order.', values: ['Little government interference', 'Few limits on personal freedom', 'Private property', 'Law and order', 'Some elitism'] },
+          { place: 'Extreme Right', name: 'Reactionaries', wants: 'A return to the "good old days." Extreme reactionaries favor change through violence.', values: ['Authoritarian rule', 'Inequality', 'Private property', 'Preserving and advancing national interests'] }
+        ]
+      },
+      notes: {
+        minutes: 2,
+        keys: [
+          'Left and right: seats in the National Assembly, 1789',
+          'Read across: how much change, and how fast?',
+          'Liberals sit left of center: change by legal means',
+          'Bastille crowd far left, old order far right',
+          'Caution: the labels have moved since the 1800s'
+        ],
+        land: [
+          'Jeff\'s political spectrum chart, rebuilt in the deck\'s style on 2026-12-04 (his request). The five positions, what each wants and the values listed are his chart\'s, lightly reworded for a ninth grader ("thorough violence" read as "through violence"; "egalitarianism" glossed).',
+          'Where the words come from: in the late summer of 1789 the National Assembly\'s deputies began to sit by opinion, supporters of the king\'s power to the right of the president\'s chair and those who wanted bigger change to the left. The seating stuck, and so did the words. A Day 1 callback: this is the Assembly the Third Estate declared in June 1789 (slide 9).',
+          'Caution for the room: the chart describes the spectrum as it is usually taught today. In the 1800s the labels sat differently. Free markets and "little government interference" were liberal ideas then (laissez-faire, which the course meets in the industrial topics), and conservatives defended kings, established churches and the old social order, as the great powers did at the Congress of Vienna in 1815. That is why slide 27 says the College Board means "19th-century liberalism," not today\'s American meaning of "liberal."',
+          'Placing this topic\'s people: the Paris crowd at the Bastille and the Jacobins of the Terror acted like radicals (immediate, fundamental change, by force); the liberals at Frankfurt in 1848 wanted a constitution and a parliament (slide 31); Bismarck, a Prussian conservative, united Germany by war from the top.'
+        ],
+        ask: 'Where on this line would you put the crowd that stormed the Bastille? Where would you put a French noble who wanted the king\'s full power back?',
+        listenFor: 'The crowd far left, radical: immediate, fundamental change, by force. The noble far right, reactionary: a return to the "good old days."',
+        ap: 'KC-5.3.IV.A.i: the ideologies that discontent with monarchy produced, set on one line.'
+      }
+    },
+    {
       phase: 'nation', kind: 'cause-chain', eyebrow: 'VI · The Nation · From the People to the Nation',
       kc: 'KC-5.3.II.ii', title: 'A state belongs to its people. Which people?',
       footer: '1793: "all Frenchmen are in permanent requisition for the service of the armies," and the old are to preach "the unity of the Republic."',
@@ -1057,7 +1095,7 @@ window.BEHISTORICAL_TEACHING = {
           'KC-5.3.II.ii: "People around the world developed a new sense of commonality based on language, religion, social customs, and territory. This was sometimes harnessed by governments to foster a sense of unity." The four words in the third box are the CED\'s own list.',
           'BeReady prompt 3 returns here: in 1789 sovereignty "resides essentially in the nation."',
           'The footer is the levée en masse, 23 August 1793 (Fordham Sourcebook, from Anderson, 1908): young men to fight, married men to forge arms, women to make tents and serve in hospitals, children to turn linen into lint, and the old to "preach the hatred of kings and the unity of the Republic." A government harnessing the nation.',
-          'Nationalism also cut the other way: Napoleon\'s rule stirred Spanish and German resentment of the French. That is slides 29 to 31.'
+          'Nationalism also cut the other way: Napoleon\'s rule stirred Spanish and German resentment of the French. That is slides 30 to 32.'
         ],
         ask: 'Why would a government want people to feel like one nation?',
         listenFor: 'So they will fight, pay and obey for the nation, not just because a king tells them to.',
@@ -1065,17 +1103,12 @@ window.BEHISTORICAL_TEACHING = {
       }
     },
     {
-      phase: 'unify', kind: 'split-mirror', eyebrow: 'VI · The Nation · Nationalism Joins States',
+      phase: 'unify', kind: 'frame-pair', eyebrow: 'VI · The Nation · Nationalism Joins States',
       kc: 'KC-5.3.II.iii', title: 'Two nations, many states, one country each.',
-      footer: 'Nationalists sought the unification of fragmented regions.',
       template: {
-        left: { name: 'Italy' },
-        right: { name: 'Germany' },
         rows: [
-          { label: 'Before', left: 'Several states, some ruled by Austria', right: 'More than thirty states' },
-          { label: 'Led by', left: 'Cavour, Garibaldi, the kingdom of Piedmont', right: 'Bismarck and Prussia' },
-          { label: 'How', left: 'Wars and uprisings, 1859 to 1860', right: 'Three wars, 1864 to 1871' },
-          { label: 'Result', left: 'Kingdom of Italy, 1861; Rome added, 1870', right: 'German Empire, 18 January 1871' }
+          { label: 'Italy', text: '**Cavour**, **Garibaldi**, Piedmont; wars and uprisings → **Italy, 1861**' },
+          { label: 'Germany', text: '**Bismarck**, Prussia; three wars → **German Empire, 1871**' }
         ]
       },
       notes: {
@@ -1090,7 +1123,7 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'KC-5.3.II.iii: "Newly imagined national communities often linked this new national identity with borders of the state, and in some cases, nationalists ... sought unification of fragmented regions." The CED names "German and Italian unifications."',
           'Italy (Britannica, "Risorgimento"): Piedmont-Sardinia, with France, defeated Austria in 1859; Garibaldi\'s Thousand took Sicily and Naples in 1860; the Kingdom of Italy proclaimed 17 March 1861; Venetia added 1866; Rome taken 1870 and the capital from 1871.',
-          'Germany: the German Confederation of 1815 had 39 members; Prussia\'s wars with Denmark (1864), Austria (1866) and France (1870 to 1871); the empire proclaimed 18 January 1871 (slide 30).',
+          'Germany: the German Confederation of 1815 had 39 members; Prussia\'s wars with Denmark (1864), Austria (1866) and France (1870 to 1871); the empire proclaimed 18 January 1871 (slide 31).',
           'The CED\'s word "imagined" matters: a nation is something people come to believe they belong to. Italians in 1861 did not all speak the same Italian.'
         ],
         ask: 'Both countries were united. What is the biggest difference in how?',
@@ -1123,7 +1156,8 @@ window.BEHISTORICAL_TEACHING = {
           'The picture is a real print: Sébastien Leclerc I, Galerie des Glaces at Versailles, etching, 1684, the hall as Louis XIV\'s court knew it, the year it was finished. Metropolitan Museum of Art 53.600.2784, public domain. It is not a picture of 1871. The callback is Topic 3.2: the palace of the divine-right king is where a nation-state was proclaimed, after Prussia\'s army defeated France.',
           'Frankfurt: the National Assembly of 1848 to 1849 wrote a constitution and offered the crown to Frederick William IV of Prussia, who refused it in April 1849.',
           'Bismarck to the Prussian budget committee, 30 September 1862 (German History in Documents and Images, trans. Jeremiah Riemer): "it is not by speeches and majority resolutions that the great questions of the time are decided—that was the big mistake of 1848 and 1849—but by iron and blood." It is a summary in reported speech, not his exact words; GHDI\'s note says it "does not always reproduce Bismarck\'s speech word for word, although on occasion it comes close to a verbatim transcript."',
-          'Château de Versailles: the empire was proclaimed in the Hall of Mirrors on 18 January 1871.'
+          'Château de Versailles: the empire was proclaimed in the Hall of Mirrors on 18 January 1871.',
+          'The portrait above the hall is Bismarck in a Prussian spiked helmet, a picture Jeff supplied on 2026-12-04; its source and date are not recorded, so do not date it for students. Point at the uniform: the man who said "iron and blood" chose to be seen as a soldier.'
         ],
         ask: 'Bismarck says the liberals of 1848 made a mistake. What does he think works instead?',
         listenFor: 'Armies and war, not parliaments and votes.',
@@ -1187,10 +1221,10 @@ window.BEHISTORICAL_TEACHING = {
           'Spanish colony in Asia; Filipinos demand equal rights',
           'José Rizal executed by Spain, 1896',
           'Same recipe: grievance, words, a chance',
-          'Class ahead: Māori, Rodríguez de Tió (slide 31)'
+          'Class ahead: Māori, Rodríguez de Tió (slide 32)'
         ],
         land: [
-          'KC-5.3.II.iii: "in some cases, nationalists challenged boundaries." The CED names the "Propaganda Movement in the Philippines" as an illustrative example. Until 2026-12-01 it was one sentence in the reading and in slide 31\'s notes; the two-day split gave it a slide.',
+          'KC-5.3.II.iii: "in some cases, nationalists challenged boundaries." The CED names the "Propaganda Movement in the Philippines" as an illustrative example. Until 2026-12-01 it was one sentence in the reading and in slide 32\'s notes; the two-day split gave it a slide.',
           'The facts are the reading\'s: in the Spanish Philippines in the 1880s and 1890s, Filipino writers in the Propaganda Movement, among them José Rizal, demanded equal rights with Spaniards; Spain executed Rizal in 1896, during a revolution against its rule.',
           'The point to land is reach: the nation as a loyalty was not only a European and American idea by the end of the century. Keep it to these facts; the Philippine Revolution and what followed it are not this topic.'
         ],
@@ -1224,7 +1258,7 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'The retelling slide: the cause chain the whole deck has built. Ask students to close their notes and redraw it, four boxes and three arrows, then compare with the slide.',
           'Point to the third box: it is where effects become causes. Liberalism and democracy (an effect) set off 1830 and 1848 (a cause); the nation (an effect of the revolutions) causes unification and breakup.',
-          'Correct the three myths here if they come up (they were the Myth and Evidence slide until 2026-11-08, and are in the outline\'s Watch for list), naming the opposite mistake each time. "The Enlightenment caused the revolutions": the ideas gave revolutionaries their words, but taxes, debt, bread, slavery and Napoleon\'s invasion of Spain mattered too; the first box is three causes, and the words are one of them, so do not swing to "ideas did not matter" (the recipe, slide 6). "France gave Haiti its freedom": the enslaved rose up in 1791, France\'s 1794 law followed the fighting, and Haitians defeated Napoleon\'s army; but do not swing to "France\'s law made no difference": Toussaint joined France after it (slides 11 and 12). "Nationalism only built countries": it joined Italy and Germany and also pulled Greece, Serbia, Montenegro and Romania away from the Ottoman Empire; but do not swing to "nationalism broke the Ottoman Empire apart": the empire lasted to 1922 (slides 29 to 31). The one that most hurts an essay is the first: a single cause is a weak causation argument.'
+          'Correct the three myths here if they come up (they were the Myth and Evidence slide until 2026-11-08, and are in the outline\'s Watch for list), naming the opposite mistake each time. "The Enlightenment caused the revolutions": the ideas gave revolutionaries their words, but taxes, debt, bread, slavery and Napoleon\'s invasion of Spain mattered too; the first box is three causes, and the words are one of them, so do not swing to "ideas did not matter" (the recipe, slide 6). "France gave Haiti its freedom": the enslaved rose up in 1791, France\'s 1794 law followed the fighting, and Haitians defeated Napoleon\'s army; but do not swing to "France\'s law made no difference": Toussaint joined France after it (slides 11 and 12). "Nationalism only built countries": it joined Italy and Germany and also pulled Greece, Serbia, Montenegro and Romania away from the Ottoman Empire; but do not swing to "nationalism broke the Ottoman Empire apart": the empire lasted to 1922 (slides 30 to 32). The one that most hurts an essay is the first: a single cause is a weak causation argument.'
         ],
         ask: 'Redraw it from memory. Which arrow is the one where an effect becomes a cause?',
         listenFor: 'The last two: the ideas and the nation the revolutions created went on to cause new revolutions and new countries.'

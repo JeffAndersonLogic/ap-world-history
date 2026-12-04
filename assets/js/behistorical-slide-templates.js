@@ -898,6 +898,25 @@ function launchPad(s){
   return board('launch-pad',themeOf(t,'dark'),pad(head(s)+grow(`<div class="bht-lp" style="grid-template-columns:repeat(${cols},minmax(0,1fr))">${M.map(card).join('')}</div>`)+foot(s.footer),'tight'));
 }
 
+/* ── round 11 (2026-12-04, Jeff): a spectrum ────────────────────────────
+   Positions along one axis, read left to right, built from Jeff's political
+   spectrum chart for Topic 5.2. A band across the top names each position's
+   place on the axis and ends in arrows both ways, because a spectrum runs on
+   past its last label. Under it, one column per position: its name, what it
+   wants (`wants`), then, under the shared `valuesLabel` strip, up to five
+   things it values. Three to six positions; keep each `wants` to about twenty
+   words and each value to a short phrase, or the five columns crowd. */
+function spectrum(s){
+  const t=s.template||{},P=arr(t.positions).slice(0,6),n=Math.max(1,P.length);
+  const cells=(f)=>P.map(f).join('');
+  const band=cells(p=>`<span>${esc(p.place)}</span>`);
+  const names=cells(p=>`<div class="nm">${esc(p.name)}</div>`);
+  const wants=cells(p=>`<p class="wt">${rich(p.wants)}</p>`);
+  const vals=cells(p=>`<ul>${arr(p.values).slice(0,5).map(v=>`<li>${rich(v)}</li>`).join('')}</ul>`);
+  const vl=`<div class="vl"><span>${esc(t.valuesLabel||'They value')}</span></div>`;
+  return board('spectrum',themeOf(t,'paper'),pad(head(s)+grow(`<div class="bht-spx" style="--n:${n}"><div class="band">${band}</div>${names}${wants}${vl}${vals}</div>`)+foot(s.footer),'tight'));
+}
+
 const KINDS={
   'focus-lens':focusLens,'causal-fork':causalFork,'convergence':convergence,
   'perspective-bands':perspectiveBands,'scale-ladder':scaleLadder,
@@ -933,7 +952,9 @@ const KINDS={
   /* round 7 */
   'frame-full':fFull,
   /* round 10 */
-  'road-map':roadMap,'launch-pad':launchPad
+  'road-map':roadMap,'launch-pad':launchPad,
+  /* round 11 */
+  'spectrum':spectrum
 };
 
 /* ── the Key Concept band ─────────────────────────────────────────────── */
@@ -1882,6 +1903,19 @@ a.bht-lp-mod:hover,a.bht-lp-mod:focus-visible{background:rgba(201,164,106,.16);o
 .bht-lp-mod .cd{font:800 14u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
 .bht-lp-mod .nm{font:800 32u/1.15 'Cinzel',Georgia,serif;color:var(--head)}
 .bht-lp-mod .nt{font-size:20u;line-height:1.35;color:var(--soft)}
+/* round 11: spectrum */
+.bht-spx{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));grid-template-rows:auto auto auto auto 1fr;column-gap:14u;height:100%;min-height:0}
+.bht-spx .band{grid-column:1 / -1;display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));column-gap:14u;background:linear-gradient(90deg,#6b3e1f,#1a1c1d 50%,#6b3e1f);clip-path:polygon(0 50%,22u 0,calc(100% - 22u) 0,100% 50%,calc(100% - 22u) 100%,22u 100%);padding:11u 22u;margin-bottom:12u}
+.bht-spx .band span{font:800 15u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#f5f0e7;text-align:center}
+.bht-spx .nm{font:900 25u/1.15 'Cinzel',Georgia,serif;color:var(--head);text-align:center;background:#fffdf7;border:1u solid #ddd2be;border-top:5u solid #8c5a2b;border-radius:8u;padding:9u 6u;overflow-wrap:break-word}
+.dark .bht-spx .nm{background:#181b1c;border-color:#2b3134;border-top-color:#c9a46a}
+.bht-spx .wt{font-size:16u;line-height:1.3;color:var(--fg);margin:10u 2u 0;overflow-wrap:break-word}
+.bht-spx .vl{grid-column:1 / -1;display:flex;align-items:center;gap:16u;margin:12u 0 8u}
+.bht-spx .vl:before,.bht-spx .vl:after{content:'';flex:1;height:2u;background:var(--acc)}
+.bht-spx .vl span{font:800 14u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--acc)}
+.bht-spx ul{list-style:none;margin:0;padding:0 2u;display:flex;flex-direction:column;gap:3u;min-height:0}
+.bht-spx li{font-size:16u;line-height:1.25;color:var(--fg);padding-left:16u;position:relative;overflow-wrap:break-word}
+.bht-spx li:before{content:'';position:absolute;left:0;top:.5em;width:7u;height:7u;background:var(--acc)}
 `.replace(/(-?)(\d+(?:\.\d+)?)u\b/g,'calc($1$2*var(--u))')
  /* The sign goes inside calc(): -7u used to become -calc(7*var(--u)), which
     is invalid CSS, so the browser dropped the whole declaration. That is how
