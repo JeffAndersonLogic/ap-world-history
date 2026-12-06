@@ -960,12 +960,19 @@ function icon(name){
   const p=ICONS[name];
   return p?`<svg class="bht-ico" viewBox="0 0 100 100" aria-hidden="true" focusable="false">${p}</svg>`:'';
 }
+/* animate: true builds the whole journey by itself on arrival. animate:
+   'click' builds it one stop per click instead (Jeff, 2026-12-06): the slide
+   opens on the first stop, each forward press (arrow, space, the deck's next
+   button, the iPad remote) adds the next stop and then the result band, and
+   only then does the deck move on. The stepper at the end of this file does
+   the pressing. */
 function journey(s){
   const t=s.template||{},st=arr(t.stops).slice(0,6),n=Math.max(1,st.length);
-  const an=t.animate&&n>1?' anim':'';
-  const stop=(x,i)=>`<div class="st${x.key?' key':''}" style="--i:${i}"><div class="ic">${icon(x.icon)||`<span class="no">${i+1}</span>`}</div>${x.step?`<div class="sp">${esc(x.step)}</div>`:''}<div class="nm">${esc(x.label)}</div>${x.text?`<p>${rich(x.text)}</p>`:''}</div>`;
+  const click=t.animate==='click'&&n>1;
+  const an=click?' steps':t.animate&&n>1?' anim':'';
+  const stop=(x,i)=>`<div class="st${x.key?' key':''}${click&&i===0?' on':''}" style="--i:${i}"><div class="ic">${icon(x.icon)||`<span class="no">${i+1}</span>`}</div>${x.step?`<div class="sp">${esc(x.step)}</div>`:''}<div class="nm">${esc(x.label)}</div>${x.text?`<p>${rich(x.text)}</p>`:''}</div>`;
   const result=t.result?`<div class="bht-jy-res${an}" style="--n:${n}"><span class="tg">${esc(t.resultLabel||'The result')}</span><p>${rich(t.result)}</p></div>`:'';
-  return board('journey',themeOf(t,'dark'),pad(head(s)+grow(`<div class="bht-jy${an}" style="--n:${n}">${an?`<div class="trav" aria-hidden="true">${icon('cart')}</div>`:''}${st.map(stop).join('')}</div>`)+result+foot(s.footer),'tight'));
+  return board('journey',themeOf(t,'dark'),pad(head(s)+grow(`<div class="bht-jy${an}"${click?' data-at="1"':''} style="--n:${n}${click?';--at:1':''}">${an?`<div class="trav" aria-hidden="true">${icon('cart')}</div>`:''}${st.map(stop).join('')}</div>`)+result+foot(s.footer),'tight'));
 }
 function causeFunnel(s){
   const t=s.template||{},G=arr(t.groups).slice(0,3);
@@ -2067,7 +2074,19 @@ const MOTION_CSS=`
 @keyframes bhtJyTrav{0%{opacity:0;left:calc(100%/(2*var(--n)))}8%{opacity:1}92%{opacity:1}100%{opacity:0;left:calc(100% - 100%/(2*var(--n)))}}
 @keyframes bhtJySpin{to{transform:rotate(360deg)}}
 @keyframes bhtJyShuttle{from{transform:translateX(-9px)}to{transform:translateX(9px)}}
-@media (prefers-reduced-motion:reduce){.bht-slide .bht-jy.anim:before,.bht-slide .bht-jy.anim *,.bht-slide .bht-jy.anim .st:after,.bht-slide .bht-jy-res.anim{animation:none!important}.bht-slide .bht-jy.anim .trav{display:none}}
+.bht-slide .bht-jy.steps:before{animation:bhtJyRoad .9s ease-out both}
+.bht-slide .bht-jy.steps .ic{z-index:2}
+.bht-slide .bht-jy.steps .st:not(.on),.bht-slide .bht-jy.steps .st:not(.go):after,.bht-slide .bht-jy-res.steps:not(.on){visibility:hidden}
+.bht-slide .bht-jy.steps .st.go:after{z-index:3;animation:bhtJyArrow .4s ease-out .5s both}
+.bht-slide .bht-jy.steps .st.on .ic{animation:bhtJyPop .6s cubic-bezier(.2,.9,.3,1.3) .5s both}
+.bht-slide .bht-jy.steps .st.on .sp,.bht-slide .bht-jy.steps .st.on .nm{animation:bhtJyUp .5s ease-out .75s both}
+.bht-slide .bht-jy.steps .st.on p{animation:bhtJyUp .5s ease-out .9s both}
+.bht-slide .bht-jy.steps .st.on .ic .spin{animation:bhtJySpin 9s linear 1.1s infinite}
+.bht-slide .bht-jy.steps .st.on .ic .shuttle{animation:bhtJyShuttle 1.8s ease-in-out 1.1s infinite alternate}
+.bht-slide .bht-jy.steps .trav{position:absolute;z-index:1;top:66u;width:62u;height:62u;margin:-44u 0 0 -31u;color:var(--acc);pointer-events:none;left:calc((2*var(--at) - 1)*100%/(2*var(--n)));transition:left .9s ease-in-out}
+.bht-slide .bht-jy.steps .trav .spin{animation:bhtJySpin 1.1s linear infinite}
+.bht-slide .bht-jy-res.steps.on{animation:bhtJyUp .6s ease-out both}
+@media (prefers-reduced-motion:reduce){.bht-slide .bht-jy.anim:before,.bht-slide .bht-jy.anim *,.bht-slide .bht-jy.anim .st:after,.bht-slide .bht-jy-res.anim,.bht-slide .bht-jy.steps:before,.bht-slide .bht-jy.steps *,.bht-slide .bht-jy.steps .st:after,.bht-slide .bht-jy-res.steps{animation:none!important;transition:none!important}.bht-slide .bht-jy.anim .trav,.bht-slide .bht-jy.steps .trav{display:none}}
 `.replace(/(-?)(\d+(?:\.\d+)?)u\b/g,'calc($1$2*var(--u))');
 
 /* The band's own styles. Not scoped under .bht-slide: the band wraps every
@@ -2105,7 +2124,74 @@ const api={
   has:kind=>Object.prototype.hasOwnProperty.call(KINDS,kind),
   render:slide=>{installCss();return KINDS[slide.kind](slide||{});}
 };
-if(typeof window!=='undefined'){window.BHSlideTemplates=api;installCss();}
+/* The stepper, for slides that build one piece per click (journey with
+   animate: 'click'). A slide holds its own build state in the page, so it
+   needs no help from the renderer that drew it: on a forward press it shows
+   the next piece and swallows the press; once everything is showing it lets
+   the press through and the deck moves on. Back works the same way in
+   reverse. It listens in the capture phase so it runs before every deck's own
+   keys and its #next and #prev buttons, which is also how the iPad remote
+   reaches it: the remote presses #next inside the teacher page.
+   The projector is a second window that follows the teacher by slide number
+   alone, so each step is also written to localStorage, and the other window
+   applies it when it is showing the same slide. */
+const STEP_KEY='behistorical-slide-step';
+function stepBoard(){
+  if(typeof document==='undefined')return null;
+  const stage=document.getElementById('stage');
+  return (stage||document).querySelector('.bht-jy.steps');
+}
+function stepSig(j){const b=j.closest('.bht-slide')||j;const t=(b.textContent||'').replace(/\s+/g,' ').trim();return t.length+'|'+t.slice(0,160);}
+function stepParts(j){
+  const stops=[...j.querySelectorAll(':scope > .st')];
+  const b=j.closest('.bht-slide');
+  const res=b?b.querySelector('.bht-jy-res.steps'):null;
+  return {stops,res,max:stops.length+(res?1:0)};
+}
+function stepNow(j){const p=stepParts(j);return p.stops.filter(x=>x.classList.contains('on')).length+(p.res&&p.res.classList.contains('on')?1:0);}
+function stepTo(j,k){
+  const p=stepParts(j),n=p.stops.length;k=Math.max(1,Math.min(p.max,k));
+  const at=Math.min(n,k);
+  p.stops.forEach((x,i)=>{x.classList.toggle('on',i<at);x.classList.toggle('go',i<at-1);});
+  if(p.res)p.res.classList.toggle('on',k>n);
+  j.dataset.at=String(at);j.style.setProperty('--at',String(at));
+  return k;
+}
+function stepMove(d){
+  const j=stepBoard();if(!j)return false;
+  const p=stepParts(j),cur=stepNow(j),next=cur+d;
+  if(next<1||next>p.max)return false;
+  stepTo(j,next);
+  try{localStorage.setItem(STEP_KEY,JSON.stringify({sig:stepSig(j),k:next,t:Date.now()}));}catch(e){}
+  return true;
+}
+function installStepper(){
+  if(typeof window==='undefined'||window.__bhtStepper)return;
+  window.__bhtStepper=true;
+  const blocked=e=>{
+    const el=e.target;
+    return /^(INPUT|TEXTAREA|SELECT)$/.test((el&&el.tagName)||'')||(el&&el.isContentEditable)||
+      e.ctrlKey||e.metaKey||e.altKey||!!document.querySelector('#drawer.open,#bhbDrawer.open');
+  };
+  const take=e=>{e.preventDefault();e.stopImmediatePropagation();};
+  window.addEventListener('keydown',e=>{
+    if(blocked(e))return;
+    const d=e.key==='ArrowRight'||e.key===' '?1:e.key==='ArrowLeft'?-1:0;
+    if(d&&stepMove(d))take(e);
+  },true);
+  window.addEventListener('click',e=>{
+    const b=e.target&&e.target.closest&&e.target.closest('#next,#prev');
+    if(b&&!b.disabled&&stepMove(b.id==='next'?1:-1))take(e);
+  },true);
+  window.addEventListener('storage',e=>{
+    if(e.key!==STEP_KEY||!e.newValue)return;
+    let m;try{m=JSON.parse(e.newValue);}catch(err){return;}
+    const j=stepBoard();
+    if(j&&m&&stepSig(j)===m.sig)stepTo(j,Number(m.k)||1);
+  });
+}
+api.stepKey=STEP_KEY;
+if(typeof window!=='undefined'){window.BHSlideTemplates=api;installCss();installStepper();}
 if(typeof module!=='undefined'&&module.exports)module.exports=api;
 })();
 

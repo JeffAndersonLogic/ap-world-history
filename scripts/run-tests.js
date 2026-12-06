@@ -109,6 +109,7 @@ const SUITES = {
     ['scripts/test/lecture-deck.test.js', 'lecture deck flow, scroll lock, video block'],
     ['scripts/test/teaching-os-deck-overflow.test.js', 'Teaching OS student decks fit their frame'],
     ['scripts/test/slide-templates.browser.test.js', 'slide templates fit, label AI images, and draw on every Teaching OS page'],
+    ['scripts/test/slide-steps.browser.test.js', 'a click-by-click slide steps on every press, the projector follows, and the next press moves on'],
     ['scripts/test/key-concept-band.browser.test.js', 'Key Concept band draws on every tagged slide, fits its wording, and covers nothing'],
     ['scripts/test/teaching-os-briefing.browser.test.js', 'Briefing opens, shares, and stays off the projector on every Teaching OS page'],
     ['scripts/test/teaching-os-projection.browser.test.js', 'projector follows the teacher, never shows Teacher Preflight, and the iPad Remote loads'],

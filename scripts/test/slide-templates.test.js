@@ -84,6 +84,18 @@ check('the scoped stylesheet holds no keyframes (its scoping would break them)',
 check('the motion stylesheet has keyframes, none of them scoped', keyframesIn(T.motionCss || '').length > 0 && mangledKeyframes(T.motionCss).length === 0);
 check('every design-pixel size in the motion stylesheet is converted', unconverted(T.motionCss || '').length === 0 && badNegatives(T.motionCss || '').length === 0);
 
+/* Click-by-click (2026-12-06). animate: 'click' must open on the first stop
+   alone, with the stepper's state in the markup, and animate: true must not
+   pick up any of it. scripts/test/slide-steps.browser.test.js proves the
+   pressing works; this proves the markup it presses on. */
+const stepJourney = animate => T.render({ kind: 'journey', title: 'x', template: { animate, stops: [{ label: 'a' }, { label: 'b' }, { label: 'c' }], result: 'r' } });
+const stepsShape = h => /class="bht-jy steps" data-at="1"[^>]*--at:1/.test(h) && (h.match(/class="st on"/g) || []).length === 1 && (h.match(/class="st"/g) || []).length === 2 && /class="bht-jy-res steps"/.test(h);
+check('a click-by-click journey opens on its first stop, result hidden', stepsShape(stepJourney('click')));
+check('an auto journey carries no step state', !/steps|data-at/.test(stepJourney(true)));
+check('the motion stylesheet hides what is not yet shown', /\.bht-jy\.steps \.st:not\(\.on\)/.test(T.motionCss) && /\.bht-jy-res\.steps:not\(\.on\)/.test(T.motionCss));
+check('control: the shape check fails on an auto journey', !stepsShape(stepJourney(true)));
+check('control: the shape check fails when every stop shows', !stepsShape(stepJourney('click').replace(/class="st"/g, 'class="st on"')));
+
 /* Examples: both directions. */
 const sandbox = { window: {}, encodeURIComponent };
 vm.createContext(sandbox);

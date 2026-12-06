@@ -59,6 +59,10 @@
  * (phase 'valley', an AI reconstruction from prompt 6 of
  * docs/TOPIC-5-3-IMAGE-PROMPTS.md), so the retelling is 20 and the deck has
  * 23 slides. Its minute comes out of Work Time.
+ * Then Jeff asked for slide 6 to build one stop per click (animate: 'click')
+ * and gave slide 7 three minutes. Those two minutes come out of the block's
+ * spare time, not Work Time: everything after slide 7 moves two minutes later,
+ * and the Landing Sentence now ends at minute 87 of 90.
  */
 window.BEHISTORICAL_TEACHING = {
   meta: {
@@ -190,23 +194,23 @@ window.BEHISTORICAL_TEACHING = {
     { id: 'roadmap', label: 'Road Map', range: '5-6', minutes: 1, teacher: 'Show the five sections of today\'s story before the reading.', students: 'See where the story is going.', slide: 4 },
     { id: 'first10', label: 'First & 10', range: '6-18', minutes: 12, teacher: 'Module 02: students read "Coal, Water, and One Roof" in class.', students: 'Sort each cause: nature or people.', slide: 5 },
     { id: 'before', label: 'Before Factories', range: '18-20', minutes: 2, teacher: 'The putting-out system.', students: 'Say where the work happened.', slide: 6 },
-    { id: 'kinds', label: 'Two Kinds of Causes', range: '20-21', minutes: 1, teacher: 'Seven factors, two kinds.', students: 'Sort them.', slide: 7 },
-    { id: 'wood', label: 'Coal, Iron, and Not Enough Wood', range: '21-23', minutes: 2, teacher: 'A shortage as a cause.', students: 'Trace the chain.', slide: 8 },
-    { id: 'water', label: 'Water', range: '23-25', minutes: 2, teacher: 'Moving heavy things, turning wheels.', students: 'Say what water made cheaper.', slide: 9 },
-    { id: 'food', label: 'Food, People, Towns', range: '25-27', minutes: 2, teacher: 'Better farming to bigger towns.', students: 'Read the staircase.', slide: 10 },
-    { id: 'risk', label: 'Worth the Risk', range: '27-29', minutes: 2, teacher: 'Laws, cotton from abroad, capital.', students: 'Say why each lowers the risk.', slide: 11 },
-    { id: 'canal', label: 'The Factors Combine', range: '29-31', minutes: 2, teacher: 'Five factors in one canal.', students: 'Name the five.', slide: 12 },
-    { id: 'model', label: 'Explain a Process', range: '31-33', minutes: 2, teacher: 'Model 1.B with the frame, on an everyday example.', students: 'Fill the frame aloud.', slide: 13 },
-    { id: 'takeaway', label: 'Take One Away', range: '33-35', minutes: 2, teacher: 'What fails without each factor.', students: 'Explain one with "so."', slide: 14 },
-    { id: 'cromford', label: 'Cromford, 1771', range: '35-37', minutes: 2, teacher: 'The factory: one place.', students: 'Say what moved.', slide: 15 },
-    { id: 'steps', label: 'One Job Each', range: '37-39', minutes: 2, teacher: 'Specialization, in two mill rooms.', students: 'Name a step and its machine.', slide: 16 },
-    { id: 'pins', label: 'Smith\'s Pins, 1776', range: '39-41', minutes: 2, teacher: 'Why specialization makes more.', students: 'Say the numbers.', slide: 17 },
-    { id: 'homemill', label: 'Home and Mill', range: '41-43', minutes: 2, teacher: 'The two changes, compared.', students: 'Pick the biggest change.', slide: 18 },
-    { id: 'valley', label: 'One Valley, One Roof', range: '43-44', minutes: 1, teacher: 'Full-screen picture: students find today\'s causes in it.', students: 'Name every cause you can see.', slide: 19 },
-    { id: 'retell', label: 'Coal, Water, and One Roof', range: '44-47', minutes: 3, teacher: 'Students redraw the equation from memory; correct the three myths here.', students: 'Retell the whole topic.', slide: 20 },
-    { id: 'synthesis', label: 'Say It in One Sentence', range: '47-48', minutes: 1, teacher: 'The objective, answered.', students: 'Fill the sentence from memory.', slide: 21 },
-    { id: 'worktime', label: 'Work Time', range: '48-83', minutes: 35, teacher: 'Modules 05, 06, 08 and 10, in that order: the Skill Builder (1.B), ending in a thesis, Checkpoint 1 with no coach, the Primary Source as three short answers, then Checkpoint 2. Give feedback in the room; Checkpoint 2 finishes at home if needed.', students: 'Skill Builder, Checkpoint 1, Primary Source, Checkpoint 2.', slide: 22 },
-    { id: 'close', label: 'Landing Sentence', range: '83-85', minutes: 2, teacher: 'Land the answer and hand off to 5.4.', students: 'Say the topic in one sentence.', slide: 23 }
+    { id: 'kinds', label: 'Two Kinds of Causes', range: '20-23', minutes: 3, teacher: 'Seven factors, two kinds.', students: 'Sort them.', slide: 7 },
+    { id: 'wood', label: 'Coal, Iron, and Not Enough Wood', range: '23-25', minutes: 2, teacher: 'A shortage as a cause.', students: 'Trace the chain.', slide: 8 },
+    { id: 'water', label: 'Water', range: '25-27', minutes: 2, teacher: 'Moving heavy things, turning wheels.', students: 'Say what water made cheaper.', slide: 9 },
+    { id: 'food', label: 'Food, People, Towns', range: '27-29', minutes: 2, teacher: 'Better farming to bigger towns.', students: 'Read the staircase.', slide: 10 },
+    { id: 'risk', label: 'Worth the Risk', range: '29-31', minutes: 2, teacher: 'Laws, cotton from abroad, capital.', students: 'Say why each lowers the risk.', slide: 11 },
+    { id: 'canal', label: 'The Factors Combine', range: '31-33', minutes: 2, teacher: 'Five factors in one canal.', students: 'Name the five.', slide: 12 },
+    { id: 'model', label: 'Explain a Process', range: '33-35', minutes: 2, teacher: 'Model 1.B with the frame, on an everyday example.', students: 'Fill the frame aloud.', slide: 13 },
+    { id: 'takeaway', label: 'Take One Away', range: '35-37', minutes: 2, teacher: 'What fails without each factor.', students: 'Explain one with "so."', slide: 14 },
+    { id: 'cromford', label: 'Cromford, 1771', range: '37-39', minutes: 2, teacher: 'The factory: one place.', students: 'Say what moved.', slide: 15 },
+    { id: 'steps', label: 'One Job Each', range: '39-41', minutes: 2, teacher: 'Specialization, in two mill rooms.', students: 'Name a step and its machine.', slide: 16 },
+    { id: 'pins', label: 'Smith\'s Pins, 1776', range: '41-43', minutes: 2, teacher: 'Why specialization makes more.', students: 'Say the numbers.', slide: 17 },
+    { id: 'homemill', label: 'Home and Mill', range: '43-45', minutes: 2, teacher: 'The two changes, compared.', students: 'Pick the biggest change.', slide: 18 },
+    { id: 'valley', label: 'One Valley, One Roof', range: '45-46', minutes: 1, teacher: 'Full-screen picture: students find today\'s causes in it.', students: 'Name every cause you can see.', slide: 19 },
+    { id: 'retell', label: 'Coal, Water, and One Roof', range: '46-49', minutes: 3, teacher: 'Students redraw the equation from memory; correct the three myths here.', students: 'Retell the whole topic.', slide: 20 },
+    { id: 'synthesis', label: 'Say It in One Sentence', range: '49-50', minutes: 1, teacher: 'The objective, answered.', students: 'Fill the sentence from memory.', slide: 21 },
+    { id: 'worktime', label: 'Work Time', range: '50-85', minutes: 35, teacher: 'Modules 05, 06, 08 and 10, in that order: the Skill Builder (1.B), ending in a thesis, Checkpoint 1 with no coach, the Primary Source as three short answers, then Checkpoint 2. Give feedback in the room; Checkpoint 2 finishes at home if needed.', students: 'Skill Builder, Checkpoint 1, Primary Source, Checkpoint 2.', slide: 22 },
+    { id: 'close', label: 'Landing Sentence', range: '85-87', minutes: 2, teacher: 'Land the answer and hand off to 5.4.', students: 'Say the topic in one sentence.', slide: 23 }
   ],
 
   quickLaunch: [
@@ -369,7 +373,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         resultLabel: 'The result',
         result: 'Making cloth is spread across **many homes**.',
-        animate: true
+        animate: 'click'
       },
       notes: {
         minutes: 2,
@@ -380,11 +384,11 @@ window.BEHISTORICAL_TEACHING = {
           'Power: muscles, horses, wind, water wheels',
           'The "before" for the factory\'s change',
           'India: one line only (5.4)',
-          'The slide builds itself; step back and forward to replay'
+          'Click: one stop at a time, then the result'
         ],
         land: [
           'Jeff\'s drawing of the putting-out system (a cart of cotton, spinners\' cottages, weavers\' cottages, a cart of finished cloth, the road to town), rebuilt on 2026-12-06 as a template slide in the deck\'s style (kind \'journey\'), his request. The stops follow the drawing; the words are the slide\'s earlier four steps, split to match.',
-          'The slide animates (Jeff, same day): it builds itself in about seven seconds, a merchant\'s cart rolling down the road and each stop appearing as the cart reaches it, then the result. Let it run once in silence, then teach it. To replay, step back one slide and forward again. Afterward the spinning wheel and the loom keep moving slowly.',
+          'The slide builds one stop per click (Jeff, same day). It opens on the raw cotton alone. Each click (the arrow key, the space bar, the next button or the iPad remote) rolls the merchant\'s cart down the road to the next stop: spinners, weavers, finished cloth, town. The fifth click shows the result band, and the sixth moves to slide 7. The back arrow takes one stop away. The projector follows each click. Teach each stop as it lands; the spinning wheel and the loom keep moving slowly once they appear.',
           'The drawing puts spinning and weaving in different cottages to show the two steps. In many homes the same family did both: women and children usually spun, and men usually wove. Spinning was the slow step, so it took several spinners to keep one weaver supplied with thread. Say so if a student asks why there are more spinners\' cottages.',
           'The putting-out (domestic) system. Britannica: merchants gave materials to rural workers, usually at home; "finished products were returned to the employers for payment on a piecework or wage basis." Workers typically owned their own wheels and looms.',
           'This is the "before" that makes KC-5.1.I.C\'s change visible: the factory "concentrated production in a single location." Under putting-out, production was spread across many cottages.',
@@ -420,7 +424,7 @@ window.BEHISTORICAL_TEACHING = {
         resultNote: 'No one factor did it alone.'
       },
       notes: {
-        minutes: 1,
+        minutes: 3,
         keys: [
           'Objective D: how environmental factors contributed',
           'KC-5.1.I.A lists seven factors',
@@ -432,7 +436,8 @@ window.BEHISTORICAL_TEACHING = {
           'Rebuilt on 2026-12-06 as a chart, Jeff\'s request, from the CED page for this topic (kind \'cause-funnel\'). Each bold line is the CED\'s own wording, in the CED\'s order; the small line under it is the deck\'s plain-English gloss, taken from the story. Slides 8 to 12 teach each factor; this slide only names all seven and sorts them.',
           'Learning objective D asks how environmental factors contributed. KC-5.1.I.A lists seven: "Proximity to waterways; access to rivers and canals ▪ Geographical distribution of coal, iron, and timber ▪ Urbanization ▪ Improved agricultural productivity ▪ Legal protection of private property ▪ Access to foreign resources ▪ Accumulation of capital."',
           'The sort into two kinds is a teaching device, not the CED\'s. It is how the deck answers "environmental": two of the seven are the environment itself; the other five are what people built, and canals are both (nature\'s water, improved by people). Say so when a student asks.',
-          'Better farming is people working with the environment: it sits with what people built because the change was in how people farmed.'
+          'Better farming is people working with the environment: it sits with what people built because the change was in how people farmed.',
+          'Three minutes (Jeff, 2026-12-06): read the seven aloud with their glosses, then ask the canal question and take two or three answers before moving on. Slides 8 to 12 do the teaching, so do not explain each factor here.'
         ],
         ask: 'Canals: nature or people?',
         listenFor: 'Both: the water is nature\'s, the canal is dug by people. Good: the factors overlap.',

@@ -131,7 +131,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         ],
         "resultLabel": "The result",
         "result": "Making cloth is spread across **many homes**.",
-        "animate": true
+        "animate": "click"
       }
     },
     {
