@@ -534,6 +534,20 @@ window.BEHISTORICAL_STUDENT_DECK = {
       }
     },
     {
+      "kind": "frame-subtitle",
+      "eyebrow": "V · The Factory · Cromford, About 1795",
+      "title": "One valley. One roof. One clock.",
+      "subtitle": "Coal came by canal, cotton by wagon, and the whole valley came at the mill's hour.",
+      "template": {
+        "visual": {
+          "ai": true,
+          "url": "../assets/images/topics/5-3/5.3%20-%20Coal%20Water%20and%20One%20Roof.jpg",
+          "alt": "A reconstruction, seen from high above, of a narrow river valley at dawn about 1795: a tall stone cotton mill with every window lit, a water wheel beside it, coal boats unloading at a canal wharf in front, a wagon of cotton bales at the gate, a crowd of women and children walking to the mill, rows of stone workers' houses, and a mansion on the hill across the river",
+          "position": "50% 60%"
+        }
+      }
+    },
+    {
       "kind": "equation",
       "eyebrow": "Put It Together · The Whole Topic",
       "title": "Coal, water, and one roof.",

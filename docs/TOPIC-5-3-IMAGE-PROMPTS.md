@@ -128,9 +128,11 @@ mill. Slums, disease, strikes and reform laws are Topic 5.9 and stay out.
 - **Read the details at full size:** generators often add a smokestack, a railway line or modern
   windows in the background village.
 
-**Where it goes:** slide 19's equation template has no picture slot. Either it becomes a dimmed
-full-screen background behind the equation (a small template change), or it gets its own full-screen
-slide (frame-subtitle) just before slide 19, with the line "Coal, water, and one roof." Jeff chooses.
+**Where it goes (Jeff chose, 2026-12-06):** its own full-screen slide, now slide 19 (phase
+`valley`, "One valley. One roof. One clock."), just before the retelling slide, which became 20.
+The slide is already wired to **`assets/images/topics/5-3/5.3 - Coal Water and One Roof.jpg`**:
+upload the picture under exactly that name and it appears. Until then the slide shows its words on a
+dark ground under the AI label. Do not ship the deck to students before the picture is in.
 
 Facts checked 2026-12-06: the Cromford Canal opened in 1794 and its northern terminus, Cromford
 Wharf, stands on Mill Lane opposite Arkwright's mill (Cromford Wharf and Cromford Canal, Wikipedia;
@@ -147,7 +149,7 @@ Derwent Valley Mills, "The Cromford Canal").
 | 3 | 9, Water moved coal (or 12, the canal) | Water, improved by people | A story-scene picture |
 | 4 | 10, Food, then people, then towns | Better farming | A picture beside the stairs |
 | 5 | 15, One place | The factory | The case file's picture, since no period picture of Cromford could be sourced |
-| 6 | 19, the retelling slide | Coal, water and one roof, together | A dimmed background behind the equation, or its own slide just before it |
+| 6 | 19 (new), just before the retelling slide | Coal, water and one roof, together | Its own full-screen slide, wired to `5.3 - Coal Water and One Roof.jpg` |
 
 Facts checked for these prompts on 2026-12-06: Cromford's first mill was five storeys of coursed
 gritstone, built 1771, with an overshot wheel (Derbyshire Historic Environment Record MDR3068;

@@ -55,6 +55,10 @@
  * as a template slide (kind 'journey'), and slide 7 is a chart of the CED's
  * seven factors in its own words and order (kind 'cause-funnel'). Both were
  * new template kinds that day. No story beat changed; slide count stays 22.
+ * Later that day Jeff's full-screen picture for the retelling became slide 19
+ * (phase 'valley', an AI reconstruction from prompt 6 of
+ * docs/TOPIC-5-3-IMAGE-PROMPTS.md), so the retelling is 20 and the deck has
+ * 23 slides. Its minute comes out of Work Time.
  */
 window.BEHISTORICAL_TEACHING = {
   meta: {
@@ -83,7 +87,7 @@ window.BEHISTORICAL_TEACHING = {
     could: [
       'Point students who want more depth to the eBook chapter, "Coal, Water, and One Roof."',
       'Send students who finish Work Time early to the Mill Partners (Module 09) or the Evidence Lab (Module 07).',
-      'For a class that is ahead: Kenneth Pomeranz\'s argument about why China, which also had coal, did not industrialize first (slide 19 notes).'
+      'For a class that is ahead: Kenneth Pomeranz\'s argument about why China, which also had coal, did not industrialize first (slide 20 notes).'
     ]
   },
 
@@ -198,10 +202,11 @@ window.BEHISTORICAL_TEACHING = {
     { id: 'steps', label: 'One Job Each', range: '37-39', minutes: 2, teacher: 'Specialization, in two mill rooms.', students: 'Name a step and its machine.', slide: 16 },
     { id: 'pins', label: 'Smith\'s Pins, 1776', range: '39-41', minutes: 2, teacher: 'Why specialization makes more.', students: 'Say the numbers.', slide: 17 },
     { id: 'homemill', label: 'Home and Mill', range: '41-43', minutes: 2, teacher: 'The two changes, compared.', students: 'Pick the biggest change.', slide: 18 },
-    { id: 'retell', label: 'Coal, Water, and One Roof', range: '43-46', minutes: 3, teacher: 'Students redraw the equation from memory; correct the three myths here.', students: 'Retell the whole topic.', slide: 19 },
-    { id: 'synthesis', label: 'Say It in One Sentence', range: '46-47', minutes: 1, teacher: 'The objective, answered.', students: 'Fill the sentence from memory.', slide: 20 },
-    { id: 'worktime', label: 'Work Time', range: '47-83', minutes: 36, teacher: 'Modules 05, 06, 08 and 10, in that order: the Skill Builder (1.B), ending in a thesis, Checkpoint 1 with no coach, the Primary Source as three short answers, then Checkpoint 2. Give feedback in the room; Checkpoint 2 finishes at home if needed.', students: 'Skill Builder, Checkpoint 1, Primary Source, Checkpoint 2.', slide: 21 },
-    { id: 'close', label: 'Landing Sentence', range: '83-85', minutes: 2, teacher: 'Land the answer and hand off to 5.4.', students: 'Say the topic in one sentence.', slide: 22 }
+    { id: 'valley', label: 'One Valley, One Roof', range: '43-44', minutes: 1, teacher: 'Full-screen picture: students find today\'s causes in it.', students: 'Name every cause you can see.', slide: 19 },
+    { id: 'retell', label: 'Coal, Water, and One Roof', range: '44-47', minutes: 3, teacher: 'Students redraw the equation from memory; correct the three myths here.', students: 'Retell the whole topic.', slide: 20 },
+    { id: 'synthesis', label: 'Say It in One Sentence', range: '47-48', minutes: 1, teacher: 'The objective, answered.', students: 'Fill the sentence from memory.', slide: 21 },
+    { id: 'worktime', label: 'Work Time', range: '48-83', minutes: 35, teacher: 'Modules 05, 06, 08 and 10, in that order: the Skill Builder (1.B), ending in a thesis, Checkpoint 1 with no coach, the Primary Source as three short answers, then Checkpoint 2. Give feedback in the room; Checkpoint 2 finishes at home if needed.', students: 'Skill Builder, Checkpoint 1, Primary Source, Checkpoint 2.', slide: 22 },
+    { id: 'close', label: 'Landing Sentence', range: '83-85', minutes: 2, teacher: 'Land the answer and hand off to 5.4.', students: 'Say the topic in one sentence.', slide: 23 }
   ],
 
   quickLaunch: [
@@ -236,7 +241,7 @@ window.BEHISTORICAL_TEACHING = {
           'Key Concepts: KC-5.1.I.A (a variety of factors contributed to the growth of industrial production: proximity to waterways and access to rivers and canals; the geographical distribution of coal, iron and timber; urbanization; improved agricultural productivity; legal protection of private property; access to foreign resources; accumulation of capital); KC-5.1.I.C (the factory system concentrated production in a single location and led to an increasing degree of specialization of labor).',
           'The CED prints no illustrative examples and no sample activity for 5.3. Every case in this deck is the build\'s choice: Coalbrookdale (coal, iron, timber), the Bridgewater Canal (water, and the factors combined), Manchester (towns), Arkwright\'s mill at Cromford (the factory), Adam Smith\'s pin workshop (specialization).',
           'Owns: the seven factors and the factory system. Bridge only: the steam engine and fossil fuels (5.5), the spread of industry beyond Britain (5.4, the hand-off), Adam Smith\'s free-trade argument (5.7; his pins are used here only for specialization), workers\' lives and the new classes (5.9), Luddites, unions and the Factory Acts (5.8).',
-          'Three myths, in the outline\'s Watch for list and corrected on the retelling slide (19) if they come up: "Britain had coal, so it industrialized"; "Cromford was the first factory"; "the steam engine started it."',
+          'Three myths, in the outline\'s Watch for list and corrected on the retelling slide (20) if they come up: "Britain had coal, so it industrialized"; "Cromford was the first factory"; "the steam engine started it."',
           'Every picture is a real object of the period, public domain: Philip James de Loutherbourg\'s Coalbrookdale by Night (1801, Science Museum, London); two engravings of cotton-mill rooms after drawings by Thomas Allom, c. 1834 (Wellcome Collection); a cotton plant etched by J. Pass after Maria Sibylla Merian (London, 1807, Wellcome Collection); William Wyld\'s Manchester from Kersal Moor (1852, Royal Collection). None is AI-generated. No period picture of Cromford Mill could be sourced in this build; slide 15 carries it in words.'
         ],
         ask: 'What is the one sentence I want every student to leave with?',
@@ -801,6 +806,31 @@ window.BEHISTORICAL_TEACHING = {
         ask: 'Which row is the biggest change, and why?',
         listenFor: 'Any row defended with what it changed: for example, "Where," because once everyone was in one building the mill could set the hours and split the work.',
         ap: 'KC-5.1.I.C.'
+      }
+    },
+    {
+      phase: 'valley', kind: 'frame-subtitle', eyebrow: 'V · The Factory · Cromford, About 1795',
+      title: 'One valley. One roof. One clock.',
+      subtitle: 'Coal came by canal, cotton by wagon, and the whole valley came at the mill\'s hour.',
+      notes: {
+        minutes: 1,
+        keys: [
+          'AI reconstruction: a scene, not evidence',
+          'Find today\'s causes in the picture',
+          'Coal boats, water wheel, cotton, village',
+          'One gate, one hour: the mill sets time',
+          'What can\'t you see? Laws'
+        ],
+        land: [
+          'Jeff\'s full-screen picture for the retelling, added 2026-12-06 (his request): an AI historical reconstruction from prompt 6 in docs/TOPIC-5-3-IMAGE-PROMPTS.md, labeled on the slide. It sets the scene; it is not evidence, and it never goes in the Evidence Lab.',
+          'What the picture gets from the record: the Cromford Canal opened in 1794, and its wharf sits across the lane from Arkwright\'s mill; the first mill (1771) was five storeys of gritstone and ran on water, not steam; most of the workers were women and children; Arkwright built the stone houses for them; Willersley Castle, on the hill across the river, was built for Arkwright from about 1789 (he died in 1792, and his son lived there).',
+          'What it invents: the people, the moment, and the hand bell at the gate, which stands for the mill setting the hours (slide 18\'s "Hours" row). Do not tell students the bell is a documented Cromford object.',
+          'Use it as retrieval before the equation: students name each cause they can see. Coal (the canal boats), water (the canal, the river, the wheel), towns (the houses and the village), cotton from abroad (the bales), capital (the mansion, the canal itself). Laws are the one you cannot photograph. The crowd at the gate is the factory\'s change: one place, at the hours the mill set.',
+          'Keep it to how work was organized. Crowded towns, child labor laws and reform are Topic 5.9.'
+        ],
+        ask: 'Find as many of today\'s causes in this picture as you can. Which one can\'t you see?',
+        listenFor: 'Coal, water, towns, cotton, money; laws are invisible. The crowd at the gate shows the factory\'s change: everyone in one place at the mill\'s hours.',
+        ap: 'Retrieval for KC-5.1.I.A and KC-5.1.I.C before the retelling slide.'
       }
     },
     {

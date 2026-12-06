@@ -75,7 +75,11 @@ function pic(v,opts){
   const fit=o.fit==='contain'||v.fit==='contain'?'contain':'cover';
   const h=crop?` height:${(100/(1-crop)).toFixed(2)}%;`:'';
   const p=crop?pos.replace(/\S+$/,'0%'):pos;
-  return `<img class="bht-img" src="${esc(v.url)}" alt="${esc(v.alt||'')}" loading="eager" style="object-fit:${fit}; object-position:${p};${h}">`;
+  // A picture that fails to load (a file not yet uploaded, a dead link) hides
+  // itself, leaving the frame's dark ground, instead of showing a broken-image
+  // icon and its alt text to the room (2026-12-06). Its credit or AI label
+  // stays: the browser suite requires every AI label to be visible.
+  return `<img class="bht-img" src="${esc(v.url)}" alt="${esc(v.alt||'')}" loading="eager" onerror="this.style.visibility='hidden'" style="object-fit:${fit}; object-position:${p};${h}">`;
 }
 function frame(v,cls,opts){
   const o=opts||{};

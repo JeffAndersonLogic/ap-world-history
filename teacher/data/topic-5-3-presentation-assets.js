@@ -31,7 +31,15 @@
  * - wyld-william-manchester-from-kersal-moor-...jpg: William Wyld, Manchester
  *   from Kersal Moor, watercolor, 1852, Royal Collection RCIN 920223.
  *
- * No AI-generated picture is used (no generator key was set). The question and
+ * Slide 19 (phase 'valley', added 2026-12-06) is Jeff's AI historical
+ * reconstruction of Cromford about 1795, from prompt 6 in
+ * docs/TOPIC-5-3-IMAGE-PROMPTS.md, labeled by the template. He uploads it as
+ * assets/images/topics/5-3/5.3 - Coal Water and One Roof.jpg; until then the
+ * frame stays dark under its AI label (a picture that fails to load hides
+ * itself). Check the
+ * picture against that prompt's list, and this alt text against the picture,
+ * when it arrives.
+ * Before that, no AI-generated picture was used (no generator key was set). The question and
  * landing slides open and close on real historical scenes, under Jeff's
  * standard of 2026-10-14. No period picture of Cromford Mill could be sourced.
  */
@@ -47,6 +55,7 @@ const COTTON={url:IMG+'cotton-plant-pass-after-merian-1807.jpg',alt:'A hand-colo
 const CARDING={url:IMG+'carding-drawing-roving-allom-engraving.jpg',alt:'An engraving of a long mill room: on the left a row of big drum-shaped carding machines driven by belts from wheels on the ceiling; a girl crouches by tall cans of cotton and a young woman lifts another can; on the right, rows of upright drawing frames; more women work down the aisle',credit:'After Thomas Allom, Carding, Drawing, and Roving, drawn c. 1834, later printing · Wellcome Collection · Public domain',ratio:1.329,fit:'contain'};
 const MULE={url:IMG+'mule-spinning-allom-1834.jpg',alt:'An engraving of a long spinning room under an iron roof with skylights: two long spinning machines run down each side, with hundreds of spindles; a man leans on one machine, a woman reaches across the threads of another, and a boy crawls underneath it sweeping',credit:'Thomas Allom, engraved by J. W. Lowry, Mule Spinning, London, 1834 · Wellcome Collection · Public domain',ratio:1.291,fit:'contain'};
 const MANCHESTER={url:COMMONS+'wyld-william-manchester-from-kersal-moor-with-rustic-figures-and-goats-98dd3c.jpg',alt:'A watercolor view across green fields and a winding river to a distant city on the horizon, its many tall factory chimneys and church spires sending up smoke into a pale golden sky; two women sit under trees on a hill in the foreground with two goats',credit:'William Wyld, Manchester from Kersal Moor, watercolor, 1852 · Royal Collection · Public domain',ratio:1.561,position:'50% 55%'};
+const ROOF={ai:true,url:IMG+encodeURIComponent('5.3 - Coal Water and One Roof.jpg'),alt:'A reconstruction, seen from high above, of a narrow river valley at dawn about 1795: a tall stone cotton mill with every window lit, a water wheel beside it, coal boats unloading at a canal wharf in front, a wagon of cotton bales at the gate, a crowd of women and children walking to the mill, rows of stone workers\' houses, and a mansion on the hill across the river',position:'50% 60%'};
 const setTemplate=(phase,add)=>{const s=by(phase);if(s)s.template=Object.assign({},s.template||{},add);return s;};
 setTemplate('question',{visual:Object.assign({},NIGHT,{tagPos:'bl'})});
 setTemplate('risk',{visual:COTTON});
@@ -54,5 +63,6 @@ setTemplate('steps',{pictures:[
   {visual:Object.assign({},CARDING,{fit:'cover',position:'30% 60%'}),caption:'Carding, drawing and roving'},
   {visual:Object.assign({},MULE,{fit:'cover',position:'55% 62%'}),caption:'Mule spinning, 1834'}
 ]});
+setTemplate('valley',{visual:ROOF});
 setTemplate('close',{visual:Object.assign({},MANCHESTER,{tagPos:'bl'})});
 })();
