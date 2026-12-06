@@ -131,8 +131,13 @@ mill. Slums, disease, strikes and reform laws are Topic 5.9 and stay out.
 **Where it goes (Jeff chose, 2026-12-06):** its own full-screen slide, now slide 19 (phase
 `valley`, "One valley. One roof. One clock."), just before the retelling slide, which became 20.
 The slide is already wired to **`assets/images/topics/5-3/5.3 - Coal Water and One Roof.jpg`**:
-upload the picture under exactly that name and it appears. Until then the slide shows its words on a
-dark ground under the AI label. Do not ship the deck to students before the picture is in.
+upload the picture under exactly that name and it appears.
+
+**In, 2026-12-06.** Jeff's generated picture (1376x768) is at that path. Checked at full size: no
+smokestack, no railway, no modern windows; the mill, water wheel, coal boats, cotton wagons, crowd of
+women and children, stone terrace and the mansion on the cliff are all there. Two loose details are
+named in the slide notes (the water reads wider than the real narrow canal; the plume on the wharf is
+not an engine), and the hand bell did not come out, so the notes let the crowd carry the point.
 
 Facts checked 2026-12-06: the Cromford Canal opened in 1794 and its northern terminus, Cromford
 Wharf, stands on Mill Lane opposite Arkwright's mill (Cromford Wharf and Cromford Canal, Wikipedia;

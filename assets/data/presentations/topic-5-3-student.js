@@ -542,7 +542,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "visual": {
           "ai": true,
           "url": "../assets/images/topics/5-3/5.3%20-%20Coal%20Water%20and%20One%20Roof.jpg",
-          "alt": "A reconstruction, seen from high above, of a narrow river valley at dawn about 1795: a tall stone cotton mill with every window lit, a water wheel beside it, coal boats unloading at a canal wharf in front, a wagon of cotton bales at the gate, a crowd of women and children walking to the mill, rows of stone workers' houses, and a mansion on the hill across the river",
+          "alt": "A reconstruction, seen from high above, of a river valley at dawn about 1795: a five-storey stone cotton mill with every window lit and a big wooden water wheel beside it inside a walled yard, two coal boats unloading at a stone wharf in front, horse wagons stacked with cotton bales, a crowd of women and children with lanterns walking to the mill gate, a long row of stone workers' houses with smoking chimneys, and a castle-like mansion on the wooded cliff across the valley",
           "position": "50% 60%"
         }
       }
