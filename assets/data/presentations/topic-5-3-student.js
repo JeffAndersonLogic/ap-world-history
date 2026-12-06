@@ -92,60 +92,107 @@ window.BEHISTORICAL_STUDENT_DECK = {
       }
     },
     {
-      "kind": "story-steps",
-      "eyebrow": "I · Before Factories · 1750",
+      "kind": "journey",
+      "eyebrow": "I · Before Factories · 1750 · The Putting-Out System",
       "title": "The work came to people's homes.",
       "footer": "Power came from muscles, horses, wind and water wheels.",
       "template": {
-        "steps": [
+        "stops": [
           {
-            "label": "Brings",
-            "text": "A merchant brings raw wool or cotton to families in the countryside."
+            "icon": "cart",
+            "step": "1 · Brings",
+            "label": "Raw cotton",
+            "text": "A merchant brings raw cotton or wool out to families in the countryside."
           },
           {
-            "label": "At home",
-            "text": "The family spins it and weaves it, on its own wheel and loom."
+            "icon": "wheel",
+            "step": "2 · Spins",
+            "label": "Spinners' cottages",
+            "text": "At home, on their own wheels, they spin it into thread."
           },
           {
-            "label": "Collects",
+            "icon": "loom",
+            "step": "3 · Weaves",
+            "label": "Weavers' cottages",
+            "text": "At home, on their own looms, weavers turn the thread into cloth."
+          },
+          {
+            "icon": "cloth",
+            "step": "4 · Collects",
+            "label": "Finished cloth",
             "text": "The merchant collects the cloth and pays for each piece."
           },
           {
-            "label": "The result",
-            "key": true,
-            "text": "Making cloth is spread across many homes."
+            "icon": "town",
+            "step": "5 · Sells",
+            "label": "Town",
+            "text": "The merchant sells the cloth in town."
           }
-        ]
+        ],
+        "resultLabel": "The result",
+        "result": "Making cloth is spread across **many homes**."
       }
     },
     {
-      "kind": "branch-tree",
+      "kind": "cause-funnel",
       "eyebrow": "I · Before Factories · The Causes",
       "title": "Seven causes, two kinds.",
-      "footer": "Sort every cause today into one of these two branches.",
+      "footer": "Sort every cause today into one of these two kinds.",
       "kc": "Unit 5: Learning Objective D",
       "template": {
-        "claimLabel": "The College Board lists",
-        "claim": "**Seven factors** behind industrial production",
-        "branches": [
+        "source": "The College Board's seven factors · KC-5.1.I.A",
+        "groups": [
           {
             "label": "What nature gave",
             "note": "In Britain's ground and water",
-            "items": [
-              "Rivers, coast, canals",
-              "Coal, iron, too little timber"
+            "factors": [
+              {
+                "icon": "water",
+                "text": "Proximity to waterways; access to rivers and canals",
+                "gloss": "Coast and rivers moved heavy goods cheaply and turned water wheels."
+              },
+              {
+                "icon": "coal",
+                "text": "Geographical distribution of coal, iron, and timber",
+                "gloss": "Coal and iron lay close together; too little wood pushed Britain to coal."
+              }
             ]
           },
           {
             "label": "What people built",
             "note": "On top of what nature gave",
-            "items": [
-              "Towns and better farming",
-              "Property laws",
-              "Foreign resources and capital"
+            "factors": [
+              {
+                "icon": "town",
+                "text": "Urbanization",
+                "gloss": "Growing towns put workers and buyers in one place."
+              },
+              {
+                "icon": "wheat",
+                "text": "Improved agricultural productivity",
+                "gloss": "Better farming grew more food with fewer farmers."
+              },
+              {
+                "icon": "scroll",
+                "text": "Legal protection of private property",
+                "gloss": "Laws and patents protected what people owned and invented."
+              },
+              {
+                "icon": "ship",
+                "text": "Access to foreign resources",
+                "gloss": "Cotton grown by enslaved people on plantations abroad."
+              },
+              {
+                "icon": "coins",
+                "text": "Accumulation of capital",
+                "gloss": "Money made in trade, ready to risk on mills and machines."
+              }
             ]
           }
-        ]
+        ],
+        "resultLabel": "Together",
+        "result": "Industrial production grew, and the **Industrial Revolution** began in **Britain**.",
+        "resultNote": "No one factor did it alone."
       }
     },
     {

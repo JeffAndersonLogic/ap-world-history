@@ -919,6 +919,57 @@ function spectrum(s){
   return board('spectrum',themeOf(t,'paper'),pad(head(s)+grow(`<div class="bht-spx" style="--n:${n}"><div class="band">${band}</div>${names}${wants}${vl}${vals}</div>`)+note+foot(s.footer),'tight'));
 }
 
+/* ── round 12 (2026-12-06, Jeff): a journey and a cause funnel ──────────
+   Both built for Topic 5.3. A journey is a process drawn as a trip along a
+   road, from Jeff's drawing of the putting-out system: up to six stops, read
+   left to right, each with a line icon, a step word, a name and one sentence,
+   with an arrow to the next stop and an optional result band under the road.
+   A cause funnel is many causes feeding one result, from the CED's list of
+   seven factors behind industrialization: the causes numbered down the board
+   in up to three named groups, every one joined by a line to the result on
+   the right. Icons are drawn here, in the deck's line style, so no picture
+   file is needed and nothing can fail to load. Name one with `icon`; an
+   unknown name draws the stop's number instead. */
+const ICONS={
+  cart:'<path class="g" d="M6 90h88"/><path d="M12 52h62v12H12z"/><circle cx="34" cy="74" r="15"/><path d="M34 59v30M19 74h30M23.4 63.4l21.2 21.2M44.6 63.4L23.4 84.6"/><path d="M74 58l20 7"/><path d="M16 52V35a4 4 0 0 1 4-4h14a4 4 0 0 1 4 4v17M42 52V29a4 4 0 0 1 4-4h16a4 4 0 0 1 4 4v23M16 42h22M42 38h24"/>',
+  cloth:'<path class="g" d="M6 90h88"/><path d="M12 52h62v12H12z"/><circle cx="34" cy="74" r="15"/><path d="M34 59v30M19 74h30M23.4 63.4l21.2 21.2M44.6 63.4L23.4 84.6"/><path d="M74 58l20 7"/><rect x="16" y="40" width="54" height="12" rx="6"/><rect x="22" y="28" width="42" height="12" rx="6"/><path d="M58 40v12M54 28v12"/>',
+  wheel:'<path class="g" d="M6 90h88"/><circle cx="60" cy="40" r="24"/><circle cx="60" cy="40" r="4" class="f"/><path d="M60 16v48M36 40h48M43 23l34 34M77 23L43 57"/><path d="M60 64l-6 26M60 64l8 26M16 70h48M20 70v20M22 70V54M14 54h16"/><path d="M38 22L22 54M41 62L24 58"/>',
+  loom:'<path class="g" d="M6 90h88"/><path d="M16 90V20M84 90V20M10 20h80M16 36h68M16 72h68"/><path d="M28 36v36M36 36v36M44 36v36M52 36v36M60 36v36M68 36v36"/><rect x="24" y="58" width="52" height="14" class="f h"/><path d="M34 50h32l6 3-6 3H34l-6-3z"/>',
+  cottage:'<path class="g" d="M6 90h88"/><path d="M16 50L50 22l34 28"/><path d="M22 45v45h56V45"/><path d="M44 90V72a6 6 0 0 1 12 0v18"/><rect x="29" y="58" width="9" height="9"/><rect x="62" y="58" width="9" height="9"/><path d="M66 34V20h8v20"/>',
+  town:'<path class="g" d="M6 90h88"/><path d="M12 90V58l8-18 8 18v32M28 90V64h14v26M42 90V54l9-8 9 8v36"/><path d="M80 90V36"/><path d="M64 40h24l6 7-6 7H64z"/>',
+  water:'<path d="M8 50q10-8 21 0t21 0 21 0 21 0M8 66q10-8 21 0t21 0 21 0 21 0M8 82q10-8 21 0t21 0 21 0 21 0"/><path d="M30 38h40l-6 8H36z"/><path d="M50 38V14l14 18H50"/>',
+  coal:'<path class="g" d="M6 90h88"/><path class="f" d="M14 90l5-13 12-5 11 8 2 10zM46 90l4-12 14-7 13 6 5 13z"/><path d="M36 60L66 16M48 12q16-2 28 10"/>',
+  wheat:'<path d="M50 92V22"/><path d="M50 30c-9-2-13-8-13-16 9 2 13 8 13 16zM50 30c9-2 13-8 13-16-9 2-13 8-13 16zM50 48c-9-2-13-8-13-16 9 2 13 8 13 16zM50 48c9-2 13-8 13-16-9 2-13 8-13 16zM50 66c-9-2-13-8-13-16 9 2 13 8 13 16zM50 66c9-2 13-8 13-16-9 2-13 8-13 16z"/>',
+  scroll:'<path d="M26 12h36l12 12v62H26z"/><path d="M62 12v12h12M34 34h30M34 44h30M34 54h18"/><circle cx="62" cy="70" r="9" class="f"/><path d="M57 78l-4 14 9-5 9 5-4-14"/>',
+  ship:'<path d="M14 64h72l-10 16H24z"/><path d="M50 64V12"/><path d="M50 16l24 42H50zM50 24L30 58h20"/><path d="M8 90q10-6 21 0t21 0 21 0 21 0"/>',
+  coins:'<ellipse cx="38" cy="44" rx="20" ry="7"/><path d="M18 44v32a20 7 0 0 0 40 0V44M18 55a20 7 0 0 0 40 0M18 66a20 7 0 0 0 40 0"/><circle cx="72" cy="66" r="17"/><circle cx="72" cy="66" r="10"/>'
+};
+function icon(name){
+  const p=ICONS[name];
+  return p?`<svg class="bht-ico" viewBox="0 0 100 100" aria-hidden="true" focusable="false">${p}</svg>`:'';
+}
+function journey(s){
+  const t=s.template||{},st=arr(t.stops).slice(0,6),n=Math.max(1,st.length);
+  const stop=(x,i)=>`<div class="st${x.key?' key':''}"><div class="ic">${icon(x.icon)||`<span class="no">${i+1}</span>`}</div>${x.step?`<div class="sp">${esc(x.step)}</div>`:''}<div class="nm">${esc(x.label)}</div>${x.text?`<p>${rich(x.text)}</p>`:''}</div>`;
+  const result=t.result?`<div class="bht-jy-res"><span class="tg">${esc(t.resultLabel||'The result')}</span><p>${rich(t.result)}</p></div>`:'';
+  return board('journey',themeOf(t,'dark'),pad(head(s)+grow(`<div class="bht-jy" style="--n:${n}">${st.map(stop).join('')}</div>`)+result+foot(s.footer),'tight'));
+}
+function causeFunnel(s){
+  const t=s.template||{},G=arr(t.groups).slice(0,3);
+  const rows=[];let at=0;
+  const labels=G.map(g=>{
+    const F=arr(g.factors).slice(0,Math.max(0,8-at)),from=at+1;
+    F.forEach(f=>{rows.push(f);at++;});
+    return F.length?`<div class="gl" style="grid-row:${from} / span ${F.length}"><b>${esc(g.label)}</b>${g.note?`<span>${rich(g.note)}</span>`:''}</div>`:'';
+  }).join('');
+  const N=Math.max(1,rows.length);
+  const fx=rows.map((f,i)=>`<div class="fx" style="grid-row:${i+1}"><div class="in"><span class="n">${i+1}</span>${icon(f.icon)}<div class="w"><b>${rich(f.text)}</b>${f.gloss?`<span>${rich(f.gloss)}</span>`:''}</div></div></div>`).join('');
+  const lines=`<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">${rows.map((_,i)=>{const y=((i+.5)/N*100).toFixed(2);return `<path d="M0 ${y} C55 ${y} 45 50 100 50"/>`;}).join('')}</svg>`;
+  const src=t.source?`<div class="bht-cfn-src">${esc(t.source)}</div>`:'';
+  const res=`<div class="bht-cfn-res">${t.resultLabel?`<span class="tg">${esc(t.resultLabel)}</span>`:''}<p>${rich(t.result)}</p>${t.resultNote?`<i>${rich(t.resultNote)}</i>`:''}</div>`;
+  return board('cause-funnel',themeOf(t,'dark'),pad(head(s)+grow(`${src}<div class="bht-cfn"><div class="bht-cfn-list" style="grid-template-rows:repeat(${N},minmax(0,1fr))">${labels}${fx}</div><div class="bht-cfn-lines">${lines}</div>${res}</div>`)+foot(s.footer),'tight'));
+}
+
 const KINDS={
   'focus-lens':focusLens,'causal-fork':causalFork,'convergence':convergence,
   'perspective-bands':perspectiveBands,'scale-ladder':scaleLadder,
@@ -956,7 +1007,9 @@ const KINDS={
   /* round 10 */
   'road-map':roadMap,'launch-pad':launchPad,
   /* round 11 */
-  'spectrum':spectrum
+  'spectrum':spectrum,
+  /* round 12 */
+  'journey':journey,'cause-funnel':causeFunnel
 };
 
 /* ── the Key Concept band ─────────────────────────────────────────────── */
@@ -1919,6 +1972,50 @@ a.bht-lp-mod:hover,a.bht-lp-mod:focus-visible{background:rgba(201,164,106,.16);o
 .bht-spx li{font-size:16u;line-height:1.25;color:var(--fg);padding-left:16u;position:relative;overflow-wrap:break-word}
 .bht-spx-note{font-size:17u;line-height:1.35;color:var(--sub);margin:8u 0 0;padding-top:8u;border-top:1u solid var(--rulec)}
 .bht-spx li:before{content:'';position:absolute;left:0;top:.5em;width:7u;height:7u;background:var(--acc)}
+/* round 12: shared line icons, journey, cause funnel */
+.bht-ico{display:block;width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round;overflow:visible}
+.bht-ico .f{fill:currentColor;stroke:none}
+.bht-ico .f.h{opacity:.28}
+.bht-ico .g{stroke-width:2;opacity:.45}
+.bht-jy{position:relative;display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));column-gap:40u;align-items:start;min-height:0}
+.bht-jy:before{content:'';position:absolute;left:-60u;right:-60u;top:66u;height:22u;transform:translateY(-50%);background:repeating-linear-gradient(90deg,var(--acc) 0 26u,transparent 26u 40u);opacity:.22;border-top:2u solid var(--acc);border-bottom:2u solid var(--acc)}
+.bht-jy .st{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;min-width:0}
+.bht-jy .ic{position:relative;z-index:1;width:132u;height:132u;border-radius:50%;background:#181b1c;border:3u solid var(--acc);color:var(--acc);padding:15u;display:grid;place-items:center;box-shadow:0 0 0 8u var(--bg)}
+.paper .bht-jy .ic{background:#fffdf7;border-color:#8c5a2b;color:#6b3e1f}
+.bht-jy .key .ic{background:#c9a46a;color:#101213}
+.bht-jy .ic .no{font:900 48u/1 'Cinzel',Georgia,serif}
+.bht-jy .st:not(:last-child):after{content:'';position:absolute;z-index:2;top:66u;right:calc(-1*(20u + 23u));width:46u;height:40u;transform:translateY(-50%);background:var(--acc);clip-path:polygon(0 28%,52% 28%,52% 0,100% 50%,52% 100%,52% 72%,0 72%)}
+.bht-jy .sp{margin-top:16u;font:800 14u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.bht-jy .nm{margin-top:6u;font:800 24u/1.15 'Cinzel',Georgia,serif;color:var(--head);overflow-wrap:break-word}
+.bht-jy .st p{margin-top:8u;font-size:19u;line-height:1.35;color:var(--fg);overflow-wrap:break-word}
+.bht-jy-res{display:flex;align-items:center;gap:22u;background:#c9a46a;color:#101213;border-radius:10u;padding:14u 26u}
+.paper .bht-jy-res{background:#1a1c1d;color:#f5f0e7}
+.bht-jy-res .tg{flex:none;font:800 13u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.2em;text-transform:uppercase;opacity:.8}
+.bht-jy-res p{font:800 25u/1.25 'Cinzel',Georgia,serif}
+.bht-jy-res b{color:inherit}
+.bht-cfn-src{font:800 13u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--acc);margin:0 0 8u 150u}
+.bht-cfn{flex:1 1 auto;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) 70u 250u;align-items:stretch}
+.bht-cfn-list{display:grid;grid-template-columns:150u minmax(0,1fr);min-height:0}
+.bht-cfn-list .gl{grid-column:1;display:flex;flex-direction:column;justify-content:center;gap:6u;padding:0 16u 0 0;margin:4u 14u 4u 0;border-right:3u solid var(--acc)}
+.bht-cfn-list .gl b{font:800 20u/1.15 'Cinzel',Georgia,serif;color:var(--head)}
+.bht-cfn-list .gl span{font-size:14u;line-height:1.3;color:var(--soft)}
+.bht-cfn-list .fx{grid-column:2;min-height:0;display:flex}
+.bht-cfn-list .in{flex:1;min-width:0;margin:3u 0;display:grid;grid-template-columns:34u 38u minmax(0,1fr);column-gap:14u;align-items:center;background:#181b1c;border:1u solid #2b3134;border-left:5u solid #c9a46a;border-radius:8u;padding:0 16u 0 12u}
+.paper .bht-cfn-list .in{background:#fffdf7;border:1u solid #ddd2be;border-left:5u solid #8c5a2b}
+.bht-cfn-list .n{font:900 26u/1 'Cinzel',Georgia,serif;color:var(--acc);text-align:center}
+.bht-cfn-list .bht-ico{width:38u;height:38u;color:var(--acc);stroke-width:5}
+.bht-cfn-list .w{display:flex;flex-direction:column;gap:2u;min-width:0}
+.bht-cfn-list .w b{font:700 18u/1.2 'Libre Baskerville',Georgia,serif;color:var(--head)}
+.bht-cfn-list .w span{font-size:15u;line-height:1.25;color:var(--soft)}
+.bht-cfn-lines svg{width:100%;height:100%;display:block}
+.bht-cfn-lines path{fill:none;stroke:var(--acc);stroke-width:2;opacity:.85;vector-effect:non-scaling-stroke}
+.bht-cfn-res{align-self:center;background:#c9a46a;color:#101213;border-radius:10u;padding:24u 24u 26u;display:flex;flex-direction:column;gap:12u}
+.paper .bht-cfn-res{background:#1a1c1d;color:#f5f0e7}
+.bht-cfn-res .tg{font:800 13u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.2em;text-transform:uppercase;opacity:.8}
+.bht-cfn-res p{font:800 22u/1.25 'Cinzel',Georgia,serif}
+.bht-cfn-res b{color:inherit}
+.bht-cfn-res i{font-size:16u;line-height:1.35;border-top:1u solid rgba(16,18,19,.3);padding-top:10u}
+.paper .bht-cfn-res i{border-top-color:rgba(245,240,231,.3)}
 `.replace(/(-?)(\d+(?:\.\d+)?)u\b/g,'calc($1$2*var(--u))')
  /* The sign goes inside calc(): -7u used to become -calc(7*var(--u)), which
     is invalid CSS, so the browser dropped the whole declaration. That is how

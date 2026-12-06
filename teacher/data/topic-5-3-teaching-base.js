@@ -50,6 +50,11 @@
  * one learning objective (D): the Key Concept band on the two-kinds slide
  * carries it, and the synthesis slide answers it. The synthesis slide
  * (close-retell) stays, after the retelling slide and before Work Time.
+ *
+ * 2026-12-06 (Jeff): slide 6 is his drawing of the putting-out system rebuilt
+ * as a template slide (kind 'journey'), and slide 7 is a chart of the CED's
+ * seven factors in its own words and order (kind 'cause-funnel'). Both were
+ * new template kinds that day. No story beat changed; slide count stays 22.
  */
 window.BEHISTORICAL_TEACHING = {
   meta: {
@@ -346,16 +351,19 @@ window.BEHISTORICAL_TEACHING = {
       }
     },
     {
-      phase: 'before', kind: 'story-steps', eyebrow: 'I · Before Factories · 1750',
+      phase: 'before', kind: 'journey', eyebrow: 'I · Before Factories · 1750 · The Putting-Out System',
       title: 'The work came to people\'s homes.',
       footer: 'Power came from muscles, horses, wind and water wheels.',
       template: {
-        steps: [
-          { label: 'Brings', text: 'A merchant brings raw wool or cotton to families in the countryside.' },
-          { label: 'At home', text: 'The family spins it and weaves it, on its own wheel and loom.' },
-          { label: 'Collects', text: 'The merchant collects the cloth and pays for each piece.' },
-          { label: 'The result', key: true, text: 'Making cloth is spread across many homes.' }
-        ]
+        stops: [
+          { icon: 'cart', step: '1 · Brings', label: 'Raw cotton', text: 'A merchant brings raw cotton or wool out to families in the countryside.' },
+          { icon: 'wheel', step: '2 · Spins', label: 'Spinners\' cottages', text: 'At home, on their own wheels, they spin it into thread.' },
+          { icon: 'loom', step: '3 · Weaves', label: 'Weavers\' cottages', text: 'At home, on their own looms, weavers turn the thread into cloth.' },
+          { icon: 'cloth', step: '4 · Collects', label: 'Finished cloth', text: 'The merchant collects the cloth and pays for each piece.' },
+          { icon: 'town', step: '5 · Sells', label: 'Town', text: 'The merchant sells the cloth in town.' }
+        ],
+        resultLabel: 'The result',
+        result: 'Making cloth is spread across **many homes**.'
       },
       notes: {
         minutes: 2,
@@ -368,6 +376,8 @@ window.BEHISTORICAL_TEACHING = {
           'India: one line only (5.4)'
         ],
         land: [
+          'Jeff\'s drawing of the putting-out system (a cart of cotton, spinners\' cottages, weavers\' cottages, a cart of finished cloth, the road to town), rebuilt on 2026-12-06 as a template slide in the deck\'s style (kind \'journey\'), his request. The stops follow the drawing; the words are the slide\'s earlier four steps, split to match.',
+          'The drawing puts spinning and weaving in different cottages to show the two steps. In many homes the same family did both: women and children usually spun, and men usually wove. Spinning was the slow step, so it took several spinners to keep one weaver supplied with thread. Say so if a student asks why there are more spinners\' cottages.',
           'The putting-out (domestic) system. Britannica: merchants gave materials to rural workers, usually at home; "finished products were returned to the employers for payment on a piecework or wage basis." Workers typically owned their own wheels and looms.',
           'This is the "before" that makes KC-5.1.I.C\'s change visible: the factory "concentrated production in a single location." Under putting-out, production was spread across many cottages.',
           'Power (the footer): Gregory Clark (UC Davis), "The only sources were animals, water-wheels, and wind-mills." Heat came from wood and, in Britain, more and more from coal (slide 8).',
@@ -379,16 +389,27 @@ window.BEHISTORICAL_TEACHING = {
       }
     },
     {
-      phase: 'kinds', kind: 'branch-tree', eyebrow: 'I · Before Factories · The Causes',
+      phase: 'kinds', kind: 'cause-funnel', eyebrow: 'I · Before Factories · The Causes',
       kc: 'Unit 5: Learning Objective D', title: 'Seven causes, two kinds.',
-      footer: 'Sort every cause today into one of these two branches.',
+      footer: 'Sort every cause today into one of these two kinds.',
       template: {
-        claimLabel: 'The College Board lists',
-        claim: '**Seven factors** behind industrial production',
-        branches: [
-          { label: 'What nature gave', note: 'In Britain\'s ground and water', items: ['Rivers, coast, canals', 'Coal, iron, too little timber'] },
-          { label: 'What people built', note: 'On top of what nature gave', items: ['Towns and better farming', 'Property laws', 'Foreign resources and capital'] }
-        ]
+        source: 'The College Board\'s seven factors · KC-5.1.I.A',
+        groups: [
+          { label: 'What nature gave', note: 'In Britain\'s ground and water', factors: [
+            { icon: 'water', text: 'Proximity to waterways; access to rivers and canals', gloss: 'Coast and rivers moved heavy goods cheaply and turned water wheels.' },
+            { icon: 'coal', text: 'Geographical distribution of coal, iron, and timber', gloss: 'Coal and iron lay close together; too little wood pushed Britain to coal.' }
+          ] },
+          { label: 'What people built', note: 'On top of what nature gave', factors: [
+            { icon: 'town', text: 'Urbanization', gloss: 'Growing towns put workers and buyers in one place.' },
+            { icon: 'wheat', text: 'Improved agricultural productivity', gloss: 'Better farming grew more food with fewer farmers.' },
+            { icon: 'scroll', text: 'Legal protection of private property', gloss: 'Laws and patents protected what people owned and invented.' },
+            { icon: 'ship', text: 'Access to foreign resources', gloss: 'Cotton grown by enslaved people on plantations abroad.' },
+            { icon: 'coins', text: 'Accumulation of capital', gloss: 'Money made in trade, ready to risk on mills and machines.' }
+          ] }
+        ],
+        resultLabel: 'Together',
+        result: 'Industrial production grew, and the **Industrial Revolution** began in **Britain**.',
+        resultNote: 'No one factor did it alone.'
       },
       notes: {
         minutes: 1,
@@ -400,9 +421,10 @@ window.BEHISTORICAL_TEACHING = {
           'Canals are both'
         ],
         land: [
+          'Rebuilt on 2026-12-06 as a chart, Jeff\'s request, from the CED page for this topic (kind \'cause-funnel\'). Each bold line is the CED\'s own wording, in the CED\'s order; the small line under it is the deck\'s plain-English gloss, taken from the story. Slides 8 to 12 teach each factor; this slide only names all seven and sorts them.',
           'Learning objective D asks how environmental factors contributed. KC-5.1.I.A lists seven: "Proximity to waterways; access to rivers and canals ▪ Geographical distribution of coal, iron, and timber ▪ Urbanization ▪ Improved agricultural productivity ▪ Legal protection of private property ▪ Access to foreign resources ▪ Accumulation of capital."',
           'The sort into two kinds is a teaching device, not the CED\'s. It is how the deck answers "environmental": two of the seven are the environment itself; the other five are what people built, and canals are both (nature\'s water, improved by people). Say so when a student asks.',
-          'Better farming is people working with the environment: it sits in the people branch because the change was in how people farmed.'
+          'Better farming is people working with the environment: it sits with what people built because the change was in how people farmed.'
         ],
         ask: 'Canals: nature or people?',
         listenFor: 'Both: the water is nature\'s, the canal is dug by people. Good: the factors overlap.',
