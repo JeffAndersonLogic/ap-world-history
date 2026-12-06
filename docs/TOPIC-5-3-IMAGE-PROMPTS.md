@@ -3,7 +3,7 @@
 **Written 2026-12-06 at Jeff's request**, from the approved story (`docs/TOPIC-5-3-STORY-DRAFT.md`)
 and the claim ledger, in the style of the Topic 4.1 pictures he likes best (`Volta do Mar`,
 `Fighting the Wind Home`): a high, wide, drone-like view, one small human subject inside a huge
-real landscape, soft natural daylight, documentary realism. Five prompts, each for a slide that
+real landscape, soft natural daylight, documentary realism. Six prompts (the sixth added later the same day), each for a slide that
 has no picture today. Jeff runs them in his image generator and uploads the results to
 `assets/images/topics/5-3/`; the **presentation-images** skill then checks each picture against
 its "check before use" list before anything is wired into the deck.
@@ -90,6 +90,52 @@ five storeys of gritstone, not brick; candlelit windows (the mill ran shifts int
 Joseph Wright's painting of about 1782 shows); workers mostly women and children; the walled
 yard and gate are right (the mill turned its plain back to the road).
 
+## 6. Coal, Water, and One Roof: Cromford, about 1795 (slide 19, the retelling slide)
+
+**Added 2026-12-06 at Jeff's request:** one premium hero image for the retelling slide, showing the
+factory system and what it did to economic and social life, inside this topic's limits. Slide 19
+retells the whole topic as an equation (coal and iron, water, food and towns, laws, cotton and money
+= the factory, one place, one job each), so this picture puts those factors in one real place at one
+real moment. The Cromford Canal opened in 1794 and ends at a wharf across the lane from Arkwright's
+mill, so coal by water, cotton from abroad, the mill, its workers' houses and the owner's new wealth
+can all honestly share one frame.
+
+**Stays inside 5.3:** the factory's two changes (one place, one job each) and the hours set by the
+mill. Slums, disease, strikes and reform laws are Topic 5.9 and stay out.
+
+**Paste-ready prompt:**
+
+> Ultra high resolution photorealistic cinematic historical reconstruction, 16:9 landscape, premium documentary film still, extreme fine detail. A high, wide aerial view, as if from a drone about 120 meters up, looking along the narrow Derwent valley at Cromford, Derbyshire, England, at first light on a cold winter morning about 1795. At the center stands Richard Arkwright's cotton mill: a tall, plain, rectangular building five storeys high, of coursed brown-gray gritstone, with long rows of small identical windows, every one glowing warm amber with candlelight, and a stone-slab roof, inside a high stone-walled yard with one gate. Beside it a large wooden overshot water wheel turns, fed by a raised wooden channel, and mist rises off the dark river. In the foreground, at the end of a straight, still canal, a stone wharf and a plain stone warehouse: two long, narrow, unpainted wooden canal boats heaped with black coal are being unloaded by men with shovels and baskets, and the towing horse stands steaming in the cold. On the lane between the wharf and the mill, a horse-drawn wagon piled with burlap-wrapped bales of raw cotton waits at the gate, and another wagon leaves with bundles of spun yarn. Streaming toward the mill gate from every direction, small in the frame, a crowd of workers all arriving at the same hour: mostly women in shawls, linen caps and aprons, and many children as young as seven, some barefoot, some in wooden clogs, a few men with lanterns; at the gate an overseer holds up a hand bell. To the right, a terrace of three-storey stone workers' houses with long rows of windows on the top floor, their chimneys sending up thin coal smoke, and beyond them a growing village. High on the wooded hill across the river, catching the first pink sunlight, stands the owner's new mansion, a pale stone house with battlements, looking down on the mill. Steep wooded limestone cliffs frame the valley. Deep blue hour sky lightening to pale gold over the hills. Lighting: cold blue dawn ambience, warm amber window glow, soft volumetric mist, long gentle shadows. Color grade: muted naturalistic tones, deep teal shadows, amber and old-gold highlights, fine film grain. Lens: 35mm equivalent, deep focus, sharp throughout. Composition: the mill dead center on the lower third line; the upper third mostly calm sky and hilltops, kept clear of busy detail so a title can sit over it. Mood: the morning a whole valley started keeping the mill's time. No text, no captions, no watermark, no logos.
+
+**Negative prompt (paste where the tool allows):**
+
+> tall industrial smokestack, factory chimney, steam engine, steam locomotive, railway, iron bridge, iron or steel aqueduct, gas lamps, electric light, red-brick Victorian factory, slums, painted narrowboats with roses and castles, top hats, Victorian bonnets, modern clothing, cars, roads with markings, power lines, snow-covered fantasy scene, oversaturated colors, HDR halos, readable text, signs, letters, logos, watermark, distorted hands, extra limbs, duplicated people.
+
+**Check before use:**
+
+- **No tall chimney and no steam engine.** The Cromford mills ran on water, and "the steam engine
+  started it" is one of the three myths slide 19's notes correct.
+- **The mill is gritstone and five storeys,** with candlelit windows, not a brick Victorian mill with
+  gas light.
+- **The canal boats are plain and unpainted,** pulled by a horse; the painted narrowboat style is
+  later.
+- **Workers are mostly women and children,** as at Cromford; a picture of only men is wrong.
+- **The mansion is on the far hill, small,** not the focus. It is Willersley Castle, built for
+  Arkwright from about 1789; he died in 1792 and his son lived there. In the notes it can carry one
+  line about who the new wealth went to, without starting Topic 5.9 early.
+- **The hand bell at the gate is a reconstruction device** for the mill setting the hours (slide 18's
+  "Hours" row), not a documented Cromford object. Do not tell students it is.
+- **Read the details at full size:** generators often add a smokestack, a railway line or modern
+  windows in the background village.
+
+**Where it goes:** slide 19's equation template has no picture slot. Either it becomes a dimmed
+full-screen background behind the equation (a small template change), or it gets its own full-screen
+slide (frame-subtitle) just before slide 19, with the line "Coal, water, and one roof." Jeff chooses.
+
+Facts checked 2026-12-06: the Cromford Canal opened in 1794 and its northern terminus, Cromford
+Wharf, stands on Mill Lane opposite Arkwright's mill (Cromford Wharf and Cromford Canal, Wikipedia;
+Derwent Valley Mills, "The Cromford Canal").
+
 ---
 
 ## Where each picture goes in the deck
@@ -101,6 +147,7 @@ yard and gate are right (the mill turned its plain back to the road).
 | 3 | 9, Water moved coal (or 12, the canal) | Water, improved by people | A story-scene picture |
 | 4 | 10, Food, then people, then towns | Better farming | A picture beside the stairs |
 | 5 | 15, One place | The factory | The case file's picture, since no period picture of Cromford could be sourced |
+| 6 | 19, the retelling slide | Coal, water and one roof, together | A dimmed background behind the equation, or its own slide just before it |
 
 Facts checked for these prompts on 2026-12-06: Cromford's first mill was five storeys of coursed
 gritstone, built 1771, with an overshot wheel (Derbyshire Historic Environment Record MDR3068;
