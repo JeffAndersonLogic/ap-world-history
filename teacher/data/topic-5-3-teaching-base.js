@@ -363,7 +363,8 @@ window.BEHISTORICAL_TEACHING = {
           { icon: 'town', step: '5 · Sells', label: 'Town', text: 'The merchant sells the cloth in town.' }
         ],
         resultLabel: 'The result',
-        result: 'Making cloth is spread across **many homes**.'
+        result: 'Making cloth is spread across **many homes**.',
+        animate: true
       },
       notes: {
         minutes: 2,
@@ -373,10 +374,12 @@ window.BEHISTORICAL_TEACHING = {
           'The merchant paid for each piece',
           'Power: muscles, horses, wind, water wheels',
           'The "before" for the factory\'s change',
-          'India: one line only (5.4)'
+          'India: one line only (5.4)',
+          'The slide builds itself; step back and forward to replay'
         ],
         land: [
           'Jeff\'s drawing of the putting-out system (a cart of cotton, spinners\' cottages, weavers\' cottages, a cart of finished cloth, the road to town), rebuilt on 2026-12-06 as a template slide in the deck\'s style (kind \'journey\'), his request. The stops follow the drawing; the words are the slide\'s earlier four steps, split to match.',
+          'The slide animates (Jeff, same day): it builds itself in about seven seconds, a merchant\'s cart rolling down the road and each stop appearing as the cart reaches it, then the result. Let it run once in silence, then teach it. To replay, step back one slide and forward again. Afterward the spinning wheel and the loom keep moving slowly.',
           'The drawing puts spinning and weaving in different cottages to show the two steps. In many homes the same family did both: women and children usually spun, and men usually wove. Spinning was the slow step, so it took several spinners to keep one weaver supplied with thread. Say so if a student asks why there are more spinners\' cottages.',
           'The putting-out (domestic) system. Britannica: merchants gave materials to rural workers, usually at home; "finished products were returned to the employers for payment on a piecework or wage basis." Workers typically owned their own wheels and looms.',
           'This is the "before" that makes KC-5.1.I.C\'s change visible: the factory "concentrated production in a single location." Under putting-out, production was spread across many cottages.',

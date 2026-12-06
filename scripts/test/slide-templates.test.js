@@ -72,6 +72,18 @@ check('every design-pixel size in the stylesheet is converted', stray.length ===
 const neg = badNegatives(T.css);
 check('every negative design-pixel size is valid CSS', neg.length === 0, `${neg.length} invalid`);
 
+/* Motion (round 12, 2026-12-06). The template stylesheet is scoped by a step
+   that prefixes every block with .bht-slide, which turns a keyframe's "from"
+   into ".bht-slide from": the animation silently never plays, and the slide
+   simply appears whole. That happened to the journey build on its first
+   try. So keyframes live only in the motion stylesheet, which is scoped by
+   hand, and no keyframe there may carry a selector. */
+const mangledKeyframes = css => (css.match(/@keyframes[^{]*\{[^@]*?\.bht-slide\s+(from|to|\d+%)/g) || []);
+const keyframesIn = css => (css.match(/@keyframes/g) || []);
+check('the scoped stylesheet holds no keyframes (its scoping would break them)', keyframesIn(T.css).length === 0, `${keyframesIn(T.css).length} found`);
+check('the motion stylesheet has keyframes, none of them scoped', keyframesIn(T.motionCss || '').length > 0 && mangledKeyframes(T.motionCss).length === 0);
+check('every design-pixel size in the motion stylesheet is converted', unconverted(T.motionCss || '').length === 0 && badNegatives(T.motionCss || '').length === 0);
+
 /* Examples: both directions. */
 const sandbox = { window: {}, encodeURIComponent };
 vm.createContext(sandbox);
@@ -142,6 +154,8 @@ check('control: an old AI label is caught', !aiLabelled('<span>Illustration (AI-
 check('control: an unconverted size is caught', unconverted('.x{padding:12u}').length === 1);
 check('control: an invalid negative size is caught', badNegatives('.x{left:-calc(8*var(--u))}').length === 1 && badNegatives('.x{left:calc(-8*var(--u))}').length === 0);
 check('control: a leak is caught', leaks('<b>undefined</b>').length === 1);
+check('control: a scoped keyframe is caught', mangledKeyframes('@keyframes k{.bht-slide from{opacity:0}.bht-slide to{opacity:1}}').length === 1 && mangledKeyframes('@keyframes k{from{opacity:0}to{opacity:1}}').length === 0);
+check('control: keyframes in the scoped stylesheet are caught', keyframesIn(T.css + '@keyframes k{to{opacity:1}}').length === 1);
 
 console.log(failed ? `\n${failed} slide template check(s) failed.\n` : '\nSlide templates: all checks passed.\n');
 process.exit(failed ? 1 : 0);

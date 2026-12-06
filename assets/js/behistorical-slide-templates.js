@@ -929,12 +929,20 @@ function spectrum(s){
    in up to three named groups, every one joined by a line to the result on
    the right. Icons are drawn here, in the deck's line style, so no picture
    file is needed and nothing can fail to load. Name one with `icon`; an
-   unknown name draws the stop's number instead. */
+   unknown name draws the stop's number instead.
+
+   A journey with `animate: true` builds itself each time the slide is drawn
+   (Jeff, 2026-12-06): the road draws in, a cart rolls along it, each stop
+   appears as the cart reaches it and its arrow follows, then the result
+   band. About 1.1 seconds a stop. Afterwards the spinning wheel turns and
+   the loom's shuttle moves, slowly. Every renderer redraws a slide on
+   arrival, so stepping back and forward replays it. CSS only, no script,
+   and a viewer who asks for reduced motion sees the finished slide. */
 const ICONS={
-  cart:'<path class="g" d="M6 90h88"/><path d="M12 52h62v12H12z"/><circle cx="34" cy="74" r="15"/><path d="M34 59v30M19 74h30M23.4 63.4l21.2 21.2M44.6 63.4L23.4 84.6"/><path d="M74 58l20 7"/><path d="M16 52V35a4 4 0 0 1 4-4h14a4 4 0 0 1 4 4v17M42 52V29a4 4 0 0 1 4-4h16a4 4 0 0 1 4 4v23M16 42h22M42 38h24"/>',
-  cloth:'<path class="g" d="M6 90h88"/><path d="M12 52h62v12H12z"/><circle cx="34" cy="74" r="15"/><path d="M34 59v30M19 74h30M23.4 63.4l21.2 21.2M44.6 63.4L23.4 84.6"/><path d="M74 58l20 7"/><rect x="16" y="40" width="54" height="12" rx="6"/><rect x="22" y="28" width="42" height="12" rx="6"/><path d="M58 40v12M54 28v12"/>',
-  wheel:'<path class="g" d="M6 90h88"/><circle cx="60" cy="40" r="24"/><circle cx="60" cy="40" r="4" class="f"/><path d="M60 16v48M36 40h48M43 23l34 34M77 23L43 57"/><path d="M60 64l-6 26M60 64l8 26M16 70h48M20 70v20M22 70V54M14 54h16"/><path d="M38 22L22 54M41 62L24 58"/>',
-  loom:'<path class="g" d="M6 90h88"/><path d="M16 90V20M84 90V20M10 20h80M16 36h68M16 72h68"/><path d="M28 36v36M36 36v36M44 36v36M52 36v36M60 36v36M68 36v36"/><rect x="24" y="58" width="52" height="14" class="f h"/><path d="M34 50h32l6 3-6 3H34l-6-3z"/>',
+  cart:'<path class="g" d="M6 90h88"/><path d="M12 52h62v12H12z"/><g class="spin"><circle cx="34" cy="74" r="15"/><path d="M34 59v30M19 74h30M23.4 63.4l21.2 21.2M44.6 63.4L23.4 84.6"/></g><path d="M74 58l20 7"/><path d="M16 52V35a4 4 0 0 1 4-4h14a4 4 0 0 1 4 4v17M42 52V29a4 4 0 0 1 4-4h16a4 4 0 0 1 4 4v23M16 42h22M42 38h24"/>',
+  cloth:'<path class="g" d="M6 90h88"/><path d="M12 52h62v12H12z"/><g class="spin"><circle cx="34" cy="74" r="15"/><path d="M34 59v30M19 74h30M23.4 63.4l21.2 21.2M44.6 63.4L23.4 84.6"/></g><path d="M74 58l20 7"/><rect x="16" y="40" width="54" height="12" rx="6"/><rect x="22" y="28" width="42" height="12" rx="6"/><path d="M58 40v12M54 28v12"/>',
+  wheel:'<path class="g" d="M6 90h88"/><g class="spin"><circle cx="60" cy="40" r="24"/><circle cx="60" cy="40" r="4" class="f"/><path d="M60 16v48M36 40h48M43 23l34 34M77 23L43 57"/></g><path d="M60 64l-6 26M60 64l8 26M16 70h48M20 70v20M22 70V54M14 54h16"/><path d="M38 22L22 54M41 62L24 58"/>',
+  loom:'<path class="g" d="M6 90h88"/><path d="M16 90V20M84 90V20M10 20h80M16 36h68M16 72h68"/><path d="M28 36v36M36 36v36M44 36v36M52 36v36M60 36v36M68 36v36"/><rect x="24" y="58" width="52" height="14" class="f h"/><path class="shuttle" d="M34 50h32l6 3-6 3H34l-6-3z"/>',
   cottage:'<path class="g" d="M6 90h88"/><path d="M16 50L50 22l34 28"/><path d="M22 45v45h56V45"/><path d="M44 90V72a6 6 0 0 1 12 0v18"/><rect x="29" y="58" width="9" height="9"/><rect x="62" y="58" width="9" height="9"/><path d="M66 34V20h8v20"/>',
   town:'<path class="g" d="M6 90h88"/><path d="M12 90V58l8-18 8 18v32M28 90V64h14v26M42 90V54l9-8 9 8v36"/><path d="M80 90V36"/><path d="M64 40h24l6 7-6 7H64z"/>',
   water:'<path d="M8 50q10-8 21 0t21 0 21 0 21 0M8 66q10-8 21 0t21 0 21 0 21 0M8 82q10-8 21 0t21 0 21 0 21 0"/><path d="M30 38h40l-6 8H36z"/><path d="M50 38V14l14 18H50"/>',
@@ -950,9 +958,10 @@ function icon(name){
 }
 function journey(s){
   const t=s.template||{},st=arr(t.stops).slice(0,6),n=Math.max(1,st.length);
-  const stop=(x,i)=>`<div class="st${x.key?' key':''}"><div class="ic">${icon(x.icon)||`<span class="no">${i+1}</span>`}</div>${x.step?`<div class="sp">${esc(x.step)}</div>`:''}<div class="nm">${esc(x.label)}</div>${x.text?`<p>${rich(x.text)}</p>`:''}</div>`;
-  const result=t.result?`<div class="bht-jy-res"><span class="tg">${esc(t.resultLabel||'The result')}</span><p>${rich(t.result)}</p></div>`:'';
-  return board('journey',themeOf(t,'dark'),pad(head(s)+grow(`<div class="bht-jy" style="--n:${n}">${st.map(stop).join('')}</div>`)+result+foot(s.footer),'tight'));
+  const an=t.animate&&n>1?' anim':'';
+  const stop=(x,i)=>`<div class="st${x.key?' key':''}" style="--i:${i}"><div class="ic">${icon(x.icon)||`<span class="no">${i+1}</span>`}</div>${x.step?`<div class="sp">${esc(x.step)}</div>`:''}<div class="nm">${esc(x.label)}</div>${x.text?`<p>${rich(x.text)}</p>`:''}</div>`;
+  const result=t.result?`<div class="bht-jy-res${an}" style="--n:${n}"><span class="tg">${esc(t.resultLabel||'The result')}</span><p>${rich(t.result)}</p></div>`:'';
+  return board('journey',themeOf(t,'dark'),pad(head(s)+grow(`<div class="bht-jy${an}" style="--n:${n}">${an?`<div class="trav" aria-hidden="true">${icon('cart')}</div>`:''}${st.map(stop).join('')}</div>`)+result+foot(s.footer),'tight'));
 }
 function causeFunnel(s){
   const t=s.template||{},G=arr(t.groups).slice(0,3);
@@ -2029,6 +2038,34 @@ a.bht-lp-mod:hover,a.bht-lp-mod:focus-visible{background:rgba(201,164,106,.16);o
  .replace(/([^{}]+)\{/g,(m,sel)=>sel.split(',').map(x=>{const t=x.trim();return t.startsWith('.bht-slide')?t:'.bht-slide '+t;}).join(',')+'{');
 
 
+
+/* Round 12's motion: the journey builds itself (animate: true). Kept out of
+   CSS above because that string's scoping step prefixes every block with
+   .bht-slide, which would turn a keyframe's "from" into ".bht-slide from" and
+   silently stop the animation. Selectors here are scoped by hand; keyframes
+   stay bare. */
+const MOTION_CSS=`
+.bht-slide .bht-jy.anim:before{animation:bhtJyRoad .9s ease-out both}
+.bht-slide .bht-jy.anim .ic{z-index:2;animation:bhtJyPop .6s cubic-bezier(.2,.9,.3,1.3) both;animation-delay:calc(.6s + var(--i)*1.1s)}
+.bht-slide .bht-jy.anim .sp,.bht-slide .bht-jy.anim .nm{animation:bhtJyUp .5s ease-out both;animation-delay:calc(.85s + var(--i)*1.1s)}
+.bht-slide .bht-jy.anim .st p{animation:bhtJyUp .5s ease-out both;animation-delay:calc(1s + var(--i)*1.1s)}
+.bht-slide .bht-jy.anim .st:not(:last-child):after{z-index:3;animation:bhtJyArrow .4s ease-out both;animation-delay:calc(1.5s + var(--i)*1.1s)}
+.bht-slide .bht-jy.anim .trav{position:absolute;z-index:1;top:66u;width:62u;height:62u;margin:-44u 0 0 -31u;color:var(--acc);pointer-events:none;animation:bhtJyTrav calc((var(--n) - 1)*1.1s) linear .6s both}
+.bht-slide .bht-jy.anim .trav .spin{animation:bhtJySpin 1.1s linear infinite}
+.bht-slide .bht-jy.anim .ic .spin{animation:bhtJySpin 9s linear infinite;animation-delay:calc(1.2s + var(--i)*1.1s)}
+.bht-slide .bht-jy.anim .ic .shuttle{animation:bhtJyShuttle 1.8s ease-in-out infinite alternate;animation-delay:calc(1.2s + var(--i)*1.1s)}
+.bht-slide .bht-ico .spin{transform-box:fill-box;transform-origin:center}
+.bht-slide .bht-jy-res.anim{animation:bhtJyUp .6s ease-out both;animation-delay:calc(.6s + var(--n)*1.1s)}
+@keyframes bhtJyRoad{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes bhtJyPop{from{opacity:0;transform:scale(.55)}to{opacity:1;transform:none}}
+@keyframes bhtJyUp{from{opacity:0;filter:blur(3px)}to{opacity:1;filter:none}}
+@keyframes bhtJyArrow{from{opacity:0;translate:-18u 0}to{opacity:1;translate:0 0}}
+@keyframes bhtJyTrav{0%{opacity:0;left:calc(100%/(2*var(--n)))}8%{opacity:1}92%{opacity:1}100%{opacity:0;left:calc(100% - 100%/(2*var(--n)))}}
+@keyframes bhtJySpin{to{transform:rotate(360deg)}}
+@keyframes bhtJyShuttle{from{transform:translateX(-9px)}to{transform:translateX(9px)}}
+@media (prefers-reduced-motion:reduce){.bht-slide .bht-jy.anim:before,.bht-slide .bht-jy.anim *,.bht-slide .bht-jy.anim .st:after,.bht-slide .bht-jy-res.anim{animation:none!important}.bht-slide .bht-jy.anim .trav{display:none}}
+`.replace(/(-?)(\d+(?:\.\d+)?)u\b/g,'calc($1$2*var(--u))');
+
 /* The band's own styles. Not scoped under .bht-slide: the band wraps every
    kind of slide, template or not. Sizes are design pixels on the 1280x720
    board, like the templates'. The look follows the Essential Question strip:
@@ -2049,7 +2086,7 @@ function installCss(){
   if(typeof document==='undefined'||document.getElementById('behistorical-slide-templates'))return;
   const el=document.createElement('style');
   el.id='behistorical-slide-templates';
-  el.textContent=CSS+KC_CSS;
+  el.textContent=CSS+KC_CSS+MOTION_CSS;
   (document.head||document.documentElement).appendChild(el);
 }
 
@@ -2057,6 +2094,7 @@ const api={
   LABEL,
   css:CSS,
   kcCss:KC_CSS,
+  motionCss:MOTION_CSS,
   withKeyConcept,
   keyConcept,
   kinds:Object.keys(KINDS),
