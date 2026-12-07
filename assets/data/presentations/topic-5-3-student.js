@@ -135,7 +135,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       }
     },
     {
-      "kind": "cause-funnel",
+      "kind": "cause-cards",
       "eyebrow": "I · Before Factories · The Causes",
       "title": "Seven causes, two kinds.",
       "footer": "Sort every cause today into one of these two kinds.",
@@ -149,13 +149,11 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "factors": [
               {
                 "icon": "water",
-                "text": "Proximity to waterways; access to rivers and canals",
-                "gloss": "Coast and rivers moved heavy goods cheaply and turned water wheels."
+                "text": "Proximity to waterways; access to rivers and canals"
               },
               {
                 "icon": "coal",
-                "text": "Geographical distribution of coal, iron, and timber",
-                "gloss": "Coal and iron lay close together; too little wood pushed Britain to coal."
+                "text": "Geographical distribution of coal, iron, and timber"
               }
             ]
           },
@@ -165,28 +163,23 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "factors": [
               {
                 "icon": "town",
-                "text": "Urbanization",
-                "gloss": "Growing towns put workers and buyers in one place."
+                "text": "Urbanization"
               },
               {
                 "icon": "wheat",
-                "text": "Improved agricultural productivity",
-                "gloss": "Better farming grew more food with fewer farmers."
+                "text": "Improved agricultural productivity"
               },
               {
                 "icon": "scroll",
-                "text": "Legal protection of private property",
-                "gloss": "Laws and patents protected what people owned and invented."
+                "text": "Legal protection of private property"
               },
               {
                 "icon": "ship",
-                "text": "Access to foreign resources",
-                "gloss": "Cotton grown by enslaved people on plantations abroad."
+                "text": "Access to foreign resources"
               },
               {
                 "icon": "coins",
-                "text": "Accumulation of capital",
-                "gloss": "Money made in trade, ready to risk on mills and machines."
+                "text": "Accumulation of capital"
               }
             ]
           }

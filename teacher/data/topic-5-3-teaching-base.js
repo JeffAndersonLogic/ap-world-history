@@ -55,6 +55,9 @@
  * as a template slide (kind 'journey'), and slide 7 is a chart of the CED's
  * seven factors in its own words and order (kind 'cause-funnel'). Both were
  * new template kinds that day. No story beat changed; slide count stays 22.
+ * 2026-12-07 (Jeff): slide 7 changed from the cause funnel to kind
+ * 'cause-cards', same data, so the back row can read the seven causes; the
+ * glosses moved into its notes.
  * Later that day Jeff's full-screen picture for the retelling became slide 19
  * (phase 'valley', an AI reconstruction from prompt 6 of
  * docs/TOPIC-5-3-IMAGE-PROMPTS.md), so the retelling is 20 and the deck has
@@ -401,22 +404,22 @@ window.BEHISTORICAL_TEACHING = {
       }
     },
     {
-      phase: 'kinds', kind: 'cause-funnel', eyebrow: 'I · Before Factories · The Causes',
+      phase: 'kinds', kind: 'cause-cards', eyebrow: 'I · Before Factories · The Causes',
       kc: 'Unit 5: Learning Objective D', title: 'Seven causes, two kinds.',
       footer: 'Sort every cause today into one of these two kinds.',
       template: {
         source: 'The College Board\'s seven factors · KC-5.1.I.A',
         groups: [
           { label: 'What nature gave', note: 'In Britain\'s ground and water', factors: [
-            { icon: 'water', text: 'Proximity to waterways; access to rivers and canals', gloss: 'Coast and rivers moved heavy goods cheaply and turned water wheels.' },
-            { icon: 'coal', text: 'Geographical distribution of coal, iron, and timber', gloss: 'Coal and iron lay close together; too little wood pushed Britain to coal.' }
+            { icon: 'water', text: 'Proximity to waterways; access to rivers and canals' },
+            { icon: 'coal', text: 'Geographical distribution of coal, iron, and timber' }
           ] },
           { label: 'What people built', note: 'On top of what nature gave', factors: [
-            { icon: 'town', text: 'Urbanization', gloss: 'Growing towns put workers and buyers in one place.' },
-            { icon: 'wheat', text: 'Improved agricultural productivity', gloss: 'Better farming grew more food with fewer farmers.' },
-            { icon: 'scroll', text: 'Legal protection of private property', gloss: 'Laws and patents protected what people owned and invented.' },
-            { icon: 'ship', text: 'Access to foreign resources', gloss: 'Cotton grown by enslaved people on plantations abroad.' },
-            { icon: 'coins', text: 'Accumulation of capital', gloss: 'Money made in trade, ready to risk on mills and machines.' }
+            { icon: 'town', text: 'Urbanization' },
+            { icon: 'wheat', text: 'Improved agricultural productivity' },
+            { icon: 'scroll', text: 'Legal protection of private property' },
+            { icon: 'ship', text: 'Access to foreign resources' },
+            { icon: 'coins', text: 'Accumulation of capital' }
           ] }
         ],
         resultLabel: 'Together',
@@ -433,7 +436,8 @@ window.BEHISTORICAL_TEACHING = {
           'Canals are both'
         ],
         land: [
-          'Rebuilt on 2026-12-06 as a chart, Jeff\'s request, from the CED page for this topic (kind \'cause-funnel\'). Each bold line is the CED\'s own wording, in the CED\'s order; the small line under it is the deck\'s plain-English gloss, taken from the story. Slides 8 to 12 teach each factor; this slide only names all seven and sorts them.',
+          'Rebuilt on 2026-12-06 as a chart, Jeff\'s request, from the CED page for this topic; changed on 2026-12-07 from the cause funnel to big numbered cards (kind \'cause-cards\'), Jeff\'s request, so the back row can read every cause. Each card is the CED\'s own wording, in the CED\'s order. The plain-English glosses moved off the slide to keep the type large; they are the next line, to say aloud. Slides 8 to 12 teach each factor; this slide only names all seven and sorts them.',
+          'Say each gloss after its card: 1. Coast and rivers moved heavy goods cheaply and turned water wheels. 2. Coal and iron lay close together; too little wood pushed Britain to coal. 3. Growing towns put workers and buyers in one place. 4. Better farming grew more food with fewer farmers. 5. Laws and patents protected what people owned and invented. 6. Cotton grown by enslaved people on plantations abroad. 7. Money made in trade, ready to risk on mills and machines.',
           'Learning objective D asks how environmental factors contributed. KC-5.1.I.A lists seven: "Proximity to waterways; access to rivers and canals ▪ Geographical distribution of coal, iron, and timber ▪ Urbanization ▪ Improved agricultural productivity ▪ Legal protection of private property ▪ Access to foreign resources ▪ Accumulation of capital."',
           'The sort into two kinds is a teaching device, not the CED\'s. It is how the deck answers "environmental": two of the seven are the environment itself; the other five are what people built, and canals are both (nature\'s water, improved by people). Say so when a student asks.',
           'Better farming is people working with the environment: it sits with what people built because the change was in how people farmed.',
