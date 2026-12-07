@@ -990,6 +990,92 @@ function causeFunnel(s){
   return board('cause-funnel',themeOf(t,'dark'),pad(head(s)+grow(`${src}<div class="bht-cfn"><div class="bht-cfn-list" style="grid-template-rows:repeat(${N},minmax(0,1fr))">${labels}${fx}</div><div class="bht-cfn-lines">${lines}</div>${res}</div>`)+foot(s.footer),'tight'));
 }
 
+/* ── round 13: five more ways to show many causes (Jeff, 2026-12-07) ──────
+
+   The cause funnel put seven causes in one column, so each got a sliver of
+   the board and its words came out at 18 design pixels, too small for the
+   back of the room. These five spend the board differently, and every one
+   reads the cause funnel's own data (groups of factors, each with text, an
+   optional gloss and an optional icon, then result, resultLabel and
+   resultNote), so a slide moves between all six by changing `kind` alone.
+
+     cause-cards    a wall of big numbered cards; reveal: 'click' deals them
+                    one per click, then the result
+     cause-pillars  a building: the base group is the foundation, the other
+                    causes are columns, the result is the roof they hold up
+     cause-wheel    the result as a hub, every cause a spoke around it
+     cause-gallery  one real picture per cause, captioned, the result as the
+                    last tile; a cause with no picture shows its icon
+     cause-map      a map down the left edge with a numbered pin per cause,
+                    and the causes listed beside it with where each happened
+
+   A factor may add `visual` (gallery), `place` (map) and `pin` (map: x and y
+   are fractions of the map where the numbered pin sits; `to: [x, y]` draws a
+   leader line to the spot it marks, so a pin can sit out in the sea instead
+   of covering a town). Up to eight causes, as in the funnel. */
+function causesOf(t){
+  const out=[],G=arr(t.groups).slice(0,3);
+  G.forEach((g,gi)=>arr(g.factors).forEach(f=>{if(out.length<8)out.push(Object.assign({},f,{g:gi,gl:g.label||''}));}));
+  return {G,C:out};
+}
+function causeResult(t,cls){
+  if(!t.result)return '';
+  return `<div class="${cls}">${t.resultLabel?`<span class="tg">${esc(t.resultLabel)}</span>`:''}<div class="rt"><p>${rich(t.result)}</p>${t.resultNote?`<i>${rich(t.resultNote)}</i>`:''}</div></div>`;
+}
+function causeKey(G){
+  return G.length>1?`<div class="bht-ck">${G.map((g,i)=>`<span class="g${i}"><i></i>${esc(g.label)}</span>`).join('')}</div>`:'';
+}
+function causeCards(s){
+  const t=s.template||{},{G,C}=causesOf(t),n=Math.max(1,C.length);
+  const click=t.reveal==='click'&&n>1;
+  const card=(c,i)=>`<div class="st g${c.g}${click&&i===0?' on':''}" style="--i:${i}"><div class="top"><span class="n">${i+1}</span>${icon(c.icon)}</div><b>${rich(c.text)}</b>${c.gloss?`<span>${rich(c.gloss)}</span>`:''}</div>`;
+  const total=n+(t.result?1:0),cols=total<=4?total:Math.ceil(total/2);
+  const res=causeResult(t,`res${click?' bht-steps-res steps':''}`);
+  const src=t.source?`<div class="bht-cause-src">${esc(t.source)}</div>`:'';
+  return board('cause-cards',themeOf(t,'dark'),pad(`<div class="bht-cause-head">${head(s)}${causeKey(G)}</div>`+src+grow(`<div class="bht-cc${click?' bht-steps steps':''}"${click?' data-at="1"':''} style="--cols:${cols}">${C.map(card).join('')}${res}</div>`)+foot(s.footer),'tight'));
+}
+function causePillars(s){
+  const t=s.template||{},G=arr(t.groups).slice(0,3);
+  const base=Math.max(0,Math.min(G.length-1,num(t.base,0)));
+  let k=0;const numbered=G.map((g,gi)=>arr(g.factors).slice(0,gi===base?3:6).map(f=>Object.assign({},f,{g:gi,no:++k})));
+  const ground=numbered[base]||[],cols=numbered.filter((_,gi)=>gi!==base).flat().slice(0,6);
+  const colsLabel=G.filter((_,gi)=>gi!==base).map(g=>g.label).filter(Boolean).join(' · ');
+  const pillar=c=>`<div class="col g${c.g}"><div class="cap"></div><div class="shaft"><div class="hd"><span class="n">${c.no}</span>${icon(c.icon)}</div><b>${rich(c.text)}</b>${c.gloss?`<span>${rich(c.gloss)}</span>`:''}</div><div class="foot"></div></div>`;
+  const slab=c=>`<div class="sl"><span class="n">${c.no}</span>${icon(c.icon)}<div><b>${rich(c.text)}</b>${c.gloss?`<span>${rich(c.gloss)}</span>`:''}</div></div>`;
+  const g0=G[base]||{};
+  return board('cause-pillars',themeOf(t,'dark'),pad(head(s)+grow(`<div class="bht-pl">
+    <div class="roof"><div class="ped">${t.resultLabel?`<span>${esc(t.resultLabel)}</span>`:''}</div><div class="ent"><p>${rich(t.result)}</p>${t.resultNote?`<i>${rich(t.resultNote)}</i>`:''}</div></div>
+    ${colsLabel?`<div class="lbl">${esc(colsLabel)}</div>`:''}
+    <div class="cols" style="--n:${Math.max(1,cols.length)}">${cols.map(pillar).join('')}</div>
+    <div class="base g${base}">${g0.label?`<div class="bl"><b>${esc(g0.label)}</b>${g0.note?`<span>${rich(g0.note)}</span>`:''}</div>`:''}<div class="slabs" style="--n:${Math.max(1,ground.length)}">${ground.map(slab).join('')}</div></div>
+  </div>`)+foot(s.footer),'tight'));
+}
+function causeWheel(s){
+  const t=s.template||{},{G,C}=causesOf(t),n=Math.max(1,C.length);
+  const at=i=>{const a=(-90+i*360/n)*Math.PI/180;return [50+Math.cos(a)*35.5,50+Math.sin(a)*39];};
+  const spokes=C.map((_,i)=>{const [x,y]=at(i);return `<line x1="${x.toFixed(2)}" y1="${y.toFixed(2)}" x2="50" y2="50"/>`;}).join('');
+  const nodes=C.map((c,i)=>{const [x,y]=at(i);return `<div class="nd g${c.g}" style="left:${x.toFixed(2)}%;top:${y.toFixed(2)}%"><span class="n">${i+1}</span><b>${rich(c.text)}</b></div>`;}).join('');
+  return board('cause-wheel',themeOf(t,'dark'),pad(head(s)+grow(`<div class="bht-wh">${causeKey(G)}<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">${spokes}</svg><div class="hub">${t.resultLabel?`<span class="tg">${esc(t.resultLabel)}</span>`:''}<p>${rich(t.result)}</p>${t.resultNote?`<i>${rich(t.resultNote)}</i>`:''}</div>${nodes}</div>`)+foot(s.footer),'tight'));
+}
+function causeGallery(s){
+  const t=s.template||{},{C}=causesOf(t);
+  const total=C.length+(t.result?1:0)||1;
+  const cols=total<=4?total:Math.ceil(total/2);
+  const tile=(c,i)=>`<div class="tl g${c.g}">${c.visual&&c.visual.url?frame(c.visual,'',{tagPos:'tr'}):`<div class="noimg">${icon(c.icon)}</div>`}<div class="cap"><span class="n">${i+1}</span><div><b>${rich(c.text)}</b>${c.gloss?`<span>${rich(c.gloss)}</span>`:''}</div></div></div>`;
+  return board('cause-gallery',themeOf(t,'dark'),pad(head(s)+grow(`<div class="bht-gl" style="--cols:${cols}">${C.map(tile).join('')}${causeResult(t,'tl res')}</div>`)+foot(s.footer),'tight'));
+}
+function causeMap(s){
+  const t=s.template||{},{C}=causesOf(t),v=t.visual||{};
+  const ratio=Math.max(.4,Math.min(1.4,num(v.ratio,.77)));
+  const pt=p=>[Math.max(0,Math.min(1,num(p&&p[0],.5)))*100,Math.max(0,Math.min(1,num(p&&p[1],.5)))*100];
+  const pinned=C.map((c,i)=>Object.assign({},c,{no:i+1})).filter(c=>c.pin);
+  const leaders=pinned.filter(c=>Array.isArray(c.pin.to)).map(c=>{const [x1,y1]=pt([c.pin.x,c.pin.y]),[x2,y2]=pt(c.pin.to);return `<line x1="${x1.toFixed(2)}" y1="${y1.toFixed(2)}" x2="${x2.toFixed(2)}" y2="${y2.toFixed(2)}"/>`;}).join('');
+  const dots=pinned.filter(c=>Array.isArray(c.pin.to)).map(c=>{const [x,y]=pt(c.pin.to);return `<i class="dt" style="left:${x.toFixed(2)}%;top:${y.toFixed(2)}%"></i>`;}).join('');
+  const pins=pinned.map(c=>{const [x,y]=pt([c.pin.x,c.pin.y]);return `<span class="pn g${c.g}" style="left:${x.toFixed(2)}%;top:${y.toFixed(2)}%">${c.no}</span>`;}).join('');
+  const rows=C.map((c,i)=>`<div class="rw g${c.g}"><span class="n">${i+1}</span><div><b>${rich(c.text)}</b>${c.place?`<span>${rich(c.place)}</span>`:''}</div></div>`).join('');
+  return board('cause-map',themeOf(t,'dark'),`<div class="bht-cm"><div class="map" style="aspect-ratio:${ratio}">${pic(Object.assign({},v),{fit:'contain',placeholder:'Add a map'})}<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">${leaders}</svg>${dots}${pins}${tag(v,'bl')}</div>${pad(head(s)+grow(`<div class="bht-cm-list">${rows}</div>`)+causeResult(t,'bht-cm-res')+foot(s.footer),'tight side')}</div>`);
+}
+
 const KINDS={
   'focus-lens':focusLens,'causal-fork':causalFork,'convergence':convergence,
   'perspective-bands':perspectiveBands,'scale-ladder':scaleLadder,
@@ -1029,7 +1115,10 @@ const KINDS={
   /* round 11 */
   'spectrum':spectrum,
   /* round 12 */
-  'journey':journey,'cause-funnel':causeFunnel
+  'journey':journey,'cause-funnel':causeFunnel,
+  /* round 13 */
+  'cause-cards':causeCards,'cause-pillars':causePillars,'cause-wheel':causeWheel,
+  'cause-gallery':causeGallery,'cause-map':causeMap
 };
 
 /* ── the Key Concept band ─────────────────────────────────────────────── */
@@ -2036,6 +2125,122 @@ a.bht-lp-mod:hover,a.bht-lp-mod:focus-visible{background:rgba(201,164,106,.16);o
 .bht-cfn-res b{color:inherit}
 .bht-cfn-res i{font-size:16u;line-height:1.35;border-top:1u solid rgba(16,18,19,.3);padding-top:10u}
 .paper .bht-cfn-res i{border-top-color:rgba(245,240,231,.3)}
+/* Round 13: the cause family. Sizes chosen for the back of the room: every
+   cause's own words at 23u or more (the funnel used 18u), numbers at 30u or
+   more. Group colours: g0 sea-steel (what nature gave, in the 5.3 example),
+   g1 gold, g2 bronze; colour is never the only cue, since every group is also
+   named in a key, a label or its position. */
+.bht-cause-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24u}
+.bht-cause-head .bht-h{font-size:38u;max-width:none}
+.bht-cause-pillars .bht-h,.bht-cause-wheel .bht-h,.bht-cause-gallery .bht-h{font-size:38u;max-width:none}
+.bht-cause-src{font:800 13u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.bht-cause-head>.bht-eb,.bht-cause-head>.bht-h{flex:none}
+.bht-cause-head{flex-wrap:wrap}
+.bht-cause-head>.bht-eb{flex-basis:100%}
+.bht-ck{margin-left:auto;display:flex;gap:22u;padding-bottom:6u}
+.bht-ck span{display:flex;align-items:center;gap:10u;font:800 15u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--fg)}
+.bht-ck i{width:26u;height:14u;border-radius:4u;background:var(--gc)}
+.bht .g0{--gc:#9fbcc4;--gk:#101213}
+.bht .g1{--gc:#c9a46a;--gk:#101213}
+.bht .g2{--gc:#c08552;--gk:#101213}
+.paper .g0{--gc:#3e5878;--gk:#fffdf7}
+.paper .g1{--gc:#8c5a2b;--gk:#fffdf7}
+.paper .g2{--gc:#6b3e1f;--gk:#fffdf7}
+.bht-cc .n,.bht-pl .n,.bht-wh .n,.bht-gl .n,.bht-cm-list .n{display:inline-grid;place-items:center;flex:none;border-radius:50%;background:var(--gc);color:var(--gk);font:900 30u/1 'Cinzel',Georgia,serif}
+
+.bht-cc{display:flex;flex-wrap:wrap;justify-content:center;align-content:stretch;gap:16u;min-height:0;flex:1 1 auto}
+.bht-cc .st{align-self:stretch;width:calc((100% - (var(--cols) - 1)*16u)/var(--cols));display:flex;flex-direction:column;gap:8u;background:#181b1c;border:1u solid #2b3134;border-top:7u solid var(--gc);border-radius:10u;padding:14u 18u 16u}
+.paper .bht-cc .st{background:#fffdf7;border-color:#ddd2be;border-top-color:var(--gc)}
+.bht-cc .top{display:flex;align-items:center;justify-content:space-between}
+.bht-cc .n{width:50u;height:50u;font-size:29u}
+.bht-cc .bht-ico{width:50u;height:50u;color:var(--gc);stroke-width:4.5}
+.bht-cc .st b{font:700 28u/1.2 'Libre Baskerville',Georgia,serif;color:var(--head)}
+.bht-cc .st span:not(.n){font-size:18u;line-height:1.3;color:var(--soft)}
+.bht-cc .res{width:calc((100% - (var(--cols) - 1)*16u)/var(--cols));display:flex;flex-direction:column;justify-content:center;gap:10u;background:#c9a46a;color:#101213;border-radius:10u;padding:18u 22u}
+.paper .bht-cc .res{background:#1a1c1d;color:#f5f0e7}
+.bht-cc .res p{font:800 25u/1.2 'Cinzel',Georgia,serif}
+.bht-cc .res i{display:block;margin-top:10u;font-size:17u;line-height:1.3;border-top:1u solid rgba(16,18,19,.3);padding-top:8u}
+.bht-cc .res .tg,.bht-cm-res .tg,.bht-wh .hub .tg,.bht-gl .res .tg{flex:none;font:800 14u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.2em;text-transform:uppercase;opacity:.8}
+.bht-cc .res b,.bht-cm-res b,.bht-wh .hub b,.bht-gl .res b,.bht-pl .ent b{color:inherit}
+
+.bht-pl{display:flex;flex-direction:column;min-height:0;flex:1 1 auto;align-items:stretch}
+.bht-pl .roof{display:flex;flex-direction:column;align-items:center}
+.bht-pl .ped{width:100%;height:44u;background:#c9a46a;clip-path:polygon(50% 0,100% 100%,0 100%);display:flex;align-items:flex-end;justify-content:center;padding-bottom:6u}
+.bht-pl .ped span{font:800 14u/1 'Montserrat',Helvetica,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#101213}
+.bht-pl .ent{width:100%;background:#c9a46a;color:#101213;padding:6u 30u 10u;display:flex;align-items:baseline;justify-content:center;gap:24u;border-bottom:6u solid #8c5a2b}
+.paper .bht-pl .ped,.paper .bht-pl .ent{background:#1a1c1d;color:#f5f0e7}.paper .bht-pl .ped span{color:#f5f0e7}
+.bht-pl .ent p{font:800 27u/1.2 'Cinzel',Georgia,serif;text-align:center}
+.bht-pl .ent i{font-size:18u;flex:none}
+.bht-pl .lbl{align-self:center;margin:8u 0 0;font:800 14u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.bht-pl .cols{flex:1 1 auto;min-height:0;display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));column-gap:26u;padding:8u 34u 0}
+.bht-pl .col{display:flex;flex-direction:column;min-height:0}
+.bht-pl .cap,.bht-pl .col .foot{height:12u;margin:0 -10u;background:var(--gc);border-radius:3u}
+.bht-pl .shaft{flex:1;min-height:0;display:flex;flex-direction:column;align-items:center;text-align:center;gap:8u;padding:12u 12u;background:repeating-linear-gradient(90deg,#1c2022 0 14u,#22272a 14u 18u);border-left:2u solid #2f383b;border-right:2u solid #2f383b}
+.paper .bht-pl .shaft{background:repeating-linear-gradient(90deg,#fffdf7 0 14u,#f1e7d5 14u 18u);border-color:#ddd2be}
+.bht-pl .shaft .hd{display:flex;align-items:center;gap:12u}
+.bht-pl .shaft .n{width:46u;height:46u;font-size:27u}
+.bht-pl .shaft .bht-ico{width:44u;height:44u;color:var(--gc);stroke-width:4.5}
+.bht-pl .shaft b{font:700 23u/1.2 'Libre Baskerville',Georgia,serif;color:var(--head)}
+.bht-pl .shaft span:not(.n){font-size:16u;line-height:1.3;color:var(--soft)}
+.bht-pl .base{margin-top:0;display:grid;grid-template-columns:auto minmax(0,1fr);background:#24292b;border-top:6u solid var(--gc);border-radius:0 0 10u 10u}
+.paper .bht-pl .base{background:#e9e0cf}
+.bht-pl .bl{display:flex;flex-direction:column;justify-content:center;gap:4u;padding:10u 22u;border-right:3u solid var(--gc);max-width:210u}
+.bht-pl .bl b{font:800 21u/1.15 'Cinzel',Georgia,serif;color:var(--head)}
+.bht-pl .bl span{font-size:15u;line-height:1.3;color:var(--soft)}
+.bht-pl .slabs{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr))}
+.bht-pl .sl{display:flex;align-items:center;gap:14u;padding:12u 20u}
+.bht-pl .sl+.sl{border-left:2u solid #3a4246}
+.bht-pl .sl .n{width:46u;height:46u;font-size:27u}
+.bht-pl .sl .bht-ico{flex:none;width:44u;height:44u;color:var(--gc);stroke-width:4.5}
+.bht-pl .sl b{display:block;font:700 23u/1.2 'Libre Baskerville',Georgia,serif;color:var(--head)}
+.bht-pl .sl span:not(.n){display:block;margin-top:3u;font-size:16u;line-height:1.3;color:var(--soft)}
+
+.bht-wh{position:relative;flex:1 1 auto;min-height:0}
+.bht-wh svg{position:absolute;inset:0;width:100%;height:100%}
+.bht-wh .bht-ck{position:absolute;left:0;bottom:0;flex-direction:column;gap:10u;margin:0;padding:0}
+.bht-wh line{stroke:var(--acc);stroke-width:2.5;stroke-dasharray:6 6;opacity:.75;vector-effect:non-scaling-stroke}
+.bht-wh .hub{position:absolute;left:50%;top:50%;width:236u;height:236u;transform:translate(-50%,-50%);border-radius:50%;background:#c9a46a;color:#101213;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:8u;padding:30u;box-shadow:0 0 0 10u var(--bg),0 0 0 13u #c9a46a}
+.paper .bht-wh .hub{background:#1a1c1d;color:#f5f0e7;box-shadow:0 0 0 10u var(--bg),0 0 0 13u #1a1c1d}
+.bht-wh .hub p{font:800 22u/1.2 'Cinzel',Georgia,serif}
+.bht-wh .hub i{font-size:16u;line-height:1.3}
+.bht-wh .nd{position:absolute;transform:translate(-50%,-50%);width:350u;display:flex;align-items:center;gap:14u;background:#181b1c;border:2u solid var(--gc);border-radius:999u;padding:9u 24u 9u 9u}
+.paper .bht-wh .nd{background:#fffdf7}
+.bht-wh .nd .n{width:50u;height:50u;font-size:28u}
+.bht-wh .nd b{font:700 23u/1.18 'Libre Baskerville',Georgia,serif;color:var(--head)}
+
+.bht-gl{flex:1 1 auto;min-height:0;display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));grid-auto-rows:minmax(0,1fr);gap:14u}
+.bht-gl .tl{position:relative;overflow:hidden;border-radius:10u;background:#0b0d0e;border:1u solid #2b3134;min-height:0}
+.bht-gl .tl>.bht-frame{position:absolute;inset:0}
+.bht-gl .noimg{position:absolute;inset:0;display:grid;place-items:start center;padding-top:26u;background:#181b1c}
+.paper .bht-gl .noimg{background:#ece3d2}
+.bht-gl .noimg .bht-ico{width:96u;height:96u;color:var(--gc);stroke-width:3.5}
+.bht-gl .cap{position:absolute;left:0;right:0;bottom:0;display:flex;align-items:flex-end;gap:12u;padding:46u 14u 13u;background:linear-gradient(180deg,rgba(7,9,10,0) 0,rgba(7,9,10,.86) 34%,rgba(7,9,10,.95) 100%);color:#fffdf7}
+.bht-gl .cap .n{width:44u;height:44u;font-size:26u}
+.bht-gl .cap b{display:block;font:700 22u/1.18 'Libre Baskerville',Georgia,serif;color:#fffdf7}
+.bht-gl .cap span:not(.n){display:block;margin-top:4u;font-size:16u;line-height:1.28;color:#d8d2c6}
+.bht-gl .res{background:#c9a46a;color:#101213;display:flex;flex-direction:column;justify-content:center;gap:10u;padding:20u 22u;border:0}
+.paper .bht-gl .res{background:#1a1c1d;color:#f5f0e7}
+.bht-gl .res p{font:800 25u/1.2 'Cinzel',Georgia,serif}
+.bht-gl .res i{font-size:16u;line-height:1.3;border-top:1u solid rgba(16,18,19,.3);padding-top:8u}
+.bht-gl .bht-tag{font-size:9.5u;max-width:calc(100% - 16u);line-height:1.25}
+
+.bht-cm{position:absolute;inset:0;display:flex}
+.bht-cm .map{position:relative;flex:none;height:100%;background:#d7e2e1;overflow:hidden}
+.bht-cm .map svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.bht-cm .map line{stroke:#1a1c1d;stroke-width:2.5;vector-effect:non-scaling-stroke}
+.bht-cm .dt{position:absolute;width:14u;height:14u;margin:-7u 0 0 -7u;border-radius:50%;background:#1a1c1d;border:3u solid #fffdf7}
+.bht-cm .pn{position:absolute;width:50u;height:50u;margin:-25u 0 0 -25u;border-radius:50%;display:grid;place-items:center;background:var(--gc);color:#101213;border:4u solid #1a1c1d;font:900 28u/1 'Cinzel',Georgia,serif;box-shadow:0 3u 10u rgba(0,0,0,.35)}
+.bht-cm>.bht-pad.side{position:relative;inset:auto;flex:1 1 auto;min-width:0;padding:40u 44u 34u 40u;gap:12u}
+.bht-cm .side .bht-h{font-size:32u;max-width:none}
+.bht-cm-list{display:flex;flex-direction:column;justify-content:center;gap:8u;min-height:0}
+.bht-cm-list .rw{display:flex;align-items:center;gap:14u}
+.bht-cm-list .n{width:44u;height:44u;font-size:26u}
+.bht-cm-list b{display:block;font:700 23u/1.15 'Libre Baskerville',Georgia,serif;color:var(--head)}
+.bht-cm-list span:not(.n){display:block;margin-top:1u;font-size:17u;line-height:1.25;color:var(--sub)}
+.bht-cm-res{display:flex;align-items:center;gap:20u;background:#c9a46a;color:#101213;border-radius:10u;padding:12u 20u}
+.paper .bht-cm-res{background:#1a1c1d;color:#f5f0e7}
+.bht-cm-res p{font:800 22u/1.25 'Cinzel',Georgia,serif}
+.bht-cm-res i{display:block;margin-top:4u;font-size:16u;line-height:1.3}
 `.replace(/(-?)(\d+(?:\.\d+)?)u\b/g,'calc($1$2*var(--u))')
  /* The sign goes inside calc(): -7u used to become -calc(7*var(--u)), which
     is invalid CSS, so the browser dropped the whole declaration. That is how
@@ -2086,6 +2291,10 @@ const MOTION_CSS=`
 .bht-slide .bht-jy.steps .trav{position:absolute;z-index:1;top:66u;width:62u;height:62u;margin:-44u 0 0 -31u;color:var(--acc);pointer-events:none;left:calc((2*var(--at) - 1)*100%/(2*var(--n)));transition:left .9s ease-in-out}
 .bht-slide .bht-jy.steps .trav .spin{animation:bhtJySpin 1.1s linear infinite}
 .bht-slide .bht-jy-res.steps.on{animation:bhtJyUp .6s ease-out both}
+.bht-slide .bht-cc.steps .st:not(.on),.bht-slide .bht-steps-res.steps:not(.on){visibility:hidden}
+.bht-slide .bht-cc.steps .st.on{animation:bhtJyPop .5s cubic-bezier(.2,.9,.3,1.3) both}
+.bht-slide .bht-steps-res.steps.on{animation:bhtJyUp .6s ease-out both}
+@media (prefers-reduced-motion:reduce){.bht-slide .bht-cc.steps .st,.bht-slide .bht-steps-res.steps{animation:none!important}}
 @media (prefers-reduced-motion:reduce){.bht-slide .bht-jy.anim:before,.bht-slide .bht-jy.anim *,.bht-slide .bht-jy.anim .st:after,.bht-slide .bht-jy-res.anim,.bht-slide .bht-jy.steps:before,.bht-slide .bht-jy.steps *,.bht-slide .bht-jy.steps .st:after,.bht-slide .bht-jy-res.steps{animation:none!important;transition:none!important}.bht-slide .bht-jy.anim .trav,.bht-slide .bht-jy.steps .trav{display:none}}
 `.replace(/(-?)(\d+(?:\.\d+)?)u\b/g,'calc($1$2*var(--u))');
 
@@ -2125,7 +2334,7 @@ const api={
   render:slide=>{installCss();return KINDS[slide.kind](slide||{});}
 };
 /* The stepper, for slides that build one piece per click (journey with
-   animate: 'click'). A slide holds its own build state in the page, so it
+   animate: 'click', cause cards with reveal: 'click'). A slide holds its own build state in the page, so it
    needs no help from the renderer that drew it: on a forward press it shows
    the next piece and swallows the press; once everything is showing it lets
    the press through and the deck moves on. Back works the same way in
@@ -2139,13 +2348,13 @@ const STEP_KEY='behistorical-slide-step';
 function stepBoard(){
   if(typeof document==='undefined')return null;
   const stage=document.getElementById('stage');
-  return (stage||document).querySelector('.bht-jy.steps');
+  return (stage||document).querySelector('.bht-jy.steps,.bht-steps.steps');
 }
 function stepSig(j){const b=j.closest('.bht-slide')||j;const t=(b.textContent||'').replace(/\s+/g,' ').trim();return t.length+'|'+t.slice(0,160);}
 function stepParts(j){
   const stops=[...j.querySelectorAll(':scope > .st')];
   const b=j.closest('.bht-slide');
-  const res=b?b.querySelector('.bht-jy-res.steps'):null;
+  const res=b?b.querySelector('.bht-jy-res.steps,.bht-steps-res.steps'):null;
   return {stops,res,max:stops.length+(res?1:0)};
 }
 function stepNow(j){const p=stepParts(j);return p.stops.filter(x=>x.classList.contains('on')).length+(p.res&&p.res.classList.contains('on')?1:0);}

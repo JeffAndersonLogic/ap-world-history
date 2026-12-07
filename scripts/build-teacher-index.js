@@ -77,7 +77,7 @@ const TOOLS = [
   })),
   { kind: 'primary', label: 'Skills Lens', desc: 'Analyze Canvas submissions for completion, response quality, and AP skill trends across the year.', href: 'skills-lens.html' },
   { kind: 'primary', label: 'Class Pulse', desc: 'A formative read of submitted Checkpoint 1 and 2 answers, by criterion, for your own class only. Never used for grades.', href: 'class-pulse.html' },
-  { kind: 'authoring', label: 'Slide Templates', desc: 'Explore every Teaching OS layout, including 10 new reasoning templates, with examples and slide data to copy.', href: 'slide-templates.html' },
+  { kind: 'authoring', label: 'Slide Templates', desc: 'Explore every Teaching OS layout, including 5 new large-type causation templates, with examples and slide data to copy.', href: 'slide-templates.html' },
   { kind: 'legacy', label: 'Run of Show', desc: 'Standalone pacing pages for Topics 1.4–1.6, before those lessons move into the integrated Teaching OS.', href: ROS_INDEX_OUT },
 ];
 
