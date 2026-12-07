@@ -190,6 +190,126 @@ window.BEHISTORICAL_STUDENT_DECK = {
       }
     },
     {
+      "kind": "cause-map",
+      "eyebrow": "I · Before Factories · Where",
+      "title": "Where the seven causes were.",
+      "kc": "KC-5.1.I.A",
+      "template": {
+        "groups": [
+          {
+            "label": "What nature gave",
+            "factors": [
+              {
+                "icon": "water",
+                "text": "Proximity to waterways; access to rivers and canals",
+                "place": "Bridgewater Canal, 1761: coal by boat to Manchester",
+                "pin": {
+                  "x": 0.343,
+                  "y": 0.364,
+                  "to": [
+                    0.436,
+                    0.443
+                  ]
+                }
+              },
+              {
+                "icon": "coal",
+                "text": "Geographical distribution of coal, iron, and timber",
+                "place": "Coalbrookdale: iron smelted with coal",
+                "pin": {
+                  "x": 0.46,
+                  "y": 0.655,
+                  "to": [
+                    0.424,
+                    0.579
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "label": "What people built",
+            "factors": [
+              {
+                "icon": "town",
+                "text": "Urbanization",
+                "place": "Manchester: a town grows around its mills",
+                "pin": {
+                  "x": 0.466,
+                  "y": 0.372,
+                  "to": [
+                    0.455,
+                    0.446
+                  ]
+                }
+              },
+              {
+                "icon": "wheat",
+                "text": "Improved agricultural productivity",
+                "place": "Norfolk: new crops and crop rotation",
+                "pin": {
+                  "x": 0.944,
+                  "y": 0.474,
+                  "to": [
+                    0.889,
+                    0.578
+                  ]
+                }
+              },
+              {
+                "icon": "scroll",
+                "text": "Legal protection of private property",
+                "place": "London: Parliament and the courts",
+                "pin": {
+                  "x": 0.814,
+                  "y": 0.686,
+                  "to": [
+                    0.714,
+                    0.755
+                  ]
+                }
+              },
+              {
+                "icon": "ship",
+                "text": "Access to foreign resources",
+                "place": "Liverpool: cotton grown by enslaved people in the Americas",
+                "pin": {
+                  "x": 0.221,
+                  "y": 0.451,
+                  "to": [
+                    0.363,
+                    0.457
+                  ]
+                }
+              },
+              {
+                "icon": "coins",
+                "text": "Accumulation of capital",
+                "place": "London: banks and merchants' money",
+                "pin": {
+                  "x": 0.686,
+                  "y": 0.906,
+                  "to": [
+                    0.714,
+                    0.755
+                  ]
+                }
+              }
+            ]
+          }
+        ],
+        "resultLabel": "Together",
+        "result": "The **Industrial Revolution** began in **Britain**.",
+        "resultNote": "No one factor did it alone.",
+        "visual": {
+          "url": "../assets/images/topics/5-3/britain-coal-iron-water-map.svg",
+          "ratio": 0.7692307692307693,
+          "alt": "Map of England, Wales and southern Scotland, about 1760 to 1800. Coalfields are shaded dark across central Scotland, the northeast, Lancashire, Yorkshire, the Midlands, Shropshire, north and south Wales and near Bristol. The Thames, Severn, Trent and Mersey are drawn, with the Bridgewater and Trent and Mersey canals. Glasgow, Newcastle, Liverpool, Manchester, Birmingham, Coalbrookdale, Bristol, London and Norwich are marked. Numbered pins mark where each of the seven causes shows up.",
+          "credit": "Map · BeHistorical visual · Natural Earth"
+        }
+      }
+    },
+    {
       "kind": "cause-chain",
       "eyebrow": "II · What Nature Gave · Coal, Iron, Timber",
       "title": "Not enough wood. Plenty of coal.",

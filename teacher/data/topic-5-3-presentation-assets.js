@@ -25,6 +25,11 @@
  *   published in London by J. Wilkes, 20 June 1807. Wellcome Collection
  *   V0044339, public domain mark.
  *
+ * - britain-coal-iron-water-map.svg (added 2026-12-07 for slide 8, phase
+ *   'where'): a generated BeHistorical map of Britain about 1760 to 1800,
+ *   coastlines and rivers from Natural Earth (public domain), coalfields and the
+ *   Bridgewater and Trent and Mersey canals drawn approximately, as its key says.
+ *
  * Already in the repository (assets/images/commons, credits in its manifest):
  * - philipp-jakob-loutherbourg-d-j-002-23c595.jpg: Philip James de
  *   Loutherbourg, Coalbrookdale by Night, oil, 1801, Science Museum, London.
@@ -56,9 +61,11 @@ const CARDING={url:IMG+'carding-drawing-roving-allom-engraving.jpg',alt:'An engr
 const MULE={url:IMG+'mule-spinning-allom-1834.jpg',alt:'An engraving of a long spinning room under an iron roof with skylights: two long spinning machines run down each side, with hundreds of spindles; a man leans on one machine, a woman reaches across the threads of another, and a boy crawls underneath it sweeping',credit:'Thomas Allom, engraved by J. W. Lowry, Mule Spinning, London, 1834 · Wellcome Collection · Public domain',ratio:1.291,fit:'contain'};
 const MANCHESTER={url:COMMONS+'wyld-william-manchester-from-kersal-moor-with-rustic-figures-and-goats-98dd3c.jpg',alt:'A watercolor view across green fields and a winding river to a distant city on the horizon, its many tall factory chimneys and church spires sending up smoke into a pale golden sky; two women sit under trees on a hill in the foreground with two goats',credit:'William Wyld, Manchester from Kersal Moor, watercolor, 1852 · Royal Collection · Public domain',ratio:1.561,position:'50% 55%'};
 const ROOF={ai:true,url:IMG+encodeURIComponent('5.3 - Coal Water and One Roof.jpg'),alt:'A reconstruction, seen from high above, of a river valley at dawn about 1795: a five-storey stone cotton mill with every window lit and a big wooden water wheel beside it inside a walled yard, two coal boats unloading at a stone wharf in front, horse wagons stacked with cotton bales, a crowd of women and children with lanterns walking to the mill gate, a long row of stone workers\' houses with smoking chimneys, and a castle-like mansion on the wooded cliff across the valley',position:'50% 60%'};
+const BRITAIN={url:IMG+'britain-coal-iron-water-map.svg',ratio:1000/1300,alt:'Map of England, Wales and southern Scotland, about 1760 to 1800. Coalfields are shaded dark across central Scotland, the northeast, Lancashire, Yorkshire, the Midlands, Shropshire, north and south Wales and near Bristol. The Thames, Severn, Trent and Mersey are drawn, with the Bridgewater and Trent and Mersey canals. Glasgow, Newcastle, Liverpool, Manchester, Birmingham, Coalbrookdale, Bristol, London and Norwich are marked. Numbered pins mark where each of the seven causes shows up.',credit:'Map · BeHistorical visual · Natural Earth'};
 const setTemplate=(phase,add)=>{const s=by(phase);if(s)s.template=Object.assign({},s.template||{},add);return s;};
 setTemplate('question',{visual:Object.assign({},NIGHT,{tagPos:'bl'})});
 setTemplate('risk',{visual:COTTON});
+setTemplate('where',{visual:BRITAIN});
 setTemplate('steps',{pictures:[
   {visual:Object.assign({},CARDING,{fit:'cover',position:'30% 60%'}),caption:'Carding, drawing and roving'},
   {visual:Object.assign({},MULE,{fit:'cover',position:'55% 62%'}),caption:'Mule spinning, 1834'}
