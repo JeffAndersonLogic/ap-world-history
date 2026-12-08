@@ -6,7 +6,7 @@ build-topic 6.1." The Phase 9 reviewers check this story against the CED source 
 scholarship; the record of what they found is in `docs/TOPIC-6-1-CLAIM-LEDGER.md`, under "Review
 findings". Nothing ships until Jeff says "ship it".
 
-**Resume here (2026-12-08):** Phases 5 to 7 written: First & 10, lesson data, map, Evidence Lab
+**Resume here (2026-12-08):** Phases 0 to 8 done; Phase 9 review pass 1 done and all 19 findings fixed or logged in the claim ledger. Next: review pass 2 on a fresh packet, then move the Unit 6 reading fingerprint, the topic audit, and the Phase 10 report.
 (six cards), the Madagascar Vote scenario, the teacher deck and the student deck. Next: deep reading
 check, Class Pulse model answers, Canvas overview (Phase 8), the claim ledger's PENDING rows, then
 the Phase 9 review loop and the `APPROVED_UNIT6_REWRITE_BLOB` fingerprint.

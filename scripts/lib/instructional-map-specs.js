@@ -611,7 +611,7 @@ module.exports = [
       { zone: 'seAsia', label: 'VIETNAM', tone: 'plum', legend: 'Vietnam: French and Spanish warships, 1858' },
       { zone: 'eastAsia', label: 'CHINA', tone: 'slate', legend: 'China: Bülow demands Germany\u2019s \u201cplace in the sun,\u201d 1897' },
       { zone: 'philippines', label: 'PHILIPPINES', labelSide: 'right', tone: 'gold', legend: 'Philippines: Kipling urges the United States to rule, 1899' },
-      { zone: 'southernAfrica', label: 'SOUTHERN AFRICA', tone: 'sand', legend: 'Southern Africa: Rhodes\u2019s diamond fortune; \u201cthe finest race,\u201d 1877' }
+      { zone: 'southernAfrica', label: 'SOUTHERN AFRICA', tone: 'sand', legend: 'Southern Africa: Rhodes makes a diamond fortune, from the 1870s' }
     ],
     flows: [
       { from: [2.35, 48.86], to: [46.9, -19], label: 'Madagascar money, 1885' },
@@ -628,8 +628,8 @@ module.exports = [
       { kind: 'area', tone: 'plum', text: 'Vietnam: French and Spanish warships, 1858' },
       { kind: 'area', tone: 'slate', text: 'China: Bülow demands Germany\u2019s \u201cplace in the sun,\u201d 1897' },
       { kind: 'area', tone: 'gold', text: 'Philippines: Kipling urges the United States to rule, 1899' },
-      { kind: 'area', tone: 'sand', text: 'Southern Africa: Rhodes\u2019s diamond fortune; \u201cthe finest race,\u201d 1877' },
-      { kind: 'flow', step: 1, text: 'Paris to Madagascar: Ferry asks for expedition money, 1885' },
+      { kind: 'area', tone: 'sand', text: 'Southern Africa: Rhodes makes a diamond fortune, from the 1870s' },
+      { kind: 'flow', step: 1, text: 'Paris to Madagascar: Ferry urges a vote for expedition money, 1885' },
       { kind: 'flow', step: 2, text: 'Berlin to China: Bülow\u2019s speech on German claims in China, 1897' }
     ],
     note: 'The map shows only the places this topic names. Arrows join two places; they are not routes. Regions are approximate.'

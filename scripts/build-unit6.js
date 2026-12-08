@@ -90,13 +90,13 @@ const MODULE07_EVIDENCE = {
       picture("The_first_step_toward_lightening_the_White_man's_burden_in_through_teacing_the_virtues_of_cleanliness_LCCN2002715038.jpg", 'A soap advertisement, 1899',
         'An advertisement for Pears\' Soap in the advertising pages of the American magazine Cosmopolitan, 1899, the year of Kipling\'s poem. It shows a naval officer washing his hands (Library of Congress).',
         'NOTICE the words under the picture, the phrase they borrow from Kipling, and the small scene in the lower right corner. INFER which of the four ideas a soap company expected its readers to recognize. What does an advertisement like this suggest about how far that idea had spread by 1899?'),
-      { title: 'Ferry asks for the money',
+      { title: 'Ferry urges the vote',
         label: 'Speech · Jules Ferry, Chamber of Deputies, Paris, 28 July 1885 (translated from French)',
         sourceText: [
           '“The superior races have a right because they have a duty. They have the duty to civilize the inferior races.”',
           'A nation that stays at home would “descend from the first rank to the third or the fourth.”'
         ],
-        caption: 'Jules Ferry, a former prime minister of France, asking the Chamber of Deputies to pay for a military expedition to Madagascar.',
+        caption: 'Jules Ferry, a former prime minister of France, urging the Chamber of Deputies to vote money for a military expedition to Madagascar.',
         prompt: 'Which of the four ideologies does each quotation belong to? Ferry needed the deputies\' votes: why might a speaker put two different kinds of reasons in one speech?' },
       { title: 'Bülow on China',
         label: 'Speech · Bernhard von Bülow, German parliament (Reichstag), Berlin, 6 December 1897 (translated from German)',
@@ -112,8 +112,8 @@ const MODULE07_EVIDENCE = {
           '“I contend that we are the finest race in the world and that the more of the world we inhabit the better it is for the human race.”',
           '“I contend that every acre added to our territory means in the future birth to some more of the English race who otherwise would not be brought into existence.”'
         ],
-        caption: 'Rhodes wrote this for himself in 1877, at age 23, and it was not published in his lifetime.',
-        prompt: 'Which ideology is this? Rhodes wrote it for himself, not for an audience: what can a private writing tell you that a public speech cannot?' },
+        caption: 'Rhodes wrote this in 1877, at age 23, as a private statement of his ideas. Years later he sent a copy to the journalist W. T. Stead, who printed a version of it after Rhodes died in 1902.',
+        prompt: 'Which ideology is this? Rhodes did not write it for a public audience: what can a private writing tell you that a public speech cannot?' },
       { title: 'Livingstone at Cambridge',
         label: 'Lecture · David Livingstone, Cambridge University, 4 December 1857',
         sourceText: [
@@ -584,7 +584,7 @@ const topics = [
 
 const scenario61 = {
   id: '6.1', file: 'the-madagascar-vote.html', title: 'The Madagascar Vote', date: 'Paris, July 1885',
-  dilemma: 'On 28 July 1885 Jules Ferry asked France\'s Chamber of Deputies to pay for a military expedition to Madagascar, with reasons about French factories, France\'s rank among the great powers, and a “duty to civilize.” You are a deputy, and you must decide how to vote. Nobody from Madagascar sits in the Chamber.',
+  dilemma: 'On 28 July 1885 Jules Ferry urged France\'s Chamber of Deputies to vote the government\'s request for money for a military expedition to Madagascar, with reasons about French factories, France\'s rank among the great powers, and a “duty to civilize.” You are a deputy, and you must decide how to vote. Nobody from Madagascar sits in the Chamber.',
   roles: ['A deputy from a port city whose merchants want new places to sell French goods', 'A Catholic deputy whose voters give money to the overseas missions', 'A deputy from a farming district whose voters will pay the taxes for the expedition', 'A Radical deputy who sits with Georges Clemenceau and distrusts Ferry'],
   choices: ['Vote for the money: France must keep its rank and do its “duty”', 'Vote against the money: Clemenceau is right that “superior races” is no argument', 'Vote for a smaller sum to protect the French already in Madagascar, but not for conquest', 'Abstain, and say the Chamber cannot decide without hearing from Madagascar'],
   evidence: ['Ferry told the Chamber that France\'s industry needed new places to sell its goods.', 'Ferry said: “The superior races have a right because they have a duty. They have the duty to civilize the inferior races.” (translated from French)', 'Ferry warned that a France that stayed at home would “descend from the first rank to the third or the fourth.” Germany had defeated France in the war of 1870 and 1871.', 'A few days later Georges Clemenceau answered: “Superior races? Inferior races? That is easily said!” (translated from French)', 'French Catholic missionaries had worked in Madagascar since the 1860s.', 'Madagascar had its own government: a kingdom ruled from Antananarivo by Queen Ranavalona III.']

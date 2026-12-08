@@ -70,7 +70,7 @@ window.BEHISTORICAL_TEACHING = {
     sections: [
       { label: 'I', title: 'Why an empire needed reasons', kc: 'Unit 6: Learning Objective A', points: [
         'Parliaments voted the money; voters chose them',
-        'Young men enlisted; churchgoers paid for missions',
+        'Young men served as soldiers; churchgoers paid for missions',
         'Cheap newspapers reached millions',
         'So a government had to persuade people at home',
         'Ideology = ideas about how the world works and what is right',
@@ -322,9 +322,9 @@ window.BEHISTORICAL_TEACHING = {
       template: {
         caption: 'Jules Ferry, photographed by the Nadar studio, Paris',
         steps: [
-          { label: 'Parliaments', text: 'Elected parliaments **voted the money** for every expedition.' },
+          { label: 'Parliaments', text: 'Elected parliaments **voted the money** for many expeditions.' },
           { label: 'Voters', text: 'Voters chose the people who voted the money.' },
-          { label: 'Soldiers', text: 'Young men had to enlist as soldiers and officials.' },
+          { label: 'Soldiers', text: 'Governments needed young men to serve as soldiers and officials.' },
           { label: 'Churches', text: 'Churchgoers paid to send missionaries abroad.' },
           { label: 'So', key: true, text: 'A government that wanted an empire had to **persuade** people at home.' }
         ]
@@ -339,8 +339,8 @@ window.BEHISTORICAL_TEACHING = {
           'So: persuade people at home'
         ],
         land: [
-          'By the late 1800s the empire-building states were run more and more by elected parliaments: Britain widened the vote in 1867 and 1884; France\'s Chamber of Deputies was elected by universal male suffrage under the laws of 1875; Germany\'s Reichstag was elected by universal male suffrage from 1871. Taxpayers paid for every expedition, and voters chose the people who voted the money.',
-          'Young men had to sign up as soldiers and officials, and churchgoers gave the money that sent missionaries abroad. Cheap newspapers carried colonial campaigns to millions of readers.',
+          'By the late 1800s the empire-building states were run more and more by elected parliaments: Britain widened the vote in 1867 and 1884; France\'s Chamber of Deputies was elected by universal male suffrage under the laws of 1875; Germany\'s Reichstag was elected by universal male suffrage from 1871. Taxpayers paid for many of the armies and fleets sent overseas, and voters chose the people who voted the money.',
+          'Governments needed young men willing to serve as soldiers and officials, and churchgoers gave the money that sent missionaries abroad. Cheap newspapers carried colonial campaigns to millions of readers.',
           'So a government that wanted an empire had to persuade. The arguments it used are ideologies, and the CED names four that "were used to justify imperialism."',
           'The photograph is Jules Ferry, whose speech is the next slide: a politician who needed votes.'
         ],
@@ -352,7 +352,7 @@ window.BEHISTORICAL_TEACHING = {
     {
       phase: 'ferry', kind: 'split-matrix', eyebrow: 'I · Why an Empire Needed Reasons · 2',
       kc: 'KC-5.2.III', title: 'One speech, three reasons: Paris, 28 July 1885.',
-      footer: 'Ferry asked the Chamber of Deputies to pay for an expedition to Madagascar. The Chamber voted the money.',
+      footer: 'Ferry urged the Chamber of Deputies to vote the government\'s request for money for an expedition to Madagascar. The Chamber voted the money.',
       template: {
         columns: [{ name: 'Ferry said (translated from French)' }, { name: 'The kind of reason' }],
         rows: [
@@ -420,7 +420,7 @@ window.BEHISTORICAL_TEACHING = {
     {
       phase: 'rhodes', kind: 'source-quote', eyebrow: 'II · "Science" Says So · Rhodes, 1877',
       kc: 'KC-5.2.III', title: 'A racial hierarchy, in one sentence.',
-      footer: 'Rhodes made a fortune from South African diamonds. He wrote this for himself; it was not published in his lifetime.',
+      footer: 'Rhodes made a fortune from South African diamonds. He wrote this privately; a version was printed only after he died in 1902.',
       template: {
         quote: 'I contend that we are the finest race in the world and that the more of the world we inhabit the better it is for the human race.',
         attribution: { author: 'Cecil Rhodes', work: 'Confession of Faith', year: '1877' },
@@ -431,17 +431,17 @@ window.BEHISTORICAL_TEACHING = {
         keys: [
           'Rhodes, "Confession of Faith," 1877',
           'Written at Oxford, age 23',
-          'Private: published in 1974',
+          'Private; printed after his death, 1902',
           'Racial hierarchy as a reason to rule more'
         ],
         land: [
-          'Cecil Rhodes made a fortune in the South African diamond fields. He wrote his "Confession of Faith" at Oxford on 2 June 1877 and added to it later that year in Kimberley. It was not published in his lifetime (John Flint published it in 1974).',
+          'Cecil Rhodes made a fortune in the South African diamond fields. He wrote his "Confession of Faith" at Oxford on 2 June 1877 and added to it later that year in Kimberley. He did not publish it. In 1891 he sent a copy to the journalist W. T. Stead, who printed a version after Rhodes died in 1902.',
           'The sentence ranks peoples and then turns the ranking into a reason: the more of the world "we" inhabit, the better for everyone.',
           'Because it is private, it shows what Rhodes believed, not what he thought would persuade an audience. A speech and a private writing are different kinds of evidence.'
         ],
         ask: 'What does "the finest race" assume about everyone else?',
         listenFor: 'That other peoples are lesser, and that their lands would be better off ruled by the British.',
-        ap: 'Sourcing: audience and purpose. A private writing has no audience to persuade.'
+        ap: 'Sourcing: audience and purpose. A private writing was not aimed at a public audience to persuade.'
       }
     },
     {
@@ -454,7 +454,7 @@ window.BEHISTORICAL_TEACHING = {
           { label: 'Rivals', text: 'The great powers measure themselves against each other.' },
           { label: 'The score', text: 'An empire means a **first-rank** power.' },
           { label: 'Ferry, 1885', text: 'France must not "descend from the first rank to the third or the fourth."' },
-          { label: 'Bülow, 1897', key: true, text: 'Germany demands **"our place in the sun."**' }
+          { label: 'Bülow, 1897', key: true, text: 'Germany demands **"our place in the sun"** (translated from German).' }
         ],
         links: ['so', 'so', 'so', 'and']
       },
@@ -626,7 +626,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         land: [
           'This is the objective\'s answer. The ideas were not the only cause: factories wanted cotton, rubber and markets (6.4 and 6.5), and steamships, rifles and quinine made conquest possible (6.2).',
-          'What the ideas did was different. They persuaded: parliaments to vote the money, young men to enlist, churchgoers to give, officials to believe they were doing good.',
+          'What the ideas did was different. They persuaded: parliaments to vote the money, young men to volunteer, churchgoers to give, officials to believe they were doing good.',
           'They reinforced each other: Ferry put race, nation and duty in one speech; Bülow put flag and faith in one sentence.',
           'They were hard to argue with: if a conquest succeeded, Social Darwinism called it proof; if a people resisted, the civilizing mission called it a sign they needed civilizing.'
         ],
@@ -641,11 +641,11 @@ window.BEHISTORICAL_TEACHING = {
       footer: '**Empire had to be sold at home. Four ideas sold it. None of them asked the people it was about.**',
       template: {
         steps: [
-          { label: 'Context', text: 'Industrial power and rivalry; parliaments, taxpayers, newspapers.' },
+          { label: 'Context', text: 'Industrial needs and power; rivalry; parliaments, taxpayers, newspapers.' },
           { label: 'The need', text: 'An empire needed people at home to **pay, serve, give and believe**.' },
           { label: 'Four ideas', text: '**Science, nation, duty, faith**.' },
           { label: 'The effect', text: 'Votes for money, men in uniform, missionaries abroad.' },
-          { label: 'Result', key: true, text: 'Empire grew faster and was **harder to oppose**.' }
+          { label: 'Result', key: true, text: 'Empire won votes, recruits and donors, and was **harder to oppose**.' }
         ],
         links: ['so', 'so', 'which', 'so']
       },

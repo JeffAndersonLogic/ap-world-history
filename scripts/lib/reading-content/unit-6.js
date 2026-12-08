@@ -65,7 +65,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "By the late 1800s, the countries building empires were run more and more by elected parliaments. Taxpayers paid for every army sent overseas, and voters chose the people who voted that money. Young men had to sign up as soldiers and officials. Churchgoers gave the money that sent missionaries abroad. And cheap newspapers carried every far-off campaign to millions of readers. So a government that wanted an empire had to <strong>persuade</strong> the people at home that it was right."
+            "html": "By the late 1800s, the countries building empires were run more and more by elected parliaments. Taxpayers paid for many of the armies sent overseas, and voters chose the people who voted that money. Governments needed young men willing to serve as soldiers and officials. Churchgoers gave the money that sent missionaries abroad. And cheap newspapers carried every far-off campaign to millions of readers. So a government that wanted an empire had to <strong>persuade</strong> the people at home that it was right."
           },
           {
             "type": "p",
@@ -101,7 +101,7 @@ module.exports = {
         ],
         "callout": {
           "label": "AP Thinking, Contextualization",
-          "raw": "<p><strong>Put the speech inside a bigger story.</strong> To contextualize Ferry's speech, ask what larger developments explain it: a France beaten by Germany in 1870 and 1871 and worried about its rank, a parliament that had to vote the money, and factories looking for buyers. Each one helps explain why he said what he said.</p>"
+          "raw": "<p><strong>Put the speech inside a bigger story.</strong> A speech answers its own time. To contextualize one, step back from the words and ask what was happening in the country and the world when the speaker stood up. Name one larger development, then show how it helps explain what the speaker chose to say. You will try this with Ferry in the Skill Builder.</p>"
         }
       },
       {
@@ -142,7 +142,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "Germany came late to empire. In 1897 its foreign secretary, Bernhard von Bülow, told the German parliament that Germany's missionaries, merchants and flag must be respected in China like any other power's, and summed up: \"we do not want to put anyone in our shadow, but we also demand our place in the sun.\" Members called out \"Bravo!\""
+            "html": "Germany came late to empire. In 1897 its foreign secretary, Bernhard von Bülow, told the German parliament that Germany's missionaries, merchants and flag must be respected in China like any other power's, and summed up: \"we do not want to put anyone in our shadow, but we also demand our place in the sun.\" Members called out \"Bravo!\" (His words are translated from German.)"
           },
           {
             "type": "p",
@@ -151,7 +151,7 @@ module.exports = {
         ],
         "callout": {
           "label": "AP Thinking, Causation",
-          "raw": "<p><strong>Ideas reinforce each other.</strong> Bülow's one sentence about China joins the nation (\"our place in the sun\") to faith (German missionaries). Ferry joined three ideas in one speech. Look for the ideas working together.</p>"
+          "raw": "<p><strong>Ideas reinforce each other.</strong> Bülow's sentence about China joins the flag (the nation) to German missionaries (faith). Ferry joined three ideas in one speech. Look for the ideas working together.</p>"
         }
       },
       {
@@ -177,7 +177,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "Clemenceau called Ferry's case a claim that force comes before right. The justifications were arguments, and arguments could be answered."
+            "html": "Clemenceau's words are translated from French too. He called Ferry's case a claim that force comes before right. The justifications were arguments, and arguments could be answered."
           }
         ],
         "callout": {
@@ -192,7 +192,7 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "From the 1790s, a Protestant religious revival in Britain founded missionary societies: the Baptist Missionary Society in 1792, the London Missionary Society in 1795 and the Church Missionary Society in 1799. Ordinary churchgoers paid for them. Each <span class=\"kt\">missionary</span> was sent to Asia, Africa or the Pacific to win <span class=\"kt\">religious conversion</span>: to bring people to Christianity. Catholic missions grew too, many of them French."
+            "html": "From the 1790s, a Protestant religious revival in Britain founded missionary societies: the Baptist Missionary Society in 1792, the London Missionary Society in 1795 and the Church Missionary Society in 1799. Ordinary churchgoers paid for them. Each <span class=\"kt\">missionary</span> they sent went to Asia, Africa, the Pacific or beyond to win <span class=\"kt\">religious conversion</span>: to bring people to Christianity. Catholic missions grew too, many of them French."
           },
           {
             "type": "p",
@@ -215,7 +215,7 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "The four ideas were not the only causes of empire. What they did was different: they <strong>persuaded</strong>. They got parliaments to vote the money, young men to enlist, churchgoers to give, and officials to believe they were doing good."
+            "html": "The four ideas were not the only causes of empire. What they did was different: they <strong>persuaded</strong>. They got parliaments to vote the money, young men to volunteer, churchgoers to give, and officials to believe they were doing good."
           },
           {
             "type": "p",

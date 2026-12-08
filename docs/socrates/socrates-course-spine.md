@@ -840,7 +840,7 @@ Strong answer checklist: Write a thesis that takes a side and names a change and
 - Unit 6: Learning Objective A (Learning Objective): Explain how ideologies contributed to the development of imperialism from 1750 to 1900.
 - KC-5.2.III (Cultural Developments and Interactions): A range of cultural, religious, and racial ideologies were used to justify imperialism, including Social Darwinism, nationalism, the concept of the civilizing mission, and the desire to religiously convert indigenous populations.
 
-**Expected evidence terms.** persuade, parliament, voters, taxpayers, money, soldiers, enlist, churchgoers, missionaries, newspapers, officials, Social Darwinism, survival of the fittest, Spencer, Darwin, racial hierarchy, race, Rhodes, nationalism, rank, place in the sun, Bülow, Ferry, civilizing mission, duty, civilize, Macaulay, Kipling, burden, paternalism, conversion, convert, Christianity, missionary, Livingstone, ideology, justify, contributed, cause, because, led to, 1885, Clemenceau, reinforced, factories, raw materials, markets, steamships, weapons, left out, never asked.
+**Expected evidence terms.** persuade, parliament, voters, taxpayers, money, soldiers, enlist, volunteer, churchgoers, missionaries, newspapers, officials, Social Darwinism, survival of the fittest, Spencer, Darwin, racial hierarchy, race, Rhodes, nationalism, rank, place in the sun, Bülow, Ferry, civilizing mission, duty, civilize, Macaulay, Kipling, burden, paternalism, conversion, convert, Christianity, missionary, Livingstone, ideology, justify, contributed, cause, because, led to, 1885, Clemenceau, reinforced, factories, raw materials, markets, steamships, weapons, left out, never asked.
 
 **AP skill focus.** Contextualization practice.
 

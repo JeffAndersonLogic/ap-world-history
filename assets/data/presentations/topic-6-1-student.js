@@ -107,7 +107,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "steps": [
           {
             "label": "Parliaments",
-            "text": "Elected parliaments **voted the money** for every expedition."
+            "text": "Elected parliaments **voted the money** for many expeditions."
           },
           {
             "label": "Voters",
@@ -115,7 +115,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "Soldiers",
-            "text": "Young men had to enlist as soldiers and officials."
+            "text": "Governments needed young men to serve as soldiers and officials."
           },
           {
             "label": "Churches",
@@ -140,7 +140,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "split-matrix",
       "eyebrow": "I · Why an Empire Needed Reasons · 2",
       "title": "One speech, three reasons: Paris, 28 July 1885.",
-      "footer": "Ferry asked the Chamber of Deputies to pay for an expedition to Madagascar. The Chamber voted the money.",
+      "footer": "Ferry urged the Chamber of Deputies to vote the government's request for money for an expedition to Madagascar. The Chamber voted the money.",
       "kc": "KC-5.2.III",
       "template": {
         "columns": [
@@ -220,7 +220,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "source-quote",
       "eyebrow": "II · \"Science\" Says So · Rhodes, 1877",
       "title": "A racial hierarchy, in one sentence.",
-      "footer": "Rhodes made a fortune from South African diamonds. He wrote this for himself; it was not published in his lifetime.",
+      "footer": "Rhodes made a fortune from South African diamonds. He wrote this privately; a version was printed only after he died in 1902.",
       "kc": "KC-5.2.III",
       "template": {
         "quote": "I contend that we are the finest race in the world and that the more of the world we inhabit the better it is for the human race.",
@@ -266,7 +266,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "label": "Bülow, 1897",
             "key": true,
-            "text": "Germany demands **\"our place in the sun.\"**"
+            "text": "Germany demands **\"our place in the sun\"** (translated from German)."
           }
         ],
         "links": [
@@ -334,7 +334,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "visual": {
           "url": "../assets/images/commons/georges-clemenceau-nadar-d28afd.jpg",
           "alt": "An oval sepia portrait photograph of a man with short hair and a drooping moustache, in a dark suit and bow tie, looking to the right",
-          "credit": "Georges Clemenceau, photograph by Nadar, 1870s · Public domain",
+          "credit": "Georges Clemenceau, photograph by Nadar, probably 1870s · Public domain",
           "ratio": 0.778,
           "position": "50% 30%"
         }
@@ -382,7 +382,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "visual": {
           "url": "../assets/images/commons/david-livingstone-photograph-by-maull-polyblank-wellcome-v0026725-b2f686.jpg",
           "alt": "A sepia studio photograph of a seated man with dark hair and a moustache, in a dark coat and checked trousers, one arm resting on a table beside a rolled paper",
-          "credit": "David Livingstone, photograph by Maull & Polyblank, London · Wellcome Collection, public domain",
+          "credit": "David Livingstone, photograph by Maull & Polyblank, London · Wellcome Collection, CC BY 4.0",
           "ratio": 0.737,
           "position": "50% 30%"
         }
@@ -434,7 +434,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "steps": [
           {
             "label": "Context",
-            "text": "Industrial power and rivalry; parliaments, taxpayers, newspapers."
+            "text": "Industrial needs and power; rivalry; parliaments, taxpayers, newspapers."
           },
           {
             "label": "The need",
@@ -451,7 +451,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "label": "Result",
             "key": true,
-            "text": "Empire grew faster and was **harder to oppose**."
+            "text": "Empire won votes, recruits and donors, and was **harder to oppose**."
           }
         ],
         "links": [

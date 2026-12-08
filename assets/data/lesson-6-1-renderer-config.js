@@ -5,7 +5,7 @@
   lesson.meta.feedbackToolUrl = 'https://student.magicschool.ai/s/login?joinCode=czwb9Q';
   lesson.beInTheRoom = {
     url: '../beintheroom/unit-6/the-madagascar-vote.html',
-    desc: 'On 28 July 1885 Jules Ferry asked France\'s Chamber of Deputies to pay for a military expedition to Madagascar, with reasons about French factories, France\'s rank among the great powers, and a “duty to civilize.” You are a deputy, and you must decide how to vote. Nobody from Madagascar sits in the Chamber.'
+    desc: 'On 28 July 1885 Jules Ferry urged France\'s Chamber of Deputies to vote the government\'s request for money for a military expedition to Madagascar, with reasons about French factories, France\'s rank among the great powers, and a “duty to civilize.” You are a deputy, and you must decide how to vote. Nobody from Madagascar sits in the Chamber.'
   };
   lesson.classPresentation = {
     title: 'Class Slides: Selling Empire at Home',
@@ -33,13 +33,13 @@
       "prompt": "NOTICE the words under the picture, the phrase they borrow from Kipling, and the small scene in the lower right corner. INFER which of the four ideas a soap company expected its readers to recognize. What does an advertisement like this suggest about how far that idea had spread by 1899?"
     },
     {
-      "title": "Ferry asks for the money",
+      "title": "Ferry urges the vote",
       "label": "Speech · Jules Ferry, Chamber of Deputies, Paris, 28 July 1885 (translated from French)",
       "sourceText": [
         "“The superior races have a right because they have a duty. They have the duty to civilize the inferior races.”",
         "A nation that stays at home would “descend from the first rank to the third or the fourth.”"
       ],
-      "caption": "Jules Ferry, a former prime minister of France, asking the Chamber of Deputies to pay for a military expedition to Madagascar.",
+      "caption": "Jules Ferry, a former prime minister of France, urging the Chamber of Deputies to vote money for a military expedition to Madagascar.",
       "prompt": "Which of the four ideologies does each quotation belong to? Ferry needed the deputies' votes: why might a speaker put two different kinds of reasons in one speech?"
     },
     {
@@ -59,8 +59,8 @@
         "“I contend that we are the finest race in the world and that the more of the world we inhabit the better it is for the human race.”",
         "“I contend that every acre added to our territory means in the future birth to some more of the English race who otherwise would not be brought into existence.”"
       ],
-      "caption": "Rhodes wrote this for himself in 1877, at age 23, and it was not published in his lifetime.",
-      "prompt": "Which ideology is this? Rhodes wrote it for himself, not for an audience: what can a private writing tell you that a public speech cannot?"
+      "caption": "Rhodes wrote this in 1877, at age 23, as a private statement of his ideas. Years later he sent a copy to the journalist W. T. Stead, who printed a version of it after Rhodes died in 1902.",
+      "prompt": "Which ideology is this? Rhodes did not write it for a public audience: what can a private writing tell you that a public speech cannot?"
     },
     {
       "title": "Livingstone at Cambridge",

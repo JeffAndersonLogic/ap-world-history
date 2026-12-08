@@ -45,7 +45,7 @@ window.BEHISTORICAL_LESSON = {
       kc: "KC-5.2.III, the four ideologies used to justify imperialism"
     },
     {
-      target: "I can explain how these ideologies contributed to imperialism, alongside its other causes, and what the arguments left out.",
+      target: "I can explain how these ideologies contributed to imperialism, how they reinforced each other, what other causes worked alongside them, and what the arguments left out.",
       kc: "Unit 6 Learning Objective A, how ideologies contributed to imperialism"
     }
   ],
@@ -60,7 +60,7 @@ window.BEHISTORICAL_LESSON = {
       kc: "The four ideologies"
     },
     {
-      criteria: "I can explain how the ideologies helped cause imperialism by persuading people, name another cause of imperialism, and name one thing the arguments left out.",
+      criteria: "I can explain how the ideologies helped cause imperialism by persuading people and how they reinforced each other, name another cause of imperialism, and name one thing the arguments left out.",
       kc: "Causation: one cause among several"
     }
   ],
@@ -95,27 +95,27 @@ window.BEHISTORICAL_LESSON = {
 
   map: {
     title: "Map: Arguments for Empire, Where Made and Where Aimed",
-    intro: "This topic is about arguments, and arguments have places too. They were made in the capitals of the countries building empires, in speeches, books, and newspapers, and they were aimed at places those countries wanted to rule. This map marks only the places this topic names.",
+    intro: "This topic is about arguments, and arguments have places too. Many were made in the capitals of the countries building empires, in speeches, books, and newspapers, and they were aimed at places those countries wanted to rule. This map marks only the places this topic names.",
     url: "../assets/images/instructional-maps/topic-6-1.svg",
     sourceUrl: "../assets/images/instructional-maps/topic-6-1.svg",
-    caption: "BeHistorical reference map. Dots mark cities where an argument for empire was made; shaded regions mark places an argument was about. Regions are approximate.",
+    caption: "BeHistorical reference map. Dots mark cities where arguments for empire were made or organized; shaded regions mark places an argument was about. Regions are approximate.",
     notes: [
-      "Find the three cities where arguments in this topic were made: Paris, Berlin, and London.",
-      "Follow arrow 1 from Paris to Madagascar: in 1885 Jules Ferry asked France's parliament to pay for an expedition there.",
+      "Find Paris and Berlin, where Ferry and Bülow made their speeches, and London, where the missionary societies were based.",
+      "Follow arrow 1 from Paris to Madagascar: in 1885 Jules Ferry urged France's parliament to vote money for an expedition there.",
       "Follow arrow 2 from Berlin to China: in 1897 Bernhard von Bülow told Germany's parliament that Germany demanded its \"place in the sun.\"",
       "Find India, Vietnam, the Philippines, and southern Africa, and read what the key says was argued about each.",
       "Notice the distance: the people each argument was about lived far from the rooms where it was made."
     ],
     key: [
-      { label: "Paris", detail: "In July 1885 Jules Ferry asked the Chamber of Deputies to pay for an expedition to Madagascar, and Georges Clemenceau answered him." },
+      { label: "Paris", detail: "In July 1885 Jules Ferry urged the Chamber of Deputies to vote money for an expedition to Madagascar, and Georges Clemenceau answered him." },
       { label: "Berlin", detail: "In 1897 Bernhard von Bülow told the German parliament that Germany demanded \"our place in the sun,\" in a speech about German claims in China." },
       { label: "London", detail: "From the 1790s, missionary societies paid for by churchgoers sent missionaries to Asia, Africa, and the Pacific." },
       { label: "India", detail: "In 1835 Thomas Macaulay argued for English-language schools in British India." },
       { label: "Vietnam", detail: "In 1858 France and Spain sent warships, giving the execution of Catholic missionaries as a reason." },
       { label: "The Philippines", detail: "In 1899 Rudyard Kipling urged the United States, which had just taken the Philippines, to \"Take up the White Man's burden.\"" },
-      { label: "Southern Africa", detail: "Cecil Rhodes made his fortune from diamonds there; in 1877 he wrote that the British were \"the finest race in the world.\"" }
+      { label: "Southern Africa", detail: "Cecil Rhodes made his fortune from diamonds there, beginning in the 1870s." }
     ],
-    prompt: "The arguments on this map were made in Paris, Berlin, and London, about people in Madagascar, China, India, Vietnam, the Philippines, and southern Africa. Who was in the room when each argument was made, and who was not? Why does that matter?"
+    prompt: "Ferry spoke in Paris about Madagascar, and Bülow spoke in Berlin about China. Who was in the room when Ferry and Bülow spoke, and who was not? Why does that matter?"
   },
 
   deepReading: {
@@ -137,9 +137,9 @@ window.BEHISTORICAL_LESSON = {
       {
         title: "Power Was Not Enough",
         bullets: [
-          "By the late 1800s, parliaments **voted the money** for armies overseas, and voters chose those parliaments. Young men had to enlist, and churchgoers paid for missions.",
+          "By the late 1800s, parliaments **voted the money** for armies overseas, and voters chose those parliaments. Governments needed young men willing to serve as soldiers and officials, and churchgoers paid for missions.",
           "So a government that wanted an empire had to **persuade people at home**. The arguments it used were **ideologies**, ideas about how the world works and what is right.",
-          "On 28 July 1885, Jules Ferry asked France's Chamber of Deputies to pay for an expedition to Madagascar, and gave three kinds of reasons: economic, \"civilization,\" and \"political and patriotic.\" The Chamber voted the money."
+          "On 28 July 1885, Jules Ferry urged France's Chamber of Deputies to vote the government's request for money for an expedition to Madagascar, and gave three kinds of reasons: economic, \"civilization,\" and \"political and patriotic\" (translated from French). The Chamber voted the money."
         ],
         image: {
           title: "Jules Ferry",
@@ -166,7 +166,7 @@ window.BEHISTORICAL_LESSON = {
         title: "A Place in the Sun: Nationalism",
         bullets: [
           "After Germany unified in 1871, the great powers measured themselves against each other, and **colonies became a way to keep score**.",
-          "Ferry warned that a France that stayed home would fall \"from the first rank to the third or the fourth.\" In 1897 Germany's Bernhard von Bülow demanded \"our **place in the sun**.\"",
+          "Ferry warned that a France that stayed home would fall \"from the first rank to the third or the fourth.\" In 1897 Germany's Bernhard von Bülow demanded \"our **place in the sun**\" (both translated).",
           "**Nationalism** made empire feel like patriotism: to doubt the empire was to doubt your own country."
         ],
         image: {
@@ -180,8 +180,8 @@ window.BEHISTORICAL_LESSON = {
         title: "A Duty to \"Civilize\"",
         bullets: [
           "The **civilizing mission** claimed that ruling others was a duty that brought them schools, railways, law, and medicine. In British India in 1835, Thomas Macaulay argued for English-language schools.",
-          "Ferry, 1885: \"The superior races have a right because they have a duty. They have the duty to civilize the inferior races.\" Kipling, 1899, to the United States: \"Take up the White Man's burden.\"",
-          "That is **paternalism**, treating whole peoples as children who need a guardian. A few days after Ferry spoke, **Georges Clemenceau** answered: \"Superior races? Inferior races? That is easily said!\""
+          "Ferry, 1885: \"The superior races have a right because they have a duty. They have the duty to civilize the inferior races.\" (Translated from French.) Kipling, 1899, to the United States: \"Take up the White Man's burden.\"",
+          "That is **paternalism**, treating whole peoples as children who need a guardian. A few days after Ferry spoke, **Georges Clemenceau** answered: \"Superior races? Inferior races? That is easily said!\" (translated from French)"
         ],
         image: {
           title: "Rudyard Kipling, 1899",
@@ -208,14 +208,14 @@ window.BEHISTORICAL_LESSON = {
         title: "How the Ideas Helped Cause Empire",
         bullets: [
           "The ideas were **one cause among several**: factories' needs (Topics 6.4 and 6.5) and new ships and weapons (Topic 6.2) mattered too.",
-          "The ideas **persuaded**: parliaments to vote the money, young men to enlist, churchgoers to give, officials to believe they were doing good. They **reinforced each other**, and they were **hard to argue with**.",
+          "The ideas **persuaded**: parliaments to vote the money, young men to volunteer, churchgoers to give, officials to believe they were doing good. They **reinforced each other**, and they were **hard to argue with**.",
           "Every one of these arguments was about people who were not in the room when it was made."
         ],
         image: {
           title: "Georges Clemenceau",
           url: "../assets/images/commons/georges-clemenceau-nadar-d28afd.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:Georges_Clemenceau_Nadar.jpg",
-          caption: "Georges Clemenceau, photographed by Nadar in the 1870s. In July 1885 he answered Ferry's speech in the Chamber of Deputies."
+          caption: "Georges Clemenceau, photographed by Nadar, probably in the 1870s. In July 1885 he answered Ferry's speech in the Chamber of Deputies."
         }
       }
     ],
@@ -229,9 +229,9 @@ window.BEHISTORICAL_LESSON = {
   },
 
   beSurreal: {
-    title: "BeSurreal: The Night Before the Vote",
-    desc: "Paris, July 1885. You are a deputy in France's parliament, and tomorrow you vote on money for a war in Madagascar.",
-    intro: "You are a deputy in France's Chamber of Deputies, elected by the men of a small town in the south. Tonight, 28 July 1885, you walk home along the Seine after a long sitting. This afternoon Jules Ferry spoke for the money to send soldiers to Madagascar: new markets for French factories, France's rank among the great powers, and the \"duty to civilize the inferior races.\" The deputies around you cheered and shouted. Your voters back home are farmers and shopkeepers, and their taxes would pay for the expedition. Your priest reminds you that French missionaries work in Madagascar. The newspaper you read at breakfast says France must not fall behind Britain and Germany. And you know that Georges Clemenceau will answer Ferry in a few days.",
+    title: "BeSurreal: Before the Vote",
+    desc: "Paris, July 1885. You are a deputy in France's parliament, and in a few days you vote on money for a war in Madagascar.",
+    intro: "You are a deputy in France's Chamber of Deputies, elected by the men of a small town in the south. Tonight, 28 July 1885, you walk home along the Seine after a long sitting. This afternoon Jules Ferry spoke for the money to send soldiers to Madagascar: new markets for French factories, France's rank among the great powers, and the \"duty to civilize the inferior races.\" The deputies around you cheered and shouted. Your voters back home are farmers and shopkeepers, and their taxes would pay for the expedition. Your priest reminds you that French missionaries work in Madagascar. The newspaper you read at breakfast says France must not fall behind Britain and Germany. In a few days, after Georges Clemenceau answers Ferry, you will vote on the money.",
     detail: "You have never been to Madagascar. Nobody from Madagascar sits in the Chamber. The only people you have to answer to tonight are in France.",
     prompt: "Which of Ferry's reasons would be hardest for you to vote against, and why? Who in your town would that reason persuade? Then name one question nobody in the Chamber asked the people of Madagascar. Use your answer to explain how an argument for empire did its work at home."
   },
@@ -246,7 +246,7 @@ window.BEHISTORICAL_LESSON = {
       { label: "Connect them", text: "Say how the bigger story explains the specific thing. Example: \"Because towns were competing, the board member argued that a stadium would keep the town from falling behind its neighbors.\"" },
       { label: "Write it in one sentence", text: "Use this frame: \"[Specific thing] happened inside [bigger story]: [how the bigger story explains it].\"" }
     ],
-    prompt: "Now do it with a real speech. On 28 July 1885, Jules Ferry asked France's Chamber of Deputies to pay for a military expedition to Madagascar. He said that France's factories needed new places to sell their goods; that a great nation that stayed at home would \"descend from the first rank to the third or the fourth\"; and that \"the superior races have a right because they have a duty. They have the duty to civilize the inferior races.\" (Translated from French.) First, describe the specific thing: who spoke, where, when, and what he was asking for. Second, name ONE bigger story from the lesson that this speech is part of: rivalry among the great powers after 1871, industrial factories looking for markets (Unit 5), or a parliament that had to be persuaded to pay. Third, explain how that bigger story helps explain why Ferry said what he said. Fourth, write one sentence with the frame.",
+    prompt: "Now do it with a real speech. On 28 July 1885, Jules Ferry urged France's Chamber of Deputies to vote the government's request for money for a military expedition to Madagascar. He said that France's factories needed new places to sell their goods; that a great nation that stayed at home would \"descend from the first rank to the third or the fourth\"; and that \"the superior races have a right because they have a duty. They have the duty to civilize the inferior races.\" (Translated from French.) First, describe the specific thing: who spoke, where, when, and what he was asking for. Second, name ONE bigger story from the lesson that this speech is part of: rivalry among the great powers after 1871, industrial factories looking for markets (Unit 5), or a parliament that had to be persuaded to pay. Third, explain how that bigger story helps explain why Ferry said what he said. Fourth, write one sentence with the frame.",
     criteria: [
       "I described the specific thing: who spoke, where, when, and what he asked for.",
       "I named one bigger story the speech is part of, with a detail from the lesson.",
@@ -271,7 +271,7 @@ window.BEHISTORICAL_LESSON = {
       prompt: "Answer in three steps. (1) Name TWO groups of people at home that a government building an empire in the late 1800s needed, and say what it needed from each. (2) Explain why that meant the government had to persuade them. (3) For EACH of the four ideologies (Social Darwinism, nationalism, the civilizing mission, and the desire to convert people to Christianity), say in one or two sentences what it claimed, and name one person from the lesson who made that argument.",
       responseType: "Checkpoint 1",
       skill: "Contextualization",
-      terms: ["persuade", "parliament", "voters", "taxpayers", "money", "soldiers", "enlist", "churchgoers", "missionaries", "newspapers", "officials", "Social Darwinism", "survival of the fittest", "Spencer", "Darwin", "racial hierarchy", "race", "Rhodes", "nationalism", "rank", "place in the sun", "Bülow", "Ferry", "civilizing mission", "duty", "civilize", "Macaulay", "Kipling", "burden", "paternalism", "conversion", "convert", "Christianity", "missionary", "Livingstone", "ideology", "justify"],
+      terms: ["persuade", "parliament", "voters", "taxpayers", "money", "soldiers", "enlist", "volunteer", "churchgoers", "missionaries", "newspapers", "officials", "Social Darwinism", "survival of the fittest", "Spencer", "Darwin", "racial hierarchy", "race", "Rhodes", "nationalism", "rank", "place in the sun", "Bülow", "Ferry", "civilizing mission", "duty", "civilize", "Macaulay", "Kipling", "burden", "paternalism", "conversion", "convert", "Christianity", "missionary", "Livingstone", "ideology", "justify"],
       focus: ["Name two groups at home an empire needed, and what it needed from each.", "Explain why the government had to persuade them.", "Say what each of the four ideologies claimed.", "Name one person who made each argument."]
     },
     {
@@ -279,10 +279,10 @@ window.BEHISTORICAL_LESSON = {
       subtitle: "Checks Learning Target 3 and Success Criterion 3, and Unit 6 Learning Objective A: how ideologies contributed to the development of imperialism from 1750 to 1900.",
       cardDesc: "How the four ideologies contributed to imperialism, alongside its other causes, and what the arguments left out.",
       learningTargets: [
-        "I can explain how these ideologies contributed to imperialism, alongside its other causes, and what the arguments left out."
+        "I can explain how these ideologies contributed to imperialism, how they reinforced each other, what other causes worked alongside them, and what the arguments left out."
       ],
       successCriteria: [
-        "I can explain how the ideologies helped cause imperialism by persuading people, name another cause of imperialism, and name one thing the arguments left out."
+        "I can explain how the ideologies helped cause imperialism by persuading people and how they reinforced each other, name another cause of imperialism, and name one thing the arguments left out."
       ],
       prompt: "Explain how ideologies contributed to the development of imperialism from 1750 to 1900. (1) Choose TWO of the four ideologies and explain how each one helped empire happen: who did it persuade, and to do what? Use a specific example for each. (2) Explain how the two ideologies reinforced each other. (3) Name ONE cause of imperialism that was not an ideology. (4) Explain one thing these arguments left out, and why that mattered.",
       responseType: "Checkpoint 2",
