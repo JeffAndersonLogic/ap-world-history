@@ -263,7 +263,7 @@ module.exports = {
         {
           heading: 'A Muslim dynasty, a Hindu majority',
           blocks: [
-            { p: `The Mughal dynasty began in <span class="num">1526</span>, when Babur (a prince from Central Asia) won a battle at Panipat. Its emperors were Muslims. Most of their subjects were Hindus.` },
+            { p: `The Mughal dynasty (a family of rulers) began in <span class="num">1526</span>, when Babur (a prince from Central Asia) won a battle at Panipat. Its emperors were Muslims. Most of their subjects were Hindus.` },
             { p: `<b>Akbar</b> ruled from <span class="num">1556</span> to <span class="num">1605</span>. He made room for Hindus on purpose. In <span class="num">1564</span> he ended the <span class="kt">jizya</span> (a tax that non-Muslims paid under Islamic rule). From <span class="num">1562</span> he married daughters of the <b>Rajputs</b> (Hindu warrior kings of northwestern India). He made Rajput princes some of his highest commanders.` },
             { p: `Akbar was not only being generous. He needed Rajput armies and Hindu loyalty, and he won much of both (<a href="#chapter-t4-7">Topic 4.7</a>). Not every Rajput king joined him. Mewar fought on, and it made peace with the Mughals only in <span class="num">1615</span>, ten years after Akbar died. He also invited Jesuits (Catholic priests) from Goa to his court to debate religion. <a href="#r4-middle-east-peoples">The Middle East chapter</a> tells how the Ottomans also made room for many peoples.` }
           ]
@@ -336,7 +336,7 @@ module.exports = {
           heading: 'Fighting for the spice islands',
           blocks: [
             { p: `Nutmeg grew only on the tiny Banda Islands. In <span class="num">1621</span> VOC forces under Coen conquered them. They killed, enslaved or drove out most of the islanders. Then they handed the nutmeg groves to Dutch planters, who used enslaved workers. The Dutch and English companies also fought each other for these islands, as <a href="#r4-europe-rivals">the Europe chapter</a> tells.` },
-            { p: `Southeast Asian states fought back and chose their own allies. Mataram was the strongest state on Java. Its ruler Sultan Agung besieged Batavia in <span class="num">1628</span> and <span class="num">1629</span>, but he failed to take it.` },
+            { p: `Southeast Asian states fought back and chose their own allies. Mataram was the strongest state on Java. Its ruler Sultan Agung besieged Batavia (surrounded it to force it to give up) in <span class="num">1628</span> and <span class="num">1629</span>, but he failed to take it.` },
             { p: `In <span class="num">1641</span> the VOC took Malacca from Portugal with help from Johor. Johor's sultans were heirs of the rulers Portugal had driven out of Malacca. Portugal kept Goa and Diu.` }
           ]
         },

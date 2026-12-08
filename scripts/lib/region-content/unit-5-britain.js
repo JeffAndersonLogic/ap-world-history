@@ -104,7 +104,7 @@ module.exports = {
       accent: 'gold',
       name: 'Why Britain First',
       navLabel: 'Why Britain',
-      dates: '1700s to 1801 &nbsp;·&nbsp; Coal, water, food, law, cotton, and money',
+      dates: '1624 to 1801 &nbsp;·&nbsp; Coal, water, food, law, cotton, and money',
       thesis: `In 1750 almost everything in Britain was made by hand, as it was everywhere. Then Britain found a new way of making things. Its land and its people gave it the right mix of causes first.`,
       parts: [
         {
@@ -172,7 +172,7 @@ module.exports = {
       accent: 'rust',
       name: 'The Factory and the Engine',
       navLabel: 'Factory and steam',
-      dates: '1712 to 1860 &nbsp;·&nbsp; Cromford, Watt, coal, and the railway',
+      dates: '1712 to 1900 &nbsp;·&nbsp; Cromford, Watt, coal, and the railway',
       thesis: `The factory brought workers to the machines and gave each one a small job. Then the steam engine let factories run on coal. Britain became the world's workshop.`,
       parts: [
         {
@@ -246,7 +246,7 @@ module.exports = {
           heading: 'The Corn Laws',
           blocks: [
             { p: `Britain's <span class="kt">Corn Laws</span> kept cheap foreign grain out. ("Corn" meant grain.) A law of <span class="num">1815</span> banned foreign wheat until British prices were very high. From <span class="num">1828</span> a sliding tariff replaced the ban. The tax was highest when British prices were low.` },
-            { p: `High grain prices kept landowners' rents high, and landowners filled <span class="kt">Parliament</span> (Britain's lawmaking assembly). In <span class="num">1838</span> Manchester's factory owners and merchants began the Anti-Corn Law League. Cheap bread, they said, would help workers. Many workers who wanted the vote feared it would only let employers pay lower wages.` },
+            { p: `High grain prices kept landowners' rents high, and landowners filled <span class="kt">Parliament</span> (Britain's lawmaking assembly). In <span class="num">1838</span> Manchester's factory owners and merchants started a campaign against the Corn Laws. It became the Anti-Corn Law League. Cheap bread, they said, would help workers. Many workers who wanted the vote feared it would only let employers pay lower wages.` },
             { p: `In <span class="num">1845</span> disease destroyed much of Ireland's potato crop, and famine began. Prime Minister Robert Peel decided the Corn Laws must go. In <span class="num">1846</span> Parliament voted to repeal (end) them, and the grain tax fell in steps until <span class="num">1849</span>. By <span class="num">1860</span> Britain had also ended its tariffs on imported factory goods. It had chosen <span class="kt">free trade</span>.` },
             { note: {
               kind: 'howknow',
@@ -303,7 +303,7 @@ module.exports = {
           heading: 'Two new classes, and the old one',
           blocks: [
             { p: `The <span class="kt">middle class</span> ran from factory owners and bankers to doctors and clerks. Their place came from money and education, not land or titles. In <span class="num">1832</span> the Reform Act gave the vote to most middle-class men in the towns. The <span class="kt">industrial working class</span> owned no land or tools. They lived on wages, at the hours the employer set.` },
-            { p: `The old landed families kept their land, titles and much of their power. From <span class="num">1895</span> to <span class="num">1902</span> the prime minister was Lord Salisbury. He was a great landowner.` }
+            { p: `The old landed families kept their land, titles and much of their power. From <span class="num">1895</span> to <span class="num">1902</span>, a term that ran just past this unit's end, the prime minister was Lord Salisbury. He was a great landowner.` }
           ]
         },
         {
@@ -357,7 +357,7 @@ module.exports = {
           heading: 'Abolition and women\'s rights',
           blocks: [
             { p: `In <span class="num">1787</span> twelve men in London founded a society to end the slave trade. Nine were <span class="kt">Quakers</span> (members of a Christian group that had come to see slavery as a sin). Britain banned the slave trade in <span class="num">1807</span>. In <span class="num">1834</span> it began ending slavery in most of its empire, though freed people had to keep working for their former owners, unpaid, until <span class="num">1838</span> (<a href="#chapter-t5-1">Topic 5.1</a>). In parts of Europe, other reforms ended serfdom, as <a href="#r5-europe-nations">the Europe chapter</a> tells.` },
-            { p: `In <span class="num">1792</span> Mary Wollstonecraft published A Vindication of the Rights of Woman. Like other Enlightenment writers, she trusted reason. Women can reason, she argued, so they must be educated. "I do not wish them to have power over men; but over themselves," she wrote. She asked mostly for education and independence. She also wrote, briefly, that women "ought to have representatives" in government. Her book is early <span class="kt">feminism</span> (the belief that women should have equal rights).` },
+            { p: `In <span class="num">1792</span> Mary Wollstonecraft published A Vindication of the Rights of Woman. Like other writers of the Enlightenment (the movement that used reason to question old authority), she trusted reason. Women can reason, she argued, so they must be educated. "I do not wish them to have power over men; but over themselves," she wrote. She asked mostly for education and independence. She also wrote, briefly, that women "ought to have representatives" in government. Her book is early <span class="kt">feminism</span> (the belief that women should have equal rights).` },
             { p: `Later, British women asked for the vote themselves. In <span class="num">1866</span> John Stuart Mill presented their petition to Parliament. About 1,500 women had signed it. In <span class="num">1867</span> Mill asked Parliament to give women the vote, and it refused. From <span class="num">1869</span> some women who paid local taxes could vote in town elections.` }
           ]
         },

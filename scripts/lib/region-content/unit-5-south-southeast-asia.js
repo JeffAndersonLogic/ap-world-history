@@ -46,8 +46,9 @@
  * on his index, 1750 to 1900) and less per person (7 in 1750, 2 in 1880). Section 02 now teaches
  * the rise of Europe's and the United States' share (Bairoch: about 23 percent in 1750, about 86
  * percent in 1900), which its box quotes. Section 03 says trains carried inland crops to the ports
- * and trade grew, and its KC-5.1.IV quotation leaves out the list item "exploration", which no
- * Unit 5 region chapter teaches. The 1901 census is marked as just after the unit.
+ * and trade grew. Its KC-5.1.IV quotation is whole (review pass 5, BF1, 2026-12-08, replaced a cut
+ * that left out "exploration"), followed by a plain sentence saying the chapter does not tell the
+ * exploration part. The 1901 census is marked as just after the unit.
  */
 
 const CB = 'What the College Board says';
@@ -58,9 +59,9 @@ module.exports = {
   unit: '5',
   region: 'South and Southeast Asia',
   titleHtml: 'South and Southeast <em>Asia</em>',
-  deck: `In 1750 India's weavers sold cotton cloth on three continents. By 1900 India bought British machine-made cloth and sold raw cotton abroad. Yet many weavers were still at their looms, and Indian-owned mills were spinning thread. Steamships carried this trade, and they also carried millions of Indian and Chinese workers to Southeast Asia. There, in the Spanish Philippines, writers began to imagine a nation.`,
+  deck: `In 1750 India's weavers sold cotton cloth across Asia, Africa and Europe, and some of it reached the Americas. By 1900 India bought British machine-made cloth and sold raw cotton abroad. Yet many weavers were still at their looms, and Indian-owned mills were spinning thread. Steamships carried this trade, and they also carried millions of Indian and Chinese workers to Southeast Asia. There, in the Spanish Philippines, writers began to imagine a nation.`,
   inShort: [
-    `In 1750 India's hand weavers made cotton cloth that sold on three continents.`,
+    `In 1750 India's hand weavers made cotton cloth that sold across Asia, Africa and Europe.`,
     `Then British steam mills made cheaper cloth, and British rulers set trade rules that favored it.`,
     `By about 1830 India bought more cotton cloth than it sold, though many weavers kept weaving.`,
     `Railways and the telegraph tied India to the world, and steamships carried millions of migrants to Southeast Asia.`,
@@ -82,12 +83,12 @@ module.exports = {
       name: 'The World\'s Cloth Makers',
       navLabel: 'India in 1750',
       dates: 'About 1750 &nbsp;·&nbsp; Muslin, calico, and teak ships',
-      thesis: `In 1750 India's hand weavers made some of the finest and cheapest cotton cloth in the world. They sold it on three continents. Britain's own cotton makers grew up copying it.`,
+      thesis: `In 1750 India's hand weavers made some of the finest and cheapest cotton cloth in the world. They sold it across Asia, Africa and Europe, and some reached the Americas. Britain's own cotton makers grew up copying it.`,
       parts: [
         {
-          heading: 'Cloth for three continents',
+          heading: 'Cloth for the world',
           blocks: [
-            { p: `In 1750 India was famous for its cotton cloth. Its weavers made a very thin, fine cloth called <span class="kt">muslin</span>. They also made cheap <span class="kt">calico</span> (cotton cloth printed with colored patterns). Traders sold this cloth around the Indian Ocean and in the Middle East. They sold it in West Africa and in Europe, too.` },
+            { p: `In 1750 India was famous for its cotton cloth. Its weavers made a very thin, fine cloth called <span class="kt">muslin</span>. They also made cheap <span class="kt">calico</span> (cotton cloth printed with colored patterns). Traders sold this cloth around the Indian Ocean and in the Middle East. They sold it in West Africa and in Europe, too. Some even crossed the Pacific to Spanish America.` },
             { p: `All of it was made by hand. People spun the thread on wheels and wove it on looms, in homes and small workshops. Indian shipbuilders also built ocean-going ships out of teak (a strong wood).` },
             { p: `How much did India make? The economic historian Paul Bairoch made estimates. Around 1750, he thought, India made about a quarter of all the world's <span class="kt">manufactured goods</span> (things made by hand or machine, such as cloth, tools and ships). That was about as much as all of Europe together. Britain made under 2 percent (<a href="#chapter-t5-4">Topic 5.4</a>).` },
             { p: `Much of the world's cotton cloth came from India. Britain's cotton makers grew up copying it (<a href="#chapter-t5-3">Topic 5.3</a>). In the late 1700s British machines began spinning cotton. Their makers were trying to match what Indian hands already made. <a href="#r5-britain-factory">The Britain chapter</a> tells how those machines worked.` }
@@ -97,7 +98,7 @@ module.exports = {
           heading: 'A company that ruled',
           blocks: [
             { p: `India's rulers were changing, too. The Mughal Empire had ruled most of the subcontinent. In 1750 it was breaking up into smaller states. Over the next century, much of India came under the rule of the British <span class="kt">East India Company</span>. It was a trading company with its own army.` },
-            { p: `How the Company won that power belongs to Units 4 and 6. For this unit, one fact matters most. More and more, the people who set India's trade rules were British.` },
+            { p: `The Company came to India as a trader in Unit 4. How it conquered and ruled much of India is a Unit 6 story. For this unit, one fact matters most. More and more, the people who set India's trade rules were British.` },
             { note: {
               kind: 'howknow',
               label: 'How we know: estimates, not counts',
@@ -223,7 +224,7 @@ module.exports = {
               label: CB,
               paras: [
                 `In short: railways, steamships and the telegraph reached inland and led to more trade and migration.`,
-                `<a href="#chapter-t5-5">Topic 5.5</a>: "Railroads, steamships, and the telegraph made ... development, and communication possible in interior regions globally, which led to increased trade and migration."`,
+                `<a href="#chapter-t5-5">Topic 5.5</a>: "Railroads, steamships, and the telegraph made exploration, development, and communication possible in interior regions globally, which led to increased trade and migration." This chapter tells the development, communication, trade and migration parts, not the exploration.`,
               ]
             } }
           ]
@@ -303,7 +304,7 @@ module.exports = {
     intro: `The same story, sorted by its sides for review.`,
     argue: {
       move: 'Continuity and Change',
-      prompt: `In 1750 India's weavers sold cotton cloth on three continents. How much did India's place in the world's cloth making change between 1750 and 1900? Make a claim. Support it with one change and one continuity from this chapter. Then say who gained from the change and who lost.`
+      prompt: `In 1750 India's weavers sold cotton cloth across Asia, Africa and Europe. How much did India's place in the world's cloth making change between 1750 and 1900? Make a claim. Support it with one change and one continuity from this chapter. Then say who gained from the change and who lost.`
     },
     pairs: [
       {
@@ -319,7 +320,7 @@ module.exports = {
       {
         category: 'Social',
         title: 'Most people still worked the land and the loom, and millions moved',
-        body: `India's census of 1901, just after this unit ends, found about two-thirds of the people living by farming. In 1908, a few years later, about a million people in one province still lived from handloom weaving. From 1846 to 1940, McKeown counted more than 29 million departures of Indians and more than 19 million of Chinese, mostly to Southeast Asia. Many later went home.`
+        body: `India's census of 1901, just after this unit ends, found about two-thirds of the people living by farming. In 1908, a few years later, about a million people in one province still lived from handloom weaving. From 1846 to 1940, a count that runs past this unit's end, McKeown counted more than 29 million departures of Indians and more than 19 million of Chinese, mostly to Southeast Asia. Many later went home.`
       },
       {
         category: 'Intellectual',

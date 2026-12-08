@@ -192,7 +192,7 @@ module.exports = {
           heading: 'A plant on the same roads',
           blocks: [
             { p: `American crops reached China in the 1500s too. The <span class="kt">sweet potato</span> came by more than one route. One route probably ran overland into the southwestern province of Yunnan in the 1560s and 1570s. On another, the plant crossed the Pacific to the Spanish Philippines. Chinese merchants carried it on to Fujian. Officials there promoted it in <span class="num">1594</span>, during a famine. Maize came too.` },
-            { p: `Both crops grew on dry hills and uplands, where rice paddies could not be built. So over the next two centuries, peasant farming itself spread onto new ground.` },
+            { p: `Both crops grew on dry hills and uplands, where rice paddies could not be built. So over the next two centuries, partly after this unit ends, peasant farming itself spread onto new ground.` },
             { note: {
               kind: 'cb',
               label: CB,
@@ -239,7 +239,7 @@ module.exports = {
             { p: `In <span class="num">1637</span> and <span class="num">1638</span>, peasants rose up at <b>Shimabara</b>, near Nagasaki, and on the nearby Amakusa islands. Many of the rebels were Christian. The heavy taxes they rose against were their local lords' taxes, not the shogun's. At Shimabara the lord was <b>Matsukura Katsuie</b>. He kept charging heavy taxes through years of famine.` },
             { p: `The ban on Christianity was the shogunate's, and the local lords enforced it. So the rising was also local resistance to a central government that was taking more power for itself. The shogunate sent a huge army and crushed it. Later it executed Matsukura for ruling badly.` },
             { p: `In <span class="num">1639</span> the councilors banned Portuguese ships outright. The order gives the reason: the Portuguese "have secretly transported those who are going to propagate that religion." In other words, the shogunate accused them of sneaking in missionaries to spread Christianity.` },
-            { p: `The Dutch stayed, because they came to trade, not to preach. They worked for the Dutch East India Company (VOC). The Dutch government had chartered it in <span class="num">1602</span>. The charter gave it a monopoly on Dutch trade in Asia. No other Dutch merchant could trade there. After <span class="num">1639</span> they were the only Europeans allowed to trade in Japan. From <span class="num">1641</span> they were moved from the port of Hirado to <b>Dejima</b>, under Japanese watch. Dejima was a small artificial island in Nagasaki harbor. Chinese merchants kept trading at Nagasaki.` },
+            { p: `The Dutch stayed, because they came to trade, not to preach. They worked for the Dutch East India Company (VOC). The Dutch government had given it a charter (an official grant of special rights) in <span class="num">1602</span>. The charter gave it a monopoly on Dutch trade in Asia. No other Dutch merchant could trade there. After <span class="num">1639</span> they were the only Europeans allowed to trade in Japan. From <span class="num">1641</span> they were moved from the port of Hirado to <b>Dejima</b>, under Japanese watch. Dejima was a small artificial island in Nagasaki harbor. Chinese merchants kept trading at Nagasaki.` },
             { p: `Japan had chosen a <span class="kt">restrictive trade policy</span>: limits on who could trade, where, and in what.` },
             { note: {
               kind: 'misconception',
@@ -282,7 +282,7 @@ module.exports = {
       name: 'The Manchus Take China',
       navLabel: 'The Qing',
       dates: '1636 to 1750 &nbsp;·&nbsp; Conquest, a new elite, and more people',
-      thesis: `In 1644 the Manchus took Beijing and began to conquer China. They were a small people from north of the Great Wall. They kept the Chinese way of governing, put a new elite on top, and limited the Han majority. Underneath, farms and workshops kept going, and the population grew.`,
+      thesis: `In 1644 the Manchus took Beijing and began to conquer China. They were a small people from north of the Great Wall. They kept the Chinese way of governing, put a new elite (a small group with the most power or wealth) on top, and limited the Han majority. Underneath, farms and workshops kept going, and the population grew.`,
       parts: [
         {
           heading: 'The fall of the Ming',

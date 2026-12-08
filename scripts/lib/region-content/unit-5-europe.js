@@ -118,7 +118,7 @@ module.exports = {
             { p: `In <span class="num">1687</span> the English scientist Isaac Newton published laws of motion and gravity that explained both the planets and a falling apple. Many readers took a lesson: the world runs by laws that people can discover by observing and testing.` },
             { p: `Then writers turned the same method on people. In <span class="num">1689</span> the English philosopher John Locke argued that people are born with <span class="kt">natural rights</span>. These are rights to their "lives, liberties and estates" (property). Government, he said, rests on a <span class="kt">social contract</span>: people accept it so that it will protect their rights. No one may be "subjected to the political power of another, without his own consent."` },
             { p: `French writers pushed the questions further. In <span class="num">1748</span> Montesquieu argued for the <span class="kt">separation of powers</span>. One group makes the laws, another carries them out, and a third judges. Liberty, he said, is safest when power is divided.` },
-            { p: `Voltaire fought for <span class="kt">religious toleration</span> (freedom to hold any faith without punishment). In <span class="num">1762</span> a French court executed a Protestant named Jean Calas for killing his son to stop him from becoming a Catholic. Calas most likely did not commit the crime, and Voltaire campaigned to clear his name.` },
+            { p: `Voltaire fought for <span class="kt">religious toleration</span> (freedom to hold any faith without punishment). In <span class="num">1762</span> a French court executed a Protestant named Jean Calas for killing his son to stop him from becoming a Catholic. Calas most likely did not commit the crime, and Voltaire campaigned to clear his name. Historians call this movement of ideas, built on reason, the <span class="kt">Enlightenment</span>.` },
             { note: {
               kind: 'misconception',
               label: 'Common mistake to avoid',
@@ -164,7 +164,7 @@ module.exports = {
           heading: 'Debt and bread',
           blocks: [
             { p: `France had spent heavily to help the Americans win their revolution. <a href="#r5-americas-united-states">The Americas chapter</a> tells that war. Older war debts added to the cost. By <span class="num">1788</span> King Louis XVI's government was nearly bankrupt.` },
-            { p: `To raise taxes, the king called the <span class="kt">Estates-General</span>. This old assembly had three parts: the clergy, the nobles and everyone else. The clergy and nobles paid little in taxes. The <span class="kt">Third Estate</span> (most of the people) paid most of them. After a bad harvest in <span class="num">1788</span>, the price of bread soared.` },
+            { p: `To raise taxes, the king called the <span class="kt">Estates-General</span>. This old assembly had three parts: the <span class="kt">clergy</span> (priests and other church leaders), the nobles and everyone else. The clergy and nobles paid little in taxes. The <span class="kt">Third Estate</span> (most of the people) paid most of them. After a bad harvest in <span class="num">1788</span>, the price of bread soared.` },
             { p: `In June <span class="num">1789</span> the Third Estate declared itself the National Assembly. On 14 July a Paris crowd stormed the Bastille (a royal fortress) to seize its gunpowder.` }
           ]
         },
@@ -200,7 +200,7 @@ module.exports = {
                 `<a href="#chapter-t5-2">Topic 5.2</a>: "The ideas of Enlightenment philosophers, as reflected in revolutionary documents ... including ... the French “Declaration of the Rights of Man and of the Citizen” during the French Revolution ... influenced resistance to existing political authority, often in pursuit of independence and democratic ideals."`,
                 `<a href="#chapter-t5-2">Topic 5.2</a>: "People around the world developed a new sense of commonality based on language, religion, social customs, and territory. This was sometimes harnessed by governments to foster a sense of unity."`,
                 `<a href="#chapter-t5-1">Topic 5.1</a>: "Demands for women’s suffrage and an emergent feminism challenged political and gender hierarchies."`,
-                `An optional College Board example: "Olympe de Gouges's Declaration of the Rights of Woman and of the Female Citizen".`
+                `An optional College Board example: "Olympe de Gouges’s Declaration of the Rights of Woman and of the Female Citizen".`
               ]
             } }
           ]
@@ -229,7 +229,7 @@ module.exports = {
             { p: `The revolutions left new answers to an old question: how should a country be run? <span class="kt">Liberals</span> wanted a <span class="kt">constitution</span> (basic laws that even the government must follow). They wanted an elected <span class="kt">parliament</span> (a lawmaking assembly) to limit the government. These demands grew from Enlightenment ideas, such as natural rights and the separation of powers.` },
             { p: `They wanted rights such as a free press protected, but many wanted only men with property to vote. <span class="kt">Democracy</span> (rule by the people) pushed for the vote to reach all men.` },
             { p: `These ideas helped set off revolutions across Europe in <span class="num">1830</span> and <span class="num">1848</span>. In 1848 hard times after the bad harvests of 1845 to 1847 helped too. Crowds demanded constitutions and wider <span class="kt">suffrage</span> (the right to vote). That year France gave the vote to all adult men and ended slavery in its colonies for good. Most of the uprisings were crushed within two years, but the demands did not go away.` },
-            { p: `Religious faith moved reformers too. In <span class="num">1787</span> twelve men founded Britain's first society against the slave trade. Nine were Quakers (members of a Christian group that had come to see slavery as a sin). <a href="#r5-britain-calls">The Britain chapter</a> tells that story.` }
+            { p: `Religious faith moved reformers too. In <span class="num">1787</span> twelve men in London founded a society to end the slave trade. Nine were Quakers (members of a Christian group that had come to see slavery as a sin). <a href="#r5-britain-calls">The Britain chapter</a> tells that story.` }
           ]
         },
         {
@@ -299,7 +299,7 @@ module.exports = {
           heading: 'Russia comes later',
           blocks: [
             { p: `Russia's big growth came mostly after 1870. In the early 1870s a Welsh engineer named John Hughes built ironworks in the coal country of the southern Russian Empire, in today's eastern Ukraine.` },
-            { p: `Russia's government pushed industry on purpose. From <span class="num">1892</span> to <span class="num">1903</span>, Sergei Witte was Russia's minister of finance. His government borrowed large sums from foreign lenders. It spent the money on railways and new industry. Russia's industry grew fastest in the 1890s.` },
+            { p: `Russia's government pushed industry on purpose. From <span class="num">1892</span> to <span class="num">1903</span>, a term that ran past this unit's end, Sergei Witte was Russia's minister of finance. His government borrowed large sums from foreign lenders. It spent the money on railways and new industry. Russia's industry grew fastest in the 1890s.` },
             { p: `Russia's railways grew from 27 kilometers in <span class="num">1840</span> to more than 53,000 in <span class="num">1900</span>. Russia began the Trans-Siberian Railway in <span class="num">1891</span>, and Witte pushed it forward. By <span class="num">1904</span>, after this unit ends, trains could cross to the Pacific, reaching lands far from any sea.` },
             { p: `The railway carried peasant settlers east to farm Siberia. Their numbers grew most after 1900, when this unit ends, and by 1914 millions had come. Trains also carried Siberian wheat west to sell.` },
             { p: `Factory methods also spread beyond Europe, to the United States and Japan. <a href="#r5-americas-industry">The Americas chapter</a> and <a href="#r5-east-asia-japan-builds">the East Asia chapter</a> tell those stories.` },
@@ -331,7 +331,7 @@ module.exports = {
                 `<a href="#chapter-t5-4">Topic 5.4</a>: "As new methods of industrial production became more common in parts of northwestern Europe, they spread to other parts of Europe and the United States, Russia, and Japan."`,
                 `<a href="#chapter-t5-5">Topic 5.5</a>: "The “second industrial revolution” led to new methods in the production of steel, chemicals, electricity, and precision machinery during the second half of the 19th century."`,
                 `<a href="#chapter-t5-5">Topic 5.5</a>: "Railroads, steamships, and the telegraph made exploration, development, and communication possible in interior regions globally, which led to increased trade and migration."`,
-                `<a href="#chapter-t5-7">Topic 5.7</a>: "Western European countries began abandoning mercantilism and adopting free trade policies, partly in response to the growing acceptance of Adam Smith's theories of laissez-faire capitalism and free markets."`
+                `<a href="#chapter-t5-7">Topic 5.7</a>: "Western European countries began abandoning mercantilism and adopting free trade policies, partly in response to the growing acceptance of Adam Smith’s theories of laissez-faire capitalism and free markets."`
               ]
             } }
           ]
@@ -393,7 +393,7 @@ module.exports = {
               paras: [
                 `In short: Anger at those in power produced Marx's ideas, and workers organized in unions and parties.`,
                 `<a href="#chapter-t5-8">Topic 5.8</a>: "Discontent with established power structures encouraged the development of various ideologies, including those espoused by Karl Marx, and the ideas of socialism and communism."`,
-                `<a href="#chapter-t5-8">Topic 5.8</a>: "In industrialized states, many workers organized themselves, often in labor unions, to improve working conditions, limit hours, and gain higher wages. Workers' movements and political parties emerged in different areas, promoting alternative visions of society."`
+                `<a href="#chapter-t5-8">Topic 5.8</a>: "In industrialized states, many workers organized themselves, often in labor unions, to improve working conditions, limit hours, and gain higher wages. Workers’ movements and political parties emerged in different areas, promoting alternative visions of society."`
               ]
             } }
           ]

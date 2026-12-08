@@ -322,7 +322,7 @@ module.exports = {
         {
           heading: 'Fewer makers, a smaller share',
           blocks: [
-            { p: `Many of the region's makers lost their work. A <span class="kt">handloom</span> is a loom worked by hand and foot, with no engine. By one estimate, the Syrian city of Aleppo had about 40,000 handlooms in the 1700s. From <span class="num">1838</span> to <span class="num">1850</span> it had about 5,000.` },
+            { p: `Many of the region's makers lost their work. A <span class="kt">handloom</span> is a loom worked by hand and foot, with no engine. By one estimate, the Syrian city of Aleppo had about 40,000 handlooms in the 1700s. By the 1820s it had about 25,000. Historians are not sure how much of that first fall came from factory cloth. From <span class="num">1838</span> to <span class="num">1850</span>, when cheap British cloth was arriving in large amounts, it had about 5,000.` },
             { p: `But the makers did not stop. In Aleppo and Damascus, the number of handlooms held steady from <span class="num">1860</span> to <span class="num">1914</span> (<a href="#chapter-t5-4">Topic 5.4</a>). The years after 1900 run past the end of this unit.` },
             { p: `The region's <span class="kt">share</span> fell too. That is the part of all the world's manufactured goods made in one region. The region still made goods, but it made a much smaller part of the world's total. India's share fell too, as <a href="#r5-south-southeast-asia-rails">the South and Southeast Asia chapter</a> tells.` },
             { note: {
@@ -395,7 +395,7 @@ module.exports = {
       {
         category: 'Economic',
         title: 'The region kept making goods, but with fewer makers and a falling share of world manufacturing.',
-        body: `Egypt's crop monopolies paid for about 30 state cotton mills, and most had failed by the mid-1840s. In 1838 English cloth cost less in Egypt than Egypt's own mills paid to make it. Aleppo had about 40,000 handlooms in the 1700s and about 5,000 from 1838 to 1850. From 1860 to 1914 the handlooms of Aleppo and Damascus held steady, a trend that ran past this unit's end.`
+        body: `Egypt's crop monopolies paid for about 30 state cotton mills, and most had failed by the mid-1840s. In 1838 English cloth cost less in Egypt than Egypt's own mills paid to make it. Aleppo had about 40,000 handlooms in the 1700s, about 25,000 in the 1820s and about 5,000 from 1838 to 1850. Historians are not sure how much of the first fall came from factory cloth. From 1860 to 1914 the handlooms of Aleppo and Damascus held steady, a trend that ran past this unit's end.`
       }
     ]
   }

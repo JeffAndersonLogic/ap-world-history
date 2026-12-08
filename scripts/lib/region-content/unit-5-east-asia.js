@@ -212,7 +212,7 @@ module.exports = {
           heading: 'Ships and treaties',
           blocks: [
             { p: `In <span class="num">1853</span> Commodore Matthew Perry sailed American warships into Edo Bay. Edo is today's Tokyo. Perry demanded that Japan open its ports to trade. Japan had no navy that could stop him.` },
-            { p: `Treaties in <span class="num">1854</span> and <span class="num">1858</span> opened Japanese ports to Americans and Europeans. Foreigners accused of crimes in Japan would be tried in their own countries' courts. Japan also lost control of its own trade. From <span class="num">1866</span> its <span class="kt">tariffs</span> (taxes on imported goods) were held to about 5 percent on most imports.` },
+            { p: `Treaties in <span class="num">1854</span> and <span class="num">1858</span> opened Japanese ports to Americans and Europeans. Foreigners accused of crimes in Japan would be tried in their own countries' courts. Japan also lost the right to set its own <span class="kt">tariffs</span> (taxes on imported goods). From <span class="num">1866</span> they were held to about 5 percent on most imports.` },
             { p: `A treaty like this is an <span class="kt">unequal treaty</span>. A stronger country forces it on a weaker one, and only the stronger side gains rights.` }
           ]
         },

@@ -724,38 +724,51 @@ chapters, the same as passes 1 to 4. 32 findings, none high severity. Reviewer B
 listed in both ledgers; each is fixed once. Written here as PENDING, and pushed, before any fix.
 
 **Reviewer BA (history: Unit 4 East Asia and Europe), 3 findings.**
-- BA1. Europe section 04: "They trampled Indigenous fields, which had no fences because there had been no herds to keep out." The Andes had llamas and alpacas (Topic 4.3 First & 10 says so); the Topic 4.3 deep reading names the Caribbean and Mexico and says "often grown without fences". Fix: "They trampled Indigenous fields. Many of those fields had no fences, because few herd animals had lived there before." **PENDING.**
-- BA2. "elite" undefined in East Asia section 04 (thesis, heading, three uses) and Europe section 04 ("In England the old elites won"). Fix: gloss at first use. **PENDING.**
-- BA3. East Asia section 03: "chartered" and "charter" undefined (only Europe defines it). Fix: "had given it a charter (an official grant of special rights) in 1602." **PENDING.**
+- BA1. Europe section 04: "They trampled Indigenous fields, which had no fences because there had been no herds to keep out." The Andes had llamas and alpacas (Topic 4.3 First & 10 says so); the Topic 4.3 deep reading names the Caribbean and Mexico and says "often grown without fences". Fix: "They trampled Indigenous fields. Many of those fields had no fences, because few herd animals had lived there before." **FIXED:** "They trampled Indigenous fields. Many of those fields had no fences, because few herd animals had lived there before." (agrees with Topic 4.3).
+- BA2. "elite" undefined in East Asia section 04 (thesis, heading, three uses) and Europe section 04 ("In England the old elites won"). Fix: gloss at first use. **FIXED:** East Asia: "put a new elite (a small group with the most power or wealth) on top"; Europe: "the old elites (the small groups with the most power and wealth, here the nobles and great landowners) won".
+- BA3. East Asia section 03: "chartered" and "charter" undefined (only Europe defines it). Fix: "had given it a charter (an official grant of special rights) in 1602." **FIXED:** "The Dutch government had given it a charter (an official grant of special rights) in 1602."
 
 Verified sound: all 34 CED quotations by script, examples optional, links, Morga and the 1635/1639 orders, and the dates listed.
 
 **Reviewer BB (history: Unit 4 Sub-Saharan Africa and the Americas), 4 findings.**
-- BB1. Americas closing Economic card: "By one estimate, Spanish America produced about four-fifths of the world's silver." drops the 1500 to 1800 span and the after-the-unit marker the story carries. Fix: "...from 1500 to 1800 (a span that runs past this unit)." **PENDING.**
-- BB2. Americas section 1 dates label "c. 1450 to 1600" while the section teaches the Comanche "during the 1700s" and American crops becoming staples. Fix: "c. 1450 to 1750". **PENDING.**
-- BB3. Americas section 3: "chartered" and "charter" undefined. Fix: "gave it a charter (an official license) in 1621". **PENDING.**
-- BB4. Sub-Saharan Africa section 1: "vassals" in the Afonso quotation undefined. Fix: a gloss sentence after the quotation. **PENDING.**
+- BB1. Americas closing Economic card: "By one estimate, Spanish America produced about four-fifths of the world's silver." drops the 1500 to 1800 span and the after-the-unit marker the story carries. Fix: "...from 1500 to 1800 (a span that runs past this unit)." **FIXED:** "... about four-fifths of the world's silver from 1500 to 1800 (a span that runs past this unit)."
+- BB2. Americas section 1 dates label "c. 1450 to 1600" while the section teaches the Comanche "during the 1700s" and American crops becoming staples. Fix: "c. 1450 to 1750". **FIXED:** dates line now "c. 1450 to 1750".
+- BB3. Americas section 3: "chartered" and "charter" undefined. Fix: "gave it a charter (an official license) in 1621". **FIXED:** "The Dutch government gave it a charter (an official grant of special rights) in 1621".
+- BB4. Sub-Saharan Africa section 1: "vassals" in the Afonso quotation undefined. Fix: a gloss sentence after the quotation. **FIXED:** "(Vassals were people who owed loyalty and service to a lord.)" after the quotation, which is unchanged.
 
 Verified sound: 42 CED quotations by script, labels, optional examples, links, and the facts listed in the report. Unverified, not a finding: "his own sworn account, taken in 1572" (Gualpa); "sworn" not confirmed.
 
 **Reviewer BC (history: Unit 4 Middle East, South and Southeast Asia), 3 findings.**
-- BC1. ME section 4: heading "Persia and Oman drive out the Portuguese" and thesis "Persia and Oman drove out the Portuguese." overstate; the inShort and Political card say "from key ports"; Portugal kept half the customs at Kong from 1625 (Lorimer, Gazetteer of the Persian Gulf I, 1915), kept Mozambique, briefly retook Fort Jesus 1728 to 1729. Fix: "drive the Portuguese from key ports"; thesis "drove the Portuguese out of Hormuz, Muscat and Mombasa". **PENDING.**
-- BC2. ME section 4: "The Songhai Empire controlled West Africa's gold trade and the Sahara's salt mines." Akan gold also went to the Portuguese at Elmina from 1482 (Britannica, western Africa); contradicts the chapter's own later sentence and the Sub-Saharan Africa chapter ("controlled the routes that carried gold north"). Fix: "controlled the desert routes that carried West Africa's gold north. It also controlled the Sahara's salt mines." Same wording in deep-reading-content/topic-4-5.js line 129. **PENDING.**
-- BC3. Undefined words: ME "elite" (lines 194, 321, box), "plunder" (315); SSEA "dynasty" (266 and heading), "besieged" (339). Fix: define at first use. **PENDING.**
+- BC1. ME section 4: heading "Persia and Oman drive out the Portuguese" and thesis "Persia and Oman drove out the Portuguese." overstate; the inShort and Political card say "from key ports"; Portugal kept half the customs at Kong from 1625 (Lorimer, Gazetteer of the Persian Gulf I, 1915), kept Mozambique, briefly retook Fort Jesus 1728 to 1729. Fix: "drive the Portuguese from key ports"; thesis "drove the Portuguese out of Hormuz, Muscat and Mombasa". **FIXED:** heading "Persia and Oman drive the Portuguese from key ports"; thesis "Persia and Oman drove the Portuguese out of Hormuz, Muscat and Mombasa."
+- BC2. ME section 4: "The Songhai Empire controlled West Africa's gold trade and the Sahara's salt mines." Akan gold also went to the Portuguese at Elmina from 1482 (Britannica, western Africa); contradicts the chapter's own later sentence and the Sub-Saharan Africa chapter ("controlled the routes that carried gold north"). Fix: "controlled the desert routes that carried West Africa's gold north. It also controlled the Sahara's salt mines." Same wording in deep-reading-content/topic-4-5.js line 129. **FIXED:** "The Songhai Empire controlled the desert routes that carried West Africa's gold north. It also controlled the Sahara's salt mines." Topic 4.5's deep reading narrowed the same way ("controlled the desert routes that carried West African gold north").
+- BC3. Undefined words: ME "elite" (lines 194, 321, box), "plunder" (315); SSEA "dynasty" (266 and heading), "besieged" (339). Fix: define at first use. **FIXED:** Middle East "an elite (a small group with power and wealth) of soldiers" and "plunder (goods taken in war)"; South and Southeast Asia "dynasty (a family of rulers)" and "besieged Batavia (surrounded it to force it to give up)".
 
 Verified sound: all CED quotations by script, labels, optional examples, links, and the dates listed in the report.
 
 **Reviewer BG (CED, readability and consistency, all twelve chapters), 11 findings. Its quotation check is stricter than scripts/test/region-chapters.test.js: it matches each quotation against the linked topic's Key Concepts, not the whole unit, and keeps curly apostrophes.**
-- BG1. Unit 5 Europe section 03: "founded Britain's first society against the slave trade" (same as BE3). **PENDING.**
-- BG2. Unit 5 South and Southeast Asia: "How the Company won that power belongs to Units 4 and 6." The Unit 4 chapter says the conquest of India came after its period; the Unit 4 CED has nothing on Company rule. Fix: "The Company came to India as a trader in Unit 4. How it conquered and ruled much of India is a Unit 6 story." **PENDING.**
-- BG3. "Enlightenment" undefined in every Unit 5 chapter (Americas, Europe, Britain) (overlaps BE2). **PENDING.**
-- BG4. Unit 4 Americas and East Asia: "charter" undefined (same as BA3 and BB3). **PENDING.**
-- BG5. Unit 4 Europe: "Mamluk" and "sultan" undefined. Fix: gloss both. **PENDING.**
-- BG6. Unit 4 East Asia: "elite" undefined (same as BA2). **PENDING.**
-- BG7. Unit 5 Americas, Topic 5.5 box: the KC-5.1.I.E quotation leaves "The" outside the marks and changes the CED's curly quotation marks; the only box that is not a sentence quotation. Fix: quote the sentence. **PENDING.**
-- BG8. Unit 5 Americas and Europe: four quotations use ' where the CED prints a curly apostrophe (women's, Smith's, Workers', Gouges's); Britain prints the same sentences with the curly one. Fix: curly in all four. **PENDING.**
-- BG9. Unit 5 Americas: the section 1 box quotes KC-5.3.I.A, which the chapter teaches, but its ced list omits it. Fix: add it. **PENDING.**
-- BG10. Unit 4 Middle East: "An optional College Board example: Omani merchants (Topic 4.4)" sits after the Topic 4.5 KC-4.1.IV quotation; the CED lists Omanis under 4.4 for KC-4.3.II.A.iii. Fix: move it or say where the CED lists it. **PENDING.**
-- BG11. Late dates not marked: Unit 5 Britain "From 1895 to 1902 ... Lord Salisbury"; Unit 5 Europe "From 1892 to 1903, Sergei Witte"; Unit 5 South and Southeast Asia closing Social card "From 1846 to 1940, McKeown"; Unit 4 East Asia "over the next two centuries, peasant farming itself spread". Fix: mark each as running past the unit. **PENDING.**
+- BG1. Unit 5 Europe section 03: "founded Britain's first society against the slave trade" (same as BE3). **FIXED:** as BE3.
+- BG2. Unit 5 South and Southeast Asia: "How the Company won that power belongs to Units 4 and 6." The Unit 4 chapter says the conquest of India came after its period; the Unit 4 CED has nothing on Company rule. Fix: "The Company came to India as a trader in Unit 4. How it conquered and ruled much of India is a Unit 6 story." **FIXED:** "The Company came to India as a trader in Unit 4. How it conquered and ruled much of India is a Unit 6 story."
+- BG3. "Enlightenment" undefined in every Unit 5 chapter (Americas, Europe, Britain) (overlaps BE2). **FIXED:** Americas as BE2; Europe adds "Historians call this movement of ideas, built on reason, the Enlightenment." before its first mistake box; Britain "Like other writers of the Enlightenment (the movement that used reason to question old authority)".
+- BG4. Unit 4 Americas and East Asia: "charter" undefined (same as BA3 and BB3). **FIXED:** as BA3 and BB3.
+- BG5. Unit 4 Europe: "Mamluk" and "sultan" undefined. Fix: gloss both. **FIXED:** "Both were ruled by the Mamluks (soldiers who began as slaves), under a sultan (a Muslim ruler)."
+- BG6. Unit 4 East Asia: "elite" undefined (same as BA2). **FIXED:** as BA2.
+- BG7. Unit 5 Americas, Topic 5.5 box: the KC-5.1.I.E quotation leaves "The" outside the marks and changes the CED's curly quotation marks; the only box that is not a sentence quotation. Fix: quote the sentence. **FIXED:** "The “second industrial revolution” led to new methods in the production of steel ... electricity ... during the second half of the 19th century."
+- BG8. Unit 5 Americas and Europe: four quotations use ' where the CED prints a curly apostrophe (women's, Smith's, Workers', Gouges's); Britain prints the same sentences with the curly one. Fix: curly in all four. **FIXED:** curly apostrophes in women’s, Smith’s, Workers’ and Gouges’s, as the CED prints them.
+- BG9. Unit 5 Americas: the section 1 box quotes KC-5.3.I.A, which the chapter teaches, but its ced list omits it. Fix: add it. **FIXED:** KC-5.3.I.A added to the Americas chapter's ced list.
+- BG10. Unit 4 Middle East: "An optional College Board example: Omani merchants (Topic 4.4)" sits after the Topic 4.5 KC-4.1.IV quotation; the CED lists Omanis under 4.4 for KC-4.3.II.A.iii. Fix: move it or say where the CED lists it. **FIXED:** "An optional College Board example: Omani merchants. The College Board lists them under Topic 4.4, as Asian merchants in the Indian Ocean, not under this sentence."
+- BG11. Late dates not marked: Unit 5 Britain "From 1895 to 1902 ... Lord Salisbury"; Unit 5 Europe "From 1892 to 1903, Sergei Witte"; Unit 5 South and Southeast Asia closing Social card "From 1846 to 1940, McKeown"; Unit 4 East Asia "over the next two centuries, peasant farming itself spread". Fix: mark each as running past the unit. **FIXED:** Salisbury "a term that ran just past this unit's end"; Witte "a term that ran past this unit's end"; McKeown card "a count that runs past this unit's end"; East Asia "over the next two centuries, partly after this unit ends".
 
 Verified sound: every other quotation exact and filed under its topic; every ced code taught; every Key Concept of both units quoted by some chapter (35 and 30); optional examples labelled; no sentence over 30 words; links and anchors; cross-chapter facts.
+
+### Why the loop after the plain-language pass stopped (2026-12-08)
+
+Pass 5 was not clean, so by this loop's own rule a sixth pass was due. It was not run, by the same
+safety valve that stopped the first loop and that the build-topic standing rule sets at three rounds:
+fix what the last pass found and stop. Pass 5 found no outright error of fact in a date, number,
+name or quotation. Its 32 findings were undefined course words (elite, charter, Enlightenment,
+clergy, dynasty, vassals), events past a unit's end not marked as later, claims stated more widely
+than their sources (Songhai's hold on gold, Portugal "driven out", Aleppo's looms, "three
+continents", the Anti-Corn Law League's date, Japan's "control of its own trade"), and four
+apostrophes in quotations. Every one is fixed above, each checked against the reviewer's source and
+the course's topic readings. Jeff approved finishing and shipping this branch after pass 5 on
+2026-12-08 ("Go and ship it"); if he wants a sixth pass, it starts from this ledger.

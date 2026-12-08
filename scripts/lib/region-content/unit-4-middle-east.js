@@ -191,7 +191,7 @@ module.exports = {
           heading: 'The old road, and what Portugal wanted',
           blocks: [
             { p: `Before 1500, pepper from India crossed the ocean to the Red Sea or the Persian Gulf. Then it went overland to the Mediterranean. At every step it was taxed and sold again. Much of that money went to Muslim states and merchants.` },
-            { p: `The richest stop was Egypt. Egypt was ruled by the <span class="kt">Mamluks</span>. They were an elite of soldiers who began as slaves. Their leader ruled as <span class="kt">sultan</span> (a Muslim ruler).` },
+            { p: `The richest stop was Egypt. Egypt was ruled by the <span class="kt">Mamluks</span>. They were an elite (a small group with power and wealth) of soldiers who began as slaves. Their leader ruled as <span class="kt">sultan</span> (a Muslim ruler).` },
             { p: `Portugal wanted to get rid of those middlemen. Middlemen are traders who buy goods and sell them again at a higher price. Portugal wanted to buy pepper in India itself. It also wanted West Africa's gold.` },
             { p: `Portugal also had a religious motive. Its push overseas began in <span class="num">1415</span>, when it captured the Muslim port of Ceuta in North Africa. That attack continued the long wars of Christian Iberia (Spain and Portugal) against Muslim powers (<a href="#chapter-t4-2">Topic 4.2</a>).` },
             { note: {
@@ -305,14 +305,14 @@ module.exports = {
       name: 'Guns, Cash and Pushing Back',
       navLabel: 'Pushing back',
       dates: '1578 to 1750 &nbsp;·&nbsp; Morocco, the Ottoman cavalry, Persia and Oman',
-      thesis: `From the late 1500s, war depended more and more on guns and money. Morocco sent soldiers with guns across the Sahara. The Ottoman state needed cash to pay its own soldiers with guns. Over the next century and more, it slowly replaced its cavalry's land grants with tax farms. Persia and Oman drove out the Portuguese.`,
+      thesis: `From the late 1500s, war depended more and more on guns and money. Morocco sent soldiers with guns across the Sahara. The Ottoman state needed cash to pay its own soldiers with guns. Over the next century and more, it slowly replaced its cavalry's land grants with tax farms. Persia and Oman drove the Portuguese out of Hormuz, Muscat and Mombasa.`,
       parts: [
         {
           heading: 'Morocco crosses the Sahara',
           blocks: [
-            { p: `Morocco lies in the far west of North Africa. The Ottomans never ruled it. <b>Ahmad al-Mansur</b> became Morocco's sultan in <span class="num">1578</span>. He wanted the riches to the south. The <b>Songhai Empire</b> controlled West Africa's gold trade and the Sahara's salt mines. In the 1580s the two states quarreled over the salt mine at Taghaza.` },
+            { p: `Morocco lies in the far west of North Africa. The Ottomans never ruled it. <b>Ahmad al-Mansur</b> became Morocco's sultan in <span class="num">1578</span>. He wanted the riches to the south. The <b>Songhai Empire</b> controlled the desert routes that carried West Africa's gold north. It also controlled the Sahara's salt mines. In the 1580s the two states quarreled over the salt mine at Taghaza.` },
             { p: `Late in <span class="num">1590</span>, al-Mansur sent an army of about four thousand men across the desert. Many of them carried firearms. In March <span class="num">1591</span> they defeated the Songhai army at <b>Tondibi</b>. Gold and salt were a large part of the reason. It was another quarrel over trade that turned into war (<a href="#chapter-t4-5">Topic 4.5</a>).` },
-            { p: `Winning brought Morocco plunder. In the 1590s, caravans carried gold back to Marrakesh (al-Mansur's capital). But Morocco did not win the gold trade. Al-Mansur seems to have believed that Songhai owned the gold mines. It did not. His pashas (governors) ruled Timbuktu, but Morocco never controlled the gold supply. Much of the gold went to other buyers, including Europeans on the coast. <a href="#r4-sub-saharan-africa-kingdoms">The Sub-Saharan Africa chapter</a> tells what Songhai did next.` }
+            { p: `Winning brought Morocco plunder (goods taken in war). In the 1590s, caravans carried gold back to Marrakesh (al-Mansur's capital). But Morocco did not win the gold trade. Al-Mansur seems to have believed that Songhai owned the gold mines. It did not. His pashas (governors) ruled Timbuktu, but Morocco never controlled the gold supply. Much of the gold went to other buyers, including Europeans on the coast. <a href="#r4-sub-saharan-africa-kingdoms">The Sub-Saharan Africa chapter</a> tells what Songhai did next.` }
           ]
         },
         {
@@ -329,7 +329,7 @@ module.exports = {
           ]
         },
         {
-          heading: 'Persia and Oman drive out the Portuguese',
+          heading: 'Persia and Oman drive the Portuguese from key ports',
           blocks: [
             { p: `Persia's Safavid kings were called <span class="kt">shahs</span>. In <span class="num">1605</span> Shah Abbas I moved Armenians by force to <span class="kt">New Julfa</span>. This new town stood just outside Isfahan, his capital. Its merchants traded from India to the Mediterranean. They worked through family firms (businesses run by families). This was an old way of doing business.` },
             { p: `Persia sold much of its silk to Europe, and it was paid largely in silver. Much of that silver came from Spain's colonies in the Americas. A large part of it then went on east to India, to pay for Indian goods.` },
@@ -351,7 +351,7 @@ module.exports = {
                 `<a href="#chapter-t4-7">Topic 4.7</a>: "The power of existing political and economic elites fluctuated as the elites confronted new challenges to their ability to affect the policies of the increasingly powerful monarchs and leaders."`,
                 `An optional College Board example: Ottoman timars.`,
                 `<a href="#chapter-t4-5">Topic 4.5</a>: "The new global circulation of goods was facilitated by chartered European monopoly companies and the global flow of silver, especially from Spanish colonies in the Americas, which was used to purchase Asian goods for the Atlantic markets ... Regional markets continued to flourish in Afro-Eurasia by using established commercial practices ..."`,
-                `An optional College Board example: Omani merchants (<a href="#chapter-t4-4">Topic 4.4</a>).`,
+                `An optional College Board example: Omani merchants. The College Board lists them under <a href="#chapter-t4-4">Topic 4.4</a>, as Asian merchants in the Indian Ocean, not under this sentence.`,
                 `<a href="#chapter-t4-3">Topic 4.3</a>: "American foods became staple crops in various parts of Europe, Asia, and Africa. Cash crops were grown primarily on plantations with coerced labor and were exported mostly to Europe and the Middle East."`
               ]
             } }

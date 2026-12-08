@@ -168,7 +168,7 @@ module.exports = {
             { p: `Afonso asked Portugal for priests and teachers, and he sent young nobles to study there. In <span class="num">1518</span> the pope named Afonso's son Henrique a bishop. Later, Kongo artists cast brass crucifixes in their own style, with Kongo meanings.` },
             { p: `Trade made the king stronger. Imported goods came through him, and he gave them to nobles in return for their loyalty.` },
             { p: `The trade also took people. Kongo had slavery of its own. Afonso sold foreign war captives, and he ran a slave market in his capital. But custom protected free-born Kongo people from sale abroad.` },
-            { p: `In <span class="num">1526</span> Afonso complained to Portugal's king. He wrote that Portuguese traders were carrying away free people. Thieves seized them and sold them to the traders. In Luís Madureira's translation, the traders carried away "our native-born countrymen and the children of our nobles and vassals as well as relatives of ours."` },
+            { p: `In <span class="num">1526</span> Afonso complained to Portugal's king. He wrote that Portuguese traders were carrying away free people. Thieves seized them and sold them to the traders. In Luís Madureira's translation, the traders carried away "our native-born countrymen and the children of our nobles and vassals as well as relatives of ours." (Vassals were people who owed loyalty and service to a lord.)` },
             { note: {
               kind: 'misconception',
               label: 'Common mistake to avoid',

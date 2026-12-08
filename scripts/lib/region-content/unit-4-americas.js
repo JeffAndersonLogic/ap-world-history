@@ -136,7 +136,7 @@ module.exports = {
       accent: 'gold',
       name: 'Two Worlds Joined',
       navLabel: 'Contact',
-      dates: 'c. 1450 to 1600 &nbsp;·&nbsp; Voyages, germs, animals and crops',
+      dates: 'c. 1450 to 1750 &nbsp;·&nbsp; Voyages, germs, animals and crops',
       thesis: `In 1492 a voyage paid for by Spain joined two halves of the world. Germs did the most damage. Animals and plants changed the land and its people.`,
       parts: [
         {
@@ -279,7 +279,7 @@ module.exports = {
           blocks: [
             { p: `European kingdoms were rivals for power, wealth and religion. The English and French built colonies in North America and the Caribbean in the early 1600s. England's first lasting colony was Jamestown. The Virginia Company founded it in ${N('1607')}.` },
             { p: `The Virginia Company was a ${KT('joint-stock company')}. Many investors bought shares (small parts of the company). They split the profits and the losses.` },
-            { p: `The Dutch West India Company was another joint-stock company. The Dutch government chartered it in ${N('1621')}, as its war with Spain began again. The charter gave it a monopoly on Dutch trade with West Africa and the Americas. No other Dutch merchant could trade there. The company held part of Brazil's sugar coast from ${N('1630')} to ${N('1654')}.` }
+            { p: `The Dutch West India Company was another joint-stock company. The Dutch government gave it a charter (an official grant of special rights) in ${N('1621')}, as its war with Spain began again. The charter gave it a monopoly on Dutch trade with West Africa and the Americas. No other Dutch merchant could trade there. The company held part of Brazil's sugar coast from ${N('1630')} to ${N('1654')}.` }
           ]
         },
         {
@@ -426,7 +426,7 @@ module.exports = {
       {
         category: 'Economic',
         title: 'Silver, sugar and forced labor built the colonial economies.',
-        body: `Silver was found at Potosí in 1545, and by 1578 the mit’a draft sent more than 14,000 men there. By one estimate, Spanish America produced about four-fifths of the world's silver. Brazil was the first great American sugar economy, in the 1500s.`
+        body: `Silver was found at Potosí in 1545, and by 1578 the mit’a draft sent more than 14,000 men there. By one estimate, Spanish America produced about four-fifths of the world's silver from 1500 to 1800 (a span that runs past this unit). Brazil was the first great American sugar economy, in the 1500s.`
       }
     ]
   }

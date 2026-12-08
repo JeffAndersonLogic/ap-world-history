@@ -74,6 +74,7 @@ module.exports = {
   ced: [
     'KC-5.3',
     'KC-5.3.I',
+    'KC-5.3.I.A',
     'KC-5.3.I.B',
     'KC-5.3.I.C',
     'KC-5.3.III.B',
@@ -100,7 +101,7 @@ module.exports = {
         {
           heading: 'The words already existed',
           blocks: [
-            { p: `By the 1770s, educated colonists knew the ideas of European writers. One was the English philosopher John Locke. In <span class="num">1689</span> he argued that people are born with <span class="kt">natural rights</span> to their "lives, liberties and estates." Locke also said government is a <span class="kt">social contract</span> (an agreement that rests on the people's consent). <a href="#r5-europe-enlightenment">The Europe chapter</a> tells more about Locke and the other writers.` }
+            { p: `By the 1770s, educated colonists knew the ideas of European writers of the <span class="kt">Enlightenment</span>, a movement that used reason to question old ways of ruling. One was the English philosopher John Locke. In <span class="num">1689</span> he argued that people are born with <span class="kt">natural rights</span> to their "lives, liberties and estates." Locke also said government is a <span class="kt">social contract</span> (an agreement that rests on the people's consent). <a href="#r5-europe-enlightenment">The Europe chapter</a> tells more about Locke and the other writers.` }
           ]
         },
         {
@@ -190,7 +191,7 @@ module.exports = {
         {
           heading: 'What Haiti changed',
           blocks: [
-            { p: `Haiti's revolution reached far beyond the island. In <span class="num">1800</span> Spain had agreed to give Louisiana, west of the Mississippi, back to France. In <span class="num">1803</span> Napoleon's army in Saint-Domingue was dying of yellow fever, and a new war with Britain was coming. Partly for these reasons, he sold Louisiana to the United States.` },
+            { p: `Haiti's revolution reached far beyond the island. In <span class="num">1800</span> Spain had agreed to give Louisiana (the land west of the Mississippi, with the port of New Orleans) back to France. In <span class="num">1803</span> Napoleon's army in Saint-Domingue was dying of yellow fever, and a new war with Britain was coming. Partly for these reasons, he sold Louisiana to the United States.` },
             { p: `Countries that allowed slavery feared Haiti's example. The United States did not recognize Haiti until <span class="num">1862</span>. In <span class="num">1825</span> France demanded 150 million francs as the price of recognizing it. The sum was later cut to 90 million (<a href="#chapter-t5-2">Topic 5.2</a>).` },
             { note: {
               kind: 'cb',
@@ -280,7 +281,7 @@ module.exports = {
           heading: 'Slavery ends, country by country',
           blocks: [
             { p: `<span class="kt">Abolition</span> means ending slavery by law. It came slowly. Haiti's revolution had ended slavery there. Some new states ended it early: Chile in <span class="num">1823</span> and Mexico in <span class="num">1829</span>. Many kept it for decades.` },
-            { p: `Britain began ending slavery in its Caribbean colonies in <span class="num">1834</span>. France ended it in its colonies for good in <span class="num">1848</span>. Colombia ended it in <span class="num">1851</span>, and Venezuela and Peru in <span class="num">1854</span>. The United States ended it in <span class="num">1865</span>, after a civil war. In <span class="num">1870</span> a change to its Constitution barred states from denying a man the vote because of his race. In the 1890s, though, Southern states began passing laws to stop most Black men from voting. Brazil was the last country in the Americas, in <span class="num">1888</span>. In parts of Europe, other reforms ended serfdom, as <a href="#r5-europe-nations">the Europe chapter</a> tells.` },
+            { p: `Britain began ending slavery in its Caribbean colonies in <span class="num">1834</span>. France ended it in its colonies for good in <span class="num">1848</span>. Colombia ended it in <span class="num">1851</span>, and Venezuela and Peru in <span class="num">1854</span>. The United States ended it in <span class="num">1865</span>, after a civil war. Brazil was the last country in the Americas to end slavery, in <span class="num">1888</span>. In the United States, a change to the Constitution in <span class="num">1870</span> barred states from denying a man the vote because of his race. But from the 1870s, and most of all after 1890, Southern states passed laws to stop most Black men from voting. In parts of Europe, other reforms ended serfdom, as <a href="#r5-europe-nations">the Europe chapter</a> tells.` },
             { p: `Many abolitionists drew on religious faith as well as Enlightenment ideas. The Quakers are one example. They were a Christian group whose members had come to see slavery as a sin (<a href="#chapter-t5-1">Topic 5.1</a>).` }
           ]
         },
@@ -297,7 +298,7 @@ module.exports = {
               paras: [
                 `In short: ideas and faith moved reformers to widen rights, and women began to demand the vote.`,
                 `<a href="#chapter-t5-1">Topic 5.1</a>: "Enlightenment ideas and religious ideals influenced various reform movements. These reform movements contributed to the expansion of rights, as seen in expanded suffrage, the abolition of slavery, and the end of serfdom."`,
-                `<a href="#chapter-t5-1">Topic 5.1</a>: "Demands for women's suffrage and an emergent feminism challenged political and gender hierarchies."`,
+                `<a href="#chapter-t5-1">Topic 5.1</a>: "Demands for women’s suffrage and an emergent feminism challenged political and gender hierarchies."`,
                 `An optional College Board example: "Seneca Falls Conference (1848) organized by Elizabeth Cady Stanton and Lucretia Mott"`
               ]
             } }
@@ -366,7 +367,7 @@ module.exports = {
                 `In short: industry spread to the United States, with factories, railroads, steel and unions.`,
                 `<a href="#chapter-t5-4">Topic 5.4</a>: "As new methods of industrial production became more common in parts of northwestern Europe, they spread to ... the United States ..."`,
                 `<a href="#chapter-t5-3">Topic 5.3</a>: "The development of the factory system concentrated production in a single location and led to an increasing degree of specialization of labor."`,
-                `<a href="#chapter-t5-5">Topic 5.5</a>: The College Board says the "second industrial revolution" "led to new methods in the production of steel ... electricity ... during the second half of the 19th century."`,
+                `<a href="#chapter-t5-5">Topic 5.5</a>: "The “second industrial revolution” led to new methods in the production of steel ... electricity ... during the second half of the 19th century."`,
                 `<a href="#chapter-t5-5">Topic 5.5</a>: "Railroads, steamships, and the telegraph made exploration, development, and communication possible in interior regions globally, which led to increased trade and migration."`,
                 `<a href="#chapter-t5-8">Topic 5.8</a>: "In industrialized states, many workers organized themselves, often in labor unions, to improve working conditions, limit hours, and gain higher wages. Workers’ movements and political parties emerged in different areas, promoting alternative visions of society."`
               ]
