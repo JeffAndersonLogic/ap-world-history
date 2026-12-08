@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="map-title map-desc">
-  <title id="map-title">Where the Ideologies of Empire Landed, c. 1750-1900</title>
-  <desc id="map-desc">Topic 6.1 instructional map for AP World History: Where the Ideologies of Empire Landed, c. 1750-1900. Topic 6.1 · Rationales for imperialism</desc>
+  <title id="map-title">Arguments for Empire: Where Made, Where Aimed, 1835 to 1899</title>
+  <desc id="map-desc">Topic 6.1 instructional map for AP World History: Arguments for Empire: Where Made, Where Aimed, 1835 to 1899. Topic 6.1 · Rationales for Imperialism</desc>
   <defs>
     <linearGradient id="paper" x1="0" x2="1" y1="0" y2="1">
       <stop offset="0" stop-color="#FFFDF7"/><stop offset="1" stop-color="#F1E7D5"/>
@@ -67,50 +67,63 @@
   </g>
 
   <g id="highlights">
-    <ellipse cx="791.1" cy="200.0" rx="40.0" ry="33.3" fill="#C9A46A" fill-opacity="0.5" stroke="#6B3E1F" stroke-width="4"/>
-    <ellipse cx="817.8" cy="233.3" rx="62.2" ry="44.4" fill="#C9A46A" fill-opacity="0.5" stroke="#6B3E1F" stroke-width="4"/>
-    <ellipse cx="888.9" cy="500.0" rx="57.8" ry="44.4" fill="#D2B48C" fill-opacity="0.5" stroke="#8E7A55" stroke-width="4"/>
-    <ellipse cx="1146.7" cy="377.8" rx="53.3" ry="55.6" fill="#D2B48C" fill-opacity="0.5" stroke="#8E7A55" stroke-width="4"/>
-    <ellipse cx="1266.7" cy="455.6" rx="57.8" ry="55.6" fill="#D2B48C" fill-opacity="0.5" stroke="#8E7A55" stroke-width="4"/>
+    <ellipse cx="1146.7" cy="377.8" rx="53.3" ry="55.6" fill="#B6C2A2" fill-opacity="0.5" stroke="#5E6B4C" stroke-width="4"/>
+    <ellipse cx="1266.7" cy="455.6" rx="57.8" ry="55.6" fill="#B49AA8" fill-opacity="0.5" stroke="#6B4A5A" stroke-width="4"/>
+    <ellipse cx="1297.8" cy="311.1" rx="66.7" ry="61.1" fill="#9FB0AE" fill-opacity="0.5" stroke="#4E6260" stroke-width="4"/>
+    <ellipse cx="1342.2" cy="433.3" rx="22.2" ry="33.3" fill="#C9A46A" fill-opacity="0.5" stroke="#6B3E1F" stroke-width="4"/>
+    <ellipse cx="911.1" cy="638.9" rx="53.3" ry="44.4" fill="#D2B48C" fill-opacity="0.5" stroke="#8E7A55" stroke-width="4"/>
   </g>
   <g id="flows">
-    <path class="flow" d="M791.1,200.0 Q786.0,367.6 888.9,500.0" stroke-dasharray="18 13" marker-end="url(#arrow)"/>
-    <circle class="badge" cx="813.0" cy="358.8" r="17"/>
-    <text class="badgenum" x="813.0" y="365.8" text-anchor="middle">1</text>
-    <path class="flow" d="M817.8,233.3 Q997.8,434.2 1266.7,455.6" stroke-dasharray="18 13" marker-end="url(#arrow)"/>
-    <circle class="badge" cx="1020.0" cy="389.3" r="17"/>
-    <text class="badgenum" x="1020.0" y="396.3" text-anchor="middle">2</text>
+    <path class="flow" d="M810.4,228.6 Q841.6,452.7 1008.4,605.6" stroke-dasharray="18 13" marker-end="url(#arrow)"/>
+    <circle class="badge" cx="875.5" cy="434.9" r="17"/>
+    <text class="badgenum" x="875.5" y="441.9" text-anchor="middle">1</text>
+    <path class="flow" d="M859.6,208.2 Q1112.6,166.7 1324.4,311.1" stroke-dasharray="18 13" marker-end="url(#arrow)"/>
+    <circle class="badge" cx="1102.3" cy="213.2" r="17"/>
+    <text class="badgenum" x="1102.3" y="220.2" text-anchor="middle">2</text>
   </g>
   <g id="region-labels">
-    <text class="region halo" x="695.1" y="259.3" text-anchor="middle" fill="#1A1C1D"><tspan x="695.1" dy="0">IMPERIAL</tspan><tspan x="695.1" dy="25">METROPOLE</tspan></text>
-    <text class="region halo" x="697.8" y="327.8" text-anchor="middle" fill="#1A1C1D"><tspan x="697.8" dy="0">IMPERIAL</tspan><tspan x="697.8" dy="25">METROPOLE</tspan></text>
-    <text class="region halo" x="888.9" y="570.4" text-anchor="middle" fill="#1A1C1D"><tspan x="888.9" dy="0">CLAIMED</tspan><tspan x="888.9" dy="25">TERRITORY</tspan></text>
-    <text class="region halo" x="1146.7" y="495.3" text-anchor="middle" fill="#1A1C1D"><tspan x="1146.7" dy="0">CLAIMED</tspan><tspan x="1146.7" dy="25">TERRITORY</tspan></text>
-    <text class="region halo" x="1266.7" y="561.1" text-anchor="middle" fill="#1A1C1D"><tspan x="1266.7" dy="0">CLAIMED</tspan><tspan x="1266.7" dy="25">TERRITORY</tspan></text>
+    <text class="region halo" x="1075.3" y="384.8" text-anchor="end" fill="#1A1C1D"><tspan x="1075.3" dy="0">INDIA</tspan></text>
+    <text class="region halo" x="1266.7" y="537.1" text-anchor="middle" fill="#1A1C1D"><tspan x="1266.7" dy="0">VIETNAM</tspan></text>
+    <text class="region halo" x="1297.8" y="398.2" text-anchor="middle" fill="#1A1C1D"><tspan x="1297.8" dy="0">CHINA</tspan></text>
+    <text class="region halo" x="1382.4" y="440.3" text-anchor="start" fill="#1A1C1D"><tspan x="1382.4" dy="0">PHILIPPINES</tspan></text>
+    <text class="region halo" x="911.1" y="709.3" text-anchor="middle" fill="#1A1C1D"><tspan x="911.1" dy="0">SOUTHERN AFRICA</tspan></text>
   </g>
   <g id="places">
-    
+    <line class="leader" x1="810.4" y1="228.6" x2="842.4" y2="256.6"/>
+    <circle class="city" cx="810.4" cy="228.6" r="10"/>
+    <text class="place halo" x="842.4" y="272.6" text-anchor="start">Paris</text>
+    <text class="placenote halo" x="842.4" y="294.6" text-anchor="start">Ferry and Clemenceau, 1885</text>
+    <line class="leader" x1="859.6" y1="208.2" x2="879.6" y2="182.2"/>
+    <circle class="city" cx="859.6" cy="208.2" r="10"/>
+    <text class="place halo" x="879.6" y="156.2" text-anchor="start">Berlin</text>
+    <text class="placenote halo" x="879.6" y="178.2" text-anchor="start">Bülow, 1897</text>
+    <circle class="city" cx="799.4" cy="213.8" r="10"/>
+    <text class="place halo" x="779.4" y="209.8" text-anchor="end">London</text>
+    <text class="placenote halo" x="779.4" y="231.8" text-anchor="end">missionary societies, 1790s</text>
+    <circle class="city" cx="1008.4" cy="605.6" r="10"/>
+    <text class="place halo" x="1028.4" y="601.6" text-anchor="start">Madagascar</text>
+    <text class="placenote halo" x="1028.4" y="623.6" text-anchor="start">French expedition, 1885</text>
   </g>
 
   <g id="titleband">
     <rect x="0" y="0" width="1600" height="118" fill="url(#paper)" opacity=".93"/>
     <rect x="0" y="118" width="1600" height="5" fill="#C9A46A"/>
-    <text class="title" x="46" y="62">Where the Ideologies of Empire Landed, c. 1750-1900</text>
-    <text class="subtitle" x="48" y="97">Topic 6.1 · Rationales for imperialism</text>
+    <text class="title" x="46" y="62">Arguments for Empire: Where Made, Where Aimed, 1835 to 1899</text>
+    <text class="subtitle" x="48" y="97">Topic 6.1 · Rationales for Imperialism</text>
   </g>
 
   <g id="legend" transform="translate(46,655)">
     <rect x="0" y="0" width="640" height="277" rx="14" fill="url(#paper)" stroke="#3E4447" stroke-width="2" opacity=".97"/>
     <text class="small" x="18" y="28" font-weight="700">Map Key</text>
-      <rect x="18" y="38" width="40" height="23" rx="4" fill="#C9A46A" fill-opacity=".6" stroke="#6B3E1F" stroke-width="3"/><text class="small" x="74" y="56">Metropoles where imperial ideology was written</text>
-      <rect x="18" y="71" width="40" height="23" rx="4" fill="#C9A46A" fill-opacity=".6" stroke="#6B3E1F" stroke-width="3"/><text class="small" x="74" y="89">Paris, Brussels, Berlin</text>
-      <rect x="18" y="104" width="40" height="23" rx="4" fill="#D2B48C" fill-opacity=".6" stroke="#8E7A55" stroke-width="3"/><text class="small" x="74" y="122">Africa partitioned at Berlin, 1884-85</text>
-      <rect x="18" y="137" width="40" height="23" rx="4" fill="#D2B48C" fill-opacity=".6" stroke="#8E7A55" stroke-width="3"/><text class="small" x="74" y="155">South Asia under British rule</text>
-      <rect x="18" y="170" width="40" height="23" rx="4" fill="#D2B48C" fill-opacity=".6" stroke="#8E7A55" stroke-width="3"/><text class="small" x="74" y="188">Southeast Asia divided among empires</text>
-      <circle class="badge" cx="33" cy="214" r="14"/><text class="badgenum" x="33" y="220" text-anchor="middle" font-size="16">1</text><line x1="51" x2="72" y1="214" y2="214" stroke="#8C5A2B" stroke-width="5" stroke-dasharray="9 7"/><path d="M72,208 L84,214 L72,220 Z" fill="#8C5A2B"/><text class="small" x="94" y="221">civilizing mission claims</text>
-      <circle class="badge" cx="33" cy="247" r="14"/><text class="badgenum" x="33" y="253" text-anchor="middle" font-size="16">2</text><line x1="51" x2="72" y1="247" y2="247" stroke="#8C5A2B" stroke-width="5" stroke-dasharray="9 7"/><path d="M72,241 L84,247 L72,253 Z" fill="#8C5A2B"/><text class="small" x="94" y="254">Social Darwinist justification</text>
+      <rect x="18" y="38" width="40" height="23" rx="4" fill="#B6C2A2" fill-opacity=".6" stroke="#5E6B4C" stroke-width="3"/><text class="small" x="74" y="56">India: Macaulay argues for English-language schools, 1835</text>
+      <rect x="18" y="71" width="40" height="23" rx="4" fill="#B49AA8" fill-opacity=".6" stroke="#6B4A5A" stroke-width="3"/><text class="small" x="74" y="89">Vietnam: French and Spanish warships, 1858</text>
+      <rect x="18" y="104" width="40" height="23" rx="4" fill="#9FB0AE" fill-opacity=".6" stroke="#4E6260" stroke-width="3"/><text class="small" x="74" y="122">China: Bülow demands Germany’s “place in the sun,” 1897</text>
+      <rect x="18" y="137" width="40" height="23" rx="4" fill="#C9A46A" fill-opacity=".6" stroke="#6B3E1F" stroke-width="3"/><text class="small" x="74" y="155">Philippines: Kipling urges the United States to rule, 1899</text>
+      <rect x="18" y="170" width="40" height="23" rx="4" fill="#D2B48C" fill-opacity=".6" stroke="#8E7A55" stroke-width="3"/><text class="small" x="74" y="188">Southern Africa: Rhodes’s diamond fortune; “the finest race,” 1877</text>
+      <circle class="badge" cx="33" cy="214" r="14"/><text class="badgenum" x="33" y="220" text-anchor="middle" font-size="16">1</text><line x1="51" x2="72" y1="214" y2="214" stroke="#8C5A2B" stroke-width="5" stroke-dasharray="9 7"/><path d="M72,208 L84,214 L72,220 Z" fill="#8C5A2B"/><text class="small" x="94" y="221">Paris to Madagascar: Ferry asks for expedition money, 1885</text>
+      <circle class="badge" cx="33" cy="247" r="14"/><text class="badgenum" x="33" y="253" text-anchor="middle" font-size="16">2</text><line x1="51" x2="72" y1="247" y2="247" stroke="#8C5A2B" stroke-width="5" stroke-dasharray="9 7"/><path d="M72,241 L84,247 L72,253 Z" fill="#8C5A2B"/><text class="small" x="94" y="254">Berlin to China: Bülow’s speech on German claims in China, 1897</text>
   </g>
 
   <rect x="0" y="948" width="1600" height="52" fill="url(#paper)" opacity=".93"/>
-  <text class="tiny" x="46" y="980">BeHistorical instructional map. Coastlines are simplified for classroom projection; regions and routes are drawn to the standard scholarly picture of this period.</text>
+  <text class="tiny" x="46" y="980">The map shows only the places this topic names. Arrows join two places; they are not routes. Regions are approximate.</text>
 </svg>

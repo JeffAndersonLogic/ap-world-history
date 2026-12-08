@@ -32,7 +32,7 @@ Topic 2.7 remains a comparison capstone and intentionally has no separate simula
 
 | Topic | Scenario | Theme-alignment reason | Verdict |
 |---|---|---|---|
-| 6.1 | `the-mission-memorandum.html` | Students interrogate Social Darwinism, nationalism, the civilizing mission, and conversion as imperial justifications. | PASS |
+| 6.1 | `the-madagascar-vote.html` | Replaced 2026-12-08 in the 6.1 build. Students cast a vote on the July 1885 Madagascar credits after Ferry's speech, so the decision itself is the mechanism the learning objective names: ideologies contributing to imperialism by persuading people at home. | PASS |
 | 6.2 | `the-flag-over-the-congo.html` | The dilemma compares personal rule, company power, direct state administration, and international oversight. | PASS |
 | 6.3 | `the-golden-stool-council.html` | Asante sovereignty, sacred legitimacy, coalition, and armed resistance bind the decisions to anticolonial state building. | PASS |
 | 6.4 | `the-rubber-quota.html` | Rubber ecology, export specialization, subsistence labor, and concession power make the commodity economy unavoidable. | PASS |

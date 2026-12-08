@@ -274,6 +274,15 @@ const DECKS = [
     ],
     student: 'assets/data/presentations/topic-5-10-student.js',
     backUrl: 'lesson-5-10-continuity-and-change-in-the-industrial-age.html#lecture'
+  },
+  {
+    key: '6.1',
+    sources: [
+      'teacher/data/topic-6-1-teaching-base.js',
+      'teacher/data/topic-6-1-presentation-assets.js'
+    ],
+    student: 'assets/data/presentations/topic-6-1-student.js',
+    backUrl: 'lesson-6-1-rationales-for-imperialism.html#lecture'
   }
 ];
 
@@ -481,7 +490,8 @@ function buildDeck(deck) {
     '5.7': topic31Slides,
     '5.8': topic31Slides,
     '5.9': topic31Slides,
-    '5.10': topic31Slides
+    '5.10': topic31Slides,
+    '6.1': topic31Slides
   };
   return {
     meta: {

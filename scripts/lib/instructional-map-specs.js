@@ -604,19 +604,35 @@ module.exports = [
   {
     id: 'topic-6-1',
     code: 'Topic 6.1',
-    title: 'Where the Ideologies of Empire Landed, c. 1750-1900',
-    subtitle: 'Topic 6.1 · Rationales for imperialism',
+    title: 'Arguments for Empire: Where Made, Where Aimed, 1835 to 1899',
+    subtitle: 'Topic 6.1 \u00b7 Rationales for Imperialism',
     highlights: [
-      { zone: 'britain', label: 'IMPERIAL METROPOLE', tone: 'gold', legend: 'Metropoles where imperial ideology was written' },
-      { zone: 'westernEurope', label: 'IMPERIAL METROPOLE', tone: 'gold', legend: 'Paris, Brussels, Berlin' },
-      { zone: 'centralAfrica', label: 'CLAIMED TERRITORY', tone: 'sand', legend: 'Africa partitioned at Berlin, 1884-85' },
-      { zone: 'southAsia', label: 'CLAIMED TERRITORY', tone: 'sand', legend: 'South Asia under British rule' },
-      { zone: 'seAsia', label: 'CLAIMED TERRITORY', tone: 'sand', legend: 'Southeast Asia divided among empires' }
+      { zone: 'southAsia', label: 'INDIA', labelSide: 'left', tone: 'sage', legend: 'India: Macaulay argues for English-language schools, 1835' },
+      { zone: 'seAsia', label: 'VIETNAM', tone: 'plum', legend: 'Vietnam: French and Spanish warships, 1858' },
+      { zone: 'eastAsia', label: 'CHINA', tone: 'slate', legend: 'China: Bülow demands Germany\u2019s \u201cplace in the sun,\u201d 1897' },
+      { zone: 'philippines', label: 'PHILIPPINES', labelSide: 'right', tone: 'gold', legend: 'Philippines: Kipling urges the United States to rule, 1899' },
+      { zone: 'southernAfrica', label: 'SOUTHERN AFRICA', tone: 'sand', legend: 'Southern Africa: Rhodes\u2019s diamond fortune; \u201cthe finest race,\u201d 1877' }
     ],
     flows: [
-      { from: 'britain', to: 'centralAfrica', label: 'civilizing mission claims' },
-      { from: 'westernEurope', to: 'seAsia', label: 'Social Darwinist justification', bow: 0.2 }
-    ]
+      { from: [2.35, 48.86], to: [46.9, -19], label: 'Madagascar money, 1885' },
+      { from: [13.4, 52.52], to: [118, 34], label: 'Bülow, 1897', bow: -0.2 }
+    ],
+    points: [
+      { at: [2.35, 48.86], label: 'Paris', note: 'Ferry and Clemenceau, 1885' },
+      { at: [13.4, 52.52], label: 'Berlin', note: 'Bülow, 1897' },
+      { at: [-0.13, 51.51], label: 'London', note: 'missionary societies, 1790s', side: 'left' },
+      { at: [46.9, -19], label: 'Madagascar', note: 'French expedition, 1885' }
+    ],
+    legend: [
+      { kind: 'area', tone: 'sage', text: 'India: Macaulay argues for English-language schools, 1835' },
+      { kind: 'area', tone: 'plum', text: 'Vietnam: French and Spanish warships, 1858' },
+      { kind: 'area', tone: 'slate', text: 'China: Bülow demands Germany\u2019s \u201cplace in the sun,\u201d 1897' },
+      { kind: 'area', tone: 'gold', text: 'Philippines: Kipling urges the United States to rule, 1899' },
+      { kind: 'area', tone: 'sand', text: 'Southern Africa: Rhodes\u2019s diamond fortune; \u201cthe finest race,\u201d 1877' },
+      { kind: 'flow', step: 1, text: 'Paris to Madagascar: Ferry asks for expedition money, 1885' },
+      { kind: 'flow', step: 2, text: 'Berlin to China: Bülow\u2019s speech on German claims in China, 1897' }
+    ],
+    note: 'The map shows only the places this topic names. Arrows join two places; they are not routes. Regions are approximate.'
   },
   {
     id: 'topic-6-3',

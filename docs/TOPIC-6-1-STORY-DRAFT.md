@@ -6,6 +6,15 @@ build-topic 6.1." The Phase 9 reviewers check this story against the CED source 
 scholarship; the record of what they found is in `docs/TOPIC-6-1-CLAIM-LEDGER.md`, under "Review
 findings". Nothing ships until Jeff says "ship it".
 
+**Resume here (2026-12-08):** Phases 5 to 7 written: First & 10, lesson data, map, Evidence Lab
+(six cards), the Madagascar Vote scenario, the teacher deck and the student deck. Next: deep reading
+check, Class Pulse model answers, Canvas overview (Phase 8), the claim ledger's PENDING rows, then
+the Phase 9 review loop and the `APPROVED_UNIT6_REWRITE_BLOB` fingerprint.
+
+**Change from beat 7, decided in Phase 7:** the deck models 4.B on the 1899 Pears' Soap
+advertisement, not on Ferry's speech, because the Skill Builder asks students to contextualize Ferry
+themselves and a model on the same speech would hand them the answer.
+
 **Taught:** no dates yet. The schedule runs through 5.3 (9 December 2026), the semester finals
 follow, and Jeff has not named dates for Unit 6. The build adds no schedule entries; the dates are
 an open item in the report.

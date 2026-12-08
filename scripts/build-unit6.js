@@ -82,42 +82,46 @@ const MODULE07_TASK = 'Choose at least two evidence cards. Decide which historic
 
 const MODULE07_EVIDENCE = {
   '6.1': {
-    prompt: 'Build a claim about why Europeans and others justified imperial expansion after 1750. Use at least two cards, distinguish a stated justification from an underlying cause, and explain how you can tell them apart.',
+    prompt: 'Build a claim about how ideas helped empire happen between 1750 and 1900. Use at least two cards that show different ideologies, say who each argument was meant to persuade, and name one thing the arguments leave out.',
     cards: [
-      picture('Punch_Rhodes_Colossus.png', 'The Rhodes Colossus',
-        'Cartoon published in the British magazine Punch, 1892, showing Cecil Rhodes astride Africa. Commentary made for a British readership.',
-        'NOTICE what the cartoonist exaggerates and what sits outside the frame. INFER what British readers were expected to find plausible. Is a cartoon evidence of what people believed, or of what a magazine thought would sell?'),
-      picture('Kongokonferenz.jpg', 'The Berlin Conference, 1884 to 1885',
-        'Contemporary depiction of the conference at which European powers set rules for claims in Africa. No African state was represented.',
-        'NOTICE who is in the room. INFER, from who is absent, what the conference assumed about the territory being divided. What does a picture of a meeting not tell you about what happened on the ground afterward?'),
-      localMap('topic-6-1.svg', 'Imperial claims after 1870',
-        'BeHistorical reference map. Secondary geographic reconstruction of imperial holdings and claims.',
-        'NOTICE how much of the map is claimed and by how few states. INFER what that leaves for a latecomer. How does scarcity of unclaimed land help explain the timing of the scramble?'),
-      { title: 'Rhodes on race and empire',
-        label: 'Primary-source excerpt · Cecil Rhodes, 1877',
+      picture('Punch_Rhodes_Colossus.png', 'The Rhodes Colossus (Punch, 1892)',
+        'A cartoon by Edward Linley Sambourne in the British magazine Punch, December 1892. Cecil Rhodes stands astride Africa from Cape Town in the south to Cairo in the north, holding a telegraph wire.',
+        'NOTICE how big the cartoonist drew Rhodes and how Africa looks beneath him. INFER which of the four ideas this picture could stir in a British reader: pride in the nation, a belief in racial superiority, or both. What does the cartoon leave out about the people who lived on the land under his feet?'),
+      picture("The_first_step_toward_lightening_the_White_man's_burden_in_through_teacing_the_virtues_of_cleanliness_LCCN2002715038.jpg", 'A soap advertisement, 1899',
+        'An advertisement for Pears\' Soap in the advertising pages of the American magazine Cosmopolitan, 1899, the year of Kipling\'s poem. It shows a naval officer washing his hands (Library of Congress).',
+        'NOTICE the words under the picture, the phrase they borrow from Kipling, and the small scene in the lower right corner. INFER which of the four ideas a soap company expected its readers to recognize. What does an advertisement like this suggest about how far that idea had spread by 1899?'),
+      { title: 'Ferry asks for the money',
+        label: 'Speech · Jules Ferry, Chamber of Deputies, Paris, 28 July 1885 (translated from French)',
         sourceText: [
-          '“We are the finest race in the world.”',
-          'Expansion is framed as a racial and national mission.'
+          '“The superior races have a right because they have a duty. They have the duty to civilize the inferior races.”',
+          'A nation that stays at home would “descend from the first rank to the third or the fourth.”'
         ],
-        caption: 'Written by one of the men who did the expanding, in a private confession of faith rather than a public speech.',
-        prompt: 'What kind of justification is this: economic, strategic, or ideological? What would you need to show that the belief caused the expansion rather than decorating it?' },
-      { title: 'Kipling and imperial duty',
-        label: 'Primary-source excerpt · “The White Man’s Burden,” 1899',
+        caption: 'Jules Ferry, a former prime minister of France, asking the Chamber of Deputies to pay for a military expedition to Madagascar.',
+        prompt: 'Which of the four ideologies does each quotation belong to? Ferry needed the deputies\' votes: why might a speaker put two different kinds of reasons in one speech?' },
+      { title: 'Bülow on China',
+        label: 'Speech · Bernhard von Bülow, German parliament (Reichstag), Berlin, 6 December 1897 (translated from German)',
         sourceText: [
-          '“Take up the White Man’s burden…”',
-          'Rule is presented as sacrifice and obligation rather than gain.'
+          '“We must demand that German missionaries, merchants, goods, as well as the German flag and German vessels be treated with the same respect in China that other powers enjoy.”',
+          '“In short, we do not want to put anyone in our shadow, but we also demand our place in the sun.”'
         ],
-        caption: 'A poem addressed to the United States on its acquisition of the Philippines, urging it to take up empire.',
-        prompt: 'How does presenting rule as a burden change what the argument has to answer for? Set it beside the Rhodes card: are these the same justification or two different ones?' },
-      { title: 'The Berlin Act and effective occupation',
-        label: 'Diplomatic record · General Act of the Berlin Conference, 1885',
+        caption: 'Germany\'s foreign secretary speaking about German claims in China. The printed record notes that members called out “Bravo!”',
+        prompt: 'Find two different ideologies in the first sentence. How does the second sentence turn empire into a question of national pride? Who in that room was it meant to persuade?' },
+      { title: 'Rhodes on race',
+        label: 'Private writing · Cecil Rhodes, “Confession of Faith,” Oxford, 1877',
         sourceText: [
-          'European powers set rules for claims and for navigation.',
-          '“Effective occupation” rewarded actual control on the ground.',
-          'A claim on paper was not enough to hold territory.'
+          '“I contend that we are the finest race in the world and that the more of the world we inhabit the better it is for the human race.”',
+          '“I contend that every acre added to our territory means in the future birth to some more of the English race who otherwise would not be brought into existence.”'
         ],
-        caption: 'The rule that turned mapmaking into occupation: to keep a claim, a power had to administer it.',
-        prompt: 'What behaviour does a rule like this encourage? Use it to explain the pace of conquest after 1885, and say what other evidence you would need.' }
+        caption: 'Rhodes wrote this for himself in 1877, at age 23, and it was not published in his lifetime.',
+        prompt: 'Which ideology is this? Rhodes wrote it for himself, not for an audience: what can a private writing tell you that a public speech cannot?' },
+      { title: 'Livingstone at Cambridge',
+        label: 'Lecture · David Livingstone, Cambridge University, 4 December 1857',
+        sourceText: [
+          '“I know that in a few years I shall be cut off in that country, which is now open; do not let it be shut again!”',
+          '“I go back to Africa to try to make an open path for commerce and Christianity; do you carry out the work which I have begun.”'
+        ],
+        caption: 'The missionary explorer ending a lecture to an audience at Cambridge, in the words printed in Dr. Livingstone\'s Cambridge Lectures (1858).',
+        prompt: 'Which two goals does Livingstone join in one sentence? How could a missionary\'s faith become an argument that other people used for empire?' }
     ]
   },
   '6.2': {
@@ -579,11 +583,11 @@ const topics = [
 ];
 
 const scenario61 = {
-  id: '6.1', file: 'the-mission-memorandum.html', title: 'The Mission Memorandum', date: 'London, 1890',
-  dilemma: 'An imperial lobby asks your committee to endorse a proposed protectorate. Evaluate how “civilization,” conversion, nationalism, and racial hierarchy are being used to turn expansion into a moral claim.',
-  roles: ['African Christian intellectual', 'Mission society secretary', 'Colonial Office official', 'Newspaper editor skeptical of expansion'],
-  choices: ['Reject the memorandum because its ideology disguises conquest', 'Endorse missionary work but separate it from state expansion', 'Support a protectorate as a national and “civilizing” duty', 'Publish a counter-memorandum exposing the economic interests behind the rhetoric'],
-  evidence: ['Social Darwinism misapplied biological competition to human societies and racial hierarchies.', 'Missionaries sometimes criticized abuses while their networks also enabled imperial access.', 'National rivalry encouraged states to treat overseas expansion as proof of strength.', 'The “civilizing mission” framed unequal rule as a benefit to conquered peoples.']
+  id: '6.1', file: 'the-madagascar-vote.html', title: 'The Madagascar Vote', date: 'Paris, July 1885',
+  dilemma: 'On 28 July 1885 Jules Ferry asked France\'s Chamber of Deputies to pay for a military expedition to Madagascar, with reasons about French factories, France\'s rank among the great powers, and a “duty to civilize.” You are a deputy, and you must decide how to vote. Nobody from Madagascar sits in the Chamber.',
+  roles: ['A deputy from a port city whose merchants want new places to sell French goods', 'A Catholic deputy whose voters give money to the overseas missions', 'A deputy from a farming district whose voters will pay the taxes for the expedition', 'A Radical deputy who sits with Georges Clemenceau and distrusts Ferry'],
+  choices: ['Vote for the money: France must keep its rank and do its “duty”', 'Vote against the money: Clemenceau is right that “superior races” is no argument', 'Vote for a smaller sum to protect the French already in Madagascar, but not for conquest', 'Abstain, and say the Chamber cannot decide without hearing from Madagascar'],
+  evidence: ['Ferry told the Chamber that France\'s industry needed new places to sell its goods.', 'Ferry said: “The superior races have a right because they have a duty. They have the duty to civilize the inferior races.” (translated from French)', 'Ferry warned that a France that stayed at home would “descend from the first rank to the third or the fourth.” Germany had defeated France in the war of 1870 and 1871.', 'A few days later Georges Clemenceau answered: “Superior races? Inferior races? That is easily said!” (translated from French)', 'French Catholic missionaries had worked in Madagascar since the 1860s.', 'Madagascar had its own government: a kingdom ruled from Antananarivo by Queen Ranavalona III.']
 };
 
 /**
@@ -986,7 +990,7 @@ for (const topic of topics) {
 write(path.join(ROOM, scenario61.file), scenarioPage(scenario61));
 
 // Recovered Topic 6.1 already has rich lesson data and First & 10 content; wire its scenario and current submission language.
-write(path.join(DATA, 'lesson-6-1-renderer-config.js'), `(() => {\n  const lesson = window.BEHISTORICAL_LESSON;\n  if (!lesson) return;\n  lesson.meta.canvasSubmissionNote = '${SUBMIT_NOTE}';\n  lesson.meta.feedbackToolUrl = '${COACH_URL}';\n  lesson.beInTheRoom = {\n    url: '../beintheroom/unit-6/${scenario61.file}',\n    desc: '${scenario61.dilemma.replace(/'/g, "\\'")}'\n  };${module07Block('6.1')}\n})();\n`);
+write(path.join(DATA, 'lesson-6-1-renderer-config.js'), `(() => {\n  const lesson = window.BEHISTORICAL_LESSON;\n  if (!lesson) return;\n  lesson.meta.canvasSubmissionNote = '${SUBMIT_NOTE}';\n  lesson.meta.feedbackToolUrl = '${COACH_URL}';\n  lesson.beInTheRoom = {\n    url: '../beintheroom/unit-6/${scenario61.file}',\n    desc: '${scenario61.dilemma.replace(/'/g, "\\'")}'\n  };\n  lesson.classPresentation = {\n    title: 'Class Slides: Selling Empire at Home',\n    desc: 'Four ideas that justified empire (Social Darwinism, nationalism, the civilizing mission and religious conversion): what each claimed, who it persuaded, and how they helped empire happen.',\n    url: 'presentation-topic-6-1-student.html'\n  };${module07Block('6.1')}\n})();\n`);
 
 updateHub();
 console.log('Built Unit 6 Topics 6.2–6.8, wired Topic 6.1, and generated seven BeInTheRoom scenarios.');

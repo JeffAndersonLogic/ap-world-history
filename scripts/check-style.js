@@ -106,6 +106,7 @@ const ALLOWED_STRINGS = [
   'civilisatrice',  // French: the doctrine's name is mission civilisatrice, not an English word
   'Chinese Labour Corps',  // name of the British labor corps raised in China, 1916
   'International Labour Organization',  // name of the United Nations agency, founded 1919
+  'Indian in blood and colour',  // Macaulay's Minute on Indian Education, 1835, quoted in his spelling (Topic 6.1)
 ];
 
 /** A misconception note always carries this exact label. */

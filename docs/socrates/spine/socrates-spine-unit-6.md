@@ -16,21 +16,21 @@ wins. The block came from the lesson they are actually sitting in.
 
 ## 6.1 Rationales for Imperialism
 
-**Where this sits.** Unit 6: Consequences of Industrialization, c. 1750 to c. 1900. How cultural, religious, and racial ideologies — Social Darwinism, nationalism, the civilizing mission, and missionary conversion — were used to justify imperial expansion from 1750 to 1900
+**Where this sits.** Unit 6: Consequences of Industrialization, c. 1750 to c. 1900. How Social Darwinism, nationalism, the civilizing mission, and the desire to convert people to Christianity were used to justify empire, and how those arguments helped empire happen, from 1750 to 1900
 
 **College Board key concepts.**
 - Unit 6: Learning Objective A (Learning Objective): Explain how ideologies contributed to the development of imperialism from 1750 to 1900.
 - KC-5.2.III (Cultural Developments and Interactions): A range of cultural, religious, and racial ideologies were used to justify imperialism, including Social Darwinism, nationalism, the concept of the civilizing mission, and the desire to religiously convert indigenous populations.
 
-**Expected evidence terms.** Social Darwinism, survival of the fittest, racial hierarchy, nationalism, national prestige, civilizing mission, religious conversion, missionary, rationale, ideology, morality, justification, cause, evidence, thesis, imperialism.
+**Expected evidence terms.** persuade, parliament, voters, taxpayers, money, soldiers, enlist, churchgoers, missionaries, newspapers, officials, Social Darwinism, survival of the fittest, Spencer, Darwin, racial hierarchy, race, Rhodes, nationalism, rank, place in the sun, Bülow, Ferry, civilizing mission, duty, civilize, Macaulay, Kipling, burden, paternalism, conversion, convert, Christianity, missionary, Livingstone, ideology, justify, contributed, cause, because, led to, 1885, Clemenceau, reinforced, factories, raw materials, markets, steamships, weapons, left out, never asked.
 
-**AP skill focus.** Argumentation.
+**AP skill focus.** Contextualization practice.
 
-**Checkpoint 1 prompt.** Choose two of the four ideologies covered in this topic (Social Darwinism, nationalism, the civilizing mission, religious conversion). For each one, explain how it justified imperial expansion. Then explain how these two ideologies reinforced each other.
-Strong answer checklist: Explain how each chosen ideology justified expansion. Show how the two ideologies reinforced each other. Use specific reasoning, not just definitions.
+**Checkpoint 1 prompt.** Answer in three steps. (1) Name TWO groups of people at home that a government building an empire in the late 1800s needed, and say what it needed from each. (2) Explain why that meant the government had to persuade them. (3) For EACH of the four ideologies (Social Darwinism, nationalism, the civilizing mission, and the desire to convert people to Christianity), say in one or two sentences what it claimed, and name one person from the lesson who made that argument.
+Strong answer checklist: Name two groups at home an empire needed, and what it needed from each. Explain why the government had to persuade them. Say what each of the four ideologies claimed. Name one person who made each argument.
 
-**Checkpoint 2 prompt.** Evaluate this claim: 'Imperial powers used ideology to make conquest feel moral.' Using evidence from this topic, construct an argument that either supports, modifies, or refutes this claim.
-Strong answer checklist: State a defensible position on the claim. Support it with specific evidence from the topic. Explain your reasoning and consider the other side.
+**Checkpoint 2 prompt.** Explain how ideologies contributed to the development of imperialism from 1750 to 1900. (1) Choose TWO of the four ideologies and explain how each one helped empire happen: who did it persuade, and to do what? Use a specific example for each. (2) Explain how the two ideologies reinforced each other. (3) Name ONE cause of imperialism that was not an ideology. (4) Explain one thing these arguments left out, and why that mattered.
+Strong answer checklist: Explain how two ideologies each helped empire happen, with an example. Explain how they reinforced each other. Name one cause that was not an ideology. Explain one thing the arguments left out.
 
 ## 6.2 State Expansion
 

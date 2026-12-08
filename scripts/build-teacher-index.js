@@ -69,6 +69,7 @@ const TOOLS = [
   { kind: 'lesson', unit: '5', key: '5.8', title: 'Reactions to the Industrial Economy from 1750 to 1900', href: 'topic-5-8-os.html', undated: true },
   { kind: 'lesson', unit: '5', key: '5.9', title: 'Society and the Industrial Age', href: 'topic-5-9-os.html', undated: true },
   { kind: 'lesson', unit: '5', key: '5.10', title: 'Continuity and Change in the Industrial Age', href: 'topic-5-10-os.html', undated: true },
+  { kind: 'lesson', unit: '6', key: '6.1', title: 'Rationales for Imperialism', href: 'topic-6-1-os.html', undated: true },
   // The AP Exam Guide's teacher decks, one per question type, read off the
   // guide's own page list so a new page reaches the command center by itself.
   ...require('./build-ap-guide.js').PAGES.map(page => ({

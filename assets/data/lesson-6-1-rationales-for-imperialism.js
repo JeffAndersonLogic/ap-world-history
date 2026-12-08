@@ -30,38 +30,38 @@ window.BEHISTORICAL_LESSON = {
     unit: "Unit 6: Consequences of Industrialization",
     topic: "Topic 6.1",
     title: "Rationales for Imperialism",
-    subtitle: "How cultural, religious, and racial ideologies — Social Darwinism, nationalism, the civilizing mission, and missionary conversion — were used to justify imperial expansion from 1750 to 1900",
+    subtitle: "How Social Darwinism, nationalism, the civilizing mission, and the desire to convert people to Christianity were used to justify empire, and how those arguments helped empire happen, from 1750 to 1900",
     feedbackToolUrl: "https://student.magicschool.ai/s/login?joinCode=czwb9Q",
     canvasSubmissionNote: "Organize your thinking here, submit your final work in Canvas."
   },
 
   learningTargets: [
     {
-      target: "I can explain how racial ideologies like Social Darwinism were used to justify imperial expansion.",
-      kc: "KC-5.2.III, Cultural, religious, and racial ideologies of imperialism"
+      target: "I can explain why governments building empires between 1750 and 1900 needed reasons that would persuade people at home.",
+      kc: "Unit 6 Learning Objective A, the context: who an empire needed at home"
     },
     {
-      target: "I can explain how nationalism and the concept of the civilizing mission functioned as rationales for imperialism.",
-      kc: "KC-5.2.III, Nationalism and the civilizing mission"
+      target: "I can explain what Social Darwinism, nationalism, the civilizing mission, and the desire to convert people to Christianity each claimed about empire.",
+      kc: "KC-5.2.III, the four ideologies used to justify imperialism"
     },
     {
-      target: "I can explain how the desire to religiously convert indigenous populations contributed to imperial ideology.",
-      kc: "KC-5.2.III, Religious conversion as imperial justification"
+      target: "I can explain how these ideologies contributed to imperialism, alongside its other causes, and what the arguments left out.",
+      kc: "Unit 6 Learning Objective A, how ideologies contributed to imperialism"
     }
   ],
 
   successCriteria: [
     {
-      criteria: "I can describe what Social Darwinism argued about race and civilization, and explain how that argument was used to rationalize European control over other peoples.",
-      kc: "Social Darwinism"
+      criteria: "I can name at least two groups at home whose money, votes, service, or faith an empire needed, and explain why a government had to persuade them.",
+      kc: "Context: persuading people at home"
     },
     {
-      criteria: "I can distinguish between nationalism and the civilizing mission as separate but reinforcing ideologies, and explain how each made imperialism seem necessary or beneficial to those promoting it.",
-      kc: "Nationalism & Civilizing Mission"
+      criteria: "I can explain what each of the four ideologies claimed, with one example of someone who made that argument.",
+      kc: "The four ideologies"
     },
     {
-      criteria: "I can explain the role of missionary movements in imperial expansion and analyze how religious conversion was framed as justification rather than pure conquest.",
-      kc: "Religious Conversion"
+      criteria: "I can explain how the ideologies helped cause imperialism by persuading people, name another cause of imperialism, and name one thing the arguments left out.",
+      kc: "Causation: one cause among several"
     }
   ],
 
@@ -81,209 +81,239 @@ window.BEHISTORICAL_LESSON = {
   ],
 
   stableImages: {
-    map:             '../assets/images/commons/blankmap-world-83e1ca.svg',
+    map:             '../assets/images/instructional-maps/topic-6-1.svg',
     first10:         '../assets/images/commons/punch-rhodes-colossus-8330fa.png',
-    contentDelivery: '../assets/images/commons/kongokonferenz-e96b3e.jpg',
-    beSurreal:       '../assets/images/commons/kongokonferenz-e96b3e.jpg',
-    skill:           '../assets/images/commons/punch-rhodes-colossus-8330fa.png',
+    contentDelivery: '../assets/images/commons/atelier-nadar-jules-ferry-1832-1893-ministerprasident-1880-1881-1883-1-b95d01.jpg',
+    beSurreal:       '../assets/images/commons/georges-clemenceau-nadar-d28afd.jpg',
+    skill:           '../assets/images/commons/atelier-nadar-jules-ferry-1832-1893-ministerprasident-1880-1881-1883-1-b95d01.jpg',
     checkpoint1:     '../assets/images/commons/herbert-spencer-ceac20.jpg',
-    evidence:        '../assets/images/commons/kongokonferenz-e96b3e.jpg',
-    source:          '../assets/images/commons/punch-rhodes-colossus-8330fa.png',
-    beInTheRoom:     '../assets/images/commons/kongokonferenz-e96b3e.jpg',
-    checkpoint2:     '../assets/images/commons/blankmap-world-83e1ca.svg'
+    evidence:        '../assets/images/commons/the-first-step-toward-lightening-the-white-man-s-burden-in-through-tea-33acae.jpg',
+    source:          '../assets/images/commons/rudyard-kipling-head-and-shoulders-portrait-facing-right-lccn89715806-1c9c4f.jpg',
+    beInTheRoom:     '../assets/images/commons/georges-clemenceau-nadar-d28afd.jpg',
+    checkpoint2:     '../assets/images/commons/david-livingstone-photograph-by-maull-polyblank-wellcome-v0026725-b2f686.jpg'
   },
 
   map: {
-    title: "Map: Where the Ideologies of Empire Landed, c. 1750–1900",
-    intro: "This topic is about ideas, but those ideas produced a map. Use this sourced world map to ground the four rationales in the geographic scale of what they actually justified: by 1900, European powers controlled roughly 80% of the world's land surface.",
+    title: "Map: Arguments for Empire, Where Made and Where Aimed",
+    intro: "This topic is about arguments, and arguments have places too. They were made in the capitals of the countries building empires, in speeches, books, and newspapers, and they were aimed at places those countries wanted to rule. This map marks only the places this topic names.",
     url: "../assets/images/instructional-maps/topic-6-1.svg",
     sourceUrl: "../assets/images/instructional-maps/topic-6-1.svg",
-    caption: "Imperial ideology was written in a handful of European capitals and applied to most of the world. Locate the metropoles, then the territory they claimed.",
+    caption: "BeHistorical reference map. Dots mark cities where an argument for empire was made; shaded regions mark places an argument was about. Regions are approximate.",
     notes: [
-      "Locate the major targets of late-19th-century imperialism: Sub-Saharan Africa, South Asia (India), Southeast Asia, and the Pacific islands.",
-      "Locate the originating states whose citizens debated these rationales: Britain, France, Germany, and Belgium.",
-      "The ideologies in this topic, Social Darwinism, nationalism, the civilizing mission, religious conversion, were the vocabulary used to justify control over these regions.",
-      "Keep the scale in mind: the abstract arguments translated into control of roughly 80% of the world's land surface by 1900.",
-      "Geography is not the content here, it is the evidence of what the content produced."
+      "Find the three cities where arguments in this topic were made: Paris, Berlin, and London.",
+      "Follow arrow 1 from Paris to Madagascar: in 1885 Jules Ferry asked France's parliament to pay for an expedition there.",
+      "Follow arrow 2 from Berlin to China: in 1897 Bernhard von Bülow told Germany's parliament that Germany demanded its \"place in the sun.\"",
+      "Find India, Vietnam, the Philippines, and southern Africa, and read what the key says was argued about each.",
+      "Notice the distance: the people each argument was about lived far from the rooms where it was made."
     ],
     key: [
-      { label: "Targets of empire", detail: "Sub-Saharan Africa, South Asia (India), Southeast Asia, and Pacific islands became the regions where imperial ideologies were enacted (KC-5.2.III)." },
-      { label: "Originating states", detail: "Britain, France, Germany, and Belgium competed for territory and generated the nationalist and racial rationales that justified it." },
-      { label: "The ideological vocabulary", detail: "Social Darwinism, nationalism, the civilizing mission, and missionary conversion supplied the moral and scientific language of conquest." },
-      { label: "The scale", detail: "By 1900 European powers controlled roughly 80% of the world's land surface, the measure of what these ideologies made thinkable." }
+      { label: "Paris", detail: "In July 1885 Jules Ferry asked the Chamber of Deputies to pay for an expedition to Madagascar, and Georges Clemenceau answered him." },
+      { label: "Berlin", detail: "In 1897 Bernhard von Bülow told the German parliament that Germany demanded \"our place in the sun,\" in a speech about German claims in China." },
+      { label: "London", detail: "From the 1790s, missionary societies paid for by churchgoers sent missionaries to Asia, Africa, and the Pacific." },
+      { label: "India", detail: "In 1835 Thomas Macaulay argued for English-language schools in British India." },
+      { label: "Vietnam", detail: "In 1858 France and Spain sent warships, giving the execution of Catholic missionaries as a reason." },
+      { label: "The Philippines", detail: "In 1899 Rudyard Kipling urged the United States, which had just taken the Philippines, to \"Take up the White Man's burden.\"" },
+      { label: "Southern Africa", detail: "Cecil Rhodes made his fortune from diamonds there; in 1877 he wrote that the British were \"the finest race in the world.\"" }
     ],
-    prompt: "Looking at the regions imperial powers targeted and the states that competed for them, why would European publics need a 'story', an ideology, to feel that this expansion was right and not just profitable?"
+    prompt: "The arguments on this map were made in Paris, Berlin, and London, about people in Madagascar, China, India, Vietnam, the Philippines, and southern Africa. Who was in the room when each argument was made, and who was not? Why does that matter?"
   },
 
   deepReading: {
     title: "The Arguments Made Out Loud",
-    desc: "A textbook-depth companion on how each of the four rationales actually worked: what Herbert Spencer wrote in 1864 and why an argument nothing can disprove was so useful, why a colony that would never pay was still worth taking, the French offer of citizenship in Algeria that almost nobody could accept, and the missionaries who supplied empire with maps and schools and then produced the photographs that destroyed the Congo Free State. Optional, and useful when a checkpoint asks you to explain an ideology rather than define it.",
+    desc: "A deeper companion on how each of the four arguments worked: why the man who coined \"survival of the fittest\" opposed empire, why a colony that would never pay could still be worth taking, a standard of \"civilization\" that almost nobody was allowed to meet, and missionaries who served empire and also exposed its worst abuses. Optional, and useful when a checkpoint asks you to explain an ideology rather than define it.",
     url: "deep-reading-topic-6-1-rationales-for-imperialism.html"
   },
 
   first10: {
-    title: "First & 10: The Language of Conquest",
+    title: "First & 10: Selling Empire at Home",
     embedUrl: "first-and-10-topic-6-1-rationales-for-imperialism-capture.html?v=response-id-fix-v1",
-    note: "Read the First & 10 narrative on the four ideologies of empire, answer the three questions, build your AI Coach prompt, then return to the 6.1 lesson path."
+    note: "Read the First & 10 story, answer the three questions, then return to the 6.1 lesson path."
   },
 
   lecture: {
-    title: "Lecture: The Four Stories That Justified Empire",
-    intro: "Industrial powers needed raw materials and markets, and steamships, railroads, and the telegraph made global expansion possible. But power alone rarely satisfies a nation, people want to believe what their country is doing is not just profitable but right. The 19th century supplied four ideologies that made conquest feel like science, patriotism, duty, and salvation. These cards work through each one and how they reinforced each other.",
+    title: "Lecture: Selling Empire at Home",
+    intro: "Industrial states had the power to take other people's land. But in countries with parliaments, taxpayers, newspapers, and churchgoers who paid for missions, power was not enough: empire had to be sold at home. These cards follow the four arguments the College Board names, who made them, who they persuaded, and what they left out.",
     segments: [
       {
-        title: "Social Darwinism and Racial Hierarchy",
+        title: "Power Was Not Enough",
         bullets: [
-          "Thinkers applied Darwin's biological idea of **'survival of the fittest'** to human societies, arguing that some races were naturally superior to others (KC-5.2.III).",
-          "This ideology framed European dominance as **natural law rather than political choice**, making conquest feel inevitable rather than deliberate.",
-          "Social Darwinism reinforced racial hierarchies that shaped colonial policy, legal systems, and the treatment of colonized peoples for generations."
+          "By the late 1800s, parliaments **voted the money** for armies overseas, and voters chose those parliaments. Young men had to enlist, and churchgoers paid for missions.",
+          "So a government that wanted an empire had to **persuade people at home**. The arguments it used were **ideologies**, ideas about how the world works and what is right.",
+          "On 28 July 1885, Jules Ferry asked France's Chamber of Deputies to pay for an expedition to Madagascar, and gave three kinds of reasons: economic, \"civilization,\" and \"political and patriotic.\" The Chamber voted the money."
+        ],
+        image: {
+          title: "Jules Ferry",
+          url: "../assets/images/commons/atelier-nadar-jules-ferry-1832-1893-ministerprasident-1880-1881-1883-1-b95d01.jpg",
+          sourceUrl: "https://commons.wikimedia.org/wiki/File:Atelier_Nadar_-_Jules_Ferry_(1832-1893),_Ministerpr%C3%A4sident_1880-1881,_1883-1885_(Zeno_Fotografie).jpg",
+          caption: "Jules Ferry, photographed by the Nadar studio in Paris. Ferry was France's prime minister twice, the second time until March 1885."
+        }
+      },
+      {
+        title: "\"Science\" Says So: Social Darwinism",
+        bullets: [
+          "In 1859 Charles Darwin explained how living things change over many generations. In 1864 **Herbert Spencer** called the idea **\"survival of the fittest.\"**",
+          "**Social Darwinism** carried the idea to human races and nations: they compete like animals, so the strong rightly rule the weak. It dressed an old **racial hierarchy** in the language of science.",
+          "Its trick was to turn power into proof: ruling others was taken as evidence of being \"fitter.\" **Spencer himself opposed imperialism all his life.**"
         ],
         image: {
           title: "Herbert Spencer",
           url: "../assets/images/commons/herbert-spencer-ceac20.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:Herbert_Spencer.jpg",
-          caption: "Herbert Spencer applied evolutionary logic to human societies, arguing stronger civilizations were right to dominate weaker ones (KC-5.2.III)."
+          caption: "Herbert Spencer, the English writer who coined \"survival of the fittest\" in 1864. Others used his phrase to defend empire; he opposed it."
         }
       },
       {
-        title: "Nationalism and the Civilizing Mission",
+        title: "A Place in the Sun: Nationalism",
         bullets: [
-          "As European states competed for global prestige, **colonies became symbols of national power**; not acquiring territory felt like national failure.",
-          "The **civilizing mission** reframed extraction as benevolence, the idea that European powers had a duty to bring education, governance, and culture to peoples deemed less advanced.",
-          "These two ideologies worked in tandem: nationalism provided the **competitive drive**, and the civilizing mission provided the **moral vocabulary**."
+          "After Germany unified in 1871, the great powers measured themselves against each other, and **colonies became a way to keep score**.",
+          "Ferry warned that a France that stayed home would fall \"from the first rank to the third or the fourth.\" In 1897 Germany's Bernhard von Bülow demanded \"our **place in the sun**.\"",
+          "**Nationalism** made empire feel like patriotism: to doubt the empire was to doubt your own country."
         ],
         image: {
           title: "The Rhodes Colossus (Punch, 1892)",
           url: "../assets/images/commons/punch-rhodes-colossus-8330fa.png",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:Punch_Rhodes_Colossus.png",
-          caption: "Cecil Rhodes striding across Africa, national prestige and imperial ambition fused into a single image."
+          caption: "Cecil Rhodes standing astride Africa, drawn by Edward Linley Sambourne for the British magazine Punch, December 1892."
         }
       },
       {
-        title: "Missionary Movements and Religious Conversion",
+        title: "A Duty to \"Civilize\"",
         bullets: [
-          "Protestant and Catholic missionaries moved into Africa, Asia, and the Pacific throughout the 19th century, framing their work as **bringing salvation** to indigenous peoples.",
-          "Mission stations often **preceded formal colonial control**, and the disruption of local religious practices weakened existing social structures.",
-          "The desire to convert indigenous populations gave imperialism a **spiritual justification**, colonized peoples were framed not just as racially or culturally inferior, but as spiritually incomplete."
+          "The **civilizing mission** claimed that ruling others was a duty that brought them schools, railways, law, and medicine. In British India in 1835, Thomas Macaulay argued for English-language schools.",
+          "Ferry, 1885: \"The superior races have a right because they have a duty. They have the duty to civilize the inferior races.\" Kipling, 1899, to the United States: \"Take up the White Man's burden.\"",
+          "That is **paternalism**, treating whole peoples as children who need a guardian. A few days after Ferry spoke, **Georges Clemenceau** answered: \"Superior races? Inferior races? That is easily said!\""
         ],
         image: {
-          title: "The Berlin Conference, 1884",
-          url: "../assets/images/commons/kongokonferenz-e96b3e.jpg",
-          sourceUrl: "https://commons.wikimedia.org/wiki/File:Kongokonferenz.jpg",
-          caption: "European powers met in Berlin to partition Africa, the political machinery that missionary and civilizing rhetoric helped justify."
+          title: "Rudyard Kipling, 1899",
+          url: "../assets/images/commons/rudyard-kipling-head-and-shoulders-portrait-facing-right-lccn89715806-1c9c4f.jpg",
+          sourceUrl: "https://commons.wikimedia.org/wiki/File:Rudyard_Kipling,_head-and-shoulders_portrait,_facing_right_LCCN89715806.jpg",
+          caption: "Rudyard Kipling, the British writer, in a portrait print of 1899, the year he published \"The White Man's Burden\" (Library of Congress)."
+        }
+      },
+      {
+        title: "Saving Souls: Religious Conversion",
+        bullets: [
+          "From the 1790s, Protestant **missionary societies** in Britain, paid for by ordinary churchgoers, sent **missionaries** to Asia, Africa, and the Pacific. Catholic missions grew too.",
+          "Most missionaries went for their faith. But the desire to convert people became an argument for empire: in 1857 David Livingstone was reported telling a Cambridge audience he would go back \"to try to make an open path for commerce and Christianity.\"",
+          "An attack on missionaries could become a reason to act: in 1858 France and Spain sent warships to Vietnam, giving the execution of Catholic missionaries as a reason."
+        ],
+        image: {
+          title: "David Livingstone",
+          url: "../assets/images/commons/david-livingstone-photograph-by-maull-polyblank-wellcome-v0026725-b2f686.jpg",
+          sourceUrl: "https://commons.wikimedia.org/wiki/File:David_Livingstone._Photograph_by_Maull_%26_Polyblank._Wellcome_V0026725.jpg",
+          caption: "David Livingstone, the Scottish missionary and explorer, photographed by the London studio Maull & Polyblank (Wellcome Collection)."
+        }
+      },
+      {
+        title: "How the Ideas Helped Cause Empire",
+        bullets: [
+          "The ideas were **one cause among several**: factories' needs (Topics 6.4 and 6.5) and new ships and weapons (Topic 6.2) mattered too.",
+          "The ideas **persuaded**: parliaments to vote the money, young men to enlist, churchgoers to give, officials to believe they were doing good. They **reinforced each other**, and they were **hard to argue with**.",
+          "Every one of these arguments was about people who were not in the room when it was made."
+        ],
+        image: {
+          title: "Georges Clemenceau",
+          url: "../assets/images/commons/georges-clemenceau-nadar-d28afd.jpg",
+          sourceUrl: "https://commons.wikimedia.org/wiki/File:Georges_Clemenceau_Nadar.jpg",
+          caption: "Georges Clemenceau, photographed by Nadar in the 1870s. In July 1885 he answered Ferry's speech in the Chamber of Deputies."
         }
       }
     ],
     videos: [
       {
-        title: "Heimler's History — AP World Unit 6 imperialism rationales (search)",
+        title: "Heimler's History: AP World Topic 6.1, Rationales for Imperialism (search)",
         url: "https://www.youtube.com/results?search_query=Heimler+AP+World+6.1+rationales+for+imperialism",
-        prompt: "Watch for how a single ideology (e.g., Social Darwinism or the civilizing mission) gets turned into a justification for conquest."
+        prompt: "Listen for who each argument was meant to persuade, and for one cause of imperialism that was not an idea."
       }
     ]
   },
 
   beSurreal: {
-    title: "BeSurreal: The Missionary's Map",
-    text: "You are a missionary in central Africa in 1880. You have spent three years building a school and learning the local language. Today, a colonial administrator arrived from the capital. He wants to use your mission station as a base of operations, your maps, your local contacts, your relationships with village elders. You did not come here for empire. You came to bring what you believed was salvation. But looking at the administrator's request, you feel the weight of something you hadn't fully considered: every road you built, every trust you earned, every map you drew, all of it has made this moment possible.",
-    prompt: "Do you cooperate, refuse, or negotiate? And whatever you decide, can you still claim your work here has been only for God? Use your answer to explain how the desire to religiously convert indigenous populations could serve imperial expansion even when the missionary never intended it to."
+    title: "BeSurreal: The Night Before the Vote",
+    desc: "Paris, July 1885. You are a deputy in France's parliament, and tomorrow you vote on money for a war in Madagascar.",
+    intro: "You are a deputy in France's Chamber of Deputies, elected by the men of a small town in the south. Tonight, 28 July 1885, you walk home along the Seine after a long sitting. This afternoon Jules Ferry spoke for the money to send soldiers to Madagascar: new markets for French factories, France's rank among the great powers, and the \"duty to civilize the inferior races.\" The deputies around you cheered and shouted. Your voters back home are farmers and shopkeepers, and their taxes would pay for the expedition. Your priest reminds you that French missionaries work in Madagascar. The newspaper you read at breakfast says France must not fall behind Britain and Germany. And you know that Georges Clemenceau will answer Ferry in a few days.",
+    detail: "You have never been to Madagascar. Nobody from Madagascar sits in the Chamber. The only people you have to answer to tonight are in France.",
+    prompt: "Which of Ferry's reasons would be hardest for you to vote against, and why? Who in your town would that reason persuade? Then name one question nobody in the Chamber asked the people of Madagascar. Use your answer to explain how an argument for empire did its work at home."
   },
 
   skillBuilder: {
-    label: "Argumentation",
-    title: "AP Skill Builder: Cause vs. Justification",
-    intro: "Historians debate whether the ideologies in this topic were causes of imperialism or justifications for decisions already made for economic and political reasons. Telling the difference is a core argumentation move, and it changes how you read every source in this unit.",
+    label: "Contextualization practice",
+    title: "Put One Speech Inside the Bigger Story",
+    intro: "Topic 6.1 asks you to contextualize: take one specific thing, here a speech, and explain the bigger historical story it is part of, and how that story helps explain it. Context is not just \"what came before.\" It has to explain why the specific thing happened. Watch the move on an example from everyday life, then use it on Jules Ferry's speech of 28 July 1885.",
     steps: [
-      {
-        label: "Define the difference",
-        text: "A cause helps make something happen; a justification explains or excuses a decision after the fact. Social Darwinism could be either, a belief that actually drove expansion, or a story told to make profitable conquest feel moral. The same idea can play both roles for different people."
-      },
-      {
-        label: "Test with evidence",
-        text: "Ask what evidence would distinguish the two. If an ideology was widely argued before expansion and shaped who got conquered, that points to cause. If it appears mainly in speeches and editorials defending conquest already underway, that points to justification."
-      },
-      {
-        label: "Take a defensible position",
-        text: "A strong answer commits: 'These ideologies functioned primarily as justifications for economic motives', or 'as genuine causes', or 'as both, reinforcing each other.' Whatever you choose, it must be arguable and supported."
-      }
+      { label: "Name the specific thing", text: "Say exactly what it is, who made it, where and when. Example: in 2024, a school board member gives a speech asking the town to pay for a new stadium." },
+      { label: "Name the bigger story", text: "Say what larger development was going on at the same time, in many places. Example: towns across the state were competing to attract families and businesses." },
+      { label: "Connect them", text: "Say how the bigger story explains the specific thing. Example: \"Because towns were competing, the board member argued that a stadium would keep the town from falling behind its neighbors.\"" },
+      { label: "Write it in one sentence", text: "Use this frame: \"[Specific thing] happened inside [bigger story]: [how the bigger story explains it].\"" }
     ],
-    prompt: "What's the difference between a cause and a justification? Write one sentence that takes a position on whether the ideologies in this topic were causes of imperialism or justifications for decisions already made, then identify one piece of evidence that would support your position. (Write it yourself, your AI Coach will push on it, not write it for you.)"
+    prompt: "Now do it with a real speech. On 28 July 1885, Jules Ferry asked France's Chamber of Deputies to pay for a military expedition to Madagascar. He said that France's factories needed new places to sell their goods; that a great nation that stayed at home would \"descend from the first rank to the third or the fourth\"; and that \"the superior races have a right because they have a duty. They have the duty to civilize the inferior races.\" (Translated from French.) First, describe the specific thing: who spoke, where, when, and what he was asking for. Second, name ONE bigger story from the lesson that this speech is part of: rivalry among the great powers after 1871, industrial factories looking for markets (Unit 5), or a parliament that had to be persuaded to pay. Third, explain how that bigger story helps explain why Ferry said what he said. Fourth, write one sentence with the frame.",
+    criteria: [
+      "I described the specific thing: who spoke, where, when, and what he asked for.",
+      "I named one bigger story the speech is part of, with a detail from the lesson.",
+      "I explained how that bigger story helps explain what Ferry said.",
+      "I wrote one sentence with the frame."
+    ]
   },
 
   checkpoints: [
     {
-      title: "Checkpoint 1: How the Ideologies Justified Empire",
-      subtitle: "Checks Learning Targets 1 & 2 — explaining how the rationales worked and reinforced each other.",
-      cardDesc: "Pick two ideologies, explain how each justified expansion, then show how they reinforced each other.",
+      title: "Checkpoint 1: Who Had to Be Persuaded, and How",
+      subtitle: "Checks Learning Targets 1 and 2 and Success Criteria 1 and 2.",
+      cardDesc: "Why an empire needed reasons that persuaded people at home, and what each of the four ideologies claimed.",
       learningTargets: [
-        "I can explain how racial ideologies like Social Darwinism were used to justify imperial expansion.",
-        "I can explain how nationalism and the concept of the civilizing mission functioned as rationales for imperialism."
+        "I can explain why governments building empires between 1750 and 1900 needed reasons that would persuade people at home.",
+        "I can explain what Social Darwinism, nationalism, the civilizing mission, and the desire to convert people to Christianity each claimed about empire."
       ],
       successCriteria: [
-        "I can describe what Social Darwinism argued about race and civilization, and explain how that argument was used to rationalize European control over other peoples.",
-        "I can distinguish between nationalism and the civilizing mission as separate but reinforcing ideologies, and explain how each made imperialism seem necessary or beneficial to those promoting it."
+        "I can name at least two groups at home whose money, votes, service, or faith an empire needed, and explain why a government had to persuade them.",
+        "I can explain what each of the four ideologies claimed, with one example of someone who made that argument."
       ],
-      prompt: "Choose two of the four ideologies covered in this topic (Social Darwinism, nationalism, the civilizing mission, religious conversion). For each one, explain how it justified imperial expansion. Then explain how these two ideologies reinforced each other.",
+      prompt: "Answer in three steps. (1) Name TWO groups of people at home that a government building an empire in the late 1800s needed, and say what it needed from each. (2) Explain why that meant the government had to persuade them. (3) For EACH of the four ideologies (Social Darwinism, nationalism, the civilizing mission, and the desire to convert people to Christianity), say in one or two sentences what it claimed, and name one person from the lesson who made that argument.",
       responseType: "Checkpoint 1",
-      terms: ["Social Darwinism", "survival of the fittest", "racial hierarchy", "nationalism", "national prestige", "civilizing mission", "religious conversion", "missionary", "rationale", "ideology"],
-      focus: ["Explain how each chosen ideology justified expansion.", "Show how the two ideologies reinforced each other.", "Use specific reasoning, not just definitions."]
+      skill: "Contextualization",
+      terms: ["persuade", "parliament", "voters", "taxpayers", "money", "soldiers", "enlist", "churchgoers", "missionaries", "newspapers", "officials", "Social Darwinism", "survival of the fittest", "Spencer", "Darwin", "racial hierarchy", "race", "Rhodes", "nationalism", "rank", "place in the sun", "Bülow", "Ferry", "civilizing mission", "duty", "civilize", "Macaulay", "Kipling", "burden", "paternalism", "conversion", "convert", "Christianity", "missionary", "Livingstone", "ideology", "justify"],
+      focus: ["Name two groups at home an empire needed, and what it needed from each.", "Explain why the government had to persuade them.", "Say what each of the four ideologies claimed.", "Name one person who made each argument."]
     },
     {
-      title: "Checkpoint 2: Ideology and the Morality of Conquest",
-      subtitle: "Checks Learning Target 3 and the unit's argumentation focus — AP Writing Touchpoint.",
-      cardDesc: "Evaluate a claim about ideology and conquest, building an argument with evidence.",
+      title: "Checkpoint 2: How the Ideas Helped Cause Empire",
+      subtitle: "Checks Learning Target 3 and Success Criterion 3, and Unit 6 Learning Objective A: how ideologies contributed to the development of imperialism from 1750 to 1900.",
+      cardDesc: "How the four ideologies contributed to imperialism, alongside its other causes, and what the arguments left out.",
       learningTargets: [
-        "I can explain how the desire to religiously convert indigenous populations contributed to imperial ideology.",
-        "I can explain how ideologies contributed to the development of imperialism from 1750 to 1900."
+        "I can explain how these ideologies contributed to imperialism, alongside its other causes, and what the arguments left out."
       ],
       successCriteria: [
-        "I can explain the role of missionary movements in imperial expansion and analyze how religious conversion was framed as justification rather than pure conquest.",
-        "I can state a defensible position and support it with specific evidence from the four rationales for imperialism."
+        "I can explain how the ideologies helped cause imperialism by persuading people, name another cause of imperialism, and name one thing the arguments left out."
       ],
-      prompt: "Evaluate this claim: 'Imperial powers used ideology to make conquest feel moral.' Using evidence from this topic, construct an argument that either supports, modifies, or refutes this claim.",
+      prompt: "Explain how ideologies contributed to the development of imperialism from 1750 to 1900. (1) Choose TWO of the four ideologies and explain how each one helped empire happen: who did it persuade, and to do what? Use a specific example for each. (2) Explain how the two ideologies reinforced each other. (3) Name ONE cause of imperialism that was not an ideology. (4) Explain one thing these arguments left out, and why that mattered.",
       responseType: "Checkpoint 2",
-      terms: ["ideology", "morality", "civilizing mission", "Social Darwinism", "religious conversion", "justification", "cause", "evidence", "thesis", "imperialism"],
-      focus: ["State a defensible position on the claim.", "Support it with specific evidence from the topic.", "Explain your reasoning and consider the other side."]
+      skill: "Causation",
+      terms: ["contributed", "cause", "because", "led to", "persuade", "voters", "parliament", "money", "soldiers", "churchgoers", "officials", "Social Darwinism", "survival of the fittest", "racial hierarchy", "nationalism", "rank", "place in the sun", "civilizing mission", "duty", "burden", "paternalism", "conversion", "missionaries", "Ferry", "1885", "Clemenceau", "Rhodes", "Kipling", "Livingstone", "Bülow", "Macaulay", "reinforced", "factories", "raw materials", "markets", "steamships", "weapons", "left out", "never asked"],
+      focus: ["Explain how two ideologies each helped empire happen, with an example.", "Explain how they reinforced each other.", "Name one cause that was not an ideology.", "Explain one thing the arguments left out."]
     }
   ],
 
-  images: [
-    {
-      title: "The Rhodes Colossus (Punch, 1892)",
-      url: "../assets/images/commons/punch-rhodes-colossus-8330fa.png",
-      sourceUrl: "https://commons.wikimedia.org/wiki/File:Punch_Rhodes_Colossus.png",
-      caption: "Cecil Rhodes bestrides Africa, imperial ambition rendered as heroic national achievement.",
-      prompt: "Which ideology does this image promote most directly, nationalism, the civilizing mission, or racial hierarchy? Defend your reading."
-    },
-    {
-      title: "The Berlin Conference, 1884",
-      url: "../assets/images/commons/kongokonferenz-e96b3e.jpg",
-      sourceUrl: "https://commons.wikimedia.org/wiki/File:Kongokonferenz.jpg",
-      caption: "European powers partition Africa around a conference table, no African representatives present.",
-      prompt: "How might the civilizing mission and religious conversion have been used to justify what this image actually shows?"
-    }
-  ],
+  images: [],
 
   evidenceLab: {
-    title: "Evidence Lab: Sincere Belief or Calculated Justification?",
-    task: "Weigh three kinds of evidence about the ideologies of empire. (1) Rudyard Kipling, 'The White Man's Burden' (1899), a poem urging colonial powers to take up the 'burden' of ruling 'sullen peoples, half devil and half child.' (2) Herbert Spencer's writings (1850s–1880s) applying evolutionary logic to argue stronger civilizations were right to dominate weaker ones. (3) Mid-19th-century British missionary society reports framing conversion as moral rescue and documenting the 'civilizing' effects of Christian schooling. [Sources are summarized from their historical content; verify exact excerpts against public-domain primary sources before classroom use.]",
-    prompt: "Using at least two of these sources as evidence, construct an argument answering this question: Were the ideologies that justified imperialism sincere beliefs or calculated justifications, or both? My position is ___ because ___, and the strongest evidence for it is ___."
+    title: "Evidence Lab: The Arguments, in Their Own Words and Pictures",
+    task: "The Evidence Lab cards are set in the renderer config.",
+    prompt: "See the Evidence Lab cards."
   },
 
   primarySource: {
-    title: "Primary Source: Kipling, 'The White Man's Burden' (1899)",
-    intro: "Published in response to U.S. annexation of the Philippines, Kipling's poem urged colonial powers to bear the cost of ruling other peoples, framing imperial domination as a duty rather than a choice. This is the widely reproduced opening stanza; the full text is in the public domain.",
-    text: "Take up the White Man's burden,  / Send forth the best ye breed,  / Go bind your sons to exile / To serve your captives' need; / To wait in heavy harness, / On fluttered folk and wild,  / Your new-caught, sullen peoples, / Half devil and half child., Rudyard Kipling, 'The White Man's Burden,' 1899. [Verify the stanza verbatim against a reliable public-domain edition before final publication.]",
+    title: "Primary Source: Kipling, \"The White Man's Burden\" (1899)",
+    intro: "In February 1899, as the United States decided whether to keep the Philippines, which it had taken from Spain in 1898, the British writer Rudyard Kipling published a poem urging Americans to rule them. This is its first stanza, in the poem's own words and punctuation. The full poem is in the public domain.",
+    text: "Take up the White Man's burden— / Send forth the best ye breed— / Go bind your sons to exile / To serve your captives' need; / To wait in heavy harness, / On fluttered folk and wild— / Your new-caught, sullen peoples, / Half-devil and half-child. (Rudyard Kipling, \"The White Man's Burden,\" 1899)",
     questions: [
-      "What ideology does Kipling's poem reflect, and how can you tell?",
-      "What assumptions does the poem make about the people being colonized?",
-      "What does the poem leave out, what does it not say about the actual experience of those peoples?"
+      "Kipling calls ruling the Philippines a \"burden.\" Which of the four ideologies does that word belong to, and how can you tell?",
+      "What does the poem say about the people being ruled? Which words show it?",
+      "Who was this poem written to persuade, and what did it ask them to do? Whose voice is missing from it?"
     ]
   },
 
   beInTheRoom: {
     url: "",
-    desc: "Step into West Africa in 1885 as a British colonial administrator negotiating a 'protectorate agreement' with a local chief, an agreement the chief does not fully understand will cede sovereignty. The scenario forces you to reason from inside imperial ideology, weighing the civilizing mission, nationalist framing, and claims of racial authority against what is actually being taken. [Scenario blueprint, HTML build pending; not assigned in this build.]"
+    desc: "See the renderer config."
   }
 
 };
