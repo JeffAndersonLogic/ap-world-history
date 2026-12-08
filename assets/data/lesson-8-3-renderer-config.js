@@ -8,12 +8,6 @@
 
   lesson.collegeBoardKeyConcepts = [
     {
-      "code": "Thematic Focus, Governance (GOV)",
-      "theme": "Governance",
-      "text": "Governance",
-      "illustrativeExamples": []
-    },
-    {
       "code": "Unit 8: Learning Objective C",
       "theme": "Learning Objective",
       "text": "Compare the ways in which the United States and the Soviet Union sought to maintain influence over the course of the Cold War.",

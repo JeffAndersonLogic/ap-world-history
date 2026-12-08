@@ -21,12 +21,6 @@
 
   lesson.collegeBoardKeyConcepts = [
     {
-      "code": "Thematic Focus, Governance (GOV)",
-      "theme": "Governance",
-      "text": "A variety of internal and external factors contribute to state formation, expansion, and decline. Governments maintain order through a variety of administrative institutions, policies, and procedures, and governments obtain, retain, and exercise power in different ways and for different purposes.",
-      "illustrativeExamples": []
-    },
-    {
       "code": "Unit 7: Learning Objective G",
       "theme": "Learning Objective",
       "text": "Explain similarities and differences in how governments used a variety of methods to conduct war.",

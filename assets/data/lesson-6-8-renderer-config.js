@@ -5,6 +5,12 @@
   lesson.meta.feedbackToolUrl = 'https://student.magicschool.ai/s/login?joinCode=czwb9Q';
   lesson.collegeBoardKeyConcepts = [
     {
+      "code": "Unit 6: Learning Objective I",
+      "theme": "Learning Objective",
+      "text": "Explain the relative significance of the effects of imperialism from 1750 to 1900.",
+      "illustrativeExamples": []
+    },
+    {
       "code": "KC-5.1",
       "theme": "Unit 6 Synthesis",
       "text": "The development of industrial capitalism led to increased standards of living for some, and to continued improvement in manufacturing methods that increased the availability, affordability, and variety of consumer goods.",

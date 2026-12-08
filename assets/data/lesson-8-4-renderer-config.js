@@ -13,12 +13,6 @@
 
   lesson.collegeBoardKeyConcepts = [
     {
-      "code": "Thematic Focus, Economic Systems (ECN)",
-      "theme": "Economic Systems",
-      "text": "Economic Systems",
-      "illustrativeExamples": []
-    },
-    {
       "code": "Unit 8: Learning Objective D",
       "theme": "Learning Objective",
       "text": "Explain the causes and consequences of China's adoption of communism.",
@@ -34,12 +28,6 @@
       "code": "KC-6.3.I.A.ii",
       "theme": "Economic Systems",
       "text": "In communist China, the government controlled the national economy through the Great Leap Forward, often implementing repressive policies, with negative repercussions for the population.",
-      "illustrativeExamples": []
-    },
-    {
-      "code": "Thematic Focus, Social Interactions and Organization (SIO)",
-      "theme": "Social Interactions and Organization",
-      "text": "Social Interactions and Organization",
       "illustrativeExamples": []
     },
     {

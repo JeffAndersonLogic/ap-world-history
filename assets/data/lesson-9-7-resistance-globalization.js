@@ -48,12 +48,6 @@ window.BEHISTORICAL_LESSON = {
   ],
   collegeBoardKeyConcepts: [
     {
-      code: 'Thematic Focus, Cultural Developments and Interactions (CDI)',
-      theme: 'Cultural Developments and Interactions',
-      text: 'Ideas, beliefs, and religions shape how groups view themselves, and interactions among societies have political, social, and cultural implications.',
-      illustrativeExamples: []
-    },
-    {
       code: 'Unit 9: Learning Objective G',
       theme: 'Learning Objective',
       text: 'Explain the various responses to increasing globalization from 1900 to present.',

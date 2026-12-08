@@ -19,7 +19,6 @@ wins. The block came from the lesson they are actually sitting in.
 **Where this sits.** Unit 7: Global Conflict, c. 1900 to the present. How internal and external factors brought down the Ottoman, Russian, and Qing empires — and how Mexico's revolution challenged the existing political and social order
 
 **College Board key concepts.**
-- Thematic Focus, Governance (GOV) (Governance): A variety of internal and external factors contribute to state formation, expansion, and decline. Governments maintain order through a variety of administrative institutions, policies, and procedures, and governments obtain, retain, and exercise power in different ways and for different purposes.
 - Unit 7: Learning Objective A (Learning Objective): Explain how internal and external factors contributed to change in various states after 1900.
 - KC-6.2.I (Governance): The West dominated the global political order at the beginning of the 20th century, but both land-based and maritime empires gave way to new states by the century’s end.
 - KC-6.2.I.A (Governance): The older, land-based Ottoman, Russian, and Qing empires collapsed due to a combination of internal and external factors. These changes in Russia eventually led to communist revolution.
@@ -40,7 +39,6 @@ Strong answer checklist: For Russia: trace the chain from February 1917 through 
 **Where this sits.** Unit 7: Global Conflict, c. 1900 to the present. How imperialist competition, territorial and regional conflicts, a flawed alliance system, and intense nationalism escalated one assassination into global war
 
 **College Board key concepts.**
-- Thematic Focus, Governance (GOV) (Governance): A variety of internal and external factors contribute to state formation, expansion, and decline. Governments maintain order through a variety of administrative institutions, policies, and procedures, and governments obtain, retain, and exercise power in different ways and for different purposes.
 - Unit 7: Learning Objective B (Learning Objective): Explain the causes and consequences of World War I.
 - KC-6.2.IV.B.i (Governance): The causes of World War I included imperialist expansion and competition for resources. In addition, territorial and regional conflicts combined with a flawed alliance system and intense nationalism to escalate the tensions into global conflict.
 
@@ -59,7 +57,6 @@ Strong answer checklist: Trace the escalation chain in order: assassination → 
 **Where this sits.** Unit 7: Global Conflict, c. 1900 to the present. The first total war: how governments mobilized whole societies — home countries and colonies — and how new military technology drove casualties to unprecedented levels
 
 **College Board key concepts.**
-- Thematic Focus, Technology and Innovation (TEC) (Technology and Innovation): Human adaptation and innovation have resulted in increased efficiency, comfort, and security, and technological advances have shaped human development and interactions with both intended and unintended consequences.
 - Unit 7: Learning Objective C (Learning Objective): Explain how governments used a variety of methods to conduct war.
 - KC-6.2.IV.A.i (Governance): World War I was the first total war. Governments used a variety of strategies, including political propaganda, art, media, and intensified forms of nationalism, to mobilize populations (both in the home countries and the colonies) for the purpose of waging war.
 - KC-6.1.III.C.i (Technology and Innovation): New military technology led to increased levels of wartime casualties.
@@ -79,7 +76,6 @@ Strong answer checklist: Name at least three specific technologies as evidence. 
 **Where this sits.** Unit 7: Global Conflict, c. 1900 to the present. Four answers to one collapse: how democratic, fascist, communist, and popular-nationalist governments took a more active role in economic life after World War I and the Great Depression
 
 **College Board key concepts.**
-- Thematic Focus, Economic Systems (ECN) (Economic Systems): As societies develop, they affect and are affected by the ways that they produce, exchange, and consume goods and services.
 - Unit 7: Learning Objective D (Learning Objective): Explain how different governments responded to economic crisis after 1900.
 - KC-6.3.I.B (Economic Systems): Following World War I and the onset of the Great Depression, governments began to take a more active role in economic life. Illustrative examples: The New Deal, The fascist corporatist economy, Governments with strong popular support in Brazil and Mexico.
 - KC-6.3.I.A.i (Economic Systems): In the Soviet Union, the government controlled the national economy through the Five Year Plans, often implementing repressive policies, with negative repercussions for the population.
@@ -99,7 +95,6 @@ Strong answer checklist: Use at least two illustrative examples with specific ev
 **Where this sits.** Unit 7: Global Conflict, c. 1900 to the present. Empires did not end in 1918 — they reorganized: how Western and Japanese imperial states maintained and expanded territorial control between the wars while anti-imperial resistance built the pressure that would reshape the map
 
 **College Board key concepts.**
-- Thematic Focus, Governance (GOV) (Governance): A variety of internal and external factors contribute to state formation, expansion, and decline. Governments maintain order through a variety of administrative institutions, policies, and procedures, and governments obtain, retain, and exercise power in different ways and for different purposes.
 - Unit 7: Learning Objective E (Learning Objective): Explain the continuities and changes in territorial holdings from 1900 to the present.
 - KC-6.2.I.B (Governance): Between the two world wars, Western and Japanese imperial states predominantly maintained control over colonial holdings; in some cases, they gained additional territories through conquest or treaty settlement and in other cases faced anti-imperial resistance. Illustrative examples: Transfer of former German colonies to Great Britain and France under the system of League of Nations mandates, Manchukuo/Greater East Asia Co-Prosperity Sphere, Indian National Congress, West African resistance (strikes/congresses) to French rule.
 
@@ -118,7 +113,6 @@ Strong answer checklist: Use both required examples: the Indian National Congres
 **Where this sits.** Unit 7: Global Conflict, c. 1900 to the present. The unresolved tensions of Topic 7.5 resolve violently: how a failed peace, a global economic collapse, continued imperialist ambition, and — especially — the rise of fascist and totalitarian regimes drove the world into a second total war
 
 **College Board key concepts.**
-- Thematic Focus, Governance (GOV) (Governance): A variety of internal and external factors contribute to state formation, expansion, and decline. Governments maintain order through a variety of administrative institutions, policies, and procedures, and governments obtain, retain, and exercise power in different ways and for different purposes.
 - Unit 7: Learning Objective F (Learning Objective): Explain the causes and consequences of World War II.
 - KC-6.2.IV.B.ii (Governance): The causes of World War II included the unsustainable peace settlement after World War I, the global economic crisis engendered by the Great Depression, continued imperialist aspirations, and especially the rise to power of fascist and totalitarian regimes that resulted in the aggressive militarism of Nazi Germany under Adolf Hitler.
 
@@ -137,7 +131,6 @@ Strong answer checklist: Explain how Hitler turned nationalist resentment and th
 **Where this sits.** Unit 7: Global Conflict, c. 1900 to the present. Total war, round two: how Western democracies and totalitarian states alike mobilized propaganda, art, media, nationalism, and every resource for war — and how new technology and tactics, including the atomic bomb and fire-bombing, drove wartime casualties to new heights
 
 **College Board key concepts.**
-- Thematic Focus, Governance (GOV) (Governance): A variety of internal and external factors contribute to state formation, expansion, and decline. Governments maintain order through a variety of administrative institutions, policies, and procedures, and governments obtain, retain, and exercise power in different ways and for different purposes.
 - Unit 7: Learning Objective G (Learning Objective): Explain similarities and differences in how governments used a variety of methods to conduct war.
 - KC-6.2.IV.A.ii (Governance): World War II was a total war. Governments used a variety of strategies, including political propaganda, art, media, and intensified forms of nationalism, to mobilize populations (both in the home countries and the colonies or former colonies) for the purpose of waging war. Governments used ideologies, including fascism and communism to mobilize all of their state’s resources for war and, in the case of totalitarian states, to repress basic freedoms and dominate many aspects of daily life during the course of the conflicts and beyond. Illustrative examples: Great Britain under Winston Churchill, United States under Franklin Roosevelt, Germany under Adolf Hitler, USSR under Joseph Stalin.
 - KC-6.1.III.C.ii (Technology and Innovation): New military technology and new tactics, including the atomic bomb, fire-bombing, and the waging of “total war” led to increased levels of wartime casualties.
@@ -157,7 +150,6 @@ Strong answer checklist: Name specific new technology and tactics: the atomic bo
 **Where this sits.** Unit 7: Global Conflict, c. 1900 to the present. How the rise of extremist groups in power led to genocide, ethnic violence, and the attempted destruction of specific populations — and how the world responded with new legal frameworks, from the Genocide Convention to the International Criminal Court
 
 **College Board key concepts.**
-- Thematic Focus, Social Interactions and Organization (SIO) (Social Interactions and Organization): The process by which societies group their members and the norms that govern the interactions between these groups and between individuals influence political, economic, and cultural institutions and organization.
 - Unit 7: Learning Objective H (Learning Objective): Explain the various causes and consequences of mass atrocities in the period from 1900 to the present.
 - KC-6.2.III.C (Social Interactions and Organization): The rise of extremist groups in power led to the attempted destruction of specific populations, notably the Nazi killing of the Jews in the Holocaust during World War II, and to other atrocities, acts of genocide, or ethnic violence. Illustrative examples: Armenians in the Ottoman Empire during and after World War I, Cambodia during the late 1970s, Tutsi in Rwanda in the 1990s, Ukraine in the Soviet Union in the 1920s and 1930s.
 
@@ -182,13 +174,6 @@ Strong answer checklist: Name at least two specific consequences with evidence. 
 - KC-6.2.I (Governance): The West dominated the global political order at the beginning of the 20th century, but both land-based and maritime empires gave way to new states by the century’s end.
 - KC-6.2.I.A (Governance): The older, land-based Ottoman, Russian, and Qing empires collapsed due to a combination of internal and external factors. These changes in Russia eventually led to communist revolution.
 - KC-6.2.II.D (Governance): States around the world challenged the existing political and social order, including the Mexican Revolution that arose as a result of political crisis.
-- KC-6.2.IV.B.i (Governance): The causes of World War I included imperialist expansion and competition for resources. In addition, territorial and regional conflicts combined with a flawed alliance system and intense nationalism to escalate the tensions into global conflict.
-- KC-6.2.IV.B.ii (Governance): The causes of World War II included the unsustainable peace settlement after World War I, the global economic crisis engendered by the Great Depression, continued imperialist aspirations, and especially the rise to power of fascist and totalitarian regimes that resulted in the aggressive militarism of Nazi Germany under Adolf Hitler.
-- KC-6.2.IV.A.i (Governance): World War I was the first total war. Governments used a variety of strategies, including political propaganda, art, media, and intensified forms of nationalism, to mobilize populations (both in the home countries and the colonies) for the purpose of waging war.
-- KC-6.2.IV.A.ii (Governance): World War II was a total war. Governments used a variety of strategies, including political propaganda, art, media, and intensified forms of nationalism, to mobilize populations (both in the home countries and the colonies or former colonies) for the purpose of waging war. Governments used ideologies, including fascism and communism to mobilize all of their state’s resources for war and, in the case of totalitarian states, to repress basic freedoms and dominate many aspects of daily life during the course of the conflicts and beyond.
-- KC-6.1.III.C.i (Technology and Innovation): New military technology led to increased levels of wartime casualties.
-- KC-6.1.III.C.ii (Technology and Innovation): New military technology and new tactics, including the atomic bomb, fire-bombing, and the waging of “total war” led to increased levels of wartime casualties.
-- KC-6.2.III.C (Governance): The rise of extremist groups in power led to the attempted destruction of specific populations, notably the Nazi killing of the Jews in the Holocaust during World War II, and to other atrocities, acts of genocide, or ethnic violence.
 
 **Expected evidence terms.** imperialist expansion, nationalism, alliance system, empire collapse, Great Depression, Versailles settlement, fascist regimes, totalitarian, new military technology, relative significance, underlying cause, immediate trigger, necessary condition, enabling condition, most significant because, more significant than, without which, defensible claim, specific evidence.
 

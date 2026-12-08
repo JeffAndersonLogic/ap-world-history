@@ -6,12 +6,6 @@
   lesson.meta.feedbackToolUrl = 'https://student.magicschool.ai/s/login?joinCode=czwb9Q';
   lesson.collegeBoardKeyConcepts = [
     {
-      "code": "Thematic Focus, Economic Systems (ECN)",
-      "theme": "Economic Systems",
-      "text": "As societies develop, they affect and are affected by the ways that they produce, exchange, and consume goods and services.",
-      "illustrativeExamples": []
-    },
-    {
       "code": "Unit 9: Learning Objective D",
       "theme": "Learning Objective",
       "text": "Explain the continuities and changes in the global economy from 1900 to present.",

@@ -6,12 +6,6 @@
   lesson.meta.feedbackToolUrl = 'https://student.magicschool.ai/s/login?joinCode=czwb9Q';
   lesson.collegeBoardKeyConcepts = [
     {
-      "code": "Thematic Focus, Unit 9 Synthesis (SYN)",
-      "theme": "Unit 9 Synthesis",
-      "text": "Use Unit 9 evidence to evaluate change, continuity, significance, and complexity.",
-      "illustrativeExamples": []
-    },
-    {
       "code": "Unit 9: Learning Objective I",
       "theme": "Learning Objective",
       "text": "Explain the extent to which science and technology brought change in the period from 1900 to the present.",

@@ -14,12 +14,6 @@
 
   lesson.collegeBoardKeyConcepts = [
     {
-      "code": "Thematic Focus, Governance (GOV)",
-      "theme": "Governance",
-      "text": "Governance",
-      "illustrativeExamples": []
-    },
-    {
       "code": "Unit 8: Learning Objective G",
       "theme": "Learning Objective",
       "text": "Explain how political changes in the period from c. 1900 to the present led to territorial, demographic, and nationalist developments.",
@@ -39,12 +33,6 @@
       "code": "KC-6.2.III.A.ii",
       "theme": "Governance",
       "text": "The redrawing of political boundaries in some cases led to conflict as well as population displacement and/or resettlements, including those related to the Partition of India and the creation of the state of Israel.",
-      "illustrativeExamples": []
-    },
-    {
-      "code": "Thematic Focus, Economic Systems (ECN)",
-      "theme": "Economic Systems",
-      "text": "Economic Systems",
       "illustrativeExamples": []
     },
     {

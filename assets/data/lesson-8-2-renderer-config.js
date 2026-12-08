@@ -8,12 +8,6 @@
 
   lesson.collegeBoardKeyConcepts = [
     {
-      "code": "Thematic Focus, Cultural Developments and Interactions (CDI)",
-      "theme": "Cultural Developments and Interactions",
-      "text": "The development of ideas, beliefs, and religions illustrates how groups in society view themselves, and the interactions of societies and their beliefs often have political, social, and cultural implications.",
-      "illustrativeExamples": []
-    },
-    {
       "code": "Unit 8: Learning Objective B",
       "theme": "Learning Objective",
       "text": "Explain the causes and effects of the ideological struggle of the Cold War.",

@@ -6,12 +6,6 @@
   lesson.meta.feedbackToolUrl = 'https://student.magicschool.ai/s/login?joinCode=czwb9Q';
   lesson.collegeBoardKeyConcepts = [
     {
-      "code": "Thematic Focus, Cultural Developments and Interactions (CDI)",
-      "theme": "Cultural Developments and Interactions",
-      "text": "Ideas, beliefs, and religions shape how groups view themselves, and interactions among societies have political, social, and cultural implications.",
-      "illustrativeExamples": []
-    },
-    {
       "code": "Unit 9: Learning Objective F",
       "theme": "Learning Objective",
       "text": "Explain how and why globalization changed culture over time.",

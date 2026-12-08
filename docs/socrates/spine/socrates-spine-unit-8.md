@@ -19,7 +19,6 @@ wins. The block came from the lesson they are actually sitting in.
 **Where this sits.** Unit 8: Cold War and Decolonization, c. 1900 to the present. How unfulfilled promises, exhausted empires, and two rising superpowers set the terms for the world after 1945
 
 **College Board key concepts.**
-- Thematic Focus, Governance (GOV) (Governance): A variety of internal and external factors contribute to state formation, expansion, and decline. Governments maintain order through a variety of administrative institutions, policies, and procedures, and governments obtain, retain, and exercise power in different ways and for different purposes.
 - Unit 8: Learning Objective A (Learning Objective): Explain the historical context of the Cold War after 1945.
 - KC-6.2.II (Governance): Hopes for greater self-government were largely unfulfilled following World War I; however, in the years following World War II, increasing anti-imperialist sentiment contributed to the dissolution of empires and the restructuring of states.
 - KC-6.2.IV.C.i (Governance): Technological and economic gains experienced during World War II by the victorious nations shifted the global balance of power.
@@ -39,7 +38,6 @@ Strong answer checklist: Open with a sentence that explains what broader histori
 **Where this sits.** Unit 8: Cold War and Decolonization, c. 1900 to the present. How rival ideologies, military alliances, and superpower competition divided the world — and why some nations refused to choose a side
 
 **College Board key concepts.**
-- Thematic Focus, Cultural Developments and Interactions (CDI) (Cultural Developments and Interactions): The development of ideas, beliefs, and religions illustrates how groups in society view themselves, and the interactions of societies and their beliefs often have political, social, and cultural implications.
 - Unit 8: Learning Objective B (Learning Objective): Explain the causes and effects of the ideological struggle of the Cold War.
 - KC-6.2.IV.C.ii (Cultural Developments and Interactions): The global balance of economic and political power shifted during and after World War II and rapidly evolved into the Cold War. The democracy of the United States and the authoritarian communist Soviet Union emerged as superpowers, which led to ideological conflict and a power struggle between capitalism and communism across the globe.
 - KC-6.2.V.B (Cultural Developments and Interactions): Groups and individuals, including the Non-Aligned Movement, opposed and promoted alternatives to the existing economic, political, and social orders. Illustrative examples: Sukarno in Indonesia, Kwame Nkrumah in Ghana.
@@ -59,7 +57,6 @@ Strong answer checklist: Open with the cause: how did WWII produce rival superpo
 **Where this sits.** Unit 8: Cold War and Decolonization, c. 1900 to the present. How military alliances, nuclear proliferation, and proxy wars in Latin America, Africa, and Asia became the dominant instruments of superpower competition
 
 **College Board key concepts.**
-- Thematic Focus, Governance (GOV) (Governance): Governance
 - Unit 8: Learning Objective C (Learning Objective): Compare the ways in which the United States and the Soviet Union sought to maintain influence over the course of the Cold War.
 - KC-6.2.IV.D (Governance): The Cold War produced new military alliances, including NATO and the Warsaw Pact, and led to nuclear proliferation and proxy wars between and within postcolonial states in Latin America, Africa, and Asia. Illustrative examples: Korean War, Angolan Civil War, Sandinista-Contras conflict in Nicaragua.
 
@@ -78,11 +75,9 @@ Strong answer checklist: Open with a similarity: both superpowers used arms, adv
 **Where this sits.** Unit 8: Cold War and Decolonization, c. 1900 to the present. How internal crisis, foreign aggression, and the drive to redistribute land and resources fueled communist and socialist movements across China, Africa, Asia, and Latin America
 
 **College Board key concepts.**
-- Thematic Focus, Economic Systems (ECN) (Economic Systems): Economic Systems
 - Unit 8: Learning Objective D (Learning Objective): Explain the causes and consequences of China's adoption of communism.
 - KC-6.2.I.i (Economic Systems): As a result of internal tension and Japanese aggression, Chinese communists seized power. These changes in China eventually led to communist revolution.
 - KC-6.3.I.A.ii (Economic Systems): In communist China, the government controlled the national economy through the Great Leap Forward, often implementing repressive policies, with negative repercussions for the population.
-- Thematic Focus, Social Interactions and Organization (SIO) (Social Interactions and Organization): Social Interactions and Organization
 - Unit 8: Learning Objective E (Learning Objective): Explain the causes and effects of movements to redistribute economic resources.
 - KC-6.2.II.D.i (Social Interactions and Organization): Movements to redistribute land and resources developed within states in Africa, Asia, and Latin America, sometimes advocating communism or socialism. Illustrative examples: Communist Revolution for Vietnamese independence, Mengistu Haile Mariam in Ethiopia, Land reform in Kerala and other states within India, White Revolution in Iran.
 
@@ -101,7 +96,6 @@ Strong answer checklist: Name both causes explicitly, internal tension (warlordi
 **Where this sits.** Unit 8: Cold War and Decolonization, c. 1900 to the present. How nationalist leaders, mass movements, and the legacies of inherited imperial boundaries drove the end of formal empire across Asia and Africa — through negotiation, armed struggle, and the unresolved conflicts that followed
 
 **College Board key concepts.**
-- Thematic Focus, Governance (GOV) (Governance): Governance
 - Unit 8: Learning Objective F (Learning Objective): Compare the processes by which various peoples pursued independence after 1900.
 - KC-6.2.II.A (Governance): Nationalist leaders and parties in Asia and Africa sought varying degrees of autonomy within or independence from imperial rule. Illustrative examples: Indian National Congress, Ho Chi Minh in French Indochina (Vietnam), Kwame Nkrumah in British Gold Coast (Ghana), Gamal Abdel Nasser in Egypt.
 - KC-6.2.II.B (Governance): Regional, religious, and ethnic movements challenged colonial rule and inherited imperial boundaries. Some of these movements advocated for autonomy. Illustrative examples: Muslim League in British India, Québécois separatist movement in Canada, Biafra secessionist movement in Nigeria.
@@ -122,11 +116,9 @@ Strong answer checklist: Open with a similarity: both paths required organized m
 **Where this sits.** Unit 8: Cold War and Decolonization, c. 1900 to the present. How the redrawing of colonial boundaries created new states, produced conflict and mass displacement, and shaped the economic choices newly independent governments made in building their nations
 
 **College Board key concepts.**
-- Thematic Focus, Governance (GOV) (Governance): Governance
 - Unit 8: Learning Objective G (Learning Objective): Explain how political changes in the period from c. 1900 to the present led to territorial, demographic, and nationalist developments.
 - KC-6.2.III.A.i (Governance): The redrawing of political boundaries after the withdrawal of former colonial authorities led to the creation of new states. Illustrative examples: Israel, Cambodia, Pakistan.
 - KC-6.2.III.A.ii (Governance): The redrawing of political boundaries in some cases led to conflict as well as population displacement and/or resettlements, including those related to the Partition of India and the creation of the state of Israel.
-- Thematic Focus, Economic Systems (ECN) (Economic Systems): Economic Systems
 - Unit 8: Learning Objective H (Learning Objective): Explain the economic changes and continuities resulting from the process of decolonization.
 - KC-6.3.I.C (Economic Systems): In newly independent states after World War II, governments often took on a strong role in guiding economic life to promote development. Illustrative examples: Gamal Abdel Nasser’s promotion of economic development in Egypt, Indira Gandhi's economic policies in India, Julius Nyerere’s modernization in Tanzania, Sirimavo Bandaranaike’s economic policies in Sri Lanka.
 - KC-6.2.III.B (Economic Systems): The migration of former colonial subjects to imperial metropoles (the former colonizing country), usually in the major cities, maintained cultural and economic ties between the colony and the metropole even after the dissolution of empires. Illustrative examples: South Asians to Britain, Algerians to France, Filipinos to the United States.
@@ -146,7 +138,6 @@ Strong answer checklist: Explain the specific mechanism: not just that a new sta
 **Where this sits.** Unit 8: Cold War and Decolonization, c. 1900 to the present. How groups and individuals challenged the wars of the century through nonviolence, how militarized states responded in ways that intensified conflict, and how some movements used violence against civilians to achieve political aims
 
 **College Board key concepts.**
-- Thematic Focus, Cultural Developments and Interactions (CDI) (Cultural Developments and Interactions): Cultural Developments and Interactions
 - Unit 8: Learning Objective I (Learning Objective): Explain various reactions to existing power structures in the period after 1900.
 - KC-6.2.V (Cultural Developments and Interactions): Although conflict dominated much of the 20th century, many individuals and groups—including states—opposed this trend. Some individuals and groups, however, intensified the conflicts.
 - KC-6.2.V.A (Cultural Developments and Interactions): Groups and individuals challenged the many wars of the century, and some, such as Mohandas Gandhi, Martin Luther King Jr., and Nelson Mandela, promoted the practice of nonviolence as a way to bring about political change.
@@ -168,7 +159,6 @@ Strong answer checklist: Use at least two categories (not two examples from the 
 **Where this sits.** Unit 8: Cold War and Decolonization, c. 1900 to the present. How advances in U.S. military and technological development, the Soviet invasion of Afghanistan, and public discontent and economic weakness in communist countries led to the end of the Cold War and the collapse of the Soviet Union
 
 **College Board key concepts.**
-- Thematic Focus, Governance (GOV) (Governance): Governance
 - Unit 8: Learning Objective J (Learning Objective): Explain the causes of the end of the Cold War.
 - KC-6.2.IV.E (Governance): Advances in U.S. military and technological development, the Soviet Union’s costly and ultimately failed invasion of Afghanistan, and public discontent and economic weakness in communist countries led to the end of the Cold War and the collapse of the Soviet Union.
 
@@ -189,7 +179,7 @@ Strong answer checklist: Use at least two strands, but explain each as a mechani
 **College Board key concepts.**
 - Unit 8: Learning Objective K (Learning Objective): Explain the extent to which the effects of the Cold War were similar in the Eastern and Western Hemispheres.
 - KC-6.2 (Historical Developments): Peoples and states around the world challenged the existing political and social order in varying ways, leading to unprecedented worldwide conflicts.
-- KC-6.2.II (Historical Developments): Hopes for greater self-government were largely unfulfilled following World War I; however, in the years following World War II, increasing anti-imperialist sentiment contributed to the dissolution of empires and the restructuring of states.
+- KC-6.2.II (Historical Developments): Hopes for greater self-government were largely unfulfilled following the World War I; however, in the years following the World War II, increasing anti-imperialist sentiment contributed to the dissolution of empires and the restructuring of states.
 - KC-6.2.IV.C (Historical Developments): The Cold War conflict extended beyond its basic ideological origins to have profound effects on economic, political, social, and cultural aspects of global events.
 - KC-6.3 (Historical Developments): The role of the state in the domestic economy varied, and new institutions of global association emerged and continued to develop throughout the century.
 - KC-6.3.I (Historical Developments): States responded in a variety of ways to the economic challenges of the 20th century.

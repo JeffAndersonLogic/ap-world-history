@@ -837,6 +837,7 @@ Strong answer checklist: Write a thesis that takes a side and names a change and
 **Where this sits.** Unit 6: Consequences of Industrialization, c. 1750 to c. 1900. How cultural, religious, and racial ideologies — Social Darwinism, nationalism, the civilizing mission, and missionary conversion — were used to justify imperial expansion from 1750 to 1900
 
 **College Board key concepts.**
+- Unit 6: Learning Objective A (Learning Objective): Explain how ideologies contributed to the development of imperialism from 1750 to 1900.
 - KC-5.2.III (Cultural Developments and Interactions): A range of cultural, religious, and racial ideologies were used to justify imperialism, including Social Darwinism, nationalism, the concept of the civilizing mission, and the desire to religiously convert indigenous populations.
 
 **Expected evidence terms.** Social Darwinism, survival of the fittest, racial hierarchy, nationalism, national prestige, civilizing mission, religious conversion, missionary, rationale, ideology, morality, justification, cause, evidence, thesis, imperialism.
@@ -854,6 +855,7 @@ Strong answer checklist: State a defensible position on the claim. Support it wi
 **Where this sits.** Unit 6: Consequences of Industrialization, c. 1750 to c. 1900. Compare processes by which state power shifted in various parts of the world from 1750 to 1900.
 
 **College Board key concepts.**
+- Unit 6: Learning Objective B (Learning Objective): Compare processes by which state power shifted in various parts of the world from 1750 to 1900.
 - KC-5.2.I.A (Governance): Some states with existing colonies strengthened their control over those colonies and in some cases assumed direct control over colonies previously held by non-state entities. Illustrative examples: Shift from the private ownership of the Congo by King Leopold II to the Belgium government, Shift from the Dutch East India Company to Dutch government control in Indonesia and Southeast Asia.
 - KC-5.2.I.B (Governance): European states as well as the United States and Japan acquired territories throughout Asia and the Pacific, while Spanish and Portuguese influence declined.
 - KC-5.2.I.C (Governance): Many European states used both warfare and diplomacy to expand their empires in Africa. Illustrative examples: Britain in West Africa, Belgium in the Congo, French in West Africa.
@@ -875,6 +877,7 @@ Strong answer checklist: Defensible thesis Two explained examples Meaningful qua
 **Where this sits.** Unit 6: Consequences of Industrialization, c. 1750 to c. 1900. Explain how and why internal and external factors influenced state building from 1750 to 1900.
 
 **College Board key concepts.**
+- Unit 6: Learning Objective C (Learning Objective): Explain how and why internal and external factors have influenced the process of state building from 1750 to 1900.
 - KC-5.3.III.D (Governance): Increasing questions about political authority and growing nationalism contributed to anticolonial movements.
 - KC-5.2.II.C (Governance): Anti-imperial resistance took various forms, including direct resistance within empires and the creation of new states on the peripheries. Illustrative examples: Túpac Amaru II’s rebellion in Peru, Samory Touré’s military battles in West Africa, Yaa Asantewaa War in West Africa, 1857 rebellion in India, Establishment of independent states in the Balkans, Sokoto Caliphate in modern-day Nigeria, Cherokee Nation, Zulu Kingdom.
 - KC-5.3.III.E (Governance): Increasing discontent with imperial rule led to rebellions, some of which were influenced by religious ideas. Illustrative examples: Ghost Dance in the U.S., Xhosa Cattle-Killing Movement in Southern Africa, Mahdist wars in Sudan.
@@ -894,6 +897,7 @@ Strong answer checklist: Defensible thesis Two explained examples Meaningful qua
 **Where this sits.** Unit 6: Consequences of Industrialization, c. 1750 to c. 1900. Explain how environmental factors contributed to the development of the global economy from 1750 to 1900.
 
 **College Board key concepts.**
+- Unit 6: Learning Objective D (Learning Objective): Explain how various environmental factors contributed to the development of the global economy from 1750 to 1900.
 - KC-5.1.II.A (Humans and the Environment): The need for raw materials for factories and increased food supplies for the growing population in urban centers led to the growth of export economies around the world that specialized in commercial extraction of natural resources and the production of food and industrial crops. The profits from these raw materials were used to purchase finished goods. Illustrative examples: Cotton production in Egypt, Rubber extraction in the Amazon and the Congo basin, The palm oil trade in West Africa, The guano industries in Peru and Chile, Meat from Argentina and Uruguay, Diamonds from Africa.
 
 **Expected evidence terms.** Cotton production in Egypt, Rubber extraction in the Amazon and Congo, Palm oil in West Africa, Guano, meat, and diamond export economies.
@@ -911,6 +915,7 @@ Strong answer checklist: Defensible thesis Two explained examples Meaningful qua
 **Where this sits.** Unit 6: Consequences of Industrialization, c. 1750 to c. 1900. Explain how economic factors contributed to the development of the global economy from 1750 to 1900.
 
 **College Board key concepts.**
+- Unit 6: Learning Objective E (Learning Objective): Explain how various economic factors contributed to the development of the global economy from 1750 to 1900.
 - KC-5.2.I.E (Economic Systems): Industrialized states and businesses within those states practiced economic imperialism primarily in Asia and Latin America. Illustrative examples: Britain and France expanding their influence in China through the Opium Wars, The construction of the Port of Buenos Aires with the support of British firms.
 - KC-5.1.II.C (Economic Systems): Trade in some commodities was organized in a way that gave merchants and companies based in Europe and the U.S. a distinct economic advantage. Illustrative examples: Opium produced in the Middle East or South Asia and exported to China, Cotton grown in South Asia and Egypt and exported to Great Britain and other European countries, Palm oil produced in sub-Saharan Africa and exported to European countries, Copper extracted in Chile.
 
@@ -929,6 +934,8 @@ Strong answer checklist: Defensible thesis Two explained examples Meaningful qua
 **Where this sits.** Unit 6: Consequences of Industrialization, c. 1750 to c. 1900. Explain how environmental and economic factors contributed to varied patterns of migration from 1750 to 1900.
 
 **College Board key concepts.**
+- Unit 6: Learning Objective F (Learning Objective): Explain how various environmental factors contributed to the development of varied patterns of migration from 1750 to 1900.
+- Unit 6: Learning Objective G (Learning Objective): Explain how various economic factors contributed to the development of varied patterns of migration from 1750 to 1900.
 - KC-5.4.I (Humans and the Environment / Economic Systems): Migration in many cases was influenced by changes in demographics in both industrialized and unindustrialized societies that presented challenges to existing patterns of living.
 - KC-5.4.I.B (Humans and the Environment / Economic Systems): Because of the nature of new modes of transportation, both internal and external migrants increasingly relocated to cities. This pattern contributed to the significant global urbanization of the 19th century. The new methods of transportation also allowed for many migrants to return, periodically or permanently, to their home societies. Illustrative examples: Japanese agricultural workers in the Pacific, Lebanese merchants in the Americas, Italian industrial workers in Argentina.
 - KC-5.4.II.A (Humans and the Environment / Economic Systems): Many individuals chose freely to relocate, often in search of work. Illustrative examples: Irish to the United States, British engineers and geologists to South Asia and Africa.
@@ -949,6 +956,7 @@ Strong answer checklist: Defensible thesis Two explained examples Meaningful qua
 **Where this sits.** Unit 6: Consequences of Industrialization, c. 1750 to c. 1900. Explain how and why new patterns of migration affected society from 1750 to 1900.
 
 **College Board key concepts.**
+- Unit 6: Learning Objective H (Learning Objective): Explain how and why new patterns of migration affected society from 1750 to 1900.
 - KC-5.4.III.A (Social Interactions and Organization): Migrants tended to be male, leaving women to take on new roles in the home society that had been formerly occupied by men.
 - KC-5.4.III.B (Social Interactions and Organization): Migrants often created ethnic enclaves in different parts of the world that helped transplant their culture into new environments. Illustrative examples: Chinese in Southeast Asia, the Caribbean, South America, and North America, Indians in East and Southern Africa, the Caribbean, and Southeast Asia, Irish in North America, Italians in North and South America.
 - KC-5.4.III.C (Social Interactions and Organization): Receiving societies did not always embrace immigrants, as seen in the various degrees of ethnic and racial prejudice and the ways states attempted to regulate the increased flow of people across their borders. Illustrative examples: Chinese Exclusion Act, White Australia policy.
@@ -968,6 +976,7 @@ Strong answer checklist: Defensible thesis Two explained examples Meaningful qua
 **Where this sits.** Unit 6: Consequences of Industrialization, c. 1750 to c. 1900. Explain the relative significance of the effects of imperialism from 1750 to 1900.
 
 **College Board key concepts.**
+- Unit 6: Learning Objective I (Learning Objective): Explain the relative significance of the effects of imperialism from 1750 to 1900.
 - KC-5.1 (Unit 6 Synthesis): The development of industrial capitalism led to increased standards of living for some, and to continued improvement in manufacturing methods that increased the availability, affordability, and variety of consumer goods.
 - KC-5.2 (Unit 6 Synthesis): As states industrialized, they also expanded existing overseas empires and established new colonies and transoceanic relationships.
 - KC-5.3 (Unit 6 Synthesis): The 18th century marked the beginning of an intense period of revolution and rebellion against existing governments, leading to the establishment of new nation-states around the world.
@@ -988,7 +997,6 @@ Strong answer checklist: Defensible thesis Two explained examples Meaningful qua
 **Where this sits.** Unit 7: Global Conflict, c. 1900 to the present. How internal and external factors brought down the Ottoman, Russian, and Qing empires — and how Mexico's revolution challenged the existing political and social order
 
 **College Board key concepts.**
-- Thematic Focus, Governance (GOV) (Governance): A variety of internal and external factors contribute to state formation, expansion, and decline. Governments maintain order through a variety of administrative institutions, policies, and procedures, and governments obtain, retain, and exercise power in different ways and for different purposes.
 - Unit 7: Learning Objective A (Learning Objective): Explain how internal and external factors contributed to change in various states after 1900.
 - KC-6.2.I (Governance): The West dominated the global political order at the beginning of the 20th century, but both land-based and maritime empires gave way to new states by the century’s end.
 - KC-6.2.I.A (Governance): The older, land-based Ottoman, Russian, and Qing empires collapsed due to a combination of internal and external factors. These changes in Russia eventually led to communist revolution.
@@ -1009,7 +1017,6 @@ Strong answer checklist: For Russia: trace the chain from February 1917 through 
 **Where this sits.** Unit 7: Global Conflict, c. 1900 to the present. How imperialist competition, territorial and regional conflicts, a flawed alliance system, and intense nationalism escalated one assassination into global war
 
 **College Board key concepts.**
-- Thematic Focus, Governance (GOV) (Governance): A variety of internal and external factors contribute to state formation, expansion, and decline. Governments maintain order through a variety of administrative institutions, policies, and procedures, and governments obtain, retain, and exercise power in different ways and for different purposes.
 - Unit 7: Learning Objective B (Learning Objective): Explain the causes and consequences of World War I.
 - KC-6.2.IV.B.i (Governance): The causes of World War I included imperialist expansion and competition for resources. In addition, territorial and regional conflicts combined with a flawed alliance system and intense nationalism to escalate the tensions into global conflict.
 
@@ -1028,7 +1035,6 @@ Strong answer checklist: Trace the escalation chain in order: assassination → 
 **Where this sits.** Unit 7: Global Conflict, c. 1900 to the present. The first total war: how governments mobilized whole societies — home countries and colonies — and how new military technology drove casualties to unprecedented levels
 
 **College Board key concepts.**
-- Thematic Focus, Technology and Innovation (TEC) (Technology and Innovation): Human adaptation and innovation have resulted in increased efficiency, comfort, and security, and technological advances have shaped human development and interactions with both intended and unintended consequences.
 - Unit 7: Learning Objective C (Learning Objective): Explain how governments used a variety of methods to conduct war.
 - KC-6.2.IV.A.i (Governance): World War I was the first total war. Governments used a variety of strategies, including political propaganda, art, media, and intensified forms of nationalism, to mobilize populations (both in the home countries and the colonies) for the purpose of waging war.
 - KC-6.1.III.C.i (Technology and Innovation): New military technology led to increased levels of wartime casualties.
@@ -1048,7 +1054,6 @@ Strong answer checklist: Name at least three specific technologies as evidence. 
 **Where this sits.** Unit 7: Global Conflict, c. 1900 to the present. Four answers to one collapse: how democratic, fascist, communist, and popular-nationalist governments took a more active role in economic life after World War I and the Great Depression
 
 **College Board key concepts.**
-- Thematic Focus, Economic Systems (ECN) (Economic Systems): As societies develop, they affect and are affected by the ways that they produce, exchange, and consume goods and services.
 - Unit 7: Learning Objective D (Learning Objective): Explain how different governments responded to economic crisis after 1900.
 - KC-6.3.I.B (Economic Systems): Following World War I and the onset of the Great Depression, governments began to take a more active role in economic life. Illustrative examples: The New Deal, The fascist corporatist economy, Governments with strong popular support in Brazil and Mexico.
 - KC-6.3.I.A.i (Economic Systems): In the Soviet Union, the government controlled the national economy through the Five Year Plans, often implementing repressive policies, with negative repercussions for the population.
@@ -1068,7 +1073,6 @@ Strong answer checklist: Use at least two illustrative examples with specific ev
 **Where this sits.** Unit 7: Global Conflict, c. 1900 to the present. Empires did not end in 1918 — they reorganized: how Western and Japanese imperial states maintained and expanded territorial control between the wars while anti-imperial resistance built the pressure that would reshape the map
 
 **College Board key concepts.**
-- Thematic Focus, Governance (GOV) (Governance): A variety of internal and external factors contribute to state formation, expansion, and decline. Governments maintain order through a variety of administrative institutions, policies, and procedures, and governments obtain, retain, and exercise power in different ways and for different purposes.
 - Unit 7: Learning Objective E (Learning Objective): Explain the continuities and changes in territorial holdings from 1900 to the present.
 - KC-6.2.I.B (Governance): Between the two world wars, Western and Japanese imperial states predominantly maintained control over colonial holdings; in some cases, they gained additional territories through conquest or treaty settlement and in other cases faced anti-imperial resistance. Illustrative examples: Transfer of former German colonies to Great Britain and France under the system of League of Nations mandates, Manchukuo/Greater East Asia Co-Prosperity Sphere, Indian National Congress, West African resistance (strikes/congresses) to French rule.
 
@@ -1087,7 +1091,6 @@ Strong answer checklist: Use both required examples: the Indian National Congres
 **Where this sits.** Unit 7: Global Conflict, c. 1900 to the present. The unresolved tensions of Topic 7.5 resolve violently: how a failed peace, a global economic collapse, continued imperialist ambition, and — especially — the rise of fascist and totalitarian regimes drove the world into a second total war
 
 **College Board key concepts.**
-- Thematic Focus, Governance (GOV) (Governance): A variety of internal and external factors contribute to state formation, expansion, and decline. Governments maintain order through a variety of administrative institutions, policies, and procedures, and governments obtain, retain, and exercise power in different ways and for different purposes.
 - Unit 7: Learning Objective F (Learning Objective): Explain the causes and consequences of World War II.
 - KC-6.2.IV.B.ii (Governance): The causes of World War II included the unsustainable peace settlement after World War I, the global economic crisis engendered by the Great Depression, continued imperialist aspirations, and especially the rise to power of fascist and totalitarian regimes that resulted in the aggressive militarism of Nazi Germany under Adolf Hitler.
 
@@ -1106,7 +1109,6 @@ Strong answer checklist: Explain how Hitler turned nationalist resentment and th
 **Where this sits.** Unit 7: Global Conflict, c. 1900 to the present. Total war, round two: how Western democracies and totalitarian states alike mobilized propaganda, art, media, nationalism, and every resource for war — and how new technology and tactics, including the atomic bomb and fire-bombing, drove wartime casualties to new heights
 
 **College Board key concepts.**
-- Thematic Focus, Governance (GOV) (Governance): A variety of internal and external factors contribute to state formation, expansion, and decline. Governments maintain order through a variety of administrative institutions, policies, and procedures, and governments obtain, retain, and exercise power in different ways and for different purposes.
 - Unit 7: Learning Objective G (Learning Objective): Explain similarities and differences in how governments used a variety of methods to conduct war.
 - KC-6.2.IV.A.ii (Governance): World War II was a total war. Governments used a variety of strategies, including political propaganda, art, media, and intensified forms of nationalism, to mobilize populations (both in the home countries and the colonies or former colonies) for the purpose of waging war. Governments used ideologies, including fascism and communism to mobilize all of their state’s resources for war and, in the case of totalitarian states, to repress basic freedoms and dominate many aspects of daily life during the course of the conflicts and beyond. Illustrative examples: Great Britain under Winston Churchill, United States under Franklin Roosevelt, Germany under Adolf Hitler, USSR under Joseph Stalin.
 - KC-6.1.III.C.ii (Technology and Innovation): New military technology and new tactics, including the atomic bomb, fire-bombing, and the waging of “total war” led to increased levels of wartime casualties.
@@ -1126,7 +1128,6 @@ Strong answer checklist: Name specific new technology and tactics: the atomic bo
 **Where this sits.** Unit 7: Global Conflict, c. 1900 to the present. How the rise of extremist groups in power led to genocide, ethnic violence, and the attempted destruction of specific populations — and how the world responded with new legal frameworks, from the Genocide Convention to the International Criminal Court
 
 **College Board key concepts.**
-- Thematic Focus, Social Interactions and Organization (SIO) (Social Interactions and Organization): The process by which societies group their members and the norms that govern the interactions between these groups and between individuals influence political, economic, and cultural institutions and organization.
 - Unit 7: Learning Objective H (Learning Objective): Explain the various causes and consequences of mass atrocities in the period from 1900 to the present.
 - KC-6.2.III.C (Social Interactions and Organization): The rise of extremist groups in power led to the attempted destruction of specific populations, notably the Nazi killing of the Jews in the Holocaust during World War II, and to other atrocities, acts of genocide, or ethnic violence. Illustrative examples: Armenians in the Ottoman Empire during and after World War I, Cambodia during the late 1970s, Tutsi in Rwanda in the 1990s, Ukraine in the Soviet Union in the 1920s and 1930s.
 
@@ -1151,13 +1152,6 @@ Strong answer checklist: Name at least two specific consequences with evidence. 
 - KC-6.2.I (Governance): The West dominated the global political order at the beginning of the 20th century, but both land-based and maritime empires gave way to new states by the century’s end.
 - KC-6.2.I.A (Governance): The older, land-based Ottoman, Russian, and Qing empires collapsed due to a combination of internal and external factors. These changes in Russia eventually led to communist revolution.
 - KC-6.2.II.D (Governance): States around the world challenged the existing political and social order, including the Mexican Revolution that arose as a result of political crisis.
-- KC-6.2.IV.B.i (Governance): The causes of World War I included imperialist expansion and competition for resources. In addition, territorial and regional conflicts combined with a flawed alliance system and intense nationalism to escalate the tensions into global conflict.
-- KC-6.2.IV.B.ii (Governance): The causes of World War II included the unsustainable peace settlement after World War I, the global economic crisis engendered by the Great Depression, continued imperialist aspirations, and especially the rise to power of fascist and totalitarian regimes that resulted in the aggressive militarism of Nazi Germany under Adolf Hitler.
-- KC-6.2.IV.A.i (Governance): World War I was the first total war. Governments used a variety of strategies, including political propaganda, art, media, and intensified forms of nationalism, to mobilize populations (both in the home countries and the colonies) for the purpose of waging war.
-- KC-6.2.IV.A.ii (Governance): World War II was a total war. Governments used a variety of strategies, including political propaganda, art, media, and intensified forms of nationalism, to mobilize populations (both in the home countries and the colonies or former colonies) for the purpose of waging war. Governments used ideologies, including fascism and communism to mobilize all of their state’s resources for war and, in the case of totalitarian states, to repress basic freedoms and dominate many aspects of daily life during the course of the conflicts and beyond.
-- KC-6.1.III.C.i (Technology and Innovation): New military technology led to increased levels of wartime casualties.
-- KC-6.1.III.C.ii (Technology and Innovation): New military technology and new tactics, including the atomic bomb, fire-bombing, and the waging of “total war” led to increased levels of wartime casualties.
-- KC-6.2.III.C (Governance): The rise of extremist groups in power led to the attempted destruction of specific populations, notably the Nazi killing of the Jews in the Holocaust during World War II, and to other atrocities, acts of genocide, or ethnic violence.
 
 **Expected evidence terms.** imperialist expansion, nationalism, alliance system, empire collapse, Great Depression, Versailles settlement, fascist regimes, totalitarian, new military technology, relative significance, underlying cause, immediate trigger, necessary condition, enabling condition, most significant because, more significant than, without which, defensible claim, specific evidence.
 
@@ -1174,7 +1168,6 @@ Strong answer checklist: Open with a defensible claim naming the most significan
 **Where this sits.** Unit 8: Cold War and Decolonization, c. 1900 to the present. How unfulfilled promises, exhausted empires, and two rising superpowers set the terms for the world after 1945
 
 **College Board key concepts.**
-- Thematic Focus, Governance (GOV) (Governance): A variety of internal and external factors contribute to state formation, expansion, and decline. Governments maintain order through a variety of administrative institutions, policies, and procedures, and governments obtain, retain, and exercise power in different ways and for different purposes.
 - Unit 8: Learning Objective A (Learning Objective): Explain the historical context of the Cold War after 1945.
 - KC-6.2.II (Governance): Hopes for greater self-government were largely unfulfilled following World War I; however, in the years following World War II, increasing anti-imperialist sentiment contributed to the dissolution of empires and the restructuring of states.
 - KC-6.2.IV.C.i (Governance): Technological and economic gains experienced during World War II by the victorious nations shifted the global balance of power.
@@ -1194,7 +1187,6 @@ Strong answer checklist: Open with a sentence that explains what broader histori
 **Where this sits.** Unit 8: Cold War and Decolonization, c. 1900 to the present. How rival ideologies, military alliances, and superpower competition divided the world — and why some nations refused to choose a side
 
 **College Board key concepts.**
-- Thematic Focus, Cultural Developments and Interactions (CDI) (Cultural Developments and Interactions): The development of ideas, beliefs, and religions illustrates how groups in society view themselves, and the interactions of societies and their beliefs often have political, social, and cultural implications.
 - Unit 8: Learning Objective B (Learning Objective): Explain the causes and effects of the ideological struggle of the Cold War.
 - KC-6.2.IV.C.ii (Cultural Developments and Interactions): The global balance of economic and political power shifted during and after World War II and rapidly evolved into the Cold War. The democracy of the United States and the authoritarian communist Soviet Union emerged as superpowers, which led to ideological conflict and a power struggle between capitalism and communism across the globe.
 - KC-6.2.V.B (Cultural Developments and Interactions): Groups and individuals, including the Non-Aligned Movement, opposed and promoted alternatives to the existing economic, political, and social orders. Illustrative examples: Sukarno in Indonesia, Kwame Nkrumah in Ghana.
@@ -1214,7 +1206,6 @@ Strong answer checklist: Open with the cause: how did WWII produce rival superpo
 **Where this sits.** Unit 8: Cold War and Decolonization, c. 1900 to the present. How military alliances, nuclear proliferation, and proxy wars in Latin America, Africa, and Asia became the dominant instruments of superpower competition
 
 **College Board key concepts.**
-- Thematic Focus, Governance (GOV) (Governance): Governance
 - Unit 8: Learning Objective C (Learning Objective): Compare the ways in which the United States and the Soviet Union sought to maintain influence over the course of the Cold War.
 - KC-6.2.IV.D (Governance): The Cold War produced new military alliances, including NATO and the Warsaw Pact, and led to nuclear proliferation and proxy wars between and within postcolonial states in Latin America, Africa, and Asia. Illustrative examples: Korean War, Angolan Civil War, Sandinista-Contras conflict in Nicaragua.
 
@@ -1233,11 +1224,9 @@ Strong answer checklist: Open with a similarity: both superpowers used arms, adv
 **Where this sits.** Unit 8: Cold War and Decolonization, c. 1900 to the present. How internal crisis, foreign aggression, and the drive to redistribute land and resources fueled communist and socialist movements across China, Africa, Asia, and Latin America
 
 **College Board key concepts.**
-- Thematic Focus, Economic Systems (ECN) (Economic Systems): Economic Systems
 - Unit 8: Learning Objective D (Learning Objective): Explain the causes and consequences of China's adoption of communism.
 - KC-6.2.I.i (Economic Systems): As a result of internal tension and Japanese aggression, Chinese communists seized power. These changes in China eventually led to communist revolution.
 - KC-6.3.I.A.ii (Economic Systems): In communist China, the government controlled the national economy through the Great Leap Forward, often implementing repressive policies, with negative repercussions for the population.
-- Thematic Focus, Social Interactions and Organization (SIO) (Social Interactions and Organization): Social Interactions and Organization
 - Unit 8: Learning Objective E (Learning Objective): Explain the causes and effects of movements to redistribute economic resources.
 - KC-6.2.II.D.i (Social Interactions and Organization): Movements to redistribute land and resources developed within states in Africa, Asia, and Latin America, sometimes advocating communism or socialism. Illustrative examples: Communist Revolution for Vietnamese independence, Mengistu Haile Mariam in Ethiopia, Land reform in Kerala and other states within India, White Revolution in Iran.
 
@@ -1256,7 +1245,6 @@ Strong answer checklist: Name both causes explicitly, internal tension (warlordi
 **Where this sits.** Unit 8: Cold War and Decolonization, c. 1900 to the present. How nationalist leaders, mass movements, and the legacies of inherited imperial boundaries drove the end of formal empire across Asia and Africa — through negotiation, armed struggle, and the unresolved conflicts that followed
 
 **College Board key concepts.**
-- Thematic Focus, Governance (GOV) (Governance): Governance
 - Unit 8: Learning Objective F (Learning Objective): Compare the processes by which various peoples pursued independence after 1900.
 - KC-6.2.II.A (Governance): Nationalist leaders and parties in Asia and Africa sought varying degrees of autonomy within or independence from imperial rule. Illustrative examples: Indian National Congress, Ho Chi Minh in French Indochina (Vietnam), Kwame Nkrumah in British Gold Coast (Ghana), Gamal Abdel Nasser in Egypt.
 - KC-6.2.II.B (Governance): Regional, religious, and ethnic movements challenged colonial rule and inherited imperial boundaries. Some of these movements advocated for autonomy. Illustrative examples: Muslim League in British India, Québécois separatist movement in Canada, Biafra secessionist movement in Nigeria.
@@ -1277,11 +1265,9 @@ Strong answer checklist: Open with a similarity: both paths required organized m
 **Where this sits.** Unit 8: Cold War and Decolonization, c. 1900 to the present. How the redrawing of colonial boundaries created new states, produced conflict and mass displacement, and shaped the economic choices newly independent governments made in building their nations
 
 **College Board key concepts.**
-- Thematic Focus, Governance (GOV) (Governance): Governance
 - Unit 8: Learning Objective G (Learning Objective): Explain how political changes in the period from c. 1900 to the present led to territorial, demographic, and nationalist developments.
 - KC-6.2.III.A.i (Governance): The redrawing of political boundaries after the withdrawal of former colonial authorities led to the creation of new states. Illustrative examples: Israel, Cambodia, Pakistan.
 - KC-6.2.III.A.ii (Governance): The redrawing of political boundaries in some cases led to conflict as well as population displacement and/or resettlements, including those related to the Partition of India and the creation of the state of Israel.
-- Thematic Focus, Economic Systems (ECN) (Economic Systems): Economic Systems
 - Unit 8: Learning Objective H (Learning Objective): Explain the economic changes and continuities resulting from the process of decolonization.
 - KC-6.3.I.C (Economic Systems): In newly independent states after World War II, governments often took on a strong role in guiding economic life to promote development. Illustrative examples: Gamal Abdel Nasser’s promotion of economic development in Egypt, Indira Gandhi's economic policies in India, Julius Nyerere’s modernization in Tanzania, Sirimavo Bandaranaike’s economic policies in Sri Lanka.
 - KC-6.2.III.B (Economic Systems): The migration of former colonial subjects to imperial metropoles (the former colonizing country), usually in the major cities, maintained cultural and economic ties between the colony and the metropole even after the dissolution of empires. Illustrative examples: South Asians to Britain, Algerians to France, Filipinos to the United States.
@@ -1301,7 +1287,6 @@ Strong answer checklist: Explain the specific mechanism: not just that a new sta
 **Where this sits.** Unit 8: Cold War and Decolonization, c. 1900 to the present. How groups and individuals challenged the wars of the century through nonviolence, how militarized states responded in ways that intensified conflict, and how some movements used violence against civilians to achieve political aims
 
 **College Board key concepts.**
-- Thematic Focus, Cultural Developments and Interactions (CDI) (Cultural Developments and Interactions): Cultural Developments and Interactions
 - Unit 8: Learning Objective I (Learning Objective): Explain various reactions to existing power structures in the period after 1900.
 - KC-6.2.V (Cultural Developments and Interactions): Although conflict dominated much of the 20th century, many individuals and groups—including states—opposed this trend. Some individuals and groups, however, intensified the conflicts.
 - KC-6.2.V.A (Cultural Developments and Interactions): Groups and individuals challenged the many wars of the century, and some, such as Mohandas Gandhi, Martin Luther King Jr., and Nelson Mandela, promoted the practice of nonviolence as a way to bring about political change.
@@ -1323,7 +1308,6 @@ Strong answer checklist: Use at least two categories (not two examples from the 
 **Where this sits.** Unit 8: Cold War and Decolonization, c. 1900 to the present. How advances in U.S. military and technological development, the Soviet invasion of Afghanistan, and public discontent and economic weakness in communist countries led to the end of the Cold War and the collapse of the Soviet Union
 
 **College Board key concepts.**
-- Thematic Focus, Governance (GOV) (Governance): Governance
 - Unit 8: Learning Objective J (Learning Objective): Explain the causes of the end of the Cold War.
 - KC-6.2.IV.E (Governance): Advances in U.S. military and technological development, the Soviet Union’s costly and ultimately failed invasion of Afghanistan, and public discontent and economic weakness in communist countries led to the end of the Cold War and the collapse of the Soviet Union.
 
@@ -1344,7 +1328,7 @@ Strong answer checklist: Use at least two strands, but explain each as a mechani
 **College Board key concepts.**
 - Unit 8: Learning Objective K (Learning Objective): Explain the extent to which the effects of the Cold War were similar in the Eastern and Western Hemispheres.
 - KC-6.2 (Historical Developments): Peoples and states around the world challenged the existing political and social order in varying ways, leading to unprecedented worldwide conflicts.
-- KC-6.2.II (Historical Developments): Hopes for greater self-government were largely unfulfilled following World War I; however, in the years following World War II, increasing anti-imperialist sentiment contributed to the dissolution of empires and the restructuring of states.
+- KC-6.2.II (Historical Developments): Hopes for greater self-government were largely unfulfilled following the World War I; however, in the years following the World War II, increasing anti-imperialist sentiment contributed to the dissolution of empires and the restructuring of states.
 - KC-6.2.IV.C (Historical Developments): The Cold War conflict extended beyond its basic ideological origins to have profound effects on economic, political, social, and cultural aspects of global events.
 - KC-6.3 (Historical Developments): The role of the state in the domestic economy varied, and new institutions of global association emerged and continued to develop throughout the century.
 - KC-6.3.I (Historical Developments): States responded in a variety of ways to the economic challenges of the 20th century.
@@ -1364,8 +1348,7 @@ Strong answer checklist: Contextualization must describe a condition that PRECED
 **Where this sits.** Unit 9: Globalization, c. 1900 to the present. How new technologies in communication, transportation, energy, agriculture, and medicine transformed the world — with both intended and unintended consequences
 
 **College Board key concepts.**
-- Thematic Focus, Technology and Innovation (TEC) (Technology and Innovation): Human adaptation and innovation have resulted in increased efficiency, comfort, and security, and technological advances have shaped human development and interactions with both intended and unintended consequences.
-- Unit 9: Learning Objective A (Learning Objective): Explain how the development of new technologies changed the world from 1900 to the present.
+- Unit 9: Learning Objective A (Learning Objective): Explain how the development of new technologies changed the world from 1900 to present.
 - KC-6.1.I.A (Technology and Innovation): New modes of communication—including radio communication, cellular communication, and the internet—as well as transportation, including air travel and shipping containers, reduced the problem of geographic distance.
 - KC-6.1.I.D (Technology and Innovation): Energy technologies, including the use of petroleum and nuclear power, raised productivity and increased the production of material goods.
 - KC-6.1.III.B (Technology and Innovation): More effective forms of birth control gave women greater control over fertility, transformed reproductive practices, and contributed to declining rates of fertility in much of the world.
@@ -1387,7 +1370,6 @@ Strong answer checklist: Open with a clear claim about how technology changed th
 **Where this sits.** Unit 9: Globalization, c. 1900 to the present. How environmental factors — sanitation, density, climate, and urbanization — shaped disease patterns and affected human populations from 1900 to the present
 
 **College Board key concepts.**
-- Thematic Focus, Humans and the Environment (ENV) (Humans and the Environment): The environment shapes human societies, and as populations grow and change, these populations in turn shape their environments.
 - Unit 9: Learning Objective B (Learning Objective): Explain how environmental factors affected human populations over time.
 - KC-6.1.III (Humans and the Environment): Diseases, as well as medical and scientific developments, had significant effects on populations around the world.
 - KC-6.1.III.A (Humans and the Environment): Diseases associated with poverty persisted while other diseases emerged as new epidemics and threats to human populations, in some cases leading to social disruption. These outbreaks spurred technological and medical advances. Some diseases occurred at higher incidence merely because of increased longevity. Illustrative examples: Malaria, Tuberculosis, Cholera, 1918 influenza pandemic, Ebola, HIV/AIDS, Heart disease, Alzheimer’s disease.
@@ -1407,8 +1389,7 @@ Strong answer checklist: Open with a clear claim about how environmental factors
 **Where this sits.** Unit 9: Globalization, c. 1900 to the present. How human activity degraded the environment, intensified resource competition, and sparked debates about the nature and causes of climate change
 
 **College Board key concepts.**
-- Thematic Focus, Humans and the Environment (ENV) (Humans and the Environment): The environment shapes human societies, and as populations grow and change, these populations in turn shape their environments.
-- Unit 9: Learning Objective C (Learning Objective): Explain the causes and effects of environmental changes in the period from 1900 to the present.
+- Unit 9: Learning Objective C (Learning Objective): Explain the causes and effects of environmental changes in the period from 1900 to present.
 - KC-6.1.II.A (Humans and the Environment): As human activity contributed to deforestation, desertification, a decline in air quality, and increased consumption of the world’s supply of fresh water, humans competed over these and other resources more intensely than ever before.
 - KC-6.1.II.B (Humans and the Environment): The release of greenhouse gases and pollutants into the atmosphere contributed to debates about the nature and causes of climate change.
 
@@ -1427,7 +1408,6 @@ Strong answer checklist: Open with a clear claim about how human activity caused
 **Where this sits.** Unit 9: Globalization, c. 1900 to the present. Explain the continuities and changes in the global economy from 1900 to present.
 
 **College Board key concepts.**
-- Thematic Focus, Economic Systems (ECN) (Economic Systems): As societies develop, they affect and are affected by the ways that they produce, exchange, and consume goods and services.
 - Unit 9: Learning Objective D (Learning Objective): Explain the continuities and changes in the global economy from 1900 to present.
 - KC-6.3.I.D (Economic Systems): In a trend accelerated by the end of the Cold War, many governments encouraged free-market economic policies and promoted economic liberalization in the late 20th century. Illustrative examples: The United States under Ronald Reagan, Britain under Margaret Thatcher, China under Deng Xiaoping, Chile under Augusto Pinochet.
 - KC-6.3.I.E (Economic Systems): In the late 20th century, revolutions in information and communications technology led to the growth of knowledge economies in some regions, while industrial production and manufacturing were increasingly situated in Asia and Latin America. Illustrative examples: Finland, Japan, U.S., Vietnam, Bangladesh, Mexico, Honduras.
@@ -1448,7 +1428,6 @@ Strong answer checklist: Defensible thesis Two explained examples Meaningful qua
 **Where this sits.** Unit 9: Globalization, c. 1900 to the present. Explain how social categories, roles, and practices have been maintained and challenged over time.
 
 **College Board key concepts.**
-- Thematic Focus, Social Interactions and Organization (SIO) (Social Interactions and Organization): The process by which societies group their members and the norms governing interactions among groups and individuals influence political, economic, and cultural institutions.
 - Unit 9: Learning Objective E (Learning Objective): Explain how social categories, roles, and practices have been maintained and challenged over time.
 - KC-6.3.III.i (Social Interactions and Organization): Rights-based discourses challenged old assumptions about race, class, gender, and religion. Illustrative examples: The U.N. Universal Declaration of Human Rights, especially as it sought to protect the rights of children, women, and refugees, Global feminism movements, Negritude movement, Liberation theology in Latin America.
 - KC-6.3.III.ii (Social Interactions and Organization): In much of the world, access to education as well as participation in new political and professional roles became more inclusive in terms of race, class, gender, and religion. Illustrative examples: The right to vote and/or to hold public office granted to women in the United States (1920), Brazil (1932), Turkey (1934), Japan (1945), India (1947), and Morocco (1963), The rising rate of female literacy and the increasing numbers of women in higher education, in most parts of the world, The U.S. Civil Rights Act of 1965, The end of apartheid, Caste reservation in India.
@@ -1469,7 +1448,6 @@ Strong answer checklist: Defensible thesis Two explained examples Meaningful qua
 **Where this sits.** Unit 9: Globalization, c. 1900 to the present. Explain how and why globalization changed culture over time.
 
 **College Board key concepts.**
-- Thematic Focus, Cultural Developments and Interactions (CDI) (Cultural Developments and Interactions): Ideas, beliefs, and religions shape how groups view themselves, and interactions among societies have political, social, and cultural implications.
 - Unit 9: Learning Objective F (Learning Objective): Explain how and why globalization changed culture over time.
 - KC-6.3.IV.i (Cultural Developments and Interactions): Political and social changes of the 20th century led to changes in the arts and in the second half of the century, popular and consumer culture became more global. Illustrative examples: Music: Reggae, Movies: Bollywood, Social media: Facebook, Twitter, Television: BBC, Sports: World Cup soccer, the Olympics.
 - KC-6.3.IV.ii (Cultural Developments and Interactions): Arts, entertainment, and popular culture increasingly reflected the influence of a globalized society.
@@ -1490,7 +1468,6 @@ Strong answer checklist: Defensible thesis Two explained examples Meaningful qua
 **Where this sits.** Unit 9: Globalization, c. 1900 to the present. Explain the various responses to increasing globalization from 1900 to present.
 
 **College Board key concepts.**
-- Thematic Focus, Cultural Developments and Interactions (CDI) (Cultural Developments and Interactions): Ideas, beliefs, and religions shape how groups view themselves, and interactions among societies have political, social, and cultural implications.
 - Unit 9: Learning Objective G (Learning Objective): Explain the various responses to increasing globalization from 1900 to present.
 - KC-6.3.IV.iv (Cultural Developments and Interactions): Responses to rising cultural and economic globalization took a variety of forms. Illustrative examples: Anti-IMF and anti-World Bank activism, Advent of locally developed social media (Weibo in China).
 
@@ -1509,7 +1486,6 @@ Strong answer checklist: Defensible thesis Two explained examples Meaningful qua
 **Where this sits.** Unit 9: Globalization, c. 1900 to the present. Explain how and why globalization changed international interactions among states.
 
 **College Board key concepts.**
-- Thematic Focus, Governance (GOV) (Governance): Governments obtain, retain, and exercise power in different ways, while internal and external factors shape state formation, expansion, and decline.
 - Unit 9: Learning Objective H (Learning Objective): Explain how and why globalization changed international interactions among states.
 - KC-6.3.II.A (Governance): New international organizations, including the United Nations, formed with the stated goal of maintaining world peace and facilitating international cooperation.
 
@@ -1528,7 +1504,6 @@ Strong answer checklist: Defensible thesis Two explained examples Meaningful qua
 **Where this sits.** Unit 9: Globalization, c. 1900 to the present. Explain the extent to which science and technology brought change in the period from 1900 to the present.
 
 **College Board key concepts.**
-- Thematic Focus, Unit 9 Synthesis (SYN) (Unit 9 Synthesis): Use Unit 9 evidence to evaluate change, continuity, significance, and complexity.
 - Unit 9: Learning Objective I (Learning Objective): Explain the extent to which science and technology brought change in the period from 1900 to the present.
 - KC-6.1 (Unit 9 Synthesis): Rapid advances in science and technology altered the understanding of the universe and the natural world and led to advances in communication, transportation, industry, agriculture, and medicine.
 - KC-6.1.I.A (Unit 9 Synthesis): New modes of communication—including radio communication, cellular communication, and the internet—as well as transportation, including air travel and shipping containers, reduced the problem of geographic distance.

@@ -730,11 +730,19 @@ window.BEHISTORICAL_KEY_CONCEPTS = {
   ],
   "6.1": [
     {
+      "code": "Unit 6: Learning Objective A",
+      "text": "Explain how ideologies contributed to the development of imperialism from 1750 to 1900."
+    },
+    {
       "code": "KC-5.2.III",
       "text": "A range of cultural, religious, and racial ideologies were used to justify imperialism, including Social Darwinism, nationalism, the concept of the civilizing mission, and the desire to religiously convert indigenous populations."
     }
   ],
   "6.2": [
+    {
+      "code": "Unit 6: Learning Objective B",
+      "text": "Compare processes by which state power shifted in various parts of the world from 1750 to 1900."
+    },
     {
       "code": "KC-5.2.I.A",
       "text": "Some states with existing colonies strengthened their control over those colonies and in some cases assumed direct control over colonies previously held by non-state entities."
@@ -758,6 +766,10 @@ window.BEHISTORICAL_KEY_CONCEPTS = {
   ],
   "6.3": [
     {
+      "code": "Unit 6: Learning Objective C",
+      "text": "Explain how and why internal and external factors have influenced the process of state building from 1750 to 1900."
+    },
+    {
       "code": "KC-5.3.III.D",
       "text": "Increasing questions about political authority and growing nationalism contributed to anticolonial movements."
     },
@@ -772,11 +784,19 @@ window.BEHISTORICAL_KEY_CONCEPTS = {
   ],
   "6.4": [
     {
+      "code": "Unit 6: Learning Objective D",
+      "text": "Explain how various environmental factors contributed to the development of the global economy from 1750 to 1900."
+    },
+    {
       "code": "KC-5.1.II.A",
       "text": "The need for raw materials for factories and increased food supplies for the growing population in urban centers led to the growth of export economies around the world that specialized in commercial extraction of natural resources and the production of food and industrial crops. The profits from these raw materials were used to purchase finished goods."
     }
   ],
   "6.5": [
+    {
+      "code": "Unit 6: Learning Objective E",
+      "text": "Explain how various economic factors contributed to the development of the global economy from 1750 to 1900."
+    },
     {
       "code": "KC-5.2.I.E",
       "text": "Industrialized states and businesses within those states practiced economic imperialism primarily in Asia and Latin America."
@@ -787,6 +807,14 @@ window.BEHISTORICAL_KEY_CONCEPTS = {
     }
   ],
   "6.6": [
+    {
+      "code": "Unit 6: Learning Objective F",
+      "text": "Explain how various environmental factors contributed to the development of varied patterns of migration from 1750 to 1900."
+    },
+    {
+      "code": "Unit 6: Learning Objective G",
+      "text": "Explain how various economic factors contributed to the development of varied patterns of migration from 1750 to 1900."
+    },
     {
       "code": "KC-5.4.I",
       "text": "Migration in many cases was influenced by changes in demographics in both industrialized and unindustrialized societies that presented challenges to existing patterns of living."
@@ -806,6 +834,10 @@ window.BEHISTORICAL_KEY_CONCEPTS = {
   ],
   "6.7": [
     {
+      "code": "Unit 6: Learning Objective H",
+      "text": "Explain how and why new patterns of migration affected society from 1750 to 1900."
+    },
+    {
       "code": "KC-5.4.III.A",
       "text": "Migrants tended to be male, leaving women to take on new roles in the home society that had been formerly occupied by men."
     },
@@ -819,6 +851,10 @@ window.BEHISTORICAL_KEY_CONCEPTS = {
     }
   ],
   "6.8": [
+    {
+      "code": "Unit 6: Learning Objective I",
+      "text": "Explain the relative significance of the effects of imperialism from 1750 to 1900."
+    },
     {
       "code": "KC-5.1",
       "text": "The development of industrial capitalism led to increased standards of living for some, and to continued improvement in manufacturing methods that increased the availability, affordability, and variety of consumer goods."
@@ -838,10 +874,6 @@ window.BEHISTORICAL_KEY_CONCEPTS = {
   ],
   "7.1": [
     {
-      "code": "Thematic Focus, Governance (GOV)",
-      "text": "A variety of internal and external factors contribute to state formation, expansion, and decline. Governments maintain order through a variety of administrative institutions, policies, and procedures, and governments obtain, retain, and exercise power in different ways and for different purposes."
-    },
-    {
       "code": "Unit 7: Learning Objective A",
       "text": "Explain how internal and external factors contributed to change in various states after 1900."
     },
@@ -860,10 +892,6 @@ window.BEHISTORICAL_KEY_CONCEPTS = {
   ],
   "7.2": [
     {
-      "code": "Thematic Focus, Governance (GOV)",
-      "text": "A variety of internal and external factors contribute to state formation, expansion, and decline. Governments maintain order through a variety of administrative institutions, policies, and procedures, and governments obtain, retain, and exercise power in different ways and for different purposes."
-    },
-    {
       "code": "Unit 7: Learning Objective B",
       "text": "Explain the causes and consequences of World War I."
     },
@@ -873,10 +901,6 @@ window.BEHISTORICAL_KEY_CONCEPTS = {
     }
   ],
   "7.3": [
-    {
-      "code": "Thematic Focus, Technology and Innovation (TEC)",
-      "text": "Human adaptation and innovation have resulted in increased efficiency, comfort, and security, and technological advances have shaped human development and interactions with both intended and unintended consequences."
-    },
     {
       "code": "Unit 7: Learning Objective C",
       "text": "Explain how governments used a variety of methods to conduct war."
@@ -892,10 +916,6 @@ window.BEHISTORICAL_KEY_CONCEPTS = {
   ],
   "7.4": [
     {
-      "code": "Thematic Focus, Economic Systems (ECN)",
-      "text": "As societies develop, they affect and are affected by the ways that they produce, exchange, and consume goods and services."
-    },
-    {
       "code": "Unit 7: Learning Objective D",
       "text": "Explain how different governments responded to economic crisis after 1900."
     },
@@ -910,10 +930,6 @@ window.BEHISTORICAL_KEY_CONCEPTS = {
   ],
   "7.5": [
     {
-      "code": "Thematic Focus, Governance (GOV)",
-      "text": "A variety of internal and external factors contribute to state formation, expansion, and decline. Governments maintain order through a variety of administrative institutions, policies, and procedures, and governments obtain, retain, and exercise power in different ways and for different purposes."
-    },
-    {
       "code": "Unit 7: Learning Objective E",
       "text": "Explain the continuities and changes in territorial holdings from 1900 to the present."
     },
@@ -924,10 +940,6 @@ window.BEHISTORICAL_KEY_CONCEPTS = {
   ],
   "7.6": [
     {
-      "code": "Thematic Focus, Governance (GOV)",
-      "text": "A variety of internal and external factors contribute to state formation, expansion, and decline. Governments maintain order through a variety of administrative institutions, policies, and procedures, and governments obtain, retain, and exercise power in different ways and for different purposes."
-    },
-    {
       "code": "Unit 7: Learning Objective F",
       "text": "Explain the causes and consequences of World War II."
     },
@@ -937,10 +949,6 @@ window.BEHISTORICAL_KEY_CONCEPTS = {
     }
   ],
   "7.7": [
-    {
-      "code": "Thematic Focus, Governance (GOV)",
-      "text": "A variety of internal and external factors contribute to state formation, expansion, and decline. Governments maintain order through a variety of administrative institutions, policies, and procedures, and governments obtain, retain, and exercise power in different ways and for different purposes."
-    },
     {
       "code": "Unit 7: Learning Objective G",
       "text": "Explain similarities and differences in how governments used a variety of methods to conduct war."
@@ -955,10 +963,6 @@ window.BEHISTORICAL_KEY_CONCEPTS = {
     }
   ],
   "7.8": [
-    {
-      "code": "Thematic Focus, Social Interactions and Organization (SIO)",
-      "text": "The process by which societies group their members and the norms that govern the interactions between these groups and between individuals influence political, economic, and cultural institutions and organization."
-    },
     {
       "code": "Unit 7: Learning Objective H",
       "text": "Explain the various causes and consequences of mass atrocities in the period from 1900 to the present."
@@ -992,41 +996,9 @@ window.BEHISTORICAL_KEY_CONCEPTS = {
     {
       "code": "KC-6.2.II.D",
       "text": "States around the world challenged the existing political and social order, including the Mexican Revolution that arose as a result of political crisis."
-    },
-    {
-      "code": "KC-6.2.IV.B.i",
-      "text": "The causes of World War I included imperialist expansion and competition for resources. In addition, territorial and regional conflicts combined with a flawed alliance system and intense nationalism to escalate the tensions into global conflict."
-    },
-    {
-      "code": "KC-6.2.IV.B.ii",
-      "text": "The causes of World War II included the unsustainable peace settlement after World War I, the global economic crisis engendered by the Great Depression, continued imperialist aspirations, and especially the rise to power of fascist and totalitarian regimes that resulted in the aggressive militarism of Nazi Germany under Adolf Hitler."
-    },
-    {
-      "code": "KC-6.2.IV.A.i",
-      "text": "World War I was the first total war. Governments used a variety of strategies, including political propaganda, art, media, and intensified forms of nationalism, to mobilize populations (both in the home countries and the colonies) for the purpose of waging war."
-    },
-    {
-      "code": "KC-6.2.IV.A.ii",
-      "text": "World War II was a total war. Governments used a variety of strategies, including political propaganda, art, media, and intensified forms of nationalism, to mobilize populations (both in the home countries and the colonies or former colonies) for the purpose of waging war. Governments used ideologies, including fascism and communism to mobilize all of their state’s resources for war and, in the case of totalitarian states, to repress basic freedoms and dominate many aspects of daily life during the course of the conflicts and beyond."
-    },
-    {
-      "code": "KC-6.1.III.C.i",
-      "text": "New military technology led to increased levels of wartime casualties."
-    },
-    {
-      "code": "KC-6.1.III.C.ii",
-      "text": "New military technology and new tactics, including the atomic bomb, fire-bombing, and the waging of “total war” led to increased levels of wartime casualties."
-    },
-    {
-      "code": "KC-6.2.III.C",
-      "text": "The rise of extremist groups in power led to the attempted destruction of specific populations, notably the Nazi killing of the Jews in the Holocaust during World War II, and to other atrocities, acts of genocide, or ethnic violence."
     }
   ],
   "8.1": [
-    {
-      "code": "Thematic Focus, Governance (GOV)",
-      "text": "A variety of internal and external factors contribute to state formation, expansion, and decline. Governments maintain order through a variety of administrative institutions, policies, and procedures, and governments obtain, retain, and exercise power in different ways and for different purposes."
-    },
     {
       "code": "Unit 8: Learning Objective A",
       "text": "Explain the historical context of the Cold War after 1945."
@@ -1042,10 +1014,6 @@ window.BEHISTORICAL_KEY_CONCEPTS = {
   ],
   "8.2": [
     {
-      "code": "Thematic Focus, Cultural Developments and Interactions (CDI)",
-      "text": "The development of ideas, beliefs, and religions illustrates how groups in society view themselves, and the interactions of societies and their beliefs often have political, social, and cultural implications."
-    },
-    {
       "code": "Unit 8: Learning Objective B",
       "text": "Explain the causes and effects of the ideological struggle of the Cold War."
     },
@@ -1060,10 +1028,6 @@ window.BEHISTORICAL_KEY_CONCEPTS = {
   ],
   "8.3": [
     {
-      "code": "Thematic Focus, Governance (GOV)",
-      "text": "Governance"
-    },
-    {
       "code": "Unit 8: Learning Objective C",
       "text": "Compare the ways in which the United States and the Soviet Union sought to maintain influence over the course of the Cold War."
     },
@@ -1073,10 +1037,6 @@ window.BEHISTORICAL_KEY_CONCEPTS = {
     }
   ],
   "8.4": [
-    {
-      "code": "Thematic Focus, Economic Systems (ECN)",
-      "text": "Economic Systems"
-    },
     {
       "code": "Unit 8: Learning Objective D",
       "text": "Explain the causes and consequences of China's adoption of communism."
@@ -1090,10 +1050,6 @@ window.BEHISTORICAL_KEY_CONCEPTS = {
       "text": "In communist China, the government controlled the national economy through the Great Leap Forward, often implementing repressive policies, with negative repercussions for the population."
     },
     {
-      "code": "Thematic Focus, Social Interactions and Organization (SIO)",
-      "text": "Social Interactions and Organization"
-    },
-    {
       "code": "Unit 8: Learning Objective E",
       "text": "Explain the causes and effects of movements to redistribute economic resources."
     },
@@ -1103,10 +1059,6 @@ window.BEHISTORICAL_KEY_CONCEPTS = {
     }
   ],
   "8.5": [
-    {
-      "code": "Thematic Focus, Governance (GOV)",
-      "text": "Governance"
-    },
     {
       "code": "Unit 8: Learning Objective F",
       "text": "Compare the processes by which various peoples pursued independence after 1900."
@@ -1126,10 +1078,6 @@ window.BEHISTORICAL_KEY_CONCEPTS = {
   ],
   "8.6": [
     {
-      "code": "Thematic Focus, Governance (GOV)",
-      "text": "Governance"
-    },
-    {
       "code": "Unit 8: Learning Objective G",
       "text": "Explain how political changes in the period from c. 1900 to the present led to territorial, demographic, and nationalist developments."
     },
@@ -1140,10 +1088,6 @@ window.BEHISTORICAL_KEY_CONCEPTS = {
     {
       "code": "KC-6.2.III.A.ii",
       "text": "The redrawing of political boundaries in some cases led to conflict as well as population displacement and/or resettlements, including those related to the Partition of India and the creation of the state of Israel."
-    },
-    {
-      "code": "Thematic Focus, Economic Systems (ECN)",
-      "text": "Economic Systems"
     },
     {
       "code": "Unit 8: Learning Objective H",
@@ -1159,10 +1103,6 @@ window.BEHISTORICAL_KEY_CONCEPTS = {
     }
   ],
   "8.7": [
-    {
-      "code": "Thematic Focus, Cultural Developments and Interactions (CDI)",
-      "text": "Cultural Developments and Interactions"
-    },
     {
       "code": "Unit 8: Learning Objective I",
       "text": "Explain various reactions to existing power structures in the period after 1900."
@@ -1186,10 +1126,6 @@ window.BEHISTORICAL_KEY_CONCEPTS = {
   ],
   "8.8": [
     {
-      "code": "Thematic Focus, Governance (GOV)",
-      "text": "Governance"
-    },
-    {
       "code": "Unit 8: Learning Objective J",
       "text": "Explain the causes of the end of the Cold War."
     },
@@ -1209,7 +1145,7 @@ window.BEHISTORICAL_KEY_CONCEPTS = {
     },
     {
       "code": "KC-6.2.II",
-      "text": "Hopes for greater self-government were largely unfulfilled following World War I; however, in the years following World War II, increasing anti-imperialist sentiment contributed to the dissolution of empires and the restructuring of states."
+      "text": "Hopes for greater self-government were largely unfulfilled following the World War I; however, in the years following the World War II, increasing anti-imperialist sentiment contributed to the dissolution of empires and the restructuring of states."
     },
     {
       "code": "KC-6.2.IV.C",
@@ -1226,12 +1162,8 @@ window.BEHISTORICAL_KEY_CONCEPTS = {
   ],
   "9.1": [
     {
-      "code": "Thematic Focus, Technology and Innovation (TEC)",
-      "text": "Human adaptation and innovation have resulted in increased efficiency, comfort, and security, and technological advances have shaped human development and interactions with both intended and unintended consequences."
-    },
-    {
       "code": "Unit 9: Learning Objective A",
-      "text": "Explain how the development of new technologies changed the world from 1900 to the present."
+      "text": "Explain how the development of new technologies changed the world from 1900 to present."
     },
     {
       "code": "KC-6.1.I.A",
@@ -1256,10 +1188,6 @@ window.BEHISTORICAL_KEY_CONCEPTS = {
   ],
   "9.2": [
     {
-      "code": "Thematic Focus, Humans and the Environment (ENV)",
-      "text": "The environment shapes human societies, and as populations grow and change, these populations in turn shape their environments."
-    },
-    {
       "code": "Unit 9: Learning Objective B",
       "text": "Explain how environmental factors affected human populations over time."
     },
@@ -1274,12 +1202,8 @@ window.BEHISTORICAL_KEY_CONCEPTS = {
   ],
   "9.3": [
     {
-      "code": "Thematic Focus, Humans and the Environment (ENV)",
-      "text": "The environment shapes human societies, and as populations grow and change, these populations in turn shape their environments."
-    },
-    {
       "code": "Unit 9: Learning Objective C",
-      "text": "Explain the causes and effects of environmental changes in the period from 1900 to the present."
+      "text": "Explain the causes and effects of environmental changes in the period from 1900 to present."
     },
     {
       "code": "KC-6.1.II.A",
@@ -1291,10 +1215,6 @@ window.BEHISTORICAL_KEY_CONCEPTS = {
     }
   ],
   "9.4": [
-    {
-      "code": "Thematic Focus, Economic Systems (ECN)",
-      "text": "As societies develop, they affect and are affected by the ways that they produce, exchange, and consume goods and services."
-    },
     {
       "code": "Unit 9: Learning Objective D",
       "text": "Explain the continuities and changes in the global economy from 1900 to present."
@@ -1314,10 +1234,6 @@ window.BEHISTORICAL_KEY_CONCEPTS = {
   ],
   "9.5": [
     {
-      "code": "Thematic Focus, Social Interactions and Organization (SIO)",
-      "text": "The process by which societies group their members and the norms governing interactions among groups and individuals influence political, economic, and cultural institutions."
-    },
-    {
       "code": "Unit 9: Learning Objective E",
       "text": "Explain how social categories, roles, and practices have been maintained and challenged over time."
     },
@@ -1335,10 +1251,6 @@ window.BEHISTORICAL_KEY_CONCEPTS = {
     }
   ],
   "9.6": [
-    {
-      "code": "Thematic Focus, Cultural Developments and Interactions (CDI)",
-      "text": "Ideas, beliefs, and religions shape how groups view themselves, and interactions among societies have political, social, and cultural implications."
-    },
     {
       "code": "Unit 9: Learning Objective F",
       "text": "Explain how and why globalization changed culture over time."
@@ -1358,10 +1270,6 @@ window.BEHISTORICAL_KEY_CONCEPTS = {
   ],
   "9.7": [
     {
-      "code": "Thematic Focus, Cultural Developments and Interactions (CDI)",
-      "text": "Ideas, beliefs, and religions shape how groups view themselves, and interactions among societies have political, social, and cultural implications."
-    },
-    {
       "code": "Unit 9: Learning Objective G",
       "text": "Explain the various responses to increasing globalization from 1900 to present."
     },
@@ -1372,10 +1280,6 @@ window.BEHISTORICAL_KEY_CONCEPTS = {
   ],
   "9.8": [
     {
-      "code": "Thematic Focus, Governance (GOV)",
-      "text": "Governments obtain, retain, and exercise power in different ways, while internal and external factors shape state formation, expansion, and decline."
-    },
-    {
       "code": "Unit 9: Learning Objective H",
       "text": "Explain how and why globalization changed international interactions among states."
     },
@@ -1385,10 +1289,6 @@ window.BEHISTORICAL_KEY_CONCEPTS = {
     }
   ],
   "9.9": [
-    {
-      "code": "Thematic Focus, Unit 9 Synthesis (SYN)",
-      "text": "Use Unit 9 evidence to evaluate change, continuity, significance, and complexity."
-    },
     {
       "code": "Unit 9: Learning Objective I",
       "text": "Explain the extent to which science and technology brought change in the period from 1900 to the present."

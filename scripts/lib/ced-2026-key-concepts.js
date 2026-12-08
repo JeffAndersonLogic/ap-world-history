@@ -1,5 +1,8 @@
 'use strict';
 
+const fs = require('fs');
+const path = require('path');
+
 // Runtime source of truth for AP World History: Modern CED wording,
 // effective Fall 2026. Only codes that previously drifted are listed here;
 // all other CED-exact text passes through unchanged.
@@ -192,7 +195,56 @@ function alignTopicConcepts(topicId, concepts) {
     aligned.push(concept);
   }
 
-  return aligned;
+  return finishFromCedSource(topic, aligned);
+}
+
+// The comparison scripts/test/ced-source.test.js makes: markup, curly quotes,
+// em dashes read as commas, and spacing do not count as a difference.
+const cedNorm = s => String(s == null ? '' : s)
+  .replace(/<[^>]+>/g, ' ')
+  .replace(/[‘’]/g, "'")
+  .replace(/\s*—\s*/g, ', ')
+  .replace(/[–—]/g, '-')
+  .replace(/\*\*/g, '')
+  .replace(/\s+/g, ' ')
+  .trim();
+
+function cedSourceTopic(topic) {
+  const unit = topic.split('.')[0];
+  const file = path.join(__dirname, 'ced-source', `unit-${unit}.js`);
+  if (!/^\d+$/.test(unit) || !fs.existsSync(file)) return null;
+  return require(file).topics[topic] || null;
+}
+
+// For a unit with a CED source file (scripts/lib/ced-source/unit-N.js), the
+// band shows exactly what the CED prints on the topic's page: its learning
+// objectives and its Key Concepts, in the CED's words (added 2026-12-08, when
+// Units 6 to 9 were transcribed). A row the CED does not print on that page is
+// dropped: a "Thematic Focus" row, or a review Key Concept the page does not
+// list. A row already in the CED's words is kept byte for byte, with its theme
+// and its examples, so a topic that already matched is unchanged.
+function finishFromCedSource(topic, aligned) {
+  const ced = cedSourceTopic(topic);
+  if (!ced) return aligned;
+  // Unit 3 topics carry one learningObjective; later units a learningObjectives list.
+  const los = ced.learningObjectives || [ced.learningObjective];
+  const wanted = new Map();
+  for (const lo of los) wanted.set(cedNorm(lo.code), lo.text);
+  for (const kc of ced.keyConcepts) wanted.set(cedNorm(kc.code), kc.text);
+  const kept = aligned.filter(row => wanted.has(cedNorm(row.code))).map(row => {
+    const text = wanted.get(cedNorm(row.code));
+    return cedNorm(row.text) === cedNorm(text) ? row : { ...row, text };
+  });
+  const have = new Set(kept.map(row => cedNorm(row.code)));
+  const missingLos = los.filter(lo => !have.has(cedNorm(lo.code)))
+    .map(lo => ({ code: lo.code, theme: 'Learning Objective', text: lo.text, illustrativeExamples: [] }));
+  const loTheme = letter => {
+    const lo = los.find(l => l.code.endsWith(` ${letter}`));
+    return lo && lo.theme ? lo.theme.replace(/\s*\([A-Z]+\)$/, '') : 'Key Concept';
+  };
+  const missingKcs = ced.keyConcepts.filter(kc => !have.has(cedNorm(kc.code)))
+    .map(kc => ({ code: kc.code, theme: loTheme(kc.lo), text: kc.text, illustrativeExamples: [] }));
+  return [...missingLos, ...kept, ...missingKcs];
 }
 
 module.exports = { alignTopicConcepts, TEXT_BY_CODE, EXAMPLES_BY_TOPIC_AND_CODE };

@@ -48,6 +48,18 @@ window.BEHISTORICAL_LESSON = {
   ],
   collegeBoardKeyConcepts: [
     {
+      code: 'Unit 6: Learning Objective F',
+      theme: 'Learning Objective',
+      text: 'Explain how various environmental factors contributed to the development of varied patterns of migration from 1750 to 1900.',
+      illustrativeExamples: []
+    },
+    {
+      code: 'Unit 6: Learning Objective G',
+      theme: 'Learning Objective',
+      text: 'Explain how various economic factors contributed to the development of varied patterns of migration from 1750 to 1900.',
+      illustrativeExamples: []
+    },
+    {
       code: 'KC-5.4.I',
       theme: 'Humans and the Environment / Economic Systems',
       text: 'Migration in many cases was influenced by changes in demographics in both industrialized and unindustrialized societies that presented challenges to existing patterns of living.',

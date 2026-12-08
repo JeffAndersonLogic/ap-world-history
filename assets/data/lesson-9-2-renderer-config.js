@@ -9,12 +9,6 @@
 
   lesson.collegeBoardKeyConcepts = [
     {
-      "code": "Thematic Focus, Humans and the Environment (ENV)",
-      "theme": "Humans and the Environment",
-      "text": "The environment shapes human societies, and as populations grow and change, these populations in turn shape their environments.",
-      "illustrativeExamples": []
-    },
-    {
       "code": "Unit 9: Learning Objective B",
       "theme": "Learning Objective",
       "text": "Explain how environmental factors affected human populations over time.",

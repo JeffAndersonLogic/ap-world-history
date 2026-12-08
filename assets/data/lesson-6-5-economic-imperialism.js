@@ -48,6 +48,12 @@ window.BEHISTORICAL_LESSON = {
   ],
   collegeBoardKeyConcepts: [
     {
+      code: 'Unit 6: Learning Objective E',
+      theme: 'Learning Objective',
+      text: 'Explain how various economic factors contributed to the development of the global economy from 1750 to 1900.',
+      illustrativeExamples: []
+    },
+    {
       code: 'KC-5.2.I.E',
       theme: 'Economic Systems',
       text: 'Industrialized states and businesses within those states practiced economic imperialism primarily in Asia and Latin America.',

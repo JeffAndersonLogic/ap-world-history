@@ -10,12 +10,6 @@
 
   lesson.collegeBoardKeyConcepts = [
     {
-      "code": "Thematic Focus, Technology and Innovation (TEC)",
-      "theme": "Technology and Innovation",
-      "text": "Human adaptation and innovation have resulted in increased efficiency, comfort, and security, and technological advances have shaped human development and interactions with both intended and unintended consequences.",
-      "illustrativeExamples": []
-    },
-    {
       "code": "Unit 7: Learning Objective C",
       "theme": "Learning Objective",
       "text": "Explain how governments used a variety of methods to conduct war.",

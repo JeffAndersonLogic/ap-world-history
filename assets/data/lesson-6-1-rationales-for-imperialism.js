@@ -67,6 +67,12 @@ window.BEHISTORICAL_LESSON = {
 
   collegeBoardKeyConcepts: [
     {
+      code: "Unit 6: Learning Objective A",
+      theme: "Learning Objective",
+      text: "Explain how ideologies contributed to the development of imperialism from 1750 to 1900.",
+      illustrativeExamples: []
+    },
+    {
       code: "KC-5.2.III",
       theme: "Cultural Developments and Interactions",
       text: "A range of cultural, religious, and racial ideologies were used to justify imperialism, including Social Darwinism, nationalism, the concept of the civilizing mission, and the desire to religiously convert indigenous populations.",

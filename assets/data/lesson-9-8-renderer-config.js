@@ -6,12 +6,6 @@
   lesson.meta.feedbackToolUrl = 'https://student.magicschool.ai/s/login?joinCode=czwb9Q';
   lesson.collegeBoardKeyConcepts = [
     {
-      "code": "Thematic Focus, Governance (GOV)",
-      "theme": "Governance",
-      "text": "Governments obtain, retain, and exercise power in different ways, while internal and external factors shape state formation, expansion, and decline.",
-      "illustrativeExamples": []
-    },
-    {
       "code": "Unit 9: Learning Objective H",
       "theme": "Learning Objective",
       "text": "Explain how and why globalization changed international interactions among states.",

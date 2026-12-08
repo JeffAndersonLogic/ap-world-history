@@ -48,6 +48,12 @@ window.BEHISTORICAL_LESSON = {
   ],
   collegeBoardKeyConcepts: [
     {
+      code: 'Unit 6: Learning Objective C',
+      theme: 'Learning Objective',
+      text: 'Explain how and why internal and external factors have influenced the process of state building from 1750 to 1900.',
+      illustrativeExamples: []
+    },
+    {
       code: 'KC-5.3.III.D',
       theme: 'Governance',
       text: 'Increasing questions about political authority and growing nationalism contributed to anticolonial movements.',

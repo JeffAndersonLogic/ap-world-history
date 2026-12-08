@@ -48,6 +48,12 @@ window.BEHISTORICAL_LESSON = {
   ],
   collegeBoardKeyConcepts: [
     {
+      code: 'Unit 6: Learning Objective H',
+      theme: 'Learning Objective',
+      text: 'Explain how and why new patterns of migration affected society from 1750 to 1900.',
+      illustrativeExamples: []
+    },
+    {
       code: 'KC-5.4.III.A',
       theme: 'Social Interactions and Organization',
       text: 'Migrants tended to be male, leaving women to take on new roles in the home society that had been formerly occupied by men.',

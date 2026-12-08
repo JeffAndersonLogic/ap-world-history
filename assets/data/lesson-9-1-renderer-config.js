@@ -9,15 +9,9 @@
 
   lesson.collegeBoardKeyConcepts = [
     {
-      "code": "Thematic Focus, Technology and Innovation (TEC)",
-      "theme": "Technology and Innovation",
-      "text": "Human adaptation and innovation have resulted in increased efficiency, comfort, and security, and technological advances have shaped human development and interactions with both intended and unintended consequences.",
-      "illustrativeExamples": []
-    },
-    {
       "code": "Unit 9: Learning Objective A",
       "theme": "Learning Objective",
-      "text": "Explain how the development of new technologies changed the world from 1900 to the present.",
+      "text": "Explain how the development of new technologies changed the world from 1900 to present.",
       "illustrativeExamples": []
     },
     {

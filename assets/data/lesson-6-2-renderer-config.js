@@ -5,6 +5,12 @@
   lesson.meta.feedbackToolUrl = 'https://student.magicschool.ai/s/login?joinCode=czwb9Q';
   lesson.collegeBoardKeyConcepts = [
     {
+      "code": "Unit 6: Learning Objective B",
+      "theme": "Learning Objective",
+      "text": "Compare processes by which state power shifted in various parts of the world from 1750 to 1900.",
+      "illustrativeExamples": []
+    },
+    {
       "code": "KC-5.2.I.A",
       "theme": "Governance",
       "text": "Some states with existing colonies strengthened their control over those colonies and in some cases assumed direct control over colonies previously held by non-state entities.",

@@ -19,8 +19,7 @@ wins. The block came from the lesson they are actually sitting in.
 **Where this sits.** Unit 9: Globalization, c. 1900 to the present. How new technologies in communication, transportation, energy, agriculture, and medicine transformed the world — with both intended and unintended consequences
 
 **College Board key concepts.**
-- Thematic Focus, Technology and Innovation (TEC) (Technology and Innovation): Human adaptation and innovation have resulted in increased efficiency, comfort, and security, and technological advances have shaped human development and interactions with both intended and unintended consequences.
-- Unit 9: Learning Objective A (Learning Objective): Explain how the development of new technologies changed the world from 1900 to the present.
+- Unit 9: Learning Objective A (Learning Objective): Explain how the development of new technologies changed the world from 1900 to present.
 - KC-6.1.I.A (Technology and Innovation): New modes of communication—including radio communication, cellular communication, and the internet—as well as transportation, including air travel and shipping containers, reduced the problem of geographic distance.
 - KC-6.1.I.D (Technology and Innovation): Energy technologies, including the use of petroleum and nuclear power, raised productivity and increased the production of material goods.
 - KC-6.1.III.B (Technology and Innovation): More effective forms of birth control gave women greater control over fertility, transformed reproductive practices, and contributed to declining rates of fertility in much of the world.
@@ -42,7 +41,6 @@ Strong answer checklist: Open with a clear claim about how technology changed th
 **Where this sits.** Unit 9: Globalization, c. 1900 to the present. How environmental factors — sanitation, density, climate, and urbanization — shaped disease patterns and affected human populations from 1900 to the present
 
 **College Board key concepts.**
-- Thematic Focus, Humans and the Environment (ENV) (Humans and the Environment): The environment shapes human societies, and as populations grow and change, these populations in turn shape their environments.
 - Unit 9: Learning Objective B (Learning Objective): Explain how environmental factors affected human populations over time.
 - KC-6.1.III (Humans and the Environment): Diseases, as well as medical and scientific developments, had significant effects on populations around the world.
 - KC-6.1.III.A (Humans and the Environment): Diseases associated with poverty persisted while other diseases emerged as new epidemics and threats to human populations, in some cases leading to social disruption. These outbreaks spurred technological and medical advances. Some diseases occurred at higher incidence merely because of increased longevity. Illustrative examples: Malaria, Tuberculosis, Cholera, 1918 influenza pandemic, Ebola, HIV/AIDS, Heart disease, Alzheimer’s disease.
@@ -62,8 +60,7 @@ Strong answer checklist: Open with a clear claim about how environmental factors
 **Where this sits.** Unit 9: Globalization, c. 1900 to the present. How human activity degraded the environment, intensified resource competition, and sparked debates about the nature and causes of climate change
 
 **College Board key concepts.**
-- Thematic Focus, Humans and the Environment (ENV) (Humans and the Environment): The environment shapes human societies, and as populations grow and change, these populations in turn shape their environments.
-- Unit 9: Learning Objective C (Learning Objective): Explain the causes and effects of environmental changes in the period from 1900 to the present.
+- Unit 9: Learning Objective C (Learning Objective): Explain the causes and effects of environmental changes in the period from 1900 to present.
 - KC-6.1.II.A (Humans and the Environment): As human activity contributed to deforestation, desertification, a decline in air quality, and increased consumption of the world’s supply of fresh water, humans competed over these and other resources more intensely than ever before.
 - KC-6.1.II.B (Humans and the Environment): The release of greenhouse gases and pollutants into the atmosphere contributed to debates about the nature and causes of climate change.
 
@@ -82,7 +79,6 @@ Strong answer checklist: Open with a clear claim about how human activity caused
 **Where this sits.** Unit 9: Globalization, c. 1900 to the present. Explain the continuities and changes in the global economy from 1900 to present.
 
 **College Board key concepts.**
-- Thematic Focus, Economic Systems (ECN) (Economic Systems): As societies develop, they affect and are affected by the ways that they produce, exchange, and consume goods and services.
 - Unit 9: Learning Objective D (Learning Objective): Explain the continuities and changes in the global economy from 1900 to present.
 - KC-6.3.I.D (Economic Systems): In a trend accelerated by the end of the Cold War, many governments encouraged free-market economic policies and promoted economic liberalization in the late 20th century. Illustrative examples: The United States under Ronald Reagan, Britain under Margaret Thatcher, China under Deng Xiaoping, Chile under Augusto Pinochet.
 - KC-6.3.I.E (Economic Systems): In the late 20th century, revolutions in information and communications technology led to the growth of knowledge economies in some regions, while industrial production and manufacturing were increasingly situated in Asia and Latin America. Illustrative examples: Finland, Japan, U.S., Vietnam, Bangladesh, Mexico, Honduras.
@@ -103,7 +99,6 @@ Strong answer checklist: Defensible thesis Two explained examples Meaningful qua
 **Where this sits.** Unit 9: Globalization, c. 1900 to the present. Explain how social categories, roles, and practices have been maintained and challenged over time.
 
 **College Board key concepts.**
-- Thematic Focus, Social Interactions and Organization (SIO) (Social Interactions and Organization): The process by which societies group their members and the norms governing interactions among groups and individuals influence political, economic, and cultural institutions.
 - Unit 9: Learning Objective E (Learning Objective): Explain how social categories, roles, and practices have been maintained and challenged over time.
 - KC-6.3.III.i (Social Interactions and Organization): Rights-based discourses challenged old assumptions about race, class, gender, and religion. Illustrative examples: The U.N. Universal Declaration of Human Rights, especially as it sought to protect the rights of children, women, and refugees, Global feminism movements, Negritude movement, Liberation theology in Latin America.
 - KC-6.3.III.ii (Social Interactions and Organization): In much of the world, access to education as well as participation in new political and professional roles became more inclusive in terms of race, class, gender, and religion. Illustrative examples: The right to vote and/or to hold public office granted to women in the United States (1920), Brazil (1932), Turkey (1934), Japan (1945), India (1947), and Morocco (1963), The rising rate of female literacy and the increasing numbers of women in higher education, in most parts of the world, The U.S. Civil Rights Act of 1965, The end of apartheid, Caste reservation in India.
@@ -124,7 +119,6 @@ Strong answer checklist: Defensible thesis Two explained examples Meaningful qua
 **Where this sits.** Unit 9: Globalization, c. 1900 to the present. Explain how and why globalization changed culture over time.
 
 **College Board key concepts.**
-- Thematic Focus, Cultural Developments and Interactions (CDI) (Cultural Developments and Interactions): Ideas, beliefs, and religions shape how groups view themselves, and interactions among societies have political, social, and cultural implications.
 - Unit 9: Learning Objective F (Learning Objective): Explain how and why globalization changed culture over time.
 - KC-6.3.IV.i (Cultural Developments and Interactions): Political and social changes of the 20th century led to changes in the arts and in the second half of the century, popular and consumer culture became more global. Illustrative examples: Music: Reggae, Movies: Bollywood, Social media: Facebook, Twitter, Television: BBC, Sports: World Cup soccer, the Olympics.
 - KC-6.3.IV.ii (Cultural Developments and Interactions): Arts, entertainment, and popular culture increasingly reflected the influence of a globalized society.
@@ -145,7 +139,6 @@ Strong answer checklist: Defensible thesis Two explained examples Meaningful qua
 **Where this sits.** Unit 9: Globalization, c. 1900 to the present. Explain the various responses to increasing globalization from 1900 to present.
 
 **College Board key concepts.**
-- Thematic Focus, Cultural Developments and Interactions (CDI) (Cultural Developments and Interactions): Ideas, beliefs, and religions shape how groups view themselves, and interactions among societies have political, social, and cultural implications.
 - Unit 9: Learning Objective G (Learning Objective): Explain the various responses to increasing globalization from 1900 to present.
 - KC-6.3.IV.iv (Cultural Developments and Interactions): Responses to rising cultural and economic globalization took a variety of forms. Illustrative examples: Anti-IMF and anti-World Bank activism, Advent of locally developed social media (Weibo in China).
 
@@ -164,7 +157,6 @@ Strong answer checklist: Defensible thesis Two explained examples Meaningful qua
 **Where this sits.** Unit 9: Globalization, c. 1900 to the present. Explain how and why globalization changed international interactions among states.
 
 **College Board key concepts.**
-- Thematic Focus, Governance (GOV) (Governance): Governments obtain, retain, and exercise power in different ways, while internal and external factors shape state formation, expansion, and decline.
 - Unit 9: Learning Objective H (Learning Objective): Explain how and why globalization changed international interactions among states.
 - KC-6.3.II.A (Governance): New international organizations, including the United Nations, formed with the stated goal of maintaining world peace and facilitating international cooperation.
 
@@ -183,7 +175,6 @@ Strong answer checklist: Defensible thesis Two explained examples Meaningful qua
 **Where this sits.** Unit 9: Globalization, c. 1900 to the present. Explain the extent to which science and technology brought change in the period from 1900 to the present.
 
 **College Board key concepts.**
-- Thematic Focus, Unit 9 Synthesis (SYN) (Unit 9 Synthesis): Use Unit 9 evidence to evaluate change, continuity, significance, and complexity.
 - Unit 9: Learning Objective I (Learning Objective): Explain the extent to which science and technology brought change in the period from 1900 to the present.
 - KC-6.1 (Unit 9 Synthesis): Rapid advances in science and technology altered the understanding of the universe and the natural world and led to advances in communication, transportation, industry, agriculture, and medicine.
 - KC-6.1.I.A (Unit 9 Synthesis): New modes of communication—including radio communication, cellular communication, and the internet—as well as transportation, including air travel and shipping containers, reduced the problem of geographic distance.

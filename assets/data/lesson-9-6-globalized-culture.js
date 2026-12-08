@@ -48,12 +48,6 @@ window.BEHISTORICAL_LESSON = {
   ],
   collegeBoardKeyConcepts: [
     {
-      code: 'Thematic Focus, Cultural Developments and Interactions (CDI)',
-      theme: 'Cultural Developments and Interactions',
-      text: 'Ideas, beliefs, and religions shape how groups view themselves, and interactions among societies have political, social, and cultural implications.',
-      illustrativeExamples: []
-    },
-    {
       code: 'Unit 9: Learning Objective F',
       theme: 'Learning Objective',
       text: 'Explain how and why globalization changed culture over time.',

@@ -15,12 +15,6 @@
 
   lesson.collegeBoardKeyConcepts = [
     {
-      "code": "Thematic Focus, Cultural Developments and Interactions (CDI)",
-      "theme": "Cultural Developments and Interactions",
-      "text": "Cultural Developments and Interactions",
-      "illustrativeExamples": []
-    },
-    {
       "code": "Unit 8: Learning Objective I",
       "theme": "Learning Objective",
       "text": "Explain various reactions to existing power structures in the period after 1900.",

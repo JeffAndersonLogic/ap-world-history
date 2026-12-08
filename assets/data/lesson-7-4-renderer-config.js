@@ -12,12 +12,6 @@
 
   lesson.collegeBoardKeyConcepts = [
     {
-      "code": "Thematic Focus, Economic Systems (ECN)",
-      "theme": "Economic Systems",
-      "text": "As societies develop, they affect and are affected by the ways that they produce, exchange, and consume goods and services.",
-      "illustrativeExamples": []
-    },
-    {
       "code": "Unit 7: Learning Objective D",
       "theme": "Learning Objective",
       "text": "Explain how different governments responded to economic crisis after 1900.",

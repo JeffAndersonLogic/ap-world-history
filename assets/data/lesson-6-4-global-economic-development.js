@@ -48,6 +48,12 @@ window.BEHISTORICAL_LESSON = {
   ],
   collegeBoardKeyConcepts: [
     {
+      code: 'Unit 6: Learning Objective D',
+      theme: 'Learning Objective',
+      text: 'Explain how various environmental factors contributed to the development of the global economy from 1750 to 1900.',
+      illustrativeExamples: []
+    },
+    {
       code: 'KC-5.1.II.A',
       theme: 'Humans and the Environment',
       text: 'The need for raw materials for factories and increased food supplies for the growing population in urban centers led to the growth of export economies around the world that specialized in commercial extraction of natural resources and the production of food and industrial crops. The profits from these raw materials were used to purchase finished goods.',

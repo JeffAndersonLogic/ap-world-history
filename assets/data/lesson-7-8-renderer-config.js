@@ -17,12 +17,6 @@
 
   lesson.collegeBoardKeyConcepts = [
     {
-      "code": "Thematic Focus, Social Interactions and Organization (SIO)",
-      "theme": "Social Interactions and Organization",
-      "text": "The process by which societies group their members and the norms that govern the interactions between these groups and between individuals influence political, economic, and cultural institutions and organization.",
-      "illustrativeExamples": []
-    },
-    {
       "code": "Unit 7: Learning Objective H",
       "theme": "Learning Objective",
       "text": "Explain the various causes and consequences of mass atrocities in the period from 1900 to the present.",

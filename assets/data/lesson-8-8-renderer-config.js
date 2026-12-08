@@ -17,12 +17,6 @@
 
   lesson.collegeBoardKeyConcepts = [
     {
-      "code": "Thematic Focus, Governance (GOV)",
-      "theme": "Governance",
-      "text": "Governance",
-      "illustrativeExamples": []
-    },
-    {
       "code": "Unit 8: Learning Objective J",
       "theme": "Learning Objective",
       "text": "Explain the causes of the end of the Cold War.",

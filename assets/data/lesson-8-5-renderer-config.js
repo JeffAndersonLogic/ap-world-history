@@ -10,12 +10,6 @@
 
   lesson.collegeBoardKeyConcepts = [
     {
-      "code": "Thematic Focus, Governance (GOV)",
-      "theme": "Governance",
-      "text": "Governance",
-      "illustrativeExamples": []
-    },
-    {
       "code": "Unit 8: Learning Objective F",
       "theme": "Learning Objective",
       "text": "Compare the processes by which various peoples pursued independence after 1900.",

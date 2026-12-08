@@ -34,7 +34,7 @@
     {
       "code": "KC-6.2.II",
       "theme": "Historical Developments",
-      "text": "Hopes for greater self-government were largely unfulfilled following World War I; however, in the years following World War II, increasing anti-imperialist sentiment contributed to the dissolution of empires and the restructuring of states.",
+      "text": "Hopes for greater self-government were largely unfulfilled following the World War I; however, in the years following the World War II, increasing anti-imperialist sentiment contributed to the dissolution of empires and the restructuring of states.",
       "illustrativeExamples": []
     },
     {
