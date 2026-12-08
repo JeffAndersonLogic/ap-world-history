@@ -149,7 +149,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "Chance",
-            "text": "Britain is an ocean away, and since 1763 no French army next door to fear."
+            "text": "Britain is an ocean away, and since 1763 no French army is next door."
           },
           {
             "label": "Created",
@@ -872,7 +872,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "tag": "Serbia and others",
-            "text": "Serbia wins self-rule; Serbia, Montenegro and Romania recognized as independent in 1878."
+            "text": "Serbia wins self-rule; after Russia beats the Ottomans, Serbia, Montenegro and Romania win independence, 1878."
           },
           {
             "tag": "Ottomanism",

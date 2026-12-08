@@ -107,15 +107,15 @@ module.exports = {
         {
           heading: 'A governor who wanted power of his own',
           blocks: [
-            { p: `In <span class="num">1798</span> a French army under Napoleon invaded Egypt and easily defeated its rulers, the Mamluks, a class of soldier-lords. The French left in <span class="num">1801</span>. Among the Ottoman troops sent to take Egypt back was Muhammad Ali, an officer from an Albanian family. In <span class="num">1805</span> the Ottomans named him governor of Egypt, and by <span class="num">1811</span>, after his men killed the Mamluk leaders in the Cairo Citadel, he ruled alone.` },
+            { p: `In <span class="num">1798</span> a French army under Napoleon invaded Egypt and easily defeated its rulers, the Mamluks, a class of soldier-lords. In <span class="num">1801</span> the French army in Egypt surrendered to British and Ottoman forces. Among the Ottoman troops sent to take Egypt back was Muhammad Ali, an officer from an Albanian family. In <span class="num">1805</span> the Ottomans named him governor of Egypt, and by <span class="num">1811</span>, after his men killed the Mamluk leaders in the Cairo Citadel, he ruled alone.` },
             { p: `Egypt was a province of the Ottoman Empire, and Muhammad Ali was the sultan's governor. Napoleon's victory had shown what a modern European army could do. Muhammad Ali wanted Egypt strong enough that he, and his family after him, could hold it, even against the sultan. Strength meant an army, and an army needed guns, uniforms and ships.` }
           ]
         },
         {
           heading: 'Crops paid for factories',
           blocks: [
-            { p: `His government took control of Egypt's farming. It told peasants what crops to plant, bought the crops at low prices, and sold them abroad at higher ones. When there is only one allowed buyer or seller, that is a <span class="kt">monopoly</span>. From <span class="num">1820</span> a new crop, long-staple cotton, earned a great deal of money.` },
-            { p: `With the money from its crop monopolies, first on grain and other crops and from the 1820s above all on cotton, the government built factories from the late 1810s: cotton mills, and works for weapons, sugar and other goods. It bought machines in Europe and hired European experts to run them. By the early 1830s about 30 cotton mills employed about 30,000 workers, many of them making cloth and uniforms for the army. To protect the mills, Muhammad Ali kept cheap British cloth out of Egypt.` },
+            { p: `His government took control of Egypt's farming. It told peasants what crops to plant, bought the crops at low prices, and sold them abroad at higher ones. When there is only one allowed buyer or seller, that is a <span class="kt">monopoly</span>. From <span class="num">1821</span> peasants grew a new crop for sale, long-staple cotton. Within a few years it was Egypt's main export, and it earned a great deal of money.` },
+            { p: `With the money from its crop monopolies, first on grain and other crops and from the 1820s above all on cotton, the government built factories from the late 1810s: cotton mills, and works for weapons, sugar and other goods. It bought machines in Europe and hired European experts to run them. By the early 1830s about 30 cotton mills employed about 30,000 workers, many of them making cloth and uniforms for the army. He controlled Egypt's trade, so he could limit how much cheap British cloth came in, to protect the mills.` },
             { note: {
               kind: 'howknow',
               label: 'How we know: the mills and their workers',
@@ -201,13 +201,13 @@ module.exports = {
         {
           heading: 'A new government',
           blocks: [
-            { p: `Some samurai blamed the shogun, the military ruler who governed Japan in the emperor's name, for giving in. In <span class="num">1868</span> a group of young samurai overthrew him and governed in the name of the fifteen-year-old emperor, Meiji. This is the <span class="kt">Meiji Restoration</span>. In April 1868 the new government issued the Charter Oath, which promised: "Knowledge shall be sought throughout the world so as to strengthen the foundations of imperial rule." The government's slogan was "Rich country, strong army."` }
+            { p: `Some samurai blamed the shogun, the military ruler who governed Japan in the emperor's name, for giving in. Late in <span class="num">1867</span> the last shogun handed his powers back to the emperor. Early in <span class="num">1868</span> a group of young samurai took control of the court and governed in the name of the fifteen-year-old emperor, Meiji. This is the <span class="kt">Meiji Restoration</span>. In April 1868 the new government issued the Charter Oath, which promised: "Knowledge shall be sought throughout the world so as to strengthen the foundations of imperial rule." By <span class="num">1869</span> it had won a civil war against the shogun's supporters. The government's slogan was "Rich country, strong army."` }
           ]
         },
         {
           heading: 'Reform first',
           blocks: [
-            { p: `The Meiji leaders changed Japan itself. In <span class="num">1871</span> they abolished the domains of the old lords and made one central state. The samurai lost their privileges, and men of every class were drafted into a national army. A national school system began in <span class="num">1872</span>. A new land tax, paid in money instead of rice, gave the government money to spend. From 1871 to 1873 a group of leaders, the Iwakura Mission, toured the United States and Europe to study how they worked.` }
+            { p: `The Meiji leaders changed Japan itself. In <span class="num">1871</span> they abolished the domains of the old lords and made one central state. A national school system began in <span class="num">1872</span>. A conscription law of <span class="num">1873</span> drafted men of every class into a national army, though it excused many men. The samurai lost their privileges step by step. In <span class="num">1876</span> they lost the right to wear swords in public. A new land tax, paid in money instead of rice, gave the government money to spend. From 1871 to 1873 a group of leaders, the Iwakura Mission, toured the United States and Europe to study how they worked.` }
           ]
         }
       ],
@@ -279,7 +279,7 @@ module.exports = {
       {
         category: 'Causation',
         title: 'Egypt\'s chain',
-        body: `Evidence to sort: Napoleon's invasion (1798); Muhammad Ali governor (1805), ruling alone by 1811, aiming to hold Egypt for his family; the cotton monopoly and long-staple cotton (1820); about 30 state cotton mills and 30,000 drafted workers by the early 1830s; conscription from 1822, an army of about 130,000; Syria invaded (1831); driven out (1840); the army cut to 18,000 and the 1838 treaty accepted (1841); almost no coal; most mills failed within about a decade.`
+        body: `Evidence to sort: Napoleon's invasion (1798); Muhammad Ali governor (1805), ruling alone by 1811, aiming to hold Egypt for his family; the cotton monopoly and long-staple cotton, grown for sale from 1821; about 30 state cotton mills and 30,000 drafted workers by the early 1830s; conscription from 1822, an army of about 130,000; Syria invaded (1831); driven out (1840); the army cut to 18,000 and the 1838 treaty accepted (1841); almost no coal; most mills failed within about a decade.`
       },
       {
         category: 'Causation',

@@ -588,7 +588,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "<strong>The chance.</strong> Britain was an ocean away, and its victory in 1763 had pushed France out of North America, so the colonists no longer needed British soldiers to protect them from a French army next door. Once the fighting began in 1775, France joined the war on the American side in 1778, which helped the colonists win."
+            "html": "<strong>The chance.</strong> Britain was an ocean away. Its victory in 1763 took Canada and the land east of the Mississippi River from France. With no French army next door, many colonists felt they needed British soldiers less. Native American peoples did fight the British that same year, in Pontiac's War. Once the fighting began in 1775, France joined the war on the American side in 1778, which helped the colonists win."
           },
           {
             "type": "p",
@@ -646,11 +646,11 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "Then Napoleon tried to turn back the clock. In 1802 he brought slavery back in other French colonies, such as Guadeloupe, and sent an army to retake Saint-Domingue. Toussaint was captured and died in a French prison in 1803. His officer Jean-Jacques Dessalines fought on, and yellow fever and the war destroyed the French army."
+            "html": "Then Napoleon tried to turn back the clock. Late in 1801 he sent an army to retake Saint-Domingue. It landed in February 1802. In May 1802 a French law kept slavery in colonies where it had never ended, such as Martinique. In July 1802 Napoleon brought slavery back in Guadeloupe. Toussaint was captured and died in a French prison in 1803. His officer Jean-Jacques Dessalines had given in to the French in the spring of 1802. In October 1802 he turned against them, because it looked as if France would bring back slavery in Saint-Domingue too. Yellow fever and the war destroyed the French army."
           },
           {
             "type": "p",
-            "html": "<strong>What it created.</strong> On 1 January 1804 Dessalines declared independence and gave the country its old Taíno name, Haiti. It was the second independent country in the Americas, and the first founded by people who had freed themselves from slavery. Its effects reached far. In April 1803, with his army in Saint-Domingue dying of yellow fever and a new war with Britain coming, Napoleon sold Louisiana to the United States. Countries that allowed slavery feared Haiti; the United States did not recognize it until 1862, and in 1825 France demanded 150 million francs, later cut to 90 million, as the price of recognizing Haiti's independence."
+            "html": "<strong>What it created.</strong> On 1 January 1804 Dessalines declared independence and gave the country its old Taíno name, Haiti. It was the second independent country in the Americas, and the first founded by people who had freed themselves from slavery. Its effects reached far. In April 1803 Napoleon sold Louisiana to the United States. His army in Saint-Domingue was dying of yellow fever. A new war with Britain was coming, and he needed money. These troubles helped push him to sell. Countries that allowed slavery feared Haiti; the United States did not recognize it until 1862, and in 1825 France demanded 150 million francs, later cut to 90 million, as the price of recognizing Haiti's independence."
           }
         ],
         "callout": {
@@ -669,7 +669,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "<strong>The chance.</strong> Here is another link in the chain. In 1808 Napoleon invaded Spain and forced its king from the throne. Spanish America suddenly had no king to obey. In 1810 creole leaders formed governments of their own in Caracas and Buenos Aires, and in Mexico a priest, Miguel Hidalgo, called on Native and mestizo villagers to rise up."
+            "html": "<strong>The chance.</strong> Here is another link in the chain. In 1808 Napoleon invaded Spain and forced its king from the throne. Spanish America suddenly had no king to obey. In 1810 creole leaders formed governments of their own in Caracas and Buenos Aires, and in Mexico a priest, Miguel Hidalgo, called on Native and mestizo villagers to rise up. Hidalgo was defeated and executed in 1811. Mexico won its independence in 1821, led by conservative creoles under Agustín de Iturbide."
           },
           {
             "type": "p",
@@ -715,11 +715,11 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "Through the 1800s, people who saw themselves as one nation wanted one state, with borders to match. Sometimes that meant <span class=\"kt\">unification</span>: joining many small states into one. Italy was split into several states. Italian nationalists, among them the statesman Count Cavour and the soldier Giuseppe Garibaldi, joined most of it into one kingdom in 1861, and added Rome in 1870. Germany was split into more than thirty states. In 1848, German liberals met in Frankfurt to unite Germany with an elected parliament and a constitution, and failed. Then Otto von Bismarck, the chief minister of Prussia, told Prussia's lawmakers in 1862 that the great questions of the time are not decided \"by speeches and majority resolutions,\" which had been \"the big mistake of 1848 and 1849,\" but \"by iron and blood.\" After three wars, the German Empire was proclaimed on 18 January 1871, in the Hall of Mirrors at Versailles, the palace Louis XIV built."
+            "html": "Through the 1800s, people who saw themselves as one nation wanted one state, with borders to match. Sometimes that meant <span class=\"kt\">unification</span>: joining many small states into one. Italy was split into several states. Italian nationalists, among them the statesman Count Cavour and the soldier Giuseppe Garibaldi, joined most of it into one kingdom in 1861. Venetia was added in 1866, and Rome in 1870. Germany was split into more than thirty states. In 1848, German liberals met in Frankfurt to unite Germany with an elected parliament and a constitution, and failed. Then Otto von Bismarck, the chief minister of Prussia, told Prussia's lawmakers in 1862 that the great questions of the time are not decided \"by speeches and majority resolutions,\" which had been \"the big mistake of 1848 and 1849,\" but \"by iron and blood.\" After three wars, the German Empire was proclaimed on 18 January 1871, in the Hall of Mirrors at Versailles, the palace Louis XIV built."
           },
           {
             "type": "p",
-            "html": "Sometimes nationalism pulled peoples away from an empire. The Ottoman Empire ruled many peoples in the Balkans, in southeastern Europe. Serbs rebelled and won the right to rule themselves. Greeks rose up in 1821, and in 1830 Britain, France, and Russia declared Greece an independent state, to be ruled by a king. Other Balkan peoples followed, and in 1878 Serbia, Montenegro, and Romania were recognized as independent."
+            "html": "Sometimes nationalism pulled peoples away from an empire. The Ottoman Empire ruled many peoples in the Balkans, in southeastern Europe. Serbs rebelled and won the right to rule themselves. Greeks rose up in 1821, and in 1830 Britain, France, and Russia declared Greece an independent state, to be ruled by a king. Other Balkan peoples wanted their own states too, and a war gave them the chance. In 1877 Russia went to war with the Ottoman Empire and won. In 1878 Europe's great powers met at the Congress of Berlin and recognized Serbia, Montenegro, and Romania as independent."
           },
           {
             "type": "p",
@@ -1184,7 +1184,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "In India, hand weaving shrank, but it did not die. Weavers kept working cloth on <span class=\"kt\">handloom</span>s, looms worked by hand and foot, and many switched to cheaper machine-spun thread so they could keep weaving. In 1908, in just one province of northern India, about a million people still lived from handloom weaving. In China, farm families kept weaving cloth at home, more and more of it from cheaper machine-made thread. In the Ottoman Empire, the number of handlooms in the Syrian cities of Aleppo and Damascus held steady from 1860 to 1914."
+            "html": "In India, hand weaving shrank, but it did not die. Weavers kept working cloth on <span class=\"kt\">handloom</span>s, looms worked by hand and foot, and many switched to cheaper machine-spun thread so they could keep weaving. In 1908, in just one province of northern India, about a million people still lived from handloom weaving. In China, farm families kept weaving cloth at home, more and more of it from cheaper machine-made thread. In the Ottoman Empire, the Syrian city of Aleppo had about 40,000 handlooms in the 1700s and only about 5,000 from 1838 to 1850. After that steep fall, the number of handlooms in Aleppo and Damascus held steady from 1860 to 1914."
           },
           {
             "type": "p",
@@ -1420,7 +1420,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "<strong>Steamships.</strong> Under sail, emigrants from Norway took about 53 days on average for the whole trip to America. By steamship, the Atlantic crossing from England took about 12 days in the 1860s, and the fastest ships of the 1870s crossed in about 7 or 8 days. The Suez Canal, opened in Egypt in 1869, was of little use to sailing ships, because the winds of the Red Sea were hard to sail against, so it mostly served steamships. Steamboats also pushed up rivers into the interior of continents. In 1854 the steamer Pleiad went far up the Niger and Benue rivers in West Africa, and none of its crew died, because they took quinine, a medicine against malaria. What European empires did with this reach is Unit 6."
+            "html": "<strong>Steamships.</strong> Under sail, emigrants from Norway took about 53 days on average for the whole trip to America. By steamship, the Atlantic crossing from England took about two weeks in the 1860s, and the fastest ships of the 1870s crossed in about 7 or 8 days. The Suez Canal, opened in Egypt in 1869, was of little use to sailing ships, because the winds of the Red Sea were hard to sail against, so it mostly served steamships. Steamboats also pushed up rivers into the interior of continents. In 1854 the steamer Pleiad went far up the Niger and Benue rivers in West Africa, and none of its crew died, because they took quinine, a medicine against malaria. What European empires did with this reach is Unit 6."
           },
           {
             "type": "p",
@@ -1563,7 +1563,7 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "In 1798 a French army under Napoleon invaded Egypt and easily defeated its rulers, the Mamluks, a class of soldier-lords. The French left in 1801. Among the Ottoman troops sent to take Egypt back was Muhammad Ali, an officer from an Albanian family. In 1805 the Ottomans named him governor of Egypt, and by 1811 he had destroyed his rivals and ruled alone."
+            "html": "In 1798 a French army under Napoleon invaded Egypt and easily defeated its rulers, the Mamluks, a class of soldier-lords. In 1801 the French army in Egypt surrendered to British and Ottoman forces. Among the Ottoman troops sent to take Egypt back was Muhammad Ali, an officer from an Albanian family. In 1805 the Ottomans named him governor of Egypt, and by 1811 he had destroyed his rivals and ruled alone."
           },
           {
             "type": "p",
@@ -1571,11 +1571,11 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "So his government took control of Egypt's farming. It told peasants what to grow, bought their crops at low prices, and sold them abroad at higher ones. When only one buyer or seller is allowed, that is a <span class=\"kt\">monopoly</span>. From 1820 a new crop, long-staple cotton (cotton with long fibers, which makes strong, fine thread), earned a great deal of money."
+            "html": "So his government took control of Egypt's farming. It told peasants what to grow, bought their crops at low prices, and sold them abroad at higher ones. When only one buyer or seller is allowed, that is a <span class=\"kt\">monopoly</span>. From 1821 peasants grew a new crop for sale: long-staple cotton. Its long fibers make strong, fine thread. Within a few years it was Egypt's main export, and it earned a great deal of money."
           },
           {
             "type": "p",
-            "html": "With the money from its crop monopolies, first on grain and other crops and from the 1820s above all on cotton, the government built factories from the late 1810s: cotton mills, and works for weapons, sugar, and other goods, with machines bought in Europe and European experts to run them. By the early 1830s about 30 cotton mills employed about 30,000 workers, many of them making cloth and uniforms for the army. The workers did not choose these jobs. They were drafted, the way Egyptian peasants had long been made to dig canals. From 1822 peasants were drafted into the army, too. Forcing people to serve is called <span class=\"kt\">conscription</span>, and by the early 1830s the army had about 130,000 soldiers. In the 1820s he also sent Egyptian students to Europe to learn its sciences. To protect the new mills, Muhammad Ali kept cheap British cloth out of Egypt."
+            "html": "With the money from its crop monopolies, first on grain and other crops and from the 1820s above all on cotton, the government built factories from the late 1810s: cotton mills, and works for weapons, sugar, and other goods, with machines bought in Europe and European experts to run them. By the early 1830s about 30 cotton mills employed about 30,000 workers, many of them making cloth and uniforms for the army. The workers did not choose these jobs. They were drafted, the way Egyptian peasants had long been made to dig canals. From 1822 peasants were drafted into the army, too. Forcing people to serve is called <span class=\"kt\">conscription</span>, and by the early 1830s the army had about 130,000 soldiers. In the 1820s he also sent Egyptian students to Europe to learn its sciences. He controlled Egypt's trade, so he could limit how much cheap British cloth came in, to protect the new mills."
           }
         ],
         "callout": {
@@ -1621,11 +1621,11 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "In 1868 a group of young samurai overthrew the shogun and governed in the name of the fifteen-year-old emperor, Meiji. This is the <span class=\"kt\">Meiji Restoration</span>. In April 1868 the new government made a promise, the Charter Oath: \"Knowledge shall be sought throughout the world so as to strengthen the foundations of imperial rule.\" The government\'s slogan was \"Rich country, strong army.\""
+            "html": "Late in 1867 the last shogun handed his powers back to the emperor. Early in 1868 a group of young samurai took control of the court and governed in the name of the fifteen-year-old emperor, Meiji. This is the <span class=\"kt\">Meiji Restoration</span>. In April 1868 the new government made a promise, the Charter Oath: \"Knowledge shall be sought throughout the world so as to strengthen the foundations of imperial rule.\" By 1869 it had won a civil war against the shogun's supporters. The government\'s slogan was \"Rich country, strong army.\""
           },
           {
             "type": "p",
-            "html": "The Meiji leaders changed Japan itself first. In 1871 they abolished the lands of the old lords and made one central state. The samurai lost their special rights, and men of every class were drafted into a national army. A national school system began in 1872. A new land tax, paid in money instead of rice, gave the government money to spend. From 1871 to 1873 a group of leaders, the Iwakura Mission, toured the United States and Europe to study how they worked."
+            "html": "The Meiji leaders changed Japan itself first. In 1871 they abolished the lands of the old lords and made one central state. A national school system began in 1872. A law of 1873 drafted men of every class into a national army, though it excused many men. The samurai lost their special rights step by step. In 1876 they lost the right to wear swords in public. A new land tax, paid in money instead of rice, gave the government money to spend. From 1871 to 1873 a group of leaders, the Iwakura Mission, toured the United States and Europe to study how they worked."
           }
         ],
         "callout": {
@@ -1884,7 +1884,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "<strong>Soap and margarine.</strong> In England, William Lever began selling Sunlight Soap in 1884, made with oils from tropical plants such as coconut and palm kernels. By 1886 he had registered the Sunlight name in the United States, and from 1888 he built a factory town for his workers, Port Sunlight. To pay for growth, in 1890 the business became a limited company, Lever Brothers, Limited, and from 1894 it sold shares to the public. Across the North Sea, in the Netherlands, the Jurgens and Van den Bergh families turned butter trading into margarine factories and sold to England."
+            "html": "<strong>Soap and margarine.</strong> In England, William Lever began selling Sunlight Soap in 1884, made with oils from tropical plants such as coconut and palm kernels. In 1886 he applied to register the Sunlight name as a trademark in the United States. It was registered in 1887. From 1888 he built a factory town for his workers, Port Sunlight. To pay for growth, in 1890 the business became a limited company, Lever Brothers, Limited, and from 1894 it sold shares to the public. Across the North Sea, in the Netherlands, the Jurgens and Van den Bergh families turned butter trading into margarine factories and sold to England."
           },
           {
             "type": "p",
@@ -2054,7 +2054,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "Later in the century, workers built political parties. In Germany, two workers' parties united in 1875. The government banned socialist meetings and newspapers from 1878 to 1890, but the party survived. In February 1890, while it was still banned, it won more votes than any other party; that autumn the ban ended and it renamed itself the Social Democratic Party. In Britain, unions and socialists set up a committee in 1900 to elect working men to Parliament; in 1906 it became the Labour Party. In the United States, the American Federation of Labor, founded in 1886, organized skilled workers for better wages and hours."
+            "html": "Later in the century, workers built political parties. In Germany, two workers' parties united in 1875. From 1878 to 1890 a law banned socialist groups, meetings, and newspapers, but the party survived. The law did not ban socialist candidates. In February 1890 they won more votes than any other party, about 20 percent. That autumn the law ended, and the party renamed itself the Social Democratic Party. In Britain, unions and socialists set up a committee in 1900 to elect working men to Parliament; in 1906 it became the Labour Party. In the United States, the American Federation of Labor, founded in 1886, organized skilled workers for better wages and hours."
           },
           {
             "type": "p",
@@ -2135,7 +2135,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "In 1839 the government announced a program of reforms called the <span class=\"kt\">Tanzimat</span>, Turkish for \"reorganization.\" It promised all subjects safety for their lives, honor and property, fair taxes and a regular system of military service. A decree in 1856 promised equal treatment to Christians and Jews as well as Muslims. In the 1830s, before the Tanzimat, Sultan Mahmud II's government had opened a state fez factory in Istanbul; around 1850 it got steam engines and machines from Britain and Belgium, and from 1855 the state built telegraph lines. Many Muslims resented the 1856 promise of equality, because it ended their place as the empire's ruling community. In 1876 the empire got a constitution and an elected parliament. Two years later the new sultan, Abdulhamid II, shut the parliament down."
+            "html": "In 1839 the government announced a program of reforms called the <span class=\"kt\">Tanzimat</span>, Turkish for \"reorganization.\" It promised all subjects safety for their lives, honor and property, fair taxes and a regular system of military service. A decree in 1856 promised equal treatment to Christians and Jews as well as Muslims. In the 1830s, before the Tanzimat, Sultan Mahmud II's government had opened a state fez factory in Istanbul. From 1843 it got steam engines and machines from Britain, France and Belgium, and from 1855 the state built telegraph lines. Many Muslims resented the 1856 promise of equality, because it ended their place as the empire's ruling community. In 1876 the empire got a constitution and an elected parliament. Two years later the new sultan, Abdulhamid II, shut the parliament down."
           }
         ],
         "callout": {

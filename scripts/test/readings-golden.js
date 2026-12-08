@@ -166,7 +166,24 @@ const approvedUnit3Rewrite = !fromDisk && fs.existsSync(unit3SourcePath)
 // says many Christians and Jews also took cases to the Islamic court (4.7 ledger,
 // row narrowed). The fingerprint moved from 5080ceb... and only that 4.7 sentence
 // changed.
-const APPROVED_UNIT4_REWRITE_BLOB = 'cfc26f66d0ccf4e4a559e04573aa23ab0943f6e9';
+// 2026-11-22: one 4.7 correction, raised by the Unit 4 by Region review (pass 1,
+// reviewer B, finding B7; docs/UNIT-4-BY-REGION-CLAIM-LEDGER.md). The casta paragraph
+// put birthplace inside the casta ranking. Casta ranked ancestry; the crown's
+// appointments, separately, favored men born in Spain. The only phrases that changed:
+// "Among people counted as Spanish, birthplace mattered too. At the top were
+// peninsulares" now reads "People of Spanish ancestry were at the top. Among them,
+// birthplace mattered too, because the king gave the highest offices to peninsulares",
+// and "Next came creoles" now reads "Creoles were". The fingerprint moved from
+// cfc26f6... and only that 4.7 paragraph changed.
+// 2026-11-23: one 4.7 correction, raised by the Unit 4 by Region review (pass 3, reviewer R,
+// finding R2; docs/UNIT-4-BY-REGION-CLAIM-LEDGER.md). "He needed their armies and their
+// loyalty, and he got them" was too tidy: Mewar never submitted to Akbar (Haldighati, 1576)
+// and made peace with the Mughals only in 1615, under Jahangir. The only phrases that changed:
+// "and he got them" now reads "and he won much of both", followed by two new sentences, "Not
+// every Rajput king joined him. Mewar fought on, and it made peace with the Mughals only in
+// 1615, ten years after Akbar died." The fingerprint moved from a3a1a99... and only that 4.7
+// paragraph changed.
+const APPROVED_UNIT4_REWRITE_BLOB = '079d41a55f1b2efae5b69172127d1f65a2e9cae3';
 const unit4SourcePath = path.join(ROOT, 'scripts', 'lib', 'reading-content', 'unit-4.js');
 const approvedUnit4Rewrite = !fromDisk && fs.existsSync(unit4SourcePath)
   && gitBlobSha(fs.readFileSync(unit4SourcePath, 'utf8')) === APPROVED_UNIT4_REWRITE_BLOB;
@@ -272,6 +289,71 @@ const approvedUnit4Rewrite = !fromDisk && fs.existsSync(unit4SourcePath)
 // energy sentence matches coal's "about half" by 1900, the crossing times say they count
 // every emigrant ship, the 1846 to 1940 span says it runs past the unit, and China's share is
 // of manufactured goods. Against the provisional blob 39898dd5 only the 5.10 entry changed.
+// 2026-11-22: corrections raised by the Unit 5 by Region review (pass 1 and the 2026-11-21
+// pass; docs/UNIT-5-BY-REGION-CLAIM-LEDGER.md), each fixed on every surface that carried it.
+// The only phrases that changed: in 5.1, "What they questioned was not faith itself, but
+// religion used as a power of government" (C2, an overcorrection) now says deists rejected
+// miracles and revelation, a few writers such as d'Holbach argued there is no God, and above
+// all they attacked the church's power over government and law; in 5.2, Hidalgo's call to rise
+// gains two sentences, his defeat and execution in 1811 and independence in 1821 under
+// conservative creoles led by Iturbide; in 5.6, "kept cheap British cloth out of Egypt" (E2)
+// now says he controlled Egypt's trade and could limit how much came in, "In 1868 ... overthrew
+// the shogun" now separates the shogun's handing back of power late in 1867 from the young
+// samurai taking the court early in 1868 and adds the civil war won by 1869, and the 1871
+// sentence no longer folds in the 1873 conscription law (with its exemptions) or the 1876 loss
+// of the right to wear swords; in 5.8, "while it was still banned, it won more votes" now says
+// the law banned socialist groups, meetings and newspapers but not candidates, and socialist
+// candidates won the most votes, about 20 percent. Against the blob fe67539a only those
+// sentences in 5.1, 5.2, 5.6 and 5.8 changed; every other Unit 5 reading is byte-for-byte
+// unchanged.
+// 2026-11-22, Unit 5 by Region review pass 2 (docs/UNIT-5-BY-REGION-CLAIM-LEDGER.md, M1 and M2,
+// carried to the topics): in 5.4, "the number of handlooms in ... Aleppo and Damascus held steady
+// from 1860 to 1914" now first gives Aleppo's steep fall (about 40,000 handlooms in the 1700s,
+// about 5,000 from 1838 to 1850; Pamuk and Williamson 2009, citing Issawi); in 5.5, the 1860s
+// steamship crossing from England is "about two weeks", not "about 12 days" (Hatton 2023, Table
+// 2: steamship averages of 14 to 16 days). Against the blob 51676d1a only those two sentences
+// changed.
+// 2026-11-23, Unit 5 by Region review pass 3 (docs/UNIT-5-BY-REGION-CLAIM-LEDGER.md, V1, V4,
+// W1, W3 and W5, carried to the topics). The only sentences that changed: in 5.2, "In 1802 he
+// brought slavery back in other French colonies, such as Guadeloupe, and sent an army to retake
+// Saint-Domingue" (V4, the order reversed) now reads "Late in 1801 he sent an army to retake
+// Saint-Domingue. It landed in February 1802. In May 1802 a French law kept slavery in colonies
+// where it had never ended, such as Martinique. In July 1802 Napoleon brought slavery back in
+// Guadeloupe", and "His officer Jean-Jacques Dessalines fought on, and yellow fever and the war
+// destroyed the French army" (V1) now reads "His officer Jean-Jacques Dessalines had given in to
+// the French in the spring of 1802. In October 1802 he turned against them, because it looked as
+// if France would bring back slavery in Saint-Domingue too. Yellow fever and the war destroyed
+// the French army"; in 5.2, "Other Balkan peoples followed, and in 1878 Serbia, Montenegro, and
+// Romania were recognized as independent" (W1, no cause) now reads "Other Balkan peoples wanted
+// their own states too, and a war gave them the chance. In 1877 Russia went to war with the
+// Ottoman Empire and won. In 1878 Europe's great powers met at the Congress of Berlin and
+// recognized Serbia, Montenegro, and Romania as independent"; in 5.6, "The French left in 1801"
+// (W3) now reads "In 1801 the French army in Egypt surrendered to British and Ottoman forces";
+// in 5.8, "; around 1850 it got steam engines and machines from Britain and Belgium" (W5) now
+// reads ". From 1843 it got steam engines and machines from Britain, France and Belgium".
+// Against the blob 8863cbc4 only those sentences in 5.2, 5.6 and 5.8 changed; every other
+// Unit 5 reading is byte-for-byte unchanged.
+// 2026-11-23, Unit 5 by Region review pass 4 (docs/UNIT-5-BY-REGION-CLAIM-LEDGER.md, AE1, AE3,
+// AD3, AD4, AG3 and AG4, carried to the topics). The only sentences that changed: in 5.2, "joined
+// most of it into one kingdom in 1861, and added Rome in 1870" (AE3) now reads "joined most of it
+// into one kingdom in 1861. Venetia was added in 1866, and Rome in 1870"; in 5.2, "Britain was an
+// ocean away, and its victory in 1763 had pushed France out of North America, so the colonists no
+// longer needed British soldiers to protect them from a French army next door" (AD4, AG3) now reads
+// "Britain was an ocean away. Its victory in 1763 took Canada and the land east of the Mississippi
+// River from France. With no French army next door, many colonists felt they needed British
+// soldiers less. Native American peoples did fight the British that same year, in Pontiac's War";
+// in 5.2, "In April 1803, with his army in Saint-Domingue dying of yellow fever and a new war with
+// Britain coming, Napoleon sold Louisiana to the United States" (AG4) now reads "In April 1803
+// Napoleon sold Louisiana to the United States. His army in Saint-Domingue was dying of yellow
+// fever. A new war with Britain was coming, and he needed money. These troubles helped push him to
+// sell"; in 5.6, "From 1820 a new crop, long-staple cotton (cotton with long fibers, which makes
+// strong, fine thread), earned a great deal of money" (AE1) now reads "From 1821 peasants grew a
+// new crop for sale: long-staple cotton. Its long fibers make strong, fine thread. Within a few
+// years it was Egypt's main export, and it earned a great deal of money"; in 5.7, "By 1886 he had
+// registered the Sunlight name in the United States, and from 1888" (AD3) now reads "In 1886 he
+// applied to register the Sunlight name as a trademark in the United States. It was registered in
+// 1887. From 1888". Against the blob 2907e42b only those sentences in 5.2, 5.6 and 5.7 changed;
+// every other Unit 5 reading is byte-for-byte unchanged.
 // 2026-11-24: Topic 5.1 alone, carried from claude/ebook-regional-reading-status-n1uc9j so
 // 5.1 can be taught on 2026-11-30 without the rest of that branch (Jeff: "only finish up 5.1").
 // Correction C2 of the Unit 5 by Region review (pass 1, reviewer C;
@@ -297,7 +379,10 @@ const approvedUnit4Rewrite = !fromDisk && fs.existsSync(unit4SourcePath)
 // now reads "Cheap coal helped Manchester grow. Later, once steam engines drove the machines, it
 // made the town an even better place to build mills" (docs/TOPIC-5-3-CLAIM-LEDGER.md, "Decisions
 // on the 2026-12-03 audit"). Against the blob 587255eb only that 5.3 sentence changed.
-const APPROVED_UNIT5_REWRITE_BLOB = '345145cb740172ed14849e206b6ab649eae807f7';
+// 2026-12-08: main merged into claude/ebook-regional-reading-status-n1uc9j. The pin is now the
+// merge of both sides above: the branch's 5.2, 5.4, 5.5, 5.6, 5.7 and 5.8 fixes plus main's 5.1
+// audit and 5.3 audit sentences. No sentence was written for the merge itself.
+const APPROVED_UNIT5_REWRITE_BLOB = 'd343d0b86fb8cb1fe1a373ad10fbb33bbf82f815';
 const unit5SourcePath = path.join(ROOT, 'scripts', 'lib', 'reading-content', 'unit-5.js');
 const approvedUnit5Rewrite = !fromDisk && fs.existsSync(unit5SourcePath)
   && gitBlobSha(fs.readFileSync(unit5SourcePath, 'utf8')) === APPROVED_UNIT5_REWRITE_BLOB;

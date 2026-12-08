@@ -134,7 +134,7 @@ module.exports = {
           heading: 'Europe\'s rivals: spices and shipping',
           blocks: [
             { p: `The European companies fought each other too. The Dutch and English East India companies competed for the spice islands of Southeast Asia, and in <span class="num">1623</span> VOC officials on the island of Ambon arrested and executed ten English company men, along with nine Japanese soldiers in VOC service and a Portuguese man, accusing them, on confessions taken under torture, of plotting to seize the Dutch fort; historians still argue over whether any plot existed. The English called it the Amboyna massacre, and it embittered relations for decades.` },
-            { p: `At home, England and the Dutch Republic fought three wars at sea, in <span class="num">1652</span> to <span class="num">1654</span>, <span class="num">1665</span> to <span class="num">1667</span> and <span class="num">1672</span> to <span class="num">1674</span>, largely over trade and shipping. The Navigation Act of <span class="num">1651</span>, which shut Dutch ships out of England's trade, was one cause of the first. Mercantilism and the rivalry were the same story: if one country's gain is another's loss, trade is a kind of war.` },
+            { p: `At home, England and the Dutch Republic fought three wars at sea, in <span class="num">1652</span> to <span class="num">1654</span>, <span class="num">1665</span> to <span class="num">1667</span> and <span class="num">1672</span> to <span class="num">1674</span>. Trade and shipping drove the first two. In the third, England fought as France's ally in Louis XIV's attack on the Dutch Republic. The Navigation Act of <span class="num">1651</span>, which shut Dutch ships out of England's trade, was one cause of the first. Mercantilism and the rivalry were the same story: if one country's gain is another's loss, trade is a kind of war.` },
             { note: {
               kind: 'howknow',
               label: 'How we know',
@@ -153,7 +153,7 @@ module.exports = {
         ['Diu, 1509', 'The sea battle in which the Portuguese defeated a fleet of Mamluk Egypt and Gujarat.'],
         ['Tondibi, 1591', 'The battle in which a Moroccan army with firearms defeated the Songhai Empire, after a dispute over gold and salt.'],
         ['Amboyna, 1623', 'The execution of English East India Company men by VOC officials on Ambon, in the rivalry over the spice islands.'],
-        ['Anglo-Dutch Wars', 'Wars at sea between England and the Dutch Republic; the first three, 1652 to 1674, were fought largely over trade and shipping (a fourth followed in 1780).']
+        ['Anglo-Dutch Wars', 'Wars at sea between England and the Dutch Republic; the first three ran from 1652 to 1674. Trade rivalry drove the first two; in the third, England fought as France\'s ally (a fourth followed in 1780).']
       ]
     },
 
@@ -195,7 +195,7 @@ module.exports = {
       ],
       useThis: {
         tool: `A tax as demand. <em>When China's government required most taxes in silver, every household needed silver, so silver bought more in China than elsewhere, and merchants carried it there from both sides of the world: a tax law in China decided where a mountain's silver in the Andes would end up.</em>`,
-        limit: `The flow rose and fell. Historians argue over how much a drop in silver imports in the 1630s and 1640s hurt the late Ming, so do not claim it caused the dynasty's fall.`,
+        limit: `The flow rose and fell. Silver imports seem to have fallen in the early 1640s. Historians disagree whether they fell in the 1630s too, and how much any drop hurt the late Ming, so do not claim it caused the dynasty's fall.`,
         comparison: `Against <em>Song paper money</em> in Topic 1.1: both are Chinese governments solving the problem of money for a huge economy. The Song printed paper; the Ming, after paper failed, came to rely on silver, much of it from mines on the other side of the world.`
       },
       terms: [
@@ -239,7 +239,7 @@ module.exports = {
             { note: {
               kind: 'misconception',
               label: 'Common mistake to avoid',
-              html: `Do not write that Europeans paid for Asian goods with better European products. For most of this period they had few goods Asian buyers wanted, and paid largely in American silver. In <span class="num">1700</span> and <span class="num">1721</span> English laws even restricted Indian cotton cloth to protect England's own weavers.`
+              html: `Do not write that Europeans paid for Asian goods with better European products. For most of this period they had few goods Asian buyers wanted, and paid largely in American silver. An English law of <span class="num">1700</span> even restricted Indian cotton cloth to protect England's own weavers. A law of <span class="num">1721</span>, passed by Great Britain, went further.`
             } }
           ]
         }

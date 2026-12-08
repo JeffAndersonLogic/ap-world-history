@@ -557,6 +557,140 @@ const tick = page => page.waitForTimeout(30);
     check('starting a second section cancels the first, page-wide',
       crossSection.cancelled && crossSection.playing === 1 && crossSection.second,
       JSON.stringify(crossSection));
+
+    // Every section, read to the end, must keep its numbers whole. A splitter
+    // that cuts at every full stop reads "Topic 4.5" as "Topic 4." and then
+    // "5", which is what the Unit 4 regional chapters did 51 times on main
+    // until 2026-11-21. Also: no utterance that is only punctuation.
+    const spoken = await page.evaluate(async () => {
+      const out = [];
+      const plays = Array.from(document.querySelectorAll('.bh-listen-play'));
+      for (const play of plays) {
+        window.__speech.spoken.length = 0;
+        play.click();
+        await new Promise(r => setTimeout(r, 5));
+        window.__drain();
+        out.push(window.__speech.spoken.map(s => s.text));
+      }
+      return out;
+    });
+    const broken = [];
+    const blips = [];
+    for (const section of spoken) {
+      for (let i = 0; i < section.length; i++) {
+        const t = section[i];
+        if (!/[A-Za-z0-9]/.test(t)) blips.push(t);
+        // One or two digits before the stop: a topic or decimal number cut in
+        // half. Four digits is a year ending a sentence, which is fine.
+        const cut = /(?:^|\D)\d{1,2}\. \d/;
+        if (cut.test(t)) broken.push(t.slice(Math.max(0, t.search(cut) - 20)).slice(0, 50));
+        if (i + 1 < section.length && /(?:^|\D)\d{1,2}\.$/.test(t) && /^\d/.test(section[i + 1])) {
+          broken.push(`${t.slice(-25)} | ${section[i + 1].slice(0, 20)}`);
+        }
+      }
+    }
+    check('narration keeps decimal and topic numbers whole',
+      spoken.length > 0 && broken.length === 0, `${broken.length}: ${broken.slice(0, 3).join(' ; ')}`);
+    check('no utterance is punctuation alone', blips.length === 0, JSON.stringify(blips.slice(0, 5)));
+  }
+
+  // ── 9b. a hub link lands on its target ────────────────────────────────────
+  //
+  // The unit hubs link ebook/unit-N.html#part-by-region. With smooth scrolling
+  // the browser's glide ended thousands of pixels short once the page finished
+  // laying out (23,651px on a phone, 2026-11-21); listen.js now re-lands on
+  // the target after layout settles. Checked on every volume with a Part Two.
+  for (const vol of require(path.join(ROOT, 'scripts', 'build-ebook.js')).VOLUMES
+    .filter(v => (v.contents || []).some(e => e.part && e.part.id === 'by-region'))) {
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.goto(url(vol.outputFile) + '#part-by-region', { waitUntil: 'load' });
+    await page.waitForTimeout(1200);
+    const top = await page.evaluate(() => Math.round(document.getElementById('part-by-region').getBoundingClientRect().top));
+    check(`${vol.outputFile}#part-by-region lands on Part Two on a phone`, Math.abs(top) <= 4, `target top ${top}px`);
+    await page.setViewportSize({ width: 1280, height: 900 });
+  }
+
+  // ── 9c. "Listen to the whole chapter" reads every section in order ────────
+  //
+  // Asked for by the phone-and-Listen persona in the Unit 5 stress test
+  // (2026-11-21): narration stopped at the end of each section and the next
+  // Listen button was a long scroll away. The chapter button chains the
+  // chapter's sections; Stop, or any other Listen press, ends the chain.
+  for (const vol of require(path.join(ROOT, 'scripts', 'build-ebook.js')).VOLUMES
+    .filter(v => (v.contents || []).some(e => e.region))) {
+    await page.goto(url(vol.outputFile), { waitUntil: 'load' });
+    const chained = await page.evaluate(async () => {
+      const btn = document.querySelector('.bh-listen-chapter-btn');
+      if (!btn) return { error: 'no chapter button' };
+      const chapter = btn.closest('section');
+      const expected = Array.from(chapter.querySelectorAll('[data-listenable="true"]')).map(s => s.id);
+      const order = [];
+      btn.click();
+      for (let guard = 0; guard < 50; guard++) {
+        await new Promise(r => setTimeout(r, 5));
+        const on = document.querySelector('.bh-listen[data-state="playing"]');
+        if (!on) break;
+        const id = on.closest('[data-listenable]').id;
+        if (order[order.length - 1] !== id) order.push(id);
+        window.__drain();
+      }
+      return { expected, order, buttons: document.querySelectorAll('.bh-listen-chapter-btn').length,
+        chapters: document.querySelectorAll('.eb-chapter-region').length };
+    });
+    check(`${vol.outputFile}: every regional chapter has a whole-chapter Listen button`,
+      chained.buttons > 0 && chained.buttons === chained.chapters, JSON.stringify({ b: chained.buttons, c: chained.chapters }));
+    check(`${vol.outputFile}: the whole-chapter button reads every section in order`,
+      !chained.error && chained.order.length > 1 && chained.order.join() === chained.expected.join(),
+      chained.error || `${chained.order.length} of ${chained.expected.length}`);
+
+    // Stop ends the chain: after Stop, finishing nothing starts the next section.
+    const stopped = await page.evaluate(async () => {
+      const btn = document.querySelectorAll('.bh-listen-chapter-btn')[1] || document.querySelector('.bh-listen-chapter-btn');
+      btn.click();
+      await new Promise(r => setTimeout(r, 10));
+      const on = document.querySelector('.bh-listen[data-state="playing"]');
+      on.querySelector('.bh-listen-stop').click();
+      window.__drain();
+      await new Promise(r => setTimeout(r, 10));
+      return document.querySelectorAll('.bh-listen[data-state="playing"]').length;
+    });
+    check(`${vol.outputFile}: Stop ends a whole-chapter reading`, stopped === 0, `${stopped} playing after Stop`);
+  }
+
+  // ── 9d. a folded College Board box is read only once it is opened ─────────
+  //
+  // Since 2026-11-21 a "What the College Board says" box shows its plain
+  // "In short" sentence and folds the exact wording behind a <details>. What
+  // is not on the screen is not read; open it and it is.
+  {
+    const vol = require(path.join(ROOT, 'scripts', 'build-ebook.js')).VOLUMES
+      .find(v => (v.contents || []).some(e => e.region));
+    await page.goto(url(vol.outputFile), { waitUntil: 'load' });
+    const folded = await page.evaluate(async () => {
+      const box = document.querySelector('details.dr-note.cb');
+      if (!box) return { error: 'no folded box' };
+      const section = box.closest('[data-listenable]');
+      const quote = box.querySelector('.cb-body p').textContent.trim().slice(0, 40);
+      const short = box.querySelector('.cb-short').textContent.trim().slice(0, 30);
+      async function read() {
+        window.__reset();
+        section.querySelector('.bh-listen-play').click();
+        await new Promise(r => setTimeout(r, 10));
+        const out = [];
+        for (let i = 0; i < 2000 && window.__speech.current; i++) { out.push(window.__speech.current.text); window.__finish(); }
+        section.querySelector('.bh-listen-stop').click();
+        return out.join(' ');
+      }
+      const closed = await read();
+      box.open = true;
+      const opened = await read();
+      box.open = false;
+      return { closedHasShort: closed.includes(short), closedHasQuote: closed.includes(quote),
+        openedHasQuote: opened.includes(quote), saysShow: /Show the exact words/.test(closed) };
+    });
+    check('a closed College Board box: its "In short" sentence is read, its exact wording is not',
+      !folded.error && folded.closedHasShort && !folded.closedHasQuote && !folded.saysShow, JSON.stringify(folded));
+    check('an opened College Board box: its exact wording is read', !folded.error && folded.openedHasQuote, JSON.stringify(folded));
   }
 
   // ── 10. the library page has none of this ─────────────────────────────────

@@ -133,9 +133,45 @@ function withPrefix(prefix, id) {
   return prefix ? `${prefix}-${id}` : id;
 }
 
+/**
+ * A callout. `kind: 'cb'` is the "What the College Board says" box the regional
+ * chapters close each section with: the course's own words, set apart from
+ * "How we know" (evidence) so a student can tell the requirement from the
+ * proof at a glance. `paras` gives a note several paragraphs, one per College
+ * Board item, instead of items run together with <br>. Both are new on
+ * 2026-11-21 and optional, so every existing note renders exactly as before.
+ */
+const NOTE_KINDS = { misconception: 'misconception', cb: 'cb' };
 function renderNote(note) {
-  const kind = note.kind === 'misconception' ? 'misconception' : 'howknow';
-  return `      <aside class="dr-note ${kind}"><b>${esc(note.label)}</b><p>${note.html}</p></aside>\n`;
+  const kind = NOTE_KINDS[note.kind] || 'howknow';
+  if (kind === 'cb' && Array.isArray(note.paras) && note.paras.length > 1 && /^In short:/.test(note.paras[0])) {
+    return renderCollegeBoardBox(note);
+  }
+  const body = Array.isArray(note.paras)
+    ? note.paras.map(p => `<p>${p}</p>`).join('')
+    : `<p>${note.html}</p>`;
+  return `      <aside class="dr-note ${kind}"><b>${esc(note.label)}</b>${body}</aside>\n`;
+}
+
+/**
+ * A College Board box whose first paragraph is a plain "In short:" sentence
+ * folds the exact wording behind a native <details>. The plain sentence is
+ * always on the page; the whole Key Concept sentences, word for word, are one
+ * tap away. Quoting them whole (the 2026-11-21 panel's demand) added 350 to
+ * 650 words a chapter, and the readers who most need a short chapter are the
+ * ones the quotations help least, while the exam crammer and the teacher who
+ * want the exact words get them by opening the box. Native <details> needs no
+ * script, is keyboard operable, and announces its state; the narration module
+ * skips a closed box's contents and reads them once it is opened.
+ */
+function renderCollegeBoardBox(note) {
+  const [short, ...rest] = note.paras;
+  return (
+    `      <details class="dr-note cb">` +
+    `<summary><b>${esc(note.label)}</b><p class="cb-short">${short}</p>` +
+    `<span class="cb-more" data-no-narrate>Show the exact words</span></summary>` +
+    `<div class="cb-body">${rest.map(p => `<p>${p}</p>`).join('')}</div></details>\n`
+  );
 }
 
 function renderPart(part) {
@@ -285,6 +321,26 @@ function renderComparisons(closing, prefix, listen, scope) {
   );
 }
 
+/**
+ * "The story in short": the whole chapter in about five plain sentences, at
+ * its top. Asked for by the English-learner persona in the Unit 5 stress test
+ * (2026-11-21): a student who reads slowly holds the map before the detail,
+ * and can retell the chapter from it. Narrated, unlike the how-to, because it
+ * is the chapter's content in miniature. Optional, so every chapter without
+ * the field renders exactly as before.
+ */
+function renderInShort(sentences, prefix, listen, scope) {
+  if (!Array.isArray(sentences) || !sentences.length) return '';
+  const items = sentences.map(s => `      <li>${s}</li>\n`).join('');
+  return (
+    `  <section class="dr-inshort" id="${esc(withPrefix(prefix, 'inshort'))}"${listenAttrs(listen, scope, 'The story in short')}>\n` +
+    `    <h2>The story in short</h2>\n` +
+    listenMount(listen, '    ') +
+    `    <ol>\n${items}    </ol>\n` +
+    `  </section>\n`
+  );
+}
+
 function renderHowTo(howTo, prefix) {
   if (!howTo) return '';
   const steps = (howTo.steps || [])
@@ -336,6 +392,7 @@ function renderChapterBody(topic, opts) {
     // the audio equivalent of reading the manual before the book. It stays
     // fully on the page, in text, where it is quicker to scan than to hear.
     renderHowTo(topic.howTo, prefix) +
+    renderInShort(topic.inShort, prefix, listen, scope) +
     (topic.empires || []).map((empire, i) => renderEmpire(empire, i, prefix, listen, scope)).join('') +
     renderComparisons(topic.closing, prefix, listen, scope)
   );

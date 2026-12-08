@@ -121,7 +121,7 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "Making room for a group was not only about kindness. It also paid. When Spain suppressed difference by expelling its Jews in 1492, the Ottoman sultan Bayezid II let the refugees settle in his cities, and the empire gained merchants, doctors, craftsmen, and taxpayers. Exiles from Spain set up Istanbul's first printing press.",
           "The Ottomans let Christians and Jews practice their religion and run their own marriages, inheritances, schools, and family courts through their own leaders. Many also used the Islamic court when it suited them. In return, Christians and Jews paid a special tax, the **jizya**. The state got order and money without having to run everything itself. But it was **accommodation without equality**: the top jobs went to Muslims.",
-          "In India, the emperor Akbar ended the jizya in 1564 and made Hindu **Rajput** princes some of his highest commanders. He got their armies and their loyalty. His great-grandson Aurangzeb brought the jizya back in 1679. A ruler could make room for a group, and the next ruler could take it away."
+          "In India, the emperor Akbar ended the jizya in 1564 and made Hindu **Rajput** princes some of his highest commanders. He won much of their armies and their loyalty. Not every Rajput king joined him: Mewar made peace with the Mughals only in 1615, ten years after Akbar died. His great-grandson Aurangzeb brought the jizya back in 1679. A ruler could make room for a group, and the next ruler could take it away."
         ],
         image: {
           title: "An Armenian wedding in the Ottoman Empire",
@@ -147,7 +147,7 @@ window.BEHISTORICAL_LESSON = {
       {
         title: "How the Casta Ranking Sorted People",
         bullets: [
-          "In Spanish America, colonial society ranked people by their ancestry, the **casta** system, and among people counted as Spanish it favored those born in Spain. At the top were **peninsulares**, people born in Spain: the viceroys who ruled for the king were almost always Spanish-born. Next were **creoles**, people of Spanish ancestry born in the Americas, many of them rich from silver mines, huge estates, and trade.",
+          "In Spanish America, colonial society ranked people by their ancestry, the **casta** system. Separately, the crown gave its highest offices to **peninsulares**, people born in Spain: the viceroys who ruled for the king were almost always Spanish-born. **Creoles** were people of Spanish ancestry born in the Americas, many of them rich from silver mines, huge estates, and trade.",
           "Below them came people of mixed ancestry, such as mestizos and mulattos; Indigenous people, who had their own town governments and paid tribute to the crown; and people of African ancestry, some free and many enslaved.",
           "In the 1700s, artists painted sets of **casta paintings** that showed every mix of parents as a labeled family, as if society were a neat chart. Most of their many labels never appeared in official records, and how a person was recorded could change with wealth, job, and reputation. But ancestry still opened or closed doors, and the top belonged to people whose families came from Spain."
         ],

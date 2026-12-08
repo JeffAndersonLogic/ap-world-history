@@ -1,13 +1,14 @@
 # Unit 5 by Region: Claim and Review Ledger
 
-**Resume here:** the review loop is finished (stopped at its three-pass safety valve; every
-finding fixed or answered). What remains is verification and the report. Not on `main`: waiting for
-Jeff's "ship it".
+**Resume here:** shipped to `main` on 2026-11-16 (merge `86e09b5`) after three review passes, the
+last one not clean. Since 2026-11-21 the chapters are being rewritten in plain language with Unit 4's,
+on branch `claude/ebook-regional-reading-status-n1uc9j`; see "Plain-language and accuracy pass
+(2026-11-21)" at the end of this file.
 
 Part Two of the Unit 5 eBook volume (`ebook/unit-5.html`), regional chapters generated from
 `scripts/lib/region-content/unit-5-*.js`. Built under Jeff's standing rule of 2026-10-12: story and
 reading approval are delegated to the independent reviewer loop. Reviewer findings are written here
-as `PENDING`, and pushed, before any fix (standing rule of 2026-11-16). Nothing here is on `main`
+as `PENDING`, and pushed, before any fix (standing rule of 2026-11-16). Nothing reaches `main`
 until Jeff says "ship it".
 
 **The CED decides scope; scholarship decides truth.** The chapters retell
@@ -543,3 +544,395 @@ naming the only phrases that changed.
 four in ten" women servants in 1851, which this build's reviewers narrowed to about one in three (four
 in ten with washerwomen and charwomen). Topic 5.4 claims a per-person fall in output for India but not
 for China, which Bairoch also estimates.
+
+## Plain-language and accuracy pass (2026-11-21 to 22, Jeff: target 8.5 from every persona)
+
+**Baseline panel (2026-11-21), before any rewrite:** Ana (English learner, reading IEP) 5, Jordan
+(exam crammer) 7.5, Dev (dyslexic, phone, Listen) 5.5, Dr. Okafor (hostile AP Reader) 7.5, Ms. Reyes
+(second-classroom teacher) 7. Consensus 5 of 5: one merged pass, plain language plus a CED-quotation
+pass, each section ending in a College Board box (plain "In short" sentence, whole Key Concept
+sentences, optional examples labelled the same way every time). Full findings kept in the session
+scratchpad; the ones acted on are below.
+
+**What changed in all six chapters.** Story prose cut to one idea a sentence (averages about 20 words
+to about 11; story grade about 10 to about 5 to 7; no sentence over 30 words outside a quotation);
+definitions moved out of commas into parentheses or their own sentences, idioms removed, every course
+word defined; a five-sentence "story in short" at the top; one College Board box per section, its
+exact wording folded behind "Show the exact words"; at least one How we know and one Common mistake
+box; six closing cards in one order; cross-region references written as phrases that read well aloud.
+
+**Panel findings fixed, by chapter (NEW FACT = verified by the rewriter on the web, reviewer first):**
+
+- *Britain:* the seven factors explained one by one, the CED sentence quoted whole in the box; Corn
+  Laws 1815, sliding tariff 1828, repeal voted 1846 with the duty falling to 1849 (Topic 5.7);
+  Unilever an optional example; three cut Key Concept sentences now whole; crime figures count people
+  charged (Topic 5.9). **Adjacent:** Topic 5.9 says "Snow showed the route was the water", stronger
+  than this ledger's pass 1 narrowing (A5).
+- *Europe:* NEW FACT, the Civil Code of 1804 named as what Napoleon's armies carried; NEW FACT, the
+  Anti-Socialist Law (1878) banned groups, meetings and papers but not candidates, so "socialist
+  candidates won more votes than any other party, about 20 percent" in February 1890, and the law
+  lapsed that September; NEW FACT, the Bessemer process (1856); NEW FACT, Witte as finance minister
+  1892 to 1903, foreign borrowing for railways and industry (Malik, Bankers and Bolsheviks, 2018).
+  Mistake box: "not the only cause". **Adjacent:** Topic 5.8 (line 137) and its ledger (row 466) say
+  the party won "while still banned".
+- *Americas:* NEW FACT, Hidalgo defeated and executed in 1811, independence in 1821 under conservative
+  creoles and Iturbide, emperor 1822 (Library of Congress exhibit); NEW FACT, the Portuguese court in
+  Rio from 1808, Pedro's declaration in 1822; How we know boxes on Toussaint's change of side and on
+  Riis. **Adjacent:** Topic 5.2 tells Mexico without its outcome and keeps the overcorrecting box "Do
+  not write that the Enlightenment caused the revolutions."
+- *Middle East:* the stitched 64-word quotation gone, the drivers stated plainly; the fez factory in
+  time order; the Balkans as a dated sequence, NEW FACT Serbia's self-rule from 1830 (Leovac, Belleten);
+  NEW FACT the constitution suspended, parliament next met 1908 (Britannica); the Social card about
+  labor.
+- *East Asia:* KC-5.2.II.A quoted whole; HSBC an optional example, described as a bank; NEW FACT the
+  Meiji dates separated (power returned late 1867, court taken early 1868, civil war won 1869, domains
+  abolished 1871, conscription law 1873 with exemptions, sword ban 1876). **Adjacent:** Topic 5.6 (lines
+  204 and 210) has the same compressed 1868 and 1871 sentences.
+- *South and Southeast Asia:* NEW FACT India's first cotton mill British-owned near Calcutta about 1818;
+  Bombay's industry begins with Davar's mill of 1854 (the claims row above, "From 1854 Indian owners
+  built ... first in Bombay", is superseded); "bought British machine-made cloth" for "most of its";
+  section dates match their content; the Philippines joined to the India story.
+
+**Not adopted:** a Comparison "Argue it" (Jordan, Okafor, Reyes). Unit 5's CED gives no topic the
+Comparison reasoning process, and the CED rule holds; prompts ask comparative questions as Causation
+or Continuity and Change instead. **Deferred:** a locator map per chapter (Reyes, Okafor), pending the
+second panel.
+
+## Review loop after the plain-language pass (from 2026-11-22). Rule: run fresh passes until one is clean.
+
+Seven fresh reviewers a pass across both units (see the Unit 4 ledger for the brief). Findings are
+written here as PENDING, and pushed, before any fix.
+
+### Pass 1 (2026-11-22)
+
+**Reviewer G (CED and consistency, all twelve chapters), Unit 5 items:**
+
+- G2. Britain: the law factor narrowed to patents; the CED factor is legal protection of private
+  property in general. **FIXED:** "Another factor is the legal protection of private property. Owners could count on the law to protect what they owned and earned"; the 1624 law now "banned most monopolies but still let the crown give an inventor a patent"; box gloss "laws that protect what people own, including new inventions".
+- G3. South and Southeast Asia, Social card: McKeown's departure counts given as people who "moved",
+  with no return hedge; the Chinese figure is Southeast Asia only. **FIXED:** story and card now give McKeown's figures as counted departures ("mostly to Southeast Asia"), and the card adds "Many later went home."
+- G5. Europe, section 5 dates line promises "the Commune", which the chapter never tells. **FIXED:** the Commune is now told (Topic 5.8's wording): workers ran Paris in 1871, Marx praised it, the army crushed it within about ten weeks.
+- G6. Britain claims and quotes KC-5.1.IV (railroads, steamships, telegraph, interiors, trade and
+  migration) but teaches one railway only. **FIXED:** a new paragraph from Topic 5.10: emigrant ships Liverpool to New York, more than 40 days under sail in 1853, about 16 by steam in 1869; Atlantic cables from 1866; Topic 5.10 added to `topics`.
+- G7. East Asia quotes KC-5.1.VI.B whole but teaches only working women; Americas claims KC-5.3.I.A
+  (empiricism, religion) and KC-5.3.IV.A.i (democracy, liberalism) beyond what it teaches. **FIXED:** East Asia no longer claims KC-5.1.I.C or KC-5.1.VI.B and no longer quotes them (Britain teaches both); Americas no longer claims KC-5.3.I.A (Europe teaches it) and now defines liberalism ("Liberals wanted a written constitution, an elected assembly and protected rights").
+- G8. East Asia, Technological card: "Both states bought Western machines and hired foreign experts"
+  is supported for Japan only. **FIXED:** card title now "Both states set out to build modern weapons and machines."
+- G9. Americas, Religious card: "Faith fed ... the first rising in Mexico"; the chapter shows only
+  that Hidalgo was a priest. **FIXED:** "Faith fed the fight against slavery, and a priest led Mexico's first rising."
+- G11. Britain, section 5 dates line: "Two German writers in London predicted"; in 1848 Marx wrote in
+  Brussels and the Manifesto was printed in London. **FIXED:** "Two German writers predicted a workers' revolution in a book printed in London. It never came to Britain."
+- G12. Britain and Europe: "&quot;" in two box labels. REJECTED: an artifact of the review packet's
+  text extraction; the page renders a quotation mark (the label is escaped once, correctly).
+- G13. Britain, Religious card: faith as the sole driver of abolition; the story says faith and new
+  ideas about rights. **FIXED:** "Religious faith, with new ideas about rights, drove the fight against the slave trade."
+- G14. Europe, Social card: "Old ranks of birth and sex ... some of them fell" can be read to include
+  sex. **FIXED:** "Old ranks of birth fell in France and Russia, and women claimed equal rights", with "but women could vote almost nowhere by 1900" from the chapter's own section 05.
+- G15a. Britain: the story numbers farming third and towns fourth; the CED and the box list
+  urbanization third. **FIXED:** ordinals after the second factor replaced by "Another factor", so the story no longer numbers against the box.
+- Not verified by the reviewer: the Beinin and Madureira quotations, Bismarck's 1884 words, and
+  "minutes" for the 1870 London to Bombay cable. To check.
+
+**Reviewer F (history: East Asia, South and Southeast Asia).** Verified sound: every CED quotation;
+Bairoch's shares; HSBC (1865, Hong Kong, Shanghai, London); Tongwen Guan 30 of 98; 62 percent women
+in private factories 1900 (Tsurumi); the 1815 and 1832 cloth figures (Lajpat Rai); the 1870 cable;
+Roy on handloom share; McKeown's counts; the Meiji, treaty and mill dates.
+
+- F1. South and Southeast Asia: "Its writers first asked for equal rights ... The revolution of 1896
+  went further" with "during a revolution ... Spain executed Rizal" makes Rizal read as a leader; the
+  Katipunan began the revolution, Rizal disowned it and was shot for rebellion on 30 December 1896.
+  **FIXED:** "In 1896 a secret society, the Katipunan, began a revolution for independence. Rizal did not lead it. But Spain convicted him of rebellion and shot him in December 1896"; the mistake box and Political card match.
+- F2. East Asia, Intellectual card: "Japan made it national policy" contradicts the chapter's own 1898
+  Guangxu decree. **FIXED:** "Both governments set out to learn from the West, but only Japan kept at it", with "China's 1898 reform policy was stopped three months later."
+- F3. South and Southeast Asia, Political card: "As the Mughal Empire broke up after 1750" reads as
+  the breakup beginning then (it began after 1707). **FIXED:** "The Mughal Empire was already breaking up by 1750. Over the next century the British East India Company came to rule much of India."
+- F4. East Asia: KC-5.1.I.C (specialization of labor) and KC-5.1.VI.B (middle-class women) claimed
+  and quoted, half taught (same as G7). **FIXED** with G7.
+- F5. South and Southeast Asia: KC-5.3.II.ii's government half ("harnessed by governments") not
+  taught. **FIXED:** South and Southeast Asia no longer claims or quotes KC-5.3.II.ii (Europe and the Middle East teach it).
+
+**Reviewer C (history: Britain, Europe).** Verified sound: every CED quotation; Bismarck's 1884
+words (GHDI); the Statute of Monopolies; Bairoch; Manchester; the 1851 census; cholera deaths;
+railway lengths; Witte, Otto, Benz, BASF, Bessemer; the 1890 vote; the insurance laws.
+
+- C1. Britain: "She asked for education and independence, not yet the vote" is false; Vindication ch.
+  9 says women "ought to have representatives"; and the chapter gives no British suffrage demand for
+  KC-5.3.IV.B. **FIXED:** "She asked mostly for education and independence. She also wrote, briefly, that women \"ought to have representatives\" in government." The chapter's women's-suffrage evidence also includes the Reform Acts line ("no woman could vote for Parliament").
+- C2. Europe, Religious card and section 01 box: "questioned religion's power over government, not
+  belief itself" overcorrects; deists rejected miracles and revelation, d'Holbach argued atheism (SEP,
+  "Enlightenment"). Same in Topic 5.1. **FIXED:** box: "Many doubted miracles and church teachings, and a few rejected God. Above all they attacked the church's power over government and law"; card title "attacked the church's power over government, and some doubted its teachings". Topic 5.1 is being fixed to match.
+- C3. Britain: the only transnational business example is Unilever "not formed until 1929"; Lever
+  Brothers itself made soap in Australia (1895) and the United States (1898) before 1900. **FIXED:** NEW FACT (reviewer C's sources, Graces Guide; Manchester UP): "In the late 1890s his company, Lever Brothers, opened soap works in Australia and the United States. It had become transnational ... In 1929 it joined Dutch firms to form Unilever."
+- C4. Britain: KC-5.1.IV and the internal-combustion half of KC-5.1.I.B claimed, not taught (G6).
+  **FIXED** for KC-5.1.IV with G6. KC-5.1.I.B: **ANSWERED**, the chapter quotes and teaches the fossil-fuels sentence; the internal-combustion sentence is taught in the Europe chapter.
+- C5. Europe: the Commune promised in the dates line and never told (G5). **FIXED** with G5.
+- C6. Britain: "In 1854 ... Snow argued that water carried it"; he argued it in 1849 and traced the
+  Broad Street pump in 1854. **FIXED:** "In 1849 the doctor John Snow argued that dirty water carried it. In 1854 he traced a London outbreak to one water pump, but many doctors were not persuaded for years." Topic 5.9 is being fixed to match.
+- C7. Britain: "A law of 1624 let the crown give an inventor a patent"; the statute banned most
+  monopolies and kept patents for inventions (G2 overlaps). **FIXED** with G2.
+- C8. Britain: "repealed them in 1824. Skilled workers then built lasting labor unions" drops the
+  1825 Act and squeezes decades (lasting national unions from 1851); contradicts Topic 5.8. **FIXED:** "Parliament repealed them in 1824, but a law of 1825 limited what workers' groups could do. By the 1850s skilled workers had built lasting national labor unions."
+- C9. Britain: farming third and towns fourth, the box the other way (G15a). **FIXED** with G15a.
+
+**Reviewer E (history: Americas, Middle East).** Verified sound: every CED quotation; the Gülhane
+quotations (Inalcik, ed. Hurewitz 1975); Bolívar (Bertrand translation); Beinin's four causes
+(MERIP 1981); 55 million Europeans (Hatton and Williamson); Aleppo and Damascus handlooms (Pamuk and
+Williamson); Toussaint, May 1794; the wheat gap; Manhattan; Riis; Seneca Falls; abolition and Haiti
+dates.
+
+- E1. Middle East: "the first reforms answered lost wars against Russia and against Napoleon's army";
+  Selim's reforms began 1792 to 1793, before the 1798 invasion, and the French surrendered in 1801;
+  Topic 5.8 names Russia only. **FIXED:** "So the first reforms answered a lost war against Russia. Napoleon's easy victory in Egypt then showed what a modern European army could do, and that added to the pressure."
+- E2. Middle East: Muhammad Ali "kept cheap British cloth out" against "In 1838 English cotton cloth
+  sold in Egypt for less than cloth from Egypt's own new mills"; the 1838 figures compare the English
+  price in Egypt with the Egyptian mills' cost (Overton 1971, via JEEH 2024); protection was a limit,
+  not a ban. Same in Topics 5.4 and 5.6. **FIXED:** "used his control of trade to limit cheap British cloth"; "In 1838 English cotton cloth could be bought in Egypt for less than it cost Egypt's own mills to make the same cloth" (card to match). Topics 5.4 and 5.6 are being fixed to match.
+- E3. Americas, Religious card: faith and Hidalgo's rising (G9). **FIXED** with G9.
+- E4. Americas, story in short: "When Napoleon invaded Spain in 1808, most of Spanish America broke
+  away" squeezes 1808 to 1826. **FIXED:** "After Napoleon invaded Spain in 1808, most of Spanish America broke away by 1826."
+- E5. Americas, Social card: "from Chile in 1823" makes Chile first; Haiti ended slavery 1793 to
+  1804. **FIXED:** "Slavery ended in Haiti through its revolution. Then it ended country by country, from Chile in 1823 to Brazil in 1888."
+- E6. Americas: KC-5.3.I.A first sentence and "liberalism" in KC-5.3.IV.A.i untaught (G7). **FIXED** with G7.
+- E7. Middle East: KC-5.1.IV claimed, but Suez and a coastal cable are not interior regions. **FIXED:** the Middle East no longer claims or quotes KC-5.1.IV (four other chapters teach it); its box "In short" no longer says "steamships and telegraphs joined far places".
+
+### Pass 2 (2026-11-22), seven fresh reviewers
+
+Letters continue after the 2026-11-16 passes (M to P here; Q is the CED and consistency reviewer
+for both units).
+
+**Reviewer N (history: Europe, East Asia), 6 findings.** Verified sound: every CED quotation; every
+cross-region link; Bismarck 1884 (GHDI); Elman 2004 on the Summer Palace and the navy; HSBC in 16
+countries by 1900; 62 percent women in Japan's private factories, 1900 (Tsurumi); Locke, the
+Declaration, de Gouges, Kant, Calas; railway figures (Mitchell); Bairoch shares; the 1866 tariff,
+Meiji reforms, Shimonoseki.
+
+- N1. Europe: "In February 1890 socialist candidates won ... The Reichstag did not renew the law,
+  and it ended that September" reads as vote causing non-renewal; the Reichstag rejected renewal
+  on 25 January 1890, before the 20 February election (GHDI). **FIXED:** "On 25 January 1890 the Reichstag voted against renewing the law. On 20 February socialist candidates won more votes than any other party, about 20 percent. The law ended on 30 September."
+- N2. Europe claims KC-5.1.III.A, quotes the Adam Smith cause, and never teaches it. **FIXED:** Britain's move to free trade "partly persuaded by Adam Smith's case for free trade"; Jean-Baptiste Say spread Smith's ideas in France; Michel Chevalier, who helped prepare the 1860 treaty, was a free trader too.
+- N3. Europe claims KC-5.1.IV (railroads, steamships, telegraph, increased trade and migration),
+  teaches railways only, no trade or migration effect. **FIXED:** the Trans-Siberian "carried peasant settlers east to farm Siberia. Over the next twenty years they came in the millions. Trains also carried Siberian wheat west to sell"; steamships and the telegraph named, with a link phrase to the Britain chapter's factory section. (The fixer's 1906 to 1914 settler figure and 1896 to 1913 grain figure were cut as outside the unit.)
+- N4. Europe claims KC-5.1.V.A (labor unions) and never mentions unions. **FIXED:** labor unions defined and taught ("groups of workers who bargain with employers together for higher wages, shorter hours and better conditions"); many of the groups banned in 1878 were unions; France made unions legal in 1884.
+- N5. East Asia, Intellectual card: "only Japan kept at it" overstated; Qing Western learning
+  continued (Tongwen Guan, Jiangnan translations, students sent to Europe, Imperial University of
+  Peking, 1898, the one edict not repealed). **FIXED:** card: "Both governments set out to learn from the West, and Japan went further"; body adds that Self-Strengthening went on for decades and China's 1898 reforms were stopped after about three months.
+- N6. Europe, Social card: "Old ranks of birth fell in France and Russia"; Russia freed serfs but
+  kept the nobility as a legal estate until 1917. **FIXED:** "France ended noble privilege, Russia freed its serfs, and women claimed equal rights."
+
+**Reviewer P (history: the Americas, South and Southeast Asia), 3 findings, no historical errors.**
+Verified sound: every CED quotation; every link; Bolívar's Jamaica Letter (Bertrand); the India
+cloth-trade figures, 1815 and 1832 (Montgomery Martin via Lajpat Rai); the 1813 duty table; HSBC's
+London office, 1865; the 1870 Bombay cable; Riis's tenement definition; Seneca Falls; abolition
+dates; Slater and Belper; Davar's mill; the Propaganda Movement, the Katipunan and Rizal.
+
+- P1. Americas claims KC-5.1.I.B but quotes only its first sentence and never ties a machine to a
+  fossil fuel (mills on water, coal for furnaces, oil as kerosene); KC-5.1.V.A is claimed without
+  its second sentence (workers' movements and parties), which is not taught. **FIXED:** both Key Concepts kept and quoted whole. I.B taught: "Early American trains burned wood in their steam engines. By 1880 coal made up more than 90 percent of the fuel American railroads burned. In 1885 coal passed wood as the country's largest source of energy" (White, A History of the American Locomotive; US EIA). V.A taught: "The Knights of Labor was founded in 1869. It hoped that businesses owned by their own workers would one day replace wage work" (Britannica).
+- P2. South and Southeast Asia, box "In short": "The College Board asks you to explain how its
+  [India's] share of world manufacturing then fell" makes an optional example (Indian textiles)
+  sound required; the Key Concept says "Middle Eastern and Asian countries". **FIXED:** "Middle Eastern and Asian countries kept making goods, but their share of world manufacturing fell. India's cloth making is one optional example."
+- P3. South and Southeast Asia: the Philippine case is never tied to KC-5.3.II.iii (nation linked
+  to state borders), and the box "In short" ("some nationalists wanted their nation to have its own
+  state") can read as contradicting the chapter's mistake box (the Propaganda writers sought equal
+  rights inside Spain's empire). **FIXED:** new paragraph: the Propaganda writers asked for equal rights inside Spain's empire; the Katipunan wanted the islands to become their own independent state. Box "In short": "Nationalists often linked their nation to a state with its own borders. In the Philippines, the Katipunan fought for that state..."
+
+**Reviewer Q (CED and consistency, all twelve chapters), Unit 5 items.**
+
+- Q7. East Asia, Intellectual card "only Japan kept at it" (same as N5); also the Religious card
+  generalizes Woren's argument to "In China". **FIXED** with N5; Religious card: "At the Qing court, the emperor's tutor used Confucian values to argue against Western learning."
+- Q11. Unit 5 Middle East glossary: Mamluks "ruled Egypt until Napoleon's invasion" contradicts
+  Unit 4 (Ottoman Egypt from 1517); they kept real power under Ottoman governors. **FIXED:** "Egypt had been an Ottoman province since 1517. But the Mamluks had stayed powerful there under the sultan's governors"; glossary to match.
+- Q12. Europe, Social card "Old ranks of birth fell in France and Russia" (same as N6). **FIXED** with N6.
+- Q13. Britain and Europe box headings show "&quot;". **REJECTED:** an artifact of the review
+  packet's text extraction. The page escapes the quotation marks as `&quot;`, which the browser
+  shows as ordinary quotation marks; the extractor now decodes it.
+
+**Reviewer M (history: Britain, the Middle East), 5 findings.** Verified sound: all 36 CED
+quotations; links; Bairoch 1750 and 1860; Feinstein; Smith's pin and tailor; Corn Laws; limited
+liability 1855 and 1856; Engels; cholera and Snow; the 1787 society; Wollstonecraft; Chartists;
+Beinin (MERIP 1981); the Gülhane text (Hurewitz 1975); Selim III to the 1878 suspension; Suez.
+
+- M1. Middle East, section 05 and mistake box: "What changed was the region's share" overcorrects;
+  textile makers fell steeply in number before 1860 (Aleppo about 40,000 looms in the 1700s, about
+  5,125 in 1838 to 1850; Damascus 34,000 to 12,000), then held steady (Pamuk and Williamson, NBER
+  WP 14763, 2009, p. 7, citing Issawi). **FIXED:** heading "Fewer makers, a smaller share"; Aleppo about 40,000 handlooms in the 1700s, about 5,000 from 1838 to 1850, steady from 1860 to 1914; the mistake box keeps "did not stop making goods" and says many makers did lose their work. Topic 5.4 (deep reading, First & 10, lesson data) now gives the fall too.
+- M2. Britain: "By 1869 steamships made it in about 16 [days]"; 16 is the all-ship emigrant average
+  in 1869; steamships alone averaged about 14 (Hatton, IZA DP 16274, 2023, Tables 1 and 2). Topic
+  5.5 says "about 12 days in the 1860s". **FIXED:** "By 1869 almost all went by steam. A steamship made it in about 14 days" (Hatton, Table 2: 14.0 days, 197 of 213 voyages). Topic 5.5's "about 12 days in the 1860s" (sourced to one Allan Line run to Quebec) now says "about two weeks" on the deep reading, First & 10, lesson data and slide, with Hatton in the teacher note.
+- M3. Middle East: the 1804 Serbian rising presented as a nationalist break; it began against the
+  renegade Janissary commanders (dahije), at first on the sultan's side, and only later became a
+  fight for self-rule. **FIXED:** "At first they fought rebel Janissary commanders who had seized power in Serbia, and they said they fought for the sultan. The rising soon became a fight to rule themselves."
+- M4. Britain, Political card heading "Britain widened the vote in steps, and only for men"; some
+  women gained local votes from 1869. Narrow to the vote for Parliament. **FIXED:** "Britain widened the vote for Parliament in steps, and only for men"; body: "From 1869 some women could vote in town elections."
+- M5. Britain claims KC-5.1.I.B and KC-5.1.II.B but quotes and teaches one sentence of each.
+  **FIXED:** both Key Concepts quoted whole and taught: Benz's 1886 oil-burning internal combustion engine and the fossil fuels revolution; India's share falling from about a quarter in 1750 to under 2 percent by 1900 (Bairoch), with link phrases to the Europe and South and Southeast Asia sections.
+
+### Pass 3 (2026-11-23), seven fresh reviewers
+
+Pass 2 found about 59 items, so a third pass was run, with the chapters paired differently. Letters
+R to W are the history reviewers (R: Unit 4 East Asia and South and Southeast Asia; S: Unit 4
+Middle East and Sub-Saharan Africa; T: Unit 4 Europe and the Americas; U: Unit 5 Britain and East
+Asia; V: Unit 5 Europe and the Americas; W: Unit 5 Middle East and South and Southeast Asia); X is
+the CED and consistency reviewer for all twelve.
+
+**Reviewer V (history: Europe, the Americas), 5 findings.** Verified sound: every CED quotation
+(by script); links; Bismarck 1884 (GHDI); Bolívar's Jamaica Letter; coal as more than 90 percent of
+railroad fuel by 1880 (White); 55 million Europeans (Hatton and Williamson).
+
+- V1. Americas: "Toussaint was arrested ... His officer Jean-Jacques Dessalines fought on"; he
+  submitted to Leclerc in spring 1802 and turned on the French in October 1802 (Britannica,
+  "Haitian Revolution"; BnF France Amériques). Same in Topic 5.2 (line 190). **FIXED:** "That spring Toussaint and his officer Jean-Jacques Dessalines made peace with the French ... In October Dessalines turned against the French and led the fight." Topic 5.2's copy goes to the topic helper.
+- V2. Americas: "This was feminism beginning" dates feminism's start to 1848, against de Gouges
+  (1791) and Wollstonecraft (1792) in the course; the CED says "an emergent feminism". **FIXED:** "Seneca Falls was part of a growing feminism"; Europe's earlier claims (de Gouges 1791, Wollstonecraft 1792) named with link phrases.
+- V3. Americas: after 1869 "trains could reach farms and mines in the interior ... where no river
+  went" reads as no railroad reaching the interior before 1869 (Chicago 1848; Mississippi bridged
+  1856). **FIXED:** "Railroads had been reaching into the interior (the middle of the continent) since the 1840s. Chicago got its first line in 1848"; after 1869 "trains could cross the whole continent".
+- V4. Americas: "In 1802 Napoleon brought slavery back ... He sent an army" reverses the order
+  (Leclerc sailed December 1801, landed February 1802; the slavery law of 20 May 1802). Same in
+  Topic 5.2 (line 190). **FIXED:** "In December 1801 Napoleon sent an army to retake Saint-Domingue. It landed in February 1802 ... In May a French law kept slavery in several other French colonies ... In July 1802 slavery was brought back in Guadeloupe."
+- V5. Americas claims KC-5.3.I.A but teaches only its second sentence (natural rights, social
+  contract), not its first (empiricism, religion's role in public life, reason). **ANSWERED:** the chapter's `ced` array does not claim KC-5.3.I.A; its box quotes only the second sentence, taught through Locke; the Europe chapter claims and teaches the whole. The header comment now says so.
+
+**Reviewer W (history: Middle East, South and Southeast Asia), 6 findings.** Verified sound: all
+19 CED quotations (by script); links; Beinin; the Gülhane text; Smyrna cotton, 1786 (Hansard
+1847); Aleppo handlooms; the 1838 cloth price; the 1870 cable; McKeown; HSBC 1865.
+
+- W1. Middle East: Serbia, Montenegro and Romania "recognized as fully independent" in 1878, with
+  no cause given, so nationalism reads as the sole cause; Russia's war of 1877 to 1878 and the
+  Congress of Berlin did it. Same in Topic 5.2 (line 291). **FIXED:** "In 1877 Russia went to war with the empire, and it won in 1878. Romania, Serbia and Montenegro fought on Russia's side. Then Europe's powers met at the Congress of Berlin in 1878. There they recognized Serbia, Montenegro and Romania as fully independent"; thesis and card to match. Topic 5.2's copy goes to the topic helper.
+- W2. South and Southeast Asia claims KC-5.1.III.B (transnational businesses multiplied, relying on
+  new banking and finance practices) and teaches neither part. **FIXED** by dropping the claim and its quotation here; Britain (limited liability, the stock exchange, Lever Brothers) and East Asia (HSBC) teach and claim KC-5.1.III.B.
+- W3. Middle East: "The French left in 1801" sounds voluntary; their army surrendered to British
+  and Ottoman forces. Same in Topic 5.6 (line 110). **FIXED:** "In 1801 the French army in Egypt surrendered to British and Ottoman forces. British ships carried it home."
+- W4. South and Southeast Asia, section 02 box: the optional example "Shipbuilding in India and
+  Southeast Asia" sits under the rising-West sentence; the CED lists it under Asia's falling
+  share. **FIXED:** the example now says the College Board lists it under the falling share of Middle Eastern and Asian countries (CED unit-5.js line 141).
+- W5. Middle East, story and Technological card: the fez factory's steam engines "around 1850";
+  steam machinery came from 1843, Belgian machines 1843 to 1851 (History of Istanbul). Same in
+  Topic 5.8 (line 265). **FIXED:** "From the 1840s the fez factory got steam engines and machines from Britain and Belgium" (story and card).
+- W6. South and Southeast Asia: "From 1865 an overland telegraph line joined London and India"; it
+  used the 1864 Persian Gulf submarine cable. **FIXED:** "It ran mostly over land, with an undersea cable in the Persian Gulf" (Encyclopaedia Iranica).
+
+**Reviewer X (CED and consistency, all twelve chapters), Unit 5 items.**
+
+- X4. Americas quotes KC-5.1.I.E whole (steel, chemicals, electricity, precision machinery) and
+  teaches only steel and electricity. **FIXED** by narrowing KC-5.1.I.E to "led to new methods in the production of steel ... electricity ... during the second half of the 19th century" (Europe teaches chemicals and machinery).
+- X5b. Europe quotes KC-5.3.IV.B ("Demands for women's suffrage") but describes no demand for the
+  vote; Britain quotes KC-5.1.IV whole ("interior regions globally") and shows no interior.
+  Britain: **FIXED** with U7. Europe: **FIXED** by narrowing KC-5.3.IV.B to "... an emergent feminism challenged political and gender hierarchies" (taught through de Gouges; the Americas chapter teaches the demand for the vote).
+- X6b. Facts after 1900 not marked as later: Britain's Labour Party (1906) in a section dated "1787
+  to 1906" and Unilever (1929); Americas' wheat gap "by 1913" and 55 million Europeans to 1914;
+  Middle East's handlooms "steady from 1860 to 1914"; Europe's dyes "By 1914", the Trans-Siberian
+  "By 1904" and settlers "over the next twenty years"; South and Southeast Asia's Roy "1890s to the
+  1930s" and the 1908 handloom count. Britain (Labour Party 1906 "after this unit ends"; section dated "1787 to 1900"; Unilever "long after"), Middle East (handlooms and section dates) and South and Southeast Asia (Roy, 1908, mills "by 1900"): **FIXED**, marked as later. Europe (dyes "By 1914, after this unit ends"; the Trans-Siberian "By 1904, after this unit ends"; settlers "grew most after 1900") and Americas (55 million "runs past 1900"; the wheat gap "By 1913, after this unit ends"): **FIXED**, marked as later.
+
+**Reviewer U (history: Britain, East Asia), 7 findings.** Verified sound: all 33 CED quotations (by
+script, with a negative control); Bairoch's shares; Hatton's crossing times; Feinstein; 62 percent
+women in Japan's private factories, 1900 (Tsurumi); HSBC dates; Lever Brothers in the US; Darby,
+Arkwright, Newcomen and Watt; Corn Laws; cholera deaths; Engels; the Charter Oath; Shimonoseki.
+
+- U1. East Asia: "It changed Japan itself before it built industry" ("Reform first") makes reform
+  and state industry a sequence; the government took the shogun's shipyards in 1868, railway work
+  began in April 1870 (Morel), and the railway, Tomioka and the school system all came in 1872
+  (JRTR, "Dawn of Japanese Railways"; Topic 5.6). **FIXED:** "A new government took power in 1868. It changed Japan itself. In the same years it began to build industry"; heading "Reforming Japan itself" (id unchanged).
+- U2. East Asia mistake box: for 1894 Elman "points instead to a navy split into rival regional
+  fleets, and to crews less well trained"; the training diagnosis is his for 1884 to 1885 (p.
+  317); for the Yalu (pp. 319 to 320) he cites Japan's leadership, faster ships, quick-firing guns
+  and China's shell shortage; the no-unified-fleet half is supported. Same in Topic 5.8. **FIXED:** "For 1894 he points instead to China's fleets, which were never under one command. Japan also had faster ships, quick-firing guns and better naval leadership. Some Chinese ships were short of shells." Topic 5.8 fixed to match. "Better-trained crews" added back to both, since Elman also writes that "Japanese officers and sailors, in contrast, were better trained to manage their ships and guns by 1894" (p. 295).
+- U3. Britain claims KC-5.3.IV.B (demands for women's suffrage) and teaches only Wollstonecraft's
+  aside; the Political card's "From 1869 some women could vote in town elections" is not in the
+  chapter body. **FIXED** by teaching it: Mill presented the women's petition in 1866 (about 1,500 signatures); Parliament refused his 1867 proposal; from 1869 some women who paid local taxes could vote in town elections (History of Parliament; UK Parliament Living Heritage).
+- U4. Britain: "Railways cost far more, so each railway company needed its own act of Parliament";
+  every railway needed an act, for compulsory land purchase, incorporation, limited liability and
+  capital (Business History, 2022). **FIXED:** "Every railway company needed its own act of Parliament. The act let it raise money from many investors and buy the land for its line, even from owners who refused to sell."
+- U5. East Asia, story and Social card: the 1873 conscription law as service for "men of every
+  class" drops Topic 5.6's "though it excused many men". **FIXED:** "But the law excused many men" (story and Social card).
+- U6. Britain, story and mistake box: the Chartists' "five of their six points later became law"
+  drops Topic 5.8's "one only roughly" and the 1918 date. **FIXED:** "five of their six points later became law, one only roughly. Every man over 21 got the vote only in 1918, after this unit ends."
+- U7. Britain claims KC-5.1.IV and shows no interior regions (same as X5b's Britain part).
+  **FIXED** by narrowing KC-5.1.IV with " ... " to the trade-and-migration part the chapter teaches.
+
+### Pass 4 (2026-11-23), seven fresh reviewers
+
+Pass 3 found 40 items, so a fourth pass was run, with the chapters paired a third way. AA: Unit 4
+East Asia and Sub-Saharan Africa; AB: Unit 4 South and Southeast Asia and Europe; AC: Unit 4
+Middle East and the Americas; AD: Unit 5 Britain and the Americas; AE: Unit 5 Europe and the
+Middle East; AF: Unit 5 East Asia and South and Southeast Asia; AG: CED and consistency, all twelve.
+
+**Reviewer AE (history: Europe, the Middle East), 4 findings.** Verified sound: all 26 CED
+quotations and labels (by script); optional examples; Bismarck 1884 (GHDI); Beinin (MERIP 1981);
+Aleppo handlooms (Pamuk and Williamson); the 1838 cloth price; German railway lengths; the 1870
+Bombay cable; the New Order; the Ottoman telegraph from 1855; links; mistake boxes.
+
+- AE1. Middle East: "From 1820 the most important crop was a new one, long-staple cotton"; 1820
+  was a few trial bales; commercial planting and export began in 1821 and it became the leading
+  crop over the next few years (ALCOTEXA; Owen, British Academy). Same in Topic 5.6 (line 282).
+  **FIXED:** "In 1821 Egypt began to grow a new crop for sale abroad, long-staple cotton ... Within a few years it was Egypt's most important crop" (ALCOTEXA; Egyptian Cotton Association).
+- AE2. Europe: KC-5.3.IV.B cut to "... an emergent feminism challenged political and gender
+  hierarchies" drops "Demands for women's suffrage", and the chapter teaches no demand for women's
+  political rights; de Gouges's Article 6 does make that demand. (Supersedes the pass 3 narrowing.)
+  **FIXED:** KC-5.3.IV.B quoted whole; "Her Article 6 said that all citizens, women and men, should take part in making the law, in person or through representatives."
+- AE3. Europe: "joined most of Italy into one kingdom in 1861, and Rome was added in 1870" omits
+  Venetia (1866); the card's "Italy was unified in 1861" overstates. Same in Topic 5.2 (line 284).
+  **FIXED:** "Venetia was added in 1866, and Rome in 1870"; card "Most of Italy was joined into one kingdom in 1861".
+- AE4. Europe quotes KC-5.1.I.B but never teaches coal-burning steam power on the Continent or the
+  fossil fuels' greater energy (the Britain chapter does). **FIXED** by dropping KC-5.1.I.B and its quotation from Europe (Britain and the Americas claim and teach it).
+
+**Reviewer AD (history: Britain, the Americas), 4 findings.** Verified sound: all 45 CED quotations
+(by script, with a negative control); links; Bolívar (Bertrand); Hatton; Cromford's child workers;
+White on coal; Feinstein; Riis; Manchester 1773; Britain's and the Americas' dates and figures.
+
+- AD1. Britain, section 02 box: the pass 3 cut of KC-5.1.IV removes "in interior regions globally",
+  the point of the Key Concept, so the cut changes its meaning; Britain teaches no interior.
+  (Supersedes the pass 3 narrowing, U7.) **FIXED** by dropping KC-5.1.IV and its quotation from Britain (Europe, the Americas and South and Southeast Asia claim, quote whole and teach it); the 1830 railway, the crossings and the 1866 cable stay in the story.
+- AD2. Americas claims KC-5.1.II.B (US and European share rising during the first industrial
+  revolution; Asian and Middle Eastern shares falling) and teaches neither part; its only share
+  claim is for 1900. **FIXED** by dropping KC-5.1.II.B from the Americas (Britain and South and Southeast Asia claim and teach it).
+- AD3. Britain: "By 1886 he had registered the Sunlight name in the United States"; filed 2 August
+  1886, registered 24 May 1887 (USPTO Reg. No. 0014441, via Justia). Same in Topic 5.7. **FIXED:** "In 1886 he applied to register the Sunlight name in the United States, and it was registered in 1887." Topic 5.7 fixed to match.
+- AD4. Americas: after 1763 "the colonists no longer needed British soldiers to guard them" states
+  an interpretation as fact; Pontiac's War began in 1763 and Britain kept about 10,000 troops.
+  Same in Topic 5.2. **FIXED:** "With France gone as a nearby threat, many colonists felt less need for British soldiers to guard them." Topic 5.2 fixed to match.
+
+**Reviewer AF (history: East Asia, South and Southeast Asia), 1 finding; East Asia has none.**
+Verified sound: all CED quotations and labels (by script, with a negative control); claims lines;
+links; Elman 2004 read in full (the mistake box is accurate); Woren's original; the Tongwen Guan
+(98 applied, 30 admitted); HSBC; Tsurumi; India's cloth-trade figures; Bairoch's shares; the
+telegraph before and after 1870; Meiji, Qing and Indian dates.
+
+- AF1. South and Southeast Asia, section 03 mistake box: "What fell was its share of the world's
+  manufactured goods. The falling share is the change" reads as "only the share fell", against
+  the chapter's own "It lost ground, not only share" and Bairoch's per-person index (7 in 1750, 2
+  in 1880; Clingingsmith and Williamson, LSE GEHN). **FIXED:** "But do not write that only its share fell, either. By Bairoch's estimates, India also made fewer goods in all, and fewer per person. That fall is the change. The weaving that went on is the continuity."
+
+**Reviewer AG (CED and consistency, all twelve chapters), Unit 5 items.**
+
+- AG1c. Americas quotes KC-5.1.I.B (internal combustion engine; fossil fuels revolution), KC-5.1.IV
+  (the telegraph) and KC-5.1.VI.C (pollution, poverty, crime, public health, infrastructure)
+  whole, and teaches only part of each. KC-5.1.I.B and KC-5.1.VI.C **FIXED** by dropping them from the Americas (Britain teaches both); KC-5.1.IV **FIXED** by teaching it whole: the 1861 transcontinental telegraph and Powell's 1869 expedition, sent west by train to Green River (USGS).
+- AG1e. Europe quotes KC-5.3.I.C ("Enlightenment ideas and religious ideals influenced various
+  reform movements") and ties no reform to either. **FIXED** by teaching it (Europe is the only chapter that teaches the end of serfdom): liberal demands "grew from Enlightenment ideas, such as natural rights and the separation of powers"; the Quaker founders of the 1787 society, with a link phrase to the Britain chapter.
+- AG3. Americas: "Its win in 1763 had pushed France out of North America" against the same
+  chapter's Louisiana sale of 1803; France lost Canada and the land east of the Mississippi.
+  **FIXED:** "Its win in 1763 had taken Canada and the land east of the Mississippi River from France."
+- AG4. Americas: "So he sold Louisiana" gives Saint-Domingue's loss and the coming war as the whole
+  cause. **FIXED:** "In 1800 Spain had agreed to give Louisiana ... back to France ... Partly for these reasons, he sold Louisiana to the United States."
+- AG5. East Asia's tariffs "only in 1911" and the Middle East's parliament "did not meet again
+  until 1908" are not marked as after the unit. **FIXED:** "until 1908, after this unit ends"; "only in 1911, after this unit ends".
+
+**Pass 4 self-audit, Europe, the Middle East, East Asia and South and Southeast Asia.** Europe:
+KC-5.3.I.A's empiricism; KC-5.1.I.D's spread to the US and Japan; KC-5.1.I.E's electricity
+(Siemens and Halske, Berlin 1879) and precision machinery; socialism defined; KC-5.1.V.D dropped
+(Britain teaches all four kinds of reform). Middle East: KC-5.1.V.B's Qing reforms and KC-5.1.II.B's
+rising Western share and India's fall, by link phrases. East Asia: KC-5.1.II.B's Western share
+(Bairoch: about a quarter in 1750, over 80 percent by 1900); KC-5.1.III.B's new finance (HSBC's
+1874 Qing loan, the first public loan) and other transnational businesses; KC-5.1.I.D's spread.
+South and Southeast Asia: KC-5.1.II.B's rising Western share; KC-5.1.IV's increased trade taught
+and "exploration" cut as a list item; the 1901 census marked as just after the unit. **FIXED.**
+
+**Pass 4 self-audit, Britain and the Americas.** Britain: KC-5.1.II.B's US share (7 percent by
+1860, Bairoch); KC-5.1's availability and variety; KC-5.1.V.A's hours and conditions; KC-5.3.I.C
+tied to the Enlightenment (Wollstonecraft's trust in reason) and quoted whole with a linked
+sentence on serfdom's end in Europe. Americas: KC-5.3.I.C's expanded suffrage (the 1870 amendment
+and the Southern laws of the 1890s) and the same linked serfdom sentence; KC-5.1.I.D cut to its
+taught list item. All facts after 1900 marked. **FIXED.**

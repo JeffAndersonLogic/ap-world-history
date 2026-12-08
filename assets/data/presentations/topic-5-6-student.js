@@ -170,11 +170,11 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "terms": [
           {
             "word": "Control of farming",
-            "note": "the state buys crops cheap and sells cotton abroad (long-staple cotton from 1820)"
+            "note": "the state buys crops cheap and sells cotton abroad (long-staple cotton from 1821)"
           },
           {
             "word": "Foreign machines",
-            "note": "European machines and experts; drafted workers; British cloth kept out"
+            "note": "European machines and experts; drafted workers; British cloth limited"
           }
         ],
         "result": {
@@ -316,12 +316,12 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "text": "The old lords' domains are **abolished**: one central state."
           },
           {
-            "label": "Army",
-            "text": "Samurai lose their privileges; men of **every class** are drafted."
-          },
-          {
             "label": "1872",
             "text": "A national **school system** begins."
+          },
+          {
+            "label": "1873",
+            "text": "Men of **every class** are drafted, with many exemptions; by **1876** samurai lose the right to wear swords."
           },
           {
             "label": "Tax",

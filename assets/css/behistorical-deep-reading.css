@@ -174,6 +174,32 @@ textarea:focus-visible,
 .dr-note.howknow b{color:var(--accent-deep)}
 .dr-note.misconception{background:var(--clean);border:1px dashed var(--bronze)}
 .dr-note.misconception b{color:var(--bronze)}
+/* "What the College Board says": the course's own words, cool grey and a steel
+   top rule, so it reads as a different kind of box from "How we know" (warm
+   tint, accent edge) and is never mistaken for evidence. Steel on this grey is
+   about 15:1. One paragraph per College Board item. */
+.dr-note.cb{background:#eef0f0;border:1px solid #c9cdcf;border-top:3px solid var(--steel)}
+.dr-note.cb b{color:var(--steel)}
+.dr-note.cb p + p{margin-top:.6rem}
+.dr-note.cb a{color:var(--oxidized)}
+details.dr-note.cb > summary{list-style:none;cursor:pointer}
+details.dr-note.cb > summary::-webkit-details-marker{display:none}
+details.dr-note.cb > summary b{display:block}
+details.dr-note.cb .cb-short{margin:0}
+details.dr-note.cb .cb-more{display:inline-block;margin-top:.5rem;min-height:24px;padding:.2rem 0;font-family:var(--font-ui);font-size:.74rem;font-weight:700;letter-spacing:.04em;color:var(--oxidized);text-decoration:underline;text-underline-offset:.18em}
+details.dr-note.cb .cb-more::before{content:"\25B8\00a0"}
+details.dr-note.cb[open] .cb-more::before{content:"\25BE\00a0"}
+details.dr-note.cb[open] .cb-more{font-size:0}
+details.dr-note.cb[open] .cb-more::after{content:"Hide the exact words";font-size:.74rem}
+details.dr-note.cb .cb-body{margin-top:.6rem;padding-top:.6rem;border-top:1px solid #c9cdcf}
+@media print{details.dr-note.cb .cb-more{display:none}}
+/* "The story in short", at the top of a regional chapter: five numbered plain
+   sentences on clean paper with a steel edge, larger than body notes because
+   it is meant to be read first and slowly. */
+.dr-inshort{background:var(--clean);border:1px solid var(--rule);border-left:5px solid var(--steel);padding:1.1rem 1.3rem;margin:1.1rem 0 .4rem;max-width:68ch}
+.dr-inshort h2{font-family:var(--font-display);font-size:1.05rem;letter-spacing:.04em;color:var(--steel);margin:0 0 .5rem}
+.dr-inshort ol{margin:.4rem 0 0 1.3rem;padding:0}
+.dr-inshort li{font-size:1rem;line-height:1.7;margin:.25rem 0}
 .dr-note.argue{background:var(--clean);border:1px solid var(--rule);border-left:4px solid var(--bronze);max-width:72ch;margin-top:1.6rem}
 .dr-note.argue b{color:var(--bronze)}
 .dr-note.argue p{font-size:.95rem}
@@ -232,6 +258,16 @@ textarea:focus-visible,
 /* State is carried by the button labels and by the status text. This border is
    a second, redundant signal, never the only one: 1.4.1 is not satisfied by a
    colour change and neither is a projector at the back of a classroom. */
+/* While a section is being read, its controls stay on screen as the student
+   scrolls through it (sticky inside its own section), so Pause and Stop are
+   never a long scroll back up on a phone. */
+/* The mount, not the control, is what sticks: sticky holds an element inside
+   its parent's box, and the control's parent is the mount itself. */
+.bh-listen-mount:has(> .bh-listen[data-state="playing"]),.bh-listen-mount:has(> .bh-listen[data-state="paused"]){position:sticky;top:0;z-index:30}
+.bh-listen[data-state="playing"],.bh-listen[data-state="paused"]{box-shadow:0 2px 6px rgba(26,28,29,.12)}
+.bh-listen-chapter:empty{display:none}
+.bh-listen-chapter{margin-top:.9rem}
+.bh-listen-chapter-btn{min-height:36px;padding:.5rem 1rem;border-color:var(--bronze);color:var(--oxidized);font-weight:700}
 .bh-listen[data-state="playing"]{border-left-color:var(--oxidized);background:#f7f1e3}
 .bh-listen[data-state="paused"]{border-left-color:var(--iron);background:#f7f1e3}
 
