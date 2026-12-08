@@ -505,7 +505,7 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'The civilizing mission claimed that ruling other peoples was a duty, even a sacrifice, because the rulers brought schools, railways, law, medicine, an end to the slave trade.',
           'It was older than Darwin. In his Minute on Indian Education of 2 February 1835, Thomas Macaulay argued for English-language schooling in British India to form "a class of persons, Indian in blood and colour, but English in taste, in opinions, in morals, and in intellect."',
-          'In 1899, as the United States decided whether to keep the Philippines, taken from Spain in 1898, Rudyard Kipling published "The White Man\'s Burden," urging Americans to rule. Its first stanza calls the Filipinos "Half-devil and half-child." Students read that stanza in the Primary Source (Module 08), so name it here and do not analyze it.',
+          'In 1899, as the United States decided whether to keep the Philippines, taken from Spain in 1898, Rudyard Kipling published "The White Man\'s Burden," urging Americans to rule. Its first stanza calls the peoples the Americans were taking over "Half-devil and half-child." Students read that stanza in the Primary Source (Module 08), so name it here and do not analyze it.',
           'That is paternalism: treating whole peoples as children who need a guardian. The argument hid two things: the people being "civilized" were never asked, and they already had civilizations of their own.'
         ],
         ask: 'Why is calling rule a "burden" a powerful argument?',
@@ -542,13 +542,17 @@ window.BEHISTORICAL_TEACHING = {
       }
     },
     {
-      phase: 'context', kind: 'sentence-frame', eyebrow: 'IV · A Duty to "Civilize" · Contextualize It',
+      phase: 'context', kind: 'story-scene', eyebrow: 'IV · A Duty to "Civilize" · Contextualize It',
       kc: 'KC-5.2.III', title: 'Contextualize: put one thing inside the bigger story.',
       footer: 'The skill is 4.B: one specific thing, the bigger story it sits in, and how they connect.',
       template: {
-        frame: '{{A specific thing}} happened inside {{a bigger historical story}}: {{how the bigger story explains it}}.',
-        exampleLabel: 'Filled in',
-        example: '**A Pears\' Soap advertisement of 1899 that borrowed Kipling\'s "White Man\'s Burden"** happened inside **a time when arguments for empire filled magazines and newspapers at home**: **the company expected ordinary readers to recognize the phrase, so the civilizing mission had become an everyday idea**.'
+        caption: 'Pears\' Soap advertisement, Cosmopolitan, 1899 (Library of Congress)',
+        steps: [
+          { label: 'The thing', text: 'This soap advertisement of 1899 borrows Kipling\'s **"White Man\'s Burden."**' },
+          { label: 'Bigger story', text: 'Arguments for empire filled **magazines and newspapers** at home.' },
+          { label: 'Connect', text: 'A company borrows only a phrase its readers **already know**.' },
+          { label: 'So', key: true, text: 'The **civilizing mission** had become an everyday idea.' }
+        ]
       },
       notes: {
         minutes: 3,
@@ -560,7 +564,7 @@ window.BEHISTORICAL_TEACHING = {
           'Students do Ferry in the Skill Builder'
         ],
         land: [
-          'Model the move out loud with the advertisement on screen if you can (it is an Evidence Lab card): a Pears\' Soap advertisement printed in the advertising pages of the American magazine Cosmopolitan in 1899 (Library of Congress). A naval officer washes his hands; the words read "The first step towards lightening The White Man\'s Burden is through teaching the virtues of cleanliness."',
+          'Model the move out loud with the advertisement on screen (it is also an Evidence Lab card): a Pears\' Soap advertisement printed in the advertising pages of the American magazine Cosmopolitan in 1899 (Library of Congress). A naval officer washes his hands; the words read "The first step towards lightening The White Man\'s Burden is through teaching the virtues of cleanliness."',
           'Specific thing: the advertisement. Bigger story: arguments for empire carried to millions of readers in print. Connection: a company only borrows a phrase its customers already know, so the advertisement is evidence of how far the civilizing mission had spread.',
           'Context has to explain, not just come before. "In 1899 there was imperialism" is not yet contextualization.',
           'The Skill Builder (Module 05) asks students to contextualize Ferry\'s speech of 28 July 1885 themselves, so this model uses a different object on purpose.'
@@ -709,13 +713,13 @@ window.BEHISTORICAL_TEACHING = {
       notes: {
         minutes: 2,
         keys: [
-          'Pears\' Soap, Cosmopolitan, 1899',
-          'An idea sold, literally, at home',
+          'Back to the Rhodes Colossus, Punch, 1892',
+          'The opening picture, now with its arguments',
           'The sentence answers objective A',
           'Hand off to 6.2: how they took the land'
         ],
         land: [
-          'The picture returns to the 1899 Pears\' Soap advertisement: by the end of the century the civilizing mission was being used to sell soap to readers who would never see a colony.',
+          'The picture returns to the Rhodes Colossus from the opening slide. Students can now name the arguments a British reader of Punch brought to it: race, nation and duty. Next topic: how states like Britain actually took the land under his feet.',
           'This sentence answers learning objective A: the ideologies contributed to imperialism by persuading the people an empire needed at home, and none of them asked the people it was about.',
           'Leave the 6.2 question open; do not answer it. Topic 6.2 asks how states used their power to take and hold territory.'
         ],

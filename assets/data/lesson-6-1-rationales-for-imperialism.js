@@ -98,18 +98,18 @@ window.BEHISTORICAL_LESSON = {
     intro: "This topic is about arguments, and arguments have places too. Many were made in the capitals of the countries building empires, in speeches, books, and newspapers, and they were aimed at places those countries wanted to rule. This map marks only the places this topic names.",
     url: "../assets/images/instructional-maps/topic-6-1.svg",
     sourceUrl: "../assets/images/instructional-maps/topic-6-1.svg",
-    caption: "BeHistorical reference map. Dots mark cities where arguments for empire were made or organized; shaded regions mark places an argument was about. Regions are approximate.",
+    caption: "BeHistorical reference map. Dots mark places named in this topic; shaded regions mark places these arguments and events were about. Regions are approximate.",
     notes: [
-      "Find Paris and Berlin, where Ferry and Bülow made their speeches, and London, where the missionary societies were based.",
+      "Find Paris and Berlin, where Ferry and Bülow made their speeches, and London, where the London Missionary Society and the Church Missionary Society were founded.",
       "Follow arrow 1 from Paris to Madagascar: in 1885 Jules Ferry urged France's parliament to vote money for an expedition there.",
       "Follow arrow 2 from Berlin to China: in 1897 Bernhard von Bülow told Germany's parliament that Germany demanded its \"place in the sun.\"",
-      "Find India, Vietnam, the Philippines, and southern Africa, and read what the key says was argued about each.",
+      "Find India, Vietnam, the Philippines, and southern Africa, and read what the key says happened or was argued about each.",
       "Notice the distance: the people each argument was about lived far from the rooms where it was made."
     ],
     key: [
       { label: "Paris", detail: "In July 1885 Jules Ferry urged the Chamber of Deputies to vote money for an expedition to Madagascar, and Georges Clemenceau answered him." },
       { label: "Berlin", detail: "In 1897 Bernhard von Bülow told the German parliament that Germany demanded \"our place in the sun,\" in a speech about German claims in China." },
-      { label: "London", detail: "From the 1790s, missionary societies paid for by churchgoers sent missionaries to Asia, Africa, and the Pacific." },
+      { label: "London", detail: "The London Missionary Society (1795) and the Church Missionary Society (1799), paid for by churchgoers, sent missionaries to Asia, Africa, and the Pacific." },
       { label: "India", detail: "In 1835 Thomas Macaulay argued for English-language schools in British India." },
       { label: "Vietnam", detail: "In 1858 France and Spain sent warships, giving the execution of Catholic missionaries as a reason." },
       { label: "The Philippines", detail: "In 1899 Rudyard Kipling urged the United States, which had just taken the Philippines, to \"Take up the White Man's burden.\"" },
@@ -153,7 +153,7 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "In 1859 Charles Darwin explained how living things change over many generations. In 1864 **Herbert Spencer** called the idea **\"survival of the fittest.\"**",
           "**Social Darwinism** carried the idea to human races and nations: they compete like animals, so the strong rightly rule the weak. It dressed an old **racial hierarchy** in the language of science.",
-          "Its trick was to turn power into proof: ruling others was taken as evidence of being \"fitter.\" **Spencer himself opposed imperialism all his life.**"
+          "Its trick was to turn power into proof: ruling others was taken as evidence of being \"fitter.\" **Cecil Rhodes** wrote in 1877 that the British were \"the finest race in the world.\" **Spencer himself opposed imperialism all his life.**"
         ],
         image: {
           title: "Herbert Spencer",

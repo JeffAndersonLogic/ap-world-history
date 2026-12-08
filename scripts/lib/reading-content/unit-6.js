@@ -165,7 +165,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "In 1899 the British poet Rudyard Kipling urged the United States, which had just taken the Philippines, to \"Take up the White Man's burden,\" and he called the Filipinos \"Half-devil and half-child.\" That is <span class=\"kt\">paternalism</span>: treating whole peoples as children who need a guardian, for their own good."
+            "html": "In 1899 the British poet Rudyard Kipling urged the United States, which had just taken the Philippines, to \"Take up the White Man's burden,\" and he called the peoples the Americans were taking over \"Half-devil and half-child.\" That is <span class=\"kt\">paternalism</span>: treating whole peoples as children who need a guardian, for their own good."
           },
           {
             "type": "p",

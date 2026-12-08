@@ -25,10 +25,9 @@
  *      effectively apostasy, so almost nobody took it. A standard the ruler
  *      alone judges, and that nobody can pass, is the mechanism of the civilizing
  *      mission written in law.
- *   3. Missionaries produced the most damaging evidence against the Congo Free
- *      State. A chapter that treats them only as instruments of empire cannot
- *      explain Alice Seeley Harris's photographs, and a student who holds both
- *      facts has an argument rather than a label.
+ *   3. Missionaries served empire and also exposed its abuses (the Congo is
+ *      Topic 6.2's, so it is a one-sentence bridge here). A student who holds
+ *      both facts has an argument rather than a label.
  */
 
 module.exports = {
@@ -51,7 +50,7 @@ module.exports = {
       `<b>01 Social Darwinism:</b> what Spencer wrote, what Darwin did not write, and why an argument that cannot be disproved is so useful.`,
       `<b>02 Nationalism:</b> why a colony with no profit in it was still worth taking, and what a map on a classroom wall was doing.`,
       `<b>03 The civilizing mission:</b> the standard nobody could pass, written into French and British law.`,
-      `<b>04 Religious conversion:</b> missionaries as agents of empire and as its most damaging witnesses, both at once.`,
+      `<b>04 Religious conversion:</b> missionaries as agents of empire and as some of its sharpest critics, both at once.`,
       `<b>Then the closing section</b>, which turns all of it into comparison sentences you can write.`
     ]
   },
@@ -124,9 +123,8 @@ module.exports = {
         {
           heading: 'The argument at home',
           blocks: [
-            { p: `Nationalism is the rationale most often aimed at a mass electorate, because by the <span class="num">1880</span>s in Britain and France a widening franchise and a cheap press meant colonial policy was public argument. In <span class="num">1885</span> Jules Ferry defended expansion to the French Chamber on three grounds at once, economic outlets for French industry, a duty toward what he called inferior races, and the standing of France among nations, and the third spoke to a country that had been defeated by Germany in <span class="num">1870</span> and <span class="num">1871</span>.` },
+            { p: `Nationalism is the rationale most often aimed at a mass electorate, because by the <span class="num">1880</span>s a widening franchise in Britain (<span class="num">1867</span>, <span class="num">1884</span>), universal male suffrage in France and a cheap press meant colonial policy was public argument. In <span class="num">1885</span> Jules Ferry defended expansion to the French Chamber on three grounds at once, economic outlets for French industry, a duty toward what he called inferior races, and the standing of France among nations, and the third spoke to a country that had been defeated by Germany in <span class="num">1870</span> and <span class="num">1871</span>.` },
             { p: `The apparatus of persuasion was ordinary and everywhere: school atlases with the empire in one color, illustrated weeklies, adventure fiction for boys, international exhibitions with reconstructed villages, and the missionary lantern-slide lecture in a parish hall. The point of a map on a schoolroom wall is not information. It is that a child learns the shape of the nation's greatness before learning any argument about it, and an adult who has known that map since childhood does not experience empire as a policy.` },
-            { p: `Topic 6.2 tells a later example, <b>Fashoda</b> in <span class="num">1898</span>, when French and British forces met on the Upper Nile and their governments came close to war over a place that is hard to explain by the ground's profit alone. France withdrew.` },
             { note: {
               kind: 'howknow',
               label: 'How we know: this argument was made in public, on purpose',
@@ -144,7 +142,6 @@ module.exports = {
         ['Positional good', 'Something whose value depends on having more of it than a rival, which is why unprofitable colonies were still worth taking.'],
         ['Prestige imperialism', 'Annexation undertaken for national standing rather than return, common among latecomer states after 1871.'],
         ['Pre-emptive claim', 'Territory taken chiefly to deny it to a competitor, which drove the pace of the 1880s.'],
-        ['Fashoda', 'The 1898 Upper Nile confrontation (Topic 6.2) that brought France and Britain close to war over ground hard to explain by its profit alone.'],
         ['Popular imperialism', 'Empire sold to a mass electorate through press, schoolbooks, exhibitions and fiction rather than argued in cabinet alone.']
       ]
     },
@@ -172,7 +169,7 @@ module.exports = {
           blocks: [
             { p: `France wrote the offer down, which is why French colonial law is the best evidence available for this mechanism. Under the <b>sénatus-consulte</b> of <span class="num">1865</span>, Muslim Algerians were French <em>subjects</em> and could apply to become French <em>citizens</em>. The condition was that an applicant renounce the jurisdiction of Muslim personal-status law in matters such as marriage and inheritance, which was widely understood by Algerian Muslims as a renunciation of Islam itself. The offer stood for decades. The number who took it ran to a few thousand out of a population of millions.` },
             { p: `Alongside it ran the <b>code de l'indigénat</b>, formalized in Algeria in <span class="num">1881</span> and extended elsewhere, a separate body of punishable offenses that applied to subjects and not to citizens, under which an administrator could impose fines and imprisonment without a court. So the same state that promised assimilation maintained in law a category of person to whom ordinary legal protection did not extend. The two are not a contradiction the historian has to resolve. They are the mechanism: a door that is open in principle, priced so that almost nobody can walk through it, beside a legal regime that governs everyone who does not.` },
-            { p: `British practice reached a similar place by a different route. India after <span class="num">1858</span> was governed on the premise of eventual fitness for self-government, and Indians who did exactly what Macaulay proposed, taking English degrees, entering the professions, qualifying for the Indian Civil Service, found the senior grades effectively closed, the examination held in London until well into the twentieth century, and the promise deferred. The Indian National Congress, founded in <span class="num">1885</span>, was assembled largely out of that educated class, which is the outcome this section should leave you with: an argument that creates a group qualified by its own stated standard, and then refuses the standard, produces exactly the leadership that will eventually use it against the argument. Topic 6.3 is what they did with it.` }
+            { p: `British practice reached a similar place by a different route. India after <span class="num">1858</span> was governed under Queen Victoria's proclamation, which promised Indians fair admission to government offices, and Indians who did exactly what Macaulay proposed, taking English degrees, entering the professions, qualifying for the Indian Civil Service, found the senior grades effectively closed, the examination held in London until well into the twentieth century, and the promise deferred. The Indian National Congress, founded in <span class="num">1885</span>, was assembled largely out of that educated class, which is the outcome this section should leave you with: an argument that creates a group qualified by its own stated standard, and then refuses the standard, produces exactly the leadership that will eventually use it against the argument. Topic 6.3 is what they did with it.` }
           ]
         }
       ],
@@ -197,8 +194,8 @@ module.exports = {
       accent: 'oxide',
       name: 'The Missionaries Were Both Things at Once',
       navLabel: 'Conversion',
-      dates: '1792 to 1908 &nbsp;·&nbsp; Livingstone, the societies, and the Congo evidence',
-      thesis: `Religious conversion converted a foreign presence into a duty, and it is the rationale that most resists a single verdict, because the same movement that supplied empire with personnel, maps and a moral vocabulary also produced evidence that helped bring down the Congo Free State.`,
+      dates: '1792 to 1900 &nbsp;·&nbsp; Livingstone, the societies, and the mission schools',
+      thesis: `Religious conversion converted a foreign presence into a duty, and it is the rationale that most resists a single verdict, because the same movement that supplied empire with personnel, maps and a moral vocabulary also trained many of empire's later critics and helped expose its abuses.`,
       parts: [
         {
           heading: 'What the missionary movement was',
@@ -209,9 +206,9 @@ module.exports = {
           ]
         },
         {
-          heading: 'The Congo, where the movement turned on the empire',
+          heading: 'Both things at once',
           blocks: [
-            { p: `The strongest case against reading missionaries as simply instruments comes from Leopold II's Congo Free State, which Topic 6.2 covers. Missionaries living there, among them the Baptist <b>Alice Seeley Harris</b> and the African American Presbyterian <b>William Sheppard</b>, gathered much of the evidence of its violence, and their photographs and testimony fed the reform campaign that pressed Belgium to take the colony from its king in <span class="num">1908</span>. The reform movement wanted a better empire, not an end to empire. But a student who claims missionaries were only the moral wing of conquest has to explain that evidence.` },
+            { p: `Missionaries could also turn on an empire. In the Congo Free State, which Topic 6.2 covers, missionaries were among those who documented the violence of the rubber regime and carried the evidence to audiences in Britain and the United States. A student who claims missionaries were only the moral wing of conquest has to explain that.` },
             { p: `The long-run effect is the same ambivalence in another form. Mission schools and mission presses produced literacy, printing in local languages and a generation of educated Africans and Asians, and a great many of the leaders of the anticolonial movements in Topics 6.3 and 8.5 were mission-educated. An institution built to make people more like their rulers gave them the tools with which to argue.` },
             { note: {
               kind: 'misconception',
@@ -223,14 +220,14 @@ module.exports = {
       ],
       useThis: {
         tool: `A humanitarian premise with an imperial conclusion. <em>The mechanism is that framing a foreign presence as a rescue, from the slave trade, from famine, from a practice named as barbarous, makes intervention follow from a moral commitment the audience already holds, so no separate argument for conquest has to be made and opposing the conquest reads as indifference to the harm.</em>`,
-        limit: `The same movement produced the Congo evidence, the mission presses and much of the anticolonial leadership, so it cannot be reduced to an arm of the state, and its converts were agents who took what they wanted from it rather than recipients of it.`,
+        limit: `The same movement helped expose abuses in the Congo, ran the mission presses and educated much of the anticolonial leadership, so it cannot be reduced to an arm of the state, and its converts were agents who took what they wanted from it rather than recipients of it.`,
         comparison: `Against the <em>Jesuit missions</em> of Units 3 and 4: those operated within states, Ming and Qing China and Mughal India, that were more powerful than the missionaries' home countries, so accommodation was the strategy and expulsion was always available to the host. The nineteenth-century mission arrived with a gunboat behind it, and the comparison shows that what changed was not the theology but the balance of force.`
       },
       terms: [
         ['Missionary society', 'A subscription-funded voluntary body such as the CMS or LMS, whose need for vivid field reporting shaped what Europe read.'],
         ['Christianity, commerce, civilization', 'Livingstone\'s 1857 formula, which reached an imperial conclusion from an abolitionist premise.'],
-        ['Congo Reform Association', 'Morel\'s 1904 campaign, fed by missionary photography and testimony, which pressed Belgium toward its 1908 annexation.'],
-        ['Alice Seeley Harris', 'The Baptist missionary whose 1904 photographs of Congo mutilation were toured as lantern lectures across Britain.'],
+        ['London Missionary Society', 'Founded in 1795 and paid for by subscriptions; it sent missionaries, Livingstone among them, to Africa and the Pacific.'],
+        ['Abolitionist premise', 'Livingstone\'s claim that commerce and Christianity would end the slave trade, which made intervention sound like rescue.'],
         ['Mission education', 'The schools and presses that spread literacy and printing and trained much of the later anticolonial leadership.']
       ]
     }
@@ -253,8 +250,8 @@ module.exports = {
       },
       {
         category: 'Evidence',
-        title: 'Missionaries supplied the movement and its most damaging witnesses',
-        body: `Livingstone&rsquo;s 1857 pairing of commerce and Christianity reached an imperial conclusion from an abolitionist premise, and mission societies supplied maps, languages, schools and a public reason to intervene. The same movement produced much of the evidence against the Congo Free State (Topic 6.2): missionaries such as Alice Seeley Harris and William Sheppard documented its violence, and their material fed the reform campaign that pressed Belgium to take the colony from its king in 1908. Use this when a question asks whether ideology was cover: it was not one thing, and the ambivalence is the answer.`
+        title: 'Missionaries served empire and supplied some of its sharpest critics',
+        body: `Livingstone&rsquo;s 1857 pairing of commerce and Christianity reached an imperial conclusion from an abolitionist premise, and mission societies supplied maps, languages, schools and a public reason to intervene. The same movement also turned on empire: in the Congo Free State (Topic 6.2) missionaries helped expose the rubber regime's violence, and mission schools trained many later anticolonial leaders. Use this when a question asks whether ideology was cover: it was not one thing, and the ambivalence is the answer.`
       },
       {
         category: 'Causation',

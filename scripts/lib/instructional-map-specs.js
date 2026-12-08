@@ -620,7 +620,7 @@ module.exports = [
     points: [
       { at: [2.35, 48.86], label: 'Paris', note: 'Ferry and Clemenceau, 1885' },
       { at: [13.4, 52.52], label: 'Berlin', note: 'Bülow, 1897' },
-      { at: [-0.13, 51.51], label: 'London', note: 'missionary societies, 1790s', side: 'left' },
+      { at: [-0.13, 51.51], label: 'London', note: 'missionary societies, 1795 and 1799', side: 'left' },
       { at: [46.9, -19], label: 'Madagascar', note: 'French expedition, 1885' }
     ],
     legend: [

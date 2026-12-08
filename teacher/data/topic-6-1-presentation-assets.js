@@ -36,12 +36,13 @@ const KIPLING={url:C+'rudyard-kipling-head-and-shoulders-portrait-facing-right-l
 const LIVINGSTONE={url:C+'david-livingstone-photograph-by-maull-polyblank-wellcome-v0026725-b2f686.jpg',alt:'A sepia studio photograph of a seated man with dark hair and a moustache, in a dark coat and checked trousers, one arm resting on a table beside a rolled paper',credit:'David Livingstone, photograph by Maull & Polyblank, London · Wellcome Collection, CC BY 4.0',ratio:0.737,position:'50% 30%'};
 const CLEMENCEAU={url:C+'georges-clemenceau-nadar-d28afd.jpg',alt:'An oval sepia portrait photograph of a man with short hair and a drooping moustache, in a dark suit and bow tie, looking to the right',credit:'Georges Clemenceau, photograph by Nadar, probably 1870s · Public domain',ratio:0.778,position:'50% 30%'};
 const setTemplate=(phase,add)=>{const s=by(phase);if(s)s.template=Object.assign({},s.template||{},add);return s;};
-setTemplate('question',{visual:Object.assign({},COLOSSUS,{fit:'contain'}),place:'top'});
+setTemplate('question',{visual:Object.assign({},COLOSSUS,{fit:'contain',credit:'Sambourne, The Rhodes Colossus, Punch, 1892 · Public domain'}),place:'top'});
 setTemplate('need',{visual:FERRY});
 setTemplate('science',{visual:SPENCER});
 setTemplate('rhodes',{visual:COLOSSUS});
 setTemplate('duty',{visual:KIPLING});
 setTemplate('clemenceau',{visual:CLEMENCEAU});
+setTemplate('context',{visual:Object.assign({},SOAP,{fit:'contain'})});
 setTemplate('souls',{visual:LIVINGSTONE});
-setTemplate('close',{visual:Object.assign({},SOAP,{fit:'contain'}),place:'top'});
+setTemplate('close',{visual:Object.assign({},COLOSSUS,{fit:'contain',credit:'Sambourne, The Rhodes Colossus, Punch, 1892 · Public domain'}),place:'top'});
 })();

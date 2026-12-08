@@ -60,7 +60,7 @@
         "“I contend that every acre added to our territory means in the future birth to some more of the English race who otherwise would not be brought into existence.”"
       ],
       "caption": "Rhodes wrote this in 1877, at age 23, as a private statement of his ideas. Years later he sent a copy to the journalist W. T. Stead, who printed a version of it after Rhodes died in 1902.",
-      "prompt": "Which ideology is this? Rhodes did not write it for a public audience: what can a private writing tell you that a public speech cannot?"
+      "prompt": "This writing ranks peoples. Which ideology rests on a ranking of races like this, and could another ideology use it too? Rhodes did not write it for a public audience: what can a private writing tell you that a speech cannot?"
     },
     {
       "title": "Livingstone at Cambridge",

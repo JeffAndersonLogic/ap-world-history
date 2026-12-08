@@ -37,7 +37,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "visual": {
           "url": "../assets/images/commons/punch-rhodes-colossus-8330fa.png",
           "alt": "A black-and-white cartoon of a giant man in a pith helmet and boots standing with one foot at each end of the map of Africa, arms spread wide, holding a telegraph wire that runs across the continent",
-          "credit": "Edward Linley Sambourne, The Rhodes Colossus, Punch, 10 December 1892 · Public domain",
+          "credit": "Sambourne, The Rhodes Colossus, Punch, 1892 · Public domain",
           "ratio": 0.772,
           "position": "50% 30%",
           "fit": "contain"
@@ -341,15 +341,40 @@ window.BEHISTORICAL_STUDENT_DECK = {
       }
     },
     {
-      "kind": "sentence-frame",
+      "kind": "story-scene",
       "eyebrow": "IV · A Duty to \"Civilize\" · Contextualize It",
       "title": "Contextualize: put one thing inside the bigger story.",
       "footer": "The skill is 4.B: one specific thing, the bigger story it sits in, and how they connect.",
       "kc": "KC-5.2.III",
       "template": {
-        "frame": "{{A specific thing}} happened inside {{a bigger historical story}}: {{how the bigger story explains it}}.",
-        "exampleLabel": "Filled in",
-        "example": "**A Pears' Soap advertisement of 1899 that borrowed Kipling's \"White Man's Burden\"** happened inside **a time when arguments for empire filled magazines and newspapers at home**: **the company expected ordinary readers to recognize the phrase, so the civilizing mission had become an everyday idea**."
+        "caption": "Pears' Soap advertisement, Cosmopolitan, 1899 (Library of Congress)",
+        "steps": [
+          {
+            "label": "The thing",
+            "text": "This soap advertisement of 1899 borrows Kipling's **\"White Man's Burden.\"**"
+          },
+          {
+            "label": "Bigger story",
+            "text": "Arguments for empire filled **magazines and newspapers** at home."
+          },
+          {
+            "label": "Connect",
+            "text": "A company borrows only a phrase its readers **already know**."
+          },
+          {
+            "label": "So",
+            "key": true,
+            "text": "The **civilizing mission** had become an everyday idea."
+          }
+        ],
+        "visual": {
+          "url": "../assets/images/commons/the-first-step-toward-lightening-the-white-man-s-burden-in-through-tea-33acae.jpg",
+          "alt": "A magazine advertisement: in an oval frame a white-haired naval officer in a white uniform washes his hands at a basin in a ship's cabin, with warships at sea above and boxes of soap on a dock below; beneath the picture the words \"The first step towards lightening The White Man's Burden is through teaching the virtues of cleanliness. Pears' Soap\"",
+          "credit": "Pears' Soap advertisement, Cosmopolitan, 1899 · Library of Congress 2002715038",
+          "ratio": 0.663,
+          "position": "50% 40%",
+          "fit": "contain"
+        }
       }
     },
     {
@@ -503,11 +528,11 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "subtitle": "Next: those were the reasons people gave. How did states actually take and hold the land?",
       "template": {
         "visual": {
-          "url": "../assets/images/commons/the-first-step-toward-lightening-the-white-man-s-burden-in-through-tea-33acae.jpg",
-          "alt": "A magazine advertisement: in an oval frame a white-haired naval officer in a white uniform washes his hands at a basin in a ship's cabin, with warships at sea above and boxes of soap on a dock below; beneath the picture the words \"The first step towards lightening The White Man's Burden is through teaching the virtues of cleanliness. Pears' Soap\"",
-          "credit": "Pears' Soap advertisement, Cosmopolitan, 1899 · Library of Congress 2002715038",
-          "ratio": 0.663,
-          "position": "50% 40%",
+          "url": "../assets/images/commons/punch-rhodes-colossus-8330fa.png",
+          "alt": "A black-and-white cartoon of a giant man in a pith helmet and boots standing with one foot at each end of the map of Africa, arms spread wide, holding a telegraph wire that runs across the continent",
+          "credit": "Sambourne, The Rhodes Colossus, Punch, 1892 · Public domain",
+          "ratio": 0.772,
+          "position": "50% 30%",
           "fit": "contain"
         },
         "place": "top"
