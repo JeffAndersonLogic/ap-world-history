@@ -936,3 +936,51 @@ tied to the Enlightenment (Wollstonecraft's trust in reason) and quoted whole wi
 sentence on serfdom's end in Europe. Americas: KC-5.3.I.C's expanded suffrage (the 1870 amendment
 and the Southern laws of the 1890s) and the same linked serfdom sentence; KC-5.1.I.D cut to its
 taught list item. All facts after 1900 marked. **FIXED.**
+
+### Pass 5 (2026-12-08), seven fresh reviewers
+
+Pass 4 was not clean, so a fifth pass was run on the branch after main was merged into it
+(2026-12-08), with the chapters paired a fourth way. BA: Unit 4 East Asia and Europe; BB: Unit 4
+Sub-Saharan Africa and the Americas; BC: Unit 4 Middle East and South and Southeast Asia; BD: Unit 5
+Britain and East Asia; BE: Unit 5 Americas and Europe; BF: Unit 5 Middle East and South and Southeast
+Asia; BG: CED and consistency, all twelve. Brief: `docs/review-brief-template.md` adapted for the
+chapters, the same as passes 1 to 4. 32 findings, none high severity. Reviewer BG's items are
+listed in both ledgers; each is fixed once. Written here as PENDING, and pushed, before any fix.
+
+**Reviewer BD (history: Unit 5 Britain and East Asia), 3 findings.**
+- BD1. Britain section 03: "In 1838 Manchester's factory owners and merchants began the Anti-Corn Law League." The 1838 body was the Manchester Anti-Corn Law Association (18 September 1838); the national League was formed 20 March 1839 (The Peel Web; Orlando). Topic 5.7's readings say "started a campaign that became the Anti-Corn Law League". Fix: match the topic wording. **PENDING.**
+- BD2. Britain section 02 dates line "1712 to 1860" while the section tells the 1866 cables, the 1869 crossing, Benz 1886 and India's share by 1900. Fix: "1712 to 1900" (optionally section 01 "1624 to 1801"). **PENDING.**
+- BD3. East Asia section 03: "Japan also lost control of its own trade." Japan lost the right to set its own tariffs (1858 treaties, 1866 Tariff Convention), not control of its trade; section 04 says it narrowly. Fix: "Japan also lost the right to set its own tariffs (taxes on imported goods)." **PENDING.**
+
+Verified sound: all CED quotations by script, labels, optional examples, links, Bairoch, Hatton's crossings, and the facts listed in the report.
+
+**Reviewer BE (history: Unit 5 Americas and Europe), 5 findings.**
+- BE1. Americas section 04: "In the 1890s, though, Southern states began passing laws to stop most Black men from voting. Brazil was the last country in the Americas, in 1888." Laws began earlier (Georgia poll tax 1877, South Carolina Eight Box Law 1882, Florida 1885; 1890 to 1908 the wave of new constitutions); and the Brazil sentence, placed after the voting sentences, no longer says what Brazil was last to do. Fix: Brazil sentence after the US 1865 sentence ("the last country in the Americas to end slavery, in 1888"); "From the 1870s, and most of all after 1890, Southern states passed laws to stop most Black men from voting." **PENDING.**
+- BE2. Americas: "Enlightenment" used (inShort, section 01 mistake box, section 04, closing prompt) and never defined. Fix: define it in section 01. **PENDING.**
+- BE3. Europe section 03: "founded Britain's first society against the slave trade" is an unsupported first (an informal Quaker group of six in 1783); the Britain chapter tells it with no "first". Fix: match the Britain chapter. **PENDING.**
+- BE4. Americas section 02: "give Louisiana, west of the Mississippi, back to France" leaves out New Orleans, east of the river, included in 1800 and 1803. Fix: "(the land west of the Mississippi, with the port of New Orleans)". **PENDING.**
+- BE5. Europe section 02: "clergy" undefined. Fix: "(priests and other church leaders)". **PENDING.**
+
+Verified sound: all CED quotations, labels, optional examples, links, and the facts listed in the report.
+
+**Reviewer BF (history: Unit 5 Middle East and South and Southeast Asia), 3 findings.**
+- BF1. South and Southeast Asia section 03 box: KC-5.1.IV quoted with "exploration" cut ("made ... development, and communication possible"), the only cut Key Concept in either chapter, against the chapter header's "whole and word for word", and hard to read. Fix: quote it whole; say in plain words that the chapter does not tell the exploration part. **PENDING.**
+- BF2. Middle East section 05 and closing Economic card: Aleppo's 40,000 handlooms in the 1700s to about 5,000 from 1838 to 1850 reads as caused by factory cloth; the cited source (Pamuk and Williamson 2009, pp. 10-11, citing Issawi) gives about 25,000 in the 1820s and asks how much of the first fall came before the factories. Fix: give the middle figure and the source's doubt. **PENDING.**
+- BF3. South and Southeast Asia (deck, inShort, section 01 thesis, closing prompt): "sold cotton cloth on three continents" leaves out the Americas (Indian cotton on the Manila galleons to Acapulco, Britannica "Manila galleon"; Atlantic re-exports). Fix: "across Asia, Africa and Europe, and some of it reached the Americas". **PENDING.**
+
+Verified sound: the CED quotations otherwise, labels, optional examples, links, and the facts listed in the report.
+
+**Reviewer BG (CED, readability and consistency, all twelve chapters), 11 findings. Its quotation check is stricter than scripts/test/region-chapters.test.js: it matches each quotation against the linked topic's Key Concepts, not the whole unit, and keeps curly apostrophes.**
+- BG1. Unit 5 Europe section 03: "founded Britain's first society against the slave trade" (same as BE3). **PENDING.**
+- BG2. Unit 5 South and Southeast Asia: "How the Company won that power belongs to Units 4 and 6." The Unit 4 chapter says the conquest of India came after its period; the Unit 4 CED has nothing on Company rule. Fix: "The Company came to India as a trader in Unit 4. How it conquered and ruled much of India is a Unit 6 story." **PENDING.**
+- BG3. "Enlightenment" undefined in every Unit 5 chapter (Americas, Europe, Britain) (overlaps BE2). **PENDING.**
+- BG4. Unit 4 Americas and East Asia: "charter" undefined (same as BA3 and BB3). **PENDING.**
+- BG5. Unit 4 Europe: "Mamluk" and "sultan" undefined. Fix: gloss both. **PENDING.**
+- BG6. Unit 4 East Asia: "elite" undefined (same as BA2). **PENDING.**
+- BG7. Unit 5 Americas, Topic 5.5 box: the KC-5.1.I.E quotation leaves "The" outside the marks and changes the CED's curly quotation marks; the only box that is not a sentence quotation. Fix: quote the sentence. **PENDING.**
+- BG8. Unit 5 Americas and Europe: four quotations use ' where the CED prints a curly apostrophe (women's, Smith's, Workers', Gouges's); Britain prints the same sentences with the curly one. Fix: curly in all four. **PENDING.**
+- BG9. Unit 5 Americas: the section 1 box quotes KC-5.3.I.A, which the chapter teaches, but its ced list omits it. Fix: add it. **PENDING.**
+- BG10. Unit 4 Middle East: "An optional College Board example: Omani merchants (Topic 4.4)" sits after the Topic 4.5 KC-4.1.IV quotation; the CED lists Omanis under 4.4 for KC-4.3.II.A.iii. Fix: move it or say where the CED lists it. **PENDING.**
+- BG11. Late dates not marked: Unit 5 Britain "From 1895 to 1902 ... Lord Salisbury"; Unit 5 Europe "From 1892 to 1903, Sergei Witte"; Unit 5 South and Southeast Asia closing Social card "From 1846 to 1940, McKeown"; Unit 4 East Asia "over the next two centuries, peasant farming itself spread". Fix: mark each as running past the unit. **PENDING.**
+
+Verified sound: every other quotation exact and filed under its topic; every ced code taught; every Key Concept of both units quoted by some chapter (35 and 30); optional examples labelled; no sentence over 30 words; links and anchors; cross-chapter facts.

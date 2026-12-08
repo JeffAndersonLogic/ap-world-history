@@ -712,3 +712,50 @@ list items. Sub-Saharan Africa: the Saharan trade "to the Mediterranean"; KC-4.2
 agriculture clause and KC-4.3.II.A.iii's untaught list items cut; KC-4.1.V.B's staples (maize on
 the Gold Coast by about 1700, McCann); KC-4.1.IV.D.ii's Indigenous contribution (cassava flour in
 Brazil). **FIXED.**
+
+### Pass 5 (2026-12-08), seven fresh reviewers
+
+Pass 4 was not clean, so a fifth pass was run on the branch after main was merged into it
+(2026-12-08), with the chapters paired a fourth way. BA: Unit 4 East Asia and Europe; BB: Unit 4
+Sub-Saharan Africa and the Americas; BC: Unit 4 Middle East and South and Southeast Asia; BD: Unit 5
+Britain and East Asia; BE: Unit 5 Americas and Europe; BF: Unit 5 Middle East and South and Southeast
+Asia; BG: CED and consistency, all twelve. Brief: `docs/review-brief-template.md` adapted for the
+chapters, the same as passes 1 to 4. 32 findings, none high severity. Reviewer BG's items are
+listed in both ledgers; each is fixed once. Written here as PENDING, and pushed, before any fix.
+
+**Reviewer BA (history: Unit 4 East Asia and Europe), 3 findings.**
+- BA1. Europe section 04: "They trampled Indigenous fields, which had no fences because there had been no herds to keep out." The Andes had llamas and alpacas (Topic 4.3 First & 10 says so); the Topic 4.3 deep reading names the Caribbean and Mexico and says "often grown without fences". Fix: "They trampled Indigenous fields. Many of those fields had no fences, because few herd animals had lived there before." **PENDING.**
+- BA2. "elite" undefined in East Asia section 04 (thesis, heading, three uses) and Europe section 04 ("In England the old elites won"). Fix: gloss at first use. **PENDING.**
+- BA3. East Asia section 03: "chartered" and "charter" undefined (only Europe defines it). Fix: "had given it a charter (an official grant of special rights) in 1602." **PENDING.**
+
+Verified sound: all 34 CED quotations by script, examples optional, links, Morga and the 1635/1639 orders, and the dates listed.
+
+**Reviewer BB (history: Unit 4 Sub-Saharan Africa and the Americas), 4 findings.**
+- BB1. Americas closing Economic card: "By one estimate, Spanish America produced about four-fifths of the world's silver." drops the 1500 to 1800 span and the after-the-unit marker the story carries. Fix: "...from 1500 to 1800 (a span that runs past this unit)." **PENDING.**
+- BB2. Americas section 1 dates label "c. 1450 to 1600" while the section teaches the Comanche "during the 1700s" and American crops becoming staples. Fix: "c. 1450 to 1750". **PENDING.**
+- BB3. Americas section 3: "chartered" and "charter" undefined. Fix: "gave it a charter (an official license) in 1621". **PENDING.**
+- BB4. Sub-Saharan Africa section 1: "vassals" in the Afonso quotation undefined. Fix: a gloss sentence after the quotation. **PENDING.**
+
+Verified sound: 42 CED quotations by script, labels, optional examples, links, and the facts listed in the report. Unverified, not a finding: "his own sworn account, taken in 1572" (Gualpa); "sworn" not confirmed.
+
+**Reviewer BC (history: Unit 4 Middle East, South and Southeast Asia), 3 findings.**
+- BC1. ME section 4: heading "Persia and Oman drive out the Portuguese" and thesis "Persia and Oman drove out the Portuguese." overstate; the inShort and Political card say "from key ports"; Portugal kept half the customs at Kong from 1625 (Lorimer, Gazetteer of the Persian Gulf I, 1915), kept Mozambique, briefly retook Fort Jesus 1728 to 1729. Fix: "drive the Portuguese from key ports"; thesis "drove the Portuguese out of Hormuz, Muscat and Mombasa". **PENDING.**
+- BC2. ME section 4: "The Songhai Empire controlled West Africa's gold trade and the Sahara's salt mines." Akan gold also went to the Portuguese at Elmina from 1482 (Britannica, western Africa); contradicts the chapter's own later sentence and the Sub-Saharan Africa chapter ("controlled the routes that carried gold north"). Fix: "controlled the desert routes that carried West Africa's gold north. It also controlled the Sahara's salt mines." Same wording in deep-reading-content/topic-4-5.js line 129. **PENDING.**
+- BC3. Undefined words: ME "elite" (lines 194, 321, box), "plunder" (315); SSEA "dynasty" (266 and heading), "besieged" (339). Fix: define at first use. **PENDING.**
+
+Verified sound: all CED quotations by script, labels, optional examples, links, and the dates listed in the report.
+
+**Reviewer BG (CED, readability and consistency, all twelve chapters), 11 findings. Its quotation check is stricter than scripts/test/region-chapters.test.js: it matches each quotation against the linked topic's Key Concepts, not the whole unit, and keeps curly apostrophes.**
+- BG1. Unit 5 Europe section 03: "founded Britain's first society against the slave trade" (same as BE3). **PENDING.**
+- BG2. Unit 5 South and Southeast Asia: "How the Company won that power belongs to Units 4 and 6." The Unit 4 chapter says the conquest of India came after its period; the Unit 4 CED has nothing on Company rule. Fix: "The Company came to India as a trader in Unit 4. How it conquered and ruled much of India is a Unit 6 story." **PENDING.**
+- BG3. "Enlightenment" undefined in every Unit 5 chapter (Americas, Europe, Britain) (overlaps BE2). **PENDING.**
+- BG4. Unit 4 Americas and East Asia: "charter" undefined (same as BA3 and BB3). **PENDING.**
+- BG5. Unit 4 Europe: "Mamluk" and "sultan" undefined. Fix: gloss both. **PENDING.**
+- BG6. Unit 4 East Asia: "elite" undefined (same as BA2). **PENDING.**
+- BG7. Unit 5 Americas, Topic 5.5 box: the KC-5.1.I.E quotation leaves "The" outside the marks and changes the CED's curly quotation marks; the only box that is not a sentence quotation. Fix: quote the sentence. **PENDING.**
+- BG8. Unit 5 Americas and Europe: four quotations use ' where the CED prints a curly apostrophe (women's, Smith's, Workers', Gouges's); Britain prints the same sentences with the curly one. Fix: curly in all four. **PENDING.**
+- BG9. Unit 5 Americas: the section 1 box quotes KC-5.3.I.A, which the chapter teaches, but its ced list omits it. Fix: add it. **PENDING.**
+- BG10. Unit 4 Middle East: "An optional College Board example: Omani merchants (Topic 4.4)" sits after the Topic 4.5 KC-4.1.IV quotation; the CED lists Omanis under 4.4 for KC-4.3.II.A.iii. Fix: move it or say where the CED lists it. **PENDING.**
+- BG11. Late dates not marked: Unit 5 Britain "From 1895 to 1902 ... Lord Salisbury"; Unit 5 Europe "From 1892 to 1903, Sergei Witte"; Unit 5 South and Southeast Asia closing Social card "From 1846 to 1940, McKeown"; Unit 4 East Asia "over the next two centuries, peasant farming itself spread". Fix: mark each as running past the unit. **PENDING.**
+
+Verified sound: every other quotation exact and filed under its topic; every ced code taught; every Key Concept of both units quoted by some chapter (35 and 30); optional examples labelled; no sentence over 30 words; links and anchors; cross-chapter facts.
