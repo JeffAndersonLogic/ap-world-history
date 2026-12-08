@@ -74,7 +74,7 @@ module.exports = {
         ],
         "callout": {
           "label": "AP Thinking, Causation",
-          "raw": "<p><strong>One cause, not the cause.</strong> The College Board asks how ideologies <em>contributed to</em> imperialism. Factories' needs (Topics 6.4 and 6.5) and steamships and guns (Topic 6.2) were causes too. The ideas did a different job: they persuaded people.</p>"
+          "raw": "<p><strong>One cause, not the cause.</strong> The College Board asks how ideologies <em>contributed to</em> imperialism. Factories' needs (Topics 6.4 and 6.5) and industrial steamships and guns (Unit 5) were causes too. The ideas did a different job: they persuaded people.</p>"
         }
       },
       {
@@ -119,7 +119,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "Its trick was to turn power into proof. If Britain ruled India, that showed the British were \"fitter,\" so British rule was natural. Cecil Rhodes, who made a fortune from South African diamonds, wrote in 1877: \"I contend that we are the finest race in the world and that the more of the world we inhabit the better it is for the human race.\""
+            "html": "Its trick was to turn power into proof. If Britain ruled India, that showed the British were \"fitter,\" so British rule was natural. You can see the old racial ranking underneath it in the words of Cecil Rhodes, who made a fortune from South African diamonds. He wrote in 1877: \"I contend that we are the finest race in the world and that the more of the world we inhabit the better it is for the human race.\""
           },
           {
             "type": "p",

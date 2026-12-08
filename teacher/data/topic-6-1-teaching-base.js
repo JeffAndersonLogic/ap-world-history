@@ -198,7 +198,7 @@ window.BEHISTORICAL_TEACHING = {
           'CED p. 116. Learning objective A (Cultural Developments and Interactions): explain how ideologies contributed to the development of imperialism from 1750 to 1900. KC-5.2.III: a range of cultural, religious, and racial ideologies were used to justify imperialism, including Social Darwinism, nationalism, the concept of the civilizing mission, and the desire to religiously convert indigenous populations.',
           'The CED prints no illustrative examples and no sample activity for 6.1. Every person and quotation in this deck is the build\'s choice and is in the claim ledger.',
           'The reasoning process is Causation, and the objective\'s verb is "contributed to." The ideas did not cause empire on their own: they worked by persuading the people an empire needed at home, alongside factories\' needs (6.4, 6.5) and new tools (6.2).',
-          'Owns: the four ideologies and how they contributed. Bridge only: nationalism\'s origins (5.1, 5.2), factories\' needs (5.10, then 6.4 and 6.5), the tools and the conquests themselves (6.2), resistance (6.3).',
+          'Owns: the four ideologies and how they contributed. Bridge only: nationalism\'s origins (5.1, 5.2), factories\' needs (5.10, then 6.4 and 6.5), the tools (Unit 5) and the conquests themselves (6.2), resistance (6.3).',
           'Myths, corrected on the retelling slide: "racist ideas caused imperialism" on their own; "Darwin said empires were natural"; "everyone at home agreed"; "missionaries went to build empires."',
           'Every picture in this deck is a real historical object. None is AI-generated. The Kipling poem, the Pears\' Soap advertisement and the Rhodes quotation use racist language: name it as the evidence, and keep the class on who said it and why.'
         ],
@@ -609,7 +609,7 @@ window.BEHISTORICAL_TEACHING = {
     {
       phase: 'helped', kind: 'branch-tree', eyebrow: 'VI · How the Ideas Helped Cause Empire',
       kc: 'Unit 6: Learning Objective A', title: 'How the ideas helped cause empire.',
-      footer: 'One cause among several: factories\' needs (Topics 6.4, 6.5) and new tools (Topic 6.2) mattered too.',
+      footer: 'One cause among several: factories\' needs (Topics 6.4, 6.5) and industrial tools (Unit 5) mattered too.',
       template: {
         claimLabel: 'The ideas contributed',
         claim: 'They worked on the **people an empire needed at home**.',
@@ -629,7 +629,7 @@ window.BEHISTORICAL_TEACHING = {
           'Other causes: 6.2, 6.4, 6.5'
         ],
         land: [
-          'This is the objective\'s answer. The ideas were not the only cause: factories wanted cotton, rubber and markets (6.4 and 6.5), and steamships, rifles and quinine made conquest possible (6.2).',
+          'This is the objective\'s answer. The ideas were not the only cause: factories wanted cotton, rubber and markets (6.4 and 6.5), and industrial tools such as steamships, rifles and quinine made conquest easier (Unit 5\'s technology; Topic 6.2 shows the conquests).',
           'What the ideas did was different. They persuaded: parliaments to vote the money, young men to volunteer, churchgoers to give, officials to believe they were doing good.',
           'They reinforced each other: Ferry put race, nation and duty in one speech; Bülow put flag and faith in one sentence.',
           'They were hard to argue with: if a conquest succeeded, Social Darwinism called it proof; if a people resisted, the civilizing mission called it a sign they needed civilizing.'

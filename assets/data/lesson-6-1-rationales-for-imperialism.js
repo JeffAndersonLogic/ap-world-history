@@ -56,7 +56,7 @@ window.BEHISTORICAL_LESSON = {
       kc: "Context: persuading people at home"
     },
     {
-      criteria: "I can explain what each of the four ideologies claimed, with one example of someone who made that argument.",
+      criteria: "I can explain what each of the four ideologies claimed, with one example of someone whose words show that idea.",
       kc: "The four ideologies"
     },
     {
@@ -153,7 +153,7 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "In 1859 Charles Darwin explained how living things change over many generations. In 1864 **Herbert Spencer** called the idea **\"survival of the fittest.\"**",
           "**Social Darwinism** carried the idea to human races and nations: they compete like animals, so the strong rightly rule the weak. It dressed an old **racial hierarchy** in the language of science.",
-          "Its trick was to turn power into proof: ruling others was taken as evidence of being \"fitter.\" **Cecil Rhodes** wrote in 1877 that the British were \"the finest race in the world.\" **Spencer himself opposed imperialism all his life.**"
+          "Its trick was to turn power into proof: ruling others was taken as evidence of being \"fitter.\" That ranking shows in **Cecil Rhodes**'s words of 1877: the British were \"the finest race in the world.\" **Spencer himself opposed imperialism all his life.**"
         ],
         image: {
           title: "Herbert Spencer",
@@ -207,7 +207,7 @@ window.BEHISTORICAL_LESSON = {
       {
         title: "How the Ideas Helped Cause Empire",
         bullets: [
-          "The ideas were **one cause among several**: factories' needs (Topics 6.4 and 6.5) and new ships and weapons (Topic 6.2) mattered too.",
+          "The ideas were **one cause among several**: factories' needs (Topics 6.4 and 6.5) and industrial ships and weapons (Unit 5) mattered too.",
           "The ideas **persuaded**: parliaments to vote the money, young men to volunteer, churchgoers to give, officials to believe they were doing good. They **reinforced each other**, and they were **hard to argue with**.",
           "Every one of these arguments was about people who were not in the room when it was made."
         ],
@@ -246,7 +246,7 @@ window.BEHISTORICAL_LESSON = {
       { label: "Connect them", text: "Say how the bigger story explains the specific thing. Example: \"Because towns were competing, the board member argued that a stadium would keep the town from falling behind its neighbors.\"" },
       { label: "Write it in one sentence", text: "Use this frame: \"[Specific thing] happened inside [bigger story]: [how the bigger story explains it].\"" }
     ],
-    prompt: "Now do it with a real speech. On 28 July 1885, Jules Ferry urged France's Chamber of Deputies to vote the government's request for money for a military expedition to Madagascar. He said that France's factories needed new places to sell their goods; that a great nation that stayed at home would \"descend from the first rank to the third or the fourth\"; and that \"the superior races have a right because they have a duty. They have the duty to civilize the inferior races.\" (Translated from French.) First, describe the specific thing: who spoke, where, when, and what he was asking for. Second, name ONE bigger story from the lesson that this speech is part of: rivalry among the great powers after 1871, industrial factories looking for markets (Unit 5), or a parliament that had to be persuaded to pay. Third, explain how that bigger story helps explain why Ferry said what he said. Fourth, write one sentence with the frame.",
+    prompt: "Now do it with a real speech. On 28 July 1885, Jules Ferry urged France's Chamber of Deputies to vote the government's request for money for a military expedition to Madagascar. He said that France's factories needed new places to sell their goods; that a great nation that stayed at home would \"descend from the first rank to the third or the fourth\"; and that the superior races had \"the duty to civilize the inferior races\" (translated from French). First, describe the specific thing: who spoke, where, when, and what he was asking for. Second, name ONE bigger story from the lesson that this speech is part of: rivalry among the great powers after 1871, industrial factories looking for markets (Unit 5), or a parliament that had to be persuaded to pay. Third, explain how that bigger story helps explain why Ferry said what he said. Fourth, write one sentence with the frame.",
     criteria: [
       "I described the specific thing: who spoke, where, when, and what he asked for.",
       "I named one bigger story the speech is part of, with a detail from the lesson.",
@@ -266,13 +266,13 @@ window.BEHISTORICAL_LESSON = {
       ],
       successCriteria: [
         "I can name at least two groups at home whose money, votes, service, or faith an empire needed, and explain why a government had to persuade them.",
-        "I can explain what each of the four ideologies claimed, with one example of someone who made that argument."
+        "I can explain what each of the four ideologies claimed, with one example of someone whose words show that idea."
       ],
-      prompt: "Answer in three steps. (1) Name TWO groups of people at home that a government building an empire in the late 1800s needed, and say what it needed from each. (2) Explain why that meant the government had to persuade them. (3) For EACH of the four ideologies (Social Darwinism, nationalism, the civilizing mission, and the desire to convert people to Christianity), say in one or two sentences what it claimed, and name one person from the lesson who made that argument.",
+      prompt: "Answer in three steps. (1) Name TWO groups of people at home that a government building an empire in the late 1800s needed, and say what it needed from each. (2) Explain why that meant the government had to persuade them. (3) For EACH of the four ideologies (Social Darwinism, nationalism, the civilizing mission, and the desire to convert people to Christianity), say in one or two sentences what it claimed, and name one person from the lesson whose words show that idea (for Social Darwinism, the racial ranking it dressed up as science).",
       responseType: "Checkpoint 1",
       skill: "Contextualization",
       terms: ["persuade", "parliament", "voters", "taxpayers", "money", "soldiers", "enlist", "volunteer", "churchgoers", "missionaries", "newspapers", "officials", "Social Darwinism", "survival of the fittest", "Spencer", "Darwin", "racial hierarchy", "race", "Rhodes", "nationalism", "rank", "place in the sun", "Bülow", "Ferry", "civilizing mission", "duty", "civilize", "Macaulay", "Kipling", "burden", "paternalism", "conversion", "convert", "Christianity", "missionary", "Livingstone", "ideology", "justify"],
-      focus: ["Name two groups at home an empire needed, and what it needed from each.", "Explain why the government had to persuade them.", "Say what each of the four ideologies claimed.", "Name one person who made each argument."]
+      focus: ["Name two groups at home an empire needed, and what it needed from each.", "Explain why the government had to persuade them.", "Say what each of the four ideologies claimed.", "Name one person whose words show each idea."]
     },
     {
       title: "Checkpoint 2: How the Ideas Helped Cause Empire",

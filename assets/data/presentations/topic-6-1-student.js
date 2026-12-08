@@ -417,7 +417,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "branch-tree",
       "eyebrow": "VI · How the Ideas Helped Cause Empire",
       "title": "How the ideas helped cause empire.",
-      "footer": "One cause among several: factories' needs (Topics 6.4, 6.5) and new tools (Topic 6.2) mattered too.",
+      "footer": "One cause among several: factories' needs (Topics 6.4, 6.5) and industrial tools (Unit 5) mattered too.",
       "kc": "Unit 6: Learning Objective A",
       "template": {
         "claimLabel": "The ideas contributed",
