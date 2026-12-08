@@ -302,7 +302,7 @@ window.BEHISTORICAL_LESSON = {
 
   primarySource: {
     title: "Primary Source: Kipling, \"The White Man's Burden\" (1899)",
-    intro: "In February 1899, as the United States decided whether to keep the Philippines, which it had taken from Spain in 1898, the British writer Rudyard Kipling published a poem urging Americans to rule them. This is its first stanza, in the poem's own words and punctuation. The full poem is in the public domain.",
+    intro: "In 1899, as the United States decided whether to keep the Philippines, which it had taken from Spain in 1898, the British writer Rudyard Kipling published a poem urging Americans to rule them. This is its first stanza, in the poem's own words and punctuation. The full poem is in the public domain.",
     text: "Take up the White Man's burden— / Send forth the best ye breed— / Go bind your sons to exile / To serve your captives' need; / To wait in heavy harness, / On fluttered folk and wild— / Your new-caught, sullen peoples, / Half-devil and half-child. (Rudyard Kipling, \"The White Man's Burden,\" 1899)",
     questions: [
       "Kipling calls ruling the Philippines a \"burden.\" Which of the four ideologies does that word belong to, and how can you tell?",

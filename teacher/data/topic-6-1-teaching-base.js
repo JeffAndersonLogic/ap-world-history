@@ -505,7 +505,7 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'The civilizing mission claimed that ruling other peoples was a duty, even a sacrifice, because the rulers brought schools, railways, law, medicine, an end to the slave trade.',
           'It was older than Darwin. In his Minute on Indian Education of 2 February 1835, Thomas Macaulay argued for English-language schooling in British India to form "a class of persons, Indian in blood and colour, but English in taste, in opinions, in morals, and in intellect."',
-          'In February 1899, as the United States decided whether to keep the Philippines, taken from Spain in 1898, Rudyard Kipling published "The White Man\'s Burden," urging Americans to rule. Its first stanza calls the Filipinos "Half-devil and half-child." Students read that stanza in the Primary Source (Module 08), so name it here and do not analyze it.',
+          'In 1899, as the United States decided whether to keep the Philippines, taken from Spain in 1898, Rudyard Kipling published "The White Man\'s Burden," urging Americans to rule. Its first stanza calls the Filipinos "Half-devil and half-child." Students read that stanza in the Primary Source (Module 08), so name it here and do not analyze it.',
           'That is paternalism: treating whole peoples as children who need a guardian. The argument hid two things: the people being "civilized" were never asked, and they already had civilizations of their own.'
         ],
         ask: 'Why is calling rule a "burden" a powerful argument?',
