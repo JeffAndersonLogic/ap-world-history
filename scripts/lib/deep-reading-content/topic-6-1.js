@@ -39,7 +39,7 @@ module.exports = {
   docTitle: 'BeHistorical | Deep Reading | Topic 6.1: The Arguments Made Out Loud',
   eyebrow: 'Topic 6.1 &nbsp;·&nbsp; Deep Reading &nbsp;·&nbsp; AP World History: Modern',
   titleHtml: 'The Arguments Made Out <em>Loud</em>',
-  deck: `Conquest is old. What is new after about <span class="num">1870</span> is the volume of public argument justifying it: newspaper columns, parliamentary speeches, school prize-books, missionary magazines and scientific papers, all explaining to ordinary people at home why taking somebody else's country was right. This chapter takes the four arguments the course names and asks of each one the only question that produces an explanation rather than a definition: what does this argument convert into what?`,
+  deck: `Conquest is old. What is new after about <span class="num">1870</span> is the volume of public argument justifying it: newspaper columns, parliamentary speeches, school prize-books, missionary magazines and scientific papers, all explaining to ordinary people at home why taking somebody else's country was right. This chapter takes the four arguments the course names and asks of each one the question that turns a definition into an explanation: what does this argument convert into what?`,
   meta: ['Four sections', 'Science, nation, mission, faith', 'Read alongside the First & 10'],
   footerNote: 'Topic 6.1 &nbsp;·&nbsp; The Arguments Made Out Loud &nbsp;·&nbsp; Companion to the First &amp; 10',
 
@@ -154,7 +154,7 @@ module.exports = {
       name: 'The Standard Nobody Was Allowed to Pass',
       navLabel: 'Civilizing mission',
       dates: '1835 to 1900 &nbsp;·&nbsp; Macaulay, the mission civilisatrice, Kipling',
-      thesis: `The <span class="kt">civilizing mission</span> converted conquest into obligation. Once rule is described as a duty owed to the ruled, leaving becomes a dereliction rather than a restoration, and because the ruler alone judges when the duty is discharged, the standard can be genuinely offered and never actually met.`,
+      thesis: `The <span class="kt">civilizing mission</span> converted conquest into obligation. Once rule is described as a duty owed to the ruled, leaving becomes a dereliction rather than a restoration, and because the ruler alone judges when the duty is discharged, the standard can be genuinely offered and almost never met.`,
       parts: [
         {
           heading: 'How the argument was constructed',
@@ -200,9 +200,9 @@ module.exports = {
         {
           heading: 'What the missionary movement was',
           blocks: [
-            { p: `It was a mass voluntary movement before it was anything else. The Baptist Missionary Society was founded in <span class="num">1792</span>, the London Missionary Society in <span class="num">1795</span>, the Church Missionary Society in <span class="num">1799</span>, the American Board in <span class="num">1810</span>, financed by small subscriptions from ordinary congregations and sustained by a stream of published letters, magazines and lecture tours. That funding model matters: a society that lives on donations must produce a continuous supply of vivid reporting from the field, which is why the missionary movement generated the largest body of first-hand European description of Africa and the Pacific in the nineteenth century.` },
+            { p: `It was a mass voluntary movement before it was anything else. The Baptist Missionary Society was founded in <span class="num">1792</span>, the London Missionary Society in <span class="num">1795</span>, the Church Missionary Society in <span class="num">1799</span>, the American Board in <span class="num">1810</span>, financed by small subscriptions from ordinary congregations and sustained by a stream of published letters, magazines and lecture tours. That funding model matters: a society that lives on donations must produce a continuous supply of vivid reporting from the field, which is why the missionary movement generated one of the largest bodies of first-hand European description of Africa and the Pacific in the nineteenth century.` },
             { p: `David Livingstone gave the argument its most quoted form in a lecture at Cambridge in <span class="num">1857</span>, promising to go back to Africa "to try to make an open path for commerce and Christianity": commerce and Christianity together, as he argued, would end the East African slave trade by replacing it with legitimate trade. Notice the structure. The stated goal is abolition, which is a genuine humanitarian aim held by people who had campaigned for it at home, and the means require European commercial and eventually political presence, so the humanitarian argument delivers the imperial conclusion without anyone having to argue for the conclusion directly.` },
-            { p: `The practical services to empire were substantial and mostly not conspiratorial. Missionaries mapped, learned and codified languages, reduced them to writing, trained clerks and teachers, and were often the only Europeans with local knowledge when an administration arrived. When a mission was attacked, a government had a public reason to intervene. And conversion was extremely uneven: large in parts of sub-Saharan Africa, the Pacific and Korea, minimal across South Asia and the Muslim world, where an established scholarly religion met the missionary on its own ground and where colonial governments often restrained missionary activity precisely because they feared the political consequences.` }
+            { p: `The practical services to empire were substantial and mostly not conspiratorial. Missionaries mapped, learned and codified languages, reduced them to writing, trained clerks and teachers, and were often the only Europeans with local knowledge when an administration arrived. When a mission was attacked, a government had a public reason to intervene. And conversion was extremely uneven: large in parts of sub-Saharan Africa and the Pacific, minimal across South Asia and the Muslim world, where an established scholarly religion met the missionary on its own ground and where colonial governments often restrained missionary activity precisely because they feared the political consequences.` }
           ]
         },
         {
@@ -221,7 +221,7 @@ module.exports = {
       useThis: {
         tool: `A humanitarian premise with an imperial conclusion. <em>The mechanism is that framing a foreign presence as a rescue, from the slave trade, from famine, from a practice named as barbarous, makes intervention follow from a moral commitment the audience already holds, so no separate argument for conquest has to be made and opposing the conquest reads as indifference to the harm.</em>`,
         limit: `The same movement helped expose abuses in the Congo, ran the mission presses and educated much of the anticolonial leadership, so it cannot be reduced to an arm of the state, and its converts were agents who took what they wanted from it rather than recipients of it.`,
-        comparison: `Against the <em>Jesuit missions</em> of Units 3 and 4: those operated within states, Ming and Qing China and Mughal India, that were more powerful than the missionaries' home countries, so accommodation was the strategy and expulsion was always available to the host. The nineteenth-century mission arrived with a gunboat behind it, and the comparison shows that what changed was not the theology but the balance of force.`
+        comparison: `Against the <em>Jesuit missions</em> of Units 3 and 4: those operated within states, Ming and Qing China and Mughal India, that were more powerful than the missionaries' home countries, so accommodation was the strategy and expulsion remained available to the host. The nineteenth-century mission arrived with a gunboat behind it, and the comparison shows that what changed was not the theology but the balance of force.`
       },
       terms: [
         ['Missionary society', 'A subscription-funded voluntary body such as the CMS or LMS, whose need for vivid field reporting shaped what Europe read.'],
@@ -240,7 +240,7 @@ module.exports = {
     pairs: [
       {
         category: 'Mechanism',
-        title: 'Social Darwinism worked because nothing could disprove it',
+        title: 'Social Darwinism was hard to answer because nothing could disprove it',
         body: `Herbert Spencer wrote "survival of the fittest" in 1864, five years after Origin of Species, and Darwin borrowed it back, which is how a social philosopher's phrase acquired a biologist's authority. The argument had three parts: societies compete as organisms do, the results are visible on a map, and protecting the losers violates a natural law. Skull measurement and, after 1883, Galton's eugenics supplied the appearance of measurement. Its power was structural rather than evidential, because successful resistance proved fitness and unsuccessful resistance proved unfitness, so every outcome confirmed it. The sharpest evidence that a doctrine's work is done by whoever picks it up is that Spencer himself denounced colonial war.`
       },
       {

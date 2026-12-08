@@ -386,6 +386,17 @@ const APPROVED_UNIT5_REWRITE_BLOB = 'd343d0b86fb8cb1fe1a373ad10fbb33bbf82f815';
 const unit5SourcePath = path.join(ROOT, 'scripts', 'lib', 'reading-content', 'unit-5.js');
 const approvedUnit5Rewrite = !fromDisk && fs.existsSync(unit5SourcePath)
   && gitBlobSha(fs.readFileSync(unit5SourcePath, 'utf8')) === APPROVED_UNIT5_REWRITE_BLOB;
+// The Unit 6 pin. scripts/lib/reading-content/unit-6.js holds only Topic 6.1 (6.2 to 6.8 are
+// written by scripts/build-unit6.js from scripts/lib/f10-content.js and are not pinned here).
+// 2026-12-08: Topic 6.1's story-first rewrite, "Selling Empire at Home", written from the CED
+// (scripts/lib/ced-source/unit-6.js, p. 116) and docs/TOPIC-6-1-STORY-DRAFT.md, then corrected
+// through three independent review passes (docs/TOPIC-6-1-CLAIM-LEDGER.md, "Review findings");
+// approved under Jeff's standing rule of 2026-10-12, the loop stopping at its three-pass safety
+// valve. Against main (8f02a3da) only the 6.1 entry changed.
+const APPROVED_UNIT6_REWRITE_BLOB = '87f2403879a24fbd27b1fcfea2d33228ce35e98f';
+const unit6SourcePath = path.join(ROOT, 'scripts', 'lib', 'reading-content', 'unit-6.js');
+const approvedUnit6Rewrite = !fromDisk && fs.existsSync(unit6SourcePath)
+  && gitBlobSha(fs.readFileSync(unit6SourcePath, 'utf8')) === APPROVED_UNIT6_REWRITE_BLOB;
 const R = '\x1b[31m', G = '\x1b[32m', Y = '\x1b[33m', W = '\x1b[1m', D = '\x1b[2m', X = '\x1b[0m';
 
 let baseline = null;
@@ -602,6 +613,10 @@ for (const topic of allTopics()) {
   }
   if (approvedUnit5Rewrite && /^5\.([1-9]|10)$/.test(topic.topicKey)) {
     if (all.length) accepted.add('Topics 5.1 (2026-10-20), 5.2 (2026-10-21), 5.3 and 5.4 (2026-10-22), 5.5 (2026-10-23), 5.6 (2026-10-24), 5.7 (2026-10-29), 5.8 (2026-11-01), 5.9 (2026-11-08) and 5.10 (2026-11-17, after its third review pass) First & 10 story-first rewrites approved under the standing rule; guarded by the exact authored Unit 5 source Git blob hash.');
+    continue;
+  }
+  if (approvedUnit6Rewrite && topic.topicKey === '6.1') {
+    if (all.length) accepted.add('Topic 6.1 (2026-12-08, after three review passes) First & 10 story-first rewrite approved under the standing rule; guarded by the exact authored Unit 6 source Git blob hash.');
     continue;
   }
   const diffs = [];

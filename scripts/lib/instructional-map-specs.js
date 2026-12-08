@@ -604,7 +604,7 @@ module.exports = [
   {
     id: 'topic-6-1',
     code: 'Topic 6.1',
-    title: 'Arguments for Empire: Where Made, Where Aimed, 1835 to 1899',
+    title: 'Arguments for Empire: Where Made, Where Aimed, 1795 to 1899',
     subtitle: 'Topic 6.1 \u00b7 Rationales for Imperialism',
     highlights: [
       { zone: 'southAsia', label: 'INDIA', labelSide: 'left', tone: 'sage', legend: 'India: Macaulay argues for English-language schools, 1835' },

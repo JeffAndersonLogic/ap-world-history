@@ -6,7 +6,7 @@ build-topic 6.1." The Phase 9 reviewers check this story against the CED source 
 scholarship; the record of what they found is in `docs/TOPIC-6-1-CLAIM-LEDGER.md`, under "Review
 findings". Nothing ships until Jeff says "ship it".
 
-**Resume here (2026-12-08):** Phase 9 review pass 3 (the last allowed): page-truth findings fixed or logged; the history reviewer's report is still to come. Then move the Unit 6 reading fingerprint, run the browser suite and the topic audit, and write the Phase 10 report.
+**Build finished (2026-12-08):** Phases 0 to 10 done on `claude/gracious-cray-a7xe6f`; the review loop stopped at its three-pass safety valve (see the claim ledger). Waiting for Jeff's "ship it" and for 6.1's class dates.
 (six cards), the Madagascar Vote scenario, the teacher deck and the student deck. Next: deep reading
 check, Class Pulse model answers, Canvas overview (Phase 8), the claim ledger's PENDING rows, then
 the Phase 9 review loop and the `APPROVED_UNIT6_REWRITE_BLOB` fingerprint.
