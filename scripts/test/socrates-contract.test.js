@@ -257,7 +257,8 @@ const contract = fs.readFileSync(path.join(DOCS, 'socrates-paste-contract.md'), 
   'assets/js/behistorical-topic-renderer-v1.js',
   'scripts/lib/first10-page.js',
   'study-guides/era-2-exam-study-guide.html',
-  'study-guides/era-3-exam-study-guide.html'
+  'study-guides/era-3-exam-study-guide.html',
+  'study-guides/semester-1-final-study-guide.html'
 ].forEach(f => {
   if (contract.includes(f)) ok(`contract names ${f}`);
   else fail(`contract does not name ${f}, so a change there has nothing pointing at it`);

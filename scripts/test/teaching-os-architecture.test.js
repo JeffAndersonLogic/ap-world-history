@@ -19,6 +19,30 @@ function check(name, pass, detail = '') {
   if (!pass) failed++;
 }
 
+// A topic taught over two (or more) class days (Jeff, 2026-12-01: Topic 5.2
+// was "WAY too much content to cover in one class period"). The deck stays one
+// deck, so the story, the Key Concept coverage and the student copy stay whole,
+// and `meta.days` names the phase of the slide each day starts on. Every check
+// below that describes one class period (BeReady first, a road map before the
+// reading, one Work Time after the recap, launching the schedule's modules, and
+// cinematic opening and closing pictures) then runs on each day's slides. A
+// deck with no `meta.days` is one day, and every check runs exactly as before.
+function daySegments(T) {
+  const slides = (T && T.slides) || [];
+  const days = T && T.meta && Array.isArray(T.meta.days) ? T.meta.days : null;
+  if (!days || days.length < 2) return { segments: [slides], problems: [] };
+  const problems = [];
+  const starts = days.map(d => slides.findIndex(s => s.phase === d.from));
+  days.forEach((d, k) => { if (starts[k] < 0) problems.push(`${d.label || 'day ' + (k + 1)} starts on "${d.from}", which is not a slide`); });
+  if (problems.length) return { segments: [slides], problems };
+  for (let k = 1; k < starts.length; k++) if (starts[k] <= starts[k - 1]) problems.push(`${days[k].label} starts before ${days[k - 1].label}`);
+  const segments = starts.map((at, k) => slides.slice(at, k + 1 < starts.length ? starts[k + 1] : slides.length));
+  segments.forEach((seg, k) => {
+    if (!seg.length || !/^beready/.test(seg[0].kind || '')) problems.push(`${days[k].label} does not open on a BeReady slide`);
+  });
+  return { segments, problems };
+}
+
 console.log('\nTeaching OS architecture contract\n');
 
 const shared = 'teacher/teaching-os-shared.js';
@@ -223,16 +247,39 @@ const ctl = [
 for (const [name, slide] of ctl) check(`control: ${name} is not a cinematic bookend`, !cinematic(slide));
 check('control: a scene picture is a cinematic bookend', cinematic({ kind: 'frame-subtitle', template: { visual: pic } }));
 check('control: the question slide is the one after BeReady', bookends([{ phase: 'preflight' }, { phase: 'beready' }, { phase: 'q', id: 1 }, { phase: 'close' }]).question.id === 1);
+{
+  // Two days: each day's question is the slide after its BeReady, or after a
+  // review slide; each day's landing is its last slide.
+  const T2 = { meta: { days: [{ label: 'Day 1', from: 'b1' }, { label: 'Day 2', from: 'b2' }] }, slides: [
+    { phase: 'b1', kind: 'beready-recall' }, { phase: 'q1' }, { phase: 'l1' }, { phase: 'b2', kind: 'beready-recall' }, { phase: 'pulse', review: true }, { phase: 'q2' }, { phase: 'l2' }] };
+  const seg = daySegments(T2).segments[1];
+  const q = 1 + seg.slice(1).findIndex(s => !s.review);
+  check('control: a day 2 question after a review slide is the question', seg[q].phase === 'q2' && seg[seg.length - 1].phase === 'l2');
+  const noReview = JSON.parse(JSON.stringify(T2)); delete noReview.slides[4].review;
+  const seg2 = daySegments(noReview).segments[1];
+  check('control: without review: true, the slide after BeReady is the question', seg2[1 + seg2.slice(1).findIndex(s => !s.review)].phase === 'pulse');
+}
 for (const deck of DECKS) {
   const sandbox = { window: {}, console, encodeURIComponent, decodeURIComponent };
   vm.createContext(sandbox);
   for (const rel of deck.sources) vm.runInContext(read(rel), sandbox, { filename: rel });
-  const ends = bookends(sandbox.window.BEHISTORICAL_TEACHING.slides);
-  for (const slot of ['question', 'landing']) {
-    const key = `${deck.key} ${slot}`, ok = cinematic(ends[slot]);
-    if (OWED.has(key)) check(`${key} slide is still owed a cinematic picture (remove it from OWED once fixed)`, !ok, ok ? 'fixed: take it off OWED' : 'owed');
-    else check(`${key} slide opens or closes on a cinematic picture`, ok, ends[slot] ? `${ends[slot].phase} · ${ends[slot].kind}` : 'missing');
-  }
+  const T = sandbox.window.BEHISTORICAL_TEACHING;
+  const split = daySegments(T);
+  // A two-day deck opens and closes each day on a cinematic picture; for a
+  // one-day deck the segment is the whole deck and this is the old check.
+  split.segments.forEach((seg, k) => {
+    // A later day may open on a review of the last class's work before its
+    // question (5.2 Day 2 opens on Class Pulse, Jeff, 2026-12-01). That slide
+    // carries `review: true`, and the question is the slide after it.
+    const q = split.segments.length > 1 ? 1 + seg.slice(1).findIndex(s => !s.review) : 0;
+    const ends = split.segments.length > 1 ? { question: seg[q], landing: seg[seg.length - 1] } : bookends(seg);
+    const day = split.segments.length > 1 ? ` day ${k + 1}` : '';
+    for (const slot of ['question', 'landing']) {
+      const key = `${deck.key}${day} ${slot}`, ok = cinematic(ends[slot]);
+      if (OWED.has(key)) check(`${key} slide is still owed a cinematic picture (remove it from OWED once fixed)`, !ok, ok ? 'fixed: take it off OWED' : 'owed');
+      else check(`${key} slide opens or closes on a cinematic picture`, ok, ends[slot] ? `${ends[slot].phase} · ${ends[slot].kind}` : 'missing');
+    }
+  });
 }
 
 // Jeff, 2026-10-21: no more box slides. The `grid` kind, a 2x2 grid of small
@@ -326,16 +373,25 @@ function outlineProblems(T) {
   const out = [];
   const secs = Array.isArray(o.sections) ? o.sections : [];
   if (!secs.length) out.push('outline has no sections');
-  const maps = T.slides.filter(s => s.kind === 'road-map');
-  if (maps.length !== 1) return out.concat(`expected one road-map slide, found ${maps.length}`);
-  const stops = ((maps[0].template || {}).stops || []).filter(x => !x.key);
+  // One road map per class day, each before that day's reading; together, in
+  // order, they name the outline's sections. A one-day deck has one of each.
+  const split = daySegments(T);
+  if (split.problems.length) return out.concat(split.problems);
+  const multi = split.segments.length > 1;
+  let stops = [];
+  for (let k = 0; k < split.segments.length; k++) {
+    const seg = split.segments[k], day = multi ? `day ${k + 1}: ` : '';
+    const maps = seg.filter(s => s.kind === 'road-map');
+    if (maps.length !== 1) return out.concat(`${day}expected one road-map slide, found ${maps.length}`);
+    stops = stops.concat(((maps[0].template || {}).stops || []).filter(x => !x.key));
+    const at = seg.indexOf(maps[0]), f10 = seg.findIndex(s => /^first10/.test(s.phase || ''));
+    if (f10 >= 0 && at > f10) out.push(`${day}road map comes after the First & 10`);
+  }
   if (stops.length !== secs.length) out.push(`road map has ${stops.length} sections, outline has ${secs.length}`);
   secs.forEach((sec, i) => {
     const st = stops[i] || {};
     if (st.label !== sec.label || st.text !== sec.title) out.push(`section ${i + 1}: road map "${st.label} ${st.text}" vs outline "${sec.label} ${sec.title}"`);
   });
-  const at = T.slides.indexOf(maps[0]), f10 = T.slides.findIndex(s => s.phase === 'first10');
-  if (f10 >= 0 && at > f10) out.push('road map comes after the First & 10');
   return out;
 }
 {
@@ -347,6 +403,19 @@ function outlineProblems(T) {
   check('control: a road map after the First & 10 is refused', outlineProblems(late).length === 1);
   const none = JSON.parse(JSON.stringify(good)); none.slides.shift();
   check('control: an outline with no road map is refused', outlineProblems(none).length === 1);
+  // Two days: a road map each, I on day 1 and II on day 2.
+  const two = { meta: { days: [{ label: 'Day 1', from: 'b1' }, { label: 'Day 2', from: 'b2' }] }, outline: good.outline, slides: [
+    { phase: 'b1', kind: 'beready-recall' }, { kind: 'road-map', template: { stops: [{ label: 'I', text: 'A' }, { label: 'W', text: 'Wrap', key: true }] } }, { phase: 'first10' },
+    { phase: 'b2', kind: 'beready-recall' }, { kind: 'road-map', template: { stops: [{ label: 'II', text: 'B' }, { label: 'W', text: 'Wrap', key: true }] } }, { phase: 'first10b' }] };
+  check('control: a two-day deck with a road map each day passes', outlineProblems(two).length === 0, outlineProblems(two).join('; '));
+  const oneMap = JSON.parse(JSON.stringify(two)); oneMap.slides.splice(4, 1);
+  check('control: a two-day deck missing its day 2 road map is refused', outlineProblems(oneMap).some(p => /day 2: expected one road-map/.test(p)));
+  const lateTwo = JSON.parse(JSON.stringify(two)); [lateTwo.slides[4], lateTwo.slides[5]] = [lateTwo.slides[5], lateTwo.slides[4]];
+  check('control: a day 2 road map after its reading is refused', outlineProblems(lateTwo).some(p => /day 2: road map comes after/.test(p)));
+  const ghost = JSON.parse(JSON.stringify(two)); ghost.meta.days[1].from = 'nowhere';
+  check('control: a day that starts on a missing slide is refused', outlineProblems(ghost).some(p => /not a slide/.test(p)));
+  const noBeReady = JSON.parse(JSON.stringify(two)); noBeReady.slides[3].kind = 'question';
+  check('control: a day that does not open on BeReady is refused', outlineProblems(noBeReady).some(p => /does not open on a BeReady/.test(p)));
 }
 for (const deck of DECKS) {
   const sandbox = { window: {}, console, encodeURIComponent, decodeURIComponent };
@@ -387,25 +456,63 @@ function loadSchedule() {
   return sandbox.window.BEHISTORICAL_SCHEDULE;
 }
 const SCHEDULED = new Map();
-for (const d of (loadSchedule().days || [])) if (d && d.topic && Array.isArray(d.modules) && !SCHEDULED.has(d.topic)) SCHEDULED.set(d.topic, d.modules);
+// A topic taught over two days lists `part` on each schedule day; its modules
+// are then per day, Day 1's under part 1 and so on (first cohort seen wins,
+// as for a one-day topic).
+const SCHEDULED_PARTS = new Map();
+for (const d of (loadSchedule().days || [])) {
+  if (!d || !d.topic || !Array.isArray(d.modules)) continue;
+  if (!SCHEDULED.has(d.topic)) SCHEDULED.set(d.topic, d.modules);
+  if (d.part) {
+    const parts = SCHEDULED_PARTS.get(d.topic) || [];
+    if (!parts[d.part - 1]) parts[d.part - 1] = d.modules;
+    SCHEDULED_PARTS.set(d.topic, parts);
+  }
+}
+// `modules` is the schedule's list for a one-day deck. For a two-day deck it is
+// one list per day (`[day1, day2]`), and each day gets its own launch pad,
+// after its own recap (`recap: true`, or the retelling slide on the last day),
+// launching that day's modules; the outline's required list is the days' lists
+// in order.
 function shapeProblems(T, modules) {
   const out = [], slides = T.slides || [];
   if (!T.outline) out.push('no teaching outline');
+  const split = daySegments(T);
+  if (split.problems.length) return out.concat(split.problems);
+  const multi = split.segments.length > 1;
   for (const s of slides) {
-    if (s.kind === 'action' && s.phase !== 'first10') out.push(`module launch slide "${s.phase}" (put it on the Work Time launch pad)`);
+    if (s.kind === 'action' && !/^first10/.test(s.phase || '')) out.push(`module launch slide "${s.phase}" (put it on the Work Time launch pad)`);
     if (s.kind === 'myth-evidence') out.push(`Myth and Evidence slide "${s.phase}" (move the myths to outline.watch and the retelling notes)`);
     if (/\b\d+\s*minutes?\b/i.test(s.eyebrow || '') || s.big) out.push(`minute count on projected slide "${s.phase}"`);
   }
-  const pads = slides.filter(s => s.kind === 'launch-pad');
-  if (pads.length !== 1) return out.concat(`expected one Work Time launch pad, found ${pads.length}`);
-  const at = slides.indexOf(pads[0]), retell = slides.findIndex(s => s.retelling);
-  if (retell >= 0 && at < retell) out.push('Work Time comes before the retelling slide');
-  if (modules) {
-    const want = modules.filter(m => m !== '02').join(',');
-    const got = ((pads[0].template || {}).modules || []).map(m => String(m.code || '').replace(/\D/g, '')).join(',');
-    if (got !== want) out.push(`Work Time launches ${got || 'nothing'}, the schedule requires ${want}`);
-    const req = ((T.outline || {}).required || []).map(r => String(r).slice(0, 2)).join(',');
-    if (T.outline && req !== modules.join(',')) out.push(`outline.required is ${req}, the schedule says ${modules.join(',')}`);
+  if (multi && modules && !Array.isArray(modules[0])) return out.concat('the deck has days, but the schedule gives this topic no `part` days');
+  const perDay = multi ? (modules || []) : [modules];
+  split.segments.forEach((seg, k) => {
+    const day = multi ? `day ${k + 1}: ` : '';
+    const f10 = seg.filter(s => s.kind === 'action' && /^first10/.test(s.phase || ''));
+    if (f10.length > 1) out.push(`${day}${f10.length} First & 10 launch slides`);
+    const pads = seg.filter(s => s.kind === 'launch-pad');
+    if (pads.length !== 1) { out.push(`${day}expected one Work Time launch pad, found ${pads.length}`); return; }
+    const at = seg.indexOf(pads[0]);
+    const recap = seg.findIndex(s => s.retelling || (multi && s.recap));
+    if (multi && recap < 0) out.push(`${day}no recap or retelling slide`);
+    if (recap >= 0 && at < recap) out.push(`${day}Work Time comes before the ${multi ? 'recap' : 'retelling slide'}`);
+    const mods = perDay[k];
+    if (modules && !mods) out.push(`${day}the schedule names no modules for this day`);
+    if (mods) {
+      const want = mods.filter(m => m !== '02').join(',');
+      const got = ((pads[0].template || {}).modules || []).map(m => String(m.code || '').replace(/\D/g, '')).join(',');
+      if (got !== want) out.push(`${day}Work Time launches ${got || 'nothing'}, the schedule requires ${want}`);
+    }
+  });
+  if (modules && T.outline) {
+    const all = (multi ? perDay : [modules]).reduce((a, m) => a.concat(m || []), []);
+    const req = (T.outline.required || []).map(r => String(r).slice(0, 2)).join(',');
+    if (req !== all.join(',')) out.push(`outline.required is ${req}, the schedule says ${all.join(',')}`);
+  }
+  if (multi) {
+    const last = split.segments[split.segments.length - 1];
+    if (!last.some(s => s.retelling)) out.push('the retelling slide is not on the last day');
   }
   return out;
 }
@@ -429,6 +536,31 @@ function shapeProblems(T, modules) {
   check('control: Work Time before the retelling slide is refused', shapeProblems(early, mods).some(p => /before the retelling/.test(p)));
   const bare = JSON.parse(JSON.stringify(good)); delete bare.outline;
   check('control: a deck with no outline is refused', shapeProblems(bare, mods).some(p => /no teaching outline/.test(p)));
+  // Two days: Day 1 launches 05 and 06 after its recap; Day 2 launches 08 and
+  // 10 after the retelling slide.
+  const two = {
+    meta: { days: [{ label: 'Day 1', from: 'b1' }, { label: 'Day 2', from: 'b2' }] },
+    outline: { required: ['02 First & 10', '05 Skill Builder', '06 Checkpoint 1', '02 First & 10', '08 Primary Source', '10 Checkpoint 2'], sections: [] },
+    slides: [
+      { phase: 'b1', kind: 'beready-recall' }, { phase: 'first10', kind: 'action' }, { phase: 'r1', recap: true, kind: 'close-retell' },
+      { phase: 'w1', kind: 'launch-pad', template: { modules: [{ code: 'Module 05' }, { code: 'Module 06' }] } },
+      { phase: 'b2', kind: 'beready-recall' }, { phase: 'first10b', kind: 'action' }, { phase: 'retell', retelling: true, kind: 'cause-chain' },
+      { phase: 'w2', kind: 'launch-pad', template: { modules: [{ code: 'Module 08' }, { code: 'Module 10' }] } }
+    ]
+  };
+  const days = [['02', '05', '06'], ['02', '08', '10']];
+  check('control: a two-day deck in the lesson shape passes', shapeProblems(two, days).length === 0, shapeProblems(two, days).join('; '));
+  const onePad = JSON.parse(JSON.stringify(two)); onePad.slides.splice(3, 1);
+  check('control: a two-day deck with no day 1 Work Time is refused', shapeProblems(onePad, days).some(p => /day 1: expected one Work Time/.test(p)));
+  const swapped = JSON.parse(JSON.stringify(two)); swapped.slides[7].template.modules = [{ code: 'Module 05' }, { code: 'Module 06' }];
+  check('control: a day 2 Work Time that launches day 1\'s modules is refused', shapeProblems(swapped, days).some(p => /day 2: Work Time launches 05,06/.test(p)));
+  const early2 = JSON.parse(JSON.stringify(two)); [early2.slides[2], early2.slides[3]] = [early2.slides[3], early2.slides[2]];
+  check('control: a day 1 Work Time before its recap is refused', shapeProblems(early2, days).some(p => /day 1: Work Time comes before the recap/.test(p)));
+  check('control: a two-day deck against a one-day schedule is refused', shapeProblems(two, ['02', '05', '06']).some(p => /no `part` days/.test(p)));
+  const oneDayReq = JSON.parse(JSON.stringify(two)); oneDayReq.outline.required = ['02', '05', '06', '08', '10'];
+  check('control: a two-day outline that lists the modules once is refused', shapeProblems(oneDayReq, days).some(p => /outline.required/.test(p)));
+  const retellEarly = JSON.parse(JSON.stringify(two)); retellEarly.slides[2].retelling = true; delete retellEarly.slides[6].retelling; retellEarly.slides[6].recap = true;
+  check('control: a retelling slide on day 1 of a two-day deck is refused', shapeProblems(retellEarly, days).some(p => /not on the last day/.test(p)));
 }
 for (const deck of DECKS) {
   const sandbox = { window: {}, console, encodeURIComponent, decodeURIComponent };
@@ -440,9 +572,11 @@ for (const deck of DECKS) {
     check(`${deck.key} is owed the lesson shape (take it off OUTLINE_OWED once converted)`, !T.outline, T.outline ? 'converted: take it off OUTLINE_OWED' : 'not yet converted');
     continue;
   }
-  const problems = shapeProblems(T, SCHEDULED.get(deck.key));
+  const multi = daySegments(T).segments.length > 1;
+  const sched = multi && SCHEDULED_PARTS.has(deck.key) ? SCHEDULED_PARTS.get(deck.key) : SCHEDULED.get(deck.key);
+  const problems = shapeProblems(T, sched);
   check(`${deck.key} is in the lesson shape`, problems.length === 0,
-    problems.join('; ') || (SCHEDULED.has(deck.key) ? `Work Time matches the schedule (${SCHEDULED.get(deck.key).join(', ')})` : 'not on the schedule yet'));
+    problems.join('; ') || (sched ? `Work Time matches the schedule (${multi ? sched.map((m, k) => `day ${k + 1}: ${m.join(', ')}`).join('; ') : sched.join(', ')})` : 'not on the schedule yet'));
 }
 
 console.log('\n  Authoring process discovery\n');

@@ -30,7 +30,7 @@ window.BEHISTORICAL_LESSON = {
     unit: "Unit 5: Revolutions",
     topic: "Topic 5.1",
     title: "The Enlightenment",
-    subtitle: "Enlightenment thinkers asked every old authority a new question, by what right?, and answered it with reason, natural rights, and the consent of the people. Over the next century, the people the words left out pressed them until rights reached further.",
+    subtitle: "Enlightenment thinkers asked every old authority a new question: by what right? They answered it with reason, natural rights, and the consent of the people. Over the next century, the people the words left out pressed them until rights reached further.",
     feedbackToolUrl: "https://student.magicschool.ai/s/login?joinCode=czwb9Q",
     canvasSubmissionNote: "Organize your thinking here, submit your final work in Canvas."
   },
@@ -42,7 +42,7 @@ window.BEHISTORICAL_LESSON = {
       theme: "Cultural Developments and Interactions"
     },
     {
-      target: "I can explain how Enlightenment ideas spread and came before the revolutions in the Atlantic world, and how the idea that a state belongs to its people became loyalty to the nation.",
+      target: "I can explain how Enlightenment ideas spread and came before the revolutions in the Atlantic world, and how loyalty to the nation, called nationalism, became a major force in the 1800s.",
       kc: 'KC-5.3.I',
       theme: "Cultural Developments and Interactions"
     },
@@ -55,12 +55,12 @@ window.BEHISTORICAL_LESSON = {
 
   successCriteria: [
     {
-      criteria: "I can explain one new Enlightenment idea (natural rights, the social contract, or religious toleration), name a writer who argued it (Locke, Rousseau, or Voltaire), and explain how it challenged the old answer that rulers' power came from God, tradition, and birth.",
+      criteria: "I can explain one new Enlightenment idea (natural rights, the social contract, or religious toleration), name a writer who argued it (Locke, Rousseau, or Voltaire), and explain how it used reason and evidence to challenge the old answer that rulers' power came from God, tradition, and birth.",
       kc: 'KC-5.3.I.A',
       theme: "Cultural Developments and Interactions"
     },
     {
-      criteria: "I can explain one way Enlightenment ideas spread (books such as the Encyclopédie, salons, coffeehouses, or letters), explain what it means that the ideas came before the revolutions that began in 1775, 1789, 1791, and 1810, and explain how \"the people\" came to mean the nation.",
+      criteria: "I can explain one way Enlightenment ideas spread (books such as the Encyclopédie, salons, coffeehouses, or letters), explain what it means that the ideas came before the revolutions that began in 1775, 1789, 1791, and 1810, and explain what the French revolutionaries meant in 1789 when they wrote that the highest power in a state belongs to the nation.",
       kc: 'KC-5.3.I',
       theme: "Cultural Developments and Interactions"
     },
@@ -119,12 +119,25 @@ window.BEHISTORICAL_LESSON = {
   lecture: {
     title: "By What Right?",
     intro: "Use these cards to see how a new way of finding out what is true led writers to question every old authority, the new answers they gave, how the ideas spread before the revolutions, and how reformers pressed the same words further between 1750 and 1900.",
-    videos: [],
+    videos: [
+      {
+        title: "The ENLIGHTENMENT, Explained [AP World History Review—Unit 5 Topic 1]",
+        url: "https://youtu.be/teTYdvjpSoM",
+        youtubeId: "teTYdvjpSoM",
+        prompt: "Use this clip to review how Enlightenment thinkers used reason and evidence to question kings and official churches. As you watch, write down one new idea about government (natural rights or the social contract) and one reform it later fed, such as ending slavery or votes for women."
+      },
+      {
+        title: "Do We Need Government? (The Social Contract) – 8-Bit Philosophy (Wisecrack)",
+        url: "https://youtu.be/ttu8va9_x1g",
+        youtubeId: "ttu8va9_x1g",
+        prompt: "This clip compares two answers about why people agree to be governed: Thomas Hobbes's older answer (1651), that people should give one ruler unlimited power, and Jean-Jacques Rousseau's Enlightenment answer (1762). As you watch, write down what each one says people give up and what they get in return. Then say which answer Locke would have argued against, and why."
+      }
+    ],
     segments: [
       {
         title: "The Old Answer and a New Way of Knowing",
         bullets: [
-          "In 1750 most rulers said their power came from **God**: kings ruled by **divine right** (Topic 3.2). In most countries one church was the law, nobles were born into their privileges, and many peasants were **serfs** bound to their lord's land. Authority came from God, tradition, and birth.",
+          "In 1750 most rulers said their power came from **God**: kings ruled by **divine right** (Topic 3.2). In most countries the law backed one official church, nobles were born into their privileges, and many peasants were **serfs** bound to their lord's land. Authority came from God, tradition, and birth.",
           "A new way of finding out what is true spread among educated Europeans. In 1687 Isaac Newton showed that a few laws, worked out with mathematics and tested against what astronomers could see, explained the movement of the planets and why things fall. In 1689 John Locke argued that everything we know comes from experience; at birth the mind is like \"white paper.\" Learning from evidence and experience instead of from authority is **empiricism**.",
           "Thinkers then asked whether reason and evidence could explain people, and how people should live together and be governed. That question is the start of the Enlightenment's political ideas."
         ],
@@ -170,9 +183,9 @@ window.BEHISTORICAL_LESSON = {
         title: "Over Time: Pressing the Words Further, 1787 to 1900",
         bullets: [
           "The words sounded like everyone, but the men who wrote them often did not mean everyone. Locke owned shares in the Royal African Company, which traded enslaved Africans; Rousseau wrote that \"a woman's education must therefore be planned in relation to man.\" Yet anyone who read the words could ask: by what right am I left out?",
-          "**Abolition**, driven by Enlightenment ideas and religious faith: in 1787 twelve men in London, nine of them Quakers, founded a society to end the British slave trade, under the motto \"Am I not a man and a brother?\" Olaudah Equiano, once enslaved, published his life story in 1789. Britain banned the slave trade in 1807 and in 1834 began ending slavery in most of its empire, though freed people had to keep working for their former owners as unpaid \"apprentices\" until 1838; France ended slavery in its colonies in 1848; Brazil, the last country in the Americas, in 1888.",
+          "**Abolition**, driven by Enlightenment ideas and religious faith: in 1787 twelve men in London, nine of them Quakers, founded a society to end the British slave trade, under the motto \"Am I not a man and a brother?\" Olaudah Equiano, once enslaved, published his life story in 1789. Britain banned the slave trade in 1807 and in 1834 began ending slavery in most of its empire, though freed people had to keep working for their former owners as unpaid \"apprentices\" until 1838; France, which had abolished slavery in 1794 and brought it back in 1802, ended it for good in 1848; Brazil, the last country in the Americas, in 1888.",
           "**The end of serfdom and a wider vote**: the Austrian Empire freed its peasants from forced labor for their lords in 1848; in 1861 Russia's tsar freed more than 20 million serfs, partly, he reportedly told nobles in 1856, because it was better to end serfdom \"from above\" than to wait for it to end \"from below.\" France gave the vote to all adult men in 1848, and Britain widened voting in 1832, 1867, and 1884.",
-          "**Women's demands** and an emerging **feminism**: Olympe de Gouges, 1791: \"Woman is born free and remains equal to man in rights\" (she was executed in 1793). Mary Wollstonecraft, 1792: women should be educated to have power \"over themselves.\" At Seneca Falls in 1848, Elizabeth Cady Stanton and Lucretia Mott, a Quaker minister, with three other women, organized a convention whose declaration said \"all men and women are created equal\" and demanded the vote.",
+          "**Women's demands** and an emerging **feminism**: Olympe de Gouges, 1791: \"Woman is born free and remains equal to man in rights\" (she was executed in 1793 for her political writings). Mary Wollstonecraft, 1792: women should be educated to have power \"over themselves.\" At Seneca Falls in 1848, Elizabeth Cady Stanton and Lucretia Mott, a Quaker minister, with three other women, organized a convention whose declaration said \"all men and women are created equal\" and demanded the vote.",
           "What stayed: by 1900 kings and emperors still ruled most of Europe, other kinds of forced labor went on, and women could vote in national elections almost nowhere (New Zealand, in 1893, was the first self-governing country where all adult women could vote in national elections). The ideas changed fast; the world changed slowly."
         ],
         image: {
@@ -218,18 +231,34 @@ window.BEHISTORICAL_LESSON = {
     intro: "In July 1848, about 300 people met in Seneca Falls, New York, for a women's rights convention organized by Elizabeth Cady Stanton, Lucretia Mott (a Quaker minister), and three other women. Stanton, with members of the M'Clintock family, drafted a Declaration of Sentiments that copied the form of the Declaration of Independence of 1776, and 100 women and men signed it. These are three short passages. (\"Self-evident\" means so clearly true it needs no proof; \"inalienable\" means it cannot be taken away; \"the elective franchise\" means the right to vote.)",
     attribution: "Declaration of Sentiments, Women's Rights Convention, Seneca Falls, New York, July 1848 (text from the National Park Service)",
     text: "<strong>Passage 1.</strong> We hold these truths to be self-evident; that all men and women are created equal; that they are endowed by their Creator with certain inalienable rights; that among these are life, liberty, and the pursuit of happiness.<br><br><strong>Passage 2.</strong> He has never permitted her to exercise her inalienable right to the elective franchise.<br><br><strong>Passage 3.</strong> He has compelled her to submit to laws, in the formation of which she had no voice.",
+    // The exam-writing spine (Jeff, 2026-11-22): the passages are unchanged;
+    // the questions are reshaped into the exam's short-answer form, three
+    // separate parts, each built on one task verb (CED p. 200), each answered
+    // on its own. Writing Move box text: scripts/lib/writing-moves.js.
+    skill: 'Claims and Evidence in Sources (3.A), practiced as a short-answer question',
     questions: [
-      "Identify the claim in the first passage and describe it in your own words. Which two words did the writers add to the Declaration of Independence's \"all men are created equal\"?",
-      "Who is \"he\" in the second and third passages, and what are the writers arguing against?",
-      "The declaration borrowed the words of 1776 to make a new demand. Use it to explain one way the Enlightenment's ideas affected society over time, and one thing it shows had not yet changed by 1848."
-    ]
+      "(a) Identify the claim the writers make in Passage 1, and describe it in your own words.",
+      "(b) Explain how the writers used the words of the 1776 Declaration of Independence to make a new demand. Include the two words they added to \"all men are created equal.\"",
+      "(c) Explain ONE thing Passages 2 and 3 show had not yet changed for women by 1848. Start by saying who \"he\" is."
+    ],
+    responsePrompt: "Answer each part on its own, labeled (a), (b), and (c). (a) Identify and describe the claim in Passage 1. (b) Explain how the writers used the words of 1776 to make a new demand. (c) Explain ONE thing Passages 2 and 3 show had not yet changed by 1848.",
+    writingMove: {
+      id: 'saq',
+      intro: true,
+      example: {
+        question: '(a) Describe the claim in this line by Montesquieu (1748): "When the legislative and executive powers are united in the same person, or in the same body of magistrates, there can be no liberty."',
+        weak: 'Montesquieu talks about liberty and power.',
+        strong: 'Montesquieu claims that people stay free only when the power to make laws and the power to carry them out are held by different people, so that no one ruler holds both.',
+        why: 'The verb is describe, so the answer has to give the claim\'s important details, not just its topic. The weaker one names the topic. The stronger one says what Montesquieu wants you to believe, in the student\'s own words.'
+      }
+    }
   },
 
   beSurreal: {
     title: "BeSurreal: Seneca Falls, New York, July 20, 1848",
     desc: "You are a woman at the women's rights convention in Seneca Falls. The Declaration of Sentiments has just been adopted and people are signing it. This afternoon the convention will vote on a resolution demanding the right to vote, and many people, even some who agree with the rest, say that goes too far.",
     intro: "It is the morning of the second day in the Wesleyan Chapel. Yesterday you heard Elizabeth Cady Stanton read the declaration aloud: \"We hold these truths to be self-evident; that all men and women are created equal.\" You know those words. They are the words of 1776, with two added. This morning the declaration was read again and adopted, and now people are lining up to sign it. This afternoon the convention will vote, one by one, on the resolutions that go with it. One of them says women have a duty to win the right to vote. Lucretia Mott and others worry that demand goes too far and will weaken support for everything else.",
-    detail: "You are thinking about several things at once. The words are the country's own: if all people are created equal, why can only men vote, and why can a husband take even the wages his wife earns? Your faith, like Mott's, teaches that every soul is equal before God. But your name on this paper will be printed in the newspapers, and people you know may laugh at you or worse. Your husband, your church and your neighbors may all have opinions. And you know that Olympe de Gouges, who demanded equal rights for women in France in 1791, did not win them.",
+    detail: "You are thinking about several things at once. The words are the country's own: if all people are created equal, why can only men vote, and why can a husband take even the wages his wife earns? Your faith, like Mott's, teaches that every soul is equal before God. But your name on this paper will be printed in the newspapers, and people you know may laugh at you or worse. Your husband, your church and your neighbors may all have opinions. And you know that Mary Wollstonecraft argued in 1792 that women can reason and deserve the same education as men, and more than fifty years later women still cannot vote.",
     prompt: "Write your thoughts as you decide. Do you sign the declaration this morning? And this afternoon, will you vote for the resolution demanding the vote, or against it? What words persuade you, or worry you? What do you expect to change because of it, and how soon? Be honest about what you hope and what you fear, the way a real person in 1848 would be."
   },
 

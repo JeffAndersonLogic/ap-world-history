@@ -78,7 +78,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           }
         ],
         "thenLabel": "Then",
-        "then": "Checkpoint 1 · BeInTheRoom · Checkpoint 2"
+        "then": "Skill Builder · Checkpoint 1 · Primary Source · Checkpoint 2"
       }
     },
     {
@@ -92,60 +92,221 @@ window.BEHISTORICAL_STUDENT_DECK = {
       }
     },
     {
-      "kind": "story-steps",
-      "eyebrow": "I · Before Factories · 1750",
+      "kind": "journey",
+      "eyebrow": "I · Before Factories · 1750 · The Putting-Out System",
       "title": "The work came to people's homes.",
       "footer": "Power came from muscles, horses, wind and water wheels.",
       "template": {
-        "steps": [
+        "stops": [
           {
-            "label": "Brings",
-            "text": "A merchant brings raw wool or cotton to families in the countryside."
+            "icon": "cart",
+            "step": "1 · Brings",
+            "label": "Raw cotton",
+            "text": "A merchant brings raw cotton or wool out to families in the countryside."
           },
           {
-            "label": "At home",
-            "text": "The family spins it and weaves it, on its own wheel and loom."
+            "icon": "wheel",
+            "step": "2 · Spins",
+            "label": "Spinners' cottages",
+            "text": "At home, on their own wheels, they spin it into thread."
           },
           {
-            "label": "Collects",
+            "icon": "loom",
+            "step": "3 · Weaves",
+            "label": "Weavers' cottages",
+            "text": "At home, on their own looms, weavers turn the thread into cloth."
+          },
+          {
+            "icon": "cloth",
+            "step": "4 · Collects",
+            "label": "Finished cloth",
             "text": "The merchant collects the cloth and pays for each piece."
           },
           {
-            "label": "The result",
-            "key": true,
-            "text": "Making cloth is spread across many homes."
+            "icon": "town",
+            "step": "5 · Sells",
+            "label": "Town",
+            "text": "The merchant sells the cloth in town."
           }
-        ]
+        ],
+        "resultLabel": "The result",
+        "result": "Making cloth is spread across **many homes**.",
+        "animate": "click"
       }
     },
     {
-      "kind": "branch-tree",
+      "kind": "cause-cards",
       "eyebrow": "I · Before Factories · The Causes",
       "title": "Seven causes, two kinds.",
-      "footer": "Sort every cause today into one of these two branches.",
+      "footer": "Sort every cause today into one of these two kinds.",
       "kc": "Unit 5: Learning Objective D",
       "template": {
-        "claimLabel": "The College Board lists",
-        "claim": "**Seven factors** behind industrial production",
-        "branches": [
+        "source": "The College Board's seven factors · KC-5.1.I.A",
+        "groups": [
           {
             "label": "What nature gave",
             "note": "In Britain's ground and water",
-            "items": [
-              "Rivers, coast, canals",
-              "Coal, iron, too little timber"
+            "factors": [
+              {
+                "icon": "water",
+                "text": "Proximity to waterways; access to rivers and canals"
+              },
+              {
+                "icon": "coal",
+                "text": "Geographical distribution of coal, iron, and timber"
+              }
             ]
           },
           {
             "label": "What people built",
             "note": "On top of what nature gave",
-            "items": [
-              "Towns and better farming",
-              "Property laws",
-              "Foreign resources and capital"
+            "factors": [
+              {
+                "icon": "town",
+                "text": "Urbanization"
+              },
+              {
+                "icon": "wheat",
+                "text": "Improved agricultural productivity"
+              },
+              {
+                "icon": "scroll",
+                "text": "Legal protection of private property"
+              },
+              {
+                "icon": "ship",
+                "text": "Access to foreign resources"
+              },
+              {
+                "icon": "coins",
+                "text": "Accumulation of capital"
+              }
             ]
           }
-        ]
+        ],
+        "resultLabel": "Together",
+        "result": "Industrial production grew, and the **Industrial Revolution** began in **Britain**.",
+        "resultNote": "No one factor did it alone."
+      }
+    },
+    {
+      "kind": "cause-map",
+      "eyebrow": "I · Before Factories · Where",
+      "title": "Where the seven causes were.",
+      "kc": "KC-5.1.I.A",
+      "template": {
+        "groups": [
+          {
+            "label": "What nature gave",
+            "factors": [
+              {
+                "icon": "water",
+                "text": "Proximity to waterways; access to rivers and canals",
+                "place": "Bridgewater Canal, 1761: coal by boat to Manchester",
+                "pin": {
+                  "x": 0.343,
+                  "y": 0.364,
+                  "to": [
+                    0.436,
+                    0.443
+                  ]
+                }
+              },
+              {
+                "icon": "coal",
+                "text": "Geographical distribution of coal, iron, and timber",
+                "place": "Coalbrookdale: iron smelted with coal",
+                "pin": {
+                  "x": 0.46,
+                  "y": 0.655,
+                  "to": [
+                    0.424,
+                    0.579
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "label": "What people built",
+            "factors": [
+              {
+                "icon": "town",
+                "text": "Urbanization",
+                "place": "Manchester: a town grows around its mills",
+                "pin": {
+                  "x": 0.466,
+                  "y": 0.372,
+                  "to": [
+                    0.455,
+                    0.446
+                  ]
+                }
+              },
+              {
+                "icon": "wheat",
+                "text": "Improved agricultural productivity",
+                "place": "Norfolk: new crops and crop rotation",
+                "pin": {
+                  "x": 0.944,
+                  "y": 0.474,
+                  "to": [
+                    0.889,
+                    0.578
+                  ]
+                }
+              },
+              {
+                "icon": "scroll",
+                "text": "Legal protection of private property",
+                "place": "London: Parliament and the courts",
+                "pin": {
+                  "x": 0.814,
+                  "y": 0.686,
+                  "to": [
+                    0.714,
+                    0.755
+                  ]
+                }
+              },
+              {
+                "icon": "ship",
+                "text": "Access to foreign resources",
+                "place": "Liverpool: cotton grown by enslaved people in the Americas",
+                "pin": {
+                  "x": 0.221,
+                  "y": 0.451,
+                  "to": [
+                    0.363,
+                    0.457
+                  ]
+                }
+              },
+              {
+                "icon": "coins",
+                "text": "Accumulation of capital",
+                "place": "London: banks and merchants' money",
+                "pin": {
+                  "x": 0.686,
+                  "y": 0.906,
+                  "to": [
+                    0.714,
+                    0.755
+                  ]
+                }
+              }
+            ]
+          }
+        ],
+        "resultLabel": "Together",
+        "result": "The **Industrial Revolution** began in **Britain**.",
+        "resultNote": "No one factor did it alone.",
+        "visual": {
+          "url": "../assets/images/topics/5-3/britain-coal-iron-water-map.svg",
+          "ratio": 0.7692307692307693,
+          "alt": "Map of England, Wales and southern Scotland, about 1760 to 1800. Coalfields are shaded dark across central Scotland, the northeast, Lancashire, Yorkshire, the Midlands, Shropshire, north and south Wales and near Bristol. The Thames, Severn, Trent and Mersey are drawn, with the Bridgewater and Trent and Mersey canals. Glasgow, Newcastle, Liverpool, Manchester, Birmingham, Coalbrookdale, Bristol, London and Norwich are marked. Numbered pins mark where each of the seven causes shows up.",
+          "credit": "Map · BeHistorical visual · Natural Earth"
+        }
       }
     },
     {
@@ -241,7 +402,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "title": "Three things made the risk worth taking.",
       "kc": "KC-5.1.I.A",
       "template": {
-        "caption": "Cotton, engraved after Maria Sibylla Merian, London, 1807",
+        "caption": "Cotton, a hand-colored etching after Maria Sibylla Merian, London, 1807",
         "steps": [
           {
             "label": "Laws",
@@ -270,7 +431,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "equation",
       "eyebrow": "IV · How the Factors Combined",
       "title": "Five factors, one canal.",
-      "footer": "Cheap coal made Manchester a better place for mills, and the mills made the town grow faster still.",
+      "footer": "Cheap coal helped Manchester grow, and once steam drove the machines, it drew mills there too.",
       "kc": "KC-5.1.I.A",
       "template": {
         "terms": [
@@ -486,6 +647,20 @@ window.BEHISTORICAL_STUDENT_DECK = {
       }
     },
     {
+      "kind": "frame-subtitle",
+      "eyebrow": "V · The Factory · Cromford, About 1795",
+      "title": "One valley. One roof. One clock.",
+      "subtitle": "Coal came by canal, cotton by wagon, and the whole valley came at the mill's hour.",
+      "template": {
+        "visual": {
+          "ai": true,
+          "url": "../assets/images/topics/5-3/5.3%20-%20Coal%20Water%20and%20One%20Roof.jpg",
+          "alt": "A reconstruction, seen from high above, of a river valley at dawn about 1795: a five-storey stone cotton mill with every window lit and a big wooden water wheel beside it inside a walled yard, two coal boats unloading at a stone wharf in front, horse wagons stacked with cotton bales, a crowd of women and children with lanterns walking to the mill gate, a long row of stone workers' houses with smoking chimneys, and a castle-like mansion on the wooded cliff across the valley",
+          "position": "50% 60%"
+        }
+      }
+    },
+    {
       "kind": "equation",
       "eyebrow": "Put It Together · The Whole Topic",
       "title": "Coal, water, and one roof.",
@@ -546,11 +721,17 @@ window.BEHISTORICAL_STUDENT_DECK = {
     },
     {
       "kind": "launch-pad",
-      "eyebrow": "Work Time · Modules 06, 09, 10",
+      "eyebrow": "Work Time · Modules 05, 06, 08, 10",
       "title": "Now you explain the process.",
-      "footer": "In this order. Checkpoint 2 not finished in class? It is homework.",
+      "footer": "In this order. Not finished in class? Finish Checkpoint 2, and any other required module, at home.",
       "template": {
         "modules": [
+          {
+            "code": "Module 05",
+            "name": "Skill Builder",
+            "note": "One factor as a process, then a thesis.",
+            "url": "../unit-5/lesson-5-3-industrial-revolution-begins.html#modules"
+          },
           {
             "code": "Module 06",
             "name": "Checkpoint 1",
@@ -558,10 +739,10 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "url": "../unit-5/lesson-5-3-industrial-revolution-begins.html#modules"
           },
           {
-            "code": "Module 09",
-            "name": "BeInTheRoom",
-            "note": "The Mill Partners, 1771.",
-            "url": "../beintheroom/unit-5/the-mill-partners.html"
+            "code": "Module 08",
+            "name": "Primary Source",
+            "note": "Smith and Ure: three short answers.",
+            "url": "../unit-5/lesson-5-3-industrial-revolution-begins.html#modules"
           },
           {
             "code": "Module 10",

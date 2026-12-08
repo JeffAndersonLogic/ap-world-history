@@ -1143,59 +1143,101 @@ window.BEHISTORICAL_SCHEDULE = {
     // module: 5.1 keeps 05; 5.2 adds 09 (the Saint-Domingue Constitution); 5.3
     // swaps 05 for 09 (the Mill Partners), because its Skill Builder repeated
     // the Checkpoints.
+    // Superseded 2026-11-22 (Jeff, the exam-writing spine): from 5.1 onward
+    // every topic requires 02 First & 10, 05 Skill Builder, 06 Checkpoint 1,
+    // 08 Primary Source and 10 Checkpoint 2, so students practice the writing
+    // moves and the source-based short answers the May 2027 exam requires.
+    // BeInTheRoom (09) is no longer required on a regular topic: Jeff is
+    // weighing it for the capstone topics once the scenarios are rebuilt, and
+    // until then it is an optional activity where a scenario exists. The
+    // Evidence Lab stays the early-finisher option. Decision recorded in
+    // AndersonLogic-OS 04_PRODUCTS/BeHistorical/Decisions.md.
 
     /* ---- Topic 5.1, The Enlightenment ------ */
     {
       date: '2026-11-30',
       cohort: 'green',
       topic: '5.1',
-      modules: ['02', '05', '06', '10'],
+      modules: ['02', '05', '06', '08', '10'],
       homework: 'Finish Checkpoint 2, and any other required 5.1 module you did not complete in class.'
     },
     {
       date: '2026-12-01',
       cohort: 'silver',
       topic: '5.1',
-      modules: ['02', '05', '06', '10'],
+      modules: ['02', '05', '06', '08', '10'],
       homework: 'Finish Checkpoint 2, and any other required 5.1 module you did not complete in class.'
     },
 
-    /* ---- Topic 5.2, Nationalism and Revolutions ------ */
+    /* ---- Topic 5.2, Nationalism and Revolutions, two class days ------ */
+    // Jeff, 2026-12-01: "WAY too much content to cover in one class period."
+    // 5.2 is taught over two meetings per cohort, cut at the story's own seam.
+    // `part` says which day of the topic this is; `targets` picks the
+    // learning targets and success criteria, by number, that the board and the
+    // Canvas event show that day (they stay written once, in the lesson data).
+    // Day 1: the revolutions, sections I to IV; 02 (sections 1 to 5), 05, 06.
+    // Day 2: opens with Class Pulse on Checkpoint 1, then sections V and VI;
+    // 02 (sections 6 and 7), 07 (Jeff, 2026-12-02), 08, 10. Canvas gets one
+    // event per day and one assignment for the topic
+    // (scripts/build-canvas-events.js).
+    // 5.3's first days, Green Friday December 4 and Silver Monday December 7,
+    // became Day 2 (2026-12-01).
     {
       date: '2026-12-02',
       cohort: 'green',
       topic: '5.2',
-      modules: ['02', '05', '06', '09', '10'],
-      homework: 'Finish Checkpoint 2, and any other required 5.2 module you did not complete in class.'
+      part: 1,
+      targets: [1, 2],
+      modules: ['02', '05', '06'],
+      homework: 'Submit Checkpoint 1 if you did not finish it in class. Next class starts with a look at the whole class\'s answers.'
     },
     {
       date: '2026-12-03',
       cohort: 'silver',
       topic: '5.2',
-      modules: ['02', '05', '06', '09', '10'],
-      homework: 'Finish Checkpoint 2, and any other required 5.2 module you did not complete in class.'
+      part: 1,
+      targets: [1, 2],
+      modules: ['02', '05', '06'],
+      homework: 'Submit Checkpoint 1 if you did not finish it in class. Next class starts with a look at the whole class\'s answers.'
     },
-
-    /* ---- Topic 5.3, Industrial Revolution Begins ------ */
-    // The next meetings after 5.3, Green Tuesday December 8 (Intro to the SAQ)
-    // and Silver Wednesday December 9, are not on this schedule yet, so the
-    // due dates are typed. Delete both homeworkDue lines once those days are
-    // added and the builder will derive the same dates.
     {
       date: '2026-12-04',
       cohort: 'green',
-      topic: '5.3',
-      modules: ['02', '06', '09', '10'],
-      homework: 'Finish Checkpoint 2, and any other required 5.3 module you did not complete in class.',
-      homeworkDue: 'Tuesday, December 8'
+      topic: '5.2',
+      part: 2,
+      targets: [3],
+      modules: ['02', '07', '08', '10'],
+      homework: 'Finish Checkpoint 2, and any other required 5.2 module you did not complete in class.'
     },
     {
       date: '2026-12-07',
       cohort: 'silver',
+      topic: '5.2',
+      part: 2,
+      targets: [3],
+      modules: ['02', '07', '08', '10'],
+      homework: 'Finish Checkpoint 2, and any other required 5.2 module you did not complete in class.'
+    },
+
+    /* ---- Topic 5.3, Industrial Revolution Begins ------ */
+    // Jeff, 2026-12-02: 5.3 stays this semester and on the Semester 1 Final.
+    // With 5.2 over two days it moves to Green Tuesday December 8 and Silver
+    // Wednesday December 9, the days that were to be Intro to the SAQ; the
+    // SAQ intro moves to next semester. Its homework is due at the next
+    // meeting, each cohort's first review day, which the builder derives.
+    {
+      date: '2026-12-08',
+      cohort: 'green',
       topic: '5.3',
-      modules: ['02', '06', '09', '10'],
-      homework: 'Finish Checkpoint 2, and any other required 5.3 module you did not complete in class.',
-      homeworkDue: 'Wednesday, December 9'
+      modules: ['02', '05', '06', '08', '10'],
+      homework: 'Finish Checkpoint 2, and any other required 5.3 module you did not complete in class.'
+    },
+    {
+      date: '2026-12-09',
+      cohort: 'silver',
+      topic: '5.3',
+      modules: ['02', '05', '06', '08', '10'],
+      homework: 'Finish Checkpoint 2, and any other required 5.3 module you did not complete in class.'
     },
 
     /* ---- Semester 1 Finals Week ------------------------- */
@@ -1231,9 +1273,7 @@ window.BEHISTORICAL_SCHEDULE = {
         'Bring your questions to MAP on Tuesday, December 15. It meets before your G4 final.'
       ],
       resources: [
-        { text: 'Era 2 Exam Study Guide', href: 'study-guides/era-2-exam-study-guide.html', desc: 'Units 1 and 2, c. 1200 to c. 1450.' },
-        { text: 'Era 3 Exam Study Guide', href: 'study-guides/era-3-exam-study-guide.html', desc: 'Units 3 and 4, c. 1450 to c. 1750.' },
-        { text: 'Unit 5 eBook', href: 'ebook/unit-5.html', desc: 'Topics 5.1 to 5.3.' }
+        { text: 'Semester 1 Final Study Guide', href: 'study-guides/semester-1-final-study-guide.html', desc: 'Every topic on the final, 1.1 to 5.3, with Teach Socrates.' }
       ],
       canvasEventIn: 'docs/canvas/finals-week-semester-1.md'
     },
@@ -1255,9 +1295,7 @@ window.BEHISTORICAL_SCHEDULE = {
         'Bring your list of weakest topics to your second review day on Monday, December 14.'
       ],
       resources: [
-        { text: 'Era 2 Exam Study Guide', href: 'study-guides/era-2-exam-study-guide.html', desc: 'Units 1 and 2, c. 1200 to c. 1450.' },
-        { text: 'Era 3 Exam Study Guide', href: 'study-guides/era-3-exam-study-guide.html', desc: 'Units 3 and 4, c. 1450 to c. 1750.' },
-        { text: 'Unit 5 eBook', href: 'ebook/unit-5.html', desc: 'Topics 5.1 to 5.3.' }
+        { text: 'Semester 1 Final Study Guide', href: 'study-guides/semester-1-final-study-guide.html', desc: 'Every topic on the final, 1.1 to 5.3, with Teach Socrates.' }
       ],
       canvasEventIn: 'docs/canvas/finals-week-semester-1.md'
     },
@@ -1284,9 +1322,7 @@ window.BEHISTORICAL_SCHEDULE = {
       homeworkDue: 'S1 and S2 Thursday, December 17; S3 and S4 Friday, December 18',
       note: 'Schedule change: today is a Silver Day, and tomorrow, Tuesday, December 15, is a Green Day.',
       resources: [
-        { text: 'Era 2 Exam Study Guide', href: 'study-guides/era-2-exam-study-guide.html', desc: 'Units 1 and 2, c. 1200 to c. 1450.' },
-        { text: 'Era 3 Exam Study Guide', href: 'study-guides/era-3-exam-study-guide.html', desc: 'Units 3 and 4, c. 1450 to c. 1750.' },
-        { text: 'Unit 5 eBook', href: 'ebook/unit-5.html', desc: 'Topics 5.1 to 5.3.' }
+        { text: 'Semester 1 Final Study Guide', href: 'study-guides/semester-1-final-study-guide.html', desc: 'Every topic on the final, 1.1 to 5.3, with Teach Socrates.' }
       ],
       canvasEventIn: 'docs/canvas/finals-week-semester-1.md'
     },

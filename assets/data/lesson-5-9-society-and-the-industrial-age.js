@@ -101,7 +101,14 @@ window.BEHISTORICAL_LESSON = {
   lecture: {
     title: "A New Ladder",
     intro: "On notebook paper, draw four rows: who was on top, who did the work, women and children, and where people lived. For each row, find what changed and what kept going.",
-    videos: [],
+    videos: [
+      {
+        title: "SOCIETY and the Industrial Age—CHANGES! [AP World History Review—Unit 5 Topic 9]",
+        url: "https://youtu.be/m2-RxDMZjHQ",
+        youtubeId: "m2-RxDMZjHQ",
+        prompt: "Use this clip to review how industrialization reshaped society. As you watch, describe the new middle class and industrial working class, how women's work differed between those two classes, and two problems fast-growing cities faced."
+      }
+    ],
     segments: [
       {
         title: "New Classes, Old Families",

@@ -102,12 +102,27 @@
       { label: 'Describe it in your own words', text: 'Montesquieu claims that people stay free only when no one person or group holds all the power.' },
       { label: 'Say what it argues against', text: 'Montesquieu is arguing against letting any one ruler or group hold all these powers at once. His own example of that was the Ottoman sultan. Use this frame: "[The writer] claims that [the claim in your own words], arguing against [the older idea]."' }
     ],
-    prompt: 'Now do it yourself. Choose TWO of these three sources. (1) Jean-Jacques Rousseau, 1762, the first line of the first chapter of his book on the social contract: "Man is born free; and everywhere he is in chains." (2) Immanuel Kant, 1784, in his essay "What Is Enlightenment?", giving the Enlightenment its motto: "Dare to know," which he explained as having the courage to use your own understanding. (3) The motto of a society founded in London in 1787 to end the British slave trade, under a picture of a kneeling African man in chains: "Am I not a man and a brother?" For EACH source you choose, write two sentences: identify and describe the claim in your own words, then say what older idea or practice it argues against.',
+    prompt: 'Now do it yourself. Choose TWO of these three sources. (1) Jean-Jacques Rousseau, 1762, the first line of the first chapter of his book on the social contract: "Man is born free; and everywhere he is in chains." (2) Immanuel Kant, 1784, in his essay "What Is Enlightenment?", giving the Enlightenment its motto: "Dare to know," which he explained as having the courage to use your own understanding. (3) The motto of a society founded in London in 1787 to end the British slave trade, under a picture of a kneeling African man in chains: "Am I not a man and a brother?" For EACH source you choose, write two sentences: identify and describe the claim in your own words, then say what older idea or practice it argues against. Then make a claim of your own. Using the Writing Move box above, write a thesis of one or two sentences that answers: How did Enlightenment ideas affect societies from 1750 to 1900? Make a claim someone could argue with, and give two reasons.',
+    // The exam-writing spine (Jeff, 2026-11-22): the thesis is introduced
+    // here, where students have just found other writers' claims. The model
+    // thesis is on a Unit 4 question, so it teaches the move without
+    // answering this one. Box text: scripts/lib/writing-moves.js.
+    writingMove: {
+      id: 'thesis',
+      intro: true,
+      example: {
+        question: 'Explain how the Columbian Exchange affected societies in the Americas from 1492 to 1750.',
+        weak: 'The Columbian Exchange affected societies in the Americas in many ways.',
+        strong: 'The Columbian Exchange devastated Indigenous societies, because smallpox and other diseases from across the Atlantic killed a large share of their people, and it remade the economies that followed, because Europeans set up sugar plantations worked by enslaved Africans.',
+        why: 'The weaker one only repeats the question. The stronger one makes a claim a historian could argue with (devastated, remade) and previews two reasons, disease and the plantation economy, so a reader knows what the paragraphs will prove. That preview is the line of reasoning.'
+      }
+    },
     criteria: [
       'I identified the claim in each source.',
       'I described it in my own words, not by copying the quotation.',
       'I said what older idea or practice it argues against.',
-      'I used two of the three sources.'
+      'I used two of the three sources.',
+      'My thesis answers the question with a claim someone could argue with, and gives two reasons.'
     ]
   };
 
@@ -115,13 +130,13 @@
     {
       title: 'Checkpoint 1: The Ideas Behind the Revolutions',
       subtitle: 'Checks Learning Targets 1 and 2 and Success Criteria 1 and 2.',
-      cardDesc: 'One new Enlightenment idea, the old answer it challenged, how the ideas spread before the Atlantic revolutions, and how the people became the nation.',
+      cardDesc: 'One new Enlightenment idea, the old answer it challenged, how the ideas spread before the Atlantic revolutions, and how nationalism became a major force.',
       learningTargets: [lesson.learningTargets[0].target, lesson.learningTargets[1].target],
       successCriteria: [lesson.successCriteria[0].criteria, lesson.successCriteria[1].criteria],
-      prompt: 'Answer in four steps. (1) Before the Enlightenment, most rulers said their power came from God, tradition, and birth. Choose ONE new Enlightenment idea: natural rights, the social contract, or religious toleration. Explain what it said and name a writer who argued it. (2) Explain how that idea challenged the old answer. (3) Explain how Enlightenment ideas spread, using one example (books such as the Encyclopédie, salons, coffeehouses, or letters), and explain what it means that the ideas came before the revolutions that began in 1775, 1789, 1791, and 1810. (4) Explain how the idea that a state belongs to its people turned into loyalty to the nation, called nationalism.',
+      prompt: 'Answer in four steps. (1) Before the Enlightenment, most rulers said their power came from God, tradition, and birth. Choose ONE new Enlightenment idea: natural rights, the social contract, or religious toleration. Explain what it said and name a writer who argued it. (2) Explain how that idea challenged the old answer, and how Enlightenment writers used reason and evidence, not tradition, to decide what was true. (3) Explain how Enlightenment ideas spread, using one example (books such as the Encyclopédie, salons, coffeehouses, or letters), and explain what it means that the ideas came before the revolutions that began in 1775, 1789, 1791, and 1810. (4) Explain what the French revolutionaries meant in 1789 when they wrote that sovereignty, the highest power in a state, \"resides essentially in the nation,\" and how loyalty to the nation, called nationalism, became a major force in the 1800s.',
       responseType: 'Checkpoint 1',
       terms: ['divine right', 'reason', 'evidence', 'empiricism', 'natural rights', 'social contract', 'consent', 'separation of powers', 'religious toleration', 'deism', 'Locke', 'Rousseau', 'Montesquieu', 'Voltaire', 'Calas', 'Encyclopédie', 'salon', 'print', 'came before', 'preceded', 'revolution', 'nation', 'nationalism'],
-      focus: ['Explain one new idea and name a writer who argued it.', 'Explain how it challenged the old answer: God, tradition, and birth.', 'Explain how the ideas spread, and that they came before the revolutions.', 'Explain how "the people" came to mean the nation.']
+      focus: ['Explain one new idea and name a writer who argued it.', 'Explain how it challenged the old answer, God, tradition, and birth, using reason and evidence.', 'Explain how the ideas spread, and that they came before the revolutions.', 'Explain what "sovereignty resides in the nation" meant, and how nationalism became a major force.']
     },
     {
       title: 'Checkpoint 2: What the Ideas Changed Over Time',
@@ -141,7 +156,7 @@
   lesson.evidenceLab = {
     title: 'Evidence Lab: By What Right?',
     task: 'Choose TWO cards. For each, decide what claim the source makes or what it shows about Enlightenment ideas and their effects. An object can make a claim too, without a single sentence of argument.',
-    prompt: 'For EACH of your two cards: (1) say what kind of source it is, who made it, and when, (2) identify and describe the claim it makes, or what it shows, in your own words, using one detail you can see or read, and (3) name one thing the source cannot tell you. Finish with one sentence: do your two cards show a change, a continuity, or both?'
+    prompt: 'For EACH of your two cards: (1) say what kind of source it is, who made it (if the card says), and when, (2) identify and describe the claim it makes, or what it shows, in your own words, using one detail you can see or read, and (3) name one thing the source cannot tell you. Finish with one sentence: compared with the old idea that power came from God, tradition, and birth, do your two cards show a change, a continuity, or both?'
   };
 
   lesson.images = [

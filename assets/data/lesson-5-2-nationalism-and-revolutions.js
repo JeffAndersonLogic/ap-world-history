@@ -40,12 +40,12 @@ window.BEHISTORICAL_LESSON = {
       theme: "Governance"
     },
     {
-      target: "I can explain what the American, French, Haitian, and Spanish American revolutions created, including independent states in the Americas and new ideas about government such as liberalism and democracy, and how each revolution helped another one start or win.",
+      target: "I can explain what the American, French, Haitian, and Spanish American revolutions created, including independent states in the Americas, and how each revolution helped another one start or win.",
       kc: 'KC-5.3.III.B',
       theme: "Governance"
     },
     {
-      target: "I can explain how a new loyalty to the nation, built on a shared language, religion, customs, and homeland, was used by governments and by nationalists to join some states together and to pull peoples away from empires.",
+      target: "I can explain the new ideas about government the revolutions left behind, such as liberalism and democracy, and how a new loyalty to the nation, built on a shared language, religion, customs, and homeland, was used by governments and by nationalists to join some states together and to pull peoples away from empires.",
       kc: 'KC-5.3.II.iii',
       theme: "Governance"
     }
@@ -57,12 +57,12 @@ window.BEHISTORICAL_LESSON = {
       theme: "Governance"
     },
     {
-      criteria: "I can name what one revolution created (such as the United States, a republic under its 1787 Constitution, Haiti in 1804, or the independent countries of Spanish America by 1826), explain one link in the chain (such as France's debt from the American war, or Haiti's help to Bolívar in 1816), and explain liberalism or democracy as a new idea about government.",
+      criteria: "I can name what one revolution created (such as the United States, a republic under its 1787 Constitution, Haiti in 1804, or the independent countries of Spanish America by 1826) and explain one link in the chain (such as France's debt from the American war, or Haiti's help to Bolívar in 1816).",
       kc: 'KC-5.3.III.B',
       theme: "Governance"
     },
     {
-      criteria: "I can explain what a nation is (people who share a language, a religion, customs, and a homeland), give one example of a government using national loyalty (revolutionary France in 1793) or building a shared loyalty to hold back nationalism (Ottomanism), and give one example of nationalism joining states (Italy in 1861 or Germany in 1871) and one of it pulling a people away from an empire (Greece in 1830, or Serbia, Montenegro, or Romania in 1878).",
+      criteria: "I can explain liberalism or democracy as a new idea about government, explain what a nation is (people who share a language, a religion, customs, and a homeland), give one example of a government using national loyalty (revolutionary France in 1793) or building a shared loyalty to hold back nationalism (Ottomanism), and give one example of nationalism joining states (Italy in 1861 or Germany in 1871) and one of it pulling a people away from an empire (Greece in 1830, or Serbia, Montenegro, or Romania in 1878).",
       kc: 'KC-5.3.II.iii',
       theme: "Governance"
     }
@@ -115,7 +115,26 @@ window.BEHISTORICAL_LESSON = {
   lecture: {
     title: "How Revolutions Made Nations",
     intro: "Use these cards to see what caused each revolution, how each one helped another start or win, what the revolutions created, and how the nation became the new loyalty that joined some states together and pulled peoples away from empires.",
-    videos: [],
+    videos: [
+      {
+        title: "NATIONALISM and REVOLUTIONS, 1750-1900 [AP World History Review—Unit 5 Topic 2]",
+        url: "https://youtu.be/AD5YKzFgqEc",
+        youtubeId: "AD5YKzFgqEc",
+        prompt: "Use this clip to review why revolutions swept the Atlantic world and how nationalism reshaped states. As you watch, pick two revolutions and note for each the grievance, the idea or document people rallied around, and the new state it created."
+      },
+      {
+        title: "What caused the French Revolution? - Tom Mullaney | TED-Ed",
+        url: "https://youtu.be/PBn7iWzrKoI",
+        youtubeId: "PBn7iWzrKoI",
+        prompt: "Use this clip to see the recipe at work in one country. As you watch, write down France's grievance (who paid and who did not), the document the revolutionaries rallied around, and the chance that let the revolution start in 1789."
+      },
+      {
+        title: "Revolutions 101 | National Geographic",
+        url: "https://youtu.be/856kcVieUgU",
+        youtubeId: "856kcVieUgU",
+        prompt: "Use this clip to compare revolutions side by side. As you watch, note what the American, French and Latin American revolutions had in common, then name one way one of them was different. The clip also covers Russia in 1917, which belongs to Unit 7, not this topic."
+      }
+    ],
     segments: [
       {
         title: "The Recipe, and America's Revolution",
@@ -213,11 +232,18 @@ window.BEHISTORICAL_LESSON = {
     intro: "In 1815 the fight for independence in Spanish America was going badly. Simón Bolívar, a creole from Caracas who had led the patriots of Venezuela, was beaten and in exile on the British island of Jamaica. In September he wrote a long letter in answer to a British resident of the island, arguing that Spanish America would win its independence and asking what kind of government it should have. These are three short passages. (\"The Peninsula\" means Spain; \"Costa Firme\" means the northern coast of South America, where Venezuela is; \"wholly representative\" means a government chosen entirely by the people's votes.)",
     attribution: "Simón Bolívar, \"Reply of a South American to a Gentleman of This Island [Jamaica],\" Kingston, 6 September 1815, translated by Lewis Bertrand, Selected Writings of Bolívar (1951)",
     text: "<strong>Passage 1.</strong> The hatred that the Peninsula has inspired in us is greater than the ocean between us.<br><br><strong>Passage 2.</strong> We have been harassed by a conduct which has not only deprived us of our rights but has kept us in a sort of permanent infancy with regard to public affairs.<br><br><strong>Passage 3.</strong> Events in Costa Firme have proved that institutions which are wholly representative are not suited to our character, customs, and present knowledge.",
+    // The exam-writing spine (Jeff, 2026-11-22): the passages are unchanged;
+    // the questions are reshaped into the exam's short-answer form, three
+    // separate parts, each built on one task verb (CED p. 200), each answered
+    // on its own. Writing Move box text: scripts/lib/writing-moves.js.
+    skill: 'Claims and Evidence in Sources (3.C), practiced as a short-answer question',
     questions: [
-      "Identify Bolívar's argument in Passages 1 and 2 in your own words. What grievance against Spain does Passage 2 name?",
-      "In Passage 3, what kind of government does Bolívar doubt Spanish America is ready for? What does that tell you about the kind of government he wanted instead?",
-      "The Declaration of Independence says governments get \"their just powers from the consent of the governed.\" Compare that argument with Passages 1 and 3: explain one way the two documents agree and one way they differ, and what caused the difference."
-    ]
+      "(a) Identify the grievance against Spain that Bolívar names in Passage 2, and describe it in your own words.",
+      "(b) Explain what Passage 3 suggests about the kind of government Bolívar wanted for Spanish America.",
+      "(c) The Declaration of Independence says governments get \"their just powers from the consent of the governed.\" Explain ONE way Bolívar's argument in Passage 3 differs from that claim, and what caused the difference."
+    ],
+    responsePrompt: "Answer each part on its own, labeled (a), (b), and (c). (a) Identify and describe Bolívar's grievance in Passage 2. (b) Explain what Passage 3 suggests about the government he wanted. (c) Explain ONE way Passage 3 differs from the Declaration of Independence, and what caused the difference.",
+    writingMove: { id: 'saq' }
   },
 
   beSurreal: {

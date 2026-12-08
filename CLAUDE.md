@@ -182,6 +182,7 @@ says "see <section> in CLAUDE.md", the section is in the file named here.
 |---|---|---|
 | Any script or test you have not used this session | `docs/claude/repository-commands.md` | Repository Commands |
 | Deep readings, the eBook, its accessibility or its narration | `docs/claude/deep-readings-and-ebook.md` | Deep Readings; The eBook; eBook accessibility; Listen to this section |
+| The AP Exam Guide (`ap-guide/`), its content, its teacher decks | `docs/claude/ap-guide.md` | The AP Exam Guide |
 | `check-image-urls.js` or the nightly image check | `docs/claude/image-url-checks.md` | Rate limiting is not a broken image |
 | Evidence Lab cards or image sourcing (every topic build) | `docs/claude/module-07-evidence-lab.md` | Module 07, the Evidence Lab |
 | Saving, the save counter, Firestore, the response backup | `docs/claude/student-work-persistence.md` | Save health; The sync projection; Firestore security rules; Student response backup |

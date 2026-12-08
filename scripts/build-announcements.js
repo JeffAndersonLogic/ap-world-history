@@ -21,6 +21,7 @@
    with a reading due on a Friday it is never in the building for.
    ========================================================= */
 
+const { partLabel, pickNumbered, partProblems } = require('./lib/topic-parts');
 const fs = require('fs');
 const path = require('path');
 const { COHORTS, cohort: lookupCohort, nextCohortKey } = require('./lib/cohorts.js');
@@ -314,6 +315,8 @@ function main() {
     return '';
   }
 
+  for (const p of partProblems(calendar)) problems.push(p);
+
   for (const entry of calendar) {
     if (!entry || !entry.date) continue;
 
@@ -333,6 +336,13 @@ function main() {
     let criteria = entry.successCriteria
       ? entry.successCriteria.map((t) => ({ text: t, label: '' }))
       : (found ? found.successCriteria : []);
+    // A topic taught over two days shows each day only its own targets,
+    // picked by number (scripts/lib/topic-parts.js).
+    if (entry.targets && !entry.learningTargets) {
+      const say = (m) => problems.push(`${entry.date} (${wanted}): ${m}`);
+      targets = pickNumbered(targets, entry.targets, say);
+      criteria = pickNumbered(criteria, entry.targets, say);
+    }
 
     if (targets.length > MAX_ITEMS) {
       notes.push(`${entry.date} (${wanted}): showing ${MAX_ITEMS} of ${targets.length} targets`);
@@ -393,7 +403,7 @@ function main() {
       date: entry.date,
       cohort: entry.cohort || '',
       unit: entry.unit || (found ? found.unit : ''),
-      topic: entry.topicTitle || (found ? found.title : ''),
+      topic: (entry.topicTitle || (found ? found.title : '')) + (entry.part ? ', ' + partLabel(entry, calendar) : ''),
       targets,
       criteria,
       modules,

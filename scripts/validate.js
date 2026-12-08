@@ -778,6 +778,42 @@ section('eBook volumes are generated and linked');
   sectionDone(`${VOLUMES.length} eBook volume${VOLUMES.length === 1 ? '' : 's'} in a library the front door links`);
 }
 
+// 7d-i. The AP Exam Guide is generated and linked, the eBook's sibling.
+//
+// Same orphan contract as the eBook: the front door links the hub, the hub
+// links every page hub.js declares, and every page exists. The content checks
+// (CED rubric wording, shared moves, no model echoing a graded prompt) are in
+// scripts/test/ap-guide.test.js; the WCAG pass is in ebook-a11y.test.js.
+section('AP Exam Guide is generated and linked');
+{
+  let HUB = null, PAGES = [];
+  try {
+    ({ HUB, PAGES } = require(path.join(ROOT, 'scripts', 'build-ap-guide.js')));
+  } catch (e) {
+    err(path.join(ROOT, 'scripts', 'build-ap-guide.js'), `does not load: ${e.message}`);
+  }
+  if (HUB) {
+    const hubFile = path.join(ROOT, HUB.outputFile);
+    totalChecks++;
+    if (!exists(hubFile)) {
+      err(hubFile, 'AP Exam Guide hub missing, run: npm run build:ap-guide');
+    } else {
+      const home = read(path.join(ROOT, 'index.html')) || '';
+      if (!home.includes(`href="${HUB.outputFile}"`)) {
+        err(path.join(ROOT, 'index.html'), `the front door does not link ${HUB.outputFile}, so the guide is reachable only by typing the URL`);
+      }
+      const hubSrc = read(hubFile) || '';
+      for (const page of PAGES) {
+        totalChecks++;
+        const target = path.join(ROOT, page.outputFile);
+        if (!exists(target)) err(target, 'AP Exam Guide page missing, run: npm run build:ap-guide');
+        if (!hubSrc.includes(`href="${path.basename(page.outputFile)}"`)) err(hubFile, `hub does not link "${page.id}"`);
+      }
+    }
+  }
+  sectionDone(`${PAGES.length} AP Exam Guide page${PAGES.length === 1 ? '' : 's'} behind a hub the front door links`);
+}
+
 // 7d-ii. The privacy page exists, the front door links it, and it is finished.
 //
 // ZCS files the link to privacy.html as the course's student data privacy and
@@ -1899,7 +1935,8 @@ section('Exam study guide Teach Me wiring');
   for (const g of TEACH_ME_GUIDES) {
     const guidePath = path.join(ROOT, g.file);
     const guide = read(guidePath);
-    const expectedActivities = g.topics + g.comparisons;
+    const expectedCards = g.cards || g.topics;
+    const expectedActivities = expectedCards + g.comparisons;
     totalChecks++;
     if (!guide) { err(guidePath, `${g.era} study guide is missing`); continue; }
     const promptAt = guide.indexOf('../assets/js/behistorical-coach-prompt.js');
@@ -1917,7 +1954,7 @@ section('Exam study guide Teach Me wiring');
     }
     const cardIds = [...guide.matchAll(/<div class="topic" id="topic-(\d+-\d+)"/g)].map(m => m[1]);
     totalChecks++;
-    if (cardIds.length !== g.topics) err(guidePath, `has ${cardIds.length} topic cards, expected ${g.topics}`);
+    if (cardIds.length !== expectedCards) err(guidePath, `has ${cardIds.length} topic cards, expected ${expectedCards}`);
     for (const topic of cardIds) {
       totalChecks++;
       if (!activityIds.includes(`topic-${topic}`)) {

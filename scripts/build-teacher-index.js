@@ -53,12 +53,14 @@ const TOOLS = [
   { kind: 'overview', unit: '4', label: 'Topics 4.1 and 4.2 overview', pill: '4.1 + 4.2', title: 'Overview: Technology and Exploration', note: '14-minute catch-up', href: 'topic-4-1-4-2-os.html' },
   // Unit 5. Jeff asked on 2026-11-02 for every built Unit 5 deck to be in the
   // library now, not only the dated ones. 5.1 to 5.3 have class dates (Green
-  // Nov 30 to Silver Dec 7), so Today routes to them. 5.4 to 5.8 are built and
+  // Nov 30 to Silver Dec 9), so Today routes to them. 5.4 to 5.8 are built and
   // carry `undated: true`: listed and openable, with no Today routing until
   // their January dates are added. teacher-today.test.js fails an `undated`
   // entry that has gained dates, so the flag cannot outlive the reason for it.
   { kind: 'lesson', unit: '5', key: '5.1', title: 'The Enlightenment', href: 'topic-5-1-os.html' },
   { kind: 'lesson', unit: '5', key: '5.2', title: 'Nationalism and Revolutions', href: 'topic-5-2-os.html' },
+  // 5.3 kept its place this semester (Jeff, 2026-12-02): with 5.2 over two
+  // class days it moved to Green Dec 8 and Silver Dec 9.
   { kind: 'lesson', unit: '5', key: '5.3', title: 'The Industrial Revolution Begins', href: 'topic-5-3-os.html' },
   { kind: 'lesson', unit: '5', key: '5.4', title: 'Industrialization Spreads in the Period from 1750 to 1900', href: 'topic-5-4-os.html', undated: true },
   { kind: 'lesson', unit: '5', key: '5.5', title: 'Technology of the Industrial Age', href: 'topic-5-5-os.html', undated: true },
@@ -67,9 +69,15 @@ const TOOLS = [
   { kind: 'lesson', unit: '5', key: '5.8', title: 'Reactions to the Industrial Economy from 1750 to 1900', href: 'topic-5-8-os.html', undated: true },
   { kind: 'lesson', unit: '5', key: '5.9', title: 'Society and the Industrial Age', href: 'topic-5-9-os.html', undated: true },
   { kind: 'lesson', unit: '5', key: '5.10', title: 'Continuity and Change in the Industrial Age', href: 'topic-5-10-os.html', undated: true },
+  // The AP Exam Guide's teacher decks, one per question type, read off the
+  // guide's own page list so a new page reaches the command center by itself.
+  ...require('./build-ap-guide.js').PAGES.map(page => ({
+    kind: 'guide', pill: page.short, title: page.label, note: 'projector deck',
+    href: require('./lib/ap-guide-deck').deckFiles(page).html
+  })),
   { kind: 'primary', label: 'Skills Lens', desc: 'Analyze Canvas submissions for completion, response quality, and AP skill trends across the year.', href: 'skills-lens.html' },
   { kind: 'primary', label: 'Class Pulse', desc: 'A formative read of submitted Checkpoint 1 and 2 answers, by criterion, for your own class only. Never used for grades.', href: 'class-pulse.html' },
-  { kind: 'authoring', label: 'Slide Templates', desc: 'Explore every Teaching OS layout, including 10 new reasoning templates, with examples and slide data to copy.', href: 'slide-templates.html' },
+  { kind: 'authoring', label: 'Slide Templates', desc: 'Explore every Teaching OS layout, including 5 new large-type causation templates, with examples and slide data to copy.', href: 'slide-templates.html' },
   { kind: 'legacy', label: 'Run of Show', desc: 'Standalone pacing pages for Topics 1.4–1.6, before those lessons move into the integrated Teaching OS.', href: ROS_INDEX_OUT },
 ];
 

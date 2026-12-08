@@ -175,6 +175,23 @@ How it works: the laptop page signs in once with a `zcs.k12.in.us` staff Google 
 
 `scripts/test/teaching-os-projection.browser.test.js`, in the browser suite, opens every deck in `DECKS` with its projection window beside it and asserts that the projector opens without Teacher Preflight, follows the teacher, that a reload resumes, that Present never shows preflight and Escape returns, and that the iPad Remote loads the topic. Its negative controls deafen the projector, remove the hold screen and restore the remote's old topic list, and each must be caught. A new deck is covered by being in `DECKS`.
 
+### Topics taught over two days
+
+**A topic can be taught over two class days and still be one deck** (Jeff, 2026-12-01,
+Topic 5.2). Splitting it into two decks would split its Key Concept coverage, its student
+copy and its story; instead the teaching-base file names where each day starts:
+`meta.days: [{ label: 'Day 1', from: 'beready' }, { label: 'Day 2', from: 'beready2' }]`.
+`scripts/test/teaching-os-architecture.test.js` then checks each day as a lesson of its own:
+it opens on a BeReady slide; its question and landing slides are cinematic (a slide marked
+`review: true`, such as Day 2's Class Pulse, may come between BeReady and the question); it
+has one road map before its First & 10 (phase `first10`, `first10b`), and the days' road
+maps together match the outline's sections; it has one Work Time launch pad after its recap
+(`recap: true`, or the retelling slide on the last day), launching that day's modules from
+the schedule's `part` days (see `docs/claude/schedule-board-and-canvas.md`). The one
+`retelling: true` slide belongs on the last day, and `outline.required` lists each day's
+modules in day order. The teacher starts Day 2 from the Run of Show. Each rule has a
+negative control. A deck with no `meta.days` is checked exactly as before.
+
 ## Topic-specific visual composition
 
 Examples of rules that belong in a topic visual file:

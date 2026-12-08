@@ -82,7 +82,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           }
         ],
         "thenLabel": "Then",
-        "then": "Skill Builder · Checkpoint 1 · Checkpoint 2"
+        "then": "Skill Builder · Checkpoint 1 · Primary Source · Checkpoint 2"
       }
     },
     {
@@ -107,7 +107,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "Tradition",
-            "text": "In most countries one church was the law."
+            "text": "In most countries the law backed one official church."
           },
           {
             "label": "Birth",
@@ -157,8 +157,18 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "footer": "New political ideas about the individual, natural rights and the social contract.",
       "kc": "KC-5.3.I.A",
       "template": {
-        "pictureHeight": 300,
+        "pictureHeight": 222,
         "panels": [
+          {
+            "tag": "Thomas Hobbes",
+            "visual": {
+              "url": "../assets/images/topics/5-1/5.1%20Hobbes.jpg",
+              "alt": "Detail of a painted portrait of Thomas Hobbes as an old man, with long white hair, a grey moustache and a white collar, against a dark background",
+              "credit": "John Michael Wright, Thomas Hobbes (detail), c. 1669-1670 · National Portrait Gallery, London · Public domain painting",
+              "ratio": 0.9486740804106074,
+              "fit": "contain"
+            }
+          },
           {
             "tag": "John Locke",
             "visual": {
@@ -174,13 +184,27 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "visual": {
               "url": "../assets/images/topics/5-1/5.1%20Montesquieu.jpg",
               "alt": "Detail of an anonymous painted portrait of Montesquieu in left profile, with curled grey hair and a golden-brown draped garment",
-              "credit": "Anonymous, Montesquieu, 18th century · Versailles · Public domain painting",
+              "credit": "Anonymous, Montesquieu (detail), 18th century · Palace of Versailles · Public domain painting",
               "ratio": 0.8272827282728272,
+              "fit": "contain"
+            }
+          },
+          {
+            "tag": "Jean-Jacques Rousseau",
+            "visual": {
+              "url": "../assets/images/topics/5-1/5.1%20Rousseau.jpg",
+              "alt": "Color print of Jean-Jacques Rousseau inside an oval frame: a middle-aged man with a curled grey wig, a slight smile, a white cravat and a buttoned grey-brown coat, against a grey-green background",
+              "credit": "Pierre Michel Alix, after Garneray, Jean-Jacques Rousseau, color aquatint, 1791 · Metropolitan Museum of Art · Public domain",
+              "ratio": 0.835509138381201,
               "fit": "contain"
             }
           }
         ],
         "rows": [
+          {
+            "label": "An older answer",
+            "text": "Hobbes, 1651: without a ruler, life is \"nasty, brutish, and short,\" so people should give one ruler unlimited power. Locke disagreed."
+          },
           {
             "label": "Natural rights",
             "text": "Born with rights no government gives. Locke, 1689 · \"lives, liberties and estates\""
@@ -446,7 +470,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "1807, 1834",
-            "text": "Britain bans the slave trade, then begins ending slavery in its empire."
+            "text": "Britain bans the slave trade, then begins ending slavery in most of its empire."
           },
           {
             "label": "1848, 1888",
@@ -508,7 +532,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "steps": [
           {
             "label": "1791",
-            "text": "Olympe de Gouges rewrites France's declaration for women. She is executed in 1793."
+            "text": "Olympe de Gouges rewrites France's declaration for women. She is executed in 1793 for her political writings."
           },
           {
             "label": "1792",
@@ -642,7 +666,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
     },
     {
       "kind": "launch-pad",
-      "eyebrow": "Work Time · Modules 05, 06, 10",
+      "eyebrow": "Work Time · Modules 05, 06, 08, 10",
       "title": "Now you do the history.",
       "footer": "In this order. Checkpoint 2 not finished in class? It is homework.",
       "template": {
@@ -650,13 +674,19 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "code": "Module 05",
             "name": "Skill Builder",
-            "note": "Find the claim in two of three new sources.",
+            "note": "Find the claim, then write your own thesis.",
             "url": "../unit-5/lesson-5-1-enlightenment.html#modules"
           },
           {
             "code": "Module 06",
             "name": "Checkpoint 1",
             "note": "On your own, no coach.",
+            "url": "../unit-5/lesson-5-1-enlightenment.html#modules"
+          },
+          {
+            "code": "Module 08",
+            "name": "Primary Source",
+            "note": "Seneca Falls, 1848: three short answers.",
             "url": "../unit-5/lesson-5-1-enlightenment.html#modules"
           },
           {
@@ -672,7 +702,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "frame-subtitle",
       "eyebrow": "The Hand-off",
       "title": "By what right? The answer kept growing.",
-      "subtitle": "Liberty and learning, as one painter imagined them about 1792, while slavery was still legal in most American states. Next, Topic 5.2: people turn the words into revolutions.",
+      "subtitle": "Liberty and learning, as one painter imagined them about 1792, while slavery was still legal in most American states. Next, Topic 5.2: the revolutions, and everything that caused them.",
       "template": {
         "visual": {
           "url": "../assets/images/topics/5-1/liberty-arts-sciences-jennings-c1792.jpg",

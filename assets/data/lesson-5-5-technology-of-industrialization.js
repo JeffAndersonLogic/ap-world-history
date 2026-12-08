@@ -91,7 +91,14 @@ window.BEHISTORICAL_LESSON = {
   lecture: {
     title: "More Power, Longer Reach",
     intro: "Use these cards to follow the chain: how machines unlocked the energy stored in coal and oil, what new methods that energy made possible, and how railroads, steamships, and the telegraph reached the interiors of continents.",
-    videos: [],
+    videos: [
+      {
+        title: "TECHNOLOGY of the INDUSTRIAL Age [AP World History Review—Unit 5 Topic 5]",
+        url: "https://youtu.be/1s7b-guOZ_8",
+        youtubeId: "1s7b-guOZ_8",
+        prompt: "Use this clip to review the machines that changed how much energy people could use. As you watch, write down how the steam engine put coal to work, one product of the second industrial revolution (steel, chemicals, or electricity), and how railroads, steamships, or the telegraph changed trade and travel."
+      }
+    ],
     segments: [
       {
         title: "More Power: Machines Unlock Fossil Fuels",

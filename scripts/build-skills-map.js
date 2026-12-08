@@ -39,6 +39,7 @@
  * leave this map describing capture points that no longer exist.
  *
  * Usage: node scripts/build-skills-map.js
+ *        node scripts/build-skills-map.js --check   compare both copies, write nothing, exit 1 on drift
  */
 
 'use strict';
@@ -585,9 +586,10 @@ if (fs.existsSync(OUT_PATH)) {
   if (priorStamp && render(priorStamp) === previous) stamp = priorStamp;
 }
 
+// `--check` compares instead of writing, and exits 1 on any difference.
+const output = require('./lib/generated-output').create();
 const out = render(stamp);
-const unchanged = fs.existsSync(OUT_PATH) && fs.readFileSync(OUT_PATH, 'utf8') === out;
-if (!unchanged) fs.writeFileSync(OUT_PATH, out);
+const unchanged = !output.write(OUT_PATH, out);
 
 // ── Inline into the Skills Lens ─────────────────────────────────────────────
 //
@@ -614,7 +616,7 @@ if (fs.existsSync(LENS_PATH)) {
     const current = lensHtml.slice(start, end + LENS_CLOSE.length);
     lensUnchanged = current === wanted;
     if (!lensUnchanged) {
-      fs.writeFileSync(LENS_PATH, lensHtml.slice(0, start) + wanted + lensHtml.slice(end + LENS_CLOSE.length), 'utf8');
+      output.write(LENS_PATH, lensHtml.slice(0, start) + wanted + lensHtml.slice(end + LENS_CLOSE.length));
     }
   }
 } else {
@@ -622,6 +624,19 @@ if (fs.existsSync(LENS_PATH)) {
 }
 
 // ── Report ───────────────────────────────────────────────────────────────────
+
+// A check prints one line (and the problem list if there is one), so the
+// reproducibility test's output stays readable.
+if (output.check) {
+  if (problems.length) problems.forEach(p => console.error(`  problem: ${p}`));
+  if (fatals.length) {
+    console.error('FAILED, the map would be a shell:');
+    fatals.forEach(f => console.error(`  ${f}`));
+    process.exit(1);
+  }
+  output.finish('the skills map and its copy in the Skills Lens');
+  return;
+}
 
 const unitTopics = built.filter(t => t.topic.kind === 'unit').length;
 const foundationTopics = built.filter(t => t.topic.kind === 'foundations').length;

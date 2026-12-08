@@ -23,6 +23,14 @@
  * predated that rule and launched 07 Evidence Lab with Checkpoint 1 optional;
  * the Evidence Lab is now the early-finisher option.
  *
+ * Exam-writing spine, 2026-11-22 (Jeff): from 5.1 onward every topic requires
+ * 02, 05, 06, 08 and 10. The Skill Builder now ends with a thesis and carries
+ * a Writing Move box; the Primary Source asks three separate short-answer
+ * parts, (a), (b) and (c), each on one task verb. BeInTheRoom is no longer
+ * required on a regular topic (Jeff is weighing it for capstone topics once
+ * the scenarios are rebuilt); it stays available where a scenario exists.
+ * Decision record: AndersonLogic-OS 04_PRODUCTS/BeHistorical/Decisions.md.
+ *
  * Outline format, 2026-11-08 (Jeff: the 4.4 outline is the standard for every
  * topic; slides that only point to a module are cut; the lecture tells the
  * story). The briefing opens on the outline below, a road map before the
@@ -57,12 +65,12 @@ window.BEHISTORICAL_TEACHING = {
       'Model 3.A: find the claim in a source, say it in your own words, and say what it argues against.'
     ],
     should: [
-      'Give religion its two parts: the Enlightenment questioned religion as a government power (Calas, toleration), and religious faith drove the reform movements (the Quakers, Lucretia Mott) (KC-5.3.I.A, KC-5.3.I.C).',
+      'Give religion its two parts: the Enlightenment attacked the church\'s power over government and law (Calas, toleration) while most writers still believed in God, and religious faith drove the reform movements (the Quakers, Lucretia Mott) (KC-5.3.I.A, KC-5.3.I.C).',
       'Introduce nationalism in one beat: if a state belongs to its people, which people? The nation (KC-5.3.II.i).',
       'Correct three myths when they come up (the outline\'s Watch for list; the retelling slide\'s notes): "the Enlightenment alone caused the revolutions," "the Enlightenment was against religion," and "rights reached everyone in 1789."'
     ],
     could: [
-      'Send students who finish Work Time early to the Evidence Lab (Module 07), or to the Primary Source (the Seneca Falls declaration) as an extension.',
+      'Send students who finish Work Time early to the Evidence Lab (Module 07).',
       'Point students who want more depth to the eBook chapter, "By What Right?"'
     ]
   },
@@ -72,12 +80,12 @@ window.BEHISTORICAL_TEACHING = {
   // own slides and notes or the First & 10 "By What Right?"; nothing is new.
   // Required modules are the schedule's (assets/data/announcements-schedule.js).
   outline: {
-    required: ['02 First & 10', '05 Skill Builder', '06 Checkpoint 1', '10 Checkpoint 2'],
+    required: ['02 First & 10', '05 Skill Builder', '06 Checkpoint 1', '08 Primary Source', '10 Checkpoint 2'],
     sections: [
       { label: 'I', title: 'The old answer', points: [
         'Who does a state belong to? About 1750: the king',
         'God: divine right (Louis XIV, Topic 3.2)',
-        'Tradition: in most countries one church was the law',
+        'Tradition: in most countries the law backed one official church',
         'Birth: nobles born to privilege, serfs born to work',
         'This is the "before": name it to explain the change'
       ] },
@@ -174,7 +182,7 @@ window.BEHISTORICAL_TEACHING = {
     { id: 'pair', label: 'Same Words, Wider Claim', range: '43-45', minutes: 2, teacher: 'De Gouges beside the 1789 article she rewrote.', students: 'Describe her claim.', slide: 21 },
     { id: 'stayed', label: 'What Changed by 1900, What Stayed', range: '45-47', minutes: 2, teacher: 'The ideas changed fast; the world changed slowly.', students: 'Name the biggest continuity.', slide: 22 },
     { id: 'retell', label: 'By What Right?', range: '47-51', minutes: 4, teacher: 'Students redraw the chain from memory, with what stayed underneath; correct the three myths here.', students: 'Retell the whole topic.', slide: 23 },
-    { id: 'worktime', label: 'Work Time', range: '51-81', minutes: 30, teacher: 'Modules 05, 06 and 10, in that order: the Skill Builder on three new sources, Checkpoint 1 with no coach, then Checkpoint 2. Give feedback in the room; Checkpoint 2 finishes at home if needed.', students: 'Skill Builder, Checkpoint 1, Checkpoint 2.', slide: 24 },
+    { id: 'worktime', label: 'Work Time', range: '51-81', minutes: 30, teacher: 'Modules 05, 06, 08 and 10, in that order: the Skill Builder on three new sources, ending in a thesis, Checkpoint 1 with no coach, the Primary Source as three short answers, then Checkpoint 2. Give feedback in the room; Checkpoint 2 finishes at home if needed.', students: 'Skill Builder, Checkpoint 1, Primary Source, Checkpoint 2.', slide: 24 },
     { id: 'close', label: 'Landing Sentence', range: '81-83', minutes: 2, teacher: 'Land the answer and hand off to 5.2.', students: 'Say the topic in one sentence.', slide: 25 }
   ],
 
@@ -263,7 +271,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         land: [
           'The picture is a real print: Valentine Green\'s mezzotint (London, 1769) of Joseph Wright of Derby\'s painting An Experiment on a Bird in the Air Pump (1768, National Gallery, London). A traveling lecturer pumps the air out of a glass globe with a bird inside to show that living things need air; a family watches by candlelight, some fascinated, two girls upset. Metropolitan Museum of Art 49.95.14, public domain.',
-          'Why open here: the picture is the Enlightenment\'s method, finding out by experiment, shown to ordinary people in a home. Wright painted scenes like this because science lectures were a popular entertainment.',
+          'Why open here: the picture is the Enlightenment\'s method, finding out by experiment, shown to ordinary people in a home. Science lectures like this one were a popular entertainment, and Wright painted several of them.',
           'The question is both learning objectives in a ninth grader\'s words: the new way of thinking is LO A, how far the rights reached is LO B.'
         ],
         ask: 'Predict: what is new about how the people in this room are finding out what is true?',
@@ -285,7 +293,7 @@ window.BEHISTORICAL_TEACHING = {
           { label: '✓', text: 'Put it together: by what right?', key: true }
         ],
         thenLabel: 'Then',
-        then: 'Skill Builder · Checkpoint 1 · Checkpoint 2'
+        then: 'Skill Builder · Checkpoint 1 · Primary Source · Checkpoint 2'
       },
       notes: {
         minutes: 1,
@@ -332,7 +340,7 @@ window.BEHISTORICAL_TEACHING = {
       template: {
         steps: [
           { label: 'God', text: 'Kings said God chose them: divine right.' },
-          { label: 'Tradition', text: 'In most countries one church was the law.' },
+          { label: 'Tradition', text: 'In most countries the law backed one official church.' },
           { label: 'Birth', key: true, text: 'Nobles were born to privilege; serfs were born to work.' }
         ]
       },
@@ -633,7 +641,7 @@ window.BEHISTORICAL_TEACHING = {
           'This is the hinge from LO A to LO B. No Key Concept band: it sets up KC-5.3.I.C and IV.B.',
           'Locke: the National Portrait Gallery notes he "owned shares in the Royal African Company," which held the English slave-trade monopoly; he held them in the 1670s, probably partly as payment for his work for the Carolina proprietors (Glausser 1990). Say "owned shares," not "ran the slave trade."',
           'Rousseau, Emile, Book V (Foxley translation): "A woman\'s education must therefore be planned in relation to man. To be pleasing in his sight, to win his respect and love ..." Wollstonecraft answers Rousseau on slide 18 and in the Evidence Lab.',
-          '"Most" is deliberate: some Enlightenment writers argued for women\'s rights (Condorcet, 1790) and against slavery (Condorcet, Raynal\'s History of the Two Indies).'
+          'The reading says "most" on purpose: some Enlightenment writers argued for women\'s rights (Condorcet, 1790) and against slavery (Condorcet, Raynal\'s History of the Two Indies).'
         ],
         ask: 'Who was left out of "all men"?',
         listenFor: 'Women, enslaved Africans, peasants and serfs, and often the poor.',
@@ -648,7 +656,7 @@ window.BEHISTORICAL_TEACHING = {
         steps: [
           { label: '1787', text: 'Twelve men in London, nine of them Quakers, found a society to end the British slave trade.' },
           { label: '1789', text: 'Olaudah Equiano, once enslaved, publishes his life story.' },
-          { label: '1807, 1834', text: 'Britain bans the slave trade, then begins ending slavery in its empire.' },
+          { label: '1807, 1834', text: 'Britain bans the slave trade, then begins ending slavery in most of its empire.' },
           { label: '1848, 1888', key: true, text: 'France ends slavery in its colonies; Brazil, last in the Americas.' }
         ]
       },
@@ -660,12 +668,12 @@ window.BEHISTORICAL_TEACHING = {
           'Equiano, 1789: his life story, toured Britain',
           'Britain 1807, 1834; France 1848; Brazil 1888',
           'A century, country by country',
-          'Limit: white abolitionists chose how to picture Africans'
+          'Limit: no enslaved person chose this picture'
         ],
         land: [
           'KC-5.3.I.C: "Enlightenment ideas and religious ideals influenced various reform movements. These reform movements contributed to the expansion of rights, as seen in ... the abolition of slavery." Two engines: natural rights, and faith (the Quakers held that slavery was a sin).',
           '1787: the Society for Effecting the Abolition of the Slave Trade, founded in London on 22 May 1787 by twelve men, nine of them Quakers, with Thomas Clarkson and Granville Sharp. Its seal showed a kneeling African man in chains and the words "Am I not a man and a brother?"; Josiah Wedgwood made it into a medallion worn on bracelets and hairpins. 1789: Olaudah Equiano, The Interesting Narrative, London; he toured Britain selling it and speaking against the trade. Britain: the Slave Trade Act of 1807; the Slavery Abolition Act of 1833, in force on 1 August 1834, with an "apprenticeship" until 1838. France: the decree of 27 April 1848. Brazil: the Lei Áurea, 13 May 1888, the last in the Americas.',
-          'The picture: a pearlware jug, about 1820, transfer-printed with a seated African man holding a chain, a ship at sea behind him, and the motto "AM NOT I A MAN AND A BROTHER" (Metropolitan Museum of Art 2020.106, public domain). Abolitionists put the motto on everyday objects. Point out the limit: white abolitionists chose how to picture Africans, often kneeling or pleading.',
+          'The picture: a pearlware jug, about 1820, transfer-printed with a seated African man holding a chain, a ship at sea behind him, and the motto "AM NOT I A MAN AND A BROTHER" (Metropolitan Museum of Art 2020.106, public domain). Abolitionists put the motto on everyday objects. Point out the limit: the pictures the movement used, starting with the 1787 seal chosen by white abolitionists, often showed Africans kneeling or pleading, and no enslaved person chose them.',
           'The Haitian Revolution (1791) ended slavery in Saint-Domingue by force; it is 5.2\'s.'
         ],
         ask: 'What drove this movement, ideas or faith? What does the century-long timeline tell you?',
@@ -712,7 +720,7 @@ window.BEHISTORICAL_TEACHING = {
       kc: 'KC-5.3.IV.B', title: 'Women pressed the words too.',
       template: {
         steps: [
-          { label: '1791', text: 'Olympe de Gouges rewrites France\'s declaration for women. She is executed in 1793.' },
+          { label: '1791', text: 'Olympe de Gouges rewrites France\'s declaration for women. She is executed in 1793 for her political writings.' },
           { label: '1792', text: 'Mary Wollstonecraft: women can reason, so educate them to govern themselves.' },
           { label: '1840', text: 'Mott is refused a seat at a London antislavery convention because she is a woman.' },
           { label: '1848', key: true, text: 'Seneca Falls: "all men and women are created equal." They demand the vote.' }
@@ -876,49 +884,53 @@ window.BEHISTORICAL_TEACHING = {
           'This is the slide the lesson drives toward. Show it, then hide it and have students redraw it from memory, with one piece of evidence under each box and the line for what stayed underneath.',
           'The first three boxes are LO A (the intellectual and ideological context: KC-5.3.I.A, I, II.i); the last box and the footer are LO B (the Enlightenment\'s effects over time: KC-5.3.I.C, IV.B). The slide carries no single Key Concept band because it spans all five.',
           'Push for named evidence: divine right; Newton and Locke; Calas; the Encyclopédie; 1789 and the nation; the 1787 society and Brazil 1888; Russia 1861; Seneca Falls.',
-          'Correct the three myths here if they come up (they were the Myth and Evidence slide until 2026-11-08, and are in the outline\'s Watch for list), naming the opposite mistake each time. "The Enlightenment alone caused the revolutions": the CED says "often preceded," not "caused"; the ideas came first and gave revolutionaries words, and taxes, debt, war and slavery mattered too (5.2). But do not swing to "ideas did not matter": revolutionaries quoted them. "The Enlightenment was against religion": Voltaire attacked the power of the Church but believed in a creator, and Quakers and evangelicals such as William Wilberforce led abolition. But do not swing to "everyone was religious": some writers, such as Holbach, were atheists. "Rights reached everyone in 1789": the 1789 declaration excluded women from citizenship, France restored slavery in its colonies in 1802, Brazil ended slavery only in 1888, and women voted almost nowhere in 1900. But do not swing to "nothing changed": the claim that rights belong to people by birth was new, and it was used.'
+          'Correct the three myths here if they come up (they were the Myth and Evidence slide until 2026-11-08, and are in the outline\'s Watch for list), naming the opposite mistake each time. "The Enlightenment alone caused the revolutions": the CED says "often preceded," not "caused"; the ideas came first and gave revolutionaries words, and taxes, debt, war and slavery mattered too (5.2). But do not swing to "ideas did not matter": revolutionaries quoted them. "The Enlightenment was against religion": most writers believed in God, and above all they attacked the church\'s power over government and law (Voltaire, Calas); Quakers and evangelicals such as William Wilberforce led abolition. But do not swing to "everyone was religious": deists rejected miracles and revelation, and a few, such as d\'Holbach, were atheists. "Rights reached everyone in 1789": France\'s revolutionaries did not let women vote, France restored slavery in its colonies in 1802, Brazil ended slavery only in 1888, and women voted almost nowhere in 1900. But do not swing to "nothing changed": the claim that rights belong to people by birth was new, and it was used.'
         ],
         ask: 'Redraw it without looking, with one piece of evidence under each box, and the line for what stayed.',
         listenFor: 'The old answer, God, tradition and birth, was challenged by the question "by what right?", answered with reason, natural rights and consent, and pressed further over a century by abolition, the end of serfdom, wider voting and women\'s demands, while kings, other forced labor and men-only voting lasted to 1900.'
       }
     },
     {
-      phase: 'worktime', kind: 'launch-pad', eyebrow: 'Work Time · Modules 05, 06, 10',
+      phase: 'worktime', kind: 'launch-pad', eyebrow: 'Work Time · Modules 05, 06, 08, 10',
       title: 'Now you do the history.',
       footer: 'In this order. Checkpoint 2 not finished in class? It is homework.',
       template: {
         modules: [
-          { code: 'Module 05', name: 'Skill Builder', note: 'Find the claim in two of three new sources.', url: '../unit-5/lesson-5-1-enlightenment.html#modules' },
+          { code: 'Module 05', name: 'Skill Builder', note: 'Find the claim, then write your own thesis.', url: '../unit-5/lesson-5-1-enlightenment.html#modules' },
           { code: 'Module 06', name: 'Checkpoint 1', note: 'On your own, no coach.', url: '../unit-5/lesson-5-1-enlightenment.html#modules' },
+          { code: 'Module 08', name: 'Primary Source', note: 'Seneca Falls, 1848: three short answers.', url: '../unit-5/lesson-5-1-enlightenment.html#modules' },
           { code: 'Module 10', name: 'Checkpoint 2', note: 'Draft, work with Socrates, revise.', url: '../unit-5/lesson-5-1-enlightenment.html#modules' }
         ]
       },
       notes: {
         minutes: 30,
         keys: [
-          'All three required today, in order',
-          'Skill Builder: claim, own words, what it opposes',
+          'All four required today, in order',
+          'Skill Builder: find claims, then a thesis',
           'Checkpoint 1: no coach, feedback in the room',
+          'Primary Source: (a), (b), (c), one answer each',
           'Checkpoint 2: a movement, its drivers, what stayed',
           'Checkpoint 2 unfinished = homework',
           'Early finishers: Evidence Lab'
         ],
         land: [
-          'This one slide replaces five (Myth and Evidence, and the Skill Builder, Checkpoint 1, Evidence Lab and Checkpoint 2 launch slides, 2026-11-08). Modules 05, 06 and 10 are all required today, from the schedule (Jeff, 2026-11-08, under his rule of 2026-10-23: 02, 06 and 10 on every topic, plus at least one chosen). Each button opens its module.',
+          'This one slide replaces five (Myth and Evidence, and the Skill Builder, Checkpoint 1, Evidence Lab and Checkpoint 2 launch slides, 2026-11-08). Modules 05, 06, 08 and 10 are all required today, from the schedule (Jeff\'s exam-writing spine of 2026-11-22: 02, 05, 06, 08 and 10 on every topic from 5.1 on). Each button opens its module. Four modules is a full Work Time: Checkpoint 2 finishes at home if it must.',
           'The Skill Builder (Module 05) practices the CED\'s suggested skill, 3.A. It models the move on Montesquieu (Book XI, chapter 6), then gives students three new short sources: Rousseau\'s opening line, Kant\'s motto, and the abolitionists\' motto. Students choose two of the three; for each they identify the claim, describe it in their own words, and say what it argues against. Strong answers: Rousseau claims people are born free but held down by unjust governments and customs, against the idea that rulers\' power is natural; Kant claims people should think for themselves instead of obeying authorities, against relying on priests, books and rulers to think for you; the motto claims an enslaved African is a full human being and a brother, against treating people as property.',
+          'The Skill Builder now ends with the first Writing Move of the year: Thesis. Its box opens expanded and teaches the move in four steps, with a model on a Unit 4 question (the Columbian Exchange), so it shows the move without answering today\'s question. Students then write a thesis of one or two sentences answering "How did Enlightenment ideas affect societies from 1750 to 1900?" Circulate for the two failures the box names: repeating the question, and a claim with no reasons. Ask: "What are your two reasons? Point to them." The thesis is a plan for Checkpoint 2, which asks the same objective (LO B) through one reform movement.',
+          'The Primary Source (Module 08), the Seneca Falls declaration, is now short-answer practice in the exam\'s form: (a) identify and describe the claim in Passage 1; (b) explain how the writers used the words of 1776 to make a new demand (the two added words are "and women"); (c) explain one thing Passages 2 and 3 show had not changed by 1848 ("he" is man, or men; women still could not vote or help make the laws they lived under). Its Writing Move box, Short-Answer Parts, opens expanded: find the verb, answer in the first sentence, add one specific piece of evidence, and for explain add the because. Ask: "Which part is a describe and which an explain, and what does each one need?"',
           'Checkpoint 1 (Module 06), with no coach, assesses Learning Targets 1 and 2 (LO A): one new political idea and the old answer it challenged, and how the ideas spread and came before the revolutions. Give feedback in the room: on an alternating block nothing carries over.',
           'Checkpoint 2 (Module 10) assesses Learning Target 3 (LO B): choose one reform movement (abolition, the end of serfdom, the right to vote, or women\'s rights), explain how Enlightenment ideas or religious ideals pushed it forward, what it had changed by 1900, and what had still not changed. That is the over-time objective the old lesson never assessed. Socrates is told the skill is Continuity and Change, so it will push for what stayed the same as well as what changed. The revised answer in the box is what goes to Canvas.',
           'Early finishers: the Evidence Lab (Module 07). Six cards: the air-pump mezzotint (1769), the Encyclopédie title page (Lucca, 1758), the abolitionist jug (about 1820), and three short verified excerpts: Locke (1689), Wollstonecraft (1792) and the Seneca Falls declaration (1848). It is 3.A in a non-text source as well as a text: observe what the object shows, then what it claims, then what it cannot tell you. Every picture in it is a real historical object; none is AI-generated.',
           'If a student needs the claim shape, give it aloud (it is the frame from slide 20): "___ claims that ___, arguing against ___." It is a frame, not a model answer; do not write a finished claim on the board.'
         ],
         ask: 'Does your answer have a movement, what drove it, a change by 1900, and a continuity?',
-        listenFor: 'Skill Builder: Rousseau\'s "chains" is a metaphor you have to explain. Checkpoint 1: the social contract, against divine right, spread in print and salons before 1789. Checkpoint 2: abolition, natural rights and Quaker faith, Britain 1834 to Brazil 1888, but other forced labor went on; or women\'s rights, Seneca Falls borrowed the Declaration\'s words, but by 1900 women voted almost nowhere.'
+        listenFor: 'Thesis: a claim someone could argue with and two reasons, not a repeat of the question. Primary Source: three separate answers, each doing what its verb asks. Skill Builder: Rousseau\'s "chains" is a metaphor you have to explain. Checkpoint 1: the social contract, against divine right, spread in print and salons before 1789. Checkpoint 2: abolition, natural rights and Quaker faith, Britain 1834 to Brazil 1888, but other forced labor went on; or women\'s rights, Seneca Falls borrowed the Declaration\'s words, but by 1900 women voted almost nowhere.'
       }
     },
     {
       phase: 'close', kind: 'frame-subtitle', eyebrow: 'The Hand-off',
       title: 'By what right? The answer kept growing.',
-      subtitle: 'Liberty and learning, as one painter imagined them about 1792, while slavery was still legal in most American states. Next, Topic 5.2: people turn the words into revolutions.',
+      subtitle: 'Liberty and learning, as one painter imagined them about 1792, while slavery was still legal in most American states. Next, Topic 5.2: the revolutions, and everything that caused them.',
       notes: {
         minutes: 2,
         keys: [
@@ -927,7 +939,7 @@ window.BEHISTORICAL_TEACHING = {
           'Limit: freedom shown as a gift handed down',
           'Slavery still legal in most American states',
           'Say the topic in one sentence',
-          'Hand off to 5.2: words become revolutions'
+          'Hand off to 5.2: the revolutions and all their causes'
         ],
         land: [
           'The picture: Samuel Jennings, study for Liberty Displaying the Arts and Sciences, or The Genius of America Encouraging the Emancipation of the Blacks, about 1791 to 1792 (Metropolitan Museum of Art 2016.50, public domain). Jennings, a Philadelphia-born painter working in London, offered the finished painting to the Library Company of Philadelphia, whose directors were mostly Quakers and abolitionists. Liberty, surrounded by books, a globe, a lyre and an artist\'s palette, holds out a book toward kneeling Black men and women; a broken chain lies at her feet, and freed people celebrate in the distance. The Met calls it the first known painting by an American-born artist about slavery and its abolition.',

@@ -105,12 +105,24 @@
       { label: "Say how they agree and differ", text: "They agree that liberty and equality belong to people by right. They differ in who claims them: the French Assembly wrote the words for France, while Toussaint claimed them for enslaved people in a French colony, and called them to fight for them." },
       { label: "Explain the difference", text: "The difference comes from each grievance. The Assembly was answering privilege in France. Toussaint was answering slavery in Saint-Domingue, which the Assembly's declaration had left in place. Use this frame: \"Both [Source A] and [Source B] argue that [what they share], but [how they differ], because [what caused each one].\"" }
     ],
-    prompt: "Now do it yourself. Choose ONE pair. Pair 1: the Declaration of Independence (1776), governments get \"their just powers from the consent of the governed,\" and Simón Bolívar's Letter from Jamaica (1815), \"institutions which are wholly representative are not suited to our character, customs, and present knowledge.\" Pair 2: the Declaration of Independence (1776), governments get \"their just powers from the consent of the governed,\" and the Declaration of the Rights of Man and of the Citizen (1789), \"The principle of all sovereignty resides essentially in the nation.\" (Sovereignty means the highest power in a state.) Write three sentences: say each source's argument in your own words, say one way they agree and one way they differ, and explain what caused the difference.",
+    prompt: "Now do it yourself. Choose ONE pair. Pair 1: the Declaration of Independence (1776), governments get \"their just powers from the consent of the governed,\" and Simón Bolívar's Letter from Jamaica (1815), \"institutions which are wholly representative are not suited to our character, customs, and present knowledge.\" Pair 2: the Declaration of Independence (1776), governments get \"their just powers from the consent of the governed,\" and the Declaration of the Rights of Man and of the Citizen (1789), \"The principle of all sovereignty resides essentially in the nation.\" (Sovereignty means the highest power in a state.) Write three sentences: say each source's argument in your own words, say one way they agree and one way they differ, and explain what caused the difference. Then write a thesis of one or two sentences that answers: What caused the revolutions of 1750 to 1900? Make a claim someone could argue with, and give two reasons. Open the Writing Move box above if you need the steps.",
+    // The exam-writing spine (Jeff, 2026-11-22): second thesis rep, box folded.
+    // The model is on a Unit 3 question, so it does not answer this one.
+    writingMove: {
+      id: 'thesis',
+      example: {
+        question: 'Explain how rulers of land-based empires made their power look legitimate from 1450 to 1750.',
+        weak: 'Rulers made their power look legitimate in different ways.',
+        strong: 'Rulers of land-based empires made their power look legitimate through religion, as when Louis XIV claimed to rule by divine right, and through monumental buildings, such as the Taj Mahal and the palace at Versailles, that made a ruler\'s power impossible to miss.',
+        why: 'The weaker one names no way at all. The stronger one answers with two reasons, religion and monumental buildings, and gives an example of each, so the line of reasoning is clear before the first paragraph begins.'
+      }
+    },
     criteria: [
       "I said each source's argument in my own words.",
       "I named one way the two sources agree.",
       "I named one way they differ.",
-      "I explained what caused the difference, using what I know about each revolution."
+      "I explained what caused the difference, using what I know about each revolution.",
+      "My thesis answers the question with a claim someone could argue with, and gives two reasons."
     ]
   };
 
@@ -121,22 +133,22 @@
       cardDesc: "One revolution's grievance, words, and chance, what it created, and how it was linked to another revolution.",
       learningTargets: [lesson.learningTargets[0].target, lesson.learningTargets[1].target],
       successCriteria: [lesson.successCriteria[0].criteria, lesson.successCriteria[1].criteria],
-      prompt: "Answer in four steps. (1) Choose ONE revolution: the American, the French, the Haitian, or the Spanish American. Name its grievance: what were people angry about? (2) Name its words: a document that named the grievance or rallied people to the cause, and one idea in it. (3) Name its chance: what made the moment possible? (4) Explain what the revolution created, and one way it helped another revolution start or win, or was helped by one. Then name one new idea about government that came out of the revolutions, liberalism or democracy, and say what it means.",
+      prompt: "Answer in four steps. (1) Choose ONE revolution: the American, the French, the Haitian, or the Spanish American. Name its grievance: what were people angry about? (2) Name its words: a document that named the grievance or rallied people to the cause, and one idea in it. (3) Name its chance: what made the moment possible? (4) Explain what the revolution created, and one way it helped another revolution start or win, or was helped by one.",
       responseType: "Checkpoint 1",
       terms: ["grievance", "words", "chance", "revolution", "Stamp Act", "taxation", "representation", "Declaration of Independence", "consent", "Estates-General", "bankrupt", "Bastille", "Rights of Man", "sovereignty", "nation", "Saint-Domingue", "free people of color", "Toussaint Louverture", "Haiti", "creoles", "peninsulares", "Napoleon", "Bolívar", "Letter from Jamaica", "Pétion", "republic", "independent"],
-      focus: ["Name the grievance, the words, and the chance, with a detail for each.", "Explain what the revolution created.", "Explain one link to another revolution.", "Explain liberalism or democracy as a new idea about government."]
+      focus: ["Name the grievance, the words, and the chance, with a detail for each.", "Explain what the revolution created.", "Explain one link to another revolution."]
     },
     {
       title: "Checkpoint 2: How Nationalism Joined and Broke States",
       subtitle: "Checks Learning Target 3, Success Criterion 3, and Unit 5 Learning Objective C.",
-      cardDesc: "What a nation is, how governments used shared loyalty, one country nationalism joined together, and one people it pulled away from an empire.",
+      cardDesc: "One new idea about government, what a nation is, how governments used shared loyalty, one country nationalism joined together, and one people it pulled away from an empire.",
       learningTargets: [lesson.learningTargets[2].target],
       successCriteria: [lesson.successCriteria[2].criteria],
-      prompt: "Explain how nationalism caused changes to states between 1789 and 1900. (1) Explain what a nation is: what do the people in it share? (2) Choose one government that used shared loyalty, for example revolutionary France in 1793 or the Ottoman Empire, and explain what it did and why. (3) Choose ONE country that nationalism joined together, for example Italy or Germany, and explain how and when it was united. (4) Choose ONE people that nationalism pulled away from an empire, for example Greece from the Ottoman Empire in 1830, or Serbia, Montenegro, or Romania in 1878, and explain how and when it became independent. (5) Explain why the same cause, nationalism, could have both effects.",
+      prompt: "Begin with one sentence: name one new idea about government that came out of the revolutions, liberalism or democracy, and say what it means. Then explain how nationalism caused changes to states between 1789 and 1900. (1) Explain what a nation is: what do the people in it share? (2) Choose one government that used shared loyalty, for example revolutionary France in 1793 or the Ottoman Empire, and explain what it did and why. (3) Choose ONE country that nationalism joined together, for example Italy or Germany, and explain how and when it was united. (4) Choose ONE people that nationalism pulled away from an empire, for example Greece from the Ottoman Empire in 1830, or Serbia, Montenegro, or Romania in 1878, and explain how and when it became independent. (5) Explain why the same cause, nationalism, could have both effects.",
       responseType: "Checkpoint 2",
       skill: "Causation",
-      terms: ["nation", "nationalism", "language", "religion", "customs", "homeland", "unity", "government", "Ottomanism", "Ottoman Empire", "citizen", "unification", "Italy", "Cavour", "Garibaldi", "1861", "Germany", "Bismarck", "Prussia", "1871", "Balkans", "Greece", "1830", "Serbia", "1878", "independent", "cause", "effect"],
-      focus: ["Explain what a nation shares, and one way a government used shared loyalty.", "Explain one state nationalism joined together, with a date.", "Explain one people nationalism pulled away from an empire, with a date.", "Explain why one cause had both effects."]
+      terms: ["liberalism", "democracy", "constitution", "vote", "nation", "nationalism", "language", "religion", "customs", "homeland", "unity", "government", "Ottomanism", "Ottoman Empire", "citizen", "unification", "Italy", "Cavour", "Garibaldi", "1861", "Germany", "Bismarck", "Prussia", "1871", "Balkans", "Greece", "1830", "Serbia", "1878", "independent", "cause", "effect"],
+      focus: ["Explain liberalism or democracy as a new idea about government.", "Explain what a nation shares, and one way a government used shared loyalty.", "Explain one state nationalism joined together, with a date.", "Explain one people nationalism pulled away from an empire, with a date.", "Explain why one cause had both effects."]
     }
   ];
 

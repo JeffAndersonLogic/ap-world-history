@@ -457,11 +457,11 @@
     {
       "path": "assets/images/topics/5-1/5.1 Hobbes.jpg",
       "blobSha": "60df1c18580a243b681061086fbd18a01b1e11b8",
-      "reviewedAt": "2026-11-20",
+      "reviewedAt": "2026-11-29",
       "classification": "historical-portrait-reproduction",
       "sourceRef": "0d909e82c929fcf881d0c6fe9c6f70974d6e6724",
       "sourcePr": 175,
-      "status": "held-no-approved-story-beat",
+      "status": "placed",
       "dimensions": {
         "width": 1109,
         "height": 1169
@@ -470,12 +470,69 @@
       "provenance": [
         "https://www.npg.org.uk/collections/search/portraitExtended/mw03164/Thomas-Hobbes"
       ],
-      "placements": [],
-      "rationale": "Hobbes has no beat in the approved teacher presentation. Adding his political argument would change the story; hold pending a separately approved story revision.",
+      "placements": [
+        {
+          "topic": "5.1",
+          "teacherSlide": 8,
+          "phase": "answers",
+          "template": "frame-pair",
+          "purpose": "Identify Hobbes beside Locke and Montesquieu, for one added line on his argument for a ruler with unlimited power, the answer Locke disagreed with."
+        }
+      ],
+      "rationale": "Jeff asked on 2026-11-29 for Hobbes's portrait and one line on his beliefs on the New Answers slide. Hobbes is the foil: Leviathan (1651) used the social contract to argue for unlimited power, which Locke answered. The CED does not name him; the slide does not call him an Enlightenment thinker.",
       "limits": "Historical painted portrait, not an AI reconstruction. Original painting is public domain; uploader supplied no reproduction download source. No claim about an exact reproduction license or AI provenance metadata is inferred from absence of C2PA. Portrait is not evidence for the political argument and is not added to Evidence Lab.",
       "metadataCheck": {
         "c2paMarkerPresent": false
-      }
+      },
+      "reviewArtifacts": true
+    },
+    {
+      "path": "assets/images/topics/5-1/5.1 Rousseau.jpg",
+      "blobSha": "7fb935cc35acae881cb222f0b112c100a5f8d478",
+      "reviewedAt": "2026-11-30",
+      "classification": "historical-portrait-reproduction",
+      "status": "placed",
+      "dimensions": {
+        "width": 960,
+        "height": 1149
+      },
+      "observedSubject": "Color print of a middle-aged man in a curled grey wig, white cravat and buttoned grey-brown coat inside an oval frame; the sheet is signed 'Peint par Garneray' and 'Gravé par P. M. Alix'. Matches the Met's record for Alix's Jean-Jacques Rousseau.",
+      "provenance": [
+        "https://www.metmuseum.org/art/collection/search/639443",
+        "https://images.metmuseum.org/CRDImages/dp/original/DP842928.jpg"
+      ],
+      "placements": [
+        {
+          "topic": "5.1",
+          "teacherSlide": 8,
+          "phase": "answers",
+          "template": "frame-pair",
+          "purpose": "Identify Rousseau, already named in the social-contract row, as the fourth portrait in a two-by-two grid with Hobbes, Locke and Montesquieu."
+        }
+      ],
+      "rationale": "Jeff asked on 2026-11-30 for Rousseau's picture on the New Answers slide, the portraits stacked two by two. Wikimedia Commons was rate limited (HTTP 429), so the portrait comes from the Met's open-access collection, which the deck's other originals also use.",
+      "limits": "Pierre Michel Alix, after Garneray, color aquatint, 1791, Met 1975.616.11, public domain (Open Access, isPublicDomain true). Made after Rousseau's death in 1778, so it identifies the writer and is not a likeness from life. Cropped to the oval from the Met's 2705x3555 original and resized to 960 wide; the engraved name below the oval is cut off. Not evidence for any political claim; not added to the Evidence Lab.",
+      "metadataCheck": {
+        "c2paMarkerPresent": false
+      },
+      "reviewArtifacts": true
+    },
+    {
+      "path": "assets/images/topics/4-8/4.8 - Potosi.jpg",
+      "blobSha": "5079d891ccc7c4ddb3796195293133d64aceef08",
+      "sourceRef": "3994d7246348c0f58b23189c801a5b7143b4694d",
+      "reviewedAt": "2026-12-03",
+      "classification": "ai-reconstruction",
+      "dimensions": {
+        "width": 1376,
+        "height": 768
+      },
+      "metadataCheck": "C2PA manifest present; generator mark bottom right.",
+      "observedSubject": "A huge bare mountain, the Cerro Rico, under storm clouds, its slopes cut with mine openings and lines of people climbing paths; in front, workers in ponchos carry heavy sacks down a trail; below, a town of stone houses with a church tower, smoke from furnaces, riders and a llama train.",
+      "limits": "AI generated: a scene-setter, never evidence and never in the Evidence Lab. Buildings, clothing and the density of paths are invented composites. The real Potosí source is the 1553 Cieza de León woodcut (4-4/potosi-cieza-1553.jpg). Label with ai:true. At 1376x768 it suits a letterbox or background frame, not a full-screen projector slide.",
+      "rationale": "Jeff uploaded it on 2026-10-30 (JeffAndersonLogic-patch-25) for Topic 4.8, into the 4-4 folder by mistake. An unshipped session (claude/sharp-pasteur-uag20v) proposed it for the 4.8 landing slide, replacing the Cieza woodcut there. Saved here on 2026-12-03 at Jeff's request so that branch can be deleted; not yet placed.",
+      "status": "held",
+      "placements": []
     }
   ]
 }

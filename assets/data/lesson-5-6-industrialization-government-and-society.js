@@ -85,7 +85,14 @@ window.BEHISTORICAL_LESSON = {
   lecture: {
     title: "Industry on Purpose",
     intro: "Use these cards to build two chains, one for Egypt and one for Japan, with the same four links: the threat, the decision, the strategy, and the result. Then compare them.",
-    videos: [],
+    videos: [
+      {
+        title: "GOVERNMENT Sponsored INDUSTRIALIZATION [AP World History Review—Unit 5 Topic 6]",
+        url: "https://youtu.be/s-Ai6zTkwag",
+        youtubeId: "s-Ai6zTkwag",
+        prompt: "Use this clip to review how a few governments built industry on purpose. As you watch, compare two cases, such as Muhammad Ali's Egypt and Meiji Japan: why each government wanted factories, what it did to get them, and how well it worked."
+      }
+    ],
     segments: [
       {
         title: "Egypt: Factories for an Army",

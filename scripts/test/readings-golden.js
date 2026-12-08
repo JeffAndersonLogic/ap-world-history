@@ -354,7 +354,35 @@ const approvedUnit4Rewrite = !fromDisk && fs.existsSync(unit4SourcePath)
 // applied to register the Sunlight name as a trademark in the United States. It was registered in
 // 1887. From 1888". Against the blob 2907e42b only those sentences in 5.2, 5.6 and 5.7 changed;
 // every other Unit 5 reading is byte-for-byte unchanged.
-const APPROVED_UNIT5_REWRITE_BLOB = 'bd840abd7bbc2dbf27a431259f9ba8eb9401f54a';
+// 2026-11-24: Topic 5.1 alone, carried from claude/ebook-regional-reading-status-n1uc9j so
+// 5.1 can be taught on 2026-11-30 without the rest of that branch (Jeff: "only finish up 5.1").
+// Correction C2 of the Unit 5 by Region review (pass 1, reviewer C;
+// docs/TOPIC-5-1-CLAIM-LEDGER.md): "What they questioned was not faith itself, but religion
+// used as a power of government" overcorrected. It now says deists rejected miracles and
+// revelation, a few writers such as d'Holbach argued there is no God, and above all they
+// attacked the church's power over government and law. Against the blob fe67539a only that
+// 5.1 paragraph changed; the branch's 5.2, 5.4, 5.5, 5.6 and 5.8 fixes are not on this pin.
+// 2026-11-24, later the same day: the Topic 5.1 pre-teaching audit
+// (docs/topic-audits/topic-5-1-2026-11-24.md). In 5.1 only: Newton's lesson is framed as one
+// "many readers took"; Rousseau's first line gets a one-sentence gloss; "one church was the law"
+// reads "the law backed one official church"; Alexander II's 1856 words are their own sentence;
+// the voting paragraph no longer says every change "took decades of campaigning"; the callout
+// says spreading the rights took more than a century; de Gouges was executed "for her political
+// writings"; the Seneca Falls resolutions are separated from the declaration; the closing paragraph
+// no longer says the ideas were "everywhere" or that people "turned them into revolutions"; the
+// takeaway says the ideas led many people to see "the people" as a nation; question 2 asks what
+// document de Gouges was rewriting, not what she was "arguing against". Against the blob
+// d019d0ae only those 5.1 sentences changed.
+// 2026-12-03: the Topic 5.3 pre-teaching audit (docs/topic-audits/topic-5-3-2026-12-03.md),
+// its second open recommendation, accepted by Jeff the same day. Spinning mills of the 1770s and
+// 1780s ran on water, so "Cheap coal then made Manchester an even better place to build mills"
+// now reads "Cheap coal helped Manchester grow. Later, once steam engines drove the machines, it
+// made the town an even better place to build mills" (docs/TOPIC-5-3-CLAIM-LEDGER.md, "Decisions
+// on the 2026-12-03 audit"). Against the blob 587255eb only that 5.3 sentence changed.
+// 2026-12-08: main merged into claude/ebook-regional-reading-status-n1uc9j. The pin is now the
+// merge of both sides above: the branch's 5.2, 5.4, 5.5, 5.6, 5.7 and 5.8 fixes plus main's 5.1
+// audit and 5.3 audit sentences. No sentence was written for the merge itself.
+const APPROVED_UNIT5_REWRITE_BLOB = 'd343d0b86fb8cb1fe1a373ad10fbb33bbf82f815';
 const unit5SourcePath = path.join(ROOT, 'scripts', 'lib', 'reading-content', 'unit-5.js');
 const approvedUnit5Rewrite = !fromDisk && fs.existsSync(unit5SourcePath)
   && gitBlobSha(fs.readFileSync(unit5SourcePath, 'utf8')) === APPROVED_UNIT5_REWRITE_BLOB;

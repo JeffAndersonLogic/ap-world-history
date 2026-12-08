@@ -329,6 +329,31 @@ a{color:inherit}
           </a>
         </div>
       </details>
+      <details class="tc-unit">
+        <summary><span><b>AP Exam Guide</b><small>4 question-type decks</small></span></summary>
+        <div class="tc-lesson-list">
+          <a class="tc-lesson-row tc-overview-row" href="ap-guide-short-answer-os.html">
+            <span class="tc-topic-pill">SAQ</span>
+            <span class="tc-lesson-title">Short-Answer Questions <small class="tc-undated">(projector deck)</small></span>
+            <span class="tc-open">Open <span aria-hidden="true">&rarr;</span></span>
+          </a>
+          <a class="tc-lesson-row tc-overview-row" href="ap-guide-document-based-os.html">
+            <span class="tc-topic-pill">DBQ</span>
+            <span class="tc-lesson-title">The Document-Based Question <small class="tc-undated">(projector deck)</small></span>
+            <span class="tc-open">Open <span aria-hidden="true">&rarr;</span></span>
+          </a>
+          <a class="tc-lesson-row tc-overview-row" href="ap-guide-long-essay-os.html">
+            <span class="tc-topic-pill">LEQ</span>
+            <span class="tc-lesson-title">The Long Essay Question <small class="tc-undated">(projector deck)</small></span>
+            <span class="tc-open">Open <span aria-hidden="true">&rarr;</span></span>
+          </a>
+          <a class="tc-lesson-row tc-overview-row" href="ap-guide-multiple-choice-os.html">
+            <span class="tc-topic-pill">MCQ</span>
+            <span class="tc-lesson-title">Stimulus-Based Multiple Choice <small class="tc-undated">(projector deck)</small></span>
+            <span class="tc-open">Open <span aria-hidden="true">&rarr;</span></span>
+          </a>
+        </div>
+      </details>
       </div>
     </section>
     <section class="tc-utilities" aria-labelledby="teacher-utilities-heading">
@@ -353,7 +378,7 @@ a{color:inherit}
           <summary>Build &amp; Authoring</summary>
           <div class="tc-secondary-body">
           <a class="tc-secondary-link" href="slide-templates.html">
-            <span><b>Slide Templates</b><small>Explore every Teaching OS layout, including 10 new reasoning templates, with examples and slide data to copy.</small></span>
+            <span><b>Slide Templates</b><small>Explore every Teaching OS layout, including 5 new large-type causation templates, with examples and slide data to copy.</small></span>
             <span aria-hidden="true">&rarr;</span>
           </a>
           </div>
@@ -438,7 +463,11 @@ function teacherBriefingHref(href) {
   }
   var cohortInfo = COHORTS[found.cohort] || { label: found.cohort };
   var todayKicker = '<div class="tc-today-kicker">Today &middot; Live Schedule</div>';
-  var topicSuffix = found.topic ? ' &middot; Topic ' + esc(found.topic) : '';
+  // A topic taught over two days says which day this is (Jeff, 2026-12-01),
+  // so a Day 2 opens the deck knowing to start at Day 2's BeReady.
+  var dayEntry = (sched.days || []).filter(function(d){ return d && d.date === found.date && d.cohort === found.cohort && d.topic === found.topic; })[0];
+  var partSuffix = dayEntry && dayEntry.part ? ', Day ' + esc(dayEntry.part) : '';
+  var topicSuffix = found.topic ? ' &middot; Topic ' + esc(found.topic) + partSuffix : '';
   var head = todayKicker + '<h2>' + esc(cohortInfo.label || 'Today') + topicSuffix + '</h2>';
 
   if (found.kind === 'noclass') {

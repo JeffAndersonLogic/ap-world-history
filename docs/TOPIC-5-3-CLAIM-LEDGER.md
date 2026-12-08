@@ -314,3 +314,13 @@ Pass 2, reviewer E: the 1911 Britannica gives about 20 percent of Britain's raw 
 Mediterranean countries" for 1786 to 1790, lower than this ledger's 1786 and 1786-87 figures. The deep
 reading's "In the 1780s a quarter or more" is **NARROWED** to "In the mid-1780s about a quarter", which
 both archival sources above support.
+
+## Decisions on the 2026-12-03 audit (Jeff, 2026-12-03)
+
+Jeff accepted both of the audit's open recommendations
+(`docs/topic-audits/topic-5-3-2026-12-03.md`, "Needs Jeff's decision").
+
+| Claim or item | Where | Basis | Status |
+|---|---|---|---|
+| "Cheap coal made Manchester a better place for mills" | F10 6; DR 02 and 06; Deck 12 footer and outline IV; BR Manchester option; story draft | Spinning mills of the 1770s and 1780s ran on water or horses; coal drove mill machinery only once steam engines spread (Topic 5.5). The Bridgewater Canal's cheap coal did help Manchester grow. Now: cheap coal helped Manchester grow, and once steam engines drove the machines it drew mills there too. The room's 1770s option now names cheap canal carriage and many spinners instead of coal | NARROWED |
+| Primary Source part (c) repeated Checkpoint 2 | Module 08 part (c) and response prompt | Both are required on the same day. Part (c) is now a sourcing part on Ure's point of view: "Ure admired factories. Explain ONE way that might affect how he describes a factory in Passage 3." The intro already says he admired factories. The module's skill reads Developments and Processes (1.B) and Sourcing and Situation (2.B) | CHANGED |

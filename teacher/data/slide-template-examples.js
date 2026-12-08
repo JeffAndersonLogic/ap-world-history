@@ -264,5 +264,74 @@ window.BH_SLIDE_TEMPLATE_EXAMPLES.push(
     template:{modules:[{code:'Module 06',name:'Checkpoint 1',note:'On your own, no coach.',url:'../unit-4/lesson-4-4-maritime-empires-established.html#modules'},{code:'Module 08',name:'Primary Source',note:'Afonso I\'s full letter, 1526.',url:'../unit-4/lesson-4-4-maritime-empires-established.html#modules'},{code:'Module 09',name:'BeInTheRoom',note:'The Goa Fort Council.',url:'../beintheroom/unit-4/the-goa-fort-council.html'},{code:'Module 10',name:'Checkpoint 2',note:'Draft, work with Socrates, revise.',url:'../unit-4/lesson-4-4-maritime-empires-established.html#modules'}]}}}
 );
 
-})();
 
+/* Round 11, 2026-12-04 (Jeff): a spectrum, built from his political spectrum
+   chart for Topic 5.2. */
+window.BH_SLIDE_TEMPLATE_EXAMPLES.push(
+  {round:11,group:'Comparison',name:'Spectrum',note:'Three to six positions on one axis, read left to right: a band naming each position\'s place, then each position\'s name, what it wants, and under one shared strip up to five things it values. Keep each want to about twenty words and each value to a short phrase.',slide:{
+    kind:'spectrum',eyebrow:'Topic 5.2 · The Political Spectrum',title:'Left, right, and center.',footer:'The words come from France, 1789: in the National Assembly, the king\'s supporters sat on the right, reformers on the left.',
+    template:{valuesLabel:'Support the values of',positions:[{place:'Left',name:'Liberals',wants:'Change through peaceful and legal means, through government policy.',values:['Human rights','Personal liberty']},{place:'Center',name:'Moderates',wants:'Gradual change.',values:['Human rights, with some limits','Personal liberty, with some controls']},{place:'Right',name:'Conservatives',wants:'Keep existing traditions and the social order.',values:['Law and order','Private property','Some elitism']}]}}}
+);
+
+/* Round 12, 2026-12-06 (Jeff): a journey, from his drawing of the putting-out
+   system, and a cause funnel, from the CED's seven factors, both for Topic 5.3. */
+window.BH_SLIDE_TEMPLATE_EXAMPLES.push(
+  {round:12,group:'Process',name:'Journey',note:'A process drawn as a trip along a road: up to six stops, left to right, each with a line icon (cart, wheel, loom, cloth, cottage, town, water, coal, wheat, scroll, ship, coins), a step word, a name and one short sentence, and an optional result band. Keep each sentence to about twelve words.',slide:{
+    kind:'journey',eyebrow:'Topic 5.3 · Before Factories · 1750',title:'The work came to people\'s homes.',footer:'Power came from muscles, horses, wind and water wheels.',
+    template:{stops:[{icon:'cart',step:'1 · Brings',label:'Raw cotton',text:'A merchant brings raw cotton out to the countryside.'},{icon:'wheel',step:'2 · Spins',label:'Spinners\' cottages',text:'Families spin it into thread at home.'},{icon:'loom',step:'3 · Weaves',label:'Weavers\' cottages',text:'Weavers turn the thread into cloth.'},{icon:'town',step:'4 · Sells',label:'Town',text:'The merchant sells the cloth in town.'}],resultLabel:'The result',result:'Making cloth is spread across **many homes**.',animate:true}}},
+  {round:12,group:'Causation',name:'Cause Funnel',note:'Many causes feeding one result: up to eight causes, numbered, in up to three named groups, each joined by a line to the result. Each cause takes a bold line (the CED\'s own words, when it lists them), an optional plain gloss and an optional icon.',slide:{
+    kind:'cause-funnel',eyebrow:'Topic 5.3 · The Causes',title:'Seven causes, two kinds.',footer:'Sort every cause today into one of these two kinds.',
+    template:{source:'The College Board\'s seven factors · KC-5.1.I.A',groups:[{label:'What nature gave',note:'In Britain\'s ground and water',factors:[{icon:'water',text:'Proximity to waterways; access to rivers and canals',gloss:'Coast and rivers moved heavy goods cheaply.'},{icon:'coal',text:'Geographical distribution of coal, iron, and timber',gloss:'Coal and iron lay close together.'}]},{label:'What people built',note:'On top of what nature gave',factors:[{icon:'town',text:'Urbanization'},{icon:'wheat',text:'Improved agricultural productivity'},{icon:'scroll',text:'Legal protection of private property'},{icon:'ship',text:'Access to foreign resources'},{icon:'coins',text:'Accumulation of capital'}]}],resultLabel:'Together',result:'The **Industrial Revolution** began in **Britain**.',resultNote:'No one factor did it alone.'}}}
+);
+/* Round 13, 2026-12-07 (Jeff): five more ways to show the seven causes of
+   Topic 5.3, because the cause funnel's words were too small to read from the
+   back of the room. All five read the funnel's own data, so the factors below
+   are written once: the CED's words for KC-5.1.I.A, verbatim and in the CED's
+   order (scripts/lib/ced-source/unit-5.js), with the 5.3 deck's approved
+   glosses. The two kinds, nature and people, are the deck's teaching sort,
+   not the CED's. Pictures: Wellcome Collection engravings checked against
+   their catalogue records on 2026-12-07, two pictures the course already
+   ships, and a generated map. No verified picture of 1700s banking was found
+   (a Bank of England print turned out to be a book spread, and a Royal
+   Exchange print shows the building that burned in 1666), so capital keeps its
+   icon: an empty picture is a valid choice. */
+(function(){
+const P='../assets/images/topics/5-3/';
+const NATURE={label:'What nature gave',note:'In Britain\'s ground and water',factors:[
+  {icon:'water',text:'Proximity to waterways; access to rivers and canals',gloss:'Coast and rivers moved heavy goods cheaply and turned water wheels.',place:'Bridgewater Canal, 1761: coal by boat to Manchester',pin:{x:.343,y:.364,to:[.436,.443]},
+    visual:{url:P+'pontcysyllte-aqueduct-ellesmere-canal-engraving.jpg',alt:'An engraving of a long stone aqueduct on tall arches carrying a canal across a river valley, with an old stone bridge and trees in front',credit:'Pontcysyllte Aqueduct, engraving, 1800s · Wellcome · Public domain',position:'50% 45%'}},
+  {icon:'coal',text:'Geographical distribution of coal, iron, and timber',gloss:'Coal and iron lay close together; too little wood pushed Britain to coal.',place:'Coalbrookdale: iron smelted with coal',pin:{x:.46,y:.655,to:[.424,.579]},
+    visual:{url:P+'iron-bridge-coalbrookdale-engraving.jpg',alt:'An engraving of a single high arch bridge made of iron over a river, with sailing ships passing beneath it and houses on the bank',credit:'Iron Bridge, Coalbrookdale, built 1779 · Wellcome · Public domain',position:'50% 40%'}}]};
+const PEOPLE={label:'What people built',note:'On top of what nature gave',factors:[
+  {icon:'town',text:'Urbanization',gloss:'Growing towns put workers and buyers in one place.',place:'Manchester: a town grows around its mills',pin:{x:.466,y:.372,to:[.455,.446]},
+    visual:{url:'../assets/images/commons/wyld-william-manchester-from-kersal-moor-with-rustic-figures-and-goats-98dd3c.jpg',alt:'A watercolor view across green fields toward a distant city full of tall chimneys and smoke',credit:'William Wyld, Manchester, 1852 · Royal Collection · Public domain',position:'50% 50%'}},
+  {icon:'wheat',text:'Improved agricultural productivity',gloss:'Better farming grew more food with fewer farmers.',place:'Norfolk: new crops and crop rotation',pin:{x:.944,y:.474,to:[.889,.578]},
+    visual:{url:P+'bean-drill-plough-engraving-c1820.jpg',alt:'An engraving of a horse-drawn plough with a seed box mounted on it, which drops beans into the furrow as it is cut',credit:'Bean drill plough, c. 1820 · Wellcome · Public domain',position:'45% 50%'}},
+  {icon:'scroll',text:'Legal protection of private property',gloss:'Laws and patents protected what people owned and invented.',place:'London: Parliament and the courts',pin:{x:.814,y:.686,to:[.714,.755]},
+    visual:{url:P+'house-of-commons-page-after-hogarth-thornhill.jpg',alt:'An engraving of the House of Commons: the Speaker in a wig and robes on a tall carved chair, a clerk writing at a table, and rows of members in three-cornered hats',credit:'House of Commons, after Hogarth and Thornhill, c. 1730 · Wellcome · Public domain',position:'50% 30%'}},
+  {icon:'ship',text:'Access to foreign resources',gloss:'Cotton grown by enslaved people on plantations abroad.',place:'Liverpool: cotton landed from the Americas',pin:{x:.221,y:.451,to:[.363,.457]},
+    visual:{url:P+'cotton-plant-pass-after-merian-1807.jpg',alt:'A hand-colored botanical print of a cotton plant with yellow flowers and one pod split open to show white cotton fiber',credit:'Cotton, after Merian, 1807 · Wellcome · Public domain',position:'50% 55%'}},
+  {icon:'coins',text:'Accumulation of capital',gloss:'Money made in trade, ready to risk on mills and machines.',place:'London: banks and merchants\' money',pin:{x:.686,y:.906,to:[.714,.755]}}]};
+const SEVEN={source:'The College Board\'s seven factors · KC-5.1.I.A',groups:[NATURE,PEOPLE],resultLabel:'Together',result:'Industrial production grew, and the **Industrial Revolution** began in **Britain**.',resultNote:'No one factor did it alone.'};
+const strip=(keep)=>({groups:SEVEN.groups.map(g=>Object.assign({},g,{factors:g.factors.map(f=>{const o={icon:f.icon,text:f.text};keep.forEach(k=>{if(f[k])o[k]=f[k];});return o;})})),resultLabel:SEVEN.resultLabel,result:SEVEN.result,resultNote:SEVEN.resultNote});
+const SHORT={result:'The **Industrial Revolution** began in **Britain**.'};
+const BRITAIN={url:P+'britain-coal-iron-water-map.svg',ratio:1000/1300,alt:'Map of England, Wales and southern Scotland, c. 1760 to 1800. Coalfields are shaded dark across central Scotland, the northeast, Lancashire, Yorkshire, the Midlands, Shropshire, north and south Wales and near Bristol. The Thames, Severn, Trent and Mersey are drawn, with the Bridgewater and Trent and Mersey canals. Glasgow, Newcastle, Liverpool, Manchester, Birmingham, Coalbrookdale, Bristol, London and Norwich are marked. Numbered pins mark where each cause on the list shows up.',credit:'Map · BeHistorical visual · Natural Earth'};
+window.BH_SLIDE_TEMPLATE_EXAMPLES.push(
+  {round:13,group:'Causation',name:'Cause Cards',note:'The causes as a wall of big numbered cards, two rows, with a key naming the groups and the result in a band underneath. Same data as the Cause Funnel: change kind and nothing else. Add reveal: \'click\' to deal one card per click, then the result, so the room meets the causes one at a time. The result takes the last card. Glosses are optional; they are left off here for the largest type, and the slide notes can carry them.',slide:{
+    kind:'cause-cards',eyebrow:'Topic 5.3 · The Causes',title:'Seven causes, two kinds.',
+    template:strip([])}},
+  {round:13,group:'Causation',name:'Cause Pillars',note:'A building that only stands with every part. The base group (base: 0, the first) is the foundation, up to three slabs; every other cause is a column, up to six; the result is the roof they hold up. Columns are narrow, so give them the cause\'s words only and put glosses on the foundation or in the notes. For causes that rest on one another: what nature gave underneath, what people built on top.',slide:{
+    kind:'cause-pillars',eyebrow:'Topic 5.3 · The Causes',title:'What held up the Industrial Revolution?',
+    template:(()=>{const t=Object.assign({base:0},strip(['gloss']),SHORT);t.groups[1].factors.forEach(f=>{delete f.gloss;});return t;})()}},
+  {round:13,group:'Causation',name:'Cause Wheel',note:'The result as a hub with every cause a spoke around it, numbered clockwise from the top, in the group colours of the key. No glosses: each spoke carries only the cause\'s own words, as large as the board allows. Best with five to eight causes of about the same weight.',slide:{
+    kind:'cause-wheel',eyebrow:'Topic 5.3 · The Causes',title:'Every cause points to one result.',
+    template:Object.assign(strip([]),SHORT)}},
+  {round:13,group:'Causation',name:'Cause Gallery',note:'One picture per cause, captioned with the cause in large type, and the result as the last tile. Give each factor a visual; a factor with none shows its icon instead, as capital does here. Real sources only, with credits: an AI picture carries the house label automatically, but a cause slide should show evidence.',slide:{
+    kind:'cause-gallery',eyebrow:'Topic 5.3 · The Causes',title:'See the seven causes.',
+    template:strip(['visual'])}},
+  {round:13,group:'Causation',name:'Cause Map',note:'A map down the left edge with a numbered pin for each cause, and the causes listed beside it with where each one happened (place). Each factor\'s pin takes x and y as fractions of the map; to: [x, y] draws a leader line, so a pin can sit in the sea instead of over a town. Give the map\'s ratio (width over height) so the pins land true.',slide:{
+    kind:'cause-map',eyebrow:'Topic 5.3 · The Causes',title:'Where the seven causes were.',
+    template:Object.assign({visual:BRITAIN},strip(['place','pin']),SHORT)}}
+);
+})();
+})();

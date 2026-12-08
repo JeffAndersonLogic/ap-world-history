@@ -21,34 +21,34 @@ const scenarios = [
     premise: [
       'A Paris publisher is preparing a short collection of arguments about reason, consent, religious toleration, and natural rights. Readers want a clear challenge to rulers who inherited their power, but the commercial world that funds the press is tied to empire, slavery, and unequal access to education.',
       'The salon includes people who use Enlightenment language differently: some seek constitutional reform, some demand abolition, and some want the language limited to property-holding men. A new antislavery society, the Society of the Friends of the Blacks, was founded in Paris in February 1788, and people argue over whether girls should be educated to reason like boys. Inside the movement itself, the words say everyone, but the practice leaves many people out.',
-      'You must decide what the pamphlet will claim, whose testimony it will print, and how directly it will expose the gap between universal principles and selective practice.'
+      'You must decide what the pamphlet will claim, whose testimony it will print, and how directly it will show the gap between rights promised to everyone and rights given to only a few.'
     ],
     centralQuestion: 'How should an Enlightenment publisher use reason and natural-rights language when the movement’s own authors and sponsors exclude women, enslaved people, and the poor?',
     roles: [
       R('philosophe', 'Philosophe (Enlightenment Writer)', 'You write arguments against kings who rule without limits and against privileges people are born with.', 'You control the language of the pamphlet and have access to educated readers, but not to state power.', 'Secure toleration, consent, and limits on government.', 'A blunt attack may bring censorship or make reformers look socially dangerous.', 'Ideas gain force when they move through books, letters, and debate.', 'Publish a rights claim tied to constitutional limits and public reason.', 'You may assume educated European men are the only readers who matter, and think that writing "all men" includes everyone.'),
-      R('abolitionist', 'Free Person of Color and Abolitionist', 'You bring evidence of colonial slavery and demand that rights apply across the Atlantic.', 'You have testimony, networks, and moral authority, but colonial law can silence or punish you.', 'Force the pamphlet to connect universal rights to emancipation.', 'A cautious text may legitimize the system it claims to criticize.', 'Enlightenment principles become politically explosive when excluded people appropriate them.', 'Print testimony and a direct antislavery claim.', 'You may underestimate the publisher’s financial and legal risks.'),
+      R('abolitionist', 'Free Person of Color and Abolitionist', 'You bring evidence of colonial slavery and demand that rights apply across the Atlantic.', 'You have testimony, networks, and moral authority, but colonial law can silence or punish you.', 'Force the pamphlet to connect universal rights to emancipation.', 'A cautious pamphlet may make the system it criticizes look acceptable.', 'Enlightenment ideas become powerful when the people they left out start using them.', 'Print testimony and a direct antislavery claim.', 'You may underestimate the publisher’s financial and legal risks.'),
       R('investor', 'Plantation Investor and Merchant', 'You finance paper, shipping, and colonial commerce.', 'Your money can keep the press operating, but your wealth depends on forced labor and trade with the colonies.', 'Protect property and commercial stability while appearing reform-minded.', 'Abolition language could threaten your assets and provoke state repression.', 'Economic interests shape which “universal” ideas circulate.', 'Support civil equality for property holders while postponing colonial reform.', 'You may call property neutral even when it rests on violence.'),
-      R('educator', 'Women’s Rights Educator', 'You argue that reason and education must include women.', 'You can expose the logic of exclusion, but male editors may treat your work as a side issue.', 'Make women’s rational capacity part of the main rights argument.', 'A token paragraph may leave domestic and political subordination untouched.', 'Universal language creates internal tools for challenging gender hierarchy.', 'Publish an argument for equal education and civic voice.', 'You may assume formal education alone can overcome class and racial barriers.')
+      R('educator', 'Women’s Rights Educator', 'You argue that reason and education must include women.', 'You can expose the logic of exclusion, but male editors may treat your work as a side issue.', 'Make women’s rational capacity part of the main rights argument.', 'A token paragraph may leave domestic and political subordination untouched.', 'Words meant for everyone give women a tool to argue for equal treatment.', 'Publish an argument for equal education and civic voice.', 'You may assume formal education alone can overcome class and racial barriers.')
     ],
     evidence: [
       E('locke', 'Consent and Natural Rights', 'Locke’s political theory described people as naturally free and government as dependent on consent.', 'Shows the core language used to challenge inherited authority.'),
       E('montesquieu', 'Separated Powers', 'Montesquieu linked liberty to institutional checks that prevent concentrated power.', 'Connects ideas to constitutional design rather than abstract freedom alone.'),
       E('salon', 'Salons, Letters, and Print', 'Salons, letters between writers, academies, and printed books spread arguments among educated readers.', 'Explains how ideas moved beyond one court or university.'),
       E('encyclopedie', 'Knowledge as Critique', 'The Encyclopédie organized practical and intellectual knowledge while questioning inherited authority.', 'Shows how information could challenge hierarchy.'),
-      E('education', 'Educating Women', 'Writers argued over whether girls should be educated to reason like boys. Rousseau’s Emile (1762) said a woman’s education should be planned in relation to man.', 'Shows the movement\'s own members pointing out who the words left out.'),
+      E('education', 'Educating Women', 'Writers argued over whether girls should be educated to reason like boys. Rousseau’s Emile (1762) said a woman’s education should be planned in relation to man.', 'Shows that some of the movement\'s own writers left women out, and that others argued back.'),
       E('slavery', 'Colonial Wealth', 'European commerce and plantation wealth depended on enslaved labor even as authors discussed liberty.', 'Prevents treating Enlightenment ideas as detached from empire.'),
       E('toleration', 'Religious Toleration', 'Arguments for toleration challenged governments that forced people to follow one church.', 'Shows a concrete target of anti-authoritarian thought.'),
-      E('public', 'Expanding Public Debate', 'Pamphlets and newspapers widened debate but remained shaped by literacy, price, censorship, and gender.', 'Keeps the public sphere both innovative and unequal.')
+      E('public', 'Expanding Public Debate', 'Pamphlets and newspapers widened debate but remained shaped by literacy, price, censorship, and gender.', 'Shows that public debate grew, but not everyone could join it.')
     ],
     decisions: [
       D('claim', 'Define the rights claim', 'What should the pamphlet say rights belong to?', [
-        O('property', 'Limit rights to property-holding citizens', 'Say only men who own property and have an education may take part in government.', 'The text may survive censorship and attract elite reformers.', 'The pamphlet calls rights natural but still leaves out most people.', 'Practical reach comes at the cost of universal consistency.'),
-        O('universal', 'Declare rights universal', 'State that reason, liberty, and protection from arbitrary power belong to all people.', 'The argument gives excluded groups language to challenge hierarchy.', 'Sponsors may withdraw and authorities may suppress the text.', 'Moral clarity increases political risk.'),
+        O('property', 'Limit rights to property-holding citizens', 'Say only men who own property and have an education may take part in government.', 'The text may survive censorship and attract elite reformers.', 'The pamphlet calls rights natural but still leaves out most people.', 'More readers may accept it, but it breaks its own promise of rights for all.'),
+        O('universal', 'Declare rights universal', 'State that reason, liberty, and protection from arbitrary power belong to all people.', 'The argument gives excluded groups language to challenge hierarchy.', 'Sponsors may withdraw and authorities may suppress the text.', 'Saying plainly what is right makes the pamphlet more dangerous to print.'),
         O('staged', 'Publish a staged program', 'Call for immediate constitutional limits and a timetable for broader inclusion.', 'Reformers gain a coalition and a path to implementation.', 'Delay can become a permanent excuse for exclusion.', 'Going step by step may make change possible, but it can also make waiting seem normal.')
       ]),
       D('testimony', 'Choose the evidence', 'Whose experience should be placed at the center of the pamphlet?', [
         O('theorists', 'Lead with famous writers', 'Use Locke, Montesquieu, and other well-known authors as the main authorities.', 'Readers recognize the language and the argument looks intellectually serious.', 'Using only famous writers can leave out the people the pamphlet says it speaks for.', 'Famous names make the pamphlet look serious, but fewer kinds of people are heard.'),
-        O('excluded', 'Lead with excluded testimony', 'Place women’s, colonial, and enslaved people’s arguments beside the theories.', 'The contradiction becomes concrete and harder to evade.', 'The publisher faces greater censorship and hostile readers.', 'Evidence expands the public while increasing exposure.'),
+        O('excluded', 'Lead with excluded testimony', 'Place women’s, colonial, and enslaved people’s arguments beside the theories.', 'The contradiction becomes concrete and harder to evade.', 'The publisher faces greater censorship and hostile readers.', 'More voices are heard, and more people are put at risk.'),
         O('hybrid', 'Pair ideas with real stories', 'Print each big idea next to the story of someone it leaves out.', 'The pamphlet ties each big idea to a real person\'s story.', 'The structure may satisfy neither cautious elites nor radical activists.', 'Telling more stories makes the pamphlet longer and harder to sum up in one line.')
       ]),
       D('circulation', 'Manage circulation', 'How should the publisher distribute the text?', [
@@ -57,7 +57,7 @@ const scenarios = [
         O('atlantic', 'Build an Atlantic network', 'Send copies to reformers in Britain, the Caribbean, and North America.', 'Arguments can cross borders and connect movements.', 'Officials in the colonies may call the network a plot against the government.', 'Copies sent abroad can unite reformers, and also get them watched.')
       ])
     ],
-    reflectionPrompt: 'Explain how Enlightenment ideas challenged traditional authority and how their selective application limited that challenge. Use one example involving gender, slavery, or property.',
+    reflectionPrompt: 'Explain how Enlightenment ideas challenged traditional authority and how using them for only some people limited that challenge. Use one example involving gender, slavery, or property.',
     sources: [
       { label: 'Stanford Encyclopedia of Philosophy, Enlightenment', url: 'https://plato.stanford.edu/entries/enlightenment/' },
       { label: 'Avalon Project (Yale Law School), Declaration of the Rights of Man, 1789', url: 'https://avalon.law.yale.edu/18th_century/rightsof.asp' },
@@ -136,7 +136,7 @@ const scenarios = [
       E('horses', 'Horse Power', 'Arkwright’s first spinning machines, in Nottingham, were turned by horses.', 'Shows why the partners need a stronger, steadier source of power.'),
       E('water', 'Water at Cromford', 'At Cromford, in Derbyshire’s Derwent valley, a brook and a tunnel draining the nearby lead mines give a steady flow of water, and the water from underground is said never to freeze.', 'Shows how the environment could power a mill all year.'),
       E('village', 'A Small Valley Village', 'Cromford is a small village in hilly country, away from the big towns. Men there work the lead mines, and their wives and children could take mill work, but there are not enough people for a big mill.', 'Shows that a good place for power may be a hard place to find workers.'),
-      E('patent', 'The Patent of 1769', 'The law of 1624 banned most monopolies but kept patents for the true and first inventor. Arkwright’s patent gives him the sole right to his spinning machine for up to fourteen years, if a court will defend it.', 'Shows how the law protected private property, and its limits.'),
+      E('patent', 'The Patent of 1769', 'The law of 1624 banned most monopolies but kept patents for the true and first inventor. Arkwright’s patent gives him the sole right to his spinning machine for fourteen years, if a court will defend it.', 'Shows how the law protected private property, and its limits.'),
       E('cotton', 'Cotton From Abroad', 'Cotton does not grow in Britain. It comes by ship, much of it from plantations in the Caribbean worked by enslaved people.', 'Shows that the mill depends on resources, and on forced labor, far from Britain.'),
       E('capital', 'Money at Risk', 'A mill and its machines cost thousands of pounds before they earn anything, at a time when a carpenter earns no more than about £36 a year.', 'Shows why saved-up capital mattered.'),
       E('canal', 'The Bridgewater Canal', 'Since the 1760s a canal has carried coal from the Duke of Bridgewater’s mines to Manchester, and the price of coal there has fallen by about half.', 'Shows how waterways made heavy goods cheap, and why some towns were growing fast.'),
@@ -146,7 +146,7 @@ const scenarios = [
       D('site', 'Choose where to build', 'Where should the partners build the new mill?', [
         O('cromford', 'Build beside the water at Cromford', 'Lease land in the Derwent valley and turn the machines with a water wheel fed by the brook and the mine drain.', 'Steady water power all year, and land and labor that cost less than in a town.', 'The village is too small, so the partners must bring in workers and may have to build houses for them.', 'Power from nature is cheap, but the people must be found or brought.'),
         O('nottingham', 'Stay in Nottingham with horses', 'Keep the mill in town, close to the stocking makers, and add more horses.', 'Workers, buyers, and the partners are all close at hand.', 'Horses are costly and weak, so the mill cannot grow much.', 'Staying near buyers keeps the business small.'),
-        O('manchester', 'Move near Manchester', 'Build near the cotton trade of Lancashire, where coal is cheaper since the canal and spinners are many.', 'Raw cotton, buyers, and many workers who already know cotton.', 'It is far from the partners, and rivals there could copy the machines more easily.', 'A bigger market brings bigger risks to the patent.')
+        O('manchester', 'Move near Manchester', 'Build near the cotton trade of Lancashire, where the canal has made carriage cheap and spinners are many.', 'Raw cotton, buyers, and many workers who already know cotton.', 'It is far from the partners, and rivals there could copy the machines more easily.', 'A bigger market brings bigger risks to the patent.')
       ]),
       D('work', 'Organize the work', 'How should the work be organized?', [
         O('steps', 'One step for each worker', 'Bring everyone into one building at fixed hours, and give each worker one step: feeding the machine, mending threads, carrying the cans.', 'Each job can be learned in days, so the mill can hire workers with no training and make far more thread.', 'Workers lose the whole craft and must work to the mill’s clock.', 'More thread, faster, but each worker knows only one step.'),
@@ -488,9 +488,11 @@ const scenarios = [
   }
 ];
 
-fs.mkdirSync(OUT, { recursive: true });
+// `--check` compares instead of writing, and exits 1 on any difference.
+const out = require('./lib/generated-output').create();
 for (const scenario of scenarios) {
   const destination = path.join(OUT, scenario.file);
-  fs.writeFileSync(destination, renderRoomPage(scenario), 'utf8');
-  console.log(`Wrote ${path.relative(ROOT, destination)}`);
+  const changed = out.write(destination, renderRoomPage(scenario));
+  if (!out.check) console.log(`${changed ? 'Wrote' : 'Unchanged'} ${path.relative(ROOT, destination)}`);
 }
+out.finish('Unit 5 BeInTheRoom pages');

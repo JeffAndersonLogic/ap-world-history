@@ -18,7 +18,7 @@
  * factory put the work under one roof.
  * Retelling slide: the equation (phase 'retell').
  *
- * Class dates: Green Friday 2026-12-04, Silver Monday 2026-12-07.
+ * Class dates: Green Tuesday 2026-12-08, Silver Wednesday 2026-12-09 (moved 2026-12-02, when 5.2 became two days).
  * Required modules, from the schedule (Jeff, 2026-11-08, under his rule of
  * 2026-10-23: 02, 06 and 10 on every topic, plus at least one chosen): 02 First
  * & 10, 05 Skill Builder, 06 Checkpoint 1 and 10 Checkpoint 2. The deck
@@ -26,7 +26,17 @@
  * the Evidence Lab is now the early-finisher option. Jeff's Unit 5 module
  * review, 2026-11-21, swapped the Skill Builder for 09 BeInTheRoom (the Mill
  * Partners): the Skill Builder repeated Checkpoints 1 and 2 almost word for
- * word. Required now: 02, 06, 09 and 10; the Skill Builder is optional.
+ * word. Required then: 02, 06, 09 and 10; the Skill Builder was optional.
+ *
+ * Exam-writing spine, 2026-11-22 (Jeff): from 5.1 onward every topic requires
+ * 02, 05, 06, 08 and 10. The Skill Builder now ends with a thesis and carries
+ * a Writing Move box; the Primary Source asks three separate short-answer
+ * parts, (a), (b) and (c), each on one task verb. BeInTheRoom is no longer
+ * required on a regular topic (Jeff is weighing it for capstone topics once
+ * the scenarios are rebuilt); it stays available where a scenario exists.
+ * Decision record: AndersonLogic-OS 04_PRODUCTS/BeHistorical/Decisions.md.
+ * The Skill Builder's second part, which repeated Checkpoint 2, is now a
+ * thesis rep, so the module no longer repeats the Checkpoints.
  *
  * Outline format, 2026-11-08 (Jeff: the 4.4 outline is the standard for every
  * topic; slides that only point to a module are cut; the lecture tells the
@@ -40,6 +50,28 @@
  * one learning objective (D): the Key Concept band on the two-kinds slide
  * carries it, and the synthesis slide answers it. The synthesis slide
  * (close-retell) stays, after the retelling slide and before Work Time.
+ *
+ * 2026-12-06 (Jeff): slide 6 is his drawing of the putting-out system rebuilt
+ * as a template slide (kind 'journey'), and slide 7 is a chart of the CED's
+ * seven factors in its own words and order (kind 'cause-funnel'). Both were
+ * new template kinds that day. No story beat changed; slide count stays 22.
+ * Later that day Jeff's full-screen picture for the retelling became slide 19
+ * (phase 'valley', an AI reconstruction from prompt 6 of
+ * docs/TOPIC-5-3-IMAGE-PROMPTS.md), so the retelling is 20 and the deck has
+ * 23 slides. Its minute comes out of Work Time.
+ * Then Jeff asked for slide 6 to build one stop per click (animate: 'click')
+ * and gave slide 7 three minutes. Those two minutes come out of the block's
+ * spare time, not Work Time: everything after slide 7 moves two minutes later,
+ * and the Landing Sentence now ends at minute 87 of 90.
+ * 2026-12-07 (Jeff): slide 7 changed from the cause funnel to kind
+ * 'cause-cards', same data, so the back row can read the seven causes; the
+ * glosses moved into its notes.
+ * Then Jeff asked for a map too: slide 8 (phase 'where', kind 'cause-map')
+ * pins each of the seven causes to a place in Britain, between naming them
+ * (slide 7) and teaching them (slides 9 to 13). Its two minutes come out of
+ * the block's spare time, as slide 7's did: everything after slide 8 moves two
+ * minutes later, the deck has 24 slides, and the Landing Sentence ends at
+ * minute 89 of 90. Work Time is unchanged.
  */
 window.BEHISTORICAL_TEACHING = {
   meta: {
@@ -56,9 +88,9 @@ window.BEHISTORICAL_TEACHING = {
     must: [
       'Answer the objective as written: how ENVIRONMENTAL factors contributed. Every nature slide ends on what the factor made cheaper or possible, never only "Britain had it."',
       'Teach all seven of KC-5.1.I.A\'s factors, sorted into two kinds: what nature gave (waterways; coal, iron and timber) and what people built (towns, better farming, laws that protected property, foreign resources, capital).',
-      'Show the factors working together, on one case: the Bridgewater Canal (slide 12). No single factor is the cause.',
-      'Teach both halves of KC-5.1.I.C: the factory concentrated production in one place (Cromford, slide 15) and split the work into specialized jobs (slides 16 and 17).',
-      'Model 1.B: explain a process step by step, with "which meant" and "so" (slide 13).'
+      'Show the factors working together, on one case: the Bridgewater Canal (slide 13). No single factor is the cause.',
+      'Teach both halves of KC-5.1.I.C: the factory concentrated production in one place (Cromford, slide 16) and split the work into specialized jobs (slides 17 and 18).',
+      'Model 1.B: explain a process step by step, with "which meant" and "so" (slide 14).'
     ],
     should: [
       'Say plainly where the cotton came from: plantations worked by enslaved people in the Caribbean, South America and, after the 1790s, the United States.',
@@ -67,8 +99,8 @@ window.BEHISTORICAL_TEACHING = {
     ],
     could: [
       'Point students who want more depth to the eBook chapter, "Coal, Water, and One Roof."',
-      'Send students who finish Work Time early to the Skill Builder (Module 05) or the Evidence Lab (Module 07), or to the Primary Source (Smith\'s pin workshop and Ure\'s definition of a factory) as an extension.',
-      'For a class that is ahead: Kenneth Pomeranz\'s argument about why China, which also had coal, did not industrialize first (slide 19 notes).'
+      'Send students who finish Work Time early to the Mill Partners (Module 09) or the Evidence Lab (Module 07).',
+      'For a class that is ahead: Kenneth Pomeranz\'s argument about why China, which also had coal, did not industrialize first (slide 21 notes).'
     ]
   },
 
@@ -78,7 +110,7 @@ window.BEHISTORICAL_TEACHING = {
   // docs/TOPIC-5-3-STORY-DRAFT.md; nothing is new. Required modules are the
   // schedule's (assets/data/announcements-schedule.js).
   outline: {
-    required: ['02 First & 10', '06 Checkpoint 1', '09 BeInTheRoom', '10 Checkpoint 2'],
+    required: ['02 First & 10', '05 Skill Builder', '06 Checkpoint 1', '08 Primary Source', '10 Checkpoint 2'],
     sections: [
       { label: 'I', title: 'Before factories', kc: 'Learning Objective D', points: [
         'Putting-out: a merchant brings wool or cotton to country homes',
@@ -125,10 +157,10 @@ window.BEHISTORICAL_TEACHING = {
       { label: 'IV', title: 'How the factors combined', kc: 'KC-5.1.I.A', points: [
         'Bridgewater Canal: coal, water, a law, capital, a town',
         'Acts of 1759 and 1760; the duke borrowed to pay his workmen',
-        'Cheap coal drew mills to Manchester; the mills grew the town',
+        'Cheap coal grew Manchester; once steam came, it drew mills too',
         'No single factor is the cause',
         'Take one away: what fails without it?'
-      ], skill: 'You model 1.B Developments and Processes out loud with the frame "the factor, which meant ___, so ___" on an everyday example, a new bus line (slide 13). Then pairs practice it on the five factors people built: take one away (slide 14).' },
+      ], skill: 'You model 1.B Developments and Processes out loud with the frame "the factor, which meant ___, so ___" on an everyday example, a new bus line (slide 14). Then pairs practice it on the five factors people built: take one away (slide 15).' },
       { label: 'V', title: 'The factory: one place, one job each', kc: 'KC-5.1.I.C', points: [
         'Cromford, 1771: Arkwright, Need and Strutt; a water wheel',
         'Workers come to the machines, at the mill\'s hours, under an overseer',
@@ -171,22 +203,24 @@ window.BEHISTORICAL_TEACHING = {
     { id: 'roadmap', label: 'Road Map', range: '5-6', minutes: 1, teacher: 'Show the five sections of today\'s story before the reading.', students: 'See where the story is going.', slide: 4 },
     { id: 'first10', label: 'First & 10', range: '6-18', minutes: 12, teacher: 'Module 02: students read "Coal, Water, and One Roof" in class.', students: 'Sort each cause: nature or people.', slide: 5 },
     { id: 'before', label: 'Before Factories', range: '18-20', minutes: 2, teacher: 'The putting-out system.', students: 'Say where the work happened.', slide: 6 },
-    { id: 'kinds', label: 'Two Kinds of Causes', range: '20-21', minutes: 1, teacher: 'Seven factors, two kinds.', students: 'Sort them.', slide: 7 },
-    { id: 'wood', label: 'Coal, Iron, and Not Enough Wood', range: '21-23', minutes: 2, teacher: 'A shortage as a cause.', students: 'Trace the chain.', slide: 8 },
-    { id: 'water', label: 'Water', range: '23-25', minutes: 2, teacher: 'Moving heavy things, turning wheels.', students: 'Say what water made cheaper.', slide: 9 },
-    { id: 'food', label: 'Food, People, Towns', range: '25-27', minutes: 2, teacher: 'Better farming to bigger towns.', students: 'Read the staircase.', slide: 10 },
-    { id: 'risk', label: 'Worth the Risk', range: '27-29', minutes: 2, teacher: 'Laws, cotton from abroad, capital.', students: 'Say why each lowers the risk.', slide: 11 },
-    { id: 'canal', label: 'The Factors Combine', range: '29-31', minutes: 2, teacher: 'Five factors in one canal.', students: 'Name the five.', slide: 12 },
-    { id: 'model', label: 'Explain a Process', range: '31-33', minutes: 2, teacher: 'Model 1.B with the frame, on an everyday example.', students: 'Fill the frame aloud.', slide: 13 },
-    { id: 'takeaway', label: 'Take One Away', range: '33-35', minutes: 2, teacher: 'What fails without each factor.', students: 'Explain one with "so."', slide: 14 },
-    { id: 'cromford', label: 'Cromford, 1771', range: '35-37', minutes: 2, teacher: 'The factory: one place.', students: 'Say what moved.', slide: 15 },
-    { id: 'steps', label: 'One Job Each', range: '37-39', minutes: 2, teacher: 'Specialization, in two mill rooms.', students: 'Name a step and its machine.', slide: 16 },
-    { id: 'pins', label: 'Smith\'s Pins, 1776', range: '39-41', minutes: 2, teacher: 'Why specialization makes more.', students: 'Say the numbers.', slide: 17 },
-    { id: 'homemill', label: 'Home and Mill', range: '41-43', minutes: 2, teacher: 'The two changes, compared.', students: 'Pick the biggest change.', slide: 18 },
-    { id: 'retell', label: 'Coal, Water, and One Roof', range: '43-46', minutes: 3, teacher: 'Students redraw the equation from memory; correct the three myths here.', students: 'Retell the whole topic.', slide: 19 },
-    { id: 'synthesis', label: 'Say It in One Sentence', range: '46-47', minutes: 1, teacher: 'The objective, answered.', students: 'Fill the sentence from memory.', slide: 20 },
-    { id: 'worktime', label: 'Work Time', range: '47-83', minutes: 36, teacher: 'Modules 06, 09 and 10, in that order: Checkpoint 1 with no coach, the Mill Partners, then Checkpoint 2. Give feedback in the room; Checkpoint 2 finishes at home if needed.', students: 'Checkpoint 1, BeInTheRoom, Checkpoint 2.', slide: 21 },
-    { id: 'close', label: 'Landing Sentence', range: '83-85', minutes: 2, teacher: 'Land the answer and hand off to 5.4.', students: 'Say the topic in one sentence.', slide: 22 }
+    { id: 'kinds', label: 'Two Kinds of Causes', range: '20-23', minutes: 3, teacher: 'Seven factors, two kinds.', students: 'Sort them.', slide: 7 },
+    { id: 'where', label: 'Where the Causes Were', range: '23-25', minutes: 2, teacher: 'Pin each of the seven to a place on the map.', students: 'Find each number on the map.', slide: 8 },
+    { id: 'wood', label: 'Coal, Iron, and Not Enough Wood', range: '25-27', minutes: 2, teacher: 'A shortage as a cause.', students: 'Trace the chain.', slide: 9 },
+    { id: 'water', label: 'Water', range: '27-29', minutes: 2, teacher: 'Moving heavy things, turning wheels.', students: 'Say what water made cheaper.', slide: 10 },
+    { id: 'food', label: 'Food, People, Towns', range: '29-31', minutes: 2, teacher: 'Better farming to bigger towns.', students: 'Read the staircase.', slide: 11 },
+    { id: 'risk', label: 'Worth the Risk', range: '31-33', minutes: 2, teacher: 'Laws, cotton from abroad, capital.', students: 'Say why each lowers the risk.', slide: 12 },
+    { id: 'canal', label: 'The Factors Combine', range: '33-35', minutes: 2, teacher: 'Five factors in one canal.', students: 'Name the five.', slide: 13 },
+    { id: 'model', label: 'Explain a Process', range: '35-37', minutes: 2, teacher: 'Model 1.B with the frame, on an everyday example.', students: 'Fill the frame aloud.', slide: 14 },
+    { id: 'takeaway', label: 'Take One Away', range: '37-39', minutes: 2, teacher: 'What fails without each factor.', students: 'Explain one with "so."', slide: 15 },
+    { id: 'cromford', label: 'Cromford, 1771', range: '39-41', minutes: 2, teacher: 'The factory: one place.', students: 'Say what moved.', slide: 16 },
+    { id: 'steps', label: 'One Job Each', range: '41-43', minutes: 2, teacher: 'Specialization, in two mill rooms.', students: 'Name a step and its machine.', slide: 17 },
+    { id: 'pins', label: 'Smith\'s Pins, 1776', range: '43-45', minutes: 2, teacher: 'Why specialization makes more.', students: 'Say the numbers.', slide: 18 },
+    { id: 'homemill', label: 'Home and Mill', range: '45-47', minutes: 2, teacher: 'The two changes, compared.', students: 'Pick the biggest change.', slide: 19 },
+    { id: 'valley', label: 'One Valley, One Roof', range: '47-48', minutes: 1, teacher: 'Full-screen picture: students find today\'s causes in it.', students: 'Name every cause you can see.', slide: 20 },
+    { id: 'retell', label: 'Coal, Water, and One Roof', range: '48-51', minutes: 3, teacher: 'Students redraw the equation from memory; correct the three myths here.', students: 'Retell the whole topic.', slide: 21 },
+    { id: 'synthesis', label: 'Say It in One Sentence', range: '51-52', minutes: 1, teacher: 'The objective, answered.', students: 'Fill the sentence from memory.', slide: 22 },
+    { id: 'worktime', label: 'Work Time', range: '52-87', minutes: 35, teacher: 'Modules 05, 06, 08 and 10, in that order: the Skill Builder (1.B), ending in a thesis, Checkpoint 1 with no coach, the Primary Source as three short answers, then Checkpoint 2. Give feedback in the room; Checkpoint 2 finishes at home if needed.', students: 'Skill Builder, Checkpoint 1, Primary Source, Checkpoint 2.', slide: 23 },
+    { id: 'close', label: 'Landing Sentence', range: '87-89', minutes: 2, teacher: 'Land the answer and hand off to 5.4.', students: 'Say the topic in one sentence.', slide: 24 }
   ],
 
   quickLaunch: [
@@ -221,8 +255,8 @@ window.BEHISTORICAL_TEACHING = {
           'Key Concepts: KC-5.1.I.A (a variety of factors contributed to the growth of industrial production: proximity to waterways and access to rivers and canals; the geographical distribution of coal, iron and timber; urbanization; improved agricultural productivity; legal protection of private property; access to foreign resources; accumulation of capital); KC-5.1.I.C (the factory system concentrated production in a single location and led to an increasing degree of specialization of labor).',
           'The CED prints no illustrative examples and no sample activity for 5.3. Every case in this deck is the build\'s choice: Coalbrookdale (coal, iron, timber), the Bridgewater Canal (water, and the factors combined), Manchester (towns), Arkwright\'s mill at Cromford (the factory), Adam Smith\'s pin workshop (specialization).',
           'Owns: the seven factors and the factory system. Bridge only: the steam engine and fossil fuels (5.5), the spread of industry beyond Britain (5.4, the hand-off), Adam Smith\'s free-trade argument (5.7; his pins are used here only for specialization), workers\' lives and the new classes (5.9), Luddites, unions and the Factory Acts (5.8).',
-          'Three myths, in the outline\'s Watch for list and corrected on the retelling slide (19) if they come up: "Britain had coal, so it industrialized"; "Cromford was the first factory"; "the steam engine started it."',
-          'Every picture is a real object of the period, public domain: Philip James de Loutherbourg\'s Coalbrookdale by Night (1801, Science Museum, London); two engravings of cotton-mill rooms after drawings by Thomas Allom, c. 1834 (Wellcome Collection); a cotton plant etched by J. Pass after Maria Sibylla Merian (London, 1807, Wellcome Collection); William Wyld\'s Manchester from Kersal Moor (1852, Royal Collection). None is AI-generated. No period picture of Cromford Mill could be sourced in this build; slide 15 carries it in words.'
+          'Three myths, in the outline\'s Watch for list and corrected on the retelling slide (20) if they come up: "Britain had coal, so it industrialized"; "Cromford was the first factory"; "the steam engine started it."',
+          'Every picture is a real object of the period, public domain: Philip James de Loutherbourg\'s Coalbrookdale by Night (1801, Science Museum, London); two engravings of cotton-mill rooms after drawings by Thomas Allom, c. 1834 (Wellcome Collection); a cotton plant etched by J. Pass after Maria Sibylla Merian (London, 1807, Wellcome Collection); William Wyld\'s Manchester from Kersal Moor (1852, Royal Collection). None is AI-generated. No period picture of Cromford Mill could be sourced in this build; slide 16 carries it in words.'
         ],
         ask: 'What is the one sentence I want every student to leave with?',
         listenFor: 'Britain\'s coal, iron and water made fuel, metal and transport cheap in the same places, and its shortage of wood pushed it to coal; better farming, growing towns, property laws, foreign cotton and capital made it worth building factories; and the factory put the work in one place and split it into small, specialized jobs.',
@@ -247,12 +281,12 @@ window.BEHISTORICAL_TEACHING = {
           '5.2: a grievance, words, a chance',
           'Those revolutions changed who ruled',
           'Bridge: a revolution in how things were made',
-          'Prompt 3 returns on slide 11: cotton'
+          'Prompt 3 returns on slide 12: cotton'
         ],
         land: [
           'No notes. Take fast answers and do not reteach.',
           'Accept: a grievance, the words to name it, and a chance; who ruled and how (new states, republics, constitutions); sugar, tobacco, cotton, coffee, rice or indigo.',
-          'The bridge is 5.2\'s hand-off line. Prompt 3 returns on slide 11: by the 1780s most of the cotton spun in Manchester was grown by enslaved people.'
+          'The bridge is 5.2\'s hand-off line. Prompt 3 returns on slide 12: by the 1780s most of the cotton spun in Manchester was grown by enslaved people.'
         ],
         ask: 'If a revolution in ruling needed a grievance, words and a chance, what might a revolution in making things need?',
         listenFor: 'Something to make things from, a way to power the work, people to do it, and someone willing to pay for it. That is today.',
@@ -269,7 +303,7 @@ window.BEHISTORICAL_TEACHING = {
           'Coalbrookdale by Night: a real painting, 1801',
           'Madeley Wood furnaces, not Darby\'s 1709 furnace',
           'Coal into fire and iron, beside a river',
-          'Predict what Britain had; check at slide 12'
+          'Predict what Britain had; check at slide 13'
         ],
         land: [
           'The picture is a real painting: Philip James de Loutherbourg, Coalbrookdale by Night, oil, 1801, Science Museum, London, public domain. It shows the Madeley Wood (Bedlam) furnaces in the Severn gorge, near Coalbrookdale, lit up at night, with carts hauling iron in the foreground. The Science Museum\'s blog ("Art at the Coalface") calls them open coke hearths for smelting iron; they belonged to the Coalbrookdale Company from 1776 to 1796.',
@@ -277,7 +311,7 @@ window.BEHISTORICAL_TEACHING = {
           'Loutherbourg also designed scenery for the theater. That makes a good Evidence Lab question: how literally should we take the fire and smoke?'
         ],
         ask: 'Predict: what did Britain have that made this possible?',
-        listenFor: 'Coal, iron, a river, people to work, someone to pay for it. Write the guesses down and check them by slide 12.'
+        listenFor: 'Coal, iron, a river, people to work, someone to pay for it. Write the guesses down and check them by slide 13.'
       }
     },
     {
@@ -294,7 +328,7 @@ window.BEHISTORICAL_TEACHING = {
           { label: '✓', text: 'Put it together: coal, water, and one roof', key: true }
         ],
         thenLabel: 'Then',
-        then: 'Checkpoint 1 · BeInTheRoom · Checkpoint 2'
+        then: 'Skill Builder · Checkpoint 1 · Primary Source · Checkpoint 2'
       },
       notes: {
         minutes: 1,
@@ -336,16 +370,20 @@ window.BEHISTORICAL_TEACHING = {
       }
     },
     {
-      phase: 'before', kind: 'story-steps', eyebrow: 'I · Before Factories · 1750',
+      phase: 'before', kind: 'journey', eyebrow: 'I · Before Factories · 1750 · The Putting-Out System',
       title: 'The work came to people\'s homes.',
       footer: 'Power came from muscles, horses, wind and water wheels.',
       template: {
-        steps: [
-          { label: 'Brings', text: 'A merchant brings raw wool or cotton to families in the countryside.' },
-          { label: 'At home', text: 'The family spins it and weaves it, on its own wheel and loom.' },
-          { label: 'Collects', text: 'The merchant collects the cloth and pays for each piece.' },
-          { label: 'The result', key: true, text: 'Making cloth is spread across many homes.' }
-        ]
+        stops: [
+          { icon: 'cart', step: '1 · Brings', label: 'Raw cotton', text: 'A merchant brings raw cotton or wool out to families in the countryside.' },
+          { icon: 'wheel', step: '2 · Spins', label: 'Spinners\' cottages', text: 'At home, on their own wheels, they spin it into thread.' },
+          { icon: 'loom', step: '3 · Weaves', label: 'Weavers\' cottages', text: 'At home, on their own looms, weavers turn the thread into cloth.' },
+          { icon: 'cloth', step: '4 · Collects', label: 'Finished cloth', text: 'The merchant collects the cloth and pays for each piece.' },
+          { icon: 'town', step: '5 · Sells', label: 'Town', text: 'The merchant sells the cloth in town.' }
+        ],
+        resultLabel: 'The result',
+        result: 'Making cloth is spread across **many homes**.',
+        animate: 'click'
       },
       notes: {
         minutes: 2,
@@ -355,12 +393,16 @@ window.BEHISTORICAL_TEACHING = {
           'The merchant paid for each piece',
           'Power: muscles, horses, wind, water wheels',
           'The "before" for the factory\'s change',
-          'India: one line only (5.4)'
+          'India: one line only (5.4)',
+          'Click: one stop at a time, then the result'
         ],
         land: [
+          'Jeff\'s drawing of the putting-out system (a cart of cotton, spinners\' cottages, weavers\' cottages, a cart of finished cloth, the road to town), rebuilt on 2026-12-06 as a template slide in the deck\'s style (kind \'journey\'), his request. The stops follow the drawing; the words are the slide\'s earlier four steps, split to match.',
+          'The slide builds one stop per click (Jeff, same day). It opens on the raw cotton alone. Each click (the arrow key, the space bar, the next button or the iPad remote) rolls the merchant\'s cart down the road to the next stop: spinners, weavers, finished cloth, town. The fifth click shows the result band, and the sixth moves to slide 7. The back arrow takes one stop away. The projector follows each click. Teach each stop as it lands; the spinning wheel and the loom keep moving slowly once they appear.',
+          'The drawing puts spinning and weaving in different cottages to show the two steps. In many homes the same family did both: women and children usually spun, and men usually wove. Spinning was the slow step, so it took several spinners to keep one weaver supplied with thread. Say so if a student asks why there are more spinners\' cottages.',
           'The putting-out (domestic) system. Britannica: merchants gave materials to rural workers, usually at home; "finished products were returned to the employers for payment on a piecework or wage basis." Workers typically owned their own wheels and looms.',
           'This is the "before" that makes KC-5.1.I.C\'s change visible: the factory "concentrated production in a single location." Under putting-out, production was spread across many cottages.',
-          'Power (the footer): Gregory Clark (UC Davis), "The only sources were animals, water-wheels, and wind-mills." Heat came from wood and, in Britain, more and more from coal (slide 8).',
+          'Power (the footer): Gregory Clark (UC Davis), "The only sources were animals, water-wheels, and wind-mills." Heat came from wood and, in Britain, more and more from coal (slide 9).',
           'Much of the world\'s cotton cloth in 1750 came from India; Lancashire\'s cotton industry grew up copying Indian cloth (Clark). Keep India to one line: its falling share of manufacturing is Topic 5.4.'
         ],
         ask: 'In this system, where does the work happen, and who decides how fast it goes?',
@@ -369,19 +411,30 @@ window.BEHISTORICAL_TEACHING = {
       }
     },
     {
-      phase: 'kinds', kind: 'branch-tree', eyebrow: 'I · Before Factories · The Causes',
+      phase: 'kinds', kind: 'cause-cards', eyebrow: 'I · Before Factories · The Causes',
       kc: 'Unit 5: Learning Objective D', title: 'Seven causes, two kinds.',
-      footer: 'Sort every cause today into one of these two branches.',
+      footer: 'Sort every cause today into one of these two kinds.',
       template: {
-        claimLabel: 'The College Board lists',
-        claim: '**Seven factors** behind industrial production',
-        branches: [
-          { label: 'What nature gave', note: 'In Britain\'s ground and water', items: ['Rivers, coast, canals', 'Coal, iron, too little timber'] },
-          { label: 'What people built', note: 'On top of what nature gave', items: ['Towns and better farming', 'Property laws', 'Foreign resources and capital'] }
-        ]
+        source: 'The College Board\'s seven factors · KC-5.1.I.A',
+        groups: [
+          { label: 'What nature gave', note: 'In Britain\'s ground and water', factors: [
+            { icon: 'water', text: 'Proximity to waterways; access to rivers and canals' },
+            { icon: 'coal', text: 'Geographical distribution of coal, iron, and timber' }
+          ] },
+          { label: 'What people built', note: 'On top of what nature gave', factors: [
+            { icon: 'town', text: 'Urbanization' },
+            { icon: 'wheat', text: 'Improved agricultural productivity' },
+            { icon: 'scroll', text: 'Legal protection of private property' },
+            { icon: 'ship', text: 'Access to foreign resources' },
+            { icon: 'coins', text: 'Accumulation of capital' }
+          ] }
+        ],
+        resultLabel: 'Together',
+        result: 'Industrial production grew, and the **Industrial Revolution** began in **Britain**.',
+        resultNote: 'No one factor did it alone.'
       },
       notes: {
-        minutes: 1,
+        minutes: 3,
         keys: [
           'Objective D: how environmental factors contributed',
           'KC-5.1.I.A lists seven factors',
@@ -390,13 +443,56 @@ window.BEHISTORICAL_TEACHING = {
           'Canals are both'
         ],
         land: [
+          'Rebuilt on 2026-12-06 as a chart, Jeff\'s request, from the CED page for this topic; changed on 2026-12-07 from the cause funnel to big numbered cards (kind \'cause-cards\'), Jeff\'s request, so the back row can read every cause. Each card is the CED\'s own wording, in the CED\'s order. The plain-English glosses moved off the slide to keep the type large; they are the next line, to say aloud. Slides 9 to 13 teach each factor; this slide only names all seven and sorts them.',
+          'Say each gloss after its card: 1. Coast and rivers moved heavy goods cheaply and turned water wheels. 2. Coal and iron lay close together; too little wood pushed Britain to coal. 3. Growing towns put workers and buyers in one place. 4. Better farming grew more food with fewer farmers. 5. Laws and patents protected what people owned and invented. 6. Cotton grown by enslaved people on plantations abroad. 7. Money made in trade, ready to risk on mills and machines.',
           'Learning objective D asks how environmental factors contributed. KC-5.1.I.A lists seven: "Proximity to waterways; access to rivers and canals ▪ Geographical distribution of coal, iron, and timber ▪ Urbanization ▪ Improved agricultural productivity ▪ Legal protection of private property ▪ Access to foreign resources ▪ Accumulation of capital."',
           'The sort into two kinds is a teaching device, not the CED\'s. It is how the deck answers "environmental": two of the seven are the environment itself; the other five are what people built, and canals are both (nature\'s water, improved by people). Say so when a student asks.',
-          'Better farming is people working with the environment: it sits in the people branch because the change was in how people farmed.'
+          'Better farming is people working with the environment: it sits with what people built because the change was in how people farmed.',
+          'Three minutes (Jeff, 2026-12-06): read the seven aloud with their glosses, then ask the canal question and take two or three answers before moving on. Slides 9 to 13 do the teaching, so do not explain each factor here.'
         ],
         ask: 'Canals: nature or people?',
         listenFor: 'Both: the water is nature\'s, the canal is dug by people. Good: the factors overlap.',
         ap: 'Learning objective D; KC-5.1.I.A.'
+      }
+    },
+    {
+      phase: 'where', kind: 'cause-map', eyebrow: 'I · Before Factories · Where',
+      kc: 'KC-5.1.I.A', title: 'Where the seven causes were.',
+      template: {
+        groups: [
+          { label: 'What nature gave', factors: [
+            { icon: 'water', text: 'Proximity to waterways; access to rivers and canals', place: 'Bridgewater Canal, 1761: coal by boat to Manchester', pin: { x: .343, y: .364, to: [.436, .443] } },
+            { icon: 'coal', text: 'Geographical distribution of coal, iron, and timber', place: 'Coalbrookdale: iron smelted with coal', pin: { x: .46, y: .655, to: [.424, .579] } }
+          ] },
+          { label: 'What people built', factors: [
+            { icon: 'town', text: 'Urbanization', place: 'Manchester: a town grows around its mills', pin: { x: .466, y: .372, to: [.455, .446] } },
+            { icon: 'wheat', text: 'Improved agricultural productivity', place: 'Norfolk: new crops and crop rotation', pin: { x: .944, y: .474, to: [.889, .578] } },
+            { icon: 'scroll', text: 'Legal protection of private property', place: 'London: Parliament and the courts', pin: { x: .814, y: .686, to: [.714, .755] } },
+            { icon: 'ship', text: 'Access to foreign resources', place: 'Liverpool: cotton grown by enslaved people in the Americas', pin: { x: .221, y: .451, to: [.363, .457] } },
+            { icon: 'coins', text: 'Accumulation of capital', place: 'London: banks and merchants\' money', pin: { x: .686, y: .906, to: [.714, .755] } }
+          ] }
+        ],
+        resultLabel: 'Together',
+        result: 'The **Industrial Revolution** began in **Britain**.',
+        resultNote: 'No one factor did it alone.'
+      },
+      notes: {
+        minutes: 2,
+        keys: [
+          'The same seven, now on a map',
+          'Coal, iron and water close together',
+          'Canal to Manchester; cotton in at Liverpool',
+          'London: the law and the money'
+        ],
+        land: [
+          'Added on 2026-12-07, Jeff\'s request (kind \'cause-map\'). The same seven factors as slide 7, in the CED\'s words and order, each pinned to one place where it shows up. The map is a BeHistorical visual from Natural Earth coastlines and rivers; coalfields and canals are drawn approximately, and its key says so.',
+          'Point first at the dark coalfields: Lancashire, Yorkshire, the Midlands, Shropshire, south Wales. Then at the water beside them: the Mersey, the Severn, the Trent, the Thames. Nature put fuel, iron and water close together; that is pins 1 and 2.',
+          'Then follow the money and the cotton: the Bridgewater Canal brought coal by boat to Manchester from 1761 (pin 1), Manchester grew around its mills (pin 3), and raw cotton, most of it grown by enslaved people in the Americas, landed at Liverpool for the Lancashire mills (pin 6). London made the laws and held the banks (pins 5 and 7). Norfolk\'s turnips and clover in rotation grew more food with fewer farmers (pin 4).',
+          'Two minutes: ask the question, take one or two answers, move on. Slides 9 to 13 teach each factor; this slide only shows where they were.'
+        ],
+        ask: 'Why does it matter that the coal, the iron and the rivers were close together?',
+        listenFor: 'Short, cheap trips: heavy coal and iron went by water, not by cart, so fuel and metal cost less in the places that built mills.',
+        ap: 'Learning objective D; KC-5.1.I.A, the seven factors placed.'
       }
     },
     {
@@ -460,7 +556,7 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'KC-5.1.I.A: "Proximity to waterways; access to rivers and canals."',
           'Coast: Clark notes the Newcastle mines used horse tramlines from the pits "down to the wharves where the coal was loaded onto ships for carriage to London and other markets."',
-          'Water power: the first factories, Cromford among them, were built beside fast streams to turn their wheels (slide 15).',
+          'Water power: the first factories, Cromford among them, were built beside fast streams to turn their wheels (slide 16).',
           'The Bridgewater Canal (Bridgewater Canal Company history): an act of 23 March 1759, and a second act of March 1760 for the changed route over the Barton aqueduct; opened 17 July 1761 from the duke\'s mines at Worsley to Stretford, on Manchester\'s edge; "completed through to Stretford and to Castlefield Wharf, Manchester by 1765." Britannica: it cut the cost of coal in Manchester in half. Local accounts give about 7d a hundredweight before and under 4d after, within a year; Graces Guide credits the greater supply as well as the cheaper carriage. Canal building took off after its success.',
           'Make the causal step explicit: "Britain had rivers" is a fact; "water made heavy coal cheap to move, so mills near a canal paid less for fuel" is an explanation.'
         ],
@@ -508,7 +604,7 @@ window.BEHISTORICAL_TEACHING = {
       phase: 'risk', kind: 'story-scene', eyebrow: 'III · What People Built · Laws, Resources, Money',
       kc: 'KC-5.1.I.A', title: 'Three things made the risk worth taking.',
       template: {
-        caption: 'Cotton, engraved after Maria Sibylla Merian, London, 1807',
+        caption: 'Cotton, a hand-colored etching after Maria Sibylla Merian, London, 1807',
         steps: [
           { label: 'Laws', text: 'A 1624 law kept patents: an inventor\'s sole right for up to fourteen years. Arkwright\'s came in 1769.' },
           { label: 'Cotton', text: 'It will not grow in Britain. By the 1780s most was grown by enslaved people in the Caribbean and South America.' },
@@ -541,7 +637,7 @@ window.BEHISTORICAL_TEACHING = {
     {
       phase: 'canal', kind: 'equation', eyebrow: 'IV · How the Factors Combined',
       kc: 'KC-5.1.I.A', title: 'Five factors, one canal.',
-      footer: 'Cheap coal made Manchester a better place for mills, and the mills made the town grow faster still.',
+      footer: 'Cheap coal helped Manchester grow, and once steam drove the machines, it drew mills there too.',
       template: {
         terms: [
           { word: 'Coal', note: 'under the ground at Worsley' },
@@ -623,11 +719,11 @@ window.BEHISTORICAL_TEACHING = {
         keys: [
           'Practice on the five factors people built',
           'Each "without" is a question, not an answer',
-          'Answer one in the slide 13 frame',
+          'Answer one in the slide 14 frame',
           'One factor mattered most? Fine, if defended'
         ],
         land: [
-          'Practice on the five factors people built (KC-5.1.I.A). Each "without" is a question, not an answer: students answer one and turn it into the frame from slide 13.',
+          'Practice on the five factors people built (KC-5.1.I.A). Each "without" is a question, not an answer: students answer one and turn it into the frame from slide 14.',
           'A strong answer, on capital: "Merchants and hosiers had saved money from trade, which meant they could pay for machines and a building before any thread was sold, so Arkwright\'s partners could build at Cromford and wait for the profits."',
           'If a student argues that one factor mattered most, take it: that is a defensible argument, as long as they say what it did and do not drop the others.'
         ],
@@ -721,7 +817,7 @@ window.BEHISTORICAL_TEACHING = {
         keys: [
           'Ten men, about eighteen steps',
           'Forty-eight thousand pins a day',
-          'Alone: perhaps not twenty each',
+          'Alone: certainly not twenty each, perhaps not one',
           'A hand workshop, not a mill',
           'Smith only for specialization; free trade is 5.7'
         ],
@@ -769,6 +865,31 @@ window.BEHISTORICAL_TEACHING = {
       }
     },
     {
+      phase: 'valley', kind: 'frame-subtitle', eyebrow: 'V · The Factory · Cromford, About 1795',
+      title: 'One valley. One roof. One clock.',
+      subtitle: 'Coal came by canal, cotton by wagon, and the whole valley came at the mill\'s hour.',
+      notes: {
+        minutes: 1,
+        keys: [
+          'AI reconstruction: a scene, not evidence',
+          'Find today\'s causes in the picture',
+          'Coal boats, water wheel, cotton, village',
+          'One gate, one hour: the mill sets time',
+          'What can\'t you see? Laws'
+        ],
+        land: [
+          'Jeff\'s full-screen picture for the retelling, added 2026-12-06 (his request): an AI historical reconstruction from prompt 6 in docs/TOPIC-5-3-IMAGE-PROMPTS.md, labeled on the slide. It sets the scene; it is not evidence, and it never goes in the Evidence Lab.',
+          'What the picture gets from the record: the Cromford Canal opened in 1794, and its wharf sits across the lane from Arkwright\'s mill; the first mill (1771) was five storeys of gritstone and ran on water, not steam; most of the workers were women and children; Arkwright built the stone houses for them; Willersley Castle, on the hill across the river, was built for Arkwright from about 1789 (he died in 1792, and his son lived there).',
+          'What it invents: the people and the moment. Two things it gets loose, so do not point at them as fact: the water in front reads as a wide basin with a quay, where the real Cromford Canal is a narrow, straight cut; and the white plume on the wharf is horses\' breath and dust, not a steam engine (the mill ran on water). The prompt asked for a hand bell at the gate; the picture has none, so let the crowd walking in before dawn carry "the mill sets the hours" (slide 19\'s "Hours" row).',
+          'Use it as retrieval before the equation: students name each cause they can see. Coal (the canal boats), water (the canal, the river, the wheel), towns (the houses and the village), cotton from abroad (the bales), capital (the mansion, the canal itself). Laws are the one you cannot photograph. The crowd at the gate is the factory\'s change: one place, at the hours the mill set.',
+          'Keep it to how work was organized. Crowded towns, child labor laws and reform are Topic 5.9.'
+        ],
+        ask: 'Find as many of today\'s causes in this picture as you can. Which one can\'t you see?',
+        listenFor: 'Coal, water, towns, cotton, money; laws are invisible. The crowd at the gate shows the factory\'s change: everyone in one place at the mill\'s hours.',
+        ap: 'Retrieval for KC-5.1.I.A and KC-5.1.I.C before the retelling slide.'
+      }
+    },
+    {
       retelling: true,
       phase: 'retell', kind: 'equation', eyebrow: 'Put It Together · The Whole Topic',
       title: 'Coal, water, and one roof.',
@@ -800,7 +921,7 @@ window.BEHISTORICAL_TEACHING = {
           'The retelling slide: the equation the whole deck has built. Ask students to close their notes and redraw it, four terms, two braces and the result, then compare with the slide.',
           'Point to the result: the factors made factories pay, and the factory then changed work itself in two ways, which are KC-5.1.I.C\'s two halves.',
           'Correct the three myths here if they come up (they were the Myth and Evidence slide until 2026-11-08, and are in the outline\'s Watch for list). The one that most hurts an essay is the first: a single cause is a weak causation argument.',
-          '"Britain had coal, so it industrialized": coal was one of seven causes, and slides 7 to 12 show the rest working with it. China had coal too: Kenneth Pomeranz, The Great Divergence (2000), argues that China\'s main coal lay in the north and northwest, far from its richest region, the Yangzi delta, and that Britain also had the Americas\' land and resources. Teach it as his argument, for a class that is ahead. Do not swing to the opposite mistake, that coal did not matter: nature gave the fuel and the water.',
+          '"Britain had coal, so it industrialized": coal was one of seven causes, and slides 7 to 13 show the rest working with it. China had coal too: Kenneth Pomeranz, The Great Divergence (2000), argues that China\'s main coal lay in the north and northwest, far from its richest region, the Yangzi delta, and that Britain also had the Americas\' land and resources. Teach it as his argument, for a class that is ahead. Do not swing to the opposite mistake, that coal did not matter: nature gave the fuel and the water.',
           '"Cromford was the first factory": Andrew Ure (1835) gave Thomas Lombe\'s Derby silk mill (Lombe\'s patent, 1718; the mill working in the early 1720s) "certain elements of a factory"; Clark lists cotton mills of the 1740s. And in 1785 a court canceled Arkwright\'s 1775 patent, finding its description unclear and hearing claims that others had invented the machines. Do not swing to the opposite mistake, that Cromford was nothing new: UNESCO says the Derwent Valley "saw the birth of the factory system."',
           '"The steam engine started it": Cromford and the early Derwent mills were water-powered (UNESCO). The steam engine began as a pump for flooded mines (Newcomen\'s, 1712, near Dudley); its use to drive machines, and the fossil-fuel revolution, are KC-5.1.I.B, Topic 5.5. Do not swing to the opposite mistake, that steam did not matter: it is the next chapter, and the closing slide\'s Manchester chimneys are steam-era.'
         ],
@@ -832,34 +953,37 @@ window.BEHISTORICAL_TEACHING = {
       }
     },
     {
-      phase: 'worktime', kind: 'launch-pad', eyebrow: 'Work Time · Modules 06, 09, 10',
+      phase: 'worktime', kind: 'launch-pad', eyebrow: 'Work Time · Modules 05, 06, 08, 10',
       title: 'Now you explain the process.',
-      footer: 'In this order. Checkpoint 2 not finished in class? It is homework.',
+      footer: 'In this order. Not finished in class? Finish Checkpoint 2, and any other required module, at home.',
       template: {
         modules: [
+          { code: 'Module 05', name: 'Skill Builder', note: 'One factor as a process, then a thesis.', url: '../unit-5/lesson-5-3-industrial-revolution-begins.html#modules' },
           { code: 'Module 06', name: 'Checkpoint 1', note: 'On your own, no coach.', url: '../unit-5/lesson-5-3-industrial-revolution-begins.html#modules' },
-          { code: 'Module 09', name: 'BeInTheRoom', note: 'The Mill Partners, 1771.', url: '../beintheroom/unit-5/the-mill-partners.html' },
+          { code: 'Module 08', name: 'Primary Source', note: 'Smith and Ure: three short answers.', url: '../unit-5/lesson-5-3-industrial-revolution-begins.html#modules' },
           { code: 'Module 10', name: 'Checkpoint 2', note: 'What the factory changed, with Socrates.', url: '../unit-5/lesson-5-3-industrial-revolution-begins.html#modules' }
         ]
       },
       notes: {
         minutes: 36,
         keys: [
-          'All three required today, in order',
+          'All four required today, in order',
+          'Skill Builder: one process, then a thesis',
           'Checkpoint 1: no coach',
-          'Mill Partners: where to build, how to split work',
+          'Primary Source: (a), (b), (c), one answer each',
           'Checkpoint 2: the factory\'s two changes',
-          'Checkpoint 2 unfinished = homework',
-          'Early finishers: Skill Builder or Evidence Lab'
+          'Unfinished required modules = homework',
+          'Early finishers: Mill Partners, or Evidence Lab'
         ],
         land: [
-          'This one slide replaces five (Myth and Evidence, and the Skill Builder, Checkpoint 1, Evidence Lab and Checkpoint 2 launch slides, 2026-11-08). Modules 06, 09 and 10 are all required today, from the schedule (Jeff\'s rule of 2026-10-23: 02, 06 and 10 on every topic, plus at least one chosen; his Unit 5 module review of 2026-11-21 chose the BeInTheRoom over the Skill Builder, which repeated the Checkpoints). Each button opens its module.',
-          'The Mill Partners (Module 09) puts students in Nottingham in 1771, deciding where to build a mill (beside the water at Cromford, in Nottingham with horses, or near Manchester), how to organize the work, and how to pay for and protect it. Its reflection asks how one thing nature gave Britain and one thing people built helped cause industrial production to grow, and whether the student\'s choices show the factory system gathering production in one place and specializing the work: 1.B and Causation on KC-5.1.I.A and KC-5.1.I.C.',
-          'Early finishers, optional: the Skill Builder (Module 05) practices the CED\'s suggested skill, 1.B Developments and Processes. It models the frame on an everyday example, a new bus line, and asks students to explain one factor people built as a process, then to explain the factory system the same way. Circulate for the connecting words, "which meant" and "so": ask "Read me your which meant," and listen for a mechanism, not a repeat of the factor. If a student needs the frame, give it aloud (slide 13): "The factor, which meant ___, so ___."',
+          'This one slide replaces five (Myth and Evidence, and the Skill Builder, Checkpoint 1, Evidence Lab and Checkpoint 2 launch slides, 2026-11-08). Modules 05, 06, 08 and 10 are all required today, from the schedule (Jeff\'s exam-writing spine of 2026-11-22: 02, 05, 06, 08 and 10 on every topic from 5.1 on). His Unit 5 review of 2026-11-21 had swapped the Skill Builder for the Mill Partners because the Skill Builder repeated the Checkpoints; its repeating half is now a thesis, and the Mill Partners is optional. Each button opens its module. Four modules is a full Work Time: Checkpoint 2 finishes at home if it must.',
+          'Optional now, for early finishers: the Mill Partners (Module 09) puts students in Nottingham in 1771, deciding where to build a mill (beside the water at Cromford, in Nottingham with horses, or near Manchester), how to organize the work, and how to pay for and protect it. Its reflection asks how one thing nature gave Britain and one thing people built helped cause industrial production to grow, and whether the student\'s choices show the factory system gathering production in one place and specializing the work: 1.B and Causation on KC-5.1.I.A and KC-5.1.I.C.',
+          'The Skill Builder (Module 05), required again, practices the CED\'s suggested skill, 1.B Developments and Processes. It models the frame on an everyday example, a new bus line, and asks students to explain one factor people built as a process, then to write a thesis answering "How did environmental factors help cause industrialization in Britain from 1750 to 1900?" (the Writing Move box is folded; its model is on a Unit 4 question about maritime empires). Listen for a claim and two reasons, such as coal and iron lying close together, and rivers and canals. Circulate for the connecting words, "which meant" and "so": ask "Read me your which meant," and listen for a mechanism, not a repeat of the factor. If a student needs the frame, give it aloud (slide 14): "The factor, which meant ___, so ___."',
           'Checkpoint 1 (Module 06), with no coach, is the diagnostic. It assesses Target 1: two environmental factors and two factors people built, each with what it made cheaper or possible, and one way two of them worked together. Give feedback in the room. Ask which factor was hardest to explain as a process; listen for a factor, a "which meant" and a "so."',
           'Checkpoint 2 (Module 10) asks students to describe the putting-out system; explain how Cromford gathered production in one place, how a mill split the work into steps, and why Smith\'s pin workshop shows that splitting work made more goods; and connect the factory to one environmental factor. It assesses Target 2 (KC-5.1.I.C) and declares Causation: draft, Socrates, revise. If it is not finished in class, it is homework.',
-          'A strong Checkpoint 2 answer: before, under putting-out, work was spread across many homes; Cromford (1771) brought workers to water-powered machines in one building, at the mill\'s hours; inside, the work was split into steps (carding, drawing, roving, spinning), each with its own machine and workers; Smith\'s ten men made about forty-eight thousand pins a day by splitting the work, where Smith thought ten men working separately, without training, might not make twenty each; so the factory made more goods with less skilled, cheaper labor.',
-          'Early finishers: the Evidence Lab (Module 07, required when the deck was built, now the early-finisher option). Its cards are four real objects (de Loutherbourg\'s Coalbrookdale by Night, 1801; the cotton plant engraved after Merian, 1807; Allom\'s mule-spinning room, 1834; the power-loom weaving shed, 1835) and two verified excerpts (Smith\'s pin workshop, 1776; the patent clause of the Statute of Monopolies, 1624). Students choose two cards and say what kind of source each is, what it shows about a cause or about the factory system, and what it cannot tell them: the mill engravings were made to show the industry at its best, so they leave out noise, heat and danger. Or the Primary Source (Smith\'s pin workshop and Ure\'s definition of a factory) as an extension.'
+          'A strong Checkpoint 2 answer: before, under putting-out, work was spread across many homes; Cromford (1771) brought workers to water-powered machines in one building, at the mill\'s hours; inside, the work was split into steps (carding, drawing, roving, spinning), each with its own machine and workers; Smith\'s ten men made about forty-eight thousand pins a day by splitting the work, where Smith said ten untrained men working separately certainly could not make twenty each, perhaps not one; so the factory made more goods with less skilled, cheaper labor.',
+          'Early finishers: the Evidence Lab (Module 07, required when the deck was built, now the early-finisher option). Its cards are four real objects (de Loutherbourg\'s Coalbrookdale by Night, 1801; the cotton plant engraved after Merian, 1807; Allom\'s mule-spinning room, 1834; the power-loom weaving shed, 1835) and two verified excerpts (Smith\'s pin workshop, 1776; the patent clause of the Statute of Monopolies, 1624). Students choose two cards and say what kind of source each is, what it shows about a cause or about the factory system, and what it cannot tell them: the mill engravings were made to show the industry at its best, so they leave out noise, heat and danger.',
+          'The Primary Source (Module 08), Smith\'s pin workshop and Ure\'s definition of a factory, is short-answer practice: (a) describe what splitting the work did, with Smith\'s numbers (ten men, about forty-eight thousand pins a day; working separately, certainly not twenty each, perhaps not one); (b) explain one way Ure\'s factory differs from Smith\'s workshop (machines driven continuously by one central power, where Smith describes hand work); (c), a sourcing part (2.B Sourcing and Situation, added 2026-12-03 so it no longer repeats Checkpoint 2), explain one way Ure\'s admiration for factories might affect how he describes one (he calls the work "tending with assiduous skill," careful and hard-working, and names "adult and young" workers with no word about hours, noise or danger; a strong answer names his point of view and ties it to a word in Passage 3). Ask: "Which part is your describe, and did you give details, not just a name?"'
         ],
         ask: 'What is the cause in your answer, and what is the effect?',
         listenFor: 'Mill Partners: water at Cromford, and one step for each worker, tied to a factor. Checkpoint 2: the factory system (one place, one job each) as the cause; more goods, made faster by workers with less training, as the effect.'

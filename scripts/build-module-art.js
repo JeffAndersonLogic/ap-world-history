@@ -6,6 +6,13 @@
  * The artwork is intentionally diagrammatic: it is historically neutral,
  * readable under the dark card overlay, safe for sensitive topics, and cannot
  * disappear because a third-party image host changed a URL.
+ *
+ *   node scripts/build-module-art.js
+ *   node scripts/build-module-art.js --check   compare only, exit 1 on drift
+ *
+ * The check is in the offline suite since 2026-12-04. Before that nothing
+ * compared this art with its lessons: Unit 5's lessons were rewritten, its art
+ * was not rebuilt, and 11 lecture and evidence slots had no fallback at all.
  */
 
 const fs = require('fs');
@@ -13,6 +20,7 @@ const path = require('path');
 const vm = require('vm');
 
 const ROOT = path.resolve(__dirname, '..');
+const out = require('./lib/generated-output').create();
 const OUTPUT = path.join(ROOT, 'assets', 'images', 'module-art');
 const MODULE_TITLES = {
   map: 'Map & Geography', first10: 'First & 10 Reading', contentdelivery: 'Content Delivery',
@@ -72,8 +80,7 @@ function svg({ topicCode, topicTitle, id, moduleTitle, anchor }) {
 }
 
 function writeArtwork(dir, details) {
-  fs.mkdirSync(dir, { recursive: true });
-  fs.writeFileSync(path.join(dir, `${details.id}.svg`), svg(details));
+  out.write(path.join(dir, `${details.id}.svg`), svg(details));
 }
 
 function lessonContext(shellPath) {
@@ -169,4 +176,5 @@ for (let index = 0; index <= 5; index++) {
   });
 }
 
-console.log(`Built ${written} local module and fallback artworks in ${path.relative(ROOT, OUTPUT)}.`);
+if (out.check) out.finish(`${written} module and fallback artworks`);
+else console.log(`Built ${written} local module and fallback artworks in ${path.relative(ROOT, OUTPUT)} (${out.written.length} changed).`);
