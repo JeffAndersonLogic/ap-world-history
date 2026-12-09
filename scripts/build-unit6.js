@@ -124,50 +124,56 @@ const MODULE07_EVIDENCE = {
         prompt: 'Which two goals does Livingstone join in one sentence? How could a missionary\'s faith become an argument that other people used for empire?' }
     ]
   },
+  // Rebuilt in the 2026-12-08 build: the documents of the five roads, each
+  // quoting only the source. The old pool's three summary plates and its
+  // Hawai'i caption (which handed students the inference) are gone, and the
+  // map moved to the Map module, where it belongs.
   '6.2': {
-    prompt: 'Make a claim about how states expanded their power after 1750. Use at least two cards from different mechanisms, and explain what each mechanism required that the others did not.',
+    prompt: 'Make a claim comparing two processes by which state power shifted between 1750 and 1900. Use at least two cards from different roads. For each card, say who held power before and how it changed hands. Then explain one way the two processes were alike and one way they were different.',
     cards: [
-      picture('Kongokonferenz.jpg', 'The Berlin Conference, 1884 to 1885',
-        'Contemporary depiction of the conference at which European powers agreed rules for claiming African territory.',
-        'NOTICE that this is a negotiation between claimants. INFER what kind of expansion begins in a conference room rather than on a battlefield. What does the image not show about how the claims were enforced?'),
-      localMap('topic-6-2.svg', 'State expansion after 1750',
-        'BeHistorical reference map. Secondary geographic reconstruction of the expansions this topic studies.',
-        'NOTICE which expansions are contiguous with the expanding state and which are overseas. INFER what difference that makes to how a territory is governed. What does the map not show about local collaboration or resistance?'),
-      { title: 'The British Raj replaces company rule',
-        label: 'Administrative record · India, 1858',
+      picture('Kongokonferenz.jpg', 'The Berlin Conference, 1884',
+        'An engraving of the Berlin Conference by the German artist Adalbert von Roessler, 1884. The delegates\' names are printed under the picture. Fourteen states sent representatives; no African state was invited.',
+        'NOTICE what hangs on the wall and who sits at the table. INFER what this picture shows about who made decisions about Africa in 1884. What can a picture of the conference not tell you about how the claims became borders?'),
+      { title: 'The rules for claiming the coast',
+        label: 'Treaty · General Act of the Berlin Conference, 26 February 1885, Articles 34 and 35',
         sourceText: [
-          'After the 1857 rebellion, rule transferred from the',
-          'East India Company to the Crown.',
-          'A company empire became a directly governed one.'
+          'Art. 34: “Any Power which henceforth takes possession of a tract of land on the coasts of the African Continent outside of its present possessions ... shall accompany the respective act with a notification thereof, addressed to the other Signatory Powers of the present Act ...”',
+          'Art. 35: “The Signatory Powers of the present Act recognize the obligation to insure the establishment of authority in the regions occupied by them on the coasts of the African Continent sufficient to protect existing rights ...”'
         ],
-        caption: 'A change of ruler without a change of ruled: the same territory, administered by a state instead of a corporation.',
-        prompt: 'What does this transfer suggest about the limits of governing through a company? Which other card shows a power making the opposite choice?' },
-      { title: 'The Congo Free State',
-        label: 'Sovereignty record · 1885 to 1908',
+        caption: 'Two of the rules the powers agreed at Berlin. They apply to new claims on the coast.',
+        prompt: 'Who must a power tell when it takes new land, and who is not on that list? What does Article 35 say a power must do to keep a claim? Which tool, diplomacy or war, does this document show, and which tool would a power need to obey Article 35?' },
+      { title: 'A new ruler for India',
+        label: 'Proclamation · Queen Victoria, read across India, 1 November 1858',
         sourceText: [
-          'Leopold II held the Congo as a personal domain,',
-          'not as a Belgian colony.',
-          'Belgium annexed it as a formal colony in 1908.'
+          '“... We have resolved ... to take upon Ourselves the Government of the territories in India, heretofore administered in trust for Us by the Honourable East India Company ...”',
+          '“We hereby announce to the Native Princes of India that all treaties and engagements made with them by or under the authority of the Honourable East India Company are by Us accepted, and will be scrupulously maintained.”'
         ],
-        caption: 'Territory held by a monarch in a private capacity, and then taken over by his own country after reports of atrocity.',
-        prompt: 'What does private ownership of a territory change about accountability? Note the 1908 date: what does the annexation itself tell you?' },
-      { title: 'Japan takes Taiwan',
-        label: 'Treaty record · Treaty of Shimonoseki, 1895',
+        caption: 'Issued in the Queen\'s name after Parliament ended the East India Company\'s rule in India in 1858.',
+        prompt: 'Who ruled India before, and who rules it now? What does the second sentence keep the same? Which road to empire does this document show?' },
+      { title: 'The Treaty of Waitangi',
+        label: 'Treaty · British Crown and Māori chiefs, Waitangi, New Zealand, 6 February 1840 (English text)',
         sourceText: [
-          'Qing China ceded Taiwan after defeat in war.',
-          'Japan joined the ranks of overseas imperial powers.'
+          'Art. 1: the chiefs “cede to Her Majesty the Queen of England absolutely and without reservation all the rights and powers of Sovereignty” over their territories.',
+          'Art. 2: the Queen “confirms and guarantees to the Chiefs and Tribes of New Zealand ... the full exclusive and undisturbed possession of their Lands”.'
         ],
-        caption: 'An Asian state acquiring an overseas colony from another Asian state, by treaty after a war.',
-        prompt: 'How does this card complicate a claim that imperialism was European? What would you need to show that Japanese rule worked like, or unlike, European rule?' },
-      { title: 'The United States annexes Hawai‘i',
-        label: 'Legal and political record · 1893 and 1898',
+        caption: 'The English text. Most chiefs signed a text in the Māori language, which used a word closer to "governorship" and promised the chiefs full authority over their lands. Settlers outnumbered Māori by 1858.',
+        prompt: 'What does Article 1 give the Queen, and what does Article 2 promise the chiefs? Read the caption: why might the two texts lead to conflict once settlers wanted land? How is this road different from the one the India card shows?' },
+      { title: 'Taiwan changes hands',
+        label: 'Treaty · Treaty of Shimonoseki, Japan and Qing China, 17 April 1895, Article 2',
         sourceText: [
-          'The Hawaiian monarchy was overthrown in 1893',
-          'by settlers and business interests with U.S. support.',
-          'The United States formally annexed the islands in 1898.'
+          '“China cedes to Japan in perpetuity and full sovereignty the following territories, together with all fortifications, arsenals, and public property thereon: ...”',
+          '“(b) The island of Formosa, together with all the islands appertaining or belonging to said island of Formosa.”'
         ],
-        caption: 'Five years between the overthrow and the annexation, which is itself part of the evidence.',
-        prompt: 'What does the gap between 1893 and 1898 suggest about how this expansion was justified at home? Compare the mechanism here with the treaty in the Taiwan card.' }
+        caption: 'The peace treaty that ended the war between Japan and Qing China, 1894 to 1895. Formosa is Taiwan.',
+        prompt: 'Who gives up the island, and who gets it? How did power change hands here: by a law, by a treaty after a war, or by settlement? What does this card show about who could build an empire by 1895?' },
+      { title: 'The Philippines changes hands',
+        label: 'Treaty · Treaty of Paris, the United States and Spain, 10 December 1898, Article III',
+        sourceText: [
+          '“Spain cedes to the United States the archipelago known as the Philippine Islands ...”',
+          '“The United States will pay to Spain the sum of twenty million dollars ($20,000,000) within three months after the exchange of the ratifications of the present treaty.”'
+        ],
+        caption: 'The peace treaty that ended the Spanish-American War of 1898.',
+        prompt: 'Who gives up the islands, who gets them, and what is paid? Compare this card with the Taiwan card: what is alike about how power changed hands? Whose names are missing from both treaties?' }
     ]
   },
   '6.3': {
@@ -430,10 +436,7 @@ const MODULE07_EVIDENCE = {
 };
 
 const DEEP_READINGS = {
-  '6.2': {
-    title: 'What Conquest Started to Cost',
-    desc: 'A textbook-depth companion on what the Berlin Conference actually decided and why a rule about effective occupation started a race, how quinine, steamers, breech-loaders and locally raised taxes collapsed the price of conquest, why the Congo Free State differed in kind rather than degree from a normal colony, how direct rule, indirect rule and settler colonization were chosen by cost, and why Japan, Russia and the United States built empires with the same package. Optional, and useful when a checkpoint asks you to compare processes rather than list annexations.'
-  },
+  // 6.2's deep-reading card is in its hand-owned lesson data since 2026-12-08.
   '6.3': {
     title: 'Five Kinds of No',
     desc: 'A textbook-depth companion on the five distinct strategies the word resistance covers and what decided which one a people could use, why the greased cartridge is the trigger of 1857 and not its cause, how a rebellion that failed rebuilt the state that defeated it, what the Golden Stool and Samory Toure&rsquo;s gunsmiths had in common, why one prophetic movement destroyed a nation and another founded a state, and what Adwa explains about every defeat elsewhere. Optional, and useful when a checkpoint asks for a meaningful regional difference.'
@@ -471,14 +474,22 @@ const topics = [
       ['KC-5.2.I.D', 'Europeans established settler colonies in some parts of their empires.'],
       ['KC-5.2.II.B', 'The United States, Russia, and Japan expanded into neighboring territories.']
     ],
-    cases: ['King Leopold II and the Belgian Congo', 'British and French rule in West Africa', 'Japanese expansion into East Asia', 'Russian and United States continental expansion'],
-    first10: ['A map can show imperial borders, but it cannot show the process that produced them. Between 1750 and 1900, states used treaties, chartered companies, settlers, armies, and administrative takeovers to turn influence into rule.', 'In the Congo, Leopold II first claimed a private domain through diplomacy and a humanitarian façade. International outrage later pushed the Belgian government to replace personal rule with formal colonial administration. Elsewhere, companies such as the Dutch East India Company gave way to direct state control.', 'Comparison matters: conquest in Africa, settler expansion in the Pacific, and contiguous growth by Russia, Japan, and the United States all shifted sovereignty, but they did so through different combinations of force, migration, law, and diplomacy.'],
+    // Since the 2026-12-08 build the 6.2 lesson data is hand-owned, as 6.1's is
+    // (assets/data/lesson-6-2-state-expansion.js): this script no longer writes
+    // it, and still writes 6.2's renderer config, reading, shell and room.
+    handOwned: true,
+    presentation: {
+      title: 'Class Slides: Five Roads to Empire',
+      desc: 'Five ways states took and held land between 1750 and 1900 (taking over from a company or a king, new powers in Asia and the Pacific, war and diplomacy in Africa, settler colonies, and growing next door), compared with three questions.',
+      url: 'presentation-topic-6-2-student.html'
+    },
     scenario: {
-      file: 'the-flag-over-the-congo.html', title: 'The Flag over the Congo', date: 'Brussels, 1908',
-      dilemma: 'Leopold II’s private Congo regime has become an international scandal. Advise how sovereignty should change, and what meaningful control would require.',
-      roles: ['Belgian parliamentary reformer', 'Congolese community representative', 'Rubber company director', 'International humanitarian investigator'],
-      choices: ['Transfer the territory to direct Belgian state rule with enforceable oversight', 'Create an international commission with Congolese testimony and inspection power', 'Keep company administration but impose quotas and reporting rules', 'End the concession system and negotiate locally accountable governance'],
-      evidence: ['Leopold’s Congo Free State was personal rule before Belgium annexed it in 1908.', 'Chartered companies often preceded direct colonial administration.', 'Warfare, diplomacy, and administrative transfer could all shift state power.', 'A legal transfer of sovereignty did not automatically end coercive labor practices.']
+      file: 'the-congo-annexation-vote.html', title: 'The Congo Annexation Vote', date: 'Brussels, August 1908 (just after this unit\'s 1750 to 1900 period)',
+      dilemma: 'Since 1885 the Congo Free State has belonged to King Leopold II himself, not to Belgium. Reports of forced labor and killing to collect rubber have shamed the country. In August 1908 the Belgian Chamber of Representatives votes on a treaty to take the Congo from the king and make it a Belgian colony. You are a member of the Chamber, and you must decide how to vote. Nobody from the Congo sits in the Chamber.',
+      roles: ['A Catholic member from the governing party, who wants Belgium to take control so the abuses can be stopped', 'A Socialist member who distrusts the king and doubts that a Belgian colony will treat Congolese people better', 'A Liberal member from a port city whose merchants trade with the Congo', 'A member from a farming district whose voters fear the cost of running a colony'],
+      choices: ['Vote for the treaty: only the Belgian government, answering to parliament, can end the king\'s abuses', 'Vote against the treaty: Belgium should not take on a colony at all', 'Vote for the treaty only if the colony\'s law forbids forced labor and lets parliament inspect it', 'Abstain, and say the Chamber cannot decide without hearing from the Congo'],
+      evidence: ['The powers at the Berlin Conference of 1884 to 1885 accepted Leopold\'s claim to the Congo. From 1885 it was his own state, not a Belgian colony.', 'Leopold\'s agents forced people to collect wild rubber, using beatings, hostage-taking and killing.', 'In 1904 a British consul, Roger Casement, reported on the abuses, and missionaries sent reports and photographs to Europe.', 'A commission Leopold himself appointed confirmed many of the abuses in 1905.', 'Under the treaty, Belgium would pay money to settle Leopold\'s interests in the Congo.', 'Changing who rules a colony does not by itself change how its people are treated.'],
+      reflection: 'Step out of your role. Which road to empire from Topic 6.2 did the Congo travel in 1908, and how was it different from the road it traveled in 1885? Then explain one thing that changing the ruler could not change by itself.'
     }
   },
   {
@@ -658,14 +669,7 @@ const moduleArt = (id, slot) => `../assets/images/module-art/unit-6/topic-${id.r
 const TOPIC_ART = '';
 
 const MEDIA = {
-  '6.2': {
-    // A 1910 map of Africa cannot answer a map question about state expansion in
-    // Japan, Russia, and the United States, so this topic gets its own map.
-    map: instructionalMap('6.2'),
-    photo: 'Map_of_Colonial_Africa_in_1913.png', onCard: 1, onEvidence: 0,
-    photoTitle: 'Africa after the partition, 1910',
-    photoCaption: 'Twenty-five years after the Berlin Conference, almost the whole continent is drawn into European colonies. Compare the pace of this with expansion elsewhere.'
-  },
+  // 6.2 has no entry: its lesson data is hand-owned and names its own pictures.
   '6.3': {
     // No verified Commons photograph of Yaa Asantewaa herself exists; five
     // searches returned only a modern museum building and a family house. The
@@ -885,7 +889,15 @@ function rendererConfig(topic) {
     text,
     illustrativeExamples: topic.cases
   })));
-  return `(() => {\n  const lesson = window.BEHISTORICAL_LESSON;\n  if (!lesson) return;\n  lesson.meta.canvasSubmissionNote = '${SUBMIT_NOTE}';\n  lesson.meta.feedbackToolUrl = '${COACH_URL}';\n  lesson.collegeBoardKeyConcepts = ${jsonAssignmentValue(concepts)};${module07Block(topic.id)}\n})();\n`;
+  // A hand-owned lesson (6.2) states its Key Concepts, from the CED source file,
+  // in its own data file, so the config does not write a second copy; it wires
+  // the room and the class presentation instead, as 6.1's config does.
+  const conceptsLine = topic.handOwned ? '' : `\n  lesson.collegeBoardKeyConcepts = ${jsonAssignmentValue(concepts)};`;
+  const roomLines = topic.handOwned && topic.scenario
+    ? `\n  lesson.beInTheRoom = {\n    url: '../beintheroom/unit-6/${topic.scenario.file}',\n    desc: '${topic.scenario.dilemma.replace(/\\/g, '\\\\').replace(/'/g, "\\'")}'\n  };`
+    : '';
+  const deckLines = topic.presentation ? `\n  lesson.classPresentation = ${jsonAssignmentValue(topic.presentation)};` : '';
+  return `(() => {\n  const lesson = window.BEHISTORICAL_LESSON;\n  if (!lesson) return;\n  lesson.meta.canvasSubmissionNote = '${SUBMIT_NOTE}';\n  lesson.meta.feedbackToolUrl = '${COACH_URL}';${conceptsLine}${roomLines}${deckLines}${module07Block(topic.id)}\n})();\n`;
 }
 
 function first10Page(topic) {
@@ -908,7 +920,14 @@ function first10Page(topic) {
       takeaway: f.takeaway,
       lessonHref: `lesson-${topic.id.replace('.', '-')}-${topic.slug}.html`,
       coachUrl: COACH_URL,
-      submitNote: SUBMIT_NOTE
+      submitNote: SUBMIT_NOTE,
+      // Optional chrome a story-first rewrite carries (6.2 since 2026-12-08). A
+      // topic whose entry omits them renders exactly as before.
+      ...(f.titleHtml ? { titleHtml: f.titleHtml } : {}),
+      ...(f.supportHeadings ? { supportHeadings: f.supportHeadings } : {}),
+      ...(f.padQuestionNumbers ? { padQuestionNumbers: true } : {}),
+      ...(f.checkBadge ? { checkBadge: f.checkBadge } : {}),
+      ...(f.checkTitle ? { checkTitle: f.checkTitle } : {})
     });
   }
   const skills = ['Developments and Processes', 'Causation', 'Argumentation'];
@@ -955,9 +974,16 @@ function lessonShell(topic) {
   return html;
 }
 
+// A scenario may carry its own reflection question (the 6.1 audit's adjacent
+// finding: the shared line was above a ninth grader and named no topic's own
+// target). A scenario without one keeps the shared line, word for word.
+function reflectionFor(s) {
+  return s.reflection || `How does this dilemma illuminate Topic ${s.id}? Explain how the available choices were constrained by institutions, power, and historical context.`;
+}
+
 function scenarioPage(s) {
   const payload = JSON.stringify(s).replace(/</g, '\\u003c');
-  return `<!doctype html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BeInTheRoom | ${esc(s.title)}</title><link rel="stylesheet" href="../../assets/css/behistorical-brand-lock.css"><style>:root{--ink:#13233c;--gold:#d4a84f;--paper:#f3ecdc}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 Georgia,serif}header,main,footer{max-width:980px;margin:auto;padding:24px}header{background:var(--ink);color:#fff}h1,h2{font-family:Montserrat,sans-serif}.panel{background:#fff;padding:22px;margin:18px 0;border-top:5px solid var(--gold)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.choice{display:block;border:1px solid #8791a0;padding:14px;border-radius:6px;cursor:pointer}.choice:has(input:checked){outline:3px solid var(--gold)}textarea{width:100%;min-height:130px;padding:12px}button,a.button{display:inline-block;background:var(--ink);color:#fff;padding:10px 14px;border:0;border-radius:4px;text-decoration:none;margin:5px}.status{font-weight:bold;color:#76530f}</style></head><body><header><a href="../index.html" style="color:#f4cf7b">← BeInTheRoom hub</a><div>${esc(s.date)}</div><h1>${esc(s.title)}</h1><p>${esc(s.dilemma)}</p></header><main><section class="panel"><h2>1. Choose a role</h2><div class="grid" id="roles"></div></section><section class="panel"><h2>2. Review the evidence</h2><div id="evidence"></div></section><section class="panel"><h2>3. Make the decision</h2><div id="choices"></div></section><section class="panel"><h2>4. Defend it historically</h2><label for="argument">Write a claim, use two checked facts, and address one tradeoff.</label><textarea id="argument"></textarea><p><button onclick="saveWork()">Save locally</button><button onclick="buildCoachPrompt()">Build AI Coach prompt</button><a class="button" id="magicschool-open-link" data-default-href="${COACH_URL}" href="${COACH_URL}" target="_blank" rel="noopener">Open MagicSchool</a></p><div class="status" id="status"></div><textarea id="coach" readonly aria-label="AI Coach prompt"></textarea></section><section class="panel"><h2>AP Reflection</h2><p>How does this dilemma illuminate Topic ${esc(s.id)}? Explain how the available choices were constrained by institutions, power, and historical context.</p><textarea id="reflection"></textarea><p>${SUBMIT_NOTE}</p></section></main><footer>BeHistorical · BeInTheRoom</footer><script src="../../assets/js/behistorical-classroom.js"></script><script src="../../assets/js/behistorical-beintheroom-capture.js"></script><script>var SCENARIO=${payload};var KEY='behistorical-room-'+SCENARIO.id;var REFLECTION_PROMPT='How does this dilemma illuminate Topic '+SCENARIO.id+'? Explain how the available choices were constrained by institutions, power, and historical context.';function render(){document.getElementById('roles').innerHTML=SCENARIO.roles.map(function(x,i){return'<label class="choice"><input type="radio" name="role" value="'+i+'"> '+x+'</label>';}).join('');document.getElementById('evidence').innerHTML=SCENARIO.evidence.map(function(x,i){return'<label class="choice"><input type="checkbox" name="fact" value="'+i+'"> '+x+'</label>';}).join('');document.getElementById('choices').innerHTML=SCENARIO.choices.map(function(x,i){return'<label class="choice"><input type="radio" name="decision" value="'+i+'"> '+x+'</label>';}).join('');var saved=JSON.parse(localStorage.getItem(KEY)||'null');if(saved){if(saved.role!=null)document.querySelector('[name=role][value="'+saved.role+'"]').checked=true;if(saved.decision!=null)document.querySelector('[name=decision][value="'+saved.decision+'"]').checked=true;(saved.facts||[]).forEach(function(v){document.querySelector('[name=fact][value="'+v+'"]').checked=true;});argument.value=saved.argument||'';reflection.value=saved.reflection||'';}}function state(){var r=document.querySelector('[name=role]:checked'),d=document.querySelector('[name=decision]:checked');return{role:r&&r.value,decision:d&&d.value,facts:Array.from(document.querySelectorAll('[name=fact]:checked')).map(function(x){return x.value;}),argument:argument.value,reflection:reflection.value};}function saveWork(){localStorage.setItem(KEY,JSON.stringify(state()));status.textContent='Saved on this device.';if(window.BHBeInTheRoomCapture)window.BHBeInTheRoomCapture.save(SCENARIO.id,REFLECTION_PROMPT,reflection.value);}function buildCoachPrompt(){var s=state(),role=s.role==null?'not chosen':SCENARIO.roles[s.role],decision=s.decision==null?'not chosen':SCENARIO.choices[s.decision],facts=s.facts.map(function(i){return SCENARIO.evidence[i];});coach.value='Socrates, I am in a BeInTheRoom simulation for Topic '+SCENARIO.id+' and you are in the room with me. I am playing '+role+'. My decision: '+decision+'. Evidence: '+facts.join(' | ')+'. My reasoning: '+s.argument+'. Coach me on one thing: is my decision defensible given my role, my evidence, and the tradeoff I accepted? Name the weakest part of it and tell me what to revise. After I revise once, tell me whether it holds. When it does, I will step out of character and answer the AP Reflection box on this page, which is what reaches Canvas through Gather All My Work on the lesson page. Give me one thing to work on at a time. Do not write my final answer for me.';}document.addEventListener('DOMContentLoaded',render);reflection.addEventListener('input',saveWork);(function(){var link=document.getElementById('magicschool-open-link');if(link&&window.BHClassroom){link.href=window.BHClassroom.resolveMagicSchoolUrl(link.getAttribute('data-default-href')||link.href);}})();</script></body></html>\n`;
+  return `<!doctype html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BeInTheRoom | ${esc(s.title)}</title><link rel="stylesheet" href="../../assets/css/behistorical-brand-lock.css"><style>:root{--ink:#13233c;--gold:#d4a84f;--paper:#f3ecdc}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 Georgia,serif}header,main,footer{max-width:980px;margin:auto;padding:24px}header{background:var(--ink);color:#fff}h1,h2{font-family:Montserrat,sans-serif}.panel{background:#fff;padding:22px;margin:18px 0;border-top:5px solid var(--gold)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.choice{display:block;border:1px solid #8791a0;padding:14px;border-radius:6px;cursor:pointer}.choice:has(input:checked){outline:3px solid var(--gold)}textarea{width:100%;min-height:130px;padding:12px}button,a.button{display:inline-block;background:var(--ink);color:#fff;padding:10px 14px;border:0;border-radius:4px;text-decoration:none;margin:5px}.status{font-weight:bold;color:#76530f}</style></head><body><header><a href="../index.html" style="color:#f4cf7b">← BeInTheRoom hub</a><div>${esc(s.date)}</div><h1>${esc(s.title)}</h1><p>${esc(s.dilemma)}</p></header><main><section class="panel"><h2>1. Choose a role</h2><div class="grid" id="roles"></div></section><section class="panel"><h2>2. Review the evidence</h2><div id="evidence"></div></section><section class="panel"><h2>3. Make the decision</h2><div id="choices"></div></section><section class="panel"><h2>4. Defend it historically</h2><label for="argument">Write a claim, use two checked facts, and address one tradeoff.</label><textarea id="argument"></textarea><p><button onclick="saveWork()">Save locally</button><button onclick="buildCoachPrompt()">Build AI Coach prompt</button><a class="button" id="magicschool-open-link" data-default-href="${COACH_URL}" href="${COACH_URL}" target="_blank" rel="noopener">Open MagicSchool</a></p><div class="status" id="status"></div><textarea id="coach" readonly aria-label="AI Coach prompt"></textarea></section><section class="panel"><h2>AP Reflection</h2><p>${esc(reflectionFor(s))}</p><textarea id="reflection"></textarea><p>${SUBMIT_NOTE}</p></section></main><footer>BeHistorical · BeInTheRoom</footer><script src="../../assets/js/behistorical-classroom.js"></script><script src="../../assets/js/behistorical-beintheroom-capture.js"></script><script>var SCENARIO=${payload};var KEY='behistorical-room-'+SCENARIO.id;var REFLECTION_PROMPT=${s.reflection ? JSON.stringify(s.reflection).replace(/</g, '\\u003c') : "'How does this dilemma illuminate Topic '+SCENARIO.id+'? Explain how the available choices were constrained by institutions, power, and historical context.'"};function render(){document.getElementById('roles').innerHTML=SCENARIO.roles.map(function(x,i){return'<label class="choice"><input type="radio" name="role" value="'+i+'"> '+x+'</label>';}).join('');document.getElementById('evidence').innerHTML=SCENARIO.evidence.map(function(x,i){return'<label class="choice"><input type="checkbox" name="fact" value="'+i+'"> '+x+'</label>';}).join('');document.getElementById('choices').innerHTML=SCENARIO.choices.map(function(x,i){return'<label class="choice"><input type="radio" name="decision" value="'+i+'"> '+x+'</label>';}).join('');var saved=JSON.parse(localStorage.getItem(KEY)||'null');if(saved){if(saved.role!=null)document.querySelector('[name=role][value="'+saved.role+'"]').checked=true;if(saved.decision!=null)document.querySelector('[name=decision][value="'+saved.decision+'"]').checked=true;(saved.facts||[]).forEach(function(v){document.querySelector('[name=fact][value="'+v+'"]').checked=true;});argument.value=saved.argument||'';reflection.value=saved.reflection||'';}}function state(){var r=document.querySelector('[name=role]:checked'),d=document.querySelector('[name=decision]:checked');return{role:r&&r.value,decision:d&&d.value,facts:Array.from(document.querySelectorAll('[name=fact]:checked')).map(function(x){return x.value;}),argument:argument.value,reflection:reflection.value};}function saveWork(){localStorage.setItem(KEY,JSON.stringify(state()));status.textContent='Saved on this device.';if(window.BHBeInTheRoomCapture)window.BHBeInTheRoomCapture.save(SCENARIO.id,REFLECTION_PROMPT,reflection.value);}function buildCoachPrompt(){var s=state(),role=s.role==null?'not chosen':SCENARIO.roles[s.role],decision=s.decision==null?'not chosen':SCENARIO.choices[s.decision],facts=s.facts.map(function(i){return SCENARIO.evidence[i];});coach.value='Socrates, I am in a BeInTheRoom simulation for Topic '+SCENARIO.id+' and you are in the room with me. I am playing '+role+'. My decision: '+decision+'. Evidence: '+facts.join(' | ')+'. My reasoning: '+s.argument+'. Coach me on one thing: is my decision defensible given my role, my evidence, and the tradeoff I accepted? Name the weakest part of it and tell me what to revise. After I revise once, tell me whether it holds. When it does, I will step out of character and answer the AP Reflection box on this page, which is what reaches Canvas through Gather All My Work on the lesson page. Give me one thing to work on at a time. Do not write my final answer for me.';}document.addEventListener('DOMContentLoaded',render);reflection.addEventListener('input',saveWork);(function(){var link=document.getElementById('magicschool-open-link');if(link&&window.BHClassroom){link.href=window.BHClassroom.resolveMagicSchoolUrl(link.getAttribute('data-default-href')||link.href);}})();</script></body></html>\n`;
 }
 
 function updateHub() {
@@ -980,7 +1006,7 @@ function updateHub() {
 fs.mkdirSync(ROOM, { recursive: true });
 for (const topic of topics) {
   const stem = `lesson-${topic.id.replace('.', '-')}-${topic.slug}`;
-  write(path.join(DATA, `${stem}.js`), dataFile(topic));
+  if (!topic.handOwned) write(path.join(DATA, `${stem}.js`), dataFile(topic));
   write(path.join(DATA, `lesson-${topic.id.replace('.', '-')}-renderer-config.js`), rendererConfig(topic));
   write(path.join(UNIT, `${stem}.html`), lessonShell(topic));
   write(path.join(UNIT, `first-and-10-topic-${topic.id.replace('.', '-')}-${topic.slug}.html`), first10Page(topic));

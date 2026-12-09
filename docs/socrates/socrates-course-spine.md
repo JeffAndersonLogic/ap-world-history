@@ -862,15 +862,15 @@ Strong answer checklist: Explain how two ideologies each helped empire happen, w
 - KC-5.2.I.D (Governance): Europeans established settler colonies in some parts of their empires. Illustrative examples: New Zealand.
 - KC-5.2.II.B (Governance): The United States, Russia, and Japan expanded their land holdings by conquering and settling neighboring territories.
 
-**Expected evidence terms.** King Leopold II and the Belgian Congo, British and French rule in West Africa, Japanese expansion into East Asia, Russian and United States continental expansion.
+**Expected evidence terms.** company, Dutch East India Company, British East India Company, Royal Niger Company, government, direct control, proclamation, 1858, 1799, Leopold, Congo, Congo Free State, annex, 1908, Belgium, Berlin Conference, rules, diplomacy, treaty, war, warfare, conquest, French West Africa, Asante, Japan, Taiwan, 1895, United States, Philippines, 1898, Spain, Portugal, settler colony, settlers, New Zealand, Waitangi, Māori, Maori, Algeria, Russia, Central Asia, Tashkent, Hokkaido, Ainu, Louisiana, Mexico, neighboring, land empire, compare, comparison, alike, similar, both, different, difference, whereas, while, unlike, because, king, India, West Africa, officials, moved in.
 
-**AP skill focus.** Comparison and causation practice.
+**AP skill focus.** Contextualization practice.
 
-**Checkpoint 1 prompt.** Explain how King Leopold II and the Belgian Congo and British and French rule in West Africa illustrate the learning objective.
-Strong answer checklist: Answer the objective Use specific evidence Explain the relationship
+**Checkpoint 1 prompt.** Answer in three steps. (1) Name ONE colony that passed from a company or a king to a government. Say who held power before, who held it after, and about when. (2) Explain how European states used diplomacy AND war to expand in Africa, with one example of each. (3) Give one specific example of EACH of these, and say in a sentence what happened: a new power taking land in Asia or the Pacific; a settler colony; a state growing by conquering and settling the land next to it.
+Strong answer checklist: Name a colony that passed from a company or king to a government. Give one example each of diplomacy and war in Africa. Give an example of a new power in Asia or the Pacific. Give an example of a settler colony and of growing next door.
 
-**Checkpoint 2 prompt.** Develop an argument in response to: Compare processes by which state power shifted in various parts of the world from 1750 to 1900.
-Strong answer checklist: Defensible thesis Two explained examples Meaningful qualification
+**Checkpoint 2 prompt.** Compare two processes by which state power shifted in various parts of the world from 1750 to 1900. (1) Choose TWO of the five roads, and give a specific example of each. (2) Explain one way the two processes were alike. (3) Explain one way they were different: who held power before, how power changed hands, or who moved in. (4) Explain why they were different.
+Strong answer checklist: Choose two roads with a specific example of each. Explain one way they were alike. Explain one way they were different. Explain why they were different.
 
 ## 6.3 Indigenous Responses to State Expansion
 

@@ -1224,19 +1224,37 @@ module.exports = [
 
   // ── Unit 6 ──────────────────────────────────────────────────────────────────
   {
+    // Rebuilt in the 2026-12-08 build of 6.2 (docs/TOPIC-6-2-STORY-DRAFT.md):
+    // one example of each of the five roads, the CED's own examples first.
+    // The old title ran to 1914 and showed Japan in Korea (1910); both gone.
     id: 'topic-6-2',
     code: 'Topic 6.2',
-    title: 'State Expansion, c. 1850-1914',
-    subtitle: 'Topic 6.2 \u00b7 Where empires and settler states expanded',
+    title: 'Five Roads to Empire, 1750 to 1900',
+    subtitle: 'Topic 6.2 \u00b7 State Expansion',
     highlights: [
-      { zone: 'centralAfrica', label: 'PARTITION OF AFRICA', tone: 'sand', legend: 'Africa partitioned after Berlin, 1884-85' },
-      { zone: 'southAsia', label: 'BRITISH RAJ', tone: 'bronze', legend: 'Crown rule in India after 1858' },
-      { zone: 'seAsia', label: 'SOUTHEAST ASIA', tone: 'sage', legend: 'French Indochina, Dutch Indies, British Burma' },
-      { zone: 'japan', label: 'JAPANESE EMPIRE', tone: 'plum', legend: 'Japanese expansion into Taiwan and Korea' },
-      { zone: 'unitedStates', label: 'US WESTWARD', tone: 'gold', legend: 'US continental expansion and the Pacific' },
-      { zone: 'russia', label: 'RUSSIAN EASTWARD', tone: 'slate', legend: 'Russian expansion across Siberia and Central Asia' }
+      { zone: 'southAsia', label: 'INDIA', labelSide: 'left', tone: 'bronze', legend: 'Road 1 · India: government replaces company, 1858' },
+      { zone: 'indonesia', label: 'DUTCH EAST INDIES', tone: 'sage', legend: 'Road 1 · Dutch East Indies: state replaces company, 1799' },
+      { zone: 'centralAfrica', label: 'CONGO', tone: 'plum', legend: 'Road 1 · Congo: a king\u2019s state, 1885; Belgium\u2019s, 1908' },
+      { zone: 'westAfrica', label: 'WEST AFRICA', tone: 'sand', legend: 'Road 3 · West Africa: French and British treaties and wars' },
+      { zone: 'newZealand', label: 'NEW ZEALAND', labelSide: 'left', tone: 'gold', legend: 'Road 4 · New Zealand: British settler colony after 1840' },
+      { zone: 'centralAsia', label: 'CENTRAL ASIA', tone: 'slate', legend: 'Road 5 · Central Asia: Russia conquers neighbors, 1865 to 1876' }
     ],
-    note: 'BeHistorical instructional map. State expansion after 1850 was global, not only European and not only in Africa; coastlines are simplified for classroom projection.'
+    points: [
+      { at: [13.4, 52.52], label: 'Berlin', note: 'conference, 1884 to 1885', side: 'left' },
+      { at: [121.0, 23.7], label: 'Taiwan', note: 'to Japan, 1895' },
+      { at: [121.0, 14.6], label: 'Philippines', note: 'to the United States, 1898', side: 'right' },
+      { at: [142.5, 43.2], label: 'Hokkaido', note: 'Japanese settlers from 1869' },
+      { at: [-110, 37], label: 'American West', note: 'U.S. expansion, 1803 to 1848' }
+    ],
+    legend: [
+      { kind: 'area', tone: 'bronze', text: 'Road 1 · India: government replaces company, 1858' },
+      { kind: 'area', tone: 'sage', text: 'Road 1 · Dutch East Indies: state replaces company, 1799' },
+      { kind: 'area', tone: 'plum', text: 'Road 1 · Congo: a king\u2019s state, 1885; Belgium\u2019s, 1908' },
+      { kind: 'area', tone: 'sand', text: 'Road 3 · West Africa: French and British treaties and wars' },
+      { kind: 'area', tone: 'gold', text: 'Road 4 · New Zealand: British settler colony after 1840' },
+      { kind: 'area', tone: 'slate', text: 'Road 5 · Central Asia: Russia conquers neighbors, 1865 to 1876' }
+    ],
+    note: 'Dots mark places named in this topic (Road 2: Taiwan, the Philippines; Road 5: Hokkaido, the American West). Shaded regions mark places, not borders, and are approximate.'
   },
 
   // ── Unit 7 ──────────────────────────────────────────────────────────────────

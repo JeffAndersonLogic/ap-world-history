@@ -13,88 +13,144 @@
 
 module.exports = {
   "6.2": {
-    "deck": "How states between 1750 and 1900 turned influence into rule, replacing chartered companies with direct control, carving up Africa through warfare and diplomacy, planting settler colonies, and expanding across neighboring lands, and why the same expansion took such different forms.",
+    "titleHtml": "Five Roads <em>to Empire</em>",
+    "supportHeadings": {
+      "before": "The Story to Hold Onto",
+      "target": "Question for Today"
+    },
+    "padQuestionNumbers": true,
+    "checkBadge": "Check Your Thinking",
+    "checkTitle": "Three Questions, Supported Answers Only",
+    "deck": "A map of 1900 shows where empires ended up, not how they got there. States took and held land by five different roads. Every road ended in the same place: one state ruling land that other people had ruled.",
     "skillTags": [
       "Comparison",
-      "Causation"
+      "Contextualization"
     ],
     "support": {
-      "beforeYouRead": "As you read, track two things at once. (1) The different <strong>methods</strong> states used to expand, chartered companies, treaties, warfare, settlement, and administrative takeover. (2) The different <strong>geographies</strong> those methods produced, overseas colonies in Asia and Africa versus contiguous expansion across neighboring land. For every case, ask which combination of force, migration, law, and diplomacy shifted sovereignty, and from whom.",
-      "readingTarget": "By the end you should be able to compare the processes by which state power shifted around the world from 1750 to 1900; use specific evidence, the British Raj, the Dutch East Indies, King Leopold's Congo, British and French West Africa, and the continental expansion of the United States, Russia, and Japan, to support a claim; and connect these developments to the GOV thematic focus on how states form, expand, and maintain power."
+      "beforeYouRead": "<strong>Different roads, one destination.</strong> As you read, draw five boxes on notebook paper, one for each road. In each box, answer three questions about the example: <strong>Who held power before? How did it change hands? Who moved in?</strong>",
+      "readingTarget": "How did state power shift between 1750 and 1900, and how were the ways different?"
     },
     "vocab": [
-      "British East India Company",
-      "Sepoy Rebellion",
-      "British Raj",
-      "Dutch East India Company",
-      "Spanish-American War",
-      "Berlin Conference",
-      "King Leopold II",
+      "State Expansion",
+      "Joint-Stock Company",
+      "Direct Control",
+      "Proclamation",
       "Congo Free State",
-      "Maxim Gun",
+      "Annex",
+      "Berlin Conference",
+      "Effective Occupation",
       "Settler Colony",
-      "Manifest Destiny",
-      "Treaty of Guadalupe Hidalgo",
-      "Turkestan",
-      "Meiji Restoration"
+      "Treaty of Waitangi",
+      "Land Empire"
     ],
     "sections": [
       {
-        "label": "Comparison, KC-5.2.I.A / KC-5.2.I.B",
-        "heading": "From Company to Crown: The Turn to Direct Rule",
+        "label": "The Question",
+        "heading": "A Map Shows Where, Not How",
         "paragraphs": [
-          "A map can show where an empire's borders fell in 1900, but it cannot show the process that produced them. Between 1750 and 1900, expansion often began not with a government at all but with a <em>chartered company</em>, a private corporation granted a trade monopoly and quasi-governmental powers by its home state. These companies raised armies, signed treaties, minted coins, and collected taxes across vast territories, blurring the line between business and state. The CED's central claim for this era is that <strong>states strengthened existing colonies and established direct control over territories previously held by non-state entities.</strong> The great shift of the nineteenth century came when governments decided that commercial influence exercised through such intermediaries was no longer enough, that they wanted formal, unambiguous sovereignty, administered directly from the metropole and defended by the national army.",
-          "The clearest example is India. For a century the <span class=\"kt\">British East India Company</span> governed millions of South Asians, fielding a private army larger than most European states could muster and ruling through Indian soldiers, or sepoys, in its pay. That arrangement collapsed in 1857, when sepoys and civilians rose in the <span class=\"kt\">Sepoy Rebellion</span>, also called the Indian Rebellion or the Great Uprising, a revolt sparked by grievances over rifle cartridges, taxation, and the erosion of local rulers' authority. The uprising was crushed after brutal fighting, but it convinced London that a profit-driven company could not be trusted to rule a subcontinent. Through the Government of India Act of 1858, the Crown dissolved the Company's authority and imposed the <span class=\"kt\">British Raj</span>: direct rule administered by a viceroy answering to Parliament. A commercial monopoly had become a formal colony of the British state.",
-          "The same pattern repeated elsewhere. The <span class=\"kt\">Dutch East India Company</span>, once the wealthiest corporation on earth, sank under debt and corruption and was dissolved in 1799; the Dutch state absorbed its holdings and, over the following decades, built them into the tightly governed Dutch East Indies, today's Indonesia, extracting wealth through a forced-cultivation system. In Southeast Asia, France converted decades of missionary and merchant activity into the colony of French Indochina, ruling Vietnam, Cambodia, and Laos directly from a colonial bureaucracy. In each case a non-state or semi-private entity gave way to a national government that wanted <em>sovereignty on paper</em>, not merely commercial dominance. Direct rule promised order, reliable tax revenue, and national prestige that overstretched companies could no longer guarantee.",
-          "At the same time, a widening cast of powers <strong>acquired territories in Asia and the Pacific while older Spanish and Portuguese influence declined.</strong> In 1898 the United States defeated Spain in the <span class=\"kt\">Spanish-American War</span> and seized the Philippines, Guam, and Puerto Rico, announcing itself as a Pacific empire and stripping Spain of its last major colonies; that same year Washington annexed the independent kingdom of Hawaii. Newly industrialized Japan took Taiwan from a weakened China in 1895 under the Treaty of Shimonoseki, its first overseas colony. The Iberian empires that had opened the age of overseas colonization three centuries earlier were now the ones being pushed aside, their claims absorbed by younger, hungrier states eager to prove their standing among the great powers."
+          "Topic 6.1 ended with a question: those were the reasons people gave for empire, so how did states actually take and hold the land? Look at a map of the world in 1900 and you can see the answer as colors. Most of Africa, all of India, the islands of Indonesia and the Philippines are painted the color of some other country. <span class=\"kt\">State expansion</span>, a state taking control of more land and more people, had happened almost everywhere.",
+          "But a map shows <em>where</em> power ended up, not <em>how</em> it got there. It got there by different roads. This reading follows five of them. To compare them, ask the same three questions of every example: <strong>Who held power before? How did it change hands? Who moved in?</strong>"
         ],
         "callout": {
-          "label": "AP Skill, Comparison",
-          "html": "The CED says states <strong>\"established direct control over territories previously held by non-state entities.\"</strong> On the exam, the phrase <em>non-state entity</em> almost always points to a chartered company such as the British or Dutch East India Company. A strong comparison names the mechanism of transfer, a rebellion in India, bankruptcy in the Dutch case, rather than simply asserting that rule \"became direct.\" Explain how sovereignty moved, and to whom."
+          "label": "AP Thinking, Comparison",
+          "html": "The College Board asks you to <strong>compare processes</strong>: the ways power shifted, not a list of empires. A comparison needs two things: one way two processes were <em>alike</em>, and one way they were <em>different</em>. The three questions give you the differences. Keep reading for what all five roads shared."
         }
       },
       {
-        "label": "Causation, KC-5.2.I.C / KC-5.2.I.D",
-        "heading": "Carving the Continent: The Scramble for Africa",
+        "label": "Road 1",
+        "heading": "From Company to Government",
         "paragraphs": [
-          "Nowhere was expansion faster or more deliberate than in Africa. In 1870 Europeans controlled little more than coastal footholds and trading posts; by 1900 nearly the entire continent had been partitioned among a handful of European powers. The CED states that <strong>European states used warfare and diplomacy to establish empires in Africa</strong>, and both tools were on display at the <span class=\"kt\">Berlin Conference</span> of 1884–1885, convened by Otto von Bismarck, where European diplomats drew borders across a continent most of them had never seen and no African ruler was invited to attend. The conference endorsed the principle of \"effective occupation\": a claim was valid only if backed by real administrative and military presence. Diplomacy set the rules of the game; conquest supplied the occupation those rules demanded.",
-          "The Congo shows how naked the process could be. <span class=\"kt\">King Leopold II</span> of Belgium claimed a personal domain roughly the size of Western Europe not through his government but as a private venture, cloaked in the language of humanitarianism, free trade, and the suppression of slavery. His <span class=\"kt\">Congo Free State</span> became a regime of forced rubber collection so brutal, hostage-taking, severed hands, and the deaths of millions, that a global campaign led by reformers and journalists forced the Belgian parliament to annex the territory in 1908, converting Leopold's personal fiefdom into a formal state colony. The Congo is the era in miniature: <em>diplomacy created the claim, violence enforced it, and a legal transfer of sovereignty did not, by itself, end the coercion on the ground.</em>",
-          "In West Africa, warfare did the primary work. France pushed inland from the Senegal coast, subduing the Tukulor empire and Samori Ture's Wassoulou state after years of resistance, and welding its conquests into the sprawling federation of French West Africa. Britain fought a series of wars against the Asante kingdom in present-day Ghana and imposed control over Nigeria through a mix of treaties and force. European technological advantages, quinine against malaria, repeating rifles, and the <span class=\"kt\">Maxim gun</span>, the first true machine gun, made these campaigns lopsided. At the Battle of Omdurman in 1898, British forces killed thousands of Sudanese Mahdist fighters while suffering only a few hundred casualties of their own. Superior firepower turned diplomacy's paper claims into administrative reality on the ground.",
-          "Not every colony was governed at arm's length. In some regions Europeans planted <span class=\"kt\">settler colonies</span>, territories where large numbers of migrants from the metropole came to live permanently, seizing land and displacing indigenous populations rather than merely governing them. France settled Algeria with hundreds of thousands of European colonists; British and Dutch-descended settlers competed for South Africa's mineral wealth and farmland; newcomers claimed the highlands of Kenya and the farmland of Southern Rhodesia. Settler colonies produced the sharpest conflicts over land and the most durable racial hierarchies, because the migrants intended not to administer a distant possession but to <em>make it their own home.</em> This distinction, administrative rule versus permanent settlement, is essential when comparing empires, and it helps explain why some colonies decolonized far more violently than others."
+          "In Unit 4 you met the <span class=\"kt\">joint-stock company</span>: a business owned by many investors, like the Dutch East India Company. Its government let it trade, raise soldiers, make treaties and rule land. By 1750 some of these companies governed millions of people. The first road to more state power was simple: <strong>a government took over a colony that a company, or a king, had held.</strong> The border did not change. The ruler did. Historians call that <span class=\"kt\">direct control</span>: the state itself, not a business, now governed.",
+          "The Dutch East India Company went bankrupt. When its charter ran out on 31 December 1799, the Dutch government took over its lands and its debts, and over the 1800s it pushed its rule across the islands that are now Indonesia. In India, the British East India Company ruled much of the land with its own army. After a great rebellion in 1857 (Topic 6.3 tells that side), Parliament ended company rule in 1858. On 1 November 1858 a <span class=\"kt\">proclamation</span>, a formal public announcement, from Queen Victoria was read in cities across India. It said she had \"resolved ... to take upon Ourselves the Government of the territories in India, heretofore administered in trust for Us by the Honourable East India Company.\" In 1900 Britain did the same in West Africa, taking over the lands the Royal Niger Company had run since 1886.",
+          "The strangest case was the Congo. At the Berlin Conference of 1884 to 1885, the European powers accepted a claim by King Leopold II of Belgium to a huge territory in Central Africa. It became the <span class=\"kt\">Congo Free State</span>, and it was not Belgium's. It was <strong>Leopold's own state</strong>. His agents forced people to collect wild rubber, with beatings, hostage-taking and killing. Many people died; historians still argue about how many. Reports from missionaries, and in 1904 from a British consul named Roger Casement, shamed Belgium into acting. In 1908 the Belgian parliament voted to <span class=\"kt\">annex</span> the Congo, to take it over and make it part of Belgium's empire. That was just after 1900, the end of this unit, but it finished a story that began at Berlin."
         ],
         "callout": {
-          "label": "AP Skill, Causation",
-          "html": "The CED pairs <strong>\"warfare and diplomacy\"</strong> as the twin methods of empire in Africa. A top answer treats them as linked causes, not a list: the Berlin Conference (diplomacy) set rules requiring \"effective occupation,\" which drove the wars of conquest (warfare) that followed. Explain the causal link between the two, how the diplomatic framework generated the military scramble, rather than describing each in isolation."
+          "label": "AP Thinking, Comparison",
+          "html": "<strong>Same land, new ruler.</strong> In all four cases, power moved from a company or a king to a government. Notice what a takeover did <em>not</em> do: in the Congo, forced labor went on for years under Belgian rule too."
         }
       },
       {
-        "label": "Comparison, KC-5.2.II.B",
-        "heading": "Growing by Land: The Continental Empires of the US, Russia, and Japan",
+        "label": "Road 2",
+        "heading": "New Flags over Asia and the Pacific",
         "paragraphs": [
-          "Empire did not always mean crossing an ocean. The CED notes that <strong>the United States, Russia, and Japan expanded into neighboring territories</strong>, building contiguous land empires by absorbing the regions on their own borders. This expansion looked less like the sudden scramble for Africa and more like a slow tide, advancing overland through settlement, purchase, treaty, and war. Because the new lands touched the existing state, contemporaries often described the growth as \"natural\" or domestic rather than imperial. Yet the effect on the peoples already living there, dispossession, forced assimilation, and the loss of self-rule, was much the same as in any overseas colony. Setting overseas colonization beside this overland growth is one of the sharpest analytical moves this topic invites.",
-          "The United States doubled and redoubled its territory across the nineteenth century, driven by the ideology of <span class=\"kt\">Manifest Destiny</span>, the belief that the nation was fated, even divinely appointed, to span the continent from the Atlantic to the Pacific. The 1803 Louisiana Purchase bought out a French claim to the interior; the 1846–1848 war with Mexico ended in the <span class=\"kt\">Treaty of Guadalupe Hidalgo</span> and the seizure of California and the Southwest. Behind these acquisitions came transcontinental railroads, waves of homesteaders, and the systematic removal of Native American nations onto reservations through treaties routinely broken and wars repeatedly waged. What looked on a map like natural growth was in fact the conquest and displacement of dozens of sovereign indigenous peoples who had governed the land for centuries.",
-          "Russia expanded across two frontiers at once in the same era. To the east it consolidated its long push through Siberia to the Pacific coast; to the south it conquered the Muslim khanates of Central Asia, capturing Tashkent and Samarkand and absorbing the region Russians called <span class=\"kt\">Turkestan</span>, while pressing into the Caucasus against Chechen and other resistance. Because this growth was overland and contiguous, it produced a single sprawling land empire rather than scattered overseas colonies, but it rested on the same foundation of military conquest and settler migration. Russian peasants, cossacks, and administrators followed the army into newly annexed lands, imposing direct imperial control over Muslim and nomadic peoples who had long governed themselves.",
-          "Japan is the striking case, because it expanded as an <em>Asian</em> power adopting European methods. After the <span class=\"kt\">Meiji Restoration</span> rebuilt the state along industrial lines, Japan absorbed its own borderlands, colonizing the northern island of Hokkaido and displacing the indigenous Ainu, and annexing the Ryukyu Islands. Victory in the 1894–1895 war with China brought Taiwan and growing dominance over Korea, which Japan would formally annex in 1910. Taken together, the American, Russian, and Japanese cases prove the topic's core lesson: <em>state power shifted through many different processes</em>, company to Crown, warfare and diplomacy, settlement, and contiguous conquest, but everywhere the result was centralized states expanding over lands and peoples that had once ruled themselves. That is the GOV theme in motion."
+          "In the 1500s, Spain and Portugal had led the first ocean empires. By the 1800s they were fading, and newer industrial powers were moving into Asia and the Pacific. Britain took Burma. France took Vietnam, Cambodia and Laos. Germany took part of New Guinea in 1884.",
+          "Two of the new powers were not European. <strong>Japan</strong>, which had industrialized quickly after 1868 (Topic 5.6), beat Qing China in a war in 1894 and 1895. In the peace treaty, signed at Shimonoseki, China gave Japan the island of <strong>Taiwan</strong>. The <strong>United States</strong> beat Spain in 1898. In the treaty signed in Paris that December, Spain gave the United States the Philippines and Guam in the Pacific, and Puerto Rico in the Caribbean, and the United States paid Spain twenty million dollars. The same year the United States annexed Hawai'i, whose queen had been overthrown five years earlier.",
+          "In 1899 Spain sold most of its last Pacific islands to Germany. Spain's Pacific empire was gone, and Portugal kept only small footholds in Asia, such as Goa, Macau and part of Timor. Here, power often changed hands <strong>by a treaty at the end of a war</strong>, signed by two governments. The people who lived on the islands did not sign."
         ],
         "callout": {
-          "label": "AP Skill, Comparison",
-          "html": "The learning objective asks you to <strong>compare processes by which state power shifted</strong> across the world. The best comparison sets continental expansion beside overseas empire: the United States, Russia, and Japan grew overland by settlement and annexation, while Britain and France built scattered colonies across the seas. Argue both the similarity, sovereignty stripped from indigenous peoples, and the difference in method. Naming that shared outcome is what turns a description into a comparison."
+          "label": "AP Thinking, Contextualization",
+          "html": "<strong>Put one event inside a bigger story.</strong> Japan taking Taiwan in 1895 makes more sense inside Topic 5.6: a country that had industrialized quickly now had the ships, the army and the wish to be treated as a great power. Context should <em>explain</em> the event, not just come before it. You will practice this move in the Skill Builder."
+        }
+      },
+      {
+        "label": "Road 3",
+        "heading": "Africa: War and Diplomacy",
+        "paragraphs": [
+          "In 1870, apart from French Algeria and the British and Boer lands in the south, European states held mostly trading posts on Africa's coasts. By 1914 only two African states, Ethiopia and Liberia, were still independent. Two tools did it, and they worked together.",
+          "<strong>Diplomacy</strong> came first. From November 1884 to February 1885, at the <span class=\"kt\">Berlin Conference</span>, fourteen states agreed on rules for claiming African land, and no African state was invited. One rule was <span class=\"kt\">effective occupation</span>: a power that took new land on the coast had to tell the other powers and actually control it. <strong>The conference did not draw Africa's borders.</strong> Most were drawn later, in dozens of treaties between European powers, and in treaties that European agents pressed on African rulers, who often did not understand them as giving away their land.",
+          "<strong>Warfare</strong> did the rest. France sent armies inland from Senegal for years and joined its conquests into French West Africa, beginning in 1895. One West African leader, Samory Touré, fought France until he was captured in 1898 (Topic 6.3 tells his side). Britain fought the Asante kingdom more than once and took over the Royal Niger Company's lands. Industrial tools from Unit 5, such as steamships, the medicine quinine against malaria, and rifles that fired faster, made many of these wars short and one-sided."
+        ],
+        "callout": {
+          "label": "AP Thinking, Comparison",
+          "html": "<strong>A myth to drop:</strong> \"The Berlin Conference divided Africa.\" It set the <em>rules</em> for claiming land. The claims became borders later, through treaties and through conquest. Diplomacy and war were two tools on one road."
+        }
+      },
+      {
+        "label": "Road 4",
+        "heading": "Settlers Who Came to Stay",
+        "paragraphs": [
+          "In British India around 1900, the top civil service had about a thousand British men. With Indian clerks and an army of mostly Indian soldiers, they ruled almost 300 million people, and most British people in India expected to go home one day. A <span class=\"kt\">settler colony</span> was different. Large numbers of people from the ruling country moved in, took land and made it their home.",
+          "New Zealand is the College Board's example. On 6 February 1840, British officials and Māori chiefs signed the <span class=\"kt\">Treaty of Waitangi</span>. The English text says the chiefs gave the Queen \"all the rights and powers of Sovereignty.\" But most chiefs signed a text in the Māori language, and it used a word closer to \"governorship,\" and promised the chiefs full authority over their lands. Then settlers came. By 1858 settlers outnumbered Māori. Wars over land followed, from 1845 to 1872, and after 1863 the government took large areas of land from Māori it called rebels.",
+          "France did something similar in Algeria after 1830. In a settler colony, the newcomers did not come only to govern. They came for the land itself."
+        ],
+        "callout": {
+          "label": "AP Thinking, Comparison",
+          "html": "Ask the third question, <strong>who moved in?</strong>, and India and New Zealand split apart. In India, a thin layer of officials governed. In New Zealand, settlers took the land and became the majority."
+        }
+      },
+      {
+        "label": "Road 5",
+        "heading": "Growing Next Door",
+        "paragraphs": [
+          "Some states did not cross an ocean at all. <strong>The United States, Russia and Japan grew by conquering and settling the land next to them.</strong> A state that grows this way, across land that touches its own, builds a <span class=\"kt\">land empire</span>.",
+          "The United States bought the Louisiana territory from France in 1803. After the Indian Removal Act of 1830, Native nations were forced west of the Mississippi River. In a war that ended in 1848, the United States took California and the Southwest from Mexico, and settlers and railroads followed. <strong>Russia</strong> pushed south into Central Asia. It took Tashkent in 1865 and Samarkand in 1868, swallowed the khanate of Kokand in 1876, and made the rulers of Bukhara and Khiva answer to Russia. <strong>Japan</strong> made the northern island of Ezo part of Japan in 1869, renamed it Hokkaido, and sent settlers onto the land of the Ainu people. In 1879 it ended the Ryukyu kingdom and made it Okinawa Prefecture.",
+          "Because the land touched the country, people at home often called this growth, not empire. For the people who already lived there, the conquest and the settlers looked much the same as in any colony."
+        ],
+        "callout": {
+          "label": "AP Thinking, Comparison",
+          "html": "<strong>Another myth to drop:</strong> \"Imperialism was Europeans sailing to Africa.\" Japan and the United States took lands across the ocean, and the United States, Russia and Japan also conquered and settled their neighbors."
+        }
+      },
+      {
+        "label": "Compare",
+        "heading": "Different Roads, One Destination",
+        "paragraphs": [
+          "Now ask the three questions of every road. <strong>Who held power before?</strong> A company or a king; Spain; African states and peoples; Māori chiefs; Native nations, khanates and kingdoms next door. <strong>How did it change hands?</strong> By a law or a proclamation, by a treaty after a war, by a sale, by conquest. <strong>Who moved in?</strong> In most colonies, officials and soldiers. In New Zealand, Algeria, the American West and Hokkaido, settlers by the thousands.",
+          "So the roads were different. But <strong>every road ended in the same place: one state ruling land that other people had ruled.</strong> And one place could travel more than one road. The Congo went from a conference table in Berlin, to a king's private state, to a government's colony.",
+          "Every one of those maps was drawn over people who were already there. In Topic 6.3: what did they do?"
+        ],
+        "callout": {
+          "label": "AP Thinking, Comparison",
+          "html": "A strong comparison says <strong>how two processes were alike, how they were different, and why</strong>. Example: \"Britain in India and Britain in New Zealand both ended with British rule, but in India a few officials governed while in New Zealand settlers took the land, because...\""
         }
       }
     ],
-    "takeaway": "Topic 6.2 is one comparison in three acts. First, influence became rule: chartered companies like the British and Dutch East India Companies gave way to direct state control, the British Raj, the Dutch East Indies, while the United States and Japan seized Asian and Pacific lands as Iberian power faded. Second, Europeans carved up Africa, using the diplomacy of the Berlin Conference and the firepower of the Maxim gun, and planting settler colonies from Algeria to South Africa. Third, the United States, Russia, and Japan expanded overland into neighboring territories. Different processes, one outcome: centralized states swallowing self-governing peoples. That is Governance from 1750 to 1900.",
+    "takeaway": "Between 1750 and 1900, states took and held land by five roads. Governments took over colonies that companies or a king had held (the Dutch East India Company's lands, 1799; India, 1858; the Congo, 1908). New powers, including Japan and the United States, took lands in Asia and the Pacific as Spain and Portugal faded (Taiwan, 1895; the Philippines, 1898). Europeans divided Africa with diplomacy (the Berlin Conference set rules, not borders) and war. Settlers moved in to stay (New Zealand after the Treaty of Waitangi, 1840). And the United States, Russia and Japan conquered and settled their neighbors. Different roads, one destination: a state ruling land that other people had ruled.",
     "questions": [
       {
-        "skill": "Evidence Usage",
-        "text": "Choose ONE case in which a state took direct control over territory previously governed by a chartered company or other non-state entity, such as British India or the Dutch East Indies. Describe the specific process of transfer, and explain what your example reveals about why governments came to prefer direct rule over company rule."
+        "skill": "Comparison",
+        "text": "Using Road 1, explain how power changed hands in ONE of these cases: the Dutch East India Company's lands, India in 1858, or the Congo. Who held power before, and who held it after? Then name one thing that stayed the same.",
+        "placeholder": "Before, ___ held power. After ___, the ___ government did. One thing that stayed the same was..."
       },
       {
-        "skill": "Causation",
-        "text": "Explain how warfare and diplomacy worked together to produce European empires in Africa between 1750 and 1900. Why did the diplomatic agreements of the Berlin Conference help cause the military conquests that followed?"
+        "skill": "Comparison",
+        "text": "Using Roads 3 and 4, explain how war and diplomacy worked together in Africa. Then explain how a settler colony such as New Zealand was different from a colony like India.",
+        "placeholder": "Diplomacy... Then war... A settler colony was different because..."
       },
       {
-        "skill": "Argumentation",
-        "text": "Make a defensible claim comparing continental expansion (the United States, Russia, or Japan) with overseas colonization (in Africa, Asia, or the Pacific). Identify one important similarity AND one important difference, then explain which mattered more for the peoples whose sovereignty was lost."
+        "skill": "Comparison",
+        "text": "Choose TWO of the five roads. Explain one way they were alike and one way they were different, and use a specific example from each road.",
+        "placeholder": "Road ___ and Road ___ were alike because both... They were different because... For example..."
       }
     ]
   },

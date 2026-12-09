@@ -33,7 +33,7 @@ Topic 2.7 remains a comparison capstone and intentionally has no separate simula
 | Topic | Scenario | Theme-alignment reason | Verdict |
 |---|---|---|---|
 | 6.1 | `the-madagascar-vote.html` | Replaced 2026-12-08 in the 6.1 build. Students cast a vote on the July 1885 Madagascar credits after Ferry's speech, so the decision itself is the mechanism the learning objective names: ideologies contributing to imperialism by persuading people at home. | PASS |
-| 6.2 | `the-flag-over-the-congo.html` | The dilemma compares personal rule, company power, direct state administration, and international oversight. | PASS |
+| 6.2 | `the-congo-annexation-vote.html` | Replaced 2026-12-08 in the 6.2 build. Students cast a vote in the Belgian Chamber, August 1908, on taking the Congo from Leopold II, the CED's own example of KC-5.2.I.A (a colony held by a non-state ruler taken over by a state); the reflection asks which road the Congo traveled in 1885 and in 1908, the comparison learning objective B asks for. The date falls just after the period, and the page says so. | PASS |
 | 6.3 | `the-golden-stool-council.html` | Asante sovereignty, sacred legitimacy, coalition, and armed resistance bind the decisions to anticolonial state building. | PASS |
 | 6.4 | `the-rubber-quota.html` | Rubber ecology, export specialization, subsistence labor, and concession power make the commodity economy unavoidable. | PASS |
 | 6.5 | `the-customs-house-loan.html` | Foreign credit, customs guarantees, infrastructure ownership, and tariff sovereignty enact economic imperialism without annexation. | PASS |

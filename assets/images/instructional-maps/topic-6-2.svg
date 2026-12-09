@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="map-title map-desc">
-  <title id="map-title">State Expansion, c. 1850-1914</title>
-  <desc id="map-desc">Topic 6.2 instructional map for AP World History: State Expansion, c. 1850-1914. Topic 6.2 · Where empires and settler states expanded</desc>
+  <title id="map-title">Five Roads to Empire, 1750 to 1900</title>
+  <desc id="map-desc">Topic 6.2 instructional map for AP World History: Five Roads to Empire, 1750 to 1900. Topic 6.2 · State Expansion</desc>
   <defs>
     <linearGradient id="paper" x1="0" x2="1" y1="0" y2="1">
       <stop offset="0" stop-color="#FFFDF7"/><stop offset="1" stop-color="#F1E7D5"/>
@@ -67,46 +67,62 @@
   </g>
 
   <g id="highlights">
-    <ellipse cx="888.9" cy="500.0" rx="57.8" ry="44.4" fill="#D2B48C" fill-opacity="0.5" stroke="#8E7A55" stroke-width="4"/>
     <ellipse cx="1146.7" cy="377.8" rx="53.3" ry="55.6" fill="#C08552" fill-opacity="0.5" stroke="#8C5A2B" stroke-width="4"/>
-    <ellipse cx="1266.7" cy="455.6" rx="57.8" ry="55.6" fill="#B6C2A2" fill-opacity="0.5" stroke="#5E6B4C" stroke-width="4"/>
-    <ellipse cx="1417.8" cy="288.9" rx="26.7" ry="33.3" fill="#B49AA8" fill-opacity="0.5" stroke="#6B4A5A" stroke-width="4"/>
-    <ellipse cx="364.4" cy="283.3" rx="97.8" ry="44.4" fill="#C9A46A" fill-opacity="0.5" stroke="#6B3E1F" stroke-width="4"/>
-    <ellipse cx="1075.6" cy="166.7" rx="142.2" ry="55.6" fill="#9FB0AE" fill-opacity="0.5" stroke="#4E6260" stroke-width="4"/>
+    <ellipse cx="1288.9" cy="516.7" rx="71.1" ry="38.9" fill="#B6C2A2" fill-opacity="0.5" stroke="#5E6B4C" stroke-width="4"/>
+    <ellipse cx="888.9" cy="500.0" rx="57.8" ry="44.4" fill="#B49AA8" fill-opacity="0.5" stroke="#6B4A5A" stroke-width="4"/>
+    <ellipse cx="782.2" cy="433.3" rx="66.7" ry="38.9" fill="#D2B48C" fill-opacity="0.5" stroke="#8E7A55" stroke-width="4"/>
+    <ellipse cx="1564.4" cy="727.8" rx="22.2" ry="27.8" fill="#C9A46A" fill-opacity="0.5" stroke="#6B3E1F" stroke-width="4"/>
+    <ellipse cx="1097.8" cy="255.6" rx="66.7" ry="44.4" fill="#9FB0AE" fill-opacity="0.5" stroke="#4E6260" stroke-width="4"/>
   </g>
   <g id="flows">
     
   </g>
   <g id="region-labels">
-    <text class="region halo" x="888.9" y="570.4" text-anchor="middle" fill="#1A1C1D"><tspan x="888.9" dy="0">PARTITION OF</tspan><tspan x="888.9" dy="25">AFRICA</tspan></text>
-    <text class="region halo" x="1146.7" y="459.3" text-anchor="middle" fill="#1A1C1D"><tspan x="1146.7" dy="0">BRITISH RAJ</tspan></text>
-    <text class="region halo" x="1266.7" y="537.1" text-anchor="middle" fill="#1A1C1D"><tspan x="1266.7" dy="0">SOUTHEAST ASIA</tspan></text>
-    <text class="region halo" x="1417.8" y="348.2" text-anchor="middle" fill="#1A1C1D"><tspan x="1417.8" dy="0">JAPANESE EMPIRE</tspan></text>
-    <text class="region halo" x="364.4" y="353.8" text-anchor="middle" fill="#1A1C1D"><tspan x="364.4" dy="0">US WESTWARD</tspan></text>
-    <text class="region halo" x="1075.6" y="248.2" text-anchor="middle" fill="#1A1C1D"><tspan x="1075.6" dy="0">RUSSIAN EASTWARD</tspan></text>
+    <text class="region halo" x="1075.3" y="384.8" text-anchor="end" fill="#1A1C1D"><tspan x="1075.3" dy="0">INDIA</tspan></text>
+    <text class="region halo" x="1288.9" y="581.6" text-anchor="middle" fill="#1A1C1D"><tspan x="1288.9" dy="0">DUTCH EAST</tspan><tspan x="1288.9" dy="25">INDIES</tspan></text>
+    <text class="region halo" x="888.9" y="570.4" text-anchor="middle" fill="#1A1C1D"><tspan x="888.9" dy="0">CONGO</tspan></text>
+    <text class="region halo" x="782.2" y="498.2" text-anchor="middle" fill="#1A1C1D"><tspan x="782.2" dy="0">WEST AFRICA</tspan></text>
+    <text class="region halo" x="1524.2" y="734.8" text-anchor="end" fill="#1A1C1D"><tspan x="1524.2" dy="0">NEW ZEALAND</tspan></text>
+    <text class="region halo" x="1097.8" y="326.0" text-anchor="middle" fill="#1A1C1D"><tspan x="1097.8" dy="0">CENTRAL ASIA</tspan></text>
   </g>
   <g id="places">
-    
+    <circle class="city" cx="859.6" cy="208.2" r="10"/>
+    <text class="place halo" x="839.6" y="204.2" text-anchor="end">Berlin</text>
+    <text class="placenote halo" x="839.6" y="226.2" text-anchor="end">conference, 1884 to 1885</text>
+    <circle class="city" cx="1337.8" cy="368.3" r="10"/>
+    <text class="place halo" x="1357.8" y="364.3" text-anchor="start">Taiwan</text>
+    <text class="placenote halo" x="1357.8" y="386.3" text-anchor="start">to Japan, 1895</text>
+    <line class="leader" x1="1337.8" y1="418.9" x2="1337.8" y2="446.9"/>
+    <circle class="city" cx="1337.8" cy="418.9" r="10"/>
+    <text class="place halo" x="1285.8" y="462.9" text-anchor="start">Philippines</text>
+    <text class="placenote halo" x="1285.8" y="484.9" text-anchor="start">to the United States, 1898</text>
+    <line class="leader" x1="1433.3" y1="260.0" x2="1433.3" y2="234.0"/>
+    <circle class="city" cx="1433.3" cy="260.0" r="10"/>
+    <text class="place halo" x="1273.3" y="208.0" text-anchor="start">Hokkaido</text>
+    <text class="placenote halo" x="1273.3" y="230.0" text-anchor="start">Japanese settlers from 1869</text>
+    <circle class="city" cx="311.1" cy="294.4" r="10"/>
+    <text class="place halo" x="331.1" y="290.4" text-anchor="start">American West</text>
+    <text class="placenote halo" x="331.1" y="312.4" text-anchor="start">U.S. expansion, 1803 to 1848</text>
   </g>
 
   <g id="titleband">
     <rect x="0" y="0" width="1600" height="118" fill="url(#paper)" opacity=".93"/>
     <rect x="0" y="118" width="1600" height="5" fill="#C9A46A"/>
-    <text class="title" x="46" y="62">State Expansion, c. 1850-1914</text>
-    <text class="subtitle" x="48" y="97">Topic 6.2 · Where empires and settler states expanded</text>
+    <text class="title" x="46" y="62">Five Roads to Empire, 1750 to 1900</text>
+    <text class="subtitle" x="48" y="97">Topic 6.2 · State Expansion</text>
   </g>
 
   <g id="legend" transform="translate(46,688)">
     <rect x="0" y="0" width="640" height="244" rx="14" fill="url(#paper)" stroke="#3E4447" stroke-width="2" opacity=".97"/>
     <text class="small" x="18" y="28" font-weight="700">Map Key</text>
-      <rect x="18" y="38" width="40" height="23" rx="4" fill="#D2B48C" fill-opacity=".6" stroke="#8E7A55" stroke-width="3"/><text class="small" x="74" y="56">Africa partitioned after Berlin, 1884-85</text>
-      <rect x="18" y="71" width="40" height="23" rx="4" fill="#C08552" fill-opacity=".6" stroke="#8C5A2B" stroke-width="3"/><text class="small" x="74" y="89">Crown rule in India after 1858</text>
-      <rect x="18" y="104" width="40" height="23" rx="4" fill="#B6C2A2" fill-opacity=".6" stroke="#5E6B4C" stroke-width="3"/><text class="small" x="74" y="122">French Indochina, Dutch Indies, British Burma</text>
-      <rect x="18" y="137" width="40" height="23" rx="4" fill="#B49AA8" fill-opacity=".6" stroke="#6B4A5A" stroke-width="3"/><text class="small" x="74" y="155">Japanese expansion into Taiwan and Korea</text>
-      <rect x="18" y="170" width="40" height="23" rx="4" fill="#C9A46A" fill-opacity=".6" stroke="#6B3E1F" stroke-width="3"/><text class="small" x="74" y="188">US continental expansion and the Pacific</text>
-      <rect x="18" y="203" width="40" height="23" rx="4" fill="#9FB0AE" fill-opacity=".6" stroke="#4E6260" stroke-width="3"/><text class="small" x="74" y="221">Russian expansion across Siberia and Central Asia</text>
+      <rect x="18" y="38" width="40" height="23" rx="4" fill="#C08552" fill-opacity=".6" stroke="#8C5A2B" stroke-width="3"/><text class="small" x="74" y="56">Road 1 · India: government replaces company, 1858</text>
+      <rect x="18" y="71" width="40" height="23" rx="4" fill="#B6C2A2" fill-opacity=".6" stroke="#5E6B4C" stroke-width="3"/><text class="small" x="74" y="89">Road 1 · Dutch East Indies: state replaces company, 1799</text>
+      <rect x="18" y="104" width="40" height="23" rx="4" fill="#B49AA8" fill-opacity=".6" stroke="#6B4A5A" stroke-width="3"/><text class="small" x="74" y="122">Road 1 · Congo: a king’s state, 1885; Belgium’s, 1908</text>
+      <rect x="18" y="137" width="40" height="23" rx="4" fill="#D2B48C" fill-opacity=".6" stroke="#8E7A55" stroke-width="3"/><text class="small" x="74" y="155">Road 3 · West Africa: French and British treaties and wars</text>
+      <rect x="18" y="170" width="40" height="23" rx="4" fill="#C9A46A" fill-opacity=".6" stroke="#6B3E1F" stroke-width="3"/><text class="small" x="74" y="188">Road 4 · New Zealand: British settler colony after 1840</text>
+      <rect x="18" y="203" width="40" height="23" rx="4" fill="#9FB0AE" fill-opacity=".6" stroke="#4E6260" stroke-width="3"/><text class="small" x="74" y="221">Road 5 · Central Asia: Russia conquers neighbors, 1865 to 1876</text>
   </g>
 
   <rect x="0" y="948" width="1600" height="52" fill="url(#paper)" opacity=".93"/>
-  <text class="tiny" x="46" y="980">BeHistorical instructional map. State expansion after 1850 was global, not only European and not only in Africa; coastlines are simplified for classroom projection.</text>
+  <text class="tiny" x="46" y="980">Dots mark places named in this topic (Road 2: Taiwan, the Philippines; Road 5: Hokkaido, the American West). Shaded regions mark places, not borders, and are approximate.</text>
 </svg>

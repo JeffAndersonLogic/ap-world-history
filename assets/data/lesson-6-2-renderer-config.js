@@ -3,115 +3,77 @@
   if (!lesson) return;
   lesson.meta.canvasSubmissionNote = 'Organize your thinking here, submit your final work in Canvas.';
   lesson.meta.feedbackToolUrl = 'https://student.magicschool.ai/s/login?joinCode=czwb9Q';
-  lesson.collegeBoardKeyConcepts = [
-    {
-      "code": "Unit 6: Learning Objective B",
-      "theme": "Learning Objective",
-      "text": "Compare processes by which state power shifted in various parts of the world from 1750 to 1900.",
-      "illustrativeExamples": []
-    },
-    {
-      "code": "KC-5.2.I.A",
-      "theme": "Governance",
-      "text": "Some states with existing colonies strengthened their control over those colonies and in some cases assumed direct control over colonies previously held by non-state entities.",
-      "illustrativeExamples": [
-        "Shift from the private ownership of the Congo by King Leopold II to the Belgium government",
-        "Shift from the Dutch East India Company to Dutch government control in Indonesia and Southeast Asia"
-      ]
-    },
-    {
-      "code": "KC-5.2.I.B",
-      "theme": "Governance",
-      "text": "European states as well as the United States and Japan acquired territories throughout Asia and the Pacific, while Spanish and Portuguese influence declined.",
-      "illustrativeExamples": []
-    },
-    {
-      "code": "KC-5.2.I.C",
-      "theme": "Governance",
-      "text": "Many European states used both warfare and diplomacy to expand their empires in Africa.",
-      "illustrativeExamples": [
-        "Britain in West Africa",
-        "Belgium in the Congo",
-        "French in West Africa"
-      ]
-    },
-    {
-      "code": "KC-5.2.I.D",
-      "theme": "Governance",
-      "text": "Europeans established settler colonies in some parts of their empires.",
-      "illustrativeExamples": [
-        "New Zealand"
-      ]
-    },
-    {
-      "code": "KC-5.2.II.B",
-      "theme": "Governance",
-      "text": "The United States, Russia, and Japan expanded their land holdings by conquering and settling neighboring territories.",
-      "illustrativeExamples": []
-    }
-  ];
+  lesson.beInTheRoom = {
+    url: '../beintheroom/unit-6/the-congo-annexation-vote.html',
+    desc: 'Since 1885 the Congo Free State has belonged to King Leopold II himself, not to Belgium. Reports of forced labor and killing to collect rubber have shamed the country. In August 1908 the Belgian Chamber of Representatives votes on a treaty to take the Congo from the king and make it a Belgian colony. You are a member of the Chamber, and you must decide how to vote. Nobody from the Congo sits in the Chamber.'
+  };
+  lesson.classPresentation = {
+    "title": "Class Slides: Five Roads to Empire",
+    "desc": "Five ways states took and held land between 1750 and 1900 (taking over from a company or a king, new powers in Asia and the Pacific, war and diplomacy in Africa, settler colonies, and growing next door), compared with three questions.",
+    "url": "presentation-topic-6-2-student.html"
+  };
   lesson.evidenceLab = {
     "title": "Evidence Lab: Build and Test a Claim",
     "task": "Choose at least two evidence cards. Decide which historical claim each card is most useful for, name one precise detail from each rather than summarizing it, explain the inference that carries the detail to the claim, and identify one limitation or missing piece of evidence. The caption identifies the object; it does not supply your conclusion.",
-    "prompt": "Make a claim about how states expanded their power after 1750. Use at least two cards from different mechanisms, and explain what each mechanism required that the others did not."
+    "prompt": "Make a claim comparing two processes by which state power shifted between 1750 and 1900. Use at least two cards from different roads. For each card, say who held power before and how it changed hands. Then explain one way the two processes were alike and one way they were different."
   };
   lesson.images = [
     {
-      "title": "The Berlin Conference, 1884 to 1885",
+      "title": "The Berlin Conference, 1884",
       "url": "../assets/images/commons/kongokonferenz-e96b3e.jpg",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kongokonferenz.jpg",
-      "caption": "Contemporary depiction of the conference at which European powers agreed rules for claiming African territory.",
-      "prompt": "NOTICE that this is a negotiation between claimants. INFER what kind of expansion begins in a conference room rather than on a battlefield. What does the image not show about how the claims were enforced?"
+      "caption": "An engraving of the Berlin Conference by the German artist Adalbert von Roessler, 1884. The delegates' names are printed under the picture. Fourteen states sent representatives; no African state was invited.",
+      "prompt": "NOTICE what hangs on the wall and who sits at the table. INFER what this picture shows about who made decisions about Africa in 1884. What can a picture of the conference not tell you about how the claims became borders?"
     },
     {
-      "title": "State expansion after 1750",
-      "url": "../assets/images/instructional-maps/topic-6-2.svg",
-      "sourceUrl": "../assets/images/instructional-maps/topic-6-2.svg",
-      "caption": "BeHistorical reference map. Secondary geographic reconstruction of the expansions this topic studies.",
-      "prompt": "NOTICE which expansions are contiguous with the expanding state and which are overseas. INFER what difference that makes to how a territory is governed. What does the map not show about local collaboration or resistance?"
-    },
-    {
-      "title": "The British Raj replaces company rule",
-      "label": "Administrative record · India, 1858",
+      "title": "The rules for claiming the coast",
+      "label": "Treaty · General Act of the Berlin Conference, 26 February 1885, Articles 34 and 35",
       "sourceText": [
-        "After the 1857 rebellion, rule transferred from the",
-        "East India Company to the Crown.",
-        "A company empire became a directly governed one."
+        "Art. 34: “Any Power which henceforth takes possession of a tract of land on the coasts of the African Continent outside of its present possessions ... shall accompany the respective act with a notification thereof, addressed to the other Signatory Powers of the present Act ...”",
+        "Art. 35: “The Signatory Powers of the present Act recognize the obligation to insure the establishment of authority in the regions occupied by them on the coasts of the African Continent sufficient to protect existing rights ...”"
       ],
-      "caption": "A change of ruler without a change of ruled: the same territory, administered by a state instead of a corporation.",
-      "prompt": "What does this transfer suggest about the limits of governing through a company? Which other card shows a power making the opposite choice?"
+      "caption": "Two of the rules the powers agreed at Berlin. They apply to new claims on the coast.",
+      "prompt": "Who must a power tell when it takes new land, and who is not on that list? What does Article 35 say a power must do to keep a claim? Which tool, diplomacy or war, does this document show, and which tool would a power need to obey Article 35?"
     },
     {
-      "title": "The Congo Free State",
-      "label": "Sovereignty record · 1885 to 1908",
+      "title": "A new ruler for India",
+      "label": "Proclamation · Queen Victoria, read across India, 1 November 1858",
       "sourceText": [
-        "Leopold II held the Congo as a personal domain,",
-        "not as a Belgian colony.",
-        "Belgium annexed it as a formal colony in 1908."
+        "“... We have resolved ... to take upon Ourselves the Government of the territories in India, heretofore administered in trust for Us by the Honourable East India Company ...”",
+        "“We hereby announce to the Native Princes of India that all treaties and engagements made with them by or under the authority of the Honourable East India Company are by Us accepted, and will be scrupulously maintained.”"
       ],
-      "caption": "Territory held by a monarch in a private capacity, and then taken over by his own country after reports of atrocity.",
-      "prompt": "What does private ownership of a territory change about accountability? Note the 1908 date: what does the annexation itself tell you?"
+      "caption": "Issued in the Queen's name after Parliament ended the East India Company's rule in India in 1858.",
+      "prompt": "Who ruled India before, and who rules it now? What does the second sentence keep the same? Which road to empire does this document show?"
     },
     {
-      "title": "Japan takes Taiwan",
-      "label": "Treaty record · Treaty of Shimonoseki, 1895",
+      "title": "The Treaty of Waitangi",
+      "label": "Treaty · British Crown and Māori chiefs, Waitangi, New Zealand, 6 February 1840 (English text)",
       "sourceText": [
-        "Qing China ceded Taiwan after defeat in war.",
-        "Japan joined the ranks of overseas imperial powers."
+        "Art. 1: the chiefs “cede to Her Majesty the Queen of England absolutely and without reservation all the rights and powers of Sovereignty” over their territories.",
+        "Art. 2: the Queen “confirms and guarantees to the Chiefs and Tribes of New Zealand ... the full exclusive and undisturbed possession of their Lands”."
       ],
-      "caption": "An Asian state acquiring an overseas colony from another Asian state, by treaty after a war.",
-      "prompt": "How does this card complicate a claim that imperialism was European? What would you need to show that Japanese rule worked like, or unlike, European rule?"
+      "caption": "The English text. Most chiefs signed a text in the Māori language, which used a word closer to \"governorship\" and promised the chiefs full authority over their lands. Settlers outnumbered Māori by 1858.",
+      "prompt": "What does Article 1 give the Queen, and what does Article 2 promise the chiefs? Read the caption: why might the two texts lead to conflict once settlers wanted land? How is this road different from the one the India card shows?"
     },
     {
-      "title": "The United States annexes Hawai‘i",
-      "label": "Legal and political record · 1893 and 1898",
+      "title": "Taiwan changes hands",
+      "label": "Treaty · Treaty of Shimonoseki, Japan and Qing China, 17 April 1895, Article 2",
       "sourceText": [
-        "The Hawaiian monarchy was overthrown in 1893",
-        "by settlers and business interests with U.S. support.",
-        "The United States formally annexed the islands in 1898."
+        "“China cedes to Japan in perpetuity and full sovereignty the following territories, together with all fortifications, arsenals, and public property thereon: ...”",
+        "“(b) The island of Formosa, together with all the islands appertaining or belonging to said island of Formosa.”"
       ],
-      "caption": "Five years between the overthrow and the annexation, which is itself part of the evidence.",
-      "prompt": "What does the gap between 1893 and 1898 suggest about how this expansion was justified at home? Compare the mechanism here with the treaty in the Taiwan card."
+      "caption": "The peace treaty that ended the war between Japan and Qing China, 1894 to 1895. Formosa is Taiwan.",
+      "prompt": "Who gives up the island, and who gets it? How did power change hands here: by a law, by a treaty after a war, or by settlement? What does this card show about who could build an empire by 1895?"
+    },
+    {
+      "title": "The Philippines changes hands",
+      "label": "Treaty · Treaty of Paris, the United States and Spain, 10 December 1898, Article III",
+      "sourceText": [
+        "“Spain cedes to the United States the archipelago known as the Philippine Islands ...”",
+        "“The United States will pay to Spain the sum of twenty million dollars ($20,000,000) within three months after the exchange of the ratifications of the present treaty.”"
+      ],
+      "caption": "The peace treaty that ended the Spanish-American War of 1898.",
+      "prompt": "Who gives up the islands, who gets them, and what is paid? Compare this card with the Taiwan card: what is alike about how power changed hands? Whose names are missing from both treaties?"
     }
   ];
 })();
