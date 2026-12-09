@@ -129,10 +129,10 @@ const MODULE07_EVIDENCE = {
   // Hawai'i caption (which handed students the inference) are gone, and the
   // map moved to the Map module, where it belongs.
   '6.2': {
-    prompt: 'Make a claim comparing two processes by which state power shifted between 1750 and 1900. Use at least two cards from different roads. For each card, say who held power before and how it changed hands. Then explain one way the two processes were alike and one way they were different.',
+    prompt: 'Make a claim comparing two processes by which state power shifted between 1750 and 1900. Use at least two cards from different roads. For each card, say who held power before and how it changed hands. Then explain one way the two processes were alike and one way they were different, and name one thing your cards cannot tell you.',
     cards: [
       picture('Kongokonferenz.jpg', 'The Berlin Conference, 1884',
-        'An engraving of the Berlin Conference by the German artist Adalbert von Roessler, 1884. The delegates\' names are printed under the picture. Fourteen states sent representatives; no African state was invited.',
+        'An engraving of the Berlin Conference by the German artist Adalbert von Roessler, 1884. The delegates\' names are printed under the picture.',
         'NOTICE what hangs on the wall and who sits at the table. INFER what this picture shows about who made decisions about Africa in 1884. What can a picture of the conference not tell you about how the claims became borders?'),
       { title: 'The rules for claiming the coast',
         label: 'Treaty · General Act of the Berlin Conference, 26 February 1885, Articles 34 and 35',
@@ -154,7 +154,7 @@ const MODULE07_EVIDENCE = {
         label: 'Treaty · British Crown and Māori chiefs, Waitangi, New Zealand, 6 February 1840 (English text)',
         sourceText: [
           'Art. 1: the chiefs “cede to Her Majesty the Queen of England absolutely and without reservation all the rights and powers of Sovereignty” over their territories.',
-          'Art. 2: the Queen “confirms and guarantees to the Chiefs and Tribes of New Zealand ... the full exclusive and undisturbed possession of their Lands”.'
+          'Art. 2: the Queen “confirms and guarantees to the Chiefs and Tribes of New Zealand ... the full exclusive and undisturbed possession of their Lands ...”'
         ],
         caption: 'The English text. Most chiefs signed a text in the Māori language, which used a word closer to "governorship" and promised the chiefs full authority over their lands. Settlers outnumbered Māori by 1858.',
         prompt: 'What does Article 1 give the Queen, and what does Article 2 promise the chiefs? Read the caption: why might the two texts lead to conflict once settlers wanted land? How is this road different from the one the India card shows?' },
@@ -173,7 +173,7 @@ const MODULE07_EVIDENCE = {
           '“The United States will pay to Spain the sum of twenty million dollars ($20,000,000) within three months after the exchange of the ratifications of the present treaty.”'
         ],
         caption: 'The peace treaty that ended the Spanish-American War of 1898.',
-        prompt: 'Who gives up the islands, who gets them, and what is paid? Compare this card with the Taiwan card: what is alike about how power changed hands? Whose names are missing from both treaties?' }
+        prompt: 'Who gives up the islands, who gets them, and what is paid? Compare this card with the Taiwan card: what is alike about how power changed hands? Who lived on these islands, and is anyone from the islands a party to either treaty?' }
     ]
   },
   '6.3': {
@@ -488,7 +488,7 @@ const topics = [
       dilemma: 'Since 1885 the Congo Free State has belonged to King Leopold II himself, not to Belgium. Reports of forced labor and killing to collect rubber have shamed the country. In August 1908 the Belgian Chamber of Representatives votes on a treaty to take the Congo from the king and make it a Belgian colony. You are a member of the Chamber, and you must decide how to vote. Nobody from the Congo sits in the Chamber.',
       roles: ['A Catholic member from the governing party, who wants Belgium to take control so the abuses can be stopped', 'A Socialist member who distrusts the king and doubts that a Belgian colony will treat Congolese people better', 'A Liberal member from a port city whose merchants trade with the Congo', 'A member from a farming district whose voters fear the cost of running a colony'],
       choices: ['Vote for the treaty: only the Belgian government, answering to parliament, can end the king\'s abuses', 'Vote against the treaty: Belgium should not take on a colony at all', 'Vote for the treaty only if the colony\'s law forbids forced labor and lets parliament inspect it', 'Abstain, and say the Chamber cannot decide without hearing from the Congo'],
-      evidence: ['The powers at the Berlin Conference of 1884 to 1885 accepted Leopold\'s claim to the Congo. From 1885 it was his own state, not a Belgian colony.', 'Leopold\'s agents forced people to collect wild rubber, using beatings, hostage-taking and killing.', 'In 1904 a British consul, Roger Casement, reported on the abuses, and missionaries sent reports and photographs to Europe.', 'A commission Leopold himself appointed confirmed many of the abuses in 1905.', 'Under the treaty, Belgium would pay money to settle Leopold\'s interests in the Congo.', 'Changing who rules a colony does not by itself change how its people are treated.'],
+      evidence: ['The powers at the Berlin Conference of 1884 to 1885 accepted Leopold\'s claim to the Congo. From 1885 it was his own state, not a Belgian colony.', 'Leopold\'s agents forced people to collect wild rubber, using beatings, hostage-taking and killing.', 'In 1904 a British consul, Roger Casement, reported on the abuses, and missionaries sent reports and photographs to Europe.', 'A commission Leopold himself appointed confirmed many of the abuses in 1905.', 'Under the treaty, Belgium would pay money to settle Leopold\'s interests in the Congo.', 'Leopold\'s Congo Free State answered to no parliament. A Belgian colony would answer to the Belgian parliament.'],
       reflection: 'Step out of your role. Which road to empire from Topic 6.2 did the Congo travel in 1908, and how was it different from the road it traveled in 1885? Then explain one thing that changing the ruler could not change by itself.'
     }
   },

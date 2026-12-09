@@ -139,7 +139,7 @@ change hands? Who moved in?**
 
 **I. From company to government.** In Unit 4 you met joint-stock companies like the Dutch East
 India Company, private businesses that their governments let raise armies, make treaties and rule
-territory. By 1750 some of them governed millions of people. The first road to more state power was
+territory. By 1800 the British East India Company governed millions of people in India. The first road to more state power was
 simple: **a government took a colony away from the company, or the king, that held it.** The Dutch
 East India Company went bankrupt; when its charter ran out on 31 December 1799, the Dutch government
 took over its lands and its debts, and over the 1800s it pushed its rule across the islands that are
@@ -191,7 +191,7 @@ CED's example. On 6 February 1840, British officials and Māori chiefs signed th
 Waitangi**. The English text says the chiefs gave the Queen "all the rights and powers of
 Sovereignty"; the Māori text, which most chiefs signed, used a word closer to "governorship," and
 promised the chiefs full authority over their lands. Then settlers came. By 1858 settlers outnumbered
-Māori. Wars over land followed, from 1845 to 1872, and after 1863 the government took large areas of
+Māori. Wars over authority and land were fought from 1845 to 1872, most in the 1860s, and after 1863 the government took large areas of
 land from Māori it called rebels. France did something similar in **Algeria** after 1830. In a
 settler colony, the fight was over the land itself.
 
@@ -204,7 +204,7 @@ taking Tashkent in 1865 and Samarkand in 1868, swallowing the khanate of Kokand 
 the rulers of Bukhara and Khiva answer to Russia.
 **Japan** made the northern island of Ezo part of Japan in 1869, renamed it Hokkaido and sent settlers
 onto the land of the Ainu people, and in 1879 it ended the Ryukyu kingdom and made it Okinawa
-Prefecture. Because the land touched the country, people at home often called this "expansion," not
+Prefecture. Because the land was next door, people at home often called this "expansion," not
 empire. For the people who already lived there, conquest and settlers looked much the same.
 
 **VI. Compare the roads.** Ask the three questions of each road. *Who held power before?* A company
@@ -295,7 +295,7 @@ example and how power changed hands.
 | Road | Example | How power changed hands |
 |---|---|---|
 | Take over | India, 1858; the Congo, 1908 | A law or proclamation: company or king to government |
-| Across the ocean | Taiwan, 1895; the Philippines, 1898 | A treaty after a war; a payment |
+| Asia and Pacific | Taiwan, 1895; the Philippines, 1898 | A treaty after a war; a payment |
 | War and diplomacy | Berlin, 1884 to 1885; French West Africa | Rules agreed in Europe, then conquest |
 | Settlers | New Zealand, 1840 onward | A treaty, then settlers, wars and land taken |
 | Next door | The United States, Russia, Japan | Conquest, purchase and settlement of neighbors' land |

@@ -9666,7 +9666,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "07",
           "module": "Evidence Lab",
           "label": "Module 07, Evidence Lab",
-          "prompt": "Make a claim comparing two processes by which state power shifted between 1750 and 1900. Use at least two cards from different roads. For each card, say who held power before and how it changed hands. Then explain one way the two processes were alike and one way they were different.",
+          "prompt": "Make a claim comparing two processes by which state power shifted between 1750 and 1900. Use at least two cards from different roads. For each card, say who held power before and how it changed hands. Then explain one way the two processes were alike and one way they were different, and name one thing your cards cannot tell you.",
           "skill": "",
           "skills": [],
           "skillRaw": "",
@@ -9728,7 +9728,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "01",
           "module": "Map & Geography Check",
           "label": "Module 01, Map & Geography Check",
-          "prompt": "Look at where India, New Zealand and Central Asia sit compared with the states that took them. Which places did a state reach by crossing an ocean, and which touch the state that took them? How might that difference change who moved in?",
+          "prompt": "Britain took India and New Zealand; Russia took Central Asia. Which of these places were far across the ocean from the state that took them, and which were next door? How might that difference change who moved in?",
           "skill": "",
           "skills": [],
           "skillRaw": "",
@@ -9756,7 +9756,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "05",
           "module": "AP Skill Builder",
           "label": "Module 05, AP Skill Builder",
-          "prompt": "Now do it with the Berlin Conference. From November 1884 to February 1885, the representatives of fourteen states met in Berlin. No African state was invited. They agreed on rules for claiming African land: a power that took new land on the coast had to tell the other powers, and had to actually control it. First, describe the specific thing: who met, where, when, and what they agreed. Second, name ONE bigger story from Unit 5 or Topic 6.1 that the conference is part of: rivalry among the industrial powers after 1871, factories that needed raw materials and new markets, or new tools such as steamships and quinine that let Europeans reach inland Africa. Third, explain how that bigger story helps explain why the powers met and made rules. Fourth, write one sentence with the frame.",
+          "prompt": "Now do it with the Berlin Conference. Between November 1884 and February 1885, fourteen states met in Berlin to agree on rules for claiming African land. First, describe the specific thing in your own words, using the reading: who met, who was not invited, and what rules they agreed. Second, name ONE bigger story from Unit 5 or Topic 6.1 that the conference is part of: rivalry among the industrial powers after 1871, factories that needed raw materials and new markets, or new tools such as steamships and quinine that let Europeans reach inland Africa. Third, explain how that bigger story helps explain why the powers met and made rules. Fourth, write one sentence with the frame.",
           "skill": "Contextualization",
           "skills": [
             "Contextualization"

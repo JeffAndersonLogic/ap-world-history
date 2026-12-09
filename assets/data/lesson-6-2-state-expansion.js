@@ -123,7 +123,7 @@ window.BEHISTORICAL_LESSON = {
       "Find West Africa. France and Britain used treaties and war there (Road 3). Find Berlin, where the rules for claiming African land were agreed.",
       "Find Taiwan and the Philippines. Japan and the United States took them in treaties at the end of wars, in 1895 and 1898 (Road 2).",
       "Find New Zealand, where settlers came to stay (Road 4).",
-      "Find the American West, Central Asia and Hokkaido. Each touches the state that took it (Road 5)."
+      "Find the American West, Central Asia and Hokkaido. Each is next to the state that took it; Hokkaido lies just across a narrow strait from Japan's main island (Road 5)."
     ],
     key: [
       { label: "India", detail: "Road 1: in 1858 the British government took over rule from the British East India Company." },
@@ -137,7 +137,7 @@ window.BEHISTORICAL_LESSON = {
       { label: "Central Asia", detail: "Road 5: Russia took Tashkent (1865) and Samarkand (1868)." },
       { label: "Hokkaido", detail: "Road 5: Japan made Ezo part of Japan in 1869, renamed it Hokkaido and sent settlers." }
     ],
-    prompt: "Look at where India, New Zealand and Central Asia sit compared with the states that took them. Which places did a state reach by crossing an ocean, and which touch the state that took them? How might that difference change who moved in?"
+    prompt: "Britain took India and New Zealand; Russia took Central Asia. Which of these places were far across the ocean from the state that took them, and which were next door? How might that difference change who moved in?"
   },
 
   deepReading: {
@@ -160,14 +160,14 @@ window.BEHISTORICAL_LESSON = {
         title: "Road 1: From Company to Government",
         bullets: [
           "Companies such as the **Dutch East India Company** and the **British East India Company** ruled land with their own soldiers. The first road was **a government taking over** from the company.",
-          "When the Dutch East India Company's charter ran out on 31 December 1799, the **Dutch government** took over its lands and debts, then pushed its rule across what is now Indonesia.",
+          "When the Dutch East India Company's charter ran out on 31 December 1799, the **Dutch government** took over its lands and debts, then pushed its rule across what is now Indonesia: states also **tightened control** of colonies they already held.",
           "After the rebellion of 1857, Parliament ended company rule in India. On 1 November 1858 Queen Victoria's **proclamation** was read across India: the same land, a new ruler. In 1900 Britain took over the Royal Niger Company's lands in West Africa too."
         ],
         image: {
           title: "The Dutch East India Company's warehouse and shipyard, Amsterdam",
           url: "../assets/images/commons/voc-faaae0.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:Voc.jpg",
-          caption: "An engraving by Joseph Mulder of the Dutch East India Company's warehouse and shipyard in Amsterdam, printed in a book about the city in 1726. A company that ruled colonies was still a business."
+          caption: "An engraving by Joseph Mulder of the Dutch East India Company's warehouse and shipyard in Amsterdam, made for Caspar Commelin's history of the city (first published 1693 to 1694, reissued 1726). A company that ruled colonies was still a business."
         }
       },
       {
@@ -175,13 +175,13 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "At the Berlin Conference, 1884 to 1885, the powers accepted King Leopold II's claim to a huge territory in Central Africa. From 1885 the **Congo Free State** was **his own state**, not Belgium's.",
           "His agents forced people to collect wild rubber, with beatings, hostage-taking and killing. Reports from missionaries and from the British consul **Roger Casement** (1904) exposed it.",
-          "In August 1908 the Belgian parliament voted to **annex** the Congo. A new ruler did not by itself end forced labor."
+          "In 1908 the Belgian parliament voted (the Chamber in August, the Senate in September) to **annex** the Congo. Forced labor went on under Belgian rule."
         ],
         image: {
-          title: "The Berlin Conference, 1884",
-          url: "../assets/images/commons/kongokonferenz-e96b3e.jpg",
-          sourceUrl: "https://commons.wikimedia.org/wiki/File:Kongokonferenz.jpg",
-          caption: "An engraving of the Berlin Conference by the German artist Adalbert von Roessler, 1884, with a map of Africa on the wall. The powers there accepted Leopold II's claim to the Congo."
+          title: "",
+          url: "",
+          sourceUrl: "",
+          caption: "BeHistorical topic artwork, not a historical picture. No picture is shown here on purpose."
         }
       },
       {
@@ -206,10 +206,10 @@ window.BEHISTORICAL_LESSON = {
           "Industrial tools from Unit 5, such as steamships, quinine against malaria and faster-firing rifles, made many of these wars short and one-sided. By 1914 only Ethiopia and Liberia were still independent."
         ],
         image: {
-          title: "",
-          url: "",
-          sourceUrl: "",
-          caption: ""
+          title: "The Berlin Conference, 1884",
+          url: "../assets/images/commons/kongokonferenz-e96b3e.jpg",
+          sourceUrl: "https://commons.wikimedia.org/wiki/File:Kongokonferenz.jpg",
+          caption: "An engraving of the Berlin Conference by the German artist Adalbert von Roessler, 1884, with a map of Africa on the wall."
         }
       },
       {
@@ -217,13 +217,13 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "In India around 1900, about a thousand British men in the top civil service ruled almost 300 million people, and most British people there expected to go home.",
           "In a **settler colony**, people from the ruling country moved in, took land and stayed. In New Zealand, British officials and Māori chiefs signed the **Treaty of Waitangi** on 6 February 1840. The English and Māori texts did not say the same thing.",
-          "By 1858 settlers outnumbered Māori. Wars over land followed, from 1845 to 1872, and the government took large areas of Māori land. France settled Algeria after 1830."
+          "By 1858 settlers outnumbered Māori. Wars over authority and land were fought from 1845 to 1872, most in the 1860s, and the government took large areas of Māori land. France settled Algeria after 1830."
         ],
         image: {
           title: "",
           url: "",
           sourceUrl: "",
-          caption: ""
+          caption: "BeHistorical topic artwork, not a historical picture."
         }
       },
       {
@@ -231,13 +231,13 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "The **United States, Russia and Japan** grew by **conquering and settling** the land next to them, building **land empires**.",
           "The United States bought Louisiana (1803), forced Native nations west after the Indian Removal Act (1830), and took California and the Southwest from Mexico (1848). Russia took Tashkent (1865) and Samarkand (1868).",
-          "Japan renamed Ezo as Hokkaido in 1869 and sent settlers onto Ainu land, and made the Ryukyu kingdom Okinawa Prefecture in 1879."
+          "Japan renamed Ezo, just across a narrow strait from its main island, as Hokkaido in 1869 and sent settlers onto Ainu land, and made the Ryukyu kingdom Okinawa Prefecture in 1879."
         ],
         image: {
           title: "The Registan, Samarkand",
           url: "../assets/images/commons/registan-square-samarkand-29049e.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:Registan_square_Samarkand.jpg",
-          caption: "The Registan square in Samarkand, a modern photograph. Its three madrasas were built between the 1400s and the 1600s; Russian troops took the city in 1868."
+          caption: "The Registan square in Samarkand, a modern photograph (Ekrem Canli, CC BY-SA 3.0). Its three madrasas were built between the 1400s and the 1600s; Russian troops took the city in 1868."
         }
       },
       {
@@ -251,7 +251,7 @@ window.BEHISTORICAL_LESSON = {
           title: "",
           url: "",
           sourceUrl: "",
-          caption: ""
+          caption: "BeHistorical topic artwork, not a historical picture."
         }
       }
     ],
@@ -282,7 +282,7 @@ window.BEHISTORICAL_LESSON = {
       { label: "Connect them", text: "Say how the bigger story explains the specific thing. Example: \"Because so many trucks were competing for the best corners, the council set rules for who could claim a spot, so the owners would not fight over them.\"" },
       { label: "Write it in one sentence", text: "Use this frame: \"[Specific thing] happened inside [bigger story]: [how the bigger story explains it].\"" }
     ],
-    prompt: "Now do it with the Berlin Conference. From November 1884 to February 1885, the representatives of fourteen states met in Berlin. No African state was invited. They agreed on rules for claiming African land: a power that took new land on the coast had to tell the other powers, and had to actually control it. First, describe the specific thing: who met, where, when, and what they agreed. Second, name ONE bigger story from Unit 5 or Topic 6.1 that the conference is part of: rivalry among the industrial powers after 1871, factories that needed raw materials and new markets, or new tools such as steamships and quinine that let Europeans reach inland Africa. Third, explain how that bigger story helps explain why the powers met and made rules. Fourth, write one sentence with the frame.",
+    prompt: "Now do it with the Berlin Conference. Between November 1884 and February 1885, fourteen states met in Berlin to agree on rules for claiming African land. First, describe the specific thing in your own words, using the reading: who met, who was not invited, and what rules they agreed. Second, name ONE bigger story from Unit 5 or Topic 6.1 that the conference is part of: rivalry among the industrial powers after 1871, factories that needed raw materials and new markets, or new tools such as steamships and quinine that let Europeans reach inland Africa. Third, explain how that bigger story helps explain why the powers met and made rules. Fourth, write one sentence with the frame.",
     criteria: [
       "I described the specific thing: who met, where, when, and what they agreed.",
       "I named one bigger story the conference is part of, with a detail from Unit 5 or Topic 6.1.",

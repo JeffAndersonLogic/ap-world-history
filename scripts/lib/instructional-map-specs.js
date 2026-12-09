@@ -1235,9 +1235,9 @@ module.exports = [
       { zone: 'southAsia', label: 'INDIA', labelSide: 'left', tone: 'bronze', legend: 'Road 1 · India: government replaces company, 1858' },
       { zone: 'indonesia', label: 'DUTCH EAST INDIES', tone: 'sage', legend: 'Road 1 · Dutch East Indies: state replaces company, 1799' },
       { zone: 'centralAfrica', label: 'CONGO', tone: 'plum', legend: 'Road 1 · Congo: a king\u2019s state, 1885; Belgium\u2019s, 1908' },
-      { zone: 'westAfrica', label: 'WEST AFRICA', tone: 'sand', legend: 'Road 3 · West Africa: French and British treaties and wars' },
+      { zone: 'westAfrica', label: 'WEST AFRICA', labelSide: 'left', tone: 'sand', legend: 'Road 3 · West Africa: French and British treaties and wars' },
       { zone: 'newZealand', label: 'NEW ZEALAND', labelSide: 'left', tone: 'gold', legend: 'Road 4 · New Zealand: British settler colony after 1840' },
-      { zone: 'centralAsia', label: 'CENTRAL ASIA', tone: 'slate', legend: 'Road 5 · Central Asia: Russia conquers neighbors, 1865 to 1876' }
+      { zone: 'centralAsia', label: 'CENTRAL ASIA', labelSide: 'above', tone: 'slate', legend: 'Road 5 · Central Asia: Russia conquers neighbors, 1865 to 1876' }
     ],
     points: [
       { at: [13.4, 52.52], label: 'Berlin', note: 'conference, 1884 to 1885', side: 'left' },

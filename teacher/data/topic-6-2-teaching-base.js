@@ -101,7 +101,8 @@ window.BEHISTORICAL_TEACHING = {
         'Settler colony: people move in, take land, stay',
         'Treaty of Waitangi, 6 February 1840: two texts',
         'Settlers outnumber Māori by 1858',
-        'Wars over land, 1845 to 1872; land taken after 1863',
+        'Wars over authority and land, 1845 to 1872, most in the 1860s',
+        'Land taken after 1863',
         'Algeria after 1830'
       ] },
       { label: 'V', title: 'Growing next door', kc: 'KC-5.2.II.B', points: [
@@ -122,7 +123,7 @@ window.BEHISTORICAL_TEACHING = {
       columns: ['Who held power before', 'How it changed hands', 'Who moved in'],
       rows: [
         { label: 'Take over', cells: ['A company or a king', 'A law or proclamation (India, 1858; the Congo, 1908)', 'Officials'] },
-        { label: 'Across the ocean', cells: ['Spain; Qing China', 'A treaty after a war (Taiwan, 1895; the Philippines, 1898)', 'Officials and soldiers'] },
+        { label: 'Asia and Pacific', cells: ['Spain; Qing China', 'A treaty after a war (Taiwan, 1895; the Philippines, 1898)', 'Officials and soldiers'] },
         { label: 'War and diplomacy', cells: ['African states and peoples', 'Rules agreed in Berlin, then treaties and conquest', 'Officials and soldiers'] },
         { label: 'Settlers', cells: ['Māori chiefs', 'A treaty, then settlers, wars and land taken (New Zealand)', 'Settlers who stayed'] },
         { label: 'Next door', cells: ['Native nations, Mexico, khanates, the Ainu, the Ryukyu kingdom', 'Purchase, conquest, settlement', 'Settlers'] }
@@ -139,7 +140,7 @@ window.BEHISTORICAL_TEACHING = {
       { term: 'Effective occupation', def: 'The Berlin rule that a power had to actually control the coast it claimed.' },
       { term: 'Settler colony', def: 'A colony where people from the ruling country moved in, took land and stayed.' },
       { term: 'Treaty of Waitangi', def: 'The 1840 treaty between the British Crown and Māori chiefs in New Zealand.' },
-      { term: 'Land empire', def: 'An empire built by taking land that touches the state itself.' }
+      { term: 'Land empire', def: 'An empire built by conquering and settling neighboring land.' }
     ],
     watch: [
       { myth: '"The Berlin Conference divided Africa."', fix: 'It set rules for claiming land; later treaties and conquest drew the borders.' },
@@ -352,7 +353,7 @@ window.BEHISTORICAL_TEACHING = {
       kc: 'KC-5.2.I.A', title: 'Same land, new ruler.',
       footer: 'Historians call it **direct control**: the state itself, not a business, now governed.',
       template: {
-        caption: 'Dutch East India Company warehouse and shipyard, Amsterdam (printed 1726)',
+        caption: 'Dutch East India Company warehouse and shipyard, Amsterdam (Mulder, for Commelin, 1693 to 1694)',
         steps: [
           { label: 'Companies', text: 'Companies ruled land with their **own soldiers**.' },
           { label: '1799', text: 'Dutch East India Company\'s charter ends; the **Dutch state** takes its lands.' },
@@ -372,11 +373,12 @@ window.BEHISTORICAL_TEACHING = {
           'Border the same; ruler changed'
         ],
         land: [
-          'Joint-stock companies (Unit 4) were allowed by their governments to trade, raise soldiers, make treaties and rule land. By 1750 some governed millions.',
+          'Joint-stock companies (Unit 4) were allowed by their governments to trade, raise soldiers, make treaties and rule land. By 1800 the British East India Company governed millions of people in India.',
+          'KC-5.2.I.A has two halves: states strengthened their control over colonies they already held, and in some cases took direct control from non-state rulers. The Dutch pushing their rule across Indonesia after 1800 is the first half; the takeovers on this slide and the next are the second.',
           'The Dutch East India Company went bankrupt. Its charter ran out on 31 December 1799 and the Dutch government took over its possessions and debts; over the 1800s the Dutch state pushed its rule across the islands that are now Indonesia. This is one of the CED\'s two examples.',
           'In India, after the rebellion of 1857 (6.3 tells that side), Parliament ended company rule with the Government of India Act (August 1858). On 1 November 1858 Queen Victoria\'s proclamation was read in the principal cities of India: she had "resolved ... to take upon Ourselves the Government of the territories in India, heretofore administered in trust for Us by the Honourable East India Company." It also kept the Company\'s treaties with India\'s princes and confirmed the Company\'s employees in their posts.',
           'On 1 January 1900 the British government took over the lands the Royal Niger Company had run under its charter of 1886.',
-          'The picture is the Dutch East India Company\'s warehouse and shipyard in Amsterdam, engraved by Joseph Mulder; the Rijksmuseum dates its printed copy to 1726. The point: a company that ruled colonies was still a business.'
+          'The picture is the Dutch East India Company\'s warehouse and shipyard in Amsterdam, engraved by Joseph Mulder for Caspar Commelin\'s history of Amsterdam (first published 1693 to 1694, reissued 1726). The point: a company that ruled colonies was still a business.'
         ],
         ask: 'In India in 1858, what changed and what stayed the same?',
         listenFor: 'The ruler changed (company to Crown); the land, the border, the treaties and many of the people working for the government stayed.',
@@ -392,7 +394,7 @@ window.BEHISTORICAL_TEACHING = {
           { label: 'Before', text: 'From 1885, **King Leopold II\'s own state**, not Belgium\'s' },
           { label: 'Rule', text: 'Agents forced people to collect **wild rubber**, with beatings, hostage-taking and killing' },
           { label: 'Exposed', text: 'Missionaries and a British consul, **Roger Casement** (1904), reported the abuses' },
-          { label: 'After', text: 'August 1908: the Belgian parliament votes to **annex** the Congo' }
+          { label: 'After', text: '1908: the Belgian Chamber (August) and Senate (September) vote to **annex** the Congo' }
         ],
         provesLabel: 'What it shows',
         proves: 'A new ruler did not, by itself, end forced labor.'
@@ -424,11 +426,11 @@ window.BEHISTORICAL_TEACHING = {
       kc: 'KC-5.2.I.B', title: 'Old empires faded. New ones moved in.',
       footer: 'Here power often changed hands by a **treaty at the end of a war**. The islanders did not sign.',
       template: {
-        left: { name: 'Fading: Spain and Portugal' },
-        right: { name: 'Rising: industrial powers' },
+        left: { name: 'Giving up land' },
+        right: { name: 'Taking land' },
         rows: [
           { label: 'Asia', left: 'Portugal keeps small footholds: Goa, Macau, part of Timor', right: 'Britain takes Burma; France takes Vietnam, Cambodia and Laos' },
-          { label: 'Taiwan', left: 'Qing China gives up Taiwan, 1895', right: '**Japan** takes its first overseas colony' },
+          { label: 'Taiwan', left: 'Qing China gives up Taiwan, 1895', right: '**Japan** takes Taiwan from China' },
           { label: 'Pacific', left: 'Spain loses the Philippines and Guam, 1898, and sells its last islands, 1899', right: 'The **United States** takes the Philippines and Guam, and annexes Hawai\'i, 1898; Germany takes part of New Guinea, 1884' }
         ]
       },
@@ -464,7 +466,7 @@ window.BEHISTORICAL_TEACHING = {
           { label: 'The event', text: 'In 1895 China gives **Taiwan** to Japan after losing a war.' },
           { label: 'Bigger story', text: 'Japan had **industrialized quickly** after 1868 (Topic 5.6).' },
           { label: 'Connect', text: 'A new industrial power had **ships, an army** and the wish to be treated as a great power.' },
-          { label: 'So', key: true, text: 'Japan joined the **empire builders** with its first overseas colony.' }
+          { label: 'So', key: true, text: 'Japan joined the **empire builders** with a colony taken in war.' }
         ]
       },
       notes: {
@@ -565,7 +567,7 @@ window.BEHISTORICAL_TEACHING = {
         right: { name: 'New Zealand' },
         rows: [
           { label: 'Before', left: 'The East India Company', right: 'Māori chiefs' },
-          { label: 'How', left: 'An act of Parliament, 1858', right: 'The **Treaty of Waitangi**, 1840, then wars, 1845 to 1872' },
+          { label: 'How', left: 'An act of Parliament, 1858', right: 'The **Treaty of Waitangi**, 1840, then settlers and wars, 1845 to 1872' },
           { label: 'Moved in', left: 'About **1,000** top officials for almost 300 million people; most went home', right: '**Settlers** who stayed: more than Māori by 1858' }
         ]
       },
@@ -576,14 +578,14 @@ window.BEHISTORICAL_TEACHING = {
           'India: ~1,000 top officials around 1900',
           'Waitangi, 6 February 1840: two texts',
           'Settlers outnumber Māori by 1858',
-          'Wars 1845 to 1872; land taken after 1863',
+          'Wars 1845 to 1872, most in the 1860s',
           'Algeria after 1830'
         ],
         land: [
           'Around 1900 the Indian Civil Service had about a thousand British men, governing almost 300 million people with Indian clerks and an army of mostly Indian soldiers. Most British people in India expected to go home.',
           'A settler colony was different: large numbers of people from the ruling country moved in, took land and stayed. New Zealand is the CED\'s example.',
           'On 6 February 1840, British officials and Māori chiefs signed the Treaty of Waitangi at Waitangi. The English text says the chiefs "cede to Her Majesty the Queen of England absolutely and without reservation all the rights and powers of Sovereignty." Most chiefs signed the Māori text, which used kāwanatanga, closer to "governorship," and guaranteed the chiefs full authority (tino rangatiratanga) over their lands.',
-          'Settlers outnumbered Māori by 1858. Wars over land followed, from 1845 to 1872, and under the New Zealand Settlements Act of 1863 the government took large areas of land from Māori it called rebels.',
+          'Settlers outnumbered Māori by 1858. Wars over authority and land were fought from 1845 to 1872, most in the 1860s (the first, in the north in 1845, began when Hōne Heke cut down the British flagpole at Kororāreka), and under the New Zealand Settlements Act of 1863 the government took large areas of land from Māori it called rebels.',
           'France invaded Algeria in 1830, and European settlers followed. Students read the Treaty of Waitangi in the Evidence Lab.'
         ],
         ask: 'Which of the three questions makes India and New Zealand look most different?',
@@ -616,11 +618,11 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'The United States bought Louisiana from France in 1803; after the Indian Removal Act of 1830 Native nations were forced west of the Mississippi; and in the war with Mexico that ended in 1848 it took California and the Southwest. Settlers and railroads followed.',
           'Russia pushed into Central Asia: it took Tashkent in 1865 and Samarkand in 1868, absorbed the khanate of Kokand in 1876, and made Bukhara and Khiva protectorates.',
-          'Japan made the island of Ezo part of Japan in 1869, renamed it Hokkaido and sent settlers onto the land of the Ainu people; in 1879 it ended the Ryukyu kingdom and made it Okinawa Prefecture.',
-          'Because the land touched the country, it was often called growth or expansion at home. The CED calls it what it was: conquering and settling neighboring territories.'
+          'Japan made the island of Ezo, just across the narrow Tsugaru Strait from its main island, part of Japan in 1869, renamed it Hokkaido and sent settlers onto the land of the Ainu people; in 1879 it ended the Ryukyu kingdom and made it Okinawa Prefecture.',
+          'Because the land was next door, it was often called growth or expansion at home. The CED calls it what it was: conquering and settling neighboring territories.'
         ],
         ask: 'Why might people at home not call this "empire"?',
-        listenFor: 'Because the land touched the country, so it looked like the country growing rather than ruling a colony.',
+        listenFor: 'Because the land was next door, so it looked like the country growing rather than ruling a colony.',
         avoid: 'Avoid treating this as a footnote. It is one of the five Key Concepts.'
       }
     },
@@ -630,8 +632,8 @@ window.BEHISTORICAL_TEACHING = {
       footer: 'Alike, different, and **why**: that is a comparison.',
       template: {
         frame: '{{Road A}} and {{Road B}} both ended with {{a state ruling land others had ruled}}, but they differed in {{who moved in, or how power changed hands}}, because {{a reason}}.',
-        exampleLabel: 'Filled in',
-        example: '**British India** and **New Zealand** both ended with **British rule over land others had ruled**, but they differed in **who moved in**: a few officials in India, settlers in New Zealand, because **settlers wanted the land itself to live on**.'
+        exampleLabel: 'Filled in, with Unit 4',
+        example: 'From Unit 4: **Spain in the Americas** and **Portugal in the Indian Ocean** both ended with **European rule over land or trade others had controlled**, but they differed in **who moved in**: Spanish settlers by the thousands, a few Portuguese at fortified trading posts, because **Spain conquered great land empires while Portugal mostly sought to control trade**.'
       },
       notes: {
         minutes: 2,
@@ -642,7 +644,7 @@ window.BEHISTORICAL_TEACHING = {
           'Why: a reason, not a repeat'
         ],
         land: [
-          'This is the shape Checkpoint 2 asks for: two roads, one similarity, one difference, and a reason.',
+          'This is the shape Checkpoint 2 asks for: two roads, one similarity, one difference, and a reason. The filled-in example is from Unit 4 on purpose, so the slide models the move without answering Checkpoint 2.',
           'Have two or three students say a different pair aloud before Work Time: the Dutch East India Company and Taiwan; the Congo and New Zealand; Russia in Central Asia and France in West Africa.',
           'The "because" must be a reason, not a restatement. "Because they were different" is not a reason.'
         ],
@@ -658,7 +660,7 @@ window.BEHISTORICAL_TEACHING = {
         columns: [{ name: 'Example' }, { name: 'How power changed hands' }],
         rows: [
           { label: 'Take over', cells: ['India, 1858; the Congo, 1908', 'A law: company or king to government'] },
-          { label: 'Across the ocean', cells: ['Taiwan, 1895; the Philippines, 1898', 'A treaty after a war'] },
+          { label: 'Asia and Pacific', cells: ['Taiwan, 1895; the Philippines, 1898', 'A treaty after a war'] },
           { label: 'War and diplomacy', cells: ['Berlin, 1884 to 1885; French West Africa', 'Rules in Europe, then conquest'] },
           { label: 'Settlers', cells: ['New Zealand, from 1840', 'A treaty, then settlers and wars'] },
           { label: 'Next door', cells: ['The U.S., Russia, Japan', 'Conquest, purchase, settlement'] }
@@ -677,7 +679,7 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'This is the slide the lesson drives toward. Show it, then hide it and have students redraw the five rows from memory, adding who moved in for each.',
           'The rows are the five Key Concepts: KC-5.2.I.A (take over), KC-5.2.I.B (across the ocean), KC-5.2.I.C (war and diplomacy), KC-5.2.I.D (settlers), KC-5.2.II.B (next door). The result row is the similarity; the columns are the differences. That is learning objective B.',
-          'Myths, corrected from these rows. "The Berlin Conference divided Africa": row three says rules in Europe, then conquest; the borders came later. "Imperialism was Europeans in Africa": rows two and five are Japan, the United States and Russia. "Growing next door is not empire": row five is a Key Concept of its own. "A new ruler ended the abuse": the Congo is in row one, and forced labor went on under Belgium.'
+          'Myths, corrected from these rows. "The Berlin Conference divided Africa": row three says rules in Europe, then conquest; the borders came later. "Imperialism was Europeans in Africa": rows two and five include Japan, the United States and Russia. "Growing next door is not empire": row five is a Key Concept of its own. "A new ruler ended the abuse": the Congo is in row one, and forced labor went on under Belgium.'
         ],
         ask: 'Which two rows are most alike, and which two most different?',
         listenFor: 'Rows two and five can both be conquest by treaty or war; rows one and four differ most in who moved in.'

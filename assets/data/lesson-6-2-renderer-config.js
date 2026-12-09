@@ -15,14 +15,14 @@
   lesson.evidenceLab = {
     "title": "Evidence Lab: Build and Test a Claim",
     "task": "Choose at least two evidence cards. Decide which historical claim each card is most useful for, name one precise detail from each rather than summarizing it, explain the inference that carries the detail to the claim, and identify one limitation or missing piece of evidence. The caption identifies the object; it does not supply your conclusion.",
-    "prompt": "Make a claim comparing two processes by which state power shifted between 1750 and 1900. Use at least two cards from different roads. For each card, say who held power before and how it changed hands. Then explain one way the two processes were alike and one way they were different."
+    "prompt": "Make a claim comparing two processes by which state power shifted between 1750 and 1900. Use at least two cards from different roads. For each card, say who held power before and how it changed hands. Then explain one way the two processes were alike and one way they were different, and name one thing your cards cannot tell you."
   };
   lesson.images = [
     {
       "title": "The Berlin Conference, 1884",
       "url": "../assets/images/commons/kongokonferenz-e96b3e.jpg",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kongokonferenz.jpg",
-      "caption": "An engraving of the Berlin Conference by the German artist Adalbert von Roessler, 1884. The delegates' names are printed under the picture. Fourteen states sent representatives; no African state was invited.",
+      "caption": "An engraving of the Berlin Conference by the German artist Adalbert von Roessler, 1884. The delegates' names are printed under the picture.",
       "prompt": "NOTICE what hangs on the wall and who sits at the table. INFER what this picture shows about who made decisions about Africa in 1884. What can a picture of the conference not tell you about how the claims became borders?"
     },
     {
@@ -50,7 +50,7 @@
       "label": "Treaty · British Crown and Māori chiefs, Waitangi, New Zealand, 6 February 1840 (English text)",
       "sourceText": [
         "Art. 1: the chiefs “cede to Her Majesty the Queen of England absolutely and without reservation all the rights and powers of Sovereignty” over their territories.",
-        "Art. 2: the Queen “confirms and guarantees to the Chiefs and Tribes of New Zealand ... the full exclusive and undisturbed possession of their Lands”."
+        "Art. 2: the Queen “confirms and guarantees to the Chiefs and Tribes of New Zealand ... the full exclusive and undisturbed possession of their Lands ...”"
       ],
       "caption": "The English text. Most chiefs signed a text in the Māori language, which used a word closer to \"governorship\" and promised the chiefs full authority over their lands. Settlers outnumbered Māori by 1858.",
       "prompt": "What does Article 1 give the Queen, and what does Article 2 promise the chiefs? Read the caption: why might the two texts lead to conflict once settlers wanted land? How is this road different from the one the India card shows?"
@@ -73,7 +73,7 @@
         "“The United States will pay to Spain the sum of twenty million dollars ($20,000,000) within three months after the exchange of the ratifications of the present treaty.”"
       ],
       "caption": "The peace treaty that ended the Spanish-American War of 1898.",
-      "prompt": "Who gives up the islands, who gets them, and what is paid? Compare this card with the Taiwan card: what is alike about how power changed hands? Whose names are missing from both treaties?"
+      "prompt": "Who gives up the islands, who gets them, and what is paid? Compare this card with the Taiwan card: what is alike about how power changed hands? Who lived on these islands, and is anyone from the islands a party to either treaty?"
     }
   ];
 })();

@@ -81,9 +81,9 @@
     <text class="region halo" x="1075.3" y="384.8" text-anchor="end" fill="#1A1C1D"><tspan x="1075.3" dy="0">INDIA</tspan></text>
     <text class="region halo" x="1288.9" y="581.6" text-anchor="middle" fill="#1A1C1D"><tspan x="1288.9" dy="0">DUTCH EAST</tspan><tspan x="1288.9" dy="25">INDIES</tspan></text>
     <text class="region halo" x="888.9" y="570.4" text-anchor="middle" fill="#1A1C1D"><tspan x="888.9" dy="0">CONGO</tspan></text>
-    <text class="region halo" x="782.2" y="498.2" text-anchor="middle" fill="#1A1C1D"><tspan x="782.2" dy="0">WEST AFRICA</tspan></text>
+    <text class="region halo" x="697.6" y="440.3" text-anchor="end" fill="#1A1C1D"><tspan x="697.6" dy="0">WEST AFRICA</tspan></text>
     <text class="region halo" x="1524.2" y="734.8" text-anchor="end" fill="#1A1C1D"><tspan x="1524.2" dy="0">NEW ZEALAND</tspan></text>
-    <text class="region halo" x="1097.8" y="326.0" text-anchor="middle" fill="#1A1C1D"><tspan x="1097.8" dy="0">CENTRAL ASIA</tspan></text>
+    <text class="region halo" x="1097.8" y="199.1" text-anchor="middle" fill="#1A1C1D"><tspan x="1097.8" dy="0">CENTRAL ASIA</tspan></text>
   </g>
   <g id="places">
     <circle class="city" cx="859.6" cy="208.2" r="10"/>

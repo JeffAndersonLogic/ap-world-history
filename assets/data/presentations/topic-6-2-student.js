@@ -126,7 +126,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "footer": "Historians call it **direct control**: the state itself, not a business, now governed.",
       "kc": "KC-5.2.I.A",
       "template": {
-        "caption": "Dutch East India Company warehouse and shipyard, Amsterdam (printed 1726)",
+        "caption": "Dutch East India Company warehouse and shipyard, Amsterdam (Mulder, for Commelin, 1693 to 1694)",
         "steps": [
           {
             "label": "Companies",
@@ -183,7 +183,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "After",
-            "text": "August 1908: the Belgian parliament votes to **annex** the Congo"
+            "text": "1908: the Belgian Chamber (August) and Senate (September) vote to **annex** the Congo"
           }
         ],
         "provesLabel": "What it shows",
@@ -198,10 +198,10 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kc": "KC-5.2.I.B",
       "template": {
         "left": {
-          "name": "Fading: Spain and Portugal"
+          "name": "Giving up land"
         },
         "right": {
-          "name": "Rising: industrial powers"
+          "name": "Taking land"
         },
         "rows": [
           {
@@ -212,7 +212,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "label": "Taiwan",
             "left": "Qing China gives up Taiwan, 1895",
-            "right": "**Japan** takes its first overseas colony"
+            "right": "**Japan** takes Taiwan from China"
           },
           {
             "label": "Pacific",
@@ -246,7 +246,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "label": "So",
             "key": true,
-            "text": "Japan joined the **empire builders** with its first overseas colony."
+            "text": "Japan joined the **empire builders** with a colony taken in war."
           }
         ],
         "visual": {
@@ -358,7 +358,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "label": "How",
             "left": "An act of Parliament, 1858",
-            "right": "The **Treaty of Waitangi**, 1840, then wars, 1845 to 1872"
+            "right": "The **Treaty of Waitangi**, 1840, then settlers and wars, 1845 to 1872"
           },
           {
             "label": "Moved in",
@@ -415,8 +415,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kc": "Unit 6: Learning Objective B",
       "template": {
         "frame": "{{Road A}} and {{Road B}} both ended with {{a state ruling land others had ruled}}, but they differed in {{who moved in, or how power changed hands}}, because {{a reason}}.",
-        "exampleLabel": "Filled in",
-        "example": "**British India** and **New Zealand** both ended with **British rule over land others had ruled**, but they differed in **who moved in**: a few officials in India, settlers in New Zealand, because **settlers wanted the land itself to live on**."
+        "exampleLabel": "Filled in, with Unit 4",
+        "example": "From Unit 4: **Spain in the Americas** and **Portugal in the Indian Ocean** both ended with **European rule over land or trade others had controlled**, but they differed in **who moved in**: Spanish settlers by the thousands, a few Portuguese at fortified trading posts, because **Spain conquered great land empires while Portugal mostly sought to control trade**."
       }
     },
     {
@@ -441,7 +441,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             ]
           },
           {
-            "label": "Across the ocean",
+            "label": "Asia and Pacific",
             "cells": [
               "Taiwan, 1895; the Philippines, 1898",
               "A treaty after a war"
