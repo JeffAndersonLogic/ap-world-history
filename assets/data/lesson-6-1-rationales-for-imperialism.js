@@ -221,8 +221,9 @@ window.BEHISTORICAL_LESSON = {
     ],
     videos: [
       {
-        title: "Heimler's History: AP World Topic 6.1, Rationales for Imperialism (search)",
-        url: "https://www.youtube.com/results?search_query=Heimler+AP+World+6.1+rationales+for+imperialism",
+        title: "IDEAS that Justified IMPERIALISM [AP World History Review—Unit 6 Topic 1]",
+        url: "https://youtu.be/DrjQ1dir1SI",
+        youtubeId: "DrjQ1dir1SI",
         prompt: "Listen for who each argument was meant to persuade, and for one cause of imperialism that was not an idea."
       }
     ]

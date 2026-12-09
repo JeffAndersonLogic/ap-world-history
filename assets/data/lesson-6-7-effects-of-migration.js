@@ -95,7 +95,14 @@ window.BEHISTORICAL_LESSON = {
   lecture: {
     title: 'Effects of Migration: Power, Process, and Consequence',
     intro: 'Explain how and why new patterns of migration affected society from 1750 to 1900. This lesson connects institutional change to lived experience and asks you to compare processes rather than memorize a list.',
-    videos: [],
+    videos: [
+      {
+        title: 'The EFFECTS of MIGRATION, Explained [AP World History Review—Unit 6 Topic 7]',
+        url: 'https://youtu.be/lB1SOKmlIcA',
+        youtubeId: 'lB1SOKmlIcA',
+        prompt: 'Use this clip to review what migration changed, both in the places migrants went and in the homes they left. As you watch, write down one change back home (such as women taking on work men had done), one change in the new place (such as an ethnic enclave), and one way a receiving country tried to keep migrants out.'
+      }
+    ],
     segments: [
       {
         title: 'The historical mechanism',

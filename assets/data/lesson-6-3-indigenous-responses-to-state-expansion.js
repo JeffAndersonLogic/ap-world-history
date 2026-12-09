@@ -100,7 +100,14 @@ window.BEHISTORICAL_LESSON = {
   lecture: {
     title: 'Indigenous Responses to State Expansion: Power, Process, and Consequence',
     intro: 'Explain how and why internal and external factors influenced state building from 1750 to 1900. This lesson connects institutional change to lived experience and asks you to compare processes rather than memorize a list.',
-    videos: [],
+    videos: [
+      {
+        title: 'How Indigenous People RESISTED Imperial Expansion [AP World History Review—Unit 6 Topic 3]',
+        url: 'https://youtu.be/aokdUTbEWnQ',
+        youtubeId: 'aokdUTbEWnQ',
+        prompt: 'Use this clip to review how people fought back against empires. As you watch, write down two different kinds of resistance, such as an armed rebellion, a rebellion shaped by religious ideas, or a new state built on the edge of an empire. For each one, write one reason it started.'
+      }
+    ],
     segments: [
       {
         title: 'The historical mechanism',

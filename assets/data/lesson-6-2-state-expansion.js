@@ -108,7 +108,14 @@ window.BEHISTORICAL_LESSON = {
   lecture: {
     title: 'State Expansion: Power, Process, and Consequence',
     intro: 'Compare processes by which state power shifted in various parts of the world from 1750 to 1900. This lesson connects institutional change to lived experience and asks you to compare processes rather than memorize a list.',
-    videos: [],
+    videos: [
+      {
+        title: 'How IMPERIAL States EXPANDED, 1750-1900 [AP World History Review—Unit 6 Topic 2]',
+        url: 'https://youtu.be/r06Dub-CmD8',
+        youtubeId: 'r06Dub-CmD8',
+        prompt: 'Use this clip to compare how empires grew between 1750 and 1900. As you watch, write down two different ways a state took control of new land: taking over a colony a company had run, using war and treaties in Africa, sending settlers, or a land empire such as Russia, Japan or the United States conquering its neighbors. Then name one way your two examples were alike and one way they were different.'
+      }
+    ],
     segments: [
       {
         title: 'The historical mechanism',

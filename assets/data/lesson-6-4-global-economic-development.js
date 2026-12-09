@@ -82,7 +82,14 @@ window.BEHISTORICAL_LESSON = {
   lecture: {
     title: 'Global Economic Development: Power, Process, and Consequence',
     intro: 'Explain how environmental factors contributed to the development of the global economy from 1750 to 1900. This lesson connects institutional change to lived experience and asks you to compare processes rather than memorize a list.',
-    videos: [],
+    videos: [
+      {
+        title: 'Global ECONOMIC Changes from 1750-1900 [AP World History Review—Unit 6 Topic 4]',
+        url: 'https://youtu.be/VdZxy_3JH0c',
+        youtubeId: 'VdZxy_3JH0c',
+        prompt: 'Use this clip to review how factories in industrial countries changed what other parts of the world grew and dug up. As you watch, write down one raw material or food crop and the region that produced it for export. Then explain what that region bought with the money it earned.'
+      }
+    ],
     segments: [
       {
         title: 'The historical mechanism',

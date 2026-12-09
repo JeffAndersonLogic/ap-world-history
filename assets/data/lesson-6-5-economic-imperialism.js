@@ -89,7 +89,14 @@ window.BEHISTORICAL_LESSON = {
   lecture: {
     title: 'Economic Imperialism: Power, Process, and Consequence',
     intro: 'Explain how economic factors contributed to the development of the global economy from 1750 to 1900. This lesson connects institutional change to lived experience and asks you to compare processes rather than memorize a list.',
-    videos: [],
+    videos: [
+      {
+        title: 'Economic Imperialism, Explained [AP World History Review—Unit 6 Topic 5]',
+        url: 'https://youtu.be/vQkfpKHOQiw',
+        youtubeId: 'vQkfpKHOQiw',
+        prompt: "Use this clip to review how industrial countries and their companies gained power over other regions' economies, mostly in Asia and Latin America, sometimes without ruling them. As you watch, write down one example, then explain who had the advantage in that trade and why."
+      }
+    ],
     segments: [
       {
         title: 'The historical mechanism',

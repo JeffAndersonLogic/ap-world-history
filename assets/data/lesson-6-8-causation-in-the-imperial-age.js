@@ -93,7 +93,14 @@ window.BEHISTORICAL_LESSON = {
   lecture: {
     title: 'Causation in the Imperial Age: Power, Process, and Consequence',
     intro: 'Explain the relative significance of the effects of imperialism from 1750 to 1900. This lesson connects institutional change to lived experience and asks you to compare processes rather than memorize a list.',
-    videos: [],
+    videos: [
+      {
+        title: 'AP World Live Stream REVIEW—Units 6-9',
+        url: 'https://youtu.be/PhL8TiZPPXk',
+        youtubeId: 'PhL8TiZPPXk',
+        prompt: 'Heimler has no separate video for this topic and no single Unit 6 review, so this is his live review of Units 6 to 9. Use the part on Unit 6, imperialism and migration from 1750 to 1900. As you watch, list three effects of imperialism, then decide which one mattered most and write one piece of evidence for your choice.'
+      }
+    ],
     segments: [
       {
         title: 'The historical mechanism',

@@ -106,7 +106,14 @@ window.BEHISTORICAL_LESSON = {
   lecture: {
     title: 'Causes of Migration: Power, Process, and Consequence',
     intro: 'Explain how environmental and economic factors contributed to varied patterns of migration from 1750 to 1900. This lesson connects institutional change to lived experience and asks you to compare processes rather than memorize a list.',
-    videos: [],
+    videos: [
+      {
+        title: 'CAUSES of MIGRATION from 1750-1900 [AP World History Review—Unit 6 Topic 6]',
+        url: 'https://youtu.be/h8RGCtPvV7g',
+        youtubeId: 'h8RGCtPvV7g',
+        prompt: 'Use this clip to review why so many people moved between 1750 and 1900. As you watch, make two lists: people who chose to move, often to find work, and people who were forced or pushed to move, such as enslaved people, Chinese and Indian indentured servants, or convicts. Add one way steamships and railroads made moving easier.'
+      }
+    ],
     segments: [
       {
         title: 'The historical mechanism',

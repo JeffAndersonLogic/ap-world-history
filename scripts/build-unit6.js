@@ -460,6 +460,56 @@ const DEEP_READINGS = {
   }
 };
 
+// Heimler's History clip for each topic, shown in the lesson's Video Clips section
+// and its Videos button. Each ID was confirmed against YouTube's oEmbed record
+// (channel "Heimler's History") on 2026-12-09, using the newer "AP World History
+// Review" cut where two exist. Heimler has no 6.8 video and no Unit 6 review, so
+// 6.8 carries his live review of Units 6 to 9 and its prompt says so.
+const VIDEOS = {
+  '6.2': [{
+    title: "How IMPERIAL States EXPANDED, 1750-1900 [AP World History Review—Unit 6 Topic 2]",
+    url: 'https://youtu.be/r06Dub-CmD8',
+    youtubeId: 'r06Dub-CmD8',
+    prompt: "Use this clip to compare how empires grew between 1750 and 1900. As you watch, write down two different ways a state took control of new land: taking over a colony a company had run, using war and treaties in Africa, sending settlers, or a land empire such as Russia, Japan or the United States conquering its neighbors. Then name one way your two examples were alike and one way they were different."
+  }],
+  '6.3': [{
+    title: "How Indigenous People RESISTED Imperial Expansion [AP World History Review—Unit 6 Topic 3]",
+    url: 'https://youtu.be/aokdUTbEWnQ',
+    youtubeId: 'aokdUTbEWnQ',
+    prompt: "Use this clip to review how people fought back against empires. As you watch, write down two different kinds of resistance, such as an armed rebellion, a rebellion shaped by religious ideas, or a new state built on the edge of an empire. For each one, write one reason it started."
+  }],
+  '6.4': [{
+    title: "Global ECONOMIC Changes from 1750-1900 [AP World History Review—Unit 6 Topic 4]",
+    url: 'https://youtu.be/VdZxy_3JH0c',
+    youtubeId: 'VdZxy_3JH0c',
+    prompt: "Use this clip to review how factories in industrial countries changed what other parts of the world grew and dug up. As you watch, write down one raw material or food crop and the region that produced it for export. Then explain what that region bought with the money it earned."
+  }],
+  '6.5': [{
+    title: "Economic Imperialism, Explained [AP World History Review—Unit 6 Topic 5]",
+    url: 'https://youtu.be/vQkfpKHOQiw',
+    youtubeId: 'vQkfpKHOQiw',
+    prompt: "Use this clip to review how industrial countries and their companies gained power over other regions' economies, mostly in Asia and Latin America, sometimes without ruling them. As you watch, write down one example, then explain who had the advantage in that trade and why."
+  }],
+  '6.6': [{
+    title: "CAUSES of MIGRATION from 1750-1900 [AP World History Review—Unit 6 Topic 6]",
+    url: 'https://youtu.be/h8RGCtPvV7g',
+    youtubeId: 'h8RGCtPvV7g',
+    prompt: "Use this clip to review why so many people moved between 1750 and 1900. As you watch, make two lists: people who chose to move, often to find work, and people who were forced or pushed to move, such as enslaved people, Chinese and Indian indentured servants, or convicts. Add one way steamships and railroads made moving easier."
+  }],
+  '6.7': [{
+    title: "The EFFECTS of MIGRATION, Explained [AP World History Review—Unit 6 Topic 7]",
+    url: 'https://youtu.be/lB1SOKmlIcA',
+    youtubeId: 'lB1SOKmlIcA',
+    prompt: "Use this clip to review what migration changed, both in the places migrants went and in the homes they left. As you watch, write down one change back home (such as women taking on work men had done), one change in the new place (such as an ethnic enclave), and one way a receiving country tried to keep migrants out."
+  }],
+  '6.8': [{
+    title: "AP World Live Stream REVIEW—Units 6-9",
+    url: 'https://youtu.be/PhL8TiZPPXk',
+    youtubeId: 'PhL8TiZPPXk',
+    prompt: "Heimler has no separate video for this topic and no single Unit 6 review, so this is his live review of Units 6 to 9. Use the part on Unit 6, imperialism and migration from 1750 to 1900. As you watch, list three effects of imperialism, then decide which one mattered most and write one piece of evidence for your choice."
+  }]
+};
+
 const topics = [
   {
     id: '6.2', slug: 'state-expansion', title: 'State Expansion', theme: 'Governance',
@@ -765,7 +815,7 @@ function buildLesson(topic) {
     lecture: {
       title: `${topic.title}: Power, Process, and Consequence`,
       intro: `${topic.lo} This lesson connects institutional change to lived experience and asks you to compare processes rather than memorize a list.`,
-      videos: [],
+      videos: VIDEOS[topic.id] || [],
       segments: [
         { title: 'The historical mechanism', bullets: [
           `**Start with the process:** ${topic.kc[0][1]}`,
