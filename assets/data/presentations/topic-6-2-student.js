@@ -126,7 +126,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "footer": "Historians call it **direct control**: the state itself, not a business, now governed.",
       "kc": "KC-5.2.I.A",
       "template": {
-        "caption": "The Dutch East India Company's warehouse and shipyard, Amsterdam (Joseph Mulder, printed 1726)",
+        "caption": "Dutch East India Company warehouse and shipyard, Amsterdam (printed 1726)",
         "steps": [
           {
             "label": "Companies",

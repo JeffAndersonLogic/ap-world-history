@@ -352,7 +352,7 @@ window.BEHISTORICAL_TEACHING = {
       kc: 'KC-5.2.I.A', title: 'Same land, new ruler.',
       footer: 'Historians call it **direct control**: the state itself, not a business, now governed.',
       template: {
-        caption: 'The Dutch East India Company\'s warehouse and shipyard, Amsterdam (Joseph Mulder, printed 1726)',
+        caption: 'Dutch East India Company warehouse and shipyard, Amsterdam (printed 1726)',
         steps: [
           { label: 'Companies', text: 'Companies ruled land with their **own soldiers**.' },
           { label: '1799', text: 'Dutch East India Company\'s charter ends; the **Dutch state** takes its lands.' },
