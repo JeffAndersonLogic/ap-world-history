@@ -8,9 +8,9 @@
     desc: 'Since 1885 the Congo Free State has belonged to King Leopold II himself, not to Belgium. Reports of forced labor and killing to collect rubber have shamed the country. In August 1908 the Belgian Chamber of Representatives votes on a treaty to take the Congo from the king and make it a Belgian colony. You are a member of the Chamber, and you must decide how to vote. Nobody from the Congo sits in the Chamber.'
   };
   lesson.classPresentation = {
-    "title": "Class Slides: Five Roads to Empire",
-    "desc": "Five ways states took and held land between 1750 and 1900 (taking over from a company or a king, new powers in Asia and the Pacific, war and diplomacy in Africa, settler colonies, and growing next door), compared with three questions.",
-    "url": "presentation-topic-6-2-student.html"
+    title: 'Class Slides: Five Roads to Empire',
+    desc: 'Five ways states took and held land between 1750 and 1900 (taking over from a company or a king, new powers in Asia and the Pacific, war and diplomacy in Africa, settler colonies, and growing next door), compared with three questions.',
+    url: 'presentation-topic-6-2-student.html'
   };
   lesson.evidenceLab = {
     "title": "Evidence Lab: Build and Test a Claim",

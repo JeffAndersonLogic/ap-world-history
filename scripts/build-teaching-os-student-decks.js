@@ -283,6 +283,15 @@ const DECKS = [
     ],
     student: 'assets/data/presentations/topic-6-1-student.js',
     backUrl: 'lesson-6-1-rationales-for-imperialism.html#lecture'
+  },
+  {
+    key: '6.2',
+    sources: [
+      'teacher/data/topic-6-2-teaching-base.js',
+      'teacher/data/topic-6-2-presentation-assets.js'
+    ],
+    student: 'assets/data/presentations/topic-6-2-student.js',
+    backUrl: 'lesson-6-2-state-expansion.html#lecture'
   }
 ];
 
@@ -491,7 +500,8 @@ function buildDeck(deck) {
     '5.8': topic31Slides,
     '5.9': topic31Slides,
     '5.10': topic31Slides,
-    '6.1': topic31Slides
+    '6.1': topic31Slides,
+    '6.2': topic31Slides
   };
   return {
     meta: {

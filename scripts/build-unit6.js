@@ -896,7 +896,12 @@ function rendererConfig(topic) {
   const roomLines = topic.handOwned && topic.scenario
     ? `\n  lesson.beInTheRoom = {\n    url: '../beintheroom/unit-6/${topic.scenario.file}',\n    desc: '${topic.scenario.dilemma.replace(/\\/g, '\\\\').replace(/'/g, "\\'")}'\n  };`
     : '';
-  const deckLines = topic.presentation ? `\n  lesson.classPresentation = ${jsonAssignmentValue(topic.presentation)};` : '';
+  // Written in the shape 6.1's config has: the architecture test and validate
+  // read `url: '...'` with an unquoted key.
+  const q = v => String(v).replace(/\\/g, '\\\\').replace(/'/g, "\\'");
+  const deckLines = topic.presentation
+    ? `\n  lesson.classPresentation = {\n    title: '${q(topic.presentation.title)}',\n    desc: '${q(topic.presentation.desc)}',\n    url: '${q(topic.presentation.url)}'\n  };`
+    : '';
   return `(() => {\n  const lesson = window.BEHISTORICAL_LESSON;\n  if (!lesson) return;\n  lesson.meta.canvasSubmissionNote = '${SUBMIT_NOTE}';\n  lesson.meta.feedbackToolUrl = '${COACH_URL}';${conceptsLine}${roomLines}${deckLines}${module07Block(topic.id)}\n})();\n`;
 }
 
