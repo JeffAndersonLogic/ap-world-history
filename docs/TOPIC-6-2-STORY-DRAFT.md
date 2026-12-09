@@ -1,6 +1,8 @@
 # Topic 6.2 Story Draft: State Expansion
 
 **Status: Delegated to the independent reviewer loop (Jeff's standing rule of 2026-10-12).**
+
+**Resume here (2026-12-09):** Phases 0 to 8 built; review pass 1 (30 findings) fixed and logged in the claim ledger. Pass 2 reviewers launched on a fresh packet. Next: fix pass 2 findings, pass 3 if needed, topic audit in fix mode, audit index, Phase 10 report.
 Drafted 2026-12-08 from the CED source file, for the build Jeff started with "Build 6.2 for
 BeHistorical. Run it." The Phase 9 reviewers check this story against the CED source file and the
 scholarship; the record of what they found is in `docs/TOPIC-6-2-CLAIM-LEDGER.md`, under "Review
