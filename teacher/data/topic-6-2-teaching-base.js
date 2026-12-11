@@ -321,11 +321,15 @@ window.BEHISTORICAL_TEACHING = {
       }
     },
     {
-      phase: 'questions', kind: 'story-steps', eyebrow: 'I · From Company to Government · How to Compare',
+      phase: 'questions', kind: 'cine-mosaic', eyebrow: 'I · From Company to Government · How to Compare',
       kc: 'Unit 6: Learning Objective B', title: 'Three questions for every road.',
       footer: 'A map shows **where** power ended up. These questions show **how** it got there.',
       template: {
-        steps: [
+        tiles: [
+          { label: 'I · Take over' }, { label: 'II · Asia, Pacific' }, { label: 'III · War, diplomacy' },
+          { label: 'IV · Settlers' }, { label: 'V · Next door' }
+        ],
+        lines: [
           { label: 'Before', text: 'Who held power **before**?' },
           { label: 'How', text: 'How did power **change hands**: a law, a treaty, a sale, a war?' },
           { label: 'Moved in', key: true, text: 'Who **moved in**: officials who would leave, or settlers who would stay?' }
@@ -337,11 +341,13 @@ window.BEHISTORICAL_TEACHING = {
           'Students copy the three questions',
           'They are the differences',
           'The destination is the similarity',
-          'Use them on every road today'
+          'Use them on every road today',
+          'The five scenes preview the roads'
         ],
         land: [
           'The objective asks students to compare processes. These three questions are the categories of comparison: every road can be described by who held power before, how it changed hands, and who moved in.',
-          'Have students copy them at the top of their notes. Return to them on every road, and on the matrix.'
+          'Have students copy them at the top of their notes. Return to them on every road, and on the matrix.',
+          'The five scenes are AI-generated reconstructions, one for each road the lesson visits (the Queen\'s proclamation in India, Japanese troops landing on Taiwan, a French column in West Africa, a settler farm in New Zealand, Russian troops at Tashkent). They are labeled on the slide; they help students picture each road and are not evidence of what any of those days looked like.'
         ],
         ask: 'Why compare how, and not just where?',
         listenFor: 'Because the same result on a map can come from very different processes.',
@@ -349,12 +355,12 @@ window.BEHISTORICAL_TEACHING = {
       }
     },
     {
-      phase: 'company', kind: 'story-scene', eyebrow: 'I · From Company to Government · 1',
+      phase: 'company', kind: 'cine-lower', eyebrow: 'I · From Company to Government · 1',
       kc: 'KC-5.2.I.A', title: 'Same land, new ruler.',
       footer: 'Historians call it **direct control**: the state itself, not a business, now governed.',
       template: {
-        caption: 'Dutch East India Company warehouse and shipyard, Amsterdam (Mulder, for Commelin, 1693 to 1694)',
-        steps: [
+        inset: { caption: 'Before: a company\'s warehouse, Amsterdam' },
+        beats: [
           { label: 'Companies', text: 'Companies ruled land with their **own soldiers**.' },
           { label: '1799', text: 'Dutch East India Company\'s charter ends; the **Dutch state** takes its lands.' },
           { label: '1858', text: 'After the 1857 rebellion, **Parliament** ends company rule in India.' },
@@ -378,7 +384,8 @@ window.BEHISTORICAL_TEACHING = {
           'The Dutch East India Company went bankrupt. Its charter ran out on 31 December 1799 and the Dutch government took over its possessions and debts; over the 1800s the Dutch state pushed its rule across the islands that are now Indonesia. This is one of the CED\'s two examples.',
           'In India, after the rebellion of 1857 (6.3 tells that side), Parliament ended company rule with the Government of India Act (August 1858). On 1 November 1858 Queen Victoria\'s proclamation was read in the principal cities of India: she had "resolved ... to take upon Ourselves the Government of the territories in India, heretofore administered in trust for Us by the Honourable East India Company." It also kept the Company\'s treaties with India\'s princes and confirmed the Company\'s employees in their posts.',
           'On 1 January 1900 the British government took over the lands the Royal Niger Company had run under its charter of 1886.',
-          'The picture is the Dutch East India Company\'s warehouse and shipyard in Amsterdam, engraved by Joseph Mulder for Caspar Commelin\'s history of Amsterdam (first published 1693 to 1694, reissued 1726). The point: a company that ruled colonies was still a business.'
+          'The large scene is an AI-generated reconstruction, labeled on the slide, of the proclamation being read outside a fort in India in November 1858. It evokes the moment; it is not evidence of what that day looked like, and the official is not a portrait of anyone.',
+          'The small picture in the corner is a real source: the Dutch East India Company\'s warehouse and shipyard in Amsterdam, engraved by Joseph Mulder for Caspar Commelin\'s history of Amsterdam (first published 1693 to 1694, reissued 1726). The point: a company that ruled colonies was still a business.'
         ],
         ask: 'In India in 1858, what changed and what stayed the same?',
         listenFor: 'The ruler changed (company to Crown); the land, the border, the treaties and many of the people working for the government stayed.',
@@ -386,16 +393,12 @@ window.BEHISTORICAL_TEACHING = {
       }
     },
     {
-      phase: 'congo', kind: 'case-file', eyebrow: 'I · From Company to Government · 2',
+      phase: 'congo', kind: 'cine-handover', eyebrow: 'I · From Company to Government · 2',
       kc: 'KC-5.2.I.A', title: 'A king\'s colony becomes a country\'s.',
       template: {
-        tag: 'A king\'s colony', place: 'Congo', date: '1885 to 1908',
-        rows: [
-          { label: 'Before', text: 'From 1885, **King Leopold II\'s own state**, not Belgium\'s' },
-          { label: 'Rule', text: 'Agents forced people to collect **wild rubber**, with beatings, hostage-taking and killing' },
-          { label: 'Exposed', text: 'Missionaries and a British consul, **Roger Casement** (1904), reported the abuses' },
-          { label: 'After', text: '1908: the Belgian Chamber (August) and Senate (September) vote to **annex** the Congo' }
-        ],
+        from: { tag: 'Before · from 1885', name: 'King Leopold II\'s own state', text: 'Not Belgium\'s. Agents forced people to collect **wild rubber**, with beatings, hostage-taking and killing.' },
+        act: { date: '1904 to 1908', text: 'Missionaries and a British consul, **Roger Casement** (1904), report the abuses. In 1908 the Belgian Chamber (August) and Senate (September) vote to **annex** the Congo.' },
+        to: { tag: 'After · 1908', name: 'The Belgian Congo', text: 'Ruled by **Belgium**, a country, through its parliament.' },
         provesLabel: 'What it shows',
         proves: 'A new ruler did not, by itself, end forced labor.'
       },
@@ -414,7 +417,7 @@ window.BEHISTORICAL_TEACHING = {
           'His agents and the state\'s army forced people to collect wild rubber, with beatings, hostage-taking, mutilation and killing. Many people died; historians still argue about how many, so give no number.',
           'Missionaries and the British consul Roger Casement (report of 1904) exposed it; a commission Leopold appointed confirmed much of it in 1905. The Belgian Chamber voted to annex on 20 August 1908 (83 to 54) and the Senate on 9 September (63 to 24); Belgium took over on 15 November 1908, just after the unit\'s period.',
           'Forced labor continued under Belgian rule. A change of ruler is not a change of treatment.',
-          'No picture on this slide, on purpose: do not project atrocity photographs.'
+          'The picture is an AI-generated reconstruction, labeled on the slide, of a parliament chamber voting in 1908: men in frock coats, and nobody from the Congo in the room. It evokes the vote; it is not the real Belgian chamber or evidence of that day. The slide shows the vote, not the Congo, on purpose: do not project atrocity photographs.'
         ],
         ask: 'Who held the Congo before 1908, and how did power change hands?',
         listenFor: 'A king in his private capacity; a vote of the Belgian parliament, a law.',
@@ -422,7 +425,7 @@ window.BEHISTORICAL_TEACHING = {
       }
     },
     {
-      phase: 'asia', kind: 'split-mirror', eyebrow: 'II · New Flags over Asia and the Pacific',
+      phase: 'asia', kind: 'cine-banner', eyebrow: 'II · New Flags over Asia and the Pacific',
       kc: 'KC-5.2.I.B', title: 'Old empires faded. New ones moved in.',
       footer: 'Here power often changed hands by a **treaty at the end of a war**. The islanders did not sign.',
       template: {
@@ -449,7 +452,8 @@ window.BEHISTORICAL_TEACHING = {
           'Newer industrial powers moved in: Britain took Burma (1885 to 1886); France built French Indochina from Vietnam, Cambodia and Laos (1860s to 1893); Germany proclaimed a protectorate over part of New Guinea in 1884.',
           'Japan beat Qing China in 1894 to 1895; by the Treaty of Shimonoseki (17 April 1895), "China cedes to Japan in perpetuity and full sovereignty" the island of Formosa (Taiwan). The United States beat Spain in 1898; by the Treaty of Paris (10 December 1898), Spain ceded the Philippines and Guam (and Puerto Rico, in the Caribbean), and the United States paid $20 million. The United States annexed Hawai\'i in July 1898, five years after its queen was overthrown.',
           'In 1899 Spain sold the Caroline and Northern Mariana Islands to Germany.',
-          'Students see both treaties in the Evidence Lab.'
+          'Students see both treaties in the Evidence Lab.',
+          'The banner is an AI-generated reconstruction, labeled on the slide, of Japanese troops landing near Keelung on Taiwan in late May 1895, after China had signed the island away: the treaty came first, and the island still had to be taken. It evokes the landing; it is not evidence of what that day looked like.'
         ],
         ask: 'Name the two new powers in this row that were not European.',
         listenFor: 'Japan and the United States.',
@@ -457,17 +461,14 @@ window.BEHISTORICAL_TEACHING = {
       }
     },
     {
-      phase: 'context', kind: 'story-scene', eyebrow: 'II · New Flags · Contextualize It',
+      phase: 'context', kind: 'cine-context', eyebrow: 'II · New Flags · Contextualize It',
       kc: 'KC-5.2.I.B', title: 'Contextualize: put one event inside the bigger story.',
       footer: 'The skill is 4.B: one specific event, the bigger story it sits in, and how they connect.',
       template: {
-        caption: 'Utagawa Kokunimasa, "Our army\'s great victory at Pyongyang Castle," 1894 (Library of Congress)',
-        steps: [
-          { label: 'The event', text: 'In 1895 China gives **Taiwan** to Japan after losing a war.' },
-          { label: 'Bigger story', text: 'Japan had **industrialized quickly** after 1868 (Topic 5.6).' },
-          { label: 'Connect', text: 'A new industrial power had **ships, an army** and the wish to be treated as a great power.' },
-          { label: 'So', key: true, text: 'Japan added an **overseas colony**, taken by treaty after a war, as European powers had done.' }
-        ]
+        event: { label: 'The event', text: 'In 1895 China gives **Taiwan** to Japan after losing a war.' },
+        bigger: { label: 'The bigger story', text: 'Japan had **industrialized quickly** after 1868 (Topic 5.6).' },
+        connect: { label: 'Connect', text: 'A new industrial power had **ships, an army** and the wish to be treated as a great power.' },
+        so: { label: 'So', text: 'Japan added an **overseas colony**, taken by treaty after a war, as European powers had done.' }
       },
       notes: {
         minutes: 3,
@@ -524,7 +525,7 @@ window.BEHISTORICAL_TEACHING = {
       }
     },
     {
-      phase: 'warfare', kind: 'cause-chain', eyebrow: 'III · Africa: War and Diplomacy · 2',
+      phase: 'warfare', kind: 'cine-chain', eyebrow: 'III · Africa: War and Diplomacy · 2',
       kc: 'KC-5.2.I.C', title: 'Warfare turned claims into control.',
       footer: 'By 1914 only **Ethiopia** and **Liberia** were still independent.',
       template: {
@@ -551,7 +552,8 @@ window.BEHISTORICAL_TEACHING = {
           'Diplomacy and war worked together: rules among the European powers, treaties pressed on African rulers (who often did not understand them as giving away their land), and armies. Wars and treaties had begun before Berlin (the Asante war of 1873 to 1874, France inland from Senegal from the late 1870s, Stanley\'s and Brazza\'s treaties from 1879, Britain in Egypt in 1882) and sped up after it.',
           'France sent armies inland from Senegal from the late 1870s and joined its conquests into the federation of French West Africa, begun in 1895. Samory Touré fought France until his capture on 29 September 1898 (6.3 tells his side). Britain fought the Asante kingdom more than once and took over the Royal Niger Company\'s lands on 1 January 1900. These are the CED\'s optional examples: Britain and France in West Africa.',
           'Industrial tools from Unit 5, steamships, quinine against malaria and faster-firing rifles, made many of these wars short and one-sided. Name them; do not reteach them.',
-          'By 1914 only Ethiopia and Liberia were still independent.'
+          'By 1914 only Ethiopia and Liberia were still independent.',
+          'The scene is an AI-generated reconstruction, labeled on the slide, of a French column on the upper Niger around 1890: West African soldiers (tirailleurs sénégalais) in red caps, French officers on horseback, porters, and a river steamer. Point out that many of the soldiers who did the conquering were West Africans recruited into the French army, the tirailleurs sénégalais. It evokes the conquest; it is not evidence of a particular day.'
         ],
         ask: 'How did a claim made in Europe become control in Africa?',
         listenFor: 'Treaties with African rulers, then armies, made quicker by new tools.',
@@ -559,7 +561,7 @@ window.BEHISTORICAL_TEACHING = {
       }
     },
     {
-      phase: 'settlers', kind: 'split-mirror', eyebrow: 'IV · Settlers Who Came to Stay',
+      phase: 'settlers', kind: 'cine-mirror', eyebrow: 'IV · Settlers Who Came to Stay',
       kc: 'KC-5.2.I.D', title: 'Ask "who moved in?" and the two colonies split apart.',
       footer: 'France did something similar in **Algeria** after 1830.',
       template: {
@@ -586,7 +588,8 @@ window.BEHISTORICAL_TEACHING = {
           'A settler colony was different: large numbers of people from the ruling country moved in, took land and stayed. New Zealand is the CED\'s example.',
           'On 6 February 1840, British officials and Māori chiefs signed the Treaty of Waitangi at Waitangi. The English text says the chiefs "cede to Her Majesty the Queen of England absolutely and without reservation all the rights and powers of Sovereignty." Most chiefs signed the Māori text, which used kāwanatanga, closer to "governorship," and guaranteed the chiefs full authority (tino rangatiratanga) over their lands.',
           'Settlers outnumbered Māori by 1858. Wars over authority and land were fought from 1845 to 1872, most in the 1860s (the first, in the north, began on 11 March 1845, when Hōne Heke\'s men felled the British flagstaff at Kororāreka for the fourth time and the town was attacked), and under the New Zealand Settlements Act of 1863 the government took large areas of land from Māori it called rebels.',
-          'France invaded Algeria in 1830, and European settlers followed. Students read the Treaty of Waitangi in the Evidence Lab.'
+          'France invaded Algeria in 1830, and European settlers followed. Students read the Treaty of Waitangi in the Evidence Lab.',
+          'Both pictures are AI-generated reconstructions, labeled on the slide: the proclamation read in India in 1858, and a settler farm on New Zealand\'s North Island around 1860, cleared from burned forest, with a Māori village across the river. They evoke the two kinds of colony; neither is evidence of a real place or day.'
         ],
         ask: 'Which of the three questions makes India and New Zealand look most different?',
         listenFor: 'Who moved in: officials who would leave against settlers who stayed and took the land.',
@@ -594,13 +597,13 @@ window.BEHISTORICAL_TEACHING = {
       }
     },
     {
-      phase: 'nextdoor', kind: 'branch-tree', eyebrow: 'V · Growing Next Door',
+      phase: 'nextdoor', kind: 'cine-trio', eyebrow: 'V · Growing Next Door',
       kc: 'KC-5.2.II.B', title: 'Some empires never crossed an ocean.',
       footer: 'At home this was often called growth, not empire. For the people who lived there, **conquest and settlers looked the same**.',
       template: {
         claimLabel: 'A land empire',
         claim: 'They **conquered and settled** the land next to them.',
-        branches: [
+        panels: [
           { label: 'United States', note: 'West to the Pacific', items: ['Louisiana, 1803', 'Indian Removal, 1830', 'Mexico, 1848'] },
           { label: 'Russia', note: 'South into Central Asia', items: ['Tashkent, 1865', 'Samarkand, 1868', 'Kokand, 1876'] },
           { label: 'Japan', note: 'North and south', items: ['Hokkaido, 1869', 'Okinawa, 1879'] }
@@ -619,7 +622,8 @@ window.BEHISTORICAL_TEACHING = {
           'The United States bought Louisiana from France in 1803; after the Indian Removal Act of 1830 Native nations were forced west of the Mississippi; and in the war with Mexico that ended in 1848 it took California and the Southwest. Settlers and railroads followed.',
           'Russia pushed into Central Asia: it took Tashkent in 1865 and Samarkand in 1868, absorbed the khanate of Kokand in 1876, and made Bukhara and Khiva protectorates.',
           'Japan formally annexed all of the island of Ezo, just across the narrow Tsugaru Strait from its main island, in 1869 (its southern tip had been held through the Matsumae domain since the 1600s), renamed it Hokkaido and sent settlers onto the land of the Ainu people; in 1879 it ended the Ryukyu kingdom and made it Okinawa Prefecture.',
-          'Because the land was next door, it was often called growth or expansion at home. The CED calls it what it was: conquering and settling neighboring territories.'
+          'Because the land was next door, it was often called growth or expansion at home. The CED calls it what it was: conquering and settling neighboring territories.',
+          'The three pictures are AI-generated reconstructions, labeled on the slide: a railroad crew and settlers\' wagons on the Great Plains in the late 1860s, Russian infantry outside Tashkent\'s walls in 1865, and Japanese settlers clearing forest on Hokkaido in the 1870s while two Ainu men look on from their own house. Each was checked against period dress and landscape; none is evidence of a particular day.'
         ],
         ask: 'Why might people at home not call this "empire"?',
         listenFor: 'Because the land was next door, so it looked like the country growing rather than ruling a colony.',
@@ -654,7 +658,7 @@ window.BEHISTORICAL_TEACHING = {
       }
     },
     {
-      retelling: true, phase: 'retell', kind: 'split-matrix', eyebrow: 'Put It Together · The Whole Topic',
+      retelling: true, phase: 'retell', kind: 'cine-matrix', eyebrow: 'Put It Together · The Whole Topic',
       title: 'Five roads to empire.',
       template: {
         columns: [{ name: 'Example' }, { name: 'How power changed hands' }],
@@ -677,7 +681,7 @@ window.BEHISTORICAL_TEACHING = {
           'Correct the myths from these rows'
         ],
         land: [
-          'This is the slide the lesson drives toward. Show it, then hide it and have students redraw the five rows from memory, adding who moved in for each.',
+          'This is the slide the lesson drives toward. Show it, then hide it and have students redraw the five rows from memory, adding who moved in for each. The small scene on each row is the same AI reconstruction students saw on that road, as a memory hook.',
           'The rows are the five Key Concepts: KC-5.2.I.A (take over), KC-5.2.I.B (across the ocean), KC-5.2.I.C (war and diplomacy), KC-5.2.I.D (settlers), KC-5.2.II.B (next door). The result row is the similarity; the columns are the differences. That is learning objective B.',
           'Myths, corrected from these rows. "The Berlin Conference divided Africa": row three says rules in Europe, then conquest; the borders came later. "Imperialism was Europeans in Africa": rows two and five include Japan, the United States and Russia. "Growing next door is not empire": row five is a Key Concept of its own. "A new ruler ended the abuse": the Congo is in row one, and forced labor went on under Belgium.'
         ],

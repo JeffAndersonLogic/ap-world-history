@@ -1076,6 +1076,139 @@ function causeMap(s){
   return board('cause-map',themeOf(t,'dark'),`<div class="bht-cm"><div class="map" style="aspect-ratio:${ratio}">${pic(Object.assign({},v),{fit:'contain',placeholder:'Add a map'})}<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">${leaders}</svg>${dots}${pins}${tag(v,'bl')}</div>${pad(head(s)+grow(`<div class="bht-cm-list">${rows}</div>`)+causeResult(t,'bht-cm-res')+foot(s.footer),'tight side')}</div>`);
 }
 
+/* ── round 14: cinematic scenes (Jeff, 2026-12-11) ───────────────────────
+   Ten layouts built around a photorealistic historical reconstruction, in the
+   look of the Unit 4 decks, made for Topic 6.2. The picture carries the room
+   into the moment; the words on top of it carry the history. Every one of
+   them works with a real source just as well, and a real object outranks an
+   AI scene wherever one exists. An AI picture still prints the house label,
+   once per frame, or once for a set of small frames that are all AI (a
+   mosaic, a matrix), where a label per frame would not fit. */
+
+/* One house label for a set of small frames, only when every picture in the
+   set is AI: on a mix, one label would be false for some of them, so each
+   frame keeps its own. */
+function setTag(vs,cls){
+  const v=arr(vs).filter(x=>x&&x.url);
+  return v.length&&v.every(x=>x.ai)?`<span class="bht-tag bht-ai ${cls}">${LABEL}</span>`:'';
+}
+
+/* The scene fills the board, and the story runs along the bottom like a
+   film's lower third: title, then two to five dated beats left to right.
+   `inset` pins a small real object in the top corner, for the moment the
+   scene grew out of (Topic 6.2 sets the Dutch East India Company's warehouse
+   beside the proclamation that ended company rule in India). */
+function cineLower(s){
+  const t=s.template||{},B=arr(t.beats||t.steps).slice(0,5),n=Math.max(1,B.length);
+  const I=t.inset||{};
+  const inset=I.visual&&I.visual.url?`<div class="bht-cl-inset">${frame(I.visual,'bht-cl-in',{tagPos:'bl'})}${I.caption?`<p>${esc(I.caption)}</p>`:''}</div>`:'';
+  const beats=B.map(b=>`<div class="bht-cl-beat${b.key?' key':''}"><span>${esc(b.label)}</span><p>${rich(b.text)}</p></div>`).join('');
+  const size=n>=5?17:n===4?18:20;
+  return board('cine-lower','dark',`${frame(t.visual,'bht-full',{tagPos:inset?'tl':'tr',placeholder:'Add the scene'})}<div class="bht-cl-veil"></div>${inset}<div class="bht-cl-band">${eyebrow(s)}${title(s)}<div class="bht-cl-beats" style="grid-template-columns:repeat(${n},minmax(0,1fr));--cl:${size}">${beats}</div>${foot(s.footer)}</div>`);
+}
+
+/* Power changes hands: the scene across the top, then who held it, the act
+   that moved it (a date over an arrow) and who held it after, with what the
+   change shows underneath. For a transfer by law, sale or treaty. */
+function cineHandover(s){
+  const t=s.template||{},F=t.from||{},A=t.act||{},T=t.to||{};
+  const side=(x,c)=>`<div class="bht-ch-side ${c}"><span class="tg">${esc(x.tag)}</span><b class="nm">${rich(x.name)}</b>${x.text?`<p>${rich(x.text)}</p>`:''}</div>`;
+  const act=`<div class="bht-ch-act"><span class="dt">${esc(A.date)}</span><i class="ln"></i>${A.text?`<p>${rich(A.text)}</p>`:''}</div>`;
+  const proves=t.proves?`<div class="bht-ch-proves"><span>${esc(t.provesLabel||'What it shows')}</span><p>${rich(t.proves)}</p></div>`:'';
+  return board('cine-handover','dark',`<div class="bht-ch"><div class="bht-ch-pic">${frame(t.visual,'bht-full',{tagPos:'tr',placeholder:'Add the moment power changed hands'})}<div class="bht-ch-veil"></div><div class="bht-ch-head">${eyebrow(s)}${title(s)}</div></div><div class="bht-ch-bar">${side(F,'from')}${act}${side(T,'to')}</div>${proves}</div>`);
+}
+
+/* Two scenes side by side, each named, and the comparison read across them
+   row by row, the category in the middle. The two pictures make the two
+   cases concrete; the middle column keeps the questions the same. */
+function cineMirror(s){
+  const t=s.template||{},L=t.left||{},R=t.right||{};
+  const pic=(x,c)=>`<div class="bht-cmr-pic ${c}">${frame(x.visual,'bht-full',{tagPos:'tl',placeholder:'Add a scene'})}<div class="bht-cmr-name">${esc(x.name)}</div></div>`;
+  const rows=arr(t.rows).slice(0,4).map(r=>`<div class="bht-cmr-row"><p class="l">${rich(r.left)}</p><span class="m">${esc(r.label)}</span><p class="r">${rich(r.right)}</p></div>`).join('');
+  return board('cine-mirror','dark',pad(head(s)+`<div class="bht-cmr-pics">${pic(L,'l')}${pic(R,'r')}</div><div class="bht-cmr-rows">${rows}</div>`+foot(s.footer),'tight'));
+}
+
+/* One pattern, two to four cases, each a tall scene with its name, a short
+   note and up to four items over the bottom of the picture, and the pattern
+   they share stated once above them. */
+function cineTrio(s){
+  const t=s.template||{},P=arr(t.panels).slice(0,4),n=Math.max(1,P.length);
+  const claim=t.claim?`<div class="bht-ct-claim"><span>${esc(t.claimLabel||'The pattern')}</span><p>${rich(t.claim)}</p></div>`:'';
+  const panels=P.map(p=>`<div class="bht-ct-p">${frame(p.visual,'bht-full',{tagPos:'tl',placeholder:'Add a scene'})}<div class="bht-ct-veil"></div><div class="bht-ct-copy"><b>${esc(p.label)}</b>${p.note?`<span>${esc(p.note)}</span>`:''}${arr(p.items).length?`<ul>${arr(p.items).slice(0,4).map(i=>`<li>${rich(i)}</li>`).join('')}</ul>`:''}</div></div>`).join('');
+  return board('cine-trio','dark',pad(head(s)+claim+`<div class="bht-ct" style="grid-template-columns:repeat(${n},minmax(0,1fr))">${panels}</div>`+foot(s.footer),'tight'));
+}
+
+/* A chain of causes laid over the scene it produced: up to five linked cards
+   along the bottom, each link a word (and, so, helped by), the last card the
+   result. The title sits in the sky, so pick a picture with room at the top. */
+function cineChain(s){
+  const t=s.template||{},S=arr(t.steps).slice(0,5),L=arr(t.links),n=Math.max(1,S.length);
+  let cells='';
+  S.forEach((x,i)=>{
+    cells+=`<div class="bht-cc-card${x.key?' key':''}"><span>${esc(x.label)}</span><p>${rich(x.text)}</p></div>`;
+    if(i<n-1)cells+=`<div class="bht-cc-link"><i></i><em>${esc(L[i]||'then')}</em></div>`;
+  });
+  const cols=S.map((_,i)=>i<n-1?'minmax(0,1fr) calc(76*var(--u))':'minmax(0,1fr)').join(' ');
+  return board('cine-chain','dark',`${frame(t.visual,'bht-full',{tagPos:'tr',placeholder:'Add the scene'})}<div class="bht-cc-top"></div><div class="bht-cc-head">${eyebrow(s)}${title(s)}</div><div class="bht-cc-veil"></div><div class="bht-cc-band"><div class="bht-cc" style="grid-template-columns:${cols}">${cells}</div>${foot(s.footer)}</div>`);
+}
+
+/* A comparison matrix whose rows each open with a small scene, so a room that
+   retells the topic from memory has a picture to hang each row on. Up to six
+   rows and three columns, and a result row across the bottom. Give every row
+   a picture of the same kind: all AI scenes share one label, under the table. */
+function cineMatrix(s){
+  const t=s.template||{},C=arr(t.columns).slice(0,3),R=arr(t.rows).slice(0,6),n=Math.max(1,C.length);
+  const one=setTag(R.map(r=>r.visual),'bht-cmx-tag');
+  const heads=`<div class="bht-cmx-row hd"><div></div>${C.map(c=>`<div class="c">${esc(c.name)}</div>`).join('')}</div>`;
+  const rows=R.map(r=>`<div class="bht-cmx-row"><div class="lab">${r.visual&&r.visual.url?frame(r.visual,'bht-cmx-th',{noTag:!!one,tagPos:'tl'}):''}<b>${esc(r.label)}</b></div>${C.map((_,i)=>`<p class="c">${rich(arr(r.cells)[i])}</p>`).join('')}</div>`).join('');
+  const res=t.result?`<div class="bht-cmx-res"><span>${esc(t.result.label)}</span><p>${rich(t.result.text)}</p></div>`:'';
+  return board('cine-matrix','dark',pad(head(s)+grow(`<div class="bht-cmx" style="--n:${n}">${heads}${rows}${one}</div>`)+res+foot(s.footer),'tight'));
+}
+
+/* A voice over the scene: a primary source's own words, large, on the dark
+   side of the picture, with who said it, when, and one question to read it
+   with. Quote only what a source says, word for word. `side: 'right'` sets the
+   words on the right, for a scene whose subject stands on the left. */
+function cineQuote(s){
+  const t=s.template||{};
+  const who=t.who?`<div class="bht-cq-who"><b>${esc(t.who)}</b>${t.when?`<span>${esc(t.when)}</span>`:''}</div>`:'';
+  const right=t.side==='right';
+  return board('cine-quote','dark',`${frame(t.visual,'bht-full',{tagPos:right?'bl':'br',placeholder:'Add the scene'})}<div class="bht-cq-veil${right?' r':''}"></div><div class="bht-cq${right?' r':''}">${eyebrow(s)}${title(s)}<div class="bht-cq-mk" aria-hidden="true">&ldquo;</div><blockquote><p>${rich(t.quote)}</p></blockquote>${who}${t.question?`<p class="bht-cq-q">${rich(t.question)}</p>`:''}</div>`);
+}
+
+/* A wide scene as a banner across the top, carrying the title, over a ledger
+   that sets two sides against each other row by row: what one side gave up,
+   what the other took. */
+function cineBanner(s){
+  const t=s.template||{},L=t.left||{},R=t.right||{};
+  const rows=arr(t.rows).slice(0,4).map(r=>`<div class="bht-cb-row"><span class="m">${esc(r.label)}</span><p class="l">${rich(r.left)}</p><p class="r">${rich(r.right)}</p></div>`).join('');
+  return board('cine-banner','dark',`<div class="bht-cb-pic">${frame(t.visual,'bht-full',{tagPos:'tr',placeholder:'Add a wide scene'})}<div class="bht-cb-veil"></div><div class="bht-cb-head">${eyebrow(s)}${title(s)}</div></div><div class="bht-cb-body">${grow(`<div class="bht-cb"><div class="bht-cb-row hd"><span></span><p class="l">${esc(L.name)}</p><p class="r">${esc(R.name)}</p></div>${rows}</div>`)}${foot(s.footer)}</div>`);
+}
+
+/* Many roads, one set of questions: a mosaic of up to six scenes, each with a
+   short label, beside a card that holds the title and up to four numbered
+   lines. For a preview of every case a lesson will visit, before it visits
+   them. The last scene widens to fill a short row. */
+function cineMosaic(s){
+  const t=s.template||{},T=arr(t.tiles).slice(0,6),n=Math.max(1,T.length),cols=n<=4?2:3,rows=Math.ceil(n/cols);
+  const one=setTag(T.map(x=>x.visual),'bht-cmo-tag');
+  const span=n%cols?cols-(n%cols)+1:1;
+  const tiles=T.map((x,i)=>`<div class="bht-cmo-tile"${i===n-1&&span>1?` style="grid-column:span ${span}"`:''}>${frame(x.visual,'bht-full',{noTag:!!one,tagPos:'tl',placeholder:' '})}${x.label?`<div class="lb">${esc(x.label)}</div>`:''}</div>`).join('');
+  const L=arr(t.lines||t.steps).slice(0,4);
+  const lines=L.map((x,i)=>`<li${x.key?' class="key"':''}><span>${esc(x.label||String(i+1))}</span><p>${rich(x.text)}</p></li>`).join('');
+  return board('cine-mosaic','dark',`<div class="bht-cmo"><div class="bht-cmo-card">${eyebrow(s)}${title(s)}${sub(s)}${L.length?`<ol>${lines}</ol>`:''}${foot(s.footer)}</div><div class="bht-cmo-grid" style="grid-template-columns:repeat(${cols},minmax(0,1fr));grid-template-rows:repeat(${rows},minmax(0,1fr))">${tiles}${one}</div></div>`);
+}
+
+/* Contextualization drawn as what it is: the event, with its picture, sits
+   inside a larger frame that is the bigger story, and beside them the
+   connection and what it explains. Skill 4.B in one shape. */
+function cineContext(s){
+  const t=s.template||{},E=t.event||{},B=t.bigger||{},C=t.connect||{},S=t.so||{};
+  const outer=`<div class="bht-cxt-outer"><div class="bht-cxt-big"><span>${esc(B.label||'The bigger story')}</span><p>${rich(B.text)}</p></div><div class="bht-cxt-inner">${frame(t.visual,'bht-cxt-pic',{tagPos:'tl',placeholder:'Add the event'})}<div class="bht-cxt-ev"><span>${esc(E.label||'The event')}</span><p>${rich(E.text)}</p></div></div></div>`;
+  const right=`<div class="bht-cxt-link"><div class="card"><span>${esc(C.label||'Connect')}</span><p>${rich(C.text)}</p></div><i class="dn"></i><div class="card key"><span>${esc(S.label||'So')}</span><p>${rich(S.text)}</p></div></div>`;
+  return board('cine-context','dark',pad(head(s)+grow(`<div class="bht-cxt">${outer}${right}</div>`)+foot(s.footer),'tight'));
+}
+
 const KINDS={
   'focus-lens':focusLens,'causal-fork':causalFork,'convergence':convergence,
   'perspective-bands':perspectiveBands,'scale-ladder':scaleLadder,
@@ -1118,7 +1251,11 @@ const KINDS={
   'journey':journey,'cause-funnel':causeFunnel,
   /* round 13 */
   'cause-cards':causeCards,'cause-pillars':causePillars,'cause-wheel':causeWheel,
-  'cause-gallery':causeGallery,'cause-map':causeMap
+  'cause-gallery':causeGallery,'cause-map':causeMap,
+  /* round 14 */
+  'cine-lower':cineLower,'cine-handover':cineHandover,'cine-mirror':cineMirror,'cine-trio':cineTrio,
+  'cine-chain':cineChain,'cine-matrix':cineMatrix,'cine-quote':cineQuote,'cine-banner':cineBanner,
+  'cine-mosaic':cineMosaic,'cine-context':cineContext
 };
 
 /* ── the Key Concept band ─────────────────────────────────────────────── */
@@ -2241,6 +2378,161 @@ a.bht-lp-mod:hover,a.bht-lp-mod:focus-visible{background:rgba(201,164,106,.16);o
 .paper .bht-cm-res{background:#1a1c1d;color:#f5f0e7}
 .bht-cm-res p{font:800 22u/1.25 'Cinzel',Georgia,serif}
 .bht-cm-res i{display:block;margin-top:4u;font-size:16u;line-height:1.3}
+/* round 14: cinematic scenes */
+.bht-cl-veil{position:absolute;left:0;right:0;bottom:0;height:440u;background:linear-gradient(180deg,rgba(5,6,6,0),rgba(5,6,6,.8) 36%,rgba(5,6,6,.95))}
+.bht-cl-band{position:absolute;left:60u;right:60u;bottom:36u;display:flex;flex-direction:column;gap:12u}
+.bht-cl-band .bht-h{font-size:40u;max-width:none;text-shadow:0 2u 14u rgba(0,0,0,.85)}
+.bht-cl-band .bht-eb{text-shadow:0 2u 10u rgba(0,0,0,.9)}
+.bht-cl-beats{display:grid;gap:18u;margin-top:2u}
+.bht-cl-beat{border-top:3u solid rgba(201,164,106,.55);padding-top:10u;min-width:0}
+.bht-cl-beat span{display:block;font:800 13u/1.25 'Montserrat',Helvetica,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--acc);margin-bottom:6u}
+.bht-cl-beat p{font-size:calc(var(--cl)*var(--u));line-height:1.32;color:#f5f0e7}
+.bht-cl-beat.key{border-top-color:#f1ce8f}
+.bht-cl-beat.key span,.bht-cl-beat.key b{color:#f1ce8f}
+.bht-cl-band .bht-foot p{font-size:17u;color:#e6d3b3}
+.bht-cl-inset{position:absolute;right:40u;top:36u;width:330u;display:flex;flex-direction:column;gap:6u;z-index:3}
+.bht-cl-in{height:220u;border:3u solid #f5f0e7;box-shadow:0 10u 30u rgba(0,0,0,.6)}
+.bht-cl-in .bht-tag{font-size:9.5u;line-height:1.25}
+.bht-cl-inset p{font:600 12u/1.35 'Montserrat',Helvetica,sans-serif;color:#f5f0e7;background:rgba(5,6,6,.78);padding:5u 9u;border-radius:3u}
+
+.bht-ch{position:absolute;inset:0;display:flex;flex-direction:column}
+.bht-ch-pic{position:relative;flex:1 1 auto;min-height:250u;overflow:hidden}
+.bht-ch-veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,6,6,0) 40%,rgba(16,18,19,.92) 92%,#101213)}
+.bht-ch-head{position:absolute;left:60u;right:60u;bottom:14u;display:flex;flex-direction:column;gap:8u}
+.bht-ch-head .bht-h{font-size:38u;max-width:none;text-shadow:0 2u 14u rgba(0,0,0,.85)}
+.bht-ch-head .bht-eb{text-shadow:0 2u 10u rgba(0,0,0,.9)}
+.bht-ch-bar{flex:none;margin:14u 60u 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr) minmax(0,1fr);gap:22u;align-items:start}
+.bht-ch-side{background:#1a1d1f;border-radius:10u;padding:14u 18u;border-top:4u solid #8c5a2b;min-width:0}
+.bht-ch-side.to{border-top-color:#c9a46a}
+.bht-ch-side .tg,.bht-ch-act .dt{display:block;font:800 13u/1.25 'Montserrat',Helvetica,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--acc)}
+.bht-ch-side .nm{display:block;margin:6u 0 6u;font:700 23u/1.2 'Cinzel',Georgia,serif;color:var(--head)}
+.bht-ch-side p,.bht-ch-act p{font-size:17u;line-height:1.35;color:var(--fg)}
+.bht-ch-act{padding:4u 4u 0;min-width:0;text-align:center}
+.bht-ch-act .dt{font-size:20u;color:#f1ce8f}
+.bht-ch-act .ln{display:block;position:relative;height:3u;margin:12u 14u 12u 0;background:var(--acc)}
+.bht-ch-act .ln::after{content:'';position:absolute;right:-14u;top:-8u;border-top:9.5u solid transparent;border-bottom:9.5u solid transparent;border-left:16u solid var(--acc)}
+.bht-ch-proves{flex:none;margin:18u 60u 32u;display:flex;align-items:center;gap:18u;background:#c9a46a;border-radius:10u;padding:12u 20u}
+.bht-ch-proves span{flex:none;font:800 13u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#101213}
+.bht-ch-proves p{font:700 21u/1.3 'Libre Baskerville',Georgia,serif;color:#101213}
+.bht-ch-proves p b{color:#101213}
+
+.bht-cine-mirror .bht-h{font-size:34u;max-width:none}
+.bht-cmr-pics{flex:1 1 auto;min-height:170u;display:grid;grid-template-columns:1fr 1fr;gap:16u}
+.bht-cmr-pic{position:relative;overflow:hidden;border-radius:8u;background:#0b0d0e}
+.bht-cmr-pic::after{content:'';position:absolute;left:0;right:0;bottom:0;height:60%;background:linear-gradient(180deg,rgba(5,6,6,0),rgba(5,6,6,.85));pointer-events:none}
+.bht-cmr-name{position:absolute;left:18u;bottom:12u;z-index:2;font:800 26u/1.1 'Cinzel',Georgia,serif;color:#fffdf7;text-shadow:0 2u 10u rgba(0,0,0,.9)}
+.bht-cmr-pic.r .bht-cmr-name{left:auto;right:18u;text-align:right}
+.bht-cmr-rows{flex:none;display:flex;flex-direction:column}
+.bht-cmr-row{display:grid;grid-template-columns:minmax(0,1fr) 150u minmax(0,1fr);gap:18u;align-items:center;padding:9u 0;border-bottom:1u solid var(--rulec)}
+.bht-cmr-row:last-child{border-bottom:0}
+.bht-cmr-row p{font-size:18u;line-height:1.32;color:var(--fg);min-width:0}
+.bht-cmr-row p.l{text-align:right}
+.bht-cmr-row .m{justify-self:center;text-align:center;font:800 13u/1.25 'Montserrat',Helvetica,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#101213;background:#c9a46a;border-radius:999u;padding:6u 12u}
+
+.bht-cine-trio .bht-h{font-size:36u;max-width:none}
+.bht-ct-claim{display:flex;align-items:baseline;gap:16u;border-left:4u solid var(--acc);padding:4u 0 4u 16u}
+.bht-ct-claim span{flex:none;font:800 13u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--acc)}
+.bht-ct-claim p{font-size:21u;line-height:1.35;color:var(--fg)}
+.bht-ct{flex:1 1 auto;min-height:0;display:grid;gap:14u}
+.bht-ct-p{position:relative;overflow:hidden;border-radius:8u;min-height:0;background:#0b0d0e}
+.bht-ct-veil{position:absolute;left:0;right:0;bottom:0;height:68%;background:linear-gradient(180deg,rgba(5,6,6,0),rgba(5,6,6,.86) 45%,rgba(5,6,6,.95))}
+.bht-ct-copy{position:absolute;left:20u;right:20u;bottom:16u;display:flex;flex-direction:column;gap:4u}
+.bht-ct-copy b{font:800 28u/1.1 'Cinzel',Georgia,serif;color:#fffdf7}
+.bht-ct-copy>span{font:800 13u/1.25 'Montserrat',Helvetica,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#f1ce8f}
+.bht-ct-copy ul{list-style:none;margin:6u 0 0;padding:0;display:flex;flex-direction:column;gap:3u}
+.bht-ct-copy li{position:relative;padding-left:16u;font-size:18u;line-height:1.3;color:#f5f0e7}
+.bht-ct-copy li::before{content:'';position:absolute;left:0;top:.55em;width:7u;height:7u;border-radius:50%;background:#c9a46a}
+
+.bht-cc-top{position:absolute;left:0;right:0;top:0;height:220u;background:linear-gradient(180deg,rgba(5,6,6,.82),rgba(5,6,6,0))}
+.bht-cc-head{position:absolute;left:60u;top:44u;max-width:760u;display:flex;flex-direction:column;gap:8u}
+.bht-cc-head .bht-h{font-size:40u;max-width:none;text-shadow:0 2u 14u rgba(0,0,0,.85)}
+.bht-cc-head .bht-eb{text-shadow:0 2u 10u rgba(0,0,0,.9)}
+.bht-cc-veil{position:absolute;left:0;right:0;bottom:0;height:330u;background:linear-gradient(180deg,rgba(5,6,6,0),rgba(5,6,6,.78) 40%,rgba(5,6,6,.92))}
+.bht-cc-band{position:absolute;left:44u;right:44u;bottom:30u;display:flex;flex-direction:column;gap:12u}
+.bht-cc{display:grid;align-items:stretch}
+.bht-cc-card{background:rgba(16,18,19,.88);border-top:3u solid #8c5a2b;border-radius:8u;padding:11u 13u 12u;min-width:0}
+.bht-cc-card span{display:block;font:800 13u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--acc);margin-bottom:6u}
+.bht-cc-card p{font-size:17u;line-height:1.3;color:#f5f0e7}
+.bht-cc-card.key{background:#c9a46a;border-top-color:#fffdf7}
+.bht-cc-card.key span,.bht-cc-card.key p,.bht-cc-card.key b{color:#101213}
+.bht-cc-link{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6u;min-width:0}
+.bht-cc-link i{position:relative;display:block;width:44u;height:3u;background:#c9a46a}
+.bht-cc-link i::after{content:'';position:absolute;right:-10u;top:-6.5u;border-top:8u solid transparent;border-bottom:8u solid transparent;border-left:12u solid #c9a46a}
+.bht-cc-link em{font:800 11u/1.2 'Montserrat',Helvetica,sans-serif;font-style:normal;letter-spacing:.06em;text-transform:uppercase;color:#f1ce8f;text-align:center;text-shadow:0 1u 6u rgba(0,0,0,.9)}
+.bht-cc-band .bht-foot p{font-size:18u;color:#e6d3b3}
+
+.bht-cine-matrix .bht-h{font-size:38u;max-width:none}
+.bht-cmx{position:relative;display:flex;flex-direction:column;padding-bottom:22u}
+.bht-cmx-row{display:grid;grid-template-columns:330u repeat(var(--n),minmax(0,1fr));gap:18u;align-items:center;padding:6u 0;border-bottom:1u solid var(--rulec)}
+.bht-cmx-row.hd{border-bottom:2u solid var(--acc);padding:0 0 8u}
+.bht-cmx-row.hd .c{font:800 14u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--acc)}
+.bht-cmx-row .lab{display:flex;align-items:center;gap:14u;min-width:0}
+.bht-cmx-th{flex:none;width:124u;height:70u;border-radius:5u}
+.bht-cmx-row .lab b{font:800 21u/1.15 'Cinzel',Georgia,serif;color:var(--head);min-width:0}
+.bht-cmx-row p.c{font-size:19u;line-height:1.3;color:var(--fg);min-width:0}
+.bht-tag.bht-cmx-tag{right:0;bottom:0}
+.bht-cmx-res{display:flex;align-items:center;gap:20u;background:#c9a46a;border-radius:10u;padding:12u 20u}
+.bht-cmx-res span{flex:none;font:800 13u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#101213}
+.bht-cmx-res p{font:700 21u/1.3 'Libre Baskerville',Georgia,serif;color:#101213}
+.bht-cmx-res p b{color:#101213}
+
+.bht-cq-veil{position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,6,6,.94),rgba(5,6,6,.86) 42%,rgba(5,6,6,.25) 72%,rgba(5,6,6,0))}
+.bht-cq{position:absolute;left:76u;top:0;bottom:0;width:640u;display:flex;flex-direction:column;justify-content:center;gap:14u}
+.bht-cq .bht-h{font-size:32u;max-width:none}
+.bht-cq-mk{font:700 110u/.7 'Cinzel',Georgia,serif;color:var(--acc);height:40u;margin:12u 0 -4u}
+.bht-cq-veil.r{background:linear-gradient(270deg,rgba(5,6,6,.94),rgba(5,6,6,.86) 42%,rgba(5,6,6,.25) 72%,rgba(5,6,6,0))}
+.bht-cq.r{left:auto;right:76u}
+.bht-cq blockquote{margin:0}
+.bht-cq blockquote p{font-style:italic;font-size:27u;line-height:1.45;color:#fffdf7}
+.bht-cq-who{display:flex;flex-direction:column;gap:3u;border-left:3u solid var(--acc);padding-left:14u}
+.bht-cq-who b{font:800 15u/1.3 'Montserrat',Helvetica,sans-serif;letter-spacing:.06em;color:#f1ce8f}
+.bht-cq-who span{font:600 14u/1.3 'Montserrat',Helvetica,sans-serif;color:#d2c6b2}
+.bht-cq-q{font-size:20u;line-height:1.4;color:#e6d3b3;border-top:1u solid #4a4f50;padding-top:12u}
+
+.bht-cb-pic{position:absolute;left:0;right:0;top:0;height:318u;overflow:hidden}
+.bht-cb-veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,6,6,0) 35%,rgba(16,18,19,.9) 88%,#101213)}
+.bht-cb-head{position:absolute;left:60u;right:60u;bottom:10u;display:flex;flex-direction:column;gap:8u}
+.bht-cb-head .bht-h{font-size:38u;max-width:none;text-shadow:0 2u 14u rgba(0,0,0,.85)}
+.bht-cb-head .bht-eb{text-shadow:0 2u 10u rgba(0,0,0,.9)}
+.bht-cb-body{position:absolute;left:60u;right:60u;top:326u;bottom:32u;display:flex;flex-direction:column;gap:12u}
+.bht-cb{display:flex;flex-direction:column}
+.bht-cb-row{display:grid;grid-template-columns:130u minmax(0,1fr) minmax(0,1fr);gap:22u;align-items:center;padding:9u 0;border-bottom:1u solid var(--rulec)}
+.bht-cb-row:last-child{border-bottom:0}
+.bht-cb-row.hd{border-bottom:2u solid var(--acc);padding:0 0 8u}
+.bht-cb-row.hd p{font:800 14u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--acc)}
+.bht-cb-row .m{font:800 21u/1.15 'Cinzel',Georgia,serif;color:var(--head)}
+.bht-cb-row p{font-size:18u;line-height:1.32;color:var(--fg);min-width:0}
+.bht-cb-row p.l{color:#cfc6b6}
+
+.bht-cmo{position:absolute;inset:0;display:grid;grid-template-columns:470u minmax(0,1fr)}
+.bht-cmo-card{display:flex;flex-direction:column;justify-content:center;gap:14u;padding:44u 38u 40u 56u;background:#101213;min-width:0}
+.bht-cmo-card .bht-h{font-size:34u;max-width:none}
+.bht-cmo-card ol{list-style:none;margin:6u 0 0;padding:0;display:flex;flex-direction:column;gap:12u}
+.bht-cmo-card li{display:grid;grid-template-columns:96u minmax(0,1fr);gap:14u;align-items:baseline;border-top:1u solid var(--rulec);padding-top:10u}
+.bht-cmo-card li span{font:800 13u/1.25 'Montserrat',Helvetica,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--acc)}
+.bht-cmo-card li p{font-size:19u;line-height:1.35;color:var(--fg)}
+.bht-cmo-card li.key span,.bht-cmo-card li.key b{color:#f1ce8f}
+.bht-cmo-card .bht-foot p{font-size:17u}
+.bht-cmo-grid{position:relative;display:grid;gap:4u;background:#050606;min-height:0}
+.bht-cmo-tile{position:relative;overflow:hidden;min-height:0}
+.bht-cmo-tile .lb{position:absolute;left:10u;bottom:10u;z-index:2;max-width:calc(100% - 20u);font:800 13u/1.25 'Montserrat',Helvetica,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#fffdf7;background:rgba(5,6,6,.74);border-left:3u solid #c9a46a;padding:5u 9u}
+.bht-tag.bht-cmo-tag{right:12u;bottom:12u}
+
+.bht-cine-context .bht-h{font-size:34u;max-width:none}
+.bht-cxt{display:grid;grid-template-columns:minmax(0,1fr) 330u;gap:22u;align-items:stretch;min-height:0;height:100%}
+.bht-cxt-outer{display:flex;flex-direction:column;gap:12u;border:2u dashed #c9a46a;border-radius:14u;padding:14u 18u 18u;min-width:0;min-height:0}
+.bht-cxt-big span,.bht-cxt-ev span,.bht-cxt-link .card span{display:block;font:800 13u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--acc);margin-bottom:5u}
+.bht-cxt-big p{font-size:20u;line-height:1.35;color:var(--fg)}
+.bht-cxt-inner{flex:1 1 auto;min-height:0;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:18u;align-items:center;background:#1a1d1f;border:2u solid #8c5a2b;border-radius:10u;padding:12u}
+.bht-cxt-pic{height:100%;min-height:220u;border-radius:6u}
+.bht-cxt-pic .bht-tag{font-size:9.5u;line-height:1.25}
+.bht-cxt-ev p{font-size:20u;line-height:1.35;color:var(--fg)}
+.bht-cxt-link{display:flex;flex-direction:column;justify-content:center;gap:10u;min-width:0}
+.bht-cxt-link .card{background:#1a1d1f;border-left:5u solid #8c5a2b;border-radius:10u;padding:14u 16u}
+.bht-cxt-link .card p{font-size:19u;line-height:1.35;color:var(--fg)}
+.bht-cxt-link .card.key{background:#c9a46a;border-left-color:#fffdf7}
+.bht-cxt-link .card.key span,.bht-cxt-link .card.key p,.bht-cxt-link .card.key b{color:#101213}
+.bht-cxt-link .dn{align-self:center;width:0;height:0;border-left:12u solid transparent;border-right:12u solid transparent;border-top:16u solid var(--acc)}
 `.replace(/(-?)(\d+(?:\.\d+)?)u\b/g,'calc($1$2*var(--u))')
  /* The sign goes inside calc(): -7u used to become -calc(7*var(--u)), which
     is invalid CSS, so the browser dropped the whole declaration. That is how

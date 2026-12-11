@@ -96,13 +96,60 @@ window.BEHISTORICAL_STUDENT_DECK = {
       }
     },
     {
-      "kind": "story-steps",
+      "kind": "cine-mosaic",
       "eyebrow": "I · From Company to Government · How to Compare",
       "title": "Three questions for every road.",
       "footer": "A map shows **where** power ended up. These questions show **how** it got there.",
       "kc": "Unit 6: Learning Objective B",
       "template": {
-        "steps": [
+        "tiles": [
+          {
+            "label": "I · Take over",
+            "visual": {
+              "ai": true,
+              "url": "../assets/images/topics/6-2/allahabad-proclamation-1858.jpg",
+              "alt": "A historical reconstruction, AI-generated: outside the red sandstone walls of a Mughal fort in India, 1858, a British official in a dark coat stands on a red-draped platform reading from a large paper, between ranks of British and Indian soldiers in red coats with rifles, while a crowd of Indian men in white cotton and turbans sits and listens and a Union flag flies",
+              "position": "50% 45%"
+            }
+          },
+          {
+            "label": "II · Asia, Pacific",
+            "visual": {
+              "ai": true,
+              "url": "../assets/images/topics/6-2/japanese-landing-taiwan-1895.jpg",
+              "alt": "A historical reconstruction, AI-generated: Japanese soldiers in dark blue uniforms with white cap covers and packs wade ashore from rowing boats onto a rocky beach on Taiwan in the rain, 1895, with steep forested hills behind them and gray steam warships trailing smoke offshore, while two officers point the way from a rock",
+              "position": "50% 45%"
+            }
+          },
+          {
+            "label": "III · War, diplomacy",
+            "visual": {
+              "ai": true,
+              "url": "../assets/images/topics/6-2/french-column-upper-niger-1890.jpg",
+              "alt": "A historical reconstruction, AI-generated: a French column on the upper Niger, about 1890: West African soldiers in red caps, dark blue jackets, red sashes and white trousers march along a red dirt track through dry savanna with baobab trees, behind French officers in white uniforms and helmets on horseback and porters carrying loads on their heads, with a stern-wheel steamer on the river beside them",
+              "position": "50% 55%"
+            }
+          },
+          {
+            "label": "IV · Settlers",
+            "visual": {
+              "ai": true,
+              "url": "../assets/images/topics/6-2/new-zealand-settler-farm-1860.jpg",
+              "alt": "A historical reconstruction, AI-generated: a settler farm in New Zealand, about 1860: on a hillside of burned tree stumps a settler guides a plough behind two oxen, a woman carries a bucket from a wooden cottage and a boy gathers sticks, and across the river stands a Māori village behind a wooden palisade, below hills of dense forest and tree ferns",
+              "position": "50% 50%"
+            }
+          },
+          {
+            "label": "V · Next door",
+            "visual": {
+              "ai": true,
+              "url": "../assets/images/topics/6-2/russian-troops-tashkent-1865.jpg",
+              "alt": "A historical reconstruction, AI-generated: Russian infantry in white tunics and white caps with neck-covers stand in ranks beside two bronze cannon, with a mounted officer, facing the long mud-brick walls and gate of Tashkent, 1865, with poplar trees, irrigation ditches and snow-capped mountains beyond",
+              "position": "50% 50%"
+            }
+          }
+        ],
+        "lines": [
           {
             "label": "Before",
             "text": "Who held power **before**?"
@@ -120,14 +167,23 @@ window.BEHISTORICAL_STUDENT_DECK = {
       }
     },
     {
-      "kind": "story-scene",
+      "kind": "cine-lower",
       "eyebrow": "I · From Company to Government · 1",
       "title": "Same land, new ruler.",
       "footer": "Historians call it **direct control**: the state itself, not a business, now governed.",
       "kc": "KC-5.2.I.A",
       "template": {
-        "caption": "Dutch East India Company warehouse and shipyard, Amsterdam (Mulder, for Commelin, 1693 to 1694)",
-        "steps": [
+        "inset": {
+          "caption": "Before: a company's warehouse, Amsterdam",
+          "visual": {
+            "url": "../assets/images/commons/voc-faaae0.jpg",
+            "alt": "A black-and-white engraving of a large three-storey warehouse with a central clock tower, with a shipyard in front of it where workers build a ship's hull among stacks of timber, and a sailing ship moored in the water in the foreground",
+            "credit": "Joseph Mulder · Public domain",
+            "ratio": 1.262,
+            "position": "50% 50%"
+          }
+        },
+        "beats": [
           {
             "label": "Companies",
             "text": "Companies ruled land with their **own soldiers**."
@@ -151,47 +207,45 @@ window.BEHISTORICAL_STUDENT_DECK = {
           }
         ],
         "visual": {
-          "url": "../assets/images/commons/voc-faaae0.jpg",
-          "alt": "A black-and-white engraving of a large three-storey warehouse with a central clock tower, with a shipyard in front of it where workers build a ship's hull among stacks of timber, and a sailing ship moored in the water in the foreground",
-          "credit": "Joseph Mulder, the Dutch East India Company's warehouse and shipyard, Amsterdam · Public domain",
-          "ratio": 1.262,
-          "position": "50% 50%"
+          "ai": true,
+          "url": "../assets/images/topics/6-2/allahabad-proclamation-1858.jpg",
+          "alt": "A historical reconstruction, AI-generated: outside the red sandstone walls of a Mughal fort in India, 1858, a British official in a dark coat stands on a red-draped platform reading from a large paper, between ranks of British and Indian soldiers in red coats with rifles, while a crowd of Indian men in white cotton and turbans sits and listens and a Union flag flies",
+          "position": "50% 45%"
         }
       }
     },
     {
-      "kind": "case-file",
+      "kind": "cine-handover",
       "eyebrow": "I · From Company to Government · 2",
       "title": "A king's colony becomes a country's.",
       "kc": "KC-5.2.I.A",
       "template": {
-        "tag": "A king's colony",
-        "place": "Congo",
-        "date": "1885 to 1908",
-        "rows": [
-          {
-            "label": "Before",
-            "text": "From 1885, **King Leopold II's own state**, not Belgium's"
-          },
-          {
-            "label": "Rule",
-            "text": "Agents forced people to collect **wild rubber**, with beatings, hostage-taking and killing"
-          },
-          {
-            "label": "Exposed",
-            "text": "Missionaries and a British consul, **Roger Casement** (1904), reported the abuses"
-          },
-          {
-            "label": "After",
-            "text": "1908: the Belgian Chamber (August) and Senate (September) vote to **annex** the Congo"
-          }
-        ],
+        "from": {
+          "tag": "Before · from 1885",
+          "name": "King Leopold II's own state",
+          "text": "Not Belgium's. Agents forced people to collect **wild rubber**, with beatings, hostage-taking and killing."
+        },
+        "act": {
+          "date": "1904 to 1908",
+          "text": "Missionaries and a British consul, **Roger Casement** (1904), report the abuses. In 1908 the Belgian Chamber (August) and Senate (September) vote to **annex** the Congo."
+        },
+        "to": {
+          "tag": "After · 1908",
+          "name": "The Belgian Congo",
+          "text": "Ruled by **Belgium**, a country, through its parliament."
+        },
         "provesLabel": "What it shows",
-        "proves": "A new ruler did not, by itself, end forced labor."
+        "proves": "A new ruler did not, by itself, end forced labor.",
+        "visual": {
+          "ai": true,
+          "url": "../assets/images/topics/6-2/belgian-chamber-congo-vote-1908.jpg",
+          "alt": "A historical reconstruction, AI-generated: a parliament chamber in Brussels, 1908, with dark wooden benches, marble columns and chandeliers, where bearded men in dark frock coats sit and stand, one deputy speaking with his hand raised while others raise theirs, and a clerk writes at a table below the presiding officer",
+          "position": "50% 40%"
+        }
       }
     },
     {
-      "kind": "split-mirror",
+      "kind": "cine-banner",
       "eyebrow": "II · New Flags over Asia and the Pacific",
       "title": "Old empires faded. New ones moved in.",
       "footer": "Here power often changed hands by a **treaty at the end of a war**. The islanders did not sign.",
@@ -219,42 +273,45 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "left": "Spain loses the Philippines and Guam, 1898, and sells most of its remaining islands, 1899",
             "right": "The **United States** takes the Philippines and Guam, and annexes Hawai'i, 1898; Germany takes part of New Guinea, 1884"
           }
-        ]
+        ],
+        "visual": {
+          "ai": true,
+          "url": "../assets/images/topics/6-2/japanese-landing-taiwan-1895.jpg",
+          "alt": "A historical reconstruction, AI-generated: Japanese soldiers in dark blue uniforms with white cap covers and packs wade ashore from rowing boats onto a rocky beach on Taiwan in the rain, 1895, with steep forested hills behind them and gray steam warships trailing smoke offshore, while two officers point the way from a rock",
+          "position": "50% 40%"
+        }
       }
     },
     {
-      "kind": "story-scene",
+      "kind": "cine-context",
       "eyebrow": "II · New Flags · Contextualize It",
       "title": "Contextualize: put one event inside the bigger story.",
       "footer": "The skill is 4.B: one specific event, the bigger story it sits in, and how they connect.",
       "kc": "KC-5.2.I.B",
       "template": {
-        "caption": "Utagawa Kokunimasa, \"Our army's great victory at Pyongyang Castle,\" 1894 (Library of Congress)",
-        "steps": [
-          {
-            "label": "The event",
-            "text": "In 1895 China gives **Taiwan** to Japan after losing a war."
-          },
-          {
-            "label": "Bigger story",
-            "text": "Japan had **industrialized quickly** after 1868 (Topic 5.6)."
-          },
-          {
-            "label": "Connect",
-            "text": "A new industrial power had **ships, an army** and the wish to be treated as a great power."
-          },
-          {
-            "label": "So",
-            "key": true,
-            "text": "Japan added an **overseas colony**, taken by treaty after a war, as European powers had done."
-          }
-        ],
+        "event": {
+          "label": "The event",
+          "text": "In 1895 China gives **Taiwan** to Japan after losing a war."
+        },
+        "bigger": {
+          "label": "The bigger story",
+          "text": "Japan had **industrialized quickly** after 1868 (Topic 5.6)."
+        },
+        "connect": {
+          "label": "Connect",
+          "text": "A new industrial power had **ships, an army** and the wish to be treated as a great power."
+        },
+        "so": {
+          "label": "So",
+          "text": "Japan added an **overseas colony**, taken by treaty after a war, as European powers had done."
+        },
         "visual": {
           "url": "../assets/images/topics/5-6/kokunimasa-pyongyang-victory-1894.jpg",
           "alt": "A colored Japanese woodblock print of Japanese army officers in dark uniforms and peaked caps, some on horseback, gathered around a map spread on the ground under a red and white rising-sun flag, with soldiers behind them",
           "credit": "Utagawa Kokunimasa, 1894 · Library of Congress 2008660405",
           "ratio": 0.683,
-          "position": "50% 40%"
+          "position": "50% 40%",
+          "fit": "contain"
         }
       }
     },
@@ -299,7 +356,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       }
     },
     {
-      "kind": "cause-chain",
+      "kind": "cine-chain",
       "eyebrow": "III · Africa: War and Diplomacy · 2",
       "title": "Warfare turned claims into control.",
       "footer": "By 1914 only **Ethiopia** and **Liberia** were still independent.",
@@ -333,21 +390,39 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "and",
           "helped by",
           "so"
-        ]
+        ],
+        "visual": {
+          "ai": true,
+          "url": "../assets/images/topics/6-2/french-column-upper-niger-1890.jpg",
+          "alt": "A historical reconstruction, AI-generated: a French column on the upper Niger, about 1890: West African soldiers in red caps, dark blue jackets, red sashes and white trousers march along a red dirt track through dry savanna with baobab trees, behind French officers in white uniforms and helmets on horseback and porters carrying loads on their heads, with a stern-wheel steamer on the river beside them",
+          "position": "50% 55%"
+        }
       }
     },
     {
-      "kind": "split-mirror",
+      "kind": "cine-mirror",
       "eyebrow": "IV · Settlers Who Came to Stay",
       "title": "Ask \"who moved in?\" and the two colonies split apart.",
       "footer": "France did something similar in **Algeria** after 1830.",
       "kc": "KC-5.2.I.D",
       "template": {
         "left": {
-          "name": "British India"
+          "name": "British India",
+          "visual": {
+            "ai": true,
+            "url": "../assets/images/topics/6-2/allahabad-proclamation-1858.jpg",
+            "alt": "A historical reconstruction, AI-generated: outside the red sandstone walls of a Mughal fort in India, 1858, a British official in a dark coat stands on a red-draped platform reading from a large paper, between ranks of British and Indian soldiers in red coats with rifles, while a crowd of Indian men in white cotton and turbans sits and listens and a Union flag flies",
+            "position": "40% 45%"
+          }
         },
         "right": {
-          "name": "New Zealand"
+          "name": "New Zealand",
+          "visual": {
+            "ai": true,
+            "url": "../assets/images/topics/6-2/new-zealand-settler-farm-1860.jpg",
+            "alt": "A historical reconstruction, AI-generated: a settler farm in New Zealand, about 1860: on a hillside of burned tree stumps a settler guides a plough behind two oxen, a woman carries a bucket from a wooden cottage and a boy gathers sticks, and across the river stands a Māori village behind a wooden palisade, below hills of dense forest and tree ferns",
+            "position": "50% 50%"
+          }
         },
         "rows": [
           {
@@ -369,7 +444,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       }
     },
     {
-      "kind": "branch-tree",
+      "kind": "cine-trio",
       "eyebrow": "V · Growing Next Door",
       "title": "Some empires never crossed an ocean.",
       "footer": "At home this was often called growth, not empire. For the people who lived there, **conquest and settlers looked the same**.",
@@ -377,7 +452,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "template": {
         "claimLabel": "A land empire",
         "claim": "They **conquered and settled** the land next to them.",
-        "branches": [
+        "panels": [
           {
             "label": "United States",
             "note": "West to the Pacific",
@@ -385,7 +460,13 @@ window.BEHISTORICAL_STUDENT_DECK = {
               "Louisiana, 1803",
               "Indian Removal, 1830",
               "Mexico, 1848"
-            ]
+            ],
+            "visual": {
+              "ai": true,
+              "url": "../assets/images/topics/6-2/us-railroad-settlers-plains-1868.jpg",
+              "alt": "A historical reconstruction, AI-generated: on the Great Plains in the late 1860s, a crew of workers lays iron rails beside a steam locomotive pulling a car of rails, with telegraph poles along the line, a train of covered wagons pulled by oxen on a trail, and a house built of sod",
+              "position": "35% 50%"
+            }
           },
           {
             "label": "Russia",
@@ -394,7 +475,13 @@ window.BEHISTORICAL_STUDENT_DECK = {
               "Tashkent, 1865",
               "Samarkand, 1868",
               "Kokand, 1876"
-            ]
+            ],
+            "visual": {
+              "ai": true,
+              "url": "../assets/images/topics/6-2/russian-troops-tashkent-1865.jpg",
+              "alt": "A historical reconstruction, AI-generated: Russian infantry in white tunics and white caps with neck-covers stand in ranks beside two bronze cannon, with a mounted officer, facing the long mud-brick walls and gate of Tashkent, 1865, with poplar trees, irrigation ditches and snow-capped mountains beyond",
+              "position": "50% 50%"
+            }
           },
           {
             "label": "Japan",
@@ -402,7 +489,13 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "items": [
               "Hokkaido, 1869",
               "Okinawa, 1879"
-            ]
+            ],
+            "visual": {
+              "ai": true,
+              "url": "../assets/images/topics/6-2/hokkaido-settlers-ainu-1870s.jpg",
+              "alt": "A historical reconstruction, AI-generated: Japanese settlers on Hokkaido in the 1870s, in dark work jackets and caps, saw a felled log and chop stumps in a birch and fir forest beside a muddy track and a row of new log barracks, a surveyor at a tripod, while two Ainu men in patterned robes stand beside their own thatched house",
+              "position": "40% 50%"
+            }
           }
         ]
       }
@@ -420,7 +513,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       }
     },
     {
-      "kind": "split-matrix",
+      "kind": "cine-matrix",
       "eyebrow": "Put It Together · The Whole Topic",
       "title": "Five roads to empire.",
       "template": {
@@ -438,35 +531,65 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "cells": [
               "India, 1858; the Congo, 1908",
               "A law: company or king to government"
-            ]
+            ],
+            "visual": {
+              "ai": true,
+              "url": "../assets/images/topics/6-2/allahabad-proclamation-1858.jpg",
+              "alt": "A historical reconstruction, AI-generated: outside the red sandstone walls of a Mughal fort in India, 1858, a British official in a dark coat stands on a red-draped platform reading from a large paper, between ranks of British and Indian soldiers in red coats with rifles, while a crowd of Indian men in white cotton and turbans sits and listens and a Union flag flies",
+              "position": "50% 45%"
+            }
           },
           {
             "label": "Asia and Pacific",
             "cells": [
               "Taiwan, 1895; the Philippines, 1898",
               "A treaty after a war"
-            ]
+            ],
+            "visual": {
+              "ai": true,
+              "url": "../assets/images/topics/6-2/japanese-landing-taiwan-1895.jpg",
+              "alt": "A historical reconstruction, AI-generated: Japanese soldiers in dark blue uniforms with white cap covers and packs wade ashore from rowing boats onto a rocky beach on Taiwan in the rain, 1895, with steep forested hills behind them and gray steam warships trailing smoke offshore, while two officers point the way from a rock",
+              "position": "50% 45%"
+            }
           },
           {
             "label": "War and diplomacy",
             "cells": [
               "Berlin, 1884 to 1885; French West Africa",
               "Rules in Europe, with conquest in Africa"
-            ]
+            ],
+            "visual": {
+              "ai": true,
+              "url": "../assets/images/topics/6-2/french-column-upper-niger-1890.jpg",
+              "alt": "A historical reconstruction, AI-generated: a French column on the upper Niger, about 1890: West African soldiers in red caps, dark blue jackets, red sashes and white trousers march along a red dirt track through dry savanna with baobab trees, behind French officers in white uniforms and helmets on horseback and porters carrying loads on their heads, with a stern-wheel steamer on the river beside them",
+              "position": "50% 55%"
+            }
           },
           {
             "label": "Settlers",
             "cells": [
               "New Zealand, from 1840",
               "A treaty, then settlers and wars"
-            ]
+            ],
+            "visual": {
+              "ai": true,
+              "url": "../assets/images/topics/6-2/new-zealand-settler-farm-1860.jpg",
+              "alt": "A historical reconstruction, AI-generated: a settler farm in New Zealand, about 1860: on a hillside of burned tree stumps a settler guides a plough behind two oxen, a woman carries a bucket from a wooden cottage and a boy gathers sticks, and across the river stands a Māori village behind a wooden palisade, below hills of dense forest and tree ferns",
+              "position": "50% 50%"
+            }
           },
           {
             "label": "Next door",
             "cells": [
               "The U.S., Russia, Japan",
               "Conquest, purchase, settlement"
-            ]
+            ],
+            "visual": {
+              "ai": true,
+              "url": "../assets/images/topics/6-2/russian-troops-tashkent-1865.jpg",
+              "alt": "A historical reconstruction, AI-generated: Russian infantry in white tunics and white caps with neck-covers stand in ranks beside two bronze cannon, with a mounted officer, facing the long mud-brick walls and gate of Tashkent, 1865, with poplar trees, irrigation ditches and snow-capped mountains beyond",
+              "position": "50% 50%"
+            }
           }
         ],
         "result": {
