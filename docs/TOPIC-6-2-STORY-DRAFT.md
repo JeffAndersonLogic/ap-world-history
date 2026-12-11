@@ -2,7 +2,7 @@
 
 **Status: Delegated to the independent reviewer loop (Jeff's standing rule of 2026-10-12).**
 
-**Resume here (2026-12-11):** Review pass 2 (20 findings) fixed and logged in the claim ledger. Next: review pass 3 on a fresh packet, then the topic audit in fix mode, the audit index and the Phase 10 report.
+**Resume here (2026-12-11):** Review passes 2 and 3 fixed and logged. Jeff asked on 2026-12-11 for ten new slide templates and photorealistic AI reconstructions in the style of Unit 4, made with the Canva connector (generate, place full-bleed, export 1920x1080). Next: the templates (round 14), the pictures (prompts in docs/TOPIC-6-2-IMAGE-PROMPTS.md), review pass 4 on the rebuilt deck, topic audit, report.
 Drafted 2026-12-08 from the CED source file, for the build Jeff started with "Build 6.2 for
 BeHistorical. Run it." The Phase 9 reviewers check this story against the CED source file and the
 scholarship; the record of what they found is in `docs/TOPIC-6-2-CLAIM-LEDGER.md`, under "Review

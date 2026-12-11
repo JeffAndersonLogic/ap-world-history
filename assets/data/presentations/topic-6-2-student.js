@@ -37,7 +37,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "visual": {
           "url": "../assets/images/commons/kongokonferenz-e96b3e.jpg",
           "alt": "A black-and-white engraving of men in dark coats around a long table in a panelled room, some seated and some standing, with a large map of Africa hanging on the wall behind them and a row of printed names along the bottom",
-          "credit": "Adalbert von Roessler, The Berlin Conference, 1884 · Public domain",
+          "credit": "After Adalbert von Roessler, Über Land und Meer, 1884 · Public domain",
           "ratio": 1.3,
           "position": "50% 40%",
           "fit": "contain"
@@ -246,7 +246,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "label": "So",
             "key": true,
-            "text": "Japan joined the **empire builders** with a colony taken in war."
+            "text": "Japan added an **overseas colony**, taken by treaty after a war, as European powers had done."
           }
         ],
         "visual": {
@@ -265,7 +265,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "footer": "The claims became borders later, through **dozens of treaties** and through **conquest**.",
       "kc": "KC-5.2.I.C",
       "template": {
-        "caption": "The Berlin Conference, engraving by Adalbert von Roessler, 1884",
+        "caption": "The Berlin Conference, engraving after Adalbert von Roessler, 1884",
         "steps": [
           {
             "label": "When",
@@ -292,7 +292,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "visual": {
           "url": "../assets/images/commons/kongokonferenz-e96b3e.jpg",
           "alt": "A black-and-white engraving of men in dark coats around a long table in a panelled room, some seated and some standing, with a large map of Africa hanging on the wall behind them and a row of printed names along the bottom",
-          "credit": "Adalbert von Roessler, The Berlin Conference, 1884 · Public domain",
+          "credit": "After Adalbert von Roessler, Über Land und Meer, 1884 · Public domain",
           "ratio": 1.3,
           "position": "50% 40%"
         }
@@ -340,7 +340,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "split-mirror",
       "eyebrow": "IV · Settlers Who Came to Stay",
       "title": "Ask \"who moved in?\" and the two colonies split apart.",
-      "footer": "France did something similar in **Algeria** after 1830. In a settler colony, the prize was **the land itself**.",
+      "footer": "France did something similar in **Algeria** after 1830.",
       "kc": "KC-5.2.I.D",
       "template": {
         "left": {
@@ -362,7 +362,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "Moved in",
-            "left": "About **1,000** top officials for about 230 million people; most went home",
+            "left": "About **1,000** top officials, with Indian clerks and soldiers, for about 230 million people; most expected to go home",
             "right": "**Settlers** who stayed: more than Māori by 1858"
           }
         ]
@@ -518,7 +518,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "visual": {
           "url": "../assets/images/commons/kongokonferenz-e96b3e.jpg",
           "alt": "A black-and-white engraving of men in dark coats around a long table in a panelled room, some seated and some standing, with a large map of Africa hanging on the wall behind them and a row of printed names along the bottom",
-          "credit": "Adalbert von Roessler, The Berlin Conference, 1884 · Public domain",
+          "credit": "After Adalbert von Roessler, Über Land und Meer, 1884 · Public domain",
           "ratio": 1.3,
           "position": "50% 40%",
           "fit": "contain"

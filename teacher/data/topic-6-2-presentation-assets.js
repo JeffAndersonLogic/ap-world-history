@@ -9,7 +9,7 @@
  * a Russian Central Asia scene). The question and landing slides open and
  * close on a real historical scene, under Jeff's standard of 2026-10-14.
  *
- * - kongokonferenz-e96b3e.jpg: Adalbert von Roessler, engraving of the Berlin
+ * - kongokonferenz-e96b3e.jpg: wood engraving after Adalbert von Roessler, the Berlin
  *   Conference, 1884 (Commons, public domain). The delegates' names are
  *   printed under the picture.
  * - voc-faaae0.jpg: Joseph Mulder, "'t Oost Indische Magazyn, en
@@ -26,7 +26,7 @@ const T=window.BEHISTORICAL_TEACHING;
 if(!T||!Array.isArray(T.slides))return;
 const by=id=>T.slides.find(s=>s.phase===id);
 const C='../assets/images/commons/';
-const BERLIN={url:C+'kongokonferenz-e96b3e.jpg',alt:'A black-and-white engraving of men in dark coats around a long table in a panelled room, some seated and some standing, with a large map of Africa hanging on the wall behind them and a row of printed names along the bottom',credit:'Adalbert von Roessler, The Berlin Conference, 1884 · Public domain',ratio:1.30,position:'50% 40%'};
+const BERLIN={url:C+'kongokonferenz-e96b3e.jpg',alt:'A black-and-white engraving of men in dark coats around a long table in a panelled room, some seated and some standing, with a large map of Africa hanging on the wall behind them and a row of printed names along the bottom',credit:'After Adalbert von Roessler, Über Land und Meer, 1884 · Public domain',ratio:1.30,position:'50% 40%'};
 const VOC={url:C+'voc-faaae0.jpg',alt:'A black-and-white engraving of a large three-storey warehouse with a central clock tower, with a shipyard in front of it where workers build a ship\'s hull among stacks of timber, and a sailing ship moored in the water in the foreground',credit:'Joseph Mulder, the Dutch East India Company\'s warehouse and shipyard, Amsterdam · Public domain',ratio:1.262,position:'50% 50%'};
 const KOKU={url:'../assets/images/topics/5-6/kokunimasa-pyongyang-victory-1894.jpg',alt:'A colored Japanese woodblock print of Japanese army officers in dark uniforms and peaked caps, some on horseback, gathered around a map spread on the ground under a red and white rising-sun flag, with soldiers behind them',credit:'Utagawa Kokunimasa, 1894 · Library of Congress 2008660405',ratio:0.683,position:'50% 40%'};
 const setTemplate=(phase,add)=>{const s=by(phase);if(s)s.template=Object.assign({},s.template||{},add);return s;};

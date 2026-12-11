@@ -251,13 +251,13 @@ window.BEHISTORICAL_TEACHING = {
       notes: {
         minutes: 1,
         keys: [
-          'Roessler engraving, Berlin, 1884',
+          'Engraving after Roessler, 1884',
           'A map of Africa on the wall',
           'No African at the table',
           'Predict one way a state gained land'
         ],
         land: [
-          'The picture is an engraving of the Berlin Conference by the German artist Adalbert von Roessler, 1884. The delegates\' names are printed under it; Bismarck, who hosted the conference, is among them.',
+          'The picture is a wood engraving of the Berlin Conference after a drawing by the German artist Adalbert von Roessler, published in the magazine Über Land und Meer in 1884. The delegates\' names are printed under it; Bismarck, who hosted the conference, is among them.',
           'It sets the question because it shows one road, diplomacy: Europeans deciding rules about a continent on the wall, with no African state invited.',
           'Sourcing caution: an engraving made for readers, not a photograph.'
         ],
@@ -466,7 +466,7 @@ window.BEHISTORICAL_TEACHING = {
           { label: 'The event', text: 'In 1895 China gives **Taiwan** to Japan after losing a war.' },
           { label: 'Bigger story', text: 'Japan had **industrialized quickly** after 1868 (Topic 5.6).' },
           { label: 'Connect', text: 'A new industrial power had **ships, an army** and the wish to be treated as a great power.' },
-          { label: 'So', key: true, text: 'Japan joined the **empire builders** with a colony taken in war.' }
+          { label: 'So', key: true, text: 'Japan added an **overseas colony**, taken by treaty after a war, as European powers had done.' }
         ]
       },
       notes: {
@@ -493,7 +493,7 @@ window.BEHISTORICAL_TEACHING = {
       kc: 'KC-5.2.I.C', title: 'Diplomacy: rules, not borders.',
       footer: 'The claims became borders later, through **dozens of treaties** and through **conquest**.',
       template: {
-        caption: 'The Berlin Conference, engraving by Adalbert von Roessler, 1884',
+        caption: 'The Berlin Conference, engraving after Adalbert von Roessler, 1884',
         steps: [
           { label: 'When', text: 'Berlin, **November 1884 to February 1885**.' },
           { label: 'Who', text: '**Fourteen states**. No African state was invited.' },
@@ -561,14 +561,14 @@ window.BEHISTORICAL_TEACHING = {
     {
       phase: 'settlers', kind: 'split-mirror', eyebrow: 'IV · Settlers Who Came to Stay',
       kc: 'KC-5.2.I.D', title: 'Ask "who moved in?" and the two colonies split apart.',
-      footer: 'France did something similar in **Algeria** after 1830. In a settler colony, the prize was **the land itself**.',
+      footer: 'France did something similar in **Algeria** after 1830.',
       template: {
         left: { name: 'British India' },
         right: { name: 'New Zealand' },
         rows: [
           { label: 'Before', left: 'The East India Company', right: 'Māori chiefs' },
           { label: 'How', left: 'An act of Parliament, 1858', right: 'The **Treaty of Waitangi**, 1840, then settlers and wars, 1845 to 1872' },
-          { label: 'Moved in', left: 'About **1,000** top officials for about 230 million people; most went home', right: '**Settlers** who stayed: more than Māori by 1858' }
+          { label: 'Moved in', left: 'About **1,000** top officials, with Indian clerks and soldiers, for about 230 million people; most expected to go home', right: '**Settlers** who stayed: more than Māori by 1858' }
         ]
       },
       notes: {
@@ -590,7 +590,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         ask: 'Which of the three questions makes India and New Zealand look most different?',
         listenFor: 'Who moved in: officials who would leave against settlers who stayed and took the land.',
-        ap: 'A difference with a reason: settlers wanted land to live on, so the fight was over land itself.'
+        ap: 'A difference with a reason: settlers wanted land to live on, so the fight was over land and who had authority over it. Keep this reason in the room\'s talk rather than on the slide: it is half of a Checkpoint 2 answer.'
       }
     },
     {

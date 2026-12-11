@@ -132,7 +132,7 @@ const MODULE07_EVIDENCE = {
     prompt: 'Make a claim comparing two processes by which state power shifted between 1750 and 1900. Use at least two cards from different roads. For each card, say who held power before and how it changed hands. Then explain one way the two processes were alike and one way they were different, and name one thing your cards cannot tell you.',
     cards: [
       picture('Kongokonferenz.jpg', 'The Berlin Conference, 1884',
-        'An engraving of the Berlin Conference by the German artist Adalbert von Roessler, 1884. The delegates\' names are printed under the picture.',
+        'A wood engraving of the Berlin Conference after a drawing by the German artist Adalbert von Roessler, published in the magazine Über Land und Meer, 1884. The delegates\' names are printed under the picture.',
         'NOTICE what hangs on the wall and who sits at the table. INFER what this picture shows about who made decisions about Africa in 1884. What can a picture of the conference not tell you about how the claims became borders?'),
       { title: 'The rules for claiming the coast',
         label: 'Treaty · General Act of the Berlin Conference, 26 February 1885, Articles 34 and 35',
@@ -147,11 +147,11 @@ const MODULE07_EVIDENCE = {
         label: 'Proclamation · Queen Victoria, read across India, 1 November 1858',
         sourceText: [
           '“We have resolved ... to take upon Ourselves the Government of the territories in India, heretofore administered ... by the Honourable East India Company ...”',
-          '“... all treaties and engagements made with them by or under the authority of the ... Company are by Us accepted, and will be scrupulously maintained ...”'
+          'To the Native Princes: “... all treaties and engagements made with them by or under the authority of the ... Company are by Us accepted, and will be scrupulously maintained ...”'
         ],
-        alt: 'Text plate. Queen Victoria\'s proclamation, 1 November 1858: “We have resolved ... to take upon Ourselves the Government of the territories in India, heretofore administered ... by the Honourable East India Company.” And: “all treaties and engagements made with them by or under the authority of the ... Company are by Us accepted, and will be scrupulously maintained.”',
+        alt: 'Text plate. Queen Victoria\'s proclamation, 1 November 1858: “We have resolved ... to take upon Ourselves the Government of the territories in India, heretofore administered ... by the Honourable East India Company.” And, to the Native Princes of India: “all treaties and engagements made with them by or under the authority of the ... Company are by Us accepted, and will be scrupulously maintained.”',
         caption: 'Issued in the Queen\'s name after Parliament ended the East India Company\'s rule in India in 1858.',
-        prompt: 'Who ruled India before, and who rules it now? What does the second sentence keep the same? Which road to empire does this document show?' },
+        prompt: 'Who ruled India before, and who rules it now? What does the second quotation say the Queen will keep? Which road to empire does this document show?' },
       { title: 'The Treaty of Waitangi',
         label: 'Treaty · British Crown and Māori chiefs, Waitangi, New Zealand, 6 February 1840 (English text)',
         sourceText: [
@@ -178,7 +178,7 @@ const MODULE07_EVIDENCE = {
         ],
         alt: 'Text plate. Treaty of Paris, 10 December 1898, Article III: “Spain cedes to the United States the archipelago known as the Philippine Islands.” And: “The United States will pay to Spain the sum of twenty million dollars ($20,000,000) within three months after the exchange of the ratifications of the present treaty.”',
         caption: 'The peace treaty that ended the Spanish-American War of 1898.',
-        prompt: 'Who gives up the islands, who gets them, and what is paid? Compare this card with the Taiwan card: what is alike about how power changed hands? Who lived on these islands, and is anyone from the islands a party to either treaty?' }
+        prompt: 'Who gives up the islands, who gets them, and what is paid? Compare this card with the Taiwan card: what is alike about how power changed hands? Who are the parties to each treaty, and is anyone from the islands themselves a party?' }
     ]
   },
   '6.3': {

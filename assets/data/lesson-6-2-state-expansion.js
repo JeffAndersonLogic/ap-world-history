@@ -51,7 +51,7 @@ window.BEHISTORICAL_LESSON = {
       kc: "A government takes over; war and diplomacy"
     },
     {
-      criteria: "I can give a specific example of a new power taking land in Asia or the Pacific, of a settler colony, and of a state growing next door, and explain what happened in each.",
+      criteria: "I can give a specific example of a new power taking land in Asia or the Pacific and the empire that lost it, of a settler colony, and of a state growing next door, and explain what happened in each.",
       kc: "New powers, settlers and land empires"
     },
     {
@@ -160,7 +160,7 @@ window.BEHISTORICAL_LESSON = {
         title: "Road 1: From Company to Government",
         bullets: [
           "Companies such as the **Dutch East India Company** and the **British East India Company** ruled land with their own soldiers. The first road was **a government taking over** from the company.",
-          "When the Dutch East India Company's charter ran out on 31 December 1799, the **Dutch government** took over its lands and debts, then pushed its rule across what is now Indonesia. Across the 1800s, states that held colonies also **tightened control** of them.",
+          "When the Dutch East India Company's charter ran out on 31 December 1799, the **Dutch government** took over its lands and debts. After Britain held Java during the wars with France (1811 to 1816), the Dutch state ruled again from 1816 and pushed its rule across what is now Indonesia. Across the 1800s, states that held colonies also **tightened control** of them.",
           "After the rebellion of 1857, Parliament ended company rule in India. On 1 November 1858 Queen Victoria's **proclamation** was read across India: the same land, a new ruler. In 1900 Britain took over the Royal Niger Company's lands in West Africa too."
         ],
         image: {
@@ -209,13 +209,13 @@ window.BEHISTORICAL_LESSON = {
           title: "The Berlin Conference, 1884",
           url: "../assets/images/commons/kongokonferenz-e96b3e.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:Kongokonferenz.jpg",
-          caption: "An engraving of the Berlin Conference by the German artist Adalbert von Roessler, 1884, with a map of Africa on the wall."
+          caption: "A wood engraving of the Berlin Conference after a drawing by the German artist Adalbert von Roessler, 1884, with a map of Africa on the wall."
         }
       },
       {
         title: "Road 4: Settlers Who Came to Stay",
         bullets: [
-          "In India around 1900, about a thousand British men in the top civil service ruled about 230 million people directly (Indian princes under British oversight ruled about 60 million more), and most British people there expected to go home.",
+          "In India around 1900, about a thousand British men in the top civil service, with Indian clerks and an army of mostly Indian soldiers, ruled about 230 million people directly (Indian princes under British oversight ruled about 60 million more), and most British people there expected to go home.",
           "In a **settler colony**, people from the ruling country moved in, took land and stayed. In New Zealand, British officials and Māori chiefs signed the **Treaty of Waitangi** on 6 February 1840. The English and Māori texts did not say the same thing.",
           "By 1858 settlers outnumbered Māori. Wars over authority and land were fought from 1845 to 1872, most in the 1860s, and the government took large areas of Māori land. France settled Algeria after 1830."
         ],
@@ -302,9 +302,9 @@ window.BEHISTORICAL_LESSON = {
       ],
       successCriteria: [
         "I can name a colony that passed from a company or a king to a government, say who held power before and after, and give one example each of diplomacy and of war in Africa.",
-        "I can give a specific example of a new power taking land in Asia or the Pacific, of a settler colony, and of a state growing next door, and explain what happened in each."
+        "I can give a specific example of a new power taking land in Asia or the Pacific and the empire that lost it, of a settler colony, and of a state growing next door, and explain what happened in each."
       ],
-      prompt: "Answer in three steps. (1) Name ONE colony that passed from a company or a king to a government. Say who held power before, who held it after, and about when. (2) Explain how European states used diplomacy AND war to expand in Africa, with one example of each. (3) Give one specific example of EACH of these, and say in a sentence what happened: a new power taking land in Asia or the Pacific; a settler colony; a state growing by conquering and settling the land next to it.",
+      prompt: "Answer in three steps. (1) Name ONE colony that passed from a company or a king to a government. Say who held power before, who held it after, and about when. (2) Explain how European states used diplomacy AND war to expand in Africa, with one example of each. (3) Give one specific example of EACH of these, and say in a sentence what happened: a new power taking land in Asia or the Pacific, and the empire that lost it; a settler colony; a state growing by conquering and settling the land next to it.",
       responseType: "Checkpoint 1",
       skill: "Comparison",
       terms: ["company", "Dutch East India Company", "British East India Company", "Royal Niger Company", "government", "direct control", "proclamation", "1858", "1799", "Leopold", "Congo", "Congo Free State", "annex", "1908", "Belgium", "Berlin Conference", "rules", "diplomacy", "treaty", "war", "warfare", "conquest", "French West Africa", "Asante", "Japan", "Taiwan", "1895", "United States", "Philippines", "1898", "Spain", "Portugal", "settler colony", "settlers", "New Zealand", "Waitangi", "Māori", "Maori", "Algeria", "Russia", "Central Asia", "Tashkent", "Hokkaido", "Ainu", "Louisiana", "Mexico", "neighboring", "land empire"],
