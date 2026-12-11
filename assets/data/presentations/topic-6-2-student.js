@@ -216,7 +216,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "Pacific",
-            "left": "Spain loses the Philippines and Guam, 1898, and sells its last islands, 1899",
+            "left": "Spain loses the Philippines and Guam, 1898, and sells most of its remaining islands, 1899",
             "right": "The **United States** takes the Philippines and Guam, and annexes Hawai'i, 1898; Germany takes part of New Guinea, 1884"
           }
         ]
@@ -277,11 +277,11 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "Rules",
-            "text": "Tell the other powers about a new coastal claim, and **actually control it**."
+            "text": "Tell the other powers about a new coastal claim, and **set up authority** there."
           },
           {
             "label": "Congo",
-            "text": "The powers accept **Leopold II's** claim."
+            "text": "Side treaties accept **Leopold II's** claim."
           },
           {
             "label": "Not",
@@ -320,7 +320,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "Tools",
-            "text": "Unit 5's **steamships, quinine, rifles** make wars short."
+            "text": "**Unit 5** tools (steamships, quinine, rifles) make wars short."
           },
           {
             "label": "Control",
@@ -329,8 +329,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
           }
         ],
         "links": [
-          "then",
-          "then",
+          "and",
+          "and",
           "helped by",
           "so"
         ]
@@ -362,7 +362,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "Moved in",
-            "left": "About **1,000** top officials for almost 300 million people; most went home",
+            "left": "About **1,000** top officials for about 230 million people; most went home",
             "right": "**Settlers** who stayed: more than Māori by 1858"
           }
         ]
@@ -451,7 +451,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "label": "War and diplomacy",
             "cells": [
               "Berlin, 1884 to 1885; French West Africa",
-              "Rules in Europe, then conquest"
+              "Rules in Europe, with conquest in Africa"
             ]
           },
           {

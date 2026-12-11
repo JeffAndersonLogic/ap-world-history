@@ -84,7 +84,7 @@ window.BEHISTORICAL_TEACHING = {
         'Britain: Burma; France: Vietnam, Cambodia, Laos; Germany: New Guinea, 1884',
         'Japan beats Qing China; Taiwan, 1895',
         'United States beats Spain; Philippines and Guam, $20 million, 1898',
-        'Hawai\'i annexed, 1898; Spain sells its last islands, 1899',
+        'Hawai\'i annexed, 1898; Spain sells most of its remaining islands, 1899',
         'Model 4.B: Taiwan inside Japan\'s industrialization'
       ] },
       { label: 'III', title: 'Africa: war and diplomacy', kc: 'KC-5.2.I.C', points: [
@@ -97,7 +97,7 @@ window.BEHISTORICAL_TEACHING = {
         'By 1914 only Ethiopia and Liberia independent'
       ] },
       { label: 'IV', title: 'Settlers who came to stay', kc: 'KC-5.2.I.D', points: [
-        'India: about 1,000 top officials, almost 300 million people',
+        'India: about 1,000 top officials, about 230 million people ruled directly',
         'Settler colony: people move in, take land, stay',
         'Treaty of Waitangi, 6 February 1840: two texts',
         'Settlers outnumber Māori by 1858',
@@ -124,7 +124,7 @@ window.BEHISTORICAL_TEACHING = {
       rows: [
         { label: 'Take over', cells: ['A company or a king', 'A law or proclamation (India, 1858; the Congo, 1908)', 'Officials'] },
         { label: 'Asia and Pacific', cells: ['Spain; Qing China', 'A treaty after a war (Taiwan, 1895; the Philippines, 1898)', 'Officials and soldiers'] },
-        { label: 'War and diplomacy', cells: ['African states and peoples', 'Rules agreed in Berlin, then treaties and conquest', 'Officials and soldiers'] },
+        { label: 'War and diplomacy', cells: ['African states and peoples', 'Rules agreed in Berlin, with treaties and conquest', 'Officials and soldiers'] },
         { label: 'Settlers', cells: ['Māori chiefs', 'A treaty, then settlers, wars and land taken (New Zealand)', 'Settlers who stayed'] },
         { label: 'Next door', cells: ['Native nations, Mexico, khanates, the Ainu, the Ryukyu kingdom', 'Purchase, conquest, settlement', 'Settlers'] }
       ]
@@ -137,7 +137,7 @@ window.BEHISTORICAL_TEACHING = {
       { term: 'Congo Free State', def: 'King Leopold II\'s own state in Central Africa, 1885 to 1908.' },
       { term: 'Annex', def: 'To take over a territory and make it part of your own state or empire.' },
       { term: 'Berlin Conference', def: 'The meeting of fourteen states, 1884 to 1885, that set rules for claiming African land.' },
-      { term: 'Effective occupation', def: 'The Berlin rule that a power had to actually control the coast it claimed.' },
+      { term: 'Effective occupation', def: 'The Berlin rule that a power claiming new land on the coast had to set up enough authority there to protect existing rights and trade.' },
       { term: 'Settler colony', def: 'A colony where people from the ruling country moved in, took land and stayed.' },
       { term: 'Treaty of Waitangi', def: 'The 1840 treaty between the British Crown and Māori chiefs in New Zealand.' },
       { term: 'Land empire', def: 'An empire built by conquering and settling neighboring land.' }
@@ -402,7 +402,7 @@ window.BEHISTORICAL_TEACHING = {
       notes: {
         minutes: 2,
         keys: [
-          'Berlin accepted Leopold\'s claim',
+          'Powers accepted Leopold\'s claim, 1884 to 1885',
           'His own state from 1885',
           'Forced rubber collection, violence',
           'Casement, 1904',
@@ -431,7 +431,7 @@ window.BEHISTORICAL_TEACHING = {
         rows: [
           { label: 'Asia', left: 'Portugal keeps small footholds: Goa, Macau, part of Timor', right: 'Britain takes Burma; France takes Vietnam, Cambodia and Laos' },
           { label: 'Taiwan', left: 'Qing China gives up Taiwan, 1895', right: '**Japan** takes Taiwan from China' },
-          { label: 'Pacific', left: 'Spain loses the Philippines and Guam, 1898, and sells its last islands, 1899', right: 'The **United States** takes the Philippines and Guam, and annexes Hawai\'i, 1898; Germany takes part of New Guinea, 1884' }
+          { label: 'Pacific', left: 'Spain loses the Philippines and Guam, 1898, and sells most of its remaining islands, 1899', right: 'The **United States** takes the Philippines and Guam, and annexes Hawai\'i, 1898; Germany takes part of New Guinea, 1884' }
         ]
       },
       notes: {
@@ -442,10 +442,10 @@ window.BEHISTORICAL_TEACHING = {
           'Two non-European powers: Japan, U.S.',
           'Taiwan: Shimonoseki, 1895',
           'Philippines: Treaty of Paris, $20 million',
-          'Spain sells its last islands, 1899'
+          'Spain sells most of its remaining islands, 1899'
         ],
         land: [
-          'In the 1500s Spain and Portugal led the first ocean empires; by the 1800s they were fading. Portugal kept only small footholds in Asia, such as Goa, Macau and part of Timor.',
+          'In the 1500s Spain and Portugal built great empires across the oceans; by the 1800s they were fading. Portugal kept only small footholds in Asia, such as Goa, Macau and part of Timor.',
           'Newer industrial powers moved in: Britain took Burma (1885 to 1886); France built French Indochina from Vietnam, Cambodia and Laos (1860s to 1893); Germany proclaimed a protectorate over part of New Guinea in 1884.',
           'Japan beat Qing China in 1894 to 1895; by the Treaty of Shimonoseki (17 April 1895), "China cedes to Japan in perpetuity and full sovereignty" the island of Formosa (Taiwan). The United States beat Spain in 1898; by the Treaty of Paris (10 December 1898), Spain ceded the Philippines and Guam (and Puerto Rico, in the Caribbean), and the United States paid $20 million. The United States annexed Hawai\'i in July 1898, five years after its queen was overthrown.',
           'In 1899 Spain sold the Caroline and Northern Mariana Islands to Germany.',
@@ -497,8 +497,8 @@ window.BEHISTORICAL_TEACHING = {
         steps: [
           { label: 'When', text: 'Berlin, **November 1884 to February 1885**.' },
           { label: 'Who', text: '**Fourteen states**. No African state was invited.' },
-          { label: 'Rules', text: 'Tell the other powers about a new coastal claim, and **actually control it**.' },
-          { label: 'Congo', text: 'The powers accept **Leopold II\'s** claim.' },
+          { label: 'Rules', text: 'Tell the other powers about a new coastal claim, and **set up authority** there.' },
+          { label: 'Congo', text: 'Side treaties accept **Leopold II\'s** claim.' },
           { label: 'Not', key: true, text: 'The conference **did not draw Africa\'s borders**.' }
         ]
       },
@@ -507,7 +507,7 @@ window.BEHISTORICAL_TEACHING = {
         keys: [
           '15 Nov. 1884 to 26 Feb. 1885',
           'Fourteen states; no African state',
-          'Art. 34: notify; Art. 35: control',
+          'Art. 34: notify; Art. 35: authority',
           'Rules for new claims on the coast',
           'Did not draw the borders',
           'Myth: "Berlin divided Africa"'
@@ -515,8 +515,8 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'The conference met in Berlin from 15 November 1884 to 26 February 1885, when the General Act was signed. Fourteen states sent representatives; no African state was invited, and the Sultan of Zanzibar\'s request to send one was refused.',
           'In 1870, apart from French Algeria and the British and Boer lands in the south, European states held mostly trading posts on Africa\'s coasts.',
-          'Article 34: a power taking new land on the African coast must notify the other signatories. Article 35: the signatories "recognize the obligation to insure the establishment of authority in the regions occupied by them on the coasts" (effective occupation). Both apply to new coastal claims. Students read both in the Evidence Lab.',
-          'The conference did not draw Africa\'s borders. Recent scholarship finds that the only borders it set were the Congo region\'s, later revised; most borders were drawn over the next two decades in treaties between European powers.'
+          'Article 34: a power taking new land on the African coast must notify the other signatories. Article 35: the signatories "recognize the obligation to insure the establishment of authority in the regions occupied by them on the coasts of the African Continent sufficient to protect existing rights, and, as the case may be, freedom of trade and of transit" (effective occupation). It does not say "control," and protectorates were outside it. Both apply to new coastal claims. Students read both in the Evidence Lab.',
+          'The conference did not draw Africa\'s borders. Even the Congo association\'s borders were set in separate treaties signed alongside it, and later revised. The United States (April 1884), Germany (November 1884) and the other powers recognized Leopold\'s association in separate agreements before and during the conference, not in the General Act. Most borders were drawn over the next two decades in treaties between European powers.'
         ],
         ask: 'What did the Berlin Conference decide, and what did it not decide?',
         listenFor: 'It set rules for claiming land; it did not divide Africa or draw the borders.',
@@ -532,10 +532,10 @@ window.BEHISTORICAL_TEACHING = {
           { label: 'Rules', text: 'Claims agreed among the powers in **Europe**.' },
           { label: 'Treaties', text: 'Agents press **treaties** on African rulers.' },
           { label: 'Armies', text: '**France** moves inland from Senegal; **Britain** fights the Asante.' },
-          { label: 'Tools', text: 'Unit 5\'s **steamships, quinine, rifles** make wars short.' },
+          { label: 'Tools', text: '**Unit 5** tools (steamships, quinine, rifles) make wars short.' },
           { label: 'Control', key: true, text: '**French West Africa** from 1895; Britain takes the Niger lands, 1900.' }
         ],
-        links: ['then', 'then', 'helped by', 'so']
+        links: ['and', 'and', 'helped by', 'so']
       },
       notes: {
         minutes: 2,
@@ -548,14 +548,14 @@ window.BEHISTORICAL_TEACHING = {
           'Unit 5 tools: bridge only'
         ],
         land: [
-          'Diplomacy and war worked together: rules among the European powers, treaties pressed on African rulers (who often did not understand them as giving away their land), and armies.',
+          'Diplomacy and war worked together: rules among the European powers, treaties pressed on African rulers (who often did not understand them as giving away their land), and armies. Wars and treaties had begun before Berlin (the Asante war of 1873 to 1874, France inland from Senegal from the late 1870s, Stanley\'s and Brazza\'s treaties from 1879, Britain in Egypt in 1882) and sped up after it.',
           'France sent armies inland from Senegal from the late 1870s and joined its conquests into the federation of French West Africa, begun in 1895. Samory Touré fought France until his capture on 29 September 1898 (6.3 tells his side). Britain fought the Asante kingdom more than once and took over the Royal Niger Company\'s lands on 1 January 1900. These are the CED\'s optional examples: Britain and France in West Africa.',
           'Industrial tools from Unit 5, steamships, quinine against malaria and faster-firing rifles, made many of these wars short and one-sided. Name them; do not reteach them.',
           'By 1914 only Ethiopia and Liberia were still independent.'
         ],
         ask: 'How did a claim made in Europe become control in Africa?',
         listenFor: 'Treaties with African rulers, then armies, made quicker by new tools.',
-        ap: 'Three questions: before, African states and peoples; how, diplomacy and then war; who moved in, mostly officials and soldiers.'
+        ap: 'Three questions: before, African states and peoples; how, diplomacy and war together; who moved in, mostly officials and soldiers.'
       }
     },
     {
@@ -568,7 +568,7 @@ window.BEHISTORICAL_TEACHING = {
         rows: [
           { label: 'Before', left: 'The East India Company', right: 'Māori chiefs' },
           { label: 'How', left: 'An act of Parliament, 1858', right: 'The **Treaty of Waitangi**, 1840, then settlers and wars, 1845 to 1872' },
-          { label: 'Moved in', left: 'About **1,000** top officials for almost 300 million people; most went home', right: '**Settlers** who stayed: more than Māori by 1858' }
+          { label: 'Moved in', left: 'About **1,000** top officials for about 230 million people; most went home', right: '**Settlers** who stayed: more than Māori by 1858' }
         ]
       },
       notes: {
@@ -582,10 +582,10 @@ window.BEHISTORICAL_TEACHING = {
           'Algeria after 1830'
         ],
         land: [
-          'Around 1900 the Indian Civil Service had about a thousand British men, governing almost 300 million people with Indian clerks and an army of mostly Indian soldiers. Most British people in India expected to go home.',
+          'Around 1900 the Indian Civil Service had about a thousand British men, governing about 230 million people directly (about 294 million in the 1901 census counted the princely states, which Indian princes ruled under British oversight) with Indian clerks and an army of mostly Indian soldiers. Most British people in India expected to go home.',
           'A settler colony was different: large numbers of people from the ruling country moved in, took land and stayed. New Zealand is the CED\'s example.',
           'On 6 February 1840, British officials and Māori chiefs signed the Treaty of Waitangi at Waitangi. The English text says the chiefs "cede to Her Majesty the Queen of England absolutely and without reservation all the rights and powers of Sovereignty." Most chiefs signed the Māori text, which used kāwanatanga, closer to "governorship," and guaranteed the chiefs full authority (tino rangatiratanga) over their lands.',
-          'Settlers outnumbered Māori by 1858. Wars over authority and land were fought from 1845 to 1872, most in the 1860s (the first, in the north in 1845, began when Hōne Heke cut down the British flagpole at Kororāreka), and under the New Zealand Settlements Act of 1863 the government took large areas of land from Māori it called rebels.',
+          'Settlers outnumbered Māori by 1858. Wars over authority and land were fought from 1845 to 1872, most in the 1860s (the first, in the north, began on 11 March 1845, when Hōne Heke\'s men felled the British flagstaff at Kororāreka for the fourth time and the town was attacked), and under the New Zealand Settlements Act of 1863 the government took large areas of land from Māori it called rebels.',
           'France invaded Algeria in 1830, and European settlers followed. Students read the Treaty of Waitangi in the Evidence Lab.'
         ],
         ask: 'Which of the three questions makes India and New Zealand look most different?',
@@ -618,7 +618,7 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'The United States bought Louisiana from France in 1803; after the Indian Removal Act of 1830 Native nations were forced west of the Mississippi; and in the war with Mexico that ended in 1848 it took California and the Southwest. Settlers and railroads followed.',
           'Russia pushed into Central Asia: it took Tashkent in 1865 and Samarkand in 1868, absorbed the khanate of Kokand in 1876, and made Bukhara and Khiva protectorates.',
-          'Japan made the island of Ezo, just across the narrow Tsugaru Strait from its main island, part of Japan in 1869, renamed it Hokkaido and sent settlers onto the land of the Ainu people; in 1879 it ended the Ryukyu kingdom and made it Okinawa Prefecture.',
+          'Japan formally annexed all of the island of Ezo, just across the narrow Tsugaru Strait from its main island, in 1869 (its southern tip had been held through the Matsumae domain since the 1600s), renamed it Hokkaido and sent settlers onto the land of the Ainu people; in 1879 it ended the Ryukyu kingdom and made it Okinawa Prefecture.',
           'Because the land was next door, it was often called growth or expansion at home. The CED calls it what it was: conquering and settling neighboring territories.'
         ],
         ask: 'Why might people at home not call this "empire"?',
@@ -661,7 +661,7 @@ window.BEHISTORICAL_TEACHING = {
         rows: [
           { label: 'Take over', cells: ['India, 1858; the Congo, 1908', 'A law: company or king to government'] },
           { label: 'Asia and Pacific', cells: ['Taiwan, 1895; the Philippines, 1898', 'A treaty after a war'] },
-          { label: 'War and diplomacy', cells: ['Berlin, 1884 to 1885; French West Africa', 'Rules in Europe, then conquest'] },
+          { label: 'War and diplomacy', cells: ['Berlin, 1884 to 1885; French West Africa', 'Rules in Europe, with conquest in Africa'] },
           { label: 'Settlers', cells: ['New Zealand, from 1840', 'A treaty, then settlers and wars'] },
           { label: 'Next door', cells: ['The U.S., Russia, Japan', 'Conquest, purchase, settlement'] }
         ],

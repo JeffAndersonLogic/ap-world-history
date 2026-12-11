@@ -135,9 +135,9 @@ window.BEHISTORICAL_LESSON = {
       { label: "New Zealand", detail: "Road 4: a British settler colony after the Treaty of Waitangi, 1840; by 1858 settlers outnumbered Māori." },
       { label: "American West", detail: "Road 5: the United States bought Louisiana (1803) and took California and the Southwest from Mexico (1848)." },
       { label: "Central Asia", detail: "Road 5: Russia took Tashkent (1865) and Samarkand (1868)." },
-      { label: "Hokkaido", detail: "Road 5: Japan made Ezo part of Japan in 1869, renamed it Hokkaido and sent settlers." }
+      { label: "Hokkaido", detail: "Road 5: Japan formally annexed all of Ezo in 1869, renamed it Hokkaido and sent settlers." }
     ],
-    prompt: "Britain took India and New Zealand; Russia took Central Asia. Which of these places were far across the ocean from the state that took them, and which were next door? How might that difference change who moved in?"
+    prompt: "Britain ruled India and New Zealand; Russia took Central Asia. Which of these places were far across the ocean from the state that took them, and which were next door? How might that difference change who moved in?"
   },
 
   deepReading: {
@@ -160,7 +160,7 @@ window.BEHISTORICAL_LESSON = {
         title: "Road 1: From Company to Government",
         bullets: [
           "Companies such as the **Dutch East India Company** and the **British East India Company** ruled land with their own soldiers. The first road was **a government taking over** from the company.",
-          "When the Dutch East India Company's charter ran out on 31 December 1799, the **Dutch government** took over its lands and debts, then pushed its rule across what is now Indonesia: states also **tightened control** of colonies they already held.",
+          "When the Dutch East India Company's charter ran out on 31 December 1799, the **Dutch government** took over its lands and debts, then pushed its rule across what is now Indonesia. Across the 1800s, states that held colonies also **tightened control** of them.",
           "After the rebellion of 1857, Parliament ended company rule in India. On 1 November 1858 Queen Victoria's **proclamation** was read across India: the same land, a new ruler. In 1900 Britain took over the Royal Niger Company's lands in West Africa too."
         ],
         image: {
@@ -173,7 +173,7 @@ window.BEHISTORICAL_LESSON = {
       {
         title: "A King's Colony: The Congo",
         bullets: [
-          "At the Berlin Conference, 1884 to 1885, the powers accepted King Leopold II's claim to a huge territory in Central Africa. From 1885 the **Congo Free State** was **his own state**, not Belgium's.",
+          "Before and during the Berlin Conference, 1884 to 1885, the United States and the European powers signed separate agreements accepting King Leopold II's claim to a huge territory in Central Africa. From 1885 the **Congo Free State** was **his own state**, not Belgium's.",
           "His agents forced people to collect wild rubber, with beatings, hostage-taking and killing. Reports from missionaries and from the British consul **Roger Casement** (1904) exposed it.",
           "In 1908 the Belgian parliament voted (the Chamber in August, the Senate in September) to **annex** the Congo. Forced labor went on under Belgian rule."
         ],
@@ -215,7 +215,7 @@ window.BEHISTORICAL_LESSON = {
       {
         title: "Road 4: Settlers Who Came to Stay",
         bullets: [
-          "In India around 1900, about a thousand British men in the top civil service ruled almost 300 million people, and most British people there expected to go home.",
+          "In India around 1900, about a thousand British men in the top civil service ruled about 230 million people directly (Indian princes under British oversight ruled about 60 million more), and most British people there expected to go home.",
           "In a **settler colony**, people from the ruling country moved in, took land and stayed. In New Zealand, British officials and Māori chiefs signed the **Treaty of Waitangi** on 6 February 1840. The English and Māori texts did not say the same thing.",
           "By 1858 settlers outnumbered Māori. Wars over authority and land were fought from 1845 to 1872, most in the 1860s, and the government took large areas of Māori land. France settled Algeria after 1830."
         ],
@@ -282,7 +282,7 @@ window.BEHISTORICAL_LESSON = {
       { label: "Connect them", text: "Say how the bigger story explains the specific thing. Example: \"Because so many trucks were competing for the best corners, the council set rules for who could claim a spot, so the owners would not fight over them.\"" },
       { label: "Write it in one sentence", text: "Use this frame: \"[Specific thing] happened inside [bigger story]: [how the bigger story explains it].\"" }
     ],
-    prompt: "Now do it with the Berlin Conference. Between November 1884 and February 1885, fourteen states met in Berlin to agree on rules for claiming African land. First, describe the specific thing in your own words, using the reading: who met, who was not invited, and what rules they agreed. Second, name ONE bigger story from Unit 5 or Topic 6.1 that the conference is part of: rivalry among the industrial powers after 1871, factories that needed raw materials and new markets, or new tools such as steamships and quinine that let Europeans reach inland Africa. Third, explain how that bigger story helps explain why the powers met and made rules. Fourth, write one sentence with the frame.",
+    prompt: "Now do it with the Berlin Conference. Between November 1884 and February 1885, a conference about Africa met in Berlin. First, describe the specific thing in your own words, using the reading: who met, who was not invited, and what rules they agreed. Second, name ONE bigger story from Unit 5 or Topic 6.1 that the conference is part of: rivalry among the industrial powers after 1871, factories that needed raw materials and new markets, or new tools such as steamships and quinine that let Europeans reach inland Africa. Third, explain how that bigger story helps explain why the powers met and made rules. Fourth, write one sentence with the frame.",
     criteria: [
       "I described the specific thing: who met, where, when, and what they agreed.",
       "I named one bigger story the conference is part of, with a detail from Unit 5 or Topic 6.1.",
@@ -339,7 +339,7 @@ window.BEHISTORICAL_LESSON = {
   primarySource: {
     title: "Primary Source: Queen Victoria's Proclamation (1 November 1858)",
     intro: "After the rebellion of 1857, Parliament ended the East India Company's rule in India. On 1 November 1858 this proclamation, in Queen Victoria's name, was read in cities across India. These are two passages from it, in its own words. \"Divers\" means several; \"heretofore\" means until now; \"by these Presents\" means by this document. The Queen calls herself \"We.\"",
-    text: "Whereas, for divers weighty reasons, We have resolved, by and with the advice and consent of the Lords Spiritual and Temporal, and Commons, in Parliament assembled, to take upon Ourselves the Government of the territories in India, heretofore administered in trust for Us by the Honourable East India Company: Now, therefore, We do by these Presents notify and declare that, by the advice and consent aforesaid, We have taken upon Ourselves the said Government. ... We hereby announce to the Native Princes of India that all treaties and engagements made with them by or under the authority of the Honourable East India Company are by Us accepted, and will be scrupulously maintained. (Proclamation by the Queen in Council to the Princes, Chiefs, and People of India, 1 November 1858)",
+    text: "Whereas, for divers weighty reasons, We have resolved, by and with the advice and consent of the Lords Spiritual and Temporal, and Commons, in Parliament assembled, to take upon Ourselves the Government of the territories in India, heretofore administered in trust for Us by the Honourable East India Company: Now, therefore, We do by these Presents notify and declare that, by the advice and consent aforesaid, We have taken upon Ourselves the said Government. ... We hereby announce to the Native Princes of India that all treaties and engagements made with them by or under the authority of the Honourable East India Company are by Us accepted, and will be scrupulously maintained ... (Proclamation by the Queen in Council to the Princes, Chiefs, and People of India, 1 November 1858)",
     questions: [
       "Who ruled India before this proclamation, and who rules it after? Which words show the change?",
       "The proclamation keeps the Company's treaties with India's princes. What does that tell you about what changed and what stayed the same?",

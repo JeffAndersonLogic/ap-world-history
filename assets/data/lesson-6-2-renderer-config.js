@@ -29,19 +29,21 @@
       "title": "The rules for claiming the coast",
       "label": "Treaty · General Act of the Berlin Conference, 26 February 1885, Articles 34 and 35",
       "sourceText": [
-        "Art. 34: “Any Power which henceforth takes possession of a tract of land on the coasts of the African Continent outside of its present possessions ... shall accompany the respective act with a notification thereof, addressed to the other Signatory Powers of the present Act ...”",
-        "Art. 35: “The Signatory Powers of the present Act recognize the obligation to insure the establishment of authority in the regions occupied by them on the coasts of the African Continent sufficient to protect existing rights ...”"
+        "Art. 34: a Power taking “possession of a tract of land on the coasts of the African Continent” must send “a notification thereof, addressed to the other Signatory Powers ...”",
+        "Art. 35: the Powers must establish “authority in the regions occupied ... sufficient to protect existing rights ...”"
       ],
+      "alt": "Text plate. Article 34 of the General Act of the Berlin Conference, 26 February 1885: a Power taking “possession of a tract of land on the coasts of the African Continent” must send “a notification thereof, addressed to the other Signatory Powers.” Article 35: the Powers must establish “authority in the regions occupied ... sufficient to protect existing rights.”",
       "caption": "Two of the rules the powers agreed at Berlin. They apply to new claims on the coast.",
-      "prompt": "Who must a power tell when it takes new land, and who is not on that list? What does Article 35 say a power must do to keep a claim? Which tool, diplomacy or war, does this document show, and which tool would a power need to obey Article 35?"
+      "prompt": "Who must a power tell when it takes new land, and who is not on that list? What does Article 35 say a power must set up in the places it occupies? Which tool, diplomacy or war, does this document show, and which tool would a power need to obey Article 35?"
     },
     {
       "title": "A new ruler for India",
       "label": "Proclamation · Queen Victoria, read across India, 1 November 1858",
       "sourceText": [
-        "“... We have resolved ... to take upon Ourselves the Government of the territories in India, heretofore administered in trust for Us by the Honourable East India Company ...”",
-        "“We hereby announce to the Native Princes of India that all treaties and engagements made with them by or under the authority of the Honourable East India Company are by Us accepted, and will be scrupulously maintained.”"
+        "“We have resolved ... to take upon Ourselves the Government of the territories in India, heretofore administered ... by the Honourable East India Company ...”",
+        "“... all treaties and engagements made with them by or under the authority of the ... Company are by Us accepted, and will be scrupulously maintained ...”"
       ],
+      "alt": "Text plate. Queen Victoria's proclamation, 1 November 1858: “We have resolved ... to take upon Ourselves the Government of the territories in India, heretofore administered ... by the Honourable East India Company.” And: “all treaties and engagements made with them by or under the authority of the ... Company are by Us accepted, and will be scrupulously maintained.”",
       "caption": "Issued in the Queen's name after Parliament ended the East India Company's rule in India in 1858.",
       "prompt": "Who ruled India before, and who rules it now? What does the second sentence keep the same? Which road to empire does this document show?"
     },
@@ -52,6 +54,7 @@
         "Art. 1: the chiefs “cede to Her Majesty the Queen of England absolutely and without reservation all the rights and powers of Sovereignty” over their territories.",
         "Art. 2: the Queen “confirms and guarantees to the Chiefs and Tribes of New Zealand ... the full exclusive and undisturbed possession of their Lands ...”"
       ],
+      "alt": "Text plate. Treaty of Waitangi, English text, 6 February 1840. Article 1: the chiefs “cede to Her Majesty the Queen of England absolutely and without reservation all the rights and powers of Sovereignty” over their territories. Article 2: the Queen “confirms and guarantees to the Chiefs and Tribes of New Zealand ... the full exclusive and undisturbed possession of their Lands.”",
       "caption": "The English text. Most chiefs signed a text in the Māori language, which used a word closer to \"governorship\" and promised the chiefs full authority over their lands. Settlers outnumbered Māori by 1858.",
       "prompt": "What does Article 1 give the Queen, and what does Article 2 promise the chiefs? Read the caption: why might the two texts lead to conflict once settlers wanted land? How is this road different from the one the India card shows?"
     },
@@ -60,8 +63,9 @@
       "label": "Treaty · Treaty of Shimonoseki, Japan and Qing China, 17 April 1895, Article 2",
       "sourceText": [
         "“China cedes to Japan in perpetuity and full sovereignty the following territories, together with all fortifications, arsenals, and public property thereon: ...”",
-        "“(b) The island of Formosa, together with all the islands appertaining or belonging to said island of Formosa.”"
+        "“(b) The island of Formosa, together with all islands appertaining or belonging to the said island of Formosa.”"
       ],
+      "alt": "Text plate. Treaty of Shimonoseki, 17 April 1895, Article 2: “China cedes to Japan in perpetuity and full sovereignty the following territories, together with all fortifications, arsenals, and public property thereon: (b) The island of Formosa, together with all islands appertaining or belonging to the said island of Formosa.”",
       "caption": "The peace treaty that ended the war between Japan and Qing China, 1894 to 1895. Formosa is Taiwan.",
       "prompt": "Who gives up the island, and who gets it? How did power change hands here: by a law, by a treaty after a war, or by settlement? What does this card show about who could build an empire by 1895?"
     },
@@ -72,6 +76,7 @@
         "“Spain cedes to the United States the archipelago known as the Philippine Islands ...”",
         "“The United States will pay to Spain the sum of twenty million dollars ($20,000,000) within three months after the exchange of the ratifications of the present treaty.”"
       ],
+      "alt": "Text plate. Treaty of Paris, 10 December 1898, Article III: “Spain cedes to the United States the archipelago known as the Philippine Islands.” And: “The United States will pay to Spain the sum of twenty million dollars ($20,000,000) within three months after the exchange of the ratifications of the present treaty.”",
       "caption": "The peace treaty that ended the Spanish-American War of 1898.",
       "prompt": "Who gives up the islands, who gets them, and what is paid? Compare this card with the Taiwan card: what is alike about how power changed hands? Who lived on these islands, and is anyone from the islands a party to either treaty?"
     }
