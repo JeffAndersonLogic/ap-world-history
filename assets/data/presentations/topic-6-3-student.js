@@ -37,7 +37,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "visual": {
           "ai": true,
           "url": "../assets/images/topics/6-3/kumasi-asante-council-1900.jpg",
-          "alt": "A historical reconstruction, AI-generated: in a courtyard of Asante buildings with red-ochre lower walls and thatched roofs, chiefs and elders wrapped in kente and dark patterned cloth sit on carved wooden stools under large red state umbrellas, with oil palms beyond the walls in late golden light",
+          "alt": "A historical reconstruction, AI-generated: in a courtyard of Asante buildings with carved relief patterns on white walls, red-ochre bases and thatched roofs, an elder in gold and green kente holding a gold-topped staff stands beside three seated elders, one of them an older woman, on carved wooden stools under large red state umbrellas, with attendants behind them in late golden light",
           "position": "50% 45%"
         }
       }
@@ -106,7 +106,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "visual": {
               "ai": true,
               "url": "../assets/images/topics/6-3/andes-rising-1780.jpg",
-              "alt": "A historical reconstruction, AI-generated: on a high grassland plain below snow-capped mountains, a Native leader in a dark coat and black three-cornered hat sits on a horse holding up a paper before a large crowd of Andean men in red striped wool ponchos and brimmed hats, with llamas and a whitewashed colonial church behind them",
+              "alt": "A historical reconstruction, AI-generated: on a high grassland plain below snow-capped mountains, a Native leader in a dark coat and black three-cornered hat sits on a horse holding up a paper before a large crowd of Andean men and women in red striped wool ponchos and shawls and round brimmed hats, with llamas, stone walls and a whitewashed colonial church behind them",
               "position": "50% 40%"
             }
           },
@@ -197,7 +197,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "visual": {
           "ai": true,
           "url": "../assets/images/topics/6-3/andes-rising-1780.jpg",
-          "alt": "A historical reconstruction, AI-generated: on a high grassland plain below snow-capped mountains, a Native leader in a dark coat and black three-cornered hat sits on a horse holding up a paper before a large crowd of Andean men in red striped wool ponchos and brimmed hats, with llamas and a whitewashed colonial church behind them",
+          "alt": "A historical reconstruction, AI-generated: on a high grassland plain below snow-capped mountains, a Native leader in a dark coat and black three-cornered hat sits on a horse holding up a paper before a large crowd of Andean men and women in red striped wool ponchos and shawls and round brimmed hats, with llamas, stone walls and a whitewashed colonial church behind them",
           "position": "50% 40%"
         }
       }
@@ -241,7 +241,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "visual": {
           "ai": true,
           "url": "../assets/images/topics/6-3/meerut-sepoys-1857.jpg",
-          "alt": "A historical reconstruction, AI-generated: Indian soldiers in red coats with white cross-belts and white trousers, holding long rifles, crowd a dusty parade ground at dusk, some on horseback, while dark smoke rises from behind the trees and low barracks of the cantonment at Meerut",
+          "alt": "A historical reconstruction, AI-generated: Indian soldiers in red coats with white cross-belts, white trousers and white cloth caps, holding long rifles, crowd a dusty parade ground at dusk, one on horseback pointing toward the road, while dark smoke rises from behind the trees and low barracks of the cantonment at Meerut",
           "position": "50% 45%"
         }
       }
@@ -267,7 +267,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "visual": {
             "ai": true,
             "url": "../assets/images/topics/6-3/kumasi-asante-council-1900.jpg",
-            "alt": "A historical reconstruction, AI-generated: in a courtyard of Asante buildings with red-ochre lower walls and thatched roofs, chiefs and elders wrapped in kente and dark patterned cloth sit on carved wooden stools under large red state umbrellas, with oil palms beyond the walls in late golden light",
+            "alt": "A historical reconstruction, AI-generated: in a courtyard of Asante buildings with carved relief patterns on white walls, red-ochre bases and thatched roofs, an elder in gold and green kente holding a gold-topped staff stands beside three seated elders, one of them an older woman, on carved wooden stools under large red state umbrellas, with attendants behind them in late golden light",
             "position": "50% 45%"
           }
         },
@@ -535,7 +535,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "visual": {
               "ai": true,
               "url": "../assets/images/topics/6-3/meerut-sepoys-1857.jpg",
-              "alt": "A historical reconstruction, AI-generated: Indian soldiers in red coats with white cross-belts and white trousers, holding long rifles, crowd a dusty parade ground at dusk, some on horseback, while dark smoke rises from behind the trees and low barracks of the cantonment at Meerut",
+              "alt": "A historical reconstruction, AI-generated: Indian soldiers in red coats with white cross-belts, white trousers and white cloth caps, holding long rifles, crowd a dusty parade ground at dusk, one on horseback pointing toward the road, while dark smoke rises from behind the trees and low barracks of the cantonment at Meerut",
               "position": "50% 45%"
             }
           },
@@ -631,7 +631,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "visual": {
           "ai": true,
           "url": "../assets/images/topics/6-3/kumasi-asante-council-1900.jpg",
-          "alt": "A historical reconstruction, AI-generated: in a courtyard of Asante buildings with red-ochre lower walls and thatched roofs, chiefs and elders wrapped in kente and dark patterned cloth sit on carved wooden stools under large red state umbrellas, with oil palms beyond the walls in late golden light",
+          "alt": "A historical reconstruction, AI-generated: in a courtyard of Asante buildings with carved relief patterns on white walls, red-ochre bases and thatched roofs, an elder in gold and green kente holding a gold-topped staff stands beside three seated elders, one of them an older woman, on carved wooden stools under large red state umbrellas, with attendants behind them in late golden light",
           "position": "50% 45%"
         }
       }

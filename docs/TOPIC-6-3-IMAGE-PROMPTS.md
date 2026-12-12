@@ -147,5 +147,6 @@ microphones. It is a generic hall, not the real room (Gokuldas Tejpal Sanskrit C
 
 | # | Picture | File | Result |
 |---|---|---|---|
-| 1 | Kumasi council | `kumasi-asante-council-1900.jpg` | Kept on first generation: courtyard with ochre walls and thatch, chiefs in kente and dark cloth, red state umbrellas, oil palms; no stool shown, no Europeans, no text. |
-| 2 | The Andes, 1780 | `andes-rising-1780.jpg` | Kept on first generation: rider in a dark coat and tricorn, crowd in striped ponchos and brimmed hats, colonial church, llamas, snow peaks; no violence, no text. |
+| 1 | Kumasi council | `kumasi-asante-council-1900.jpg` | Kept on first generation, checked at full size: courtyard with carved relief walls, red-ochre bases and thatch, elders in kente and dark cloth on carved stools under red state umbrellas, an older woman among them, banana plants; no Golden Stool, no Europeans, no text. |
+| 2 | The Andes, 1780 | `andes-rising-1780.jpg` | Kept on first generation, checked at full size: rider in a dark coat and tricorn holding up a paper, men and women in striped ponchos, shawls and round brimmed hats, colonial church, llamas, snow peaks; no violence, no text. |
+| 3 | Meerut, 1857 | `meerut-sepoys-1857.jpg` | Kept on first generation, checked at full size: red coats, white cross-belts, white trousers and white cloth caps, no peaked caps or medals; muzzle-loading rifles; veranda bungalows and trees, smoke at dusk; no bodies, no text. |
