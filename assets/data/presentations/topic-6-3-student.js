@@ -133,7 +133,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "visual": {
               "ai": true,
               "url": "../assets/images/topics/6-3/xhosa-homestead-1856.jpg",
-              "alt": "A historical reconstruction, AI-generated: on grassland hills of the eastern Cape under an overcast sky, Xhosa men and women in ochre-red cloaks stand quietly by dome-shaped thatched huts and a thorn-fenced cattle enclosure as a young herder drives thin long-horned cattle out",
+              "alt": "A historical reconstruction, AI-generated: on grassland hills of the eastern Cape under an overcast sky, Xhosa men and women in ochre-red cloaks and beaded collars stand quietly by dome-shaped thatched huts, an older woman holding a grain basket, as a young herder drives a line of thin long-horned cattle out of a thorn-branch enclosure toward a river valley",
               "position": "50% 50%"
             }
           },
@@ -410,7 +410,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "visual": {
             "ai": true,
             "url": "../assets/images/topics/6-3/xhosa-homestead-1856.jpg",
-            "alt": "A historical reconstruction, AI-generated: on grassland hills of the eastern Cape under an overcast sky, Xhosa men and women in ochre-red cloaks stand quietly by dome-shaped thatched huts and a thorn-fenced cattle enclosure as a young herder drives thin long-horned cattle out",
+            "alt": "A historical reconstruction, AI-generated: on grassland hills of the eastern Cape under an overcast sky, Xhosa men and women in ochre-red cloaks and beaded collars stand quietly by dome-shaped thatched huts, an older woman holding a grain basket, as a young herder drives a line of thin long-horned cattle out of a thorn-branch enclosure toward a river valley",
             "position": "50% 50%"
           }
         },
@@ -563,7 +563,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "visual": {
               "ai": true,
               "url": "../assets/images/topics/6-3/xhosa-homestead-1856.jpg",
-              "alt": "A historical reconstruction, AI-generated: on grassland hills of the eastern Cape under an overcast sky, Xhosa men and women in ochre-red cloaks stand quietly by dome-shaped thatched huts and a thorn-fenced cattle enclosure as a young herder drives thin long-horned cattle out",
+              "alt": "A historical reconstruction, AI-generated: on grassland hills of the eastern Cape under an overcast sky, Xhosa men and women in ochre-red cloaks and beaded collars stand quietly by dome-shaped thatched huts, an older woman holding a grain basket, as a young herder drives a line of thin long-horned cattle out of a thorn-branch enclosure toward a river valley",
               "position": "50% 50%"
             }
           },
