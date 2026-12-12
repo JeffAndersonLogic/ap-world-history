@@ -120,3 +120,36 @@ still being generated; reviewers were told to ignore the empty frames.
 | H-low | F10 "Once, the defenders won outright" ignores the Mahdists | FIXED. "At Adwa, the defenders won outright." |
 | H-open | Haiti premise; princely states "roughly a third"; deep reading's Sokoto "because" | Haiti NARROWED (see P4). Princely states NARROWED to "about two-fifths of the territory", the common figure. The Sokoto comparison now reads as a judgment in the replaced card. |
 | H-pic | Meerut's two horsemen wear red, but the 3rd Bengal Light Cavalry wore French grey | KEPT. Minor, no caption claims the regiment; logged for the picture check. |
+
+### Pass 2 (2026-12-12): two fresh reviewers, page truth (cheaper model) and history (top model)
+
+Packet: `capture-topic-for-review.js 6.3`, brand fonts, 19 teacher slides, all eleven deck pictures
+in place.
+
+**Page truth, readability, CED, ownership: 5 findings, no CED defect.**
+
+| # | Finding | Disposition |
+|---|---|---|
+| P2-1 | The F10 AP Thinking box called the Hausa kings Sokoto's "outside push", and slide 17's cause table said "Rival kings"; the deep reading and slide 11 say Sokoto was built mostly from inside | FIXED. The box now says Sokoto and the Zulu Kingdom were built mostly from inside and Britain's push came later; only the Cherokee answered an outside push. Slide 11's table and slide 17's row match ("Settlers (Cherokee); Britain, later (Zulu, Sokoto)"). "Edges of empires" stays: it is the CED's phrase. |
+| P2-2 | Slide 16's sentence frame was one long sentence and hard to fill | FIXED. Three sentences: the case and its two causes; "As a result, ..."; "Outside or inside mattered more, because ...". The Haiti example follows the same shape. |
+| P2-3 | Slide 5's ask, "the one time the fighters won outright", overclaims (Isandlwana, Khartoum) | FIXED. "The time a defending state won the war and kept its independence." |
+| P2-4 | Low: slide 17 has one AI label under four thumbnails; the New Echota printer reads East Asian; the Mahdist crowd stands in a parade grid | Label KEPT: the mosaic template prints one shared label for its strip, the same as 6.2's mosaic. Printer FIXED by a remake (see the image prompts' check row 6). Grid KEPT and logged in check row 10. |
+| P2-5 | Low: Checkpoint 1's focus terms ("represented, elected, nationalism, who should rule") nudge step 4's answer | REJECTED. They are the CED's own terms and the step still asks the student to explain how the Congress showed them; naming the vocabulary is the job of the focus-terms line. |
+
+**History: 7 supported defects, 4 low picture issues, 4 items it could not settle. "No central claim of the story is wrong."**
+
+| # | Finding | Disposition |
+|---|---|---|
+| H2-1 | Slide 14 key: the letter reached Mooney in 1891; Mooney says the delegates came to him after his visit to Wovoka "in January, 1892" | FIXED, checked in the Gutenberg text. Key, slide 14 notes and the Primary Source intro now say early 1892. |
+| H2-2 | Wounded Knee counts: the notes called 128 to about 300 "official"; the plate could not support "about 250 to 300"; "the Lakota agent" reads as a Lakota person | FIXED, from Mooney p. 871 read in the Gutenberg text. The notes say the two official counts were 128 and 146, "evidently too low", with other reports from about 200 to about 300. The plate adds Miles (about 200), Colby (about 220) and Royer's telegram (about 300), in Mooney's words. The caption names Royer as the U.S. government's agent at Pine Ridge. |
+| H2-3 | The Hausa kings as Sokoto's "outside push" | FIXED (same as P2-1). |
+| H2-4 | Sokoto picture: bound European-style books; a tall Agadez-style minaret | Remade (see the image prompts' check row 7). |
+| H2-5 | Congress picture: Sikh-style saffron turbans dominate, and far more than 72 men | Remade if the image tool allows; see the image prompts' check row 11 for the outcome. |
+| H2-6 | Deep reading: Samory captured when "there was nowhere further east to go" | FIXED. The British blocked the way east; he turned back toward Liberia and French troops seized him at Guélémou on 29 September 1898 (standard accounts; the reviewer cites Person, *Samori*). |
+| H2-7 | F10: Indians "adequately represented" "on a commission looking into how India was governed" implies the commission existed | FIXED. "Asked Britain to set up a Royal Commission to look into how India was governed, with Indians 'adequately represented' on it", matching Resolution I and the deep reading. |
+| H2-low | Meerut riders in red, not the 3rd Light Cavalry's French grey; Mahdist banners plain rather than black, red and green with inscriptions; Zulu huts with chimney-like smoke; New Echota printer, frock and press | Printer, frock and press REMADE. Meerut, Mahdist and Zulu KEPT and logged in their check rows: no caption names the regiment, the flags or the huts, and each is labeled a reconstruction. |
+| H2-open | Menelik's Russian arms before Adwa; Mooney's "Grandfather" gloss; Gordon "British-appointed"; the Phoenix printing the constitution in Cherokee | Arms NARROWED on the deep reading (two places) and slide 10's notes: "chiefly France and, earlier, Italy itself; Russia sent a mission and some arms." Gloss now quotes Mooney exactly ("here meaning the messiah"). Gordon now "a British general serving as Egypt's Governor-General of the Sudan". Cherokee printing KEPT: pass 1 (H4) read the Phoenix's own note of 6 March 1828 on "the Cherokee part of the Constitution published today". |
+
+Every page-truth finding and every history defect was fixed or given a reasoned disposition. Pass 2
+was not clean, so a third pass with fresh reviewers follows (the stopping rule is a clean round or
+three rounds).

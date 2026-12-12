@@ -220,10 +220,11 @@ const MODULE07_EVIDENCE = {
         label: 'Researcher\'s account · James Mooney, The Ghost-Dance Religion (1896), page 871',
         sourceText: [
           '“The Adjutant-General ... states that 128 Indians were killed and 33 wounded. Commissioner Morgan, in his official report, makes the number killed 146.” “Both these estimates are evidently too low.”',
+          'Higher counts: “General Miles, in his final report, states that about 200 men, women, and children were killed.” General Colby gives “a total of about 220.” “Agent Royer telegraphed immediately after the fight that about 300 Indians had been killed.”',
           '“The whole number killed on the field, or who later died from wounds and exposure, was probably very nearly 300.”'
         ],
-        alt: 'Text plate. James Mooney, The Ghost-Dance Religion (1896), page 871: “The Adjutant-General ... states that 128 Indians were killed and 33 wounded. Commissioner Morgan, in his official report, makes the number killed 146.” Mooney writes of these two official counts: “Both these estimates are evidently too low.” And: “The whole number killed on the field, or who later died from wounds and exposure, was probably very nearly 300.”',
-        caption: 'Mooney compared the counts of December 1890. After these two official ones he lists higher counts from army officers and the Lakota agent.',
+        alt: 'Text plate. James Mooney, The Ghost-Dance Religion (1896), page 871: “The Adjutant-General ... states that 128 Indians were killed and 33 wounded. Commissioner Morgan, in his official report, makes the number killed 146.” Mooney writes of these two official counts: “Both these estimates are evidently too low.” Then the higher counts: General Miles, about 200; General Colby, about 220; and “Agent Royer telegraphed immediately after the fight that about 300 Indians had been killed.” And: “The whole number killed on the field, or who later died from wounds and exposure, was probably very nearly 300.”',
+        caption: 'Mooney compared the counts of December 1890: two official ones, then higher counts from two generals and from Royer, the U.S. government\'s agent at Pine Ridge.',
         prompt: 'Why might the Army\'s count be lower than the others? Mooney also worked for the government: what does it tell you that he called the two official counts too low? Why does the course say "about 250 to 300" instead of one number?' },
       { title: 'The first Indian National Congress',
         label: 'Resolutions · Indian National Congress, Bombay, December 1885 (printed 1909)',

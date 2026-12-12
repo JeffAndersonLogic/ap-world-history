@@ -124,7 +124,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "visual": {
               "ai": true,
               "url": "../assets/images/topics/6-3/new-echota-print-shop-1828.jpg",
-              "alt": "A historical reconstruction, AI-generated: in a log-walled print shop at New Echota, a Cherokee man in a cloth turban, a long patterned hunting frock with fringe and a woven sash picks metal type from a wooden type case beside an iron hand press, with an ink slab and ink balls on a stool, printed sheets hanging to dry on a line and bare winter trees outside the window",
+              "alt": "A historical reconstruction, AI-generated: in a log-walled print shop at New Echota, a Cherokee man in a patterned head wrap, a long fringed linen hunting frock with a fringed cape and a woven sash holds a composing stick and picks metal type from a slanted wooden type case beside an iron hand press, with an ink slab and two ink balls on a stool, printed sheets pinned to dry on a line, an oil lamp on a worktable and snow and bare trees outside the window",
               "position": "50% 45%"
             }
           },
@@ -373,7 +373,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "visual": {
               "ai": true,
               "url": "../assets/images/topics/6-3/new-echota-print-shop-1828.jpg",
-              "alt": "A historical reconstruction, AI-generated: in a log-walled print shop at New Echota, a Cherokee man in a cloth turban, a long patterned hunting frock with fringe and a woven sash picks metal type from a wooden type case beside an iron hand press, with an ink slab and ink balls on a stool, printed sheets hanging to dry on a line and bare winter trees outside the window",
+              "alt": "A historical reconstruction, AI-generated: in a log-walled print shop at New Echota, a Cherokee man in a patterned head wrap, a long fringed linen hunting frock with a fringed cape and a woven sash holds a composing stick and picks metal type from a slanted wooden type case beside an iron hand press, with an ink slab and two ink balls on a stool, printed sheets pinned to dry on a line, an oil lamp on a worktable and snow and bare trees outside the window",
               "position": "50% 45%"
             }
           }
@@ -393,7 +393,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "visual": {
           "ai": true,
           "url": "../assets/images/topics/6-3/new-echota-print-shop-1828.jpg",
-          "alt": "A historical reconstruction, AI-generated: in a log-walled print shop at New Echota, a Cherokee man in a cloth turban, a long patterned hunting frock with fringe and a woven sash picks metal type from a wooden type case beside an iron hand press, with an ink slab and ink balls on a stool, printed sheets hanging to dry on a line and bare winter trees outside the window",
+          "alt": "A historical reconstruction, AI-generated: in a log-walled print shop at New Echota, a Cherokee man in a patterned head wrap, a long fringed linen hunting frock with a fringed cape and a woven sash holds a composing stick and picks metal type from a slanted wooden type case beside an iron hand press, with an ink slab and two ink balls on a stool, printed sheets pinned to dry on a line, an oil lamp on a worktable and snow and bare trees outside the window",
           "position": "50% 45%"
         }
       }
@@ -503,9 +503,9 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "footer": "Outside, inside, built or broke, and **why**: that is a causal explanation.",
       "kc": "Unit 6: Learning Objective C",
       "template": {
-        "frame": "In {{a case}}, {{an outside push}} pushed from outside and {{something they had inside}} shaped the answer, so {{what it built or broke}}, and {{one cause}} mattered more because {{a reason}}.",
+        "frame": "In {{a case}}, {{an outside push}} pushed from outside, and {{something they had inside}} shaped the answer. As a result, {{what was built or broken}}. {{Outside or inside}} mattered more, because {{a reason}}.",
         "exampleLabel": "Filled in, with Unit 5",
-        "example": "From Topic 5.2: in **Haiti**, **French slavery and, later, a French army** pushed from outside and **an enslaved majority with leaders such as Toussaint Louverture** shaped the answer, so **a new state was declared in 1804**, and **the inside** mattered more because **the French push had held for a century, and what changed in 1791 was a huge, coordinated uprising of the enslaved**."
+        "example": "From Topic 5.2: in **Haiti**, **French slavery and, later, a French army** pushed from outside, and **an enslaved majority with leaders such as Toussaint Louverture** shaped the answer. As a result, **a new state was declared in 1804**. **The inside** mattered more, because **the French push had held for a century, and what changed in 1791 was a huge, coordinated uprising of the enslaved**."
       }
     },
     {
@@ -542,14 +542,14 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "label": "Build: Sokoto, Zulu, Cherokee",
             "cells": [
-              "Rival kings; settlers",
+              "Settlers (Cherokee); Britain, later (Zulu, Sokoto)",
               "Faith, an army, writing",
               "New states, some later broken"
             ],
             "visual": {
               "ai": true,
               "url": "../assets/images/topics/6-3/new-echota-print-shop-1828.jpg",
-              "alt": "A historical reconstruction, AI-generated: in a log-walled print shop at New Echota, a Cherokee man in a cloth turban, a long patterned hunting frock with fringe and a woven sash picks metal type from a wooden type case beside an iron hand press, with an ink slab and ink balls on a stool, printed sheets hanging to dry on a line and bare winter trees outside the window",
+              "alt": "A historical reconstruction, AI-generated: in a log-walled print shop at New Echota, a Cherokee man in a patterned head wrap, a long fringed linen hunting frock with a fringed cape and a woven sash holds a composing stick and picks metal type from a slanted wooden type case beside an iron hand press, with an ink slab and two ink balls on a stool, printed sheets pinned to dry on a line, an oil lamp on a worktable and snow and bare trees outside the window",
               "position": "50% 45%"
             }
           },

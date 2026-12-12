@@ -126,7 +126,7 @@ window.BEHISTORICAL_TEACHING = {
       columns: ['Push from outside', 'What they had inside', 'Built or broke'],
       rows: [
         { label: 'Fight', cells: ['Forced sales and labor (Andes); annexations (India); French and British armies; an Italian invasion', 'An Inca name; trained soldiers and the Mughal emperor; Samory\'s state and smiths; Ethiopia\'s central state and rifles', 'Crown rule in India from 1858; Asante annexed but the Stool kept; Ethiopia stays independent'] },
-        { label: 'Build', cells: ['Rival kings; settlers and the state of Georgia', 'Religious reform; an army; a syllabary and leaders who knew American law', 'Sokoto and the Zulu kingdom built; the Cherokee state built and then removed'] },
+        { label: 'Build', cells: ['Little at first for Sokoto and the Zulu (Britain came later, and broke the Zulu in 1879); settlers and the state of Georgia for the Cherokee', 'Religious reform; an army; a syllabary and leaders who knew American law', 'Sokoto and the Zulu kingdom built; the Cherokee state built and then removed'] },
         { label: 'Believe', cells: ['War, lost land, cattle disease; Egyptian rule; reservations', 'Prophets and religious hope', 'The Xhosa broken; the Mahdist state built; Wounded Knee'] },
         { label: 'Claim the right to rule', cells: ['Spanish officials; British laws and officials', 'Inca descent; a sense of an Indian nation', 'A new question: who should govern'] }
       ]
@@ -321,7 +321,7 @@ window.BEHISTORICAL_TEACHING = {
           'Circulate for students who mark, for each case, what pushed from outside, what the people had inside, and what the response built or broke.',
           'Questions 01 and 02 are causation (one fighting example; one response that built a state and one that broke the people who tried it); question 03 is Sourcing and Situation, on Wovoka\'s message. The answers reach Canvas through Gather All My Work.'
         ],
-        ask: 'What did the reading say was the one time the fighters won outright?',
+        ask: 'What did the reading say was the time a defending state won the war and kept its independence?',
         listenFor: 'Adwa, 1896: Ethiopia defeated Italy and stayed independent.'
       }
     },
@@ -486,7 +486,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         land: [
           'On 1 March 1896, at Adwa in northern Ethiopia, the army of Emperor Menelik II defeated an invading Italian army. Later that year, in the Treaty of Addis Ababa (October 1896), Italy recognized Ethiopia\'s independence. Sources give different days in October, so say "later that year."',
-          'Inside: Menelik had expanded and centralized his empire and for years had bought large numbers of modern rifles and artillery, from France, Russia and Italy itself.',
+          'Inside: Menelik had expanded and centralized his empire and for years had bought large numbers of modern rifles and artillery, chiefly from France and, earlier, from Italy itself; Russia sent a mission and some arms.',
           'In 6.2, by 1914 only Ethiopia and Liberia were still independent in Africa. This is why Ethiopia was one of them.',
           'The scene is an AI-generated reconstruction, labeled on the slide, of Ethiopian soldiers in the mountains near Adwa. It evokes the battle; it is not evidence of what that morning looked like.'
         ],
@@ -613,14 +613,14 @@ window.BEHISTORICAL_TEACHING = {
           'Lakota on smaller reservations, 1889',
           'Officials saw a threat',
           'Wounded Knee, 29 Dec. 1890: about 250 to 300 killed',
-          'Delegates gave the letter to Mooney, 1891',
+          'Black Short Nose gave the letter to Mooney, early 1892',
           'Someone tried to erase "Do not tell"',
           'Say the limit out loud; keep it off the slide'
         ],
         land: [
           'Wovoka, a Paiute prophet in Nevada (he also used the name Jack Wilson), taught after a vision at the eclipse of 1 January 1889 that if people danced the Ghost Dance, the dead would return and the old world would be renewed. Lakota people, forced onto smaller reservations by the agreement of 1889, took up the dance. U.S. officials saw a threat.',
-          'On 29 December 1890, soldiers killed about 250 to 300 Lakota men, women and children at Wounded Knee; 31 soldiers were killed. The official counts ran from 128 to about 300, and Mooney himself judged the number "probably very nearly 300." Students read those counts in the Evidence Lab. No picture of Wounded Knee is shown.',
-          'The source: in August 1891 Cheyenne and Arapaho delegates visited Wovoka, and the Arapaho Casper Edson wrote his message down in English. A Cheyenne delegate, Black Short Nose, later gave it to James Mooney, a researcher for the U.S. government, so that the whites would know the religion "was all good and contained nothing bad or hostile." Mooney printed it in 1896 with his own "free rendering" into standard English, which is what the slide quotes.',
+          'On 29 December 1890, soldiers killed about 250 to 300 Lakota men, women and children at Wounded Knee; 31 soldiers were killed. The two official counts were 128 and 146, which Mooney called "evidently too low"; other reports ran from about 200 to about 300, and Mooney himself judged the number "probably very nearly 300." Students read those counts in the Evidence Lab. No picture of Wounded Knee is shown.',
+          'The source: in August 1891 Cheyenne and Arapaho delegates visited Wovoka, and the Arapaho Casper Edson wrote his message down in English. A Cheyenne delegate, Black Short Nose, gave it in early 1892 to James Mooney, a researcher for the U.S. government, so that the whites would know the religion "was all good and contained nothing bad or hostile." Mooney printed it in 1896 with his own "free rendering" into standard English, which is what the slide quotes.',
           'Mooney adds that the letter "was not intended to be seen by a white man," and that Black Short Nose\'s daughter had tried to erase the clause about not telling white people.',
           'Model the four cards aloud, then ask for the limit. Do not put the limit on the slide or say it first: it is the Primary Source\'s second question, and the First & 10\'s third.'
         ],
@@ -670,9 +670,9 @@ window.BEHISTORICAL_TEACHING = {
       kc: 'Unit 6: Learning Objective C', title: 'Say the cause in one sentence.',
       footer: 'Outside, inside, built or broke, and **why**: that is a causal explanation.',
       template: {
-        frame: 'In {{a case}}, {{an outside push}} pushed from outside and {{something they had inside}} shaped the answer, so {{what it built or broke}}, and {{one cause}} mattered more because {{a reason}}.',
+        frame: 'In {{a case}}, {{an outside push}} pushed from outside, and {{something they had inside}} shaped the answer. As a result, {{what was built or broken}}. {{Outside or inside}} mattered more, because {{a reason}}.',
         exampleLabel: 'Filled in, with Unit 5',
-        example: 'From Topic 5.2: in **Haiti**, **French slavery and, later, a French army** pushed from outside and **an enslaved majority with leaders such as Toussaint Louverture** shaped the answer, so **a new state was declared in 1804**, and **the inside** mattered more because **the French push had held for a century, and what changed in 1791 was a huge, coordinated uprising of the enslaved**.'
+        example: 'From Topic 5.2: in **Haiti**, **French slavery and, later, a French army** pushed from outside, and **an enslaved majority with leaders such as Toussaint Louverture** shaped the answer. As a result, **a new state was declared in 1804**. **The inside** mattered more, because **the French push had held for a century, and what changed in 1791 was a huge, coordinated uprising of the enslaved**.'
       },
       notes: {
         minutes: 2,
@@ -700,7 +700,7 @@ window.BEHISTORICAL_TEACHING = {
         columns: [{ name: 'Push from outside' }, { name: 'What they had inside' }, { name: 'Built or broke' }],
         rows: [
           { label: 'Fight: 1857, Samory, Adwa', cells: ['Annexations; invading armies', 'Soldiers, states, rifles', 'Crown rule in India; Ethiopia stays free'] },
-          { label: 'Build: Sokoto, Zulu, Cherokee', cells: ['Rival kings; settlers', 'Faith, an army, writing', 'New states, some later broken'] },
+          { label: 'Build: Sokoto, Zulu, Cherokee', cells: ['Settlers (Cherokee); Britain, later (Zulu, Sokoto)', 'Faith, an army, writing', 'New states, some later broken'] },
           { label: 'Believe: Xhosa, Mahdi, Ghost Dance', cells: ['Lost land and cattle; reservations', 'Prophets and hope', 'Xhosa broken; Mahdist state built'] },
           { label: 'Right to rule: Túpac Amaru, Congress', cells: ['Officials and laws from outside', 'Inca descent; a nation', 'A new question: who governs'] }
         ],

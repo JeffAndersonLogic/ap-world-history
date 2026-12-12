@@ -234,7 +234,7 @@ module.exports = {
         ],
         "callout": {
           "label": "AP Thinking, Causation",
-          "html": "Every new state had both kinds of cause. In Sokoto, the <em>inside</em> factor was a religious reform movement; the <em>outside</em> push was rule by kings the reformers called unjust. For the Cherokee, the <em>outside</em> push was settlers and Georgia; the <em>inside</em> factor was writing and law. Which did more of the work in each case is a judgment you have to make, and back up."
+          "html": "These states did not have the same causes. Sokoto was built mostly from <em>inside</em>: a movement to reform Islam, against the Hausa kings who ruled the region, before any European empire was involved. The Zulu Kingdom was also built from <em>inside</em>, around an army; Britain's <em>outside</em> push came later, and broke it. For the Cherokee, the <em>outside</em> push was settlers and Georgia; the <em>inside</em> factor was writing and law. Which did more of the work in each case is a judgment you have to make, and back up."
         }
       },
       {
@@ -255,7 +255,7 @@ module.exports = {
         "heading": "Who Has the Right to Rule?",
         "paragraphs": [
           "Under all of these ran one question: who had the right to rule? Túpac Amaru II claimed Inca descent. The rebels of 1857 turned to the Mughal emperor. The Mahdi claimed God's authority. By the late 1800s a newer answer was growing: <span class=\"kt\">nationalism</span>, the idea that a people who share a language, a history or a homeland should govern themselves. You saw it in Topic 5.2, when Balkan peoples broke away from the Ottoman Empire and formed their own states.",
-          "In December 1885, 72 delegates met in Bombay as the <span class=\"kt\">Indian National Congress</span>. They did not ask for independence. They asked that Indians be \"adequately represented\" on a commission looking into how India was governed, and that elected members sit on the councils that made laws. But it was a national organization asking who should govern India, and in the next century it would lead India's movement for independence."
+          "In December 1885, 72 delegates met in Bombay as the <span class=\"kt\">Indian National Congress</span>. They did not ask for independence. They asked Britain to set up a Royal Commission to look into how India was governed, with Indians \"adequately represented\" on it, and that elected members sit on the councils that made laws. But it was a national organization asking who should govern India, and in the next century it would lead India's movement for independence."
         ],
         "callout": {
           "label": "AP Thinking, Causation",
