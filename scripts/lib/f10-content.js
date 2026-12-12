@@ -155,89 +155,143 @@ module.exports = {
     ]
   },
   "6.3": {
-    "deck": "Across Asia and Africa, peoples facing imperial conquest chose to rebel, to build new states, or to trust prophecy, and those choices, not European guns alone, shaped the political map of the nineteenth century.",
+    "titleHtml": "Pushed from Outside, <em>Shaped from Inside</em>",
+    "supportHeadings": {
+      "before": "The Story to Hold Onto",
+      "target": "Question for Today"
+    },
+    "padQuestionNumbers": true,
+    "checkBadge": "Check Your Thinking",
+    "checkTitle": "Three Questions, Supported Answers Only",
+    "deck": "Every map of empire was drawn over people who were already there, and they did not wait to be ruled. They fought, built states, turned to religious hope and asked who had the right to rule them. The push came from outside. What they could do came from inside.",
     "skillTags": [
       "Causation",
-      "Comparison",
-      "Continuity and Change"
+      "Sourcing and Situation"
     ],
     "support": {
-      "beforeYouRead": "As you read, sort every response into one of three buckets and ask what each reveals. (1) <strong>Direct resistance and rebellion</strong>, organized states, armies, and soldiers who fought conquest outright. (2) <strong>New states on the periphery</strong>, leaders who built or rebuilt political power in the path of empire. (3) <strong>Religious and millenarian movements</strong>, communities who answered colonial pressure with prophecy and faith. For every case, ask why the response took the form it did, and whether it strengthened or weakened the people who chose it.",
-      "readingTarget": "By the end you should be able to explain how and why internal and external factors influenced state building from 1750 to 1900; use specific evidence, the Indian Rebellion of 1857, Yaa Asantewaa, Samory Touré, the Mahdist State, and the Xhosa Cattle-Killing, to support a claim; and connect these responses to the GOV thematic focus on how societies organize, contest, and defend political authority."
+      "beforeYouRead": "<strong>Two kinds of cause, one effect.</strong> As you read, make a table on notebook paper with four columns: <strong>Example, What pushed from outside?, What did people have inside?, What did it build or break?</strong> Add a row for each example you meet.",
+      "readingTarget": "How and why did people push back against expanding empires, and how did their pushback build or break states?"
     },
     "vocab": [
-      "Indian Rebellion of 1857",
-      "Sepoys",
-      "Doctrine of Lapse",
-      "Bahadur Shah II",
-      "British Raj",
-      "Asante Empire",
+      "Resistance",
+      "Sepoy",
       "Golden Stool",
-      "Yaa Asantewaa",
-      "Samory Touré",
-      "Wassoulou Empire",
-      "Muhammad Ahmad",
-      "Mahdist State",
-      "Xhosa Cattle-Killing",
-      "Nongqawuse"
+      "Battle of Adwa",
+      "Sokoto Caliphate",
+      "Syllabary",
+      "Cherokee Constitution",
+      "Cattle-Killing Movement",
+      "Mahdi",
+      "Ghost Dance",
+      "Nationalism",
+      "Indian National Congress"
     ],
     "sections": [
       {
-        "label": "Causation, KC-5.3.III.D",
-        "heading": "The Cartridge and the Council: Fighting Empire Head-On",
+        "label": "The Question",
+        "heading": "They Did Not Wait to Be Ruled",
         "paragraphs": [
-          "Imperial expansion never crossed empty land. It pushed into places already governed by kings, councils, landholders, priests, and standing armies, people who had to decide, under intense pressure, whether to fight, bargain, or bend. The most dramatic answer was <strong>direct armed resistance</strong>, and no episode showed its scale better than the <span class=\"kt\">Indian Rebellion of 1857</span>. The uprising began among the <span class=\"kt\">sepoys</span>, Indian soldiers in the army of the British East India Company, who mutinied at Meerut in May 1857. The immediate spark was a rumor that the cartridges for their new Enfield rifles were greased with cow and pig fat, an insult to Hindu and Muslim soldiers alike who had to bite the cartridges open. But the grievance ran far deeper than a rifle.",
-          "Beneath the cartridge lay years of resentment: aggressive British annexations under the <span class=\"kt\">Doctrine of Lapse</span>, heavy taxation, and open contempt for Indian custom and religion. As the revolt spread across northern and central India, soldiers, dispossessed princes, and peasants rallied around the aging Mughal emperor <span class=\"kt\">Bahadur Shah II</span> in Delhi, while leaders such as Rani Lakshmibai of Jhansi and Tantia Tope carried the fight into the countryside. Yet the rebellion produced <em>no single unified program</em>, Hindus and Muslims, rulers and farmers, each fought for a different vision of what should replace Company rule. Britain crushed the revolt by 1858 and exiled Bahadur Shah to Rangoon. The result was a stronger empire, not a weaker one: the Crown abolished Company rule and imposed direct governance, launching the <span class=\"kt\">British Raj</span>.",
-          "West Africa produced a different kind of direct resistance, one that fused politics with the sacred. In the <span class=\"kt\">Asante Empire</span> of the Gold Coast (modern Ghana), the <span class=\"kt\">Golden Stool</span> was no ordinary throne: according to tradition it had descended from the sky through the priest Okomfo Anokye, and the Asante believed it held the very soul and unity of the nation. So when the British governor Frederick Hodgson demanded in 1900 that he be allowed to sit upon it, after Britain had already exiled the Asantehene, Prempeh I, to the Seychelles in 1896, he struck at the sacred heart of Asante identity. The Queen Mother of Ejisu, <span class=\"kt\">Yaa Asantewaa</span>, rallied a war council that had wavered, shaming the men into action and leading an armed uprising that became the War of the Golden Stool, the last of the Anglo-Asante wars.",
-          "The Asante fought hard but faced overwhelming firepower; Britain defeated the rising and exiled Yaa Asantewaa herself to the Seychelles, annexing Asante into its Gold Coast colony. Still, the resistance carried a lasting meaning: the British never captured the Golden Stool, which the Asante hid away, preserving the symbol even as they lost the war. Read side by side, 1857 and 1900 reveal a pattern. Direct resistance rarely defeated industrial armies, yet it was never merely futile, it defended <em>legitimacy, faith, and identity</em>, and it forced empires to expose the violence beneath their claim to civilize. The historian's question is not only whether resistance won, but what it protected and what it laid bare."
+          "Topic 6.2 ended with a question: every one of those maps was drawn over people who were already there, so what did they do? Between 1750 and 1900, people in the Andes, India, West Africa, southern Africa, Sudan and North America pushed back against expanding empires. Historians call that pushback <span class=\"kt\">resistance</span>, and it took very different forms.",
+          "To explain any example, ask three questions: <strong>What pushed from outside? What did people have inside? What did it build or break?</strong> The outside push is the empire: its taxes, its soldiers, its settlers. The inside is what people already had: leaders, armies, faith, writing, ideas about who should rule."
         ],
         "callout": {
-          "label": "AP Skill, Causation",
-          "html": "The CED explains that <strong>discontent with imperial rule led to rebellions</strong> and that <strong>nationalism and challenges to imperial authority contributed to anticolonial movements</strong>. On the exam, separate the <em>trigger</em> from the <em>underlying cause</em>: the greased cartridges sparked 1857, but annexation, taxation, and religious insult were the deeper fuel. Naming both, and showing how they combined, earns the causation point, stating only the spark does not."
+          "label": "AP Thinking, Causation",
+          "html": "The College Board asks how <strong>internal and external factors</strong> shaped state building. An <em>external</em> factor comes from outside a society; an <em>internal</em> factor comes from inside it. A strong causal explanation names both, then shows how they worked <em>together</em> to produce a result."
         }
       },
       {
-        "label": "Continuity and Change, KC-5.2.II.C",
-        "heading": "Building States in Empire's Path",
+        "label": "Fight Inside",
+        "heading": "Rising Against an Empire That Already Ruled",
         "paragraphs": [
-          "Resistance did not always mean defending an old throne. As the CED notes, <strong>anti-imperial resistance took direct and indirect forms and sometimes produced new states on imperial peripheries</strong>. In the spaces between expanding empires, ambitious leaders assembled fresh political orders, states born precisely because empire was closing in. These new states borrowed selectively from their rivals, adopting modern weapons, centralized armies, and religious authority to hold territory that European powers coveted. Building a state in the path of conquest was itself a form of resistance, and West Africa offered the era's clearest example in the career of a single Mandinka commander who turned military talent into a kingdom.",
-          "That commander was <span class=\"kt\">Samory Touré</span>, who from the 1870s carved out the <span class=\"kt\">Wassoulou Empire</span> across the savanna of what is now Guinea, Mali, and Côte d'Ivoire. A Muslim ruler and gifted organizer, Samory built a disciplined, well-supplied army and equipped it with modern firearms, some purchased, others repaired and even manufactured by his own blacksmiths, reducing his dependence on European suppliers. He used Islam to unify a diverse realm and to legitimize his authority, presenting his state as both a political and a religious project, and he built roads and a chain of fortified towns to knit his territory together. His empire was not a relic of the past resisting the future; it was a <em>new</em> creation, assembled in a single generation and deliberately engineered to survive in a world of imperial pressure.",
-          "Samory resisted French expansion for nearly two decades, longer than almost any other West African leader. He fought a mobile war, trading space for time, and when the French pressed him he relocated his entire state eastward and scorched the land behind him to deny his enemies supplies. In the end, superior French numbers and logistics prevailed: Samory was captured in 1898 and exiled to Gabon, where he died in 1900. His defeat did not erase the significance of what he had accomplished. He proved that Africans could construct modern, centralized states capable of confronting Europe for years, an <em>internal factor</em> in state building that the AP framework asks you to weigh against the external force of conquest.",
-          "Northeast Africa produced a second new state of remarkable strength. In the Sudan, resentment of oppressive Turco-Egyptian rule created an opening that a religious leader named <span class=\"kt\">Muhammad Ahmad</span> filled when he declared himself the <span class=\"kt\">Mahdi</span>, the divinely guided redeemer of Islam, in 1881. His followers overwhelmed Egyptian garrisons and, in 1885, stormed Khartoum, killing the British general Charles Gordon. Out of that victory rose the <span class=\"kt\">Mahdist State</span>, an independent Islamic government that ruled much of the Sudan for more than a decade. Like Samory's empire, it was a state <em>created</em> by resistance on empire's edge. But it was also something more, a movement powered by prophecy, and that religious current runs straight into the final, and most desperate, category of response."
+          "Some people rose up against an empire that already ruled them. In 1780, in the Andes of Peru, a Native leader named José Gabriel Condorcanqui took the name <strong>Túpac Amaru II</strong>, after the last Inca ruler, whom the Spanish had executed in 1572. Spanish officials forced Native villages to buy goods at high prices and sent men to work in the mines, and new taxes made life harder. In November 1780 his followers seized and hanged a hated Spanish official. The rebellion spread across the southern Andes, but in 1781 Spanish forces captured Túpac Amaru II and executed him in Cuzco.",
+          "In India in 1857, soldiers of the British East India Company's army, called <span class=\"kt\">sepoys</span>, rose up at Meerut on 10 May. The Company had taken over Indian kingdoms, such as Awadh in 1856, and a rumor spread that the cartridges for a new rifle were greased with cow and pig fat, an insult to Hindu and Muslim soldiers alike. The rebels marched to Delhi and declared the aged Mughal emperor, Bahadur Shah II, their leader. The British crushed the rising by 1858. Then Parliament ended Company rule, and the British government ruled India directly (Topic 6.2, Road 1). <strong>The rebellion failed, and it still changed who governed India.</strong>"
         ],
         "callout": {
-          "label": "AP Skill, Continuity and Change",
-          "html": "The CED stresses that resistance <strong>sometimes produced new states on imperial peripheries</strong>. A strong response treats these states as evidence of <em>continuity and change at once</em>: leaders continued older traditions of Islamic authority and kingship, yet changed them by adopting modern firearms, centralized armies, and defined borders. Argue that these were innovations, not mere survivals, the exam rewards showing precisely what was new about them."
+          "label": "AP Thinking, Causation",
+          "html": "<strong>Winning is not the only effect.</strong> When you judge a rebellion, do not stop at whether it won. Ask what changed because it happened. A rebellion can fail and still change who governs."
         }
       },
       {
-        "label": "Argumentation, KC-5.3.III.E",
-        "heading": "Prophecy Against Empire: Faith That Built and Faith That Broke",
+        "label": "Fight the Conquest",
+        "heading": "Armies Against Armies",
         "paragraphs": [
-          "The CED observes that <strong>discontent with imperial rule led to rebellions, some influenced by religious ideas</strong>. Faith did more than comfort communities under pressure; it organized them, named their enemies, and promised that history was on their side. The Mahdist movement is the clearest case. By claiming the title of <span class=\"kt\">Mahdi</span>, Muhammad Ahmad drew on a deep Islamic expectation of a redeemer who would restore justice at the end of days, transforming ordinary political grievance into holy struggle. That vision mobilized tens of thousands and, even after Muhammad Ahmad died in 1885 and his lieutenant the Khalifa Abdallahi took command, it sustained the Mahdist State against Egyptian and British power for more than a decade, until an Anglo-Egyptian army under Kitchener destroyed it at the Battle of Omdurman in 1898, where Maxim machine guns and artillery cut down the Mahdist ranks in a matter of hours.",
-          "Where the Mahdi's prophecy built a state, another prophecy consumed a people. In the eastern Cape of southern Africa, the Xhosa faced relentless British encroachment, steady land loss, and a cattle disease that was ravaging their herds. In 1856 a young prophetess named <span class=\"kt\">Nongqawuse</span> reported a vision: if the Xhosa slaughtered their cattle and destroyed their crops, the ancestors would rise, sweep the British into the sea, and return the dead alongside vast new herds. This was millenarianism in its purest form, a promise that a total act of faith would reverse conquest and renew the world. Many Xhosa believed, and the <span class=\"kt\">Xhosa Cattle-Killing</span> began.",
-          "The result was catastrophe. Between 1856 and 1857 the Xhosa killed hundreds of thousands of cattle and left their fields unplanted, and when the appointed day came, no ancestors rose and no new herds appeared. Famine followed on a horrifying scale: by most estimates some forty thousand Xhosa starved to death, the population of the region collapsed, and tens of thousands more, desperate for food, abandoned their land to seek work inside the very colony they had hoped to destroy. A movement meant to expel the British instead shattered Xhosa independence and threw open their territory to colonial control, the exact outcome the prophecy had promised to prevent. Religious hope, in this case, did not merely fail; it <em>accelerated</em> the conquest it had been summoned to resist.",
-          "Placed together, these movements refuse a simple story. Religion could build a durable state, as it did for the Mahdi, or hollow out a society from within, as it did for the Xhosa; it could unify resistance or splinter it. What they share is the deeper truth of this topic: the political map of 1900 was shaped not only by European weapons but by the <em>choices</em> of the peoples who faced them, to rebel, to build, or to believe. Those choices are exactly what the <strong>Governance</strong> theme asks you to analyze: how societies organize authority, contest it, and defend it under pressure. Empire was powerful, but it was never the only author of the story."
+          "Others fought armies that were coming to conquer them. In West Africa, <strong>Samory Touré</strong> built a large Muslim state and an army. He bought modern rifles and had blacksmiths repair them and copy parts. As French armies advanced inland from Senegal, his state could tax, feed an army and move it. He fought France from 1882 until he was captured in 1898.",
+          "In the Asante kingdom, in today's Ghana, Britain had already sent the king, Prempeh I, into exile in 1896. In March 1900 the British governor demanded the <span class=\"kt\">Golden Stool</span>, the sacred symbol of the Asante nation, which the Asante believed held the nation's soul. <strong>Yaa Asantewaa</strong>, the queen mother of Ejisu, led the war that followed. The British won, exiled her to the Seychelles, and made Asante part of their Gold Coast colony. They never took the Golden Stool.",
+          "Once, the defenders won outright. At the <span class=\"kt\">Battle of Adwa</span>, on 1 March 1896, the army of Emperor Menelik II of Ethiopia defeated an invading Italian army, and later that year Italy recognized Ethiopia's independence. For years Ethiopia's strong central government had been buying modern rifles and artillery. Ethiopia stayed independent."
         ],
         "callout": {
-          "label": "AP Skill, Argumentation",
-          "html": "The learning objective asks you to explain <strong>how and why internal and external factors influenced state building</strong>. Religious movements are ideal for a complex argument because they cut both ways: the same force forged the Mahdist State and ruined the Xhosa. A top essay does not treat all resistance as alike, it uses a case like the Cattle-Killing to <em>qualify</em> the claim that resistance strengthened indigenous societies, proving you can weigh evidence rather than merely list it."
+          "label": "AP Thinking, Causation",
+          "html": "<strong>Why did Ethiopia win when most resisters lost?</strong> Look inside. The outside push, an invading European army, was the same one others faced. What Ethiopia had inside was different."
+        }
+      },
+      {
+        "label": "Build a State",
+        "heading": "New States on the Edges",
+        "paragraphs": [
+          "Some people answered by building new states, or new kinds of states, on the edges of empires. In what is now northern Nigeria, a Muslim scholar and preacher, <strong>Usman dan Fodio</strong>, began a holy war against the Hausa kings in 1804 and founded the <span class=\"kt\">Sokoto Caliphate</span>, which became one of the largest states in 19th-century Africa. Here the main cause came from inside: a movement to reform Islam, with its own scholars and laws. In southern Africa, <strong>Shaka</strong> built the <strong>Zulu Kingdom</strong> in the 1810s and 1820s around a powerful army. In January 1879 the Zulu destroyed a British force at Isandlwana, but Britain won the war that July and broke the kingdom up.",
+          "In North America the <strong>Cherokee Nation</strong> faced settlers and the state of Georgia pushing onto its land. The Cherokee had a <span class=\"kt\">syllabary</span>, a set of written symbols for the sounds of their language, which Sequoyah completed in 1821, and leaders who knew American law. In 1827 they wrote the <span class=\"kt\">Cherokee Constitution</span>. Its opening echoes the United States Constitution, and its first article says the Nation's borders \"shall forever hereafter remain unalterably the same.\" They built a state in a form the United States would recognize, to keep their land.",
+          "In 1832 the U.S. Supreme Court ruled that Georgia's laws had no force inside the Cherokee Nation. The United States removed the Cherokee anyway, in 1838 and 1839, on the Trail of Tears, and thousands died. <strong>Building a state did not protect it from a stronger one.</strong>"
+        ],
+        "callout": {
+          "label": "AP Thinking, Causation",
+          "html": "Compare the weight of the two kinds of cause. In Sokoto, the <em>inside</em> factor, a religious reform movement, did most of the work. For the Cherokee, the <em>outside</em> push came first, and the constitution was their answer to it."
+        }
+      },
+      {
+        "label": "Believe",
+        "heading": "Rebellions Shaped by Religious Hope",
+        "paragraphs": [
+          "Some movements were shaped by religious hope: a promise that faith would undo the conquest. In southern Africa in 1856, after decades of wars, lost land and a disease that was killing their cattle, a young Xhosa woman named <strong>Nongqawuse</strong> said the ancestors had spoken to her. If the people killed their cattle and destroyed their grain, the dead would rise and the British would be swept into the sea. In the <span class=\"kt\">Cattle-Killing Movement</span> of 1856 and 1857, many believed, and hundreds of thousands of cattle were killed. The dead did not rise. Tens of thousands of Xhosa starved, tens of thousands more left to work in the Cape Colony, and the colony took much of their land. <strong>The movement broke the Xhosa communities it was meant to save.</strong>",
+          "In Sudan, <strong>Muhammad Ahmad</strong> declared in 1881 that he was the <span class=\"kt\">Mahdi</span>, a redeemer many Muslims expected at the end of time, and led a rebellion against Egyptian rule. His army took the city of Khartoum in 1885, and his followers ruled a Mahdist state until a British and Egyptian army destroyed it at Omdurman in 1898. <strong>This movement built a state.</strong>",
+          "In the American West, a Paiute prophet named <strong>Wovoka</strong> taught after a vision in 1889 that if people danced the <span class=\"kt\">Ghost Dance</span>, the dead would return and the world would be made new. Lakota people, recently forced onto smaller reservations, took up the dance. U.S. officials saw a threat. In December 1890, at Wounded Knee, soldiers killed about 250 to 300 Lakota men, women and children."
+        ],
+        "callout": {
+          "label": "AP Thinking, Sourcing and Situation",
+          "html": "Much of what we know about the Ghost Dance comes from James Mooney, a government researcher who printed Wovoka's message in 1896. Cheyenne and Arapaho visitors had written it down in 1891, in broken English, and handed it to him so that Washington would see their religion \"was all good and contained nothing bad or hostile.\" The message says, \"You must not hurt anybody or do harm to anyone. You must not fight.\" It also says, \"Do not tell the white people about this,\" a line someone had tried to erase before Mooney got it. <strong>Ask: who wrote it down, for whom, and why? How does that limit what it can prove?</strong>"
+        }
+      },
+      {
+        "label": "The Right to Rule",
+        "heading": "Who Has the Right to Rule?",
+        "paragraphs": [
+          "Under all of these ran one question: who had the right to rule? Túpac Amaru II claimed Inca descent. The rebels of 1857 turned to the Mughal emperor. The Mahdi claimed God's authority. By the late 1800s a newer answer was growing: <span class=\"kt\">nationalism</span>, the idea that a people who share a language, a history or a homeland should govern themselves. You saw it in Topic 5.2, when Balkan peoples broke away from the Ottoman Empire and formed their own states.",
+          "In December 1885, 72 delegates met in Bombay as the <span class=\"kt\">Indian National Congress</span>. They did not ask for independence. They asked that Indians be \"adequately represented\" on a commission looking into how India was governed, and that elected members sit on the councils that made laws. But it was a national organization asking who should govern India, and in the next century it would lead India's movement for independence."
+        ],
+        "callout": {
+          "label": "AP Thinking, Causation",
+          "html": "<strong>Questions can be causes.</strong> The College Board says growing questions about political authority, and growing nationalism, <em>contributed to</em> anticolonial movements. A cause does not have to be an army. It can be an idea that spreads."
+        }
+      },
+      {
+        "label": "Put It Together",
+        "heading": "Pushed from Outside, Shaped from Inside",
+        "paragraphs": [
+          "Now ask the three questions of every example. <strong>What pushed from outside?</strong> Taxes and forced labor, annexations, invading armies, settlers, lost land. <strong>What did people have inside?</strong> Leaders, armies, faith, writing and ideas about who should rule. Those inside things decided what people <em>could</em> do.",
+          "<strong>What did it build or break?</strong> Most armed resistance was defeated. But pushback built states, made an empire rebuild its own (India after 1858), and sometimes broke the people who tried it. <strong>Pushed from outside, shaped from inside.</strong>",
+          "Even where people kept their land, the world economy reached them. In Topic 6.4: what did the factories want from them?"
+        ],
+        "callout": {
+          "label": "AP Thinking, Causation",
+          "html": "A strong causal claim uses this shape: \"<strong>___ (outside) pushed on ___, and because they had ___ (inside), they ___, which built or broke ___.</strong>\""
         }
       }
     ],
-    "takeaway": "Topic 6.3 is one argument in three acts. First, peoples fought empire head-on, the sepoys of 1857 and Yaa Asantewaa's Asante defended faith, throne, and identity even against hopeless odds. Second, leaders built new states in empire's path, Samory Touré's Wassoulou Empire and the Mahdist State proved that Africans could create modern, centralized power. Third, communities turned to prophecy, the Mahdi's movement forged a state while the Xhosa Cattle-Killing devoured a society. Rebel, rebuild, believe: three responses, three outcomes. The lesson for Governance is that the map of 1900 was written by the conquered as much as by the conquerors.",
+    "takeaway": "Between 1750 and 1900, people pushed back against expanding empires in four ways. They fought inside empires (Túpac Amaru II, 1780 to 1781; India, 1857) and against conquest (Samory Touré; the Asante under Yaa Asantewaa, 1900; Ethiopia's victory at Adwa, 1896). They built states on the edges (the Sokoto Caliphate, the Zulu Kingdom, the Cherokee Nation). They followed religious hope (the Xhosa Cattle-Killing, the Mahdist state, the Ghost Dance). And they asked who had the right to rule, as nationalism grew (the Indian National Congress, 1885). The push came from outside; what people could do came from inside; and every response built, rebuilt or broke a state.",
     "questions": [
       {
-        "skill": "Evidence Usage",
-        "text": "Choose ONE case from the reading, the Indian Rebellion of 1857, Yaa Asantewaa and the Golden Stool, or Samory Touré's Wassoulou Empire, and use specific details (people, dates, and actions) to show how it illustrates a particular form of indigenous response to state expansion."
+        "skill": "Causation",
+        "text": "Choose ONE example of fighting: Túpac Amaru II, the 1857 rebellion in India, Samory Touré, Yaa Asantewaa, or Adwa. Explain what pushed from outside, what the people had inside, and what the fighting built or broke.",
+        "placeholder": "From outside, ___ pushed on ___. Inside, they had ___. Because of that, they ___, and the result was..."
       },
       {
         "skill": "Causation",
-        "text": "Explain why the Indian Rebellion of 1857 broke out. Distinguish the immediate trigger from the deeper underlying causes, and explain how internal grievances and external British policies combined to produce the revolt."
+        "text": "Using the Build a State and Believe sections, choose ONE response that built a state and ONE that broke the people who tried it. Explain why each turned out the way it did.",
+        "placeholder": "___ built a state because... ___ broke the people who tried it because..."
       },
       {
-        "skill": "Argumentation",
-        "text": "Historians debate whether religious movements strengthened or weakened indigenous societies facing empire. Make a defensible claim using the Mahdist State AND the Xhosa Cattle-Killing, then identify one piece of evidence that complicates your argument."
+        "skill": "Sourcing and Situation",
+        "text": "Wovoka's message reached us because Cheyenne and Arapaho visitors gave it to a government researcher. Explain how that situation and their purpose might limit what the message can prove about the Ghost Dance.",
+        "placeholder": "The visitors gave it to Mooney because... So the message might leave out or soften... It can still show..."
       }
     ]
   },

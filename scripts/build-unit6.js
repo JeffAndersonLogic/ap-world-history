@@ -181,56 +181,59 @@ const MODULE07_EVIDENCE = {
         prompt: 'Who gives up the islands, who gets them, and what is paid? Compare this card with the Taiwan card: what is alike about how power changed hands? Who are the parties to each treaty, and is anyone from the islands themselves a party?' }
     ]
   },
+  // Rebuilt in the 2026-12-12 build from the story: four documents read in
+  // full from printed copies (docs/TOPIC-6-3-CLAIM-LEDGER.md), each card
+  // quoting only its source. The old pool's summary plates (one said no
+  // picture "could be sourced", one told students what to conclude) are gone,
+  // and the map moved to the Map module, where it belongs.
   '6.3': {
-    prompt: 'Explain why some resistance to imperial expansion succeeded and most did not. Use at least two cards, name the conditions each case had, and avoid concluding that resistance was either futile or uniform.',
+    prompt: 'Make a causal claim about how people answered expanding empires between 1750 and 1900. Use at least two cards. For each card, name one thing that pushed from outside and one thing the people had inside. Then explain how the source\'s purpose or audience limits what it can prove.',
     cards: [
-      { title: 'Yaa Asantewaa and the Golden Stool',
-        label: 'Colonial record \u00b7 War of the Golden Stool, 1900 to 1901',
+      { title: 'The Cherokee Constitution',
+        label: 'Constitution · Cherokee Nation, New Echota, July 1827 (printed in the Cherokee Phoenix, 21 February 1828)',
         sourceText: [
-          'Yaa Asantewaa, queen mother of Ejisu, led Asante forces against British demands to surrender the Golden Stool.',
-          'The uprising was defeated; she was captured and exiled to the Seychelles in 1901, where she died in 1921.'
+          '“WE THE REPRESENTATIVES of the people of the CHEROKEE NATION in Convention assembled, in order to establish justice, ensure tranquility, promote our common welfare ...”',
+          'Art. I: the Nation\'s boundaries “shall forever hereafter remain unalterably the same.” Sec. 2: the lands “are, and shall remain the common property of the Nation.”'
         ],
-        caption: 'No verified photograph of Yaa Asantewaa herself could be sourced from Commons; this record states the outcome rather than showing the person.',
-        prompt: 'NOTICE the outcome: defeat and exile, not negotiation. INFER what that outcome suggests about how the British treated this uprising compared with other responses to expansion in this unit. What would a photograph add here that a record of dates cannot?' },
-      localMap('topic-6-3.svg', 'Resistance to state expansion',
-        'BeHistorical reference map. Secondary geographic reconstruction locating the major resistance movements of this period.',
-        'NOTICE where sustained resistance occurred. INFER what those places might have had in common. What does location alone fail to explain about success or defeat?'),
-      { title: 'The Indian Rebellion of 1857',
-        label: 'Rebellion record · South Asia, 1857 to 1858',
+        alt: 'Text plate. Cherokee Constitution, New Echota, July 1827, as printed in the Cherokee Phoenix, 21 February 1828. Preamble: “WE THE REPRESENTATIVES of the people of the CHEROKEE NATION in Convention assembled, in order to establish justice, ensure tranquility, promote our common welfare.” Article I: the Nation\'s boundaries “shall forever hereafter remain unalterably the same.” Section 2: the lands “are, and shall remain the common property of the Nation.”',
+        caption: 'Written by delegates from the districts of the Cherokee Nation while Georgia was pressing to take Cherokee land. The Nation\'s newspaper printed it in English and Cherokee.',
+        prompt: 'Which famous document does the opening sound like? Who might the writers have wanted to read it besides the Cherokee themselves? Which part of the story does this card show: fighting, building a state, or religious hope?' },
+      { title: 'Wovoka\'s message',
+        label: 'Religious message · Wovoka, Nevada, August 1891, written down by Arapaho delegate Casper Edson (as printed by James Mooney, 1896)',
         sourceText: [
-          'A cartridge controversy helped trigger mutiny among sepoys.',
-          'Grievances included annexation, pay, land and religion.',
-          'The rebellion was defeated and rule passed to the Crown.'
+          '“You must not hurt anybody or do harm to anyone. You must not fight. Do right always.”',
+          '“Do not tell the white people about this. Jesus is now upon the earth.”'
         ],
-        caption: 'A rebellion inside the imperial army itself, defeated, and followed by a reorganization of the empire that faced it.',
-        prompt: 'Was this a failure? Use the outcome to argue both ways, then say which reading the evidence better supports.' },
-      { title: 'Ethiopia at Adwa',
-        label: 'Battle record · 1 March 1896',
+        alt: 'Text plate. Wovoka\'s message, August 1891, written down in English by the Arapaho delegate Casper Edson and printed by James Mooney in 1896: “You must not hurt anybody or do harm to anyone. You must not fight. Do right always.” And: “Do not tell the white people about this. Jesus is now upon the earth.”',
+        caption: 'Mooney printed the letter as written, in broken English, and these lines come from his own translation of it. He says the message was meant for the Cheyenne and Arapaho, not for white readers.',
+        prompt: 'What does the message tell believers to do, and not to do? The message was meant only for believers: does that make it more or less trustworthy as evidence of what Wovoka taught? Why?' },
+      { title: 'Why the letter was handed over',
+        label: 'Researcher\'s account · James Mooney, Bureau of Ethnology, The Ghost-Dance Religion (1896), page 780',
         sourceText: [
-          'Ethiopian forces defeated an invading Italian army.',
-          'Menelik II combined diplomacy, imported modern weapons',
-          'and mass mobilization.'
+          'The delegates were “anxious to have the whites know that it was all good and contained nothing bad or hostile.”',
+          'The letter was “not intended to be seen by a white man. The daughter of Black Short Nose had attempted to erase this clause ...”'
         ],
-        caption: 'The one decisive defeat of a European invasion in this period, and the three things the victor had assembled first.',
-        prompt: 'Which of the three factors named here do the other cards lack? Build a claim about the conditions for successful resistance and name what would disprove it.' },
-      { title: 'Samory Touré’s resistance',
-        label: 'Military and political record · West Africa, 1880s to 1898',
+        alt: 'Text plate. James Mooney, The Ghost-Dance Religion (1896), page 780: the Cheyenne and Arapaho delegates were “anxious to have the whites know that it was all good and contained nothing bad or hostile.” The letter was “not intended to be seen by a white man. The daughter of Black Short Nose had attempted to erase this clause.”',
+        caption: 'Mooney worked for the United States government. A Cheyenne delegate, Black Short Nose, gave him the letter after Wounded Knee so that he could show it in Washington.',
+        prompt: 'Who handed over the letter, to whom, and why? Someone tried to erase one line first: which line, and why might they have wanted it gone? How does this change what the Wovoka card can prove?' },
+      { title: 'Counting the dead at Wounded Knee',
+        label: 'Researcher\'s account · James Mooney, The Ghost-Dance Religion (1896), page 871',
         sourceText: [
-          'Samory built a mobile state and acquired modern firearms.',
-          'He resisted French forces for well over a decade.',
-          'French forces eventually defeated and captured him.'
+          '“The Adjutant-General ... states that 128 Indians were killed and 33 wounded.” “Both these estimates are evidently too low.”',
+          '“The whole number killed on the field, or who later died from wounds and exposure, was probably very nearly 300.”'
         ],
-        caption: 'Sustained, organized, modern-armed resistance that still ended in defeat, which is what makes it useful beside Adwa.',
-        prompt: 'Samory had weapons and organization and still lost. What does that do to a simple technology explanation? What was different at Adwa?' },
-      { title: 'The Mahdist state in Sudan',
-        label: 'Religious and political resistance · 1881 to 1898',
+        alt: 'Text plate. James Mooney, The Ghost-Dance Religion (1896), page 871: “The Adjutant-General ... states that 128 Indians were killed and 33 wounded.” Mooney writes of the official counts: “Both these estimates are evidently too low.” And: “The whole number killed on the field, or who later died from wounds and exposure, was probably very nearly 300.”',
+        caption: 'Mooney compared the counts in official reports for December 1890. The Army\'s own figure was the lowest.',
+        prompt: 'Why might the Army\'s count be lower than other counts? Mooney also worked for the government: what does it tell you that he called the official numbers too low? Why does the course say "about 250 to 300" instead of one number?' },
+      { title: 'The first Indian National Congress',
+        label: 'Resolutions · Indian National Congress, Bombay, December 1885 (printed 1909)',
         sourceText: [
-          'A religiously framed revolt defeated Egyptian and British forces',
-          'and governed a state for over a decade.',
-          'Anglo-Egyptian armies reconquered Sudan in 1898.'
+          'Res. I: an inquiry into the Indian Administration by a Royal Commission, “the people of India being adequately represented thereon ...”',
+          'Res. III: “the reform and expansion of the Supreme and existing Local Legislative Councils, by the admission of a considerable proportion of elected members ...”'
         ],
-        caption: 'Resistance that became a functioning state before it was destroyed, seventeen years later.',
-        prompt: 'What does the length of this case add that a single battle cannot? Compare the basis of authority here with the Asante and Ethiopian cases.' }
+        alt: 'Text plate. Resolutions of the first Indian National Congress, Bombay, December 1885. Resolution I asks for an inquiry into the Indian Administration by a Royal Commission, “the people of India being adequately represented thereon.” Resolution III asks for “the reform and expansion of the Supreme and existing Local Legislative Councils, by the admission of a considerable proportion of elected members.”',
+        caption: 'Seventy-two delegates from across British India met in Bombay. The resolutions were addressed to the British government.',
+        prompt: 'What do the delegates ask for, and what do they not ask for? Who was the audience, and how might that shape the polite wording? How is this answer to empire different from a rebellion like 1857?' }
     ]
   },
   '6.4': {
@@ -441,11 +444,8 @@ const MODULE07_EVIDENCE = {
 };
 
 const DEEP_READINGS = {
-  // 6.2's deep-reading card is in its hand-owned lesson data since 2026-12-08.
-  '6.3': {
-    title: 'Five Kinds of No',
-    desc: 'A textbook-depth companion on the five distinct strategies the word resistance covers and what decided which one a people could use, why the greased cartridge is the trigger of 1857 and not its cause, how a rebellion that failed rebuilt the state that defeated it, what the Golden Stool and Samory Toure&rsquo;s gunsmiths had in common, why one prophetic movement destroyed a nation and another founded a state, and what Adwa explains about every defeat elsewhere. Optional, and useful when a checkpoint asks for a meaningful regional difference.'
-  },
+  // 6.2's and 6.3's deep-reading cards are in their hand-owned lesson data
+  // (since the builds of 2026-12-08 and 2026-12-12).
   '6.4': {
     title: 'One Crop, and What It Costs',
     desc: 'A textbook-depth companion on what an export economy does to a place beyond its fields, the dated chain from Egyptian cotton to a foreign debt commission to the occupation of 1882, why a crop that grows wild produces a coercive labor system and why seventy thousand seeds in a London greenhouse ended the Amazon boom, the West African case where producers owned the trees, and how four ownership structures produced four different countries. Optional, and useful when a checkpoint asks how environmental factors shaped the global economy.'
@@ -499,20 +499,35 @@ const topics = [
   },
   {
     id: '6.3', slug: 'indigenous-responses-to-state-expansion', title: 'Indigenous Responses to State Expansion', theme: 'Governance',
-    lo: 'Explain how and why internal and external factors influenced state building from 1750 to 1900.',
+    // The learning objective and Key Concepts in the CED's own words
+    // (scripts/lib/ced-source/unit-6.js, page 118); the 2026-12-12 build
+    // replaced the paraphrases that stood here.
+    lo: 'Explain how and why internal and external factors have influenced the process of state building from 1750 to 1900.',
     kc: [
-      ['KC-5.3.III.D', 'Nationalism and challenges to imperial authority contributed to anticolonial movements.'],
-      ['KC-5.2.II.C', 'Anti-imperial resistance took direct and indirect forms and sometimes produced new states on imperial peripheries.'],
-      ['KC-5.3.III.E', 'Discontent with imperial rule led to rebellions, some influenced by religious ideas.']
+      ['KC-5.3.III.D', 'Increasing questions about political authority and growing nationalism contributed to anticolonial movements.'],
+      ['KC-5.2.II.C', 'Anti-imperial resistance took various forms, including direct resistance within empires and the creation of new states on the peripheries.'],
+      ['KC-5.3.III.E', 'Increasing discontent with imperial rule led to rebellions, some of which were influenced by religious ideas.']
     ],
-    cases: ['Yaa Asantewaa and the War of the Golden Stool', 'The Indian Rebellion of 1857', 'Samory Touré in West Africa', 'The Mahdist state and the Xhosa Cattle-Killing movement'],
-    first10: ['Imperial expansion did not move across empty land. It met organized states, religious communities, local elites, farmers, soldiers, and traders who made choices under pressure.', 'Responses ranged from armed resistance and coalition building to negotiation, selective borrowing, migration, and religious revival. The Indian Rebellion of 1857 brought soldiers, rulers, peasants, and religious grievances together without producing a single unified program.', 'In Asante, Yaa Asantewaa’s defense of the Golden Stool linked political sovereignty to cultural legitimacy. Resistance movements reveal both external pressure and internal debates about authority, identity, and survival.'],
+    // Since the 2026-12-12 build the 6.3 lesson data is hand-owned, as 6.2's is
+    // (assets/data/lesson-6-3-indigenous-responses-to-state-expansion.js): this
+    // script no longer writes it, and still writes 6.3's renderer config,
+    // reading, shell and room.
+    handOwned: true,
+    presentation: {
+      title: 'Class Slides: Pushed from Outside, Shaped from Inside',
+      desc: 'How people answered expanding empires between 1750 and 1900 (fighting inside an empire, fighting a conquest, building new states, following religious hope, and asking who had the right to rule), explained with three questions: what pushed from outside, what people had inside, and what it built or broke.',
+      url: 'presentation-topic-6-3-student.html'
+    },
+    // Rebuilt in the 2026-12-12 build from documented facts only (claim
+    // ledger): the old evidence lines were summaries, and one choice was a
+    // regional coalition the record does not support as a live option.
     scenario: {
-      file: 'the-golden-stool-council.html', title: 'The Golden Stool Council', date: 'Kumasi, 1900',
-      dilemma: 'A British governor demands the Golden Stool, a sacred symbol of Asante sovereignty. The council must decide how to answer while weighing military risk and political legitimacy.',
-      roles: ['Yaa Asantewaa and the war council', 'Asante merchant with coastal ties', 'Village military commander', 'Diplomatic envoy familiar with British demands'],
-      choices: ['Mobilize armed resistance around defense of the Golden Stool', 'Seek a regional coalition before confronting Britain', 'Negotiate delay while protecting the stool and evacuating supplies', 'Accept limited administrative demands but reject surrender of sacred authority'],
-      evidence: ['The Golden Stool represented the unity and legitimacy of the Asante state.', 'British expansion had already exiled Asante leaders and occupied Kumasi.', 'Anticolonial resistance could draw strength from nationalism, religion, and political tradition.', 'Military resistance faced severe technological and logistical disadvantages.']
+      file: 'the-golden-stool-council.html', title: 'The Golden Stool Council', date: 'Kumasi, Asante, late March 1900',
+      dilemma: 'On 28 March 1900, at a meeting in Kumasi, the British governor of the Gold Coast demanded that the Asante hand over the Golden Stool. Since 1896 the Asante king, Prempeh I, has been in exile, and British soldiers hold a fort in Kumasi. You sit with the Asante leaders who must decide how to answer.',
+      roles: ['Yaa Asantewaa, queen mother of Ejisu, who keeps the right to help choose her town\'s ruler', 'A chief of a town near Kumasi, whose soldiers would do the fighting', 'A Kumasi trader, whose business depends on the roads to the coast staying open', 'An elder trusted to know where the Golden Stool is hidden'],
+      choices: ['Fight: refuse the demand and drive the British from Kumasi', 'Hide the Stool and refuse quietly, without starting a war', 'Send messengers to the governor to bargain: other demands in exchange for leaving the Stool alone and bringing Prempeh home', 'Wait: keep the Stool hidden and see what the British do next before deciding'],
+      evidence: ['In 1896 Britain sent the Asante king, Prempeh I, into exile, and British officials took control in Kumasi.', 'The Asante believe the Golden Stool holds the soul of the Asante nation. It is so sacred that no one sits on it, not even the king.', 'The governor demanded that the Stool be handed over to Britain.', 'British soldiers hold a fort in Kumasi.', 'In 1874 a British army had marched into Kumasi and burned it.', 'The Asante chiefs still command soldiers of their own, in forest country they know well.'],
+      reflection: 'Step out of your role. Answer the three questions from Topic 6.3 about the Asante in 1900: what pushed from outside, what did the Asante have inside, and what did the war that followed build or break?'
     }
   },
   {
@@ -674,15 +689,7 @@ const moduleArt = (id, slot) => `../assets/images/module-art/unit-6/topic-${id.r
 const TOPIC_ART = '';
 
 const MEDIA = {
-  // 6.2 has no entry: its lesson data is hand-owned and names its own pictures.
-  '6.3': {
-    // No verified Commons photograph of Yaa Asantewaa herself exists; five
-    // searches returned only a modern museum building and a family house. The
-    // lecture card and Evidence Lab both fall back to generated topic art
-    // rather than a wrong or unverified picture, the same as 6.8.
-    map: instructionalMap('6.3'),
-    photo: null, onCard: 0, onEvidence: 0
-  },
+  // 6.2 and 6.3 have no entry: their lesson data is hand-owned and names its own pictures.
   '6.4': {
     map: instructionalMap('6.4'),
     photo: 'Rubber_tapping.jpg', onCard: 1, onEvidence: 2,

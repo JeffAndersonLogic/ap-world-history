@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="map-title map-desc">
-  <title id="map-title">Indigenous Responses to State Expansion, c. 1850-1910</title>
-  <desc id="map-desc">Topic 6.3 instructional map for AP World History: Indigenous Responses to State Expansion, c. 1850-1910. Topic 6.3 · Resistance, rebellion, and adaptation</desc>
+  <title id="map-title">Pushed from Outside, Shaped from Inside, 1750 to 1900</title>
+  <desc id="map-desc">Topic 6.3 instructional map for AP World History: Pushed from Outside, Shaped from Inside, 1750 to 1900. Topic 6.3 · Indigenous Responses to State Expansion</desc>
   <defs>
     <linearGradient id="paper" x1="0" x2="1" y1="0" y2="1">
       <stop offset="0" stop-color="#FFFDF7"/><stop offset="1" stop-color="#F1E7D5"/>
@@ -67,48 +67,57 @@
   </g>
 
   <g id="highlights">
-    <ellipse cx="782.2" cy="433.3" rx="66.7" ry="38.9" fill="#C9A46A" fill-opacity="0.5" stroke="#6B3E1F" stroke-width="4"/>
-    <ellipse cx="911.1" cy="638.9" rx="53.3" ry="44.4" fill="#B6C2A2" fill-opacity="0.5" stroke="#5E6B4C" stroke-width="4"/>
+    <ellipse cx="480.0" cy="577.8" rx="26.7" ry="100.0" fill="#C9A46A" fill-opacity="0.5" stroke="#6B3E1F" stroke-width="4"/>
     <ellipse cx="1146.7" cy="377.8" rx="53.3" ry="55.6" fill="#C08552" fill-opacity="0.5" stroke="#8C5A2B" stroke-width="4"/>
-    <ellipse cx="1297.8" cy="311.1" rx="66.7" ry="61.1" fill="#B49AA8" fill-opacity="0.5" stroke="#6B4A5A" stroke-width="4"/>
-    <ellipse cx="973.3" cy="450.0" rx="22.2" ry="27.8" fill="#D2B48C" fill-opacity="0.5" stroke="#8E7A55" stroke-width="4"/>
+    <ellipse cx="782.2" cy="433.3" rx="66.7" ry="38.9" fill="#D2B48C" fill-opacity="0.5" stroke="#8E7A55" stroke-width="4"/>
+    <ellipse cx="973.3" cy="450.0" rx="22.2" ry="27.8" fill="#B6C2A2" fill-opacity="0.5" stroke="#5E6B4C" stroke-width="4"/>
+    <ellipse cx="911.1" cy="638.9" rx="53.3" ry="44.4" fill="#B49AA8" fill-opacity="0.5" stroke="#6B4A5A" stroke-width="4"/>
+    <ellipse cx="364.4" cy="283.3" rx="97.8" ry="44.4" fill="#9FB0AE" fill-opacity="0.5" stroke="#4E6260" stroke-width="4"/>
   </g>
   <g id="flows">
     
   </g>
   <g id="region-labels">
-    <text class="region halo" x="782.2" y="534.2" text-anchor="middle" fill="#1A1C1D"><tspan x="782.2" dy="0">ASANTE &amp;</tspan><tspan x="782.2" dy="25">WASSOULOU</tspan></text>
-    <text class="region halo" x="911.1" y="709.3" text-anchor="middle" fill="#1A1C1D"><tspan x="911.1" dy="0">XHOSA &amp; ZULU</tspan></text>
-    <text class="region halo" x="1146.7" y="531.3" text-anchor="middle" fill="#1A1C1D"><tspan x="1146.7" dy="0">INDIAN REBELLION</tspan><tspan x="1146.7" dy="25">1857</tspan></text>
-    <text class="region halo" x="1309.8" y="398.2" text-anchor="middle" fill="#1A1C1D"><tspan x="1309.8" dy="0">BOXER RISING</tspan></text>
-    <text class="region halo" x="973.3" y="599.8" text-anchor="middle" fill="#1A1C1D"><tspan x="973.3" dy="0">ETHIOPIA</tspan></text>
+    <text class="region halo" x="435.3" y="584.8" text-anchor="end" fill="#1A1C1D"><tspan x="435.3" dy="0">ANDES</tspan></text>
+    <text class="region halo" x="1075.3" y="384.8" text-anchor="end" fill="#1A1C1D"><tspan x="1075.3" dy="0">INDIA</tspan></text>
+    <text class="region halo" x="782.2" y="522.2" text-anchor="middle" fill="#1A1C1D"><tspan x="782.2" dy="0">WEST AFRICA</tspan></text>
+    <text class="region halo" x="973.3" y="503.8" text-anchor="middle" fill="#1A1C1D"><tspan x="973.3" dy="0">ETHIOPIA</tspan></text>
+    <text class="region halo" x="911.1" y="709.3" text-anchor="middle" fill="#1A1C1D"><tspan x="911.1" dy="0">SOUTHERN AFRICA</tspan></text>
+    <text class="region halo" x="364.4" y="353.8" text-anchor="middle" fill="#1A1C1D"><tspan x="364.4" dy="0">UNITED STATES</tspan></text>
   </g>
   <g id="places">
-    <circle class="city" cx="795.6" cy="461.1" r="10"/>
-    <text class="place halo" x="815.6" y="469.1" text-anchor="start">Asante</text>
-    <text class="placenote halo" x="815.6" y="491.1" text-anchor="start">War of the Golden Stool, 1900</text>
-    <circle class="city" cx="973.3" cy="422.2" r="10"/>
-    <text class="place halo" x="993.3" y="406.2" text-anchor="start">Adwa, 1896</text>
-    <text class="placenote halo" x="993.3" y="428.2" text-anchor="start">Ethiopian victory</text>
+    <circle class="city" cx="480.1" cy="575.2" r="10"/>
+    <text class="place halo" x="500.1" y="571.2" text-anchor="start">Cuzco</text>
+    <text class="placenote halo" x="500.1" y="593.2" text-anchor="start">Túpac Amaru II executed, 1781</text>
+    <circle class="city" cx="792.8" cy="462.8" r="10"/>
+    <text class="place halo" x="772.8" y="458.8" text-anchor="end">Kumasi</text>
+    <text class="placenote halo" x="772.8" y="480.8" text-anchor="end">Golden Stool demanded, 1900</text>
+    <circle class="city" cx="944.6" cy="413.3" r="10"/>
+    <text class="place halo" x="924.6" y="397.3" text-anchor="end">Khartoum</text>
+    <text class="placenote halo" x="924.6" y="419.3" text-anchor="end">Mahdist state, 1885 to 1898</text>
+    <circle class="city" cx="345.8" cy="260.3" r="10"/>
+    <text class="place halo" x="325.8" y="256.3" text-anchor="end">Wounded Knee</text>
+    <text class="placenote halo" x="325.8" y="278.3" text-anchor="end">December 1890</text>
   </g>
 
   <g id="titleband">
     <rect x="0" y="0" width="1600" height="118" fill="url(#paper)" opacity=".93"/>
     <rect x="0" y="118" width="1600" height="5" fill="#C9A46A"/>
-    <text class="title" x="46" y="62">Indigenous Responses to State Expansion, c. 1850-1910</text>
-    <text class="subtitle" x="48" y="97">Topic 6.3 · Resistance, rebellion, and adaptation</text>
+    <text class="title" x="46" y="62">Pushed from Outside, Shaped from Inside, 1750 to 1900</text>
+    <text class="subtitle" x="48" y="97">Topic 6.3 · Indigenous Responses to State Expansion</text>
   </g>
 
-  <g id="legend" transform="translate(46,721)">
-    <rect x="0" y="0" width="640" height="211" rx="14" fill="url(#paper)" stroke="#3E4447" stroke-width="2" opacity=".97"/>
+  <g id="legend" transform="translate(46,688)">
+    <rect x="0" y="0" width="640" height="244" rx="14" fill="url(#paper)" stroke="#3E4447" stroke-width="2" opacity=".97"/>
     <text class="small" x="18" y="28" font-weight="700">Map Key</text>
-      <rect x="18" y="38" width="40" height="23" rx="4" fill="#C9A46A" fill-opacity=".6" stroke="#6B3E1F" stroke-width="3"/><text class="small" x="74" y="56">Asante and Samory Touré resist in West Africa</text>
-      <rect x="18" y="71" width="40" height="23" rx="4" fill="#B6C2A2" fill-opacity=".6" stroke="#5E6B4C" stroke-width="3"/><text class="small" x="74" y="89">Southern African wars of resistance</text>
-      <rect x="18" y="104" width="40" height="23" rx="4" fill="#C08552" fill-opacity=".6" stroke="#8C5A2B" stroke-width="3"/><text class="small" x="74" y="122">Indian Rebellion of 1857</text>
-      <rect x="18" y="137" width="40" height="23" rx="4" fill="#B49AA8" fill-opacity=".6" stroke="#6B4A5A" stroke-width="3"/><text class="small" x="74" y="155">Boxer Rebellion in Qing China, 1899-1901</text>
-      <rect x="18" y="170" width="40" height="23" rx="4" fill="#D2B48C" fill-opacity=".6" stroke="#8E7A55" stroke-width="3"/><text class="small" x="74" y="188">Ethiopia defeats Italy at Adwa, 1896</text>
+      <rect x="18" y="38" width="40" height="23" rx="4" fill="#C9A46A" fill-opacity=".6" stroke="#6B3E1F" stroke-width="3"/><text class="small" x="74" y="56">Fight inside · Andes: Túpac Amaru II, 1780 to 1781</text>
+      <rect x="18" y="71" width="40" height="23" rx="4" fill="#C08552" fill-opacity=".6" stroke="#8C5A2B" stroke-width="3"/><text class="small" x="74" y="89">Fight inside · India: rebellion of 1857; Congress, 1885</text>
+      <rect x="18" y="104" width="40" height="23" rx="4" fill="#D2B48C" fill-opacity=".6" stroke="#8E7A55" stroke-width="3"/><text class="small" x="74" y="122">Fight the conquest · Samory, Asante; build · Sokoto, 1804</text>
+      <rect x="18" y="137" width="40" height="23" rx="4" fill="#B6C2A2" fill-opacity=".6" stroke="#5E6B4C" stroke-width="3"/><text class="small" x="74" y="155">Fight the conquest · Ethiopia wins at Adwa, 1896</text>
+      <rect x="18" y="170" width="40" height="23" rx="4" fill="#B49AA8" fill-opacity=".6" stroke="#6B4A5A" stroke-width="3"/><text class="small" x="74" y="188">Build · Zulu Kingdom; believe · Xhosa, 1856 to 1857</text>
+      <rect x="18" y="203" width="40" height="23" rx="4" fill="#9FB0AE" fill-opacity=".6" stroke="#4E6260" stroke-width="3"/><text class="small" x="74" y="221">Build · Cherokee, 1827; believe · Ghost Dance, 1889 to 1890</text>
   </g>
 
   <rect x="0" y="948" width="1600" height="52" fill="url(#paper)" opacity=".93"/>
-  <text class="tiny" x="46" y="980">BeHistorical instructional map. Coastlines are simplified for classroom projection; regions and routes are drawn to the standard scholarly picture of this period.</text>
+  <text class="tiny" x="46" y="980">Dots mark places named in this topic. Shaded regions mark places, not borders, and are approximate.</text>
 </svg>

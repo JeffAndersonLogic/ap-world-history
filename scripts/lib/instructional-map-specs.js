@@ -635,23 +635,6 @@ module.exports = [
     note: 'The map shows only the places this topic names. Arrows join two places; they are not routes. Regions are approximate.'
   },
   {
-    id: 'topic-6-3',
-    code: 'Topic 6.3',
-    title: 'Indigenous Responses to State Expansion, c. 1850-1910',
-    subtitle: 'Topic 6.3 · Resistance, rebellion, and adaptation',
-    highlights: [
-      { zone: 'westAfrica', label: 'ASANTE & WASSOULOU', tone: 'gold', legend: 'Asante and Samory Touré resist in West Africa' },
-      { zone: 'southernAfrica', label: 'XHOSA & ZULU', tone: 'sage', legend: 'Southern African wars of resistance' },
-      { zone: 'southAsia', label: 'INDIAN REBELLION 1857', tone: 'bronze', legend: 'Indian Rebellion of 1857' },
-      { zone: 'eastAsia', label: 'BOXER RISING', tone: 'plum', legend: 'Boxer Rebellion in Qing China, 1899-1901' },
-      { zone: 'ethiopia', label: 'ETHIOPIA', tone: 'sand', legend: 'Ethiopia defeats Italy at Adwa, 1896' }
-    ],
-    points: [
-      { at: [-1, 7], label: 'Asante', note: 'War of the Golden Stool, 1900' },
-      { at: [39, 14], label: 'Adwa, 1896', note: 'Ethiopian victory' }
-    ]
-  },
-  {
     id: 'topic-6-4',
     code: 'Topic 6.4',
     title: 'Global Economic Development, c. 1850-1914',
@@ -1257,6 +1240,38 @@ module.exports = [
     note: 'Dots mark places named in this topic (Road 2: Taiwan, the Philippines; Road 5: Hokkaido, the American West). Shaded regions mark places, not borders, and are approximate.'
   },
 
+  // Rebuilt in the 2026-12-12 build from the story: the places it names,
+  // grouped by the four responses. The old spec's Boxer Rising is not in the
+  // CED's 6.3 and is gone.
+  {
+    id: 'topic-6-3',
+    code: 'Topic 6.3',
+    title: 'Pushed from Outside, Shaped from Inside, 1750 to 1900',
+    subtitle: 'Topic 6.3 · Indigenous Responses to State Expansion',
+    highlights: [
+      { zone: 'andes', label: 'ANDES', labelSide: 'left', tone: 'gold', legend: 'Fight inside · Andes: Túpac Amaru II, 1780 to 1781' },
+      { zone: 'southAsia', label: 'INDIA', labelSide: 'left', tone: 'bronze', legend: 'Fight inside · India: rebellion of 1857; Congress, 1885' },
+      { zone: 'westAfrica', label: 'WEST AFRICA', labelSide: 'below', tone: 'sand', legend: 'Fight the conquest · Samory, Asante; build · Sokoto, 1804' },
+      { zone: 'ethiopia', label: 'ETHIOPIA', tone: 'sage', legend: 'Fight the conquest · Ethiopia wins at Adwa, 1896' },
+      { zone: 'southernAfrica', label: 'SOUTHERN AFRICA', tone: 'plum', legend: 'Build · Zulu Kingdom; believe · Xhosa, 1856 to 1857' },
+      { zone: 'unitedStates', label: 'UNITED STATES', tone: 'slate', legend: 'Build · Cherokee, 1827; believe · Ghost Dance, 1889 to 1890' }
+    ],
+    points: [
+      { at: [-71.97, -13.53], label: 'Cuzco', note: 'Túpac Amaru II executed, 1781', side: 'right' },
+      { at: [-1.62, 6.69], label: 'Kumasi', note: 'Golden Stool demanded, 1900', side: 'left' },
+      { at: [32.53, 15.6], label: 'Khartoum', note: 'Mahdist state, 1885 to 1898', side: 'left' },
+      { at: [-102.2, 43.14], label: 'Wounded Knee', note: 'December 1890', side: 'left' }
+    ],
+    legend: [
+      { kind: 'area', tone: 'gold', text: 'Fight inside · Andes: Túpac Amaru II, 1780 to 1781' },
+      { kind: 'area', tone: 'bronze', text: 'Fight inside · India: rebellion of 1857; Congress, 1885' },
+      { kind: 'area', tone: 'sand', text: 'Fight the conquest · Samory, Asante; build · Sokoto, 1804' },
+      { kind: 'area', tone: 'sage', text: 'Fight the conquest · Ethiopia wins at Adwa, 1896' },
+      { kind: 'area', tone: 'plum', text: 'Build · Zulu Kingdom; believe · Xhosa, 1856 to 1857' },
+      { kind: 'area', tone: 'slate', text: 'Build · Cherokee, 1827; believe · Ghost Dance, 1889 to 1890' }
+    ],
+    note: 'Dots mark places named in this topic. Shaded regions mark places, not borders, and are approximate.'
+  },
   // ── Unit 7 ──────────────────────────────────────────────────────────────────
   {
     id: 'topic-7-3',
