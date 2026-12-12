@@ -1,0 +1,151 @@
+# Topic 6.3 Image Prompts: AI Historical Reconstructions for the Deck
+
+**Written 2026-12-12** in the 6.3 build, following Jeff's request in the 6.2 build ("beautiful
+photorealistic historical cinematic recreations that are historically accurate") and his question in
+this build ("I'm talking about the photorealistic historical cinematic recreations"). Drawn from the
+story (`docs/TOPIC-6-3-STORY-DRAFT.md`, section 10) and the claim ledger. One prompt per story beat that
+needs a scene. The beats whose point is a document (the Cherokee Constitution, Wovoka's message, the
+1885 Congress resolutions) carry the document's own words on the slide; the scene behind them only sets
+the place.
+
+**How they were made.** As in 6.2: the Canva connector's image generator, then the picture placed
+full-bleed on a 16:9 page and exported as a 1920x1080 JPG. Wikimedia Commons could not be reached from
+the build container (HTTP 429 and 403), so no real photograph could be checked and mirrored this time.
+
+Rules these pictures live under (`docs/PRESENTATION-AUTHORING.md`, "AI-generated images"):
+
+- On a slide each one carries exactly `Historical Reconstruction - AI Generated` (the renderer adds it
+  from `ai: true`).
+- **Never in the Evidence Lab**, and never called evidence anywhere, slide notes included.
+- A picture that fails a "check before use" item is made again or dropped, not captioned around.
+- **No picture of a massacre, a famine or a sacred ceremony.** Wounded Knee, the Xhosa deaths and the
+  Ghost Dance itself are told in words. The Golden Stool is never drawn: the Asante hid it, and it is
+  sacred.
+
+The 6.2 build taught three lessons that these prompts carry: name the period's uniforms and exclude the
+later ones (6.2's first Tashkent picture had peaked caps and medals); name the region's trees and
+exclude the wrong ones (6.2's first Niger picture had Madagascar baobabs); and when a generator keeps
+drawing a wrong detail, leave the detail out of the scene rather than fight it.
+
+## Shared style line (already in each prompt)
+
+Photorealistic cinematic historical reconstruction, wide 16:9 film still, natural light, documentary
+realism, no text, no captions, no watermark, no logos.
+
+---
+
+## 1. The question and the landing: the Asante council at Kumasi, March 1900 (slides 3, 9, 19)
+
+**What it teaches:** the topic opens on a decision people faced, not on an empire.
+
+> Photorealistic cinematic historical reconstruction, wide 16:9 film still, natural light, documentary realism. Kumasi, capital of the Asante kingdom (in today's Ghana), late March 1900, late afternoon. In a courtyard of traditional Asante buildings with polished red-ochre lower walls, white upper walls with raised relief patterns, and steep thatched roofs, a council of Asante chiefs and elders sits on carved wooden stools under large dark-red and patterned state umbrellas. The men wear large cloths wrapped like togas over one shoulder: some woven kente with narrow strips of gold, green and black, some dark stamped adinkra cloth. Gold armlets and rings; a counselor holds a tall staff topped with a carved gold figure. Among them an older woman in a dark adinkra cloth, upright and serious, listens. Faces are tense and thoughtful. Tall forest trees, oil palms and plantain leaves beyond the walls; warm golden light and long shadows. No text, no captions, no watermark, no logos, no readable lettering.
+>
+> Exclude: any golden stool or throne in the scene, European soldiers, guns, baobab trees, savanna, Maasai or East African dress, Egyptian imagery, modern clothing, modern buildings, feathers.
+
+**Check before use:** Asante architecture (red-ochre lower walls, thatch) and forest-zone plants, not
+savanna; cloth worn over one shoulder; state umbrellas; no Golden Stool and no one seated on anything
+that looks like it; no Europeans; no readable text. The caption does not name anyone in it.
+
+## 2. Fight inside: the Andes, November 1780 (slides 6, 7, 17)
+
+> Photorealistic cinematic historical reconstruction, wide 16:9 film still, natural light, documentary realism. The high Andes of southern Peru, November 1780. On a cold, open grassland plain at high altitude below snow-capped mountains, a large crowd of Indigenous Quechua men and women gathers outside an adobe village with a small whitewashed colonial church and bell tower. The men wear thick handwoven wool ponchos in red, brown and black stripes, knee breeches and flat round brimmed hats; the women wear dark wool skirts and woven shawls pinned at the chest. At the center a Native leader in his forties, with long dark hair tied back, wearing an 18th-century dark velvet coat, waistcoat, white shirt and a black tricorn hat, sits on a brown horse and holds up a folded paper while the crowd listens. A few llamas, stone walls, thin clear mountain light, wind in the grass. No text, no captions, no watermark, no logos, no readable lettering.
+>
+> Exclude: Inca gold costumes, feather headdresses, pyramids, jungle, palm trees, modern clothing, guns being fired, anyone hurt or hanged, readable writing.
+
+**Check before use:** 18th-century European-style coat and tricorn on the leader (Túpac Amaru II is
+described in that dress); Andean wool clothing, not Inca imperial costume; highland grassland, snow
+peaks, a colonial church; no violence. The rider is not a portrait.
+
+## 3. Fight inside: Meerut, 10 May 1857 (slide 8)
+
+> Photorealistic cinematic historical reconstruction, wide 16:9 film still, natural light, documentary realism. The military cantonment at Meerut, northern India, evening of 10 May 1857. Indian soldiers of the East India Company's army (sepoys), men with moustaches, wearing short red wool coats with white cross-belts, white cotton trousers and dark round peakless caps with white cloth covers, gather in an agitated crowd on a dusty parade ground, holding long muzzle-loading rifles. Some point toward the road; a few are mounted on horses. Behind them, low whitewashed barracks and bungalows with deep verandas and tiled roofs, neem trees, and a column of dark smoke rising against an orange dusk sky. Dust in the air, tension, motion. No text, no captions, no watermark, no logos, no readable lettering.
+>
+> Exclude: khaki uniforms, pith helmets, spiked helmets, peaked caps with badges, medals, machine guns, modern buildings, the Taj Mahal, bodies, blood, anyone being shot, readable writing.
+
+**Check before use:** red coats and white trousers, not khaki; peakless caps or turbans, no peaked caps
+or medals of later wars; muzzle-loaders; cantonment bungalows, not a Mughal monument; no bodies.
+
+## 4. Fight the conquest: Samory Touré's smiths, 1880s (slides 6, 9, 17)
+
+> Photorealistic cinematic historical reconstruction, wide 16:9 film still, natural light, documentary realism. West Africa, the savanna of today's Guinea, 1880s, in the state of Samory Touré. Under a large open-sided shelter of wooden posts and grass thatch, West African blacksmiths work at a charcoal forge, pumping goatskin bellows; one hammers a small metal part on an iron anvil, others repair the wooden stocks and metal parts of long rifles laid on mats. Waiting beside them, soldiers in loose white and indigo-dyed cotton tunics and trousers, some with cloth turbans, carry rifles and leather ammunition pouches. Behind them, round mud-walled houses with conical thatched roofs, a few acacia and shea trees, dry golden grass and the hazy dusty light of the dry season. Same light and scale for everyone. No text, no captions, no watermark, no logos, no readable lettering.
+>
+> Exclude: baobab trees, European soldiers, European uniforms, modern tools, electric lights, machine guns, jungle, palm beaches, Maasai dress, readable writing.
+
+**Check before use:** no baobabs (6.2's error); savanna, round thatched houses; smiths at a forge with
+rifle parts; West African cotton dress; no Europeans.
+
+## 5. Fight the conquest: Adwa, 1 March 1896 (slide 10)
+
+> Photorealistic cinematic historical reconstruction, wide 16:9 film still, natural light, documentary realism. The mountains near Adwa, northern Ethiopia, early morning of 1 March 1896. A vast Ethiopian army advances down rugged rocky slopes among steep flat-topped mountain peaks: thousands of highland soldiers in white cotton robes (shamma) wrapped over tunics and trousers, many carrying modern breech-loading rifles, cartridge belts across their chests, round leather shields on some backs; officers on horses, a few wearing lion-mane headdresses and capes. Dust and smoke drift in the low golden sunlight over the valley. Sense of huge scale and momentum, seen from a hillside. No text, no captions, no watermark, no logos, no readable lettering.
+>
+> Exclude: flags, camels, desert sand dunes, palm trees, Egyptian or Arab dress, European soldiers in the foreground, machine guns, modern vehicles, blood, bodies, readable writing.
+
+**Check before use:** Ethiopian highland terrain (steep, flat-topped peaks), white shamma, modern rifles
+(the point of the slide); no desert or camels; no flags (the modern Ethiopian flag would be an error);
+no bodies.
+
+## 6. Build a state: the print shop at New Echota, 1828 (slides 6, 11, 12, 17)
+
+> Photorealistic cinematic historical reconstruction, wide 16:9 film still, natural light, documentary realism. A small print shop at New Echota, capital of the Cherokee Nation in northern Georgia, February 1828. Inside a plain timber building lit by daylight from a window, a Cherokee man in his thirties wearing a long calico hunting frock with a fringed collar, a sash and a wrapped cloth turban stands at a slanted wooden type case, picking small metal letters into a composing stick. Behind him a heavy iron hand printing press with a large lever; freshly printed newspaper sheets hang drying on a line, their printing too small and blurred to read. Wooden floor, ink rollers, a stove. Through the window, bare winter oak and pine woods. Quiet, focused mood. No text, no captions, no watermark, no logos, no readable lettering.
+>
+> Exclude: feather headdresses, war bonnets, tipis, buckskin movie costumes, face paint, modern machines, electric light, readable writing on any paper.
+
+**Check before use:** Cherokee dress of the 1820s (calico frock, sash, turban), not Plains costume; an
+iron hand press; no readable letters (a generator cannot draw the Cherokee syllabary correctly, so any
+legible type would be wrong).
+
+## 7. Build a state: the Sokoto Caliphate, early 1800s (slide 11)
+
+> Photorealistic cinematic historical reconstruction, wide 16:9 film still, natural light, documentary realism. A town in the Sokoto Caliphate, northern Nigeria, around 1820. In the shade of a mud-brick building with smooth ochre walls, a flat roof and decorative pinnacles, Muslim scholars in large white and indigo robes and white turbans sit on woven mats with wooden writing boards and handwritten books in leather covers, while young students listen. Beyond them a wide sandy square, a mud-brick mosque with a tapering tower, a few horsemen in robes and turbans, neem and acacia trees, dry Sahel light. No text, no captions, no watermark, no logos, no readable lettering.
+>
+> Exclude: readable Arabic or any readable script, guns being fired, European people, camels in the foreground, palm-fringed beaches, jungle, modern buildings, baobab trees.
+
+**Check before use:** Hausa-Fulani dress (large robes, turbans); mud-brick Sahel architecture; scholars
+with writing boards and books (the slide's point is religious reform and law); no readable script.
+
+## 8. Build a state: the Zulu Kingdom, 1879 (slide 11)
+
+> Photorealistic cinematic historical reconstruction, wide 16:9 film still, natural light, documentary realism. Zululand, southern Africa, January 1879. On rolling green grassland hills under a big sky, a regiment of Zulu soldiers stands in ranks in front of a large circular homestead of beehive-shaped grass huts around a cattle enclosure. The men carry tall oval cowhide shields, all of one regiment's shields matching in color pattern, short stabbing spears, and some carry rifles; they wear cowtail ornaments at the arms and knees and simple headbands. An officer addresses them. Calm before a campaign, early morning light. No text, no captions, no watermark, no logos, no readable lettering.
+>
+> Exclude: British soldiers, fighting, blood, bodies, feather war bonnets, face paint, tropical palms, desert, modern clothing, readable writing.
+
+**Check before use:** cowhide shields of matching pattern by regiment; beehive huts around a cattle
+enclosure; grassland; no battle (the slide names Isandlwana in words); no costume that belongs to another
+people.
+
+## 9. Believe: a Xhosa homestead, 1856 (slides 6, 13, 17)
+
+> Photorealistic cinematic historical reconstruction, wide 16:9 film still, natural light, documentary realism. The rolling green grassland hills of the eastern Cape, southern Africa, 1856, under a heavy overcast sky. A Xhosa homestead: several dome-shaped huts of thatched grass on a hillside, and a circular cattle enclosure fenced with thorn branches. Xhosa men and women wrapped in blankets and cloaks dyed deep red-brown with ochre, some with beadwork at the neck, stand quietly watching a herd of thin long-horned cattle being driven out of the enclosure by a young herder. An older woman holds a grain basket. The mood is somber and uncertain. Wide valley, a small river, scattered thorn trees. No text, no captions, no watermark, no logos, no readable lettering.
+>
+> Exclude: animals being killed, blood, carcasses, Zulu war shields, spears raised, European soldiers, modern clothing, tin roofs, desert, baobab trees, readable writing.
+
+**Check before use:** ochre-dyed cloaks; dome huts and a thorn-fenced cattle enclosure; no killing and
+no carcasses; somber, not dramatic.
+
+## 10. Believe: the Mahdist army, Sudan, 1880s (slide 13)
+
+> Photorealistic cinematic historical reconstruction, wide 16:9 film still, natural light, documentary realism. Sudan, near the Nile, 1884. A large army of the Mahdi's followers (the Ansar) gathers on open sandy ground under a pale hot sky: men in white cotton tunics (jibba) sewn with colored square patches, white skullcaps and turbans, carrying long spears, swords and some rifles; horsemen and camel riders at the edges; large white and colored banners on poles without any writing. In the background the wide brown Nile, a few date palms and low mud-brick houses. Dust, heat haze, a sense of a great movement. No text, no captions, no watermark, no logos, no readable lettering.
+>
+> Exclude: any readable Arabic or writing on banners, British soldiers, fighting, blood, bodies, pyramids, modern clothing, modern buildings.
+
+**Check before use:** the patched jibba (the movement's dress); Nile setting; banners without readable
+writing (a generator's Arabic would be wrong); no battle.
+
+## 11. The right to rule: the first Indian National Congress, Bombay, December 1885 (slides 6, 15, 17)
+
+> Photorealistic cinematic historical reconstruction, wide 16:9 film still, natural light, documentary realism. Bombay, India, 28 December 1885. Inside a high-ceilinged college hall with tall arched windows, wooden shutters, whitewashed walls and a large cloth fan hanging from the ceiling, about seventy Indian men sit on rows of wooden chairs and benches facing a long table covered with a cloth and papers. The men wear long dark buttoned coats and white trousers; some wear turbans in white, saffron and maroon wound in different regional styles, some wear the tall dark brimless Parsi hat, a few have bare heads and spectacles; many have moustaches or beards. One man stands at the table reading from a paper while others listen and take notes. Serious, formal mood, warm daylight through the windows. No text, no captions, no watermark, no logos, no readable lettering.
+>
+> Exclude: women, flags, Gandhi, white Gandhi caps, microphones, electric lights, modern suits and ties, crowds outside, readable writing.
+
+**Check before use:** all-male delegates in the dress of 1880s Bombay (long coats, regional turbans,
+Parsi hats); no flags (the Congress flag is later); no Gandhi or Gandhi caps (anachronism); no
+microphones. It is a generic hall, not the real room (Gokuldas Tejpal Sanskrit College).
+
+---
+
+## Check results
+
+| # | Picture | File | Result |
+|---|---|---|---|
+| 1 | Kumasi council | `kumasi-asante-council-1900.jpg` | Kept on first generation: courtyard with ochre walls and thatch, chiefs in kente and dark cloth, red state umbrellas, oil palms; no stool shown, no Europeans, no text. |
+| 2 | The Andes, 1780 | `andes-rising-1780.jpg` | Kept on first generation: rider in a dark coat and tricorn, crowd in striped ponchos and brimmed hats, colonial church, llamas, snow peaks; no violence, no text. |

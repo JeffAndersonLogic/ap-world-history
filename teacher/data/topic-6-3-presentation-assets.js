@@ -1,0 +1,55 @@
+/* Topic 6.3 data-only visual assignments. Safe to evaluate in Node: no DOM.
+ * Read by the teacher surface and by scripts/build-teaching-os-student-decks.js.
+ *
+ * Every scene here is a historical reconstruction, AI-generated on
+ * 2026-12-12 with Canva's image generator from the prompts in
+ * docs/TOPIC-6-3-IMAGE-PROMPTS.md, each checked by eye against that file's
+ * "check before use" list before it was kept. They live in
+ * assets/images/topics/6-3/. `ai: true` prints the house label,
+ * "Historical Reconstruction - AI Generated", on every one; they evoke a
+ * place and a moment, they are not evidence of it, and none appears in the
+ * Evidence Lab.
+ *
+ * No real historical picture could be checked and mirrored in this build:
+ * Wikimedia Commons refused the build container (HTTP 429 and 403). The
+ * evidence on these slides is the documents' own words (the Cherokee
+ * Constitution, Wovoka's message, the 1885 Congress resolutions), set in
+ * the templates, not pictures. No slide pictures Wounded Knee, the Xhosa
+ * famine, the Ghost Dance ceremony or the Golden Stool.
+ */
+(function(){
+'use strict';
+const T=window.BEHISTORICAL_TEACHING;
+if(!T||!Array.isArray(T.slides))return;
+const by=id=>T.slides.find(s=>s.phase===id);
+const A='../assets/images/topics/6-3/';
+const ai=(file,alt,position)=>({ai:true,url:A+file,alt:'A historical reconstruction, AI-generated: '+alt,position:position||'50% 50%'});
+const KUMASI=ai('kumasi-asante-council-1900.jpg','in a courtyard of Asante buildings with red-ochre lower walls and thatched roofs, chiefs and elders wrapped in kente and dark patterned cloth sit on carved wooden stools under large red state umbrellas, with oil palms beyond the walls in late golden light','50% 45%');
+const ANDES=ai('andes-rising-1780.jpg','on a high grassland plain below snow-capped mountains, a Native leader in a dark coat and black three-cornered hat sits on a horse holding up a paper before a large crowd of Andean men in red striped wool ponchos and brimmed hats, with llamas and a whitewashed colonial church behind them','50% 40%');
+const MEERUT=ai('meerut-sepoys-1857.jpg','Indian soldiers in red coats with white cross-belts and white trousers, holding long rifles, crowd a dusty parade ground at dusk, some on horseback, while dark smoke rises from behind the trees and low barracks of the cantonment at Meerut','50% 45%');
+const SAMORY=ai('samory-smiths-1880s.jpg','under an open thatched shelter on the West African savanna, blacksmiths work at a charcoal forge and repair the parts of long rifles laid on mats, while soldiers in white and indigo cotton tunics wait beside them, with round thatched houses behind','50% 50%');
+const ADWA=ai('adwa-ethiopian-army-1896.jpg','a vast Ethiopian army in white cotton robes, carrying rifles, advances down rocky slopes among steep flat-topped mountains near Adwa in low morning light, with officers on horseback and dust drifting over the valley','50% 50%');
+const PRESS=ai('new-echota-print-shop-1828.jpg','in a plain timber print shop at New Echota, a Cherokee man in a calico frock and a cloth turban sets metal type at a slanted type case beside an iron hand press, with freshly printed sheets hanging to dry and winter woods outside the window','50% 45%');
+const SOKOTO=ai('sokoto-scholars-1820s.jpg','in the shade of a mud-brick building in the Sokoto Caliphate, Muslim scholars in large white and indigo robes and turbans sit on mats with writing boards and books while students listen, with a mud-brick mosque and horsemen in the sandy square beyond','50% 50%');
+const ZULU=ai('zulu-regiment-1879.jpg','a regiment of Zulu soldiers stands in ranks on green grassland hills with tall matching cowhide shields and short spears, in front of a large circular homestead of beehive-shaped grass huts around a cattle enclosure, in early morning light','50% 50%');
+const XHOSA=ai('xhosa-homestead-1856.jpg','on grassland hills of the eastern Cape under an overcast sky, Xhosa men and women in ochre-red cloaks stand quietly by dome-shaped thatched huts and a thorn-fenced cattle enclosure as a young herder drives thin long-horned cattle out','50% 50%');
+const MAHDI=ai('mahdist-army-sudan-1884.jpg','a large army of the Mahdi\'s followers in white tunics sewn with colored patches and white turbans gathers on sandy ground by the Nile with spears and banners, horsemen and camel riders at the edges, under a hot pale sky','50% 50%');
+const CONGRESS=ai('congress-delegates-bombay-1885.jpg','in a high-ceilinged hall with tall arched windows, Indian delegates in long dark coats, some in turbans of different styles and some in tall dark Parsi hats, sit in rows listening as one man stands at a cloth-covered table reading from a paper','50% 45%');
+const setTemplate=(phase,add)=>{const s=by(phase);if(s)s.template=Object.assign({},s.template||{},add);return s;};
+const withPics=(phase,key,pics)=>{const s=by(phase);if(!s||!s.template||!Array.isArray(s.template[key]))return;s.template[key]=s.template[key].map((x,i)=>pics[i]?Object.assign({},x,{visual:pics[i]}):x);};
+const side=(phase,key,v)=>{const s=by(phase);if(s&&s.template&&s.template[key])s.template[key]=Object.assign({},s.template[key],{visual:v});};
+setTemplate('question',{visual:KUMASI});
+withPics('questions','tiles',[ANDES,SAMORY,PRESS,XHOSA,CONGRESS]);
+setTemplate('andes',{visual:ANDES});
+setTemplate('india',{visual:MEERUT});
+side('conquest','left',SAMORY);
+side('conquest','right',KUMASI);
+setTemplate('adwa',{visual:ADWA});
+withPics('build','panels',[SOKOTO,ZULU,PRESS]);
+setTemplate('cherokee',{visual:PRESS});
+side('believe','left',XHOSA);
+side('believe','right',MAHDI);
+setTemplate('rightrule',{visual:CONGRESS});
+withPics('retell','rows',[MEERUT,PRESS,XHOSA,CONGRESS]);
+setTemplate('close',{visual:KUMASI});
+})();

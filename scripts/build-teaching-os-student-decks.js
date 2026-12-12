@@ -292,6 +292,15 @@ const DECKS = [
     ],
     student: 'assets/data/presentations/topic-6-2-student.js',
     backUrl: 'lesson-6-2-state-expansion.html#lecture'
+  },
+  {
+    key: '6.3',
+    sources: [
+      'teacher/data/topic-6-3-teaching-base.js',
+      'teacher/data/topic-6-3-presentation-assets.js'
+    ],
+    student: 'assets/data/presentations/topic-6-3-student.js',
+    backUrl: 'lesson-6-3-indigenous-responses-to-state-expansion.html#lecture'
   }
 ];
 
@@ -501,7 +510,8 @@ function buildDeck(deck) {
     '5.9': topic31Slides,
     '5.10': topic31Slides,
     '6.1': topic31Slides,
-    '6.2': topic31Slides
+    '6.2': topic31Slides,
+    '6.3': topic31Slides
   };
   return {
     meta: {
