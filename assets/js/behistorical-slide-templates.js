@@ -2482,7 +2482,7 @@ a.bht-lp-mod:hover,a.bht-lp-mod:focus-visible{background:rgba(201,164,106,.16);o
 .bht-cq-veil{position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,6,6,.94),rgba(5,6,6,.86) 42%,rgba(5,6,6,.25) 72%,rgba(5,6,6,0))}
 .bht-cq{position:absolute;left:76u;top:0;bottom:0;width:640u;display:flex;flex-direction:column;justify-content:center;gap:14u}
 .bht-cq .bht-h{font-size:32u;max-width:none}
-.bht-cq-mk{font:700 110u/.7 'Cinzel',Georgia,serif;color:var(--acc);height:40u;margin:12u 0 -4u}
+.bht-cq-mk{font:700 88u/.62 'Cinzel',Georgia,serif;color:var(--acc);margin:6u 0 0}
 .bht-cq-veil.r{background:linear-gradient(270deg,rgba(5,6,6,.94),rgba(5,6,6,.86) 42%,rgba(5,6,6,.25) 72%,rgba(5,6,6,0))}
 .bht-cq.r{left:auto;right:76u}
 .bht-cq blockquote{margin:0}

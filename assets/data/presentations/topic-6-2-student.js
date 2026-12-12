@@ -509,9 +509,9 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "footer": "Alike, different, and **why**: that is a comparison.",
       "kc": "Unit 6: Learning Objective B",
       "template": {
-        "frame": "{{Road A}} and {{Road B}} both ended with {{a state ruling land others had ruled}}, but they differed in {{who moved in, or how power changed hands}}, because {{a reason}}.",
+        "frame": "{{Road A}} and {{Road B}} both ended with {{a state ruling others' land}}, but they differed in {{one of the three questions}}, because {{a reason}}.",
         "exampleLabel": "Filled in, with Unit 4",
-        "example": "From Unit 4: **Spain in the Americas** and **Portugal in the Indian Ocean** both ended with **European rule over land or trade others had controlled**, but they differed in **who moved in**: Spanish settlers by the thousands, a few Portuguese at fortified trading posts, because **Spain conquered great land empires while Portugal mostly sought to control trade**."
+        "example": "From Unit 4: **Spain in the Americas** and **Portugal in the Indian Ocean** both ended with **European rule over land or trade others had controlled**, but they differed in **who moved in**: thousands of Spanish settlers, a few Portuguese at trading forts, because **Spain conquered land empires while Portugal mostly sought trade**."
       }
     },
     {

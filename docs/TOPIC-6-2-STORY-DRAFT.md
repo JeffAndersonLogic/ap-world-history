@@ -2,7 +2,7 @@
 
 **Status: Delegated to the independent reviewer loop (Jeff's standing rule of 2026-10-12).**
 
-**Resume here (2026-12-11):** Ten round-14 templates ("Cinematic scenes") and eight AI reconstructions are built, checked and committed (e3a5a7ce); the deck uses nine of the templates. Review pass 4 (fresh reviewers, on the rebuilt deck and pictures) and the browser suite in brand fonts are running. Next: fix or log pass 4 findings, topic audit, report.
+**Build finished (2026-12-12):** four review passes, the topic audit (`docs/topic-audits/topic-6-2-2026-12-12.md`) and the report are done. The build waits on the working branch for Jeff's "ship it"; class dates are still to be set.
 Drafted 2026-12-08 from the CED source file, for the build Jeff started with "Build 6.2 for
 BeHistorical. Run it." The Phase 9 reviewers check this story against the CED source file and the
 scholarship; the record of what they found is in `docs/TOPIC-6-2-CLAIM-LEDGER.md`, under "Review
