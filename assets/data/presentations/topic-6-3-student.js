@@ -419,7 +419,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "visual": {
             "ai": true,
             "url": "../assets/images/topics/6-3/mahdist-army-sudan-1884.jpg",
-            "alt": "A historical reconstruction, AI-generated: a large army of the Mahdi's followers in white tunics sewn with colored patches and white turbans gathers on sandy ground by the Nile with spears and banners, horsemen and camel riders at the edges, under a hot pale sky",
+            "alt": "A historical reconstruction, AI-generated: a vast crowd of the Mahdi's followers in white tunics sewn with colored square patches and white caps stands on sandy ground by the Nile under plain white, yellow and green banners, with riders on camels and horses at the edges and date palms and mud-brick houses across the water, under a hot pale sky",
             "position": "50% 50%"
           }
         },
