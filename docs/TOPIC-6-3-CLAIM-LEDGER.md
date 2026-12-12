@@ -153,3 +153,41 @@ in place.
 Every page-truth finding and every history defect was fixed or given a reasoned disposition. Pass 2
 was not clean, so a third pass with fresh reviewers follows (the stopping rule is a clean round or
 three rounds).
+
+### Pass 3 (2026-12-12): two fresh reviewers, page truth (cheaper model) and history (top model)
+
+Packet: `capture-topic-for-review.js 6.3`, brand fonts, 19 teacher slides, the final eleven
+pictures (New Echota, Sokoto and Congress remade after pass 2).
+
+**Page truth, readability, CED, ownership: 9 findings (3 moderate, 6 low), no high-severity defect; CED alignment sound.**
+
+| # | Finding | Disposition |
+|---|---|---|
+| P3-1 | The refrain "inside decided what people could do" (F10 section 7, slide 6, deep reading section 01, slide 16's Haiti example) pre-answers Checkpoint 2's "which mattered more" | PARTLY FIXED. The spine ("Pushed from outside, shaped from inside") is the approved story and is about which forms of response were open, not which cause mattered more to the outcome, so it stays. The lines that read as a verdict are softened: F10 section 7 now ends "How it ended depended on both, and which mattered more in a given case is for you to judge"; slide 6's footer adds "How it ended took both"; the deep reading's section 01 line and "the response follows" now speak of forms, and name the outside push in how responses ended. Slide 16's Haiti example stays (pass 1, P4): it is Unit 5 and cannot be copied into a 6.3 answer. |
+| P3-2 | Sokoto has no outside factor a student can find | FIXED. F10, lecture card 5 and slide 11 now say Britain conquered the caliphate in 1903, just after this unit's period. |
+| P3-3 | No Canvas text for 6.3 in the packet | KEPT, NEEDS JEFF. Canvas events are built from scheduled class dates, and none are set after the Semester 1 Final; the build does not invent dates. |
+| P3-4 | Slide 16: the example box overlaps the closing line | FIXED. The overlap came from pass 2's three-sentence frame. The frame and example are shorter ("pushed and ... shaped the answer. So ..."), the title is now "Say the cause."; the slide was recaptured and the closing line is clear. |
+| P3-5 | "Four ways" against five groups on the slides and a deep-reading "fifth response" | PARTLY FIXED. The deep reading's everyday resistance is now "a quieter response" beyond the four, not a fifth. "Four ways" stays: the slides split fighting into two groups (inside empires, against conquest) under the CED's one "direct resistance". |
+| P3-6 | Readability: who gave the letter and whose purpose (F10 sourcing box and Q3); "free rendering"; "annexed" undefined | FIXED. "A Cheyenne delegate ... because the delegates were"; Q3 asks about "the delegates' purpose"; slide 14 says "the researcher's own English wording"; F10 and slides 9 and 17 say "kingdoms taken over" and "made a British colony". |
+| P3-7 | Skill Builder step 3 hands over its own answer | FIXED. "Name an audience besides the Cherokee themselves, and point to one detail in the source that shows it." |
+| P3-8 | Slide 18 omits Modules 08 and 09 | KEPT. They are optional; the slide 18 notes name them for early finishers, as 6.2 does. |
+| P3-9 | Slide 12: the AI label is cut off by the presenter's Enter Full Screen button | KEPT for 6.3 and logged as an adjacent finding: the button is deck-wide presenter chrome, not this topic's layout. |
+
+**History: 4 supported defects, 2 low wording items, 1 display bug, low picture issues, 2 items it could not settle.**
+
+| # | Finding | Disposition |
+|---|---|---|
+| H3-1 | Deep reading sections 04 and 05: Sokoto outlasted the Mahdist state "because the Mahdists were built in the path of a British army" | FIXED in both hooks. Both fell to the same wave of British conquest (Omdurman 1898, Sokoto 1903); Sokoto lasted longer mainly because it was founded about eighty years earlier, in 1804. |
+| H3-2 | Slide 14 notes: "31 soldiers were killed" | FIXED. "About 25 soldiers were killed in the fight, and more died of their wounds later" (the reviewer's sources: Utley, The Last Days of the Sioux Nation; the modern count of 25 killed and 39 wounded). |
+| H3-3 | Slide 14 notes change a verb inside a Mooney quotation | FIXED, checked in the Gutenberg text: "these letters 'were not intended to be seen by a white man'". |
+| H3-4 | Deep reading section 06: "Menelik could buy French and Russian rifles" | FIXED. "Rifles, chiefly from France, Italy's rival", matching the pass 2 narrowing. |
+| H3-5 | Low: Mooney prints a second copy, in better English, dictated by Black Short Nose to his daughter | FIXED in slide 14's notes (Mooney p. 780, read in the Gutenberg text). Student surfaces keep Edson, whose text carries both quoted lines. |
+| H3-6 | Low: the Zulu Kingdom's "main causes were inside the region" stated as settled (the Mfecane debate) | FIXED. "Most historians place the main causes inside the region." |
+| H3-7 | Display bug: the deep reading's term list and section heading showed "Samory Tour&eacute;" and "Samory Toure" | FIXED. Both now carry the accented name; no double-escaped entity remains in the page. The same bug in Topics 8.1 and 8.5 is logged as an adjacent finding. |
+| H3-pic | Low picture issues: New Echota lamp is a later kerosene shape and the sash reads Navajo; Kumasi stools have turned legs; Adwa soldiers in large white turbans; Sokoto pen with a metal ferrule; acacias in the Samory picture; the earlier Meerut, Zulu, Mahdist and Xhosa flaws | KEPT and logged in the image prompts' check rows. No caption names any of them, every picture is labeled a reconstruction, and none is in the Evidence Lab. |
+| H3-open | The Phoenix's Cherokee installments; "the Army's count" against Miles's 200 | Phoenix KEPT (pass 1, H4: the course says only that it printed the constitution in both languages). The Army's count KEPT: 128 is the official Army figure, and the plate now shows Miles's 200 beside it, which is a question a student can work. |
+
+Pass 3 was not clean, and it is the third round, so the loop stops here under the build-topic
+skill's stopping rule (a clean round or three rounds). Every finding of all three passes is fixed
+or carries a reasoned disposition above. No reviewer in any pass found a central claim of the
+story wrong.

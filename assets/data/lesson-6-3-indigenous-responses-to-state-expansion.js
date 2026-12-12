@@ -200,7 +200,7 @@ window.BEHISTORICAL_LESSON = {
       {
         title: "Build a State: Sokoto, the Zulu and the Cherokee",
         bullets: [
-          "In 1804 the Muslim scholar **Usman dan Fodio** began a holy war against the Hausa kings and founded the **Sokoto Caliphate**, one of the largest states in 19th-century Africa. Its roots were inside: a movement to reform Islam.",
+          "In 1804 the Muslim scholar **Usman dan Fodio** began a holy war against the Hausa kings and founded the **Sokoto Caliphate**, one of the largest states in 19th-century Africa. Its roots were inside: a movement to reform Islam. The outside push came later: Britain conquered the caliphate in 1903.",
           "**Shaka** built the **Zulu Kingdom** in the 1810s and 1820s around a powerful army. In January 1879 the Zulu destroyed a British force at Isandlwana; Britain won the war that July and broke the kingdom up.",
           "Facing settlers and Georgia, the **Cherokee** used a syllabary (Sequoyah's, 1821) and leaders who knew American law to write a **constitution** in 1827. The Supreme Court ruled for them in 1832, but the United States removed them anyway in 1838 and 1839, on the Trail of Tears."
         ],
@@ -267,7 +267,7 @@ window.BEHISTORICAL_LESSON = {
       { label: "Who was the audience, and what was the purpose?", text: "Say who the writers wanted to read it and what they wanted the readers to do or believe. Example: the rules are posted where the principal will see them, to show that students can run the lounge responsibly." },
       { label: "What can it prove, and what can it not?", text: "Say one thing the source is good evidence for, and one limit. Example: the rules show what the council wanted the lounge to look like. They cannot prove that students actually followed them." }
     ],
-    prompt: "Now do it with the Cherokee Constitution. Use the Evidence Lab card and the reading. First, say who wrote it and when. Second, describe the situation: what was happening to Cherokee land at the time? Third, name an audience besides the Cherokee themselves, and explain how the opening words and the decision to print the constitution in English as well as Cherokee point to that audience. Fourth, name one thing the constitution can prove about the Cherokee Nation in 1827, and one thing it cannot prove.",
+    prompt: "Now do it with the Cherokee Constitution. Use the Evidence Lab card and the reading. First, say who wrote it and when. Second, describe the situation: what was happening to Cherokee land at the time? Third, name an audience besides the Cherokee themselves, and point to one detail in the source that shows it. Fourth, name one thing the constitution can prove about the Cherokee Nation in 1827, and one thing it cannot prove.",
     criteria: [
       "I said who wrote the source and when.",
       "I described the historical situation it was written in.",

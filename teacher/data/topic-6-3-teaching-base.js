@@ -125,7 +125,7 @@ window.BEHISTORICAL_TEACHING = {
       title: 'Put it together',
       columns: ['Push from outside', 'What they had inside', 'Built or broke'],
       rows: [
-        { label: 'Fight', cells: ['Forced sales and labor (Andes); annexations (India); French and British armies; an Italian invasion', 'An Inca name; trained soldiers and the Mughal emperor; Samory\'s state and smiths; Ethiopia\'s central state and rifles', 'Crown rule in India from 1858; Asante annexed but the Stool kept; Ethiopia stays independent'] },
+        { label: 'Fight', cells: ['Forced sales and labor (Andes); kingdoms taken over (India); French and British armies; an Italian invasion', 'An Inca name; trained soldiers and the Mughal emperor; Samory\'s state and smiths; Ethiopia\'s central state and rifles', 'Crown rule in India from 1858; Asante made a colony but the Stool kept; Ethiopia stays independent'] },
         { label: 'Build', cells: ['Little at first for Sokoto and the Zulu (Britain came later, and broke the Zulu in 1879); settlers and the state of Georgia for the Cherokee', 'Religious reform; an army; a syllabary and leaders who knew American law', 'Sokoto and the Zulu kingdom built; the Cherokee state built and then removed'] },
         { label: 'Believe', cells: ['War, lost land, cattle disease; Egyptian rule; reservations', 'Prophets and religious hope', 'The Xhosa broken; the Mahdist state built; Wounded Knee'] },
         { label: 'Claim the right to rule', cells: ['Spanish officials; British laws and officials', 'Inca descent; a sense of an Indian nation', 'A new question: who should govern'] }
@@ -328,7 +328,7 @@ window.BEHISTORICAL_TEACHING = {
     {
       phase: 'questions', kind: 'cine-mosaic', eyebrow: 'I · Fight Inside the Empire · How to Explain a Cause',
       kc: 'Unit 6: Learning Objective C', title: 'Three questions for every case.',
-      footer: 'The push came from **outside**. What people **could** do came from what they had **inside**.',
+      footer: 'The push came from **outside**. What people **could** do came from **inside**. How it **ended** took both.',
       template: {
         tiles: [
           { label: 'I · Fight inside' }, { label: 'II · Fight the conquest' }, { label: 'III · Build a state' },
@@ -441,7 +441,7 @@ window.BEHISTORICAL_TEACHING = {
         rows: [
           { label: 'Outside', left: '**French** armies advancing inland from Senegal', right: 'Britain exiles the king, **Prempeh I** (1896), then demands the **Golden Stool** (March 1900)' },
           { label: 'Inside', left: 'A large Muslim **state** that could tax and feed an army; rifles bought, **repaired and copied** by his smiths', right: 'The **Golden Stool**, believed to hold the nation\'s soul; **Yaa Asantewaa**, queen mother of Ejisu, leads the war' },
-          { label: 'Result', left: 'Fights for **sixteen years**; captured, 1898', right: 'Asante **annexed**; Yaa Asantewaa exiled. The Stool is **never taken**' }
+          { label: 'Result', left: 'Fights for **sixteen years**; captured, 1898', right: 'Asante made a **British colony**; Yaa Asantewaa exiled. The Stool is **never taken**' }
         ]
       },
       notes: {
@@ -503,7 +503,7 @@ window.BEHISTORICAL_TEACHING = {
         claimLabel: 'New states at the edges',
         claim: 'They built new states, or new kinds of states, at the **edges** of empires.',
         panels: [
-          { label: 'Sokoto Caliphate', note: 'Northern Nigeria, from 1804', items: ['Usman dan Fodio\'s holy war', 'Reform of Islam, scholars, laws', 'One of Africa\'s largest states'] },
+          { label: 'Sokoto Caliphate', note: 'Northern Nigeria, from 1804', items: ['Usman dan Fodio\'s holy war', 'Reform of Islam, scholars, laws', 'One of Africa\'s largest states; Britain conquered it, 1903'] },
           { label: 'Zulu Kingdom', note: 'Southern Africa', items: ['Shaka, 1810s and 1820s', 'Built around an army', 'Isandlwana, January 1879', 'Defeated and broken up, July 1879'] },
           { label: 'Cherokee Nation', note: 'Georgia and its neighbors', items: ['Syllabary, 1821', 'Constitution, 1827', 'Supreme Court, 1832', 'Removed, 1838 to 1839'] }
         ]
@@ -604,7 +604,7 @@ window.BEHISTORICAL_TEACHING = {
         situation: 'Lakota on **smaller reservations** took up the dance. In 1890 soldiers killed about 250 to 300 Lakota at **Wounded Knee**.',
         audience: 'Believers first. Then a delegate gave it to **Mooney**, a researcher for the U.S. government.',
         purpose: 'The delegates wanted the whites to know the religion was "all good and contained **nothing bad or hostile**."',
-        pov: 'A **prophet\'s** teaching, in a believer\'s English, printed in a government researcher\'s **free rendering**.'
+        pov: 'A **prophet\'s** teaching, in a believer\'s English, printed in the researcher\'s **own English wording**.'
       },
       notes: {
         minutes: 3,
@@ -619,9 +619,9 @@ window.BEHISTORICAL_TEACHING = {
         ],
         land: [
           'Wovoka, a Paiute prophet in Nevada (he also used the name Jack Wilson), taught after a vision at the eclipse of 1 January 1889 that if people danced the Ghost Dance, the dead would return and the old world would be renewed. Lakota people, forced onto smaller reservations by the agreement of 1889, took up the dance. U.S. officials saw a threat.',
-          'On 29 December 1890, soldiers killed about 250 to 300 Lakota men, women and children at Wounded Knee; 31 soldiers were killed. The two official counts were 128 and 146, which Mooney called "evidently too low"; other reports ran from about 200 to about 300, and Mooney himself judged the number "probably very nearly 300." Students read those counts in the Evidence Lab. No picture of Wounded Knee is shown.',
+          'On 29 December 1890, soldiers killed about 250 to 300 Lakota men, women and children at Wounded Knee; about 25 soldiers were killed in the fight, and more died of their wounds later. The two official counts were 128 and 146, which Mooney called "evidently too low"; other reports ran from about 200 to about 300, and Mooney himself judged the number "probably very nearly 300." Students read those counts in the Evidence Lab. No picture of Wounded Knee is shown.',
           'The source: in August 1891 Cheyenne and Arapaho delegates visited Wovoka, and the Arapaho Casper Edson wrote his message down in English. A Cheyenne delegate, Black Short Nose, gave it in early 1892 to James Mooney, a researcher for the U.S. government, so that the whites would know the religion "was all good and contained nothing bad or hostile." Mooney printed it in 1896 with his own "free rendering" into standard English, which is what the slide quotes.',
-          'Mooney adds that the letter "was not intended to be seen by a white man," and that Black Short Nose\'s daughter had tried to erase the clause about not telling white people.',
+          'On the back of the paper was a second copy, in better English, dictated by Black Short Nose to his daughter. Mooney adds that these letters "were not intended to be seen by a white man," and that Black Short Nose\'s daughter had tried to erase the clause about not telling white people.',
           'Model the four cards aloud, then ask for the limit. Do not put the limit on the slide or say it first: it is the Primary Source\'s second question, and the First & 10\'s third.'
         ],
         ask: 'So what can this message prove about the Ghost Dance, and what can it not?',
@@ -667,12 +667,12 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       phase: 'cause', kind: 'sentence-frame', eyebrow: 'VI · Put It Together · Say the Cause',
-      kc: 'Unit 6: Learning Objective C', title: 'Say the cause in one sentence.',
+      kc: 'Unit 6: Learning Objective C', title: 'Say the cause.',
       footer: 'Outside, inside, built or broke, and **why**: that is a causal explanation.',
       template: {
-        frame: 'In {{a case}}, {{an outside push}} pushed from outside, and {{something they had inside}} shaped the answer. As a result, {{what was built or broken}}. {{Outside or inside}} mattered more, because {{a reason}}.',
+        frame: 'In {{a case}}, {{an outside push}} pushed and {{something they had inside}} shaped the answer. So {{what was built or broken}}. {{Outside or inside}} mattered more, because {{a reason}}.',
         exampleLabel: 'Filled in, with Unit 5',
-        example: 'From Topic 5.2: in **Haiti**, **French slavery and, later, a French army** pushed from outside, and **an enslaved majority with leaders such as Toussaint Louverture** shaped the answer. As a result, **a new state was declared in 1804**. **The inside** mattered more, because **the French push had held for a century, and what changed in 1791 was a huge, coordinated uprising of the enslaved**.'
+        example: 'From Topic 5.2: in **Haiti**, **French slavery and, later, a French army** pushed and **an enslaved majority led by Toussaint Louverture** shaped the answer. So **a new state was declared in 1804**. **The inside** mattered more, because **French slavery had held for a century; what changed in 1791 was a huge, coordinated uprising**.'
       },
       notes: {
         minutes: 2,

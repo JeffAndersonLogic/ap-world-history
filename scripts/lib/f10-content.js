@@ -234,7 +234,7 @@ module.exports = {
         ],
         "callout": {
           "label": "AP Thinking, Causation",
-          "html": "These states did not have the same causes. Sokoto was built mostly from <em>inside</em>: a movement to reform Islam, against the Hausa kings who ruled the region, before any European empire was involved. The Zulu Kingdom was also built from <em>inside</em>, around an army; Britain's <em>outside</em> push came later, and broke it. For the Cherokee, the <em>outside</em> push was settlers and Georgia; the <em>inside</em> factor was writing and law. Which did more of the work in each case is a judgment you have to make, and back up."
+          "html": "These states did not have the same causes. Sokoto was built mostly from <em>inside</em>: a movement to reform Islam, against the Hausa kings who ruled the region, before any European empire was involved; Britain conquered it in 1903, just after this unit's period. The Zulu Kingdom was also built from <em>inside</em>, around an army; Britain's <em>outside</em> push came later, and broke it. For the Cherokee, the <em>outside</em> push was settlers and Georgia; the <em>inside</em> factor was writing and law. Which did more of the work in each case is a judgment you have to make, and back up."
         }
       },
       {
@@ -247,7 +247,7 @@ module.exports = {
         ],
         "callout": {
           "label": "AP Thinking, Sourcing and Situation",
-          "html": "Much of what we know about the Ghost Dance comes from James Mooney, a government researcher who printed Wovoka's message in 1896. An Arapaho visitor, Casper Edson, had written it down in August 1891, in broken English, and a Cheyenne visitor later gave it to Mooney, because they were \"anxious to have the whites know that it was all good and contained nothing bad or hostile.\" Mooney printed the letter and his own version in standard English, which says, \"You must not hurt anybody or do harm to anyone. You must not fight.\" It also says, \"Do not tell the white people about this,\" a line someone had tried to erase before Mooney got it. <strong>Ask: who wrote it down, for whom, and why? How does that limit what it can prove?</strong>"
+          "html": "Much of what we know about the Ghost Dance comes from James Mooney, a government researcher who printed Wovoka's message in 1896. An Arapaho visitor, Casper Edson, had written it down in August 1891, in broken English, and a Cheyenne delegate later gave it to Mooney, because the delegates were \"anxious to have the whites know that it was all good and contained nothing bad or hostile.\" Mooney printed the letter and his own version in standard English, which says, \"You must not hurt anybody or do harm to anyone. You must not fight.\" It also says, \"Do not tell the white people about this,\" a line someone had tried to erase before Mooney got it. <strong>Ask: who wrote it down, for whom, and why? How does that limit what it can prove?</strong>"
         }
       },
       {
@@ -266,7 +266,7 @@ module.exports = {
         "label": "Put It Together",
         "heading": "Pushed from Outside, Shaped from Inside",
         "paragraphs": [
-          "Now ask the three questions of every example. <strong>What pushed from outside?</strong> Taxes and forced labor, annexations, invading armies, settlers, lost land. <strong>What did people have inside?</strong> Leaders, armies, faith, writing and ideas about who should rule. Those inside things decided what people <em>could</em> do.",
+          "Now ask the three questions of every example. <strong>What pushed from outside?</strong> Taxes and forced labor, kingdoms taken over, invading armies, settlers, lost land. <strong>What did people have inside?</strong> Leaders, armies, faith, writing and ideas about who should rule. Those inside things shaped what people <em>could</em> do. How it ended depended on both, and which mattered more in a given case is for you to judge.",
           "<strong>What did it build or break?</strong> Most armed resistance was defeated. But pushback built states, made an empire rebuild its own (India after 1858), and sometimes broke the people who tried it. <strong>Pushed from outside, shaped from inside.</strong>",
           "Even where people kept their land, the world economy reached them. In Topic 6.4: what did the factories want from them?"
         ],
@@ -290,7 +290,7 @@ module.exports = {
       },
       {
         "skill": "Sourcing and Situation",
-        "text": "Wovoka's message reached us because a Cheyenne visitor gave it to a government researcher. Explain how that situation and their purpose might limit what the message can prove about the Ghost Dance.",
+        "text": "Wovoka's message reached us because a Cheyenne delegate gave it to a government researcher. Explain how that situation and the delegates' purpose might limit what the message can prove about the Ghost Dance.",
         "placeholder": "The visitors gave it to Mooney because... So the message might leave out or soften... It can still show..."
       }
     ]

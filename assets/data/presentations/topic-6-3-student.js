@@ -97,7 +97,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "cine-mosaic",
       "eyebrow": "I · Fight Inside the Empire · How to Explain a Cause",
       "title": "Three questions for every case.",
-      "footer": "The push came from **outside**. What people **could** do came from what they had **inside**.",
+      "footer": "The push came from **outside**. What people **could** do came from **inside**. How it **ended** took both.",
       "kc": "Unit 6: Learning Objective C",
       "template": {
         "tiles": [
@@ -285,7 +285,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "label": "Result",
             "left": "Fights for **sixteen years**; captured, 1898",
-            "right": "Asante **annexed**; Yaa Asantewaa exiled. The Stool is **never taken**"
+            "right": "Asante made a **British colony**; Yaa Asantewaa exiled. The Stool is **never taken**"
           }
         ]
       }
@@ -336,7 +336,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "items": [
               "Usman dan Fodio's holy war",
               "Reform of Islam, scholars, laws",
-              "One of Africa's largest states"
+              "One of Africa's largest states; Britain conquered it, 1903"
             ],
             "visual": {
               "ai": true,
@@ -458,7 +458,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "situation": "Lakota on **smaller reservations** took up the dance. In 1890 soldiers killed about 250 to 300 Lakota at **Wounded Knee**.",
         "audience": "Believers first. Then a delegate gave it to **Mooney**, a researcher for the U.S. government.",
         "purpose": "The delegates wanted the whites to know the religion was \"all good and contained **nothing bad or hostile**.\"",
-        "pov": "A **prophet's** teaching, in a believer's English, printed in a government researcher's **free rendering**."
+        "pov": "A **prophet's** teaching, in a believer's English, printed in the researcher's **own English wording**."
       }
     },
     {
@@ -499,13 +499,13 @@ window.BEHISTORICAL_STUDENT_DECK = {
     {
       "kind": "sentence-frame",
       "eyebrow": "VI · Put It Together · Say the Cause",
-      "title": "Say the cause in one sentence.",
+      "title": "Say the cause.",
       "footer": "Outside, inside, built or broke, and **why**: that is a causal explanation.",
       "kc": "Unit 6: Learning Objective C",
       "template": {
-        "frame": "In {{a case}}, {{an outside push}} pushed from outside, and {{something they had inside}} shaped the answer. As a result, {{what was built or broken}}. {{Outside or inside}} mattered more, because {{a reason}}.",
+        "frame": "In {{a case}}, {{an outside push}} pushed and {{something they had inside}} shaped the answer. So {{what was built or broken}}. {{Outside or inside}} mattered more, because {{a reason}}.",
         "exampleLabel": "Filled in, with Unit 5",
-        "example": "From Topic 5.2: in **Haiti**, **French slavery and, later, a French army** pushed from outside, and **an enslaved majority with leaders such as Toussaint Louverture** shaped the answer. As a result, **a new state was declared in 1804**. **The inside** mattered more, because **the French push had held for a century, and what changed in 1791 was a huge, coordinated uprising of the enslaved**."
+        "example": "From Topic 5.2: in **Haiti**, **French slavery and, later, a French army** pushed and **an enslaved majority led by Toussaint Louverture** shaped the answer. So **a new state was declared in 1804**. **The inside** mattered more, because **French slavery had held for a century; what changed in 1791 was a huge, coordinated uprising**."
       }
     },
     {
