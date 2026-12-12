@@ -699,7 +699,7 @@ window.BEHISTORICAL_TEACHING = {
       template: {
         columns: [{ name: 'Push from outside' }, { name: 'What they had inside' }, { name: 'Built or broke' }],
         rows: [
-          { label: 'Fight: 1857, Samory, Adwa', cells: ['Annexations; invading armies', 'Soldiers, states, rifles', 'Crown rule in India; Ethiopia stays free'] },
+          { label: 'Fight: 1857, Samory, Adwa', cells: ['Kingdoms taken over; invading armies', 'Soldiers, states, rifles', 'Crown rule in India; Ethiopia stays free'] },
           { label: 'Build: Sokoto, Zulu, Cherokee', cells: ['Settlers (Cherokee); Britain, later (Zulu, Sokoto)', 'Faith, an army, writing', 'New states, some later broken'] },
           { label: 'Believe: Xhosa, Mahdi, Ghost Dance', cells: ['Lost land and cattle; reservations', 'Prophets and hope', 'Xhosa broken; Mahdist state built'] },
           { label: 'Right to rule: Túpac Amaru, Congress', cells: ['Officials and laws from outside', 'Inca descent; a nation', 'A new question: who governs'] }
@@ -719,7 +719,7 @@ window.BEHISTORICAL_TEACHING = {
           'This is the slide the lesson drives toward. Show it, then hide it and have students redraw the four rows from memory, with one more example in each. The small scene on each row is the same AI reconstruction students saw in that section, as a memory hook.',
           'The rows are the Key Concepts: fighting inside empires and against conquest, and building new states (KC-5.2.II.C); rebellions shaped by religious ideas (KC-5.3.III.E); questions of who has the right to rule, and nationalism (KC-5.3.III.D). The first two columns are the two kinds of cause the objective names, external and internal; the third is the effect on state building. That is learning objective C.',
           'The cells stay short labels on purpose. Checkpoint 2 asks students to explain how the two causes worked together and which mattered more; the table does not do that for them.',
-          'Myths, corrected from these rows. "Resistance was hopeless": row one ends with Ethiopia independent. "Resistance was all one thing": four rows. "The cartridges caused 1857": row one\'s push is annexations; the cartridges were the trigger. "The Ghost Dance was a war dance": row three is prophets and hope, and the message says "You must not fight." "The Supreme Court saved the Cherokee": row two says some new states were later broken.'
+          'Myths, corrected from these rows. "Resistance was hopeless": row one ends with Ethiopia independent. "Resistance was all one thing": four rows. "The cartridges caused 1857": row one\'s push is kingdoms taken over; the cartridges were the trigger. "The Ghost Dance was a war dance": row three is prophets and hope, and the message says "You must not fight." "The Supreme Court saved the Cherokee": row two says some new states were later broken.'
         ],
         ask: 'Which column decided what people could do?',
         listenFor: 'What they had inside: the same kind of push met very different answers depending on it.'

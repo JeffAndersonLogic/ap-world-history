@@ -528,7 +528,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "label": "Fight: 1857, Samory, Adwa",
             "cells": [
-              "Annexations; invading armies",
+              "Kingdoms taken over; invading armies",
               "Soldiers, states, rifles",
               "Crown rule in India; Ethiopia stays free"
             ],
