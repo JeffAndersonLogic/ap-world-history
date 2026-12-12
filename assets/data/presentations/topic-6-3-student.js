@@ -124,7 +124,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "visual": {
               "ai": true,
               "url": "../assets/images/topics/6-3/new-echota-print-shop-1828.jpg",
-              "alt": "A historical reconstruction, AI-generated: in a plain timber print shop at New Echota, a Cherokee man in a calico frock and a cloth turban sets metal type at a slanted type case beside an iron hand press, with freshly printed sheets hanging to dry and winter woods outside the window",
+              "alt": "A historical reconstruction, AI-generated: in a log-walled print shop at New Echota, a Cherokee man in a cloth turban, a long patterned hunting frock with fringe and a woven sash picks metal type from a wooden type case beside an iron hand press, with an ink slab and ink balls on a stool, printed sheets hanging to dry on a line and bare winter trees outside the window",
               "position": "50% 45%"
             }
           },
@@ -373,7 +373,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "visual": {
               "ai": true,
               "url": "../assets/images/topics/6-3/new-echota-print-shop-1828.jpg",
-              "alt": "A historical reconstruction, AI-generated: in a plain timber print shop at New Echota, a Cherokee man in a calico frock and a cloth turban sets metal type at a slanted type case beside an iron hand press, with freshly printed sheets hanging to dry and winter woods outside the window",
+              "alt": "A historical reconstruction, AI-generated: in a log-walled print shop at New Echota, a Cherokee man in a cloth turban, a long patterned hunting frock with fringe and a woven sash picks metal type from a wooden type case beside an iron hand press, with an ink slab and ink balls on a stool, printed sheets hanging to dry on a line and bare winter trees outside the window",
               "position": "50% 45%"
             }
           }
@@ -393,7 +393,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "visual": {
           "ai": true,
           "url": "../assets/images/topics/6-3/new-echota-print-shop-1828.jpg",
-          "alt": "A historical reconstruction, AI-generated: in a plain timber print shop at New Echota, a Cherokee man in a calico frock and a cloth turban sets metal type at a slanted type case beside an iron hand press, with freshly printed sheets hanging to dry and winter woods outside the window",
+          "alt": "A historical reconstruction, AI-generated: in a log-walled print shop at New Echota, a Cherokee man in a cloth turban, a long patterned hunting frock with fringe and a woven sash picks metal type from a wooden type case beside an iron hand press, with an ink slab and ink balls on a stool, printed sheets hanging to dry on a line and bare winter trees outside the window",
           "position": "50% 45%"
         }
       }
@@ -549,7 +549,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "visual": {
               "ai": true,
               "url": "../assets/images/topics/6-3/new-echota-print-shop-1828.jpg",
-              "alt": "A historical reconstruction, AI-generated: in a plain timber print shop at New Echota, a Cherokee man in a calico frock and a cloth turban sets metal type at a slanted type case beside an iron hand press, with freshly printed sheets hanging to dry and winter woods outside the window",
+              "alt": "A historical reconstruction, AI-generated: in a log-walled print shop at New Echota, a Cherokee man in a cloth turban, a long patterned hunting frock with fringe and a woven sash picks metal type from a wooden type case beside an iron hand press, with an ink slab and ink balls on a stool, printed sheets hanging to dry on a line and bare winter trees outside the window",
               "position": "50% 45%"
             }
           },
