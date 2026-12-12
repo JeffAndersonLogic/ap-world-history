@@ -216,25 +216,25 @@ module.exports = {
         "heading": "Armies Against Armies",
         "paragraphs": [
           "Others fought armies that were coming to conquer them. In West Africa, <strong>Samory Touré</strong> built a large Muslim state and an army. He bought modern rifles and had blacksmiths repair them and copy parts. As French armies advanced inland from Senegal, his state could tax, feed an army and move it. He fought France from 1882 until he was captured in 1898.",
-          "In the Asante kingdom, in today's Ghana, Britain had already sent the king, Prempeh I, into exile in 1896. In March 1900 the British governor demanded the <span class=\"kt\">Golden Stool</span>, the sacred symbol of the Asante nation, which the Asante believed held the nation's soul. <strong>Yaa Asantewaa</strong>, the queen mother of Ejisu, led the war that followed. The British won, exiled her to the Seychelles, and made Asante part of their Gold Coast colony. They never took the Golden Stool.",
-          "Once, the defenders won outright. At the <span class=\"kt\">Battle of Adwa</span>, on 1 March 1896, the army of Emperor Menelik II of Ethiopia defeated an invading Italian army, and later that year Italy recognized Ethiopia's independence. For years Ethiopia's strong central government had been buying modern rifles and artillery. Ethiopia stayed independent."
+          "In the Asante kingdom, in today's Ghana, Britain had already sent the king, Prempeh I, into exile in 1896. In March 1900 the British governor demanded the <span class=\"kt\">Golden Stool</span>, the sacred symbol of the Asante nation, which the Asante believed held the nation's soul. <strong>Yaa Asantewaa</strong>, the queen mother of Ejisu, led the war that followed. The British won, exiled her to the Seychelles, and in 1902 made Asante a separate colony, ruled through the governor of their Gold Coast colony. They never took the Golden Stool.",
+          "At Adwa, the defenders won outright. At the <span class=\"kt\">Battle of Adwa</span>, on 1 March 1896, the army of Emperor Menelik II of Ethiopia defeated an invading Italian army, and later that year Italy recognized Ethiopia's independence. For years Ethiopia's strong central government had been buying modern rifles and artillery. Ethiopia stayed independent."
         ],
         "callout": {
           "label": "AP Thinking, Causation",
-          "html": "<strong>Why did Ethiopia win when most resisters lost?</strong> Look inside. The outside push, an invading European army, was the same one others faced. What Ethiopia had inside was different."
+          "html": "<strong>Why did Ethiopia win when most resisters lost?</strong> The outside push, an invading European army, was the kind others faced too. So ask what Ethiopia had inside that others lacked."
         }
       },
       {
         "label": "Build a State",
         "heading": "New States on the Edges",
         "paragraphs": [
-          "Some people answered by building new states, or new kinds of states, on the edges of empires. In what is now northern Nigeria, a Muslim scholar and preacher, <strong>Usman dan Fodio</strong>, began a holy war against the Hausa kings in 1804 and founded the <span class=\"kt\">Sokoto Caliphate</span>, which became one of the largest states in 19th-century Africa. Here the main cause came from inside: a movement to reform Islam, with its own scholars and laws. In southern Africa, <strong>Shaka</strong> built the <strong>Zulu Kingdom</strong> in the 1810s and 1820s around a powerful army. In January 1879 the Zulu destroyed a British force at Isandlwana, but Britain won the war that July and broke the kingdom up.",
-          "In North America the <strong>Cherokee Nation</strong> faced settlers and the state of Georgia pushing onto its land. The Cherokee had a <span class=\"kt\">syllabary</span>, a set of written symbols for the sounds of their language, which Sequoyah completed in 1821, and leaders who knew American law. In 1827 they wrote the <span class=\"kt\">Cherokee Constitution</span>. Its opening echoes the United States Constitution, and its first article says the Nation's borders \"shall forever hereafter remain unalterably the same.\" They built a state in a form the United States would recognize, to keep their land.",
+          "Some people answered by building new states, or new kinds of states, on the edges of empires. In what is now northern Nigeria, a Muslim scholar and preacher, <strong>Usman dan Fodio</strong>, began a holy war against the Hausa kings in 1804 and founded the <span class=\"kt\">Sokoto Caliphate</span>, which became one of the largest states in 19th-century Africa. Its roots were inside: a movement to reform Islam, with its own scholars and laws. In southern Africa, <strong>Shaka</strong> built the <strong>Zulu Kingdom</strong> in the 1810s and 1820s around a powerful army. In January 1879 the Zulu destroyed a British force at Isandlwana, but Britain won the war that July and broke the kingdom up.",
+          "In North America the <strong>Cherokee Nation</strong> faced settlers and the state of Georgia pushing onto its land. The Cherokee had a <span class=\"kt\">syllabary</span>, a set of written symbols for the sounds of their language, which Sequoyah completed in 1821, and leaders who knew American law. In 1827 they wrote the <span class=\"kt\">Cherokee Constitution</span>. Its opening echoes the United States Constitution, and its first article says the Nation's borders \"shall forever hereafter remain unalterably the same.\" They built a state, with a written constitution, to keep their land.",
           "In 1832 the U.S. Supreme Court ruled that Georgia's laws had no force inside the Cherokee Nation. The United States removed the Cherokee anyway, in 1838 and 1839, on the Trail of Tears, and thousands died. <strong>Building a state did not protect it from a stronger one.</strong>"
         ],
         "callout": {
           "label": "AP Thinking, Causation",
-          "html": "Compare the weight of the two kinds of cause. In Sokoto, the <em>inside</em> factor, a religious reform movement, did most of the work. For the Cherokee, the <em>outside</em> push came first, and the constitution was their answer to it."
+          "html": "Every new state had both kinds of cause. In Sokoto, the <em>inside</em> factor was a religious reform movement; the <em>outside</em> push was rule by kings the reformers called unjust. For the Cherokee, the <em>outside</em> push was settlers and Georgia; the <em>inside</em> factor was writing and law. Which did more of the work in each case is a judgment you have to make, and back up."
         }
       },
       {
@@ -247,7 +247,7 @@ module.exports = {
         ],
         "callout": {
           "label": "AP Thinking, Sourcing and Situation",
-          "html": "Much of what we know about the Ghost Dance comes from James Mooney, a government researcher who printed Wovoka's message in 1896. Cheyenne and Arapaho visitors had written it down in 1891, in broken English, and handed it to him so that Washington would see their religion \"was all good and contained nothing bad or hostile.\" The message says, \"You must not hurt anybody or do harm to anyone. You must not fight.\" It also says, \"Do not tell the white people about this,\" a line someone had tried to erase before Mooney got it. <strong>Ask: who wrote it down, for whom, and why? How does that limit what it can prove?</strong>"
+          "html": "Much of what we know about the Ghost Dance comes from James Mooney, a government researcher who printed Wovoka's message in 1896. An Arapaho visitor, Casper Edson, had written it down in August 1891, in broken English, and a Cheyenne visitor later gave it to Mooney, because they were \"anxious to have the whites know that it was all good and contained nothing bad or hostile.\" Mooney printed the letter and his own version in standard English, which says, \"You must not hurt anybody or do harm to anyone. You must not fight.\" It also says, \"Do not tell the white people about this,\" a line someone had tried to erase before Mooney got it. <strong>Ask: who wrote it down, for whom, and why? How does that limit what it can prove?</strong>"
         }
       },
       {
@@ -276,7 +276,7 @@ module.exports = {
         }
       }
     ],
-    "takeaway": "Between 1750 and 1900, people pushed back against expanding empires in four ways. They fought inside empires (Túpac Amaru II, 1780 to 1781; India, 1857) and against conquest (Samory Touré; the Asante under Yaa Asantewaa, 1900; Ethiopia's victory at Adwa, 1896). They built states on the edges (the Sokoto Caliphate, the Zulu Kingdom, the Cherokee Nation). They followed religious hope (the Xhosa Cattle-Killing, the Mahdist state, the Ghost Dance). And they asked who had the right to rule, as nationalism grew (the Indian National Congress, 1885). The push came from outside; what people could do came from inside; and every response built, rebuilt or broke a state.",
+    "takeaway": "Between 1750 and 1900, people pushed back against expanding empires in four ways. They fought inside empires (Túpac Amaru II, 1780 to 1781; India, 1857) and against conquest (Samory Touré; the Asante under Yaa Asantewaa, 1900; Ethiopia's victory at Adwa, 1896). They built states on the edges (the Sokoto Caliphate, the Zulu Kingdom, the Cherokee Nation). They followed religious hope (the Xhosa Cattle-Killing, the Mahdist state, the Ghost Dance). And they asked who had the right to rule, as nationalism grew (the Indian National Congress, 1885). The push came from outside; what people could do came from inside; and every response built, changed or broke something: a state, a government or a people's independence.",
     "questions": [
       {
         "skill": "Causation",
@@ -290,7 +290,7 @@ module.exports = {
       },
       {
         "skill": "Sourcing and Situation",
-        "text": "Wovoka's message reached us because Cheyenne and Arapaho visitors gave it to a government researcher. Explain how that situation and their purpose might limit what the message can prove about the Ghost Dance.",
+        "text": "Wovoka's message reached us because a Cheyenne visitor gave it to a government researcher. Explain how that situation and their purpose might limit what the message can prove about the Ghost Dance.",
         "placeholder": "The visitors gave it to Mooney because... So the message might leave out or soften... It can still show..."
       }
     ]

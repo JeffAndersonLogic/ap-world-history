@@ -81,4 +81,42 @@ story. Its claims beyond the rows above:
 
 ## Review findings
 
-(Added in Phase 9.)
+### Pass 1 (2026-12-12): two fresh reviewers, page truth (cheaper model) and history (top model)
+
+Packet: `capture-topic-for-review.js 6.3`, brand fonts, 19 teacher slides. Eight deck pictures were
+still being generated; reviewers were told to ignore the empty frames.
+
+**Page truth, readability, CED, ownership: 11 findings.**
+
+| # | Finding | Disposition |
+|---|---|---|
+| P1 | The F10 AP Thinking box, lecture card 5 and the deep reading print a weighing verdict (Sokoto "inside did most of the work"; Cherokee "outside came first"; Ethiopia "Look inside") that is Checkpoint 2 step 4's answer for those cases | FIXED. Each case now names both causes and leaves the weighing to the student; the deep-reading tool line is neutral; its "different weight" card is replaced by one separating why a state was built from why it survived; the lesson-page blurb no longer recommends the reading for the checkpoint. |
+| P2 | "A state in a form the United States would recognize" (F10, slide 12 title, deep reading) answers the Skill Builder's audience question | FIXED. Now "a state, with a written constitution, to keep their land"; slide 12 title "A written state, built to keep the land." |
+| P3 | Slide 14 models situation, audience, purpose and point of view on the same Wovoka source the Primary Source and F10 Q3 ask about; "Washington" not in the plate | PARTLY REJECTED. Modeling the four cards is the deck's job and the assessed move (the limit) stays off the slide, as the notes require. "Washington" is Mooney's own word (p. 780: "that I might take it back to show to Washington"); the Evidence Lab caption now quotes it. Slide 14's purpose card now says "the whites", matching the plate. |
+| P4 | Slide 16's Haiti example does not support "inside mattered more" | FIXED. The reason is now that the French push had held for a century and what changed in 1791 was a huge, coordinated uprising (narrowed so it does not deny earlier marronage). Haiti is Unit 5, so it cannot be copied into Checkpoint 2, which needs 6.3 cases. |
+| P5 | "Every response built, rebuilt or broke a state" is false for Túpac Amaru II, the Xhosa and the Ghost Dance, and Checkpoint 2 step 3 inherits it | FIXED. "Built, changed or broke something: a state, a government or a people's independence" (F10 takeaway, slide 17, preflight, notes); Checkpoint 2 step 3 matches. |
+| P6 | Evidence Lab Wounded Knee card asks about "other counts" it does not print | FIXED. The plate now prints both official counts (128 and 146, Mooney's words); caption and prompt narrowed. |
+| P7 | Checkpoint 1 step 2 does not ask for place, date or result; step 4 does not name nationalism, though the targets do | FIXED. Step 2 asks where, about when, the hope and what happened; step 4 asks how the Congress showed growing nationalism. |
+| P8 | Map direction calls Khartoum, southern Africa and Wounded Knee "the home of a rebellion" | FIXED. "Each is tied to a movement shaped by religious hope." The CED's own word "rebellions" stays in the targets. |
+| P9 | Ownership: 1858 is 6.2's; slide 8's band is KC-5.3.III.E; slide 17 groups Túpac Amaru under right to rule | Band FIXED (KC-5.2.II.C, as the CED and the lesson page have it). 1858 KEPT as the stated payoff of 1857 in a sentence or two on each surface, which is how the story map's bridge is written; the deep reading's paragraph on it is enrichment. Grouping REJECTED: the F10's right-to-rule section itself names Túpac Amaru's Inca claim. |
+| P10 | Lecture card 1: "he blamed the officials, not the king" without "at first" | FIXED. |
+| P11 | Andes picture: women's hats may be later dress | REJECTED. The history reviewer judged the dress plausible for 1780; the picture is labeled a reconstruction. |
+
+**History: 11 supported defects, 1 low-severity wording fix, 3 items it could not settle.**
+
+| # | Finding | Disposition |
+|---|---|---|
+| H1 | "The Ghost Dance ended at Wounded Knee" (map key, deep reading term and section 05); the Cheyenne and Arapaho kept dancing (Mooney: after August 1891 they "adopted instead a system of four-night dances") | FIXED on all three. |
+| H2 | Who wrote Wovoka's message down is told three ways; the quoted lines are Mooney's standard-English "free Rendering", not the letter | FIXED. Casper Edson (Arapaho) wrote it "in broken English" (Mooney p. 780, read in the Gutenberg text); every surface now says the lines are Mooney's version (F10, slide 14 credit, Evidence Lab label and alt, deep reading). |
+| H3 | Primary Source: "Mooney says it means Wovoka's messiah" invents a second figure | FIXED. Mooney's bracket: "a universal title of reverence among Indians and here meaning the messiah." Now "here means the messiah, Wovoka himself." |
+| H4 | The Phoenix did not print the whole constitution in its first issue | FIXED. It ran in installments from 21 February to 6 March 1828, in English and Cherokee (the Phoenix's note of 6 March 1828: "there are more sections in the Cherokee part of the Constitution published today, than in the English"; WCU Cherokee Phoenix Project, Vol. 1 nos. 1 to 3). This also settles the reviewer's open question: the Skill Builder, BeSurreal and Evidence Lab may say it was printed in both. BeSurreal now sets type for "the first issues". |
+| H5 | Mooney did not call "the official numbers" too low in general | FIXED. He called the two official counts, the Army's 128 and Commissioner Morgan's 146, "evidently too low," then listed 200, 220 and about 300 (read in the Gutenberg text). |
+| H6 | Asante was not made "part of the Gold Coast colony" | FIXED. A separate colony, Ashanti, from 1902, ruled through the governor of the Gold Coast (Ashanti Order in Council, 26 September 1901, as the reviewer cited). On F10, lecture card 3, deep reading and slide 9's notes. |
+| H7 | Deep reading: Yaa Asantewaa and Samory became "founding figures of a national movement" | FIXED. "A national hero ... in independent Ghana and Guinea," matching section 06. |
+| H8 | "His exact words survive only in later reconstructions" (Hodgson) | FIXED. British accounts of 1900 and 1901, through an interpreter, which differ; still not quoted. |
+| H9 | Deep reading: Menelik bought arms "from Italy's rivals", contradicting the deck notes | FIXED. "In the 1880s Italy itself, and in the 1890s France and Russia, Italy's rivals." |
+| H10 | Slide 8's band KC-5.3.III.E | FIXED (same as P9). |
+| H11 | Slide 7's 1781 box puts the spread after the execution | FIXED. "The rising has spread ... He is captured and executed in Cuzco." |
+| H-low | F10 "Once, the defenders won outright" ignores the Mahdists | FIXED. "At Adwa, the defenders won outright." |
+| H-open | Haiti premise; princely states "roughly a third"; deep reading's Sokoto "because" | Haiti NARROWED (see P4). Princely states NARROWED to "about two-fifths of the territory", the common figure. The Sokoto comparison now reads as a judgment in the replaced card. |
+| H-pic | Meerut's two horsemen wear red, but the 3rd Bengal Light Cavalry wore French grey | KEPT. Minor, no caption claims the regiment; logged for the picture check. |

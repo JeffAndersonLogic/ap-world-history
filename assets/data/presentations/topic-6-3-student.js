@@ -115,7 +115,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "visual": {
               "ai": true,
               "url": "../assets/images/topics/6-3/samory-smiths-1880s.jpg",
-              "alt": "A historical reconstruction, AI-generated: under an open thatched shelter on the West African savanna, blacksmiths work at a charcoal forge and repair the parts of long rifles laid on mats, while soldiers in white and indigo cotton tunics wait beside them, with round thatched houses behind",
+              "alt": "A historical reconstruction, AI-generated: under an open thatched shelter on the West African savanna, a blacksmith hammers hot iron on a stone anvil while an older smith works goatskin bellows at a charcoal forge, with iron blades and tools laid on a mat, an apprentice carrying charcoal and men in white and indigo robes watching, round thatched houses behind",
               "position": "50% 50%"
             }
           },
@@ -191,7 +191,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "label": "1781",
             "key": true,
-            "text": "Captured and **executed** in Cuzco. The rising spreads across the southern Andes."
+            "text": "The rising has **spread** across the southern Andes. He is captured and **executed** in Cuzco."
           }
         ],
         "visual": {
@@ -207,7 +207,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "eyebrow": "I · Fight Inside the Empire · 2",
       "title": "India, 1857: a rebellion that failed and still changed who governed.",
       "footer": "The cartridge rumor was a **trigger**. The push had been building for years.",
-      "kc": "KC-5.3.III.E",
+      "kc": "KC-5.2.II.C",
       "template": {
         "steps": [
           {
@@ -258,7 +258,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "visual": {
             "ai": true,
             "url": "../assets/images/topics/6-3/samory-smiths-1880s.jpg",
-            "alt": "A historical reconstruction, AI-generated: under an open thatched shelter on the West African savanna, blacksmiths work at a charcoal forge and repair the parts of long rifles laid on mats, while soldiers in white and indigo cotton tunics wait beside them, with round thatched houses behind",
+            "alt": "A historical reconstruction, AI-generated: under an open thatched shelter on the West African savanna, a blacksmith hammers hot iron on a stone anvil while an older smith works goatskin bellows at a charcoal forge, with iron blades and tools laid on a mat, an apprentice carrying charcoal and men in white and indigo robes watching, round thatched houses behind",
             "position": "50% 50%"
           }
         },
@@ -315,7 +315,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "visual": {
           "ai": true,
           "url": "../assets/images/topics/6-3/adwa-ethiopian-army-1896.jpg",
-          "alt": "A historical reconstruction, AI-generated: a vast Ethiopian army in white cotton robes, carrying rifles, advances down rocky slopes among steep flat-topped mountains near Adwa in low morning light, with officers on horseback and dust drifting over the valley",
+          "alt": "A historical reconstruction, AI-generated: a vast Ethiopian army in white cotton robes and wrapped headcloths, with slung rifles, cartridge belts and round shields, marches in long columns down rocky slopes among steep flat-topped mountains near Adwa in low morning light, led by riders in lion-mane headdresses, with dust drifting over the valley",
           "position": "50% 50%"
         }
       }
@@ -383,7 +383,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
     {
       "kind": "cine-quote",
       "eyebrow": "III · Build a State · The Cherokee",
-      "title": "A state in a form the United States would recognize.",
+      "title": "A written state, built to keep the land.",
       "kc": "KC-5.2.II.C",
       "template": {
         "quote": "THE BOUNDARIES of this nation ... shall forever hereafter remain unalterably the same.",
@@ -451,13 +451,13 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "template": {
         "quote": "You must not hurt anybody or do harm to anyone. You must not fight. ... Do not tell the white people about this.",
         "attribution": {
-          "author": "Wovoka's message, written down by Cheyenne and Arapaho visitors, 1891",
-          "work": "printed by James Mooney",
+          "author": "Wovoka's message, written down by Casper Edson (Arapaho), 1891",
+          "work": "James Mooney's standard-English version",
           "year": "1896"
         },
         "situation": "Lakota on **smaller reservations** took up the dance. In 1890 soldiers killed about 250 to 300 Lakota at **Wounded Knee**.",
         "audience": "Believers first. Then a delegate gave it to **Mooney**, a researcher for the U.S. government.",
-        "purpose": "The delegates wanted Washington to see the religion was \"all good and contained **nothing bad or hostile**.\"",
+        "purpose": "The delegates wanted the whites to know the religion was \"all good and contained **nothing bad or hostile**.\"",
         "pov": "A **prophet's** teaching, in a believer's English, printed in a government researcher's **free rendering**."
       }
     },
@@ -505,7 +505,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "template": {
         "frame": "In {{a case}}, {{an outside push}} pushed from outside and {{something they had inside}} shaped the answer, so {{what it built or broke}}, and {{one cause}} mattered more because {{a reason}}.",
         "exampleLabel": "Filled in, with Unit 5",
-        "example": "From Topic 5.2: in **Haiti**, **French slavery and, later, a French army** pushed from outside and **an enslaved majority with leaders such as Toussaint Louverture** shaped the answer, so **a new state was declared in 1804**, and **the inside** mattered more because **slavery had been in place for a century before the enslaved organized to end it**."
+        "example": "From Topic 5.2: in **Haiti**, **French slavery and, later, a French army** pushed from outside and **an enslaved majority with leaders such as Toussaint Louverture** shaped the answer, so **a new state was declared in 1804**, and **the inside** mattered more because **the French push had held for a century, and what changed in 1791 was a huge, coordinated uprising of the enslaved**."
       }
     },
     {
@@ -584,7 +584,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         ],
         "result": {
           "label": "So",
-          "text": "**Pushed from outside, shaped from inside.** Every response built, rebuilt or broke a state."
+          "text": "**Pushed from outside, shaped from inside.** Every response built, changed or broke something."
         }
       }
     },

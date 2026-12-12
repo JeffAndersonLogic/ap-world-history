@@ -110,7 +110,7 @@ window.BEHISTORICAL_LESSON = {
       "Find the Andes and India. In both, people rose up against an empire that already ruled them (Fight inside).",
       "Find West Africa and Ethiopia. Samory Touré and the Asante fought armies coming to conquer them; Ethiopia won at Adwa in 1896 (Fight the conquest).",
       "Find West Africa again, southern Africa and the United States. The Sokoto Caliphate, the Zulu Kingdom and the Cherokee Nation were states built on the edges of empires (Build a state).",
-      "Find southern Africa, Khartoum and Wounded Knee. Each was the home of a rebellion shaped by religious hope (Believe).",
+      "Find southern Africa, Khartoum and Wounded Knee. Each is tied to a movement shaped by religious hope (Believe).",
       "Find India once more. In 1885 the first Indian National Congress met in Bombay and asked who should govern India."
     ],
     key: [
@@ -120,14 +120,14 @@ window.BEHISTORICAL_LESSON = {
       { label: "Ethiopia", detail: "Fight the conquest: Ethiopia defeated an invading Italian army at Adwa on 1 March 1896 and stayed independent." },
       { label: "Khartoum", detail: "Believe: the Mahdi's army took Khartoum in 1885; the Mahdist state ruled Sudan until 1898." },
       { label: "Southern Africa", detail: "Build a state: Shaka's Zulu Kingdom, 1810s and 1820s. Believe: the Xhosa cattle-killing, 1856 to 1857." },
-      { label: "United States", detail: "Build a state: the Cherokee Constitution, 1827. Believe: the Ghost Dance, ending at Wounded Knee in December 1890." }
+      { label: "United States", detail: "Build a state: the Cherokee Constitution, 1827. Believe: the Ghost Dance; at Wounded Knee, in December 1890, soldiers killed about 250 to 300 Lakota." }
     ],
     prompt: "Find one place where people fought and one where they built a state. For each, what was pushing on them from outside? Do you see any pattern in where people won and where they lost?"
   },
 
   deepReading: {
     title: "What They Had Inside",
-    desc: "A deeper companion on the four kinds of response and why what people had inside decided which were open to them: why the greased cartridge started 1857 but did not cause it, the Golden Stool and Samory Touré's smiths, three new states and the different weight of their causes, three religious movements and how to read a source about one of them, and why Ethiopia won at Adwa while nationalism began to change the question. Optional, and useful when a checkpoint asks you to weigh internal against external factors.",
+    desc: "A deeper companion on the four kinds of response and why what people had inside decided which were open to them: why the greased cartridge started 1857 but did not cause it, the Golden Stool and Samory Touré's smiths, three new states and why building one did not guarantee it would survive, three religious movements and how to read a source about one of them, and why Ethiopia won at Adwa while nationalism began to change the question. Optional.",
     url: "deep-reading-topic-6-3-indigenous-responses-to-state-expansion.html"
   },
 
@@ -145,7 +145,7 @@ window.BEHISTORICAL_LESSON = {
         title: "Fight Inside: The Andes, 1780",
         bullets: [
           "**Outside push:** Spanish officials forced Native villages to buy goods at high prices, sent men to work in the mines, and raised taxes.",
-          "**Inside:** José Gabriel Condorcanqui, a local Native leader with Inca ancestry, took the name **Túpac Amaru II**, after the last Inca ruler. His followers shared the grievances, and he blamed the officials, not the king.",
+          "**Inside:** José Gabriel Condorcanqui, a local Native leader with Inca ancestry, took the name **Túpac Amaru II**, after the last Inca ruler. His followers shared the grievances, and at first he blamed the officials, not the king.",
           "**What happened:** in November 1780 his followers seized and hanged a hated Spanish official. The rebellion spread across the southern Andes, but in 1781 Spanish forces captured him and executed him in Cuzco."
         ],
         image: {
@@ -174,7 +174,7 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "**Samory Touré** built a large Muslim state and army in West Africa. He bought modern rifles and had blacksmiths repair them and copy parts. As French armies advanced inland, he fought France from 1882 until he was captured in 1898.",
           "In the **Asante** kingdom, Britain exiled the king, Prempeh I, in 1896. In March 1900 the British governor demanded the **Golden Stool**, the sacred symbol believed to hold the nation's soul.",
-          "**Yaa Asantewaa**, queen mother of Ejisu, led the war that followed. Britain won, exiled her to the Seychelles and made Asante part of the Gold Coast colony. They never took the Golden Stool."
+          "**Yaa Asantewaa**, queen mother of Ejisu, led the war that followed. Britain won, exiled her to the Seychelles and in 1902 made Asante a separate colony, ruled through the governor of the Gold Coast. They never took the Golden Stool."
         ],
         image: {
           title: "",
@@ -200,7 +200,7 @@ window.BEHISTORICAL_LESSON = {
       {
         title: "Build a State: Sokoto, the Zulu and the Cherokee",
         bullets: [
-          "In 1804 the Muslim scholar **Usman dan Fodio** began a holy war against the Hausa kings and founded the **Sokoto Caliphate**, one of the largest states in 19th-century Africa. Here the main cause came from inside: a movement to reform Islam.",
+          "In 1804 the Muslim scholar **Usman dan Fodio** began a holy war against the Hausa kings and founded the **Sokoto Caliphate**, one of the largest states in 19th-century Africa. Its roots were inside: a movement to reform Islam.",
           "**Shaka** built the **Zulu Kingdom** in the 1810s and 1820s around a powerful army. In January 1879 the Zulu destroyed a British force at Isandlwana; Britain won the war that July and broke the kingdom up.",
           "Facing settlers and Georgia, the **Cherokee** used a syllabary (Sequoyah's, 1821) and leaders who knew American law to write a **constitution** in 1827. The Supreme Court ruled for them in 1832, but the United States removed them anyway in 1838 and 1839, on the Trail of Tears."
         ],
@@ -251,8 +251,8 @@ window.BEHISTORICAL_LESSON = {
 
   beSurreal: {
     title: "BeSurreal: Setting a Nation in Type",
-    desc: "New Echota, Cherokee Nation, February 1828. You are setting type for the first issue of the Cherokee Phoenix, and the page in front of you is your nation's constitution.",
-    intro: "You work in the print shop at New Echota, the capital of the Cherokee Nation. It is February 1828, and the first issue of the nation's newspaper, the Cherokee Phoenix, is almost ready. Some of its columns are in English. Some are in the Cherokee syllabary, the written symbols for the sounds of your own language. Letter by letter, you are setting the constitution your nation's delegates wrote last July. Your fingers find the words: the borders of the nation \"shall forever hereafter remain unalterably the same.\" Outside, the state of Georgia wants this land, and settlers are already on its edges.",
+    desc: "New Echota, Cherokee Nation, February 1828. You are setting type for the first issues of the Cherokee Phoenix, and the pages in front of you are your nation's constitution.",
+    intro: "You work in the print shop at New Echota, the capital of the Cherokee Nation. It is February 1828, and the nation's newspaper, the Cherokee Phoenix, is about to print its first issues. Some of its columns are in English. Some are in the Cherokee syllabary, the written symbols for the sounds of your own language. Letter by letter, you are setting the constitution your nation's delegates wrote last July. Your fingers find the words: the borders of the nation \"shall forever hereafter remain unalterably the same.\" Outside, the state of Georgia wants this land, and settlers are already on its edges.",
     detail: "A few years ago, almost nobody could write Cherokee. Now a whole nation's law is going to be printed in it, and in English too.",
     prompt: "Who will read the Cherokee columns of this newspaper, and who will read the English ones? Explain what the Cherokee were trying to show by printing their constitution in both. Then explain one thing a printed constitution could not do to protect their land."
   },
@@ -289,7 +289,7 @@ window.BEHISTORICAL_LESSON = {
         "I can describe one rising inside an empire or one fight against conquest, and one rebellion shaped by religious ideas, with a place, a date and what each one built or broke.",
         "I can describe one new state built on the edge of an empire, and explain how the first Indian National Congress shows a new kind of claim about who should rule."
       ],
-      prompt: "Answer in four steps. (1) Describe ONE rising inside an empire or ONE fight against a conquest: where, about when, and what it built or broke. (2) Describe ONE rebellion shaped by religious ideas: what did believers hope would happen, and what actually happened? (3) Describe ONE new state built on the edge of an empire, and say who built it and how. (4) The first Indian National Congress met in 1885. Explain what it asked for, and how that was a different kind of answer to empire from a rebellion.",
+      prompt: "Answer in four steps. (1) Describe ONE rising inside an empire or ONE fight against a conquest: where, about when, and what it built or broke. (2) Describe ONE rebellion or movement shaped by religious ideas: where and about when, what believers hoped would happen, and what actually happened to them. (3) Describe ONE new state built on the edge of an empire, and say who built it and how. (4) The first Indian National Congress met in 1885. Explain what it asked for, how it showed growing nationalism, and how that was a different kind of answer to empire from a rebellion.",
       responseType: "Checkpoint 1",
       skill: "Causation",
       terms: ["Túpac Amaru", "Tupac Amaru", "Andes", "Peru", "Cuzco", "1780", "1781", "1857", "sepoy", "sepoys", "Meerut", "Delhi", "Bahadur Shah", "Awadh", "cartridge", "East India Company", "Crown", "Samory", "Touré", "Toure", "France", "French", "Asante", "Yaa Asantewaa", "Golden Stool", "Prempeh", "1900", "Adwa", "Menelik", "Ethiopia", "Italy", "1896", "Sokoto", "Usman dan Fodio", "1804", "Zulu", "Shaka", "Isandlwana", "Cherokee", "constitution", "syllabary", "Sequoyah", "1827", "Trail of Tears", "Xhosa", "Nongqawuse", "cattle", "Mahdi", "Mahdist", "Sudan", "Khartoum", "Omdurman", "Ghost Dance", "Wovoka", "Lakota", "Wounded Knee", "religious", "rebellion", "new state", "Indian National Congress", "Congress", "1885", "represented", "elected", "nationalism", "who should rule"],
@@ -305,7 +305,7 @@ window.BEHISTORICAL_LESSON = {
       successCriteria: [
         "I can explain one external factor and one internal factor in each of two examples, how they worked together, and which one mattered more in one example and why."
       ],
-      prompt: "Explain how and why internal and external factors have influenced the process of state building from 1750 to 1900. (1) Choose TWO examples from different kinds of response (fight, build a state, believe, or claim the right to rule). (2) For each, name one external factor (what pushed from outside) and one internal factor (what the people had inside). (3) For each, explain how the two factors worked together to build, rebuild or break a state. (4) Choose ONE of your examples and explain whether the internal or the external factor mattered more, and why.",
+      prompt: "Explain how and why internal and external factors have influenced the process of state building from 1750 to 1900. (1) Choose TWO examples from different kinds of response (fight, build a state, believe, or claim the right to rule). (2) For each, name one external factor (what pushed from outside) and one internal factor (what the people had inside). (3) For each, explain how the two factors worked together to build, change or break a state or a people's independence. (4) Choose ONE of your examples and explain whether the internal or the external factor mattered more, and why.",
       responseType: "Checkpoint 2",
       skill: "Causation",
       terms: ["external", "internal", "outside", "inside", "because", "led to", "caused", "as a result", "therefore", "mattered more", "built", "broke", "state", "state building", "Túpac Amaru", "Tupac Amaru", "1857", "sepoys", "Samory", "Asante", "Yaa Asantewaa", "Golden Stool", "Adwa", "Menelik", "Ethiopia", "Sokoto", "Usman dan Fodio", "Zulu", "Shaka", "Cherokee", "constitution", "syllabary", "Georgia", "settlers", "Trail of Tears", "Xhosa", "Nongqawuse", "Mahdi", "Mahdist", "Sudan", "Ghost Dance", "Wounded Knee", "Indian National Congress", "nationalism", "taxes", "annexation", "army", "rifles", "faith", "religion", "writing", "leaders"],
@@ -323,7 +323,7 @@ window.BEHISTORICAL_LESSON = {
 
   primarySource: {
     title: "Primary Source: Wovoka's Message (1891)",
-    intro: "In August 1891, Cheyenne and Arapaho delegates visited Wovoka, the Paiute prophet of the Ghost Dance, in Nevada. Wovoka also used the English name Jack Wilson. One delegate, Casper Edson, wrote down Wovoka's message in English, and later a Cheyenne delegate gave it to James Mooney, a researcher for the U.S. government. Mooney printed it in 1896 with his own translation into standard English. These passages are from Mooney's translation. \"Grandfather\" is a title of respect; Mooney says it means Wovoka's messiah.",
+    intro: "In August 1891, Cheyenne and Arapaho delegates visited Wovoka, the Paiute prophet of the Ghost Dance, in Nevada. Wovoka also used the English name Jack Wilson. One delegate, Casper Edson, wrote down Wovoka's message in English, and later a Cheyenne delegate gave it to James Mooney, a researcher for the U.S. government. Mooney printed it in 1896 with his own translation into standard English. These passages are from Mooney's translation. \"Grandfather\" is a title of respect; Mooney says it here means the messiah, Wovoka himself.",
     text: "Grandfather says, when your friends die you must not cry. You must not hurt anybody or do harm to anyone. You must not fight. Do right always. It will give you satisfaction in life. ... Do not tell the white people about this. Jesus is now upon the earth. He appears like a cloud. The dead are all alive again. I do not know when they will be here; maybe this fall or in the spring. When the time comes there will be no more sickness and everyone will be young again. Do not refuse to work for the whites and do not make any trouble with them until you leave them. ... I want you to dance every six weeks. (James Mooney, The Ghost-Dance Religion and the Sioux Outbreak of 1890, 1896)",
     questions: [
       "What does Wovoka tell believers to do, and what does he promise will happen?",

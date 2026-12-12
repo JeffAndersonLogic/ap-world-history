@@ -50,7 +50,7 @@ window.BEHISTORICAL_TEACHING = {
     subtitle: 'Pushed from outside, shaped from inside.',
     essentialQuestion: 'How and why did people push back against expanding empires, and how did their pushback build or break states?',
     apFocus: 'Causation, with Sourcing and Situation 2.C',
-    endTarget: 'Students can explain the forms anti-imperial resistance took between 1750 and 1900, each with a specific example: direct resistance inside empires and against conquest (KC-5.2.II.C: Túpac Amaru II, 1857 in India, Samory Touré, Yaa Asantewaa, Adwa); new states built at the edges of empires (KC-5.2.II.C: the Sokoto Caliphate, the Zulu Kingdom, the Cherokee Nation); rebellions driven by discontent, some shaped by religious ideas (KC-5.3.III.E: the Xhosa Cattle-Killing, the Mahdist state, the Ghost Dance); and questions about who had the right to rule, with growing nationalism, feeding anticolonial movements (KC-5.3.III.D: the Indian National Congress, 1885). They can explain how an external factor and an internal factor together built, rebuilt or broke a state (learning objective C), using three questions: what pushed from outside, what did people have inside, what did it build or break. And they can explain how a source\'s situation, audience or purpose limits what it can prove (2.C).'
+    endTarget: 'Students can explain the forms anti-imperial resistance took between 1750 and 1900, each with a specific example: direct resistance inside empires and against conquest (KC-5.2.II.C: Túpac Amaru II, 1857 in India, Samory Touré, Yaa Asantewaa, Adwa); new states built at the edges of empires (KC-5.2.II.C: the Sokoto Caliphate, the Zulu Kingdom, the Cherokee Nation); rebellions driven by discontent, some shaped by religious ideas (KC-5.3.III.E: the Xhosa Cattle-Killing, the Mahdist state, the Ghost Dance); and questions about who had the right to rule, with growing nationalism, feeding anticolonial movements (KC-5.3.III.D: the Indian National Congress, 1885). They can explain how an external factor and an internal factor together built, changed or broke a state (learning objective C), using three questions: what pushed from outside, what did people have inside, what did it build or break. And they can explain how a source\'s situation, audience or purpose limits what it can prove (2.C).'
   },
 
   priorities: {
@@ -214,7 +214,7 @@ window.BEHISTORICAL_TEACHING = {
           'The scenes are AI-generated historical reconstructions, labeled on every slide that shows one; they evoke a place and a moment and are never evidence. The evidence on the slides is the documents\' own words: the Cherokee Constitution, Wovoka\'s message and the 1885 Congress resolutions. No slide shows a massacre or a famine: Wounded Knee and the Xhosa deaths are told in words only.'
         ],
         ask: 'What is the one sentence I want every student to leave with?',
-        listenFor: 'Empires pushed from outside, and what people had inside (leaders, armies, faith, writing, ideas about who should rule) shaped how they pushed back, by fighting, building states, believing or claiming the right to rule; every response built, rebuilt or broke a state.',
+        listenFor: 'Empires pushed from outside, and what people had inside (leaders, armies, faith, writing, ideas about who should rule) shaped how they pushed back, by fighting, building states, believing or claiming the right to rule; every response built, changed or broke something: a state, a government or a people\'s independence.',
         avoid: 'Avoid retelling the conquests (6.2) or the export economies (6.4). Name them and move on.'
       }
     },
@@ -264,7 +264,7 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'The picture is an AI-generated reconstruction, labeled on the slide, of Asante chiefs and elders in council at Kumasi. It evokes the moment; it is not evidence of what that council looked like, and no one in it is a portrait.',
           'The Golden Stool is not shown, on purpose: the Asante hid it, and the British never took it. The Asante believed it held the soul (sunsum) of the nation; no one sat on it.',
-          'On 28 March 1900 the British governor, Frederic Hodgson, demanded the Stool at Kumasi. His words survive only in later reconstructions, so do not quote them. The BeInTheRoom puts students in that council.'
+          'On 28 March 1900 the British governor, Frederic Hodgson, demanded the Stool at Kumasi. His words come to us through British accounts of 1900 and 1901, taken through an interpreter, and they differ, so do not quote them. The BeInTheRoom puts students in that council.'
         ],
         ask: 'Predict one way the Asante could answer the governor.',
         listenFor: 'Fight, hide the Stool, bargain, wait. Keep the predictions; section II says what happened.'
@@ -369,7 +369,7 @@ window.BEHISTORICAL_TEACHING = {
           { label: 'Outside', text: 'Forced **sales** of goods, forced **mine labor**, new **taxes**.' },
           { label: 'Inside', text: 'A Native leader with **Inca ancestry**, and followers who shared the grievances.' },
           { label: 'Nov. 1780', text: 'His followers seize and **hang** a hated Spanish official.' },
-          { label: '1781', key: true, text: 'Captured and **executed** in Cuzco. The rising spreads across the southern Andes.' }
+          { label: '1781', key: true, text: 'The rising has **spread** across the southern Andes. He is captured and **executed** in Cuzco.' }
         ]
       },
       notes: {
@@ -396,7 +396,7 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       phase: 'india', kind: 'cine-chain', eyebrow: 'I · Fight Inside the Empire · 2',
-      kc: 'KC-5.3.III.E', title: 'India, 1857: a rebellion that failed and still changed who governed.',
+      kc: 'KC-5.2.II.C', title: 'India, 1857: a rebellion that failed and still changed who governed.',
       footer: 'The cartridge rumor was a **trigger**. The push had been building for years.',
       template: {
         steps: [
@@ -457,8 +457,8 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'Samory Touré built a large Muslim state in the West African savanna, with an army that could move, be fed and be paid from taxes. He bought modern rifles, and his blacksmiths repaired them and copied parts. He fought French armies from 1882 until he was captured on 29 September 1898; he died in exile in Gabon in 1900. This is a CED example. Topic 6.2 told the French side; this is his.',
           'In the Asante kingdom (in today\'s Ghana), Britain had already sent the king, Prempeh I, into exile in 1896. On 28 March 1900, at Kumasi, the governor demanded the Golden Stool, the sacred symbol of the nation, which the Asante believed held the nation\'s soul. Yaa Asantewaa, the queen mother of Ejisu, led the war that followed, the War of the Golden Stool, a CED example.',
-          'Britain won, exiled Yaa Asantewaa to the Seychelles, where she died in 1921, and made Asante part of its Gold Coast colony. The British never took the Golden Stool.',
-          'Both pictures are AI-generated reconstructions, labeled on the slide: Samory\'s smiths repairing rifles, and the Asante council at Kumasi. They evoke the two fights; neither is evidence of a real day or a portrait of anyone.'
+          'Britain won, exiled Yaa Asantewaa to the Seychelles, where she died in 1921, and in 1902 made Asante a separate colony, ruled through the governor of the Gold Coast. The British never took the Golden Stool.',
+          'Both pictures are AI-generated reconstructions, labeled on the slide: West African smiths at a forge in Samory\'s time (it shows ironworking; the rifles are in the words), and the Asante council at Kumasi. They evoke the two fights; neither is evidence of a real day or a portrait of anyone.'
         ],
         ask: 'Samory fought for sixteen years. What did he have inside that made that possible?',
         listenFor: 'A state that could tax and feed an army, and rifles he could keep working.',
@@ -531,7 +531,7 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       phase: 'cherokee', kind: 'cine-quote', eyebrow: 'III · Build a State · The Cherokee',
-      kc: 'KC-5.2.II.C', title: 'A state in a form the United States would recognize.',
+      kc: 'KC-5.2.II.C', title: 'A written state, built to keep the land.',
       template: {
         quote: 'THE BOUNDARIES of this nation ... shall forever hereafter remain unalterably the same.',
         who: 'Constitution of the Cherokee Nation, Article I',
@@ -550,7 +550,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         land: [
           'Outside push: settlers and the state of Georgia wanted Cherokee land. Inside: a way of writing Cherokee (Sequoyah completed his syllabary in 1821), and leaders who knew American law.',
-          'In July 1827 a convention at New Echota wrote a constitution; the Cherokee Phoenix printed it in its first issue, 21 February 1828. The preamble echoes the U.S. Constitution ("in order to establish justice, ensure tranquility, promote our common welfare"). Article I fixes the borders guaranteed by treaties with the United States, which "shall forever hereafter remain unalterably the same."',
+          'In July 1827 a convention at New Echota wrote a constitution; the Cherokee Phoenix printed it in English and Cherokee in installments, from its first issue on 21 February 1828 to 6 March 1828. The preamble echoes the U.S. Constitution ("in order to establish justice, ensure tranquility, promote our common welfare"). Article I fixes the borders guaranteed by treaties with the United States, which "shall forever hereafter remain unalterably the same."',
           'In 1832, in Worcester v. Georgia, the Supreme Court ruled that the Cherokee Nation was "a distinct community ... in which the laws of Georgia can have no force." The United States removed the Cherokee anyway, in 1838 and 1839, on the Trail of Tears; thousands died (estimates differ, so give no number). Indian Removal was 6.2\'s Road 5.',
           'The background is an AI-generated reconstruction, labeled on the slide, of a print shop at New Echota. The words on the slide are the evidence; the picture is not.',
           'Students source this constitution themselves in the Skill Builder (2.C). Do not model it here: ask who it was written for, and stop.'
@@ -600,10 +600,10 @@ window.BEHISTORICAL_TEACHING = {
       footer: 'Who wrote it down, for whom and why **changes what the source can prove**.',
       template: {
         quote: 'You must not hurt anybody or do harm to anyone. You must not fight. ... Do not tell the white people about this.',
-        attribution: { author: 'Wovoka\'s message, written down by Cheyenne and Arapaho visitors, 1891', work: 'printed by James Mooney', year: '1896' },
+        attribution: { author: 'Wovoka\'s message, written down by Casper Edson (Arapaho), 1891', work: 'James Mooney\'s standard-English version', year: '1896' },
         situation: 'Lakota on **smaller reservations** took up the dance. In 1890 soldiers killed about 250 to 300 Lakota at **Wounded Knee**.',
         audience: 'Believers first. Then a delegate gave it to **Mooney**, a researcher for the U.S. government.',
-        purpose: 'The delegates wanted Washington to see the religion was "all good and contained **nothing bad or hostile**."',
+        purpose: 'The delegates wanted the whites to know the religion was "all good and contained **nothing bad or hostile**."',
         pov: 'A **prophet\'s** teaching, in a believer\'s English, printed in a government researcher\'s **free rendering**.'
       },
       notes: {
@@ -672,7 +672,7 @@ window.BEHISTORICAL_TEACHING = {
       template: {
         frame: 'In {{a case}}, {{an outside push}} pushed from outside and {{something they had inside}} shaped the answer, so {{what it built or broke}}, and {{one cause}} mattered more because {{a reason}}.',
         exampleLabel: 'Filled in, with Unit 5',
-        example: 'From Topic 5.2: in **Haiti**, **French slavery and, later, a French army** pushed from outside and **an enslaved majority with leaders such as Toussaint Louverture** shaped the answer, so **a new state was declared in 1804**, and **the inside** mattered more because **slavery had been in place for a century before the enslaved organized to end it**.'
+        example: 'From Topic 5.2: in **Haiti**, **French slavery and, later, a French army** pushed from outside and **an enslaved majority with leaders such as Toussaint Louverture** shaped the answer, so **a new state was declared in 1804**, and **the inside** mattered more because **the French push had held for a century, and what changed in 1791 was a huge, coordinated uprising of the enslaved**.'
       },
       notes: {
         minutes: 2,
@@ -684,7 +684,7 @@ window.BEHISTORICAL_TEACHING = {
           'Mattered more: a reason, not a repeat'
         ],
         land: [
-          'This is the shape Checkpoint 2 asks for: an external factor, an internal factor, how they worked together to build, rebuild or break a state, and which mattered more and why. The filled-in example is from Unit 5 on purpose, so the slide models the move without answering Checkpoint 2.',
+          'This is the shape Checkpoint 2 asks for: an external factor, an internal factor, how they worked together to build, change or break a state or a people\'s independence, and which mattered more and why. The filled-in example is from Unit 5 on purpose, so the slide models the move without answering Checkpoint 2.',
           'Have two or three students say a different case aloud before Work Time: Samory, the Cherokee, the Mahdi, the Asante.',
           'The "because" must be a reason, not a restatement. "Because it was more important" is not a reason.'
         ],
@@ -704,7 +704,7 @@ window.BEHISTORICAL_TEACHING = {
           { label: 'Believe: Xhosa, Mahdi, Ghost Dance', cells: ['Lost land and cattle; reservations', 'Prophets and hope', 'Xhosa broken; Mahdist state built'] },
           { label: 'Right to rule: Túpac Amaru, Congress', cells: ['Officials and laws from outside', 'Inca descent; a nation', 'A new question: who governs'] }
         ],
-        result: { label: 'So', text: '**Pushed from outside, shaped from inside.** Every response built, rebuilt or broke a state.' }
+        result: { label: 'So', text: '**Pushed from outside, shaped from inside.** Every response built, changed or broke something.' }
       },
       notes: {
         minutes: 5,
@@ -777,7 +777,7 @@ window.BEHISTORICAL_TEACHING = {
           'Leave the 6.4 question open; do not answer it. Topic 6.4 asks what the industrial economies wanted from the places they reached.'
         ],
         ask: 'What is the one-sentence answer to Topic 6.3?',
-        listenFor: 'Empires pushed from outside, and what people had inside shaped how they fought, built states, believed or claimed the right to rule; every response built, rebuilt or broke a state.'
+        listenFor: 'Empires pushed from outside, and what people had inside shaped how they fought, built states, believed or claimed the right to rule; every response built, changed or broke something: a state, a government or a people\'s independence.'
       }
     }
   ]
