@@ -190,3 +190,25 @@ Pass 2 found 20 findings (8 page truth, 12 history), plus one layout break the h
 
 Pass 3 found 17 findings (8 page truth, 9 history). 13 were fixed and 4 rejected with reasons. The count fell from 30 (pass 1) to 20 (pass 2) to 17, and the size of the findings fell further: pass 3 found no wrong date, number or quotation, only narrowing, page-truth wording and one credit form. Under the safety valve this is the third full pass with supported defects, so the loop stops here for the original build; the new templates and pictures Jeff asked for on 2026-12-11 get their own review pass (pass 4) because they change the deck.
 
+
+### Review pass 4 (2026-12-11): the ten cinematic templates and eight AI reconstructions
+
+Fresh reviewers, a fresh packet captured after the round-14 templates and the eight pictures went
+into the deck. Page truth on the cheaper model, history on the default model.
+
+| Pass | Finding | Disposition |
+|---|---|---|
+| 4 (both reviewers) P1/H1 | Slide 1 notes still said every picture was a real object and that the Congo slide had none | FIXED: the notes name the three real objects and the eight labeled AI reconstructions, and say the Congo slide shows the vote, not the Congo. The deck file's header comment said the same and is corrected too |
+| 4 (both) P2/H6 | Slide 6: the one AI label for the mosaic sat in the bottom-right corner, where the teacher page's full-screen button covered it | FIXED in the template: every mosaic tile now carries its own label at its top left, since one label in one corner also read as belonging to that tile alone |
+| 4 (both) P3/H2 | The French column picture still showed Madagascar-style baobabs (tall, cylindrical, flat-topped), and its check row said it passed; the stern-wheeler looked like a Mississippi passenger boat | FIXED: regenerated three more times. The third attempt's soldiers did not read as West African, and the fourth's distant baobabs were again the Madagascar shape, so both failed. The fifth leaves baobabs out (acacia and shea savanna, accurate for the upper Niger) and puts dugout canoes, not a steamer, on the river; it passes. Notes, alt text and the check row now match it |
+| 4 (page truth) P4 | Slide 10: the Kokunimasa print (Pyongyang, 1894) sat beside "In 1895 China gives Taiwan to Japan" with nothing saying what it shows | FIXED: the cine-context template takes an optional caption; the slide says "A Japanese print of the 1894 victory at Pyongyang, Korea, in that war. Not a picture of Taiwan." |
+| 4 (page truth) P5 | Slide 14: the Japan panel was cropped so the Ainu men the notes describe were off the slide | FIXED: the panel now shows the left of the picture, the Ainu men and their house included |
+| 4 (page truth) P6 | Slide 14: the US panel's picture (railroad, 1860s) matched none of its dates | FIXED: a fourth line, "Railroads and settlers, 1860s" (Union Pacific across Nebraska 1865 to 1867, already VERIFIED above) |
+| 4 (history) H3 | "Some empires never crossed an ocean" (slide 14) and "Some states did not cross an ocean at all" (First & 10) contradict Road 2, where the US and Japan took islands across the ocean | FIXED: slide 14 "These empires also grew without crossing an ocean."; the reading and story draft "Some expansion did not cross an ocean at all ... also grew by conquering and settling the land next to them" |
+| 4 (history) H4 | Allahabad picture: the British soldiers wore 20th-century peaked caps with badges and medal ribbons (other ranks' peaked cap 1905; in 1858 the shako or a white-covered peakless forage cap) | FIXED: see the image prompt file's check rows for the attempts |
+| 4 (history) H5 | Hokkaido picture: the Ainu men had tied-back hair and one was clean-shaven; Ainu men wore shoulder-length loose hair and full beards | FIXED: see the image prompt file's check rows for the attempts |
+| 4 (history) H7 | Slide 13: "about 1,000 top officials ... about 230 million people" read as an 1858 figure in an 1858 column | FIXED: "Around 1900, about 1,000 top officials ..."; the outline's wrap line says "India around 1900" |
+
+The history reviewer checked every quotation against its original (the 1858 Proclamation, Berlin
+Act articles 34 and 35, Waitangi articles 1 and 2, Shimonoseki article 2, the Treaty of Paris
+article III) and the vote counts of 20 August and 9 September 1908, and found them all correct.

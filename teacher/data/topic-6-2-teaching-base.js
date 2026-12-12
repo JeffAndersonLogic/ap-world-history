@@ -34,9 +34,12 @@
  * Annexation Vote) are optional. When the schedule lists 6.2, its modules must
  * match outline.required and the Work Time pad.
  *
- * Every picture is a real historical object already in the repository; none
- * is AI-generated (no generator key was set, and the session could not reach
- * Wikimedia Commons). Pictures and credits: topic-6-2-presentation-assets.js.
+ * Pictures (2026-12-11): three real historical objects (the Berlin
+ * engraving, the Mulder print of the Dutch East India Company's ships and the
+ * Kokunimasa print) and eight AI-generated historical reconstructions, each
+ * labeled on the slide and never called evidence. Prompts and checks:
+ * docs/TOPIC-6-2-IMAGE-PROMPTS.md. Pictures and credits:
+ * topic-6-2-presentation-assets.js.
  */
 window.BEHISTORICAL_TEACHING = {
   meta: {
@@ -97,7 +100,7 @@ window.BEHISTORICAL_TEACHING = {
         'By 1914 only Ethiopia and Liberia independent'
       ] },
       { label: 'IV', title: 'Settlers who came to stay', kc: 'KC-5.2.I.D', points: [
-        'India: about 1,000 top officials, about 230 million people ruled directly',
+        'India around 1900: about 1,000 top officials, about 230 million people ruled directly',
         'Settler colony: people move in, take land, stay',
         'Treaty of Waitangi, 6 February 1840: two texts',
         'Settlers outnumber Māori by 1858',
@@ -206,7 +209,7 @@ window.BEHISTORICAL_TEACHING = {
           'The reasoning process is Comparison. A comparison names one way two processes were alike and one way they were different, and says why. The three questions (who held power before, how did it change hands, who moved in) give the differences; the destination (a state ruling land others had ruled) is the similarity.',
           'Owns: the five Key Concepts. Bridge only: the reasons given (6.1); the 1857 rebellion, Samory Touré and the Asante as resisters (6.3); the Congo\'s rubber as an economy (6.4); Unit 5\'s tools; Japan\'s industrialization (5.6).',
           'Myths, corrected on the retelling slide: "the Berlin Conference divided Africa"; "imperialism was Europeans in Africa"; "growing next door is not empire"; "a new ruler ended the abuse."',
-          'Every picture in this deck is a real historical object. None is AI-generated. The Congo slide carries no picture on purpose: do not show atrocity photographs on the projector.'
+          'Three pictures are real historical objects: the Berlin Conference engraving, the Mulder print of Dutch East India Company ships and the Kokunimasa print. The other eight are AI-generated historical reconstructions, labeled on slides 6, 7, 8, 9, 12, 13, 14 and 16; they evoke a scene and are never evidence. The Congo slide shows the Belgian parliament voting, not the Congo: do not show atrocity photographs on the projector.'
         ],
         ask: 'What is the one sentence I want every student to leave with?',
         listenFor: 'States took and held land by different roads (taking over from a company or king, treaties after wars, war and diplomacy, settlers, conquering neighbors), and every road ended with one state ruling land that other people had ruled.',
@@ -468,7 +471,8 @@ window.BEHISTORICAL_TEACHING = {
         event: { label: 'The event', text: 'In 1895 China gives **Taiwan** to Japan after losing a war.' },
         bigger: { label: 'The bigger story', text: 'Japan had **industrialized quickly** after 1868 (Topic 5.6).' },
         connect: { label: 'Connect', text: 'A new industrial power had **ships, an army** and the wish to be treated as a great power.' },
-        so: { label: 'So', text: 'Japan added an **overseas colony**, taken by treaty after a war, as European powers had done.' }
+        so: { label: 'So', text: 'Japan added an **overseas colony**, taken by treaty after a war, as European powers had done.' },
+        caption: 'A Japanese print of the 1894 victory at Pyongyang, Korea, in that war. Not a picture of Taiwan.'
       },
       notes: {
         minutes: 3,
@@ -553,7 +557,7 @@ window.BEHISTORICAL_TEACHING = {
           'France sent armies inland from Senegal from the late 1870s and joined its conquests into the federation of French West Africa, begun in 1895. Samory Touré fought France until his capture on 29 September 1898 (6.3 tells his side). Britain fought the Asante kingdom more than once and took over the Royal Niger Company\'s lands on 1 January 1900. These are the CED\'s optional examples: Britain and France in West Africa.',
           'Industrial tools from Unit 5, steamships, quinine against malaria and faster-firing rifles, made many of these wars short and one-sided. Name them; do not reteach them.',
           'By 1914 only Ethiopia and Liberia were still independent.',
-          'The scene is an AI-generated reconstruction, labeled on the slide, of a French column on the upper Niger around 1890: West African soldiers (tirailleurs sénégalais) in red caps, French officers on horseback, porters, and a river steamer. Point out that many of the soldiers who did the conquering were West Africans recruited into the French army, the tirailleurs sénégalais. It evokes the conquest; it is not evidence of a particular day.'
+          'The scene is an AI-generated reconstruction, labeled on the slide, of a French column on the upper Niger around 1890: West African soldiers (tirailleurs sénégalais) in red caps, French officers on horseback, porters, and dugout canoes on the river. Point out that many of the soldiers who did the conquering were West Africans recruited into the French army, the tirailleurs sénégalais. It evokes the conquest; it is not evidence of a particular day.'
         ],
         ask: 'How did a claim made in Europe become control in Africa?',
         listenFor: 'Treaties with African rulers, then armies, made quicker by new tools.',
@@ -570,7 +574,7 @@ window.BEHISTORICAL_TEACHING = {
         rows: [
           { label: 'Before', left: 'The East India Company', right: 'Māori chiefs' },
           { label: 'How', left: 'An act of Parliament, 1858', right: 'The **Treaty of Waitangi**, 1840, then settlers and wars, 1845 to 1872' },
-          { label: 'Moved in', left: 'About **1,000** top officials, with Indian clerks and soldiers, for about 230 million people; most expected to go home', right: '**Settlers** who stayed: more than Māori by 1858' }
+          { label: 'Moved in', left: 'Around 1900, about **1,000** top officials, with Indian clerks and soldiers, for about 230 million people; most expected to go home', right: '**Settlers** who stayed: more than Māori by 1858' }
         ]
       },
       notes: {
@@ -598,13 +602,13 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       phase: 'nextdoor', kind: 'cine-trio', eyebrow: 'V · Growing Next Door',
-      kc: 'KC-5.2.II.B', title: 'Some empires never crossed an ocean.',
+      kc: 'KC-5.2.II.B', title: 'These empires also grew without crossing an ocean.',
       footer: 'At home this was often called growth, not empire. For the people who lived there, **conquest and settlers looked the same**.',
       template: {
         claimLabel: 'A land empire',
         claim: 'They **conquered and settled** the land next to them.',
         panels: [
-          { label: 'United States', note: 'West to the Pacific', items: ['Louisiana, 1803', 'Indian Removal, 1830', 'Mexico, 1848'] },
+          { label: 'United States', note: 'West to the Pacific', items: ['Louisiana, 1803', 'Indian Removal, 1830', 'Mexico, 1848', 'Railroads and settlers, 1860s'] },
           { label: 'Russia', note: 'South into Central Asia', items: ['Tashkent, 1865', 'Samarkand, 1868', 'Kokand, 1876'] },
           { label: 'Japan', note: 'North and south', items: ['Hokkaido, 1869', 'Okinawa, 1879'] }
         ]

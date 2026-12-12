@@ -197,8 +197,8 @@ Māori. Wars over authority and land were fought from 1845 to 1872, most in the 
 land from Māori it called rebels. France did something similar in **Algeria** after 1830. In a
 settler colony, the fight was over the land itself.
 
-**V. Growing next door.** Some states did not cross an ocean at all. **The United States, Russia and
-Japan grew by conquering and settling the land next to them.** The United States bought the
+**V. Growing next door.** Some expansion did not cross an ocean at all. **The United States, Russia and
+Japan also grew by conquering and settling the land next to them.** The United States bought the
 Louisiana territory from France in 1803, forced Native nations west of the Mississippi after the
 Indian Removal Act of 1830, and took California and the Southwest from Mexico in a war that ended in
 1848; settlers and railroads followed. **Russia** pushed south into the Caucasus and Central Asia,

@@ -126,7 +126,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "visual": {
               "ai": true,
               "url": "../assets/images/topics/6-2/french-column-upper-niger-1890.jpg",
-              "alt": "A historical reconstruction, AI-generated: a French column on the upper Niger, about 1890: West African soldiers in red caps, dark blue jackets, red sashes and white trousers march along a red dirt track through dry savanna with baobab trees, behind French officers in white uniforms and helmets on horseback and porters carrying loads on their heads, with a stern-wheel steamer on the river beside them",
+              "alt": "A historical reconstruction, AI-generated: a French column on the upper Niger, about 1890: West African soldiers in red caps, dark blue jackets, red sashes and white trousers march along a red dirt track through dry savanna with acacia trees, behind French officers in white uniforms and helmets on horseback and porters carrying loads on their heads, with dugout canoes poled on the river beside them",
               "position": "50% 55%"
             }
           },
@@ -305,6 +305,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "label": "So",
           "text": "Japan added an **overseas colony**, taken by treaty after a war, as European powers had done."
         },
+        "caption": "A Japanese print of the 1894 victory at Pyongyang, Korea, in that war. Not a picture of Taiwan.",
         "visual": {
           "url": "../assets/images/topics/5-6/kokunimasa-pyongyang-victory-1894.jpg",
           "alt": "A colored Japanese woodblock print of Japanese army officers in dark uniforms and peaked caps, some on horseback, gathered around a map spread on the ground under a red and white rising-sun flag, with soldiers behind them",
@@ -394,7 +395,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "visual": {
           "ai": true,
           "url": "../assets/images/topics/6-2/french-column-upper-niger-1890.jpg",
-          "alt": "A historical reconstruction, AI-generated: a French column on the upper Niger, about 1890: West African soldiers in red caps, dark blue jackets, red sashes and white trousers march along a red dirt track through dry savanna with baobab trees, behind French officers in white uniforms and helmets on horseback and porters carrying loads on their heads, with a stern-wheel steamer on the river beside them",
+          "alt": "A historical reconstruction, AI-generated: a French column on the upper Niger, about 1890: West African soldiers in red caps, dark blue jackets, red sashes and white trousers march along a red dirt track through dry savanna with acacia trees, behind French officers in white uniforms and helmets on horseback and porters carrying loads on their heads, with dugout canoes poled on the river beside them",
           "position": "50% 55%"
         }
       }
@@ -437,7 +438,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "Moved in",
-            "left": "About **1,000** top officials, with Indian clerks and soldiers, for about 230 million people; most expected to go home",
+            "left": "Around 1900, about **1,000** top officials, with Indian clerks and soldiers, for about 230 million people; most expected to go home",
             "right": "**Settlers** who stayed: more than Māori by 1858"
           }
         ]
@@ -446,7 +447,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
     {
       "kind": "cine-trio",
       "eyebrow": "V · Growing Next Door",
-      "title": "Some empires never crossed an ocean.",
+      "title": "These empires also grew without crossing an ocean.",
       "footer": "At home this was often called growth, not empire. For the people who lived there, **conquest and settlers looked the same**.",
       "kc": "KC-5.2.II.B",
       "template": {
@@ -459,7 +460,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "items": [
               "Louisiana, 1803",
               "Indian Removal, 1830",
-              "Mexico, 1848"
+              "Mexico, 1848",
+              "Railroads and settlers, 1860s"
             ],
             "visual": {
               "ai": true,
@@ -494,7 +496,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
               "ai": true,
               "url": "../assets/images/topics/6-2/hokkaido-settlers-ainu-1870s.jpg",
               "alt": "A historical reconstruction, AI-generated: Japanese settlers on Hokkaido in the 1870s, in dark work jackets and caps, saw a felled log and chop stumps in a birch and fir forest beside a muddy track and a row of new log barracks, a surveyor at a tripod, while two Ainu men in patterned robes stand beside their own thatched house",
-              "position": "40% 50%"
+              "position": "2% 50%"
             }
           }
         ]
@@ -561,7 +563,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "visual": {
               "ai": true,
               "url": "../assets/images/topics/6-2/french-column-upper-niger-1890.jpg",
-              "alt": "A historical reconstruction, AI-generated: a French column on the upper Niger, about 1890: West African soldiers in red caps, dark blue jackets, red sashes and white trousers march along a red dirt track through dry savanna with baobab trees, behind French officers in white uniforms and helmets on horseback and porters carrying loads on their heads, with a stern-wheel steamer on the river beside them",
+              "alt": "A historical reconstruction, AI-generated: a French column on the upper Niger, about 1890: West African soldiers in red caps, dark blue jackets, red sashes and white trousers march along a red dirt track through dry savanna with acacia trees, behind French officers in white uniforms and helmets on horseback and porters carrying loads on their heads, with dugout canoes poled on the river beside them",
               "position": "50% 55%"
             }
           },

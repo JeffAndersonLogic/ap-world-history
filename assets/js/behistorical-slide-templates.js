@@ -1191,7 +1191,9 @@ function cineBanner(s){
    them. The last scene widens to fill a short row. */
 function cineMosaic(s){
   const t=s.template||{},T=arr(t.tiles).slice(0,6),n=Math.max(1,T.length),cols=n<=4?2:3,rows=Math.ceil(n/cols);
-  const one=setTag(T.map(x=>x.visual),'bht-cmo-tag');
+  /* Every tile carries its own label: one label in a corner of a mosaic
+     reads as belonging to that tile alone (6.2 review pass 4). */
+  const one='';
   const span=n%cols?cols-(n%cols)+1:1;
   const tiles=T.map((x,i)=>`<div class="bht-cmo-tile"${i===n-1&&span>1?` style="grid-column:span ${span}"`:''}>${frame(x.visual,'bht-full',{noTag:!!one,tagPos:'tl',placeholder:' '})}${x.label?`<div class="lb">${esc(x.label)}</div>`:''}</div>`).join('');
   const L=arr(t.lines||t.steps).slice(0,4);
@@ -1201,10 +1203,11 @@ function cineMosaic(s){
 
 /* Contextualization drawn as what it is: the event, with its picture, sits
    inside a larger frame that is the bigger story, and beside them the
-   connection and what it explains. Skill 4.B in one shape. */
+   connection and what it explains. Skill 4.B in one shape. An optional `caption` says what the picture
+   is when it is not a picture of the event itself. */
 function cineContext(s){
   const t=s.template||{},E=t.event||{},B=t.bigger||{},C=t.connect||{},S=t.so||{};
-  const outer=`<div class="bht-cxt-outer"><div class="bht-cxt-big"><span>${esc(B.label||'The bigger story')}</span><p>${rich(B.text)}</p></div><div class="bht-cxt-inner">${frame(t.visual,'bht-cxt-pic',{tagPos:'tl',placeholder:'Add the event'})}<div class="bht-cxt-ev"><span>${esc(E.label||'The event')}</span><p>${rich(E.text)}</p></div></div></div>`;
+  const outer=`<div class="bht-cxt-outer"><div class="bht-cxt-big"><span>${esc(B.label||'The bigger story')}</span><p>${rich(B.text)}</p></div><div class="bht-cxt-inner">${t.caption?`<div class="bht-cxt-fig">${frame(t.visual,'bht-cxt-pic',{tagPos:'tl',placeholder:'Add the event'})}<p>${esc(t.caption)}</p></div>`:frame(t.visual,'bht-cxt-pic',{tagPos:'tl',placeholder:'Add the event'})}<div class="bht-cxt-ev"><span>${esc(E.label||'The event')}</span><p>${rich(E.text)}</p></div></div></div>`;
   const right=`<div class="bht-cxt-link"><div class="card"><span>${esc(C.label||'Connect')}</span><p>${rich(C.text)}</p></div><i class="dn"></i><div class="card key"><span>${esc(S.label||'So')}</span><p>${rich(S.text)}</p></div></div>`;
   return board('cine-context','dark',pad(head(s)+grow(`<div class="bht-cxt">${outer}${right}</div>`)+foot(s.footer),'tight'));
 }
@@ -2516,7 +2519,6 @@ a.bht-lp-mod:hover,a.bht-lp-mod:focus-visible{background:rgba(201,164,106,.16);o
 .bht-cmo-grid{position:relative;display:grid;gap:4u;background:#050606;min-height:0}
 .bht-cmo-tile{position:relative;overflow:hidden;min-height:0}
 .bht-cmo-tile .lb{position:absolute;left:10u;bottom:10u;z-index:2;max-width:calc(100% - 20u);font:800 13u/1.25 'Montserrat',Helvetica,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#fffdf7;background:rgba(5,6,6,.74);border-left:3u solid #c9a46a;padding:5u 9u}
-.bht-tag.bht-cmo-tag{right:12u;bottom:12u}
 
 .bht-cine-context .bht-h{font-size:34u;max-width:none}
 .bht-cxt{display:grid;grid-template-columns:minmax(0,1fr) 330u;gap:22u;align-items:stretch;min-height:0;height:100%}
@@ -2526,6 +2528,9 @@ a.bht-lp-mod:hover,a.bht-lp-mod:focus-visible{background:rgba(201,164,106,.16);o
 .bht-cxt-inner{flex:1 1 auto;min-height:0;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:18u;align-items:center;background:#1a1d1f;border:2u solid #8c5a2b;border-radius:10u;padding:12u}
 .bht-cxt-pic{height:100%;min-height:220u;border-radius:6u}
 .bht-cxt-pic .bht-tag{font-size:9.5u;line-height:1.25}
+.bht-cxt-fig{height:100%;min-height:0;display:flex;flex-direction:column;gap:8u}
+.bht-cxt-fig .bht-cxt-pic{flex:1 1 auto;height:auto}
+.bht-cxt-fig p{margin:0;font:600 11u/1.3 'Montserrat',Helvetica,sans-serif;color:#d8cfc0}
 .bht-cxt-ev p{font-size:20u;line-height:1.35;color:var(--fg)}
 .bht-cxt-link{display:flex;flex-direction:column;justify-content:center;gap:10u;min-width:0}
 .bht-cxt-link .card{background:#1a1d1f;border-left:5u solid #8c5a2b;border-radius:10u;padding:14u 16u}

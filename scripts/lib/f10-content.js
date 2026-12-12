@@ -112,7 +112,7 @@ module.exports = {
         "label": "Road 5",
         "heading": "Growing Next Door",
         "paragraphs": [
-          "Some states did not cross an ocean at all. <strong>The United States, Russia and Japan grew by conquering and settling the land next to them.</strong> A state that grows this way, into neighboring land, builds a <span class=\"kt\">land empire</span>.",
+          "Some expansion did not cross an ocean at all. <strong>The United States, Russia and Japan also grew by conquering and settling the land next to them.</strong> A state that grows this way, into neighboring land, builds a <span class=\"kt\">land empire</span>.",
           "The United States bought the Louisiana territory from France in 1803. After the Indian Removal Act of 1830, Native nations were forced west of the Mississippi River. In a war that ended in 1848, the United States took California and the Southwest from Mexico, and settlers and railroads followed. <strong>Russia</strong> pushed south into Central Asia. It took Tashkent in 1865 and Samarkand in 1868, swallowed the khanate of Kokand in 1876, and made the rulers of Bukhara and Khiva answer to Russia. <strong>Japan</strong> formally annexed all of the northern island of Ezo in 1869, renamed it Hokkaido, and sent settlers onto the land of the Ainu people. (Hokkaido lies just across a narrow strait from Japan's main island.) In 1879 it ended the Ryukyu kingdom and made it Okinawa Prefecture.",
           "Because the land was next door, people at home often called this growth, not empire. For the people who already lived there, the conquest and the settlers looked much the same as in any colony."
         ],
