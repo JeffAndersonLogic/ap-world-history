@@ -357,7 +357,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "visual": {
               "ai": true,
               "url": "../assets/images/topics/6-3/zulu-regiment-1879.jpg",
-              "alt": "A historical reconstruction, AI-generated: a regiment of Zulu soldiers stands in ranks on green grassland hills with tall matching cowhide shields and short spears, in front of a large circular homestead of beehive-shaped grass huts around a cattle enclosure, in early morning light",
+              "alt": "A historical reconstruction, AI-generated: an older Zulu officer in a hide kilt, with cowtail ornaments at his arm and knees, speaks to a regiment standing in a long rank on green grassland, every man holding a matching black-and-white cowhide shield and an upright spear, in front of a large fenced circle of beehive-shaped grass huts around a cattle enclosure, in early morning light",
               "position": "50% 50%"
             }
           },
