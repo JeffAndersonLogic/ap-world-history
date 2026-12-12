@@ -341,7 +341,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "visual": {
               "ai": true,
               "url": "../assets/images/topics/6-3/sokoto-scholars-1820s.jpg",
-              "alt": "A historical reconstruction, AI-generated: in the shade of a mud-brick building in the Sokoto Caliphate, three bearded Muslim scholars in large white and indigo robes and white turbans sit on woven mats with wooden writing boards, leather-covered books and ink pots with reed pens, teaching young students in white caps, while horsemen in indigo ride across the sandy square toward a tall mud-brick mosque tower among acacia trees",
+              "alt": "A historical reconstruction, AI-generated: under a thatched shade roof in a mud-brick compound in Hausaland, five Muslim scholars in white and indigo robes, most in white turbans, sit on woven mats: an old teacher explains, a young student writes on a wooden board, one copies a loose manuscript page and another reads a single leaf, with loose pages in tooled leather satchels, small ink pots, a reed pen and clay water jars, and a low flat-roofed earthen building with small pinnacles across the sandy yard",
               "position": "50% 50%"
             }
           },
