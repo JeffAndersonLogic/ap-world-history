@@ -125,8 +125,10 @@ the BeInTheRoom scenario `beintheroom/unit-6/the-golden-stool-council.html`, the
    which the Evidence Lab standard forbids, and captions that hand students the inference ("Sustained,
    organized, modern-armed resistance that still ended in defeat, which is what makes it useful beside
    Adwa"). Replaced with documents in their own words: the Cherokee Constitution, Wovoka's message, the
-   1885 Congress resolutions, the official and later counts of the dead at Wounded Knee, and Queen
-   Victoria's 1858 proclamation to India's princes (the empire rebuilt after 1857).
+   1885 Congress resolutions, the official and later counts of the dead at Wounded Knee, and James
+   Mooney's own account (1896, p. 780) of how he came to hold Wovoka's letter. (Built, Phase 7: the
+   1858 proclamation, planned here at first, stayed in 6.2, where it is already taught; Mooney's page
+   takes its place because it is the provenance students need to source Wovoka's message.)
 8. **BeInTheRoom, "The Golden Stool Council" (Kumasi, 1900):** the setting is a real decision (the
    Asante leaders' answer to Hodgson's demand of 28 March 1900), but its choices include a "regional
    coalition" and "accept limited administrative demands" that are invented policies, its evidence is
@@ -356,7 +358,7 @@ The claims most likely to be wrong, by the defect classes Units 2 to 6.2 kept fi
 - **Quotations,** each against the original text: the Cherokee Constitution (preamble and Article I,
   Cherokee Phoenix, 21 February 1828); Wovoka's message, free rendering (Mooney 1896, p. 781) and
   Mooney's account of how he got it (p. 780); the Indian National Congress resolutions of 1885 (Natesan,
-  1909 reprint); Queen Victoria's proclamation of 1858 (already verified in 6.2).
+  1909 reprint). Queen Victoria's proclamation of 1858 is taught in 6.2 and is not quoted in 6.3.
 - **Dates and numbers:** Túpac Amaru II (1780 to 1781; the official hanged November 1780; executed May
   1781); the last Inca Túpac Amaru executed 1572; Awadh 1856, Meerut 10 May 1857; Samory
   1882 to 1898; Prempeh I exiled 1896; Hodgson's demand March 1900; Yaa Asantewaa exiled; Adwa 1 March
@@ -419,8 +421,8 @@ report.
    past what the deck models.
 6. **Map module:** the places of the story, each marked by the kind of pushback.
 7. **Evidence Lab:** the documents of the pushback, each quoting only the source: the Cherokee
-   Constitution, Wovoka's message, the counts of the dead at Wounded Knee, the 1885 Congress resolutions,
-   and Queen Victoria's proclamation to India's princes (1858).
+   Constitution, Wovoka's message, Mooney's account of how he got it (p. 780), the counts of the dead at
+   Wounded Knee, and the 1885 Congress resolutions. (The 1858 proclamation stays in 6.2.)
 8. **BeSurreal:** a Cherokee printer setting the constitution into type for the Cherokee Phoenix in
    February 1828, in two alphabets.
 9. **BeInTheRoom:** rebuilt as the Asante leaders' answer to the governor's demand for the Golden Stool,
