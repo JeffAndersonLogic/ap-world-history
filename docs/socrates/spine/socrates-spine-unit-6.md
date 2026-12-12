@@ -56,7 +56,7 @@ Strong answer checklist: Choose two roads with a specific example of each. Expla
 
 ## 6.3 Indigenous Responses to State Expansion
 
-**Where this sits.** Unit 6: Consequences of Industrialization, c. 1750 to c. 1900. Explain how and why internal and external factors influenced state building from 1750 to 1900.
+**Where this sits.** Unit 6: Consequences of Industrialization, c. 1750 to c. 1900. Explain how and why internal and external factors have influenced the process of state building from 1750 to 1900.
 
 **College Board key concepts.**
 - Unit 6: Learning Objective C (Learning Objective): Explain how and why internal and external factors have influenced the process of state building from 1750 to 1900.
@@ -64,15 +64,15 @@ Strong answer checklist: Choose two roads with a specific example of each. Expla
 - KC-5.2.II.C (Governance): Anti-imperial resistance took various forms, including direct resistance within empires and the creation of new states on the peripheries. Illustrative examples: Túpac Amaru II’s rebellion in Peru, Samory Touré’s military battles in West Africa, Yaa Asantewaa War in West Africa, 1857 rebellion in India, Establishment of independent states in the Balkans, Sokoto Caliphate in modern-day Nigeria, Cherokee Nation, Zulu Kingdom.
 - KC-5.3.III.E (Governance): Increasing discontent with imperial rule led to rebellions, some of which were influenced by religious ideas. Illustrative examples: Ghost Dance in the U.S., Xhosa Cattle-Killing Movement in Southern Africa, Mahdist wars in Sudan.
 
-**Expected evidence terms.** Yaa Asantewaa and the War of the Golden Stool, The Indian Rebellion of 1857, Samory Touré in West Africa, The Mahdist state and the Xhosa Cattle-Killing movement.
+**Expected evidence terms.** Túpac Amaru, Tupac Amaru, Andes, Peru, Cuzco, 1780, 1781, 1857, sepoy, sepoys, Meerut, Delhi, Bahadur Shah, Awadh, cartridge, East India Company, Crown, Samory, Touré, Toure, France, French, Asante, Yaa Asantewaa, Golden Stool, Prempeh, 1900, Adwa, Menelik, Ethiopia, Italy, 1896, Sokoto, Usman dan Fodio, 1804, Zulu, Shaka, Isandlwana, Cherokee, constitution, syllabary, Sequoyah, 1827, Trail of Tears, Xhosa, Nongqawuse, cattle, Mahdi, Mahdist, Sudan, Khartoum, Omdurman, Ghost Dance, Wovoka, Lakota, Wounded Knee, religious, rebellion, new state, Indian National Congress, Congress, 1885, represented, elected, nationalism, who should rule, external, internal, outside, inside, because, led to, caused, as a result, therefore, mattered more, built, broke, state, state building, Georgia, settlers, taxes, annexation, army, rifles, faith, religion, writing, leaders.
 
-**AP skill focus.** Comparison and causation practice.
+**AP skill focus.** Sourcing and Situation practice.
 
-**Checkpoint 1 prompt.** Explain how Yaa Asantewaa and the War of the Golden Stool and The Indian Rebellion of 1857 illustrate the learning objective.
-Strong answer checklist: Answer the objective Use specific evidence Explain the relationship
+**Checkpoint 1 prompt.** Answer in four steps. (1) Describe ONE rising inside an empire or ONE fight against a conquest: where, about when, and what it built or broke. (2) Describe ONE rebellion shaped by religious ideas: what did believers hope would happen, and what actually happened? (3) Describe ONE new state built on the edge of an empire, and say who built it and how. (4) The first Indian National Congress met in 1885. Explain what it asked for, and how that was a different kind of answer to empire from a rebellion.
+Strong answer checklist: Describe one rising or fight and what it built or broke. Describe one religious rebellion: the hope and the result. Describe one new state on the edge of an empire. Explain what the 1885 Congress asked for and why it was different.
 
-**Checkpoint 2 prompt.** Develop an argument in response to: Explain how and why internal and external factors influenced state building from 1750 to 1900.
-Strong answer checklist: Defensible thesis Two explained examples Meaningful qualification
+**Checkpoint 2 prompt.** Explain how and why internal and external factors have influenced the process of state building from 1750 to 1900. (1) Choose TWO examples from different kinds of response (fight, build a state, believe, or claim the right to rule). (2) For each, name one external factor (what pushed from outside) and one internal factor (what the people had inside). (3) For each, explain how the two factors worked together to build, rebuild or break a state. (4) Choose ONE of your examples and explain whether the internal or the external factor mattered more, and why.
+Strong answer checklist: Choose two examples from different kinds of response. Name an external and an internal factor for each. Explain how they worked together to build or break a state. Weigh which factor mattered more in one example, and why.
 
 ## 6.4 Global Economic Development
 
