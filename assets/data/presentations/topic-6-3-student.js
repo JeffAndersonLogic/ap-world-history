@@ -142,7 +142,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "visual": {
               "ai": true,
               "url": "../assets/images/topics/6-3/congress-delegates-bombay-1885.jpg",
-              "alt": "A historical reconstruction, AI-generated: in a high-ceilinged hall with tall arched windows, Indian delegates in long dark coats, some in turbans of different styles and some in tall dark Parsi hats, sit in rows listening as one man stands at a cloth-covered table reading from a paper",
+              "alt": "A historical reconstruction, AI-generated: in a whitewashed hall with timber roof beams, tall arched windows with wooden shutters and a cloth ceiling fan, Indian delegates in long dark coats and white trousers, some in white, saffron and maroon turbans and some in tall dark Parsi hats, sit on wooden chairs taking notes as one man stands at a cloth-covered table reading from a paper",
               "position": "50% 45%"
             }
           }
@@ -491,7 +491,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "visual": {
           "ai": true,
           "url": "../assets/images/topics/6-3/congress-delegates-bombay-1885.jpg",
-          "alt": "A historical reconstruction, AI-generated: in a high-ceilinged hall with tall arched windows, Indian delegates in long dark coats, some in turbans of different styles and some in tall dark Parsi hats, sit in rows listening as one man stands at a cloth-covered table reading from a paper",
+          "alt": "A historical reconstruction, AI-generated: in a whitewashed hall with timber roof beams, tall arched windows with wooden shutters and a cloth ceiling fan, Indian delegates in long dark coats and white trousers, some in white, saffron and maroon turbans and some in tall dark Parsi hats, sit on wooden chairs taking notes as one man stands at a cloth-covered table reading from a paper",
           "position": "50% 45%"
         }
       }
@@ -577,7 +577,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "visual": {
               "ai": true,
               "url": "../assets/images/topics/6-3/congress-delegates-bombay-1885.jpg",
-              "alt": "A historical reconstruction, AI-generated: in a high-ceilinged hall with tall arched windows, Indian delegates in long dark coats, some in turbans of different styles and some in tall dark Parsi hats, sit in rows listening as one man stands at a cloth-covered table reading from a paper",
+              "alt": "A historical reconstruction, AI-generated: in a whitewashed hall with timber roof beams, tall arched windows with wooden shutters and a cloth ceiling fan, Indian delegates in long dark coats and white trousers, some in white, saffron and maroon turbans and some in tall dark Parsi hats, sit on wooden chairs taking notes as one man stands at a cloth-covered table reading from a paper",
               "position": "50% 45%"
             }
           }
