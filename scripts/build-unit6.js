@@ -237,48 +237,47 @@ const MODULE07_EVIDENCE = {
         prompt: 'What do the delegates ask for, and what do they not ask for? Who was the audience, and how might that shape the polite wording? How is this answer to empire different from a rebellion like 1857?' }
     ]
   },
+  // Rebuilt in the 2026-12-13 build: the old pool's two text plates were the
+  // author's summaries in the quoted-source plate, and the photograph was
+  // captioned as if it showed the period. Every quotation below is checked
+  // against the original text (docs/TOPIC-6-4-CLAIM-LEDGER.md).
   '6.4': {
-    prompt: 'Build a claim about how industrial demand reshaped economies outside the industrial core. Use at least two commodities, name the mechanism in each, and identify who captured the value.',
+    prompt: 'Make a claim about how the environment shaped what places sold to the industrial world between 1750 and 1900. Use at least two cards. For each card, name what the land gave and who wanted it. Then explain how one writer\'s point of view or purpose shapes what the card can show.',
     cards: [
-      picture('Rubber_tapping.jpg', 'Rubber tapping',
-        'Photograph of latex being tapped from a rubber tree. The technique is simple; the demand behind it was industrial.',
-        'NOTICE what the work itself involves. INFER what determines how much a tapper can produce in a day, and what a quota would therefore require. What does the photograph not show about who set the quota?'),
-      localMap('topic-6-4.svg', 'Commodity production and export routes',
-        'BeHistorical reference map. Secondary geographic reconstruction of major export commodities and the routes carrying them.',
-        'NOTICE which direction the routes run and what they connect. INFER what an economy organized around one export is exposed to. What does a route map not show about prices?'),
-      { title: 'The Egyptian cotton boom',
-        label: 'Commodity record · Egypt, 1860s',
+      { title: 'President Fillmore on Peruvian guano',
+        label: 'Speech · First Annual Message of President Millard Fillmore to Congress, 2 December 1850',
         sourceText: [
-          'Disruption from the U.S. Civil War raised demand for Egyptian cotton.',
-          'Expansion tied growers and the state more tightly to foreign markets and credit.'
+          '“Peruvian guano has become so desirable an article to the agricultural interest of the United States that it is the duty of the Government to employ all the means properly in its power for the purpose of causing that article to be imported into the country at a reasonable price.”',
+          '“Nothing will be omitted on my part toward accomplishing this desirable end.”'
         ],
-        caption: 'A boom caused by a war on another continent, and the debt that followed it.',
-        prompt: 'What happens to this economy when the American supply returns? Use the card to explain a vulnerability rather than a benefit.' },
-      { title: 'Congo rubber quotas',
-        label: 'Labor and commodity record · 1890s to 1900s',
+        alt: 'Text plate. President Millard Fillmore, First Annual Message to Congress, 2 December 1850: “Peruvian guano has become so desirable an article to the agricultural interest of the United States that it is the duty of the Government to employ all the means properly in its power for the purpose of causing that article to be imported into the country at a reasonable price.” And: “Nothing will be omitted on my part toward accomplishing this desirable end.”',
+        caption: 'The president\'s yearly message to Congress. Guano is dried seabird droppings, dug on islands off Peru\'s rainless coast and sold as fertilizer. Peru\'s government controlled its sale.',
+        prompt: 'Who does Fillmore say wants guano? What does he want the government to do about it? What does this card show about how far away the demand for an export could come from?' },
+      { title: 'Mary Kingsley on palm oil and wild rubber',
+        label: 'Book · Mary Kingsley, Travels in West Africa (abridged edition, 1897), chapter “Trade and Labour in West Africa”',
         sourceText: [
-          'Rubber demand produced coercive collection quotas.',
-          'Concession companies used violence to enforce output.'
+          '“Take rubber, for example, one of the main exports. Owing to the wasteful methods employed in its collection it gets stamped out of districts. ... owing to his cutting down the vine, he clears it off, and every year he has to go further and further afield for a load.”',
+          '“The Oil Rivers, which send out the greatest quantity of trade on the West Coast possessions, subsist entirely on palm oil for it. Were anything to happen to the oil palms in the way of blight, or were a cheap substitute to be found for palm oil at home, the population of the Oil Rivers, even at its present density, would starve.”'
         ],
-        caption: 'The point at which a commodity boom becomes a labor system enforced by force.',
-        prompt: 'Set this beside the tapping photograph. What does the record tell you that the image cannot, and what does the image tell you that the record cannot?' },
-      { title: 'Peruvian guano exports',
-        label: 'Commodity record · mid-nineteenth century',
+        alt: 'Text plate. Mary Kingsley, Travels in West Africa, abridged edition, 1897, chapter Trade and Labour in West Africa: “Take rubber, for example, one of the main exports. Owing to the wasteful methods employed in its collection it gets stamped out of districts. ... owing to his cutting down the vine, he clears it off, and every year he has to go further and further afield for a load.” And: “The Oil Rivers, which send out the greatest quantity of trade on the West Coast possessions, subsist entirely on palm oil for it. Were anything to happen to the oil palms in the way of blight, or were a cheap substitute to be found for palm oil at home, the population of the Oil Rivers, even at its present density, would starve.”',
+        caption: 'A British traveler who went to West Africa in 1893 and 1894 to 1895 and traded along the way. The Oil Rivers are the rivers of the Niger Delta. She argued for trade, and her chapter drew criticism from missionary societies.',
+        prompt: 'What does Kingsley say happens to wild rubber when it is collected? What does she say would happen to the Oil Rivers without palm oil? Kingsley argued for traders. How might that shape what she chose to stress?' },
+      { title: 'Congo rubber in the 1911 Britannica',
+        label: 'Encyclopedia · “Congo Free State,” Encyclopaedia Britannica, 11th edition (1910 to 1911)',
         sourceText: [
-          'Guano fertilizer became a major export.',
-          'State revenue became unusually dependent on one resource.'
+          '“The principal industry is the collection of caoutchouc ... from the rubber vines, which exist in seemingly inexhaustible quantities. The value of the rubber exported, which in 1886 was only £6000, had risen in 1900 to £1,158,000.”',
+          '“... in 1891 ... a secret decree was issued (Sept. 21) reserving to the state the monopoly of ivory and rubber in the ‘vacant lands’ ...”'
         ],
-        caption: 'A case outside Africa and Asia, and a state budget resting on a single deposit.',
-        prompt: 'What does this add to a claim built only from colonial cases? Peru was independent: does that change the pattern or confirm it?' },
-      { title: 'West African palm oil',
-        label: 'Commodity record · nineteenth century',
-        sourceText: [
-          'Palm oil exports expanded with European industrial demand.',
-          'African producers and merchants often remained important',
-          'in production and trade.'
-        ],
-        caption: 'The card that complicates the others: expanding export demand did not always displace local ownership.',
-        prompt: 'Why does this case not fit a simple extraction story? What would you need to know before deciding whether it is the exception or the rule?' }
+        alt: 'Text plate. “Congo Free State,” Encyclopaedia Britannica, 11th edition, 1910 to 1911: “The principal industry is the collection of caoutchouc ... from the rubber vines, which exist in seemingly inexhaustible quantities. The value of the rubber exported, which in 1886 was only £6000, had risen in 1900 to £1,158,000.” And: “in 1891 ... a secret decree was issued (Sept. 21) reserving to the state the monopoly of ivory and rubber in the ‘vacant lands.’”',
+        caption: 'Caoutchouc (say “COW-chook”) is raw rubber. The Congo Free State was ruled by King Leopold II of Belgium as his own state until 1908. A monopoly means only the state could take and sell the rubber.',
+        prompt: 'By about how many times did the value of Congo rubber exports grow between 1886 and 1900? Where did the rubber come from? What does the word “inexhaustible” suggest the writer believed, and what does Kingsley\'s card say about that belief?' },
+      { title: 'A rubber plantation today',
+        url: COMMONS('Rubber_tapping.jpg'), sourceUrl: COMMONS_PAGE('Rubber_tapping.jpg'),
+        caption: 'A modern photograph, not from the period. Rubber trees planted in rows on a plantation, each cut in a slanting line so the milky sap (latex) runs into a cup; the plastic rain guards are modern. Plantations like this grew from the seeds Henry Wickham carried from Brazil in 1876.',
+        prompt: 'How are these trees different from the wild rubber of the Amazon and the Congo in the reading? Why could plantations in rows like these end a boom that depended on wild trees?' },
+      localMap('topic-6-4.svg', 'Six export economies, 1750 to 1900',
+        'BeHistorical reference map. Dots mark the six export economies in this topic and what each place\'s land gave. Places are approximate.',
+        'Which of these exports were grown, which were taken from what was already there, and which were food for cities? What does the map not show about who wanted each export?')
     ]
   },
   '6.5': {
@@ -445,12 +444,8 @@ const MODULE07_EVIDENCE = {
 };
 
 const DEEP_READINGS = {
-  // 6.2's and 6.3's deep-reading cards are in their hand-owned lesson data
-  // (since the builds of 2026-12-08 and 2026-12-12).
-  '6.4': {
-    title: 'One Crop, and What It Costs',
-    desc: 'A textbook-depth companion on what an export economy does to a place beyond its fields, the dated chain from Egyptian cotton to a foreign debt commission to the occupation of 1882, why a crop that grows wild produces a coercive labor system and why seventy thousand seeds in a London greenhouse ended the Amazon boom, the West African case where producers owned the trees, and how four ownership structures produced four different countries. Optional, and useful when a checkpoint asks how environmental factors shaped the global economy.'
-  },
+  // 6.2's, 6.3's and 6.4's deep-reading cards are in their hand-owned lesson
+  // data (since the builds of 2026-12-08, 2026-12-12 and 2026-12-13).
   '6.5': {
     title: 'Control Without a Flag',
     desc: 'A textbook-depth companion on how to detect an empire that appears on no map, why the lasting damage of the Opium War settlement was the fixed tariff and the most-favored-nation clause rather than Hong Kong, how Argentina became economically dependent with no conquest, no treaty and a willing local elite, what a tariff written by your competitor does to an industry, and why Japan had the same unequal treaties and a different century. Optional, and useful when a checkpoint asks you to explain economic factors rather than name them.'
@@ -533,16 +528,33 @@ const topics = [
   },
   {
     id: '6.4', slug: 'global-economic-development', title: 'Global Economic Development', theme: 'Humans and the Environment',
-    lo: 'Explain how environmental factors contributed to the development of the global economy from 1750 to 1900.',
-    kc: [['KC-5.1.II.A', 'Demand for raw materials and food created export economies specializing in natural resources, foodstuffs, and industrial crops; profits were used to purchase finished goods.']],
-    cases: ['Cotton production in Egypt', 'Rubber extraction in the Amazon and Congo', 'Palm oil in West Africa', 'Guano, meat, and diamond export economies'],
-    first10: ['Industrial factories needed inputs: cotton, rubber, palm oil, copper, guano, meat, and diamonds. Environmental location shaped which regions could supply them, but political power shaped who controlled the land and labor.', 'Specialization could bring ports, railways, and export revenue. It could also displace food production, intensify coerced labor, and leave local economies exposed when commodity prices fell or substitutes appeared.', 'The global economy was therefore both ecological and unequal. A resource’s climate and geology mattered, but so did the imperial institutions that moved profits toward merchants, companies, and industrial states.'],
+    // The learning objective and Key Concept in the CED's own words
+    // (scripts/lib/ced-source/unit-6.js, page 119); the 2026-12-13 build
+    // replaced the paraphrases that stood here (the old lo dropped "various").
+    lo: 'Explain how various environmental factors contributed to the development of the global economy from 1750 to 1900.',
+    kc: [['KC-5.1.II.A', 'The need for raw materials for factories and increased food supplies for the growing population in urban centers led to the growth of export economies around the world that specialized in commercial extraction of natural resources and the production of food and industrial crops. The profits from these raw materials were used to purchase finished goods.']],
+    cases: ['Cotton production in Egypt', 'Rubber extraction in the Amazon and the Congo basin', 'The palm oil trade in West Africa', 'The guano industries in Peru and Chile', 'Meat from Argentina and Uruguay', 'Diamonds from Africa'],
+    // Since the 2026-12-13 build the 6.4 lesson data is hand-owned, as 6.2's and
+    // 6.3's are (assets/data/lesson-6-4-global-economic-development.js): this
+    // script no longer writes it, and still writes 6.4's renderer config,
+    // reading, shell and room.
+    handOwned: true,
+    presentation: {
+      title: 'Class Slides: Raw Goods Out, Finished Goods Back',
+      desc: 'How the land, water and climate of places around the world decided what they sold to factories and growing cities between 1750 and 1900 (Egyptian cotton, West African palm oil, Amazon and Congo rubber, Peruvian guano, South African diamonds and meat from the pampas), what the profits bought, and what was old and what was new.',
+      url: 'presentation-topic-6-4-student.html'
+    },
+    // Rebuilt in the 2026-12-13 build from documented facts only (claim
+    // ledger): the old choices included a regional refusal network and a
+    // negotiated quota, options the record does not show a Congo village had,
+    // and the old evidence lines were general statements.
     scenario: {
-      file: 'the-rubber-quota.html', title: 'The Rubber Quota', date: 'Upper Congo basin, 1895',
-      dilemma: 'A concession company demands more rubber from a river community. Decide how land, labor, and trade should be organized when global demand collides with local survival.',
-      roles: ['River community elder', 'Rubber collection worker', 'Concession company agent', 'Regional trader and interpreter'],
-      choices: ['Meet the quota by shifting more labor from food production', 'Negotiate a lower quota tied to harvest conditions', 'Build a regional refusal network and document abuses', 'Diversify trade and conceal rubber stands from company agents'],
-      evidence: ['Industrial demand made rubber highly profitable before synthetic alternatives.', 'Export specialization could pull labor away from subsistence agriculture.', 'Concession systems joined environmental resources to coercive political power.', 'Commodity booms created infrastructure and wealth but distributed both unevenly.']
+      file: 'the-rubber-quota.html', title: 'The Rubber Quota', date: 'A river village in the Congo Free State, about 1900',
+      dilemma: 'The state post downriver has sent word: your village must bring in more rubber next month. The rubber comes from wild vines in the forest, and the vines near the village are gone. You sit with the people who must decide what to do.',
+      roles: ['The village headman, who must answer to the state post for the rubber', 'A young man who gathers rubber, and now spends many days at a time in the forest finding vines', 'A woman who farms the cassava fields that feed the village', 'A man who knows the way to a Protestant mission station downriver'],
+      choices: ['Meet the quota: send the men deeper into the forest for longer, and leave more of the farming to the women', 'Leave: move the village deeper into the forest, or across the river into French territory', 'Send word to the missionaries, some of whom have begun writing to Europe about the rubber system', 'Fight: attack the armed sentries, as some villages did'],
+      evidence: ['Since 1891 the Congo Free State, ruled by King Leopold II of Belgium as his own state, has claimed the rubber of the forests.', 'The rubber here comes from wild vines. Collectors cut and drain them, so the vines near a village run out and collectors must go farther into the forest each year.', 'Armed sentries stay in villages to see that rubber is brought in. Villages that bring too little are punished with beatings, hostage-taking and killing.', 'Collectors are paid little, in trade goods such as cloth or beads.', 'The value of rubber the Congo exported rose from about £6,000 in 1886 to over £1,100,000 in 1900.', 'In Europe and America, factories want more rubber than ever, for bicycle tires and other rubber goods.'],
+      reflection: 'Step out of your role. Answer the three questions from Topic 6.4 about Congo rubber: what did the land give, who wanted it and why, and what came back to the village that gathered it?'
     }
   },
   {
@@ -690,13 +702,7 @@ const moduleArt = (id, slot) => `../assets/images/module-art/unit-6/topic-${id.r
 const TOPIC_ART = '';
 
 const MEDIA = {
-  // 6.2 and 6.3 have no entry: their lesson data is hand-owned and names its own pictures.
-  '6.4': {
-    map: instructionalMap('6.4'),
-    photo: 'Rubber_tapping.jpg', onCard: 1, onEvidence: 2,
-    photoTitle: 'Tapping rubber',
-    photoCaption: 'Industrial demand for rubber reorganized whole regions around a single export crop, in the Amazon and in the Congo.'
-  },
+  // 6.2, 6.3 and 6.4 have no entry: their lesson data is hand-owned and names its own pictures.
   '6.5': {
     map: instructionalMap('6.5'),
     photo: 'Puerto_madero_silos_1900.jpg', onCard: 1, onEvidence: 2,

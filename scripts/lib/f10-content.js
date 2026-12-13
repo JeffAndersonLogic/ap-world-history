@@ -296,88 +296,143 @@ module.exports = {
     ]
   },
   "6.4": {
-    "deck": "How the hunger of industrial factories for raw materials reorganized whole regions into export economies, and how the environment set the stage while imperial power decided who profited and who paid.",
+    "titleHtml": "Raw Goods Out, <em>Finished Goods Back</em>",
+    "supportHeadings": {
+      "before": "The Story to Hold Onto",
+      "target": "Question for Today"
+    },
+    "padQuestionNumbers": true,
+    "checkBadge": "Check Your Thinking",
+    "checkTitle": "Three Questions, Supported Answers Only",
+    "deck": "Factories needed raw materials and growing cities needed food, so whole regions of the world came to sell one or two things abroad. What each place could sell depended on its land, its water and its climate. Raw goods went out, finished goods came back: an old pattern at a new scale.",
     "skillTags": [
-      "Causation",
-      "Continuity and Change"
+      "Continuity and Change",
+      "Sourcing and Situation"
     ],
     "support": {
-      "beforeYouRead": "As you read, track three things. (1) <strong>Environmental factors</strong>, the climate, soil, and geology that decided which region could grow or extract a given commodity. (2) <strong>Industrial demand</strong>, the factories, machines, and consumers whose appetite made that commodity valuable. (3) <strong>Power and labor</strong>, the empires, companies, and coerced workers who moved the profit from the resource toward industrial states. For every case, ask which force explains the outcome, and notice that it is almost always all three at once.",
-      "readingTarget": "By the end you should be able to explain how environmental factors contributed to the development of the global economy from 1750 to 1900; use specific evidence, Egyptian cotton, Amazon and Congo rubber, West African palm oil, Peruvian guano, Argentine meat, and South African diamonds, to prove a claim about export economies; and connect these developments to the ENV thematic focus that the environment shapes, and is reshaped by, human societies."
+      "beforeYouRead": "<strong>Three questions for every export.</strong> As you read, make a table on notebook paper with four columns: <strong>Export, What did the land give?, Who wanted it, and why?, What came back?</strong> Add a row for each export you meet.",
+      "readingTarget": "How did the land, water and climate of places around the world decide what they sold to the industrial world between 1750 and 1900, and what was new about it?"
     },
     "vocab": [
       "Export Economy",
-      "Cash Crops",
-      "Egyptian Cotton",
-      "Legitimate Commerce",
+      "Raw Materials",
+      "Industrial Crop",
       "Palm Oil",
-      "Amazon Rubber",
-      "Congo Free State",
-      "Concession Companies",
+      "Broker",
+      "Rubber",
       "Guano",
-      "Refrigerated Shipping",
-      "De Beers",
-      "Global Division of Labor",
-      "Economic Dependence",
-      "Unequal Exchange"
+      "Fertilizer",
+      "Pampas",
+      "Refrigerated Ship",
+      "Finished Goods"
     ],
     "sections": [
       {
-        "label": "Causation, KC-5.1.II.A",
-        "heading": "Feeding the Factories: The Hunger for Raw Materials",
+        "label": "The Question",
+        "heading": "What Did the Factories Want?",
         "paragraphs": [
-          "Industrialization ran on inputs. A Manchester textile mill was useless without raw cotton; a soap works needed fat; a machine shop needed lubricant. As factory output multiplied after 1750, the appetite of industrial economies for <strong>raw materials and food</strong> grew faster than Europe could supply itself. The consequence, according to the CED, was that <strong>demand for raw materials and food created export economies specializing in natural resources, foodstuffs, and industrial crops</strong>, whole regions reorganized to grow or dig a single commodity for a distant buyer. This was not accidental. The environment decided which places could supply what, but industrial demand is what turned a plant or a mineral into a global commodity worth reorganizing a society around.",
-          "The clearest agricultural case is <span class=\"kt\">Egyptian cotton</span>. Egypt's hot, sun-drenched, Nile-irrigated soil proved ideal for the long-staple cotton that European spinners prized, and from the 1820s the ruler Muhammad Ali reorganized Egyptian agriculture to grow it, forcing peasants onto cotton and monopolizing the sale of the crop. His grandson Isma'il Pasha pushed the strategy even harder. When the Union blockade of the American Civil War (1861–1865) choked off Southern cotton, world prices roughly quadrupled and Egyptian exports exploded, pouring revenue into the treasury. Cotton became the country's overwhelming <span class=\"kt\">cash crop</span>, the defining example of an <span class=\"kt\">export economy</span> built around a single industrial input. Environmental fit made cotton possible; the factory demand of Lancashire, and the sudden absence of the American supply, made it irresistible.",
-          "West Africa shows the same logic in a different commodity. As the Atlantic slave trade was abolished across the early nineteenth century, European traders turned to what they called <span class=\"kt\">legitimate commerce</span>, above all <span class=\"kt\">palm oil</span> from the forests of the Niger Delta and the Gold Coast. Palm oil greased the axles and machinery of an industrializing Britain, lit lamps, and, through firms that would become Lever Brothers, was rendered into soap and candles for a newly hygiene-conscious urban public. At first African merchants and coastal states controlled the trade: figures like King Jaja of Opobo built powerful commercial states by taxing and channeling the oil trade, capturing real profit for themselves. Palm oil is therefore a useful reminder that early export economies were not always simply imposed from outside, though by the 1880s European firms and the Royal Niger Company were working hard to break that African middleman control.",
-          "Across these cases a single mechanism repeats. A region possessed the right ecological conditions, Nile silt, tropical palm forests, and an industrializing economy abroad developed a use, and therefore a market, for what grew there. Local land, labor, and capital were then re-channeled toward that one export, often at the expense of food grown for local consumption. The commodity flowed out to the factories, and finished manufactured goods, cloth, tools, guns, and household products, flowed back in the opposite direction. As the CED puts it, <strong>profits were used to purchase finished goods</strong>. That two-way flow, raw materials out, factory products in, is the skeleton of the nineteenth-century global economy, and it explains why regions that supplied the most valuable resources rarely industrialized themselves."
+          "Topic 6.3 ended with a question: even where people kept their land, the world economy reached them, so what did the factories want from them? The short answer is: whatever their land could give. Today's question is how the land, water and climate of places around the world decided what they sold to the industrial world between 1750 and 1900, and what was new about it.",
+          "To explain any export, ask three questions: <strong>What did the land give? Who wanted it, and why? What came back?</strong> Then, at the end, ask one more question about all of them together: <strong>what was old, and what was new?</strong>"
         ],
         "callout": {
-          "label": "AP Skill, Causation",
-          "html": "The CED says industrial demand <strong>\"created export economies specializing in natural resources, foodstuffs, and industrial crops.\"</strong> On the exam, explain the causal chain rather than just naming a crop: factory demand raised a commodity's price, high prices pulled land and labor into producing it, and specialization locked the region into supplying that one export. Naming Egyptian cotton earns a point; explaining <em>why</em> the American Civil War made Egypt's environment suddenly so profitable shows the reasoning graders reward."
+          "label": "AP Thinking, Continuity and Change",
+          "html": "The College Board asks you to explain how <strong>various environmental factors</strong> shaped the global economy. An environmental factor is something about a place's land, water or climate: a river, a rainless coast, a forest, a grassland, a kind of rock. For each export, name the factor and say what it made possible."
         }
       },
       {
-        "label": "Causation, KC-5.1.II.A",
-        "heading": "Digging In: Extraction, Coercion, and the Colonial Grid",
+        "label": "Hungry Factories, Hungry Cities",
+        "heading": "Two Kinds of Demand",
         "paragraphs": [
-          "If cotton and palm oil show export agriculture, the extractive economies show its harsher edge, and reveal how tightly environmental resources were bound to political power. <span class=\"kt\">Amazon rubber</span> is the classic case. Only the wild rubber trees of the Amazon and Congo basins could supply the latex that industry suddenly craved for tires, hoses, insulation, and belts. In Brazil, rubber wealth built a jungle metropolis at Manaus, complete with an opera house, while rubber tappers labored in debt bondage deep in the forest. The environment set the location; nothing but industrial demand explains why a rainforest sap became one of the most valuable substances on earth.",
-          "The same commodity turned monstrous in the <span class=\"kt\">Congo Free State</span>, which was not a colony at all but the personal property of Belgium's King Leopold II, who ran it for private profit. Here <span class=\"kt\">concession companies</span> imposed rubber quotas on entire villages and enforced them through a colonial militia that took hostages, burned villages, and mutilated or killed those who fell short; the severed hand became the notorious emblem of the system. Reformers like the journalist E. D. Morel and the diplomat Roger Casement, whose 1904 report documented the atrocities, built an international protest movement, the Congo Reform Association, that eventually forced Leopold to surrender the territory to the Belgian state in 1908. Congo rubber is the sharpest illustration of how an export economy could <em>intensify coerced labor</em> and fuse an environmental resource directly to violent political control.",
-          "Mineral extraction followed the same grid. In Peru, the arid, rainless Chincha Islands off the coast were blanketed in centuries of nitrogen-rich seabird droppings, <span class=\"kt\">guano</span>, that European and American farms craved as fertilizer for their own exhausted soils. Peru financed its entire national government on guano exports for decades and imported tens of thousands of indentured Chinese laborers to dig the stinking cliffs under brutal conditions. In South Africa, the diamond strikes at Kimberley after 1867 drew fortune-seekers and, above all, Cecil Rhodes, whose <span class=\"kt\">De Beers</span> company bought up and consolidated the mines into a near-monopoly by 1888 and organized African migrant workers into closed, guarded compounds designed to control them and prevent diamond theft. Geology decided where the wealth lay; imperial companies and financiers decided who dug it, under what conditions, and who kept the returns.",
-          "Read together, these cases make the topic's core point about the environment. A resource's <em>climate and geology</em> determined which region could supply it, you cannot tap rubber without a rainforest, harvest guano without a rainless coast, or mine diamonds without the right volcanic rock. Environmental endowment is a genuine cause and belongs in any explanation. But the institutions layered on top, concession companies, colonial states, indentured labor and compound systems, determined how the resource was extracted, who did the extracting, and where the profit ultimately flowed. Environmental endowment opened the door; imperial and corporate power decided who walked through it and on whose backs. The most sophisticated analysis names both causes and shows how they worked together rather than treating geography as destiny."
+          "By the 1800s Britain's factories turned out cloth, soap, machines and rails, and every factory needed <span class=\"kt\">raw materials</span>, the unprocessed things a factory turns into products. Many of them could not be grown or dug in Britain: cotton to spin, oils to make soap and to grease machines, and later rubber.",
+          "At the same time, the people who worked in the factories lived in growing cities. By 1851 more than half the people of England and Wales lived in towns, and people in towns buy their food rather than grow it. So the industrial countries needed two things from the rest of the world: <strong>raw materials for factories and food for city workers.</strong>",
+          "Around the world, whole regions came to specialize in one or two of those things, grown or dug for sale abroad. Historians call that an <span class=\"kt\">export economy</span>. Where each one grew up depended on the land."
         ],
         "callout": {
-          "label": "AP Skill, Comparison",
-          "html": "The learning objective asks you to explain how <strong>environmental factors contributed to the development of the global economy</strong>. Strong answers hold two causes together: the environment made a resource possible, but political and economic institutions determined its impact. Compare Congo rubber and South African diamonds, different commodities and continents, the <em>same</em> pattern of coerced or controlled labor serving distant industry. Explaining that shared structure, not just listing two examples, is what demonstrates comparative reasoning."
+          "label": "AP Thinking, Continuity and Change",
+          "html": "<strong>The land alone did not make an export economy.</strong> A river or a mine had been there for centuries. What changed was that factories and cities far away suddenly wanted what it held. Keep both halves in every answer: what the land gave, and who wanted it."
         }
       },
       {
-        "label": "Continuity and Change, KC-5.1.II.A",
-        "heading": "Boom, Bust, and Dependence: The New Global Division of Labor",
+        "label": "What the Land Could Grow",
+        "heading": "Cotton on the Nile, Palm Oil in the Forest",
         "paragraphs": [
-          "Specialization brought real gains, and honest analysis has to acknowledge them. Export revenue built ports, railways, and telegraph lines; it created jobs, cities, and fortunes. Argentina is the showcase: the vast, fertile grasslands of the Pampas were perfect for cattle, but beef spoiled long before it could reach Europe. The invention of <span class=\"kt\">refrigerated shipping</span> in the 1870s and 1880s solved that problem, letting Argentine herds be slaughtered, frozen in packing plants, and sold fresh to Britain. Backed heavily by British investment, Argentine beef and grain exports financed one of the densest railway networks in the Southern Hemisphere, drew millions of European immigrants, and gave the country, for a time, one of the highest standards of living in the world. Technology and environment together turned open grassland into a global meat factory.",
-          "But specialization also created a dangerous fragility, because an economy built on one export lives and dies by that export's price. When commodity prices fell or a substitute appeared, the boom could vanish. Amazon rubber is the cautionary tale: after Henry Wickham smuggled rubber seeds to Britain's Kew Gardens in 1876, the seedlings were used to establish efficient plantations in British Malaya and Ceylon. By the 1910s those plantations undercut Amazon prices, the Brazilian boom collapsed, and Manaus's opera house sat in a decaying city. Environmental monopoly, it turned out, could be broken by transplanting the environment itself.",
-          "Dependence had political costs as well. Egypt borrowed heavily against future cotton revenue to build railways and the Suez Canal, and Isma'il Pasha eventually sold Egypt's canal shares to Britain in 1875 to service the debt. When cotton prices slumped after the American Civil War ended and Southern supply returned, revenues fell just as debts came due. European creditors imposed foreign control over Egyptian finances; a nationalist backlash, the Urabi revolt, followed; and Britain occupied the country militarily in 1882, beginning decades of rule. A resource meant to enrich Egypt instead became the lever by which Egypt lost its independence. This is <span class=\"kt\">economic dependence</span> in its sharpest form, specialization that leaves a society exposed to distant markets and, ultimately, subordinate to the industrial powers it supplies.",
-          "The cumulative result was a <span class=\"kt\">global division of labor</span>: a handful of industrialized regions in Western Europe and North America manufactured finished goods and set world prices, while much of Asia, Africa, and Latin America supplied the raw materials and food that fed those factories and cities. This was <span class=\"kt\">unequal exchange</span>, the resource-producing periphery sold cheap, volatile commodities and bought back expensive manufactures, so wealth, technology, and industrial capacity concentrated at one end of the exchange while risk and price instability piled up at the other. That structure did not vanish in 1900; its outlines shaped patterns of global inequality for the century that followed. The environment set the stage and supplied the raw materials, but the play that ran on it was written by industrial power."
+          "In <strong>Egypt</strong>, the Nile gave water and the sun gave heat. From the 1820s the ruler, Muhammad Ali, made farmers grow a new long-fibered cotton that British spinners prized, and had canals dug so the cotton fields got water in summer, when the Nile ran low. Cotton grown to supply factories is an <span class=\"kt\">industrial crop</span>. Then, from 1861 to 1865, the American Civil War cut off cotton from the United States South, where most of Britain's cotton had come from. British mills turned to Egypt, prices soared, and Egyptian farmers planted far more cotton. When the war ended, American cotton came back and prices fell.",
+          "In <strong>West Africa</strong>, oil palms grew wild in the forest belt near the coast. After Britain ended its own slave trade in 1807, British merchants bought <span class=\"kt\">palm oil</span> instead, to make soap and candles and to grease machines. Britain's imports rose from a few hundred tons a year in the 1790s to more than 30,000 tons a year by the 1850s. African producers gathered and pressed the palm fruit. African traders called <span class=\"kt\">brokers</span>, the middlemen who carried the oil down the rivers to the coast, controlled much of the trade and grew rich on it."
         ],
         "callout": {
-          "label": "AP Skill, Argumentation",
-          "html": "A top-scoring argument weighs benefit against cost. The CED's export economies genuinely delivered <strong>ports, railways, and revenue</strong>, Argentine beef built a railway boom, yet they also produced <em>economic dependence</em>, as when a cotton-debt crisis helped bring Britain into Egypt in 1882. Make a defensible claim that holds both together, then complicate it: rubber's collapse after 1876 shows how quickly an environmental advantage could evaporate. Naming a change and a continuity in the same argument is the complexity graders reward."
+          "label": "AP Thinking, Continuity and Change",
+          "html": "Not every export economy was run by Europeans on the ground. For decades the West African palm oil trade was run by Africans, from the forest to the coast. <strong>Ask who controlled each export, and do not assume the answer.</strong>"
+        }
+      },
+      {
+        "label": "What the Land Held",
+        "heading": "Rubber, Guano and Diamonds",
+        "paragraphs": [
+          "Some exports were not planted at all. They were taken from what was already there. <span class=\"kt\">Rubber</span> trees grew wild in the <strong>Amazon</strong> rainforest, scattered among other trees, so tappers walked long trails from tree to tree to collect the milky sap. In the <strong>Congo basin</strong>, rubber came from wild vines. Factories wanted rubber once it could be made tough and stretchy (Charles Goodyear's process, 1839), and far more of it once the air-filled tire arrived, for bicycles in 1888 and later for cars.",
+          "In the Congo, King Leopold II of Belgium ruled the land as his own state. From 1891 his state claimed the rubber of the forests. His agents and soldiers forced villages to bring in rubber, and punished those who brought too little with beatings, hostage-taking and killing. The value of Congo rubber exports rose from about £6,000 in 1886 to over £1,100,000 in 1900.",
+          "On the dry coast of <strong>Peru</strong> it almost never rains, and millions of seabirds nested on islands just offshore. For centuries their droppings, called <span class=\"kt\">guano</span>, piled up and dried. Guano is rich in nitrogen, which makes it a powerful <span class=\"kt\">fertilizer</span>, something spread on fields to make crops grow. From the 1840s Peru dug guano and sold it to farmers in Britain and the United States, whose worn-out fields fed growing cities, and Peru's government took about two-thirds of the profits. Chile's rainless coast held guano and nitrates too.",
+          "In <strong>South Africa</strong>, diamonds lay in pipes of old volcanic rock. After a diamond was found near the Orange River in 1867, miners rushed to <strong>Kimberley</strong> in 1871 and dug an enormous pit, the \"Big Hole.\" By 1888 one company, Cecil Rhodes's <strong>De Beers</strong>, controlled the Kimberley mines, and from 1885 the mining companies housed their African workers in fenced, guarded compounds."
+        ],
+        "callout": {
+          "label": "AP Thinking, Sourcing and Situation",
+          "html": "In December 1850 President Millard Fillmore told Congress: \"Peruvian guano has become so desirable an article to the agricultural interest of the United States that it is the duty of the Government to employ all the means properly in its power for the purpose of causing that article to be imported into the country at a reasonable price.\" <strong>Point of view:</strong> an American president speaking for American farmers. <strong>Audience:</strong> Congress, and through it Peru's government. <strong>Purpose:</strong> to make guano cheaper for Americans. <strong>Situation:</strong> Peru's government controlled the sale of its guano. Who said it, to whom and why tells you what it can show: how badly the farmers of an industrial country wanted what Peru's dry coast held."
+        }
+      },
+      {
+        "label": "Food for the Cities",
+        "heading": "Grass, Cattle and the Cold Ship",
+        "paragraphs": [
+          "The <span class=\"kt\">pampas</span> of Argentina and Uruguay are flat grasslands where cattle could graze all year. At first the cattle were worth their hides and salted beef, much of it shipped to feed enslaved workers in Brazil and Cuba.",
+          "Then new ways to move meat opened a bigger market. In the 1860s, at Fray Bentos in Uruguay, a company boiled beef down into meat extract for European kitchens. From 1877, ships with freezing machines carried frozen meat across the Atlantic. From the 1880s, freezing plants in Buenos Aires province sent frozen mutton and beef to Britain's cities on these <span class=\"kt\">refrigerated ships</span>. <strong>The grass was old; the cold ship was new.</strong>"
+        ],
+        "callout": {
+          "label": "AP Thinking, Continuity and Change",
+          "html": "Look inside one export for continuity and change. The pampas had fed cattle for centuries (<em>continuity</em>). What changed was where the meat could go and who ate it: freezing machines on ships let beef from Argentina reach a worker's table in London (<em>change</em>)."
+        }
+      },
+      {
+        "label": "Raw Goods Out, Finished Goods Back",
+        "heading": "An Old Pattern at a New Scale",
+        "paragraphs": [
+          "The money did not stay still. Exporters spent what they earned on <span class=\"kt\">finished goods</span>, the manufactured products of the industrial countries: cotton cloth, tools, guns, rails and locomotives. On the Niger Delta, European traders handed African brokers cloth, salt, cooking pots and guns on credit, and the brokers paid them back in palm oil.",
+          "This was an <strong>old pattern</strong>. Since the 1500s, silver and sugar had flowed from the Americas to Europe (Unit 4). What was <strong>new</strong> was what the goods were for (factories and city food, not mostly silver and luxuries), how much moved and how fast (steamships, railways, refrigeration), and the places drawn in, from rainforests to desert islands, many of them in countries that were not colonies, like Argentina and Peru.",
+          "And a place that sold one thing depended on it. The richest guano islands were dug out by the 1870s. In 1876 Henry Wickham carried about 70,000 rubber seeds from Brazil to London, and from them planters grew rubber in British colonies in Asia that, by the 1910s, ended the Amazon's rubber boom."
+        ],
+        "callout": {
+          "label": "AP Thinking, Continuity and Change",
+          "html": "A strong continuity-and-change claim names both halves: \"<strong>___ continued from earlier, but ___ changed, because ___.</strong>\" For example: raw goods still flowed to Europe, as in Unit 4, but now they fed factories and cities, because industrialization had created new demand."
+        }
+      },
+      {
+        "label": "Put It Together",
+        "heading": "The Land Picked the Export",
+        "paragraphs": [
+          "Now ask the three questions of every export. <strong>What did the land give?</strong> River water and sun (Egyptian cotton), the forest belt (palm oil), the rainforest (rubber), a rainless coast (guano), volcanic rock (diamonds), grassland all year (meat). <strong>Who wanted it, and why?</strong> Factories that needed raw materials, and cities that needed food. <strong>What came back?</strong> Finished goods.",
+          "<strong>The land decided what a place could sell. The factories and the cities decided how much the world wanted.</strong> Raw goods out, finished goods back was an old pattern; the scale, the speed and the purpose were new.",
+          "Selling raw goods and buying finished ones sounds like a fair trade. In Topic 6.5: who set the terms?"
+        ],
+        "callout": {
+          "label": "AP Thinking, Continuity and Change",
+          "html": "Use this shape for any export: \"<strong>Because ___ (the land) gave ___, and ___ wanted it for ___, ___ became an export economy that sold ___ and bought ___.</strong>\""
         }
       }
     ],
-    "takeaway": "Topic 6.4 is one argument in three moves. First, industrial demand turned local ecologies into global commodities: Nile-Delta cotton and Niger-Delta palm oil became export economies feeding distant factories. Second, extraction fused environment to power, Amazon and Congo rubber, Peruvian guano, and Kimberley diamonds show geology deciding where the wealth lay and empire deciding who dug it. Third, specialization bred dependence: Argentine beef boomed on refrigeration while Amazon rubber collapsed and Egyptian cotton debt invited British occupation, hardening a global division of labor built on unequal exchange. Environment opened the door; industrial power walked through it. That is Humans and the Environment from 1750 to 1900.",
+    "takeaway": "Between 1750 and 1900, factories that needed raw materials and cities that needed food turned regions around the world into export economies, each shaped by its environment: Egyptian cotton (the Nile and the sun), West African palm oil (the forest belt, run by African brokers), Amazon and Congo rubber (wild trees and vines, and forced labor in Leopold's Congo), Peruvian and Chilean guano (a rainless coast and seabirds), South African diamonds (volcanic rock), and meat from Argentina and Uruguay (grassland, and from 1877 the cold ship). The profits bought finished goods. Raw goods out, finished goods back was an old pattern; what the goods were for, how much moved, how fast, and where were new.",
     "questions": [
       {
-        "skill": "Evidence Usage",
-        "text": "Choose ONE export economy from the reading, Egyptian cotton, Amazon or Congo rubber, West African palm oil, Peruvian guano, Argentine meat, or South African diamonds, and describe the specific environmental conditions and industrial demand that created it. What does your example reveal about how environmental factors shaped the global economy?"
+        "skill": "Continuity and Change",
+        "text": "Choose TWO exports from the reading that came from different environments. For each, explain what the land, water or climate gave, and who wanted the export and why.",
+        "placeholder": "In ___, the land gave ___, so it sold ___ to ___, who wanted it because... In ___, ..."
       },
       {
-        "skill": "Causation",
-        "text": "Explain the causal chain that turned a region into an export economy after 1750. How did industrial demand, environmental endowment, and imperial or company control combine to determine both what a region produced and who kept the profits?"
+        "skill": "Continuity and Change",
+        "text": "Raw goods had flowed from the Americas to Europe since Unit 4. Explain one thing that continued between 1750 and 1900 and one thing that changed, using an export from the reading as your example.",
+        "placeholder": "What continued was ___. What changed was ___, for example..."
       },
       {
-        "skill": "Argumentation",
-        "text": "Make a defensible claim about whether export specialization helped or harmed the regions that supplied raw materials from 1750 to 1900. Then identify one piece of evidence, such as the collapse of the Amazon rubber boom or Britain's 1882 occupation of Egypt, that complicates or qualifies your argument."
+        "skill": "Sourcing and Situation",
+        "text": "President Fillmore told Congress in 1850 that it was the government's duty to get Peruvian guano \"at a reasonable price.\" Explain how his point of view and purpose shape what this source can show about the guano trade.",
+        "placeholder": "Fillmore spoke for ___ and wanted ___. So the source shows ___, but it might not show..."
       }
     ]
   },

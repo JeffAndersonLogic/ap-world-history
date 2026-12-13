@@ -894,21 +894,21 @@ Strong answer checklist: Choose two examples from different kinds of response. N
 
 ## 6.4 Global Economic Development
 
-**Where this sits.** Unit 6: Consequences of Industrialization, c. 1750 to c. 1900. Explain how environmental factors contributed to the development of the global economy from 1750 to 1900.
+**Where this sits.** Unit 6: Consequences of Industrialization, c. 1750 to c. 1900. Explain how various environmental factors contributed to the development of the global economy from 1750 to 1900.
 
 **College Board key concepts.**
 - Unit 6: Learning Objective D (Learning Objective): Explain how various environmental factors contributed to the development of the global economy from 1750 to 1900.
-- KC-5.1.II.A (Humans and the Environment): The need for raw materials for factories and increased food supplies for the growing population in urban centers led to the growth of export economies around the world that specialized in commercial extraction of natural resources and the production of food and industrial crops. The profits from these raw materials were used to purchase finished goods. Illustrative examples: Cotton production in Egypt, Rubber extraction in the Amazon and the Congo basin, The palm oil trade in West Africa, The guano industries in Peru and Chile, Meat from Argentina and Uruguay, Diamonds from Africa.
+- KC-5.1.II.A (Humans and the Environments): The need for raw materials for factories and increased food supplies for the growing population in urban centers led to the growth of export economies around the world that specialized in commercial extraction of natural resources and the production of food and industrial crops. The profits from these raw materials were used to purchase finished goods. Illustrative examples: Cotton production in Egypt, Rubber extraction in the Amazon and the Congo basin, The palm oil trade in West Africa, The guano industries in Peru and Chile, Meat from Argentina and Uruguay, Diamonds from Africa.
 
-**Expected evidence terms.** Cotton production in Egypt, Rubber extraction in the Amazon and Congo, Palm oil in West Africa, Guano, meat, and diamond export economies.
+**Expected evidence terms.** raw materials, factories, factory, food, cities, city, towns, 1851, export economy, export, cotton, Egypt, Nile, Muhammad Ali, canals, Civil War, 1861, palm oil, West Africa, Niger, Oil Rivers, forest, oil palms, soap, candles, brokers, 1807, rubber, Amazon, Congo, Leopold, vines, wild, Goodyear, tire, tires, 1888, guano, Peru, Chile, seabirds, rain, fertilizer, nitrogen, diamonds, Kimberley, De Beers, volcanic, 1871, meat, beef, Argentina, Uruguay, pampas, grassland, grass, cattle, refrigerated, frozen, 1877, Fray Bentos, finished goods, cloth, tools, rails, profits, environment, environmental, land, water, climate, rainless, river, rainforest, continued, continuity, changed, change, still, new, old pattern, Unit 4, silver, sugar, scale, steamships, railways, because, so, decided.
 
-**AP skill focus.** Comparison and causation practice.
+**AP skill focus.** Sourcing and Situation practice.
 
-**Checkpoint 1 prompt.** Explain how Cotton production in Egypt and Rubber extraction in the Amazon and Congo illustrate the learning objective.
-Strong answer checklist: Answer the objective Use specific evidence Explain the relationship
+**Checkpoint 1 prompt.** Answer in four steps. (1) Name the TWO kinds of demand from the industrial countries, and explain why each grew. (2) Describe ONE crop grown for factories (cotton or palm oil): where, about when, and what the land, water or climate gave it. (3) Describe ONE resource taken from what was already in the land (rubber, guano or diamonds): where, about when, and what the land gave it. (4) Describe ONE food export for cities (meat from Argentina and Uruguay): what the land gave and what new way of shipping opened a bigger market. Finish with one sentence on what exporters bought with their profits.
+Strong answer checklist: Name both kinds of demand and why each grew. Describe one crop and what the land gave it. Describe one resource taken from the land and what the land gave it. Describe meat from the pampas, and what the profits bought.
 
-**Checkpoint 2 prompt.** Develop an argument in response to: Explain how environmental factors contributed to the development of the global economy from 1750 to 1900.
-Strong answer checklist: Defensible thesis Two explained examples Meaningful qualification
+**Checkpoint 2 prompt.** Explain how various environmental factors contributed to the development of the global economy from 1750 to 1900. (1) Choose TWO export economies from different environments. (2) For each, name the environmental factor (what the land, water or climate gave) and explain how it decided what that place could sell. (3) For each, explain who wanted the export and why. (4) Raw goods had flowed from the Americas to Europe since Unit 4. Name ONE thing that continued from that older pattern and ONE thing that changed between 1750 and 1900, and use one of your exports as an example.
+Strong answer checklist: Choose two exports from different environments. Name the environmental factor and how it decided what was sold. Explain who wanted each export and why. Name one continuity and one change from Unit 4's pattern of trade.
 
 ## 6.5 Economic Imperialism
 
