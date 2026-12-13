@@ -3,32 +3,21 @@
 /**
  * Topic 6.4, Global Economic Development: the deep reading.
  *
- * Why this exists. The learning objective is environmental factors in the global
- * economy, and the success criteria name Egyptian cotton, Amazon and Congo
- * rubber and West African palm oil. Taught as a survey this becomes a list of
- * commodities, which teaches nothing, because the interesting fact is not that
- * a place grew cotton but that growing cotton for export changed what the place
- * was: its labor system, its tax base, its debts and eventually its sovereignty.
+ * Revised in the 2026-12-13 build to follow the CED (scripts/lib/ced-source/
+ * unit-6.js, p. 119) and docs/TOPIC-6-4-STORY-DRAFT.md. The chapter it
+ * replaced argued a thesis of its own ("who owned the land"), gave a whole
+ * section to Egypt's debt, the debt commission and the 1882 occupation (all
+ * Topic 6.5's), reached past 1900 for the Putumayo, said one variable
+ * "explains everything", and left out the learning objective's actual
+ * question: how environmental factors shaped the global economy.
  *
- * So the chapter runs one variable through five sections: WHO OWNED THE LAND AND
- * THE CROP. That single question sorts the cases better than geography does.
- * Where households owned the trees, as in the palm-oil delta, the gains stayed
- * local until Europeans took the land itself. Where the resource was wild and
- * unownable, as with Amazon and Congo rubber, the only way to raise output was
- * coercion. Where a state owned the deposit, as with Peruvian guano, the export
- * financed borrowing rather than development and ended in default and war.
- *
- * Three things carried deliberately:
- *
- *   1. Egypt is the cleanest causal chain in Unit 6: one crop, a boom, a debt,
- *      a foreign debt commission, and an occupation. A student who can write
- *      that chain can write causation for the whole unit.
- *   2. Wild rubber could not be intensified by investment, only by more labor
- *      days, which is why the Congo and the Putumayo converged on the same
- *      methods with nothing else in common. The mechanism is in the botany.
- *   3. Growth is not development. Export economies grew, sometimes fast, while
- *      acquiring a structure that made the next shock worse. That distinction is
- *      the chapter's spine and the thing worth memorizing.
+ * The frame is the story's three questions for every export economy: what
+ * did the land give, who wanted it and why, and what came back. The reasoning
+ * move is the CED's, Continuity and Change, so the chapter ends on what was
+ * old and what was new. Its strongest material (why wild rubber pushed toward
+ * force, the palm oil brokers, the boom that ended in a seed) is kept and
+ * corrected. Every date, number and quotation is a row in
+ * docs/TOPIC-6-4-CLAIM-LEDGER.md.
  */
 
 module.exports = {
@@ -37,118 +26,114 @@ module.exports = {
   sourceFile: 'deep-reading-topic-6-4-global-economic-development.html',
   lessonFile: 'lesson-6-4-global-economic-development.html',
 
-  docTitle: 'BeHistorical | Deep Reading | Topic 6.4: One Crop, and What It Costs',
+  docTitle: 'BeHistorical | Deep Reading | Topic 6.4: What the Land Could Give',
   eyebrow: 'Topic 6.4 &nbsp;·&nbsp; Deep Reading &nbsp;·&nbsp; AP World History: Modern',
-  titleHtml: 'One Crop, and What It <em>Costs</em>',
-  deck: `Industrial factories in Europe and North America needed things that do not grow there: cotton, rubber, palm oil, nitrates, sugar, tin, jute. Between about <span class="num">1820</span> and <span class="num">1900</span> whole regions were rebuilt to supply them, and the rebuilding reached much further than the fields. It changed who owned land, who worked and under what compulsion, what a government could tax, what it could borrow, and in two of the cases here, who governed. This chapter follows one question through five sections: who owned the land and the crop.`,
-  meta: ['Five sections', 'The model, Egypt, rubber, palm oil, and four ownership structures', 'Read alongside the First & 10'],
-  footerNote: 'Topic 6.4 &nbsp;·&nbsp; One Crop, and What It Costs &nbsp;·&nbsp; Companion to the First &amp; 10',
+  titleHtml: 'What the Land Could <em>Give</em>',
+  deck: `Factories in Britain needed things Britain could not grow or dig, and its growing cities needed more food than its farms could raise. Between <span class="num">1750</span> and <span class="num">1900</span> whole regions of the world came to specialize in supplying them. Which region supplied what was decided by its land, its water and its climate. How much the world wanted was decided by the factories and the cities. This chapter follows six of those export economies with three questions: what did the land give, who wanted it and why, and what came back?`,
+  meta: ['Six sections', 'Two kinds of demand, six export economies, then old and new', 'Read alongside the First & 10'],
+  footerNote: 'Topic 6.4 &nbsp;·&nbsp; What the Land Could Give &nbsp;·&nbsp; Companion to the First &amp; 10',
 
   howTo: {
     heading: 'How to Use This',
-    intro: `Section 01 is the model and the other four are cases that test it. Read the model first even if you are revising a single case, because the exam question will ask you to explain an effect rather than to describe a commodity, and the model is where the explanations are.`,
+    intro: `Section 01 sets up the two kinds of demand, and every section after it asks the same three questions of a different place. The College Board asks how <b>environmental factors</b> contributed to the global economy, so each section names what the land, water or climate gave. Section 06 asks what was old and what was new, which is the reasoning this topic is built on.`,
     steps: [
-      `<b>01 The model:</b> what an export economy is, and why growth and development are different measurements.`,
-      `<b>02 Egypt:</b> cotton to boom to debt to occupation, the clearest causal chain in the unit.`,
-      `<b>03 Rubber:</b> why a wild crop produces a coercive labor system, and why the boom ended in a greenhouse.`,
-      `<b>04 Palm oil:</b> the case where African households owned the trees, and what changed when that ended.`,
-      `<b>05 Guano, beef, diamonds:</b> four ownership structures, four different countries afterward.`,
-      `<b>Then the closing section</b>, which turns all of it into comparison sentences you can write.`
+      `<b>01 Two kinds of demand:</b> factories that needed raw materials, and cities that needed food.`,
+      `<b>02 What the land could grow:</b> cotton on the Nile, and the palm oil brokers of West Africa.`,
+      `<b>03 Rubber:</b> a resource nobody planted, and why that pushed toward force.`,
+      `<b>04 A rainless coast and volcanic rock:</b> guano in Peru and diamonds in South Africa.`,
+      `<b>05 Food for the cities:</b> the pampas, and the ship that kept meat cold.`,
+      `<b>06 Old and new:</b> an old pattern at a new scale, and why booms ended.`,
+      `<b>Then the closing section</b>, which turns all of it into sentences you can write.`
     ]
   },
 
   empires: [
     // ── 01 ────────────────────────────────────────────────────────────────────
     {
-      id: 'model',
+      id: 'demand',
       num: '01',
       accent: 'gold',
-      name: 'Growth Is Not Development, and the Difference Is Structural',
-      navLabel: 'The model',
-      dates: 'c. 1820 to 1900 &nbsp;·&nbsp; What specialization does to a place',
-      thesis: `An <span class="kt">export economy</span> is not simply an economy that exports. It is one reorganized around a single commodity for a distant market, and the reorganization has four consequences that arrive whether or not the commodity is profitable: price exposure, a missing supply chain, infrastructure built in the wrong shape, and a state whose revenue rises and falls with a price it does not set.`,
+      name: 'Hungry Factories, Hungry Cities',
+      navLabel: 'Two kinds of demand',
+      dates: '1750 to 1900 &nbsp;·&nbsp; The frame for everything that follows',
+      thesis: `The College Board's Key Concept names two kinds of demand. Factories needed <span class="kt">raw materials</span>, and the growing cities needed food. Together they led to the growth of <span class="kt">export economies</span>: regions that specialized in taking natural resources from the land, or in growing food and industrial crops, for sale abroad.`,
       parts: [
         {
-          heading: 'Four consequences, each with its mechanism',
+          heading: 'Two kinds of demand',
           blocks: [
-            { p: `<b>1. Price volatility, transmitted straight into wages and taxes.</b> Commodity prices swing far more violently than manufactured-goods prices, because supply cannot respond quickly, a tree planted this year bears in seven, and demand is set by industrial cycles on the other side of the world. A country that grows five crops absorbs a bad year in one of them. A country that grows one has no absorption at all, so a price fall becomes a fiscal crisis and then a political one.` },
-            { p: `<b>2. Missing linkages.</b> Economists distinguish backward linkages, the industries that grow up to supply an activity, from forward linkages, the industries that process its output. Raw cotton shipped to Lancashire generates the spinning, weaving, dyeing, machine-building and chemical industries there, and generates a gin, a bale press and a railway siding at home. The value added in the manufacturing stages is exactly where wages, skills and further industries come from, and the structure of an export economy places all of it somewhere else. This is why a place can export more every year for fifty years and end the period with the same range of jobs it started with.` },
-            { p: `<b>3. Infrastructure with a shape.</b> Railways in export economies typically ran from a producing region to a port and did not connect producing regions to each other. That geometry is not a failure of planning; it is the plan, since the purpose was to move a commodity out. But it means the railway does not create an internal market, and an internal market is what turns transport into development. Look at a rail map of Argentina, of British West Africa or of India in <span class="num">1900</span> and the shape tells you what the network was for.` },
-            { p: `<b>4. Terms of trade, and the ratchet on the state.</b> Export earnings became the basis for government borrowing on the London and Paris markets, because a lender lends against a revenue stream. When the price is high the state borrows against it; when the price falls the debt does not fall with it. Section 02 is what that does.` }
+            { p: `<b>Factories.</b> Britain's mills spun cotton, but no cotton grew in Britain. Soap and candle makers needed oils, and machines needed grease. After <span class="num">1839</span>, when Charles Goodyear found a way to make rubber tough and stretchy, factories wanted rubber too. None of these could be grown or dug in Britain in the amounts the factories wanted.` },
+            { p: `<b>Cities.</b> The census of <span class="num">1851</span> found that more than half the people of England and Wales lived in towns. Townspeople buy their food rather than grow it, so the cities needed more food, and the farms that fed them needed fertilizer to grow more.` },
+            { p: `<b>Export economies.</b> Around the world, whole regions came to specialize in one or two of these goods, grown or dug for sale abroad. The Key Concept sorts them into three kinds: natural resources taken from the land (rubber, guano, diamonds), industrial crops (cotton, palm oil), and food (meat). Its last sentence says what happened to the money: <b>the profits from these raw materials were used to purchase finished goods.</b>` }
           ]
         },
         {
-          heading: 'The environmental half, which the objective is actually asking about',
+          heading: 'Three questions for every place',
           blocks: [
-            { p: `The learning objective names environmental factors, and it is worth being exact about what that means here, because it is not scenery. Three environmental facts do the causal work in this chapter.` },
-            { p: `<b>Where a crop will grow.</b> Long-staple cotton wants heat and a controlled water supply, which is why Egypt and not Anatolia. Hevea rubber is native to the Amazon basin and grew nowhere else in commercial quantity until <span class="num">1876</span>. Oil palms are native to West Africa. The map of nineteenth-century export economies is in large part a map of biological accident, and that accident determined which societies were pulled into the industrial world as suppliers.` },
-            { p: `<b>Whether it can be cultivated or must be gathered.</b> This is the sharpest environmental variable in the chapter, and section 03 is built on it. A crop that can be planted in rows can be intensified by investment: irrigate it, fertilize it, put a rail line through it, raise the yield per worker. A resource that grows wild and scattered can be intensified only by putting more people into the forest for more days, which means the labor system, not the technology, becomes the only lever there is.` },
-            { p: `<b>What the extraction does to the ground.</b> Soil exhaustion under monoculture, salinization under perennial irrigation, deforestation, the collapse of a fishery or a bird colony that had been harvested faster than it reproduced. These arrive late, after the boom has already reorganized the society, which is why they so often coincide with the price fall rather than offsetting it.` },
+            { p: `<b>What did the land give?</b> This is the learning objective's environmental factor: water and sun, a forest, a rainless coast, volcanic rock, grassland. It decided what a place <em>could</em> sell.` },
+            { p: `<b>Who wanted it, and why?</b> This is the Key Concept's demand. It decided how much the world wanted, and it could rise or fall for reasons a long way from the place itself.` },
+            { p: `<b>What came back?</b> This is the Key Concept's last sentence: finished goods, such as cloth, tools, guns and rails, bought with the profits.` },
             { note: {
               kind: 'misconception',
               label: 'Common mistake to avoid',
-              html: `Do not write that export economies made these regions poor, full stop, or that they produced no growth. Both are too crude and a good answer avoids them from opposite directions. Egyptian cotton, Argentine beef and South African gold generated enormous revenues, real cities, railways, ports and, in some places, genuine rises in income. The defensible claim is about <b>structure rather than quantity</b>: these economies grew while acquiring a shape, one crop, no processing industries, transport pointed at a port, and government finance resting on a price set abroad, that made them acutely vulnerable to a shock they could not control and left the value-adding stages permanently elsewhere. Write "growth without development" and then explain what the structure lacked, and you have an argument rather than a verdict.`
+              html: `Do not write that the land alone made a place an exporter. The Nile had watered Egypt and the pampas had fed cattle for centuries before either became an export economy of this kind. Land, water and climate decided <b>what</b> a place could sell; demand from factories and cities far away decided <b>whether, and how much</b>, the world would buy. A strong answer names both.`
             } }
           ]
         }
       ],
       useThis: {
-        tool: `Specialization without linkages. <em>The mechanism is that shipping a raw commodity out places every value-adding stage, processing, machine-building, chemicals, finance, in the importing country, so an export region can raise its output for decades and still have the same narrow range of jobs and skills at the end, because the industries that would have grown around the crop grew around the mill instead.</em>`,
-        limit: `It is not a universal law. Regions that captured processing, or that had a state able to tax the export and invest the proceeds elsewhere, did better, which is a large part of what separates Argentina from Peru and Japan from almost everyone.`,
-        comparison: `Against the <em>Atlantic sugar economy</em> of Topic 4.5: the same structure two centuries earlier, one crop, coerced labor, refining and profit located in the metropole, and the continuity is the point. What is new after 1850 is scale, the speed of the transport, and the fact that the market is industrial demand rather than luxury consumption.`
+        tool: `Environment plus demand. <em>The land, water or climate of a place decided what it could sell, and the needs of factories and growing cities far away decided how much of it the world wanted, so an export economy grew where the two met.</em>`,
+        limit: `It does not say who ran the trade or who kept the profits. Those differed from place to place, as the next sections show: African brokers on the Niger Delta, Peru's government on the guano islands, a king's state in the Congo, a company at Kimberley.`,
+        comparison: `Against the <em>Atlantic economy</em> of Unit 4: raw goods flowed from the Americas to Europe then too. What changed after 1750 was what the goods were for, as Section 06 shows.`
       },
       terms: [
-        ['Export economy', 'An economy reorganized around one commodity for a distant market, with the effects following from the structure rather than the price.'],
-        ['Linkages', 'The supplying and processing industries an activity generates, which in an export economy grow in the importing country instead.'],
-        ['Terms of trade', 'The ratio of export prices to import prices, which decides how much a fixed quantity of a crop can buy.'],
-        ['Monoculture', 'Dependence on a single crop, which removes any capacity to absorb a bad year and exhausts the soil that grows it.'],
-        ['Growth without development', 'Rising output alongside an unchanged range of jobs, skills and industries, the characteristic outcome of this structure.']
+        ['Raw materials', 'Goods taken from the land or grown, before a factory turns them into something else.'],
+        ['Export economy', 'A region that specialized in one or two goods, grown or dug for sale abroad.'],
+        ['Industrial crop', 'A crop grown for factories rather than to eat, such as cotton or palm oil.'],
+        ['Finished goods', 'Things a factory has made, such as cloth, tools, guns and rails.']
       ]
     },
 
     // ── 02 ────────────────────────────────────────────────────────────────────
     {
-      id: 'egypt',
+      id: 'grow',
       num: '02',
       accent: 'iron',
-      name: 'From a Cotton Boom to a British Occupation in Twenty Years',
-      navLabel: 'Egypt',
-      dates: '1820 to 1882 &nbsp;·&nbsp; Muhammad Ali, the Civil War boom, the Caisse, Tel el-Kebir',
-      thesis: `Egypt is the chapter's clearest causal chain because every link is dated and none of it requires an argument about intentions. A state built an export crop, a foreign war quadrupled its price, the state borrowed against the boom, the price fell, the debt did not, foreign creditors took control of the budget, an army officers' movement objected, and Britain invaded to protect the debt.`,
+      name: 'What the Land Could Grow: Cotton and Palm Oil',
+      navLabel: 'Cotton and palm oil',
+      dates: '1807 to 1890s &nbsp;·&nbsp; The Nile, the forest belt, the Oil Rivers',
+      thesis: `Two industrial crops, two environments, and two different answers to who ran the trade. Egypt's cotton grew because of the Nile's water and a long hot season, and a ruler made farmers grow it. West Africa's palm oil came from palms of the coastal forest, and for decades African brokers ran the trade from the forest to the coast.`,
       parts: [
         {
-          heading: 'Building the crop, then the boom that looked like a windfall',
+          heading: 'Egypt: water, sun, and a war on another continent',
           blocks: [
-            { p: `Muhammad Ali, governor of Egypt from <span class="num">1805</span>, ran one of the most ambitious state-building programs of the century: a conscript army, factories, schools, and above all the introduction from the <span class="num">1820</span>s of long-staple <b>Jumel cotton</b>, which was of high enough quality to command a premium in Europe. Cultivation required perennial irrigation, which required barrages and canals, which were dug by conscripted <b>corvée</b> labor on a large scale. The state monopolized the crop, buying from cultivators at a fixed price and selling on the world market, which financed the whole program.` },
-            { p: `Then the accident. The <b>American Civil War</b> from <span class="num">1861</span> cut off the South's cotton exports and Lancashire's mills faced a famine of raw material. Egyptian cotton prices rose several times over in a few years. Land was converted to cotton wholesale, fortunes were made, and the Khedive <b>Ismail</b>, who took power in <span class="num">1863</span>, treated the revenue as permanent.` },
-            { p: `He spent it, and borrowed against it, on a scale that is difficult to overstate: railways, telegraphs, sugar mills, harbors, schools, the rebuilding of Cairo on a Parisian plan, and Egypt's share of the <b>Suez Canal</b>, opened in <span class="num">1869</span> and dug in large part by conscripted Egyptian labor at a cost in lives that was never counted. The borrowing was on European markets at high rates through intermediaries who took heavy commissions, so the sums Egypt received were considerably smaller than the sums it owed. The public debt rose from a modest figure at Ismail's accession to roughly a hundred million pounds by the mid <span class="num">1870</span>s.` }
+            { p: `The Nile gave water to a desert country, and the sun gave a long hot growing season. From the <span class="num">1820</span>s Egypt's ruler, <b>Muhammad Ali</b>, had farmers grow a long-fibered cotton for export, sold through his government, and British spinners prized it for fine thread. Cotton is thirsty in summer, when the Nile runs low, so canals were dug to water the fields all year instead of only after the yearly flood.` },
+            { p: `Then demand jumped for a reason that had nothing to do with Egypt. Before <span class="num">1861</span> most of Britain's cotton came from the United States South. From <span class="num">1861</span> to <span class="num">1865</span> the American Civil War cut that supply off. British mills turned to Egypt, prices soared, and Egyptian farmers planted far more cotton. When the war ended, American cotton came back and prices fell.` },
+            { p: `That is the whole lesson of Egyptian cotton in one line: <b>the Nile made the cotton possible, and a war on another continent made it boom, for a while.</b> What Egypt's government did with the money, and how its borrowing led to British control, is Topic 6.5's story.` }
           ]
         },
         {
-          heading: 'The fall, the commission, and the invasion',
+          heading: 'West Africa: the forest belt and the brokers',
           blocks: [
-            { p: `The American war ended in <span class="num">1865</span> and southern cotton returned to the market. Prices collapsed. The revenue against which everything had been borrowed shrank, the debt service did not, and Egypt was insolvent. In <span class="num">1875</span> Ismail sold Egypt's Suez Canal shares to the British government, which acquired for a modest sum the largest single holding in the canal carrying its own route to India. In <span class="num">1876</span> Egypt defaulted.` },
-            { p: `What followed is the mechanism worth memorizing. The creditors' governments established the <b>Caisse de la Dette Publique</b>, a debt commission with authority over Egyptian revenues, and then a system of <b>dual control</b> under which a British and a French controller supervised the budget directly. Egyptian taxes were raised, spending on everything except debt service was cut, and Ismail, who resisted, was deposed in <span class="num">1879</span> at European insistence. Sovereignty had not been formally taken; it had been rendered inoperative, which is Topic 6.5's subject arriving by way of a ledger.` },
-            { p: `The reaction is the part most surveys omit and it is the most important. A movement gathered around Colonel <b>Ahmad Urabi</b>, drawing on Egyptian army officers blocked from promotion by a Turkish-Circassian elite, on landholders squeezed by taxation, and on wide popular anger at foreign control of the budget, under the slogan Egypt for the Egyptians. It won a constitutional government in <span class="num">1882</span>. Britain, with the canal and the debt both at stake, bombarded Alexandria, landed an army and destroyed Urabi's forces at <b>Tel el-Kebir</b> in September <span class="num">1882</span>. The occupation that was announced as temporary lasted, in one form or another, for seventy years.` },
+            { p: `Oil palms grew in the forest belt of West Africa near the coast. Palm oil, pressed from their fruit, made soap and candles in Britain and greased machines. After Britain ended its own slave trade in <span class="num">1807</span>, British merchants on the coast turned to palm oil, and the trade grew fast: from a few hundred tons a year in the <span class="num">1790</span>s to more than <span class="num">30,000</span> tons a year by the early <span class="num">1850</span>s. The rivers of the Niger Delta became known as the <b>Oil Rivers</b>.` },
+            { p: `African producers made the oil, and African <b>brokers</b>, the middlemen of the delta's trading states, carried it down the rivers to the European ships and controlled much of the trade. European traders gave brokers goods on credit, called "trust": cloth, salt, cooking pots and guns, to be paid back later in palm oil. Brokerage was where most of the trade's wealth and power were made, and Europeans had to deal with the brokers to get any oil at all.` },
             { note: {
               kind: 'howknow',
-              label: 'How we know: bondholders keep excellent records',
-              html: `This chain is unusually well documented, and for a specific reason: it runs through financial institutions that had to publish. We have the loan prospectuses issued in London and Paris, the price of Egyptian bonds quoted daily, the Caisse's own accounts, consular correspondence, and parliamentary papers debating the intervention. Debt is a written instrument, so its history survives in a way that, say, the history of a peasant household's water rights does not. The caution that comes with the source is the usual one about abundance: because the creditors' paperwork is the fullest record, it is easy to write this story as one about finance in which Egyptians appear only when they revolt. The Arabic press of the period, the Urabist petitions and the records of the rural courts are what correct that, and they show a politics of taxation and land that had been running for a decade before a European reader noticed it.`
+              label: 'How we know: a trader\'s friend wrote it down',
+              html: `Mary Kingsley, a British writer, traveled in West Africa in <span class="num">1893</span> and in <span class="num">1894</span> and <span class="num">1895</span>, trading along the way. In <i>Travels in West Africa</i> (<span class="num">1897</span>) she wrote that "The Oil Rivers ... subsist entirely on palm oil for it," and that if a blight struck the palms or a cheap substitute were found, their people "would starve." She was arguing that trade, more than missionaries or government, was good for West Africa, and her book drew criticism from missionary societies. So she had a reason to stress how much the delta depended on trade. That point of view is why she noticed the dependence, and it is also why she says little about what the trade cost the people who did the work.`
             } }
           ]
         }
       ],
       useThis: {
-        tool: `Debt as the route to occupation. <em>The mechanism is that a state borrowing against a commodity price it does not control finds, when the price falls, that the debt is unchanged and the revenue is not, so creditors&rsquo; governments take control of the budget to secure repayment, and any domestic movement objecting to that control becomes a threat to the debt, which supplies the pretext and the motive for military intervention.</em>`,
-        limit: `Britain also had a strategic motive that would have existed without a single bond, since Suez was the route to India, and historians continue to argue about the relative weight of the debt and the canal in the 1882 decision.`,
-        comparison: `Against <em>the Ottoman Empire</em>, which defaulted in 1875 and accepted the Ottoman Public Debt Administration in 1881: the same instrument, foreign control of revenues to service foreign debt, without an occupation, because the Ottoman state was too large and too strategically balanced for any one power to take. Setting the two together shows that debt control was the general mechanism and invasion was what happened when a single power could act alone.`
+        tool: `The environment chose the crop; distant demand set its price. <em>Egypt's cotton and West Africa's palm oil each grew where the land suited them, and each grew into an export economy because factories in Britain wanted it.</em>`,
+        limit: `It does not mean the people of these places had no say. Muhammad Ali's government decided what Egyptian farmers grew, and African brokers decided a great deal about how the palm oil trade ran.`,
+        comparison: `Against <em>Congo rubber</em> in Section 03: also a forest product, also wanted by British factories, but run by a European king's state that forced villages to gather it. The same kind of environment did not decide who ran the trade.`
       },
       terms: [
-        ['Jumel cotton', 'The long-staple variety introduced under Muhammad Ali from the 1820s, which required perennial irrigation and corvee labor.'],
-        ['Cotton famine', 'The 1861 to 1865 interruption of American supply that multiplied Egyptian prices and made the boom look permanent.'],
-        ['Caisse de la Dette', 'The 1876 foreign debt commission with authority over Egyptian revenues, followed by Anglo-French dual control.'],
-        ['Urabi movement', 'The officers\' and popular movement of 1879 to 1882 against foreign budgetary control, defeated at Tel el-Kebir.'],
-        ['Occupation of 1882', 'The British invasion that followed, announced as temporary and sustained in some form for about seventy years.']
+        ['Long-staple cotton', 'Cotton with long fibers, which spin into fine, strong thread.'],
+        ['Palm oil', 'Oil pressed from the fruit of the oil palm, used for soap, candles and machine grease.'],
+        ['Broker', 'A middleman who buys from producers and sells to traders, keeping part of the price.'],
+        ['Trust', 'Goods given to a broker on credit, to be paid back later in palm oil.']
       ]
     },
 
@@ -157,160 +142,194 @@ module.exports = {
       id: 'rubber',
       num: '03',
       accent: 'rust',
-      name: 'A Crop You Cannot Plant Produces a Labor System You Cannot Reform',
+      name: 'Rubber: A Resource Nobody Planted',
       navLabel: 'Rubber',
-      dates: '1879 to 1913 &nbsp;·&nbsp; The Amazon, the Congo, and seventy thousand seeds',
-      thesis: `Wild rubber is the chapter's purest environmental argument. Because <em>Hevea</em> grew scattered through the forest rather than in stands, output could not be raised by investing in the crop, only by compelling more people to walk further and tap longer, which is why two regimes with nothing else in common, a Belgian king's private state and a British-registered company in Peru, arrived at the same methods.`,
+      dates: '1839 to 1900 &nbsp;·&nbsp; The Amazon and the Congo basin',
+      thesis: `Rubber in this period was not planted. It was taken from trees and vines that grew wild in the rainforests of the Amazon and the Congo basin. You cannot plant more wild rubber when demand rises, so getting more meant sending people farther into the forest, and in the Congo, King Leopold II's state forced them to go.`,
       parts: [
         {
-          heading: 'Why the botany produced the violence',
+          heading: 'Why the demand grew',
           blocks: [
-            { p: `The industrial demand was new and enormous. Vulcanization had made rubber usable across a range of temperatures; then electrical insulation, then the bicycle boom of the <span class="num">1890</span>s, then the pneumatic automobile tire, each multiplied the market. Between about <span class="num">1880</span> and <span class="num">1910</span> rubber was among the most valuable commodities in the world.` },
-            { p: `Almost all of it came from wild trees and vines, and in the Amazon the reason was ecological rather than commercial. <em>Hevea brasiliensis</em> in its native range is attacked by a leaf blight that spreads readily when the trees are planted close together, so plantations in the Amazon failed, and the trees had to be tapped where they stood, widely dispersed, reached by long circuits on foot. In the Congo the rubber came from forest vines with the same practical consequence.` },
-            { p: `Now the mechanism. If you cannot raise yield per worker by planting, irrigating or mechanizing, then the only variable left is worker-days, and the only ways to get more worker-days out of a population that does not want to supply them are debt and force. Both regions used both.` },
-            { p: `In the Amazon the instrument was <b>aviamento</b>, a chain of debt: a trader advanced tools, food and goods to a tapper at prices he set, against rubber valued at prices he also set, so the tapper began in debt and stayed there, legally bound to deliver to his creditor. In the Congo the instrument was the quota and the hostage, described in Topic 6.2. And in the <b>Putumayo</b>, on the Peru-Colombia frontier, the Peruvian Amazon Company, registered in London with British directors, ran a regime of enslavement, flogging, starvation and murder against the Huitoto, Bora and neighboring peoples that killed on a scale contemporaries estimated in the tens of thousands. It was investigated in <span class="num">1910</span> and <span class="num">1911</span> by the same Roger Casement who had reported on the Congo six years earlier, which is why the two atrocities are documented in a comparable idiom.` }
+            { p: `Raw rubber turned sticky in heat and stiff in cold. Charles Goodyear's process of <span class="num">1839</span>, heating rubber with sulfur, made it tough and stretchy, and factories began to use it widely. Then the air-filled tire arrived: John Boyd Dunlop's bicycle tire of <span class="num">1888</span>, and after it car tires. Each new use made the world want more.` }
           ]
         },
         {
-          heading: 'How the boom ended, in a greenhouse',
+          heading: 'Two rainforests, one problem',
           blocks: [
-            { p: `Manaus, a thousand miles up the Amazon, acquired electric light, a tramway and an opera house faced in imported European materials, all of it financed by rubber. Then the boom ended within about three years, and it ended for a reason no policy could have addressed.` },
-            { p: `In <span class="num">1876</span> the Englishman Henry Wickham collected around seventy thousand <em>Hevea</em> seeds in Brazil and delivered them to Kew Gardens in London. A small proportion germinated, and the seedlings went to Ceylon, Singapore and Malaya, where the leaf blight that made Amazonian plantations impossible did not exist. There the trees could be planted in rows, tapped on a short circuit by a resident workforce, and harvested at a fraction of the labor cost per pound.` },
-            { p: `Plantation rubber came into full production in the early <span class="num">1910</span>s, prices collapsed, and the Amazon boom was finished by about <span class="num">1913</span>. Manaus's opera house stood in a city that had lost its reason to exist at that size. The plantations that replaced it needed labor of their own, which was recruited by indenture from South India and China, which is Topic 6.6.` },
-            { p: `The generalizable lesson is worth stating in one line, because it applies to Peruvian guano, Chilean nitrate and every other extractive boom in this unit: <b>a boom resting on a monopoly of nature ends when the monopoly is broken</b>, and it can be broken by a seed, a synthesis or a new deposit, on a timescale far shorter than the one on which a society reorganized around it can reorganize back.` }
+            { p: `<b>The Amazon.</b> Rubber trees grew wild, scattered among other trees across the rainforest. Tappers walked long trails from tree to tree to collect the sap. More rubber meant more trails and more days of walking.` },
+            { p: `<b>The Congo basin.</b> Rubber came from wild vines in the forest. The Congo Free State was King Leopold II's own state, not yet a Belgian colony (that came in <span class="num">1908</span>). A secret decree of <span class="num">1891</span> claimed for the state the rubber and ivory of the "vacant lands." State agents and the companies working with them set quotas, and armed men in the villages beat people, took hostages and killed those who brought in too little.` },
+            { p: `The mechanism is in the plant. Collectors often cut the vines down to drain them, so the nearby supply ran out and they had to go farther each year. Mary Kingsley saw the same thing in West Africa: the collector "clears it off, and every year he has to go further and further afield for a load." A wild supply cannot be grown faster on demand. When a state wanted more rubber anyway, the only thing left to push harder was people.` },
+            { note: {
+              kind: 'howknow',
+              label: 'How we know: the numbers came from the state itself',
+              html: `The <i>Encyclopaedia Britannica</i> of <span class="num">1910</span> to <span class="num">1911</span> gives the value of Congo rubber exports as "only £6000" in <span class="num">1886</span>, risen to "£1,158,000" by <span class="num">1900</span>. Those figures come from the Congo state's own returns, so they show how fast the trade grew, as the state counted it. They do not count what it cost the people forced to gather it. For that, historians use other sources: reports from missionaries who lived in the Congo, and the British consul Roger Casement's report of <span class="num">1904</span>.`
+            } }
           ]
         }
       ],
       useThis: {
-        tool: `Coercion as the only available intensification. <em>The mechanism is that a resource growing wild and scattered cannot be made more productive per worker by planting, irrigating or mechanizing, so the sole way to raise output is more worker-days, which makes debt bondage and force the technology of the industry rather than an abuse within it, and explains why the Congo and the Putumayo converged on the same methods with no connection between them.</em>`,
-        limit: `Not every wild-harvest economy became a coercive one. Where gatherers had alternatives, land, other crops, somewhere to go, they could bargain, so the mechanism operates through the absence of exit rather than through the botany alone.`,
-        comparison: `Against <em>plantation rubber in Malaya</em> after 1910: identical species, identical demand, an entirely different labor regime of indentured and contracted workers on wages, because the trees were in rows and yield could be raised by investment. One controlled comparison, one variable changed, which is as close to an experiment as this unit offers.`
+        tool: `A wild resource cannot be grown on demand. <em>Because wild rubber could not be planted, a rise in demand could only be met by more people working farther into the forest, which is why the Congo state turned to force.</em>`,
+        limit: `Wild rubber did not force anyone by itself. Force came from a state that wanted more rubber and was willing to use soldiers to get it; where gatherers could refuse or move away, they could bargain.`,
+        comparison: `Against <em>palm oil</em> in Section 02: both forest products sold to British factories, but palm oil came from palms people already gathered and tended near their villages, and African brokers ran the trade, while Congo rubber was run by a foreign state that claimed the forest for itself.`
       },
       terms: [
-        ['Hevea brasiliensis', 'The Amazonian rubber tree, unplantable in its native range because of a leaf blight that spreads in dense stands.'],
-        ['Aviamento', 'The Amazonian advance-and-debt system that bound tappers to a trader who set both the price of goods and of rubber.'],
-        ['Putumayo', 'The Peruvian Amazon Company\'s regime against the Huitoto and Bora, investigated by Casement in 1910 and 1911.'],
-        ['Wickham\'s seeds', 'The 1876 collection taken to Kew, from which Southeast Asian plantations grew and the Amazon boom died.'],
-        ['Plantation rubber', 'Row-planted Hevea in Ceylon, Singapore and Malaya, which cut labor cost per pound and collapsed wild rubber prices by 1913.']
+        ['Rubber', 'A stretchy material made from the sap of certain trees and vines.'],
+        ['Vulcanization', 'Goodyear\'s process of heating rubber with sulfur so it stays tough and stretchy.'],
+        ['Congo Free State', 'King Leopold II\'s own state in the Congo basin, 1885 to 1908, before it became a Belgian colony.'],
+        ['Quota', 'A fixed amount people were ordered to bring in.']
       ]
     },
 
     // ── 04 ────────────────────────────────────────────────────────────────────
     {
-      id: 'palmoil',
+      id: 'held',
       num: '04',
       accent: 'oxide',
-      name: 'The Case Where the Producers Owned the Trees',
-      navLabel: 'Palm oil',
-      dates: '1807 to 1900 &nbsp;·&nbsp; The Niger Delta, legitimate commerce, and Jaja of Opobo',
-      thesis: `West African palm oil is the control case for the whole chapter, because for most of the nineteenth century the palms, the land and the trade were in African hands, and the outcome was correspondingly different: African merchant wealth, African-run states, and terms set by African middlemen. What changed after <span class="num">1880</span> was not the crop or the demand but who owned the ground, and everything else changed with it.`,
+      name: 'A Rainless Coast and Volcanic Rock',
+      navLabel: 'Guano and diamonds',
+      dates: '1840s to 1888 &nbsp;·&nbsp; The Chincha Islands and Kimberley',
+      thesis: `Some places sold what nature had piled up or buried long before anyone wanted it. Peru's rainless coast held centuries of dried seabird droppings, sold as fertilizer to the farms that fed industrial cities. South Africa's volcanic rock held diamonds, sold to the wealthy of Europe and America. In both, the environment decided where the treasure was, and someone else decided who dug it and who kept the money.`,
       parts: [
         {
-          heading: 'Legitimate commerce, and who captured it',
+          heading: 'Peru: a coast where it almost never rains',
           blocks: [
-            { p: `Britain abolished its slave trade in <span class="num">1807</span> and campaigned to suppress others', and the commerce advanced as the moral replacement was palm oil. Industrial Europe needed it badly: as a lubricant for machinery, as the raw material for soap in cities with new sanitary anxieties, and for candles. Oil palms are native to the West African forest belt, and the oil was produced by households, mostly by women's labor in the processing, on land held under existing tenures.` },
-            { p: `That ownership structure produced a distinctive outcome. Coastal city-states in the Niger Delta, Bonny, Calabar, Brass and later Opobo, made themselves the indispensable intermediaries between inland producers and European ships waiting offshore, and grew wealthy on the margin. <b>Jaja of Opobo</b> is the emblematic figure: born in the interior and sold as a boy into slavery in the delta, he rose through the canoe-house system to head a trading house, founded his own city at Opobo in <span class="num">1869</span>, controlled the oil coming down river, and traded directly with Liverpool merchants on his own terms, at one point shipping to Britain on his own account to cut out the resident firms.` },
-            { p: `So for roughly seventy years an industrial commodity of the first importance was supplied to Europe on terms substantially set in Africa, and the wealth it generated built African cities, African fleets and African political power. Any account of the nineteenth-century global economy that treats Africans only as laborers or victims has to explain Jaja, and cannot.` }
+            { p: `On Peru's coast it almost never rains. Millions of seabirds nested on offshore islands such as the <b>Chincha Islands</b>, and over centuries their droppings, <b>guano</b>, piled up and dried. Rain would have washed the nitrogen out; the climate kept it. Guano was a powerful <span class="kt">fertilizer</span>.` },
+            { p: `From the <span class="num">1840</span>s Peru dug guano and sold it to farmers in Britain and the United States, whose fields fed growing cities. That ties guano to the Key Concept's second kind of demand: food for the cities. Peru's government owned the guano and sold it through contracts with merchant houses, and historians estimate it took about two-thirds of the profits. Chile's dry coast held guano and nitrates too.` },
+            { p: `American farmers wanted it badly enough that a president said so. In his message to Congress of <span class="num">2</span> December <span class="num">1850</span>, President Millard Fillmore said that "Peruvian guano has become so desirable an article to the agricultural interest of the United States that it is the duty of the Government to employ all the means properly in its power for the purpose of causing that article to be imported into the country at a reasonable price." He was speaking for American farmers, and his purpose was a lower price, so his message shows how strong the demand was. It says nothing about why Peru set the price it did, or who did the digging.` }
           ]
         },
         {
-          heading: 'What happened when ownership changed',
+          heading: 'South Africa: diamonds in volcanic rock',
           blocks: [
-            { p: `From the <span class="num">1870</span>s two pressures converged. Palm-oil prices fell as competing vegetable oils entered the market, squeezing the middlemen's margin. And the technologies of Topic 6.2, the shallow-draft steamer above all, meant European firms could now go upriver themselves and buy from producers directly, which made the middleman's entire function look to them like an unnecessary cost.` },
-            { p: `The resolution was political. Jaja was invited to a meeting aboard a British warship in <span class="num">1887</span> under a guarantee of safe conduct, arrested, tried and deported, first to the Gold Coast and then to the West Indies; he died in <span class="num">1891</span> on his way home. The Royal Niger Company, chartered in <span class="num">1886</span>, used its charter to exclude African traders from the river, and the delta states were reduced by force over the following decade. Under colonial administration the palm-oil economy continued and its terms were rewritten: prices set by buying monopolies and later by marketing boards, taxes payable in cash, and eventually plantations, though in West Africa smallholder production remained more important than anywhere else in the tropical world.` },
-            { p: `The comparison that makes this section worth its space is with the Congo, described in Topic 6.2, at the same date and on the same continent. Both were forest-product export economies serving the same industrial demand. In one the producers owned the trees and the land and captured a share large enough to build cities. In the other a foreign state claimed the land, declared the forest's produce its own, and set quotas enforced by hostage-taking. The commodity did not determine the outcome. Ownership did, which is the thesis of this chapter stated as a controlled comparison.` },
+            { p: `At Kimberley the diamonds lay in pipes of old volcanic rock; geologists now call that rock kimberlite, after the town. After a diamond was found near the Orange River in <span class="num">1867</span>, miners rushed to Kimberley in <span class="num">1871</span> and dug an enormous open pit, the "Big Hole."` },
+            { p: `Mining companies bought up the small claims. From <span class="num">1885</span> they housed their African workers in closed, fenced and guarded compounds, to control the workers and to stop diamond theft. By <span class="num">1888</span> one company, Cecil Rhodes's De Beers, controlled the Kimberley mines. <b>Geology decided where the diamonds were. A company decided who dug them, how, and for how much.</b>` },
             { note: {
               kind: 'misconception',
               label: 'Common mistake to avoid',
-              html: `Do not describe the shift from the Atlantic slave trade to palm oil as a straightforward humanitarian improvement, and do not describe it as no change at all. Both readings lose the mechanism. The trade in people ended in the Atlantic and the commerce that replaced it was genuinely different in kind, and it also expanded slavery <b>within</b> West Africa, because producing and headloading oil to the coast was labor-intensive and the enslaved people who would previously have been exported were increasingly put to work locally instead. Meanwhile the same delta states and the same merchant houses ran both trades in succession, which is why the transition looks so seamless in the shipping records. The accurate sentence names both: the destination of coerced labor changed, the demand for it did not, and a moral victory in the Atlantic was paid for partly in the interior.`
+              html: `Do not lump every export into "factory demand." Diamonds were neither a factory input nor food: the buyers were the wealthy of Europe and America. Guano fed the farms that fed the cities. Being exact about <b>who wanted each export, and why</b>, is what turns a list of goods into an explanation.`
             } }
           ]
         }
       ],
       useThis: {
-        tool: `Who owns the land decides who keeps the gains. <em>The mechanism is that when producers own the trees and control the route to the buyer, the export price is negotiated and the margin stays in the region, building local capital and local political power, so an outsider who wants that margin has to change the ownership rather than the crop, which is precisely what the deportation of Jaja and the Royal Niger Company&rsquo;s charter accomplished.</em>`,
-        limit: `African control was never total and the delta states were themselves extractive toward the interior producers, running slave labor and monopoly pricing of their own, so this is a case about where the margin went rather than a case about a just economy.`,
-        comparison: `Against the <em>Congo Free State</em> in Topic 6.2: same continent, same decades, same category of forest product, opposite ownership structures, opposite outcomes. Nothing else in Unit 6 isolates the variable this cleanly, which is why this pairing is the one to reach for when a question asks you to explain variation.`
+        tool: `Climate and geology chose the place. <em>Guano could pile up only where it almost never rains, and diamonds lay only where volcanic pipes had brought them up, so the environment decided where these export economies could exist at all.</em>`,
+        limit: `The environment did not decide who profited. In Peru the government took most of the profits; at Kimberley a company owned the mines and controlled its workers.`,
+        comparison: `Against <em>Egyptian cotton</em> in Section 02: cotton could be planted again every year, but guano took centuries to pile up and could be dug out, which is why Section 06 asks what happened when a boom ended.`
       },
       terms: [
-        ['Legitimate commerce', 'The trade in goods rather than people promoted after abolition, of which palm oil was the principal West African example.'],
-        ['Palm oil', 'The industrial lubricant and soap material produced by West African households on land held under existing tenures.'],
-        ['Canoe house', 'The Niger Delta trading corporation through which men like Jaja rose, and which organized the coastal oil trade.'],
-        ['Jaja of Opobo', 'The delta ruler who traded directly with Liverpool, and was seized under safe conduct in 1887 and deported.'],
-        ['Royal Niger Company', 'The 1886 chartered firm that used its charter to exclude African traders from the river and end middleman control.']
+        ['Guano', 'Dried seabird droppings, rich in nitrogen, sold as fertilizer.'],
+        ['Fertilizer', 'Something added to soil to help crops grow.'],
+        ['Kimberlite', 'The volcanic rock in which the Kimberley diamonds were found.'],
+        ['Compound', 'A fenced, guarded place where mining companies housed their African workers.']
       ]
     },
 
     // ── 05 ────────────────────────────────────────────────────────────────────
     {
-      id: 'four',
+      id: 'meat',
       num: '05',
       accent: 'gold',
-      name: 'Four Structures, Four Countries Afterward',
-      navLabel: 'Four structures',
-      dates: '1840 to 1900 &nbsp;·&nbsp; Guano, nitrate, beef, and diamonds',
-      thesis: `Take four export booms of similar scale and ask, of each, who owned the resource and what the owner did with the money. The answers, a state that borrowed, a landed elite that invested at home, a mining cartel that built a labor regime, produce four different countries by <span class="num">1900</span>, which is the strongest available evidence that the commodity is not the cause.`,
+      name: 'Food for the Cities: The Pampas and the Cold Ship',
+      navLabel: 'Meat',
+      dates: '1780s to 1880s &nbsp;·&nbsp; Argentina and Uruguay',
+      thesis: `The pampas of Argentina and Uruguay are flat grasslands where cattle can graze all year. That had been true for centuries. What changed was how meat could travel: first boiled down into extract, then frozen on ships, until beef and mutton from the pampas reached the tables of Britain's cities.`,
       parts: [
         {
-          heading: 'Peru and Argentina',
+          heading: 'From hides to the cold ship',
           blocks: [
-            { p: `<b>Peru: a state monopoly that borrowed.</b> Guano, the accumulated droppings of seabirds on the rainless Chincha Islands, was the most effective fertilizer available to European and North American farmers, and from the <span class="num">1840</span>s to the <span class="num">1870</span>s it made the Peruvian state rich. The deposits were state property, so revenue went straight to the government, which sold through consignment contracts to foreign merchant houses and borrowed heavily in London against future sales. The digging was done substantially by Chinese indentured laborers, tens of thousands of whom were shipped to Peru from <span class="num">1849</span>, under conditions that produced formal protests from China. The deposits ran down, the revenue fell, Peru defaulted in <span class="num">1876</span>, and in <span class="num">1879</span> a war with Chile over the neighboring nitrate fields cost it the nitrate provinces as well. A state that owned the resource outright ended the boom with less than it started.` },
-            { p: `<b>Argentina: a landed elite that invested where it lived.</b> The pampas produced wool, then wheat, then, after the first successful shipments of refrigerated meat in the late <span class="num">1870</span>s, beef for Europe. Land was owned in very large holdings by a domestic elite, financed by British capital and served by British-built railways running to Buenos Aires. Because the owners lived in the country and spent there, the boom built a genuine metropolis, a wide internal market, mass European immigration and one of the highest per-capita incomes in the world by <span class="num">1900</span>. It was still a dependent structure, tied to one market and one set of commodities and financed from London, and the twentieth century collected on that. But the contrast with Peru is not about the quality of the commodity.` }
+            { p: `<b>At first.</b> The cattle were worth their hides, and their beef was salted and dried. Much of that salted beef was shipped to feed enslaved workers in Brazil and Cuba.` },
+            { p: `<b>Meat extract.</b> In the <span class="num">1860</span>s, at Fray Bentos in Uruguay, a company boiled beef down into meat extract, a thick paste that kept for months, and sold it in Europe.` },
+            { p: `<b>The refrigerated ship.</b> In <span class="num">1876</span> and <span class="num">1877</span> a French ship with freezing machines, <i>Le Frigorifique</i>, carried meat between Argentina and France, and from <span class="num">1877</span> ships carried frozen meat across the Atlantic. From the <span class="num">1880</span>s freezing plants near Buenos Aires sent frozen mutton and beef to Britain's cities.` }
           ]
         },
         {
-          heading: 'South Africa, and what a mineral rush builds',
+          heading: 'Continuity and change inside one export',
           blocks: [
-            { p: `Diamonds were found at Kimberley in the late <span class="num">1860</span>s and gold on the Witwatersrand in <span class="num">1886</span>, and both had a technical feature that decided the social outcome: the deposits went deep, and deep mining requires enormous capital, heavy machinery and a large, steady, cheap workforce. Individual diggers were bought out and consolidated, the diamond industry into De Beers by <span class="num">1888</span> and the gold industry into a small group of houses that formed a Chamber of Mines.` },
-            { p: `The labor system those firms built is the piece of this section that reaches furthest forward. Workers were recruited on contract from across southern Africa, housed in <b>closed compounds</b> they could not freely leave, paid at rates fixed by employer agreement rather than competition, and controlled outside the compound by <b>pass laws</b> requiring documents to move or seek work. Taxes payable only in cash pushed men off the land and into the recruiters' hands, which is the settler-colonial mechanism of Topic 6.2 in its economic form. The migrant labor system, the compound, the pass and the racially split wage structure were built by mining companies in these decades and became, in the twentieth century, the architecture of apartheid.` },
-            { p: `Set the four side by side and the pattern is unmistakable. Peru's state owned the resource and converted it into debt. Argentina's resident elite owned the land and converted it into a city. Leopold owned the Congo and converted it into a body count. Southern Africa's mining houses owned the shafts and converted them into a labor regime that outlived the boom by a century. Same era, same industrial demand, four ownership structures, four countries.` },
+            { p: `The grass stayed the same: that is the continuity, and it is the environmental factor. The cattle still went to distant markets: that continued too. What changed was who ate the meat (city workers in Britain, not enslaved workers in the Americas), what form it took, and how far and fast it could travel. The refrigerated ship turned a grassland into a food supplier for industrial cities.` },
             { note: {
-              kind: 'howknow',
-              label: 'How we know: trade statistics are good and unemployment statistics do not exist',
-              html: `The quantitative record for this chapter is lopsided in a way worth understanding before you use a number. Customs houses counted exports and imports meticulously, because both were taxed, so tonnages, values and destinations are excellent and comparable across countries. Company reports, bond prospectuses and shipping registers add to that. What almost nobody counted is what happened inside these societies: incomes, land tenure changes, wages outside the formal sector, health, and the work done by women in processing crops for export, which is unpaid and invisible in every ledger here. So the sources are strong on flows and weak on effects, which biases the whole field toward the story the exporters were telling. The corrective evidence is qualitative, court records over land, missionary and consular reporting, colonial inquiry commissions, oral testimony, and a good answer uses the trade figures for scale and something else for consequence.`
+              kind: 'misconception',
+              label: 'Common mistake to avoid',
+              html: `Do not write that the pampas became important only in the <span class="num">1870</span>s. Cattle from the pampas had been sold abroad, as hides and salted beef, long before. What the cold ship changed was the <b>market</b>: fresh-frozen meat could now reach the industrial cities of Britain.`
             } }
           ]
         }
       ],
       useThis: {
-        tool: `Ownership determines what a boom is converted into. <em>The mechanism is that the revenue from an export boom flows first to whoever owns the resource, and what they do with it is set by where they live and what they can buy, so a state owning a deposit borrows against it, a resident landed elite spends it into a domestic economy, and a mining cartel invests it in machinery and in a labor system designed to keep wages fixed.</em>`,
-        limit: `Ownership is the strongest variable in this chapter and it is not the only one. Peru also fought a losing war, Argentina had temperate land suited to European settlement and mass immigration, and South African deep-level mining required capital that no local structure could have supplied.`,
-        comparison: `Against <em>Japan</em> in Topics 6.2 and 6.5: Japan had almost no exportable natural resource and industrialized anyway, financing it substantially through silk exports and a land tax, which is a useful check on the whole framework. Resource wealth is neither necessary nor sufficient, and what the cases here vary is who captured it and what they could do with it.`
+        tool: `Old land, new technology, new market. <em>The grassland of the pampas had always fed cattle; refrigerated ships let its meat reach the growing cities of Britain, which turned Argentina and Uruguay into food suppliers for the industrial world.</em>`,
+        limit: `Technology alone did not do it. The cities had to want the meat, which is the Key Concept's food half, and Argentina and Uruguay were independent countries, not colonies.`,
+        comparison: `Against <em>guano</em> in Section 04: both fed industrial cities, guano by fertilizing the farms and meat by going straight to the table.`
       },
       terms: [
-        ['Guano', 'The seabird fertilizer of the Chincha Islands, state-owned and used as collateral for Peruvian borrowing until the deposits ran down.'],
-        ['Consignment contract', 'The arrangement selling a state-owned commodity through foreign merchant houses, which took the marketing margin.'],
-        ['Refrigerated shipping', 'The late 1870s technology that turned Argentine cattle into a European export and built a domestic metropolis.'],
-        ['Closed compound', 'The enclosed mine housing that let employers fix wages and control movement, the origin of the migrant labor system.'],
-        ['Pass laws', 'Documents required to move or seek work, which with cash taxes pushed men off the land into recruited mine labor.']
+        ['Pampas', 'The flat grasslands of Argentina and Uruguay.'],
+        ['Meat extract', 'Beef boiled down into a paste that kept for months.'],
+        ['Refrigerated ship', 'A ship with freezing machines that kept meat frozen across an ocean.']
+      ]
+    },
+
+    // ── 06 ────────────────────────────────────────────────────────────────────
+    {
+      id: 'oldnew',
+      num: '06',
+      accent: 'rust',
+      name: 'An Old Pattern at a New Scale',
+      navLabel: 'Old and new',
+      dates: '1750 to 1900 &nbsp;·&nbsp; What kept going, what changed, why booms ended',
+      thesis: `Raw goods flowing to Europe and finished goods flowing back was not new: silver and sugar had flowed from the Americas to Europe since the <span class="num">1500</span>s. What was new after <span class="num">1750</span> was what the goods were for, how much moved and how fast, and how many places were drawn in.`,
+      parts: [
+        {
+          heading: 'Kept going, and changed',
+          blocks: [
+            { p: `<b>Kept going.</b> Raw goods went out to the industrial world, and finished goods came back. The profits from cotton, palm oil, rubber, guano, diamonds and meat bought cloth, tools, guns, rails and locomotives from the industrial countries, as the Key Concept says.` },
+            { p: `<b>Changed: what for.</b> The goods now fed factories and the cities that worked in them.` },
+            { p: `<b>Changed: how much and how fast.</b> Steamships, railways and refrigerated ships moved far more, far faster.` },
+            { p: `<b>Changed: where.</b> Places from rainforests to desert islands were drawn in, and many of them, such as Argentina and Peru, were not colonies at all.` }
+          ]
+        },
+        {
+          heading: 'A place that sold one thing depended on it',
+          blocks: [
+            { p: `A place that sold mostly one thing rose and fell with it. Egypt's cotton prices fell when the American Civil War ended in <span class="num">1865</span>. Peru's best guano islands were dug out: exports fell from about <span class="num">575,000</span> tons in <span class="num">1869</span> to under <span class="num">350,000</span> in <span class="num">1873</span>. And in <span class="num">1876</span> Henry Wickham carried about <span class="num">70,000</span> rubber seeds from Brazil to London; from them, planters grew rubber trees in rows in British colonies in Asia, and by the <span class="num">1910</span>s that planted rubber had ended the Amazon's boom.` },
+            { p: `Selling raw goods and buying finished ones sounds like a fair trade. Topic 6.5 asks the next question: <b>who set the terms?</b>` }
+          ]
+        }
+      ],
+      useThis: {
+        tool: `An old pattern at a new scale. <em>Raw goods out and finished goods back continued from Unit 4, but industrial demand changed what the goods were for, how much moved and how fast, and which places were drawn in.</em>`,
+        limit: `"New scale" is not the same as "better for everyone." A place that sold one export depended on a price set far away, and on a supply that could run out or be copied.`,
+        comparison: `Against <em>Unit 4's</em> silver and sugar: the same direction of flow, but those goods mostly paid for trade and fed luxury tastes, while these fed machines and city workers.`
+      },
+      terms: [
+        ['Continuity', 'Something that kept going across a turning point.'],
+        ['Change', 'Something that was different after the turning point.'],
+        ['Boom', 'A time when a good sells fast and high, which can end when demand falls or the supply runs out.']
       ]
     }
   ],
 
   closing: {
     heading: 'Building an Answer That Scores',
-    navLabel: 'Building a comparison',
-    intro: `Each card is a full argument: the claim, the specific evidence, and the reason. The first is the causal chain to learn by structure, and the third is the controlled comparison to reach for whenever a question asks you to explain variation.`,
+    navLabel: 'Building an answer',
+    intro: `Each card is a full argument: the claim, the specific evidence, and the reason. The first answers the learning objective; the second is the continuity and change this topic is built on; the third and fourth are the comparison and the sourcing move.`,
     pairs: [
       {
         category: 'Causation',
-        title: 'Cotton to boom to debt to occupation, and every link is dated',
-        body: `Muhammad Ali introduced long-staple Jumel cotton from the 1820s and financed the state on a monopoly of it, dug the irrigation with corvee labor, and built an export crop. The American Civil War cut off southern supply from 1861 and multiplied Egyptian prices, and Khedive Ismail borrowed against the boom on European markets for railways, harbors, the rebuilding of Cairo and the Suez Canal, taking the debt to roughly a hundred million pounds. American cotton returned after 1865, prices collapsed, revenue fell and the debt did not; Ismail sold the canal shares to Britain in 1875 and defaulted in 1876. The Caisse de la Dette and Anglo-French dual control took over the budget, Ismail was deposed in 1879, and when the Urabi movement won a constitutional government in 1882 Britain invaded and won at Tel el-Kebir. Sovereignty was lost through a ledger before it was lost to an army.`
+        title: 'The land decided what; the demand decided how much',
+        body: `Environmental factors decided what places could sell to the industrial world. The Nile's water and a long hot season let Egypt grow long-fibered cotton for British mills from the 1820s. A coast where it almost never rains let seabird guano pile up and dry on Peru's islands, and from the 1840s farmers in Britain and the United States bought it as fertilizer. But the land alone did not make an export economy: demand did. When the American Civil War cut off Southern cotton from 1861 to 1865, British mills turned to Egypt and its farmers planted far more cotton, and when the war ended the price fell.`
       },
       {
-        category: 'Mechanism',
-        title: 'Wild rubber could only be intensified by force',
-        body: `Vulcanization, electrical insulation, the 1890s bicycle boom and the pneumatic tire made rubber one of the most valuable commodities on earth, and nearly all of it came from wild trees, because Hevea in its native Amazon range is attacked by a leaf blight that spreads in dense stands. A crop that cannot be planted, irrigated or mechanized can only yield more if more people spend more days walking to it, so the labor system became the technology: aviamento debt bondage in the Amazon, quotas and hostages in the Congo, and outright enslavement in the Putumayo, which Casement investigated in 1910 and 1911 having reported on the Congo in 1904. Then Wickham&rsquo;s seventy thousand seeds reached Kew in 1876, plantations rose in Ceylon, Singapore and Malaya where the blight did not exist, and the boom that had built an opera house in Manaus was over by about 1913.`
+        category: 'Continuity and Change',
+        title: 'Raw goods out, finished goods back, at a new scale',
+        body: `Raw goods had flowed to Europe since the 1500s, when silver and sugar came from the Americas, and that continued: after 1750 cotton, palm oil, rubber, guano, diamonds and meat went out, and the profits bought finished goods such as cloth, tools and rails. What changed was the purpose, the scale and the places. The goods now fed factories and growing cities; steamships, railways and refrigerated ships moved far more, far faster; and places from the Amazon to Peru's desert islands were drawn in, many of them, like Argentina and Peru, not colonies at all.`
       },
       {
         category: 'Comparison',
-        title: 'Palm oil and Congo rubber isolate the variable',
-        body: `Both were forest-product export economies on the same continent in the same decades serving the same industrial demand. In the Niger Delta the palms and the land were held under African tenure and the trade was controlled by African merchant houses, so a man like Jaja of Opobo could found a city in 1869 and ship to Liverpool on his own account, and the margin built African cities and African political power. In the Congo, Leopold&rsquo;s state claimed the land, declared the forest&rsquo;s produce its own, and set quotas enforced by the Force Publique. The commodity did not decide the outcome; ownership did. And the resolution in the delta was political rather than economic: Jaja was seized under safe conduct in 1887 and deported, and the Royal Niger Company&rsquo;s 1886 charter excluded African traders from the river.`
+        title: 'Two forest products, two ways of running the trade',
+        body: `Palm oil and Congo rubber both came from West and Central African forests and both went to British factories. On the Niger Delta, African producers made the oil and African brokers carried it to the coast and controlled much of the trade, so Europeans had to deal with them. In the Congo, King Leopold II's state claimed the forest's rubber by a secret decree of 1891 and forced villages to meet quotas. The kind of environment was similar; who ran the trade was not, which shows the environment decided what a place sold but not who controlled it.`
       },
       {
-        category: 'Structure',
-        title: 'Four owners, four countries by 1900',
-        body: `Peru&rsquo;s state owned the guano deposits, sold through foreign consignment houses, borrowed in London against future sales, dug with tens of thousands of Chinese indentured laborers, defaulted in 1876 and lost the nitrate provinces to Chile in the war that began in 1879. Argentina&rsquo;s resident landed elite owned the pampas, and refrigerated shipping from the late 1870s turned beef into a European export that built a metropolis, a domestic market and mass immigration. Southern Africa&rsquo;s deep diamond and gold deposits required capital that consolidated into De Beers by 1888 and the Chamber of Mines, which built closed compounds, employer-fixed wages, pass laws and cash taxes to force men off the land, the architecture apartheid later inherited. Same industrial demand, four ownership structures, four outcomes, which is why an answer about commodities explains nothing and an answer about ownership explains everything.`
+        category: 'Sourcing',
+        title: 'What Fillmore\'s message can and cannot show',
+        body: `In 1850 President Millard Fillmore told Congress that Peruvian guano had become "so desirable an article to the agricultural interest of the United States" that the government should get it "at a reasonable price." His point of view is a president speaking for American farmers, his audience is Congress and, through it, Peru's government, and his purpose is cheaper guano. That makes the message strong evidence of how much industrial countries wanted what Peru's dry coast held. The same purpose is why it says nothing about Peru's reasons for its price or about who dug the guano.`
       }
     ]
   }
