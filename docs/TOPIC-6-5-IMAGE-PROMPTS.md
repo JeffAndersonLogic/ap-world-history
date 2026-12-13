@@ -1,10 +1,12 @@
 # Topic 6.5 Image Prompts: AI Historical Reconstructions for the Deck
 
-**Written 2026-12-13** in the 6.5 build. No AI picture was made: there was no image key
-(`GEMINI_API_KEY`) in the build container, so per the build-topic skill (Phase 6) the prompts are saved
-here and the deck uses real objects only. A real object outranks an AI scene wherever one exists, and
-this deck has three: the Dock 1 photograph of the Buenos Aires port (about 1900), Edward Duncan's 1843
-print of the Nemesis at Anson's Bay, and Charles Trotin's 1869 Suez Canal medal.
+**Written 2026-12-13** in the 6.5 build, when there was no image key in the build container, so the
+deck first shipped to its working branch with real objects only: the Dock 1 photograph of the Buenos
+Aires port (about 1900), Edward Duncan's 1843 print of the Nemesis at Anson's Bay, and Charles
+Trotin's 1869 Suez Canal medal. **Later the same day Jeff asked for five photorealistic cinematic
+reconstructions**, so the five below were generated in Canva, checked at full size, and placed (see
+"Check results" at the end). The real objects stay where they were; a real object outranks an AI
+scene wherever one exists.
 
 Rules these pictures live under (`docs/PRESENTATION-AUTHORING.md`, "AI-generated images"): on a slide
 each carries exactly `Historical Reconstruction - AI Generated`; **never in the Evidence Lab** and never
@@ -27,6 +29,19 @@ cloth on wooden frames. Shared style line.
 **Check before use.** No modern lettering; chests are plain wooden boxes, not barrels or crates with
 company logos; no one smoking; punkah fans, not electric fans; no women in the hall unless clearly
 spectators.
+
+**Prompt as finally used (third version, 2026-12-13).** The first two failed their checks (see "Check
+results"), so the lot numbers and the fans came out of the prompt: "Absolutely no text, no letters, no
+numbers, no stencils, no signs, no writing anywhere in the picture. No ceiling fans, no fans of any
+kind, no light fixtures, no modern objects; the ceiling is plain dark wooden beams. The East India
+Company's opium auction in Calcutta in the 1830s: a large high-ceilinged colonial auction hall with
+tall wooden-shuttered windows and whitewashed walls; on the floor, neat low rows of small plain dark
+mango-wood chests, each about the size of a small suitcase, completely unmarked; one chest open
+showing round dark brown balls of opium wrapped in dried leaves; British officials in dark tailcoats
+and high collars at a raised wooden rostrum, one holding an auctioneer's gavel; a crowd of bidders,
+Indian merchants in white angarkhas and turbans, Parsi merchants in tall dark hats, and a few European
+traders in light coats, raising hands; clerks writing in ledgers at a long table; warm dusty afternoon
+light slanting through the shutters. No fire, no one smoking, no weapons."
 
 ## 2. Lighters in the river, Buenos Aires, about 1880 (slide 13, the port)
 
@@ -85,8 +100,8 @@ foreground; no readable writing.
 
 ## Where the five go, and the layout each slide needs
 
-Placing a picture means changing four slide layouts to ones that take a full-screen scene. The
-content stays the same:
+Placing a picture meant changing five slide layouts to ones that take a full-screen scene (done
+2026-12-13). The content stayed the same:
 
 | Picture | Slide | Layout change |
 |---|---|---|
@@ -96,15 +111,30 @@ content stays the same:
 | 3. Alexandria export house | 15, cotton | `split-matrix` to `cine-banner`, India and Egypt as left and right, same four rows |
 | 4. Opobo palm oil landing | 17, palmoil | `cause-chain` to `cine-chain`, same steps and links |
 
-The retelling slide (19, `cine-matrix`) can then carry four of them as row pictures: Humen for China,
-the lighters for Argentina, Alexandria for Egypt, Opobo for palm oil.
+The retelling slide (19, `cine-matrix`) carries four of them as row pictures: Humen for China, the
+lighters for Argentina, Alexandria for Egypt, Opobo for palm oil.
 
 ## What happened on 2026-12-13
 
-Canva's image generator made picture 1 (the Calcutta auction; Canva media `MAHdnqwa17Q`), then
-refused the rest: first a credit cooldown, then "the design generation quota was exceeded", so the
-picture could not even be placed on a page and exported at full size. The Hugging Face connector does
-not allow running image models, and Jeff declined adding a Gemini key. The deck is unchanged, with
-its three real objects. When Canva's allowance resets, run the five prompts in order, place each
-full-bleed on a 16:9 page, export a 1920x1080 JPG to `assets/images/topics/6-5/`, check each against
-its list at full size, then make the layout changes in the table above.
+Canva's image generator made the first Calcutta picture, then refused for a while (a credit
+cooldown, then "the design generation quota was exceeded"). The Hugging Face connector does not
+allow running image models, and Jeff declined adding a Gemini key. When Canva came back, each
+picture was generated, placed full-bleed on a 16:9 page of an existing Canva design (new designs
+were still refused), exported as a 1920x1080 JPG, checked at full size against its list, and only
+then copied to `assets/images/topics/6-5/`. Canva allows roughly one generation every two minutes.
+
+## Check results
+
+| # | Picture | File | Result |
+|---|---|---|---|
+| 5 | Humen, June 1839 (slide 9) | `humen-opium-destruction-1839.jpg` | Kept on first generation, checked at full size: no fire or smoke; stone-lined pits of brown water; laborers in pale and blue tunics and straw hats, queues visible, breaking open plain chests, dropping dark balls into the pits, raking the sludge and tipping baskets of white lime; a sluice running to the sea; three Qing officials in dark blue robes with square rank badges and red-tasseled summer hats under a thatched shelter; green hills and a stone fort across the water; no Western ships, no writing. Flaws kept and logged: the officials stand in a neat row like a guard; the fort is drawn larger and more European than the Humen forts. |
+| 2 | Buenos Aires lighters, about 1880 (slide 13, and the Argentina row of 19) | `buenos-aires-lighters-1880.jpg` | Kept on first generation, checked at full size: muddy brown water; high-wheeled two-wheeled carts with horses standing in the river; small sailing lighters with sacks; sailing ships and steamships at anchor; a low skyline with church domes and towers; no docks, cranes or quays, no writing. Flaw kept and logged: the big ships sit much closer than the twelve miles the slide's footer gives; the footer, not the picture, carries the distance. |
+| 3 | Alexandria export house, 1870s (slide 15, and the Egypt row of 19) | `alexandria-cotton-export-house-1870s.jpg` | Kept on first generation, checked at full size: no lettering on the bales; nothing mechanical later than a beam scale with a stack of weights and a steamship in the harbor; porters in white robes and turbans carrying and stacking bales; one clerk in a red fez and a light suit at a tall desk, off to the right; an arch onto a blue harbor with sailing ships and a steamship. Flaw kept and logged: the bales look loosely bundled, where Alexandria's export bales were pressed tight and banded. |
+| 1 | Calcutta opium auction, 1830s (slide 8) | `calcutta-opium-auction-1830s.jpg` | Third version. The first (Canva media `MAHdnqwa17Q`) failed: crisp modern stenciled lot numbers on oversized chests. The second failed: rotary ceiling fans with blades, which read as electric fans, decades too late. The third, checked at full size, passes every item: no lettering anywhere; small plain unmarked dark wooden chests in rows; one open on leaf-wrapped balls of opium; plain beamed ceiling, no fans; green-shuttered windows; Indian merchants in white robes and turbans and men in dark coats bidding with raised hands; a British auctioneer with a gavel at a raised rostrum beside two officials; two clerks at ledgers; no smoking, no women. A small sparkle-shaped generator mark in the bottom right corner was painted out with the floor beside it, the only edit made to any of the five. Flaws kept and logged: several bidders wear brimmed Western top hats, where Parsi merchants wore a brimless, sloping dark hat; the crowd stands in neat lines; on the slide, the open chest sits under the dark band and is hard to see. |
+| 4 | Opobo palm oil landing, 1880s (slide 17, and the palm oil row of 19) | `opobo-palm-oil-landing-1880s.jpg` | Second version. The first passed most of its list but its palms had tall, slender, smooth trunks and read as coconut palms, against "mangroves and oil palms only". The remake asked for oil palms by their look ("short thick rough trunks covered in old cut leaf stubs ... clusters of orange-red fruit; no coconut palms") and, checked at full size, passes every item: an oil palm with a rough stubbed trunk and red fruit bunches; mangroves with stilt roots; no baobabs, no beach; the hulk roofed with no masts; casks rolled down planks into dugout canoes with paddlers; two traders in patterned wrappers, coral bead necklaces and straw hats; no chains, no one in distress; no one drawn as Jaja; no writing. Flaws kept and logged: the hulk's roof is corrugated iron and it looks more like a barn on a hull than a cut-down sailing ship; the canoes are smaller than the big trading canoes the delta houses used; the porters work bare-chested in identical cloths. |
+
+**None of these flaws is named in a caption or a note**, and no slide or note calls any of these
+pictures evidence. Each is labeled exactly `Historical Reconstruction - AI Generated` by the renderer
+(the visuals carry `ai: true` in `teacher/data/topic-6-5-presentation-assets.js`), and none is used in
+the Evidence Lab. The Buenos Aires slide pins the real Dock 1 photograph over the AI scene as an inset
+with its own credit, so the real object and the reconstruction stay visibly apart.

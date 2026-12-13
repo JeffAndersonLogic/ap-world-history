@@ -502,7 +502,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "visual": {
           "ai": true,
           "url": "../assets/images/topics/6-5/opobo-palm-oil-landing-1880s.jpg",
-          "alt": "A historical reconstruction, AI-generated: on a muddy river bank in the Niger Delta, men roll large wooden casks of palm oil down planks toward long dugout canoes with paddlers, African traders in patterned wrappers and hats watch from among mangrove roots, and an old ship with its masts gone and a roof built over its deck lies moored in the brown river",
+          "alt": "A historical reconstruction, AI-generated: on a muddy river bank in the Niger Delta, men roll large wooden casks of palm oil down planks toward dugout canoes with paddlers, two African traders in patterned wrappers, coral bead necklaces and straw hats watch beside mangroves and an oil palm hung with red fruit, and an old ship with its masts gone and a roof built over its deck lies moored in the brown river",
           "position": "50% 50%"
         }
       }
@@ -588,7 +588,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "visual": {
               "ai": true,
               "url": "../assets/images/topics/6-5/opobo-palm-oil-landing-1880s.jpg",
-              "alt": "A historical reconstruction, AI-generated: on a muddy river bank in the Niger Delta, men roll large wooden casks of palm oil down planks toward long dugout canoes with paddlers, African traders in patterned wrappers and hats watch from among mangrove roots, and an old ship with its masts gone and a roof built over its deck lies moored in the brown river",
+              "alt": "A historical reconstruction, AI-generated: on a muddy river bank in the Niger Delta, men roll large wooden casks of palm oil down planks toward dugout canoes with paddlers, two African traders in patterned wrappers, coral bead necklaces and straw hats watch beside mangroves and an oil palm hung with red fruit, and an old ship with its masts gone and a roof built over its deck lies moored in the brown river",
               "position": "50% 50%"
             }
           }
