@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="map-title map-desc">
-  <title id="map-title">Economic Imperialism, c. 1840-1914</title>
-  <desc id="map-desc">Topic 6.5 instructional map for AP World History: Economic Imperialism, c. 1840-1914. Topic 6.5 · Power without formal colonies</desc>
+  <title id="map-title">Who Set the Terms? 1750 to 1900</title>
+  <desc id="map-desc">Topic 6.5 instructional map for AP World History: Who Set the Terms? 1750 to 1900. Topic 6.5 · Economic Imperialism</desc>
   <defs>
     <linearGradient id="paper" x1="0" x2="1" y1="0" y2="1">
       <stop offset="0" stop-color="#FFFDF7"/><stop offset="1" stop-color="#F1E7D5"/>
@@ -68,53 +68,69 @@
 
   <g id="highlights">
     <ellipse cx="1297.8" cy="311.1" rx="66.7" ry="61.1" fill="#B49AA8" fill-opacity="0.5" stroke="#6B4A5A" stroke-width="4"/>
+    <ellipse cx="1146.7" cy="377.8" rx="53.3" ry="55.6" fill="#C08552" fill-opacity="0.5" stroke="#8C5A2B" stroke-width="4"/>
     <ellipse cx="515.6" cy="694.4" rx="35.6" ry="55.6" fill="#C9A46A" fill-opacity="0.5" stroke="#6B3E1F" stroke-width="4"/>
-    <ellipse cx="568.9" cy="555.6" rx="62.2" ry="66.7" fill="#C08552" fill-opacity="0.5" stroke="#8C5A2B" stroke-width="4"/>
     <ellipse cx="933.3" cy="355.6" rx="26.7" ry="27.8" fill="#D2B48C" fill-opacity="0.5" stroke="#8E7A55" stroke-width="4"/>
-    <ellipse cx="946.7" cy="283.3" rx="48.9" ry="27.8" fill="#9FB0AE" fill-opacity="0.5" stroke="#4E6260" stroke-width="4"/>
+    <ellipse cx="828.9" cy="466.7" rx="22.2" ry="22.2" fill="#B6C2A2" fill-opacity="0.5" stroke="#5E6B4C" stroke-width="4"/>
   </g>
   <g id="flows">
-    <path class="flow" d="M791.1,200.0 Q1022.2,356.9 1297.8,311.1" stroke-dasharray="18 13" marker-end="url(#arrow)"/>
-    <circle class="badge" cx="1033.3" cy="306.2" r="17"/>
-    <text class="badgenum" x="1033.3" y="313.2" text-anchor="middle">1</text>
+    <path class="flow" d="M1146.7,377.8 Q1235.6,374.7 1297.8,311.1" stroke-dasharray="18 13" marker-end="url(#arrow)"/>
+    <circle class="badge" cx="1228.9" cy="359.6" r="17"/>
+    <text class="badgenum" x="1228.9" y="366.6" text-anchor="middle">1</text>
     <path class="flow" d="M791.1,200.0 Q564.3,397.6 515.6,694.4" stroke-dasharray="18 13" marker-end="url(#arrow)"/>
     <circle class="badge" cx="608.8" cy="422.4" r="17"/>
     <text class="badgenum" x="608.8" y="429.4" text-anchor="middle">2</text>
-    <path class="flow" d="M933.3,355.6 Q828.0,309.1 791.1,200.0" stroke-dasharray="18 13" marker-end="url(#arrow)"/>
-    <circle class="badge" cx="845.1" cy="293.4" r="17"/>
-    <text class="badgenum" x="845.1" y="300.4" text-anchor="middle">3</text>
+    <path class="flow" d="M933.3,355.6 Q831.1,306.2 791.1,200.0" stroke-dasharray="18 13" marker-end="url(#arrow)"/>
+    <circle class="badge" cx="846.7" cy="292.0" r="17"/>
+    <text class="badgenum" x="846.7" y="299.0" text-anchor="middle">3</text>
+    <path class="flow" d="M828.9,466.7 Q842.0,328.8 791.1,200.0" stroke-dasharray="18 13" marker-end="url(#arrow)"/>
+    <circle class="badge" cx="826.0" cy="355.1" r="17"/>
+    <text class="badgenum" x="826.0" y="362.1" text-anchor="middle">4</text>
   </g>
   <g id="region-labels">
-    <text class="region halo" x="1297.8" y="398.2" text-anchor="middle" fill="#1A1C1D"><tspan x="1297.8" dy="0">QING CHINA</tspan></text>
-    <text class="region halo" x="515.6" y="740.0" text-anchor="middle" fill="#1A1C1D"><tspan x="515.6" dy="0">ARGENTINA</tspan></text>
-    <text class="region halo" x="604.9" y="648.2" text-anchor="middle" fill="#1A1C1D"><tspan x="604.9" dy="0">BRAZIL</tspan></text>
+    <text class="region halo" x="1297.8" y="434.2" text-anchor="middle" fill="#1A1C1D"><tspan x="1297.8" dy="0">CHINA</tspan></text>
+    <text class="region halo" x="1146.7" y="459.3" text-anchor="middle" fill="#1A1C1D"><tspan x="1146.7" dy="0">INDIA</tspan></text>
+    <text class="region halo" x="462.0" y="701.4" text-anchor="end" fill="#1A1C1D"><tspan x="462.0" dy="0">ARGENTINA</tspan></text>
     <text class="region halo" x="933.3" y="409.3" text-anchor="middle" fill="#1A1C1D"><tspan x="933.3" dy="0">EGYPT</tspan></text>
-    <text class="region halo" x="946.7" y="445.1" text-anchor="middle" fill="#1A1C1D"><tspan x="946.7" dy="0">OTTOMAN EMPIRE</tspan></text>
+    <text class="region halo" x="788.7" y="473.7" text-anchor="end" fill="#1A1C1D"><tspan x="788.7" dy="0">NIGER DELTA</tspan></text>
   </g>
   <g id="places">
-    
+    <line class="leader" x1="1192.7" y1="374.6" x2="1160.7" y2="360.6"/>
+    <circle class="city" cx="1192.7" cy="374.6" r="10"/>
+    <text class="place halo" x="1160.7" y="334.6" text-anchor="end">Calcutta</text>
+    <text class="placenote halo" x="1160.7" y="356.6" text-anchor="end">Opium auctions</text>
+    <circle class="city" cx="1303.4" cy="371.5" r="10"/>
+    <text class="place halo" x="1323.4" y="367.5" text-anchor="start">Canton, Hong Kong</text>
+    <text class="placenote halo" x="1323.4" y="389.5" text-anchor="start">Opium seized, 1839</text>
+    <circle class="city" cx="540.5" cy="692.2" r="10"/>
+    <text class="place halo" x="560.5" y="688.2" text-anchor="start">Buenos Aires</text>
+    <text class="placenote halo" x="560.5" y="710.2" text-anchor="start">Docks built 1887 to 1897</text>
+    <circle class="city" cx="833.6" cy="474.9" r="10"/>
+    <text class="place halo" x="853.6" y="470.9" text-anchor="start">Opobo</text>
+    <text class="placenote halo" x="853.6" y="492.9" text-anchor="start">Jaja’s trading state</text>
   </g>
 
   <g id="titleband">
     <rect x="0" y="0" width="1600" height="118" fill="url(#paper)" opacity=".93"/>
     <rect x="0" y="118" width="1600" height="5" fill="#C9A46A"/>
-    <text class="title" x="46" y="62">Economic Imperialism, c. 1840-1914</text>
-    <text class="subtitle" x="48" y="97">Topic 6.5 · Power without formal colonies</text>
+    <text class="title" x="46" y="62">Who Set the Terms? 1750 to 1900</text>
+    <text class="subtitle" x="48" y="97">Topic 6.5 · Economic Imperialism</text>
   </g>
 
-  <g id="legend" transform="translate(46,754)">
-    <rect x="0" y="0" width="1030" height="178" rx="14" fill="url(#paper)" stroke="#3E4447" stroke-width="2" opacity=".97"/>
+  <g id="legend" transform="translate(46,721)">
+    <rect x="0" y="0" width="1030" height="211" rx="14" fill="url(#paper)" stroke="#3E4447" stroke-width="2" opacity=".97"/>
     <text class="small" x="18" y="28" font-weight="700">Map Key</text>
-      <rect x="18" y="38" width="40" height="23" rx="4" fill="#B49AA8" fill-opacity=".6" stroke="#6B4A5A" stroke-width="3"/><text class="small" x="74" y="56">Opium Wars and treaty ports</text>
-      <rect x="18" y="71" width="40" height="23" rx="4" fill="#C9A46A" fill-opacity=".6" stroke="#6B3E1F" stroke-width="3"/><text class="small" x="74" y="89">British investment in Buenos Aires and railways</text>
-      <rect x="18" y="104" width="40" height="23" rx="4" fill="#C08552" fill-opacity=".6" stroke="#8C5A2B" stroke-width="3"/><text class="small" x="74" y="122">Coffee exports financed from abroad</text>
-      <rect x="18" y="137" width="40" height="23" rx="4" fill="#D2B48C" fill-opacity=".6" stroke="#8E7A55" stroke-width="3"/><text class="small" x="74" y="155">Debt, the Suez Canal, and British control</text>
-      <rect x="518" y="38" width="40" height="23" rx="4" fill="#9FB0AE" fill-opacity=".6" stroke="#4E6260" stroke-width="3"/><text class="small" x="574" y="56">Ottoman debt administration</text>
-      <circle class="badge" cx="533" cy="82" r="14"/><text class="badgenum" x="533" y="88" text-anchor="middle" font-size="16">1</text><line x1="551" x2="572" y1="82" y2="82" stroke="#8C5A2B" stroke-width="5" stroke-dasharray="9 7"/><path d="M572,76 L584,82 L572,88 Z" fill="#8C5A2B"/><text class="small" x="594" y="89">opium and gunboats</text>
-      <circle class="badge" cx="533" cy="115" r="14"/><text class="badgenum" x="533" y="121" text-anchor="middle" font-size="16">2</text><line x1="551" x2="572" y1="115" y2="115" stroke="#8C5A2B" stroke-width="5" stroke-dasharray="9 7"/><path d="M572,109 L584,115 L572,121 Z" fill="#8C5A2B"/><text class="small" x="594" y="122">loans and railway capital</text>
-      <circle class="badge" cx="533" cy="148" r="14"/><text class="badgenum" x="533" y="154" text-anchor="middle" font-size="16">3</text><line x1="551" x2="572" y1="148" y2="148" stroke="#8C5A2B" stroke-width="5" stroke-dasharray="9 7"/><path d="M572,142 L584,148 L572,154 Z" fill="#8C5A2B"/><text class="small" x="594" y="155">canal revenue and cotton</text>
+      <rect x="18" y="38" width="40" height="23" rx="4" fill="#B49AA8" fill-opacity=".6" stroke="#6B4A5A" stroke-width="3"/><text class="small" x="74" y="56">China: not a colony</text>
+      <rect x="18" y="71" width="40" height="23" rx="4" fill="#C08552" fill-opacity=".6" stroke="#8C5A2B" stroke-width="3"/><text class="small" x="74" y="89">India: ruled by the British</text>
+      <rect x="18" y="104" width="40" height="23" rx="4" fill="#C9A46A" fill-opacity=".6" stroke="#6B3E1F" stroke-width="3"/><text class="small" x="74" y="122">Argentina: not a colony</text>
+      <rect x="18" y="137" width="40" height="23" rx="4" fill="#D2B48C" fill-opacity=".6" stroke="#8E7A55" stroke-width="3"/><text class="small" x="74" y="155">Egypt: occupied by Britain, 1882</text>
+      <rect x="18" y="170" width="40" height="23" rx="4" fill="#B6C2A2" fill-opacity=".6" stroke="#5E6B4C" stroke-width="3"/><text class="small" x="74" y="188">Niger Delta: palm oil</text>
+      <circle class="badge" cx="533" cy="49" r="14"/><text class="badgenum" x="533" y="55" text-anchor="middle" font-size="16">1</text><line x1="551" x2="572" y1="49" y2="49" stroke="#8C5A2B" stroke-width="5" stroke-dasharray="9 7"/><path d="M572,43 L584,49 L572,55 Z" fill="#8C5A2B"/><text class="small" x="594" y="56">Opium from British India to China</text>
+      <circle class="badge" cx="533" cy="82" r="14"/><text class="badgenum" x="533" y="88" text-anchor="middle" font-size="16">2</text><line x1="551" x2="572" y1="82" y2="82" stroke="#8C5A2B" stroke-width="5" stroke-dasharray="9 7"/><path d="M572,76 L584,82 L572,88 Z" fill="#8C5A2B"/><text class="small" x="594" y="89">British money to Argentina</text>
+      <circle class="badge" cx="533" cy="115" r="14"/><text class="badgenum" x="533" y="121" text-anchor="middle" font-size="16">3</text><line x1="551" x2="572" y1="115" y2="115" stroke="#8C5A2B" stroke-width="5" stroke-dasharray="9 7"/><path d="M572,109 L584,115 L572,121 Z" fill="#8C5A2B"/><text class="small" x="594" y="122">Egyptian cotton to Britain</text>
+      <circle class="badge" cx="533" cy="148" r="14"/><text class="badgenum" x="533" y="154" text-anchor="middle" font-size="16">4</text><line x1="551" x2="572" y1="148" y2="148" stroke="#8C5A2B" stroke-width="5" stroke-dasharray="9 7"/><path d="M572,142 L584,148 L572,154 Z" fill="#8C5A2B"/><text class="small" x="594" y="155">Palm oil to Britain</text>
   </g>
 
   <rect x="0" y="948" width="1600" height="52" fill="url(#paper)" opacity=".93"/>
-  <text class="tiny" x="46" y="980">BeHistorical instructional map. Coastlines are simplified for classroom projection; regions and routes are drawn to the standard scholarly picture of this period.</text>
+  <text class="tiny" x="46" y="980">The map shows only the places this topic names. Arrows join two places; they are not routes. Shaded regions mark places, not borders, and are approximate.</text>
 </svg>

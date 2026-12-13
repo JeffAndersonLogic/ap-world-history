@@ -328,7 +328,7 @@ const MODULE07_EVIDENCE = {
       Object.assign(localMap('topic-6-5.svg', 'Who set the terms? 1750 to 1900',
         'BeHistorical reference map. Shaded regions mark China, Argentina, Egypt, India and the Niger Delta; the key says what happened in each. Four numbered arrows show opium, British money, cotton and palm oil. Places are approximate.',
         'Which of these places were ruled as colonies, and which were not? Follow the arrows: where did the money come from, and where did the goods go?'),
-        { alt: 'BeHistorical reference map of the world, 1750 to 1900. Shaded regions are labeled CHINA, ARGENTINA, EGYPT, INDIA and NIGER DELTA. Dots mark Canton, Hong Kong, Calcutta, Buenos Aires and Opobo. Four numbered arrows: 1, opium from India to China; 2, British money from Britain to Argentina; 3, cotton from Egypt to Britain; 4, palm oil from the Niger Delta to Britain.' })
+        { alt: 'BeHistorical reference map of the world, 1750 to 1900. Shaded regions are labeled CHINA, ARGENTINA, EGYPT, INDIA and NIGER DELTA. Dots mark Calcutta, Canton and Hong Kong (one dot, labeled with both), Buenos Aires and Opobo. Four numbered arrows: 1, opium from India to China; 2, British money from Britain to Argentina; 3, cotton from Egypt to Britain; 4, palm oil from the Niger Delta to Britain.' })
     ]
   },
   '6.6': {

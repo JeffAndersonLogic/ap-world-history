@@ -21,14 +21,19 @@
  *   2. Argentina is the case with no conquest, no treaty and no gunboat, which
  *      is exactly why it teaches the concept. A willing local elite is part of
  *      the mechanism rather than an absence of one.
- *   3. Deindustrialization in India is real and contested, and the honest
- *      version, a genuine collapse in export markets and machine-spun yarn
- *      displacing hand spinning, alongside handloom weaving that adapted and
- *      survived longer than the older literature allowed, is better history and
- *      a better answer than either extreme.
- *   4. Japan is the counterexample the criteria ask for. Same unequal treaties,
- *      no tariff autonomy until 1911, and it industrialized anyway, which proves
- *      the treaty regime was a severe constraint and not a determinant.
+ *   3. Cotton is two roads to one position. India, a colony, lost its export
+ *      markets and hand spinning under a tariff it did not write; the honest
+ *      version keeps the handloom weavers who adapted. Egypt, never a British
+ *      colony before 1882, borrowed its way to European creditors and then a
+ *      British army. The Ottoman debt administration of 1881 is one clause,
+ *      as the reason the CED says "primarily".
+ *   4. Palm oil and copper carry the CED's word "some". Palm oil shows the
+ *      trade organized, and what happened to Jaja of Opobo when he sold
+ *      direct; copper in Chile shows a commodity that does not fit the
+ *      pattern before 1904. (Rewritten 2026-12-13 from the approved story,
+ *      docs/TOPIC-6-5-STORY-DRAFT.md. The Japan section it replaced was not
+ *      in this topic's story, and the Taiping and Boxer material is not
+ *      taught in 6.5.)
  */
 
 module.exports = {
@@ -40,8 +45,8 @@ module.exports = {
   docTitle: 'BeHistorical | Deep Reading | Topic 6.5: Control Without a Flag',
   eyebrow: 'Topic 6.5 &nbsp;·&nbsp; Deep Reading &nbsp;·&nbsp; AP World History: Modern',
   titleHtml: 'Control Without a <em>Flag</em>',
-  deck: `China was never colonized. Argentina had been independent since the <span class="num">1810</span>s. Neither appears in a European color on a map of <span class="num">1900</span>, and in both, foreign capital built the railways and held the debt. In China foreigners also set the tariff and stood outside the local courts. In Argentina they did neither, and that difference is the most useful thing in this chapter. This chapter is about the kind of power that does not show up on the map, why it was often preferred to conquest, and how to prove it is there.`,
-  meta: ['Five sections', 'The test, China, Argentina, cotton, and the state that escaped', 'Read alongside the First & 10'],
+  deck: `China was never colonized. Argentina had been independent since the <span class="num">1810</span>s. Neither appears in a European color on a map of <span class="num">1900</span>, and in both, foreign capital built the railways and held the debt. In China foreigners also set the tariff and stood outside the local courts. In Argentina they did neither, and that difference is the most useful thing in this chapter. Egypt borrowed its way to the same kind of control, and the trade in opium, cotton and palm oil was organized so that the most profitable steps stayed in Europe. This chapter is about the kind of power that does not show up on the map, why it was often preferred to conquest, and how to prove it is there.`,
+  meta: ['Five sections', 'The test, China, Argentina, cotton and Egypt, palm oil and copper', 'Read alongside the First & 10'],
   footerNote: 'Topic 6.5 &nbsp;·&nbsp; Control Without a Flag &nbsp;·&nbsp; Companion to the First &amp; 10',
 
   howTo: {
@@ -51,8 +56,8 @@ module.exports = {
       `<b>01 The test:</b> four questions that detect informal empire, and why it was often preferred to conquest.`,
       `<b>02 China:</b> the treaty clause that mattered, and why it was not Hong Kong.`,
       `<b>03 Argentina:</b> economic dependence with no conquest, no treaty and a willing local elite.`,
-      `<b>04 Cotton:</b> what a tariff asymmetry does to an industry, and what the evidence will and will not support.`,
-      `<b>05 Japan:</b> the same unequal treaties, and an entirely different outcome.`,
+      `<b>04 Cotton and Egypt:</b> what a tariff asymmetry does to an industry, and how a country that borrowed lost control of its money.`,
+      `<b>05 Palm oil and copper:</b> a trade organized for the merchants who owned the ships, and a commodity that shows why the College Board says &ldquo;some.&rdquo;`,
       `<b>Then the closing section</b>, which turns all of it into comparison sentences you can write.`
     ]
   },
@@ -127,9 +132,9 @@ module.exports = {
         {
           heading: 'The ratchet, and what a customs service is for',
           blocks: [
-            { p: `Now the mechanism, which is what separates a good answer from a chronology. The fixed tariff meant Chinese producers had no protection against machine-made imports and the Chinese state could not raise trade revenue when it needed money, which it urgently did, having simultaneously to fight the Taiping rebellion described in Topic 5.7. The most-favored-nation clause meant every subsequent concession to any power, and there were many, automatically extended to all the others, so the system could only ever tighten. That is a <b>ratchet</b>: it has no reverse.` },
+            { p: `Now the mechanism, which is what separates a good answer from a chronology. The fixed tariff meant Chinese producers had no protection against machine-made imports and the Chinese state could not raise trade revenue when it needed money, which it urgently did in the middle of the century. The most-favored-nation clause meant every subsequent concession to any power, and there were many, automatically extended to all the others, so the system could only ever tighten. That is a <b>ratchet</b>: it has no reverse.` },
             { p: `The second war, from <span class="num">1856</span> to <span class="num">1860</span>, ran the same machinery further. The Treaties of Tianjin and the Convention of Peking opened many more ports and the interior to travel and missionary activity, legalized opium, permitted foreign legations in Beijing, added Kowloon, and imposed further indemnities; British and French forces burned the Summer Palace on the way. By <span class="num">1900</span> there were dozens of treaty ports, several with foreign-administered concession areas.` },
-            { p: `The clearest single institution is the <b>Imperial Maritime Customs Service</b>, which from the <span class="num">1860</span>s collected China's foreign-trade duties under a foreign Inspector-General, Robert Hart, for nearly half a century. It is genuinely complicated and worth writing carefully: it was efficient and honest, it produced China's most reliable statistics, it funded lighthouses and a postal service, and Hart regarded himself as a servant of the Chinese government. It also meant the revenue was collected by foreigners and pledged first to foreign indemnities and loans, so the state's most reliable income stream was mortgaged before it arrived. After the Boxer Protocol of <span class="num">1901</span> imposed an indemnity payable over thirty-nine years, that mortgage was effectively permanent.` },
+            { p: `The clearest single institution is the <b>Imperial Maritime Customs Service</b>, which from the <span class="num">1860</span>s collected China's foreign-trade duties under a foreign Inspector-General, Robert Hart, for nearly half a century. It is genuinely complicated and worth writing carefully: it was efficient and honest, it produced China's most reliable statistics, it funded lighthouses and a postal service, and Hart regarded himself as a servant of the Chinese government. It also meant the revenue was collected by foreigners and pledged first to foreign indemnities and loans, so the state's most reliable income stream was mortgaged before it arrived.` },
             { note: {
               kind: 'howknow',
               label: 'How we know: the treaties are public and the smuggling accounts are not',
@@ -140,15 +145,15 @@ module.exports = {
       ],
       useThis: {
         tool: `A fixed tariff removes protection and revenue together. <em>The mechanism is that a treaty capping import duties at a low rate simultaneously exposes domestic producers to machine-made imports and denies the state the trade revenue it would need to respond, and a most-favored-nation clause then extends every later concession to every power automatically, so the arrangement can tighten and cannot loosen.</em>`,
-        limit: `China&rsquo;s nineteenth-century crisis was not caused by the treaties alone. The Taiping rebellion killed on a scale that dwarfs the wars, and internal fiscal and administrative problems predated 1839, so the treaty system is best written as a constraint that removed the state&rsquo;s tools for handling its own emergencies.`,
-        comparison: `Against <em>Egypt</em> in Topic 6.4: two different routes, war in one case and debt in the other, to the same destination, foreign control of the customs revenue. That convergence is the strongest evidence that the target was fiscal sovereignty rather than territory.`
+        limit: `China&rsquo;s nineteenth-century crisis was not caused by the treaties alone. Great internal rebellions killed far more people than the Opium Wars did, and fiscal and administrative problems predated 1839, so the treaty system is best written as a constraint that removed the state&rsquo;s tools for handling its own emergencies.`,
+        comparison: `Against <em>Egypt</em> in section 04: two different routes, war in one case and debt in the other, to a similar destination, foreigners with a first claim on the state&rsquo;s revenue. That convergence is good evidence that the target was control of trade and money rather than territory.`
       },
       terms: [
         ['Treaty of Nanjing', 'The 1842 settlement imposing an indemnity, ceding Hong Kong, opening five ports and ending the Cohong monopoly.'],
         ['Treaty of the Bogue', 'The 1843 supplement adding the fixed tariff, extraterritoriality and most-favored-nation treatment, the clauses that lasted.'],
         ['Treaty port', 'A port opened to foreign residence and trade, dozens by 1900, several with foreign-administered concession areas.'],
         ['Imperial Maritime Customs', 'The foreign-run service collecting China\'s trade duties from the 1860s, efficient and pledged first to foreign creditors.'],
-        ['Boxer indemnity', 'The 1901 payment over thirty-nine years that made the mortgage on Chinese customs revenue effectively permanent.']
+        ['Unequal treaty', 'A treaty China signed after losing a war that gave foreigners rights and gave China none back.']
       ]
     },
 
@@ -166,6 +171,7 @@ module.exports = {
           heading: 'What British capital built, and what shape it built it in',
           blocks: [
             { p: `From the <span class="num">1860</span>s Argentina absorbed one of the largest concentrations of British overseas investment anywhere in the world. It went into railways above all, and into the port works at Buenos Aires, tramways, gasworks, waterworks, banks, insurance, meat-packing plants and the telegraph. Many of the railway companies operated under guaranteed minimum returns, meaning the Argentine state undertook to top up profits to an agreed rate if traffic fell short, a provision that transferred the commercial risk to the country and left the return with the investor.` },
+            { p: `The port shows the pattern in one project. Buenos Aires sat on the wide, shallow Río de la Plata, and big ships anchored about twelve miles out while goods came ashore in small boats and carts driven into the water. In <span class="num">1882</span> Argentina&rsquo;s Congress chose a plan put forward by a merchant, Eduardo Madero, over a rival plan by the Argentine engineer Luis Huergo, after a bitter debate. Madero&rsquo;s docks were designed by the British engineer Sir John Hawkshaw and paid for with money raised in London through Barings; work began in <span class="num">1887</span>, the first dock opened in <span class="num">1889</span> and the last in <span class="num">1897</span>. The choice was Argentina&rsquo;s own, and the engineering, the money and the interest payments ran through London.` },
             { p: `The geometry is the evidence. The network radiates from Buenos Aires into the pampas and back, engineered to bring wheat, wool and chilled beef to the docks. It was not laid out to connect the interior provinces to one another, and the consequence was an economy in which the port city grew into a metropolis while internal regional exchange stayed thin. Apply the fourth diagnostic question from section 01 to a rail map of Argentina in <span class="num">1910</span> and you have your answer without needing a treaty text.` },
             { p: `Britain took the other end of the exchange. Argentine beef, mutton and grain fed British cities at prices no domestic agriculture could match, which was one of the material foundations of British free trade politics, and British manufactures and coal came the other way. The relationship was so tight that Argentina's monetary conditions moved with London's, which is how the crisis arrived.` },
             { p: `In <span class="num">1890</span> Argentine provincial and national borrowing collapsed into default. <b>Baring Brothers</b>, the London house that had underwritten much of it, was left holding unsalable Argentine paper and came close to failing, which would have taken a substantial part of the City with it; the Bank of England organized a rescue. The episode is instructive in both directions. Argentina suffered a severe depression it had not caused alone, and London discovered that a private bank's exposure to a distant country's finances had become a matter of national concern.` }
@@ -199,10 +205,10 @@ module.exports = {
       id: 'cotton',
       num: '04',
       accent: 'oxide',
-      name: 'Cotton Going Out, Cloth Coming In',
-      navLabel: 'Cotton',
-      dates: '1813 to 1900 &nbsp;·&nbsp; The tariff asymmetry, the handloom, and the drain',
-      thesis: `India had been the largest producer of cotton textiles in the world and ended the nineteenth century exporting raw cotton and importing cloth. That reversal is the single most cited example of economic imperialism, it is real, and it is more complicated than the standard version, which is why knowing where the evidence stops is worth as much as knowing the claim.`,
+      name: 'Cotton Going Out, Cloth Coming In, and a Debt Called In',
+      navLabel: 'Cotton and Egypt',
+      dates: '1813 to 1882 &nbsp;·&nbsp; India&rsquo;s tariffs, Egypt&rsquo;s loans, and the drain',
+      thesis: `India had been the world&rsquo;s great maker of cotton cloth and ended the nineteenth century exporting raw cotton and importing cloth; Egypt grew cotton for European mills, borrowed from European banks, and ended up occupied. India was a colony and Egypt was not, which is exactly why the pair is useful: two roads to the same position, a supplier of raw cotton whose trade and money were run from Europe.`,
       parts: [
         {
           heading: 'The asymmetry, and what it did',
@@ -217,12 +223,20 @@ module.exports = {
           blocks: [
             { p: `Here is where a careful answer separates itself. The strongest and least disputed part of the claim concerns <b>spinning</b>. Hand spinning, which was overwhelmingly women's work and an enormous source of supplementary household income across rural India, was destroyed by machine-spun yarn, and it was not replaced. The export trade in Indian cloth collapsed too, losing markets it had held for centuries.` },
             { p: `Handloom <b>weaving</b> is where the older account overstated. Indian weavers did not vanish. Many bought cheap machine yarn and continued to weave, moved into finer or specialized cloth that mills did not make, and the sector survived in large numbers into the twentieth century. Historians including Tirthankar Roy have argued that the aggregate scale of deindustrialization has been overstated and that its incidence varied greatly by region and product, while others maintain the traditional stronger version. Meanwhile an Indian-owned mechanized cotton industry grew in Bombay and Ahmedabad from the <span class="num">1850</span>s and exported yarn to China.` },
-            { p: `So the defensible sentence, and the one to write, is this: India's cotton economy was restructured rather than simply destroyed, with hand spinning eliminated, export markets lost and the country converted into a supplier of raw cotton and a market for cloth, under a tariff regime it did not control and could not answer, while handloom weaving adapted and survived and a domestic mill industry eventually emerged. Egypt, in Topic 6.4, is the same restructuring done to a nominally independent state through debt rather than through direct rule, and by <span class="num">1900</span> both countries grew cotton for someone else's mills.` },
+            { p: `So the defensible sentence, and the one to write, is this: India's cotton economy was restructured rather than simply destroyed, with hand spinning eliminated, export markets lost and the country converted into a supplier of raw cotton and a market for cloth, under a tariff regime it did not control and could not answer, while handloom weaving adapted and survived and a domestic mill industry eventually emerged. Egypt reached a similar position by another road, which is the next part.` },
             { note: {
               kind: 'misconception',
               label: 'Common mistake to avoid',
               html: `Two opposite errors are available here and the second is now the more common in a well-taught class. The first is to write that Britain destroyed Indian industry outright and that India would otherwise have industrialized, which asserts a counterfactual nobody can test and understates the survival of weaving and the growth of Bombay mills. The second is to conclude, from the fact that the older account was overstated, that the tariff asymmetry did not matter, which does not follow at all: the asymmetry is documented, the loss of hand spinning is documented, and a colony&rsquo;s inability to set its own trade policy is the mechanism whether or not the aggregate number was as large as once claimed. State the mechanism, state the part of the outcome the evidence firmly supports, and name the dispute over magnitude. That is what a historian does with a contested quantity, and it reads as command of the material rather than as hedging.`
             } }
+          ]
+        },
+        {
+          heading: 'Egypt: debt, then an army',
+          blocks: [
+            { p: `Egypt grew cotton for European mills (Topic 6.4 tells why its land could), and cotton became by far the largest part of what Egypt sold abroad. The trade was organized from outside: European firms ran the export houses of Alexandria and the banks that bought the crop and shipped it overseas. Egypt was formally part of the Ottoman Empire and governed by its own ruler, the khedive, so none of this needed a treaty or a flag.` },
+            { p: `The control came through money. Egypt&rsquo;s ruler, Isma&rsquo;il, borrowed huge sums from European banks to build railways, canals and the <b>Suez Canal</b>, which opened in <span class="num">1869</span>. In <span class="num">1875</span>, deep in debt, he sold Egypt&rsquo;s shares in the canal to Britain. In <span class="num">1876</span> a commission of European <b>creditors</b> (the Caisse de la Dette) began overseeing Egypt&rsquo;s debts, and European officials soon sat inside the government itself. In <span class="num">1882</span>, after an Egyptian revolt led by Ahmed Urabi, Britain invaded and occupied Egypt. Control through debt ended in an army.` },
+            { p: `Egypt is also the reason the College Board says economic imperialism happened &ldquo;primarily&rdquo; in Asia and Latin America, not only there. The Ottoman Empire itself went the same way: after it stopped paying its foreign loans in full in the <span class="num">1870</span>s, a decree of <span class="num">1881</span> set up the Ottoman Public Debt Administration, run by representatives of its European creditors, to collect certain taxes and pay the bondholders.` }
           ]
         }
       ],
@@ -235,49 +249,52 @@ module.exports = {
         ['Tariff asymmetry', 'High duties on Indian goods entering Britain against low duties on British goods entering India, unanswerable by a colony.'],
         ['Deindustrialization', 'The contraction of a manufacturing sector under import competition, clearest in Indian hand spinning.'],
         ['Handloom weaving', 'The sector that adapted by buying machine yarn and moving into specialized cloth, surviving in large numbers.'],
-        ['Home Charges', 'Payments remitted annually from Indian revenue for London administration, pensions and debt service.'],
+        ['Creditor', 'A person or bank that a debt is owed to; in Egypt from 1876, a European commission oversaw the debts.'],
         ['Drain theory', 'Naoroji\'s argument that those transfers constituted a systematic extraction, politically decisive for Indian nationalism.']
       ]
     },
 
     // ── 05 ────────────────────────────────────────────────────────────────────
     {
-      id: 'japan',
+      id: 'palmoil',
       num: '05',
       accent: 'gold',
-      name: 'The State That Had the Same Treaties and a Different Century',
-      navLabel: 'Japan',
-      dates: '1858 to 1911 &nbsp;·&nbsp; Unequal treaties, a land tax, and tariff autonomy regained',
-      thesis: `Japan signed unequal treaties on the Chinese model, lost tariff autonomy for more than fifty years, and industrialized anyway. That single case establishes what the whole chapter can and cannot claim: the treaty regime was a severe constraint on the instruments available, and it did not determine the outcome.`,
+      name: 'Who Owned the Ships, and Why the College Board Says &ldquo;Some&rdquo;',
+      navLabel: 'Palm oil and copper',
+      dates: '1830s to 1904 &nbsp;·&nbsp; Liverpool, Opobo, and Chile&rsquo;s copper',
+      thesis: `The palm oil trade shows a commodity organized so that the most profitable steps, the ships, the credit and the market, belonged to British firms, and what happened when an African ruler sold around them. Copper in Chile shows the limit: the Key Concept says &ldquo;some&rdquo; commodities, and not every trade worked this way.`,
       parts: [
         {
-          heading: 'The same conditions',
+          heading: 'Palm oil: brokers inland, British ships and a British market',
           blocks: [
-            { p: `The treaties of <span class="num">1858</span>, beginning with the American one and rapidly extended to the other powers by most-favored-nation operation, gave Japan the standard package: open ports, extraterritorial jurisdiction for foreigners, and a conventional tariff fixed low, which was pushed lower still in <span class="num">1866</span>. Japan could not protect an industry with a tariff and could not raise trade revenue at will, exactly as China could not. Foreign consuls tried foreign defendants. The humiliation was felt intensely and treaty revision became the central objective of Japanese foreign policy for two generations.` },
-            { p: `What Japan did instead is the substance of the comparison. Denied customs revenue, the Meiji government financed itself with a <b>land tax</b> reform in <span class="num">1873</span> that converted a variable rice levy into a fixed cash payment on assessed land value, giving the state a large, predictable income independent of trade. It used that revenue to build model factories, shipyards, arsenals, railways and a telegraph, and then sold most of the industrial enterprises to private firms in the <span class="num">1880</span>s, which put working plant into the hands of the houses that became the great industrial groups. It financed imports of machinery substantially through <b>silk</b>, a high-value export that used existing rural skills and required no tariff protection to sell. And it invested very heavily in schooling.` },
-            { p: `The treaties were revised on Japan's terms in the end. Extraterritoriality ended in <span class="num">1899</span> and full tariff autonomy was recovered in <span class="num">1911</span>, and the fact that this took half a century of negotiation, legal reform and, bluntly, two victorious wars is itself evidence of how hard the arrangement was to escape.` }
+            { p: `Topic 6.4 told why palm oil came from the forest belt of West Africa and why British factories wanted it. The question here is who ran the trade. African producers made the oil, and African brokers, the merchants of the Niger Delta trading states, carried it down the rivers to the coast. European firms owned the ships, gave the brokers goods on credit to be repaid in oil, and sold the oil in Britain, above all in <b>Liverpool</b>. The brokers were rich and powerful; the ships, the credit and the market were British.` },
+            { p: `When palm oil prices fell in the <span class="num">1880</span>s, British firms wanted to cut out the middlemen and buy straight from the producers. The most powerful broker in the way was <b>Jaja of Opobo</b>, who had been enslaved as a boy, rose to lead a trading house in Bonny, and in <span class="num">1869</span> founded his own trading state at Opobo. Jaja sold palm oil directly to British buyers and taxed British traders who came up his rivers. In <span class="num">1886</span> Britain gave the Royal Niger Company a charter to run the trade of the Niger River. In <span class="num">1887</span> a British vice-consul, Harry Johnston, invited Jaja to talks, seized him aboard a British ship, and had him sent into exile, in the end to the Caribbean.` },
+            { note: {
+              kind: 'misconception',
+              label: 'Common mistake to avoid',
+              html: `Do not write that economic imperialism meant no force. In China, in Egypt in <span class="num">1882</span> and against Jaja in <span class="num">1887</span>, when trade or debt did not deliver the terms British merchants wanted, force followed. The distinction that matters is not whether guns were used but whether the place was governed from outside: China kept its emperor, and the Niger Delta had not yet been made a colony when Jaja was taken.`
+            } }
           ]
         },
         {
-          heading: 'What the comparison licenses you to say',
+          heading: 'Copper in Chile: the word &ldquo;some&rdquo;',
           blocks: [
-            { p: `Be careful with this case, because it is available to be misused in a direction that is both historically wrong and morally ugly, namely the claim that China and India could have done what Japan did and therefore have only themselves to blame. Three differences make that claim untenable.` },
-            { p: `<b>Scale and simultaneity.</b> Japan was a compact country with a population a fraction of China's and no comparable internal war; China was fighting the Taiping rebellion, among the deadliest conflicts in human history, through the same decades in which it was expected to reform. <b>Sovereignty.</b> Japan retained control of its own government, army and land system, while India had no government of its own to make such decisions and China's central authority was progressively hollowed out by indemnities and provincial fragmentation. <b>Fiscal room.</b> The Japanese state could impose a heavy new land tax on its own population; the Qing state's revenues were pledged to indemnities and its capacity to tax the provinces was collapsing.` },
-            { p: `So the correct use of Japan is narrow and powerful. It shows that the treaty system operated by <b>removing instruments rather than by dictating outcomes</b>, and that a state which kept its sovereignty, found an alternative revenue base and directed investment could develop under it. That formulation makes the imperial constraint sharper rather than softer, because it identifies exactly what was taken and what a state had to have in order to work around it, and it explains why almost nobody could.` }
+            { p: `The College Board&rsquo;s list of commodities includes copper extracted in Chile, and it is worth knowing why this chapter treats it as the qualification rather than a fifth case. For much of the nineteenth century Chile was a leading copper producer, and its mines were worked by Chilean and British firms. The large American-owned mines, El Teniente from <span class="num">1904</span> and Chuquicamata from <span class="num">1912</span>, came after this unit&rsquo;s period ends.` },
+            { p: `So the record does not support telling Chilean copper between <span class="num">1750</span> and <span class="num">1900</span> as a trade organized for European or American companies in the way opium or palm oil was. That is exactly what the Key Concept&rsquo;s wording allows: trade in <em>some</em> commodities was organized to give merchants and companies based in Europe and the United States a distinct advantage. A strong answer says which ones, and shows how.` }
           ]
         }
       ],
       useThis: {
-        tool: `Substituting a revenue base the treaties did not touch. <em>The mechanism is that the unequal treaties capped customs duties but said nothing about internal taxation, so Japan&rsquo;s 1873 land tax converted a variable harvest levy into a fixed cash payment and gave the state a large predictable income to build railways, arsenals and schools with, which is how a country with no tariff power financed industrialization anyway.</em>`,
-        limit: `It is one case with unusual advantages, compactness, an intact government, no comparable internal war, and using it as a standard the others failed to meet inverts the causation, since what Japan chiefly had was the sovereignty the others had lost.`,
-        comparison: `Against <em>the Ottoman Empire</em>, which attempted comparable reforms from the 1839 Tanzimat and fell into default in 1875 and foreign debt administration in 1881: reforming intentions were widespread and the fiscal room to act on them was not, which is why the interesting variable across all these states is revenue rather than willingness.`
+        tool: `Own the steps that pay. The mechanism is that whoever owns the ships, lends the credit and controls the market where a commodity is sold takes most of the profit, however many hands grew or gathered it, and a producer who tries to sell around that system challenges the people who control it.`,
+        limit: `African brokers like Jaja grew rich and powerful inside this trade, so it was not simply done to West Africans; and not every commodity worked this way, as Chilean copper before 1904 shows.`,
+        comparison: `Against the opium trade in section 02: there a British company grew the commodity and private merchants carried it into a country that had banned it; here African brokers gathered it and British firms carried and sold it. In both, the profitable steps were British, and when a ruler (Lin Zexu, Jaja) acted against the trade, force followed.`
       },
       terms: [
-        ['Unequal treaties', 'The 1858 agreements imposing open ports, extraterritoriality and a low fixed tariff on Japan, on the Chinese model.'],
-        ['Land tax reform', 'The 1873 conversion of a variable rice levy into a fixed cash tax, giving the state revenue the treaties could not cap.'],
-        ['Model factories', 'State-built plants later sold to private firms, which put working industrial capacity into domestic hands.'],
-        ['Silk exports', 'The high-value trade using existing rural skills that paid for imported machinery without needing tariff protection.'],
-        ['Treaty revision', 'The half-century campaign that ended extraterritoriality in 1899 and recovered tariff autonomy in 1911.']
+        ['Commodity', 'A raw good bought and sold in bulk, like cotton, palm oil or copper.'],
+        ['Broker', 'A middleman; in the Niger Delta, the African merchants who carried palm oil to the coast.'],
+        ['Jaja of Opobo', 'A formerly enslaved broker-king who sold palm oil directly to British buyers, seized and exiled by the British in 1887.'],
+        ['Royal Niger Company', 'The British company chartered in 1886 to run the trade of the Niger River.'],
+        ['Some commodities', 'The Key Concept&rsquo;s own limit: the advantage was organized in some trades, not all.']
       ]
     }
   ],
@@ -285,7 +302,7 @@ module.exports = {
   closing: {
     heading: 'Building an Answer That Scores',
     navLabel: 'Building a comparison',
-    intro: `Each card is a full argument: the claim, the specific evidence, and the reason. The first card gives you a test you can apply to any case, and the last is the qualification the third success criterion asks for.`,
+    intro: `Each card is a full argument: the claim, the specific evidence, and the reason. The first card gives you a test you can apply to any case, and the last is the qualification the Key Concept&rsquo;s word &ldquo;some&rdquo; asks for.`,
     pairs: [
       {
         category: 'Method',
@@ -295,7 +312,7 @@ module.exports = {
       {
         category: 'Mechanism',
         title: 'The tariff clause did more than the ceded island',
-        body: `Britain paid for Chinese tea in silver until the East India Company grew opium in Bengal, auctioned it at Calcutta and let private traders smuggle it, reversing the silver flow. Lin Zexu destroyed the confiscated opium at Canton in 1839; the Treaty of Nanjing in 1842 took an indemnity, Hong Kong, five ports and the Cohong monopoly. The clauses that lasted came in the 1843 supplementary treaty: a low fixed tariff China could not raise without consent, extraterritoriality, and most-favored-nation treatment, so every later concession to any power extended automatically to all. That is a ratchet with no reverse, and it left the Qing state without protection for its producers or trade revenue for itself at precisely the moment it was fighting the Taiping. The foreign-run Imperial Maritime Customs then collected the duties and remitted them to foreign creditors first.`
+        body: `Britain paid for Chinese tea in silver until the East India Company grew opium in Bengal, auctioned it at Calcutta and let private traders smuggle it, reversing the silver flow. Lin Zexu destroyed the confiscated opium at Canton in 1839; the Treaty of Nanjing in 1842 took an indemnity, Hong Kong, five ports and the Cohong monopoly. The clauses that lasted came in the 1843 supplementary treaty: a low fixed tariff China could not raise without consent, extraterritoriality, and most-favored-nation treatment, so every later concession to any power extended automatically to all. That is a ratchet with no reverse, and it left the Qing state without protection for its producers or trade revenue for itself. The foreign-run Imperial Maritime Customs then collected the duties and remitted them to foreign creditors first.`
       },
       {
         category: 'Comparison',
@@ -303,9 +320,14 @@ module.exports = {
         body: `China lost specific sovereign powers by treaty at gunpoint. Argentina lost none: no conquest, no unequal treaty, no extraterritoriality, tariff autonomy intact, and by 1913 one of the highest per-capita incomes in the world. It still ended the period with foreign-owned railways running radially to a single port on guaranteed returns, an economy organized around wheat, wool and chilled beef for one market, and debt so entangled with London that its 1890 default nearly destroyed Baring Brothers and required a Bank of England rescue. The mechanism ran through a willing partner: the pampas landowning elite gained enormously from exactly this arrangement and outvoted the protectionist interior provinces. Structure outlasts the decision that made it, because reversing it means defaulting and rebuilding fifty years of other people&rsquo;s infrastructure.`
       },
       {
+        category: 'Mechanism',
+        title: 'Egypt borrowed its way to an occupation',
+        body: `Egypt grew cotton for European mills, and European firms ran the export houses and banks of Alexandria. Its ruler, Isma&rsquo;il, borrowed huge sums from European banks for railways, canals and the Suez Canal, opened in 1869. In 1875 he sold the canal shares to Britain; in 1876 a commission of European creditors began overseeing the debts; in 1882, after Ahmed Urabi&rsquo;s revolt, Britain invaded and occupied Egypt. Control through debt ended in an army, which is why economic imperialism cannot be written as &ldquo;no force,&rdquo; and Egypt, in Africa, is why the College Board says &ldquo;primarily&rdquo; in Asia and Latin America.`
+      },
+      {
         category: 'Qualification',
-        title: 'Japan had the same treaties and a different century',
-        body: `Japan&rsquo;s 1858 treaties imposed open ports, extraterritoriality and a low fixed tariff, pushed lower in 1866, and it did not recover tariff autonomy until 1911 or end extraterritoriality until 1899. It industrialized anyway, by taxing what the treaties did not reach: the 1873 land tax converted a variable rice levy into fixed cash revenue, which financed railways, arsenals, schools and model factories later sold to private firms, while silk exports paid for imported machinery. The lesson is narrow and it sharpens rather than softens the argument. The treaty system worked by removing instruments, not by dictating outcomes, and working around it required an intact sovereign government, an untouched revenue base and no simultaneous civil war, which is precisely what China, fighting the Taiping, and India, having no government of its own, did not have.`
+        title: 'Some commodities, not all',
+        body: `The palm oil trade was organized so that British firms owned the ships, the credit and the Liverpool market while African brokers gathered the oil; when prices fell in the 1880s and Jaja of Opobo sold directly to British buyers and taxed British traders, a British vice-consul seized him in 1887 and had him exiled. That is the pattern. Copper in Chile is the limit: Chilean and British firms worked the mines for most of the century, and the big American-owned mines came only after 1904. The Key Concept says trade in &ldquo;some&rdquo; commodities gave Europe and the United States the advantage, and a strong answer names which, and how.`
       }
     ]
   }

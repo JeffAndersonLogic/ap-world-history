@@ -106,6 +106,7 @@ const ZONES = {
   philippines: [122, 12, 5, 6],
   northAfrica: [14, 27, 24, 6],
   westAfrica: [-4, 12, 15, 7],
+  nigerDelta: [6.5, 6, 5, 4],
   centralAfrica: [20, 0, 13, 8],
   eastAfrica: [38, 2, 8, 10],
   southernAfrica: [25, -25, 12, 8],

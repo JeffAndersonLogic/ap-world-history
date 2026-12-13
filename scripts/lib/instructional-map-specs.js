@@ -634,23 +634,46 @@ module.exports = [
     ],
     note: 'The map shows only the places this topic names. Arrows join two places; they are not routes. Regions are approximate.'
   },
+  // Rebuilt 2026-12-13 from the approved 6.5 story (docs/TOPIC-6-5-STORY-DRAFT.md):
+  // the four cases and their flows. Brazil's coffee and the Ottoman debt are
+  // not cases in the story (the Ottoman debt is one clause in the notes), so
+  // they are gone; India and the Niger Delta are in.
   {
     id: 'topic-6-5',
     code: 'Topic 6.5',
-    title: 'Economic Imperialism, c. 1840-1914',
-    subtitle: 'Topic 6.5 · Power without formal colonies',
+    title: 'Who Set the Terms? 1750 to 1900',
+    subtitle: 'Topic 6.5 \u00b7 Economic Imperialism',
     highlights: [
-      { zone: 'eastAsia', label: 'QING CHINA', tone: 'plum', legend: 'Opium Wars and treaty ports' },
-      { zone: 'southernCone', label: 'ARGENTINA', tone: 'gold', legend: 'British investment in Buenos Aires and railways' },
-      { zone: 'brazil', label: 'BRAZIL', tone: 'bronze', legend: 'Coffee exports financed from abroad' },
-      { zone: 'egypt', label: 'EGYPT', tone: 'sand', legend: 'Debt, the Suez Canal, and British control' },
-      { zone: 'anatolia', label: 'OTTOMAN EMPIRE', tone: 'slate', legend: 'Ottoman debt administration' }
+      { zone: 'eastAsia', label: 'CHINA', tone: 'plum', legend: 'China: not a colony; Opium Wars and unequal treaties' },
+      { zone: 'southAsia', label: 'INDIA', tone: 'bronze', legend: 'India: ruled by the British; opium grown in Bengal' },
+      { zone: 'southernCone', label: 'ARGENTINA', labelSide: 'left', tone: 'gold', legend: 'Argentina: not a colony; British money built its docks' },
+      { zone: 'egypt', label: 'EGYPT', tone: 'sand', legend: 'Egypt: European loans; British occupation from 1882' },
+      { zone: 'nigerDelta', label: 'NIGER DELTA', labelSide: 'left', tone: 'sage', legend: 'Niger Delta: palm oil; Jaja exiled, 1887' }
+    ],
+    points: [
+      { at: [88.36, 22.57], label: 'Calcutta', note: 'Opium auctions', side: 'left' },
+      { at: [113.26, 23.13], label: 'Canton, Hong Kong', note: 'Opium seized, 1839', side: 'right' },
+      { at: [-58.38, -34.6], label: 'Buenos Aires', note: 'Docks built 1887 to 1897', side: 'right' },
+      { at: [7.55, 4.51], label: 'Opobo', note: 'Jaja\u2019s trading state', side: 'right' }
     ],
     flows: [
-      { from: 'britain', to: 'eastAsia', label: 'opium and gunboats', bow: 0.2 },
-      { from: 'britain', to: 'southernCone', label: 'loans and railway capital' },
-      { from: 'egypt', to: 'britain', label: 'canal revenue and cotton', bow: -0.22 }
-    ]
+      { from: 'southAsia', to: 'eastAsia', label: 'opium to China', bow: 0.2 },
+      { from: 'britain', to: 'southernCone', label: 'British money', bow: 0.18 },
+      { from: 'egypt', to: 'britain', label: 'cotton to Britain', bow: -0.2 },
+      { from: 'nigerDelta', to: 'britain', label: 'palm oil to Britain', bow: 0.12 }
+    ],
+    legend: [
+      { kind: 'area', tone: 'plum', text: 'China: not a colony' },
+      { kind: 'area', tone: 'bronze', text: 'India: ruled by the British' },
+      { kind: 'area', tone: 'gold', text: 'Argentina: not a colony' },
+      { kind: 'area', tone: 'sand', text: 'Egypt: occupied by Britain, 1882' },
+      { kind: 'area', tone: 'sage', text: 'Niger Delta: palm oil' },
+      { kind: 'flow', step: 1, text: 'Opium from British India to China' },
+      { kind: 'flow', step: 2, text: 'British money to Argentina' },
+      { kind: 'flow', step: 3, text: 'Egyptian cotton to Britain' },
+      { kind: 'flow', step: 4, text: 'Palm oil to Britain' }
+    ],
+    note: 'The map shows only the places this topic names. Arrows join two places; they are not routes. Shaded regions mark places, not borders, and are approximate.'
   },
   {
     id: 'topic-6-6',
