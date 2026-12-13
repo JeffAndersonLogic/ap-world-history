@@ -116,7 +116,7 @@ window.BEHISTORICAL_LESSON = {
       { label: "Niger Delta (West Africa)", detail: "African trading states, among them Jaja's Opobo. Palm oil gathered by African brokers, shipped and sold by British firms. Jaja signed a British treaty of protection in 1884; Britain declared a protectorate over the coast in 1885 and exiled Jaja in 1887." },
       { label: "Britain (where the arrows start and end)", detail: "The factories, banks, ships and markets: where the money came from and where most of the profit went." }
     ],
-    prompt: "Pick two places on the map that were not ruled as colonies. For each, who set the terms of its trade, and how?"
+    prompt: "Pick two places on the map that kept their own governments: China, Argentina or Egypt. For each, who set the terms of its trade, and how?"
   },
 
   deepReading: {
@@ -140,7 +140,7 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "**The push:** by the 1800s Britain's factories sold much of what they made abroad, above all cotton cloth. Industrial countries wanted **buyers** for their goods, **cheap raw materials**, and places for **investment**: putting money into a business, a loan or a project abroad to earn a profit.",
           "**Economic imperialism:** when an industrial state or its businesses control another country's trade or money without ruling it as a colony.",
-          "**Where:** the College Board says \"primarily in Asia and Latin America\". Those were places where large independent states, like China's Qing Empire and the new republics of Latin America, still ruled. Primarily means mostly, not only: Egypt is a case too."
+          "**Where:** the College Board says \"primarily in Asia and Latin America\". Two of the clearest cases are places whose own governments still ruled: China's Qing Empire and the new republics of Latin America. Primarily means mostly, not only: Egypt is a case too."
         ],
         image: { title: "", url: "", sourceUrl: "", caption: "BeHistorical topic artwork, not a historical picture." }
       },
@@ -254,7 +254,7 @@ window.BEHISTORICAL_LESSON = {
       { label: "Connect them", text: "Say how the bigger story explains the specific thing. Example: \"Because more people were commuting to the city by train, the town built a lot for the cars they left at the station.\"" },
       { label: "Write it in one sentence", text: "Use this frame: \"[Specific thing] happened inside [bigger story]: [how the bigger story explains it].\"" }
     ],
-    prompt: "Now do it with the Buenos Aires docks. Open the card \"The Buenos Aires docks in the 1911 Britannica\" in Module 07, the Evidence Lab. First, describe the specific thing in your own words: what was built, where, when, and who designed and paid for it (the reading tells you: Eduardo Madero's plan, the British engineer Sir John Hawkshaw, money raised in London through Barings). Second, name ONE bigger story the docks are part of: Argentina's growing export trade with Europe, first in wool and hides, later in beef and wheat (Topic 6.4), or British banks and investors looking for places to invest their money abroad. Third, explain how that bigger story helps explain why the docks were built, and why with British money. Fourth, write one sentence with the frame.",
+    prompt: "Now do it with the Buenos Aires docks. Open the card \"The Buenos Aires docks in the 1911 Britannica\" in Module 07, the Evidence Lab. First, describe the specific thing in your own words: what was built, where, when, and who designed and paid for it (the card and the First & 10 tell you). Second, name ONE bigger story the docks are part of: Argentina's growing export trade with Europe, first in wool and hides, later in beef and wheat (Topic 6.4), or British banks and investors looking for places to invest their money abroad. Third, explain how that bigger story helps explain why the docks were built, and why with British money. Fourth, write one sentence with the frame.",
     criteria: [
       "I described the specific thing: what was built, where, when, and who designed and paid for it.",
       "I named one bigger story the docks are part of, with a detail from Topic 6.4 or 6.5.",

@@ -312,7 +312,7 @@ const MODULE07_EVIDENCE = {
         caption: 'A British encyclopedia. "15 ft. draught" means ships that sat more than 15 feet deep in the water; "12 m." is twelve miles; "£8,000,000 sterling" is eight million British pounds, and "$40,000,000 gold" is the same cost in Argentine gold pesos. Sir John Hawkshaw was a British engineer.',
         prompt: 'What problem did big ships have at Buenos Aires before the new port? Who drew the plans for the docks, and where was he from? The article does not say who paid for the port: what other evidence would you need to find out?' },
       { title: 'The Nemesis in Anson\'s Bay, 1841',
-        label: 'Print · painted and engraved by Edward Duncan, published in London, 30 May 1843 · National Maritime Museum, Greenwich',
+        label: 'Print · by Edward Duncan, published in London, 30 May 1843 · National Maritime Museum, Greenwich',
         url: COMMONS("The_Hon._E.I._Co._Iron_Steam_Ship_Nemesis,_..._with_boats_of_Sulphur,_Calliope,_Larne_and_Starling,_destroying_the_Chinese_War_Junks,_in_Anson's_Bay,_Jany_7th_1841_PAH8893.jpg"),
         sourceUrl: COMMONS_PAGE("The_Hon._E.I._Co._Iron_Steam_Ship_Nemesis,_..._with_boats_of_Sulphur,_Calliope,_Larne_and_Starling,_destroying_the_Chinese_War_Junks,_in_Anson's_Bay,_Jany_7th_1841_PAH8893.jpg"),
         alt: 'A print of a battle at sea. Wooden Chinese war junks fill the scene; one in the center blows apart in flames, and small boats full of sailors row among them. Off to the right lies a dark steamship with a smoking funnel.',

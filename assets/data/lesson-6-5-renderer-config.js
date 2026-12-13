@@ -53,7 +53,7 @@
     },
     {
       "title": "The Nemesis in Anson's Bay, 1841",
-      "label": "Print · painted and engraved by Edward Duncan, published in London, 30 May 1843 · National Maritime Museum, Greenwich",
+      "label": "Print · by Edward Duncan, published in London, 30 May 1843 · National Maritime Museum, Greenwich",
       "url": "../assets/images/commons/the-hon-e-i-co-iron-steam-ship-nemesis-with-boats-of-sulphur-calliope-30f381.jpg",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Hon._E.I._Co._Iron_Steam_Ship_Nemesis,_..._with_boats_of_Sulphur,_Calliope,_Larne_and_Starling,_destroying_the_Chinese_War_Junks,_in_Anson's_Bay,_Jany_7th_1841_PAH8893.jpg",
       "alt": "A print of a battle at sea. Wooden Chinese war junks fill the scene; one in the center blows apart in flames, and small boats full of sailors row among them. Off to the right lies a dark steamship with a smoking funnel.",

@@ -423,7 +423,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "eyebrow": "V · Who Organized the Trade? · Egypt",
       "title": "Egypt: debt, then an army.",
       "footer": "Control through **debt** ended in an **army**.",
-      "kc": "KC-5.1.II.C",
+      "kc": "KC-5.2.I.E",
       "template": {
         "beats": [
           {
@@ -436,7 +436,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "1876",
-            "text": "European **creditors** begin overseeing Egypt's debts."
+            "text": "A commission for Egypt's **creditors** begins overseeing its debts."
           },
           {
             "label": "1882",

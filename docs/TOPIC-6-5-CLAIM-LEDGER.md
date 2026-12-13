@@ -135,3 +135,18 @@ Page truth found 6 defects and 7 suggestions; history found 14 defects and 7 dou
 ### Pass 2 (2026-12-13): fresh pair on a new packet
 
 Both pass 2 reviewers stopped partway on a weekly usage limit (HTTP 429). They were resumed, not relaunched, so their earlier reading was kept.
+
+Page truth (sonnet), pass 2: 9 findings and 4 suggestions.
+
+| # | Finding | Disposition |
+|---|---|---|
+| PT2-1 | DR: "Britain never again used force against Argentina" is false (1982) | Already fixed after the packet was captured, from the topic-audit absolutes report (commit aa56921d): "did not use force against Argentina again in this period". |
+| PT2-2 | DR comparison card sends students to "the chartered companies of Topic 4.3", which is the Columbian Exchange | Fixed: "of Unit 4 (Topics 4.4 and 4.5)", checked against `scripts/lib/ced-source/unit-4.js`. |
+| PT2-3 | Buenos Aires card calls "$40,000,000 gold" Argentine gold pesos, which the plate does not name | Rejected: the dollar sign was the Argentine peso's sign, and the arithmetic fits the 1881 gold peso (1.4516 g fine gold against 7.3224 g in a pound sterling, about 5.04 pesos to the pound; £8,000,000 is about $40,300,000). The caption explains the plate's own figure; it adds no new claim beyond that. |
+| PT2-4 | "Those were places where large independent states ... still ruled" gives a reason the CED does not give, and is false for India and much of Asia | Fixed on all three surfaces (F10, lecture card 1, slide 7 notes): "Two of the clearest cases are places whose own governments still ruled: China's Qing Empire and the new republics of Latin America." |
+| PT2-5 | DR opening: "in both, foreign capital built the railways and held the debt" overreaches for China before 1900 | Fixed: "foreigners came to control key parts of the economy: in China the treaty ports and the trade they handled, in Argentina the railways and much of the debt." |
+| PT2-6 | Map prompt "Pick two places that were not ruled as colonies" invites the Niger Delta, a protectorate | Fixed: "Pick two places on the map that kept their own governments: China, Argentina or Egypt." |
+| PT2-7 | Skill Builder gives away step 1 (names Madero, Hawkshaw, Barings) | Adopted (also raised in pass 1 as a suggestion): the parenthetical now reads "(the card and the First & 10 tell you)". |
+| PT2-8 | Slide 16 timeline text sits over the lower medal | Rejected as a defect: the text sits on the template's dark scrim and reads clearly in the 1920 by 1080 screenshot; no contrast failure. While checking it, the 1876 step was found still saying "European creditors begin overseeing", missed in pass 1; fixed to "A commission for Egypt's creditors begins overseeing its debts." |
+| PT2-9 | Slide 16 carries the KC-5.1.II.C banner but its content (loans, creditors, occupation) is KC-5.2.I.E | Fixed: banner now KC-5.2.I.E. KC-5.1.II.C stays banded on slides 8, 15 and 17. |
+| PT2-s | Deep reading register; slide 18 template; Nemesis "painted and engraved"; Huergo 1881 and Madero 1882 | Register: optional reading, kept. Slide 18: by design (pass 1 PT1). Nemesis: adopted, label now "by Edward Duncan" (the lettering gives Duncan, but "engraved" is not on file). Huergo and Madero dates: compatible with Congress approving Madero's plan in 1882; kept. |

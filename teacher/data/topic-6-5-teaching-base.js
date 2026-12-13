@@ -381,7 +381,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         land: [
           'When an industrial state or its businesses control another country\'s trade or money without ruling it, historians call it economic imperialism. The Key Concept says industrialized states and businesses within those states practiced it: a company or a bank could do it as well as a government.',
-          'The CED says "primarily in Asia and Latin America." Those were places where large independent states, China\'s Qing Empire and the new republics of Latin America, still ruled. Primarily means mostly, not only: Egypt, in section V, is a case too.',
+          'The CED says "primarily in Asia and Latin America." Two of the clearest cases are places whose own governments still ruled: China\'s Qing Empire and the new republics of Latin America. Primarily means mostly, not only: Egypt, in section V, is a case too.',
           'Keep the contrast with 6.2: a colony has a foreign government. Here the country keeps its own rulers, and someone else sets the terms of its trade.'
         ],
         ask: 'Which row is the real difference?',
@@ -650,13 +650,13 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       phase: 'egypt', kind: 'cine-lower', eyebrow: 'V · Who Organized the Trade? · Egypt',
-      kc: 'KC-5.1.II.C', title: 'Egypt: debt, then an army.',
+      kc: 'KC-5.2.I.E', title: 'Egypt: debt, then an army.',
       footer: 'Control through **debt** ended in an **army**.',
       template: {
         beats: [
           { label: '1869', text: 'The **Suez Canal** opens, built partly with borrowed money.' },
           { label: '1875', text: 'Deep in debt, Isma\'il sells Egypt\'s **canal shares** to Britain.' },
-          { label: '1876', text: 'European **creditors** begin overseeing Egypt\'s debts.' },
+          { label: '1876', text: 'A commission for Egypt\'s **creditors** begins overseeing its debts.' },
           { label: '1882', key: true, text: 'After Urabi\'s revolt, **Britain invades** and occupies Egypt.' }
         ]
       },
