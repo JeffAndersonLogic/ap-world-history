@@ -467,7 +467,7 @@ window.BEHISTORICAL_TEACHING = {
           { label: 'Centuries', text: 'Their droppings, **guano**, pile up and dry.' },
           { label: 'Why it sold', text: 'Rich in **nitrogen**, a strong fertilizer.' },
           { label: 'Buyers', text: 'From the **1840s**, farmers in Britain and the United States.' },
-          { label: 'The seller', key: true, text: 'Peru\'s **government** owned the guano and controlled its sale.' }
+          { label: 'The seller', key: true, text: 'Peru\'s government owned the **guano** and controlled its sale.' }
         ],
         links: ['so', 'and', 'so', 'and']
       },
@@ -535,7 +535,7 @@ window.BEHISTORICAL_TEACHING = {
         events: [
           { year: 1867, label: '1867', text: 'A diamond is found near the Orange River.' },
           { year: 1871, label: '1871', text: 'Miners rush to **Kimberley** and dig the "Big Hole."' },
-          { year: 1889, label: '1889', text: 'One company, Cecil Rhodes\'s **De Beers**, controls all the Kimberley mines.' }
+          { year: 1889, label: '1889', text: 'Cecil Rhodes\'s **De Beers** controls all the Kimberley mines.' }
         ]
       },
       notes: {

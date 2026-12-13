@@ -269,7 +269,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "label": "The seller",
             "key": true,
-            "text": "Peru's **government** owned the guano and controlled its sale."
+            "text": "Peru's government owned the **guano** and controlled its sale."
           }
         ],
         "links": [
@@ -325,7 +325,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "year": 1889,
             "label": "1889",
-            "text": "One company, Cecil Rhodes's **De Beers**, controls all the Kimberley mines."
+            "text": "Cecil Rhodes's **De Beers** controls all the Kimberley mines."
           }
         ]
       }
