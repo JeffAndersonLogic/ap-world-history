@@ -94,22 +94,22 @@ Strong answer checklist: Choose two exports from different environments. Name th
 
 ## 6.5 Economic Imperialism
 
-**Where this sits.** Unit 6: Consequences of Industrialization, c. 1750 to c. 1900. Explain how economic factors contributed to the development of the global economy from 1750 to 1900.
+**Where this sits.** Unit 6: Consequences of Industrialization, c. 1750 to c. 1900. Explain how various economic factors contributed to the development of the global economy from 1750 to 1900.
 
 **College Board key concepts.**
 - Unit 6: Learning Objective E (Learning Objective): Explain how various economic factors contributed to the development of the global economy from 1750 to 1900.
 - KC-5.2.I.E (Economic Systems): Industrialized states and businesses within those states practiced economic imperialism primarily in Asia and Latin America. Illustrative examples: Britain and France expanding their influence in China through the Opium Wars, The construction of the Port of Buenos Aires with the support of British firms.
 - KC-5.1.II.C (Economic Systems): Trade in some commodities was organized in a way that gave merchants and companies based in Europe and the U.S. a distinct economic advantage. Illustrative examples: Opium produced in the Middle East or South Asia and exported to China, Cotton grown in South Asia and Egypt and exported to Great Britain and other European countries, Palm oil produced in sub-Saharan Africa and exported to European countries, Copper extracted in Chile.
 
-**Expected evidence terms.** British and French pressure on China through the Opium Wars, British investment in the port of Buenos Aires, Cotton exports from South Asia and Egypt, Palm oil and copper commodity chains.
+**Expected evidence terms.** economic imperialism, colony, without ruling, industrial, states, businesses, company, companies, merchants, China, Qing, emperor, opium, tea, silver, East India Company, Bengal, Calcutta, smuggled, Lin Zexu, 1839, Canton, Opium War, Opium Wars, Nemesis, Treaty of Nanjing, 1842, unequal treaty, unequal treaties, treaty port, treaty ports, Hong Kong, tariff, tariffs, extraterritoriality, France, 1856, 1860, Argentina, Buenos Aires, docks, port, Madero, Hawkshaw, Barings, London, railways, investment, loans, landowners, 1890, cotton, India, Egypt, Alexandria, banks, ships, palm oil, Liverpool, Jaja, Opobo, 1887, exile, advantage, economic, factor, factors, push, because, so, led to, which led to, caused, factories, buyers, markets, raw materials, money, invest, lend, debt, creditors, tool, war, warships, treaty, treaties, unequal, ports, credit, control, terms, profit, profits, gained, Suez, 1882, world economy, global economy, finished goods, Europe, United States, Britain, flag.
 
-**AP skill focus.** Comparison and causation practice.
+**AP skill focus.** Contextualization practice.
 
-**Checkpoint 1 prompt.** Explain how British and French pressure on China through the Opium Wars and British investment in the port of Buenos Aires illustrate the learning objective.
-Strong answer checklist: Answer the objective Use specific evidence Explain the relationship
+**Checkpoint 1 prompt.** Answer in four steps. (1) Explain what economic imperialism means, and how it is different from ruling a place as a colony. (2) China: explain how the opium trade, the Opium Wars and the unequal treaties let Britain, and later France, set the terms of China's trade. Name TWO things China could no longer control, and one thing it kept. (3) Argentina: explain how British engineers, banks and companies built the Buenos Aires docks and railways, and say one reason historians argue about whether this was empire. (4) Choose ONE commodity: opium, cotton or palm oil. Explain which steps of its trade merchants or companies in Europe or the United States controlled, and what happened when someone challenged them.
+Strong answer checklist: Define economic imperialism against colonial rule. China: the opium trade, the wars and the treaties; what China lost and kept. Argentina: British money, docks and railways; why historians argue. One commodity: which steps were controlled, and what happened to a challenger.
 
-**Checkpoint 2 prompt.** Develop an argument in response to: Explain how economic factors contributed to the development of the global economy from 1750 to 1900.
-Strong answer checklist: Defensible thesis Two explained examples Meaningful qualification
+**Checkpoint 2 prompt.** Explain how various economic factors contributed to the development of the global economy from 1750 to 1900. (1) Name TWO economic factors that pushed industrial states and their businesses to reach for other countries' trade (for example: factories that needed buyers or raw materials, merchants who needed something to sell, banks with money to lend). (2) Choose TWO cases from different regions (China, Argentina, Egypt or the palm oil trade). For each, explain the tool used to set the terms of trade: war and treaties, loans and investment, or control of the ships, credit and markets. (3) For each case, explain who gained most, and what the people of that place kept or gained. (4) Finish with one sentence on what the world economy looked like by 1900 because of this. Connect each step with because, so, or which led to.
+Strong answer checklist: Name two economic factors behind the push. For two cases, explain the tool that set the terms. Say who gained most, and what the place kept or gained. End on what the world economy looked like by 1900.
 
 ## 6.6 Causes of Migration
 

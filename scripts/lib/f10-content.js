@@ -437,88 +437,131 @@ module.exports = {
     ]
   },
   "6.5": {
-    "deck": "How industrialized states and businesses controlled distant economies without planting a flag, through opium and unequal treaties in China, the leash of foreign debt in Egypt, the Ottoman Empire, and Latin America, and commodity chains that captured the profits of cotton, palm oil, and copper in Europe and the United States.",
+    "titleHtml": "Who Set <em>the Terms?</em>",
+    "supportHeadings": {
+      "before": "The Story to Hold Onto",
+      "target": "Question for Today"
+    },
+    "padQuestionNumbers": true,
+    "checkBadge": "Check Your Thinking",
+    "checkTitle": "Three Questions, Supported Answers Only",
+    "deck": "An industrial country did not have to rule a place to control its trade. With warships and treaties, with loans and investment, and by owning the ships, the credit and the markets, industrial states and their companies set the terms of trade in places they never ruled. Whoever set the terms kept the advantage.",
     "skillTags": [
       "Causation",
-      "Continuity and Change"
+      "Contextualization"
     ],
     "support": {
-      "beforeYouRead": "As you read, track how power operated <em>without</em> conquest. Watch three instruments: (1) <strong>Trade coercion</strong>, opium, gunboats, and unequal treaties that pried open markets on foreign terms. (2) <strong>Finance</strong>, loans, defaults, and foreign control of a state's customs and tax revenue. (3) <strong>Investment</strong>, foreign-owned railways, ports, and commodity chains that linked export zones to Atlantic markets. For each case, ask a single question: who set the terms of exchange, and where did the profits end up?",
-      "readingTarget": "By the end you should be able to explain how economic factors shaped the global economy from 1750 to 1900; use specific evidence, the Opium Wars and the Treaty of Nanjing, the Chinese Maritime Customs Service, the Caisse de la Dette in Egypt, the Ottoman Public Debt Administration, British investment in Buenos Aires, and the cotton, palm oil, and copper commodity chains, to prove that control could be exercised through markets rather than annexation; and connect these developments to the ECN thematic focus that societies are shaped by how they produce, exchange, and consume."
+      "beforeYouRead": "<strong>Three questions for every case.</strong> As you read, make a table on notebook paper with four columns: <strong>Case, The push (what did the industrial country or its businesses want?), The tool (how did they get it?), and Who set the terms?</strong> Add a row for each case you meet: China, Argentina, Egypt and palm oil.",
+      "readingTarget": "How did industrial countries and their companies come to control the trade of places they did not rule, and how did that shape the world economy between 1750 and 1900?"
     },
     "vocab": [
       "Economic Imperialism",
-      "Informal Empire",
-      "Spheres of Influence",
-      "Unequal Treaties",
+      "Investment",
+      "Opium",
       "Opium Wars",
-      "Treaty of Nanjing",
-      "Treaty Ports",
+      "Unequal Treaty",
+      "Treaty Port",
+      "Tariff",
       "Extraterritoriality",
-      "Chinese Maritime Customs Service",
-      "Ottoman Public Debt Administration",
-      "Caisse de la Dette",
-      "Suez Canal",
-      "Commodity Chain",
-      "Egyptian Cotton"
+      "Creditor",
+      "Commodity"
     ],
     "sections": [
       {
-        "label": "Causation, KC-5.2.I.E",
-        "heading": "Empire Without a Flag: Opium, Gunboats, and the Opening of China",
+        "label": "The Question",
+        "heading": "A Trade Without a Flag",
         "paragraphs": [
-          "By the nineteenth century, the industrialized states of Europe and the United States had built economies hungry for markets, raw materials, and safe places to invest capital. They did not always need to raise a flag to get them. Historians call the resulting system <span class=\"kt\">economic imperialism</span>, or <span class=\"kt\">informal empire</span>: control exercised through trade, finance, and investment rather than formal colonial rule. A state could keep its emperor, its army, and its borders on the map, and still find its most important choices dictated from abroad. The instruments were subtle but powerful: loans, foreign-owned railways, control of customs revenue, and treaties signed under the muzzle of naval guns. The central question of the whole topic follows from this: not whether trade occurred, but <em>who set its terms.</em>",
-          "China offers the clearest case of trade opened by force. Europe wanted Chinese tea, silk, and porcelain, but China wanted little from Europe in return and demanded payment in silver, draining bullion out of British hands. To reverse that flow, British merchants ran a massive, illegal trade in Indian-grown opium into China, addicting hundreds of thousands and pulling the silver back. When the Qing commissioner Lin Zexu seized and destroyed some twenty thousand chests of opium at Canton in 1839, Britain answered with war in the name of free trade. The <span class=\"kt\">Opium Wars</span>, the first from 1839 to 1842, the second from 1856 to 1860, pitted steam-powered iron warships and modern artillery against a Qing state that could not match them at sea. Military defeat forced the Qing government to the negotiating table on terms it never would have accepted freely, exposing the gap between an industrialized navy and a vast but agrarian empire.",
-          "The <span class=\"kt\">Treaty of Nanjing</span> of 1842 and the settlements that followed became the model for a whole class of <span class=\"kt\">unequal treaties</span>. They ceded Hong Kong to Britain, imposed a crushing indemnity, and opened a string of <span class=\"kt\">treaty ports</span>, Canton, Shanghai, and others, where foreigners could live and trade. Later provisions capped Chinese tariffs at a low fixed rate, so the Qing could not protect its own producers, and granted <span class=\"kt\">extraterritoriality</span>, meaning foreign nationals answered to their own consular courts, not Chinese law. Even China's customs houses came under foreign management through the <span class=\"kt\">Chinese Maritime Customs Service</span>, led for decades by the British official Robert Hart, which collected the tariff revenue that guaranteed foreign loans.",
-          "By the 1890s these openings hardened into <span class=\"kt\">spheres of influence</span>, regions where a single foreign power claimed priority over railways, mines, and loans. Britain dominated the Yangzi valley, Russia the northeast, Germany the Shandong coast, France the southwest. The Qing dynasty was never formally colonized; it retained its throne and its territory. Yet it had lost control over its tariffs, its courts for foreigners, its customs revenue, and its coastal commerce. That is precisely what makes China the defining example of the CED claim that <strong>industrialized states and businesses practiced economic imperialism in Asia</strong>: the machinery of sovereignty survived, but the levers had been moved offshore."
+          "Topic 6.4 ended with a question: selling raw goods and buying finished ones sounds like a fair trade, so who set the terms? Today's question is how industrial countries and their companies came to control the trade of places they did not rule, and how that shaped the world economy between 1750 and 1900.",
+          "By the 1800s Britain's factories made more cloth, iron and machines than people in Britain could buy, and they needed raw materials from abroad. So the industrial countries wanted three things from the rest of the world: <strong>buyers</strong> for their goods, <strong>cheap raw materials</strong>, and places for <span class=\"kt\">investment</span>, putting money into a business, a loan or a project abroad to earn a profit. Their banks and investors had piled up money to invest.",
+          "Sometimes an industrial country took a place and ruled it as a colony (Topic 6.2). But often it did not need to. When an industrial state or its businesses control another country's trade or money without ruling it, historians call it <span class=\"kt\">economic imperialism</span>. The College Board says it happened \"primarily in Asia and Latin America\", where large independent states, like China's Qing Empire and the new republics of Latin America, still ruled. <em>Primarily</em> means mostly, not only: Egypt is a case too."
         ],
         "callout": {
-          "label": "AP Skill, Causation",
-          "html": "The CED states that <strong>industrialized states and businesses practiced economic imperialism in Asia and Latin America.</strong> The exam rewards explaining the <em>mechanism</em>, not just naming a war. A strong answer traces the causal chain: an industrial navy wins the Opium Wars, which forces unequal treaties, which impose treaty ports, fixed tariffs, and extraterritoriality, so control follows from commerce and coercion, not annexation. State the tool AND what it did to Chinese sovereignty."
+          "label": "AP Thinking, Causation",
+          "html": "The College Board asks you to explain how <strong>various economic factors</strong> shaped the world economy. An economic factor is about money and trade: factories needing buyers, merchants needing something to sell, banks with money to lend. For every case, ask three questions: <strong>What was the push? What was the tool? Who set the terms?</strong>"
         }
       },
       {
-        "label": "Continuity and Change, KC-5.2.I.E",
-        "heading": "The Leash of Debt: Egypt, the Ottoman Empire, and Latin America",
+        "label": "China, Part One",
+        "heading": "Tea, Silver and Opium",
         "paragraphs": [
-          "If gunboats opened China, debt did much of the work elsewhere. Rulers eager to modernize, to build railways, canals, harbors, telegraphs, and armies on the European model, borrowed heavily from banks in London and Paris at high interest, often on terms that left only a fraction of each loan in the borrower's hands after fees and discounts. When export earnings faltered or interest payments outran revenue, governments defaulted, and their European creditors demanded direct control over the state's finances as the price of rescue. The result was a familiar pattern: a sovereign government surrendered command of its own treasury, especially its customs and tax revenue, to foreign bondholders who now stood first in line for its money. This was economic imperialism working through the ledger rather than the cannon, and it bound Egypt, the Ottoman Empire, and much of Latin America to Europe's financial capitals.",
-          "Egypt is the sharpest example. Under the khedive Ismail, Egypt borrowed enormous sums to modernize and to build the <span class=\"kt\">Suez Canal</span>, opened in 1869. When the debts became unpayable, Ismail sold Egypt's canal shares to the British government in 1875, handing London a strategic stake in the waterway to India. In 1876 European creditors established the <span class=\"kt\">Caisse de la Dette</span> Publique, and Britain and France imposed \"dual control\" over Egyptian finances, effectively running the country's budget to guarantee repayment. When a nationalist revolt threatened this arrangement, Britain invaded and occupied Egypt in 1882, a case where informal financial control hardened into outright military rule.",
-          "The Ottoman Empire followed a parallel road. Decades of borrowing to fund reform, modernization, and costly wars ended in a formal default in the mid-1870s that shut the empire out of European credit markets. In 1881 European creditors created the <span class=\"kt\">Ottoman Public Debt Administration</span>, a body staffed by foreign bondholders' representatives that collected major streams of Ottoman revenue, from tobacco, salt, silk, fishing, and stamp duties, directly, before the money ever reached the sultan's treasury. At its height the Administration employed thousands of officials and controlled a meaningful share of the empire's total income. The empire kept its sultan and its capital at Istanbul, but a foreign commission now skimmed its tax base at the source and reassured European investors that their bonds would be paid. Contemporaries began calling the Ottoman state the \"sick man of Europe,\" a label that was as much a financial diagnosis as a political one.",
-          "Latin America shows the same forces working through investment rather than conquest. After independence, states such as Argentina welcomed British capital to build the infrastructure of an export economy. British firms financed and often owned the railways and the modernized port of <span class=\"kt\">Buenos Aires</span>, links designed to move beef, hides, and wheat outward to Atlantic markets rather than to knit the domestic economy together. Argentina was never a British colony, yet its credit, shipping, and much of its infrastructure depended on London, a relationship so tight that the Baring banking crisis of 1890 was triggered by Argentine debt. This is <em>continuity within change</em>: new railways and booming exports were genuine, but the older pattern of profits and decisions concentrating abroad endured."
+          "People in Britain drank more and more Chinese tea, but China wanted few British goods, so British merchants paid for tea with silver. The merchants needed something China would buy. They found <span class=\"kt\">opium</span>, a drug made from poppies.",
+          "The trade was carefully organized. The East India Company, the British trading company that ruled much of India, grew opium in Bengal and sold it at auction in Calcutta to private British merchants. They carried it to China and smuggled it in, because China had banned it. American merchants carried opium from the Ottoman Empire, in the Middle East. Opium coming into China rose from about 4,000 chests a year in 1790 to about 40,000 by the late 1830s, and Chinese officials blamed it for addiction and for the silver flowing out of China.",
+          "In 1839 the emperor's commissioner, <strong>Lin Zexu</strong>, seized more than 20,000 chests of opium from foreign merchants at Canton and destroyed it. Britain sent warships. In the first of the <span class=\"kt\">Opium Wars</span> (1839 to 1842), British steam warships and guns, among them the East India Company's iron steamship <em>Nemesis</em>, beat China's war junks and forts."
         ],
         "callout": {
-          "label": "AP Skill, Continuity and Change",
-          "html": "The CED extends economic imperialism to <strong>Latin America</strong> as well as Asia, and the debt cases show why. A top response distinguishes the <em>change</em>, real railways, ports, and export growth financed by foreign capital, from the <em>continuity</em>, control over credit, revenue, and profit remaining in Europe. Naming a specific institution (the Caisse de la Dette, the Ottoman Public Debt Administration, British ownership of the Buenos Aires port) is what turns a vague claim into evidence that earns points."
+          "label": "AP Thinking, Causation",
+          "html": "Look at who ran each step of the opium trade: a British company grew it and sold it, and British and American merchants carried it. China's government had banned it and could not stop it. <strong>That is a trade organized to give merchants and companies from Britain and the United States the advantage</strong>, and when China tried to end it, a war followed."
         }
       },
       {
-        "label": "Continuity and Change, KC-5.1.II.C",
-        "heading": "Chains of Commodities: Cotton, Palm Oil, and Copper",
+        "label": "China, Part Two",
+        "heading": "The Unequal Treaties",
         "paragraphs": [
-          "Behind the treaties and the loans lay a global trading system built to serve one end. The CED puts it plainly: <strong>global commodity trade was organized to benefit merchants and companies in Europe and the United States.</strong> A <span class=\"kt\">commodity chain</span> is the full sequence that carries a raw material from the field or mine, through processing and shipping, to the final consumer. In the nineteenth century these chains were engineered so that colonies and dependent economies produced cheap raw materials, while the profitable stages, financing, insurance, shipping, manufacturing, and sale of finished goods, were captured in industrial centers like Manchester, London, and the ports of the United States.",
-          "Cotton is the textbook illustration. India had long been the world's great exporter of finished cotton cloth, but British policy and the flood of cheap Lancashire textiles reversed the relationship: India was pushed toward exporting <em>raw</em> cotton and importing British cloth, a wrenching decline for its once-dominant weaving trade, though hand weaving survived on a smaller scale. Historians still weigh how much of the change came from British policy and how much from cheaper machine-made cloth. When the American Civil War of 1861 to 1865 cut off Southern cotton to British mills, demand for <span class=\"kt\">Egyptian cotton</span> exploded, drawing Egypt deeper into a single-crop export economy tied to Lancashire's needs, and, when prices later collapsed, deeper into the debt trap described above. The cotton chain fed British factories; the value added by spinning and weaving stayed in Britain.",
-          "Two other chains show the same design. In West Africa, the abolition of the Atlantic slave trade pushed European merchants toward so-called \"legitimate commerce,\" above all <em>palm oil</em> from the Niger Delta, which lubricated industrial machinery and made the soap and candles that a growing European middle class demanded. African brokers and coastal states organized the collection of the oil, but British firms controlled the shipping and set the prices in Liverpool, and by late century British force increasingly pushed past the African middlemen to seize the trade directly. In the Andes, Chile emerged as a leading exporter of <em>copper</em>, a metal industrial economies craved for wiring, coinage, and machinery, while British merchants and capital dominated its financing, smelting technology, and shipment. In each case, African and Latin American producers supplied a raw material whose price, transport, and ultimate use were governed from abroad, and the profits of the finished product accrued far from the point of production.",
-          "Put the three sections together and the logic of the topic is complete. Trade coercion cracked open China; finance harnessed Egypt, the Ottoman Empire, and Argentina; and commodity chains channeled cotton, palm oil, and copper toward industrial profit centers. Economic imperialism built real things, railways, ports, canals, and expanding trade, so its record is not simply one of extraction. But control over credit, shipping, prices, and profits remained, again and again, in Europe and the United States. That is the ECN thematic focus in its starkest nineteenth-century form: societies were reshaped less by who governed them than by how they were made to produce, exchange, and consume."
+          "The <strong>Treaty of Nanjing</strong> (1842) ended the war. China had to open five ports to British merchants, give the island of Hong Kong to Britain, and pay $21 million, six million of it for the opium Lin had destroyed. It ended the old system that let foreigners trade only through licensed Chinese merchants at Canton, and it promised a fixed, published <span class=\"kt\">tariff</span>, the tax a country charges on goods coming in or going out. A port opened to foreign trade by a treaty like this is called a <span class=\"kt\">treaty port</span>.",
+          "A second treaty in 1843 set China's tariffs low (five percent on goods the list did not name). It also gave Britain <span class=\"kt\">extraterritoriality</span>: British subjects in China were tried in British consuls' courts, not Chinese courts. And it promised Britain any right China gave another country. Historians call treaties like these <span class=\"kt\">unequal treaties</span>: China signed them after losing a war, and they gave rights to foreigners and none back.",
+          "In the Second Opium War (1856 to 1860), <strong>Britain and France</strong> fought China together and forced more: eleven more treaty ports, foreign diplomats living in Beijing, and the opium trade made legal. <strong>China kept its emperor and almost all its land. But it could no longer set its own tariffs, judge foreigners on its own soil, or keep opium out.</strong>"
         ],
         "callout": {
-          "label": "AP Skill, Argumentation",
-          "html": "The learning objective asks you to <strong>explain how economic factors contributed to the development of the global economy from 1750 to 1900.</strong> The strongest arguments hold two truths at once: economic imperialism generated genuine infrastructure and trade growth AND concentrated profit and control abroad. Use a commodity chain, Indian and Egyptian cotton feeding Lancashire, Niger Delta palm oil, Chilean copper, as your evidence, then push to complexity by acknowledging what producers gained even as the terms of exchange were set elsewhere."
+          "label": "AP Thinking, Contextualization",
+          "html": "To contextualize, set one event inside the bigger story around it. The Treaty of Nanjing (1842) sits inside a bigger story: Britain's factories needed buyers, Britain's tea drinkers needed silver to pay China, and British merchants had found opium to sell instead. <strong>That bigger story explains why a war about opium ended in a treaty about ports and tariffs:</strong> what Britain wanted from China was trade on its own terms."
+        }
+      },
+      {
+        "label": "Argentina",
+        "heading": "A Port Built With British Money",
+        "paragraphs": [
+          "Argentina had been independent since the 1810s, and it sold beef, hides, wool and later wheat to Britain (Topic 6.4). But Buenos Aires sat on a wide, shallow river. Big ships had to anchor about twelve miles out, and goods came ashore in small boats or in carts driven out into the water.",
+          "In 1882 Argentina's Congress approved a plan for new docks from a merchant named <strong>Eduardo Madero</strong>. The plan was drawn by a British engineer, Sir John Hawkshaw, and the money was raised in London through <strong>Barings</strong>, a British bank. Work began in 1887; the first dock opened in 1889 and the last in 1897. British companies built and owned many of Argentina's railways, most of them by the early 1900s, and the main lines ran to Buenos Aires and its port.",
+          "Argentina was never a colony. Its own leaders invited the British money, and its landowners grew rich selling beef and wheat. But the loans had to be repaid in London. In 1890 the boom collapsed: Barings, which had lent heavily to Argentina, nearly went bankrupt, and Argentina's economy shrank by about a tenth in a year. <strong>Historians still argue whether this was empire. They agree on where the money, the shipping and the biggest profits were: in Britain.</strong>"
+        ],
+        "callout": {
+          "label": "AP Thinking, Causation",
+          "html": "Here the tool was not a warship but <strong>investment</strong>. A strong answer keeps both halves: Argentina's leaders chose the British money and its landowners gained, <em>and</em> the loans, the ships and the biggest profits were British. Ask of any case: <strong>who decided, and who gained most?</strong>"
+        }
+      },
+      {
+        "label": "Cotton and Palm Oil",
+        "heading": "Who Organized the Trade?",
+        "paragraphs": [
+          "The College Board also says that trade in some goods was organized to give merchants and companies in Europe and the United States the advantage. A <span class=\"kt\">commodity</span> is a raw good bought and sold in bulk, like cotton or palm oil. The question is not who grew it, but who controlled the steps that made the most money: the ships, the loans, the markets, and the factories that turned it into finished goods.",
+          "<strong>Cotton.</strong> India had been the world's great maker of cotton cloth; by the 1800s it sent raw cotton to Britain and bought back British machine-made cloth (Topic 5.4). In Egypt, cotton (Topic 6.4) became by far the largest part of what Egypt sold abroad, and European firms ran the export houses of Alexandria and the banks that bought the crop for shipment overseas. Egypt's ruler, Isma'il, borrowed huge sums from European banks to build railways, canals and the Suez Canal, which opened in 1869. In 1875, deep in debt, he sold Egypt's shares in the canal to Britain. In 1876 a commission of European <span class=\"kt\">creditors</span>, the people and banks a debt is owed to, began overseeing Egypt's debts. In 1882, after an Egyptian revolt led by Ahmed Urabi, Britain invaded and occupied Egypt. <strong>Control through debt ended in an army.</strong>",
+          "<strong>Palm oil.</strong> African brokers ran the palm oil trade inland (Topic 6.4), but European firms owned the ships, and the oil was sold in Britain, above all in Liverpool. When palm oil prices fell in the 1880s, British firms wanted to buy straight from the producers. <strong>Jaja of Opobo</strong>, who had been enslaved as a boy and rose to become a broker-king, sold palm oil directly to British buyers and taxed British traders. In 1887 a British vice-consul invited him to talks, seized him aboard a British ship, and had him sent into exile, in the end to the Caribbean. The year before, Britain had given the Royal Niger Company a charter to run the trade of the Niger River."
+        ],
+        "callout": {
+          "label": "AP Thinking, Causation",
+          "html": "Economic imperialism did not always mean no force. In China, in Egypt in 1882 and against Jaja in 1887, <strong>when trade or debt did not deliver the terms the British wanted, force followed.</strong> Notice, too, that the College Board says <em>some</em> commodities, not all: not every trade worked this way."
+        }
+      },
+      {
+        "label": "Put It Together",
+        "heading": "Whoever Set the Terms Kept the Advantage",
+        "paragraphs": [
+          "Now ask the three questions of every case. <strong>The push:</strong> factories that needed buyers and raw materials, merchants who needed something to sell, and banks with money to lend. <strong>The tools:</strong> warships and unequal treaties (China), loans and investment (Argentina and Egypt), and control of the ships, the credit and the markets (opium, cotton and palm oil), with force when those were not enough. <strong>Who set the terms:</strong> industrial states and their companies, in places they did not rule.",
+          "What came next was a world economy in which much of Asia, Latin America and Africa sold raw goods and food and bought finished goods, while the most profitable steps of the trade (making the goods, shipping them, lending the money) stayed in Europe and the United States. <strong>No flag needed. Whoever set the terms kept the advantage.</strong>",
+          "Goods were not the only thing the new steamships carried. In Topic 6.6: people."
+        ],
+        "callout": {
+          "label": "AP Thinking, Causation",
+          "html": "Use this shape for any case: \"<strong>Because ___ (the push), ___ (the industrial state or company) used ___ (the tool) to control ___, so ___ set the terms and gained ___.</strong>\""
         }
       }
     ],
-    "takeaway": "Topic 6.5 is one argument in three moves. First, coercion: the Opium Wars and the Treaty of Nanjing forced treaty ports, fixed tariffs, extraterritoriality, and spheres of influence onto a China that kept its throne but lost control of its own commerce. Second, finance: unpayable debt handed Egypt's treasury to the Caisse de la Dette, the Ottoman revenues to the Public Debt Administration, and Argentina's railways and Buenos Aires port to British capital. Third, commodities: cotton, palm oil, and copper chains funneled raw wealth toward Europe and the United States. Empire did not always need a flag, only control of the terms of exchange. That is Economic Systems from 1750 to 1900.",
+    "takeaway": "Between 1750 and 1900, industrial states and their businesses, pushed by factories that needed buyers and raw materials and by banks with money to lend, came to control the trade of places they did not rule, primarily in Asia and Latin America. In China they used war and unequal treaties (the Opium Wars, the Treaty of Nanjing): China kept its emperor but lost control of its tariffs. In Argentina they used investment (British money built the Buenos Aires docks and, by the early 1900s, owned most of the railways), and in Egypt debt that ended in occupation in 1882. The trade in some commodities, such as opium, cotton and palm oil, was organized so that merchants and companies in Europe and the United States held the profitable steps. Whoever set the terms kept the advantage.",
     "questions": [
       {
-        "skill": "Evidence Usage",
-        "text": "Choose ONE case, China after the Opium Wars, Egypt under the Caisse de la Dette, the Ottoman Public Debt Administration, or British investment in Buenos Aires, and describe the specific mechanisms (treaties, loans, customs control, or foreign-owned infrastructure) through which industrialized states or businesses controlled that economy. What does your example reveal about how imperial control could operate without formal colonial rule?"
+        "skill": "Causation",
+        "text": "Choose China or Argentina. Explain what the industrial country or its businesses wanted there (the push) and how they got the power to set the terms of trade (the tool).",
+        "placeholder": "In ___, British merchants or companies wanted ___, so they used ___, which let them..."
       },
       {
         "skill": "Causation",
-        "text": "Explain why industrialized states and businesses so often exercised control through trade, finance, and investment rather than outright annexation between 1750 and 1900. How did instruments like unequal treaties, foreign debt, and commodity chains produce a loss of economic sovereignty even where a government kept its throne and its borders?"
+        "text": "Choose ONE commodity from the reading: opium, cotton or palm oil. Explain one way the trade in it was organized so that merchants or companies in Europe or the United States had the advantage.",
+        "placeholder": "In the ___ trade, ___ controlled ___, which gave them the advantage because..."
       },
       {
-        "skill": "Argumentation",
-        "text": "Make a defensible claim about how economic imperialism shaped the global economy from 1750 to 1900. Then identify one piece of evidence, for example, the real railways, ports, and export growth it produced, that complicates or qualifies your argument about who benefited from the terms of exchange."
+        "skill": "Contextualization",
+        "text": "In 1887 the British seized Jaja of Opobo and sent him into exile. Explain how the bigger story of the palm oil trade in the 1880s helps explain why.",
+        "placeholder": "In the 1880s, the palm oil trade ___. Jaja ___, so the British..."
       }
     ]
   },

@@ -277,48 +277,58 @@ const MODULE07_EVIDENCE = {
         { alt: 'BeHistorical reference map of the world, 1750 to 1900. Shaded regions are labeled with what each sold: COTTON in Egypt, PALM OIL in West Africa, RUBBER in the Amazon and in the Congo basin, GUANO on the coast of Peru and Chile, and MEAT in Argentina and Uruguay. Dots mark Kimberley (diamonds), the Chincha Islands (guano) and Fray Bentos (meat extract). Two numbered arrows run to Britain: 1, meat from Argentina and Uruguay, and 2, palm oil from West Africa.' })
     ]
   },
+  // Rebuilt in the 2026-12-13 build from documents in their own words (claim
+  // ledger): the old cards were author's summaries in the quoted-source plate,
+  // and the photograph was titled "grain silos" when it shows Dock 1's
+  // warehouses and cranes.
   '6.5': {
-    prompt: 'Explain economic imperialism without conquest. Use at least two cards to show how a state could lose control of its own economy, and say what distinguishes this from colonial rule.',
+    prompt: 'Make a claim about who set the terms of trade in places that industrial countries and their companies did not rule. Use at least two cards from different places. For each card, name the push (what the industrial country or its businesses wanted) and the tool (how they got it). Then explain how one card\'s point of view shapes what it can show.',
     cards: [
-      picture('Puerto_madero_silos_1900.jpg', 'Grain silos at Puerto Madero, Buenos Aires, c. 1900',
-        'Photograph of the export docks at Puerto Madero, built in the 1890s by British engineers with British finance, in a country that was never a colony.',
-        'NOTICE the scale of the infrastructure and what it is built to move. INFER whose interests the layout serves. What does a port photograph not show about who owns it or who holds the debt?'),
-      localMap('topic-6-5.svg', 'Economic imperialism and financial control',
-        'BeHistorical reference map. Secondary geographic reconstruction of investment, debt and treaty-port arrangements.',
-        'NOTICE which states appear here that do not appear on a map of colonies. INFER what kind of control does not require a flag. What would you need beyond a map to show that control was real?'),
       { title: 'The Treaty of Nanjing',
-        label: 'Treaty record · China and Britain, 1842',
+        label: 'Treaty · Britain and China, signed 29 August 1842, Articles 2 and 10 (the treaty\'s English text)',
         sourceText: [
-          'China opened treaty ports and paid an indemnity.',
-          'Hong Kong was ceded to Britain.',
-          'China remained a sovereign state throughout.'
+          '“His Majesty the Emperor of China agrees, that British Subjects, with their families and establishments, shall be allowed to reside, for the purpose of carrying on their mercantile pursuits, without molestation or restraint, at the cities and towns of Canton, Amoy, Foochowfoo, Ningpo, and Shanghai ...”',
+          '“His Majesty the Emperor of China agrees to establish at all the Ports which are ... to be thrown open for the resort of British Merchants, a fair and regular Tariff of Export and Import Customs and other Dues ...”'
         ],
-        caption: 'Terms imposed after defeat on a state that was never colonized, which is what makes it the clearest case of this topic.',
-        prompt: 'What is taken here and what is left? Use the card to define economic imperialism against colonial rule.' },
-      { title: 'The Ottoman Public Debt Administration',
-        label: 'Financial institution · established 1881',
+        alt: 'Text plate. Treaty of Nanjing, 29 August 1842, Article 2: “His Majesty the Emperor of China agrees, that British Subjects, with their families and establishments, shall be allowed to reside, for the purpose of carrying on their mercantile pursuits, without molestation or restraint, at the cities and towns of Canton, Amoy, Foochowfoo, Ningpo, and Shanghai.” Article 10: “His Majesty the Emperor of China agrees to establish at all the Ports which are ... to be thrown open for the resort of British Merchants, a fair and regular Tariff of Export and Import Customs and other Dues.”',
+        caption: 'Signed aboard a British warship at Nanjing after China lost the first Opium War. "Mercantile pursuits" means trading; a tariff is a tax on goods coming in or going out.',
+        prompt: 'What does China agree to in these two articles? Who gains from each? China signed this after losing a war: how does that change what the words "agrees" and "fair" can tell you?' },
+      { title: 'The opium trade in the 1911 Britannica',
+        label: 'Encyclopedia · “Opium,” Encyclopaedia Britannica, 11th edition (1910 to 1911)',
         sourceText: [
-          'Foreign creditors gained control over selected Ottoman revenues.',
-          'Debt repayment became an international governance mechanism.'
+          '“... in 1776 the annual export reached 1000 chests, and 5054 chests in 1790. Although the importation was forbidden by the Chinese imperial authorities in 1796 ... the trade continued and had increased during 1820–1830 to 16,877 chests per annum.”',
+          '“... 20,201 chests of opium ... valued at £2,000,000, were destroyed by the Chinese commissioner Lin ... The importation of opium continued and was legalized in 1858.”'
         ],
-        caption: 'A creditors\' body collecting an empire\'s own taxes, inside that empire, with its consent on paper.',
-        prompt: 'How much sovereignty is left when foreign creditors collect the taxes? Compare this mechanism with the treaty in the Nanjing card.' },
-      { title: 'Egypt, debt and occupation',
-        label: 'Financial and political sequence · 1870s to 1882',
+        alt: 'Text plate. “Opium,” Encyclopaedia Britannica, 11th edition, 1910 to 1911: “In 1776 the annual export reached 1000 chests, and 5054 chests in 1790. Although the importation was forbidden by the Chinese imperial authorities in 1796, the trade continued and had increased during 1820 to 1830 to 16,877 chests per annum.” And: “20,201 chests of opium, valued at £2,000,000, were destroyed by the Chinese commissioner Lin. The importation of opium continued and was legalized in 1858.”',
+        caption: 'A British encyclopedia, written about seventy years after the first Opium War. "The annual export" means opium the East India Company sent from India to China each year; "per annum" means each year. Commissioner Lin is Lin Zexu.',
+        prompt: 'How did the opium trade change between 1776 and the 1820s? What did China\'s government do about it in 1796, and did it work? What happened to the opium trade after the wars, by 1858?' },
+      { title: 'The Buenos Aires docks in the 1911 Britannica',
+        label: 'Encyclopedia · “Buenos Aires (city),” Encyclopaedia Britannica, 11th edition (1910 to 1911)',
         sourceText: [
-          'Debt gave European creditors growing leverage over Egyptian finances.',
-          'Britain occupied Egypt militarily in 1882.'
+          '“Previously to the construction of the new port, ocean-going vessels of over 15 ft. draught were compelled to anchor in the outer roads some 12 m. from the city ...”',
+          '“... in 1887 work was begun on plans executed by Sir John Hawkshaw for a series of four docks and two basins in front of the city ... The total cost of the new port works up to 1908 was about £8,000,000 sterling ...”'
         ],
-        caption: 'The case where financial control ended in troops, which is the boundary this topic sits on.',
-        prompt: 'Does this card belong in economic imperialism or in conquest? Argue the placement, and say what the sequence implies about the relationship between the two.' },
-      { title: 'British capital in Argentine railways',
-        label: 'Investment record · late nineteenth century',
-        sourceText: [
-          'Foreign capital financed major railway expansion.',
-          'Routes linked export-producing regions to Atlantic ports.'
-        ],
-        caption: 'Infrastructure built by outside investors, laid out to serve export rather than internal connection.',
-        prompt: 'Read the route pattern as evidence of intent. What would an internally focused railway network look like instead, and how would you check?' }
+        alt: 'Text plate. “Buenos Aires (city),” Encyclopaedia Britannica, 11th edition, 1910 to 1911: “Previously to the construction of the new port, ocean-going vessels of over 15 ft. draught were compelled to anchor in the outer roads some 12 m. from the city.” And: “In 1887 work was begun on plans executed by Sir John Hawkshaw for a series of four docks and two basins in front of the city. The total cost of the new port works up to 1908 was about £8,000,000 sterling.”',
+        caption: 'A British encyclopedia. "15 ft. draught" means ships that sat more than 15 feet deep in the water; "12 m." is twelve miles; "£8,000,000 sterling" is eight million British pounds. Sir John Hawkshaw was a British engineer.',
+        prompt: 'What problem did big ships have at Buenos Aires before the new port? Who drew the plans for the docks, and in what money is their cost given? What does that suggest about where the money for the port came from?' },
+      { title: 'The Nemesis in Anson\'s Bay, 1841',
+        label: 'Print · painted and engraved by Edward Duncan, published in London, 30 May 1843 · National Maritime Museum, Greenwich',
+        url: COMMONS("The_Hon._E.I._Co._Iron_Steam_Ship_Nemesis,_..._with_boats_of_Sulphur,_Calliope,_Larne_and_Starling,_destroying_the_Chinese_War_Junks,_in_Anson's_Bay,_Jany_7th_1841_PAH8893.jpg"),
+        sourceUrl: COMMONS_PAGE("The_Hon._E.I._Co._Iron_Steam_Ship_Nemesis,_..._with_boats_of_Sulphur,_Calliope,_Larne_and_Starling,_destroying_the_Chinese_War_Junks,_in_Anson's_Bay,_Jany_7th_1841_PAH8893.jpg"),
+        alt: 'A print of a battle at sea. On the right, a dark iron steamship with paddle wheels and a smokestack fires on wooden Chinese war junks; one junk explodes in flames in the center, and small boats full of sailors row among the wrecks.',
+        caption: 'Its title calls it the East India Company\'s iron steamship Nemesis, with boats from four British warships, destroying Chinese war junks on 7 January 1841, in the first Opium War. The print was dedicated to the Company\'s chairman and directors.',
+        prompt: 'What does the artist show the Nemesis doing? Who owned the ship, and who was the print made for? How might that shape the way the battle is shown?' },
+      { title: 'Dock 1 of the Madero port, Buenos Aires',
+        label: 'Photograph · about 1900, photographer unknown',
+        url: COMMONS('Puerto_madero_silos_1900.jpg'),
+        sourceUrl: COMMONS_PAGE('Puerto_madero_silos_1900.jpg'),
+        alt: 'An old photograph of a dock. A long row of brick warehouses runs along the quay, with hydraulic cranes in front of them and horse-drawn carts below; a painted sign on one building reads DIQUE-1 SECCION-4.',
+        caption: 'Brick warehouses and hydraulic cranes along Dock 1 of the docks built from 1887 to 1897 (the sign reads "DIQUE-1 SECCION-4", Dock 1, Section 4). The file is named "silos", but it shows warehouses.',
+        prompt: 'What was this dock built to do? Look at the cranes, the warehouses and the carts. What can this photograph not tell you about who paid for the dock or who earned the most from it?' },
+      Object.assign(localMap('topic-6-5.svg', 'Who set the terms? 1750 to 1900',
+        'BeHistorical reference map. Shaded regions mark China, Argentina, Egypt, India and the Niger Delta; the key says what happened in each. Four numbered arrows show opium, British money, cotton and palm oil. Places are approximate.',
+        'Which of these places were ruled as colonies, and which were not? Follow the arrows: where did the money come from, and where did the goods go?'),
+        { alt: 'BeHistorical reference map of the world, 1750 to 1900. Shaded regions are labeled CHINA, ARGENTINA, EGYPT, INDIA and NIGER DELTA. Dots mark Canton, Hong Kong, Calcutta, Buenos Aires and Opobo. Four numbered arrows: 1, opium from India to China; 2, British money from Britain to Argentina; 3, cotton from Egypt to Britain; 4, palm oil from the Niger Delta to Britain.' })
     ]
   },
   '6.6': {
@@ -441,12 +451,8 @@ const MODULE07_EVIDENCE = {
 };
 
 const DEEP_READINGS = {
-  // 6.2's, 6.3's and 6.4's deep-reading cards are in their hand-owned lesson
-  // data (since the builds of 2026-12-08, 2026-12-12 and 2026-12-13).
-  '6.5': {
-    title: 'Control Without a Flag',
-    desc: 'A textbook-depth companion on how to detect an empire that appears on no map, why the lasting damage of the Opium War settlement was the fixed tariff and the most-favored-nation clause rather than Hong Kong, how Argentina became economically dependent with no conquest, no treaty and a willing local elite, what a tariff written by your competitor does to an industry, and why Japan had the same unequal treaties and a different century. Optional, and useful when a checkpoint asks you to explain economic factors rather than name them.'
-  },
+  // 6.2's to 6.5's deep-reading cards are in their hand-owned lesson data
+  // (since the builds of 2026-12-08, 2026-12-12 and 2026-12-13).
   '6.6': {
     title: 'Why People Could Go',
     desc: 'A textbook-depth companion on the four things that had to be true at once before a reason to leave became a journey, why the same steamships that carried migrants out carried the grain that ruined their farms, how land tenure and relief policy rather than a plant disease set the death toll in Ireland, the single clause that separates indenture from both slavery and free labor, and why the largest migrations of the age left almost no statistical trace. Optional, and useful when a checkpoint asks why migration patterns varied.'
@@ -556,19 +562,37 @@ const topics = [
   },
   {
     id: '6.5', slug: 'economic-imperialism', title: 'Economic Imperialism', theme: 'Economic Systems',
-    lo: 'Explain how economic factors contributed to the development of the global economy from 1750 to 1900.',
+    // The learning objective and Key Concepts in the CED's own words
+    // (scripts/lib/ced-source/unit-6.js, page 120); the 2026-12-13 build
+    // replaced the paraphrases that stood here (the old lo dropped "various";
+    // the old kc dropped "primarily", "within those states", "some" and
+    // "distinct").
+    lo: 'Explain how various economic factors contributed to the development of the global economy from 1750 to 1900.',
     kc: [
-      ['KC-5.2.I.E', 'Industrialized states and businesses practiced economic imperialism in Asia and Latin America.'],
-      ['KC-5.1.II.C', 'Global commodity trade was organized to benefit merchants and companies in Europe and the United States.']
+      ['KC-5.2.I.E', 'Industrialized states and businesses within those states practiced economic imperialism primarily in Asia and Latin America.'],
+      ['KC-5.1.II.C', 'Trade in some commodities was organized in a way that gave merchants and companies based in Europe and the U.S. a distinct economic advantage.']
     ],
-    cases: ['British and French pressure on China through the Opium Wars', 'British investment in the port of Buenos Aires', 'Cotton exports from South Asia and Egypt', 'Palm oil and copper commodity chains'],
-    first10: ['Empire did not always require a flag. Loans, unequal treaties, foreign-owned railways, treaty ports, and control of customs revenue could limit a state’s choices without formal annexation.', 'After the Opium Wars, treaty provisions opened Chinese ports and constrained Qing tariff and legal authority. In Latin America, foreign firms financed and owned infrastructure that connected export zones to world markets.', 'Economic imperialism created real infrastructure and trade growth, but control over credit, shipping, prices, and profits often remained abroad. The key question is not whether exchange occurred, it is who set its terms.'],
+    cases: ['Britain and France expanding their influence in China through the Opium Wars', 'The construction of the Port of Buenos Aires with the support of British firms', 'Opium produced in the Middle East or South Asia and exported to China', 'Cotton grown in South Asia and Egypt and exported to Great Britain and other European countries', 'Palm oil produced in sub-Saharan Africa and exported to European countries', 'Copper extracted in Chile'],
+    // Since the 2026-12-13 build the 6.5 lesson data is hand-owned, as 6.2's to
+    // 6.4's are (assets/data/lesson-6-5-economic-imperialism.js): this script no
+    // longer writes it, and still writes 6.5's renderer config, reading, shell
+    // and room.
+    handOwned: true,
+    presentation: {
+      title: 'Class Slides: Who Set the Terms?',
+      desc: 'How industrial states and their companies came to control the trade of places they did not rule between 1750 and 1900: the opium trade and the Opium Wars in China, British money and the Buenos Aires docks, debt and occupation in Egypt, and the palm oil trade and Jaja of Opobo. Whoever set the terms kept the advantage.',
+      url: 'presentation-topic-6-5-student.html'
+    },
+    // Rebuilt in the 2026-12-13 build from documented facts only (claim
+    // ledger): the old room, a British syndicate's customs-house loan in 1884,
+    // was invented. The file name is kept so no link breaks.
     scenario: {
-      file: 'the-customs-house-loan.html', title: 'The Customs House Loan', date: 'Buenos Aires, 1884',
-      dilemma: 'Argentina needs capital to expand its port and rail links. A British-led syndicate offers financing in exchange for revenue guarantees and commercial privileges.',
-      roles: ['Argentine finance minister', 'Provincial cattle exporter', 'Dockworker organizer', 'British banking representative'],
-      choices: ['Accept the loan and revenue guarantees to build quickly', 'Renegotiate for local ownership and a shorter concession', 'Fund a smaller public project through domestic taxation', 'Approve the loan only with labor protections and transparent accounts'],
-      evidence: ['Foreign capital financed railways and ports across Latin America.', 'Infrastructure often connected export regions to Atlantic markets rather than domestic markets.', 'Debt and customs guarantees could constrain state policy without annexation.', 'Export growth benefited some landowners and merchants while costs fell unevenly.']
+      file: 'the-customs-house-loan.html', title: 'The Port Vote', date: 'Argentina\'s Congress, Buenos Aires, 1882',
+      dilemma: 'Buenos Aires needs a real port. Congress must choose between two plans: the merchant Eduardo Madero\'s, drawn by a British engineer with the money raised in London, and the Argentine engineer Luis Huergo\'s. You sit with the people who must decide.',
+      roles: ['A senator who must vote on the port', 'Eduardo Madero, a Buenos Aires merchant whose plan uses a British engineer and money raised in London', 'Luis Huergo, an Argentine engineer who runs the works on the Riachuelo, the river on the city\'s south side, and has a plan of his own', 'A landowner who sells beef, hides and wool to Britain and wants them shipped cheaply'],
+      choices: ['Vote for Madero\'s plan: a British engineer\'s design of closed docks in front of the city, with the money raised in London', 'Vote for Huergo\'s plan: an Argentine engineer\'s design of open docks running north from the Riachuelo, which could be extended later', 'Vote to wait, and keep loading ships with boats and carts until the country can pay for a port itself'],
+      evidence: ['Buenos Aires sits on a wide, shallow river. Big ocean ships must anchor about twelve miles out, and goods come ashore in small boats or in carts driven out into the water.', 'Argentina sells more and more beef, hides and wool to Britain, and its trade with Europe is growing.', 'Madero has been to London. A British engineer, Sir John Hawkshaw, has drawn his plan, and money for it can be raised in London through Barings, a British bank that lends to Argentina.', 'Huergo presented his plan for open docks, beginning at the mouth of the Riachuelo, in 1881. Madero presented his in 1882. The two plans have started a fierce argument.', 'A loan raised in London has to be paid back in London, with interest, whatever happens to the price of beef and wool.'],
+      reflection: 'Step out of your role. Answer the three questions from Topic 6.5 about the Buenos Aires port: what was the push, what was the tool, and who set the terms?'
     }
   },
   {
@@ -699,13 +723,7 @@ const moduleArt = (id, slot) => `../assets/images/module-art/unit-6/topic-${id.r
 const TOPIC_ART = '';
 
 const MEDIA = {
-  // 6.2, 6.3 and 6.4 have no entry: their lesson data is hand-owned and names its own pictures.
-  '6.5': {
-    map: instructionalMap('6.5'),
-    photo: 'Puerto_madero_silos_1900.jpg', onCard: 1, onEvidence: 2,
-    photoTitle: 'Grain silos at Puerto Madero, Buenos Aires, c. 1900',
-    photoCaption: 'British capital financed Argentina\'s docks and railways. Economic imperialism could direct an economy without formal colonial rule.'
-  },
+  // 6.2 to 6.5 have no entry: their lesson data is hand-owned and names its own pictures.
   '6.6': {
     map: instructionalMap('6.6'),
     photo: 'Futtle_Rozack.jpg', onCard: 1, onEvidence: 2,
