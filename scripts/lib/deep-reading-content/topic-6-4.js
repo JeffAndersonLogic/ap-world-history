@@ -63,14 +63,14 @@ module.exports = {
           blocks: [
             { p: `<b>Factories.</b> Britain's mills spun cotton, but no cotton grew in Britain. Soap and candle makers needed oils, and machines needed grease. After <span class="num">1839</span>, when Charles Goodyear found a way to make rubber tough and stretchy, factories wanted rubber too. None of these could be grown or dug in Britain in the amounts the factories wanted.` },
             { p: `<b>Cities.</b> The census of <span class="num">1851</span> found that more than half the people of England and Wales lived in towns. Townspeople buy their food rather than grow it, so the cities needed more food, and the farms that fed them needed fertilizer to grow more.` },
-            { p: `<b>Export economies.</b> Around the world, whole regions came to specialize in one or two of these goods, grown or dug for sale abroad. The Key Concept sorts them into three kinds: natural resources taken from the land (rubber, guano, diamonds), industrial crops (cotton, palm oil), and food (meat). Its last sentence says what happened to the money: <b>the profits from these raw materials were used to purchase finished goods.</b>` }
+            { p: `<b>Export economies.</b> Around the world, whole regions came to specialize in one or two of these goods, grown or dug for sale abroad. This lesson sorts them using the Key Concept's three kinds: natural resources taken from the land (rubber, guano, diamonds), industrial crops (cotton, palm oil), and food (meat). Its last sentence says what happened to the money: <b>the profits from these raw materials were used to purchase finished goods.</b>` }
           ]
         },
         {
           heading: 'Three questions for every place',
           blocks: [
             { p: `<b>What did the land give?</b> This is the learning objective's environmental factor: water and sun, a forest, a rainless coast, volcanic rock, grassland. It decided what a place <em>could</em> sell.` },
-            { p: `<b>Who wanted it, and why?</b> This is the Key Concept's demand. It decided how much the world wanted, and it could rise or fall for reasons a long way from the place itself.` },
+            { p: `<b>Who wanted it, and why?</b> This is the Key Concept's demand. It decided how much the world would buy, and it could rise or fall for reasons a long way from the place itself.` },
             { p: `<b>What came back?</b> This is the Key Concept's last sentence: finished goods, such as cloth, tools, guns and rails, bought with the profits.` },
             { note: {
               kind: 'misconception',
@@ -82,7 +82,7 @@ module.exports = {
       ],
       useThis: {
         tool: `Environment plus demand. <em>The land, water or climate of a place decided what it could sell, and the needs of factories and growing cities far away decided how much of it the world wanted, so an export economy grew where the two met.</em>`,
-        limit: `It does not say who ran the trade or who kept the profits. Those differed from place to place, as the next sections show: African brokers on the Niger Delta, Peru's government on the guano islands, a king's state in the Congo, a company at Kimberley.`,
+        limit: `It does not say who controlled the trade or who kept the profits. That is Topic 6.5's question.`,
         comparison: `Against the <em>Atlantic economy</em> of Unit 4: raw goods flowed from the Americas to Europe then too. What changed after 1750 was what the goods were for, as Section 06 shows.`
       },
       terms: [
@@ -101,7 +101,7 @@ module.exports = {
       name: 'What the Land Could Grow: Cotton and Palm Oil',
       navLabel: 'Cotton and palm oil',
       dates: '1807 to 1890s &nbsp;·&nbsp; The Nile, the forest belt, the Oil Rivers',
-      thesis: `Two industrial crops, two environments, and two different answers to who ran the trade. Egypt's cotton grew because of the Nile's water and a long hot season, and a ruler made farmers grow it. West Africa's palm oil came from palms of the coastal forest, and for decades African brokers ran the trade from the forest to the coast.`,
+      thesis: `Two industrial crops from two environments. Egypt's cotton grew because of the Nile's water and a long hot season, and a ruler made farmers grow it. West Africa's palm oil came from palms of the coastal forest, and African brokers carried it from the forest to the coast.`,
       parts: [
         {
           heading: 'Egypt: water, sun, and a war on another continent',
@@ -114,20 +114,20 @@ module.exports = {
         {
           heading: 'West Africa: the forest belt and the brokers',
           blocks: [
-            { p: `Oil palms grew in the forest belt of West Africa near the coast. Palm oil, pressed from their fruit, made soap and candles in Britain and greased machines. After Britain ended its own slave trade in <span class="num">1807</span>, British merchants on the coast turned to palm oil, and the trade grew fast: from a few hundred tons a year in the <span class="num">1790</span>s to more than <span class="num">30,000</span> tons a year by the early <span class="num">1850</span>s. The rivers of the Niger Delta became known as the <b>Oil Rivers</b>.` },
-            { p: `African producers made the oil, and African <b>brokers</b>, the middlemen of the delta's trading states, carried it down the rivers to the European ships and controlled much of the trade. European traders gave brokers goods on credit, called "trust": cloth, salt, cooking pots and guns, to be paid back later in palm oil. Brokerage was where most of the trade's wealth and power were made, and Europeans had to deal with the brokers to get any oil at all.` },
+            { p: `Oil palms grew in the forest belt of West Africa near the coast, many of them in groves that nearby villages tended. People there had cooked with palm oil for centuries. Palm oil, pressed from their fruit, made soap and candles in Britain and greased machines. After Britain ended its own slave trade in <span class="num">1807</span>, British merchants on the coast turned more and more to palm oil, and the trade grew fast: from under <span class="num">200</span> tons a year in the late <span class="num">1790</span>s to more than <span class="num">30,000</span> tons a year by the early <span class="num">1850</span>s. The rivers of the Niger Delta became known as the <b>Oil Rivers</b>.` },
+            { p: `African producers made the oil, and African <b>brokers</b>, the middlemen of the delta's trading states, carried it down the rivers to the European ships. European traders gave brokers goods on credit, called "trust": cloth, salt, cooking pots and guns, to be paid back later in palm oil.` },
             { note: {
               kind: 'howknow',
               label: 'How we know: a trader\'s friend wrote it down',
-              html: `Mary Kingsley, a British writer, traveled in West Africa in <span class="num">1893</span> and in <span class="num">1894</span> and <span class="num">1895</span>, trading along the way. In <i>Travels in West Africa</i> (<span class="num">1897</span>) she wrote that "The Oil Rivers ... subsist entirely on palm oil for it," and that if a blight struck the palms or a cheap substitute were found, their people "would starve." She was arguing that trade, more than missionaries or government, was good for West Africa, and her book drew criticism from missionary societies. So she had a reason to stress how much the delta depended on trade. That point of view is why she noticed the dependence, and it is also why she says little about what the trade cost the people who did the work.`
+              html: `Mary Kingsley, a British writer, traveled in West Africa on two trips, in <span class="num">1893</span> to <span class="num">1894</span> and in <span class="num">1894</span> to <span class="num">1895</span>, trading along the way. In <i>Travels in West Africa</i> (<span class="num">1897</span>) she wrote that "The Oil Rivers ... subsist entirely on palm oil for it," and that if a blight struck the palms or a cheap substitute were found, their people "would starve." She was arguing that trade, more than missionaries or government, was good for West Africa, and her book drew criticism from missionary societies. So she had a reason to stress how much the delta depended on trade. That point of view is why she noticed the dependence, and it is also why she says little about what the trade cost the people who did the work.`
             } }
           ]
         }
       ],
       useThis: {
         tool: `The environment chose the crop; distant demand set its price. <em>Egypt's cotton and West Africa's palm oil each grew where the land suited them, and each grew into an export economy because factories in Britain wanted it.</em>`,
-        limit: `It does not mean the people of these places had no say. Muhammad Ali's government decided what Egyptian farmers grew, and African brokers decided a great deal about how the palm oil trade ran.`,
-        comparison: `Against <em>Congo rubber</em> in Section 03: also a forest product, also wanted by British factories, but run by a European king's state that forced villages to gather it. The same kind of environment did not decide who ran the trade.`
+        limit: `It does not mean the people of these places had no say. Muhammad Ali's government decided what Egyptian farmers grew, and African producers and brokers did the work of the palm oil trade. Who controlled each trade, and who kept the profits, is Topic 6.5's question.`,
+        comparison: `Against <em>Congo rubber</em> in Section 03: also a forest product, also wanted by British factories, but gathered under a European king's state that forced villages to bring it in. A similar environment did not decide how the work was done.`
       },
       terms: [
         ['Long-staple cotton', 'Cotton with long fibers, which spin into fine, strong thread.'],
@@ -161,8 +161,8 @@ module.exports = {
             { p: `The mechanism is in the plant. Collectors often cut the vines down to drain them, so the nearby supply ran out and they had to go farther each year. Mary Kingsley saw the same thing in West Africa: the collector "clears it off, and every year he has to go further and further afield for a load." A wild supply cannot be grown faster on demand. When a state wanted more rubber anyway, the only thing left to push harder was people.` },
             { note: {
               kind: 'howknow',
-              label: 'How we know: the numbers came from the state itself',
-              html: `The <i>Encyclopaedia Britannica</i> of <span class="num">1910</span> to <span class="num">1911</span> gives the value of Congo rubber exports as "only £6000" in <span class="num">1886</span>, risen to "£1,158,000" by <span class="num">1900</span>. Those figures come from the Congo state's own returns, so they show how fast the trade grew, as the state counted it. They do not count what it cost the people forced to gather it. For that, historians use other sources: reports from missionaries who lived in the Congo, and the British consul Roger Casement's report of <span class="num">1904</span>.`
+              label: 'How we know: a reference book counted the growth',
+              html: `The <i>Encyclopaedia Britannica</i> of <span class="num">1910</span> to <span class="num">1911</span> gives the value of Congo rubber exports as "only £6000" in <span class="num">1886</span>, risen to "£1,158,000" by <span class="num">1900</span>. The article does not say where its figures came from; numbers like these usually came from official trade returns, so they show how fast the trade grew. They do not count what it cost the people forced to gather it. For that, historians use other sources: reports from missionaries who lived in the Congo, and the British consul Roger Casement's report of <span class="num">1904</span>.`
             } }
           ]
         }
@@ -170,7 +170,7 @@ module.exports = {
       useThis: {
         tool: `A wild resource cannot be grown on demand. <em>Because wild rubber could not be planted, a rise in demand could only be met by more people working farther into the forest, which is why the Congo state turned to force.</em>`,
         limit: `Wild rubber did not force anyone by itself. Force came from a state that wanted more rubber and was willing to use soldiers to get it; where gatherers could refuse or move away, they could bargain.`,
-        comparison: `Against <em>palm oil</em> in Section 02: both forest products sold to British factories, but palm oil came from palms people already gathered and tended near their villages, and African brokers ran the trade, while Congo rubber was run by a foreign state that claimed the forest for itself.`
+        comparison: `Against <em>palm oil</em> in Section 02: both forest products sold to British factories, but palm oil came from palms people already gathered and tended near their villages, while Congo rubber was gathered under a foreign state that claimed the forest for itself and forced villages to bring it in.`
       },
       terms: [
         ['Rubber', 'A stretchy material made from the sap of certain trees and vines.'],
@@ -188,14 +188,14 @@ module.exports = {
       name: 'A Rainless Coast and Volcanic Rock',
       navLabel: 'Guano and diamonds',
       dates: '1840s to 1888 &nbsp;·&nbsp; The Chincha Islands and Kimberley',
-      thesis: `Some places sold what nature had piled up or buried long before anyone wanted it. Peru's rainless coast held centuries of dried seabird droppings, sold as fertilizer to the farms that fed industrial cities. South Africa's volcanic rock held diamonds, sold to the wealthy of Europe and America. In both, the environment decided where the treasure was, and someone else decided who dug it and who kept the money.`,
+      thesis: `Some places sold what nature had piled up or buried long before anyone wanted it. Peru's rainless coast held centuries of dried seabird droppings, sold as fertilizer to the farms that fed industrial cities. South Africa's volcanic rock held diamonds, sold to the wealthy of Britain and the rest of Europe. In both, the environment decided where the treasure was, and someone else decided who dug it and who kept the money.`,
       parts: [
         {
           heading: 'Peru: a coast where it almost never rains',
           blocks: [
             { p: `On Peru's coast it almost never rains. Millions of seabirds nested on offshore islands such as the <b>Chincha Islands</b>, and over centuries their droppings, <b>guano</b>, piled up and dried. Rain would have washed the nitrogen out; the climate kept it. Guano was a powerful <span class="kt">fertilizer</span>.` },
-            { p: `From the <span class="num">1840</span>s Peru dug guano and sold it to farmers in Britain and the United States, whose fields fed growing cities. That ties guano to the Key Concept's second kind of demand: food for the cities. Peru's government owned the guano and sold it through contracts with merchant houses, and historians estimate it took about two-thirds of the profits. Chile's dry coast held guano and nitrates too.` },
-            { p: `American farmers wanted it badly enough that a president said so. In his message to Congress of <span class="num">2</span> December <span class="num">1850</span>, President Millard Fillmore said that "Peruvian guano has become so desirable an article to the agricultural interest of the United States that it is the duty of the Government to employ all the means properly in its power for the purpose of causing that article to be imported into the country at a reasonable price." He was speaking for American farmers, and his purpose was a lower price, so his message shows how strong the demand was. It says nothing about why Peru set the price it did, or who did the digging.` }
+            { p: `From the <span class="num">1840</span>s Peru dug guano and sold it to farmers in Britain and the United States, whose fields fed growing cities. That ties guano to the Key Concept's second kind of demand: food for the cities. Peru's government owned the guano and sold it through contracts with merchant houses, and historian Paul Gootenberg estimates it took about two-thirds of the profits. Farther south, the rainless Atacama coast also held guano and nitrates, and Chile took most of it from Peru and Bolivia in the War of the Pacific (<span class="num">1879</span> to <span class="num">1884</span>).` },
+            { p: `American farmers wanted it badly enough that a president said so. In his message to Congress of <span class="num">2</span> December <span class="num">1850</span>, President Millard Fillmore said that "Peruvian guano has become so desirable an article to the agricultural interest of the United States that it is the duty of the Government to employ all the means properly in its power for the purpose of causing that article to be imported into the country at a reasonable price." The "agricultural interest" means farmers.` }
           ]
         },
         {
@@ -206,7 +206,7 @@ module.exports = {
             { note: {
               kind: 'misconception',
               label: 'Common mistake to avoid',
-              html: `Do not lump every export into "factory demand." Diamonds were neither a factory input nor food: the buyers were the wealthy of Europe and America. Guano fed the farms that fed the cities. Being exact about <b>who wanted each export, and why</b>, is what turns a list of goods into an explanation.`
+              html: `Do not lump every export into "factory demand." Diamonds were neither a factory input nor food: the buyers were the wealthy of Britain and the rest of Europe. Guano fed the farms that fed the cities. Being exact about <b>who wanted each export, and why</b>, is what turns a list of goods into an explanation.`
             } }
           ]
         }
@@ -239,7 +239,7 @@ module.exports = {
           blocks: [
             { p: `<b>At first.</b> The cattle were worth their hides, and their beef was salted and dried. Much of that salted beef was shipped to feed enslaved workers in Brazil and Cuba.` },
             { p: `<b>Meat extract.</b> In the <span class="num">1860</span>s, at Fray Bentos in Uruguay, a company boiled beef down into meat extract, a thick paste that kept for a long time without spoiling, and sold it in Europe.` },
-            { p: `<b>The refrigerated ship.</b> In <span class="num">1876</span> and <span class="num">1877</span> a French ship with freezing machines, <i>Le Frigorifique</i>, carried meat between Argentina and France, and from <span class="num">1877</span> ships carried frozen meat across the Atlantic. From the <span class="num">1880</span>s freezing plants near Buenos Aires sent frozen mutton and beef to Britain's cities.` }
+            { p: `<b>The refrigerated ship.</b> In <span class="num">1876</span> and <span class="num">1877</span> a French ship with refrigerating machines, <i>Le Frigorifique</i>, carried chilled meat between France and Argentina. In <span class="num">1877</span> to <span class="num">1878</span> another French ship, the <i>Paraguay</i>, carried frozen meat from Argentina to France, and after that frozen meat crossed the Atlantic by ship. From the <span class="num">1880</span>s freezing plants near Buenos Aires sent frozen mutton and beef to Britain's cities.` }
           ]
         },
         {
@@ -262,7 +262,7 @@ module.exports = {
       terms: [
         ['Pampas', 'The flat grasslands of Argentina and Uruguay.'],
         ['Meat extract', 'Beef boiled down into a paste that kept for months.'],
-        ['Refrigerated ship', 'A ship with freezing machines that kept meat frozen across an ocean.']
+        ['Refrigerated ship', 'A ship with machines that kept meat cold or frozen across an ocean.']
       ]
     },
 
@@ -309,27 +309,22 @@ module.exports = {
   closing: {
     heading: 'Building an Answer That Scores',
     navLabel: 'Building an answer',
-    intro: `Each card is a full argument: the claim, the specific evidence, and the reason. The first answers the learning objective; the second is the continuity and change this topic is built on; the third and fourth are the comparison and the sourcing move.`,
+    intro: `Each card is a full argument: the claim, the specific evidence, and the reason. Each one uses a different reasoning move on a different part of the story.`,
     pairs: [
       {
-        category: 'Causation',
-        title: 'The land decided what; the demand decided how much',
-        body: `Environmental factors decided what places could sell to the industrial world. The Nile's water and a long hot season let Egypt grow long-fibered cotton for British mills from the 1820s. A coast where it almost never rains let seabird guano pile up and dry on Peru's islands, and from the 1840s farmers in Britain and the United States bought it as fertilizer. But the land alone did not make an export economy: demand did. When the American Civil War cut off Southern cotton from 1861 to 1865, British mills turned to Egypt and its farmers planted far more cotton, and when the war ended the price fell.`
+        category: 'Continuity and Change',
+        title: 'An old good, a new buyer',
+        body: `Palm oil was not new in West Africa. People there had cooked with it for centuries, and that continued. What changed after 1807 was who wanted it and how much. British soap works, candle makers and machine shops wanted oil, and Britain's imports rose from under 200 tons a year in the late 1790s to more than 30,000 tons a year by the early 1850s. The forest belt that grew the palms stayed the same; the buyer at the coast was new.`
       },
       {
-        category: 'Continuity and Change',
-        title: 'Raw goods out, finished goods back, at a new scale',
-        body: `Raw goods had flowed to Europe since the 1500s, when silver and sugar came from the Americas, and that continued: after 1750 cotton, palm oil, rubber, guano, diamonds and meat went out, and the profits bought finished goods such as cloth, tools and rails. What changed was the purpose, the scale and the places. The goods now fed factories and growing cities; steamships, railways and refrigerated ships moved far more, far faster; and places from the Amazon to Peru's desert islands were drawn in, many of them, like Argentina and Peru, not colonies at all.`
+        category: 'Causation',
+        title: 'Why wild rubber led to force',
+        body: `In this period rubber came from trees and vines that grew wild, not from plantations. When the air-filled bicycle tire arrived in 1888, demand for rubber jumped. But collectors often cut the vines down to drain them, so the nearby supply ran out and each year they had to go farther into the forest. A wild supply could not be grown faster on demand. So in the Congo, where King Leopold II's state claimed the rubber from 1891, the state pushed people instead, with quotas enforced by beatings, hostage-taking and killing. The environment set the limit; the state's choice turned that limit into force.`
       },
       {
         category: 'Comparison',
-        title: 'Two forest products, two ways of running the trade',
-        body: `Palm oil and Congo rubber both came from West and Central African forests and both went to British factories. On the Niger Delta, African producers made the oil and African brokers carried it to the coast and controlled much of the trade, so Europeans had to deal with them. In the Congo, King Leopold II's state claimed the forest's rubber by a secret decree of 1891 and forced villages to meet quotas. The kind of environment was similar; who ran the trade was not, which shows the environment decided what a place sold but not who controlled it.`
-      },
-      {
-        category: 'Sourcing',
-        title: 'What Fillmore\'s message can and cannot show',
-        body: `In 1850 President Millard Fillmore told Congress that Peruvian guano had become "so desirable an article to the agricultural interest of the United States" that the government should get it "at a reasonable price." His point of view is a president speaking for American farmers, his audience is Congress and, through it, Peru's government, and his purpose is cheaper guano. That makes the message strong evidence of how much industrial countries wanted what Peru's dry coast held. The same purpose is why it says nothing about Peru's reasons for its price or about who dug the guano.`
+        title: 'Two forest products, two ways of getting them',
+        body: `Palm oil and Congo rubber both came from African forests and both went to British factories. Palm oil came from palms that villages already tended, and African producers pressed the oil and African brokers carried it to the coast. Congo rubber came from wild vines, and King Leopold II's state, which claimed the forest's rubber by a secret decree of 1891, forced villages to meet quotas. The environments were alike; the way the work was done was not. So the environment decided what a place could sell, but it did not decide how people were made to produce it.`
       }
     ]
   }

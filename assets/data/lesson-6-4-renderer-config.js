@@ -27,7 +27,7 @@
       ],
       "alt": "Text plate. President Millard Fillmore, First Annual Message to Congress, 2 December 1850: “Peruvian guano has become so desirable an article to the agricultural interest of the United States that it is the duty of the Government to employ all the means properly in its power for the purpose of causing that article to be imported into the country at a reasonable price.” And: “Nothing will be omitted on my part toward accomplishing this desirable end.”",
       "caption": "The president's yearly message to Congress. Guano is dried seabird droppings, dug on islands off Peru's rainless coast and sold as fertilizer. Peru's government controlled its sale.",
-      "prompt": "Who does Fillmore say wants guano? What does he want the government to do about it? What does this card show about how far away the demand for an export could come from?"
+      "prompt": "Who does Fillmore say wants guano (the \"agricultural interest\" means farmers)? What does he want the government to do about it? What does this card show about how far away the demand for an export could come from?"
     },
     {
       "title": "Mary Kingsley on palm oil and wild rubber",
@@ -37,7 +37,7 @@
         "“The Oil Rivers, which send out the greatest quantity of trade on the West Coast possessions, subsist entirely on palm oil for it. Were anything to happen to the oil palms in the way of blight, or were a cheap substitute to be found for palm oil at home, the population of the Oil Rivers, even at its present density, would starve.”"
       ],
       "alt": "Text plate. Mary Kingsley, Travels in West Africa, abridged edition, 1897, chapter Trade and Labour in West Africa: “Take rubber, for example, one of the main exports. Owing to the wasteful methods employed in its collection it gets stamped out of districts. ... owing to his cutting down the vine, he clears it off, and every year he has to go further and further afield for a load.” And: “The Oil Rivers, which send out the greatest quantity of trade on the West Coast possessions, subsist entirely on palm oil for it. Were anything to happen to the oil palms in the way of blight, or were a cheap substitute to be found for palm oil at home, the population of the Oil Rivers, even at its present density, would starve.”",
-      "caption": "A British traveler who went to West Africa in 1893 and 1894 to 1895 and traded along the way. The Oil Rivers are the rivers of the Niger Delta. She argued for trade, and her chapter drew criticism from missionary societies.",
+      "caption": "A British traveler who went to West Africa on two trips, in 1893 to 1894 and in 1894 to 1895, and traded along the way. The Oil Rivers are the rivers of the Niger Delta. She argued for trade, and her chapter drew criticism from missionary societies.",
       "prompt": "What does Kingsley say happens to wild rubber when it is collected? What does she say would happen to the Oil Rivers without palm oil? Kingsley argued for traders. How might that shape what she chose to stress?"
     },
     {
@@ -52,18 +52,12 @@
       "prompt": "By about how many times did the value of Congo rubber exports grow between 1886 and 1900? Where did the rubber come from? What does the word “inexhaustible” suggest the writer believed, and what does Kingsley's card say about that belief?"
     },
     {
-      "title": "A rubber plantation today",
-      "url": "../assets/images/commons/rubber-tapping-98c7aa.jpg",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rubber_tapping.jpg",
-      "caption": "A modern photograph, not from the period. Rubber trees planted in rows on a plantation, each cut in a slanting line so the milky sap (latex) runs into a cup; the plastic rain guards are modern. Plantations like this grew from the seeds Henry Wickham carried from Brazil in 1876.",
-      "prompt": "How are these trees different from the wild rubber of the Amazon and the Congo in the reading? Why could plantations in rows like these end a boom that depended on wild trees?"
-    },
-    {
       "title": "Six export economies, 1750 to 1900",
       "url": "../assets/images/instructional-maps/topic-6-4.svg",
       "sourceUrl": "../assets/images/instructional-maps/topic-6-4.svg",
-      "caption": "BeHistorical reference map. Shaded regions mark the six export economies in this topic, labeled with what each sold; the key says what each place's land gave. Places are approximate.",
-      "prompt": "Which of these exports were grown, which were taken from what was already there, and which were food for cities? The arrows show only two exports going to Britain: who else wanted these goods?"
+      "caption": "BeHistorical reference map. Shaded regions mark five of this topic's export economies, labeled with what each sold, and a dot marks the diamonds at Kimberley; the key says what each place's land gave. Places are approximate.",
+      "prompt": "Which of these exports were grown, which were taken from what was already there, and which were food for cities? The arrows show only two exports going to Britain: who else wanted these goods?",
+      "alt": "BeHistorical reference map of the world, 1750 to 1900. Shaded regions are labeled with what each sold: COTTON in Egypt, PALM OIL in West Africa, RUBBER in the Amazon and in the Congo basin, GUANO on the coast of Peru and Chile, and MEAT in Argentina and Uruguay. Dots mark Kimberley (diamonds), the Chincha Islands (guano) and Fray Bentos (meat extract). Two numbered arrows run to Britain: 1, meat from Argentina and Uruguay, and 2, palm oil from West Africa."
     }
   ];
 })();

@@ -133,7 +133,7 @@ window.BEHISTORICAL_LESSON = {
       {
         title: "Hungry Factories, Hungry Cities",
         bullets: [
-          "**Factories:** Britain's factories made cloth, soap, machines and rails. They needed **raw materials** that could not be grown or dug in Britain: cotton, oils, and later rubber.",
+          "**Factories:** Britain's factories made cloth, soap, machines and rails. They needed **raw materials**, and many of them could not be grown or dug in Britain: cotton, oils, and later rubber.",
           "**Cities:** by 1851 more than half the people of England and Wales lived in towns. People in towns buy their food rather than grow it.",
           "**Export economies:** around the world, whole regions came to specialize in one or two goods grown or dug for sale abroad. What each could sell depended on its land, water and climate."
         ],
@@ -151,9 +151,9 @@ window.BEHISTORICAL_LESSON = {
       {
         title: "West Africa: Palm Oil and the Brokers",
         bullets: [
-          "**What the land gave:** oil palms in the forest belt near the coast.",
-          "**Who wanted it:** after Britain ended its own slave trade in 1807, British merchants bought **palm oil** to make soap and candles and to grease machines. Britain's imports rose from a few hundred tons a year in the 1790s to more than 30,000 tons a year by the 1850s.",
-          "**Who ran it:** African producers gathered and pressed the fruit, and African **brokers** carried the oil down the rivers to the coast. For decades they controlled much of the trade."
+          "**What the land gave:** oil palms in the forest belt near the coast, many of them in groves the villages around them tended. People there had cooked with palm oil for centuries.",
+          "**Who wanted it:** after Britain ended its own slave trade in 1807, British merchants turned more and more to **palm oil**, to make soap and candles and to grease machines. Britain's imports rose from under 200 tons a year in the late 1790s to more than 30,000 tons a year by the early 1850s.",
+          "**Who did the work:** African producers gathered and pressed the fruit, and African **brokers**, the middlemen of the trade, carried the oil down the rivers to the European ships at the coast."
         ],
         image: { title: "", url: "", sourceUrl: "", caption: "BeHistorical topic artwork, not a historical picture." }
       },
@@ -171,7 +171,7 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "**What the land gave:** on Peru's coast it almost never rains, so the droppings of millions of seabirds, called **guano**, piled up on offshore islands and dried. Guano is rich in nitrogen, a powerful **fertilizer**.",
           "**Who wanted it:** from the 1840s, farmers in Britain and the United States, whose worn-out fields fed growing cities. In 1850 President Millard Fillmore told Congress it was the government's duty to get guano \"at a reasonable price.\"",
-          "**Who profited:** Peru's government controlled the sale and took about two-thirds of the profits. Chile's rainless coast held guano and nitrates too."
+          "**Who sold it:** Peru's government owned the guano and controlled its sale. Farther south, the rainless Atacama coast also held guano and nitrates, and Chile took most of it from Peru and Bolivia in the War of the Pacific (1879 to 1884)."
         ],
         image: { title: "", url: "", sourceUrl: "", caption: "BeHistorical topic artwork, not a historical picture." }
       },
@@ -180,7 +180,7 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "**What the land gave:** diamonds, held in pipes of old volcanic rock.",
           "**What happened:** after a diamond was found near the Orange River in 1867, miners rushed to **Kimberley** in 1871 and dug an enormous pit, the \"Big Hole.\"",
-          "**Who ran it:** by 1888 one company, Cecil Rhodes's **De Beers**, controlled the Kimberley mines. From 1885 the mining companies housed their African workers in fenced, guarded compounds."
+          "**Who wanted them:** wealthy buyers in Britain and the rest of Europe, who wanted diamonds for jewelry. By 1888 one company, Cecil Rhodes's **De Beers**, controlled the Kimberley mines, and from 1885 the mining companies housed their African workers in fenced, guarded compounds."
         ],
         image: { title: "", url: "", sourceUrl: "", caption: "BeHistorical topic artwork, not a historical picture." }
       },
@@ -216,8 +216,8 @@ window.BEHISTORICAL_LESSON = {
     title: "BeSurreal: A Bar of Soap",
     desc: "London, the 1880s. You pick up a cheap bar of soap in a corner shop, and it starts to tell you where it came from.",
     intro: "It is a wet evening in London in the 1880s. You work in a factory, and on the way home you stop at a corner shop and buy a bar of soap, cheap enough for a factory worker to afford. As you hold it, it seems to speak. It was made in a soap works in England, it says, but it did not start there. Its oil was pressed from the fruit of palm trees in the forests of West Africa, carried in canoes down the rivers of the Niger Delta by African traders, poured into barrels at the coast and shipped to Liverpool. And the cloth those traders took home in exchange, it adds, was woven in a cotton mill in Lancashire, in the north of England.",
-    detail: "In the 1790s Britain bought only a few hundred tons of palm oil a year. By the early 1850s it bought more than 30,000 tons a year.",
-    prompt: "Trace the bar of soap back to where it began. What did the land give, and who in West Africa did the work and ran the trade? Then explain what traveled the other way, back to West Africa, and why that makes this soap an example of raw goods out, finished goods back."
+    detail: "In the late 1790s Britain bought under 200 tons of palm oil a year. By the early 1850s it bought more than 30,000 tons a year.",
+    prompt: "Trace the bar of soap back to where it began. What did the land give, and who in West Africa did the work? Then explain what traveled the other way, back to West Africa, and why that makes this soap an example of raw goods out, finished goods back."
   },
 
   skillBuilder: {
@@ -230,7 +230,7 @@ window.BEHISTORICAL_LESSON = {
       { label: "What was the situation, and the purpose?", text: "Say what was going on and what the writer wanted. Example: the town is voting on closing Main Street to cars. The owner writes to persuade readers to vote no." },
       { label: "What can it show, and what might it leave out?", text: "Say one thing the source is good evidence for, and one thing the writer's point of view or purpose might lead them to stress or skip. Example: the letter shows how a shop owner sees the plan. It might not mention people who want to walk there safely." }
     ],
-    prompt: "Now do it with Mary Kingsley. Use the Evidence Lab card and this background: Kingsley was a British writer who traveled in West Africa in 1893 and in 1894 and 1895, trading along the way. In her book Travels in West Africa (1897) she argued that trade, more than missionaries or government officials, would give West Africans a safer future, and missionary societies criticized that chapter. First, say who wrote the source and when. Second, describe her point of view: where did she stand, and what did that let her see? Third, explain her purpose: what did she want her British readers to believe? Fourth, name one thing her words about the Oil Rivers and palm oil can show, and one thing her purpose might lead her to stress or leave out.",
+    prompt: "Now do it with Mary Kingsley. Use the Evidence Lab card and this background: Kingsley was a British writer who traveled in West Africa on two trips, in 1893 to 1894 and in 1894 to 1895, trading along the way. In her book Travels in West Africa (1897) she argued that trade, more than missionaries or government officials, would give West Africans a safer future, and missionary societies criticized that chapter. First, say who wrote the source and when. Second, describe her point of view: where did she stand, and what did that let her see? Third, explain her purpose: what did she want her British readers to believe? Fourth, name one thing her words about the Oil Rivers and palm oil can show, and one thing her purpose might lead her to stress or leave out.",
     criteria: [
       "I said who wrote the source and when.",
       "I described Kingsley's point of view and how it shaped what she saw.",
@@ -252,7 +252,7 @@ window.BEHISTORICAL_LESSON = {
         "I can name both kinds of demand (raw materials for factories and food for cities), give one export that met each, and say what the profits bought.",
         "I can describe three export economies from different environments (one crop, one resource taken from the land and one food), with where, about when and what the land gave each."
       ],
-      prompt: "Answer in four steps. (1) Name the TWO kinds of demand from the industrial countries, and explain why each grew. (2) Describe ONE crop grown for factories (cotton or palm oil): where, about when, and what the land, water or climate gave it. (3) Describe ONE resource taken from what was already in the land (rubber, guano or diamonds): where, about when, and what the land gave it. (4) Describe ONE food export for cities (meat from Argentina and Uruguay): what the land gave and what new way of shipping opened a bigger market. Finish with one sentence on what exporters bought with their profits.",
+      prompt: "Answer in four steps. (1) Name the TWO kinds of demand from the industrial countries, give one export that met each, and explain why each grew. (2) Describe ONE crop grown for factories (cotton or palm oil): where, about when, and what the land, water or climate gave it. (3) Describe ONE resource taken from what was already in the land (rubber, guano or diamonds): where, about when, and what the land gave it. (4) Describe ONE food export for cities (meat from Argentina and Uruguay): where, about when, what the land gave, and what new way of shipping opened a bigger market. Finish with one sentence on what exporters bought with their profits.",
       responseType: "Checkpoint 1",
       skill: "Causation",
       terms: ["raw materials", "factories", "factory", "food", "cities", "city", "towns", "1851", "export economy", "export", "cotton", "Egypt", "Nile", "Muhammad Ali", "canals", "Civil War", "1861", "palm oil", "West Africa", "Niger", "Oil Rivers", "forest", "oil palms", "soap", "candles", "brokers", "1807", "rubber", "Amazon", "Congo", "Leopold", "vines", "wild", "Goodyear", "tire", "tires", "1888", "guano", "Peru", "Chile", "seabirds", "rain", "fertilizer", "nitrogen", "diamonds", "Kimberley", "De Beers", "volcanic", "1871", "meat", "beef", "Argentina", "Uruguay", "pampas", "grassland", "grass", "cattle", "refrigerated", "frozen", "1877", "Fray Bentos", "finished goods", "cloth", "tools", "rails", "profits"],
@@ -286,11 +286,11 @@ window.BEHISTORICAL_LESSON = {
 
   primarySource: {
     title: "Primary Source: President Fillmore on Peruvian Guano (1850)",
-    intro: "Every year the president of the United States sends Congress a message about the state of the country. In his first one, on 2 December 1850, President Millard Fillmore wrote about guano: dried seabird droppings, dug on islands off the rainless coast of Peru and sold as fertilizer. Peru's government controlled the sale of its guano. This is the paragraph, whole.",
+    intro: "Every year the president of the United States sends Congress a message about the state of the country. In his first one, on 2 December 1850, President Millard Fillmore wrote about guano: dried seabird droppings, dug on islands off the rainless coast of Peru and sold as fertilizer. Peru's government controlled the sale of its guano. This is the paragraph, whole. Some of his words, in plain English: \"the agricultural interest\" means farmers; \"restraints\" means limits; \"this traffic\" means this trade; \"means\" means ways.",
     text: "Peruvian guano has become so desirable an article to the agricultural interest of the United States that it is the duty of the Government to employ all the means properly in its power for the purpose of causing that article to be imported into the country at a reasonable price. Nothing will be omitted on my part toward accomplishing this desirable end. I am persuaded that in removing any restraints on this traffic the Peruvian Government will promote its own best interests, while it will afford a proof of a friendly disposition toward this country, which will be duly appreciated. (Millard Fillmore, First Annual Message to Congress, 2 December 1850)",
     questions: [
       "What does Fillmore want, and for whom?",
-      "Fillmore says Peru would \"promote its own best interests\" by removing \"restraints on this traffic.\" Peru's government took most of the profit from guano. Why might Peru's leaders have disagreed with him?",
+      "Fillmore says Peru would \"promote its own best interests\" by removing \"restraints on this traffic\" (limits on this trade). Peru's government owned the guano and took most of the profit from selling it. Why might Peru's leaders have disagreed with him?",
       "Guano came from a coast where it almost never rains. Use this source and that fact to explain how an environmental factor helped connect Peru to farmers in the United States."
     ]
   },

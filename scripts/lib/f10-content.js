@@ -357,25 +357,25 @@ module.exports = {
         "heading": "Cotton on the Nile, Palm Oil in the Forest",
         "paragraphs": [
           "In <strong>Egypt</strong>, the Nile gave water and the sun gave heat. From the 1820s the ruler, Muhammad Ali, made farmers grow a new long-fibered cotton that British spinners prized, and had canals dug so the cotton fields got water in summer, when the Nile ran low. Cotton grown to supply factories is an <span class=\"kt\">industrial crop</span>. Then, from 1861 to 1865, the American Civil War cut off cotton from the United States South, where most of Britain's cotton had come from. British mills turned to Egypt, prices soared, and Egyptian farmers planted far more cotton. When the war ended, American cotton came back and prices fell.",
-          "In <strong>West Africa</strong>, oil palms grew wild in the forest belt near the coast. After Britain ended its own slave trade in 1807, British merchants bought <span class=\"kt\">palm oil</span> instead, to make soap and candles and to grease machines. Britain's imports rose from a few hundred tons a year in the 1790s to more than 30,000 tons a year by the 1850s. African producers gathered and pressed the palm fruit. African traders called <span class=\"kt\">brokers</span>, the middlemen who carried the oil down the rivers to the coast, controlled much of the trade and grew rich on it."
+          "In <strong>West Africa</strong>, oil palms grew in the forest belt near the coast, many of them in groves that the villages around them tended. After Britain ended its own slave trade in 1807, British merchants turned more and more to <span class=\"kt\">palm oil</span>, to make soap and candles and to grease machines. Britain's imports rose from under 200 tons a year in the late 1790s to more than 30,000 tons a year by the early 1850s. African producers gathered and pressed the palm fruit, and African traders called <span class=\"kt\">brokers</span>, the middlemen of the trade, carried the oil down the rivers to the European ships at the coast."
         ],
         "callout": {
           "label": "AP Thinking, Continuity and Change",
-          "html": "Not every export economy was run by Europeans on the ground. For decades the West African palm oil trade was run by Africans, from the forest to the coast. <strong>Ask who controlled each export, and do not assume the answer.</strong>"
+          "html": "Palm oil was not new to West Africa: people there had cooked with it for centuries (<em>continuity</em>). What changed after 1807 was who wanted it and how much: soap works, candle makers and machines in Britain (<em>change</em>). <strong>For every export, ask whether the good itself was new, or only the buyer.</strong>"
         }
       },
       {
         "label": "What the Land Held",
         "heading": "Rubber, Guano and Diamonds",
         "paragraphs": [
-          "Some exports were not planted at all. They were taken from what was already there. <span class=\"kt\">Rubber</span> trees grew wild in the <strong>Amazon</strong> rainforest, scattered among other trees, so tappers walked long trails from tree to tree to collect the milky sap. In the <strong>Congo basin</strong>, rubber came from wild vines. Factories wanted rubber once it could be made tough and stretchy (Charles Goodyear's process, 1839), and far more of it once the air-filled tire arrived, for bicycles in 1888 and later for cars.",
+          "Some exports were not grown at all. They were taken from what was already there. <span class=\"kt\">Rubber</span> trees grew wild in the <strong>Amazon</strong> rainforest, scattered among other trees, so tappers walked long trails from tree to tree to collect the milky sap. In the <strong>Congo basin</strong>, rubber came from wild vines. Factories wanted rubber once it could be made tough and stretchy (Charles Goodyear's process, 1839), and far more of it once the air-filled tire arrived, for bicycles in 1888 and later for cars.",
           "In the Congo, King Leopold II of Belgium ruled the land as his own state. From 1891 his state claimed the rubber of the forests. His agents and soldiers forced villages to bring in rubber, and punished those who brought too little with beatings, hostage-taking and killing. The value of Congo rubber exports rose from about £6,000 in 1886 to over £1,100,000 in 1900.",
-          "On the dry coast of <strong>Peru</strong> it almost never rains, and millions of seabirds nested on islands just offshore. For centuries their droppings, called <span class=\"kt\">guano</span>, piled up and dried. Guano is rich in nitrogen, which makes it a powerful <span class=\"kt\">fertilizer</span>, something spread on fields to make crops grow. From the 1840s Peru dug guano and sold it to farmers in Britain and the United States, whose worn-out fields fed growing cities, and Peru's government took about two-thirds of the profits. Chile's rainless coast held guano and nitrates too.",
-          "In <strong>South Africa</strong>, diamonds lay in pipes of old volcanic rock. After a diamond was found near the Orange River in 1867, miners rushed to <strong>Kimberley</strong> in 1871 and dug an enormous pit, the \"Big Hole.\" By 1888 one company, Cecil Rhodes's <strong>De Beers</strong>, controlled the Kimberley mines, and from 1885 the mining companies housed their African workers in fenced, guarded compounds."
+          "On the dry coast of <strong>Peru</strong> it almost never rains, and millions of seabirds nested on islands just offshore. For centuries their droppings, called <span class=\"kt\">guano</span>, piled up and dried. Guano is rich in nitrogen, which makes it a powerful <span class=\"kt\">fertilizer</span>, something spread on fields to make crops grow. From the 1840s Peru dug guano and sold it to farmers in Britain and the United States, whose worn-out fields fed growing cities. Peru's government owned the guano and controlled its sale. Farther south, the rainless Atacama coast also held guano and nitrates, and Chile took most of it from Peru and Bolivia in the War of the Pacific (1879 to 1884).",
+          "In <strong>South Africa</strong>, diamonds lay in pipes of old volcanic rock. After a diamond was found near the Orange River in 1867, miners rushed to <strong>Kimberley</strong> in 1871 and dug an enormous pit, the \"Big Hole.\" By 1888 one company, Cecil Rhodes's <strong>De Beers</strong>, controlled the Kimberley mines, and from 1885 the mining companies housed their African workers in fenced, guarded compounds. The buyers were wealthy people in Britain and the rest of Europe, who wanted diamonds for jewelry."
         ],
         "callout": {
           "label": "AP Thinking, Sourcing and Situation",
-          "html": "In December 1850 President Millard Fillmore told Congress: \"Peruvian guano has become so desirable an article to the agricultural interest of the United States that it is the duty of the Government to employ all the means properly in its power for the purpose of causing that article to be imported into the country at a reasonable price.\" <strong>Point of view:</strong> an American president speaking for American farmers. <strong>Audience:</strong> Congress, and through it Peru's government. <strong>Purpose:</strong> to make guano cheaper for Americans. <strong>Situation:</strong> Peru's government controlled the sale of its guano. Who said it, to whom and why tells you what it can show: how badly the farmers of an industrial country wanted what Peru's dry coast held."
+          "html": "In December 1850 President Millard Fillmore told Congress: \"Peruvian guano has become so desirable an article to the agricultural interest of the United States that it is the duty of the Government to employ all the means properly in its power for the purpose of causing that article to be imported into the country at a reasonable price.\" (The \"agricultural interest\" means farmers.) <strong>Point of view:</strong> an American president speaking for American farmers. <strong>Audience:</strong> Congress, and through it Peru's government. <strong>Purpose:</strong> to make guano cheaper for Americans. <strong>Situation:</strong> Peru's government controlled the sale of its guano. Who said it, to whom and why tells you what it can show: how badly the farmers of an industrial country wanted what Peru's dry coast held."
         }
       },
       {
@@ -400,15 +400,15 @@ module.exports = {
         ],
         "callout": {
           "label": "AP Thinking, Continuity and Change",
-          "html": "A strong continuity-and-change claim names both halves: \"<strong>___ continued from earlier, but ___ changed, because ___.</strong>\" For example: raw goods still flowed to Europe, as in Unit 4, but now they fed factories and cities, because industrialization had created new demand."
+          "html": "A strong continuity-and-change claim names both halves: \"<strong>___ continued from earlier, but ___ changed, because ___.</strong>\" For example, from Unit 5: cloth was still made in Britain, as before 1750, but now it was made by machines in factories, because of the Industrial Revolution."
         }
       },
       {
         "label": "Put It Together",
         "heading": "The Land Picked the Export",
         "paragraphs": [
-          "Now ask the three questions of every export. <strong>What did the land give?</strong> River water and sun (Egyptian cotton), the forest belt (palm oil), the rainforest (rubber), a rainless coast (guano), volcanic rock (diamonds), grassland all year (meat). <strong>Who wanted it, and why?</strong> Factories that needed raw materials, and cities that needed food. <strong>What came back?</strong> Finished goods.",
-          "<strong>The land decided what a place could sell. The factories and the cities decided how much the world wanted.</strong> Raw goods out, finished goods back was an old pattern; the scale, the speed and the purpose were new.",
+          "Now ask the three questions of every export. <strong>What did the land give?</strong> River water and sun (Egyptian cotton), the forest belt (palm oil), the rainforest (rubber), a rainless coast (guano), volcanic rock (diamonds), grassland all year (meat). <strong>Who wanted it, and why?</strong> Factories that needed raw materials, cities that needed food, and, for diamonds, wealthy buyers in Britain and the rest of Europe. <strong>What came back?</strong> Finished goods.",
+          "<strong>The land decided what a place could sell. The factories and the cities decided how much the world would buy.</strong> Raw goods out, finished goods back was an old pattern; the scale, the speed and the purpose were new.",
           "Selling raw goods and buying finished ones sounds like a fair trade. In Topic 6.5: who set the terms?"
         ],
         "callout": {
@@ -417,7 +417,7 @@ module.exports = {
         }
       }
     ],
-    "takeaway": "Between 1750 and 1900, factories that needed raw materials and cities that needed food turned regions around the world into export economies, each shaped by its environment: Egyptian cotton (the Nile and the sun), West African palm oil (the forest belt, run by African brokers), Amazon and Congo rubber (wild trees and vines, and forced labor in Leopold's Congo), Peruvian and Chilean guano (a rainless coast and seabirds), South African diamonds (volcanic rock), and meat from Argentina and Uruguay (grassland, and from 1877 the cold ship). The profits bought finished goods. Raw goods out, finished goods back was an old pattern; what the goods were for, how much moved, how fast, and where were new.",
+    "takeaway": "Between 1750 and 1900, factories that needed raw materials and cities that needed food turned regions around the world into export economies, each shaped by its environment: Egyptian cotton (the Nile and the sun), West African palm oil (the forest belt, carried to the coast by African brokers), Amazon and Congo rubber (wild trees and vines, and forced labor in Leopold's Congo), Peruvian and Chilean guano (a rainless coast and seabirds), South African diamonds (volcanic rock), and meat from Argentina and Uruguay (grassland, and from 1877 the cold ship). The profits bought finished goods. Raw goods out, finished goods back was an old pattern; what the goods were for, how much moved, how fast, and where were new.",
     "questions": [
       {
         "skill": "Continuity and Change",
@@ -431,8 +431,8 @@ module.exports = {
       },
       {
         "skill": "Sourcing and Situation",
-        "text": "President Fillmore told Congress in 1850 that it was the government's duty to get Peruvian guano \"at a reasonable price.\" Explain how his point of view and purpose shape what this source can show about the guano trade.",
-        "placeholder": "Fillmore spoke for ___ and wanted ___. So the source shows ___, but it might not show..."
+        "text": "President Fillmore told Congress in 1850 that it was the government's duty to get Peruvian guano \"at a reasonable price.\" Name one thing about the guano trade that this source cannot show, and explain how Fillmore's point of view or purpose leads him to leave it out.",
+        "placeholder": "This source cannot show ___, because Fillmore spoke for ___ and wanted ___..."
       }
     ]
   },

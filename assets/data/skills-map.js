@@ -10090,7 +10090,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "06",
           "module": "Checkpoint 1",
           "label": "Module 06, Checkpoint 1",
-          "prompt": "Answer in four steps. (1) Name the TWO kinds of demand from the industrial countries, and explain why each grew. (2) Describe ONE crop grown for factories (cotton or palm oil): where, about when, and what the land, water or climate gave it. (3) Describe ONE resource taken from what was already in the land (rubber, guano or diamonds): where, about when, and what the land gave it. (4) Describe ONE food export for cities (meat from Argentina and Uruguay): what the land gave and what new way of shipping opened a bigger market. Finish with one sentence on what exporters bought with their profits.",
+          "prompt": "Answer in four steps. (1) Name the TWO kinds of demand from the industrial countries, give one export that met each, and explain why each grew. (2) Describe ONE crop grown for factories (cotton or palm oil): where, about when, and what the land, water or climate gave it. (3) Describe ONE resource taken from what was already in the land (rubber, guano or diamonds): where, about when, and what the land gave it. (4) Describe ONE food export for cities (meat from Argentina and Uruguay): where, about when, what the land gave, and what new way of shipping opened a bigger market. Finish with one sentence on what exporters bought with their profits.",
           "skill": "",
           "skills": [],
           "skillRaw": "",
@@ -10303,7 +10303,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "02",
           "module": "First & 10, Question 3",
           "label": "Module 02, First & 10, Question 3",
-          "prompt": "President Fillmore told Congress in 1850 that it was the government's duty to get Peruvian guano \"at a reasonable price.\" Explain how his point of view and purpose shape what this source can show about the guano trade.",
+          "prompt": "President Fillmore told Congress in 1850 that it was the government's duty to get Peruvian guano \"at a reasonable price.\" Name one thing about the guano trade that this source cannot show, and explain how Fillmore's point of view or purpose leads him to leave it out.",
           "skill": "Sourcing",
           "skills": [
             "Sourcing"
@@ -10333,7 +10333,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "08",
           "module": "Primary Source",
           "label": "Module 08, Primary Source",
-          "prompt": "What does Fillmore want, and for whom? Fillmore says Peru would \"promote its own best interests\" by removing \"restraints on this traffic.\" Peru's government took most of the profit from guano. Why might Peru's leaders have disagreed with him? Guano came from a coast where it almost never rains. Use this source and that fact to explain how an environmental factor helped connect Peru to farmers in the United States.",
+          "prompt": "What does Fillmore want, and for whom? Fillmore says Peru would \"promote its own best interests\" by removing \"restraints on this traffic\" (limits on this trade). Peru's government owned the guano and took most of the profit from selling it. Why might Peru's leaders have disagreed with him? Guano came from a coast where it almost never rains. Use this source and that fact to explain how an environmental factor helped connect Peru to farmers in the United States.",
           "skill": "",
           "skills": [],
           "skillRaw": "",
@@ -10347,7 +10347,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "05",
           "module": "AP Skill Builder",
           "label": "Module 05, AP Skill Builder",
-          "prompt": "Now do it with Mary Kingsley. Use the Evidence Lab card and this background: Kingsley was a British writer who traveled in West Africa in 1893 and in 1894 and 1895, trading along the way. In her book Travels in West Africa (1897) she argued that trade, more than missionaries or government officials, would give West Africans a safer future, and missionary societies criticized that chapter. First, say who wrote the source and when. Second, describe her point of view: where did she stand, and what did that let her see? Third, explain her purpose: what did she want her British readers to believe? Fourth, name one thing her words about the Oil Rivers and palm oil can show, and one thing her purpose might lead her to stress or leave out.",
+          "prompt": "Now do it with Mary Kingsley. Use the Evidence Lab card and this background: Kingsley was a British writer who traveled in West Africa on two trips, in 1893 to 1894 and in 1894 to 1895, trading along the way. In her book Travels in West Africa (1897) she argued that trade, more than missionaries or government officials, would give West Africans a safer future, and missionary societies criticized that chapter. First, say who wrote the source and when. Second, describe her point of view: where did she stand, and what did that let her see? Third, explain her purpose: what did she want her British readers to believe? Fourth, name one thing her words about the Oil Rivers and palm oil can show, and one thing her purpose might lead her to stress or leave out.",
           "skill": "Sourcing",
           "skills": [
             "Sourcing"

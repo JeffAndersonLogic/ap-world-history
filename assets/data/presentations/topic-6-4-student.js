@@ -157,7 +157,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "inset": {
           "visual": {
             "url": "../assets/images/commons/modernegypt-muhammad-ali-by-auguste-couder-bap-17996-d37493.jpg",
-            "alt": "A painted portrait of Muhammad Ali, an older man with a long white beard, seated on a red chair in a white turban, a dark robe and a striped sash, his right hand on the hilt of a gold-handled sword",
+            "alt": "A painted portrait of Muhammad Ali, an older man with a long white beard, seated on a red chair in a white turban, a dark robe and a striped sash, a gold-handled sword across his lap, his left hand holding its cord",
             "credit": "Auguste Couder, Muhammad Ali, oil on canvas, 1841 · Versailles · Public domain",
             "ratio": 0.791,
             "position": "50% 30%"
@@ -169,8 +169,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
     {
       "kind": "story-steps",
       "eyebrow": "II · What the Land Could Grow · Palm Oil",
-      "title": "West Africa: the forest belt, and the brokers who ran the trade.",
-      "footer": "For decades this export economy was run by **Africans**, from the forest to the coast.",
+      "title": "West Africa: the forest belt and the brokers.",
+      "footer": "Palm oil was old in West Africa. What was new was the **buyer**.",
       "kc": "KC-5.1.II.A",
       "template": {
         "steps": [
@@ -180,14 +180,14 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "After 1807",
-            "text": "Britain ends its slave trade; merchants buy **palm oil** instead."
+            "text": "Britain ends its slave trade; its merchants turn more and more to **palm oil**."
           },
           {
             "label": "Who wanted it",
             "text": "Makers of **soap** and **candles**, and factories that needed **machine grease**."
           },
           {
-            "label": "Who ran it",
+            "label": "Who did the work",
             "key": true,
             "text": "African producers pressed the fruit; African **brokers** carried the oil to the coast."
           }
@@ -226,7 +226,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             ]
           },
           {
-            "label": "Who ran it",
+            "label": "Who did the work",
             "cells": [
               "Tappers walked long trails from tree to tree",
               "From **1891** King **Leopold II**'s state claimed the rubber and forced villages to bring it in"
@@ -303,8 +303,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "timeline",
       "eyebrow": "III · What the Land Held · Diamonds",
       "title": "South Africa: diamonds in volcanic rock.",
-      "subtitle": "The diamonds lay in pipes of old **volcanic rock**. Geology chose the place.",
-      "footer": "**Geology** decided where. A **company** decided how.",
+      "footer": "The diamonds lay in old **volcanic rock**: geology decided where. A **company** decided how.",
       "kc": "KC-5.1.II.A",
       "template": {
         "range": [
@@ -316,7 +315,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "year": 1867,
             "label": "1867",
-            "text": "A diamond is found near the **Orange River**."
+            "text": "A diamond is found near the Orange River."
           },
           {
             "year": 1871,
@@ -326,7 +325,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "year": 1885,
             "label": "1885",
-            "text": "Companies start housing African workers in fenced, guarded **compounds**."
+            "text": "Companies start housing African workers in fenced, guarded compounds."
           },
           {
             "year": 1888,
@@ -620,7 +619,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "cells": [
               "South Africa",
               "Volcanic rock",
-              "Buyers in Europe and America"
+              "Wealthy buyers in Europe"
             ]
           },
           {

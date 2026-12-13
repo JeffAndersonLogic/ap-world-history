@@ -14,7 +14,7 @@
  * Out, Finished Goods Back" is written from the same story, and this deck
  * retells it.
  * Spine: the land decided what a place could sell; the factories and the
- * cities decided how much the world wanted.
+ * cities decided how much the world would buy.
  * Wall version: The land picked the export. The factories made the demand.
  * Raw goods out, finished goods back: an old pattern at a new scale.
  * Retelling slide: the export table (phase 'retell').
@@ -65,8 +65,8 @@ window.BEHISTORICAL_TEACHING = {
     ],
     should: [
       'Model 2.B once on Fillmore\'s 1850 message: point of view, audience, purpose, situation. Students source Mary Kingsley themselves in the Skill Builder.',
-      'Show that export economies were not all run by Europeans on the ground: West African brokers ran the palm oil trade for decades; Peru\'s government ran the guano trade.',
-      'Correct the myths on the retelling slide: "the land alone made a place an exporter"; "export economies were all run by Europeans"; "the Congo was a Belgian colony"; "refrigeration was invented for meat in the 1870s"; "a boom lasts."'
+      'Sort the six by the Key Concept\'s three kinds, and show that not every export was planted: rubber was wild, guano piled up, diamonds were dug, and palm oil came mostly from wild and village-tended palms. Who controlled each trade and kept the profits is 6.5\'s question; leave it as a bridge.',
+      'Correct the myths on the retelling slide: "the land alone made a place an exporter"; "every export was grown on a plantation"; "the Congo was a Belgian colony"; "refrigeration was invented for meat in the 1870s"; "a boom lasts."'
     ],
     could: [
       'Point students who want more depth to the deep reading, "What the Land Could Give."',
@@ -88,8 +88,8 @@ window.BEHISTORICAL_TEACHING = {
         'American Civil War, 1861 to 1865: the boom, then prices fall',
         'West Africa: oil palms of the forest belt',
         'After 1807: palm oil for soap, candles, machine grease',
-        'A few hundred tons (1790s) to over 30,000 tons a year (1850s)',
-        'African producers and brokers ran the trade'
+        'Under 200 tons (late 1790s) to over 30,000 tons a year (early 1850s)',
+        'African producers pressed the oil; brokers carried it to the coast'
       ] },
       { label: 'III', title: 'What the land held', kc: 'KC-5.1.II.A', points: [
         'Rubber: wild trees (Amazon), wild vines (Congo)',
@@ -137,12 +137,12 @@ window.BEHISTORICAL_TEACHING = {
       { term: 'Guano', def: 'Dried seabird droppings, rich in nitrogen, dug on islands off Peru and sold as fertilizer.' },
       { term: 'Fertilizer', def: 'Something spread on fields to make crops grow.' },
       { term: 'Pampas', def: 'The flat grasslands of Argentina and Uruguay.' },
-      { term: 'Refrigerated Ship', def: 'A ship with freezing machines that could carry frozen meat across an ocean, from 1877.' },
+      { term: 'Refrigerated Ship', def: 'A ship with machines that kept meat cold or frozen across an ocean; frozen meat from 1877.' },
       { term: 'Finished Goods', def: 'Manufactured products, such as cloth, tools and rails.' }
     ],
     watch: [
       { myth: '"The land alone made a place an exporter."', fix: 'The Nile and the pampas were there for centuries. Factories and cities far away made their goods worth exporting.' },
-      { myth: '"Export economies were all run by Europeans."', fix: 'African brokers ran much of the palm oil trade; Peru\'s government ran the guano trade and took most of the profit.' },
+      { myth: '"Every export was grown on a plantation."', fix: 'Rubber came from wild trees and vines, guano piled up on islands, diamonds were dug from rock, and palm oil came mostly from wild and village-tended palms.' },
       { myth: '"The Congo was a Belgian colony."', fix: 'Until 1908 it was King Leopold II\'s own state; Belgium took it over only then.' },
       { myth: '"Refrigeration was invented for meat in the 1870s."', fix: 'What was new was the refrigerated ship that could carry frozen meat across an ocean (from 1877).' },
       { myth: '"A boom lasts."', fix: 'Egypt\'s cotton prices fell after 1865; the richest guano islands were dug out by the 1870s; Asian rubber ended the Amazon boom by the 1910s.' }
@@ -157,7 +157,7 @@ window.BEHISTORICAL_TEACHING = {
     { id: 'first10', label: 'First & 10', range: '6-18', minutes: 12, teacher: 'Module 02: students read "Raw Goods Out, Finished Goods Back" in class.', students: 'Three questions for each export.', slide: 5 },
     { id: 'demand', label: 'Two Kinds of Demand', range: '18-20', minutes: 2, teacher: 'Factories and cities; the three questions.', students: 'Copy the three questions.', slide: 6 },
     { id: 'egypt', label: 'Egyptian Cotton', range: '20-23', minutes: 3, teacher: 'Water, sun, and a war on another continent.', students: 'What did the Nile give?', slide: 7 },
-    { id: 'palmoil', label: 'Palm Oil', range: '23-26', minutes: 3, teacher: 'The forest belt and the African brokers.', students: 'Who ran this trade?', slide: 8 },
+    { id: 'palmoil', label: 'Palm Oil', range: '23-26', minutes: 3, teacher: 'The forest belt and the African brokers.', students: 'Who wanted palm oil, and why?', slide: 8 },
     { id: 'rubber', label: 'Rubber', range: '26-29', minutes: 3, teacher: 'Wild trees, wild vines, and forced quotas in the Congo.', students: 'Why did wild rubber push toward force?', slide: 9 },
     { id: 'guano', label: 'Guano', range: '29-31', minutes: 2, teacher: 'A rainless coast and seabirds.', students: 'Why only where it does not rain?', slide: 10 },
     { id: 'fillmore', label: 'Read the Source', range: '31-34', minutes: 3, teacher: 'Model 2.B on Fillmore, 1850.', students: 'Say what the source can show.', slide: 11 },
@@ -205,8 +205,8 @@ window.BEHISTORICAL_TEACHING = {
           'CED p. 119. Learning objective D (Humans and the Environments): explain how various environmental factors contributed to the development of the global economy from 1750 to 1900. KC-5.1.II.A: the need for raw materials for factories and increased food supplies for the growing population in urban centers led to the growth of export economies around the world that specialized in commercial extraction of natural resources and the production of food and industrial crops. The profits from these raw materials were used to purchase finished goods.',
           'The CED\'s illustrative examples are optional; this lesson uses all six (Egyptian cotton, Amazon and Congo rubber, West African palm oil, Peruvian and Chilean guano, meat from Argentina and Uruguay, African diamonds), because the objective asks about "various" environmental factors and each one is a different environment.',
           'The reasoning process is Continuity and Change. Raw goods had flowed from the Americas, Africa and Asia to Europe since Unit 4; that continued. What changed was what the goods were for, how much moved and how fast, and which places were drawn in.',
-          'Owns: KC-5.1.II.A, the whole sentence. Bridge only: who set the terms of the trade, loans, the Egyptian debt and the 1882 occupation (6.5); Leopold\'s takeover of the Congo (6.2), named only as who ran the rubber economy; Muhammad Ali\'s factories (5.6); indentured Chinese workers on the guano islands (6.6), notes only.',
-          'Myths, corrected on the retelling slide: "the land alone made a place an exporter"; "export economies were all run by Europeans"; "the Congo was a Belgian colony"; "refrigeration was invented for meat in the 1870s"; "a boom lasts."',
+          'Owns: KC-5.1.II.A, the whole sentence. Bridge only: who set the terms of the trade, loans, the Egyptian debt and the 1882 occupation (6.5); Leopold\'s takeover of the Congo (6.2), named only as the state that forced the rubber harvest; Muhammad Ali\'s factories (5.6); indentured Chinese workers on the guano islands (6.6), notes only.',
+          'Myths, corrected on the retelling slide: "the land alone made a place an exporter"; "every export was grown on a plantation"; "the Congo was a Belgian colony"; "refrigeration was invented for meat in the 1870s"; "a boom lasts."',
           'The pictures are real: the 1851 cotton machinery that opens and closes the lesson, and on the Egypt slide a modern satellite photograph of the Nile (labeled as modern) with Couder\'s 1841 portrait of Muhammad Ali. No AI picture is used. The evidence on the slides is the documents\' own words (Fillmore, 1850). No slide pictures forced labor in the Congo, a punishment or a mining compound: those are told in words.'
         ],
         ask: 'What is the one sentence I want every student to leave with?',
@@ -230,13 +230,13 @@ window.BEHISTORICAL_TEACHING = {
         keys: [
           'Fast answers, no reteaching',
           '6.3: fight, build a state, believe, claim the right to rule',
-          '5.1: raw cotton, mostly from the United States South',
+          '5.1: raw cotton, grown by enslaved people, at first mostly in the Caribbean and South America, and after the 1790s more and more in the United States South',
           'Unit 4: silver, sugar',
           'Bridge: 6.3\'s hand-off'
         ],
         land: [
           'No notes. Take fast answers and do not reteach.',
-          'Accept: fighting (1857, Samory, Adwa), building a state (Sokoto, the Cherokee), religious hope (the Mahdi, the Xhosa), claiming the right to rule (the Indian National Congress) (6.3); raw cotton, most of it grown by enslaved people in the United States South (5.1); silver, sugar, tobacco (Unit 4).',
+          'Accept: fighting (1857, Samory, Adwa), building a state (Sokoto, the Cherokee), religious hope (the Mahdi, the Xhosa), claiming the right to rule (the Indian National Congress) (6.3); raw cotton grown by enslaved people, at first mostly in the Caribbean and South America, and after the 1790s more and more in the United States South (5.1); silver, sugar, tobacco (Unit 4).',
           'Prompt 2 sets up section II: when the American Civil War cut that cotton off, British mills turned to Egypt. Prompt 3 sets up section V: the old pattern.',
           'The bridge is 6.3\'s hand-off: "Even where people kept their land, the world economy reached them. What did the factories want from them?"'
         ],
@@ -259,7 +259,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         land: [
           'The picture is a real photograph, published in 1852, of cotton machinery made by Hibbert, Platt and Sons of Oldham, England, on show at the Great Exhibition in London in 1851. Students met it in Topic 5.4. Count the spindles: every one of them spins cotton.',
-          'England grew no cotton. Let students guess where it came from before you say. Most came from the United States South (5.1); this lesson adds Egypt, and then five other places that sold the industrial world what their land could give.',
+          'England grew no cotton. Let students guess where it came from before you say. By 1851 most came from the United States South (5.1); this lesson adds Egypt, and then five other places that sold the industrial world what their land could give.',
           'Do not answer the question yet. The close returns to this machine.'
         ],
         ask: 'This machine eats cotton. England grows none. Where does it come from, and what else might factories like this need?',
@@ -343,7 +343,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         land: [
           'KC-5.1.II.A names two kinds of demand. Factories needed raw materials Britain could not grow or dig: cotton to spin, oils for soap and to grease machines, and later rubber. And cities needed food: the census of 1851 found that more than half the people of England and Wales lived in towns, and townspeople buy their food rather than grow it.',
-          'Around the world, whole regions came to specialize in one or two of those goods, grown or dug for sale abroad. Historians call that an export economy. The KC sorts them into three kinds: natural resources taken from the land (rubber, guano, diamonds), industrial crops (cotton, palm oil) and food (meat).',
+          'Around the world, whole regions came to specialize in one or two of those goods, grown or dug for sale abroad. Historians call that an export economy. This lesson sorts them using the KC\'s three kinds: natural resources taken from the land (rubber, guano, diamonds), industrial crops (cotton, palm oil) and food (meat).',
           'Have students copy the three questions at the top of their notes. The first is the objective\'s environmental factor; the second is the KC\'s demand; the third is the KC\'s last sentence.',
           'The lesson visits six places: cotton in Egypt, palm oil in West Africa, rubber in the Amazon and the Congo, guano in Peru, diamonds in South Africa, and meat from the pampas of Argentina and Uruguay.'
         ],
@@ -389,14 +389,14 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       phase: 'palmoil', kind: 'story-steps', eyebrow: 'II · What the Land Could Grow · Palm Oil',
-      kc: 'KC-5.1.II.A', title: 'West Africa: the forest belt, and the brokers who ran the trade.',
-      footer: 'For decades this export economy was run by **Africans**, from the forest to the coast.',
+      kc: 'KC-5.1.II.A', title: 'West Africa: the forest belt and the brokers.',
+      footer: 'Palm oil was old in West Africa. What was new was the **buyer**.',
       template: {
         steps: [
           { label: 'The land', text: '**Oil palms** grew in the forest belt near the coast.' },
-          { label: 'After 1807', text: 'Britain ends its slave trade; merchants buy **palm oil** instead.' },
+          { label: 'After 1807', text: 'Britain ends its slave trade; its merchants turn more and more to **palm oil**.' },
           { label: 'Who wanted it', text: 'Makers of **soap** and **candles**, and factories that needed **machine grease**.' },
-          { label: 'Who ran it', key: true, text: 'African producers pressed the fruit; African **brokers** carried the oil to the coast.' }
+          { label: 'Who did the work', key: true, text: 'African producers pressed the fruit; African **brokers** carried the oil to the coast.' }
         ]
       },
       notes: {
@@ -405,18 +405,18 @@ window.BEHISTORICAL_TEACHING = {
           'Oil palms of the forest belt',
           'Britain ends its slave trade, 1807',
           'Soap, candles, machine grease',
-          'A few hundred tons (1790s) to over 30,000 tons (1850s)',
-          'Brokers ran the trade; trust system',
+          'Under 200 tons (late 1790s) to over 30,000 tons (early 1850s)',
+          'Brokers carried it to the coast; trust system',
           'The "Oil Rivers" = the Niger Delta'
         ],
         land: [
-          'Oil palms grow in the forest belt of West Africa near the coast. Palm oil, pressed from the fruit, made soap and candles in Britain and greased machines.',
-          'After Britain ended its own slave trade in 1807, British merchants on the coast turned to palm oil. Britain\'s imports rose from a few hundred tons a year in the 1790s to more than 30,000 tons a year by the early 1850s (Martin Lynn\'s figures, about 157 tons to 32,480 tons). The Niger Delta\'s rivers were called the "Oil Rivers."',
-          'African producers, many of them women who processed the fruit, made the oil; African brokers, the middlemen of the delta trading states, carried it down the rivers by canoe to the European ships and controlled much of the trade. European traders gave the brokers goods on credit, the "trust" system, to be paid back in oil.',
-          'Industrial crop, CED example. It is the lesson\'s correction to "export economies were all run by Europeans."'
+          'Oil palms grow in the forest belt of West Africa near the coast, many in groves the villages around them tended, and people there had cooked with palm oil for centuries. Palm oil, pressed from the fruit, made soap and candles in Britain and greased machines.',
+          'After Britain ended its own slave trade in 1807, British merchants on the coast turned to palm oil. Britain\'s imports rose from under 200 tons a year in the late 1790s to more than 30,000 tons a year by the early 1850s (Martin Lynn\'s figures, about 157 tons to 32,480 tons). The Niger Delta\'s rivers were called the "Oil Rivers."',
+          'African producers, many of them women who processed the fruit, made the oil; African brokers, the middlemen of the delta trading states, carried it down the rivers by canoe to the European ships. European traders gave the brokers goods on credit, the "trust" system, to be paid back in oil.',
+          'Industrial crop, CED example. Who controlled the trade and kept the profits is 6.5\'s question; here the brokers are who carried the oil.'
         ],
-        ask: 'Who ran this export economy, and how do you know?',
-        listenFor: 'African producers and brokers: they made the oil and carried it to the coast, and Europeans had to trade with them.',
+        ask: 'Palm oil was old in West Africa. What was new after 1807?',
+        listenFor: 'The buyer and the amount: British soap and candle makers and machine shops, and imports from under 200 tons a year to more than 30,000.',
         avoid: 'Avoid calling palm oil a plantation crop in this period: most came from wild and semi-wild palms.'
       }
     },
@@ -430,7 +430,7 @@ window.BEHISTORICAL_TEACHING = {
         rows: [
           { label: 'The land', cells: ['Rubber **trees** scattered wild in the rainforest', 'Wild rubber **vines** in the forest'] },
           { label: 'Who wanted it', cells: ['Factories, after Goodyear\'s process (**1839**); bicycle **tires** from **1888**', 'The same factories, and soon car tires'] },
-          { label: 'Who ran it', cells: ['Tappers walked long trails from tree to tree', 'From **1891** King **Leopold II**\'s state claimed the rubber and forced villages to bring it in'] },
+          { label: 'Who did the work', cells: ['Tappers walked long trails from tree to tree', 'From **1891** King **Leopold II**\'s state claimed the rubber and forced villages to bring it in'] },
           { label: 'How much', cells: ['A boom until the **1910s**', 'Exports: about **£6,000** (1886) to over **£1,100,000** (1900)'] }
         ]
       },
@@ -446,11 +446,11 @@ window.BEHISTORICAL_TEACHING = {
           '£6,000 to £1,158,000 (1911 Britannica)'
         ],
         land: [
-          'Some exports were not planted at all; they were taken from what was already there. In the Amazon, rubber trees grew scattered among other trees, so tappers walked long trails from tree to tree to collect the sap. In the Congo basin, rubber came from wild vines (the 1911 Britannica names Landolphia).',
+          'Some exports were not grown at all; they were taken from what was already there. In the Amazon, rubber trees grew scattered among other trees, so tappers walked long trails from tree to tree to collect the sap. In the Congo basin, rubber came from wild vines (the 1911 Britannica names Landolphia).',
           'Factories wanted rubber once Charles Goodyear\'s process of 1839 (vulcanization) made it tough and stretchy, and far more once the air-filled tire arrived: John Boyd Dunlop\'s bicycle tire of 1888, then car tires.',
           'The Congo Free State was King Leopold II\'s own state, not a Belgian colony, until 1908. A secret decree of 21 September 1891 claimed for the state the rubber and ivory of the "vacant lands." State agents and concession companies set quotas; armed sentries in the villages took hostages, beat people and killed those who brought too little. The 1911 Britannica gives rubber exports of £6,000 in 1886 and £1,158,000 in 1900. Students read those words in the Evidence Lab.',
           'Why wild rubber pushed toward force: a wild supply cannot be grown faster on demand. Collectors cut and drained the vines, the nearby supply ran out, and they had to go farther into the forest; a state that wanted more rubber anyway made people go.',
-          'No slide pictures the Congo\'s forced labor; it is told in words. Leopold\'s takeover is 6.2\'s; here he is only who ran the rubber economy.'
+          'No slide pictures the Congo\'s forced labor; it is told in words. Leopold\'s takeover is 6.2\'s; here his state is only what forced the rubber harvest.'
         ],
         ask: 'Why did wild rubber push toward forced labor when demand rose?',
         listenFor: 'Wild rubber could not be planted on demand; the vines nearby ran out, so getting more meant sending people farther, and the Congo state forced them.',
@@ -479,13 +479,13 @@ window.BEHISTORICAL_TEACHING = {
           'Exports from the 1840s',
           'Farms that fed cities: the KC\'s food half',
           'The state took about two-thirds (Gootenberg)',
-          'Chile: guano and nitrates too',
+          'Atacama: guano and nitrates; Chile took them in the War of the Pacific',
           'Chinese indentured workers: 6.6\'s'
         ],
         land: [
           'On Peru\'s coast it almost never rains, and millions of seabirds nested on offshore islands such as the Chincha Islands. Over centuries their droppings piled up and dried; rain would have washed the nitrogen out. Guano was a powerful fertilizer.',
           'From the 1840s Peru dug guano and sold it to farmers in Britain and the United States, whose worn-out fields fed growing cities. That ties guano to the KC\'s second kind of demand: food for cities.',
-          'Peru\'s government owned the guano and sold it through contracts with merchant houses; historians estimate the state took about two-thirds of the profits (Paul Gootenberg). Chile\'s rainless coast held guano and nitrates too; Chile\'s nitrate war with Peru and Bolivia (1879 to 1884) is beyond this slide.',
+          'Peru\'s government owned the guano and sold it through contracts with merchant houses; historians estimate the state took about two-thirds of the profits (Paul Gootenberg). Farther south, the rainless Atacama coast also held guano and nitrates, and Chile took most of it from Peru and Bolivia in the War of the Pacific (1879 to 1884).',
           'Much of the digging was done by Chinese indentured workers under harsh conditions; that is 6.6\'s story. Mention it only if asked.'
         ],
         ask: 'Why could guano pile up only on a coast like this one?',
@@ -529,31 +529,30 @@ window.BEHISTORICAL_TEACHING = {
     {
       phase: 'diamonds', kind: 'timeline', eyebrow: 'III · What the Land Held · Diamonds',
       kc: 'KC-5.1.II.A', title: 'South Africa: diamonds in volcanic rock.',
-      subtitle: 'The diamonds lay in pipes of old **volcanic rock**. Geology chose the place.',
-      footer: '**Geology** decided where. A **company** decided how.',
+      footer: 'The diamonds lay in old **volcanic rock**: geology decided where. A **company** decided how.',
       template: {
         range: [1865, 1890], tick: 5,
         events: [
-          { year: 1867, label: '1867', text: 'A diamond is found near the **Orange River**.' },
+          { year: 1867, label: '1867', text: 'A diamond is found near the Orange River.' },
           { year: 1871, label: '1871', text: 'Miners rush to **Kimberley** and dig the "Big Hole."' },
-          { year: 1885, label: '1885', text: 'Companies start housing African workers in fenced, guarded **compounds**.' },
+          { year: 1885, label: '1885', text: 'Companies start housing African workers in fenced, guarded compounds.' },
           { year: 1888, label: '1888', text: 'Cecil Rhodes\'s **De Beers** controls the Kimberley mines.' }
         ]
       },
       notes: {
         minutes: 2,
         keys: [
-          'Kimberlite pipes: volcanic rock',
+          'The land: pipes of old volcanic rock (kimberlite)',
           'Eureka diamond, 1867',
           'Kimberley rush, 1871',
           'Closed compounds from 1885',
           'De Beers Consolidated, March 1888',
-          'Who wanted diamonds: buyers in Europe and America'
+          'Who wanted diamonds: buyers in Britain and Europe'
         ],
         land: [
           'Diamonds at Kimberley lay in pipes of old volcanic rock (the rock is now called kimberlite, after the town). After the "Eureka" diamond was found near the Orange River in 1867, miners rushed to the Kimberley digs in 1871 and dug an enormous open pit, the "Big Hole."',
           'Mining companies bought up the small claims. From 1885 they housed their African workers in closed, fenced and guarded compounds, to control labor and stop theft. In March 1888 Cecil Rhodes\'s De Beers Consolidated Mines controlled the Kimberley mines.',
-          'Natural resource taken from the land, CED example ("diamonds from Africa"). The buyers were the wealthy of Europe and America, so this export answers the KC\'s demand differently: it was not a factory input or city food.',
+          'Natural resource taken from the land, CED example ("diamonds from Africa"). The buyers were the wealthy of Britain and the rest of Europe, so this export answers the KC\'s demand differently: it was not a factory input or city food.',
           'No slide pictures the compounds.'
         ],
         ask: 'What did geology decide, and what did the company decide?',
@@ -723,7 +722,7 @@ window.BEHISTORICAL_TEACHING = {
           { label: 'Palm oil', cells: ['West Africa', 'Oil palms of the forest belt', 'Soap, candle and machine makers'] },
           { label: 'Rubber', cells: ['Amazon, Congo', 'Wild trees and vines', 'Factories; tire makers'] },
           { label: 'Guano', cells: ['Peru, Chile', 'A rainless coast and seabirds', 'Farms that fed cities'] },
-          { label: 'Diamonds', cells: ['South Africa', 'Volcanic rock', 'Buyers in Europe and America'] },
+          { label: 'Diamonds', cells: ['South Africa', 'Volcanic rock', 'Wealthy buyers in Europe'] },
           { label: 'Meat', cells: ['Argentina, Uruguay', 'Grassland all year', 'City workers'] }
         ],
         result: { label: 'So', text: 'What came back: **finished goods**. Kept going: raw goods out, as since Unit 4. Changed: **what for, how much, how fast, and where**.' }
@@ -741,7 +740,7 @@ window.BEHISTORICAL_TEACHING = {
           'This is the slide the lesson drives toward. Show it, then hide it and have students redraw the six rows from memory.',
           'The rows are the KC\'s three kinds of export economy: industrial crops (cotton, palm oil), natural resources taken from the land (rubber, guano, diamonds) and food (meat). The middle column is the objective\'s environmental factor; the last column is the KC\'s demand; the line underneath is the KC\'s last sentence and the reasoning move.',
           'The cells stay short labels on purpose. Checkpoint 2 asks students to explain how the environment decided what a place could sell; the table does not do that for them.',
-          'Myths, corrected from these rows. "The land alone made a place an exporter": the last column is demand from far away. "Export economies were all run by Europeans": palm oil\'s brokers and Peru\'s government. "The Congo was a Belgian colony": Leopold\'s own state until 1908. "Refrigeration was invented for meat": the cold ship was new. "A boom lasts": guano dug out, Amazon rubber copied.'
+          'Myths, corrected from these rows. "The land alone made a place an exporter": the last column is demand from far away. "Every export was grown on a plantation": the middle column says wild trees and vines, seabirds and volcanic rock. "The Congo was a Belgian colony": Leopold\'s own state until 1908. "Refrigeration was invented for meat": the cold ship was new. "A boom lasts": guano dug out, Amazon rubber copied.'
         ],
         ask: 'Which column decided what a place could sell, and which decided how much?',
         listenFor: 'The land decided what; the demand from factories and cities decided how much.'
@@ -795,7 +794,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         land: [
           'The picture returns to the 1851 cotton machinery from the opening slide. Students can now say where its cotton came from, what else factories and cities wanted, why the land decided which places could sell it, and what was old and new about the trade.',
-          'This sentence answers learning objective D: environmental factors decided what places could sell, and industrial demand decided how much the world wanted.',
+          'This sentence answers learning objective D: environmental factors decided what places could sell, and industrial demand decided how much the world would buy.',
           'Leave the 6.5 question open; do not answer it.'
         ],
         ask: 'What is the one-sentence answer to Topic 6.4?',
