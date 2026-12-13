@@ -18,7 +18,7 @@
  *      which removed protection and fiscal capacity in one line, and the
  *      most-favored-nation clause, which made every future concession universal.
  *      Students remember the ports; the tariff is what did the damage.
- *   2. Argentina is the case with no conquest, no treaty and no gunboat, which
+ *   2. Argentina is the case with no conquest, no unequal treaty and, after 1850, no gunboat, which
  *      is exactly why it teaches the concept. A willing local elite is part of
  *      the mechanism rather than an absence of one.
  *   3. Cotton is two roads to one position. India, a colony, lost its export
@@ -26,11 +26,11 @@
  *      version keeps the handloom weavers who adapted. Egypt, never a British
  *      colony before 1882, borrowed its way to European creditors and then a
  *      British army. The Ottoman debt administration of 1881 is one clause,
- *      as the reason the CED says "primarily".
+ *      as another case outside the CED's "primarily".
  *   4. Palm oil and copper carry the CED's word "some". Palm oil shows the
  *      trade organized, and what happened to Jaja of Opobo when he sold
- *      direct; copper in Chile shows a commodity that does not fit the
- *      pattern before 1904. (Rewritten 2026-12-13 from the approved story,
+ *      direct; copper in Chile shows a commodity whose control historians
+ *      still debate before 1900. (Rewritten 2026-12-13 from the approved story,
  *      docs/TOPIC-6-5-STORY-DRAFT.md. The Japan section it replaced was not
  *      in this topic's story, and the Taiping and Boxer material is not
  *      taught in 6.5.)
@@ -57,7 +57,7 @@ module.exports = {
       `<b>02 China:</b> the treaty clause that mattered, and why it was not Hong Kong.`,
       `<b>03 Argentina:</b> economic dependence with no conquest, no treaty and a willing local elite.`,
       `<b>04 Cotton and Egypt:</b> what a tariff asymmetry does to an industry, and how a country that borrowed lost control of its money.`,
-      `<b>05 Palm oil and copper:</b> a trade organized for the merchants who owned the ships, and a commodity that shows why the College Board says &ldquo;some.&rdquo;`,
+      `<b>05 Palm oil and copper:</b> a trade organized for the merchants who owned the ships, and a commodity that shows why the College Board says &ldquo;some&rdquo; and why a strong answer names which.`,
       `<b>Then the closing section</b>, which turns all of it into comparison sentences you can write.`
     ]
   },
@@ -88,7 +88,7 @@ module.exports = {
           blocks: [
             { p: `The historians John Gallagher and Ronald Robinson made the argument in <span class="num">1953</span> that Britain in the mid-nineteenth century, the supposed era of anti-imperial free trade, was expanding its power continuously, and simply used trade, investment and treaties where those sufficed and annexation where they did not. Their formulation is worth memorizing because it is the whole topic in a sentence: <b>informal control where possible, formal control where necessary</b>.` },
             { p: `The reasoning is fiscal, and it is the same reasoning as Topic 6.2's. A colony must be administered: officials, garrisons, courts, roads, and a response when the harvest fails. Those costs fall on the imperial treasury and have to be defended in a legislature. A treaty port costs a consul and a gunboat that is passing anyway. If the objective is a market, a commodity and a secure return on investment, informal control delivers all three and leaves the governing to somebody else.` },
-            { p: `Two consequences follow that are worth having ready. First, the two forms are not stages, and it is a mistake to imagine informal empire as a preliminary to conquest; Britain ran an informal relationship with Argentina for a century without ever attempting to govern it. Second, informal empire requires a partner. Somebody local has to sign the treaty, service the loan and want the railway, which is why section 03 spends as much time on the Argentine elite as on British capital.` },
+            { p: `Two consequences follow that are worth having ready. First, the two forms are not stages, and it is a mistake to imagine informal empire as a preliminary to conquest; after the Anglo-French blockade of Buenos Aires from 1845 to 1850, Britain never again used force against Argentina, yet its investors shaped the country&rsquo;s economy for the rest of the century. Second, informal empire requires a partner. Somebody local has to sign the treaty, service the loan and want the railway, which is why section 03 spends as much time on the Argentine elite as on British capital.` },
             { note: {
               kind: 'misconception',
               label: 'Common mistake to avoid',
@@ -104,7 +104,7 @@ module.exports = {
       },
       terms: [
         ['Informal empire', 'Control over a state\'s economic decisions without responsibility for governing it, detected by which sovereign powers are missing.'],
-        ['Tariff autonomy', 'The power to set import duties, which supplies both industrial protection and, before income taxes, most state revenue.'],
+        ['Tariff autonomy', 'The power to set import duties, which can protect a country&rsquo;s own industries and is one of the largest sources of state revenue.'],
         ['Extraterritoriality', 'The rule that foreigners are tried by their own consuls under their own law, removing them from local jurisdiction.'],
         ['Most-favored-nation clause', 'The provision granting each signatory any concession given to any other, which turns one concession into all of them.'],
         ['Free trade imperialism', 'Gallagher and Robinson\'s argument that trade and treaties were instruments of expansion, not an alternative to it.']
@@ -125,7 +125,7 @@ module.exports = {
           heading: 'The silver problem, and the war over it',
           blocks: [
             { p: `Britain wanted tea, in quantities that had become a national habit and a substantial source of British customs revenue. China wanted almost nothing Britain made, so tea was paid for in silver, and the outflow was politically intolerable in London. The solution the East India Company arrived at was triangular: grow opium under monopoly in Bengal, auction it at Calcutta to private traders, and let those traders smuggle it into China, where the sale earned the silver that bought the tea. The Company kept its own hands technically clean, since its ships did not carry the drug into Chinese waters.` },
-            { p: `By the <span class="num">1830</span>s the volume had reversed the flow of silver, which was a monetary crisis for a state whose taxes were reckoned in silver and paid by peasants earning copper, alongside a widespread addiction problem. In <span class="num">1839</span> the Daoguang emperor sent <b>Lin Zexu</b> to Canton, where he confiscated and publicly destroyed a very large quantity of opium and wrote to Queen Victoria pointing out that the trade was illegal in Britain too. Britain declared war over the destruction of the property and the treatment of its subjects.` },
+            { p: `By the <span class="num">1830</span>s the volume had reversed the flow of silver, which was a monetary crisis for a state whose taxes were reckoned in silver and paid by peasants earning copper, alongside a widespread addiction problem. In <span class="num">1839</span> the Daoguang emperor sent <b>Lin Zexu</b> to Canton, where he confiscated and publicly destroyed a very large quantity of opium and wrote to Queen Victoria asking why Britain sold abroad a drug he believed, wrongly, was banned at home. Britain sent an expeditionary force, citing the destroyed property and the treatment of its subjects.` },
             { p: `The <b>Treaty of Nanjing</b> in <span class="num">1842</span> imposed a large indemnity, ceded Hong Kong, opened five ports to residence and trade, and abolished the Cohong merchant monopoly. The <b>supplementary treaty of the Bogue</b> the following year added the three clauses that did the lasting work: a tariff fixed at a low rate, which China could not raise without foreign consent; extraterritorial jurisdiction for British subjects; and most-favored-nation treatment. Opium itself was not legalized until the second war, which is a detail worth knowing, because it means the first war was fought to protect a trade that remained illegal in the country it was fought against.` }
           ]
         },
@@ -133,7 +133,7 @@ module.exports = {
           heading: 'The ratchet, and what a customs service is for',
           blocks: [
             { p: `Now the mechanism, which is what separates a good answer from a chronology. The fixed tariff meant Chinese producers had no protection against machine-made imports and the Chinese state could not raise trade revenue when it needed money, which it urgently did in the middle of the century. The most-favored-nation clause meant every subsequent concession to any power, and there were many, automatically extended to all the others, so the system could only ever tighten. That is a <b>ratchet</b>: it has no reverse.` },
-            { p: `The second war, from <span class="num">1856</span> to <span class="num">1860</span>, ran the same machinery further. The Treaties of Tianjin and the Convention of Peking opened many more ports and the interior to travel and missionary activity, legalized opium, permitted foreign legations in Beijing, added Kowloon, and imposed further indemnities; British and French forces burned the Summer Palace on the way. By <span class="num">1900</span> there were dozens of treaty ports, several with foreign-administered concession areas.` },
+            { p: `The second war, from <span class="num">1856</span> to <span class="num">1860</span>, ran the same machinery further. The Treaties of Tianjin and the Convention of Peking opened many more ports and the interior to travel and missionary activity, legalized opium, permitted foreign legations in Beijing, added Kowloon, and imposed further indemnities; British and French troops looted the Summer Palace, and British troops burned it on Lord Elgin&rsquo;s order. By <span class="num">1900</span> there were dozens of treaty ports, several with foreign-administered concession areas.` },
             { p: `The clearest single institution is the <b>Imperial Maritime Customs Service</b>, which from the <span class="num">1860</span>s collected China's foreign-trade duties under a foreign Inspector-General, Robert Hart, for nearly half a century. It is genuinely complicated and worth writing carefully: it was efficient and honest, it produced China's most reliable statistics, it funded lighthouses and a postal service, and Hart regarded himself as a servant of the Chinese government. It also meant the revenue was collected by foreigners and pledged first to foreign indemnities and loans, so the state's most reliable income stream was mortgaged before it arrived.` },
             { note: {
               kind: 'howknow',
@@ -153,7 +153,7 @@ module.exports = {
         ['Treaty of the Bogue', 'The 1843 supplement adding the fixed tariff, extraterritoriality and most-favored-nation treatment, the clauses that lasted.'],
         ['Treaty port', 'A port opened to foreign residence and trade, dozens by 1900, several with foreign-administered concession areas.'],
         ['Imperial Maritime Customs', 'The foreign-run service collecting China\'s trade duties from the 1860s, efficient and pledged first to foreign creditors.'],
-        ['Unequal treaty', 'A treaty China signed after losing a war that gave foreigners rights and gave China none back.']
+        ['Unequal treaty', 'A treaty China signed after losing a war that gave foreigners rights and gave China none like them.']
       ]
     },
 
@@ -162,10 +162,10 @@ module.exports = {
       id: 'argentina',
       num: '03',
       accent: 'rust',
-      name: 'No Treaty, No Gunboat, and the Railways Still Go to the Port',
+      name: 'No Unequal Treaty, No Conquest, and the Railways Still Go to the Port',
       navLabel: 'Argentina',
       dates: '1860 to 1914 &nbsp;·&nbsp; British capital, Buenos Aires, and the Baring crisis',
-      thesis: `Argentina is the case that teaches the concept, because none of the coercive apparatus is present. There was no conquest, no unequal treaty, no extraterritoriality and no loss of tariff autonomy. There was capital, and the shape it built, and a domestic elite whose interests were served by building it that way.`,
+      thesis: `Argentina is the case that teaches the concept, because none of the coercive apparatus of the China case is present in this period. There was no conquest, no unequal treaty, no extraterritoriality and no loss of tariff autonomy. There was capital, and the shape it built, and a domestic elite whose interests were served by building it that way.`,
       parts: [
         {
           heading: 'What British capital built, and what shape it built it in',
@@ -235,8 +235,8 @@ module.exports = {
           heading: 'Egypt: debt, then an army',
           blocks: [
             { p: `Egypt grew cotton for European mills (Topic 6.4 tells why its land could), and cotton became by far the largest part of what Egypt sold abroad. The trade was organized from outside: European firms ran the export houses of Alexandria and the banks that bought the crop and shipped it overseas. Egypt was formally part of the Ottoman Empire and governed by its own ruler, the khedive, so none of this needed a treaty or a flag.` },
-            { p: `The control came through money. Egypt&rsquo;s ruler, Isma&rsquo;il, borrowed huge sums from European banks to build railways, canals and the <b>Suez Canal</b>, which opened in <span class="num">1869</span>. In <span class="num">1875</span>, deep in debt, he sold Egypt&rsquo;s shares in the canal to Britain. In <span class="num">1876</span> a commission of European <b>creditors</b> (the Caisse de la Dette) began overseeing Egypt&rsquo;s debts, and European officials soon sat inside the government itself. In <span class="num">1882</span>, after an Egyptian revolt led by Ahmed Urabi, Britain invaded and occupied Egypt. Control through debt ended in an army.` },
-            { p: `Egypt is also the reason the College Board says economic imperialism happened &ldquo;primarily&rdquo; in Asia and Latin America, not only there. The Ottoman Empire itself went the same way: after it stopped paying its foreign loans in full in the <span class="num">1870</span>s, a decree of <span class="num">1881</span> set up the Ottoman Public Debt Administration, run by representatives of its European creditors, to collect certain taxes and pay the bondholders.` }
+            { p: `The control came through money. Egypt&rsquo;s ruler, Isma&rsquo;il, borrowed huge sums from European banks to build railways, canals and the <b>Suez Canal</b>, which opened in <span class="num">1869</span>. In <span class="num">1875</span>, deep in debt, he sold Egypt&rsquo;s shares in the canal to Britain. In <span class="num">1876</span> a commission acting for Egypt&rsquo;s European <b>creditors</b> (the Caisse de la Dette) began overseeing Egypt&rsquo;s debts, and European officials soon sat inside the government itself. In <span class="num">1882</span>, after an Egyptian revolt led by Ahmed Urabi, Britain invaded and occupied Egypt. Control through debt ended in an army.` },
+            { p: `Egypt is also a reminder that the College Board&rsquo;s word is &ldquo;primarily&rdquo;: mostly in Asia and Latin America, not only there. The Ottoman Empire went the same way: after it stopped paying its foreign loans in full in the <span class="num">1870</span>s, a decree of <span class="num">1881</span> set up the Ottoman Public Debt Administration, run by representatives of its European creditors, to collect certain taxes and pay the bondholders.` }
           ]
         }
       ],
@@ -249,7 +249,7 @@ module.exports = {
         ['Tariff asymmetry', 'High duties on Indian goods entering Britain against low duties on British goods entering India, unanswerable by a colony.'],
         ['Deindustrialization', 'The contraction of a manufacturing sector under import competition, clearest in Indian hand spinning.'],
         ['Handloom weaving', 'The sector that adapted by buying machine yarn and moving into specialized cloth, surviving in large numbers.'],
-        ['Creditor', 'A person or bank that a debt is owed to; in Egypt from 1876, a European commission oversaw the debts.'],
+        ['Creditor', 'A person or bank that a debt is owed to; in Egypt from 1876, a commission acting for European creditors oversaw the debts.'],
         ['Drain theory', 'Naoroji\'s argument that those transfers constituted a systematic extraction, politically decisive for Indian nationalism.']
       ]
     },
@@ -272,22 +272,22 @@ module.exports = {
             { note: {
               kind: 'misconception',
               label: 'Common mistake to avoid',
-              html: `Do not write that economic imperialism meant no force. In China, in Egypt in <span class="num">1882</span> and against Jaja in <span class="num">1887</span>, when trade or debt did not deliver the terms British merchants wanted, force followed. The distinction that matters is not whether guns were used but whether the place was governed from outside: China kept its emperor, and the Niger Delta had not yet been made a colony when Jaja was taken.`
+              html: `Do not write that economic imperialism meant no force. In China, in Egypt in <span class="num">1882</span> and against Jaja in <span class="num">1887</span>, when trade or debt did not deliver the terms British merchants wanted, force followed. The distinction that matters is not whether guns were used but whether the place was governed from outside: China kept its emperor; Opobo was not a colony but a British protectorate on paper, under the treaty of protection Jaja signed in 1884, and Britain used that treaty to justify removing him.`
             } }
           ]
         },
         {
-          heading: 'Copper in Chile: the word &ldquo;some&rdquo;',
+          heading: 'Copper in Chile: the word “some”',
           blocks: [
-            { p: `The College Board&rsquo;s list of commodities includes copper extracted in Chile, and it is worth knowing why this chapter treats it as the qualification rather than a fifth case. For much of the nineteenth century Chile was a leading copper producer, and its mines were worked by Chilean and British firms. The large American-owned mines, El Teniente from <span class="num">1904</span> and Chuquicamata from <span class="num">1912</span>, came after this unit&rsquo;s period ends.` },
-            { p: `So the record does not support telling Chilean copper between <span class="num">1750</span> and <span class="num">1900</span> as a trade organized for European or American companies in the way opium or palm oil was. That is exactly what the Key Concept&rsquo;s wording allows: trade in <em>some</em> commodities was organized to give merchants and companies based in Europe and the United States a distinct advantage. A strong answer says which ones, and shows how.` }
+            { p: `The College Board&rsquo;s list of commodities includes copper extracted in Chile, and it is worth knowing why this chapter treats it as the qualification rather than a fifth case. For much of the nineteenth century Chile was a leading copper producer. Many of its mines and smelters were Chilean-owned, but British merchant houses, London money and the copper smelters of Swansea, in Wales, handled much of the ore it sold abroad, above all before the 1860s. The large American-owned mines, El Teniente from <span class="num">1904</span> and Chuquicamata from <span class="num">1912</span>, came after this unit&rsquo;s period ends.` },
+            { p: `Historians debate how far British merchants and smelters controlled Chilean copper before <span class="num">1900</span>, and that debate is a good reason to be careful. That is exactly what the Key Concept&rsquo;s wording allows: trade in <em>some</em> commodities was organized to give merchants and companies based in Europe and the United States a distinct advantage. A strong answer says which ones, and shows how.` }
           ]
         }
       ],
       useThis: {
         tool: `Own the steps that pay. The mechanism is that whoever owns the ships, lends the credit and controls the market where a commodity is sold takes most of the profit, however many hands grew or gathered it, and a producer who tries to sell around that system challenges the people who control it.`,
-        limit: `African brokers like Jaja grew rich and powerful inside this trade, so it was not simply done to West Africans; and not every commodity worked this way, as Chilean copper before 1904 shows.`,
-        comparison: `Against the opium trade in section 02: there a British company grew the commodity and private merchants carried it into a country that had banned it; here African brokers gathered it and British firms carried and sold it. In both, the profitable steps were British, and when a ruler (Lin Zexu, Jaja) acted against the trade, force followed.`
+        limit: `African brokers like Jaja grew rich and powerful inside this trade, so it was not simply done to West Africans; and how far every commodity worked this way is debated, as Chilean copper before 1900 shows.`,
+        comparison: `Against the opium trade in section 02: there a British company controlled the growing of the commodity and private merchants carried it into a country that had banned it; here African brokers gathered it and British firms carried and sold it. In both, the profitable steps were British, and when a ruler (Lin Zexu, Jaja) acted against the trade, force followed.`
       },
       terms: [
         ['Commodity', 'A raw good bought and sold in bulk, like cotton, palm oil or copper.'],
@@ -312,22 +312,22 @@ module.exports = {
       {
         category: 'Mechanism',
         title: 'The tariff clause did more than the ceded island',
-        body: `Britain paid for Chinese tea in silver until the East India Company grew opium in Bengal, auctioned it at Calcutta and let private traders smuggle it, reversing the silver flow. Lin Zexu destroyed the confiscated opium at Canton in 1839; the Treaty of Nanjing in 1842 took an indemnity, Hong Kong, five ports and the Cohong monopoly. The clauses that lasted came in the 1843 supplementary treaty: a low fixed tariff China could not raise without consent, extraterritoriality, and most-favored-nation treatment, so every later concession to any power extended automatically to all. That is a ratchet with no reverse, and it left the Qing state without protection for its producers or trade revenue for itself. The foreign-run Imperial Maritime Customs then collected the duties and remitted them to foreign creditors first.`
+        body: `Britain paid for Chinese tea in silver until the East India Company took control of opium growing in Bengal, auctioned the opium at Calcutta and let private traders smuggle it, reversing the silver flow. Lin Zexu destroyed the confiscated opium at Canton in 1839; the Treaty of Nanjing in 1842 took an indemnity, Hong Kong, five ports and the Cohong monopoly. The clauses that lasted came in the 1843 supplementary treaty: a low fixed tariff China could not raise without consent, extraterritoriality, and most-favored-nation treatment, so every later concession to any power extended automatically to all. That is a ratchet with no reverse, and it left the Qing state without protection for its producers or trade revenue for itself. The foreign-run Imperial Maritime Customs then collected the duties and remitted them to foreign creditors first.`
       },
       {
         category: 'Comparison',
-        title: 'Two roads to one destination, and Argentina had no gunboat',
-        body: `China lost specific sovereign powers by treaty at gunpoint. Argentina lost none: no conquest, no unequal treaty, no extraterritoriality, tariff autonomy intact, and by 1913 one of the highest per-capita incomes in the world. It still ended the period with foreign-owned railways running radially to a single port on guaranteed returns, an economy organized around wheat, wool and chilled beef for one market, and debt so entangled with London that its 1890 default nearly destroyed Baring Brothers and required a Bank of England rescue. The mechanism ran through a willing partner: the pampas landowning elite gained enormously from exactly this arrangement and outvoted the protectionist interior provinces. Structure outlasts the decision that made it, because reversing it means defaulting and rebuilding fifty years of other people&rsquo;s infrastructure.`
+        title: 'Two roads to one destination, and Argentina had no unequal treaty',
+        body: `China lost specific sovereign powers by treaty at gunpoint. Argentina lost none: no conquest, no unequal treaty, no extraterritoriality, tariff autonomy intact, and by 1913 one of the highest per-capita incomes in the world. It still ended the period with foreign-owned railways running radially to a single port on guaranteed returns, an economy organized around selling wheat, wool and chilled beef to Europe, above all to Britain, and debt so entangled with London that its 1890 default nearly destroyed Baring Brothers and required a Bank of England rescue. The mechanism ran through a willing partner: the pampas landowning elite gained enormously from exactly this arrangement and outvoted the protectionist interior provinces. Structure outlasts the decision that made it, because reversing it means defaulting and rebuilding fifty years of other people&rsquo;s infrastructure.`
       },
       {
         category: 'Mechanism',
         title: 'Egypt borrowed its way to an occupation',
-        body: `Egypt grew cotton for European mills, and European firms ran the export houses and banks of Alexandria. Its ruler, Isma&rsquo;il, borrowed huge sums from European banks for railways, canals and the Suez Canal, opened in 1869. In 1875 he sold the canal shares to Britain; in 1876 a commission of European creditors began overseeing the debts; in 1882, after Ahmed Urabi&rsquo;s revolt, Britain invaded and occupied Egypt. Control through debt ended in an army, which is why economic imperialism cannot be written as &ldquo;no force,&rdquo; and Egypt, in Africa, is why the College Board says &ldquo;primarily&rdquo; in Asia and Latin America.`
+        body: `Egypt grew cotton for European mills, and European firms ran the export houses and banks of Alexandria. Its ruler, Isma&rsquo;il, borrowed huge sums from European banks for railways, canals and the Suez Canal, opened in 1869. In 1875 he sold the canal shares to Britain; in 1876 a commission acting for its European creditors began overseeing the debts; in 1882, after Ahmed Urabi&rsquo;s revolt, Britain invaded and occupied Egypt. Control through debt ended in an army, which is why economic imperialism cannot be written as &ldquo;no force,&rdquo; and Egypt, in Africa, is a case outside the College Board&rsquo;s &ldquo;primarily&rdquo; in Asia and Latin America.`
       },
       {
         category: 'Qualification',
         title: 'Some commodities, not all',
-        body: `The palm oil trade was organized so that British firms owned the ships, the credit and the Liverpool market while African brokers gathered the oil; when prices fell in the 1880s and Jaja of Opobo sold directly to British buyers and taxed British traders, a British vice-consul seized him in 1887 and had him exiled. That is the pattern. Copper in Chile is the limit: Chilean and British firms worked the mines for most of the century, and the big American-owned mines came only after 1904. The Key Concept says trade in &ldquo;some&rdquo; commodities gave Europe and the United States the advantage, and a strong answer names which, and how.`
+        body: `The palm oil trade was organized so that British firms owned the ships, the credit and the Liverpool market while African brokers gathered the oil; when prices fell in the 1880s and Jaja of Opobo sold directly to British buyers and taxed British traders, a British vice-consul seized him in 1887 and had him exiled. That is the pattern. Copper in Chile shows why care is needed: historians debate how far British merchants and smelters controlled it before 1900, and the big American-owned mines came only after 1904. The Key Concept says trade in &ldquo;some&rdquo; commodities gave Europe and the United States the advantage, and a strong answer names which, and how.`
       }
     ]
   }

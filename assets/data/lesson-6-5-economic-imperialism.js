@@ -51,7 +51,7 @@ window.BEHISTORICAL_LESSON = {
       kc: "China and Argentina: control without ruling"
     },
     {
-      criteria: "I can explain, for one commodity, which steps of its trade (the ships, the loans, the market, the factories) merchants and companies in Europe or the United States controlled, and what happened when someone challenged them.",
+      criteria: "I can explain, for opium or palm oil, which steps of its trade (the ships, the loans, the market, the factories) merchants and companies in Europe or the United States controlled, and what happened when someone challenged them.",
       kc: "Who organized the trade"
     },
     {
@@ -101,19 +101,19 @@ window.BEHISTORICAL_LESSON = {
     sourceUrl: "../assets/images/instructional-maps/topic-6-5.svg",
     caption: "BeHistorical reference map. Shaded regions mark places named in this topic, not borders; dots mark places named in the topic. Places are approximate.",
     notes: [
-      "Find India and Calcutta. The East India Company grew opium in Bengal and sold it at auction in Calcutta. India was ruled by the British.",
+      "Find India and Calcutta. The East India Company controlled opium growing in Bengal and sold the opium at auction in Calcutta. India was ruled by the British.",
       "Follow arrow 1 to China. Find Canton, where Lin Zexu seized the opium in 1839, and Hong Kong, given to Britain in 1842. China was not a colony: it kept its emperor.",
       "Find Argentina and Buenos Aires. Follow arrow 2: British money built its docks and much of its railways. Argentina was not a colony either.",
       "Find Egypt. Follow arrow 3: cotton went to Britain. Egypt borrowed from European banks, and Britain occupied it in 1882.",
       "Find the Niger Delta and Opobo. Follow arrow 4: palm oil went to Britain, mostly to Liverpool. Jaja of Opobo was sent into exile in 1887.",
-      "Which of these places were ruled as colonies in this period, and which kept their own governments?"
+      "Use the key: which of these places kept their own governments, which were ruled by Britain, and which came under British protection or occupation?"
     ],
     key: [
       { label: "China (Qing Empire)", detail: "Not a colony. Opium smuggled in by British and American merchants; the Opium Wars, 1839 to 1842 and 1856 to 1860; unequal treaties set its tariffs and opened treaty ports." },
       { label: "Argentina", detail: "Not a colony. British money and a British engineer's plan built the Buenos Aires docks, 1887 to 1897; British companies owned many of its railways." },
-      { label: "Egypt", detail: "Loans from European banks for railways, canals and the Suez Canal (1869); a commission of European creditors from 1876; British occupation from 1882." },
+      { label: "Egypt", detail: "Not a colony: an Ottoman province with its own ruler, the khedive. Loans from European banks for railways, canals and the Suez Canal (1869); a commission acting for its European creditors from 1876; occupied by Britain from 1882, but not annexed." },
       { label: "India", detail: "Ruled by the British. Opium grown in Bengal for China; raw cotton sent to Britain, British machine-made cloth sold back." },
-      { label: "Niger Delta (West Africa)", detail: "Palm oil gathered and carried by African brokers, shipped and sold by British firms; Jaja of Opobo exiled, 1887." },
+      { label: "Niger Delta (West Africa)", detail: "African trading states, among them Jaja's Opobo. Palm oil gathered by African brokers, shipped and sold by British firms. Jaja signed a British treaty of protection in 1884; Britain declared a protectorate over the coast in 1885 and exiled Jaja in 1887." },
       { label: "Britain (where the arrows start and end)", detail: "The factories, banks, ships and markets: where the money came from and where most of the profit went." }
     ],
     prompt: "Pick two places on the map that were not ruled as colonies. For each, who set the terms of its trade, and how?"
@@ -138,9 +138,9 @@ window.BEHISTORICAL_LESSON = {
       {
         title: "A Trade Without a Flag",
         bullets: [
-          "**The push:** by the 1800s Britain's factories made more than people in Britain could buy. Industrial countries wanted **buyers** for their goods, **cheap raw materials**, and places for **investment**: putting money into a business, a loan or a project abroad to earn a profit.",
+          "**The push:** by the 1800s Britain's factories sold much of what they made abroad, above all cotton cloth. Industrial countries wanted **buyers** for their goods, **cheap raw materials**, and places for **investment**: putting money into a business, a loan or a project abroad to earn a profit.",
           "**Economic imperialism:** when an industrial state or its businesses control another country's trade or money without ruling it as a colony.",
-          "**Where:** the College Board says \"primarily in Asia and Latin America\", where large independent states, like China's Qing Empire and the new republics of Latin America, still ruled. Primarily means mostly, not only: Egypt is a case too."
+          "**Where:** the College Board says \"primarily in Asia and Latin America\". Those were places where large independent states, like China's Qing Empire and the new republics of Latin America, still ruled. Primarily means mostly, not only: Egypt is a case too."
         ],
         image: { title: "", url: "", sourceUrl: "", caption: "BeHistorical topic artwork, not a historical picture." }
       },
@@ -148,7 +148,7 @@ window.BEHISTORICAL_LESSON = {
         title: "China: Tea, Silver and Opium",
         bullets: [
           "**The push:** people in Britain drank more and more Chinese tea, but China wanted few British goods, so British merchants paid in silver. They needed something China would buy.",
-          "**The trade, organized:** the **East India Company** grew **opium** in Bengal and sold it at auction in Calcutta to private British merchants, who smuggled it into China, where it was banned. American merchants carried opium from the Ottoman Empire.",
+          "**The trade, organized:** the **East India Company** controlled **opium** growing in Bengal as a monopoly and sold it at auction in Calcutta to private British merchants, who smuggled it into China, where it was banned. American merchants carried opium from the Ottoman Empire.",
           "**How much:** about 4,000 chests a year in 1790; about 40,000 by the late 1830s. Chinese officials blamed opium for addiction and for silver flowing out of China."
         ],
         image: { title: "", url: "", sourceUrl: "", caption: "BeHistorical topic artwork, not a historical picture." }
@@ -158,7 +158,7 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "**1839:** the emperor's commissioner, **Lin Zexu**, seized more than 20,000 chests of opium from foreign merchants at Canton and destroyed it.",
           "**The war (1839 to 1842):** Britain sent warships. British steam warships and guns, among them the East India Company's iron steamship *Nemesis*, beat China's war junks and forts.",
-          "**Notice:** a company grew the opium, merchants carried it, and a company's warship helped win the war. Economic imperialism was practiced by states **and** businesses."
+          "**Notice:** a company controlled the opium, merchants carried it, and a company's warship helped win the war. Economic imperialism was practiced by states **and** businesses."
         ],
         image: {
           title: "The Nemesis destroying Chinese war junks, Anson's Bay, 7 January 1841",
@@ -172,7 +172,7 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "**Treaty of Nanjing (1842):** China opened five **treaty ports** to British merchants, gave Hong Kong to Britain, paid $21 million (six million for the opium), ended the old Canton system, and promised a fixed, published **tariff**.",
           "**1843:** low tariffs (five percent on goods the list did not name); **extraterritoriality** (British subjects tried in British consuls' courts, not Chinese courts); and any right China gave another country.",
-          "**Second Opium War (1856 to 1860):** **Britain and France** forced eleven more treaty ports, foreign diplomats in Beijing, and a legal opium trade. China kept its emperor and almost all its land, but could no longer set its own tariffs, judge foreigners on its soil, or keep opium out."
+          "**Second Opium War (1856 to 1860):** **Britain and France** forced eleven more treaty ports, foreign diplomats in Beijing, and a legal opium trade. China kept its emperor and its government, but could no longer set its own tariffs, judge foreigners on its soil, or keep opium out."
         ],
         image: { title: "", url: "", sourceUrl: "", caption: "BeHistorical topic artwork, not a historical picture." }
       },
@@ -193,7 +193,7 @@ window.BEHISTORICAL_LESSON = {
       {
         title: "Cotton: India and Egypt",
         bullets: [
-          "**India:** once the world's great maker of cotton cloth; by the 1800s it sent raw cotton to Britain and bought British machine-made cloth (Topic 5.4).",
+          "**India:** once the world's great maker of cotton cloth; by the mid-1800s it sent raw cotton to Britain and bought British machine-made cloth (Topic 5.4).",
           "**Egypt:** cotton became by far the largest part of what Egypt sold abroad. European firms ran the export houses of Alexandria and the banks that bought the crop for shipment overseas.",
           "**The organized advantage:** the steps that made the most money (lending, shipping, spinning and weaving) were in European hands."
         ],
@@ -203,7 +203,7 @@ window.BEHISTORICAL_LESSON = {
         title: "Egypt: Debt, Then an Army",
         bullets: [
           "**Loans:** Egypt's ruler, Isma'il, borrowed huge sums from European banks for railways, canals and the Suez Canal, opened in 1869.",
-          "**Debt:** in 1875 he sold Egypt's canal shares to Britain. In 1876 a commission of European **creditors**, the banks and people the debt was owed to, began overseeing Egypt's debts.",
+          "**Debt:** in 1875 he sold Egypt's canal shares to Britain. In 1876 a commission acting for Egypt's European **creditors**, the banks and people the debt was owed to, began overseeing Egypt's debts.",
           "**Then force:** in 1882, after a revolt led by Ahmed Urabi, Britain invaded and occupied Egypt. Control through debt ended in an army."
         ],
         image: { title: "", url: "", sourceUrl: "", caption: "BeHistorical topic artwork, not a historical picture." }
@@ -239,7 +239,7 @@ window.BEHISTORICAL_LESSON = {
   beSurreal: {
     title: "BeSurreal: A Cup of Tea",
     desc: "London, the 1830s. You lift a cup of tea, and it starts to tell you what it cost.",
-    intro: "It is a cold afternoon in London in the 1830s, and you sit down with a cup of tea, as people all over Britain do every day. As you lift it, it seems to speak. The leaves came from China, it says, and for years British merchants paid for them in silver, because China wanted few British goods. Then they found something China would buy: opium, grown in Bengal by the East India Company, sold at auction in Calcutta, and smuggled into China by private merchants. Now, the tea says, the silver flows the other way. And China's emperor has just sent a commissioner to Canton to stop the opium.",
+    intro: "It is a cold afternoon in London in the 1830s, and you sit down with a cup of tea, as people all over Britain do every day. As you lift it, it seems to speak. The leaves came from China, it says, and for years British merchants paid for them in silver, because China wanted few British goods. Then they found something China would buy: opium, grown in Bengal under the East India Company's monopoly, sold at auction in Calcutta, and smuggled into China by private merchants. Now, the tea says, the silver flows the other way. And China's emperor has just sent a commissioner to Canton to stop the opium.",
     detail: "About 4,000 chests of opium a year came into China in 1790. By the late 1830s it was about 40,000.",
     prompt: "Trace the cup of tea back through the trade. What did Britain want from China, and what did China want from Britain? How did opium change who paid whom? Then predict: what will happen when China tries to stop the opium, and who will set the terms?"
   },
@@ -254,7 +254,7 @@ window.BEHISTORICAL_LESSON = {
       { label: "Connect them", text: "Say how the bigger story explains the specific thing. Example: \"Because more people were commuting to the city by train, the town built a lot for the cars they left at the station.\"" },
       { label: "Write it in one sentence", text: "Use this frame: \"[Specific thing] happened inside [bigger story]: [how the bigger story explains it].\"" }
     ],
-    prompt: "Now do it with the Buenos Aires docks. Open the card \"The Buenos Aires docks in the 1911 Britannica\" in Module 07, the Evidence Lab. First, describe the specific thing in your own words: what was built, where, when, and who designed and paid for it (the reading tells you: Eduardo Madero's plan, the British engineer Sir John Hawkshaw, money raised in London through Barings). Second, name ONE bigger story the docks are part of: Argentina's growing trade in beef, hides, wool and wheat with Britain (Topic 6.4), or British banks and investors looking for places to invest their money abroad. Third, explain how that bigger story helps explain why the docks were built, and why with British money. Fourth, write one sentence with the frame.",
+    prompt: "Now do it with the Buenos Aires docks. Open the card \"The Buenos Aires docks in the 1911 Britannica\" in Module 07, the Evidence Lab. First, describe the specific thing in your own words: what was built, where, when, and who designed and paid for it (the reading tells you: Eduardo Madero's plan, the British engineer Sir John Hawkshaw, money raised in London through Barings). Second, name ONE bigger story the docks are part of: Argentina's growing export trade with Europe, first in wool and hides, later in beef and wheat (Topic 6.4), or British banks and investors looking for places to invest their money abroad. Third, explain how that bigger story helps explain why the docks were built, and why with British money. Fourth, write one sentence with the frame.",
     criteria: [
       "I described the specific thing: what was built, where, when, and who designed and paid for it.",
       "I named one bigger story the docks are part of, with a detail from Topic 6.4 or 6.5.",
@@ -274,9 +274,9 @@ window.BEHISTORICAL_LESSON = {
       ],
       successCriteria: [
         "I can explain how Britain, and later France, gained power over China's trade (the opium trade, the Opium Wars and the unequal treaties) and how British money built the Buenos Aires docks and railways, and say what China and Argentina kept.",
-        "I can explain, for one commodity, which steps of its trade (the ships, the loans, the market, the factories) merchants and companies in Europe or the United States controlled, and what happened when someone challenged them."
+        "I can explain, for opium or palm oil, which steps of its trade (the ships, the loans, the market, the factories) merchants and companies in Europe or the United States controlled, and what happened when someone challenged them."
       ],
-      prompt: "Answer in four steps. (1) Explain what economic imperialism means, and how it is different from ruling a place as a colony. (2) China: explain how the opium trade, the Opium Wars and the unequal treaties let Britain, and later France, set the terms of China's trade. Name TWO things China could no longer control, and one thing it kept. (3) Argentina: explain how British engineers, banks and companies built the Buenos Aires docks and railways, and say one reason historians argue about whether this was empire. (4) Choose ONE commodity: opium, cotton or palm oil. Explain which steps of its trade merchants or companies in Europe or the United States controlled, and what happened when someone challenged them.",
+      prompt: "Answer in four steps. (1) Explain what economic imperialism means, and how it is different from ruling a place as a colony. (2) China: explain how the opium trade, the Opium Wars and the unequal treaties let Britain, and later France, set the terms of China's trade. Name TWO things China could no longer control, and one thing it kept. (3) Argentina: explain how British engineers, banks and companies built the Buenos Aires docks and railways, and say one reason historians argue about whether this was empire. (4) Choose ONE commodity: opium or palm oil. Explain which steps of its trade merchants or companies in Europe or the United States controlled, and what happened when someone challenged them.",
       responseType: "Checkpoint 1",
       skill: "Causation",
       terms: ["economic imperialism", "colony", "without ruling", "industrial", "states", "businesses", "company", "companies", "merchants", "China", "Qing", "emperor", "opium", "tea", "silver", "East India Company", "Bengal", "Calcutta", "smuggled", "Lin Zexu", "1839", "Canton", "Opium War", "Opium Wars", "Nemesis", "Treaty of Nanjing", "1842", "unequal treaty", "unequal treaties", "treaty port", "treaty ports", "Hong Kong", "tariff", "tariffs", "extraterritoriality", "France", "1856", "1860", "Argentina", "Buenos Aires", "docks", "port", "Madero", "Hawkshaw", "Barings", "London", "railways", "investment", "loans", "landowners", "1890", "cotton", "India", "Egypt", "Alexandria", "banks", "ships", "palm oil", "Liverpool", "Jaja", "Opobo", "1887", "exile", "advantage"],

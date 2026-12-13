@@ -69,17 +69,18 @@
   <g id="highlights">
     <ellipse cx="1297.8" cy="311.1" rx="66.7" ry="61.1" fill="#B49AA8" fill-opacity="0.5" stroke="#6B4A5A" stroke-width="4"/>
     <ellipse cx="1146.7" cy="377.8" rx="53.3" ry="55.6" fill="#C08552" fill-opacity="0.5" stroke="#8C5A2B" stroke-width="4"/>
-    <ellipse cx="515.6" cy="694.4" rx="35.6" ry="55.6" fill="#C9A46A" fill-opacity="0.5" stroke="#6B3E1F" stroke-width="4"/>
+    <ellipse cx="533.3" cy="686.1" rx="26.7" ry="27.8" fill="#C9A46A" fill-opacity="0.5" stroke="#6B3E1F" stroke-width="4"/>
     <ellipse cx="933.3" cy="355.6" rx="26.7" ry="27.8" fill="#D2B48C" fill-opacity="0.5" stroke="#8E7A55" stroke-width="4"/>
     <ellipse cx="828.9" cy="466.7" rx="22.2" ry="22.2" fill="#B6C2A2" fill-opacity="0.5" stroke="#5E6B4C" stroke-width="4"/>
+    <ellipse cx="791.1" cy="200.0" rx="40.0" ry="33.3" fill="#9FB0AE" fill-opacity="0.5" stroke="#4E6260" stroke-width="4"/>
   </g>
   <g id="flows">
     <path class="flow" d="M1146.7,377.8 Q1235.6,374.7 1297.8,311.1" stroke-dasharray="18 13" marker-end="url(#arrow)"/>
     <circle class="badge" cx="1228.9" cy="359.6" r="17"/>
     <text class="badgenum" x="1228.9" y="366.6" text-anchor="middle">1</text>
-    <path class="flow" d="M791.1,200.0 Q564.3,397.6 515.6,694.4" stroke-dasharray="18 13" marker-end="url(#arrow)"/>
-    <circle class="badge" cx="608.8" cy="422.4" r="17"/>
-    <text class="badgenum" x="608.8" y="429.4" text-anchor="middle">2</text>
+    <path class="flow" d="M791.1,200.0 Q574.7,396.7 533.3,686.1" stroke-dasharray="18 13" marker-end="url(#arrow)"/>
+    <circle class="badge" cx="618.5" cy="419.9" r="17"/>
+    <text class="badgenum" x="618.5" y="426.9" text-anchor="middle">2</text>
     <path class="flow" d="M933.3,355.6 Q831.1,306.2 791.1,200.0" stroke-dasharray="18 13" marker-end="url(#arrow)"/>
     <circle class="badge" cx="846.7" cy="292.0" r="17"/>
     <text class="badgenum" x="846.7" y="299.0" text-anchor="middle">3</text>
@@ -90,9 +91,10 @@
   <g id="region-labels">
     <text class="region halo" x="1297.8" y="434.2" text-anchor="middle" fill="#1A1C1D"><tspan x="1297.8" dy="0">CHINA</tspan></text>
     <text class="region halo" x="1146.7" y="459.3" text-anchor="middle" fill="#1A1C1D"><tspan x="1146.7" dy="0">INDIA</tspan></text>
-    <text class="region halo" x="462.0" y="701.4" text-anchor="end" fill="#1A1C1D"><tspan x="462.0" dy="0">ARGENTINA</tspan></text>
+    <text class="region halo" x="488.7" y="693.1" text-anchor="end" fill="#1A1C1D"><tspan x="488.7" dy="0">ARGENTINA</tspan></text>
     <text class="region halo" x="933.3" y="409.3" text-anchor="middle" fill="#1A1C1D"><tspan x="933.3" dy="0">EGYPT</tspan></text>
-    <text class="region halo" x="788.7" y="473.7" text-anchor="end" fill="#1A1C1D"><tspan x="788.7" dy="0">NIGER DELTA</tspan></text>
+    <text class="region halo" x="800.7" y="473.7" text-anchor="end" fill="#1A1C1D"><tspan x="800.7" dy="0">NIGER DELTA</tspan></text>
+    <text class="region halo" x="791.1" y="175.3" text-anchor="middle" fill="#1A1C1D"><tspan x="791.1" dy="0">BRITAIN</tspan></text>
   </g>
   <g id="places">
     <line class="leader" x1="1192.7" y1="374.6" x2="1160.7" y2="360.6"/>
@@ -123,12 +125,13 @@
       <rect x="18" y="38" width="40" height="23" rx="4" fill="#B49AA8" fill-opacity=".6" stroke="#6B4A5A" stroke-width="3"/><text class="small" x="74" y="56">China: not a colony</text>
       <rect x="18" y="71" width="40" height="23" rx="4" fill="#C08552" fill-opacity=".6" stroke="#8C5A2B" stroke-width="3"/><text class="small" x="74" y="89">India: ruled by the British</text>
       <rect x="18" y="104" width="40" height="23" rx="4" fill="#C9A46A" fill-opacity=".6" stroke="#6B3E1F" stroke-width="3"/><text class="small" x="74" y="122">Argentina: not a colony</text>
-      <rect x="18" y="137" width="40" height="23" rx="4" fill="#D2B48C" fill-opacity=".6" stroke="#8E7A55" stroke-width="3"/><text class="small" x="74" y="155">Egypt: occupied by Britain, 1882</text>
-      <rect x="18" y="170" width="40" height="23" rx="4" fill="#B6C2A2" fill-opacity=".6" stroke="#5E6B4C" stroke-width="3"/><text class="small" x="74" y="188">Niger Delta: palm oil</text>
-      <circle class="badge" cx="533" cy="49" r="14"/><text class="badgenum" x="533" y="55" text-anchor="middle" font-size="16">1</text><line x1="551" x2="572" y1="49" y2="49" stroke="#8C5A2B" stroke-width="5" stroke-dasharray="9 7"/><path d="M572,43 L584,49 L572,55 Z" fill="#8C5A2B"/><text class="small" x="594" y="56">Opium from British India to China</text>
-      <circle class="badge" cx="533" cy="82" r="14"/><text class="badgenum" x="533" y="88" text-anchor="middle" font-size="16">2</text><line x1="551" x2="572" y1="82" y2="82" stroke="#8C5A2B" stroke-width="5" stroke-dasharray="9 7"/><path d="M572,76 L584,82 L572,88 Z" fill="#8C5A2B"/><text class="small" x="594" y="89">British money to Argentina</text>
-      <circle class="badge" cx="533" cy="115" r="14"/><text class="badgenum" x="533" y="121" text-anchor="middle" font-size="16">3</text><line x1="551" x2="572" y1="115" y2="115" stroke="#8C5A2B" stroke-width="5" stroke-dasharray="9 7"/><path d="M572,109 L584,115 L572,121 Z" fill="#8C5A2B"/><text class="small" x="594" y="122">Egyptian cotton to Britain</text>
-      <circle class="badge" cx="533" cy="148" r="14"/><text class="badgenum" x="533" y="154" text-anchor="middle" font-size="16">4</text><line x1="551" x2="572" y1="148" y2="148" stroke="#8C5A2B" stroke-width="5" stroke-dasharray="9 7"/><path d="M572,142 L584,148 L572,154 Z" fill="#8C5A2B"/><text class="small" x="594" y="155">Palm oil to Britain</text>
+      <rect x="18" y="137" width="40" height="23" rx="4" fill="#D2B48C" fill-opacity=".6" stroke="#8E7A55" stroke-width="3"/><text class="small" x="74" y="155">Egypt: not a colony; occupied by Britain, 1882</text>
+      <rect x="18" y="170" width="40" height="23" rx="4" fill="#B6C2A2" fill-opacity=".6" stroke="#5E6B4C" stroke-width="3"/><text class="small" x="74" y="188">Niger Delta: British protectorate, 1885</text>
+      <rect x="518" y="38" width="40" height="23" rx="4" fill="#9FB0AE" fill-opacity=".6" stroke="#4E6260" stroke-width="3"/><text class="small" x="574" y="56">Britain: where the arrows start and end</text>
+      <circle class="badge" cx="533" cy="82" r="14"/><text class="badgenum" x="533" y="88" text-anchor="middle" font-size="16">1</text><line x1="551" x2="572" y1="82" y2="82" stroke="#8C5A2B" stroke-width="5" stroke-dasharray="9 7"/><path d="M572,76 L584,82 L572,88 Z" fill="#8C5A2B"/><text class="small" x="594" y="89">Opium from British India to China</text>
+      <circle class="badge" cx="533" cy="115" r="14"/><text class="badgenum" x="533" y="121" text-anchor="middle" font-size="16">2</text><line x1="551" x2="572" y1="115" y2="115" stroke="#8C5A2B" stroke-width="5" stroke-dasharray="9 7"/><path d="M572,109 L584,115 L572,121 Z" fill="#8C5A2B"/><text class="small" x="594" y="122">British money to Argentina</text>
+      <circle class="badge" cx="533" cy="148" r="14"/><text class="badgenum" x="533" y="154" text-anchor="middle" font-size="16">3</text><line x1="551" x2="572" y1="148" y2="148" stroke="#8C5A2B" stroke-width="5" stroke-dasharray="9 7"/><path d="M572,142 L584,148 L572,154 Z" fill="#8C5A2B"/><text class="small" x="594" y="155">Egyptian cotton to Britain</text>
+      <circle class="badge" cx="533" cy="181" r="14"/><text class="badgenum" x="533" y="187" text-anchor="middle" font-size="16">4</text><line x1="551" x2="572" y1="181" y2="181" stroke="#8C5A2B" stroke-width="5" stroke-dasharray="9 7"/><path d="M572,175 L584,181 L572,187 Z" fill="#8C5A2B"/><text class="small" x="594" y="188">Palm oil to Britain</text>
   </g>
 
   <rect x="0" y="948" width="1600" height="52" fill="url(#paper)" opacity=".93"/>

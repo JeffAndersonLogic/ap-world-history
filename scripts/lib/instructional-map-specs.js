@@ -646,9 +646,10 @@ module.exports = [
     highlights: [
       { zone: 'eastAsia', label: 'CHINA', tone: 'plum', legend: 'China: not a colony; Opium Wars and unequal treaties' },
       { zone: 'southAsia', label: 'INDIA', tone: 'bronze', legend: 'India: ruled by the British; opium grown in Bengal' },
-      { zone: 'southernCone', label: 'ARGENTINA', labelSide: 'left', tone: 'gold', legend: 'Argentina: not a colony; British money built its docks' },
-      { zone: 'egypt', label: 'EGYPT', tone: 'sand', legend: 'Egypt: European loans; British occupation from 1882' },
-      { zone: 'nigerDelta', label: 'NIGER DELTA', labelSide: 'left', tone: 'sage', legend: 'Niger Delta: palm oil; Jaja exiled, 1887' }
+      { zone: 'riverPlate', label: 'ARGENTINA', labelSide: 'left', tone: 'gold', legend: 'Argentina: not a colony; British money built its docks' },
+      { zone: 'egypt', label: 'EGYPT', tone: 'sand', legend: 'Egypt: Ottoman province, not a colony; occupied by Britain from 1882' },
+      { zone: 'nigerDelta', label: 'NIGER DELTA', labelSide: 'left', tone: 'sage', legend: 'Niger Delta: British protectorate from 1885; Jaja exiled, 1887' },
+      { zone: 'britain', label: 'BRITAIN', tone: 'slate', legend: 'Britain: factories, banks, ships and markets' }
     ],
     points: [
       { at: [88.36, 22.57], label: 'Calcutta', note: 'Opium auctions', side: 'left' },
@@ -658,7 +659,7 @@ module.exports = [
     ],
     flows: [
       { from: 'southAsia', to: 'eastAsia', label: 'opium to China', bow: 0.2 },
-      { from: 'britain', to: 'southernCone', label: 'British money', bow: 0.18 },
+      { from: 'britain', to: 'riverPlate', label: 'British money', bow: 0.18 },
       { from: 'egypt', to: 'britain', label: 'cotton to Britain', bow: -0.2 },
       { from: 'nigerDelta', to: 'britain', label: 'palm oil to Britain', bow: 0.12 }
     ],
@@ -666,8 +667,9 @@ module.exports = [
       { kind: 'area', tone: 'plum', text: 'China: not a colony' },
       { kind: 'area', tone: 'bronze', text: 'India: ruled by the British' },
       { kind: 'area', tone: 'gold', text: 'Argentina: not a colony' },
-      { kind: 'area', tone: 'sand', text: 'Egypt: occupied by Britain, 1882' },
-      { kind: 'area', tone: 'sage', text: 'Niger Delta: palm oil' },
+      { kind: 'area', tone: 'sand', text: 'Egypt: not a colony; occupied by Britain, 1882' },
+      { kind: 'area', tone: 'sage', text: 'Niger Delta: British protectorate, 1885' },
+      { kind: 'area', tone: 'slate', text: 'Britain: where the arrows start and end' },
       { kind: 'flow', step: 1, text: 'Opium from British India to China' },
       { kind: 'flow', step: 2, text: 'British money to Argentina' },
       { kind: 'flow', step: 3, text: 'Egyptian cotton to Britain' },

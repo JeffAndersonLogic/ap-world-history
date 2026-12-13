@@ -168,7 +168,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "places": [
           {
             "name": "Britain and British India",
-            "note": "Tea drinkers in Britain; opium grown in Bengal"
+            "note": "Tea drinkers in Britain; the Company's opium from Bengal"
           },
           {
             "name": "China",
@@ -191,7 +191,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "story-steps",
       "eyebrow": "II · Tea, Silver and Opium · The First Opium War",
       "title": "China tries to stop the trade. Britain sends warships.",
-      "footer": "A company grew the opium, and a company's warship helped win the war.",
+      "footer": "A company controlled the opium, and a company's warship helped win the war.",
       "kc": "KC-5.2.I.E",
       "template": {
         "steps": [
@@ -359,12 +359,12 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "left": {
           "tag": "Argentina",
           "name": "Leaders and landowners",
-          "text": "Invited the British money; grew rich selling **beef and wheat**."
+          "text": "Invited the British money; landowners grew rich on **exports to Europe**."
         },
         "right": {
           "tag": "Britain",
           "name": "Banks and companies",
-          "text": "Held the **loans**, most of the **railways** and the **ships**: the biggest profits."
+          "text": "Held the **loans** and owned many of the **railways**."
         },
         "claimLabel": "1890",
         "claim": "The boom collapses: Argentina's economy shrinks by **about a tenth** in a year. **Who decided, and who gained most?**"
@@ -496,7 +496,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "template": {
         "frame": "Because {{the push}}, {{who}} used {{the tool}} to control {{what}}, so {{who}} set the terms and gained {{what}}.",
         "exampleLabel": "Filled in, with a case from outside today's four",
-        "example": "Because **the Ottoman government owed European lenders huge sums**, **its European creditors** used **a debt administration, set up in 1881,** to control **some of the empire's taxes**, so **the creditors** set the terms and gained **repayment from those taxes**."
+        "example": "Because **European banks and investors held Ottoman loans and wanted to be repaid**, **the creditors** used **a debt administration, set up in 1881,** to control **some of the empire's taxes**, so **the creditors** set the terms and gained **repayment from those taxes**."
       }
     },
     {
@@ -527,7 +527,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "label": "Argentina",
             "cells": [
-              "Money to invest; beef and wheat to buy",
+              "Money to invest; food and raw goods to buy",
               "Loans and investment",
               "British banks and companies"
             ]

@@ -10,9 +10,9 @@
  * British firms' support; opium from the Middle East or South Asia to China;
  * cotton from South Asia and Egypt to Britain and Europe; palm oil from
  * sub-Saharan Africa to Europe; copper in Chile. The story uses five of the
- * six; copper is in the notes on the cotton slide only, because the record
- * does not support telling it as a case of European or American advantage
- * before 1904 (story draft, section 1).
+ * six; copper is in the notes on the cotton slide only, because historians
+ * debate how far British merchants and smelters controlled it before 1900
+ * (story draft, section 1; review pass 1, 2026-12-13).
  * Story: docs/TOPIC-6-5-STORY-DRAFT.md, approval delegated to the independent
  * reviewer loop (Jeff's standing rule of 2026-10-12). First & 10 "Who Set the
  * Terms?" is written from the same story, and this deck retells it.
@@ -98,7 +98,7 @@ window.BEHISTORICAL_TEACHING = {
         'Model 4.B on Nanjing',
         '1843: low tariffs, extraterritoriality, equal treatment with any other power',
         'Second Opium War, 1856 to 1860: Britain and France; eleven more ports; opium legal',
-        'China kept its emperor and almost all its land'
+        'China kept its emperor and its government'
       ] },
       { label: 'IV', title: 'A port built with British money', kc: 'KC-5.2.I.E', points: [
         'Ships anchored about twelve miles out',
@@ -134,7 +134,7 @@ window.BEHISTORICAL_TEACHING = {
       { term: 'Investment', def: 'Putting money into a business, a loan or a project to earn a profit.' },
       { term: 'Opium', def: 'An addictive drug made from poppies; grown in Bengal and sold into China, where it was banned.' },
       { term: 'Opium Wars', def: 'Two wars Britain fought against China (1839 to 1842, and with France 1856 to 1860) that forced open its trade.' },
-      { term: 'Unequal Treaty', def: 'A treaty China signed after losing a war that gave foreigners rights and gave China none back.' },
+      { term: 'Unequal Treaty', def: 'A treaty China signed after losing a war that gave foreigners rights and gave China none like them.' },
       { term: 'Treaty Port', def: 'A port opened to foreign trade and residence by a treaty.' },
       { term: 'Tariff', def: 'A tax a country charges on goods coming in or going out.' },
       { term: 'Extraterritoriality', def: 'Foreigners tried in their own country\'s courts, not the courts of the country they are in.' },
@@ -143,10 +143,10 @@ window.BEHISTORICAL_TEACHING = {
     ],
     watch: [
       { myth: '"Economic imperialism means no force."', fix: 'Warships opened China; Britain occupied Egypt in 1882; Jaja was seized in 1887. When trade or debt did not deliver the terms, force followed.' },
-      { myth: '"China became a colony."', fix: 'China kept its emperor and almost all its land. It lost control of its tariffs, of foreigners in its courts, and of opium.' },
+      { myth: '"China became a colony."', fix: 'China kept its emperor and its government. It lost control of its tariffs, of foreigners in its courts, and of opium.' },
       { myth: '"Argentina was a British colony."', fix: 'Argentina was independent and its own leaders invited the British money. Historians argue whether the British hold on its trade and debts was empire.' },
       { myth: '"The Opium War was only about drugs."', fix: 'It began over the opium Lin seized, but the treaties that ended it were about ports, tariffs and courts: trade on Britain\'s terms.' },
-      { myth: '"Every commodity trade worked this way."', fix: 'The CED says "some commodities." Chile\'s copper, for example, was mined by Chilean and British firms, and the big American-owned mines came only after 1904.' }
+      { myth: '"Every commodity trade worked this way."', fix: 'The CED says "some commodities": name which, and show how. Historians still debate how far British merchants controlled Chile\'s copper before 1900; the big American-owned mines came only after 1904.' }
     ]
   },
 
@@ -347,7 +347,7 @@ window.BEHISTORICAL_TEACHING = {
           'Students copy the three questions'
         ],
         land: [
-          'Learning objective E asks about "various economic factors." Here they are. By the 1800s Britain\'s factories made more cloth, iron and machines than people in Britain could buy, so they needed buyers abroad. They needed raw materials from abroad (Topic 6.4). And Britain\'s banks and investors had piled up money to invest: to put into a business, a loan or a project abroad to earn a profit.',
+          'Learning objective E asks about "various economic factors." Here they are. By the 1800s Britain\'s factories sold much of what they made abroad, above all cotton cloth, so they needed buyers abroad. They needed raw materials from abroad (Topic 6.4). And Britain\'s banks and investors had piled up money to invest: to put into a business, a loan or a project abroad to earn a profit.',
           'Those pushes made industrial countries reach for other countries\' trade. Sometimes they took a place and ruled it as a colony (6.2). Often they did not need to.',
           'Have students copy the three questions at the top of their notes. The first is the objective\'s economic factor; the second and third are the Key Concepts\' "practiced" and "advantage."'
         ],
@@ -381,7 +381,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         land: [
           'When an industrial state or its businesses control another country\'s trade or money without ruling it, historians call it economic imperialism. The Key Concept says industrialized states and businesses within those states practiced it: a company or a bank could do it as well as a government.',
-          'The CED says "primarily in Asia and Latin America," where large independent states, China\'s Qing Empire and the new republics of Latin America, still ruled. Primarily means mostly, not only: Egypt, in section V, is a case too.',
+          'The CED says "primarily in Asia and Latin America." Those were places where large independent states, China\'s Qing Empire and the new republics of Latin America, still ruled. Primarily means mostly, not only: Egypt, in section V, is a case too.',
           'Keep the contrast with 6.2: a colony has a foreign government. Here the country keeps its own rulers, and someone else sets the terms of its trade.'
         ],
         ask: 'Which row is the real difference?',
@@ -395,7 +395,7 @@ window.BEHISTORICAL_TEACHING = {
       footer: 'Opium into China: about **4,000** chests a year in 1790; about **40,000** by the late 1830s.',
       template: {
         places: [
-          { name: 'Britain and British India', note: 'Tea drinkers in Britain; opium grown in Bengal' },
+          { name: 'Britain and British India', note: 'Tea drinkers in Britain; the Company\'s opium from Bengal' },
           { name: 'China', note: 'Opium banned; trade only through licensed merchants at Canton' }
         ],
         flows: [
@@ -407,7 +407,7 @@ window.BEHISTORICAL_TEACHING = {
         minutes: 3,
         keys: [
           'Tea for Britain; China wanted few British goods',
-          'EIC grew opium in Bengal; auctioned in Calcutta',
+          'EIC opium monopoly in Bengal; auctioned in Calcutta',
           'Private British merchants smuggled it in',
           'American merchants: opium from the Ottoman Empire',
           'About 4,000 chests (1790) to about 40,000 (late 1830s)',
@@ -415,9 +415,9 @@ window.BEHISTORICAL_TEACHING = {
         ],
         land: [
           'People in Britain drank more and more Chinese tea, but China wanted few British goods, so British merchants paid for tea with silver. They needed something China would buy. They found opium.',
-          'The trade was organized. The East India Company, the British trading company that ruled much of India, grew opium in Bengal and sold it at auction in Calcutta to private British merchants, who carried it to China and smuggled it in, because China had banned it. American merchants carried opium from the Ottoman Empire, in the Middle East (the CED\'s "Middle East or South Asia").',
+          'The trade was organized. The East India Company, the British trading company that ruled much of India, controlled opium growing in Bengal as a monopoly and sold the opium at auction in Calcutta to private British merchants, who carried it to China and smuggled it in, because China had banned it. American merchants carried opium from the Ottoman Empire, in the Middle East (the CED\'s "Middle East or South Asia").',
           'Opium coming into China rose from about 4,000 chests a year in 1790 to about 40,000 by the late 1830s. Chinese officials blamed it for addiction and for the silver now flowing out of China.',
-          'This is KC-5.1.II.C\'s first commodity: a company grew it and sold it, private merchants carried it, and China\'s own government could not stop it.'
+          'This is KC-5.1.II.C\'s first commodity: a company controlled its growing and sold it, private merchants carried it, and China\'s own government could not stop it.'
         ],
         ask: 'Who ran each step of the opium trade?',
         listenFor: 'The East India Company grew and sold it; British and American merchants carried and smuggled it; China\'s government had banned it.',
@@ -427,7 +427,7 @@ window.BEHISTORICAL_TEACHING = {
     {
       phase: 'linwar', kind: 'story-steps', eyebrow: 'II · Tea, Silver and Opium · The First Opium War',
       kc: 'KC-5.2.I.E', title: 'China tries to stop the trade. Britain sends warships.',
-      footer: 'A company grew the opium, and a company\'s warship helped win the war.',
+      footer: 'A company controlled the opium, and a company\'s warship helped win the war.',
       template: {
         steps: [
           { label: '1839', text: 'Commissioner **Lin Zexu** seizes more than **20,000 chests** of opium at Canton and destroys it.' },
@@ -448,7 +448,7 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'In 1839 the emperor\'s commissioner, Lin Zexu, seized more than 20,000 chests of opium from foreign merchants at Canton and destroyed it. Britain sent warships.',
           'In the first of the Opium Wars (1839 to 1842), British steam warships and guns, among them the East India Company\'s iron steamship Nemesis, beat China\'s war junks and forts. The Nemesis could steam up shallow rivers against wind and current. Students see the 1843 print of it two slides on.',
-          'Point out the KC\'s "states and businesses": the Company grew the opium, sold it, and its warship fought in the war.'
+          'Point out the KC\'s "states and businesses": the Company controlled the opium, sold it, and its warship fought in the war.'
         ],
         ask: 'Why did a fight over opium bring warships?',
         listenFor: 'Lin destroyed the merchants\' opium; Britain used its navy to force China to trade on its terms.',
@@ -542,9 +542,9 @@ window.BEHISTORICAL_TEACHING = {
           'China lost: tariffs, courts, opium'
         ],
         land: [
-          'A second treaty in 1843 set China\'s tariffs low (five percent on goods the list did not name). It gave Britain extraterritoriality: British subjects in China were tried in British consuls\' courts, not Chinese courts. And it promised Britain any right China gave another country. Historians call treaties like these unequal treaties: China signed them after losing a war, and they gave rights to foreigners and none back.',
+          'A second treaty in 1843 set China\'s tariffs low (five percent on goods the list did not name). It gave Britain extraterritoriality: British subjects in China were tried in British consuls\' courts, not Chinese courts. And it promised Britain any right China gave another country. Historians call treaties like these unequal treaties: China signed them after losing a war, and they gave rights to foreigners and none like them to China.',
           'In the Second Opium War (1856 to 1860), Britain and France fought China together and forced more: eleven more treaty ports, foreign diplomats living in Beijing, and the opium trade made legal (1858). This is the CED\'s example word for word: "Britain and France expanding their influence in China through the Opium Wars."',
-          'China kept its emperor and almost all its land. But it could no longer set its own tariffs, judge foreigners on its own soil, or keep opium out.'
+          'China kept its emperor and its government. But it could no longer set its own tariffs, judge foreigners on its own soil, or keep opium out.'
         ],
         ask: 'What did China keep, and what did it lose?',
         listenFor: 'It kept its emperor and its land; it lost control of its tariffs, of foreigners in its courts, and of opium.',
@@ -576,7 +576,7 @@ window.BEHISTORICAL_TEACHING = {
           'Huergo\'s rival plan lost in 1882; used later for Puerto Nuevo'
         ],
         land: [
-          'Argentina had been independent since the 1810s, and it sold beef, hides, wool and later wheat to Britain (6.4). But Buenos Aires sat on a wide, shallow river. Big ships had to anchor about twelve miles out, and goods came ashore in small boats or in carts driven out into the water.',
+          'Argentina had been independent since the 1810s, and it sold wool and hides to Europe, and later beef and wheat, above all to Britain (6.4). But Buenos Aires sat on a wide, shallow river. Big ships had to anchor about twelve miles out, and goods came ashore in small boats or in carts driven out into the water.',
           'In 1882 Argentina\'s Congress approved a plan for new docks from a merchant named Eduardo Madero. The plan was drawn by a British engineer, Sir John Hawkshaw, and the money was raised in London through Barings, a British bank. Work began in 1887; the first dock opened in 1889 and the last in 1897. An Argentine engineer, Luis Huergo, had proposed a rival plan; Congress chose Madero\'s after a bitter debate. Students argue that vote in the BeInTheRoom, The Port Vote.',
           'British companies built and owned many of Argentina\'s railways, most of them by the early 1900s, and the main lines ran to Buenos Aires and its port. The 1911 Britannica\'s description of the port is an Evidence Lab card; the Skill Builder asks students to contextualize it.'
         ],
@@ -590,8 +590,8 @@ window.BEHISTORICAL_TEACHING = {
       template: {
         jobLabel: 'One port',
         job: 'Who gained?',
-        left: { tag: 'Argentina', name: 'Leaders and landowners', text: 'Invited the British money; grew rich selling **beef and wheat**.' },
-        right: { tag: 'Britain', name: 'Banks and companies', text: 'Held the **loans**, most of the **railways** and the **ships**: the biggest profits.' },
+        left: { tag: 'Argentina', name: 'Leaders and landowners', text: 'Invited the British money; landowners grew rich on **exports to Europe**.' },
+        right: { tag: 'Britain', name: 'Banks and companies', text: 'Held the **loans** and owned many of the **railways**.' },
         claimLabel: '1890',
         claim: 'The boom collapses: Argentina\'s economy shrinks by **about a tenth** in a year. **Who decided, and who gained most?**'
       },
@@ -601,17 +601,17 @@ window.BEHISTORICAL_TEACHING = {
           'Keep both halves',
           'Argentina\'s leaders chose the British money',
           'Landowners gained from exports',
-          'Loans owed in London; British-owned railways and shipping',
+          'Loans owed in London; many railways British-owned',
           'Baring crisis 1890: GDP down about a tenth',
           'Historians still argue whether it was empire'
         ],
         land: [
-          'Argentina was never a colony. Its own leaders invited the British money, and its landowners grew rich selling beef and wheat.',
+          'Argentina was never a colony. Its own leaders invited the British money, and its landowners grew rich on what they sold to Europe.',
           'But the loans had to be repaid in London. In 1890 the boom collapsed: Barings, which had lent heavily to Argentina, nearly went bankrupt (the Bank of England organized a rescue), and Argentina\'s economy shrank by about a tenth in a year.',
-          'Historians still argue whether this was empire. They agree on where the money, the shipping and the biggest profits were: in Britain. A strong answer keeps both halves.'
+          'Historians still argue whether this was empire. But the loans, and many of the railways, were British. A strong answer keeps both halves.'
         ],
         ask: 'Argentina chose the British money. Does that mean Argentina set the terms?',
-        listenFor: 'Argentina\'s leaders decided to borrow, and its landowners gained; but the loans, the railways and the ships were British, so when the boom ended, Argentina paid the price.',
+        listenFor: 'Argentina\'s leaders decided to borrow, and its landowners gained; but the loans and many of the railways were British, so when the boom ended, Argentina paid the price.',
         avoid: 'Avoid "Argentina was a British colony" and avoid "Argentina simply lost." Both halves.'
       }
     },
@@ -641,8 +641,8 @@ window.BEHISTORICAL_TEACHING = {
         ],
         land: [
           'A commodity is a raw good bought and sold in bulk, like cotton or palm oil. KC-5.1.II.C says trade in some commodities was organized to give merchants and companies in Europe and the United States a distinct advantage. The question is not who grew it, but who controlled the steps that made the most money: the ships, the loans, the markets, and the factories that turned it into finished goods.',
-          'India had been the world\'s great maker of cotton cloth; by the 1800s it sent raw cotton to Britain and bought back British machine-made cloth (5.4). In Egypt, cotton (6.4) became by far the largest part of what Egypt sold abroad, and European firms ran the export houses of Alexandria and the banks that bought the crop for shipment overseas.',
-          'Why "some": the CED\'s sixth example, copper in Chile, does not fit the pattern well before 1904. Chile was a leading copper producer in the mid-1800s, with Chilean and British firms in the mines; the large American-owned mines (El Teniente, then Chuquicamata) came only after 1904. Use it only if a student asks whether every trade worked this way.'
+          'India had been the world\'s great maker of cotton cloth; by the mid-1800s it sent raw cotton to Britain and bought back British machine-made cloth (5.4). In Egypt, cotton (6.4) became by far the largest part of what Egypt sold abroad, and European firms ran the export houses of Alexandria and the banks that bought the crop for shipment overseas.',
+          'Why "some": the CED\'s sixth example is copper in Chile. Chile was a leading copper producer in the mid-1800s; historians debate how far British merchant houses and the smelters of Swansea, in Wales, controlled that trade before 1900, and the large American-owned mines (El Teniente, then Chuquicamata) came only after 1904. That debate is a reason the KC says "some" commodities: a strong answer names which, and shows how. Use it only if a student asks whether every trade worked this way.'
         ],
         ask: 'Which steps of the cotton trade made the most money, and who held them?',
         listenFor: 'Lending, shipping, and spinning and weaving into cloth; European banks, firms and mills held them.'
@@ -672,8 +672,8 @@ window.BEHISTORICAL_TEACHING = {
           'The medal: French, made for the opening'
         ],
         land: [
-          'Egypt\'s ruler, Isma\'il, borrowed huge sums from European banks to build railways, canals and the Suez Canal, which opened in 1869. In 1875, deep in debt, he sold Egypt\'s shares in the canal to Britain. In 1876 a commission of European creditors, the people and banks a debt is owed to, began overseeing Egypt\'s debts (the Caisse de la Dette, set up in May 1876).',
-          'In 1882, after an Egyptian revolt led by Ahmed Urabi, Britain invaded and occupied Egypt. Control through debt ended in an army. Egypt is the reason the CED says "primarily": it is in Africa, not Asia or Latin America, and it is a case too.',
+          'Egypt\'s ruler, Isma\'il, borrowed huge sums from European banks to build railways, canals and the Suez Canal, which opened in 1869. In 1875, deep in debt, he sold Egypt\'s shares in the canal to Britain. In 1876 a commission acting for Egypt\'s European creditors, the people and banks a debt is owed to, began overseeing Egypt\'s debts (the Caisse de la Dette, set up in May 1876).',
+          'In 1882, after an Egyptian revolt led by Ahmed Urabi, Britain invaded and occupied Egypt. Control through debt ended in an army. The CED says "primarily," which means mostly, not only: Egypt, in Africa, is a case too.',
           'The picture is a bronze medal by the French medal-maker Charles Trotin for the opening of the Suez Canal on 17 November 1869. This side shows Ferdinand de Lesseps, the Frenchman who led the canal company, over a map of the canal, and names the emperors of France and of the Ottoman Empire (Egypt was formally part of the Ottoman Empire). A French object made to celebrate a French-led company: a point of view, not a neutral record.'
         ],
         ask: 'How did borrowing money turn into losing control?',
@@ -721,7 +721,7 @@ window.BEHISTORICAL_TEACHING = {
       template: {
         frame: 'Because {{the push}}, {{who}} used {{the tool}} to control {{what}}, so {{who}} set the terms and gained {{what}}.',
         exampleLabel: 'Filled in, with a case from outside today\'s four',
-        example: 'Because **the Ottoman government owed European lenders huge sums**, **its European creditors** used **a debt administration, set up in 1881,** to control **some of the empire\'s taxes**, so **the creditors** set the terms and gained **repayment from those taxes**.'
+        example: 'Because **European banks and investors held Ottoman loans and wanted to be repaid**, **the creditors** used **a debt administration, set up in 1881,** to control **some of the empire\'s taxes**, so **the creditors** set the terms and gained **repayment from those taxes**.'
       },
       notes: {
         minutes: 2,
@@ -733,7 +733,7 @@ window.BEHISTORICAL_TEACHING = {
           'The example is outside the four on purpose'
         ],
         land: [
-          'This is the shape Checkpoint 2 asks for: the economic push, the tool, and who set the terms and gained. The filled-in example uses the Ottoman Empire, which is not one of today\'s four cases, so the slide models the move without answering Checkpoint 2.',
+          'This is the shape Checkpoint 2 asks for: the economic push, the tool, and who set the terms and gained. The push is always what the lenders, merchants or factories wanted, here repayment, not the borrower\'s trouble. The filled-in example uses the Ottoman Empire, which is not one of today\'s four cases, so the slide models the move without answering Checkpoint 2.',
           'The fact behind it: after the Ottoman government stopped paying its foreign loans in full in the 1870s, a decree of December 1881 set up the Ottoman Public Debt Administration, run by representatives of its European creditors, to collect certain Ottoman taxes and pay the bondholders.',
           'Have two or three students say a different case aloud before Work Time.'
         ],
@@ -749,7 +749,7 @@ window.BEHISTORICAL_TEACHING = {
         columns: [{ name: 'The push' }, { name: 'The tool' }, { name: 'Who set the terms' }],
         rows: [
           { label: 'China', cells: ['Tea bought with silver; opium to sell', 'Warships and unequal treaties', 'Britain, then France too'] },
-          { label: 'Argentina', cells: ['Money to invest; beef and wheat to buy', 'Loans and investment', 'British banks and companies'] },
+          { label: 'Argentina', cells: ['Money to invest; food and raw goods to buy', 'Loans and investment', 'British banks and companies'] },
           { label: 'Egypt', cells: ['Cotton for mills; money to lend', 'Loans, debt control, then an army', 'European creditors, then Britain'] },
           { label: 'Palm oil', cells: ['Soap and machine grease for British factories', 'Ships, credit and the British market; force against Jaja', 'British firms'] }
         ],
@@ -768,7 +768,7 @@ window.BEHISTORICAL_TEACHING = {
           'This is the slide the lesson drives toward. Show it, then hide it and have students redraw the four rows from memory.',
           'The rows are the two Key Concepts: China and Argentina are KC-5.2.I.E\'s cases (states and businesses, Asia and Latin America); Egypt\'s cotton, the palm oil trade and the opium inside the China row are KC-5.1.II.C\'s commodities. The columns are the reasoning move: the push is the objective\'s economic factor; the tool and who set the terms are the effect.',
           'The cells stay short labels on purpose. Checkpoint 2 asks students to explain the chain; the table does not do that for them.',
-          'Myths, corrected from these rows. "Economic imperialism means no force": the tool column says warships, an army and force against Jaja. "China became a colony": China kept its emperor; it lost its tariffs and courts. "Argentina was a British colony": its leaders invited the money. "The Opium War was only about drugs": the treaties were about ports and tariffs. "Every commodity trade worked this way": the CED says "some" (copper in Chile).'
+          'Myths, corrected from these rows. "Economic imperialism means no force": the tool column says warships, an army and force against Jaja. "China became a colony": China kept its emperor; it lost its tariffs and courts. "Argentina was a British colony": its leaders invited the money. "The Opium War was only about drugs": the treaties were about ports and tariffs. "Every commodity trade worked this way": the CED says "some"; name which, and show how.'
         ],
         ask: 'Which column changes most from case to case, and which stays the same?',
         listenFor: 'The tool changes (warships, loans, control of the trade); who set the terms stays the same: industrial states and their companies.'
