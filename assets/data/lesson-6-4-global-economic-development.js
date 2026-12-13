@@ -90,7 +90,7 @@ window.BEHISTORICAL_LESSON = {
 
   map: {
     title: "Map: Raw Goods Out, Finished Goods Back, 1750 to 1900",
-    intro: "This map marks the six export economies this topic follows. Shaded regions mark five of them, labeled with what each sold (rubber is shaded twice, in the Amazon and the Congo basin), and a dot marks the sixth, the diamonds at Kimberley. The key says what each place's land, water or climate gave. Three dots mark places named in the topic. The two numbered arrows show where some of the goods went.",
+    intro: "This map marks the six export economies this topic follows. Shaded regions mark five of them, labeled with what each sold (rubber is shaded twice, in the Amazon and the Congo basin). The key says what each place's land, water or climate gave. Three dots mark places named in the topic: Kimberley (the sixth export, diamonds), the Chincha Islands and Fray Bentos. The two numbered arrows show where some of the goods went.",
     url: "../assets/images/instructional-maps/topic-6-4.svg",
     sourceUrl: "../assets/images/instructional-maps/topic-6-4.svg",
     caption: "BeHistorical reference map. Shaded regions mark the export economies named in this topic, not borders; dots mark places named in the topic. Places are approximate.",
@@ -230,7 +230,7 @@ window.BEHISTORICAL_LESSON = {
       { label: "What was the situation, and the purpose?", text: "Say what was going on and what the writer wanted. Example: the town is voting on closing Main Street to cars. The owner writes to persuade readers to vote no." },
       { label: "What can it show, and what might it leave out?", text: "Say one thing the source is good evidence for, and one thing the writer's point of view or purpose might lead them to stress or skip. Example: the letter shows how a shop owner sees the plan. It might not mention people who want to walk there safely." }
     ],
-    prompt: "Now do it with Mary Kingsley. Use the Evidence Lab card and this background: Kingsley was a British writer who traveled in West Africa on two trips, in 1893 to 1894 and in 1894 to 1895, trading along the way. In her book Travels in West Africa (1897) she argued that trade, more than missionaries or government officials, would give West Africans a safer future, and missionary societies criticized that chapter. First, say who wrote the source and when. Second, describe her point of view: where did she stand, and what did that let her see? Third, explain her purpose: what did she want her British readers to believe? Fourth, name one thing her words about the Oil Rivers and palm oil can show, and one thing her purpose might lead her to stress or leave out.",
+    prompt: "Now do it with Mary Kingsley. Open the Mary Kingsley card in Module 07, the Evidence Lab, and use this background: Kingsley was a British writer who traveled in West Africa on two trips, in 1893 to 1894 and in 1894 to 1895, trading along the way. She wrote Travels in West Africa (1897) for readers in Britain, and missionary societies criticized the chapter these words come from. First, say who wrote the source and when. Second, describe her point of view: where did she stand, and what did that let her see? Third, explain her purpose: what did she want her British readers to believe? Fourth, name one thing her words about the Oil Rivers and palm oil can show, and one thing her purpose might lead her to stress or leave out.",
     criteria: [
       "I said who wrote the source and when.",
       "I described Kingsley's point of view and how it shaped what she saw.",

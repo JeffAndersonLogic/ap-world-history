@@ -475,8 +475,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "note": "Exports",
             "points": [
               {
-                "year": 1835,
-                "level": 0.2
+                "year": 1841,
+                "level": 0
               },
               {
                 "year": 1845,
@@ -487,12 +487,16 @@ window.BEHISTORICAL_STUDENT_DECK = {
                 "level": 3.4
               },
               {
-                "year": 1869,
-                "level": 3.6
+                "year": 1870,
+                "level": 3.8
+              },
+              {
+                "year": 1878,
+                "level": 3
               },
               {
                 "year": 1880,
-                "level": 0.8
+                "level": 0.4
               },
               {
                 "year": 1900,

@@ -220,7 +220,6 @@ module.exports = {
         ['Guano', 'Dried seabird droppings, rich in nitrogen, sold as fertilizer.'],
         ['Fertilizer', 'Something added to soil to help crops grow.'],
         ['Kimberlite', 'The volcanic rock in which the Kimberley diamonds were found.'],
-        ['Compound', 'A fenced, guarded place where mining companies housed their African workers.']
       ]
     },
 
@@ -288,7 +287,7 @@ module.exports = {
         {
           heading: 'A place that sold one thing depended on it',
           blocks: [
-            { p: `A place that sold mostly one thing rose and fell with it. Egypt's cotton prices fell when the American Civil War ended in <span class="num">1865</span>. Peru's best guano islands were dug out: exports fell from about <span class="num">575,000</span> tons in <span class="num">1869</span> to under <span class="num">350,000</span> in <span class="num">1873</span>. And in <span class="num">1876</span> Henry Wickham carried about <span class="num">70,000</span> rubber seeds from Brazil to London; from them, planters grew rubber trees in rows in British colonies in Asia, and by the <span class="num">1910</span>s that planted rubber had ended the Amazon's boom.` },
+            { p: `A place that sold mostly one thing rose and fell with it. Egypt's cotton prices fell when the American Civil War ended in <span class="num">1865</span>. The Chincha Islands, Peru's richest guano deposits, were nearly dug out by the early <span class="num">1870</span>s, and Peru turned to poorer islands; the War of the Pacific, from <span class="num">1879</span>, ended Peru's guano trade. And in <span class="num">1876</span> Henry Wickham carried about <span class="num">70,000</span> rubber seeds from Brazil to London; from them, planters grew rubber trees in rows in British colonies in Asia, and by the <span class="num">1910</span>s that planted rubber had ended the Amazon's boom.` },
             { p: `Selling raw goods and buying finished ones sounds like a fair trade. Topic 6.5 asks the next question: <b>who set the terms?</b>` }
           ]
         }

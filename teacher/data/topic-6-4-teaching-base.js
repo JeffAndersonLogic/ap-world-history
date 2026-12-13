@@ -658,7 +658,7 @@ window.BEHISTORICAL_TEACHING = {
         range: [1820, 1920], tick: 20,
         cases: [
           { name: 'Egyptian cotton', note: 'Prices', points: [{ year: 1820, level: 0.6 }, { year: 1855, level: 1.6 }, { year: 1864, level: 3.8 }, { year: 1870, level: 1.8 }, { year: 1900, level: 1.8 }], events: [{ year: 1864, label: '1861 to 1865', text: 'Civil War boom' }] },
-          { name: 'Peruvian guano', note: 'Exports', points: [{ year: 1835, level: 0.2 }, { year: 1845, level: 1.6 }, { year: 1860, level: 3.4 }, { year: 1869, level: 3.6 }, { year: 1880, level: 0.8 }, { year: 1900, level: 0.4 }], events: [{ year: 1872, label: '1870s', text: 'richest islands dug out' }] },
+          { name: 'Peruvian guano', note: 'Exports', points: [{ year: 1841, level: 0 }, { year: 1845, level: 1.6 }, { year: 1860, level: 3.4 }, { year: 1870, level: 3.8 }, { year: 1878, level: 3.0 }, { year: 1880, level: 0.4 }, { year: 1900, level: 0.4 }], events: [{ year: 1872, label: '1870s', text: 'richest islands dug out' }] },
           { name: 'Amazon rubber', note: 'Wild trees', points: [{ year: 1840, level: 0.4 }, { year: 1876, level: 1.2 }, { year: 1900, level: 3 }, { year: 1910, level: 3.8 }, { year: 1920, level: 0.8 }], events: [{ year: 1876, label: '1876', text: 'seeds carried to London' }, { year: 1912, label: '1910s', text: 'Asian plantations take over' }] }
         ]
       },
@@ -667,14 +667,14 @@ window.BEHISTORICAL_TEACHING = {
         keys: [
           'Lines show direction, not amounts',
           'Cotton: boom 1861 to 1865, then fall',
-          'Guano: exports fell from 575,000 tons (1869) to under 350,000 (1873)',
+          'Guano: exports began 1841, peaked about 1870; Chinchas nearly dug out early 1870s; war from 1879',
           'Wickham: about 70,000 seeds to Kew, 1876',
           'Asian plantation rubber overtook wild rubber in the 1910s',
           'Environment: a resource can run out or be copied'
         ],
         land: [
           'Egyptian cotton boomed during the American Civil War (1861 to 1865) and fell when American cotton came back.',
-          'Guano was taken from a store that built up over centuries and could not be replaced fast. Exports fell from about 575,000 tons in 1869 to under 350,000 in 1873, and the richest islands were dug out by the 1870s.',
+          'Guano was taken from a store that built up over centuries and could not be replaced fast. The Chincha Islands, the richest deposits, were nearly dug out by the early 1870s, and Peru turned to poorer islands; exports peaked at about 729,000 tonnes in 1870 (Banco Central de Reserva del Perú series), stayed high through the later 1870s from those poorer islands, and the War of the Pacific, from 1879, ended Peru\'s guano trade.',
           'In 1876 Henry Wickham carried about 70,000 rubber seeds from Brazil to Kew Gardens in London; seedlings went to British colonies in Asia. Plantation trees in rows were easier to tap than wild trees in the forest, and by the 1910s Asian plantation rubber outsold wild rubber and ended the Amazon boom. Say "carried"; whether he "smuggled" them is disputed.',
           'The lines are drawn to show direction only; they are not measured on one scale.'
         ],

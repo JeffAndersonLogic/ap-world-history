@@ -53,7 +53,7 @@ two, the row is NARROWED to what that source says.
 | Guano is rich in nitrogen, a fertilizer | SD | Encyclopedia.com, "Guano Industry"; JSTOR Daily, "The Golden Age of Guano". | VERIFIED |
 | From the 1840s Peru sold guano to farmers in Britain and the United States | SD | History Today, "The Guano Age in Peru": guano exports began in 1840, when Francisco Quiroz leased the Chincha Islands and shipped to England; the Guano Age ran from the early 1840s to the 1870s. Fillmore (1850) on American demand. | VERIFIED |
 | Peru's government kept well over half of the money from guano (was "took about two-thirds of the profits"); students now read only that the government owned the guano and controlled its sale, and the deep reading says "well over half" | SD | Gootenberg, *Imagining Development* (University of Pittsburgh Press), excerpt: apart from the early 1840s "the Peruvian state was the recipient of approximately two-thirds of the profits." One scholarly source; the old reading's "financed its entire national government ... for decades" is not used. Second reading of the same historian: Gootenberg, "Guano Industry", *Encyclopedia of Latin American History and Culture*: "the Peruvian state deftly managed to capture an impressive 60 percent of final sales, or nearly $500 million", crediting Shane Hunt's quantitative studies. Both measures are over half; the deck notes give both. Review passes 1 (H3) and 2 (H-2.3). | NARROWED |
-| The guano islands were dug out by the 1870s | SD | History Today: exports fell from 575,000 tons in 1869 to under 350,000 in 1873, and the Chincha and other islands were depleted or nearly so. | VERIFIED |
+| The richest guano islands (the Chinchas) were nearly dug out by the early 1870s; Peru turned to poorer islands, and the War of the Pacific from 1879 ended Peru's guano trade (the old "exports fell from 575,000 tons in 1869 to under 350,000 in 1873" is removed) | SD, F10 ("dug out by the 1870s"), DR, Deck (slide 16 and notes) | History Today: the Chincha and other islands were depleted or nearly so. Banco Central de Reserva del Perú, series CD12146DA, guano exports in metric tonnes: 1841, 8,085; 1869, 526,726; 1870, 728,703 (peak); 1873, 233,021; 1874, 701,820; 1878, 504,134; 1879, 87,987; 1880, 0. The 1869 to 1873 pair (Wikipedia, from Greenhill and Miller) does not match the BCRP series and implied the dip ended the boom, which it did not. Review pass 3, history finding 1. | NARROWED |
 | Farther south, the rainless Atacama coast also held guano and nitrates, and Chile took most of it from Peru and Bolivia in the War of the Pacific (1879 to 1884) (was "Chile's rainless coast held guano and nitrates too") | SD, F10, LD (lecture card 5), Deck notes, DR | Wikipedia and EBSCO, "War of the Pacific": guano and sodium nitrate deposits on the dry Peruvian and Bolivian coasts; Chile took Tarapacá (1883) and Bolivia's coast. The CED names "the guano industries in Peru and Chile". The old wording put the nitrates on Chile's land for the whole period (review pass 1, history finding 4); the war is now named on every surface. | NARROWED |
 | A diamond was found near the Orange River in 1867; miners rushed to Kimberley in 1871 | SD | Wikipedia, "Eureka Diamond": found near Hopetown on the Orange River by Erasmus Jacobs in 1867. Solomon, "Kimberley 1867-1914", and SA History: the Colesberg Kopje (Kimberley) find of 1871, by the Red Cap Party, on the De Beer brothers' farm. | VERIFIED |
 | Diamonds lay in pipes of old volcanic rock | SD | Worldhistory.org, "How Diamonds Transformed Southern Africa"; the Kimberley mines are the type site of kimberlite, a volcanic pipe rock. | VERIFIED |
@@ -160,3 +160,46 @@ reviewer matched every quotation (Fillmore, Kingsley, the 1911 Britannica) to it
 | H2.1 | De Beers Consolidated was formed in March 1888; it controlled all the Kimberley mines only by 1889, after a court stopped part of the merger and Kimberley Central was bought out | Fixed on every surface (claims table). |
 | H2.2 | Slide 19 notes describe a card that does not exist | Same as P2.1; fixed. |
 | H2.3 | The guano share: Gootenberg's encyclopedia article gives 60 percent of final sales, from Shane Hunt's figures | Fixed by narrowing: students read that the government owned the guano and controlled its sale; the deep reading says "well over half of the money"; the slide 10 notes give both figures with their sources (claims table). |
+
+
+### Pass 3 (2026-12-13): 14 findings, 11 fixed, 3 rejected
+
+Two findings were moderate (the Skill Builder background stating Kingsley's purpose, and the guano
+tonnage pair); the rest were low. No new myth, no new chronology error on the First & 10, and both
+reviewers found the model answers sound apart from one credit note. The builder also found two
+slide layout defects by eye before this pass returned (slide 10's "government" broke mid-word;
+slide 12's comma was orphaned after a bold label) and fixed them.
+
+**Page truth, readability, CED, ownership (9)**
+
+| # | Finding | Disposition |
+|---|---|---|
+| P3.1 | The Skill Builder background states Kingsley's purpose, the answer to its own step 3 | Fixed: the background now gives who she was, her trips, her British readers and the missionary criticism, not her argument; the Evidence Lab caption likewise. |
+| P3.2 | First & 10 Q3 is mostly answered by the Sourcing callout | Rejected: the callout models point of view, audience, purpose and situation, and Q3 (changed in pass 1) asks what the source cannot show and why, which no surface states. Modeling a move and then asking for its extension is the reading's job. |
+| P3.3 | Ownership: De Beers, the War of the Pacific and the credit exchange teach who controlled trade (6.5) | Rejected: each is now a single clause. De Beers was cut to one bridge clause in pass 2; the War of the Pacific explains why the CED's own example says "guano in Peru and Chile"; the credit sentence is the concrete case of the Key Concept's "the profits ... were used to purchase finished goods". None teaches 6.5's terms of trade. |
+| P3.4 | A model-answer note credits a Fray Bentos meat-extract answer that would miss step 4's shipping | Fixed in AndersonLogic-OS: credited only with refrigerated ships named. |
+| P3.5 | Palm oil's classification as a grown crop is not explained to students | Fixed: First & 10 section 3 now says why palm oil counts as an industrial crop. |
+| P3.6 | "Use the Evidence Lab card" is ambiguous | Fixed: "Open the Mary Kingsley card in Module 07, the Evidence Lab". |
+| P3.7 | The Britannica card question drops "seemingly" | Fixed (with H3.4). |
+| P3.8 | The map text reads as four dots | Fixed: the three dots are named. |
+| P3.9 | The abridged edition's year is unverified | Rejected: the claims table quotes Kingsley's preface to the abridged edition, dated October 1897. |
+
+**History (5)**
+
+| # | Finding | Disposition |
+|---|---|---|
+| H3.1 | The 1869 to 1873 guano tonnage pair does not show exhaustion ended the boom; Peru's own series rebounds | Fixed (claims table). |
+| H3.2 | Slide 16's guano line starts before 1841 | Fixed: the line starts at 1841, peaks about 1870 and falls with the war. |
+| H3.3 | The Britannica plate ends a cut sentence with a full stop | Fixed: "in the 'vacant lands' ..." on the plate and its alt text. |
+| H3.4 | The Britannica question credits the writer with a belief he hedged ("seemingly") | Fixed: the question quotes "seemingly inexhaustible" and asks what the supply looked like to him. |
+| H3.5 | The deep reading defines "Compound" but no longer uses it | Fixed: the term is removed. |
+
+### Where the loop stopped
+
+Three full passes in a row found supported defects (pass 1: 17 fixed; pass 2: 9; pass 3: 11), so
+the loop stopped under the build-topic safety valve rather than running a fourth pass. The trend is
+toward small items: pass 1 found wrong numbers, a contradiction with Topic 5.1, ownership drift and
+checkpoint answers handed over; pass 3 found two moderate items (a prompt that stated its own
+answer, and a figure pair from a weaker source) and otherwise layout, wording and a glossary term.
+Every quotation was matched to its original text in passes 1, 2 and 3. Fixes made after pass 3
+were not re-reviewed by a fresh reviewer.
