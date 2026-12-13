@@ -432,7 +432,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "visual": {
           "ai": true,
           "url": "../assets/images/topics/6-5/alexandria-cotton-export-house-1870s.jpg",
-          "alt": "A historical reconstruction, AI-generated: in an arched stone warehouse in Alexandria, porters in white robes and turbans carry and stack bales of cotton wrapped in sacking, a bale hangs from a large iron beam scale, and a clerk in a red fez and a light suit writes in a ledger at a tall wooden desk, while through a wide arch sailing ships and a steamship lie in a bright blue harbor",
+          "alt": "A historical reconstruction, AI-generated: in a vaulted stone warehouse in Alexandria, hard pressed bales of cotton bound with iron bands are stacked high, porters in white robes and turbans carry one bale between two men and push another on a low hand truck, a bale hangs in chains from a large iron beam scale, and a clerk in a red fez and a light suit writes in a ledger at a tall wooden desk, while through a wide arch two sailing ships and a steamship with sails and one funnel lie at anchor on open sea",
           "position": "50% 40%"
         }
       }
@@ -574,7 +574,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "visual": {
               "ai": true,
               "url": "../assets/images/topics/6-5/alexandria-cotton-export-house-1870s.jpg",
-              "alt": "A historical reconstruction, AI-generated: in an arched stone warehouse in Alexandria, porters in white robes and turbans carry and stack bales of cotton wrapped in sacking, a bale hangs from a large iron beam scale, and a clerk in a red fez and a light suit writes in a ledger at a tall wooden desk, while through a wide arch sailing ships and a steamship lie in a bright blue harbor",
+              "alt": "A historical reconstruction, AI-generated: in a vaulted stone warehouse in Alexandria, hard pressed bales of cotton bound with iron bands are stacked high, porters in white robes and turbans carry one bale between two men and push another on a low hand truck, a bale hangs in chains from a large iron beam scale, and a clerk in a red fez and a light suit writes in a ledger at a tall wooden desk, while through a wide arch two sailing ships and a steamship with sails and one funnel lie at anchor on open sea",
               "position": "50% 40%"
             }
           },

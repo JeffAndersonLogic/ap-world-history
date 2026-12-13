@@ -191,3 +191,34 @@ History (default model), pass 3: 5 defects and 7 doubts. No new myth; every find
 ### Stop rule: the safety valve
 
 Three full passes each found supported defects, so the loop stopped under the safety valve (build-topic, Phase 9C) rather than on a clean pass. The trend was down: pass 1 found 20 defects, pass 2 about 15 (two of them already fixed before the packet reached the reviewer), pass 3 about 9 counting both reviewers. Pass 1 found myths and overclaims (the Company "grew" opium, Lin's belief as fact, a reason the CED does not give for "primarily"); pass 3 found no new myth, only consistency slips between surfaces and one picture that did not read at size. Every pass 3 finding is fixed or rejected above. No ledger row is NEEDS JEFF.
+
+## Pictures added after the review loop (2026-12-13)
+
+Jeff asked for five photorealistic reconstructions after the build report. They are scenes, not
+claims of fact, but every caption and alt text is material (build-topic, 9A), so each picture is a
+row here. The full per-picture check, with every flaw kept and logged, is "Check results" in
+`docs/TOPIC-6-5-IMAGE-PROMPTS.md`. One fresh independent history reviewer (top model) read all five
+at full size, the six slides they sit on, the alt text and the notes, before reading the builder's
+checks.
+
+| Claim | Where it appears | Source and what it actually says | Status |
+|---|---|---|---|
+| Opium auction scene, Calcutta, 1830s: plain unmarked chests, leaf-wrapped opium balls, bidders, auctioneer, clerks; no fans | Slide 8 (AI), alt text | Two earlier versions dropped (stenciled lot numbers; rotary ceiling fans). Kipling, "In an Opium Factory": cakes coated in poppy "trash" and petals. Reviewer: keep with logged flaws (top hats for Parsi pagri, no chest compartments, navy-looking coats). | VERIFIED |
+| Destruction of the opium at Humen, June 1839: pits, salt and lime, raking, sluice to the sea, no fire | Slide 9 and slide 19 China row (AI), alt text | Reviewer, citing the Humen account after Bridgman: "three stone pits, lined with wood ... the seized opium along with lime and salt" and "The pond water is released into the sea as the tide recedes." No burning myth. | VERIFIED |
+| Lighters and carts in the shallow river at Buenos Aires, about 1880, before the docks | Slide 13 and slide 19 Argentina row (AI), alt text | Hadfield, *Brazil and the River Plate in 1868*: "the beach is covered with carts galloping backwards and forwards, bringing cargo from the lighters ... the horses up to their girths in water." | VERIFIED |
+| "What the loans built: Dock 1, about 1900" (inset caption over the AI scene) | Slide 13 | The real photograph already verified in this ledger (Dock 1 row); the inset keeps its own credit, and the AI tag sits in the opposite corner. | VERIFIED |
+| Cotton export house, Alexandria, 1870s: pressed bales, porters, beam scale, clerk in a fez, open harbor | Slide 15 and slide 19 Egypt row (AI), alt text | Second version, remade after review finding P1 (see below): open sea beyond the ships, pressed banded bales, a beam scale and hand truck, a clerk in a fez. The scene shows the export house, not a fact students are asked to learn; the slide's claims about Egypt's cotton rest on the verified rows above. Flaws logged in the prompts record. | VERIFIED |
+| Palm oil landing, Niger Delta, 1880s: casks, dugouts, roofed dismasted hulk, mangroves, oil palm | Slide 17 and slide 19 palm oil row (AI), alt text | Commodity History, "Incredible hulks" (2021): ships would "take down masts and stow sails" and were roofed for the trading season. First version dropped (coconut-looking palms). Reviewer: keep. | VERIFIED |
+
+Reviewer findings and dispositions:
+
+| # | Finding | Disposition |
+|---|---|---|
+| P1 | Alexandria: a modern skyline of tall blocky buildings on the far shore (MEDIUM) | Supported; confirmed on a zoomed crop. Picture remade with open sea beyond the harbor. |
+| P2 | Alexandria: bales loose and netted, not pressed and banded; one porter could not carry a pressed bale weighing hundreds of pounds | Supported; the remake asks for pressed, banded bales moved by two men and a hand truck. |
+| P3 | Alexandria alt text: "wrapped in sacking" overstated what was drawn | Alt text rewritten for the remade picture. |
+| P4 | Calcutta: top hats for the Parsi pagri; loose balls with no chest compartments; navy-looking coats | Supported as LOW; logged as flaws, not remade (no caption names them). |
+| P5 | Humen: Western crowned straw hats; queue visible only on two workers, so the builder's check overstated | Supported; check result corrected and flaws logged. |
+| P6 | Buenos Aires: ships too close is only partly a flaw (inner roads) | Accepted; noted beside the logged flaw. |
+| P7 | Opobo: roof material and bare-chested porters are taste, not defects | Accepted; left in the log as observations. |
+| P8 | Slide 19: the one shared AI tag sits far from the row thumbnails | Supported; a shared-template matter, logged as an adjacent finding in the 6.5 audit record. |
