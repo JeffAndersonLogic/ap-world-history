@@ -38,7 +38,7 @@
       ],
       "alt": "Text plate. “Opium,” Encyclopaedia Britannica, 11th edition, 1910 to 1911: “In 1776 the annual export reached 1000 chests, and 5054 chests in 1790. Although the importation was forbidden by the Chinese imperial authorities in 1796 ... the trade continued and had increased during 1820-1830 to 16,877 chests per annum.” And: “20,201 chests of opium ... valued at £2,000,000, were destroyed by the Chinese commissioner Lin ... The importation of opium continued and was legalized in 1858.”",
       "caption": "A British encyclopedia, written about seventy years after the first Opium War. \"The annual export\" means opium sent each year from Company-ruled India to China; \"per annum\" means each year. Commissioner Lin is Lin Zexu. Old counts differ: modern historians put the 1790 figure at about 4,000 chests.",
-      "prompt": "How did the opium trade change between 1776 and the 1820s? What did China's government do about it in 1796, and did it work? What happened to the opium trade after the wars, by 1858?"
+      "prompt": "How did the opium trade change between 1776 and the 1820s? What did China's government do about it in 1796, and did it work? What happened to the opium trade after the first war, by 1858?"
     },
     {
       "title": "The Buenos Aires docks in the 1911 Britannica",

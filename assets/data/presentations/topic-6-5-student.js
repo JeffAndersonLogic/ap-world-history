@@ -32,7 +32,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "frame-subtitle",
       "eyebrow": "",
       "title": "How did industrial countries and their companies come to control the trade of places they did not rule?",
-      "subtitle": "Buenos Aires, about 1900: new docks built with British money, in a country Britain never ruled.",
+      "subtitle": "Buenos Aires, about 1900: new docks built with British money, in a country that was never a British colony.",
       "template": {
         "visual": {
           "url": "../assets/images/commons/puerto-madero-silos-1900-fec157.jpg",
@@ -255,7 +255,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "template": {
         "event": {
           "label": "The event",
-          "text": "1842: the **Treaty of Nanjing** opens five ports and fixes China's tariff."
+          "text": "1842: the **Treaty of Nanjing** opens five ports and promises a fixed, published **tariff**."
         },
         "bigger": {
           "label": "The bigger story",
@@ -263,7 +263,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         },
         "connect": {
           "label": "Connect",
-          "text": "What Britain wanted from China was **trade on its own terms**, not land to rule."
+          "text": "What Britain wanted from China was **trade on its own terms**, not China itself to rule."
         },
         "so": {
           "label": "So",
@@ -306,8 +306,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "continued": {
           "tag": "China kept",
           "items": [
-            "Its emperor and government",
-            "Almost all its land"
+            "Its emperor",
+            "Its own government"
           ]
         }
       }
@@ -419,13 +419,15 @@ window.BEHISTORICAL_STUDENT_DECK = {
       }
     },
     {
-      "kind": "cine-lower",
+      "kind": "case-file",
       "eyebrow": "V · Who Organized the Trade? · Egypt",
       "title": "Egypt: debt, then an army.",
-      "footer": "Control through **debt** ended in an **army**.",
       "kc": "KC-5.2.I.E",
       "template": {
-        "beats": [
+        "tag": "Debt",
+        "place": "Egypt",
+        "date": "1869 to 1882",
+        "rows": [
           {
             "label": "1869",
             "text": "The **Suez Canal** opens, built partly with borrowed money."
@@ -440,18 +442,11 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "1882",
-            "key": true,
             "text": "After Urabi's revolt, **Britain invades** and occupies Egypt."
           }
         ],
-        "visual": {
-          "url": "../assets/images/commons/inauguration-et-ouverture-a-la-navigation-du-canal-de-suez-17-novembre-adac37.jpg",
-          "alt": "A round bronze medal: a man's head in profile above a raised map of the canal between two seas, with French lettering below",
-          "credit": "Charles Trotin, medal for the opening of the Suez Canal, 17 November 1869 · CC0",
-          "ratio": 1.502,
-          "position": "50% 50%",
-          "fit": "contain"
-        }
+        "provesLabel": "So",
+        "proves": "Control through **debt** ended in an **army**."
       }
     },
     {

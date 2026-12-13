@@ -39,11 +39,11 @@
  * optional. When the schedule lists 6.5, its modules must match
  * outline.required and the Work Time pad.
  *
- * Pictures: three real objects, all copies in assets/images/commons/ with
+ * Pictures: two real objects, both copies in assets/images/commons/ with
  * credits in its manifest: Edward Duncan's 1843 print of the Nemesis at
- * Anson's Bay (1841), a photograph of Dock 1 of the Madero port in Buenos
- * Aires about 1900, and Charles Trotin's medal for the opening of the Suez
- * Canal (1869). No AI picture is used (no image key in this build); the
+ * Anson's Bay (1841) and a photograph of Dock 1 of the Madero port in Buenos
+ * Aires about 1900. (Trotin's 1869 Suez Canal medal was dropped from slide 16
+ * in review pass 3: too small to read in the case-file layout.) No AI picture is used (no image key in this build); the
  * prompts wait in docs/TOPIC-6-5-IMAGE-PROMPTS.md. Pictures and credits:
  * topic-6-5-presentation-assets.js.
  */
@@ -209,7 +209,7 @@ window.BEHISTORICAL_TEACHING = {
           'The reasoning process is Causation. For every case ask three questions: what was the push (the economic factor), what was the tool, and who set the terms? The suggested skill is 4.B, Contextualization, modeled once on the Treaty of Nanjing.',
           'Owns: both Key Concepts and the objective. Bridge only: colonies and their conquest (6.2), what places exported and why (6.4), the debt that drew Egypt in as a cotton exporter (6.4), Indian cotton cloth and British machine-made cloth (5.4), migration (6.6).',
           'Myths, corrected on the retelling slide: "economic imperialism means no force"; "China became a colony"; "Argentina was a British colony"; "the Opium War was only about drugs"; "every commodity trade worked this way."',
-          'The pictures are real: a photograph of Dock 1 of the new Buenos Aires port about 1900 (it opens and closes the lesson), Edward Duncan\'s 1843 print of the Nemesis at Anson\'s Bay, and Charles Trotin\'s 1869 medal for the opening of the Suez Canal. No AI picture is used. No slide shows opium use or a punishment.'
+          'The pictures are real: a photograph of Dock 1 of the new Buenos Aires port about 1900 (it opens and closes the lesson), and Edward Duncan\'s 1843 print of the Nemesis at Anson\'s Bay. No AI picture is used. No slide shows opium use or a punishment.'
         ],
         ask: 'What is the one sentence I want every student to leave with?',
         listenFor: 'Pushed by factories that needed buyers and raw materials and by banks with money to lend, industrial states and their companies used warships and treaties, loans and investment, and control of the ships, credit and markets to set the terms of trade in places they did not rule, and whoever set the terms kept the advantage.',
@@ -250,7 +250,7 @@ window.BEHISTORICAL_TEACHING = {
     {
       phase: 'question', kind: 'frame-subtitle',
       title: 'How did industrial countries and their companies come to control the trade of places they did not rule?',
-      subtitle: 'Buenos Aires, about 1900: new docks built with British money, in a country Britain never ruled.',
+      subtitle: 'Buenos Aires, about 1900: new docks built with British money, in a country that was never a British colony.',
       notes: {
         minutes: 1,
         keys: [
@@ -347,7 +347,7 @@ window.BEHISTORICAL_TEACHING = {
           'Students copy the three questions'
         ],
         land: [
-          'Learning objective E asks about "various economic factors." Here they are. By the 1800s Britain\'s factories sold much of what they made abroad, above all cotton cloth, so they needed buyers abroad. They needed raw materials from abroad (Topic 6.4). And Britain\'s banks and investors had piled up money to invest: to put into a business, a loan or a project abroad to earn a profit.',
+          'Learning objective E asks about "various economic factors." Here they are. By the 1800s Britain\'s factories sold much of what they made abroad, above all cotton cloth, so they needed buyers abroad. They needed raw materials from abroad (Topic 6.4). And Britain\'s banks and investors had money to lend and invest: to put into a business, a loan or a project abroad to earn a profit.',
           'Those pushes made industrial countries reach for other countries\' trade. Sometimes they took a place and ruled it as a colony (6.2). Often they did not need to.',
           'Have students copy the three questions at the top of their notes. The first is the objective\'s economic factor; the second and third are the Key Concepts\' "practiced" and "advantage."'
         ],
@@ -415,7 +415,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         land: [
           'People in Britain drank more and more Chinese tea, but China wanted few British goods, so British merchants paid for tea with silver. They needed something China would buy. They found opium.',
-          'The trade was organized. The East India Company, the British trading company that ruled much of India, controlled opium growing in Bengal as a monopoly and sold the opium at auction in Calcutta to private British merchants, who carried it to China and smuggled it in, because China had banned it. American merchants carried opium from the Ottoman Empire, in the Middle East (the CED\'s "Middle East or South Asia").',
+          'The trade was organized. The East India Company, the British trading company that ruled much of India, controlled opium growing in Bengal as a monopoly and sold the opium at auction in Calcutta to private merchants, many of them British, who carried it to China and smuggled it in, because China had banned it. American merchants carried opium from the Ottoman Empire, in the Middle East (the CED\'s "Middle East or South Asia").',
           'Opium coming into China rose from about 4,000 chests a year in 1790 to about 40,000 by the late 1830s. Chinese officials blamed it for addiction and for the silver now flowing out of China.',
           'This is KC-5.1.II.C\'s first commodity: a company controlled its growing and sold it, private merchants carried it, and China\'s own government could not stop it.'
         ],
@@ -494,9 +494,9 @@ window.BEHISTORICAL_TEACHING = {
       kc: 'KC-5.2.I.E', title: 'Contextualize: put one event inside the bigger story.',
       footer: 'The skill is 4.B: one specific event, the bigger story it sits in, and how they connect.',
       template: {
-        event: { label: 'The event', text: '1842: the **Treaty of Nanjing** opens five ports and fixes China\'s tariff.' },
+        event: { label: 'The event', text: '1842: the **Treaty of Nanjing** opens five ports and promises a fixed, published **tariff**.' },
         bigger: { label: 'The bigger story', text: 'Britain\'s **factories** needed buyers, and its merchants had found **opium** to pay for tea.' },
-        connect: { label: 'Connect', text: 'What Britain wanted from China was **trade on its own terms**, not land to rule.' },
+        connect: { label: 'Connect', text: 'What Britain wanted from China was **trade on its own terms**, not China itself to rule.' },
         so: { label: 'So', text: 'A war about opium ended in a treaty about **ports and tariffs**.' },
         caption: 'The Nemesis at Anson\'s Bay, 1841, a British print of 1843. Not a picture of the treaty.'
       },
@@ -510,7 +510,7 @@ window.BEHISTORICAL_TEACHING = {
           'Students do the docks in the Skill Builder'
         ],
         land: [
-          'Model the move out loud. Specific event: the Treaty of Nanjing, 1842, opened five ports and fixed China\'s tariff. Bigger story: Britain\'s factories needed buyers, Britain\'s tea drinkers needed silver to pay China, and British merchants had found opium to sell instead. Connection: what Britain wanted from China was trade on its own terms. That is why a war about opium ended in a treaty about ports and tariffs.',
+          'Model the move out loud. Specific event: the Treaty of Nanjing, 1842, opened five ports and promised a fixed, published tariff (set in 1843). Bigger story: Britain\'s factories needed buyers, Britain\'s tea drinkers needed silver to pay China, and British merchants had found opium to sell instead. Connection: what Britain wanted from China was trade on its own terms. That is why a war about opium ended in a treaty about ports and tariffs.',
           'The picture is Edward Duncan\'s print, published in London in 1843 and dedicated to the directors of the East India Company, of the Company\'s iron steamship Nemesis destroying Chinese war junks in Anson\'s Bay, near Canton, on 7 January 1841 (National Maritime Museum, Greenwich). It was made for the Company that owned the ship: a British point of view, not a neutral record.',
           'Context has to explain, not just come before. "In 1842 there was imperialism" is not yet contextualization.',
           'The Skill Builder (Module 05) asks students to contextualize the Buenos Aires docks themselves, so this model uses a different event on purpose.'
@@ -528,7 +528,7 @@ window.BEHISTORICAL_TEACHING = {
         date: '1860',
         before: { tag: '1843', items: ['**Low tariffs**: five percent on goods the list did not name', '**Extraterritoriality**: British subjects tried in British courts', 'Britain gets any right China gives another power'] },
         after: { tag: '1856 to 1860', items: ['**Britain and France** fight China together', '**Eleven** more treaty ports', 'Foreign diplomats in **Beijing**; opium made **legal**'] },
-        continued: { tag: 'China kept', items: ['Its emperor and government', 'Almost all its land'] }
+        continued: { tag: 'China kept', items: ['Its emperor', 'Its own government'] }
       },
       notes: {
         minutes: 2,
@@ -547,7 +547,7 @@ window.BEHISTORICAL_TEACHING = {
           'China kept its emperor and its government. But it could no longer set its own tariffs, judge foreigners on its own soil, or keep opium out.'
         ],
         ask: 'What did China keep, and what did it lose?',
-        listenFor: 'It kept its emperor and its land; it lost control of its tariffs, of foreigners in its courts, and of opium.',
+        listenFor: 'It kept its emperor and its government; it lost control of its tariffs, of foreigners in its courts, and of opium.',
         avoid: 'Avoid "China became a colony." It never did; that is the point of economic imperialism.'
       }
     },
@@ -576,7 +576,7 @@ window.BEHISTORICAL_TEACHING = {
           'Huergo\'s rival plan lost in 1882; used later for Puerto Nuevo'
         ],
         land: [
-          'Argentina had been independent since the 1810s, and it sold wool and hides to Europe, mostly to France and Belgium, and later beef and wheat, much of it to Britain (6.4). But Buenos Aires sat on a wide, shallow river. Big ships had to anchor about twelve miles out, and goods came ashore in small boats or in carts driven out into the water.',
+          'Argentina had been independent since the 1810s, and it sold wool and hides to Europe, mostly to France and Belgium, and later beef (6.4) and wheat, much of it to Britain. But Buenos Aires sat on a wide, shallow river. Big ships had to anchor about twelve miles out, and goods came ashore in small boats or in carts driven out into the water.',
           'In 1882 Argentina\'s Congress approved a plan for new docks from a merchant named Eduardo Madero. The plan was drawn by a British engineer, Sir John Hawkshaw, and the money was raised in London through Barings, a British bank. Work began in 1887; the first dock opened in 1889 and the last in 1897. An Argentine engineer, Luis Huergo, had proposed a rival plan; Congress chose Madero\'s after a bitter debate. Students argue that vote in the BeInTheRoom, The Port Vote.',
           'British companies built and owned many of Argentina\'s railways, most of them by the early 1900s, and the main lines ran to Buenos Aires and its port. The 1911 Britannica\'s description of the port is an Evidence Lab card; the Skill Builder asks students to contextualize it.'
         ],
@@ -641,7 +641,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         land: [
           'A commodity is a raw good bought and sold in bulk, like cotton or palm oil. KC-5.1.II.C says trade in some commodities was organized to give merchants and companies in Europe and the United States a distinct advantage. The question is not who grew it, but who controlled the steps that made the most money: the ships, the loans, the markets, and the factories that turned it into finished goods.',
-          'India had been the world\'s great maker of cotton cloth; by the mid-1800s it sent raw cotton to Britain and bought back British machine-made cloth (5.4). In Egypt, cotton (6.4) became by far the largest part of what Egypt sold abroad, and European firms ran the export houses of Alexandria and the banks that bought the crop for shipment overseas.',
+          'India had been the world\'s great maker of cotton cloth; by the mid-1800s it sent raw cotton to Britain and bought back British machine-made cloth (5.4). In Egypt, cotton (6.4) became by far the largest part of what Egypt sold abroad, and European firms ran the export houses of Alexandria, which bought the crop for shipment overseas, and the banks that financed them.',
           'Why "some": the CED\'s sixth example is copper in Chile. Chile was a leading copper producer in the mid-1800s; historians debate how far British merchant houses and the smelters of Swansea, in Wales, controlled that trade before 1900, and the large American-owned mines (El Teniente, then Chuquicamata) came only after 1904. That debate is a reason the KC says "some" commodities: a strong answer names which, and shows how. Use it only if a student asks whether every trade worked this way.'
         ],
         ask: 'Which steps of the cotton trade made the most money, and who held them?',
@@ -649,16 +649,18 @@ window.BEHISTORICAL_TEACHING = {
       }
     },
     {
-      phase: 'egypt', kind: 'cine-lower', eyebrow: 'V · Who Organized the Trade? · Egypt',
+      phase: 'egypt', kind: 'case-file', eyebrow: 'V · Who Organized the Trade? · Egypt',
       kc: 'KC-5.2.I.E', title: 'Egypt: debt, then an army.',
-      footer: 'Control through **debt** ended in an **army**.',
       template: {
-        beats: [
+        tag: 'Debt', place: 'Egypt', date: '1869 to 1882',
+        rows: [
           { label: '1869', text: 'The **Suez Canal** opens, built partly with borrowed money.' },
           { label: '1875', text: 'Deep in debt, Isma\'il sells Egypt\'s **canal shares** to Britain.' },
           { label: '1876', text: 'A commission for Egypt\'s **creditors** begins overseeing its debts.' },
-          { label: '1882', key: true, text: 'After Urabi\'s revolt, **Britain invades** and occupies Egypt.' }
-        ]
+          { label: '1882', text: 'After Urabi\'s revolt, **Britain invades** and occupies Egypt.' }
+        ],
+        provesLabel: 'So',
+        proves: 'Control through **debt** ended in an **army**.'
       },
       notes: {
         minutes: 2,
@@ -668,13 +670,11 @@ window.BEHISTORICAL_TEACHING = {
           '1875: shares sold to Britain',
           'Caisse de la Dette, May 1876',
           'Creditor: the banks and people a debt is owed to',
-          'Urabi\'s revolt; British occupation 1882',
-          'The medal: French, made for the opening'
+          'Urabi\'s revolt; British occupation 1882'
         ],
         land: [
-          'Egypt\'s ruler, Isma\'il, borrowed huge sums from European banks to build railways, canals and the Suez Canal, which opened in 1869. In 1875, deep in debt, he sold Egypt\'s shares in the canal to Britain. In 1876 a commission acting for Egypt\'s European creditors, the people and banks a debt is owed to, began overseeing Egypt\'s debts (the Caisse de la Dette, set up in May 1876).',
-          'In 1882, after an Egyptian revolt led by Ahmed Urabi, Britain invaded and occupied Egypt. Control through debt ended in an army. The CED says "primarily," which means mostly, not only: Egypt, in Africa, is a case too.',
-          'The picture is a bronze medal by the French medal-maker Charles Trotin for the opening of the Suez Canal on 17 November 1869. This side shows Ferdinand de Lesseps, the Frenchman who led the canal company, over a map of the canal, and names the emperors of France and of the Ottoman Empire (Egypt was formally part of the Ottoman Empire). A French object made to celebrate a French-led company: a point of view, not a neutral record.'
+          'Egypt\'s ruler, Isma\'il, borrowed huge sums from European banks to build railways and canals and to finish the Suez Canal, which opened in 1869. In 1875, deep in debt, he sold Egypt\'s shares in the canal to Britain. In 1876 a commission acting for Egypt\'s European creditors, the people and banks a debt is owed to, began overseeing Egypt\'s debts (the Caisse de la Dette, set up in May 1876).',
+          'In 1882, after an Egyptian revolt led by Ahmed Urabi, Britain invaded and occupied Egypt. Control through debt ended in an army. The CED says "primarily," which means mostly, not only: Egypt, in Africa, is a case too.'
         ],
         ask: 'How did borrowing money turn into losing control?',
         listenFor: 'Egypt could not repay, so it sold its canal shares, let its creditors oversee its money, and when Egyptians revolted, Britain sent an army.',

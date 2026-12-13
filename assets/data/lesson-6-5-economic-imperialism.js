@@ -116,7 +116,7 @@ window.BEHISTORICAL_LESSON = {
       { label: "Niger Delta (West Africa)", detail: "African trading states, among them Jaja's Opobo. Palm oil gathered by African brokers, shipped and sold by British firms. Jaja signed a British treaty of protection in 1884; Britain declared a protectorate over the coast in 1885 and exiled Jaja in 1887." },
       { label: "Britain (where the arrows start and end)", detail: "The factories, banks, ships and markets: where the money came from and where most of the profit went." }
     ],
-    prompt: "Pick two places on the map that kept their own governments: China, Argentina or Egypt. For each, who set the terms of its trade, and how?"
+    prompt: "Pick two places on the map that kept their own governments: China, Argentina or Egypt (Egypt kept its own ruler even under British occupation). For each, who set the terms of its trade, and how?"
   },
 
   deepReading: {
@@ -148,7 +148,7 @@ window.BEHISTORICAL_LESSON = {
         title: "China: Tea, Silver and Opium",
         bullets: [
           "**The push:** people in Britain drank more and more Chinese tea, but China wanted few British goods, so British merchants paid in silver. They needed something China would buy.",
-          "**The trade, organized:** the **East India Company** controlled **opium** growing in Bengal as a monopoly and sold it at auction in Calcutta to private British merchants, who smuggled it into China, where it was banned. American merchants carried opium from the Ottoman Empire.",
+          "**The trade, organized:** the **East India Company** controlled **opium** growing in Bengal as a monopoly and sold it at auction in Calcutta to private merchants, many of them British, who smuggled it into China, where it was banned. American merchants carried opium from the Ottoman Empire.",
           "**How much:** about 4,000 chests a year in 1790; about 40,000 by the late 1830s. Chinese officials blamed opium for addiction and for silver flowing out of China."
         ],
         image: { title: "", url: "", sourceUrl: "", caption: "BeHistorical topic artwork, not a historical picture." }
@@ -194,7 +194,7 @@ window.BEHISTORICAL_LESSON = {
         title: "Cotton: India and Egypt",
         bullets: [
           "**India:** once the world's great maker of cotton cloth; by the mid-1800s it sent raw cotton to Britain and bought British machine-made cloth (Topic 5.4).",
-          "**Egypt:** cotton became by far the largest part of what Egypt sold abroad. European firms ran the export houses of Alexandria and the banks that bought the crop for shipment overseas.",
+          "**Egypt:** cotton became by far the largest part of what Egypt sold abroad. European firms ran the export houses of Alexandria, which bought the crop for shipment overseas, and the banks that financed them.",
           "**The organized advantage:** the steps that made the most money (lending, shipping, spinning and weaving) were in European hands."
         ],
         image: { title: "", url: "", sourceUrl: "", caption: "BeHistorical topic artwork, not a historical picture." }
@@ -202,7 +202,7 @@ window.BEHISTORICAL_LESSON = {
       {
         title: "Egypt: Debt, Then an Army",
         bullets: [
-          "**Loans:** Egypt's ruler, Isma'il, borrowed huge sums from European banks for railways, canals and the Suez Canal, opened in 1869.",
+          "**Loans:** Egypt's ruler, Isma'il, borrowed huge sums from European banks for railways and canals and to finish the Suez Canal, opened in 1869.",
           "**Debt:** in 1875 he sold Egypt's canal shares to Britain. In 1876 a commission acting for Egypt's European **creditors**, the banks and people the debt was owed to, began overseeing Egypt's debts.",
           "**Then force:** in 1882, after a revolt led by Ahmed Urabi, Britain invaded and occupied Egypt. Control through debt ended in an army."
         ],
@@ -254,7 +254,7 @@ window.BEHISTORICAL_LESSON = {
       { label: "Connect them", text: "Say how the bigger story explains the specific thing. Example: \"Because more people were commuting to the city by train, the town built a lot for the cars they left at the station.\"" },
       { label: "Write it in one sentence", text: "Use this frame: \"[Specific thing] happened inside [bigger story]: [how the bigger story explains it].\"" }
     ],
-    prompt: "Now do it with the Buenos Aires docks. Open the card \"The Buenos Aires docks in the 1911 Britannica\" in Module 07, the Evidence Lab. First, describe the specific thing in your own words: what was built, where, when, and who designed and paid for it (the card and the First & 10 tell you). Second, name ONE bigger story the docks are part of: Argentina's growing export trade with Europe, first in wool and hides, later in beef and wheat (Topic 6.4), or British banks and investors looking for places to invest their money abroad. Third, explain how that bigger story helps explain why the docks were built, and why with British money. Fourth, write one sentence with the frame.",
+    prompt: "Now do it with the Buenos Aires docks. Open the card \"The Buenos Aires docks in the 1911 Britannica\" in Module 07, the Evidence Lab. First, describe the specific thing in your own words: what was built, where, when, and who designed and paid for it (the card tells you who drew the plans; the First & 10 tells you who raised the money). Second, name ONE bigger story the docks are part of: Argentina's growing export trade with Europe, first in wool and hides, later in beef (Topic 6.4) and wheat, or British banks and investors looking for places to invest their money abroad. Third, explain how that bigger story helps explain why the docks were built, and why with British money. Fourth, write one sentence with the frame.",
     criteria: [
       "I described the specific thing: what was built, where, when, and who designed and paid for it.",
       "I named one bigger story the docks are part of, with a detail from Topic 6.4 or 6.5.",
@@ -276,7 +276,7 @@ window.BEHISTORICAL_LESSON = {
         "I can explain how Britain, and later France, gained power over China's trade (the opium trade, the Opium Wars and the unequal treaties) and how British money built the Buenos Aires docks and railways, and say what China and Argentina kept.",
         "I can explain, for opium or palm oil, which steps of its trade (the ships, the loans, the market, the factories) merchants and companies in Europe or the United States controlled, and what happened when someone challenged them."
       ],
-      prompt: "Answer in four steps. (1) Explain what economic imperialism means, and how it is different from ruling a place as a colony. (2) China: explain how the opium trade, the Opium Wars and the unequal treaties let Britain, and later France, set the terms of China's trade. Name TWO things China could no longer control, and one thing it kept. (3) Argentina: explain how British engineers, banks and companies built the Buenos Aires docks and railways, and say one reason historians argue about whether this was empire. (4) Choose ONE commodity: opium or palm oil. Explain which steps of its trade merchants or companies in Europe or the United States controlled, and what happened when someone challenged them.",
+      prompt: "Answer in four steps. (1) Explain what economic imperialism means, and how it is different from ruling a place as a colony. (2) China: explain how the opium trade, the Opium Wars and the unequal treaties let Britain, and later France, set the terms of China's trade. Name TWO things China could no longer control, and one thing it kept. (3) Argentina: explain how British engineers, banks and companies built the Buenos Aires docks and railways, say one thing Argentina kept, and say one reason historians argue about whether this was empire. (4) Choose ONE commodity: opium or palm oil. Explain which steps of its trade merchants or companies in Europe or the United States controlled, and what happened when someone challenged them.",
       responseType: "Checkpoint 1",
       skill: "Causation",
       terms: ["economic imperialism", "colony", "without ruling", "industrial", "states", "businesses", "company", "companies", "merchants", "China", "Qing", "emperor", "opium", "tea", "silver", "East India Company", "Bengal", "Calcutta", "smuggled", "Lin Zexu", "1839", "Canton", "Opium War", "Opium Wars", "Nemesis", "Treaty of Nanjing", "1842", "unequal treaty", "unequal treaties", "treaty port", "treaty ports", "Hong Kong", "tariff", "tariffs", "extraterritoriality", "France", "1856", "1860", "Argentina", "Buenos Aires", "docks", "port", "Madero", "Hawkshaw", "Barings", "London", "railways", "investment", "loans", "landowners", "1890", "cotton", "India", "Egypt", "Alexandria", "banks", "ships", "palm oil", "Liverpool", "Jaja", "Opobo", "1887", "exile", "advantage"],

@@ -163,3 +163,31 @@ History (default model), pass 2: 7 defects and 4 doubts. It confirmed the Nanjin
 | H2-6 | DR §05: "Britain used that treaty to justify removing him" overstates; Jaja struck out the free-trade clause | Narrowed: "though he had struck out its free-trade clause; the British vice-consul, Harry Johnston, accused him of blocking British trade and had him deported." Pass 1's Hansard reference (Article V) and this reviewer's account disagree on Britain's stated grounds, so the sentence now asserts only what both agree on. |
 | H2-7 | Evidence Lab opium alt text changes "1820–1830" inside a quotation to "1820 to 1830" | Fixed: "1820-1830" (a date range, exempt from the dash rule). |
 | H2-doubts | Docks begun 1884 or 1887; 1890 default; "eleven more treaty ports"; "about twelve miles out" | 1887 kept, quoted from the 1911 Britannica on the page. Default: adopted, now "1890 and 1891". Eleven ports: common textbook count, kept. Twelve miles: the Britannica's figure for big ships, kept. |
+
+### Pass 3 (2026-12-13): fresh pair on a new packet
+
+Page truth (sonnet), pass 3: 5 findings and some optional suggestions.
+
+| # | Finding | Disposition |
+|---|---|---|
+| PT3-1 | Checkpoint 1 asks what Argentina gave up but never asks what it kept, though the success criterion names both sides | Fixed: step 3 adds "say one thing Argentina kept". The Class Pulse model answer (AndersonLogic-OS) now opens its third paragraph "Argentina kept its own government, its tariffs and its courts." |
+| PT3-2 | Learning target 2 lists cotton, but Checkpoint 1 step 4 limits the commodity to opium or palm oil | Rejected: a checkpoint samples a target, it does not have to cover every example in it. Pass 1 limited step 4 to opium or palm oil on purpose, so the challenger half of the answer has evidence on the page. Cotton is still taught and assessed in the Skill Builder and Checkpoint 2. |
+| PT3-3 | Skill Builder parenthetical "(the card and the First & 10 tell you)" no longer says which source answers which part | Fixed: "(the card tells you who drew the plans; the First & 10 tells you who raised the money)". |
+| PT3-4 | Slide 12 "China kept" band and its listen-for line still said China kept "its government and its courts", which the unequal treaties contradict for foreigners | Fixed: band items "Its emperor" and "Its own government"; listen-for "It kept its emperor and its government". |
+| PT3-5 | Slide 16 medal picture is unreadable at projector size and the timeline text crowds it | Fixed: slide 16 rebuilt as a case-file (Debt, Egypt, 1869 to 1882) with no picture; the Suez medal is dropped from the deck. |
+| PT3-s | Map prompt should say Egypt kept its ruler under occupation; Checkpoint 2 "a new treaty or a flag" | Both adopted. |
+
+History (default model), pass 3: 5 defects and 7 doubts. No new myth; every finding was a consistency or precision slip.
+
+| # | Finding | Disposition |
+|---|---|---|
+| H3-1 | DR says British railways ran to "a single port" | Fixed in three places: "a few export ports, above all one" and "mainly to the export ports, above all Buenos Aires" (Rosario and Bahía Blanca were also railheads). |
+| H3-2 | Slide 11 says the 1842 treaty set the tariff | Fixed: the treaty "promises a fixed, published tariff"; the notes say the schedule was set in 1843 (the supplementary treaty and tariff of 1843), matching slide 12's "1843" column. |
+| H3-3 | Evidence Lab opium question: "by 1858" read as during the first war | Fixed: "after the first war, by 1858". |
+| H3-4 | The "(Topic 6.4)" cross-reference attached to wool and hides, which 6.4 does not cover | Fixed: moved to beef, "later beef (Topic 6.4) and wheat". |
+| H3-5 | Slide 11 connect line "not to rule China" reads as if Britain wanted no territory (Hong Kong) | Fixed: "not China itself to rule". |
+| H3-doubts | Isma'il built the Suez Canal; Calcutta auction buyers "British merchants"; slide 3 "never a colony"; Egypt export houses "financed" the crop; docks 1887; the 1890 crash "in a year"; "nobody describes them"; the deep reading's US hook | Adopted: Isma'il borrowed "to finish the Suez Canal" (begun under Sa'id, 1859); "private merchants, many of them British"; "never a British colony"; export houses bought the crop "and the banks that financed them". Kept: the 1887 dock date is quoted from the 1911 Britannica on the page; the crash wording, the "nobody describes them" line and the US hook were not shown wrong. |
+
+### Stop rule: the safety valve
+
+Three full passes each found supported defects, so the loop stopped under the safety valve (build-topic, Phase 9C) rather than on a clean pass. The trend was down: pass 1 found 20 defects, pass 2 about 15 (two of them already fixed before the packet reached the reviewer), pass 3 about 9 counting both reviewers. Pass 1 found myths and overclaims (the Company "grew" opium, Lin's belief as fact, a reason the CED does not give for "primarily"); pass 3 found no new myth, only consistency slips between surfaces and one picture that did not read at size. Every pass 3 finding is fixed or rejected above. No ledger row is NEEDS JEFF.
