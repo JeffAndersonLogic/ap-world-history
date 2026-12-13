@@ -576,7 +576,7 @@ window.BEHISTORICAL_TEACHING = {
           'Huergo\'s rival plan lost in 1882; used later for Puerto Nuevo'
         ],
         land: [
-          'Argentina had been independent since the 1810s, and it sold wool and hides to Europe, and later beef and wheat, above all to Britain (6.4). But Buenos Aires sat on a wide, shallow river. Big ships had to anchor about twelve miles out, and goods came ashore in small boats or in carts driven out into the water.',
+          'Argentina had been independent since the 1810s, and it sold wool and hides to Europe, mostly to France and Belgium, and later beef and wheat, much of it to Britain (6.4). But Buenos Aires sat on a wide, shallow river. Big ships had to anchor about twelve miles out, and goods came ashore in small boats or in carts driven out into the water.',
           'In 1882 Argentina\'s Congress approved a plan for new docks from a merchant named Eduardo Madero. The plan was drawn by a British engineer, Sir John Hawkshaw, and the money was raised in London through Barings, a British bank. Work began in 1887; the first dock opened in 1889 and the last in 1897. An Argentine engineer, Luis Huergo, had proposed a rival plan; Congress chose Madero\'s after a bitter debate. Students argue that vote in the BeInTheRoom, The Port Vote.',
           'British companies built and owned many of Argentina\'s railways, most of them by the early 1900s, and the main lines ran to Buenos Aires and its port. The 1911 Britannica\'s description of the port is an Evidence Lab card; the Skill Builder asks students to contextualize it.'
         ],
