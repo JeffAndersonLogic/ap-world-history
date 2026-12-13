@@ -376,7 +376,7 @@ window.BEHISTORICAL_TEACHING = {
           'The debt that followed is 6.5\'s'
         ],
         land: [
-          'Egypt\'s Nile gave water and the sun gave a long hot growing season. In the 1820s a long-fibered (long-staple) cotton was found growing in Cairo, and the ruler, Muhammad Ali, had farmers grow it for export; British spinners prized it for fine thread. He had deep canals dug so the cotton fields could be watered in summer, when the Nile ran low, instead of only after the yearly flood.',
+          'Egypt\'s Nile gave water and the sun gave a long hot growing season. Around 1820 a French engineer, Louis Jumel, found a long-fibered (long-staple) cotton growing in a Cairo garden, and from the 1820s the ruler, Muhammad Ali, had farmers grow it for export; British spinners prized it for fine thread. He had deep canals dug so the cotton fields could be watered in summer, when the Nile ran low, instead of only after the yearly flood.',
           'From 1861 to 1865 the American Civil War cut off cotton from the United States South, where most of Britain\'s cotton had come from (5.1). British mills turned to Egypt; prices soared and Egyptian farmers planted far more cotton. When the war ended, American cotton came back and prices fell.',
           'Industrial crop, CED example. The environmental factor is water and climate; the demand is the mills; and a war on another continent shows how far away demand could make or break a place.',
           'The big picture is a modern NASA satellite photograph, not from the period: it shows what the Nile does to the desert, a green strip and a green delta in brown sand. The small picture is Auguste Couder\'s portrait of Muhammad Ali, painted in 1841 (students met it in 5.6).',

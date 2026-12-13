@@ -216,7 +216,7 @@ window.BEHISTORICAL_LESSON = {
     title: "BeSurreal: A Bar of Soap",
     desc: "London, the 1880s. You pick up a cheap bar of soap in a corner shop, and it starts to tell you where it came from.",
     intro: "It is a wet evening in London in the 1880s. You work in a factory, and on the way home you stop at a corner shop and buy a bar of soap, cheap enough for a factory worker to afford. As you hold it, it seems to speak. It was made in a soap works in England, it says, but it did not start there. Its oil was pressed from the fruit of palm trees in the forests of West Africa, carried in canoes down the rivers of the Niger Delta by African traders, poured into barrels at the coast and shipped to Liverpool. And the cloth those traders took home in exchange, it adds, was woven in a cotton mill in Lancashire, in the north of England.",
-    detail: "A hundred years earlier, Britain bought only a few hundred tons of palm oil a year. By the 1850s it bought more than 30,000.",
+    detail: "In the 1790s Britain bought only a few hundred tons of palm oil a year. By the early 1850s it bought more than 30,000 tons a year.",
     prompt: "Trace the bar of soap back to where it began. What did the land give, and who in West Africa did the work and ran the trade? Then explain what traveled the other way, back to West Africa, and why that makes this soap an example of raw goods out, finished goods back."
   },
 
