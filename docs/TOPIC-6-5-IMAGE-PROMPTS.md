@@ -59,3 +59,52 @@ line.
 **Check before use.** Mangroves and oil palms only (no baobabs, no coconut-lined beach); the hulk is
 roofed and dismasted; no chains, no one in distress; Jaja himself is not pictured (no verified
 likeness is being imitated).
+
+## 5. Lin Zexu's destruction of the opium, Humen, June 1839 (slide 9, the First Opium War)
+
+**Added 2026-12-13**, when Jeff asked for five photorealistic cinematic reconstructions. Checked
+against the accounts of the destruction: from 3 June 1839, for about 23 days, some 500 workers
+soaked the seized opium in salt water in pits dug by the shore, broke it down with lime, and let it
+out to sea at low tide. It was not burned, although Chinese tradition calls it "the burning of opium
+at Humen", so the picture has no fire.
+
+**Prompt.** On the shore at Humen, near the mouth of the Pearl River in southern China, June 1839:
+long rectangular pits lined with stone and timber dug beside the sea, filled with murky brown water;
+Chinese laborers in loose pale cotton tunics and trousers, with shaved foreheads and long braided
+queues down their backs, some in wide conical straw hats, break open plain wooden chests and drop
+dark brown balls into the pits, stir the brown sludge with long wooden rakes, and tip baskets of
+white lime and salt into the water; a sluice channel runs from the pits to the sea; Qing officials in
+long dark blue robes with embroidered square badges on the chest and conical summer hats with a red
+tassel and a small finial stand watching under a bamboo and matting shelter; green hills and a low
+stone fort across the wide river mouth; hazy summer light. No fire, no flames, no smoke, no one
+smoking, no weapons, no Europeans. Shared style line.
+
+**Check before use.** No fire or smoke; every Chinese man with the Qing queue (shaved forehead, long
+braid); officials in Qing robes and hats, not Ming or modern dress; no Western ships in the pits'
+foreground; no readable writing.
+
+## Where the five go, and the layout each slide needs
+
+Placing a picture means changing four slide layouts to ones that take a full-screen scene. The
+content stays the same:
+
+| Picture | Slide | Layout change |
+|---|---|---|
+| 1. Calcutta opium auction | 8, opium | `exchange-flow` to `cine-lower`, four beats: Britain buys tea with silver; the Company sells opium at auction in Calcutta; private merchants smuggle it into China; so silver flows out of China |
+| 5. Humen, 1839 | 9, linwar | `story-steps` to `cine-chain`, same steps, links "then, then, so" |
+| 2. Buenos Aires lighters | 13, buenosaires | `timeline` to `cine-lower`, the four dated events as beats, with the Dock 1 photograph as the inset ("what the loans built") |
+| 3. Alexandria export house | 15, cotton | `split-matrix` to `cine-banner`, India and Egypt as left and right, same four rows |
+| 4. Opobo palm oil landing | 17, palmoil | `cause-chain` to `cine-chain`, same steps and links |
+
+The retelling slide (19, `cine-matrix`) can then carry four of them as row pictures: Humen for China,
+the lighters for Argentina, Alexandria for Egypt, Opobo for palm oil.
+
+## What happened on 2026-12-13
+
+Canva's image generator made picture 1 (the Calcutta auction; Canva media `MAHdnqwa17Q`), then
+refused the rest: first a credit cooldown, then "the design generation quota was exceeded", so the
+picture could not even be placed on a page and exported at full size. The Hugging Face connector does
+not allow running image models, and Jeff declined adding a Gemini key. The deck is unchanged, with
+its three real objects. When Canva's allowance resets, run the five prompts in order, place each
+full-bleed on a 16:9 page, export a 1920x1080 JPG to `assets/images/topics/6-5/`, check each against
+its list at full size, then make the layout changes in the table above.

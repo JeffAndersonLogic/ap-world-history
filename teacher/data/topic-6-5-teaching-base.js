@@ -420,8 +420,8 @@ window.BEHISTORICAL_TEACHING = {
           'This is KC-5.1.II.C\'s first commodity: a company controlled its growing and sold it, private merchants carried it, and China\'s own government could not stop it.'
         ],
         ask: 'Who ran each step of the opium trade?',
-        listenFor: 'The East India Company grew and sold it; British and American merchants carried and smuggled it; China\'s government had banned it.',
-        avoid: 'Avoid "the British government sold the drugs." The Company grew and auctioned it; private merchants smuggled it.'
+        listenFor: 'The East India Company controlled its growing and sold it; British and American merchants carried and smuggled it; China\'s government had banned it.',
+        avoid: 'Avoid "the British government sold the drugs." The Company controlled its growing and auctioned it; private merchants smuggled it.'
       }
     },
     {
