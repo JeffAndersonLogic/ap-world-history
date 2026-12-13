@@ -159,36 +159,41 @@ window.BEHISTORICAL_STUDENT_DECK = {
       }
     },
     {
-      "kind": "exchange-flow",
+      "kind": "cine-lower",
       "eyebrow": "II · Tea, Silver and Opium",
       "title": "Britain needed something China would buy.",
       "footer": "Opium into China: about **4,000** chests a year in 1790; about **40,000** by the late 1830s.",
       "kc": "KC-5.1.II.C",
       "template": {
-        "places": [
+        "beats": [
           {
-            "name": "Britain and British India",
-            "note": "Tea drinkers in Britain; the Company's opium from Bengal"
+            "label": "Britain",
+            "text": "Buys Chinese **tea**, and at first pays in **silver**."
           },
           {
-            "name": "China",
-            "note": "Opium banned; trade only through licensed merchants at Canton"
+            "label": "Bengal",
+            "text": "The Company sells **opium** at auction in **Calcutta**."
+          },
+          {
+            "label": "Canton",
+            "text": "Private merchants **smuggle** it into China, which has banned it."
+          },
+          {
+            "label": "So",
+            "key": true,
+            "text": "**Silver** now flows out of China to pay for opium."
           }
         ],
-        "flows": [
-          {
-            "label": "Silver at first, then opium, smuggled in",
-            "dir": "right"
-          },
-          {
-            "label": "Tea, and then silver to pay for the opium",
-            "dir": "left"
-          }
-        ]
+        "visual": {
+          "ai": true,
+          "url": "../assets/images/topics/6-5/calcutta-opium-auction-1830s.jpg",
+          "alt": "A historical reconstruction, AI-generated: in a high whitewashed hall with tall green-shuttered windows and dark ceiling beams, Indian merchants in white robes and turbans and men in dark coats and tall hats raise their hands to bid, rows of small plain dark wooden chests fill the floor, one chest open on round balls of opium wrapped in dried leaves, a British auctioneer lifts a gavel at a raised wooden rostrum beside two officials, and two clerks write in ledgers at a long table",
+          "position": "50% 40%"
+        }
       }
     },
     {
-      "kind": "story-steps",
+      "kind": "cine-chain",
       "eyebrow": "II · Tea, Silver and Opium · The First Opium War",
       "title": "China tries to stop the trade. Britain sends warships.",
       "footer": "A company controlled the opium, and a company's warship helped win the war.",
@@ -212,7 +217,18 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "key": true,
             "text": "China must sign a **treaty** on Britain's terms."
           }
-        ]
+        ],
+        "links": [
+          "then",
+          "then",
+          "so"
+        ],
+        "visual": {
+          "ai": true,
+          "url": "../assets/images/topics/6-5/humen-opium-destruction-1839.jpg",
+          "alt": "A historical reconstruction, AI-generated: on a grey summer day by the sea at Humen, Chinese laborers in pale and blue tunics and straw hats break open wooden chests, drop dark balls of opium into stone-lined pits of brown water, rake the sludge and tip baskets of white lime into it, while three Qing officials in dark blue robes with square badges and red-tasseled hats watch from a thatched shelter, with green hills and a stone fort across the water",
+          "position": "50% 50%"
+        }
       }
     },
     {
@@ -313,39 +329,47 @@ window.BEHISTORICAL_STUDENT_DECK = {
       }
     },
     {
-      "kind": "timeline",
+      "kind": "cine-lower",
       "eyebrow": "IV · A Port Built With British Money",
       "title": "Buenos Aires: a shallow river and British money.",
       "footer": "Big ships had anchored about **twelve miles** out. The tool here was **investment**, not warships.",
       "kc": "KC-5.2.I.E",
       "template": {
-        "range": [
-          1880,
-          1900
-        ],
-        "tick": 5,
-        "events": [
+        "beats": [
           {
-            "year": 1882,
             "label": "1882",
             "text": "Congress approves Madero's plan, drawn by a British engineer."
           },
           {
-            "year": 1887,
             "label": "1887",
             "text": "Work begins, paid for with money raised in London."
           },
           {
-            "year": 1890,
             "label": "1890",
             "text": "The boom collapses: Barings, the London bank, nearly fails."
           },
           {
-            "year": 1897,
             "label": "1897",
+            "key": true,
             "text": "The last dock opens."
           }
-        ]
+        ],
+        "visual": {
+          "ai": true,
+          "url": "../assets/images/topics/6-5/buenos-aires-lighters-1880.jpg",
+          "alt": "A historical reconstruction, AI-generated: in the shallow brown water of the river at Buenos Aires, men in work shirts and wide hats move sacks between small sailing boats and high-wheeled carts whose horses stand in the water, while larger sailing ships and steamships lie at anchor farther out and the domes and towers of the city line the shore",
+          "position": "50% 55%"
+        },
+        "inset": {
+          "visual": {
+            "url": "../assets/images/commons/puerto-madero-silos-1900-fec157.jpg",
+            "alt": "An old photograph of a long brick warehouse with arched openings along its front, iron cranes standing high along the building, a sign on its end wall reading DIQUE-1 SECCION-4, and a horse-drawn cart on the open ground in front",
+            "credit": "Dock 1 of the Madero port, Buenos Aires, photograph, about 1900 · Photographer unknown · Public domain",
+            "ratio": 1.712,
+            "position": "50% 50%"
+          },
+          "caption": "What the loans built: Dock 1, about 1900"
+        }
       }
     },
     {
@@ -371,51 +395,46 @@ window.BEHISTORICAL_STUDENT_DECK = {
       }
     },
     {
-      "kind": "split-matrix",
+      "kind": "cine-banner",
       "eyebrow": "V · Who Organized the Trade? · Cotton",
       "title": "Cotton: who held the steps that made the most money?",
       "footer": "Lending, shipping, spinning and weaving: the money steps were in **European hands**.",
       "kc": "KC-5.1.II.C",
       "template": {
-        "theme": "paper",
-        "columns": [
-          {
-            "name": "India"
-          },
-          {
-            "name": "Egypt"
-          }
-        ],
+        "left": {
+          "name": "India"
+        },
+        "right": {
+          "name": "Egypt"
+        },
         "rows": [
           {
             "label": "Before",
-            "cells": [
-              "The world's great maker of **cotton cloth**",
-              "Long-fibered cotton grown for export from the **1820s** (6.4)"
-            ]
+            "left": "The world's great maker of **cotton cloth**",
+            "right": "Long-fibered cotton grown for export from the **1820s** (6.4)"
           },
           {
             "label": "Sold",
-            "cells": [
-              "**Raw cotton** to Britain",
-              "Raw cotton: by far its **largest** export"
-            ]
+            "left": "**Raw cotton** to Britain",
+            "right": "Raw cotton: by far its **largest** export"
           },
           {
             "label": "Bought",
-            "cells": [
-              "British **machine-made cloth** (5.4)",
-              "**Loans** from European banks"
-            ]
+            "left": "British **machine-made cloth** (5.4)",
+            "right": "**Loans** from European banks"
           },
           {
             "label": "The money steps",
-            "cells": [
-              "Spun and woven in **British mills**",
-              "European **export houses** and **banks** in Alexandria"
-            ]
+            "left": "Spun and woven in **British mills**",
+            "right": "European **export houses** and **banks** in Alexandria"
           }
-        ]
+        ],
+        "visual": {
+          "ai": true,
+          "url": "../assets/images/topics/6-5/alexandria-cotton-export-house-1870s.jpg",
+          "alt": "A historical reconstruction, AI-generated: in an arched stone warehouse in Alexandria, porters in white robes and turbans carry and stack bales of cotton wrapped in sacking, a bale hangs from a large iron beam scale, and a clerk in a red fez and a light suit writes in a ledger at a tall wooden desk, while through a wide arch sailing ships and a steamship lie in a bright blue harbor",
+          "position": "50% 40%"
+        }
       }
     },
     {
@@ -450,7 +469,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       }
     },
     {
-      "kind": "cause-chain",
+      "kind": "cine-chain",
       "eyebrow": "V · Who Organized the Trade? · Palm Oil",
       "title": "Palm oil: a broker-king who sold direct.",
       "footer": "When trade did not deliver the terms British firms wanted, **force** followed.",
@@ -479,7 +498,13 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "then",
           "but",
           "so"
-        ]
+        ],
+        "visual": {
+          "ai": true,
+          "url": "../assets/images/topics/6-5/opobo-palm-oil-landing-1880s.jpg",
+          "alt": "A historical reconstruction, AI-generated: on a muddy river bank in the Niger Delta, men roll large wooden casks of palm oil down planks toward long dugout canoes with paddlers, African traders in patterned wrappers and hats watch from among mangrove roots, and an old ship with its masts gone and a roof built over its deck lies moored in the brown river",
+          "position": "50% 50%"
+        }
       }
     },
     {
@@ -517,7 +542,13 @@ window.BEHISTORICAL_STUDENT_DECK = {
               "Tea bought with silver; opium to sell",
               "Warships and unequal treaties",
               "Britain, then France too"
-            ]
+            ],
+            "visual": {
+              "ai": true,
+              "url": "../assets/images/topics/6-5/humen-opium-destruction-1839.jpg",
+              "alt": "A historical reconstruction, AI-generated: on a grey summer day by the sea at Humen, Chinese laborers in pale and blue tunics and straw hats break open wooden chests, drop dark balls of opium into stone-lined pits of brown water, rake the sludge and tip baskets of white lime into it, while three Qing officials in dark blue robes with square badges and red-tasseled hats watch from a thatched shelter, with green hills and a stone fort across the water",
+              "position": "50% 50%"
+            }
           },
           {
             "label": "Argentina",
@@ -525,7 +556,13 @@ window.BEHISTORICAL_STUDENT_DECK = {
               "Money to invest; food and raw goods to buy",
               "Loans and investment",
               "British banks and companies"
-            ]
+            ],
+            "visual": {
+              "ai": true,
+              "url": "../assets/images/topics/6-5/buenos-aires-lighters-1880.jpg",
+              "alt": "A historical reconstruction, AI-generated: in the shallow brown water of the river at Buenos Aires, men in work shirts and wide hats move sacks between small sailing boats and high-wheeled carts whose horses stand in the water, while larger sailing ships and steamships lie at anchor farther out and the domes and towers of the city line the shore",
+              "position": "50% 55%"
+            }
           },
           {
             "label": "Egypt",
@@ -533,7 +570,13 @@ window.BEHISTORICAL_STUDENT_DECK = {
               "Cotton for mills; money to lend",
               "Loans, debt control, then an army",
               "European creditors, then Britain"
-            ]
+            ],
+            "visual": {
+              "ai": true,
+              "url": "../assets/images/topics/6-5/alexandria-cotton-export-house-1870s.jpg",
+              "alt": "A historical reconstruction, AI-generated: in an arched stone warehouse in Alexandria, porters in white robes and turbans carry and stack bales of cotton wrapped in sacking, a bale hangs from a large iron beam scale, and a clerk in a red fez and a light suit writes in a ledger at a tall wooden desk, while through a wide arch sailing ships and a steamship lie in a bright blue harbor",
+              "position": "50% 40%"
+            }
           },
           {
             "label": "Palm oil",
@@ -541,7 +584,13 @@ window.BEHISTORICAL_STUDENT_DECK = {
               "Soap and machine grease for British factories",
               "Ships, credit and the British market; force against Jaja",
               "British firms"
-            ]
+            ],
+            "visual": {
+              "ai": true,
+              "url": "../assets/images/topics/6-5/opobo-palm-oil-landing-1880s.jpg",
+              "alt": "A historical reconstruction, AI-generated: on a muddy river bank in the Niger Delta, men roll large wooden casks of palm oil down planks toward long dugout canoes with paddlers, African traders in patterned wrappers and hats watch from among mangrove roots, and an old ship with its masts gone and a roof built over its deck lies moored in the brown river",
+              "position": "50% 50%"
+            }
           }
         ],
         "result": {

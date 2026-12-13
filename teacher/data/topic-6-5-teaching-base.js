@@ -390,17 +390,15 @@ window.BEHISTORICAL_TEACHING = {
       }
     },
     {
-      phase: 'opium', kind: 'exchange-flow', eyebrow: 'II · Tea, Silver and Opium',
+      phase: 'opium', kind: 'cine-lower', eyebrow: 'II · Tea, Silver and Opium',
       kc: 'KC-5.1.II.C', title: 'Britain needed something China would buy.',
       footer: 'Opium into China: about **4,000** chests a year in 1790; about **40,000** by the late 1830s.',
       template: {
-        places: [
-          { name: 'Britain and British India', note: 'Tea drinkers in Britain; the Company\'s opium from Bengal' },
-          { name: 'China', note: 'Opium banned; trade only through licensed merchants at Canton' }
-        ],
-        flows: [
-          { label: 'Silver at first, then opium, smuggled in', dir: 'right' },
-          { label: 'Tea, and then silver to pay for the opium', dir: 'left' }
+        beats: [
+          { label: 'Britain', text: 'Buys Chinese **tea**, and at first pays in **silver**.' },
+          { label: 'Bengal', text: 'The Company sells **opium** at auction in **Calcutta**.' },
+          { label: 'Canton', text: 'Private merchants **smuggle** it into China, which has banned it.' },
+          { label: 'So', key: true, text: '**Silver** now flows out of China to pay for opium.' }
         ]
       },
       notes: {
@@ -425,7 +423,7 @@ window.BEHISTORICAL_TEACHING = {
       }
     },
     {
-      phase: 'linwar', kind: 'story-steps', eyebrow: 'II · Tea, Silver and Opium · The First Opium War',
+      phase: 'linwar', kind: 'cine-chain', eyebrow: 'II · Tea, Silver and Opium · The First Opium War',
       kc: 'KC-5.2.I.E', title: 'China tries to stop the trade. Britain sends warships.',
       footer: 'A company controlled the opium, and a company\'s warship helped win the war.',
       template: {
@@ -434,7 +432,8 @@ window.BEHISTORICAL_TEACHING = {
           { label: 'Then', text: 'British merchants call for help; Britain sends **warships**.' },
           { label: '1839 to 1842', text: 'Steam warships, like the Company\'s iron **Nemesis**, beat China\'s **war junks** and forts.' },
           { label: '1842', key: true, text: 'China must sign a **treaty** on Britain\'s terms.' }
-        ]
+        ],
+        links: ['then', 'then', 'so']
       },
       notes: {
         minutes: 2,
@@ -552,16 +551,15 @@ window.BEHISTORICAL_TEACHING = {
       }
     },
     {
-      phase: 'buenosaires', kind: 'timeline', eyebrow: 'IV · A Port Built With British Money',
+      phase: 'buenosaires', kind: 'cine-lower', eyebrow: 'IV · A Port Built With British Money',
       kc: 'KC-5.2.I.E', title: 'Buenos Aires: a shallow river and British money.',
       footer: 'Big ships had anchored about **twelve miles** out. The tool here was **investment**, not warships.',
       template: {
-        range: [1880, 1900], tick: 5,
-        events: [
-          { year: 1882, label: '1882', text: 'Congress approves Madero\'s plan, drawn by a British engineer.' },
-          { year: 1887, label: '1887', text: 'Work begins, paid for with money raised in London.' },
-          { year: 1890, label: '1890', text: 'The boom collapses: Barings, the London bank, nearly fails.' },
-          { year: 1897, label: '1897', text: 'The last dock opens.' }
+        beats: [
+          { label: '1882', text: 'Congress approves Madero\'s plan, drawn by a British engineer.' },
+          { label: '1887', text: 'Work begins, paid for with money raised in London.' },
+          { label: '1890', text: 'The boom collapses: Barings, the London bank, nearly fails.' },
+          { label: '1897', key: true, text: 'The last dock opens.' }
         ]
       },
       notes: {
@@ -616,17 +614,16 @@ window.BEHISTORICAL_TEACHING = {
       }
     },
     {
-      phase: 'cotton', kind: 'split-matrix', eyebrow: 'V · Who Organized the Trade? · Cotton',
+      phase: 'cotton', kind: 'cine-banner', eyebrow: 'V · Who Organized the Trade? · Cotton',
       kc: 'KC-5.1.II.C', title: 'Cotton: who held the steps that made the most money?',
       footer: 'Lending, shipping, spinning and weaving: the money steps were in **European hands**.',
       template: {
-        theme: 'paper',
-        columns: [{ name: 'India' }, { name: 'Egypt' }],
+        left: { name: 'India' }, right: { name: 'Egypt' },
         rows: [
-          { label: 'Before', cells: ['The world\'s great maker of **cotton cloth**', 'Long-fibered cotton grown for export from the **1820s** (6.4)'] },
-          { label: 'Sold', cells: ['**Raw cotton** to Britain', 'Raw cotton: by far its **largest** export'] },
-          { label: 'Bought', cells: ['British **machine-made cloth** (5.4)', '**Loans** from European banks'] },
-          { label: 'The money steps', cells: ['Spun and woven in **British mills**', 'European **export houses** and **banks** in Alexandria'] }
+          { label: 'Before', left: 'The world\'s great maker of **cotton cloth**', right: 'Long-fibered cotton grown for export from the **1820s** (6.4)' },
+          { label: 'Sold', left: '**Raw cotton** to Britain', right: 'Raw cotton: by far its **largest** export' },
+          { label: 'Bought', left: 'British **machine-made cloth** (5.4)', right: '**Loans** from European banks' },
+          { label: 'The money steps', left: 'Spun and woven in **British mills**', right: 'European **export houses** and **banks** in Alexandria' }
         ]
       },
       notes: {
@@ -682,7 +679,7 @@ window.BEHISTORICAL_TEACHING = {
       }
     },
     {
-      phase: 'palmoil', kind: 'cause-chain', eyebrow: 'V · Who Organized the Trade? · Palm Oil',
+      phase: 'palmoil', kind: 'cine-chain', eyebrow: 'V · Who Organized the Trade? · Palm Oil',
       kc: 'KC-5.1.II.C', title: 'Palm oil: a broker-king who sold direct.',
       footer: 'When trade did not deliver the terms British firms wanted, **force** followed.',
       template: {
