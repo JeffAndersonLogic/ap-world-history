@@ -132,3 +132,6 @@ Page truth found 6 defects and 7 suggestions; history found 14 defects and 7 dou
 | H14 | Caisse described as the creditors themselves | Fixed: "a commission acting for" the creditors. |
 | H-doubts | Surplus thesis; "almost all its land"; India "by the 1800s"; "none back" | Adopted as narrowings (claim rows). Dock 1 date, the 1884/1887 port date, and the "about a tenth" figure: no change, the reviewer did not find them wrong. |
 
+### Pass 2 (2026-12-13): fresh pair on a new packet
+
+Both pass 2 reviewers stopped partway on a weekly usage limit (HTTP 429). They were resumed, not relaunched, so their earlier reading was kept.
