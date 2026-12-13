@@ -187,22 +187,22 @@ module.exports = {
       accent: 'oxide',
       name: 'A Rainless Coast and Volcanic Rock',
       navLabel: 'Guano and diamonds',
-      dates: '1840s to 1888 &nbsp;·&nbsp; The Chincha Islands and Kimberley',
-      thesis: `Some places sold what nature had piled up or buried long before anyone wanted it. Peru's rainless coast held centuries of dried seabird droppings, sold as fertilizer to the farms that fed industrial cities. South Africa's volcanic rock held diamonds, sold to the wealthy of Britain and the rest of Europe. In both, the environment decided where the treasure was, and someone else decided who dug it and who kept the money.`,
+      dates: '1840s to 1889 &nbsp;·&nbsp; The Chincha Islands and Kimberley',
+      thesis: `Some places sold what nature had piled up or buried long before anyone wanted it. Peru's rainless coast held centuries of dried seabird droppings, sold as fertilizer to the farms that fed industrial cities. South Africa's volcanic rock held diamonds, sold to the wealthy of Britain and the rest of Europe. In both, the environment decided where the treasure was, and buyers far away decided what it was worth.`,
       parts: [
         {
           heading: 'Peru: a coast where it almost never rains',
           blocks: [
             { p: `On Peru's coast it almost never rains. Millions of seabirds nested on offshore islands such as the <b>Chincha Islands</b>, and over centuries their droppings, <b>guano</b>, piled up and dried. Rain would have washed the nitrogen out; the climate kept it. Guano was a powerful <span class="kt">fertilizer</span>.` },
-            { p: `From the <span class="num">1840</span>s Peru dug guano and sold it to farmers in Britain and the United States, whose fields fed growing cities. That ties guano to the Key Concept's second kind of demand: food for the cities. Peru's government owned the guano and sold it through contracts with merchant houses, and historian Paul Gootenberg estimates it took about two-thirds of the profits. Farther south, the rainless Atacama coast also held guano and nitrates, and Chile took most of it from Peru and Bolivia in the War of the Pacific (<span class="num">1879</span> to <span class="num">1884</span>).` },
+            { p: `From the <span class="num">1840</span>s Peru dug guano and sold it to farmers in Britain and the United States, whose fields fed growing cities. That ties guano to the Key Concept's second kind of demand: food for the cities. Peru's government owned the guano and sold it through contracts with merchant houses, and historians estimate it kept well over half of the money from guano sales. Farther south, the rainless Atacama coast also held guano and nitrates (another fertilizer), and Chile took most of it from Peru and Bolivia in the War of the Pacific (<span class="num">1879</span> to <span class="num">1884</span>).` },
             { p: `American farmers wanted it badly enough that a president said so. In his message to Congress of <span class="num">2</span> December <span class="num">1850</span>, President Millard Fillmore said that "Peruvian guano has become so desirable an article to the agricultural interest of the United States that it is the duty of the Government to employ all the means properly in its power for the purpose of causing that article to be imported into the country at a reasonable price." The "agricultural interest" means farmers.` }
           ]
         },
         {
           heading: 'South Africa: diamonds in volcanic rock',
           blocks: [
-            { p: `At Kimberley the diamonds lay in pipes of old volcanic rock; geologists now call that rock kimberlite, after the town. After a diamond was found near the Orange River in <span class="num">1867</span>, miners rushed to Kimberley in <span class="num">1871</span> and dug an enormous open pit, the "Big Hole."` },
-            { p: `Mining companies bought up the small claims. From <span class="num">1885</span> they housed their African workers in closed, fenced and guarded compounds, to control the workers and to stop diamond theft. By <span class="num">1888</span> one company, Cecil Rhodes's De Beers, controlled the Kimberley mines. <b>Geology decided where the diamonds were. A company decided who dug them, how, and for how much.</b>` },
+            { p: `At Kimberley the diamonds lay in pipes of old volcanic rock, narrow columns that had risen from deep underground; geologists now call that rock kimberlite, after the town. After a diamond was found near the Orange River in <span class="num">1867</span>, miners rushed to Kimberley in <span class="num">1871</span> and dug an enormous open pit, the "Big Hole."` },
+            { p: `Mining companies bought up the small claims, and by <span class="num">1889</span> one company, Cecil Rhodes's De Beers, controlled all the Kimberley mines. <b>Geology decided where the diamonds were.</b> Who controlled mines like these, and who kept the money, is Topic 6.5's question.` },
             { note: {
               kind: 'misconception',
               label: 'Common mistake to avoid',
@@ -213,7 +213,7 @@ module.exports = {
       ],
       useThis: {
         tool: `Climate and geology chose the place. <em>Guano could pile up only where it almost never rains, and diamonds lay only where volcanic pipes had brought them up, so the environment decided where these export economies could exist at all.</em>`,
-        limit: `The environment did not decide who profited. In Peru the government took most of the profits; at Kimberley a company owned the mines and controlled its workers.`,
+        limit: `The environment did not decide who profited. That is Topic 6.5's question.`,
         comparison: `Against <em>Egyptian cotton</em> in Section 02: cotton could be planted again every year, but guano took centuries to pile up and could be dug out, which is why Section 06 asks what happened when a boom ended.`
       },
       terms: [

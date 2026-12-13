@@ -18,7 +18,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "Topic 5.1",
-            "text": "What raw material did Britain's first textile factories need most, and where did most of it come from?"
+            "text": "What raw material did Britain's first textile factories need most, and who grew it?"
           },
           {
             "label": "Unit 4",
@@ -267,9 +267,9 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "text": "From the **1840s**, farmers in Britain and the United States."
           },
           {
-            "label": "Profits",
+            "label": "The seller",
             "key": true,
-            "text": "Peru's government took about **two-thirds**."
+            "text": "Peru's **government** owned the guano and controlled its sale."
           }
         ],
         "links": [
@@ -303,7 +303,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "timeline",
       "eyebrow": "III · What the Land Held · Diamonds",
       "title": "South Africa: diamonds in volcanic rock.",
-      "footer": "The diamonds lay in old **volcanic rock**: geology decided where. A **company** decided how.",
+      "footer": "The diamonds lay in old **volcanic rock**: geology decided where they could be dug.",
       "kc": "KC-5.1.II.A",
       "template": {
         "range": [
@@ -323,14 +323,9 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "text": "Miners rush to **Kimberley** and dig the \"Big Hole.\""
           },
           {
-            "year": 1885,
-            "label": "1885",
-            "text": "Companies start housing African workers in fenced, guarded compounds."
-          },
-          {
-            "year": 1888,
-            "label": "1888",
-            "text": "Cecil Rhodes's **De Beers** controls the Kimberley mines."
+            "year": 1889,
+            "label": "1889",
+            "text": "One company, Cecil Rhodes's **De Beers**, controls all the Kimberley mines."
           }
         ]
       }

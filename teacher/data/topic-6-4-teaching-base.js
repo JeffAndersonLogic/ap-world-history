@@ -97,7 +97,7 @@ window.BEHISTORICAL_TEACHING = {
         'Congo: Leopold\'s state claims the rubber, 1891; forced quotas',
         'Guano: a rainless coast and seabirds; fertilizer, from the 1840s',
         'Model 2.B on Fillmore, 1850',
-        'Diamonds: volcanic rock; Kimberley 1871; De Beers by 1888'
+        'Diamonds: volcanic rock; Kimberley 1871; De Beers by 1889'
       ] },
       { label: 'IV', title: 'Food for the cities', kc: 'KC-5.1.II.A', points: [
         'The pampas: grass all year',
@@ -220,7 +220,7 @@ window.BEHISTORICAL_TEACHING = {
       template: {
         questions: [
           { label: 'Topic 6.3', text: 'Name one way people pushed back against an expanding empire, and one example.' },
-          { label: 'Topic 5.1', text: 'What raw material did Britain\'s first textile factories need most, and where did most of it come from?' },
+          { label: 'Topic 5.1', text: 'What raw material did Britain\'s first textile factories need most, and who grew it?' },
           { label: 'Unit 4', text: 'Name one good that flowed from the Americas to Europe between 1450 and 1750.' }
         ],
         turn: 'Even where people kept their land, the world economy reached them. Today: **what did the factories want from them?**'
@@ -230,7 +230,7 @@ window.BEHISTORICAL_TEACHING = {
         keys: [
           'Fast answers, no reteaching',
           '6.3: fight, build a state, believe, claim the right to rule',
-          '5.1: raw cotton, grown by enslaved people, at first mostly in the Caribbean and South America, and after the 1790s more and more in the United States South',
+          '5.1: raw cotton, grown by enslaved people on plantations in the Americas',
           'Unit 4: silver, sugar',
           'Bridge: 6.3\'s hand-off'
         ],
@@ -317,7 +317,7 @@ window.BEHISTORICAL_TEACHING = {
           'Circulate for students who build the four-column table the reading asks for: Export, What did the land give?, Who wanted it, and why?, What came back?',
           'Question 01 asks for two exports from different environments; question 02 is continuity and change; question 03 is Sourcing and Situation, on Fillmore\'s message. The answers reach Canvas through Gather All My Work.'
         ],
-        ask: 'What did the reading say the ships off Peru were loading, and why only there?',
+        ask: 'What did the reading say Peru dug and sold, and why could it pile up only on that coast?',
         listenFor: 'Guano, seabird droppings used as fertilizer; on that coast it almost never rains, so the droppings piled up and dried instead of washing away.'
       }
     },
@@ -417,7 +417,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         ask: 'Palm oil was old in West Africa. What was new after 1807?',
         listenFor: 'The buyer and the amount: British soap and candle makers and machine shops, and imports from under 200 tons a year to more than 30,000.',
-        avoid: 'Avoid calling palm oil a plantation crop in this period: most came from wild and semi-wild palms.'
+        avoid: 'Avoid calling palm oil a plantation crop in this period: most came from wild and village-tended (semi-wild) palms. It is still an industrial crop, as the Key Concept counts it and as Checkpoint 1 asks: people tended the groves and the oil went to factories.'
       }
     },
     {
@@ -467,7 +467,7 @@ window.BEHISTORICAL_TEACHING = {
           { label: 'Centuries', text: 'Their droppings, **guano**, pile up and dry.' },
           { label: 'Why it sold', text: 'Rich in **nitrogen**, a strong fertilizer.' },
           { label: 'Buyers', text: 'From the **1840s**, farmers in Britain and the United States.' },
-          { label: 'Profits', key: true, text: 'Peru\'s government took about **two-thirds**.' }
+          { label: 'The seller', key: true, text: 'Peru\'s **government** owned the guano and controlled its sale.' }
         ],
         links: ['so', 'and', 'so', 'and']
       },
@@ -478,14 +478,14 @@ window.BEHISTORICAL_TEACHING = {
           'Nitrogen: fertilizer',
           'Exports from the 1840s',
           'Farms that fed cities: the KC\'s food half',
-          'The state took about two-thirds (Gootenberg)',
+          'The state owned the guano and sold it',
           'Atacama: guano and nitrates; Chile took them in the War of the Pacific',
           'Chinese indentured workers: 6.6\'s'
         ],
         land: [
           'On Peru\'s coast it almost never rains, and millions of seabirds nested on offshore islands such as the Chincha Islands. Over centuries their droppings piled up and dried; rain would have washed the nitrogen out. Guano was a powerful fertilizer.',
           'From the 1840s Peru dug guano and sold it to farmers in Britain and the United States, whose worn-out fields fed growing cities. That ties guano to the KC\'s second kind of demand: food for cities.',
-          'Peru\'s government owned the guano and sold it through contracts with merchant houses; historians estimate the state took about two-thirds of the profits (Paul Gootenberg). Farther south, the rainless Atacama coast also held guano and nitrates, and Chile took most of it from Peru and Bolivia in the War of the Pacific (1879 to 1884).',
+          'Peru\'s government owned the guano and sold it through contracts with merchant houses; historians estimate the state kept well over half of the money: "approximately two-thirds of the profits" in Paul Gootenberg\'s book Imagining Development, and "60 percent of final sales" in his encyclopedia article "Guano Industry", from Shane Hunt\'s figures. Who kept the profits is 6.5\'s question; here the state is the seller Fillmore was writing to. Farther south, the rainless Atacama coast also held guano and nitrates, and Chile took most of it from Peru and Bolivia in the War of the Pacific (1879 to 1884).',
           'Much of the digging was done by Chinese indentured workers under harsh conditions; that is 6.6\'s story. Mention it only if asked.'
         ],
         ask: 'Why could guano pile up only on a coast like this one?',
@@ -529,14 +529,13 @@ window.BEHISTORICAL_TEACHING = {
     {
       phase: 'diamonds', kind: 'timeline', eyebrow: 'III · What the Land Held · Diamonds',
       kc: 'KC-5.1.II.A', title: 'South Africa: diamonds in volcanic rock.',
-      footer: 'The diamonds lay in old **volcanic rock**: geology decided where. A **company** decided how.',
+      footer: 'The diamonds lay in old **volcanic rock**: geology decided where they could be dug.',
       template: {
         range: [1865, 1890], tick: 5,
         events: [
           { year: 1867, label: '1867', text: 'A diamond is found near the Orange River.' },
           { year: 1871, label: '1871', text: 'Miners rush to **Kimberley** and dig the "Big Hole."' },
-          { year: 1885, label: '1885', text: 'Companies start housing African workers in fenced, guarded compounds.' },
-          { year: 1888, label: '1888', text: 'Cecil Rhodes\'s **De Beers** controls the Kimberley mines.' }
+          { year: 1889, label: '1889', text: 'One company, Cecil Rhodes\'s **De Beers**, controls all the Kimberley mines.' }
         ]
       },
       notes: {
@@ -546,17 +545,17 @@ window.BEHISTORICAL_TEACHING = {
           'Eureka diamond, 1867',
           'Kimberley rush, 1871',
           'Closed compounds from 1885',
-          'De Beers Consolidated, March 1888',
+          'De Beers Consolidated formed March 1888; all the mines by 1889',
           'Who wanted diamonds: buyers in Britain and Europe'
         ],
         land: [
           'Diamonds at Kimberley lay in pipes of old volcanic rock (the rock is now called kimberlite, after the town). After the "Eureka" diamond was found near the Orange River in 1867, miners rushed to the Kimberley digs in 1871 and dug an enormous open pit, the "Big Hole."',
-          'Mining companies bought up the small claims. From 1885 they housed their African workers in closed, fenced and guarded compounds, to control labor and stop theft. In March 1888 Cecil Rhodes\'s De Beers Consolidated Mines controlled the Kimberley mines.',
+          'Mining companies bought up the small claims. From 1885 they housed their African workers in closed, fenced and guarded compounds, to control labor and stop theft. In March 1888 Cecil Rhodes formed De Beers Consolidated Mines; a court stopped part of the merger, and after buying out Kimberley Central in 1889 it controlled all the Kimberley mines. The compounds and the company\'s control are told in the notes only: who controlled the trade is 6.5\'s question, and the workers\' story is 6.6\'s.',
           'Natural resource taken from the land, CED example ("diamonds from Africa"). The buyers were the wealthy of Britain and the rest of Europe, so this export answers the KC\'s demand differently: it was not a factory input or city food.',
-          'No slide pictures the compounds.'
+          'No slide pictures or names the compounds.'
         ],
-        ask: 'What did geology decide, and what did the company decide?',
-        listenFor: 'Geology decided where the diamonds were; the company decided who dug them, how and for how much.'
+        ask: 'What did geology decide, and who wanted the diamonds?',
+        listenFor: 'Geology decided where the diamonds were (pipes of volcanic rock); wealthy buyers in Britain and Europe wanted them for jewelry.'
       }
     },
     {
@@ -772,7 +771,7 @@ window.BEHISTORICAL_TEACHING = {
           'Modules 05, 06, 07 and 10 are required today, with the First & 10 (the build\'s call, story draft call 11). Each button opens the lesson page.',
           'The Skill Builder (Module 05) teaches 2.B on an everyday example, then asks students to source Mary Kingsley\'s Travels in West Africa (1897) on palm oil: who wrote it and when, her point of view, her purpose and readers, and what it can show and might leave out.',
           'Checkpoint 1 (Module 06), with no coach, asks for the two kinds of demand, one crop, one resource taken from the land, meat from the pampas, and what the profits bought. Give feedback in the room.',
-          'The Evidence Lab (Module 07) holds Fillmore\'s message, Kingsley on palm oil and wild rubber, the 1911 Britannica on Congo rubber, a modern photograph of a rubber plantation (captioned as modern) and the map. Students make a claim about how the environment shaped what places sold, then explain how a writer\'s point of view or purpose shapes a card.',
+          'The Evidence Lab (Module 07) holds Fillmore\'s message, Kingsley on palm oil and wild rubber, the 1911 Britannica on Congo rubber, and the reference map. Students make a claim about how the environment shaped what places sold, then explain how a writer\'s point of view or purpose shapes a card.',
           'Checkpoint 2 (Module 10) is the objective: two exports from different environments, the environmental factor and the demand for each, and one continuity and one change from Unit 4\'s pattern. Socrates is told the skill is Continuity and Change. The revised answer in the box is what goes to Canvas.',
           'Early finishers, optional: the Primary Source (Module 08), Fillmore\'s whole paragraph, or the BeInTheRoom, The Rubber Quota, where students decide what a Congo village should do when the state demands more rubber.'
         ],

@@ -90,7 +90,7 @@ window.BEHISTORICAL_LESSON = {
 
   map: {
     title: "Map: Raw Goods Out, Finished Goods Back, 1750 to 1900",
-    intro: "This map marks the six export economies this topic follows. Each shaded region is one of them, labeled with what it sold, and the key says what its land, water or climate gave. Three dots mark places named in the topic. The two numbered arrows show where some of the goods went.",
+    intro: "This map marks the six export economies this topic follows. Shaded regions mark five of them, labeled with what each sold (rubber is shaded twice, in the Amazon and the Congo basin), and a dot marks the sixth, the diamonds at Kimberley. The key says what each place's land, water or climate gave. Three dots mark places named in the topic. The two numbered arrows show where some of the goods went.",
     url: "../assets/images/instructional-maps/topic-6-4.svg",
     sourceUrl: "../assets/images/instructional-maps/topic-6-4.svg",
     caption: "BeHistorical reference map. Shaded regions mark the export economies named in this topic, not borders; dots mark places named in the topic. Places are approximate.",
@@ -107,7 +107,7 @@ window.BEHISTORICAL_LESSON = {
       { label: "West Africa (Niger Delta)", detail: "Palm oil: oil palms of the forest belt. Sold for soap, candles and machine grease, especially after 1807." },
       { label: "Amazon and Congo basin", detail: "Rubber: wild trees (Amazon) and wild vines (Congo). Wanted by factories, and for bicycle tires from 1888." },
       { label: "Peru and Chile", detail: "Guano: a rainless coast and millions of seabirds. Dug from the 1840s and sold as fertilizer to farms in Britain and the United States." },
-      { label: "Kimberley, South Africa", detail: "Diamonds: pipes of old volcanic rock. Diggers rushed there in 1871; De Beers controlled the mines by 1888." },
+      { label: "Kimberley, South Africa", detail: "Diamonds: pipes of old volcanic rock. Diggers rushed there in 1871." },
       { label: "Argentina and Uruguay", detail: "Meat: the pampas grasslands. Salted beef, then meat extract (1860s), then frozen meat on refrigerated ships (from 1877)." },
       { label: "Britain (where the arrows end)", detail: "Factories and growing cities that wanted the goods, and made the finished goods sent back. Buyers in the United States and Europe wanted them too." }
     ],
@@ -171,16 +171,16 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "**What the land gave:** on Peru's coast it almost never rains, so the droppings of millions of seabirds, called **guano**, piled up on offshore islands and dried. Guano is rich in nitrogen, a powerful **fertilizer**.",
           "**Who wanted it:** from the 1840s, farmers in Britain and the United States, whose worn-out fields fed growing cities. In 1850 President Millard Fillmore told Congress it was the government's duty to get guano \"at a reasonable price.\"",
-          "**Who sold it:** Peru's government owned the guano and controlled its sale. Farther south, the rainless Atacama coast also held guano and nitrates, and Chile took most of it from Peru and Bolivia in the War of the Pacific (1879 to 1884)."
+          "**Who sold it:** Peru's government owned the guano and controlled its sale. Farther south, the rainless Atacama coast also held guano and nitrates (another fertilizer), and Chile took most of it from Peru and Bolivia in the War of the Pacific (1879 to 1884)."
         ],
         image: { title: "", url: "", sourceUrl: "", caption: "BeHistorical topic artwork, not a historical picture." }
       },
       {
         title: "South Africa: Diamonds in Volcanic Rock",
         bullets: [
-          "**What the land gave:** diamonds, held in pipes of old volcanic rock.",
+          "**What the land gave:** diamonds, held in pipes of old volcanic rock, narrow columns that had risen from deep underground.",
           "**What happened:** after a diamond was found near the Orange River in 1867, miners rushed to **Kimberley** in 1871 and dug an enormous pit, the \"Big Hole.\"",
-          "**Who wanted them:** wealthy buyers in Britain and the rest of Europe, who wanted diamonds for jewelry. By 1888 one company, Cecil Rhodes's **De Beers**, controlled the Kimberley mines, and from 1885 the mining companies housed their African workers in fenced, guarded compounds."
+          "**Who wanted them:** wealthy buyers in Britain and the rest of Europe, who wanted diamonds for jewelry. By 1889 one company, Cecil Rhodes's **De Beers**, controlled all the Kimberley mines."
         ],
         image: { title: "", url: "", sourceUrl: "", caption: "BeHistorical topic artwork, not a historical picture." }
       },
