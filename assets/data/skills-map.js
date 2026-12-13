@@ -10319,7 +10319,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "01",
           "module": "Map & Geography Check",
           "label": "Module 01, Map & Geography Check",
-          "prompt": "Find one export that was grown, one that was taken from what was already in the land, and one that was food for cities. For each, what did the land give? Where did most of the goods go?",
+          "prompt": "Find one export that was grown, one that was taken from what was already in the land, and one that was food for cities. For each, what did the land give, and who wanted it?",
           "skill": "",
           "skills": [],
           "skillRaw": "",

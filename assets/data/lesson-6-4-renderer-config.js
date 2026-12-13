@@ -62,8 +62,8 @@
       "title": "Six export economies, 1750 to 1900",
       "url": "../assets/images/instructional-maps/topic-6-4.svg",
       "sourceUrl": "../assets/images/instructional-maps/topic-6-4.svg",
-      "caption": "BeHistorical reference map. Dots mark the six export economies in this topic and what each place's land gave. Places are approximate.",
-      "prompt": "Which of these exports were grown, which were taken from what was already there, and which were food for cities? What does the map not show about who wanted each export?"
+      "caption": "BeHistorical reference map. Shaded regions mark the six export economies in this topic, labeled with what each sold; the key says what each place's land gave. Places are approximate.",
+      "prompt": "Which of these exports were grown, which were taken from what was already there, and which were food for cities? The arrows show only two exports going to Britain: who else wanted these goods?"
     }
   ];
 })();

@@ -635,24 +635,6 @@ module.exports = [
     note: 'The map shows only the places this topic names. Arrows join two places; they are not routes. Regions are approximate.'
   },
   {
-    id: 'topic-6-4',
-    code: 'Topic 6.4',
-    title: 'Global Economic Development, c. 1850-1914',
-    subtitle: 'Topic 6.4 · Cash crops and extraction',
-    highlights: [
-      { zone: 'egypt', label: 'COTTON', tone: 'gold', legend: 'Egyptian cotton for European mills' },
-      { zone: 'centralAfrica', label: 'RUBBER', tone: 'sage', legend: 'Congo rubber under Leopold II' },
-      { zone: 'brazil', label: 'RUBBER & COFFEE', tone: 'bronze', legend: 'Amazon rubber and Brazilian coffee' },
-      { zone: 'westAfrica', label: 'PALM OIL', tone: 'sand', legend: 'West African palm oil and cocoa' },
-      { zone: 'seAsia', label: 'RUBBER & TIN', tone: 'plum', legend: 'Malayan rubber and tin' },
-      { zone: 'southAsia', label: 'TEA & JUTE', tone: 'slate', legend: 'Indian tea, jute, and opium' }
-    ],
-    flows: [
-      { from: 'centralAfrica', to: 'westernEurope', label: 'commodities to industrial Europe' },
-      { from: 'seAsia', to: 'britain', label: 'rubber and tin north', bow: 0.18 }
-    ]
-  },
-  {
     id: 'topic-6-5',
     code: 'Topic 6.5',
     title: 'Economic Imperialism, c. 1840-1914',
@@ -1271,6 +1253,43 @@ module.exports = [
       { kind: 'area', tone: 'slate', text: 'Build · Cherokee, 1827; believe · Ghost Dance, 1889 to 1890' }
     ],
     note: 'Dots mark places named in this topic. Shaded regions mark places, not borders, and are approximate.'
+  },
+  // Rebuilt in the 2026-12-13 build from the story: the six export economies
+  // the CED names for 6.4, each with what its land gave. The old spec's tea,
+  // jute, coffee, tin and Malayan rubber are not in the story and are gone.
+  {
+    id: 'topic-6-4',
+    code: 'Topic 6.4',
+    title: 'Raw Goods Out, Finished Goods Back, 1750 to 1900',
+    subtitle: 'Topic 6.4 \u00b7 Global Economic Development',
+    highlights: [
+      { zone: 'egypt', label: 'COTTON', tone: 'gold', legend: 'Egypt · cotton: Nile water and sun' },
+      { zone: 'westAfrica', label: 'PALM OIL', labelSide: 'below', tone: 'sand', legend: 'West Africa · palm oil: oil palms of the forest belt' },
+      { zone: 'centralAfrica', label: 'RUBBER', tone: 'sage', legend: 'Congo basin · rubber: wild vines' },
+      { zone: 'brazil', label: 'RUBBER', tone: 'bronze', legend: 'Amazon · rubber: wild trees in the rainforest' },
+      { zone: 'andes', label: 'GUANO', labelSide: 'left', tone: 'slate', legend: 'Peru and Chile · guano: a rainless coast and seabirds' },
+      { zone: 'southernCone', label: 'MEAT', labelSide: 'left', tone: 'plum', legend: 'Argentina and Uruguay · meat: grassland all year' }
+    ],
+    points: [
+      { at: [24.77, -28.74], label: 'Kimberley', note: 'Diamonds in volcanic rock, from 1871', side: 'right' },
+      { at: [-76.25, -13.65], label: 'Chincha Islands', note: 'Guano, from the 1840s', side: 'left' },
+      { at: [-58.31, -33.12], label: 'Fray Bentos', note: 'Meat extract, 1860s', side: 'right' }
+    ],
+    flows: [
+      { from: 'southernCone', to: 'britain', label: 'meat to Britain', bow: 0.2 },
+      { from: 'westAfrica', to: 'britain', label: 'palm oil to Britain', bow: 0.12 }
+    ],
+    legend: [
+      { kind: 'area', tone: 'gold', text: 'Egypt: cotton (Nile water and sun)' },
+      { kind: 'area', tone: 'sand', text: 'West Africa: palm oil (forest belt)' },
+      { kind: 'area', tone: 'sage', text: 'Congo basin: rubber (wild vines)' },
+      { kind: 'area', tone: 'bronze', text: 'Amazon: rubber (wild trees)' },
+      { kind: 'area', tone: 'slate', text: 'Peru and Chile: guano (rainless coast)' },
+      { kind: 'area', tone: 'plum', text: 'Argentina, Uruguay: meat (grassland)' },
+      { kind: 'flow', step: 1, text: 'Meat to industrial Britain' },
+      { kind: 'flow', step: 2, text: 'Palm oil to industrial Britain' }
+    ],
+    note: 'Raw goods went to industrial Britain and finished goods came back. Dots mark places named in this topic. Shaded regions mark places, not borders, and are approximate.'
   },
   // ── Unit 7 ──────────────────────────────────────────────────────────────────
   {

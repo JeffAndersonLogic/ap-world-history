@@ -276,8 +276,8 @@ const MODULE07_EVIDENCE = {
         caption: 'A modern photograph, not from the period. Rubber trees planted in rows on a plantation, each cut in a slanting line so the milky sap (latex) runs into a cup; the plastic rain guards are modern. Plantations like this grew from the seeds Henry Wickham carried from Brazil in 1876.',
         prompt: 'How are these trees different from the wild rubber of the Amazon and the Congo in the reading? Why could plantations in rows like these end a boom that depended on wild trees?' },
       localMap('topic-6-4.svg', 'Six export economies, 1750 to 1900',
-        'BeHistorical reference map. Dots mark the six export economies in this topic and what each place\'s land gave. Places are approximate.',
-        'Which of these exports were grown, which were taken from what was already there, and which were food for cities? What does the map not show about who wanted each export?')
+        'BeHistorical reference map. Shaded regions mark the six export economies in this topic, labeled with what each sold; the key says what each place\'s land gave. Places are approximate.',
+        'Which of these exports were grown, which were taken from what was already there, and which were food for cities? The arrows show only two exports going to Britain: who else wanted these goods?')
     ]
   },
   '6.5': {

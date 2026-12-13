@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="map-title map-desc">
-  <title id="map-title">Global Economic Development, c. 1850-1914</title>
-  <desc id="map-desc">Topic 6.4 instructional map for AP World History: Global Economic Development, c. 1850-1914. Topic 6.4 · Cash crops and extraction</desc>
+  <title id="map-title">Raw Goods Out, Finished Goods Back, 1750 to 1900</title>
+  <desc id="map-desc">Topic 6.4 instructional map for AP World History: Raw Goods Out, Finished Goods Back, 1750 to 1900. Topic 6.4 · Global Economic Development</desc>
   <defs>
     <linearGradient id="paper" x1="0" x2="1" y1="0" y2="1">
       <stop offset="0" stop-color="#FFFDF7"/><stop offset="1" stop-color="#F1E7D5"/>
@@ -68,52 +68,60 @@
 
   <g id="highlights">
     <ellipse cx="933.3" cy="355.6" rx="26.7" ry="27.8" fill="#C9A46A" fill-opacity="0.5" stroke="#6B3E1F" stroke-width="4"/>
+    <ellipse cx="782.2" cy="433.3" rx="66.7" ry="38.9" fill="#D2B48C" fill-opacity="0.5" stroke="#8E7A55" stroke-width="4"/>
     <ellipse cx="888.9" cy="500.0" rx="57.8" ry="44.4" fill="#B6C2A2" fill-opacity="0.5" stroke="#5E6B4C" stroke-width="4"/>
     <ellipse cx="568.9" cy="555.6" rx="62.2" ry="66.7" fill="#C08552" fill-opacity="0.5" stroke="#8C5A2B" stroke-width="4"/>
-    <ellipse cx="782.2" cy="433.3" rx="66.7" ry="38.9" fill="#D2B48C" fill-opacity="0.5" stroke="#8E7A55" stroke-width="4"/>
-    <ellipse cx="1266.7" cy="455.6" rx="57.8" ry="55.6" fill="#B49AA8" fill-opacity="0.5" stroke="#6B4A5A" stroke-width="4"/>
-    <ellipse cx="1146.7" cy="377.8" rx="53.3" ry="55.6" fill="#9FB0AE" fill-opacity="0.5" stroke="#4E6260" stroke-width="4"/>
+    <ellipse cx="480.0" cy="577.8" rx="26.7" ry="100.0" fill="#9FB0AE" fill-opacity="0.5" stroke="#4E6260" stroke-width="4"/>
+    <ellipse cx="515.6" cy="694.4" rx="35.6" ry="55.6" fill="#B49AA8" fill-opacity="0.5" stroke="#6B4A5A" stroke-width="4"/>
   </g>
   <g id="flows">
-    <path class="flow" d="M888.9,500.0 Q901.3,353.9 817.8,233.3" stroke-dasharray="18 13" marker-end="url(#arrow)"/>
-    <circle class="badge" cx="877.3" cy="360.3" r="17"/>
-    <text class="badgenum" x="877.3" y="367.3" text-anchor="middle">1</text>
-    <path class="flow" d="M1266.7,455.6 Q1074.9,242.2 791.1,200.0" stroke-dasharray="18 13" marker-end="url(#arrow)"/>
-    <circle class="badge" cx="1051.9" cy="285.0" r="17"/>
-    <text class="badgenum" x="1051.9" y="292.0" text-anchor="middle">2</text>
+    <path class="flow" d="M515.6,694.4 Q752.2,502.3 791.1,200.0" stroke-dasharray="18 13" marker-end="url(#arrow)"/>
+    <circle class="badge" cx="702.8" cy="474.8" r="17"/>
+    <text class="badgenum" x="702.8" y="481.8" text-anchor="middle">1</text>
+    <path class="flow" d="M782.2,433.3 Q814.7,317.7 791.1,200.0" stroke-dasharray="18 13" marker-end="url(#arrow)"/>
+    <circle class="badge" cx="800.7" cy="317.2" r="17"/>
+    <text class="badgenum" x="800.7" y="324.2" text-anchor="middle">2</text>
   </g>
   <g id="region-labels">
-    <text class="region halo" x="969.3" y="409.3" text-anchor="middle" fill="#1A1C1D"><tspan x="969.3" dy="0">COTTON</tspan></text>
+    <text class="region halo" x="933.3" y="409.3" text-anchor="middle" fill="#1A1C1D"><tspan x="933.3" dy="0">COTTON</tspan></text>
+    <text class="region halo" x="806.2" y="498.2" text-anchor="middle" fill="#1A1C1D"><tspan x="806.2" dy="0">PALM OIL</tspan></text>
     <text class="region halo" x="888.9" y="570.4" text-anchor="middle" fill="#1A1C1D"><tspan x="888.9" dy="0">RUBBER</tspan></text>
-    <text class="region halo" x="568.9" y="648.2" text-anchor="middle" fill="#1A1C1D"><tspan x="568.9" dy="0">RUBBER &amp; COFFEE</tspan></text>
-    <text class="region halo" x="782.2" y="498.2" text-anchor="middle" fill="#1A1C1D"><tspan x="782.2" dy="0">PALM OIL</tspan></text>
-    <text class="region halo" x="1266.7" y="537.1" text-anchor="middle" fill="#1A1C1D"><tspan x="1266.7" dy="0">RUBBER &amp; TIN</tspan></text>
-    <text class="region halo" x="1146.7" y="459.3" text-anchor="middle" fill="#1A1C1D"><tspan x="1146.7" dy="0">TEA &amp; JUTE</tspan></text>
+    <text class="region halo" x="520.9" y="636.2" text-anchor="middle" fill="#1A1C1D"><tspan x="520.9" dy="0">RUBBER</tspan></text>
+    <text class="region halo" x="435.3" y="536.8" text-anchor="end" fill="#1A1C1D"><tspan x="435.3" dy="0">GUANO</tspan></text>
+    <text class="region halo" x="462.0" y="701.4" text-anchor="end" fill="#1A1C1D"><tspan x="462.0" dy="0">MEAT</tspan></text>
   </g>
   <g id="places">
-    
+    <circle class="city" cx="910.1" cy="659.7" r="10"/>
+    <text class="place halo" x="930.1" y="655.7" text-anchor="start">Kimberley</text>
+    <text class="placenote halo" x="930.1" y="677.7" text-anchor="start">Diamonds in volcanic rock, from 1871</text>
+    <circle class="city" cx="461.1" cy="575.8" r="10"/>
+    <text class="place halo" x="441.1" y="571.8" text-anchor="end">Chincha Islands</text>
+    <text class="placenote halo" x="441.1" y="593.8" text-anchor="end">Guano, from the 1840s</text>
+    <circle class="city" cx="540.8" cy="684.0" r="10"/>
+    <text class="place halo" x="560.8" y="692.0" text-anchor="start">Fray Bentos</text>
+    <text class="placenote halo" x="560.8" y="714.0" text-anchor="start">Meat extract, 1860s</text>
   </g>
 
   <g id="titleband">
     <rect x="0" y="0" width="1600" height="118" fill="url(#paper)" opacity=".93"/>
     <rect x="0" y="118" width="1600" height="5" fill="#C9A46A"/>
-    <text class="title" x="46" y="62">Global Economic Development, c. 1850-1914</text>
-    <text class="subtitle" x="48" y="97">Topic 6.4 · Cash crops and extraction</text>
+    <text class="title" x="46" y="62">Raw Goods Out, Finished Goods Back, 1750 to 1900</text>
+    <text class="subtitle" x="48" y="97">Topic 6.4 · Global Economic Development</text>
   </g>
 
   <g id="legend" transform="translate(46,754)">
     <rect x="0" y="0" width="1030" height="178" rx="14" fill="url(#paper)" stroke="#3E4447" stroke-width="2" opacity=".97"/>
     <text class="small" x="18" y="28" font-weight="700">Map Key</text>
-      <rect x="18" y="38" width="40" height="23" rx="4" fill="#C9A46A" fill-opacity=".6" stroke="#6B3E1F" stroke-width="3"/><text class="small" x="74" y="56">Egyptian cotton for European mills</text>
-      <rect x="18" y="71" width="40" height="23" rx="4" fill="#B6C2A2" fill-opacity=".6" stroke="#5E6B4C" stroke-width="3"/><text class="small" x="74" y="89">Congo rubber under Leopold II</text>
-      <rect x="18" y="104" width="40" height="23" rx="4" fill="#C08552" fill-opacity=".6" stroke="#8C5A2B" stroke-width="3"/><text class="small" x="74" y="122">Amazon rubber and Brazilian coffee</text>
-      <rect x="18" y="137" width="40" height="23" rx="4" fill="#D2B48C" fill-opacity=".6" stroke="#8E7A55" stroke-width="3"/><text class="small" x="74" y="155">West African palm oil and cocoa</text>
-      <rect x="518" y="38" width="40" height="23" rx="4" fill="#B49AA8" fill-opacity=".6" stroke="#6B4A5A" stroke-width="3"/><text class="small" x="574" y="56">Malayan rubber and tin</text>
-      <rect x="518" y="71" width="40" height="23" rx="4" fill="#9FB0AE" fill-opacity=".6" stroke="#4E6260" stroke-width="3"/><text class="small" x="574" y="89">Indian tea, jute, and opium</text>
-      <circle class="badge" cx="533" cy="115" r="14"/><text class="badgenum" x="533" y="121" text-anchor="middle" font-size="16">1</text><line x1="551" x2="572" y1="115" y2="115" stroke="#8C5A2B" stroke-width="5" stroke-dasharray="9 7"/><path d="M572,109 L584,115 L572,121 Z" fill="#8C5A2B"/><text class="small" x="594" y="122">commodities to industrial Europe</text>
-      <circle class="badge" cx="533" cy="148" r="14"/><text class="badgenum" x="533" y="154" text-anchor="middle" font-size="16">2</text><line x1="551" x2="572" y1="148" y2="148" stroke="#8C5A2B" stroke-width="5" stroke-dasharray="9 7"/><path d="M572,142 L584,148 L572,154 Z" fill="#8C5A2B"/><text class="small" x="594" y="155">rubber and tin north</text>
+      <rect x="18" y="38" width="40" height="23" rx="4" fill="#C9A46A" fill-opacity=".6" stroke="#6B3E1F" stroke-width="3"/><text class="small" x="74" y="56">Egypt: cotton (Nile water and sun)</text>
+      <rect x="18" y="71" width="40" height="23" rx="4" fill="#D2B48C" fill-opacity=".6" stroke="#8E7A55" stroke-width="3"/><text class="small" x="74" y="89">West Africa: palm oil (forest belt)</text>
+      <rect x="18" y="104" width="40" height="23" rx="4" fill="#B6C2A2" fill-opacity=".6" stroke="#5E6B4C" stroke-width="3"/><text class="small" x="74" y="122">Congo basin: rubber (wild vines)</text>
+      <rect x="18" y="137" width="40" height="23" rx="4" fill="#C08552" fill-opacity=".6" stroke="#8C5A2B" stroke-width="3"/><text class="small" x="74" y="155">Amazon: rubber (wild trees)</text>
+      <rect x="518" y="38" width="40" height="23" rx="4" fill="#9FB0AE" fill-opacity=".6" stroke="#4E6260" stroke-width="3"/><text class="small" x="574" y="56">Peru and Chile: guano (rainless coast)</text>
+      <rect x="518" y="71" width="40" height="23" rx="4" fill="#B49AA8" fill-opacity=".6" stroke="#6B4A5A" stroke-width="3"/><text class="small" x="574" y="89">Argentina, Uruguay: meat (grassland)</text>
+      <circle class="badge" cx="533" cy="115" r="14"/><text class="badgenum" x="533" y="121" text-anchor="middle" font-size="16">1</text><line x1="551" x2="572" y1="115" y2="115" stroke="#8C5A2B" stroke-width="5" stroke-dasharray="9 7"/><path d="M572,109 L584,115 L572,121 Z" fill="#8C5A2B"/><text class="small" x="594" y="122">Meat to industrial Britain</text>
+      <circle class="badge" cx="533" cy="148" r="14"/><text class="badgenum" x="533" y="154" text-anchor="middle" font-size="16">2</text><line x1="551" x2="572" y1="148" y2="148" stroke="#8C5A2B" stroke-width="5" stroke-dasharray="9 7"/><path d="M572,142 L584,148 L572,154 Z" fill="#8C5A2B"/><text class="small" x="594" y="155">Palm oil to industrial Britain</text>
   </g>
 
   <rect x="0" y="948" width="1600" height="52" fill="url(#paper)" opacity=".93"/>
-  <text class="tiny" x="46" y="980">BeHistorical instructional map. Coastlines are simplified for classroom projection; regions and routes are drawn to the standard scholarly picture of this period.</text>
+  <text class="tiny" x="46" y="980">Raw goods went to industrial Britain and finished goods came back. Dots mark places named in this topic. Shaded regions mark places, not borders, and are approximate.</text>
 </svg>

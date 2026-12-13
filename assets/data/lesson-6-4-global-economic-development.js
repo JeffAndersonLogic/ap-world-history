@@ -90,17 +90,17 @@ window.BEHISTORICAL_LESSON = {
 
   map: {
     title: "Map: Raw Goods Out, Finished Goods Back, 1750 to 1900",
-    intro: "This map marks the six export economies this topic follows. Each dot is a place, and the key says what its land, water or climate gave. Arrows show where the goods went.",
+    intro: "This map marks the six export economies this topic follows. Each shaded region is one of them, labeled with what it sold, and the key says what its land, water or climate gave. Three dots mark places named in the topic. The two numbered arrows show where some of the goods went.",
     url: "../assets/images/instructional-maps/topic-6-4.svg",
     sourceUrl: "../assets/images/instructional-maps/topic-6-4.svg",
-    caption: "BeHistorical reference map. Dots mark the export economies named in this topic, not borders. Places are approximate.",
+    caption: "BeHistorical reference map. Shaded regions mark the export economies named in this topic, not borders; dots mark places named in the topic. Places are approximate.",
     notes: [
       "Find Egypt and the Nile. River water and sun grew cotton for British textile mills.",
-      "Find the Niger Delta in West Africa. Oil palms of the forest belt gave palm oil for soap, candles and machine grease.",
-      "Find the Amazon and the Congo basin. Wild rubber trees and vines grew in the rainforest.",
-      "Find the coast of Peru and Chile. A coast where it almost never rains kept seabird guano dry, and farmers overseas bought it as fertilizer.",
-      "Find Kimberley in South Africa and the pampas of Argentina and Uruguay. Volcanic rock held diamonds; grassland fed cattle all year.",
-      "Follow the arrows. Where did most of the goods go?"
+      "Find PALM OIL in West Africa. Oil palms of the forest belt gave palm oil for soap, candles and machine grease.",
+      "Find the two regions labeled RUBBER: the Amazon in South America and the Congo basin in Africa. Wild rubber trees and vines grew in the rainforest.",
+      "Find GUANO and the Chincha Islands on the coast of Peru. A coast where it almost never rains kept seabird guano dry, and farmers overseas bought it as fertilizer.",
+      "Find Kimberley in South Africa, then MEAT and Fray Bentos in Argentina and Uruguay. Volcanic rock held diamonds; the grassland of the pampas fed cattle all year.",
+      "Follow the two numbered arrows. Where did the meat and the palm oil go?"
     ],
     key: [
       { label: "Egypt", detail: "Cotton: Nile water, sun and summer canals. Grown for textile mills, from the 1820s; a boom in the American Civil War, 1861 to 1865." },
@@ -109,9 +109,9 @@ window.BEHISTORICAL_LESSON = {
       { label: "Peru and Chile", detail: "Guano: a rainless coast and millions of seabirds. Dug from the 1840s and sold as fertilizer to farms in Britain and the United States." },
       { label: "Kimberley, South Africa", detail: "Diamonds: pipes of old volcanic rock. Diggers rushed there in 1871; De Beers controlled the mines by 1888." },
       { label: "Argentina and Uruguay", detail: "Meat: the pampas grasslands. Salted beef, then meat extract (1860s), then frozen meat on refrigerated ships (from 1877)." },
-      { label: "Britain and the United States", detail: "Factories and growing cities that wanted the goods, and made the finished goods sent back." }
+      { label: "Britain (where the arrows end)", detail: "Factories and growing cities that wanted the goods, and made the finished goods sent back. Buyers in the United States and Europe wanted them too." }
     ],
-    prompt: "Find one export that was grown, one that was taken from what was already in the land, and one that was food for cities. For each, what did the land give? Where did most of the goods go?"
+    prompt: "Find one export that was grown, one that was taken from what was already in the land, and one that was food for cities. For each, what did the land give, and who wanted it?"
   },
 
   deepReading: {
