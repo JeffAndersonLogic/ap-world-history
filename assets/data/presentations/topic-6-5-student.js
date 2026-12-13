@@ -306,8 +306,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "continued": {
           "tag": "China kept",
           "items": [
-            "Its **emperor** and government",
-            "Almost all its **land**"
+            "Its emperor and government",
+            "Almost all its land"
           ]
         }
       }
@@ -328,17 +328,17 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "year": 1882,
             "label": "1882",
-            "text": "Congress approves **Madero**'s plan, drawn by a British engineer."
+            "text": "Congress approves Madero's plan, drawn by a British engineer."
           },
           {
             "year": 1887,
             "label": "1887",
-            "text": "Work begins, paid for with money raised in London through **Barings**."
+            "text": "Work begins, paid for with money raised in London."
           },
           {
             "year": 1890,
             "label": "1890",
-            "text": "The boom collapses: **Barings** nearly goes bankrupt."
+            "text": "The boom collapses: Barings, the London bank, nearly fails."
           },
           {
             "year": 1897,
@@ -464,29 +464,24 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "steps": [
           {
             "label": "The trade",
-            "text": "African **brokers** inland; European **ships**; sold in **Liverpool**."
+            "text": "African brokers inland; European ships; sold in Liverpool."
           },
           {
             "label": "1880s",
-            "text": "Palm oil **prices fall**."
+            "text": "Prices fall. British firms want to buy from the producers."
           },
           {
-            "label": "British firms",
-            "text": "Want to buy **straight from the producers**."
-          },
-          {
-            "label": "Jaja of Opobo",
-            "text": "Sells **direct** to British buyers and **taxes** British traders."
+            "label": "Jaja",
+            "text": "Sells direct to British buyers and taxes British traders."
           },
           {
             "label": "1887",
             "key": true,
-            "text": "Seized aboard a British ship and sent into **exile**."
+            "text": "Seized aboard a British ship and sent into exile."
           }
         ],
         "links": [
           "then",
-          "so",
           "but",
           "so"
         ]

@@ -528,7 +528,7 @@ window.BEHISTORICAL_TEACHING = {
         date: '1860',
         before: { tag: '1843', items: ['**Low tariffs**: five percent on goods the list did not name', '**Extraterritoriality**: British subjects tried in British courts', 'Britain gets any right China gives another power'] },
         after: { tag: '1856 to 1860', items: ['**Britain and France** fight China together', '**Eleven** more treaty ports', 'Foreign diplomats in **Beijing**; opium made **legal**'] },
-        continued: { tag: 'China kept', items: ['Its **emperor** and government', 'Almost all its **land**'] }
+        continued: { tag: 'China kept', items: ['Its emperor and government', 'Almost all its land'] }
       },
       notes: {
         minutes: 2,
@@ -558,9 +558,9 @@ window.BEHISTORICAL_TEACHING = {
       template: {
         range: [1880, 1900], tick: 5,
         events: [
-          { year: 1882, label: '1882', text: 'Congress approves **Madero**\'s plan, drawn by a British engineer.' },
-          { year: 1887, label: '1887', text: 'Work begins, paid for with money raised in London through **Barings**.' },
-          { year: 1890, label: '1890', text: 'The boom collapses: **Barings** nearly goes bankrupt.' },
+          { year: 1882, label: '1882', text: 'Congress approves Madero\'s plan, drawn by a British engineer.' },
+          { year: 1887, label: '1887', text: 'Work begins, paid for with money raised in London.' },
+          { year: 1890, label: '1890', text: 'The boom collapses: Barings, the London bank, nearly fails.' },
           { year: 1897, label: '1897', text: 'The last dock opens.' }
         ]
       },
@@ -687,13 +687,12 @@ window.BEHISTORICAL_TEACHING = {
       footer: 'When trade did not deliver the terms British firms wanted, **force** followed.',
       template: {
         steps: [
-          { label: 'The trade', text: 'African **brokers** inland; European **ships**; sold in **Liverpool**.' },
-          { label: '1880s', text: 'Palm oil **prices fall**.' },
-          { label: 'British firms', text: 'Want to buy **straight from the producers**.' },
-          { label: 'Jaja of Opobo', text: 'Sells **direct** to British buyers and **taxes** British traders.' },
-          { label: '1887', key: true, text: 'Seized aboard a British ship and sent into **exile**.' }
+          { label: 'The trade', text: 'African brokers inland; European ships; sold in Liverpool.' },
+          { label: '1880s', text: 'Prices fall. British firms want to buy from the producers.' },
+          { label: 'Jaja', text: 'Sells direct to British buyers and taxes British traders.' },
+          { label: '1887', key: true, text: 'Seized aboard a British ship and sent into exile.' }
         ],
-        links: ['then', 'so', 'but', 'so']
+        links: ['then', 'but', 'so']
       },
       notes: {
         minutes: 2,
