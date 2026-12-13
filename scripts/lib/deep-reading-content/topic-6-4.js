@@ -158,7 +158,7 @@ module.exports = {
           blocks: [
             { p: `<b>The Amazon.</b> Rubber trees grew wild, scattered among other trees across the rainforest. Tappers walked long trails from tree to tree to collect the sap. More rubber meant more trails and more days of walking.` },
             { p: `<b>The Congo basin.</b> Rubber came from wild vines in the forest. The Congo Free State was King Leopold II's own state, not yet a Belgian colony (that came in <span class="num">1908</span>). A secret decree of <span class="num">1891</span> claimed for the state the rubber and ivory of the "vacant lands." State agents and the companies working with them set quotas, and armed men in the villages beat people, took hostages and killed those who brought in too little.` },
-            { p: `The mechanism is in the plant. Collectors often cut the vines down to drain them, so the nearby supply ran out and they had to go farther each year. Mary Kingsley saw the same thing in West Africa: the collector "clears it off, and every year he has to go further and further afield for a load." A wild supply cannot be grown faster on demand. When a state wanted more rubber anyway, the only thing left to push harder was people.` },
+            { p: `The mechanism is in the plant. Collectors often cut the vines down to drain them, so the nearby supply ran out and they had to go farther each year. Mary Kingsley saw the same thing in West Africa: the collector "clears it off, and every year he has to go further and further afield for a load." A wild supply cannot be grown faster on demand. When a state wanted more rubber anyway, what it could push harder was people.` },
             { note: {
               kind: 'howknow',
               label: 'How we know: a reference book counted the growth',
@@ -254,7 +254,7 @@ module.exports = {
         }
       ],
       useThis: {
-        tool: `Old land, new technology, new market. <em>The grassland of the pampas had always fed cattle; refrigerated ships let its meat reach the growing cities of Britain, which turned Argentina and Uruguay into food suppliers for the industrial world.</em>`,
+        tool: `Old land, new technology, new market. <em>The grassland of the pampas had fed cattle for centuries; refrigerated ships let its meat reach the growing cities of Britain, which turned Argentina and Uruguay into food suppliers for the industrial world.</em>`,
         limit: `Technology alone did not do it. The cities had to want the meat, which is the Key Concept's food half, and Argentina and Uruguay were independent countries, not colonies.`,
         comparison: `Against <em>guano</em> in Section 04: both fed industrial cities, guano by fertilizing the farms and meat by going straight to the table.`
       },

@@ -2,7 +2,13 @@
 
 **Status: Delegated to the independent reviewer loop (Jeff's standing rule of 2026-10-12).**
 
-**Resume here (2026-12-13):** Phases 0 to 8 done; Phase 9 review pass 1 (19 findings) fixed and logged in the claim ledger, commit 357f0c1e. Next: review pass 2 on a fresh packet, then the topic audit record, the browser suite (it needs more than 10 minutes), and the Phase 10 report. Branch `claude/loving-gates-tbfw4c` in both repositories.
+**Corrected by the review loop (2026-12-13):** the three review passes changed some facts below,
+and the built surfaces carry the corrections; the claim ledger's "Review findings" is the record.
+Read this draft with them: palm oil imports rose from under 200 tons a year in the late 1790s (not
+"a few hundred"); De Beers controlled all the Kimberley mines by 1889 (formed 1888); the guano share
+is "well over half" (two measures, two figures); Chile took the Atacama guano and nitrates in the War
+of the Pacific (1879 to 1884); who controlled each trade, the brokers' power and the compounds are
+left to 6.5 and 6.6 as bridges.
 
 Drafted 2026-12-13 from the CED source file, for the build Jeff started with "Build 6.4 run it". The
 Phase 9 reviewers check this story against the CED source file and the scholarship; the record of what
