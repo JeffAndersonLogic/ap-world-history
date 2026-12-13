@@ -198,7 +198,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "split-matrix",
       "eyebrow": "III · What the Land Held · Rubber",
       "title": "Rubber: taken from trees and vines that grew wild.",
-      "footer": "You cannot plant more wild rubber on demand. In the Congo, the state **forced** villages to bring in more.",
+      "footer": "Wild rubber could not be planted on demand. The Congo state used **force**.",
       "kc": "KC-5.1.II.A",
       "template": {
         "theme": "paper",
@@ -221,15 +221,15 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "label": "Who wanted it",
             "cells": [
-              "Factories, after Goodyear's process (**1839**); bicycle **tires** from **1888**",
-              "The same factories, and soon car tires"
+              "Factories, after Goodyear (**1839**); bicycle **tires**, **1888**",
+              "The same factories, then car tires"
             ]
           },
           {
-            "label": "Who did the work",
+            "label": "The work",
             "cells": [
               "Tappers walked long trails from tree to tree",
-              "From **1891** King **Leopold II**'s state claimed the rubber and forced villages to bring it in"
+              "From **1891** **Leopold II**'s state forced villages to bring it in"
             ]
           },
           {
@@ -337,26 +337,26 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "footer": "Continuity and change **inside one export**.",
       "kc": "KC-5.1.II.A",
       "template": {
-        "date": "1860s",
+        "date": "1865",
         "before": {
           "tag": "At first",
           "items": [
-            "Cattle worth their **hides** and **salted beef**",
-            "Much of the beef shipped to feed **enslaved workers** in Brazil and Cuba"
+            "Cattle sold for **hides** and **salted beef**",
+            "Salted beef fed **enslaved** workers in Brazil and Cuba"
           ]
         },
         "after": {
           "tag": "From the 1860s",
           "items": [
-            "**Meat extract** boiled down at **Fray Bentos**, Uruguay, 1860s",
+            "**Meat extract** made at **Fray Bentos**, Uruguay",
             "**Frozen meat** on refrigerated ships, from **1877**",
-            "Frozen beef and mutton to **Britain's cities**, from the 1880s"
+            "Beef and mutton to **Britain's cities**, 1880s"
           ]
         },
         "continued": {
           "tag": "Continued",
           "items": [
-            "The pampas: flat grassland where cattle graze all year",
+            "The pampas: grass for cattle all year",
             "Exports to distant markets"
           ]
         }
