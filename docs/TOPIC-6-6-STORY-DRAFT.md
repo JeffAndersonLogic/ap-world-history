@@ -334,7 +334,7 @@ columns.
 
 | Who | From, to | Why they left | What pulled them | Who decided | Came home? |
 |---|---|---|---|---|---|
-| Irish families | Ireland to the United States | Famine and tiny farms | Canal, railway and city work | Chose, under pressure | Few |
+| Irish families | Ireland to the United States | Famine and tiny farms | Railway, dock and city work | Chose, under pressure | Few |
 | Italian workers | Italy to Argentina | Poor land, low wages | City jobs and the harvest | Chose | Many |
 | Japanese farmworkers | Japan to Hawaii | Prices and land taxes | Sugar plantations | Three-year contract | Many |
 | Indian workers | India to Mauritius and the Caribbean | Debt and poverty | Sugar estates after slavery | Five-year contract | Some |
