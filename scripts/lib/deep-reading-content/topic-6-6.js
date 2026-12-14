@@ -42,7 +42,7 @@ module.exports = {
 
   howTo: {
     heading: 'How to Use This',
-    intro: `Section 01 replaces push and pull with something you can build an argument out of, and the rest of the chapter runs cases through it. The checkpoints ask you to explain how and why, and the difference between describing a migration and explaining it is almost always the third and fourth requirements: the route and the legal status.`,
+    intro: `Section 01 replaces push and pull with something you can build an argument out of, and the rest of the chapter runs cases through it. The checkpoints ask you to explain how and why, and the difference between describing a migration and explaining it is usually the third and fourth requirements: the route and the legal status.`,
     steps: [
       `<b>01 The model:</b> four requirements, three great streams, and the steamship on both sides of the equation.`,
       `<b>02 Ireland:</b> why a plant disease that hit all of northern Europe killed a million people in one country.`,
@@ -116,7 +116,7 @@ module.exports = {
           heading: 'Why Ireland was exposed',
           blocks: [
             { p: `Three features of the Irish rural economy had converged by the <span class="num">1840</span>s. Land was owned in large estates, frequently by absentee proprietors, and let downward through middlemen into holdings that were subdivided again with each generation until a large share of the rural population held a plot of an acre or two. On that acre, only the potato yields enough calories to feed a family, so a cottier household ate potatoes and paid rent by laboring or by growing something else on ground it did not eat from. And the crop was a near-monoculture of a small number of varieties, which is exactly the condition under which a new pathogen moves without resistance.` },
-            { p: `So the exposure was structural. A Belgian or Scottish smallholder hit by the same blight had other crops, other land, or wage work; the Irish cottier had, by design of the tenure system, nothing else at all.` },
+            { p: `So the exposure was structural. The same blight brought hunger and deaths to Flanders and the Scottish Highlands too, but far fewer, because more families there had other crops, other land or wage work to fall back on; the Irish cottier, squeezed by the tenure system, often had almost nothing else.` },
             { p: `The blight arrived in <span class="num">1845</span> and returned catastrophically in <span class="num">1846</span> and after. Roughly a million people died over the following years, mostly of the fevers and dysentery that follow starvation rather than of hunger alone, and more than a million emigrated during the same period, chiefly to Britain, the United States and Canada, on ships whose mortality earned them the name coffin ships.` }
           ]
         },
@@ -141,7 +141,7 @@ module.exports = {
       },
       terms: [
         ['Phytophthora infestans', 'The potato blight that struck northern Europe from 1845 and produced catastrophe only where alternatives were absent.'],
-        ['Cottier', 'A holder of one or two subdivided acres, dependent on the potato because nothing else yields enough on that ground.'],
+        ['Cottier', 'A holder of one or two subdivided acres, dependent on the potato because no other crop fed as many people from that ground.'],
         ['Gregory clause', 'The rule denying relief to anyone holding more than a quarter-acre, converting starvation into permanent dispossession.'],
         ['Coffin ships', 'The emigrant vessels of the famine years, named for mortality on the crossing to Canada and the United States.'],
         ['Demographic system', 'Emigration that continued long after the crisis, sustained by chain migration and remittances, halving Ireland\'s population.']
