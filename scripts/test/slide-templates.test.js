@@ -155,6 +155,18 @@ for (const deck of DECKS) {
 const gallery = 'teacher/slide-templates.html';
 check('the catalog page loads the library and its examples', exists(gallery) && read(gallery).includes(LIB) && read(gallery).includes('slide-template-examples.js'));
 
+/* The action slide spaces its subtitle below the title (2026-12-14). The title
+   runs at line-height .98, so letter tails (Q, g, y) hang about 8px below its
+   box; with no margin on the subtitle they ran into it on every story deck
+   (6.5 and 6.6 each rewrote a title to dodge it). Every page that draws an
+   action slide must give its subtitle a top margin. */
+const ACTION_SUB = /\.action-slide \.sub\{margin:\s*([^;}\s]+)/;
+const spacesActionSub = src => !src.includes('.action-slide{') || (ACTION_SUB.test(src) && !/^0(px|rem)?$/.test(src.match(ACTION_SUB)[1]));
+console.log('\n  Action slide spacing\n');
+const actionPages = [...fs.readdirSync(path.join(ROOT, 'teacher')).filter(f => f.endsWith('.html')).map(f => `teacher/${f}`), 'scripts/lib/ap-guide-deck-shell.html'].filter(p => read(p).includes('.action-slide{'));
+const unspaced = actionPages.filter(p => !spacesActionSub(read(p)));
+check(`every action slide spaces its subtitle below the title (${actionPages.length} pages)`, actionPages.length > 0 && unspaced.length === 0, unspaced.join(', '));
+
 /* Negative controls: the same checks, fed a broken input, must fail. */
 console.log('\n  Negative controls\n');
 const sample = read('teacher/topic-2-3-os.html');
@@ -163,6 +175,8 @@ const shellSrc = read('unit-2/presentation-topic-2-3-student.html');
 const swapped = shellSrc.replace(/<script src="\.\.\/assets\/js\/behistorical-slide-templates\.js"><\/script>/, '') + '<script src="../assets/js/behistorical-slide-templates.js"></script>';
 check('control: a shell loading the library after the renderer is caught', loadsLibraryBefore(shellSrc, 'behistorical-student-presentation-v1.js') && !loadsLibraryBefore(swapped, 'behistorical-student-presentation-v1.js'));
 check('control: an old AI label is caught', !aiLabelled('<span>Illustration (AI-generated)</span>') && !aiLabelled(`<span>${LABEL}</span><span>AI GENERATED</span>`));
+const actionSample = read('teacher/topic-6-6-story-os.html');
+check('control: an action slide with no subtitle margin is caught', spacesActionSub(actionSample) && !spacesActionSub(actionSample.replace(ACTION_SUB, '.action-slide .sub{x:0')) && !spacesActionSub(actionSample.replace(ACTION_SUB, '.action-slide .sub{margin:0')));
 check('control: an unconverted size is caught', unconverted('.x{padding:12u}').length === 1);
 check('control: an invalid negative size is caught', badNegatives('.x{left:-calc(8*var(--u))}').length === 1 && badNegatives('.x{left:calc(-8*var(--u))}').length === 0);
 check('control: a leak is caught', leaks('<b>undefined</b>').length === 1);
