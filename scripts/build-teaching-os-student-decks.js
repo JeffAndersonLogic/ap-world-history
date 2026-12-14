@@ -319,6 +319,15 @@ const DECKS = [
     ],
     student: 'assets/data/presentations/topic-6-5-student.js',
     backUrl: 'lesson-6-5-economic-imperialism.html#lecture'
+  },
+  {
+    key: '6.6',
+    sources: [
+      'teacher/data/topic-6-6-teaching-base.js',
+      'teacher/data/topic-6-6-presentation-assets.js'
+    ],
+    student: 'assets/data/presentations/topic-6-6-student.js',
+    backUrl: 'lesson-6-6-causes-of-migration.html#lecture'
   }
 ];
 
@@ -531,7 +540,8 @@ function buildDeck(deck) {
     '6.2': topic31Slides,
     '6.3': topic31Slides,
     '6.4': topic31Slides,
-    '6.5': topic31Slides
+    '6.5': topic31Slides,
+    '6.6': topic31Slides
   };
   return {
     meta: {

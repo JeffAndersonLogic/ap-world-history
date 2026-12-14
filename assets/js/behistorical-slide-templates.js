@@ -1221,7 +1221,7 @@ function cineContext(s){
    who chose, bronze for a contract, plum for the enslaved, slate for the
    sentenced. */
 
-const MOVE_TONES={chose:'Chose to go',contract:'A contract',enslaved:'Enslaved',sentenced:'Sentenced'};
+const MOVE_TONES={chose:'Chose to go',contract:'A contract',enslaved:'Enslaved',sentenced:'Sentenced',mixed:'Chose and bound, together'};
 const moveTone=v=>Object.prototype.hasOwnProperty.call(MOVE_TONES,v)?v:'chose';
 
 /* Who went where, and how many: each flow is one row on the left (who, with
@@ -1268,7 +1268,7 @@ function pushPull(s){
   const chips=arr(W.chips).slice(0,3).map(c=>`<span>${esc(c)}</span>`).join('');
   const way=`<div class="bht-pp-way"><span class="lab">${esc(W.label||'The way')}</span><b>${rich(W.text)}</b><i class="ar"></i>${chips?`<div class="ch">${chips}</div>`:''}</div>`;
   const who=t.who?`<div class="bht-pp-who"><span>${esc(t.whoLabel||'Who decided')}</span><p>${rich(t.who)}</p></div>`:'';
-  const bg=t.visual&&t.visual.url?`${frame(t.visual,'bht-full',{tagPos:'br'})}<div class="bht-pp-veil"></div>`:'';
+  const bg=t.visual&&t.visual.url?`${frame(t.visual,'bht-full',{tagPos:'tr'})}<div class="bht-pp-veil"></div>`:'';
   return board('push-pull','dark',bg+pad(head(s)+grow(`<div class="bht-pp">${col('push',t.pushLabel||'Push',t.from,P)}${way}${col('pull',t.pullLabel||'Pull',t.to,L)}</div>`)+who+foot(s.footer),'tight'));
 }
 
@@ -2650,7 +2650,9 @@ a.bht-lp-mod:hover,a.bht-lp-mod:focus-visible{background:rgba(201,164,106,.16);o
 .bht-fr svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
 .bht-fr svg .rb{fill:none;stroke-opacity:.8}
 .bht-fr svg .rb.chose{stroke:#6fa8d6}.bht-fr svg .rb.contract{stroke:#c98a4b}.bht-fr svg .rb.enslaved{stroke:#a07ab5}.bht-fr svg .rb.sentenced{stroke:#8f9ba3}
+.bht-fr svg .rb.mixed{stroke:#e3d6b8}
 .bht-fr svg .nd.chose{fill:#6fa8d6}.bht-fr svg .nd.contract{fill:#c98a4b}.bht-fr svg .nd.enslaved{fill:#a07ab5}.bht-fr svg .nd.sentenced{fill:#8f9ba3}
+.bht-fr svg .nd.mixed{fill:#e3d6b8}
 .bht-fr svg .dn{fill:#fffdf7}
 .bht-fr-o,.bht-fr-d{position:absolute;height:60u;display:flex;flex-direction:column;justify-content:center;gap:2u;min-width:0}
 .bht-fr-o{left:0;width:250u;align-items:flex-end;text-align:right}
@@ -2662,6 +2664,7 @@ a.bht-lp-mod:hover,a.bht-lp-mod:focus-visible{background:rgba(201,164,106,.16);o
 .bht-fr-key span{display:flex;align-items:center;gap:8u;font:800 13u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--fg)}
 .bht-fr-key i{display:block;width:28u;height:9u;border-radius:5u}
 .bht-fr-key .chose i{background:#6fa8d6}.bht-fr-key .contract i{background:#c98a4b}.bht-fr-key .enslaved i{background:#a07ab5}.bht-fr-key .sentenced i{background:#8f9ba3}
+.bht-fr-key .mixed i{background:#e3d6b8}
 .bht-fr-key em{margin-left:auto;font:italic 14u/1.3 'Libre Baskerville',Georgia,serif;color:var(--soft)}
 .bht-flow-ribbons .bht-foot p{font-size:18u}
 
@@ -2755,6 +2758,7 @@ a.bht-lp-mod:hover,a.bht-lp-mod:focus-visible{background:rgba(201,164,106,.16);o
 .bht-db-row .c.st em.contract{background:#c98a4b;color:#140b03}
 .bht-db-row .c.st em.enslaved{background:#a07ab5;color:#120a17}
 .bht-db-row .c.st em.sentenced{background:#8f9ba3;color:#0c0f11}
+.bht-db-row .c.st em.mixed{background:#e3d6b8;color:#14110a}
 .bht-db-row .c.hm{justify-content:center;text-align:center;color:#f3c969}
 `.replace(/(-?)(\d+(?:\.\d+)?)u\b/g,'calc($1$2*var(--u))')
  /* The sign goes inside calc(): -7u used to become -calc(7*var(--u)), which
