@@ -1212,6 +1212,108 @@ function cineContext(s){
   return board('cine-context','dark',pad(head(s)+grow(`<div class="bht-cxt">${outer}${right}</div>`)+foot(s.footer),'tight'));
 }
 
+/* ── round 15: who moved, and why (Jeff, 2026-12-14) ─────────────────────
+   Five layouts made for Topic 6.6, the causes of migration, and built to
+   serve any topic about people or goods on the move: flows sized by how many
+   went, the push and pull on one journey, a round trip, the fine print of a
+   contract, and a station departure board for retelling who went where and
+   who decided. Migration tones are shared with the 6.6 map: blue for those
+   who chose, bronze for a contract, plum for the enslaved, slate for the
+   sentenced. */
+
+const MOVE_TONES={chose:'Chose to go',contract:'A contract',enslaved:'Enslaved',sentenced:'Sentenced'};
+const moveTone=v=>Object.prototype.hasOwnProperty.call(MOVE_TONES,v)?v:'chose';
+
+/* Who went where, and how many: each flow is one row on the left (who, with
+   a short note such as the dates and the number), drawn as a ribbon to its
+   destination on the right. Ribbon width follows `weight`; the thinnest are
+   drawn at a minimum width so they stay visible, which the scale note says.
+   Up to seven flows and five destinations. Order the flows so that ribbons
+   to the same place sit together, and few will cross. */
+function flowRibbons(s){
+  const t=s.template||{},F=arr(t.flows).slice(0,7),n=Math.max(1,F.length);
+  const W=1160,H=410,X0=266,X1=884;
+  const dest=[];F.forEach(f=>{const k=String(f.to||'');if(k&&dest.indexOf(k)<0)dest.push(k);});
+  const D=dest.slice(0,5),m=Math.max(1,D.length);
+  const notes=t.destinations||{};
+  const max=Math.max(1,...F.map(f=>num(f.weight,1)));
+  const yo=i=>Math.round(H*(i+.5)/n),yd=j=>Math.round(H*(j+.5)/m);
+  const wd=f=>Math.max(5,Math.round(30*num(f.weight,1)/max));
+  let paths='',left='',right='';
+  F.forEach((f,i)=>{
+    const j=Math.max(0,D.indexOf(String(f.to||''))),a=yo(i),b=yd(j),mid=Math.round((X0+X1)/2);
+    const tone=moveTone(f.tone);
+    paths+=`<path class="rb ${tone}" d="M${X0} ${a} C ${mid} ${a}, ${mid} ${b}, ${X1} ${b}" stroke-width="${wd(f)}"/><circle class="nd ${tone}" cx="${X0}" cy="${a}" r="6"/>`;
+    left+=`<div class="bht-fr-o" style="top:calc(${a-30}*var(--u))"><b>${esc(f.from)}</b>${f.note?`<span>${esc(f.note)}</span>`:''}</div>`;
+  });
+  D.forEach((d,j)=>{
+    const b=yd(j);
+    paths+=`<rect class="dn" x="${X1}" y="${b-22}" width="8" height="44" rx="3"/>`;
+    right+=`<div class="bht-fr-d" style="top:calc(${b-30}*var(--u))"><b>${esc(d)}</b>${notes[d]?`<span>${esc(notes[d])}</span>`:''}</div>`;
+  });
+  const used=[];F.forEach(f=>{const k=moveTone(f.tone);if(used.indexOf(k)<0)used.push(k);});
+  const legend=`<div class="bht-fr-key">${used.map(k=>`<span class="${k}"><i></i>${esc((t.tones||{})[k]||MOVE_TONES[k])}</span>`).join('')}<em>${esc(t.scaleNote||'Width shows how many went. The thinnest are drawn wider so they show.')}</em></div>`;
+  return board('flow-ribbons','dark',pad(head(s)+`<div class="bht-fr"><svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true">${paths}</svg>${left}${right}</div>`+legend+foot(s.footer),'tight'));
+}
+
+/* One journey, three forces: what pushed people out on the left, what pulled
+   them in on the right, and between them the way they went (the ship, the
+   railway, the contract) over a long arrow. A scene can sit behind the whole
+   slide, darkened, so the room sees the moment while it reads the forces.
+   Up to four pushes and four pulls; `who` names who decided to go. */
+function pushPull(s){
+  const t=s.template||{},P=arr(t.push).slice(0,4),L=arr(t.pull).slice(0,4),W=t.way||{};
+  const list=(x,c)=>x.map(i=>`<li class="${c}"><p>${rich(typeof i==='string'?i:i.text)}</p></li>`).join('');
+  const col=(c,lab,place,items)=>`<div class="bht-pp-col ${c}"><div class="bht-pp-hd"><span>${esc(lab)}</span>${place?`<b>${esc(place)}</b>`:''}</div><ul>${list(items,c)}</ul></div>`;
+  const chips=arr(W.chips).slice(0,3).map(c=>`<span>${esc(c)}</span>`).join('');
+  const way=`<div class="bht-pp-way"><span class="lab">${esc(W.label||'The way')}</span><b>${rich(W.text)}</b><i class="ar"></i>${chips?`<div class="ch">${chips}</div>`:''}</div>`;
+  const who=t.who?`<div class="bht-pp-who"><span>${esc(t.whoLabel||'Who decided')}</span><p>${rich(t.who)}</p></div>`:'';
+  const bg=t.visual&&t.visual.url?`${frame(t.visual,'bht-full',{tagPos:'br'})}<div class="bht-pp-veil"></div>`:'';
+  return board('push-pull','dark',bg+pad(head(s)+grow(`<div class="bht-pp">${col('push',t.pushLabel||'Push',t.from,P)}${way}${col('pull',t.pullLabel||'Pull',t.to,L)}</div>`)+who+foot(s.footer),'tight'));
+}
+
+/* A round trip: home on the left, the place of work on the right, the trip
+   out along the upper arc and the trip home along the lower one, each with
+   its own why and when. For migration that ran both ways, seasonal or
+   return. Chips underneath name other cases that ran the same way. */
+function roundTrip(s){
+  const t=s.template||{},A=t.home||{},B=t.away||{},O=t.out||{},R=t.back||{};
+  const node=(x,c)=>`<div class="bht-rtp-node ${c}"><span>${esc(x.tag||(c==='a'?'Home':'Work'))}</span><b>${esc(x.name)}</b>${x.note?`<p>${rich(x.note)}</p>`:''}</div>`;
+  const leg=(x,c,def)=>`<div class="bht-rtp-leg ${c}"><span>${esc(x.label||def)}</span><p>${rich(x.text)}</p></div>`;
+  const svg=`<svg viewBox="0 0 1160 330" preserveAspectRatio="none" aria-hidden="true"><defs><marker id="bht-rtp-ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#c9a46a"/></marker></defs><path class="o" d="M232 140 C 450 8, 710 8, 928 140" marker-end="url(#bht-rtp-ah)"/><path class="r" d="M928 190 C 710 322, 450 322, 232 190" marker-end="url(#bht-rtp-ah)"/></svg>`;
+  const chips=arr(t.chips).slice(0,4);
+  const also=chips.length?`<div class="bht-rtp-also"><span>${esc(t.chipsLabel||'Also both ways')}</span>${chips.map(c=>`<b>${rich(c)}</b>`).join('')}</div>`:'';
+  return board('round-trip','dark',pad(head(s)+grow(`<div class="bht-rtp">${svg}${node(A,'a')}${node(B,'b')}${leg(O,'o','Out')}${leg(R,'r','Home')}</div>`)+also+foot(s.footer),'tight'));
+}
+
+/* The fine print: a document's own clauses on paper at the left, each read
+   in the margin beside it, and, last, what the document leaves out, set as
+   an empty dashed clause with its note. `quoted: true` says the clauses are
+   word for word (an ellipsis marks a cut); otherwise the label says they are
+   summarized, so a paraphrase never passes for the source. Up to five
+   clauses. */
+function finePrint(s){
+  const t=s.template||{},C=arr(t.clauses).slice(0,5),M=t.missing;
+  const how=t.quoted?'Quoted word for word':'Summarized, not quoted';
+  let rows=`<div class="bht-fp-row hd"><div class="doc"><b>${esc(t.docTitle||'The document')}</b><span>${esc(how)}</span></div><i></i><div class="nt hd">${esc(t.notesLabel||'Read it')}</div></div>`;
+  C.forEach(c=>{rows+=`<div class="bht-fp-row${c.key?' key':''}"><div class="doc"><em>${esc(c.n)}</em><p>${rich(c.text)}</p></div><i></i><div class="nt"><p>${rich(c.note)}</p></div></div>`;});
+  if(M)rows+=`<div class="bht-fp-row miss"><div class="doc"><em>?</em><p>${rich(M.text||'Nothing here.')}</p></div><i></i><div class="nt"><span>${esc(M.label||'What it leaves out')}</span><p>${rich(M.note)}</p></div></div>`;
+  if(t.source)rows+=`<div class="bht-fp-row src"><div class="doc"><p>${esc(t.source)}</p></div><i></i><div></div></div>`;
+  return board('fine-print','dark',pad(head(s)+grow(`<div class="bht-fp">${rows}</div>`)+foot(s.footer),'tight'));
+}
+
+/* A station departure board for retelling a topic: one row per group of
+   travelers, with where they went, the push, the pull, a status that says
+   who decided (chose, contract, sentenced, enslaved) and whether many came
+   home. Built for the retelling slide; up to six rows. */
+function departureBoard(s){
+  const t=s.template||{},R=arr(t.rows).slice(0,6),H=t.headers||{};
+  const hd=['who','route','push','pull','status','home'].map(k=>`<div class="h">${esc(H[k]||{who:'Who',route:'From → To',push:'Push',pull:'Pull',status:'Who decided',home:'Came home?'}[k])}</div>`).join('');
+  const rows=R.map(r=>{const tone=moveTone(r.status);return `<div class="bht-db-row"><div class="c who">${esc(r.who)}</div><div class="c rt"><span>${esc(r.from)} <i>→</i> ${esc(r.to)}</span></div><div class="c">${rich(r.push)}</div><div class="c">${rich(r.pull)}</div><div class="c st"><em class="${tone}">${esc(r.statusText||MOVE_TONES[tone])}</em></div><div class="c hm">${esc(r.home)}</div></div>`;}).join('');
+  const clock=t.board?`<div class="bht-db-top"><span>${esc(t.board)}</span><i></i></div>`:'';
+  return board('departure-board','dark',pad(head(s)+grow(`<div class="bht-db">${clock}<div class="bht-db-row hd">${hd}</div>${rows}</div>`)+foot(s.footer),'tight'));
+}
+
 const KINDS={
   'focus-lens':focusLens,'causal-fork':causalFork,'convergence':convergence,
   'perspective-bands':perspectiveBands,'scale-ladder':scaleLadder,
@@ -1258,7 +1360,10 @@ const KINDS={
   /* round 14 */
   'cine-lower':cineLower,'cine-handover':cineHandover,'cine-mirror':cineMirror,'cine-trio':cineTrio,
   'cine-chain':cineChain,'cine-matrix':cineMatrix,'cine-quote':cineQuote,'cine-banner':cineBanner,
-  'cine-mosaic':cineMosaic,'cine-context':cineContext
+  'cine-mosaic':cineMosaic,'cine-context':cineContext,
+  /* round 15 */
+  'flow-ribbons':flowRibbons,'push-pull':pushPull,'round-trip':roundTrip,
+  'fine-print':finePrint,'departure-board':departureBoard
 };
 
 /* ── the Key Concept band ─────────────────────────────────────────────── */
@@ -2538,6 +2643,119 @@ a.bht-lp-mod:hover,a.bht-lp-mod:focus-visible{background:rgba(201,164,106,.16);o
 .bht-cxt-link .card.key{background:#c9a46a;border-left-color:#fffdf7}
 .bht-cxt-link .card.key span,.bht-cxt-link .card.key p,.bht-cxt-link .card.key b{color:#101213}
 .bht-cxt-link .dn{align-self:center;width:0;height:0;border-left:12u solid transparent;border-right:12u solid transparent;border-top:16u solid var(--acc)}
+
+/* round 15: who moved, and why */
+.bht-flow-ribbons .bht-h,.bht-push-pull .bht-h,.bht-round-trip .bht-h,.bht-fine-print .bht-h,.bht-departure-board .bht-h{font-size:34u;max-width:none}
+.bht-fr{position:relative;flex:none;height:410u}
+.bht-fr svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.bht-fr svg .rb{fill:none;stroke-opacity:.8}
+.bht-fr svg .rb.chose{stroke:#6fa8d6}.bht-fr svg .rb.contract{stroke:#c98a4b}.bht-fr svg .rb.enslaved{stroke:#a07ab5}.bht-fr svg .rb.sentenced{stroke:#8f9ba3}
+.bht-fr svg .nd.chose{fill:#6fa8d6}.bht-fr svg .nd.contract{fill:#c98a4b}.bht-fr svg .nd.enslaved{fill:#a07ab5}.bht-fr svg .nd.sentenced{fill:#8f9ba3}
+.bht-fr svg .dn{fill:#fffdf7}
+.bht-fr-o,.bht-fr-d{position:absolute;height:60u;display:flex;flex-direction:column;justify-content:center;gap:2u;min-width:0}
+.bht-fr-o{left:0;width:250u;align-items:flex-end;text-align:right}
+.bht-fr-d{left:904u;width:256u;align-items:flex-start}
+.bht-fr-o b,.bht-fr-d b{font:800 19u/1.15 'Cinzel',Georgia,serif;color:var(--head)}
+.bht-fr-d b{font-size:22u}
+.bht-fr-o span,.bht-fr-d span{font:600 13u/1.3 'Montserrat',Helvetica,sans-serif;color:#d2c6b2}
+.bht-fr-key{flex:none;display:flex;align-items:center;flex-wrap:wrap;gap:8u 22u}
+.bht-fr-key span{display:flex;align-items:center;gap:8u;font:800 13u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--fg)}
+.bht-fr-key i{display:block;width:28u;height:9u;border-radius:5u}
+.bht-fr-key .chose i{background:#6fa8d6}.bht-fr-key .contract i{background:#c98a4b}.bht-fr-key .enslaved i{background:#a07ab5}.bht-fr-key .sentenced i{background:#8f9ba3}
+.bht-fr-key em{margin-left:auto;font:italic 14u/1.3 'Libre Baskerville',Georgia,serif;color:var(--soft)}
+.bht-flow-ribbons .bht-foot p{font-size:18u}
+
+.bht-pp-veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,11,12,.9),rgba(10,11,12,.8) 45%,rgba(10,11,12,.9))}
+.bht-pp{display:grid;grid-template-columns:minmax(0,1fr) 290u minmax(0,1fr);gap:20u;align-items:center}
+.bht-pp-col{background:rgba(26,29,31,.94);border-radius:10u;padding:16u 20u 18u;border-top:5u solid #b5673a;min-width:0}
+.bht-pp-col.pull{border-top-color:#6fa8d6}
+.bht-pp-hd{display:flex;flex-direction:column;gap:2u;margin-bottom:10u}
+.bht-pp-hd span{font:800 13u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#e0915f}
+.bht-pp-col.pull .bht-pp-hd span{color:#8fc0e6}
+.bht-pp-hd b{font:800 25u/1.15 'Cinzel',Georgia,serif;color:var(--head)}
+.bht-pp-col ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:9u}
+.bht-pp-col li{position:relative;padding-left:20u}
+.bht-pp-col li::before{content:'';position:absolute;left:0;top:.5em;width:9u;height:9u;border-radius:2u;background:#b5673a}
+.bht-pp-col li.pull::before{background:#6fa8d6}
+.bht-pp-col li p{font-size:18u;line-height:1.35;color:var(--fg)}
+.bht-pp-way{display:flex;flex-direction:column;align-items:center;text-align:center;gap:6u;min-width:0}
+.bht-pp-way .lab{font:800 13u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+.bht-pp-way>b{font:800 22u/1.25 'Cinzel',Georgia,serif;color:#fffdf7}
+.bht-pp-way .ar{position:relative;display:block;align-self:stretch;height:4u;margin:8u 16u 8u 0;background:linear-gradient(90deg,#b5673a,#c9a46a 50%,#6fa8d6)}
+.bht-pp-way .ar::after{content:'';position:absolute;right:-16u;top:-8u;border-top:10u solid transparent;border-bottom:10u solid transparent;border-left:16u solid #6fa8d6}
+.bht-pp-way .ch{display:flex;flex-wrap:wrap;justify-content:center;gap:6u}
+.bht-pp-way .ch span{font:700 12u/1.25 'Montserrat',Helvetica,sans-serif;color:#f5f0e7;background:#2a2e30;border:1u solid #4a4f50;border-radius:999u;padding:4u 10u}
+.bht-pp-who{flex:none;display:flex;align-items:center;gap:18u;background:#c9a46a;border-radius:10u;padding:11u 20u}
+.bht-pp-who span{flex:none;font:800 13u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#101213}
+.bht-pp-who p{font:700 19u/1.3 'Libre Baskerville',Georgia,serif;color:#101213}
+.bht-pp-who p b{color:#101213}
+
+.bht-rtp{position:relative;flex:none;height:360u}
+.bht-rtp svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.bht-rtp svg path.o,.bht-rtp svg path.r{fill:none;stroke:#c9a46a;stroke-width:4}
+.bht-rtp svg path.r{stroke-dasharray:14 9}
+.bht-rtp-node{position:absolute;top:105u;width:226u;height:150u;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:4u;background:#1a1d1f;border:2u solid #c9a46a;border-radius:14u;padding:12u 14u}
+.bht-rtp-node.a{left:0}.bht-rtp-node.b{right:0}
+.bht-rtp-node span{font:800 12u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+.bht-rtp-node b{font:800 24u/1.15 'Cinzel',Georgia,serif;color:var(--head)}
+.bht-rtp-node p{font-size:14u;line-height:1.35;color:#d2c6b2}
+.bht-rtp-leg{position:absolute;left:390u;width:380u;display:flex;flex-direction:column;align-items:center;text-align:center;gap:4u}
+.bht-rtp-leg.o{top:84u}.bht-rtp-leg.r{top:188u}
+.bht-rtp-leg span{font:800 13u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#f1ce8f}
+.bht-rtp-leg p{font-size:17u;line-height:1.35;color:var(--fg)}
+.bht-rtp-also{flex:none;display:flex;align-items:center;flex-wrap:wrap;gap:8u 10u}
+.bht-rtp-also span{font:800 13u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--acc);margin-right:6u}
+.bht-rtp-also>b{font:600 15u/1.3 'Libre Baskerville',Georgia,serif;color:var(--fg);background:#1a1d1f;border:1u solid #4a4f50;border-radius:999u;padding:5u 14u}
+.bht-rtp-also>b b{color:var(--acc)}
+
+.bht-fp{display:flex;flex-direction:column}
+.bht-fp-row{display:grid;grid-template-columns:600u 48u minmax(0,1fr);align-items:stretch}
+.bht-fp-row .doc{display:grid;grid-template-columns:34u minmax(0,1fr);gap:10u;align-items:baseline;background:#efe6d2;padding:7u 20u;min-width:0}
+.bht-fp-row .doc em{font:800 15u/1.3 'Montserrat',Helvetica,sans-serif;font-style:normal;color:#6b3e1f}
+.bht-fp-row .doc p{font-size:16.5u;line-height:1.4;color:#1f1a14}
+.bht-fp-row .doc b{color:#6b3e1f}
+.bht-fp-row.hd .doc{display:flex;justify-content:space-between;align-items:baseline;gap:14u;border-radius:8u 8u 0 0;padding:13u 20u 8u;border-bottom:1u solid #cdbf9f}
+.bht-fp-row.hd .doc b{font:800 14u/1.25 'Montserrat',Helvetica,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#1f1a14}
+.bht-fp-row.hd .doc span{flex:none;font:800 11u/1.25 'Montserrat',Helvetica,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#6b3e1f}
+.bht-fp-row>i{position:relative;display:block}
+.bht-fp-row>i::before{content:'';position:absolute;left:6u;right:8u;top:50%;height:2u;background:#c9a46a}
+.bht-fp-row>i::after{content:'';position:absolute;right:4u;top:calc(50% - 4u);width:10u;height:10u;border-radius:50%;background:#c9a46a}
+.bht-fp-row.hd>i::before,.bht-fp-row.hd>i::after,.bht-fp-row.src>i::before,.bht-fp-row.src>i::after{display:none}
+.bht-fp-row .nt{align-self:center;border-left:3u solid #8c5a2b;padding:6u 0 6u 14u;min-width:0}
+.bht-fp-row .nt p{font-size:17u;line-height:1.35;color:var(--fg)}
+.bht-fp-row .nt.hd{align-self:end;border-left:0;padding:0 0 6u;font:800 13u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--acc)}
+.bht-fp-row.key .doc{background:#f3dfae}
+.bht-fp-row.key .nt{border-left-color:#f1ce8f}
+.bht-fp-row.miss .doc{padding-top:9u;padding-bottom:11u}
+.bht-fp-row.miss .doc p{border:2u dashed #8c5a2b;border-radius:4u;padding:5u 10u;font-style:italic;color:#6b3e1f}
+.bht-fp-row.miss .nt{background:#c9a46a;border-left:0;border-radius:8u;padding:9u 14u}
+.bht-fp-row.miss .nt span{display:block;font:800 12u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#101213;margin-bottom:3u}
+.bht-fp-row.miss .nt p{font-weight:700;color:#101213}
+.bht-fp-row.miss .nt p b{color:#101213}
+.bht-fp-row.src .doc{display:block;border-radius:0 0 8u 8u;padding:6u 20u 11u;border-top:1u solid #cdbf9f}
+.bht-fp-row.src .doc p{font:600 11u/1.35 'Montserrat',Helvetica,sans-serif;color:#5a5049}
+.bht-fp-row:not(.src):nth-last-child(1) .doc{border-radius:0 0 8u 8u}
+
+.bht-db{background:#0b0c0d;border:2u solid #2b2e30;border-radius:12u;padding:12u 14u 14u;box-shadow:inset 0 0 40u rgba(0,0,0,.6)}
+.bht-db-top{display:flex;align-items:center;gap:14u;margin-bottom:4u}
+.bht-db-top span{font:800 14u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#f3c969}
+.bht-db-top i{flex:1 1 auto;height:2u;background:repeating-linear-gradient(90deg,rgba(243,201,105,.55) 0 6u,transparent 6u 12u)}
+.bht-db-row{display:grid;grid-template-columns:150u 212u minmax(0,1fr) minmax(0,1fr) 132u 100u;gap:6u;margin-top:6u}
+.bht-db-row.hd{margin-top:2u}
+.bht-db-row .h{font:800 12u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#f3c969;padding:4u 9u}
+.bht-db-row .c{position:relative;display:flex;align-items:center;min-width:0;border-radius:5u;padding:8u 12u;background:linear-gradient(180deg,#26292b 0,#1d1f21 50%,#151718 50%,#111314 100%);font:700 14.5u/1.3 'Montserrat',Helvetica,sans-serif;color:#f6eedd}
+.bht-db-row .c::before,.bht-db-row .c::after{content:'';position:absolute;top:calc(50% - 1.5u);width:5u;height:3u;background:#000}
+.bht-db-row .c::before{left:0}.bht-db-row .c::after{right:0}
+.bht-db-row .c b{color:#f3c969}
+.bht-db-row .c.who{color:#f3c969;text-transform:uppercase;letter-spacing:.04em}
+.bht-db-row .c.rt i{font-style:normal;color:#f3c969;margin:0 5u}
+.bht-db-row .c.st{justify-content:center}
+.bht-db-row .c.st em{font:800 11.5u/1.2 'Montserrat',Helvetica,sans-serif;font-style:normal;letter-spacing:.06em;text-transform:uppercase;border-radius:999u;padding:5u 9u;text-align:center}
+.bht-db-row .c.st em.chose{background:#6fa8d6;color:#08121a}
+.bht-db-row .c.st em.contract{background:#c98a4b;color:#140b03}
+.bht-db-row .c.st em.enslaved{background:#a07ab5;color:#120a17}
+.bht-db-row .c.st em.sentenced{background:#8f9ba3;color:#0c0f11}
+.bht-db-row .c.hm{justify-content:center;text-align:center;color:#f3c969}
 `.replace(/(-?)(\d+(?:\.\d+)?)u\b/g,'calc($1$2*var(--u))')
  /* The sign goes inside calc(): -7u used to become -calc(7*var(--u)), which
     is invalid CSS, so the browser dropped the whole declaration. That is how

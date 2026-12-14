@@ -195,7 +195,7 @@ a hard life into a crisis.
 voyage took about 40 days in the 1850s, under sail. By the late 1860s, on steamships, it took about 12
 days, and the steamers sailed on a timetable. Railways carried people from villages to ports and from
 ports to cities. Two things followed.
-- **Migrants went to cities.** Buenos Aires grew from about 180,000 people in 1869 to about 670,000 in
+- **Migrants went to cities.** Buenos Aires grew from about 180,000 people in 1869 to well over 600,000 in
   1895, and nearly half of them had been born in Europe, most of them in Italy or Spain. Millions more
   moved inside their own countries, from farms to factory towns. Migration fed the great growth of the
   world's cities in the 1800s.
@@ -281,7 +281,7 @@ penalties).
 | Ireland 1845 to 1852: blight, about a million dead, more than a million left; 8.2 million (1841) to 6.6 million (1851) | KC-5.4.I; LO F; CED example: Irish to the United States | An **environmental push**, made deadly by how people lived on the land. |
 | Southern China (land and war), Mount Lebanon (silk prices), rural Japan (prices and taxes) | KC-5.4.I ("unindustrialized societies") | Pushes came from **societies without factories** too. |
 | Liverpool to New York, about 40 days (1850s, sail) to about 12 (late 1860s, steam) | KC-5.4.I.B | The **way**: cheaper, faster, on a timetable. |
-| Buenos Aires, about 180,000 (1869) to about 670,000 (1895), nearly half born in Europe | KC-5.4.I.B ("relocated to cities ... urbanization") | Migrants **went to cities**. |
+| Buenos Aires, about 180,000 (1869) to well over 600,000 (1895), nearly half born in Europe | KC-5.4.I.B ("relocated to cities ... urbanization") | Migrants **went to cities**. |
 | Italians returning from Argentina (the *golondrinas*); Japanese from Hawaii; Lebanese from the Americas | KC-5.4.I.B ("return"); CED examples: all three | Steam made migration **two-way**. |
 | Irish railway, dock, factory and household work, tickets sent by relatives; Italians in Buenos Aires workshops; Japanese on three-year contracts, about 29,000 (1885 to 1894); Lebanese peddlers; British engineers and geologists | KC-5.4.II.A; CED examples | **Many chose**, often for work, and not only the poor. |
 | About 2.8 million enslaved Africans landed after 1807 and 1808, mostly Brazil and Cuba; slavery to 1886 (Cuba) and 1888 (Brazil) | KC-5.4.II.B ("continued ... enslavement") | Coerced migration **continued**. |
