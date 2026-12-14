@@ -169,7 +169,7 @@ them? Who decided?**
 
 **I. More people on the move.** In the 1800s people crossed oceans and moved into cities in numbers the
 world had never seen. A historian who added up the long-distance migrations from 1846 to 1940 found three
-great streams of roughly the same size, each of about fifty million people: Europeans to the Americas;
+great streams of roughly the same size, each of about fifty million journeys (some people made several): Europeans to the Americas;
 Indians and southern Chinese to Southeast Asia, the shores of the Indian Ocean and the South Pacific; and
 northern Chinese, Russians, Koreans and Japanese to Manchuria, Siberia and Central Asia. **The Atlantic was
 one stream of three, not the whole story.** (Those totals run past 1900, and the slide says so.)
@@ -276,7 +276,7 @@ penalties).
 
 | Evidence | CED anchor | What it proves |
 |---|---|---|
-| Three streams of about 50 million each, 1846 to 1940 (McKeown 2004) | KC-5.4 (the unit's scale) | Migration was global, and **not only Atlantic**. |
+| Three streams of about 50 million journeys each, 1846 to 1940 (McKeown 2004) | KC-5.4 (the unit's scale) | Migration was global, and **not only Atlantic**. |
 | Europe about 190 million (1800) to over 400 million (1900); China about doubled in the 1700s, to about 300 million | KC-5.4.I | **Demographic change**, in industrial and unindustrial societies alike. |
 | Ireland 1845 to 1852: blight, about a million dead, more than a million left; 8.2 million (1841) to 6.6 million (1851) | KC-5.4.I; LO F; CED example: Irish to the United States | An **environmental push**, made deadly by how people lived on the land. |
 | Southern China (land and war), Mount Lebanon (silk prices), rural Japan (prices and taxes) | KC-5.4.I ("unindustrialized societies") | Pushes came from **societies without factories** too. |

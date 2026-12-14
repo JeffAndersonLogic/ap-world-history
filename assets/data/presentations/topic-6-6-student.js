@@ -96,7 +96,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
     {
       "kind": "flow-ribbons",
       "eyebrow": "I · More People on the Move · Three Streams",
-      "title": "Three great streams, 1846 to 1940, each about 50 million people.",
+      "title": "Three great streams, 1846 to 1940, each about 50 million journeys.",
       "footer": "Totals for **1846 to 1940**, so they run past this unit. The **Atlantic** was one stream of three.",
       "template": {
         "flows": [

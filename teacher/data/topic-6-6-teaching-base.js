@@ -89,7 +89,7 @@ window.BEHISTORICAL_TEACHING = {
     sections: [
       { label: 'I', title: 'More people on the move', kc: 'Unit 6: Learning Objectives F and G', points: [
         'Four questions: why did they leave, how did they go, what pulled them, who decided?',
-        'Three great streams, about 50 million each (1846 to 1940)',
+        'Three great streams, about 50 million journeys each (1846 to 1940)',
         'The Atlantic was one stream of three'
       ] },
       { label: 'II', title: 'Too many people, not enough land', kc: 'KC-5.4.I', points: [
@@ -335,7 +335,7 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       phase: 'streams', kind: 'flow-ribbons', eyebrow: 'I · More People on the Move · Three Streams',
-      title: 'Three great streams, 1846 to 1940, each about 50 million people.',
+      title: 'Three great streams, 1846 to 1940, each about 50 million journeys.',
       footer: 'Totals for **1846 to 1940**, so they run past this unit. The **Atlantic** was one stream of three.',
       template: {
         flows: [
