@@ -574,7 +574,7 @@ module.exports = {
     "padQuestionNumbers": true,
     "checkBadge": "Check Your Thinking",
     "checkTitle": "Three Questions, Supported Answers Only",
-    "deck": "Between 1750 and 1900 more people moved, and moved farther, than ever before, because three changes came together: more people than the land at home could feed, steamships and railways that made the trip cheap, fast and two-way, and a world economy that wanted workers. Many chose to go. Many did not.",
+    "deck": "Between 1750 and 1900 more people moved, and moved farther, than ever before, because three changes came together: more people than the land at home could feed, steamships and railways that made the trip fast, regular and two-way, and a world economy that wanted workers. Many chose to go. Many did not.",
     "skillTags": [
       "Causation",
       "Making Connections"
@@ -613,7 +613,7 @@ module.exports = {
         "label": "The Push",
         "heading": "Too Many People, Not Enough Land",
         "paragraphs": [
-          "Between 1750 and 1900 the number of people in the world grew faster than ever before. Europe had about 190 million people in 1800 and over 400 million by 1900. China's population about doubled in the 1700s, to about 300 million. In farming villages, more children meant the family land was split into smaller and smaller pieces, until a piece could no longer feed a family. That happened in countries with factories and in countries with almost none: Britain and Germany, with their factories, each sent millions of emigrants to the Americas in the 1800s. Then one bad harvest could turn a hard life into a crisis.",
+          "Between 1750 and 1900 the number of people in the world grew faster than ever before. Europe had about 190 million people in 1800 and over 400 million by 1900. China's population about doubled in the 1700s, to about 300 million. In farming villages, more children meant the family land was split into smaller and smaller pieces, until a piece could no longer feed a family. That happened in countries with factories and in countries with almost none: Germany, with its factories, sent millions of emigrants to the Americas in the 1800s, many from the southwest, where family land was divided among all the sons. Britain, with even more factories, also sent millions, many of them from its towns. Then one bad harvest could turn a hard life into a crisis.",
           "<strong>Ireland</strong> had few factories. Most poor Irish families rented tiny plots of land, and they grew potatoes because a small field of potatoes could feed a family when nothing else could. In 1845 a disease of the potato, the <span class=\"kt\">potato blight</span>, began to rot the crop in the ground. It came back year after year. From 1845 to 1852 about a million people died, and more than a million left, most of them for the United States, Britain and Canada. Ireland had 8.2 million people in 1841 and 6.6 million in 1851. <strong>The blight was the environment; the reason so many families had nothing else to eat was how they lived on the land.</strong>",
           "Pushes came from other places too. In <strong>southern China</strong>, too many people farmed too little land, and war, including the Taiping Rebellion, sent men from the coasts of Guangdong and Fujian overseas. In <strong>Mount Lebanon</strong>, then part of the Ottoman Empire, families lived by raising silk for French mills; when silk prices fell in the 1890s, people left. In <strong>rural Japan</strong> in the 1880s, falling crop prices and heavy land taxes cost many farmers their land. In <strong>southern Italy</strong>, too many people farmed small, poor plots, and from the 1880s cheap wheat from the Americas lowered what farmers were paid for their grain. In <strong>India</strong>, poor families on small plots fell into debt, and in years of drought and famine more of them signed up with the recruiters."
         ],
@@ -624,7 +624,7 @@ module.exports = {
       },
       {
         "label": "The Way",
-        "heading": "Steam and Rails: Cheaper, Faster and Two-Way",
+        "heading": "Steam and Rails: Faster and Two-Way",
         "paragraphs": [
           "On the crossing from Liverpool, in England, to New York, an emigrant's voyage took about 40 days in the 1850s, under sail. By the late 1860s, on a <span class=\"kt\">steamship</span>, it took about 14 days, two weeks, and steamships left on a timetable instead of waiting for the wind. Railways carried people from villages to ports, and from ports to cities. Two things followed.",
           "<strong>Migrants went to cities.</strong> Buenos Aires, Argentina's capital and port, grew from about 180,000 people in 1869 to well over 600,000 in 1895, and nearly half of them had been born in Europe, most in Italy or Spain. Millions more moved inside their own countries, from farms to factory towns. This movement into cities is called <span class=\"kt\">urbanization</span>, and migration was one of the main reasons the world's cities grew so much in the 1800s.",
@@ -632,7 +632,7 @@ module.exports = {
         ],
         "callout": {
           "label": "AP Thinking, Causation",
-          "html": "Steam did not make anyone want to leave. It changed <strong>where</strong> migrants went (to cities, because that is where the ships and railways ended and where the jobs were) and <strong>whether they could come back</strong>. A cheaper, faster trip turned a one-way goodbye into a trip a worker could make more than once."
+          "html": "Steam did not make anyone want to leave. It changed <strong>where</strong> migrants went (to cities, because that is where the ships and railways ended and where the jobs were) and <strong>whether they could come back</strong>. The ticket did not get cheaper, but a two-week trip cost a worker far fewer weeks without wages than a six-week one, and that turned a one-way goodbye into a trip a worker could make more than once."
         }
       },
       {
@@ -667,7 +667,7 @@ module.exports = {
         "label": "Put It Together",
         "heading": "Many Chose. Many Did Not.",
         "paragraphs": [
-          "Mass migration happened when three things came together: <strong>a reason to leave</strong> (more people than the land could feed, crop failure and war), <strong>a way to go</strong> (steamships and railways that made the trip cheap, fast and two-way), and <strong>work at the other end</strong> (factories, mines, plantations and growing cities that wanted workers). Environmental, economic and technological causes worked together.",
+          "Mass migration happened when three things came together: <strong>a reason to leave</strong> (more people than the land could feed, crop failure and war), <strong>a way to go</strong> (steamships and railways that made the trip fast, regular and two-way), and <strong>work at the other end</strong> (factories, mines, plantations and growing cities that wanted workers). Environmental, economic and technological causes worked together.",
           "What sorted the patterns was <strong>who decided</strong>. Many chose freely, often for work, and many of them came home. Many signed contracts that bound them for years. Many were sentenced or enslaved. <strong>A reason to leave, a way to go, and work at the other end. Many chose. Many did not.</strong>",
           "In Topic 6.7: millions arrived somewhere new, and millions of families were left behind. What changed for both?"
         ],
@@ -677,7 +677,7 @@ module.exports = {
         }
       }
     ],
-    "takeaway": "Between 1750 and 1900 more people moved, and moved farther, than ever before. Population growth left too many people for too little land, in industrial and unindustrial societies alike, and crises like the Irish potato blight turned hardship into flight. Steamships and railways made the trip cheaper and faster, carried migrants to growing cities such as Buenos Aires, and let many return home, like Italian workers in Argentina and Japanese workers in Hawaii. Many chose freely to go, often for work. But the world economy continued to rely on coerced and semicoerced labor: enslavement in Brazil and Cuba, Chinese and Indian indentured servitude, which grew after Britain ended slavery in its colonies, and convict labor. A reason to leave, a way to go, and work at the other end. Many chose. Many did not.",
+    "takeaway": "Between 1750 and 1900 more people moved, and moved farther, than ever before. Population growth left too many people for too little land, in industrial and unindustrial societies alike, and crises like the Irish potato blight turned hardship into flight. Steamships and railways made the trip faster and more regular, carried migrants to growing cities such as Buenos Aires, and let many return home, like Italian workers in Argentina and Japanese workers in Hawaii. Many chose freely to go, often for work. But the world economy continued to rely on coerced and semicoerced labor: enslavement in Brazil and Cuba, Chinese and Indian indentured servitude, which grew after Britain ended slavery in its colonies, and convict labor. A reason to leave, a way to go, and work at the other end. Many chose. Many did not.",
     "questions": [
       {
         "skill": "Causation",

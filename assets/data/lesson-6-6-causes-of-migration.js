@@ -187,7 +187,7 @@ window.BEHISTORICAL_LESSON = {
         image: { title: "", url: "", sourceUrl: "", caption: "BeHistorical topic artwork, not a historical picture." }
       },
       {
-        title: "Steam and Rails: Cheaper, Faster, Two-Way",
+        title: "Steam and Rails: Faster and Two-Way",
         bullets: [
           "**Faster:** Liverpool to New York took an emigrant about 40 days in the 1850s, under sail; by the late 1860s, on a **steamship**, about 14. Steamships left on a timetable.",
           "**To cities:** Buenos Aires grew from about 180,000 people in 1869 to well over 600,000 in 1895, and nearly half had been born in Europe. Millions more moved from farms to factory towns in their own countries. This growth of cities is **urbanization**.",
@@ -277,7 +277,7 @@ window.BEHISTORICAL_LESSON = {
     criteria: [
       "I described the steamship's change with the two crossing times from the reading.",
       "I named one group that came home and what they came home with.",
-      "I explained how a faster, cheaper trip made coming home possible.",
+      "I explained how a faster trip made coming home possible.",
       "I wrote one sentence with the frame."
     ]
   },
@@ -316,7 +316,7 @@ window.BEHISTORICAL_LESSON = {
       prompt: "Explain how various environmental and economic factors contributed to the development of varied patterns of migration from 1750 to 1900. (1) Choose ONE migration from the topic (the Irish to the United States, Italians to Argentina, Indians to Mauritius or the Caribbean, or Chinese to Cuba or Peru). Explain one environmental factor (too many people for too little land, or a crop failure) that pushed people to leave. (2) Explain one economic factor that pulled them to where they went. (3) Explain how they traveled, using what the reading says about that group's journey (the crossing times, the railways to the ports, or a ship arranged by a recruiter), and say whether many came home. (4) Say who decided whether they went: did they choose, sign a contract, or were they forced? Then name ONE different migration that followed a different pattern, and explain the difference in one or two sentences. Connect each step with because, so, or which led to.",
       responseType: "Checkpoint 2",
       skill: "Causation",
-      terms: ["environmental", "economic", "factor", "factors", "push", "pull", "because", "so", "led to", "which led to", "caused", "population", "land", "famine", "blight", "potato", "crop", "war", "prices", "taxes", "work", "jobs", "wages", "plantations", "sugar", "factories", "cities", "planters", "workers", "steamship", "steamships", "railways", "railroads", "faster", "cheaper", "return", "came home", "chose", "freely", "contract", "indenture", "indentured", "forced", "coerced", "enslaved", "convicts", "sentenced", "pattern", "patterns", "different", "Irish", "Ireland", "United States", "Italians", "Argentina", "Buenos Aires", "Japanese", "Hawaii", "Indians", "Mauritius", "Trinidad", "Chinese", "Cuba", "Peru", "guano"],
+      terms: ["environmental", "economic", "factor", "factors", "push", "pull", "because", "so", "led to", "which led to", "caused", "population", "land", "famine", "blight", "potato", "crop", "war", "prices", "taxes", "work", "jobs", "wages", "plantations", "sugar", "factories", "cities", "planters", "workers", "steamship", "steamships", "railways", "railroads", "faster", "return", "came home", "chose", "freely", "contract", "indenture", "indentured", "forced", "coerced", "enslaved", "convicts", "sentenced", "pattern", "patterns", "different", "Irish", "Ireland", "United States", "Italians", "Argentina", "Buenos Aires", "Japanese", "Hawaii", "Indians", "Mauritius", "Trinidad", "Chinese", "Cuba", "Peru", "guano"],
       focus: ["One environmental push.", "One economic pull.", "How they traveled, and whether many came home.", "Who decided, and how a different migration was different."]
     }
   ],

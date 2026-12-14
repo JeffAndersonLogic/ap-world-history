@@ -10847,7 +10847,6 @@ window.BEHISTORICAL_SKILLS_MAP = {
             "railways",
             "railroads",
             "faster",
-            "cheaper",
             "return",
             "came home",
             "chose",

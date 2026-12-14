@@ -45,7 +45,7 @@ surface reads it as three things plus convict labor: enslavement, Chinese and In
   Both objectives ask how **factors contributed to varied patterns of migration**, so the story is a
   causal argument with three kinds of cause and one variable that sorts the results: **the push** (the
   environment and the number of people the land had to feed: population growth, shrinking farms, crop
-  failure and famine), **the way** (steamships and railways that made the trip cheaper, faster and
+  failure and famine), **the way** (steamships and railways that made the trip faster and
   two-way, and carried migrants to cities), **the pull** (an industrial and export economy that wanted
   workers), and **who decided** (whether the migrant chose, signed a contract with penalties, or was
   sentenced or enslaved). The causal question for every migration is **Why did they leave, how did
@@ -191,7 +191,7 @@ a hard life into a crisis.
   when silk prices fell in the 1890s, people left.
 - **Rural Japan** in the 1880s: falling crop prices and heavy land taxes cost many farmers their land.
 
-**III. Steam and rails: cheaper, faster and two-way.** On the Liverpool to New York crossing, an emigrant
+**III. Steam and rails: faster and two-way.** On the Liverpool to New York crossing, an emigrant
 voyage took about 40 days in the 1850s, under sail. By the late 1860s, on steamships, it took about 14
 days, and the steamers sailed on a timetable. Railways carried people from villages to ports and from
 ports to cities. Two things followed.
@@ -239,7 +239,7 @@ choose.
 
 **VI. Put it together.** Mass migration happened when three things came together: **a reason to leave**
 (more people than the land could feed, and crop failure and war), **a way to go** (steamships and
-railways that made the trip cheap, fast and two-way), and **someone who wanted the worker** (factories,
+railways that made the trip fast, regular and two-way), and **someone who wanted the worker** (factories,
 mines, plantations and cities). That is how the College Board's sample question puts it: economic,
 environmental and technological factors converged. What sorted the patterns was **who decided**: many
 chose freely, many signed contracts that bound them, and many were sentenced or enslaved. **A reason to
@@ -254,7 +254,7 @@ labor, and the indenture contract was how they got it. One development made the 
 
 **Between 1750 and 1900 more people moved, and moved farther, than ever before, because three changes
 came together: more people than the land at home could feed, with crop failure and war on top; steamships
-and railways that made the trip cheap, fast and two-way, and carried migrants to cities; and a world
+and railways that made the trip fast, regular and two-way, and carried migrants to cities; and a world
 economy that wanted workers. Who decided whether a migrant went was not the same for everyone: many chose
 freely, often for work, and many others were bound by contracts, sentenced as convicts, or enslaved.**
 
@@ -280,7 +280,7 @@ penalties).
 | Europe about 190 million (1800) to over 400 million (1900); China about doubled in the 1700s, to about 300 million | KC-5.4.I | **Demographic change**, in industrial and unindustrial societies alike. |
 | Ireland 1845 to 1852: blight, about a million dead, more than a million left; 8.2 million (1841) to 6.6 million (1851) | KC-5.4.I; LO F; CED example: Irish to the United States | An **environmental push**, made deadly by how people lived on the land. |
 | Southern China (land and war), Mount Lebanon (silk prices), rural Japan (prices and taxes) | KC-5.4.I ("unindustrialized societies") | Pushes came from **societies without factories** too. |
-| Liverpool to New York, about 40 days (1850s, sail) to about 14 (late 1860s, steam) | KC-5.4.I.B | The **way**: cheaper, faster, on a timetable. |
+| Liverpool to New York, about 40 days (1850s, sail) to about 14 (late 1860s, steam) | KC-5.4.I.B | The **way**: faster, on a timetable (the fare itself did not fall). |
 | Buenos Aires, about 180,000 (1869) to well over 600,000 (1895), nearly half born in Europe | KC-5.4.I.B ("relocated to cities ... urbanization") | Migrants **went to cities**. |
 | Italians returning from Argentina (the *golondrinas*); Japanese from Hawaii; Lebanese from the Americas | KC-5.4.I.B ("return"); CED examples: all three | Steam made migration **two-way**. |
 | Irish railway, dock, factory and household work, tickets sent by relatives; Italians in Buenos Aires workshops; Japanese on three-year contracts, about 29,000 (1885 to 1894); Lebanese peddlers; British engineers and geologists | KC-5.4.II.A; CED examples | **Many chose**, often for work, and not only the poor. |
@@ -361,7 +361,7 @@ for them. The retelling slide's notes name the myths and how to correct each fro
   6.6 states about who migrated, "most migrants were young men", is kept to a clause, because 6.7 owns
   its effects.
 - **Story map change:** none to the spine ("populations grew and old ways of living came under strain;
-  steamships and railways made moving cheaper and made going home possible; many people chose to go for
+  steamships and railways made moving faster and made going home possible; many people chose to go for
   work; and many others did not choose freely, because the new economy still ran on enslaved, indentured
   and convict labor"), which this story keeps and adds a third pull (an economy that wanted workers) and
   the sorting variable (who decided). The map's line "Far more people moved in the 1800s than before

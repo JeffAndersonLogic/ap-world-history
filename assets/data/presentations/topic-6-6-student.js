@@ -59,7 +59,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "III",
-            "text": "Steam and rails: cheaper, faster and two-way"
+            "text": "Steam and rails: faster and two-way"
           },
           {
             "label": "IV",
@@ -293,7 +293,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         },
         "back": {
           "label": "Home",
-          "text": "Return with the **savings**. A steamship made the crossing fast and cheap enough to repeat."
+          "text": "Return with the **savings**. A steamship made the crossing short enough to repeat."
         },
         "chips": [
           "Japanese from Hawaii",
@@ -622,7 +622,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "A way to go",
-            "text": "Steamships and railways: cheap, fast and two-way (**technological**)."
+            "text": "Steamships and railways: fast, regular and two-way (**technological**)."
           },
           {
             "label": "Work at the other end",

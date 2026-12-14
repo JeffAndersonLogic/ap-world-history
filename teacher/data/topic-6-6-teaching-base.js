@@ -19,7 +19,7 @@
  * retells it.
  * Spine: more people moved, and moved farther, because a reason to leave
  * (more people than the land could feed, crop failure and war), a way to go
- * (steamships and railways, cheap, fast and two-way, to cities) and work at
+ * (steamships and railways, fast, regular and two-way, to cities) and work at
  * the other end came together; who decided was not the same for everyone.
  * Wall version: A reason to leave, a way to go, and work at the other end.
  * Many chose. Many did not.
@@ -98,7 +98,7 @@ window.BEHISTORICAL_TEACHING = {
         'Ireland 1845 to 1852: blight, about a million dead, more than a million gone',
         'Societies with few factories: southern China, Mount Lebanon, rural Japan'
       ] },
-      { label: 'III', title: 'Steam and rails: cheaper, faster and two-way', kc: 'KC-5.4.I.B', points: [
+      { label: 'III', title: 'Steam and rails: faster and two-way', kc: 'KC-5.4.I.B', points: [
         'Liverpool to New York: about 40 days (1850s, sail) to about 14 (late 1860s, steam)',
         'To the cities: Buenos Aires, about 180,000 (1869) to well over 600,000 (1895)',
         'There and back: Italians from Argentina, Japanese from Hawaii, Lebanese from the Americas'
@@ -147,7 +147,7 @@ window.BEHISTORICAL_TEACHING = {
     ],
     watch: [
       { myth: '"Migrants were all poor."', fix: 'Lebanese merchants peddled goods across the Americas, and British engineers and geologists went to India and southern Africa. Many chose to go, and not only the poor.' },
-      { myth: '"Migration was one way."', fix: 'Steam made the trip fast and cheap enough to repeat. Many Italians went home from Argentina, many Japanese from Hawaii, many Lebanese from the Americas.' },
+      { myth: '"Migration was one way."', fix: 'Steam made the trip short enough to repeat. Many Italians went home from Argentina, many Japanese from Hawaii, many Lebanese from the Americas.' },
       { myth: '"Most migrants were forced."', fix: 'The CED says many chose freely to go, often for work. Many others did not: the slide on the spectrum shows both.' },
       { myth: '"Indenture was slavery under another name," or "it was a free contract."', fix: 'It was neither. A worker signed, could not be sold, and had a term that ended; but for five years he was bound to one employer, and leaving or refusing work could mean a fine or jail.' },
       { myth: '"The potato blight alone caused the Irish migration."', fix: 'The blight was the environment. Families died and left because they rented tiny plots that only potatoes could feed.' },
@@ -286,7 +286,7 @@ window.BEHISTORICAL_TEACHING = {
         stops: [
           { label: 'I', text: 'More people on the move' },
           { label: 'II', text: 'Too many people, not enough land' },
-          { label: 'III', text: 'Steam and rails: cheaper, faster and two-way' },
+          { label: 'III', text: 'Steam and rails: faster and two-way' },
           { label: 'IV', text: 'Going for work' },
           { label: 'V', text: 'Many did not choose' },
           { label: 'VI', text: 'Many chose. Many did not.' },
@@ -491,11 +491,11 @@ window.BEHISTORICAL_TEACHING = {
           'About 14 days by steam (late 1860s)',
           'Steamers kept a timetable',
           'Railways: village to port, port to city',
-          'Cheaper, faster, and possible to repeat'
+          'Faster, and possible to repeat'
         ],
         land: [
           'On the Liverpool to New York crossing, an emigrant voyage took about 40 days in the 1850s, under sail. By the late 1860s, on steamships, it took about 14 days, and the steamers sailed on a timetable (the economic historian Timothy Hatton\'s averages of emigrant voyages).',
-          'Railways carried people from villages to ports and from ports to cities. The trip got cheaper and safer as well as shorter.',
+          'Railways carried people from villages to ports and from ports to cities. The steamship ticket was not cheaper than a sailing ticket (Hatton finds average fares did not fall), but the trip was shorter and safer, so it cost a worker far fewer weeks without wages.',
           'Two things followed, and they are KC-5.4.I.B\'s two halves: migrants went to cities, and migrants could come home. The next two slides take them in turn.'
         ],
         ask: 'If a crossing takes 14 days instead of 40, what becomes possible that was not before?',
@@ -539,7 +539,7 @@ window.BEHISTORICAL_TEACHING = {
         home: { tag: 'Home', name: 'Italy', note: 'Family, land, and a house built with savings' },
         away: { tag: 'Work', name: 'Argentina', note: 'Cities, docks and wheat fields' },
         out: { label: 'Out', text: 'Cross for work in the cities, the docks and the **wheat harvest**. Argentines called seasonal workers golondrinas, swallows.' },
-        back: { label: 'Home', text: 'Return with the **savings**. A steamship made the crossing fast and cheap enough to repeat.' },
+        back: { label: 'Home', text: 'Return with the **savings**. A steamship made the crossing short enough to repeat.' },
         chips: ['Japanese from Hawaii', 'Lebanese from the Americas']
       },
       notes: {
@@ -832,7 +832,7 @@ window.BEHISTORICAL_TEACHING = {
       template: {
         drivers: [
           { label: 'A reason to leave', text: 'More people than the land could feed, and crop failure (**environmental**). War and falling prices pushed too.' },
-          { label: 'A way to go', text: 'Steamships and railways: cheap, fast and two-way (**technological**).' },
+          { label: 'A way to go', text: 'Steamships and railways: fast, regular and two-way (**technological**).' },
           { label: 'Work at the other end', text: 'Factories, mines, plantations and cities wanted workers (**economic**).' }
         ],
         result: 'Mass migration, 1750 to 1900',
@@ -849,7 +849,7 @@ window.BEHISTORICAL_TEACHING = {
           'Take one away and the migration shrinks'
         ],
         land: [
-          'Mass migration happened when three things came together: a reason to leave (more people than the land could feed, and crop failure and war), a way to go (steamships and railways that made the trip cheap, fast and two-way), and someone who wanted the worker (factories, mines, plantations and cities). That is the College Board\'s own sample question for this topic: economic, environmental and technological factors converge.',
+          'Mass migration happened when three things came together: a reason to leave (more people than the land could feed, and crop failure and war), a way to go (steamships and railways that made the trip fast, regular and two-way), and someone who wanted the worker (factories, mines, plantations and cities). That is the College Board\'s own sample question for this topic: economic, environmental and technological factors converge.',
           'The environmental factor is learning objective F\'s answer: the land and the number of people it had to feed, and a crop disease like the blight. The economic factor is learning objective G\'s: the work at the other end.',
           'Ask what happens if you remove one. Without the steamship, the Irish still starve but fewer can leave; without the jobs, the ships have no one to carry.'
         ],

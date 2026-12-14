@@ -95,7 +95,7 @@ module.exports = {
       },
       terms: [
         ['Chain migration', 'Movement along established links from one village to one destination, following information and prepaid tickets.'],
-        ['Return migration', 'Going home after a period abroad, made ordinary by fast cheap steamers and common in every stream.'],
+        ['Return migration', 'Going home after a period abroad, made ordinary by fast, regular steamers and common in every stream.'],
         ['Remittances', 'Earnings sent home, which financed further migration, land purchase and household survival at the origin.'],
         ['Three migration systems', 'The Atlantic, the Indian Ocean and South China Sea, and the north Asian streams, of roughly comparable size across the 1840s to 1940.'],
         ['Grain invasion', 'The arrival of cheap American and Russian wheat in European markets from the 1870s, which destroyed small farms.']
@@ -125,7 +125,7 @@ module.exports = {
           blocks: [
             { p: `The response is where the causal argument gets sharp, and it should be made carefully rather than angrily. The government did act: public works employed hundreds of thousands, soup kitchens fed millions at their peak in <span class="num">1847</span>, and the Corn Laws were repealed in <span class="num">1846</span>. It then, in <span class="num">1847</span>, shifted the burden of relief onto Irish poor rates, on the principle that Irish property should support Irish poverty, at the precise moment that property was collapsing.` },
             { p: `Two provisions matter most. The <b>Gregory clause</b>, also called the quarter-acre clause, made anyone holding more than a quarter of an acre ineligible for relief, so a starving family had to surrender its land to be fed, which converted famine into permanent dispossession and gave landlords an instrument for clearing tenants. And food continued to leave Ireland throughout the famine years, grain, butter and livestock, exported under armed guard on occasion, because those who owned it were owed rent and the market was in Britain. Historians argue about the quantities and whether retaining them would have been sufficient; what is not in dispute is that a country was exporting food while its people starved, and that this followed from who owned the food rather than from how much there was.` },
-            { p: `The consequence that distinguishes Ireland from every other famine in this unit is that the emigration did not stop when the famine did. Chain migration, remittances and prepaid tickets turned a crisis exodus into a permanent structure: the population fell from 8.2 million at the 1841 census, and probably about eight and a half million by 1845, to under four and a half million by <span class="num">1911</span>, and continued falling for decades after. Ireland is the clearest case in the course of a demographic shock becoming a demographic system.` },
+            { p: `The consequence that distinguishes Ireland from every other famine in this unit is that the emigration did not stop when the famine did. Chain migration, remittances and prepaid tickets turned a crisis exodus into a permanent structure: the population fell from 8.2 million at the 1841 census, and probably about eight and a half million by 1845, to under four and a half million by <span class="num">1911</span>, and in the twenty-six counties that became the Irish state it kept falling until <span class="num">1961</span>. Ireland is the clearest case in the course of a demographic shock becoming a demographic system.` },
             { note: {
               kind: 'howknow',
               label: 'How we know: the census was already running',
@@ -162,7 +162,7 @@ module.exports = {
           heading: 'How the system was built and who moved',
           blocks: [
             { p: `Slavery in the British Empire was abolished in <span class="num">1833</span>, taking effect in <span class="num">1834</span>, with a transitional apprenticeship that ended in <span class="num">1838</span> and compensation paid to owners rather than to the enslaved. Freed people across the Caribbean and Mauritius left the estates wherever they had any alternative, which is the strongest evidence available about what plantation labor was worth on an open market. Planters, facing a labor shortage of their own creation, turned to recruitment overseas.` },
-            { p: `Between the <span class="num">1830</span>s and <span class="num">1917</span> something over a million Indians went under indenture to Mauritius, British Guiana, Trinidad, Jamaica, Natal, Fiji, Suriname and Réunion. In Fiji and the Caribbean the workers called the contract <b>girmit</b>, from the English word agreement, and called themselves girmitiyas. Recruitment ran through licensed recruiters paid per head and the unlicensed arkatis who worked for them through village networks, which meant that the honesty of the description a recruit received varied with the character of a man on commission. Recruits were assembled in depots at Calcutta and Madras and shipped in regulated vessels with a surgeon aboard.` },
+            { p: `Between the <span class="num">1830</span>s and <span class="num">1917</span> something over a million Indians went under indenture to Mauritius, British Guiana, Trinidad, Jamaica, Natal, Fiji, Suriname and Réunion. In Fiji the workers called the contract <b>girmit</b>, from the English word agreement, and called themselves girmitiyas. Recruitment ran through licensed recruiters paid per head and the unlicensed arkatis who worked for them through village networks, which meant that the honesty of the description a recruit received varied with the character of a man on commission. Recruits were assembled in depots at Calcutta and Madras and shipped in regulated vessels with a surgeon aboard.` },
             { p: `The standard contract was five years of labor at a fixed daily wage with rations and housing, with a return passage available after a further term of residence. On the estates, workers were assigned tasks by an overseer, paid less than the nominal rate when a task was judged incomplete, and housed, in the Caribbean and Mauritius, often in the barracks that had held enslaved people a generation earlier.` }
           ]
         },
@@ -183,7 +183,7 @@ module.exports = {
       },
       terms: [
         ['Indenture', 'Contract labor for a fixed term with wage and passage, in which breach of contract was a criminal offense.'],
-        ['Girmit', 'The workers\' word for the agreement, from which girmitiya, the name Indian indentured laborers used for themselves.'],
+        ['Girmit', 'The workers\' word for the agreement, from which girmitiya, the name Fiji\'s indentured Indians used for themselves.'],
         ['Recruiter and arkati', 'The licensed recruiters paid per head, and the unlicensed arkatis who found recruits for them in the villages.'],
         ['Penal sanction', 'The criminal punishment of desertion or refusal to work, the clause distinguishing indenture from free wage labor.'],
         ['Coolie trade', 'The shipment of Chinese contract laborers to Cuba and Peru, mostly through Macao, which stopped in 1874.']
@@ -205,7 +205,7 @@ module.exports = {
           blocks: [
             { p: `Britain transported roughly a hundred and sixty thousand convicts to Australia between <span class="num">1788</span> and <span class="num">1868</span>, to New South Wales, Van Diemen's Land and finally Western Australia. The motives were mixed and all of them are worth naming: relieving overcrowded prisons and hulks after the American colonies stopped receiving convicts, punishing at a distance in a period when the alternative for many offenses was hanging, and, decisively, populating a claimed territory with a labor force at no wage cost. Most convicts had been sentenced for property offenses, many were assigned to private settlers as unpaid labor, and most who survived their sentences stayed, because a return passage was nobody's obligation.` },
             { p: `France ran a comparable system later and more lethally, sending convicts to French Guiana from <span class="num">1852</span>, where tropical disease produced mortality high enough that the system functioned as an extended death sentence for many of those sent, and to New Caledonia from <span class="num">1864</span>, where far fewer died. Russia used <b>katorga</b>, penal labor in Siberia and on Sakhalin, both as punishment and as a means of putting workers into mines and settlements no free person would go to, a system Chekhov investigated on Sakhalin in <span class="num">1890</span> and described in <em>Sakhalin Island</em> (<span class="num">1895</span>).` },
-            { p: `The mechanism common to all three is that a state facing a colonization problem and a punishment problem solved them with each other. Transportation supplies labor that cannot refuse, in a place where free labor will not go, at a cost limited to the voyage, and it exports the social problem in the same motion. And in Australia the outcome was not a prison colony but a society: convicts became settlers, settlers became landholders, and the free immigration that followed built a self-governing colony that then, notably, insisted on ending transportation because it depressed wages and stigmatized the population.` }
+            { p: `The mechanism common to all three is that a state facing a colonization problem and a punishment problem solved them with each other. Transportation supplies labor that cannot refuse, in a place where free labor will not go, at a cost limited to the voyage, and it exports the social problem in the same motion. And in Australia the outcome was not a prison colony but a society: convicts became settlers, settlers became landholders, and the free settlers who followed then campaigned, through the Anti-Transportation League, to end transportation (to New South Wales in <span class="num">1840</span>, to Van Diemen's Land in <span class="num">1853</span>) because it depressed wages and stigmatized the population. Self-government followed in the <span class="num">1850s</span>.` }
           ]
         },
         {
@@ -239,10 +239,10 @@ module.exports = {
       id: 'internal',
       num: '05',
       accent: 'gold',
-      name: 'The Largest Movements Crossed No Border at All',
+      name: 'The Least Counted Movements',
       navLabel: 'Internal flows',
       dates: '1860 to 1914 &nbsp;·&nbsp; Manchuria, Siberia, and the road to the mill town',
-      thesis: `The migrations that moved the most people in this period were mostly internal or overland, which means they generated no passenger manifests, no immigration statistics and no national origin story, and are therefore the least taught. That is a bias in the evidence rather than a fact about the past, and knowing it is worth a qualification in any essay.`,
+      thesis: `Some of the largest migrations in this period were internal or overland, which means they left far thinner records than the Atlantic crossing (before <span class="num">1923</span> the only systematic count of the move into Manchuria was the port passenger figures in Chinese customs reports) and no national origin story, and are therefore the least taught. That is a bias in the evidence rather than a fact about the past, and knowing it is worth a qualification in any essay.`,
       parts: [
         {
           heading: 'Two overland streams and one that stayed home',
