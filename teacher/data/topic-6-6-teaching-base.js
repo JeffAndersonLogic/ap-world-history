@@ -243,12 +243,12 @@ window.BEHISTORICAL_TEACHING = {
           'Fast answers, no reteaching',
           '6.5: warships and treaties, loans, control of ships and credit',
           '6.4: sugar, guano, palm oil: land and workers',
-          '5.1: slavery, 1834 (fully 1838)',
+          '5.1: slavery, 1834 (apprenticeship ended 1838)',
           'Bridge: 6.5\'s hand-off'
         ],
         land: [
           'No notes. Take fast answers and do not reteach.',
-          'Accept: warships and unequal treaties, loans and investment, control of the ships, credit and markets (6.5); sugar, guano, palm oil, cotton, rubber, each needing land and many workers (6.4); slavery, which Britain ended in most of its colonies in 1834, fully in 1838 (5.1).',
+          'Accept: warships and unequal treaties, loans and investment, control of the ships, credit and markets (6.5); sugar, guano, palm oil, cotton, rubber, each needing land and many workers (6.4); slavery, which Britain ended in most of its colonies in 1834, with apprenticeship ending in 1838 (5.1).',
           'Prompt 2 sets up the pull (export economies wanted workers). Prompt 3 sets up section V: when slavery ended, planters looked for new workers.',
           'The bridge is 6.5\'s hand-off: "Goods were not the only thing the new steamships carried."'
         ],
@@ -674,7 +674,7 @@ window.BEHISTORICAL_TEACHING = {
         minutes: 3,
         keys: [
           'Model 5.B: name both developments, say how they relate, give a fact',
-          'Britain ends slavery: 1834, fully 1838 (5.1)',
+          'Britain ends slavery: 1834; apprenticeship ends 1838 (5.1)',
           'Planters still wanted cheap labor',
           'Indenture: Mauritius 1834, British Guiana 1838, Trinidad 1845',
           'More than a million Indians, 1834 to 1917',
@@ -682,7 +682,7 @@ window.BEHISTORICAL_TEACHING = {
           'Not the only cause: Natal and Fiji had no slavery to replace'
         ],
         land: [
-          'Model the skill aloud. First development: Britain ended slavery in most of its colonies in 1834, fully in 1838 (Topic 5.1). Second development: Indian indentured labor grew. How they relate: sugar planters in Mauritius, British Guiana and Trinidad who could no longer hold people as property still wanted cheap labor, and recruiters in India signed up poor men and women to go. The fact: indentured workers reached Mauritius from 1834, British Guiana from 1838 and Trinidad from 1845.',
+          'Model the skill aloud. First development: Britain ended slavery in most of its colonies in 1834, and apprenticeship ended in 1838 (Topic 5.1). Second development: Indian indentured labor grew. How they relate: sugar planters in Mauritius, British Guiana and Trinidad who could no longer hold people as property still wanted cheap labor, and recruiters in India signed up poor men and women to go. The fact: indentured workers reached Mauritius from 1834, British Guiana from 1838 and Trinidad from 1845.',
           'More than a million Indians went as indentured workers between 1834 and 1917; almost half a million landed in Mauritius alone. Some went home when they could; most stayed.',
           'Say it as a link, not as the only cause: indenture also went to Natal and Fiji, which had no slavery to replace.',
           'The picture is an AI reconstruction of an immigration depot at Port Louis, Mauritius, about 1855: arrivals from India walking up basalt steps while a clerk records names. It is drawn, not copied from the real Aapravasi Ghat, and it is a scene, not evidence.'
@@ -922,7 +922,7 @@ window.BEHISTORICAL_TEACHING = {
           'Checkpoint 1 (Module 06), with no coach, asks for the push (Ireland and one society with few factories), the way (Buenos Aires and one group that came home), one group that chose to go, and what an indentured servant agreed to. Give feedback in the room.',
           'The Evidence Lab (Module 07) holds the indenture agreement, the register of the Fatel Razack (1845), a photograph of Indian workers in Trinidad, the census of Ireland for 1841 and 1851, and the map of who moved and who decided.',
           'Checkpoint 2 (Module 10) is both objectives: one migration\'s environmental push, its economic pull, how steam made it possible and whether many came home, who decided, and a second migration with a different pattern. Socrates is told the skill is Causation. The revised answer in the box is what goes to Canvas.',
-          'Early finishers, optional: the Primary Source (Module 08), the 1912 indenture agreement, or the BeInTheRoom, The Passage Contract, set in the emigration depot at Madras.'
+          'Early finishers, optional: the Primary Source (Module 08), the 1912 indenture agreement, or the BeInTheRoom, The Passage Contract, set at a registering officer\'s court in south India.'
         ],
         ask: 'Does your answer say why they left, how they went, what pulled them, and who decided?',
         listenFor: 'Skill Builder: both developments named and how one made the other possible. Checkpoint 1: a specific example for each step. Checkpoint 2: an environmental and an economic factor, and two different patterns.'

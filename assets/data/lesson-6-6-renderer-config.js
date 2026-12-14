@@ -5,7 +5,7 @@
   lesson.meta.feedbackToolUrl = 'https://student.magicschool.ai/s/login?joinCode=czwb9Q';
   lesson.beInTheRoom = {
     url: '../beintheroom/unit-6/the-passage-contract.html',
-    desc: 'A recruiter has brought a young man from a village in south India to the emigration depot at Madras. Before he can be registered to work on a sugar plantation in Fiji, in the Pacific, an officer must read him the terms and witness his signature. You are in the room when it happens.'
+    desc: 'A recruiter has brought a young man from a village in south India to the registering officer of his district. Before he can be registered and sent on to the depot at Madras to sail for a sugar plantation in Fiji, in the Pacific, the officer must read him the terms and witness his signature. You are in the room when it happens.'
   };
   lesson.classPresentation = {
     title: 'Class Slides: A Reason to Leave, a Way to Go',

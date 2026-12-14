@@ -216,7 +216,7 @@ window.BEHISTORICAL_LESSON = {
       {
         title: "Indian Indenture: A Contract With Teeth",
         bullets: [
-          "**Where slavery ended:** Britain ended slavery in most of its colonies in 1834, fully in 1838. Sugar planters in Mauritius, British Guiana and Trinidad wanted workers, and recruiters in India signed up poor men and women.",
+          "**Where slavery ended:** Britain ended slavery in most of its colonies in 1834, and the \"apprenticeship\" that kept freed people working for their former owners ended in 1838. Sugar planters in Mauritius, British Guiana and Trinidad wanted workers, and recruiters in India signed up poor men and women.",
           "**Indentured servitude:** a contract to work for one employer for a set number of years, usually five, for the voyage, a wage, a place to live and, after ten years, a free passage home. A worker who left the estate or refused to work could be fined or jailed, and the agreements recruits signed in India did not say so.",
           "**How many:** more than a million Indians between 1834 and 1917, almost half a million to Mauritius. Some went home; most stayed."
         ],
