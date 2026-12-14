@@ -193,3 +193,4 @@ Pass 3 still found supported defects (8 page truth, 7 history), so under the bui
 
 1. The teacher's run of show (slide 10 row) still said "Forty days to twelve." after pass 1 changed the crossing to about 14 days everywhere else. **Fixed:** "Forty days to fourteen." A grep for "twelve", "12 days" and "ten days" across every 6.6 source and the model answers finds no other stale crossing time.
 2. Slide 5's title, recaptured after pass 3, still had the Q's tail close to the subtitle. **Fixed:** "Read for four answers."
+3. The strict browser suite with the brand fonts caught slide 7's first step ("More people") spilling 16 pixels past its own box. **Fixed:** the step now gives Europe's two figures only; China's population stays in the slide's notes and the First & 10.

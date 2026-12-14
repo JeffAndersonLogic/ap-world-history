@@ -143,7 +143,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "steps": [
           {
             "label": "More people",
-            "text": "Europe: about 190 million (1800), over 400 million (1900). China: about 300 million by 1800."
+            "text": "Europe: about 190 million in 1800, over 400 million in 1900."
           },
           {
             "label": "Smaller plots",

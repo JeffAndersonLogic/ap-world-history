@@ -376,7 +376,7 @@ window.BEHISTORICAL_TEACHING = {
       footer: 'In countries full of factories, **and** in countries with almost none.',
       template: {
         steps: [
-          { label: 'More people', text: 'Europe: about 190 million (1800), over 400 million (1900). China: about 300 million by 1800.' },
+          { label: 'More people', text: 'Europe: about 190 million in 1800, over 400 million in 1900.' },
           { label: 'Smaller plots', text: 'Family land split among more and more children.' },
           { label: 'Not enough', text: 'A plot too small to feed a family.' },
           { label: 'A crisis', text: 'One bad harvest, a war or falling prices.' }
