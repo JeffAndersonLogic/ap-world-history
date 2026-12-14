@@ -96,7 +96,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
     {
       "kind": "flow-ribbons",
       "eyebrow": "I · More People on the Move · Three Streams",
-      "title": "Three great streams, each about 50 million people.",
+      "title": "Three great streams, 1846 to 1940, each about 50 million people.",
       "footer": "Totals for **1846 to 1940**, so they run past this unit. The **Atlantic** was one stream of three.",
       "template": {
         "flows": [
@@ -476,7 +476,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           }
         ],
         "missing": {
-          "text": "No clause names a penalty.",
+          "text": "None of these clauses names a penalty.",
           "note": "Colonial law could **fine or jail** a worker who left or refused work. The form does not say so."
         },
         "source": "K. L. Gillion, A History of Indian Immigration and Settlement in Fiji (1958), Appendix F."

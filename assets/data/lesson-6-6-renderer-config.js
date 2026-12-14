@@ -5,7 +5,7 @@
   lesson.meta.feedbackToolUrl = 'https://student.magicschool.ai/s/login?joinCode=czwb9Q';
   lesson.beInTheRoom = {
     url: '../beintheroom/unit-6/the-passage-contract.html',
-    desc: 'A recruiter has brought a young man from a village in north India to the emigration depot at Calcutta. Before he can be registered to work on a sugar plantation in Fiji, in the Pacific, an officer must read him the terms and witness his signature. You are in the room when it happens.'
+    desc: 'A recruiter has brought a young man from a village in south India to the emigration depot at Madras. Before he can be registered to work on a sugar plantation in Fiji, in the Pacific, an officer must read him the terms and witness his signature. You are in the room when it happens.'
   };
   lesson.classPresentation = {
     title: 'Class Slides: A Reason to Leave, a Way to Go',
@@ -35,7 +35,7 @@
       "url": "../assets/images/commons/futtle-rozack-29ccff.jpg",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Futtle_Rozack.jpg",
       "alt": "A handwritten page from a register, headed \"Fittle Rozack\" and dated May 1845. Columns list a number, a name, a father's name, sex, age and remarks for each person.",
-      "caption": "A page from the register of the Indian indentured workers who arrived in Trinidad on the Fatel Razack in May 1845, the first ship to bring them there. The clerk spelled the ship \"Fittle Rozack\". The picture is small; the columns give each person's number, name, father's name, sex and age.",
+      "caption": "A page from the register of the Indian indentured workers who arrived in Trinidad on the Fatel Razack in May 1845, the first ship to bring them there. The clerk spelled the ship \"Fittle Rozack\". The picture is small: enlarge it to read the columns.",
       "prompt": "What did the clerk write down about each person? Why would the colony keep a record like this? What would you want to know about these people that the register does not tell you?"
     },
     {

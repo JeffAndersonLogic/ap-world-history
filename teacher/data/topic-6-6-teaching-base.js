@@ -335,7 +335,7 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       phase: 'streams', kind: 'flow-ribbons', eyebrow: 'I · More People on the Move · Three Streams',
-      title: 'Three great streams, each about 50 million people.',
+      title: 'Three great streams, 1846 to 1940, each about 50 million people.',
       footer: 'Totals for **1846 to 1940**, so they run past this unit. The **Atlantic** was one stream of three.',
       template: {
         flows: [
@@ -706,7 +706,7 @@ window.BEHISTORICAL_TEACHING = {
           { n: '9.', text: 'Emigrants may return to India at their own expense after completing five years\' industrial residence ...', note: 'After five years, home only **if you pay**.', key: true },
           { n: '10.', text: 'After ten years\' continuous residence ... a free return passage ...', note: 'A free ticket home takes **ten** years.' }
         ],
-        missing: { text: 'No clause names a penalty.', note: 'Colonial law could **fine or jail** a worker who left or refused work. The form does not say so.' },
+        missing: { text: 'None of these clauses names a penalty.', note: 'Colonial law could **fine or jail** a worker who left or refused work. The form does not say so.' },
         source: 'K. L. Gillion, A History of Indian Immigration and Settlement in Fiji (1958), Appendix F.'
       },
       notes: {
@@ -922,7 +922,7 @@ window.BEHISTORICAL_TEACHING = {
           'Checkpoint 1 (Module 06), with no coach, asks for the push (Ireland and one society with few factories), the way (Buenos Aires and one group that came home), one group that chose to go, and what an indentured servant agreed to. Give feedback in the room.',
           'The Evidence Lab (Module 07) holds the indenture agreement, the register of the Fatel Razack (1845), a photograph of Indian workers in Trinidad, the census of Ireland for 1841 and 1851, and the map of who moved and who decided.',
           'Checkpoint 2 (Module 10) is both objectives: one migration\'s environmental push, its economic pull, how steam made it possible and whether many came home, who decided, and a second migration with a different pattern. Socrates is told the skill is Causation. The revised answer in the box is what goes to Canvas.',
-          'Early finishers, optional: the Primary Source (Module 08), the 1912 indenture agreement, or the BeInTheRoom, The Passage Contract, set in the emigration depot at Calcutta.'
+          'Early finishers, optional: the Primary Source (Module 08), the 1912 indenture agreement, or the BeInTheRoom, The Passage Contract, set in the emigration depot at Madras.'
         ],
         ask: 'Does your answer say why they left, how they went, what pulled them, and who decided?',
         listenFor: 'Skill Builder: both developments named and how one made the other possible. Checkpoint 1: a specific example for each step. Checkpoint 2: an environmental and an economic factor, and two different patterns.'
