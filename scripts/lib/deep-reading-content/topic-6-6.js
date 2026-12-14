@@ -242,7 +242,7 @@ module.exports = {
       name: 'The Least Counted Movements',
       navLabel: 'Internal flows',
       dates: '1860 to 1914 &nbsp;·&nbsp; Manchuria, Siberia, and the road to the mill town',
-      thesis: `Some of the largest migrations in this period were internal or overland, which means they left far thinner records than the Atlantic crossing (before <span class="num">1923</span> the only systematic count of the move into Manchuria was the port passenger figures in Chinese customs reports) and no national origin story, and are therefore the least taught. That is a bias in the evidence rather than a fact about the past, and knowing it is worth a qualification in any essay.`,
+      thesis: `Some of the largest migrations in this period were internal or overland, which means they left far thinner records than the Atlantic crossing (before <span class="num">1923</span> the main count of the move into Manchuria was the port passenger figures in Chinese customs reports) and no national origin story, and are therefore the least taught. That is a bias in the evidence rather than a fact about the past, and knowing it is worth a qualification in any essay.`,
       parts: [
         {
           heading: 'Two overland streams and one that stayed home',
