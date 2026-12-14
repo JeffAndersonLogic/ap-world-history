@@ -86,7 +86,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
     {
       "kind": "action",
       "eyebrow": "Module 02 · First & 10",
-      "title": "Read with four questions in mind.",
+      "title": "Read it with four questions.",
       "subtitle": "For every group: why did they leave, how did they go, what pulled them, and who decided?",
       "action": {
         "label": "Open First & 10",
@@ -179,7 +179,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "text": "Sailing ships across the Atlantic",
           "chips": [
             "Tickets sent by relatives",
-            "Britain and Canada too"
+            "Canada too"
           ]
         },
         "pull": [
@@ -226,7 +226,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
     },
     {
       "kind": "split-diagonal",
-      "eyebrow": "III · Steam and Rails · Sail to Steam",
+      "eyebrow": "III · Steam and Rails · Liverpool to New York",
       "title": "Liverpool to New York.",
       "footer": "Railways carried people from villages to the ports, and from the ports to the cities.",
       "kc": "KC-5.4.I.B",
@@ -293,7 +293,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         },
         "back": {
           "label": "Home",
-          "text": "Sail back with the **savings**. A steamship made the crossing fast and cheap enough to repeat."
+          "text": "Return with the **savings**. A steamship made the crossing fast and cheap enough to repeat."
         },
         "chips": [
           "Japanese from Hawaii",
@@ -513,8 +513,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "How they came",
-            "left": "Most shipped through **Macao**; many tricked or kidnapped",
-            "right": "Most shipped through **Macao**; many died on the voyage"
+            "left": "Most shipped through **Macao**; many tricked or kidnapped; many died on the voyage",
+            "right": "Most shipped through **Macao**; many tricked or kidnapped; many died on the voyage"
           }
         ],
         "visual": {

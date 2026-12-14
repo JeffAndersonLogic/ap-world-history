@@ -156,3 +156,14 @@ the Highlands, far fewer; the potato fed more people per acre than any other cro
 6. "Ukrainian grain east." **Fixed:** American grain east across the Atlantic, Russian and Ukrainian grain west from the Black Sea.
 7. Former slave barracks stated for every colony. **Fixed:** limited to the Caribbean and Mauritius.
 8. "Fully in 1838." **Fixed:** apprenticeship ended in 1838, on every surface.
+
+### Pass 3, page truth, readability, CED and ownership (8 findings)
+
+1. Checkpoint 2 step 3 still asked how each group traveled when the reading gives a vessel only for the Atlantic crossing. **Fixed:** step 3 asks the student to use what the reading says about that group's journey (the crossing times, the railways to the ports, or a ship arranged by a recruiter).
+2. Slide 16 models the abolition-to-indenture connection that the Skill Builder challenge then asks for (a second reviewer flagging it, after pass 2's rejection). **Fixed in part:** the challenge now asks a connection the deck does not model (cheap American wheat and southern Italian emigration, which the reading now gives), and slide 23's note says so. **Kept:** First & 10 question 3, which students answer before slide 16 is shown.
+3. The Fatel Razack register: the caption's spelling "Fittle Rozack" is unsupported (the Commons file is "Futtle_Rozack.jpg") and the local copy is 280 by 180 pixels, too small to read. **Fixed:** the spelling claim is gone; the caption names the columns and says the copy is too small to read the names; the prompt starts from the caption. A larger copy is listed as an adjacent finding.
+4. The deep reading dated the famine 1845 to 1855 and gave about 8.5 million before it, against 1845 to 1852 and 8.2 million (1841) elsewhere. **Fixed:** 1845 to 1852; 8.2 million at the 1841 census and probably about 8.5 million by 1845.
+5. Slide 8 put "Britain" under "Sailing ships across the Atlantic". **Fixed:** the chip says "Canada too".
+6. Slide 10 gave the crossing times without the route; slide 12 said "Sail back" beside a steamship. **Fixed:** slide 10's eyebrow names Liverpool to New York; slide 12 says "Return with the savings".
+7. Slide 18 split "tricked or kidnapped" (Cuba) and "died on the voyage" (Peru). **Fixed:** both facts in both cells.
+8. Slide 5's title descender touched the subtitle. **Fixed for this deck** by a shorter title, "Read it with four questions." The action template's tight title-to-subtitle spacing is an adjacent finding.

@@ -34,9 +34,9 @@
       "label": "Ship's register · the Fatel Razack, Trinidad, May 1845",
       "url": "../assets/images/commons/futtle-rozack-29ccff.jpg",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Futtle_Rozack.jpg",
-      "alt": "A handwritten page from a register, headed \"Fittle Rozack\" and dated May 1845. Columns list a number, a name, a father's name, sex, age and remarks for each person.",
-      "caption": "A page from the register of the Indian indentured workers who arrived in Trinidad on the Fatel Razack in May 1845, the first ship to bring them there. The clerk spelled the ship \"Fittle Rozack\". The picture is small: enlarge it to read the columns.",
-      "prompt": "What did the clerk write down about each person? Why would the colony keep a record like this? What would you want to know about these people that the register does not tell you?"
+      "alt": "A handwritten page from a register, headed with the ship's name and dated May 1845. Columns list a number, a name, a father's name, sex, age and remarks for each person.",
+      "caption": "A page from the register of the Indian indentured workers who arrived in Trinidad on the Fatel Razack in May 1845, the first ship to bring them there. The page lists each person in columns: a number, a name, a father's name, sex, age and remarks. This copy is too small to read the names.",
+      "prompt": "The caption lists what the clerk wrote down about each person. Why would the colony keep a record like this? What would you want to know about these people that the register does not tell you?"
     },
     {
       "title": "Indian workers in Trinidad",

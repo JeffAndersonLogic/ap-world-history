@@ -313,7 +313,7 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       phase: 'first10', kind: 'action', eyebrow: 'Module 02 · First & 10',
-      title: 'Read with four questions in mind.',
+      title: 'Read it with four questions.',
       subtitle: 'For every group: why did they leave, how did they go, what pulled them, and who decided?',
       action: { label: 'Open First & 10', url: '../unit-6/first-and-10-topic-6-6-causes-of-migration-capture.html' },
       notes: {
@@ -414,7 +414,7 @@ window.BEHISTORICAL_TEACHING = {
           'Families rented **tiny plots** that only potatoes could feed',
           'About **a million** people died'
         ],
-        way: { label: 'The way', text: 'Sailing ships across the Atlantic', chips: ['Tickets sent by relatives', 'Britain and Canada too'] },
+        way: { label: 'The way', text: 'Sailing ships across the Atlantic', chips: ['Tickets sent by relatives', 'Canada too'] },
         pull: [
           'Men: work on **railways**, docks and in factories',
           'Women: work as **household servants**',
@@ -476,7 +476,7 @@ window.BEHISTORICAL_TEACHING = {
       }
     },
     {
-      phase: 'steam', kind: 'split-diagonal', eyebrow: 'III · Steam and Rails · Sail to Steam',
+      phase: 'steam', kind: 'split-diagonal', eyebrow: 'III · Steam and Rails · Liverpool to New York',
       kc: 'KC-5.4.I.B', title: 'Liverpool to New York.',
       footer: 'Railways carried people from villages to the ports, and from the ports to the cities.',
       template: {
@@ -539,7 +539,7 @@ window.BEHISTORICAL_TEACHING = {
         home: { tag: 'Home', name: 'Italy', note: 'Family, land, and a house built with savings' },
         away: { tag: 'Work', name: 'Argentina', note: 'Cities, docks and wheat fields' },
         out: { label: 'Out', text: 'Cross for work in the cities, the docks and the **wheat harvest**. Argentines called seasonal workers golondrinas, swallows.' },
-        back: { label: 'Home', text: 'Sail back with the **savings**. A steamship made the crossing fast and cheap enough to repeat.' },
+        back: { label: 'Home', text: 'Return with the **savings**. A steamship made the crossing fast and cheap enough to repeat.' },
         chips: ['Japanese from Hawaii', 'Lebanese from the Americas']
       },
       notes: {
@@ -741,7 +741,7 @@ window.BEHISTORICAL_TEACHING = {
           { label: 'How many', left: 'About **125,000**, 1847 to 1874', right: 'About **100,000**, 1849 to 1874' },
           { label: 'The contract', left: '**Eight** years', right: '**Eight** years' },
           { label: 'The work', left: 'Sugar plantations', right: 'Plantations, railways and the **guano** islands' },
-          { label: 'How they came', left: 'Most shipped through **Macao**; many tricked or kidnapped', right: 'Most shipped through **Macao**; many died on the voyage' }
+          { label: 'How they came', left: 'Most shipped through **Macao**; many tricked or kidnapped; many died on the voyage', right: 'Most shipped through **Macao**; many tricked or kidnapped; many died on the voyage' }
         ]
       },
       notes: {
@@ -918,7 +918,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         land: [
           'Modules 05, 06, 07 and 10 are required today, with the First & 10 (the build\'s call, story draft call 11). Each button opens the lesson page.',
-          'The Skill Builder (Module 05) teaches 5.B on an everyday example, then asks students to connect the steamship to return migration, using the crossing times and one group that came home. The challenge is the connection the deck modeled, abolition and indenture.',
+          'The Skill Builder (Module 05) teaches 5.B on an everyday example, then asks students to connect the steamship to return migration, using the crossing times and one group that came home. The challenge is a new connection the deck does not model: cheap wheat from the Americas and southern Italian emigration.',
           'Checkpoint 1 (Module 06), with no coach, asks for the push (Ireland and one society with few factories), the way (Buenos Aires and one group that came home), one group that chose to go, and what an indentured servant agreed to. Give feedback in the room.',
           'The Evidence Lab (Module 07) holds the indenture agreement, the register of the Fatel Razack (1845), a photograph of Indian workers in Trinidad, the census of Ireland for 1841 and 1851, and the map of who moved and who decided.',
           'Checkpoint 2 (Module 10) is both objectives: one migration\'s environmental push, its economic pull, how steam made it possible and whether many came home, who decided, and a second migration with a different pattern. Socrates is told the skill is Causation. The revised answer in the box is what goes to Canvas.',

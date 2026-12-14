@@ -109,7 +109,7 @@ module.exports = {
       accent: 'iron',
       name: 'The Blight Hit Everywhere and Killed a Million People in One Country',
       navLabel: 'Ireland',
-      dates: '1845 to 1855 &nbsp;·&nbsp; Phytophthora, the quarter-acre clause, and a population that never recovered',
+      dates: '1845 to 1852 &nbsp;·&nbsp; Phytophthora, the quarter-acre clause, and a population that never recovered',
       thesis: `<em>Phytophthora infestans</em> destroyed potato crops across northern Europe from <span class="num">1845</span>. Only in Ireland did it produce a demographic catastrophe, which means the pathogen is the trigger and the causes are the land system that had made a whole class dependent on one crop and the relief policy that governed the response.`,
       parts: [
         {
@@ -125,7 +125,7 @@ module.exports = {
           blocks: [
             { p: `The response is where the causal argument gets sharp, and it should be made carefully rather than angrily. The government did act: public works employed hundreds of thousands, soup kitchens fed millions at their peak in <span class="num">1847</span>, and the Corn Laws were repealed in <span class="num">1846</span>. It then, in <span class="num">1847</span>, shifted the burden of relief onto Irish poor rates, on the principle that Irish property should support Irish poverty, at the precise moment that property was collapsing.` },
             { p: `Two provisions matter most. The <b>Gregory clause</b>, also called the quarter-acre clause, made anyone holding more than a quarter of an acre ineligible for relief, so a starving family had to surrender its land to be fed, which converted famine into permanent dispossession and gave landlords an instrument for clearing tenants. And food continued to leave Ireland throughout the famine years, grain, butter and livestock, exported under armed guard on occasion, because those who owned it were owed rent and the market was in Britain. Historians argue about the quantities and whether retaining them would have been sufficient; what is not in dispute is that a country was exporting food while its people starved, and that this followed from who owned the food rather than from how much there was.` },
-            { p: `The consequence that distinguishes Ireland from every other famine in this unit is that the emigration did not stop when the famine did. Chain migration, remittances and prepaid tickets turned a crisis exodus into a permanent structure: the population fell from about eight and a half million before the famine to under four and a half million by <span class="num">1911</span>, and continued falling for decades after. Ireland is the clearest case in the course of a demographic shock becoming a demographic system.` },
+            { p: `The consequence that distinguishes Ireland from every other famine in this unit is that the emigration did not stop when the famine did. Chain migration, remittances and prepaid tickets turned a crisis exodus into a permanent structure: the population fell from 8.2 million at the 1841 census, and probably about eight and a half million by 1845, to under four and a half million by <span class="num">1911</span>, and continued falling for decades after. Ireland is the clearest case in the course of a demographic shock becoming a demographic system.` },
             { note: {
               kind: 'howknow',
               label: 'How we know: the census was already running',
