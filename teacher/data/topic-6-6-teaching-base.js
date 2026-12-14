@@ -165,7 +165,7 @@ window.BEHISTORICAL_TEACHING = {
     { id: 'population', label: 'More People', range: '21-23', minutes: 2, teacher: 'More people, the same land.', students: 'Where does the chain break?', slide: 7 },
     { id: 'ireland', label: 'Ireland', range: '23-26', minutes: 3, teacher: 'Push, way and pull for one migration.', students: 'Which push is the environment?', slide: 8 },
     { id: 'nofactories', label: 'Without Factories', range: '26-28', minutes: 2, teacher: 'Southern China, Mount Lebanon, rural Japan.', students: 'Which push is economic?', slide: 9 },
-    { id: 'steam', label: 'Sail to Steam', range: '28-30', minutes: 2, teacher: 'Forty days to twelve.', students: 'What else changes?', slide: 10 },
+    { id: 'steam', label: 'Sail to Steam', range: '28-30', minutes: 2, teacher: 'Forty days to fourteen.', students: 'What else changes?', slide: 10 },
     { id: 'cities', label: 'To the Cities', range: '30-32', minutes: 2, teacher: 'Internal and external migrants; Buenos Aires.', students: 'Why cities?', slide: 11 },
     { id: 'return', label: 'There and Back', range: '32-34', minutes: 2, teacher: 'Return migration.', students: 'What made coming home possible?', slide: 12 },
     { id: 'hawaii', label: 'Hawaii', range: '34-36', minutes: 2, teacher: 'Chose to go, on a contract.', students: 'Did they choose?', slide: 13 },

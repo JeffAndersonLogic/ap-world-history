@@ -188,3 +188,8 @@ the Highlands, far fewer; the potato fed more people per acre than any other cro
 
 Pass 3 still found supported defects (8 page truth, 7 history), so under the build-topic skill's safety valve the loop stops here with every finding fixed, rather than running a fourth pass. The trend was down in size as well as number: pass 1 found 17 and pass 2 found 18, including checkpoint prompts asking for things the page did not give; pass 3's findings were narrower, most of them in the deep reading (an extension text, not the required story), and one (the steamship fare) was a long-standing overstatement repeated across every surface. No new myth and no CED or ownership defect turned up in pass 3.
 
+
+### Builder's final sweep, after pass 3
+
+1. The teacher's run of show (slide 10 row) still said "Forty days to twelve." after pass 1 changed the crossing to about 14 days everywhere else. **Fixed:** "Forty days to fourteen." A grep for "twelve", "12 days" and "ten days" across every 6.6 source and the model answers finds no other stale crossing time.
+2. Slide 5's title, recaptured after pass 3, still had the Q's tail close to the subtitle. **Fixed:** "Read for four answers."
