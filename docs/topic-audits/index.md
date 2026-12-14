@@ -66,9 +66,7 @@ in this folder, the schedule, and git history.
 
 ## Is the weekly sweep alive?
 
-**No sweep marker exists yet.** The weekly sweep writes one every time it
-runs, including on a week with nothing scheduled, so a missing marker means
-the automation did not run, never that there was nothing to do.
+Most recent sweep marker: **2026-12-14**, of 1 on record.
 
 `scripts/check-audit-freshness.js` is what fails when that marker goes stale.
 It runs nightly rather than in the push gate, because an overdue audit must
