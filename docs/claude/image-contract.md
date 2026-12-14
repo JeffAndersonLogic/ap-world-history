@@ -13,6 +13,14 @@ Every picture a student can see must be on-topic and must be impossible to break
   `/wiki/File:` pages stay as the credit links. To add one: link it, run the **Mirror Commons images**
   workflow on the branch, then `node scripts/mirror-commons-images.js --rewrite`.
   `scripts/test/no-hotlinked-commons.test.js` fails the push on any hotlinked Commons picture.
+- **A document students are asked to read must be legible where they read it (2026-12-14).** On
+  that day Topic 6.6's Evidence Lab carried the 1845 register of the Fatel Razack, the first ship of
+  Indian indentured workers to Trinidad, as a 280 by 180 pixel copy: the columns could be made out,
+  the names could not. When the verified copy is too small, look first for the full-resolution
+  Commons file or a larger Commons scan of the same page (verified through
+  `scripts/source-evidence-images.js`); otherwise list the holder's own scan for Jeff to upload
+  through the **presentation-images** skill, and until it arrives ask students only about what the
+  copy shows. A prompt that sends students to read words they cannot read fails page truth.
 - **Local artwork is the floor.** `assets/images/module-art/` holds generated
   artwork for every module card and every lecture, evidence, and map slot. Both
   renderers wire `onerror` to it, so a dead remote URL degrades to on-topic local

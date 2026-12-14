@@ -475,6 +475,11 @@ Jeff decides whether it becomes a separate fix.
 
 This keeps topic commits narrow while preserving what the verification process discovered.
 
+One exception (Jeff, 2026-12-14): a defect in a shared slide template that shows on the topic's
+own slides may be fixed in the template during the build, when the fix is small, the slide
+template browser test passes with the brand fonts across every deck afterwards, and the report
+names it as a shared change. The full condition is rule 5 of the build-topic skill.
+
 ## 18. Ship
 
 Follow the repository shipping contract in `CLAUDE.md` and `docs/TEACHING-OS.md`.

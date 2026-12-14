@@ -74,7 +74,8 @@ the four. Green tests prove plumbing, not history.
 - **Ask Jeff nothing mid-build.** Every default he would otherwise be asked for is set below:
   dates (Phase 8), required modules (Phase 8), pictures (Phase 6), approvals (Phases 4 and 5).
   The only things that may stop a build are a missing credential for an external service, and
-  a review loop that is still finding defects after three full passes (Phase 9C).
+  a review loop that is still finding defects after three full passes and the targeted fourth
+  (Phase 9C).
 - **One fresh session per topic** is the default (Jeff, 2026-10-05). See "A unit, one topic per
   session" below.
 
@@ -139,7 +140,13 @@ starts from is `05_PROMPTS/BeHistorical-Build-Handoff-Prompt.md` in AndersonLogi
    (`docs/PRESENTATION-AUTHORING.md` section 16).
 5. **Anything outside this topic that verification turns up is an adjacent finding.** Report it
    with file, defect, impact, proposed fix and why it was left out. Do not fix it silently and
-   do not drop it.
+   do not drop it. **One exception (Jeff, 2026-12-14): a shared slide template.** When a defect
+   in a shared template (`assets/js/behistorical-slide-templates.js` and its CSS) shows on this
+   topic's own slides, the build may fix the template itself instead of designing around it, if
+   the fix is small, `scripts/test/slide-templates.browser.test.js` passes with the brand fonts
+   across every deck afterwards, and the report names it as a shared change with the decks it
+   touches. Anything larger stays an adjacent finding. 6.5 and 6.6 each wrote around the action
+   template's tight title spacing because this exception did not exist.
 6. **Never invent dates.** Class dates, exam dates and due dates come from Jeff or from
    `assets/data/announcements-schedule.js`.
 7. **Make the teaching calls, then report them; flagged facts do not stop the build.**
@@ -297,11 +304,15 @@ exactly `Historical Reconstruction - AI Generated` and never appear in the Evide
 needs one, in this order: (1) a picture already verified in the repo; (2) a real historical
 object, painting or map from Wikimedia Commons, staged and verified with
 `scripts/source-evidence-images.js` and read against its caption with `--describe`;
-(3) **if `GEMINI_API_KEY` is set in the environment**, an AI reconstruction generated from a
-prompt written to the standard in `docs/TOPIC-4-1-IMAGE-PROMPTS.md`, checked by eye against its
+(3) **if an image generator is available to the session**, an AI reconstruction generated from
+a prompt written to the standard in `docs/TOPIC-4-1-IMAGE-PROMPTS.md`, checked by eye against its
 "check before use" list, saved to `assets/images/topics/X-Y/`, and labeled
-`Historical Reconstruction - AI Generated`. Without a key, AI pictures are skipped, the prompts
-are saved to `docs/TOPIC-X-Y-IMAGE-PROMPTS.md`, and the report says so. A real object outranks
+`Historical Reconstruction - AI Generated`. Any generator counts (Jeff, 2026-12-14): a Gemini key
+in `GEMINI_API_KEY`, or the Canva connector's image generation, which made the AI pictures in the
+recent Unit 6 builds (it allows about one image every few minutes and refuses weapon wording). Record the
+generator in `docs/TOPIC-X-Y-IMAGE-PROMPTS.md`, and trim or paint out any generator mark the
+same way on every picture. With no generator at all, AI pictures are skipped, the prompts are
+saved to that file, and the report says so. A real object outranks
 an AI scene wherever one exists. **Vary the slide templates** across the deck by the shape of
 each idea, and reuse a template only where the shape repeats.
 
@@ -315,6 +326,15 @@ with **presentation-images** when they arrive. Commons can rate-limit a session 
 (3.1's image plan hit HTTP 429 throughout); use the batched API in
 `scripts/source-evidence-images.js`, and never fill the gap with a filename from memory or a
 scan of a printed book (`4a20e483`).
+
+**A document students are asked to read must be legible where they read it** (Jeff,
+2026-12-14). When the verified copy of a register, letter or page is too small to read on the
+card or slide (6.6's 1845 ship register arrived at 280 by 180 pixels), look first for the
+full-resolution Commons file or a larger Commons scan of the same page, verified through
+`scripts/source-evidence-images.js` like any other. If there is none, add a shopping-list row
+for the holder's own scan, for Jeff to upload and wire in with **presentation-images**, and
+until it arrives write the prompt only about what the small copy shows (6.6's card asks about
+the register's columns, not its names).
 
 ## Phase 7: Build the teacher deck from the approved story, then the other surfaces
 
@@ -575,11 +595,19 @@ fix can break something nearby. Repeat until a full pass turns up no supported d
 **Stop rule.** Stop when a fresh reviewer's full pass finds no supported defect **and** every
 ledger row has a status. Green tests, fatigue and "probably fine" are not stopping conditions.
 Neither is hedging until a report goes quiet. The defect definition is what keeps this from
-running forever on style objections. **Safety valve:** if three full passes in a row still find
-supported defects, fix what they found, stop the loop, and lead the report with it, because
-something systemic may be wrong (the story, a source the topic leans on, or a renderer) and
-another pass will not fix it. Say plainly whether the third pass was trending down to small
-items (4.1: 38, 25, then 10 defects, no new myths after pass 1) or still finding big ones.
+running forever on style objections. **Safety valve, with a targeted fourth pass** (Jeff,
+2026-12-14): if three full passes in a row still find supported defects, fix what they found,
+then run **one fourth pass, targeted**: a single fresh history reviewer, on the default model,
+reading only the surfaces where pass 3 found defects (in practice usually the deep reading, the
+longest text and the one written furthest from the story), with the same defect definition and
+the corrections already made named so they are not re-reported. Fix its supported findings, log
+them in the ledger, and then stop the loop whatever it found, leading the report with it,
+because something systemic may be wrong (the story, a source the topic leans on, or a renderer)
+and a fifth pass will not fix it. Say plainly whether the passes were trending down to small
+items (4.1: 38, 25, then 10 defects, no new myths after pass 1) or still finding big ones. The
+fourth pass exists because 6.6's third pass found a claim repeated on every surface (steam made
+the crossing "cheap"; the cited source says fares did not fall), so a third pass that still
+finds defects cannot be assumed to have found the last of them.
 
 ### 9D. Technical verification
 

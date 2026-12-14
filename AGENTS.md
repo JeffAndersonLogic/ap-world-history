@@ -40,7 +40,7 @@ The CED determines what students must learn. The ninth-grade story determines ho
 - Verify instruction and software separately.
 - Fact-check analogies, comparisons, counterfactuals, hooks, and framing statements at the same standard as the core historical content.
 - Any new or materially changed check used as completion evidence, committed or disposable, must be shown capable of failing before its green result is trusted.
-- Report out-of-scope defects as adjacent findings instead of silently fixing or dropping them.
+- Report out-of-scope defects as adjacent findings instead of silently fixing or dropping them. The one exception (Jeff, 2026-12-14) is a small fix to a shared slide template whose defect shows on the topic's own slides, under the conditions in rule 5 of `.claude/skills/build-topic/SKILL.md`.
 - Verify the actual result before saying it is done, live, synced, or shipped.
 
 ## Peer-review rule
