@@ -331,49 +331,49 @@ const MODULE07_EVIDENCE = {
         { alt: 'BeHistorical reference map of the world, 1750 to 1900. Shaded regions are labeled CHINA, ARGENTINA, EGYPT, INDIA and NIGER DELTA. Dots mark Calcutta, Canton and Hong Kong (one dot, labeled with both), Buenos Aires and Opobo. Four numbered arrows: 1, opium from India to China; 2, British money from Britain to Argentina; 3, cotton from Egypt to Britain; 4, palm oil from the Niger Delta to Britain.' })
     ]
   },
+  // Rebuilt in the 2026-12-14 build from documents and objects in their own
+  // words (claim ledger): two old cards were author's summaries in the quoted-
+  // source plate, and "Technology lowers the cost of conquest" was 6.2's
+  // material, not migration.
   '6.6': {
-    prompt: 'Make a claim about what caused mass migration after 1750. Use at least two cards, separate a push from a pull, and explain what made the movement physically possible.',
+    prompt: 'Make a claim about why people migrated between 1750 and 1900, and who decided whether they went. Use at least two cards. For each card, say what it shows about a push, a pull, or who decided. Then explain one thing a card cannot tell you about the people in it.',
     cards: [
-      picture('Futtle_Rozack.jpg', 'Register of the Fatel Razack, 1845',
-        'A page from the general register of indentured laborers aboard the Fatel Razack, the first ship to bring Indian indentured workers to Trinidad, 1845. The contract and the passage were parts of the same system.',
-        'NOTICE what the register records about each person. INFER what the colonial state needed to know in order to manage contract labor. What does a register not tell you about why each person signed, or what awaited them?'),
-      localMap('topic-6-6.svg', 'Global migration flows after 1750',
-        'BeHistorical reference map. Secondary geographic reconstruction of the major migration streams of the period.',
-        'NOTICE which flows are voluntary, which are contracted, and which are coerced. INFER what the map is flattening by drawing them all as arrows. Which distinction matters most for causation?'),
-      { title: 'The Great Famine and Irish migration',
-        label: 'Demographic record · Ireland, 1845 to 1852',
+      { title: 'An indenture agreement: the way home',
+        label: 'Agreement · Form of Agreement for Intending Emigrants to Fiji, in force in Madras in 1912, clauses 9 and 10',
         sourceText: [
-          'Crop failure combined with poverty and insecure land tenure.',
-          'Mass death and mass emigration followed.'
+          '“9. Conditions as to return passage. - Emigrants may return to India at their own expense after completing five years\' industrial residence in the Colony.”',
+          '“10. After ten years\' continuous residence every emigrant who was above the age of twelve years on introduction into the Colony and who during that period has completed an industrial residence of five years, shall be entitled to a free return passage if he claims it within two years after the completion of the ten years\' continuous residence ...”'
         ],
-        caption: 'A push factor with a cause behind it: the blight was natural, the vulnerability was not.',
-        prompt: 'Which part of this is the cause of the migration: the crop failure, or the land system? Defend the answer and say what evidence would settle it.' },
-      { title: 'The Indian indenture contract',
-        label: 'Labor-system record · after 1834',
+        alt: 'Text plate. Form of Agreement for Intending Emigrants, in force in Madras in 1912, clause 9: “Conditions as to return passage. Emigrants may return to India at their own expense after completing five years\' industrial residence in the Colony.” Clause 10: “After ten years\' continuous residence every emigrant who was above the age of twelve years on introduction into the Colony and who during that period has completed an industrial residence of five years, shall be entitled to a free return passage if he claims it within two years after the completion of the ten years\' continuous residence.”',
+        caption: 'The terms a recruiter in India offered to people who might sign up to work in Fiji, printed in K. L. Gillion\'s history of Indians in Fiji (1958). "Industrial residence" means time worked under the contract; "the Colony" is Fiji.',
+        prompt: 'When could a worker go home for free, and when only by paying the fare? How many years would a worker have to stay to get a free passage? Does this agreement tell you how many workers actually went home?' },
+      { title: 'Register of the Fatel Razack, 1845',
+        label: 'Ship\'s register · the Fatel Razack, Trinidad, May 1845',
+        url: COMMONS('Futtle_Rozack.jpg'),
+        sourceUrl: COMMONS_PAGE('Futtle_Rozack.jpg'),
+        alt: 'A handwritten page from a register, headed "Fittle Rozack" and dated May 1845. Columns list a number, a name, a father\'s name, sex, age and remarks for each person.',
+        caption: 'A page from the register of the Indian indentured workers who arrived in Trinidad on the Fatel Razack in May 1845, the first ship to bring them there. The clerk spelled the ship "Fittle Rozack". The picture is small; the columns give each person\'s number, name, father\'s name, sex and age.',
+        prompt: 'What did the clerk write down about each person? Why would the colony keep a record like this? What would you want to know about these people that the register does not tell you?' },
+      { title: 'Indian workers in Trinidad',
+        label: 'Photograph · by Félix Morin, Trinidad, late 1800s',
+        url: COMMONS('Felix_Morin_-_Coolies,Trinidad_3099109878.jpg'),
+        sourceUrl: COMMONS_PAGE('Felix_Morin_-_Coolies,Trinidad_3099109878.jpg'),
+        alt: 'An old black-and-white photograph of about forty men, women and children, some standing and some sitting on the ground, in front of a rock face and trees. Many of the men wear turbans; many of the women wear long cloths over their heads.',
+        caption: 'Photograph by Félix Morin, a photographer working in Trinidad in the late 1800s. He titled it with "coolies", the word Europeans then used for Asian contract workers; it is an insult today.',
+        prompt: 'Who is in this photograph: men only, or families? What does that suggest about whether these workers planned to stay? The photographer chose where they stood and what to call them: what can a posed photograph not tell you about their lives?' },
+      { title: 'The census of Ireland, 1841 and 1851',
+        label: 'Census · official population of Ireland, 1841 and 1851',
         sourceText: [
-          'Workers signed fixed-term contracts for overseas plantation labor.',
-          'Recruitment expanded after the abolition of slavery',
-          'in the British empire.'
+          'Population of Ireland, census of 1841: 8,175,124',
+          'Population of Ireland, census of 1851: 6,552,385'
         ],
-        caption: 'A labor system that appeared where another had just been abolished, which is the fact to reason from.',
-        prompt: 'What does the timing suggest about what indenture was for? Is a signed contract sufficient evidence that the movement was voluntary?' },
-      { title: 'Chinese migration to the Pacific world',
-        label: 'Migration record · 1850s to 1870s',
-        sourceText: [
-          'Gold rushes, railroads and port labor created demand abroad.',
-          'Steamship routes connected southern China to Pacific destinations.'
-        ],
-        caption: 'A pull factor and a route, in one card. Demand alone does not move anyone.',
-        prompt: 'Separate the pull from the means in this card. Which of the two would you rank as the more important cause, and what would change your mind?' },
-      { title: 'Steamship passage',
-        label: 'Transport reconstruction · nineteenth century',
-        sourceText: [
-          'Regular steamship service reduced travel time and uncertainty.',
-          'Cheaper, more predictable passage made repeat and',
-          'return migration possible for the first time.'
-        ],
-        caption: 'Labeled a reconstruction: the pattern historians draw from shipping schedules and passenger records rather than a single document.',
-        prompt: 'Return migration is the detail to notice here. How does the possibility of going home change what migration means, and which other card does it most complicate?' }
+        alt: 'Text plate. Population of Ireland, census of 1841: 8,175,124. Population of Ireland, census of 1851: 6,552,385.',
+        caption: 'Ireland\'s official census counted everyone in the country every ten years. The potato blight struck in 1845 and came back year after year until about 1852.',
+        prompt: 'How many fewer people lived in Ireland in 1851 than in 1841? The census counts people; it does not say why they are gone. What two things happened to the missing people, and what other evidence would you need to know how many of each?' },
+      Object.assign(localMap('topic-6-6.svg', 'Who moved, and who decided? 1750 to 1900',
+        'BeHistorical reference map. Ten numbered arrows join the places people left to the places they went; the color says who decided. Arrows are not routes, and places are approximate.',
+        'Use the colors: which migrations did people choose, which were by contract, and which were forced? Find one arrow whose migrants often came home.'),
+        { alt: 'BeHistorical reference map of the world. Ten numbered arrows: 1, Irish to the United States; 2, Italians to Argentina; 3, Lebanese to the Americas (all blue: chose); 4, convicts from Britain to Australia (slate: sentenced); 5, Japanese to Hawaii; 6, Indians to Mauritius; 7, Indians to the Caribbean; 8, Chinese to Cuba; 9, Chinese to Peru (all bronze: a contract); 10, enslaved Africans to Brazil (plum). Dots mark New York, Buenos Aires, Hawaii, Peru, Mauritius, Macao, Calcutta and Sydney.' })
     ]
   },
   '6.7': {
@@ -451,12 +451,8 @@ const MODULE07_EVIDENCE = {
 };
 
 const DEEP_READINGS = {
-  // 6.2's to 6.5's deep-reading cards are in their hand-owned lesson data
-  // (since the builds of 2026-12-08, 2026-12-12 and 2026-12-13).
-  '6.6': {
-    title: 'Why People Could Go',
-    desc: 'A textbook-depth companion on the four things that had to be true at once before a reason to leave became a journey, why the same steamships that carried migrants out carried the grain that ruined their farms, how land tenure and relief policy rather than a plant disease set the death toll in Ireland, the single clause that separates indenture from both slavery and free labor, and why the largest migrations of the age left almost no statistical trace. Optional, and useful when a checkpoint asks why migration patterns varied.'
-  },
+  // 6.2's to 6.6's deep-reading cards are in their hand-owned lesson data
+  // (since the builds of 2026-12-08, 2026-12-12, 2026-12-13 and 2026-12-14).
   '6.7': {
     title: 'Two Societies, Both Changed',
     desc: 'A textbook-depth companion on what a male-selective migration did to the villages it emptied, why an ethnic enclave is a set of institutions rather than a neighborhood and why exclusion builds one as surely as preference does, how the dictation test let three countries exclude by race with no racial word in the statute, and how labor recruitment composed plural societies whose administrative categories became their political ones. Optional, and useful when a checkpoint asks how migration affected society at both ends.'
@@ -597,21 +593,41 @@ const topics = [
   },
   {
     id: '6.6', slug: 'causes-of-migration', title: 'Causes of Migration', theme: 'Humans and the Environment / Economic Systems',
-    lo: 'Explain how environmental and economic factors contributed to varied patterns of migration from 1750 to 1900.',
+    // Both learning objectives and the four Key Concepts in the CED's own words
+    // (scripts/lib/ced-source/unit-6.js, pp. 121 and 122); the 2026-12-14 build
+    // replaced the paraphrases that stood here (the old lo merged F and G and
+    // dropped "various" and "the development of"; the old kc dropped "both
+    // industrialized and unindustrialized societies", "relocated to cities",
+    // "continued to" and "Chinese and Indian").
+    lo: 'Explain how various environmental factors contributed to the development of varied patterns of migration from 1750 to 1900. Explain how various economic factors contributed to the development of varied patterns of migration from 1750 to 1900.',
     kc: [
-      ['KC-5.4.I', 'Demographic changes challenged established living patterns.'],
-      ['KC-5.4.I.B', 'New transportation encouraged internal, external, urban, and return migration.'],
-      ['KC-5.4.II.A', 'Many migrants relocated freely in search of work.'],
-      ['KC-5.4.II.B', 'Global capitalism relied on coerced and semicoerced migration, including enslavement, indenture, and convict labor.']
+      ['KC-5.4.I', 'Migration in many cases was influenced by changes in demographics in both industrialized and unindustrialized societies that presented challenges to existing patterns of living.'],
+      ['KC-5.4.I.B', 'Because of the nature of new modes of transportation, both internal and external migrants increasingly relocated to cities. This pattern contributed to the significant global urbanization of the 19th century. The new methods of transportation also allowed for many migrants to return, periodically or permanently, to their home societies.'],
+      ['KC-5.4.II.A', 'Many individuals chose freely to relocate, often in search of work.'],
+      ['KC-5.4.II.B', 'The new global capitalist economy continued to rely on coerced and semicoerced labor migration, including enslavement Chinese and Indian indentured servitude, and convict labor.']
     ],
-    cases: ['Irish and Italian migration to the Americas', 'Chinese and Indian indentured labor', 'Convict labor', 'Japanese agricultural workers and Lebanese merchant networks'],
-    first10: ['Steamships and railroads lowered the cost and time of movement just as population growth, industrial labor demand, land pressure, and imperial networks widened the reasons to move.', 'Not all migrants possessed the same freedom. Some chose among difficult options; others signed restrictive indenture contracts; still others were transported through convict or slave systems. A contract can be legal without creating equal bargaining power.', 'Migration patterns included rural-to-urban movement, overseas settlement, seasonal circulation, and return migration. Causes must be explained through both push and pull factors, and through the institutions that shaped choice.'],
+    cases: ['Japanese agricultural workers in the Pacific', 'Lebanese merchants in the Americas', 'Italian industrial workers in Argentina', 'Irish to the United States', 'British engineers and geologists to South Asia and Africa'],
+    // Since the 2026-12-14 build the 6.6 lesson data is hand-owned, as 6.1's to
+    // 6.5's are (assets/data/lesson-6-6-causes-of-migration.js): this script no
+    // longer writes it, and still writes 6.6's renderer config, reading, shell
+    // and room.
+    handOwned: true,
+    presentation: {
+      title: 'Class Slides: A Reason to Leave, a Way to Go',
+      desc: 'Why more people moved between 1750 and 1900 than ever before: too many people for too little land and the Irish potato blight, steamships and railways that carried migrants to cities and back home, the many who chose to go for work, and the many who did not: enslaved, indentured and convict workers. Many chose. Many did not.',
+      url: 'presentation-topic-6-6-student.html'
+    },
+    // Rebuilt in the 2026-12-14 build from documented facts only (claim
+    // ledger): the old room gave a recruit in 1870 choices no source records
+    // ("Demand translated terms", "Organize a group contract"). The file name is
+    // kept so no link breaks.
     scenario: {
-      file: 'the-passage-contract.html', title: 'The Passage Contract', date: 'Calcutta emigration depot, 1870',
-      dilemma: 'A recruiter offers a five-year indenture contract on a Caribbean sugar estate. Decide whether the promised passage and wages justify the restrictions and uncertainty.',
-      roles: ['Prospective indentured worker', 'Family member responsible for household land', 'Colonial emigration agent', 'Returned migrant who completed a contract'],
-      choices: ['Sign the contract and plan to return with savings', 'Refuse and seek work in a growing Indian city', 'Demand translated terms, wage guarantees, and return passage first', 'Organize a group contract to reduce recruiter power'],
-      evidence: ['Indenture expanded after slavery was abolished in much of the British Empire.', 'Recruiters connected labor demand to people facing debt, land pressure, or limited work.', 'Contracts restricted mobility and were often poorly explained or coercively enforced.', 'Steamship routes made long-distance labor migration faster and more regular.']
+      file: 'the-passage-contract.html', title: 'The Passage Contract', date: 'The emigration depot at Calcutta, 1912',
+      dilemma: 'A recruiter has brought a young man from a village in north India to the emigration depot at Calcutta. Before he can be registered to work on a sugar plantation in Fiji, in the Pacific, an officer must read him the terms and witness his signature. You are in the room when it happens.',
+      roles: ['The recruit, a young farm worker whose family owes money and whose share of the land is too small to live on', 'The recruiter, who is paid a fee for every person who signs', 'The registering officer, who must read the terms and witness the signature', 'A man who has come back from Fiji after ten years there'],
+      choices: ['Sign the five-year contract and go to Fiji', 'Refuse to sign and go back to the village', 'Refuse to sign and look for work in Calcutta instead'],
+      evidence: ['The agreement says: five years of work on a plantation, nine hours a day on weekdays and five on Saturdays, at least one shilling a day for a man, and a house free of rent. A worker may go home at his own cost after five years, or free after ten years in the colony.', 'Britain ended slavery in its colonies in the 1830s. Since then, sugar planters in British colonies, Fiji among them since 1879, have hired indentured workers from India.', 'Under the colony\'s law, a worker who leaves the plantation without permission or refuses to work can be fined or jailed. The agreement does not say so.', 'Recruiters are paid for every person who signs. Some have told recruits that Fiji is a district near Calcutta, or that the work is very light.', 'Some workers come home after ten years with savings; most stay in the colony.'],
+      reflection: 'Step out of your role. Answer the four questions from Topic 6.6 about the recruit: why did he think of leaving, how would he go, what pulled him, and who really decided?'
     }
   },
   {
@@ -723,13 +739,7 @@ const moduleArt = (id, slot) => `../assets/images/module-art/unit-6/topic-${id.r
 const TOPIC_ART = '';
 
 const MEDIA = {
-  // 6.2 to 6.5 have no entry: their lesson data is hand-owned and names its own pictures.
-  '6.6': {
-    map: instructionalMap('6.6'),
-    photo: 'Futtle_Rozack.jpg', onCard: 1, onEvidence: 2,
-    photoTitle: 'Register of indentured laborers aboard the Fatel Razack, 1845',
-    photoCaption: 'After abolition, plantations recruited indentured workers from India and China under contracts that limited pay, movement, and return.'
-  },
+  // 6.2 to 6.6 have no entry: their lesson data is hand-owned and names its own pictures.
   '6.7': {
     map: instructionalMap('6.7'),
     photo: 'A_Holiday_in_Chinatown,_San_Francisco_(P._Frenzeny,_Harper\'s,_1880-03-20).jpg', onCard: 1, onEvidence: 1,

@@ -566,88 +566,133 @@ module.exports = {
     ]
   },
   "6.6": {
-    "deck": "Why tens of millions of people moved between 1750 and 1900, how a revolution in transportation, the pressures of industrial capitalism, and the machinery of coerced labor combined to remake the human map of the planet.",
+    "titleHtml": "A Reason to Leave, <em>a Way to Go</em>",
+    "supportHeadings": {
+      "before": "The Story to Hold Onto",
+      "target": "Question for Today"
+    },
+    "padQuestionNumbers": true,
+    "checkBadge": "Check Your Thinking",
+    "checkTitle": "Three Questions, Supported Answers Only",
+    "deck": "Between 1750 and 1900 more people moved, and moved farther, than ever before, because three changes came together: more people than the land at home could feed, steamships and railways that made the trip cheap, fast and two-way, and a world economy that wanted workers. Many chose to go. Many did not.",
     "skillTags": [
       "Causation",
-      "Continuity and Change"
+      "Making Connections"
     ],
     "support": {
-      "beforeYouRead": "As you read, sort every migration you meet into two grids at once. First, the <strong>cause grid</strong>: is a person leaving because of a <strong>push factor</strong> (famine, land pressure, unemployment) or a <strong>pull factor</strong> (jobs, land, higher wages)? Second, the <strong>freedom grid</strong>: how much choice did the migrant actually have, free, semicoerced by contract, or coerced by the state? A single migrant almost always sits on both grids at once, and the best answers name both.",
-      "readingTarget": "By the end you should be able to explain how environmental and economic factors produced varied patterns of migration from 1750 to 1900; use specific evidence, the transportation revolution, the Irish Potato Famine, Italian and Japanese labor migrants, Indian and Chinese indentured workers, and penal transportation, to prove a claim; and connect these movements to the ECN and ENV thematic focus that societies are shaped by how they produce and by the environments they inhabit."
+      "beforeYouRead": "<strong>Four questions for every migration.</strong> As you read, make a table on notebook paper with five columns: <strong>Who moved, Why did they leave?, How did they go?, What pulled them?, and Who decided?</strong> Add a row for each group you meet: the Irish, the Italians, the Japanese, the Lebanese, Indian and Chinese workers, and convicts.",
+      "readingTarget": "Why did more people move between 1750 and 1900 than ever before, and why did some of them have no choice?"
     },
     "vocab": [
-      "Push and Pull Factors",
-      "Transportation Revolution",
-      "Steamships",
-      "Railroads",
-      "Irish Potato Famine",
+      "Migration",
+      "Push Factor",
+      "Pull Factor",
+      "Potato Blight",
+      "Steamship",
+      "Urbanization",
       "Return Migration",
       "Indentured Servitude",
-      "Indian Indentured Labor",
-      "Chinese Migration",
-      "Italian Migration",
-      "Japanese Agricultural Workers",
-      "Lebanese Merchant Networks",
-      "Convict Labor",
-      "Diaspora"
+      "Coerced Labor",
+      "Convict Labor"
     ],
     "sections": [
       {
-        "label": "Causation, KC-5.4.I.B",
-        "heading": "The Machinery of Movement: Steam, Rails, and the Reasons to Leave",
+        "label": "The Question",
+        "heading": "More People on the Move",
         "paragraphs": [
-          "Between 1750 and 1900 people moved in numbers the world had never seen, tens of millions crossing oceans, filling new cities, and circulating between continents in a single lifetime. The scale was new, and so was the machinery that made it possible. A <span class=\"kt\">transportation revolution</span> collapsed the cost, the time, and the danger of long-distance travel. Where a sailing voyage across the Atlantic once took two months and risked disease, storm, and shipwreck, <span class=\"kt\">steamships</span> after mid-century made the crossing in one to two weeks on a fixed, published schedule. <span class=\"kt\">Railroads</span> extended the same logic overland, reaching inland toward the ports and then carrying arrivals deep into continental interiors. For the first time, moving thousands of miles for work became a calculable decision an ordinary family could plan, rather than a once-in-a-lifetime gamble reserved for the desperate or the rich.",
-          "Technology, though, only explains <em>how</em> people moved; it does not explain <em>why</em>. The CED is precise on this point: <strong>new methods of transportation encouraged internal and external migration</strong>, but the reasons for leaving lay in the wider transformation of the world economy. Historians sort those reasons into <span class=\"kt\">push and pull factors</span>. Push factors drove people out of their homes, while pull factors drew them toward particular destinations. The industrialization of agriculture, the enclosure and consolidation of farmland, and rapid population growth created a surplus of rural people across Europe and Asia, men and women who could no longer make a living in the villages where they were born. The steamship did not create that surplus; it gave it somewhere to go, connecting regions of desperate labor supply to regions of hungry labor demand.",
-          "The <span class=\"kt\">Irish Potato Famine</span> of 1845 to 1852 is the classic push factor. When potato blight destroyed the staple crop of Ireland's rural poor, roughly a million people died of starvation and disease, and another million or more emigrated within a decade, most to the United States and Britain. Famine did not merely make people <em>want</em> to leave; combined with cheap steam passage and established shipping lines, it made mass departure physically achievable for the poorest households. The same underlying logic operated across southern Europe, Scandinavia, and East Asia, where repeatedly subdivided farms and the spread of cash-crop economies left growing populations with too little land. Environmental shock and economic pressure together turned emigration from an unusual event into an expected stage of life for millions.",
-          "Pull factors worked in the opposite direction, and they were just as concrete. Industrializing economies and settler frontiers demanded labor: railroads to lay, mines to dig, plantations to harvest, and factories to staff around the clock. The California and Australian gold rushes, the sugar estates of the Caribbean, and the exploding cities of the Americas all advertised wages far above what a peasant could earn at home. Because steamships shrank both the cost and the risk of the journey, migration also became increasingly reversible: many workers practiced <span class=\"kt\">return migration</span>, crossing to earn and then circulating home with their savings rather than settling permanently. Migration in this era, in short, became a deliberate economic strategy, a way to move labor toward capital, and not simply a one-way escape from crisis."
+          "Topic 6.5 ended with a line: goods were not the only thing the new steamships carried. Today's question is why more people moved between 1750 and 1900 than ever before, and why some of them had no choice.",
+          "<span class=\"kt\">Migration</span> means moving to live or work in a new place, across an ocean or just from a farm to a city. In the 1800s people crossed oceans and moved into cities in greater numbers than ever before. A historian who added up the long-distance migrations from 1846 to 1940 found three great streams, each of roughly fifty million people: Europeans to the Americas; Indians and southern Chinese to Southeast Asia, the shores of the Indian Ocean and the islands of the South Pacific; and northern Chinese, Russians, Koreans and Japanese to Manchuria, Siberia and Central Asia. Those totals run past 1900, but they show something true of the whole period: <strong>the Atlantic was one stream of three, not the whole story.</strong>",
+          "Historians sort the causes of a migration into two kinds. A <span class=\"kt\">push factor</span> is a reason to leave home: hunger, too little land, war. A <span class=\"kt\">pull factor</span> is a reason to go to one place in particular: work, wages, land. For every migration in this reading, ask four questions: <strong>Why did they leave? How did they go? What pulled them? Who decided?</strong>"
         ],
         "callout": {
-          "label": "AP Skill, Causation",
-          "html": "The CED states that <strong>new methods of transportation encouraged internal and external migration</strong>. On the exam, name transportation as the <em>enabling</em> cause and the economy as the <em>driving</em> cause, steamships made movement cheap, but famine, land pressure, and labor demand supplied the motive. A response that separates <strong>push factors from pull factors</strong> and shows how the new technology physically connected the two will out-score one that merely lists who moved and where."
+          "label": "AP Thinking, Causation",
+          "html": "The College Board asks you to explain how <strong>environmental factors</strong> and <strong>economic factors</strong> caused different patterns of migration. An environmental factor is about the land and the people it has to feed: a crop failure, too many people for too little land. An economic factor is about work and money: jobs, wages, planters who need workers. Most migrations had both."
         }
       },
       {
-        "label": "Continuity and Change, KC-5.4.II.A",
-        "heading": "In Search of Work: The World's Voluntary Migrants",
+        "label": "The Push",
+        "heading": "Too Many People, Not Enough Land",
         "paragraphs": [
-          "The CED opens its account of the migrants themselves with a plain but crucial claim: <strong>migrants relocated in search of work</strong>. Many did so freely, weighing the opportunities in front of them and choosing where to go. These voluntary migrants were not a footnote to the coerced systems that ran alongside them, they were the single largest stream of movement in the entire era. They also proved the most transformative in the long run, because free migrants tended to bring families, put down roots, and build enduring communities and commercial networks that permanently reshaped the receiving societies of the Americas, the Pacific rim, and the world's great port cities.",
-          "<span class=\"kt\">Italian migration</span> illustrates the pattern vividly. From the 1870s onward, millions left the impoverished Italian south for the Americas, the United States above all, but also in enormous numbers Argentina and Brazil, where farmland was cheap and labor was scarce. Many Italians were seasonal migrants nicknamed <em>golondrinas</em>, or \"swallows,\" who crossed the Atlantic each year to harvest the South American wheat and grape crops and then returned home for the European planting season. Their pattern demonstrates that voluntary migration was frequently circular rather than permanent, and that the falling price of steam travel had made even ocean-crossing seasonal commuting a rational choice, something unthinkable a single generation earlier.",
-          "Across the Pacific, <span class=\"kt\">Japanese agricultural workers</span> followed a parallel logic. After the Meiji government relaxed centuries-old emigration restrictions in the late nineteenth century, Japanese laborers traveled first to the sugar plantations of Hawaii and then onward to California, Peru, and Brazil, chasing wages that dwarfed what rural Japan could offer. Much <span class=\"kt\">Chinese migration</span> was likewise voluntary in its origins: Chinese laborers streamed to the California and Australian goldfields and to the great railroad construction projects of North America, financing their passage through family savings, clan associations, and credit networks rather than through binding indenture contracts. These migrants moved as calculating economic actors, not as passive cargo, and their remittances and return journeys tied distant Pacific economies together. Their presence also provoked backlash: host governments increasingly answered these free Asian arrivals with exclusion laws, such as the United States' Chinese Exclusion Act of 1882, showing that voluntary migration reshaped politics as well as labor markets.",
-          "Trade drew still other migrants across the same shrinking world. <span class=\"kt\">Lebanese merchant networks</span>, spreading outward from the Ottoman province of Mount Lebanon, established peddling routes and permanent commercial communities across West Africa, the Americas, and the Caribbean, stitching distant markets together through ties of kinship and religion. Together these voluntary streams produced a lasting <span class=\"kt\">diaspora</span> geography, the Chinatowns, Little Italies, and Lebanese trading colonies whose descendants remain prominent today. Yet the word \"voluntary\" describes a spectrum, not an absolute. A landless Sicilian peasant or a debt-burdened Japanese farmer choosing between destitution at home and grueling labor abroad was choosing among sharply constrained options, a nuance the AP exam consistently rewards students for recognizing."
+          "Between 1750 and 1900 the number of people in the world grew faster than ever before. Europe had about 190 million people in 1800 and over 400 million by 1900. China's population about doubled in the 1700s, to about 300 million. In farming villages, more children meant the family land was split into smaller and smaller pieces, until a piece could no longer feed a family. That happened in countries with factories and in countries with almost none. Then one bad harvest could turn a hard life into a crisis.",
+          "<strong>Ireland</strong> had few factories. Most poor Irish families rented tiny plots of land, and they grew potatoes because a small field of potatoes could feed a family when nothing else could. In 1845 a disease of the potato, the <span class=\"kt\">potato blight</span>, began to rot the crop in the ground. It came back year after year. From 1845 to 1852 about a million people died, and more than a million left, most of them for the United States, Britain and Canada. Ireland had 8.2 million people in 1841 and 6.6 million in 1851. <strong>The blight was the environment; the reason so many families had nothing else to eat was how they lived on the land.</strong>",
+          "Pushes came from other places too. In <strong>southern China</strong>, too many people farmed too little land, and war, including the Taiping Rebellion, sent men from the coasts of Guangdong and Fujian overseas. In <strong>Mount Lebanon</strong>, then part of the Ottoman Empire, families lived by raising silk for French mills; when silk prices fell in the 1890s, people left. In <strong>rural Japan</strong> in the 1880s, falling crop prices and heavy land taxes cost many farmers their land."
         ],
         "callout": {
-          "label": "AP Skill, Continuity and Change",
-          "html": "The CED emphasizes that <strong>migrants relocated in search of work</strong> and that these newcomers both maintained and transformed the cultures of their destinations. A strong answer treats \"voluntary\" with care: explain that free migration was <em>genuinely</em> free, people chose their destinations and often returned home, while acknowledging that economic desperation narrowed the range of real choices. Naming a specific diaspora, such as Italians in Argentina or Lebanese traders in West Africa, converts a vague generalization into scorable evidence."
+          "label": "AP Thinking, Causation",
+          "html": "The College Board says population change challenged old ways of living in <strong>both industrialized and unindustrialized societies</strong>. Ireland, southern China, Mount Lebanon and rural Japan had few factories, and all of them sent migrants. So a push to leave was not only a story about factory countries."
         }
       },
       {
-        "label": "Argumentation, KC-5.4.II.B",
-        "heading": "Contracts, Coasts, and Convicts: The New Systems of Coerced Labor",
+        "label": "The Way",
+        "heading": "Steam and Rails: Cheaper, Faster and Two-Way",
         "paragraphs": [
-          "Not everyone who moved did so freely. The CED is blunt about this: <strong>global capitalism relied on coerced and semicoerced labor migration</strong>, including systems of enslavement, indenture, and convict labor. The timing is the key to understanding why. As Britain and other European empires abolished first the transatlantic slave trade and then slavery itself, Britain in 1807 and 1833, the owners of tropical plantations faced a sudden and severe labor crisis. Sugar, coffee, and rubber still had to be produced, and the profits still depended on cheap, controllable workers. Rather than raise wages to attract free labor, planters and colonial states invented new systems that manufactured docile, low-cost workforces under the respectable cover of legal contracts.",
-          "<span class=\"kt\">Indentured servitude</span> was by far the largest of these systems. Under it, a worker signed a contract binding them to labor on a specific estate for a fixed term, usually five years, in exchange for passage, housing, and a set wage; at the end they were in theory free to stay or go. <span class=\"kt\">Indian indentured labor</span> became the global template. From the 1830s onward, well over a million Indians were shipped to sugar colonies including Mauritius, Trinidad, British Guiana, Fiji, and Natal in South Africa. Recruiters deliberately targeted people already crushed by debt, drought, or the loss of land, and the contracts, routinely signed by workers who could not read them, restricted movement and were enforced by criminal penalty rather than ordinary civil law.",
-          "<span class=\"kt\">Chinese migration</span> supplied a second major indenture stream, often called the \"coolie\" trade by contemporaries. Chinese laborers were carried in enormous numbers to the guano islands and sugar estates of Peru and to the plantations of Spanish Cuba, frequently recruited through deception, debt, or outright kidnapping. Conditions on the Pacific voyage were so brutal that mortality sometimes rivaled that of the earlier Atlantic slave ships, and on arrival many workers found themselves resold and confined with little hope of ever returning. Here the line between a labor \"contract\" and outright coercion nearly disappears, a reminder that a document can be perfectly legal and still leave one party with almost no genuine bargaining power.",
-          "At the coercive extreme stood <span class=\"kt\">convict labor</span>. Empires transported prisoners across the world to build, garrison, and populate distant colonies: Britain sent roughly 160,000 convicts to Australia between 1788 and 1868, and France later shipped prisoners to penal settlements in New Caledonia and French Guiana. Convicts had no contract, no wage, and no choice whatsoever. Placed side by side, these systems reveal a continuous spectrum of unfreedom, the free Italian \"swallow\" who could go home, the semicoerced Indian indentured worker locked into a five-year term, and the transported convict stripped of all agency, every one of them mobilized to serve the same expanding, profit-driven capitalist economy. The sharpest AP argument treats migration in this era not as a simple binary of free versus forced, but as a graduated continuum of coercion in the service of global production."
+          "On the crossing from Liverpool, in England, to New York, an emigrant's voyage took about 40 days in the 1850s, under sail. By the late 1860s, on a <span class=\"kt\">steamship</span>, it took about 12 days, and steamships left on a timetable instead of waiting for the wind. Railways carried people from villages to ports, and from ports to cities. Two things followed.",
+          "<strong>Migrants went to cities.</strong> Buenos Aires, Argentina's capital and port, grew from about 180,000 people in 1869 to well over 600,000 in 1895, and nearly half of them had been born in Europe, most in Italy or Spain. Millions more moved inside their own countries, from farms to factory towns. This movement into cities is called <span class=\"kt\">urbanization</span>, and migration was one of the main reasons the world's cities grew so much in the 1800s.",
+          "<strong>Migrants could come home.</strong> A trip that took two weeks instead of six could be made more than once. Going home again, for a season or for good, is called <span class=\"kt\">return migration</span>. Many Italians who worked in Argentina's cities and wheat fields went home to Italy with their savings. Some crossed every year for Argentina's harvest, which comes during Italy's winter, and Argentines called them <em>golondrinas</em>, swallows, after the birds that fly south and back. Many Japanese workers went home from Hawaii, and many Lebanese merchants went home from the Americas and built new houses in their villages with what they had earned."
         ],
         "callout": {
-          "label": "AP Skill, Argumentation",
-          "html": "The CED ties these systems directly to the <strong>demand for labor that followed the abolition of slavery</strong>. A top-scoring argument first establishes the causation, abolition created a labor vacuum that indenture and convict systems rushed to fill, and then complicates it by placing migration on a <em>continuum of coercion</em> rather than a clean free/forced binary. Backing the claim with a specific system, such as Indian indenture to Fiji, Chinese labor to Peru, or British convicts to Australia, is the difference between stating the pattern and actually proving it."
+          "label": "AP Thinking, Causation",
+          "html": "Steam did not make anyone want to leave. It changed <strong>where</strong> migrants went (to cities, because that is where the ships and railways ended and where the jobs were) and <strong>whether they could come back</strong>. A cheaper, faster trip turned a one-way goodbye into a trip a worker could make more than once."
+        }
+      },
+      {
+        "label": "Chose to Go",
+        "heading": "Going for Work",
+        "paragraphs": [
+          "The College Board says that many people <strong>chose freely</strong> to move, often in search of work. Irish men who survived the famine built railways and worked on docks and in factories in the United States, Irish women worked as servants in its cities, and relatives who had gone first often sent home the money for the next ticket. Italians worked in the workshops, building sites and port of Buenos Aires.",
+          "From 1885 to 1894, about 29,000 Japanese went to work on Hawaii's sugar plantations under an agreement between the governments of Japan and Hawaii. They signed three-year contracts. Lebanese merchants crossed to Brazil, Argentina, the United States and Mexico and peddled goods from town to town.",
+          "Not only the poor moved. British engineers went to India to build its railways, and British geologists went to map its coal and minerals; others went to the mines of southern Africa. Most migrants of every kind were young men."
+        ],
+        "callout": {
+          "label": "AP Thinking, Causation",
+          "html": "<em>Chose freely</em> does not mean nothing pushed them. An Irish family that left during the famine chose to go, but hunger made the choice. When you explain a migration, give the push <strong>and</strong> the pull: the reason to leave home and the reason to go to that place."
+        }
+      },
+      {
+        "label": "Bound to Go",
+        "heading": "Many Did Not Choose",
+        "paragraphs": [
+          "But the College Board says the new world economy <strong>continued</strong> to rely on <span class=\"kt\">coerced labor</span>, work people were forced to do, and on people who were half free and half forced. Continued means it was not new, and it did not end when the slave trade was banned.",
+          "<strong>Enslavement continued.</strong> Britain banned its slave trade in 1807 and the United States in 1808, but about 2.8 million more enslaved Africans were landed in the Americas before the trade ended in the 1860s, most of them in Brazil and Cuba. Slavery itself lasted in Cuba until 1886 and in Brazil until 1888.",
+          "<strong>Indenture grew where slavery ended.</strong> Britain ended slavery in most of its colonies in 1834, fully in 1838 (Topic 5.1). Sugar planters in Mauritius, an island in the Indian Ocean, and in British Guiana and Trinidad in the Caribbean, wanted workers to replace the people they had enslaved, and recruiters in India signed up poor men and women to go. This was <span class=\"kt\">indentured servitude</span>: a worker signed a contract to work for one employer for a set number of years, usually five, in return for the voyage, a wage, a place to live and, after ten years, a free passage home. But the contract had teeth. A worker who left the estate or refused to work could be fined or jailed, and the agreements recruits signed in India did not say so. More than a million Indians went as indentured workers between 1834 and 1917, almost half a million of them to Mauritius. Some went home when they could; most stayed.",
+          "<strong>Chinese workers</strong> were indentured too. From 1847 to 1874, about 125,000 reached Cuba, and about 100,000 reached Peru from 1849 to 1874, on contracts of eight years, most of them shipped through Macao, on China's south coast. Many had been tricked or kidnapped, and many died on the voyage. In Peru, some were sent to dig guano, the dried bird droppings Peru sold as fertilizer (Topic 6.4), on islands off its coast. The trade ended in 1874, the year a Chinese government commission went to Cuba and questioned the workers about how they had been treated.",
+          "<strong>Convicts</strong> were sent, not asked. <span class=\"kt\">Convict labor</span> is work done by prisoners as part of their sentence. Britain shipped more than 162,000 convicts to Australia between 1788 and 1868 to work and to build a colony. India's British rulers sent convicts to the Andaman Islands from 1858, and Russia sent exiles to Siberia."
+        ],
+        "callout": {
+          "label": "AP Thinking, Making Connections",
+          "html": "To make a connection, explain how one development relates to another. <strong>The end of slavery in Britain's colonies relates to the growth of Indian indenture:</strong> planters who could no longer own workers still wanted cheap labor for their sugar, and the indenture contract was how they got it. One development made the other much more likely."
+        }
+      },
+      {
+        "label": "Put It Together",
+        "heading": "Many Chose. Many Did Not.",
+        "paragraphs": [
+          "Mass migration happened when three things came together: <strong>a reason to leave</strong> (more people than the land could feed, crop failure and war), <strong>a way to go</strong> (steamships and railways that made the trip cheap, fast and two-way), and <strong>work at the other end</strong> (factories, mines, plantations and growing cities that wanted workers). Environmental, economic and technological causes worked together.",
+          "What sorted the patterns was <strong>who decided</strong>. Many chose freely, often for work, and many of them came home. Many signed contracts that bound them for years. Many were sentenced or enslaved. <strong>A reason to leave, a way to go, and work at the other end. Many chose. Many did not.</strong>",
+          "In Topic 6.7: millions arrived somewhere new, and millions of families were left behind. What changed for both?"
+        ],
+        "callout": {
+          "label": "AP Thinking, Causation",
+          "html": "Use this shape for any migration: \"<strong>Because ___ (the push), ___ (who) left ___ for ___, where ___ (the pull) wanted workers. They went by ___, and ___ decided whether they went (they chose / a contract / a sentence / slavery).</strong>\""
         }
       }
     ],
-    "takeaway": "Topic 6.6 is one argument in three acts. First, the machinery changed: steamships and railroads made mass movement cheap and fast, while famine, land pressure, and industrial labor demand supplied the push and pull. Second, most migrants moved to find work, Italians to Argentina, Japanese to Hawaii, Lebanese traders across three continents, building diasporas that permanently reshaped their new homes. Third, capitalism also ran on coercion: as slavery ended, Indian and Chinese indentured contracts and convict transportation filled the labor gap along a graduated continuum of unfreedom. New reasons to leave, new means to travel, and old hierarchies of control, that is Economic Systems and the Environment from 1750 to 1900.",
+    "takeaway": "Between 1750 and 1900 more people moved, and moved farther, than ever before. Population growth left too many people for too little land, in industrial and unindustrial societies alike, and crises like the Irish potato blight turned hardship into flight. Steamships and railways made the trip cheaper and faster, carried migrants to growing cities such as Buenos Aires, and let many return home, like Italian workers in Argentina and Japanese workers in Hawaii. Many chose freely to go, often for work. But the world economy continued to rely on coerced and semicoerced labor: enslavement in Brazil and Cuba, Chinese and Indian indentured servitude, which grew after Britain ended slavery in its colonies, and convict labor. A reason to leave, a way to go, and work at the other end. Many chose. Many did not.",
     "questions": [
       {
-        "skill": "Evidence Usage",
-        "text": "Choose ONE migrant group from the reading, Irish famine emigrants, Italian golondrinas, Japanese agricultural workers, Indian indentured laborers, or transported convicts, and describe the specific conditions that set them in motion. What does your example reveal about whether their migration was pushed, pulled, or coerced?"
+        "skill": "Causation",
+        "text": "Choose the Irish or ONE other group from the reading that chose to go. Explain one environmental factor that pushed them to leave and one economic factor that pulled them to where they went.",
+        "placeholder": "The ___ left because ___ (environmental push). They went to ___ because ___ (economic pull)..."
       },
       {
         "skill": "Causation",
-        "text": "Explain how the transportation revolution and the demand for labor worked together to produce mass migration between 1750 and 1900. Why is it more accurate to call steamships and railroads the enabling cause rather than the driving cause of this movement?"
+        "text": "Explain how steamships and railways changed migration in TWO ways: where migrants went, and whether they could come home. Use one example from the reading.",
+        "placeholder": "Steamships and railways made the trip ___, so migrants went to ___. They also ___, for example..."
       },
       {
-        "skill": "Argumentation",
-        "text": "Make a defensible claim about the relationship between the abolition of slavery and the rise of indentured and convict labor systems. Then identify one piece of evidence that complicates the simple distinction between \"free\" and \"forced\" migration in this era."
+        "skill": "Making Connections",
+        "text": "Explain how the end of slavery in Britain's colonies relates to the growth of Indian indentured servitude. Then explain one way indentured workers were not fully free.",
+        "placeholder": "After Britain ended slavery in its colonies, planters ___, so ___. Indentured workers were not fully free because..."
       }
     ]
   },

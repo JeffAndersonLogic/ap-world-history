@@ -677,24 +677,52 @@ module.exports = [
     ],
     note: 'The map shows only the places this topic names. Arrows join two places; they are not routes. Shaded regions mark places, not borders, and are approximate.'
   },
+  // Rebuilt 2026-12-14 from the 6.6 story (docs/TOPIC-6-6-STORY-DRAFT.md): one
+  // arrow per migration the story tells, coloured by who decided (gold chose,
+  // bronze a contract, plum enslaved, slate sentenced). The old map ran to 1914,
+  // added pogroms and gold rushes the story does not teach, and drew a Pacific
+  // crossing the long way round the world; the Pacific arrows now leave the
+  // right edge, which is the same ocean as the left.
   {
     id: 'topic-6-6',
     code: 'Topic 6.6',
-    title: 'Causes of Migration, c. 1850-1914',
-    subtitle: 'Topic 6.6 · Why people left',
-    highlights: [
-      { zone: 'europe', label: 'PUSH: EUROPE', tone: 'slate', legend: 'Famine, land pressure, and pogroms in Europe' },
-      { zone: 'eastAsia', label: 'PUSH: CHINA', tone: 'plum', legend: 'War and hardship in southern China' },
-      { zone: 'southAsia', label: 'PUSH: INDIA', tone: 'bronze', legend: 'Famine and indenture recruiting in India' },
-      { zone: 'unitedStates', label: 'PULL: AMERICAS', tone: 'gold', legend: 'Wage work and land in the Americas' },
-      { zone: 'caribbean', label: 'PULL: PLANTATIONS', tone: 'sand', legend: 'Plantations needing labor after abolition' },
-      { zone: 'australia', label: 'PULL: PACIFIC', tone: 'sage', legend: 'Gold rushes and settler colonies' }
+    title: 'Who Moved, and Who Decided? 1750 to 1900',
+    subtitle: 'Topic 6.6 \u00b7 Causes of Migration',
+    points: [
+      { at: [-74, 40.7], label: 'New York', side: 'left' },
+      { at: [-58.38, -34.6], label: 'Buenos Aires', side: 'left' },
+      { at: [-157.9, 21.3], label: 'Hawaii', note: 'arrow 5 arrives here', side: 'right' },
+      { at: [-77.1, -12], label: 'Peru', note: 'arrow 9 arrives here', side: 'left' },
+      { at: [57.5, -20.2], label: 'Mauritius', side: 'right' },
+      { at: [113.5, 22.2], label: 'Macao', side: 'right' },
+      { at: [88.36, 22.57], label: 'Calcutta', side: 'left' },
+      { at: [151.2, -33.9], label: 'Sydney', side: 'right' }
     ],
     flows: [
-      { from: 'europe', to: 'unitedStates', label: 'European emigration west' },
-      { from: 'southAsia', to: 'caribbean', label: 'indentured labor', bow: -0.16 },
-      { from: 'eastAsia', to: 'unitedStates', label: 'Chinese migration across the Pacific', bow: 0.3 }
-    ]
+      { from: [-8, 53.3], to: [-74, 40.7], tone: 'sky', label: 'Irish to the United States', bow: -0.12 },
+      { from: [9, 44.4], to: [-58.38, -34.6], tone: 'sky', label: 'Italians to Argentina', bow: 0.1 },
+      { from: [35.8, 33.9], to: [-46.6, -23.5], tone: 'sky', label: 'Lebanese to the Americas', bow: 0.18 },
+      { from: [-0.1, 51.5], to: [151.2, -33.9], via: [[18, -30], [100, -31]], tone: 'slate', label: 'Convicts to Australia' },
+      { from: [132.5, 34.4], to: [179, 22], tone: 'bronze', label: 'Japanese to Hawaii', bow: 0.15 },
+      { from: [88.36, 22.57], to: [57.5, -20.2], tone: 'bronze', label: 'Indians to Mauritius', bow: -0.25 },
+      { from: [88.36, 22.57], to: [-61.5, 10.6], via: [[22, -31], [-15, -8]], tone: 'bronze', label: 'Indians to Trinidad and British Guiana' },
+      { from: [113.5, 22.2], to: [-82.4, 23.1], via: [[28, -26], [-5, 3]], tone: 'bronze', label: 'Chinese to Cuba' },
+      { from: [113.5, 22.2], to: [179, -8], tone: 'bronze', label: 'Chinese to Peru', bow: -0.12 },
+      { from: [3, 6.4], to: [-38.5, -13], tone: 'plum', label: 'Enslaved Africans to Brazil', bow: 0.15 }
+    ],
+    legend: [
+      { kind: 'flow', step: 1, tone: 'sky', text: 'Irish to the United States: chose' },
+      { kind: 'flow', step: 2, tone: 'sky', text: 'Italians to Argentina: chose; many came home' },
+      { kind: 'flow', step: 3, tone: 'sky', text: 'Lebanese to the Americas: chose; many came home' },
+      { kind: 'flow', step: 4, tone: 'slate', text: 'Convicts to Australia, 1788 to 1868: sentenced' },
+      { kind: 'flow', step: 5, tone: 'bronze', text: 'Japanese to Hawaii: three-year contracts' },
+      { kind: 'flow', step: 6, tone: 'bronze', text: 'Indians to Mauritius: five-year contracts' },
+      { kind: 'flow', step: 7, tone: 'bronze', text: 'Indians to the Caribbean: five-year contracts' },
+      { kind: 'flow', step: 8, tone: 'bronze', text: 'Chinese to Cuba: eight-year contracts' },
+      { kind: 'flow', step: 9, tone: 'bronze', text: 'Chinese to Peru: eight-year contracts' },
+      { kind: 'flow', step: 10, tone: 'plum', text: 'Enslaved Africans to Brazil after 1807' }
+    ],
+    note: 'Blue: chose. Bronze: a contract. Plum: enslaved. Slate: sentenced. Arrows join two places; they are not routes. Arrows 5 and 9 cross the Pacific: the map\u2019s right edge and left edge are the same ocean.'
   },
   {
     id: 'topic-6-7',
