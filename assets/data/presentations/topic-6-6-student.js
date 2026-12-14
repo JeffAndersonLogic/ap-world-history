@@ -239,7 +239,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         },
         "after": {
           "tag": "Late 1860s · Steam",
-          "title": "About 12 days.",
+          "title": "About 14 days.",
           "text": "Steamships crossed faster and sailed on a timetable, so a migrant could plan the trip."
         }
       }

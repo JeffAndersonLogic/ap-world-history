@@ -192,7 +192,7 @@ a hard life into a crisis.
 - **Rural Japan** in the 1880s: falling crop prices and heavy land taxes cost many farmers their land.
 
 **III. Steam and rails: cheaper, faster and two-way.** On the Liverpool to New York crossing, an emigrant
-voyage took about 40 days in the 1850s, under sail. By the late 1860s, on steamships, it took about 12
+voyage took about 40 days in the 1850s, under sail. By the late 1860s, on steamships, it took about 14
 days, and the steamers sailed on a timetable. Railways carried people from villages to ports and from
 ports to cities. Two things followed.
 - **Migrants went to cities.** Buenos Aires grew from about 180,000 people in 1869 to well over 600,000 in
@@ -280,7 +280,7 @@ penalties).
 | Europe about 190 million (1800) to over 400 million (1900); China about doubled in the 1700s, to about 300 million | KC-5.4.I | **Demographic change**, in industrial and unindustrial societies alike. |
 | Ireland 1845 to 1852: blight, about a million dead, more than a million left; 8.2 million (1841) to 6.6 million (1851) | KC-5.4.I; LO F; CED example: Irish to the United States | An **environmental push**, made deadly by how people lived on the land. |
 | Southern China (land and war), Mount Lebanon (silk prices), rural Japan (prices and taxes) | KC-5.4.I ("unindustrialized societies") | Pushes came from **societies without factories** too. |
-| Liverpool to New York, about 40 days (1850s, sail) to about 12 (late 1860s, steam) | KC-5.4.I.B | The **way**: cheaper, faster, on a timetable. |
+| Liverpool to New York, about 40 days (1850s, sail) to about 14 (late 1860s, steam) | KC-5.4.I.B | The **way**: cheaper, faster, on a timetable. |
 | Buenos Aires, about 180,000 (1869) to well over 600,000 (1895), nearly half born in Europe | KC-5.4.I.B ("relocated to cities ... urbanization") | Migrants **went to cities**. |
 | Italians returning from Argentina (the *golondrinas*); Japanese from Hawaii; Lebanese from the Americas | KC-5.4.I.B ("return"); CED examples: all three | Steam made migration **two-way**. |
 | Irish railway, dock, factory and household work, tickets sent by relatives; Italians in Buenos Aires workshops; Japanese on three-year contracts, about 29,000 (1885 to 1894); Lebanese peddlers; British engineers and geologists | KC-5.4.II.A; CED examples | **Many chose**, often for work, and not only the poor. |
@@ -379,7 +379,7 @@ The claims most likely to be wrong, by the defect classes Units 2 to 6.5 kept fi
   Australian National University, 1958), Appendix F, pp. 497 to 499; any other document an Evidence Lab card or slide quotes.
 - **Dates and numbers:** McKeown's three streams (1846 to 1940); Europe 1800 and 1900; China 1700 and 1800;
   Ireland 1845 to 1852, about a million dead and more than a million gone, 8.2 and 6.6 million; Hatton's
-  40 and 12 days; Buenos Aires 1869 and 1895 and its European-born share; Japanese 1885 to 1894, about
+  40 and 14 days; Buenos Aires 1869 and 1895 and its European-born share; Japanese 1885 to 1894, about
   29,000, three-year contracts; 2.8 million after 1807; Cuba 1886, Brazil 1888; Britain's abolition 1834
   and 1838; Indian indenture 1834 to 1917, more than a million, almost half a million to Mauritius;
   Chinese to Cuba 1847 to 1874 (about 125,000) and Peru 1849 to 1874 (about 100,000), eight-year

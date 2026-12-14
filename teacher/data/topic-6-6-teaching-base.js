@@ -99,7 +99,7 @@ window.BEHISTORICAL_TEACHING = {
         'Societies with few factories: southern China, Mount Lebanon, rural Japan'
       ] },
       { label: 'III', title: 'Steam and rails: cheaper, faster and two-way', kc: 'KC-5.4.I.B', points: [
-        'Liverpool to New York: about 40 days (1850s, sail) to about 12 (late 1860s, steam)',
+        'Liverpool to New York: about 40 days (1850s, sail) to about 14 (late 1860s, steam)',
         'To the cities: Buenos Aires, about 180,000 (1869) to well over 600,000 (1895)',
         'There and back: Italians from Argentina, Japanese from Hawaii, Lebanese from the Americas'
       ] },
@@ -482,23 +482,23 @@ window.BEHISTORICAL_TEACHING = {
       template: {
         date: 'Steam',
         before: { tag: '1850s · Sail', title: 'About 40 days.', text: 'A sailing ship left when the wind and the cargo allowed, and the passage was long and dangerous.' },
-        after: { tag: 'Late 1860s · Steam', title: 'About 12 days.', text: 'Steamships crossed faster and sailed on a timetable, so a migrant could plan the trip.' }
+        after: { tag: 'Late 1860s · Steam', title: 'About 14 days.', text: 'Steamships crossed faster and sailed on a timetable, so a migrant could plan the trip.' }
       },
       notes: {
         minutes: 2,
         keys: [
           'Liverpool to New York: about 40 days under sail (1850s)',
-          'About 12 days by steam (late 1860s)',
+          'About 14 days by steam (late 1860s)',
           'Steamers kept a timetable',
           'Railways: village to port, port to city',
           'Cheaper, faster, and possible to repeat'
         ],
         land: [
-          'On the Liverpool to New York crossing, an emigrant voyage took about 40 days in the 1850s, under sail. By the late 1860s, on steamships, it took about 12 days, and the steamers sailed on a timetable (the economic historians Timothy Hatton and Jeffrey Williamson).',
+          'On the Liverpool to New York crossing, an emigrant voyage took about 40 days in the 1850s, under sail. By the late 1860s, on steamships, it took about 14 days, and the steamers sailed on a timetable (the economic historian Timothy Hatton\'s averages of emigrant voyages).',
           'Railways carried people from villages to ports and from ports to cities. The trip got cheaper and safer as well as shorter.',
           'Two things followed, and they are KC-5.4.I.B\'s two halves: migrants went to cities, and migrants could come home. The next two slides take them in turn.'
         ],
-        ask: 'If a crossing takes 12 days instead of 40, what becomes possible that was not before?',
+        ask: 'If a crossing takes 14 days instead of 40, what becomes possible that was not before?',
         listenFor: 'Going for a season or a few years and coming back; making the trip more than once.'
       }
     },
@@ -886,7 +886,7 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'This is the slide the lesson drives toward. Show it, then hide it and have students redraw the six rows from memory.',
           'The columns are the reasoning move: the push (learning objective F\'s environmental factors, and some economic ones), the pull (learning objective G\'s economic factors), who decided (the variable that sorts the patterns), and came home (KC-5.4.I.B\'s return). The rows are the Key Concepts: the Irish and Italians chose (KC-5.4.II.A); the Japanese, Indians, Chinese and convicts are KC-5.4.II.B\'s semicoerced and coerced labor.',
-          'Ask which row is missing: enslaved Africans, about 2.8 million landed in Brazil and Cuba after the bans of 1807 and 1808. None chose, and none came home. They belong on any honest board.',
+          'Ask which row is missing: enslaved Africans, about 2.8 million landed in the Americas after the bans of 1807 and 1808, most in Brazil and Cuba. None chose, and none came home. They belong on any honest board.',
           'The cells stay short labels on purpose. Checkpoint 2 asks students to explain the chain; the board does not do that for them.',
           'Myths, corrected from these rows. "Migrants were all poor": the merchants and engineers on the spectrum. "Migration was one way": the "came home" column. "Most were forced": two of six rows chose, and the three streams were full of people who chose. "Indenture was slavery" or "a free contract": it had a term and a wage, and penalties for leaving. "The blight alone caused the Irish migration": the push cell says famine and tiny farms. "The Atlantic was the whole story": three rows cross other oceans.'
         ],

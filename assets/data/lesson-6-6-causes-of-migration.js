@@ -189,7 +189,7 @@ window.BEHISTORICAL_LESSON = {
       {
         title: "Steam and Rails: Cheaper, Faster, Two-Way",
         bullets: [
-          "**Faster:** Liverpool to New York took an emigrant about 40 days in the 1850s, under sail; by the late 1860s, on a **steamship**, about 12. Steamships left on a timetable.",
+          "**Faster:** Liverpool to New York took an emigrant about 40 days in the 1850s, under sail; by the late 1860s, on a **steamship**, about 14. Steamships left on a timetable.",
           "**To cities:** Buenos Aires grew from about 180,000 people in 1869 to well over 600,000 in 1895, and nearly half had been born in Europe. Millions more moved from farms to factory towns in their own countries. This growth of cities is **urbanization**.",
           "**And back:** a shorter trip could be made more than once. Going home again, for a season or for good, is **return migration**."
         ],
