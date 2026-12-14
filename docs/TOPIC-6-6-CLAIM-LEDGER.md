@@ -87,4 +87,9 @@ extracted.
 
 ## Review findings
 
-(Filled in Phase 9.)
+Pass 1 (packet `review1`, captured 2026-12-14): two reviewers, page truth (cheaper model) and history
+(default model), launched together. Both were cut off by the account's usage limit before reporting
+and were resumed, not relaunched, after the limit reset at 05:50 UTC. Before the pass reported,
+`report-absolutes.js` flagged the deep reading's "the Irish cottier had ... nothing else at all" and
+"nothing else yields enough on that ground"; both were narrowed (the blight also killed in Flanders and
+the Highlands, far fewer; the potato fed more people per acre than any other crop).
