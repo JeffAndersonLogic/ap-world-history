@@ -718,8 +718,8 @@ module.exports = [
       { kind: 'flow', step: 5, tone: 'bronze', text: 'Japanese to Hawaii: three-year contracts' },
       { kind: 'flow', step: 6, tone: 'bronze', text: 'Indians to Mauritius: five-year contracts' },
       { kind: 'flow', step: 7, tone: 'bronze', text: 'Indians to the Caribbean: five-year contracts' },
-      { kind: 'flow', step: 8, tone: 'bronze', text: 'Chinese to Cuba: eight-year contracts' },
-      { kind: 'flow', step: 9, tone: 'bronze', text: 'Chinese to Peru: eight-year contracts' },
+      { kind: 'flow', step: 8, tone: 'bronze', text: 'Chinese to Cuba: eight years; many tricked' },
+      { kind: 'flow', step: 9, tone: 'bronze', text: 'Chinese to Peru: eight years; many tricked' },
       { kind: 'flow', step: 10, tone: 'plum', text: 'Enslaved Africans to Brazil after 1807' }
     ],
     note: 'Blue: chose. Bronze: a contract. Plum: enslaved. Slate: sentenced. Arrows join two places; they are not routes. Arrows 5 and 9 cross the Pacific: the map\u2019s right edge and left edge are the same ocean.'

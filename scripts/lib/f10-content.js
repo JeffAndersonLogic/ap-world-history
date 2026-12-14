@@ -615,7 +615,7 @@ module.exports = {
         "paragraphs": [
           "Between 1750 and 1900 the number of people in the world grew faster than ever before. Europe had about 190 million people in 1800 and over 400 million by 1900. China's population about doubled in the 1700s, to about 300 million. In farming villages, more children meant the family land was split into smaller and smaller pieces, until a piece could no longer feed a family. That happened in countries with factories and in countries with almost none. Then one bad harvest could turn a hard life into a crisis.",
           "<strong>Ireland</strong> had few factories. Most poor Irish families rented tiny plots of land, and they grew potatoes because a small field of potatoes could feed a family when nothing else could. In 1845 a disease of the potato, the <span class=\"kt\">potato blight</span>, began to rot the crop in the ground. It came back year after year. From 1845 to 1852 about a million people died, and more than a million left, most of them for the United States, Britain and Canada. Ireland had 8.2 million people in 1841 and 6.6 million in 1851. <strong>The blight was the environment; the reason so many families had nothing else to eat was how they lived on the land.</strong>",
-          "Pushes came from other places too. In <strong>southern China</strong>, too many people farmed too little land, and war, including the Taiping Rebellion, sent men from the coasts of Guangdong and Fujian overseas. In <strong>Mount Lebanon</strong>, then part of the Ottoman Empire, families lived by raising silk for French mills; when silk prices fell in the 1890s, people left. In <strong>rural Japan</strong> in the 1880s, falling crop prices and heavy land taxes cost many farmers their land."
+          "Pushes came from other places too. In <strong>southern China</strong>, too many people farmed too little land, and war, including the Taiping Rebellion, sent men from the coasts of Guangdong and Fujian overseas. In <strong>Mount Lebanon</strong>, then part of the Ottoman Empire, families lived by raising silk for French mills; when silk prices fell in the 1890s, people left. In <strong>rural Japan</strong> in the 1880s, falling crop prices and heavy land taxes cost many farmers their land. In <strong>southern Italy</strong>, too many people farmed small, poor plots, and from the 1880s cheap wheat from the Americas lowered what farmers were paid for their grain. In <strong>India</strong>, poor families on small plots fell into debt, and in years of drought and famine more of them signed up with the recruiters."
         ],
         "callout": {
           "label": "AP Thinking, Causation",
@@ -628,7 +628,7 @@ module.exports = {
         "paragraphs": [
           "On the crossing from Liverpool, in England, to New York, an emigrant's voyage took about 40 days in the 1850s, under sail. By the late 1860s, on a <span class=\"kt\">steamship</span>, it took about 12 days, and steamships left on a timetable instead of waiting for the wind. Railways carried people from villages to ports, and from ports to cities. Two things followed.",
           "<strong>Migrants went to cities.</strong> Buenos Aires, Argentina's capital and port, grew from about 180,000 people in 1869 to well over 600,000 in 1895, and nearly half of them had been born in Europe, most in Italy or Spain. Millions more moved inside their own countries, from farms to factory towns. This movement into cities is called <span class=\"kt\">urbanization</span>, and migration was one of the main reasons the world's cities grew so much in the 1800s.",
-          "<strong>Migrants could come home.</strong> A trip that took two weeks instead of six could be made more than once. Going home again, for a season or for good, is called <span class=\"kt\">return migration</span>. Many Italians who worked in Argentina's cities and wheat fields went home to Italy with their savings. Some crossed every year for Argentina's harvest, which comes during Italy's winter, and Argentines called them <em>golondrinas</em>, swallows, after the birds that fly south and back. Many Japanese workers went home from Hawaii, and many Lebanese merchants went home from the Americas and built new houses in their villages with what they had earned."
+          "<strong>Migrants could come home.</strong> A trip that took two weeks instead of six could be made more than once. Going home again, for a season or for good, is called <span class=\"kt\">return migration</span>. Many Italians who worked in Argentina's cities and wheat fields went home to Italy with their savings. Some crossed every year for Argentina's harvest, which comes during Italy's winter, and Argentines called them <em>golondrinas</em>, swallows, after the birds that fly south and back. Many Japanese workers went home from Hawaii with the wages they had saved, and many Lebanese merchants went home from the Americas and built new houses in their villages with what they had earned."
         ],
         "callout": {
           "label": "AP Thinking, Causation",
@@ -641,7 +641,7 @@ module.exports = {
         "paragraphs": [
           "The College Board says that many people <strong>chose freely</strong> to move, often in search of work. Irish men who survived the famine built railways and worked on docks and in factories in the United States, Irish women worked as servants in its cities, and relatives who had gone first often sent home the money for the next ticket. Italians worked in the workshops, building sites and port of Buenos Aires.",
           "From 1885 to 1894, about 29,000 Japanese went to work on Hawaii's sugar plantations under an agreement between the governments of Japan and Hawaii. They signed three-year contracts. Lebanese merchants crossed to Brazil, Argentina, the United States and Mexico and peddled goods from town to town.",
-          "Not only the poor moved. British engineers went to India to build its railways, and British geologists went to map its coal and minerals; others went to the mines of southern Africa. Most migrants of every kind were young men."
+          "Not only the poor moved. British engineers went to India to build its railways, and British geologists went to map its coal and minerals; others went to the mines of southern Africa."
         ],
         "callout": {
           "label": "AP Thinking, Causation",
@@ -660,7 +660,7 @@ module.exports = {
         ],
         "callout": {
           "label": "AP Thinking, Making Connections",
-          "html": "To make a connection, explain how one development relates to another. <strong>The end of slavery in Britain's colonies relates to the growth of Indian indenture:</strong> planters who could no longer own workers still wanted cheap labor for their sugar, and the indenture contract was how they got it. One development made the other much more likely."
+          "html": "To make a connection, explain how one development relates to another: say what the first development changed, and why that made the second one more likely. Question 3 asks you to make one connection like this from this section."
         }
       },
       {
@@ -681,7 +681,7 @@ module.exports = {
     "questions": [
       {
         "skill": "Causation",
-        "text": "Choose the Irish or ONE other group from the reading that chose to go. Explain one environmental factor that pushed them to leave and one economic factor that pulled them to where they went.",
+        "text": "Choose the Irish or the Italians. Explain one environmental factor that pushed them to leave and one economic factor that pulled them to where they went.",
         "placeholder": "The ___ left because ___ (environmental push). They went to ___ because ___ (economic pull)..."
       },
       {

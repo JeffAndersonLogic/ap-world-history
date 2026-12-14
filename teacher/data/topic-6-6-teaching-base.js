@@ -126,9 +126,9 @@ window.BEHISTORICAL_TEACHING = {
       columns: ['Why they left', 'Who decided'],
       rows: [
         { label: 'Irish', cells: ['Famine and tiny farms', 'Chose, under pressure'] },
-        { label: 'Italians', cells: ['Poor land, low wages', 'Chose; many came home'] },
+        { label: 'Italians', cells: ['Small plots and cheap wheat', 'Chose; many came home'] },
         { label: 'Japanese', cells: ['Prices and land taxes', 'A three-year contract'] },
-        { label: 'Indians', cells: ['Debt and poverty', 'A five-year contract, with penalties'] },
+        { label: 'Indians', cells: ['Debt, drought and famine', 'A five-year contract, with penalties'] },
         { label: 'Chinese', cells: ['Land and war', 'An eight-year contract, often tricked'] },
         { label: 'Convicts', cells: ['A court\'s sentence', 'Sentenced'] }
       ]
@@ -597,7 +597,7 @@ window.BEHISTORICAL_TEACHING = {
     {
       phase: 'whochose', kind: 'perspective-bands', eyebrow: 'IV · Going for Work · Who Chose',
       kc: 'KC-5.4.II.A', title: 'Not only the poor chose to go.',
-      footer: 'Many chose freely to go, **often** for work. Most long-distance migrants were young men.',
+      footer: 'Many chose freely to go, **often** for work.',
       template: {
         voices: [
           { name: 'Workers', label: 'Who', priority: 'Irish railway and dock workers in the United States; Italians in the workshops of Buenos Aires', responseLabel: 'Pulled by', response: 'Wages, and tickets sent home by relatives' },
@@ -612,8 +612,7 @@ window.BEHISTORICAL_TEACHING = {
           'Workers: Irish, Italians',
           'Merchants: Lebanese peddlers across the Americas',
           'Experts: British engineers and geologists (CED example)',
-          'Not only the poor moved',
-          'Most were young men: a clause only (6.7 owns the effects)'
+          'Not only the poor moved'
         ],
         land: [
           'Many people chose to go, often for work. Irish men built railways and worked on docks and in factories in the United States, and Irish women worked as servants in its cities; relatives who had gone first often sent the money for the next ticket. Italians worked in the factories, workshops and port of Buenos Aires.',
@@ -801,8 +800,8 @@ window.BEHISTORICAL_TEACHING = {
         valuesLabel: 'What it meant',
         positions: [
           { place: 'Free', name: 'Chose freely', wants: 'Italians in Argentina, Lebanese merchants, British engineers: they went for work and could come home.', values: ['Their own decision', 'Could change jobs'] },
-          { place: 'Pressed', name: 'Chose under pressure', wants: 'Irish families in the Famine: free to go, but hunger pressed the choice.', values: ['Their own decision', 'Little real choice'] },
-          { place: 'Bound', name: 'Signed a contract', wants: 'Japanese in Hawaii, Indians in Mauritius and the Caribbean: they chose to sign, then the contract decided.', values: ['Chose to sign', 'Bound for years'] },
+          { place: 'Pressed', name: 'Chose under pressure', wants: 'Irish families in the Famine: free to go, but hunger pressed the choice.', values: ['Chose to go', 'Hunger pressed the choice'] },
+          { place: 'Bound', name: 'Signed a contract', wants: 'Japanese in Hawaii, Indians in Mauritius and the Caribbean: most chose to sign, some after being misled; then the contract decided.', values: ['Chose to sign', 'Bound for years'] },
           { place: 'Tricked', name: 'Tricked or kidnapped', wants: 'Many Chinese shipped to Cuba and Peru: a contract on paper, force in practice.', values: ['A contract on paper', 'No real choice'] },
           { place: 'Forced', name: 'Sentenced or enslaved', wants: 'Convicts sent to Australia; enslaved Africans landed in Brazil and Cuba.', values: ['Someone else decided'] }
         ]
@@ -832,7 +831,7 @@ window.BEHISTORICAL_TEACHING = {
       footer: 'The College Board\'s own question: how do **economic, environmental and technological** factors converge to cause migration?',
       template: {
         drivers: [
-          { label: 'A reason to leave', text: 'More people than the land could feed; crop failure, war and falling prices (**environmental**).' },
+          { label: 'A reason to leave', text: 'More people than the land could feed, and crop failure (**environmental**). War and falling prices pushed too.' },
           { label: 'A way to go', text: 'Steamships and railways: cheap, fast and two-way (**technological**).' },
           { label: 'Work at the other end', text: 'Factories, mines, plantations and cities wanted workers (**economic**).' }
         ],
@@ -867,9 +866,9 @@ window.BEHISTORICAL_TEACHING = {
         board: 'Departures · 1788 to 1917',
         rows: [
           { who: 'Irish', from: 'Ireland', to: 'United States', push: 'Famine and tiny farms', pull: 'Railway, dock and city work', status: 'chose', statusText: 'Chose, pressed', home: 'Few' },
-          { who: 'Italians', from: 'Italy', to: 'Argentina', push: 'Poor land, low wages', pull: 'City jobs and the harvest', status: 'chose', home: 'Many' },
+          { who: 'Italians', from: 'Italy', to: 'Argentina', push: 'Small plots, cheap wheat', pull: 'City jobs and the harvest', status: 'chose', home: 'Many' },
           { who: 'Japanese', from: 'Japan', to: 'Hawaii', push: 'Prices and land taxes', pull: 'Sugar plantations', status: 'contract', statusText: '3-year contract', home: 'Many' },
-          { who: 'Indians', from: 'India', to: 'Mauritius', push: 'Debt and poverty', pull: 'Sugar estates after slavery', status: 'contract', statusText: '5-year contract', home: 'Some' },
+          { who: 'Indians', from: 'India', to: 'Mauritius', push: 'Debt and famine', pull: 'Sugar estates after slavery', status: 'contract', statusText: '5-year contract', home: 'Some' },
           { who: 'Chinese', from: 'China', to: 'Cuba, Peru', push: 'Land and war', pull: 'Sugar, guano and railways', status: 'contract', statusText: '8 years, tricked', home: 'Few' },
           { who: 'Convicts', from: 'Britain', to: 'Australia', push: 'A court\'s sentence', pull: 'A colony to build', status: 'sentenced', home: 'Few' }
         ]

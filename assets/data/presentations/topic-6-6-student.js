@@ -339,7 +339,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "perspective-bands",
       "eyebrow": "IV · Going for Work · Who Chose",
       "title": "Not only the poor chose to go.",
-      "footer": "Many chose freely to go, **often** for work. Most long-distance migrants were young men.",
+      "footer": "Many chose freely to go, **often** for work.",
       "kc": "KC-5.4.II.A",
       "template": {
         "voices": [
@@ -575,14 +575,14 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "name": "Chose under pressure",
             "wants": "Irish families in the Famine: free to go, but hunger pressed the choice.",
             "values": [
-              "Their own decision",
-              "Little real choice"
+              "Chose to go",
+              "Hunger pressed the choice"
             ]
           },
           {
             "place": "Bound",
             "name": "Signed a contract",
-            "wants": "Japanese in Hawaii, Indians in Mauritius and the Caribbean: they chose to sign, then the contract decided.",
+            "wants": "Japanese in Hawaii, Indians in Mauritius and the Caribbean: most chose to sign, some after being misled; then the contract decided.",
             "values": [
               "Chose to sign",
               "Bound for years"
@@ -618,7 +618,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "drivers": [
           {
             "label": "A reason to leave",
-            "text": "More people than the land could feed; crop failure, war and falling prices (**environmental**)."
+            "text": "More people than the land could feed, and crop failure (**environmental**). War and falling prices pushed too."
           },
           {
             "label": "A way to go",
@@ -655,7 +655,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "who": "Italians",
             "from": "Italy",
             "to": "Argentina",
-            "push": "Poor land, low wages",
+            "push": "Small plots, cheap wheat",
             "pull": "City jobs and the harvest",
             "status": "chose",
             "home": "Many"
@@ -674,7 +674,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "who": "Indians",
             "from": "India",
             "to": "Mauritius",
-            "push": "Debt and poverty",
+            "push": "Debt and famine",
             "pull": "Sugar estates after slavery",
             "status": "contract",
             "statusText": "5-year contract",

@@ -51,7 +51,7 @@ window.BEHISTORICAL_LESSON = {
 
   successCriteria: [
     {
-      criteria: "I can explain how population growth, too little land and a crisis like the potato blight pushed people to leave, with Ireland and one society that had few factories (southern China, Mount Lebanon or rural Japan).",
+      criteria: "I can explain what pushed people to leave, with Ireland and the potato blight, and one other society that had few factories (southern China, Mount Lebanon or rural Japan).",
       kc: "The push"
     },
     {
@@ -122,7 +122,7 @@ window.BEHISTORICAL_LESSON = {
 
   map: {
     title: "Map: Who Moved, and Who Decided? 1750 to 1900",
-    intro: "This map shows ten of the migrations in this topic. Each numbered arrow joins the place people left to the place they went, and its color says who decided: blue, the migrants chose; bronze, they signed a contract; plum, they were enslaved; slate, they were sentenced. The arrows are not routes.",
+    intro: "This map shows ten of the migrations in this topic. Each numbered arrow joins the place people left to the place they went, and its color says who decided: blue, the migrants chose; bronze, they went under a contract; plum, they were enslaved; slate, they were sentenced. The arrows are not routes.",
     url: "../assets/images/instructional-maps/topic-6-6.svg",
     sourceUrl: "../assets/images/instructional-maps/topic-6-6.svg",
     caption: "BeHistorical reference map. Arrows join two places; they are not routes. Places are approximate.",
@@ -130,13 +130,13 @@ window.BEHISTORICAL_LESSON = {
       "Find arrow 1, from Ireland to New York. After the potato blight of 1845, more than a million people left Ireland.",
       "Find arrow 2, from Italy to Buenos Aires. Many Italians who went to Argentina came home again.",
       "Find arrows 5 and 9. They leave the right edge of the map and cross the Pacific: the right edge and the left edge are the same ocean. Find Hawaii and Peru, where they arrive.",
-      "Find Calcutta, Mauritius and Macao. Arrows 6 to 9 are workers who signed indenture contracts.",
+      "Find Calcutta, Mauritius and Macao. Arrows 5 to 9 are workers under contracts. Most Japanese and Indian workers signed; many of the Chinese on arrows 8 and 9 were tricked or kidnapped into their contracts.",
       "Find arrow 10. Enslaved Africans were still carried to Brazil after Britain banned its slave trade in 1807.",
       "Find arrow 4. Britain sent convicts to Australia until 1868."
     ],
     key: [
       { label: "Blue arrows: chose", detail: "Irish to the United States; Italians to Argentina; Lebanese merchants to Brazil and the rest of the Americas. Many Italians and Lebanese came home." },
-      { label: "Bronze arrows: a contract", detail: "Japanese to Hawaii (three-year contracts); Indians to Mauritius and the Caribbean (usually five years); Chinese to Cuba and Peru (eight years)." },
+      { label: "Bronze arrows: a contract", detail: "Japanese to Hawaii (three-year contracts); Indians to Mauritius and the Caribbean (usually five years); Chinese to Cuba and Peru (eight years; many were tricked or kidnapped)." },
       { label: "Plum arrow: enslaved", detail: "Enslaved Africans carried to Brazil after 1807. The trade to Brazil and Cuba went on until the 1850s and 1860s." },
       { label: "Slate arrow: sentenced", detail: "British convicts sent to Australia, 1788 to 1868." }
     ],
@@ -199,7 +199,7 @@ window.BEHISTORICAL_LESSON = {
         title: "Going for Work, and Coming Home",
         bullets: [
           "**Chose freely, often for work:** Irish men built railways and worked on docks and in factories in the United States; Irish women worked as servants; relatives often sent home the money for the next ticket.",
-          "**Came home:** many Italians who worked in Argentina went home with their savings, and some crossed every year for the harvest (the *golondrinas*, swallows). About 29,000 Japanese went to Hawaii's sugar plantations from 1885 to 1894 on three-year contracts, and many went home. Many Lebanese merchants peddled goods in the Americas and went home to build houses.",
+          "**Came home:** many Italians who worked in Argentina went home with their savings, and some crossed every year for the harvest (the *golondrinas*, swallows). About 29,000 Japanese went to Hawaii's sugar plantations from 1885 to 1894 on three-year contracts, and many went home with the wages they had saved. Many Lebanese merchants peddled goods in the Americas and went home to build houses.",
           "**Not only the poor:** British engineers built India's railways, and British geologists mapped its coal and minerals; others went to the mines of southern Africa."
         ],
         image: { title: "", url: "", sourceUrl: "", caption: "BeHistorical topic artwork, not a historical picture." }
@@ -293,11 +293,11 @@ window.BEHISTORICAL_LESSON = {
         "I can explain why many people chose freely to migrate, often for work, and how the world economy continued to rely on coerced and semicoerced labor: enslavement, Chinese and Indian indentured servitude, and convict labor."
       ],
       successCriteria: [
-        "I can explain how population growth, too little land and a crisis like the potato blight pushed people to leave, with Ireland and one society that had few factories (southern China, Mount Lebanon or rural Japan).",
+        "I can explain what pushed people to leave, with Ireland and the potato blight, and one other society that had few factories (southern China, Mount Lebanon or rural Japan).",
         "I can explain two things steamships and railways changed: migrants went to cities (Buenos Aires), and many could come home (Italian, Japanese or Lebanese migrants).",
         "I can explain who chose to go and why, and how indentured servitude was neither slavery nor fully free, using the contract's terms and penalties, and how enslavement and convict labor continued."
       ],
-      prompt: "Answer in four steps. (1) The push: explain how population growth and too little land pushed people to leave. Use Ireland and the potato blight, and ONE society with few factories (southern China, Mount Lebanon or rural Japan). (2) The way: explain TWO things steamships and railways changed, where migrants went and whether they could come home. Use Buenos Aires and one group that came home. (3) Chose to go: name one group that chose to go and say what work pulled them. (4) Bound to go: explain what an indentured servant agreed to, and one way indentured workers were not fully free. Then name one other kind of coerced migration that continued (enslavement or convict labor) with one fact.",
+      prompt: "Answer in four steps. (1) The push: explain what pushed people to leave: too many people for too little land, a crop failure, war, or falling prices. Use Ireland and the potato blight, and ONE other society with few factories (southern China, Mount Lebanon or rural Japan). (2) The way: explain TWO things steamships and railways changed, where migrants went and whether they could come home. Use Buenos Aires and one group that came home. (3) Chose to go: name one group that chose to go and say what work pulled them. (4) Bound to go: explain what an indentured servant agreed to, and one way indentured workers were not fully free. Then name one other kind of coerced migration that continued (enslavement or convict labor) with one fact.",
       responseType: "Checkpoint 1",
       skill: "Causation",
       terms: ["migration", "migrate", "migrants", "push", "pull", "population", "grew", "land", "farm", "farms", "plots", "potato", "blight", "famine", "Ireland", "Irish", "1845", "million", "southern China", "Guangdong", "Fujian", "Taiping", "Mount Lebanon", "Lebanese", "silk", "Japan", "Japanese", "taxes", "industrialized", "unindustrialized", "factories", "steamship", "steamships", "steam", "railways", "railroads", "days", "timetable", "cities", "city", "urbanization", "Buenos Aires", "Argentina", "Italy", "Italians", "golondrinas", "return", "came home", "home", "Hawaii", "sugar", "contract", "contracts", "three-year", "work", "jobs", "wages", "chose", "freely", "engineers", "geologists", "merchants", "peddlers", "indenture", "indentured", "five years", "passage", "fined", "jailed", "penalties", "Mauritius", "Trinidad", "British Guiana", "India", "Indian", "Chinese", "Cuba", "Peru", "Macao", "guano", "kidnapped", "eight years", "slavery", "enslaved", "enslavement", "Brazil", "1807", "1888", "convict", "convicts", "Australia", "sentenced", "coerced"],
@@ -313,7 +313,7 @@ window.BEHISTORICAL_LESSON = {
       successCriteria: [
         "I can explain one migration from start to finish: the environmental push, the economic pull, how the migrants traveled, and who decided whether they went."
       ],
-      prompt: "Explain how various environmental and economic factors contributed to the development of varied patterns of migration from 1750 to 1900. (1) Choose ONE migration from the topic (the Irish to the United States, Italians to Argentina, Japanese to Hawaii, Indians to Mauritius or the Caribbean, or Chinese to Cuba or Peru). Explain one environmental factor that pushed people to leave. (2) Explain one economic factor that pulled them to where they went. (3) Explain how steamships or railways made the journey possible, and say whether many came home. (4) Say who decided whether they went: did they choose, sign a contract, or were they forced? Then name ONE different migration that followed a different pattern, and explain the difference in one or two sentences. Connect each step with because, so, or which led to.",
+      prompt: "Explain how various environmental and economic factors contributed to the development of varied patterns of migration from 1750 to 1900. (1) Choose ONE migration from the topic (the Irish to the United States, Italians to Argentina, Indians to Mauritius or the Caribbean, or Chinese to Cuba or Peru). Explain one environmental factor (too many people for too little land, or a crop failure) that pushed people to leave. (2) Explain one economic factor that pulled them to where they went. (3) Explain how steamships or railways made the journey possible, and say whether many came home. (4) Say who decided whether they went: did they choose, sign a contract, or were they forced? Then name ONE different migration that followed a different pattern, and explain the difference in one or two sentences. Connect each step with because, so, or which led to.",
       responseType: "Checkpoint 2",
       skill: "Causation",
       terms: ["environmental", "economic", "factor", "factors", "push", "pull", "because", "so", "led to", "which led to", "caused", "population", "land", "famine", "blight", "potato", "crop", "war", "prices", "taxes", "work", "jobs", "wages", "plantations", "sugar", "factories", "cities", "planters", "workers", "steamship", "steamships", "railways", "railroads", "faster", "cheaper", "return", "came home", "chose", "freely", "contract", "indenture", "indentured", "forced", "coerced", "enslaved", "convicts", "sentenced", "pattern", "patterns", "different", "Irish", "Ireland", "United States", "Italians", "Argentina", "Buenos Aires", "Japanese", "Hawaii", "Indians", "Mauritius", "Trinidad", "Chinese", "Cuba", "Peru", "guano"],
