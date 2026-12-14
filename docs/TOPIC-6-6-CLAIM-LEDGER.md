@@ -172,7 +172,7 @@ the Highlands, far fewer; the potato fed more people per acre than any other cro
 5. Slide 8 put "Britain" under "Sailing ships across the Atlantic". **Fixed:** the chip says "Canada too".
 6. Slide 10 gave the crossing times without the route; slide 12 said "Sail back" beside a steamship. **Fixed:** slide 10's eyebrow names Liverpool to New York; slide 12 says "Return with the savings".
 7. Slide 18 split "tricked or kidnapped" (Cuba) and "died on the voyage" (Peru). **Fixed:** both facts in both cells.
-8. Slide 5's title descender touched the subtitle. **Fixed for this deck** by a shorter title, "Read it with four questions." The action template's tight title-to-subtitle spacing is an adjacent finding.
+8. Slide 5's title descender touched the subtitle. **Fixed for this deck** by a shorter title, then (after the pass 3 recapture showed the Q tail still close) a title with no Q, "Read for four answers." The action template's tight title-to-subtitle spacing is an adjacent finding.
 
 ### Pass 3, history (7 findings)
 

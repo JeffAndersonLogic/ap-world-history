@@ -313,7 +313,7 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       phase: 'first10', kind: 'action', eyebrow: 'Module 02 · First & 10',
-      title: 'Read it with four questions.',
+      title: 'Read for four answers.',
       subtitle: 'For every group: why did they leave, how did they go, what pulled them, and who decided?',
       action: { label: 'Open First & 10', url: '../unit-6/first-and-10-topic-6-6-causes-of-migration-capture.html' },
       notes: {
