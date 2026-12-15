@@ -12,8 +12,8 @@ description: Scaffold a complete BeHistorical lesson for a given AP World topic,
 >
 > - **"Standalone reading file" (Step 4) is stale as a process instruction.** Per
 >   `CLAUDE.md`'s "The Content Model", every First & 10 is now *generated* from a content
->   module (`scripts/lib/reading-content/<unit>.js` for most units, `f10-content.js` for
->   Units 6 and 9, `foundations-f10-content.js` for Foundations), rendered by
+>   module (`scripts/lib/reading-content/<unit>.js` for most topics, `f10-content.js` for
+>   6.2 to 6.8 and 9.4 to 9.9, `foundations-f10-content.js` for Foundations), rendered by
 >   `scripts/lib/first10-page.js`. There are no hand-authored readings left, and hand-writing
 >   the HTML structure below (which is still an accurate description of the *output shape*)
 >   directly, instead of writing a content module and running the unit's build script, creates
@@ -90,7 +90,7 @@ Generate a scaffold `window.BEHISTORICAL_LESSON = { ... }` with:
 - `learningTargets`: 2-3 targets (use CED learning objectives for the topic, research if needed)
 - `successCriteria`: 2-3 criteria
 - `collegeBoardKeyConcepts`: at least 2 entries with `code`, `theme`, `text`, `illustrativeExamples`
-- `stableImages`: object with keys `map`, `first10`, `contentDelivery`, `beSurreal`, `skill`, `checkpoint1`, `evidence`, `source`, `beInTheRoom`, `checkpoint2`, use placeholder Wikimedia Commons URLs relevant to the topic
+- `stableImages`: object with keys `map`, `first10`, `contentDelivery`, `beSurreal`, `skill`, `checkpoint1`, `evidence`, `source`, `beInTheRoom`, `checkpoint2`, each an empty string so the local module art shows (a Commons link fails `no-hotlinked-commons.test.js`; pictures are added later through **presentation-images**)
 - `map`: title, intro, url, sourceUrl, caption, notes array, key array, prompt
 - `first10`: title, embedUrl (pointing to the capture wrapper filename), note
 - `lecture`: title, intro, segments array (4 segments each with title, bullets, image)
@@ -112,13 +112,13 @@ Generate with the standard IIFE pattern:
   const lesson = window.BEHISTORICAL_LESSON;
   if (!lesson) return;
   lesson.stableImages = {
-    map: 'WIKIMEDIA_URL',
-    first10: 'WIKIMEDIA_URL',
-    // ... all 10 module card image URLs
+    map: '',
+    first10: '',
+    // ... all 10 module card slots, empty until a verified, mirrored picture exists
   };
 })();
 ```
-Use Wikimedia Commons URLs relevant to the topic.
+Leave every slot empty: the renderer falls back to local module art.
 
 ### 4. First & 10 standalone page
 **Path:** `unit-{N}/first-and-10-topic-{topicKey-with-dashes}-{slug}.html`
@@ -129,7 +129,7 @@ Follow the exact structure documented in CLAUDE.md "First & 10 Reading Standard"
 2. reading-title-band with eyebrow, h1, deck, skill-tags
 3. reading-body with support-strip, vocab-strip, 3-4 sections with AP callouts
 4. check-section with exactly 3 question-items
-   builder; the form was retired on 2026-08-07, see `docs/FORM-CONTRACT.md`
+5. no builder section, coach route or form (`validate.js` rejects all three)
 6. page-footer-note
 7. module-footer with nav links
 8. The First & 10 answer-capture script block. Without it the three reading
@@ -140,10 +140,9 @@ Use the same CSS from an existing First & 10 page (e.g., `unit-7/first-and-10-to
 ### 5. First & 10 capture wrapper
 **Path:** `unit-{N}/first-and-10-topic-{topicKey-with-dashes}-{slug}-capture.html`
 
-Use the exact pattern from `unit-7/first-and-10-topic-7-2-causes-wwi-capture.html`, or just run `node scripts/remove-google-form-capture.js`, which regenerates every wrapper to the canonical shape:
-- iframe src pointing to the standalone First & 10 page
-- `MAGICSCHOOL_URL` = `'https://student.magicschool.ai/s/login?joinCode=czwb9Q'`
-- Full `wireFirst10Capture()` function (copy from existing capture wrapper)
+Use the exact pattern from `unit-7/first-and-10-topic-7-2-causes-wwi-capture.html`, or just run `node scripts/remove-google-form-capture.js`, which regenerates every wrapper to the canonical shape (`scripts/lib/first10-capture-wrapper.js`):
+- an iframe with `id="first10-frame"` whose src is the standalone First & 10 page, and nothing else
+- no `MAGICSCHOOL_URL`, `joinCode=` or coach wiring: `validate.js` fails a wrapper that carries any
 
 ### 6. Hub page wiring
 In `unit-{N}/index.html`:

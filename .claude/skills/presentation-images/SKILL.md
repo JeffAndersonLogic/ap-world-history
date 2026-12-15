@@ -139,7 +139,10 @@ Only when no uploaded or already-shipped picture fits a beat.
 3. **Read what Commons says the file is against the caption you wrote.** A file that
    exists is not the same as the right picture (a commemorative medal once passed as a
    photograph of the Suez opening).
-4. Use the `Special:FilePath/<exact name>` form, never a hand-built `thumb/` URL.
+4. Link it in the `Special:FilePath/<exact name>` form, never a hand-built `thumb/` URL, then
+   mirror it before pushing: run the Mirror Commons images workflow on the branch, then
+   `node scripts/mirror-commons-images.js --rewrite` (`CLAUDE.md`, Image Contract). An
+   unmirrored Commons link fails `no-hotlinked-commons.test.js`.
 
 If Commons cannot be reached from this session, say that nothing was verified. Do not use
 the picture.
