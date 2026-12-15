@@ -11119,7 +11119,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "learningTargets": [
             "I can explain how migration that was mostly male left women in home societies to take on roles men had held, using Sicily or Taishan.",
             "I can explain why migrants built ethnic enclaves and how those enclaves carried their culture into new places, using one Chinese, Indian, Irish or Italian example.",
-            "I can explain how receiving societies met immigrants with various degrees of ethnic and racial prejudice, and how states tried to control who crossed their borders, using the Chinese Exclusion Act or the White Australia policy."
+            "I can explain how receiving societies met immigrants with various degrees of ethnic and racial prejudice, and how states tried to control who crossed their borders, using a law such as the Chinese Exclusion Act, Canada's head tax, Natal's language test or the dictation test of the White Australia policy."
           ],
           "successCriteria": [
             "I can explain who left (mostly young men, with the Irish as one exception) and one new role women took on at home, in Sicily or Taishan, and one thing that did not change for them.",
@@ -11285,7 +11285,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "08",
           "module": "Primary Source",
           "label": "Module 08, Primary Source",
-          "prompt": "What reason does the act give for stopping Chinese laborers from coming? Who does the act say is in danger, and from what? What did section 1 stop, and for how long? What did section 14 say about Chinese immigrants becoming citizens? The act never mentions women or wives. Using the First & 10, explain how a law about laborers could still keep Chinese families apart for years.",
+          "prompt": "What reason does the act give for stopping Chinese laborers from coming? What does the act say is in danger, and what does it say puts it in danger? What did the act's first section, which begins \"That from and after\", stop, and for how long? What did section 14 say about Chinese immigrants becoming citizens? The act never mentions women or wives. Using the First & 10, explain how a law about laborers could still keep Chinese families apart for years.",
           "skill": "",
           "skills": [],
           "skillRaw": "",

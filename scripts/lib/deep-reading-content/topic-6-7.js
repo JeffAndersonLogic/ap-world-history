@@ -72,7 +72,7 @@ module.exports = {
           blocks: [
             { p: `<b>Sicily.</b> A historian who studied one Sicilian town, Sutera, found that the wives of men in America managed the money their husbands sent home, bought or built houses, dealt with town officials, and made on their own the big decisions husbands and wives had once made together. Some husbands came back. Some sent less money as the years went by. Some never returned: when one husband's money stopped coming, his wife asked the town's mayor to have the Italian consulate find him.` },
             { p: `<b>Taishan.</b> In the villages of Taishan, in southern China, many families lived on money from abroad. Men went to California, which people there called Gold Mountain, and a man might come home for a visit every few years and then leave again. His wife, a <span class="kt">Gold Mountain wife</span>, raised the children and ran the household, often for decades. American law, the Page Act of <span class="num">1875</span> and then the Exclusion Act of <span class="num">1882</span>, kept most of these wives from joining their husbands, so the arrangement that was meant to last a few years could last a lifetime.` },
-            { p: `Now the honest part. The women took on <b>new roles</b>, but the money still came from the men abroad, and in Taishan most of them still lived inside their husbands' families, often under the eye of a mother-in-law. So the change was real and it was limited: the roles were new, and what the family lived on was not. That is exactly what the CED's sentence claims, roles "formerly occupied by men", and no more.` },
+            { p: `Now the honest part. The women took on <b>new roles</b>, but the money still came from the men abroad, and in Taishan most of them still lived inside their husbands' families, often under the eye of a mother-in-law. So the change was real and it was limited: the roles were new, and what the family lived on was not. That is exactly what the College Board's sentence claims, roles "formerly occupied by men", and no more.` },
             { note: {
               kind: 'howknow',
               label: 'How we know: the letters carried the money',
@@ -87,7 +87,7 @@ module.exports = {
         comparison: `Against <em>total war</em> in Unit 7: when millions of men left for the front between <span class="num">1914</span> and <span class="num">1918</span>, women in many countries took over farms, factories and offices that men had run. A different cause, the same pattern: when men leave, women take on the roles they held.`
       },
       terms: [
-        ['Tended to be male', 'The CED\'s wording: most long-distance labor migrants were men, with exceptions such as the Irish.'],
+        ['Tended to be male', 'The College Board\'s wording: most long-distance labor migrants were men, with exceptions such as the Irish.'],
         ['Remittances', 'Money migrants sent home, which in many villages became the family\'s main income.'],
         ['Gold Mountain wife', 'A woman in a Taishan village whose husband worked in California, running the household for years or decades.'],
         ['Qiaopi', 'A letter and a remittance sent together from an overseas Chinese migrant to a family in China.'],
@@ -117,7 +117,7 @@ module.exports = {
         {
           heading: 'Culture carried, and changed on the way',
           blocks: [
-            { p: `The CED says enclaves helped <b>transplant</b> culture, and a transplanted plant does not grow exactly as it did at home. Temples, Cantonese opera theaters, stores and Chinese-language newspapers made San Francisco's Chinatown a place of Chinese life, not only Chinese work. Italians in New York carried their saints' festivals into the street.` },
+            { p: `The College Board says enclaves helped <b>transplant</b> culture, and a transplanted plant does not grow exactly as it did at home. Temples, Cantonese opera theaters, stores and Chinese-language newspapers made San Francisco's Chinatown a place of Chinese life, not only Chinese work. Italians in New York carried their saints' festivals into the street.` },
             { p: `<b>Hosay</b> shows the change most clearly. Indian indentured workers reached Trinidad from <span class="num">1845</span> and Natal from <span class="num">1860</span>, and they brought their languages, religions and festivals with them. Shia Muslims in India mourned the death of Husayn, the Prophet Muhammad's grandson, at Karbala in <span class="num">680</span> with a procession during the month of Muharram. In Trinidad that procession, called Hosay, became a yearly festival that Hindus as well as Muslims took part in, and some Afro-Trinidadians too. A religious practice carried across an ocean became something new: a festival of a whole community of migrants.` },
             { note: {
               kind: 'misconception',
@@ -149,7 +149,7 @@ module.exports = {
       name: 'Prejudice Came in Degrees',
       navLabel: 'Prejudice in degrees',
       dates: '1844 to 1891 &nbsp;·&nbsp; Philadelphia, San Francisco, Rock Springs, San Fernando, New Orleans',
-      thesis: `Receiving societies wanted migrants' labor, and many did not want the migrants. The CED's phrase is "various degrees" of prejudice, which means the welcome was not equally bad for everyone: it ran from insults and closed doors, through riots and killings, to laws that named a whole people.`,
+      thesis: `Receiving societies wanted migrants' labor, and many did not want the migrants. The College Board's phrase is "various degrees" of prejudice, which means the welcome was not equally bad for everyone: it ran from insults and closed doors, through riots and killings, to laws that named a whole people.`,
       parts: [
         {
           heading: 'From insults to killings',
@@ -190,7 +190,7 @@ module.exports = {
       name: 'Walls of Law',
       navLabel: 'Walls of law',
       dates: '1855 to 1901 &nbsp;·&nbsp; Victoria, the United States, Canada, Natal, Australia',
-      thesis: `States began to decide who could cross their borders, and many of the best-known walls were built against Asian migrants, one law at a time: a tax, a ban, a test. The CED's second illustrative example, the White Australia policy, rested on a test written so that the people it was aimed at would fail.`,
+      thesis: `States began to decide who could cross their borders, and many of the best-known walls were built against Asian migrants, one law at a time: a tax, a ban, a test. The College Board's second example, the White Australia policy, rested on a test written so that the people it was aimed at would fail.`,
       parts: [
         {
           heading: 'Brick by brick',
@@ -212,7 +212,7 @@ module.exports = {
           heading: 'How the two ends were tied together',
           blocks: [
             { p: `Now put the two halves of this chapter side by side. The laws that kept Chinese wives out of the United States kept them in Taishan, running households for decades, and kept Chinatown mostly men, who leaned even harder on the district associations. Then the circle closed. In <span class="num">1892</span>, the year Congress renewed exclusion, a House committee wrote that the Chinese "as a rule, have no families here", and used it as a reason to keep them out. A law split families; the split families became the argument for the next law.` },
-            { p: `That is the connection the course's skill 5.B asks you to make: one development, exclusion, relates to another, the new roles of women at home, because it caused it and was then strengthened by it.` }
+            { p: `That is the connection the course's skill 5.B asks you to make: one development, exclusion, relates to another, the new roles of women at home, because it kept the wives in Taishan longer, so roles meant to last a few years lasted for decades, and the community of men it left in Chinatown was then used as an argument for more exclusion.` }
           ]
         }
       ],
@@ -234,12 +234,12 @@ module.exports = {
   closing: {
     heading: 'Building an Answer That Scores',
     navLabel: 'Building an argument',
-    intro: `Each card is a full argument: the claim, the specific evidence, and the reason that connects them. The four take angles the checkpoints do not ask for: the exception to a pattern, a culture that changed when it was carried, a law that was copied, and a second connection between developments, so you can see the moves and then make your own.`,
+    intro: `Each card is a full argument: the claim, the specific evidence, and the reason that connects them. The four go beyond what the checkpoints ask: what an exception proves about a pattern, a culture that changed when it was carried, a law that was copied, and a second connection between developments, so you can see the moves and then make your own.`,
     pairs: [
       {
         category: 'Comparison',
         title: 'The Irish exception shows the pattern was a tendency',
-        body: `Most migrants were men, because employers wanted workers rather than families and many families sent a husband or a son abroad for a few years: in <span class="num">1890</span> there were more than twenty-five Chinese men in the United States for every Chinese woman. Irish emigration did not fit. Irish women left in about the same numbers as Irish men, many of them single and traveling alone, and found work as servants in American cities. So the CED's word "tended" matters: male migration was a pattern, not a rule, and where women had work to go to abroad, as Irish servants did, they went too.`
+        body: `Most migrants were men, because employers wanted workers rather than families and many families sent a husband or a son abroad for a few years: in <span class="num">1890</span> there were more than twenty-five Chinese men in the United States for every Chinese woman. Irish emigration did not fit. Irish women left in about the same numbers as Irish men, many of them single and traveling alone, and found work as servants in American cities. So the College Board's word "tended" matters: male migration was a pattern, not a rule, and where women had work to go to abroad, as Irish servants did, they went too.`
       },
       {
         category: 'Causation',

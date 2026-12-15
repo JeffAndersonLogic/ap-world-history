@@ -390,7 +390,7 @@ const MODULE07_EVIDENCE = {
         sourceUrl: COMMONS_PAGE('Chineseexclusionact.JPG'),
         alt: 'A handwritten page under a printed heading, "Congress of the United States, At the First Session". The title reads "An Act To execute certain treaty stipulations relating to Chinese." The text begins "Whereas, In the opinion of the Government of the United States the coming of Chinese laborers to this country endangers the good order of certain localities within the territory thereof" and goes on to sections 1, 2 and the start of 3.',
         caption: 'The first page of the act as Congress passed it, kept by the National Archives. Its first section stops Chinese laborers from coming for ten years. Section 2 fines a ship\'s captain who brings one. Section 3 lets laborers who were already in the country stay.',
-        prompt: 'Read the first lines after "Whereas". What reason does the law give for stopping Chinese laborers? Who does it say is in danger? What does the law not say about who the laborers were or why they came?' },
+        prompt: 'Read the first lines after "Whereas". What reason does the law give for stopping Chinese laborers? What does it say is in danger? What does the law not say about who the laborers were or why they came?' },
       { title: 'A sop to Cerberus, Puck, 1882',
         label: 'Cartoon · by Bernhard Gillam, cover of Puck, New York, 17 May 1882',
         url: COMMONS('A_sop_to_Cerberus_-_Gillam_-_Chester_A._Arthur.jpg'),

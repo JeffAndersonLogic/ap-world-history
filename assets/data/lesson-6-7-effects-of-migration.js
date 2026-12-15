@@ -40,7 +40,7 @@ window.BEHISTORICAL_LESSON = {
       kc: "KC-5.4.III.B, ethnic enclaves"
     },
     {
-      target: "I can explain how receiving societies met immigrants with various degrees of ethnic and racial prejudice, and how states tried to control who crossed their borders, using the Chinese Exclusion Act or the White Australia policy.",
+      target: "I can explain how receiving societies met immigrants with various degrees of ethnic and racial prejudice, and how states tried to control who crossed their borders, using a law such as the Chinese Exclusion Act, Canada's head tax, Natal's language test or the dictation test of the White Australia policy.",
       kc: "KC-5.4.III.C, prejudice and walls of law"
     },
     {
@@ -271,7 +271,7 @@ window.BEHISTORICAL_LESSON = {
       learningTargets: [
         "I can explain how migration that was mostly male left women in home societies to take on roles men had held, using Sicily or Taishan.",
         "I can explain why migrants built ethnic enclaves and how those enclaves carried their culture into new places, using one Chinese, Indian, Irish or Italian example.",
-        "I can explain how receiving societies met immigrants with various degrees of ethnic and racial prejudice, and how states tried to control who crossed their borders, using the Chinese Exclusion Act or the White Australia policy."
+        "I can explain how receiving societies met immigrants with various degrees of ethnic and racial prejudice, and how states tried to control who crossed their borders, using a law such as the Chinese Exclusion Act, Canada's head tax, Natal's language test or the dictation test of the White Australia policy."
       ],
       successCriteria: [
         "I can explain who left (mostly young men, with the Irish as one exception) and one new role women took on at home, in Sicily or Taishan, and one thing that did not change for them.",
@@ -315,8 +315,8 @@ window.BEHISTORICAL_LESSON = {
     intro: "Congress passed this law, and President Chester Arthur signed it on 6 May 1882. It carried out a treaty the United States had made with China in 1880, which allowed the United States to limit the coming of Chinese laborers. Below are the opening and three of its fifteen sections, quoted from the act's own text; the dots (...) mark words left out. Some words, in plain English: \"endangers\" means puts in danger; \"localities\" means places; \"suspended\" means stopped for a time; \"the master of any vessel\" means a ship's captain; \"misdemeanor\" means a crime less serious than a felony; \"admit ... to citizenship\" means make a citizen; \"construed\" means understood.",
     text: "An Act to Execute Certain Treaty Stipulations Relating to Chinese. Whereas, in the opinion of the Government of the United States the coming of Chinese laborers to this country endangers the good order of certain localities within the territory thereof: Therefore, Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That from and after the expiration of ninety days next after the passage of this act, and until the expiration of ten years next after the passage of this act, the coming of Chinese laborers to the United States be, and the same is hereby, suspended; and during such suspension it shall not be lawful for any Chinese laborer to come, or having so come after the expiration of said ninety days, to remain within the United States. SEC. 2. That the master of any vessel who shall knowingly bring within the United States on such vessel, and land or permit to be landed, any Chinese laborer, from any foreign port or place, shall be deemed guilty of a misdemeanor, and on conviction thereof shall be punished by a fine of not more than $500 for each and every such Chinese laborer so brought, and may be also imprisoned for a term not exceeding one year. ... SEC. 14. That hereafter no State court or court of the United States shall admit Chinese to citizenship; and all laws in conflict with this act are hereby repealed. SEC. 15. That the words \"Chinese laborers,\" wherever used in this act, shall be construed to mean both skilled and unskilled laborers and Chinese employed in mining. (An Act to Execute Certain Treaty Stipulations Relating to Chinese, approved 6 May 1882; text from the Avalon Project, Yale Law School, checked against the National Archives' copy of the act's first page)",
     questions: [
-      "What reason does the act give for stopping Chinese laborers from coming? Who does the act say is in danger, and from what?",
-      "What did section 1 stop, and for how long? What did section 14 say about Chinese immigrants becoming citizens?",
+      "What reason does the act give for stopping Chinese laborers from coming? What does the act say is in danger, and what does it say puts it in danger?",
+      "What did the act's first section, which begins \"That from and after\", stop, and for how long? What did section 14 say about Chinese immigrants becoming citizens?",
       "The act never mentions women or wives. Using the First & 10, explain how a law about laborers could still keep Chinese families apart for years."
     ]
   },

@@ -99,10 +99,10 @@
     <text class="badgenum" x="668.3" y="464.8" text-anchor="middle">7</text>
   </g>
   <g id="region-labels">
-    <text class="region halo" x="364.4" y="389.8" text-anchor="middle" fill="#1A1C1D"><tspan x="364.4" dy="0">1875, 1882</tspan></text>
-    <text class="region halo" x="355.6" y="236.2" text-anchor="middle" fill="#1A1C1D"><tspan x="355.6" dy="0">1885</tspan></text>
-    <text class="region halo" x="875.1" y="649.3" text-anchor="middle" fill="#1A1C1D"><tspan x="875.1" dy="0">1897</tspan></text>
-    <text class="region halo" x="1395.6" y="714.9" text-anchor="middle" fill="#1A1C1D"><tspan x="1395.6" dy="0">1855, 1901</tspan></text>
+    <text class="region halo" x="280.4" y="389.8" text-anchor="middle" fill="#1A1C1D"><tspan x="280.4" dy="0">United States</tspan><tspan x="280.4" dy="25">1875, 1882</tspan></text>
+    <text class="region halo" x="355.6" y="157.3" text-anchor="middle" fill="#1A1C1D"><tspan x="355.6" dy="0">Canada 1885</tspan></text>
+    <text class="region halo" x="875.1" y="589.3" text-anchor="middle" fill="#1A1C1D"><tspan x="875.1" dy="0">Natal 1897</tspan></text>
+    <text class="region halo" x="1395.6" y="714.9" text-anchor="middle" fill="#1A1C1D"><tspan x="1395.6" dy="0">Australia 1855,</tspan><tspan x="1395.6" dy="25">1901</tspan></text>
   </g>
   <g id="places">
     <circle class="city" cx="1301.3" cy="376.4" r="10"/>

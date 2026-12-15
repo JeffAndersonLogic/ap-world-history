@@ -735,10 +735,10 @@ module.exports = [
     title: 'Enclaves and Walls of Law, 1845 to 1901',
     subtitle: 'Topic 6.7 \u00b7 Effects of Migration',
     highlights: [
-      { zone: 'unitedStates', label: '1875, 1882', tone: 'slate', legend: 'United States: Page Act 1875, Chinese Exclusion Act 1882' },
-      { zone: 'canada', label: '1885', tone: 'slate', legend: 'Canada: a $50 head tax on Chinese immigrants, 1885' },
-      { zone: 'southernAfrica', label: '1897', tone: 'slate', legend: 'Natal: a European-language test, 1897' },
-      { zone: 'australia', label: '1855, 1901', tone: 'slate', legend: 'Victoria: a tax on Chinese, 1855. Australia: dictation test, 1901' }
+      { zone: 'unitedStates', label: 'United States 1875, 1882', tone: 'slate', legend: 'United States: Page Act 1875, Chinese Exclusion Act 1882' },
+      { zone: 'canada', label: 'Canada 1885', labelSide: 'above', tone: 'slate', legend: 'Canada: a $50 head tax on Chinese immigrants, 1885' },
+      { zone: 'southernAfrica', label: 'Natal 1897', tone: 'slate', legend: 'Natal: a European-language test, 1897' },
+      { zone: 'australia', label: 'Australia 1855, 1901', tone: 'slate', legend: 'Victoria: a tax on Chinese, 1855. Australia: dictation test, 1901' }
     ],
     points: [
       { at: [112.8, 22.25], label: 'Taishan', note: 'wives stayed', side: 'right' },
