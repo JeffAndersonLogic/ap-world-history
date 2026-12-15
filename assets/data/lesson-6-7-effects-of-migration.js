@@ -184,7 +184,7 @@ window.BEHISTORICAL_LESSON = {
           "**Singapore:** a British port that drew so many Chinese migrants that most of its people were Chinese; clan associations, temples and shophouses lined its river.",
           "**Trinidad and Natal:** Indian workers reached Trinidad from 1845 and Natal from 1860, and brought their languages, religions and festivals.",
           "**Irish parishes:** in Boston, New York and Philadelphia the Catholic parish was a church, a school and help in hard times.",
-          "**Italian mutual aid:** members of a **mutual aid society** paid small dues and got help when sick or out of work. In Buenos Aires, Unione e Benevolenza dates from 1858."
+          "**Italian mutual aid:** members of a **mutual aid society** paid small dues and got a doctor's care when sick and help with a funeral. In Buenos Aires, Unione e Benevolenza dates from 1858."
         ],
         image: { title: "", url: "", sourceUrl: "", caption: "BeHistorical topic artwork, not a historical picture." }
       },

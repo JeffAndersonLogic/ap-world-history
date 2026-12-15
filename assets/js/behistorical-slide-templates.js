@@ -1299,7 +1299,8 @@ function finePrint(s){
   C.forEach(c=>{rows+=`<div class="bht-fp-row${c.key?' key':''}"><div class="doc"><em>${esc(c.n)}</em><p>${rich(c.text)}</p></div><i></i><div class="nt"><p>${rich(c.note)}</p></div></div>`;});
   if(M)rows+=`<div class="bht-fp-row miss"><div class="doc"><em>?</em><p>${rich(M.text||'Nothing here.')}</p></div><i></i><div class="nt"><span>${esc(M.label||'What it leaves out')}</span><p>${rich(M.note)}</p></div></div>`;
   if(t.source)rows+=`<div class="bht-fp-row src"><div class="doc"><p>${esc(t.source)}</p></div><i></i><div></div></div>`;
-  return board('fine-print','dark',pad(head(s)+grow(`<div class="bht-fp">${rows}</div>`)+foot(s.footer),'tight'));
+  const wideN=C.some(c=>String(c.n||'').length>4); /* a word label ("Preamble", "Sec. 14") needs a wider column than "4." (6.7, 2026-12-15) */
+  return board('fine-print','dark',pad(head(s)+grow(`<div class="bht-fp${wideN?' wide-n':''}">${rows}</div>`)+foot(s.footer),'tight'));
 }
 
 /* A station departure board for retelling a topic: one row per group of
@@ -2793,6 +2794,7 @@ a.bht-lp-mod:hover,a.bht-lp-mod:focus-visible{background:rgba(201,164,106,.16);o
 .bht-fp-row{display:grid;grid-template-columns:600u 48u minmax(0,1fr);align-items:stretch}
 .bht-fp-row .doc{display:grid;grid-template-columns:34u minmax(0,1fr);gap:10u;align-items:baseline;background:#efe6d2;padding:7u 20u;min-width:0}
 .bht-fp-row .doc em{font:800 15u/1.3 'Montserrat',Helvetica,sans-serif;font-style:normal;color:#6b3e1f}
+.bht-fp.wide-n .bht-fp-row .doc{grid-template-columns:86u minmax(0,1fr)}
 .bht-fp-row .doc p{font-size:16.5u;line-height:1.4;color:#1f1a14}
 .bht-fp-row .doc b{color:#6b3e1f}
 .bht-fp-row.hd .doc{display:flex;justify-content:space-between;align-items:baseline;gap:14u;border-radius:8u 8u 0 0;padding:13u 20u 8u;border-bottom:1u solid #cdbf9f}

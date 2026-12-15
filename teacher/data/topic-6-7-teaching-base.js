@@ -137,7 +137,7 @@ window.BEHISTORICAL_TEACHING = {
       { term: 'Receiving Society', def: 'The country or city where migrants arrived and settled.' },
       { term: 'Remittance', def: 'Money a migrant sends home to family.' },
       { term: 'Ethnic Enclave', def: 'A neighborhood where people from the same homeland live together and keep their language and customs.' },
-      { term: 'Mutual Aid Society', def: 'A group whose members pay in so that any of them can get help when sick, out of work or in trouble.' },
+      { term: 'Mutual Aid Society', def: 'A group whose members pay in so that any of them can get a doctor\'s care when sick and help with a funeral.' },
       { term: 'Prejudice', def: 'A dislike or judgment of people because of their group, made before knowing them.' },
       { term: 'Naturalization', def: 'The legal process by which an immigrant becomes a citizen.' },
       { term: 'Chinese Exclusion Act', def: 'The United States law of 1882 that stopped Chinese laborers from coming in and barred Chinese immigrants from citizenship.' },
@@ -425,7 +425,7 @@ window.BEHISTORICAL_TEACHING = {
       phase: 'taishan', kind: 'balance', eyebrow: 'II · Who Stayed · Gold Mountain Wives',
       kc: 'KC-5.4.III.A', title: 'Two villages, the same new job.',
       template: {
-        job: 'Run the household',
+        job: 'Run the home',
         left: { tag: 'Italy', name: 'Sutera, Sicily', when: 'about 1900', text: 'Wives managed the money, land and decisions while men were in America.' },
         right: { tag: 'China', name: 'Taishan, Guangdong', when: '1880s on', text: '"Gold Mountain wives" raised the children and ran households, often for decades.' },
         claimLabel: 'New roles, old families',
@@ -516,10 +516,10 @@ window.BEHISTORICAL_TEACHING = {
       kc: 'KC-5.4.III.B', title: 'Enclaves everywhere migrants went.',
       template: {
         rows: [
-          { mark: 'S', name: 'Chinese', tool: 'Singapore: clan associations, temples, shophouses', result: 'Chinese life, not only Chinese work.' },
+          { mark: 'S', name: 'Chinese', tool: 'Singapore: clan associations, temples, shophouses', result: 'Chinese life, not only work.' },
           { mark: 'T', name: 'Indians', tool: 'Trinidad and Natal: their languages, religions, festivals', result: 'India carried into sugar colonies.' },
           { mark: 'B', name: 'Irish', tool: 'Boston and New York: Catholic parishes and schools', result: 'help in hard times.' },
-          { mark: 'BA', name: 'Italians', tool: 'Buenos Aires and New York: mutual aid societies, saints\' festivals', result: 'help when sick or out of work.' }
+          { mark: 'BA', name: 'Italians', tool: 'Buenos Aires and New York: mutual aid societies, saints\' festivals', result: 'help when members fell sick.' }
         ],
         payoffLabel: 'Every enclave',
         payoff: 'carried culture into a new place'
@@ -536,7 +536,7 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'Singapore was a British port that drew Chinese migrants until most of its people were Chinese. Clan and dialect associations, temples and shophouses on the river made Chinese life there, not only Chinese work.',
           'Indian indentured workers reached Trinidad from 1845 and Natal, in southern Africa, from 1860. They brought their languages, their religions and their festivals. The next slide is one of those festivals.',
-          'Irish Catholic parishes in Boston, New York and Philadelphia were churches, schools and help in hard times. Italians built mutual aid societies, whose members paid in so any of them could get help when sick or out of work; in Buenos Aires, Unione e Benevolenza dates from 1858. In New York, Italian neighborhoods held their own saints\' festivals.',
+          'Irish Catholic parishes in Boston, New York and Philadelphia were churches, schools and help in hard times. Italians built mutual aid societies, whose members paid in so any of them could get a doctor\'s care when sick and help with a funeral; in Buenos Aires, Unione e Benevolenza dates from 1858. In New York, Italian neighborhoods held their own saints\' festivals.',
           'These are the CED\'s optional examples of migrant ethnic enclaves. Students need one or two, used well, not all of them.'
         ],
         ask: 'What did every one of these enclaves have in common?',
@@ -579,10 +579,10 @@ window.BEHISTORICAL_TEACHING = {
       footer: 'Europeans could become **citizens**. The Chinese **could not**.',
       template: {
         steps: [
-          { label: 'Words', text: 'San Francisco: Denis Kearney\'s party shouts "The Chinese must go!"' },
+          { label: 'Words', text: 'San Francisco, 1877: "The Chinese must go!"' },
           { label: 'Riots', text: 'Philadelphia, 1844: mobs burn two **Catholic churches**.' },
           { label: 'Killings', text: 'Rock Springs, 1885: at least **28** Chinese miners. New Orleans, 1891: **11** Italians.' },
-          { label: 'Laws', text: 'A law that names **one people**: 1882.' }
+          { label: 'Laws', text: 'A law names one people: 1882.' }
         ]
       },
       notes: {
@@ -647,11 +647,11 @@ window.BEHISTORICAL_TEACHING = {
       kc: 'KC-5.4.III.C', title: 'The law, in its own words.',
       footer: 'Renewed in **1892**, made permanent in **1902**, not repealed until **1943**.',
       template: {
-        docTitle: 'An Act to Execute Certain Treaty Stipulations Relating to Chinese, 6 May 1882',
+        docTitle: 'An Act to Execute Certain Treaty Stipulations Relating to Chinese',
         quoted: true,
         notesLabel: 'What it means',
         clauses: [
-          { n: 'Preamble', text: 'Whereas, in the opinion of the Government of the United States the coming of Chinese laborers to this country endangers the good order of certain localities ...', note: 'The reason given: Chinese **laborers** are a danger.' },
+          { n: 'Preamble', text: 'Whereas, in the opinion of the Government ... the coming of Chinese laborers to this country endangers the good order of certain localities ...', note: 'The reason given: Chinese **laborers** are a danger.' },
           { n: 'Sec. 1', text: '... until the expiration of ten years ... the coming of Chinese laborers to the United States be, and the same is hereby, suspended ...', note: 'No Chinese laborers for **ten years**.', key: true },
           { n: 'Sec. 14', text: 'That hereafter no State court or court of the United States shall admit Chinese to citizenship ...', note: 'No Chinese immigrant could become a **citizen**.' },
           { n: 'Sec. 15', text: '... "Chinese laborers," wherever used in this act, shall be construed to mean both skilled and unskilled laborers and Chinese employed in mining.', note: 'Skilled or not, a **worker** was shut out.' }
@@ -786,7 +786,7 @@ window.BEHISTORICAL_TEACHING = {
         modules: [
           { code: 'Module 05', name: 'Skill Builder', note: 'Make a connection of your own.', url: '../unit-6/lesson-6-7-effects-of-migration.html#modules' },
           { code: 'Module 06', name: 'Checkpoint 1', note: 'On your own, no coach.', url: '../unit-6/lesson-6-7-effects-of-migration.html#modules' },
-          { code: 'Module 07', name: 'Evidence Lab', note: 'A law, a picture of Chinatown, a census and the map.', url: '../unit-6/lesson-6-7-effects-of-migration.html#modules' },
+          { code: 'Module 07', name: 'Evidence Lab', note: 'The 1882 law, a cartoon, two pictures, a report and the map.', url: '../unit-6/lesson-6-7-effects-of-migration.html#modules' },
           { code: 'Module 10', name: 'Checkpoint 2', note: 'Draft, work with Socrates, revise.', url: '../unit-6/lesson-6-7-effects-of-migration.html#modules' }
         ]
       },

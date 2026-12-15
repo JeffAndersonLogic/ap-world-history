@@ -207,7 +207,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "title": "Two villages, the same new job.",
       "kc": "KC-5.4.III.A",
       "template": {
-        "job": "Run the household",
+        "job": "Run the home",
         "left": {
           "tag": "Italy",
           "name": "Sutera, Sicily",
@@ -308,7 +308,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "mark": "S",
             "name": "Chinese",
             "tool": "Singapore: clan associations, temples, shophouses",
-            "result": "Chinese life, not only Chinese work."
+            "result": "Chinese life, not only work."
           },
           {
             "mark": "T",
@@ -326,7 +326,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "mark": "BA",
             "name": "Italians",
             "tool": "Buenos Aires and New York: mutual aid societies, saints' festivals",
-            "result": "help when sick or out of work."
+            "result": "help when members fell sick."
           }
         ],
         "payoffLabel": "Every enclave",
@@ -377,7 +377,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "steps": [
           {
             "label": "Words",
-            "text": "San Francisco: Denis Kearney's party shouts \"The Chinese must go!\""
+            "text": "San Francisco, 1877: \"The Chinese must go!\""
           },
           {
             "label": "Riots",
@@ -389,7 +389,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "Laws",
-            "text": "A law that names **one people**: 1882."
+            "text": "A law names one people: 1882."
           }
         ]
       }
@@ -452,13 +452,13 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "footer": "Renewed in **1892**, made permanent in **1902**, not repealed until **1943**.",
       "kc": "KC-5.4.III.C",
       "template": {
-        "docTitle": "An Act to Execute Certain Treaty Stipulations Relating to Chinese, 6 May 1882",
+        "docTitle": "An Act to Execute Certain Treaty Stipulations Relating to Chinese",
         "quoted": true,
         "notesLabel": "What it means",
         "clauses": [
           {
             "n": "Preamble",
-            "text": "Whereas, in the opinion of the Government of the United States the coming of Chinese laborers to this country endangers the good order of certain localities ...",
+            "text": "Whereas, in the opinion of the Government ... the coming of Chinese laborers to this country endangers the good order of certain localities ...",
             "note": "The reason given: Chinese **laborers** are a danger."
           },
           {
@@ -616,7 +616,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "code": "Module 07",
             "name": "Evidence Lab",
-            "note": "A law, a picture of Chinatown, a census and the map.",
+            "note": "The 1882 law, a cartoon, two pictures, a report and the map.",
             "url": "../unit-6/lesson-6-7-effects-of-migration.html#modules"
           },
           {
