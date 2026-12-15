@@ -46,7 +46,7 @@ any of the browser-only contracts, also run:
 npm run test:browser  # needs `npm i playwright-core` once
 ```
 
-If `.git/hooks` is wired via `npm run hooks:install`, `npm test` already runs on every
+If the pre-push hook is installed (`npm run hooks:install` points git at `.githooks/`), `npm test` already runs on every
 `git push` and a failure blocks it; that is a backstop, not a substitute for running it
 yourself first, since a blocked push after real work is done is a worse moment to find
 out.
@@ -165,11 +165,9 @@ Everything up-to-date
 
 and the branch is still there. **Read the first line, not the last.** `Everything
 up-to-date` is git's epilogue after the push already failed, and on its own it reads
-like a no-op rather than a refusal. That is why this was first written up, on
-2026-09-26, as the proxy "dropping delete refspecs", which is the wrong cause: it is a
-403, and `/root/.ccr/README.md` in that environment says in as many words not to retry
-a 403 and to report the blocked operation instead. Five retries with exponential backoff
-were spent learning that.
+like a no-op rather than a refusal. It is a 403, not a dropped refspec or a network
+blip: do not retry it (`/root/.ccr/README.md` in that environment says to report the
+blocked operation instead).
 
 There is no fallback, and each one has been tried:
 
@@ -179,7 +177,6 @@ There is no fallback, and each one has been tried:
   `403 {"message":"Write access to this GitHub API path is not permitted through this
   proxy."}`. Reads through that token work fine, so a 200 on a `GET` says nothing about
   whether a delete will land.
-- Those sessions have no `gh` CLI.
 
 So from a web session: **delete the local branch, attempt the remote delete, check with
 `git ls-remote`, and if it is still there say plainly that it could not be deleted and

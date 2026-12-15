@@ -122,11 +122,13 @@ The student entry point is `index.html`. The project inventory is `docs/command-
 **Every one of the 77 First & 10 readings is generated** by `scripts/lib/first10-page.js` from
 three places:
 
-- `scripts/lib/f10-content.js`, Units 6 and 9 (13 readings)
-- `scripts/lib/foundations-f10-content.js`, Foundations (6)
-- `scripts/lib/reading-content/<unit>.js`, everything else (58)
+- `scripts/lib/f10-content.js`, Topics 6.2 to 6.8 and 9.4 to 9.9 (13 readings), rebuilt by
+  `npm run build:unit6` and `npm run build:unit9`
+- `scripts/lib/foundations-f10-content.js`, Foundations (6), rebuilt by `npm run build:foundations`
+- `scripts/lib/reading-content/<unit>.js`, everything else (58), including 6.1 and 9.1 to 9.3,
+  rebuilt by `npm run build:readings`
 
-Change a reading by editing its content module and rebuilding (`npm run build:readings`). Never
+Change a reading by editing its content module and running that module's builder. Never
 hand-edit a generated reading or write a sweep script that patches HTML: the reproducibility check
 fails the push. Paragraph, callout and support-card bodies are raw HTML, and `<span class="kt">` is
 how a key term is found on the page, so keep it. The migration procedure and why the model exists
@@ -174,12 +176,11 @@ Full text: `docs/claude/core-architecture.md`.
 
 ## Reference sections, read when the work touches them
 
-These were part of this file until 2026-10-16 (the last four rows until 2026-10-17, where this file
-now keeps a short form) and moved word for word into `docs/claude/`, because
-every session and every reviewer loads this file in full and most jobs need only a few of them
-(Jeff's decision, recorded in AndersonLogic-OS `04_PRODUCTS/BeHistorical/Decisions.md`). They are
-as binding as before. **Read the file before changing what it covers**, and when a script comment
-says "see <section> in CLAUDE.md", the section is in the file named here.
+These files hold the full text of each section, kept out of this file because every session and
+every reviewer loads this file in full and most jobs need only a few of them (Jeff's decision,
+recorded in AndersonLogic-OS `04_PRODUCTS/BeHistorical/Decisions.md`). They are as binding as this
+file. **Read the file before changing what it covers**, and when a script comment says
+"see <section> in CLAUDE.md", the section is in the file named here.
 
 | Read before touching | File | Sections |
 |---|---|---|

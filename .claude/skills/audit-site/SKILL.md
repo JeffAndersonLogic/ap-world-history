@@ -59,12 +59,12 @@ Per CLAUDE.md, every lesson must render exactly 10 modules. Check each data file
 - `beInTheRoom` object (or URL)
 Report data files missing required module sections.
 
-### 7. Capture Wrapper MagicSchool Wiring
-For each `first-and-10-*-capture.html`, verify it defines `MAGICSCHOOL_URL` and
-intercepts clicks labelled `open magicschool` or `open ai coach`.
-Most readings render that button with no `onclick` and depend on the wrapper, so
-a wrapper without the interception is a dead button, not a cosmetic gap.
-Report any wrapper missing it.
+### 7. Capture Wrappers Carry No Coach Wiring
+For each `first-and-10-*-capture.html`, verify it embeds its reading in
+`id="first10-frame"` and contains none of `MAGICSCHOOL_URL`, `joinCode=` or
+`behistorical-classroom.js`. The readings no longer have a coach button, so any of
+these is leftover wiring, and `validate.js` fails the build on it.
+Report any wrapper that breaks either rule.
 
 ## Output Format
 Print a summary table at the end:

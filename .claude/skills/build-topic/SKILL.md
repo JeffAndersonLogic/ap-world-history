@@ -44,9 +44,10 @@ On 2026-10-06 the first 3.2 draft broke this: it took the CED from the repo's co
 inherited the story map's "causation" where the CED says Comparison, and dropped an example the
 CED names. Every check was green.
 
-**Model on 3.1, 2.7 and 2.6, not the whole of Unit 2.** Topics 2.1 to 2.3 were built before
-BeReady, the retelling slide and the Key Concept band were standard, and carry `meta.omits`
-for it. Copy the newest decks' shape. The best story draft to copy is
+**Model decks on Topic 4.4, the lesson shape in Phase 7, never on Unit 2 or 3.1.** Topics 2.1
+to 2.3 were built before BeReady, the retelling slide and the Key Concept band were standard,
+and carry `meta.omits` for it; 2.6, 2.7 and 3.1 have no `outline` or road map, which the
+architecture test now checks. The best story draft to copy is
 `docs/TOPIC-3-1-STORY-DRAFT.md`; the best audit record is
 `docs/topic-audits/topic-2-6-2026-09-28.md`.
 
@@ -653,5 +654,4 @@ done or live without the evidence for that state.
 
 Commit on a working branch with the house message shape (see `96c5837`). Do not push to `main`.
 Shipping is the **ship-to-main** skill, when Jeff says to ship. Then offer to log the day with
-the **daily-summary** skill: the Notion work log has no entry for any build after 2026-09-15,
-so the only record of 2.4 to 3.1 is git.
+the **daily-summary** skill, so the build has a record outside git.

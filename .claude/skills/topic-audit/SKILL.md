@@ -83,7 +83,7 @@ What each one is, and where to edit it (edit the **source**, never a generated f
 | Targets, criteria, checkpoints, BeSurreal, primary source text | `assets/data/lesson-X-Y-<slug>.js` | |
 | Lecture cards, map, Evidence Lab pictures | `assets/data/lesson-X-Y-renderer-config.js` | |
 | Skill Builder, Evidence Lab and Primary Source **prompts** (Units 1 and 2 only) | the topic's entry in `assets/data/ap-practice-units-1-2.js` | one file carries fourteen topics; touch only this topic's entry |
-| First & 10 reading | `scripts/lib/reading-content/unit-N.js` (Units 6 and 9: `scripts/lib/f10-content.js`; Foundations: `foundations-f10-content.js`) | the HTML is generated |
+| First & 10 reading | `scripts/lib/reading-content/unit-N.js` (6.2 to 6.8 and 9.4 to 9.9: `scripts/lib/f10-content.js`; Foundations: `foundations-f10-content.js`) | the HTML is generated |
 | Deep reading and eBook chapter | `scripts/lib/deep-reading-content/topic-X-Y.js` | one source feeds both |
 | BeInTheRoom | the scenario file found above (Units 6 and 9: their generators) | hand-authored v1 files are edited directly |
 | Class presentation and slide notes | `teacher/data/topic-X-Y-teaching-base.js` and `-presentation-assets.js` | student deck is generated |
@@ -209,7 +209,7 @@ Rebuild whatever your source edits feed. When in doubt, run step 7 first: the
 reproducibility checks name every generated file that drifted.
 
 ```bash
-npm run build:readings          # First & 10 (Units 1-5, 7, 8)
+npm run build:readings          # First & 10 from reading-content/ (6.2-6.8 and 9.4-9.9: build:unit6 / build:unit9)
 npm run build:deep-readings && npm run build:ebook
 npm run build:student-os-decks  # class presentation
 node scripts/build-skills-map.js   # checkpoint terms, skill labels (also refreshes the Skills Lens copy)

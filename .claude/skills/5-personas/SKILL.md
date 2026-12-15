@@ -157,7 +157,7 @@ Every run ends with, at minimum:
 
 Match the delivery to the topic and to how Jeff works: a quick internal check can just
 be a chat summary; something worth keeping (a client-facing review, a decision record)
-gets filed the way `CLAUDE.md` already says deliverables and decisions get filed in
-this repo, not left only in the conversation. If the result is genuinely a shareable
+gets filed where AndersonLogic-OS `CLAUDE.md` says deliverables and decisions go
+(a client's `Deliverables/`, the nearest `Decisions.md`), not left only in the conversation. If the result is genuinely a shareable
 report, an Artifact is a reasonable way to present it, follow this environment's usual
 Artifact design guidance rather than improvising a one-off look each time.
