@@ -440,7 +440,7 @@ window.BEHISTORICAL_TEACHING = {
           'New roles, with limits'
         ],
         land: [
-          'Taishan, a county in Guangdong near Canton, sent many of the Chinese who went to California. Villagers called California "Gold Mountain", and the wives who stayed behind "Gold Mountain wives."',
+          'Taishan (then called Xinning), a county in Guangdong near Canton, sent many of the Chinese who went to California. Villagers called California "Gold Mountain", and the wives who stayed behind "Gold Mountain wives."',
           'A man might come home for a visit every few years, father a child, and leave again. His wife raised the children and ran the household, often for decades, on money he sent home. Many families chose to keep wives in the village, and after 1875 American law also kept most of them from joining their husbands: that is section V, and the connection on slide 18.',
           'Put the two villages side by side: the same new job, held by women in two societies with almost nothing else in common. And the same limit: these were new roles paid for with money from abroad. In Taishan most wives also lived with their husbands\' parents and answered to them.'
         ],
@@ -504,7 +504,7 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'The picture is an AI reconstruction of a Chinatown street in San Francisco about 1885 on a foggy morning: shops with dried fish and vegetables, lanterns, men with queues, a man with baskets on a shoulder pole. It is a scene, not evidence. A real picture of Chinatown, from Harper\'s Weekly in 1880, is in the Evidence Lab.',
           'District associations, formed by men from the same home districts in Guangdong, housed newcomers, lent money and helped with legal trouble. Joined together as the Chinese Six Companies, they settled disputes and spoke for the community to the city and the public.',
-          'Remember the ratio from section I: more than 25 men for every woman. For men whose wives were in China, the associations did much of what a family would have done. Keep that thought: it comes back on slide 18.'
+          'Remember the ratio from section I: across the United States, more than 25 Chinese men for every woman. For men whose wives were in China, the associations did much of what a family would have done. Keep that thought: it comes back on slide 18.'
         ],
         ask: 'Why might the associations have mattered even more in a neighborhood that was almost all men?',
         listenFor: 'With no wives or families nearby, men needed someone else to help, lend, house and speak for them.'
@@ -557,7 +557,7 @@ window.BEHISTORICAL_TEACHING = {
       notes: {
         minutes: 2,
         keys: [
-          'A real photograph: Hosay in Trinidad, about 1885',
+          'A real photograph: Hosay in Trinidad, late 1800s',
           'Muharram: mourning for Husayn, grandson of Muhammad',
           'Tadjahs: decorated tomb models; tassa drums',
           'Shared beyond one faith',
@@ -610,7 +610,7 @@ window.BEHISTORICAL_TEACHING = {
       template: {
         bricks: [
           { year: '1855', place: 'Victoria', law: 'Chinese immigration act', did: 'A **£10** tax on every Chinese arrival' },
-          { year: '1875', place: 'United States', law: 'Page Act', did: 'Used to turn away most **Chinese women**' },
+          { year: '1875', place: 'United States', law: 'Page Act', did: 'Kept most **Chinese women** from coming' },
           { year: '1882', place: 'United States', law: 'Chinese Exclusion Act', did: 'No Chinese **laborers** for ten years', key: true },
           { year: '1885', place: 'Canada', law: 'Chinese Immigration Act', did: 'A **$50** head tax' },
           { year: '1897', place: 'Natal', law: 'Immigration Restriction Act', did: 'A **European-language** test, aimed at Indians' },
@@ -633,7 +633,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         land: [
           'States began to control who could cross their borders, and many of the best-known walls were built against Asian migrants. Read the wall from the bottom up.',
-          '1855, the colony of Victoria in Australia: a £10 tax on every Chinese arrival, and a limit on how many a ship could carry. 1875, the United States: the Page Act barred women brought in for prostitution and had American consuls in Asia check women before they sailed, and officials used it to turn away most Chinese women who tried to come. 1882: the Chinese Exclusion Act (next slide). 1885, Canada: a $50 head tax on most Chinese immigrants (merchants and students were exempt), raised later.',
+          '1855, the colony of Victoria in Australia: a £10 tax on every Chinese arrival, and a limit on how many a ship could carry. 1875, the United States: the Page Act barred women brought in for prostitution and had American consuls in Asia check women before they sailed, and officials screened Chinese women so hard, before they sailed and again when they landed, that few Chinese women came after 1875. 1882: the Chinese Exclusion Act (next slide). 1885, Canada: a $50 head tax on most Chinese immigrants (merchants and students were exempt), raised later.',
           '1897, Natal: a test in a European language that let officials keep out Indians without naming them. 1901, Australia, just past the period: the same idea as a dictation test, on which the White Australia policy was built (slide 17).',
           'The later laws copied the earlier ones: Natal\'s test was taken up in Australia. The CED\'s two examples of regulation, the Chinese Exclusion Act and the White Australia policy, are both on this wall.'
         ],
@@ -719,7 +719,7 @@ window.BEHISTORICAL_TEACHING = {
         nodes: [
           { tag: 'United States', name: 'Exclusion laws', text: 'The Page Act and the 1882 act kept Chinese wives out', key: true },
           { tag: 'Taishan', name: 'Wives at home', text: 'Gold Mountain wives ran households, often for decades' },
-          { tag: 'San Francisco', name: 'Chinatown of men', text: 'More than 25 Chinese men for every woman, 1890' },
+          { tag: 'San Francisco', name: 'Chinatown of men', text: 'Mostly men: 25 to 1 across the U.S., 1890' },
           { tag: 'Washington, 1892', name: 'Prejudice grows', text: 'A House report: they "have no families here"; exclusion renewed' }
         ]
       },
@@ -735,7 +735,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         land: [
           'Model the skill: name two developments, say how one led to the other, and give a fact for each link. 5.B asks students to explain how a historical development relates to another.',
-          'Go around the loop. The exclusion laws kept Chinese wives out of the United States (KC-5.4.III.C). So many wives stayed in Taishan and ran households for decades (KC-5.4.III.A). So Chinatown stayed a community of men, more than 25 for every woman in 1890, who leaned even harder on the district associations (KC-5.4.III.B).',
+          'Go around the loop. The exclusion laws kept Chinese wives out of the United States (KC-5.4.III.C). So many wives stayed in Taishan and ran households for decades (KC-5.4.III.A). So Chinatown stayed a community mostly of men (across the United States, more than 25 Chinese men for every woman in 1890), who leaned even harder on the district associations (KC-5.4.III.B).',
           'And the loop closed. In 1892, the year Congress renewed exclusion, a House committee report said of the Chinese: "They, as a rule, have no families here", and used that as a reason to keep them out. The laws made the community mostly men, and the mostly male community was then used to defend the laws.',
           'That is why the slide is a loop and not a line: each development made the next one stronger.'
         ],

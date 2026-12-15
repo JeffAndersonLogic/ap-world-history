@@ -195,7 +195,7 @@ module.exports = {
         {
           heading: 'Brick by brick',
           blocks: [
-            { p: `<b>1855, Victoria (Australia):</b> a tax of ten pounds on every Chinese arrival, and a limit on how many Chinese passengers a ship could carry. <b>1875, the United States:</b> the <b>Page Act</b> barred women brought in for prostitution and had American consuls in Asia check women before they sailed, and officials used it to turn away most Chinese women who tried to come.` },
+            { p: `<b>1855, Victoria (Australia):</b> a tax of ten pounds on every Chinese arrival, and a limit on how many Chinese passengers a ship could carry. <b>1875, the United States:</b> the <b>Page Act</b> barred women brought in for prostitution and had American consuls in Asia check women before they sailed, and officials screened Chinese women so hard, before they sailed and again when they landed, that few Chinese women came after 1875.` },
             { p: `<b>1882, the United States:</b> the <span class="kt">Chinese Exclusion Act</span> stopped Chinese laborers from entering for ten years and said no court could make a Chinese immigrant a citizen. It did not stop every Chinese person: Chinese people who were not laborers, such as merchants, could still come with papers proving it. Congress renewed it in <span class="num">1892</span>, made it permanent in <span class="num">1902</span>, and did not repeal it until <span class="num">1943</span>.` },
             { p: `<b>1885, Canada:</b> a head tax of fifty dollars on most Chinese immigrants (merchants, students and a few others were exempt), raised later. Canada chose a price instead of a ban; the price did the work of a ban for many families.` }
           ]

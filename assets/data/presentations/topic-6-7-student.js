@@ -356,8 +356,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
         ],
         "visual": {
           "url": "../assets/images/commons/muharram-in-trinidad-and-tobago-photographed-in-1885-90f1ae.jpg",
-          "alt": "An old black-and-white photograph of the Muharram procession (Hosay) in Trinidad, about 1885: three tall, many-storied decorated tomb models stand on wheeled carts in front of a field of sugar cane, surrounded by a large crowd of men, many in turbans.",
-          "credit": "Photograph, Trinidad, about 1885 · Wikimedia Commons",
+          "alt": "An old black-and-white photograph of the Muharram procession (Hosay) in Trinidad, late 1800s: three tall, many-storied decorated tomb models stand on wheeled carts in front of a field of sugar cane, surrounded by a large crowd of men, many in turbans.",
+          "credit": "Photograph, Trinidad, late 1800s; photographer and date uncertain · Wikimedia Commons",
           "position": "50% 40%"
         }
       }
@@ -406,7 +406,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "year": "1875",
             "place": "United States",
             "law": "Page Act",
-            "did": "Used to turn away most **Chinese women**"
+            "did": "Kept most **Chinese women** from coming"
           },
           {
             "year": "1882",
@@ -537,7 +537,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "tag": "San Francisco",
             "name": "Chinatown of men",
-            "text": "More than 25 Chinese men for every woman, 1890"
+            "text": "Mostly men: 25 to 1 across the U.S., 1890"
           },
           {
             "tag": "Washington, 1892",
