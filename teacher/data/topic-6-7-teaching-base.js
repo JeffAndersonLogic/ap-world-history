@@ -46,10 +46,11 @@
  * 2026-12-18). Required modules (story draft call 11): 02 First & 10, 05
  * Skill Builder, 06 Checkpoint 1, 07 Evidence Lab and 10 Checkpoint 2; the
  * Primary Source (the Chinese Exclusion Act) and the BeInTheRoom (The
- * Exclusion Hearing) are optional. When the schedule lists 6.7, its modules
+ * Return Certificate) are optional. When the schedule lists 6.7, its modules
  * must match outline.required and the Work Time pad.
  *
- * Pictures: six AI reconstructions, each a different place and light
+ * Pictures: five AI reconstructions and one real photograph (Hosay, 1885),
+ * each AI picture a different place and light
  * (docs/TOPIC-6-7-IMAGE-PROMPTS.md), labeled by the renderer exactly
  * "Historical Reconstruction - AI Generated", never in the Evidence Lab and
  * never called evidence. The Evidence Lab keeps the real documents. Pictures:
@@ -81,7 +82,7 @@ window.BEHISTORICAL_TEACHING = {
     ],
     could: [
       'Point students who want more depth to the deep reading, "Two Societies, Both Changed."',
-      'Offer the Primary Source (the Chinese Exclusion Act) or the BeInTheRoom, The Exclusion Hearing, as early-finisher options.'
+      'Offer the Primary Source (the Chinese Exclusion Act) or the BeInTheRoom, The Return Certificate, as early-finisher options.'
     ]
   },
 
@@ -180,7 +181,7 @@ window.BEHISTORICAL_TEACHING = {
   quickLaunch: [
     { label: 'Student Lesson 6.7', url: '../unit-6/lesson-6-7-effects-of-migration.html' },
     { label: 'First & 10', url: '../unit-6/first-and-10-topic-6-7-effects-of-migration-capture.html' },
-    { label: 'BeInTheRoom: The Exclusion Hearing', url: '../beintheroom/unit-6/the-exclusion-hearing.html' },
+    { label: 'BeInTheRoom: The Return Certificate', url: '../beintheroom/unit-6/the-exclusion-hearing.html' },
     { label: 'Deep Reading', url: '../unit-6/deep-reading-topic-6-7-effects-of-migration.html' }
   ],
 
@@ -213,7 +214,7 @@ window.BEHISTORICAL_TEACHING = {
           'The CED\'s illustrative examples are optional; the story uses the Chinese in Singapore and San Francisco, Indians in Trinidad and Natal, the Irish and Italians in the Americas, and both regulation examples (the Chinese Exclusion Act and the White Australia policy).',
           'Owns: all three Key Concepts. Bridge only: why migrants left and how they traveled (6.6); indenture as the way Indians reached Trinidad and Natal; anything after 1900 as a date in a clause (the 1901 Australian act is just past the period; the Exclusion Act\'s repeal in 1943).',
           'Myths, corrected on the retelling slide: "all migrants were men"; "migration changed only the place migrants reached"; "migration freed women"; "enclaves were just slums"; "prejudice was the same for every group"; "immigration laws treated everyone the same." Do not use "No Irish need apply" signs as evidence: how common they were is disputed.',
-          'The six pictures are AI reconstructions, each labeled on the slide, each a different place: Singapore, Sicily, San Francisco, Trinidad, Western Australia and Taishan. They are scenes, never evidence. The Evidence Lab keeps the real documents. No picture shows violence.'
+          'Five pictures are AI reconstructions, each labeled on the slide, each a different place: Singapore, Sicily, San Francisco, Western Australia and Taishan. They are scenes, never evidence. The Hosay slide shows a real photograph of 1885. The Evidence Lab keeps the real documents. No picture shows violence.'
         ],
         ask: 'What is the one sentence I want every student to leave with?',
         listenFor: 'Migration changed both ends of the journey: most migrants were men, so women at home took on their roles; migrants built enclaves that carried their culture; and many receiving societies met them with prejudice and with laws to keep them out.',
@@ -557,14 +558,14 @@ window.BEHISTORICAL_TEACHING = {
       notes: {
         minutes: 2,
         keys: [
-          'An AI reconstruction: Hosay, Trinidad, 1880s',
+          'A real photograph: Muharram in Trinidad, March 1885',
           'Muharram: mourning for Husayn, grandson of Muhammad',
           'Tadjahs: decorated tomb models; tassa drums',
           'Shared beyond one faith',
           '1884: a ban, then gunfire; the bridge to section IV'
         ],
         land: [
-          'The picture is an AI reconstruction of a Hosay procession in a Trinidad town at dusk in the 1880s: tall decorated tomb models carried on men\'s shoulders, tassa drummers, torches, and Indian and Afro-Trinidadian onlookers. It is a scene, not evidence, and it shows no violence.',
+          'The picture is a real photograph, taken in Trinidad in March 1885, five months after the shooting at San Fernando: three tall decorated models of Husayn\'s tomb on wheeled carts in front of a cane field, and a large crowd around them. The same photograph is in the Evidence Lab.',
           'In India, Muharram processions mourn Husayn, the grandson of the Prophet Muhammad, who was killed at Karbala in 680. Indian workers carried the procession to Trinidad, where it was called Hosay, and it became a yearly festival that Indians of different faiths, and some Afro-Trinidadians, took part in. That is an enclave transplanting its culture.',
           'In 1884 the colonial government banned the processions from entering the town of San Fernando. On 30 October, when the processions came on, police fired, and at least 22 people were killed. A festival carried from home met a government that did not want it: that is the bridge to section IV.'
         ],
@@ -805,7 +806,7 @@ window.BEHISTORICAL_TEACHING = {
           'Checkpoint 1 (Module 06), with no coach, asks for one effect at home, one enclave and what it carried, and one degree of prejudice or one law. Give feedback in the room.',
           'The Evidence Lab (Module 07) holds the real documents: the Exclusion Act, the Harper\'s Weekly picture of Chinatown (1880), and the map of enclaves and laws.',
           'Checkpoint 2 (Module 10) is the objective: how and why migration affected society at both ends, with a connection between them. Socrates is told the skill is Causation. The revised answer in the box is what goes to Canvas.',
-          'Early finishers, optional: the Primary Source (Module 08), the Chinese Exclusion Act, or the BeInTheRoom, The Exclusion Hearing.'
+          'Early finishers, optional: the Primary Source (Module 08), the Chinese Exclusion Act, or the BeInTheRoom, The Return Certificate.'
         ],
         ask: 'Does your answer name a change at home and a change abroad, and say how one relates to the other?',
         listenFor: 'Skill Builder: both developments named and how one made the other more likely. Checkpoint 1: a specific example for each Key Concept. Checkpoint 2: both ends, with causes and evidence.'

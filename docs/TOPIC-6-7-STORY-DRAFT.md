@@ -404,7 +404,10 @@ report.
 7. **Evidence Lab:** documents and objects only, from the ledger's verified list: the Harper's Weekly
    Chinatown picture (1880), the Exclusion Act, the rebuilt map; others as verified.
 8. **BeSurreal:** a constructed scene, said so on the page.
-9. **BeInTheRoom:** "The Exclusion Hearing" rebuilt from documented facts and set where its events
+9. **BeInTheRoom:** "The Exclusion Hearing" rebuilt from documented facts as "The Return Certificate"
+   (Phase 7, 2026-12-15: a district association hall in San Francisco, 1882, where a laborer with a
+   wife in Taishan weighs staying against going home; no testimony from the 1876 hearings could be
+   verified to quote, so the room is not a hearing). It is set where its events
    happened. The file name is kept, so no link breaks.
 10. **Deep reading:** kept where it agrees with this story; its exam framing rewritten; 6.6 material cut
     to a bridge.

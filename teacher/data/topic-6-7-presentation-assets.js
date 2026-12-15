@@ -1,16 +1,18 @@
 /* Topic 6.7 data-only visual assignments. Safe to evaluate in Node: no DOM.
  * Read by the teacher surface and by scripts/build-teaching-os-student-decks.js.
  *
- * Six AI reconstructions (Jeff asked for five or six on 2026-12-15),
+ * Five AI reconstructions (Jeff asked for five or six on 2026-12-15),
  * generated in Canva from the prompts in docs/TOPIC-6-7-IMAGE-PROMPTS.md and
- * checked there against each prompt's "check before use" list. Each is a
- * different place and light, three on the home side of the journey and
- * three on the receiving side, and each is used once. Each carries
+ * checked there against each prompt's "check before use" list, and one real
+ * photograph: the Hosay slide shows the Muharram procession in Trinidad,
+ * photographed in March 1885 (mirrored in assets/images/commons/, credit in
+ * its manifest), because a real object outranks an AI scene. Each AI picture
+ * is a different place and light, and each is used once. Each carries
  * `ai: true`, so the renderer labels it exactly "Historical Reconstruction -
  * AI Generated". They are scenes, never evidence, and never appear in the
  * Evidence Lab, which keeps the real documents. No picture shows violence:
- * the Hosay scene is the procession, not the shooting of 1884. Files are in
- * assets/images/topics/6-7/.
+ * the Hosay photograph is the procession of 1885, not the shooting of 1884.
+ * AI files are in assets/images/topics/6-7/.
  *
  * Caption limits from the check results: the Singapore and Chinatown
  * buildings are drawn in the style of the place, not copied from a named
@@ -26,7 +28,7 @@ const ai=(file,alt,position)=>({ai:true,url:A+file,alt:'A historical reconstruct
 const SINGAPORE=ai('singapore-river-1890.jpg','Chinese porters in loose cotton trousers and straw hats carry sacks on their shoulders from wooden cargo lighters up the stone bank of the Singapore River about 1890, past a row of two-storey shophouses and warehouses with tiled roofs, in the warm light of morning','50% 45%');
 const SICILY=ai('sicily-letter-1900.jpg','in a stone hill town in Sicily about 1900, a woman in a dark skirt and headscarf stands in a doorway reading a letter, with a small child beside her and an older woman in black on a bench, terraced hills and olive trees behind, and no young men in sight','50% 45%');
 const CHINATOWN=ai('chinatown-1885.jpg','a foggy morning on a street in San Francisco\'s Chinatown about 1885: shops under wooden awnings with dried fish and vegetables, paper lanterns and blank signboards, men in dark jackets with long queues, two small boys by a doorway, and a man carrying two baskets on a shoulder pole','50% 45%');
-const HOSAY=ai('hosay-trinidad-1880s.jpg','a Hosay procession in a Trinidad town at dusk in the 1880s: tall, brightly decorated tomb models carried on men\'s shoulders, tassa drummers, torches, and Indian and Afro-Trinidadian onlookers along the street','50% 45%');
+const HOSAY={url:'../assets/images/commons/muharram-in-trinidad-and-tobago-photographed-in-1885-90f1ae.jpg',alt:'An old black-and-white photograph of the Muharram procession in Trinidad, March 1885: three tall, many-storied decorated tomb models stand on wheeled carts in front of a field of sugar cane, surrounded by a large crowd of men, many in turbans.',credit:'Photograph, Trinidad, March 1885 · Wikimedia Commons',position:'50% 40%'};
 const WHARF=ai('dictation-test-wharf-1902.jpg','on a timber wharf in Western Australia about 1902, a customs officer in a dark uniform reads aloud from a paper while an arriving passenger with a pen and a sheet stands at a small table, with a steamship and bales of cargo behind','50% 45%');
 const TAISHAN=ai('taishan-village-1890s.jpg','a village in Taishan, Guangdong, in the 1890s: a woman in a dark cotton tunic carries water on a shoulder pole past grey brick houses with curved tile roofs, beside flooded rice paddies in morning mist','50% 50%');
 const setTemplate=(phase,add)=>{const s=by(phase);if(s)s.template=Object.assign({},s.template||{},add);return s;};
