@@ -7,7 +7,7 @@ places afterwards, each in a different place, decade and light, and none repeats
 ship, no quay, no field gang): an enclave's river in Singapore, a home village in Sicily, a
 Chinatown street in San Francisco, a festival procession in Trinidad, a dictation test on a West
 Australian wharf, and a home village in Taishan. In the end five are AI and one is real: the
-Trinidad festival is a photograph taken in 1885 (entry 4), because a real object outranks a
+Trinidad festival is a photograph dated about 1885 (entry 4), because a real object outranks a
 reconstruction. The five were generated with the Canva connector's
 image generation (there is no image key in the build container), placed full-bleed on a 16:9 page of
 an existing Canva design, exported as 1920x1080 JPGs, checked at full size against their lists, and
@@ -119,8 +119,11 @@ mistranslate); queues; very few women, which is the story's point about a mostly
 
 Two wordings of a Hosay prompt (tadjahs, tassa drums, torchlight, Afro-Trinidadian onlookers, no
 police and no violence) were refused by the generator's rate limit, twice each. While waiting, the
-build found a real photograph: **"Muharram in Trinidad", March 1885** (Wikimedia Commons, public
-domain), taken the year after the San Fernando killings. A real object outranks an AI scene wherever
+build found a real photograph: **"Muharram in Trinidad and Tobago photographed in 1885"** (Wikimedia Commons, public
+domain, photographer unknown). Its Commons date, March 1885, cannot be right for a Muharram procession:
+Muharram began about 21 October 1884 and about 10 October 1885, so March 1885 falls outside it. The
+Commons copy's only source is a Facebook group post. Every surface therefore says "about 1885" and, on
+the Evidence Lab card and in the slide notes, that the exact date is not certain. A real object outranks an AI scene wherever
 one exists (`docs/PRESENTATION-AUTHORING.md`), so the Hosay slide carries the photograph, credited
 as a photograph, and **no AI Hosay picture was made**. The same photograph is an Evidence Lab card.
 
@@ -180,12 +183,12 @@ buckets; flooded paddies with young rice; no lettering.
 | 1 | Singapore River, about 1890 | `singapore-river-1890.jpg` | Kept after an edit (tyres and a crane removed) and one hand retouch (a blue object in a doorway). Lighters with matting roofs, shophouses and godowns, laborers with queues; no lettering. |
 | 2 | Sicily, about 1900 | `sicily-letter-1900.jpg` | Kept after an edit (a lamp post and a hilltop mast removed). A woman with a letter and a money order, a boy and an older woman, a mule; no man of working age; papers blank. |
 | 3 | San Francisco's Chinatown, about 1885 | `chinatown-1885.jpg` | Kept after an edit (a bridge tower and a light bulb removed). Balconies, lanterns, open shopfronts; men with queues, two small boys by a doorway, very few women; shop boards blank. |
-| 4 | Hosay, Trinidad | (none) | **No AI picture.** The real photograph "Muharram in Trinidad", March 1885, is used instead, credited as a photograph. |
+| 4 | Hosay, Trinidad | (none) | **No AI picture.** The real photograph of Hosay in Trinidad, dated about 1885 (month uncertain), is used instead, credited as a photograph. |
 | 5 | Western Australia, about 1902 | `dictation-test-wharf-1902.jpg` | Kept as generated. Officer reading aloud, a turbaned arrival at a table with pen and blank sheet, a line of arrivals, a second officer, a steamship and cargo; papers blank. |
 | 6 | Taishan, 1890s | `taishan-village-1890s.jpg` | Kept after a hand retouch (faint electricity pylons painted out of the mist). Woman with a shoulder pole and buckets, paddies, banyan, low grey houses, water buffalo; no towers. |
 
 No generator mark was found in any picture's bottom-right corner. **None of the flaws is named in
 a caption or a note**, and no slide or note calls any of these pictures evidence. The Evidence Lab
-keeps its real objects: the Exclusion Act's first page, Puck's "A sop to Cerberus" (1882), the 1885
-Muharram photograph, Harper's "A Holiday in Chinatown" (1880), the 1892 House report's words, and
+keeps its real objects: the Exclusion Act's first page, Puck's "A sop to Cerberus" (1882), the Hosay
+photograph (about 1885), Harper's "A Holiday in Chinatown" (1880), the 1892 House report's words, and
 the map.

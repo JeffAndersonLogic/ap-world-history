@@ -361,8 +361,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
         ],
         "visual": {
           "url": "../assets/images/commons/muharram-in-trinidad-and-tobago-photographed-in-1885-90f1ae.jpg",
-          "alt": "An old black-and-white photograph of the Muharram procession in Trinidad, March 1885: three tall, many-storied decorated tomb models stand on wheeled carts in front of a field of sugar cane, surrounded by a large crowd of men, many in turbans.",
-          "credit": "Photograph, Trinidad, March 1885 · Wikimedia Commons",
+          "alt": "An old black-and-white photograph of the Muharram procession (Hosay) in Trinidad, about 1885: three tall, many-storied decorated tomb models stand on wheeled carts in front of a field of sugar cane, surrounded by a large crowd of men, many in turbans.",
+          "credit": "Photograph, Trinidad, about 1885 · Wikimedia Commons",
           "position": "50% 40%"
         }
       }

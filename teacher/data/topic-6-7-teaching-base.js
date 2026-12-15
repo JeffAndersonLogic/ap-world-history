@@ -558,14 +558,14 @@ window.BEHISTORICAL_TEACHING = {
       notes: {
         minutes: 2,
         keys: [
-          'A real photograph: Muharram in Trinidad, March 1885',
+          'A real photograph: Hosay in Trinidad, about 1885',
           'Muharram: mourning for Husayn, grandson of Muhammad',
           'Tadjahs: decorated tomb models; tassa drums',
           'Shared beyond one faith',
           '1884: a ban, then gunfire; the bridge to section IV'
         ],
         land: [
-          'The picture is a real photograph, taken in Trinidad in March 1885, five months after the shooting at San Fernando: three tall decorated models of Husayn\'s tomb on wheeled carts in front of a cane field, and a large crowd around them. The same photograph is in the Evidence Lab.',
+          'The picture is a real photograph of Hosay in Trinidad. The copy online dates it March 1885, but Muharram fell in October that year, so treat the date as uncertain. It shows three tall decorated models of Husayn\'s tomb on wheeled carts in front of a cane field, and a large crowd around them. The same photograph is in the Evidence Lab.',
           'In India, Muharram processions mourn Husayn, the grandson of the Prophet Muhammad, who was killed at Karbala in 680. Indian workers carried the procession to Trinidad, where it was called Hosay, and it became a yearly festival that Indians of different faiths, and some Afro-Trinidadians, took part in. That is an enclave transplanting its culture.',
           'In 1884 the colonial government banned the processions from entering the town of San Fernando. On 30 October, when the processions came on, police fired, and at least 22 people were killed. A festival carried from home met a government that did not want it: that is the bridge to section IV.'
         ],

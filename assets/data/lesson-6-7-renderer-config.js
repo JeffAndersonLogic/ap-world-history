@@ -37,12 +37,12 @@
       "prompt": "What is the cartoonist saying about why the law passed? Look at the three heads: which group of immigrants does the cartoonist also mock? What does that tell you about prejudice in 1882, and about the magazine itself?"
     },
     {
-      "title": "Muharram in Trinidad, 1885",
-      "label": "Photograph · Trinidad, March 1885, photographer unknown",
+      "title": "Hosay in Trinidad, about 1885",
+      "label": "Photograph · Trinidad, about 1885, photographer unknown",
       "url": "../assets/images/commons/muharram-in-trinidad-and-tobago-photographed-in-1885-90f1ae.jpg",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Muharram_in_Trinidad_and_Tobago_photographed_in_1885.jpg",
       "alt": "An old black-and-white photograph. Three tall, many-storied tower models, richly decorated, stand on wheeled carts in front of a field of sugar cane, with low wooded hills behind. A large crowd of men, many in turbans and some in brimmed hats, stands around them.",
-      "caption": "The Muharram procession, which Indians in Trinidad called Hosay, photographed in March 1885, five months after police fired on the processions at San Fernando. The tall towers are models of the tomb of Husayn, the grandson of the Prophet Muhammad.",
+      "caption": "The Muharram procession, which Indians in Trinidad called Hosay. The tall towers are models of the tomb of Husayn, the grandson of the Prophet Muhammad. The copy online says the photograph was taken in March 1885, but the procession is held in the month of Muharram, which fell in October that year, so its exact date is not certain.",
       "prompt": "What does this photograph show Indian workers carried with them to Trinidad? Look at the crowd: who has come to watch? The photograph cannot tell you what the people in it believed or felt: what other evidence would you need?"
     },
     {
@@ -71,7 +71,7 @@
       "sourceUrl": "../assets/images/instructional-maps/topic-6-7.svg",
       "caption": "BeHistorical reference map. Seven numbered blue arrows join a home society to an enclave; grey areas passed laws against Asian migrants, labeled with their years. Arrows are not routes, and places are approximate.",
       "prompt": "Pick one arrow: what did the migrants build at its end, and who did they leave behind at its start? Then read the grey areas: which wall of law came first, and which came last?",
-      "alt": "BeHistorical reference map of the world. Seven numbered blue arrows: 1, Chinese to San Francisco; 2, Chinese to Singapore; 3, Indians to Trinidad, from 1845; 4, Indians to Natal, from 1860; 5, Irish to Boston and New York; 6, Italians to New York; 7, Italians to Buenos Aires. Dots mark Taishan and Sicily, labeled \"wives stayed\". Grey areas: the United States, 1875 and 1882; Canada, 1885; Natal, 1897; Australia, 1855 and 1901."
+      "alt": "BeHistorical reference map of the world. Seven numbered blue arrows: 1, Chinese to San Francisco; 2, Chinese to Singapore; 3, Indians to Trinidad, from 1845; 4, Indians to Natal, from 1860; 5, Irish to Boston and New York; 6, Italians to New York; 7, Italians to Buenos Aires. Dots mark Taishan and Sicily, labeled \"wives stayed\". Grey areas: the United States, 1875 and 1882; Canada, 1885; Natal, 1897; Australia (the colony of Victoria, 1855; the new nation, 1901)."
     }
   ];
 })();
