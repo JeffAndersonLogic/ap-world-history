@@ -1314,6 +1314,90 @@ function departureBoard(s){
   return board('departure-board','dark',pad(head(s)+grow(`<div class="bht-db">${clock}<div class="bht-db-row hd">${hd}</div>${rows}</div>`)+foot(s.footer),'tight'));
 }
 
+/* ── round 16: old orders and new states (Jeff, 2026-12-15) ──────────────
+   Five layouts made for Topic 7.1, how internal and external factors broke
+   the old orders after 1900, and built to serve any topic about states under
+   pressure, revolutions and what they left behind: two dated bookends with
+   what fell between them, a state caught in a vise of inside and outside
+   pressure, one event's shockwave through several states, a revolution's
+   promise checked against what happened, and a succession board for
+   retelling which order fell, why, what came next and what kept going. */
+
+/* Two bookends, a start and an end, each with its year, a name for the order
+   of things at that moment and up to three lines; between them, on a dated
+   track, what fell or changed on the way (up to six marks, one `key`). A
+   result band says what the arc adds up to. For continuity and change across
+   a span: the 1900 world against the 1923 world. */
+function centuryBookends(s){
+  const t=s.template||{},A=t.from||{},B=t.to||{},M=arr(t.marks).slice(0,6),R=t.result;
+  const end=(x,c)=>`<div class="bht-cbk-end ${c}"><em>${esc(x.year)}</em><b>${rich(x.name)}</b>${arr(x.items).slice(0,3).map(i=>`<p>${rich(i)}</p>`).join('')}</div>`;
+  const marks=M.map(m=>`<li${m.key?' class="key"':''}><em>${esc(m.year)}</em><p>${rich(m.text)}</p></li>`).join('');
+  const track=`<div class="bht-cbk-track">${t.trackLabel?`<span class="lab">${esc(t.trackLabel)}</span>`:''}<ol>${marks}</ol></div>`;
+  const res=R?`<div class="bht-cbk-res"><span>${esc(R.label||'Across the span')}</span><p>${rich(R.text)}</p></div>`:'';
+  return board('century-bookends','dark',pad(head(s)+grow(`<div class="bht-cbk">${end(A,'a')}${track}${end(B,'b')}</div>`)+res+foot(s.footer),'tight'));
+}
+
+/* One state caught between two jaws: pressure from inside on the left,
+   pressure from outside on the right, each pressing in toward the state in
+   the middle, which names the old order, its ruler and, under a crack, when
+   and how it broke. Up to four pressures a side. A scene can sit behind the
+   whole slide, darkened. `alone` says what neither side did by itself. */
+function pressureVise(s){
+  const t=s.template||{},I=arr(t.inside).slice(0,4),O=arr(t.outside).slice(0,4),S=t.state||{},F=S.fell||{};
+  const list=x=>x.map(i=>`<li><p>${rich(typeof i==='string'?i:i.text)}</p></li>`).join('');
+  const jaw=(c,lab,items)=>`<div class="bht-pv-jaw ${c}"><div class="bht-pv-hd"><span>${esc(lab)}</span><i></i></div><ul>${list(items)}</ul></div>`;
+  const crack='<svg class="bht-pv-crack" viewBox="0 0 220 24" preserveAspectRatio="none" aria-hidden="true"><path d="M0 12 L34 6 L52 18 L80 4 L104 16 L128 7 L150 19 L176 5 L196 15 L220 10"/></svg>';
+  const state=`<div class="bht-pv-state"><span>${esc(S.tag||'The old order')}</span><b>${esc(S.name)}</b>${S.note?`<p>${rich(S.note)}</p>`:''}${crack}<div class="fell"><em>${esc(F.date)}</em><p>${rich(F.text)}</p></div></div>`;
+  const bg=t.visual&&t.visual.url?`${frame(t.visual,'bht-full',{tagPos:'tr'})}<div class="bht-pv-veil"></div>`:'';
+  const alone=t.alone?`<div class="bht-pv-alone"><span>${esc(t.aloneLabel||'Neither alone')}</span><p>${rich(t.alone)}</p></div>`:'';
+  return board('pressure-vise','dark',bg+pad(head(s)+grow(`<div class="bht-pv">${jaw('in',t.insideLabel||'Pressure inside',I)}${state}${jaw('out',t.outsideLabel||'Pressure outside',O)}</div>`)+alone+foot(s.footer),'tight'));
+}
+
+/* One event and the states it hit: the event at the left with its date, the
+   shockwave drawn as rings spreading right, and one row per state saying
+   what the shock did there, with an outcome stamp (up to five rows, one
+   `key`). Contextualization (4.B) for a single event that explains several
+   cases at once, such as the First World War. */
+function shockwave(s){
+  const t=s.template||{},E=t.event||{},H=arr(t.hits).slice(0,5),S=t.so;
+  const rings='<svg class="bht-sw-rings" viewBox="0 0 300 420" preserveAspectRatio="none" aria-hidden="true"><path d="M150 160 A 70 70 0 0 1 150 260"/><path d="M175 110 A 120 120 0 0 1 175 310"/><path d="M200 60 A 170 170 0 0 1 200 360"/><path d="M225 10 A 220 220 0 0 1 225 410"/></svg>';
+  const ev=`<div class="bht-sw-ev">${rings}<div class="core"><span>${esc(E.label||'The event')}</span><b>${esc(E.name)}</b>${E.date?`<em>${esc(E.date)}</em>`:''}${E.text?`<p>${rich(E.text)}</p>`:''}</div></div>`;
+  const rows=H.map(h=>`<div class="bht-sw-row${h.key?' key':''}"><b>${esc(h.name)}</b><p>${rich(h.text)}</p>${h.outcome?`<em>${esc(h.outcome)}</em>`:'<i></i>'}</div>`).join('');
+  const so=S?`<div class="bht-sw-so"><span>${esc(S.label||'So')}</span><p>${rich(S.text)}</p></div>`:'';
+  return board('shockwave','dark',pad(head(s)+grow(`<div class="bht-sw">${ev}<div class="bht-sw-hits">${rows}</div></div>`)+so+foot(s.footer),'tight'));
+}
+
+/* A revolution's promise checked against what happened: the promise at the
+   top, in its own words when `quoted: true` (otherwise labeled as a
+   summary, so a paraphrase never passes for the source), then one row per
+   part of the promise with a stamp, kept, partly or not kept, and the facts
+   that decide it. A verdict band closes it. Up to five rows. */
+const PROMISE={kept:'Kept',partly:'Partly',broken:'Not kept'};
+function promiseCheck(s){
+  const t=s.template||{},P=t.promise||{},R=arr(t.rows).slice(0,5),V=t.verdict;
+  const how=P.quoted?'In their own words':'Summarized, not quoted';
+  const top=`<div class="bht-pmc-promise"><div class="lab"><span>${esc(P.label||'The promise')}</span><em>${esc(how)}</em></div><blockquote><p>${P.quoted?'&ldquo;':''}${rich(P.text)}${P.quoted?'&rdquo;':''}</p></blockquote>${P.who||P.when?`<div class="who">${P.who?`<b>${esc(P.who)}</b>`:''}${P.when?`<span>${esc(P.when)}</span>`:''}</div>`:''}</div>`;
+  const hd=`<div class="bht-pmc-row hd"><div>${esc(t.itemLabel||'Promised')}</div><div>${esc(t.stampLabel||'Result')}</div><div>${esc(t.textLabel||'What happened')}</div></div>`;
+  const rows=R.map(r=>{const k=Object.prototype.hasOwnProperty.call(PROMISE,r.result)?r.result:'partly';return `<div class="bht-pmc-row"><div class="it">${rich(r.item)}</div><div class="st"><em class="${k}">${esc(r.resultText||PROMISE[k])}</em></div><div class="tx"><p>${rich(r.text)}</p></div></div>`;}).join('');
+  const v=V?`<div class="bht-pmc-verdict"><span>${esc(V.label||'Verdict')}</span><p>${rich(V.text)}</p></div>`:'';
+  return board('promise-check','dark',pad(head(s)+grow(`<div class="bht-pmc">${top}<div class="bht-pmc-table">${hd}${rows}</div></div>`)+v+foot(s.footer),'tight'));
+}
+
+/* A succession board for retelling a topic about states that fell: one row
+   per old order, read left to right as before, the break and after: the old
+   order and its years, the pressure inside, the pressure outside, the year
+   it fell, what came next and what kept going. Built for the retelling
+   slide; up to five rows. */
+function successionBoard(s){
+  const t=s.template||{},R=arr(t.rows).slice(0,5),H=t.headers||{};
+  const def={old:'Old order',inside:'Pressure inside',outside:'Pressure outside',fell:'Fell',next:'What came next',kept:'What kept going'};
+  const h=k=>esc(H[k]||def[k]);
+  const groups=`<div class="bht-scb-row grp"><div class="g bf">${esc(t.beforeLabel||'Before')}</div><div class="g af">${esc(t.afterLabel||'After')}</div></div>`;
+  const hd=`<div class="bht-scb-row hd"><div>${h('old')}</div><div>${h('inside')}</div><div>${h('outside')}</div><div class="f">${h('fell')}</div><div>${h('next')}</div><div>${h('kept')}</div></div>`;
+  const rows=R.map(r=>`<div class="bht-scb-row"><div class="c old"><b>${esc(r.name)}</b>${r.years?`<span>${esc(r.years)}</span>`:''}</div><div class="c"><p>${rich(r.inside)}</p></div><div class="c"><p>${rich(r.outside)}</p></div><div class="c f"><em>${esc(r.fell)}</em></div><div class="c nx"><p>${rich(r.next)}</p></div><div class="c kp"><p>${rich(r.kept)}</p></div></div>`).join('');
+  return board('succession-board','dark',pad(head(s)+grow(`<div class="bht-scb">${groups}${hd}${rows}</div>`)+foot(s.footer),'tight'));
+}
+
 const KINDS={
   'focus-lens':focusLens,'causal-fork':causalFork,'convergence':convergence,
   'perspective-bands':perspectiveBands,'scale-ladder':scaleLadder,
@@ -1363,7 +1447,10 @@ const KINDS={
   'cine-mosaic':cineMosaic,'cine-context':cineContext,
   /* round 15 */
   'flow-ribbons':flowRibbons,'push-pull':pushPull,'round-trip':roundTrip,
-  'fine-print':finePrint,'departure-board':departureBoard
+  'fine-print':finePrint,'departure-board':departureBoard,
+  /* round 16 */
+  'century-bookends':centuryBookends,'pressure-vise':pressureVise,'shockwave':shockwave,
+  'promise-check':promiseCheck,'succession-board':successionBoard
 };
 
 /* ── the Key Concept band ─────────────────────────────────────────────── */
@@ -2760,6 +2847,132 @@ a.bht-lp-mod:hover,a.bht-lp-mod:focus-visible{background:rgba(201,164,106,.16);o
 .bht-db-row .c.st em.sentenced{background:#8f9ba3;color:#0c0f11}
 .bht-db-row .c.st em.mixed{background:#e3d6b8;color:#14110a}
 .bht-db-row .c.hm{justify-content:center;text-align:center;color:#f3c969}
+
+/* round 16: old orders and new states */
+.bht-century-bookends .bht-h,.bht-pressure-vise .bht-h,.bht-shockwave .bht-h,.bht-promise-check .bht-h,.bht-succession-board .bht-h{font-size:34u;max-width:none}
+
+.bht-cbk{display:grid;grid-template-columns:300u minmax(0,1fr) 300u;gap:22u;align-items:stretch;height:100%;min-height:0}
+.bht-cbk-end{display:flex;flex-direction:column;gap:9u;background:#1a1d1f;border:2u solid #c9a46a;border-radius:14u;padding:16u 20u;min-width:0}
+.bht-cbk-end.b{border-color:#6fa8d6}
+.bht-cbk-end em{font:700 54u/1 'Cinzel',Georgia,serif;font-style:normal;color:#c9a46a}
+.bht-cbk-end.b em{color:#8fc0e6}
+.bht-cbk-end>b{font:800 21u/1.2 'Cinzel',Georgia,serif;color:var(--head);padding-bottom:8u;border-bottom:1u solid var(--rulec)}
+.bht-cbk-end p{font-size:17u;line-height:1.35;color:var(--fg)}
+.bht-cbk-track{position:relative;display:flex;flex-direction:column;justify-content:center;gap:8u;min-width:0}
+.bht-cbk-track .lab{font:800 13u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--acc);text-align:center}
+.bht-cbk-track ol{position:relative;list-style:none;margin:0;padding:0 0 0 30u;display:flex;flex-direction:column;gap:9u}
+.bht-cbk-track ol::before{content:'';position:absolute;left:9u;top:6u;bottom:6u;width:3u;background:linear-gradient(180deg,#c9a46a,#6fa8d6)}
+.bht-cbk-track li{position:relative;display:grid;grid-template-columns:72u minmax(0,1fr);gap:12u;align-items:baseline}
+.bht-cbk-track li::before{content:'';position:absolute;left:-27u;top:.45em;width:12u;height:12u;border-radius:50%;background:#101213;border:3u solid #c9a46a}
+.bht-cbk-track li em{font:800 19u/1.2 'Montserrat',Helvetica,sans-serif;font-style:normal;color:#f1ce8f}
+.bht-cbk-track li p{font-size:18u;line-height:1.3;color:var(--fg)}
+.bht-cbk-track li.key::before{background:#c9a46a}
+.bht-cbk-track li.key p{color:#fffdf7;font-weight:700}
+.bht-cbk-res{flex:none;display:flex;align-items:center;gap:20u;background:#c9a46a;border-radius:10u;padding:11u 20u}
+.bht-cbk-res span{flex:none;font:800 13u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#101213}
+.bht-cbk-res p{font:700 19u/1.3 'Libre Baskerville',Georgia,serif;color:#101213}
+.bht-cbk-res p b{color:#101213}
+
+.bht-pv-veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,11,12,.9),rgba(10,11,12,.8) 45%,rgba(10,11,12,.92))}
+.bht-pv{display:grid;grid-template-columns:minmax(0,1fr) 300u minmax(0,1fr);gap:0;align-items:center}
+.bht-pv-jaw{background:rgba(26,29,31,.94);padding:16u 20u 18u;min-width:0;border-top:5u solid #b5673a;border-radius:10u 0 0 10u}
+.bht-pv-jaw.out{border-top-color:#6fa8d6;border-radius:0 10u 10u 0}
+.bht-pv-hd{display:flex;align-items:center;gap:10u;margin-bottom:10u}
+.bht-pv-hd span{font:800 14u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#e0915f}
+.bht-pv-jaw.out .bht-pv-hd{flex-direction:row-reverse}
+.bht-pv-jaw.out .bht-pv-hd span{color:#8fc0e6}
+.bht-pv-hd i{position:relative;flex:1 1 auto;height:3u;background:#b5673a;margin-right:14u}
+.bht-pv-hd i::after{content:'';position:absolute;right:-14u;top:-7.5u;border-top:9u solid transparent;border-bottom:9u solid transparent;border-left:14u solid #b5673a}
+.bht-pv-jaw.out .bht-pv-hd i{background:#6fa8d6;margin:0 0 0 14u}
+.bht-pv-jaw.out .bht-pv-hd i::after{right:auto;left:-14u;border-left:0;border-right:14u solid #6fa8d6}
+.bht-pv-jaw ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:9u}
+.bht-pv-jaw li{position:relative;padding-left:20u}
+.bht-pv-jaw li::before{content:'';position:absolute;left:0;top:.5em;width:9u;height:9u;border-radius:2u;background:#b5673a}
+.bht-pv-jaw.out li::before{background:#6fa8d6}
+.bht-pv-jaw li p{font-size:18u;line-height:1.35;color:var(--fg)}
+.bht-pv-state{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;text-align:center;gap:6u;background:#101213;border:3u solid #c9a46a;border-radius:14u;padding:16u 16u 14u;margin:0 -6u;box-shadow:0 0 30u rgba(0,0,0,.7)}
+.bht-pv-state>span{font:800 12u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+.bht-pv-state>b{font:800 26u/1.15 'Cinzel',Georgia,serif;color:var(--head)}
+.bht-pv-state>p{font-size:15u;line-height:1.35;color:#d2c6b2}
+.bht-pv-crack{display:block;width:100%;height:24u;margin:2u 0}
+.bht-pv-crack path{fill:none;stroke:#e0915f;stroke-width:3;stroke-linejoin:bevel}
+.bht-pv-state .fell{display:flex;flex-direction:column;gap:3u}
+.bht-pv-state .fell em{font:800 22u/1.1 'Montserrat',Helvetica,sans-serif;font-style:normal;color:#f1ce8f}
+.bht-pv-state .fell p{font-size:15u;line-height:1.35;color:var(--fg)}
+.bht-pv-alone{flex:none;display:flex;align-items:center;gap:18u;background:#c9a46a;border-radius:10u;padding:11u 20u}
+.bht-pv-alone span{flex:none;font:800 13u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#101213}
+.bht-pv-alone p{font:700 19u/1.3 'Libre Baskerville',Georgia,serif;color:#101213}
+.bht-pv-alone p b{color:#101213}
+
+.bht-sw{display:grid;grid-template-columns:330u minmax(0,1fr);gap:18u;align-items:center;height:100%;min-height:0}
+.bht-sw-ev{position:relative;height:100%;min-height:300u;display:flex;align-items:center}
+.bht-sw-rings{position:absolute;inset:0;width:100%;height:100%}
+.bht-sw-rings path{fill:none;stroke:#c9a46a;stroke-width:3;stroke-opacity:.75}
+.bht-sw-rings path:nth-child(2){stroke-opacity:.55}.bht-sw-rings path:nth-child(3){stroke-opacity:.38}.bht-sw-rings path:nth-child(4){stroke-opacity:.22}
+.bht-sw-ev .core{position:relative;width:230u;display:flex;flex-direction:column;gap:5u;background:#8c3b22;border:3u solid #f1ce8f;border-radius:14u;padding:16u 18u;box-shadow:0 0 34u rgba(181,103,58,.45)}
+.bht-sw-ev .core span{font:800 12u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#f1ce8f}
+.bht-sw-ev .core b{font:800 25u/1.15 'Cinzel',Georgia,serif;color:#fffdf7}
+.bht-sw-ev .core em{font:800 17u/1.2 'Montserrat',Helvetica,sans-serif;font-style:normal;color:#f1ce8f}
+.bht-sw-ev .core p{font-size:15u;line-height:1.35;color:#f5f0e7}
+.bht-sw-hits{display:flex;flex-direction:column;gap:8u;min-width:0}
+.bht-sw-row{display:grid;grid-template-columns:150u minmax(0,1fr) 150u;gap:14u;align-items:center;background:#1a1d1f;border-left:5u solid #b5673a;border-radius:8u;padding:9u 14u}
+.bht-sw-row b{font:800 19u/1.15 'Cinzel',Georgia,serif;color:var(--head)}
+.bht-sw-row p{font-size:17u;line-height:1.3;color:var(--fg);min-width:0}
+.bht-sw-row em{justify-self:end;font:800 12u/1.25 'Montserrat',Helvetica,sans-serif;font-style:normal;letter-spacing:.06em;text-transform:uppercase;color:#101213;background:#e0915f;border-radius:999u;padding:5u 10u;text-align:center}
+.bht-sw-row.key{background:#2a2420;border-left-color:#f1ce8f}
+.bht-sw-row.key em{background:#f1ce8f}
+.bht-sw-so{flex:none;display:flex;align-items:center;gap:18u;background:#c9a46a;border-radius:10u;padding:11u 20u}
+.bht-sw-so span{flex:none;font:800 13u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#101213}
+.bht-sw-so p{font:700 19u/1.3 'Libre Baskerville',Georgia,serif;color:#101213}
+.bht-sw-so p b{color:#101213}
+
+.bht-pmc{display:flex;flex-direction:column;gap:12u}
+.bht-pmc-promise{background:#efe6d2;border-radius:10u;padding:12u 22u 12u;border-left:8u solid #8c3b22}
+.bht-pmc-promise .lab{display:flex;justify-content:space-between;align-items:baseline;gap:14u}
+.bht-pmc-promise .lab span{font:800 13u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#8c3b22}
+.bht-pmc-promise .lab em{font:800 11u/1.2 'Montserrat',Helvetica,sans-serif;font-style:normal;letter-spacing:.08em;text-transform:uppercase;color:#6b3e1f}
+.bht-pmc-promise blockquote{margin:4u 0 0}
+.bht-pmc-promise blockquote p{font:700 26u/1.3 'Libre Baskerville',Georgia,serif;color:#1f1a14}
+.bht-pmc-promise blockquote p b{color:#8c3b22}
+.bht-pmc-promise .who{display:flex;gap:12u;align-items:baseline;margin-top:4u}
+.bht-pmc-promise .who b{font:800 13u/1.3 'Montserrat',Helvetica,sans-serif;color:#1f1a14}
+.bht-pmc-promise .who span{font:600 13u/1.3 'Montserrat',Helvetica,sans-serif;color:#5a5049}
+.bht-pmc-table{display:flex;flex-direction:column}
+.bht-pmc-row{display:grid;grid-template-columns:250u 130u minmax(0,1fr);gap:16u;align-items:center;padding:7u 0;border-bottom:1u solid var(--rulec)}
+.bht-pmc-row:last-child{border-bottom:0}
+.bht-pmc-row.hd{padding:0 0 6u;border-bottom:2u solid var(--acc)}
+.bht-pmc-row.hd div{font:800 13u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--acc)}
+.bht-pmc-row .it{font:800 20u/1.2 'Cinzel',Georgia,serif;color:var(--head)}
+.bht-pmc-row .st{display:flex;justify-content:center}
+.bht-pmc-row .st em{font:800 12.5u/1.2 'Montserrat',Helvetica,sans-serif;font-style:normal;letter-spacing:.1em;text-transform:uppercase;border:2.5u solid;border-radius:4u;padding:5u 10u;transform:rotate(-4deg);text-align:center}
+.bht-pmc-row .st em.kept{color:#8fd1a8;border-color:#8fd1a8}
+.bht-pmc-row .st em.partly{color:#f1ce8f;border-color:#f1ce8f}
+.bht-pmc-row .st em.broken{color:#ef8a64;border-color:#ef8a64}
+.bht-pmc-row .tx p{font-size:17.5u;line-height:1.32;color:var(--fg)}
+.bht-pmc-verdict{flex:none;display:flex;align-items:center;gap:18u;background:#c9a46a;border-radius:10u;padding:11u 20u}
+.bht-pmc-verdict span{flex:none;font:800 13u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#101213}
+.bht-pmc-verdict p{font:700 19u/1.3 'Libre Baskerville',Georgia,serif;color:#101213}
+.bht-pmc-verdict p b{color:#101213}
+
+.bht-scb{display:flex;flex-direction:column;gap:6u}
+.bht-scb-row{display:grid;grid-template-columns:150u minmax(0,1fr) minmax(0,1fr) 92u minmax(0,1fr) minmax(0,1fr);gap:6u}
+.bht-scb-row.grp .bf{grid-column:1 / 4}
+.bht-scb-row.grp .af{grid-column:5 / 7}
+.bht-scb-row.grp .g{font:800 12u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.18em;text-transform:uppercase;text-align:center;padding:4u 0;border-radius:4u}
+.bht-scb-row.grp .bf{color:#e0915f;border-bottom:2u solid #b5673a}
+.bht-scb-row.grp .af{color:#8fc0e6;border-bottom:2u solid #6fa8d6}
+.bht-scb-row.hd div{font:800 12u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--acc);padding:2u 10u}
+.bht-scb-row.hd div.f{text-align:center;padding:2u 0}
+.bht-scb-row .c{display:flex;align-items:center;min-width:0;background:#1a1d1f;border-radius:6u;padding:8u 11u;font-size:15u;line-height:1.3;color:var(--fg)}
+.bht-scb-row .c p{font-size:15u;line-height:1.3;color:var(--fg)}
+.bht-scb-row .c b{color:var(--acc)}
+.bht-scb-row .c.old{flex-direction:column;align-items:flex-start;justify-content:center;gap:2u;border-left:4u solid #c9a46a}
+.bht-scb-row .c.old b{font:800 18u/1.15 'Cinzel',Georgia,serif;color:var(--head)}
+.bht-scb-row .c.old span{font:600 12u/1.3 'Montserrat',Helvetica,sans-serif;color:#d2c6b2}
+.bht-scb-row .c.f{justify-content:center;background:#8c3b22;padding:8u 4u}
+.bht-scb-row .c.f em{font:800 20u/1 'Montserrat',Helvetica,sans-serif;font-style:normal;color:#fffdf7}
+.bht-scb-row .c.nx{border-top:3u solid #6fa8d6}
+.bht-scb-row .c.kp{border-top:3u dashed #c9a46a}
 `.replace(/(-?)(\d+(?:\.\d+)?)u\b/g,'calc($1$2*var(--u))')
  /* The sign goes inside calc(): -7u used to become -calc(7*var(--u)), which
     is invalid CSS, so the browser dropped the whole declaration. That is how
