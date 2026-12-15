@@ -157,7 +157,7 @@ window.BEHISTORICAL_LESSON = {
       {
         title: "Who Stayed, and What They Took On",
         bullets: [
-          "**Home society:** the place a migrant left, and the family still living there. When the men left, someone still had to run the farm, pay the rent and raise the children.",
+          "**Home society:** the place a migrant left, and the family still living there. When the men left, someone still had to pay the debts and the rent, deal with officials and raise the children.",
           "**Sicily:** in the town of Sutera, a historian found, wives of men in America managed the **remittances** (money sent home), bought or built houses, dealt with officials and made on their own the big decisions husbands and wives had once made together.",
           "**Taishan:** in this county of southern China, \"Gold Mountain wives\" ran households, often for decades, while their husbands worked in California and came home only for visits.",
           "**New roles, with limits:** the money still came from the men abroad, and in Taishan most wives still lived in their husbands' families."

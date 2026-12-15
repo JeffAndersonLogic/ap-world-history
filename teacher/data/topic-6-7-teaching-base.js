@@ -399,7 +399,7 @@ window.BEHISTORICAL_TEACHING = {
         beats: [
           { label: '1880 to 1914', text: 'More than **a million** Sicilians leave, most of them men.' },
           { label: 'Letters', text: 'Letters and **money** come back across the ocean.' },
-          { label: 'At home', text: 'Wives run the **money, the land and the house**.' },
+          { label: 'At home', text: 'Wives run the **money and the house**.' },
           { label: 'Years', key: true, text: 'A husband\'s absence could last **years**, or for good.' }
         ]
       },

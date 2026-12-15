@@ -57,7 +57,7 @@ module.exports = {
       name: 'The Village the Men Left',
       navLabel: 'The home end',
       dates: 'c. 1850 to 1900 &nbsp;·&nbsp; Sicily, Taishan, and the exception of Ireland',
-      thesis: `Most of the people who crossed oceans for work were young men, and many meant to come home. So the first effect of migration fell on the place they left: someone still had to run the farm, pay the rent and raise the children, and in many villages that someone was a woman.`,
+      thesis: `Most of the people who crossed oceans for work were young men, and many meant to come home. So the first effect of migration fell on the place they left: someone still had to pay the debts and the rent, deal with officials and raise the children, and in many villages that someone was a woman.`,
       parts: [
         {
           heading: 'Who left, and the exception that keeps the rule honest',
@@ -82,7 +82,7 @@ module.exports = {
         }
       ],
       useThis: {
-        tool: `The person on the spot makes the decision. <em>Because the men who left were the ones who had owned the land and dealt with officials, and a letter took weeks to cross the ocean, every decision that could not wait, planting, paying, buying, borrowing, fell to the wives who stayed, so mostly male migration moved real responsibility to women without changing the laws about who owned what.</em>`,
+        tool: `The person on the spot makes the decision. <em>Because the husband was the one who had earned the wages and dealt with officials and lenders, and a letter took weeks to cross the ocean, decisions that could not wait (paying debts, spending or saving the money he sent, buying or building a house) fell to the wives who stayed, so mostly male migration moved real responsibility to women without changing the laws about who owned what.</em>`,
         limit: `The change stayed inside the husband's family: wives in Taishan often lived under their in-laws' oversight, the money came from the men, and a husband who came home could take his old place back. And the Irish show the pattern was a tendency, not a rule.`,
         comparison: `Against <em>total war</em> in Unit 7: when millions of men left for the front between <span class="num">1914</span> and <span class="num">1918</span>, women in many countries took over farms, factories and offices that men had run. A different cause, the same pattern: when men leave, women take on the roles they held.`
       },
@@ -128,7 +128,7 @@ module.exports = {
         }
       ],
       useThis: {
-        tool: `An enclave meets needs the host society will not meet. <em>Because a newcomer needed housing, work, loans, legal help and a place to worship, and was often shut out of banks, unions and courts, migrants built associations, parishes, temples and mutual aid societies to supply them, and in doing so carried their language, faith and festivals into a new place.</em>`,
+        tool: `An enclave meets needs the host society will not meet. <em>Because a newcomer needed housing, work, loans, legal help and a place to worship, and was often shut out of banks and unions and could not always count on fair treatment from police and courts, migrants built associations, parishes, temples and mutual aid societies to supply them, and in doing so carried their language, faith and festivals into a new place.</em>`,
         limit: `Enclave associations also had power over their own members, including over debts owed inside the community, so they were not simply kind; and an enclave changed the culture it carried, as Hosay shows.`,
         comparison: `Against <em>two enclaves at once</em>: an Irish parish in Boston and a district association in San Francisco look nothing alike, a church and a Chinese benevolent society, but they did the same jobs, housing, help in hard times, and a voice for the community. Different institutions, the same needs.`
       },

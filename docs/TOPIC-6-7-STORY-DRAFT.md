@@ -143,8 +143,8 @@ million Sicilians left their island between 1880 and 1914, most of them men. The
 and many went alone, to work as servants in American cities. A pattern with an exception is still a
 pattern.
 
-**II. The home end: who stayed, and what they took on.** When the men left, someone still had to run the
-farm, pay the rent, deal with the landlord and raise the children. In many villages that someone was a
+**II. The home end: who stayed, and what they took on.** When the men left, someone still had to pay
+the debts and the rent, deal with officials and raise the children. In many villages that someone was a
 woman.
 - **Sicily:** a historian who studied one Sicilian town, Sutera, found that the wives of men in America
   managed the money their husbands sent home, bought or built houses, dealt with officials, and made

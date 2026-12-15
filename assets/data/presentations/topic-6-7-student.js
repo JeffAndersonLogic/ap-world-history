@@ -180,7 +180,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "At home",
-            "text": "Wives run the **money, the land and the house**."
+            "text": "Wives run the **money and the house**."
           },
           {
             "label": "Years",
