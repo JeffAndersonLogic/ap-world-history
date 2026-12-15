@@ -514,7 +514,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "visual": {
           "ai": true,
           "url": "../assets/images/topics/6-7/dictation-test-wharf-1902.jpg",
-          "alt": "A historical reconstruction, AI-generated: on a timber wharf in Western Australia about 1902, a customs officer in a dark uniform reads aloud from a paper while an arriving passenger with a pen and a sheet stands at a small table, with a steamship and bales of cargo behind",
+          "alt": "A historical reconstruction, AI-generated: on a timber wharf in Western Australia about 1902, a customs officer in a dark uniform reads aloud from a paper while an arriving passenger in a turban sits at a small table, pen over a blank sheet; other arrivals wait in line with their trunks, watched by a second officer, beside a steamship and bales of cargo",
           "position": "50% 45%"
         }
       }
@@ -637,7 +637,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "visual": {
           "ai": true,
           "url": "../assets/images/topics/6-7/taishan-village-1890s.jpg",
-          "alt": "A historical reconstruction, AI-generated: a village in Taishan, Guangdong, in the 1890s: a woman in a dark cotton tunic carries water on a shoulder pole past grey brick houses with curved tile roofs, beside flooded rice paddies in morning mist",
+          "alt": "A historical reconstruction, AI-generated: a village in Taishan, Guangdong, in the 1890s: a young woman in a dark indigo tunic carries two wooden buckets on a bamboo shoulder pole along a path between flooded rice paddies, past a banyan tree and one-storey grey village houses with dark tile roofs, a water buffalo in a far field and hills in morning mist",
           "position": "50% 50%"
         }
       }
