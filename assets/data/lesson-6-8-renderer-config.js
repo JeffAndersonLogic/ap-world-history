@@ -3,38 +3,11 @@
   if (!lesson) return;
   lesson.meta.canvasSubmissionNote = 'Organize your thinking here, submit your final work in Canvas.';
   lesson.meta.feedbackToolUrl = 'https://student.magicschool.ai/s/login?joinCode=czwb9Q';
-  lesson.collegeBoardKeyConcepts = [
-    {
-      "code": "Unit 6: Learning Objective I",
-      "theme": "Learning Objective",
-      "text": "Explain the relative significance of the effects of imperialism from 1750 to 1900.",
-      "illustrativeExamples": []
-    },
-    {
-      "code": "KC-5.1",
-      "theme": "Unit 6 Synthesis",
-      "text": "The development of industrial capitalism led to increased standards of living for some, and to continued improvement in manufacturing methods that increased the availability, affordability, and variety of consumer goods.",
-      "illustrativeExamples": []
-    },
-    {
-      "code": "KC-5.2",
-      "theme": "Unit 6 Synthesis",
-      "text": "As states industrialized, they also expanded existing overseas empires and established new colonies and transoceanic relationships.",
-      "illustrativeExamples": []
-    },
-    {
-      "code": "KC-5.3",
-      "theme": "Unit 6 Synthesis",
-      "text": "The 18th century marked the beginning of an intense period of revolution and rebellion against existing governments, leading to the establishment of new nation-states around the world.",
-      "illustrativeExamples": []
-    },
-    {
-      "code": "KC-5.4",
-      "theme": "Unit 6 Synthesis",
-      "text": "As a result of the emergence of transoceanic empires and a global capitalist economy, migration patterns changed dramatically, and the numbers of migrants increased significantly.",
-      "illustrativeExamples": []
-    }
-  ];
+  lesson.classPresentation = {
+    title: 'Class Slides: Which Change Mattered Most?',
+    desc: 'The capstone of Unit 6: four effects of imperialism (new rulers, a world economy built around the factories, pushback, and people on the move) weighed with three yardsticks, how many people each reached, how long it lasted and how deep it went, then one claim tested in the open: corroborate, qualify, modify. Weigh it, don\'t list it.',
+    url: 'presentation-topic-6-8-student.html'
+  };
   lesson.evidenceLab = {
     "title": "Evidence Lab: Build and Test a Claim",
     "task": "Choose at least two evidence cards. Decide which historical claim each card is most useful for, name one precise detail from each rather than summarizing it, explain the inference that carries the detail to the claim, and identify one limitation or missing piece of evidence. The caption identifies the object; it does not supply your conclusion.",

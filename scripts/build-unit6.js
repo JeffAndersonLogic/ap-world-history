@@ -467,13 +467,8 @@ const MODULE07_EVIDENCE = {
 };
 
 const DEEP_READINGS = {
-  // 6.2's to 6.7's deep-reading cards are in their hand-owned lesson data
-  // (since the builds of 2026-12-08, 2026-12-12, 2026-12-13 and 2026-12-14).
-
-  '6.8': {
-    title: 'Which One Mattered Most',
-    desc: 'A textbook-depth companion on how to weigh one effect of imperialism against another: the four effects stated as mechanisms so they can be compared, four tests of significance that rank them in different orders, the causes sorted into necessary, permissive and accelerating, the argument historians actually have about Hobson and Lenin and the investment data that complicates it, and a full thesis written out with its evidence structure. Optional, and the one to read before an argument essay.'
-  }
+  // 6.2's to 6.8's deep-reading cards are in their hand-owned lesson data
+  // (since the builds of 2026-12-08 to 2026-12-15).
 };
 
 const topics = [
@@ -682,15 +677,31 @@ const topics = [
   },
   {
     id: '6.8', slug: 'causation-in-the-imperial-age', title: 'Causation in the Imperial Age', theme: 'Unit 6 Synthesis',
+    // The CED's own words (scripts/lib/ced-source/unit-6.js, p. 124, "Review:
+    // Unit 6 Key Concepts"), restored in the 2026-12-15 build: the old strings
+    // paraphrased all four ("Industrial capitalism expanded manufacturing,
+    // commodity demand, and uneven gains ..."), which the CED rule forbids.
     lo: 'Explain the relative significance of the effects of imperialism from 1750 to 1900.',
     kc: [
-      ['KC-5.1', 'Industrial capitalism expanded manufacturing, commodity demand, and uneven gains in standards of living.'],
-      ['KC-5.2', 'Industrial states expanded empires and created new transoceanic relationships.'],
-      ['KC-5.3', 'Revolution and rebellion contributed to new states and challenges to authority.'],
-      ['KC-5.4', 'Empires and global capitalism changed the patterns and scale of migration.']
+      ['KC-5.1', 'The development of industrial capitalism led to increased standards of living for some, and to continued improvement in manufacturing methods that increased the availability, affordability, and variety of consumer goods.'],
+      ['KC-5.2', 'As states industrialized, they also expanded existing overseas empires and established new colonies and transoceanic relationships.'],
+      ['KC-5.3', 'The 18th century marked the beginning of an intense period of revolution and rebellion against existing governments, leading to the establishment of new nation-states around the world.'],
+      ['KC-5.4', 'As a result of the emergence of transoceanic empires and a global capitalist economy, migration patterns changed dramatically, and the numbers of migrants increased significantly.']
     ],
-    cases: ['Economic extraction and infrastructure', 'State expansion and resistance', 'Migration and diaspora', 'Cultural justification and racial hierarchy'],
-    first10: ['A strong causation argument does not list everything imperialism changed. It selects effects, defines criteria for significance, and weighs those effects across regions and time.', 'Economic integration built railways and ports while reorganizing production around exports. Political expansion weakened or replaced some sovereignties while provoking resistance and new identities. Migration formed diasporas while prompting racialized restrictions.', 'Relative significance depends on reasoning. An effect may be broad, durable, transformative, or foundational to other effects. Your job is to make that standard explicit and test evidence against it.'],
+    // The CED gives 6.8 no illustrative examples; these name the four effects
+    // the story weighs, for the generator's skills-map plumbing only.
+    cases: ['New rulers', 'A world economy built around the factories', 'Pushback and new states', 'People on the move'],
+    // Since the 2026-12-15 build the 6.8 lesson data is hand-owned, as 6.1's to
+    // 6.7's are (assets/data/lesson-6-8-causation-in-the-imperial-age.js): this
+    // script no longer writes it, and still writes 6.8's renderer config,
+    // reading and shell. The reading is the authored entry in f10-content.js.
+    handOwned: true,
+    presentation: {
+      title: 'Class Slides: Which Change Mattered Most?',
+      desc: 'The capstone of Unit 6: four effects of imperialism (new rulers, a world economy built around the factories, pushback, and people on the move) weighed with three yardsticks, how many people each reached, how long it lasted and how deep it went, then one claim tested in the open: corroborate, qualify, modify. Weigh it, don\'t list it.',
+      url: 'presentation-topic-6-8-student.html'
+    },
+    // A unit's summary topic never gets a scenario (Jeff, 2026-11-11).
     scenario: null
   }
 ];
@@ -771,13 +782,7 @@ const moduleArt = (id, slot) => `../assets/images/module-art/unit-6/topic-${id.r
 const TOPIC_ART = '';
 
 const MEDIA = {
-  // 6.2 to 6.7 have no entry: their lesson data is hand-owned and names its own pictures.
-
-  '6.8': {
-    map: commons('World_1898_empires_colonies_territory.png'),
-    mapSource: commonsSource('World_1898_empires_colonies_territory.png'),
-    photo: null, onCard: 0, onEvidence: 0
-  }
+  // 6.2 to 6.8 have no entry: their lesson data is hand-owned and names its own pictures.
 };
 
 function mediaFor(topic) {
