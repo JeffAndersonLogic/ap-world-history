@@ -2,6 +2,8 @@
 
 **Status: Delegated to the independent reviewer loop (Jeff's standing rule of 2026-10-12).**
 
+**Resume here (2026-12-15):** Phases 3 and 5 done (story, ledger, First & 10 "Both Ends of the Journey"). Next: Phase 6 pictures (six reconstructions, section 10; the Singapore River one needs its tyre fenders removed before use), the five templates (role swap, main street, brick wall, feedback loop, both ends), then Phase 7.
+
 Drafted 2026-12-15 from the CED source file, for the build Jeff started with "Build BeHistorical 6.7.
 Create 5-6 photorealistic cinematic historical recreations that minimize repetition and are historically
 accurate. Also come up with 5 new templates for the presentation ... Run it." The Phase 9 reviewers
