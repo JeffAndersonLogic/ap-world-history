@@ -104,13 +104,17 @@ the economic answer, 7.5 the empires that survived and changed hands, 7.6 and 7.
 
 ### 7.2 Causes of World War I
 
-- **Story spine (proposal):** imperialist competition, territorial and regional conflicts, a
-  flawed alliance system and intense nationalism made a single assassination into a general war.
-- **Reasoning move:** Causation (pp. 127 and 128), answering LO B. Suggested skill 1.B.
+- **Story spine (drafted 2026-12-15, `docs/TOPIC-7-2-STORY-DRAFT.md`):** Competing for empire
+  built the tension. Quarrels over land, a web of promises and fierce national pride escalated it,
+  so one murder in Sarajevo became a world war. (Wall version: Empires built the tension. Land,
+  promises and pride lit it. One murder, a world war.)
+- **Reasoning move:** Causation (pp. 127 and 128), answering LO B. Suggested skill 1.B, taught on
+  the five weeks of July 1914 as a process.
 - **This topic owns:** KC-6.2.IV.B.i. The learning objective says "causes and consequences" while
   the Key Concept names only causes; the deep audit's bridge (name the consequences 7.1, 7.4 and
-  7.5 carry) stands.
-- **Hands to 7.3:** how the war was fought.
+  7.5 carry) stands, on the last story slide and the reading's closing section.
+- **Hands to 7.3:** "The powers expected a short war. How do you fight a war that uses up a whole
+  society?"
 
 ### 7.3 Conducting World War I
 
