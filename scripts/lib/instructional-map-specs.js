@@ -772,6 +772,49 @@ module.exports = [
     ],
     note: 'Blue arrows join a home society to an enclave; they are not routes. Grey areas passed laws against Asian migrants, in the years shown. Arrow 1 crosses the Pacific: the right edge and the left edge are the same ocean.'
   },
+  // Built 2026-12-15 from the 6.8 story (docs/TOPIC-6-8-STORY-DRAFT.md): the
+  // unit's capstone, so one colour per effect the story weighs (bronze new
+  // rulers, green (sage) the world economy where no empire ruled, plum pushback, blue
+  // people on the move), on places Topics 6.2 to 6.7 already taught. The old
+  // entry used the Commons world map of 1898 and a caption naming template
+  // categories.
+  {
+    id: 'topic-6-8',
+    code: 'Topic 6.8',
+    title: 'Four Effects of Imperialism, 1750 to 1900',
+    subtitle: 'Topic 6.8 · Causation in the Imperial Age',
+    highlights: [
+      { zone: 'southAsia', label: 'INDIA', tone: 'bronze', legend: 'New rulers: British India' },
+      { zone: 'centralAfrica', label: 'CONGO', tone: 'bronze', legend: 'New rulers: King Leopold’s Congo' },
+      { zone: 'eastAsia', label: 'CHINA', tone: 'sage', legend: 'World economy, no colony: China' },
+      { zone: 'riverPlate', label: 'ARGENTINA', labelSide: 'left', tone: 'sage', legend: 'World economy, no colony: Argentina' },
+      { zone: 'ethiopia', label: 'ETHIOPIA', tone: 'plum', legend: 'Pushback: independent after Adwa, 1896' }
+    ],
+    points: [
+      { at: [-2.98, 53.41], label: 'Liverpool', note: 'raw goods in', side: 'left' },
+      { at: [72.88, 19.08], label: 'Bombay', note: 'Congress, 1885', side: 'left' },
+      { at: [-122.4, 37.8], label: 'San Francisco', note: 'Chinatown', side: 'right' },
+      { at: [-61.5, 10.6], label: 'Trinidad', side: 'left' }
+    ],
+    flows: [
+      { from: 'centralAfrica', to: 'westernEurope', tone: 'sage', label: 'Congo rubber to Antwerp', bow: -0.15 },
+      { from: 'riverPlate', to: 'britain', tone: 'sage', label: 'Argentine beef to Britain', bow: 0.18 },
+      { from: [88.36, 22.57], to: [-61.5, 10.6], via: [[24, -43], [-12, -14]], tone: 'sky', label: 'Indians to Trinidad' },
+      { from: [112.8, 22.25], to: [179, 33], tone: 'sky', label: 'Chinese to San Francisco', bow: -0.12 },
+      { from: [-8, 53.3], to: [-74, 40.7], tone: 'sky', label: 'Irish to the United States', bow: -0.12 }
+    ],
+    legend: [
+      { kind: 'area', tone: 'bronze', text: 'Bronze: new rulers' },
+      { kind: 'area', tone: 'sage', text: 'Green: the world economy reached it, with no colony' },
+      { kind: 'area', tone: 'plum', text: 'Plum: pushback kept a state' },
+      { kind: 'flow', step: 1, tone: 'sage', text: 'Congo rubber to Antwerp' },
+      { kind: 'flow', step: 2, tone: 'sage', text: 'Argentine beef to Britain' },
+      { kind: 'flow', step: 3, tone: 'sky', text: 'Indians to Trinidad' },
+      { kind: 'flow', step: 4, tone: 'sky', text: 'Chinese to San Francisco' },
+      { kind: 'flow', step: 5, tone: 'sky', text: 'Irish to the United States' }
+    ],
+    note: 'One colour for each effect: bronze new rulers, green the world economy, plum pushback, blue people on the move. Arrows join two places; they are not routes. Arrow 4 crosses the Pacific: the right edge and the left edge are the same ocean.'
+  },
 
   // ── Unit 8 ──────────────────────────────────────────────────────────────────
   {
