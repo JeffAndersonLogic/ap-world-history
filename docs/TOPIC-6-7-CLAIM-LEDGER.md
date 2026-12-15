@@ -78,4 +78,15 @@ both are named.
 
 ## Review findings
 
-(Added in Phase 9.)
+### Pass 1, page truth, readability, CED and ownership (2026-12-15)
+
+CED alignment, ownership and the model answers' match to the checkpoints came back clean; no slide clipped.
+
+1. **Deep reading, "Building an Answer That Scores": the four cards were near-model answers to Checkpoint 1's three steps and Checkpoint 2's step 3.** ACCEPTED. The cards now take angles the checkpoints do not ask for: the Irish exception (Comparison), Hosay changing in Trinidad (Causation), Natal's 1897 test copied by Western Australia and Australia (Comparison), and Natal recruiting Indian workers and then legislating against free Indians (Connection, 5.B). Every fact in them is an existing row.
+2. **Slide 18 and lecture card 8 project the Checkpoint 2 step 3 chain.** REJECTED in part: Checkpoint 2's prompt itself offers students "the example from the First & 10, the Exclusion Act and the Gold Mountain wives, or make your own", and the First & 10 teaches it; slide 18 is the lesson teaching the 5.B move on that example, and the checkpoint asks students to explain each link in their own words. ACCEPTED in part: slide 19's note said the slide "does not do that for them", which slide 18 contradicts; the note now says what the slide does.
+3. **The 1892 House report quotation was cut at "all are men", dropping "save a few women".** ACCEPTED. Every surface except the Evidence Lab card (which prints the whole sentence) now quotes only "as a rule, have no families here": deep reading (two places), lecture card 8, slide 18's notes, and the Checkpoint 2 model answer.
+4. **"The first walls of law were built against migrants from Asia" (F10, DR, slide 15 notes, the outline myth).** ACCEPTED: an unsupported "first" (earlier entry and naturalization laws exist). Now "many of the best-known walls".
+5. **"Unione e Benevolenza ... was the oldest and largest" (DR).** ACCEPTED as unscoped; now "was among the first" (Baily: founded 1858, early among Buenos Aires's Italian societies).
+6. **F10 "every Chinese person who landed had to be paid for with a £10 tax" reads as buying a person.** ACCEPTED: "a £10 tax was charged on every Chinese person who landed". **Slide 16 listenFor "men who left to visit home could not easily come back"** contradicted section 4's return certificate (and BeInTheRoom). ACCEPTED: now "the cost and risk of going back and forth kept families apart".
+7. **Teacher notes pointing at the wrong thing:** "on the last slide" (now "on the Hosay slide"); the two columns named "At home and Abroad" (now the reading's "The place they left" and "The place they reached"); Checkpoint 1 described as "one degree of prejudice or one law" (now "and"). ACCEPTED.
+8. **BeInTheRoom "In May 1882 Congress has passed".** ACCEPTED: "passed".

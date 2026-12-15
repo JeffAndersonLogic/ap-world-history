@@ -150,7 +150,7 @@ window.BEHISTORICAL_TEACHING = {
       { myth: '"Migration freed women."', fix: 'Women took on new roles, but most still lived inside their husbands\' families, and the money still came from the men abroad. New roles, old families.' },
       { myth: '"Enclaves were just slums."', fix: 'Many were crowded and poor, but they were also how migrants carried their language, faith, food and associations into a new place.' },
       { myth: '"Prejudice was the same for every group."', fix: 'It came in degrees, from words to riots to killings to laws. And it was racial as well as religious: Europeans could become citizens; the Chinese could not.' },
-      { myth: '"Immigration laws treated everyone the same."', fix: 'The first great walls named or aimed at Asian migrants: a tax on Chinese arrivals, a law against Chinese laborers, a test meant to keep out Indians.' }
+      { myth: '"Immigration laws treated everyone the same."', fix: 'Many of the best-known walls named or aimed at Asian migrants: a tax on Chinese arrivals, a law against Chinese laborers, a test meant to keep out Indians.' }
     ]
   },
 
@@ -321,7 +321,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         land: [
           'Students read "Both Ends of the Journey" in class. The slides that follow retell it with evidence, so they are retrieval, not a first telling.',
-          'Circulate for students who keep two columns, At home and Abroad, and add to both as they read.',
+          'Circulate for students who keep two columns, The place they left and The place they reached, and add to both as they read.',
           'Questions 01 and 02 are Causation (how migration changed women\'s lives in Sicily or Taishan; one enclave\'s need and the culture it carried); question 03 is Making Connections, on the Chinese Exclusion Act and the Gold Mountain wives. The answers reach Canvas through Gather All My Work.'
         ],
         ask: 'Which section of the reading surprised you?',
@@ -597,7 +597,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         land: [
           'Receiving societies wanted migrant labor, but many did not want the migrants. The CED says prejudice came in "various degrees", and the stairs show the range.',
-          'Words: in San Francisco, a party led by Denis Kearney, himself an immigrant from Ireland, made "The Chinese must go!" its slogan. Riots: in Philadelphia in 1844, anti-Catholic mobs burned two Catholic churches, St. Michael\'s and St. Augustine\'s, and people were killed in the street fighting. Killings: at Rock Springs, Wyoming, in 1885, white miners killed at least 28 Chinese miners, and no one was convicted; in New Orleans in 1891, a mob killed eleven Italian men who had been held in jail after the murder of the city\'s police chief. The Hosay killings of 1884 on the last slide were a government\'s own police.',
+          'Words: in San Francisco, a party led by Denis Kearney, himself an immigrant from Ireland, made "The Chinese must go!" its slogan. Riots: in Philadelphia in 1844, anti-Catholic mobs burned two Catholic churches, St. Michael\'s and St. Augustine\'s, and people were killed in the street fighting. Killings: at Rock Springs, Wyoming, in 1885, white miners killed at least 28 Chinese miners, and no one was convicted; in New Orleans in 1891, a mob killed eleven Italian men who had been held in jail after the murder of the city\'s police chief. The Hosay killings of 1884 on the Hosay slide were a government\'s own police.',
           'The top step is worst for a whole people: a law that names them. Prejudice was racial as well as religious. European migrants who had lived in the United States long enough could become citizens. The Chinese could not: the Exclusion Act said so (slide 16).',
           'Do not use "No Irish need apply" signs as evidence: how common they were is disputed.'
         ],
@@ -633,7 +633,7 @@ window.BEHISTORICAL_TEACHING = {
           'The CED\'s examples: Exclusion Act, White Australia'
         ],
         land: [
-          'States began to control who could cross their borders, and the first great walls were built against Asian migrants. Read the wall from the bottom up.',
+          'States began to control who could cross their borders, and many of the best-known walls were built against Asian migrants. Read the wall from the bottom up.',
           '1855, the colony of Victoria in Australia: a £10 tax on every Chinese arrival, and a limit on how many a ship could carry. 1875, the United States: the Page Act made it a crime to bring Asian women into the country for prostitution, and officials used it to turn away most Chinese women who tried to come. 1882: the Chinese Exclusion Act (next slide). 1885, Canada: a $50 head tax on every Chinese immigrant, raised later.',
           '1897, Natal: a test in a European language that let officials keep out Indians without naming them. 1901, Australia, just past the period: the same idea as a dictation test, on which the White Australia policy was built (slide 17).',
           'The later laws copied the earlier ones: Natal\'s test was taken up in Australia. The CED\'s two examples of regulation, the Chinese Exclusion Act and the White Australia policy, are both on this wall.'
@@ -677,7 +677,7 @@ window.BEHISTORICAL_TEACHING = {
           'The act was renewed in 1892, made permanent in 1902, and not repealed until 1943. It is the Primary Source in Module 08.'
         ],
         ask: 'The act never mentions wives. How could it still keep Chinese families apart?',
-        listenFor: 'Laborers could not come in, the Page Act had already kept women out, and men who left to visit home could not easily come back; so wives stayed in China.'
+        listenFor: 'Laborers could not come in, the Page Act had already kept women out, and the cost and risk of going back and forth kept families apart; so wives stayed in China.'
       }
     },
     {
@@ -737,7 +737,7 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'Model the skill: name two developments, say how one led to the other, and give a fact for each link. 5.B asks students to explain how a historical development relates to another.',
           'Go around the loop. The exclusion laws kept Chinese wives out of the United States (KC-5.4.III.C). So many wives stayed in Taishan and ran households for decades (KC-5.4.III.A). So Chinatown stayed a community of men, more than 25 for every woman in 1890, who leaned even harder on the district associations (KC-5.4.III.B).',
-          'And the loop closed. In 1892, the year Congress renewed exclusion, a House committee report said of the Chinese: "They, as a rule, have no families here; all are men", and used that as a reason to keep them out. The laws made the community mostly men, and the mostly male community was then used to defend the laws.',
+          'And the loop closed. In 1892, the year Congress renewed exclusion, a House committee report said of the Chinese: "They, as a rule, have no families here", and used that as a reason to keep them out. The laws made the community mostly men, and the mostly male community was then used to defend the laws.',
           'That is why the slide is a loop and not a line: each development made the next one stronger.'
         ],
         ask: 'Pick one arrow. What is the cause, what is the effect, and what fact proves the link?',
@@ -771,7 +771,7 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'This is the slide the lesson drives toward. Show it, then hide it and have students redraw the two shores and the water between them from memory.',
           'The left shore is the home society (KC-5.4.III.A). The right shore is the receiving society: enclaves (KC-5.4.III.B), and prejudice and laws (KC-5.4.III.C). The middle is what tied them: men going out, money coming back, and laws that kept families apart. Together they answer learning objective H: how and why migration affected society.',
-          'The cells stay short labels on purpose. Checkpoint 2 asks students to explain the links; the slide does not do that for them.',
+          'The cells stay short labels on purpose. The slide shows the First & 10\'s example of a connection; Checkpoint 2 lets students use it or make their own, and asks them to explain each link in their own words.',
           'Myths, corrected from these shores. "All migrants were men": the left shore says mostly; the Irish sent women too. "Migration changed only the place migrants reached": there is a whole left shore. "Migration freed women": the family was still his. "Enclaves were just slums": they carried language, faith and festivals. "Prejudice was the same for everyone": from riots to killings to laws. "Immigration laws treated everyone the same": they were aimed at Chinese and Indian migrants.'
         ],
         ask: 'Which arrow in the middle connects the two shores most strongly, and why?',
@@ -803,7 +803,7 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'Modules 05, 06, 07 and 10 are required today, with the First & 10 (the build\'s call, story draft call 11). Each button opens the lesson page.',
           'The Skill Builder (Module 05) teaches 5.B, then asks students to make a connection the deck did not model: mostly male migration and the women at home, or an enclave and the prejudice it met.',
-          'Checkpoint 1 (Module 06), with no coach, asks for one effect at home, one enclave and what it carried, and one degree of prejudice or one law. Give feedback in the room.',
+          'Checkpoint 1 (Module 06), with no coach, asks for one effect at home, one enclave and what it carried, and one degree of prejudice and one law. Give feedback in the room.',
           'The Evidence Lab (Module 07) holds the real documents: the Exclusion Act, the Harper\'s Weekly picture of Chinatown (1880), and the map of enclaves and laws.',
           'Checkpoint 2 (Module 10) is the objective: how and why migration affected society at both ends, with a connection between them. Socrates is told the skill is Causation. The revised answer in the box is what goes to Canvas.',
           'Early finishers, optional: the Primary Source (Module 08), the Chinese Exclusion Act, or the BeInTheRoom, The Return Certificate.'

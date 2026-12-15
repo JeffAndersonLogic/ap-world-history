@@ -5,7 +5,7 @@
   lesson.meta.feedbackToolUrl = 'https://student.magicschool.ai/s/login?joinCode=czwb9Q';
   lesson.beInTheRoom = {
     url: '../beintheroom/unit-6/the-exclusion-hearing.html',
-    desc: 'In May 1882 Congress has passed the Chinese Exclusion Act. A laborer from Taishan has worked in California for eight years and sends money home to his wife and son. He has come to his district association for advice: should he stay, or go home? You are in the room when the association talks it over.'
+    desc: 'In May 1882 Congress passed the Chinese Exclusion Act. A laborer from Taishan has worked in California for eight years and sends money home to his wife and son. He has come to his district association for advice: should he stay, or go home? You are in the room when the association talks it over.'
   };
   lesson.classPresentation = {
     title: 'Class Slides: Both Ends of the Journey',

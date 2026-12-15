@@ -221,7 +221,7 @@ window.BEHISTORICAL_LESSON = {
         title: "Both Ends, Tied Together",
         bullets: [
           "**The connection:** the laws that kept Chinese wives out of the United States kept them in Taishan, running households for decades, and kept Chinatown mostly men, who leaned even harder on their associations.",
-          "**The loop closed:** in 1892, the year exclusion was renewed, a House committee report said the Chinese \"as a rule, have no families here; all are men\", and used it as a reason to keep them out.",
+          "**The loop closed:** in 1892, the year exclusion was renewed, a House committee report said the Chinese \"as a rule, have no families here\", and used it as a reason to keep them out.",
           "**Women took over at home. Migrants built home away from home. Many hosts built walls.**"
         ],
         image: { title: "", url: "", sourceUrl: "", caption: "BeHistorical topic artwork, not a historical picture." }
