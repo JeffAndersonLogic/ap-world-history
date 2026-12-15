@@ -1,0 +1,187 @@
+# Unit 7 Story Map: Global Conflict
+
+**CED source: `scripts/lib/ced-source/unit-7.js`**, the College Board's own wording for Unit 7,
+transcribed 2026-12-08 from the Fall 2026 CED, Course Framework V.1, pp. 125 to 138. Where this
+map and that file disagree, the file is right and this map is corrected. The named examples under
+each topic are the CED's *illustrative* examples, which the CED says are optional; the required
+content is each topic's Key Concept sentences.
+
+**Status: Drafted 2026-12-15, before the first Unit 7 topic build (7.1), because the build-topic
+skill requires a unit map before a unit's first story and Unit 7 had none.** Units 3 to 6 each had
+their map written first, from the CED source file; this one follows the same pattern. Under Jeff's
+standing rule of 2026-10-12, the parts the 7.1 build depends on (the unit spine, the 7.1 section,
+the 7.1 / 7.2 / 7.5 / 7.8 splits and the hand-off) go through the 7.1 independent reviewer loop.
+**The 7.2 to 7.9 sections are proposals for Jeff.** Each topic build starts from this page; if Jeff
+changes a topic section, that build follows his change.
+
+Drafted from the CED source file, `docs/UNIT-7-DEEP-AUDIT.md` (its protected spine is kept where it
+agrees with the CED; see the conflicts below), the existing Unit 7 lesson data, and the Unit 6 map's
+hand-off. Unit 7 has no class days yet: the schedule ends with the Semester 1 Final (2026-12-18).
+
+## The unit at a glance (CED pp. 127 and 128)
+
+| Topic | Reasoning process | Suggested skill |
+|---|---|---|
+| 7.1 Shifting Power After 1900 | Continuity and Change | 4.B Contextualization (explain the broader context) |
+| 7.2 Causes of World War I | Causation | 1.B Developments and Processes (explain a process) |
+| 7.3 Conducting World War I | Continuity and Change | 3.B Claims and Evidence in Sources (identify the evidence) |
+| 7.4 Economy in the Interwar Period | Comparison | 2.C Sourcing and Situation (significance of point of view, purpose, situation, audience) |
+| 7.5 Unresolved Tensions After World War I | Continuity and Change | 2.C Sourcing and Situation |
+| 7.6 Causes of World War II | Causation | 2.C Sourcing and Situation |
+| 7.7 Conducting World War II | Comparison | 3.D Claims and Evidence in Sources (support or modify an argument) |
+| 7.8 Mass Atrocities After 1900 | Causation | 5.B Making Connections (relate two developments) |
+| 7.9 Causation in Global Conflict | Causation | 6.D Argumentation (corroborate, qualify or modify an argument) |
+
+Four of the nine topics are not Causation, and they are the ones a builder is most likely to get
+wrong by habit, because Unit 7 sounds like a unit of causes: **7.1 is Continuity and Change**
+(old states gave way to new ones, and some things carried on), **7.3 is Continuity and Change**
+(how war was fought changed), **7.4 is Comparison** (governments answered one crisis in different
+ways) and **7.7 is Comparison** (democracies and dictatorships both mobilized for total war). The
+existing 7.1 surfaces called it "a causation topic" (conflict 1 below).
+
+## The unit in one sentence
+
+**After 1900 the world order the West had built began to break: old empires fell to pressure from
+inside and outside, two world wars mobilized whole societies and killed tens of millions, states
+answered economic collapse by taking a bigger role, empire changed hands rather than ending, and
+some governments turned on their own people.**
+
+The shorter version for the wall: **The old order broke. Total war followed, twice. States grew
+stronger, and some turned on their own people.**
+
+Why this spine: the CED's unit title is "Global Conflict," and its two review Key Concepts (KC-6.1
+and KC-6.2, which 7.9 carries) are its strands: KC-6.2 says "the 20th century witnessed great
+changes in governance, as many states, both empires and new states, sought to adjust their own
+societies and territorial claims to fit with changing ideas about rights, sovereignty, and
+nationhood"; KC-6.2.IV names the global conflicts; KC-6.3.I.B the economic crisis; KC-6.2.III.C
+the mass atrocities. The spine gives 7.1 the old order breaking, 7.2 and 7.3 the first war, 7.4
+the economic answer, 7.5 the empires that survived and changed hands, 7.6 and 7.7 the second war,
+7.8 the atrocities, and 7.9 the argument about which causes mattered most.
+
+## How it connects to what comes before and after
+
+- **From Unit 6 (bridge in, for 7.1's BeReady):** Unit 6 ends with the industrial powers holding
+  colonies across Africa, Asia and the Pacific, Japan and the United States joining them, and the
+  older land empires losing ground to them (unequal treaties and spheres of influence in China,
+  6.5; Ottoman debt, 6.5; Japan's rise, 6.2). 7.1 retrieves those and asks what happened to the
+  old empires next.
+- **Inside the unit:** 7.1 to 7.2 is the hinge from empires breaking to the war that broke two of
+  them; 7.3 to 7.4 from total war to the economic crisis after it; 7.5 is the other side of 7.1
+  (the land and maritime empires that did not fall, and the mandates); 7.6 to 7.7 the second war;
+  7.8 the atrocities; 7.9 the argument.
+- **Into Unit 8:** KC-6.2.I's second half, "both land-based and maritime empires gave way to new
+  states by the century's end," is finished by decolonization (Unit 8). 7.1 states the whole arc
+  and teaches the land-based half; Unit 8 owns the maritime half.
+
+## Topic by topic
+
+### 7.1 Shifting Power After 1900
+
+- **Story spine:** In 1900 the West sat on top of the world. Between 1910 and 1923, four old orders
+  broke when pressure from inside met pressure from outside: the Qing, Díaz's Mexico, the Romanovs
+  and the Ottomans. New states took their place, with new names and new ideas about who should rule,
+  but much carried on: strongmen and armies, foreign pressure, and the West's place at the top, for
+  now.
+- **Reasoning move:** Continuity and Change (CED Unit at a Glance, pp. 127 and 128), answering
+  LO A: how internal and external factors contributed to change in various states after 1900. The
+  factors are how the change happened; the move is "what changed, and what kept going." Suggested
+  skill 4.B Contextualization: each collapse sits inside a bigger story (the imperialism of Unit 6
+  around the Qing; foreign investment around Díaz's Mexico; the First World War around Russia and
+  the Ottomans).
+- **This topic owns:** KC-6.2.I (the West's dominance in 1900 and the century's arc), KC-6.2.I.A
+  (the Ottoman, Russian and Qing collapses, and Russia's communist revolution), KC-6.2.II.D (the
+  Mexican Revolution as a challenge to the existing order, born of political crisis).
+- **Must-have "so what":** no empire fell from one blow, and nothing that replaced them was a clean
+  break. A student should be able to name one internal and one external pressure for each, and one
+  thing that changed and one that kept going.
+- **Mention only as a bridge:** the causes of the First World War (7.2) and how it was fought
+  (7.3), named as the war that broke Russia and the Ottomans and not explained; the mandates over
+  the Ottoman Arab lands (7.5); Stalin, the Five-Year Plans and Mexico's oil expropriation (7.4);
+  the Armenian genocide (7.8), never taught as a side point of the Ottoman fall; decolonization of
+  the maritime empires (Unit 8).
+- **Hands to 7.2:** "Two of the four old orders were finished off by one war. Why did the great
+  powers go to war in 1914?"
+
+### 7.2 Causes of World War I
+
+- **Story spine (proposal):** imperialist competition, territorial and regional conflicts, a
+  flawed alliance system and intense nationalism made a single assassination into a general war.
+- **Reasoning move:** Causation (pp. 127 and 128), answering LO B. Suggested skill 1.B.
+- **This topic owns:** KC-6.2.IV.B.i. The learning objective says "causes and consequences" while
+  the Key Concept names only causes; the deep audit's bridge (name the consequences 7.1, 7.4 and
+  7.5 carry) stands.
+- **Hands to 7.3:** how the war was fought.
+
+### 7.3 Conducting World War I
+
+- **Story spine (proposal):** the first total war: governments mobilized whole populations, at home
+  and in their colonies, with propaganda and new weapons, and the dead multiplied.
+- **Reasoning move:** Continuity and Change (pp. 127 and 128), answering LO C. Suggested skill 3.B.
+- **This topic owns:** KC-6.2.IV.A.i and KC-6.1.III.C.i.
+
+### 7.4 Economy in the Interwar Period
+
+- **Story spine (proposal):** after the war and the Depression, governments took a bigger role in
+  the economy, in different ways: the New Deal, fascist corporatism, popular governments in Brazil
+  and Mexico, and the Soviet Five-Year Plans, with their human cost.
+- **Reasoning move:** Comparison (pp. 127 and 128), answering LO D. Suggested skill 2.C.
+- **This topic owns:** KC-6.3.I.B and KC-6.3.I.A.i.
+
+### 7.5 Unresolved Tensions After World War I
+
+- **Story spine (proposal):** most empires survived the war and some grew: territory changed hands
+  through mandates and conquest, and anti-imperial movements pushed back.
+- **Reasoning move:** Continuity and Change (pp. 127 and 128), answering LO E. Suggested skill 2.C.
+- **This topic owns:** KC-6.2.I.B, with the mandates (including the Ottoman Arab provinces, which
+  7.1 names only as a bridge).
+
+### 7.6 Causes of World War II
+
+- **Story spine (proposal):** an unsustainable peace, the Depression, continued imperial ambition
+  and, above all, fascist and totalitarian regimes with aggressive militarism.
+- **Reasoning move:** Causation (pp. 127 and 128), answering LO F. Suggested skill 2.C.
+- **This topic owns:** KC-6.2.IV.B.ii, with the deep audit's consequence bridge.
+
+### 7.7 Conducting World War II
+
+- **Story spine (proposal):** democracies and totalitarian states both mobilized everything; they
+  differed in how far they suppressed basic freedoms; new technology and tactics multiplied the dead.
+- **Reasoning move:** Comparison (pp. 127 and 128), answering LO G. Suggested skill 3.D.
+- **This topic owns:** KC-6.2.IV.A.ii and KC-6.1.III.C.ii.
+
+### 7.8 Mass Atrocities After 1900
+
+- **Story spine (proposal):** the causes and consequences of mass atrocities, case by case, without
+  forcing one mechanism on every case (the deep audit's repair stands).
+- **Reasoning move:** Causation (pp. 127 and 128), answering LO H. Suggested skill 5.B.
+- **This topic owns:** KC-6.2.III.C, including the Armenians in the Ottoman Empire during and after
+  the First World War (an illustrative example), which 7.1 does not teach.
+
+### 7.9 Causation in Global Conflict
+
+- **Story spine (proposal):** which causes of global conflict mattered most, argued with Unit 7's
+  evidence.
+- **Reasoning move:** Causation (pp. 127 and 128), answering LO I. Suggested skill 6.D.
+- **This topic owns:** the review Key Concepts, KC-6.1 and KC-6.2, and 7.1's three Key Concepts
+  again as review (KC-6.2.I, KC-6.2.I.A and KC-6.2.II.D are printed on both pages).
+
+## Where the truth lives for each module
+
+The same as Units 5 and 6: targets, criteria, map, lecture cards and the deep-reading card in
+`assets/data/lesson-7-N-<slug>.js`; checkpoints, Skill Builder, Evidence Lab, BeSurreal, the
+BeInTheRoom link and `classPresentation` in `assets/data/lesson-7-N-renderer-config.js`; the First
+& 10 in `scripts/lib/reading-content/unit-7.js` (one file for all nine topics); deep readings in
+`scripts/lib/deep-reading-content/topic-7-N.js`; BeInTheRoom in `scripts/build-unit7-rooms.js`.
+
+## Conflicts found while drafting (the constraint check)
+
+1. **7.1 is labeled Causation on its own surfaces.** The Skill Builder ("Topic 7.1 is a causation
+   topic"), the last lecture card ("Every collapse in this topic is a causation problem"), the
+   First & 10's skill tags and callouts (Causation, Comparison, Argumentation) and the BeInTheRoom
+   alignment ("Causation and comparison") all disagree with the CED, which gives Continuity and
+   Change with 4.B Contextualization. **Fixed in the 7.1 build.**
+2. **The 7.1 BeInTheRoom names Key Concepts the Fall 2026 CED does not give 7.1**
+   (`'KC-6.2.I.A–C'`). **Fixed in the 7.1 build.**
+3. **The deep audit's protected spine lists 7.1's surfaces as "Preserve".** It was written against
+   coverage, not the reasoning process, and missed conflict 1. Its other topic notes are kept as
+   proposals above.
