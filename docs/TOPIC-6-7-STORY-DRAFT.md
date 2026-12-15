@@ -197,7 +197,8 @@ built against Asian migrants, brick by brick:
 - **1875, the United States (the Page Act):** made it a crime to bring Asian women into the country for
   prostitution, and officials used it to turn away most Chinese women who tried to come.
 - **1882, the United States (the Chinese Exclusion Act):** stopped Chinese laborers from entering for
-  ten years, let merchants, teachers, students and travelers in, and said no court could make a Chinese
+  ten years (merchants, teachers, students and travelers could still come, under the 1880 treaty the act
+  carried out), and said no court could make a Chinese
   immigrant a citizen. It was renewed in 1892, made permanent in 1902 and not repealed until 1943.
 - **1885, Canada:** a $50 head tax on every Chinese immigrant, raised later.
 - **1897, Natal:** a test in a European language that let officials keep out Indians without naming
