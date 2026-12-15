@@ -2,7 +2,7 @@
 
 **Status: Delegated to the independent reviewer loop (Jeff's standing rule of 2026-10-12).**
 
-**Resume here (2026-12-15):** Phases 3 and 5 done (story, ledger, First & 10 "Both Ends of the Journey"). The five templates are committed (round 16; Feedback Loop uses the `bht-fb` prefix because `bht-fl` belongs to exchange flow). Pictures: Singapore River done (tyres removed by image edit, one blue object recolored by hand); Sicily generated as Canva media MAHdw1tE9BU, then cleaned of a hilltop mast and a lamp post as MAHdwyThnis, which still needs export and inspection. Next: Chinatown, Hosay, dictation wharf, Taishan; then docs/TOPIC-6-7-IMAGE-PROMPTS.md; then Phase 7.
+**Resume here (2026-12-15):** Phases 3 and 5 done; the five templates committed (round 16). Pictures kept: Singapore River and Sicily (both recorded in docs/TOPIC-6-7-IMAGE-PROMPTS.md). Chinatown generated as Canva media MAHdxInqiGM but it shows a suspension-bridge tower in the fog and a light bulb: an edit removing both is the next picture step. Then Hosay, dictation wharf, Taishan; then Phase 7. The 5.B slide is a true loop now, closed by the verified 1892 House report.
 
 Drafted 2026-12-15 from the CED source file, for the build Jeff started with "Build BeHistorical 6.7.
 Create 5-6 photorealistic cinematic historical recreations that minimize repetition and are historically
@@ -46,7 +46,9 @@ Key Concepts, all three of them:
   to another historical development or process." The deck models the move on one connection between
   the topic's own Key Concepts: **exclusion laws (KC-5.4.III.C) kept Chinese wives in China and
   Chinatowns mostly male (KC-5.4.III.A), which made the district associations and the enclave matter
-  even more (KC-5.4.III.B)**: one development made the other two stronger. The Skill Builder asks
+  even more (KC-5.4.III.B)**, and the mostly male Chinatown was then used as an argument for more
+  exclusion (a House committee report of 1892: "They, as a rule, have no families here"), so the
+  connection runs in a loop: each development made the next one stronger. The Skill Builder asks
   students to make a connection of their own: **the mostly male migration and the women who ran
   households at home** (Sicily, or Taishan), or **an enclave and the prejudice it met** (the Irish in
   Philadelphia, the Chinese in San Francisco).
@@ -209,7 +211,9 @@ home, most of the migrants were men, so women took on work men had done. Abroad,
 enclaves that carried their culture, and many of their hosts met them with prejudice and with laws.
 And the two ends were tied: **the laws that kept Chinese wives out of the United States kept them in
 Taishan, running households for decades, and kept Chinatown mostly men, who leaned even harder on the
-district associations.** One development made the others stronger. **Women took over at home. Migrants
+district associations.** And the circle closed: a House committee in 1892, the year Congress renewed
+exclusion, wrote that the Chinese "as a rule, have no families here; all are men", and used it as a
+reason to keep them out. One development made the others stronger. **Women took over at home. Migrants
 built home away from home. Many hosts built walls.** **Next, in 6.8: ideas, conquest, resistance, trade
 and migration: which change mattered most?**
 
@@ -292,7 +296,7 @@ Named examples are evidence inside a claim. None earns its own slide unless the 
 17. **The dictation test** (section V, KC-5.4.III.C): over the wharf reconstruction; the White Australia
     policy.
 18. **Make the connection** (section VI, 5.B modeled): new template **feedback loop**, exclusion, split
-    families and the mostly male enclave.
+    families, the mostly male enclave, and the 1892 report that turned it into a reason for more exclusion.
 19. **Retelling slide** (section 7): new template **both ends**.
 20. **Work Time launch pad.**
 21. **Landing, over a cinematic scene** (a Taishan village: the wife who stayed).
