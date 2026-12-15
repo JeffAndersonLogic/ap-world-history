@@ -2,7 +2,7 @@
 
 **Status: Delegated to the independent reviewer loop (Jeff's standing rule of 2026-10-12).**
 
-**Resume here (2026-12-15):** Phases 3 and 5 done; the five templates committed (round 16). Pictures kept: Singapore River and Sicily (both recorded in docs/TOPIC-6-7-IMAGE-PROMPTS.md). Chinatown generated as Canva media MAHdxInqiGM but it shows a suspension-bridge tower in the fog and a light bulb: an edit removing both is the next picture step. Then Hosay, dictation wharf, Taishan; then Phase 7. The 5.B slide is a true loop now, closed by the verified 1892 House report.
+**Resume here (2026-12-15):** Phases 0 to 8 and 9A done and pushed (ledger complete). Next: review pass 1 (packet in the session scratchpad; recapture with `node scripts/capture-topic-for-review.js 6.7 <dir>`), then fixes, further passes, the audit record and the Phase 10 report.
 
 Drafted 2026-12-15 from the CED source file, for the build Jeff started with "Build BeHistorical 6.7.
 Create 5-6 photorealistic cinematic historical recreations that minimize repetition and are historically
