@@ -2,7 +2,7 @@
 
 **Status: Delegated to the independent reviewer loop (Jeff's standing rule of 2026-10-12).**
 
-**Resume here (2026-12-15):** Phases 3 and 5 done (story, ledger, First & 10 "Both Ends of the Journey"). Next: Phase 6 pictures (six reconstructions, section 10; the Singapore River one needs its tyre fenders removed before use), the five templates (role swap, main street, brick wall, feedback loop, both ends), then Phase 7.
+**Resume here (2026-12-15):** Phases 3 and 5 done (story, ledger, First & 10 "Both Ends of the Journey"). The five templates are committed (round 16; Feedback Loop uses the `bht-fb` prefix because `bht-fl` belongs to exchange flow). Pictures: Singapore River done (tyres removed by image edit, one blue object recolored by hand); Sicily generated as Canva media MAHdw1tE9BU, then cleaned of a hilltop mast and a lamp post as MAHdwyThnis, which still needs export and inspection. Next: Chinatown, Hosay, dictation wharf, Taishan; then docs/TOPIC-6-7-IMAGE-PROMPTS.md; then Phase 7.
 
 Drafted 2026-12-15 from the CED source file, for the build Jeff started with "Build BeHistorical 6.7.
 Create 5-6 photorealistic cinematic historical recreations that minimize repetition and are historically
