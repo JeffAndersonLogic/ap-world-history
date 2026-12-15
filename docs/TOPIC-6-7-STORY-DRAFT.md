@@ -2,7 +2,7 @@
 
 **Status: Delegated to the independent reviewer loop (Jeff's standing rule of 2026-10-12).**
 
-**Resume here (2026-12-15):** Phases 0 to 8 and 9A done and pushed (ledger complete). Next: review pass 1 (packet in the session scratchpad; recapture with `node scripts/capture-topic-for-review.js 6.7 <dir>`), then fixes, further passes, the audit record and the Phase 10 report.
+**Resume here (2026-12-15):** Phases 0 to 8 done; review passes 1 and 2 fixed and logged in the ledger. Pass 3 reviewers running (resumed after a usage limit). Next: fix pass 3, a targeted pass 4 if pass 3 still finds defects, the audit record, the Phase 10 report.
 
 Drafted 2026-12-15 from the CED source file, for the build Jeff started with "Build BeHistorical 6.7.
 Create 5-6 photorealistic cinematic historical recreations that minimize repetition and are historically

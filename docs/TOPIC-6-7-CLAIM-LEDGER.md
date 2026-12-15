@@ -131,3 +131,7 @@ The reviewer verified most rows independently, among them the 1890 ratio, the 18
 4. **The Hosay photograph "about 1885".** ACCEPTED: the year rests on the same unsourced Facebook post as the impossible month. Now "late 1800s; photographer and holder unknown", and the card says the online copy's date is uncertain.
 5. **The Primary Source said its Avalon text was "checked against the National Archives' copy", but the enrolled act writes "five hundred dollars" where Avalon has "$500".** ACCEPTED: the source line now says the text is as transcribed by the Avalon Project and that the act itself writes the fine in words.
 6. **"Taishan" for a county named Xinning until 1914.** ACCEPTED this time, at the first use only: the First & 10 and the slide 9 notes say "Taishan (then called Xinning)". The course keeps "Taishan" elsewhere, as Hsu (2000) does.
+
+### Pass 3 (2026-12-15)
+
+Both pass 3 reviewers were cut off by a usage limit partway through and were resumed from their saved work once the limit reset (17:10 UTC), as the build-topic skill directs, not relaunched.
