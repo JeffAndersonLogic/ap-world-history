@@ -3,31 +3,24 @@
 /**
  * Topic 6.7, Effects of Migration: the deep reading.
  *
- * Why this exists. The key concepts name three effects: women taking on new
- * roles in home societies because so many migrants were male, migrants creating
- * ethnic enclaves and transplanting culture, and the exclusionary laws that
- * followed. Each of those is stated in the curriculum as an outcome, and an
- * outcome without a mechanism is something a student can only assert.
+ * Rewritten 2026-12-15 in the 6.7 build, from the story in
+ * docs/TOPIC-6-7-STORY-DRAFT.md ("Both Ends of the Journey"), which was built
+ * from the CED (scripts/lib/ced-source/unit-6.js, p. 123). The chapter it
+ * replaces ran past 1900 into the plural societies of the twentieth century and
+ * leaned on examples the course never shows; this one keeps to the CED's three
+ * Key Concepts and the period, and goes deeper than the First & 10 on each:
  *
- * Four sections, each with one mechanism:
+ *   1. KC-5.4.III.A, the home end: who left (mostly men, with the Irish as the
+ *      exception that keeps "tended to" honest), and what the wives in Sutera
+ *      and Taishan took on, with what did not change beside it.
+ *   2. KC-5.4.III.B, the enclave as the answer to a newcomer's needs, and
+ *      culture carried and changed on the way (Hosay).
+ *   3. KC-5.4.III.C, prejudice in degrees, religious and racial.
+ *   4. KC-5.4.III.C, the walls of law, the dictation test as a law written to
+ *      be failed, and the 5.B connection that ties the two ends together.
  *
- *   1. A male-selective migration produces two altered societies at once, and
- *      the one at the origin is the one surveys drop. Remittance economies,
- *      women running farms and negotiating with landlords, and the qiaoxiang
- *      villages rebuilt with money earned overseas are the evidence.
- *   2. An enclave is an institution set rather than a neighborhood: credit,
- *      job placement, dispute resolution, burial, worship, and a newspaper.
- *      Written that way it stops being about culture and becomes about what a
- *      person excluded from banks and unions has to build for themselves.
- *   3. The dictation test is the most teachable single item in the topic. A
- *      facially neutral rule administered with discretion excludes by race
- *      without racial language, which is why Natal invented it and Australia
- *      copied it: the imperial government would not permit an open bar on
- *      fellow British subjects.
- *   4. Plural societies are the long-run effect, and this is the section where
- *      overclaiming is easiest, so the causal language is deliberately about
- *      structures created and categories institutionalized rather than about
- *      later conflicts being caused by nineteenth-century recruiters.
+ * Every date, number and name here is a row in docs/TOPIC-6-7-CLAIM-LEDGER.md.
+ * Why migrants left (6.6) is a bridge only.
  */
 
 module.exports = {
@@ -39,65 +32,66 @@ module.exports = {
   docTitle: 'BeHistorical | Deep Reading | Topic 6.7: Two Societies, Both Changed',
   eyebrow: 'Topic 6.7 &nbsp;·&nbsp; Deep Reading &nbsp;·&nbsp; AP World History: Modern',
   titleHtml: 'Two Societies, Both <em>Changed</em>',
-  deck: `A migration changes two places. The one the migrant arrives in gets a new population, a new labor supply and, quite often, a new politics of exclusion. The one the migrant leaves gets money, absences, and women running farms and households that the law still says belong to men who are eight thousand miles away. This chapter takes both ends seriously, because the curriculum names the home society first and it is the half that surveys leave out.`,
-  meta: ['Four sections', 'The absence, the enclave, the law, and the long run', 'Read alongside the First & 10'],
+  deck: `Topic 6.6 asked why millions of people left home. This chapter asks what their leaving did. A migration changes two places at once. The place the migrant reaches gets new neighbors, new temples and stores, and, often, new laws written to keep the next migrants out. The place the migrant leaves gets letters, money, and a village where women are now doing work and making decisions that men had held. The course names the home end first, so this chapter starts there.`,
+  meta: ['Four sections', 'Who left, the enclave, prejudice in degrees, and the walls of law', 'Read alongside the First & 10'],
   footerNote: 'Topic 6.7 &nbsp;·&nbsp; Two Societies, Both Changed &nbsp;·&nbsp; Companion to the First &amp; 10',
 
   howTo: {
     heading: 'How to Use This',
-    intro: `Each section names one mechanism and then shows it operating in at least two places, because the success criteria ask for variation and a mechanism demonstrated once is an anecdote. Section 03 is the one to learn if you learn only one: the dictation test explains how exclusion worked in three countries and why it was written the way it was.`,
+    intro: `The First &amp; 10 gave you the story. Each section here takes one part of it and asks how and why, because the learning objective asks you to explain how and why migration affected society, not only to list what happened. Section 04 ends with the connection that ties the two ends of the journey together; if you learn one argument from this chapter, learn that one.`,
     steps: [
-      `<b>01 The absence:</b> what a male-selective migration does to the village it leaves.`,
-      `<b>02 The enclave:</b> credit, jobs, disputes and burial, and why exclusion builds one as surely as preference does.`,
-      `<b>03 The law:</b> how states learned to exclude by race without writing race into the statute.`,
-      `<b>04 The long run:</b> the plural societies labor recruitment created, and how to write about them without overclaiming.`,
-      `<b>Then the closing section</b>, which turns all of it into comparison sentences you can write.`
+      `<b>01 The home end:</b> who left, who stayed, and what the women who stayed took on.`,
+      `<b>02 The enclave:</b> what a newcomer needed, who supplied it, and how culture traveled and changed.`,
+      `<b>03 Prejudice in degrees:</b> from insults to killings, and why it was racial as well as religious.`,
+      `<b>04 Walls of law:</b> the laws that taxed, tested or shut out whole peoples, and how they tied the two ends together.`,
+      `<b>Then the closing section</b>, which turns all of it into arguments you can write.`
     ]
   },
 
   empires: [
     // ── 01 ────────────────────────────────────────────────────────────────────
     {
-      id: 'absence',
+      id: 'home',
       num: '01',
       accent: 'gold',
-      name: 'The Village Full of Women and Money',
-      navLabel: 'The absence',
-      dates: 'c. 1850 to 1914 &nbsp;·&nbsp; Guangdong, Punjab, Sicily, and the remittance economy',
-      thesis: `Nineteenth-century labor migration was heavily male by design, since employers wanted workers rather than families and recruiters were paid for the workers. The consequence at the origin is a society with a missing age cohort, an income that arrives from abroad, and women exercising authority the law had never assigned them.`,
+      name: 'The Village the Men Left',
+      navLabel: 'The home end',
+      dates: 'c. 1850 to 1920 &nbsp;·&nbsp; Sicily, Taishan, and the exception of Ireland',
+      thesis: `Most of the people who crossed oceans for work were young men, and many meant to come home. So the first effect of migration fell on the place they left: someone still had to pay the debts and the rent, deal with officials and raise the children, and in many villages that someone was a woman.`,
       parts: [
         {
-          heading: 'What the absence did to the household',
+          heading: 'Who left, and the exception that keeps the rule honest',
           blocks: [
-            { p: `The imbalance was extreme and it was produced by policy as much as by preference. Plantations and mines wanted men, so recruiters recruited men; indenture schemes eventually specified a minimum proportion of women per hundred men, which tells you what the proportion had been without the rule; and receiving states in some cases barred women outright, as the United States effectively did for Chinese women from <span class="num">1875</span>. Emigrant districts of Guangdong and Fujian, of the Punjab and of southern Italy therefore lost a large share of their men of working age for years at a time.` },
-            { p: `The mechanism at home follows directly. A household whose adult men are absent still has to farm, pay rent, arrange marriages, deal with moneylenders, litigate over boundaries and represent itself to officials, and the person doing all of that was the wife, the mother or the mother-in-law. Formal legal authority did not move: property was still held in a man's name, and decisions could still in principle await his letter. Effective authority moved entirely, because the person on the ground makes the decision that cannot wait for a reply by sea.` },
-            { p: `The financial change is the other half. <b>Remittances</b> arrived, sometimes in quantities that transformed a district's economy, carried through dense private networks: in the Chinese case the <em>qiaopi</em>, a combined letter and money transfer carried by couriers and remittance houses along chains that ran from a Southeast Asian port to a specific village. That money bought land, paid off debt, funded schools and ancestral halls, and in the Kaiping district of Guangdong built the fortified towers that still stand there, a whole architecture financed from overseas. A woman managing an incoming remittance was managing the household's principal income.` },
-            { p: `And the costs were real and should not be sentimentalized. Women carried a double burden of field work and household work, marriages were contracted and then suspended for a decade or more, southern Italy had a recognized category of women whose husbands had gone and not returned, and the men who did come back sometimes found households they no longer ran. This is a change in who exercised authority under conditions nobody chose, not an improvement in status.` }
+            { p: `The numbers are lopsided. The census of <span class="num">1890</span> counted more than twenty-five Chinese men in the United States for every Chinese woman. Indian indentured workers were mostly men too: the colonial government ordered recruiters to send forty women for every hundred men, a rule that tells you how few women had been going without it. More than a million Sicilians left their island between <span class="num">1880</span> and <span class="num">1914</span>, most of them men.` },
+            { p: `Why men? Employers wanted workers, not families, and recruiters went looking for young men who could do heavy work. Many families also chose to send a son or a husband for a few years while everyone else stayed home, because the plan was to come back with money for a house and maybe some land. That plan is the reason the home village mattered so much. A man who meant to return kept his family where it was.` },
+            { p: `The College Board's sentence says migrants <b>tended</b> to be male, and the word is chosen carefully. Irish women left Ireland in about the same numbers as Irish men, and many of them went alone, to work as servants in the houses of American cities. A pattern with an exception is still a pattern; an answer that says "all migrants were men" is wrong, and an answer that names the Irish exception shows you know the pattern well enough to see its edges.` }
           ]
         },
         {
-          heading: 'Return, and what came back with it',
+          heading: 'Who took over, and what did not change',
           blocks: [
-            { p: `Because steam made the journey reversible, the origin society was also changed by what returned. Italian returnees bought land, which pushed up land prices and altered the rural class structure; men returning to Chinese emigrant districts brought money, foreign goods and political ideas, and overseas Chinese communities financed reform and revolutionary movements at home, which is a direct line into Unit 7. Indian returnees from Natal and Mauritius brought accounts of legal discrimination that fed the anti-indenture campaign described in Topic 6.6.` },
+            { p: `<b>Sicily.</b> A historian who studied one Sicilian town, Sutera, found that the wives of men in America had always handled the family's everyday money. With their husbands away, they also made the big decisions on their own, such as buying or building a house, and went to the town officials themselves: things husbands had done, or had decided together with their wives. Sicily's emigration peaked just after 1900, so most of this evidence comes from 1900 to 1920. Most of Sutera's migrants came home again. Some stopped writing or sending money, and a few never came back at all: when one husband's money stopped coming, his wife asked the town's mayor to have the Italian consulate find him.` },
+            { p: `<b>Taishan.</b> In the villages of Taishan, in southern China, many families lived on money from abroad. Men went to California, which people there called Gold Mountain, and a man might come home for a visit every few years and then leave again. His wife, a <span class="kt">Gold Mountain wife</span>, raised the children and ran the household, often for decades. American law, the Page Act of <span class="num">1875</span> and then the Exclusion Act of <span class="num">1882</span>, kept most of these wives from joining their husbands, so the arrangement that was meant to last a few years could last a lifetime.` },
+            { p: `Now the honest part. The women took on <b>new roles</b>, but the money still came from the men abroad, and in Taishan most of them still lived inside their husbands' families, often under the eye of a mother-in-law. So the change was real and it was limited: the roles were new, and what the family lived on was not. That is exactly what the College Board's sentence claims, roles "formerly occupied by men", and no more.` },
             { note: {
               kind: 'howknow',
-              label: 'How we know: the letters were the money',
-              html: `The home-society half of this story survives because the remittance system was also a postal system. Chinese <em>qiaopi</em> were letter and payment together, kept by families as records of both, and hundreds of thousands survive in archives and private collections, which is unusual: they are ordinary people&rsquo;s correspondence preserved because it was financially important. They tell us who sent what, how often, what instructions came with it and what was asked for in return. Two cautions. They over-represent the successful migrant, because a man with nothing to send wrote less and his letters were less likely to be kept, and they were often written and read by literate intermediaries, so a family&rsquo;s private business passed through a third party and was phrased accordingly. Read alongside land deeds, lineage records and the buildings the money paid for, they are the best evidence in the topic for what migration did to the places migrants came from.`
+              label: 'How we know: the letters carried the money',
+              html: `The home end of this story survives because money and news traveled together. Chinese migrants sent money home with a letter, a combined letter and remittance called a <em>qiaopi</em>, carried by private couriers and remittance shops from overseas ports to particular villages in Guangdong and Fujian. Families kept them because they were records of money as well as news, and so many survive that UNESCO added them to its Memory of the World register in <span class="num">2013</span>. Two cautions. Letters over-represent the men who had money to send, because a man with nothing to send wrote less often. And many villagers could not read, so letters were often written and read aloud by someone else, which means a family's private business passed through another person's hands and was worded for that. Historians read them beside land records and other village documents, not on their own.`
             } }
           ]
         }
       ],
       useThis: {
-        tool: `Effective authority moves to the person on the ground. <em>The mechanism is that formal rights remained with absent men while every decision that could not wait for a letter by sea, planting, renting, borrowing, litigating, arranging a marriage, fell to the women present, so a male-selective migration transferred practical household and village authority to women without changing a single law about who owned what.</em>`,
-        limit: `It was a redistribution of burden as much as of power, it was reversible when men returned, and in some communities the absent husband&rsquo;s lineage exercised control in his place, so the shift varied greatly with kinship structure.`,
-        comparison: `Against the <em>war economies</em> of Topic 7.3: mass conscription produced the same structure, absent men and women running farms, factories and households, and there the change was reversed with equal speed at the armistice. Two very different causes and one mechanism, which is a strong sign the mechanism is real.`
+        tool: `The person on the spot makes the decision. <em>Because big purchases had been decided by husband and wife together, the husband had dealt with officials, and a letter took weeks to cross the ocean, decisions that could not wait (paying debts, buying or building a house, going to the mayor) fell to the wives who stayed, so mostly male migration moved real responsibility to women without changing the laws about who owned what.</em>`,
+        limit: `The change stayed inside the husband's family: wives in Taishan often lived under their in-laws' oversight, the money came from the men, and a husband who came home could take his old place back. And the Irish show the pattern was a tendency, not a rule.`,
+        comparison: `Against <em>total war</em> in Unit 7: when millions of men left for the front between <span class="num">1914</span> and <span class="num">1918</span>, women in many countries took over farms, factories and offices that men had run. A different cause, the same pattern: when men leave, women take on the roles they held.`
       },
       terms: [
-        ['Sex ratio', 'The heavy male imbalance produced by employer demand, recruiter incentives and receiving-state law.'],
-        ['Remittances', 'Earnings sent home, frequently a district\'s principal income, managed by the women who received them.'],
-        ['Qiaopi', 'The combined letter and money transfer carried by courier networks from Southeast Asian ports to specific Chinese villages.'],
-        ['Qiaoxiang', 'An emigrant home district whose land, schools and buildings were financed by money earned overseas.'],
-        ['Circular migration', 'Repeated departure and return made ordinary by steam, which carried money, goods and politics back to the origin.']
+        ['Tended to be male', 'The College Board\'s wording: most long-distance labor migrants were men, with exceptions such as the Irish.'],
+        ['Remittances', 'Money migrants sent home, which in many villages became the family\'s main income.'],
+        ['Gold Mountain wife', 'A woman in a Taishan village whose husband worked in California, running the household for years or decades.'],
+        ['Qiaopi', 'A letter and a remittance sent together from an overseas Chinese migrant to a family in China.'],
+        ['Return migration', 'Going home again, which many migrants planned and the steamship made easier.']
       ]
     },
 
@@ -106,161 +100,161 @@ module.exports = {
       id: 'enclave',
       num: '02',
       accent: 'iron',
-      name: 'An Enclave Is a Set of Institutions, Not a Neighborhood',
+      name: 'A Home Away From Home',
       navLabel: 'The enclave',
-      dates: 'c. 1850 to 1914 &nbsp;·&nbsp; Huiguan, credit societies, temples and newspapers',
-      thesis: `Describing an ethnic enclave by its food and its festivals describes the surface. What made it work, and what made it necessary, was a set of institutions supplying the things the surrounding society would not: credit, job placement, dispute resolution, sickness and burial insurance, worship, a school and a newspaper.`,
+      dates: 'c. 1840 to 1900 &nbsp;·&nbsp; San Francisco, Singapore, Trinidad and Natal, Boston and Buenos Aires',
+      thesis: `An <span class="kt">ethnic enclave</span> is more than a neighborhood where people from one place happen to live. It is the answer to a newcomer's needs: a bed, a job, a loan, a language, a place to worship and someone to settle a quarrel. Because migrants built it to meet those needs, it also carried their culture into a new place.`,
       parts: [
         {
-          heading: 'What the institutions were and what each replaced',
+          heading: 'What a newcomer needed, and who supplied it',
           blocks: [
-            { p: `<b>Credit.</b> A migrant with no collateral and no standing could not borrow from a bank, so communities ran <b>rotating credit associations</b>: a fixed group contributes to a common fund at regular intervals and each member in turn takes the whole pot. It is enforced by reputation within a group that knows each other's families, which is why it works where no legal remedy exists, and it financed shops, fishing boats, laundries, market gardens and passages for relatives.` },
-            { p: `<b>Placement and mutual aid.</b> Chinese <b>huiguan</b>, associations of people from the same native place, and comparable Indian caste and regional associations, arranged lodging on arrival, found work, mediated quarrels, ran funerals and shipped the bones of the dead home for reburial. In San Francisco the huiguan federated into a single body that spoke for the community, hired lawyers and litigated exclusion cases through the American courts, sometimes successfully.` },
-            { p: `<b>Worship, language and the press.</b> Temples, mosques and churches, language schools for a second generation, and newspapers in the community's own language, which did political work as well as commercial: overseas Chinese newspapers carried the reform and revolutionary arguments of the <span class="num">1890</span>s and <span class="num">1900</span>s and raised money for them.` },
-            { p: `The mechanism is that <b>exclusion builds an enclave as reliably as preference does</b>. A person barred from a union, refused a bank loan, denied naturalization, ineligible to own land under an alien land law and unlikely to receive justice in a court will construct parallel institutions because the alternative is to have none. That is why the enclave is thickest exactly where the law is harshest, which the next section is about, and it is why treating an enclave as evidence that a group did not wish to integrate reverses the causation.` }
+            { p: `Picture a young man stepping off a ship in a city where he cannot read the signs. He needs somewhere to sleep tonight and work by the end of the week. He may need a loan, a letter written home, help with the police or a court, and, if he dies far from home, someone to bury him. A bank would not lend to him and a court might not listen to him. The fastest place to find all of that was a neighborhood of people from home.` },
+            { p: `<b>San Francisco.</b> Chinese migrants from the same districts of Guangdong formed <b>district associations</b>, which joined together as the <b>Chinese Six Companies</b>. The associations housed newcomers, lent money, helped with legal trouble and settled disputes, and the Six Companies spoke for the Chinese to the city and the country. In <span class="num">1892</span>, when Congress renewed exclusion and ordered every Chinese laborer to register, the Six Companies told Chinese residents not to register and raised money for lawyers to challenge the law in court; the Supreme Court upheld the law in <span class="num">1893</span>.` },
+            { p: `<b>Singapore.</b> A British port that drew so many Chinese migrants that by <span class="num">1871</span> most of its people were Chinese. Clan and dialect associations, organized by surname or by the dialect a person spoke, did the same work there, and temples such as Thian Hock Keng served as meeting places as well as places of worship.` },
+            { p: `<b>Boston, New York and Buenos Aires.</b> For Irish Catholics in American cities, the parish was the enclave's center: a church, a school, and help in hard times. Italians in Buenos Aires built mutual aid societies, in which members paid in a little each month and drew help, such as a doctor's care, when they were sick; Unione e Benevolenza, founded in <span class="num">1858</span>, was among the first.` }
           ]
         },
         {
-          heading: 'Transplantation, and what it actually looks like',
+          heading: 'Culture carried, and changed on the way',
           blocks: [
-            { p: `Culture did not travel intact, and the interesting cases are the ones where you can see it adapting. Indentured Indians in Fiji came from many regions and dozens of language communities and, within a generation, were speaking a common vernacular built out of Bhojpuri and neighboring languages with Fijian and English absorbed into it. Caribbean Hindustani did the same thing on the other side of the world. Caste distinctions, impossible to maintain in the barracks and the fields of an estate, were substantially flattened for the first generation and then partially reconstructed afterward, which tells you both that the structure was resilient and that it was not immutable.` },
-            { p: `Religious practice was rebuilt with what was to hand and became public in ways it had not been at home: Hindu festivals became street events in Trinidad and Guyana, and Hosay, the Shia commemoration of Muharram, became an occasion joined by Hindus and by people of African descent, which is the kind of hybridization that only happens when several transplanted communities live in the same street. Food, music and language moved in every direction, and the receiving societies changed as much as the arriving ones.` },
+            { p: `The College Board says enclaves helped <b>transplant</b> culture, and a transplanted plant does not grow exactly as it did at home. Temples, Cantonese opera theaters, stores and Chinese-language newspapers made San Francisco's Chinatown a place of Chinese life, not only Chinese work. Italians in New York carried their saints' festivals into the street.` },
+            { p: `<b>Hosay</b> shows the change most clearly. Indian indentured workers reached Trinidad from <span class="num">1845</span> and Natal from <span class="num">1860</span>, and they brought their languages, religions and festivals with them. Shia Muslims in India mourned the death of Husayn, the Prophet Muhammad's grandson, at Karbala in <span class="num">680</span> with a procession during the month of Muharram. In Trinidad that procession, called Hosay, became a yearly festival that Hindus as well as Muslims took part in, and some Afro-Trinidadians too. A religious practice carried across an ocean became something new: a festival of a whole community of migrants.` },
             { note: {
               kind: 'misconception',
               label: 'Common mistake to avoid',
-              html: `Do not write that migrants either assimilated or kept to themselves, and do not describe an enclave as a failure or a refusal to integrate. Nearly every community in this topic did several things simultaneously: bought land and citizenship where it was permitted, ran parallel institutions where it was not, sent children to local schools and to a language school, married within the community in the first generation and increasingly outside it later, and campaigned in the receiving country&rsquo;s courts and press using its own political vocabulary. The San Francisco associations that ran temples and burial societies also hired American lawyers and litigated to the Supreme Court. The accurate frame is that migrants built what they were allowed to build and supplied for themselves what they were denied, and the balance between those two was set by the receiving state&rsquo;s law rather than by the migrants&rsquo; preferences.`
+              html: `Do not describe an enclave as a place where migrants refused to fit in, or as only a slum. Most enclaves were both crowded and alive: their people worked for and sold to the wider city, sent children to its schools where they were allowed to, and built their own institutions where they were shut out. An enclave tells you what a newcomer needed and what the host society would not give, so the harsher the welcome, the more the enclave had to supply.`
             } }
           ]
         }
       ],
       useThis: {
-        tool: `Parallel institutions fill legal exclusions. <em>The mechanism is that a migrant denied bank credit, union membership, naturalization, landownership and reliable justice still needs capital, work, arbitration and burial, so the community supplies each of those through rotating credit funds, native-place associations, elders and mutual-aid societies, which means the density of an enclave measures the harshness of the law rather than the migrants&rsquo; reluctance to mix.</em>`,
-        limit: `Enclave institutions were also hierarchical and coercive in their own right, with associations controlling debt, labor contracts and dissent within the community, so they were not simply protective.`,
-        comparison: `Against the <em>merchant diasporas</em> of Topic 2.3, Sogdian, Armenian, Gujarati, Hadrami: the same institutional package of trust, credit and dispute resolution among people far from any court that would enforce a contract for them. What is new in the nineteenth century is scale and the fact that these communities were labor rather than trading diasporas, which is why the institutions had to add job placement and burial to credit.`
+        tool: `An enclave meets needs the host society will not meet. <em>Because a newcomer needed housing, work, loans, legal help and a place to worship, and was often shut out of banks and unions and could not always count on fair treatment from police and courts, migrants built associations, parishes, temples and mutual aid societies to supply them, and in doing so carried their language, faith and festivals into a new place.</em>`,
+        limit: `Enclave associations also had power over their own members, including over debts owed inside the community, so they were not simply kind; and an enclave changed the culture it carried, as Hosay shows.`,
+        comparison: `Against <em>two enclaves at once</em>: an Irish parish in Boston and a district association in San Francisco look nothing alike, a church and a Chinese benevolent society, but they did the same jobs: help in hard times, a place to meet, and a voice for the community. Different institutions, the same needs.`
       },
       terms: [
-        ['Huiguan', 'A native-place association arranging lodging, work, arbitration, funerals and representation for migrants from one region.'],
-        ['Rotating credit association', 'A pooled fund taken in turn, enforced by reputation, which supplied capital where no bank would lend.'],
-        ['Mutual aid society', 'The sickness, funeral and repatriation insurance a community ran for itself in the absence of any other.'],
-        ['Fiji Hindi', 'The common vernacular built on the estates out of Bhojpuri and neighboring languages, with English and Fijian absorbed.'],
-        ['Hosay', 'The Caribbean Muharram commemoration joined across communities, an example of transplanted practice becoming shared.']
+        ['Ethnic enclave', 'A neighborhood of migrants from one place, with institutions that met newcomers\' needs and carried their culture.'],
+        ['District association', 'A San Francisco association of Chinese migrants from the same home districts, which housed, lent and helped.'],
+        ['Chinese Six Companies', 'The joined district associations that spoke for San Francisco\'s Chinese to the city and the nation.'],
+        ['Mutual aid society', 'A club whose members paid in regularly and drew help, such as medical care, when they were sick.'],
+        ['Hosay', 'The Muharram procession carried from India to Trinidad, which became a festival shared across faiths.']
       ]
     },
 
     // ── 03 ────────────────────────────────────────────────────────────────────
     {
-      id: 'exclusion',
+      id: 'prejudice',
       num: '03',
       accent: 'rust',
-      name: 'How to Bar a Race Without Writing the Word',
-      navLabel: 'Exclusion',
-      dates: '1882 to 1914 &nbsp;·&nbsp; Chinese Exclusion, the Natal test, White Australia, the Komagata Maru',
-      thesis: `Receiving states discovered in these decades that the lever they controlled absolutely was the law of entry, and then discovered a second thing: that an openly racial bar was diplomatically expensive within an empire whose subjects were supposed to be equal. The <span class="kt">dictation test</span> was the solution, and it is the single most instructive item in the topic.`,
+      name: 'Prejudice Came in Degrees',
+      navLabel: 'Prejudice in degrees',
+      dates: '1844 to 1891 &nbsp;·&nbsp; Philadelphia, San Francisco, Rock Springs, San Fernando, New Orleans',
+      thesis: `Receiving societies wanted migrants' labor, and many did not want the migrants. The College Board's phrase is "various degrees" of prejudice, which means the welcome was not equally bad for everyone: it ran from insults and closed doors, through riots and killings, to laws that named a whole people.`,
       parts: [
         {
-          heading: 'Naming it outright, and the cost of doing so',
+          heading: 'From insults to killings',
           blocks: [
-            { p: `The United States, which was not in anyone's empire, said it plainly. Anti-Chinese agitation in California, fed by wage competition in mining and railway work and by an organized labor movement that made exclusion its cause, produced the <b>Page Act</b> of <span class="num">1875</span>, effectively barring Chinese women, and then the <b>Chinese Exclusion Act</b> of <span class="num">1882</span>, which suspended the immigration of Chinese laborers and barred Chinese residents from naturalization. It was the first United States law to exclude a group by national origin, it was renewed and tightened repeatedly, and it was not fully repealed until <span class="num">1943</span>.` },
-            { p: `Violence ran alongside the legislation rather than instead of it. Chinese communities were driven out of towns across the American West through the <span class="num">1880</span>s, and at Rock Springs in Wyoming in <span class="num">1885</span> a mob of white miners killed dozens of Chinese workers and burned the quarter. The legal exclusion and the expulsions reinforced each other: a group the law declared ineligible for citizenship was a group with no political protection against a mob.` },
-            { p: `Canada chose a price rather than a bar, imposing a <b>head tax</b> on Chinese entrants from <span class="num">1885</span> and raising it twice until it stood at a level equal to about two years of wages. Then, to exclude Indians without saying so, it introduced in <span class="num">1908</span> a <b>continuous journey</b> regulation requiring migrants to travel to Canada directly from their country of origin on a through ticket, at a moment when no shipping company offered such a service from India. In <span class="num">1914</span> the <em>Komagata Maru</em>, chartered specifically to satisfy that rule, arrived at Vancouver carrying several hundred Indian passengers, most of them Sikhs and many of them British Army veterans, and was held offshore for two months and turned away. It is the clearest demonstration available that the regulation was designed to do what it did.` }
+            { p: `<b>Philadelphia, 1844.</b> Anti-Catholic mobs burned two Catholic churches, St. Michael's and St. Augustine's, and people were killed in the street fighting. The target was Irish Catholics, and the prejudice was religious: many Protestant Americans believed Catholics owed their loyalty to the pope.` },
+            { p: `<b>San Francisco, 1877.</b> A party led by Denis Kearney, himself an immigrant from Ireland, made "The Chinese must go!" its slogan. The charge was that Chinese workers took jobs and drove down wages. That an Irish immigrant could lead it shows how prejudice could change targets: a group that had been the outsiders a generation earlier could now draw the line against someone else.` },
+            { p: `<b>Rock Springs, Wyoming, 1885.</b> White miners attacked the Chinese miners in the town and killed at least twenty-eight of them. No one was convicted. <b>New Orleans, 1891.</b> A mob killed eleven Italian men who had been held in jail after the murder of the city's police chief.` },
+            { p: `<b>San Fernando, Trinidad, 1884.</b> The colonial government banned the Hosay processions from entering the town. When the processions came on, police fired: at least nine people were killed (one historian counts 22) and about a hundred were wounded. The festival that had brought Indians of different faiths together was treated by the government as a threat.` }
           ]
         },
         {
-          heading: 'The dictation test, and why the empire required it',
+          heading: 'Racial as well as religious',
           blocks: [
-            { p: `Inside the British Empire the problem was different. Indians were British subjects, and an openly racial exclusion of British subjects by another part of the empire was an embarrassment the imperial government resisted, partly for principle and mostly because it was governing three hundred million Indians and did not want the point made so bluntly.` },
-            { p: `The colony of <b>Natal</b> found the way around it in <span class="num">1897</span>. Its immigration law barred anyone unable to write out an application in a European language, a requirement with no racial word in it that a Gujarati merchant or a Punjabi laborer would fail and a European would not. It was, in the phrase of the time, a device, and everybody involved knew it.` },
-            { p: `The design spread because it worked. The new Commonwealth of Australia made it the core of the <b>Immigration Restriction Act</b> of <span class="num">1901</span>, the legislative foundation of what was called the White Australia policy, under which an officer could require any arrival to write a passage of dictated text. In Australian practice the language was not fixed to the arrival's own, so a person fluent in English could be tested in Gaelic or Italian, and the discretion is the whole point: a test that any official may set in any language is not a test at all, it is a permission slip.` },
-            { p: `That is the mechanism to write down, because it recurs constantly afterward in the history of immigration and voting law. <b>A facially neutral rule plus unreviewable administrative discretion equals discrimination with no discriminatory text.</b> It is harder to challenge in court than an explicit bar, it lets a government deny in public what it is doing in fact, and it preserves a legal fiction, in this case the equality of British subjects, that the state has reasons of its own for keeping.` },
-            { p: `The resistance is part of the topic. Indian merchants and laborers in Natal and the Transvaal organized against registration and entry laws from the <span class="num">1890</span>s, and the campaign in which Mohandas Gandhi developed satyagraha ran from <span class="num">1906</span> to <span class="num">1914</span> and was fought over precisely these statutes. The politics of migration and the politics of anticolonialism are the same politics here, which is one of the most useful connections in Unit 6.` }
+            { p: `The cases in this section are not all the same kind of prejudice, and the difference matters. Irish Catholics faced religious prejudice, and it could be violent; but an Irish immigrant who lived in the United States long enough could become a citizen and vote, and in time Irish Americans won control of city governments. Under the Naturalization Act of <span class="num">1870</span>, citizenship by naturalization was open to white people and to people of African descent. The Chinese Exclusion Act of <span class="num">1882</span> then said that no court could make a Chinese immigrant a citizen.` },
+            { p: `That is what "degrees" means in practice. A group the law allowed to become citizens could fight prejudice at the ballot box. A group the law barred from citizenship could not vote against the people passing laws about them. The worst degree of prejudice was the one written into law, which is the next section.` }
           ]
         }
       ],
       useThis: {
-        tool: `A neutral rule plus administrative discretion. <em>The mechanism is that writing an exclusion in terms nobody can call racial, a language test, a through-ticket requirement, a head tax, and then leaving an official free to decide when and how to apply it, produces exclusion by race while giving the state a truthful denial, and it is far harder to challenge in court than an explicit bar because the text itself discriminates against nobody.</em>`,
-        limit: `These laws restricted rather than ended movement: exempt categories, merchants, students, returning residents, kept channels open, and communities used courts, false papers and family reunification to keep them open.`,
-        comparison: `Against the <em>indenture recruitment</em> of Topic 6.6: the same states that had organized the importation of Asian labor a generation earlier now legislated to keep it out, and often the same industries lobbied on both sides at different dates. That reversal shows immigration law tracking labor demand rather than any settled principle about who belonged.`
+        tool: `Prejudice is measured by what it could do. <em>Because a group that could vote could fight back at the ballot box, while a law could shut a people out of citizenship for generations, the degrees of prejudice ran from words, to violence, to statutes, and the Chinese, who met all three, could not become citizens to vote against them.</em>`,
+        limit: `Prejudice was not the whole welcome: employers recruited migrants because they wanted their labor, many migrants built lasting lives, and the same city could hold a mob and a thriving enclave.`,
+        comparison: `Against <em>the Irish and the Chinese</em> in one country: both met mobs, and both were blamed for low wages, but the Irish could naturalize and the Chinese could not. That one difference turns a comparison of two groups into an explanation of why prejudice against one lasted longer in law.`
       },
       terms: [
-        ['Chinese Exclusion Act', 'The 1882 US law suspending Chinese labor immigration and barring naturalization, the first exclusion by national origin.'],
-        ['Head tax', 'The escalating Canadian entry charge on Chinese migrants from 1885, exclusion by price rather than by prohibition.'],
-        ['Continuous journey', 'The 1908 Canadian rule requiring a direct through passage, on a route that did not exist from India.'],
-        ['Komagata Maru', 'The 1914 chartered ship that met the rule, was held offshore at Vancouver and turned away with its Indian passengers.'],
-        ['Dictation test', 'The Natal device of 1897, adopted by Australia in 1901, excluding by a language requirement an official chose at will.']
+        ['Prejudice', 'A judgment about a whole people made before knowing any one of them.'],
+        ['Nativism', 'Hostility toward immigrants by people who see themselves as the native-born owners of a country.'],
+        ['"The Chinese must go!"', 'The slogan of Denis Kearney\'s Workingmen\'s Party in San Francisco from 1877.'],
+        ['Rock Springs', 'The Wyoming mining town where white miners killed at least 28 Chinese miners in 1885.'],
+        ['Naturalization', 'Becoming a citizen of a country you were not born in, open to Europeans and closed to the Chinese.']
       ]
     },
 
     // ── 04 ────────────────────────────────────────────────────────────────────
     {
-      id: 'plural',
+      id: 'walls',
       num: '04',
       accent: 'oxide',
-      name: 'Societies Built Out of Labor Recruitment',
-      navLabel: 'The long run',
-      dates: '1834 to the present &nbsp;·&nbsp; Fiji, Trinidad, Guyana, Mauritius, Malaya, East Africa',
-      thesis: `In a set of territories the migration of this period did not add a minority to an existing society, it composed the society. Where planters recruited a population comparable in size to the one already there, the result was a plural society whose politics were organized around origin from the beginning, because the colonial state had organized its administration that way first.`,
+      name: 'Walls of Law',
+      navLabel: 'Walls of law',
+      dates: '1855 to 1901 &nbsp;·&nbsp; Victoria, the United States, Canada, Natal, Australia',
+      thesis: `States began to decide who could cross their borders, and many of the best-known walls were built against Asian migrants, one law at a time: a tax, a ban, a test. The College Board's second example, the White Australia policy, rested on a test written so that the people it was aimed at would fail.`,
       parts: [
         {
-          heading: 'Where recruitment became demography',
+          heading: 'Brick by brick',
           blocks: [
-            { p: `In <b>Fiji</b>, indentured Indians arrived from <span class="num">1879</span> onward to work sugar estates, under a colonial policy that also protected Fijian communal land from sale, so the two populations grew up beside each other with different relationships to land, and by the middle of the twentieth century they were of comparable size. In <b>Trinidad</b> and <b>British Guiana</b>, indentured Indians were brought in after emancipation to work estates that formerly enslaved people were leaving, which is a labor policy with a social consequence built into it: two large communities placed in direct competition, by design, on the same land. In <b>Mauritius</b>, where indenture began earliest and ran longest, people of Indian descent became the majority of the population.` },
-            { p: `In <b>Malaya</b>, Chinese migration to the tin fields and Indian recruitment to the rubber plantations of Topic 6.4 produced a territory of three large communities, each concentrated by colonial policy in a different sector and a different place. In <b>Burma</b>, Indian migration supplied labor, clerks and the Chettiar moneylending firms that came to hold a great deal of Burmese agricultural land after the rice-market collapse of the interwar years. In <b>East Africa</b>, Indian workers recruited for the Uganda Railway from the <span class="num">1890</span>s, joined by merchants, formed a commercial community occupying a middle position between a British administration and an African population.` },
-            { p: `The mechanism is that a colonial state does not simply admit migrants, it <b>allocates</b> them: this community to this crop, that one to that sector, this land alienable and that land not, these people counted in this census category with these rights. When independence arrived, in Unit 8, the categories the administration had used were already the categories in which politics was conducted, and electorates frequently formed along them because the economic positions attached to them were real.` }
+            { p: `<b>1855, Victoria (Australia):</b> a tax of ten pounds on every Chinese arrival, and a limit on how many Chinese passengers a ship could carry. <b>1875, the United States:</b> the <b>Page Act</b> barred women brought in for prostitution and had American consuls in Asia check women before they sailed, and officials screened Chinese women so hard, before they sailed and again when they landed, that few Chinese women came after 1875.` },
+            { p: `<b>1882, the United States:</b> the <span class="kt">Chinese Exclusion Act</span> stopped Chinese laborers from entering for ten years and said no court could make a Chinese immigrant a citizen. It did not stop every Chinese person: Chinese people who were not laborers, such as merchants, could still come with papers proving it. Congress renewed it in <span class="num">1892</span>, made it permanent in <span class="num">1902</span>, and did not repeal it until <span class="num">1943</span>.` },
+            { p: `<b>1885, Canada:</b> a head tax of fifty dollars on most Chinese immigrants (merchants, students and a few others were exempt), raised later. Canada chose a price instead of a ban; the price did the work of a ban for many families.` }
           ]
         },
         {
-          heading: 'Writing about the long run without overclaiming',
+          heading: 'A test written to be failed',
           blocks: [
-            { p: `The temptation in this section is to draw a straight line from a nineteenth-century recruiter to a twentieth-century conflict, and it should be resisted, because it flattens a century of decisions made by people who had choices. The Fijian coups of the late twentieth century, the ethnic structure of Guyanese and Trinidadian party politics, the expulsion of Asians from Uganda in <span class="num">1972</span> and comparable expulsions from Burma each have their own immediate causes in the politics of their own decade.` },
-            { p: `What the nineteenth century supplies is the structure those later politics operated in, and that is a strong enough claim to be worth making carefully. Migration under indenture created populations of comparable size with unequal and different relationships to land, capital and the state; colonial administration institutionalized origin as an administrative category and frequently as an electoral one; and independence handed over a state built on those categories. Say that, name a specific later instance as an illustration rather than as an inevitability, and the argument is both accurate and strong.` },
-            { p: `The reverse observation deserves equal space, because it is just as much an effect of migration. These societies produced forms that exist nowhere else and could not have existed without the collision: calypso and the steelpan, chutney music built out of Bhojpuri song and Caribbean rhythm, Hosay observed across three communities, and vernaculars like Fiji Hindi that had no speakers before an estate assembled them. Trinidad alone is the answer to any suggestion that plural societies are simply an accumulation of grievances.` },
-            { note: {
-              kind: 'howknow',
-              label: 'How we know: the census is evidence about the state as well as the population',
-              html: `Almost everything quantitative in this section comes from colonial censuses, and they have to be read twice: once for what they counted and once for what the counting did. An administration that records people by race, caste, religion and origin is not passively describing a society, it is building categories that then acquire consequences, since jobs, land rights, electoral rolls and school places get attached to them, and people learn to claim the category that carries the benefit. Categories were also unstable, and boundaries were redrawn between censuses in ways that make apparent population shifts partly artifacts of definition. So use census figures for orders of magnitude and treat the category scheme itself as a primary source about colonial governance, which is often the more interesting evidence.`
-            } }
+            { p: `Inside the British Empire, a law that openly barred Indians caused trouble, because Indians were British subjects too, and the government in London did not want to say in so many words that some subjects were unwelcome. In <span class="num">1897</span> the colony of <b>Natal</b> found a way around it. Its new law kept out anyone who could not write out an application in a European language. The law never named Indians; officials knew whom it would stop. The same Natal that had brought in Indian indentured workers since <span class="num">1860</span> now wrote a law to keep out Indians who came on their own.` },
+            { p: `Other colonies copied the idea, and in <span class="num">1901</span> the new nation of Australia built it into the <b>Immigration Restriction Act</b>: an officer could make any arrival write out a passage of fifty words, read aloud, in any European language the officer chose. This <span class="kt">dictation test</span> was the legal core of the <span class="kt">White Australia policy</span>. Between <span class="num">1902</span> and <span class="num">1909</span>, only fifty-two of the 1,359 people who were given the test passed it. The officer could choose a language the person did not know, so the test did not measure a person; it gave the officer a reason to say no.` },
+            { p: `That is the pattern to remember: a rule that sounds the same for everyone, applied by an official who decides whom to apply it to, can shut out a whole people without ever naming them.` }
+          ]
+        },
+        {
+          heading: 'How the two ends were tied together',
+          blocks: [
+            { p: `Now put the two halves of this chapter side by side. The laws that kept Chinese wives out of the United States kept them in Taishan, running households for decades, and kept Chinatown mostly men, who leaned even harder on the district associations. Then the circle closed. In <span class="num">1892</span>, the year Congress renewed exclusion, a House committee wrote that the Chinese "as a rule, have no families here", and used it as a reason to keep them out. A law split families; the split families became the argument for the next law.` },
+            { p: `That is the connection the course's skill 5.B asks you to make: one development, exclusion, relates to another, the new roles of women at home, because it kept the wives in Taishan longer, so roles meant to last a few years lasted for decades, and the community of men it left in Chinatown was then used as an argument for more exclusion.` }
           ]
         }
       ],
       useThis: {
-        tool: `Administrative categories become political ones. <em>The mechanism is that a colonial state allocating communities to sectors, to land regimes and to census classifications makes origin the axis along which jobs, property rights and representation are distributed, so when independence transfers that state intact, the categories it was administering are already the categories in which electorates and parties form.</em>`,
-        limit: `Later conflicts had their own immediate causes and were not determined in the nineteenth century; the honest claim is about the structure within which twentieth-century politics was conducted, not about inevitability.`,
-        comparison: `Against the <em>casta system</em> of Topic 4.7: an earlier empire that likewise wrote population categories into law and then discovered they had become the lines of political conflict. Two centuries apart, one mechanism, which is why "the state created the categories it later claimed to be managing" is a sentence worth having ready.`
+        tool: `A neutral-sounding rule plus an official's choice. <em>Because an openly racial ban caused trouble inside an empire of many peoples, Natal and then Australia wrote tests in a European language that never named anyone and let the officer choose the language, so the law shut out Asian migrants while its words said nothing about race.</em>`,
+        limit: `The walls restricted movement; they did not end it. Merchants, students and travelers could still enter the United States, Chinese residents fought the laws in court, and Natal kept bringing in indentured workers while it shut out Indians who came on their own.`,
+        comparison: `Against <em>Topic 6.6</em>: Natal recruited Indian indentured workers from <span class="num">1860</span> to work its sugar fields, then in <span class="num">1897</span> wrote a law to keep out Indians who came on their own. The same colony that went looking for Indian labor did not want Indian neighbors.`
       },
       terms: [
-        ['Plural society', 'A society composed of communities of comparable size with different relationships to land, capital and the state.'],
-        ['Indo-Fijian', 'The population descended from indentured workers brought from 1879, grown to comparable size beside Fijian communities.'],
-        ['Chettiar', 'The South Indian moneylending firms whose Burmese lending left them holding much agricultural land after the interwar collapse.'],
-        ['Middleman minority', 'A community occupying a commercial position between a colonial administration and a majority population.'],
-        ['Census category', 'The administrative classification of people by origin, which distributed rights and later structured electoral politics.']
+        ['Page Act', 'The 1875 US law used to keep out most Chinese women, years before the Exclusion Act.'],
+        ['Chinese Exclusion Act', 'The 1882 US law that stopped Chinese laborers from entering and barred Chinese immigrants from citizenship.'],
+        ['Head tax', 'A fee charged for each immigrant, such as Canada\'s on Chinese arrivals from 1885.'],
+        ['Dictation test', 'The test in the 1901 Australian law: fifty words in any European language the officer chose.'],
+        ['White Australia policy', 'The set of laws and practices, built on the dictation test, meant to keep Australia white.']
       ]
     }
   ],
 
   closing: {
     heading: 'Building an Answer That Scores',
-    navLabel: 'Building a comparison',
-    intro: `Each card is a full argument: the claim, the specific evidence, and the reason. The third card is the one to learn if you learn only one, because it explains exclusion in three countries with a single mechanism.`,
+    navLabel: 'Building an argument',
+    intro: `Each card is a full argument: the claim, the specific evidence, and the reason that connects them. The four go beyond what the checkpoints ask: what an exception proves about a pattern, a culture that changed when it was carried, a law that was copied, and a second connection between developments, so you can see the moves and then make your own.`,
     pairs: [
       {
-        category: 'Mechanism',
-        title: 'A male-selective migration changed the village more than the law did',
-        body: `Employers wanted workers rather than families, recruiters were paid per worker, and receiving states sometimes barred women outright, as the United States effectively did for Chinese women from 1875, so emigrant districts of Guangdong, Fujian, the Punjab and southern Italy lost a large share of their working-age men. Formal property and authority stayed in absent men&rsquo;s names, and every decision that could not wait for a letter by sea, planting, renting, borrowing, litigating, arranging marriages, fell to the women present. Remittances, carried in the Chinese case as qiaopi letters combining message and money along courier chains to specific villages, became a district&rsquo;s principal income, bought land and paid for the schools, halls and towers still standing in Kaiping. Write it as a transfer of effective authority under conditions nobody chose, not as an improvement in status.`
-      },
-      {
-        category: 'Structure',
-        title: 'The enclave measures the law, not the migrants&rsquo; preferences',
-        body: `A migrant refused a bank loan, barred from a union, ineligible for naturalization and unlikely to get justice in court still needs capital, work, arbitration and burial. So communities built rotating credit associations enforced by reputation, huiguan native-place associations that housed arrivals, found work, mediated disputes and shipped the dead home, mutual-aid insurance, temples, language schools and newspapers. The San Francisco associations that ran burial societies also hired American lawyers and litigated exclusion cases. That is why the enclave is densest exactly where the law is harshest, and why reading it as a refusal to integrate reverses the causation.`
+        category: 'Comparison',
+        title: 'The Irish exception shows the pattern was a tendency',
+        body: `Most migrants were men, because employers wanted workers rather than families and many families sent a husband or a son abroad for a few years: in <span class="num">1890</span> there were more than twenty-five Chinese men in the United States for every Chinese woman. Irish emigration did not fit. Irish women left in about the same numbers as Irish men, many of them single and traveling alone, and found work as servants in American cities. So the College Board's word "tended" matters: male migration was a pattern, not a rule, and where women had work to go to abroad, as Irish servants did, they went too.`
       },
       {
         category: 'Causation',
-        title: 'The dictation test excluded by race with no racial word in it',
-        body: `The United States could say it outright: the Page Act of 1875 barred Chinese women and the Chinese Exclusion Act of 1882 suspended Chinese labor immigration and barred naturalization, the first US exclusion by national origin, and mob violence such as Rock Springs in 1885 ran alongside it. Inside the British Empire an open bar on Indians was diplomatically impossible, since they were British subjects, so Natal in 1897 required an application written in a European language, a rule with no racial word that a Gujarati merchant would fail and a European would not. Australia made it the core of the 1901 Immigration Restriction Act, testing arrivals in whatever language an officer chose. Canada priced entry with an escalating head tax from 1885 and then required a continuous journey from 1908 on a route no company sailed from India, which the Komagata Maru met in 1914 and was turned away anyway. Neutral rule plus unreviewable discretion equals discrimination with a truthful denial.`
+        title: 'A culture carried to a new place did not stay the same',
+        body: `Indian workers carried the Muharram procession, which mourns Husayn, the grandson of the Prophet Muhammad, from India to Trinidad, where it was called Hosay. In Trinidad it became a yearly festival that Indians of different faiths, and some Afro-Trinidadians, took part in, so a Shia mourning procession became something a wider community shared. Colonial officials worried about crowds that mixed people this way, and in <span class="num">1884</span> the government banned the processions from entering San Fernando; when they came on, police fired, and at least nine people were killed (one historian counts <span class="num">22</span>). An enclave transplants its culture, and the transplant can grow differently in new ground.`
       },
       {
-        category: 'Qualification',
-        title: 'Recruitment composed societies, and it did not determine their futures',
-        body: `Indentured Indians arrived in Fiji from 1879 to work sugar under a policy that also protected Fijian communal land, so two populations of eventually comparable size grew up with different relationships to land; in Trinidad and British Guiana they were recruited precisely because emancipated people were leaving the estates, placing two large communities in designed competition; in Mauritius they became the majority; in Malaya Chinese tin labor and Indian plantation labor produced three communities allocated by sector and place. Colonial administration then wrote origin into census categories to which jobs, land rights and electoral rolls attached, and independence handed that state over intact. Claim the structure, illustrate it with a later instance, and stop short of inevitability, because a century of people with choices sits in between, and because the same collisions produced some of the most inventive culture in the modern world.`
+        category: 'Comparison',
+        title: 'A wall of law built in one place was copied in another',
+        body: `In <span class="num">1897</span> Natal passed a law that kept out anyone who could not write an application in a European language. The law never named Indians, but officials knew whom it would stop. Western Australia copied the idea the same year, and in <span class="num">1901</span> the new nation of Australia built it into a dictation test: between <span class="num">1902</span> and <span class="num">1909</span> only <span class="num">52</span> of the <span class="num">1,359</span> people who took it passed. Because a language test let a government keep people out without naming them, lawmakers in other British colonies borrowed it, so a wall built in one place was rebuilt in another.`
+      },
+      {
+        category: 'Connection (5.B)',
+        title: 'Natal brought in Indian workers, then wrote a law against Indians',
+        body: `From <span class="num">1860</span> Natal brought in Indian indentured workers for its sugar plantations, and more than <span class="num">150,000</span> had come by <span class="num">1911</span>. Many stayed when their contracts ended, and other Indians came on their own as traders, so Natal gained a growing Indian community. In <span class="num">1897</span> Natal passed its language test, which kept out Indians who came on their own, while Natal kept bringing in indentured workers. The demand for workers built the community, and the receiving society then wrote a law to stop it from growing except on the terms it chose.`
       }
     ]
   }

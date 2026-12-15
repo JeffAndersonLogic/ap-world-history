@@ -75,6 +75,7 @@ const TOOLS = [
   { kind: 'lesson', unit: '6', key: '6.4', title: 'Global Economic Development', href: 'topic-6-4-os.html', undated: true },
   { kind: 'lesson', unit: '6', key: '6.5', title: 'Economic Imperialism', href: 'topic-6-5-os.html', undated: true },
   { kind: 'lesson', unit: '6', key: '6.6', title: 'Causes of Migration', href: 'topic-6-6-os.html', undated: true },
+  { kind: 'lesson', unit: '6', key: '6.7', title: 'Effects of Migration', href: 'topic-6-7-os.html', undated: true },
   // The AP Exam Guide's teacher decks, one per question type, read off the
   // guide's own page list so a new page reaches the command center by itself.
   ...require('./build-ap-guide.js').PAGES.map(page => ({
