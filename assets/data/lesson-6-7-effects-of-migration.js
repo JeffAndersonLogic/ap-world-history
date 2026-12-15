@@ -51,7 +51,7 @@ window.BEHISTORICAL_LESSON = {
 
   successCriteria: [
     {
-      criteria: "I can explain who left (mostly young men, with the Irish as the exception) and one new role women took on at home, in Sicily or Taishan, and one thing that did not change for them.",
+      criteria: "I can explain who left (mostly young men, with the Irish as one exception) and one new role women took on at home, in Sicily or Taishan, and one thing that did not change for them.",
       kc: "The home end"
     },
     {
@@ -148,7 +148,7 @@ window.BEHISTORICAL_LESSON = {
       {
         title: "Who Left: Mostly Young Men",
         bullets: [
-          "**Mostly men:** in 1890 there were more than 25 Chinese men in the United States for every Chinese woman. Indian indentured workers were mostly men too: from 1868 recruiters were required to send 40 women for every 100 men, and ships often carried fewer.",
+          "**Mostly men:** in 1890 there were more than 25 Chinese men in the United States for every Chinese woman. Indian indentured workers were mostly men too: from 1868 recruiters were required to send 40 women for every 100 men, a rule that shows how few women had been going.",
           "**Sicily:** more than a million Sicilians left their island between 1880 and 1914, most of them men, and many planned to come home.",
           "**\"Tended to be\":** the College Board says migrants **tended** to be male. Irish women left in about the same numbers as Irish men, and many went alone to work as servants. A pattern with an exception is still a pattern."
         ],
@@ -158,9 +158,9 @@ window.BEHISTORICAL_LESSON = {
         title: "Who Stayed, and What They Took On",
         bullets: [
           "**Home society:** the place a migrant left, and the family still living there. When the men left, someone still had to run the farm, pay the rent and raise the children.",
-          "**Sicily:** in the town of Sutera, a historian found, wives of men in America managed the **remittances** (money sent home), bought land and built houses, dealt with officials and made decisions men had made.",
+          "**Sicily:** in the town of Sutera, a historian found, wives of men in America managed the **remittances** (money sent home), bought or built houses, dealt with officials and made on their own the big decisions husbands and wives had once made together.",
           "**Taishan:** in this county of southern China, \"Gold Mountain wives\" ran households, often for decades, while their husbands worked in California and came home only for visits.",
-          "**New roles, old families:** most of these women still lived in their husbands' families, and the money still came from the men abroad."
+          "**New roles, with limits:** the money still came from the men abroad, and in Taishan most wives still lived in their husbands' families."
         ],
         image: { title: "", url: "", sourceUrl: "", caption: "BeHistorical topic artwork, not a historical picture." }
       },
@@ -193,7 +193,7 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "**Muharram:** a procession of mourning for Husayn, the grandson of the Prophet Muhammad. Indian workers carried it to Trinidad, where it was called **Hosay**, with drums and tall decorated models of Husayn's tomb.",
           "**Shared:** Hindu Indians, and some Trinidadians of African descent, joined in. A festival from India became Trinidad's.",
-          "**1884:** the colonial government banned the processions from entering the town of San Fernando. When they came on, police fired, and at least 22 people were killed."
+          "**1884:** the colonial government banned the processions from entering the town of San Fernando. When they came on, police fired: at least nine people were killed (one historian counts 22) and about a hundred were wounded."
         ],
         image: { title: "", url: "", sourceUrl: "", caption: "BeHistorical topic artwork, not a historical picture." }
       },
@@ -212,7 +212,7 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "**1855, Victoria (Australia):** a £10 tax on every Chinese arrival, and a limit on Chinese passengers per ship. **1875, the United States:** the Page Act, used to turn away most Chinese women.",
           "**1882, the Chinese Exclusion Act:** stopped Chinese laborers from coming for ten years and barred Chinese immigrants from citizenship. Renewed in 1892, made permanent in 1902, repealed in 1943.",
-          "**1885, Canada:** a $50 **head tax** on every Chinese immigrant, raised later. **1897, Natal:** a test in a European language that kept out Indians without naming them.",
+          "**1885, Canada:** a $50 **head tax** on most Chinese immigrants, raised later. **1897, Natal:** a test in a European language that kept out Indians without naming them.",
           "**1901, Australia, just after this period:** a **dictation test** of 50 words in any European language the officer chose. From 1902 to 1909 only 52 of 1,359 people given it passed. The White Australia policy was built on it."
         ],
         image: { title: "", url: "", sourceUrl: "", caption: "BeHistorical topic artwork, not a historical picture." }
@@ -238,8 +238,8 @@ window.BEHISTORICAL_LESSON = {
 
   beSurreal: {
     title: "BeSurreal: The Letter From Gold Mountain",
-    desc: "A village in Taishan, southern China, 1888. A letter arrives from California, with money folded inside, and you have to decide what to do with it.",
-    intro: "This is a made-up scene, built from things that really happened. It is 1888, in a village in Taishan county, in southern China. Your husband left for California ten years ago, before the law of 1882 shut out new laborers, and he has been home once since then, with a paper that let him come back. You live with his parents and your two children. Today a letter arrives from him, with money folded inside. He writes that work is harder to find now, that he cannot send for you because American law will not let you in, and that he will come home for a visit when he has saved enough. Your father-in-law is old. The rice harvest was poor. A neighbor wants to sell a field. The money in your hand is more than the field costs.",
+    desc: "A village in Taishan, southern China, 1887. A letter arrives from California, with money folded inside, and you have to decide what to do with it.",
+    intro: "This is a made-up scene, built from things that really happened. It is 1887, in a village in Taishan county, in southern China. Your husband left for California ten years ago, before the law of 1882 shut out new laborers, and he has been home once since then, with a paper that let him come back. You live with his parents and your two children. Today a letter arrives from him, with money folded inside. He writes that work is harder to find now, that he cannot send for you because American law will not let you in, and that he will come home for a visit when he has saved enough. Your father-in-law is old. The rice harvest was poor. A neighbor wants to sell a field. The money in your hand is more than the field costs.",
     detail: "Many families in Taishan lived on money sent from California. A wife whose husband was abroad was called a \"Gold Mountain wife\", and many ran their households for years or decades.",
     prompt: "What do you do with the money: buy the field, save it, or spend it on the family? Who do you have to ask first, and who decides? Then explain one way your life has changed because your husband left, and one way it has not."
   },
@@ -274,11 +274,11 @@ window.BEHISTORICAL_LESSON = {
         "I can explain how receiving societies met immigrants with various degrees of ethnic and racial prejudice, and how states tried to control who crossed their borders, using the Chinese Exclusion Act or the White Australia policy."
       ],
       successCriteria: [
-        "I can explain who left (mostly young men, with the Irish as the exception) and one new role women took on at home, in Sicily or Taishan, and one thing that did not change for them.",
+        "I can explain who left (mostly young men, with the Irish as one exception) and one new role women took on at home, in Sicily or Taishan, and one thing that did not change for them.",
         "I can explain one need an ethnic enclave met for newcomers and one part of their culture it carried into the new place.",
         "I can explain one degree of prejudice with a fact (a riot, a killing or a law), and one law that regulated who could come in, with what it did."
       ],
-      prompt: "Answer in three steps. (1) The home end: say who most migrants were, and name the group that was the exception. Then explain one new role women took on in Sicily or Taishan, and one thing that did not change for them. (2) The enclave: choose ONE ethnic enclave (San Francisco's Chinatown, Chinese Singapore, Indian Trinidad or Natal, an Irish parish, or an Italian mutual aid society). Explain one need it met for newcomers and one part of their culture it carried into the new place. (3) How they were met: explain one degree of prejudice with a fact (a riot, a killing or a law). Then explain one law that controlled who could come in (the Chinese Exclusion Act, Canada's head tax, Natal's language test or Australia's dictation test) and what it did.",
+      prompt: "Answer in three steps. (1) The home end: say who most migrants were, and name one group that was an exception, such as the Irish. Then explain one new role women took on in Sicily or Taishan, and one thing that did not change for them. (2) The enclave: choose ONE ethnic enclave (San Francisco's Chinatown, Chinese Singapore, Indian Trinidad or Natal, an Irish parish, or an Italian mutual aid society). Explain one need it met for newcomers and one part of their culture it carried into the new place. (3) How they were met: explain one degree of prejudice with a fact (a riot, a killing or a law). Then explain one law that controlled who could come in (the Chinese Exclusion Act, Canada's head tax, Natal's language test or Australia's dictation test) and what it did.",
       responseType: "Checkpoint 1",
       skill: "Causation",
       terms: ["men", "male", "young men", "women", "wives", "wife", "Irish", "exception", "servants", "Sicily", "Sicilian", "Sutera", "Taishan", "Gold Mountain", "remittance", "remittances", "money", "land", "houses", "officials", "household", "decisions", "family", "husband", "mother-in-law", "home society", "enclave", "ethnic enclave", "Chinatown", "San Francisco", "Six Companies", "associations", "district", "temple", "temples", "newspapers", "Singapore", "clan", "Trinidad", "Natal", "Hosay", "Muharram", "festival", "parish", "parishes", "Catholic", "church", "mutual aid", "Buenos Aires", "Italian", "Italians", "language", "religion", "culture", "prejudice", "riot", "Philadelphia", "1844", "Rock Springs", "1885", "New Orleans", "1891", "1884", "San Fernando", "Kearney", "killed", "citizen", "citizenship", "naturalization", "Chinese Exclusion Act", "1882", "laborers", "ten years", "Page Act", "head tax", "Canada", "$50", "language test", "dictation test", "Australia", "White Australia", "1901", "Victoria", "law", "laws"],
@@ -316,7 +316,7 @@ window.BEHISTORICAL_LESSON = {
     text: "An Act to Execute Certain Treaty Stipulations Relating to Chinese. Whereas, in the opinion of the Government of the United States the coming of Chinese laborers to this country endangers the good order of certain localities within the territory thereof: Therefore, Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That from and after the expiration of ninety days next after the passage of this act, and until the expiration of ten years next after the passage of this act, the coming of Chinese laborers to the United States be, and the same is hereby, suspended; and during such suspension it shall not be lawful for any Chinese laborer to come, or having so come after the expiration of said ninety days, to remain within the United States. SEC. 2. That the master of any vessel who shall knowingly bring within the United States on such vessel, and land or permit to be landed, any Chinese laborer, from any foreign port or place, shall be deemed guilty of a misdemeanor, and on conviction thereof shall be punished by a fine of not more than $500 for each and every such Chinese laborer so brought, and may be also imprisoned for a term not exceeding one year. ... SEC. 14. That hereafter no State court or court of the United States shall admit Chinese to citizenship; and all laws in conflict with this act are hereby repealed. SEC. 15. That the words \"Chinese laborers,\" wherever used in this act, shall be construed to mean both skilled and unskilled laborers and Chinese employed in mining. (An Act to Execute Certain Treaty Stipulations Relating to Chinese, approved 6 May 1882; text from the Avalon Project, Yale Law School, checked against the National Archives' copy of the act's first page)",
     questions: [
       "What reason does the act give for stopping Chinese laborers from coming? Who does the act say is in danger, and from what?",
-      "What did section 1 stop, and for how long? What did section 14 take away from Chinese immigrants who were already in the United States?",
+      "What did section 1 stop, and for how long? What did section 14 say about Chinese immigrants becoming citizens?",
       "The act never mentions women or wives. Using the First & 10, explain how a law about laborers could still keep Chinese families apart for years."
     ]
   },

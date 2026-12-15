@@ -113,7 +113,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "label": "Who left",
             "priority": "Mostly men, on indenture contracts",
             "responseLabel": "The evidence",
-            "response": "A rule of **40 women for every 100 men**, and ships often carried fewer"
+            "response": "A rule of **40 women for every 100 men**: few had been going"
           },
           {
             "name": "Sicilians",
@@ -131,7 +131,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "title": "When the husband went to America, who did his jobs?",
       "kc": "KC-5.4.III.A",
       "template": {
-        "place": "Sutera, Sicily, about 1900",
+        "place": "Sutera, Sicily, 1880 to 1920",
         "before": {
           "label": "Before he left",
           "who": "The husband"
@@ -143,28 +143,23 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "jobsLabel": "The job",
         "jobs": [
           {
-            "job": "The money",
-            "before": "He earned it and decided how to spend it",
-            "after": "She managed the **remittances** he sent home"
+            "job": "Big purchases",
+            "before": "Husband and wife decided together",
+            "after": "She decided **alone**, with the **remittances**"
           },
           {
-            "job": "Land and house",
-            "before": "He bought, rented and bargained",
-            "after": "She **bought land** and built houses"
+            "job": "Houses",
+            "before": "Land, not houses, showed a man's wealth",
+            "after": "A house **she bought or built** showed her standing"
           },
           {
             "job": "Officials",
             "before": "He dealt with the town and the landlord",
             "after": "She went to the **town officials** herself"
-          },
-          {
-            "job": "Decisions",
-            "before": "He made them",
-            "after": "She made many of them, often for years"
           }
         ],
         "keptLabel": "What did not change",
-        "kept": "She still lived inside **his family**, and the money still came from **him**."
+        "kept": "The money still came from **him**, and the family depended on whether he kept sending it."
       }
     },
     {
@@ -211,8 +206,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "left": {
           "tag": "Italy",
           "name": "Sutera, Sicily",
-          "when": "about 1900",
-          "text": "Wives managed the money, land and decisions while men were in America."
+          "when": "1880 to 1920",
+          "text": "Wives ran the money and the house, and faced officials, while men were away."
         },
         "right": {
           "tag": "China",
@@ -220,8 +215,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "when": "1880s on",
           "text": "\"Gold Mountain wives\" raised the children and ran households, often for decades."
         },
-        "claimLabel": "New roles, old families",
-        "claim": "Women took on work men had held, but **inside the husband's family**, on money sent from abroad."
+        "claimLabel": "New roles, with limits",
+        "claim": "Women took on work men had held, on money sent from **abroad**; in Taishan, inside the **husband's family**."
       }
     },
     {
@@ -356,7 +351,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "label": "30 Oct. 1884",
             "key": true,
-            "text": "Processions are banned from San Fernando; police fire, and at least **22** are killed."
+            "text": "Processions are banned from San Fernando; police fire, and at least **9** are killed (one count: 22)."
           }
         ],
         "visual": {

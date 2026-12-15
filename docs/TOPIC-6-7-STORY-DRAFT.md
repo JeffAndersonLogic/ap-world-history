@@ -137,7 +137,7 @@ questions: **Who left? Who stayed? What did the newcomers build? How were they m
 **I. Who left: mostly young men.** Most of the people who crossed oceans for work were young men, and
 many planned to come home. In 1890 there were more than 25 Chinese men in the United States for every
 Chinese woman. Indian indentured workers were mostly men too: the colonial government ordered recruiters
-to send 40 women for every 100 men, and the ships still carried fewer women than that. More than a
+to send 40 women for every 100 men, a rule that shows how few women had been going. More than a
 million Sicilians left their island between 1880 and 1914, most of them men. The CED says migrants
 **tended** to be male, and it means *tended*: Irish women left in about the same numbers as Irish men,
 and many went alone, to work as servants in American cities. A pattern with an exception is still a
@@ -147,16 +147,18 @@ pattern.
 farm, pay the rent, deal with the landlord and raise the children. In many villages that someone was a
 woman.
 - **Sicily:** a historian who studied one Sicilian town, Sutera, found that the wives of men in America
-  managed the money their husbands sent home, bought land and houses, dealt with officials, and made
+  managed the money their husbands sent home, bought or built houses, dealt with officials, and made
   decisions men had made before. Some husbands came back; some sent less money over time; some never
   returned.
 - **Taishan, in southern China:** in the villages that sent men to California, many families lived on
   money from abroad. A man might come home for a visit every few years and leave again; his wife, a
-  "Gold Mountain wife", raised the children and ran the household, often for decades, because American
-  law kept her from joining him.
-- **What changed and what did not:** women took on new roles, but most still lived inside their
-  husbands' families, and the money still came from the men abroad. The roles were new; the family
-  that held them was old.
+  "Gold Mountain wife", raised the children and ran the household, often for decades. Many families chose
+  to keep wives in the village, and after 1875 American law also kept most of them from joining their
+  husbands.
+- **What changed and what did not:** women took on new roles, but the money still came from the men
+  abroad, and in Taishan most wives still lived inside their husbands' families. The roles were new;
+  what the family lived on was not. (Narrowed in review pass 1: Sicilian households were not
+  generally the husband's extended family.)
 
 **III. A home away from home: why migrants built enclaves.** A migrant who arrived in a strange city
 needed a bed, a job, someone who spoke his language, food he knew, a place to worship and someone to
@@ -180,7 +182,7 @@ not want the migrants. The CED says prejudice came in **various degrees**, and t
 - **Irish Catholics in Philadelphia, 1844:** anti-Catholic mobs burned two Catholic churches, St.
   Michael's and St. Augustine's, and people were killed in the street fighting.
 - **Indians in Trinidad, 1884:** the colonial government banned the Hosay processions from entering San
-  Fernando; when the processions came on, police fired, and at least 22 people were killed.
+  Fernando; when the processions came on, police fired, and at least nine people were killed (one historian counts 22).
 - **Chinese in the American West:** in San Francisco a party led by Denis Kearney, himself an immigrant
   from Ireland, made "The Chinese must go!" its slogan. In 1885 white miners at Rock Springs, Wyoming,
   killed at least 28 Chinese miners. No one was convicted.
@@ -194,13 +196,13 @@ not want the migrants. The CED says prejudice came in **various degrees**, and t
 built against Asian migrants, brick by brick:
 - **1855, Victoria (Australia):** a £10 tax on every Chinese arrival, and a limit on how many a ship
   could carry.
-- **1875, the United States (the Page Act):** made it a crime to bring Asian women into the country for
-  prostitution, and officials used it to turn away most Chinese women who tried to come.
+- **1875, the United States (the Page Act):** barred women brought in for prostitution and had American consuls in Asia check women
+  before they sailed; officials used it to turn away most Chinese women who tried to come.
 - **1882, the United States (the Chinese Exclusion Act):** stopped Chinese laborers from entering for
   ten years (merchants, teachers, students and travelers could still come, under the 1880 treaty the act
   carried out), and said no court could make a Chinese
   immigrant a citizen. It was renewed in 1892, made permanent in 1902 and not repealed until 1943.
-- **1885, Canada:** a $50 head tax on every Chinese immigrant, raised later.
+- **1885, Canada:** a $50 head tax on most Chinese immigrants (merchants, students and a few others were exempt), raised later.
 - **1897, Natal:** a test in a European language that let officials keep out Indians without naming
   them.
 - **1901, Australia (just past the period):** the same idea as a **dictation test** of 50 words in any

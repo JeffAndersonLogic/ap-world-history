@@ -11019,7 +11019,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "06",
           "module": "Checkpoint 1",
           "label": "Module 06, Checkpoint 1",
-          "prompt": "Answer in three steps. (1) The home end: say who most migrants were, and name the group that was the exception. Then explain one new role women took on in Sicily or Taishan, and one thing that did not change for them. (2) The enclave: choose ONE ethnic enclave (San Francisco's Chinatown, Chinese Singapore, Indian Trinidad or Natal, an Irish parish, or an Italian mutual aid society). Explain one need it met for newcomers and one part of their culture it carried into the new place. (3) How they were met: explain one degree of prejudice with a fact (a riot, a killing or a law). Then explain one law that controlled who could come in (the Chinese Exclusion Act, Canada's head tax, Natal's language test or Australia's dictation test) and what it did.",
+          "prompt": "Answer in three steps. (1) The home end: say who most migrants were, and name one group that was an exception, such as the Irish. Then explain one new role women took on in Sicily or Taishan, and one thing that did not change for them. (2) The enclave: choose ONE ethnic enclave (San Francisco's Chinatown, Chinese Singapore, Indian Trinidad or Natal, an Irish parish, or an Italian mutual aid society). Explain one need it met for newcomers and one part of their culture it carried into the new place. (3) How they were met: explain one degree of prejudice with a fact (a riot, a killing or a law). Then explain one law that controlled who could come in (the Chinese Exclusion Act, Canada's head tax, Natal's language test or Australia's dictation test) and what it did.",
           "skill": "",
           "skills": [],
           "skillRaw": "",
@@ -11122,7 +11122,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
             "I can explain how receiving societies met immigrants with various degrees of ethnic and racial prejudice, and how states tried to control who crossed their borders, using the Chinese Exclusion Act or the White Australia policy."
           ],
           "successCriteria": [
-            "I can explain who left (mostly young men, with the Irish as the exception) and one new role women took on at home, in Sicily or Taishan, and one thing that did not change for them.",
+            "I can explain who left (mostly young men, with the Irish as one exception) and one new role women took on at home, in Sicily or Taishan, and one thing that did not change for them.",
             "I can explain one need an ethnic enclave met for newcomers and one part of their culture it carried into the new place.",
             "I can explain one degree of prejudice with a fact (a riot, a killing or a law), and one law that regulated who could come in, with what it did."
           ]
@@ -11285,7 +11285,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "08",
           "module": "Primary Source",
           "label": "Module 08, Primary Source",
-          "prompt": "What reason does the act give for stopping Chinese laborers from coming? Who does the act say is in danger, and from what? What did section 1 stop, and for how long? What did section 14 take away from Chinese immigrants who were already in the United States? The act never mentions women or wives. Using the First & 10, explain how a law about laborers could still keep Chinese families apart for years.",
+          "prompt": "What reason does the act give for stopping Chinese laborers from coming? Who does the act say is in danger, and from what? What did section 1 stop, and for how long? What did section 14 say about Chinese immigrants becoming citizens? The act never mentions women or wives. Using the First & 10, explain how a law about laborers could still keep Chinese families apart for years.",
           "skill": "",
           "skills": [],
           "skillRaw": "",

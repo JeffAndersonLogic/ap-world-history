@@ -70,7 +70,7 @@ window.BEHISTORICAL_TEACHING = {
   priorities: {
     must: [
       'Answer the objective at both ends: what changed in the home society and what changed in the receiving society.',
-      'Teach KC-5.4.III.A with its two easy-to-drop words: migrants "tended to be" male (the Irish were the exception), and the new roles were "in the home society."',
+      'Teach KC-5.4.III.A with its two easy-to-drop words: migrants "tended to be" male (the Irish were one exception), and the new roles were "in the home society."',
       'Teach KC-5.4.III.B as culture carried: every enclave met a need and carried a piece of home.',
       'Teach KC-5.4.III.C with both halves: "various degrees" of prejudice, and "states" regulating who crossed their borders.',
       'Land the spine with the both-ends slide: Women took over at home. Migrants built home away from home. Many hosts built walls.'
@@ -96,9 +96,9 @@ window.BEHISTORICAL_TEACHING = {
         'The exception: Irish women went in about equal numbers'
       ] },
       { label: 'II', title: 'Who stayed, and what they took on', kc: 'KC-5.4.III.A', points: [
-        'Sutera, Sicily: wives managed money, land, officials and decisions',
+        'Sutera, Sicily: wives managed money, houses and officials',
         'Taishan: Gold Mountain wives ran households, often for decades',
-        'New roles, old families'
+        'New roles, with limits'
       ] },
       { label: 'III', title: 'A home away from home', kc: 'KC-5.4.III.B', points: [
         'Why enclaves formed: a bed, a job, a loan, a language, a temple',
@@ -147,7 +147,7 @@ window.BEHISTORICAL_TEACHING = {
     watch: [
       { myth: '"All migrants were men."', fix: 'The CED says migrants "tended to be" male. Most Chinese, Indian and Sicilian migrants were men, but Irish women left in about the same numbers as Irish men, many to work as servants.' },
       { myth: '"Migration only changed the place migrants reached."', fix: 'It changed the place they left too: in Sicily and Taishan, wives took over money, land and households.' },
-      { myth: '"Migration freed women."', fix: 'Women took on new roles, but most still lived inside their husbands\' families, and the money still came from the men abroad. New roles, old families.' },
+      { myth: '"Migration freed women."', fix: 'Women took on new roles, but the money still came from the men abroad, and in Taishan most still lived inside their husbands\' families.' },
       { myth: '"Enclaves were just slums."', fix: 'Many were crowded and poor, but they were also how migrants carried their language, faith, food and associations into a new place.' },
       { myth: '"Prejudice was the same for every group."', fix: 'It came in degrees, from words to riots to killings to laws. And it was racial as well as religious: Europeans could become citizens; the Chinese could not.' },
       { myth: '"Immigration laws treated everyone the same."', fix: 'Many of the best-known walls named or aimed at Asian migrants: a tax on Chinese arrivals, a law against Chinese laborers, a test meant to keep out Indians.' }
@@ -163,7 +163,7 @@ window.BEHISTORICAL_TEACHING = {
     { id: 'wholeft', label: 'Who Left', range: '19-21', minutes: 2, teacher: 'Mostly young men, and the Irish exception.', students: 'Why "tended to be"?', slide: 6 },
     { id: 'jobs', label: 'Who Did His Jobs', range: '21-23', minutes: 2, teacher: 'The role swap in Sutera.', students: 'Which job changed most?', slide: 7 },
     { id: 'sicily', label: 'Sicily', range: '23-25', minutes: 2, teacher: 'A million Sicilians gone; the village still here.', students: 'Who runs the house now?', slide: 8 },
-    { id: 'taishan', label: 'Gold Mountain Wives', range: '25-27', minutes: 2, teacher: 'Sicily and Taishan: new roles, old families.', students: 'What changed, and what did not?', slide: 9 },
+    { id: 'taishan', label: 'Gold Mountain Wives', range: '25-27', minutes: 2, teacher: 'Sicily and Taishan: new roles, with limits.', students: 'What changed, and what did not?', slide: 9 },
     { id: 'needs', label: 'Main Street', range: '27-29', minutes: 2, teacher: 'Each storefront met a need and carried a piece of home.', students: 'Which need comes first?', slide: 10 },
     { id: 'chinatown', label: 'Chinatown', range: '29-31', minutes: 2, teacher: 'District associations and the Six Companies.', students: 'Why did the associations matter so much?', slide: 11 },
     { id: 'world', label: 'Enclaves Everywhere', range: '31-33', minutes: 2, teacher: 'Singapore, Trinidad and Natal, the Irish, the Italians.', students: 'What did each carry?', slide: 12 },
@@ -335,7 +335,7 @@ window.BEHISTORICAL_TEACHING = {
       template: {
         voices: [
           { name: 'Chinese', label: 'Who left', priority: 'Mostly young men, many planning to come home', responseLabel: 'The evidence', response: 'More than **25** Chinese men for every Chinese woman in the United States, 1890' },
-          { name: 'Indians', label: 'Who left', priority: 'Mostly men, on indenture contracts', responseLabel: 'The evidence', response: 'A rule of **40 women for every 100 men**, and ships often carried fewer' },
+          { name: 'Indians', label: 'Who left', priority: 'Mostly men, on indenture contracts', responseLabel: 'The evidence', response: 'A rule of **40 women for every 100 men**: few had been going' },
           { name: 'Sicilians', label: 'Who left', priority: 'Mostly men, many planning to come home', responseLabel: 'The evidence', response: 'More than **a million** left, 1880 to 1914' }
         ]
       },
@@ -350,7 +350,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         land: [
           'Most of the people who crossed oceans for work were young men, and many planned to come home. The 1890 United States census counted more than 25 Chinese men for every Chinese woman (about 27 to 1 in its own tables).',
-          'Indian indentured workers were mostly men too. From 1868 the Government of India required recruiters to send 40 women for every 100 men, and many ships still carried fewer women than that.',
+          'Indian indentured workers were mostly men too. From 1868 the Government of India required recruiters to send 40 women for every 100 men, a rule made because so few women had been going.',
           'More than a million Sicilians left their island between 1880 and 1914, most of them men.',
           'The CED says migrants "tended to be" male, and it means tended. Irish women left in about the same numbers as Irish men, and many went alone, to work as servants in American cities. A pattern with an exception is still a pattern.'
         ],
@@ -362,31 +362,30 @@ window.BEHISTORICAL_TEACHING = {
       phase: 'jobs', kind: 'role-swap', eyebrow: 'II · Who Stayed, and What They Took On',
       kc: 'KC-5.4.III.A', title: 'When the husband went to America, who did his jobs?',
       template: {
-        place: 'Sutera, Sicily, about 1900',
+        place: 'Sutera, Sicily, 1880 to 1920',
         before: { label: 'Before he left', who: 'The husband' },
         after: { label: 'While he was away', who: 'The wife' },
         jobsLabel: 'The job',
         jobs: [
-          { job: 'The money', before: 'He earned it and decided how to spend it', after: 'She managed the **remittances** he sent home' },
-          { job: 'Land and house', before: 'He bought, rented and bargained', after: 'She **bought land** and built houses' },
-          { job: 'Officials', before: 'He dealt with the town and the landlord', after: 'She went to the **town officials** herself' },
-          { job: 'Decisions', before: 'He made them', after: 'She made many of them, often for years' }
+          { job: 'Big purchases', before: 'Husband and wife decided together', after: 'She decided **alone**, with the **remittances**' },
+          { job: 'Houses', before: 'Land, not houses, showed a man\'s wealth', after: 'A house **she bought or built** showed her standing' },
+          { job: 'Officials', before: 'He dealt with the town and the landlord', after: 'She went to the **town officials** herself' }
         ],
         keptLabel: 'What did not change',
-        kept: 'She still lived inside **his family**, and the money still came from **him**.'
+        kept: 'The money still came from **him**, and the family depended on whether he kept sending it.'
       },
       notes: {
         minutes: 2,
         keys: [
           'KC-5.4.III.A: "in the home society"',
           'Sutera: one Sicilian town a historian studied',
-          'Money, land, officials, decisions',
-          'New roles inside an old family'
+          'Purchases, houses, officials',
+          'New roles, but the money still came from him'
         ],
         land: [
           'KC-5.4.III.A is about the place migrants left, not the place they reached. The women in it are the wives, mothers and daughters who stayed.',
-          'A historian who studied one Sicilian town, Sutera, found that the wives of men in America managed the money their husbands sent home, bought land and houses, dealt with officials, and made decisions men had made before.',
-          'The bottom line matters as much as the swap: these were new roles, but most women still lived inside their husbands\' families, and the money still came from the men abroad.'
+          'A historian who studied one Sicilian town, Sutera, found that the wives of men in America managed the money their husbands sent home, bought or built houses, dealt with officials, and made on their own the big decisions husbands and wives had once made together.',
+          'The bottom line matters as much as the swap: these were new roles, but the money still came from the men abroad, and in Taishan most wives also lived inside their husbands\' families.'
         ],
         ask: 'Which of these jobs do you think changed a wife\'s life the most, and why?',
         listenFor: 'Any job with a reason. Money and dealing with officials took women into public life they had not been part of before.'
@@ -417,7 +416,7 @@ window.BEHISTORICAL_TEACHING = {
           'More than a million Sicilians left between 1880 and 1914, most of them men, and many planned to come back. Money they sent home, called remittances, paid for land and houses.',
           'In Sutera, the historian found, some husbands came back, some sent less money over time, and some never returned. For the women at home, the new roles could last for years, or for good.'
         ],
-        ask: 'If you were the wife in this picture, what would you have to decide this week that your husband used to decide?',
+        ask: 'If you were the wife in this picture, what would you have to decide this week that you and your husband used to decide together?',
         listenFor: 'What to buy or sell, how to spend the money, what to tell the landlord or the town, what to do about the children.'
       }
     },
@@ -426,10 +425,10 @@ window.BEHISTORICAL_TEACHING = {
       kc: 'KC-5.4.III.A', title: 'Two villages, the same new job.',
       template: {
         job: 'Run the home',
-        left: { tag: 'Italy', name: 'Sutera, Sicily', when: 'about 1900', text: 'Wives managed the money, land and decisions while men were in America.' },
+        left: { tag: 'Italy', name: 'Sutera, Sicily', when: '1880 to 1920', text: 'Wives ran the money and the house, and faced officials, while men were away.' },
         right: { tag: 'China', name: 'Taishan, Guangdong', when: '1880s on', text: '"Gold Mountain wives" raised the children and ran households, often for decades.' },
-        claimLabel: 'New roles, old families',
-        claim: 'Women took on work men had held, but **inside the husband\'s family**, on money sent from abroad.'
+        claimLabel: 'New roles, with limits',
+        claim: 'Women took on work men had held, on money sent from **abroad**; in Taishan, inside the **husband\'s family**.'
       },
       notes: {
         minutes: 2,
@@ -438,15 +437,15 @@ window.BEHISTORICAL_TEACHING = {
           '"Gold Mountain": what villagers called California',
           'Visits home every few years; wives stayed',
           'American law kept many wives from joining',
-          'New roles, old families'
+          'New roles, with limits'
         ],
         land: [
           'Taishan, a county in Guangdong near Canton, sent many of the Chinese who went to California. Villagers called California "Gold Mountain", and the wives who stayed behind "Gold Mountain wives."',
-          'A man might come home for a visit every few years, father a child, and leave again. His wife raised the children and ran the household, often for decades, on money he sent home. American law kept her from joining him: that is section V, and the connection on slide 18.',
-          'Put the two villages side by side: the same new job, held by women in two societies with almost nothing else in common. And the same limit: these were new roles inside an old family. Most wives lived with their husbands\' parents and answered to them.'
+          'A man might come home for a visit every few years, father a child, and leave again. His wife raised the children and ran the household, often for decades, on money he sent home. Many families chose to keep wives in the village, and after 1875 American law also kept most of them from joining their husbands: that is section V, and the connection on slide 18.',
+          'Put the two villages side by side: the same new job, held by women in two societies with almost nothing else in common. And the same limit: these were new roles paid for with money from abroad. In Taishan most wives also lived with their husbands\' parents and answered to them.'
         ],
         ask: 'What changed for these women, and what did not?',
-        listenFor: 'They ran the money and the household and made decisions; they still lived in the husband\'s family and depended on his money.'
+        listenFor: 'They ran the money and the household and made big decisions alone; they still depended on his money, and in Taishan they lived in the husband\'s family.'
       }
     },
     {
@@ -552,7 +551,7 @@ window.BEHISTORICAL_TEACHING = {
           { label: '1845', text: 'The first Indian indentured workers reach **Trinidad**.' },
           { label: 'Muharram', text: 'Each year, processions carry decorated **tomb models** to tassa drums.' },
           { label: 'Shared', text: 'Indians of different faiths, and some **Afro-Trinidadians**, take part.' },
-          { label: '30 Oct. 1884', key: true, text: 'Processions are banned from San Fernando; police fire, and at least **22** are killed.' }
+          { label: '30 Oct. 1884', key: true, text: 'Processions are banned from San Fernando; police fire, and at least **9** are killed (one count: 22).' }
         ]
       },
       notes: {
@@ -567,7 +566,7 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'The picture is a real photograph of Hosay in Trinidad. The copy online dates it March 1885, but Muharram fell in October that year, so treat the date as uncertain. It shows three tall decorated models of Husayn\'s tomb on wheeled carts in front of a cane field, and a large crowd around them. The same photograph is in the Evidence Lab.',
           'In India, Muharram processions mourn Husayn, the grandson of the Prophet Muhammad, who was killed at Karbala in 680. Indian workers carried the procession to Trinidad, where it was called Hosay, and it became a yearly festival that Indians of different faiths, and some Afro-Trinidadians, took part in. That is an enclave transplanting its culture.',
-          'In 1884 the colonial government banned the processions from entering the town of San Fernando. On 30 October, when the processions came on, police fired, and at least 22 people were killed. A festival carried from home met a government that did not want it: that is the bridge to section IV.'
+          'In 1884 the colonial government banned the processions from entering the town of San Fernando. On 30 October, when the processions came on, police fired: at least nine people were killed (one historian counts 22) and about a hundred were wounded. A festival carried from home met a government that did not want it: that is the bridge to section IV.'
         ],
         ask: 'Why might a colonial government be afraid of a festival like this?',
         listenFor: 'Large crowds of workers in the streets; a community showing its own strength and culture; fear of disorder.'
@@ -634,7 +633,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         land: [
           'States began to control who could cross their borders, and many of the best-known walls were built against Asian migrants. Read the wall from the bottom up.',
-          '1855, the colony of Victoria in Australia: a £10 tax on every Chinese arrival, and a limit on how many a ship could carry. 1875, the United States: the Page Act made it a crime to bring Asian women into the country for prostitution, and officials used it to turn away most Chinese women who tried to come. 1882: the Chinese Exclusion Act (next slide). 1885, Canada: a $50 head tax on every Chinese immigrant, raised later.',
+          '1855, the colony of Victoria in Australia: a £10 tax on every Chinese arrival, and a limit on how many a ship could carry. 1875, the United States: the Page Act barred women brought in for prostitution and had American consuls in Asia check women before they sailed, and officials used it to turn away most Chinese women who tried to come. 1882: the Chinese Exclusion Act (next slide). 1885, Canada: a $50 head tax on most Chinese immigrants (merchants and students were exempt), raised later.',
           '1897, Natal: a test in a European language that let officials keep out Indians without naming them. 1901, Australia, just past the period: the same idea as a dictation test, on which the White Australia policy was built (slide 17).',
           'The later laws copied the earlier ones: Natal\'s test was taken up in Australia. The CED\'s two examples of regulation, the Chinese Exclusion Act and the White Australia policy, are both on this wall.'
         ],

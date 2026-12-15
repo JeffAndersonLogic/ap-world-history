@@ -62,7 +62,7 @@ module.exports = {
         {
           heading: 'Who left, and the exception that keeps the rule honest',
           blocks: [
-            { p: `The numbers are lopsided. The census of <span class="num">1890</span> counted more than twenty-five Chinese men in the United States for every Chinese woman. Indian indentured workers were mostly men too: the colonial government ordered recruiters to send forty women for every hundred men, a rule that tells you how few women had been going without it, and the ships still tended to carry fewer women than that. More than a million Sicilians left their island between <span class="num">1880</span> and <span class="num">1914</span>, most of them men.` },
+            { p: `The numbers are lopsided. The census of <span class="num">1890</span> counted more than twenty-five Chinese men in the United States for every Chinese woman. Indian indentured workers were mostly men too: the colonial government ordered recruiters to send forty women for every hundred men, a rule that tells you how few women had been going without it. More than a million Sicilians left their island between <span class="num">1880</span> and <span class="num">1914</span>, most of them men.` },
             { p: `Why men? Employers wanted workers, not families, and recruiters went looking for young men who could do heavy work. Many families also chose to send a son or a husband for a few years while everyone else held on to the land at home, because the plan was to come back with money. That plan is the reason the home village mattered so much. A man who meant to return kept his family where it was.` },
             { p: `The College Board's sentence says migrants <b>tended</b> to be male, and the word is chosen carefully. Irish women left Ireland in about the same numbers as Irish men, and many of them went alone, to work as servants in the houses of American cities. A pattern with an exception is still a pattern; an answer that says "all migrants were men" is wrong, and an answer that names the Irish exception shows you know the pattern well enough to see its edges.` }
           ]
@@ -70,9 +70,9 @@ module.exports = {
         {
           heading: 'Who took over, and what did not change',
           blocks: [
-            { p: `<b>Sicily.</b> A historian who studied one Sicilian town, Sutera, found that the wives of men in America managed the money their husbands sent home, bought land and built houses, dealt with town officials, and made decisions that men had made before. Some husbands came back. Some sent less money as the years went by. Some never returned: when one husband's money stopped coming, his wife asked the town's mayor to have the Italian consulate find him.` },
+            { p: `<b>Sicily.</b> A historian who studied one Sicilian town, Sutera, found that the wives of men in America managed the money their husbands sent home, bought or built houses, dealt with town officials, and made on their own the big decisions husbands and wives had once made together. Some husbands came back. Some sent less money as the years went by. Some never returned: when one husband's money stopped coming, his wife asked the town's mayor to have the Italian consulate find him.` },
             { p: `<b>Taishan.</b> In the villages of Taishan, in southern China, many families lived on money from abroad. Men went to California, which people there called Gold Mountain, and a man might come home for a visit every few years and then leave again. His wife, a <span class="kt">Gold Mountain wife</span>, raised the children and ran the household, often for decades. American law, the Page Act of <span class="num">1875</span> and then the Exclusion Act of <span class="num">1882</span>, kept most of these wives from joining their husbands, so the arrangement that was meant to last a few years could last a lifetime.` },
-            { p: `Now the honest part. The women took on <b>new roles</b>, but most of them still lived inside their husbands' families, in Taishan often under the eye of a mother-in-law, and the money still came from the men abroad. So the change was real and it was limited: the roles were new, and the family that held them was old. That is exactly what the CED's sentence claims, roles "formerly occupied by men", and no more.` },
+            { p: `Now the honest part. The women took on <b>new roles</b>, but the money still came from the men abroad, and in Taishan most of them still lived inside their husbands' families, often under the eye of a mother-in-law. So the change was real and it was limited: the roles were new, and what the family lived on was not. That is exactly what the CED's sentence claims, roles "formerly occupied by men", and no more.` },
             { note: {
               kind: 'howknow',
               label: 'How we know: the letters carried the money',
@@ -91,7 +91,7 @@ module.exports = {
         ['Remittances', 'Money migrants sent home, which in many villages became the family\'s main income.'],
         ['Gold Mountain wife', 'A woman in a Taishan village whose husband worked in California, running the household for years or decades.'],
         ['Qiaopi', 'A letter and a remittance sent together from an overseas Chinese migrant to a family in China.'],
-        ['Return migration', 'Going home again, which many migrants planned and the steamship made possible.']
+        ['Return migration', 'Going home again, which many migrants planned and the steamship made easier.']
       ]
     },
 
@@ -157,7 +157,7 @@ module.exports = {
             { p: `<b>Philadelphia, 1844.</b> Anti-Catholic mobs burned two Catholic churches, St. Michael's and St. Augustine's, and people were killed in the street fighting. The target was Irish Catholics, and the prejudice was religious: many Protestant Americans believed Catholics owed their loyalty to the pope.` },
             { p: `<b>San Francisco, 1877.</b> A party led by Denis Kearney, himself an immigrant from Ireland, made "The Chinese must go!" its slogan. The charge was that Chinese workers took jobs and drove down wages. That an Irish immigrant could lead it shows how prejudice could change targets: a group that had been the outsiders a generation earlier could now draw the line against someone else.` },
             { p: `<b>Rock Springs, Wyoming, 1885.</b> White miners attacked the Chinese miners in the town and killed at least twenty-eight of them. No one was convicted. <b>New Orleans, 1891.</b> A mob killed eleven Italian men who had been held in jail after the murder of the city's police chief.` },
-            { p: `<b>San Fernando, Trinidad, 1884.</b> The colonial government banned the Hosay processions from entering the town. When the processions came on, police fired, and at least twenty-two people were killed. The festival that had brought Indians of different faiths together was treated by the government as a threat.` }
+            { p: `<b>San Fernando, Trinidad, 1884.</b> The colonial government banned the Hosay processions from entering the town. When the processions came on, police fired: at least nine people were killed (one historian counts 22) and about a hundred were wounded. The festival that had brought Indians of different faiths together was treated by the government as a threat.` }
           ]
         },
         {
@@ -195,9 +195,9 @@ module.exports = {
         {
           heading: 'Brick by brick',
           blocks: [
-            { p: `<b>1855, Victoria (Australia):</b> a tax of ten pounds on every Chinese arrival, and a limit on how many Chinese passengers a ship could carry. <b>1875, the United States:</b> the <b>Page Act</b> made it a crime to bring Asian women into the country for prostitution, and officials used it to turn away most Chinese women who tried to come.` },
+            { p: `<b>1855, Victoria (Australia):</b> a tax of ten pounds on every Chinese arrival, and a limit on how many Chinese passengers a ship could carry. <b>1875, the United States:</b> the <b>Page Act</b> barred women brought in for prostitution and had American consuls in Asia check women before they sailed, and officials used it to turn away most Chinese women who tried to come.` },
             { p: `<b>1882, the United States:</b> the <span class="kt">Chinese Exclusion Act</span> stopped Chinese laborers from entering for ten years and said no court could make a Chinese immigrant a citizen. It did not stop every Chinese person: Chinese people who were not laborers, such as merchants, could still come with papers proving it. Congress renewed it in <span class="num">1892</span>, made it permanent in <span class="num">1902</span>, and did not repeal it until <span class="num">1943</span>.` },
-            { p: `<b>1885, Canada:</b> a head tax of fifty dollars on every Chinese immigrant, raised later. Canada chose a price instead of a ban; the price did the work of a ban for many families.` }
+            { p: `<b>1885, Canada:</b> a head tax of fifty dollars on most Chinese immigrants (merchants, students and a few others were exempt), raised later. Canada chose a price instead of a ban; the price did the work of a ban for many families.` }
           ]
         },
         {
@@ -244,7 +244,7 @@ module.exports = {
       {
         category: 'Causation',
         title: 'A culture carried to a new place did not stay the same',
-        body: `Indian workers carried the Muharram procession, which mourns Husayn, the grandson of the Prophet Muhammad, from India to Trinidad, where it was called Hosay. In Trinidad it became a yearly festival that Indians of different faiths, and some Afro-Trinidadians, took part in, so a Shia mourning procession became something a wider community shared. Colonial officials worried about crowds that mixed people this way, and in <span class="num">1884</span> the government banned the processions from entering San Fernando; when they came on, police fired and at least <span class="num">22</span> people were killed. An enclave transplants its culture, and the transplant can grow differently in new ground.`
+        body: `Indian workers carried the Muharram procession, which mourns Husayn, the grandson of the Prophet Muhammad, from India to Trinidad, where it was called Hosay. In Trinidad it became a yearly festival that Indians of different faiths, and some Afro-Trinidadians, took part in, so a Shia mourning procession became something a wider community shared. Colonial officials worried about crowds that mixed people this way, and in <span class="num">1884</span> the government banned the processions from entering San Fernando; when they came on, police fired, and at least nine people were killed (one historian counts <span class="num">22</span>). An enclave transplants its culture, and the transplant can grow differently in new ground.`
       },
       {
         category: 'Comparison',
