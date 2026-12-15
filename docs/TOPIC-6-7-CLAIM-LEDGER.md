@@ -135,3 +135,8 @@ The reviewer verified most rows independently, among them the 1890 ratio, the 18
 ### Pass 3 (2026-12-15)
 
 Both pass 3 reviewers were cut off by a usage limit partway through and were resumed from their saved work once the limit reset (17:10 UTC), as the build-topic skill directs, not relaunched.
+
+**Page truth (pass 3), 2 findings, both fixed:**
+
+1. Teacher Preflight notes (slide 1) called the Hosay picture "a real photograph of 1885", which contradicts slide 13 and the Evidence Lab, where the date is "late 1800s" and uncertain. **Fixed:** "a real photograph from the late 1800s; its exact date is uncertain."
+2. Skill Builder said "Do not use the Exclusion Act and the Gold Mountain wives", while its own Pair B offers the Exclusion Act as a choice, so a student could read the Exclusion Act as banned. **Fixed:** the rule now names the pairing ("Do not choose the pairing of the Exclusion Act with the Gold Mountain wives") and says the Exclusion Act linked to an enclave, as in Pair B, is fine.
