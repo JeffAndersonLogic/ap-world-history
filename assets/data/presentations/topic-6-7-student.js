@@ -166,7 +166,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "cine-lower",
       "eyebrow": "II · Who Stayed · Sicily",
       "title": "The men were in America. The village was still here.",
-      "footer": "Some husbands came home. Some sent less over time. **Some never returned.**",
+      "footer": "Most came home. Some stopped sending money. **A few never returned.**",
       "kc": "KC-5.4.III.A",
       "template": {
         "beats": [
@@ -180,7 +180,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "At home",
-            "text": "Wives run the **money and the house**."
+            "text": "Wives make big decisions **alone** and face the officials."
           },
           {
             "label": "Years",
@@ -191,7 +191,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "visual": {
           "ai": true,
           "url": "../assets/images/topics/6-7/sicily-letter-1900.jpg",
-          "alt": "A historical reconstruction, AI-generated: in a stone hill town in Sicily about 1900, a woman in a dark skirt and headscarf stands in a doorway reading a letter, with a small child beside her and an older woman in black on a bench, terraced hills and olive trees behind, and no young men in sight",
+          "alt": "A historical reconstruction, AI-generated: in a stone hill town in Sicily about 1900, a woman in a dark skirt and headscarf stands in a doorway reading a letter, with a small child beside her, an older woman in black stands in the doorway behind them, a donkey loaded with baskets waits by a stone wall, and dry hills and olive trees stretch behind; no young men are in sight",
           "position": "50% 45%"
         }
       }
@@ -207,7 +207,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "tag": "Italy",
           "name": "Sutera, Sicily",
           "when": "1880 to 1920",
-          "text": "Wives ran the money and the house, and faced officials, while men were away."
+          "text": "Wives bought or built houses on their own and faced officials while men were away."
         },
         "right": {
           "tag": "China",

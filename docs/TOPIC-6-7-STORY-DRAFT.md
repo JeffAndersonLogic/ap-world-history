@@ -2,8 +2,6 @@
 
 **Status: Delegated to the independent reviewer loop (Jeff's standing rule of 2026-10-12).**
 
-**Resume here (2026-12-15):** Passes 1 to 3 fixed and logged in the ledger; targeted pass 4 (history, deep reading and the home end) running. Next: fix and log pass 4, finish `docs/topic-audits/topic-6-7-2026-12-15.md` (placeholders PASS_SUMMARY and PASS3_HISTORY_FIXED), `npm run build:audit-index`, delete this line, the Phase 10 report.
-
 Drafted 2026-12-15 from the CED source file, for the build Jeff started with "Build BeHistorical 6.7.
 Create 5-6 photorealistic cinematic historical recreations that minimize repetition and are historically
 accurate. Also come up with 5 new templates for the presentation ... Run it." The Phase 9 reviewers
@@ -146,10 +144,10 @@ pattern.
 **II. The home end: who stayed, and what they took on.** When the men left, someone still had to pay
 the debts and the rent, deal with officials and raise the children. In many villages that someone was a
 woman.
-- **Sicily:** a historian who studied one Sicilian town, Sutera, found that the wives of men in America
-  managed the money their husbands sent home, bought or built houses, dealt with officials, and made
-  decisions men had made before. Some husbands came back; some sent less money over time; some never
-  returned.
+- **Sicily:** a historian who studied one Sicilian town, Sutera, found that wives had always handled
+  the everyday money; with their husbands in America they also made the big decisions alone (buying or
+  building a house) and went to officials themselves. Most migrants came home again; some stopped
+  writing or sending money; a few never returned.
 - **Taishan, in southern China:** in the villages that sent men to California, many families lived on
   money from abroad. A man might come home for a visit every few years and leave again; his wife, a
   "Gold Mountain wife", raised the children and ran the household, often for decades. Many families chose

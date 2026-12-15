@@ -384,7 +384,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         land: [
           'KC-5.4.III.A is about the place migrants left, not the place they reached. The women in it are the wives, mothers and daughters who stayed.',
-          'A historian who studied one Sicilian town, Sutera, found that the wives of men in America managed the money their husbands sent home, bought or built houses, dealt with officials, and made on their own the big decisions husbands and wives had once made together.',
+          'A historian who studied one Sicilian town, Sutera, found that wives had always handled the family\'s everyday money; with their husbands in America they also made the big decisions alone, bought or built houses, and went to the town officials themselves.',
           'The bottom line matters as much as the swap: these were new roles, but the money still came from the men abroad, and in Taishan most wives also lived inside their husbands\' families.'
         ],
         ask: 'Which of these jobs do you think changed a wife\'s life the most, and why?',
@@ -394,12 +394,12 @@ window.BEHISTORICAL_TEACHING = {
     {
       phase: 'sicily', kind: 'cine-lower', eyebrow: 'II · Who Stayed · Sicily',
       kc: 'KC-5.4.III.A', title: 'The men were in America. The village was still here.',
-      footer: 'Some husbands came home. Some sent less over time. **Some never returned.**',
+      footer: 'Most came home. Some stopped sending money. **A few never returned.**',
       template: {
         beats: [
           { label: '1880 to 1914', text: 'More than **a million** Sicilians leave, most of them men.' },
           { label: 'Letters', text: 'Letters and **money** come back across the ocean.' },
-          { label: 'At home', text: 'Wives run the **money and the house**.' },
+          { label: 'At home', text: 'Wives make big decisions **alone** and face the officials.' },
           { label: 'Years', key: true, text: 'A husband\'s absence could last **years**, or for good.' }
         ]
       },
@@ -412,9 +412,9 @@ window.BEHISTORICAL_TEACHING = {
           'Some husbands came back; some never did'
         ],
         land: [
-          'The picture is an AI reconstruction: a woman in a Sicilian hill town about 1900 reading a letter, with her child and an older woman in black, and no man of working age in sight. It is a scene, not evidence.',
+          'The picture is an AI reconstruction: a woman in a Sicilian hill town about 1900 reading a letter, with her child and an older woman in black in the doorway, a donkey loaded with baskets, and no man of working age in sight. It is a scene, not evidence.',
           'More than a million Sicilians left between 1880 and 1914, most of them men, and many planned to come back. Money they sent home, called remittances, paid for land and houses.',
-          'In Sutera, the historian found, some husbands came back, some sent less money over time, and some never returned. For the women at home, the new roles could last for years, or for good.'
+          'In Sutera, the historian found, most migrants came home again, some stopped writing or sending money, and a few never returned. For the women at home, the new roles could last for years, or for good.'
         ],
         ask: 'If you were the wife in this picture, what would you have to decide this week that you and your husband used to decide together?',
         listenFor: 'What to buy or sell, how to spend the money, what to tell the landlord or the town, what to do about the children.'
@@ -425,7 +425,7 @@ window.BEHISTORICAL_TEACHING = {
       kc: 'KC-5.4.III.A', title: 'Two villages, the same new job.',
       template: {
         job: 'Run the home',
-        left: { tag: 'Italy', name: 'Sutera, Sicily', when: '1880 to 1920', text: 'Wives ran the money and the house, and faced officials, while men were away.' },
+        left: { tag: 'Italy', name: 'Sutera, Sicily', when: '1880 to 1920', text: 'Wives bought or built houses on their own and faced officials while men were away.' },
         right: { tag: 'China', name: 'Taishan, Guangdong', when: '1880s on', text: '"Gold Mountain wives" raised the children and ran households, often for decades.' },
         claimLabel: 'New roles, with limits',
         claim: 'Women took on work men had held, on money sent from **abroad**; in Taishan, inside the **husband\'s family**.'
@@ -445,7 +445,7 @@ window.BEHISTORICAL_TEACHING = {
           'Put the two villages side by side: the same new job, held by women in two societies with almost nothing else in common. And the same limit: these were new roles paid for with money from abroad. In Taishan most wives also lived with their husbands\' parents and answered to them.'
         ],
         ask: 'What changed for these women, and what did not?',
-        listenFor: 'They ran the money and the household and made big decisions alone; they still depended on his money, and in Taishan they lived in the husband\'s family.'
+        listenFor: 'They made big decisions alone, bought or built houses and faced officials; they still depended on his money, and in Taishan they lived in the husband\'s family.'
       }
     },
     {

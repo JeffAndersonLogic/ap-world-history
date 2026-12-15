@@ -56,21 +56,21 @@ module.exports = {
       accent: 'gold',
       name: 'The Village the Men Left',
       navLabel: 'The home end',
-      dates: 'c. 1850 to 1900 &nbsp;·&nbsp; Sicily, Taishan, and the exception of Ireland',
+      dates: 'c. 1850 to 1920 &nbsp;·&nbsp; Sicily, Taishan, and the exception of Ireland',
       thesis: `Most of the people who crossed oceans for work were young men, and many meant to come home. So the first effect of migration fell on the place they left: someone still had to pay the debts and the rent, deal with officials and raise the children, and in many villages that someone was a woman.`,
       parts: [
         {
           heading: 'Who left, and the exception that keeps the rule honest',
           blocks: [
             { p: `The numbers are lopsided. The census of <span class="num">1890</span> counted more than twenty-five Chinese men in the United States for every Chinese woman. Indian indentured workers were mostly men too: the colonial government ordered recruiters to send forty women for every hundred men, a rule that tells you how few women had been going without it. More than a million Sicilians left their island between <span class="num">1880</span> and <span class="num">1914</span>, most of them men.` },
-            { p: `Why men? Employers wanted workers, not families, and recruiters went looking for young men who could do heavy work. Many families also chose to send a son or a husband for a few years while everyone else held on to the land at home, because the plan was to come back with money. That plan is the reason the home village mattered so much. A man who meant to return kept his family where it was.` },
+            { p: `Why men? Employers wanted workers, not families, and recruiters went looking for young men who could do heavy work. Many families also chose to send a son or a husband for a few years while everyone else stayed home, because the plan was to come back with money for a house and maybe some land. That plan is the reason the home village mattered so much. A man who meant to return kept his family where it was.` },
             { p: `The College Board's sentence says migrants <b>tended</b> to be male, and the word is chosen carefully. Irish women left Ireland in about the same numbers as Irish men, and many of them went alone, to work as servants in the houses of American cities. A pattern with an exception is still a pattern; an answer that says "all migrants were men" is wrong, and an answer that names the Irish exception shows you know the pattern well enough to see its edges.` }
           ]
         },
         {
           heading: 'Who took over, and what did not change',
           blocks: [
-            { p: `<b>Sicily.</b> A historian who studied one Sicilian town, Sutera, found that the wives of men in America managed the money their husbands sent home, bought or built houses, dealt with town officials, and made on their own the big decisions husbands and wives had once made together. Some husbands came back. Some sent less money as the years went by. Some never returned: when one husband's money stopped coming, his wife asked the town's mayor to have the Italian consulate find him.` },
+            { p: `<b>Sicily.</b> A historian who studied one Sicilian town, Sutera, found that the wives of men in America had always handled the family's everyday money. With their husbands away, they also made the big decisions on their own, such as buying or building a house, and went to the town officials themselves: things husbands had done, or had decided together with their wives. Sicily's emigration peaked just after 1900, so most of this evidence comes from 1900 to 1920. Most of Sutera's migrants came home again. Some stopped writing or sending money, and a few never came back at all: when one husband's money stopped coming, his wife asked the town's mayor to have the Italian consulate find him.` },
             { p: `<b>Taishan.</b> In the villages of Taishan, in southern China, many families lived on money from abroad. Men went to California, which people there called Gold Mountain, and a man might come home for a visit every few years and then leave again. His wife, a <span class="kt">Gold Mountain wife</span>, raised the children and ran the household, often for decades. American law, the Page Act of <span class="num">1875</span> and then the Exclusion Act of <span class="num">1882</span>, kept most of these wives from joining their husbands, so the arrangement that was meant to last a few years could last a lifetime.` },
             { p: `Now the honest part. The women took on <b>new roles</b>, but the money still came from the men abroad, and in Taishan most of them still lived inside their husbands' families, often under the eye of a mother-in-law. So the change was real and it was limited: the roles were new, and what the family lived on was not. That is exactly what the College Board's sentence claims, roles "formerly occupied by men", and no more.` },
             { note: {
@@ -82,7 +82,7 @@ module.exports = {
         }
       ],
       useThis: {
-        tool: `The person on the spot makes the decision. <em>Because the husband was the one who had earned the wages and dealt with officials and lenders, and a letter took weeks to cross the ocean, decisions that could not wait (paying debts, spending or saving the money he sent, buying or building a house) fell to the wives who stayed, so mostly male migration moved real responsibility to women without changing the laws about who owned what.</em>`,
+        tool: `The person on the spot makes the decision. <em>Because big purchases had been decided by husband and wife together, the husband had dealt with officials, and a letter took weeks to cross the ocean, decisions that could not wait (paying debts, buying or building a house, going to the mayor) fell to the wives who stayed, so mostly male migration moved real responsibility to women without changing the laws about who owned what.</em>`,
         limit: `The change stayed inside the husband's family: wives in Taishan often lived under their in-laws' oversight, the money came from the men, and a husband who came home could take his old place back. And the Irish show the pattern was a tendency, not a rule.`,
         comparison: `Against <em>total war</em> in Unit 7: when millions of men left for the front between <span class="num">1914</span> and <span class="num">1918</span>, women in many countries took over farms, factories and offices that men had run. A different cause, the same pattern: when men leave, women take on the roles they held.`
       },
@@ -130,7 +130,7 @@ module.exports = {
       useThis: {
         tool: `An enclave meets needs the host society will not meet. <em>Because a newcomer needed housing, work, loans, legal help and a place to worship, and was often shut out of banks and unions and could not always count on fair treatment from police and courts, migrants built associations, parishes, temples and mutual aid societies to supply them, and in doing so carried their language, faith and festivals into a new place.</em>`,
         limit: `Enclave associations also had power over their own members, including over debts owed inside the community, so they were not simply kind; and an enclave changed the culture it carried, as Hosay shows.`,
-        comparison: `Against <em>two enclaves at once</em>: an Irish parish in Boston and a district association in San Francisco look nothing alike, a church and a Chinese benevolent society, but they did the same jobs, housing, help in hard times, and a voice for the community. Different institutions, the same needs.`
+        comparison: `Against <em>two enclaves at once</em>: an Irish parish in Boston and a district association in San Francisco look nothing alike, a church and a Chinese benevolent society, but they did the same jobs: help in hard times, a place to meet, and a voice for the community. Different institutions, the same needs.`
       },
       terms: [
         ['Ethnic enclave', 'A neighborhood of migrants from one place, with institutions that met newcomers\' needs and carried their culture.'],
