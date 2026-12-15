@@ -1391,6 +1391,87 @@ function bothEnds(s){
   return board('both-ends','dark',pad(head(s)+grow(`<div class="bht-be">${shore(L,'l','The place they left')}<div class="bht-be-sea"><span>${esc(t.seaLabel||'Between them')}</span>${cross}</div>${shore(R,'r','The place they reached')}</div>`)+foot(s.footer),'tight'));
 }
 
+/* ── round 17: weighing the evidence (Topic 6.8) ───────────────────────── */
+
+/* Yardstick board: effects as rows, yardsticks as columns, each cell a meter
+   (level 0 to 4) and a short measured answer; a cell marked top is lit as the
+   leader of its column. A verdict line underneath says what the board shows.
+   Built for the 6.8 retelling slide; up to five rows and three yardsticks,
+   each cell about eight words. */
+function yardstick(s){
+  const t=s.template||{},Y=arr(t.yardsticks).slice(0,3),R=arr(t.rows).slice(0,5),n=Math.max(1,Y.length);
+  const cols=`grid-template-columns:calc(210*var(--u)) repeat(${n},minmax(0,1fr))`;
+  const meter=l=>{const v=Math.max(0,Math.min(4,Math.round(num(l,0))));let o='';for(let i=0;i<4;i++)o+=`<i class="${i<v?'on':''}"></i>`;return `<div class="m" aria-hidden="true">${o}</div>`;};
+  const hd=`<div class="bht-ys-row hd" style="${cols}"><div class="e"><span>${esc(t.effectsLabel||'Effect')}</span></div>${Y.map(y=>`<div class="y"><b>${esc(y.label)}</b>${y.hint?`<span>${esc(y.hint)}</span>`:''}</div>`).join('')}</div>`;
+  const rows=R.map(r=>`<div class="bht-ys-row" style="${cols}"><div class="e">${r.tag?`<span>${esc(r.tag)}</span>`:''}<b>${esc(r.name)}</b></div>${Y.map((y,i)=>{const c=arr(r.cells)[i]||{};return `<div class="c${c.top?' top':''}">${meter(c.level)}<p>${rich(c.text)}</p></div>`;}).join('')}</div>`).join('');
+  const verdict=t.verdict?`<div class="bht-ys-verdict"><span>${esc(t.verdictLabel||'Verdict')}</span><p>${rich(t.verdict)}</p></div>`:'';
+  return board('yardstick','dark',pad(head(s)+grow(`<div class="bht-ys">${hd}${rows}</div>`)+verdict+foot(s.footer),'tight'));
+}
+
+/* Ripple: one effect's reach in rings, from where it started to the farthest
+   people it touched. Each ring is numbered on the drawing and named in the
+   list beside it, with what changed there; a ring marked key is lit. Built
+   for the reach of one export (KC-5.1, KC-5.2); two to four rings, each
+   about fifteen words. */
+function ripple(s){
+  const t=s.template||{},R=arr(t.rings).slice(0,4),n=Math.max(1,R.length),C=t.center||{};
+  const S=400,c=200,r0=58,step=(196-r0)/n,col=['#c9a46a','#b5673a','#6fa8d6','#8fb38a'];
+  let rings='',badges='';
+  for(let i=n-1;i>=0;i--){const r=r0+step*(i+1);rings+=`<circle cx="${c}" cy="${c}" r="${r.toFixed(1)}" fill="${col[i%4]}" fill-opacity="${(.10+.05*(n-1-i)).toFixed(2)}" stroke="${col[i%4]}" stroke-width="2.5"/>`;}
+  R.forEach((x,i)=>{const r=r0+step*(i+.5),a=-Math.PI/4;const px=(c+r*Math.cos(a))/S*100,py=(c+r*Math.sin(a))/S*100;badges+=`<em style="left:${px.toFixed(2)}%;top:${py.toFixed(2)}%;background:${col[i%4]}">${i+1}</em>`;});
+  const svg=`<svg viewBox="0 0 ${S} ${S}" aria-hidden="true"><circle cx="${c}" cy="${c}" r="${r0}" fill="#101213" stroke="#fffdf7" stroke-width="2.5"/>${rings}<circle cx="${c}" cy="${c}" r="${r0}" fill="#101213" stroke="#fffdf7" stroke-width="2.5"/></svg>`;
+  const mid=`<div class="bht-rp-mid"><b>${esc(C.name)}</b>${C.text?`<span>${esc(C.text)}</span>`:''}</div>`;
+  const list=R.map((x,i)=>`<div class="bht-rp-item${x.key?' key':''}"><em style="background:${col[i%4]}">${i+1}</em><div><b>${esc(x.name)}</b><p>${rich(x.text)}</p></div></div>`).join('');
+  return board('ripple','dark',pad(head(s)+grow(`<div class="bht-rp"><div class="bht-rp-fig">${svg}${mid}${badges}</div><div class="bht-rp-list">${t.listLabel?`<span class="lb">${esc(t.listLabel)}</span>`:''}${list}</div></div>`)+foot(s.footer),'tight'));
+}
+
+/* Long shadow: how long each effect lasted. One row per effect on a shared
+   time axis: a solid bar while it was being built, then its shadow fading
+   out to when it ended, or past the edge with an arrow if it is still with
+   us (ongoing: true). A dashed marker names one year on every row, such as
+   where the unit ends. Up to five rows; each note about ten words. */
+function longShadow(s){
+  const t=s.template||{},A=t.axis||{},from=num(A.from,1750),to=num(A.to,2000),span=Math.max(1,to-from),R=arr(t.rows).slice(0,5),M=t.marker||null;
+  const cl=y=>Math.max(from,Math.min(to,num(y,from)));
+  const pc=y=>((cl(y)-from)/span*100);
+  const ticks=(arr(A.ticks).length?arr(A.ticks):(()=>{const o=[];for(let y=from;y<=to;y+=50)o.push(y);return o;})()).filter(y=>y>=from&&y<=to);
+  const mk=M?`<i class="mk" style="left:${pc(M.year).toFixed(2)}%"></i>`:'';
+  const rows=R.map(r=>{const a=pc(r.from),b=pc(r.peak),e=r.ongoing?100:pc(r.to);
+    return `<div class="bht-ls-row"><div class="n">${r.tag?`<span>${esc(r.tag)}</span>`:''}<b>${esc(r.name)}</b></div><div class="tr">${mk}<i class="sol" style="left:${a.toFixed(2)}%;width:${Math.max(.5,b-a).toFixed(2)}%"></i><i class="sh${r.ongoing?' on':''}" style="left:${b.toFixed(2)}%;width:${Math.max(0,e-b).toFixed(2)}%"></i></div><div class="nt"><p>${rich(r.note)}</p></div></div>`;}).join('');
+  const axis=`<div class="bht-ls-row ax"><div class="n"></div><div class="tr">${ticks.map(y=>`<em style="left:${pc(y).toFixed(2)}%">${esc(y)}</em>`).join('')}${M?`<strong style="left:${pc(M.year).toFixed(2)}%">${esc(M.label||M.year)}</strong>`:''}</div><div class="nt"></div></div>`;
+  const key=`<div class="bht-ls-key"><span><i class="sol"></i>${esc(t.solidLabel||'Being built')}</span><span><i class="sh"></i>${esc(t.shadowLabel||'Its shadow: how long it lasted')}</span></div>`;
+  return board('long-shadow','dark',pad(head(s)+grow(`<div class="bht-ls">${rows}${axis}</div>`)+key+foot(s.footer),'tight'));
+}
+
+/* Redline: a claim revised in the open. The sentence is set on paper with
+   its deleted words struck in red and its added words written in; each
+   addition can carry a number that points to a margin note naming the move
+   (corroborate, qualify or modify) and the evidence behind it. A last line
+   says why the revised claim is stronger. Built for 6.D; up to three notes
+   and about sixty words of claim. */
+function redline(s){
+  const t=s.template||{},P=arr(t.parts),N=arr(t.notes).slice(0,3);
+  const names={corroborate:'Corroborate',qualify:'Qualify',modify:'Modify'};
+  const claim=P.map(p=>p.del!=null?`<del>${rich(p.del)}</del>`:p.ins!=null?`<ins>${p.mark?`<sup>${esc(p.mark)}</sup>`:''}${rich(p.ins)}</ins>`:`<span>${rich(p.text)}</span>`).join(' ');
+  const notes=N.map(x=>{const mv=names[x.move]?x.move:'modify';return `<div class="bht-rd-note ${mv}"><em>${esc(x.mark||'')}</em><div><span>${esc(x.label||names[mv])}</span><p>${rich(x.text)}</p></div></div>`;}).join('');
+  const result=t.result?`<div class="bht-rd-result"><span>${esc(t.resultLabel||'Why it is stronger')}</span><p>${rich(t.result)}</p></div>`:'';
+  return board('redline','dark',pad(head(s)+grow(`<div class="bht-rd"><div class="bht-rd-paper"><span class="lb">${esc(t.claimLabel||'The claim, revised')}</span><p class="cl">${claim}</p></div><div class="bht-rd-notes">${notes}</div></div>`)+result+foot(s.footer),'tight'));
+}
+
+/* Podium: one ranking, on a podium. First in the middle and highest, second
+   on the left, third on the right, each with its reason; the yardstick the
+   ranking used is named above it, and a panel beside it lists what else could
+   be argued. Built for a ranking of significance (the 6.8 sample activity);
+   three places and up to three others, each reason about twelve words. */
+function podium(s){
+  const t=s.template||{},P=arr(t.places).slice(0,3),O=arr(t.others).slice(0,3);
+  const at=r=>P.find(p=>num(p.rank,0)===r)||P[r-1];
+  const step=r=>{const p=at(r);if(!p)return '';return `<div class="bht-pd-step r${r}"><div class="who"><b>${esc(p.name)}</b><p>${rich(p.reason)}</p></div><div class="blk"><em>${r}</em></div></div>`;};
+  const by=t.rankedBy?`<div class="bht-pd-by"><span>${esc(t.rankedByLabel||'Ranked by')}</span><b>${esc(t.rankedBy)}</b></div>`:'';
+  const side=O.length||t.note?`<div class="bht-pd-side"><span>${esc(t.othersLabel||'Also in the running')}</span>${O.map(o=>`<div class="o"><b>${esc(o.name)}</b><p>${rich(o.reason)}</p></div>`).join('')}${t.note?`<p class="nt">${rich(t.note)}</p>`:''}</div>`:'';
+  return board('podium','dark',pad(head(s)+grow(`<div class="bht-pd"><div class="bht-pd-main">${by}<div class="bht-pd-stand">${step(2)}${step(1)}${step(3)}</div></div>${side}</div>`)+foot(s.footer),'tight'));
+}
+
 const KINDS={
   'focus-lens':focusLens,'causal-fork':causalFork,'convergence':convergence,
   'perspective-bands':perspectiveBands,'scale-ladder':scaleLadder,
@@ -1442,7 +1523,10 @@ const KINDS={
   'flow-ribbons':flowRibbons,'push-pull':pushPull,'round-trip':roundTrip,
   'fine-print':finePrint,'departure-board':departureBoard,
   'role-swap':roleSwap,'main-street':mainStreet,'brick-wall':brickWall,
-  'feedback-loop':feedbackLoop,'both-ends':bothEnds
+  'feedback-loop':feedbackLoop,'both-ends':bothEnds,
+  /* round 17 */
+  'yardstick':yardstick,'ripple':ripple,'long-shadow':longShadow,
+  'redline':redline,'podium':podium
 };
 
 /* ── the Key Concept band ─────────────────────────────────────────────── */
@@ -2940,6 +3024,115 @@ a.bht-lp-mod:hover,a.bht-lp-mod:focus-visible{background:rgba(201,164,106,.16);o
 .bht-be-x.blocked{gap:13u}
 .bht-be-x.blocked i::after{left:calc(50% - 4u);top:-10u;width:8u;height:23u;background:#e0915f;border:0;border-radius:2u}
 .bht-be-x p{font-size:15u;line-height:1.3;color:#e8eef2}
+/* round 17: weighing the evidence */
+.bht-yardstick .bht-h,.bht-ripple .bht-h,.bht-long-shadow .bht-h,.bht-redline .bht-h,.bht-podium .bht-h{font-size:34u;max-width:none}
+
+.bht-ys{display:flex;flex-direction:column;gap:6u}
+.bht-ys-row{display:grid;gap:8u;align-items:stretch}
+.bht-ys-row .e{display:flex;flex-direction:column;justify-content:center;background:#1a1d1f;border-left:5u solid #c9a46a;border-radius:8u;padding:6u 14u;min-width:0}
+.bht-ys-row .e>span{font:800 11u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+.bht-ys-row .e>b{font:800 19u/1.15 'Cinzel',Georgia,serif;color:var(--head)}
+.bht-ys-row .c{display:flex;align-items:center;gap:12u;background:#202426;border-radius:8u;padding:7u 14u;min-width:0}
+.bht-ys-row .c p{font-size:15.5u;line-height:1.3;color:var(--fg)}
+.bht-ys-row .c.top{background:#3a2f1c;box-shadow:inset 0 0 0 2u #c9a46a}
+.bht-ys-row .c.top p{color:#fffdf7}
+.bht-ys-row .m{flex:none;display:flex;align-items:flex-end;gap:3u;height:26u}
+.bht-ys-row .m i{display:block;width:8u;border-radius:2u;background:#3d4346}
+.bht-ys-row .m i:nth-child(1){height:9u}.bht-ys-row .m i:nth-child(2){height:15u}.bht-ys-row .m i:nth-child(3){height:20u}.bht-ys-row .m i:nth-child(4){height:26u}
+.bht-ys-row .m i.on{background:#c9a46a}
+.bht-ys-row .c.top .m i.on{background:#f3c969}
+.bht-ys-row.hd .e{background:none;border:0;padding:0 14u}
+.bht-ys-row.hd .e>span{color:#9aa0a3}
+.bht-ys-row.hd .y{display:flex;flex-direction:column;justify-content:flex-end;padding:0 14u 2u;min-width:0}
+.bht-ys-row.hd .y>b{font:800 21u/1.15 'Cinzel',Georgia,serif;color:var(--head)}
+.bht-ys-row.hd .y>span{font:800 11u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--acc)}
+.bht-ys-verdict{flex:none;display:flex;align-items:center;gap:18u;margin-top:8u;background:#c9a46a;border-radius:10u;padding:9u 18u}
+.bht-ys-verdict>span{flex:none;font:800 13u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#3a2410}
+.bht-ys-verdict p{font-size:17u;line-height:1.35;color:#101213}
+.bht-ys-verdict p b{color:#5a1e0e}
+
+.bht-rp{display:grid;grid-template-columns:400u minmax(0,1fr);gap:30u;align-items:center}
+.bht-rp-fig{position:relative;width:400u;height:400u}
+.bht-rp-fig svg{position:absolute;inset:0;width:100%;height:100%}
+.bht-rp-fig em{position:absolute;transform:translate(-50%,-50%);width:32u;height:32u;border-radius:50%;display:flex;align-items:center;justify-content:center;font:800 16u/1 'Montserrat',Helvetica,sans-serif;font-style:normal;color:#101213;box-shadow:0 0 0 3u #101213}
+.bht-rp-mid{position:absolute;left:142u;top:142u;width:116u;height:116u;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:2u}
+.bht-rp-mid>b{font:800 16u/1.15 'Cinzel',Georgia,serif;color:var(--head)}
+.bht-rp-mid>span{font:800 11u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--acc)}
+.bht-rp-list{display:flex;flex-direction:column;gap:10u;min-width:0}
+.bht-rp-list .lb{font:800 12u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#9aa0a3}
+.bht-rp-item{display:grid;grid-template-columns:36u minmax(0,1fr);gap:14u;align-items:center;background:#1a1d1f;border-radius:10u;padding:9u 16u}
+.bht-rp-item em{width:34u;height:34u;border-radius:50%;display:flex;align-items:center;justify-content:center;font:800 16u/1 'Montserrat',Helvetica,sans-serif;font-style:normal;color:#101213}
+.bht-rp-item>div>b{display:block;font:800 18u/1.15 'Cinzel',Georgia,serif;color:var(--head);margin-bottom:2u}
+.bht-rp-item p{font-size:16u;line-height:1.33;color:var(--fg)}
+.bht-rp-item.key{background:#2a2418;box-shadow:inset 0 0 0 2u #c9a46a}
+
+.bht-ls{display:flex;flex-direction:column;gap:7u}
+.bht-ls-row{display:grid;grid-template-columns:200u minmax(0,1fr) 280u;gap:16u;align-items:center}
+.bht-ls-row .n{display:flex;flex-direction:column;min-width:0}
+.bht-ls-row .n>span{font:800 11u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+.bht-ls-row .n>b{font:800 18u/1.15 'Cinzel',Georgia,serif;color:var(--head)}
+.bht-ls-row .tr{position:relative;height:44u;background:#16191b;border-radius:6u}
+.bht-ls-row .tr i{position:absolute;top:10u;height:24u}
+.bht-ls-row .tr i.sol{background:#c9a46a;border-radius:5u 0 0 5u}
+.bht-ls-row .tr i.sh{background:linear-gradient(90deg,rgba(201,164,106,.55),rgba(201,164,106,.04));border-radius:0 5u 5u 0}
+.bht-ls-row .tr i.sh.on{background:linear-gradient(90deg,rgba(201,164,106,.55),rgba(201,164,106,.22));border-radius:0}
+.bht-ls-row .tr i.sh.on::after{content:'';position:absolute;right:-12u;top:-4u;border-top:16u solid transparent;border-bottom:16u solid transparent;border-left:12u solid rgba(201,164,106,.5)}
+.bht-ls-row .tr i.mk{top:0;bottom:0;height:auto;width:0;border-left:2u dashed #6fa8d6;z-index:1}
+.bht-ls-row .nt p{font-size:15u;line-height:1.3;color:var(--fg)}
+.bht-ls-row.ax .tr{height:40u;background:none;border-top:2u solid #5c6266;border-radius:0}
+.bht-ls-row.ax .tr em{position:absolute;top:6u;transform:translateX(-50%);font:800 13u/1 'Montserrat',Helvetica,sans-serif;font-style:normal;color:#b9b2a6}
+.bht-ls-row.ax .tr em:first-child{transform:none}
+.bht-ls-row.ax .tr em:last-of-type{transform:translateX(-100%)}
+.bht-ls-row.ax .tr strong{position:absolute;top:22u;transform:translateX(-50%);white-space:nowrap;font:800 11u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#8fc0e6}
+.bht-ls-key{flex:none;display:flex;gap:28u;padding:4u 0 0 216u}
+.bht-ls-key span{display:flex;align-items:center;gap:8u;font:800 12u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#b9b2a6}
+.bht-ls-key i{display:block;width:34u;height:14u;border-radius:3u}
+.bht-ls-key i.sol{background:#c9a46a}
+.bht-ls-key i.sh{background:linear-gradient(90deg,rgba(201,164,106,.55),rgba(201,164,106,.08))}
+
+.bht-rd{display:grid;grid-template-columns:minmax(0,1fr) 360u;gap:22u;align-items:stretch}
+.bht-rd-paper{display:flex;flex-direction:column;justify-content:center;gap:10u;background:#efe6d2;border-radius:6u;padding:20u 26u;box-shadow:inset 0 0 0 1u #c8b994;min-width:0}
+.bht-rd-paper .lb{font:800 12u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#6b3e1f}
+.bht-rd-paper .cl{font:21u/1.6 'Libre Baskerville',Georgia,serif;color:#1f1a14}
+.bht-rd-paper del{color:#9e2a1c;text-decoration:line-through;text-decoration-thickness:3u;text-decoration-color:#c0392b}
+.bht-rd-paper ins{text-decoration:none;color:#123a66;background:rgba(111,168,214,.28);border-bottom:2u solid #2d6aa3;padding:0 2u}
+.bht-rd-paper ins sup{font:800 12u/1 'Montserrat',Helvetica,sans-serif;color:#fffdf7;background:#2d6aa3;border-radius:999u;padding:2u 5u;margin-right:3u;vertical-align:4u}
+.bht-rd-notes{display:flex;flex-direction:column;justify-content:center;gap:10u;min-width:0}
+.bht-rd-note{display:grid;grid-template-columns:32u minmax(0,1fr);gap:12u;align-items:start;background:#1a1d1f;border-radius:10u;padding:10u 14u;border-left:5u solid #c9a46a}
+.bht-rd-note em{width:30u;height:30u;border-radius:50%;display:flex;align-items:center;justify-content:center;font:800 14u/1 'Montserrat',Helvetica,sans-serif;font-style:normal;color:#fffdf7;background:#2d6aa3}
+.bht-rd-note>div>span{display:block;font:800 13u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--acc);margin-bottom:3u}
+.bht-rd-note p{font-size:15.5u;line-height:1.33;color:var(--fg)}
+.bht-rd-note.corroborate{border-left-color:#8fb38a}
+.bht-rd-note.corroborate>div>span{color:#a9cfa3}
+.bht-rd-note.qualify{border-left-color:#e0915f}
+.bht-rd-note.qualify>div>span{color:#f0ad83}
+.bht-rd-result{flex:none;display:flex;align-items:center;gap:18u;margin-top:10u;border:2u dashed #c9a46a;border-radius:10u;padding:9u 18u}
+.bht-rd-result>span{flex:none;font:800 13u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--acc)}
+.bht-rd-result p{font-size:17u;line-height:1.35;color:var(--fg)}
+
+.bht-pd{display:grid;grid-template-columns:minmax(0,1fr) 300u;gap:26u;align-items:end;height:100%}
+.bht-pd-main{display:flex;flex-direction:column;justify-content:space-between;gap:14u;min-width:0;height:100%}
+.bht-pd-by{align-self:center;display:flex;align-items:center;gap:12u;background:#1a1d1f;border:2u solid #6fa8d6;border-radius:999u;padding:7u 20u}
+.bht-pd-by>span{font:800 12u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#8fc0e6}
+.bht-pd-by>b{font:800 18u/1.2 'Cinzel',Georgia,serif;color:var(--head)}
+.bht-pd-stand{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8u;align-items:end}
+.bht-pd-step{display:flex;flex-direction:column;justify-content:flex-end;min-width:0}
+.bht-pd-step .who{text-align:center;padding:0 8u 10u}
+.bht-pd-step .who>b{display:block;font:800 21u/1.15 'Cinzel',Georgia,serif;color:var(--head);margin-bottom:4u}
+.bht-pd-step .who p{font-size:15.5u;line-height:1.33;color:var(--fg)}
+.bht-pd-step .blk{display:flex;align-items:flex-start;justify-content:center;padding-top:10u;border-radius:8u 8u 0 0;background:linear-gradient(180deg,#5c6266,#3b3f41)}
+.bht-pd-step .blk em{font:800 40u/1 'Cinzel',Georgia,serif;font-style:normal;color:#fffdf7}
+.bht-pd-step.r1 .blk{height:150u;background:linear-gradient(180deg,#d9b779,#a8834a)}
+.bht-pd-step.r1 .blk em{color:#101213}
+.bht-pd-step.r2 .blk{height:106u}
+.bht-pd-step.r3 .blk{height:72u;background:linear-gradient(180deg,#9a6a45,#6e4a2e)}
+.bht-pd-side{align-self:stretch;display:flex;flex-direction:column;justify-content:center;gap:10u;background:#1a1d1f;border-left:5u solid #8f9ba3;border-radius:10u;padding:14u 18u}
+.bht-pd-side>span{font:800 12u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#9aa0a3}
+.bht-pd-side .o>b{display:block;font:800 17u/1.15 'Cinzel',Georgia,serif;color:var(--head)}
+.bht-pd-side .o p{font-size:15u;line-height:1.33;color:var(--fg)}
+.bht-pd-side .nt{font:italic 15u/1.4 'Libre Baskerville',Georgia,serif;color:#d2c6b2;border-top:1u solid rgba(201,164,106,.45);padding-top:8u}
+.bht-rp-item p b,.bht-pd-step .who p b,.bht-pd-side .o p b,.bht-rd-note p b,.bht-ls-row .nt p b,.bht-ys-row .c p b{font-weight:700;color:#f3c969}
+.bht-rd-paper .cl b{font-weight:700}
 `.replace(/(-?)(\d+(?:\.\d+)?)u\b/g,'calc($1$2*var(--u))')
  /* The sign goes inside calc(): -7u used to become -calc(7*var(--u)), which
     is invalid CSS, so the browser dropped the whole declaration. That is how
