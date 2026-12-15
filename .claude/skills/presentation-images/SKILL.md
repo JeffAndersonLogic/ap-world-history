@@ -17,7 +17,8 @@ pictures serve it. If a great picture fits no beat, it stays out, and you say so
 `/presentation-images <topic> [review]`
 
 - `review` means **look and recommend, change nothing**: Jeff gets the table in step 3 and
-  decides. Without it, build the plan into the deck after showing him the table.
+  decides. Without it, build the plan into the deck without stopping for his reply, and put
+  the table in the step 7 report so he can overrule any choice afterwards.
 
 ## Step 0: Check the calendar and the story
 
@@ -86,7 +87,7 @@ mechanism graphic, or no image. Then see whether an uploaded picture is that vis
   timeline (only for a true sequence), primary source, frame-question, letterbox frames
   for AI images.
 
-## Step 3: Show Jeff the plan before wiring anything
+## Step 3: Make the plan table
 
 A table, one row per file in the folder, used or not:
 
@@ -100,7 +101,7 @@ Then list any beat that still has no good picture, with what kind of picture it 
 Suggest a real source to look for, but **never type a Commons filename from memory**. Stage
 candidates and verify them (step 5).
 
-In `review` mode, stop here.
+In `review` mode, stop here. Otherwise keep the table for the step 7 report and go on.
 
 ## Step 4: Wire the chosen pictures into the deck
 

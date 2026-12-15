@@ -11,7 +11,7 @@ For any request involving a BeHistorical class presentation, Teaching OS, Teach 
 3. Read `docs/TEACHING-OS.md` for the canonical implementation contract.
 4. Inspect the current implementation before using another topic as a model.
 
-If an older file, skill, comment, or existing deck conflicts with the presentation authoring standard, follow `docs/PRESENTATION-AUTHORING.md` unless Jeff explicitly changes the standard.
+If an older file, skill, comment, or existing deck conflicts with the presentation authoring standard, follow `docs/PRESENTATION-AUTHORING.md` unless Jeff explicitly changes the standard. The CED rule in `CLAUDE.md` outranks every document, this standard included.
 
 ## Locked presentation production line
 
@@ -30,7 +30,7 @@ The CED determines what students must learn. The ninth-grade story determines ho
 - Attach every required example to the claim, mechanism, or consequence it proves.
 - Build narrative beats from the story. Slide count follows the story.
 - Organizing claims follow the history. Big Rocks are optional and never require a fixed count.
-- Satisfy the story approval gate before implementation, or record Jeff's explicit waiver in the final build report.
+- The story approval gate is satisfied by the independent reviewer loop, not by Jeff (his standing rule of 2026-10-12, in `CLAUDE.md`). Jeff approves a story himself only when he asks to see it first.
 - Name one student-visible retelling slide that captures the whole topic.
 - Inspect assets and renderer capabilities only after the story gate, then make the visual plan.
 - Never write a Commons filename from memory. New remote assets are staged and verified before production use.
@@ -50,9 +50,8 @@ When the user supplies another AI model's recommendation, critique, or draft, ev
 ## Execution language
 
 - "Plan it" or "show me" normally means stop after story, spine, evidence, narrative beats, retelling slide, and visual requirements.
-- "Build it", "run it", or "fix it" means execute the full relevant pipeline through verification and shipping when repository access permits.
-- Do not re-ask for story approval if the collaborative review has already satisfied the gate.
-- If Jeff explicitly waives story approval, proceed and disclose the waiver in the final build report.
+- "Build it", "run it", or "fix it" means execute the full relevant pipeline through verification on a working branch, without stopping to ask Jeff anything. Anything only he can decide goes in the final report. Shipping to `main` waits for Jeff to say "ship it".
+- Never stop to ask for story approval. The final build report says: **Story and reading approval were delegated to the independent reviewer loop (Jeff's standing rule of 2026-10-12).**
 - Never infer completion from a commit or pull request alone.
 
 For implementation details, generation rules, and the exact shipping contract, follow `docs/TEACHING-OS.md` and `CLAUDE.md`.

@@ -187,8 +187,9 @@ starts from is `05_PROMPTS/BeHistorical-Build-Handoff-Prompt.md` in AndersonLogi
    forward. That sentence is the BeReady bridge.
 5. **Previous topic's open decisions.** Read every `docs/topic-audits/` record for the previous
    topic and list each "Needs Jeff's decision" item that crosses into this one (3.1's
-   devshirme lecture card and Moroccan motive both touch 3.2). Put them in front of Jeff at the
-   Phase 4 gate. Do not resolve them quietly in either direction.
+   devshirme lecture card and Moroccan motive both touch 3.2). Carry them into the Phase 10
+   report as NEEDS JEFF items, each with a recommendation (in `plan` mode, show them at the
+   Phase 4 gate). Do not resolve them quietly in either direction.
 6. **Known conflicts for this topic.** The unit story map and deep audit often name a
    conflict to fix inside this topic's build (for example 3.3's eBook chapter opening on 3.2's
    material). List them now so Phase 7 cannot forget them.
@@ -231,12 +232,13 @@ Follow sections 3 to 6 and 9 of `docs/PRESENTATION-AUTHORING.md`. Write the resu
 7. The retelling slide, named
 8. Owns / bridge-only (from the unit story map)
 9. Visuals each beat needs (what kind of historical object would carry it, not yet a file)
-10. Questions for Jeff: the previous topic's open decisions, required modules, pictures, and
-    anything else the whole build will need, in one list
+10. Open decisions for Jeff: the previous topic's open decisions and anything else only he
+    can settle, in one list. They go in the Phase 10 report, not to Jeff mid-build (in `plan`
+    mode, show them with the draft). Required modules and pictures are decided in the build.
 
 Fact-check every hook, analogy and counterfactual as a claim (section 15). Start the claim
 ledger now (`docs/TOPIC-X-Y-CLAIM-LEDGER.md`, see Phase 9) with every date, number and causal
-claim in the story, so the story Jeff approves has already been checked.
+claim in the story, so the story the reviewer loop approves has already been checked.
 
 ## Phase 4: Approval gate
 
@@ -341,7 +343,8 @@ the register's columns, not its names).
 
 The deck is built from the approved story and the First & 10 written from it: same spine, same
 beats, same reasoning move, same examples. If the deck needs a fact the reading does not carry,
-that is fine; if it needs a different argument, the story is wrong and goes back to Jeff.
+that is fine; if it needs a different argument, the story is wrong: revise it, record why in
+the claim ledger, and let the Phase 9 reviewers check the revised story with the rest.
 
 **Build in the lesson shape, with Topic 4.4 as the model** (Jeff, 2026-11-08;
 `docs/PRESENTATION-AUTHORING.md`, section 7, The lesson shape): an `outline` the briefing opens on
@@ -459,7 +462,8 @@ list the dates as the one open item in the report. Never invent a school day.
    assignment link from the course-links panel, never typed; add the module text header;
    set Assign to per section; walk it on a Chromebook before publishing.
    Section 2 of `docs/canvas/CANVAS-BUILD-GUIDE.md` gives the naming pattern for Foundations
-   only, so ask Jeff which pattern the unit's assignments use.
+   only. Follow the pattern an earlier topic in the unit already uses; if none does, list the
+   choice as a NEEDS JEFF item in the Phase 10 report.
 
 ## Phase 9: Accuracy loop, then verify
 
@@ -653,5 +657,6 @@ Keep the states separate: built, committed, tested, verified, shipped. Never cal
 done or live without the evidence for that state.
 
 Commit on a working branch with the house message shape (see `96c5837`). Do not push to `main`.
-Shipping is the **ship-to-main** skill, when Jeff says to ship. Then offer to log the day with
-the **daily-summary** skill, so the build has a record outside git.
+Shipping is the **ship-to-main** skill, when Jeff says to ship. Then file the day's work report
+as AndersonLogic-OS `07_SOPS/JeffOS-Chief-of-Staff.md` describes, so the build has a record
+outside git.
