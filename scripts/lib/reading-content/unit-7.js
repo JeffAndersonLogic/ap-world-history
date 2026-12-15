@@ -196,162 +196,259 @@ module.exports = {
     "moduleName": "First &amp; 10 Reading",
     "readingEyebrow": "First &amp; 10 Reading",
     "supportHeadings": {
-      "before": "Before You Read",
-      "target": "Reading Target"
+      "before": "The Story to Hold Onto",
+      "target": "Question for Today"
     },
     "showFooter": true,
-    "showFooterNote": true,
+    "showFooterNote": false,
     "headerSubtitle": "Topic 7.2, Causes of World War I &nbsp;|&nbsp; AP World History: Modern",
-    "titleHtml": "The <em>Powder</em> Keg",
-    "deck": "On 28 June 1914, a nineteen-year-old nationalist shot two people in Sarajevo. Five weeks later, every great power in Europe was at war, and within years the fighting reached Africa, Asia, the Middle East, and the world's oceans. The assassination explains almost nothing by itself. What turned a regional crisis into a global war was everything already in place around it: imperialist competition for resources, territorial conflicts in the Balkans, a flawed alliance system, and intense nationalism, the four causes this topic asks you to weigh.",
+    "titleHtml": "One Murder, a <em>World</em> War",
+    "deck": "On 28 June 1914 a nineteen-year-old student shot the heir to Austria-Hungary's throne and his wife in Sarajevo. Five weeks later every great power in Europe but Italy was at war, and by November the fighting had reached Africa, the Middle East and the Pacific. Why did one murder become a world war?",
     "skillTags": [
       "Causation",
-      "Contextualization",
-      "Argumentation"
+      "Developments and Processes"
     ],
     "supportCards": {
-      "beforeYouRead": "This is a layered causation topic. Track three layers as you read: <strong>the powder</strong> (long-term causes, imperial rivalry and nationalism), <strong>the fuse</strong> (regional conflicts in the Balkans and the alliance system), and <strong>the spark</strong> (the assassination and the July Crisis). The AP exam will ask you which layer mattered most, so collect evidence for each as you go.",
-      "readingTarget": "By the end, you should be able to explain how imperialist expansion and competition for resources raised tensions among European powers, trace how Balkan conflicts and the flawed alliance system escalated a regional crisis into a global war, and explain how intense nationalism contributed to the outbreak of World War I."
+      "beforeYouRead": "<strong>Competing for empire built the tension → quarrels over land, a web of promises and fierce national pride escalated it → one murder in Sarajevo became a world war.</strong> As you read, sort every fact into one of two piles: did it build the tension, or did it help turn a crisis into a war?",
+      "readingTarget": "What caused World War I? How did competing for empire build tension among the great powers, and how did quarrels over land, a web of promises and fierce national pride turn one murder in Sarajevo into a world war?"
     },
     "vocabulary": [
-      "Imperialist Expansion",
-      "Scramble for Africa",
-      "Berlin Conference",
-      "Militarism",
-      "Powder Keg of Europe",
+      "Great Power",
+      "Imperialism",
+      "Moroccan Crises",
+      "Naval Race",
+      "Alsace-Lorraine",
+      "Balkans",
       "Balkan Wars",
-      "Franz Ferdinand",
-      "Gavrilo Princip",
-      "July Crisis",
       "Triple Alliance",
       "Triple Entente",
-      "Blank Check",
       "Mobilization",
       "Nationalism",
-      "Self-Determination"
+      "Blank Check",
+      "Ultimatum"
     ],
     "sections": [
       {
         "number": "1",
-        "label": "Contextualization",
-        "heading": "Europe, 1914 — A Continent Primed to Explode",
+        "label": "The Question",
+        "heading": "One Murder, a World War",
         "blocks": [
           {
             "type": "p",
-            "html": "Start with the question this whole topic exists to answer: <span class=\"kt\">why did one assassination become a world war?</span> Political murders were not rare in this era, presidents, kings, and an empress had been assassinated in the decades before 1914 without triggering general war. Something about Europe in 1914 turned this one into catastrophe."
+            "html": "Topic 7.1 ended with four old orders broken. Two of them, the Russian Empire and the Ottoman Empire, were finished off by one war. This topic asks how that war began."
           },
           {
             "type": "p",
-            "html": "Part of the answer comes straight from Topic 7.1. The <span class=\"kt\">Ottoman Empire</span> you just watched collapse had ruled southeastern Europe for centuries; its long retreat left a power vacuum in the <span class=\"kt\">Balkans</span>. New states, Serbia, Bulgaria, Romania, Greece, scrambled to fill it, while two great powers, Austria-Hungary and Russia, maneuvered behind them. The same imperial decline that ended Topic 7.1 loads the gun in Topic 7.2."
+            "html": "On the morning of 28 June 1914, Archduke <span class=\"kt\">Franz Ferdinand</span>, the man next in line to rule Austria-Hungary, rode through Sarajevo with his wife, Sophie. Sarajevo was the main city of Bosnia, which Austria-Hungary ruled. A nineteen-year-old student named <span class=\"kt\">Gavrilo Princip</span> stepped up to their car and shot them both. Five weeks later every <span class=\"kt\">great power</span> in Europe but Italy was at war. (The great powers were Europe's strongest states: Britain, France, Germany, Russia, Austria-Hungary and Italy.) By November the war had reached Africa, the Middle East and the Pacific."
           },
           {
             "type": "p",
-            "html": "Around that vacuum stood a Europe wound tight by forty years of pressure: empires competing for colonies and resources on every continent, armies and navies swollen by <span class=\"kt\">militarism</span>, two rival alliance blocs bound by secret promises, and publics taught by politicians and newspapers that national honor was worth a war. The powder was stacked long before anyone struck the spark."
+            "html": "Kings, an empress and presidents had been murdered in the twenty years before 1914, and none of those murders started a war. So why did this one? The answer has two parts. First, <strong>tension</strong>: the great powers were empires, competing with each other all over the world. Second, <strong>escalation</strong>: three more things took that tension and turned a crisis into a war: quarrels over land, a web of promises, and fierce pride in the nation. To escalate means to grow, step by step, into something bigger."
           }
         ],
         "callout": {
-          "label": "AP Thinking, Contextualization",
-          "raw": "<p>Strong AP writing situates 1914 in the longer story. <strong>The Balkan crisis of 1914 only makes sense against the Ottoman collapse (Topic 7.1), the imperial rivalries of Unit 6, and the nationalism unleashed by the revolutions of Unit 5. When you contextualize World War I, reach backward: the war's causes were decades in the making.</strong></p>"
+          "label": "AP Thinking, Causation",
+          "raw": "<p><strong>Two kinds of cause.</strong> Some causes build up over years and make a war possible. Others turn a crisis into a war, step by step. This reading sorts the causes of World War I into those two kinds: what built the tension, and what escalated it. Ask of every fact: which kind is this?</p>"
         }
       },
       {
         "number": "2",
-        "label": "Key Concept",
-        "heading": "Imperialist Expansion and Competition for Resources",
+        "label": "Tension: Empire",
+        "heading": "Competing for Empire",
         "blocks": [
           {
             "type": "p",
-            "html": "The first cause the CED names is <span class=\"kt\">imperialist expansion and competition for resources</span>. In the <span class=\"kt\">Scramble for Africa</span>, European powers seized nearly the entire continent in a generation; at the <span class=\"kt\">Berlin Conference</span> (1884–1885) they divided it on paper, without a single African representative in the room. Imperial competition became the normal mode of great-power politics: <span class=\"kt\">raw materials</span>, <span class=\"kt\">markets</span>, and <span class=\"kt\">strategic territory</span> were the scoreboard, and a rival's gain read as your loss."
+            "html": "By 1914 a handful of European states, with the United States and Japan, ruled empires that covered much of the world. (Unit 6 told how.) This is <span class=\"kt\">imperialism</span>: one state ruling other lands and peoples. In Africa, seven European states had claimed almost the whole continent; only Ethiopia and Liberia were still independent. There was little left to take without taking it from a rival. The powers wanted land, raw materials and markets: rubber, cotton, copper and, more and more, oil."
           },
           {
             "type": "p",
-            "html": "That competition repeatedly carried the powers to the edge of war. Germany twice challenged France's position in Morocco, in 1905 and again in 1911, when a German gunboat appeared off Agadir, and both crises ended with Europe's alliance blocs glaring at each other over a colonial dispute. Britain and Germany poured wealth into a <span class=\"kt\">naval arms race</span>, building rival fleets of dreadnought battleships. Imperialism taught two dangerous lessons: that great-power status required expansion, and that the next confrontation was always coming."
+            "html": "Germany had become one country only in 1871. It came late to empire, and its leaders wanted, as one of them put it in 1897, \"a place in the sun.\" Twice Germany challenged France over Morocco, in North Africa: the <span class=\"kt\">Moroccan Crises</span>. In 1905 the German emperor, Kaiser Wilhelm II, landed at Tangier and spoke up for Morocco's independence; at a conference the next year, Britain backed France. On 1 July 1911 a small German gunboat, the <em>Panther</em>, anchored off the Moroccan port of Agadir. Britain warned Germany in public to back off, and in November Germany accepted a slice of French land in central Africa and let France take Morocco."
+          },
+          {
+            "type": "p",
+            "html": "War was avoided both times. But each crisis pushed Britain and France closer together and left Germany feeling surrounded."
+          },
+          {
+            "type": "p",
+            "html": "Germany was also building a battle fleet. Britain depended on its navy to protect its islands and its empire, so it answered with a new kind of battleship, HMS <em>Dreadnought</em>, in 1906, and raced to build more of them than Germany could. This <span class=\"kt\">naval race</span> was a contest for power at sea. Britain stayed ahead, but it now saw Germany as its main rival."
+          },
+          {
+            "type": "pull",
+            "html": "Competing for empire did not start the war. It taught the great powers to see each other as rivals."
           }
         ],
         "callout": {
           "label": "AP Thinking, Causation",
-          "raw": "<p>Imperial competition is a <strong>long-term cause</strong>, powder, not spark. <strong>On the exam, connect it to the outbreak of war through a mechanism: colonial crises (Morocco 1905, 1911) hardened the alliance blocs, the naval race militarized Anglo-German rivalry, and decades of competition normalized the idea that great powers settle scores by force.</strong></p>"
+          "raw": "<p><strong>A cause needs a mechanism.</strong> \"Imperialism caused World War I\" is too thin. Say how it worked: \"Competing for colonies brought Germany and France near war over Morocco twice, and each crisis pushed Britain and France closer together, so the great powers came to see each other as rivals.\"</p>"
         }
       },
       {
         "number": "3",
-        "label": "Key Concept",
-        "heading": "The Balkans, the Spark, and the Flawed Alliance System",
+        "label": "Escalation 1: Land",
+        "heading": "Quarrels over Land",
         "blocks": [
           {
             "type": "p",
-            "html": "Europeans called the Balkans the <span class=\"kt\">'powder keg of Europe'</span>, and the label was earned. As Ottoman power receded, <span class=\"kt\">Serb, Bulgarian, and Romanian nationalism</span> rose to claim the space, and the <span class=\"kt\">Balkan Wars</span> (1912–1913) redrew the regional map twice in two years. Serbia emerged enlarged and emboldened; Austria-Hungary, a multiethnic empire with millions of South Slav subjects, watched Serbian ambition as an existential threat; Russia stood behind Serbia as patron and protector."
+            "html": "Some quarrels were inside Europe. In 1871 Germany had taken <span class=\"kt\">Alsace-Lorraine</span>, two border provinces, from France, and the French had not forgotten it."
           },
           {
             "type": "p",
-            "html": "The spark came on 28 June 1914, when <span class=\"kt\">Gavrilo Princip</span>, a Bosnian Serb nationalist, assassinated <span class=\"kt\">Archduke Franz Ferdinand</span>, heir to the Austro-Hungarian throne, in Sarajevo. Vienna blamed Serbia, secured Germany's unconditional backing, the famous <span class=\"kt\">'blank check'</span>, issued an ultimatum drafted to be refused, and on 28 July <span class=\"kt\">declared war on Serbia</span>. On its own, this was a third Balkan crisis in three years."
+            "html": "The hottest quarrel was in the <span class=\"kt\">Balkans</span>, the mountainous southeast corner of Europe, where the Ottoman Empire had been losing land for a century (Topic 7.1). Austria-Hungary had run Bosnia since 1878, and in 1908 it annexed it, making it officially part of the empire. Next door, Serbia wanted Bosnia's South Slavs, people who spoke a language close to its own, in a bigger Serbia, and it was furious. Russia, Serbia's protector, had to back down when Germany stood by Austria-Hungary."
           },
           {
             "type": "p",
-            "html": "The <span class=\"kt\">flawed alliance system</span> made sure it did not stay regional. Europe stood divided into the <span class=\"kt\">Triple Alliance</span> (Germany, Austria-Hungary, Italy) and the <span class=\"kt\">Triple Entente</span> (France, Russia, Britain), bound by <span class=\"kt\">secret commitments</span> and watching each other with mutual suspicion. Russia <span class=\"kt\">mobilized</span> to back Serbia; Germany declared war on Russia, then on Russia's ally France; Germany's invasion route ran through neutral Belgium, which brought Britain in. In one week of August 1914, a chain reaction of alliance obligations turned a regional conflict into a <span class=\"kt\">global conflict</span>, exactly the escalation the CED describes."
+            "html": "Then came the <span class=\"kt\">Balkan Wars</span> of 1912 and 1913. Serbia and its neighbors took almost all of the Ottomans' land in Europe, then fought each other over it. Serbia's territory nearly doubled. To Austria-Hungary, an empire of many peoples, a bigger and bolder Serbia looked like a danger to its own survival. And Russia did not want to back down a second time."
+          },
+          {
+            "type": "p",
+            "html": "Each of these Balkan crises was settled without a war among the great powers: in 1908, and again in 1912 and 1913. In 1914 one was not."
           }
         ],
         "callout": {
           "label": "AP Thinking, Causation",
-          "raw": "<p>Keep the escalation chain in order, it is the skeleton of any 7.2 essay: <strong>assassination (28 June) → ultimatum and blank check (July) → Austria-Hungary declares war on Serbia (28 July) → Russian mobilization → German declarations on Russia and France → invasion of Belgium → Britain enters (4 August). Each link is an alliance commitment doing exactly what it promised, that is what made the system 'flawed': it was designed to deter a war and instead guaranteed its spread.</strong></p>"
+          "raw": "<p><strong>How a regional quarrel escalates.</strong> Serbia was a small state, but it had a great power behind it, Russia. Its rival, Austria-Hungary, had a great power behind it too, Germany. A quarrel over land in the Balkans could pull the great powers in.</p>"
         }
       },
       {
         "number": "4",
-        "label": "Key Concept",
-        "heading": "Intense Nationalism — and the Problem of Weighing Causes",
+        "label": "Escalation 2: Promises",
+        "heading": "A Web of Promises",
         "blocks": [
           {
             "type": "p",
-            "html": "Running through every other cause was <span class=\"kt\">intense nationalism</span>. In the great powers, national pride fueled <span class=\"kt\">militarism</span>: Germany demanded its 'place in the sun,' France nursed the loss of Alsace-Lorraine, and mass-circulation newspapers <span class=\"kt\">demonized rival nations</span> until compromise looked like cowardice. In the Balkans, nationalism took the form of <span class=\"kt\">self-determination movements</span>: Princip killed the Archduke in the name of South Slavs who wanted out of Austria-Hungary. Nationalism was the accelerant, it made imperial rivalry prouder, regional conflict fiercer, and every alliance obligation feel like a matter of national honor."
+            "html": "By 1914 the great powers had split into two groups. Germany and Austria-Hungary had been allies since 1879, and Italy joined them in 1882: the <span class=\"kt\">Triple Alliance</span>. France and Russia became allies in 1894. Britain settled its old quarrels over colonies with France in 1904 and with Russia in 1907, and the three became known as the <span class=\"kt\">Triple Entente</span>. (Entente is French for \"understanding.\")"
           },
           {
             "type": "p",
-            "html": "So which cause mattered most? Historians have argued for a century, and the AP exam invites you into the argument. Was the <span class=\"kt\">alliance system</span> the decisive escalator, the machine that turned one murder into general war? Or was the machine only dangerous because <span class=\"kt\">nationalism</span> and <span class=\"kt\">imperial rivalry</span> had loaded it? Notice the structure of the question: it is the same <span class=\"kt\">powder versus spark</span> distinction you practiced in Topic 7.1 with internal and external factors, and it returns in Topic 7.9, the causation capstone of this unit."
+            "html": "The alliances were meant to keep the peace by scaring rivals out of starting a war. But the system had flaws. It tied every local quarrel to the whole of Europe: a war between Austria-Hungary and Serbia could pull in Russia, then Germany, then France. Some promises were secret, so no one was sure what the other side would do. Britain's agreements were not promises to fight at all, so Germany could hope that Britain would stay out. And the generals' war plans ran on fixed timetables."
+          },
+          {
+            "type": "p",
+            "html": "Germany's plan for a war with Russia was to strike France first, through neutral Belgium, and beat France before Russia's huge army was ready. So once Russia began <span class=\"kt\">mobilization</span>, calling up its soldiers and moving them toward its borders, Germany's generals believed they could not afford to wait."
           }
         ],
         "callout": {
-          "label": "AP Thinking, Argumentation",
-          "raw": "<p>A strong relative-significance argument does three things: <strong>takes a clear position (\"the flawed alliance system was the most significant cause\"), supports it with specific evidence (the blank check, the mobilization chain of August 1914), and addresses the alternative (the assassination was a spark that the alliance system, not nationalism alone, converted into global war). Ranking causes without defending the ranking is description, not argument.</strong></p>"
+          "label": "AP Thinking, Causation",
+          "raw": "<p><strong>Promises are not machines.</strong> The alliances did not start the war by themselves; leaders still chose at every step. What the alliances did was make each choice bigger: a decision about Serbia became a decision about Russia, Germany, France and Britain.</p>"
+        }
+      },
+      {
+        "number": "5",
+        "label": "Escalation 3: Pride",
+        "heading": "Pride in the Nation",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "<span class=\"kt\">Nationalism</span>, fierce loyalty to and pride in one's nation, ran through all of it, and it meant different things to different people."
+          },
+          {
+            "type": "p",
+            "html": "In the Balkans it meant peoples who wanted a nation of their own. Gavrilo Princip belonged to Young Bosnia, a group of students who wanted Bosnia's South Slavs out of Austria-Hungary and joined to Serbia. Officers of a secret Serbian society called the Black Hand gave Princip and his friends pistols and bombs."
+          },
+          {
+            "type": "p",
+            "html": "To the rulers of Austria-Hungary, that same nationalism was a threat. Their empire held Germans, Hungarians, Czechs, Poles, Croats, Serbs and many other peoples. If the South Slavs broke away, others might follow."
+          },
+          {
+            "type": "p",
+            "html": "Among the great powers, nationalism meant pride. Newspapers sneered at rival nations. Leaders believed that backing down in a crisis would make their country look weak and cost it its place as a great power. In July 1914, few leaders were willing to be the one who backed down."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Causation",
+          "raw": "<p><strong>One cause, two sides.</strong> Nationalism pushed toward war from both directions: South Slav nationalists wanted out of Austria-Hungary, and Austria-Hungary's rulers decided they had to crush that danger. When you use the word, say whose nationalism you mean.</p>"
+        }
+      },
+      {
+        "number": "6",
+        "label": "The Process",
+        "heading": "Five Weeks in 1914",
+        "blocks": [
+          {
+            "type": "pull",
+            "html": "Each step was a decision, and each decision set off the next."
+          },
+          {
+            "type": "p",
+            "html": "After the murder, Austria-Hungary's leaders decided to punish Serbia, which they blamed. First they asked Germany. On 5 and 6 July Germany promised that it would \"faithfully stand by Austria-Hungary.\" Historians call this promise the <span class=\"kt\">Blank Check</span>, like a signed check with the amount left blank: Austria-Hungary could decide what to do about Serbia, knowing Germany would back it."
+          },
+          {
+            "type": "p",
+            "html": "On 23 July Austria-Hungary sent Serbia an <span class=\"kt\">ultimatum</span>, a list of demands with a deadline: 48 hours. Its leaders expected Serbia to refuse. On 25 July Serbia accepted most of the demands but refused one: it would not let Austro-Hungarian officials take part in an investigation inside Serbia. Austria-Hungary broke off relations, and on 28 July it declared war on Serbia."
+          },
+          {
+            "type": "p",
+            "html": "Now the web of promises pulled. Russia backed Serbia, and on 30 July it ordered its whole army to mobilize. On 1 August Germany declared war on Russia, and France, Russia's ally, began to mobilize. On 3 August Germany declared war on France. On 4 August German armies crossed into Belgium on their way to France. Britain had promised in 1839 to protect Belgium's neutrality, and that night Britain declared war on Germany."
+          },
+          {
+            "type": "p",
+            "html": "Not every promise held. Italy, Germany's ally, declared itself neutral, saying its alliance was for defense only, and in 1915 it joined the other side. The alliances did not decide alone. Leaders made choices at every step, but the alliances and the war plans made each choice harder to stop."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Developments and Processes",
+          "raw": "<p><strong>Explain a process, not a list.</strong> A process is a chain in which each step causes the next. Link the steps with words like <em>so</em>, <em>because</em> and <em>which led to</em>: \"Germany promised to back Austria-Hungary, <em>so</em> Austria-Hungary sent Serbia an ultimatum it expected Serbia to refuse. Russia backed Serbia and mobilized, <em>which led</em> Germany, with its plan to strike France first, to declare war on Russia and then on France.\"</p>"
+        }
+      },
+      {
+        "number": "7",
+        "label": "Global Conflict",
+        "heading": "A World War, and What It Left",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "Because the great powers were empires, a European war became a world war almost at once. When Britain declared war, India, Canada, Australia, New Zealand and South Africa were at war too, because Britain spoke for them. In August, British and French colonial troops invaded the German colony of Togoland in West Africa. Japan, Britain's ally, declared war on Germany on 23 August and took Germany's colonies in China and the Pacific. At the end of October the Ottoman Empire joined Germany, and the war spread to the Middle East. In September, soldiers of the Indian Army landed at Marseille, in southern France, to fight in Europe."
+          },
+          {
+            "type": "p",
+            "html": "Imperialism had built the tension. Now the empires carried the war around the world."
+          },
+          {
+            "type": "p",
+            "html": "The war's consequences are the story of the topics that follow. About 9 million soldiers were killed (Topic 7.3). Four empires fell: the Russian, German, Austro-Hungarian and Ottoman (Topic 7.1 told two of those stories). Britain and France took over Germany's colonies and the Ottomans' Arab lands (Topic 7.5). Europe came out of the war deep in debt (Topic 7.4). And the peace itself helped cause the next war (Topic 7.6)."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Causation",
+          "raw": "<p><strong>Return to the question.</strong> Why did one murder become a world war? A full answer has both parts: competing for empire built the tension, and quarrels over land, a web of promises and fierce national pride escalated it. Then it adds the last step: because the powers were empires, their war became a world war.</p>"
         }
       }
     ],
-    "takeaway": "World War I had four braided causes, and the CED names them all in one sentence. <strong>Imperialist expansion and competition for resources</strong>, the Scramble for Africa, the Berlin Conference, the Moroccan crises, the naval race, made rivalry the normal state of great-power politics. <strong>Territorial and regional conflicts</strong> concentrated that rivalry in the Balkans, the powder keg left behind by Ottoman decline, where the Balkan Wars (1912–1913) and the assassination of <strong>Archduke Franz Ferdinand</strong> (28 June 1914) supplied the spark. The <strong>flawed alliance system</strong>, Triple Alliance vs. Triple Entente, blank check, mobilization chain, escalated Austria-Hungary's war on Serbia into a general European war within a week. And <strong>intense nationalism</strong> accelerated everything: great-power pride, militarism, demonized rivals, and Balkan self-determination movements. One assassination became a global conflict because all four causes were already in place, your job is to explain how they combined, and to argue which mattered most.",
+    "takeaway": "Competing for <strong>empire</strong> (Africa, the Moroccan Crises, the naval race) built the tension among the great powers. Three more causes escalated it. <strong>Quarrels over land</strong>: Alsace-Lorraine, Bosnia and the Balkan Wars. <strong>A web of promises</strong>: the Triple Alliance and the Triple Entente, secret terms, and war plans that ran on timetables. <strong>Fierce national pride</strong>: South Slav nationalists against Austria-Hungary, and great powers that would not back down. In five weeks the murder in Sarajevo became a war among the great powers: the Blank Check, the ultimatum, Russia's mobilization, Germany's declarations of war, and the invasion of Belgium that brought Britain in. Because the powers were empires, the war spread to Africa, the Middle East and the Pacific. One murder, a world war.",
     "checkBadge": "Check Your Thinking",
-    "checkTitle": "Three Questions, Three AP Skills",
+    "checkTitle": "Three Questions, Tension and Escalation",
     "questions": [
       {
-        "num": "1",
+        "num": "01",
         "skill": "Causation",
-        "text": "Trace the escalation chain of the July Crisis: explain, step by step, how the assassination of Archduke Franz Ferdinand became a war involving all the European great powers. Your answer must name both alliance blocs and at least one specific commitment (such as the blank check or Russian mobilization).",
-        "placeholder": "After the assassination, Austria-Hungary... then Russia... then Germany... then Britain... because..."
+        "text": "Explain how competing for empire contributed to World War I in TWO ways: how it built tension among the great powers before 1914, and how it helped turn a war in Europe into a world war. Use one example for each.",
+        "placeholder": "Before 1914, competing for empire built tension because... For example... In 1914 the war became a world war because..."
       },
       {
-        "num": "2",
-        "skill": "Contextualization",
-        "text": "Explain how the Ottoman collapse you studied in Topic 7.1 helped create the conditions for the crisis of 1914. What did Ottoman decline leave behind in the Balkans, and which powers and nationalist movements competed to fill the space?",
-        "placeholder": "Ottoman decline left... In the vacuum, Serbia and other Balkan states... while Austria-Hungary and Russia..."
+        "num": "02",
+        "skill": "Developments and Processes",
+        "text": "Explain the process by which the murder in Sarajevo on 28 June 1914 became a war among the great powers. Put at least FOUR steps in order and link each one to the next. Then name the cause (quarrels over land, the web of promises, or national pride) at work in ONE of your steps.",
+        "placeholder": "First... so... which led to... then... In the step where..., the cause at work was..."
       },
       {
-        "num": "3",
-        "skill": "Argumentation",
-        "text": "Write a one-sentence claim answering this question: Which cause of World War I was most significant, imperialist competition, regional conflict in the Balkans, the flawed alliance system, or intense nationalism? Then provide one specific piece of evidence that supports your claim.",
-        "placeholder": "State your one-sentence claim, then provide one specific piece of evidence..."
+        "num": "03",
+        "skill": "Causation",
+        "text": "Which did the most to turn the murder into a war among the great powers: quarrels over land, the web of promises, or fierce national pride? Write a one-sentence claim, then support it with one piece of evidence from the reading.",
+        "placeholder": "The cause that did the most was... because... For example..."
       }
     ],
-    "builderBody": "Build a prompt to share your thinking with your AI Coach. The coach will give you feedback on your historical reasoning, suggest stronger evidence, and push your analysis deeper.",
     "submitNote": "Organize your thinking here, submit your final work in Canvas.",
-    "footerNote": "Topic 7.2, Causes of World War I",
+    "footerNote": "",
     "navPrev": {
       "href": "#",
-      "label": "← Map &amp; Geography"
+      "label": "&#8592; Map &amp; Geography"
     },
     "navNext": {
       "href": "#",
-      "label": "Content Delivery →"
+      "label": "Content Delivery &#8594;"
     },
     "lessonFile": "",
-    "padQuestionNumbers": false,
+    "padQuestionNumbers": true
   },
   "7.3": {
     "topicKey": "7.3",
