@@ -541,7 +541,7 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'Model the skill out loud. Contextualization means placing one development inside the bigger story that explains it. The development: the tsar fell in February 1917. The question that makes it a skill: why then, and not in 1905?',
           'In 1904 and 1905 Russia lost a war to Japan. In January 1905 troops fired on workers marching peacefully to the tsar\'s palace with a petition, a day remembered as Bloody Sunday. Strikes and revolts spread, and Nicholas II agreed to an elected parliament, the Duma, but kept the final say. He survived: the army stayed loyal.',
-          'By 1917 the grievances were the same: a tsar who ruled alone, peasants who wanted land. What was new was the war. Russia mobilized more than 15 million men; by 1917 millions had been killed, wounded or captured. Trains carried soldiers and shells instead of food, and prices in the cities soared. The war broke the army that had saved the tsar in 1905.',
+          'By 1917 the grievances were the same: a tsar who ruled alone, peasants who wanted land. What was new was the war. Russia mobilized about 15 million men; by 1917 millions had been killed, wounded or captured. Trains carried soldiers and shells instead of food, and prices in the cities soared. The war broke the army that had saved the tsar in 1905.',
           'The other rows show the same war hitting other old orders: the Ottoman sultanate, the German Kaiser, the Habsburg empire. Why the war started is 7.2\'s question; here it is only the context.'
         ],
         ask: 'Say it in one sentence: why 1917 and not 1905?',

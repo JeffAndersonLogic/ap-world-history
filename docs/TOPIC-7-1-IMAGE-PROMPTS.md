@@ -7,7 +7,7 @@ Chinese city, a dry-season cane field in Mexico, a snowy bread line in Petrograd
 sea off Istanbul and an autumn street in Ankara. Together they carry the story's spine: pressure
 from outside, pressure from inside, old orders breaking, and much kept going.
 
-## Status: not generated yet (the generator was down)
+## Status: one made, none placed (the generator was down, then out of credits)
 
 **No picture in this file has been made.** On 2026-12-15 every call to Canva's image generator,
 including a one-line test prompt, failed with the same error on Canva's side ("Structured content
@@ -15,6 +15,8 @@ does not match the tool's output schema: data must have required property 'jobId
 Face route was tried as well: the public FLUX Space refused an anonymous request for lack of free
 GPU quota, and running it on paid Hugging Face hardware would have spent Jeff's money without his
 say-so, so it was not done. The build container has no image key of its own.
+
+**Update, 2026-12-16.** Canva's generator worked once more. Prompt 4, the Petrograd bread line, was generated and is in Jeff's Canva account (media id `MAHd2YE-Mb4`, 2720 by 1536 pixels). The next five calls failed again, and Canva then refused a design job with "Not enough AI credits", which is the likely reason. The build container can reach only a 198-pixel thumbnail of the one picture made, so it is not in the repository, and it has not had its full-size check against the list below. To use it: open it in Canva, download it, check it at full size, and save it as `assets/images/topics/7-1/petrograd-bread-line-1917.jpg`.
 
 So the deck ships without these six pictures. Each planned slot is named in the table at the end,
 and `teacher/data/topic-7-1-presentation-assets.js` lists the same plan, commented out, so placing a
@@ -137,9 +139,9 @@ lettering.
 
 | # | Scene | File (planned) | Slide | Status |
 |---|---|---|---|---|
-| 1 | Forbidden City, summer 1900 | `forbidden-city-1900.jpg` | `question` | Not generated, generator down |
-| 2 | Queue cutting, winter 1912 | `queue-cutting-1912.jpg` | `china` | Not generated, generator down |
-| 3 | Morelos hacienda, about 1912 | `morelos-hacienda-1912.jpg` | `mexico` | Not generated, generator down |
-| 4 | Petrograd bread line, February 1917 | `petrograd-bread-line-1917.jpg` | `russia` | Not generated, generator down |
-| 5 | Allied fleet in the Bosphorus, November 1918 | `bosphorus-fleet-1918.jpg` | `ottomans` | Not generated, generator down |
-| 6 | Ankara, October 1923 | `ankara-1923.jpg` | `close` | Not generated, generator down |
+| 1 | Forbidden City, summer 1900 | `forbidden-city-1900.jpg` | `question` | Not generated: generator down, then out of Canva AI credits |
+| 2 | Queue cutting, winter 1912 | `queue-cutting-1912.jpg` | `china` | Not generated: generator down, then out of Canva AI credits |
+| 3 | Morelos hacienda, about 1912 | `morelos-hacienda-1912.jpg` | `mexico` | Not generated: generator down, then out of Canva AI credits |
+| 4 | Petrograd bread line, February 1917 | `petrograd-bread-line-1917.jpg` | `revolutions` | Generated 2026-12-16 in Jeff's Canva (media `MAHd2YE-Mb4`); download and full-size check still to do |
+| 5 | Allied fleet in the Bosphorus, November 1918 | `bosphorus-fleet-1918.jpg` | `ottomans` | Not generated: generator down, then out of Canva AI credits |
+| 6 | Ankara, October 1923 | `ankara-1923.jpg` | `close` | Not generated: generator down, then out of Canva AI credits |
