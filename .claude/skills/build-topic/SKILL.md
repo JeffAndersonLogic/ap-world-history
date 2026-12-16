@@ -573,6 +573,16 @@ defect definition below, and tell it to find errors, not to confirm the work.
    - **History** on the session's default (top) model, with no `model` override: source-to-claim
      fit, quotations against the original texts, and captions against holders' catalogues are
      where a weaker reviewer misses errors that reach students.
+     **A topic that rests on one historian's case study** (Jeff, 2026-12-15): when a claim on the
+     student's page rests on one scholar's study of one place, and no second source says the same
+     thing (6.7's Sicilian wives rest on Linda Reeder's study of one town, Sutera), the builder
+     names that source in the pass 1 history reviewer's launch prompt, with a link, and tells the
+     reviewer to read it in full (the article or chapter itself, not an abstract, a review or
+     a summary) and to check every claim built on it against its pages. Name the source only,
+     never the builder's reading of it. 6.7's third and fourth passes each found an error in the
+     same Sicily paragraph (wives "ran the farm"; managing money was a "new" role), both of which
+     the article contradicts on its own pages, because until then the story and the reviewers had
+     worked from summaries of it.
    If Jeff ever wants the history reviewer on the cheaper model too, it is the same one-word
    change; record it in the Decisions file first.
 3. **A reviewer cut off by a usage limit is resumed, not relaunched.** Its work is saved; send

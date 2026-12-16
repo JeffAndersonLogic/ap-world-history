@@ -343,9 +343,10 @@ function sharpen(s){
 
 function beready(kind,mode,middle,s,t,defTheme){
   const theme=themeOf(t,defTheme);
-  const time=t.time===false?'':esc(t.time||'4 minutes');
+  /* No minute count on a projected slide (Jeff, 2026-12-15): the four-minute
+     chip that stood here is gone; BeReady's time lives in the run of show. */
   const notes=t.noNotes===false?'':'No notes';
-  const pills=(time||notes)?`<div class="bht-pills">${time?`<span class="fill">${time}</span>`:''}${notes?`<span>${notes}</span>`:''}</div>`:'';
+  const pills=notes?`<div class="bht-pills"><span>${notes}</span></div>`:'';
   const eb=s.eyebrow||`BeReady · ${mode}`;
   const turn=t.turn?`<div class="bht-turn"><div>${esc(t.turnLabel||'The turn')}</div><p>${rich(t.turn)}</p></div>`:'';
   return board(kind,theme,`<div class="bht-br"><div class="bht-br-top"><div class="bht-col"><div class="bht-eb">${esc(eb)}</div>${title(s)}${pills}</div><div class="bht-br-mid">${middle}</div></div>${turn}</div>`);
