@@ -111,3 +111,7 @@ Pass 1 trend: 7 page-truth and 5 history defects; 11 accepted, 1 rejected. Two w
 | H3 | Model answer: Britain "ruled India directly under the Crown" ignores the princely states | **Fixed.** "The Crown took over the government of British India, while the princes kept their states under British oversight." |
 
 Pass 2 trend: 7 page-truth and 3 history defects (all three history findings low severity, no wrong date or number); 9 accepted in full, 1 accepted in part. Pass 1 was 12.
+
+### Pass 3 (2026-12-16): fresh reviewers on packet 3
+
+Both pass 3 reviewers were cut off by the account's usage limit before reporting; after the limit reset they were resumed from their saved work, not relaunched (build-topic 9C, step 3).
