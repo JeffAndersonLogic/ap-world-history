@@ -233,7 +233,7 @@ window.BEHISTORICAL_LESSON = {
           "**Corroborate** (find evidence that agrees): it reached China, Argentina, Egypt, the Niger Delta and the Congo.",
           "**Qualify** (limit the claim to fit evidence that argues back): reaching people is not ruling them. Where conquest came, as in the Congo and India, new rulers went deeper.",
           "**Modify** (rewrite the claim to fit all the evidence): add the part that argued back. Other rankings can be defended, by their yardstick and their evidence.",
-          "**One last scene:** in 1898 a French expedition and a British army met at Fashoda, on the upper Nile, both claiming it, and France backed down. By 1914 the competitors would turn on each other. That is Unit 7."
+          "**One last scene:** in 1898 a French expedition and a British-led army met at Fashoda, on the upper Nile, both claiming it, and France backed down. By 1914 the competitors would turn on each other. That is Unit 7."
         ],
         image: { title: "", url: "", sourceUrl: "", caption: "BeHistorical topic artwork, not a historical picture." }
       }

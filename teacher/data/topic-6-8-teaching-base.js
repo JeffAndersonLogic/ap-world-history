@@ -862,8 +862,8 @@ window.BEHISTORICAL_TEACHING = {
           'Hand off to Unit 7'
         ],
         land: [
-          'The picture is an AI reconstruction of Fashoda on the White Nile in 1898: French officers and West African soldiers by a mud-brick fort under a French flag, and a British steamer on the river. It is a scene, not evidence.',
-          'In 1898 a small French expedition and a British army met at Fashoda, on the upper Nile, both claiming it, and France backed down. The empires were built in competition. By 1914 the competitors would turn on each other. That is Unit 7. Name it; do not teach it.',
+          'The picture is an AI reconstruction of Fashoda on the White Nile in 1898: French officers and West African soldiers by a mud-brick fort under a French flag, and a steamer on the river. It is a scene, not evidence.',
+          'In 1898 a small French expedition and a British-led army met at Fashoda, on the upper Nile, both claiming it, and France backed down. The empires were built in competition. By 1914 the competitors would turn on each other. That is Unit 7. Name it; do not teach it.',
           'The sentence on the slide is the method that answers learning objective I: weigh the effects with a yardstick, and let the evidence argue back.'
         ],
         ask: 'What is the one-sentence answer to Topic 6.8?',
