@@ -2,6 +2,8 @@
 
 **Status: Delegated to the independent reviewer loop (Jeff's standing rule of 2026-10-12).**
 
+**Resume here (2026-12-16):** Phases 0 to 8 done and pushed (Phase 8: Unit 6 has no class dates, so none were added). Phase 9 review pass 1 launched; next: fix and log its findings in the claim ledger, run fresh passes until one is clean, then the topic-audit record and `npm run build:audit-index`. Class Pulse model answers are on the same branch name in AndersonLogic-OS.
+
 Drafted 2026-12-15 from the CED source file, for the build Jeff started with "Build BeHistorical 6.8.
 Create 5-6 photorealistic cinematic historical recreations that minimize repetition and are historically
 accurate, or since this is a capstone topic reuse images from throughout the unit. Also come up with 5
