@@ -337,6 +337,15 @@ const DECKS = [
     ],
     student: 'assets/data/presentations/topic-6-7-student.js',
     backUrl: 'lesson-6-7-effects-of-migration.html#lecture'
+  },
+  {
+    key: '6.8',
+    sources: [
+      'teacher/data/topic-6-8-teaching-base.js',
+      'teacher/data/topic-6-8-presentation-assets.js'
+    ],
+    student: 'assets/data/presentations/topic-6-8-student.js',
+    backUrl: 'lesson-6-8-causation-in-the-imperial-age.html#lecture'
   }
 ];
 
@@ -551,7 +560,8 @@ function buildDeck(deck) {
     '6.4': topic31Slides,
     '6.5': topic31Slides,
     '6.6': topic31Slides,
-    '6.7': topic31Slides
+    '6.7': topic31Slides,
+    '6.8': topic31Slides
   };
   return {
     meta: {

@@ -42,7 +42,7 @@ window.BEHISTORICAL_LESSON = {
     },
     {
       target: "I can explain how one effect of imperialism helped cause another.",
-      kc: "Causation, effects that set off effects"
+      kc: "Causation, effects that helped cause other effects"
     },
     {
       target: "I can argue which effect of imperialism mattered most, then corroborate, qualify or modify my claim with evidence that agrees or argues back.",
@@ -139,7 +139,7 @@ window.BEHISTORICAL_LESSON = {
 
   deepReading: {
     title: "Weighing the Effects of Empire",
-    desc: "A deeper companion on how historians decide which effect of imperialism mattered most: why the answer depends on the yardstick, how one effect set off another, and how a strong claim takes in the evidence that argues against it. Optional.",
+    desc: "A deeper companion on how historians decide which effect of imperialism mattered most: why the answer depends on the yardstick, how one effect helped set off another, and how a strong claim takes in the evidence that argues against it. Optional.",
     url: "deep-reading-topic-6-8-causation-in-the-imperial-age.html"
   },
 

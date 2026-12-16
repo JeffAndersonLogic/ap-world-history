@@ -54,7 +54,7 @@ content, they are the unit's big statements, gathered for the argument:
   evidence that argues back, and **modifies** the sentence into a more complex claim. Students then do
   the same to a claim of their own (Skill Builder, Checkpoint 2). The CED's four bullets under 6.D are
   carried this way: multiple variables (the three yardsticks), connections across the unit (one effect
-  set off another), and why a claim is or is not effective (the qualified claim is stronger than the
+  helped set off another), and why a claim is or is not effective (the qualified claim is stronger than the
   first one).
 - **Thematic focus:** none printed on the topic page.
 - **Illustrative examples:** none. The CED gives 6.8 no illustrative examples; its evidence is the
@@ -209,7 +209,7 @@ new rulers come first where conquest came: people lost the right to make their o
 it is close: the pattern of trade, the Congress's question and the enclaves all outlasted 1900. And the
 effects were tied together: factories wanted raw materials and buyers; states and companies took land and
 set terms to get them; people pushed back; and plantations and mines that needed workers pulled millions
-of migrants, many of them indentured after slavery ended. **One effect set off the others.** That is a
+of migrants, many of them indentured after slavery ended. **One effect helped set off the others.** That is a
 reason to rank it higher.
 
 **VI. Make the argument (6.D).** Here is one claim, tested in the open.
@@ -222,7 +222,7 @@ reason to rank it higher.
   and in the Congo forced the work. And the gains went "to some."
 - **Modify** (the claim rewritten to fit all the evidence): "While imperialism had many effects, including
   new rulers and new migrations, the most significant was a new world economy built around the factories,
-  because it reached even lands no empire ruled and set off the conquests and migrations; where it came
+  because it reached even lands no empire ruled and helped set off the conquests and migrations; where it came
   with conquest, as in the Congo, it went deepest."
 
 The modified claim is longer, and it is **stronger**: it says what the evidence says, including the part
@@ -291,7 +291,7 @@ again with its source.
    (KC-5.3 band).
 10. **V · People on the move**: the streams and both ends, with the unit's pictures (KC-5.4 band).
 11. **VI · Weigh it**: the long shadow (how long each lasted); the yardstick board (retelling slide); one
-    effect set off the others (loop).
+    effect helped set off the others (loop).
 12. **VII · Make the argument**: the claim redlined (corroborate, qualify, modify); the Congo weighing post
     (picture) as the evidence that argues back; the podium (one defensible ranking, and others); the
     CED's sentence frame.
@@ -302,7 +302,7 @@ again with its source.
 
 **The yardstick board**: the four effects as rows, the three yardsticks as columns, each cell a short
 measured answer from the unit's evidence, and one verdict line underneath ("By how many, the economy; by
-how deep, new rulers where conquest came; one effect set off the others"). A student who can rebuild this
+how deep, new rulers where conquest came; one effect helped set off the others"). A student who can rebuild this
 board from memory can answer the learning objective. Marked `retelling: true`.
 
 ## 8. Owns / bridge-only (from the unit story map)
@@ -311,7 +311,7 @@ board from memory can answer the learning objective. Marked `retelling: true`.
   review Key Concepts (KC-5.1 to KC-5.4); the CED's sample activity.
 - **Bridge only:** every case is retrieved from 6.1 to 6.7 and retold in a sentence or two, never re-taught
   at length. The causes of imperialism (6.1's ideologies, 6.5's economic motives) are not this topic's
-  question; the story names "one effect set off the others" but does not rank causes.
+  question; the story names "one effect helped set off the others" but does not rank causes.
 - **Hands to Unit 7:** "The empires were built in competition. By 1914, the competitors turned on each
   other." Fashoda is named in one line and not taught.
 - **No BeInTheRoom scenario** (Jeff's rule of 2026-11-11); the placeholder says the unit's summary topic
