@@ -17,7 +17,7 @@ const scenarios = [
     id: '7.1', unit: '7', topicTitle: 'Shifting Power After 1900', file: 'the-petrograd-order.html',
     title: 'The *Petrograd Order*', location: 'Petrograd Soviet meeting hall', date: 'March 1917',
     lessonUrl: '../../unit-7/lesson-7-1-shifting-power.html',
-    alignment: { theme: 'Governance (GOV)', objective: 'Explain how internal and external factors contributed to political change and the collapse of empires after 1900.', skill: 'Causation and comparison', keyConcepts: ['KC-6.2.I', 'KC-6.2.I.A–C', 'Imperial collapse and revolution'] },
+    alignment: { theme: 'Governance (GOV)', objective: 'Explain how internal and external factors contributed to change in various states after 1900.', skill: 'Continuity and change, with contextualization', keyConcepts: ['KC-6.2.I', 'KC-6.2.I.A', 'KC-6.2.II.D'] },
     premise: [
       'The tsar has abdicated after military defeats, food shortages, strikes, and mutiny. A Provisional Government claims legal authority, while the Petrograd Soviet represents workers and soldiers and can influence the capital’s armed forces.',
       'Russia remains at war. Peasants demand land, urban workers demand food and control, and soldiers question whether officers can order them against civilians. The state is not replaced by one clear successor; power is divided between institutions with different sources of legitimacy.',
@@ -57,7 +57,7 @@ const scenarios = [
         O('elections', 'Elections first', 'Protect civil liberties and schedule the constituent assembly before structural decrees.', 'A nationally elected body gains authority to settle major questions.', 'Delay leaves war, land, and hunger unresolved.', 'Procedure builds legitimacy only if people can survive the wait.')
       ])
     ],
-    reflectionPrompt: 'Explain how one external and two internal factors caused the Russian imperial collapse. Compare Russia’s collapse with the fall of the Ottoman or Qing Empire.',
+    reflectionPrompt: 'Name one pressure from inside Russia and one from outside it that brought the tsar down, and explain how they worked together. Then name one thing that changed and one thing that kept going in Russia after 1917.',
     sources: [
       { label: 'Encyclopaedia Britannica, Russian Revolution', url: 'https://www.britannica.com/event/Russian-Revolution' },
       { label: 'Library of Congress, Russian Revolution collections', url: 'https://www.loc.gov/collections/russian-revolutionary-posters/' },

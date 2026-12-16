@@ -30,24 +30,24 @@ window.BEHISTORICAL_LESSON = {
     unit: "Unit 7: Global Conflict",
     topic: "Topic 7.1",
     title: "Shifting Power After 1900",
-    subtitle: "How internal and external factors brought down the Ottoman, Russian, and Qing empires — and how Mexico's revolution challenged the existing political and social order",
+    subtitle: "How pressure from inside and pressure from outside broke the Qing, Russian and Ottoman empires and the old order in Mexico, and what changed and what kept going when they fell",
     feedbackToolUrl: "https://student.magicschool.ai/s/login?joinCode=czwb9Q",
     canvasSubmissionNote: "Organize your thinking here, submit your final work in Canvas."
   },
 
   learningTargets: [
     {
-      target: "I can explain the internal and external factors that caused the collapse of the Ottoman, Russian, and Qing empires.",
+      target: "I can explain how internal and external factors worked together to bring down the Qing, Russian and Ottoman empires.",
       kc: "KC-6.2.I.A",
       theme: "Governance"
     },
     {
-      target: "I can explain how political crisis in Russia led to communist revolution in 1917.",
+      target: "I can explain how a political crisis in Russia led, in two revolutions in 1917, to communist revolution, and what changed and what kept going.",
       kc: "KC-6.2.I.A",
       theme: "Governance"
     },
     {
-      target: "I can explain how the Mexican Revolution challenged the existing political and social order.",
+      target: "I can explain how a political crisis in Mexico became a revolution that challenged the existing political and social order, and what kept going.",
       kc: "KC-6.2.II.D",
       theme: "Governance"
     }
@@ -55,17 +55,17 @@ window.BEHISTORICAL_LESSON = {
 
   successCriteria: [
     {
-      criteria: "I can identify at least one internal factor and one external factor for each collapsing empire (Ottoman, Russian, Qing) and explain how the factors reinforced each other to bring the empire down.",
+      criteria: "I can name one pressure from inside and one pressure from outside for an empire that fell, each with a specific fact, and explain how the two worked together.",
       kc: "KC-6.2.I.A",
       theme: "Governance"
     },
     {
-      criteria: "I can trace the chain of political crisis in Russia, the Revolution of 1905, the February Revolution, the failure of the Provisional Government, and the October Revolution that brought Lenin and the Bolsheviks to power.",
+      criteria: "I can explain how the political crisis of February 1917 brought down the tsar and led, in October, to communist revolution, and name one change and one continuity, each with a fact.",
       kc: "KC-6.2.I.A",
       theme: "Governance"
     },
     {
-      criteria: "I can use specific evidence such as Porfirio Díaz's regime, Zapata and Villa, and the Constitution of 1917 to explain how the Mexican Revolution challenged the existing political and social order.",
+      criteria: "I can explain how the political crisis of 1910 in Mexico became a revolution, and name one change and one continuity, each with a fact.",
       kc: "KC-6.2.II.D",
       theme: "Governance"
     }
@@ -105,132 +105,128 @@ window.BEHISTORICAL_LESSON = {
   ],
 
   lecture: {
-    title: "Shifting Power After 1900: When Empires Fall",
-    intro: "Use these cards to track how the Western-dominated world order of 1900 began to crack, three land-based empires collapsing under combined internal and external pressure, and a revolution in Mexico challenging the existing political and social order.",
+    title: "Shifting Power After 1900: Pressure Inside, Pressure Outside",
+    intro: "Use these cards after the class slides. Each card takes one old order and asks the topic's two questions: what pushed from inside and from outside, and when it fell, what changed and what kept going.",
     videos: [
       {
-        title: "Heimler's History — AP World Topic 7.1",
+        title: "Heimler's History, AP World Topic 7.1",
         url: "https://www.youtube.com/results?search_query=Heimler+AP+World+7.1+Shifting+Power+After+1900",
         previewImage: "../assets/images/commons/world-1898-empires-colonies-territory-8ea39f.png",
-        prompt: "Watch for the internal and external factors behind the Ottoman, Russian, and Qing collapses, and for how the Mexican Revolution challenged the existing order."
+        prompt: "Watch for a pressure from inside and a pressure from outside on each old order, and for one thing that kept going after each fell."
       }
     ],
     segments: [
       {
         title: "The World in 1900",
         bullets: [
-          "At the beginning of the 20th century, **the West dominated the global political order**, industrialized Western states controlled colonies, capital, and sea lanes on every continent.",
-          "Three older **land-based empires**, the Ottoman, the Russian, and the Qing, were struggling to industrialize, reform, and hold restless populations together.",
-          "Each empire faced the same dangerous combination: **internal factors** (ethnic tension, weak institutions, peasant misery, demands for reform) and **external factors** (foreign imperialism, military defeat, global war)."
+          "In 1900 **the West dominated the global political order**: Britain, France, Germany, the other industrial powers of Western Europe and the United States ruled colonies on every inhabited continent.",
+          "Beside them stood four old orders: the **Qing** in China, the **Romanov** tsars in Russia, the **Ottoman** sultans, and **Porfirio Díaz** in Mexico. Between 1911 and 1923 all four fell.",
+          "Each broke when **internal factors** (pressure from inside) met **external factors** (pressure from outside). Neither kind alone brought any of them down."
         ],
         image: {
           title: "Empires and colonies of the world, 1898",
-          caption: "A world map of empires and colonies on the eve of the 20th century, Western dominance of the global political order at its height.",
+          caption: "A modern map drawn from the borders of 1898: where power sat at the start of the century.",
           url: "../assets/images/commons/world-1898-empires-colonies-territory-8ea39f.png",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:World_1898_empires_colonies_territory.png"
         }
       },
       {
-        title: "The Ottoman Collapse",
+        title: "China: Reform Too Late",
         bullets: [
-          "**Ethnic tensions** strained the multiethnic empire as nationalist movements in the Balkans and Arab lands pulled away from Istanbul.",
-          "The **Young Turks** seized power in 1908, demanding constitutional government and modernization, reform from within that came too late.",
-          "**Defeat in World War I** shattered the empire; the victors carved up its Arab provinces.",
-          "**Mustafa Kemal Atatürk** led a national resistance movement and proclaimed the **Republic of Turkey** in 1923, a new, secularizing nation-state on the ruins of a 600-year-old empire."
+          "Outside: unequal treaties, defeat by Japan in 1895, and the **Boxer War** of 1900, after which China owed **450 million taels** of silver, with interest, over 39 years.",
+          "Inside: the court's own reforms (a **New Army**, new schools, the end of the exams in 1905, elected assemblies in 1909) trained the people who turned on it.",
+          "New Army soldiers rebelled at Wuchang on **10 October 1911**; the court gave up the throne for Puyi on **12 February 1912**. Kept going: Yuan Shikai, then **warlords**, and foreign privileges."
         ],
         image: {
-          title: "Mustafa Kemal Atatürk",
-          caption: "Atatürk, founder and first president of the Republic of Turkey (1923), the new state that replaced the Ottoman Empire.",
-          url: "../assets/images/commons/kemal-ataturk-portrait-d0bfe1.jpg",
-          sourceUrl: "https://commons.wikimedia.org/wiki/File:Kemal_Atat%C3%BCrk_portrait.jpg"
-        }
-      },
-      {
-        title: "The Russian Collapse",
-        bullets: [
-          "The **Revolution of 1905**, sparked by defeat against Japan and the Bloody Sunday massacre, forced Tsar Nicholas II to accept a Duma, but real autocratic power never moved.",
-          "World War I broke the regime: catastrophic casualties, food shortages, and collapsing morale produced the **February Revolution** of 1917, and Nicholas II abdicated.",
-          "The **Provisional Government** failed, it stayed in the war and delayed land reform, losing the peasants, workers, and soldiers it needed.",
-          "In the **October Revolution**, **Lenin** and the **Bolsheviks** seized power, promising 'Peace, Land, and Bread', political crisis had led to communist revolution."
-        ],
-        image: {
-          title: "Demonstrators on Nevsky Prospekt, Petrograd, 1917",
-          caption: "Street demonstrations in revolutionary Petrograd, 1917, the year political crisis brought down the Romanovs and brought the Bolsheviks to power.",
-          url: "../assets/images/commons/19170704-riot-on-nevsky-prosp-petrograd-12addc.jpg",
-          sourceUrl: "https://commons.wikimedia.org/wiki/File:19170704_Riot_on_Nevsky_prosp_Petrograd.jpg"
-        }
-      },
-      {
-        title: "The Qing Collapse",
-        bullets: [
-          "**Foreign imperialism**, unequal treaties, spheres of influence, and military humiliation, drained Qing sovereignty from the outside.",
-          "The **Boxer Rebellion** (1899–1901) tried to expel foreign influence; its defeat brought a crushing indemnity and deeper foreign control.",
-          "The **Xinhai Revolution** of 1911 toppled the dynasty; the boy emperor Puyi abdicated in 1912.",
-          "The collapse ended **two millennia of imperial rule** in China and opened a contested republican era shaped by **Sun Yat-sen** and his successors."
-        ],
-        image: {
-          title: "The Boxer Rebellion",
-          caption: "The Boxer Rebellion (1899–1901), internal upheaval and external intervention combining to weaken the Qing state in its final decade.",
+          title: "The Boxer War, 1900",
+          caption: "A colored print of the fighting in China in 1900; its artist is not recorded.",
           url: "../assets/images/commons/boxer-rebellion-3e23f3.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:Boxer_Rebellion.jpg"
         }
       },
       {
-        title: "The Mexican Revolution (1910–1920)",
+        title: "Mexico: A Political Crisis",
         bullets: [
-          "**Porfirio Díaz** ruled Mexico for over three decades, delivering railroads and foreign investment while concentrating land and power in very few hands, a **political crisis** waiting to break.",
-          "When Díaz rigged the 1910 election, revolution erupted; **Emiliano Zapata** ('Tierra y Libertad') fought for the landless peasants of the south while **Pancho Villa** led popular armies in the north.",
-          "The **Constitution of 1917** challenged the existing political and social order: **land reform**, limits on the Church and foreign ownership, and labor rights stronger than almost anywhere in the world.",
-          "Mexico shows the global pattern of KC-6.2.II.D, states around the world challenging the existing political and social order."
+          "Díaz, in power since 1876, brought railways and **foreign investment**; by 1910 most rural families owned no land of their own.",
+          "The **political crisis**: in 1910 Díaz had his challenger, Francisco Madero, arrested and declared himself the winner. Díaz resigned in May 1911, and **Zapata** and **Villa** fought on for most of a decade.",
+          "The **Constitution of 1917** challenged the existing order: the nation's first claim to land and oil, land for villages, an eight-hour day. Kept going: generals in power; most land reform came in the 1930s."
         ],
         image: {
           title: "Emiliano Zapata, 1914",
-          caption: "Emiliano Zapata, leader of the agrarian revolution in southern Mexico, 'the land belongs to those who work it.'",
+          caption: "A posed studio portrait of Emiliano Zapata, leader of the villagers of Morelos, in 1914.",
           url: "../assets/images/commons/emiliano-zapata-1914-1e927e.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:Emiliano_Zapata,_1914.jpg"
         }
       },
       {
-        title: "Pattern Recognition: Internal vs. External Factors",
+        title: "Russia: War Breaks the Tsar",
         bullets: [
-          "Every collapse in this topic is a **causation** problem: no empire fell from a single blow, **internal factors** and **external factors** reinforced each other.",
-          "Internal: ethnic tension, autocratic misrule, peasant land hunger, failed reform. External: foreign imperialism, military defeat, world war.",
-          "Build the habit now of sorting causes into internal and external and explaining how they interact, this exact frame returns in **Topic 7.9**, the causation capstone for Unit 7."
+          "In 1905 defeat by Japan and **Bloody Sunday** shook Nicholas II; he allowed a Duma but kept the final say, and he survived.",
+          "**Contextualize it:** the First World War is why he fell in 1917. Millions of soldiers were killed, wounded or captured, and the cities went short of bread. In **February 1917** the crowds and then the soldiers turned on him.",
+          "The **Provisional Government** stayed in the war; in **October 1917** Lenin's **Bolsheviks** seized power, the communist revolution. New: one party held all power. Kept going: rulers no one could vote out, a secret police, no free elections."
         ],
         image: {
-          title: "The imperial world order, 1898",
-          caption: "The same map, read differently: by 1923 the Ottoman, Russian, and Qing empires on it were gone, replaced by new states.",
-          url: "../assets/images/commons/world-1898-empires-colonies-territory-8ea39f.png",
-          sourceUrl: "https://commons.wikimedia.org/wiki/File:World_1898_empires_colonies_territory.png"
+          title: "Nevsky Prospekt, Petrograd, 4 July 1917",
+          caption: "Viktor Bulla's photograph of a crowd scattering under fire, between the February and October revolutions.",
+          url: "../assets/images/commons/19170704-riot-on-nevsky-prosp-petrograd-12addc.jpg",
+          sourceUrl: "https://commons.wikimedia.org/wiki/File:19170704_Riot_on_Nevsky_prosp_Petrograd.jpg"
+        }
+      },
+      {
+        title: "The Ottomans: An Empire Becomes a Nation",
+        bullets: [
+          "Outside: a default in 1875 and a council for foreign lenders from 1881; Libya lost in 1911 and 1912 and nearly all European land in 1912 and 1913. Inside: nationalist movements and the **Young Turks** of 1908.",
+          "On Germany's side in the First World War, the empire was defeated in 1918. **Mustafa Kemal** led a national army from Ankara; the sultanate ended in 1922 and the **Republic of Turkey** was declared on 29 October 1923.",
+          "Kept going: Ottoman officers led the new state, and the Arab lands went to Britain and France as **mandates** (Topic 7.5)."
+        ],
+        image: {
+          title: "Mustafa Kemal",
+          caption: "Mustafa Kemal, the Ottoman officer who became the first president of the Republic of Turkey in 1923.",
+          url: "../assets/images/commons/kemal-ataturk-portrait-d0bfe1.jpg",
+          sourceUrl: "https://commons.wikimedia.org/wiki/File:Kemal_Atat%C3%BCrk_portrait.jpg"
+        }
+      },
+      {
+        title: "What Changed, What Kept Going",
+        bullets: [
+          "This topic's reasoning move is **continuity and change**. Changed: four old orders gave way to states that claimed to rule for the people, the nation or the workers instead of for a family.",
+          "Kept going: **strong rulers and armies**, **foreign pressure**, and the West on top. Britain and France ruled more land after the war than before it.",
+          "For every fall, ask both questions: **what changed, and what kept going?** The answers are how you explain change in a state after 1900."
+        ],
+        image: {
+          title: "What changed, what kept going",
+          caption: "Course artwork, not a historical picture.",
+          url: "",
+          sourceUrl: ""
         }
       }
     ]
   },
 
   map: {
-    title: "Map: The Imperial World Order, c. 1900",
+    title: "Map: The World Order in 1900",
     url: "../assets/images/commons/world-1898-empires-colonies-territory-8ea39f.png",
     sourceUrl: "https://commons.wikimedia.org/wiki/File:World_1898_empires_colonies_territory.png",
-    caption: "Empires and colonies of the world at the close of the 19th century, the Western-dominated order that began to crack after 1900.",
-    intro: "Use the map to see the world the 20th century inherited: Western maritime empires dominating the globe, with the older land-based Ottoman, Russian, and Qing empires stretched across Eurasia between them.",
-    prompt: "Locate the Ottoman, Russian, and Qing empires on the map. What geographic pressures, neighbors, coastlines, foreign spheres of influence, help explain why these land-based empires were vulnerable to both internal unrest and external attack?",
+    caption: "A modern map of empires and colonies drawn from the borders of 1898, at the start of the century this unit covers.",
+    intro: "Use the map to see where power sat in 1900, and to find the four old orders this topic follows: Qing China, the Russian Empire, the Ottoman Empire and Mexico.",
+    prompt: "Find the Qing, Russian and Ottoman empires and Mexico. For each, name one neighbor or foreign power that could press on it from outside. Then use what you know from the reading: by 1923, what had changed on this map, and what had not?",
     notes: [
-      "Western industrial powers dominated the **global political order** in 1900, politically, militarily, and economically.",
-      "The **Ottoman**, **Russian**, and **Qing** empires were enormous, multiethnic, land-based states wedged against ambitious rivals.",
-      "Size was not strength: long borders, restless nationalities, and foreign spheres of influence made these empires hard to defend and harder to reform.",
-      "Mexico sat in the shadow of United States economic power, foreign investment shaped the crisis that produced the **Mexican Revolution**."
+      "In 1900 the **West dominated the global political order**: industrial powers held colonies on every inhabited continent.",
+      "The **Qing**, **Russian** and **Ottoman** empires were huge land-based states ruled by dynasties, with foreign powers pressing on their borders and coasts.",
+      "**Mexico** was a republic ruled by one man, Porfirio Díaz, with foreign money from the United States and Britain in its railways, mines and oil.",
+      "By 1923 all four old orders had fallen, but Britain and France still ruled most of their empires."
     ]
   },
 
   deepReading: {
     title: "The Bill Comes Due",
-    desc: "A textbook-depth companion that explains why three empires collapsed within fifteen years of each other, not because they were old but because each was buying an industrial-age army out of an agrarian tax base. Traces the Ottoman debt administration, the Qing decision to abolish the examinations that had manufactured its own supporters, and the Russian chain from Bloody Sunday to October. Optional, and useful when a checkpoint asks how internal and external factors reinforced each other.",
+    desc: "A textbook-depth companion that explains why three empires collapsed within a few years of each other, not because they were old but because each was buying an industrial-age army out of an agrarian tax base. Traces the Ottoman debt administration, the Qing decision to abolish the examinations that had manufactured its own supporters, and the Russian chain from Bloody Sunday to October. Optional, and useful when a checkpoint asks how internal and external factors reinforced each other.",
     url: "deep-reading-topic-7-1-shifting-power.html"
   },
 
   first10: {
-    title: "First & 10: When Empires Fall",
-    note: "Read the First & 10 narrative, answer the three questions, build your AI Coach prompt, then return to the 7.1 lesson path."
+    title: "First & 10: Pressure Inside, Pressure Outside",
+    note: "Read the First & 10 narrative, answer the three questions, then return to the 7.1 lesson path."
   },
 
   images: [
@@ -238,46 +234,46 @@ window.BEHISTORICAL_LESSON = {
       title: "Empires and colonies of the world, 1898",
       url: "../assets/images/commons/world-1898-empires-colonies-territory-8ea39f.png",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:World_1898_empires_colonies_territory.png",
-      caption: "The Western-dominated imperial order at the start of the 20th century.",
-      prompt: "What does this map reveal about who held power in the global political order of 1900, and which empires were most exposed to pressure?"
+      caption: "A modern map drawn from the borders of 1898: the West dominated the global political order at the start of the century.",
+      prompt: "Which of the four old orders in this topic had a foreign power pressing on its border or coast, and which power was it?"
     },
     {
-      title: "The Boxer Rebellion",
+      title: "The Boxer War, 1900",
       url: "../assets/images/commons/boxer-rebellion-3e23f3.jpg",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:Boxer_Rebellion.jpg",
-      caption: "The Boxer Rebellion (1899–1901), an anti-foreign uprising whose defeat deepened foreign control over Qing China.",
-      prompt: "Is this image better evidence of internal weakness or external pressure on the Qing empire? Can it be both?"
+      caption: "A colored print of the fighting in China in 1900. Its artist is not recorded; after the war the foreign powers made the Qing pay 450 million taels of silver.",
+      prompt: "Is this picture better evidence of a pressure from inside the Qing empire or from outside it? Can it be both?"
     },
     {
-      title: "Demonstrators on Nevsky Prospekt, Petrograd, 1917",
+      title: "Nevsky Prospekt, Petrograd, 4 July 1917",
       url: "../assets/images/commons/19170704-riot-on-nevsky-prosp-petrograd-12addc.jpg",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:19170704_Riot_on_Nevsky_prosp_Petrograd.jpg",
-      caption: "Crowds scatter under fire on Nevsky Prospekt, Petrograd, 1917, revolutionary Russia between the February and October revolutions.",
-      prompt: "What does this street-level photograph reveal about the collapse of state authority in Russia during 1917?"
+      caption: "Viktor Bulla's photograph of a crowd scattering under fire on 4 July 1917, between the February and October revolutions.",
+      prompt: "What does this street photograph suggest about how much control the Provisional Government had over Petrograd in the summer of 1917?"
     },
     {
       title: "Emiliano Zapata, 1914",
       url: "../assets/images/commons/emiliano-zapata-1914-1e927e.jpg",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:Emiliano_Zapata,_1914.jpg",
-      caption: "Emiliano Zapata, agrarian revolutionary, the demand for land reform at the heart of the Mexican Revolution.",
-      prompt: "How does this image help explain what 'challenging the existing political and social order' meant in revolutionary Mexico?"
+      caption: "A posed portrait of Emiliano Zapata, who led the villagers of Morelos in their fight to win back land.",
+      prompt: "How does Zapata's fight for land help explain what challenging the existing political and social order meant in Mexico?"
     }
   ],
 
   evidenceLab: {
-    title: "Evidence Lab: Reading Collapse Through Evidence",
-    task: "Choose one image and explain what it reveals about internal factors, external factors, or revolutionary challenges to the existing political and social order after 1900.",
-    prompt: "This image shows... It is evidence of an [internal/external] factor because... It supports a claim about shifting power after 1900 because..."
+    title: "Evidence Lab: Pressure Inside, Pressure Outside",
+    task: "Choose one picture or document and explain what it shows about a pressure from inside, a pressure from outside, or a challenge to the existing political and social order after 1900.",
+    prompt: "This shows... It is evidence of a pressure from [inside/outside] because... It helps explain change in [state] after 1900 because..."
   },
 
   primarySource: {
     title: "Primary Source: Lenin's April Theses (1917)",
-    intro: "Lenin returned to Petrograd in April 1917, weeks after the February Revolution had toppled the tsar. While most revolutionaries accepted the new Provisional Government, Lenin demanded a second revolution. This adapted excerpt shows the argument that carried the Bolsheviks to power in October.",
-    text: "The country is passing from the first stage of the revolution, which placed power in the hands of the bourgeoisie, to its second stage, which must place power in the hands of the proletariat and the poorest sections of the peasants. No support for the Provisional Government: the utter falsity of all its promises should be made clear. All power to the Soviets. The land must be transferred to the peasants, and the war, a predatory imperialist war, must be ended.",
+    intro: "Lenin returned to Petrograd in April 1917, weeks after the February Revolution had forced the tsar out. Most socialists were willing to work with the new Provisional Government. Lenin was not. His theses, published in the Bolshevik newspaper Pravda on 7 April 1917, laid out the program that carried his party to power in October. The lines below are quoted word for word from the English translation in Lenin's Collected Works, Volume 24 (Progress Publishers, 1964), as published on marxists.org; an ellipsis marks words left out.",
+    text: "1) In our attitude towards the war, which under the new [provisional] government of Lvov and Co. unquestionably remains on Russia's part a predatory imperialist war owing to the capitalist nature of that government, not the slightest concession to \u201crevolutionary defencism\u201d is permissible. ... 3) No support for the Provisional Government; the utter falsity of all its promises should be made clear ... 4) ... we preach the necessity of transferring the entire state power to the Soviets of Workers' Deputies, so that the people may overcome their mistakes by experience. ... 6) ... Confiscation of all landed estates. Nationalisation of all lands in the country, the land to be disposed of by the local Soviets of Agricultural Labourers' and Peasants' Deputies.",
     questions: [
-      "What specific failures of the Provisional Government does Lenin target, and why would they resonate with peasants, workers, and soldiers in 1917?",
-      "How does this source help explain why political crisis in Russia led to communist revolution rather than to stable constitutional government?",
-      "What is Lenin's purpose and audience, and how should that shape how far we trust this source as a description of conditions in Russia?"
+      "What does Lenin say about the war and about the Provisional Government, and why would those words appeal to soldiers and peasants in 1917?",
+      "Use this source to explain how the political crisis after February 1917 led to communist revolution in October.",
+      "Lenin wrote this to win his own party and its readers to a plan. How should that purpose shape what we use this source to show?"
     ]
   }
 };

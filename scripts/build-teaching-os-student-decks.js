@@ -328,6 +328,15 @@ const DECKS = [
     ],
     student: 'assets/data/presentations/topic-6-6-student.js',
     backUrl: 'lesson-6-6-causes-of-migration.html#lecture'
+  },
+  {
+    key: '7.1',
+    sources: [
+      'teacher/data/topic-7-1-teaching-base.js',
+      'teacher/data/topic-7-1-presentation-assets.js'
+    ],
+    student: 'assets/data/presentations/topic-7-1-student.js',
+    backUrl: 'lesson-7-1-shifting-power.html#lecture'
   }
 ];
 
@@ -541,7 +550,8 @@ function buildDeck(deck) {
     '6.3': topic31Slides,
     '6.4': topic31Slides,
     '6.5': topic31Slides,
-    '6.6': topic31Slides
+    '6.6': topic31Slides,
+    '7.1': topic31Slides
   };
   return {
     meta: {
