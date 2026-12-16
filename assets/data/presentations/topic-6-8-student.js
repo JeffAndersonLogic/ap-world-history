@@ -726,7 +726,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "frame-subtitle",
       "eyebrow": "",
       "title": "Weigh it, don't list it. How many? How long? How deep? Then let the evidence argue back.",
-      "subtitle": "The Berlin Conference, 1884: the empires were built in competition. Next, in Unit 7: that competition helps push the powers toward war.",
+      "subtitle": "Berlin, 1884: empires built in competition. Next, Unit 7: competition helps push the powers toward war.",
       "template": {
         "visual": {
           "url": "../assets/images/commons/kongokonferenz-e96b3e.jpg",
