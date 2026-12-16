@@ -35,18 +35,24 @@
 
   lesson.first10 = {
     ...lesson.first10,
-    title: 'First & 10: When Empires Fall',
+    title: 'First & 10: Pressure Inside, Pressure Outside',
     embedUrl: 'first-and-10-topic-7-1-shifting-power-capture.html?v=response-id-fix-v1',
-    note: 'Read the First & 10 narrative, answer the three questions, build your AI Coach prompt, then return to the 7.1 lesson path.'
+    note: 'Read the First & 10 narrative, answer the three questions, then return to the 7.1 lesson path.'
+  };
+
+  lesson.classPresentation = {
+    title: 'Class Slides: Pressure Inside, Pressure Outside',
+    desc: 'Why the old orders broke between 1911 and 1923: the Qing in China, Díaz in Mexico, the tsars in Russia and the Ottoman sultans, each squeezed by pressure from inside and pressure from outside. New states took their place, and much kept going.',
+    url: 'presentation-topic-7-1-student.html'
   };
 
   lesson.map = {
     ...lesson.map,
     key: [
-      { label: 'Western dominance of the global political order', detail: 'In 1900 the industrialized West, Britain, France, Germany, the United States, and their rivals, controlled colonies, sea lanes, and capital across the globe. This is KC-6.2.I made visible: the century opens with Western power at its height.' },
-      { label: 'Three land-based empires under strain', detail: 'The Ottoman, Russian, and Qing empires were enormous, multiethnic, land-based states. Each was struggling to industrialize and reform while holding restless nationalities together along immense, exposed borders.' },
-      { label: 'External pressure points', detail: 'Foreign spheres of influence in Qing China, Russian defeat by Japan in 1904–1905, and Great Power rivalry over Ottoman territory show how external factors compounded each empire’s internal weaknesses.' },
-      { label: 'Geographic takeaway', detail: 'Size was not strength. The empires that collapsed between 1911 and 1923 were the large land-based ones caught between internal crisis and external attack, and revolutionary Mexico shows the same pattern of challenge to the existing order in the Americas.' }
+      { label: 'Who sat on top in 1900', detail: 'Britain, France, Germany, the other industrial powers of Western Europe and the United States held colonies on every inhabited continent. This is KC-6.2.I: in 1900 the West dominated the global political order.' },
+      { label: 'Four old orders beside them', detail: 'Find Qing China, the Russian Empire, the Ottoman Empire and Mexico. Three were huge land-based empires ruled by dynasties; Mexico was a republic ruled for decades by one man, Porfirio Díaz. All four fell between 1911 and 1923.' },
+      { label: 'Where the pressure from outside came from', detail: 'Look at who surrounds each one: foreign powers along China\'s coast, Japan to Russia\'s east, European powers around the Ottoman lands, the United States to Mexico\'s north. Then ask what pressure each faced from inside.' },
+      { label: 'What one year cannot show', detail: 'This is a modern map drawn from the borders of 1898. It shows where power sat at the start, not what came next: by 1923 China and Turkey were republics, Russia was a Soviet state, and Britain and France ruled the Ottomans\' Arab lands.' }
     ]
   };
 
@@ -70,44 +76,45 @@
 
   lesson.beSurreal = {
     title: 'BeSurreal: The Revolution That Started in a Bread Line',
-    text: 'The revolution that ended three hundred years of Romanov rule did not begin with a battle plan. It began with bread. In late February 1917 (early March by the Western calendar), women textile workers in Petrograd walked out of their factories on International Women’s Day to protest bread shortages and freezing queues. Within days, hundreds of thousands were in the streets; the soldiers sent to disperse them joined them instead. Within a week, Tsar Nicholas II, commander of the largest army in the world, had abdicated.',
-    prompt: 'What does it reveal about the condition of the Russian state that bread lines, not enemy armies, set off the revolution that destroyed it?'
+    text: 'The revolution that ended three hundred years of Romanov rule did not begin with a battle plan. It began with bread. On 23 February 1917 by Russia\'s old calendar (8 March by ours), International Women\'s Day, women textile workers in Petrograd walked out of their factories to protest bread shortages and freezing queues. Strikes spread across the city, and the soldiers sent to stop the crowds joined them instead. Eight days later Tsar Nicholas II, who had taken personal command of his army in 1915, gave up the throne.',
+    prompt: 'What does it reveal about the condition of the Russian state that a bread line, not an enemy army, set off the revolution that brought it down?'
   };
 
   lesson.skillBuilder = {
-    label: 'Causation practice',
-    title: 'Internal vs. External: Building the Causation Frame',
-    intro: 'Topic 7.1 is a causation topic. The CED frames every collapse the same way: empires fell "due to a combination of internal and external factors." Strong AP causation writing does not just list causes, it sorts them, weighs them, and explains how they interact. Build that habit now: it returns in Topic 7.9, the causation capstone for all of Unit 7.',
+    label: 'Contextualization practice',
+    title: 'Put One Fall Inside Its Bigger Story',
+    intro: 'Contextualization means placing one event inside the bigger story that explains it. Try it on something ordinary first: a store runs out of bread on one Tuesday. On its own that is just bad luck. Put it inside a bigger story, a snowstorm that closed the highways all week, and now you can explain why it happened then. Historians do the same thing. In class you saw it done for Russia: the tsar\'s troubles were old, but the First World War explains why he fell in 1917 and not in 1905. Now do it yourself for a fall the slides did not model.',
     steps: [
-      { label: 'Internal factors', text: 'Pressures from inside the state: ethnic and nationalist tension (Ottoman Balkans), autocratic misrule and failed reform (Romanov Russia), peasant land hunger (Mexico under Díaz, Russia), and governments that lost legitimacy with their own people.' },
-      { label: 'External factors', text: 'Pressures from outside the state: foreign imperialism and spheres of influence (Qing China), military defeat (Russia by Japan in 1905, the Ottomans in World War I), and the strain of total war after 1914.' },
-      { label: 'Interaction', text: 'The strongest analysis shows how the two reinforce each other: external defeat exposes internal weakness, and internal weakness invites external pressure. Russia in 1917 is the model case, war (external) broke a regime already hollowed out by autocracy and peasant misery (internal).' }
+      { label: 'The event', text: 'Name the event exactly: who fell, where and when. For example, the Qing court gave up the throne on 12 February 1912, or Porfirio Díaz resigned in May 1911.' },
+      { label: 'The bigger story', text: 'Name the larger process it sits inside, from earlier in the course. For the Qing: the imperialism of Unit 6, with unequal treaties, defeat by Japan in 1895 and the Boxer indemnity. For Díaz: the export economies of Topics 6.4 and 6.5, with foreign money in Mexico\'s railways, mines and oil.' },
+      { label: 'The connection', text: 'Explain how the bigger story made this event more likely, or explains its timing. Use one specific fact, not just a label.' }
     ],
-    prompt: 'Choose ONE empire, Ottoman, Russian, or Qing. In two to three sentences, identify one internal factor and one external factor in its collapse, and explain how the two factors reinforced each other rather than acting separately.'
+    prompt: 'Choose the fall of the Qing in 1912 or the fall of Díaz in 1911. In two to three sentences, name the event, place it inside a bigger story from Unit 6, and explain how that bigger story helps explain why the fall happened when it did. Harder option: contextualize the Ottoman Empire\'s fall inside the First World War. What did the war do that the debt and the lost wars before 1914 had not done?'
   };
 
   lesson.checkpoints = [
     {
-      title: 'Checkpoint 1: Three Empires Collapse',
+      title: 'Checkpoint 1: Pressure Inside, Pressure Outside',
       subtitle: 'Checks Learning Target 1 and Success Criteria 1.',
-      cardDesc: 'Internal and external factors in the Ottoman, Russian, and Qing collapses.',
+      cardDesc: 'How internal and external factors worked together to bring down one old order.',
       learningTargets: [lesson.learningTargets[0].target],
       successCriteria: [lesson.successCriteria[0].criteria],
-      prompt: 'Choose TWO of the three collapsing land-based empires (Ottoman, Russian, Qing). For each, identify one internal factor and one external factor that contributed to its collapse, and explain how those factors worked together to bring the empire down.',
+      prompt: 'Choose ONE of the three empires: the Qing, the Russian or the Ottoman. Name one pressure from inside the empire and one pressure from outside it, each with a specific fact, and explain how the two worked together to bring the empire down.',
       responseType: 'Checkpoint 1',
-      terms: ['internal factors', 'external factors', 'ethnic tensions', 'Young Turks', 'World War I', 'Atatürk', 'Revolution of 1905', 'Nicholas II', 'foreign imperialism', 'Boxer Rebellion', 'Xinhai Revolution'],
-      focus: ['Name one internal AND one external factor for each empire you choose.', 'Use specific evidence, names, events, dates, not general labels.', 'Explain the interaction: how did external pressure expose or worsen internal weakness?']
+      terms: ['internal factor', 'external factor', 'dynasty', 'Boxers', 'New Army', 'Wuchang', 'Bloody Sunday', 'First World War', 'Young Turks', 'Mustafa Kemal'],
+      focus: ['Name one pressure from inside AND one from outside.', 'Give each a specific fact: a name, a date, a number.', 'Explain how they worked together: did one make the other worse?']
     },
     {
-      title: 'Checkpoint 2: Revolution in Russia and Mexico',
-      subtitle: 'Checks Learning Targets 2–3 and Success Criteria 2–3.',
-      cardDesc: 'Communist revolution in Russia; the Mexican Revolution’s challenge to the existing order.',
+      title: 'Checkpoint 2: What Changed, What Kept Going',
+      subtitle: 'Checks Learning Targets 2 and 3 and Success Criteria 2 and 3.',
+      cardDesc: 'A political crisis becomes a revolution in Russia or Mexico: what changed, and what kept going.',
+      skill: 'Continuity and Change',
       learningTargets: [lesson.learningTargets[1].target, lesson.learningTargets[2].target],
       successCriteria: [lesson.successCriteria[1].criteria, lesson.successCriteria[2].criteria],
-      prompt: 'Explain how political crisis produced revolution in BOTH Russia and Mexico. Trace how Russia’s crisis led to communist revolution in 1917, and explain how the Mexican Revolution challenged the existing political and social order.',
+      prompt: 'Choose Russia or Mexico. Explain how a political crisis there turned into a revolution after 1900. Then explain one important thing the revolution changed and one important thing that kept going, with a specific fact for each.',
       responseType: 'Checkpoint 2',
-      terms: ['February Revolution', 'Provisional Government', 'October Revolution', 'Lenin', 'Bolsheviks', 'political crisis', 'Porfirio Díaz', 'Zapata', 'Villa', 'Constitution of 1917', 'land reform'],
-      focus: ['For Russia: trace the chain from February 1917 through the Provisional Government’s failure to the October Revolution.', 'For Mexico: name the old order (Díaz) and the specific challenges to it (Zapata, Villa, the 1917 Constitution).', 'Connect both to the CED language: political crisis challenging the existing political and social order.']
+      terms: ['political crisis', 'Provisional Government', 'Bolsheviks', 'communism', 'Peace, Land, and Bread', 'Porfirio Díaz', 'Francisco Madero', 'Zapata', 'Constitution of 1917', 'continuity'],
+      focus: ['Name the political crisis: who stopped accepting the government\'s right to rule, and why.', 'Trace how it became a revolution, in order. For Russia, February and then October 1917.', 'Name one change and one continuity, each with a fact.']
     }
   ];
 
@@ -118,7 +125,7 @@
   lesson.evidenceLab = {
     title: 'Evidence Lab: Build and Test a Claim',
     task: "Work this as an evidence pool, not a worksheet. Choose at least two cards that genuinely fit the claim you want to make, name a specific detail in each, explain the inference you draw from that detail, and say whether your cards corroborate or complicate one another. Reject a card that does not fit rather than forcing it in, and state one limitation of the evidence you kept. Captions identify the object and its provenance. The conclusion is yours.",
-    prompt: 'Build a defensible claim about shifting state power after 1900. Use at least two cards from different regions, explain whether they show imperial decline, revolutionary state-building, or the rise of a new power, and qualify the claim with one limitation.'
+    prompt: 'Build a defensible claim about what changed, or what kept going, when the old orders fell after 1900. Use at least two cards from different countries, name the detail in each that supports your claim, and qualify the claim with one limitation.'
   };
 
   lesson.images = [
@@ -133,14 +140,14 @@
       title: 'The Boxer Rebellion',
       url: '../assets/images/commons/boxer-rebellion-3e23f3.jpg',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:Boxer_Rebellion.jpg',
-      caption: 'Contemporary image of the Boxer Uprising, 1899 to 1901, an anti-foreign movement in Qing China that an eight-nation force put down.',
-      prompt: 'NOTICE who is depicted acting and who is depicted as the target. INFER what the uprising and its defeat each suggest about Qing authority. Which of the two, the uprising or the defeat, better supports a claim about imperial decline?'
+      caption: 'A colored print of the fighting in China in 1900, published at the time; its artist is not recorded. It shows foreign soldiers firing on Boxer fighters.',
+      prompt: 'NOTICE who the artist puts in the front and in neat ranks, and who is shown falling back. INFER whose side the print was made for. What does the defeat of the Boxers, and the indemnity China paid afterward, suggest about Qing authority?'
     },
     {
       title: 'Demonstrators on Nevsky Prospekt, Petrograd, 1917',
       url: '../assets/images/commons/19170704-riot-on-nevsky-prosp-petrograd-12addc.jpg',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:19170704_Riot_on_Nevsky_prosp_Petrograd.jpg',
-      caption: 'Photograph taken on Nevsky Prospekt in Petrograd, July 1917, as crowds scatter under fire between the February and October revolutions.',
+      caption: 'Photograph by Viktor Bulla on Nevsky Prospekt in Petrograd, 4 July 1917, as a crowd scatters under fire, between the February and October revolutions.',
       prompt: 'NOTICE what the crowd is doing and what the street looks like. INFER what this suggests about who controlled public order in mid-1917. What does a single street photograph not tell you about why the Provisional Government fell?'
     },
     {
@@ -151,26 +158,25 @@
       prompt: 'NOTICE how Zapata has chosen to be dressed and equipped. INFER what audience that self-presentation is aimed at and what claim to authority it makes. Why does a posed portrait carry weaker evidence about land reform than about leadership?'
     },
     {
-      title: 'Treaty of Portsmouth',
-      label: 'Treaty record · signed 5 September 1905',
+      title: 'The Decree on Land, Russia, 1917',
+      label: 'Decree · Second All-Russia Congress of Soviets, 26 October (8 November) 1917',
       sourceText: [
-        'Japan defeated Russia in the war of 1904 to 1905.',
-        'Russia ceded southern Sakhalin and transferred its Liaodong lease',
-        'and South Manchuria railway rights to Japan.'
+        '(1) Landed proprietorship is abolished forthwith without any compensation.',
+        '(2) The landed estates, as also all crown, monastery, and church lands, with all their livestock, implements, buildings and everything pertaining thereto, shall be placed at the disposal of the volost land committees and the uyezd Soviets of Peasants\' Deputies pending the convocation of the Constituent Assembly.'
       ],
-      caption: 'Terms of the treaty ending the Russo-Japanese War, mediated by the United States at Portsmouth, New Hampshire.',
-      prompt: 'Use or reject this card for a claim that the global balance of power was shifting away from Europe. What does one war, settled by treaty, not establish about the decades after it?'
+      caption: 'The first two points of the land decree Lenin read to the Congress of Soviets the day after the Bolsheviks took power, in the English translation published on marxists.org. A volost was a rural district; an uyezd was a county.',
+      prompt: 'NOTICE who loses land in point (1) and who decides what happens to it in point (2). INFER what the decree promised peasants. Use or reject this card for a claim about what the revolution changed: what would you need to know about the years after 1917 before calling the promise kept?'
     },
     {
-      title: 'The Qing abdication',
-      label: 'State record · abdication edict, 12 February 1912',
+      title: 'The Mexican Constitution of 1917',
+      label: 'Constitution · signed 31 January, promulgated 5 February 1917',
       sourceText: [
-        'The Wuchang uprising of October 1911 spread across the provinces.',
-        'The Qing court abdicated and handed authority to Yuan Shikai',
-        'to organize a provisional republican government.'
+        'Article 27: The ownership of lands and waters within the limits of the national territory is vested originally in the Nation ...',
+        '... necessary measures shall be taken to divide large landed estates ...',
+        'Article 123: Eight hours shall be the maximum limit of a day\'s work.'
       ],
-      caption: 'The record of how imperial rule in China ended: not by conquest from outside, but by abdication and transfer to a general.',
-      prompt: 'How does this record both support and complicate a claim about successful revolutionary state-building? Which later evidence would you need before calling 1912 a completed revolution?'
+      caption: 'Lines from Articles 27 and 123, in the English translation by H. N. Branch published in The Mexican Review, Washington, D.C., March 1917. An ellipsis marks words left out.',
+      prompt: 'NOTICE who comes first in Article 27, the Nation or private owners, and what Article 123 gives workers. INFER which parts of the existing political and social order these lines challenged. What can a constitution not tell you about whether its promises were carried out?'
     }
   ];
 

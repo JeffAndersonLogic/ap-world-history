@@ -994,7 +994,7 @@ Strong answer checklist: Defensible thesis Two explained examples Meaningful qua
 
 ## 7.1 Shifting Power After 1900
 
-**Where this sits.** Unit 7: Global Conflict, c. 1900 to the present. How internal and external factors brought down the Ottoman, Russian, and Qing empires — and how Mexico's revolution challenged the existing political and social order
+**Where this sits.** Unit 7: Global Conflict, c. 1900 to the present. How pressure from inside and pressure from outside broke the Qing, Russian and Ottoman empires and the old order in Mexico, and what changed and what kept going when they fell
 
 **College Board key concepts.**
 - Unit 7: Learning Objective A (Learning Objective): Explain how internal and external factors contributed to change in various states after 1900.
@@ -1002,15 +1002,15 @@ Strong answer checklist: Defensible thesis Two explained examples Meaningful qua
 - KC-6.2.I.A (Governance): The older, land-based Ottoman, Russian, and Qing empires collapsed due to a combination of internal and external factors. These changes in Russia eventually led to communist revolution.
 - KC-6.2.II.D (Governance): States around the world challenged the existing political and social order, including the Mexican Revolution that arose as a result of political crisis.
 
-**Expected evidence terms.** internal factors, external factors, ethnic tensions, Young Turks, World War I, Atatürk, Revolution of 1905, Nicholas II, foreign imperialism, Boxer Rebellion, Xinhai Revolution, February Revolution, Provisional Government, October Revolution, Lenin, Bolsheviks, political crisis, Porfirio Díaz, Zapata, Villa, Constitution of 1917, land reform.
+**Expected evidence terms.** internal factor, external factor, dynasty, Boxers, New Army, Wuchang, Bloody Sunday, First World War, Young Turks, Mustafa Kemal, political crisis, Provisional Government, Bolsheviks, communism, Peace, Land, and Bread, Porfirio Díaz, Francisco Madero, Zapata, Constitution of 1917, continuity.
 
-**AP skill focus.** Causation practice.
+**AP skill focus.** Contextualization practice.
 
-**Checkpoint 1 prompt.** Choose TWO of the three collapsing land-based empires (Ottoman, Russian, Qing). For each, identify one internal factor and one external factor that contributed to its collapse, and explain how those factors worked together to bring the empire down.
-Strong answer checklist: Name one internal AND one external factor for each empire you choose. Use specific evidence, names, events, dates, not general labels. Explain the interaction: how did external pressure expose or worsen internal weakness?
+**Checkpoint 1 prompt.** Choose ONE of the three empires: the Qing, the Russian or the Ottoman. Name one pressure from inside the empire and one pressure from outside it, each with a specific fact, and explain how the two worked together to bring the empire down.
+Strong answer checklist: Name one pressure from inside AND one from outside. Give each a specific fact: a name, a date, a number. Explain how they worked together: did one make the other worse?
 
-**Checkpoint 2 prompt.** Explain how political crisis produced revolution in BOTH Russia and Mexico. Trace how Russia’s crisis led to communist revolution in 1917, and explain how the Mexican Revolution challenged the existing political and social order.
-Strong answer checklist: For Russia: trace the chain from February 1917 through the Provisional Government’s failure to the October Revolution. For Mexico: name the old order (Díaz) and the specific challenges to it (Zapata, Villa, the 1917 Constitution). Connect both to the CED language: political crisis challenging the existing political and social order.
+**Checkpoint 2 prompt.** Choose Russia or Mexico. Explain how a political crisis there turned into a revolution after 1900. Then explain one important thing the revolution changed and one important thing that kept going, with a specific fact for each.
+Strong answer checklist: Name the political crisis: who stopped accepting the government's right to rule, and why. Trace how it became a revolution, in order. For Russia, February and then October 1917. Name one change and one continuity, each with a fact.
 
 ## 7.2 Causes of World War I
 
