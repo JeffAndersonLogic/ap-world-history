@@ -63,7 +63,7 @@ module.exports = {
       name: 'A Ruler You Never Chose',
       navLabel: 'New rulers',
       dates: 'c. 1757 to 1914 &nbsp;·&nbsp; India, Africa, Southeast Asia, the Pacific',
-      thesis: `The College Board says industrial states "expanded existing overseas empires and established new colonies." By 1914 the result was a world in which hundreds of millions of people lived under rulers they had not chosen, who made their laws, set their taxes and drew their borders. Measured by how deep it went, nothing else in this unit comes close where conquest came.`,
+      thesis: `The College Board says industrial states "expanded existing overseas empires and established new colonies." By 1914 the result was a world in which hundreds of millions of people lived under rulers they had not chosen, who made their laws, set their taxes and drew their borders. Measured by how deep it went, it has a strong claim to come first where conquest came.`,
       parts: [
         {
           heading: 'How few ruled how many',
