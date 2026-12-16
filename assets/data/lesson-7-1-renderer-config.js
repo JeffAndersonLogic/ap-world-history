@@ -76,7 +76,7 @@
 
   lesson.beSurreal = {
     title: 'BeSurreal: The Revolution That Started in a Bread Line',
-    text: 'The revolution that ended three hundred years of Romanov rule did not begin with a battle plan. It began with bread. On 23 February 1917 by Russia\'s old calendar (8 March by ours), International Women\'s Day, women textile workers in Petrograd walked out of their factories to protest bread shortages and freezing queues. Strikes spread across the city, and the soldiers sent to stop the crowds joined them instead. Eight days later Tsar Nicholas II, who had taken personal command of his army in 1915, gave up the throne.',
+    text: 'The revolution that ended three hundred years of Romanov rule did not begin with a battle plan. It began with bread. On 23 February 1917 by Russia\'s old calendar (8 March by ours), International Women\'s Day, women textile workers in Petrograd walked out of their factories to protest bread shortages and freezing queues. Strikes spread across the city, and the soldiers sent to stop the crowds joined them instead. A week later Tsar Nicholas II, who had taken personal command of his army in 1915, gave up the throne.',
     prompt: 'What does it reveal about the condition of the Russian state that a bread line, not an enemy army, set off the revolution that brought it down?'
   };
 
@@ -85,8 +85,8 @@
     title: 'Put One Fall Inside Its Bigger Story',
     intro: 'Contextualization means placing one event inside the bigger story that explains it. Try it on something ordinary first: a store runs out of bread on one Tuesday. On its own that is just bad luck. Put it inside a bigger story, a snowstorm that closed the highways all week, and now you can explain why it happened then. Historians do the same thing. In class you saw it done for Russia: the tsar\'s troubles were old, but the First World War explains why he fell in 1917 and not in 1905. Now do it yourself for a fall the slides did not model.',
     steps: [
-      { label: 'The event', text: 'Name the event exactly: who fell, where and when. For example, the Qing court gave up the throne on 12 February 1912, or Porfirio Díaz resigned in May 1911.' },
-      { label: 'The bigger story', text: 'Name the larger process it sits inside, from earlier in the course. For the Qing: the imperialism of Unit 6, with unequal treaties, defeat by Japan in 1895 and the Boxer indemnity. For Díaz: the export economies of Topics 6.4 and 6.5, with foreign money in Mexico\'s railways, mines and oil.' },
+      { label: 'The event', text: 'Name the event exactly: who fell, where and when.' },
+      { label: 'The bigger story', text: 'Name the larger process it sits inside, from earlier in the course. Look back at Unit 6: who was pressing on this country from outside, and how?' },
       { label: 'The connection', text: 'Explain how the bigger story made this event more likely, or explains its timing. Use one specific fact, not just a label.' }
     ],
     prompt: 'Choose the fall of the Qing in 1912 or the fall of Díaz in 1911. In two to three sentences, name the event, place it inside a bigger story from Unit 6, and explain how that bigger story helps explain why the fall happened when it did. Harder option: contextualize the Ottoman Empire\'s fall inside the First World War. What did the war do that the debt and the lost wars before 1914 had not done?'
@@ -114,7 +114,7 @@
       prompt: 'Choose Russia or Mexico. Explain how a political crisis there turned into a revolution after 1900. Then explain one important thing the revolution changed and one important thing that kept going, with a specific fact for each.',
       responseType: 'Checkpoint 2',
       terms: ['political crisis', 'Provisional Government', 'Bolsheviks', 'communism', 'Peace, Land, and Bread', 'Porfirio Díaz', 'Francisco Madero', 'Zapata', 'Constitution of 1917', 'continuity'],
-      focus: ['Name the political crisis: who stopped accepting the government\'s right to rule, and why.', 'Trace how it became a revolution, in order. For Russia, February and then October 1917.', 'Name one change and one continuity, each with a fact.']
+      focus: ['Name the political crisis: who stopped accepting the government\'s right to rule, and why. In Russia, the crowds and soldiers of February 1917; in Mexico, the stolen election of 1910.', 'Trace how it became a revolution, in order. For Russia, February and then October 1917.', 'Name one change and one continuity, each with a fact.']
     }
   ];
 
@@ -155,7 +155,7 @@
       url: '../assets/images/commons/emiliano-zapata-1914-1e927e.jpg',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:Emiliano_Zapata,_1914.jpg',
       caption: 'Studio photograph of Emiliano Zapata during the Mexican Revolution. A posed self-presentation, chosen by its subject, rather than a candid record.',
-      prompt: 'NOTICE how Zapata has chosen to be dressed and equipped. INFER what audience that self-presentation is aimed at and what claim to authority it makes. Why does a posed portrait carry weaker evidence about land reform than about leadership?'
+      prompt: 'NOTICE how Zapata has chosen to dress and pose for this studio portrait. INFER what audience that presentation is aimed at. Why does a posed portrait tell us more about how a leader wanted to be seen than about the land reform he fought for?'
     },
     {
       title: 'The Decree on Land, Russia, 1917',

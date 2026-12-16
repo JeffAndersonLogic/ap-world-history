@@ -57,7 +57,7 @@ const scenarios = [
         O('elections', 'Elections first', 'Protect civil liberties and schedule the constituent assembly before structural decrees.', 'A nationally elected body gains authority to settle major questions.', 'Delay leaves war, land, and hunger unresolved.', 'Procedure builds legitimacy only if people can survive the wait.')
       ])
     ],
-    reflectionPrompt: 'Explain how one external and two internal factors caused the Russian imperial collapse. Compare Russia’s collapse with the fall of the Ottoman or Qing Empire.',
+    reflectionPrompt: 'Name one pressure from inside Russia and one from outside it that brought the tsar down, and explain how they worked together. Then name one thing that changed and one thing that kept going in Russia after 1917.',
     sources: [
       { label: 'Encyclopaedia Britannica, Russian Revolution', url: 'https://www.britannica.com/event/Russian-Revolution' },
       { label: 'Library of Congress, Russian Revolution collections', url: 'https://www.loc.gov/collections/russian-revolutionary-posters/' },

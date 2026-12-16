@@ -242,12 +242,12 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "1910",
-            "text": "Díaz, aged eighty, has his challenger **Madero** arrested and declares himself the winner.",
+            "text": "Díaz, aged eighty, has his challenger **Madero** arrested and declares himself the winner. Madero calls a revolt.",
             "key": true
           },
           {
             "label": "1911",
-            "text": "Madero calls for revolt. By May **Díaz resigns** and leaves Mexico."
+            "text": "Rebels win in the north. In May **Díaz resigns** and leaves Mexico."
           },
           {
             "label": "A decade",
@@ -395,7 +395,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "item": "Land",
             "result": "partly",
-            "text": "Peasants took the great estates in **1917 and 1918**. From **1929** the state took the land into collective farms."
+            "text": "Peasants took the great estates in **1917 and 1918**. Later the state took the land back (Topic 7.4)."
           },
           {
             "item": "Bread",
@@ -439,8 +439,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "year": 1923,
-            "label": "1923",
-            "text": "Sultan gone; the Republic of Turkey.",
+            "label": "1922 to 1923",
+            "text": "Sultanate ends, 1922; Republic of Turkey, 1923.",
             "key": true
           }
         ]
@@ -457,8 +457,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "before": {
           "tag": "1900",
           "items": [
-            "Three **dynasties** and a ruler for life",
-            "Rule in the name of a family"
+            "Three **dynasties** and a strongman in power for decades",
+            "Rule by a family or by one man"
           ]
         },
         "after": {
@@ -510,7 +510,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "outside": "Defeat by Japan; the **First World War**",
             "fell": "1917",
             "next": "The **Bolsheviks**; the Soviet Union",
-            "kept": "One party, a secret police, no free elections"
+            "kept": "Rulers no one could vote out; a secret police"
           },
           {
             "name": "Ottoman Empire",

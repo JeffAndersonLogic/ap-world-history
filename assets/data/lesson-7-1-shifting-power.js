@@ -60,12 +60,12 @@ window.BEHISTORICAL_LESSON = {
       theme: "Governance"
     },
     {
-      criteria: "I can explain why the tsar fell in 1917 and not in 1905, using the First World War as the context, and tell the February and October revolutions in order.",
+      criteria: "I can explain how the political crisis of February 1917 brought down the tsar and led, in October, to communist revolution, and name one change and one continuity, each with a fact.",
       kc: "KC-6.2.I.A",
       theme: "Governance"
     },
     {
-      criteria: "I can explain what the political crisis of 1910 was, how the Constitution of 1917 challenged the existing order, and one thing that kept going after it.",
+      criteria: "I can explain how the political crisis of 1910 in Mexico became a revolution, and name one change and one continuity, each with a fact.",
       kc: "KC-6.2.II.D",
       theme: "Governance"
     }
@@ -163,7 +163,7 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "In 1905 defeat by Japan and **Bloody Sunday** shook Nicholas II; he allowed a Duma but kept the final say, and he survived.",
           "**Contextualize it:** the First World War is why he fell in 1917. Millions of soldiers were killed, wounded or captured, and the cities went short of bread. In **February 1917** the crowds and then the soldiers turned on him.",
-          "The **Provisional Government** stayed in the war; in **October 1917** Lenin's **Bolsheviks** seized power, the communist revolution. Kept going: one party, a secret police, no free elections."
+          "The **Provisional Government** stayed in the war; in **October 1917** Lenin's **Bolsheviks** seized power, the communist revolution. New: one party held all power. Kept going: rulers no one could vote out, a secret police, no free elections."
         ],
         image: {
           title: "Nevsky Prospekt, Petrograd, 4 July 1917",
@@ -194,10 +194,10 @@ window.BEHISTORICAL_LESSON = {
           "For every fall, ask both questions: **what changed, and what kept going?** The answers are how you explain change in a state after 1900."
         ],
         image: {
-          title: "The imperial world order, 1898",
-          caption: "The same map, read again: by 1923 China and Turkey were republics and Russia was a Soviet state, but Britain and France still ruled most of their colonies.",
-          url: "../assets/images/commons/world-1898-empires-colonies-territory-8ea39f.png",
-          sourceUrl: "https://commons.wikimedia.org/wiki/File:World_1898_empires_colonies_territory.png"
+          title: "What changed, what kept going",
+          caption: "Course artwork, not a historical picture.",
+          url: "",
+          sourceUrl: ""
         }
       }
     ]

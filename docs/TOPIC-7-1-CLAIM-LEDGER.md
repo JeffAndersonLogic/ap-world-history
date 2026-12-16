@@ -92,3 +92,20 @@ calendar.
 
 ## Review findings
 
+### Pass 1 (2026-12-16): page truth, readability, CED and ownership reviewer (13 findings); history reviewer stopped at a usage limit, to be resumed
+
+| # | Finding | Disposition |
+|---|---|---|
+| 1 | Checkpoint 2 shows Success Criterion 2 (why 1917 and not 1905) that its prompt never asks for | Fixed: Success Criteria 2 and 3 now say what Checkpoint 2 assesses (crisis to revolution, one change and one continuity with facts). The student answers for one country by design, as in 6.6. |
+| 2 | Slide 10 dates Madero's call to revolt 1911, against every other surface | Fixed: the call is in the 1910 row; the 1911 row is the rebels' win and Díaz's resignation. |
+| 3 | Slide 15 puts the sultanate's end under 1923 | Fixed: the point now reads "Sultanate ends, 1922; Republic of Turkey, 1923". |
+| 4 | Lecture card 6 repeats card 1's map, so the renderer shows course artwork under a caption claiming a map | Fixed: card 6 carries no picture and the caption says it is course artwork. |
+| 5 | Evidence Lab asks how Zapata is "equipped"; the portrait shows no weapon or equipment | Fixed: the prompt asks about dress and pose only. |
+| 6 | Skill Builder steps print the event and the bigger story for both options | Fixed: the steps are generic; the class model (Russia and the war) stays as the example. |
+| 7 | BeInTheRoom Bolshevik role (March 1917) argues against supporting the ministers, which was Lenin's April line | Rejected: before Kamenev and Stalin returned on 12 March the Bolsheviks' Russian Bureau and Vyborg committee opposed the Provisional Government, so an organizer arguing it is in period. The role does not claim to be the party's official position. |
+| 8 | BeInTheRoom reflection asks for comparison with the Ottomans or Qing, which the scenario never gives, and a two-and-one split | Fixed: it now asks one inside and one outside pressure, then one change and one continuity. |
+| 9 | "Kept going: one party" is wrong, since the tsar had no ruling party | Fixed on every surface (First & 10, lecture card, slides 16 and 17, notes, deep reading, model answers): kept going is rulers no one could vote out, a secret police and no free elections; one party holding all power is named as new. |
+| 10 | BeSurreal says the tsar abdicated "eight days later"; 23 February to 2 March (old style, 1917) is seven | Fixed: "A week later". |
+| 11 | Slide 16 calls Díaz "a ruler for life" | Fixed: "a strongman in power for decades", "rule by a family or by one man". |
+| 12 | Checkpoint 2 asks for "the political crisis" without saying what Russia's was | Fixed: the checklist names it for both countries (February 1917; the stolen election of 1910). |
+| 13 | Slide 14 teaches collectivization (7.4's) as a result row | Fixed: the row stops at the peasant seizures and says the state later took the land back (Topic 7.4). The teacher notes keep 1929 as a labeled bridge. |

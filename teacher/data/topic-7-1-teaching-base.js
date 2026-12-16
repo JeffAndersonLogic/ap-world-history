@@ -124,7 +124,7 @@ window.BEHISTORICAL_TEACHING = {
       rows: [
         { label: 'Qing China', cells: ['A republic, 1912', 'Generals with armies; foreign privileges'] },
         { label: 'Díaz\'s Mexico', cells: ['The Constitution of 1917', 'Generals in power; big estates into the 1930s'] },
-        { label: 'Romanov Russia', cells: ['A communist state, the Soviet Union', 'One party, a secret police, no free elections'] },
+        { label: 'Romanov Russia', cells: ['A communist state, the Soviet Union', 'Rulers no one could vote out; a secret police'] },
         { label: 'Ottoman Empire', cells: ['The Republic of Turkey, 1923', 'Officers in charge; Arab lands under Britain and France'] }
       ]
     },
@@ -464,8 +464,8 @@ window.BEHISTORICAL_TEACHING = {
       template: {
         steps: [
           { label: 'Díaz', text: 'In power since 1876. Railways and **foreign money**; village land swallowed by estates.' },
-          { label: '1910', text: 'Díaz, aged eighty, has his challenger **Madero** arrested and declares himself the winner.', key: true },
-          { label: '1911', text: 'Madero calls for revolt. By May **Díaz resigns** and leaves Mexico.' },
+          { label: '1910', text: 'Díaz, aged eighty, has his challenger **Madero** arrested and declares himself the winner. Madero calls a revolt.', key: true },
+          { label: '1911', text: 'Rebels win in the north. In May **Díaz resigns** and leaves Mexico.' },
           { label: 'A decade', text: '**Zapata** fights for village land; **Villa** raises armies in the north. Leaders fight each other.' }
         ]
       },
@@ -588,7 +588,7 @@ window.BEHISTORICAL_TEACHING = {
         promise: { label: 'The promise', quoted: true, text: 'Peace, Land, and Bread.', who: 'The Bolsheviks\' slogan', when: '1917' },
         rows: [
           { item: 'Peace', result: 'partly', text: 'Peace with Germany in **March 1918**, at the cost of huge lands, then **civil war** for years.' },
-          { item: 'Land', result: 'partly', text: 'Peasants took the great estates in **1917 and 1918**. From **1929** the state took the land into collective farms.' },
+          { item: 'Land', result: 'partly', text: 'Peasants took the great estates in **1917 and 1918**. Later the state took the land back (Topic 7.4).' },
           { item: 'Bread', result: 'broken', text: 'Soldiers took grain from the villages in the civil war, and **famine** in 1921 and 1922 killed millions.' }
         ],
         verdict: { label: 'Verdict', text: 'The Bolsheviks kept **power**. They kept only part of the promise.' }
@@ -597,16 +597,16 @@ window.BEHISTORICAL_TEACHING = {
         minutes: 2,
         keys: [
           'Peace: Brest-Litovsk, March 1918; then civil war',
-          'Land: seized 1917 to 1918; collectivized from 1929',
+          'Land: seized 1917 to 1918; later taken back (7.4)',
           'Bread: grain seized; famine 1921 to 1922',
           'Changed: no tsar. Kept: one-party rule, secret police'
         ],
         land: [
           'Check the promise against what came. Peace: the treaty of Brest-Litovsk with Germany in March 1918, which gave up huge lands, and then a civil war that lasted into the early 1920s. Land: the Bolsheviks\' decree of October 1917 abolished the landlords\' ownership, and peasants took the great estates; from 1929 the state forced them into collective farms (7.4). Bread: in the civil war soldiers took grain from the villages, and famine in 1921 and 1922 killed millions.',
-          'The verdict is the continuity. The new government said it ruled for workers and peasants, not for a tsar. But it ruled as harshly: one party, a secret police and no free elections.'
+          'The verdict is the continuity. The new government said it ruled for workers and peasants, not for a tsar. But much kept going: rulers no one could vote out, a secret police and no free elections. What was new was one party holding all power.'
         ],
         ask: 'Stamp each promise: kept, partly, or not kept? Defend one stamp with a fact.',
-        listenFor: 'Any stamp backed by a fact from the rows. Students who argue "partly" for bread, or "not kept" for land after 1929, are doing the skill.',
+        listenFor: 'Any stamp backed by a fact from the rows. Students who argue "partly" for bread, or "not kept" for land once the state took it back, are doing the skill.',
         ap: 'Continuity and Change: what a revolution changed, checked against what it kept.'
       }
     },
@@ -620,7 +620,7 @@ window.BEHISTORICAL_TEACHING = {
           { year: 1881, label: '1881', text: 'Foreign lenders collect some taxes.' },
           { year: 1908, label: '1908', text: 'Young Turks restore the constitution.' },
           { year: 1914, label: '1914', text: 'War on Germany\'s side; defeated, 1918.' },
-          { year: 1923, label: '1923', text: 'Sultan gone; the Republic of Turkey.', key: true }
+          { year: 1923, label: '1922 to 1923', text: 'Sultanate ends, 1922; Republic of Turkey, 1923.', key: true }
         ]
       },
       notes: {
@@ -649,7 +649,7 @@ window.BEHISTORICAL_TEACHING = {
       template: {
         theme: 'dark',
         date: '1911 to 1923',
-        before: { tag: '1900', items: ['Three **dynasties** and a ruler for life', 'Rule in the name of a family'] },
+        before: { tag: '1900', items: ['Three **dynasties** and a strongman in power for decades', 'Rule by a family or by one man'] },
         after: { tag: 'By 1923', items: ['A republic, a constitution, a Soviet state, a nation-state', 'Rule in the name of **the people, the nation or the workers**'] },
         continued: { tag: 'Kept going', items: ['**Strong rulers** and armies', '**Foreign pressure**', 'The **West** on top, for now'] }
       },
@@ -678,7 +678,7 @@ window.BEHISTORICAL_TEACHING = {
         rows: [
           { name: 'Qing China', years: '1644 to 1912', inside: 'Reforms trained the rebels; railway protests', outside: 'Unequal treaties; the Boxer **indemnity**', fell: '1912', next: 'A **republic**, then warlords', kept: 'Generals with armies; foreign privileges' },
           { name: 'Díaz\'s Mexico', years: '1876 to 1911', inside: 'Landless villagers; a **stolen election**', outside: 'Foreign owners of railways, mines, oil', fell: '1911', next: 'Revolution; the **Constitution of 1917**', kept: 'Generals in power; big estates into the 1930s' },
-          { name: 'Romanov Russia', years: '1613 to 1917', inside: 'A tsar who ruled alone; land-hungry peasants', outside: 'Defeat by Japan; the **First World War**', fell: '1917', next: 'The **Bolsheviks**; the Soviet Union', kept: 'One party, a secret police, no free elections' },
+          { name: 'Romanov Russia', years: '1613 to 1917', inside: 'A tsar who ruled alone; land-hungry peasants', outside: 'Defeat by Japan; the **First World War**', fell: '1917', next: 'The **Bolsheviks**; the Soviet Union', kept: 'Rulers no one could vote out; a secret police' },
           { name: 'Ottoman Empire', years: 'about 1300 to 1922', inside: 'Peoples who wanted nations; the **Young Turks**', outside: 'Foreign control of its debt; lost wars', fell: '1922', next: 'The Republic of **Turkey**; Arab lands as mandates', kept: 'Ottoman officers in charge; foreign rule in Arab lands' }
         ]
       },

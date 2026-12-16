@@ -153,7 +153,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "The new government said it ruled for workers and peasants, not for a tsar. But it ruled as harshly: one party, a secret police and no free elections. By the end of 1922 it had brought most of the old empire's land back under one government in Moscow, called the Soviet Union."
+            "html": "The new government said it ruled for workers and peasants, not for a tsar. But much kept going: rulers no one could vote out, a secret police and no free elections. What was new was one party, the Communists, holding all power. By the end of 1922 it had brought most of the old empire's land back under one government in Moscow, called the Soviet Union."
           }
         ],
         "callout": {

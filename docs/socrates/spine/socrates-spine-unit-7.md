@@ -32,7 +32,7 @@ wins. The block came from the lesson they are actually sitting in.
 Strong answer checklist: Name one pressure from inside AND one from outside. Give each a specific fact: a name, a date, a number. Explain how they worked together: did one make the other worse?
 
 **Checkpoint 2 prompt.** Choose Russia or Mexico. Explain how a political crisis there turned into a revolution after 1900. Then explain one important thing the revolution changed and one important thing that kept going, with a specific fact for each.
-Strong answer checklist: Name the political crisis: who stopped accepting the government's right to rule, and why. Trace how it became a revolution, in order. For Russia, February and then October 1917. Name one change and one continuity, each with a fact.
+Strong answer checklist: Name the political crisis: who stopped accepting the government's right to rule, and why. In Russia, the crowds and soldiers of February 1917; in Mexico, the stolen election of 1910. Trace how it became a revolution, in order. For Russia, February and then October 1917. Name one change and one continuity, each with a fact.
 
 ## 7.2 Causes of World War I
 

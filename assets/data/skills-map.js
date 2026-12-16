@@ -11435,7 +11435,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
             "continuity"
           ],
           "criteria": [
-            "Name the political crisis: who stopped accepting the government's right to rule, and why.",
+            "Name the political crisis: who stopped accepting the government's right to rule, and why. In Russia, the crowds and soldiers of February 1917; in Mexico, the stolen election of 1910.",
             "Trace how it became a revolution, in order. For Russia, February and then October 1917.",
             "Name one change and one continuity, each with a fact."
           ],
@@ -11444,8 +11444,8 @@ window.BEHISTORICAL_SKILLS_MAP = {
             "I can explain how a political crisis in Mexico became a revolution that challenged the existing political and social order, and what kept going."
           ],
           "successCriteria": [
-            "I can explain why the tsar fell in 1917 and not in 1905, using the First World War as the context, and tell the February and October revolutions in order.",
-            "I can explain what the political crisis of 1910 was, how the Constitution of 1917 challenged the existing order, and one thing that kept going after it."
+            "I can explain how the political crisis of February 1917 brought down the tsar and led, in October, to communist revolution, and name one change and one continuity, each with a fact.",
+            "I can explain how the political crisis of 1910 in Mexico became a revolution, and name one change and one continuity, each with a fact."
           ]
         },
         "evidence-response": {
