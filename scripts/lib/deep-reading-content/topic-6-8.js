@@ -22,9 +22,9 @@
  *   5. Weighing: the yardsticks, how the effects were tied together, and why a
  *      claim that answers the evidence against it is stronger (6.D).
  *
- * The chapter awards no winner. The closing section writes four arguments,
- * each ranking a different effect first, each with the evidence that argues
- * back. Every date, number and name here is a row in
+ * The chapter awards no winner. The closing section gives the case for each
+ * effect, for and against, and leaves the claim to the student (review pass 1
+ * found finished frame answers there). Every date, number and name here is a row in
  * docs/TOPIC-6-8-CLAIM-LEDGER.md; every case was taught in Topics 6.1 to 6.7.
  */
 
@@ -43,14 +43,14 @@ module.exports = {
 
   howTo: {
     heading: 'How to Use This',
-    intro: `The First &amp; 10 gave you the four effects and the three yardsticks: how many people did it reach, how long did it last, how deep did it go. Each section here takes one effect and measures it more carefully, including the evidence that cuts against it. Section 05 puts them together. If you learn one move from this chapter, learn the last one: a claim gets stronger when it answers the evidence against it.`,
+    intro: `The First &amp; 10 gave you the four effects and the three yardsticks: how many people did it reach, how long did it last, how deep did it go. Each section here takes one effect and measures it more carefully, including the evidence that cuts against it. Section 05 puts them together, and the closing section gives the case for each effect. If you learn one move from this chapter, learn the last one: a claim gets stronger when it answers the evidence against it.`,
     steps: [
       `<b>01 New rulers:</b> how few ruled how many, and where rule went deepest.`,
       `<b>02 A world economy:</b> reach without a flag, who set the terms, and who gained.`,
       `<b>03 Pushback:</b> what each response built, kept, changed or broke.`,
       `<b>04 People on the move:</b> how many, how freely, and what changed at both ends.`,
       `<b>05 Weighing them:</b> the yardsticks side by side, the chain that tied the effects together, and the claim that argues back.`,
-      `<b>Then the closing section</b>: four arguments, each ranking a different effect first.`
+      `<b>Then the closing section</b>: the case for each effect, for and against, for you to build your own claim.`
     ]
   },
 
@@ -76,7 +76,7 @@ module.exports = {
           heading: 'Deepest where conquest came, and not everywhere',
           blocks: [
             { p: `"How deep" asks two things: how much an effect changed people's everyday lives, and who got to make the decisions. On the second, new rulers score highest of any effect, because the decisions moved to people who had not been chosen and did not answer to the people they ruled. On the first, the answer depended on how the rule arrived. In King Leopold's Congo Free State, agents forced villages to bring in wild rubber, with beatings, hostage-taking and killing. Reports of the abuses brought an international outcry, and in <span class="num">1908</span> Belgium took the colony over from the king.` },
-            { p: `The limit matters as much as the reach. China, the country with the most people in the world, kept its emperor. Argentina was never a colony. Most of Latin America had won independence earlier in the century. New rulers reached hundreds of millions of people, but not the whole world, and that gap is where the next effect comes in.` },
+            { p: `The limit matters as much as the reach. China, the country with the most people in the world, kept its emperor, though it lost Hong Kong to Britain and, in <span class="num">1895</span>, Taiwan to Japan. Argentina, like most of Latin America, had won its independence earlier in the century, in <span class="num">1816</span>. New rulers reached hundreds of millions of people, but not the whole world, and that gap is where the next effect comes in.` },
             { note: {
               kind: 'misconception',
               label: 'Common mistake to avoid',
@@ -87,7 +87,7 @@ module.exports = {
       ],
       useThis: {
         tool: `Rule is measured by who decides. <em>Because new rulers decided the laws, the taxes and the borders for hundreds of millions of people who were not asked, as at the Berlin Conference, imperial rule changed who held power more deeply than any other effect, and most deeply where it came by conquest, as in the Congo.</em>`,
-        limit: `New rulers did not reach everyone: China kept its emperor and Argentina was never a colony, so by "how many" this effect ranks below the world economy.`,
+        limit: `New rulers did not reach everyone: China kept its emperor and Argentina had been independent since 1816, so by "how many" this effect ranks below the world economy.`,
         comparison: `Against <em>Topic 6.2</em>: there you learned how states expanded. Here the question is what their expansion did, and how much: the same facts, weighed instead of told.`
       },
       terms: [
@@ -129,7 +129,7 @@ module.exports = {
         }
       ],
       useThis: {
-        tool: `Reach is not the same as rule. <em>Because factories needed raw materials and buyers everywhere, the world economy reached even lands no empire ruled, like China and Argentina, and changed what people grew, made and bought, so by "how many" it ranks above every other effect.</em>`,
+        tool: `Reach is not the same as rule. <em>Because factories needed raw materials and buyers everywhere, the world economy reached even lands that kept their own governments, like China and Argentina, and changed what people grew, made and bought, so by "how many" it ranks above every other effect.</em>`,
         limit: `Reaching people is not ruling them. Where the economy came without conquest, people kept more of their own decisions; and the gains went "for some", not to everyone.`,
         comparison: `Against <em>Topic 6.5</em>: there you learned the motives and methods of economic imperialism. Here you weigh what it did: wide reach, unequal gains, and booms that ended.`
       },
@@ -235,15 +235,15 @@ module.exports = {
         {
           heading: 'The ranking changes with the yardstick',
           blocks: [
-            { p: `Put the four effects on the three yardsticks. By <b>how many people</b>, the world economy comes first: it reached lands with no foreign flag. By <b>how deep</b>, new rulers come first where conquest came: people lost the right to make their own laws. By <b>how long</b>, it is close: the pattern of trade, Ethiopia's independence, the Congress's question and the enclaves all outlasted <span class="num">1900</span>.` },
+            { p: `Put the four effects on the three yardsticks. By <b>how many people</b>, the world economy comes first: it reached lands that kept their own governments. By <b>how deep</b>, new rulers come first where conquest came: people lost the right to make their own laws. By <b>how long</b>, it is close: the pattern of trade, Ethiopia's independence, the Congress's question and the enclaves all outlasted <span class="num">1900</span>.` },
             { p: `That is not a weakness in the method. It is the reason the College Board asks for <span class="kt">relative significance</span> rather than a list: two careful historians can rank the same effects differently and both be doing good history, as long as each names the yardstick and brings the evidence.` }
           ]
         },
         {
           heading: 'Tied together, and argued back',
           blocks: [
-            { p: `<b>The chain.</b> The effects did not happen separately. Factories wanted raw materials and buyers. States and companies took land and set terms to get them. People pushed back, and empires answered with more rule, as Britain did in India in <span class="num">1858</span>. And plantations and mines that needed workers pulled millions of migrants, many of them indentured after slavery ended. So the world economy <b>helped set off</b> the other three. That is a reason to rank it high, but it is an argument you make, not a fact you look up: other causes mattered too, including the ideas you met in Topic 6.1 and the rivalry between states.` },
-            { p: `<b>The claim that argues back.</b> Start with a claim: the world economy mattered most, because it reached the most people. <span class="kt">Corroborate</span> it with evidence from other places: China and Argentina, reached without a flag. <span class="kt">Qualify</span> it with the evidence that argues back: in the Congo and India, where the economy came with conquest, new rulers went deeper. Then <span class="kt">modify</span> it to fit all of it: <em>While imperialism had many effects, including new rulers and new migrations, the most significant was a new world economy built around the factories, because it reached even lands no empire ruled and helped set off the conquests and migrations; where it came with conquest, as in the Congo, it went deepest.</em> The new claim is longer and stronger, because someone who brings up the Congo cannot knock it down.` },
+            { p: `<b>The chain.</b> The effects did not happen separately. Factories wanted raw materials and buyers. States and companies took land and set terms to get them. People pushed back, and empires answered with more rule, as Britain did in India in <span class="num">1858</span>. And plantations and mines that needed workers pulled millions of migrants, many of them indentured after slavery ended. So the world economy <b>helped set off</b> the other effects. That is a reason to rank it high, but it is an argument you make, not a fact you look up: other causes mattered too, including the ideas you met in Topic 6.1 and the rivalry between states.` },
+            { p: `<b>The claim that argues back.</b> Start with a claim: the world economy mattered most, because it reached the most people. <span class="kt">Corroborate</span> it with evidence from other places: China and Argentina, which kept their own governments and were reached anyway. <span class="kt">Qualify</span> it with the evidence that argues back: in the Congo and India, where the economy came with conquest, new rulers went deeper. Then <span class="kt">modify</span> it to fit all of it: keep the yardstick, and build the limit into the claim, so that it says the economy reached the most people but that where it came with conquest, new rulers went deeper. The new claim is longer and stronger, because someone who brings up the Congo cannot knock it down.` },
             { note: {
               kind: 'misconception',
               label: 'Common mistake to avoid',
@@ -268,29 +268,29 @@ module.exports = {
   ],
 
   closing: {
-    heading: 'Building an Answer That Scores',
-    navLabel: 'Building an argument',
-    intro: `Each card is a full argument for a different answer: a claim with its yardstick, the evidence, and the evidence that argues back, folded into the claim. None of them is the right answer. Each shows the moves, so you can make your own.`,
+    heading: 'The Case for Each Effect',
+    navLabel: 'The case for each',
+    intro: `Each card is a case file, not an answer: the yardstick that favors one effect, the evidence for it, and the evidence that argues back. Building the claim is your job. Pick a card, write the College Board-style sentence in your own words, then answer the evidence against it.`,
     pairs: [
       {
         category: 'Argumentation (6.D)',
-        title: 'New rulers mattered most, by how deep',
-        body: `While imperialism had many effects, including a world economy and new migrations, the most significant was new rulers, because they took away the right to decide. Around <span class="num">1900</span> about a thousand British men at the top of the civil service ruled about <span class="num">230 million</span> Indians directly, and at the Berlin Conference no African state was asked before Europe divided the continent. In the Congo, rule meant forced labor. The evidence that argues back is China and Argentina, which the world economy reached without a new ruler, so the claim holds for depth, not for reach.`
+        title: 'The case for new rulers: how deep',
+        body: `<b>For:</b> rule took away the right to decide. Around <span class="num">1900</span> about a thousand British men at the top of the civil service ruled about <span class="num">230 million</span> Indians directly, at the Berlin Conference no African state was asked, and in the Congo rule meant forced labor. <b>Against:</b> China and Argentina kept their own governments, and the world economy reached them anyway.`
       },
       {
         category: 'Argumentation (6.D)',
-        title: 'The world economy mattered most, by how many',
-        body: `While imperialism had many effects, including new rulers and new migrations, the most significant was a world economy built around the factories, because it reached even lands no empire ruled. China lost control of its own tariffs after the Opium Wars, and British money owned most of Argentina's railways by the early <span class="num">1900s</span>, though neither was a colony. It also helped set off the other effects: plantations that needed workers pulled more than a million Indians overseas under indenture. The evidence that argues back is the Congo, where the economy came with conquest and new rulers went deeper.`
+        title: 'The case for the world economy: how many',
+        body: `<b>For:</b> it reached lands that kept their own governments. China could not set its own tariffs after the Opium Wars, British money owned most of Argentina's railways by the early <span class="num">1900s</span>, and plantations that needed workers pulled more than a million Indians overseas under indenture. <b>Against:</b> in the Congo it came with conquest, and new rulers went deeper.`
       },
       {
         category: 'Argumentation (6.D)',
-        title: 'People on the move mattered most, by how deep and how long',
-        body: `While imperialism had many effects, including new rulers and a world economy, the most significant for the families it touched was people on the move, because it changed both ends of the journey. Wives in Sicily and Taishan took on roles men had held, enclaves carried language and faith to new cities, and San Francisco's Chinatown is still there. The evidence that argues back is the numbers: tens of millions of journeys by <span class="num">1900</span>, fewer than the hundreds of millions under new rulers, so the claim is about depth and length, not reach.`
+        title: 'The case for people on the move: how deep and how long',
+        body: `<b>For:</b> it changed both ends of the journey. Wives in Sicily and Taishan took on roles men had held, enclaves carried language and faith to new cities, and San Francisco's Chinatown is still there. <b>Against:</b> tens of millions of journeys by <span class="num">1900</span> is fewer than the hundreds of millions of people under new rulers.`
       },
       {
         category: 'Argumentation (6.D)',
-        title: 'Pushback mattered most, by how long',
-        body: `While imperialism had many effects, including new rulers and a world economy, the most significant in the long run was pushback, because its results outlasted the empires. Ethiopia's victory at Adwa in <span class="num">1896</span> kept it independent when almost all of Africa was taken, and the question <span class="num">72</span> delegates asked in Bombay in <span class="num">1885</span> grew into the movement that won India's independence in <span class="num">1947</span>. The evidence that argues back is that most armed resistance was defeated, so the claim rests on how long, not how many.`
+        title: 'The case for pushback: how long',
+        body: `<b>For:</b> its results outlasted the empires. Ethiopia's victory at Adwa in <span class="num">1896</span> kept it independent when almost all of Africa was taken, and the question <span class="num">72</span> delegates asked in Bombay in <span class="num">1885</span> grew into the movement that won India's independence in <span class="num">1947</span>. <b>Against:</b> most armed resistance was defeated.`
       }
     ]
   }

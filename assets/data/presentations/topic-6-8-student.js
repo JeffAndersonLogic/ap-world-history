@@ -133,7 +133,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "cine-lower",
       "eyebrow": "II · New Rulers",
       "title": "A few rulers, hundreds of millions ruled.",
-      "footer": "**But not everywhere:** China kept its emperor, and Argentina was never a colony.",
+      "footer": "**But not everywhere:** China kept its emperor, and Argentina, independent since 1816, was no one's colony.",
       "kc": "KC-5.2",
       "template": {
         "beats": [
@@ -167,7 +167,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "cine-context",
       "eyebrow": "III · A World Economy",
       "title": "Raw cotton out, factory cloth back.",
-      "footer": "It reached people **no empire ruled**: China lost control of its tariffs; British money owned most of Argentina's railways.",
+      "footer": "It reached lands that **kept their own governments**: China lost control of its tariffs; British money owned most of Argentina's railways.",
       "kc": "KC-5.1",
       "template": {
         "caption": "A cloth seller, a village couple and a weaver across the lane, northern India, about 1885.",
@@ -386,27 +386,27 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "year": 1900,
           "label": "Unit 6 ends"
         },
-        "solidLabel": "Being built",
-        "shadowLabel": "Its shadow: how long it lasted",
+        "solidLabel": "Built up to 1900",
+        "shadowLabel": "Still felt after 1900",
         "rows": [
           {
-            "tag": "KC-5.2",
+            "tag": "KC-5.2 · from 1757",
             "name": "New rulers",
             "from": 1757,
-            "peak": 1914,
+            "peak": 1900,
             "to": 1975,
             "note": "India independent in **1947**; most of Africa by the **1960s**"
           },
           {
-            "tag": "KC-5.1",
+            "tag": "KC-5.1 · from 1750",
             "name": "A world economy",
             "from": 1750,
-            "peak": 1914,
+            "peak": 1900,
             "ongoing": true,
             "note": "The pattern lasted; guano and Amazon rubber **booms** did not"
           },
           {
-            "tag": "KC-5.3",
+            "tag": "KC-5.3 · from 1804",
             "name": "Pushback",
             "from": 1804,
             "peak": 1900,
@@ -414,10 +414,10 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "note": "Ethiopia stayed independent; the Congress's question, answered in **1947**"
           },
           {
-            "tag": "KC-5.4",
+            "tag": "KC-5.4 · from 1834",
             "name": "People on the move",
             "from": 1834,
-            "peak": 1914,
+            "peak": 1900,
             "ongoing": true,
             "note": "Enclaves like **Chinatown** are still there"
           }
@@ -432,7 +432,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kc": "Unit 6: Learning Objective I",
       "template": {
         "centerLabel": "The chain",
-        "center": "Each effect fed the next.",
+        "center": "The world economy helped set off the others.",
         "nodes": [
           {
             "tag": "KC-5.1",
@@ -443,17 +443,12 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "tag": "KC-5.2",
             "name": "New rulers",
-            "text": "States and companies took land and set the terms"
-          },
-          {
-            "tag": "KC-5.3",
-            "name": "Pushback",
-            "text": "People pushed back; 1857 brought Crown rule"
+            "text": "States and companies took land and set the terms to get them"
           },
           {
             "tag": "KC-5.4",
             "name": "People on the move",
-            "text": "Plantations and mines pulled millions of workers"
+            "text": "Plantations and mines pulled millions of workers; their crops and ore fed the factories"
           }
         ]
       }
@@ -467,55 +462,45 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "claimLabel": "One claim, revised",
         "parts": [
           {
-            "ins": "While imperialism had many effects, including new rulers and new migrations,",
-            "mark": "3"
-          },
-          {
             "del": "The"
           },
           {
-            "ins": "the"
+            "ins": "By how many people it reached, the"
           },
           {
-            "text": "most significant"
-          },
-          {
-            "del": "effect of imperialism"
-          },
-          {
-            "text": "was a new world economy built around the factories, because it reached"
+            "text": "most significant effect of imperialism was a new world economy, because it reached"
           },
           {
             "del": "the most people."
           },
           {
-            "ins": "even lands no empire ruled",
+            "ins": "even China and Argentina, which kept their own governments;",
             "mark": "1"
           },
           {
-            "ins": "and helped set off the conquests and migrations;",
-            "mark": "3"
+            "ins": "but in the Congo and India, where it came with conquest,",
+            "mark": "2"
           },
           {
-            "ins": "where it came with conquest, as in the Congo, it went deepest.",
-            "mark": "2"
+            "ins": "new rulers went deeper.",
+            "mark": "3"
           }
         ],
         "notes": [
           {
             "mark": "1",
             "move": "corroborate",
-            "text": "**China and Argentina**: no empire ruled them, and the economy still reached them."
+            "text": "Add evidence that **agrees**, from other places: **China and Argentina**."
           },
           {
             "mark": "2",
             "move": "qualify",
-            "text": "**The Congo and India**: where conquest came, new rulers went **deeper**."
+            "text": "Name the evidence that **argues back**: the **Congo** and **India**."
           },
           {
             "mark": "3",
             "move": "modify",
-            "text": "Name the other effects, and say how they were **tied together**."
+            "text": "Rewrite the claim to fit **both**, and keep the **yardstick**."
           }
         ],
         "result": "Longer, and **stronger**: it says what the evidence says, including the part that argued back."
@@ -567,7 +552,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "rank": 1,
             "name": "A world economy",
-            "reason": "Reached even lands no empire ruled, from **China** to **Argentina**"
+            "reason": "Reached even lands that kept their own governments, from **China** to **Argentina**"
           },
           {
             "rank": 2,
@@ -592,14 +577,14 @@ window.BEHISTORICAL_STUDENT_DECK = {
     },
     {
       "kind": "sentence-frame",
-      "eyebrow": "VII · Make the Argument · The College Board's Frame",
+      "eyebrow": "VII · Make the Argument · The Frame",
       "title": "Write it. Then let it argue back.",
       "footer": "Then add one piece of evidence that **argues back**, and rewrite your sentence to fit it.",
       "kc": "Unit 6: Learning Objective I",
       "template": {
-        "frame": "While imperialism had many effects, including {{two other effects}}, the most significant was {{your effect}} because {{a yardstick, and evidence}}.",
-        "exampleLabel": "One student's answer (a different ranking)",
-        "example": "While imperialism had many effects, including new rulers and a world economy, the most significant was **people on the move**, because it changed **both ends** of the journey: women at home in Sicily and Taishan took on roles men had held, and enclaves like San Francisco's **Chinatown** are still there."
+        "frame": "While imperialism had many effects, including {{other effects}}, the most significant was {{your effect}} because {{a yardstick, and evidence}}.",
+        "exampleLabel": "A weak answer: what is missing?",
+        "example": "While imperialism had many effects, including trade, the most significant was migration because it was very important."
       }
     },
     {
@@ -741,7 +726,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "frame-subtitle",
       "eyebrow": "",
       "title": "Weigh it, don't list it. How many? How long? How deep? Then let the evidence argue back.",
-      "subtitle": "Fashoda, 1898: two empires claim the same spot on the Nile. Next, in Unit 7: the competitors turn on each other.",
+      "subtitle": "Fashoda, 1898: two empires claim the same spot on the Nile. Next, in Unit 7: the imperial powers go to war.",
       "template": {
         "visual": {
           "ai": true,

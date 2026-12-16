@@ -64,7 +64,7 @@ window.BEHISTORICAL_LESSON = {
       kc: "Causation"
     },
     {
-      criteria: "I can write a claim with the College Board's sentence frame and use one piece of evidence that argues back to qualify or modify it.",
+      criteria: "I can write a claim with a sentence frame adapted from the College Board's and use one piece of evidence that argues back to qualify or modify it.",
       kc: "Argumentation"
     }
   ],
@@ -117,20 +117,20 @@ window.BEHISTORICAL_LESSON = {
 
   map: {
     title: "Map: Four Effects of Imperialism, 1750 to 1900",
-    intro: "This map puts the four effects of this topic on one world, using places you met in Topics 6.2 to 6.7. Each effect has its own colour: bronze for new rulers, green for the world economy where no empire ruled, plum for pushback that kept a state, and blue for people on the move. The numbered arrows join two places; they are not routes.",
+    intro: "This map puts the four effects of this topic on one world, using places you met in Topics 6.2 to 6.7. Each effect has its own colour: bronze for new rulers, green for the world economy in lands that kept their own governments, plum for pushback that kept a state, and blue for people on the move. The numbered arrows join two places; they are not routes.",
     url: "../assets/images/instructional-maps/topic-6-8.svg",
     sourceUrl: "../assets/images/instructional-maps/topic-6-8.svg",
     caption: "BeHistorical reference map. Arrows join two places; they are not routes. Places are approximate.",
     notes: [
       "Find the bronze areas, India and the Congo. Both got new rulers: the British in India, King Leopold's agents in the Congo.",
-      "Find the green areas, China and Argentina. Neither was a colony, yet the world economy reached both.",
-      "Find the green arrows. Arrow 1 carries Congo rubber to Antwerp; arrow 2 carries Argentine beef to Britain. Find Liverpool, where raw goods came in.",
+      "Find the green areas, China and Argentina. Both kept their own governments, yet the world economy reached both.",
+      "Find the green arrows. Arrow 1 carries Congo rubber to Antwerp, in Belgium; arrow 2 carries Argentine beef to Britain. Find Liverpool, where raw goods came in.",
       "Find Ethiopia, in plum. At Adwa in 1896 its army defeated an Italian army, and it stayed independent. Then find Bombay, where the Indian National Congress first met in 1885.",
       "Find the blue arrows: Indians to Trinidad, Chinese to San Francisco, Irish to the United States. Arrow 4 leaves the right edge of the map: the right edge and the left edge are the same ocean."
     ],
     key: [
       { label: "Bronze: new rulers", detail: "British India and King Leopold's Congo: places where outsiders made the laws and collected the taxes." },
-      { label: "Green: the world economy, with no colony", detail: "China and Argentina, which kept their own governments; the green arrows carry Congo rubber to Antwerp and Argentine beef to Britain." },
+      { label: "Green: the world economy, without a colony", detail: "China and Argentina, which kept their own governments; the green arrows carry Congo rubber to Antwerp and Argentine beef to Britain." },
       { label: "Plum: pushback that kept a state", detail: "Ethiopia, independent after its victory at Adwa in 1896. Bombay marks where the Indian National Congress first met, in 1885." },
       { label: "Blue arrows: people on the move", detail: "Indians to Trinidad, Chinese to San Francisco's Chinatown, Irish to the United States." }
     ],
@@ -168,7 +168,7 @@ window.BEHISTORICAL_LESSON = {
           "**Bigger empires and new colonies:** in 1870 European states held mostly trading posts on Africa's coasts, apart from French Algeria and the British and Boer lands in the south. By 1914 only Ethiopia and Liberia were independent. Japan took Taiwan in 1895; the United States took the Philippines in 1898.",
           "**How many:** in British India around 1900, about a thousand British men at the top of the civil service, with Indian clerks and an army of mostly Indian soldiers, ruled about 230 million people directly. Indian princes, under British oversight, ruled about 60 million more.",
           "**How deep:** new rulers decided the laws, the taxes and the borders. No African state was invited to the Berlin Conference. In King Leopold's Congo, agents forced villages to bring in rubber.",
-          "**The limit:** China, the country with the most people in the world, kept its emperor. Argentina was never a colony."
+          "**The limit:** China, the country with the most people in the world, kept its emperor. Argentina, independent since 1816, was no one's colony."
         ],
         image: {
           title: "The Berlin Conference, 1884",
@@ -219,10 +219,10 @@ window.BEHISTORICAL_LESSON = {
       {
         title: "The Ranking Changes with the Yardstick",
         bullets: [
-          "**By how many:** the world economy comes first. It reached lands with no foreign flag, like China and Argentina.",
+          "**By how many:** the world economy comes first. It reached lands that kept their own governments, like China and Argentina.",
           "**By how deep:** new rulers come first where conquest came. People lost the right to make their own laws.",
           "**By how long:** it is close. The pattern of trade, the Congress's question and the enclaves all outlasted 1900.",
-          "**Tied together:** factories wanted raw materials and buyers; states and companies took land to get them; people pushed back; plantations and mines pulled millions of migrants. So the world economy **helped set off** the other three. That is a reason you have to argue, not a fact you can look up."
+          "**Tied together:** factories wanted raw materials and buyers; states and companies took land to get them; people pushed back; plantations and mines pulled millions of migrants. So the world economy **helped set off** the other effects. That is a reason you have to argue, not a fact you can look up."
         ],
         image: { title: "", url: "", sourceUrl: "", caption: "BeHistorical topic artwork, not a historical picture." }
       },
@@ -233,7 +233,7 @@ window.BEHISTORICAL_LESSON = {
           "**Corroborate** (find evidence that agrees): it reached China, Argentina, Egypt, the Niger Delta and the Congo.",
           "**Qualify** (limit the claim to fit evidence that argues back): reaching people is not ruling them. Where conquest came, as in the Congo and India, new rulers went deeper.",
           "**Modify** (rewrite the claim to fit all the evidence): add the part that argued back. Other rankings can be defended, by their yardstick and their evidence.",
-          "**One last scene:** in 1898 a French expedition and a British-led army met at Fashoda, on the upper Nile, both claiming it, and France backed down. By 1914 the competitors would turn on each other. That is Unit 7."
+          "**One last scene:** in 1898 a French expedition and a British-led army met at Fashoda, on the upper Nile, both claiming it, and France backed down. By 1914 the imperial powers would be at war, though Britain and France, the rivals at Fashoda, fought on the same side. That is Unit 7."
         ],
         image: { title: "", url: "", sourceUrl: "", caption: "BeHistorical topic artwork, not a historical picture." }
       }
@@ -303,7 +303,7 @@ window.BEHISTORICAL_LESSON = {
       ],
       successCriteria: [
         "I can explain one effect helping to cause another as a chain: \"Because ___, ___, which led to ___.\"",
-        "I can write a claim with the College Board's sentence frame and use one piece of evidence that argues back to qualify or modify it."
+        "I can write a claim with a sentence frame adapted from the College Board's and use one piece of evidence that argues back to qualify or modify it."
       ],
       prompt: "Explain the relative significance of the effects of imperialism from 1750 to 1900. (1) Claim: finish the sentence \"While imperialism had many effects, including ___, the most significant was ___ because ___.\" Name your yardstick: how many, how long or how deep. (2) Cause: explain how the effect you chose helped cause another effect, as a chain: \"Because ___, ___, which led to ___.\" (3) Argue back: give one piece of evidence that argues against your claim, then rewrite your claim so it fits that evidence too. Any of the four effects can be defended; a ranking is defended by its yardstick and its evidence.",
       responseType: "Checkpoint 2",

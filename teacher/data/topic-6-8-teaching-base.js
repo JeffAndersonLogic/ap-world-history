@@ -153,7 +153,7 @@ window.BEHISTORICAL_TEACHING = {
       { myth: '"There is one right answer."', fix: 'The ranking changes with the yardstick. By how many people, the world economy comes first; by how deep, new rulers come first where conquest came. A ranking is defended by its yardstick and its evidence.' },
       { myth: '"A list of effects is an argument."', fix: 'The objective says "relative." An answer that names four effects and ranks none of them has not answered it.' },
       { myth: '"The effects happened separately."', fix: 'They were tied together: factories wanted raw materials, states took land to get them, people pushed back, and plantations and mines pulled migrants.' },
-      { myth: '"Imperialism only meant new flags."', fix: 'The world economy reached China and Argentina, which no empire ruled.' },
+      { myth: '"Imperialism only meant new flags."', fix: 'The world economy reached China and Argentina, which kept their own governments.' },
       { myth: '"Colonized people just accepted it."', fix: 'Pushback built states (Sokoto, the Mahdist state), kept one (Ethiopia after Adwa) and asked who had the right to rule (the Indian National Congress).' },
       { myth: '"Imperialism made everyone richer."', fix: 'The CED says standards of living rose "for some." The people who grew and gathered the raw goods mostly did not set the price.' }
     ]
@@ -364,7 +364,7 @@ window.BEHISTORICAL_TEACHING = {
     {
       phase: 'rulers', kind: 'cine-lower', eyebrow: 'II · New Rulers',
       kc: 'KC-5.2', title: 'A few rulers, hundreds of millions ruled.',
-      footer: '**But not everywhere:** China kept its emperor, and Argentina was never a colony.',
+      footer: '**But not everywhere:** China kept its emperor, and Argentina, independent since 1816, was no one\'s colony.',
       template: {
         beats: [
           { label: 'India, about 1900', text: 'About **a thousand** British men at the top of the civil service.' },
@@ -387,7 +387,7 @@ window.BEHISTORICAL_TEACHING = {
           'The picture is an AI reconstruction of a British district office in northern India about 1890: one British official at a desk, an Indian farmer with a petition, and Indian clerks along the wall. It is a scene, not evidence. Its point is in the numbers: around 1900 about a thousand British men at the top of the civil service, with Indian clerks and an army of mostly Indian soldiers, ruled about 230 million people directly. Indian princes, under British oversight, ruled about 60 million more.',
           'KC-5.2 names both kinds of expansion: existing empires grew (British India), and new colonies were made (most of Africa after 1880). In 1870 European states held mostly trading posts on Africa\'s coasts, apart from French Algeria and the British and Boer lands in the south; by 1914 only Ethiopia and Liberia were independent. Japan took Taiwan in 1895 and the United States took the Philippines in 1898.',
           'How deep: new rulers decided the laws, the taxes and the borders, and no African state was invited to the Berlin Conference. Where conquest came hardest it went deepest: in King Leopold\'s Congo, agents forced villages to bring in rubber (slide 16).',
-          'The footer is the limit: China, the country with the most people in the world, kept its emperor, and Argentina was never a colony. Hold that for section III.'
+          'The footer is the limit: China, the country with the most people in the world, kept its emperor, and Argentina, independent since 1816, was no one\'s colony. Hold that for section III.'
         ],
         ask: 'Measure this effect with one yardstick. What does it score, and what is your evidence?',
         listenFor: 'How many: hundreds of millions, from India to almost all of Africa. How deep: the laws, the taxes and the borders, decided by outsiders.'
@@ -396,7 +396,7 @@ window.BEHISTORICAL_TEACHING = {
     {
       phase: 'bazaar', kind: 'cine-context', eyebrow: 'III · A World Economy',
       kc: 'KC-5.1', title: 'Raw cotton out, factory cloth back.',
-      footer: 'It reached people **no empire ruled**: China lost control of its tariffs; British money owned most of Argentina\'s railways.',
+      footer: 'It reached lands that **kept their own governments**: China lost control of its tariffs; British money owned most of Argentina\'s railways.',
       template: {
         caption: 'A cloth seller, a village couple and a weaver across the lane, northern India, about 1885.',
         event: { label: 'In the bazaar', text: 'A village couple buys cloth. Across the lane, a **weaver** works at a hand loom.' },
@@ -417,9 +417,9 @@ window.BEHISTORICAL_TEACHING = {
           'The picture is an AI reconstruction of a cloth bazaar in northern India about 1885: a cloth seller showing cloth to a village couple, and a handloom weaver across the lane. It is a scene, not evidence, and it does not show where that cloth was made. The pattern is in the words.',
           'Factories needed raw materials, and industrial cities needed food. Together they turned region after region into an export economy: Egyptian cotton, West African palm oil, Congo rubber, Peruvian guano, South African diamonds, Argentine beef (6.4). The profits bought finished goods: raw goods out, finished goods back.',
           'Whoever set the terms kept the advantage (6.5). India, once the world\'s great maker of cotton cloth, sent raw cotton to Britain and bought back British factory cloth. China kept its emperor but lost control of its own tariffs after the Opium Wars. British money built Argentina\'s docks and, by the early 1900s, owned most of its railways. Egypt borrowed heavily, could not pay, and in 1882 was occupied by Britain.',
-          'That is why this effect is wider than new rulers: it reached lands with no foreign flag. KC-5.2 calls these "transoceanic relationships."'
+          'That is why this effect is wider than new rulers: it reached lands that kept their own governments. KC-5.2 calls these "transoceanic relationships."'
         ],
-        ask: 'This effect reached China and Argentina, which no empire ruled. What does that do to its score on "how many"?',
+        ask: 'This effect reached China and Argentina, which kept their own governments. What does that do to its score on "how many"?',
         listenFor: 'It raises it: the world economy reached more people than any empire did.'
       }
     },
@@ -561,19 +561,19 @@ window.BEHISTORICAL_TEACHING = {
       template: {
         axis: { from: 1750, to: 2000, ticks: [1750, 1800, 1850, 1900, 1950, 2000] },
         marker: { year: 1900, label: 'Unit 6 ends' },
-        solidLabel: 'Being built',
-        shadowLabel: 'Its shadow: how long it lasted',
+        solidLabel: 'Built up to 1900',
+        shadowLabel: 'Still felt after 1900',
         rows: [
-          { tag: 'KC-5.2', name: 'New rulers', from: 1757, peak: 1914, to: 1975, note: 'India independent in **1947**; most of Africa by the **1960s**' },
-          { tag: 'KC-5.1', name: 'A world economy', from: 1750, peak: 1914, ongoing: true, note: 'The pattern lasted; guano and Amazon rubber **booms** did not' },
-          { tag: 'KC-5.3', name: 'Pushback', from: 1804, peak: 1900, to: 1947, note: 'Ethiopia stayed independent; the Congress\'s question, answered in **1947**' },
-          { tag: 'KC-5.4', name: 'People on the move', from: 1834, peak: 1914, ongoing: true, note: 'Enclaves like **Chinatown** are still there' }
+          { tag: 'KC-5.2 · from 1757', name: 'New rulers', from: 1757, peak: 1900, to: 1975, note: 'India independent in **1947**; most of Africa by the **1960s**' },
+          { tag: 'KC-5.1 · from 1750', name: 'A world economy', from: 1750, peak: 1900, ongoing: true, note: 'The pattern lasted; guano and Amazon rubber **booms** did not' },
+          { tag: 'KC-5.3 · from 1804', name: 'Pushback', from: 1804, peak: 1900, to: 1947, note: 'Ethiopia stayed independent; the Congress\'s question, answered in **1947**' },
+          { tag: 'KC-5.4 · from 1834', name: 'People on the move', from: 1834, peak: 1900, ongoing: true, note: 'Enclaves like **Chinatown** are still there' }
         ]
       },
       notes: {
         minutes: 2,
         keys: [
-          'Solid bar: being built; shadow: how long it lasted',
+          'Solid bar to 1900; the shadow is what lasted',
           'New rulers: India 1947, most of Africa by the 1960s',
           'Economy: the pattern lasted; booms did not',
           'Pushback: Ethiopia; the Congress\'s question',
@@ -581,7 +581,7 @@ window.BEHISTORICAL_TEACHING = {
           'By how long, it is close'
         ],
         land: [
-          'Each bar is solid while the effect was being built and fades into its shadow: how long it lasted. An arrow past the right edge means it is still with us. The dashed line is 1900, where Unit 6 ends. The starting years are markers, not exact beginnings: 1757 is Plassey in India, 1804 the start of the jihad that built the Sokoto Caliphate, 1834 the first Indian indentured workers.',
+          'Each bar is solid from its starting year to 1900, where Unit 6 ends (the dashed line), then fades into what was still felt after 1900. An arrow past the right edge means it is still with us. The starting years on the labels are markers, not exact beginnings: 1757 is Plassey in India, 1804 the start of the jihad that built the Sokoto Caliphate, 1834 the first Indian indentured workers.',
           'New rulers: India became independent in 1947, and most of Africa by the 1960s; a few colonies lasted into the 1970s. The world economy: the pattern of raw goods out and finished goods back lasted, but single booms did not; the richest guano islands were dug out by the 1870s, and Asian plantations ended the Amazon\'s rubber boom by the 1910s. Pushback: in 1914 Ethiopia was one of only two independent African states, and the question the Congress asked was answered with India\'s independence in 1947. People on the move: San Francisco\'s Chinatown is still there.',
           'The footer keeps the Ethiopia claim honest: Italy occupied Ethiopia from 1936 to 1941, and Ethiopia was independent again after.',
           'By how long, it is close. That is fine: a yardstick that does not pick a clear winner is still evidence.'
@@ -596,12 +596,11 @@ window.BEHISTORICAL_TEACHING = {
       footer: 'That the economy **helped set off** the rest is an argument you make, not a fact you look up.',
       template: {
         centerLabel: 'The chain',
-        center: 'Each effect fed the next.',
+        center: 'The world economy helped set off the others.',
         nodes: [
           { tag: 'KC-5.1', name: 'A world economy', text: 'Factories wanted raw materials and buyers', key: true },
-          { tag: 'KC-5.2', name: 'New rulers', text: 'States and companies took land and set the terms' },
-          { tag: 'KC-5.3', name: 'Pushback', text: 'People pushed back; 1857 brought Crown rule' },
-          { tag: 'KC-5.4', name: 'People on the move', text: 'Plantations and mines pulled millions of workers' }
+          { tag: 'KC-5.2', name: 'New rulers', text: 'States and companies took land and set the terms to get them' },
+          { tag: 'KC-5.4', name: 'People on the move', text: 'Plantations and mines pulled millions of workers; their crops and ore fed the factories' }
         ]
       },
       notes: {
@@ -610,13 +609,14 @@ window.BEHISTORICAL_TEACHING = {
           'Causation: one effect helping cause another',
           'Factories wanted raw materials and buyers',
           'States and companies took land to get them',
-          'People pushed back; empires answered with more rule',
           'Plantations and mines pulled migrants, many indentured',
-          'Their work fed the economy again'
+          'Their crops and ore fed the factories again',
+          'Off the loop: conquest provoked pushback'
         ],
         land: [
-          'Go around the loop. Factories wanted raw materials and buyers (KC-5.1). States and companies took land and set the terms to get them (KC-5.2). People pushed back (KC-5.3), and empires answered: after the rising of 1857, Britain took India from the Company and ruled it directly. And plantations and mines that needed workers pulled millions of migrants, many of them indentured after slavery ended (KC-5.4). Their work grew the sugar, rubber and minerals that fed the world economy again.',
-          'So the world economy helped set off the other three. That is one more reason to rank it high, and it is a reason students have to argue, not a fact they can look up: other causes mattered too (6.1\'s ideologies, rivalry between states).',
+          'Go around the loop. Factories wanted raw materials and buyers (KC-5.1). States and companies took land and set the terms to get them (KC-5.2). Plantations and mines that needed workers pulled millions of migrants, many of them indentured after slavery ended (KC-5.4). Their work grew the sugar, rubber and minerals that fed the factories again.',
+          'Pushback (KC-5.3) is not on the loop, because it answered the new rulers rather than feeding the factories: conquest provoked resistance, and empires answered with more rule, as Britain did in India after the rising of 1857.',
+          'So the world economy helped set off the others, pushback included, through the conquests it drove. That is one more reason to rank it high, and it is a reason students have to argue, not a fact they can look up: other causes mattered too (6.1\'s ideologies, rivalry between states).',
           'Model the chain sentence from the reading: "Because ___, ___, which led to ___." For example: because factories needed palm oil and rubber, European states and companies took land in West and Central Africa, which led to forced labor in the Congo.'
         ],
         ask: 'Pick one arrow. Say it as a chain: "Because ___, ___, which led to ___."',
@@ -629,20 +629,17 @@ window.BEHISTORICAL_TEACHING = {
       template: {
         claimLabel: 'One claim, revised',
         parts: [
-          { ins: 'While imperialism had many effects, including new rulers and new migrations,', mark: '3' },
-          { del: 'The' }, { ins: 'the' },
-          { text: 'most significant' },
-          { del: 'effect of imperialism' },
-          { text: 'was a new world economy built around the factories, because it reached' },
+          { del: 'The' }, { ins: 'By how many people it reached, the' },
+          { text: 'most significant effect of imperialism was a new world economy, because it reached' },
           { del: 'the most people.' },
-          { ins: 'even lands no empire ruled', mark: '1' },
-          { ins: 'and helped set off the conquests and migrations;', mark: '3' },
-          { ins: 'where it came with conquest, as in the Congo, it went deepest.', mark: '2' }
+          { ins: 'even China and Argentina, which kept their own governments;', mark: '1' },
+          { ins: 'but in the Congo and India, where it came with conquest,', mark: '2' },
+          { ins: 'new rulers went deeper.', mark: '3' }
         ],
         notes: [
-          { mark: '1', move: 'corroborate', text: '**China and Argentina**: no empire ruled them, and the economy still reached them.' },
-          { mark: '2', move: 'qualify', text: '**The Congo and India**: where conquest came, new rulers went **deeper**.' },
-          { mark: '3', move: 'modify', text: 'Name the other effects, and say how they were **tied together**.' }
+          { mark: '1', move: 'corroborate', text: 'Add evidence that **agrees**, from other places: **China and Argentina**.' },
+          { mark: '2', move: 'qualify', text: 'Name the evidence that **argues back**: the **Congo** and **India**.' },
+          { mark: '3', move: 'modify', text: 'Rewrite the claim to fit **both**, and keep the **yardstick**.' }
         ],
         result: 'Longer, and **stronger**: it says what the evidence says, including the part that argued back.'
       },
@@ -651,16 +648,16 @@ window.BEHISTORICAL_TEACHING = {
         keys: [
           '6.D: corroborate, qualify, or modify',
           'A claim being tested, not a fact',
-          'Corroborate: China and Argentina',
-          'Qualify: the Congo and India',
-          'Modify: name the others, tie them together',
+          'Corroborate: China and Argentina agree',
+          'Qualify: the Congo and India argue back',
+          'Modify: fit both, keep the yardstick',
           'Longer is stronger here'
         ],
         land: [
-          'This is skill 6.D, done in the open. Start from the struck-through first claim: "The most significant effect of imperialism was a new world economy built around the factories, because it reached the most people." It is a claim, not a fact.',
-          'Corroborate (mark 1): find other evidence that agrees, from other places. The economy reached China and Argentina, which no empire ruled, and Egypt, the Niger Delta and the Congo on another continent. The claim holds across several regions.',
+          'This is skill 6.D, done in the open. Start from the first claim, with the red ink covered: "The most significant effect of imperialism was a new world economy, because it reached the most people." It is a claim, not a fact. The red ink shows the moves; it is not in the College Board\'s frame on purpose, so students build their own frame answer in Checkpoint 2.',
+          'Corroborate (mark 1): find other evidence that agrees, from other places. The economy reached China and Argentina, which kept their own governments, and Egypt, the Niger Delta and the Congo on another continent. The claim holds across several regions.',
           'Qualify (mark 2): find the evidence that argues back, and limit the claim to fit it. Reaching people is not the same as ruling them. Where conquest came, as in the Congo and India, new rulers went deeper: they decided the laws and the taxes, and in the Congo they forced the work. And the gains went only "for some."',
-          'Modify (mark 3): rewrite the claim so it fits all the evidence. Read the red-ink version aloud. It is longer, and it is stronger, because it says what the evidence says, including the part that argued back. The CED\'s 6.D asks for exactly this: a complex argument that uses diverse and alternative evidence.'
+          'Modify (mark 3): rewrite the claim so it fits all the evidence, and name the yardstick (how many people it reached). Read the red-ink version aloud. It is longer, and it is stronger, because it says what the evidence says, including the part that argued back. The CED\'s 6.D asks for exactly this: a complex argument that uses diverse and alternative evidence.'
         ],
         ask: 'The new claim is longer. Why is it stronger, not just wordier?',
         listenFor: 'Because it answers the evidence that argued back instead of ignoring it, so someone who brings up the Congo cannot knock it down.'
@@ -703,7 +700,7 @@ window.BEHISTORICAL_TEACHING = {
         rankedByLabel: 'Ranked by',
         rankedBy: 'How many people it reached',
         places: [
-          { rank: 1, name: 'A world economy', reason: 'Reached even lands no empire ruled, from **China** to **Argentina**' },
+          { rank: 1, name: 'A world economy', reason: 'Reached even lands that kept their own governments, from **China** to **Argentina**' },
           { rank: 2, name: 'New rulers', reason: '**Hundreds of millions**, from India to almost all of Africa' },
           { rank: 3, name: 'People on the move', reason: '**Tens of millions** of journeys by 1900' }
         ],
@@ -732,30 +729,30 @@ window.BEHISTORICAL_TEACHING = {
       }
     },
     {
-      phase: 'frame', kind: 'sentence-frame', eyebrow: 'VII · Make the Argument · The College Board\'s Frame',
+      phase: 'frame', kind: 'sentence-frame', eyebrow: 'VII · Make the Argument · The Frame',
       kc: 'Unit 6: Learning Objective I', title: 'Write it. Then let it argue back.',
       footer: 'Then add one piece of evidence that **argues back**, and rewrite your sentence to fit it.',
       template: {
-        frame: 'While imperialism had many effects, including {{two other effects}}, the most significant was {{your effect}} because {{a yardstick, and evidence}}.',
-        exampleLabel: 'One student\'s answer (a different ranking)',
-        example: 'While imperialism had many effects, including new rulers and a world economy, the most significant was **people on the move**, because it changed **both ends** of the journey: women at home in Sicily and Taishan took on roles men had held, and enclaves like San Francisco\'s **Chinatown** are still there.'
+        frame: 'While imperialism had many effects, including {{other effects}}, the most significant was {{your effect}} because {{a yardstick, and evidence}}.',
+        exampleLabel: 'A weak answer: what is missing?',
+        example: 'While imperialism had many effects, including trade, the most significant was migration because it was very important.'
       },
       notes: {
         minutes: 2,
         keys: [
-          'The CED\'s own frame (p. 115)',
+          'Adapted from the CED\'s frame (p. 115)',
           'Name the effects you are ranking against',
           'Because: a yardstick plus evidence',
-          'The example ranks migration first, on purpose',
+          'The weak answer: no yardstick, no evidence',
           'Then the evidence that argues back'
         ],
         land: [
-          'This is the frame from the CED\'s sample activity, the same one Checkpoint 2 and First & 10 question 03 use. The first blank names the effects you are ranking against; the second is your choice; the third is the yardstick and the evidence.',
-          'The example ranks migration first on purpose, so students see that the redline\'s answer is not the only one. Its "because" names a yardstick (how deep and how long, in effect) and two pieces of evidence.',
-          'The footer is the 6.D step. What argues back against the example? Migration reached fewer people than new rulers or the economy did. A strong answer adds that and rewrites the sentence to fit it.'
+          'This is adapted from the frame in the CED\'s sample activity, which reads "While imperialism in the 19th century had many effects..."; Checkpoint 2 and First & 10 question 03 use the adapted form, because the topic runs from 1750 to 1900. The first blank names the effects you are ranking against; the second is your choice; the third is the yardstick and the evidence.',
+          'The weak answer fills every blank and still says nothing: "very important" is not a yardstick, and there is no evidence. Ask what it needs: a yardstick (how many, how long or how deep) and evidence, such as the Gold Mountain wives of Taishan or San Francisco\'s Chinatown for migration.',
+          'The footer is the 6.D step. Whatever a student ranks first, something argues back: for migration, it reached fewer people than new rulers or the economy did. A strong answer names that and rewrites the sentence to fit it.'
         ],
-        ask: 'What evidence argues back against the example, and how would you rewrite it?',
-        listenFor: 'Migration reached tens of millions of journeys, fewer than the hundreds of millions under new rulers; for example, "...the most significant for the families it touched was people on the move, though new rulers reached far more people."'
+        ask: 'What is missing from the weak answer, and what would you add?',
+        listenFor: 'A yardstick and evidence: for example, by how deep, migration changed families at both ends, as in Taishan, where wives ran households for decades.'
       }
     },
     {
@@ -851,7 +848,7 @@ window.BEHISTORICAL_TEACHING = {
     {
       phase: 'close', kind: 'frame-subtitle',
       title: 'Weigh it, don\'t list it. How many? How long? How deep? Then let the evidence argue back.',
-      subtitle: 'Fashoda, 1898: two empires claim the same spot on the Nile. Next, in Unit 7: the competitors turn on each other.',
+      subtitle: 'Fashoda, 1898: two empires claim the same spot on the Nile. Next, in Unit 7: the imperial powers go to war.',
       notes: {
         minutes: 2,
         keys: [
@@ -863,7 +860,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         land: [
           'The picture is an AI reconstruction of Fashoda on the White Nile in 1898: French officers and West African soldiers by a mud-brick fort under a French flag, and a steamer on the river. It is a scene, not evidence.',
-          'In 1898 a small French expedition and a British-led army met at Fashoda, on the upper Nile, both claiming it, and France backed down. The empires were built in competition. By 1914 the competitors would turn on each other. That is Unit 7. Name it; do not teach it.',
+          'In 1898 a small French expedition and a British-led army met at Fashoda, on the upper Nile, both claiming it, and France backed down. The empires were built in competition. By 1914 the imperial powers would be at war, though Britain and France, the rivals at Fashoda, fought on the same side. That is Unit 7. Name it; do not teach it.',
           'The sentence on the slide is the method that answers learning objective I: weigh the effects with a yardstick, and let the evidence argue back.'
         ],
         ask: 'What is the one-sentence answer to Topic 6.8?',

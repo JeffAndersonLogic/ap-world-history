@@ -2991,6 +2991,7 @@ a.bht-lp-mod:hover,a.bht-lp-mod:focus-visible{background:rgba(201,164,106,.16);o
 .bht-fb{position:relative;flex:none;height:440u}
 .bht-fb svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
 .bht-fb svg path{fill:none;stroke:#c9a46a;stroke-width:3.5;stroke-dasharray:10 7}
+.bht-fb svg marker path{stroke:none;stroke-dasharray:none;fill:#c9a46a}
 .bht-fb-node{position:absolute;width:300u;height:116u;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:3u;background:#1a1d1f;border:2u solid #c9a46a;border-radius:14u;padding:8u 14u}
 .bht-fb-node span{font:800 11u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
 .bht-fb-node b{font:800 19u/1.15 'Cinzel',Georgia,serif;color:var(--head)}

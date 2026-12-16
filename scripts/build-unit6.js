@@ -464,7 +464,7 @@ const MODULE07_EVIDENCE = {
         sourceUrl: COMMONS_PAGE('Puerto_madero_silos_1900.jpg'),
         alt: 'An old photograph of a dock. A long row of brick warehouses runs along the quay, with hydraulic cranes in front of them and horse-drawn carts below; a painted sign on one building reads DIQUE-1 SECCION-4.',
         caption: 'Brick warehouses and hydraulic cranes along Dock 1 of the docks built from 1887 to 1897 (the sign reads "DIQUE-1 SECCION-4", Dock 1, Section 4). The file is named "silos", but it shows warehouses.',
-        prompt: 'Argentina was never a colony. Which effect of imperialism does this dock show reaching it anyway? Look at the cranes, the warehouses and the carts: what were they built to move? Which yardstick does this card help you measure, and what can a photograph not tell you about who earned the most from the dock?' },
+        prompt: 'Argentina had been independent since 1816. Which effect of imperialism does this dock show reaching it anyway? Look at the cranes, the warehouses and the carts: what were they built to move? Which yardstick does this card help you measure, and what can a photograph not tell you about who earned the most from the dock?' },
       { title: 'The first Indian National Congress',
         label: 'Resolutions · Indian National Congress, Bombay, December 1885 (printed 1909)',
         sourceText: [

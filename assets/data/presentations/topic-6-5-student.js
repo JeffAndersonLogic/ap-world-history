@@ -375,7 +375,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
     {
       "kind": "balance",
       "eyebrow": "IV · A Port Built With British Money · Who Gained?",
-      "title": "Argentina was never a colony. So who set the terms?",
+      "title": "Argentina was no one's colony. So who set the terms?",
       "kc": "KC-5.2.I.E",
       "template": {
         "jobLabel": "One port",

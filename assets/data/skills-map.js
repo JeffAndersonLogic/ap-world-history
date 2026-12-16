@@ -11494,7 +11494,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           ],
           "successCriteria": [
             "I can explain one effect helping to cause another as a chain: \"Because ___, ___, which led to ___.\"",
-            "I can write a claim with the College Board's sentence frame and use one piece of evidence that argues back to qualify or modify it."
+            "I can write a claim with a sentence frame adapted from the College Board's and use one piece of evidence that argues back to qualify or modify it."
           ]
         },
         "evidence-response": {

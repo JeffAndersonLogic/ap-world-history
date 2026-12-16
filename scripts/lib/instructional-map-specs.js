@@ -774,7 +774,7 @@ module.exports = [
   },
   // Built 2026-12-15 from the 6.8 story (docs/TOPIC-6-8-STORY-DRAFT.md): the
   // unit's capstone, so one colour per effect the story weighs (bronze new
-  // rulers, green (sage) the world economy where no empire ruled, plum pushback, blue
+  // rulers, green (sage) the world economy in lands that kept their own governments, plum pushback, blue
   // people on the move), on places Topics 6.2 to 6.7 already taught. The old
   // entry used the Commons world map of 1898 and a caption naming template
   // categories.
@@ -786,12 +786,13 @@ module.exports = [
     highlights: [
       { zone: 'southAsia', label: 'INDIA', tone: 'bronze', legend: 'New rulers: British India' },
       { zone: 'centralAfrica', label: 'CONGO', tone: 'bronze', legend: 'New rulers: King Leopold’s Congo' },
-      { zone: 'eastAsia', label: 'CHINA', tone: 'sage', legend: 'World economy, no colony: China' },
-      { zone: 'riverPlate', label: 'ARGENTINA', labelSide: 'left', tone: 'sage', legend: 'World economy, no colony: Argentina' },
-      { zone: 'ethiopia', label: 'ETHIOPIA', tone: 'plum', legend: 'Pushback: independent after Adwa, 1896' }
+      { zone: 'eastAsia', label: 'CHINA', tone: 'sage', legend: 'World economy, own government: China' },
+      { zone: 'riverPlate', label: 'ARGENTINA', labelSide: 'left', tone: 'sage', legend: 'World economy, own government: Argentina' },
+      { zone: 'ethiopia', label: 'ETHIOPIA', labelSide: 'right', tone: 'plum', legend: 'Pushback: independent after Adwa, 1896' }
     ],
     points: [
       { at: [-2.98, 53.41], label: 'Liverpool', note: 'raw goods in', side: 'left' },
+      { at: [4.40, 51.22], label: 'Antwerp', side: 'right' },
       { at: [72.88, 19.08], label: 'Bombay', note: 'Congress, 1885', side: 'left' },
       { at: [-122.4, 37.8], label: 'San Francisco', note: 'Chinatown', side: 'right' },
       { at: [-61.5, 10.6], label: 'Trinidad', side: 'left' }
@@ -801,11 +802,11 @@ module.exports = [
       { from: 'riverPlate', to: 'britain', tone: 'sage', label: 'Argentine beef to Britain', bow: 0.18 },
       { from: [88.36, 22.57], to: [-61.5, 10.6], via: [[24, -43], [-12, -14]], tone: 'sky', label: 'Indians to Trinidad' },
       { from: [112.8, 22.25], to: [179, 33], tone: 'sky', label: 'Chinese to San Francisco', bow: -0.12 },
-      { from: [-8, 53.3], to: [-74, 40.7], tone: 'sky', label: 'Irish to the United States', bow: -0.12 }
+      { from: [-9.6, 52.6], to: [-74, 40.7], tone: 'sky', label: 'Irish to the United States', bow: -0.12 }
     ],
     legend: [
       { kind: 'area', tone: 'bronze', text: 'Bronze: new rulers' },
-      { kind: 'area', tone: 'sage', text: 'Green: the world economy reached it, with no colony' },
+      { kind: 'area', tone: 'sage', text: 'Green: the world economy reached it; it kept its own government' },
       { kind: 'area', tone: 'plum', text: 'Plum: pushback kept a state' },
       { kind: 'flow', step: 1, tone: 'sage', text: 'Congo rubber to Antwerp' },
       { kind: 'flow', step: 2, tone: 'sage', text: 'Argentine beef to Britain' },
