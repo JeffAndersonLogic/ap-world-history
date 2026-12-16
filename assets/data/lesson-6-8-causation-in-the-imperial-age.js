@@ -130,11 +130,11 @@ window.BEHISTORICAL_LESSON = {
     ],
     key: [
       { label: "Bronze: new rulers", detail: "British India and King Leopold's Congo: places where outsiders made the laws and collected the taxes. The dot for Bombay, inside British India, marks where the Indian National Congress first met, in 1885." },
-      { label: "Green: the world economy, without a colony", detail: "China and Argentina, which kept their own governments; the green arrows carry Congo rubber to Antwerp and Argentine beef to Britain." },
+      { label: "Green: the world economy", detail: "China and Argentina show it reaching lands that kept their own governments; the green arrows carry Congo rubber to Antwerp and Argentine beef to Britain." },
       { label: "Plum: pushback that kept a state", detail: "Ethiopia, independent after its victory at Adwa in 1896." },
       { label: "Blue arrows: people on the move", detail: "Indians to Trinidad, Chinese to San Francisco's Chinatown, Irish to the United States." }
     ],
-    prompt: "Choose one colour. Which effect does it show? Name two places on the map where it appears. Then choose one place on the map that shows two effects at once, and explain how."
+    prompt: "Choose bronze, green or blue. Which effect does it show? Name two places on the map where it appears. Then choose one place on the map that shows two effects at once, and explain how."
   },
 
   deepReading: {
@@ -197,7 +197,7 @@ window.BEHISTORICAL_LESSON = {
         title: "Pushback, and New States",
         bullets: [
           "**Resistance:** every way people pushed back against outside rule. The College Board's Key Concept on \"revolution and rebellion\" begins with the revolutions of Unit 5, such as Haiti's, and in Unit 6 it also covers the movements and rebellions against empire.",
-          "**Fought:** the rising of 1857 failed, and in 1858 the British Parliament ended the East India Company's rule and took over India itself. At Adwa on 1 March 1896, Emperor Menelik II's army defeated an Italian army, and Ethiopia stayed independent.",
+          "**Fought:** the East India Company's rule angered many people in northern India, and in 1857 its Indian soldiers and many others rose against it. The rising failed, and in 1858 Parliament ended the Company's rule, and the Crown took over the government of British India. At Adwa on 1 March 1896, Emperor Menelik II's army defeated an Italian army, and Ethiopia stayed independent.",
           "**Built:** the Sokoto Caliphate, the Zulu Kingdom, the Cherokee Nation with its written constitution of 1827, and the Mahdist state in Sudan (1885 to 1898). Sokoto and the Zulu Kingdom grew mostly from causes of their own, before European rule reached them.",
           "**Asked who had the right to rule:** in December 1885, 72 delegates met in Bombay as the Indian National Congress, which in the next century would lead India's movement for independence."
         ],

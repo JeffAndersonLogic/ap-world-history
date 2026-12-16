@@ -106,7 +106,7 @@ window.BEHISTORICAL_TEACHING = {
       ] },
       { label: 'IV', title: 'Pushback', kc: 'KC-5.3', points: [
         'Adwa, 1896: a state kept',
-        'Sokoto, Zulu, Cherokee, the Mahdist state: states built',
+        'Cherokee, the Mahdist state: states built (Sokoto and Zulu from causes of their own)',
         'The Indian National Congress, 1885: a question asked',
         '1857 failed, and still changed who ruled India'
       ] },
@@ -494,7 +494,7 @@ window.BEHISTORICAL_TEACHING = {
         claim: 'What did it **build**, **keep**, **change** or **break**?',
         panels: [
           { label: 'Kept a state', note: 'Adwa, 1 March 1896', items: ['Menelik II\'s army defeats an Italian army', 'Ethiopia stays independent'] },
-          { label: 'Built states', note: 'At the edges of empires', items: ['The Sokoto Caliphate', 'The Zulu Kingdom; the Cherokee constitution (1827)', 'The Mahdist state, 1885 to 1898'] },
+          { label: 'Built states', note: 'At the edges of empires', items: ['The Cherokee constitution (1827)', 'The Mahdist state, 1885 to 1898', 'Also at the edges: Sokoto and the Zulu Kingdom, from causes of their own'] },
           { label: 'Asked who should rule', note: 'Bombay, December 1885', items: ['72 delegates meet as the Indian National Congress', 'In the next century, it leads India\'s movement for independence'] }
         ]
       },
@@ -504,7 +504,7 @@ window.BEHISTORICAL_TEACHING = {
           'Three AI reconstructions from Topic 6.3',
           'KC-5.3: "revolution and rebellion ... new nation-states"',
           'Kept: Ethiopia after Adwa',
-          'Built: Sokoto, Zulu, Cherokee, Mahdist state',
+          'Built: Cherokee, Mahdist state (Sokoto and Zulu from causes of their own)',
           'Asked: the Congress, 72 delegates, 1885',
           'Broke: the Xhosa Cattle-Killing'
         ],

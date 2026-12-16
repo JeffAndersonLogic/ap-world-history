@@ -279,9 +279,9 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "label": "Built states",
             "note": "At the edges of empires",
             "items": [
-              "The Sokoto Caliphate",
-              "The Zulu Kingdom; the Cherokee constitution (1827)",
-              "The Mahdist state, 1885 to 1898"
+              "The Cherokee constitution (1827)",
+              "The Mahdist state, 1885 to 1898",
+              "Also at the edges: Sokoto and the Zulu Kingdom, from causes of their own"
             ],
             "visual": {
               "ai": true,

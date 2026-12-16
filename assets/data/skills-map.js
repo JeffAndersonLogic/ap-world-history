@@ -11563,7 +11563,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "01",
           "module": "Map & Geography Check",
           "label": "Module 01, Map & Geography Check",
-          "prompt": "Choose one colour. Which effect does it show? Name two places on the map where it appears. Then choose one place on the map that shows two effects at once, and explain how.",
+          "prompt": "Choose bronze, green or blue. Which effect does it show? Name two places on the map where it appears. Then choose one place on the map that shows two effects at once, and explain how.",
           "skill": "",
           "skills": [],
           "skillRaw": "",
