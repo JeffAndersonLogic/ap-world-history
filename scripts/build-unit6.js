@@ -376,42 +376,58 @@ const MODULE07_EVIDENCE = {
         { alt: 'BeHistorical reference map of the world. Ten numbered arrows: 1, Irish to the United States; 2, Italians to Argentina; 3, Lebanese to the Americas (all blue: chose); 4, convicts from Britain to Australia (slate: sentenced); 5, Japanese to Hawaii; 6, Indians to Mauritius; 7, Indians to the Caribbean; 8, Chinese to Cuba; 9, Chinese to Peru (all bronze: a contract); 10, enslaved Africans to Brazil (plum). Dots mark New York, Buenos Aires, Hawaii, Peru, Mauritius, Macao, Calcutta and Sydney.' })
     ]
   },
+  // Rebuilt in the 2026-12-15 build from documents and objects in their own
+  // words (claim ledger): the old cards were author's summaries in the quoted-
+  // source plate ("Migration became explicitly regulated by national origin"),
+  // one was labeled a reconstruction, and the Harper's caption described an
+  // article no one had checked.
   '6.7': {
-    prompt: 'Build a claim about the effects of migration on receiving and sending societies. Use at least two cards, and make sure your claim accounts for a place migrants left as well as one they arrived in.',
+    prompt: 'Make a claim about how migration affected society between 1750 and 1900, at one or both ends of the journey. Use at least two cards. For each card, say what it shows about an enclave, about prejudice, or about a law. Then explain one thing a card cannot tell you about the people in it.',
     cards: [
-      picture('A_Holiday_in_Chinatown,_San_Francisco_(P._Frenzeny,_Harper\'s,_1880-03-20).jpg', 'Chinatown, San Francisco, 1880',
-        'An illustration published in Harper\'s Weekly, March 1880, two years before Chinese immigration was restricted by federal law. The accompanying article argued the community would not assimilate.',
-        'NOTICE what the street shows about how the community organized itself, and who this was drawn for. INFER what institutions a migrant population builds when the surrounding society excludes it. What does an illustration made for a national magazine reveal about its own audience, not just its subject?'),
-      localMap('topic-6-7.svg', 'Diasporas and receiving societies',
-        'BeHistorical reference map. Secondary geographic reconstruction of major diaspora communities and their origins.',
-        'NOTICE the pairing of origin and destination. INFER what a sending region loses and gains at the same time. What does the map show nothing at all about?'),
-      { title: 'The Chinese Exclusion Act',
-        label: 'Legal record · United States, 1882',
+      { title: 'The Chinese Exclusion Act, first page',
+        label: 'Law · Act of Congress, approved 6 May 1882 · National Archives',
+        url: COMMONS('Chineseexclusionact.JPG'),
+        sourceUrl: COMMONS_PAGE('Chineseexclusionact.JPG'),
+        alt: 'A handwritten page under a printed heading, "Congress of the United States, At the First Session". The title reads "An Act To execute certain treaty stipulations relating to Chinese." The text begins "Whereas, In the opinion of the Government of the United States the coming of Chinese laborers to this country endangers the good order of certain localities within the territory thereof" and goes on to sections 1, 2 and the start of 3.',
+        caption: 'The first page of the act as Congress passed it, kept by the National Archives. Its first section stops Chinese laborers from coming for ten years. Section 2 fines a ship\'s captain who brings one. Section 3 lets laborers who were already in the country stay.',
+        prompt: 'Read the first lines after "Whereas". What reason does the law give for stopping Chinese laborers? What does it say is in danger? What does the law not say about who the laborers were or why they came?' },
+      { title: 'A sop to Cerberus, Puck, 1882',
+        label: 'Cartoon · by Bernhard Gillam, cover of Puck, New York, 17 May 1882',
+        url: COMMONS('A_sop_to_Cerberus_-_Gillam_-_Chester_A._Arthur.jpg'),
+        sourceUrl: COMMONS_PAGE('A_sop_to_Cerberus_-_Gillam_-_Chester_A._Arthur.jpg'),
+        alt: 'A color magazine cover. President Chester Arthur, dressed in a Greek robe, holds out a flat cake labeled "Bill excluding Chinese for 10 years" to a three-headed dog labeled "Western Vote". The heads wear collars labeled "Irish", "Demagogue" and "Hoodlum". A basket behind him is labeled "Sops for everybody", and the Capitol glows in the distance under the date 1884.',
+        caption: 'Puck was a humor magazine in New York. Eleven days after President Arthur signed the Exclusion Act, its cover showed him feeding the act to Cerberus, the three-headed dog of Greek myth, as a "sop" (a bribe to keep it quiet) to win western votes in the election of 1884.',
+        prompt: 'What is the cartoonist saying about why the law passed? Look at the three heads: which group of immigrants does the cartoonist also mock? What does that tell you about prejudice in 1882, and about the magazine itself?' },
+      { title: 'Hosay in Trinidad, late 1800s',
+        label: 'Photograph · Trinidad, late 1800s; photographer and holder unknown',
+        url: COMMONS('Muharram_in_Trinidad_and_Tobago_photographed_in_1885.jpg'),
+        sourceUrl: COMMONS_PAGE('Muharram_in_Trinidad_and_Tobago_photographed_in_1885.jpg'),
+        alt: 'An old black-and-white photograph. Three tall, many-storied tower models, richly decorated, stand on wheeled carts in front of a field of sugar cane, with low wooded hills behind. A large crowd of men, many in turbans and some in brimmed hats, stands around them.',
+        caption: 'The Muharram procession, which Indians in Trinidad called Hosay. The tall towers are models of the tomb of Husayn, the grandson of the Prophet Muhammad. A copy shared online dates it to March 1885, but it names no photographer or archive, and the procession is held in the month of Muharram, which fell in October that year, so its date is uncertain.',
+        prompt: 'What does this photograph show Indian workers carried with them to Trinidad? Look at the crowd: who has come to watch? The photograph cannot tell you what the people in it believed or felt: what other evidence would you need?' },
+      { title: 'A Holiday in Chinatown, 1880',
+        label: 'Wood engraving · by Paul Frenzeny, Harper\'s Weekly, New York, 20 March 1880',
+        url: COMMONS('A_Holiday_in_Chinatown,_San_Francisco_(P._Frenzeny,_Harper\'s,_1880-03-20).jpg'),
+        sourceUrl: COMMONS_PAGE('A_Holiday_in_Chinatown,_San_Francisco_(P._Frenzeny,_Harper\'s,_1880-03-20).jpg'),
+        alt: 'A black-and-white engraving of a narrow street between wooden buildings with balconies. Chinese men on the balconies and on a rooftop platform hold long strings of firecrackers out over the street on poles, and the firecrackers burst in the air. Round lanterns hang from the balconies, women look out from one, and Chinese men and white visitors in hats crowd the street below.',
+        caption: 'An engraving printed in Harper\'s Weekly, a national magazine published in New York, two years before the Exclusion Act. The artist shows a holiday in San Francisco\'s Chinatown.',
+        prompt: 'What does the engraving show about the culture Chinese migrants carried to San Francisco? Find the white visitors in the crowd: who was this picture made for? How might a picture made for readers in New York differ from one made by someone who lived on this street?' },
+      { title: 'A House committee on the Chinese, 1892',
+        label: 'Government report · U.S. House, Select Committee on Immigration, 1892',
         sourceText: [
-          'Federal law suspended the immigration of Chinese laborers.',
-          'Migration became explicitly regulated by national origin.'
+          '“They, as a rule, have no families here; all are men, save a few women, usually prostitutes.”',
+          '“They never assimilate with our people ...”'
         ],
-        caption: 'The first American law to bar a group by nationality, passed while the community in the photograph was already established.',
-        prompt: 'What does a law like this tell you about the receiving society rather than about the migrants? Read it beside the photograph: which comes first, the community or the exclusion?' },
-      { title: 'The White Australia policy',
-        label: 'Legal record · Immigration Restriction Act, 1901',
-        sourceText: [
-          'A dictation test provided the mechanism for racial exclusion.',
-          'The policy followed decades of anti-Chinese restriction.'
-        ],
-        caption: 'Exclusion written so that the racial purpose is not stated in the text: the test could be given in any European language.',
-        prompt: 'Why would a government write a law this way? What does the gap between the mechanism and the purpose tell you about how such policies were justified?' },
-      { title: 'Remittances and absent workers',
-        label: 'Household and economic reconstruction · sending regions',
-        sourceText: [
-          'Migrants sent earnings home across long distances.',
-          'Male-selective migration could alter household labor',
-          'and gender roles in the villages they left.'
-        ],
-        caption: 'The only card here about the places migrants came from, and labeled a reconstruction rather than a record.',
-        prompt: 'Build the sending-society half of your claim from this card. What kind of source would give you direct evidence for it, and why is that evidence scarce?' }
+        alt: 'Text plate. U.S. House, Select Committee on Immigration, 1892, on the Chinese: “They, as a rule, have no families here; all are men, save a few women, usually prostitutes.” And: “They never assimilate with our people.”',
+        caption: 'From a report of a committee of the House of Representatives in 1892, the year Congress renewed the Exclusion Act. "Assimilate" means become part of a society, and "save" here means except.',
+        prompt: 'What reasons does the committee give for keeping the Chinese out? The Page Act (1875) and the Exclusion Act (1882) had kept most Chinese women from coming. How does that change the way you read the first sentence?' },
+      Object.assign(localMap('topic-6-7.svg', 'Enclaves and walls of law, 1845 to 1901',
+        'BeHistorical reference map. Seven numbered blue arrows join a home society to an enclave; grey areas passed laws against Asian migrants, labeled with their years. Arrows are not routes, and places are approximate.',
+        'Pick one arrow: what did the migrants build at its end, and who did they leave behind at its start? Then read the grey areas: which wall of law came first, and which came last?'),
+        { alt: 'BeHistorical reference map of the world. Seven numbered blue arrows: 1, Chinese to San Francisco; 2, Chinese to Singapore; 3, Indians to Trinidad, from 1845; 4, Indians to Natal, from 1860; 5, Irish to Boston and New York; 6, Italians to New York; 7, Italians to Buenos Aires. Dots mark Taishan and Sicily, labeled "wives stayed". Grey areas: the United States, 1875 and 1882; Canada, 1885; Natal, 1897; Australia (the colony of Victoria, 1855; the new nation, 1901).' })
     ]
   },
+
   '6.8': {
     prompt: 'Rank the causes of imperial expansion after 1750 and defend the ranking. Use at least two cards, state your criterion for importance before you rank, and name the evidence that most weakens your answer.',
     cards: [
@@ -451,12 +467,9 @@ const MODULE07_EVIDENCE = {
 };
 
 const DEEP_READINGS = {
-  // 6.2's to 6.6's deep-reading cards are in their hand-owned lesson data
+  // 6.2's to 6.7's deep-reading cards are in their hand-owned lesson data
   // (since the builds of 2026-12-08, 2026-12-12, 2026-12-13 and 2026-12-14).
-  '6.7': {
-    title: 'Two Societies, Both Changed',
-    desc: 'A textbook-depth companion on what a male-selective migration did to the villages it emptied, why an ethnic enclave is a set of institutions rather than a neighborhood and why exclusion builds one as surely as preference does, how the dictation test let three countries exclude by race with no racial word in the statute, and how labor recruitment composed plural societies whose administrative categories became their political ones. Optional, and useful when a checkpoint asks how migration affected society at both ends.'
-  },
+
   '6.8': {
     title: 'Which One Mattered Most',
     desc: 'A textbook-depth companion on how to weigh one effect of imperialism against another: the four effects stated as mechanisms so they can be compared, four tests of significance that rank them in different orders, the causes sorted into necessary, permissive and accelerating, the argument historians actually have about Hobson and Lenin and the investment data that complicates it, and a full thesis written out with its evidence structure. Optional, and the one to read before an argument essay.'
@@ -632,20 +645,39 @@ const topics = [
   },
   {
     id: '6.7', slug: 'effects-of-migration', title: 'Effects of Migration', theme: 'Social Interactions and Organization',
+    // The CED's own words (scripts/lib/ced-source/unit-6.js, p. 123), restored in
+    // the 2026-12-15 build: the old strings paraphrased all three Key Concepts
+    // ("Because many migrants were male ..."), which the CED rule forbids.
     lo: 'Explain how and why new patterns of migration affected society from 1750 to 1900.',
     kc: [
-      ['KC-5.4.III.A', 'Because many migrants were male, women often took on new roles in home societies.'],
-      ['KC-5.4.III.B', 'Migrants created ethnic enclaves and transplanted culture into new environments.'],
-      ['KC-5.4.III.C', 'Migrants faced prejudice and states adopted restrictive policies.']
+      ['KC-5.4.III.A', 'Migrants tended to be male, leaving women to take on new roles in the home society that had been formerly occupied by men.'],
+      ['KC-5.4.III.B', 'Migrants often created ethnic enclaves in different parts of the world that helped transplant their culture into new environments.'],
+      ['KC-5.4.III.C', 'Receiving societies did not always embrace immigrants, as seen in the various degrees of ethnic and racial prejudice and the ways states attempted to regulate the increased flow of people across their borders.']
     ],
-    cases: ['Chinese communities across the Pacific and Americas', 'Indian communities in Africa, the Caribbean, and Southeast Asia', 'Irish and Italian migration', 'The Chinese Exclusion Act and White Australia policy'],
-    first10: ['Migrants did more than move labor. They built temples, churches, newspapers, mutual-aid societies, restaurants, schools, and remittance networks that connected home and destination communities.', 'Ethnic enclaves offered language, credit, housing, jobs, and protection. The same visibility could make migrants targets of racial theories, labor resentment, political violence, and exclusion laws.', 'Migration also changed households left behind. When streams were mostly male, women often managed farms, businesses, and family finances. Effects appeared on both ends of the route.'],
+    cases: ['Chinese in Southeast Asia, the Caribbean, South America, and North America', 'Indians in East and Southern Africa, the Caribbean, and Southeast Asia', 'Irish in North America', 'Italians in North and South America', 'Chinese Exclusion Act', 'White Australia policy'],
+    // Since the 2026-12-15 build the 6.7 lesson data is hand-owned, as 6.1's to
+    // 6.6's are (assets/data/lesson-6-7-effects-of-migration.js): this script no
+    // longer writes it, and still writes 6.7's renderer config, reading, shell
+    // and room.
+    handOwned: true,
+    presentation: {
+      title: 'Class Slides: Both Ends of the Journey',
+      desc: 'How migration between 1750 and 1900 changed both ends of the journey: mostly male migration and the women who took over at home in Sicily and Taishan, the enclaves migrants built from San Francisco to Singapore and Trinidad, and the prejudice and laws many receiving societies met them with, from burned churches to the Chinese Exclusion Act and the dictation test. Women took over at home. Migrants built home away from home. Many hosts built walls.',
+      url: 'presentation-topic-6-7-student.html'
+    },
+    // Rebuilt in the 2026-12-15 build from documented facts only (claim
+    // ledger): the old room asked for a policy recommendation in 1882 from
+    // invented roles and offered choices no one at the time proposed ("neutral
+    // labor standards"). It is now set where the act's effects landed, on one
+    // laborer with a family at both ends. The file name is kept so no link
+    // breaks.
     scenario: {
-      file: 'the-exclusion-hearing.html', title: 'The Exclusion Hearing', date: 'San Francisco, 1882',
-      dilemma: 'Congress is considering a federal ban on Chinese labor migration. Prepare a recommendation amid labor conflict, racial violence, treaty obligations, and established communities.',
-      roles: ['Chinese American merchant and family sponsor', 'White labor union delegate', 'Federal treaty and commerce adviser', 'Mission teacher serving an immigrant neighborhood'],
-      choices: ['Reject exclusion and enforce equal protection under existing law', 'Adopt a temporary labor restriction while protecting residents and families', 'Use neutral labor standards that apply regardless of nationality', 'Support exclusion as a response to political and wage pressure'],
-      evidence: ['Chinese migrants built durable communities and regional commercial networks.', 'Political organizers often blamed migrants for wage pressure during economic downturns.', 'The Chinese Exclusion Act of 1882 made nationality and race central to federal immigration restriction.', 'Exclusion separated families and reinforced violence even while Chinese labor remained economically important.']
+      file: 'the-exclusion-hearing.html', title: 'The Return Certificate', date: 'A district association hall, San Francisco, 1882',
+      dilemma: 'In May 1882 Congress passed the Chinese Exclusion Act. A laborer from Taishan has worked in California for eight years and sends money home to his wife and son. He has come to his district association for advice: should he stay, or go home? You are in the room when the association talks it over.',
+      roles: ['The laborer, who sends money home to his wife and son in Taishan', 'An elder of the district association, which houses newcomers, lends money and helps with legal trouble', 'A merchant from the same district, whom the act does not stop from traveling', 'A letter-writer, who writes the letters home for men who cannot write'],
+      choices: ['Stay in California and keep sending money home', 'Go home to Taishan for a visit, with a certificate to return', 'Go home to Taishan for good'],
+      evidence: ['The act stops new Chinese laborers from coming to the United States for ten years, starting ninety days after it passed.', 'Laborers who were already in the United States may stay. A laborer who leaves can get a certificate from the customs collector that lets him come back.', 'The act says no court may make a Chinese immigrant a citizen.', 'Chinese merchants, teachers, students and travelers may still come and go.', 'Since the Page Act of 1875, very few Chinese women have been able to come. Very few wives have joined their husbands in California.', 'District associations house newcomers, lend money and help with legal trouble. Joined together as the Chinese Six Companies, they speak for the community to the city.', 'In 1877 the Workingmen\'s Party in San Francisco, led by Denis Kearney, made "The Chinese must go!" its slogan.', 'In Taishan, many families live on money sent from California. Wives whose husbands are abroad run the household, often for years.'],
+      reflection: 'Step out of your role. Explain how one law passed in Washington changed life at both ends of the journey: for the laborer in San Francisco, and for his wife in Taishan.'
     }
   },
   {
@@ -739,13 +771,8 @@ const moduleArt = (id, slot) => `../assets/images/module-art/unit-6/topic-${id.r
 const TOPIC_ART = '';
 
 const MEDIA = {
-  // 6.2 to 6.6 have no entry: their lesson data is hand-owned and names its own pictures.
-  '6.7': {
-    map: instructionalMap('6.7'),
-    photo: 'A_Holiday_in_Chinatown,_San_Francisco_(P._Frenzeny,_Harper\'s,_1880-03-20).jpg', onCard: 1, onEvidence: 1,
-    photoTitle: 'Chinatown, San Francisco, Harper\'s Weekly, 1880',
-    photoCaption: 'An illustration from Harper\'s Weekly, March 1880. Migration produced lasting diaspora communities, and a backlash: the United States barred Chinese labor migration in 1882.'
-  },
+  // 6.2 to 6.7 have no entry: their lesson data is hand-owned and names its own pictures.
+
   '6.8': {
     map: commons('World_1898_empires_colonies_territory.png'),
     mapSource: commonsSource('World_1898_empires_colonies_territory.png'),

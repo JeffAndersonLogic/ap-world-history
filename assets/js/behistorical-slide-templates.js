@@ -1299,7 +1299,8 @@ function finePrint(s){
   C.forEach(c=>{rows+=`<div class="bht-fp-row${c.key?' key':''}"><div class="doc"><em>${esc(c.n)}</em><p>${rich(c.text)}</p></div><i></i><div class="nt"><p>${rich(c.note)}</p></div></div>`;});
   if(M)rows+=`<div class="bht-fp-row miss"><div class="doc"><em>?</em><p>${rich(M.text||'Nothing here.')}</p></div><i></i><div class="nt"><span>${esc(M.label||'What it leaves out')}</span><p>${rich(M.note)}</p></div></div>`;
   if(t.source)rows+=`<div class="bht-fp-row src"><div class="doc"><p>${esc(t.source)}</p></div><i></i><div></div></div>`;
-  return board('fine-print','dark',pad(head(s)+grow(`<div class="bht-fp">${rows}</div>`)+foot(s.footer),'tight'));
+  const wideN=C.some(c=>String(c.n||'').length>4); /* a word label ("Preamble", "Sec. 14") needs a wider column than "4." (6.7, 2026-12-15) */
+  return board('fine-print','dark',pad(head(s)+grow(`<div class="bht-fp${wideN?' wide-n':''}">${rows}</div>`)+foot(s.footer),'tight'));
 }
 
 /* A station departure board for retelling a topic: one row per group of
@@ -1312,6 +1313,82 @@ function departureBoard(s){
   const rows=R.map(r=>{const tone=moveTone(r.status);return `<div class="bht-db-row"><div class="c who">${esc(r.who)}</div><div class="c rt"><span>${esc(r.from)} <i>→</i> ${esc(r.to)}</span></div><div class="c">${rich(r.push)}</div><div class="c">${rich(r.pull)}</div><div class="c st"><em class="${tone}">${esc(r.statusText||MOVE_TONES[tone])}</em></div><div class="c hm">${esc(r.home)}</div></div>`;}).join('');
   const clock=t.board?`<div class="bht-db-top"><span>${esc(t.board)}</span><i></i></div>`:'';
   return board('departure-board','dark',pad(head(s)+grow(`<div class="bht-db">${clock}<div class="bht-db-row hd">${hd}</div>${rows}</div>`)+foot(s.footer),'tight'));
+}
+
+/* ── round 16: both ends of the journey (Topic 6.7) ────────────────────── */
+
+/* Role swap: the jobs that moved from one person to another when the first
+   one left. One row per job, the job in the middle, who did it before on the
+   left (dimmed) and who did it after on the right (lit), and, underneath,
+   what did not change. Built for KC-5.4.III.A; up to five jobs. */
+function roleSwap(s){
+  const t=s.template||{},J=arr(t.jobs).slice(0,5),B=t.before||{},A=t.after||{};
+  const hd=`<div class="bht-rs-row hd"><div class="b"><span>${esc(B.label||'Before')}</span><b>${esc(B.who)}</b></div><div class="j"><span>${esc(t.jobsLabel||'The job')}</span></div><div class="a"><span>${esc(A.label||'After')}</span><b>${esc(A.who)}</b></div></div>`;
+  const rows=J.map(j=>`<div class="bht-rs-row"><div class="b"><p>${rich(j.before)}</p></div><div class="j"><b>${esc(j.job)}</b><i></i></div><div class="a"><p>${rich(j.after)}</p></div></div>`).join('');
+  const kept=t.kept?`<div class="bht-rs-kept"><span>${esc(t.keptLabel||'What did not change')}</span><p>${rich(t.kept)}</p></div>`:'';
+  const place=t.place?`<div class="bht-rs-place">${esc(t.place)}</div>`:'';
+  return board('role-swap','dark',pad(head(s)+grow(`<div class="bht-rs">${place}${hd}${rows}</div>`)+kept+foot(s.footer),'tight'));
+}
+
+/* Main street: an enclave drawn as a row of storefronts. Each front is one
+   institution, with the need it met for a newcomer and the piece of home it
+   carried. The street's name runs along the curb. Built for KC-5.4.III.B;
+   three to five fronts, each about ten words a line. */
+function mainStreet(s){
+  const t=s.template||{},F=arr(t.fronts).slice(0,5);
+  const fronts=F.map((f,i)=>`<div class="bht-ms-front t${i%4}"><div class="aw"></div><div class="sg"><b>${esc(f.name)}</b></div><div class="bd"><div class="ln"><span>${esc(t.needLabel||'The need')}</span><p>${rich(f.need)}</p></div><div class="ln c"><span>${esc(t.carriedLabel||'Carried from home')}</span><p>${rich(f.carried)}</p></div></div><div class="dr"></div></div>`).join('');
+  const curb=`<div class="bht-ms-curb"><b>${esc(t.street||'Main street')}</b>${t.place?`<span>${esc(t.place)}</span>`:''}</div>`;
+  return board('main-street','dark',pad(head(s)+grow(`<div class="bht-ms"><div class="bht-ms-row" style="grid-template-columns:repeat(${Math.max(1,F.length)},minmax(0,1fr))">${fronts}</div>${curb}</div>`)+foot(s.footer),'tight'));
+}
+
+/* Brick wall: laws laid as bricks, oldest at the bottom, the wall growing
+   course by course. Each brick has its year, place, the law's name and what
+   it did; a brick marked key is lit. A note beside the wall names who it was
+   built against. Built for KC-5.4.III.C; two to eight bricks, two a course. */
+function brickWall(s){
+  const t=s.template||{},B=arr(t.bricks).slice(0,8);
+  const courses=[];for(let i=0;i<B.length;i+=2)courses.push(B.slice(i,i+2));
+  const brick=b=>`<div class="bht-bw-brick${b.key?' key':''}"><em>${esc(b.year)}</em><div><span>${esc(b.place)}</span><b>${esc(b.law)}</b><p>${rich(b.did)}</p></div></div>`;
+  const wall=courses.map((c,i)=>`<div class="bht-bw-course${i%2?' off':''}">${c.map(brick).join('')}</div>`).reverse().join('');
+  const side=t.against?`<div class="bht-bw-side"><span>${esc(t.againstLabel||'Built against')}</span><p>${rich(t.against)}</p>${t.arrow?`<p class="up">${rich(t.arrow)}</p>`:''}</div>`:'';
+  return board('brick-wall','dark',pad(head(s)+grow(`<div class="bht-bw"><div class="bht-bw-wall">${wall}<div class="bht-bw-ground">${esc(t.ground||'Oldest at the bottom')}</div></div>${side}</div>`)+foot(s.footer),'tight'));
+}
+
+/* Feedback loop: three to five developments on a ring, each arrow saying
+   how one fed the next, back round to the first. The middle names what the
+   loop shows. Built for 5.B, Making Connections, when the connection runs
+   both ways. Each node: a tag (a Key Concept code or a place), a name, and
+   about twelve words. */
+function feedbackLoop(s){
+  const t=s.template||{},N=arr(t.nodes).slice(0,5),n=Math.max(3,N.length);
+  const W=1160,H=440,cx=W/2,cy=H/2,rx=430,ry=160;
+  const at=i=>{const a=-Math.PI/2+2*Math.PI*i/n;return [cx+rx*Math.cos(a),cy+ry*Math.sin(a)];};
+  let arcs='',nodes='';
+  N.forEach((x,i)=>{
+    const [x1,y1]=at(i),[x2,y2]=at((i+1)%n);
+    const mx=(x1+x2)/2,my=(y1+y2)/2,ox=(mx-cx)*.22,oy=(my-cy)*.22;
+    const qx=mx+ox,qy=my+oy,pt=u=>[(1-u)*(1-u)*x1+2*(1-u)*u*qx+u*u*x2,(1-u)*(1-u)*y1+2*(1-u)*u*qy+u*u*y2];
+    const inBox=(p,bx,by)=>Math.abs(p[0]-bx)<162&&Math.abs(p[1]-by)<70;
+    let u0=0,u1=1;while(u0<.5&&inBox(pt(u0),x1,y1))u0+=.01;while(u1>.5&&inBox(pt(u1),x2,y2))u1-=.01;
+    const seg=[];for(let k=0;k<=24;k++){const p=pt(u0+(u1-u0)*k/24);seg.push(`${p[0].toFixed(1)} ${p[1].toFixed(1)}`);}
+    arcs+=`<path d="M${seg.join(' L')}" marker-end="url(#bht-fb-ah)"/>`;
+    nodes+=`<div class="bht-fb-node${x.key?' key':''}" style="left:calc(${(x1-150).toFixed(1)}*var(--u));top:calc(${(y1-58).toFixed(1)}*var(--u))">${x.tag?`<span>${esc(x.tag)}</span>`:''}<b>${esc(x.name)}</b>${x.text?`<p>${rich(x.text)}</p>`:''}</div>`;
+  });
+  const svg=`<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true"><defs><marker id="bht-fb-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#c9a46a"/></marker></defs>${arcs}</svg>`;
+  const mid=t.center?`<div class="bht-fb-mid"><span>${esc(t.centerLabel||'The loop')}</span><p>${rich(t.center)}</p></div>`:'';
+  return board('feedback-loop','dark',pad(head(s)+`<div class="bht-fb">${svg}${mid}${nodes}</div>`+foot(s.footer),'tight'));
+}
+
+/* Both ends: two shores and the water between. The home society on the left,
+   the receiving society on the right, and in the middle what crossed and
+   which way (out, back, or blocked). Built for the 6.7 retelling slide; up to
+   four lines a shore and four crossings. */
+function bothEnds(s){
+  const t=s.template||{},L=t.left||{},R=t.right||{},X=arr(t.crossings).slice(0,4);
+  const shore=(x,c,def)=>`<div class="bht-be-shore ${c}"><div class="hd"><span>${esc(x.label||def)}</span><b>${esc(x.name)}</b></div><ul>${arr(x.items).slice(0,4).map(i=>`<li><p>${rich(i)}</p></li>`).join('')}</ul></div>`;
+  const dir=d=>d==='back'?'back':d==='blocked'?'blocked':'out';
+  const cross=X.map(c=>`<div class="bht-be-x ${dir(c.dir)}"><i></i><p>${rich(c.text)}</p></div>`).join('');
+  return board('both-ends','dark',pad(head(s)+grow(`<div class="bht-be">${shore(L,'l','The place they left')}<div class="bht-be-sea"><span>${esc(t.seaLabel||'Between them')}</span>${cross}</div>${shore(R,'r','The place they reached')}</div>`)+foot(s.footer),'tight'));
 }
 
 const KINDS={
@@ -1363,7 +1440,9 @@ const KINDS={
   'cine-mosaic':cineMosaic,'cine-context':cineContext,
   /* round 15 */
   'flow-ribbons':flowRibbons,'push-pull':pushPull,'round-trip':roundTrip,
-  'fine-print':finePrint,'departure-board':departureBoard
+  'fine-print':finePrint,'departure-board':departureBoard,
+  'role-swap':roleSwap,'main-street':mainStreet,'brick-wall':brickWall,
+  'feedback-loop':feedbackLoop,'both-ends':bothEnds
 };
 
 /* ── the Key Concept band ─────────────────────────────────────────────── */
@@ -2715,6 +2794,7 @@ a.bht-lp-mod:hover,a.bht-lp-mod:focus-visible{background:rgba(201,164,106,.16);o
 .bht-fp-row{display:grid;grid-template-columns:600u 48u minmax(0,1fr);align-items:stretch}
 .bht-fp-row .doc{display:grid;grid-template-columns:34u minmax(0,1fr);gap:10u;align-items:baseline;background:#efe6d2;padding:7u 20u;min-width:0}
 .bht-fp-row .doc em{font:800 15u/1.3 'Montserrat',Helvetica,sans-serif;font-style:normal;color:#6b3e1f}
+.bht-fp.wide-n .bht-fp-row .doc{grid-template-columns:86u minmax(0,1fr)}
 .bht-fp-row .doc p{font-size:16.5u;line-height:1.4;color:#1f1a14}
 .bht-fp-row .doc b{color:#6b3e1f}
 .bht-fp-row.hd .doc{display:flex;justify-content:space-between;align-items:baseline;gap:14u;border-radius:8u 8u 0 0;padding:13u 20u 8u;border-bottom:1u solid #cdbf9f}
@@ -2760,6 +2840,106 @@ a.bht-lp-mod:hover,a.bht-lp-mod:focus-visible{background:rgba(201,164,106,.16);o
 .bht-db-row .c.st em.sentenced{background:#8f9ba3;color:#0c0f11}
 .bht-db-row .c.st em.mixed{background:#e3d6b8;color:#14110a}
 .bht-db-row .c.hm{justify-content:center;text-align:center;color:#f3c969}
+
+/* round 16: both ends of the journey */
+.bht-role-swap .bht-h,.bht-main-street .bht-h,.bht-brick-wall .bht-h,.bht-feedback-loop .bht-h,.bht-both-ends .bht-h{font-size:34u;max-width:none}
+
+.bht-rs{display:flex;flex-direction:column;gap:7u}
+.bht-rs-place{align-self:center;font:800 13u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--acc)}
+.bht-rs-row{display:grid;grid-template-columns:minmax(0,1fr) 250u minmax(0,1fr);gap:12u;align-items:stretch}
+.bht-rs-row .b,.bht-rs-row .a{display:flex;flex-direction:column;justify-content:center;border-radius:9u;padding:9u 16u;min-width:0}
+.bht-rs-row .b{background:#1a1d1f;border-left:4u solid #5c6266}
+.bht-rs-row .b p{font-size:17u;line-height:1.35;color:#b9b2a6}
+.bht-rs-row .a{background:#2a2418;border-right:4u solid #c9a46a}
+.bht-rs-row .a p{font-size:17.5u;line-height:1.35;color:#fffdf7}
+.bht-rs-row .j{position:relative;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:4u 10u}
+.bht-rs-row .j b{font:800 19u/1.2 'Cinzel',Georgia,serif;color:var(--head)}
+.bht-rs-row .j i{display:block;width:150u;height:3u;margin-top:7u;background:linear-gradient(90deg,#5c6266,#c9a46a);position:relative}
+.bht-rs-row .j i::after{content:'';position:absolute;right:-10u;top:-6u;border-top:7.5u solid transparent;border-bottom:7.5u solid transparent;border-left:11u solid #c9a46a}
+.bht-rs-row.hd .b,.bht-rs-row.hd .a{background:none;border:0;padding:0 16u 2u}
+.bht-rs-row.hd .a{align-items:flex-end;text-align:right}
+.bht-rs-row.hd span{font:800 12u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#9aa0a3}
+.bht-rs-row.hd .a span{color:var(--acc)}
+.bht-rs-row.hd b{font:800 24u/1.15 'Cinzel',Georgia,serif;color:#b9b2a6}
+.bht-rs-row.hd .a b{color:var(--head)}
+.bht-rs-row.hd .j span{font:800 12u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#9aa0a3}
+.bht-rs-kept{flex:none;display:flex;align-items:center;gap:18u;border:2u dashed #8c5a2b;border-radius:10u;padding:10u 18u}
+.bht-rs-kept span{flex:none;font:800 13u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#e0915f}
+.bht-rs-kept p{font-size:18u;line-height:1.35;color:var(--fg)}
+
+.bht-ms{display:flex;flex-direction:column}
+.bht-ms-row{display:grid;gap:10u;align-items:end}
+.bht-ms-front{position:relative;display:flex;flex-direction:column;background:#ddd0b4;border-radius:6u 6u 0 0;min-width:0;box-shadow:inset 0 -6u 0 rgba(0,0,0,.08)}
+.bht-ms-front .aw{height:24u;border-radius:6u 6u 0 0;background:repeating-linear-gradient(90deg,#8c2f22 0 18u,#efe6d2 18u 36u)}
+.bht-ms-front.t1 .aw{background:repeating-linear-gradient(90deg,#2f5c4a 0 18u,#efe6d2 18u 36u)}
+.bht-ms-front.t2 .aw{background:repeating-linear-gradient(90deg,#8c5a2b 0 18u,#efe6d2 18u 36u)}
+.bht-ms-front.t3 .aw{background:repeating-linear-gradient(90deg,#2d4a6b 0 18u,#efe6d2 18u 36u)}
+.bht-ms-front .sg{margin:10u 12u 6u;background:#101213;border-radius:4u;padding:8u 10u;text-align:center}
+.bht-ms-front .sg b{font:800 17u/1.2 'Cinzel',Georgia,serif;color:#f3c969}
+.bht-ms-front .bd{display:flex;flex-direction:column;gap:8u;padding:4u 14u 10u}
+.bht-ms-front .ln span{display:block;font:800 11u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#6b3e1f;margin-bottom:2u}
+.bht-ms-front .ln p{font-size:15.5u;line-height:1.35;color:#1f1a14}
+.bht-ms-front .ln.c span{color:#2f5c4a}
+.bht-ms-front .dr{align-self:center;width:46u;height:40u;margin-top:auto;background:#5a3a22;border-radius:23u 23u 0 0;border:3u solid #3d2716;border-bottom:0}
+.bht-ms-curb{display:flex;align-items:center;justify-content:space-between;gap:16u;background:#3b3f41;border-top:5u solid #8f9ba3;padding:9u 18u;border-radius:0 0 8u 8u}
+.bht-ms-curb b{font:800 15u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#fffdf7}
+.bht-ms-curb span{font:italic 15u/1.3 'Libre Baskerville',Georgia,serif;color:#d2c6b2}
+
+.bht-bw{display:grid;grid-template-columns:minmax(0,1fr) 250u;gap:22u;align-items:end}
+.bht-bw-wall{display:flex;flex-direction:column;gap:6u}
+.bht-bw-course{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6u;padding-right:60u}
+.bht-bw-course.off{padding-right:0;padding-left:60u}
+.bht-bw-brick{display:grid;grid-template-columns:70u minmax(0,1fr);gap:10u;align-items:center;background:linear-gradient(180deg,#9a4a33,#7d3826);border-radius:4u;padding:8u 12u;box-shadow:inset 0 2u 0 rgba(255,255,255,.12),inset 0 -3u 0 rgba(0,0,0,.25);min-width:0}
+.bht-bw-brick em{font:800 22u/1 'Cinzel',Georgia,serif;font-style:normal;color:#ffe7c7;text-align:center}
+.bht-bw-brick span{display:block;font:800 11u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#f3c9a3}
+.bht-bw-brick>div>b{display:block;font:800 16u/1.2 'Montserrat',Helvetica,sans-serif;color:#fffdf7;margin:1u 0 2u}
+.bht-bw-brick p{font-size:14.5u;line-height:1.3;color:#fbeee0}
+.bht-bw-brick.key{background:linear-gradient(180deg,#c9a46a,#b08a52)}
+.bht-bw-brick.key em,.bht-bw-brick.key>div>b,.bht-bw-brick.key p{color:#101213}
+.bht-bw-brick.key span{color:#4a2c12}
+.bht-bw-brick.key p b{color:#7a2a12}
+.bht-bw-ground{margin-top:2u;border-top:4u solid #5c6266;padding-top:5u;font:800 11u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#9aa0a3}
+.bht-bw-side{align-self:stretch;display:flex;flex-direction:column;justify-content:center;gap:8u;background:#1a1d1f;border-left:5u solid #c9a46a;border-radius:10u;padding:16u 18u}
+.bht-bw-side span{font:800 13u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--acc)}
+.bht-bw-side p{font-size:18u;line-height:1.35;color:var(--fg)}
+.bht-bw-side p.up{font-size:16u;color:#d2c6b2;border-top:1u solid rgba(201,164,106,.45);padding-top:8u}
+
+.bht-fb{position:relative;flex:none;height:440u}
+.bht-fb svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.bht-fb svg path{fill:none;stroke:#c9a46a;stroke-width:3.5;stroke-dasharray:10 7}
+.bht-fb-node{position:absolute;width:300u;height:116u;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:3u;background:#1a1d1f;border:2u solid #c9a46a;border-radius:14u;padding:8u 14u}
+.bht-fb-node span{font:800 11u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+.bht-fb-node b{font:800 19u/1.15 'Cinzel',Georgia,serif;color:var(--head)}
+.bht-fb-node p{font-size:14.5u;line-height:1.3;color:#d2c6b2}
+.bht-fb-node.key{background:#c9a46a;border-color:#fffdf7}
+.bht-fb-node.key span,.bht-fb-node.key b,.bht-fb-node.key p{color:#101213}
+.bht-fb-mid{position:absolute;left:400u;top:170u;width:360u;height:100u;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:4u}
+.bht-fb-mid span{font:800 12u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#f1ce8f}
+.bht-fb-mid p{font:italic 17u/1.35 'Libre Baskerville',Georgia,serif;color:var(--fg)}
+
+.bht-be{display:grid;grid-template-columns:minmax(0,1fr) 300u minmax(0,1fr);gap:0;align-items:stretch;min-height:0}
+.bht-be-shore{display:flex;flex-direction:column;gap:10u;background:#2a2418;padding:16u 20u;min-width:0}
+.bht-be-shore.l{border-radius:12u 0 0 12u;border-left:6u solid #b5673a}
+.bht-be-shore.r{border-radius:0 12u 12u 0;border-right:6u solid #6fa8d6;background:#1b2229}
+.bht-be-shore .hd span{display:block;font:800 12u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#e0915f}
+.bht-be-shore.r .hd span{color:#8fc0e6}
+.bht-be-shore .hd b{font:800 23u/1.15 'Cinzel',Georgia,serif;color:var(--head)}
+.bht-be-shore ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:9u}
+.bht-be-shore li{position:relative;padding-left:18u}
+.bht-be-shore li::before{content:'';position:absolute;left:0;top:.5em;width:8u;height:8u;border-radius:2u;background:#b5673a}
+.bht-be-shore.r li::before{background:#6fa8d6}
+.bht-be-shore li p{font-size:17u;line-height:1.35;color:var(--fg)}
+.bht-be-sea{display:flex;flex-direction:column;justify-content:center;gap:12u;padding:14u 16u;background:repeating-linear-gradient(170deg,#0f1a22 0 14u,#12202a 14u 28u)}
+.bht-be-sea>span{align-self:center;font:800 12u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#9fb8c8}
+.bht-be-x{display:flex;flex-direction:column;align-items:center;gap:5u;text-align:center}
+.bht-be-x i{position:relative;display:block;width:200u;height:3u;background:#c9a46a}
+.bht-be-x i::after{content:'';position:absolute;top:-6u;border-top:7.5u solid transparent;border-bottom:7.5u solid transparent}
+.bht-be-x.out i::after{right:-10u;border-left:11u solid #c9a46a}
+.bht-be-x.back i::after{left:-10u;border-right:11u solid #c9a46a}
+.bht-be-x.blocked i{background:repeating-linear-gradient(90deg,#c9a46a 0 10u,transparent 10u 16u)}
+.bht-be-x.blocked{gap:13u}
+.bht-be-x.blocked i::after{left:calc(50% - 4u);top:-10u;width:8u;height:23u;background:#e0915f;border:0;border-radius:2u}
+.bht-be-x p{font-size:15u;line-height:1.3;color:#e8eef2}
 `.replace(/(-?)(\d+(?:\.\d+)?)u\b/g,'calc($1$2*var(--u))')
  /* The sign goes inside calc(): -7u used to become -calc(7*var(--u)), which
     is invalid CSS, so the browser dropped the whole declaration. That is how
