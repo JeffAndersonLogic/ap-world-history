@@ -76,7 +76,7 @@ module.exports = {
           heading: 'Deepest where conquest came, and not everywhere',
           blocks: [
             { p: `"How deep" asks two things: how much an effect changed people's everyday lives, and who got to make the decisions. On the second, new rulers score highest of any effect, because the decisions moved to people who had not been chosen and did not answer to the people they ruled. On the first, the answer depended on how the rule arrived. In King Leopold's Congo Free State, agents forced villages to bring in wild rubber, with beatings, hostage-taking and killing. Reports of the abuses brought an international outcry, and in <span class="num">1908</span> Belgium took the colony over from the king.` },
-            { p: `The limit matters as much as the reach. China, the country with the most people in the world, kept its emperor, though it lost Hong Kong to Britain and, in <span class="num">1895</span>, Taiwan to Japan. Argentina, like most of Latin America, had won its independence earlier in the century, in <span class="num">1816</span>. New rulers reached hundreds of millions of people, but not the whole world, and that gap is where the next effect comes in.` },
+            { p: `The limit matters as much as the reach. China, the country with the most people in the world, kept its emperor, though it lost Hong Kong to Britain and, in <span class="num">1895</span>, Taiwan to Japan. Argentina had won its independence earlier in the century, in <span class="num">1816</span>, as much of Latin America did in the 1810s and 1820s. New rulers reached hundreds of millions of people, but not the whole world, and that gap is where the next effect comes in.` },
             { note: {
               kind: 'misconception',
               label: 'Common mistake to avoid',
@@ -149,7 +149,7 @@ module.exports = {
       name: 'What Pushback Built',
       navLabel: 'Pushback',
       dates: '1804 to 1898 &nbsp;·&nbsp; Ethiopia, Hausaland, southern Africa, the Cherokee Nation, Sudan, India',
-      thesis: `The College Board calls the period an age of "revolution and rebellion" that led to new states. Pushback was an effect of imperialism with results of its own. The question to ask of each response is not only whether it won, but what it built, kept, changed or broke.`,
+      thesis: `The College Board's Key Concept on "revolution and rebellion" begins with the revolutions of Unit 5, such as Haiti's, and in Unit 6 it also covers the movements and rebellions against empire. Pushback was an effect of imperialism with results of its own. The question to ask of each response is not only whether it won, but what it built, kept, changed or broke.`,
       parts: [
         {
           heading: 'Kept, built, broke',
@@ -242,7 +242,7 @@ module.exports = {
         {
           heading: 'Tied together, and argued back',
           blocks: [
-            { p: `<b>The chain.</b> The effects did not happen separately. Factories wanted raw materials and buyers. States and companies took land and set terms to get them. People pushed back, and empires answered with more rule, as Britain did in India in <span class="num">1858</span>. And plantations and mines that needed workers pulled millions of migrants, many of them indentured after slavery ended. So the world economy <b>helped set off</b> the other effects. That is a reason to rank it high, but it is an argument you make, not a fact you look up: other causes mattered too, including the ideas you met in Topic 6.1 and the rivalry between states.` },
+            { p: `<b>The chain.</b> The effects did not happen separately. Factories wanted raw materials and buyers. States and companies took land and set terms to get them. People pushed back, and empires changed how they ruled in answer, as Britain did in India in <span class="num">1858</span>, when the Crown took over from the East India Company. And plantations and mines that needed workers pulled millions of migrants, many of them indentured after slavery ended. So the world economy <b>helped set off</b> the other effects. That is a reason to rank it high, but it is an argument you make, not a fact you look up: other causes mattered too, including the ideas you met in Topic 6.1 and the rivalry between states.` },
             { p: `<b>The claim that argues back.</b> Start with a claim: the world economy mattered most, because it reached the most people. <span class="kt">Corroborate</span> it with evidence from other places: China and Argentina, which kept their own governments and were reached anyway. <span class="kt">Qualify</span> it with the evidence that argues back: in the Congo and India, where the economy came with conquest, new rulers went deeper. Then <span class="kt">modify</span> it to fit all of it: keep the yardstick, and build the limit into the claim, so that it says the economy reached the most people but that where it came with conquest, new rulers went deeper. The new claim is longer and stronger, because someone who brings up the Congo cannot knock it down.` },
             { note: {
               kind: 'misconception',

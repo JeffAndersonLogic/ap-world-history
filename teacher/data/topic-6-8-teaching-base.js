@@ -333,7 +333,7 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       phase: 'yardsticks', kind: 'perspective-bands', eyebrow: 'I · The Question and the Yardsticks',
-      kc: 'Unit 6: Learning Objective I', title: '"Mattered most" needs a ruler.',
+      kc: 'Unit 6: Learning Objective I', title: '“Mattered most” needs a ruler.',
       footer: 'The objective says **relative**: which mattered **more**, which **less**, and by what measure.',
       template: {
         voices: [
@@ -510,7 +510,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         land: [
           'The three pictures are AI reconstructions students saw in Topic 6.3: the Ethiopian army near Adwa, scholars in Hausaland in the 1820s, and the first Indian National Congress in Bombay. Each is labeled on the slide, and each is a scene, not evidence.',
-          'Empires pushed, and people pushed back. KC-5.3 calls it an age of "revolution and rebellion" that led to new states, so pushback is an effect with results of its own. Ask of each response: what did it build, keep, change or break?',
+          'Empires pushed, and people pushed back. KC-5.3 begins with the revolutions of Unit 5, such as Haiti\'s; in Unit 6 the College Board places anticolonial movements and rebellions under it (KC-5.3.III.D and III.E), so pushback is an effect with results of its own. Ask of each response: what did it build, keep, change or break?',
           'Kept: at Adwa on 1 March 1896, the army of Emperor Menelik II defeated an Italian army, and Ethiopia stayed independent. Built: the Sokoto Caliphate in West Africa, the Zulu Kingdom, the Cherokee Nation with its written constitution of 1827, and the Mahdist state in Sudan, 1885 to 1898. Asked: in December 1885, 72 delegates met in Bombay as the Indian National Congress, which in the next century would lead India\'s movement for independence.',
           'Broke: some movements followed religious hope and broke the people who tried them, as the Xhosa Cattle-Killing did in 1856 and 1857. Changed: the rising of 1857 failed, and in 1858 Parliament ended the East India Company\'s rule.'
         ],
@@ -615,7 +615,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         land: [
           'Go around the loop. Factories wanted raw materials and buyers (KC-5.1). States and companies took land and set the terms to get them (KC-5.2). Plantations and mines that needed workers pulled millions of migrants, many of them indentured after slavery ended (KC-5.4). Their work grew the sugar, rubber and minerals that fed the factories again.',
-          'Pushback (KC-5.3) is not on the loop, because it answered the new rulers rather than feeding the factories: conquest provoked resistance, and empires answered with more rule, as Britain did in India after the rising of 1857.',
+          'Pushback (KC-5.3) is not on the loop, because it answered the new rulers rather than feeding the factories: conquest provoked resistance, and empires changed how they ruled in answer, as Britain did in India after the rising of 1857, when the Crown took over from the East India Company.',
           'So the world economy helped set off the others, pushback included, through the conquests it drove. That is one more reason to rank it high, and it is a reason students have to argue, not a fact they can look up: other causes mattered too (6.1\'s ideologies, rivalry between states).',
           'Model the chain sentence from the reading: "Because ___, ___, which led to ___." For example: because factories needed palm oil and rubber, European states and companies took land in West and Central Africa, which led to forced labor in the Congo.'
         ],
@@ -836,7 +836,7 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'Modules 05, 06, 07 and 10 are required today, with the First & 10 (the build\'s call, story draft call 11). Each button opens the lesson page.',
           'The Skill Builder (Module 05) teaches 6.D on an everyday claim (who is the best basketball player), then asks students to corroborate, qualify and modify a claim the deck did not model: "the most significant effect of imperialism was new rulers, because they went the deepest."',
-          'Checkpoint 1 (Module 06), with no coach, asks for the four effects with evidence, one effect measured with two yardsticks, and one effect whose rank changes with the yardstick. Give feedback in the room.',
+          'Checkpoint 1 (Module 06), with no coach, asks for the four effects with evidence, one effect measured with two yardsticks, and how pushback or people on the move changes rank with the yardstick (not new rulers, which the podium already showed). Give feedback in the room.',
           'The Evidence Lab (Module 07) holds six real objects students met earlier in the unit: the Berlin Conference engraving, the 1858 proclamation, the 1911 Britannica on Congo rubber, the Buenos Aires docks, the first Indian National Congress, and Indian workers in Trinidad. For each, students name the effect it shows and the yardstick it measures.',
           'Checkpoint 2 (Module 10) is the objective: the College Board\'s sentence frame, a chain, and evidence that argues back. Socrates is told the skill is Causation. The revised answer in the box is what goes to Canvas.',
           'Early finishers, optional: the Primary Source (Module 08), Dadabhai Naoroji weighing British rule in India in 1871. There is no BeInTheRoom: 6.8 is the unit\'s summary topic.'

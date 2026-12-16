@@ -11335,7 +11335,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "06",
           "module": "Checkpoint 1",
           "label": "Module 06, Checkpoint 1",
-          "prompt": "Answer in three steps. (1) The four effects: name the four effects of imperialism in this topic (new rulers, a world economy built around the factories, pushback, people on the move), and give one piece of evidence from the reading for each. (2) Measure one: choose ONE effect and measure it with TWO yardsticks (how many people it reached, how long it lasted, how deep it went), with one piece of evidence for each. (3) Change the yardstick: name one effect that comes first by one yardstick but not by another, and explain why.",
+          "prompt": "Answer in three steps. (1) The four effects: name the four effects of imperialism in this topic (new rulers, a world economy built around the factories, pushback, people on the move), and give one piece of evidence from the reading for each. (2) Measure one: choose ONE effect and measure it with TWO yardsticks (how many people it reached, how long it lasted, how deep it went), with one piece of evidence for each. (3) Change the yardstick: in class, new rulers moved up when the yardstick changed to how deep. Choose a different effect, pushback or people on the move, and explain how its rank changes from one yardstick to another.",
           "skill": "",
           "skills": [],
           "skillRaw": "",
@@ -11412,7 +11412,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "criteria": [
             "The four effects, with one piece of evidence each.",
             "One effect measured with two yardsticks.",
-            "One effect whose rank changes with the yardstick."
+            "Pushback or people on the move, ranked by two different yardsticks."
           ],
           "learningTargets": [
             "I can explain four effects of imperialism from 1750 to 1900 (new rulers, a world economy built around the factories, pushback that built and kept states, and people on the move) with one piece of evidence for each.",
@@ -11420,7 +11420,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           ],
           "successCriteria": [
             "I can name the four effects and give one accurate piece of evidence from the reading for each.",
-            "I can measure one effect with two yardsticks, with evidence for each, and name one effect whose rank changes when the yardstick changes."
+            "I can measure one effect with two yardsticks, with evidence for each, and explain how a second effect's rank changes when the yardstick changes."
           ]
         },
         "checkpoint-two-response": {
@@ -11563,7 +11563,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "01",
           "module": "Map & Geography Check",
           "label": "Module 01, Map & Geography Check",
-          "prompt": "Choose one colour. Which effect does it show, and how many places on the map does that effect reach? Then choose one place on the map that shows two effects at once, and explain how.",
+          "prompt": "Choose one colour. Which effect does it show? Name two places on the map where it appears. Then choose one place on the map that shows two effects at once, and explain how.",
           "skill": "",
           "skills": [],
           "skillRaw": "",

@@ -56,7 +56,7 @@ window.BEHISTORICAL_LESSON = {
       kc: "The four effects"
     },
     {
-      criteria: "I can measure one effect with two yardsticks, with evidence for each, and name one effect whose rank changes when the yardstick changes.",
+      criteria: "I can measure one effect with two yardsticks, with evidence for each, and explain how a second effect's rank changes when the yardstick changes.",
       kc: "Yardsticks"
     },
     {
@@ -125,16 +125,16 @@ window.BEHISTORICAL_LESSON = {
       "Find the bronze areas, India and the Congo. Both got new rulers: the British in India, King Leopold's agents in the Congo.",
       "Find the green areas, China and Argentina. Both kept their own governments, yet the world economy reached both.",
       "Find the green arrows. Arrow 1 carries Congo rubber to Antwerp, in Belgium; arrow 2 carries Argentine beef to Britain. Find Liverpool, where raw goods came in.",
-      "Find Ethiopia, in plum. At Adwa in 1896 its army defeated an Italian army, and it stayed independent. Then find Bombay, where the Indian National Congress first met in 1885.",
+      "Find Ethiopia, in plum. At Adwa in 1896 its army defeated an Italian army, and it stayed independent. Then find the dot for Bombay, inside bronze India, where the Indian National Congress first met in 1885: pushback inside a colony.",
       "Find the blue arrows: Indians to Trinidad, Chinese to San Francisco, Irish to the United States. Arrow 4 leaves the right edge of the map: the right edge and the left edge are the same ocean."
     ],
     key: [
-      { label: "Bronze: new rulers", detail: "British India and King Leopold's Congo: places where outsiders made the laws and collected the taxes." },
+      { label: "Bronze: new rulers", detail: "British India and King Leopold's Congo: places where outsiders made the laws and collected the taxes. The dot for Bombay, inside British India, marks where the Indian National Congress first met, in 1885." },
       { label: "Green: the world economy, without a colony", detail: "China and Argentina, which kept their own governments; the green arrows carry Congo rubber to Antwerp and Argentine beef to Britain." },
-      { label: "Plum: pushback that kept a state", detail: "Ethiopia, independent after its victory at Adwa in 1896. Bombay marks where the Indian National Congress first met, in 1885." },
+      { label: "Plum: pushback that kept a state", detail: "Ethiopia, independent after its victory at Adwa in 1896." },
       { label: "Blue arrows: people on the move", detail: "Indians to Trinidad, Chinese to San Francisco's Chinatown, Irish to the United States." }
     ],
-    prompt: "Choose one colour. Which effect does it show, and how many places on the map does that effect reach? Then choose one place on the map that shows two effects at once, and explain how."
+    prompt: "Choose one colour. Which effect does it show? Name two places on the map where it appears. Then choose one place on the map that shows two effects at once, and explain how."
   },
 
   deepReading: {
@@ -196,7 +196,7 @@ window.BEHISTORICAL_LESSON = {
       {
         title: "Pushback, and New States",
         bullets: [
-          "**Resistance:** every way people pushed back against outside rule. The College Board calls this an age of \"revolution and rebellion\" that led to new states.",
+          "**Resistance:** every way people pushed back against outside rule. The College Board's Key Concept on \"revolution and rebellion\" begins with the revolutions of Unit 5, such as Haiti's, and in Unit 6 it also covers the movements and rebellions against empire.",
           "**Fought:** the rising of 1857 failed, and in 1858 the British Parliament ended the East India Company's rule and took over India itself. At Adwa on 1 March 1896, Emperor Menelik II's army defeated an Italian army, and Ethiopia stayed independent.",
           "**Built:** the Sokoto Caliphate, the Zulu Kingdom, the Cherokee Nation with its written constitution of 1827, and the Mahdist state in Sudan (1885 to 1898).",
           "**Asked who had the right to rule:** in December 1885, 72 delegates met in Bombay as the Indian National Congress, which in the next century would lead India's movement for independence."
@@ -286,13 +286,13 @@ window.BEHISTORICAL_LESSON = {
       ],
       successCriteria: [
         "I can name the four effects and give one accurate piece of evidence from the reading for each.",
-        "I can measure one effect with two yardsticks, with evidence for each, and name one effect whose rank changes when the yardstick changes."
+        "I can measure one effect with two yardsticks, with evidence for each, and explain how a second effect's rank changes when the yardstick changes."
       ],
-      prompt: "Answer in three steps. (1) The four effects: name the four effects of imperialism in this topic (new rulers, a world economy built around the factories, pushback, people on the move), and give one piece of evidence from the reading for each. (2) Measure one: choose ONE effect and measure it with TWO yardsticks (how many people it reached, how long it lasted, how deep it went), with one piece of evidence for each. (3) Change the yardstick: name one effect that comes first by one yardstick but not by another, and explain why.",
+      prompt: "Answer in three steps. (1) The four effects: name the four effects of imperialism in this topic (new rulers, a world economy built around the factories, pushback, people on the move), and give one piece of evidence from the reading for each. (2) Measure one: choose ONE effect and measure it with TWO yardsticks (how many people it reached, how long it lasted, how deep it went), with one piece of evidence for each. (3) Change the yardstick: in class, new rulers moved up when the yardstick changed to how deep. Choose a different effect, pushback or people on the move, and explain how its rank changes from one yardstick to another.",
       responseType: "Checkpoint 1",
       skill: "Causation",
       terms: ["new rulers", "rulers", "colony", "colonies", "empire", "empires", "direct rule", "British India", "India", "230 million", "Berlin Conference", "Congo", "Leopold", "Taiwan", "Philippines", "Ethiopia", "Liberia", "world economy", "economy", "export economy", "factories", "raw materials", "palm oil", "rubber", "cotton", "guano", "beef", "Argentina", "China", "tariffs", "Egypt", "standard of living", "for some", "pushback", "resistance", "rebellion", "1857", "Adwa", "1896", "Menelik", "Sokoto", "Zulu", "Cherokee", "Mahdist", "Congress", "Indian National Congress", "1885", "migration", "migrants", "people on the move", "indenture", "indentured", "Trinidad", "Chinatown", "enclave", "Exclusion Act", "fifty million", "yardstick", "how many", "how long", "how deep", "most", "first", "rank", "ranking", "significant", "significance"],
-      focus: ["The four effects, with one piece of evidence each.", "One effect measured with two yardsticks.", "One effect whose rank changes with the yardstick."]
+      focus: ["The four effects, with one piece of evidence each.", "One effect measured with two yardsticks.", "Pushback or people on the move, ranked by two different yardsticks."]
     },
     {
       title: "Checkpoint 2: Which Change Mattered Most?",
