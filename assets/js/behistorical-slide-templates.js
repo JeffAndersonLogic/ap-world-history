@@ -1314,6 +1314,130 @@ function departureBoard(s){
   return board('departure-board','dark',pad(head(s)+grow(`<div class="bht-db">${clock}<div class="bht-db-row hd">${hd}</div>${rows}</div>`)+foot(s.footer),'tight'));
 }
 
+/* ── round 16: the road to war (Topic 7.2, 2026-12-15) ───────────────────
+   Five layouts made for Topic 7.2, the causes of World War I, and built for
+   any topic where tension builds and then escalates: the crises that were
+   settled before the one that was not, a web of promises typed by what each
+   promise was, the days of a crisis on a real calendar, the telegrams that
+   made the decisions, and the powder and the fuse for the retelling slide. */
+
+/* The near misses: up to five crises on one track, each with its date, what
+   happened and how it ended, stamped Settled, and the one that was not
+   settled (outcome: 'war') lit red. A gold band underneath asks what was
+   different about the last one. For a war, a revolution or a collapse that
+   had come close before. */
+function nearMisses(s){
+  const t=s.template||{},C=arr(t.crises).slice(0,5),n=Math.max(1,C.length);
+  const cards=C.map(c=>{
+    const war=c.outcome==='war';
+    return `<div class="bht-nm-card${war?' war':''}"><div class="bht-nm-pin"><i></i></div><div class="bht-nm-body"><span class="dt">${esc(c.date)}</span><b>${esc(c.name)}</b><p>${rich(c.text)}</p><div class="end"><div class="eh"><em>${esc(c.endLabel||(war?'This time':'How it ended'))}</em><span class="bht-nm-stamp">${esc(c.stamp||(war?'War':'Settled'))}</span></div><p>${rich(c.ended)}</p></div></div></div>`;
+  }).join('');
+  const q=t.difference?`<div class="bht-nm-q"><span>${esc(t.differenceLabel||'What was different?')}</span><p>${rich(t.difference)}</p></div>`:'';
+  return board('near-misses','dark',pad(head(s)+grow(`<div class="bht-nm" style="grid-template-columns:repeat(${n},minmax(0,1fr))">${cards}</div>`)+q+foot(s.footer),'tight'));
+}
+
+/* The web of promises: up to eight powers as nodes and up to twelve links
+   between them, each drawn by what kind of promise it was, so a room can see
+   that not every line meant the same thing. Types: alliance (a promise to
+   fight, solid), understanding (no promise to fight, dashed), guarantee (of
+   a neutral state, dotted) and protector (backing without a treaty, thin).
+   Nodes take a bloc, a or b, colored bronze and blue, or n for neither, and
+   sit at x and y (percent of the web) or around a circle. Up to four flaws
+   are listed beside the web. */
+const PACT_LINKS={alliance:'Alliance: a promise to fight',understanding:'Understanding: no promise to fight',guarantee:'Guarantee of a neutral country',protector:'Backing, with no treaty'};
+const pactType=v=>Object.prototype.hasOwnProperty.call(PACT_LINKS,v)?v:'alliance';
+const pactBloc=v=>v==='a'||v==='b'?v:'n';
+function pactWeb(s){
+  const t=s.template||{},N=arr(t.powers).slice(0,8),L=arr(t.links).slice(0,12),F=arr(t.flaws).slice(0,4);
+  const W=680,H=400,at={},bloc={};
+  N.forEach((p,i)=>{
+    const a=Math.PI*2*i/Math.max(1,N.length)-Math.PI/2;
+    const x=p.x!=null?num(p.x,50):50+38*Math.cos(a),y=p.y!=null?num(p.y,50):50+40*Math.sin(a);
+    const k=String(p.id||p.name||i);
+    at[k]={x:Math.round(x*W/100),y:Math.round(y*H/100)};bloc[k]=pactBloc(p.bloc);
+  });
+  let lines='',labels='';const used=[];
+  L.forEach(l=>{
+    const a=at[String(l.from)],b=at[String(l.to)];if(!a||!b)return;
+    const type=pactType(l.type);if(used.indexOf(type)<0)used.push(type);
+    const tone=type==='alliance'?bloc[String(l.from)]:'x';
+    lines+=`<line class="${type} ${tone}" x1="${a.x}" y1="${a.y}" x2="${b.x}" y2="${b.y}"/>`;
+    if(l.label){const mx=Math.round((a.x+b.x)/2+num(l.dx,0)),my=Math.round((a.y+b.y)/2+num(l.dy,0));labels+=`<span class="bht-pw-ll ${type}" style="left:calc(${mx}*var(--u));top:calc(${my}*var(--u))">${esc(l.label)}</span>`;}
+  });
+  const nodes=N.map((p,i)=>{const k=String(p.id||p.name||i),q=at[k];return `<div class="bht-pw-node ${bloc[k]}${p.key?' key':''}" style="left:calc(${q.x}*var(--u));top:calc(${q.y}*var(--u))"><b>${esc(p.name)}</b>${p.note?`<span>${esc(p.note)}</span>`:''}</div>`;}).join('');
+  const B=t.blocs||{};
+  const blocs=['a','b','n'].filter(k=>B[k]).map(k=>`<span class="bl ${k}"><i></i>${esc(B[k])}</span>`).join('');
+  const kinds=used.map(k=>`<span class="ln ${k}"><svg viewBox="0 0 40 10" aria-hidden="true">${k==='alliance'?'<line class="a" x1="2" y1="5" x2="20" y2="5"/><line class="b" x1="20" y1="5" x2="38" y2="5"/>':'<line x1="2" y1="5" x2="38" y2="5"/>'}</svg>${esc((t.linkLabels||{})[k]||PACT_LINKS[k])}</span>`).join('');
+  const flaws=F.length?`<div class="bht-pw-fl"><span>${esc(t.flawsLabel||'The flaws')}</span><ol>${F.map(f=>`<li><p>${rich(f)}</p></li>`).join('')}</ol></div>`:'';
+  return board('pact-web','dark',pad(head(s)+grow(`<div class="bht-pw"><div class="bht-pw-net"><svg viewBox="0 0 ${W} ${H}" aria-hidden="true">${lines}</svg>${labels}${nodes}</div><div class="bht-pw-side"><div class="bht-pw-key">${blocs}${kinds}</div>${flaws}</div></div>`)+foot(s.footer),'tight'));
+}
+
+/* A month on the calendar: the days of a crisis laid out in real calendar
+   weeks, from start to end (YYYY-MM-DD, at most seven weeks), so the room
+   sees the quiet stretch and then the cascade. Up to one event a day, each
+   with a short label (about twenty characters a line, two lines) and a tone:
+   spark, decision, promise or war. Days outside the range are left blank;
+   the first of a month is named. Weeks start on Monday unless weekStart is
+   'sun'. */
+const CAL_TONES={spark:'The spark',decision:'A decision',promise:'A promise',war:'A declaration of war'};
+const CAL_MONTHS=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+function calendarMonth(s){
+  const t=s.template||{},DAY=864e5;
+  const day=v=>{const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(String(v||''));return m?Date.UTC(+m[1],+m[2]-1,+m[3]):NaN;};
+  const a=day(t.start);let b=day(t.end);
+  if(!Number.isFinite(a)||!Number.isFinite(b)||b<a)return board('calendar-month','dark',pad(head(s)+grow('<div class="bht-ph"><span>Give a start and an end date</span></div>')+foot(s.footer),'tight'));
+  const mon=t.weekStart!=='sun',dow=d=>{const w=new Date(d).getUTCDay();return mon?(w+6)%7:w;};
+  const first=a-dow(a)*DAY;
+  b=Math.min(b,first+49*DAY-1);
+  const last=b+(6-dow(b))*DAY;
+  const ev={},used=[];
+  arr(t.events).forEach(e=>{const k=day(e.date);if(!Number.isFinite(k))return;const tone=Object.prototype.hasOwnProperty.call(CAL_TONES,e.tone)?e.tone:'decision';ev[k]={label:e.label,tone};if(used.indexOf(tone)<0)used.push(tone);});
+  const names=mon?['Mon','Tue','Wed','Thu','Fri','Sat','Sun']:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+  let cells=names.map(x=>`<div class="bht-cal-h">${x}</div>`).join(''),rows=0;
+  for(let d=first;d<=last;d+=DAY){
+    if(dow(d)===0)rows++;
+    if(d<a||d>b){cells+='<div class="bht-cal-d out"></div>';continue;}
+    const dt=new Date(d),n=dt.getUTCDate(),e=ev[d];
+    const m=(n===1||d===a)?`<em>${CAL_MONTHS[dt.getUTCMonth()]}</em>`:'';
+    cells+=`<div class="bht-cal-d${e?' ev '+e.tone:''}"><span class="n">${m}${n}</span>${e?`<p>${rich(e.label)}</p>`:''}</div>`;
+  }
+  const T=t.tones||{};
+  const key=`<div class="bht-cal-key">${used.map(k=>`<span class="${k}"><i></i>${esc(T[k]||CAL_TONES[k])}</span>`).join('')}${t.note?`<em>${rich(t.note)}</em>`:''}</div>`;
+  return board('calendar-month','dark',pad(head(s)+grow(`<div class="bht-cal" style="grid-template-rows:auto repeat(${Math.max(1,rows)},minmax(0,1fr))">${cells}</div>`)+key+foot(s.footer),'tight'));
+}
+
+/* The telegram stack: up to five messages as telegram slips, each with its
+   date, who sent it to whom and its words, and beside it what it set off.
+   `quoted: true` on a message says its words are the telegram's own, word
+   for word, and prints them in quotation marks; otherwise the slip is
+   labeled Summarized, so a paraphrase never passes for the source. key:
+   true lights one slip. For decisions made by message: a crisis, a treaty,
+   an order. */
+function telegramStack(s){
+  const t=s.template||{},M=arr(t.messages).slice(0,5);
+  const rows=M.map((m,i)=>`<div class="bht-tg-row${m.key?' key':''}"><div class="bht-tg-slip" style="transform:rotate(${i%2?.5:-.5}deg)"><div class="top"><span class="st">${esc(m.date)}</span><span class="rt">${esc(m.from)} <i>→</i> ${esc(m.to)}</span><span class="how">${m.quoted?'Quoted':'Summarized'}</span></div><p>${m.quoted?'“'+rich(m.text)+'”':rich(m.text)}</p></div><i class="ar"></i><div class="bht-tg-fx"><span>${esc(m.effectLabel||t.effectLabel||'What it set off')}</span><p>${rich(m.effect)}</p></div></div>`).join('');
+  const src=t.source?`<div class="bht-tg-src">${esc(t.source)}</div>`:'';
+  return board('telegram-stack','dark',pad(head(s)+grow(`<div class="bht-tg">${rows}</div>`)+src+foot(s.footer),'tight'));
+}
+
+/* The powder and the fuse, for the retelling slide: up to four kegs, the
+   long causes, each with one piece of evidence, and under them the fuse,
+   from the spark at the left through up to six steps to what it set off at
+   the right. Each step names the kegs it drew on by number, so a student
+   retelling the topic has to say which cause was at work in which step.
+   The metaphor is the course's: say so in the notes when it is not the
+   period's own. */
+function fuseAndPowder(s){
+  const t=s.template||{},K=arr(t.kegs).slice(0,4),F=t.fuse||{},S=arr(F.steps).slice(0,6),st=F.start||{},en=F.end||{};
+  const kegs=K.map((k,i)=>`<div class="bht-pf-keg k${i+1}"><div class="bar"><em>${i+1}</em><b>${esc(k.name)}</b></div><p>${rich(k.evidence)}</p></div>`).join('');
+  const badges=x=>arr(x).map(n=>num(n,0)).filter(n=>n>=1&&n<=K.length).map(n=>`<em class="k${n}">${n}</em>`).join('');
+  const steps=S.map(x=>`<div class="bht-pf-st"><i class="dot"></i><span class="dt">${esc(x.date)}</span><p>${rich(x.label)}</p><div class="ks">${badges(x.kegs)}</div></div>`).join('');
+  const spark=`<div class="bht-pf-st spark"><i class="dot"></i><span class="dt">${esc(st.date)}</span><p>${rich(st.label)}</p><div class="ks">${badges(st.kegs)}</div></div>`;
+  const end=`<div class="bht-pf-end"><b>${rich(en.label)}</b>${en.note?`<p>${rich(en.note)}</p>`:''}${arr(en.kegs).length?`<div class="ks">${badges(en.kegs)}</div>`:''}</div>`;
+  const lab=(x,d)=>`<div class="bht-pf-lab">${esc(x||d)}</div>`;
+  return board('fuse-and-powder','dark',pad(head(s)+grow(`${lab(t.powderLabel,'The powder')}<div class="bht-pf-kegs" style="grid-template-columns:repeat(${Math.max(1,K.length)},minmax(0,1fr))">${kegs}</div>${lab(t.fuseLabel,'The fuse')}<div class="bht-pf-fuse" style="grid-template-columns:calc(150*var(--u)) repeat(${Math.max(1,S.length)},minmax(0,1fr)) calc(204*var(--u))">${spark}${steps}${end}</div>`)+foot(s.footer),'tight'));
+}
+
 const KINDS={
   'focus-lens':focusLens,'causal-fork':causalFork,'convergence':convergence,
   'perspective-bands':perspectiveBands,'scale-ladder':scaleLadder,
@@ -1363,7 +1487,10 @@ const KINDS={
   'cine-mosaic':cineMosaic,'cine-context':cineContext,
   /* round 15 */
   'flow-ribbons':flowRibbons,'push-pull':pushPull,'round-trip':roundTrip,
-  'fine-print':finePrint,'departure-board':departureBoard
+  'fine-print':finePrint,'departure-board':departureBoard,
+  /* round 16 */
+  'near-misses':nearMisses,'pact-web':pactWeb,'calendar-month':calendarMonth,
+  'telegram-stack':telegramStack,'fuse-and-powder':fuseAndPowder
 };
 
 /* ── the Key Concept band ─────────────────────────────────────────────── */
@@ -2760,6 +2887,136 @@ a.bht-lp-mod:hover,a.bht-lp-mod:focus-visible{background:rgba(201,164,106,.16);o
 .bht-db-row .c.st em.sentenced{background:#8f9ba3;color:#0c0f11}
 .bht-db-row .c.st em.mixed{background:#e3d6b8;color:#14110a}
 .bht-db-row .c.hm{justify-content:center;text-align:center;color:#f3c969}
+
+/* round 16: the road to war */
+.bht-near-misses .bht-h,.bht-pact-web .bht-h,.bht-calendar-month .bht-h,.bht-telegram-stack .bht-h,.bht-fuse-and-powder .bht-h{font-size:34u;max-width:none}
+
+.bht-nm{position:relative;display:grid;gap:16u;padding-top:28u}
+.bht-nm:before{content:'';position:absolute;left:0;right:0;top:13u;height:3u;background:repeating-linear-gradient(90deg,#c9a46a 0 14u,transparent 14u 22u)}
+.bht-nm-card{position:relative;display:flex;flex-direction:column;min-width:0}
+.bht-nm-pin{position:absolute;top:-24u;left:0;right:0;display:flex;justify-content:center}
+.bht-nm-pin i{display:block;width:18u;height:18u;transform:rotate(45deg);background:#c9a46a;border:3u solid #101213}
+.bht-nm-card.war .bht-nm-pin i{background:#e06a4f;width:24u;height:24u;margin-top:-3u}
+.bht-nm-body{flex:1 1 auto;display:flex;flex-direction:column;gap:6u;background:#1a1d1f;border-top:5u solid #7f9a78;border-radius:10u;padding:15u 16u 14u}
+.bht-nm-card.war .bht-nm-body{border-top-color:#e06a4f;background:#2a1714;box-shadow:0 0 0 2u #e06a4f}
+.bht-nm-body .dt{font:800 13.5u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--acc)}
+.bht-nm-body>b{font:800 22u/1.15 'Cinzel',Georgia,serif;color:var(--head)}
+.bht-nm-body>p{font-size:17.5u;line-height:1.38;color:var(--fg)}
+.bht-nm-body .end{margin-top:auto;border-top:1u solid #3a4042;padding-top:9u}
+.bht-nm-body .eh{display:flex;align-items:center;justify-content:space-between;gap:8u;margin-bottom:4u}
+.bht-nm-body .eh em{font:800 11.5u/1.2 'Montserrat',Helvetica,sans-serif;font-style:normal;letter-spacing:.12em;text-transform:uppercase;color:#b4ceac}
+.bht-nm-card.war .eh em{color:#f4ab98}
+.bht-nm-stamp{flex:none;transform:rotate(-6deg);font:800 11.5u/1 'Montserrat',Helvetica,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#b4ceac;border:2u solid #b4ceac;border-radius:4u;padding:4u 7u}
+.bht-nm-card.war .bht-nm-stamp{color:#101213;background:#f4ab98;border-color:#f4ab98}
+.bht-nm-body .end p{font-size:16.5u;line-height:1.35;color:#e6dccb}
+.bht-nm-q{flex:none;display:flex;align-items:center;gap:18u;background:#c9a46a;border-radius:10u;padding:11u 20u}
+.bht-nm-q span{flex:none;font:800 13u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#101213}
+.bht-nm-q p{font:700 19u/1.3 'Libre Baskerville',Georgia,serif;color:#101213}
+.bht-nm-q p b{color:#101213}
+
+.bht-pw{display:grid;grid-template-columns:680u minmax(0,1fr);gap:28u;align-items:center}
+.bht-pw-net{position:relative;width:680u;height:400u}
+.bht-pw-net svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.bht-pw-net line{stroke-linecap:round}
+.bht-pw-net line.alliance{stroke-width:7}
+.bht-pw-net line.alliance.a{stroke:#c98a4b}.bht-pw-net line.alliance.b{stroke:#6fa8d6}.bht-pw-net line.alliance.n{stroke:#8f9ba3}
+.bht-pw-net line.understanding{stroke:#9fc6e6;stroke-width:4;stroke-dasharray:14 10}
+.bht-pw-net line.guarantee{stroke:#fffdf7;stroke-width:6;stroke-dasharray:0 11}
+.bht-pw-net line.protector{stroke:#aeb6b8;stroke-width:2.5;stroke-dasharray:6 6}
+.bht-pw-ll{position:absolute;transform:translate(-50%,-50%);white-space:nowrap;font:800 12u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.04em;color:#f5f0e7;background:#101213;border:1u solid #4a4f50;border-radius:999u;padding:3u 8u}
+.bht-pw-node{position:absolute;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;text-align:center;gap:1u;min-width:118u;max-width:170u;background:#1a1d1f;border:3u solid #8f9ba3;border-radius:12u;padding:7u 12u 8u;box-shadow:0 4u 14u rgba(0,0,0,.5)}
+.bht-pw-node.a{border-color:#c98a4b}.bht-pw-node.b{border-color:#6fa8d6}
+.bht-pw-node b{font:800 18u/1.15 'Cinzel',Georgia,serif;color:var(--head)}
+.bht-pw-node span{font:700 11.5u/1.25 'Montserrat',Helvetica,sans-serif;color:#d2c6b2}
+.bht-pw-node.key{background:#c9a46a;border-color:#fffdf7}
+.bht-pw-node.key b,.bht-pw-node.key span{color:#101213}
+.bht-pw-side{display:flex;flex-direction:column;gap:16u;min-width:0}
+.bht-pw-key{display:flex;flex-direction:column;gap:7u}
+.bht-pw-key span{display:flex;align-items:center;gap:10u;font:700 13.5u/1.25 'Montserrat',Helvetica,sans-serif;color:var(--fg)}
+.bht-pw-key .bl i{flex:none;display:block;width:16u;height:16u;border-radius:4u;border:3u solid #8f9ba3;background:#1a1d1f}
+.bht-pw-key .bl.a i{border-color:#c98a4b}.bht-pw-key .bl.b i{border-color:#6fa8d6}
+.bht-pw-key svg{flex:none;width:40u;height:10u;overflow:visible}
+.bht-pw-key svg line{stroke-linecap:round}
+.bht-pw-key .alliance line{stroke-width:5}
+.bht-pw-key .alliance line.a{stroke:#c98a4b}.bht-pw-key .alliance line.b{stroke:#6fa8d6}
+.bht-pw-key .understanding line{stroke:#9fc6e6;stroke-width:3;stroke-dasharray:8 6}
+.bht-pw-key .guarantee line{stroke:#fffdf7;stroke-width:4;stroke-dasharray:0 7}
+.bht-pw-key .protector line{stroke:#aeb6b8;stroke-width:2;stroke-dasharray:4 4}
+.bht-pw-fl{background:#1a1d1f;border-left:5u solid #e06a4f;border-radius:10u;padding:13u 16u}
+.bht-pw-fl>span{display:block;font:800 13u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#f4ab98;margin-bottom:8u}
+.bht-pw-fl ol{margin:0;padding:0 0 0 22u;display:flex;flex-direction:column;gap:7u}
+.bht-pw-fl li{font:800 14u/1.3 'Montserrat',Helvetica,sans-serif;color:#f4ab98}
+.bht-pw-fl li p{font:400 16.5u/1.35 'Libre Baskerville',Georgia,serif;color:var(--fg)}
+
+.bht-cal{flex:1 1 auto;min-height:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5u}
+.bht-cal-h{font:800 12u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--acc);padding:0 8u 2u}
+.bht-cal-d{position:relative;min-height:0;overflow:hidden;background:#1a1d1f;border-radius:6u;padding:5u 9u 6u;display:flex;flex-direction:column;gap:2u}
+.bht-cal-d.out{background:transparent;border:1u dashed #2b2f31}
+.bht-cal-d .n{font:700 14u/1.15 'Montserrat',Helvetica,sans-serif;color:#7e8789}
+.bht-cal-d .n em{font-style:normal;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--acc);margin-right:5u}
+.bht-cal-d p{font:700 14.5u/1.22 'Montserrat',Helvetica,sans-serif;color:#101213}
+.bht-cal-d.ev .n{color:#101213}
+.bht-cal-d.ev .n em{color:#101213}
+.bht-cal-d.spark{background:#e06a4f}
+.bht-cal-d.decision{background:#c9a46a}
+.bht-cal-d.promise{background:#8fc0e6}
+.bht-cal-d.war{background:#7a1c12;box-shadow:inset 0 0 0 2u #f4ab98}
+.bht-cal-d.war p,.bht-cal-d.war .n,.bht-cal-d.war .n em{color:#fffdf7}
+.bht-cal-d p b{color:inherit}
+.bht-cal-key{flex:none;display:flex;align-items:center;flex-wrap:wrap;gap:8u 20u}
+.bht-cal-key span{display:flex;align-items:center;gap:8u;font:800 12.5u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--fg)}
+.bht-cal-key i{display:block;width:20u;height:14u;border-radius:3u}
+.bht-cal-key .spark i{background:#e06a4f}.bht-cal-key .decision i{background:#c9a46a}.bht-cal-key .promise i{background:#8fc0e6}.bht-cal-key .war i{background:#7a1c12;box-shadow:inset 0 0 0 2u #f4ab98}
+.bht-cal-key em{margin-left:auto;font:italic 15u/1.3 'Libre Baskerville',Georgia,serif;color:var(--sub)}
+.bht-cal-key em b{color:var(--head)}
+
+.bht-tg{display:flex;flex-direction:column;gap:11u}
+.bht-tg-row{display:grid;grid-template-columns:650u 46u minmax(0,1fr);align-items:center}
+.bht-tg-slip{background:#efe6d2;border-radius:3u;padding:0 0 9u;box-shadow:0 5u 14u rgba(0,0,0,.55);border-left:6u solid #c9b98f}
+.bht-tg-slip .top{display:flex;align-items:center;gap:12u;background:#d9ccad;padding:5u 14u;margin-bottom:6u;border-bottom:1u dashed #9b8a66}
+.bht-tg-slip .st{flex:none;font:800 12.5u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#6b3e1f}
+.bht-tg-slip .rt{flex:1 1 auto;min-width:0;font:800 12.5u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#1f1a14}
+.bht-tg-slip .rt i{font-style:normal;color:#6b3e1f;margin:0 3u}
+.bht-tg-slip .how{flex:none;font:800 10.5u/1 'Montserrat',Helvetica,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#6b3e1f;border:1.5u solid #6b3e1f;border-radius:3u;padding:3u 6u}
+.bht-tg-slip p{padding:0 16u;font-size:16.5u;line-height:1.38;color:#1f1a14}
+.bht-tg-slip p b{color:#6b3e1f}
+.bht-tg-row.key .bht-tg-slip{background:#f3dfae;border-left-color:#e06a4f}
+.bht-tg-row>.ar{position:relative;display:block;height:3u;margin:0 14u 0 8u;background:#c9a46a}
+.bht-tg-row>.ar::after{content:'';position:absolute;right:-12u;top:-7u;border-top:8u solid transparent;border-bottom:8u solid transparent;border-left:13u solid #c9a46a}
+.bht-tg-fx{border-left:3u solid #8c5a2b;padding:4u 0 4u 14u;min-width:0}
+.bht-tg-fx span{display:block;font:800 11.5u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--acc);margin-bottom:3u}
+.bht-tg-fx p{font-size:16.5u;line-height:1.35;color:var(--fg)}
+.bht-tg-row.key .bht-tg-fx{border-left-color:#e06a4f}
+.bht-tg-src{flex:none;font:600 12u/1.35 'Montserrat',Helvetica,sans-serif;color:var(--soft)}
+
+.bht-fuse-and-powder .bht-grow{justify-content:center;gap:10u}
+.bht-pf-lab{font:800 13u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--acc)}
+.bht-pf-kegs{display:grid;gap:22u;margin-bottom:18u}
+.bht-pf-keg{display:flex;flex-direction:column;gap:7u;min-width:0}
+.bht-pf-keg .bar{position:relative;height:118u;display:flex;align-items:center;justify-content:center;text-align:center;padding:0 18u 0 54u;border-radius:28u/59u;background:linear-gradient(90deg,#3d2614,#6e4526 22%,#8c5a2b 50%,#6e4526 78%,#3d2614)}
+.bht-pf-keg .bar::before,.bht-pf-keg .bar::after{content:'';position:absolute;left:5u;right:5u;height:7u;background:#26292b;border-radius:3u}
+.bht-pf-keg .bar::before{top:18u}.bht-pf-keg .bar::after{bottom:18u}
+.bht-pf-keg .bar b{position:relative;z-index:1;font:800 21u/1.15 'Cinzel',Georgia,serif;color:#fffdf7;text-shadow:0 2u 6u rgba(0,0,0,.8)}
+.bht-pf-keg .bar em{position:absolute;z-index:1;left:12u;top:calc(50% - 15u);width:30u;height:30u;border-radius:50%;display:flex;align-items:center;justify-content:center;font:900 16u/1 'Montserrat',Helvetica,sans-serif;font-style:normal;color:#101213}
+.bht-pf-keg p{font-size:17u;line-height:1.35;color:var(--fg)}
+.bht-pf-keg.k1 .bar em,.bht-pf-fuse .ks em.k1{background:#e0a46b}
+.bht-pf-keg.k2 .bar em,.bht-pf-fuse .ks em.k2{background:#b4ceac}
+.bht-pf-keg.k3 .bar em,.bht-pf-fuse .ks em.k3{background:#8fc0e6}
+.bht-pf-keg.k4 .bar em,.bht-pf-fuse .ks em.k4{background:#f4ab98}
+.bht-pf-fuse{position:relative;display:grid;gap:10u;align-items:start}
+.bht-pf-fuse::before{content:'';position:absolute;left:75u;right:100u;top:10u;height:5u;border-radius:3u;background:repeating-linear-gradient(135deg,#c9a46a 0 6u,#8c5a2b 6u 12u)}
+.bht-pf-st{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:4u;min-width:0}
+.bht-pf-st .dot{display:block;width:24u;height:24u;border-radius:50%;background:#101213;border:4u solid #c9a46a}
+.bht-pf-st.spark .dot{background:#f3c969;border-color:#e06a4f;box-shadow:0 0 0 5u rgba(243,201,105,.25),0 0 18u #f3c969}
+.bht-pf-st .dt{font:800 13u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--acc)}
+.bht-pf-st p{font-size:16u;line-height:1.3;color:var(--fg)}
+.bht-pf-st .ks,.bht-pf-end .ks{display:flex;gap:4u;justify-content:center}
+.bht-pf-end .ks{justify-content:flex-start}
+.bht-pf-st .ks em,.bht-pf-end .ks em{width:22u;height:22u;border-radius:50%;display:flex;align-items:center;justify-content:center;font:900 12.5u/1 'Montserrat',Helvetica,sans-serif;font-style:normal;color:#101213}
+.bht-pf-end{align-self:stretch;display:flex;flex-direction:column;justify-content:center;gap:4u;background:#7a1c12;border-radius:10u;padding:12u 14u;box-shadow:0 0 0 2u #f4ab98,0 0 24u rgba(224,106,79,.45)}
+.bht-pf-end>b{font:800 22u/1.15 'Cinzel',Georgia,serif;color:#fffdf7}
+.bht-pf-end p{font-size:15u;line-height:1.32;color:#fde3da}
+.bht-pf-end p b{font-weight:700;color:#fffdf7}
 `.replace(/(-?)(\d+(?:\.\d+)?)u\b/g,'calc($1$2*var(--u))')
  /* The sign goes inside calc(): -7u used to become -calc(7*var(--u)), which
     is invalid CSS, so the browser dropped the whole declaration. That is how
