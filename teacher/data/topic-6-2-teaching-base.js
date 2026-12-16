@@ -260,7 +260,7 @@ window.BEHISTORICAL_TEACHING = {
           'Predict one way a state gained land'
         ],
         land: [
-          'The picture is a wood engraving of the Berlin Conference after a drawing by the German artist Adalbert von Roessler, published in the magazine Über Land und Meer in 1884. The delegates\' names are printed under it; Bismarck, who hosted the conference, is among them.',
+          'The picture is a wood engraving of the Berlin Conference after a drawing by the German artist Adalbert von Roessler, published in the magazine Über Land und Meer in 1884 or 1885. The delegates\' names are printed under it; Bismarck, who hosted the conference, is among them.',
           'It sets the question because it shows one road, diplomacy: Europeans deciding rules about a continent on the wall, with no African state invited.',
           'Sourcing caution: an engraving made for readers, not a photograph.'
         ],

@@ -37,7 +37,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "visual": {
           "url": "../assets/images/commons/kongokonferenz-e96b3e.jpg",
           "alt": "A black-and-white engraving of men in dark coats around a long table in a panelled room, some seated and some standing, with a large map of Africa hanging on the wall behind them and a row of printed names along the bottom",
-          "credit": "After Adalbert von Roessler, Über Land und Meer, 1884 · Public domain",
+          "credit": "After Adalbert von Roessler, Über Land und Meer, 1884-85 · Public domain",
           "ratio": 1.3,
           "position": "50% 40%",
           "fit": "contain"
@@ -350,7 +350,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "visual": {
           "url": "../assets/images/commons/kongokonferenz-e96b3e.jpg",
           "alt": "A black-and-white engraving of men in dark coats around a long table in a panelled room, some seated and some standing, with a large map of Africa hanging on the wall behind them and a row of printed names along the bottom",
-          "credit": "After Adalbert von Roessler, Über Land und Meer, 1884 · Public domain",
+          "credit": "After Adalbert von Roessler, Über Land und Meer, 1884-85 · Public domain",
           "ratio": 1.3,
           "position": "50% 40%"
         }
@@ -643,7 +643,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "visual": {
           "url": "../assets/images/commons/kongokonferenz-e96b3e.jpg",
           "alt": "A black-and-white engraving of men in dark coats around a long table in a panelled room, some seated and some standing, with a large map of Africa hanging on the wall behind them and a row of printed names along the bottom",
-          "credit": "After Adalbert von Roessler, Über Land und Meer, 1884 · Public domain",
+          "credit": "After Adalbert von Roessler, Über Land und Meer, 1884-85 · Public domain",
           "ratio": 1.3,
           "position": "50% 40%",
           "fit": "contain"

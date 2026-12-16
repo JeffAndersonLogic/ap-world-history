@@ -18,7 +18,7 @@
       "title": "The Berlin Conference, 1884",
       "url": "../assets/images/commons/kongokonferenz-e96b3e.jpg",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kongokonferenz.jpg",
-      "caption": "A wood engraving of the Berlin Conference after a drawing by the German artist Adalbert von Roessler, published in the magazine Über Land und Meer, 1884. The delegates' names are printed under the picture.",
+      "caption": "A wood engraving of the Berlin Conference after a drawing by the German artist Adalbert von Roessler, published in the magazine Über Land und Meer in 1884 or 1885. The delegates' names are printed under the picture.",
       "prompt": "Which effect of imperialism does this picture show being decided? Look at who sits at the table and what hangs on the wall: who is missing? Which yardstick does this card help you measure, how many, how long or how deep, and what can a picture of a meeting not tell you?"
     },
     {
@@ -30,7 +30,7 @@
       ],
       "alt": "Text plate. Queen Victoria's proclamation, 1 November 1858: “We have resolved ... to take upon Ourselves the Government of the territories in India, heretofore administered ... by the Honourable East India Company.” And, to the Native Princes of India: “all treaties and engagements made with them by or under the authority of the ... Company are by Us accepted, and will be scrupulously maintained.”",
       "caption": "Issued in the Queen's name after Parliament ended the East India Company's rule in India in 1858.",
-      "prompt": "Which effect does this document show: new rulers, the world economy, pushback, or people on the move? It came the year after the rising of 1857: how could a rising that failed still cause this? Measure it with one yardstick: how many people did the change reach, how long did it last, or how deep did it go?"
+      "prompt": "Which effect does this document show: new rulers, the world economy, pushback, or people on the move? It came in 1858, while the rising that began in 1857 was still being put down: how could a rising that failed still cause this? Measure it with one yardstick: how many people did the change reach, how long did it last, or how deep did it go?"
     },
     {
       "title": "Congo rubber in the 1911 Britannica",

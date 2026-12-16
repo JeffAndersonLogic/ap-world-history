@@ -132,7 +132,7 @@ const MODULE07_EVIDENCE = {
     prompt: 'Make a claim comparing two processes by which state power shifted between 1750 and 1900. Use at least two cards from different roads. For each card, say who held power before and how it changed hands. Then explain one way the two processes were alike and one way they were different, and name one thing your cards cannot tell you.',
     cards: [
       picture('Kongokonferenz.jpg', 'The Berlin Conference, 1884',
-        'A wood engraving of the Berlin Conference after a drawing by the German artist Adalbert von Roessler, published in the magazine Über Land und Meer, 1884. The delegates\' names are printed under the picture.',
+        'A wood engraving of the Berlin Conference after a drawing by the German artist Adalbert von Roessler, published in the magazine Über Land und Meer in 1884 or 1885. The delegates\' names are printed under the picture.',
         'NOTICE what hangs on the wall and who sits at the table. INFER what this picture shows about who made decisions about Africa in 1884. What can a picture of the conference not tell you about how the claims became borders?'),
       { title: 'The rules for claiming the coast',
         label: 'Treaty · General Act of the Berlin Conference, 26 February 1885, Articles 34 and 35',
@@ -438,7 +438,7 @@ const MODULE07_EVIDENCE = {
     prompt: 'Make a claim about which effect of imperialism mattered most between 1750 and 1900. Use at least two cards that show different effects. For each card, name the effect it shows, one precise detail, and the yardstick it helps you measure (how many people, how long, how deep). Then name one thing your cards cannot tell you.',
     cards: [
       picture('Kongokonferenz.jpg', 'The Berlin Conference, 1884',
-        'A wood engraving of the Berlin Conference after a drawing by the German artist Adalbert von Roessler, published in the magazine Über Land und Meer, 1884. The delegates\' names are printed under the picture.',
+        'A wood engraving of the Berlin Conference after a drawing by the German artist Adalbert von Roessler, published in the magazine Über Land und Meer in 1884 or 1885. The delegates\' names are printed under the picture.',
         'Which effect of imperialism does this picture show being decided? Look at who sits at the table and what hangs on the wall: who is missing? Which yardstick does this card help you measure, how many, how long or how deep, and what can a picture of a meeting not tell you?'),
       { title: 'A new ruler for India',
         label: 'Proclamation · Queen Victoria, read across India, 1 November 1858',
@@ -448,7 +448,7 @@ const MODULE07_EVIDENCE = {
         ],
         alt: 'Text plate. Queen Victoria\'s proclamation, 1 November 1858: “We have resolved ... to take upon Ourselves the Government of the territories in India, heretofore administered ... by the Honourable East India Company.” And, to the Native Princes of India: “all treaties and engagements made with them by or under the authority of the ... Company are by Us accepted, and will be scrupulously maintained.”',
         caption: 'Issued in the Queen\'s name after Parliament ended the East India Company\'s rule in India in 1858.',
-        prompt: 'Which effect does this document show: new rulers, the world economy, pushback, or people on the move? It came the year after the rising of 1857: how could a rising that failed still cause this? Measure it with one yardstick: how many people did the change reach, how long did it last, or how deep did it go?' },
+        prompt: 'Which effect does this document show: new rulers, the world economy, pushback, or people on the move? It came in 1858, while the rising that began in 1857 was still being put down: how could a rising that failed still cause this? Measure it with one yardstick: how many people did the change reach, how long did it last, or how deep did it go?' },
       { title: 'Congo rubber in the 1911 Britannica',
         label: 'Encyclopedia · “Congo Free State,” Encyclopaedia Britannica, 11th edition (1910 to 1911)',
         sourceText: [

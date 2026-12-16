@@ -154,7 +154,7 @@ window.BEHISTORICAL_TEACHING = {
       { myth: '"A list of effects is an argument."', fix: 'The objective says "relative." An answer that names four effects and ranks none of them has not answered it.' },
       { myth: '"The effects happened separately."', fix: 'They were tied together: factories wanted raw materials, states took land to get them, people pushed back, and plantations and mines pulled migrants.' },
       { myth: '"Imperialism only meant new flags."', fix: 'The world economy reached China and Argentina, which kept their own governments.' },
-      { myth: '"Colonized people just accepted it."', fix: 'Pushback built states (Sokoto, the Mahdist state), kept one (Ethiopia after Adwa) and asked who had the right to rule (the Indian National Congress).' },
+      { myth: '"Colonized people just accepted it."', fix: 'Pushback built states (the Cherokee constitution, the Mahdist state), kept one (Ethiopia after Adwa) and asked who had the right to rule (the Indian National Congress).' },
       { myth: '"Imperialism made everyone richer."', fix: 'The CED says standards of living rose "for some." The people who grew and gathered the raw goods mostly did not set the price.' }
     ]
   },
@@ -215,7 +215,7 @@ window.BEHISTORICAL_TEACHING = {
           'The page prints the four Unit 6 Key Concepts as "Review." KC-5.1: the development of industrial capitalism led to increased standards of living for some, and to continued improvement in manufacturing methods that increased the availability, affordability, and variety of consumer goods. KC-5.2: as states industrialized, they also expanded existing overseas empires and established new colonies and transoceanic relationships. KC-5.3: the 18th century marked the beginning of an intense period of revolution and rebellion against existing governments, leading to the establishment of new nation-states around the world. KC-5.4: as a result of the emergence of transoceanic empires and a global capitalist economy, migration patterns changed dramatically, and the numbers of migrants increased significantly.',
           'The reasoning process is Causation: effects, their weight, and one effect helping to cause another. The suggested skill is 6.D, Argumentation: corroborate, qualify, or modify an argument using diverse and alternative evidence. The CED gives no illustrative examples; its evidence is the unit\'s.',
           'The lesson follows the CED\'s own sample activity (p. 115): list four effects, list what changed under each, rank them, then complete the frame "While imperialism in the 19th century had many effects, including ____, the most significant was ____ because ____."',
-          'Owns: the argument about relative significance. Bridge only: every case is retold in a sentence or two, never re-taught. The causes of imperialism (6.1, 6.5) are not today\'s question. Fashoda (1898) is named once, as the hand-off to Unit 7.',
+          'Owns: the argument about relative significance. Bridge only: every case is retold in a sentence or two, never re-taught. The causes of imperialism (6.1, 6.5) are not today\'s question. The Berlin Conference (1884) closes the deck as the hand-off to Unit 7.',
           'Myths, corrected on the retelling slide: "there is one right answer"; "a list of effects is an argument"; "the effects happened separately"; "imperialism only meant new flags"; "colonized people just accepted it"; "imperialism made everyone richer."',
           'Ten pictures are AI reconstructions, each labeled on the slide: four new (Liverpool, a district office, a bazaar, a Congo rubber post) and six students saw earlier in the unit; the close uses the real Berlin Conference engraving. They are scenes, never evidence. The Evidence Lab keeps six real objects. No picture shows violence.'
         ],
@@ -511,7 +511,7 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'The three pictures are AI reconstructions students saw in Topic 6.3: the Ethiopian army near Adwa, scholars in Hausaland in the 1820s, and the first Indian National Congress in Bombay. Each is labeled on the slide, and each is a scene, not evidence.',
           'Empires pushed, and people pushed back. KC-5.3 begins with the revolutions of Unit 5, such as Haiti\'s; in Unit 6 the College Board places anticolonial movements and rebellions under it (KC-5.3.III.D and III.E), so pushback is an effect with results of its own. Ask of each response: what did it build, keep, change or break?',
-          'Kept: at Adwa on 1 March 1896, the army of Emperor Menelik II defeated an Italian army, and Ethiopia stayed independent. Built: the Sokoto Caliphate in West Africa, the Zulu Kingdom, the Cherokee Nation with its written constitution of 1827, and the Mahdist state in Sudan, 1885 to 1898. Asked: in December 1885, 72 delegates met in Bombay as the Indian National Congress, which in the next century would lead India\'s movement for independence.',
+          'Kept: at Adwa on 1 March 1896, the army of Emperor Menelik II defeated an Italian army, and Ethiopia stayed independent. Built: the Sokoto Caliphate in West Africa, the Zulu Kingdom, the Cherokee Nation with its written constitution of 1827, and the Mahdist state in Sudan, 1885 to 1898. Not all of these answered empire: Sokoto (a jihad against the Hausa kings, from 1804) and the Zulu Kingdom grew mostly from causes of their own, before European rule reached them; the Cherokee and the Mahdist state did answer outside pressure. Asked: in December 1885, 72 delegates met in Bombay as the Indian National Congress, which in the next century would lead India\'s movement for independence.',
           'Broke: some movements followed religious hope and broke the people who tried them, as the Xhosa Cattle-Killing did in 1856 and 1857. Changed: the rising of 1857 failed, and in 1858 Parliament ended the East India Company\'s rule.'
         ],
         ask: 'Pushback scores low on "how many", because most armed resistance was defeated. Which yardstick gives it a higher score, and why?',
@@ -858,7 +858,7 @@ window.BEHISTORICAL_TEACHING = {
           'Hand off to Unit 7'
         ],
         land: [
-          'The picture is the wood engraving of the Berlin Conference from the magazine Über Land und Meer, 1884, which students met in the Evidence Lab: European powers around a map of Africa, and no African state at the table.',
+          'The picture is the wood engraving of the Berlin Conference from the magazine Über Land und Meer (1884 or 1885), which students met in the Evidence Lab: the powers\' delegates around a map of Africa, and no African state at the table.',
           'The empires were built in competition, and by 1914 that competition helped push the powers toward war. That is Unit 7. Name it; do not teach it.',
           'The sentence on the slide is the method that answers learning objective I: weigh the effects with a yardstick, and let the evidence argue back.'
         ],

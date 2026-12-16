@@ -174,7 +174,7 @@ window.BEHISTORICAL_LESSON = {
           title: "The Berlin Conference, 1884",
           url: "../assets/images/commons/kongokonferenz-e96b3e.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:Kongokonferenz.jpg",
-          caption: "A wood engraving of the Berlin Conference after a drawing by the German artist Adalbert von Roessler, published in the magazine Über Land und Meer, 1884. The delegates' names are printed under the picture."
+          caption: "A wood engraving of the Berlin Conference after a drawing by the German artist Adalbert von Roessler, published in the magazine Über Land und Meer in 1884 or 1885. The delegates' names are printed under the picture."
         }
       },
       {
@@ -198,7 +198,7 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "**Resistance:** every way people pushed back against outside rule. The College Board's Key Concept on \"revolution and rebellion\" begins with the revolutions of Unit 5, such as Haiti's, and in Unit 6 it also covers the movements and rebellions against empire.",
           "**Fought:** the rising of 1857 failed, and in 1858 the British Parliament ended the East India Company's rule and took over India itself. At Adwa on 1 March 1896, Emperor Menelik II's army defeated an Italian army, and Ethiopia stayed independent.",
-          "**Built:** the Sokoto Caliphate, the Zulu Kingdom, the Cherokee Nation with its written constitution of 1827, and the Mahdist state in Sudan (1885 to 1898).",
+          "**Built:** the Sokoto Caliphate, the Zulu Kingdom, the Cherokee Nation with its written constitution of 1827, and the Mahdist state in Sudan (1885 to 1898). Sokoto and the Zulu Kingdom grew mostly from causes of their own, before European rule reached them.",
           "**Asked who had the right to rule:** in December 1885, 72 delegates met in Bombay as the Indian National Congress, which in the next century would lead India's movement for independence."
         ],
         image: { title: "", url: "", sourceUrl: "", caption: "BeHistorical topic artwork, not a historical picture." }

@@ -730,9 +730,9 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "template": {
         "visual": {
           "url": "../assets/images/commons/kongokonferenz-e96b3e.jpg",
-          "alt": "A wood engraving of the Berlin Conference of 1884: European delegates around a table under a large map of Africa",
+          "alt": "A wood engraving of the Berlin Conference of 1884: delegates of European powers, the United States and the Ottoman Empire around a table under a large map of Africa",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kongokonferenz.jpg",
-          "credit": "After Adalbert von Roessler, Über Land und Meer, 1884 · public domain",
+          "credit": "After Adalbert von Roessler, Über Land und Meer, 1884-85 · public domain",
           "position": "50% 40%"
         }
       }
