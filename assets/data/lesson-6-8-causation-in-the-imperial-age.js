@@ -52,7 +52,7 @@ window.BEHISTORICAL_LESSON = {
 
   successCriteria: [
     {
-      criteria: "I can name the four effects and give one accurate piece of evidence for each, such as British India, Congo rubber, Adwa or indenture.",
+      criteria: "I can name the four effects and give one accurate piece of evidence from the reading for each.",
       kc: "The four effects"
     },
     {
@@ -165,7 +165,7 @@ window.BEHISTORICAL_LESSON = {
       {
         title: "New Rulers",
         bullets: [
-          "**Bigger empires and new colonies:** in 1870 European states held mostly trading posts on Africa's coasts, apart from French Algeria and the British and Boer lands in the south. By 1914 only Ethiopia and Liberia were independent. Japan took Taiwan in 1895; the United States took the Philippines in 1898.",
+          "**Bigger empires and new colonies:** in 1870 European states held mostly trading posts on Africa's coasts, apart from French Algeria and Britain's Cape Colony and Natal in the south. By 1914 only Ethiopia and Liberia were independent. Japan took Taiwan in 1895; the United States took the Philippines in 1898.",
           "**How many:** in British India around 1900, about a thousand British men at the top of the civil service, with Indian clerks and an army of mostly Indian soldiers, ruled about 230 million people directly. Indian princes, under British oversight, ruled about 60 million more.",
           "**How deep:** new rulers decided the laws, the taxes and the borders. No African state was invited to the Berlin Conference. In King Leopold's Congo, agents forced villages to bring in rubber.",
           "**The limit:** China, the country with the most people in the world, kept its emperor. Argentina, independent since 1816, was no one's colony."
@@ -183,6 +183,7 @@ window.BEHISTORICAL_LESSON = {
           "**Export economy:** a place that grew, gathered or dug a few products to sell abroad. Britain's imports of West African palm oil rose from under 200 tons a year in the late 1790s to more than 30,000 tons a year by the early 1850s.",
           "**Congo rubber:** exports worth about £6,000 in 1886 and over £1,100,000 in 1900. Egypt grew cotton, Peru dug guano, South Africa mined diamonds, Argentina shipped beef.",
           "**Who set the terms:** India sent raw cotton to Britain and bought back British factory cloth. China lost control of its own tariffs after the Opium Wars. British money owned most of Argentina's railways by the early 1900s.",
+          "**Cheaper and more goods:** factories kept improving how they made things, so goods such as cloth and soap became easier to find, cheaper, and came in more kinds.",
           "**\"For some\":** the College Board says industrial capitalism raised the standard of living \"for some.\" The people who gathered the rubber and grew the cotton mostly did not set the price."
         ],
         image: {
@@ -233,7 +234,7 @@ window.BEHISTORICAL_LESSON = {
           "**Corroborate** (find evidence that agrees): it reached China, Argentina, Egypt, the Niger Delta and the Congo.",
           "**Qualify** (limit the claim to fit evidence that argues back): reaching people is not ruling them. Where conquest came, as in the Congo and India, new rulers went deeper.",
           "**Modify** (rewrite the claim to fit all the evidence): add the part that argued back. Other rankings can be defended, by their yardstick and their evidence.",
-          "**One last scene:** in 1898 a French expedition and a British-led army met at Fashoda, on the upper Nile, both claiming it, and France backed down. By 1914 the imperial powers would be at war, though Britain and France, the rivals at Fashoda, fought on the same side. That is Unit 7."
+          "**What comes next:** the empires were built in competition, and by 1914 that competition helped push the powers toward war. That is Unit 7."
         ],
         image: { title: "", url: "", sourceUrl: "", caption: "BeHistorical topic artwork, not a historical picture." }
       }
@@ -250,7 +251,7 @@ window.BEHISTORICAL_LESSON = {
   beSurreal: {
     title: "BeSurreal: The Editor's Question",
     desc: "Bombay, the first day of 1901. Your editor wants one article on the biggest change of the last hundred years, and one headline, not four.",
-    intro: "This is a made-up scene, built from things that really happened. It is the first day of January 1901, in Bombay, the port city in western India where the Indian National Congress first met in 1885. You write for a newspaper there. Your editor drops a note on your desk: a new century begins today, and the paper wants one article on the biggest change the last hundred years brought to the world. From the office window you can see the harbor, where bales of raw cotton go out and bales of British factory cloth come in. A steamer at the dock is taking on passengers who are going overseas to work. On your desk is a report of the Congress, which met again last month, as it has every December since 1885. Your editor wants one headline, not four.",
+    intro: "This is a made-up scene, built from things that really happened. It is the first day of January 1901, in Bombay, the port city in western India where the Indian National Congress first met in 1885. You write for a newspaper there. Your editor drops a note on your desk: a new century begins today, and the paper wants one article on the biggest change the last hundred years brought to the world. From the office window you can see the harbor, where bales of raw cotton go out and bales of British factory cloth come in. A steamer at the dock is taking on passengers who are going overseas to work. On your desk is a report of the Congress, which met again last month, as it has every December since 1885, and beside it a new tax notice from the British government of Bombay. Your editor wants one headline, not four.",
     detail: "Your four choices are this topic's four effects: new rulers, a world economy built around the factories, pushback, and people on the move. Every one of them can be seen from your desk. The hard part is choosing.",
     prompt: "Write your headline and the first two sentences of your article. Name your yardstick: how many people the change reached, how long it lasted, or how deep it went. Then write the one sentence your editor might use to argue back, and say how you would answer it."
   },
@@ -284,10 +285,10 @@ window.BEHISTORICAL_LESSON = {
         "I can measure how significant an effect was with a yardstick (how many people it reached, how long it lasted, how deep it went) and explain why a ranking changes when the yardstick changes."
       ],
       successCriteria: [
-        "I can name the four effects and give one accurate piece of evidence for each, such as British India, Congo rubber, Adwa or indenture.",
+        "I can name the four effects and give one accurate piece of evidence from the reading for each.",
         "I can measure one effect with two yardsticks, with evidence for each, and name one effect whose rank changes when the yardstick changes."
       ],
-      prompt: "Answer in three steps. (1) The four effects: name the four effects of imperialism in this topic (new rulers, a world economy built around the factories, pushback, people on the move), and give one piece of evidence for each, such as British India, Congo rubber, Adwa or indenture. (2) Measure one: choose ONE effect and measure it with TWO yardsticks (how many people it reached, how long it lasted, how deep it went), with one piece of evidence for each. (3) Change the yardstick: name one effect that comes first by one yardstick but not by another, and explain why.",
+      prompt: "Answer in three steps. (1) The four effects: name the four effects of imperialism in this topic (new rulers, a world economy built around the factories, pushback, people on the move), and give one piece of evidence from the reading for each. (2) Measure one: choose ONE effect and measure it with TWO yardsticks (how many people it reached, how long it lasted, how deep it went), with one piece of evidence for each. (3) Change the yardstick: name one effect that comes first by one yardstick but not by another, and explain why.",
       responseType: "Checkpoint 1",
       skill: "Causation",
       terms: ["new rulers", "rulers", "colony", "colonies", "empire", "empires", "direct rule", "British India", "India", "230 million", "Berlin Conference", "Congo", "Leopold", "Taiwan", "Philippines", "Ethiopia", "Liberia", "world economy", "economy", "export economy", "factories", "raw materials", "palm oil", "rubber", "cotton", "guano", "beef", "Argentina", "China", "tariffs", "Egypt", "standard of living", "for some", "pushback", "resistance", "rebellion", "1857", "Adwa", "1896", "Menelik", "Sokoto", "Zulu", "Cherokee", "Mahdist", "Congress", "Indian National Congress", "1885", "migration", "migrants", "people on the move", "indenture", "indentured", "Trinidad", "Chinatown", "enclave", "Exclusion Act", "fifty million", "yardstick", "how many", "how long", "how deep", "most", "first", "rank", "ranking", "significant", "significance"],
@@ -305,7 +306,7 @@ window.BEHISTORICAL_LESSON = {
         "I can explain one effect helping to cause another as a chain: \"Because ___, ___, which led to ___.\"",
         "I can write a claim with a sentence frame adapted from the College Board's and use one piece of evidence that argues back to qualify or modify it."
       ],
-      prompt: "Explain the relative significance of the effects of imperialism from 1750 to 1900. (1) Claim: finish the sentence \"While imperialism had many effects, including ___, the most significant was ___ because ___.\" Name your yardstick: how many, how long or how deep. (2) Cause: explain how the effect you chose helped cause another effect, as a chain: \"Because ___, ___, which led to ___.\" (3) Argue back: give one piece of evidence that argues against your claim, then rewrite your claim so it fits that evidence too. Any of the four effects can be defended; a ranking is defended by its yardstick and its evidence.",
+      prompt: "Explain the relative significance of the effects of imperialism from 1750 to 1900. (1) Claim: the class example ranked the world economy first, so choose one of the other three effects: new rulers, pushback, or people on the move. Finish the sentence \"While imperialism had many effects, including ___, the most significant was ___ because ___.\" Name your yardstick: how many, how long or how deep. (2) Cause: explain how the effect you chose helped cause another effect, as a chain: \"Because ___, ___, which led to ___.\" (3) Argue back: give one piece of evidence that argues against your claim, then rewrite your claim so it fits that evidence too. Any of those three can be defended; a ranking is defended by its yardstick and its evidence.",
       responseType: "Checkpoint 2",
       skill: "Causation",
       terms: ["while", "many effects", "including", "most significant", "because", "so", "led to", "which led to", "caused", "helped cause", "set off", "yardstick", "how many", "how long", "how deep", "new rulers", "world economy", "economy", "factories", "raw materials", "pushback", "resistance", "people on the move", "migration", "migrants", "indenture", "colony", "conquest", "Congo", "India", "China", "Argentina", "Ethiopia", "Adwa", "Congress", "rubber", "cotton", "plantations", "mines", "workers", "corroborate", "qualify", "modify", "argues back", "however", "but", "although", "rewrite", "evidence"],
@@ -323,7 +324,7 @@ window.BEHISTORICAL_LESSON = {
 
   primarySource: {
     title: "Primary Source: Dadabhai Naoroji Weighs British Rule (1871)",
-    intro: "Dadabhai Naoroji (1825 to 1917) was an Indian merchant, teacher and writer from Bombay who later helped found the Indian National Congress. In a statement dated 1871 he set out, like an accountant, the benefits and the \"detriments\" (harms) of British rule in India, and then added them up. He was not neutral: he was arguing that British rule was draining India's wealth. Below are parts of his list and his summary, quoted exactly; \"...\" marks words left out.",
+    intro: "Dadabhai Naoroji (1825 to 1917) was an Indian merchant, teacher and writer from Bombay who later helped found the Indian National Congress. In a statement dated 1871 he set out, like an accountant, the benefits and the \"detriments\" (harms) of British rule in India, and then added them up. He was arguing that British rule was draining India's wealth. Below are parts of his list and his summary, quoted exactly; \"...\" marks words left out.",
     attribution: "Dadabhai Naoroji, \"The Benefits of British Rule,\" 1871, in Essays, Speeches, Addresses and Writings (Bombay: Caxton Printing Works, 1887), as given in the Internet Modern History Sourcebook, Fordham University",
     text: "<strong>The Benefits of British Rule</strong><br><br>Politically: Peace and order. Freedom of speech and liberty of the press. ... Security of life and property. ... Equal justice between man and man (sometimes vitiated by partiality to Europeans). ...<br><br>Materially: Loans for railways and irrigation. Development of a few valuable products, such as indigo, tea, coffee, silk, etc. Increase of exports. Telegraphs.<br><br><strong>The Detriments of British Rule</strong><br><br>Politically: Repeated breach of pledges to give the natives a fair and reasonable share in the higher administration of their own country ...<br><br>Materially: The political drain, up to this time, from India to England ... The consequent continuous impoverishment and exhaustion of the country ... The famines that were in their power to prevent ... An increase of exports without adequate compensation; loss of manufacturing industry and skill.<br><br><strong>Summary</strong><br><br>To sum up the whole, the British rule has been: morally, a great blessing; politically, peace and order on one hand, blunders on the other; materially, impoverishment, relieved as far as the railway and other loans go. The natives call the British system \"Sakar ki Churi,\" the knife of sugar. That is to say, there is no oppression, it is all smooth and sweet, but it is the knife, notwithstanding.",
     sourceNote: "Word help: <em>vitiated by partiality to Europeans</em> means spoiled by favoring Europeans. <em>Breach of pledges</em> means broken promises. <em>Natives</em> here means Indians. <em>Higher administration</em> means the top government jobs. <em>The political drain</em> is Naoroji's name for wealth flowing out of India to Britain. <em>Impoverishment</em> means being made poor. <em>Without adequate compensation</em> means without being paid enough in return.",

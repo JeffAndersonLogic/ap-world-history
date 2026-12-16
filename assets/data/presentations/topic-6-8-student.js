@@ -147,7 +147,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "Africa",
-            "text": "Trading posts on the coasts in 1870. By **1914**, only Ethiopia and Liberia independent."
+            "text": "Mostly coastal trading posts in 1870, apart from Algeria and the far south. By **1914**, only Ethiopia and Liberia independent."
           },
           {
             "label": "Not asked",
@@ -239,7 +239,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "tag": "Industrial countries",
           "name": "Factory towns",
           "when": "1800s",
-          "text": "Palm oil made **soap and candles**. Cotton cloth got **cheap**."
+          "text": "Palm oil made **soap and candles**. Better machines made cloth **cheaper** and goods more **varied**."
         },
         "right": {
           "tag": "Export regions",
@@ -390,7 +390,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "shadowLabel": "Still felt after 1900",
         "rows": [
           {
-            "tag": "KC-5.2 · from 1757",
+            "tag": "KC-5.2",
             "name": "New rulers",
             "from": 1757,
             "peak": 1900,
@@ -398,7 +398,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "note": "India independent in **1947**; most of Africa by the **1960s**"
           },
           {
-            "tag": "KC-5.1 · from 1750",
+            "tag": "KC-5.1",
             "name": "A world economy",
             "from": 1750,
             "peak": 1900,
@@ -406,15 +406,15 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "note": "The pattern lasted; guano and Amazon rubber **booms** did not"
           },
           {
-            "tag": "KC-5.3 · from 1804",
+            "tag": "KC-5.3",
             "name": "Pushback",
-            "from": 1804,
+            "from": 1780,
             "peak": 1900,
             "to": 1947,
             "note": "Ethiopia stayed independent; the Congress's question, answered in **1947**"
           },
           {
-            "tag": "KC-5.4 · from 1834",
+            "tag": "KC-5.4",
             "name": "People on the move",
             "from": 1834,
             "peak": 1900,
@@ -726,13 +726,14 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "frame-subtitle",
       "eyebrow": "",
       "title": "Weigh it, don't list it. How many? How long? How deep? Then let the evidence argue back.",
-      "subtitle": "Fashoda, 1898: two empires claim the same spot on the Nile. Next, in Unit 7: the imperial powers go to war.",
+      "subtitle": "The Berlin Conference, 1884: the empires were built in competition. Next, in Unit 7: that competition helps push the powers toward war.",
       "template": {
         "visual": {
-          "ai": true,
-          "url": "../assets/images/topics/6-8/fashoda-1898.jpg",
-          "alt": "A historical reconstruction, AI-generated: on the White Nile at Fashoda in 1898, French officers in white uniforms and sun helmets and West African soldiers in dark blue uniforms and red caps stand by a low mud-brick wall under a French flag, while a steamer with one tall funnel and an awning sits on the wide brown river, a rowing boat crosses toward the bank, and papyrus and palms line the flat shore",
-          "position": "40% 50%"
+          "url": "../assets/images/commons/kongokonferenz-e96b3e.jpg",
+          "alt": "A wood engraving of the Berlin Conference of 1884: European delegates around a table under a large map of Africa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kongokonferenz.jpg",
+          "credit": "After Adalbert von Roessler, Über Land und Meer, 1884 · public domain",
+          "position": "50% 40%"
         }
       }
     }

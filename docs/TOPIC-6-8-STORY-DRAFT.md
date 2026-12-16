@@ -2,7 +2,9 @@
 
 **Status: Delegated to the independent reviewer loop (Jeff's standing rule of 2026-10-12).**
 
-**Resume here (2026-12-16):** Phases 0 to 8 done (no Unit 6 class dates, so none added). Phase 9 review pass 1 found 12 defects, 11 fixed and 1 rejected, logged in the claim ledger; next: review pass 2 on a fresh packet, then the topic-audit record and `npm run build:audit-index`. Model answers are on the same branch name in AndersonLogic-OS.
+**Revised after review (2026-12-16):** the reviewer loop changed the built surfaces in three ways this draft predates. (1) Fashoda is cut: Topic 7.2 teaches it, so the hand-off is the one line "the empires were built in competition, and by 1914 that competition helped push the powers toward war", and the closing slide uses the real Berlin Conference engraving. (2) Argentina is "independent since 1816", never "never a colony", and China "kept its own government", not "no foreign flag". (3) The class argues the world economy as its worked example, and First & 10 question 03 and Checkpoint 2 ask students to argue one of the other three effects. The claim ledger's Review findings section has each change.
+
+**Resume here (2026-12-16):** Phases 0 to 8 done (no Unit 6 class dates). Phase 9 review passes 1 (12 defects) and 2 (10 defects) fixed and logged in the claim ledger; next: review pass 3 on a fresh packet, then the topic-audit record and `npm run build:audit-index`. Model answers are on the same branch name in AndersonLogic-OS.
 
 Drafted 2026-12-15 from the CED source file, for the build Jeff started with "Build BeHistorical 6.8.
 Create 5-6 photorealistic cinematic historical recreations that minimize repetition and are historically
@@ -156,7 +158,7 @@ islands of Indonesia and the Philippines painted the color of another country (6
 about a thousand British men at the top of the civil service, with Indian clerks and an army of mostly
 Indian soldiers, ruled about 230 million people directly, and Indian princes under British oversight
 ruled about 60 million more. In 1870 European states held mostly trading posts on Africa's coasts, apart
-from French Algeria and the British and Boer lands in the south; by 1914 only Ethiopia and Liberia were
+from French Algeria and Britain's Cape Colony and Natal in the south; by 1914 only Ethiopia and Liberia were
 independent. Japan took Taiwan (1895) and the United States took the Philippines (1898). New rulers
 decided the laws, the taxes and the borders, and the people who lived there were not asked: no African
 state was invited to Berlin. **How many?** Hundreds of millions. **How deep?** Deepest where conquest came:

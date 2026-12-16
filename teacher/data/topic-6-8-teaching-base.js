@@ -180,7 +180,7 @@ window.BEHISTORICAL_TEACHING = {
     { id: 'frame', label: 'Sentence Frame', range: '47-49', minutes: 2, teacher: 'The College Board\'s frame, with a different answer.', students: 'Start your own sentence.', slide: 18 },
     { id: 'retell', label: 'Yardstick Board', range: '49-54', minutes: 5, teacher: 'Students rebuild the board from memory; correct the myths here.', students: 'Retell the whole topic.', slide: 19 },
     { id: 'worktime', label: 'Work Time', range: '54-88', minutes: 34, teacher: 'Modules 05, 06, 07 and 10, in that order. Checkpoint 1 with no coach. Checkpoint 2 finishes at home if needed.', students: 'Skill Builder, Checkpoint 1, Evidence Lab, Checkpoint 2.', slide: 20 },
-    { id: 'close', label: 'Landing', range: '88-90', minutes: 2, teacher: 'Fashoda, 1898: the competitors face each other. Hand off to Unit 7.', students: 'Say the topic in one sentence.', slide: 21 }
+    { id: 'close', label: 'Landing', range: '88-90', minutes: 2, teacher: 'Built in competition: hand off to Unit 7.', students: 'Say the topic in one sentence.', slide: 21 }
   ],
 
   quickLaunch: [
@@ -217,7 +217,7 @@ window.BEHISTORICAL_TEACHING = {
           'The lesson follows the CED\'s own sample activity (p. 115): list four effects, list what changed under each, rank them, then complete the frame "While imperialism in the 19th century had many effects, including ____, the most significant was ____ because ____."',
           'Owns: the argument about relative significance. Bridge only: every case is retold in a sentence or two, never re-taught. The causes of imperialism (6.1, 6.5) are not today\'s question. Fashoda (1898) is named once, as the hand-off to Unit 7.',
           'Myths, corrected on the retelling slide: "there is one right answer"; "a list of effects is an argument"; "the effects happened separately"; "imperialism only meant new flags"; "colonized people just accepted it"; "imperialism made everyone richer."',
-          'Eleven pictures are AI reconstructions, each labeled on the slide: five new (Liverpool, a district office, a bazaar, a Congo rubber post, Fashoda) and six students saw earlier in the unit. They are scenes, never evidence. The Evidence Lab keeps six real objects. No picture shows violence.'
+          'Ten pictures are AI reconstructions, each labeled on the slide: four new (Liverpool, a district office, a bazaar, a Congo rubber post) and six students saw earlier in the unit; the close uses the real Berlin Conference engraving. They are scenes, never evidence. The Evidence Lab keeps six real objects. No picture shows violence.'
         ],
         ask: 'What is the one sentence I want every student to leave with?',
         listenFor: 'Every effect of imperialism was real, and which mattered most depends on the yardstick: by how many people, the world economy; by how deep, new rulers where conquest came; and a strong claim takes in the evidence that argues back.',
@@ -369,7 +369,7 @@ window.BEHISTORICAL_TEACHING = {
         beats: [
           { label: 'India, about 1900', text: 'About **a thousand** British men at the top of the civil service.' },
           { label: 'Direct rule', text: 'About **230 million** people ruled directly; about **60 million** more under Indian princes.' },
-          { label: 'Africa', text: 'Trading posts on the coasts in 1870. By **1914**, only Ethiopia and Liberia independent.' },
+          { label: 'Africa', text: 'Mostly coastal trading posts in 1870, apart from Algeria and the far south. By **1914**, only Ethiopia and Liberia independent.' },
           { label: 'Not asked', key: true, text: 'No African state was invited to **Berlin**. New rulers set the laws, taxes and borders.' }
         ]
       },
@@ -385,7 +385,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         land: [
           'The picture is an AI reconstruction of a British district office in northern India about 1890: one British official at a desk, an Indian farmer with a petition, and Indian clerks along the wall. It is a scene, not evidence. Its point is in the numbers: around 1900 about a thousand British men at the top of the civil service, with Indian clerks and an army of mostly Indian soldiers, ruled about 230 million people directly. Indian princes, under British oversight, ruled about 60 million more.',
-          'KC-5.2 names both kinds of expansion: existing empires grew (British India), and new colonies were made (most of Africa after 1880). In 1870 European states held mostly trading posts on Africa\'s coasts, apart from French Algeria and the British and Boer lands in the south; by 1914 only Ethiopia and Liberia were independent. Japan took Taiwan in 1895 and the United States took the Philippines in 1898.',
+          'KC-5.2 names both kinds of expansion: existing empires grew (British India), and new colonies were made (most of Africa after 1880). In 1870 European states held mostly trading posts on Africa\'s coasts, apart from French Algeria and Britain\'s Cape Colony and Natal in the south; by 1914 only Ethiopia and Liberia were independent. Japan took Taiwan in 1895 and the United States took the Philippines in 1898.',
           'How deep: new rulers decided the laws, the taxes and the borders, and no African state was invited to the Berlin Conference. Where conquest came hardest it went deepest: in King Leopold\'s Congo, agents forced villages to bring in rubber (slide 16).',
           'The footer is the limit: China, the country with the most people in the world, kept its emperor, and Argentina, independent since 1816, was no one\'s colony. Hold that for section III.'
         ],
@@ -461,7 +461,7 @@ window.BEHISTORICAL_TEACHING = {
       template: {
         jobLabel: 'The question',
         job: 'Who gained?',
-        left: { tag: 'Industrial countries', name: 'Factory towns', when: '1800s', text: 'Palm oil made **soap and candles**. Cotton cloth got **cheap**.' },
+        left: { tag: 'Industrial countries', name: 'Factory towns', when: '1800s', text: 'Palm oil made **soap and candles**. Better machines made cloth **cheaper** and goods more **varied**.' },
         right: { tag: 'Export regions', name: 'Egypt, the Niger Delta, the Congo', when: '1800s', text: 'Grew, gathered or dug the raw goods, and mostly **did not set the price**.' },
         claimLabel: 'The College Board\'s two words',
         claim: 'Industrial capitalism raised standards of living "**for some**."'
@@ -564,10 +564,10 @@ window.BEHISTORICAL_TEACHING = {
         solidLabel: 'Built up to 1900',
         shadowLabel: 'Still felt after 1900',
         rows: [
-          { tag: 'KC-5.2 · from 1757', name: 'New rulers', from: 1757, peak: 1900, to: 1975, note: 'India independent in **1947**; most of Africa by the **1960s**' },
-          { tag: 'KC-5.1 · from 1750', name: 'A world economy', from: 1750, peak: 1900, ongoing: true, note: 'The pattern lasted; guano and Amazon rubber **booms** did not' },
-          { tag: 'KC-5.3 · from 1804', name: 'Pushback', from: 1804, peak: 1900, to: 1947, note: 'Ethiopia stayed independent; the Congress\'s question, answered in **1947**' },
-          { tag: 'KC-5.4 · from 1834', name: 'People on the move', from: 1834, peak: 1900, ongoing: true, note: 'Enclaves like **Chinatown** are still there' }
+          { tag: 'KC-5.2', name: 'New rulers', from: 1757, peak: 1900, to: 1975, note: 'India independent in **1947**; most of Africa by the **1960s**' },
+          { tag: 'KC-5.1', name: 'A world economy', from: 1750, peak: 1900, ongoing: true, note: 'The pattern lasted; guano and Amazon rubber **booms** did not' },
+          { tag: 'KC-5.3', name: 'Pushback', from: 1780, peak: 1900, to: 1947, note: 'Ethiopia stayed independent; the Congress\'s question, answered in **1947**' },
+          { tag: 'KC-5.4', name: 'People on the move', from: 1834, peak: 1900, ongoing: true, note: 'Enclaves like **Chinatown** are still there' }
         ]
       },
       notes: {
@@ -581,7 +581,7 @@ window.BEHISTORICAL_TEACHING = {
           'By how long, it is close'
         ],
         land: [
-          'Each bar is solid from its starting year to 1900, where Unit 6 ends (the dashed line), then fades into what was still felt after 1900. An arrow past the right edge means it is still with us. The starting years on the labels are markers, not exact beginnings: 1757 is Plassey in India, 1804 the start of the jihad that built the Sokoto Caliphate, 1834 the first Indian indentured workers.',
+          'Each bar is solid from its starting year to 1900, where Unit 6 ends (the dashed line), then fades into what was still felt after 1900. An arrow past the right edge means it is still with us. Each bar starts at a marker, not an exact beginning: 1757 is Plassey in India, 1780 the rising of Túpac Amaru II in Peru (Topic 6.3), the kind of revolt KC-5.3 says began in the 18th century, and 1834 the first Indian indentured workers.',
           'New rulers: India became independent in 1947, and most of Africa by the 1960s; a few colonies lasted into the 1970s. The world economy: the pattern of raw goods out and finished goods back lasted, but single booms did not; the richest guano islands were dug out by the 1870s, and Asian plantations ended the Amazon\'s rubber boom by the 1910s. Pushback: in 1914 Ethiopia was one of only two independent African states, and the question the Congress asked was answered with India\'s independence in 1947. People on the move: San Francisco\'s Chinatown is still there.',
           'The footer keeps the Ethiopia claim honest: Italy occupied Ethiopia from 1936 to 1941, and Ethiopia was independent again after.',
           'By how long, it is close. That is fine: a yardstick that does not pick a clear winner is still evidence.'
@@ -654,7 +654,7 @@ window.BEHISTORICAL_TEACHING = {
           'Longer is stronger here'
         ],
         land: [
-          'This is skill 6.D, done in the open. Start from the first claim, with the red ink covered: "The most significant effect of imperialism was a new world economy, because it reached the most people." It is a claim, not a fact. The red ink shows the moves; it is not in the College Board\'s frame on purpose, so students build their own frame answer in Checkpoint 2.',
+          'This is skill 6.D, done in the open. Start from the first claim, with the red ink covered: "The most significant effect of imperialism was a new world economy, because it reached the most people." It is a claim, not a fact. The red ink shows the moves; it is not in the College Board\'s frame on purpose, so students build their own frame answer in Checkpoint 2, with a different effect.',
           'Corroborate (mark 1): find other evidence that agrees, from other places. The economy reached China and Argentina, which kept their own governments, and Egypt, the Niger Delta and the Congo on another continent. The claim holds across several regions.',
           'Qualify (mark 2): find the evidence that argues back, and limit the claim to fit it. Reaching people is not the same as ruling them. Where conquest came, as in the Congo and India, new rulers went deeper: they decided the laws and the taxes, and in the Congo they forced the work. And the gains went only "for some."',
           'Modify (mark 3): rewrite the claim so it fits all the evidence, and name the yardstick (how many people it reached). Read the red-ink version aloud. It is longer, and it is stronger, because it says what the evidence says, including the part that argued back. The CED\'s 6.D asks for exactly this: a complex argument that uses diverse and alternative evidence.'
@@ -848,19 +848,18 @@ window.BEHISTORICAL_TEACHING = {
     {
       phase: 'close', kind: 'frame-subtitle',
       title: 'Weigh it, don\'t list it. How many? How long? How deep? Then let the evidence argue back.',
-      subtitle: 'Fashoda, 1898: two empires claim the same spot on the Nile. Next, in Unit 7: the imperial powers go to war.',
+      subtitle: 'Berlin, 1884: empires built in competition. Next, Unit 7: competition helps push the powers toward war.',
       notes: {
         minutes: 2,
         keys: [
-          'An AI reconstruction: Fashoda, September 1898',
-          'France and Britain both claimed it',
-          'France backed down',
+          'The Berlin Conference, 1884, a real engraving',
+          'Built in competition',
           'The sentence answers the objective',
           'Hand off to Unit 7'
         ],
         land: [
-          'The picture is an AI reconstruction of Fashoda on the White Nile in 1898: French officers and West African soldiers by a mud-brick fort under a French flag, and a steamer on the river. It is a scene, not evidence.',
-          'In 1898 a small French expedition and a British-led army met at Fashoda, on the upper Nile, both claiming it, and France backed down. The empires were built in competition. By 1914 the imperial powers would be at war, though Britain and France, the rivals at Fashoda, fought on the same side. That is Unit 7. Name it; do not teach it.',
+          'The picture is the wood engraving of the Berlin Conference from the magazine Über Land und Meer, 1884, which students met in the Evidence Lab: European powers around a map of Africa, and no African state at the table.',
+          'The empires were built in competition, and by 1914 that competition helped push the powers toward war. That is Unit 7. Name it; do not teach it.',
           'The sentence on the slide is the method that answers learning objective I: weigh the effects with a yardstick, and let the evidence argue back.'
         ],
         ask: 'What is the one-sentence answer to Topic 6.8?',

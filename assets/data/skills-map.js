@@ -11335,7 +11335,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "06",
           "module": "Checkpoint 1",
           "label": "Module 06, Checkpoint 1",
-          "prompt": "Answer in three steps. (1) The four effects: name the four effects of imperialism in this topic (new rulers, a world economy built around the factories, pushback, people on the move), and give one piece of evidence for each, such as British India, Congo rubber, Adwa or indenture. (2) Measure one: choose ONE effect and measure it with TWO yardsticks (how many people it reached, how long it lasted, how deep it went), with one piece of evidence for each. (3) Change the yardstick: name one effect that comes first by one yardstick but not by another, and explain why.",
+          "prompt": "Answer in three steps. (1) The four effects: name the four effects of imperialism in this topic (new rulers, a world economy built around the factories, pushback, people on the move), and give one piece of evidence from the reading for each. (2) Measure one: choose ONE effect and measure it with TWO yardsticks (how many people it reached, how long it lasted, how deep it went), with one piece of evidence for each. (3) Change the yardstick: name one effect that comes first by one yardstick but not by another, and explain why.",
           "skill": "",
           "skills": [],
           "skillRaw": "",
@@ -11419,7 +11419,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
             "I can measure how significant an effect was with a yardstick (how many people it reached, how long it lasted, how deep it went) and explain why a ranking changes when the yardstick changes."
           ],
           "successCriteria": [
-            "I can name the four effects and give one accurate piece of evidence for each, such as British India, Congo rubber, Adwa or indenture.",
+            "I can name the four effects and give one accurate piece of evidence from the reading for each.",
             "I can measure one effect with two yardsticks, with evidence for each, and name one effect whose rank changes when the yardstick changes."
           ]
         },
@@ -11427,7 +11427,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "10",
           "module": "Checkpoint 2",
           "label": "Module 10, Checkpoint 2",
-          "prompt": "Explain the relative significance of the effects of imperialism from 1750 to 1900. (1) Claim: finish the sentence \"While imperialism had many effects, including ___, the most significant was ___ because ___.\" Name your yardstick: how many, how long or how deep. (2) Cause: explain how the effect you chose helped cause another effect, as a chain: \"Because ___, ___, which led to ___.\" (3) Argue back: give one piece of evidence that argues against your claim, then rewrite your claim so it fits that evidence too. Any of the four effects can be defended; a ranking is defended by its yardstick and its evidence.",
+          "prompt": "Explain the relative significance of the effects of imperialism from 1750 to 1900. (1) Claim: the class example ranked the world economy first, so choose one of the other three effects: new rulers, pushback, or people on the move. Finish the sentence \"While imperialism had many effects, including ___, the most significant was ___ because ___.\" Name your yardstick: how many, how long or how deep. (2) Cause: explain how the effect you chose helped cause another effect, as a chain: \"Because ___, ___, which led to ___.\" (3) Argue back: give one piece of evidence that argues against your claim, then rewrite your claim so it fits that evidence too. Any of those three can be defended; a ranking is defended by its yardstick and its evidence.",
           "skill": "",
           "skills": [],
           "skillRaw": "",
@@ -11547,7 +11547,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "02",
           "module": "First & 10, Question 3",
           "label": "Module 02, First & 10, Question 3",
-          "prompt": "Finish the sentence: While imperialism had many effects, including ___, the most significant was ___ because ___. Then give one piece of evidence that argues back against your answer.",
+          "prompt": "Choose new rulers, pushback, or people on the move (the reading argued the world economy for you). Finish the sentence: While imperialism had many effects, including ___, the most significant was ___ because ___. Then give one piece of evidence that argues back against your answer.",
           "skill": "Argumentation",
           "skills": [
             "Argumentation"

@@ -152,3 +152,7 @@ was applied anyway so every picture is treated the same.
 
 None. Every beat that needs a picture has a verified real object (the Evidence Lab and lecture
 cards reuse six from Topics 6.2 to 6.6) or one of the AI pictures above.
+
+## Revision after review pass 2 (2026-12-16)
+
+The Fashoda picture (`fashoda-1898.jpg`) passed its check but is **no longer used** in 6.8: the second review found that Topic 7.2 teaches Fashoda, so 6.8 hands off to Unit 7 in one line. The file stays in `assets/images/topics/6-8/` for a future Unit 7 build to reuse, with its prompt above. The closing slide now uses the real Berlin Conference engraving (Adalbert von Roessler, *Über Land und Meer*, 1884, mirrored in `assets/images/commons/`), which students meet in the Evidence Lab.
