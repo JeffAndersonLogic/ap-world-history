@@ -735,6 +735,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "eyebrow": "",
       "title": "A short war froze. New weapons multiplied the dead. Whole societies, and their colonies, were made to fight.",
       "subtitle": "Next: governments learned in the war how to run a whole economy. After the crash of 1929, how would they use that power?",
+      "kc": "Unit 7: Learning Objective C",
       "template": {
         "visual": {
           "ai": true,
