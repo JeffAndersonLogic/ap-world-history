@@ -108,7 +108,7 @@ window.BEHISTORICAL_LESSON = {
         title: "One Murder, a World War",
         bullets: [
           "On **28 June 1914** Gavrilo Princip, a nineteen-year-old Bosnian Serb, shot **Archduke Franz Ferdinand**, the man next in line to rule Austria-Hungary, and his wife **Sophie** in Sarajevo.",
-          "Five weeks later every great power in Europe but Italy was at war. By November the war had reached Africa, the Middle East and the Pacific.",
+          "Just over five weeks later every great power in Europe but Italy was at war. By November the war had reached Africa, the Middle East and the Pacific.",
           "The College Board's answer has two parts: **tension** (the great powers were empires, competing all over the world) and **escalation** (quarrels over land, a web of promises and fierce national pride turned the tension into a general war)."
         ],
         image: {
@@ -198,7 +198,7 @@ window.BEHISTORICAL_LESSON = {
         ],
         image: {
           title: "Empires and colonies of the world, 1898",
-          caption: "A modern map of the world's empires in 1898, sixteen years before the war. Several borders changed by 1914: France took Morocco, Italy took Libya, and Britain's South Africa became one dominion.",
+          caption: "A modern map of the world's empires in 1898, sixteen years before the war. Several borders changed by 1914: France took Morocco, Italy took Libya, and Britain conquered the Boer republics, which became part of British South Africa.",
           url: "../assets/images/commons/world-1898-empires-colonies-territory-8ea39f.png",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:World_1898_empires_colonies_territory.png"
         }
@@ -216,7 +216,7 @@ window.BEHISTORICAL_LESSON = {
     notes: [
       "The **Triple Alliance** bound Germany, Austria-Hungary and Italy; the **Triple Entente** linked France, Russia and Britain.",
       "The **Balkans** sat between Austria-Hungary, Russia and the shrinking Ottoman Empire: small new states with big neighbors.",
-      "**Germany** sits between France and Russia. Its plan for a war with Russia was to beat France first, through **Belgium** (the small unlabeled country between France and Germany), which is what brought **Britain** in.",
+      "**Germany** sits between France and Russia. Its plan for a war with Russia was to beat France first, through **Belgium** (the small unlabeled country between France and Germany, just south of the Netherlands), which is what brought **Britain** in.",
       "The alliances were meant to prevent war by scaring rivals off. Their flaw was that they tied any war to all of Europe, and in 1914 one ally, **Italy**, stayed out."
     ]
   },

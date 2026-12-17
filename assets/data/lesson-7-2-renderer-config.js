@@ -30,7 +30,7 @@
 
   lesson.classPresentation = {
     title: 'Class Slides: One Murder, a World War',
-    desc: 'Why did one murder in Sarajevo become a world war? Competing for empire built the tension between the great powers. Quarrels over land, a web of promises and fierce national pride escalated it, and in five weeks of July 1914 a quarrel in the Balkans became a war of empires around the world.',
+    desc: 'Why did one murder in Sarajevo become a world war? Competing for empire built the tension between the great powers. Quarrels over land, a web of promises and fierce national pride escalated it, and in five weeks of summer 1914 a quarrel in the Balkans became a war of empires around the world.',
     url: 'presentation-topic-7-2-student.html'
   };
 
@@ -40,7 +40,7 @@
       { label: 'Triple Alliance', detail: 'Germany and Austria-Hungary, allies since 1879, joined by Italy in 1882. On 6 July 1914 Germany promised to stand by Austria-Hungary and left the decision about Serbia to Vienna (the Blank Check). Italy declared itself neutral in August 1914.' },
       { label: 'Triple Entente', detail: 'France and Russia, allies since 1894, and Britain, which settled its quarrels with France in 1904 and with Russia in 1907 but promised neither of them that it would fight. Russia backed Serbia, and France backed Russia.' },
       { label: 'The Balkans', detail: 'As the Ottoman Empire retreated (Topic 7.1), Serbia and its neighbors took almost all of its European land in the Balkan Wars of 1912 and 1913. Austria-Hungary, Serbia’s neighbor, saw a bigger Serbia as a danger; Russia saw itself as Serbia’s protector.' },
-      { label: 'Geographic takeaway', detail: 'Germany sits between France and Russia. Its plan for a war with Russia was to beat France first by marching through neutral Belgium (the small unlabeled country between France and Germany), which is how a quarrel in the Balkans reached Belgium and brought Britain in on 4 August 1914.' }
+      { label: 'Geographic takeaway', detail: 'Germany sits between France and Russia. Its plan for a war with Russia was to beat France first by marching through neutral Belgium (the small unlabeled country between France and Germany, just south of the Netherlands), which is how a quarrel in the Balkans reached Belgium and brought Britain in on 4 August 1914.' }
     ]
   };
 
@@ -59,7 +59,7 @@
 
   lesson.beInTheRoom = {
     url: '../beintheroom/unit-7/the-july-crisis-telegram.html',
-    desc: 'Enter the July Crisis of 1914 and decide, telegram by telegram, how Vienna, Berlin, St. Petersburg, and London can defend credibility without triggering general war.'
+    desc: 'Enter the July Crisis of 1914 and decide, telegram by telegram, how Vienna, Berlin, St. Petersburg, and London can look strong enough to be taken seriously without starting a war across Europe.'
   };
 
   lesson.beSurreal = {

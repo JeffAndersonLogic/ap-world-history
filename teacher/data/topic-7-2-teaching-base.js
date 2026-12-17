@@ -85,7 +85,7 @@ window.BEHISTORICAL_TEACHING = {
     sections: [
       { label: 'I', title: 'One murder, a world war', kc: 'Unit 7: Learning Objective B', points: [
         '28 June 1914: Franz Ferdinand and Sophie shot in Sarajevo',
-        'Five weeks later every great power in Europe but Italy at war',
+        'Just over five weeks later every great power in Europe but Italy at war',
         'Two parts: tension, then escalation'
       ] },
       { label: 'II', title: 'Competing for empire', kc: 'KC-6.2.IV.B.i', points: [
@@ -271,7 +271,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         land: [
           'The picture is an AI reconstruction, not a photograph: the riverside street along the Miljacka in Sarajevo, with the town hall at the end of the quay, on the morning of 28 June 1914, crowds along the curb and a touring car far down the street. It is labeled on the slide, and it is a scene, not evidence. Nothing in it shows the murder.',
-          'Tell it plainly: that morning Archduke Franz Ferdinand, the man next in line to rule Austria-Hungary, and his wife Sophie drove through Sarajevo, the main city of Bosnia, which Austria-Hungary ruled. A nineteen-year-old student, Gavrilo Princip, shot them both. Five weeks later every great power in Europe but Italy was at war.',
+          'Tell it plainly: that morning Archduke Franz Ferdinand, the man next in line to rule Austria-Hungary, and his wife Sophie drove through Sarajevo, the main city of Bosnia, which Austria-Hungary ruled. A nineteen-year-old student, Gavrilo Princip, shot them both. Just over five weeks later every great power in Europe but Italy was at war.',
           'Do not answer the question yet. Let students guess, and keep the guesses: the lesson sorts them into the four causes.'
         ],
         ask: 'Why might the murder of one man start a war among the most powerful countries in the world?',
@@ -420,7 +420,7 @@ window.BEHISTORICAL_TEACHING = {
           'Settled without war, but left the powers more suspicious'
         ],
         land: [
-          'The picture is an AI reconstruction, not a photograph: the bay of Agadir, on Morocco\'s Atlantic coast, in July 1911, seen from the old hilltop town, with a small grey warship at anchor far out in the bay. The real Agadir of 1911 was smaller than the town drawn here. It is a scene, not evidence.',
+          'The picture is an AI reconstruction, not a photograph: the bay of Agadir, on Morocco\'s Atlantic coast, in July 1911, seen from the old hilltop town, with a grey steamship, smoke rising from its funnels, out in the bay. The real Panther was a small gunboat, smaller than the ship drawn here, and the real Agadir of 1911 was smaller than the town drawn here. It is a scene, not evidence.',
           'Twice Germany challenged France over Morocco. In 1905 Kaiser Wilhelm II landed at Tangier and spoke up for Morocco\'s independence, a challenge to France\'s plans there. At a conference at Algeciras, in Spain, in 1906, Britain backed France.',
           'On 1 July 1911 a small German gunboat, the Panther, anchored off Agadir. Germany said it was protecting German interests; it wanted compensation for letting France take Morocco. In July a British minister, David Lloyd George, warned Germany in a public speech. In November Germany accepted a slice of the French Congo, in central Africa, and let France make Morocco a protectorate.',
           'War was avoided both times. But each crisis pushed Britain and France closer together and left Germany feeling surrounded. Competition for empire did not start the war; it taught the powers to distrust each other.'
@@ -616,9 +616,9 @@ window.BEHISTORICAL_TEACHING = {
       footer: '**Nationalism**: fierce loyalty to one\'s nation, or the wish for a nation of one\'s own.',
       template: {
         voices: [
-          { name: 'Young Bosnia', label: 'It meant', priority: 'A nation of their own: Bosnia\'s **South Slavs** out of Austria-Hungary and united with the other South Slavs', responseLabel: 'So', response: 'Members of the Black Hand, a secret Serbian society, gave them **pistols and bombs**' },
-          { name: 'Austria-Hungary', label: 'It meant', priority: 'A danger: an empire of Germans, Hungarians, Czechs, Poles, Croats, Serbs and more', responseLabel: 'So', response: 'If the South Slavs broke away, **others might follow**' },
-          { name: 'The great powers', label: 'It meant', priority: 'Pride: newspapers that sneered at rival nations', responseLabel: 'So', response: 'Backing down looked like **weakness**, and could cost a great power its place' }
+          { name: 'Young Bosnia', label: 'It meant', priority: 'A nation of their own: Bosnia\'s **South Slavs** free of Austria-Hungary', responseLabel: 'So', response: 'The **Black Hand**, a secret Serbian society, armed them' },
+          { name: 'Austria-Hungary', label: 'It meant', priority: 'A danger: an empire of Germans, Hungarians, Czechs, Serbs and more', responseLabel: 'So', response: 'If the South Slavs left, **others might follow**' },
+          { name: 'The great powers', label: 'It meant', priority: 'Pride: newspapers sneered at rivals', responseLabel: 'So', response: 'Backing down looked like **weakness**' }
         ]
       },
       notes: {
@@ -647,7 +647,7 @@ window.BEHISTORICAL_TEACHING = {
       footer: 'Some crowds cheered in the capitals. Many people met the news with **worry**.',
       template: {
         beats: [
-          { label: 'Newspapers', text: 'Papers in every capital **sneered** at rival nations.' },
+          { label: 'Newspapers', text: 'Newspapers **sneered** at rival nations.' },
           { label: 'Leaders', text: 'Few were willing to be the one who **backed down**.' },
           { label: '1 August 1914', key: true, text: 'Notices of **mobilization** go up on walls across France.' },
           { label: 'The people', text: 'Some cheered; many **worried**. Millions of men reported.' }

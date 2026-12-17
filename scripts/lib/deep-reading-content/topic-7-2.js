@@ -44,7 +44,7 @@ module.exports = {
 
   howTo: {
     heading: 'How to Use This',
-    intro: `Section 01 is the standing conditions, which is what MAIN actually names (MAIN is a memory aid many textbooks use: militarism, alliances, imperialism, nationalism). Section 02 is the control case that most answers are missing, the crises that did not become wars. Section 03 is the escalation chain the success criteria ask you to trace, and section 04 is how to handle the blame question without picking a side badly.`,
+    intro: `The lesson sorts the causes into one tension, competition for empire, and three things that escalated it: quarrels over land, the web of promises and pride in the nation. This chapter adds a second tool that fits on top of that sort. Competition for empire is the underlying condition; land, promises and pride are what escalated it; the murder in Sarajevo is the trigger. You may also meet MAIN, a memory aid many textbooks use (militarism, alliances, imperialism, nationalism); it is not the College Board's list. Section 01 is the underlying condition, competition for empire and the naval race it fed. Section 02 is the control case that most answers are missing, the crises that did not become wars. Section 03 is the escalation chain the success criteria ask you to trace, and section 04 is how to handle the blame question without picking a side badly.`,
     steps: [
       `<b>01 The standing conditions:</b> imperial competition and naval rivalry, with the evidence.`,
       `<b>02 The crises that did not cause a war:</b> Morocco and the Balkans, and why they matter.`,
@@ -77,7 +77,7 @@ module.exports = {
           heading: 'The naval race, and why a battleship is a political object',
           blocks: [
             { p: `Anglo-German rivalry is the cleanest case of an arms race in the course. Britain's security rested on a navy stronger than any likely combination against it, because an island that imports food cannot afford to lose control of its sea lanes. Germany, from the Navy Laws of <span class="num">1898</span> and <span class="num">1900</span> onward, built a battle fleet it did not need for defense, and Britain read it as aimed at exactly the thing Britain could not compromise on.` },
-            { p: `The launch of HMS <em>Dreadnought</em> in <span class="num">1906</span> made the race sharper rather than settling it, because a ship that outclassed everything afloat also made Britain's existing lead obsolete and reset the count to near zero. Both states then built dreadnoughts at enormous cost, and the Topic 7.1 squeeze applies here too: this is industrial capacity converted directly into strategic position, and it is expensive enough to be a domestic political issue in both countries.` },
+            { p: `The launch of HMS <em>Dreadnought</em> in <span class="num">1906</span> made the race sharper rather than settling it, because a ship that outclassed everything afloat also cut the value of Britain's lead in older battleships, though Britain began building dreadnoughts first and stayed ahead. Both states then built dreadnoughts at enormous cost, and the Topic 7.1 squeeze applies here too: this is industrial capacity converted directly into strategic position, and it is expensive enough to be a domestic political issue in both countries.` },
             { p: `The effect that matters is not the ships. It is that the race deepened British distrust of Germany and helped harden Britain's understandings with France and Russia, which began as settlements of colonial quarrels, into the two-bloc structure of section 03.` },
             { note: {
               kind: 'misconception',
@@ -95,7 +95,7 @@ module.exports = {
       terms: [
         ['Scramble for Africa', 'The rapid European partition of Africa from about 1880, the standing evidence for imperial competition among the great powers.'],
         ['Berlin Conference', 'The 1884 to 1885 meeting that set rules among European claimants for recognizing African claims, with no African representation.'],
-        ['Dreadnought', 'The 1906 British battleship that outclassed all existing ships and reset the naval race by making Britain\'s own lead obsolete.'],
+        ['Dreadnought', 'The 1906 British battleship that outclassed all existing ships and sharpened the naval race by cutting the value of Britain\'s lead in older battleships.'],
         ['Entente', 'An understanding and alignment short of a binding alliance, the form of Britain\'s links to France and Russia.'],
         ['Security dilemma', 'The trap in which defensive arms are indistinguishable from offensive ones, so mutual buildup leaves both sides poorer and no safer.']
       ]
@@ -115,7 +115,7 @@ module.exports = {
           heading: 'Four crises, all settled',
           blocks: [
             { p: `<b>The First Moroccan Crisis, <span class="num">1905</span> to <span class="num">1906</span>.</b> Germany challenged French primacy in Morocco, hoping to expose the new Anglo-French entente as hollow. An international conference at Algeciras did the opposite, leaving France's position largely intact and Germany more isolated. No war.` },
-            { p: `<b>The Bosnian Crisis, <span class="num">1908</span>.</b> Austria-Hungary annexed Bosnia and Herzegovina outright. Serbia was furious and Russia, Serbia's patron, was humiliated into acquiescence because it was not yet recovered from the Japanese war and revolution of <span class="num">1905</span>. No war, and a lesson learned in St Petersburg about backing down.` },
+            { p: `<b>The Bosnian Crisis, <span class="num">1908</span> to <span class="num">1909</span>.</b> Austria-Hungary annexed Bosnia and Herzegovina outright. Serbia was furious and Russia, Serbia's patron, was humiliated into acquiescence because it was not yet recovered from the Japanese war and revolution of <span class="num">1905</span>. No war, and a lesson learned in St Petersburg about backing down.` },
             { p: `<b>The Agadir Crisis, <span class="num">1911</span>.</b> Germany sent a gunboat to a Moroccan port. It ended in a negotiated compensation in central Africa, and it hardened British opinion further toward France. No war.` },
             { p: `<b>The Balkan Wars, <span class="num">1912</span> to <span class="num">1913</span>.</b> The Balkan states took nearly all remaining Ottoman territory in Europe and then fought each other over the spoils. The great powers stayed out and worked to contain it. No general war, and a Serbia roughly doubled in size and confidence.` }
           ]
@@ -124,7 +124,7 @@ module.exports = {
           heading: 'What the control case tells you',
           blocks: [
             { p: `Two conclusions follow, and both are more useful than MAIN. First, the machinery of great-power diplomacy could still work: conferences, compensation, patrons restraining clients. Crises were being resolved, which means <span class="num">1914</span> requires an explanation beyond the existence of tension.` },
-            { p: `Second, each crisis changed the position for the next one. Russia had backed down in <span class="num">1908</span> and its leadership was determined not to be humiliated again. Austria-Hungary had watched Serbia grow and read a strengthening Serbia as a threat to an empire with a large South Slav population of its own. Germany had been checked twice over Morocco and concluded that its one reliable partner was Austria-Hungary, whom it therefore could not afford to see weakened.` },
+            { p: `Second, each crisis changed the position for the next one. Russia had backed down in <span class="num">1909</span> and its leadership was determined not to be humiliated again. Austria-Hungary had watched Serbia grow and read a strengthening Serbia as a threat to an empire with a large South Slav population of its own. Germany had been checked twice over Morocco and concluded that its one reliable partner was Austria-Hungary, whom it therefore could not afford to see weakened.` },
             { p: `So the crises did not release the pressure, they redistributed it, and they left three capitals each holding a conclusion that made the next crisis harder to settle. That is a mechanism, and it is the reason section 03 is about time.` },
             { note: {
               kind: 'howknow',
@@ -172,7 +172,7 @@ module.exports = {
           heading: 'Why mobilization was not a bluff',
           blocks: [
             { p: `In earlier centuries a ruler could raise an army slowly and negotiate while doing it. By <span class="num">1914</span> mobilization meant executing a pre-planned schedule that moved millions of men and their supplies to frontiers by rail, in a sequence worked out years in advance and not easily altered or reversed. To mobilize was to start a clock that every rival could see.` },
-            { p: `<span class="kt">Mobilization timetables</span> therefore created a premium on going first, because an army caught half-assembled by a fully assembled enemy is in serious trouble. That is the opposite of what a crisis needs, which is time. Generals on every side argued that each hour spent negotiating gave the enemy an advantage, so the pressure ran toward acting before the diplomacy was finished. How much that pressure forced anyone's hand is debated: Russia expected its armies could stand mobilized without attacking, and two days passed before Germany declared war.` },
+            { p: `<span class="kt">Mobilization timetables</span> therefore created a premium on going first, because an army caught half-assembled by a fully assembled enemy is in serious trouble. That is the opposite of what a crisis needs, which is time. Generals in the continental powers argued that each hour spent negotiating gave the enemy an advantage, so the pressure ran toward acting before the diplomacy was finished. How much that pressure forced anyone's hand is debated: Russia expected its armies could stand mobilized without attacking, and two days passed before Germany declared war.` },
             { p: `Germany's plan made this worse than it had to be. The <span class="kt">Schlieffen Plan</span>, in the form German planning had taken by <span class="num">1914</span>, assumed a two-front war and answered it by defeating France quickly before Russia could fully mobilize, with the attack routed through neutral Belgium to avoid the fortified Franco-German frontier. Follow what that means: German planning converted a Russian mobilization over Serbia into an immediate invasion of France and Belgium. By 1914 there was no version of the plan that fought Russia alone.` },
             { p: `So the answer to "how did a regional crisis become a global war" is not only the alliance list. It is that one power's only war plan required attacking two countries that had no part in the original quarrel, one of them neutral, and that attacking the neutral one brought in Britain and with Britain its empire. Say that and you have explained the escalation instead of naming it.` },
             { note: {
@@ -186,7 +186,7 @@ module.exports = {
       useThis: {
         tool: `Mobilization timetables as a first-mover premium. <em>The mechanism is that rail-based mobilization is a pre-planned sequence that takes weeks and cannot easily be halted or reversed, and an army caught half-assembled by a fully assembled one is at severe disadvantage, so each state's schedule pressures it to start before diplomacy concludes and the time in which crises are normally settled disappears.</em>`,
         limit: `Planning constrained the choices and did not make them. Men in Vienna, Berlin, St Petersburg, Paris and London decided, and the German blank cheque and the Austrian ultimatum were deliberate policy rather than accidents of a schedule.`,
-        comparison: `Against the <em>earlier crises</em> in section 02: Algeciras was settled over months by conference, and the Bosnian crisis ended when Russia backed down under German pressure. July gave the same diplomats five weeks, with the last week under a mobilization clock, and the machinery that had worked four times could not work in the time available.`
+        comparison: `Against the <em>earlier crises</em> in section 02: Algeciras was settled over months by conference, and the Bosnian crisis ended when Russia backed down under German pressure. July gave the same diplomats five weeks, with the last week under a mobilization clock, and the machinery that had worked four times did not work in the time available.`
       },
       terms: [
         ['Blank cheque', 'Germany\'s early July assurance of support to Austria-Hungary, leaving the decision about Serbia to Vienna, which attached a great power to a local quarrel.'],
@@ -253,7 +253,7 @@ module.exports = {
       {
         category: 'Method',
         title: 'The same tensions produced peace four times before they produced war',
-        body: `If the standing conditions caused the war they should have caused it earlier. The First Moroccan Crisis of 1905 to 1906 ended at the Algeciras conference; the Bosnian Crisis of 1908 ended with Russia backing down; Agadir in 1911 ended in negotiated compensation; the Balkan Wars of 1912 to 1913 were contained by the powers. Four crises, four settlements. So the explanation for 1914 has to be in the difference, not in the tension, and the crises also redistributed pressure: Russia was determined not to be humiliated twice, Vienna read a doubled Serbia as a threat to its own South Slav population, and Berlin concluded Austria-Hungary was its one reliable partner.`
+        body: `If the standing conditions caused the war they should have caused it earlier. The First Moroccan Crisis of 1905 to 1906 ended at the Algeciras conference; the Bosnian Crisis of 1908 to 1909 ended with Russia backing down; Agadir in 1911 ended in negotiated compensation; the Balkan Wars of 1912 to 1913 were contained by the powers. Four crises, four settlements. So the explanation for 1914 has to be in the difference, not in the tension, and the crises also redistributed pressure: Russia was determined not to be humiliated twice, Vienna read a doubled Serbia as a threat to its own South Slav population, and Berlin concluded Austria-Hungary was its one reliable partner.`
       },
       {
         category: 'Escalation',

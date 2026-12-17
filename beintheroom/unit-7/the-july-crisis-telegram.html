@@ -27,28 +27,28 @@
     ]
   },
   "premise": [
-    "Austria-Hungary has delivered an ultimatum to Serbia after Archduke Franz Ferdinand’s assassination. Russia considers support for Serbia; Germany supports Austria-Hungary; France is tied to Russia; Britain has commitments and interests but no automatic obligation to enter every continental war.",
-    "Military planners argue that delay is dangerous, and public credibility matters. Each government fears that delay will strengthen its rival, yet each decision narrows the next government’s room to compromise. Imperial rivalry, Balkan nationalism, and military planning make one assassination dangerous rather than sufficient by itself.",
-    "You are a multinational crisis group drafting the final telegrams before the armies march."
+    "Austria-Hungary has delivered an ultimatum to Serbia after Archduke Franz Ferdinand’s assassination. Russia considers support for Serbia; Germany supports Austria-Hungary; France is tied to Russia; Britain has friendships and interests, but no promise to join a war in Europe.",
+    "Military planners argue that delay is dangerous, and every government wants to look strong enough that others take its threats seriously. Each fears that waiting will help its rival, yet each decision leaves the next government less room to give ground. Competition for empire, quarrels over land, a web of promises and pride in the nation make one murder dangerous; the murder alone does not explain the war.",
+    "Your group speaks for several countries at once, drafting the last telegrams before the armies march."
   ],
-  "centralQuestion": "How should European governments respond to the July Crisis when alliance credibility and mobilization plans make restraint look dangerous but escalation could produce general war?",
+  "centralQuestion": "How should Europe’s governments answer the July Crisis, when backing down looks weak and gathering armies looks safe, but each step could start a war across Europe?",
   "roles": [
     {
       "id": "vienna",
       "name": "Austro-Hungarian Foreign Minister",
-      "position": "You seek a decisive response to Serbian nationalism and imperial weakness.",
+      "position": "You want to deal firmly with Serbian nationalism before it breaks up your empire.",
       "power": "You can set demands and military action, but you depend on German backing and on an army drawn from many peoples who speak many languages.",
-      "goals": "Punish the networks threatening the monarchy without inviting Russian war.",
-      "fears": "Another compromise will advertise imperial decline.",
+      "goals": "Punish the groups threatening the empire without starting a war with Russia.",
+      "fears": "Giving ground again will tell the world your empire is growing weak.",
       "lens": "A local quarrel can become a world war when empires fight to protect their pride.",
       "preference": "Make demands Serbia must meet, in ways you can check, with a short deadline.",
-      "blindSpot": "You may treat Serbia as fully responsible for actions the government did not directly command."
+      "blindSpot": "You may blame Serbia’s government for a murder it did not order."
     },
     {
       "id": "berlin",
       "name": "German Chancellor",
       "position": "You decide how firmly to support Austria-Hungary while facing Russia and France.",
-      "power": "Germany can deter rivals and mobilize quickly, but its war plan risks invading neutral Belgium.",
+      "power": "Germany’s army can gather quickly and may scare rivals off, but its war plan means marching through neutral Belgium.",
       "goals": "Keep the alliance and avoid being surrounded by enemies.",
       "fears": "A delayed decision may leave Germany fighting stronger enemies later.",
       "lens": "Steps one country takes to protect itself can look like a threat to its neighbors.",
@@ -59,23 +59,23 @@
       "id": "petersburg",
       "name": "Russian Foreign Minister",
       "position": "You weigh support for Serbia, Russia’s pride as protector of the Slavs, and fear of Austria-Hungary and Germany growing stronger.",
-      "power": "Russia can mobilize vast forces, but transport and command are slow and mobilization alarms Germany.",
-      "goals": "Prevent Austria-Hungary from dominating the Balkans.",
-      "fears": "Backing down damages influence; mobilizing may trigger Germany’s timetable.",
-      "lens": "Nationalism and alliance status convert a regional dispute into a great-power test.",
-      "preference": "Use partial mobilization and demand an international conference.",
-      "blindSpot": "You may assume rivals will distinguish partial preparation from an attack."
+      "power": "Russia can call up a huge army, but its trains and officers are slow, and calling up the army alarms Germany.",
+      "goals": "Stop Austria-Hungary from controlling the Balkans.",
+      "fears": "Backing down again costs Russia respect; calling up the army may set off Germany’s war plan.",
+      "lens": "Pride and promises turn a quarrel in the Balkans into a test for the great powers.",
+      "preference": "Call up only part of the army and demand a meeting of the great powers.",
+      "blindSpot": "You may assume rivals can tell a partial call-up from getting ready to attack."
     },
     {
       "id": "london",
       "name": "British Foreign Secretary",
       "position": "You can offer to help settle the quarrel and say what Britain would do if war came.",
-      "power": "British finance and naval power matter, but cabinet and public opinion are divided.",
-      "goals": "Deter aggression without giving any ally a blank check.",
-      "fears": "Ambiguity may encourage Germany while commitment may accelerate war.",
-      "lens": "Diplomatic signals shape calculations under uncertainty.",
-      "preference": "State clearly that Belgian neutrality and a general war will bring British action.",
-      "blindSpot": "You may overestimate the power of one warning to override existing war plans."
+      "power": "Britain’s money and navy matter, but the cabinet and the public are divided.",
+      "goals": "Scare off an attack without promising any ally support no matter what.",
+      "fears": "Saying nothing may encourage Germany; promising to fight may speed up the war.",
+      "lens": "What a government says, or does not say, changes what its rivals decide.",
+      "preference": "Say clearly that an attack on Belgium or a war across Europe will bring Britain in.",
+      "blindSpot": "You may think one warning can stop war plans that are already moving."
     }
   ],
   "evidence": [
@@ -83,68 +83,74 @@
       "id": "assassination",
       "label": "Sarajevo Assassination",
       "text": "A Bosnian Serb nationalist killed Franz Ferdinand and his wife on 28 June 1914.",
-      "why": "Identifies the spark without mistaking it for the full cause."
+      "why": "The spark, not the whole cause."
     },
     {
       "id": "ultimatum",
       "label": "Austrian Ultimatum",
-      "text": "Austria-Hungary demanded sweeping Serbian compliance under a short deadline.",
-      "why": "Shows a deliberate choice to risk escalation."
+      "text": "Austria-Hungary made demands Serbia could hardly accept, with 48 hours to answer.",
+      "why": "A choice to risk a wider war."
     },
     {
       "id": "blankcheck",
       "label": "German “Blank Check”",
       "text": "Germany assured Austria-Hungary of support before the ultimatum.",
-      "why": "Encouraged a harder Austrian policy."
+      "why": "It made Vienna bolder."
     },
     {
       "id": "alliances",
       "label": "Alliance Commitments",
-      "text": "The Triple Alliance and Triple Entente created expectations of support without making every decision automatic.",
-      "why": "Prevents alliances from being treated as mechanical causes."
+      "text": "The Triple Alliance and the Triple Entente led allies to expect support, but no decision was automatic: Italy stayed out.",
+      "why": "The web of promises, which leaders still had to choose to keep."
     },
     {
       "id": "mobilization",
-      "label": "Mobilization Timetables",
-      "text": "Military plans rewarded early action and made partial mobilization difficult to separate from war preparation.",
-      "why": "Explains the mechanism of escalation."
+      "label": "War Plans",
+      "text": "Generals argued that the side whose army gathered first would win, and a partial call-up was hard to tell apart from getting ready for war.",
+      "why": "How one step pushed the next."
     },
     {
-      "id": "balkans",
-      "label": "Balkan Nationalism",
-      "text": "Serbian ambitions and South Slav nationalism challenged Habsburg control in the Balkans, and the Bosnian crisis and the Balkan Wars had already set Austria-Hungary and Serbia against each other.",
-      "why": "Adds territorial and nationalist conflict."
+      "id": "land",
+      "label": "Quarrels over Land",
+      "text": "Austria-Hungary took Bosnia in 1908, and Serbia nearly doubled in size in the Balkan Wars of 1912 and 1913. Each quarrel over land set Austria-Hungary and Serbia further against each other.",
+      "why": "Quarrels over land."
+    },
+    {
+      "id": "nationalism",
+      "label": "Pride in the Nation",
+      "text": "Young Bosnia wanted the South Slavs free of Austria-Hungary; Austria-Hungary feared its many peoples would break away; every great power feared looking weak.",
+      "why": "Pride in the nation."
     },
     {
       "id": "imperial",
       "label": "Imperial Competition",
       "text": "Earlier crises over Morocco had deepened mistrust among the powers.",
-      "why": "Shows long-term context beyond July."
+      "why": "Competition for empire, the long-term tension."
     },
     {
       "id": "belgium",
       "label": "Belgian Neutrality",
-      "text": "Germany’s western war plan required movement through neutral Belgium, increasing the likelihood of British entry.",
-      "why": "Connects military planning to expansion of the war."
+      "text": "Germany’s war plan meant marching through neutral Belgium, which made it likely Britain would join the war.",
+      "why": "How a war plan spread the war."
     }
   ],
   "decisions": [
     {
       "id": "serbia",
       "title": "Answer the Serbian reply",
-      "prompt": "How should Austria-Hungary respond to Serbia’s partial acceptance?",
+      "prompt": "How should Austria-Hungary answer Serbia’s reply, which accepted some demands but not all?",
       "options": [
         {
           "id": "accept",
-          "title": "Accept with international verification",
+          "title": "Accept, with outside powers checking",
           "action": "Treat the reply as a starting point for talks, with outside powers helping.",
-          "benefits": "The monarchy gains concessions without immediate war.",
-          "worries": "Nationalists and military leaders call the result humiliating.",
+          "benefits": "The empire gets some of what it asked for without a war.",
+          "worries": "Nationalists and generals call it a humiliation.",
           "tradeoff": "Giving ground keeps the peace but costs pride."
         },
         {
           "id": "limited",
-          "title": "Occupy limited border objectives",
+          "title": "Seize a few places over the border",
           "action": "Use a brief military action while leaving room for negotiation.",
           "benefits": "Vienna shows it means business and keeps the fighting small at first.",
           "worries": "Russia may mobilize and “limited” war may not stay limited.",
@@ -153,47 +159,47 @@
         {
           "id": "war",
           "title": "Declare war on Serbia",
-          "action": "Reject the reply as inadequate and launch the prepared campaign.",
-          "benefits": "Austria-Hungary attempts a decisive solution.",
-          "worries": "Alliance and mobilization dynamics risk continental war.",
-          "tradeoff": "Prestige and security are pursued through maximal escalation."
+          "action": "Call the reply not good enough and start the planned attack.",
+          "benefits": "Austria-Hungary tries to settle the Serbian problem for good.",
+          "worries": "Russia may come in, and its allies after it.",
+          "tradeoff": "Pride and safety are chased by the riskiest step."
         }
       ]
     },
     {
       "id": "mobilize",
-      "title": "Set mobilization policy",
-      "prompt": "How should Russia and Germany treat military preparation?",
+      "title": "Decide whether to call up the army",
+      "prompt": "What should Russia and Germany do about getting their armies ready?",
       "options": [
         {
           "id": "freeze",
           "title": "Mutual 48-hour freeze",
-          "action": "Pause new mobilization while Britain hosts an emergency conference.",
-          "benefits": "Diplomats gain time and armies avoid irreversible steps.",
-          "worries": "Each state fears the other will gain a hidden advantage.",
-          "tradeoff": "Trust is required precisely when mistrust is highest."
+          "action": "Stop calling up soldiers while Britain hosts an emergency meeting.",
+          "benefits": "Diplomats gain time, and no army takes a step it cannot undo.",
+          "worries": "Each side fears the other will secretly get ahead.",
+          "tradeoff": "It needs trust just when trust is lowest."
         },
         {
           "id": "partial",
-          "title": "Use partial mobilization",
-          "action": "Prepare forces only against Austria-Hungary and keep Germany informed.",
+          "title": "Call up part of the army",
+          "action": "Get forces ready only against Austria-Hungary, and tell Germany.",
           "benefits": "Russia signals support while trying to limit the threat.",
-          "worries": "Rail and command plans may not support a clean partial option.",
+          "worries": "Russia’s railway plans may not allow a clean partial call-up.",
           "tradeoff": "A move meant as a warning can look like getting ready to attack."
         },
         {
           "id": "general",
-          "title": "Order general mobilization",
+          "title": "Call up the whole army",
           "action": "Prepare for the worst before rivals complete their plans.",
-          "benefits": "Military readiness and alliance credibility increase.",
-          "worries": "Rivals interpret the move as war and activate their own plans.",
-          "tradeoff": "Defensive preparation produces the feared offensive spiral."
+          "benefits": "The army is ready, and allies see you mean it.",
+          "worries": "Rivals read it as war and start their own plans.",
+          "tradeoff": "Getting ready to defend yourself sets off the very attack you feared."
         }
       ]
     },
     {
       "id": "britain",
-      "title": "Clarify Britain’s position",
+      "title": "Decide what Britain will say",
       "prompt": "What message should London send?",
       "options": [
         {
@@ -207,8 +213,8 @@
         {
           "id": "conditional",
           "title": "Issue a conditional warning",
-          "action": "State that violation of Belgian neutrality or attack on France risks British entry.",
-          "benefits": "The warning may deter the western war plan.",
+          "action": "Say that an attack on Belgium or on France may bring Britain into the war.",
+          "benefits": "The warning may stop Germany’s western war plan.",
           "worries": "It ties policy to events Britain may not control.",
           "tradeoff": "A clear warning can scare rivals off, but it leaves you fewer choices later."
         },
@@ -216,7 +222,7 @@
           "id": "entente",
           "title": "Promise France and Russia support",
           "action": "Make Germany believe Britain would really fight, before war begins.",
-          "benefits": "Germany may reconsider a two-front conflict.",
+          "benefits": "Germany may think twice about fighting on two fronts.",
           "worries": "The promise locks the two sides in place and gives allies less reason to compromise.",
           "tradeoff": "The same promise that might scare a rival off can also pull you into the war."
         }

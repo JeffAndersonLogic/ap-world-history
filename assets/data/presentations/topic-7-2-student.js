@@ -467,23 +467,23 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "name": "Young Bosnia",
             "label": "It meant",
-            "priority": "A nation of their own: Bosnia's **South Slavs** out of Austria-Hungary and united with the other South Slavs",
+            "priority": "A nation of their own: Bosnia's **South Slavs** free of Austria-Hungary",
             "responseLabel": "So",
-            "response": "Members of the Black Hand, a secret Serbian society, gave them **pistols and bombs**"
+            "response": "The **Black Hand**, a secret Serbian society, armed them"
           },
           {
             "name": "Austria-Hungary",
             "label": "It meant",
-            "priority": "A danger: an empire of Germans, Hungarians, Czechs, Poles, Croats, Serbs and more",
+            "priority": "A danger: an empire of Germans, Hungarians, Czechs, Serbs and more",
             "responseLabel": "So",
-            "response": "If the South Slavs broke away, **others might follow**"
+            "response": "If the South Slavs left, **others might follow**"
           },
           {
             "name": "The great powers",
             "label": "It meant",
-            "priority": "Pride: newspapers that sneered at rival nations",
+            "priority": "Pride: newspapers sneered at rivals",
             "responseLabel": "So",
-            "response": "Backing down looked like **weakness**, and could cost a great power its place"
+            "response": "Backing down looked like **weakness**"
           }
         ]
       }
@@ -498,7 +498,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "beats": [
           {
             "label": "Newspapers",
-            "text": "Papers in every capital **sneered** at rival nations."
+            "text": "Newspapers **sneered** at rival nations."
           },
           {
             "label": "Leaders",

@@ -265,7 +265,7 @@ module.exports = {
     "showFooterNote": false,
     "headerSubtitle": "Topic 7.2, Causes of World War I &nbsp;|&nbsp; AP World History: Modern",
     "titleHtml": "One Murder, a <em>World</em> War",
-    "deck": "On 28 June 1914 a nineteen-year-old student shot the heir to Austria-Hungary's throne and his wife in Sarajevo. Five weeks later every great power in Europe but Italy was at war, and by November the fighting had reached Africa, the Middle East and the Pacific. Why did one murder become a world war?",
+    "deck": "On 28 June 1914 a nineteen-year-old student shot the heir to Austria-Hungary's throne and his wife in Sarajevo. Just over five weeks later every great power in Europe but Italy was at war, and by November the fighting had reached Africa, the Middle East and the Pacific. Why did one murder become a world war?",
     "skillTags": [
       "Causation",
       "Developments and Processes"
@@ -301,7 +301,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "On the morning of 28 June 1914, Archduke <span class=\"kt\">Franz Ferdinand</span>, the man next in line to rule Austria-Hungary, rode through Sarajevo with his wife, Sophie. Sarajevo was the main city of Bosnia, which Austria-Hungary ruled. A nineteen-year-old student named <span class=\"kt\">Gavrilo Princip</span> stepped up to their car and shot them both. Five weeks later every <span class=\"kt\">great power</span> in Europe but Italy was at war. (The great powers were Europe's strongest states: Britain, France, Germany, Russia, Austria-Hungary and Italy.) By November the war had reached Africa, the Middle East and the Pacific."
+            "html": "On the morning of 28 June 1914, Archduke <span class=\"kt\">Franz Ferdinand</span>, the man next in line to rule Austria-Hungary, rode through Sarajevo with his wife, Sophie. Sarajevo was the main city of Bosnia, which Austria-Hungary ruled. A nineteen-year-old student named <span class=\"kt\">Gavrilo Princip</span> stepped up to their car and shot them both. Just over five weeks later every <span class=\"kt\">great power</span> in Europe but Italy was at war. (The great powers were Europe's strongest states: Britain, France, Germany, Russia, Austria-Hungary and Italy.) By November the war had reached Africa, the Middle East and the Pacific."
           },
           {
             "type": "p",
