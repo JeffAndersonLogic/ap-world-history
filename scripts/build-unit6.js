@@ -132,7 +132,7 @@ const MODULE07_EVIDENCE = {
     prompt: 'Make a claim comparing two processes by which state power shifted between 1750 and 1900. Use at least two cards from different roads. For each card, say who held power before and how it changed hands. Then explain one way the two processes were alike and one way they were different, and name one thing your cards cannot tell you.',
     cards: [
       picture('Kongokonferenz.jpg', 'The Berlin Conference, 1884',
-        'A wood engraving of the Berlin Conference after a drawing by the German artist Adalbert von Roessler, published in the magazine Über Land und Meer, 1884. The delegates\' names are printed under the picture.',
+        'A wood engraving of the Berlin Conference after a drawing by the German artist Adalbert von Roessler, published in the magazine Über Land und Meer in 1884 or 1885. The delegates\' names are printed under the picture.',
         'NOTICE what hangs on the wall and who sits at the table. INFER what this picture shows about who made decisions about Africa in 1884. What can a picture of the conference not tell you about how the claims became borders?'),
       { title: 'The rules for claiming the coast',
         label: 'Treaty · General Act of the Berlin Conference, 26 February 1885, Articles 34 and 35',
@@ -376,91 +376,118 @@ const MODULE07_EVIDENCE = {
         { alt: 'BeHistorical reference map of the world. Ten numbered arrows: 1, Irish to the United States; 2, Italians to Argentina; 3, Lebanese to the Americas (all blue: chose); 4, convicts from Britain to Australia (slate: sentenced); 5, Japanese to Hawaii; 6, Indians to Mauritius; 7, Indians to the Caribbean; 8, Chinese to Cuba; 9, Chinese to Peru (all bronze: a contract); 10, enslaved Africans to Brazil (plum). Dots mark New York, Buenos Aires, Hawaii, Peru, Mauritius, Macao, Calcutta and Sydney.' })
     ]
   },
+  // Rebuilt in the 2026-12-15 build from documents and objects in their own
+  // words (claim ledger): the old cards were author's summaries in the quoted-
+  // source plate ("Migration became explicitly regulated by national origin"),
+  // one was labeled a reconstruction, and the Harper's caption described an
+  // article no one had checked.
   '6.7': {
-    prompt: 'Build a claim about the effects of migration on receiving and sending societies. Use at least two cards, and make sure your claim accounts for a place migrants left as well as one they arrived in.',
+    prompt: 'Make a claim about how migration affected society between 1750 and 1900, at one or both ends of the journey. Use at least two cards. For each card, say what it shows about an enclave, about prejudice, or about a law. Then explain one thing a card cannot tell you about the people in it.',
     cards: [
-      picture('A_Holiday_in_Chinatown,_San_Francisco_(P._Frenzeny,_Harper\'s,_1880-03-20).jpg', 'Chinatown, San Francisco, 1880',
-        'An illustration published in Harper\'s Weekly, March 1880, two years before Chinese immigration was restricted by federal law. The accompanying article argued the community would not assimilate.',
-        'NOTICE what the street shows about how the community organized itself, and who this was drawn for. INFER what institutions a migrant population builds when the surrounding society excludes it. What does an illustration made for a national magazine reveal about its own audience, not just its subject?'),
-      localMap('topic-6-7.svg', 'Diasporas and receiving societies',
-        'BeHistorical reference map. Secondary geographic reconstruction of major diaspora communities and their origins.',
-        'NOTICE the pairing of origin and destination. INFER what a sending region loses and gains at the same time. What does the map show nothing at all about?'),
-      { title: 'The Chinese Exclusion Act',
-        label: 'Legal record · United States, 1882',
+      { title: 'The Chinese Exclusion Act, first page',
+        label: 'Law · Act of Congress, approved 6 May 1882 · National Archives',
+        url: COMMONS('Chineseexclusionact.JPG'),
+        sourceUrl: COMMONS_PAGE('Chineseexclusionact.JPG'),
+        alt: 'A handwritten page under a printed heading, "Congress of the United States, At the First Session". The title reads "An Act To execute certain treaty stipulations relating to Chinese." The text begins "Whereas, In the opinion of the Government of the United States the coming of Chinese laborers to this country endangers the good order of certain localities within the territory thereof" and goes on to sections 1, 2 and the start of 3.',
+        caption: 'The first page of the act as Congress passed it, kept by the National Archives. Its first section stops Chinese laborers from coming for ten years. Section 2 fines a ship\'s captain who brings one. Section 3 lets laborers who were already in the country stay.',
+        prompt: 'Read the first lines after "Whereas". What reason does the law give for stopping Chinese laborers? What does it say is in danger? What does the law not say about who the laborers were or why they came?' },
+      { title: 'A sop to Cerberus, Puck, 1882',
+        label: 'Cartoon · by Bernhard Gillam, cover of Puck, New York, 17 May 1882',
+        url: COMMONS('A_sop_to_Cerberus_-_Gillam_-_Chester_A._Arthur.jpg'),
+        sourceUrl: COMMONS_PAGE('A_sop_to_Cerberus_-_Gillam_-_Chester_A._Arthur.jpg'),
+        alt: 'A color magazine cover. President Chester Arthur, dressed in a Greek robe, holds out a flat cake labeled "Bill excluding Chinese for 10 years" to a three-headed dog labeled "Western Vote". The heads wear collars labeled "Irish", "Demagogue" and "Hoodlum". A basket behind him is labeled "Sops for everybody", and the Capitol glows in the distance under the date 1884.',
+        caption: 'Puck was a humor magazine in New York. Eleven days after President Arthur signed the Exclusion Act, its cover showed him feeding the act to Cerberus, the three-headed dog of Greek myth, as a "sop" (a bribe to keep it quiet) to win western votes in the election of 1884.',
+        prompt: 'What is the cartoonist saying about why the law passed? Look at the three heads: which group of immigrants does the cartoonist also mock? What does that tell you about prejudice in 1882, and about the magazine itself?' },
+      { title: 'Hosay in Trinidad, late 1800s',
+        label: 'Photograph · Trinidad, late 1800s; photographer and holder unknown',
+        url: COMMONS('Muharram_in_Trinidad_and_Tobago_photographed_in_1885.jpg'),
+        sourceUrl: COMMONS_PAGE('Muharram_in_Trinidad_and_Tobago_photographed_in_1885.jpg'),
+        alt: 'An old black-and-white photograph. Three tall, many-storied tower models, richly decorated, stand on wheeled carts in front of a field of sugar cane, with low wooded hills behind. A large crowd of men, many in turbans and some in brimmed hats, stands around them.',
+        caption: 'The Muharram procession, which Indians in Trinidad called Hosay. The tall towers are models of the tomb of Husayn, the grandson of the Prophet Muhammad. A copy shared online dates it to March 1885, but it names no photographer or archive, and the procession is held in the month of Muharram, which fell in October that year, so its date is uncertain.',
+        prompt: 'What does this photograph show Indian workers carried with them to Trinidad? Look at the crowd: who has come to watch? The photograph cannot tell you what the people in it believed or felt: what other evidence would you need?' },
+      { title: 'A Holiday in Chinatown, 1880',
+        label: 'Wood engraving · by Paul Frenzeny, Harper\'s Weekly, New York, 20 March 1880',
+        url: COMMONS('A_Holiday_in_Chinatown,_San_Francisco_(P._Frenzeny,_Harper\'s,_1880-03-20).jpg'),
+        sourceUrl: COMMONS_PAGE('A_Holiday_in_Chinatown,_San_Francisco_(P._Frenzeny,_Harper\'s,_1880-03-20).jpg'),
+        alt: 'A black-and-white engraving of a narrow street between wooden buildings with balconies. Chinese men on the balconies and on a rooftop platform hold long strings of firecrackers out over the street on poles, and the firecrackers burst in the air. Round lanterns hang from the balconies, women look out from one, and Chinese men and white visitors in hats crowd the street below.',
+        caption: 'An engraving printed in Harper\'s Weekly, a national magazine published in New York, two years before the Exclusion Act. The artist shows a holiday in San Francisco\'s Chinatown.',
+        prompt: 'What does the engraving show about the culture Chinese migrants carried to San Francisco? Find the white visitors in the crowd: who was this picture made for? How might a picture made for readers in New York differ from one made by someone who lived on this street?' },
+      { title: 'A House committee on the Chinese, 1892',
+        label: 'Government report · U.S. House, Select Committee on Immigration, 1892',
         sourceText: [
-          'Federal law suspended the immigration of Chinese laborers.',
-          'Migration became explicitly regulated by national origin.'
+          '“They, as a rule, have no families here; all are men, save a few women, usually prostitutes.”',
+          '“They never assimilate with our people ...”'
         ],
-        caption: 'The first American law to bar a group by nationality, passed while the community in the photograph was already established.',
-        prompt: 'What does a law like this tell you about the receiving society rather than about the migrants? Read it beside the photograph: which comes first, the community or the exclusion?' },
-      { title: 'The White Australia policy',
-        label: 'Legal record · Immigration Restriction Act, 1901',
-        sourceText: [
-          'A dictation test provided the mechanism for racial exclusion.',
-          'The policy followed decades of anti-Chinese restriction.'
-        ],
-        caption: 'Exclusion written so that the racial purpose is not stated in the text: the test could be given in any European language.',
-        prompt: 'Why would a government write a law this way? What does the gap between the mechanism and the purpose tell you about how such policies were justified?' },
-      { title: 'Remittances and absent workers',
-        label: 'Household and economic reconstruction · sending regions',
-        sourceText: [
-          'Migrants sent earnings home across long distances.',
-          'Male-selective migration could alter household labor',
-          'and gender roles in the villages they left.'
-        ],
-        caption: 'The only card here about the places migrants came from, and labeled a reconstruction rather than a record.',
-        prompt: 'Build the sending-society half of your claim from this card. What kind of source would give you direct evidence for it, and why is that evidence scarce?' }
+        alt: 'Text plate. U.S. House, Select Committee on Immigration, 1892, on the Chinese: “They, as a rule, have no families here; all are men, save a few women, usually prostitutes.” And: “They never assimilate with our people.”',
+        caption: 'From a report of a committee of the House of Representatives in 1892, the year Congress renewed the Exclusion Act. "Assimilate" means become part of a society, and "save" here means except.',
+        prompt: 'What reasons does the committee give for keeping the Chinese out? The Page Act (1875) and the Exclusion Act (1882) had kept most Chinese women from coming. How does that change the way you read the first sentence?' },
+      Object.assign(localMap('topic-6-7.svg', 'Enclaves and walls of law, 1845 to 1901',
+        'BeHistorical reference map. Seven numbered blue arrows join a home society to an enclave; grey areas passed laws against Asian migrants, labeled with their years. Arrows are not routes, and places are approximate.',
+        'Pick one arrow: what did the migrants build at its end, and who did they leave behind at its start? Then read the grey areas: which wall of law came first, and which came last?'),
+        { alt: 'BeHistorical reference map of the world. Seven numbered blue arrows: 1, Chinese to San Francisco; 2, Chinese to Singapore; 3, Indians to Trinidad, from 1845; 4, Indians to Natal, from 1860; 5, Irish to Boston and New York; 6, Italians to New York; 7, Italians to Buenos Aires. Dots mark Taishan and Sicily, labeled "wives stayed". Grey areas: the United States, 1875 and 1882; Canada, 1885; Natal, 1897; Australia (the colony of Victoria, 1855; the new nation, 1901).' })
     ]
   },
+
+  // Rebuilt in the 2026-12-15 build from the 6.8 story: the old pool ranked
+  // the causes of imperialism (6.2's job) and two of its plates were the
+  // author's summaries. 6.8 weighs effects, so every card below is a verified
+  // object from Topics 6.2 to 6.6, its label, alt and caption copied from that
+  // topic's pool, with a new prompt that asks which effect it shows and which
+  // yardstick it measures (docs/TOPIC-6-8-CLAIM-LEDGER.md).
   '6.8': {
-    prompt: 'Rank the causes of imperial expansion after 1750 and defend the ranking. Use at least two cards, state your criterion for importance before you rank, and name the evidence that most weakens your answer.',
+    prompt: 'Make a claim about which effect of imperialism mattered most between 1750 and 1900. Use at least two cards that show different effects. For each card, name the effect it shows, one precise detail, and the yardstick it helps you measure (how many people, how long, how deep). Then name one thing your cards cannot tell you.',
     cards: [
-      picture('Punch_Rhodes_Colossus.png', 'The Rhodes Colossus',
-        'Punch cartoon, 1892. Ambition and competition between powers, drawn for a domestic audience.',
-        'NOTICE the pose and the scale. INFER which cause of expansion this image is arguing for. Is a cartoon evidence of a cause, or of how a cause was talked about?'),
-      picture('Rubber_tapping.jpg', 'Rubber tapping',
-        'Photograph of latex extraction, the point where industrial demand met colonial labor.',
-        'NOTICE the labor the process requires. INFER which cause of expansion this image supports. What does it evidence better than the cartoon does, and worse?'),
-      { title: 'Yaa Asantewaa and the Golden Stool',
-        label: 'Colonial record \u00b7 War of the Golden Stool, 1900 to 1901',
+      picture('Kongokonferenz.jpg', 'The Berlin Conference, 1884',
+        'A wood engraving of the Berlin Conference after a drawing by the German artist Adalbert von Roessler, published in the magazine Über Land und Meer in 1884 or 1885. The delegates\' names are printed under the picture.',
+        'Which effect of imperialism does this picture show being decided? Look at who sits at the table and what hangs on the wall: who is missing? Which yardstick does this card help you measure, how many, how long or how deep, and what can a picture of a meeting not tell you?'),
+      { title: 'A new ruler for India',
+        label: 'Proclamation · Queen Victoria, read across India, 1 November 1858',
         sourceText: [
-          'Yaa Asantewaa led Asante forces against British demands to surrender the Golden Stool.',
-          'She was captured and exiled to the Seychelles in 1901, where she died in 1921.'
+          '“We have resolved ... to take upon Ourselves the Government of the territories in India, heretofore administered ... by the Honourable East India Company ...”',
+          'To the Native Princes: “... all treaties and engagements made with them by or under the authority of the ... Company are by Us accepted, and will be scrupulously maintained ...”'
         ],
-        caption: 'This card is a response rather than a cause, and no verified photograph of her could be sourced from Commons.',
-        prompt: 'NOTICE that this is a card about response rather than cause. INFER what a ranking of causes leaves out if it never accounts for resistance. Where does this belong in a causal argument?' },
-      { title: 'Industrial demand for raw materials',
-        label: 'Economic causal evidence · nineteenth century',
+        alt: 'Text plate. Queen Victoria\'s proclamation, 1 November 1858: “We have resolved ... to take upon Ourselves the Government of the territories in India, heretofore administered ... by the Honourable East India Company.” And, to the Native Princes of India: “all treaties and engagements made with them by or under the authority of the ... Company are by Us accepted, and will be scrupulously maintained.”',
+        caption: 'Issued in the Queen\'s name after Parliament ended the East India Company\'s rule in India in 1858.',
+        prompt: 'Which effect does this document show: new rulers, the world economy, pushback, or people on the move? It came in 1858, while the rising that began in 1857 was still being put down: how could a rising that failed still cause this? Measure it with one yardstick: how many people did the change reach, how long did it last, or how deep did it go?' },
+      { title: 'Congo rubber in the 1911 Britannica',
+        label: 'Encyclopedia · “Congo Free State,” Encyclopaedia Britannica, 11th edition (1910 to 1911)',
         sourceText: [
-          'Factories demanded cotton, rubber, metals, oils and other inputs.',
-          'Overseas markets also attracted exporters and investors.'
+          '“The principal industry is the collection of caoutchouc ... from the rubber vines, which exist in seemingly inexhaustible quantities. The value of the rubber exported, which in 1886 was only £6000, had risen in 1900 to £1,158,000.”',
+          '“... in 1891 ... a secret decree was issued (Sept. 21) reserving to the state the monopoly of ivory and rubber in the ‘vacant lands’ ...”'
         ],
-        caption: 'The economic case, stated as demand rather than as greed, so that it can be tested against the other cards.',
-        prompt: 'Does demand explain where empires expanded, when they expanded, or both? Name a case from this unit that demand alone does not explain.' },
-      { title: 'Technology lowers the cost of conquest',
-        label: 'Technological causal evidence · late nineteenth century',
+        alt: 'Text plate. “Congo Free State,” Encyclopaedia Britannica, 11th edition, 1910 to 1911: “The principal industry is the collection of caoutchouc ... from the rubber vines, which exist in seemingly inexhaustible quantities. The value of the rubber exported, which in 1886 was only £6000, had risen in 1900 to £1,158,000.” And: “in 1891 ... a secret decree was issued (Sept. 21) reserving to the state the monopoly of ivory and rubber in the ‘vacant lands’ ...”',
+        caption: 'Caoutchouc (say “COW-chook”) is raw rubber. The Congo Free State was ruled by King Leopold II of Belgium as his own state until 1908. A monopoly means only the state could take and sell the rubber.',
+        prompt: 'By about how many times did the value of Congo rubber exports grow between 1886 and 1900? Which two effects of imperialism does this card show at once? The encyclopedia gives a value in pounds: what does that number measure, and what does it leave out about the people who gathered the rubber?' },
+      { title: 'Dock 1 of the Madero port, Buenos Aires',
+        label: 'Photograph · about 1900, photographer unknown',
+        url: COMMONS('Puerto_madero_silos_1900.jpg'),
+        sourceUrl: COMMONS_PAGE('Puerto_madero_silos_1900.jpg'),
+        alt: 'An old photograph of a dock. A long row of brick warehouses runs along the quay, with hydraulic cranes in front of them and horse-drawn carts below; a painted sign on one building reads DIQUE-1 SECCION-4.',
+        caption: 'Brick warehouses and hydraulic cranes along Dock 1 of the docks built from 1887 to 1897 (the sign reads "DIQUE-1 SECCION-4", Dock 1, Section 4). The file is named "silos", but it shows warehouses.',
+        prompt: 'Argentina had been independent since 1816. Which effect of imperialism does this dock show reaching it anyway? Look at the cranes, the warehouses and the carts: what were they built to move? Which yardstick does this card help you measure, and what can a photograph not tell you about who earned the most from the dock?' },
+      { title: 'The first Indian National Congress',
+        label: 'Resolutions · Indian National Congress, Bombay, December 1885 (printed 1909)',
         sourceText: [
-          'Steam transport, quinine, telegraphy and modern firearms',
-          'widened military and logistical advantages.',
-          'States could project force further and hold it longer.'
+          'Res. I: an inquiry into the Indian Administration by a Royal Commission, “the people of India being adequately represented thereon ...”',
+          'Res. III: “the reform and expansion of the Supreme and existing Local Legislative Councils, by the admission of a considerable proportion of elected members ...”'
         ],
-        caption: 'The enabling condition rather than the motive: what made expansion cheap enough to attempt.',
-        prompt: 'An enabling condition is not a motive. Explain the difference using this card and the demand card, then say which belongs higher in your ranking and why.' }
+        alt: 'Text plate. Resolutions of the first Indian National Congress, Bombay, December 1885. Resolution I asks for an inquiry into the Indian Administration by a Royal Commission, “the people of India being adequately represented thereon.” Resolution III asks for “the reform and expansion of the Supreme and existing Local Legislative Councils, by the admission of a considerable proportion of elected members.”',
+        caption: 'Seventy-two delegates from across British India met in Bombay. The resolutions were addressed to the British government.',
+        prompt: 'Which effect does this document show? What do the delegates ask for, and what do they not ask for? Measure this effect by how long: the Congress first met in 1885, and in the next century it led India\'s movement for independence. Does that make this card stronger evidence than its polite wording suggests?' },
+      { title: 'Indian workers in Trinidad',
+        label: 'Photograph · by Félix Morin, Trinidad, late 1800s',
+        url: COMMONS('Felix_Morin_-_Coolies,Trinidad_3099109878.jpg'),
+        sourceUrl: COMMONS_PAGE('Felix_Morin_-_Coolies,Trinidad_3099109878.jpg'),
+        alt: 'An old black-and-white photograph of about forty men, women and children, some standing and some sitting on the ground, in front of a rock face and trees. Many of the men wear turbans; many of the women wear long cloths over their heads.',
+        caption: 'Photograph by Félix Morin, a photographer working in Trinidad in the late 1800s. He titled it with "coolies", the word Europeans then used for Asian contract workers; it is an insult today.',
+        prompt: 'Which effect of imperialism does this photograph show? Who is in it: men only, or families? Which yardstick does one photograph of one group help you measure, and which yardstick can it not measure at all?' }
     ]
   }
 };
 
 const DEEP_READINGS = {
-  // 6.2's to 6.6's deep-reading cards are in their hand-owned lesson data
-  // (since the builds of 2026-12-08, 2026-12-12, 2026-12-13 and 2026-12-14).
-  '6.7': {
-    title: 'Two Societies, Both Changed',
-    desc: 'A textbook-depth companion on what a male-selective migration did to the villages it emptied, why an ethnic enclave is a set of institutions rather than a neighborhood and why exclusion builds one as surely as preference does, how the dictation test let three countries exclude by race with no racial word in the statute, and how labor recruitment composed plural societies whose administrative categories became their political ones. Optional, and useful when a checkpoint asks how migration affected society at both ends.'
-  },
-  '6.8': {
-    title: 'Which One Mattered Most',
-    desc: 'A textbook-depth companion on how to weigh one effect of imperialism against another: the four effects stated as mechanisms so they can be compared, four tests of significance that rank them in different orders, the causes sorted into necessary, permissive and accelerating, the argument historians actually have about Hobson and Lenin and the investment data that complicates it, and a full thesis written out with its evidence structure. Optional, and the one to read before an argument essay.'
-  }
+  // 6.2's to 6.8's deep-reading cards are in their hand-owned lesson data
+  // (since the builds of 2026-12-08 to 2026-12-15).
 };
 
 const topics = [
@@ -632,33 +659,68 @@ const topics = [
   },
   {
     id: '6.7', slug: 'effects-of-migration', title: 'Effects of Migration', theme: 'Social Interactions and Organization',
+    // The CED's own words (scripts/lib/ced-source/unit-6.js, p. 123), restored in
+    // the 2026-12-15 build: the old strings paraphrased all three Key Concepts
+    // ("Because many migrants were male ..."), which the CED rule forbids.
     lo: 'Explain how and why new patterns of migration affected society from 1750 to 1900.',
     kc: [
-      ['KC-5.4.III.A', 'Because many migrants were male, women often took on new roles in home societies.'],
-      ['KC-5.4.III.B', 'Migrants created ethnic enclaves and transplanted culture into new environments.'],
-      ['KC-5.4.III.C', 'Migrants faced prejudice and states adopted restrictive policies.']
+      ['KC-5.4.III.A', 'Migrants tended to be male, leaving women to take on new roles in the home society that had been formerly occupied by men.'],
+      ['KC-5.4.III.B', 'Migrants often created ethnic enclaves in different parts of the world that helped transplant their culture into new environments.'],
+      ['KC-5.4.III.C', 'Receiving societies did not always embrace immigrants, as seen in the various degrees of ethnic and racial prejudice and the ways states attempted to regulate the increased flow of people across their borders.']
     ],
-    cases: ['Chinese communities across the Pacific and Americas', 'Indian communities in Africa, the Caribbean, and Southeast Asia', 'Irish and Italian migration', 'The Chinese Exclusion Act and White Australia policy'],
-    first10: ['Migrants did more than move labor. They built temples, churches, newspapers, mutual-aid societies, restaurants, schools, and remittance networks that connected home and destination communities.', 'Ethnic enclaves offered language, credit, housing, jobs, and protection. The same visibility could make migrants targets of racial theories, labor resentment, political violence, and exclusion laws.', 'Migration also changed households left behind. When streams were mostly male, women often managed farms, businesses, and family finances. Effects appeared on both ends of the route.'],
+    cases: ['Chinese in Southeast Asia, the Caribbean, South America, and North America', 'Indians in East and Southern Africa, the Caribbean, and Southeast Asia', 'Irish in North America', 'Italians in North and South America', 'Chinese Exclusion Act', 'White Australia policy'],
+    // Since the 2026-12-15 build the 6.7 lesson data is hand-owned, as 6.1's to
+    // 6.6's are (assets/data/lesson-6-7-effects-of-migration.js): this script no
+    // longer writes it, and still writes 6.7's renderer config, reading, shell
+    // and room.
+    handOwned: true,
+    presentation: {
+      title: 'Class Slides: Both Ends of the Journey',
+      desc: 'How migration between 1750 and 1900 changed both ends of the journey: mostly male migration and the women who took over at home in Sicily and Taishan, the enclaves migrants built from San Francisco to Singapore and Trinidad, and the prejudice and laws many receiving societies met them with, from burned churches to the Chinese Exclusion Act and the dictation test. Women took over at home. Migrants built home away from home. Many hosts built walls.',
+      url: 'presentation-topic-6-7-student.html'
+    },
+    // Rebuilt in the 2026-12-15 build from documented facts only (claim
+    // ledger): the old room asked for a policy recommendation in 1882 from
+    // invented roles and offered choices no one at the time proposed ("neutral
+    // labor standards"). It is now set where the act's effects landed, on one
+    // laborer with a family at both ends. The file name is kept so no link
+    // breaks.
     scenario: {
-      file: 'the-exclusion-hearing.html', title: 'The Exclusion Hearing', date: 'San Francisco, 1882',
-      dilemma: 'Congress is considering a federal ban on Chinese labor migration. Prepare a recommendation amid labor conflict, racial violence, treaty obligations, and established communities.',
-      roles: ['Chinese American merchant and family sponsor', 'White labor union delegate', 'Federal treaty and commerce adviser', 'Mission teacher serving an immigrant neighborhood'],
-      choices: ['Reject exclusion and enforce equal protection under existing law', 'Adopt a temporary labor restriction while protecting residents and families', 'Use neutral labor standards that apply regardless of nationality', 'Support exclusion as a response to political and wage pressure'],
-      evidence: ['Chinese migrants built durable communities and regional commercial networks.', 'Political organizers often blamed migrants for wage pressure during economic downturns.', 'The Chinese Exclusion Act of 1882 made nationality and race central to federal immigration restriction.', 'Exclusion separated families and reinforced violence even while Chinese labor remained economically important.']
+      file: 'the-exclusion-hearing.html', title: 'The Return Certificate', date: 'A district association hall, San Francisco, 1882',
+      dilemma: 'In May 1882 Congress passed the Chinese Exclusion Act. A laborer from Taishan has worked in California for eight years and sends money home to his wife and son. He has come to his district association for advice: should he stay, or go home? You are in the room when the association talks it over.',
+      roles: ['The laborer, who sends money home to his wife and son in Taishan', 'An elder of the district association, which houses newcomers, lends money and helps with legal trouble', 'A merchant from the same district, whom the act does not stop from traveling', 'A letter-writer, who writes the letters home for men who cannot write'],
+      choices: ['Stay in California and keep sending money home', 'Go home to Taishan for a visit, with a certificate to return', 'Go home to Taishan for good'],
+      evidence: ['The act stops new Chinese laborers from coming to the United States for ten years, starting ninety days after it passed.', 'Laborers who were already in the United States may stay. A laborer who leaves can get a certificate from the customs collector that lets him come back.', 'The act says no court may make a Chinese immigrant a citizen.', 'Chinese merchants, teachers, students and travelers may still come and go.', 'Since the Page Act of 1875, very few Chinese women have been able to come. Very few wives have joined their husbands in California.', 'District associations house newcomers, lend money and help with legal trouble. Joined together as the Chinese Six Companies, they speak for the community to the city.', 'In 1877 the Workingmen\'s Party in San Francisco, led by Denis Kearney, made "The Chinese must go!" its slogan.', 'In Taishan, many families live on money sent from California. Wives whose husbands are abroad run the household, often for years.'],
+      reflection: 'Step out of your role. Explain how one law passed in Washington changed life at both ends of the journey: for the laborer in San Francisco, and for his wife in Taishan.'
     }
   },
   {
     id: '6.8', slug: 'causation-in-the-imperial-age', title: 'Causation in the Imperial Age', theme: 'Unit 6 Synthesis',
+    // The CED's own words (scripts/lib/ced-source/unit-6.js, p. 124, "Review:
+    // Unit 6 Key Concepts"), restored in the 2026-12-15 build: the old strings
+    // paraphrased all four ("Industrial capitalism expanded manufacturing,
+    // commodity demand, and uneven gains ..."), which the CED rule forbids.
     lo: 'Explain the relative significance of the effects of imperialism from 1750 to 1900.',
     kc: [
-      ['KC-5.1', 'Industrial capitalism expanded manufacturing, commodity demand, and uneven gains in standards of living.'],
-      ['KC-5.2', 'Industrial states expanded empires and created new transoceanic relationships.'],
-      ['KC-5.3', 'Revolution and rebellion contributed to new states and challenges to authority.'],
-      ['KC-5.4', 'Empires and global capitalism changed the patterns and scale of migration.']
+      ['KC-5.1', 'The development of industrial capitalism led to increased standards of living for some, and to continued improvement in manufacturing methods that increased the availability, affordability, and variety of consumer goods.'],
+      ['KC-5.2', 'As states industrialized, they also expanded existing overseas empires and established new colonies and transoceanic relationships.'],
+      ['KC-5.3', 'The 18th century marked the beginning of an intense period of revolution and rebellion against existing governments, leading to the establishment of new nation-states around the world.'],
+      ['KC-5.4', 'As a result of the emergence of transoceanic empires and a global capitalist economy, migration patterns changed dramatically, and the numbers of migrants increased significantly.']
     ],
-    cases: ['Economic extraction and infrastructure', 'State expansion and resistance', 'Migration and diaspora', 'Cultural justification and racial hierarchy'],
-    first10: ['A strong causation argument does not list everything imperialism changed. It selects effects, defines criteria for significance, and weighs those effects across regions and time.', 'Economic integration built railways and ports while reorganizing production around exports. Political expansion weakened or replaced some sovereignties while provoking resistance and new identities. Migration formed diasporas while prompting racialized restrictions.', 'Relative significance depends on reasoning. An effect may be broad, durable, transformative, or foundational to other effects. Your job is to make that standard explicit and test evidence against it.'],
+    // The CED gives 6.8 no illustrative examples; these name the four effects
+    // the story weighs, for the generator's skills-map plumbing only.
+    cases: ['New rulers', 'A world economy built around the factories', 'Pushback and new states', 'People on the move'],
+    // Since the 2026-12-15 build the 6.8 lesson data is hand-owned, as 6.1's to
+    // 6.7's are (assets/data/lesson-6-8-causation-in-the-imperial-age.js): this
+    // script no longer writes it, and still writes 6.8's renderer config,
+    // reading and shell. The reading is the authored entry in f10-content.js.
+    handOwned: true,
+    presentation: {
+      title: 'Class Slides: Which Change Mattered Most?',
+      desc: 'The capstone of Unit 6: four effects of imperialism (new rulers, a world economy built around the factories, pushback, and people on the move) weighed with three yardsticks, how many people each reached, how long it lasted and how deep it went, then one claim tested in the open: corroborate, qualify, modify. Weigh it, don\'t list it.',
+      url: 'presentation-topic-6-8-student.html'
+    },
+    // A unit's summary topic never gets a scenario (Jeff, 2026-11-11).
     scenario: null
   }
 ];
@@ -739,18 +801,7 @@ const moduleArt = (id, slot) => `../assets/images/module-art/unit-6/topic-${id.r
 const TOPIC_ART = '';
 
 const MEDIA = {
-  // 6.2 to 6.6 have no entry: their lesson data is hand-owned and names its own pictures.
-  '6.7': {
-    map: instructionalMap('6.7'),
-    photo: 'A_Holiday_in_Chinatown,_San_Francisco_(P._Frenzeny,_Harper\'s,_1880-03-20).jpg', onCard: 1, onEvidence: 1,
-    photoTitle: 'Chinatown, San Francisco, Harper\'s Weekly, 1880',
-    photoCaption: 'An illustration from Harper\'s Weekly, March 1880. Migration produced lasting diaspora communities, and a backlash: the United States barred Chinese labor migration in 1882.'
-  },
-  '6.8': {
-    map: commons('World_1898_empires_colonies_territory.png'),
-    mapSource: commonsSource('World_1898_empires_colonies_territory.png'),
-    photo: null, onCard: 0, onEvidence: 0
-  }
+  // 6.2 to 6.8 have no entry: their lesson data is hand-owned and names its own pictures.
 };
 
 function mediaFor(topic) {

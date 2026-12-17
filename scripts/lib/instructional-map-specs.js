@@ -724,23 +724,97 @@ module.exports = [
     ],
     note: 'Blue: chose. Bronze: a contract. Plum: enslaved. Slate: sentenced. Arrows join two places; they are not routes. Arrows 5 and 9 cross the Pacific: the map\u2019s right edge and left edge are the same ocean.'
   },
+  // Rebuilt 2026-12-15 from the 6.7 story (docs/TOPIC-6-7-STORY-DRAFT.md):
+  // blue arrows from a home society to the enclave the story tells, grey areas
+  // for the walls of law with their years, and the two home villages the story
+  // follows, so both ends of the journey are on the map. The old map ran to
+  // 1914 and drew diaspora zones the story does not teach (East Africa).
   {
     id: 'topic-6-7',
     code: 'Topic 6.7',
-    title: 'Effects of Migration, c. 1850-1914',
-    subtitle: 'Topic 6.7 · Diasporas and backlash',
+    title: 'Enclaves and Walls of Law, 1845 to 1901',
+    subtitle: 'Topic 6.7 \u00b7 Effects of Migration',
     highlights: [
-      { zone: 'unitedStates', label: 'CHINATOWNS', tone: 'gold', legend: 'Chinese communities and exclusion laws, 1882' },
-      { zone: 'caribbean', label: 'INDIAN DIASPORA', tone: 'bronze', legend: 'Indo-Caribbean communities' },
-      { zone: 'eastAfrica', label: 'INDIAN DIASPORA', tone: 'bronze', legend: 'South Asians in East Africa' },
-      { zone: 'seAsia', label: 'CHINESE DIASPORA', tone: 'plum', legend: 'Chinese merchant communities in Southeast Asia' },
-      { zone: 'southernCone', label: 'EUROPEAN DIASPORA', tone: 'sand', legend: 'Italian and Spanish migrants in Argentina' },
-      { zone: 'australia', label: 'EXCLUSION', tone: 'slate', legend: 'White Australia policy, 1901' }
+      { zone: 'unitedStates', label: 'United States 1875, 1882', tone: 'slate', legend: 'United States: Page Act 1875, Chinese Exclusion Act 1882' },
+      { zone: 'canada', label: 'Canada 1885', labelSide: 'above', tone: 'slate', legend: 'Canada: a $50 head tax on Chinese immigrants, 1885' },
+      { zone: 'southernAfrica', label: 'Natal 1897', tone: 'slate', legend: 'Natal: a European-language test, 1897' },
+      { zone: 'australia', label: 'Australia 1855, 1901', tone: 'slate', legend: 'Victoria: a tax on Chinese, 1855. Australia: dictation test, 1901' }
+    ],
+    points: [
+      { at: [112.8, 22.25], label: 'Taishan', note: 'wives stayed', side: 'right' },
+      { at: [13.7, 37.6], label: 'Sicily', note: 'wives stayed', side: 'right' },
+      { at: [-122.4, 37.8], label: 'San Francisco', note: 'arrow 1 arrives here', side: 'right' },
+      { at: [103.85, 1.29], label: 'Singapore', side: 'left' },
+      { at: [-61.5, 10.6], label: 'Trinidad', side: 'left' },
+      { at: [31.0, -29.86], label: 'Natal', side: 'right' },
+      { at: [-71.06, 42.36], label: 'Boston', side: 'right' },
+      { at: [-74, 40.7], label: 'New York', side: 'left' },
+      { at: [-58.38, -34.6], label: 'Buenos Aires', side: 'left' }
     ],
     flows: [
-      { from: 'eastAsia', to: 'seAsia', label: 'diaspora networks' },
-      { from: 'southAsia', to: 'eastAfrica', label: 'labor and trade diaspora', bow: 0.2 }
-    ]
+      { from: [112.8, 22.25], to: [179, 33], tone: 'sky', label: 'Chinese to San Francisco', bow: -0.12 },
+      { from: [112.8, 22.25], to: [103.85, 1.29], tone: 'sky', label: 'Chinese to Singapore', bow: 0.2 },
+      { from: [88.36, 22.57], to: [-61.5, 10.6], via: [[24, -43], [-12, -14]], tone: 'sky', label: 'Indians to Trinidad, from 1845' },
+      { from: [80.27, 13.08], to: [31.0, -29.86], tone: 'sky', label: 'Indians to Natal, from 1860', bow: 0.15 },
+      { from: [-8, 53.3], to: [-71.06, 42.36], tone: 'sky', label: 'Irish to Boston and New York', bow: -0.12 },
+      { from: [13.7, 37.6], to: [-74, 40.7], tone: 'sky', label: 'Italians to New York', bow: -0.08 },
+      { from: [9, 44.4], to: [-58.38, -34.6], tone: 'sky', label: 'Italians to Buenos Aires', bow: 0.1 }
+    ],
+    legend: [
+      { kind: 'flow', step: 1, tone: 'sky', text: 'Chinese to San Francisco: Chinatown' },
+      { kind: 'flow', step: 2, tone: 'sky', text: 'Chinese to Singapore: clan associations' },
+      { kind: 'flow', step: 3, tone: 'sky', text: 'Indians to Trinidad, from 1845: Hosay' },
+      { kind: 'flow', step: 4, tone: 'sky', text: 'Indians to Natal, from 1860' },
+      { kind: 'flow', step: 5, tone: 'sky', text: 'Irish to Boston and New York: parishes' },
+      { kind: 'flow', step: 6, tone: 'sky', text: 'Italians to New York: festivals' },
+      { kind: 'flow', step: 7, tone: 'sky', text: 'Italians to Buenos Aires: mutual aid' },
+      { kind: 'area', tone: 'slate', text: 'Grey: a wall of law, with its year' }
+    ],
+    note: 'Blue arrows join a home society to an enclave; they are not routes. Grey areas passed laws against Asian migrants, in the years shown. Arrow 1 crosses the Pacific: the right edge and the left edge are the same ocean.'
+  },
+  // Built 2026-12-15 from the 6.8 story (docs/TOPIC-6-8-STORY-DRAFT.md): the
+  // unit's capstone, so one colour per effect the story weighs (bronze new
+  // rulers, green (sage) the world economy in lands that kept their own governments, plum pushback, blue
+  // people on the move), on places Topics 6.2 to 6.7 already taught. The old
+  // entry used the Commons world map of 1898 and a caption naming template
+  // categories.
+  {
+    id: 'topic-6-8',
+    code: 'Topic 6.8',
+    title: 'Four Effects of Imperialism, 1750 to 1900',
+    subtitle: 'Topic 6.8 · Causation in the Imperial Age',
+    highlights: [
+      { zone: 'southAsia', label: 'INDIA', tone: 'bronze', legend: 'New rulers: British India' },
+      { zone: 'centralAfrica', label: 'CONGO', tone: 'bronze', legend: 'New rulers: King Leopold’s Congo' },
+      { zone: 'eastAsia', label: 'CHINA', tone: 'sage', legend: 'World economy, own government: China' },
+      { zone: 'riverPlate', label: 'ARGENTINA', labelSide: 'left', tone: 'sage', legend: 'World economy, own government: Argentina' },
+      { zone: 'ethiopia', label: 'ETHIOPIA', labelSide: 'right', tone: 'plum', legend: 'Pushback: independent after Adwa, 1896' }
+    ],
+    points: [
+      { at: [-2.98, 53.41], label: 'Liverpool', note: 'raw goods in', side: 'left' },
+      { at: [4.40, 51.22], label: 'Antwerp', side: 'right' },
+      { at: [72.88, 19.08], label: 'Bombay', note: 'Congress, 1885', side: 'left' },
+      { at: [-122.4, 37.8], label: 'San Francisco', note: 'Chinatown', side: 'right' },
+      { at: [-61.5, 10.6], label: 'Trinidad', side: 'left' }
+    ],
+    flows: [
+      { from: 'centralAfrica', to: 'westernEurope', tone: 'sage', label: 'Congo rubber to Antwerp', bow: -0.15 },
+      { from: 'riverPlate', to: 'britain', tone: 'sage', label: 'Argentine beef to Britain', bow: 0.18 },
+      { from: [88.36, 22.57], to: [-61.5, 10.6], via: [[24, -43], [-12, -14]], tone: 'sky', label: 'Indians to Trinidad' },
+      { from: [112.8, 22.25], to: [179, 33], tone: 'sky', label: 'Chinese to San Francisco', bow: -0.12 },
+      { from: [-9.6, 52.6], to: [-74, 40.7], tone: 'sky', label: 'Irish to the United States', bow: -0.12 }
+    ],
+    legend: [
+      { kind: 'area', tone: 'bronze', text: 'Bronze: new rulers' },
+      { kind: 'area', tone: 'sage', text: 'Green: the world economy reached it; it kept its own government' },
+      { kind: 'area', tone: 'plum', text: 'Plum: pushback kept a state' },
+      { kind: 'flow', step: 1, tone: 'sage', text: 'Congo rubber to Antwerp' },
+      { kind: 'flow', step: 2, tone: 'sage', text: 'Argentine beef to Britain' },
+      { kind: 'flow', step: 3, tone: 'sky', text: 'Indians to Trinidad' },
+      { kind: 'flow', step: 4, tone: 'sky', text: 'Chinese to San Francisco' },
+      { kind: 'flow', step: 5, tone: 'sky', text: 'Irish to the United States' }
+    ],
+    note: 'One colour for each effect: bronze new rulers, green the world economy, plum pushback, blue people on the move. Arrows join two places; they are not routes. Arrow 4 crosses the Pacific: the right edge and the left edge are the same ocean.'
   },
 
   // ── Unit 8 ──────────────────────────────────────────────────────────────────

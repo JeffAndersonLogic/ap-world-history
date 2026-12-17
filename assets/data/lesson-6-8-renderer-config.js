@@ -3,88 +3,74 @@
   if (!lesson) return;
   lesson.meta.canvasSubmissionNote = 'Organize your thinking here, submit your final work in Canvas.';
   lesson.meta.feedbackToolUrl = 'https://student.magicschool.ai/s/login?joinCode=czwb9Q';
-  lesson.collegeBoardKeyConcepts = [
-    {
-      "code": "Unit 6: Learning Objective I",
-      "theme": "Learning Objective",
-      "text": "Explain the relative significance of the effects of imperialism from 1750 to 1900.",
-      "illustrativeExamples": []
-    },
-    {
-      "code": "KC-5.1",
-      "theme": "Unit 6 Synthesis",
-      "text": "The development of industrial capitalism led to increased standards of living for some, and to continued improvement in manufacturing methods that increased the availability, affordability, and variety of consumer goods.",
-      "illustrativeExamples": []
-    },
-    {
-      "code": "KC-5.2",
-      "theme": "Unit 6 Synthesis",
-      "text": "As states industrialized, they also expanded existing overseas empires and established new colonies and transoceanic relationships.",
-      "illustrativeExamples": []
-    },
-    {
-      "code": "KC-5.3",
-      "theme": "Unit 6 Synthesis",
-      "text": "The 18th century marked the beginning of an intense period of revolution and rebellion against existing governments, leading to the establishment of new nation-states around the world.",
-      "illustrativeExamples": []
-    },
-    {
-      "code": "KC-5.4",
-      "theme": "Unit 6 Synthesis",
-      "text": "As a result of the emergence of transoceanic empires and a global capitalist economy, migration patterns changed dramatically, and the numbers of migrants increased significantly.",
-      "illustrativeExamples": []
-    }
-  ];
+  lesson.classPresentation = {
+    title: 'Class Slides: Which Change Mattered Most?',
+    desc: 'The capstone of Unit 6: four effects of imperialism (new rulers, a world economy built around the factories, pushback, and people on the move) weighed with three yardsticks, how many people each reached, how long it lasted and how deep it went, then one claim tested in the open: corroborate, qualify, modify. Weigh it, don\'t list it.',
+    url: 'presentation-topic-6-8-student.html'
+  };
   lesson.evidenceLab = {
     "title": "Evidence Lab: Build and Test a Claim",
     "task": "Choose at least two evidence cards. Decide which historical claim each card is most useful for, name one precise detail from each rather than summarizing it, explain the inference that carries the detail to the claim, and identify one limitation or missing piece of evidence. The caption identifies the object; it does not supply your conclusion.",
-    "prompt": "Rank the causes of imperial expansion after 1750 and defend the ranking. Use at least two cards, state your criterion for importance before you rank, and name the evidence that most weakens your answer."
+    "prompt": "Make a claim about which effect of imperialism mattered most between 1750 and 1900. Use at least two cards that show different effects. For each card, name the effect it shows, one precise detail, and the yardstick it helps you measure (how many people, how long, how deep). Then name one thing your cards cannot tell you."
   };
   lesson.images = [
     {
-      "title": "The Rhodes Colossus",
-      "url": "../assets/images/commons/punch-rhodes-colossus-8330fa.png",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Punch_Rhodes_Colossus.png",
-      "caption": "Punch cartoon, 1892. Ambition and competition between powers, drawn for a domestic audience.",
-      "prompt": "NOTICE the pose and the scale. INFER which cause of expansion this image is arguing for. Is a cartoon evidence of a cause, or of how a cause was talked about?"
+      "title": "The Berlin Conference, 1884",
+      "url": "../assets/images/commons/kongokonferenz-e96b3e.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kongokonferenz.jpg",
+      "caption": "A wood engraving of the Berlin Conference after a drawing by the German artist Adalbert von Roessler, published in the magazine Über Land und Meer in 1884 or 1885. The delegates' names are printed under the picture.",
+      "prompt": "Which effect of imperialism does this picture show being decided? Look at who sits at the table and what hangs on the wall: who is missing? Which yardstick does this card help you measure, how many, how long or how deep, and what can a picture of a meeting not tell you?"
     },
     {
-      "title": "Rubber tapping",
-      "url": "../assets/images/commons/rubber-tapping-98c7aa.jpg",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rubber_tapping.jpg",
-      "caption": "Photograph of latex extraction, the point where industrial demand met colonial labor.",
-      "prompt": "NOTICE the labor the process requires. INFER which cause of expansion this image supports. What does it evidence better than the cartoon does, and worse?"
-    },
-    {
-      "title": "Yaa Asantewaa and the Golden Stool",
-      "label": "Colonial record · War of the Golden Stool, 1900 to 1901",
+      "title": "A new ruler for India",
+      "label": "Proclamation · Queen Victoria, read across India, 1 November 1858",
       "sourceText": [
-        "Yaa Asantewaa led Asante forces against British demands to surrender the Golden Stool.",
-        "She was captured and exiled to the Seychelles in 1901, where she died in 1921."
+        "“We have resolved ... to take upon Ourselves the Government of the territories in India, heretofore administered ... by the Honourable East India Company ...”",
+        "To the Native Princes: “... all treaties and engagements made with them by or under the authority of the ... Company are by Us accepted, and will be scrupulously maintained ...”"
       ],
-      "caption": "This card is a response rather than a cause, and no verified photograph of her could be sourced from Commons.",
-      "prompt": "NOTICE that this is a card about response rather than cause. INFER what a ranking of causes leaves out if it never accounts for resistance. Where does this belong in a causal argument?"
+      "alt": "Text plate. Queen Victoria's proclamation, 1 November 1858: “We have resolved ... to take upon Ourselves the Government of the territories in India, heretofore administered ... by the Honourable East India Company.” And, to the Native Princes of India: “all treaties and engagements made with them by or under the authority of the ... Company are by Us accepted, and will be scrupulously maintained.”",
+      "caption": "Issued in the Queen's name after Parliament ended the East India Company's rule in India in 1858.",
+      "prompt": "Which effect does this document show: new rulers, the world economy, pushback, or people on the move? It came in 1858, while the rising that began in 1857 was still being put down: how could a rising that failed still cause this? Measure it with one yardstick: how many people did the change reach, how long did it last, or how deep did it go?"
     },
     {
-      "title": "Industrial demand for raw materials",
-      "label": "Economic causal evidence · nineteenth century",
+      "title": "Congo rubber in the 1911 Britannica",
+      "label": "Encyclopedia · “Congo Free State,” Encyclopaedia Britannica, 11th edition (1910 to 1911)",
       "sourceText": [
-        "Factories demanded cotton, rubber, metals, oils and other inputs.",
-        "Overseas markets also attracted exporters and investors."
+        "“The principal industry is the collection of caoutchouc ... from the rubber vines, which exist in seemingly inexhaustible quantities. The value of the rubber exported, which in 1886 was only £6000, had risen in 1900 to £1,158,000.”",
+        "“... in 1891 ... a secret decree was issued (Sept. 21) reserving to the state the monopoly of ivory and rubber in the ‘vacant lands’ ...”"
       ],
-      "caption": "The economic case, stated as demand rather than as greed, so that it can be tested against the other cards.",
-      "prompt": "Does demand explain where empires expanded, when they expanded, or both? Name a case from this unit that demand alone does not explain."
+      "alt": "Text plate. “Congo Free State,” Encyclopaedia Britannica, 11th edition, 1910 to 1911: “The principal industry is the collection of caoutchouc ... from the rubber vines, which exist in seemingly inexhaustible quantities. The value of the rubber exported, which in 1886 was only £6000, had risen in 1900 to £1,158,000.” And: “in 1891 ... a secret decree was issued (Sept. 21) reserving to the state the monopoly of ivory and rubber in the ‘vacant lands’ ...”",
+      "caption": "Caoutchouc (say “COW-chook”) is raw rubber. The Congo Free State was ruled by King Leopold II of Belgium as his own state until 1908. A monopoly means only the state could take and sell the rubber.",
+      "prompt": "By about how many times did the value of Congo rubber exports grow between 1886 and 1900? Which two effects of imperialism does this card show at once? The encyclopedia gives a value in pounds: what does that number measure, and what does it leave out about the people who gathered the rubber?"
     },
     {
-      "title": "Technology lowers the cost of conquest",
-      "label": "Technological causal evidence · late nineteenth century",
+      "title": "Dock 1 of the Madero port, Buenos Aires",
+      "label": "Photograph · about 1900, photographer unknown",
+      "url": "../assets/images/commons/puerto-madero-silos-1900-fec157.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Puerto_madero_silos_1900.jpg",
+      "alt": "An old photograph of a dock. A long row of brick warehouses runs along the quay, with hydraulic cranes in front of them and horse-drawn carts below; a painted sign on one building reads DIQUE-1 SECCION-4.",
+      "caption": "Brick warehouses and hydraulic cranes along Dock 1 of the docks built from 1887 to 1897 (the sign reads \"DIQUE-1 SECCION-4\", Dock 1, Section 4). The file is named \"silos\", but it shows warehouses.",
+      "prompt": "Argentina had been independent since 1816. Which effect of imperialism does this dock show reaching it anyway? Look at the cranes, the warehouses and the carts: what were they built to move? Which yardstick does this card help you measure, and what can a photograph not tell you about who earned the most from the dock?"
+    },
+    {
+      "title": "The first Indian National Congress",
+      "label": "Resolutions · Indian National Congress, Bombay, December 1885 (printed 1909)",
       "sourceText": [
-        "Steam transport, quinine, telegraphy and modern firearms",
-        "widened military and logistical advantages.",
-        "States could project force further and hold it longer."
+        "Res. I: an inquiry into the Indian Administration by a Royal Commission, “the people of India being adequately represented thereon ...”",
+        "Res. III: “the reform and expansion of the Supreme and existing Local Legislative Councils, by the admission of a considerable proportion of elected members ...”"
       ],
-      "caption": "The enabling condition rather than the motive: what made expansion cheap enough to attempt.",
-      "prompt": "An enabling condition is not a motive. Explain the difference using this card and the demand card, then say which belongs higher in your ranking and why."
+      "alt": "Text plate. Resolutions of the first Indian National Congress, Bombay, December 1885. Resolution I asks for an inquiry into the Indian Administration by a Royal Commission, “the people of India being adequately represented thereon.” Resolution III asks for “the reform and expansion of the Supreme and existing Local Legislative Councils, by the admission of a considerable proportion of elected members.”",
+      "caption": "Seventy-two delegates from across British India met in Bombay. The resolutions were addressed to the British government.",
+      "prompt": "Which effect does this document show? What do the delegates ask for, and what do they not ask for? Measure this effect by how long: the Congress first met in 1885, and in the next century it led India's movement for independence. Does that make this card stronger evidence than its polite wording suggests?"
+    },
+    {
+      "title": "Indian workers in Trinidad",
+      "label": "Photograph · by Félix Morin, Trinidad, late 1800s",
+      "url": "../assets/images/commons/felix-morin-coolies-trinidad-3099109878-cc6a73.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Felix_Morin_-_Coolies,Trinidad_3099109878.jpg",
+      "alt": "An old black-and-white photograph of about forty men, women and children, some standing and some sitting on the ground, in front of a rock face and trees. Many of the men wear turbans; many of the women wear long cloths over their heads.",
+      "caption": "Photograph by Félix Morin, a photographer working in Trinidad in the late 1800s. He titled it with \"coolies\", the word Europeans then used for Asian contract workers; it is an insult today.",
+      "prompt": "Which effect of imperialism does this photograph show? Who is in it: men only, or families? Which yardstick does one photograph of one group help you measure, and which yardstick can it not measure at all?"
     }
   ];
 })();

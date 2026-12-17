@@ -22,7 +22,7 @@
       "title": "The Berlin Conference, 1884",
       "url": "../assets/images/commons/kongokonferenz-e96b3e.jpg",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kongokonferenz.jpg",
-      "caption": "A wood engraving of the Berlin Conference after a drawing by the German artist Adalbert von Roessler, published in the magazine Über Land und Meer, 1884. The delegates' names are printed under the picture.",
+      "caption": "A wood engraving of the Berlin Conference after a drawing by the German artist Adalbert von Roessler, published in the magazine Über Land und Meer in 1884 or 1885. The delegates' names are printed under the picture.",
       "prompt": "NOTICE what hangs on the wall and who sits at the table. INFER what this picture shows about who made decisions about Africa in 1884. What can a picture of the conference not tell you about how the claims became borders?"
     },
     {

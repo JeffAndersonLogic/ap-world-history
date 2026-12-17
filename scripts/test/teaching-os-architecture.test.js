@@ -483,7 +483,7 @@ function shapeProblems(T, modules) {
   for (const s of slides) {
     if (s.kind === 'action' && !/^first10/.test(s.phase || '')) out.push(`module launch slide "${s.phase}" (put it on the Work Time launch pad)`);
     if (s.kind === 'myth-evidence') out.push(`Myth and Evidence slide "${s.phase}" (move the myths to outline.watch and the retelling notes)`);
-    if (/\b\d+\s*minutes?\b/i.test(s.eyebrow || '') || s.big) out.push(`minute count on projected slide "${s.phase}"`);
+    if (/\b\d+\s*minutes?\b/i.test(s.eyebrow || '') || s.big || (s.template && s.template.time)) out.push(`minute count on projected slide "${s.phase}"`);
   }
   if (multi && modules && !Array.isArray(modules[0])) return out.concat('the deck has days, but the schedule gives this topic no `part` days');
   const perDay = multi ? (modules || []) : [modules];
@@ -530,6 +530,13 @@ function shapeProblems(T, modules) {
   check('control: a Myth and Evidence slide is refused', shapeProblems(myth, mods).length === 1);
   const mins = JSON.parse(JSON.stringify(good)); mins.slides[0].eyebrow = 'Module 02 · First & 10 · 12 Minutes';
   check('control: a minute count on a projected slide is refused', shapeProblems(mins, mods).length === 1);
+  const chip = JSON.parse(JSON.stringify(good)); chip.slides[1].template = { time: '4 minutes' };
+  check('control: a BeReady time chip on a projected slide is refused', shapeProblems(chip, mods).length === 1);
+  // The chip came from a renderer default, not deck data (removed 2026-12-15),
+  // so the shared slide templates are read for a default minute count too.
+  const templateMinutes = src => /['"`]\s*\d+\s*minutes?\s*['"`]/i.test(src);
+  check('the shared slide templates set no default minute count', !templateMinutes(read('assets/js/behistorical-slide-templates.js')));
+  check('control: a template default of "4 minutes" is caught', templateMinutes("const time=esc(t.time||'4 minutes');"));
   const drift = JSON.parse(JSON.stringify(good)); drift.slides[2].template.modules[0].code = 'Module 07';
   check('control: Work Time that drifts from the schedule is refused', shapeProblems(drift, mods).length === 1);
   const early = JSON.parse(JSON.stringify(good)); early.slides.reverse();

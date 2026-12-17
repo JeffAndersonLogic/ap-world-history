@@ -260,7 +260,7 @@ window.BEHISTORICAL_TEACHING = {
           'Predict one way a state gained land'
         ],
         land: [
-          'The picture is a wood engraving of the Berlin Conference after a drawing by the German artist Adalbert von Roessler, published in the magazine Über Land und Meer in 1884. The delegates\' names are printed under it; Bismarck, who hosted the conference, is among them.',
+          'The picture is a wood engraving of the Berlin Conference after a drawing by the German artist Adalbert von Roessler, published in the magazine Über Land und Meer in 1884 or 1885. The delegates\' names are printed under it; Bismarck, who hosted the conference, is among them.',
           'It sets the question because it shows one road, diplomacy: Europeans deciding rules about a continent on the wall, with no African state invited.',
           'Sourcing caution: an engraving made for readers, not a photograph.'
         ],
@@ -519,7 +519,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         land: [
           'The conference met in Berlin from 15 November 1884 to 26 February 1885, when the General Act was signed. Fourteen states sent representatives; no African state was invited, and the Sultan of Zanzibar\'s request to send one was refused.',
-          'In 1870, apart from French Algeria and the British and Boer lands in the south, European states held mostly trading posts on Africa\'s coasts.',
+          'In 1870, apart from French Algeria and Britain\'s Cape Colony and Natal in the south, European states held mostly trading posts on Africa\'s coasts.',
           'Article 34: a power taking new land on the African coast must notify the other signatories. Article 35: the signatories "recognize the obligation to insure the establishment of authority in the regions occupied by them on the coasts of the African Continent sufficient to protect existing rights, and, as the case may be, freedom of trade and of transit" (effective occupation). It does not say "control," and protectorates were outside it. Both apply to new coastal claims. Students read both in the Evidence Lab.',
           'The conference did not draw Africa\'s borders. Even the Congo association\'s borders were set in separate treaties signed alongside it, and later revised. The United States (April 1884), Germany (November 1884) and the other powers recognized Leopold\'s association in separate agreements before and during the conference, not in the General Act. Most borders were drawn over the next two decades in treaties between European powers.'
         ],

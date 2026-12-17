@@ -961,15 +961,15 @@ Strong answer checklist: One environmental push. One economic pull. How they tra
 - KC-5.4.III.B (Social Interactions and Organization): Migrants often created ethnic enclaves in different parts of the world that helped transplant their culture into new environments. Illustrative examples: Chinese in Southeast Asia, the Caribbean, South America, and North America, Indians in East and Southern Africa, the Caribbean, and Southeast Asia, Irish in North America, Italians in North and South America.
 - KC-5.4.III.C (Social Interactions and Organization): Receiving societies did not always embrace immigrants, as seen in the various degrees of ethnic and racial prejudice and the ways states attempted to regulate the increased flow of people across their borders. Illustrative examples: Chinese Exclusion Act, White Australia policy.
 
-**Expected evidence terms.** Chinese communities across the Pacific and Americas, Indian communities in Africa, the Caribbean, and Southeast Asia, Irish and Italian migration, The Chinese Exclusion Act and White Australia policy.
+**Expected evidence terms.** men, male, young men, women, wives, wife, Irish, exception, servants, Sicily, Sicilian, Sutera, Taishan, Gold Mountain, remittance, remittances, money, land, houses, officials, household, decisions, family, husband, mother-in-law, home society, enclave, ethnic enclave, Chinatown, San Francisco, Six Companies, associations, district, temple, temples, newspapers, Singapore, clan, Trinidad, Natal, Hosay, Muharram, festival, parish, parishes, Catholic, church, mutual aid, Buenos Aires, Italian, Italians, language, religion, culture, prejudice, riot, Philadelphia, 1844, Rock Springs, 1885, New Orleans, 1891, 1884, San Fernando, Kearney, killed, citizen, citizenship, naturalization, Chinese Exclusion Act, 1882, laborers, ten years, Page Act, head tax, Canada, $50, language test, dictation test, Australia, White Australia, 1901, Victoria, law, laws, because, so, led to, which led to, caused, effect, effects, receiving society, both ends, roles, connection, connects, relates, 1892, no families, kept out, families.
 
-**AP skill focus.** Comparison and causation practice.
+**AP skill focus.** Making Connections practice.
 
-**Checkpoint 1 prompt.** Explain how Chinese communities across the Pacific and Americas and Indian communities in Africa, the Caribbean, and Southeast Asia illustrate the learning objective.
-Strong answer checklist: Answer the objective Use specific evidence Explain the relationship
+**Checkpoint 1 prompt.** Answer in three steps. (1) The home end: say who most migrants were, and name one group that was an exception, such as the Irish. Then explain one new role women took on in Sicily or Taishan, and one thing that did not change for them. (2) The enclave: choose ONE ethnic enclave (San Francisco's Chinatown, Chinese Singapore, Indian Trinidad or Natal, an Irish parish, or an Italian mutual aid society). Explain one need it met for newcomers and one part of their culture it carried into the new place. (3) How they were met: explain one degree of prejudice with a fact (a riot, a killing or a law). Then explain one law that controlled who could come in (the Chinese Exclusion Act, Canada's head tax, Natal's language test or Australia's dictation test) and what it did.
+Strong answer checklist: The home end: who left, and what women at home took on. The enclave: one need it met, and one part of culture it carried. How they were met: one degree of prejudice, and one law.
 
-**Checkpoint 2 prompt.** Develop an argument in response to: Explain how and why new patterns of migration affected society from 1750 to 1900.
-Strong answer checklist: Defensible thesis Two explained examples Meaningful qualification
+**Checkpoint 2 prompt.** Explain how and why new patterns of migration affected society from 1750 to 1900. (1) The place they left: explain one effect of migration on a home society (Sicily or Taishan), and its cause. (2) The place they reached: explain one effect on a receiving society, and its cause. Choose an enclave migrants built, or a way the receiving society met them with prejudice or with a law. (3) Connect the two ends: explain how something that happened at one end of the journey affected the other end. You may use the example from the First & 10, the Exclusion Act and the Gold Mountain wives, or make your own. Connect each step with because, so, or which led to.
+Strong answer checklist: One effect at home, with its cause. One effect abroad, with its cause. How the two ends were connected.
 
 ## 6.8 Causation in the Imperial Age
 
@@ -982,15 +982,15 @@ Strong answer checklist: Defensible thesis Two explained examples Meaningful qua
 - KC-5.3 (Unit 6 Synthesis): The 18th century marked the beginning of an intense period of revolution and rebellion against existing governments, leading to the establishment of new nation-states around the world.
 - KC-5.4 (Unit 6 Synthesis): As a result of the emergence of transoceanic empires and a global capitalist economy, migration patterns changed dramatically, and the numbers of migrants increased significantly.
 
-**Expected evidence terms.** Economic extraction and infrastructure, State expansion and resistance, Migration and diaspora, Cultural justification and racial hierarchy.
+**Expected evidence terms.** new rulers, rulers, colony, colonies, empire, empires, direct rule, British India, India, 230 million, Berlin Conference, Congo, Leopold, Taiwan, Philippines, Ethiopia, Liberia, world economy, economy, export economy, factories, raw materials, palm oil, rubber, cotton, guano, beef, Argentina, China, tariffs, Egypt, standard of living, for some, pushback, resistance, rebellion, 1857, Adwa, 1896, Menelik, Sokoto, Zulu, Cherokee, Mahdist, Congress, Indian National Congress, 1885, migration, migrants, people on the move, indenture, indentured, Trinidad, Chinatown, enclave, Exclusion Act, fifty million, yardstick, how many, how long, how deep, most, first, rank, ranking, significant, significance, while, many effects, including, most significant, because, so, led to, which led to, caused, helped cause, set off, conquest, plantations, mines, workers, corroborate, qualify, modify, argues back, however, but, although, rewrite, evidence.
 
-**AP skill focus.** Causation practice.
+**AP skill focus.** Argumentation practice.
 
-**Checkpoint 1 prompt.** Explain how Economic extraction and infrastructure and State expansion and resistance illustrate the learning objective.
-Strong answer checklist: Answer the objective Use specific evidence Explain the relationship
+**Checkpoint 1 prompt.** Answer in three steps. (1) The four effects: name the four effects of imperialism in this topic (new rulers, a world economy built around the factories, pushback, people on the move), and give one piece of evidence from the reading for each. (2) Measure one: choose ONE effect and measure it with TWO yardsticks (how many people it reached, how long it lasted, how deep it went), with one piece of evidence for each. (3) Change the yardstick: in class, new rulers moved up when the yardstick changed to how deep. Choose a different effect, pushback or people on the move, and explain how its rank changes from one yardstick to another.
+Strong answer checklist: The four effects, with one piece of evidence each. One effect measured with two yardsticks. Pushback or people on the move, ranked by two different yardsticks.
 
-**Checkpoint 2 prompt.** Develop an argument in response to: Explain the relative significance of the effects of imperialism from 1750 to 1900.
-Strong answer checklist: Defensible thesis Two explained examples Meaningful qualification
+**Checkpoint 2 prompt.** Explain the relative significance of the effects of imperialism from 1750 to 1900. (1) Claim: the class example ranked the world economy first, so choose one of the other three effects: new rulers, pushback, or people on the move. Finish the sentence "While imperialism had many effects, including ___, the most significant was ___ because ___." Name your yardstick: how many, how long or how deep. (2) Cause: explain how the effect you chose helped cause another effect, as a chain: "Because ___, ___, which led to ___." (3) Argue back: give one piece of evidence that argues against your claim, then rewrite your claim so it fits that evidence too. Any of those three can be defended; a ranking is defended by its yardstick and its evidence.
+Strong answer checklist: A claim with the sentence frame and a yardstick. A chain: how your effect helped cause another. Evidence that argues back, and the rewritten claim.
 
 ## 7.1 Shifting Power After 1900
 

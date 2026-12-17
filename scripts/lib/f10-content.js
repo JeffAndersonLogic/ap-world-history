@@ -86,7 +86,7 @@ module.exports = {
         "label": "Road 3",
         "heading": "Africa: War and Diplomacy",
         "paragraphs": [
-          "In 1870, apart from French Algeria and the British and Boer lands in the south, European states held mostly trading posts on Africa's coasts. By 1914 only two African states, Ethiopia and Liberia, were still independent. Two tools did it, and they worked together.",
+          "In 1870, apart from French Algeria and Britain's Cape Colony and Natal in the south, European states held mostly trading posts on Africa's coasts. By 1914 only two African states, Ethiopia and Liberia, were still independent. Two tools did it, and they worked together.",
           "<strong>Diplomacy</strong> set the rules. From November 1884 to February 1885, at the <span class=\"kt\">Berlin Conference</span>, fourteen states agreed on rules for claiming African land, and no African state was invited. One rule was <span class=\"kt\">effective occupation</span>: a power that took new land on the coast had to tell the other powers and set up enough authority there to protect existing rights and trade. <strong>The conference did not draw Africa's borders.</strong> Most were drawn later, in dozens of treaties between European powers, and in treaties that European agents pressed on African rulers, who often did not understand them as giving away their land.",
           "<strong>Warfare</strong> turned claims into control. Some wars had begun before Berlin, and many more followed it. France sent armies inland from Senegal for years and joined its conquests into French West Africa, beginning in 1895. One West African leader, Samory Touré, fought France until he was captured in 1898 (Topic 6.3 tells his side). Britain fought the Asante kingdom more than once and took over the Royal Niger Company's lands. Industrial tools from Unit 5, such as steamships, the medicine quinine against malaria, and rifles that fired faster, made many of these wars short and one-sided."
         ],
@@ -512,7 +512,7 @@ module.exports = {
         "paragraphs": [
           "Argentina had been independent since the 1810s, and it sold wool and hides to Europe, mostly to France and Belgium, and later beef (Topic 6.4) and wheat, much of it to Britain. But Buenos Aires sat on a wide, shallow river. Big ships had to anchor about twelve miles out, and goods came ashore in small boats or in carts driven out into the water.",
           "In 1882 Argentina's Congress approved a plan for new docks from a merchant named <strong>Eduardo Madero</strong>. The plan was drawn by a British engineer, Sir John Hawkshaw, and the money was raised in London through <strong>Barings</strong>, a British bank. Work began in 1887; the first dock opened in 1889 and the last in 1897. British companies built and owned many of Argentina's railways, most of them by the early 1900s, and the main lines ran to Buenos Aires and its port.",
-          "Argentina was never a colony. Its own leaders invited the British money, and its landowners grew rich on what they sold to Europe. But the loans had to be repaid in London. In 1890 the boom collapsed: Barings, which had lent heavily to Argentina, nearly went bankrupt, and Argentina's economy shrank by about a tenth in a year. <strong>Historians still argue whether this was empire. But the loans, and many of the railways, were British.</strong>"
+          "Argentina, independent since 1816, was no one's colony. Its own leaders invited the British money, and its landowners grew rich on what they sold to Europe. But the loans had to be repaid in London. In 1890 the boom collapsed: Barings, which had lent heavily to Argentina, nearly went bankrupt, and Argentina's economy shrank by about a tenth in a year. <strong>Historians still argue whether this was empire. But the loans, and many of the railways, were British.</strong>"
         ],
         "callout": {
           "label": "AP Thinking, Causation",
@@ -697,176 +697,284 @@ module.exports = {
     ]
   },
   "6.7": {
-    "deck": "How the great migrations of 1750 to 1900 remade three worlds at once, the enclaves migrants built abroad, the households they left behind, and the backlash that turned race and nationality into law.",
+    "titleHtml": "Both Ends <em>of the Journey</em>",
+    "supportHeadings": {
+      "before": "The Story to Hold Onto",
+      "target": "Question for Today"
+    },
+    "padQuestionNumbers": true,
+    "checkBadge": "Check Your Thinking",
+    "checkTitle": "Three Questions, Supported Answers Only",
+    "deck": "Migration between 1750 and 1900 changed both ends of the journey. Most migrants were young men, so women at home took on work men had done. Migrants built neighborhoods that carried their culture into new places. And many of the countries they reached met them with prejudice and with laws to keep them out.",
     "skillTags": [
-      "Comparison",
       "Causation",
-      "Continuity and Change"
+      "Making Connections"
     ],
     "support": {
-      "beforeYouRead": "As you read, track migration's effects in three places at once. (1) <strong>Communities abroad</strong>, the ethnic enclaves and diaspora networks migrants built. (2) <strong>Households at home</strong>, how gender roles shifted when working-age men left. (3) <strong>The backlash</strong>, the nativism and restrictive laws that host societies adopted. For every case, ask which of the three it illustrates, and how the three connect.",
-      "readingTarget": "By the end you should be able to explain how and why new patterns of migration affected society from 1750 to 1900; use specific evidence, Chinatowns, Indian indentured communities, Irish and Italian enclaves, the Chinese Exclusion Act, and the White Australia policy, to prove a claim; and connect these effects to the SIO thematic focus, that social roles and the boundaries of belonging are transformed as peoples interact."
+      "beforeYouRead": "<strong>Two shores.</strong> On notebook paper, draw a line down the middle of the page. Label the left side <strong>The place they left</strong> and the right side <strong>The place they reached</strong>. As you read, write each change in the side where it happened, and draw an arrow when something on one side caused something on the other.",
+      "readingTarget": "When millions of people moved between 1750 and 1900, what changed in the places they left and the places they reached?"
     },
     "vocab": [
-      "Diaspora",
+      "Home Society",
+      "Receiving Society",
+      "Remittance",
       "Ethnic Enclave",
-      "Chinatown",
-      "Remittances",
-      "Mutual-Aid Society",
-      "Indentured Labor",
-      "Chain Migration",
-      "Sojourner",
-      "Nativism",
-      "Scientific Racism",
+      "Mutual Aid Society",
+      "Prejudice",
+      "Naturalization",
       "Chinese Exclusion Act",
-      "White Australia Policy",
-      "Dictation Test",
-      "Bachelor Society"
+      "Head Tax",
+      "Dictation Test"
     ],
     "sections": [
       {
-        "label": "Comparison, KC-5.4.III.B",
-        "heading": "Cities Within Cities: The Enclaves Migrants Built",
+        "label": "The Question",
+        "heading": "Who Left: Mostly Young Men",
         "paragraphs": [
-          "Migrants in the long nineteenth century did far more than move their labor from one place to another, they rebuilt whole worlds in miniature. Across the Pacific and the Americas, Chinese migrants created dense <span class=\"kt\">ethnic enclaves</span> that outsiders called <span class=\"kt\">Chinatowns</span>, from San Francisco and Vancouver to Lima, Havana, Singapore, and Melbourne. Inside them, migrants built temples, clan and native-place associations known as <em>huiguan</em>, Chinese-language newspapers, and <span class=\"kt\">mutual-aid societies</span> that pooled credit, found jobs, arbitrated disputes, and even shipped the bones of the dead home for burial. These institutions turned a hostile foreign city into a place where a newcomer from Guangdong could find housing, work, and protection in his own language. Just as important, they anchored <span class=\"kt\">remittances</span>, the money migrants sent home, which flowed back to south China and sustained entire villages an ocean away.",
-          "The same pattern appeared wherever the British Empire moved workers. After the abolition of slavery, planters turned to <span class=\"kt\">indentured labor</span>, and more than a million Indians signed contracts as <em>girmityas</em> bound for Natal in South Africa, Mauritius, Fiji, Trinidad, British Guiana, and the plantations of Malaya. In each destination they transplanted the culture of home, building Hindu temples and mosques, celebrating festivals such as Diwali and Holi, and keeping languages like Bhojpuri and Tamil alive far from the subcontinent. These communities were not passive. In South Africa a young lawyer named <span class=\"kt\">Mohandas Gandhi</span> spent two decades organizing Indian migrants against discriminatory laws, developing the tactics of nonviolent resistance he would later carry back to India. The Indian diaspora, like the Chinese, wove destination and homeland into a single social world.",
-          "In the Atlantic world, European migrants built enclaves of their own. Driven by the catastrophic potato famine of the 1840s, the Irish crowded into the cities of the northeastern United States, where the Catholic parish, the parochial school, and urban political machines such as New York's Tammany Hall became engines of community survival and, eventually, real political power. Italians followed later and in even larger numbers, settling not only in the \"Little Italy\" districts of American cities but also in Buenos Aires and São Paulo. Many arrived through the <em>padrone</em> labor-broker system and returned home seasonally, \"birds of passage\" who crossed the ocean repeatedly and poured remittances back into the impoverished villages of the Italian south. Their enclaves, too, ran on churches, mother-tongue newspapers, and mutual-aid societies that softened the shock of arrival.",
-          "Compared side by side, these communities reveal a single underlying process. Migration rarely moved lone individuals; it moved through <span class=\"kt\">chain migration</span>, as settled migrants sponsored relatives and neighbors and reproduced their home villages street by street. Everywhere, the same kinds of institutions did the same work, a house of worship, a newspaper in the mother tongue, and a mutual-aid society to supply credit and protection, even as their specific content differed from a Cantonese temple to an Irish parish. The result was the <span class=\"kt\">diaspora</span>: a dispersed people who remained bound to a homeland through kinship, money, and culture. <strong>Migrants created ethnic enclaves and transplanted their cultures into new environments</strong>, and those enclaves became permanent features of the world's great port cities."
+          "Topic 6.6 ended with a question: millions arrived somewhere new, and millions of families were left behind. What changed for both? Today's question is what changed in the places migrants left and the places they reached. Historians call the place a migrant left the <span class=\"kt\">home society</span> and the place a migrant reached the <span class=\"kt\">receiving society</span>. For every migration in this reading, ask four questions: <strong>Who left? Who stayed? What did the newcomers build? How were they met?</strong>",
+          "Most of the people who crossed oceans for work were young men, and many of them planned to come home. In 1890 there were more than 25 Chinese men in the United States for every Chinese woman. Indian workers who signed contracts to work on sugar plantations overseas were mostly men too: the British government in India ordered recruiters to send 40 women for every 100 men, a rule that shows how few women had been going. More than a million people left the Italian island of Sicily between 1880 and 1914, most of them men.",
+          "The College Board says migrants <strong>tended</strong> to be male, and it means <em>tended</em>. Irish women left Ireland in about the same numbers as Irish men, and many went alone, to work as servants in American cities. A pattern with an exception is still a pattern; just do not say <em>all</em>."
         ],
         "callout": {
-          "label": "AP Skill, Comparison",
-          "html": "The CED states that <strong>migrants created ethnic enclaves and transplanted their cultures into new environments</strong>. A strong comparative answer does not just list Chinatowns and Little Italys side by side, it identifies the shared function beneath them. A Cantonese <em>huiguan</em>, an Irish parish, and a Hindu temple abroad all supplied credit, jobs, and identity to newcomers. Name the common institution <em>and</em> the specific case, and you show the reasoning graders reward."
+          "label": "AP Thinking, Causation",
+          "html": "The College Board asks you to explain <strong>how and why</strong> migration affected society. An effect needs its cause. Here the cause is simple: <strong>most migrants were young men</strong>. Keep it in mind, because the next section is its effect at home."
         }
       },
       {
-        "label": "Causation, KC-5.4.III.A",
-        "heading": "The Women Who Stayed: Households Transformed at Home",
+        "label": "The Place They Left",
+        "heading": "Who Stayed, and What They Took On",
         "paragraphs": [
-          "The reason enclaves so often looked like societies of men lies in the structure of the migration streams themselves. Indentured recruiters, mine and railroad bosses, and plantation managers wanted young, unattached male workers, and many migrants intended to earn abroad and return home rather than resettle their families. Chinese <span class=\"kt\">sojourners</span>, Indian indentured men, and southern Italian laborers therefore crossed borders in overwhelmingly male numbers. This lopsided flow had consequences on <em>both</em> ends of the route. <strong>Because many migrants were male, women, children, and the elderly often took on new roles and responsibilities in the home societies the migrants left behind.</strong> The departure of husbands and sons did not empty the villages of work to be done, it redistributed that work onto the people who stayed.",
-          "In the sending regions, the Pearl River delta of Guangdong, the Punjab and Tamil districts of India, and the villages of the Italian <em>Mezzogiorno</em>, women managed farms, ran family shops, controlled household budgets, and made decisions that custom had normally reserved for men. Contemporaries in south China spoke of \"gold mountain widows,\" wives who lived for years or even decades on remittances from husbands they rarely saw. These women gained real managerial authority, but also heavier burdens: they farmed, raised children alone, cared for aging in-laws, and shouldered the anxiety of depending on money that might suddenly stop arriving. The <span class=\"kt\">remittances</span> that flowed home were thus largely managed by women, making them central economic actors in communities that still described themselves as patriarchal.",
-          "Discriminatory laws in the destinations deepened this imbalance. In the United States the <span class=\"kt\">Page Act</span> of 1875 effectively barred Chinese women from immigrating, and later exclusion laws slammed the door further shut. The result was the <span class=\"kt\">bachelor society</span>, Chinatowns with wildly skewed sex ratios, where family formation was nearly impossible and men grew old without wives or children. Policies that shaped households abroad thus reached backward across the ocean, keeping families divided and locking the sending villages into their reliance on distant male earners. Migration and the law together produced a peculiar geography of gender: crowded bachelor quarters in one hemisphere, and villages effectively run by women in the other.",
-          "How permanent were these changes? Often the shift proved partial or temporary. When men returned with their savings, older patriarchal expectations could reassert themselves, and a wife's years of authority might quietly contract. Yet the experience left a mark: a generation of women had demonstrably run farms, businesses, and family finances, and the sending economies had come to depend on their competence. The careful AP thinker should therefore treat this as a genuine but <em>uneven</em> change, a real transformation of roles caused by migration, layered on top of enduring continuities in gender norms. The key insight is that a change abroad, namely who left, produced a change at home, namely who governed the household, proof that migration's effects radiated in both directions."
+          "When the men left, someone still had to pay the debts and the rent, deal with officials and raise the children. In many villages that someone was a woman. The money the men sent home from abroad is called a <span class=\"kt\">remittance</span>, and somebody at home had to decide what to do with it.",
+          "<strong>Sicily.</strong> A historian who studied one Sicilian town, Sutera, found that the wives of men working in America had always handled the family's everyday money. With their husbands away, they also made the big decisions on their own, such as buying or building a house, and went to the town officials themselves: things husbands had done, or had decided together with their wives. Most of Sutera's migrants came home again. Some stopped writing or sending money, and a few never came back at all.",
+          "<strong>Taishan, in southern China.</strong> Many of the Chinese in California came from the villages of Taishan county (then called Xinning), near Canton, and by the 1890s many families there lived on money from abroad. A man might come home for a visit every few years, then leave again. His wife, called a \"Gold Mountain wife\" after the Chinese name for California, raised the children and ran the household, often for decades. Many families chose to keep wives in the village, and after 1875 American law also kept most of them from joining their husbands.",
+          "What changed, and what did not? Women took on <strong>new roles</strong> that men had held. But the money still came from the men abroad, and in Taishan most wives still lived inside their husbands' families, often under their mothers-in-law. The roles were new; what the family lived on was not."
         ],
         "callout": {
-          "label": "AP Skill, Causation",
-          "html": "The CED explains that <strong>because many migrants were male, women often took on new roles in their home societies</strong>. On the exam, name the causal chain, not just the outcome: recruiters and return-minded migrants produced male-dominated streams, which removed working-age men, which forced women to manage farms, shops, and finances. Graders reward the mechanism that connects cause to effect, and credit you further for noting that the change was frequently only temporary."
+          "label": "AP Thinking, Causation",
+          "html": "The College Board says migrants tended to be male, \"leaving women to take on new roles in the <strong>home society</strong> that had been formerly occupied by men.\" Notice where that happens: in the place the men <strong>left</strong>, not the place they reached. Migration changed villages that never saw a ship."
         }
       },
       {
-        "label": "Continuity and Change, KC-5.4.III.C",
-        "heading": "The Backlash: When Race and Nationality Became Law",
+        "label": "The Place They Reached",
+        "heading": "A Home Away from Home",
         "paragraphs": [
-          "The visibility that made enclaves a refuge also made migrants a target. As Chinese, Indian, and southern and eastern European newcomers concentrated in recognizable districts, host populations increasingly cast them as economic threats and racial outsiders. During economic downturns, labor organizers blamed migrants for driving down wages, while the pseudoscience of the era, <span class=\"kt\">scientific racism</span>, supplied a language of biological hierarchy that recast poor and foreign workers as permanently unassimilable. The product was <span class=\"kt\">nativism</span>: an ideology that defined the nation against its immigrants. <strong>Migrants often faced prejudice, and states responded by adopting restrictive and discriminatory immigration policies.</strong> Prejudice against outsiders was nothing new, but the era's innovation was to write it into the machinery of the modern state itself.",
-          "In the United States the anti-Chinese movement moved from the street into the statute book. Mobs carried out atrocities such as the 1871 Los Angeles massacre and the 1885 Rock Springs massacre in Wyoming, while the demagogue Denis Kearney and his Workingmen's Party of California made \"The Chinese must go\" a rallying cry. Congress answered with the <span class=\"kt\">Chinese Exclusion Act</span> of 1882, the first federal law in American history to bar a specific nationality both from immigrating and from becoming naturalized citizens. It made race and national origin explicit criteria of exclusion, and it was repeatedly renewed and expanded over the decades that followed. The law did not end the economic usefulness of Chinese labor; it simply criminalized the arrival of more of it while dividing families that were already settled.",
-          "Australia followed the same logic to an even more sweeping conclusion. Anti-Chinese agitation on the colonial goldfields, including the Lambing Flat riots of 1860 to 1861, hardened into a national program when the newly federated Commonwealth passed the Immigration Restriction Act of 1901. Rather than name a race outright, the law relied on a <span class=\"kt\">dictation test</span>, officials could require a would-be migrant to write out fifty words in any European language of the official's choosing, to exclude non-Europeans while preserving a veneer of neutrality. Together these measures became known as the <span class=\"kt\">White Australia policy</span>. Similar hostility struck European migrants too: American Know-Nothings had attacked Irish Catholics in the 1850s, and a mob lynched eleven Italians in New Orleans in 1891.",
-          "Seen together, the Chinese Exclusion Act and the White Australia policy mark a turning point in how states governed human movement. Prejudice against outsiders was ancient, but for the first time powerful governments built <em>permanent bureaucracies</em>, inspectors, passports, dictation tests, and formal racial categories, to sort migrants by nationality and race at the border. That is the deep significance for the <strong>Social Interactions and Organization</strong> theme: migration did not merely create new communities and new household roles, it provoked host societies to redefine who belonged to the nation and to encode that definition in law. The backlash was as much a product of the age of migration as the enclaves themselves, the same movement of peoples that built the diaspora also hardened the border against it."
+          "Picture a young man stepping off a ship in a strange city. He needs a bed tonight, a job tomorrow, someone who speaks his language, food he knows, a place to worship, and someone who will lend him money or settle a quarrel. The fastest place to find all of that is a neighborhood of people from home. A neighborhood where people from one home country live together, keep their language and build their own institutions is an <span class=\"kt\">ethnic enclave</span>. Enclaves did more than give migrants a place to live: they <strong>carried a culture into a new place</strong>.",
+          "<strong>San Francisco's Chinatown.</strong> Associations of people from the same districts of southern China, which joined together as the Chinese Six Companies, housed newcomers, lent money, helped with legal trouble, settled disputes and spoke for the community to the city. Temples, stores, theaters and Chinese-language newspapers made Chinese life in California, not only Chinese work.",
+          "<strong>Around the world.</strong> Singapore, a British port in Southeast Asia, drew so many Chinese migrants that most of its people were Chinese, and their clan associations, temples and shophouses lined its river. Indian workers reached Trinidad, in the Caribbean, from 1845 and Natal, in southern Africa, from 1860, and they brought their languages, their religions and their festivals. In Trinidad, the Muslim procession of mourning for Husayn, the grandson of the Prophet Muhammad, became a yearly festival called <em>Hosay</em>, with drums and tall decorated models of his tomb; Hindu Indians, and some Trinidadians of African descent, joined in too.",
+          "<strong>The Irish and the Italians.</strong> In Boston, New York and Philadelphia, the Irish Catholic parish was a church, a school and help in hard times. Italians in Buenos Aires and New York built a <span class=\"kt\">mutual aid society</span>, a club whose members paid in small dues and got a doctor's care when they were sick and help with a funeral when they died: in Buenos Aires, one called Unione e Benevolenza (Union and Kindness) dates from 1858. Their neighborhood festivals carried saints' days from Italian villages into American streets."
         ],
         "callout": {
-          "label": "AP Skill, Argumentation",
-          "html": "The learning objective asks you to explain <strong>how and why new patterns of migration affected society from 1750 to 1900</strong>. A top-scoring argument links cause to consequence: labor competition and scientific racism (the why) produced laws like the <strong>Chinese Exclusion Act and the White Australia policy</strong> (the how). Strengthen it with a complication, Chinese labor remained economically valuable even as it was legally excluded, to display the historical complexity graders reward."
+          "label": "AP Thinking, Causation",
+          "html": "When you explain an enclave, give the <strong>need</strong> and the <strong>institution</strong> that met it: \"Newcomers needed ___, so they built ___.\" Then say what culture it carried: a language, a faith, a festival, a food."
+        }
+      },
+      {
+        "label": "How They Were Met",
+        "heading": "Not Always Welcome",
+        "paragraphs": [
+          "Receiving societies wanted migrants' work, but many did not want the migrants. <span class=\"kt\">Prejudice</span> is a judgment about a whole group of people made before knowing them, usually a hostile one. The College Board says prejudice came in <strong>various degrees</strong>, and it was not the same for every group.",
+          "<strong>Philadelphia, 1844.</strong> Mobs that hated Catholics attacked Irish neighborhoods and burned two Catholic churches, St. Michael's and St. Augustine's. People were killed in the fighting.",
+          "<strong>Trinidad, 1884.</strong> The British colonial government banned the Hosay processions from entering the town of San Fernando. When the processions came on, police fired into them; at least nine people were killed (one historian counts 22) and about a hundred were wounded.",
+          "<strong>The American West.</strong> In San Francisco a party led by Denis Kearney, himself an immigrant from Ireland, made \"The Chinese must go!\" its slogan. In 1885 white miners at Rock Springs, Wyoming, killed at least 28 Chinese miners and burned their homes. No one was ever convicted.",
+          "<strong>New Orleans, 1891.</strong> After the city's police chief was murdered, a mob broke into the jail and killed eleven Italian men who were being held there.",
+          "The degrees ran from insults and closed doors, to riots and burned churches, to killings, and finally to laws that named a whole people. Prejudice was about race as well as religion. In the United States, a European immigrant who had lived there long enough could become a citizen, which is called <span class=\"kt\">naturalization</span>. After 1882 the law said no court could make a Chinese immigrant a citizen."
+        ],
+        "callout": {
+          "label": "AP Thinking, Causation",
+          "html": "Why were the newcomers met this way? Look for more than one cause: workers who feared that migrants would work for lower wages, and prejudice about religion (the Irish Catholics) and race (the Chinese). <strong>A strong answer names a cause and a degree</strong>: who was targeted, how badly, and why."
+        }
+      },
+      {
+        "label": "How They Were Met",
+        "heading": "Walls of Law",
+        "paragraphs": [
+          "The College Board says states also <strong>attempted to regulate</strong> the flow of people across their borders. Many of the best-known walls of law were built against migrants from Asia, one brick at a time:",
+          "<strong>1855, Victoria, in Australia:</strong> a £10 tax was charged on every Chinese person who landed, and a ship could carry only one Chinese passenger for every ten tons of its size. <strong>1875, the United States:</strong> the Page Act barred women brought in for prostitution and had American consuls in Asia check women before they sailed, and officials screened Chinese women so hard, before they sailed and again when they landed, that few Chinese women came after 1875. <strong>1882, the United States:</strong> the <span class=\"kt\">Chinese Exclusion Act</span> stopped Chinese laborers from coming in for ten years. Merchants, teachers, students and travelers could still come. The act was renewed in 1892, made permanent in 1902, and not repealed until 1943. <strong>1885, Canada:</strong> most Chinese immigrants had to pay a <span class=\"kt\">head tax</span>, a fee charged per person, of $50, raised later (merchants, students and a few others did not).",
+          "<strong>1897, Natal:</strong> to keep out Indians without naming them, the colony required newcomers to pass a test in a European language. <strong>1901, Australia, just after the years this topic covers:</strong> the new nation copied the idea as a <span class=\"kt\">dictation test</span>. An officer read aloud 50 words in any European language he chose, and the newcomer had to write them down. The test was meant to be failed: between 1902 and 1909 only 52 of the 1,359 people given it passed. It became the main tool of the <strong>White Australia policy</strong>."
+        ],
+        "callout": {
+          "label": "AP Thinking, Making Connections",
+          "html": "To make a connection, explain how one development relates to another: say what the first one changed, and why that made the second one more likely. The laws in this section reached back across the ocean. Question 3 asks you to explain how."
+        }
+      },
+      {
+        "label": "Put It Together",
+        "heading": "Both Ends, Tied Together",
+        "paragraphs": [
+          "Migration changed <strong>both ends of the journey</strong>. In the place migrants left, most of them were men, so women took on work and decisions men had held. In the place they reached, migrants built enclaves that carried their culture, and many of their hosts met them with prejudice and with laws.",
+          "And the two ends were tied together. The laws that kept Chinese wives out of the United States kept them in Taishan, running households on money from California for decades, and kept Chinatown a neighborhood of men who leaned even harder on their district associations. One development made the others stronger. <strong>Women took over at home. Migrants built home away from home. Many hosts built walls.</strong>",
+          "In Topic 6.8: ideas, conquest, resistance, trade and migration. Which change mattered most?"
+        ],
+        "callout": {
+          "label": "AP Thinking, Causation",
+          "html": "Use this shape for any migration: \"<strong>Because most ___ migrants were men, women in ___ ___. In ___, the migrants built ___, which carried ___. The ___ met them with ___ and passed ___.</strong>\""
         }
       }
     ],
-    "takeaway": "Topic 6.7 is one story told in three places. Abroad, migrants built <span class=\"kt\">ethnic enclaves</span>, Chinatowns, Indian temple communities, Irish parishes, Little Italys, knit back into their homelands by chain migration and remittances. At home, male-dominated departure handed women new authority over farms, shops, and finances, a real if often temporary shift. And in the destinations, nativism and scientific racism drove states to write prejudice into law, from the Chinese Exclusion Act to the White Australia policy. Communities created, households transformed, borders hardened: migration reorganized social life on both ends of every route. That is the Social Interactions and Organization theme in motion.",
+    "takeaway": "Between 1750 and 1900 migration changed both ends of the journey. Migrants tended to be young men, so in home societies such as Sicily and Taishan women took on roles men had held, such as making big family decisions alone and dealing with officials, though the money still came from the men abroad. In receiving societies migrants built ethnic enclaves, such as San Francisco's Chinatown, Chinese Singapore, Indian Trinidad and Natal, Irish parishes and Italian mutual aid societies, that carried their language, faith and festivals into new places. Many receiving societies met them with prejudice in various degrees, from burned churches to killings, and states regulated who could cross their borders, with Victoria's tax, the Page Act, the Chinese Exclusion Act, Canada's head tax, Natal's language test and Australia's dictation test. Women took over at home. Migrants built home away from home. Many hosts built walls.",
     "questions": [
       {
-        "skill": "Evidence Usage",
-        "text": "Choose ONE diaspora community from the reading, Chinese, Indian, Irish, or Italian, and describe at least two specific institutions its members built in their new home. What do these institutions reveal about how migrants transplanted their culture and sustained ties to their homeland?"
+        "skill": "Causation",
+        "text": "Explain how migration changed the lives of women in ONE home society, Sicily or Taishan. Start with who left.",
+        "placeholder": "Most of the people who left ___ were ___, so women in ___ ___. For example..."
       },
       {
         "skill": "Causation",
-        "text": "Explain how male-dominated migration streams changed the roles of women in ONE sending society (such as south China, India, or southern Italy). Why did the departure of working-age men reshape gender roles at home, and why was that change often only temporary?"
+        "text": "Choose ONE ethnic enclave from the reading. Explain one need it met for newcomers, and one part of their culture it carried into the new place.",
+        "placeholder": "In ___, newcomers needed ___, so they built ___. It carried ___..."
       },
       {
-        "skill": "Argumentation",
-        "text": "Make a defensible claim about why states such as the United States and Australia adopted restrictive immigration laws in this era. Then identify one piece of evidence, for example, the continued economic value of Chinese labor, that complicates or qualifies your argument."
+        "skill": "Making Connections",
+        "text": "Explain how the Chinese Exclusion Act relates to the Gold Mountain wives of Taishan. What did the law change, and why did that change life for women at home?",
+        "placeholder": "The Chinese Exclusion Act ___, so ___. That meant women in Taishan ___..."
       }
     ]
   },
   "6.8": {
-    "deck": "A synthesis reading: how to reason about the causes and effects of imperialism from 1750 to 1900, separating deep causes from triggers, comparing effects across regions, and weighing lasting change against stubborn continuity.",
+    "titleHtml": "Which Change <em>Mattered Most?</em>",
+    "supportHeadings": {
+      "before": "The Story to Hold Onto",
+      "target": "Question for Today"
+    },
+    "padQuestionNumbers": true,
+    "checkBadge": "Check Your Thinking",
+    "checkTitle": "Three Questions, Supported Answers Only",
+    "deck": "Between 1750 and 1900 imperialism brought new rulers, a world economy built around the factories, pushback, and people on the move. Which mattered most? Measure each one with three yardsticks: how many people it reached, how long it lasted, and how deep it went. Then test your answer against the evidence that argues back.",
     "skillTags": [
       "Causation",
-      "Continuity and Change",
       "Argumentation"
     ],
     "support": {
-      "beforeYouRead": "As you read, hold two questions in mind at once. (1) <strong>Causes</strong>, separate the long-term, structural driver of imperial expansion (industrial capitalism) from the immediate triggers (great-power rivalry) and the mere enablers (technology). (2) <strong>Effects</strong>, sort empire's consequences into economic, demographic, and political, and notice how differently they landed from one region to the next. For every example, ask a third question: <strong>significance</strong>, how broad, how durable, and how transformative was this effect?",
-      "readingTarget": "By the end you should be able to explain the relative significance of the effects of imperialism from 1750 to 1900; distinguish long-term from immediate causes, and causation from mere correlation; and marshal specific evidence, the Suez Canal, Indian deindustrialization, indentured migration, the Chinese Exclusion Act, the Sepoy Rebellion, and the Battle of Adwa, to weigh change against continuity across the whole of Unit 6."
+      "beforeYouRead": "<strong>Build the board.</strong> On notebook paper, make a grid with four rows (<strong>New rulers</strong>, <strong>World economy</strong>, <strong>Pushback</strong>, <strong>People on the move</strong>) and three columns (<strong>How many? How long? How deep?</strong>). As you read, write one piece of evidence in each box you can fill. A box that stays thin tells you something too.",
+      "readingTarget": "Of all the things imperialism changed between 1750 and 1900, which mattered most, and how would you prove it?"
     },
     "vocab": [
-      "Industrial Capitalism",
-      "Scramble for Africa",
-      "Berlin Conference",
-      "Social Darwinism",
-      "Civilizing Mission",
-      "Cash-Crop Economy",
-      "Suez Canal",
-      "Deindustrialization",
-      "Indentured Servitude",
-      "Chinese Exclusion Act",
-      "Sepoy Rebellion",
-      "Battle of Adwa",
-      "Coerced Labor",
-      "Relative Significance"
+      "Relative Significance",
+      "Yardstick",
+      "Direct Rule",
+      "Export Economy",
+      "Standard of Living",
+      "Resistance",
+      "Indenture",
+      "Ethnic Enclave",
+      "Corroborate",
+      "Qualify",
+      "Modify"
     ],
     "sections": [
       {
-        "label": "Causation, KC-5.1 / KC-5.2",
-        "heading": "Why Empires Grew: Sorting Causes from Coincidence",
+        "label": "The Question",
+        "heading": "Today You Are the Judge",
         "paragraphs": [
-          "Historians agree that European empires expanded dramatically between 1750 and 1900, but expansion is not the same as explanation. A strong causation argument begins by separating the deep, structural cause from the surface events that followed it. That structural cause was <span class=\"kt\">industrial capitalism</span>. Britain's factories, and soon those of France, Germany, Belgium, and the United States, devoured raw materials they could not grow at home: raw cotton for Lancashire mills, rubber for tires and insulation, palm oil for machine lubricant and soap, tin for canning. Those same factories flooded the world with cheap manufactured goods that needed buyers. <strong>Industrial states expanded their empires</strong> to secure both the inputs and the markets that industrial production demanded. This is the underlying, long-term cause: it explains not one colony but the entire pattern.",
-          "If industrial demand supplied the motive, technology supplied the means, and here students must resist a common error: mistaking an <em>enabling</em> cause for a <em>driving</em> one. The steamship, the railroad, and the telegraph collapsed the time and cost of moving troops, goods, and orders across oceans and continents. Quinine, extracted from cinchona bark, let Europeans survive malaria long enough to push into an African interior that had killed earlier expeditions. Breech-loading rifles and, by the 1880s, the Maxim gun gave small European forces a lethal edge over far larger armies. These tools did not create the hunger for colonies; they lowered its price. Correlation is not causation: steamships and empire rose together, but the ships served an appetite that industrial capitalism had already produced.",
-          "Closer to the surface lay the immediate causes, the political rivalries that turned a general appetite into a frantic race. As newly unified Germany and Italy sought status, and as France rebuilt prestige after its 1871 defeat, controlling territory became a measure of national greatness. The result was the <span class=\"kt\">Scramble for Africa</span>, formalized at the <span class=\"kt\">Berlin Conference</span> of 1884–1885, where European powers drew borders across a continent whose peoples were not present. Within roughly two decades, nearly the entire African interior was claimed. These rivalries are proximate causes: they explain the timing and speed of the late-century land grab, but not why industrial powers wanted colonies in the first place. Immediate and long-term causes operate together, and the exam rewards students who name both.",
-          "Finally, empire was wrapped in justification. <span class=\"kt\">Social Darwinism</span> misapplied Charles Darwin's biology to human societies, casting European domination as a natural \"survival of the fittest.\" The <span class=\"kt\">civilizing mission</span>, captured in Rudyard Kipling's 1899 phrase \"the white man's burden\", recast conquest as a moral duty to uplift supposedly backward peoples, while pseudo-scientific racial hierarchies ranked humanity and slotted the colonized at the bottom. Students must handle these ideas with care: they were <em>justifications</em> that accompanied and rationalized expansion, not its root cause. Mistaking a justification for a cause is another version of confusing correlation with causation. Ideology made empire feel legitimate to its perpetrators and shaped how it was carried out, but the driving force lay in the industrial economy beneath it."
+          "Topic 6.7 ended with a question: ideas, conquest, resistance, trade and migration, so which change mattered most? Today you are the judge. This reading has no new empire and no new war. You already have the evidence from Topics 6.1 to 6.7. The question is the College Board's: of all the things imperialism changed between 1750 and 1900, which mattered most? Historians call this the <span class=\"kt\">relative significance</span> of an effect: not only what it changed, but how much it mattered <strong>compared with the others</strong>.",
+          "\"Mattered most\" needs a measure, the way \"tallest\" needs a ruler. A <span class=\"kt\">yardstick</span> is a measure you use to compare things fairly. This reading uses three: <strong>How many people did it reach? How long did it last? How deep did it go?</strong> \"How deep\" means how much it changed people's everyday lives, and who got to make the decisions.",
+          "Here are four effects of imperialism, one for each of the unit's big ideas: <strong>new rulers</strong>, <strong>a world economy built around the factories</strong>, <strong>pushback</strong>, and <strong>people on the move</strong>. Measure each one as you read."
         ],
         "callout": {
-          "label": "AP Skill, Causation",
-          "html": "The CED asks you to explain that <strong>industrial states expanded their empires and created new transoceanic relationships</strong>. Top responses distinguish a <em>long-term</em> cause (industrial capitalism's demand for materials and markets) from an <em>immediate</em> cause (great-power rivalry that set off the Scramble for Africa), and refuse to treat enabling technology as the motive. Explain the mechanism; do not merely list steamships and guns."
+          "label": "AP Thinking, Causation",
+          "html": "A list of effects is not an answer. The question says <strong>relative</strong>: which effects mattered <strong>more</strong>, which mattered <strong>less</strong>, and why. Every time you rank, name the yardstick you used."
         }
       },
       {
-        "label": "Comparison, KC-5.4 / KC-5.1",
-        "heading": "One System, Many Consequences: Effects Across the Colonized World",
+        "label": "Effect 1",
+        "heading": "New Rulers",
         "paragraphs": [
-          "Empire's first and most visible effect was to remake colonial economies around export. Across the colonized world, land and labor were redirected into the <span class=\"kt\">cash-crop economy</span>: Egyptian and Indian fields grew cotton for European mills, Malayan estates tapped rubber, and in King Leopold II's Congo Free State, villagers were forced under threat of mutilation to collect wild rubber. To move these commodities, colonizers built infrastructure, but infrastructure aimed at extraction, not local development. Railways in British India ran from interior growing regions to coastal ports rather than knitting local markets together. The <span class=\"kt\">Suez Canal</span>, opened in 1869, cut the sea route from Europe to Asia and became so strategically vital that Britain occupied Egypt in 1882 to control it. The pattern was consistent: colonial economies were reorganized to serve the industrial metropole.",
-          "The gains from this system were profoundly uneven, exactly as <strong>industrial capitalism produced uneven gains in standards of living</strong>. India offers the sharpest example. Before British rule it had been the world's leading producer of cotton textiles; British tariffs and mechanized competition drove <span class=\"kt\">deindustrialization</span>, as cheap Lancashire cloth flooded the subcontinent and many Indian weavers lost their livelihoods, though hand weaving survived on a smaller scale and historians weigh the causes differently. Wealth flowed toward the metropole while colonized regions supplied raw materials and bought finished goods. When commodity prices swung or harvests failed, colonial populations bore the cost: the late-nineteenth-century famines in India, worsened by export-first policies and official indifference, killed millions. Rising living standards in industrial Europe and stagnation or decline elsewhere were two sides of one integrated system.",
-          "Empire and global capitalism also transformed the scale and patterns of human migration. After Britain abolished slavery in its empire in the 1830s, planters turned to <span class=\"kt\">indentured servitude</span> to replace enslaved labor. Millions of workers, overwhelmingly from India and China, signed multi-year contracts and were shipped to plantations and mines across the globe: Indians to the sugar colonies of the Caribbean and to Natal, Mauritius, and Fiji; Chinese to Southeast Asia, Peru, Cuba, and the goldfields and railroads of North America. These movements created lasting diaspora communities far from home. Yet the same era produced racialized backlash: the United States passed the <span class=\"kt\">Chinese Exclusion Act</span> in 1882, and settler societies enacted comparable bans, revealing how migration and exclusion were bound together.",
-          "Imperial expansion did not go uncontested, and here effects diverged sharply by region. In 1857 the <span class=\"kt\">Sepoy Rebellion</span> spread across northern India; Britain crushed it but then abolished Company rule, governing India directly through the Crown thereafter, resistance reshaped the colonizer's own institutions. Elsewhere resistance succeeded outright: at the <span class=\"kt\">Battle of Adwa</span> in 1896, Emperor Menelik II's forces defeated an invading Italian army, keeping Ethiopia independent and making it a symbol for later anticolonial movements. In still other places, the shared experience of subjugation forged new political identities, as with the founding of the Indian National Congress in 1885. Comparing these outcomes shows that the <em>same</em> imperial pressure produced conquest in one place, humiliation of the colonizer in another, and the seeds of nationalism in a third."
+          "As industrial countries grew, they made their old empires bigger and took new colonies (Topic 6.2). In 1870 European states held mostly trading posts on Africa's coasts, apart from French Algeria and Britain's Cape Colony and Natal in the south. By 1914 only Ethiopia and Liberia were independent. Japan took Taiwan in 1895, and the United States took the Philippines in 1898.",
+          "<strong>How many?</strong> In British India around 1900, about a thousand British men at the top of the civil service, with Indian clerks and an army of mostly Indian soldiers, ruled about 230 million people directly. That is <span class=\"kt\">direct rule</span>: the colonial government itself made the laws and collected the taxes. Indian princes, under British oversight, ruled about 60 million more. Add Africa and Southeast Asia, and the people under new rulers numbered in the hundreds of millions.",
+          "<strong>How deep?</strong> New rulers decided the laws, the taxes and the borders, and the people who lived there were not asked: no African state was invited to the Berlin Conference, where European powers set rules for claiming Africa. Where conquest came hardest, it went deepest. In King Leopold's Congo, agents forced villages to bring in rubber, with beatings, hostage-taking and killing.",
+          "<strong>But not everywhere.</strong> China, the country with the most people in the world, kept its emperor. Argentina, independent since 1816, was no one's colony. New rulers reached hundreds of millions of people, but not the whole world."
         ],
         "callout": {
-          "label": "AP Skill, Comparison",
-          "html": "The CED notes that <strong>empires and global capitalism changed the patterns and scale of migration</strong> and produced <strong>uneven gains in standards of living</strong>. A strong comparative answer explains why the <em>same</em> imperial system produced different effects in different places, deindustrialization in India, indentured diasporas across the Caribbean and Pacific, and successful resistance at Adwa. Name the region-specific factor, not just the shared cause."
+          "label": "AP Thinking, Causation",
+          "html": "The College Board says industrial states \"expanded <strong>existing</strong> overseas empires and established <strong>new</strong> colonies.\" Both happened: British India grew larger, and most of Africa was taken new. Notice the limit too: some places changed without a new flag. Hold that thought for the next effect."
         }
       },
       {
-        "label": "Continuity and Change, KC-5.3 / KC-5.4",
-        "heading": "Weighing the Scales: What Mattered Most, and What Endured",
+        "label": "Effect 2",
+        "heading": "A World Economy Built Around the Factories",
         "paragraphs": [
-          "Faced with this sprawl of effects, a strong synthesis does not simply list everything empire changed. As you weigh <span class=\"kt\">relative significance</span>, the historian's task is to define criteria and then test the evidence against them. Which effects were broadest in reach, which endured the longest, which were most transformative, and which were foundational, that is, which made other effects possible? An effect that touched hundreds of millions and outlasted empire itself outweighs one that was dramatic but local and brief. A rebellion may be vivid, but the quiet, decades-long restructuring of an economy may matter more. Making that standard explicit, rather than quietly assuming it, is what separates a genuine argument from a catalog of facts. The remaining question is how change and continuity balance out across the whole imperial age.",
-          "The case for change is powerful. Never before had the world's economies been so tightly integrated into a single system, with raw materials, capital, manufactured goods, and people moving on an unprecedented scale. Industrial technology compressed distance; steamships and telegraph lines bound continents into one market and one information network. The political map was redrawn, most sharply in Africa, where the borders imposed after the Berlin Conference still shape states today. And migration reached a scale earlier centuries could not have imagined, seeding permanent communities on every inhabited continent and reshaping the ethnic makeup of whole societies from Trinidad to Malaya. New administrative states, standardized legal codes, and export-oriented infrastructure knit distant regions into the industrial economy for the first time. By 1900 the structures of a recognizably modern, interconnected world were in place, a genuine and lasting transformation.",
-          "Yet much that looked new rested on old foundations. The turn to indentured servitude was itself a continuity: <span class=\"kt\">coerced labor</span> did not end with abolition but changed form, as contracts replaced chains while the underlying practice of extracting cheap, controllable labor endured. The unequal exchange between resource-supplying peripheries and manufacturing cores echoed the mercantile empires of earlier centuries. Extraction, forced cultivation, and the concentration of profit in distant capitals were old imperial habits wearing industrial dress. Even resistance had deep roots, continuing centuries of revolt against outside domination. Recognizing these continuities keeps an argument honest: the years 1750 to 1900 accelerated and rescaled processes that were already underway, rather than inventing them from nothing.",
-          "So how should you weigh the scales? A defensible answer commits to a position, perhaps that empire's most significant effect was the creation of an integrated but deeply unequal global economy, and then defends it with criteria and evidence, while acknowledging the strongest counterpoint. You might argue that economic reorganization outweighs political conquest because it touched the most people and outlasted formal empire, then concede that the new national identities forged under colonial rule proved just as durable in the long run. The point is not to prove that empire was \"all change\" or \"all continuity,\" but to judge which effects mattered most and why. That disciplined weighing of causes, effects, and endurance is the core of historical thinking, and the through-line of the entire imperial age from 1750 to 1900."
+          "Factories needed raw materials, and growing industrial cities needed food. Together they turned region after region into an <span class=\"kt\">export economy</span>: a place that grew, gathered or dug a few products to sell abroad (Topic 6.4). Britain's imports of West African palm oil rose from under 200 tons a year in the late 1790s to more than 30,000 tons a year by the early 1850s. Rubber exports from the Congo were worth about £6,000 in 1886 and over £1,100,000 in 1900. Egypt grew cotton, Peru dug guano, South Africa mined diamonds, and Argentina shipped beef. The pattern was simple: <strong>raw goods out, finished goods back</strong>.",
+          "Whoever set the terms kept the advantage (Topic 6.5). India, once the world's great maker of cotton cloth, sent raw cotton to Britain and bought back British factory cloth. China kept its emperor but lost control of its own tariffs, the taxes on imports, after the Opium Wars. British money built Argentina's docks and, by the early 1900s, owned most of its railways. Egypt borrowed heavily, could not pay, and in 1882 was occupied by Britain.",
+          "The College Board says industrial capitalism raised the <span class=\"kt\">standard of living</span>, the comfort people could afford, \"for some.\" In the industrial countries, palm oil made soap and candles, and cotton cloth got cheap. Factories also kept improving how they made things, so goods such as cloth and soap became easier to find, cheaper, and came in more kinds. The words \"for some\" matter. The raw materials came from people in Egypt, the Niger Delta and the Congo, who mostly did not set the price.",
+          "<strong>How many?</strong> The most of any effect: it reached even lands that kept their own governments, like China and Argentina. <strong>How deep?</strong> It changed what people grew and what they bought, and the steps that earned the most, making the goods, shipping them and lending the money, stayed in Europe and the United States. <strong>How long?</strong> The pattern lasted, but single booms did not: the richest guano islands were dug out by the 1870s, and Asian plantations ended the Amazon's rubber boom by the 1910s."
         ],
         "callout": {
-          "label": "AP Skill, Argumentation",
-          "html": "The learning objective asks you to <strong>explain the relative significance of the effects of imperialism from 1750 to 1900</strong>. The word <em>relative</em> is the whole task: you must rank, not just describe. A top-scoring response states explicit criteria, reach, duration, transformative power, applies them to specific evidence, and then concedes a strong counterexample. That willingness to weigh competing effects is the complexity the exam rewards."
+          "label": "AP Thinking, Causation",
+          "html": "An effect can <strong>reach</strong> people without <strong>ruling</strong> them. That is why this effect can rank first by <strong>how many</strong>, even though new rulers went deeper where they came."
+        }
+      },
+      {
+        "label": "Effect 3",
+        "heading": "Pushback, and New States",
+        "paragraphs": [
+          "Empires pushed, and people pushed back (Topic 6.3). The College Board's Key Concept on \"revolution and rebellion\" begins with the revolutions of Unit 5, such as Haiti's, and in Unit 6 it also covers the movements and rebellions against empire. <span class=\"kt\">Resistance</span>, every way people pushed back against outside rule, was an effect of imperialism with results of its own.",
+          "<strong>Some fought.</strong> The East India Company's rule angered many people in northern India, and in 1857 its Indian soldiers and many others rose against it. The rising failed, and it still changed who governed India: in 1858 Parliament ended the Company's rule, and the Crown took over the government of British India. At Adwa on 1 March 1896, the army of Emperor Menelik II defeated an Italian army, and Ethiopia stayed independent.",
+          "<strong>Some built states</strong> at the edges of the empires, though not all of them in answer to empire. The Sokoto Caliphate in West Africa (from a holy war against the Hausa kings, begun in 1804) and the Zulu Kingdom in southern Africa grew mostly from causes of their own, before European rule reached them. The Cherokee Nation wrote its constitution in 1827 under pressure from settlers, and the Mahdist state in Sudan rose against Egyptian rule and lasted from 1885 to 1898. <strong>Some followed religious hope</strong>, and some of those movements broke the people who tried them, as the Xhosa Cattle-Killing did in 1856 and 1857. <strong>And some asked who had the right to rule.</strong> In December 1885, 72 delegates met in Bombay as the Indian National Congress, which in the next century would lead India's movement for independence.",
+          "<strong>How many?</strong> Many places and many forms, but most armed resistance was defeated. <strong>How deep?</strong> The biggest responses built, kept, changed or broke states. <strong>How long?</strong> In 1914 Ethiopia was one of only two independent African states, and the question the Congress asked outlasted British rule in India."
+        ],
+        "callout": {
+          "label": "AP Thinking, Causation",
+          "html": "Resistance that failed still changed something. Ask of each response: what did it <strong>build</strong>, <strong>keep</strong>, <strong>change</strong> or <strong>break</strong>?"
+        }
+      },
+      {
+        "label": "Effect 4",
+        "heading": "People on the Move",
+        "paragraphs": [
+          "Steamships, railways and a world economy that wanted workers moved more people, farther, than ever before (Topic 6.6). A historian who added up long-distance migrations from 1846 to 1940 found three great streams of roughly fifty million journeys each: Europeans to the Americas; Indians and southern Chinese to Southeast Asia, the shores of the Indian Ocean and the South Pacific; and northern Chinese, Russians, Koreans and Japanese to Manchuria, Siberia and Central Asia. Those counts run to 1940, the two Asian streams grew most after 1900, and some people made the trip more than once.",
+          "Many migrants chose to go. Many did not choose freely. More than a million Indians went overseas between 1834 and 1917 under <span class=\"kt\">indenture</span>, a contract that bound a worker to one employer for a set number of years in return for the voyage.",
+          "Migration changed both ends of the journey (Topic 6.7). At home in Sicily and Taishan, women took on roles that men had held. Where migrants arrived, they built <span class=\"kt\">ethnic enclaves</span>, neighborhoods that carried their language, faith and food into a new place, from San Francisco to Singapore. And many receiving societies built walls of law, from the Chinese Exclusion Act in the United States (1882) to Australia's dictation test (1901).",
+          "<strong>How many?</strong> Tens of millions of journeys by 1900, and more after: fewer people than the hundreds of millions who got new rulers, though one migration also changed the village a migrant left. <strong>How deep?</strong> It changed families at both ends. <strong>How long?</strong> San Francisco's Chinatown is still there."
+        ],
+        "callout": {
+          "label": "AP Thinking, Causation",
+          "html": "Migration was caused by the other effects as much as it caused change: the plantations and mines of the world economy needed workers. Keep that in mind for the next section."
+        }
+      },
+      {
+        "label": "Weigh It",
+        "heading": "The Ranking Changes with the Yardstick",
+        "paragraphs": [
+          "Now put the four effects on the three yardsticks. By <strong>how many people</strong>, the world economy comes first: it reached lands that kept their own governments. By <strong>how deep</strong>, new rulers come first where conquest came: people lost the right to make their own laws. By <strong>how long</strong>, it is close: the pattern of trade, the Congress's question and the enclaves all outlasted 1900.",
+          "The effects were also tied together. Factories wanted raw materials and buyers. States and companies took land and set terms to get them. People pushed back. And plantations and mines that needed workers pulled millions of migrants, many of them indentured after slavery ended. So the world economy <strong>helped set off</strong> the other effects. That is one more reason to rank it high, but it is a reason you have to argue, not a fact you can look up."
+        ],
+        "callout": {
+          "label": "AP Thinking, Causation",
+          "html": "When one effect helped cause the others, that is evidence of its significance. Say it as a chain: \"Because ___, ___, which led to ___.\""
+        }
+      },
+      {
+        "label": "Make the Argument",
+        "heading": "Let the Evidence Argue Back",
+        "paragraphs": [
+          "The College Board wants an argument, so test one. Here is a claim: <em>The most significant effect of imperialism was a new world economy built around the factories, because it reached the most people.</em> A historian tests a claim three ways.",
+          "<span class=\"kt\">Corroborate</span>: find other evidence that agrees, from other places. The economy reached China and Argentina, which kept their own governments, and Egypt, the Niger Delta and the Congo, on another continent. The claim holds up across several regions.",
+          "<span class=\"kt\">Qualify</span>: find the evidence that argues back, and limit the claim to fit it. Reaching people is not the same as ruling them. Where conquest came, as in the Congo and India, new rulers went deeper: they decided the laws and the taxes, and in the Congo they forced the work. And the gains went only \"for some.\"",
+          "<span class=\"kt\">Modify</span>: rewrite the claim so it fits all the evidence. Keep the yardstick, and build the limit into the claim: the economy reached the most people, but where it came with conquest, new rulers went deeper. The rewritten claim is longer, and it is <strong>stronger</strong>, because it says what the evidence says, including the part that argued back. Now it is your turn, with a different effect: new rulers, pushback, or people on the move.",
+          "Other rankings can be defended. You could argue that new rulers mattered most, because they went deepest where they came; that migration did, because it changed both ends and is still visible today; or that pushback did, because the Congress's question led to independence. A ranking is defended by its yardstick and its evidence, not by being the one right answer. The empires were built in competition, and by 1914 that competition helped push the powers toward war. That is Unit 7."
+        ],
+        "callout": {
+          "label": "AP Thinking, Argumentation",
+          "html": "Use this sentence frame, adapted from the College Board's, then test it: <strong>While imperialism had many effects, including ___, the most significant was ___ because ___.</strong> Add one piece of evidence that argues back, and rewrite your sentence to fit it."
         }
       }
     ],
-    "takeaway": "Topic 6.8 is Unit 6 in a single argument. First, sort the causes: industrial capitalism was the long-term driver, great-power rivalry the immediate trigger, and technology only the enabler, never confuse them. Second, trace the effects and notice how unevenly they landed: cash-crop economies and deindustrialization, indentured diasporas, the Sepoy Rebellion, and the victory at Adwa were all products of one system. Third, weigh significance, rank effects by reach, duration, and transformative power, and hold genuine change against durable continuity. Do that, and you are reasoning like a historian about the whole imperial age from 1750 to 1900.",
+    "takeaway": "Between 1750 and 1900 imperialism had four big effects. New rulers governed hundreds of millions of people, from India to almost all of Africa. A world economy built around the factories reached even lands that kept their own governments, like China and Argentina, and raised the standard of living for some. Pushback built, kept, changed or broke states, from Adwa to the Indian National Congress. And tens of millions of journeys changed both ends of the migrants' route. Which mattered most depends on the yardstick: by how many people, the economy; by how deep, new rulers where conquest came. The effects were tied together, and a strong argument corroborates its claim, qualifies it with the evidence that argues back, and modifies it to fit. Weigh it, don't list it.",
     "questions": [
       {
-        "skill": "Evidence Usage",
-        "text": "Choose ONE specific effect of imperialism from the reading, for example, the deindustrialization of India, the Congo rubber system, indentured migration, or the Battle of Adwa, and use it as evidence to support a claim about how empire reshaped a region. State clearly what your example proves and what it does not."
+        "skill": "Causation",
+        "text": "Choose ONE of the four effects. Measure it with TWO of the three yardsticks (how many, how long, how deep), using one piece of evidence from the reading for each.",
+        "placeholder": "The effect I chose is ___. By how ___, it ___, because ___. By how ___, it ___, because ___."
       },
       {
         "skill": "Causation",
-        "text": "Distinguish a long-term cause of imperial expansion from an immediate one, and explain why technology should be treated as an enabling rather than a driving cause. How would confusing these categories lead to a weaker historical argument?"
+        "text": "Explain how one effect of imperialism helped cause another. Use one example from the reading.",
+        "placeholder": "Because ___, ___, which led to ___. For example..."
       },
       {
         "skill": "Argumentation",
-        "text": "Make a defensible claim about the relative significance of imperialism's effects: which effect mattered most from 1750 to 1900, and why? State your criteria, defend the claim with evidence from across Unit 6, and identify one continuity that complicates the story."
+        "text": "Choose new rulers, pushback, or people on the move (the reading argued the world economy for you). Finish the sentence: While imperialism had many effects, including ___, the most significant was ___ because ___. Then give one piece of evidence that argues back against your answer.",
+        "placeholder": "While imperialism had many effects, including ___, the most significant was ___ because ___. One piece of evidence that argues back is ___."
       }
     ]
   },
