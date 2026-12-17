@@ -332,7 +332,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "Germany was also building a battle fleet. Britain depended on its navy to protect its islands and its empire, so it answered with a new kind of battleship, HMS <em>Dreadnought</em>, in 1906, and raced to build more of them than Germany could. This <span class=\"kt\">naval race</span> was a contest for power at sea. Britain stayed ahead, but it now saw Germany as its main rival."
+            "html": "Germany was also building a battle fleet. Britain depended on its navy to protect its islands and its empire, so it launched a new kind of battleship, HMS <em>Dreadnought</em>, in 1906, and raced to build more of them than Germany could. This <span class=\"kt\">naval race</span> was a contest for power at sea. Britain stayed ahead, but it now saw Germany as its main rival."
           },
           {
             "type": "pull",
@@ -341,7 +341,7 @@ module.exports = {
         ],
         "callout": {
           "label": "AP Thinking, Causation",
-          "raw": "<p><strong>A cause needs a mechanism.</strong> \"Imperialism caused World War I\" is too thin. Say how it worked: \"Competing for colonies brought Germany and France near war over Morocco twice, and each crisis pushed Britain and France closer together, so the great powers came to see each other as rivals.\"</p>"
+          "raw": "<p><strong>A cause needs a mechanism.</strong> \"Imperialism caused World War I\" is too thin. Say how it worked. You did this in Unit 6: \"Industry caused imperialism\" is a label, but \"British factories needed rubber, cotton and palm oil they could not grow at home, <em>so</em> Britain wanted to control the places that grew them\" is a mechanism. Do the same for each cause in this reading: what did it make someone want, fear or do?</p>"
         }
       },
       {
@@ -355,7 +355,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "The hottest quarrel was in the <span class=\"kt\">Balkans</span>, the mountainous southeast corner of Europe, where the Ottoman Empire had been losing land for a century (Topic 7.1). Austria-Hungary had run Bosnia since 1878, and in 1908 it annexed it, making it officially part of the empire. Next door, Serbia wanted Bosnia's South Slavs, people who spoke a language close to its own, in a bigger Serbia, and it was furious. Russia, Serbia's protector, had to back down when Germany stood by Austria-Hungary."
+            "html": "The hottest quarrel was in the <span class=\"kt\">Balkans</span>, the mountainous southeast corner of Europe, where the Ottoman Empire had been losing land for a century (Topic 7.1). Austria-Hungary had run Bosnia since 1878, and in 1908 it annexed it, making it officially part of the empire. Next door, Serbia wanted Bosnia's South Slavs, people who spoke the same language as Serbs, in a bigger Serbia, and it was furious. In 1909 Russia, Serbia's protector, had to back down when Germany stood by Austria-Hungary."
           },
           {
             "type": "p",
@@ -405,7 +405,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "In the Balkans it meant peoples who wanted a nation of their own. Gavrilo Princip belonged to Young Bosnia, a group of students who wanted Bosnia's South Slavs out of Austria-Hungary and joined to Serbia. Officers of a secret Serbian society called the Black Hand gave Princip and his friends pistols and bombs."
+            "html": "In the Balkans it meant peoples who wanted a nation of their own. Gavrilo Princip belonged to Young Bosnia, a group of students who wanted Bosnia's South Slavs out of Austria-Hungary and united with Serbia and the other South Slavs. Officers of a secret Serbian society called the Black Hand gave Princip and his friends pistols and bombs."
           },
           {
             "type": "p",
@@ -436,11 +436,11 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "On 23 July Austria-Hungary sent Serbia an <span class=\"kt\">ultimatum</span>, a list of demands with a deadline: 48 hours. Its leaders expected Serbia to refuse. On 25 July Serbia accepted most of the demands but refused one: it would not let Austro-Hungarian officials take part in an investigation inside Serbia. Austria-Hungary broke off relations, and on 28 July it declared war on Serbia."
+            "html": "On 23 July Austria-Hungary sent Serbia an <span class=\"kt\">ultimatum</span>, a list of demands with a deadline: 48 hours. Its leaders expected Serbia to refuse. On 25 July Serbia's reply was polite and accepted some demands, many of them only with conditions, but it refused to let Austro-Hungarian officials take part in an investigation inside Serbia. Austria-Hungary broke off relations, and on 28 July it declared war on Serbia."
           },
           {
             "type": "p",
-            "html": "Now the web of promises pulled. Russia backed Serbia, and on 30 July it ordered its whole army to mobilize. On 1 August Germany declared war on Russia, and France, Russia's ally, began to mobilize. On 3 August Germany declared war on France. On 4 August German armies crossed into Belgium on their way to France. Britain had promised in 1839 to protect Belgium's neutrality, and that night Britain declared war on Germany."
+            "html": "Now the web of promises pulled. Russia backed Serbia, and on 30 July it ordered its whole army to mobilize. On 1 August Germany declared war on Russia, and France, Russia's ally, began to mobilize. On 3 August Germany declared war on France. On 4 August German armies crossed into Belgium on their way to France. Britain was one of the powers that had guaranteed Belgium's neutrality in 1839, and that night Britain declared war on Germany."
           },
           {
             "type": "p",
@@ -449,7 +449,7 @@ module.exports = {
         ],
         "callout": {
           "label": "AP Thinking, Developments and Processes",
-          "raw": "<p><strong>Explain a process, not a list.</strong> A process is a chain in which each step causes the next. Link the steps with words like <em>so</em>, <em>because</em> and <em>which led to</em>: \"Germany promised to back Austria-Hungary, <em>so</em> Austria-Hungary sent Serbia an ultimatum it expected Serbia to refuse. Russia backed Serbia and mobilized, <em>which led</em> Germany, with its plan to strike France first, to declare war on Russia and then on France.\"</p>"
+          "raw": "<p><strong>Explain a process, not a list.</strong> A process is a chain in which each step causes the next. Link the steps with words like <em>so</em>, <em>because</em> and <em>which led to</em>. Try it on a hallway fight: \"One student shoved another, <em>so</em> a friend jumped in. <em>Because</em> that friend jumped in, a friend of the first student joined, <em>which led to</em> a fight of ten.\" Each step names who chose to act and why it set off the next one. The five weeks of 1914 work the same way.</p>"
         }
       },
       {
@@ -459,7 +459,7 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "Because the great powers were empires, a European war became a world war almost at once. When Britain declared war, India, Canada, Australia, New Zealand and South Africa were at war too, because Britain spoke for them. In August, British and French colonial troops invaded the German colony of Togoland in West Africa. Japan, Britain's ally, declared war on Germany on 23 August and took Germany's colonies in China and the Pacific. At the end of October the Ottoman Empire joined Germany, and the war spread to the Middle East. In September, soldiers of the Indian Army landed at Marseille, in southern France, to fight in Europe."
+            "html": "Because the great powers were empires, a European war became a world war almost at once. When Britain declared war, India, Canada, Australia, New Zealand and South Africa were at war too, because Britain spoke for them. In August, British and French colonial troops invaded the German colony of Togoland in West Africa. Japan, Britain's ally, declared war on Germany on 23 August and took Germany's base in China and its islands in the north Pacific; Australia and New Zealand took Germany's other Pacific colonies. At the end of October the Ottoman Empire joined Germany, and the war spread to the Middle East. In September, soldiers of the Indian Army landed at Marseille, in southern France, to fight in Europe."
           },
           {
             "type": "p",
@@ -467,7 +467,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "The war's consequences are the story of the topics that follow. About 9 million soldiers were killed (Topic 7.3). Four empires fell: the Russian, German, Austro-Hungarian and Ottoman (Topic 7.1 told two of those stories). Britain and France took over Germany's colonies and the Ottomans' Arab lands (Topic 7.5). Europe came out of the war deep in debt (Topic 7.4). And the peace itself helped cause the next war (Topic 7.6)."
+            "html": "The war's consequences are the story of the topics that follow. About 9 million soldiers were killed (Topic 7.3). Four empires fell: the Russian, German, Austro-Hungarian and Ottoman (Topic 7.1 told two of those stories). Germany's colonies were divided among the winners, including Britain, France, Japan and Britain's dominions, and Britain and France took the Ottomans' Arab lands (Topic 7.5). Europe came out of the war deep in debt (Topic 7.4). And the peace itself helped cause the next war (Topic 7.6)."
           }
         ],
         "callout": {

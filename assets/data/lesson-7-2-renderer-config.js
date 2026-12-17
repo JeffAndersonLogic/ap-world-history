@@ -77,7 +77,7 @@
       { label: 'The decision', text: 'Name who decided it. A government, a leader or a general staff made a choice; say what they chose.' },
       { label: 'The cause at work', text: 'Name which of the four causes this step shows, and explain how it led to the next step.' }
     ],
-    prompt: 'Explain how the war between Austria-Hungary and Serbia became a war of all the great powers. Use at least three steps, in order, and for each step name the decision and the cause at work. Harder option: explain the next part of the process, how a war that began in Europe was being fought in Africa and the Pacific by the end of 1914.'
+    prompt: 'Explain how the war between Austria-Hungary and Serbia became a war of every great power in Europe but Italy. Use at least three steps, in order, and for each step name the decision and the cause at work. Harder option: explain the next part of the process, how a war that began in Europe was being fought in Africa and the Pacific by the end of 1914.'
   };
 
   lesson.checkpoints = [
@@ -146,14 +146,14 @@
       title: 'Der Stänker (The Troublemaker), 1914',
       url: '../assets/images/commons/kladderadatsch-1914-der-stanker-e4941e.png',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:Kladderadatsch_1914_Der_St%C3%A4nker.png',
-      caption: 'A five-panel caricature by Willibald Krain in the Berlin satirical weekly Kladderadatsch, 9 August 1914, drawn for German readers in the first week of the war. The captions, translated from the German: panels 1 and 2, "The neighbors (every five minutes): This really cannot go on any longer!"; panel 3, "Austria: Pull the knife out at once!"; panel 4, "(The Russian suddenly turns out the light)"; panel 5, "Everyone shouts at once, full of misunderstanding: Out with the knife! At the noise a new guest comes running." A cartoon takes a side; it is not a record of what happened.',
-      prompt: 'NOTICE who the cartoonist draws as the small troublemaker at the table, what happens to the Austrian soldier, and what the Russian does in panel 4. INFER what German readers in August 1914 were meant to believe about who started the war and who made it spread. What can a cartoon like this show about nationalism, and what can it not show about the decisions made in July?'
+      caption: 'A five-panel caricature by Willibald Krain in the Berlin satirical weekly Kladderadatsch, 9 August 1914, drawn for German readers in the first week of the war. The captions, translated from the German: panels 1 and 2, "The neighbors (every five minutes): This really cannot go on any longer!"; panel 3, "Austria: Pull the knife out at once!"; panel 4, "(The Russian suddenly turns out the light)"; panel 5, "Everyone shouts at once, full of misunderstanding: Out with the knife! At the noise a new guest comes running." German readers would have recognized the small troublemaker as Serbia. A cartoon takes a side; it is not a record of what happened.',
+      prompt: 'NOTICE what the small troublemaker (Serbia) does at the table, what happens to the Austrian soldier, and what the Russian does in panel 4. INFER what German readers in August 1914 were meant to believe about who started the war and who made it spread. What can a cartoon like this show about nationalism, and what can it not show about the decisions made in July?'
     },
     {
       title: 'France orders general mobilization, 1 August 1914',
       url: '../assets/images/commons/ordre-de-mobilisation-generale-affiche-imprimerie-nationale-1er-aout-1-ed58c5.jpg',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:Ordre_de_mobilisation_g%C3%A9n%C3%A9rale._Affiche._Imprimerie_nationale._%281er_ao%C3%BBt_1914%29._%2812085204525%29.jpg',
-      caption: 'Poster ordering the general mobilization of the French army and navy, posted across France on 1 August 1914. The printer\'s line at the bottom reads 1904; the date was written in by hand: "Le premier jour de la mobilisation est le dimanche deux août 1914" ("The first day of mobilization is Sunday, 2 August 1914"). Bibliothèque de Documentation Internationale Contemporaine, public domain.',
+      caption: 'Poster ordering the general mobilization of the French army and navy, posted across France on 1 August 1914. The printer\'s line at the bottom reads 1904; the date was written in by hand: "Le premier jour de la mobilisation est le dimanche deux août 1914" ("The first day of mobilization is Sunday, 2 August 1914"). Scan by the BDIC (now La contemporaine), Nanterre, via Wikimedia Commons, CC BY 2.0.',
       prompt: 'NOTICE which words were printed and which were written in by hand, and who the order calls up (find TOUS LES HOMMES, "all men", and TROUPES COLONIALES, "colonial troops"). INFER what a poster printed years ahead, with only the date left blank, tells you about how ready the great powers were for war. Which step of the five weeks is this, and what did Germany do the same day?'
     }
   ];

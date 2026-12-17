@@ -252,7 +252,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
     },
     {
       "kind": "near-misses",
-      "eyebrow": "III · Quarrels over Land · Close Calls",
+      "eyebrow": "II and III · Close Calls",
       "title": "Four crises were settled. The fifth was not.",
       "kc": "KC-6.2.IV.B.i",
       "template": {
@@ -378,6 +378,11 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "label": "1882"
           },
           {
+            "from": "ah",
+            "to": "it",
+            "type": "alliance"
+          },
+          {
             "from": "fr",
             "to": "ru",
             "type": "alliance",
@@ -462,7 +467,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "name": "Young Bosnia",
             "label": "It meant",
-            "priority": "A nation of their own: Bosnia's **South Slavs** out of Austria-Hungary and joined to Serbia",
+            "priority": "A nation of their own: Bosnia's **South Slavs** out of Austria-Hungary and united with the other South Slavs",
             "responseLabel": "So",
             "response": "Officers of the Black Hand, a secret Serbian society, gave them **pistols and bombs**"
           },
@@ -549,7 +554,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "date": "1914-07-25",
             "tone": "decision",
-            "label": "Serbia refuses one demand"
+            "label": "Serbia's reply: conditions, one refusal"
           },
           {
             "date": "1914-07-28",
@@ -618,7 +623,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "from": "Belgrade",
             "to": "Vienna",
             "key": true,
-            "text": "Serbia accepts most of the demands but **refuses** Austro-Hungarian officials in its investigation.",
+            "text": "A polite reply: some demands accepted, many with conditions; it **refuses** Austro-Hungarian officials in its investigation.",
             "effect": "Relations broken; **war on Serbia** on 28 July."
           },
           {
@@ -671,8 +676,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
     {
       "kind": "scale-ladder",
       "eyebrow": "VII · A World War",
-      "title": "Because the powers were empires, the war went global.",
-      "footer": "Imperialism built the tension. Now the **empires** carried the war around the world.",
+      "title": "Empires carried the war around the world.",
+      "footer": "Imperialism built the tension; the **empires** spread the war.",
       "kc": "KC-6.2.IV.B.i",
       "template": {
         "levels": [
@@ -684,12 +689,12 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "label": "The empires",
             "change": "August and September",
-            "connection": "**India, Canada, Australia, New Zealand and South Africa** at war with Britain. Fighting in German **Togoland**, West Africa. Indian Army soldiers land at **Marseille**."
+            "connection": "**India, Canada, Australia, New Zealand** and **South Africa** join Britain's war. Fighting in German **Togoland**."
           },
           {
-            "label": "Allies far away",
+            "label": "Beyond Europe",
             "change": "23 August and late October",
-            "connection": "**Japan** takes Germany's colonies in China and the Pacific. The **Ottoman Empire** joins Germany."
+            "connection": "**Japan** declares war; later takes Germany's base in China and north Pacific islands. The **Ottoman Empire** joins Germany."
           }
         ]
       }
@@ -715,7 +720,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "year": 1918,
             "label": "1917 to 1922",
-            "text": "Four empires fall: Russian, German, Austro-Hungarian, Ottoman (Topic 7.1)"
+            "text": "Four empires fall: Russian, German, Austro-Hungarian, Ottoman (Russian and Ottoman: Topic 7.1)"
           },
           {
             "year": 1920,
@@ -840,7 +845,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "code": "Module 07",
             "name": "Evidence Lab",
-            "note": "A map, a poster, cartoons and an illustration from 1914.",
+            "note": "Two maps (one modern), a poster, two cartoons and an illustration, 1892 to 1914.",
             "url": "../unit-7/lesson-7-2-causes-wwi.html#modules"
           },
           {

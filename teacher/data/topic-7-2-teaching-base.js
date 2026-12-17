@@ -331,7 +331,7 @@ window.BEHISTORICAL_TEACHING = {
           'Question 01 is Causation (empire built the tension and spread the war); question 02 is Developments and Processes (four steps of July 1914, in order, and the cause at work in one); question 03 is Causation (which escalator did the most). The answers reach Canvas through Gather All My Work.'
         ],
         ask: 'Who was Gavrilo Princip, and what did he want?',
-        listenFor: 'A nineteen-year-old Bosnian student in Young Bosnia, who wanted Bosnia\'s South Slavs out of Austria-Hungary and joined to Serbia.'
+        listenFor: 'A nineteen-year-old Bosnian student in Young Bosnia, who wanted Bosnia\'s South Slavs out of Austria-Hungary and united with Serbia and the other South Slavs.'
       }
     },
     {
@@ -493,7 +493,7 @@ window.BEHISTORICAL_TEACHING = {
       }
     },
     {
-      phase: 'nearmisses', kind: 'near-misses', eyebrow: 'III · Quarrels over Land · Close Calls',
+      phase: 'nearmisses', kind: 'near-misses', eyebrow: 'II and III · Close Calls',
       kc: 'KC-6.2.IV.B.i', title: 'Four crises were settled. The fifth was not.',
       template: {
         crises: [
@@ -543,6 +543,7 @@ window.BEHISTORICAL_TEACHING = {
         links: [
           { from: 'de', to: 'ah', type: 'alliance', label: '1879' },
           { from: 'de', to: 'it', type: 'alliance', label: '1882' },
+          { from: 'ah', to: 'it', type: 'alliance' },
           { from: 'fr', to: 'ru', type: 'alliance', label: '1894', dx: -92, dy: 30 },
           { from: 'gb', to: 'fr', type: 'understanding', label: '1904' },
           { from: 'gb', to: 'ru', type: 'understanding', label: '1907' },
@@ -574,7 +575,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         ask: 'Which line on the web was not a promise to fight, and why did that matter in July 1914?',
         listenFor: 'Britain\'s understandings with France and Russia. Germany could hope Britain would stay out, so it was less careful.',
-        avoid: 'Avoid "the alliances made war automatic." Italy stayed out, and Britain came in over Belgium, not over a promise to France.'
+        avoid: 'Avoid "the alliances made war automatic." Italy stayed out, and Britain had no treaty promising to fight for France: the invasion of Belgium carried a divided cabinet into war, though Britain\'s interest in not letting France be beaten mattered too.'
       }
     },
     {
@@ -615,7 +616,7 @@ window.BEHISTORICAL_TEACHING = {
       footer: '**Nationalism**: fierce loyalty to one\'s nation, or the wish for a nation of one\'s own.',
       template: {
         voices: [
-          { name: 'Young Bosnia', label: 'It meant', priority: 'A nation of their own: Bosnia\'s **South Slavs** out of Austria-Hungary and joined to Serbia', responseLabel: 'So', response: 'Officers of the Black Hand, a secret Serbian society, gave them **pistols and bombs**' },
+          { name: 'Young Bosnia', label: 'It meant', priority: 'A nation of their own: Bosnia\'s **South Slavs** out of Austria-Hungary and united with the other South Slavs', responseLabel: 'So', response: 'Officers of the Black Hand, a secret Serbian society, gave them **pistols and bombs**' },
           { name: 'Austria-Hungary', label: 'It meant', priority: 'A danger: an empire of Germans, Hungarians, Czechs, Poles, Croats, Serbs and more', responseLabel: 'So', response: 'If the South Slavs broke away, **others might follow**' },
           { name: 'The great powers', label: 'It meant', priority: 'Pride: newspapers that sneered at rival nations', responseLabel: 'So', response: 'Backing down looked like **weakness**, and could cost a great power its place' }
         ]
@@ -631,7 +632,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         land: [
           'Nationalism, fierce loyalty to and pride in one\'s nation, ran through all of it, and it meant different things to different people.',
-          'In the Balkans it meant peoples who wanted a nation of their own. Gavrilo Princip belonged to Young Bosnia, a group of students who wanted Bosnia\'s South Slavs out of Austria-Hungary and joined to Serbia. Officers of a secret Serbian society called the Black Hand gave Princip and his friends pistols and bombs. How much the Serbian government knew is still argued; say so if asked.',
+          'In the Balkans it meant peoples who wanted a nation of their own. Gavrilo Princip belonged to Young Bosnia, a group of students who wanted Bosnia\'s South Slavs out of Austria-Hungary and united with Serbia and the other South Slavs. Officers of a secret Serbian society called the Black Hand gave Princip and his friends pistols and bombs. How much the Serbian government knew is still argued; say so if asked.',
           'To the rulers of Austria-Hungary that same nationalism was a threat. Their empire held Germans, Hungarians, Czechs, Poles, Croats, Serbs and many other peoples. If the South Slavs broke away, others might follow.',
           'Among the great powers, nationalism meant pride. Newspapers sneered at rival nations, and leaders believed that backing down in a crisis would make their country look weak and cost it its place as a great power.'
         ],
@@ -666,8 +667,8 @@ window.BEHISTORICAL_TEACHING = {
           'Nationalism worked from the top and from below. Leaders believed that backing down would make their country look weak; in July 1914, few were willing to be the one who backed down.',
           'Some crowds cheered in Berlin, Paris, London and St Petersburg, and those photographs are famous. Historians who have read the diaries, letters and local reports find that many people, in towns and in the countryside, met the news with worry and fear. Millions of men answered the call-up all the same.'
         ],
-        ask: 'Look at the faces. Did everyone welcome the war?',
-        listenFor: 'No. Some look eager, some worried. The cheering crowds were real, but they were not everyone.',
+        ask: 'Did everyone welcome the war? What do historians find when they read diaries, letters and local reports?',
+        listenFor: 'No. Some crowds cheered in the capitals, but many people met the news with worry. The picture sets the scene; the evidence is in the diaries and reports.',
         avoid: 'Avoid "Europe went to war cheering." It is one part of the picture, not all of it.'
       }
     },
@@ -681,7 +682,7 @@ window.BEHISTORICAL_TEACHING = {
           { date: '1914-07-05', tone: 'promise', label: 'The Kaiser promises support' },
           { date: '1914-07-06', tone: 'promise', label: 'Blank Check telegram' },
           { date: '1914-07-23', tone: 'decision', label: 'Ultimatum: 48 hours' },
-          { date: '1914-07-25', tone: 'decision', label: 'Serbia refuses one demand' },
+          { date: '1914-07-25', tone: 'decision', label: 'Serbia\'s reply: conditions, one refusal' },
           { date: '1914-07-28', tone: 'war', label: 'War on Serbia' },
           { date: '1914-07-30', tone: 'decision', label: 'Russia mobilizes' },
           { date: '1914-08-01', tone: 'war', label: 'Germany: war on Russia' },
@@ -744,7 +745,7 @@ window.BEHISTORICAL_TEACHING = {
       template: {
         messages: [
           { date: '23 July', from: 'Vienna', to: 'Belgrade', text: 'Ten demands and an answer in **48 hours**, including Austro-Hungarian officials in Serbia\'s investigation.', effect: 'Vienna\'s leaders **expected a refusal**.' },
-          { date: '25 July', from: 'Belgrade', to: 'Vienna', key: true, text: 'Serbia accepts most of the demands but **refuses** Austro-Hungarian officials in its investigation.', effect: 'Relations broken; **war on Serbia** on 28 July.' },
+          { date: '25 July', from: 'Belgrade', to: 'Vienna', key: true, text: 'A polite reply: some demands accepted, many with conditions; it **refuses** Austro-Hungarian officials in its investigation.', effect: 'Relations broken; **war on Serbia** on 28 July.' },
           { date: '30 July', from: 'St Petersburg', to: 'the army', text: 'Russia orders **general mobilization**: its whole army.', effect: 'Germany demands it stop, then declares **war on Russia**, 1 August.' },
           { date: '1 August', from: 'Paris', to: 'the army', text: 'France, Russia\'s ally, orders **general mobilization**.', effect: 'Germany declares **war on France**, 3 August.' },
           { date: '4 August', from: 'London', to: 'Berlin', text: 'Britain demands that Germany **respect Belgium\'s neutrality**, with an answer that night.', effect: 'No promise comes. **Britain is at war** with Germany.' }
@@ -756,14 +757,14 @@ window.BEHISTORICAL_TEACHING = {
         keys: [
           'Model 1.B: step, decision, cause',
           'Ultimatum: Vienna expected refusal (its aim)',
-          'Serbia refused one demand',
+          'Serbia: conditions, one refusal',
           'Russia: general mobilization, 30 July',
           'Germany: war on Russia 1 August, France 3 August',
           'Belgium, 4 August: Britain in'
         ],
         land: [
           'Model the skill out loud, one slip at a time: say the step, the decision that made it, and which cause is at work. Then let students do the next one.',
-          '23 July: Austria-Hungary sent Serbia an ultimatum with 48 hours to answer. Its leaders expected, and largely wanted, a refusal, so they would have a reason for war. (Cause: quarrels over land, and Austria-Hungary\'s fear of Serbian nationalism.) 25 July: Serbia accepted most of the demands but would not let Austro-Hungarian officials take part in an investigation inside Serbia. Austria-Hungary broke off relations, and on 28 July declared war on Serbia.',
+          '23 July: Austria-Hungary sent Serbia an ultimatum with 48 hours to answer. Its leaders expected, and largely wanted, a refusal, so they would have a reason for war. (Cause: quarrels over land, and Austria-Hungary\'s fear of Serbian nationalism.) 25 July: Serbia\'s reply was polite and accepted some demands, many of them only with conditions, but it refused to let Austro-Hungarian officials take part in an investigation inside Serbia. Austria-Hungary broke off relations, and on 28 July declared war on Serbia.',
           '30 July: Russia, backing Serbia and unwilling to back down again, ordered its whole army to mobilize. (Causes: the web of promises and pride.) Germany demanded that Russia stop, and on 1 August declared war on Russia. France, Russia\'s ally, mobilized the same day, and on 3 August Germany declared war on France. (Cause: the web of promises, and the war plan.)',
           '4 August: German armies crossed into Belgium on their way to France. Britain, which had guaranteed Belgium\'s neutrality in 1839, demanded that Germany respect it. No promise came, and that night Britain declared war on Germany.',
           'The slips are summaries, and the slide says so; only the Blank Check is quoted.'
@@ -804,13 +805,13 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       phase: 'world', kind: 'scale-ladder', eyebrow: 'VII · A World War',
-      kc: 'KC-6.2.IV.B.i', title: 'Because the powers were empires, the war went global.',
-      footer: 'Imperialism built the tension. Now the **empires** carried the war around the world.',
+      kc: 'KC-6.2.IV.B.i', title: 'Empires carried the war around the world.',
+      footer: 'Imperialism built the tension; the **empires** spread the war.',
       template: {
         levels: [
           { label: 'Europe', change: '28 July to 4 August', connection: 'Every great power in Europe but **Italy** at war.' },
-          { label: 'The empires', change: 'August and September', connection: '**India, Canada, Australia, New Zealand and South Africa** at war with Britain. Fighting in German **Togoland**, West Africa. Indian Army soldiers land at **Marseille**.' },
-          { label: 'Allies far away', change: '23 August and late October', connection: '**Japan** takes Germany\'s colonies in China and the Pacific. The **Ottoman Empire** joins Germany.' }
+          { label: 'The empires', change: 'August and September', connection: '**India, Canada, Australia, New Zealand** and **South Africa** join Britain\'s war. Fighting in German **Togoland**.' },
+          { label: 'Beyond Europe', change: '23 August and late October', connection: '**Japan** declares war; later takes Germany\'s base in China and north Pacific islands. The **Ottoman Empire** joins Germany.' }
         ]
       },
       notes: {
@@ -825,7 +826,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         land: [
           'Because the great powers were empires, a European war became a world war almost at once. When Britain declared war, India, Canada, Australia, New Zealand and South Africa were at war too, because Britain spoke for them.',
-          'In August British and French colonial troops invaded the German colony of Togoland in West Africa. Japan, Britain\'s ally, declared war on Germany on 23 August and took Germany\'s colonies in China and the Pacific. At the end of October the Ottoman Empire joined Germany, and the war spread to the Middle East. In September soldiers of the Indian Army landed at Marseille, in southern France, to fight in Europe.',
+          'In August British and French colonial troops invaded the German colony of Togoland in West Africa. Japan, Britain\'s ally, declared war on Germany on 23 August and took Germany\'s base in China and its islands in the north Pacific; Australia and New Zealand took the rest of Germany\'s Pacific colonies. At the end of October the Ottoman Empire joined Germany, and the war spread to the Middle East. In September soldiers of the Indian Army landed at Marseille, in southern France, to fight in Europe.',
           'This closes the loop on the Key Concept: sentence one (imperialist expansion) built the tension, and at the end the empires carry the war around the world.'
         ],
         ask: 'Why did a war that began over Serbia reach West Africa and the Pacific within weeks?',
@@ -841,7 +842,7 @@ window.BEHISTORICAL_TEACHING = {
         range: [1914, 1925], tick: 1,
         events: [
           { year: 1916, label: '1914 to 1918', text: 'About 9 million soldiers killed (Topic 7.3)' },
-          { year: 1918, label: '1917 to 1922', text: 'Four empires fall: Russian, German, Austro-Hungarian, Ottoman (Topic 7.1)' },
+          { year: 1918, label: '1917 to 1922', text: 'Four empires fall: Russian, German, Austro-Hungarian, Ottoman (Russian and Ottoman: Topic 7.1)' },
           { year: 1920, label: '1919 to 1920', text: 'Germany\'s colonies and Ottoman Arab lands become mandates (Topic 7.5)' },
           { year: 1923, label: '1920s', text: 'Europe comes out of the war deep in debt (Topic 7.4)' }
         ]
@@ -857,7 +858,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         land: [
           'The learning objective asks for causes and consequences. The Key Concept names only causes, so the consequences are named here and taught in the topics that follow.',
-          'About 9 million soldiers were killed (7.3 tells how the war was fought). Four empires fell: the Russian, German, Austro-Hungarian and Ottoman (7.1 told two of those stories). Britain and France took over Germany\'s colonies and the Ottomans\' Arab lands as mandates (7.5). Europe came out of the war deep in debt (7.4). And the peace itself helped cause the next war (7.6).',
+          'About 9 million soldiers were killed (7.3 tells how the war was fought). Four empires fell: the Russian, German, Austro-Hungarian and Ottoman (7.1 told two of those stories). Germany\'s colonies were divided among the winners, including Britain, France, Japan and Britain\'s dominions, and Britain and France took the Ottomans\' Arab lands, as mandates (7.5). Europe came out of the war deep in debt (7.4). And the peace itself helped cause the next war (7.6).',
           'Keep it to a minute. This slide is a map of what comes next, not a lesson.'
         ],
         ask: 'Which of these consequences connects back to the causes you learned today?',
@@ -915,7 +916,7 @@ window.BEHISTORICAL_TEACHING = {
         modules: [
           { code: 'Module 05', name: 'Skill Builder', note: 'Explain the process, step by step.', url: '../unit-7/lesson-7-2-causes-wwi.html#modules' },
           { code: 'Module 06', name: 'Checkpoint 1', note: 'On your own, no coach.', url: '../unit-7/lesson-7-2-causes-wwi.html#modules' },
-          { code: 'Module 07', name: 'Evidence Lab', note: 'A map, a poster, cartoons and an illustration from 1914.', url: '../unit-7/lesson-7-2-causes-wwi.html#modules' },
+          { code: 'Module 07', name: 'Evidence Lab', note: 'Two maps (one modern), a poster, two cartoons and an illustration, 1892 to 1914.', url: '../unit-7/lesson-7-2-causes-wwi.html#modules' },
           { code: 'Module 10', name: 'Checkpoint 2', note: 'Draft, work with Socrates, revise.', url: '../unit-7/lesson-7-2-causes-wwi.html#modules' }
         ]
       },
@@ -925,20 +926,20 @@ window.BEHISTORICAL_TEACHING = {
           'All four required today, in order',
           'Skill Builder: explain a process (1.B)',
           'Checkpoint 1: no coach',
-          'Evidence Lab: real objects from 1892 to 1914',
+          'Evidence Lab: objects from 1892 to 1914, plus one modern map',
           'Checkpoint 2 unfinished = homework',
           'Early finishers: Primary Source or BeInTheRoom'
         ],
         land: [
           'Modules 05, 06, 07 and 10 are required today, with the First & 10 (the build\'s call, story draft open decision 2). Each button opens the lesson page.',
           'The Skill Builder (Module 05) teaches 1.B on an everyday process, then asks students to explain the escalation of July 1914 themselves: each step, linked to the next, with the cause at work.',
-          'Checkpoint 1 (Module 06), with no coach, checks the four causes with one piece of evidence each. Give feedback in the room.',
-          'The Evidence Lab (Module 07) holds real objects only: the map of the alliances in 1914, a map of empires in 1898, Punch\'s "Rhodes Colossus" cartoon (1892), the Domenica del Corriere\'s illustration of the murder (1914), the French mobilization poster (1914), a German cartoon of 1914 and a map of the Balkans after 1913.',
+          'Checkpoint 1 (Module 06), with no coach, checks competition for empire: two specific examples, the powers in each, and how each made them rivals. Give feedback in the room.',
+          'The Evidence Lab (Module 07) holds no AI pictures: a modern map of the alliances in 1914, Punch\'s "Rhodes Colossus" cartoon (1892), the Domenica del Corriere\'s illustration of the murder (1914), the French mobilization poster (1914), a German cartoon of 1914 and a map of the Balkans after 1913.',
           'Checkpoint 2 (Module 10) asks for the whole causal argument: the tension, the escalation, and how the four causes combined. Socrates is told the skill is Causation. The revised answer in the box is what goes to Canvas.',
           'Early finishers, optional: the Primary Source (Module 08), the Blank Check telegram, or the BeInTheRoom, The July Crisis Telegram.'
         ],
         ask: 'Does your answer name each step, link it to the next, and say which cause is at work?',
-        listenFor: 'Skill Builder: at least four steps in order, each linked, each with a cause. Checkpoint 1: a specific example for every cause. Checkpoint 2: tension, escalation, and how they combined.'
+        listenFor: 'Skill Builder: at least three steps in order, each linked, each with a cause. Checkpoint 1: two specific examples of competition for empire, each with how it made rivals. Checkpoint 2: tension, escalation, and how they combined.'
       }
     },
     {

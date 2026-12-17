@@ -68,7 +68,7 @@ const scenarios = [
     id: '7.2', unit: '7', topicTitle: 'Causes of World War I', file: 'the-july-crisis-telegram.html',
     title: 'The *July Crisis Telegram*', location: 'European chancelleries', date: '23–30 July 1914',
     lessonUrl: '../../unit-7/lesson-7-2-causes-wwi.html',
-    alignment: { theme: 'Governance (GOV)', objective: 'Explain the causes and consequences of World War I.', skill: 'Causation and argumentation', keyConcepts: ['KC-6.2.IV.A', 'Militarism, alliances, imperialism, nationalism', 'July Crisis escalation'] },
+    alignment: { theme: 'Governance (GOV)', objective: 'Explain the causes and consequences of World War I.', skill: 'Causation, with developments and processes (1.B)', keyConcepts: ['KC-6.2.IV.B.i'] },
     premise: [
       'Austria-Hungary has delivered an ultimatum to Serbia after Archduke Franz Ferdinand’s assassination. Russia considers support for Serbia; Germany supports Austria-Hungary; France is tied to Russia; Britain has commitments and interests but no automatic obligation to enter every continental war.',
       'Mobilization plans are rigid and public credibility matters. Each government fears that delay will strengthen its rival, yet each decision narrows the next government’s room to compromise. Imperial rivalry, Balkan nationalism, and military planning make one assassination dangerous rather than sufficient by itself.',
@@ -108,7 +108,7 @@ const scenarios = [
         O('entente', 'Promise France and Russia support', 'Make the Entente militarily credible before war begins.', 'Germany may reconsider a two-front conflict.', 'The promise hardens blocs and reduces incentives to compromise.', 'Deterrence and escalation arise from the same commitment.')
       ])
     ],
-    reflectionPrompt: 'Rank the four major causes of World War I, alliances, militarism, imperialism, and nationalism, and explain how the July Crisis connected your top two causes.',
+    reflectionPrompt: 'Explain how the July Crisis escalated from one decision to the next. Name two decisions your group debated, and for each say which cause was at work: competition for empire, quarrels over land, the web of promises, or pride in the nation.',
     sources: [
       { label: 'International Encyclopedia of the First World War, July Crisis', url: 'https://encyclopedia.1914-1918-online.net/article/july_crisis_1914' },
       { label: 'Encyclopaedia Britannica, World War I', url: 'https://www.britannica.com/event/World-War-I' },

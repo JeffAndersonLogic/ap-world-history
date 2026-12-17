@@ -44,7 +44,7 @@ module.exports = {
 
   howTo: {
     heading: 'How to Use This',
-    intro: `Section 01 is the standing conditions, which is what MAIN actually names. Section 02 is the control case that most answers are missing, the crises that did not become wars. Section 03 is the escalation chain the success criteria ask you to trace, and section 04 is how to handle the blame question without picking a side badly.`,
+    intro: `Section 01 is the standing conditions, which is what MAIN actually names (MAIN is a memory aid many textbooks use: militarism, alliances, imperialism, nationalism). Section 02 is the control case that most answers are missing, the crises that did not become wars. Section 03 is the escalation chain the success criteria ask you to trace, and section 04 is how to handle the blame question without picking a side badly.`,
     steps: [
       `<b>01 The standing conditions:</b> imperial competition and naval rivalry, with the evidence.`,
       `<b>02 The crises that did not cause a war:</b> Morocco and the Balkans, and why they matter.`,
@@ -88,8 +88,8 @@ module.exports = {
         }
       ],
       useThis: {
-        tool: `The security dilemma. <em>The mechanism is that arms a state builds for its own defense look identical from outside to arms built for attack, so the rival builds too and both end up less secure and poorer than before, which is why the Anglo-German naval race produced no advantage for either side and did produce the alignment of Britain with France and Russia.</em>`,
-        limit: `A condition, not a trigger. The race had been running for two decades by <span class="num">1914</span> and had recently slowed, so it explains why the powers were grouped as they were rather than why war came that summer.`,
+        tool: `The security dilemma. <em>The mechanism is that arms a state builds for its own defense look identical from outside to arms built for attack, so the rival builds too and both end up less secure and poorer than before, which is why the Anglo-German naval race cost both states dearly, left Britain still ahead and Germany no safer, and did produce the alignment of Britain with France and Russia.</em>`,
+        limit: `A condition, not a trigger. The race had been running for about sixteen years by <span class="num">1914</span>, since the first German Navy Law of <span class="num">1898</span>, and had recently slowed, so it explains why the powers were grouped as they were rather than why war came that summer.`,
         comparison: `Against the <em>gunpowder empires</em> in Topic 3.1: there too a military technology forced a fiscal reorganization, and the states that could pay stayed in the game. The difference is that this competition ran between industrial states of comparable capacity, so neither could buy a decisive lead and both simply paid.`
       },
       terms: [
@@ -135,7 +135,7 @@ module.exports = {
         }
       ],
       useThis: {
-        tool: `The control case. <em>The mechanism is that a condition present during both an outcome and its absence cannot by itself explain the outcome, so identifying earlier crises that were settled forces the explanation onto whatever changed, which here is the loss of decision time rather than the level of hostility.</em>`,
+        tool: `The control case. <em>The mechanism is that a condition present during both an outcome and its absence cannot by itself explain the outcome, so identifying earlier crises that were settled forces the explanation onto whatever changed, which on one strong reading is the loss of decision time rather than the level of hostility; other historians stress the choices leaders made, since Vienna took more than three weeks to send its ultimatum.</em>`,
         limit: `The crises were not neutral rehearsals. Each one shifted expectations and hardened positions, so use them as a control on the standing conditions and also as part of the causal build-up.`,
         comparison: `Against the <em>Ottoman losses</em> in Topic 7.1: the Balkan Wars are the same event seen from the other side. What reads here as a Serbian gain that alarmed Vienna reads there as the collapse of Ottoman Europe, and a student who can hold both is describing one process rather than two topics.`
       },
@@ -163,9 +163,9 @@ module.exports = {
           blocks: [
             { p: `<b>28 June.</b> Archduke Franz Ferdinand, heir to the Austro-Hungarian throne, is assassinated in Sarajevo by Gavrilo Princip, a Bosnian Serb nationalist connected to a network with ties reaching into Serbian military intelligence.` },
             { p: `<b>Early July.</b> Austria-Hungary decides to use the assassination to settle the Serbian problem permanently, and asks Berlin for backing. Germany gives it, in what is usually called the <span class="kt">blank cheque</span>: assurance of support whatever Vienna decides. That is the moment a local quarrel acquires a great power's guarantee.` },
-            { p: `<b>23 July.</b> Austria-Hungary delivers an ultimatum to Serbia with a forty-eight hour deadline, written with terms severe enough that acceptance was not expected. Serbia accepts most of it and qualifies the rest. Austria-Hungary declares the reply insufficient and declares war on 28 July.` },
+            { p: `<b>23 July.</b> Austria-Hungary delivers an ultimatum to Serbia with a forty-eight hour deadline, written with terms severe enough that acceptance was not expected. Serbia's reply is polite, accepts some demands, attaches conditions to many and refuses Austro-Hungarian officials a part in an investigation inside Serbia. Austria-Hungary declares the reply insufficient and declares war on 28 July.` },
             { p: `<b>30 July.</b> Russia orders general mobilization in support of Serbia. This is the hinge, and the next paragraph explains why it could not stay a gesture.` },
-            { p: `<b>1 to 4 August.</b> Germany declares war on Russia, then on France, and invades Belgium on 4 August to execute its war plan. Britain, which had given no binding pledge to France, enters that day, with Belgian neutrality supplying both a treaty obligation and the argument that carried a divided cabinet and public.` }
+            { p: `<b>1 to 4 August.</b> Germany declares war on Russia, then on France, and invades Belgium on 4 August to execute its war plan. Britain, which had given no binding pledge to France, enters that day, with Belgian neutrality, which Britain had guaranteed in 1839 alongside four other powers, supplying the argument that carried a divided cabinet and public, though Britain's interest in not letting France be beaten mattered too.` }
           ]
         },
         {
@@ -178,7 +178,7 @@ module.exports = {
             { note: {
               kind: 'howknow',
               label: 'How we know: the railway schedules survive',
-              html: `The mobilization plans were among the most closely held documents any of these states produced, and substantial parts of them survive in military archives, along with the general staff correspondence arguing about them. They are unusually revealing sources because they are not arguments and were never meant to persuade anyone: they are schedules, listing which units entrain on which day on which line. What they show is how little room a government actually had once mobilization began, and they are the reason historians treat the July crisis as partly a problem of planning rather than purely of intention. Read a document written to be used rather than to be read, and you learn what its authors assumed rather than what they wanted others to believe.`
+              html: `The mobilization plans were among the most closely held documents any of these states produced, and parts of them survive, along with the general staff correspondence arguing about them. Much of the German army's own archive burned in an air raid on Potsdam in <span class="num">1945</span>, so historians lean on what survived in other countries' archives and in published collections. The plans are unusually revealing sources because they are not arguments and were never meant to persuade anyone: they are schedules, listing which units entrain on which day on which line. Some historians argue they show how little room a government had once mobilization began; others argue the plans did not force anyone's hand. Either way they are why many historians treat the July crisis as partly a problem of planning rather than purely of intention. Read a document written to be used rather than to be read, and you learn what its authors assumed rather than what they wanted others to believe.`
             } }
           ]
         }
@@ -193,7 +193,7 @@ module.exports = {
         ['July ultimatum', 'Austria-Hungary\'s 23 July demands on Serbia with a forty-eight hour deadline, framed so that acceptance was not expected.'],
         ['Mobilization timetable', 'The pre-planned rail schedule for assembling an army, which took weeks, could not easily be reversed, and rewarded moving first.'],
         ['Schlieffen Plan', 'German planning that answered a two-front war by attacking France first through neutral Belgium, which turned an eastern crisis into a western war.'],
-        ['Belgian neutrality', 'The treaty-guaranteed status whose violation on 4 August gave Britain both an obligation and the argument that unified its cabinet.']
+        ['Belgian neutrality', 'The treaty-guaranteed status whose violation on 4 August gave Britain, one of its guarantors, the argument that carried most of a divided cabinet; two ministers resigned.']
       ]
     },
 
@@ -243,12 +243,12 @@ module.exports = {
   closing: {
     heading: 'Building an Answer That Scores',
     navLabel: 'Building a comparison',
-    intro: `Each card is a full explanation: the claim, the specific evidence, and the reason. The second is the one that separates a strong answer from a MAIN paragraph, so learn its shape.`,
+    intro: `Each card shows a move to make in your own writing, not an answer to copy. The second is the one that separates a strong answer from a list of causes, so learn its shape.`,
     pairs: [
       {
         category: 'Evidence',
         title: 'Name the Scramble and the Dreadnought, not the category',
-        body: `Imperial competition is evidence when it has specifics attached. Between about 1880 and 1914 European powers claimed nearly all of Africa, and the Berlin Conference of 1884 to 1885 set rules among the claimants with no African representation, whose function was to stop the partition from producing a European war. Anglo-German naval rivalry is sharper still: Britain needed naval supremacy because an island importing food cannot lose its sea lanes, Germany built a battle fleet it did not need for defense, and the Dreadnought of 1906 reset the count by making Britain's own lead obsolete. The effect that mattered was not the ships but that the race pushed Britain toward France and Russia, which built the two-bloc structure of 1914.`
+        body: `Imperial competition is evidence when it has specifics attached. Between about 1880 and 1914 European powers claimed nearly all of Africa, and the Berlin Conference of 1884 to 1885 set rules among the claimants with no African representation, whose function was to stop the partition from producing a European war. Anglo-German naval rivalry is sharper still: Britain needed naval supremacy because an island importing food cannot lose its sea lanes, Germany built a battle fleet it did not need for defense, and the Dreadnought of 1906 made existing battleships look outdated, Britain's included. The effect that mattered was not the ships but that the race pushed Britain toward France and Russia, which built the two-bloc structure of 1914.`
       },
       {
         category: 'Method',
@@ -257,8 +257,8 @@ module.exports = {
       },
       {
         category: 'Escalation',
-        title: 'A German war plan turned a Balkan quarrel into an invasion of Belgium',
-        body: `After the 28 June assassination, Vienna sought and received German backing whatever it decided, delivered a forty-eight hour ultimatum to Serbia on 23 July framed so acceptance was not expected, and declared war on 28 July. Russia's general mobilization on 30 July started a clock everyone could see, because rail mobilization was a pre-planned weeks-long sequence that rewarded moving first. German planning answered a two-front war by defeating France quickly through neutral Belgium, so there was no version of it that fought Russia alone. Germany invaded Belgium on 4 August, and the violated neutrality gave a divided British cabinet both a treaty obligation and its argument. That is how the chain reaches the west.`
+        title: 'Explain each step as a decision with a reason',
+        body: `A process answer is not a list of dates. For each step, say who decided, what they chose, and why that choice set off the next one. Then ask the historian's test question: could this step have gone differently, and what would have had to change? A war plan, a promise or a timetable can make one choice easier and another harder, but somebody still made the choice. When you reach the step where the war leaves the Balkans, explain why a quarrel in the east reached the west, using the war plans in section 03, rather than just saying that it did.`
       },
       {
         category: 'Historiography',

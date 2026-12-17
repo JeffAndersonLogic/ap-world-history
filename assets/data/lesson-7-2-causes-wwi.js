@@ -123,7 +123,7 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "By 1914 seven European states had claimed almost all of Africa. There was little left to take without **taking it from a rival**.",
           "The powers wanted **land, raw materials and markets**. **Germany**, united only in 1871, came late and wanted its share. Twice it challenged France over **Morocco**: in 1905, and in 1911, when a German gunboat anchored at **Agadir**. Britain backed France both times, and both crises ended without war.",
-          "At sea, Germany built a battle fleet. Britain, which depended on its navy to hold its empire, answered with **HMS Dreadnought** (1906) and a race to build more great battleships. Britain stayed ahead, but it now saw Germany as its main rival."
+          "At sea, Germany built a battle fleet. Britain, which depended on its navy to hold its empire, launched **HMS Dreadnought** (1906) and raced to build more great battleships. Britain stayed ahead, but it now saw Germany as its main rival."
         ],
         image: {
           title: "The Rhodes Colossus",
@@ -135,8 +135,8 @@ window.BEHISTORICAL_LESSON = {
       {
         title: "Escalation 1: Quarrels Over Land",
         bullets: [
-          "France had lost **Alsace and Lorraine** to Germany in 1871 and wanted them back.",
-          "The hottest quarrel was in the **Balkans**, where the Ottoman Empire was retreating (Topic 7.1). **Austria-Hungary** annexed **Bosnia** in 1908. Serbia, which wanted Bosnia's South Slavs, was furious, and Russia, Serbia's protector, had to back down.",
+          "France had lost **Alsace** and part of **Lorraine** to Germany in 1871 and wanted them back.",
+          "The hottest quarrel was in the **Balkans**, where the Ottoman Empire was retreating (Topic 7.1). **Austria-Hungary** annexed **Bosnia** in 1908. Serbia, which wanted Bosnia's South Slavs, was furious, and in 1909 Russia, Serbia's protector, had to back down.",
           "In the **Balkan Wars** of 1912 and 1913, Serbia and its neighbors took almost all of the Ottomans' land in Europe, and **Serbia nearly doubled in size**. Austria-Hungary, an empire of many peoples, saw a bigger Serbia as a danger to its survival. Russia did not want to back down a second time."
         ],
         image: {
@@ -163,7 +163,7 @@ window.BEHISTORICAL_LESSON = {
       {
         title: "Escalation 3: Pride in the Nation",
         bullets: [
-          "In the Balkans, nationalism meant peoples who wanted a nation of their own. Princip belonged to **Young Bosnia**, students who wanted Bosnia's South Slavs out of Austria-Hungary and joined to Serbia. Officers of a secret Serbian society, the **Black Hand**, gave them pistols and bombs.",
+          "In the Balkans, nationalism meant peoples who wanted a nation of their own. Princip belonged to **Young Bosnia**, students who wanted Bosnia's South Slavs out of Austria-Hungary and united with Serbia and the other South Slavs. Officers of a secret Serbian society, the **Black Hand**, gave them pistols and bombs.",
           "To the rulers of **Austria-Hungary**, that same nationalism threatened to break their empire apart.",
           "In the great powers, nationalism meant pride, newspapers that sneered at rival nations, and leaders who believed that **backing down** would cost them their standing."
         ],
@@ -178,7 +178,7 @@ window.BEHISTORICAL_LESSON = {
         title: "Five Weeks: The Escalation, Step by Step",
         bullets: [
           "**5 and 6 July:** Germany promises to stand by Austria-Hungary, whatever it does about Serbia: the **Blank Check**.",
-          "**23 July:** Austria-Hungary sends Serbia an **ultimatum** with 48 hours to answer; its leaders expected it to be refused. **25 July:** Serbia accepts most of it but not all. **28 July:** Austria-Hungary declares war on Serbia.",
+          "**23 July:** Austria-Hungary sends Serbia an **ultimatum** with 48 hours to answer; its leaders expected it to be refused. **25 July:** Serbia's reply accepts some demands, many with conditions, and refuses one outright. **28 July:** Austria-Hungary declares war on Serbia.",
           "**30 July:** Russia orders its whole army to **mobilize**. **1 August:** Germany declares war on Russia, and France mobilizes. **3 August:** Germany declares war on France. **4 August:** German armies cross into **Belgium**, and Britain declares war.",
           "**Italy**, Germany's ally, declared itself neutral. The alliances did not decide alone: at every step a leader made a choice, but the promises and the war plans made each choice harder to stop."
         ],
@@ -192,9 +192,9 @@ window.BEHISTORICAL_LESSON = {
       {
         title: "Into Global Conflict",
         bullets: [
-          "Because the great powers were **empires**, a European war was a world war almost at once. When Britain declared war, so did **India, Canada, Australia, New Zealand and South Africa**, which Britain spoke for.",
-          "Fighting began in German **Togoland** in West Africa in August. **Japan**, Britain's ally, declared war on Germany on 23 August and took its colonies in China and the Pacific. The **Ottoman Empire** joined Germany at the end of October.",
-          "Competing for empire built the tension; now the empires carried the war around the world. What the war left, from fallen empires to mandates and debt, is the story of Topics 7.3 to 7.6."
+          "Because the great powers were **empires**, a European war was a world war almost at once. When Britain declared war, **India, Canada, Australia, New Zealand and South Africa** were at war too, which Britain spoke for.",
+          "Fighting began in German **Togoland** in West Africa in August. **Japan**, Britain's ally, declared war on Germany on 23 August and took its base in China and its islands in the north Pacific; Australia and New Zealand took Germany's other Pacific colonies. The **Ottoman Empire** joined Germany at the end of October.",
+          "Competing for empire built the tension; now the empires carried the war around the world. What the war left is told in other topics: the fall of the Russian and Ottoman empires in Topic 7.1, and the fighting, the peace and its debts in Topics 7.3 to 7.6."
         ],
         image: {
           title: "Empires and colonies of the world, 1898",
@@ -223,7 +223,7 @@ window.BEHISTORICAL_LESSON = {
 
   deepReading: {
     title: "The Month There Was No Time",
-    desc: "A textbook-depth companion that treats MAIN as a list of conditions rather than an explanation, then shows why four earlier crises were settled without war and what was different in July <span class=\"num\">1914</span>. Explains mobilization timetables and the Schlieffen Plan as the reason a Balkan quarrel reached Belgium. Optional, and useful when a checkpoint asks you to trace the escalation chain.",
+    desc: "A textbook-depth companion that treats the causes as conditions rather than a full explanation, then shows why four earlier crises were settled without war and what was different in July <span class=\"num\">1914</span>. Explains mobilization timetables and Germany's war plan as the reason a Balkan quarrel reached Belgium. Optional, for students who want to go further after class.",
     url: "deep-reading-topic-7-2-causes-wwi.html"
   },
 

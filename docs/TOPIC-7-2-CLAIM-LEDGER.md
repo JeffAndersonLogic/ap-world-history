@@ -79,3 +79,35 @@ both are named. Searches were run on 2026-12-15; the reviewers re-check against 
 ## Review findings
 
 Filled in by the Phase 9C reviewer loop.
+
+### Pass 1 (2026-12-17): page truth (cheaper model) and history (default model)
+
+Both reviewers were cut off once by the account's five-hour usage limit and resumed, not relaunched;
+the history reviewer was also stopped once by a content-filter error and resumed with a request for
+short quotations. 22 supported defects (11 each, two overlapping); all fixed. Every corrected claim
+was searched across the reading, the lesson page, the deck and its notes, the deep reading and eBook,
+and BeInTheRoom.
+
+| # | Finding | Disposition |
+|---|---|---|
+| PT1 | First & 10 callouts printed near-finished answers to Q1 and Q2 | FIXED: the causation callout now models a mechanism on Unit 6 (factories and raw materials); the process callout models a hallway fight, as the Skill Builder does |
+| PT2 | Deep reading closing cards gave copyable checkpoint answers, and the lesson page sent students there for the checkpoint | FIXED: closing intro says "a move to make, not an answer to copy"; the escalation card is now method only; the lesson-page card no longer mentions the checkpoint |
+| PT3, H8 | BeInTheRoom cited KC-6.2.IV.A (7.3's concept), "Causation and argumentation", and a closing ranking of the MAIN list | FIXED: KC-6.2.IV.B.i; "Causation, with developments and processes (1.B)"; the closing task asks for two debated decisions and the cause at work in each, using the topic's four causes |
+| PT4 | Slide 15 notes asked students to read the AI picture's faces as evidence | FIXED: the question now points to diaries, letters and local reports; the notes say the picture sets the scene |
+| PT5, H9 | Slide 23 and its notes misdescribed the Evidence Lab (an 1898 map, "real objects only", all "from 1914") and Checkpoint 1 and the Skill Builder | FIXED: the six cards as they are (one modern map), 1892 to 1914; Checkpoint 1 checks competition for empire; three steps |
+| PT6 | Ownership of the fallen empires stated three ways | FIXED: lecture card 7 sends the Russian and Ottoman falls to 7.1 and the rest to 7.3 to 7.6; slide 21 says "Russian and Ottoman: Topic 7.1" |
+| PT7 | "MAIN" undefined on a student surface | FIXED: defined at first use in the deep reading; removed from the lesson-page card and the closing cards |
+| PT8 | Slide 20 overflowed into its footer; "at war with Britain" ambiguous; the Ottomans under "Allies far away" | FIXED: shorter title and rows, "join Britain's war", label "Beyond Europe" |
+| PT9 | Slide 11 filed Morocco under "Quarrels over land" | FIXED: eyebrow "II and III · Close Calls" |
+| PT10, H11 | Poster credited as public domain; the scan is CC BY 2.0 | FIXED: "Scan by the BDIC (now La contemporaine), Nanterre, via Wikimedia Commons, CC BY 2.0" |
+| PT11, H7 | Deep reading: naval race "two decades", "no advantage for either side", Dreadnought "reset the count", "substantial parts survive" | FIXED: "about sixteen years, since 1898"; "left Britain still ahead and Germany no safer"; "made existing battleships look outdated"; the 1945 Potsdam fire named |
+| H1 | Japan said to have taken all of Germany's Pacific colonies, and on 23 August | FIXED everywhere: Japan took the base in China and the north Pacific islands; Australia and New Zealand the rest; slide 20 ties 23 August to the declaration only (Strachan, *To Arms*, ch. 6) |
+| H2 | "Britain and France took over Germany's colonies" | FIXED: divided among the winners, including Britain, France, Japan and the dominions, as mandates (Pedersen, *The Guardians*, app. I) |
+| H3 | Serbia's reply told as "accepted all but one", three ways | FIXED to one wording on every surface: polite, accepted some demands, many with conditions, refused Austro-Hungarian officials a part in an investigation inside Serbia (Clark, *The Sleepwalkers*; Otte, *July Crisis*) |
+| H4 | "Britain came in over Belgium, not over a promise to France"; Belgium "unified" the cabinet | FIXED: no treaty to fight for France; Belgium carried a divided cabinet; interest in France mattered too; two ministers resigned (Steiner and Neilson) |
+| H5 | Lecture card 7: India and the dominions "declared war" | FIXED: "were at war too", matching the reading |
+| H6 | Deep reading stated the "war by timetable" reading as settled | FIXED: presented as one view against Trachtenberg's; the §02 conclusion now names the other reading (Vienna's three weeks) |
+| H10 | Young Bosnia "joined to Serbia" | FIXED everywhere: "united with Serbia and the other South Slavs" (Dedijer) |
+| minor | Russia's back-down dated 1908; "Alsace and Lorraine"; language "close to" Serbian; Dreadnought "answered"; Britain "promised" in 1839; Italy's alliance line ran only to Germany; Stänker prompt invited guessing; Skill Builder "all the great powers" | FIXED: 1909; Alsace and part of Lorraine; "the same language"; "launched"; "one of the powers that had guaranteed"; a line to Austria-Hungary added; caption says German readers would have recognized Serbia; "every great power in Europe but Italy" |
+| minor | Kautsky No. 15 "can not" | CHECKED: the archive.org text of the 1924 edition reads "can not" |
+| minor | "Three quiet weeks" against notes' "three and a half"; Luxembourg also occupied; "KC-6.2.IV.B.I" capitalized in the targets; "CED" on student surfaces; Balkans map shows Hongrie not Austria-Hungary; the Indian Army at Marseille near 7.3 | LEFT: rounding on a headline; Luxembourg is not asked about; the capital I is the renderer's display of every topic; "CED" is defined on the page; the prompt names the neighbor's direction; Marseille is a one-line bridge |
