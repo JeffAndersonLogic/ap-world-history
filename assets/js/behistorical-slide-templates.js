@@ -1681,6 +1681,113 @@ function fuseAndPowder(s){
   return board('fuse-and-powder','dark',pad(head(s)+grow(`${lab(t.powderLabel,'The powder')}<div class="bht-pf-kegs" style="grid-template-columns:repeat(${Math.max(1,K.length)},minmax(0,1fr))">${kegs}</div>${lab(t.fuseLabel,'The fuse')}<div class="bht-pf-fuse" style="grid-template-columns:calc(150*var(--u)) repeat(${Math.max(1,S.length)},minmax(0,1fr)) calc(204*var(--u))">${spark}${steps}${end}</div>`)+foot(s.footer),'tight'));
 }
 
+/* ── round 20: the first total war (Topic 7.3, 2026-12-17) ───────────────────
+   Five layouts made for Topic 7.3, how governments conducted World War I, and
+   built for any topic where a state reaches further than before: why one side
+   of a battlefield beat the other, the levers a government pulled, the
+   evidence a source offers for its claim, what an empire asked of the people
+   it ruled and what it promised them, and a before-and-after wiring diagram
+   for the retelling slide. */
+
+/* No man's land: a cross-section of the ground between two trench lines. On
+   the left, the attacker and what he had (up to three things, usually men on
+   foot); on the right, the defender and his tools (up to five), with lines of
+   fire drawn across the gap. Under it, up to three numbers and the result,
+   the verdict the picture argues. For any battle where the defense held the
+   advantage: a siege, a fortress line, a trench war. */
+function noMansLand(s){
+  const t=s.template||{},A=t.attacker||{},D=t.defender||{};
+  const ah=arr(A.has).slice(0,3),dt=arr(D.tools).slice(0,5),ST=arr(t.stats).slice(0,3);
+  const W=1160,H=200,g=150;
+  // The ground: a trench cut at each end, craters between, wire in front of the defender.
+  let craters='';
+  [[330,22],[470,16],[600,26],[730,18]].forEach(([x,r])=>{craters+=`<path class="cr" d="M${x-r*2} ${g} Q ${x} ${g+r*1.6} ${x+r*2} ${g}"/>`;});
+  let wire='';
+  for(let x=808;x<=880;x+=24)wire+=`<path class="wr" d="M${x} ${g} l0 -38 M${x-12} ${g-10} q12 -14 24 0 q12 14 24 0 M${x-12} ${g-26} q12 14 24 0 q12 -14 24 0"/>`;
+  let fire='';
+  dt.forEach((_,i)=>{const y=g-30-i*7;fire+=`<line class="fl" x1="${960}" y1="${g-14}" x2="${250+i*60}" y2="${y+8}"/>`;});
+  const svg=`<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true"><path class="earth" d="M0 ${g} L120 ${g} L120 ${g+38} L190 ${g+38} L190 ${g} L960 ${g} L960 ${g+38} L1030 ${g+38} L1030 ${g} L${W} ${g} L${W} ${H} L0 ${H} Z"/>${craters}${fire}${wire}<rect class="sb" x="186" y="${g-16}" width="30" height="16" rx="4"/><rect class="sb" x="934" y="${g-16}" width="30" height="16" rx="4"/><path class="man" d="M240 ${g} l8 -22 l8 22 M248 ${g-22} l0 -20 M240 ${g-34} l16 0"/><circle class="man" cx="248" cy="${g-49}" r="6"/></svg>`;
+  const lab=(x,d)=>esc(x||d);
+  const att=`<div class="bht-nml-side att"><span>${lab(A.label,'The attacker')}</span>${ah.map(x=>`<b>${rich(x)}</b>`).join('')}</div>`;
+  const def=`<div class="bht-nml-side def"><span>${lab(D.label,'The defender')}</span><div class="tl">${dt.map(x=>`<b>${rich(x)}</b>`).join('')}</div></div>`;
+  const gap=t.gap?`<div class="bht-nml-gap">${esc(t.gap)}</div>`:'';
+  const stats=ST.length?`<div class="bht-nml-st" style="grid-template-columns:repeat(${ST.length},minmax(0,1fr))">${ST.map(x=>`<div><b>${esc(x.value)}</b><p>${rich(x.label)}</p></div>`).join('')}</div>`:'';
+  const res=t.result?`<div class="bht-nml-res"><span>${esc(t.resultLabel||'So')}</span><p>${rich(t.result)}</p></div>`:'';
+  return board('no-mans-land','dark',pad(head(s)+grow(`<div class="bht-nml">${att}${def}${gap}<div class="bht-nml-x">${svg}</div></div>${stats}${res}`)+foot(s.footer),'tight'));
+}
+
+/* The state's levers: a control panel of up to six levers, each one thing a
+   government took control of (name), when (year), what it took (took) and
+   from whom (from). pull (0 to 1) sets how far the handle is down, so a room
+   can see which levers were pulled hardest; key: true lights one. For any
+   topic where a state reaches into its society: a war economy, a revolution,
+   a planned economy, a reform. */
+function stateLevers(s){
+  const t=s.template||{},L=arr(t.levers).slice(0,6),n=Math.max(1,L.length);
+  const levers=L.map(l=>{
+    const p=Math.max(0,Math.min(1,num(l.pull,1)));
+    return `<div class="bht-sl-lv${l.key?' key':''}"><div class="nm"><b>${esc(l.name)}</b>${l.year?`<em>${esc(l.year)}</em>`:''}</div><div class="slot"><i class="rail"></i><i class="hd" style="top:calc(${Math.round(4+p*96)}*var(--u))"></i><span class="on">${esc(t.onLabel||'On')}</span><span class="off">${esc(t.offLabel||'Off')}</span></div><div class="tx"><span>${esc(t.tookLabel||'Took')}</span><p>${rich(l.took)}</p>${l.from?`<span>${esc(t.fromLabel||'From')}</span><p>${rich(l.from)}</p>`:''}</div></div>`;
+  }).join('');
+  const plate=t.plate?`<div class="bht-sl-plate"><i></i><b>${esc(t.plate)}</b><i></i></div>`:'';
+  return board('state-levers','dark',pad(head(s)+grow(`<div class="bht-sl">${plate}<div class="bht-sl-row" style="grid-template-columns:repeat(${n},minmax(0,1fr))">${levers}</div></div>`)+foot(s.footer),'tight'));
+}
+
+/* The evidence X-ray: a source on the left, its claim quoted, and on the right
+   up to four pieces of evidence it offers, each pulled out with a line, named
+   by what kind of evidence it is (kind), and where it came from (from). A
+   pull is printed in quotation marks only with quoted: true, so a summary
+   never passes for the source's words; the claim follows the same rule
+   (claimQuoted). An optional limit says what the evidence cannot show. For
+   the skill of identifying the evidence a source uses (AP 3.B). */
+function evidenceXray(s){
+  const t=s.template||{},S=t.source||{},P=arr(t.pulls).slice(0,4);
+  const q=(x,on)=>on?'“'+rich(x)+'”':rich(x);
+  const card=`<div class="bht-ex-src"><div class="hd"><span>${esc(S.kind||'The source')}</span>${S.date?`<em>${esc(S.date)}</em>`:''}</div><b>${esc(S.title)}</b>${S.by?`<p class="by">${rich(S.by)}</p>`:''}<div class="cl"><span>${esc(t.claimLabel||'Its claim')}</span><p>${q(t.claim,t.claimQuoted)}</p><em>${t.claimQuoted?'Quoted':'Summarized'}</em></div></div>`;
+  const pulls=P.map((p,i)=>`<div class="bht-ex-p"><i class="ln"></i><div class="bx"><div class="tp"><em>${i+1}</em><span>${esc(p.kind)}</span><small>${p.quoted?'Quoted':'Summarized'}</small></div><p>${q(p.text,p.quoted)}</p>${p.from?`<p class="fr"><b>${esc(t.fromLabel||'From')}:</b> ${rich(p.from)}</p>`:''}</div></div>`).join('');
+  const lim=t.limit?`<div class="bht-ex-lim"><span>${esc(t.limitLabel||'What it cannot show by itself')}</span><p>${rich(t.limit)}</p></div>`:'';
+  return board('evidence-xray','dark',pad(head(s)+grow(`<div class="bht-ex">${card}<div class="bht-ex-ps"><div class="lab">${esc(t.pullsLabel||'The evidence it uses')}</div>${pulls}</div></div>`)+lim+foot(s.footer),'tight'));
+}
+
+/* Asked and promised: an empire's demands, place by place. Up to five rows,
+   each a place, what was asked of it (asked, with a number), how people were
+   brought in (how: up to three of pay, force, quota, promise, nation), and
+   what was promised. The last column is an open question by default, stamped
+   (openLabel), because what came after belongs to a later topic; give a row
+   an `after` to fill it instead. For colonies, conscripts, allies or any
+   group mobilized by a state that did not answer to them. */
+const AP_HOW={pay:'Pay',force:'Force',quota:'Quotas',promise:'Promises',nation:'Nationalism'};
+function askedPromised(s){
+  const t=s.template||{},R=arr(t.rows).slice(0,5),C=t.columns||{},used=[];
+  const how=x=>arr(x).slice(0,3).map(h=>{const k=Object.prototype.hasOwnProperty.call(AP_HOW,h)?h:'pay';if(used.indexOf(k)<0)used.push(k);return `<i class="${k}">${esc((t.howLabels||{})[k]||AP_HOW[k])}</i>`;}).join('');
+  const hd=`<div class="h">${esc(C.place||'Where')}</div><div class="h">${esc(C.asked||'What was asked')}</div><div class="h">${esc(C.how||'How')}</div><div class="h">${esc(C.promised||'What was promised')}</div><div class="h">${esc(C.after||'Kept?')}</div>`;
+  const rows=R.map(r=>`<div class="pl${r.key?' key':''}"><b>${esc(r.place)}</b>${r.who?`<span>${esc(r.who)}</span>`:''}</div><div class="ak${r.key?' key':''}"><p>${rich(r.asked)}</p></div><div class="hw${r.key?' key':''}">${how(r.how)}</div><div class="pr${r.key?' key':''}"><p>${rich(r.promised||'Nothing stated')}</p></div><div class="af${r.key?' key':''}">${r.after?`<p>${rich(r.after)}</p>`:`<span class="stamp">${esc(t.openLabel||'Open')}</span>`}</div>`).join('');
+  const note=t.note?`<div class="bht-ap-note">${rich(t.note)}</div>`:'';
+  return board('asked-promised','dark',pad(head(s)+grow(`<div class="bht-ap">${hd}${rows}</div>`)+note+foot(s.footer),'tight'));
+}
+
+/* Rewired, for the retelling slide: the same state drawn twice. On the left,
+   before (up to three wires: what a government used to fight a war); on the
+   right, after (up to eight wires, each a node with a name and how). Then a
+   "kept going" line of up to five chips, and a cost stamp. A student who can
+   redraw it can say what changed and what kept going. */
+function rewired(s){
+  const t=s.template||{},B=t.before||{},A=t.after||{},bw=arr(B.wires).slice(0,3),aw=arr(A.wires).slice(0,8),K=arr(t.kept).slice(0,5),cost=t.cost||{};
+  const panel=(P,W,cls,w,h,nw)=>{
+    const cx=w/2,cy=h/2,n=Math.max(1,W.length),rx=w/2-nw/2,ry=h/2-30;
+    let lines='',nodes='';
+    W.forEach((x,i)=>{
+      const a=Math.PI*2*i/n-Math.PI/2+(n===2?Math.PI/2:0);
+      const px=cx+rx*Math.cos(a),py=cy+ry*Math.sin(a);
+      lines+=`<line x1="${cx}" y1="${cy}" x2="${px.toFixed(0)}" y2="${py.toFixed(0)}"/>`;
+      nodes+=`<div class="nd" style="width:calc(${nw}*var(--u));left:calc(${(px).toFixed(0)}*var(--u));top:calc(${(py).toFixed(0)}*var(--u))"><b>${esc(x.name)}</b>${x.how?`<span>${esc(x.how)}</span>`:''}</div>`;
+    });
+    return `<div class="bht-rw-p ${cls}"><div class="hd"><span>${esc(P.label)}</span>${P.date?`<em>${esc(P.date)}</em>`:''}</div><div class="net" style="width:calc(${w}*var(--u));height:calc(${h}*var(--u))"><svg viewBox="0 0 ${w} ${h}" aria-hidden="true">${lines}</svg><div class="core" style="left:calc(${cx}*var(--u));top:calc(${cy}*var(--u))">${esc(t.core||'The state')}</div>${nodes}</div></div>`;
+  };
+  const kept=K.length?`<div class="bht-rw-k"><span>${esc(t.keptLabel||'Kept going')}</span>${K.map(x=>`<b>${esc(x)}</b>`).join('')}</div>`:'';
+  const st=cost.value?`<div class="bht-rw-cost"><b>${esc(cost.value)}</b><span>${esc(cost.label)}</span></div>`:'';
+  return board('rewired','dark',pad(head(s)+grow(`<div class="bht-rw">${panel(B,bw,'bf',330,330,150)}<i class="ar"></i>${panel(A,aw,'af',720,300,170)}</div>`)+`<div class="bht-rw-bt">${kept}${st}</div>`+foot(s.footer),'tight'));
+}
+
 const KINDS={
   'focus-lens':focusLens,'causal-fork':causalFork,'convergence':convergence,
   'perspective-bands':perspectiveBands,'scale-ladder':scaleLadder,
@@ -1741,7 +1848,10 @@ const KINDS={
   'promise-check':promiseCheck,'succession-board':successionBoard,
   /* round 19 */
   'near-misses':nearMisses,'pact-web':pactWeb,'calendar-month':calendarMonth,
-  'telegram-stack':telegramStack,'fuse-and-powder':fuseAndPowder
+  'telegram-stack':telegramStack,'fuse-and-powder':fuseAndPowder,
+  /* round 20 */
+  'no-mans-land':noMansLand,'state-levers':stateLevers,'evidence-xray':evidenceXray,
+  'asked-promised':askedPromised,'rewired':rewired
 };
 
 /* ── the Key Concept band ─────────────────────────────────────────────── */
@@ -3609,6 +3719,129 @@ a.bht-lp-mod:hover,a.bht-lp-mod:focus-visible{background:rgba(201,164,106,.16);o
 .bht-pf-end>b{font:800 22u/1.15 'Cinzel',Georgia,serif;color:#fffdf7}
 .bht-pf-end p{font-size:15u;line-height:1.32;color:#fde3da}
 .bht-pf-end p b{font-weight:700;color:#fffdf7}
+
+/* round 20: the first total war */
+.bht-no-mans-land .bht-h,.bht-state-levers .bht-h,.bht-evidence-xray .bht-h,.bht-asked-promised .bht-h,.bht-rewired .bht-h{font-size:34u;max-width:none}
+
+.bht-no-mans-land .bht-grow{justify-content:center;gap:14u}
+.bht-nml{position:relative;height:300u}
+.bht-nml-x{position:absolute;left:0;right:0;bottom:0;height:200u}
+.bht-nml-x svg{position:absolute;inset:0;width:100%;height:100%}
+.bht-nml-x .earth{fill:#3b2d20;stroke:#6e5135;stroke-width:2}
+.bht-nml-x .cr{fill:#2a2018;stroke:#6e5135;stroke-width:2}
+.bht-nml-x .wr{fill:none;stroke:#aeb6b8;stroke-width:2}
+.bht-nml-x .fl{stroke:#e06a4f;stroke-width:2.5;stroke-dasharray:10 8;opacity:.9}
+.bht-nml-x .sb{fill:#8c7a55}
+.bht-nml-x .man{fill:none;stroke:#f5f0e7;stroke-width:3;stroke-linecap:round}
+.bht-nml-x circle.man{fill:#f5f0e7}
+.bht-nml-side{position:absolute;top:0;z-index:1;display:flex;flex-direction:column;gap:6u}
+.bht-nml-side>span{font:800 13u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+.bht-nml-side.att{left:0;width:300u}
+.bht-nml-side.att>span{color:#8fc0e6}
+.bht-nml-side.att b{font:700 18u/1.3 'Libre Baskerville',Georgia,serif;color:var(--fg);border-left:4u solid #8fc0e6;padding:2u 0 2u 10u}
+.bht-nml-side.def{right:0;width:560u;align-items:flex-end;text-align:right}
+.bht-nml-side.def>span{color:#f4ab98}
+.bht-nml-side.def .tl{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:7u}
+.bht-nml-side.def b{font:800 15u/1.2 'Montserrat',Helvetica,sans-serif;color:#101213;background:#f4ab98;border-radius:999u;padding:6u 13u}
+.bht-nml-gap{position:absolute;left:300u;right:300u;bottom:112u;z-index:1;text-align:center;font:italic 700 20u/1.2 'Libre Baskerville',Georgia,serif;color:#e6dccb;letter-spacing:.02em}
+.bht-nml-st{flex:none;display:grid;gap:16u}
+.bht-nml-st>div{display:flex;align-items:baseline;gap:12u;background:#1a1d1f;border-radius:10u;padding:10u 16u;border-top:4u solid #c9a46a}
+.bht-nml-st b{flex:none;font:800 30u/1 'Cinzel',Georgia,serif;color:var(--head)}
+.bht-nml-st p{font:600 15u/1.3 'Montserrat',Helvetica,sans-serif;color:var(--fg)}
+.bht-nml-res{flex:none;display:flex;align-items:center;gap:18u;background:#7a1c12;border-radius:10u;padding:11u 20u;box-shadow:0 0 0 2u #f4ab98}
+.bht-nml-res span{flex:none;font:800 13u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#f4ab98}
+.bht-nml-res p{font:700 19u/1.3 'Libre Baskerville',Georgia,serif;color:#fffdf7}
+.bht-nml-res p b{color:#fffdf7}
+
+.bht-state-levers .bht-grow{justify-content:center}
+.bht-sl{display:flex;flex-direction:column;gap:12u;background:linear-gradient(180deg,#24292b,#16191a);border:2u solid #3a4042;border-radius:16u;padding:14u 18u 18u;box-shadow:inset 0 2u 0 rgba(255,255,255,.05),0 8u 24u rgba(0,0,0,.5)}
+.bht-sl-plate{display:flex;align-items:center;gap:14u;justify-content:center}
+.bht-sl-plate i{flex:1 1 auto;height:2u;background:#4a4f50}
+.bht-sl-plate b{font:800 14u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#101213;background:linear-gradient(180deg,#e2c48c,#b08a4f);border-radius:4u;padding:6u 16u}
+.bht-sl-row{display:grid;gap:12u}
+.bht-sl-lv{display:flex;flex-direction:column;align-items:center;gap:10u;min-width:0;background:#101213;border-radius:12u;padding:12u 10u 12u;border:2u solid #2b2f31}
+.bht-sl-lv.key{border-color:#c9a46a;box-shadow:0 0 18u rgba(201,164,106,.35)}
+.bht-sl-lv .nm{display:flex;flex-direction:column;align-items:center;text-align:center;gap:4u;min-height:56u;justify-content:flex-end}
+.bht-sl-lv .nm b{font:800 18u/1.15 'Cinzel',Georgia,serif;color:var(--head)}
+.bht-sl-lv .nm em{font:800 12.5u/1 'Montserrat',Helvetica,sans-serif;font-style:normal;letter-spacing:.1em;color:#101213;background:var(--acc);border-radius:999u;padding:3u 9u}
+.bht-sl-lv .slot{position:relative;width:64u;height:132u}
+.bht-sl-lv .rail{position:absolute;left:26u;top:0;width:12u;height:132u;border-radius:6u;background:#050606;box-shadow:inset 0 2u 4u rgba(0,0,0,.9),0 0 0 2u #3a4042}
+.bht-sl-lv .hd{position:absolute;left:8u;width:48u;height:28u;border-radius:8u;background:linear-gradient(180deg,#f0d49c,#b08a4f);box-shadow:0 4u 8u rgba(0,0,0,.6)}
+.bht-sl-lv.key .hd{background:linear-gradient(180deg,#f4ab98,#c4553c)}
+.bht-sl-lv .slot span{position:absolute;right:-30u;font:800 9.5u/1 'Montserrat',Helvetica,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#7e8789}
+.bht-sl-lv .slot .off{top:2u}.bht-sl-lv .slot .on{bottom:2u;color:#c9a46a}
+.bht-sl-lv .tx{align-self:stretch;display:flex;flex-direction:column;gap:2u;border-top:1u solid #2b2f31;padding-top:8u}
+.bht-sl-lv .tx span{font:800 10.5u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+.bht-sl-lv .tx p{font-size:15u;line-height:1.3;color:var(--fg);margin-bottom:4u}
+
+.bht-ex{display:grid;grid-template-columns:420u minmax(0,1fr);gap:40u;align-items:center}
+.bht-ex-src{position:relative;display:flex;flex-direction:column;gap:8u;background:#efe6d2;border-radius:4u;padding:16u 20u 18u;box-shadow:0 8u 22u rgba(0,0,0,.55);transform:rotate(-1deg)}
+.bht-ex-src::after{content:'';position:absolute;right:-40u;top:50%;width:40u;height:3u;background:#c9a46a}
+.bht-ex-src .hd{display:flex;justify-content:space-between;gap:10u;border-bottom:1u solid #9b8a66;padding-bottom:6u}
+.bht-ex-src .hd span{font:800 12u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#6b3e1f}
+.bht-ex-src .hd em{font:800 12u/1.2 'Montserrat',Helvetica,sans-serif;font-style:normal;letter-spacing:.1em;color:#6b3e1f}
+.bht-ex-src>b{font:800 22u/1.2 'Cinzel',Georgia,serif;color:#1f1a14}
+.bht-ex-src .by{font:600 14u/1.35 'Montserrat',Helvetica,sans-serif;color:#4a3d2c}
+.bht-ex-src .cl{position:relative;background:#f7efdc;border-left:5u solid #e06a4f;padding:10u 12u 10u 14u;margin-top:4u}
+.bht-ex-src .cl span{display:block;font:800 11u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#a13d27;margin-bottom:4u}
+.bht-ex-src .cl p{font:700 18u/1.35 'Libre Baskerville',Georgia,serif;color:#1f1a14}
+.bht-ex-src .cl em{position:absolute;right:8u;top:8u;font:800 9.5u/1 'Montserrat',Helvetica,sans-serif;font-style:normal;letter-spacing:.1em;text-transform:uppercase;color:#6b3e1f;border:1.5u solid #6b3e1f;border-radius:3u;padding:3u 5u}
+.bht-ex-ps{position:relative;display:flex;flex-direction:column;gap:10u;border-left:3u solid #c9a46a;padding-left:0}
+.bht-ex-ps .lab{font:800 13u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--acc);padding-left:22u}
+.bht-ex-p{display:flex;align-items:center}
+.bht-ex-p .ln{flex:none;width:22u;height:3u;background:#c9a46a}
+.bht-ex-p .bx{flex:1 1 auto;min-width:0;background:#1a1d1f;border-radius:10u;padding:9u 14u 10u;border:1u solid #3a4042}
+.bht-ex-p .tp{display:flex;align-items:center;gap:9u;margin-bottom:4u}
+.bht-ex-p .tp em{flex:none;width:22u;height:22u;border-radius:50%;display:flex;align-items:center;justify-content:center;font:900 12.5u/1 'Montserrat',Helvetica,sans-serif;font-style:normal;color:#101213;background:#8fc0e6}
+.bht-ex-p .tp span{flex:1 1 auto;font:800 13u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#8fc0e6}
+.bht-ex-p .tp small{flex:none;font:800 9.5u/1 'Montserrat',Helvetica,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#aeb6b8;border:1.5u solid #5a6264;border-radius:3u;padding:3u 5u}
+.bht-ex-p p{font-size:16.5u;line-height:1.35;color:var(--fg)}
+.bht-ex-p p.fr{font:600 13.5u/1.3 'Montserrat',Helvetica,sans-serif;color:#b8c0c2;margin-top:3u}
+.bht-ex-p p.fr b{color:#d2c6b2}
+.bht-ex-lim{flex:none;display:flex;align-items:center;gap:18u;border:2u dashed #c9a46a;border-radius:10u;padding:10u 18u}
+.bht-ex-lim span{flex:none;max-width:220u;font:800 12.5u/1.25 'Montserrat',Helvetica,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--acc)}
+.bht-ex-lim p{font:400 17u/1.35 'Libre Baskerville',Georgia,serif;color:var(--fg)}
+
+.bht-ap{display:grid;grid-template-columns:200u minmax(0,1.25fr) 210u minmax(0,1fr) 128u;gap:6u 8u;align-items:stretch}
+.bht-ap>.h{font:800 12u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--acc);padding:0 10u 3u;border-bottom:2u solid #3a4042}
+.bht-ap>div:not(.h){background:#1a1d1f;border-radius:6u;padding:8u 12u;display:flex;flex-direction:column;justify-content:center;min-width:0}
+.bht-ap>div.key{background:#24201a;box-shadow:inset 0 0 0 2u #c9a46a}
+.bht-ap .pl b{font:800 18u/1.15 'Cinzel',Georgia,serif;color:var(--head)}
+.bht-ap .pl span{font:700 12u/1.25 'Montserrat',Helvetica,sans-serif;color:#d2c6b2;margin-top:2u}
+.bht-ap p{font-size:15.5u;line-height:1.32;color:var(--fg)}
+.bht-ap .hw{flex-direction:row !important;flex-wrap:wrap;align-content:center;justify-content:flex-start !important;gap:5u}
+.bht-ap .hw i{font:800 11.5u/1 'Montserrat',Helvetica,sans-serif;font-style:normal;letter-spacing:.08em;text-transform:uppercase;color:#101213;border-radius:999u;padding:5u 9u}
+.bht-ap .hw i.pay{background:#b4ceac}.bht-ap .hw i.force{background:#e06a4f;color:#fffdf7}.bht-ap .hw i.quota{background:#f4ab98}.bht-ap .hw i.promise{background:#8fc0e6}.bht-ap .hw i.nation{background:#c9a46a}
+.bht-ap .af{align-items:center}
+.bht-ap .af .stamp{transform:rotate(-8deg);font:800 13u/1 'Montserrat',Helvetica,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#c9a46a;border:2.5u solid #c9a46a;border-radius:5u;padding:6u 9u}
+.bht-ap-note{flex:none;font:italic 16u/1.35 'Libre Baskerville',Georgia,serif;color:var(--sub)}
+.bht-ap-note b{color:var(--head)}
+
+.bht-rewired .bht-grow{justify-content:center}
+.bht-rw{display:flex;align-items:center;justify-content:space-between;gap:10u}
+.bht-rw>.ar{flex:none;position:relative;width:52u;height:4u;background:#c9a46a}
+.bht-rw>.ar::after{content:'';position:absolute;right:-12u;top:-8u;border-top:10u solid transparent;border-bottom:10u solid transparent;border-left:14u solid #c9a46a}
+.bht-rw-p{flex:none;display:flex;flex-direction:column;gap:4u}
+.bht-rw-p .hd{display:flex;align-items:baseline;gap:10u}
+.bht-rw-p .hd span{font:800 13u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--acc)}
+.bht-rw-p .hd em{font:700 13u/1.2 'Montserrat',Helvetica,sans-serif;font-style:normal;color:#aeb6b8}
+.bht-rw-p .net{position:relative}
+.bht-rw-p svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.bht-rw-p.bf svg line{stroke:#7e8789;stroke-width:3}
+.bht-rw-p.af svg line{stroke:#c9a46a;stroke-width:3.5}
+.bht-rw-p .core{position:absolute;transform:translate(-50%,-50%);z-index:1;font:800 17u/1.1 'Cinzel',Georgia,serif;color:#101213;background:#c9a46a;border:3u solid #fffdf7;border-radius:999u;padding:9u 16u;white-space:nowrap}
+.bht-rw-p.bf .core{background:#aeb6b8}
+.bht-rw-p .nd{position:absolute;transform:translate(-50%,-50%);z-index:1;display:flex;flex-direction:column;align-items:center;text-align:center;background:#1a1d1f;border:2u solid #4a4f50;border-radius:10u;padding:5u 8u 6u}
+.bht-rw-p.af .nd{border-color:#c9a46a}
+.bht-rw-p .nd b{font:800 15u/1.15 'Cinzel',Georgia,serif;color:var(--head)}
+.bht-rw-p .nd span{font:600 11.5u/1.25 'Montserrat',Helvetica,sans-serif;color:#d2c6b2}
+.bht-rw-bt{flex:none;display:flex;align-items:center;gap:16u}
+.bht-rw-k{flex:1 1 auto;display:flex;align-items:center;flex-wrap:wrap;gap:7u}
+.bht-rw-k span{font:800 12.5u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#b4ceac;margin-right:6u}
+.bht-rw-k b{font:700 14u/1.2 'Montserrat',Helvetica,sans-serif;color:#101213;background:#b4ceac;border-radius:999u;padding:6u 12u}
+.bht-rw-cost{flex:none;display:flex;align-items:center;gap:10u;background:#7a1c12;border-radius:10u;padding:8u 16u;box-shadow:0 0 0 2u #f4ab98;transform:rotate(-2deg)}
+.bht-rw-cost b{font:800 26u/1 'Cinzel',Georgia,serif;color:#fffdf7}
+.bht-rw-cost span{max-width:200u;font:700 12.5u/1.25 'Montserrat',Helvetica,sans-serif;color:#fde3da}
 `.replace(/(-?)(\d+(?:\.\d+)?)u\b/g,'calc($1$2*var(--u))')
  /* The sign goes inside calc(): -7u used to become -calc(7*var(--u)), which
     is invalid CSS, so the browser dropped the whole declaration. That is how
