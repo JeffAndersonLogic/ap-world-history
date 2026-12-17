@@ -196,3 +196,18 @@ Quotations (Bryce, Gandhi, Owen), captions and the main figures reported verifie
 | U4 | BeSurreal says the writers, Hardy among them, "agreed" to write; Hardy's part is less certain | ACCEPTED as narrowing: "Most of them agreed to write for the war". |
 | U5 | Model answer's "more than a million British women into war work" is not a figure the course teaches | ACCEPTED. Now the course's "almost a million British women into making munitions". |
 
+### Pass 4, targeted history (safety valve; fresh reviewer, default model)
+
+Three full passes in a row found supported defects (history 13, 4, 1; page truth 13, 11, 11, falling in size), so one targeted fourth pass read only the surfaces where pass 3 found them: First & 10 sections 2, 3, 5 and 6 and its questions; slides 8, 11, 15, 17 and 18; deep reading section 04 and the closing cards; the Evidence Lab, Checkpoint 1, lecture cards II and V and BeSurreal. Its quotations (Bryce, Gandhi) and captions (tank, cyclists) checked clean, and it confirmed "Much pay went unclaimed" (Hansard, 1 March 1935: about £49,000 of carriers' wages still unclaimed). The loop stops here, as the safety valve requires.
+
+| # | Finding | Disposition |
+|---|---|---|
+| 1 | Slide 15's panel still quotes "Britons: Lord Kitchener Wants You" without brackets | Already fixed in the builder's slide-by-slide look before this report arrived (commit 6cfe0495). |
+| 2 | Both Kitchener alt texts put "Britons" below Kitchener; it is the headline above him | ACCEPTED. Both now read top to bottom: Britons, Kitchener pointing, Wants You, Join Your Country's Army! God Save the King. |
+| 3 | The trench caption says the Cheshires captured the trench; IWM Q 3990 says they "occupy a captured German trench" | ACCEPTED. "In a captured German trench" on the Evidence Lab card, lecture card II and slide 9 notes, matching this ledger row's own wording. |
+| 4 | Deep reading Definition card: "what is new is that mobilizing them made them targets" (Sherman's "hostile people", 1864; the Union blockade) | ACCEPTED. Now "Civilians had been made targets before; what is new is the scale". |
+| U1 | Slide 11 "Disease often killed more soldiers than wounds" beside 1866 and 1870 | REJECTED. The reviewer says "often" hedges it enough; the column heading is now the great powers' recent wars in general. |
+| U2 | Deep reading C&C card calls the machine gun "new" and says submarines killed soldiers | ACCEPTED as narrowing: "the weapons of an industrial war ... killed soldiers and sailors". |
+| U3 | "From August the Allied counteroffensives" (Second Marne began 18 July) | REJECTED. The reviewer calls it defensible; the Hundred Days are conventionally dated from 8 August. |
+| U4 | Trench alt text says the watchman climbs the fire step; archive descriptions say the rear slope | REJECTED. The reviewer calls it close enough; the alt describes what a sighted viewer sees. |
+

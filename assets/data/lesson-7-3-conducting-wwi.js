@@ -133,7 +133,7 @@ window.BEHISTORICAL_LESSON = {
         ],
         image: {
           title: "A captured trench on the Somme, July 1916",
-          caption: "Men of A Company, 11th Battalion, the Cheshire Regiment, in a German trench they had captured at Ovillers-la-Boisselle, July 1916; one keeps watch while others sleep. Photograph by John Warwick Brooke, an official British army photographer. Public domain.",
+          caption: "Men of A Company, 11th Battalion, the Cheshire Regiment, in a captured German trench at Ovillers-la-Boisselle, July 1916; one keeps watch while others sleep. Photograph by John Warwick Brooke, an official British army photographer. Public domain.",
           url: "../assets/images/commons/cheshire-regiment-trench-somme-1916-a90b72.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:Cheshire_Regiment_trench_Somme_1916.jpg"
         }

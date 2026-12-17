@@ -415,7 +415,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "text": "\"Britons: [Lord Kitchener] **Wants You**.\"",
             "visual": {
               "url": "../assets/images/commons/kitchener-britons-1b6165.jpg",
-              "alt": "A British recruiting poster of 1914: Lord Kitchener, with a large moustache and a peaked cap, points straight out at the viewer above the words Britons: Wants You, Join Your Country's Army",
+              "alt": "A British recruiting poster of 1914: Lord Kitchener, with a large moustache and a peaked cap, under the word Britons, points straight out at the viewer, above the words Wants You, Join Your Country's Army! God Save the King",
               "credit": "\"Britons: [Lord Kitchener] Wants You\", 1914, after Alfred Leete · Public domain (Wikimedia Commons)",
               "ratio": 0.67
             }

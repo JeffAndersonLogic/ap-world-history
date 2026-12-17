@@ -457,7 +457,7 @@ window.BEHISTORICAL_TEACHING = {
           'More than a million casualties, July to November'
         ],
         land: [
-          'The picture is a real photograph, not a reconstruction: men of A Company, 11th Battalion, the Cheshire Regiment, in a German trench they had captured near Ovillers-la-Boisselle, July 1916, during the Battle of the Somme; one keeps watch while the others sleep. It was taken by John Warwick Brooke, one of the British army\'s official photographers.',
+          'The picture is a real photograph, not a reconstruction: men of A Company, 11th Battalion, the Cheshire Regiment, in a captured German trench at Ovillers-la-Boisselle, July 1916, during the Battle of the Somme; one keeps watch while the others sleep. It was taken by John Warwick Brooke, one of the British army\'s official photographers.',
           'The British guns shelled the German lines for a week before the attack, expecting to destroy the wire and the defenders. Many German soldiers survived in deep dugouts, and much of the wire was not cut. On 1 July 1916 the British Army suffered 57,470 casualties (dead, wounded, missing and captured), about 19,240 of them killed: the worst day in its history.',
           'The battle went on until 18 November. By then the British, French and German armies together had suffered more than a million casualties, for a few miles of ground. That is attrition, and it is the Key Concept\'s "increased levels of wartime casualties" in one place.'
         ],

@@ -126,7 +126,7 @@
   lesson.images = [
     {
       title: '"Britons: [Lord Kitchener] Wants You", 1914',
-      alt: 'Lord Kitchener in uniform pointing at the viewer, above the words Britons: wants you, join your country\'s army',
+      alt: 'Under the word Britons, Lord Kitchener in uniform points straight out at the viewer, above the words Wants You, Join Your Country\'s Army! God Save the King',
       url: '../assets/images/commons/kitchener-britons-1b6165.jpg',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:Kitchener-Britons.jpg',
       caption: 'British recruiting poster, 1914, after Alfred Leete\'s cover for the magazine London Opinion. Made when Britain still relied on volunteers; conscription began in 1916. Public domain.',
@@ -137,7 +137,7 @@
       alt: 'A narrow trench with log and plank walls; one soldier climbs the fire step with his rifle ready while others lie sleeping',
       url: '../assets/images/commons/cheshire-regiment-trench-somme-1916-a90b72.jpg',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:Cheshire_Regiment_trench_Somme_1916.jpg',
-      caption: 'Men of A Company, 11th Battalion, the Cheshire Regiment, in a German trench they had captured at Ovillers-la-Boisselle on the Somme, July 1916; one keeps watch while others sleep. Photograph by John Warwick Brooke, an official British army photographer. Public domain.',
+      caption: 'Men of A Company, 11th Battalion, the Cheshire Regiment, in a captured German trench at Ovillers-la-Boisselle on the Somme, July 1916; one keeps watch while others sleep. Photograph by John Warwick Brooke, an official British army photographer. Public domain.',
       prompt: 'NOTICE how deep the trench is, what it is built from, and what the men are doing. INFER what life in a frozen front was like. An official photographer took this with the army\'s permission: what might he have been allowed to show, and what not?'
     },
     {

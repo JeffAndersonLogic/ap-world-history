@@ -410,7 +410,13 @@ const approvedUnit6Rewrite = !fromDisk && fs.existsSync(unit6SourcePath)
 // LEDGER.md, "Review findings"); approved under Jeff's standing rule of 2026-10-12, the loop
 // stopping at its safety valve. Against main (180eff341, which carries 7.1) only the 7.2 entry
 // changed.
-const APPROVED_UNIT7_REWRITE_BLOB = '268937da8c3c1eda97fc6463fdf0749330428ee2';
+// 2026-12-17: Topic 7.3's story-first rewrite, "The First Total War", written from the CED
+// (scripts/lib/ced-source/unit-7.js, p. 132) and docs/TOPIC-7-3-STORY-DRAFT.md, then corrected
+// through three independent review passes and one targeted fourth history pass (docs/TOPIC-7-3-
+// CLAIM-LEDGER.md, "Review findings"); approved under Jeff's standing rule of 2026-10-12, the
+// loop stopping at its safety valve. Against main (4498a79c, which carries 7.1 and 7.2) only the
+// 7.3 entry changed.
+const APPROVED_UNIT7_REWRITE_BLOB = '2a7a53c0407e2d48fcf31b76d4eaa081134935ca';
 const unit7SourcePath = path.join(ROOT, 'scripts', 'lib', 'reading-content', 'unit-7.js');
 const approvedUnit7Rewrite = !fromDisk && fs.existsSync(unit7SourcePath)
   && gitBlobSha(fs.readFileSync(unit7SourcePath, 'utf8')) === APPROVED_UNIT7_REWRITE_BLOB;
@@ -642,6 +648,10 @@ for (const topic of allTopics()) {
   }
   if (approvedUnit7Rewrite && topic.topicKey === '7.2') {
     if (all.length) accepted.add('Topic 7.2 (2026-12-17, after three review passes and a targeted fourth) First & 10 story-first rewrite approved under the standing rule; guarded by the exact authored Unit 7 source Git blob hash.');
+    continue;
+  }
+  if (approvedUnit7Rewrite && topic.topicKey === '7.3') {
+    if (all.length) accepted.add('Topic 7.3 (2026-12-17, after three review passes and a targeted fourth) First & 10 story-first rewrite approved under the standing rule; guarded by the exact authored Unit 7 source Git blob hash.');
     continue;
   }
   const diffs = [];

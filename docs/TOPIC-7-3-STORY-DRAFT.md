@@ -2,8 +2,6 @@
 
 **Status: Delegated to the independent reviewer loop (Jeff's standing rule of 2026-10-12).**
 
-**Resume here (2026-12-17):** Phases 1 to 8 built and pushed. Review pass 1 (page truth and history) is fixed and logged in the claim ledger (commits 80a25aa9, dea7be1b, c9823ea4). Review passes 1 to 3 fixed and logged; the targeted fourth pass (safety valve) is running. Still to do after a clean pass: move the readings-golden pin, browser suite, slide screenshots, topic-audit record and audit index, the Phase 10 report.
-
 Drafted 2026-12-17 from the CED source file, for the build Jeff started with "Build BeHistorical 7.3.
 Create 5-6 photorealistic cinematic historical recreations that minimize repetition and are
 historically accurate. Also come up with 5 new templates for the presentation. Be creative and tell me
