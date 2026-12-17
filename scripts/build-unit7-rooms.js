@@ -135,11 +135,11 @@ const scenarios = [
     ],
     evidence: [
       E('trench', 'Trench Warfare', 'Machine guns, artillery, barbed wire, and trenches produced prolonged stalemate and mass casualties.', 'Explains why morale and replacement became strategic resources.'),
-      E('posters', 'Recruitment Posters', 'Governments used personal appeals, gender expectations, and national symbols to encourage enlistment.', 'Shows media converting identity into action.'),
+      E('posters', 'Recruitment Posters', 'Recruiting posters, from governments and from private publishers, used personal appeals, gender expectations, and national symbols to encourage enlistment.', 'Shows media converting identity into action.'),
       E('censorship', 'Press Censorship', 'States restricted operational information and influenced reporting from the front.', 'Creates the trust-versus-security dilemma.'),
       E('film', 'Wartime Film', 'Official films brought selected battlefield images to mass audiences.', 'Shows new media expanding state reach.'),
       E('women', 'Women’s War Work', 'Women entered munitions, transport, agriculture, and nursing in large numbers.', 'Connects total war to changing gender roles.'),
-      E('colonies', 'Colonial Mobilization', 'European empires recruited well over a million colonial soldiers and laborers, from about 1.4 million Indians to West African soldiers and East African carriers, and Britain and France hired about 140,000 workers from China, which was not a colony.', 'Makes the war global and reveals unequal citizenship.'),
+      E('colonies', 'Colonial Mobilization', 'European empires recruited well over a million colonial soldiers and laborers, from about 1.4 million Indians to West African soldiers, Caribbean soldiers of the British West Indies Regiment and East African carriers, and Britain and France hired about 140,000 workers from China, which was not a colony.', 'Makes the war global and reveals unequal citizenship.'),
       E('rationing', 'Rationing and Bonds', 'Governments regulated consumption and borrowed from citizens to sustain the war economy.', 'Shows civilian households becoming part of strategy.'),
       E('letters', 'Soldiers’ Letters', 'Private correspondence carried front-line experience around official narratives despite censorship.', 'Limits the ministry’s ability to control information completely.')
     ],

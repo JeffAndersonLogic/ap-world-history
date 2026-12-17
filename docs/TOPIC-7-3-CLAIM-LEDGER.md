@@ -132,3 +132,38 @@ both are named. Searches were run on 2026-12-17; the reviewers re-check against 
 | 11 | Lecture card IV shows the fallback caption "Topic-specific instructional artwork" | ACCEPTED. Caption now says it is BeHistorical artwork standing in for a home-front photograph (shopping-list row in the report). |
 | 12 | Kitchener Evidence Lab image read with empty alt text | ACCEPTED as a safeguard. The renderer falls back to the title, but every Evidence Lab picture now carries a descriptive alt. |
 | 13 | Slide layout: slide 11 circle label overflows; slide 6 straight quote; slide 12 lever; slide 9 photo date; slide 13 "NO MATC" crop | Slide 11 and 6: ACCEPTED, fixed. Slide 12: already fixed before the pass (the red Shells lever is the intended key). Slide 9: REJECTED, the caption already dates it July 1916. Slide 13: REJECTED, a cosmetic crop of the AI picture, not a defect. |
+
+### Pass 2, page truth, readability, CED alignment, ownership (fresh reviewer, cheaper model)
+
+CED alignment reported clean.
+
+| # | Finding | Disposition |
+|---|---|---|
+| 1 | First & 10 question 3 is answerable from the reading and slide 17; slide 17 numbers "How they were taken" and "Names left out" among the evidence | Answerable: REJECTED (as pass 1 #2: First & 10 questions are retrieval by the reading standard, and slide 17 is the debrief that runs after the reading). Labels: REJECTED; the slide's heading asks what evidence the report used and each card names a kind, two of them the conditions of that evidence, which the slide's "limit" line then states; the 3.B model is meant to show both. |
+| 2 | The optional deep reading's "Building an Answer That Scores" cards are finished answers to both checkpoints | REJECTED for this topic: the section is the deep-reading template in 70 chapters, a course-wide design choice. Reported as an adjacent finding. |
+| 3 | The deep reading claims its definition of total war is "the definition the success criteria ask for", but adds a second half (the enemy's capacity as a target) | ACCEPTED. Both places now say it is the lesson's definition with one thing added. |
+| 4 | Deep reading section 04 and its closing card teach how the war ended, owned by no 7.3 Key Concept; "four empires fell" is 7.1 and 7.5 ground; "are why Unit 8 happens" and "the seed of" are sole causes | ACCEPTED in part. The story map gives the war's end to no topic and the deck closes on the armistice, so section 04 stays as enrichment framed by section 01's definition; the four-empires comparison is replaced by one on the definition; the closing card is retitled; both sole-cause phrases now say "one reason" and "one of the roots". |
+| 5 | Slide 18: "Kept?" makes no sense for East Africa's "Nothing stated"; Gandhi's hope is not an empire's promise; "promised" fits China's wages badly | ACCEPTED. Column now "What was offered"; India's cell drops Gandhi (slide 20 carries him); East Africa "No promise recorded", Kept? "Nothing to keep". China keeps its row label "Not a colony". |
+| 6 | The Kitchener poster is called a government product on the First & 10, slide 15 and BeInTheRoom, while slide 15's notes say it was not | ACCEPTED. The reading says recruiting posters came from governments and private publishers; slide 15's "so what" and the BeInTheRoom card match. |
+| 7 | "A Ministry of Munitions ran the factories" overstates: it directed production and built national factories, without taking factories from owners | ACCEPTED. "Directed what factories made" on slide 12, its notes and lecture card IV. |
+| 8 | Deep reading vocabulary is hard ("interdiction", "fiscal reorganization") | ACCEPTED in part: those two glossed in plain words. The rest of the register is the deep-reading series' (optional, for students who want more). |
+| 9 | Lecture card IV caption reads as a build note | ACCEPTED. Now "BeHistorical illustration of the home front. It is artwork, not a historical picture." |
+| 10 | No Canvas text to review | REJECTED as a defect: 7.3 has no class dates in the schedule, so no Canvas event is generated yet (a report item for Jeff). The `OVERVIEWS` text exists in the builder. |
+| 11 | BeInTheRoom's liaison role names the Caribbean, which no evidence card supports | ACCEPTED (pass 1 rejected it as accurate, which it is; the gap is that the scenario never gives students the fact). The Colonial Mobilization card now names the British West Indies Regiment. |
+
+### Pass 2, history (fresh reviewer, default model)
+
+Quotations (Bryce, Gandhi, Owen), picture credits and the main figures reported verified.
+
+| # | Finding | Disposition |
+|---|---|---|
+| 1 | Slide 15 notes still say both posters were "made for a government", contradicting the line above them | ACCEPTED. The notes now say the American poster was the U.S. Army's own and the British one a private printing of a magazine cover. The "so what" line and the First & 10 were narrowed after the page-truth pass. |
+| 2 | First & 10 model sentence "began drafting men into the army, which it had never done before" is false (Recruiting Acts of 1778 and 1779, militia ballot) | ACCEPTED. Now "In 1916 Britain began its first general conscription, requiring men of military age to serve in the army." |
+| 3 | "Within four years" aircraft were fighting and bombing: in fact within months (Paris bombed 30 August 1914; first aerial victory 5 October 1914) | ACCEPTED. "Within months" on the First & 10 and slide 10 notes. |
+| 4 | "The East African dead at about 88,000" is broader than what Hay and Burke counted (East Africans in British service only) | ACCEPTED. "The East Africans who died in British service" on every surface. |
+| U1 | DORA's first act allowed taking land and buildings; factory powers came with the 1915 amendments | ACCEPTED as narrowing: "land and buildings" on the First & 10, slide 12 notes and story draft. |
+| U2 | Model answer: meat and butter rationing "from April 1918" (general rationing with ration books came in July 1918) | ACCEPTED. "In the spring and summer of 1918." |
+| U3 | "killed on a scale no war had reached before" may not hold against total deaths in the Taiping war | ACCEPTED as narrowing: "killed soldiers on a scale". |
+| U4 | "Soldiers ... were told they would be home by Christmas": who told them is loose | ACCEPTED as narrowing: "many soldiers ... expected to be home by Christmas", on the reading and slide 6 notes. |
+| U5 | "The wars Europe remembered had been short" ignores the Crimean War | ACCEPTED as narrowing: "the wars the great powers had fought most recently", with 1866 and 1870 named. |
+

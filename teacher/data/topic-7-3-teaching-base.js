@@ -350,7 +350,7 @@ window.BEHISTORICAL_TEACHING = {
       footer: 'The plans were for **weeks**. The war lasted **four years and three months**.',
       template: {
         date: '1914',
-        before: { tag: 'August · a popular hope', title: '“Home by Christmas.”', text: 'The wars Europe remembered were short: **seven weeks** in 1866, about **six weeks** to break France\'s main armies in 1870.' },
+        before: { tag: 'August · a popular hope', title: '“Home by Christmas.”', text: 'The great powers\' most recent wars were short: **seven weeks** in 1866, about **six weeks** to break France\'s main armies in 1870.' },
         after: { tag: 'December', title: 'A line of trenches.', text: 'From the **Belgian coast** to **Switzerland**, more than 400 miles, and it hardly moved for more than three years.' }
       },
       notes: {
@@ -363,7 +363,7 @@ window.BEHISTORICAL_TEACHING = {
           'This is the change the topic is about'
         ],
         land: [
-          'The wars Europe\'s leaders remembered were short. In 1866 Prussia beat Austria in seven weeks. In 1870 the German states broke France\'s main armies in about six weeks (the war itself went on into 1871). Each side in 1914 planned for a quick victory, and soldiers were told they would be home by Christmas. A few disagreed: Britain\'s war minister, Lord Kitchener, warned in 1914 that the war could last three years or more.',
+          'The wars Europe\'s leaders remembered were short. In 1866 Prussia beat Austria in seven weeks. In 1870 the German states broke France\'s main armies in about six weeks (the war itself went on into 1871). Each side in 1914 planned for a quick victory, and many soldiers expected to be home by Christmas. A few disagreed: Britain\'s war minister, Lord Kitchener, warned in 1914 that the war could last three years or more.',
           'It did not happen. The French and British stopped the German advance at the Marne in September 1914; each side then tried to get around the other\'s northern flank, toward the sea. By the end of the year the armies on the Western Front had dug in, along a line of trenches more than 400 miles long, from the coast of Belgium to the border of Switzerland.',
           'Say the change plainly: a short war of armies became a long war that used up whole societies. The rest of the lesson asks how, and what kept going.'
         ],
@@ -491,7 +491,7 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'The picture is an AI reconstruction, labeled on the slide: a German airship caught in searchlights over London at night, 1915 to 1916, seen from the rooftops. It is a scene, not evidence, and no bombing is shown.',
           'Every army hunted for a way through the deadlock, and each new weapon added its own way to die. Gas: on 22 April 1915, near Ypres in Belgium, German troops released chlorine gas from cylinders, the first large-scale use of a lethal gas; soon both sides used it, then deadlier phosgene and, from 1917, mustard gas, which burned the skin and lungs. Gas masks answered each new gas. Tanks: armored machines that could cross wire and trenches, first sent into battle by the British on 15 September 1916, during the Somme.',
-          'Aircraft at first only watched the enemy; within four years they fought each other and dropped bombs, and German airships and airplanes bombed British towns, killing civilians far from any front. U-boats, German submarines, sank merchant ships, and on 7 May 1915 sank the liner Lusitania off Ireland, killing nearly 1,200 people. The war had reached people who were not soldiers.'
+          'Aircraft at first mostly watched the enemy; within months they fought each other and dropped bombs, and German airships and airplanes bombed British towns, killing civilians far from any front. U-boats, German submarines, sank merchant ships, and on 7 May 1915 sank the liner Lusitania off Ireland, killing nearly 1,200 people. The war had reached people who were not soldiers.'
         ],
         ask: 'Which of these weapons reached people who were not soldiers?',
         listenFor: 'Aircraft and airships bombing towns; U-boats sinking passenger and merchant ships.',
@@ -535,7 +535,7 @@ window.BEHISTORICAL_TEACHING = {
         plate: 'Britain, 1914 to 1918',
         levers: [
           { name: 'Men', year: '1916', took: 'Conscription: men had to serve', from: 'Families' },
-          { name: 'Shells', year: '1915', took: 'A Ministry of Munitions ran the factories', from: 'Factory owners', key: true },
+          { name: 'Shells', year: '1915', took: 'A Ministry of Munitions directed what factories made', from: 'Factory owners', key: true },
           { name: 'Workers', year: 'By 1918', took: 'Almost a million women making munitions', from: 'Homes and old jobs' },
           { name: 'Food', year: '1918', took: 'Rationing', from: 'Every kitchen' },
           { name: 'Money', year: 'Lent', took: 'War bonds, bought by choice', from: 'Savers, to be paid back', pull: 0.7 },
@@ -555,7 +555,7 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'A long war of attrition needed more of everything: soldiers, shells, food, money. So governments did what no government had done on this scale. That is total war: a war in which civilians, industry and the government itself are all mobilized, organized and put to work for the war. It is the first Key Concept\'s first sentence.',
           'Read the levers. Most of the powers already drafted young men; Britain relied on volunteers until early 1916, then began conscription. In 1915 Britain ran short of shells, and the government set up a Ministry of Munitions to run the factories that made them; by 1918 almost a million British women worked making munitions. Governments took over railways, set prices and rationed food (Britain\'s general rationing came in 1918). Governments borrowed from their own people by selling war bonds. That is why the Money lever is only part of the way down: people were urged to buy bonds, not made to, and the government promised to pay the money back.',
-          'Four days after Britain entered the war, Parliament passed the Defence of the Realm Act (DORA), which let the government censor the press and take over land and factories. Britain\'s navy blockaded Germany, cutting off its food imports, and German families went hungry: total war aimed at the enemy\'s home front too.',
+          'Four days after Britain entered the war, Parliament passed the Defence of the Realm Act (DORA), which let the government censor the press and take over land and buildings. Britain\'s navy blockaded Germany, cutting off its food imports, and German families went hungry: total war aimed at the enemy\'s home front too.',
           'The levers are Britain\'s; France, Germany and the others pulled the same ones, some harder.'
         ],
         ask: 'Which lever would have touched your family first?',
@@ -579,7 +579,7 @@ window.BEHISTORICAL_TEACHING = {
         keys: [
           'An AI reconstruction: a filling factory, 1917',
           'The shell shortage of 1915',
-          'The government ran the factories',
+          'The government directed the factories',
           'Women in jobs closed to them before the war',
           'Dangerous work: poisonous chemicals, explosions'
         ],
@@ -638,7 +638,7 @@ window.BEHISTORICAL_TEACHING = {
           { label: 'Printed', text: 'By permission of the magazine **London Opinion**, **1914**; **U.S. Army** recruiting, **1917**.' }
         ],
         provesLabel: 'So what',
-        proves: 'Governments used art and propaganda to **mobilize** men to fight.'
+        proves: 'Recruiting posters, official and private, worked to **mobilize** men to fight.'
       },
       notes: {
         minutes: 2,
@@ -652,7 +652,7 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'Both pictures are real posters. On the left, Britain\'s "Britons: Lord Kitchener Wants You", 1914, printed by permission of the magazine London Opinion from Alfred Leete\'s cover design; its footer says so. It was not one of the government\'s numbered recruiting posters, but it was made while Britain had no conscription (until 1916), when the army had to persuade men to volunteer. The words "Your Country Needs You" belong to a different version; name each poster by its own words.',
           'On the right, James Montgomery Flagg\'s "I Want You for U.S. Army", 1917, made after the United States entered the war. Do not put it in 1914.',
-          'Both use the same move: a famous figure looking out and pointing at the viewer. Both are propaganda and art at once, made for a government to mobilize men.'
+          'Both use the same move: a famous figure looking out and pointing at the viewer. Both are propaganda and art at once, made to mobilize men: the American one by the U.S. Army itself, the British one by a private printer from a magazine cover.'
         ],
         ask: 'What does each poster ask the viewer to do, and how does it try to make him do it?',
         listenFor: 'Enlist. It makes the request personal: the eyes and finger point at you, and a national figure (Kitchener, Uncle Sam) asks you by name of the nation.'
@@ -728,13 +728,13 @@ window.BEHISTORICAL_TEACHING = {
       phase: 'colonies', kind: 'asked-promised', eyebrow: 'VI · Mobilizing the Colonies',
       kc: 'KC-6.2.IV.A.i', title: 'What the empires asked, and what they promised.',
       template: {
-        columns: { after: 'Kept?' },
+        columns: { promised: 'What was offered', after: 'Kept?' },
         openLabel: 'Topic 7.5',
         rows: [
-          { place: 'India', who: 'British Empire', asked: 'About **1.4 million** served; about a million overseas', how: ['pay', 'quota', 'nation'], promised: '1917: "gradual" **self-government**; Gandhi hoped for **Home Rule**', key: true },
+          { place: 'India', who: 'British Empire', asked: 'About **1.4 million** served; about a million overseas', how: ['pay', 'quota', 'nation'], promised: '1917: "gradual" **self-government**', key: true },
           { place: 'French West Africa', who: 'French Empire', asked: 'About **200,000** soldiers; about 134,000 in Europe', how: ['force', 'quota', 'promise'], promised: '1918: citizenship and better treatment' },
           { place: 'China', who: 'Not a colony', asked: 'About **140,000** workers behind the lines in France', how: ['pay'], promised: 'Wages, under contract' },
-          { place: 'East Africa', who: 'British Empire', asked: 'Hundreds of thousands of carriers; **tens of thousands** died', how: ['force'], promised: 'Nothing stated' }
+          { place: 'East Africa', who: 'British Empire', asked: 'Hundreds of thousands of carriers; **tens of thousands** died', how: ['force'], promised: 'No promise recorded', after: 'Nothing to keep' }
         ],
         note: 'Whether the promises were kept is the story of **Topic 7.5**.'
       },
@@ -781,7 +781,7 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'The picture is an AI reconstruction, labeled on the slide: a line of African carriers with loads on their heads, walking through the East African bush in 1917. It is a scene, not evidence.',
           'In East Africa, Britain and its allies fought from 1914 to 1918 to take Germany\'s colony. There were few roads or railways, and tsetse flies killed horses and oxen, so supplies moved on human heads. Hundreds of thousands of African men were made to carry them, many taken by chiefs and officials under orders.',
-          'Tens of thousands of the carriers in British service died, most from disease, hunger and overwork. Counts made after the war said 40,000 to 50,000; the older figure of about 95,000 to 100,000 came from counting deserters and the missing as dead, and a 2025 study (Hay and Burke) puts the East African dead at about 88,000, most of them carriers. It is the Key Concept\'s "the colonies" at its hardest: mobilized not as soldiers but as labor, and mostly by force.'
+          'Tens of thousands of the carriers in British service died, most from disease, hunger and overwork. Counts made after the war said 40,000 to 50,000; the older figure of about 95,000 to 100,000 came from counting deserters and the missing as dead, and a 2025 study (Hay and Burke) puts the East Africans who died in British service at about 88,000, most of them carriers. It is the Key Concept\'s "the colonies" at its hardest: mobilized not as soldiers but as labor, and mostly by force.'
         ],
         ask: 'Why did so many carriers die when most were never in a battle?',
         listenFor: 'Disease, too little food, heavy loads over long distances, and no choice about going.'

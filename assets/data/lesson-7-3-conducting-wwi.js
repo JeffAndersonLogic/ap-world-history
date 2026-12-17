@@ -157,12 +157,12 @@ window.BEHISTORICAL_LESSON = {
         title: "IV. A Whole Society at War",
         bullets: [
           "**Total war**: a war in which **civilians, industry and the government itself** are all mobilized for the war, not only the army.",
-          "Britain relied on volunteers until early 1916, then began **conscription**. After a shortage of shells in 1915, a **Ministry of Munitions** ran the factories; by 1918 almost a million British women made munitions.",
+          "Britain relied on volunteers until early 1916, then began **conscription**. After a shortage of shells in 1915, a **Ministry of Munitions** directed what the factories made; by 1918 almost a million British women made munitions.",
           "Governments took over railways, set prices, **rationed** food and sold **war bonds**. Britain's **Defence of the Realm Act** (8 August 1914) let the government censor the press. Britain's blockade cut Germany's food imports, and German families went hungry."
         ],
         image: {
           title: "The home front",
-          caption: "BeHistorical artwork standing in for a home-front photograph; no historical picture is shown on this card yet.",
+          caption: "BeHistorical illustration of the home front. It is artwork, not a historical picture.",
           url: "",
           sourceUrl: ""
         }

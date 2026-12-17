@@ -108,7 +108,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "before": {
           "tag": "August · a popular hope",
           "title": "“Home by Christmas.”",
-          "text": "The wars Europe remembered were short: **seven weeks** in 1866, about **six weeks** to break France's main armies in 1870."
+          "text": "The great powers' most recent wars were short: **seven weeks** in 1866, about **six weeks** to break France's main armies in 1870."
         },
         "after": {
           "tag": "December",
@@ -308,7 +308,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "name": "Shells",
             "year": "1915",
-            "took": "A Ministry of Munitions ran the factories",
+            "took": "A Ministry of Munitions directed what factories made",
             "from": "Factory owners",
             "key": true
           },
@@ -442,7 +442,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           }
         ],
         "provesLabel": "So what",
-        "proves": "Governments used art and propaganda to **mobilize** men to fight."
+        "proves": "Recruiting posters, official and private, worked to **mobilize** men to fight."
       }
     },
     {
@@ -524,6 +524,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kc": "KC-6.2.IV.A.i",
       "template": {
         "columns": {
+          "promised": "What was offered",
           "after": "Kept?"
         },
         "openLabel": "Topic 7.5",
@@ -537,7 +538,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
               "quota",
               "nation"
             ],
-            "promised": "1917: \"gradual\" **self-government**; Gandhi hoped for **Home Rule**",
+            "promised": "1917: \"gradual\" **self-government**",
             "key": true
           },
           {
@@ -567,7 +568,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "how": [
               "force"
             ],
-            "promised": "Nothing stated"
+            "promised": "No promise recorded",
+            "after": "Nothing to keep"
           }
         ],
         "note": "Whether the promises were kept is the story of **Topic 7.5**."

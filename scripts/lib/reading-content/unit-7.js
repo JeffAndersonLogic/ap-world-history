@@ -564,7 +564,7 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "Topic 7.2 ended with Europe's great powers at war in August 1914, and the war already spreading to Africa, the Middle East and the Pacific. Most of their leaders expected a short war; Britain's war minister, Lord Kitchener, was one of the few who warned it could last three years or more. The wars Europe remembered had been short: in 1866 Prussia beat Austria in seven weeks, and in 1870 it broke France's main armies in about six weeks. Soldiers marching off in 1914 were told they would be home by Christmas."
+            "html": "Topic 7.2 ended with Europe's great powers at war in August 1914, and the war already spreading to Africa, the Middle East and the Pacific. Most of their leaders expected a short war; Britain's war minister, Lord Kitchener, was one of the few who warned it could last three years or more. The wars the great powers had fought most recently had been short: in 1866 Prussia beat Austria in seven weeks, and in 1870 it broke France's main armies in about six weeks. Many soldiers marching off in 1914 expected to be home by Christmas."
           },
           {
             "type": "p",
@@ -572,7 +572,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "So how do you fight a war that no one can win quickly? The governments' answer was to use up everything they had: their soldiers, their factories, their farms, their money, their newspapers and artists, their people's love of their nation, and their colonies. World War I became the first total war, and its new weapons killed on a scale no war had reached before."
+            "html": "So how do you fight a war that no one can win quickly? The governments' answer was to use up everything they had: their soldiers, their factories, their farms, their money, their newspapers and artists, their people's love of their nation, and their colonies. World War I became the first total war, and its new weapons killed soldiers on a scale no war had reached before."
           }
         ],
         "callout": {
@@ -614,7 +614,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "The <span class=\"kt\">tank</span>, an armored machine that could roll over wire and across trenches, was first sent into battle by the British on 15 September 1916. Aircraft at first only watched the enemy; within four years they were fighting each other and dropping bombs, and German airships and airplanes bombed British towns, killing civilians far from any front. At sea, the German <span class=\"kt\">U-boat</span>, a submarine, sank merchant ships, and on 7 May 1915 a U-boat sank the passenger liner <em>Lusitania</em>, killing nearly 1,200 people."
+            "html": "The <span class=\"kt\">tank</span>, an armored machine that could roll over wire and across trenches, was first sent into battle by the British on 15 September 1916. Aircraft at first mostly watched the enemy; within months they were fighting each other and dropping bombs, and German airships and airplanes bombed British towns, killing civilians far from any front. At sea, the German <span class=\"kt\">U-boat</span>, a submarine, sank merchant ships, and on 7 May 1915 a U-boat sank the passenger liner <em>Lusitania</em>, killing nearly 1,200 people."
           },
           {
             "type": "p",
@@ -645,7 +645,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "Governments took over railways and set prices. They used <span class=\"kt\">rationing</span>, limiting how much food each family could buy. Britain's navy blockaded Germany, cutting off the food it brought in from abroad, and German families went hungry. Governments borrowed from their own people by selling war bonds. And they controlled what people could read. Four days after Britain entered the war, Parliament passed the Defence of the Realm Act, which let the government take over land and factories and practice <span class=\"kt\">censorship</span>, stopping the press from printing what it did not want printed."
+            "html": "Governments took over railways and set prices. They used <span class=\"kt\">rationing</span>, limiting how much food each family could buy. Britain's navy blockaded Germany, cutting off the food it brought in from abroad, and German families went hungry. Governments borrowed from their own people by selling war bonds. And they controlled what people could read. Four days after Britain entered the war, Parliament passed the Defence of the Realm Act, which let the government take over land and buildings and practice <span class=\"kt\">censorship</span>, stopping the press from printing what it did not want printed."
           },
           {
             "type": "pull",
@@ -654,7 +654,7 @@ module.exports = {
         ],
         "callout": {
           "label": "AP Thinking, Continuity and Change",
-          "raw": "<p><strong>Name what changed.</strong> \"The war was bigger\" is not a change you can prove. \"In 1916 Britain's government began drafting men into the army, which it had never done before\" is. A change claim names who did something new, and what they did.</p>"
+          "raw": "<p><strong>Name what changed.</strong> \"The war was bigger\" is not a change you can prove. \"In 1916 Britain began its first general conscription, requiring men of military age to serve in the army\" is. A change claim names who did something new, and what they did.</p>"
         }
       },
       {
@@ -672,7 +672,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "<span class=\"kt\">Propaganda</span>, information spread to make people think or act a certain way, told people why to fight and whom to hate. There were posters, like Britain's \"Britons: Lord Kitchener Wants You\" of 1914 and America's \"I Want You for U.S. Army\" of 1917, after the United States joined the war. There were pamphlets, speeches and stories of the enemy's crimes. In September 1914 Britain's government secretly asked famous writers, among them Arthur Conan Doyle, Thomas Hardy and H. G. Wells, to write for the cause, and it published their work through ordinary publishers so that readers would not know the government was behind it."
+            "html": "<span class=\"kt\">Propaganda</span>, information spread to make people think or act a certain way, told people why to fight and whom to hate. There were recruiting posters, some printed by governments and some by private publishers, like Britain's \"Britons: Lord Kitchener Wants You\" of 1914 and America's \"I Want You for U.S. Army\" of 1917, after the United States joined the war. There were pamphlets, speeches and stories of the enemy's crimes. In September 1914 Britain's government secretly asked famous writers, among them Arthur Conan Doyle, Thomas Hardy and H. G. Wells, to write for the cause, and it published their work through ordinary publishers so that readers would not know the government was behind it."
           },
           {
             "type": "p",
@@ -699,7 +699,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "In East Africa, where Britain and Germany fought over Germany's colony, hundreds of thousands of African men were made to carry supplies on their heads through the bush. Tens of thousands of the carriers in British service died, most from disease, hunger and overwork. Counts made after the war said 40,000 to 50,000; a 2025 study puts the East African dead at about 88,000, most of them carriers."
+            "html": "In East Africa, where Britain and Germany fought over Germany's colony, hundreds of thousands of African men were made to carry supplies on their heads through the bush. Tens of thousands of the carriers in British service died, most from disease, hunger and overwork. Counts made after the war said 40,000 to 50,000; a 2025 study puts the East Africans who died in British service at about 88,000, most of them carriers."
           },
           {
             "type": "p",

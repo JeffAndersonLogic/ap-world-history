@@ -45,7 +45,7 @@ module.exports = {
 
   howTo: {
     heading: 'How to Use This',
-    intro: `Section 01 defines total war and gives you the definition the success criteria ask for. Section 02 is why the front stopped moving, which is the physical fact everything else follows from. Section 03 is mobilization at home and in the colonies, with the evidence. Section 04 is how it ended and what that left behind.`,
+    intro: `Section 01 defines total war. Its definition adds one thing to the lesson's (civilians, industry and the government itself, all mobilized): that the enemy then treats all of them as targets. Section 02 is why the front stopped moving, which is the physical fact everything else follows from. Section 03 is mobilization at home and in the colonies, with the evidence. Section 04 is how it ended and what that left behind.`,
     steps: [
       `<b>01 What total war means:</b> a definition, and the test of whether a war meets it.`,
       `<b>02 Why the front froze:</b> firepower against movement, and the four-year search for a solution.`,
@@ -90,12 +90,12 @@ module.exports = {
       useThis: {
         tool: `Total war as an industrial capacity. <em>The mechanism is that a factory system replaces equipment losses faster than battles inflict them, so beating an army no longer ends a war, which pushes each side to attack the capacity behind the enemy army, its factories, food supply and morale, and to mobilize its own, so the whole society becomes both an asset and a target.</em>`,
         limit: `Mobilization was never actually total. Every economy kept producing civilian goods, every state had populations it could not reach, and the degree of control varied widely between Britain, Germany, Russia and the Ottoman empire.`,
-        comparison: `Against the <em>gunpowder empires</em> in Topic 3.1: there, war forced a fiscal reorganization and the state had to find money. Here it forces an industrial reorganization and the state has to find production, which reaches much further into ordinary life, because money can be taxed from a distance and factory output has to be directed on the spot.`
+        comparison: `Against the <em>gunpowder empires</em> in Topic 3.1: there, war forced the state to reorganize its taxes to find money. Here it forces an industrial reorganization and the state has to find production, which reaches much further into ordinary life, because money can be taxed from a distance and factory output has to be directed on the spot.`
       },
       terms: [
         ['Total war', 'A war in which the state mobilizes civilians, industry and institutions for the effort, and the enemy\'s capacity to do so is treated as a target.'],
         ['War economy', 'An economy directed by the state toward military production, through allocation of materials, labor direction and control of prices.'],
-        ['Blockade', 'The interdiction of an enemy\'s seaborne supply, an attack on a population\'s food and raw materials conducted through economics.'],
+        ['Blockade', 'Cutting off an enemy\'s supplies by sea, an attack on a population\'s food and raw materials conducted through economics.'],
         ['Unrestricted submarine warfare', 'Sinking merchant shipping without warning, Germany\'s answer to the blockade and the policy that helped bring the United States into the war.'],
         ['Home front', 'The civilian economy and population understood as part of the war effort, a phrase that only makes sense once the definition above applies.']
       ]
@@ -155,7 +155,7 @@ module.exports = {
       name: 'Mobilizing Everyone, Including the Colonies',
       navLabel: 'Mobilization',
       dates: '1914 to 1918 &nbsp;·&nbsp; Factories, posters, women, empires',
-      thesis: `This section carries most of what the success criteria ask for, and the part usually dropped is the last one. A war fought by European states was supplied and partly fought by their empires, and the promises made to get that participation are why Unit 8 happens.`,
+      thesis: `This section carries most of what the success criteria ask for, and the part usually dropped is the last one. A war fought by European states was supplied and partly fought by their empires, and the promises made to get that participation are one reason the movements of Unit 8 grew.`,
       parts: [
         {
           heading: 'The state takes over the economy',
@@ -176,7 +176,7 @@ module.exports = {
           heading: 'The empires in the war',
           blocks: [
             { p: `This is the part the criteria name explicitly and most answers omit. The war was fought by empires, and they used them.` },
-            { p: `About 1.4 million Indians served in the war, and about a million of them, soldiers and non-combatants, served overseas, in France, East Africa and above all Mesopotamia. France raised about 200,000 soldiers from French West Africa, about 134,000 of whom fought in Europe, and recruited from North Africa and Indochina as soldiers and as workers in French factories. Britain raised the British West Indies Regiment and large labor corps, and Britain and France together brought about 140,000 workers from China, which was not a colony, to dig, build and carry behind the Western Front. In East Africa, where there were few roads, hundreds of thousands of African carriers moved supplies on their heads, and tens of thousands of those in British service died, most of disease and exhaustion: counts made after the war said 40,000 to 50,000, and a 2025 study puts the East African dead at about 88,000.` },
+            { p: `About 1.4 million Indians served in the war, and about a million of them, soldiers and non-combatants, served overseas, in France, East Africa and above all Mesopotamia. France raised about 200,000 soldiers from French West Africa, about 134,000 of whom fought in Europe, and recruited from North Africa and Indochina as soldiers and as workers in French factories. Britain raised the British West Indies Regiment and large labor corps, and Britain and France together brought about 140,000 workers from China, which was not a colony, to dig, build and carry behind the Western Front. In East Africa, where there were few roads, hundreds of thousands of African carriers moved supplies on their heads, and tens of thousands of those in British service died, most of disease and exhaustion: counts made after the war said 40,000 to 50,000, and a 2025 study puts the East Africans who died in British service at about 88,000.` },
             { p: `Now the consequence, which is the reason this belongs in the chapter. Participation was solicited with the language of shared sacrifice and, in places, with explicit or implied promises about political advance. Indian leaders supported the war effort with expectations of self-government in view (Gandhi recruited for the army in <span class="num">1918</span>, and Britain had promised "gradual" self-government in <span class="num">1917</span>); the reforms that came were partial and were accompanied by repressive legislation, and the gap between what had been implied and what arrived fed the mass nationalist politics of the interwar years. The Topic 7.5 chapter takes that forward and Unit 8 collects the bill.` },
             { note: {
               kind: 'howknow',
@@ -235,7 +235,7 @@ module.exports = {
       useThis: {
         tool: `Capacity failure as the ending condition of a total war. <em>The mechanism is that when armies can be re-equipped faster than they can be destroyed, victory comes to whichever coalition can still supply food, materials, manpower and consent when the other cannot, so the decisive events are a blockade, an ally leaving, an industrial power joining, and mutiny at home rather than a battle.</em>`,
         limit: `Capacity is not the whole story. The Allied offensives of late <span class="num">1918</span> were genuine military successes using new methods, so avoid writing that Germany simply collapsed on its own.`,
-        comparison: `Against <em>Topic 7.1</em>: four empires fell during this war or in the few years after it: the Russian, German, Austro-Hungarian and Ottoman (the last in 1922). Each of them had to carry an industrial war, and each failed in its own way; Topic 7.5 follows what came after.`
+        comparison: `Against section 01: the war ended the way a total war should, when the capacity behind one side's armies ran out, not when a single battle was lost. What came after, for empires and colonies, is Topic 7.5's story.`
       },
       terms: [
         ['Brest-Litovsk', 'The March 1918 treaty ending Russia\'s war, which released German divisions west and set the clock for the spring offensives.'],
@@ -249,7 +249,7 @@ module.exports = {
   closing: {
     heading: 'Building an Answer That Scores',
     navLabel: 'Building a comparison',
-    intro: `Each card is a full explanation: the claim, the specific evidence, and the reason. The first is the definition the success criteria ask for, the third is the half of the answer most students leave out, and the fourth is this topic's reasoning move, what changed and what kept going.`,
+    intro: `Each card is a full explanation: the claim, the specific evidence, and the reason. The first is the lesson's definition with one thing added, the enemy's capacity as a target, the third is the half of the answer most students leave out, and the fourth is this topic's reasoning move, what changed and what kept going.`,
     pairs: [
       {
         category: 'Definition',
@@ -264,7 +264,7 @@ module.exports = {
       {
         category: 'Evidence',
         title: 'The war was fought by empires, and they were paid in promises',
-        body: `About a million Indians, soldiers and non-combatants, served overseas, France brought about 134,000 West African soldiers to fight in Europe and recruited from North Africa and Indochina as soldiers and as factory workers, about 140,000 workers from China, which was not a colony, labored behind the Western Front, and in East Africa hundreds of thousands of carriers moved the war's supplies on their heads. Participation was solicited with the language of shared sacrifice and, in places, implied political advance. Indian leaders backed the effort with self-government in view, and what arrived was partial reform alongside repressive legislation. That gap is the seed of interwar mass nationalism, which is why Topic 7.5 and Unit 8 follow from this paragraph rather than starting fresh.`
+        body: `About a million Indians, soldiers and non-combatants, served overseas, France brought about 134,000 West African soldiers to fight in Europe and recruited from North Africa and Indochina as soldiers and as factory workers, about 140,000 workers from China, which was not a colony, labored behind the Western Front, and in East Africa hundreds of thousands of carriers moved the war's supplies on their heads. Participation was solicited with the language of shared sacrifice and, in places, implied political advance. Indian leaders backed the effort with self-government in view, and what arrived was partial reform alongside repressive legislation. That gap is one of the roots of interwar mass nationalism, which Topic 7.5 and Unit 8 take up.`
       },
       {
         category: 'Continuity and change',
@@ -273,7 +273,7 @@ module.exports = {
       },
       {
         category: 'Consequence',
-        title: 'A war that ends in collapse at home is a war whose ending can be denied',
+        title: 'The war ended when one side\'s capacity failed, as the definition predicts',
         body: `The Central Powers lost when their capacity failed: allies collapsing through autumn 1918, blockade-degraded food supply and civilian health, influenza spreading through exhausted populations, naval mutiny at Kiel and revolution in German cities, alongside genuine Allied military success using the new combined-arms methods. The armistice of 11 November 1918 was a ceasefire, not a surrender and not the peace, which was negotiated at Paris in 1919 while the blockade continued. German armies still stood on foreign soil when it was signed, a fact Topic 7.6 picks up.`
       }
     ]

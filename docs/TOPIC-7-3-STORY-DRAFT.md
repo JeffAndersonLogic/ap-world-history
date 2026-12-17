@@ -2,7 +2,7 @@
 
 **Status: Delegated to the independent reviewer loop (Jeff's standing rule of 2026-10-12).**
 
-**Resume here (2026-12-17):** Phases 1 to 8 built and pushed. Review pass 1 (page truth and history) is fixed and logged in the claim ledger (commits 80a25aa9, dea7be1b, c9823ea4). Review pass 2 is running on a fresh packet. Still to do after a clean pass: move the readings-golden pin, browser suite, slide screenshots, topic-audit record and audit index, the Phase 10 report.
+**Resume here (2026-12-17):** Phases 1 to 8 built and pushed. Review pass 1 (page truth and history) is fixed and logged in the claim ledger (commits 80a25aa9, dea7be1b, c9823ea4). Review pass 2 fixed and logged; pass 3 running on a fresh packet. Still to do after a clean pass: move the readings-golden pin, browser suite, slide screenshots, topic-audit record and audit index, the Phase 10 report.
 
 Drafted 2026-12-17 from the CED source file, for the build Jeff started with "Build BeHistorical 7.3.
 Create 5-6 photorealistic cinematic historical recreations that minimize repetition and are
@@ -193,7 +193,7 @@ making munitions. Governments took over railways, set prices and **rationed** fo
 blockaded Germany, cutting off its imports of food, and German families went hungry. Governments
 borrowed from their own people by selling **war bonds**. And they controlled what people could read:
 four days after Britain entered the war, Parliament passed the **Defence of the Realm Act**, which let
-the government censor the press and take over land and factories.
+the government censor the press and take over land and buildings.
 
 **Winning minds: propaganda, art, media and nationalism.** A government could draft a man; it still
 needed millions of people to keep working, buying bonds, eating less and sending their sons. So
