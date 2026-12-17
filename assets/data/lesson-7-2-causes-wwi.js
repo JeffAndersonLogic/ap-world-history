@@ -142,7 +142,7 @@ window.BEHISTORICAL_LESSON = {
         image: {
           title: "The Balkans after the Balkan Wars",
           caption: "Les Balkans, a Belgian wall map of about 1914 showing the borders set by the Treaty of Bucharest in 1913. Serbie is Serbia; Turquie is the Ottoman Empire.",
-          url: "https://commons.wikimedia.org/wiki/Special:FilePath/Pre-World_War_I_map_of_the_Balkan_peninsula_showing_the_borders_after_the_treaty_of_Treaty_of_Bucharest_in_1913.jpg?width=1200",
+          url: "../assets/images/commons/pre-world-war-i-map-of-the-balkan-peninsula-showing-the-borders-after-826663.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:Pre-World_War_I_map_of_the_Balkan_peninsula_showing_the_borders_after_the_treaty_of_Treaty_of_Bucharest_in_1913.jpg"
         }
       },
@@ -169,8 +169,8 @@ window.BEHISTORICAL_LESSON = {
         ],
         image: {
           title: "Der Stänker (The Troublemaker)",
-          caption: "Willibald Krain's caricature for the Berlin satirical weekly Kladderadatsch, 9 August 1914, drawn for German readers in the first week of the war.",
-          url: "https://commons.wikimedia.org/wiki/Special:FilePath/Kladderadatsch_1914_Der_St%C3%A4nker.png?width=1200",
+          caption: "Willibald Krain's caricature for the Berlin satirical weekly Kladderadatsch, 9 August 1914: a small troublemaker starts a tavern brawl, Austria is stabbed, the Russian turns out the light, and everyone joins in. Drawn for German readers in the first week of the war, it takes a side.",
+          url: "../assets/images/commons/kladderadatsch-1914-der-stanker-e4941e.png",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:Kladderadatsch_1914_Der_St%C3%A4nker.png"
         }
       },
@@ -185,7 +185,7 @@ window.BEHISTORICAL_LESSON = {
         image: {
           title: "France orders general mobilization",
           caption: "The French general mobilization poster of 1 August 1914, printed in advance and dated by hand for Sunday, 2 August.",
-          url: "https://commons.wikimedia.org/wiki/Special:FilePath/Ordre_de_mobilisation_g%C3%A9n%C3%A9rale._Affiche._Imprimerie_nationale._%281er_ao%C3%BBt_1914%29._%2812085204525%29.jpg?width=1200",
+          url: "../assets/images/commons/ordre-de-mobilisation-generale-affiche-imprimerie-nationale-1er-aout-1-ed58c5.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:Ordre_de_mobilisation_g%C3%A9n%C3%A9rale._Affiche._Imprimerie_nationale._%281er_ao%C3%BBt_1914%29._%2812085204525%29.jpg"
         }
       },

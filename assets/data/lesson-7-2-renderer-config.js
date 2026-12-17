@@ -137,21 +137,21 @@
     },
     {
       title: 'The Balkans after the Balkan Wars, about 1914',
-      url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Pre-World_War_I_map_of_the_Balkan_peninsula_showing_the_borders_after_the_treaty_of_Treaty_of_Bucharest_in_1913.jpg?width=1200',
+      url: '../assets/images/commons/pre-world-war-i-map-of-the-balkan-peninsula-showing-the-borders-after-826663.jpg',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:Pre-World_War_I_map_of_the_Balkan_peninsula_showing_the_borders_after_the_treaty_of_Treaty_of_Bucharest_in_1913.jpg',
       caption: 'Les Balkans, a Belgian wall map (second edition, Perin, Brussels, about 1914) showing the borders set by the Treaty of Bucharest in 1913. The names are in French: Serbie is Serbia, Bulgarie Bulgaria, Roumanie Romania, Grèce Greece, Albanie Albania, Turquie the Ottoman Empire. Public domain.',
       prompt: 'NOTICE how little land in Europe the Ottoman Empire (Turquie) still holds, and how far south Serbia (Serbie) now reaches. INFER why a bigger Serbia alarmed Austria-Hungary, its neighbor to the north and west. What does this map show about the regional conflict that a map of the alliances leaves out?'
     },
     {
       title: 'Der Stänker (The Troublemaker), 1914',
-      url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Kladderadatsch_1914_Der_St%C3%A4nker.png?width=1200',
+      url: '../assets/images/commons/kladderadatsch-1914-der-stanker-e4941e.png',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:Kladderadatsch_1914_Der_St%C3%A4nker.png',
-      caption: 'Caricature by Willibald Krain in the Berlin satirical weekly Kladderadatsch, 9 August 1914, drawn for German readers in the first week of the war. A cartoon takes a side; it is not a record of what happened.',
-      prompt: 'NOTICE who the cartoonist casts as the troublemaker and how the other countries are drawn around him. INFER what German readers in August 1914 were meant to believe about who started the war. What can a cartoon like this show about nationalism, and what can it not show about the decisions made in July?'
+      caption: 'A five-panel caricature by Willibald Krain in the Berlin satirical weekly Kladderadatsch, 9 August 1914, drawn for German readers in the first week of the war. The captions, translated from the German: panels 1 and 2, "The neighbors (every five minutes): This really cannot go on any longer!"; panel 3, "Austria: Pull the knife out at once!"; panel 4, "(The Russian suddenly turns out the light)"; panel 5, "Everyone shouts at once, full of misunderstanding: Out with the knife! At the noise a new guest comes running." A cartoon takes a side; it is not a record of what happened.',
+      prompt: 'NOTICE who the cartoonist draws as the small troublemaker at the table, what happens to the Austrian soldier, and what the Russian does in panel 4. INFER what German readers in August 1914 were meant to believe about who started the war and who made it spread. What can a cartoon like this show about nationalism, and what can it not show about the decisions made in July?'
     },
     {
       title: 'France orders general mobilization, 1 August 1914',
-      url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Ordre_de_mobilisation_g%C3%A9n%C3%A9rale._Affiche._Imprimerie_nationale._%281er_ao%C3%BBt_1914%29._%2812085204525%29.jpg?width=1200',
+      url: '../assets/images/commons/ordre-de-mobilisation-generale-affiche-imprimerie-nationale-1er-aout-1-ed58c5.jpg',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:Ordre_de_mobilisation_g%C3%A9n%C3%A9rale._Affiche._Imprimerie_nationale._%281er_ao%C3%BBt_1914%29._%2812085204525%29.jpg',
       caption: 'Poster ordering the general mobilization of the French army and navy, posted across France on 1 August 1914. The printer\'s line at the bottom reads 1904; the date was written in by hand: "Le premier jour de la mobilisation est le dimanche deux août 1914" ("The first day of mobilization is Sunday, 2 August 1914"). Bibliothèque de Documentation Internationale Contemporaine, public domain.',
       prompt: 'NOTICE which words were printed and which were written in by hand, and who the order calls up (find TOUS LES HOMMES, "all men", and TROUPES COLONIALES, "colonial troops"). INFER what a poster printed years ahead, with only the date left blank, tells you about how ready the great powers were for war. Which step of the five weeks is this, and what did Germany do the same day?'
