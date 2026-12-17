@@ -148,7 +148,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
     {
       "kind": "equation",
       "eyebrow": "I · On Top of the World · The Squeeze",
-      "title": "Neither kind of pressure alone brought any of them down.",
+      "title": "Neither kind of pressure alone brought down an empire.",
       "footer": "The College Board's words: \"a **combination** of internal and external factors.\"",
       "kc": "KC-6.2.I.A",
       "template": {
@@ -232,7 +232,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "story-scene",
       "eyebrow": "III · Mexico: A Political Crisis",
       "title": "A stolen election became a revolution.",
-      "footer": "Mexico was not an empire. Its old order broke the **same way**: pressure inside met pressure outside.",
+      "footer": "Mexico was not an empire. Its old order broke mostly from **inside**; foreign owners of its railways, mines and oil were part of the anger.",
       "kc": "KC-6.2.II.D",
       "template": {
         "steps": [
@@ -291,7 +291,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "tag": "Kept going",
           "items": [
             "**Generals** still ran the country",
-            "The biggest handouts of land came only in the **1930s**",
+            "The first big handouts of land came only in the **1930s**",
             "Foreign companies kept drilling for oil"
           ]
         }

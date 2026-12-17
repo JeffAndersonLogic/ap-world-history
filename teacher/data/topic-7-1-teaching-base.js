@@ -350,7 +350,7 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'KC-6.2.I sets the frame for the whole century: the West dominated the global political order in 1900, and both land-based and maritime empires gave way to new states by the century\'s end. This topic is the first part of that story: the old land-based orders broke between 1911 and 1923.',
           'Read the track: Díaz resigned in May 1911; the Qing gave up the throne on 12 February 1912; Nicholas II gave up the throne in March 1917; the Ottoman sultanate was abolished on 1 November 1922; the Republic of Turkey was declared on 29 October 1923.',
-          'The result band is the continuity. Britain and France came out of the war ruling more land, not less, and the empires at sea gave way only after the next war (Unit 8). Mexico was not an empire, and it was not ruled by a dynasty: it is here because its old order broke the same way.'
+          'The result band is the continuity. Britain and France came out of the war ruling more land, not less, and the empires at sea gave way only after the next war (Unit 8). Mexico was not an empire, and it was not ruled by a dynasty: it is here because the CED names its revolution, a political crisis that challenged the existing political and social order.'
         ],
         ask: 'Which of the four fell first, and does that surprise you?',
         listenFor: 'Díaz in Mexico (1911), then the Qing (1912). Both fell before the First World War, so the war cannot be the whole explanation.',
@@ -359,7 +359,7 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       phase: 'squeeze', kind: 'equation', eyebrow: 'I · On Top of the World · The Squeeze',
-      kc: 'KC-6.2.I.A', title: 'Neither kind of pressure alone brought any of them down.',
+      kc: 'KC-6.2.I.A', title: 'Neither kind of pressure alone brought down an empire.',
       footer: 'The College Board\'s words: "a **combination** of internal and external factors."',
       template: {
         terms: [
@@ -460,7 +460,7 @@ window.BEHISTORICAL_TEACHING = {
     {
       phase: 'mexico', kind: 'story-scene', eyebrow: 'III · Mexico: A Political Crisis',
       kc: 'KC-6.2.II.D', title: 'A stolen election became a revolution.',
-      footer: 'Mexico was not an empire. Its old order broke the **same way**: pressure inside met pressure outside.',
+      footer: 'Mexico was not an empire. Its old order broke mostly from **inside**; foreign owners of its railways, mines and oil were part of the anger.',
       template: {
         steps: [
           { label: 'Díaz', text: 'In power since 1876. Railways and **foreign money**; village land swallowed by estates.' },
@@ -497,7 +497,7 @@ window.BEHISTORICAL_TEACHING = {
         date: '1917',
         before: { tag: 'Under Díaz', items: ['Great estates held most of the land', 'Foreign companies owned mines and oil', 'Workers with few rights'] },
         after: { tag: 'The Constitution of 1917', items: ['Land and what lies beneath it belong **first to the nation**', 'Estates can be broken up for **villages**', 'An **eight-hour day**, the right to strike; the Church\'s power limited'] },
-        continued: { tag: 'Kept going', items: ['**Generals** still ran the country', 'The biggest handouts of land came only in the **1930s**', 'Foreign companies kept drilling for oil'] }
+        continued: { tag: 'Kept going', items: ['**Generals** still ran the country', 'The first big handouts of land came only in the **1930s**', 'Foreign companies kept drilling for oil'] }
       },
       notes: {
         minutes: 2,
@@ -509,7 +509,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         land: [
           'Out of the fighting came the Constitution of 1917. It said that the land, and the minerals and oil beneath it, belonged first to the nation (Article 27). It allowed great estates to be broken up and given to villages. It gave workers an eight-hour day and the right to strike (Article 123), and it limited the power of the Catholic Church. That is the Key Concept\'s "challenged the existing political and social order": who owned the land, who owned the oil, and who had rights at work.',
-          'What kept going is the band. Generals still ran the country. The biggest handouts of land came only in the 1930s, under President Lázaro Cárdenas, who gave out about twice as much land as all of his predecessors together. Foreign companies kept drilling for oil until the government took the oil fields in 1938, which is 7.4\'s story.'
+          'What kept going is the band. Generals still ran the country. The first big handouts of land came only in the 1930s, under President Lázaro Cárdenas, who gave out about twice as much land as all of his predecessors together. Foreign companies kept drilling for oil until the government took the oil fields in 1938, which is 7.4\'s story.'
         ],
         ask: 'Which change in the constitution challenged the social order, not just the government?',
         listenFor: 'Land for villages, the nation\'s claim to oil, or workers\' rights: each changes who owns and who works, not just who rules.',
@@ -605,7 +605,7 @@ window.BEHISTORICAL_TEACHING = {
           'Check the promise against what came. Peace: the treaty of Brest-Litovsk with Germany in March 1918, which gave up huge lands, and then a civil war that lasted into the early 1920s. Land: the Bolsheviks\' decree of October 1917 abolished the landlords\' ownership, and peasants took the great estates; from 1929 the state forced them into collective farms (7.4). Bread: in the civil war soldiers took grain from the villages, and famine in 1921 and 1922 killed millions.',
           'The verdict is the continuity. The new government said it ruled for workers and peasants, not for a tsar. But much kept going: rulers no one could vote out, a secret police and no free elections. What was new was one party holding all power.'
         ],
-        ask: 'Stamp each promise: kept, partly, or not kept? Defend one stamp with a fact.',
+        ask: 'Which stamp would you change, and what fact would you use to change it?',
         listenFor: 'Any stamp backed by a fact from the rows. Students who argue "partly" for bread, or "not kept" for land once the state took it back, are doing the skill.',
         ap: 'Continuity and Change: what a revolution changed, checked against what it kept.'
       }

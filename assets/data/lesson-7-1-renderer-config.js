@@ -154,7 +154,7 @@
       title: 'Emiliano Zapata, 1914',
       url: '../assets/images/commons/emiliano-zapata-1914-1e927e.jpg',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:Emiliano_Zapata,_1914.jpg',
-      caption: 'A posed studio portrait of Emiliano Zapata during the Mexican Revolution, dated 1914 on its archive page. A posed portrait, not a candid record.',
+      caption: 'A posed studio portrait of Emiliano Zapata, said to date from 1914; its Wikimedia Commons page names no archive or photographer. A posed portrait, not a candid record.',
       prompt: 'NOTICE how Zapata has chosen to dress and pose for this studio portrait. INFER what audience that presentation is aimed at. Why does a posed portrait tell us more about how a leader wanted to be seen than about the land reform he fought for?'
     },
     {
@@ -162,8 +162,9 @@
       label: 'Decree · Second All-Russia Congress of Soviets, 26 October (8 November) 1917',
       sourceText: [
         '(1) Landed proprietorship is abolished forthwith without any compensation.',
-        '(2) The landed estates, as also all crown, monastery, and church lands, with all their livestock, implements, buildings and everything pertaining thereto, shall be placed at the disposal of the volost land committees and the uyezd Soviets of Peasants\' Deputies pending the convocation of the Constituent Assembly.'
+        '(2) The landed estates ... shall be placed at the disposal of the volost land committees and the uyezd Soviets of Peasants\' Deputies pending the convocation of the Constituent Assembly.'
       ],
+      alt: 'A printed plate of the Decree on Land, 1917: (1) Landed proprietorship is abolished forthwith without any compensation. (2) The landed estates ... shall be placed at the disposal of the volost land committees and the uyezd Soviets of Peasants\' Deputies pending the convocation of the Constituent Assembly.',
       caption: 'The first two points of the land decree Lenin read to the Congress of Soviets the day after the Bolsheviks took power, in the English translation published on marxists.org. A volost was a rural district; an uyezd was a county.',
       prompt: 'NOTICE who loses land in point (1) and who decides what happens to it in point (2). INFER what the decree promised peasants. Use or reject this card for a claim about what the revolution changed: what would you need to know about the years after 1917 before calling the promise kept?'
     },
@@ -171,10 +172,11 @@
       title: 'The Mexican Constitution of 1917',
       label: 'Constitution · signed 31 January, promulgated 5 February 1917',
       sourceText: [
-        'Article 27: The ownership of lands and waters within the limits of the national territory is vested originally in the Nation ...',
+        'Article 27: The ownership of lands and waters ... is vested originally in the Nation ...',
         '... necessary measures shall be taken to divide large landed estates ...',
         'Article 123: Eight hours shall be the maximum limit of a day\'s work.'
       ],
+      alt: 'A printed plate of the Mexican Constitution of 1917: Article 27: The ownership of lands and waters ... is vested originally in the Nation ... necessary measures shall be taken to divide large landed estates ... Article 123: Eight hours shall be the maximum limit of a day\'s work.',
       caption: 'Lines from Articles 27 and 123, in the English translation by H. N. Branch published in The Mexican Review, Washington, D.C., March 1917. An ellipsis marks words left out.',
       prompt: 'NOTICE who comes first in Article 27, the Nation or private owners, and what Article 123 gives workers. INFER which parts of the existing political and social order these lines challenged. What can a constitution not tell you about whether its promises were carried out?'
     }

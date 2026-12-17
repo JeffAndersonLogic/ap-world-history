@@ -131,3 +131,28 @@ Checked and confirmed by the reviewer: the April Theses lines and the Decree on 
 | 13 | Slide 10 says Díaz was "aged eighty" at Madero's arrest (June 1910; Díaz turned 80 in September) | Fixed: "nearly eighty". The First & 10's "In 1910 Díaz was eighty" kept: true for that year. |
 | 14 | "Almost a million fewer Mexicans" in 1921 than 1910: the censuses give 15,160,369 and 14,334,780, about 826,000 | Fixed on the First & 10, slide notes and keys: "more than 800,000 fewer". |
 | 15 | "450 million taels (ounces)" treats a tael as an ounce (the customs tael was about 37.8 g) | Fixed: "a tael was a little more than an ounce". |
+
+### Pass 2 (2026-12-17): page truth, readability, CED and ownership reviewer (7 findings)
+
+The reviewer found CED alignment and story-map ownership clean.
+
+| # | Finding | Disposition |
+|---|---|---|
+| 1 | The Evidence Lab text plates draw at most 6 wrapped lines, so the Decree on Land lost "of Peasants' Deputies pending the convocation of the Constituent Assembly" and the Constitution lost "work." with no ellipsis | Fixed for 7.1: the quotes are cut with marked ellipses so each plate fits its 6 lines (checked with the plate's own wrap). The silent cut in the shared `behistorical-evidence-text-card.js` is logged as an adjacent finding for every topic. |
+| 2 | Mexico is said to break "the same way" (inside plus outside pressure), which the reading never shows for Díaz; the CED says the revolution arose from political crisis | Fixed: the inside-plus-outside claim is limited to the three empires (KC-6.2.I.A) on the First & 10, lecture card 1 and slide 7; Mexico broke mostly from inside, with foreign money part of the anger (slide 10 and the First & 10); the reading table's Mexico column is "the foreign role". |
+| 3 | Slide 14 shows its stamps and verdict while the notes ask students to stamp each promise | Fixed: the question is now "Which stamp would you change, and what fact would you use to change it?" |
+| 4 | The First & 10 contextualization callout answers Question 2 | Fixed: the callout teaches the move ("ask what was happening around Russia in 1917 that the tsar of 1905 did not face") without answering it. Slide 12 keeps the answer: it is teaching after the reading. |
+| 5 | Lecture card 4: "the First World War is why he fell", a sole cause the deck's myth list corrects | Fixed: "explains why he fell in 1917 and not in 1905, on top of the old troubles". |
+| 6 | BeInTheRoom Bolshevik role (March 1917) holds the April Theses line | Rejected in pass 1 as defensible (the Russian Bureau's early-March line), and still so; the role is softened all the same, since two reviewers stumbled on it: "You distrust the liberal ministers and want the soviet to press them hard for peace and land." |
+| 7 | Text plates give a screen reader only their title | Fixed: each plate has an authored `alt` with the quoted lines. |
+
+### Pass 2 (2026-12-17): history reviewer (4 findings)
+
+The reviewer confirmed all three quoted documents against the printings they name (it found the *Mexican Review* printing on archive.org), the captions against their Commons pages, and every date and figure, with no contradictions across surfaces.
+
+| # | Finding | Disposition |
+|---|---|---|
+| 1 | "Most land reform came in the 1930s": Mexico distributed more than 100 million hectares between 1917 and 1992, and later presidents gave out as much as Cárdenas | Fixed on the lecture card, First & 10, slide 11 and its notes, deep reading and model answers: the *first big* handouts came only in the 1930s; Cárdenas gave out about twice as much as all the presidents before him combined. |
+| 2 | BeInTheRoom's Order No. 1 link returns 404 | Fixed: `marxists.org/history/ussr/government/1917/03/01.htm`, checked 200 with the title "Petrograd Soviet: Order No. 1". The Library of Congress link refuses automated requests and needs a manual check. |
+| 3 | "Dated 1914 on its archive page": the Zapata file's Commons page names no archive, photographer or institution | Fixed: "said to date from 1914; its Wikimedia Commons page names no archive or photographer"; "during the Mexican Revolution" removed from the Evidence Lab caption. |
+| 4 | Deep reading credits stopping Kornilov "substantially" to Bolshevik-organized workers | Fixed: railway workers, soldiers talked out of marching by Soviet agitators, and armed workers, with Bolsheviks prominent among them (Rabinowitch, *The Bolsheviks Come to Power*). |

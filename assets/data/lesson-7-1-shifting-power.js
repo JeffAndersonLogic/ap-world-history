@@ -121,7 +121,7 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "In 1900 **the West dominated the global political order**: Britain, France, Germany, the other industrial powers of Western Europe and the United States ruled colonies on every inhabited continent.",
           "Beside them stood four old orders: the **Qing** in China, the **Romanov** tsars in Russia, the **Ottoman** sultans, and **Porfirio Díaz** in Mexico. Between 1911 and 1923 all four fell.",
-          "Each broke when **internal factors** (pressure from inside) met **external factors** (pressure from outside). Neither kind alone brought any of them down."
+          "The three empires each broke when **internal factors** (pressure from inside) met **external factors** (pressure from outside); neither kind alone brought one down. In Mexico, a **political crisis** became a revolution."
         ],
         image: {
           title: "Empires and colonies of the world, 1898",
@@ -149,11 +149,11 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "Díaz, in power since 1876, brought railways and **foreign investment**; by 1910 most rural families owned no land of their own.",
           "The **political crisis**: in 1910 Díaz had his challenger, Francisco Madero, arrested and declared himself the winner. Díaz resigned in May 1911, and **Zapata** and **Villa** fought on for most of a decade.",
-          "The **Constitution of 1917** challenged the existing order: the nation's first claim to land and oil, land for villages, an eight-hour day. Kept going: generals in power; most land reform came in the 1930s."
+          "The **Constitution of 1917** challenged the existing order: the nation's first claim to land and oil, land for villages, an eight-hour day. Kept going: generals in power; the first big land handouts came only in the 1930s."
         ],
         image: {
           title: "Emiliano Zapata, 1914",
-          caption: "A posed studio portrait of Emiliano Zapata, leader of the villagers of Morelos, dated 1914 on its archive page.",
+          caption: "A posed studio portrait of Emiliano Zapata, leader of the villagers of Morelos, dated 1914 on its Wikimedia Commons page, which names no archive or photographer.",
           url: "../assets/images/commons/emiliano-zapata-1914-1e927e.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:Emiliano_Zapata,_1914.jpg"
         }
@@ -162,7 +162,7 @@ window.BEHISTORICAL_LESSON = {
         title: "Russia: War Breaks the Tsar",
         bullets: [
           "In 1905 defeat by Japan and **Bloody Sunday** shook Nicholas II; he allowed a Duma but kept the final say, and he survived.",
-          "**Contextualize it:** the First World War is why he fell in 1917. Millions of soldiers were killed, wounded or captured, and the cities went short of bread. In **February 1917** the crowds and then the soldiers turned on him.",
+          "**Contextualize it:** the First World War explains why he fell in 1917 and not in 1905, on top of the old troubles. Millions of soldiers were killed, wounded or captured, and the cities went short of bread. In **February 1917** the crowds and then the soldiers turned on him.",
           "The **Provisional Government** stayed in the war; in **October 1917** Lenin's **Bolsheviks** seized power, the communist revolution. New: one party held all power. Kept going: rulers no one could vote out, a secret police, no free elections."
         ],
         image: {

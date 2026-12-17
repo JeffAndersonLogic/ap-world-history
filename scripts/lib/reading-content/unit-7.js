@@ -31,13 +31,13 @@ module.exports = {
     "showFooterNote": true,
     "headerSubtitle": "Topic 7.1, Shifting Power After 1900 &nbsp;|&nbsp; AP World History: Modern",
     "titleHtml": "Pressure Inside, Pressure <em>Outside</em>",
-    "deck": "In 1900 four old orders looked as if they would last: the Qing in China, Porfirio Díaz in Mexico, the tsars in Russia and the Ottoman sultans. By 1923 all four were gone. Each one broke when pressure from inside met pressure from outside. New states took their place, but much kept going.",
+    "deck": "In 1900 four old orders looked as if they would last: the Qing in China, Porfirio Díaz in Mexico, the tsars in Russia and the Ottoman sultans. By 1923 all four were gone. The three empires broke when pressure from inside met pressure from outside, and in Mexico a political crisis became a revolution. New states took their place, but much kept going.",
     "skillTags": [
       "Continuity and Change",
       "Contextualization"
     ],
     "supportCards": {
-      "beforeYouRead": "<strong>Pressure inside. Pressure outside. The old orders broke. Much kept going.</strong> As you read, make a table on notebook paper with four rows (China, Mexico, Russia, the Ottomans) and four columns: <em>Pressure from inside</em>, <em>Pressure from outside</em>, <em>What changed</em> and <em>What kept going</em>. Fill in one row for each section.",
+      "beforeYouRead": "<strong>Pressure inside. Pressure outside. The old orders broke. Much kept going.</strong> As you read, make a table on notebook paper with four rows (China, Mexico, Russia, the Ottomans) and four columns: <em>Pressure from inside</em>, <em>Pressure from outside</em> (for Mexico, the foreign role), <em>What changed</em> and <em>What kept going</em>. Fill in one row for each section.",
       "readingTarget": "How did pressure from inside and outside bring down the old empires after 1900, and what changed and what kept going when they fell?"
     },
     "vocabulary": [
@@ -72,7 +72,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "Each one broke when pressure from inside met pressure from outside. Pressure from inside is an <span class=\"kt\">internal factor</span>: poor farmers who wanted land, peoples who wanted a nation of their own, rulers who would not share power. Pressure from outside is an <span class=\"kt\">external factor</span>: defeat in war, foreign armies, money owed to foreign lenders. Neither kind alone brought any of them down."
+            "html": "The three empires broke when pressure from inside met pressure from outside. Pressure from inside is an <span class=\"kt\">internal factor</span>: poor farmers who wanted land, peoples who wanted a nation of their own, rulers who would not share power. Pressure from outside is an <span class=\"kt\">external factor</span>: defeat in war, foreign armies, money owed to foreign lenders. Neither kind alone brought down any of the three."
           }
         ],
         "callout": {
@@ -114,7 +114,7 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "Mexico was not an empire, but its old order broke in the same way. Díaz brought order and railways. Foreign investors, many of them from the United States and Britain, put well over a billion dollars into Mexico's railways, mines and oil. But the gains went to a few. Huge estates called haciendas swallowed village land, and by 1910 most rural families owned no land of their own."
+            "html": "Mexico was not an empire, and its old order broke mostly from inside, though foreign money was part of the anger. Díaz brought order and railways. Foreign investors, many of them from the United States and Britain, put well over a billion dollars into Mexico's railways, mines and oil. But the gains went to a few. Huge estates called haciendas swallowed village land, and by 1910 most rural families owned no land of their own."
           },
           {
             "type": "p",
@@ -131,7 +131,7 @@ module.exports = {
         ],
         "callout": {
           "label": "AP Thinking, Continuity and Change",
-          "raw": "<p><strong>Changed:</strong> Díaz was gone, and a new constitution promised land, oil and workers' rights to Mexicans. <strong>Kept going:</strong> generals still ran the country, and the biggest handouts of land came only in the 1930s.</p>"
+          "raw": "<p><strong>Changed:</strong> Díaz was gone, and a new constitution promised land, oil and workers' rights to Mexicans. <strong>Kept going:</strong> generals still ran the country, and the first big handouts of land came only in the 1930s.</p>"
         }
       },
       {
@@ -158,7 +158,7 @@ module.exports = {
         ],
         "callout": {
           "label": "AP Thinking, Contextualization",
-          "raw": "<p>Russia's troubles were old: a tsar who would not share power and poor peasants who wanted land. So why did the tsar fall in 1917 and not in 1905? <strong>Put it in its context: the First World War.</strong> The war broke the army, emptied the bread shops and turned the soldiers against the tsar.</p>"
+          "raw": "<p>Russia's troubles were old: a tsar who would not share power and poor peasants who wanted land. So why did the tsar fall in 1917 and not in 1905? <strong>Put it in its context.</strong> Ask what was happening around Russia in 1917 that the tsar of 1905 did not face, then trace how it reached the army and the cities.</p>"
         }
       },
       {
