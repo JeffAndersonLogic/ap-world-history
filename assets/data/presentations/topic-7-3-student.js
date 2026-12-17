@@ -188,7 +188,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "cine-lower",
       "eyebrow": "II · New Weapons, a Frozen Front · The Somme",
       "title": "One day on the Somme.",
-      "footer": "The worst day in the British Army's history. Shells did most of the killing.",
+      "footer": "The worst day in the British Army's history. Across the war, shells did most of the killing.",
       "kc": "KC-6.1.III.C.i",
       "template": {
         "beats": [
@@ -268,8 +268,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "before": {
           "tag": "Before",
           "items": [
-            "Short wars between armies",
-            "Most soldiers died of disease, not wounds"
+            "The wars Europe remembered were short",
+            "Disease often killed more soldiers than wounds"
           ]
         },
         "after": {
@@ -277,7 +277,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "items": [
             "About **9 million** soldiers killed",
             "About **21 million** wounded",
-            "Civilians bombed, sunk and starved"
+            "Civilians targeted: bombs, submarines, blockade"
           ]
         },
         "continued": {
@@ -365,7 +365,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "visual": {
           "ai": true,
           "url": "../assets/images/topics/7-3/munitions-factory-1917.jpg",
-          "alt": "A historical reconstruction, AI-generated: women in overalls and caps at work in a British munitions factory in 1917, filling rows of brass cases at long wooden benches under skylights and overhead drive belts",
+          "alt": "A historical reconstruction, AI-generated: women in overalls and caps at work in a British munitions factory in 1917, filling rows of shell cases at long wooden benches under skylights and overhead drive belts",
           "position": "50% 50%"
         }
       }
@@ -437,8 +437,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "text": "Each asks the viewer to **enlist**, face to face, with a pointing finger."
           },
           {
-            "label": "Printed for",
-            "text": "Britain's **Parliamentary Recruiting Committee**; **U.S. Army** recruiting."
+            "label": "Printed",
+            "text": "By permission of the magazine **London Opinion**, **1914**; **U.S. Army** recruiting, **1917**."
           }
         ],
         "provesLabel": "So what",
@@ -563,7 +563,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "place": "East Africa",
             "who": "British Empire",
-            "asked": "Hundreds of thousands of carriers; at least **95,000** died",
+            "asked": "Hundreds of thousands of carriers; **tens of thousands** died",
             "how": [
               "force"
             ],
@@ -592,7 +592,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "label": "The cost",
             "key": true,
-            "text": "At least **95,000** carriers in British service die."
+            "text": "**Tens of thousands** of carriers in British service die."
           }
         ],
         "visual": {

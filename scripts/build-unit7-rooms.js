@@ -139,7 +139,7 @@ const scenarios = [
       E('censorship', 'Press Censorship', 'States restricted operational information and influenced reporting from the front.', 'Creates the trust-versus-security dilemma.'),
       E('film', 'Wartime Film', 'Official films brought selected battlefield images to mass audiences.', 'Shows new media expanding state reach.'),
       E('women', 'Women’s War Work', 'Women entered munitions, transport, agriculture, and nursing in large numbers.', 'Connects total war to changing gender roles.'),
-      E('colonies', 'Colonial Mobilization', 'European empires recruited well over a million colonial soldiers and laborers, from about 1.4 million Indians to West African soldiers, Chinese workers and East African carriers.', 'Makes the war global and reveals unequal citizenship.'),
+      E('colonies', 'Colonial Mobilization', 'European empires recruited well over a million colonial soldiers and laborers, from about 1.4 million Indians to West African soldiers and East African carriers, and Britain and France hired about 140,000 workers from China, which was not a colony.', 'Makes the war global and reveals unequal citizenship.'),
       E('rationing', 'Rationing and Bonds', 'Governments regulated consumption and borrowed from citizens to sustain the war economy.', 'Shows civilian households becoming part of strategy.'),
       E('letters', 'Soldiers’ Letters', 'Private correspondence carried front-line experience around official narratives despite censorship.', 'Limits the ministry’s ability to control information completely.')
     ],

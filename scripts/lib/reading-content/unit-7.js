@@ -624,7 +624,11 @@ module.exports = {
             "type": "p",
             "html": "Not everything changed. Soldiers still walked into battle, and millions of horses still pulled the guns and the supply wagons. Disease still killed. In the east, where the front was far longer, the armies kept moving far more than in the west. And by 1918 the armies had learned to use artillery, infantry, tanks and aircraft together, and the front in the west moved again."
           }
-        ]
+        ],
+        "callout": {
+          "label": "AP Thinking, Continuity and Change",
+          "raw": "<p><strong>Weigh what changed against what kept going.</strong> Gas and tanks were new, and the dead multiplied. Yet soldiers still walked into battle, horses still pulled the guns, and disease still killed. A strong claim names one change and one continuity, then says which did more to make this war so deadly, and why.</p>"
+        }
       },
       {
         "number": "4",
@@ -672,7 +676,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "Media and art were put to work too. Newspapers printed what the censors allowed. In August 1916 Britain's government released a film, <em>The Battle of the Somme</em>; by one estimate about 20 million people in Britain saw it in six weeks, close to half the population, and some of its scenes were staged. Governments paid artists to paint the war, and from 1916 Britain sent official war artists to the front."
+            "html": "Media and art were put to work too. Newspapers printed what the censors allowed. In August 1916 Britain released an official film, <em>The Battle of the Somme</em>, made with the army's permission; by one estimate about 20 million people in Britain saw it in six weeks, close to half the population, and some of its scenes were staged. Governments paid artists to paint the war, and from 1916 Britain sent official war artists to the front."
           },
           {
             "type": "p",
@@ -695,11 +699,11 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "In East Africa, where Britain and Germany fought over Germany's colony, hundreds of thousands of African men were made to carry supplies on their heads through the bush. At least 95,000 of the carriers in British service died, most of them from disease, hunger and overwork."
+            "html": "In East Africa, where Britain and Germany fought over Germany's colony, hundreds of thousands of African men were made to carry supplies on their heads through the bush. Tens of thousands of the carriers in British service died, most from disease, hunger and overwork. Counts made after the war said 40,000 to 50,000; a 2025 study puts the East African dead at about 88,000, most of them carriers."
           },
           {
             "type": "p",
-            "html": "Colonial governments mobilized people with the same tools as at home, and with one more: force. Some men volunteered for the pay. Many were taken by chiefs and officials who had quotas to fill. Governments also used promises. In 1918 France sent Blaise Diagne, the first Black African elected to France's parliament, to recruit in West Africa, and tens of thousands joined in a few months, on promises of citizenship and better treatment."
+            "html": "Colonial governments mobilized people with the same tools as at home, and with one more: force. Some men volunteered for the pay. Many were taken by chiefs and officials who had quotas to fill. Governments also used promises. In 1918 France sent Blaise Diagne, Senegal's deputy and the first Black African elected to France's Chamber of Deputies, to recruit in West Africa, and tens of thousands joined in a few months, on promises of citizenship and better treatment."
           },
           {
             "type": "p",

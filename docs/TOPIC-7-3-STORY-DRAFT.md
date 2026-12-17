@@ -232,13 +232,13 @@ Africa**, the *tirailleurs sénégalais*, about 134,000 of whom fought in Europe
 soldiers and workers from Indochina and North Africa. Britain and France also brought about 140,000
 workers from **China**, which was not a colony, to work behind the lines in France. In **East Africa**,
 where Britain and Germany fought over Germany's colony, hundreds of thousands of African men were made to
-carry supplies on their heads, and at least 95,000 of the carriers in British service died, most from
+carry supplies on their heads, and tens of thousands of the carriers in British service died, most from
 disease, hunger and overwork.
 
 Colonial governments mobilized these people with the same tools as at home, and with one more: force.
 Some soldiers volunteered for pay; many were taken by chiefs and officials who had quotas to fill.
 Governments also used **promises**. In 1918 France sent Blaise Diagne, the first Black African elected to
-France's parliament, to recruit in West Africa; tens of thousands joined in a few months, on promises of
+France's Chamber of Deputies, to recruit in West Africa; tens of thousands joined in a few months, on promises of
 citizenship and better treatment. And colonial leaders used their own **nationalism** to recruit. In
 April 1918 **Mohandas Gandhi**, after a war conference called by the Viceroy of India, wrote to the
 Viceroy that "we should give to the Empire every available man for its defence," because "if we serve to
@@ -286,7 +286,7 @@ that froze), at each place the story looks (what changed here, and what kept goi
 | The Bryce Report (1915) | 3.B: a source's argument and its evidence | 1,200 unsworn, unnamed depositions; diaries | Persuasive, partly confirmed, partly not |
 | India (about 1.4 million served) | Colonies mobilized: soldiers | Recruiting, pay, quotas | Fought in Europe, Africa and the Middle East |
 | French West Africa (about 200,000) and Diagne's 1918 drive | Colonies mobilized: promises and force | Quotas; promises of citizenship | Tens of thousands more in 1918 |
-| China's workers and East Africa's carriers | Colonies (and China) mobilized: labor | Workers behind the lines; carriers by force | At least 95,000 carriers dead in British service |
+| China's workers and East Africa's carriers | Colonies (and China) mobilized: labor | Workers behind the lines; carriers by force | Tens of thousands of carriers dead in British service |
 | Gandhi's letter, April 1918 | 3.B on a colonial source; nationalism used to recruit | Service now for Home Rule later | The promise question passed to 7.5 and Unit 8 |
 
 ## 6. Narrative beats

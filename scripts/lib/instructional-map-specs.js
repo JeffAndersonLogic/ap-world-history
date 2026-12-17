@@ -1437,7 +1437,7 @@ module.exports = [
       { from: 'westAfrica', to: 'westernEurope', label: 'West African soldiers', bow: -0.18 },
       { from: 'eastAsia', to: 'westernEurope', label: 'Chinese workers', bow: 0.3 }
     ],
-    note: 'BeHistorical instructional map. Shaded regions mark places, not borders, and are approximate; coastlines are simplified for classroom projection.'
+    note: 'BeHistorical instructional map. Shaded regions mark places, not borders. Arrows show where people came from, not routes; most came by sea.'
   },
   {
     id: 'topic-7-6',

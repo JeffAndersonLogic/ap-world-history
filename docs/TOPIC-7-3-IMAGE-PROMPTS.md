@@ -165,3 +165,9 @@ uses the Kitchener and Flagg posters, and the Gandhi slide uses Brooke's photogr
 troops on the Somme road (July 1916). A reconstruction is used only where no verified photograph or
 object was available to the build, or where the scene (an audience, a factory floor at work, a line of
 carriers) is the point.
+
+## After review pass 1 (2026-12-17)
+
+- **munitions-factory-1917.jpg:** the history reviewer noted the cases look like brass, while shell
+  bodies filled with explosive were steel. Kept as a labeled reconstruction; its description now says
+  "shell cases", and the slide notes tell the teacher the colour is the artist's, not evidence.

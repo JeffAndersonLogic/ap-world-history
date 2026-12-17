@@ -119,7 +119,7 @@ window.BEHISTORICAL_LESSON = {
         ],
         image: {
           title: "European alliances, 1914",
-          caption: "A modern historical map of Europe in 1914, drawn for Wikimedia Commons (CC BY-SA 2.5): the two groups of powers whose armies met on the Western and Eastern Fronts. Not a document from the period.",
+          caption: "A modern historical map of Europe in 1914, drawn for Wikimedia Commons (CC BY-SA 2.5): the two alliance blocs of 1914 before the war began. Italy, shown with Germany, stayed out in 1914 and joined the other side in 1915. Not a document from the period.",
           url: "../assets/images/commons/map-europe-alliances-1914-en-45b938.svg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:Map_Europe_alliances_1914-en.svg"
         }
@@ -187,7 +187,7 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "The Key Concept says governments mobilized people **\"both in the home countries and the colonies.\"**",
           "**India**: about 1.4 million Indians served in the war, about a million of them overseas. **French West Africa**: about 200,000 soldiers, the *tirailleurs sénégalais*. Britain and France also brought about 140,000 workers from **China**, which was not a colony.",
-          "In **East Africa**, hundreds of thousands of African men were made to carry supplies; at least 95,000 carriers in British service died, most from disease, hunger and overwork.",
+          "In **East Africa**, hundreds of thousands of African men were made to carry supplies; tens of thousands of carriers in British service died, most from disease, hunger and overwork.",
           "Empires recruited with **pay, quotas, force and promises**. Whether the promises were kept is the story of Topic 7.5."
         ],
         image: {
@@ -223,7 +223,7 @@ window.BEHISTORICAL_LESSON = {
     prompt: "Find the Western Front and the three arrows that point to it. Using the map, explain why a war fought in Europe needed soldiers and workers from India, West Africa and China, and name one place where Africans worked for the war in Africa itself.",
     notes: [
       "The **Western Front** froze into a line of trenches across Belgium and France; the **Eastern Front**, far longer, moved much more.",
-      "The arrows show people brought to France: **Indian soldiers**, **West African soldiers** and **Chinese workers**.",
+      "The arrows show people brought to France: **Indian soldiers**, **West African soldiers** and **Chinese workers**. They show where people came from, not the routes they traveled; most came by sea.",
       "In **East Africa**, Britain fought to take Germany's colony, and hundreds of thousands of African carriers moved its supplies.",
       "The fronts were in Europe; the people who fought and worked for the war came from around the world."
     ]

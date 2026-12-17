@@ -119,7 +119,7 @@ window.BEHISTORICAL_TEACHING = {
       ] },
       { label: 'VI', title: 'Mobilizing the colonies', kc: 'KC-6.2.IV.A.i', points: [
         'India: about 1.4 million served; French West Africa: about 200,000 soldiers',
-        'China\'s workers; East Africa\'s carriers, at least 95,000 dead in British service',
+        'China\'s workers; East Africa\'s carriers, tens of thousands dead in British service',
         'Pay, quotas, force and promises; Gandhi\'s letter, April 1918'
       ] },
       { label: 'VII', title: 'What changed, and what kept going', kc: 'KC-6.2.IV.A.i', points: [
@@ -438,7 +438,7 @@ window.BEHISTORICAL_TEACHING = {
     {
       phase: 'somme', kind: 'cine-lower', eyebrow: 'II · New Weapons, a Frozen Front · The Somme',
       kc: 'KC-6.1.III.C.i', title: 'One day on the Somme.',
-      footer: 'The worst day in the British Army\'s history. Shells did most of the killing.',
+      footer: 'The worst day in the British Army\'s history. Across the war, shells did most of the killing.',
       template: {
         beats: [
           { label: '24 June 1916', text: 'British guns shell the German lines for **a week**.' },
@@ -504,8 +504,8 @@ window.BEHISTORICAL_TEACHING = {
       footer: 'By 1918 the armies combined guns, infantry, tanks and aircraft, and **the front moved again**.',
       template: {
         date: '1914–18',
-        before: { tag: 'Before', items: ['Short wars between armies', 'Most soldiers died of disease, not wounds'] },
-        after: { tag: 'Changed', items: ['About **9 million** soldiers killed', 'About **21 million** wounded', 'Civilians bombed, sunk and starved'] },
+        before: { tag: 'Before', items: ['The wars Europe remembered were short', 'Disease often killed more soldiers than wounds'] },
+        after: { tag: 'Changed', items: ['About **9 million** soldiers killed', 'About **21 million** wounded', 'Civilians targeted: bombs, submarines, blockade'] },
         continued: { tag: 'Kept going', items: ['Soldiers walked into battle', 'Millions of **horses** pulled the guns', 'Disease still killed'] }
       },
       notes: {
@@ -584,7 +584,7 @@ window.BEHISTORICAL_TEACHING = {
           'Dangerous work: poisonous chemicals, explosions'
         ],
         land: [
-          'The picture is an AI reconstruction, labeled on the slide: women in overalls and caps at work in a British munitions factory in 1917, filling brass cases at long benches. It is a scene, not evidence.',
+          'The picture is an AI reconstruction, labeled on the slide: women in overalls and caps at work in a British munitions factory in 1917, filling shell cases at long benches. The cases in the picture look like brass; real shell bodies filled with explosive were steel, so treat the details as the artist\'s, not as evidence. It is a scene, not evidence.',
           'In May 1915 British newspapers reported that the army had run short of shells. The government responded by creating a Ministry of Munitions, which took charge of the factories that made shells and other weapons, built new ones and set wages. By 1918 almost a million British women worked making munitions, many in jobs closed to women before the war.',
           'The work was dangerous. The chemicals turned some workers\' skin yellow, and explosions in munitions factories killed workers. A factory was a front too: a war of attrition was won or lost by what the home front could make.'
         ],
@@ -635,7 +635,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         rows: [
           { label: 'Asks', text: 'Each asks the viewer to **enlist**, face to face, with a pointing finger.' },
-          { label: 'Printed for', text: 'Britain\'s **Parliamentary Recruiting Committee**; **U.S. Army** recruiting.' }
+          { label: 'Printed', text: 'By permission of the magazine **London Opinion**, **1914**; **U.S. Army** recruiting, **1917**.' }
         ],
         provesLabel: 'So what',
         proves: 'Governments used art and propaganda to **mobilize** men to fight.'
@@ -650,7 +650,7 @@ window.BEHISTORICAL_TEACHING = {
           'Propaganda + art: the KC\'s strategies at work'
         ],
         land: [
-          'Both pictures are real posters. On the left, Britain\'s "Britons: Lord Kitchener Wants You", 1914, a Parliamentary Recruiting Committee poster after Alfred Leete\'s design for the magazine London Opinion. Britain had no conscription until 1916, so its government had to persuade men to volunteer. The words "Your Country Needs You" belong to a different version; name each poster by its own words.',
+          'Both pictures are real posters. On the left, Britain\'s "Britons: Lord Kitchener Wants You", 1914, printed by permission of the magazine London Opinion from Alfred Leete\'s cover design; its footer says so. It was not one of the government\'s numbered recruiting posters, but it was made while Britain had no conscription (until 1916), when the army had to persuade men to volunteer. The words "Your Country Needs You" belong to a different version; name each poster by its own words.',
           'On the right, James Montgomery Flagg\'s "I Want You for U.S. Army", 1917, made after the United States entered the war. Do not put it in 1914.',
           'Both use the same move: a famous figure looking out and pointing at the viewer. Both are propaganda and art at once, made for a government to mobilize men.'
         ],
@@ -734,7 +734,7 @@ window.BEHISTORICAL_TEACHING = {
           { place: 'India', who: 'British Empire', asked: 'About **1.4 million** served; about a million overseas', how: ['pay', 'quota', 'nation'], promised: '1917: "gradual" **self-government**; Gandhi hoped for **Home Rule**', key: true },
           { place: 'French West Africa', who: 'French Empire', asked: 'About **200,000** soldiers; about 134,000 in Europe', how: ['force', 'quota', 'promise'], promised: '1918: citizenship and better treatment' },
           { place: 'China', who: 'Not a colony', asked: 'About **140,000** workers behind the lines in France', how: ['pay'], promised: 'Wages, under contract' },
-          { place: 'East Africa', who: 'British Empire', asked: 'Hundreds of thousands of carriers; at least **95,000** died', how: ['force'], promised: 'Nothing stated' }
+          { place: 'East Africa', who: 'British Empire', asked: 'Hundreds of thousands of carriers; **tens of thousands** died', how: ['force'], promised: 'Nothing stated' }
         ],
         note: 'Whether the promises were kept is the story of **Topic 7.5**.'
       },
@@ -751,7 +751,7 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'The Key Concept says governments mobilized populations "both in the home countries and the colonies." The great powers were empires (7.2), and they used their colonies\' people as soldiers and workers.',
           'India sent about a million soldiers and non-combatants overseas, to France, East Africa, Gallipoli, Egypt and Mesopotamia; in all, about 1.4 million Indians served. France recruited about 200,000 soldiers from French West Africa, the tirailleurs sénégalais, about 134,000 of whom fought in Europe, and many thousands more from Indochina and North Africa. Britain and France brought about 140,000 workers from China, which was not a colony, to work behind the lines in France.',
-          'Read the "how" column. Some soldiers volunteered for pay; many were taken by chiefs and officials who had quotas to fill. Governments also used promises: in 1918 France sent Blaise Diagne, the first Black African elected to France\'s parliament, to recruit in West Africa, and tens of thousands joined in a few months on promises of citizenship and better treatment. In August 1917 Britain announced that India would move toward self-government "gradually".',
+          'Read the "how" column. Some soldiers volunteered for pay; many were taken by chiefs and officials who had quotas to fill. Governments also used promises: in 1918 France sent Blaise Diagne, the first Black African elected to France\'s Chamber of Deputies, to recruit in West Africa, and tens of thousands joined in a few months on promises of citizenship and better treatment. In August 1917 Britain announced "the gradual development of self-governing institutions" in India.',
           'The last column stays open: whether the promises were kept is 7.5\'s story, and Unit 8\'s.'
         ],
         ask: 'Which way of getting people to serve surprises you most, and why would an empire need more than one?',
@@ -766,7 +766,7 @@ window.BEHISTORICAL_TEACHING = {
         beats: [
           { label: 'The war', text: 'Britain fights to take **German East Africa**, 1914 to 1918.' },
           { label: 'No roads', text: 'Supplies go on foot: **carriers** bear the loads.' },
-          { label: 'The cost', key: true, text: 'At least **95,000** carriers in British service die.' }
+          { label: 'The cost', key: true, text: '**Tens of thousands** of carriers in British service die.' }
         ]
       },
       notes: {
@@ -775,13 +775,13 @@ window.BEHISTORICAL_TEACHING = {
           'An AI reconstruction: carriers, 1917',
           'Few roads and railways; animals died of disease',
           'Hundreds of thousands of men, many taken by force',
-          'At least 95,000 dead in British service',
+          'Tens of thousands dead in British service',
           'The empire\'s labor, mobilized'
         ],
         land: [
           'The picture is an AI reconstruction, labeled on the slide: a line of African carriers with loads on their heads, walking through the East African bush in 1917. It is a scene, not evidence.',
           'In East Africa, Britain and its allies fought from 1914 to 1918 to take Germany\'s colony. There were few roads or railways, and tsetse flies killed horses and oxen, so supplies moved on human heads. Hundreds of thousands of African men were made to carry them, many taken by chiefs and officials under orders.',
-          'At least 95,000 of the carriers in British service died, most from disease, hunger and overwork; some historians put the number much higher. It is the Key Concept\'s "the colonies" at its hardest: mobilized not as soldiers but as labor, and mostly by force.'
+          'Tens of thousands of the carriers in British service died, most from disease, hunger and overwork. Counts made after the war said 40,000 to 50,000; the older figure of about 95,000 to 100,000 came from counting deserters and the missing as dead, and a 2025 study (Hay and Burke) puts the East African dead at about 88,000, most of them carriers. It is the Key Concept\'s "the colonies" at its hardest: mobilized not as soldiers but as labor, and mostly by force.'
         ],
         ask: 'Why did so many carriers die when most were never in a battle?',
         listenFor: 'Disease, too little food, heavy loads over long distances, and no choice about going.'
