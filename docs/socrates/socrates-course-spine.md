@@ -1020,15 +1020,15 @@ Strong answer checklist: Name the political crisis: who stopped accepting the go
 - Unit 7: Learning Objective B (Learning Objective): Explain the causes and consequences of World War I.
 - KC-6.2.IV.B.i (Governance): The causes of World War I included imperialist expansion and competition for resources. In addition, territorial and regional conflicts combined with a flawed alliance system and intense nationalism to escalate the tensions into global conflict.
 
-**Expected evidence terms.** imperialist expansion, competition for resources, Scramble for Africa, Berlin Conference, raw materials, markets, strategic territory, Moroccan crises, naval race, militarism, Balkans, powder keg, Balkan Wars, Franz Ferdinand, Gavrilo Princip, ultimatum, Triple Alliance, Triple Entente, blank check, mobilization, nationalism, self-determination.
+**Expected evidence terms.** imperialist expansion, competition for resources, raw materials, markets, colonies, Morocco, Agadir, naval race, Dreadnought, rival, Balkans, Balkan Wars, Bosnia, Franz Ferdinand, Gavrilo Princip, Blank Check, ultimatum, mobilization, Triple Alliance, Triple Entente, Belgium, nationalism.
 
-**AP skill focus.** Causation practice.
+**AP skill focus.** Developments and processes practice.
 
-**Checkpoint 1 prompt.** Explain how imperialist expansion and competition for resources increased tensions among European powers before 1914. Use at least two specific examples, such as the Scramble for Africa, the Berlin Conference, the Moroccan crises, or the Anglo-German naval race, and explain how each made a general war more likely.
-Strong answer checklist: Use at least two specific examples of imperial competition. Connect each example to rising tension between named great powers. Explain the mechanism: how did rivalry abroad make war in Europe more likely?
+**Checkpoint 1 prompt.** Explain how imperialist expansion and competition for resources raised tensions among the great powers before 1914. Use at least two specific examples, such as the claiming of Africa, the Moroccan crises of 1905 and 1911, or the naval race between Britain and Germany, and explain how each one made the powers see each other as rivals.
+Strong answer checklist: Use at least two specific examples of competition for empire. Name the great powers involved in each example. Explain how each example made the powers rivals, not just what happened.
 
-**Checkpoint 2 prompt.** Trace how the assassination of Archduke Franz Ferdinand escalated into a global war. Your response must explain the role of territorial and regional conflicts in the Balkans, the flawed alliance system (Triple Alliance and Triple Entente), AND intense nationalism, and how they combined, exactly as the CED describes.
-Strong answer checklist: Trace the escalation chain in order: assassination → ultimatum → alliance commitments → general war. Name both alliance blocs and at least one specific commitment that pulled a new power in. Explain how nationalism intensified each step, in the Balkans AND among the great powers.
+**Checkpoint 2 prompt.** Explain how the murder of Archduke Franz Ferdinand became a world war. Your answer must show how territorial and regional conflicts, the flawed alliance system and intense nationalism combined to escalate the crisis, as the CED describes, and must name at least one decision a leader made.
+Strong answer checklist: Trace the steps in order, from 28 June to 4 August 1914. Show where each of the three escalating causes pushed the crisis forward. Show that the alliances did not act by themselves: name a decision and who made it.
 
 ## 7.3 Conducting World War I
 
