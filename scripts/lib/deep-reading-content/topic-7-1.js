@@ -21,10 +21,10 @@
  *   1. 1905 is the rehearsal and it belongs in the chain. A student who starts
  *      the Russian story in 1917 cannot explain why the Provisional Government
  *      behaved as it did, because they have not met the Duma.
- *   2. The Provisional Government fell over one decision, staying in the war,
+ *   2. The Provisional Government fell over two deferred decisions, the war and the land,
  *      and that is the most transferable fact in the topic: a government with
  *      no legitimacy of its own cannot afford an unpopular policy.
- *   3. The Qing case is the one where reform itself is the proximate cause. The
+ *   3. The Qing case is the one where reform itself is a deep cause. The
  *      dynasty abolished the examinations in 1905 and dissolved the loyalty of
  *      the class those examinations had recruited.
  */
@@ -49,7 +49,7 @@ module.exports = {
       `<b>01 The squeeze:</b> why an industrial army breaks an agrarian treasury.`,
       `<b>02 The Ottomans:</b> debt administered by foreigners, and a revolution that hardened into its opposite.`,
       `<b>03 The Qing:</b> indemnities, and the reform that dissolved the dynasty&rsquo;s own support.`,
-      `<b>04 Russia:</b> 1905, February, the Provisional Government&rsquo;s one fatal decision, and October.`,
+      `<b>04 Russia:</b> 1905, February, the decisions the Provisional Government put off, and October.`,
       `<b>05 Mexico:</b> a stolen election, a decade of war, and the Constitution of 1917.`,
       `<b>Then the closing section</b>, which turns all of it into explanations of what changed and what kept going.`
     ]
@@ -92,13 +92,13 @@ module.exports = {
       useThis: {
         tool: `The fiscal-military squeeze. <em>The mechanism is that great-power status came to require manufactured weapons bought with industrial output or foreign currency, while an agrarian tax base yields little, slowly, through intermediaries, so the state must borrow, centralize or concede, and each of those three raises revenue by creating a constituency with a reason and a means to oppose it.</em>`,
         limit: `It explains the pressure, not the timing, and the timing is not one story. For Russia and the Ottomans the First World War is exactly the accelerant, turning a chronic condition into an acute one. The Qing fell in February <span class="num">1912</span>, before that war began, so its acute cause is the railway nationalization and the provincial revolt in section 03. Name the war for two of the three, and do not let it reach backward over China.`,
-        comparison: `Against the <em>gunpowder empires</em> in Topic 3.1: there too a military technology forced a fiscal reorganization, and the states that could pay expanded. This is the same mechanism four centuries later with the threshold raised, and the empires that cleared it in <span class="num">1500</span> are three of the ones that failed to clear it in <span class="num">1900</span>.`
+        comparison: `Against the <em>gunpowder empires</em> in Topic 3.1: there too a military technology forced a fiscal reorganization, and the states that could pay expanded. This is the same mechanism four centuries later with the threshold raised, and the Ottomans, who cleared it around <span class="num">1500</span>, and the Manchu Qing, who cleared it in the <span class="num">1600</span>s, are two of the empires that failed to clear it in <span class="num">1900</span>.`
       },
       terms: [
         ['Fiscal-military state', 'A state organized to raise the revenue its armed forces require, which is the thing all three empires in this chapter were failing to become.'],
         ['Indemnity', 'A payment imposed on a defeated state, which converts a lost war into a permanent budget item and forces further borrowing.'],
         ['Concession', 'A grant of economic rights, a railway, a mine, a customs stream, to a foreign power or company, usually given in exchange for a loan.'],
-        ['Capitulations', 'Treaty privileges exempting foreigners from local law and tariffs, which limited what an empire could tax and became a nationalist grievance.'],
+        ['Capitulations', 'Treaty privileges exempting foreigners from local courts and many taxes and capping the tariffs the empire could charge, which limited what an empire could tax and became a nationalist grievance.'],
         ['Sphere of influence', 'A region where one foreign power claims exclusive economic privileges without formally annexing it, the usual form of pressure on the Qing.']
       ]
     },
@@ -117,7 +117,7 @@ module.exports = {
           heading: 'The external factor: default, and what followed it',
           blocks: [
             { p: `The Ottoman state borrowed heavily in European markets from the <span class="num">1850</span>s, largely to pay for wars and the reorganization the wars demanded. In <span class="num">1875</span> it defaulted. What followed in <span class="num">1881</span> is the detail worth knowing: the <span class="kt">Ottoman Public Debt Administration</span>, a body run by representatives of the European bondholders, was given the right to collect specified Ottoman revenues directly, salt, tobacco, silk, stamps, fishing, and apply them to the debt.` },
-            { p: `State the mechanism plainly. A sovereign state's tax collectors now answered to foreign creditors for a substantial share of its income. At its height the Debt Administration employed a staff larger than the Ottoman finance ministry's own. The empire kept its flag, its sultan and its army, and lost control of the money, which is what makes it the standard example of <span class="kt">semi-colonial</span> status: not conquered, and not independent in the way that matters for policy.` },
+            { p: `State the mechanism plainly. A sovereign state's tax collectors now answered to foreign creditors for a substantial share of its income. At its height the Debt Administration employed a staff larger than the Ottoman finance ministry's own. The empire kept its flag, its sultan and its army, and lost control of a large share of its revenue, which is what makes it the standard example of <span class="kt">semi-colonial</span> status: not conquered, and not independent in the way that matters for policy.` },
             { p: `Layer the <span class="kt">capitulations</span> on top. These treaty privileges, some of them centuries old, exempted foreign merchants and their local protégés from Ottoman courts and capped the tariffs the empire could charge on imports. A state that cannot set its own tariff cannot protect an infant industry, which means it cannot easily build the manufacturing that would have widened the tax base in the first place. The squeeze tightens on itself.` }
           ]
         },
@@ -144,7 +144,7 @@ module.exports = {
         }
       ],
       useThis: {
-        tool: `Debt administration as indirect control. <em>The mechanism is that a defaulting state can only borrow again by giving creditors security, and the security lenders want is the revenue stream itself, so a foreign-run body is installed to collect specified taxes at source, which leaves the state formally sovereign while removing its ability to decide what its own money is spent on.</em>`,
+        tool: `Debt administration as indirect control. <em>The mechanism is that a defaulting state can only borrow again by giving creditors security, and the security lenders want is the revenue stream itself, so a foreign-run body is installed to collect specified taxes at source, which leaves the state formally sovereign while removing its ability to decide what those revenues are spent on.</em>`,
         limit: `It is not colonization and should not be written as it. The empire kept its army, its government and its foreign policy, and the Young Turk revolution was made by Ottomans against Ottomans, so use "semi-colonial" and say exactly which power was lost.`,
         comparison: `Against <em>Qing indemnities</em> in section 03: both empires ended up paying foreigners out of customs revenue, and the difference is the trigger. The Ottomans borrowed and defaulted; the Qing lost wars and were billed. Same destination, and one arrived through the credit market and the other through the battlefield.`
       },
@@ -153,7 +153,7 @@ module.exports = {
         ['Semi-colonial', 'Formally independent while losing tariff autonomy, jurisdiction over foreigners and designated revenue streams, the Ottoman and Qing position rather than colonization.'],
         ['Tanzimat', 'The nineteenth-century Ottoman reorganization of army, law, taxation and schooling, expensive and partial, which created new groups with new expectations.'],
         ['Young Turks', 'The movement, largely of modern-trained officers, that restored the constitution in 1908 and then narrowed toward authoritarian Turkish nationalism.'],
-        ['Treaty of Lausanne', 'The 1923 settlement, replacing the rejected Sèvres, that recognized the Republic of Turkey in place of the empire.']
+        ['Treaty of Lausanne', 'The 1923 settlement, replacing the rejected Sèvres, that recognized the independence and nearly all the borders of the new Turkish state (the frontier with Iraq was settled later); its government in Ankara proclaimed the Republic of Turkey three months later.']
       ]
     },
 
@@ -165,7 +165,7 @@ module.exports = {
       name: 'The Qing: The Reform That Dissolved Its Own Support',
       navLabel: 'The Qing',
       dates: 'c. 1895 to 1912 &nbsp;·&nbsp; Indemnity, reform, abdication',
-      thesis: `The Qing case has a twist the other two do not, and it is the most interesting thing in this chapter. The dynasty's most serious modernizing reform is also the proximate cause of its fall, because it abolished the institution that had been manufacturing its supporters for a thousand years.`,
+      thesis: `The Qing case has a twist the other two do not, and it is the most interesting thing in this chapter. The dynasty's most serious modernizing reform is also one of the deepest causes of its fall, because it abolished the institution that had been manufacturing its supporters for a thousand years.`,
       parts: [
         {
           heading: 'The external factor: defeat priced in silver',
@@ -212,7 +212,7 @@ module.exports = {
       name: 'Russia: The Chain, in Order',
       navLabel: 'Russia',
       dates: '1905 to 1917 &nbsp;·&nbsp; Rehearsal, February, October',
-      thesis: `The success criteria ask you to trace a chain, so this section is written as one. The single most useful fact in it is that the Provisional Government fell over one decision, and that the decision was one it felt it had no authority to avoid.`,
+      thesis: `The success criteria ask you to trace a chain, so this section is written as one. The single most useful fact in it is that the Provisional Government fell over two decisions it put off, the war and the land, decisions it felt it had no authority to make.`,
       parts: [
         {
           heading: '1905: the rehearsal',
@@ -227,15 +227,15 @@ module.exports = {
           blocks: [
             { p: `The war did what the war does in this chapter. Russia mobilized an enormous army and could not supply it; the railway network moved troops or food but struggled to do both; cities went short of bread and fuel through the winter of <span class="num">1916</span> to <span class="num">1917</span>; casualties were immense. Nicholas took personal command at the front in <span class="num">1915</span>, which attached every subsequent defeat to him by name.` },
             { p: `In February <span class="num">1917</span> bread queues and strikes in Petrograd turned into mass demonstrations, and the decisive moment is when the garrison ordered to suppress them refused and joined instead. An autocracy whose troops will not fire has nothing left, and Nicholas abdicated in March.` },
-            { p: `Two bodies then claimed authority in the same city, which is the arrangement to name: the <span class="kt">Provisional Government</span>, drawn from the Duma and composed largely of liberals, and the <span class="kt">Petrograd Soviet</span>, a council of workers' and soldiers' deputies. The Soviet's Order No. 1 instructed soldiers to obey the Provisional Government only where the Soviet agreed, which tells you where practical power sat. This is <span class="kt">dual power</span>.` }
+            { p: `Two bodies then claimed authority in the same city, which is the arrangement to name: the <span class="kt">Provisional Government</span>, drawn from the Duma and composed largely of liberals, and the <span class="kt">Petrograd Soviet</span>, a council of workers' and soldiers' deputies. The Soviet's Order No. 1, issued on 1 March, the day before the Provisional Government formed, told soldiers to obey the Duma's military commission (and so, from the next day, the new government) only where its orders did not conflict with the Soviet's, which tells you where practical power sat. This is <span class="kt">dual power</span>.` }
           ]
         },
         {
-          heading: 'The one fatal decision, and October',
+          heading: 'The decisions it put off, and October',
           blocks: [
             { p: `The Provisional Government continued the war. The reasoning was not stupid: it was provisional, unelected, bound by treaty commitments to allies whose loans Russia depended on, and it believed only a constituent assembly could make a decision of that size. But it meant asking an exhausted population to keep dying for a policy it had not chosen, from a government nobody had elected.` },
             { p: `It also postponed land redistribution to that same future assembly, while peasant soldiers were deserting to be present when the land was divided. Two enormous questions, peace and land, both deferred by a government with no mandate to defer them.` },
-            { p: `Lenin returned in April and offered the opposite: peace, land, bread, and all power to the soviets. The Bolsheviks were a minority for most of <span class="num">1917</span>, and what changed was the Kornilov affair in August, when a general's attempted march on Petrograd was stopped substantially by Bolshevik-organized workers, after which the party gained majorities in the Petrograd and Moscow soviets. In October they seized the government buildings in a rapid and relatively bloodless operation, in the name of the soviets.` },
+            { p: `Lenin returned in April and offered the opposite: peace, land, bread, and all power to the soviets. The Bolsheviks were a minority for most of <span class="num">1917</span>, and what changed was the Kornilov affair in August, when a general's attempted march on Petrograd was stopped by railway workers, by soldiers whom Soviet agitators talked out of marching and by armed workers, with Bolsheviks prominent among them, after which the party gained majorities in the Petrograd and Moscow soviets. In October they seized the government buildings in a rapid and relatively bloodless operation, in the name of the soviets.` },
             { p: `Then the part students often omit: the Bolsheviks allowed the Constituent Assembly elections, lost them to the Socialist Revolutionaries, and dispersed the assembly after one day in January <span class="num">1918</span>. They signed the Treaty of Brest-Litovsk with Germany in March, giving up enormous territory to end the war, and fought a civil war until <span class="num">1922</span>. Taking power in October was the beginning of the fight, not the end.` },
             { note: {
               kind: 'howknow',
@@ -288,7 +288,7 @@ module.exports = {
           heading: 'The constitution, and what it challenged',
           blocks: [
             { p: `The <span class="kt">Constitution of 1917</span>, written at Querétaro, is the clearest evidence that the revolution challenged the existing political and social order. Article 27 vested the original ownership of land and water in the nation, which meant land could be taken from great estates and given to villages, and that the oil under foreign wells belonged to Mexico. Article 123 set an eight-hour day and protected the right to organize and strike. Other articles made schooling secular and limited the Catholic Church.` },
-            { p: `Writing it down was not the same as doing it. Carranza handed out little land. Zapata was lured into an ambush and killed in <span class="num">1919</span>; Carranza himself was killed in <span class="num">1920</span>; Obregón took over. Most of the redistribution came in the <span class="num">1930</span>s under Lázaro Cárdenas, who also took the foreign oil companies into national ownership in <span class="num">1938</span>. Historians' estimates of the revolution's dead run from several hundred thousand to more than a million.` },
+            { p: `Writing it down was not the same as doing it. Carranza handed out little land. Zapata was lured into an ambush and killed in <span class="num">1919</span>; Carranza himself was killed in <span class="num">1920</span>; Obregón took over. The first large-scale redistribution came in the <span class="num">1930</span>s under Lázaro Cárdenas, who handed out about twice as much land as all the presidents before him combined, and who also took the foreign oil companies into national ownership in <span class="num">1938</span>. Historians' estimates of the revolution's dead run from several hundred thousand to more than a million.` },
             { note: {
               kind: 'howknow',
               label: 'How we know: read the constitution against the record of what followed',
@@ -299,7 +299,7 @@ module.exports = {
       ],
       useThis: {
         tool: `A political crisis as an opening. <em>The mechanism is that a dispute inside the ruling class, here over one stolen election, breaks the state's monopoly on force, and once armed men are in the field the groups who fought for other reasons, land above all, can press demands that the people who began the revolt never meant to grant.</em>`,
-        limit: `It does not mean the revolution delivered what it promised. Generals from the north held power, one party ran the presidency from <span class="num">1929</span> to <span class="num">2000</span>, and most villages waited until the <span class="num">1930</span>s for land.`,
+        limit: `It does not mean the revolution delivered what it promised. Generals from the north held power, one party ran the presidency from <span class="num">1929</span> to <span class="num">2000</span>, and many villages waited until the <span class="num">1930</span>s or later for land.`,
         comparison: `Against <em>Russia</em> in section 04: both revolutions began as a fight over who governed and moved on to who owned the land. The difference worth writing is the outcome: Russia's ended in a communist state that took all land into state hands, while Mexico's ended in a constitution that kept private property and limited it in the nation's name.`
       },
       terms: [
@@ -334,13 +334,13 @@ module.exports = {
       },
       {
         category: 'Sequence',
-        title: 'The Provisional Government fell over one decision it felt unable to avoid',
+        title: 'The Provisional Government fell over two decisions it put off, the war and the land',
         body: `Bloody Sunday in 1905 destroyed the tsar as the people's protector; the October Manifesto conceded a Duma that was then restricted and dissolved. War brought supply failure, bread shortage and immense casualties, and Nicholas taking command in 1915 attached every defeat to his name. In February 1917 the Petrograd garrison refused to fire and he abdicated, leaving dual power: a Provisional Government with formal authority and a Petrograd Soviet whose Order No. 1 decided whether soldiers obeyed. The government continued the war and deferred land reform to a future assembly, because unelected and treaty-bound it felt it could do neither. Peace, land and bread names exactly those three gaps, and after Kornilov the Bolsheviks held the soviet majorities to act on them.`
       },
       {
         category: 'Continuity and change',
         title: 'Four old orders fell; strong rulers and foreign pressure did not',
-        body: `What changed is large: by 1923 a dynasty no longer ruled China, Russia or Anatolia, and Díaz's order in Mexico was gone. The new states claimed to rule for the nation, the people or the workers, and Mexico's Constitution of 1917 put land, oil and labor in the state's hands to redistribute. What kept going is just as important. China passed to Yuan Shikai and then to warlords, with foreign privileges intact; Soviet Russia kept rulers no one could vote out, a secret police and no free elections, now under one party; Ottoman officers built the Turkish republic; Mexican generals held power and one party kept the presidency from 1929 to 2000. Outside pressure kept going too: Britain and France ruled more land after the war than before it. A strong answer names a change and a continuity in the same state.`
+        body: `What changed is large: by 1923 a dynasty no longer ruled China, Russia or Anatolia, and Díaz's order in Mexico was gone. The new states claimed to rule for the nation, the people or the workers, and Mexico's Constitution of 1917 claimed the land for the nation so it could be redistributed, and the oil underground for the nation itself, and wrote workers' rights into law. What kept going is just as important. China passed to Yuan Shikai and then to warlords, with foreign privileges intact; Soviet Russia kept rulers no one could vote out, a secret police and no free elections, now under one party; Ottoman officers built the Turkish republic; Mexican generals held power and one party kept the presidency from 1929 to 2000. Outside pressure kept going too: Britain and France ruled more land after the war than before it. A strong answer names a change and a continuity in the same state.`
       }
     ]
   }

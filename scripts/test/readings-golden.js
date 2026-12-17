@@ -397,6 +397,17 @@ const APPROVED_UNIT6_REWRITE_BLOB = '87f2403879a24fbd27b1fcfea2d33228ce35e98f';
 const unit6SourcePath = path.join(ROOT, 'scripts', 'lib', 'reading-content', 'unit-6.js');
 const approvedUnit6Rewrite = !fromDisk && fs.existsSync(unit6SourcePath)
   && gitBlobSha(fs.readFileSync(unit6SourcePath, 'utf8')) === APPROVED_UNIT6_REWRITE_BLOB;
+// The Unit 7 pin. scripts/lib/reading-content/unit-7.js holds Topics 7.1 to 7.9.
+// 2026-12-17: Topic 7.1's story-first rewrite, "Pressure Inside, Pressure Outside", written from
+// the CED (scripts/lib/ced-source/unit-7.js, p. 130) and docs/TOPIC-7-1-STORY-DRAFT.md, then
+// corrected through three independent review passes and one targeted fourth history pass
+// (docs/TOPIC-7-1-CLAIM-LEDGER.md, "Review findings"); approved under Jeff's standing rule of
+// 2026-10-12, the loop stopping at its safety valve. Against main (3ae99924) only the 7.1 entry
+// changed.
+const APPROVED_UNIT7_REWRITE_BLOB = 'd8403aeeb2c9e861475390ce739ebd8ffc097044';
+const unit7SourcePath = path.join(ROOT, 'scripts', 'lib', 'reading-content', 'unit-7.js');
+const approvedUnit7Rewrite = !fromDisk && fs.existsSync(unit7SourcePath)
+  && gitBlobSha(fs.readFileSync(unit7SourcePath, 'utf8')) === APPROVED_UNIT7_REWRITE_BLOB;
 const R = '\x1b[31m', G = '\x1b[32m', Y = '\x1b[33m', W = '\x1b[1m', D = '\x1b[2m', X = '\x1b[0m';
 
 let baseline = null;
@@ -617,6 +628,10 @@ for (const topic of allTopics()) {
   }
   if (approvedUnit6Rewrite && topic.topicKey === '6.1') {
     if (all.length) accepted.add('Topic 6.1 (2026-12-08, after three review passes) First & 10 story-first rewrite approved under the standing rule; guarded by the exact authored Unit 6 source Git blob hash.');
+    continue;
+  }
+  if (approvedUnit7Rewrite && topic.topicKey === '7.1') {
+    if (all.length) accepted.add('Topic 7.1 (2026-12-17, after three review passes and a targeted fourth) First & 10 story-first rewrite approved under the standing rule; guarded by the exact authored Unit 7 source Git blob hash.');
     continue;
   }
   const diffs = [];

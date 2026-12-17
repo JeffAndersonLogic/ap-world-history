@@ -109,3 +109,94 @@ calendar.
 | 11 | Slide 16 calls Díaz "a ruler for life" | Fixed: "a strongman in power for decades", "rule by a family or by one man". |
 | 12 | Checkpoint 2 asks for "the political crisis" without saying what Russia's was | Fixed: the checklist names it for both countries (February 1917; the stolen election of 1910). |
 | 13 | Slide 14 teaches collectivization (7.4's) as a result row | Fixed: the row stops at the peasant seizures and says the state later took the land back (Topic 7.4). The teacher notes keep 1929 as a labeled bridge. |
+
+### Pass 1 (resumed 2026-12-17): history reviewer (15 findings; the pass 1 page-truth fixes named to it so they were not re-reported)
+
+Checked and confirmed by the reviewer: the April Theses lines and the Decree on Land quoted word for word against marxists.org, and the topic's dates for the indemnity, Wuchang, the abdication, the Ottoman debt, the Young Turks, Sèvres and Lausanne, the sultanate and republic, Madero, Brest-Litovsk and the Constitution's articles.
+
+| # | Finding | Disposition |
+|---|---|---|
+| 1 | Zapata alt text describes a different photograph (sombrero, sash, rifle, sword) | Fixed: alt text describes the studio portrait (suit jacket, waistcoat, tie). Confirmed against the slide screenshot. |
+| 2 | Kemal alt text describes a suit and swept-back hair | Fixed: uniform, fur hat, sash and medals, about 1918 (Commons: Australian War Memorial P04621.002). Confirmed against the slide screenshot. |
+| 3 | Boxer print captions name Boxer fighters and say "published at the time"; Commons describes a battle between Qing forces and the Eight-Nation Alliance (filed under the Battle of Tientsin), sourced from a modern museum book | Fixed on the Evidence Lab caption and prompt, slide 3 subtitle, alt text, credit and notes, and the lesson captions: a battle between Chinese forces and the foreign armies, probably Tianjin; artist and date of printing not recorded. |
+| 4 | Constitution plate drops "comprised" without an ellipsis | Rejected: the plate cites the *Mexican Review* printing (Vol. I, No. 6, Washington, March 1917, "Translated for The Mexican Review by H. N. Branch"), whose Article 27 reads "The ownership of lands and waters within the limits of the national territory is vested originally in the Nation" with no "comprised". The reviewer compared a different 1917 printing (American Academy of Political and Social Science). Checked against the archive.org text of the cited issue. |
+| 5 | The plate's caption names a publication the reviewer could not find | Rejected: the same archive.org scan is that issue, and its title page reads "Mexican Review ... Washington, D. C., March, 1917, No. 6". |
+| 6 | Deep reading calls the exam abolition the "proximate cause" of the Qing fall, then warns against saying it caused the fall | Fixed: "one of the deepest causes"; the file header changed to match. |
+| 7 | Deep reading says the Provisional Government fell over "one decision", then names two or three | Fixed in the thesis, heading, contents line and closing card: two decisions it put off, the war and the land. |
+| 8 | Deep reading says the empires that cleared the threshold in 1500 are three that failed in 1900 (the Qing did not exist in 1500; Russia is not a 3.1 land empire) | Fixed: the Ottomans around 1500 and the Manchu Qing in the 1600s, two of the empires that failed in 1900. |
+| 9 | First & 10 takeaway says "the Ottomans lost their debts" | Fixed: "lost control of their taxes to foreign lenders". |
+| 10 | BeInTheRoom reflection asks for causation and comparison | Already fixed in pass 1 (page-truth finding 8). |
+| 11 | "4 July 1917" is an old-calendar date given without saying so, unlike every other Russian date in the course | Fixed: captions say "4 July 1917 (17 July by our calendar)"; the slide caption and credit mark the old calendar. |
+| 12 | Zapata date rests only on the Commons page, and "chosen by its subject" is unsupported | Fixed: "dated 1914 on its archive page"; "a posed portrait, not a candid record". |
+| 13 | Slide 10 says Díaz was "aged eighty" at Madero's arrest (June 1910; Díaz turned 80 in September) | Fixed: "nearly eighty". The First & 10's "In 1910 Díaz was eighty" kept: true for that year. |
+| 14 | "Almost a million fewer Mexicans" in 1921 than 1910: the censuses give 15,160,369 and 14,334,780, about 826,000 | Fixed on the First & 10, slide notes and keys: "more than 800,000 fewer". |
+| 15 | "450 million taels (ounces)" treats a tael as an ounce (the customs tael was about 37.8 g) | Fixed: "a tael was a little more than an ounce". |
+
+### Pass 2 (2026-12-17): page truth, readability, CED and ownership reviewer (7 findings)
+
+The reviewer found CED alignment and story-map ownership clean.
+
+| # | Finding | Disposition |
+|---|---|---|
+| 1 | The Evidence Lab text plates draw at most 6 wrapped lines, so the Decree on Land lost "of Peasants' Deputies pending the convocation of the Constituent Assembly" and the Constitution lost "work." with no ellipsis | Fixed for 7.1: the quotes are cut with marked ellipses so each plate fits its 6 lines (checked with the plate's own wrap). The silent cut in the shared `behistorical-evidence-text-card.js` is logged as an adjacent finding for every topic. |
+| 2 | Mexico is said to break "the same way" (inside plus outside pressure), which the reading never shows for Díaz; the CED says the revolution arose from political crisis | Fixed: the inside-plus-outside claim is limited to the three empires (KC-6.2.I.A) on the First & 10, lecture card 1 and slide 7; Mexico broke mostly from inside, with foreign money part of the anger (slide 10 and the First & 10); the reading table's Mexico column is "the foreign role". |
+| 3 | Slide 14 shows its stamps and verdict while the notes ask students to stamp each promise | Fixed: the question is now "Which stamp would you change, and what fact would you use to change it?" |
+| 4 | The First & 10 contextualization callout answers Question 2 | Fixed: the callout teaches the move ("ask what was happening around Russia in 1917 that the tsar of 1905 did not face") without answering it. Slide 12 keeps the answer: it is teaching after the reading. |
+| 5 | Lecture card 4: "the First World War is why he fell", a sole cause the deck's myth list corrects | Fixed: "explains why he fell in 1917 and not in 1905, on top of the old troubles". |
+| 6 | BeInTheRoom Bolshevik role (March 1917) holds the April Theses line | Rejected in pass 1 as defensible (the Russian Bureau's early-March line), and still so; the role is softened all the same, since two reviewers stumbled on it: "You distrust the liberal ministers and want the soviet to press them hard for peace and land." |
+| 7 | Text plates give a screen reader only their title | Fixed: each plate has an authored `alt` with the quoted lines. |
+
+### Pass 2 (2026-12-17): history reviewer (4 findings)
+
+The reviewer confirmed all three quoted documents against the printings they name (it found the *Mexican Review* printing on archive.org), the captions against their Commons pages, and every date and figure, with no contradictions across surfaces.
+
+| # | Finding | Disposition |
+|---|---|---|
+| 1 | "Most land reform came in the 1930s": Mexico distributed more than 100 million hectares between 1917 and 1992, and later presidents gave out as much as Cárdenas | Fixed on the lecture card, First & 10, slide 11 and its notes, deep reading and model answers: the *first big* handouts came only in the 1930s; Cárdenas gave out about twice as much as all the presidents before him combined. |
+| 2 | BeInTheRoom's Order No. 1 link returns 404 | Fixed: `marxists.org/history/ussr/government/1917/03/01.htm`, checked 200 with the title "Petrograd Soviet: Order No. 1". The Library of Congress link refuses automated requests and needs a manual check. |
+| 3 | "Dated 1914 on its archive page": the Zapata file's Commons page names no archive, photographer or institution | Fixed: "said to date from 1914; its Wikimedia Commons page names no archive or photographer"; "during the Mexican Revolution" removed from the Evidence Lab caption. |
+| 4 | Deep reading credits stopping Kornilov "substantially" to Bolshevik-organized workers | Fixed: railway workers, soldiers talked out of marching by Soviet agitators, and armed workers, with Bolsheviks prominent among them (Rabinowitch, *The Bolsheviks Come to Power*). |
+
+### Pass 3 (2026-12-17): page truth, readability, CED and ownership reviewer (6 findings, plus 2 borderline items taken)
+
+| # | Finding | Disposition |
+|---|---|---|
+| 1 | Checkpoint 2 subtitle says it checks Targets 2 and 3, but the student writes about one country | Fixed: "Learning Target 2 and Success Criterion 2 if you choose Russia, or Learning Target 3 and Success Criterion 3 if you choose Mexico." |
+| 2 | Slide 18 module note: "Pictures and documents from four falls", but the Evidence Lab has no Ottoman item | Fixed: "Pictures and documents from China, Russia and Mexico." |
+| 3 | "Soviet", "revolutionary defencism" and Lvov reach students unexplained | Fixed: the Primary Source intro glosses all three; the First & 10 Russia section now says what the soviet was. |
+| 4 | April Theses date given only by the old calendar | Fixed: "7 April 1917 (20 April by our calendar)". |
+| 5 | BeReady takeaway and slide 17 put Mexico under "pressure from outside" as if it were an empire | Fixed: the takeaway scopes the inside-outside claim to the three empires and names Mexico's political crisis; slide 17 reads "Foreign money in railways, mines, oil fed the anger". |
+| 6 | Zapata prompt and slide 10 notes say Zapata chose his pose, which the record cannot show | Fixed: the prompt asks what the portrait presents and what we cannot know about who chose it; the notes say "said to date from 1914". |
+| 7 (borderline) | Slide 13 notes: "a crowd scatters as troops open fire" names who fired more surely than the picture can | Fixed: "a crowd scatters under fire". |
+| 8 (borderline) | "Fill in one row for each section" though section 1 has no row | Fixed: "one row for each of sections 2 to 5". |
+
+### Pass 3 (2026-12-17): history reviewer (9 findings, no misquotation)
+
+The reviewer confirmed the April Theses and the Decree on Land against marxists.org and the Constitution against the Branch translation in *The Mexican Review* (archive.org), and every caption against its Commons page.
+
+| # | Finding | Disposition |
+|---|---|---|
+| 1 | The map is titled and prompted as 1900, but it shows early 1898 (the United States holds nothing overseas) | Fixed: Module 01 titled "Map: Empires and Colonies, Early 1898"; its intro says so; the Evidence Lab caption reads "in early 1898, just before the Spanish-American War"; the map key adds that by 1900 the United States had taken the Philippines, Guam, Puerto Rico and Hawaii. |
+| 2 | Deep reading: Lausanne "recognized the Republic of Turkey", which was proclaimed three months later | Fixed: it recognized the new Turkish state; Ankara proclaimed the Republic three months later. |
+| 3 | "Lost control of their taxes" overstates the Debt Administration, which collected designated revenues | Fixed in the BeReady takeaway ("some of their taxes") and the deep reading ("a large share of its revenue"; "those revenues"). |
+| 4 | Deep reading: Order No. 1 framed as about the Provisional Government, which did not yet exist on 1 March | Fixed: it told soldiers to obey the Duma's military commission (and so, from the next day, the new government) only where that did not conflict with the Soviet. |
+| 5 | Lecture card 6 and slide 6 notes: the four old orders ruled "for a family", but Mexico was a republic | Fixed: "for a ruling family or one strongman" on both. |
+| 6 | Deep reading: the Capitulations exempted foreigners from tariffs | Fixed: exempted them from local courts and many taxes and capped the tariffs the empire could charge. |
+| 7 | Slide 2 notes accept Portugal as an industrial power | Fixed: Portugal dropped from the accept list. |
+| 8 | Slide 10 notes state the Zapata date as fact | Already fixed under page-truth finding 6. |
+| 9 | Deep reading: the Constitution put labor "in the state's hands to redistribute" | Fixed: "claimed land and oil for the nation to redistribute and wrote workers' rights into law". |
+
+Three full passes found defects, so under the stop rule one targeted fourth history pass follows, on the surfaces where pass 3 found them: the map, the deep reading's Ottoman and Russian sections, the BeReady takeaway, lecture card 6, and slides 2, 6, 10 and 17.
+
+### Pass 4 (2026-12-17): targeted history reviewer (4 findings), the loop's last pass
+
+Scoped, under the stop rule, to the surfaces where pass 3 found defects. The reviewer confirmed the pass 3 fixes on the Capitulations, the Debt Administration, Order No. 1, the soviet sentence, the April Theses glosses and date, the Zapata prompt and slides 2, 6, 10, 13 and 17.
+
+| # | Finding | Disposition |
+|---|---|---|
+| 1 | The new map line says the map shows Hawaii as independent, but it colors Hawaii as American (sampled pixels match the US swatch); the Philippines, Guam and Puerto Rico are Spanish. Commons gives no month, so "early 1898" is not supported, and the US held Midway from 1867 | Fixed: Module 01 titled "Map: Empires and Colonies, 1898"; the intro says it shows 1898 just before the war with Spain; the key says the US took the Philippines, Guam and Puerto Rico by 1900, which the map shows as Spanish, and that the map already colors Hawaii (annexed 1898) as American; the Evidence Lab caption says the same. |
+| 2 | "The Arab lands" went to Britain and France overstates it: the Hejaz and Yemen were independent; the mandates were Syria, Lebanon, Iraq, Palestine and Transjordan | Fixed to "most of the Arab lands" on every surface: the map key, lecture card 6, the First & 10 Ottoman section and BeReady takeaway, slides 15 and 17 and the slide 4 table. |
+| 3 | Deep reading: Lausanne recognized Turkey's "borders", but it left the frontier with Iraq (Mosul) open until 1926 | Fixed: "nearly all the borders ... (the frontier with Iraq was settled later)". |
+| 4 | Deep reading closing card: oil "to redistribute"; Article 27 made subsoil oil the nation's inalienable property, with private parties holding concessions | Fixed: "claimed the land for the nation so it could be redistributed, and the oil underground for the nation itself". |
+
+**The loop stops here** (three full passes with defects, then one targeted fourth pass, per the build-topic stop rule). Findings fell from 28 (pass 1) to 11, then 15 across both pass 3 reviewers, then 4. Every finding is fixed or rejected above; none is left open.

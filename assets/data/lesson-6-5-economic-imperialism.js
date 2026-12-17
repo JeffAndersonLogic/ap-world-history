@@ -181,7 +181,7 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "**The problem:** Buenos Aires sat on a wide, shallow river. Big ships anchored about twelve miles out, and goods came ashore in small boats or carts driven into the water.",
           "**The tool, investment:** in 1882 Argentina's Congress approved **Eduardo Madero**'s plan, drawn by the British engineer Sir John Hawkshaw, with money raised in London through **Barings** bank. The docks were built from 1887 to 1897. British companies built and owned many of Argentina's railways, most of them by the early 1900s, and the main lines ran to the port.",
-          "**Who gained:** Argentina was never a colony; its leaders invited the money and its landowners grew rich. But the loans were owed in London, and when the boom collapsed in 1890, Barings nearly went bankrupt and Argentina's economy shrank by about a tenth. Historians still argue whether this was empire."
+          "**Who gained:** Argentina, independent since 1816, was no one's colony; its leaders invited the money and its landowners grew rich. But the loans were owed in London, and when the boom collapsed in 1890, Barings nearly went bankrupt and Argentina's economy shrank by about a tenth. Historians still argue whether this was empire."
         ],
         image: {
           title: "Dock 1 of the Madero port, Buenos Aires, about 1900",

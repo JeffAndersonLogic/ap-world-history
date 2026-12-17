@@ -49,10 +49,10 @@
   lesson.map = {
     ...lesson.map,
     key: [
-      { label: 'Who sat on top in 1900', detail: 'Britain, France, Germany, the other industrial powers of Western Europe and the United States held colonies on every inhabited continent. This is KC-6.2.I: in 1900 the West dominated the global political order.' },
+      { label: 'Who sat on top in 1900', detail: 'Britain, France, Germany, the other industrial powers of Western Europe and the United States held colonies on every inhabited continent. This is KC-6.2.I: in 1900 the West dominated the global political order. By 1900 the United States had also taken the Philippines, Guam and Puerto Rico from Spain, which this map still shows as Spanish. It annexed Hawaii in 1898, and the map already colors Hawaii as American.' },
       { label: 'Four old orders beside them', detail: 'Find Qing China, the Russian Empire, the Ottoman Empire and Mexico. Three were huge land-based empires ruled by dynasties; Mexico was a republic ruled for decades by one man, Porfirio Díaz. All four fell between 1911 and 1923.' },
       { label: 'Where the pressure from outside came from', detail: 'Look at who surrounds each one: foreign powers along China\'s coast, Japan to Russia\'s east, European powers around the Ottoman lands, the United States to Mexico\'s north. Then ask what pressure each faced from inside.' },
-      { label: 'What one year cannot show', detail: 'This is a modern map drawn from the borders of 1898. It shows where power sat at the start, not what came next: by 1923 China and Turkey were republics, Russia was a Soviet state, and Britain and France ruled the Ottomans\' Arab lands.' }
+      { label: 'What one year cannot show', detail: 'This is a modern map drawn from the borders of 1898. It shows where power sat at the start, not what came next: by 1923 China and Turkey were republics, Russia was a Soviet state, and Britain and France ruled most of the Ottomans\' former Arab lands as mandates.' }
     ]
   };
 
@@ -106,7 +106,7 @@
     },
     {
       title: 'Checkpoint 2: What Changed, What Kept Going',
-      subtitle: 'Checks Learning Targets 2 and 3 and Success Criteria 2 and 3.',
+      subtitle: 'Checks Learning Target 2 and Success Criterion 2 if you choose Russia, or Learning Target 3 and Success Criterion 3 if you choose Mexico.',
       cardDesc: 'A political crisis becomes a revolution in Russia or Mexico: what changed, and what kept going.',
       skill: 'Continuity and Change',
       learningTargets: [lesson.learningTargets[1].target, lesson.learningTargets[2].target],
@@ -133,37 +133,38 @@
       title: 'Empires and colonies of the world, 1898',
       url: '../assets/images/commons/world-1898-empires-colonies-territory-8ea39f.png',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:World_1898_empires_colonies_territory.png',
-      caption: 'Reference map of imperial holdings at the turn of the twentieth century. A modern reconstruction from historical borders, not a map drawn in 1898.',
-      prompt: 'NOTICE which powers hold territory on more than one continent. INFER what that distribution implies about where power sat in 1900. What claim can this map anchor, and what can a snapshot of one year not show about direction of change?'
+      caption: 'Reference map of imperial holdings in 1898, meant to show the world just before the Spanish-American War (it already colors Hawaii, annexed that July, as American). A modern reconstruction from historical borders, not a map drawn in 1898.',
+      prompt: 'NOTICE which powers hold land on more than one continent. INFER what that tells you about who held power as the century turned. What claim can this map support, and what can a map of one year not show you about what changed next?'
     },
     {
       title: 'The Boxer Rebellion',
       url: '../assets/images/commons/boxer-rebellion-3e23f3.jpg',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:Boxer_Rebellion.jpg',
-      caption: 'A colored print of the fighting in China in 1900, published at the time; its artist is not recorded. It shows foreign soldiers firing on Boxer fighters.',
-      prompt: 'NOTICE who the artist puts in the front and in neat ranks, and who is shown falling back. INFER whose side the print was made for. What does the defeat of the Boxers, and the indemnity China paid afterward, suggest about Qing authority?'
+      caption: 'A colored print of a battle between Chinese forces and the foreign armies in 1900, probably the fighting at Tianjin. Its artist and the date it was printed are not recorded.',
+      prompt: 'NOTICE how the artist shows each side. INFER whose side the print was made for. What does China\'s defeat in 1900, and the indemnity it paid afterward, suggest about Qing authority?'
     },
     {
       title: 'Demonstrators on Nevsky Prospekt, Petrograd, 1917',
       url: '../assets/images/commons/19170704-riot-on-nevsky-prosp-petrograd-12addc.jpg',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:19170704_Riot_on_Nevsky_prosp_Petrograd.jpg',
-      caption: 'Photograph by Viktor Bulla on Nevsky Prospekt in Petrograd, 4 July 1917, as a crowd scatters under fire, between the February and October revolutions.',
+      caption: 'Photograph by Viktor Bulla on Nevsky Prospekt in Petrograd, 4 July 1917 (17 July by our calendar), as a crowd scatters under fire, between the February and October revolutions.',
       prompt: 'NOTICE what the crowd is doing and what the street looks like. INFER what this suggests about who controlled public order in mid-1917. What does a single street photograph not tell you about why the Provisional Government fell?'
     },
     {
       title: 'Emiliano Zapata, 1914',
       url: '../assets/images/commons/emiliano-zapata-1914-1e927e.jpg',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:Emiliano_Zapata,_1914.jpg',
-      caption: 'Studio photograph of Emiliano Zapata during the Mexican Revolution. A posed self-presentation, chosen by its subject, rather than a candid record.',
-      prompt: 'NOTICE how Zapata has chosen to dress and pose for this studio portrait. INFER what audience that presentation is aimed at. Why does a posed portrait tell us more about how a leader wanted to be seen than about the land reform he fought for?'
+      caption: 'A posed studio portrait of Emiliano Zapata, said to date from 1914; its Wikimedia Commons page names no archive or photographer. A posed portrait, not a candid record.',
+      prompt: 'NOTICE how Zapata is dressed and posed in this studio portrait. INFER what image of him the photograph presents, and say what you cannot know about who chose it. Why does a posed portrait tell us more about how a leader was meant to be seen than about the land reform he fought for?'
     },
     {
       title: 'The Decree on Land, Russia, 1917',
       label: 'Decree · Second All-Russia Congress of Soviets, 26 October (8 November) 1917',
       sourceText: [
         '(1) Landed proprietorship is abolished forthwith without any compensation.',
-        '(2) The landed estates, as also all crown, monastery, and church lands, with all their livestock, implements, buildings and everything pertaining thereto, shall be placed at the disposal of the volost land committees and the uyezd Soviets of Peasants\' Deputies pending the convocation of the Constituent Assembly.'
+        '(2) The landed estates ... shall be placed at the disposal of the volost land committees and the uyezd Soviets of Peasants\' Deputies pending the convocation of the Constituent Assembly.'
       ],
+      alt: 'A printed plate of the Decree on Land, 1917: (1) Landed proprietorship is abolished forthwith without any compensation. (2) The landed estates ... shall be placed at the disposal of the volost land committees and the uyezd Soviets of Peasants\' Deputies pending the convocation of the Constituent Assembly.',
       caption: 'The first two points of the land decree Lenin read to the Congress of Soviets the day after the Bolsheviks took power, in the English translation published on marxists.org. A volost was a rural district; an uyezd was a county.',
       prompt: 'NOTICE who loses land in point (1) and who decides what happens to it in point (2). INFER what the decree promised peasants. Use or reject this card for a claim about what the revolution changed: what would you need to know about the years after 1917 before calling the promise kept?'
     },
@@ -171,10 +172,11 @@
       title: 'The Mexican Constitution of 1917',
       label: 'Constitution · signed 31 January, promulgated 5 February 1917',
       sourceText: [
-        'Article 27: The ownership of lands and waters within the limits of the national territory is vested originally in the Nation ...',
+        'Article 27: The ownership of lands and waters ... is vested originally in the Nation ...',
         '... necessary measures shall be taken to divide large landed estates ...',
         'Article 123: Eight hours shall be the maximum limit of a day\'s work.'
       ],
+      alt: 'A printed plate of the Mexican Constitution of 1917: Article 27: The ownership of lands and waters ... is vested originally in the Nation ... necessary measures shall be taken to divide large landed estates ... Article 123: Eight hours shall be the maximum limit of a day\'s work.',
       caption: 'Lines from Articles 27 and 123, in the English translation by H. N. Branch published in The Mexican Review, Washington, D.C., March 1917. An ellipsis marks words left out.',
       prompt: 'NOTICE who comes first in Article 27, the Nation or private owners, and what Article 123 gives workers. INFER which parts of the existing political and social order these lines challenged. What can a constitution not tell you about whether its promises were carried out?'
     }

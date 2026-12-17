@@ -121,7 +121,7 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "In 1900 **the West dominated the global political order**: Britain, France, Germany, the other industrial powers of Western Europe and the United States ruled colonies on every inhabited continent.",
           "Beside them stood four old orders: the **Qing** in China, the **Romanov** tsars in Russia, the **Ottoman** sultans, and **Porfirio Díaz** in Mexico. Between 1911 and 1923 all four fell.",
-          "Each broke when **internal factors** (pressure from inside) met **external factors** (pressure from outside). Neither kind alone brought any of them down."
+          "The three empires each broke when **internal factors** (pressure from inside) met **external factors** (pressure from outside); neither kind alone brought one down. In Mexico, a **political crisis** became a revolution."
         ],
         image: {
           title: "Empires and colonies of the world, 1898",
@@ -139,7 +139,7 @@ window.BEHISTORICAL_LESSON = {
         ],
         image: {
           title: "The Boxer War, 1900",
-          caption: "A colored print of the fighting in China in 1900; its artist is not recorded.",
+          caption: "A colored print of a battle in China in 1900 between Chinese forces and the foreign armies; its artist is not recorded.",
           url: "../assets/images/commons/boxer-rebellion-3e23f3.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:Boxer_Rebellion.jpg"
         }
@@ -149,11 +149,11 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "Díaz, in power since 1876, brought railways and **foreign investment**; by 1910 most rural families owned no land of their own.",
           "The **political crisis**: in 1910 Díaz had his challenger, Francisco Madero, arrested and declared himself the winner. Díaz resigned in May 1911, and **Zapata** and **Villa** fought on for most of a decade.",
-          "The **Constitution of 1917** challenged the existing order: the nation's first claim to land and oil, land for villages, an eight-hour day. Kept going: generals in power; most land reform came in the 1930s."
+          "The **Constitution of 1917** challenged the existing order: the nation's first claim to land and oil, land for villages, an eight-hour day. Kept going: generals in power; the first big land handouts came only in the 1930s."
         ],
         image: {
           title: "Emiliano Zapata, 1914",
-          caption: "A posed studio portrait of Emiliano Zapata, leader of the villagers of Morelos, in 1914.",
+          caption: "A posed studio portrait of Emiliano Zapata, leader of the villagers of Morelos, dated 1914 on its Wikimedia Commons page, which names no archive or photographer.",
           url: "../assets/images/commons/emiliano-zapata-1914-1e927e.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:Emiliano_Zapata,_1914.jpg"
         }
@@ -162,12 +162,12 @@ window.BEHISTORICAL_LESSON = {
         title: "Russia: War Breaks the Tsar",
         bullets: [
           "In 1905 defeat by Japan and **Bloody Sunday** shook Nicholas II; he allowed a Duma but kept the final say, and he survived.",
-          "**Contextualize it:** the First World War is why he fell in 1917. Millions of soldiers were killed, wounded or captured, and the cities went short of bread. In **February 1917** the crowds and then the soldiers turned on him.",
+          "**Contextualize it:** the First World War explains why he fell in 1917 and not in 1905, on top of the old troubles. Millions of soldiers were killed, wounded or captured, and the cities went short of bread. In **February 1917** the crowds and then the soldiers turned on him.",
           "The **Provisional Government** stayed in the war; in **October 1917** Lenin's **Bolsheviks** seized power, the communist revolution. New: one party held all power. Kept going: rulers no one could vote out, a secret police, no free elections."
         ],
         image: {
           title: "Nevsky Prospekt, Petrograd, 4 July 1917",
-          caption: "Viktor Bulla's photograph of a crowd scattering under fire, between the February and October revolutions.",
+          caption: "Viktor Bulla's photograph of a crowd scattering under fire on 4 July 1917 (17 July by our calendar), between the February and October revolutions.",
           url: "../assets/images/commons/19170704-riot-on-nevsky-prosp-petrograd-12addc.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:19170704_Riot_on_Nevsky_prosp_Petrograd.jpg"
         }
@@ -177,7 +177,7 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "Outside: a default in 1875 and a council for foreign lenders from 1881; Libya lost in 1911 and 1912 and nearly all European land in 1912 and 1913. Inside: nationalist movements and the **Young Turks** of 1908.",
           "On Germany's side in the First World War, the empire was defeated in 1918. **Mustafa Kemal** led a national army from Ankara; the sultanate ended in 1922 and the **Republic of Turkey** was declared on 29 October 1923.",
-          "Kept going: Ottoman officers led the new state, and the Arab lands went to Britain and France as **mandates** (Topic 7.5)."
+          "Kept going: Ottoman officers led the new state, and most of the Arab lands went to Britain and France as **mandates** (Topic 7.5)."
         ],
         image: {
           title: "Mustafa Kemal",
@@ -189,7 +189,7 @@ window.BEHISTORICAL_LESSON = {
       {
         title: "What Changed, What Kept Going",
         bullets: [
-          "This topic's reasoning move is **continuity and change**. Changed: four old orders gave way to states that claimed to rule for the people, the nation or the workers instead of for a family.",
+          "This topic's reasoning move is **continuity and change**. Changed: four old orders gave way to states that claimed to rule for the people, the nation or the workers instead of for a ruling family or one strongman.",
           "Kept going: **strong rulers and armies**, **foreign pressure**, and the West on top. Britain and France ruled more land after the war than before it.",
           "For every fall, ask both questions: **what changed, and what kept going?** The answers are how you explain change in a state after 1900."
         ],
@@ -204,11 +204,11 @@ window.BEHISTORICAL_LESSON = {
   },
 
   map: {
-    title: "Map: The World Order in 1900",
+    title: "Map: Empires and Colonies, 1898",
     url: "../assets/images/commons/world-1898-empires-colonies-territory-8ea39f.png",
     sourceUrl: "https://commons.wikimedia.org/wiki/File:World_1898_empires_colonies_territory.png",
     caption: "A modern map of empires and colonies drawn from the borders of 1898, at the start of the century this unit covers.",
-    intro: "Use the map to see where power sat in 1900, and to find the four old orders this topic follows: Qing China, the Russian Empire, the Ottoman Empire and Mexico.",
+    intro: "Use the map to see where power sat as the century turned (it shows 1898 just before the war with Spain, in which the United States took the Philippines, Guam and Puerto Rico), and to find the four old orders this topic follows: Qing China, the Russian Empire, the Ottoman Empire and Mexico.",
     prompt: "Find the Qing, Russian and Ottoman empires and Mexico. For each, name one neighbor or foreign power that could press on it from outside. Then use what you know from the reading: by 1923, what had changed on this map, and what had not?",
     notes: [
       "In 1900 the **West dominated the global political order**: industrial powers held colonies on every inhabited continent.",
@@ -241,14 +241,14 @@ window.BEHISTORICAL_LESSON = {
       title: "The Boxer War, 1900",
       url: "../assets/images/commons/boxer-rebellion-3e23f3.jpg",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:Boxer_Rebellion.jpg",
-      caption: "A colored print of the fighting in China in 1900. Its artist is not recorded; after the war the foreign powers made the Qing pay 450 million taels of silver.",
+      caption: "A colored print of a battle in China in 1900. Its artist is not recorded; after the war the foreign powers made the Qing pay 450 million taels of silver.",
       prompt: "Is this picture better evidence of a pressure from inside the Qing empire or from outside it? Can it be both?"
     },
     {
       title: "Nevsky Prospekt, Petrograd, 4 July 1917",
       url: "../assets/images/commons/19170704-riot-on-nevsky-prosp-petrograd-12addc.jpg",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:19170704_Riot_on_Nevsky_prosp_Petrograd.jpg",
-      caption: "Viktor Bulla's photograph of a crowd scattering under fire on 4 July 1917, between the February and October revolutions.",
+      caption: "Viktor Bulla's photograph of a crowd scattering under fire on 4 July 1917 (17 July by our calendar), between the February and October revolutions.",
       prompt: "What does this street photograph suggest about how much control the Provisional Government had over Petrograd in the summer of 1917?"
     },
     {
@@ -268,7 +268,7 @@ window.BEHISTORICAL_LESSON = {
 
   primarySource: {
     title: "Primary Source: Lenin's April Theses (1917)",
-    intro: "Lenin returned to Petrograd in April 1917, weeks after the February Revolution had forced the tsar out. Most socialists were willing to work with the new Provisional Government. Lenin was not. His theses, published in the Bolshevik newspaper Pravda on 7 April 1917, laid out the program that carried his party to power in October. The lines below are quoted word for word from the English translation in Lenin's Collected Works, Volume 24 (Progress Publishers, 1964), as published on marxists.org; an ellipsis marks words left out.",
+    intro: "Lenin returned to Petrograd in April 1917, weeks after the February Revolution had forced the tsar out. Most socialists were willing to work with the new Provisional Government. Lenin was not. His theses, published in the Bolshevik newspaper Pravda on 7 April 1917 (20 April by our calendar), laid out the program that carried his party to power in October. The lines below are quoted word for word from the English translation in Lenin's Collected Works, Volume 24 (Progress Publishers, 1964), as published on marxists.org; an ellipsis marks words left out. Some words to know: a soviet was a council elected by workers or soldiers; Lvov was the head of the Provisional Government; \u201crevolutionary defencism\u201d meant going on fighting the war to defend the new, free Russia.",
     text: "1) In our attitude towards the war, which under the new [provisional] government of Lvov and Co. unquestionably remains on Russia's part a predatory imperialist war owing to the capitalist nature of that government, not the slightest concession to \u201crevolutionary defencism\u201d is permissible. ... 3) No support for the Provisional Government; the utter falsity of all its promises should be made clear ... 4) ... we preach the necessity of transferring the entire state power to the Soviets of Workers' Deputies, so that the people may overcome their mistakes by experience. ... 6) ... Confiscation of all landed estates. Nationalisation of all lands in the country, the land to be disposed of by the local Soviets of Agricultural Labourers' and Peasants' Deputies.",
     questions: [
       "What does Lenin say about the war and about the Provisional Government, and why would those words appeal to soldiers and peasants in 1917?",

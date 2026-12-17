@@ -31,6 +31,10 @@ git history or commit messages. Your job is to FIND ERRORS, not to confirm the w
 - Picture files: `assets/images/topics/{{KEY}}/` (view them with the Read tool) to compare against
   captions.
 - Repo root: `{{ROOT}}` (read-only for you: DO NOT EDIT ANY FILE).
+- A case-study source, if the message that launched you names one: a single historian's study
+  of one place that a claim on the page rests on. Read it in full (the article or chapter itself,
+  not an abstract, a review or a summary of it) and check every claim built on it against its
+  pages, quoting the page.
 
 ## What counts as a defect
 A defect is a demonstrable failure of: historical accuracy; chronology; sourcing or source-to-claim

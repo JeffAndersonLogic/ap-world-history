@@ -262,7 +262,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         land: [
           'The picture is a real photograph from about 1900, photographer unknown, of Dock 1 of the Madero port in Buenos Aires: brick warehouses, hydraulic cranes and horse-drawn carts on the quay. A sign on a warehouse reads "DIQUE-1 SECCION-4" (Dock 1, Section 4). The file on Wikimedia Commons is named "silos," but it shows warehouses.',
-          'Argentina had been independent since the 1810s and was never a colony. Let students guess who designed and paid for these docks before you say: an Argentine merchant\'s plan, drawn by a British engineer and paid for with money raised in London.',
+          'Argentina had been independent since 1816 and was no one\'s colony. Let students guess who designed and paid for these docks before you say: an Argentine merchant\'s plan, drawn by a British engineer and paid for with money raised in London.',
           'Do not answer the question yet. Section IV comes back to this port, and the close returns to this picture.'
         ],
         ask: 'Argentina was independent. Who do you think designed and paid for these docks, and why might that matter?',
@@ -584,7 +584,7 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       phase: 'whogained', kind: 'balance', eyebrow: 'IV · A Port Built With British Money · Who Gained?',
-      kc: 'KC-5.2.I.E', title: 'Argentina was never a colony. So who set the terms?',
+      kc: 'KC-5.2.I.E', title: 'Argentina was no one\'s colony. So who set the terms?',
       template: {
         jobLabel: 'One port',
         job: 'Who gained?',
@@ -604,7 +604,7 @@ window.BEHISTORICAL_TEACHING = {
           'Historians still argue whether it was empire'
         ],
         land: [
-          'Argentina was never a colony. Its own leaders invited the British money, and its landowners grew rich on what they sold to Europe.',
+          'Argentina, independent since 1816, was no one\'s colony. Its own leaders invited the British money, and its landowners grew rich on what they sold to Europe.',
           'But the loans had to be repaid in London. In 1890 the boom collapsed: Barings, which had lent heavily to Argentina, nearly went bankrupt (the Bank of England organized a rescue), and Argentina\'s economy shrank by about a tenth in a year.',
           'Historians still argue whether this was empire. But the loans, and many of the railways, were British. A strong answer keeps both halves.'
         ],

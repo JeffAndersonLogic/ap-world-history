@@ -98,7 +98,7 @@ window.BEHISTORICAL_TEACHING = {
       { label: 'III', title: 'Mexico: a political crisis', kc: 'KC-6.2.II.D', points: [
         'Díaz since 1876: railways, foreign money, landless villages',
         'The 1910 election: Madero arrested, Díaz declared the winner',
-        'Zapata and Villa; almost a million fewer people by 1921',
+        'Zapata and Villa; more than 800,000 fewer people by 1921',
         'The Constitution of 1917: land, oil, workers, Church'
       ] },
       { label: 'IV', title: 'Russia: war breaks the tsar', kc: 'KC-6.2.I.A', points: [
@@ -125,7 +125,7 @@ window.BEHISTORICAL_TEACHING = {
         { label: 'Qing China', cells: ['A republic, 1912', 'Generals with armies; foreign privileges'] },
         { label: 'Díaz\'s Mexico', cells: ['The Constitution of 1917', 'Generals in power; big estates into the 1930s'] },
         { label: 'Romanov Russia', cells: ['A communist state, the Soviet Union', 'Rulers no one could vote out; a secret police'] },
-        { label: 'Ottoman Empire', cells: ['The Republic of Turkey, 1923', 'Officers in charge; Arab lands under Britain and France'] }
+        { label: 'Ottoman Empire', cells: ['The Republic of Turkey, 1923', 'Officers in charge; most Arab lands under Britain and France'] }
       ]
     },
     vocabulary: [
@@ -240,7 +240,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         land: [
           'No notes. Take fast answers and do not reteach.',
-          'Accept: unequal treaties, treaty ports, spheres of influence, special rights for foreigners, loans (6.5); Taiwan, given to Japan by treaty after China lost the war of 1894 to 1895 (6.2); Britain, France, the Netherlands, Germany, Portugal, the United States (Unit 6).',
+          'Accept: unequal treaties, treaty ports, spheres of influence, special rights for foreigners, loans (6.5); Taiwan, given to Japan by treaty after China lost the war of 1894 to 1895 (6.2); Britain, France, the Netherlands, Germany, the United States (Unit 6).',
           'Prompt 1 sets up the pressure from outside on the Qing. Prompt 2 sets up the defeat that came before the Boxer War. Prompt 3 is KC-6.2.I\'s starting point.'
         ],
         ask: 'If foreign powers could force their terms on China, what did that do to the Qing court\'s standing with its own people?',
@@ -251,7 +251,7 @@ window.BEHISTORICAL_TEACHING = {
     {
       phase: 'question', kind: 'frame-subtitle',
       title: 'Why did the old empires fall after 1900, and what changed when they did?',
-      subtitle: 'China, 1900: soldiers of foreign armies fight the Boxers, in a print of the time.',
+      subtitle: 'China, 1900: foreign armies fight Chinese forces, in a colored print.',
       notes: {
         minutes: 1,
         keys: [
@@ -260,7 +260,7 @@ window.BEHISTORICAL_TEACHING = {
           'Ask what brings an old empire down'
         ],
         land: [
-          'The picture is a colored print of the fighting in China in 1900: soldiers of the foreign armies, in the uniforms of several nations, firing on Boxers in red and blue. Its artist is not recorded. It shows the war as the foreign side wanted to see it, so treat it as a scene of the time, not as a record of the battle.',
+          'The picture is a colored print of a battle in 1900 between the foreign armies and Chinese forces, probably the fighting at Tianjin. Its artist and the date it was printed are not recorded, so treat it as a picture of the war, not a record of a battle.',
           'Let students guess what could bring down an empire that had ruled for more than 250 years. Keep the guesses: some will be inside pressures, some outside. Section I sorts them.',
           'Do not answer yet.'
         ],
@@ -350,7 +350,7 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'KC-6.2.I sets the frame for the whole century: the West dominated the global political order in 1900, and both land-based and maritime empires gave way to new states by the century\'s end. This topic is the first part of that story: the old land-based orders broke between 1911 and 1923.',
           'Read the track: Díaz resigned in May 1911; the Qing gave up the throne on 12 February 1912; Nicholas II gave up the throne in March 1917; the Ottoman sultanate was abolished on 1 November 1922; the Republic of Turkey was declared on 29 October 1923.',
-          'The result band is the continuity. Britain and France came out of the war ruling more land, not less, and the empires at sea gave way only after the next war (Unit 8). Mexico was not an empire, and it was not ruled by a dynasty: it is here because its old order broke the same way.'
+          'The result band is the continuity. Britain and France came out of the war ruling more land, not less, and the empires at sea gave way only after the next war (Unit 8). Mexico was not an empire, and it was not ruled by a dynasty: it is here because the CED names its revolution, a political crisis that challenged the existing political and social order.'
         ],
         ask: 'Which of the four fell first, and does that surprise you?',
         listenFor: 'Díaz in Mexico (1911), then the Qing (1912). Both fell before the First World War, so the war cannot be the whole explanation.',
@@ -359,7 +359,7 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       phase: 'squeeze', kind: 'equation', eyebrow: 'I · On Top of the World · The Squeeze',
-      kc: 'KC-6.2.I.A', title: 'Neither kind of pressure alone brought any of them down.',
+      kc: 'KC-6.2.I.A', title: 'Neither kind of pressure alone brought down an empire.',
       footer: 'The College Board\'s words: "a **combination** of internal and external factors."',
       template: {
         terms: [
@@ -460,11 +460,11 @@ window.BEHISTORICAL_TEACHING = {
     {
       phase: 'mexico', kind: 'story-scene', eyebrow: 'III · Mexico: A Political Crisis',
       kc: 'KC-6.2.II.D', title: 'A stolen election became a revolution.',
-      footer: 'Mexico was not an empire. Its old order broke the **same way**: pressure inside met pressure outside.',
+      footer: 'Mexico was not an empire. Its old order broke mostly from **inside**; foreign owners of its railways, mines and oil were part of the anger.',
       template: {
         steps: [
           { label: 'Díaz', text: 'In power since 1876. Railways and **foreign money**; village land swallowed by estates.' },
-          { label: '1910', text: 'Díaz, aged eighty, has his challenger **Madero** arrested and declares himself the winner. Madero calls a revolt.', key: true },
+          { label: '1910', text: 'Díaz, nearly eighty, has his challenger **Madero** arrested and declares himself the winner. Madero calls a revolt.', key: true },
           { label: '1911', text: 'Rebels win in the north. In May **Díaz resigns** and leaves Mexico.' },
           { label: 'A decade', text: '**Zapata** fights for village land; **Villa** raises armies in the north. Leaders fight each other.' }
         ]
@@ -481,8 +481,8 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'Porfirio Díaz had held power, with one four-year break, since 1876. He brought order and railways. Foreign investors, many from the United States and Britain, put well over a billion dollars into Mexico\'s railways, mines and oil. The gains went to a few. Huge estates called haciendas swallowed village land, and by 1910 most rural families owned no land of their own.',
           'The political crisis is the Key Concept\'s phrase: a moment when people stop accepting the government\'s right to rule. In 1910 Díaz was eighty. When Francisco Madero, a wealthy reformer, ran against him, Díaz had him arrested and declared himself the winner again. Madero escaped to Texas and called for a revolt to begin on 20 November 1910. By May 1911 Díaz had resigned and left Mexico.',
-          'The revolution did not stop with a new president. In the south Emiliano Zapata led villagers who wanted their land back, under the cry "Land and Liberty." In the north Pancho Villa raised armies of ranch hands, miners and farmers. Leaders fought each other for most of a decade, and the census of 1921 counted almost a million fewer Mexicans than the census of 1910.',
-          'The photograph is a posed studio portrait of Zapata from 1914. He chose how he appeared: what does he want the viewer to see?'
+          'The revolution did not stop with a new president. In the south Emiliano Zapata led villagers who wanted their land back, under the cry "Land and Liberty." In the north Pancho Villa raised armies of ranch hands, miners and farmers. Leaders fought each other for most of a decade, and the census of 1921 counted more than 800,000 fewer Mexicans than the census of 1910.',
+          'The photograph is a posed studio portrait of Zapata, said to date from 1914. Ask how it presents him, and whether we can know who chose it: what does the picture want the viewer to see?'
         ],
         ask: 'What was the political crisis, and why did it start a revolution rather than just a change of president?',
         listenFor: 'The stolen election of 1910. It became a revolution because the anger underneath was about land and who got the gains, so the fighting went on after Díaz left.',
@@ -497,7 +497,7 @@ window.BEHISTORICAL_TEACHING = {
         date: '1917',
         before: { tag: 'Under Díaz', items: ['Great estates held most of the land', 'Foreign companies owned mines and oil', 'Workers with few rights'] },
         after: { tag: 'The Constitution of 1917', items: ['Land and what lies beneath it belong **first to the nation**', 'Estates can be broken up for **villages**', 'An **eight-hour day**, the right to strike; the Church\'s power limited'] },
-        continued: { tag: 'Kept going', items: ['**Generals** still ran the country', 'The biggest handouts of land came only in the **1930s**', 'Foreign companies kept drilling for oil'] }
+        continued: { tag: 'Kept going', items: ['**Generals** still ran the country', 'The first big handouts of land came only in the **1930s**', 'Foreign companies kept drilling for oil'] }
       },
       notes: {
         minutes: 2,
@@ -509,7 +509,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         land: [
           'Out of the fighting came the Constitution of 1917. It said that the land, and the minerals and oil beneath it, belonged first to the nation (Article 27). It allowed great estates to be broken up and given to villages. It gave workers an eight-hour day and the right to strike (Article 123), and it limited the power of the Catholic Church. That is the Key Concept\'s "challenged the existing political and social order": who owned the land, who owned the oil, and who had rights at work.',
-          'What kept going is the band. Generals still ran the country. The biggest handouts of land came only in the 1930s, under President Lázaro Cárdenas, who gave out about twice as much land as all of his predecessors together. Foreign companies kept drilling for oil until the government took the oil fields in 1938, which is 7.4\'s story.'
+          'What kept going is the band. Generals still ran the country. The first big handouts of land came only in the 1930s, under President Lázaro Cárdenas, who gave out about twice as much land as all of his predecessors together. Foreign companies kept drilling for oil until the government took the oil fields in 1938, which is 7.4\'s story.'
         ],
         ask: 'Which change in the constitution challenged the social order, not just the government?',
         listenFor: 'Land for villages, the nation\'s claim to oil, or workers\' rights: each changes who owns and who works, not just who rules.',
@@ -574,7 +574,7 @@ window.BEHISTORICAL_TEACHING = {
           'In February 1917 by Russia\'s old calendar (March by ours), women workers in Petrograd marched for bread. Strikes spread, and soldiers sent to stop the crowds joined them instead. Within days Nicholas II gave up the throne, and more than three hundred years of Romanov rule were over. That revolution was not communist.',
           'A Provisional Government, meant to rule until an elected assembly could meet, took over. It kept Russia in the war and put off giving land to the peasants. Lenin\'s Bolsheviks promised "Peace, Land, and Bread." In October 1917 (November by our calendar) they seized power in Petrograd: the communist revolution of the Key Concept.',
           'In March 1918 Lenin made peace with Germany and gave up huge lands to get it. The Bolsheviks then won a long civil war, and by the end of 1922 most of the old empire\'s land was back under one government in Moscow, the Soviet Union.',
-          'The photograph, by Viktor Bulla, is Nevsky Prospekt in Petrograd on 4 July 1917: a crowd scatters as troops open fire, between the two revolutions. It shows how unstable the months of the Provisional Government were. Name what it shows and do not dwell on it.'
+          'The photograph, by Viktor Bulla, is Nevsky Prospekt in Petrograd on 4 July 1917 (17 July by our calendar): a crowd scatters under fire, between the two revolutions. It shows how unstable the months of the Provisional Government were. Name what it shows and do not dwell on it.'
         ],
         ask: 'Which of the two revolutions was communist, and what happened between them?',
         listenFor: 'October. Between them the Provisional Government kept fighting the war and put off land reform, which gave the Bolsheviks their promise.',
@@ -605,7 +605,7 @@ window.BEHISTORICAL_TEACHING = {
           'Check the promise against what came. Peace: the treaty of Brest-Litovsk with Germany in March 1918, which gave up huge lands, and then a civil war that lasted into the early 1920s. Land: the Bolsheviks\' decree of October 1917 abolished the landlords\' ownership, and peasants took the great estates; from 1929 the state forced them into collective farms (7.4). Bread: in the civil war soldiers took grain from the villages, and famine in 1921 and 1922 killed millions.',
           'The verdict is the continuity. The new government said it ruled for workers and peasants, not for a tsar. But much kept going: rulers no one could vote out, a secret police and no free elections. What was new was one party holding all power.'
         ],
-        ask: 'Stamp each promise: kept, partly, or not kept? Defend one stamp with a fact.',
+        ask: 'Which stamp would you change, and what fact would you use to change it?',
         listenFor: 'Any stamp backed by a fact from the rows. Students who argue "partly" for bread, or "not kept" for land once the state took it back, are doing the skill.',
         ap: 'Continuity and Change: what a revolution changed, checked against what it kept.'
       }
@@ -613,7 +613,7 @@ window.BEHISTORICAL_TEACHING = {
     {
       phase: 'ottomans', kind: 'timeline', eyebrow: 'V · The Ottomans: An Empire Becomes a Nation',
       kc: 'KC-6.2.I.A', title: 'Decades of losing, then a republic.',
-      footer: '**Kept going:** Ottoman officers led the new state, and the Arab lands went to **Britain and France** as mandates (Topic 7.5).',
+      footer: '**Kept going:** Ottoman officers led the new state, and most of the Arab lands went to **Britain and France** as mandates (Topic 7.5).',
       template: {
         range: [1870, 1930], tick: 10,
         events: [
@@ -630,7 +630,7 @@ window.BEHISTORICAL_TEACHING = {
           'Inside: nationalist movements; the Young Turks, 1908',
           '1914: on Germany\'s side; 1918: defeat',
           'Kemal\'s national army; Republic, 29 October 1923',
-          'Kept: officers in charge; Arab lands as mandates'
+          'Kept: officers in charge; most Arab lands as mandates'
         ],
         land: [
           'Outside: the empire defaulted on its debts in 1875, and from 1881 a council run for its European lenders collected some of its taxes. Inside: nationalist movements had already turned much of the Balkans into new states. In 1908 the Young Turks, officers and officials who wanted to save the empire by making it modern, forced the sultan to restore the constitution.',
@@ -662,8 +662,8 @@ window.BEHISTORICAL_TEACHING = {
           'Answers the learning objective'
         ],
         land: [
-          'This is the objective\'s answer in one picture. The change: four old orders, three of them dynasties, gave way to states that claimed to rule for the people, the nation or the workers instead of for a family.',
-          'The continuity: strong rulers and armies held power in all four; foreign pressure went on (foreign privileges in China, foreign oil companies in Mexico, mandates over the Arab lands); and Britain and France ruled more land after the war than before it.'
+          'This is the objective\'s answer in one picture. The change: four old orders, three of them dynasties, gave way to states that claimed to rule for the people, the nation or the workers instead of for a ruling family or one strongman.',
+          'The continuity: strong rulers and armies held power in all four; foreign pressure went on (foreign privileges in China, foreign oil companies in Mexico, mandates over most of the Arab lands); and Britain and France ruled more land after the war than before it.'
         ],
         ask: 'Name one thing that kept going in all four.',
         listenFor: 'Rule by generals, a strongman or a single party; or foreign pressure.',
@@ -677,9 +677,9 @@ window.BEHISTORICAL_TEACHING = {
       template: {
         rows: [
           { name: 'Qing China', years: '1644 to 1912', inside: 'Reforms trained the rebels; railway protests', outside: 'Unequal treaties; the Boxer **indemnity**', fell: '1912', next: 'A **republic**, then warlords', kept: 'Generals with armies; foreign privileges' },
-          { name: 'Díaz\'s Mexico', years: '1876 to 1911', inside: 'Landless villagers; a **stolen election**', outside: 'Foreign owners of railways, mines, oil', fell: '1911', next: 'Revolution; the **Constitution of 1917**', kept: 'Generals in power; big estates into the 1930s' },
+          { name: 'Díaz\'s Mexico', years: '1876 to 1911', inside: 'Landless villagers; a **stolen election**', outside: 'Foreign money in railways, mines, oil fed the anger', fell: '1911', next: 'Revolution; the **Constitution of 1917**', kept: 'Generals in power; big estates into the 1930s' },
           { name: 'Romanov Russia', years: '1613 to 1917', inside: 'A tsar who ruled alone; land-hungry peasants', outside: 'Defeat by Japan; the **First World War**', fell: '1917', next: 'The **Bolsheviks**; the Soviet Union', kept: 'Rulers no one could vote out; a secret police' },
-          { name: 'Ottoman Empire', years: 'about 1300 to 1922', inside: 'Peoples who wanted nations; the **Young Turks**', outside: 'Foreign control of its debt; lost wars', fell: '1922', next: 'The Republic of **Turkey**; Arab lands as mandates', kept: 'Ottoman officers in charge; foreign rule in Arab lands' }
+          { name: 'Ottoman Empire', years: 'about 1300 to 1922', inside: 'Peoples who wanted nations; the **Young Turks**', outside: 'Foreign control of its debt; lost wars', fell: '1922', next: 'The Republic of **Turkey**; most Arab lands as mandates', kept: 'Ottoman officers in charge; foreign rule in Arab lands' }
         ]
       },
       notes: {
@@ -709,7 +709,7 @@ window.BEHISTORICAL_TEACHING = {
         modules: [
           { code: 'Module 05', name: 'Skill Builder', note: 'Put one fall inside its bigger story.', url: '../unit-7/lesson-7-1-shifting-power.html#modules' },
           { code: 'Module 06', name: 'Checkpoint 1', note: 'On your own, no coach.', url: '../unit-7/lesson-7-1-shifting-power.html#modules' },
-          { code: 'Module 07', name: 'Evidence Lab', note: 'Pictures and documents from four falls.', url: '../unit-7/lesson-7-1-shifting-power.html#modules' },
+          { code: 'Module 07', name: 'Evidence Lab', note: 'Pictures and documents from China, Russia and Mexico.', url: '../unit-7/lesson-7-1-shifting-power.html#modules' },
           { code: 'Module 10', name: 'Checkpoint 2', note: 'Draft, work with Socrates, revise.', url: '../unit-7/lesson-7-1-shifting-power.html#modules' }
         ]
       },

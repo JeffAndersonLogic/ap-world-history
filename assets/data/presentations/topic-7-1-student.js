@@ -32,12 +32,12 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "frame-subtitle",
       "eyebrow": "",
       "title": "Why did the old empires fall after 1900, and what changed when they did?",
-      "subtitle": "China, 1900: soldiers of foreign armies fight the Boxers, in a print of the time.",
+      "subtitle": "China, 1900: foreign armies fight Chinese forces, in a colored print.",
       "template": {
         "visual": {
           "url": "../assets/images/commons/boxer-rebellion-3e23f3.jpg",
-          "alt": "A colored print of fighting in China in 1900: on the right, ranks of foreign soldiers in dark and red uniforms fire rifles and a cannon; on the left, Boxer fighters in red and blue fall back through smoke, with a walled city burning in the background",
-          "credit": "Print of the Boxer War, 1900 · Public domain",
+          "alt": "A colored print of a battle in China in 1900: on the right, ranks of foreign soldiers fire rifles and a cannon; on the left, Chinese fighters with banners fall back through smoke, with a walled city burning in the background",
+          "credit": "Print of a battle of 1900, artist unknown · Public domain",
           "fit": "contain"
         }
       }
@@ -148,7 +148,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
     {
       "kind": "equation",
       "eyebrow": "I · On Top of the World · The Squeeze",
-      "title": "Neither kind of pressure alone brought any of them down.",
+      "title": "Neither kind of pressure alone brought down an empire.",
       "footer": "The College Board's words: \"a **combination** of internal and external factors.\"",
       "kc": "KC-6.2.I.A",
       "template": {
@@ -232,7 +232,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "story-scene",
       "eyebrow": "III · Mexico: A Political Crisis",
       "title": "A stolen election became a revolution.",
-      "footer": "Mexico was not an empire. Its old order broke the **same way**: pressure inside met pressure outside.",
+      "footer": "Mexico was not an empire. Its old order broke mostly from **inside**; foreign owners of its railways, mines and oil were part of the anger.",
       "kc": "KC-6.2.II.D",
       "template": {
         "steps": [
@@ -242,7 +242,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "1910",
-            "text": "Díaz, aged eighty, has his challenger **Madero** arrested and declares himself the winner. Madero calls a revolt.",
+            "text": "Díaz, nearly eighty, has his challenger **Madero** arrested and declares himself the winner. Madero calls a revolt.",
             "key": true
           },
           {
@@ -256,8 +256,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
         ],
         "visual": {
           "url": "../assets/images/commons/emiliano-zapata-1914-1e927e.jpg",
-          "alt": "A studio photograph of Emiliano Zapata in 1914: a man with a large mustache in a dark jacket and wide sombrero, with a sash across his chest, holding a rifle and a sword",
-          "credit": "Emiliano Zapata, 1914 · Public domain",
+          "alt": "A studio portrait of Emiliano Zapata: a man with a large curled mustache in a dark suit jacket, waistcoat and patterned tie, facing the camera",
+          "credit": "Emiliano Zapata, dated 1914 · Public domain",
           "position": "50% 30%"
         },
         "caption": "Emiliano Zapata, 1914: a posed portrait"
@@ -291,7 +291,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "tag": "Kept going",
           "items": [
             "**Generals** still ran the country",
-            "The biggest handouts of land came only in the **1930s**",
+            "The first big handouts of land came only in the **1930s**",
             "Foreign companies kept drilling for oil"
           ]
         }
@@ -366,11 +366,11 @@ window.BEHISTORICAL_STUDENT_DECK = {
         ],
         "visual": {
           "url": "../assets/images/commons/19170704-riot-on-nevsky-prosp-petrograd-12addc.jpg",
-          "alt": "A black-and-white photograph of a wide city street in Petrograd on 4 July 1917: people run and scatter in every direction across the pavement, and some lie on the ground",
-          "credit": "Viktor Bulla, Petrograd, 4 July 1917 · Public domain",
+          "alt": "A black-and-white photograph of a wide city street in Petrograd on 4 July 1917 (17 July by our calendar): people run and scatter in every direction across the pavement, and some lie on the ground",
+          "credit": "Viktor Bulla, Petrograd, 4 (17) July 1917 · Public domain",
           "position": "50% 50%"
         },
-        "caption": "Petrograd, 4 July 1917, between the two revolutions"
+        "caption": "Petrograd, 4 July 1917 by the old calendar, between the two revolutions"
       }
     },
     {
@@ -413,7 +413,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "timeline",
       "eyebrow": "V · The Ottomans: An Empire Becomes a Nation",
       "title": "Decades of losing, then a republic.",
-      "footer": "**Kept going:** Ottoman officers led the new state, and the Arab lands went to **Britain and France** as mandates (Topic 7.5).",
+      "footer": "**Kept going:** Ottoman officers led the new state, and most of the Arab lands went to **Britain and France** as mandates (Topic 7.5).",
       "kc": "KC-6.2.I.A",
       "template": {
         "range": [
@@ -498,7 +498,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "name": "Díaz's Mexico",
             "years": "1876 to 1911",
             "inside": "Landless villagers; a **stolen election**",
-            "outside": "Foreign owners of railways, mines, oil",
+            "outside": "Foreign money in railways, mines, oil fed the anger",
             "fell": "1911",
             "next": "Revolution; the **Constitution of 1917**",
             "kept": "Generals in power; big estates into the 1930s"
@@ -518,7 +518,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "inside": "Peoples who wanted nations; the **Young Turks**",
             "outside": "Foreign control of its debt; lost wars",
             "fell": "1922",
-            "next": "The Republic of **Turkey**; Arab lands as mandates",
+            "next": "The Republic of **Turkey**; most Arab lands as mandates",
             "kept": "Ottoman officers in charge; foreign rule in Arab lands"
           }
         ]
@@ -546,7 +546,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "code": "Module 07",
             "name": "Evidence Lab",
-            "note": "Pictures and documents from four falls.",
+            "note": "Pictures and documents from China, Russia and Mexico.",
             "url": "../unit-7/lesson-7-1-shifting-power.html#modules"
           },
           {
@@ -566,8 +566,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "template": {
         "visual": {
           "url": "../assets/images/commons/kemal-ataturk-portrait-d0bfe1.jpg",
-          "alt": "A black-and-white portrait photograph of Mustafa Kemal, a man with light swept-back hair and a dark suit and tie, looking to one side",
-          "credit": "Mustafa Kemal · Public domain",
+          "alt": "A black-and-white portrait photograph of Mustafa Kemal, about 1918, in Ottoman army uniform and a fur hat, with a sash and medals, facing the camera",
+          "credit": "Mustafa Kemal, about 1918 · Public domain",
           "fit": "contain"
         }
       }
