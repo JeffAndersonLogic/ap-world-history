@@ -100,6 +100,14 @@ const server = http.createServer((req, res) => {
    its bars, and a fourth traveler pushed the span chart onto its own axis. Only
    the staircase also collides in the narrower fallback fonts, which is why the
    webfont pass below exists and why it carries the other two. */
+/* The staircase layout before the Topic 7.2 fix (2026-12-15): the bars kept their
+   full height and stood at the grid's foot, so a tall title or long step text
+   pushed them down through the footer. The fixed template lets the bars shrink,
+   so the 2.5 draft slide no longer collides in it; the control puts these rules
+   back to prove the collision check still catches what the old layout did, and
+   a separate check proves the fixed template draws the same slide cleanly. */
+const PRE_FIX_STAIRS_CSS = '.bht-st{align-items:end!important;flex:none!important}.bht-st-col i{flex-shrink:0!important;min-height:0!important}';
+function withPreFixStairs(slide) { return slide.kind === 'compounding-stairs'; }
 const BROKEN = [
       { name: 'matrix headers under the title', slide: { kind: 'split-matrix', eyebrow: 'The Whole Topic', title: 'One chain, four kinds of change.', footer: 'Read each column top to bottom: that is the chain. Retell the whole topic from this slide.',
         template: { columns: [{ name: 'Beliefs' }, { name: 'Technologies' }, { name: 'Cities' }, { name: 'Travelers' }], rows: [
@@ -454,8 +462,11 @@ function measureAnnotatedFit({ label, ratio }) {
       stage.innerHTML = window.BHSlideTemplates.render(sl);
       document.querySelectorAll('.stage').forEach((el, i) => { if (i) el.innerHTML = ''; });
     }, b.slide);
+    const fixed = (await page.evaluate(measureBoards, 'fixed'))[0] || {};
+    check(`the fixed staircase draws the old 2.5 draft slide without a collision`, fixed.collide <= 2 && fixed.worst <= 2, `${fixed.collide}px [${fixed.collideWhat}], edge +${fixed.worst}px`);
+    await page.addStyleTag({ content: PRE_FIX_STAIRS_CSS });
     const m = (await page.evaluate(measureBoards, 'control'))[0] || {};
-    check(`control: a collision is caught (${b.name})`, m.collide > 2 && m.worst <= 2, `${m.collide}px [${m.collideWhat}], edge +${m.worst}px`);
+    check(`control: a collision is caught (${b.name}, pre-fix staircase layout)`, m.collide > 2 && m.worst <= 2, `${m.collide}px [${m.collideWhat}], edge +${m.worst}px`);
     await page.close();
   }
 
@@ -679,7 +690,9 @@ function measureAnnotatedFit({ label, ratio }) {
       check('webfonts: nothing collides inside a real deck slide', hit.length === 0, hit.map(b => `${b.id} ${b.collide}px [${b.collideWhat}]`).join(' | ') || `${boards.length} slides`);
       for (const b of BROKEN) {
         await draw(b.slide);
+        const restore = withPreFixStairs(b.slide) ? await page.addStyleTag({ content: PRE_FIX_STAIRS_CSS }) : null;
         const m = (await page.evaluate(measureBoards, 'control'))[0] || {};
+        if (restore) await restore.evaluate(el => el.remove());
         check(`webfonts control: a collision is caught (${b.name})`, m.collide > 2 && m.worst <= 2, `${m.collide}px [${m.collideWhat}], edge +${m.worst}px`);
       }
     }
