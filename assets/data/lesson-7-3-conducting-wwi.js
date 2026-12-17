@@ -86,7 +86,7 @@ window.BEHISTORICAL_LESSON = {
     },
     {
       code: "KC-6.2.IV.A.i",
-      theme: "Governance",
+      theme: "Technology and Innovation",
       text: "World War I was the first total war. Governments used a variety of strategies, including political propaganda, art, media, and intensified forms of nationalism, to mobilize populations (both in the home countries and the colonies) for the purpose of waging war.",
       illustrativeExamples: []
     },
@@ -127,7 +127,7 @@ window.BEHISTORICAL_LESSON = {
       {
         title: "II. New Weapons, a Frozen Front",
         bullets: [
-          "A defender had **machine guns**, **quick-firing artillery**, rifles, **barbed wire** in front and **railways** behind. An attacker had men on foot. So **defense was stronger than attack**.",
+          "A defender had **machine guns**, **quick-firing artillery**, rifles, **barbed wire** in front and **railways** behind. An attacker could shell the trenches first, but then its men crossed open ground **on foot**. So **defense was stronger than attack**.",
           "An attack could take a trench, sometimes a second, but not break through. The war became a **stalemate**, and the generals tried **attrition**: wear the enemy down until he ran out of men.",
           "On **1 July 1916**, the first day of the Battle of the Somme, the British Army suffered **57,470** casualties, about **19,240** of them killed. Shells, more than bullets, did most of the killing and wounding."
         ],
@@ -171,12 +171,12 @@ window.BEHISTORICAL_LESSON = {
         title: "V. Propaganda, Art, Media and Nationalism",
         bullets: [
           "**Intensified nationalism**: on 4 August 1914 France's leaders called for a **\"sacred union\"** and Germany's parties agreed to a **party truce**. The nationalism of Topic 7.2 kept going, made stronger by governments.",
-          "**Propaganda**: posters such as \"Britons: Lord Kitchener Wants You\" (1914), and writers such as Arthur Conan Doyle, Thomas Hardy and H. G. Wells, asked by Britain's government in secret to write for the cause.",
-          "**Media**: newspapers printed what the censors allowed; the official film *The Battle of the Somme* (1916) was seen by about 20 million people in Britain in six weeks, by one estimate. **Art**: Britain sent official war artists to the front from 1916.",
+          "**Propaganda**: posters such as \"Britons: [Lord Kitchener] Wants You\" (1914), and writers such as Arthur Conan Doyle, Thomas Hardy and H. G. Wells, asked by Britain's government in secret to write for the cause.",
+          "**Media**: newspapers printed what the censors allowed; the official film *The Battle of the Somme* (1916) sold about 20 million tickets in Britain in six weeks, by one estimate. **Art**: Britain sent official war artists to the front from 1916.",
           "Ask of each: **who made it**, and **what did it want people to do**?"
         ],
         image: {
-          title: "\"Britons: Lord Kitchener Wants You\", 1914",
+          title: "\"Britons: [Lord Kitchener] Wants You\", 1914",
           caption: "British recruiting poster, 1914, after Alfred Leete's cover for the magazine London Opinion. Made when Britain still relied on volunteers. Public domain.",
           url: "../assets/images/commons/kitchener-britons-1b6165.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:Kitchener-Britons.jpg"
@@ -242,7 +242,7 @@ window.BEHISTORICAL_LESSON = {
 
   images: [
     {
-      title: "\"Britons: Lord Kitchener Wants You\", 1914",
+      title: "\"Britons: [Lord Kitchener] Wants You\", 1914",
       url: "../assets/images/commons/kitchener-britons-1b6165.jpg",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:Kitchener-Britons.jpg",
       caption: "British recruiting poster, 1914, made when Britain still relied on volunteers.",

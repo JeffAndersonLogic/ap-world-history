@@ -2,7 +2,7 @@
 
 **Status: Delegated to the independent reviewer loop (Jeff's standing rule of 2026-10-12).**
 
-**Resume here (2026-12-17):** Phases 1 to 8 built and pushed. Review pass 1 (page truth and history) is fixed and logged in the claim ledger (commits 80a25aa9, dea7be1b, c9823ea4). Review pass 2 fixed and logged; pass 3 running on a fresh packet. Still to do after a clean pass: move the readings-golden pin, browser suite, slide screenshots, topic-audit record and audit index, the Phase 10 report.
+**Resume here (2026-12-17):** Phases 1 to 8 built and pushed. Review pass 1 (page truth and history) is fixed and logged in the claim ledger (commits 80a25aa9, dea7be1b, c9823ea4). Review passes 1 to 3 fixed and logged; the targeted fourth pass (safety valve) is running. Still to do after a clean pass: move the readings-golden pin, browser suite, slide screenshots, topic-audit record and audit index, the Phase 10 report.
 
 Drafted 2026-12-17 from the CED source file, for the build Jeff started with "Build BeHistorical 7.3.
 Create 5-6 photorealistic cinematic historical recreations that minimize repetition and are
@@ -112,7 +112,7 @@ story map and the deep audit.
      million soldiers killed, as 7.2 says, and about 21 million wounded; civilian deaths given as a range
      with the reason estimates differ.
    - "Your Country Needs You" given as the poster's words: the 1914 poster in the lesson reads
-     "Britons: Lord Kitchener Wants You"; "Your Country Needs You" is the wording of a different version.
+     "Britons: [Lord Kitchener] Wants You"; "Your Country Needs You" is the wording of a different version.
      **Fix:** each poster named by its own words.
    - "Over a million Indian soldiers fought for the British Empire, from the Western Front to the Middle
      East": broadly right, but the soldiers and the non-combatants are counted differently by different
@@ -201,7 +201,7 @@ governments used the strategies the Key Concept names. **Intensified nationalism
 4 August 1914, France's leaders called for a **"sacred union"** (*union sacrée*), and Germany's parties
 agreed to a **party truce** (*Burgfrieden*): the quarrels of politics would stop until victory. The
 nationalism of 7.2 kept going, made stronger by the government. **Political propaganda** told people
-why to fight and whom to hate: posters (Britain's "Britons: Lord Kitchener Wants You", 1914; America's
+why to fight and whom to hate: posters (Britain's "Britons: [Lord Kitchener] Wants You", 1914; America's
 "I Want You for U.S. Army", 1917, after the United States joined the war), pamphlets, speeches and
 stories of the enemy's crimes. In September 1914 Britain's government secretly asked famous writers,
 among them Arthur Conan Doyle, Thomas Hardy and H. G. Wells, to write for the cause, and published their
@@ -239,7 +239,7 @@ Colonial governments mobilized these people with the same tools as at home, and 
 Some soldiers volunteered for pay; many were taken by chiefs and officials who had quotas to fill.
 Governments also used **promises**. In 1918 France sent Blaise Diagne, the first Black African elected to
 France's Chamber of Deputies, to recruit in West Africa; tens of thousands joined in a few months, on promises of
-citizenship and better treatment. And colonial leaders used their own **nationalism** to recruit. In
+better treatment for soldiers and their families, and citizenship for some decorated veterans. And colonial leaders used their own **nationalism** to recruit. In
 April 1918 **Mohandas Gandhi**, after a war conference called by the Viceroy of India, wrote to the
 Viceroy that "we should give to the Empire every available man for its defence," because "if we serve to
 save the Empire, we have in that very act secured Home Rule." He went from village to village asking men

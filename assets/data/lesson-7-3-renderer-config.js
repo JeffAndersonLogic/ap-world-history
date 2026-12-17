@@ -72,7 +72,7 @@
 
   lesson.beSurreal = {
     title: 'BeSurreal: The Secret War of the Famous Authors',
-    text: 'On 2 September 1914, a month into the war, Britain\'s government quietly invited about twenty-five of the country\'s best-known writers to a meeting at Wellington House in London. Among them were Arthur Conan Doyle, the creator of Sherlock Holmes, the novelist Thomas Hardy and H. G. Wells, who wrote The War of the Worlds. They agreed to write for the war: pamphlets, articles and books, printed by ordinary publishers, so that readers would not know the government was behind them. The office was kept secret, and the public learned the whole story only years after the war.',
+    text: 'On 2 September 1914, a month into the war, Britain\'s government quietly invited about twenty-five of the country\'s best-known writers to a meeting at Wellington House in London. Among them were Arthur Conan Doyle, the creator of Sherlock Holmes, the novelist Thomas Hardy and H. G. Wells, who wrote The War of the Worlds. Most of them agreed to write for the war: pamphlets, articles and books, printed by ordinary publishers, so that readers would not know the government was behind them. The office was kept secret, and the public learned the whole story only years after the war.',
     prompt: 'Why might a pamphlet by a famous novelist persuade readers more than a poster signed by the government? What does Wellington House show about how a government at war worked on its own people\'s minds?'
   };
 
@@ -96,7 +96,7 @@
       cardDesc: 'Why defense was stronger than attack, and how new weapons raised casualties.',
       learningTargets: [lesson.learningTargets[2].target],
       successCriteria: [lesson.successCriteria[2].criteria],
-      prompt: 'Explain how new military technology led to increased levels of wartime casualties in World War I. Explain why defense was stronger than attack on the Western Front, and use at least one more new weapon (gas, tanks, aircraft or submarines) to show how it added to the dead.',
+      prompt: 'Explain how new military technology led to increased levels of wartime casualties in World War I. Explain why defense was stronger than attack on the Western Front, and use at least one more new weapon (gas, aircraft or submarines) to show how it added to the dead.',
       responseType: 'Checkpoint 1',
       terms: ['machine gun', 'artillery', 'barbed wire', 'railways', 'trench warfare', 'stalemate', 'attrition', 'poison gas', 'tank', 'aircraft', 'U-boat', 'casualties', 'Somme'],
       focus: ['Explain the mechanism: what the defender had, what the attacker had, and why attacks failed.', 'Name at least one more new weapon and what it did.', 'Use one number, such as the first day of the Somme or the war\'s total.']
@@ -125,7 +125,7 @@
 
   lesson.images = [
     {
-      title: '"Britons: Lord Kitchener Wants You", 1914',
+      title: '"Britons: [Lord Kitchener] Wants You", 1914',
       alt: 'Lord Kitchener in uniform pointing at the viewer, above the words Britons: wants you, join your country\'s army',
       url: '../assets/images/commons/kitchener-britons-1b6165.jpg',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:Kitchener-Britons.jpg',
@@ -134,7 +134,7 @@
     },
     {
       title: 'A captured trench on the Somme, July 1916',
-      alt: 'British soldiers in a deep trench lined with sandbags; one stands watch while others sleep',
+      alt: 'A narrow trench with log and plank walls; one soldier climbs the fire step with his rifle ready while others lie sleeping',
       url: '../assets/images/commons/cheshire-regiment-trench-somme-1916-a90b72.jpg',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:Cheshire_Regiment_trench_Somme_1916.jpg',
       caption: 'Men of A Company, 11th Battalion, the Cheshire Regiment, in a German trench they had captured at Ovillers-la-Boisselle on the Somme, July 1916; one keeps watch while others sleep. Photograph by John Warwick Brooke, an official British army photographer. Public domain.',

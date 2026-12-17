@@ -155,8 +155,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "attacker": {
           "label": "The attacker",
           "has": [
-            "Men on foot",
-            "Rifles and bayonets",
+            "Artillery to start",
+            "Then men on foot",
             "Walking pace"
           ]
         },
@@ -416,7 +416,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "visual": {
               "url": "../assets/images/commons/kitchener-britons-1b6165.jpg",
               "alt": "A British recruiting poster of 1914: Lord Kitchener, with a large moustache and a peaked cap, points straight out at the viewer above the words Britons: Wants You, Join Your Country's Army",
-              "credit": "\"Britons: Lord Kitchener Wants You\", 1914, after Alfred Leete · Public domain (Wikimedia Commons)",
+              "credit": "\"Britons: [Lord Kitchener] Wants You\", 1914, after Alfred Leete · Public domain (Wikimedia Commons)",
               "ratio": 0.67
             }
           },
@@ -527,7 +527,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "promised": "What was offered",
           "after": "Kept?"
         },
-        "openLabel": "Topic 7.5",
+        "openLabel": "7.5 and Unit 8",
         "rows": [
           {
             "place": "India",
@@ -550,7 +550,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
               "quota",
               "promise"
             ],
-            "promised": "1918: citizenship and better treatment"
+            "promised": "1918: better treatment; citizenship for some"
           },
           {
             "place": "China",
@@ -559,20 +559,22 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "how": [
               "pay"
             ],
-            "promised": "Wages, under contract"
+            "promised": "Wages, under contract",
+            "after": "A contract, not a promise"
           },
           {
             "place": "East Africa",
             "who": "British Empire",
             "asked": "Hundreds of thousands of carriers; **tens of thousands** died",
             "how": [
-              "force"
+              "force",
+              "pay"
             ],
-            "promised": "No promise recorded",
-            "after": "Nothing to keep"
+            "promised": "Wages, though most were taken by force",
+            "after": "Much pay went unclaimed"
           }
         ],
-        "note": "Whether the promises were kept is the story of **Topic 7.5**."
+        "note": "Whether the promises were kept is the story of **Topic 7.5** and **Unit 8**."
       }
     },
     {

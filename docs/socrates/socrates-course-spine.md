@@ -1043,7 +1043,7 @@ Strong answer checklist: Trace the steps in order, from 28 June to 4 August 1914
 
 **AP skill focus.** Claims and evidence in sources practice.
 
-**Checkpoint 1 prompt.** Explain how new military technology led to increased levels of wartime casualties in World War I. Explain why defense was stronger than attack on the Western Front, and use at least one more new weapon (gas, tanks, aircraft or submarines) to show how it added to the dead.
+**Checkpoint 1 prompt.** Explain how new military technology led to increased levels of wartime casualties in World War I. Explain why defense was stronger than attack on the Western Front, and use at least one more new weapon (gas, aircraft or submarines) to show how it added to the dead.
 Strong answer checklist: Explain the mechanism: what the defender had, what the attacker had, and why attacks failed. Name at least one more new weapon and what it did. Use one number, such as the first day of the Somme or the war's total.
 
 **Checkpoint 2 prompt.** Explain how World War I changed the way governments fought a war. Define total war, use at least two of the strategies the Key Concept names (propaganda, art, media, intensified nationalism) with a specific example of each, include the colonies as well as the home countries, and name one thing that kept going.

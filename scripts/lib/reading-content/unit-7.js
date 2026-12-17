@@ -591,7 +591,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "An attacker had men on foot. So defense was stronger than attack. An attack could take a trench, and sometimes a second one, but it could not break through. This was <span class=\"kt\">trench warfare</span>: two armies facing each other from lines of trenches, with a strip of torn-up ground between them that soldiers called no man's land."
+            "html": "An attacker could shell the enemy's trenches first, but the shelling rarely cut all the wire or killed all the defenders, and then its men had to cross open ground on foot. So defense was stronger than attack. An attack could take a trench, and sometimes a second one, but it could not break through. This was <span class=\"kt\">trench warfare</span>: two armies facing each other from lines of trenches, with a strip of torn-up ground between them that soldiers called no man's land."
           },
           {
             "type": "p",
@@ -610,7 +610,7 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "Every army hunted for a way through, and each new weapon added its own dead. <span class=\"kt\">Poison gas</span>: on 22 April 1915, near Ypres in Belgium, German troops released chlorine gas from cylinders, the first large-scale use of a deadly gas. Soon both sides used gas, then deadlier phosgene and, from 1917, mustard gas, which burned the skin and the lungs. Gas masks answered each new gas, and the deadlock held."
+            "html": "Every army hunted for a way through, and new weapons added new dead. <span class=\"kt\">Poison gas</span>: on 22 April 1915, near Ypres in Belgium, German troops released chlorine gas from cylinders, the first large-scale use of a deadly gas. Soon both sides used gas, then deadlier phosgene and, from 1917, mustard gas, which burned the skin and the lungs. Gas masks answered each new gas, and the deadlock held."
           },
           {
             "type": "p",
@@ -672,11 +672,11 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "<span class=\"kt\">Propaganda</span>, information spread to make people think or act a certain way, told people why to fight and whom to hate. There were recruiting posters, some printed by governments and some by private publishers, like Britain's \"Britons: Lord Kitchener Wants You\" of 1914 and America's \"I Want You for U.S. Army\" of 1917, after the United States joined the war. There were pamphlets, speeches and stories of the enemy's crimes. In September 1914 Britain's government secretly asked famous writers, among them Arthur Conan Doyle, Thomas Hardy and H. G. Wells, to write for the cause, and it published their work through ordinary publishers so that readers would not know the government was behind it."
+            "html": "<span class=\"kt\">Propaganda</span>, information spread to make people think or act a certain way, told people why to fight and whom to hate. There were recruiting posters, some printed by governments and some by private publishers, like Britain's \"Britons: [Lord Kitchener] Wants You\" of 1914 and America's \"I Want You for U.S. Army\" of 1917, after the United States joined the war. There were pamphlets, speeches and stories of the enemy's crimes. In September 1914 Britain's government secretly asked famous writers, among them Arthur Conan Doyle, Thomas Hardy and H. G. Wells, to write for the cause, and it published their work through ordinary publishers so that readers would not know the government was behind it."
           },
           {
             "type": "p",
-            "html": "Media and art were put to work too. Newspapers printed what the censors allowed. In August 1916 Britain released an official film, <em>The Battle of the Somme</em>, made with the army's permission; by one estimate about 20 million people in Britain saw it in six weeks, close to half the population, and some of its scenes were staged. Governments paid artists to paint the war, and from 1916 Britain sent official war artists to the front."
+            "html": "Media and art were put to work too. Newspapers printed what the censors allowed. In August 1916 Britain released an official film, <em>The Battle of the Somme</em>, made with the army's permission; by one estimate it sold about 20 million tickets in Britain in six weeks, and some of its scenes were staged. Governments paid artists to paint the war, and from 1916 Britain sent official war artists to the front."
           },
           {
             "type": "p",
@@ -703,7 +703,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "Colonial governments mobilized people with the same tools as at home, and with one more: force. Some men volunteered for the pay. Many were taken by chiefs and officials who had quotas to fill. Governments also used promises. In 1918 France sent Blaise Diagne, Senegal's deputy and the first Black African elected to France's Chamber of Deputies, to recruit in West Africa, and tens of thousands joined in a few months, on promises of citizenship and better treatment."
+            "html": "Colonial governments mobilized people with some of the same tools as at home, pay, appeals and promises, and they leaned much harder on force. Some men volunteered for the pay. Many were taken by chiefs and officials who had quotas to fill. Governments also used promises. In 1918 France sent Blaise Diagne, Senegal's deputy and the first Black African elected to France's Chamber of Deputies, to recruit in West Africa, and tens of thousands joined in a few months, on promises of better treatment for soldiers and their families, and French citizenship for some decorated veterans."
           },
           {
             "type": "p",
@@ -739,7 +739,7 @@ module.exports = {
         }
       }
     ],
-    "takeaway": "The powers expected a <strong>short war</strong>. Instead, rifles, machine guns, artillery, wire and railways made defense stronger than attack, the front froze into <strong>trench warfare</strong>, and the generals fought by <strong>attrition</strong>: 57,470 British casualties on the Somme's first day. Each weapon built to break the deadlock (<strong>gas, tanks, aircraft, U-boats</strong>) added its own dead: about 9 million soldiers killed. So governments mobilized everything for the <strong>first total war</strong>: conscription, munitions factories, rationing, war bonds and censorship at home; <strong>propaganda, art, media and intensified nationalism</strong> to win minds; and soldiers, workers and carriers <strong>from the colonies</strong>, recruited by pay, force and promises. War changed from a contest of armies to a contest of whole societies. Empire and nationalism kept going.",
+    "takeaway": "The powers expected a <strong>short war</strong>. Instead, rifles, machine guns, artillery, wire and railways made defense stronger than attack, the front froze into <strong>trench warfare</strong>, and the generals fought by <strong>attrition</strong>: 57,470 British casualties on the Somme's first day. Each weapon of the war (<strong>gas, aircraft, U-boats</strong>, and tanks to cross the wire) added its own dead: about 9 million soldiers killed. So governments mobilized everything for the <strong>first total war</strong>: conscription, munitions factories, rationing, war bonds and censorship at home; <strong>propaganda, art, media and intensified nationalism</strong> to win minds; and soldiers, workers and carriers <strong>from the colonies</strong>, recruited by pay, force and promises. War changed from a contest of armies to a contest of whole societies. Empire and nationalism kept going.",
     "checkBadge": "Check Your Thinking",
     "checkTitle": "Three Questions, What Changed and What Kept Going",
     "questions": [
@@ -752,7 +752,7 @@ module.exports = {
       {
         "num": "02",
         "skill": "Continuity and Change",
-        "text": "Explain how new military technology led to more deaths in World War I. First explain why defense was stronger than attack. Then name ONE weapon built to break the deadlock and explain how it added to the dead.",
+        "text": "Explain how new military technology led to more deaths in World War I. First explain why defense was stronger than attack. Then name ONE other new weapon (gas, aircraft or the U-boat) and explain how it added to the dead.",
         "placeholder": "Defense was stronger than attack because... so... One new weapon was... It added to the dead because..."
       },
       {

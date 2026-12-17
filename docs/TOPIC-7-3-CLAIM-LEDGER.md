@@ -167,3 +167,32 @@ Quotations (Bryce, Gandhi, Owen), picture credits and the main figures reported 
 | U4 | "Soldiers ... were told they would be home by Christmas": who told them is loose | ACCEPTED as narrowing: "many soldiers ... expected to be home by Christmas", on the reading and slide 6 notes. |
 | U5 | "The wars Europe remembered had been short" ignores the Crimean War | ACCEPTED as narrowing: "the wars the great powers had fought most recently", with 1866 and 1870 named. |
 
+### Pass 3, page truth, readability, CED alignment, ownership (fresh reviewer, cheaper model)
+
+| # | Finding | Disposition |
+|---|---|---|
+| 1 | "An attacker had men on foot" ignores the attacker's own artillery, which slide 9 and the deep reading describe | ACCEPTED. The reading, lecture card II, slide 8 and its notes now say the attacker shelled first, the shelling rarely cut all the wire or killed all the defenders, and then the men crossed on foot. |
+| 2 | First & 10 question 2 and Checkpoint 1 invite tanks, which the page never connects to deaths, and call U-boats a weapon "built to break the deadlock" | ACCEPTED. Both prompts now list gas, aircraft or the U-boat; the section 3 opening and the takeaway no longer say every weapon was "built to break the deadlock". |
+| 3 | "Britons: Lord Kitchener Wants You" is quoted as the poster's words, but the poster shows Kitchener's face, not his name | ACCEPTED. Now "Britons: [Lord Kitchener] Wants You" on every surface, brackets as the course uses them for glosses; slide 15's notes explain the brackets. |
+| 4 | Slide 17 projects a finished answer to First & 10 question 3 | REJECTED a third time, for the same reason (pass 1 #2, pass 2 #1): the reading and its questions come before the deck in the class order, and slide 17 is the 3.B model; the practice task is the Gandhi Skill Builder. Listed for Jeff in the report as a teaching choice he may overrule. |
+| 5 | Deep reading section 04 still carries Paris, Versailles and a 7.6 note | ACCEPTED. The 7.6 paragraph is cut; the armistice misconception note and the closing card now end at "the peace settlement is Topic 7.5's". How the war ended stays, as in pass 2 #4. |
+| 6 | Slide 18 stamps China's wage contracts with Topic 7.5, which does not take them up | ACCEPTED. China's Kept? cell reads "A contract, not a promise"; the open stamp and the note say "7.5 and Unit 8", as the story map does. East Africa's "No promise recorded" stays: it reports the record, not a claim. |
+| 7 | "Colonial governments mobilized people with the same tools as at home, and with one more: force" has no colonial propaganda example on the page | ACCEPTED. Now "some of the same tools as at home, pay, appeals and promises, and they leaned much harder on force", each shown on the page. |
+| 8 | Evidence Lab alt text describes sandbags the trench photograph does not show | ACCEPTED, confirmed by eye: log and plank walls, one soldier on the fire step with his rifle, others asleep. |
+| 9 | Slide 11 lists disease as both a change and a continuity | REJECTED. "Before: disease often killed more than wounds" and "Kept going: disease still killed" are consistent continuity-and-change: the share changed on the Western Front, the killer did not go away. |
+| 10 | The lesson page tags KC-6.2.IV.A.i "Governance"; the CED gives 7.3 one thematic focus, TEC | ACCEPTED under the CED rule: the tag dated from the first scaffold (a46bb345) and is now "Technology and Innovation". |
+| 11 | Deep reading vocabulary and cross-topic hooks | REJECTED beyond pass 2's glosses: the deep-reading series register, optional reading. |
+
+### Pass 3, history (fresh reviewer, default model)
+
+Quotations (Bryce, Gandhi, Owen), captions and the main figures reported verified again.
+
+| # | Finding | Disposition |
+|---|---|---|
+| 1 | Slide 18's East Africa row says no promise and only force, but carriers were taken on for wages set down in law (Hay and Burke 2025, p. 27 and n. 9; the Kenya ordinance on distributing unclaimed pay, 1918) | ACCEPTED. How: force and pay; offered: "Wages, though most were taken by force"; kept: "Much pay went unclaimed" (the same source's unclaimed-pay legislation). |
+| U1 | Diagne's 1918 recruits were not generally promised citizenship; the January 1918 decrees gave benefits, and citizenship to some decorated veterans | ACCEPTED as narrowing on the First & 10, slide 18 and its notes, and the story draft. Agrees with the Diagne row's own source (Chemins de mémoire). |
+| U2 | "First Black African elected to France's Chamber of Deputies" leans on the body's name | REJECTED. The reviewer calls it defensible and it is the standard description (Britannica); narrowed already in pass 1. |
+| U3 | "About 20 million people ... close to half the population" overreads an attendance estimate that counts repeat viewings | ACCEPTED. "Sold about 20 million tickets ... by one estimate" on every surface; "close to half the population" removed. |
+| U4 | BeSurreal says the writers, Hardy among them, "agreed" to write; Hardy's part is less certain | ACCEPTED as narrowing: "Most of them agreed to write for the war". |
+| U5 | Model answer's "more than a million British women into war work" is not a figure the course teaches | ACCEPTED. Now the course's "almost a million British women into making munitions". |
+

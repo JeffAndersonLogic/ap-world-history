@@ -406,7 +406,7 @@ window.BEHISTORICAL_TEACHING = {
       kc: 'KC-6.1.III.C.i', title: 'Defense was stronger than attack.',
       footer: 'So the armies **dug in**, and tried to win by **attrition**: wear the enemy down until he ran out of men.',
       template: {
-        attacker: { label: 'The attacker', has: ['Men on foot', 'Rifles and bayonets', 'Walking pace'] },
+        attacker: { label: 'The attacker', has: ['Artillery to start', 'Then men on foot', 'Walking pace'] },
         defender: { label: 'The defender', tools: ['Machine guns', 'Quick-firing artillery', 'Rifles', 'Barbed wire', 'Railways behind the line'] },
         gap: 'No man\'s land',
         stats: [
@@ -427,7 +427,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         land: [
           'This is why the front froze, and it is the mechanism behind the second Key Concept. By 1914 a defender had weapons that killed at long range and fast: rifles that fired again and again, machine guns that could fire hundreds of bullets a minute, and quick-firing artillery that could drop shells on ground it had already measured. Barbed wire in front of the trenches held attackers still where the guns were aimed. Railways behind the line brought fresh soldiers to a threatened spot faster than an attacker could walk there.',
-          'An attacker had men on foot, crossing open ground: no man\'s land, the strip between the two lines. So an attack could take a trench, sometimes a second, but not break through before the defender\'s reserves arrived. The armies dug in, and the war became a stalemate.',
+          'An attacker shelled the enemy first, but the shelling rarely cut all the wire or killed all the defenders; then its men crossed open ground on foot: no man\'s land, the strip between the two lines. So an attack could take a trench, sometimes a second, but not break through before the defender\'s reserves arrived. The armies dug in, and the war became a stalemate.',
           'The generals\' answer was attrition: wear the enemy down until he ran out of men. That is where the casualties came from. Most wounds were caused by artillery shells, not by machine-gun bullets.'
         ],
         ask: 'Why could an attack take one trench but not break through?',
@@ -650,7 +650,7 @@ window.BEHISTORICAL_TEACHING = {
           'Propaganda + art: the KC\'s strategies at work'
         ],
         land: [
-          'Both pictures are real posters. On the left, Britain\'s "Britons: Lord Kitchener Wants You", 1914, printed by permission of the magazine London Opinion from Alfred Leete\'s cover design; its footer says so. It was not one of the government\'s numbered recruiting posters, but it was made while Britain had no conscription (until 1916), when the army had to persuade men to volunteer. The words "Your Country Needs You" belong to a different version; name each poster by its own words.',
+          'Both pictures are real posters. On the left, Britain\'s "Britons: [Lord Kitchener] Wants You", 1914 (the poster shows Kitchener\'s face where his name would go, so the course puts the name in brackets), printed by permission of the magazine London Opinion from Alfred Leete\'s cover design; its footer says so. It was not one of the government\'s numbered recruiting posters, but it was made while Britain had no conscription (until 1916), when the army had to persuade men to volunteer. The words "Your Country Needs You" belong to a different version; name each poster by its own words.',
           'On the right, James Montgomery Flagg\'s "I Want You for U.S. Army", 1917, made after the United States entered the war. Do not put it in 1914.',
           'Both use the same move: a famous figure looking out and pointing at the viewer. Both are propaganda and art at once, made to mobilize men: the American one by the U.S. Army itself, the British one by a private printer from a magazine cover.'
         ],
@@ -680,7 +680,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         land: [
           'The picture is an AI reconstruction, labeled on the slide: a British cinema audience in 1916 watching a war film, with a pianist beside the screen, since films were silent. It is a scene, not evidence.',
-          'In August 1916 Britain\'s official film The Battle of the Somme, shot by two cameramen with the army, opened in cinemas across Britain. By one estimate about 20 million people saw it in its first six weeks, close to half the population. Some of its scenes were staged behind the lines.',
+          'In August 1916 Britain\'s official film The Battle of the Somme, shot by two cameramen with the army, opened in cinemas across Britain. By one estimate it sold about 20 million tickets in its first six weeks. Some of its scenes were staged behind the lines.',
           'It is media as a government strategy: the government decided what the people at home would see of the war. Surprisingly, it showed British dead and wounded too; audiences came to see where their sons and brothers were.'
         ],
         ask: 'Why would a government show its own people a film of a battle where so many of its soldiers died?',
@@ -729,14 +729,14 @@ window.BEHISTORICAL_TEACHING = {
       kc: 'KC-6.2.IV.A.i', title: 'What the empires asked, and what they promised.',
       template: {
         columns: { promised: 'What was offered', after: 'Kept?' },
-        openLabel: 'Topic 7.5',
+        openLabel: '7.5 and Unit 8',
         rows: [
           { place: 'India', who: 'British Empire', asked: 'About **1.4 million** served; about a million overseas', how: ['pay', 'quota', 'nation'], promised: '1917: "gradual" **self-government**', key: true },
-          { place: 'French West Africa', who: 'French Empire', asked: 'About **200,000** soldiers; about 134,000 in Europe', how: ['force', 'quota', 'promise'], promised: '1918: citizenship and better treatment' },
-          { place: 'China', who: 'Not a colony', asked: 'About **140,000** workers behind the lines in France', how: ['pay'], promised: 'Wages, under contract' },
-          { place: 'East Africa', who: 'British Empire', asked: 'Hundreds of thousands of carriers; **tens of thousands** died', how: ['force'], promised: 'No promise recorded', after: 'Nothing to keep' }
+          { place: 'French West Africa', who: 'French Empire', asked: 'About **200,000** soldiers; about 134,000 in Europe', how: ['force', 'quota', 'promise'], promised: '1918: better treatment; citizenship for some' },
+          { place: 'China', who: 'Not a colony', asked: 'About **140,000** workers behind the lines in France', how: ['pay'], promised: 'Wages, under contract', after: 'A contract, not a promise' },
+          { place: 'East Africa', who: 'British Empire', asked: 'Hundreds of thousands of carriers; **tens of thousands** died', how: ['force', 'pay'], promised: 'Wages, though most were taken by force', after: 'Much pay went unclaimed' }
         ],
-        note: 'Whether the promises were kept is the story of **Topic 7.5**.'
+        note: 'Whether the promises were kept is the story of **Topic 7.5** and **Unit 8**.'
       },
       notes: {
         minutes: 3,
@@ -751,7 +751,7 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'The Key Concept says governments mobilized populations "both in the home countries and the colonies." The great powers were empires (7.2), and they used their colonies\' people as soldiers and workers.',
           'India sent about a million soldiers and non-combatants overseas, to France, East Africa, Gallipoli, Egypt and Mesopotamia; in all, about 1.4 million Indians served. France recruited about 200,000 soldiers from French West Africa, the tirailleurs sénégalais, about 134,000 of whom fought in Europe, and many thousands more from Indochina and North Africa. Britain and France brought about 140,000 workers from China, which was not a colony, to work behind the lines in France.',
-          'Read the "how" column. Some soldiers volunteered for pay; many were taken by chiefs and officials who had quotas to fill. Governments also used promises: in 1918 France sent Blaise Diagne, the first Black African elected to France\'s Chamber of Deputies, to recruit in West Africa, and tens of thousands joined in a few months on promises of citizenship and better treatment. In August 1917 Britain announced "the gradual development of self-governing institutions" in India.',
+          'Read the "how" column. Some soldiers volunteered for pay; many were taken by chiefs and officials who had quotas to fill. Governments also used promises: in 1918 France sent Blaise Diagne, the first Black African elected to France\'s Chamber of Deputies, to recruit in West Africa, and tens of thousands joined in a few months on promises of better treatment for soldiers and their families, and French citizenship for some decorated veterans. In August 1917 Britain announced "the gradual development of self-governing institutions" in India.',
           'The last column stays open: whether the promises were kept is 7.5\'s story, and Unit 8\'s.'
         ],
         ask: 'Which way of getting people to serve surprises you most, and why would an empire need more than one?',
