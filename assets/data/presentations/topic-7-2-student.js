@@ -180,7 +180,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "November 1911",
-            "text": "Germany takes French land in central Africa; **France takes Morocco**."
+            "text": "Germany gets French land in central Africa and lets **France take Morocco**."
           }
         ],
         "visual": {
@@ -688,8 +688,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "The empires",
-            "change": "August and September",
-            "connection": "**India, Canada, Australia, New Zealand** and **South Africa** join Britain's war. Fighting in German **Togoland**."
+            "change": "From 4 August",
+            "connection": "**India, Canada, Australia, New Zealand** and **South Africa** at war with Britain. Fighting in German **Togoland**."
           },
           {
             "label": "Beyond Europe",

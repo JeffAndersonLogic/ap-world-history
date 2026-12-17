@@ -407,7 +407,7 @@ window.BEHISTORICAL_TEACHING = {
           { label: '1905', text: 'The Kaiser lands at **Tangier** and backs Morocco\'s independence.' },
           { label: '1906', text: 'At a conference at Algeciras, **Britain backs France**.' },
           { label: '1 July 1911', key: true, text: 'A German gunboat, the **Panther**, anchors off **Agadir**.' },
-          { label: 'November 1911', text: 'Germany takes French land in central Africa; **France takes Morocco**.' }
+          { label: 'November 1911', text: 'Germany gets French land in central Africa and lets **France take Morocco**.' }
         ]
       },
       notes: {
@@ -725,7 +725,7 @@ window.BEHISTORICAL_TEACHING = {
           'An AI reconstruction of a telegraph room, labeled',
           'The telegram\'s own words, cut marked',
           'Berlin leaves the decision on Serbia to Vienna',
-          'And promises to stand by it, and leaves the decision to Vienna',
+          'And promises to stand by it',
           'Why historians call it a blank check'
         ],
         land: [
@@ -735,7 +735,7 @@ window.BEHISTORICAL_TEACHING = {
           'Which cause is this? The web of promises: an alliance turned into backing for a decision the ally would make alone.'
         ],
         ask: 'What does this telegram leave to Vienna, and what does it promise?',
-        listenFor: 'It leaves the decision about Serbia to Austria-Hungary, and promises that Germany will stand by Austria-Hungary and leaves the decision about Serbia to Vienna.',
+        listenFor: 'It leaves the decision about Serbia to Austria-Hungary, and it promises that Germany will faithfully stand by Austria-Hungary.',
         ap: 'Sourcing: a government\'s own telegram, written to an ally, meant to reassure.'
       }
     },
@@ -810,7 +810,7 @@ window.BEHISTORICAL_TEACHING = {
       template: {
         levels: [
           { label: 'Europe', change: '28 July to 4 August', connection: 'Every great power in Europe but **Italy** at war.' },
-          { label: 'The empires', change: 'August and September', connection: '**India, Canada, Australia, New Zealand** and **South Africa** join Britain\'s war. Fighting in German **Togoland**.' },
+          { label: 'The empires', change: 'From 4 August', connection: '**India, Canada, Australia, New Zealand** and **South Africa** at war with Britain. Fighting in German **Togoland**.' },
           { label: 'Beyond Europe', change: '23 August and late October', connection: '**Japan** declares war; later takes Germany\'s base in China and north Pacific islands. The **Ottoman Empire**, Germany\'s secret ally, enters the war.' }
         ]
       },
