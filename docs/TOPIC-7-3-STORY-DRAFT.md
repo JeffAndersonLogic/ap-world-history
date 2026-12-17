@@ -2,6 +2,8 @@
 
 **Status: Delegated to the independent reviewer loop (Jeff's standing rule of 2026-10-12).**
 
+**Resume here (2026-12-17):** Phases 1 to 8 are built and pushed. Phase 9 review pass 1 (page truth on the cheaper model, history on the default model) is running against a packet captured after commit "two slide layout fixes". Next: log pass 1 findings in the claim ledger, fix the supported ones, then a fresh pass. The readings-golden fingerprint moves only after the loop is clean.
+
 Drafted 2026-12-17 from the CED source file, for the build Jeff started with "Build BeHistorical 7.3.
 Create 5-6 photorealistic cinematic historical recreations that minimize repetition and are
 historically accurate. Also come up with 5 new templates for the presentation. Be creative and tell me
