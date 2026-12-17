@@ -240,7 +240,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         land: [
           'No notes. Take fast answers and do not reteach.',
-          'Accept: unequal treaties, treaty ports, spheres of influence, special rights for foreigners, loans (6.5); Taiwan, given to Japan by treaty after China lost the war of 1894 to 1895 (6.2); Britain, France, the Netherlands, Germany, Portugal, the United States (Unit 6).',
+          'Accept: unequal treaties, treaty ports, spheres of influence, special rights for foreigners, loans (6.5); Taiwan, given to Japan by treaty after China lost the war of 1894 to 1895 (6.2); Britain, France, the Netherlands, Germany, the United States (Unit 6).',
           'Prompt 1 sets up the pressure from outside on the Qing. Prompt 2 sets up the defeat that came before the Boxer War. Prompt 3 is KC-6.2.I\'s starting point.'
         ],
         ask: 'If foreign powers could force their terms on China, what did that do to the Qing court\'s standing with its own people?',
@@ -482,7 +482,7 @@ window.BEHISTORICAL_TEACHING = {
           'Porfirio Díaz had held power, with one four-year break, since 1876. He brought order and railways. Foreign investors, many from the United States and Britain, put well over a billion dollars into Mexico\'s railways, mines and oil. The gains went to a few. Huge estates called haciendas swallowed village land, and by 1910 most rural families owned no land of their own.',
           'The political crisis is the Key Concept\'s phrase: a moment when people stop accepting the government\'s right to rule. In 1910 Díaz was eighty. When Francisco Madero, a wealthy reformer, ran against him, Díaz had him arrested and declared himself the winner again. Madero escaped to Texas and called for a revolt to begin on 20 November 1910. By May 1911 Díaz had resigned and left Mexico.',
           'The revolution did not stop with a new president. In the south Emiliano Zapata led villagers who wanted their land back, under the cry "Land and Liberty." In the north Pancho Villa raised armies of ranch hands, miners and farmers. Leaders fought each other for most of a decade, and the census of 1921 counted more than 800,000 fewer Mexicans than the census of 1910.',
-          'The photograph is a posed studio portrait of Zapata from 1914. He chose how he appeared: what does he want the viewer to see?'
+          'The photograph is a posed studio portrait of Zapata, said to date from 1914. Ask how it presents him, and whether we can know who chose it: what does the picture want the viewer to see?'
         ],
         ask: 'What was the political crisis, and why did it start a revolution rather than just a change of president?',
         listenFor: 'The stolen election of 1910. It became a revolution because the anger underneath was about land and who got the gains, so the fighting went on after Díaz left.',
@@ -574,7 +574,7 @@ window.BEHISTORICAL_TEACHING = {
           'In February 1917 by Russia\'s old calendar (March by ours), women workers in Petrograd marched for bread. Strikes spread, and soldiers sent to stop the crowds joined them instead. Within days Nicholas II gave up the throne, and more than three hundred years of Romanov rule were over. That revolution was not communist.',
           'A Provisional Government, meant to rule until an elected assembly could meet, took over. It kept Russia in the war and put off giving land to the peasants. Lenin\'s Bolsheviks promised "Peace, Land, and Bread." In October 1917 (November by our calendar) they seized power in Petrograd: the communist revolution of the Key Concept.',
           'In March 1918 Lenin made peace with Germany and gave up huge lands to get it. The Bolsheviks then won a long civil war, and by the end of 1922 most of the old empire\'s land was back under one government in Moscow, the Soviet Union.',
-          'The photograph, by Viktor Bulla, is Nevsky Prospekt in Petrograd on 4 July 1917 (17 July by our calendar): a crowd scatters as troops open fire, between the two revolutions. It shows how unstable the months of the Provisional Government were. Name what it shows and do not dwell on it.'
+          'The photograph, by Viktor Bulla, is Nevsky Prospekt in Petrograd on 4 July 1917 (17 July by our calendar): a crowd scatters under fire, between the two revolutions. It shows how unstable the months of the Provisional Government were. Name what it shows and do not dwell on it.'
         ],
         ask: 'Which of the two revolutions was communist, and what happened between them?',
         listenFor: 'October. Between them the Provisional Government kept fighting the war and put off land reform, which gave the Bolsheviks their promise.',
@@ -662,7 +662,7 @@ window.BEHISTORICAL_TEACHING = {
           'Answers the learning objective'
         ],
         land: [
-          'This is the objective\'s answer in one picture. The change: four old orders, three of them dynasties, gave way to states that claimed to rule for the people, the nation or the workers instead of for a family.',
+          'This is the objective\'s answer in one picture. The change: four old orders, three of them dynasties, gave way to states that claimed to rule for the people, the nation or the workers instead of for a ruling family or one strongman.',
           'The continuity: strong rulers and armies held power in all four; foreign pressure went on (foreign privileges in China, foreign oil companies in Mexico, mandates over the Arab lands); and Britain and France ruled more land after the war than before it.'
         ],
         ask: 'Name one thing that kept going in all four.',
@@ -677,7 +677,7 @@ window.BEHISTORICAL_TEACHING = {
       template: {
         rows: [
           { name: 'Qing China', years: '1644 to 1912', inside: 'Reforms trained the rebels; railway protests', outside: 'Unequal treaties; the Boxer **indemnity**', fell: '1912', next: 'A **republic**, then warlords', kept: 'Generals with armies; foreign privileges' },
-          { name: 'Díaz\'s Mexico', years: '1876 to 1911', inside: 'Landless villagers; a **stolen election**', outside: 'Foreign owners of railways, mines, oil', fell: '1911', next: 'Revolution; the **Constitution of 1917**', kept: 'Generals in power; big estates into the 1930s' },
+          { name: 'Díaz\'s Mexico', years: '1876 to 1911', inside: 'Landless villagers; a **stolen election**', outside: 'Foreign money in railways, mines, oil fed the anger', fell: '1911', next: 'Revolution; the **Constitution of 1917**', kept: 'Generals in power; big estates into the 1930s' },
           { name: 'Romanov Russia', years: '1613 to 1917', inside: 'A tsar who ruled alone; land-hungry peasants', outside: 'Defeat by Japan; the **First World War**', fell: '1917', next: 'The **Bolsheviks**; the Soviet Union', kept: 'Rulers no one could vote out; a secret police' },
           { name: 'Ottoman Empire', years: 'about 1300 to 1922', inside: 'Peoples who wanted nations; the **Young Turks**', outside: 'Foreign control of its debt; lost wars', fell: '1922', next: 'The Republic of **Turkey**; Arab lands as mandates', kept: 'Ottoman officers in charge; foreign rule in Arab lands' }
         ]
@@ -709,7 +709,7 @@ window.BEHISTORICAL_TEACHING = {
         modules: [
           { code: 'Module 05', name: 'Skill Builder', note: 'Put one fall inside its bigger story.', url: '../unit-7/lesson-7-1-shifting-power.html#modules' },
           { code: 'Module 06', name: 'Checkpoint 1', note: 'On your own, no coach.', url: '../unit-7/lesson-7-1-shifting-power.html#modules' },
-          { code: 'Module 07', name: 'Evidence Lab', note: 'Pictures and documents from four falls.', url: '../unit-7/lesson-7-1-shifting-power.html#modules' },
+          { code: 'Module 07', name: 'Evidence Lab', note: 'Pictures and documents from China, Russia and Mexico.', url: '../unit-7/lesson-7-1-shifting-power.html#modules' },
           { code: 'Module 10', name: 'Checkpoint 2', note: 'Draft, work with Socrates, revise.', url: '../unit-7/lesson-7-1-shifting-power.html#modules' }
         ]
       },

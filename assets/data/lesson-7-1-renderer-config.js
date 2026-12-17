@@ -49,7 +49,7 @@
   lesson.map = {
     ...lesson.map,
     key: [
-      { label: 'Who sat on top in 1900', detail: 'Britain, France, Germany, the other industrial powers of Western Europe and the United States held colonies on every inhabited continent. This is KC-6.2.I: in 1900 the West dominated the global political order.' },
+      { label: 'Who sat on top in 1900', detail: 'Britain, France, Germany, the other industrial powers of Western Europe and the United States held colonies on every inhabited continent. This is KC-6.2.I: in 1900 the West dominated the global political order. By 1900 the United States had also taken the Philippines, Guam, Puerto Rico and Hawaii, which this map of early 1898 still shows as Spanish or independent.' },
       { label: 'Four old orders beside them', detail: 'Find Qing China, the Russian Empire, the Ottoman Empire and Mexico. Three were huge land-based empires ruled by dynasties; Mexico was a republic ruled for decades by one man, Porfirio Díaz. All four fell between 1911 and 1923.' },
       { label: 'Where the pressure from outside came from', detail: 'Look at who surrounds each one: foreign powers along China\'s coast, Japan to Russia\'s east, European powers around the Ottoman lands, the United States to Mexico\'s north. Then ask what pressure each faced from inside.' },
       { label: 'What one year cannot show', detail: 'This is a modern map drawn from the borders of 1898. It shows where power sat at the start, not what came next: by 1923 China and Turkey were republics, Russia was a Soviet state, and Britain and France ruled the Ottomans\' Arab lands.' }
@@ -106,7 +106,7 @@
     },
     {
       title: 'Checkpoint 2: What Changed, What Kept Going',
-      subtitle: 'Checks Learning Targets 2 and 3 and Success Criteria 2 and 3.',
+      subtitle: 'Checks Learning Target 2 and Success Criterion 2 if you choose Russia, or Learning Target 3 and Success Criterion 3 if you choose Mexico.',
       cardDesc: 'A political crisis becomes a revolution in Russia or Mexico: what changed, and what kept going.',
       skill: 'Continuity and Change',
       learningTargets: [lesson.learningTargets[1].target, lesson.learningTargets[2].target],
@@ -133,8 +133,8 @@
       title: 'Empires and colonies of the world, 1898',
       url: '../assets/images/commons/world-1898-empires-colonies-territory-8ea39f.png',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:World_1898_empires_colonies_territory.png',
-      caption: 'Reference map of imperial holdings at the turn of the twentieth century. A modern reconstruction from historical borders, not a map drawn in 1898.',
-      prompt: 'NOTICE which powers hold territory on more than one continent. INFER what that distribution implies about where power sat in 1900. What claim can this map anchor, and what can a snapshot of one year not show about direction of change?'
+      caption: 'Reference map of imperial holdings in early 1898, just before the Spanish-American War. A modern reconstruction from historical borders, not a map drawn in 1898.',
+      prompt: 'NOTICE which powers hold territory on more than one continent. INFER what that distribution implies about where power sat as the century turned. What claim can this map anchor, and what can a snapshot of one year not show about direction of change?'
     },
     {
       title: 'The Boxer Rebellion',
@@ -155,7 +155,7 @@
       url: '../assets/images/commons/emiliano-zapata-1914-1e927e.jpg',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:Emiliano_Zapata,_1914.jpg',
       caption: 'A posed studio portrait of Emiliano Zapata, said to date from 1914; its Wikimedia Commons page names no archive or photographer. A posed portrait, not a candid record.',
-      prompt: 'NOTICE how Zapata has chosen to dress and pose for this studio portrait. INFER what audience that presentation is aimed at. Why does a posed portrait tell us more about how a leader wanted to be seen than about the land reform he fought for?'
+      prompt: 'NOTICE how Zapata is dressed and posed in this studio portrait. INFER what image of him the photograph presents, and say what you cannot know about who chose it. Why does a posed portrait tell us more about how a leader was meant to be seen than about the land reform he fought for?'
     },
     {
       title: 'The Decree on Land, Russia, 1917',

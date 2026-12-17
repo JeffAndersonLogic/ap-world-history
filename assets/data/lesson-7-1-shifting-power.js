@@ -189,7 +189,7 @@ window.BEHISTORICAL_LESSON = {
       {
         title: "What Changed, What Kept Going",
         bullets: [
-          "This topic's reasoning move is **continuity and change**. Changed: four old orders gave way to states that claimed to rule for the people, the nation or the workers instead of for a family.",
+          "This topic's reasoning move is **continuity and change**. Changed: four old orders gave way to states that claimed to rule for the people, the nation or the workers instead of for a ruling family or one strongman.",
           "Kept going: **strong rulers and armies**, **foreign pressure**, and the West on top. Britain and France ruled more land after the war than before it.",
           "For every fall, ask both questions: **what changed, and what kept going?** The answers are how you explain change in a state after 1900."
         ],
@@ -204,11 +204,11 @@ window.BEHISTORICAL_LESSON = {
   },
 
   map: {
-    title: "Map: The World Order in 1900",
+    title: "Map: Empires and Colonies, Early 1898",
     url: "../assets/images/commons/world-1898-empires-colonies-territory-8ea39f.png",
     sourceUrl: "https://commons.wikimedia.org/wiki/File:World_1898_empires_colonies_territory.png",
     caption: "A modern map of empires and colonies drawn from the borders of 1898, at the start of the century this unit covers.",
-    intro: "Use the map to see where power sat in 1900, and to find the four old orders this topic follows: Qing China, the Russian Empire, the Ottoman Empire and Mexico.",
+    intro: "Use the map to see where power sat as the century turned (it shows early 1898, before the United States took colonies overseas), and to find the four old orders this topic follows: Qing China, the Russian Empire, the Ottoman Empire and Mexico.",
     prompt: "Find the Qing, Russian and Ottoman empires and Mexico. For each, name one neighbor or foreign power that could press on it from outside. Then use what you know from the reading: by 1923, what had changed on this map, and what had not?",
     notes: [
       "In 1900 the **West dominated the global political order**: industrial powers held colonies on every inhabited continent.",
@@ -268,7 +268,7 @@ window.BEHISTORICAL_LESSON = {
 
   primarySource: {
     title: "Primary Source: Lenin's April Theses (1917)",
-    intro: "Lenin returned to Petrograd in April 1917, weeks after the February Revolution had forced the tsar out. Most socialists were willing to work with the new Provisional Government. Lenin was not. His theses, published in the Bolshevik newspaper Pravda on 7 April 1917, laid out the program that carried his party to power in October. The lines below are quoted word for word from the English translation in Lenin's Collected Works, Volume 24 (Progress Publishers, 1964), as published on marxists.org; an ellipsis marks words left out.",
+    intro: "Lenin returned to Petrograd in April 1917, weeks after the February Revolution had forced the tsar out. Most socialists were willing to work with the new Provisional Government. Lenin was not. His theses, published in the Bolshevik newspaper Pravda on 7 April 1917 (20 April by our calendar), laid out the program that carried his party to power in October. The lines below are quoted word for word from the English translation in Lenin's Collected Works, Volume 24 (Progress Publishers, 1964), as published on marxists.org; an ellipsis marks words left out. Some words to know: a soviet was a council elected by workers or soldiers; Lvov was the head of the Provisional Government; \u201crevolutionary defencism\u201d meant going on fighting the war to defend the new, free Russia.",
     text: "1) In our attitude towards the war, which under the new [provisional] government of Lvov and Co. unquestionably remains on Russia's part a predatory imperialist war owing to the capitalist nature of that government, not the slightest concession to \u201crevolutionary defencism\u201d is permissible. ... 3) No support for the Provisional Government; the utter falsity of all its promises should be made clear ... 4) ... we preach the necessity of transferring the entire state power to the Soviets of Workers' Deputies, so that the people may overcome their mistakes by experience. ... 6) ... Confiscation of all landed estates. Nationalisation of all lands in the country, the land to be disposed of by the local Soviets of Agricultural Labourers' and Peasants' Deputies.",
     questions: [
       "What does Lenin say about the war and about the Provisional Government, and why would those words appeal to soldiers and peasants in 1917?",

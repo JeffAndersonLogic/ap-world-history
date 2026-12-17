@@ -498,7 +498,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "name": "Díaz's Mexico",
             "years": "1876 to 1911",
             "inside": "Landless villagers; a **stolen election**",
-            "outside": "Foreign owners of railways, mines, oil",
+            "outside": "Foreign money in railways, mines, oil fed the anger",
             "fell": "1911",
             "next": "Revolution; the **Constitution of 1917**",
             "kept": "Generals in power; big estates into the 1930s"
@@ -546,7 +546,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "code": "Module 07",
             "name": "Evidence Lab",
-            "note": "Pictures and documents from four falls.",
+            "note": "Pictures and documents from China, Russia and Mexico.",
             "url": "../unit-7/lesson-7-1-shifting-power.html#modules"
           },
           {

@@ -156,3 +156,34 @@ The reviewer confirmed all three quoted documents against the printings they nam
 | 2 | BeInTheRoom's Order No. 1 link returns 404 | Fixed: `marxists.org/history/ussr/government/1917/03/01.htm`, checked 200 with the title "Petrograd Soviet: Order No. 1". The Library of Congress link refuses automated requests and needs a manual check. |
 | 3 | "Dated 1914 on its archive page": the Zapata file's Commons page names no archive, photographer or institution | Fixed: "said to date from 1914; its Wikimedia Commons page names no archive or photographer"; "during the Mexican Revolution" removed from the Evidence Lab caption. |
 | 4 | Deep reading credits stopping Kornilov "substantially" to Bolshevik-organized workers | Fixed: railway workers, soldiers talked out of marching by Soviet agitators, and armed workers, with Bolsheviks prominent among them (Rabinowitch, *The Bolsheviks Come to Power*). |
+
+### Pass 3 (2026-12-17): page truth, readability, CED and ownership reviewer (6 findings, plus 2 borderline items taken)
+
+| # | Finding | Disposition |
+|---|---|---|
+| 1 | Checkpoint 2 subtitle says it checks Targets 2 and 3, but the student writes about one country | Fixed: "Learning Target 2 and Success Criterion 2 if you choose Russia, or Learning Target 3 and Success Criterion 3 if you choose Mexico." |
+| 2 | Slide 18 module note: "Pictures and documents from four falls", but the Evidence Lab has no Ottoman item | Fixed: "Pictures and documents from China, Russia and Mexico." |
+| 3 | "Soviet", "revolutionary defencism" and Lvov reach students unexplained | Fixed: the Primary Source intro glosses all three; the First & 10 Russia section now says what the soviet was. |
+| 4 | April Theses date given only by the old calendar | Fixed: "7 April 1917 (20 April by our calendar)". |
+| 5 | BeReady takeaway and slide 17 put Mexico under "pressure from outside" as if it were an empire | Fixed: the takeaway scopes the inside-outside claim to the three empires and names Mexico's political crisis; slide 17 reads "Foreign money in railways, mines, oil fed the anger". |
+| 6 | Zapata prompt and slide 10 notes say Zapata chose his pose, which the record cannot show | Fixed: the prompt asks what the portrait presents and what we cannot know about who chose it; the notes say "said to date from 1914". |
+| 7 (borderline) | Slide 13 notes: "a crowd scatters as troops open fire" names who fired more surely than the picture can | Fixed: "a crowd scatters under fire". |
+| 8 (borderline) | "Fill in one row for each section" though section 1 has no row | Fixed: "one row for each of sections 2 to 5". |
+
+### Pass 3 (2026-12-17): history reviewer (9 findings, no misquotation)
+
+The reviewer confirmed the April Theses and the Decree on Land against marxists.org and the Constitution against the Branch translation in *The Mexican Review* (archive.org), and every caption against its Commons page.
+
+| # | Finding | Disposition |
+|---|---|---|
+| 1 | The map is titled and prompted as 1900, but it shows early 1898 (the United States holds nothing overseas) | Fixed: Module 01 titled "Map: Empires and Colonies, Early 1898"; its intro says so; the Evidence Lab caption reads "in early 1898, just before the Spanish-American War"; the map key adds that by 1900 the United States had taken the Philippines, Guam, Puerto Rico and Hawaii. |
+| 2 | Deep reading: Lausanne "recognized the Republic of Turkey", which was proclaimed three months later | Fixed: it recognized the new Turkish state; Ankara proclaimed the Republic three months later. |
+| 3 | "Lost control of their taxes" overstates the Debt Administration, which collected designated revenues | Fixed in the BeReady takeaway ("some of their taxes") and the deep reading ("a large share of its revenue"; "those revenues"). |
+| 4 | Deep reading: Order No. 1 framed as about the Provisional Government, which did not yet exist on 1 March | Fixed: it told soldiers to obey the Duma's military commission (and so, from the next day, the new government) only where that did not conflict with the Soviet. |
+| 5 | Lecture card 6 and slide 6 notes: the four old orders ruled "for a family", but Mexico was a republic | Fixed: "for a ruling family or one strongman" on both. |
+| 6 | Deep reading: the Capitulations exempted foreigners from tariffs | Fixed: exempted them from local courts and many taxes and capped the tariffs the empire could charge. |
+| 7 | Slide 2 notes accept Portugal as an industrial power | Fixed: Portugal dropped from the accept list. |
+| 8 | Slide 10 notes state the Zapata date as fact | Already fixed under page-truth finding 6. |
+| 9 | Deep reading: the Constitution put labor "in the state's hands to redistribute" | Fixed: "claimed land and oil for the nation to redistribute and wrote workers' rights into law". |
+
+Three full passes found defects, so under the stop rule one targeted fourth history pass follows, on the surfaces where pass 3 found them: the map, the deep reading's Ottoman and Russian sections, the BeReady takeaway, lecture card 6, and slides 2, 6, 10 and 17.

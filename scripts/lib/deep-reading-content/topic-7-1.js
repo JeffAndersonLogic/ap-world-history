@@ -98,7 +98,7 @@ module.exports = {
         ['Fiscal-military state', 'A state organized to raise the revenue its armed forces require, which is the thing all three empires in this chapter were failing to become.'],
         ['Indemnity', 'A payment imposed on a defeated state, which converts a lost war into a permanent budget item and forces further borrowing.'],
         ['Concession', 'A grant of economic rights, a railway, a mine, a customs stream, to a foreign power or company, usually given in exchange for a loan.'],
-        ['Capitulations', 'Treaty privileges exempting foreigners from local law and tariffs, which limited what an empire could tax and became a nationalist grievance.'],
+        ['Capitulations', 'Treaty privileges exempting foreigners from local courts and many taxes and capping the tariffs the empire could charge, which limited what an empire could tax and became a nationalist grievance.'],
         ['Sphere of influence', 'A region where one foreign power claims exclusive economic privileges without formally annexing it, the usual form of pressure on the Qing.']
       ]
     },
@@ -117,7 +117,7 @@ module.exports = {
           heading: 'The external factor: default, and what followed it',
           blocks: [
             { p: `The Ottoman state borrowed heavily in European markets from the <span class="num">1850</span>s, largely to pay for wars and the reorganization the wars demanded. In <span class="num">1875</span> it defaulted. What followed in <span class="num">1881</span> is the detail worth knowing: the <span class="kt">Ottoman Public Debt Administration</span>, a body run by representatives of the European bondholders, was given the right to collect specified Ottoman revenues directly, salt, tobacco, silk, stamps, fishing, and apply them to the debt.` },
-            { p: `State the mechanism plainly. A sovereign state's tax collectors now answered to foreign creditors for a substantial share of its income. At its height the Debt Administration employed a staff larger than the Ottoman finance ministry's own. The empire kept its flag, its sultan and its army, and lost control of the money, which is what makes it the standard example of <span class="kt">semi-colonial</span> status: not conquered, and not independent in the way that matters for policy.` },
+            { p: `State the mechanism plainly. A sovereign state's tax collectors now answered to foreign creditors for a substantial share of its income. At its height the Debt Administration employed a staff larger than the Ottoman finance ministry's own. The empire kept its flag, its sultan and its army, and lost control of a large share of its revenue, which is what makes it the standard example of <span class="kt">semi-colonial</span> status: not conquered, and not independent in the way that matters for policy.` },
             { p: `Layer the <span class="kt">capitulations</span> on top. These treaty privileges, some of them centuries old, exempted foreign merchants and their local protégés from Ottoman courts and capped the tariffs the empire could charge on imports. A state that cannot set its own tariff cannot protect an infant industry, which means it cannot easily build the manufacturing that would have widened the tax base in the first place. The squeeze tightens on itself.` }
           ]
         },
@@ -144,7 +144,7 @@ module.exports = {
         }
       ],
       useThis: {
-        tool: `Debt administration as indirect control. <em>The mechanism is that a defaulting state can only borrow again by giving creditors security, and the security lenders want is the revenue stream itself, so a foreign-run body is installed to collect specified taxes at source, which leaves the state formally sovereign while removing its ability to decide what its own money is spent on.</em>`,
+        tool: `Debt administration as indirect control. <em>The mechanism is that a defaulting state can only borrow again by giving creditors security, and the security lenders want is the revenue stream itself, so a foreign-run body is installed to collect specified taxes at source, which leaves the state formally sovereign while removing its ability to decide what those revenues are spent on.</em>`,
         limit: `It is not colonization and should not be written as it. The empire kept its army, its government and its foreign policy, and the Young Turk revolution was made by Ottomans against Ottomans, so use "semi-colonial" and say exactly which power was lost.`,
         comparison: `Against <em>Qing indemnities</em> in section 03: both empires ended up paying foreigners out of customs revenue, and the difference is the trigger. The Ottomans borrowed and defaulted; the Qing lost wars and were billed. Same destination, and one arrived through the credit market and the other through the battlefield.`
       },
@@ -153,7 +153,7 @@ module.exports = {
         ['Semi-colonial', 'Formally independent while losing tariff autonomy, jurisdiction over foreigners and designated revenue streams, the Ottoman and Qing position rather than colonization.'],
         ['Tanzimat', 'The nineteenth-century Ottoman reorganization of army, law, taxation and schooling, expensive and partial, which created new groups with new expectations.'],
         ['Young Turks', 'The movement, largely of modern-trained officers, that restored the constitution in 1908 and then narrowed toward authoritarian Turkish nationalism.'],
-        ['Treaty of Lausanne', 'The 1923 settlement, replacing the rejected Sèvres, that recognized the Republic of Turkey in place of the empire.']
+        ['Treaty of Lausanne', 'The 1923 settlement, replacing the rejected Sèvres, that recognized the independence and borders of the new Turkish state; its government in Ankara proclaimed the Republic of Turkey three months later.']
       ]
     },
 
@@ -227,7 +227,7 @@ module.exports = {
           blocks: [
             { p: `The war did what the war does in this chapter. Russia mobilized an enormous army and could not supply it; the railway network moved troops or food but struggled to do both; cities went short of bread and fuel through the winter of <span class="num">1916</span> to <span class="num">1917</span>; casualties were immense. Nicholas took personal command at the front in <span class="num">1915</span>, which attached every subsequent defeat to him by name.` },
             { p: `In February <span class="num">1917</span> bread queues and strikes in Petrograd turned into mass demonstrations, and the decisive moment is when the garrison ordered to suppress them refused and joined instead. An autocracy whose troops will not fire has nothing left, and Nicholas abdicated in March.` },
-            { p: `Two bodies then claimed authority in the same city, which is the arrangement to name: the <span class="kt">Provisional Government</span>, drawn from the Duma and composed largely of liberals, and the <span class="kt">Petrograd Soviet</span>, a council of workers' and soldiers' deputies. The Soviet's Order No. 1 instructed soldiers to obey the Provisional Government only where the Soviet agreed, which tells you where practical power sat. This is <span class="kt">dual power</span>.` }
+            { p: `Two bodies then claimed authority in the same city, which is the arrangement to name: the <span class="kt">Provisional Government</span>, drawn from the Duma and composed largely of liberals, and the <span class="kt">Petrograd Soviet</span>, a council of workers' and soldiers' deputies. The Soviet's Order No. 1, issued on 1 March, the day before the Provisional Government formed, told soldiers to obey the Duma's military commission (and so, from the next day, the new government) only where its orders did not conflict with the Soviet's, which tells you where practical power sat. This is <span class="kt">dual power</span>.` }
           ]
         },
         {
@@ -340,7 +340,7 @@ module.exports = {
       {
         category: 'Continuity and change',
         title: 'Four old orders fell; strong rulers and foreign pressure did not',
-        body: `What changed is large: by 1923 a dynasty no longer ruled China, Russia or Anatolia, and Díaz's order in Mexico was gone. The new states claimed to rule for the nation, the people or the workers, and Mexico's Constitution of 1917 put land, oil and labor in the state's hands to redistribute. What kept going is just as important. China passed to Yuan Shikai and then to warlords, with foreign privileges intact; Soviet Russia kept rulers no one could vote out, a secret police and no free elections, now under one party; Ottoman officers built the Turkish republic; Mexican generals held power and one party kept the presidency from 1929 to 2000. Outside pressure kept going too: Britain and France ruled more land after the war than before it. A strong answer names a change and a continuity in the same state.`
+        body: `What changed is large: by 1923 a dynasty no longer ruled China, Russia or Anatolia, and Díaz's order in Mexico was gone. The new states claimed to rule for the nation, the people or the workers, and Mexico's Constitution of 1917 claimed land and oil for the nation to redistribute and wrote workers' rights into law. What kept going is just as important. China passed to Yuan Shikai and then to warlords, with foreign privileges intact; Soviet Russia kept rulers no one could vote out, a secret police and no free elections, now under one party; Ottoman officers built the Turkish republic; Mexican generals held power and one party kept the presidency from 1929 to 2000. Outside pressure kept going too: Britain and France ruled more land after the war than before it. A strong answer names a change and a continuity in the same state.`
       }
     ]
   }
