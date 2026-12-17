@@ -538,7 +538,7 @@ window.BEHISTORICAL_TEACHING = {
           { name: 'Shells', year: '1915', took: 'A Ministry of Munitions ran the factories', from: 'Factory owners', key: true },
           { name: 'Workers', year: 'By 1918', took: 'Almost a million women making munitions', from: 'Homes and old jobs' },
           { name: 'Food', year: '1918', took: 'Rationing', from: 'Every kitchen' },
-          { name: 'Money', took: 'War bonds', from: 'Savers', pull: 0.7 },
+          { name: 'Money', year: 'Lent', took: 'War bonds, bought by choice', from: 'Savers, to be paid back', pull: 0.7 },
           { name: 'News', year: '1914', took: 'Censorship under DORA', from: 'The press' }
         ]
       },
@@ -554,7 +554,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         land: [
           'A long war of attrition needed more of everything: soldiers, shells, food, money. So governments did what no government had done on this scale. That is total war: a war in which civilians, industry and the government itself are all mobilized, organized and put to work for the war. It is the first Key Concept\'s first sentence.',
-          'Read the levers. Most of the powers already drafted young men; Britain relied on volunteers until early 1916, then began conscription. In 1915 Britain ran short of shells, and the government set up a Ministry of Munitions to run the factories that made them; by 1918 almost a million British women worked making munitions. Governments took over railways, set prices and rationed food (Britain\'s general rationing came in 1918). Governments borrowed from their own people by selling war bonds.',
+          'Read the levers. Most of the powers already drafted young men; Britain relied on volunteers until early 1916, then began conscription. In 1915 Britain ran short of shells, and the government set up a Ministry of Munitions to run the factories that made them; by 1918 almost a million British women worked making munitions. Governments took over railways, set prices and rationed food (Britain\'s general rationing came in 1918). Governments borrowed from their own people by selling war bonds. That is why the Money lever is only part of the way down: people were urged to buy bonds, not made to, and the government promised to pay the money back.',
           'Four days after Britain entered the war, Parliament passed the Defence of the Realm Act (DORA), which let the government censor the press and take over land and factories. Britain\'s navy blockaded Germany, cutting off its food imports, and German families went hungry: total war aimed at the enemy\'s home front too.',
           'The levers are Britain\'s; France, Germany and the others pulled the same ones, some harder.'
         ],
@@ -598,10 +598,10 @@ window.BEHISTORICAL_TEACHING = {
       footer: 'Ask of each one: **who made it**, and **what did it want people to do**?',
       template: {
         rows: [
-          { name: 'Nationalism', tool: 'The sacred union and the party truce, 4 August 1914', result: 'politics stopped until victory.' },
-          { name: 'Propaganda', tool: 'Posters, pamphlets, secretly paid writers', result: 'told people why to fight and whom to hate.' },
-          { name: 'Media', tool: 'Censored newspapers; the Somme film, 1916', result: 'showed the war the government wanted seen.' },
-          { name: 'Art', tool: 'Official war artists at the front from 1916', result: 'made the war into pictures for the nation.' }
+          { name: 'Nationalism', tool: 'The **sacred union**, **1914**', result: 'party quarrels paused for the war' },
+          { name: 'Propaganda', tool: 'Posters, **secret writers**', result: 'why to fight, whom to hate' },
+          { name: 'Media', tool: 'Censored news; the **Somme film**', result: 'the war the government chose' },
+          { name: 'Art', tool: 'Official **war artists**, **1916**', result: 'the war in paint, for the nation' }
         ],
         payoffLabel: 'Every one',
         payoff: 'Mobilized the population for war'

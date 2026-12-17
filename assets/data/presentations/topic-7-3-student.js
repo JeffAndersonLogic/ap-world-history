@@ -326,8 +326,9 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "name": "Money",
-            "took": "War bonds",
-            "from": "Savers",
+            "year": "Lent",
+            "took": "War bonds, bought by choice",
+            "from": "Savers, to be paid back",
             "pull": 0.7
           },
           {
@@ -379,23 +380,23 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "rows": [
           {
             "name": "Nationalism",
-            "tool": "The sacred union and the party truce, 4 August 1914",
-            "result": "politics stopped until victory."
+            "tool": "The **sacred union**, **1914**",
+            "result": "party quarrels paused for the war"
           },
           {
             "name": "Propaganda",
-            "tool": "Posters, pamphlets, secretly paid writers",
-            "result": "told people why to fight and whom to hate."
+            "tool": "Posters, **secret writers**",
+            "result": "why to fight, whom to hate"
           },
           {
             "name": "Media",
-            "tool": "Censored newspapers; the Somme film, 1916",
-            "result": "showed the war the government wanted seen."
+            "tool": "Censored news; the **Somme film**",
+            "result": "the war the government chose"
           },
           {
             "name": "Art",
-            "tool": "Official war artists at the front from 1916",
-            "result": "made the war into pictures for the nation."
+            "tool": "Official **war artists**, **1916**",
+            "result": "the war in paint, for the nation"
           }
         ],
         "payoffLabel": "Every one",
