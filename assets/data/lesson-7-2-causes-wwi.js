@@ -55,17 +55,17 @@ window.BEHISTORICAL_LESSON = {
 
   successCriteria: [
     {
-      criteria: "I can use specific evidence such as the Scramble for Africa, the Berlin Conference, and Anglo-German rivalry to explain how competition for resources, markets, and strategic territory raised tensions among the great powers.",
+      criteria: "I can use specific evidence, such as the claiming of Africa, the Moroccan crises of 1905 and 1911, and the naval race between Britain and Germany, to explain how competition for colonies, resources and markets made the great powers rivals.",
       kc: "KC-6.2.IV.B.i",
       theme: "Governance"
     },
     {
-      criteria: "I can trace the escalation chain from the Balkan crises and the assassination of Archduke Franz Ferdinand through the alliance commitments, Triple Alliance and Triple Entente, that turned a regional conflict into a global war.",
+      criteria: "I can explain, step by step, how the Balkan quarrels, the murder of Archduke Franz Ferdinand and the alliance commitments of the Triple Alliance and the Triple Entente turned a regional conflict into a global war, naming the decisions leaders made along the way.",
       kc: "KC-6.2.IV.B.i",
       theme: "Governance"
     },
     {
-      criteria: "I can explain how intense nationalism, great-power pride, militarism, demonization of rivals, and self-determination movements in the Balkans, made war more likely and harder to stop.",
+      criteria: "I can explain how intense nationalism, South Slav nationalism in the Balkans, Austria-Hungary's fear for its survival and the great powers' pride, made war more likely and harder to stop.",
       kc: "KC-6.2.IV.B.i",
       theme: "Governance"
     }
@@ -93,115 +93,114 @@ window.BEHISTORICAL_LESSON = {
   ],
 
   lecture: {
-    title: "Causes of World War I: The Powder Keg and the Spark",
-    intro: "Use these cards to answer the question that drives this topic: why did one assassination in Sarajevo become a world war? Track the four causes the CED names, imperialist competition, territorial and regional conflicts, a flawed alliance system, and intense nationalism, and how they combined.",
+    title: "Causes of World War I: One Murder, a World War",
+    intro: "Use these cards to answer the question that drives this topic: why did one murder in Sarajevo become a world war? The CED's answer has two parts. Competing for empire built the tension between the great powers. Then quarrels over land, a web of promises and fierce national pride escalated it, until a quarrel in the Balkans became a war of empires around the world.",
     videos: [
       {
-        title: "Heimler's History — AP World Topic 7.2",
+        title: "Heimler's History: AP World Topic 7.2",
         url: "https://www.youtube.com/results?search_query=Heimler+AP+World+7.2+Causes+of+World+War+I",
         previewImage: "../assets/images/commons/map-europe-alliances-1914-en-45b938.svg",
-        prompt: "Watch for how imperialist competition, regional conflicts, the alliance system, and nationalism combined to escalate a regional crisis into global war."
+        prompt: "Watch for the two parts of the answer: where the tension between the great powers came from, and what escalated it in 1914."
       }
     ],
     segments: [
       {
-        title: "Europe, 1914: The Powder Keg",
+        title: "One Murder, a World War",
         bullets: [
-          "The driving question of this topic: **why did one assassination become a world war?** A murder in Sarajevo killed two people; the war it triggered killed millions.",
-          "Connect back to Topic 7.1: the **Ottoman collapse** you just studied left a power vacuum in the Balkans, the exact region where this lesson's crisis ignites.",
-          "By 1914 Europe was primed: **imperial rivalry**, unresolved **territorial conflicts**, binding **alliances**, and **intense nationalism** had stacked the powder; the assassination was only the spark."
+          "On **28 June 1914** Gavrilo Princip, a nineteen-year-old Bosnian Serb, shot **Archduke Franz Ferdinand**, the man next in line to rule Austria-Hungary, and his wife **Sophie** in Sarajevo.",
+          "Five weeks later every great power in Europe but Italy was at war. By November the war had reached Africa, the Middle East and the Pacific.",
+          "The CED's answer has two parts: **tension** (the great powers were empires, competing all over the world) and **escalation** (quarrels over land, a web of promises and fierce national pride turned the tension into a general war)."
         ],
         image: {
-          title: "European alliances, 1914",
-          caption: "The European alliance blocs on the eve of war, a continent wired to explode.",
-          url: "../assets/images/commons/map-europe-alliances-1914-en-45b938.svg",
-          sourceUrl: "https://commons.wikimedia.org/wiki/File:Map_Europe_alliances_1914-en.svg"
-        }
-      },
-      {
-        title: "Imperialist Expansion & Competition for Resources",
-        bullets: [
-          "The **Scramble for Africa** set the great powers racing for colonies; the **Berlin Conference** (1884–1885) divided the continent on paper without a single African voice present.",
-          "**Britain, France, and Germany** collided repeatedly over **raw materials, markets, and strategic territory**, Morocco twice nearly brought France and Germany to war (1905, 1911).",
-          "Imperial competition taught a dangerous lesson: great-power status meant expansion, and a rival's gain was your loss, tension became the normal condition of European politics."
-        ],
-        image: {
-          title: "The Rhodes Colossus",
-          caption: "Punch's 1892 cartoon of Cecil Rhodes astride Africa, imperial ambition as the great powers' shared obsession.",
-          url: "../assets/images/commons/punch-rhodes-colossus-8330fa.png",
-          sourceUrl: "https://commons.wikimedia.org/wiki/File:Punch_Rhodes_Colossus.png"
-        }
-      },
-      {
-        title: "Territorial & Regional Conflicts: The Balkans",
-        bullets: [
-          "Europeans called the Balkans the **'powder keg of Europe'**, the most dangerous square mileage on the continent.",
-          "**Ottoman decline** (Topic 7.1) opened the region, and rising **Serb, Bulgarian, and Romanian nationalism** competed to fill it, with Austria-Hungary and Russia maneuvering behind the new states.",
-          "The **Balkan Wars** (1912–1913) redrew the map twice in two years, leaving Serbia emboldened, Austria-Hungary alarmed, and every border contested, the regional conflict that would go global."
-        ],
-        image: {
-          title: "European alliances, 1914",
-          caption: "Southeastern Europe on the alliance map, small Balkan states wedged between Austria-Hungary, Russia, and the retreating Ottomans.",
-          url: "../assets/images/commons/map-europe-alliances-1914-en-45b938.svg",
-          sourceUrl: "https://commons.wikimedia.org/wiki/File:Map_Europe_alliances_1914-en.svg"
-        }
-      },
-      {
-        title: "The Spark: Sarajevo, June 1914",
-        bullets: [
-          "On 28 June 1914, **Gavrilo Princip**, a Bosnian Serb nationalist, assassinated **Archduke Franz Ferdinand**, heir to the Austro-Hungarian throne, in Sarajevo.",
-          "Austria-Hungary blamed Serbia, issued an ultimatum designed to be refused, and **declared war on Serbia** on 28 July.",
-          "On its own, this was a regional crisis, the third Balkan crisis in three years. What turned it into a world war was everything already in place around it."
-        ],
-        image: {
-          title: "The assassination at Sarajevo",
-          caption: "Achille Beltrame's contemporary illustration of the assassination of Archduke Franz Ferdinand, 28 June 1914, the spark in the powder keg.",
+          title: "The murder at Sarajevo, as an Italian weekly drew it",
+          caption: "Achille Beltrame's front page for La Domenica del Corriere, 12 July 1914. The artist imagined the scene; it is not a photograph.",
           url: "../assets/images/commons/dc-1914-27-d-sarajevo-ba0790.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:DC-1914-27-d-Sarajevo.jpg"
         }
       },
       {
-        title: "The Flawed Alliance System",
+        title: "Tension: Competing for Empire",
         bullets: [
-          "Europe was split into two armed blocs: the **Triple Alliance** (Germany, Austria-Hungary, Italy) and the **Triple Entente** (France, Russia, Britain).",
-          "**Secret commitments and mutual suspicion** meant no government knew exactly what its rivals, or its own allies, had promised.",
-          "The alliances created a **mobilization chain reaction**: Russia backed Serbia, Germany backed Austria-Hungary and declared war on Russia and France, and Germany's invasion of Belgium brought in Britain, a regional conflict made **global** in one week of August 1914."
-        ],
-        image: {
-          title: "European alliances, 1914",
-          caption: "Triple Alliance vs. Triple Entente, the chain of commitments that turned a Balkan quarrel into a general European war.",
-          url: "../assets/images/commons/map-europe-alliances-1914-en-45b938.svg",
-          sourceUrl: "https://commons.wikimedia.org/wiki/File:Map_Europe_alliances_1914-en.svg"
-        }
-      },
-      {
-        title: "Intense Nationalism",
-        bullets: [
-          "**National pride fueled militarism**: Germany's naval buildup challenged Britain; France burned to avenge the loss of Alsace-Lorraine; armies and arms budgets swelled everywhere.",
-          "Popular newspapers and politicians **demonized rival nations**, making compromise look like betrayal and war look like glory.",
-          "In the Balkans, nationalism meant **self-determination movements**, South Slav nationalists like Princip wanted Bosnia out of Austria-Hungary and inside a greater Serbia; the empire saw that demand as an existential threat.",
-          "Nationalism was the accelerant on every other cause: it made imperial rivalry prouder, regional conflicts fiercer, and alliances feel like sacred honor."
+          "By 1914 seven European states had claimed almost all of Africa. There was little left to take without **taking it from a rival**.",
+          "The powers wanted **land, raw materials and markets**. **Germany**, united only in 1871, came late and wanted its share. Twice it challenged France over **Morocco**: in 1905, and in 1911, when a German gunboat anchored at **Agadir**. Britain backed France both times, and both crises ended without war.",
+          "At sea, Germany built a battle fleet. Britain, which depended on its navy to hold its empire, answered with **HMS Dreadnought** (1906) and a race to build more great battleships. Britain stayed ahead, but it now saw Germany as its main rival."
         ],
         image: {
           title: "The Rhodes Colossus",
-          caption: "Imperial swagger in cartoon form, the same national pride that drove the Scramble for Africa drove the arms race of 1914.",
+          caption: "Edward Linley Sambourne's cartoon for the British magazine Punch, 1892: Cecil Rhodes astride Africa. From Unit 6, a reminder of what the great powers were competing for.",
           url: "../assets/images/commons/punch-rhodes-colossus-8330fa.png",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:Punch_Rhodes_Colossus.png"
         }
       },
       {
-        title: "Weighing the Causes: Powder vs. Spark",
+        title: "Escalation 1: Quarrels Over Land",
         bullets: [
-          "This topic is an exercise in **relative significance**: which cause was the powder and which was the spark?",
-          "The assassination was the **immediate cause**, but a third Balkan crisis only became a world war because **imperial rivalry, regional conflict, alliances, and nationalism** had loaded the continent first.",
-          "Practice ranking: was the **flawed alliance system** the decisive escalator, or could no alliance have survived that much nationalism and rivalry? Defend a position with evidence.",
-          "Keep this frame, like 7.1's internal/external sort, it returns in **Topic 7.9**, the causation capstone for Unit 7."
+          "France had lost **Alsace and Lorraine** to Germany in 1871 and wanted them back.",
+          "The hottest quarrel was in the **Balkans**, where the Ottoman Empire was retreating (Topic 7.1). **Austria-Hungary** annexed **Bosnia** in 1908. Serbia, which wanted Bosnia's South Slavs, was furious, and Russia, Serbia's protector, had to back down.",
+          "In the **Balkan Wars** of 1912 and 1913, Serbia and its neighbors took almost all of the Ottomans' land in Europe, and **Serbia nearly doubled in size**. Austria-Hungary, an empire of many peoples, saw a bigger Serbia as a danger to its survival. Russia did not want to back down a second time."
         ],
         image: {
-          title: "The assassination at Sarajevo",
-          caption: "The spark, read against the powder: two deaths in Sarajevo, and a continent already primed to turn them into millions.",
-          url: "../assets/images/commons/dc-1914-27-d-sarajevo-ba0790.jpg",
-          sourceUrl: "https://commons.wikimedia.org/wiki/File:DC-1914-27-d-Sarajevo.jpg"
+          title: "The Balkans after the Balkan Wars",
+          caption: "Les Balkans, a Belgian wall map of about 1914 showing the borders set by the Treaty of Bucharest in 1913. Serbie is Serbia; Turquie is the Ottoman Empire.",
+          url: "https://commons.wikimedia.org/wiki/Special:FilePath/Pre-World_War_I_map_of_the_Balkan_peninsula_showing_the_borders_after_the_treaty_of_Treaty_of_Bucharest_in_1913.jpg?width=1200",
+          sourceUrl: "https://commons.wikimedia.org/wiki/File:Pre-World_War_I_map_of_the_Balkan_peninsula_showing_the_borders_after_the_treaty_of_Treaty_of_Bucharest_in_1913.jpg"
+        }
+      },
+      {
+        title: "Escalation 2: A Web of Promises",
+        bullets: [
+          "**Germany and Austria-Hungary** were allies from 1879, and Italy joined them in 1882: the **Triple Alliance**. **France and Russia** became allies in 1894, and **Britain** settled its quarrels with France (1904) and Russia (1907): the **Triple Entente**.",
+          "The alliances were meant to scare rivals away from war. Their flaws: they tied every local quarrel to the whole of Europe; some promises were secret; and Britain had promised nothing, so Germany could hope Britain would stay out.",
+          "The war plans ran on timetables. If Germany had to fight Russia, its plan was to beat **France first**, by marching through neutral **Belgium**, before Russia's huge army was ready."
+        ],
+        image: {
+          title: "European alliances, 1914",
+          caption: "A modern historical map of the two groups in 1914, drawn for Wikimedia Commons; not a document from the period.",
+          url: "../assets/images/commons/map-europe-alliances-1914-en-45b938.svg",
+          sourceUrl: "https://commons.wikimedia.org/wiki/File:Map_Europe_alliances_1914-en.svg"
+        }
+      },
+      {
+        title: "Escalation 3: Pride in the Nation",
+        bullets: [
+          "In the Balkans, nationalism meant peoples who wanted a nation of their own. Princip belonged to **Young Bosnia**, students who wanted Bosnia's South Slavs out of Austria-Hungary and joined to Serbia. Officers of a secret Serbian society, the **Black Hand**, gave them pistols and bombs.",
+          "To the rulers of **Austria-Hungary**, that same nationalism threatened to break their empire apart.",
+          "In the great powers, nationalism meant pride, newspapers that sneered at rival nations, and leaders who believed that **backing down** would cost them their standing."
+        ],
+        image: {
+          title: "Der Stänker (The Troublemaker)",
+          caption: "Willibald Krain's caricature for the Berlin satirical weekly Kladderadatsch, 9 August 1914, drawn for German readers in the first week of the war.",
+          url: "https://commons.wikimedia.org/wiki/Special:FilePath/Kladderadatsch_1914_Der_St%C3%A4nker.png?width=1200",
+          sourceUrl: "https://commons.wikimedia.org/wiki/File:Kladderadatsch_1914_Der_St%C3%A4nker.png"
+        }
+      },
+      {
+        title: "Five Weeks: The Escalation, Step by Step",
+        bullets: [
+          "**5 and 6 July:** Germany promises to stand by Austria-Hungary, whatever it does about Serbia: the **Blank Check**.",
+          "**23 July:** Austria-Hungary sends Serbia an **ultimatum** with 48 hours to answer; its leaders expected it to be refused. **25 July:** Serbia accepts most of it but not all. **28 July:** Austria-Hungary declares war on Serbia.",
+          "**30 July:** Russia orders its whole army to **mobilize**. **1 August:** Germany declares war on Russia, and France mobilizes. **3 August:** Germany declares war on France. **4 August:** German armies cross into **Belgium**, and Britain declares war.",
+          "**Italy**, Germany's ally, declared itself neutral. The alliances did not decide alone: at every step a leader made a choice, but the promises and the war plans made each choice harder to stop."
+        ],
+        image: {
+          title: "France orders general mobilization",
+          caption: "The French general mobilization poster of 1 August 1914, printed in advance and dated by hand for Sunday, 2 August.",
+          url: "https://commons.wikimedia.org/wiki/Special:FilePath/Ordre_de_mobilisation_g%C3%A9n%C3%A9rale._Affiche._Imprimerie_nationale._%281er_ao%C3%BBt_1914%29._%2812085204525%29.jpg?width=1200",
+          sourceUrl: "https://commons.wikimedia.org/wiki/File:Ordre_de_mobilisation_g%C3%A9n%C3%A9rale._Affiche._Imprimerie_nationale._%281er_ao%C3%BBt_1914%29._%2812085204525%29.jpg"
+        }
+      },
+      {
+        title: "Into Global Conflict",
+        bullets: [
+          "Because the great powers were **empires**, a European war was a world war almost at once. When Britain declared war, so did **India, Canada, Australia, New Zealand and South Africa**, which Britain spoke for.",
+          "Fighting began in German **Togoland** in West Africa in August. **Japan**, Britain's ally, declared war on Germany on 23 August and took its colonies in China and the Pacific. The **Ottoman Empire** joined Germany at the end of October.",
+          "Competing for empire built the tension; now the empires carried the war around the world. What the war left, from fallen empires to mandates and debt, is the story of Topics 7.3 to 7.6."
+        ],
+        image: {
+          title: "Empires and colonies of the world, 1898",
+          caption: "A modern map drawn from the borders of 1898: the empires whose colonies and dominions went to war in 1914.",
+          url: "../assets/images/commons/world-1898-empires-colonies-territory-8ea39f.png",
+          sourceUrl: "https://commons.wikimedia.org/wiki/File:World_1898_empires_colonies_territory.png"
         }
       }
     ]
@@ -211,14 +210,14 @@ window.BEHISTORICAL_LESSON = {
     title: "Map: The European Alliance System, 1914",
     url: "../assets/images/commons/map-europe-alliances-1914-en-45b938.svg",
     sourceUrl: "https://commons.wikimedia.org/wiki/File:Map_Europe_alliances_1914-en.svg",
-    caption: "Europe's rival alliance blocs on the eve of World War I, the Triple Alliance and the Triple Entente, with the Balkans wedged between empires.",
-    intro: "Use the map to see why a regional crisis could not stay regional: two armed blocs faced each other across the continent, and the Balkan states sat in the most contested space in Europe.",
+    caption: "A modern historical map of Europe in 1914: the Triple Alliance, the Triple Entente and the neutral states, with the Balkans between Austria-Hungary, Russia and the Ottoman Empire.",
+    intro: "Use the map to see how a quarrel in one corner of Europe could reach every great power: two groups of allies faced each other across the continent, and the Balkans sat where Austria-Hungary and Russia both had stakes.",
     prompt: "Find Serbia, Austria-Hungary, Russia, Germany, France, and Britain on the map. Using the alliance blocs shown, trace how a war between Austria-Hungary and Serbia could pull in every great power in Europe.",
     notes: [
-      "The **Triple Alliance** bound Germany, Austria-Hungary, and Italy; the **Triple Entente** linked France, Russia, and Britain.",
-      "The **Balkans** sat between Austria-Hungary, Russia, and the shrinking Ottoman Empire, small new states, big patron rivalries.",
-      "Geography made Germany's war plans hinge on speed and Belgium, which is what ultimately brought **Britain** into the war.",
-      "Alliances meant to deter war instead guaranteed that any war would be **general**, the 'flawed alliance system' of the CED."
+      "The **Triple Alliance** bound Germany, Austria-Hungary and Italy; the **Triple Entente** linked France, Russia and Britain.",
+      "The **Balkans** sat between Austria-Hungary, Russia and the shrinking Ottoman Empire: small new states with big neighbors.",
+      "**Germany** sits between France and Russia. Its plan for a war with Russia was to beat France first, through **Belgium**, which is what brought **Britain** in.",
+      "The alliances were meant to prevent war by scaring rivals off. Their flaw was that they tied any war to all of Europe, and in 1914 one ally, **Italy**, stayed out."
     ]
   },
 
@@ -233,51 +232,24 @@ window.BEHISTORICAL_LESSON = {
     note: "Read the First & 10, answer the three questions and rate your confidence, then return to the 7.2 lesson path."
   },
 
-  images: [
-    {
-      title: "European alliances, 1914",
-      url: "../assets/images/commons/map-europe-alliances-1914-en-45b938.svg",
-      sourceUrl: "https://commons.wikimedia.org/wiki/File:Map_Europe_alliances_1914-en.svg",
-      caption: "The Triple Alliance and Triple Entente blocs on the eve of war.",
-      prompt: "What does this map reveal about why a conflict between Austria-Hungary and Serbia could not stay a regional conflict?"
-    },
-    {
-      title: "The Rhodes Colossus",
-      url: "../assets/images/commons/punch-rhodes-colossus-8330fa.png",
-      sourceUrl: "https://commons.wikimedia.org/wiki/File:Punch_Rhodes_Colossus.png",
-      caption: "Punch cartoon (1892) of Cecil Rhodes spanning Africa, imperial ambition made visible.",
-      prompt: "How does this cartoon serve as evidence that imperialist expansion and competition for resources raised tensions among European powers?"
-    },
-    {
-      title: "The assassination at Sarajevo",
-      url: "../assets/images/commons/dc-1914-27-d-sarajevo-ba0790.jpg",
-      sourceUrl: "https://commons.wikimedia.org/wiki/File:DC-1914-27-d-Sarajevo.jpg",
-      caption: "Contemporary illustration of Gavrilo Princip's assassination of Archduke Franz Ferdinand, 28 June 1914.",
-      prompt: "Why is this event best described as the spark rather than the cause of World War I? What evidence would you pair with this image to make that argument?"
-    },
-    {
-      title: "Empires and colonies of the world, 1898",
-      url: "../assets/images/commons/world-1898-empires-colonies-territory-8ea39f.png",
-      sourceUrl: "https://commons.wikimedia.org/wiki/File:World_1898_empires_colonies_territory.png",
-      caption: "The colonial world the great powers were competing over at the turn of the century.",
-      prompt: "Using this map, explain what European powers were actually competing FOR, and why that competition followed them home to Europe."
-    }
-  ],
+  // The Evidence Lab pool lives in lesson-7-2-renderer-config.js (lesson.images),
+  // and only there; see docs/claude/module-07-evidence-lab.md.
+  images: [],
 
   evidenceLab: {
-    title: "Evidence Lab: Reading the Causes of War Through Evidence",
-    task: "Choose one image and explain which cause of World War I it best documents, imperialist competition, territorial and regional conflict, the flawed alliance system, or intense nationalism, and how it escalated tensions toward global conflict.",
-    prompt: "This image shows... It is evidence of [imperialist competition / regional conflict / the alliance system / nationalism] because... It helps explain the escalation to global war because..."
+    title: "Evidence Lab: Build and Test a Claim",
+    task: "The cards and the task are set in the renderer config.",
+    prompt: "Build a causal explanation of the First World War."
   },
 
   primarySource: {
-    title: "Primary Source: The 'Blank Check' Telegram (July 1914)",
-    intro: "Days after the assassination at Sarajevo, Austria-Hungary asked Berlin whether Germany would stand behind whatever action it took against Serbia. This adapted excerpt from the German reply of 6 July 1914, known ever since as the 'blank check', shows the alliance system doing exactly what made it so dangerous.",
-    text: "His Majesty the Kaiser desires me to say that Austria-Hungary may rely upon Germany's full support. His Majesty will stand faithfully by Austria-Hungary, as is required by the obligations of his alliance and of his ancient friendship, whatever Austria-Hungary may decide regarding Serbia. The Kaiser does, however, believe that action should not be delayed: the present moment is more favorable than a later one.",
+    title: "Primary Source: The \u201cBlank Check\u201d Telegram (6 July 1914)",
+    intro: "A week after the murder in Sarajevo, Austria-Hungary's ambassador brought Kaiser Wilhelm II a letter from Emperor Franz Joseph asking whether Germany would back Austria-Hungary against Serbia. The Kaiser answered yes on 5 July. The next day the German chancellor, Theobald von Bethmann Hollweg, wrote it down in this telegram to Germany's ambassador in Vienna. Historians call the promise the \u201cBlank Check.\u201d \u201cPanslavic agitation\u201d means campaigns to unite the Slavic peoples, such as Serbs and Russians. The lines below are quoted word for word from the English translation in Outbreak of the World War: German Documents Collected by Karl Kautsky (Carnegie Endowment for International Peace, 1924), No. 15; an ellipsis marks words left out.",
+    text: "The Austro-Hungarian Ambassador yesterday delivered to the Emperor a confidential personal letter from the Emperor Franz Joseph, which depicts the present situation from the Austro-Hungarian point of view, and describes the measures which Vienna has in view. ... In the meantime His Majesty desires to say that he is not blind to the danger which threatens Austria-Hungary and thus the Triple Alliance as a result of the Russian and Serbian Panslavic agitation. ... Finally, as far as concerns Serbia, His Majesty, of course, can not interfere in the dispute now going on between Austria-Hungary and that country, as it is a matter not within his competence. The Emperor Franz Joseph may, however, rest assured that His Majesty will faithfully stand by Austria-Hungary, as is required by the obligations of his alliance and of his ancient friendship.",
     questions: [
-      "What exactly does Germany promise Austria-Hungary in this telegram, and what conditions, if any, are attached to that promise?",
-      "How does this source illustrate the CED's phrase 'a flawed alliance system'? What incentive did the blank check give Austria-Hungary during the July Crisis?",
-      "Consider purpose and situation: why might Germany's leaders have urged that 'action should not be delayed,' and how should that shape your reading of the document?"
+      "What does Germany promise Austria-Hungary in this telegram, and what does it say it will not do about Serbia?",
+      "Use this source to explain how the alliance system helped escalate the crisis of July 1914. What did this promise make easier for Austria-Hungary to do next?",
+      "This was a confidential telegram from one German official to another, not a public speech. How does that shape what we can use it to show?"
     ]
   }
 };

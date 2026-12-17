@@ -1892,11 +1892,16 @@ ol.bht-rm{gap:0}
 .bht-sb-step b{font:800 26u/1.1 'Cinzel',Georgia,serif;color:var(--head)}
 .bht-sb-step span{font:600 15u/1.4 'Montserrat',Helvetica,sans-serif;color:var(--soft)}
 .bht-sb-ar{font:400 34u/1 'Cinzel',Georgia,serif;color:var(--sub);padding-bottom:90u}
-.bht-st{display:grid;column-gap:10u;align-items:end;border-bottom:4u solid var(--head)}
-.bht-st-col{display:flex;flex-direction:column;justify-content:flex-end;gap:10u;min-width:0}
-.bht-st-col b{font:800 26u/1.1 'Cinzel',Georgia,serif;color:var(--head)}
-.bht-st-col span{font-size:17u;line-height:1.4;color:var(--soft)}
-.bht-st-col i{display:block;background:#8c5a2b;border-radius:6u 6u 0 0}
+/* The stairs fill the space under the title and stand on its floor. A bar
+   is the only part that gives way: when a two-line title, a Key Concept band
+   or long step text leaves too little height, the bars shrink (each column by
+   its own overflow) instead of running down through the footer (Topic 7.2,
+   2026-12-15: a two-line title pushed every bar under the footer). */
+.bht-st{display:grid;column-gap:10u;align-items:stretch;border-bottom:4u solid var(--head);flex:1 1 auto;min-height:0}
+.bht-st-col{display:flex;flex-direction:column;justify-content:flex-end;gap:10u;min-width:0;min-height:0}
+.bht-st-col b{font:800 26u/1.1 'Cinzel',Georgia,serif;color:var(--head);flex-shrink:0}
+.bht-st-col span{font-size:17u;line-height:1.4;color:var(--soft);flex-shrink:0}
+.bht-st-col i{display:block;background:#8c5a2b;border-radius:6u 6u 0 0;flex-shrink:1;min-height:18u}
 
 /* annotated */
 .bht-an{position:relative;flex:1;min-height:0}

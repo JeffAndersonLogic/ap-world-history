@@ -104,4 +104,12 @@
 // was read from the image and translated for the lesson; the translation is
 // recorded in docs/TOPIC-4-3-CLAIM-LEDGER.md.
 
+// **2026-12-16, Topic 7.2's Evidence Lab** replaced its two author-written text
+// cards (a rounded dreadnought count that mixed battleships and battlecruisers,
+// and a dated summary of the July Crisis) and the 1898 empires map with three
+// objects from the period: Kladderadatsch's "Der Stänker" (9 August 1914), the
+// French general mobilization poster (printed 1904, dated by hand for 2 August
+// 1914) and a Belgian map of the Balkans after the Treaty of Bucharest (about
+// 1914). All three verified and applied through this workflow.
+
 module.exports = [];

@@ -337,6 +337,15 @@ const DECKS = [
     ],
     student: 'assets/data/presentations/topic-7-1-student.js',
     backUrl: 'lesson-7-1-shifting-power.html#lecture'
+  },
+  {
+    key: '7.2',
+    sources: [
+      'teacher/data/topic-7-2-teaching-base.js',
+      'teacher/data/topic-7-2-presentation-assets.js'
+    ],
+    student: 'assets/data/presentations/topic-7-2-student.js',
+    backUrl: 'lesson-7-2-causes-wwi.html#lecture'
   }
 ];
 
@@ -551,7 +560,8 @@ function buildDeck(deck) {
     '6.4': topic31Slides,
     '6.5': topic31Slides,
     '6.6': topic31Slides,
-    '7.1': topic31Slides
+    '7.1': topic31Slides,
+    '7.2': topic31Slides
   };
   return {
     meta: {
