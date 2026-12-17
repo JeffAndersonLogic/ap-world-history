@@ -125,7 +125,7 @@ window.BEHISTORICAL_TEACHING = {
         { label: 'Qing China', cells: ['A republic, 1912', 'Generals with armies; foreign privileges'] },
         { label: 'Díaz\'s Mexico', cells: ['The Constitution of 1917', 'Generals in power; big estates into the 1930s'] },
         { label: 'Romanov Russia', cells: ['A communist state, the Soviet Union', 'Rulers no one could vote out; a secret police'] },
-        { label: 'Ottoman Empire', cells: ['The Republic of Turkey, 1923', 'Officers in charge; Arab lands under Britain and France'] }
+        { label: 'Ottoman Empire', cells: ['The Republic of Turkey, 1923', 'Officers in charge; most Arab lands under Britain and France'] }
       ]
     },
     vocabulary: [
@@ -613,7 +613,7 @@ window.BEHISTORICAL_TEACHING = {
     {
       phase: 'ottomans', kind: 'timeline', eyebrow: 'V · The Ottomans: An Empire Becomes a Nation',
       kc: 'KC-6.2.I.A', title: 'Decades of losing, then a republic.',
-      footer: '**Kept going:** Ottoman officers led the new state, and the Arab lands went to **Britain and France** as mandates (Topic 7.5).',
+      footer: '**Kept going:** Ottoman officers led the new state, and most of the Arab lands went to **Britain and France** as mandates (Topic 7.5).',
       template: {
         range: [1870, 1930], tick: 10,
         events: [
@@ -630,7 +630,7 @@ window.BEHISTORICAL_TEACHING = {
           'Inside: nationalist movements; the Young Turks, 1908',
           '1914: on Germany\'s side; 1918: defeat',
           'Kemal\'s national army; Republic, 29 October 1923',
-          'Kept: officers in charge; Arab lands as mandates'
+          'Kept: officers in charge; most Arab lands as mandates'
         ],
         land: [
           'Outside: the empire defaulted on its debts in 1875, and from 1881 a council run for its European lenders collected some of its taxes. Inside: nationalist movements had already turned much of the Balkans into new states. In 1908 the Young Turks, officers and officials who wanted to save the empire by making it modern, forced the sultan to restore the constitution.',
@@ -663,7 +663,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         land: [
           'This is the objective\'s answer in one picture. The change: four old orders, three of them dynasties, gave way to states that claimed to rule for the people, the nation or the workers instead of for a ruling family or one strongman.',
-          'The continuity: strong rulers and armies held power in all four; foreign pressure went on (foreign privileges in China, foreign oil companies in Mexico, mandates over the Arab lands); and Britain and France ruled more land after the war than before it.'
+          'The continuity: strong rulers and armies held power in all four; foreign pressure went on (foreign privileges in China, foreign oil companies in Mexico, mandates over most of the Arab lands); and Britain and France ruled more land after the war than before it.'
         ],
         ask: 'Name one thing that kept going in all four.',
         listenFor: 'Rule by generals, a strongman or a single party; or foreign pressure.',
@@ -679,7 +679,7 @@ window.BEHISTORICAL_TEACHING = {
           { name: 'Qing China', years: '1644 to 1912', inside: 'Reforms trained the rebels; railway protests', outside: 'Unequal treaties; the Boxer **indemnity**', fell: '1912', next: 'A **republic**, then warlords', kept: 'Generals with armies; foreign privileges' },
           { name: 'Díaz\'s Mexico', years: '1876 to 1911', inside: 'Landless villagers; a **stolen election**', outside: 'Foreign money in railways, mines, oil fed the anger', fell: '1911', next: 'Revolution; the **Constitution of 1917**', kept: 'Generals in power; big estates into the 1930s' },
           { name: 'Romanov Russia', years: '1613 to 1917', inside: 'A tsar who ruled alone; land-hungry peasants', outside: 'Defeat by Japan; the **First World War**', fell: '1917', next: 'The **Bolsheviks**; the Soviet Union', kept: 'Rulers no one could vote out; a secret police' },
-          { name: 'Ottoman Empire', years: 'about 1300 to 1922', inside: 'Peoples who wanted nations; the **Young Turks**', outside: 'Foreign control of its debt; lost wars', fell: '1922', next: 'The Republic of **Turkey**; Arab lands as mandates', kept: 'Ottoman officers in charge; foreign rule in Arab lands' }
+          { name: 'Ottoman Empire', years: 'about 1300 to 1922', inside: 'Peoples who wanted nations; the **Young Turks**', outside: 'Foreign control of its debt; lost wars', fell: '1922', next: 'The Republic of **Turkey**; most Arab lands as mandates', kept: 'Ottoman officers in charge; foreign rule in Arab lands' }
         ]
       },
       notes: {

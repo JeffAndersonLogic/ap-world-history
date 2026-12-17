@@ -49,10 +49,10 @@
   lesson.map = {
     ...lesson.map,
     key: [
-      { label: 'Who sat on top in 1900', detail: 'Britain, France, Germany, the other industrial powers of Western Europe and the United States held colonies on every inhabited continent. This is KC-6.2.I: in 1900 the West dominated the global political order. By 1900 the United States had also taken the Philippines, Guam, Puerto Rico and Hawaii, which this map of early 1898 still shows as Spanish or independent.' },
+      { label: 'Who sat on top in 1900', detail: 'Britain, France, Germany, the other industrial powers of Western Europe and the United States held colonies on every inhabited continent. This is KC-6.2.I: in 1900 the West dominated the global political order. By 1900 the United States had also taken the Philippines, Guam and Puerto Rico from Spain, which this map still shows as Spanish. It annexed Hawaii in 1898, and the map already colors Hawaii as American.' },
       { label: 'Four old orders beside them', detail: 'Find Qing China, the Russian Empire, the Ottoman Empire and Mexico. Three were huge land-based empires ruled by dynasties; Mexico was a republic ruled for decades by one man, Porfirio Díaz. All four fell between 1911 and 1923.' },
       { label: 'Where the pressure from outside came from', detail: 'Look at who surrounds each one: foreign powers along China\'s coast, Japan to Russia\'s east, European powers around the Ottoman lands, the United States to Mexico\'s north. Then ask what pressure each faced from inside.' },
-      { label: 'What one year cannot show', detail: 'This is a modern map drawn from the borders of 1898. It shows where power sat at the start, not what came next: by 1923 China and Turkey were republics, Russia was a Soviet state, and Britain and France ruled the Ottomans\' Arab lands.' }
+      { label: 'What one year cannot show', detail: 'This is a modern map drawn from the borders of 1898. It shows where power sat at the start, not what came next: by 1923 China and Turkey were republics, Russia was a Soviet state, and Britain and France ruled most of the Ottomans\' former Arab lands as mandates.' }
     ]
   };
 
@@ -133,8 +133,8 @@
       title: 'Empires and colonies of the world, 1898',
       url: '../assets/images/commons/world-1898-empires-colonies-territory-8ea39f.png',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:World_1898_empires_colonies_territory.png',
-      caption: 'Reference map of imperial holdings in early 1898, just before the Spanish-American War. A modern reconstruction from historical borders, not a map drawn in 1898.',
-      prompt: 'NOTICE which powers hold territory on more than one continent. INFER what that distribution implies about where power sat as the century turned. What claim can this map anchor, and what can a snapshot of one year not show about direction of change?'
+      caption: 'Reference map of imperial holdings in 1898, meant to show the world just before the Spanish-American War (it already colors Hawaii, annexed that July, as American). A modern reconstruction from historical borders, not a map drawn in 1898.',
+      prompt: 'NOTICE which powers hold land on more than one continent. INFER what that tells you about who held power as the century turned. What claim can this map support, and what can a map of one year not show you about what changed next?'
     },
     {
       title: 'The Boxer Rebellion',

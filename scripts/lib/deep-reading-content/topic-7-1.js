@@ -153,7 +153,7 @@ module.exports = {
         ['Semi-colonial', 'Formally independent while losing tariff autonomy, jurisdiction over foreigners and designated revenue streams, the Ottoman and Qing position rather than colonization.'],
         ['Tanzimat', 'The nineteenth-century Ottoman reorganization of army, law, taxation and schooling, expensive and partial, which created new groups with new expectations.'],
         ['Young Turks', 'The movement, largely of modern-trained officers, that restored the constitution in 1908 and then narrowed toward authoritarian Turkish nationalism.'],
-        ['Treaty of Lausanne', 'The 1923 settlement, replacing the rejected Sèvres, that recognized the independence and borders of the new Turkish state; its government in Ankara proclaimed the Republic of Turkey three months later.']
+        ['Treaty of Lausanne', 'The 1923 settlement, replacing the rejected Sèvres, that recognized the independence and nearly all the borders of the new Turkish state (the frontier with Iraq was settled later); its government in Ankara proclaimed the Republic of Turkey three months later.']
       ]
     },
 
@@ -340,7 +340,7 @@ module.exports = {
       {
         category: 'Continuity and change',
         title: 'Four old orders fell; strong rulers and foreign pressure did not',
-        body: `What changed is large: by 1923 a dynasty no longer ruled China, Russia or Anatolia, and Díaz's order in Mexico was gone. The new states claimed to rule for the nation, the people or the workers, and Mexico's Constitution of 1917 claimed land and oil for the nation to redistribute and wrote workers' rights into law. What kept going is just as important. China passed to Yuan Shikai and then to warlords, with foreign privileges intact; Soviet Russia kept rulers no one could vote out, a secret police and no free elections, now under one party; Ottoman officers built the Turkish republic; Mexican generals held power and one party kept the presidency from 1929 to 2000. Outside pressure kept going too: Britain and France ruled more land after the war than before it. A strong answer names a change and a continuity in the same state.`
+        body: `What changed is large: by 1923 a dynasty no longer ruled China, Russia or Anatolia, and Díaz's order in Mexico was gone. The new states claimed to rule for the nation, the people or the workers, and Mexico's Constitution of 1917 claimed the land for the nation so it could be redistributed, and the oil underground for the nation itself, and wrote workers' rights into law. What kept going is just as important. China passed to Yuan Shikai and then to warlords, with foreign privileges intact; Soviet Russia kept rulers no one could vote out, a secret police and no free elections, now under one party; Ottoman officers built the Turkish republic; Mexican generals held power and one party kept the presidency from 1929 to 2000. Outside pressure kept going too: Britain and France ruled more land after the war than before it. A strong answer names a change and a continuity in the same state.`
       }
     ]
   }

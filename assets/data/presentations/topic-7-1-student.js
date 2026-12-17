@@ -413,7 +413,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "timeline",
       "eyebrow": "V · The Ottomans: An Empire Becomes a Nation",
       "title": "Decades of losing, then a republic.",
-      "footer": "**Kept going:** Ottoman officers led the new state, and the Arab lands went to **Britain and France** as mandates (Topic 7.5).",
+      "footer": "**Kept going:** Ottoman officers led the new state, and most of the Arab lands went to **Britain and France** as mandates (Topic 7.5).",
       "kc": "KC-6.2.I.A",
       "template": {
         "range": [
@@ -518,7 +518,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "inside": "Peoples who wanted nations; the **Young Turks**",
             "outside": "Foreign control of its debt; lost wars",
             "fell": "1922",
-            "next": "The Republic of **Turkey**; Arab lands as mandates",
+            "next": "The Republic of **Turkey**; most Arab lands as mandates",
             "kept": "Ottoman officers in charge; foreign rule in Arab lands"
           }
         ]

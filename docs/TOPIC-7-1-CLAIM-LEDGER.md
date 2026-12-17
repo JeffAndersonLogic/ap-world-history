@@ -187,3 +187,16 @@ The reviewer confirmed the April Theses and the Decree on Land against marxists.
 | 9 | Deep reading: the Constitution put labor "in the state's hands to redistribute" | Fixed: "claimed land and oil for the nation to redistribute and wrote workers' rights into law". |
 
 Three full passes found defects, so under the stop rule one targeted fourth history pass follows, on the surfaces where pass 3 found them: the map, the deep reading's Ottoman and Russian sections, the BeReady takeaway, lecture card 6, and slides 2, 6, 10 and 17.
+
+### Pass 4 (2026-12-17): targeted history reviewer (4 findings), the loop's last pass
+
+Scoped, under the stop rule, to the surfaces where pass 3 found defects. The reviewer confirmed the pass 3 fixes on the Capitulations, the Debt Administration, Order No. 1, the soviet sentence, the April Theses glosses and date, the Zapata prompt and slides 2, 6, 10, 13 and 17.
+
+| # | Finding | Disposition |
+|---|---|---|
+| 1 | The new map line says the map shows Hawaii as independent, but it colors Hawaii as American (sampled pixels match the US swatch); the Philippines, Guam and Puerto Rico are Spanish. Commons gives no month, so "early 1898" is not supported, and the US held Midway from 1867 | Fixed: Module 01 titled "Map: Empires and Colonies, 1898"; the intro says it shows 1898 just before the war with Spain; the key says the US took the Philippines, Guam and Puerto Rico by 1900, which the map shows as Spanish, and that the map already colors Hawaii (annexed 1898) as American; the Evidence Lab caption says the same. |
+| 2 | "The Arab lands" went to Britain and France overstates it: the Hejaz and Yemen were independent; the mandates were Syria, Lebanon, Iraq, Palestine and Transjordan | Fixed to "most of the Arab lands" on every surface: the map key, lecture card 6, the First & 10 Ottoman section and BeReady takeaway, slides 15 and 17 and the slide 4 table. |
+| 3 | Deep reading: Lausanne recognized Turkey's "borders", but it left the frontier with Iraq (Mosul) open until 1926 | Fixed: "nearly all the borders ... (the frontier with Iraq was settled later)". |
+| 4 | Deep reading closing card: oil "to redistribute"; Article 27 made subsoil oil the nation's inalienable property, with private parties holding concessions | Fixed: "claimed the land for the nation so it could be redistributed, and the oil underground for the nation itself". |
+
+**The loop stops here** (three full passes with defects, then one targeted fourth pass, per the build-topic stop rule). Findings fell from 28 (pass 1) to 11, then 15 across both pass 3 reviewers, then 4. Every finding is fixed or rejected above; none is left open.

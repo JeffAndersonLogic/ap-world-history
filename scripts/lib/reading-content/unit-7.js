@@ -172,7 +172,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "In 1914 the Young Turk government entered the First World War on Germany's side. In 1918 it lost. British and French forces held its Arab lands, and the winners' warships anchored off its capital, Istanbul. The peace treaty of 1920 would have carved up even Anatolia, the Turkish heartland, among Greece, Armenia, France and Italy."
+            "html": "In 1914 the Young Turk government entered the First World War on Germany's side. In 1918 it lost. British and French forces held most of its Arab lands, and the winners' warships anchored off its capital, Istanbul. The peace treaty of 1920 would have carved up even Anatolia, the Turkish heartland, among Greece, Armenia, France and Italy."
           },
           {
             "type": "p",
@@ -180,7 +180,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "The Republic was a nation-state for Turks, not an empire of many peoples. But its leaders had been Ottoman officers and officials. And the Arab lands it lost did not go free: Britain and France ruled them as <span class=\"kt\">mandates</span>, territories run by another country under the League of Nations (Topic 7.5)."
+            "html": "The Republic was a nation-state for Turks, not an empire of many peoples. But its leaders had been Ottoman officers and officials. And most of the Arab lands it lost did not go free: Britain and France ruled them as <span class=\"kt\">mandates</span>, territories run by another country under the League of Nations (Topic 7.5)."
           }
         ],
         "callout": {
@@ -212,7 +212,7 @@ module.exports = {
         }
       }
     ],
-    "takeaway": "In 1900 the West dominated the world, and four old orders stood beside it: the Qing in China, Díaz in Mexico, the Romanov tsars in Russia and the Ottoman sultans. The three empires each fell when pressure from inside met pressure from outside; Mexico's old order broke in a political crisis. In China, foreign wars, the Boxer indemnity and foreign loans met reformers and New Army soldiers the court had trained, and the emperor gave up the throne in 1912; generals and warlords then held power. In Mexico, a rigged election in 1910 was the political crisis, foreign money and landless villages the deeper pressure; the Constitution of 1917 challenged who owned the land and the oil, though generals still ruled. In Russia, defeat by Japan and Bloody Sunday cracked the tsar's rule in 1905, and the First World War broke it in February 1917; the Bolsheviks seized power in October, and these changes led to communist revolution under one-party rule. The Ottomans lost control of some of their taxes to a council run for foreign lenders, then their Balkan lands and then the war, and Mustafa Kemal founded the Republic of Turkey in 1923, while Britain and France took the Arab lands as mandates. New states replaced the old orders. Strong rulers, foreign pressure and the West's place at the top kept going.",
+    "takeaway": "In 1900 the West dominated the world, and four old orders stood beside it: the Qing in China, Díaz in Mexico, the Romanov tsars in Russia and the Ottoman sultans. The three empires each fell when pressure from inside met pressure from outside; Mexico's old order broke in a political crisis. In China, foreign wars, the Boxer indemnity and foreign loans met reformers and New Army soldiers the court had trained, and the emperor gave up the throne in 1912; generals and warlords then held power. In Mexico, a rigged election in 1910 was the political crisis, foreign money and landless villages the deeper pressure; the Constitution of 1917 challenged who owned the land and the oil, though generals still ruled. In Russia, defeat by Japan and Bloody Sunday cracked the tsar's rule in 1905, and the First World War broke it in February 1917; the Bolsheviks seized power in October, and these changes led to communist revolution under one-party rule. The Ottomans lost control of some of their taxes to a council run for foreign lenders, then their Balkan lands and then the war, and Mustafa Kemal founded the Republic of Turkey in 1923, while Britain and France took most of the Arab lands as mandates. New states replaced the old orders. Strong rulers, foreign pressure and the West's place at the top kept going.",
     "checkBadge": "Check Your Thinking",
     "checkTitle": "Three Questions, Supported Answers Only",
     "questions": [

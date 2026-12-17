@@ -177,7 +177,7 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "Outside: a default in 1875 and a council for foreign lenders from 1881; Libya lost in 1911 and 1912 and nearly all European land in 1912 and 1913. Inside: nationalist movements and the **Young Turks** of 1908.",
           "On Germany's side in the First World War, the empire was defeated in 1918. **Mustafa Kemal** led a national army from Ankara; the sultanate ended in 1922 and the **Republic of Turkey** was declared on 29 October 1923.",
-          "Kept going: Ottoman officers led the new state, and the Arab lands went to Britain and France as **mandates** (Topic 7.5)."
+          "Kept going: Ottoman officers led the new state, and most of the Arab lands went to Britain and France as **mandates** (Topic 7.5)."
         ],
         image: {
           title: "Mustafa Kemal",
@@ -204,11 +204,11 @@ window.BEHISTORICAL_LESSON = {
   },
 
   map: {
-    title: "Map: Empires and Colonies, Early 1898",
+    title: "Map: Empires and Colonies, 1898",
     url: "../assets/images/commons/world-1898-empires-colonies-territory-8ea39f.png",
     sourceUrl: "https://commons.wikimedia.org/wiki/File:World_1898_empires_colonies_territory.png",
     caption: "A modern map of empires and colonies drawn from the borders of 1898, at the start of the century this unit covers.",
-    intro: "Use the map to see where power sat as the century turned (it shows early 1898, before the United States took colonies overseas), and to find the four old orders this topic follows: Qing China, the Russian Empire, the Ottoman Empire and Mexico.",
+    intro: "Use the map to see where power sat as the century turned (it shows 1898 just before the war with Spain, in which the United States took the Philippines, Guam and Puerto Rico), and to find the four old orders this topic follows: Qing China, the Russian Empire, the Ottoman Empire and Mexico.",
     prompt: "Find the Qing, Russian and Ottoman empires and Mexico. For each, name one neighbor or foreign power that could press on it from outside. Then use what you know from the reading: by 1923, what had changed on this map, and what had not?",
     notes: [
       "In 1900 the **West dominated the global political order**: industrial powers held colonies on every inhabited continent.",
