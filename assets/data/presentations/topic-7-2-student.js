@@ -224,8 +224,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "text": "Austria-Hungary takes over the running of **Bosnia**."
           },
           {
-            "label": "1908",
-            "text": "It **annexes** Bosnia. Serbia is furious; Russia backs down."
+            "label": "1908 to 1909",
+            "text": "It **annexes** Bosnia. Serbia is furious; in 1909 Russia backs down."
           },
           {
             "label": "1912 to 1913",
@@ -469,7 +469,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "label": "It meant",
             "priority": "A nation of their own: Bosnia's **South Slavs** out of Austria-Hungary and united with the other South Slavs",
             "responseLabel": "So",
-            "response": "Officers of the Black Hand, a secret Serbian society, gave them **pistols and bombs**"
+            "response": "Members of the Black Hand, a secret Serbian society, gave them **pistols and bombs**"
           },
           {
             "name": "Austria-Hungary",
@@ -525,7 +525,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
     {
       "kind": "calendar-month",
       "eyebrow": "VI · Five Weeks",
-      "title": "Three quiet weeks, then twelve days.",
+      "title": "Three and a half quiet weeks, then twelve days.",
       "kc": "KC-6.2.IV.B.i",
       "template": {
         "start": "1914-06-28",
@@ -554,7 +554,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "date": "1914-07-25",
             "tone": "decision",
-            "label": "Serbia's reply: conditions, one refusal"
+            "label": "Serbia's hedged reply"
           },
           {
             "date": "1914-07-28",
@@ -638,7 +638,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "from": "Paris",
             "to": "the army",
             "text": "France, Russia's ally, orders **general mobilization**.",
-            "effect": "Germany declares **war on France**, 3 August."
+            "effect": "Germany's war plan meant attacking France first: **war on France**, 3 August."
           },
           {
             "date": "4 August",
@@ -657,7 +657,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "title": "An ally that stayed out.",
       "kc": "KC-6.2.IV.B.i",
       "template": {
-        "context": "Italy had been in the **Triple Alliance** with Germany and Austria-Hungary since 1882. In August 1914, Austria-Hungary had attacked; no one had attacked it.",
+        "context": "Italy had been in the **Triple Alliance** with Germany and Austria-Hungary since 1882. By 28 July, Austria-Hungary had declared war on Serbia; no one had attacked it.",
         "options": [
           {
             "label": "Option A",
@@ -694,7 +694,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "label": "Beyond Europe",
             "change": "23 August and late October",
-            "connection": "**Japan** declares war; later takes Germany's base in China and north Pacific islands. The **Ottoman Empire** joins Germany."
+            "connection": "**Japan** declares war; later takes Germany's base in China and north Pacific islands. The **Ottoman Empire**, Germany's secret ally, enters the war."
           }
         ]
       }

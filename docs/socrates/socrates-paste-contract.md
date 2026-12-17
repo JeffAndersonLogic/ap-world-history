@@ -44,7 +44,7 @@ Key concept: Unit 7: Learning Objective B Explain the causes and consequences of
 Focus terms: Balkans, Balkan Wars, Bosnia, Franz Ferdinand, Gavrilo Princip, Blank Check, ultimatum, mobilization, Triple Alliance, Triple Entente, Belgium, nationalism.
 Reasoning skill: Developments and Processes.
 Strong answer checklist: Trace the steps in order, from 28 June to 4 August 1914. Show where each of the three escalating causes pushed the crisis forward. Show that the alliances did not act by themselves: name a decision and who made it.
-Assigned prompt: Explain how the murder of Archduke Franz Ferdinand became a world war. Your answer must show how territorial and regional conflicts, the flawed alliance system and intense nationalism combined to escalate the crisis, as the CED describes, and must name at least one decision a leader made.
+Assigned prompt: Explain how the murder of Archduke Franz Ferdinand became a world war. Your answer must show how territorial and regional conflicts, the flawed alliance system and intense nationalism combined to escalate the crisis, as the Key Concept says, and must name at least one decision a leader made.
 
 Here is my response:
 

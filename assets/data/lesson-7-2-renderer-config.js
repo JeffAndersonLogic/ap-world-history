@@ -37,10 +37,10 @@
   lesson.map = {
     ...lesson.map,
     key: [
-      { label: 'Triple Alliance', detail: 'Germany and Austria-Hungary, allies since 1879, joined by Italy in 1882. On 6 July 1914 Germany promised to stand by Austria-Hungary whatever it did about Serbia (the Blank Check). Italy declared itself neutral in August 1914.' },
+      { label: 'Triple Alliance', detail: 'Germany and Austria-Hungary, allies since 1879, joined by Italy in 1882. On 6 July 1914 Germany promised to stand by Austria-Hungary and left the decision about Serbia to Vienna (the Blank Check). Italy declared itself neutral in August 1914.' },
       { label: 'Triple Entente', detail: 'France and Russia, allies since 1894, and Britain, which settled its quarrels with France in 1904 and with Russia in 1907 but promised neither of them that it would fight. Russia backed Serbia, and France backed Russia.' },
       { label: 'The Balkans', detail: 'As the Ottoman Empire retreated (Topic 7.1), Serbia and its neighbors took almost all of its European land in the Balkan Wars of 1912 and 1913. Austria-Hungary, Serbia’s neighbor, saw a bigger Serbia as a danger; Russia saw itself as Serbia’s protector.' },
-      { label: 'Geographic takeaway', detail: 'Germany sits between France and Russia. Its plan for a war with Russia was to beat France first by marching through neutral Belgium, which is how a quarrel in the Balkans reached Belgium and brought Britain in on 4 August 1914.' }
+      { label: 'Geographic takeaway', detail: 'Germany sits between France and Russia. Its plan for a war with Russia was to beat France first by marching through neutral Belgium (the small unlabeled country between France and Germany), which is how a quarrel in the Balkans reached Belgium and brought Britain in on 4 August 1914.' }
     ]
   };
 
@@ -98,7 +98,7 @@
       cardDesc: 'Quarrels over land, the flawed alliance system and intense nationalism: how the tension became a world war.',
       learningTargets: [lesson.learningTargets[1].target, lesson.learningTargets[2].target],
       successCriteria: [lesson.successCriteria[1].criteria, lesson.successCriteria[2].criteria],
-      prompt: 'Explain how the murder of Archduke Franz Ferdinand became a world war. Your answer must show how territorial and regional conflicts, the flawed alliance system and intense nationalism combined to escalate the crisis, as the CED describes, and must name at least one decision a leader made.',
+      prompt: 'Explain how the murder of Archduke Franz Ferdinand became a world war. Your answer must show how territorial and regional conflicts, the flawed alliance system and intense nationalism combined to escalate the crisis, as the Key Concept says, and must name at least one decision a leader made.',
       responseType: 'Checkpoint 2',
       terms: ['Balkans', 'Balkan Wars', 'Bosnia', 'Franz Ferdinand', 'Gavrilo Princip', 'Blank Check', 'ultimatum', 'mobilization', 'Triple Alliance', 'Triple Entente', 'Belgium', 'nationalism'],
       focus: ['Trace the steps in order, from 28 June to 4 August 1914.', 'Show where each of the three escalating causes pushed the crisis forward.', 'Show that the alliances did not act by themselves: name a decision and who made it.']
@@ -118,7 +118,7 @@
       title: 'European alliances, 1914',
       url: '../assets/images/commons/map-europe-alliances-1914-en-45b938.svg',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:Map_Europe_alliances_1914-en.svg',
-      caption: 'A modern historical map of Europe in 1914, showing the Triple Alliance, the Triple Entente and the neutral states. Drawn for Wikimedia Commons, CC BY-SA 2.5; not a document from the period.',
+      caption: 'A modern historical map of Europe in 1914, showing the Triple Alliance, the Triple Entente, and Serbia and Montenegro marked as Slavic allies of Russia; the other countries are left uncolored. Drawn for Wikimedia Commons, CC BY-SA 2.5; not a document from the period.',
       prompt: 'NOTICE where Germany sits between its two rivals, and which group Italy is colored as. INFER what Germany\'s position meant for any war with Russia. Then remember what Italy actually did in August 1914: what does that tell you about what a map of alliances can and cannot predict?'
     },
     {
@@ -132,7 +132,7 @@
       title: 'The assassination at Sarajevo',
       url: '../assets/images/commons/dc-1914-27-d-sarajevo-ba0790.jpg',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:DC-1914-27-d-Sarajevo.jpg',
-      caption: 'Achille Beltrame\'s illustration of the murder of Archduke Franz Ferdinand and his wife Sophie, 28 June 1914, on the front page of the Italian weekly La Domenica del Corriere, 12 July 1914. An artist imagined the scene for a mass audience; it is not a photograph.',
+      caption: 'Achille Beltrame\'s illustration of the murder of Archduke Franz Ferdinand and his wife Sophie, 28 June 1914, on the front page of the Italian weekly La Domenica del Corriere, dated 5 to 12 July 1914. An artist imagined the scene for a mass audience; it is not a photograph.',
       prompt: 'NOTICE how the artist has staged the moment and who is at the center of it. INFER why an Italian weekly put this murder on its cover within days. What can this card explain that the alliance map cannot, and why is it not enough, on its own, to explain a world war?'
     },
     {

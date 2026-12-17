@@ -405,7 +405,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "In the Balkans it meant peoples who wanted a nation of their own. Gavrilo Princip belonged to Young Bosnia, a group of students who wanted Bosnia's South Slavs out of Austria-Hungary and united with Serbia and the other South Slavs. Officers of a secret Serbian society called the Black Hand gave Princip and his friends pistols and bombs."
+            "html": "In the Balkans it meant peoples who wanted a nation of their own. Gavrilo Princip belonged to Young Bosnia, a group of students who wanted Bosnia's South Slavs out of Austria-Hungary and united with Serbia and the other South Slavs. Members of a secret Serbian society called the Black Hand, including a Serbian army officer, gave Princip and his friends pistols and bombs."
           },
           {
             "type": "p",
@@ -459,7 +459,7 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "Because the great powers were empires, a European war became a world war almost at once. When Britain declared war, India, Canada, Australia, New Zealand and South Africa were at war too, because Britain spoke for them. In August, British and French colonial troops invaded the German colony of Togoland in West Africa. Japan, Britain's ally, declared war on Germany on 23 August and took Germany's base in China and its islands in the north Pacific; Australia and New Zealand took Germany's other Pacific colonies. At the end of October the Ottoman Empire joined Germany, and the war spread to the Middle East. In September, soldiers of the Indian Army landed at Marseille, in southern France, to fight in Europe."
+            "html": "Because the great powers were empires, a European war became a world war almost at once. When Britain declared war, India, Canada, Australia, New Zealand and South Africa were at war too, because Britain spoke for them. In August, British and French colonial troops invaded the German colony of Togoland in West Africa. Japan, Britain's ally, declared war on Germany on 23 August and took Germany's base in China and its islands in the north Pacific; Australia and New Zealand took Germany's other Pacific colonies. At the end of October the Ottoman Empire, Germany's secret ally since 2 August, entered the war, and the war spread to the Middle East. In September, soldiers of the Indian Army landed at Marseille, in southern France, to fight in Europe."
           },
           {
             "type": "p",

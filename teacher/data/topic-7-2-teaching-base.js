@@ -111,7 +111,7 @@ window.BEHISTORICAL_TEACHING = {
         'The great powers: pride, and the fear of backing down'
       ] },
       { label: 'VI', title: 'Five weeks', kc: 'KC-6.2.IV.B.i', points: [
-        'Three quiet weeks, then twelve days',
+        'Three and a half quiet weeks, then twelve days',
         'The Blank Check, 5 and 6 July, read in its own words',
         'Ultimatum, reply, war on Serbia, Russia mobilizes, Germany\'s declarations, Belgium',
         'Italy stayed out: the alliances were not automatic'
@@ -143,7 +143,7 @@ window.BEHISTORICAL_TEACHING = {
       { term: 'Triple Entente', def: 'France, Russia and Britain, joined by an alliance and two understandings by 1907.' },
       { term: 'Mobilization', def: 'Calling up soldiers and moving them toward the borders, ready for war.' },
       { term: 'Nationalism', def: 'Fierce loyalty to and pride in one\'s nation, or the wish for a nation of one\'s own.' },
-      { term: 'Blank Check', def: 'Germany\'s promise of 5 and 6 July 1914 to stand by Austria-Hungary, whatever it did about Serbia.' },
+      { term: 'Blank Check', def: 'Germany\'s promise of 5 and 6 July 1914 to stand by Austria-Hungary and leave the decision about Serbia to Vienna.' },
       { term: 'Ultimatum', def: 'A list of demands with a deadline, and a threat if it is not met.' }
     ],
     watch: [
@@ -172,7 +172,7 @@ window.BEHISTORICAL_TEACHING = {
     { id: 'warplan', label: 'The War Plan', range: '36-38', minutes: 2, teacher: 'To fight Russia, strike France through Belgium.', students: 'Why could Germany not wait?', slide: 13 },
     { id: 'nationalism', label: 'Pride in the Nation', range: '38-40', minutes: 2, teacher: 'Three meanings of nationalism.', students: 'Whose nationalism threatened whom?', slide: 14 },
     { id: 'pride', label: 'Pride and Fear', range: '40-42', minutes: 2, teacher: 'Newspapers, leaders and crowds in August 1914.', students: 'Did everyone cheer?', slide: 15 },
-    { id: 'calendar', label: 'Five Weeks', range: '42-44', minutes: 2, teacher: 'Three quiet weeks, then twelve days.', students: 'Where does the pace change?', slide: 16 },
+    { id: 'calendar', label: 'Five Weeks', range: '42-44', minutes: 2, teacher: 'Three and a half quiet weeks, then twelve days.', students: 'Where does the pace change?', slide: 16 },
     { id: 'blankcheck', label: 'The Blank Check', range: '44-46', minutes: 2, teacher: 'Read the telegram in its own words.', students: 'What does it leave to Vienna?', slide: 17 },
     { id: 'telegrams', label: 'Decisions by Telegram', range: '46-49', minutes: 3, teacher: 'Model 1.B: each step, its decision, its cause.', students: 'Which cause is at work here?', slide: 18 },
     { id: 'italy', label: 'Italy\'s Choice', range: '49-50', minutes: 1, teacher: 'An ally stayed out.', students: 'What does it show about the alliances?', slide: 19 },
@@ -450,7 +450,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         land: [
           'From 1898 Germany passed laws to build a fleet of battleships. Its leaders wanted a navy that would make Germany count as a world power, beside its new colonies.',
-          'Britain depended on its navy to protect its islands, its trade and its empire. In 1906 it launched HMS Dreadnought, a battleship faster than any before it and armed with big guns only. It made every older battleship out of date, and both countries raced to build more ships like it.',
+          'Britain depended on its navy to protect its islands, its trade and its empire. In 1906 it launched HMS Dreadnought, a battleship faster than any before it, with a main battery of big guns only. It made every older battleship out of date, and both countries raced to build more ships like it.',
           'Britain stayed ahead, but it now saw Germany, not France or Russia, as its main rival. That is the naval race\'s place in the story: one more way competition turned the powers into rivals.',
           'Keep the numbers out of it. Counts of "dreadnoughts" by 1914 differ by source and by whether battlecruisers are counted, so the slide says only that Britain stayed ahead.'
         ],
@@ -465,7 +465,7 @@ window.BEHISTORICAL_TEACHING = {
       template: {
         steps: [
           { label: '1878', text: 'Austria-Hungary takes over the running of **Bosnia**.' },
-          { label: '1908', text: 'It **annexes** Bosnia. Serbia is furious; Russia backs down.' },
+          { label: '1908 to 1909', text: 'It **annexes** Bosnia. Serbia is furious; in 1909 Russia backs down.' },
           { label: '1912 to 1913', text: 'The **Balkan Wars**: Serbia nearly doubles in size.' },
           { label: '1914', key: true, text: 'Austria-Hungary fears for its **survival**; Russia will not back down again.' }
         ],
@@ -616,7 +616,7 @@ window.BEHISTORICAL_TEACHING = {
       footer: '**Nationalism**: fierce loyalty to one\'s nation, or the wish for a nation of one\'s own.',
       template: {
         voices: [
-          { name: 'Young Bosnia', label: 'It meant', priority: 'A nation of their own: Bosnia\'s **South Slavs** out of Austria-Hungary and united with the other South Slavs', responseLabel: 'So', response: 'Officers of the Black Hand, a secret Serbian society, gave them **pistols and bombs**' },
+          { name: 'Young Bosnia', label: 'It meant', priority: 'A nation of their own: Bosnia\'s **South Slavs** out of Austria-Hungary and united with the other South Slavs', responseLabel: 'So', response: 'Members of the Black Hand, a secret Serbian society, gave them **pistols and bombs**' },
           { name: 'Austria-Hungary', label: 'It meant', priority: 'A danger: an empire of Germans, Hungarians, Czechs, Poles, Croats, Serbs and more', responseLabel: 'So', response: 'If the South Slavs broke away, **others might follow**' },
           { name: 'The great powers', label: 'It meant', priority: 'Pride: newspapers that sneered at rival nations', responseLabel: 'So', response: 'Backing down looked like **weakness**, and could cost a great power its place' }
         ]
@@ -632,7 +632,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         land: [
           'Nationalism, fierce loyalty to and pride in one\'s nation, ran through all of it, and it meant different things to different people.',
-          'In the Balkans it meant peoples who wanted a nation of their own. Gavrilo Princip belonged to Young Bosnia, a group of students who wanted Bosnia\'s South Slavs out of Austria-Hungary and united with Serbia and the other South Slavs. Officers of a secret Serbian society called the Black Hand gave Princip and his friends pistols and bombs. How much the Serbian government knew is still argued; say so if asked.',
+          'In the Balkans it meant peoples who wanted a nation of their own. Gavrilo Princip belonged to Young Bosnia, a group of students who wanted Bosnia\'s South Slavs out of Austria-Hungary and united with Serbia and the other South Slavs. Members of a secret Serbian society called the Black Hand, including a Serbian army officer, gave Princip and his friends pistols and bombs. How much the Serbian government knew is still argued; say so if asked.',
           'To the rulers of Austria-Hungary that same nationalism was a threat. Their empire held Germans, Hungarians, Czechs, Poles, Croats, Serbs and many other peoples. If the South Slavs broke away, others might follow.',
           'Among the great powers, nationalism meant pride. Newspapers sneered at rival nations, and leaders believed that backing down in a crisis would make their country look weak and cost it its place as a great power.'
         ],
@@ -674,7 +674,7 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       phase: 'calendar', kind: 'calendar-month', eyebrow: 'VI · Five Weeks',
-      kc: 'KC-6.2.IV.B.i', title: 'Three quiet weeks, then twelve days.',
+      kc: 'KC-6.2.IV.B.i', title: 'Three and a half quiet weeks, then twelve days.',
       template: {
         start: '1914-06-28', end: '1914-08-04',
         events: [
@@ -682,7 +682,7 @@ window.BEHISTORICAL_TEACHING = {
           { date: '1914-07-05', tone: 'promise', label: 'The Kaiser promises support' },
           { date: '1914-07-06', tone: 'promise', label: 'Blank Check telegram' },
           { date: '1914-07-23', tone: 'decision', label: 'Ultimatum: 48 hours' },
-          { date: '1914-07-25', tone: 'decision', label: 'Serbia\'s reply: conditions, one refusal' },
+          { date: '1914-07-25', tone: 'decision', label: 'Serbia\'s hedged reply' },
           { date: '1914-07-28', tone: 'war', label: 'War on Serbia' },
           { date: '1914-07-30', tone: 'decision', label: 'Russia mobilizes' },
           { date: '1914-08-01', tone: 'war', label: 'Germany: war on Russia' },
@@ -725,17 +725,17 @@ window.BEHISTORICAL_TEACHING = {
           'An AI reconstruction of a telegraph room, labeled',
           'The telegram\'s own words, cut marked',
           'Berlin leaves the decision on Serbia to Vienna',
-          'And promises to stand by it, whatever it decides',
+          'And promises to stand by it, and leaves the decision to Vienna',
           'Why historians call it a blank check'
         ],
         land: [
           'The picture is an AI reconstruction, not a photograph: a foreign ministry telegraph room at night in July 1914, clerks at telegraph keys and an official reading a telegram. Decisions in 1914 traveled by telegram. It is a scene, not evidence.',
           'The words are the telegram\'s own, from the English translation of the German documents published in 1924 (Outbreak of the World War: German Documents Collected by Karl Kautsky, No. 15). The cut is marked. Germany\'s chancellor, Theobald von Bethmann Hollweg, sent it on 6 July to the German ambassador in Vienna, confirming what the Kaiser had told Austria-Hungary\'s ambassador the day before.',
-          'Read it in two halves. First: Serbia is Austria-Hungary\'s business, not Germany\'s. Second: whatever Austria-Hungary does, Germany will "faithfully stand by" it. Historians call this the Blank Check, like a signed check with the amount left blank: Vienna could decide what to do about Serbia, knowing Germany would back it.',
-          'Which cause is this? The web of promises: an alliance turned into backing for whatever an ally chose.'
+          'Read it in two halves. First: Serbia is Austria-Hungary\'s business, not Germany\'s. Second: Germany will "faithfully stand by" Austria-Hungary, as its alliance requires, without asking what Vienna plans. Historians call this the Blank Check, like a signed check with the amount left blank: Vienna could decide what to do about Serbia, knowing Germany would back it.',
+          'Which cause is this? The web of promises: an alliance turned into backing for a decision the ally would make alone.'
         ],
         ask: 'What does this telegram leave to Vienna, and what does it promise?',
-        listenFor: 'It leaves the decision about Serbia to Austria-Hungary, and promises that Germany will stand by Austria-Hungary whatever it decides.',
+        listenFor: 'It leaves the decision about Serbia to Austria-Hungary, and promises that Germany will stand by Austria-Hungary and leaves the decision about Serbia to Vienna.',
         ap: 'Sourcing: a government\'s own telegram, written to an ally, meant to reassure.'
       }
     },
@@ -747,7 +747,7 @@ window.BEHISTORICAL_TEACHING = {
           { date: '23 July', from: 'Vienna', to: 'Belgrade', text: 'Ten demands and an answer in **48 hours**, including Austro-Hungarian officials in Serbia\'s investigation.', effect: 'Vienna\'s leaders **expected a refusal**.' },
           { date: '25 July', from: 'Belgrade', to: 'Vienna', key: true, text: 'A polite reply: some demands accepted, many with conditions; it **refuses** Austro-Hungarian officials in its investigation.', effect: 'Relations broken; **war on Serbia** on 28 July.' },
           { date: '30 July', from: 'St Petersburg', to: 'the army', text: 'Russia orders **general mobilization**: its whole army.', effect: 'Germany demands it stop, then declares **war on Russia**, 1 August.' },
-          { date: '1 August', from: 'Paris', to: 'the army', text: 'France, Russia\'s ally, orders **general mobilization**.', effect: 'Germany declares **war on France**, 3 August.' },
+          { date: '1 August', from: 'Paris', to: 'the army', text: 'France, Russia\'s ally, orders **general mobilization**.', effect: 'Germany\'s war plan meant attacking France first: **war on France**, 3 August.' },
           { date: '4 August', from: 'London', to: 'Berlin', text: 'Britain demands that Germany **respect Belgium\'s neutrality**, with an answer that night.', effect: 'No promise comes. **Britain is at war** with Germany.' }
         ],
         source: 'All five are summarized. The Blank Check, on the slide before, is quoted.'
@@ -757,7 +757,7 @@ window.BEHISTORICAL_TEACHING = {
         keys: [
           'Model 1.B: step, decision, cause',
           'Ultimatum: Vienna expected refusal (its aim)',
-          'Serbia: conditions, one refusal',
+          'Serbia: a hedged reply',
           'Russia: general mobilization, 30 July',
           'Germany: war on Russia 1 August, France 3 August',
           'Belgium, 4 August: Britain in'
@@ -765,7 +765,7 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'Model the skill out loud, one slip at a time: say the step, the decision that made it, and which cause is at work. Then let students do the next one.',
           '23 July: Austria-Hungary sent Serbia an ultimatum with 48 hours to answer. Its leaders expected, and largely wanted, a refusal, so they would have a reason for war. (Cause: quarrels over land, and Austria-Hungary\'s fear of Serbian nationalism.) 25 July: Serbia\'s reply was polite and accepted some demands, many of them only with conditions, but it refused to let Austro-Hungarian officials take part in an investigation inside Serbia. Austria-Hungary broke off relations, and on 28 July declared war on Serbia.',
-          '30 July: Russia, backing Serbia and unwilling to back down again, ordered its whole army to mobilize. (Causes: the web of promises and pride.) Germany demanded that Russia stop, and on 1 August declared war on Russia. France, Russia\'s ally, mobilized the same day, and on 3 August Germany declared war on France. (Cause: the web of promises, and the war plan.)',
+          '30 July: Russia, backing Serbia and unwilling to back down again, ordered its whole army to mobilize. (Causes: the web of promises and pride.) Germany demanded that Russia stop, and on 1 August declared war on Russia. France, Russia\'s ally, mobilized the same day. Germany\'s only war plan meant attacking France first, whatever France did, and on 3 August Germany declared war on France. (Cause: the web of promises, and the war plan.)',
           '4 August: German armies crossed into Belgium on their way to France. Britain, which had guaranteed Belgium\'s neutrality in 1839, demanded that Germany respect it. No promise came, and that night Britain declared war on Germany.',
           'The slips are summaries, and the slide says so; only the Blank Check is quoted.'
         ],
@@ -778,7 +778,7 @@ window.BEHISTORICAL_TEACHING = {
       phase: 'italy', kind: 'decision-crossroads', eyebrow: 'VI · Five Weeks · Italy\'s Choice',
       kc: 'KC-6.2.IV.B.i', title: 'An ally that stayed out.',
       template: {
-        context: 'Italy had been in the **Triple Alliance** with Germany and Austria-Hungary since 1882. In August 1914, Austria-Hungary had attacked; no one had attacked it.',
+        context: 'Italy had been in the **Triple Alliance** with Germany and Austria-Hungary since 1882. By 28 July, Austria-Hungary had declared war on Serbia; no one had attacked it.',
         options: [
           { label: 'Option A', action: 'Join Germany and Austria-Hungary', tradeoff: 'Keep faith with its allies, against France and Britain, whose navies ruled the Mediterranean.' },
           { label: 'Option B', action: 'Stay neutral', tradeoff: 'Say the alliance was for **defense** only, and wait to see what each side would offer.' }
@@ -811,7 +811,7 @@ window.BEHISTORICAL_TEACHING = {
         levels: [
           { label: 'Europe', change: '28 July to 4 August', connection: 'Every great power in Europe but **Italy** at war.' },
           { label: 'The empires', change: 'August and September', connection: '**India, Canada, Australia, New Zealand** and **South Africa** join Britain\'s war. Fighting in German **Togoland**.' },
-          { label: 'Beyond Europe', change: '23 August and late October', connection: '**Japan** declares war; later takes Germany\'s base in China and north Pacific islands. The **Ottoman Empire** joins Germany.' }
+          { label: 'Beyond Europe', change: '23 August and late October', connection: '**Japan** declares war; later takes Germany\'s base in China and north Pacific islands. The **Ottoman Empire**, Germany\'s secret ally, enters the war.' }
         ]
       },
       notes: {
@@ -821,12 +821,12 @@ window.BEHISTORICAL_TEACHING = {
           'Britain declared war for its whole empire',
           'Togoland, West Africa, August 1914',
           'Japan at war with Germany, 23 August',
-          'Ottomans join Germany, end of October',
+          'Ottomans enter the war, end of October',
           'Indian Army at Marseille, September'
         ],
         land: [
           'Because the great powers were empires, a European war became a world war almost at once. When Britain declared war, India, Canada, Australia, New Zealand and South Africa were at war too, because Britain spoke for them.',
-          'In August British and French colonial troops invaded the German colony of Togoland in West Africa. Japan, Britain\'s ally, declared war on Germany on 23 August and took Germany\'s base in China and its islands in the north Pacific; Australia and New Zealand took the rest of Germany\'s Pacific colonies. At the end of October the Ottoman Empire joined Germany, and the war spread to the Middle East. In September soldiers of the Indian Army landed at Marseille, in southern France, to fight in Europe.',
+          'In August British and French colonial troops invaded the German colony of Togoland in West Africa. Japan, Britain\'s ally, declared war on Germany on 23 August and took Germany\'s base in China and its islands in the north Pacific; Australia and New Zealand took the rest of Germany\'s Pacific colonies. At the end of October the Ottoman Empire, Germany\'s secret ally since 2 August, entered the war, and the war spread to the Middle East. In September soldiers of the Indian Army landed at Marseille, in southern France, to fight in Europe.',
           'This closes the loop on the Key Concept: sentence one (imperialist expansion) built the tension, and at the end the empires carry the war around the world.'
         ],
         ask: 'Why did a war that began over Serbia reach West Africa and the Pacific within weeks?',
@@ -955,7 +955,7 @@ window.BEHISTORICAL_TEACHING = {
           'Hand off to 7.3: total war'
         ],
         land: [
-          'The picture is a modern historical map, not an AI picture and not a document from the period: the world\'s empires and colonies in 1898, each power in its own color. The empires on this map built the tension of section II, and in 1914 they carried the war around the world. It closes the story where the Key Concept\'s first sentence began.',
+          'The picture is a modern historical map, not an AI picture and not a document from the period: the world\'s empires and colonies in 1898, each power in its own color. Several borders changed by 1914 (France took Morocco, Italy took Libya, the Boer republics became part of British South Africa, and China\'s empire fell in 1912), but the empires on this map built the tension of section II, and in 1914 they carried the war around the world. It closes the story where the Key Concept\'s first sentence began.',
           'This sentence answers learning objective B\'s causes: competing for empire built the tension; quarrels over land, a web of promises and fierce national pride escalated it; and one murder in Sarajevo became a world war.',
           'Leave the 7.3 question open: the powers expected a short war. How do you fight a war that uses up a whole society? Do not answer it.'
         ],

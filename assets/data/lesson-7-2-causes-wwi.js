@@ -94,7 +94,7 @@ window.BEHISTORICAL_LESSON = {
 
   lecture: {
     title: "Causes of World War I: One Murder, a World War",
-    intro: "Use these cards to answer the question that drives this topic: why did one murder in Sarajevo become a world war? The CED's answer has two parts. Competing for empire built the tension between the great powers. Then quarrels over land, a web of promises and fierce national pride escalated it, until a quarrel in the Balkans became a war of empires around the world.",
+    intro: "Use these cards to answer the question that drives this topic: why did one murder in Sarajevo become a world war? The College Board's answer has two parts. Competing for empire built the tension between the great powers. Then quarrels over land, a web of promises and fierce national pride escalated it, until a quarrel in the Balkans became a war of empires around the world.",
     videos: [
       {
         title: "Heimler's History: AP World Topic 7.2",
@@ -109,11 +109,11 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "On **28 June 1914** Gavrilo Princip, a nineteen-year-old Bosnian Serb, shot **Archduke Franz Ferdinand**, the man next in line to rule Austria-Hungary, and his wife **Sophie** in Sarajevo.",
           "Five weeks later every great power in Europe but Italy was at war. By November the war had reached Africa, the Middle East and the Pacific.",
-          "The CED's answer has two parts: **tension** (the great powers were empires, competing all over the world) and **escalation** (quarrels over land, a web of promises and fierce national pride turned the tension into a general war)."
+          "The College Board's answer has two parts: **tension** (the great powers were empires, competing all over the world) and **escalation** (quarrels over land, a web of promises and fierce national pride turned the tension into a general war)."
         ],
         image: {
           title: "The murder at Sarajevo, as an Italian weekly drew it",
-          caption: "Achille Beltrame's front page for La Domenica del Corriere, 12 July 1914. The artist imagined the scene; it is not a photograph.",
+          caption: "Achille Beltrame's front page for La Domenica del Corriere, dated 5 to 12 July 1914. The artist imagined the scene; it is not a photograph.",
           url: "../assets/images/commons/dc-1914-27-d-sarajevo-ba0790.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:DC-1914-27-d-Sarajevo.jpg"
         }
@@ -150,7 +150,7 @@ window.BEHISTORICAL_LESSON = {
         title: "Escalation 2: A Web of Promises",
         bullets: [
           "**Germany and Austria-Hungary** were allies from 1879, and Italy joined them in 1882: the **Triple Alliance**. **France and Russia** became allies in 1894, and **Britain** settled its quarrels with France (1904) and Russia (1907): the **Triple Entente**.",
-          "The alliances were meant to scare rivals away from war. Their flaws: they tied every local quarrel to the whole of Europe; some promises were secret; and Britain had promised nothing, so Germany could hope Britain would stay out.",
+          "The alliances were meant to scare rivals away from war. Their flaws: they tied every local quarrel to the whole of Europe; some promises were secret; and Britain had promised neither France nor Russia that it would fight, so Germany could hope Britain would stay out.",
           "The war plans ran on timetables. If Germany had to fight Russia, its plan was to beat **France first**, by marching through neutral **Belgium**, before Russia's huge army was ready."
         ],
         image: {
@@ -163,7 +163,7 @@ window.BEHISTORICAL_LESSON = {
       {
         title: "Escalation 3: Pride in the Nation",
         bullets: [
-          "In the Balkans, nationalism meant peoples who wanted a nation of their own. Princip belonged to **Young Bosnia**, students who wanted Bosnia's South Slavs out of Austria-Hungary and united with Serbia and the other South Slavs. Officers of a secret Serbian society, the **Black Hand**, gave them pistols and bombs.",
+          "In the Balkans, nationalism meant peoples who wanted a nation of their own. Princip belonged to **Young Bosnia**, students who wanted Bosnia's South Slavs out of Austria-Hungary and united with Serbia and the other South Slavs. Members of a secret Serbian society, the **Black Hand**, including a Serbian army officer, gave them pistols and bombs.",
           "To the rulers of **Austria-Hungary**, that same nationalism threatened to break their empire apart.",
           "In the great powers, nationalism meant pride, newspapers that sneered at rival nations, and leaders who believed that **backing down** would cost them their standing."
         ],
@@ -177,7 +177,7 @@ window.BEHISTORICAL_LESSON = {
       {
         title: "Five Weeks: The Escalation, Step by Step",
         bullets: [
-          "**5 and 6 July:** Germany promises to stand by Austria-Hungary, whatever it does about Serbia: the **Blank Check**.",
+          "**5 and 6 July:** Germany promises to stand by Austria-Hungary and leaves the decision about Serbia to Vienna: the **Blank Check**.",
           "**23 July:** Austria-Hungary sends Serbia an **ultimatum** with 48 hours to answer; its leaders expected it to be refused. **25 July:** Serbia's reply accepts some demands, many with conditions, and refuses one outright. **28 July:** Austria-Hungary declares war on Serbia.",
           "**30 July:** Russia orders its whole army to **mobilize**. **1 August:** Germany declares war on Russia, and France mobilizes. **3 August:** Germany declares war on France. **4 August:** German armies cross into **Belgium**, and Britain declares war.",
           "**Italy**, Germany's ally, declared itself neutral. The alliances did not decide alone: at every step a leader made a choice, but the promises and the war plans made each choice harder to stop."
@@ -193,12 +193,12 @@ window.BEHISTORICAL_LESSON = {
         title: "Into Global Conflict",
         bullets: [
           "Because the great powers were **empires**, a European war was a world war almost at once. When Britain declared war, **India, Canada, Australia, New Zealand and South Africa** were at war too, which Britain spoke for.",
-          "Fighting began in German **Togoland** in West Africa in August. **Japan**, Britain's ally, declared war on Germany on 23 August and took its base in China and its islands in the north Pacific; Australia and New Zealand took Germany's other Pacific colonies. The **Ottoman Empire** joined Germany at the end of October.",
+          "Fighting began in German **Togoland** in West Africa in August. **Japan**, Britain's ally, declared war on Germany on 23 August and took its base in China and its islands in the north Pacific; Australia and New Zealand took Germany's other Pacific colonies. The **Ottoman Empire**, Germany's secret ally since 2 August, entered the war at the end of October.",
           "Competing for empire built the tension; now the empires carried the war around the world. What the war left is told in other topics: the fall of the Russian and Ottoman empires in Topic 7.1, and the fighting, the peace and its debts in Topics 7.3 to 7.6."
         ],
         image: {
           title: "Empires and colonies of the world, 1898",
-          caption: "A modern map drawn from the borders of 1898: the empires whose colonies and dominions went to war in 1914.",
+          caption: "A modern map of the world's empires in 1898, sixteen years before the war. Several borders changed by 1914: France took Morocco, Italy took Libya, and Britain's South Africa became one dominion.",
           url: "../assets/images/commons/world-1898-empires-colonies-territory-8ea39f.png",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:World_1898_empires_colonies_territory.png"
         }
@@ -210,13 +210,13 @@ window.BEHISTORICAL_LESSON = {
     title: "Map: The European Alliance System, 1914",
     url: "../assets/images/commons/map-europe-alliances-1914-en-45b938.svg",
     sourceUrl: "https://commons.wikimedia.org/wiki/File:Map_Europe_alliances_1914-en.svg",
-    caption: "A modern historical map of Europe in 1914: the Triple Alliance, the Triple Entente and the neutral states, with the Balkans between Austria-Hungary, Russia and the Ottoman Empire.",
+    caption: "A modern historical map of Europe in 1914: the Triple Alliance, the Triple Entente, and Serbia and Montenegro marked as Slavic allies of Russia; the other countries are left uncolored, with the Balkans between Austria-Hungary, Russia and the Ottoman Empire.",
     intro: "Use the map to see how a quarrel in one corner of Europe could reach every great power: two groups of allies faced each other across the continent, and the Balkans sat where Austria-Hungary and Russia both had stakes.",
-    prompt: "Find Serbia, Austria-Hungary, Russia, Germany, France, and Britain on the map. Using the alliance blocs shown, trace how a war between Austria-Hungary and Serbia could pull in every great power in Europe.",
+    prompt: "Find Serbia, Austria-Hungary, Russia, Germany, France, and Britain (labeled United Kingdom) on the map. Using the alliance blocs shown, trace how a war between Austria-Hungary and Serbia could pull in every great power in Europe.",
     notes: [
       "The **Triple Alliance** bound Germany, Austria-Hungary and Italy; the **Triple Entente** linked France, Russia and Britain.",
       "The **Balkans** sat between Austria-Hungary, Russia and the shrinking Ottoman Empire: small new states with big neighbors.",
-      "**Germany** sits between France and Russia. Its plan for a war with Russia was to beat France first, through **Belgium**, which is what brought **Britain** in.",
+      "**Germany** sits between France and Russia. Its plan for a war with Russia was to beat France first, through **Belgium** (the small unlabeled country between France and Germany), which is what brought **Britain** in.",
       "The alliances were meant to prevent war by scaring rivals off. Their flaw was that they tied any war to all of Europe, and in 1914 one ally, **Italy**, stayed out."
     ]
   },
@@ -244,7 +244,7 @@ window.BEHISTORICAL_LESSON = {
 
   primarySource: {
     title: "Primary Source: The \u201cBlank Check\u201d Telegram (6 July 1914)",
-    intro: "A week after the murder in Sarajevo, Austria-Hungary's ambassador brought Kaiser Wilhelm II a letter from Emperor Franz Joseph asking whether Germany would back Austria-Hungary against Serbia. The Kaiser answered yes on 5 July. The next day the German chancellor, Theobald von Bethmann Hollweg, wrote it down in this telegram to Germany's ambassador in Vienna. Historians call the promise the \u201cBlank Check.\u201d \u201cPanslavic agitation\u201d means campaigns to unite the Slavic peoples, such as Serbs and Russians. The lines below are quoted word for word from the English translation in Outbreak of the World War: German Documents Collected by Karl Kautsky (Carnegie Endowment for International Peace, 1924), No. 15; an ellipsis marks words left out.",
+    intro: "A week after the murder in Sarajevo, Austria-Hungary's ambassador brought Kaiser Wilhelm II a letter from Emperor Franz Joseph asking whether Germany would back Austria-Hungary against Serbia. The Kaiser answered yes on 5 July. The next day the German chancellor, Theobald von Bethmann Hollweg, sent it in this telegram to Germany's ambassador in Vienna. Historians call the promise the \u201cBlank Check.\u201d \u201cPanslavic agitation\u201d means campaigns to unite the Slavic peoples, such as Serbs and Russians. The lines below are quoted word for word from the English translation in Outbreak of the World War: German Documents Collected by Karl Kautsky (Carnegie Endowment for International Peace, 1924), No. 15; an ellipsis marks words left out.",
     text: "The Austro-Hungarian Ambassador yesterday delivered to the Emperor a confidential personal letter from the Emperor Franz Joseph, which depicts the present situation from the Austro-Hungarian point of view, and describes the measures which Vienna has in view. ... In the meantime His Majesty desires to say that he is not blind to the danger which threatens Austria-Hungary and thus the Triple Alliance as a result of the Russian and Serbian Panslavic agitation. ... Finally, as far as concerns Serbia, His Majesty, of course, can not interfere in the dispute now going on between Austria-Hungary and that country, as it is a matter not within his competence. The Emperor Franz Joseph may, however, rest assured that His Majesty will faithfully stand by Austria-Hungary, as is required by the obligations of his alliance and of his ancient friendship.",
     questions: [
       "What does Germany promise Austria-Hungary in this telegram, and what does it say it will not do about Serbia?",

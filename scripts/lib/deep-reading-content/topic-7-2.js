@@ -38,7 +38,7 @@ module.exports = {
   docTitle: 'BeHistorical | Deep Reading | Topic 7.2: The Month There Was No Time',
   eyebrow: 'Topic 7.2 &nbsp;·&nbsp; Deep Reading &nbsp;·&nbsp; AP World History: Modern',
   titleHtml: 'The Month There Was No <em>Time</em>',
-  deck: `Europe had imperial rivalry, arms racing, alliances and nationalism for years before <span class="num">1914</span>, and had passed through crisis after crisis without a general war. This chapter is about what was different in July: a set of commitments and railway timetables that converted an assassination in Sarajevo into an invasion of Belgium in five weeks, and left the people making the decisions with days rather than months.`,
+  deck: `Europe had imperial rivalry, arms racing, alliances and nationalism for years before <span class="num">1914</span>, and had passed through crisis after crisis without a general war. This chapter is about what was different in July: a set of commitments and war plans that, in five weeks, turned an assassination in Sarajevo into an invasion of Belgium, and, on one influential reading, left the people making the decisions with days rather than months.`,
   meta: ['Four sections', 'Conditions, crises, the clock, the argument', 'Read alongside the First & 10'],
   footerNote: 'Topic 7.2 &nbsp;·&nbsp; The Month There Was No Time &nbsp;·&nbsp; Companion to the First &amp; 10',
 
@@ -50,7 +50,7 @@ module.exports = {
       `<b>02 The crises that did not cause a war:</b> Morocco and the Balkans, and why they matter.`,
       `<b>03 The clock:</b> July <span class="num">1914</span>, the alliance commitments, and the mobilization timetables.`,
       `<b>04 Who is to blame:</b> a real historiographical dispute, and how to write about one.`,
-      `<b>Then the closing section</b>, which turns all of it into comparison sentences you can write.`
+      `<b>Then the closing section</b>, which turns all of it into causal sentences you can write.`
     ]
   },
 
@@ -76,9 +76,9 @@ module.exports = {
         {
           heading: 'The naval race, and why a battleship is a political object',
           blocks: [
-            { p: `Anglo-German rivalry is the cleanest case of an arms race in the course. Britain's security rested on a navy stronger than any likely combination against it, because an island that imports food cannot afford to lose control of its sea lanes. Germany, from the naval laws of the <span class="num">1890</span>s onward, built a battle fleet it did not need for defense, and Britain read it as aimed at exactly the thing Britain could not compromise on.` },
+            { p: `Anglo-German rivalry is the cleanest case of an arms race in the course. Britain's security rested on a navy stronger than any likely combination against it, because an island that imports food cannot afford to lose control of its sea lanes. Germany, from the Navy Laws of <span class="num">1898</span> and <span class="num">1900</span> onward, built a battle fleet it did not need for defense, and Britain read it as aimed at exactly the thing Britain could not compromise on.` },
             { p: `The launch of HMS <em>Dreadnought</em> in <span class="num">1906</span> made the race sharper rather than settling it, because a ship that outclassed everything afloat also made Britain's existing lead obsolete and reset the count to near zero. Both states then built dreadnoughts at enormous cost, and the Topic 7.1 squeeze applies here too: this is industrial capacity converted directly into strategic position, and it is expensive enough to be a domestic political issue in both countries.` },
-            { p: `The effect that matters is not the ships. It is that the race pushed Britain out of its long detachment from continental alignments and toward France and Russia, which is how the two-bloc structure of section 03 came to exist.` },
+            { p: `The effect that matters is not the ships. It is that the race deepened British distrust of Germany and helped harden Britain's understandings with France and Russia, which began as settlements of colonial quarrels, into the two-bloc structure of section 03.` },
             { note: {
               kind: 'misconception',
               label: 'Common mistake to avoid',
@@ -88,7 +88,7 @@ module.exports = {
         }
       ],
       useThis: {
-        tool: `The security dilemma. <em>The mechanism is that arms a state builds for its own defense look identical from outside to arms built for attack, so the rival builds too and both end up less secure and poorer than before, which is why the Anglo-German naval race cost both states dearly, left Britain still ahead and Germany no safer, and did produce the alignment of Britain with France and Russia.</em>`,
+        tool: `The security dilemma. <em>The mechanism is that arms a state builds for its own defense look identical from outside to arms built for attack, so the rival builds too and both end up less secure and poorer than before, which is why the Anglo-German naval race cost both states dearly, left Britain still ahead and Germany no safer, and helped harden Britain's understandings with France and Russia.</em>`,
         limit: `A condition, not a trigger. The race had been running for about sixteen years by <span class="num">1914</span>, since the first German Navy Law of <span class="num">1898</span>, and had recently slowed, so it explains why the powers were grouped as they were rather than why war came that summer.`,
         comparison: `Against the <em>gunpowder empires</em> in Topic 3.1: there too a military technology forced a fiscal reorganization, and the states that could pay stayed in the game. The difference is that this competition ran between industrial states of comparable capacity, so neither could buy a decisive lead and both simply paid.`
       },
@@ -162,9 +162,9 @@ module.exports = {
           heading: 'The chain, step by step',
           blocks: [
             { p: `<b>28 June.</b> Archduke Franz Ferdinand, heir to the Austro-Hungarian throne, is assassinated in Sarajevo by Gavrilo Princip, a Bosnian Serb nationalist connected to a network with ties reaching into Serbian military intelligence.` },
-            { p: `<b>Early July.</b> Austria-Hungary decides to use the assassination to settle the Serbian problem permanently, and asks Berlin for backing. Germany gives it, in what is usually called the <span class="kt">blank cheque</span>: assurance of support whatever Vienna decides. That is the moment a local quarrel acquires a great power's guarantee.` },
+            { p: `<b>Early July.</b> Austria-Hungary decides to use the assassination to settle the Serbian problem permanently, and asks Berlin for backing. Germany gives it, in what is usually called the <span class="kt">blank cheque</span>: assurance of support, with the decision about Serbia left to Vienna. That is the moment a local quarrel acquires a great power's guarantee.` },
             { p: `<b>23 July.</b> Austria-Hungary delivers an ultimatum to Serbia with a forty-eight hour deadline, written with terms severe enough that acceptance was not expected. Serbia's reply is polite, accepts some demands, attaches conditions to many and refuses Austro-Hungarian officials a part in an investigation inside Serbia. Austria-Hungary declares the reply insufficient and declares war on 28 July.` },
-            { p: `<b>30 July.</b> Russia orders general mobilization in support of Serbia. This is the hinge, and the next paragraph explains why it could not stay a gesture.` },
+            { p: `<b>30 July.</b> Russia orders general mobilization in support of Serbia. This is the hinge, and the next paragraph explains why Germany's generals treated it as the start of war.` },
             { p: `<b>1 to 4 August.</b> Germany declares war on Russia, then on France, and invades Belgium on 4 August to execute its war plan. Britain, which had given no binding pledge to France, enters that day, with Belgian neutrality, which Britain had guaranteed in 1839 alongside four other powers, supplying the argument that carried a divided cabinet and public, though Britain's interest in not letting France be beaten mattered too.` }
           ]
         },
@@ -172,12 +172,12 @@ module.exports = {
           heading: 'Why mobilization was not a bluff',
           blocks: [
             { p: `In earlier centuries a ruler could raise an army slowly and negotiate while doing it. By <span class="num">1914</span> mobilization meant executing a pre-planned schedule that moved millions of men and their supplies to frontiers by rail, in a sequence worked out years in advance and not easily altered or reversed. To mobilize was to start a clock that every rival could see.` },
-            { p: `<span class="kt">Mobilization timetables</span> therefore created a premium on going first, because an army caught half-assembled by a fully assembled enemy is in serious trouble. That is the opposite of what a crisis needs, which is time. Every hour spent negotiating was an hour of advantage conceded, so the incentive ran toward acting before the diplomacy was finished.` },
-            { p: `Germany's plan made this worse than it had to be. The <span class="kt">Schlieffen Plan</span>, in the form German planning had taken by <span class="num">1914</span>, assumed a two-front war and answered it by defeating France quickly before Russia could fully mobilize, with the attack routed through neutral Belgium to avoid the fortified Franco-German frontier. Follow what that means: German planning converted a Russian mobilization over Serbia into an immediate invasion of France and Belgium. There was no version of the plan that fought Russia alone.` },
+            { p: `<span class="kt">Mobilization timetables</span> therefore created a premium on going first, because an army caught half-assembled by a fully assembled enemy is in serious trouble. That is the opposite of what a crisis needs, which is time. Generals on every side argued that each hour spent negotiating gave the enemy an advantage, so the pressure ran toward acting before the diplomacy was finished. How much that pressure forced anyone's hand is debated: Russia expected its armies could stand mobilized without attacking, and two days passed before Germany declared war.` },
+            { p: `Germany's plan made this worse than it had to be. The <span class="kt">Schlieffen Plan</span>, in the form German planning had taken by <span class="num">1914</span>, assumed a two-front war and answered it by defeating France quickly before Russia could fully mobilize, with the attack routed through neutral Belgium to avoid the fortified Franco-German frontier. Follow what that means: German planning converted a Russian mobilization over Serbia into an immediate invasion of France and Belgium. By 1914 there was no version of the plan that fought Russia alone.` },
             { p: `So the answer to "how did a regional crisis become a global war" is not only the alliance list. It is that one power's only war plan required attacking two countries that had no part in the original quarrel, one of them neutral, and that attacking the neutral one brought in Britain and with Britain its empire. Say that and you have explained the escalation instead of naming it.` },
             { note: {
               kind: 'howknow',
-              label: 'How we know: the railway schedules survive',
+              label: 'How we know: some railway schedules survive',
               html: `The mobilization plans were among the most closely held documents any of these states produced, and parts of them survive, along with the general staff correspondence arguing about them. Much of the German army's own archive burned in an air raid on Potsdam in <span class="num">1945</span>, so historians lean on what survived in other countries' archives and in published collections. The plans are unusually revealing sources because they are not arguments and were never meant to persuade anyone: they are schedules, listing which units entrain on which day on which line. Some historians argue they show how little room a government had once mobilization began; others argue the plans did not force anyone's hand. Either way they are why many historians treat the July crisis as partly a problem of planning rather than purely of intention. Read a document written to be used rather than to be read, and you learn what its authors assumed rather than what they wanted others to believe.`
             } }
           ]
@@ -186,10 +186,10 @@ module.exports = {
       useThis: {
         tool: `Mobilization timetables as a first-mover premium. <em>The mechanism is that rail-based mobilization is a pre-planned sequence that takes weeks and cannot easily be halted or reversed, and an army caught half-assembled by a fully assembled one is at severe disadvantage, so each state's schedule pressures it to start before diplomacy concludes and the time in which crises are normally settled disappears.</em>`,
         limit: `Planning constrained the choices and did not make them. Men in Vienna, Berlin, St Petersburg, Paris and London decided, and the German blank cheque and the Austrian ultimatum were deliberate policy rather than accidents of a schedule.`,
-        comparison: `Against the <em>earlier crises</em> in section 02: Algeciras and the Bosnian crisis were settled over months by conference and compensation. July gave the same diplomats five weeks, with the last week under a mobilization clock, and the machinery that had worked four times could not work in the time available.`
+        comparison: `Against the <em>earlier crises</em> in section 02: Algeciras was settled over months by conference, and the Bosnian crisis ended when Russia backed down under German pressure. July gave the same diplomats five weeks, with the last week under a mobilization clock, and the machinery that had worked four times could not work in the time available.`
       },
       terms: [
-        ['Blank cheque', 'Germany\'s early July assurance of support to Austria-Hungary whatever it decided, which attached a great power to a local quarrel.'],
+        ['Blank cheque', 'Germany\'s early July assurance of support to Austria-Hungary, leaving the decision about Serbia to Vienna, which attached a great power to a local quarrel.'],
         ['July ultimatum', 'Austria-Hungary\'s 23 July demands on Serbia with a forty-eight hour deadline, framed so that acceptance was not expected.'],
         ['Mobilization timetable', 'The pre-planned rail schedule for assembling an army, which took weeks, could not easily be reversed, and rewarded moving first.'],
         ['Schlieffen Plan', 'German planning that answered a two-front war by attacking France first through neutral Belgium, which turned an eastern crisis into a western war.'],
@@ -242,13 +242,13 @@ module.exports = {
 
   closing: {
     heading: 'Building an Answer That Scores',
-    navLabel: 'Building a comparison',
+    navLabel: 'Building a causal answer',
     intro: `Each card shows a move to make in your own writing, not an answer to copy. The second is the one that separates a strong answer from a list of causes, so learn its shape.`,
     pairs: [
       {
         category: 'Evidence',
         title: 'Name the Scramble and the Dreadnought, not the category',
-        body: `Imperial competition is evidence when it has specifics attached. Between about 1880 and 1914 European powers claimed nearly all of Africa, and the Berlin Conference of 1884 to 1885 set rules among the claimants with no African representation, whose function was to stop the partition from producing a European war. Anglo-German naval rivalry is sharper still: Britain needed naval supremacy because an island importing food cannot lose its sea lanes, Germany built a battle fleet it did not need for defense, and the Dreadnought of 1906 made existing battleships look outdated, Britain's included. The effect that mattered was not the ships but that the race pushed Britain toward France and Russia, which built the two-bloc structure of 1914.`
+        body: `Imperial competition is evidence when it has specifics attached. Between about 1880 and 1914 European powers claimed nearly all of Africa, and the Berlin Conference of 1884 to 1885 set rules among the claimants with no African representation, whose function was to stop the partition from producing a European war. Anglo-German naval rivalry is sharper still: Britain needed naval supremacy because an island importing food cannot lose its sea lanes, Germany built a battle fleet it did not need for defense, and the Dreadnought of 1906 made existing battleships look outdated, Britain's included. The effect that mattered was not the ships but British distrust of Germany, which helped harden Britain's colonial settlements with France and Russia into the two-bloc structure of 1914.`
       },
       {
         category: 'Method',
