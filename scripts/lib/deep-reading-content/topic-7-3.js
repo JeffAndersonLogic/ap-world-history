@@ -134,7 +134,7 @@ module.exports = {
         }
       ],
       useThis: {
-        tool: `Defensive firepower outrunning mobility. <em>The mechanism is that machine guns, quick-firing artillery, wire and entrenchment let a small number of defenders cover ground that attacking infantry had to cross on foot, while railways moved defensive reserves faster than attackers could advance, so an attack could break into a position and never break through it.</em>`,
+        tool: `Defensive firepower outrunning mobility. <em>The mechanism is that machine guns, quick-firing artillery, wire and entrenchment let a small number of defenders cover ground that attacking infantry had to cross on foot, while railways moved defensive reserves faster than attackers could advance, so until 1918 an attack could break into a position but almost never break through it.</em>`,
         limit: `It describes the Western Front best. The Eastern Front stayed far more mobile because the distances were greater and the forces thinner relative to the frontage, so do not generalize trench deadlock to the whole war.`,
         comparison: `Against <em>Topic 7.7</em> and the Second World War: the same states, and movement restored. The difference is that tanks became reliable and numerous, aircraft could support ground attack, and radio let the pieces be coordinated in real time, so the combination trialled in <span class="num">1918</span> became the standard opening move in <span class="num">1939</span>.`
       },

@@ -182,7 +182,7 @@ window.BEHISTORICAL_TEACHING = {
     { id: 'munitions', label: 'The Factory Floor', range: '35-37', minutes: 2, teacher: 'Women in the munitions factories.', students: 'Why was a factory a front?', slide: 13 },
     { id: 'strategies', label: 'Four Strategies', range: '37-39', minutes: 2, teacher: 'Nationalism, propaganda, media, art: one example each.', students: 'Who made it, and what did it want?', slide: 14 },
     { id: 'posters', label: 'Two Posters', range: '39-41', minutes: 2, teacher: 'Kitchener, 1914, and Uncle Sam, 1917.', students: 'What does each ask the viewer to do?', slide: 15 },
-    { id: 'cinema', label: 'The Somme Film', range: '41-43', minutes: 2, teacher: 'Media: a government film seen by millions.', students: 'Why would a government show its own losses?', slide: 16 },
+    { id: 'cinema', label: 'The Somme Film', range: '41-43', minutes: 2, teacher: 'Media: an official film seen by millions.', students: 'Why would a government show its own losses?', slide: 16 },
     { id: 'bryce', label: 'Identify the Evidence', range: '43-46', minutes: 3, teacher: 'Model 3.B on the Bryce Report.', students: 'What evidence does the report use?', slide: 17 },
     { id: 'colonies', label: 'The Colonies', range: '46-49', minutes: 3, teacher: 'What the empires asked, how, and what they promised.', students: 'Which way of recruiting surprised you?', slide: 18 },
     { id: 'carriers', label: 'The Carriers', range: '49-51', minutes: 2, teacher: 'East Africa: the war\'s labor, carried on heads.', students: 'Why did so many carriers die?', slide: 19 },
@@ -504,7 +504,7 @@ window.BEHISTORICAL_TEACHING = {
       footer: 'By 1918 the armies combined guns, infantry, tanks and aircraft, and **the front moved again**.',
       template: {
         date: '1914–18',
-        before: { tag: 'Before', items: ['The wars Europe remembered were short', 'Disease often killed more soldiers than wounds'] },
+        before: { tag: 'Before', items: ['The great powers\' recent wars were short', 'Disease often killed more soldiers than wounds'] },
         after: { tag: 'Changed', items: ['About **9 million** soldiers killed', 'About **21 million** wounded', 'Civilians targeted: bombs, submarines, blockade'] },
         continued: { tag: 'Kept going', items: ['Soldiers walked into battle', 'Millions of **horses** pulled the guns', 'Disease still killed'] }
       },
@@ -570,7 +570,7 @@ window.BEHISTORICAL_TEACHING = {
       template: {
         beats: [
           { label: 'May 1915', text: 'Britain runs short of **shells** at the front.' },
-          { label: 'June 1915', key: true, text: 'A **Ministry of Munitions** takes charge of the factories.' },
+          { label: 'June 1915', key: true, text: 'A **Ministry of Munitions** takes charge of making munitions.' },
           { label: 'By 1918', text: 'Almost **a million** British women make munitions.' }
         ]
       },
@@ -585,7 +585,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         land: [
           'The picture is an AI reconstruction, labeled on the slide: women in overalls and caps at work in a British munitions factory in 1917, filling shell cases at long benches. The cases in the picture look like brass; real shell bodies filled with explosive were steel, so treat the details as the artist\'s, not as evidence. It is a scene, not evidence.',
-          'In May 1915 British newspapers reported that the army had run short of shells. The government responded by creating a Ministry of Munitions, which took charge of the factories that made shells and other weapons, built new ones and set wages. By 1918 almost a million British women worked making munitions, many in jobs closed to women before the war.',
+          'In May 1915 British newspapers reported that the army had run short of shells. The government responded by creating a Ministry of Munitions, which directed the factories that made shells and other weapons, built new ones and set wages. By 1918 almost a million British women worked making munitions, many in jobs closed to women before the war.',
           'The work was dangerous. The chemicals turned some workers\' skin yellow, and explosions in munitions factories killed workers. A factory was a front too: a war of attrition was won or lost by what the home front could make.'
         ],
         ask: 'Why would a government take charge of factories it did not own?',
@@ -630,7 +630,7 @@ window.BEHISTORICAL_TEACHING = {
       kc: 'KC-6.2.IV.A.i', title: 'Two posters, one job.',
       template: {
         panels: [
-          { tag: 'Britain, 1914 · before conscription', text: '"Britons: Lord Kitchener **Wants You**."' },
+          { tag: 'Britain, 1914 · before conscription', text: '"Britons: [Lord Kitchener] **Wants You**."' },
           { tag: 'United States, 1917 · after it joined the war', text: '"I Want You for **U.S. Army**."' }
         ],
         rows: [
@@ -660,13 +660,13 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       phase: 'cinema', kind: 'cine-lower', eyebrow: 'V · Media · The Somme Film',
-      kc: 'KC-6.2.IV.A.i', title: 'A government film, seen by millions.',
+      kc: 'KC-6.2.IV.A.i', title: 'An official film, seen by millions.',
       footer: 'Some of its scenes were **staged**. It was the government\'s picture of the war.',
       template: {
         beats: [
           { label: 'July 1916', text: 'Two official cameramen film the British army at the **Somme**.' },
           { label: 'August 1916', key: true, text: '**The Battle of the Somme** opens in cinemas across Britain.' },
-          { label: 'Six weeks', text: 'About **20 million** people see it, by one estimate.' }
+          { label: 'Six weeks', text: 'About **20 million** tickets sold, by one estimate.' }
         ]
       },
       notes: {

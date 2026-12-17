@@ -268,7 +268,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "before": {
           "tag": "Before",
           "items": [
-            "The wars Europe remembered were short",
+            "The great powers' recent wars were short",
             "Disease often killed more soldiers than wounds"
           ]
         },
@@ -355,7 +355,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "label": "June 1915",
             "key": true,
-            "text": "A **Ministry of Munitions** takes charge of the factories."
+            "text": "A **Ministry of Munitions** takes charge of making munitions."
           },
           {
             "label": "By 1918",
@@ -412,7 +412,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "panels": [
           {
             "tag": "Britain, 1914 · before conscription",
-            "text": "\"Britons: Lord Kitchener **Wants You**.\"",
+            "text": "\"Britons: [Lord Kitchener] **Wants You**.\"",
             "visual": {
               "url": "../assets/images/commons/kitchener-britons-1b6165.jpg",
               "alt": "A British recruiting poster of 1914: Lord Kitchener, with a large moustache and a peaked cap, points straight out at the viewer above the words Britons: Wants You, Join Your Country's Army",
@@ -448,7 +448,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
     {
       "kind": "cine-lower",
       "eyebrow": "V · Media · The Somme Film",
-      "title": "A government film, seen by millions.",
+      "title": "An official film, seen by millions.",
       "footer": "Some of its scenes were **staged**. It was the government's picture of the war.",
       "kc": "KC-6.2.IV.A.i",
       "template": {
@@ -464,7 +464,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "Six weeks",
-            "text": "About **20 million** people see it, by one estimate."
+            "text": "About **20 million** tickets sold, by one estimate."
           }
         ],
         "visual": {
