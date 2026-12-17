@@ -522,170 +522,254 @@ module.exports = {
     "moduleName": "First &amp; 10 Reading",
     "readingEyebrow": "First &amp; 10 Reading",
     "supportHeadings": {
-      "before": "Before You Read",
-      "target": "Reading Target"
+      "before": "The Story to Hold Onto",
+      "target": "Question for Today"
     },
     "showFooter": true,
-    "showFooterNote": true,
+    "showFooterNote": false,
     "headerSubtitle": "Topic 7.3, Conducting World War I &nbsp;|&nbsp; AP World History: Modern",
-    "titleHtml": "The <em>Total</em> War",
-    "deck": "The war that began in August 1914 was supposed to be over by Christmas. Instead, machine guns froze the armies into trenches, and victory came to depend on which society could out-produce and out-endure the other. So governments mobilized everything: factories and food, posters and films, artists and novelists, national myths, and the colonies. World War I became the first total war, and its new technology drove casualties to levels no one had imagined. This topic asks how governments waged that war, and what it cost.",
+    "titleHtml": "The First <em>Total</em> War",
+    "deck": "In August 1914 every great power expected a short war. By Christmas the armies in the west had dug into trenches, and they hardly moved for more than three years. How do you fight a war that no one can win quickly? The governments' answer was to use everything they had, at home and in their colonies.",
     "skillTags": [
       "Continuity and Change",
-      "Sourcing",
-      "Argumentation"
+      "Claims and Evidence in Sources"
     ],
     "supportCards": {
-      "beforeYouRead": "This topic runs on two Key Concepts, and you need both. Track <strong>mobilization</strong> (how governments used propaganda, art, media, intensified nationalism, and the colonies, to wage total war) and <strong>technology</strong> (how machine guns, trenches, tanks, aircraft, and gas drove casualties to unprecedented levels). The strongest answers connect the two: total mobilization fed societies into an industrial battlefield.",
-      "readingTarget": "By the end, you should be able to explain why World War I is considered the first total war, describe how governments mobilized populations in home countries and colonies, and explain how new military technology led to increased levels of wartime casualties."
+      "beforeYouRead": "<strong>The powers expected a short war → new weapons froze the front and multiplied the dead → so governments mobilized everything, at home and in the colonies, with propaganda, art, media and fierce nationalism: the first total war.</strong> As you read, look in three places, the battlefield, the home front and the empire, and ask of each: what changed, and what kept going?",
+      "readingTarget": "How did governments conduct World War I? How did new weapons raise the number of dead, and how did governments use propaganda, art, media and nationalism to mobilize whole populations, at home and in the colonies, for the first total war?"
     },
     "vocabulary": [
-      "Total War",
-      "Mobilization",
-      "Propaganda",
-      "Censorship",
-      "War Art",
-      "Newsreels",
-      "Intensified Nationalism",
-      "Weltpolitik",
-      "Colonial Troops",
-      "Home Front",
-      "Machine Guns",
+      "Stalemate",
       "Trench Warfare",
-      "Tanks",
-      "Mustard Gas",
-      "Attrition"
+      "Machine Gun",
+      "Artillery",
+      "Attrition",
+      "Poison Gas",
+      "Tank",
+      "U-boat",
+      "Total War",
+      "Conscription",
+      "Home Front",
+      "Rationing",
+      "Censorship",
+      "Propaganda",
+      "Nationalism",
+      "Colonial Troops"
     ],
     "sections": [
       {
         "number": "1",
-        "label": "Contextualization",
-        "heading": "From Chain Reaction to Total War",
+        "label": "The Question",
+        "heading": "A Short War That Froze",
         "blocks": [
           {
             "type": "p",
-            "html": "Topic 7.2 ended with the alliance chain reaction detonating: in one week of August 1914, a Balkan crisis became a general European war. Every government expected a short one, troops were promised they would be <span class=\"kt\">home before Christmas</span>. The machine gun canceled that promise. Massed attacks failed against entrenched firepower, the armies dug in, and the Western Front froze into a line of trenches from the English Channel to Switzerland."
+            "html": "Topic 7.2 ended with Europe's great powers at war in August 1914, and the war already spreading to Africa, the Middle East and the Pacific. Every one of those powers expected a short war. The wars Europe remembered had been short: in 1866 Prussia beat Austria in seven weeks, and in 1870 it broke France's main armies in about six weeks. Soldiers marching off in 1914 were told they would be home by Christmas."
           },
           {
             "type": "p",
-            "html": "Stalemate changed the question. If no army could win quickly, victory would belong to the society that could produce more shells, feed more soldiers, absorb more losses, and keep believing longer. That is the logic of <span class=\"kt\">total war</span>: a war in which <span class=\"kt\">civilians, industries, and government institutions</span> are all mobilized for the war effort, not just the armies. World War I was the <span class=\"kt\">first total war</span>, and this topic is about what that mobilization looked like."
+            "html": "By Christmas the armies in the west were not moving at all. They had dug in. A line of trenches ran more than 400 miles (about 650 kilometers) from the coast of Belgium to the border of Switzerland, and it hardly moved for more than three years. The war had become a <span class=\"kt\">stalemate</span>: neither side could win, and neither would give up."
           },
           {
             "type": "p",
-            "html": "Governments converted factories to munitions, rationed food and fuel, took control of railroads and prices, brought women into war industries, and, just as deliberately, took control of what their citizens saw, read, and believed. The home front became a front."
+            "html": "So how do you fight a war that no one can win quickly? The governments' answer was to use up everything they had: their soldiers, their factories, their farms, their money, their newspapers and artists, their people's love of their nation, and their colonies. World War I became the first total war, and its new weapons killed on a scale no war had reached before."
           }
         ],
         "callout": {
           "label": "AP Thinking, Continuity and Change",
-          "raw": "<p>Warfare changed in kind, not just degree. <strong>Earlier wars mobilized armies and treasuries; World War I mobilized societies, labor, industry, media, belief, and empire. When the AP asks what made this war 'total,' the answer is the erasure of the line between soldier and civilian: everyone was part of the war effort, which is also why everyone became a target of persuasion.</strong></p>"
+          "raw": "<p><strong>Three places to look.</strong> This topic asks how the way war was fought <em>changed</em>, and what <em>kept going</em>. Look in three places: the battlefield, the home front and the empire. In each one, find one thing that was new and one thing that was not.</p>"
         }
       },
       {
         "number": "2",
-        "label": "Key Concept",
-        "heading": "Propaganda, Art, Media, and Intensified Nationalism",
+        "label": "The Battlefield",
+        "heading": "New Weapons, a Frozen Front",
         "blocks": [
           {
             "type": "p",
-            "html": "The Key Concept lists the strategies precisely: governments used <span class=\"kt\">political propaganda, art, media, and intensified forms of nationalism</span> to mobilize their populations. <span class=\"kt\">Propaganda</span> came first and loudest, posters, pamphlets, and films that <span class=\"kt\">demonized the enemy</span> and made enlistment a personal duty. Lord Kitchener's <span class=\"kt\">'Your Country Needs You'</span> in Britain and <span class=\"kt\">'Uncle Sam Wants You'</span> in the United States aimed a pointing finger at every man of military age."
+            "html": "Why did the armies dig in? By 1914 a defender had weapons that could kill at long range and fast: rifles that fired again and again, the <span class=\"kt\">machine gun</span>, which could spray hundreds of bullets a minute, and quick-firing <span class=\"kt\">artillery</span>, big guns that could drop shells on ground they had already measured. In front of the trenches lay barbed wire, which held attackers still right where the guns were aimed. Behind the line, railways brought fresh soldiers to a threatened spot faster than an attacker could walk there."
           },
           {
             "type": "p",
-            "html": "The state also enlisted culture itself. Governments <span class=\"kt\">commissioned official war artists</span> to paint the conflict; <span class=\"kt\">newsreels and radio broadcasts</span> carried curated images of the war into theaters and homes, sustaining morale through years of casualty lists. Britain's secret Wellington House propaganda bureau even hired famous novelists to write for the cause. Censorship worked alongside celebration, the same ministries that produced the art controlled what newspapers could print."
+            "html": "An attacker had men on foot. So defense was stronger than attack. An attack could take a trench, and sometimes a second one, but it could not break through. This was <span class=\"kt\">trench warfare</span>: two armies facing each other from lines of trenches, with a strip of torn-up ground between them that soldiers called no man's land."
           },
           {
             "type": "p",
-            "html": "Beneath it all ran <span class=\"kt\">intensified nationalism</span>. The national pride that helped cause the war (Topic 7.2) was now weaponized to sustain it: the war was framed as a struggle for <span class=\"kt\">national honor and survival</span>, wrapped in myths of destiny, Germany's <span class=\"kt\">Weltpolitik</span> and its claim to a 'place in the sun,' France's sacred soil, Britain's defense of civilization. A war for survival cannot be compromised on; that framing kept exhausted societies fighting."
-          }
-        ],
-        "callout": {
-          "label": "AP Thinking, Sourcing",
-          "raw": "<p>Propaganda is perfect HIPP practice. <strong>A recruitment poster is never a window onto the war, it is a weapon aimed at an audience. Read it for historical situation (Britain needed volunteers before conscription), intended audience (young men and the communities watching them), purpose (turn enlistment into obligation), and point of view (duty and glory, costs invisible). What a propaganda source omits is evidence too.</strong></p>"
-        }
-      },
-      {
-        "number": "3",
-        "label": "Key Concept",
-        "heading": "Mobilizing the Colonies",
-        "blocks": [
-          {
-            "type": "p",
-            "html": "The Key Concept's parenthesis is easy to skip and heavily tested: governments mobilized populations <span class=\"kt\">'both in the home countries and the colonies.'</span> A European war became a world war partly because Europe ruled the world, and it billed its empires for the fight."
-          },
-          {
-            "type": "p",
-            "html": "<span class=\"kt\">Colonial troops</span> served on every front. Over a million Indian soldiers fought for the British Empire, from the Western Front to the Middle East; France deployed hundreds of thousands of West African, North African, and Indochinese troops. Beyond soldiers, colonies supplied <span class=\"kt\">labor and resources</span>, porters and laborers by the hundred thousand, plus raw materials, food, and taxes. The fighting itself spread to <span class=\"kt\">Africa, the Middle East, and the Pacific</span> as the belligerents attacked each other's colonies."
-          },
-          {
-            "type": "p",
-            "html": "File this away for Unit 8: colonial subjects who were told the war defended freedom and self-determination noticed that the freedom was not meant for them. The sacrifice of 1914–1918 became an unpaid invoice that <span class=\"kt\">independence movements</span> would present after both world wars."
+            "html": "If no one could break through, the generals tried to win by <span class=\"kt\">attrition</span>: wearing the enemy down until he ran out of men. On 1 July 1916, the first day of the Battle of the Somme in France, the British Army suffered 57,470 casualties (soldiers killed, wounded, missing or captured). About 19,240 of them were killed. It is still the worst day in the British Army's history. Shells, more than bullets, did most of the killing and wounding in this war."
           }
         ],
         "callout": {
           "label": "AP Thinking, Continuity and Change",
-          "raw": "<p>Empire made the war global. <strong>On the exam, 'total war' should never mean only the European home front: the CED explicitly includes colonial mobilization. One sentence on Indian or West African troops, and one on the war's spread to Africa, the Middle East, and the Pacific, turns a partial answer into a complete one.</strong></p>"
+          "raw": "<p><strong>A number needs a mechanism.</strong> \"New weapons caused more deaths\" is true but thin. Say how it worked: guns, wire and railways made defense stronger than attack, <em>so</em> armies dug in, <em>so</em> every attempt to break through sent men on foot across ground the guns already covered.</p>"
         }
       },
       {
-        "number": "4",
-        "label": "Key Concept",
-        "heading": "New Technology and the Human Cost",
+        "number": "3",
+        "label": "The Battlefield",
+        "heading": "Weapons to Break the Deadlock",
         "blocks": [
           {
             "type": "p",
-            "html": "The second Key Concept is one sentence: <span class=\"kt\">new military technology led to increased levels of wartime casualties</span>. The chain starts with the <span class=\"kt\">machine gun</span>, which made massed infantry attacks suicidal and drove both sides into <span class=\"kt\">trench warfare</span>, a fortified stalemate where offensives bought yards with lives. <span class=\"kt\">Tanks</span> were invented to break the deadlock; <span class=\"kt\">aircraft</span> evolved from reconnaissance to fighters and bombers in four years; <span class=\"kt\">chemical weapons</span>, chlorine and <span class=\"kt\">mustard gas</span>, burned lungs and blinded survivors, inflicting damage that lasted lifetimes."
+            "html": "Every army hunted for a way through, and each new weapon added its own dead. <span class=\"kt\">Poison gas</span>: on 22 April 1915, near Ypres in Belgium, German troops released chlorine gas from cylinders, the first large-scale use of a deadly gas. Soon both sides used gas, then deadlier phosgene and, from 1917, mustard gas, which burned the skin and the lungs. Gas masks answered each new gas, and the deadlock held."
           },
           {
             "type": "p",
-            "html": "Notice the TEC theme working: each innovation answered a battlefield problem (its <span class=\"kt\">intended consequence</span>) and created a new horror (its <span class=\"kt\">unintended consequence</span>). Machine guns were meant to defend; they produced the trench stalemate. The stalemate produced battles of <span class=\"kt\">attrition</span>, the Somme and Verdun each consumed hundreds of thousands of men for a few miles of mud."
+            "html": "The <span class=\"kt\">tank</span>, an armored machine that could roll over wire and across trenches, was first sent into battle by the British on 15 September 1916. Aircraft at first only watched the enemy; within four years they were fighting each other and dropping bombs, and German airships and airplanes bombed British towns, killing civilians far from any front. At sea, the German <span class=\"kt\">U-boat</span>, a submarine, sank merchant ships, and on 7 May 1915 a U-boat sank the passenger liner <em>Lusitania</em>, killing nearly 1,200 people."
           },
           {
             "type": "p",
-            "html": "Now put the two Key Concepts together. Total-war mobilization fed entire societies into a battlefield ruled by industrial technology, and the result was roughly <span class=\"kt\">20 million dead</span> and as many wounded, casualties on a scale no previous war had approached. The scale forced <span class=\"kt\">ethical questions</span> that outlived the war: What may a state demand of its citizens? Should any weapon be beyond use? Soldiers like Wilfred Owen answered the propaganda directly, his poem about a gas attack ends by calling 'Dulce et decorum est pro patria mori' <span class=\"kt\">'the old Lie.'</span>"
+            "html": "By the end of the war in November 1918, about 9 million soldiers had been killed and about 21 million wounded. Estimates of the civilians who died, from hunger, disease and attacks, run from about 6 million to 13 million, because no one counted them carefully."
+          },
+          {
+            "type": "p",
+            "html": "Not everything changed. Soldiers still walked into battle, and millions of horses still pulled the guns and the supply wagons. Disease still killed. In the east, where the front was far longer, the armies kept moving far more than in the west. And by 1918 the armies had learned to use artillery, infantry, tanks and aircraft together, and the front in the west moved again."
+          }
+        ]
+      },
+      {
+        "number": "4",
+        "label": "The Home Front",
+        "heading": "A Whole Society at War",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "A long war of attrition needed more of everything: more soldiers, more shells, more food, more money. So governments did what no government had done on this scale before. This is <span class=\"kt\">total war</span>: a war in which civilians, industry and the government itself are all mobilized, organized and put to work, for the war. The <span class=\"kt\">home front</span>, the country behind the fighting, became a front of its own."
+          },
+          {
+            "type": "p",
+            "html": "Most of the great powers already drafted young men into their armies. Britain relied on volunteers until early 1916, then began <span class=\"kt\">conscription</span>, requiring men to serve. In 1915 Britain ran short of shells, so the government set up a Ministry of Munitions to run the factories that made them, and by 1918 almost a million British women worked making munitions."
+          },
+          {
+            "type": "p",
+            "html": "Governments took over railways and set prices. They used <span class=\"kt\">rationing</span>, limiting how much food each family could buy. Britain's navy blockaded Germany, cutting off the food it brought in from abroad, and German families went hungry. Governments borrowed from their own people by selling war bonds. And they controlled what people could read. Four days after Britain entered the war, Parliament passed the Defence of the Realm Act, which let the government take over land and factories and practice <span class=\"kt\">censorship</span>, stopping the press from printing what it did not want printed."
+          },
+          {
+            "type": "pull",
+            "html": "Before 1914 a government fought a war with its army and its treasury. In this war it reached into factories, kitchens and newspapers."
           }
         ],
         "callout": {
-          "label": "AP Thinking, Argumentation",
-          "raw": "<p>A strong 7.3 argument connects the Key Concepts instead of listing them. <strong>Claim: World War I's unprecedented casualties came from the combination of total mobilization and industrial technology, machine guns created the stalemate, stalemate made the war long, and total war kept whole societies feeding the front. Evidence: the Somme, conscription, and gas. Then complicate it: propaganda's framing of the war as national survival is why no government stopped paying the cost.</strong></p>"
+          "label": "AP Thinking, Continuity and Change",
+          "raw": "<p><strong>Name what changed.</strong> \"The war was bigger\" is not a change you can prove. \"For the first time, Britain's government ran the factories, rationed the food and drafted the men\" is. A change claim names who did something new, and what they did.</p>"
+        }
+      },
+      {
+        "number": "5",
+        "label": "Winning Minds",
+        "heading": "Propaganda, Art, Media and Nationalism",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "A government could draft a man. It still needed millions of people to keep working, buy bonds, eat less and send their sons. So governments set out to win their people's minds."
+          },
+          {
+            "type": "p",
+            "html": "<span class=\"kt\">Nationalism</span>, pride in and loyalty to the nation, came first, and governments made it stronger. On 4 August 1914 France's leaders called for a \"sacred union\" (<em>union sacrée</em>), and Germany's political parties agreed to a party truce (<em>Burgfrieden</em>): the quarrels of politics would stop until victory. The nationalism of Topic 7.2 kept going, now led by the government."
+          },
+          {
+            "type": "p",
+            "html": "<span class=\"kt\">Propaganda</span>, information spread to make people think or act a certain way, told people why to fight and whom to hate. There were posters, like Britain's \"Britons: Lord Kitchener Wants You\" of 1914 and America's \"I Want You for U.S. Army\" of 1917, after the United States joined the war. There were pamphlets, speeches and stories of the enemy's crimes. In September 1914 Britain's government secretly asked famous writers, among them Arthur Conan Doyle, Thomas Hardy and H. G. Wells, to write for the cause, and it published their work through ordinary publishers so that readers would not know the government was behind it."
+          },
+          {
+            "type": "p",
+            "html": "Media and art were put to work too. Newspapers printed what the censors allowed. In August 1916 Britain's government released a film, <em>The Battle of the Somme</em>; by one estimate about 20 million people in Britain saw it in six weeks, close to half the population, and some of its scenes were staged. Governments paid artists to paint the war, and from 1916 Britain sent official war artists to the front."
+          },
+          {
+            "type": "p",
+            "html": "Propaganda argues, and an argument uses evidence. In May 1915 a British government committee led by Viscount Bryce published a report on what the German army had done in Belgium. Its argument: \"It is proved\" that the German army carried out \"deliberate and systematically organised massacres of the civil population.\" Its evidence, in its own words: \"More than 1,200 depositions\" (written statements) from Belgian witnesses and British soldiers, taken down by lawyers who \"had no authority to administer an oath,\" with the witnesses' names left out; and diaries taken from German soldiers. The report was translated and sent abroad. Historians later found that the German army really did kill about 6,500 Belgian and French civilians in 1914, but that some of the report's worst stories could not be confirmed."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Claims and Evidence in Sources",
+          "raw": "<p><strong>Find the evidence a source uses.</strong> Every argument rests on evidence. First find the source's claim (\"It is proved...\"). Then find what it offers to prove it (1,200 statements, soldiers' diaries). Then ask what kind of evidence each one is: who gave it, and how it was collected. Identifying the evidence shows you both why a source persuaded people and what you would need to check.</p>"
+        }
+      },
+      {
+        "number": "6",
+        "label": "The Empire",
+        "heading": "Mobilizing the Colonies",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "The great powers were empires (Topic 7.2), and they mobilized their colonies' people as soldiers and workers. India sent about a million soldiers and non-combatants overseas, to France, East Africa, Gallipoli, Egypt and Mesopotamia; in all, about 1.4 million Indians served in the war. France recruited about 200,000 <span class=\"kt\">colonial troops</span> from French West Africa, the <em>tirailleurs sénégalais</em>, and about 134,000 of them fought in Europe. Many thousands more came from Indochina and North Africa. Britain and France also brought about 140,000 workers from China, which was not a colony, to work behind the lines in France."
+          },
+          {
+            "type": "p",
+            "html": "In East Africa, where Britain and Germany fought over Germany's colony, hundreds of thousands of African men were made to carry supplies on their heads through the bush. At least 95,000 of the carriers in British service died, most of them from disease, hunger and overwork."
+          },
+          {
+            "type": "p",
+            "html": "Colonial governments mobilized people with the same tools as at home, and with one more: force. Some men volunteered for the pay. Many were taken by chiefs and officials who had quotas to fill. Governments also used promises. In 1918 France sent Blaise Diagne, the first Black African elected to France's parliament, to recruit in West Africa, and tens of thousands joined in a few months, on promises of citizenship and better treatment."
+          },
+          {
+            "type": "p",
+            "html": "Colonial leaders used their own nationalism to recruit. In April 1918 Mohandas Gandhi, who wanted Home Rule (self-government) for India, wrote to the Viceroy, Britain's ruler of India, that \"we should give to the Empire every available man for its defence,\" because \"if we serve to save the Empire, we have in that very act secured Home Rule.\" He went from village to village asking men to enlist. At first, he wrote later, \"hardly one or two\" came forward. Whether the empires kept their promises is a story for later topics."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Continuity and Change",
+          "raw": "<p><strong>New use, old empire.</strong> Using colonial soldiers was not new. Using them on this scale, in Europe itself, alongside colonial workers and carriers, was. What kept going was the empire: the colonies were ruled, and recruited, by force and by promises they did not set.</p>"
+        }
+      },
+      {
+        "number": "7",
+        "label": "Changed and Kept",
+        "heading": "What Changed, and What Kept Going",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "War changed from a contest of armies to a contest of whole societies. Governments reached into factories, kitchens, newspapers, art and colonies, and new weapons multiplied the dead."
+          },
+          {
+            "type": "p",
+            "html": "Some things kept going. The empires kept going, and leaned on their colonies more than ever. Nationalism kept going, now made stronger by governments. And much of the old way of fighting kept going: soldiers on foot, and horses in their millions."
+          },
+          {
+            "type": "p",
+            "html": "The war ended with the armistice of 11 November 1918. Governments came out of it having learned how to run a whole economy. After the war, and after the crash of 1929, how would they use that power? That is Topic 7.4."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Continuity and Change",
+          "raw": "<p><strong>Return to the question.</strong> How did governments conduct World War I? A full answer has both parts. On the battlefield, new weapons froze the front and multiplied the dead. At home and in the colonies, governments mobilized whole populations with propaganda, art, media and fierce nationalism. Then it adds what did not change: the empires and nationalism kept going.</p>"
         }
       }
     ],
-    "takeaway": "World War I was the <strong>first total war</strong>: civilians, industries, and government institutions were all mobilized for the war effort. Governments used the strategies the CED names, <strong>political propaganda</strong> (Kitchener, Uncle Sam), <strong>art and media</strong> (official war artists, newsreels, censorship), and <strong>intensified nationalism</strong> (war as national survival, Weltpolitik), to mobilize populations <strong>both in the home countries and the colonies</strong>: over a million Indian soldiers, hundreds of thousands of African and Indochinese troops, plus colonial labor and resources. Meanwhile <strong>new military technology</strong>, machine guns and trench warfare, tanks, aircraft, and mustard gas, <strong>led to increased levels of wartime casualties</strong>: roughly 20 million dead, attrition battles like the Somme and Verdun, and ethical questions about the human cost of war that the 20th century never stopped asking. The formula to remember: mobilization plus industrial technology equals war on an unprecedented scale.",
+    "takeaway": "The powers expected a <strong>short war</strong>. Instead, rifles, machine guns, artillery, wire and railways made defense stronger than attack, the front froze into <strong>trench warfare</strong>, and the generals fought by <strong>attrition</strong>: 57,470 British casualties on the Somme's first day. Each weapon built to break the deadlock (<strong>gas, tanks, aircraft, U-boats</strong>) added its own dead: about 9 million soldiers killed. So governments mobilized everything for the <strong>first total war</strong>: conscription, munitions factories, rationing, war bonds and censorship at home; <strong>propaganda, art, media and intensified nationalism</strong> to win minds; and soldiers, workers and carriers <strong>from the colonies</strong>, recruited by pay, force and promises. War changed from a contest of armies to a contest of whole societies. Empire and nationalism kept going.",
     "checkBadge": "Check Your Thinking",
-    "checkTitle": "Three Questions, Three AP Skills",
+    "checkTitle": "Three Questions, What Changed and What Kept Going",
     "questions": [
       {
-        "num": "1",
+        "num": "01",
         "skill": "Continuity and Change",
-        "text": "Explain what made World War I the FIRST total war. Identify at least two specific ways the mobilization of 1914–1918 differed from earlier wars, and make sure at least one of your examples involves the colonies, not just the European home front.",
-        "placeholder": "Earlier wars mobilized... World War I differed because... In the colonies..."
+        "text": "Explain why World War I is called the first total war. Describe TWO ways governments mobilized people beyond their armies, and make ONE of them about the colonies. Then name ONE thing that kept going.",
+        "placeholder": "It was a total war because... At home, the government... In the colonies... One thing that kept going was..."
       },
       {
-        "num": "2",
-        "skill": "Sourcing",
-        "text": "Analyze the Kitchener \"Your Country Needs You\" poster (or the Uncle Sam poster) as a historical source. Identify its intended audience and purpose, and explain what the poster deliberately leaves out, and why that omission was essential to its job.",
-        "placeholder": "The poster's audience was... Its purpose was... It deliberately omits... because..."
+        "num": "02",
+        "skill": "Continuity and Change",
+        "text": "Explain how new military technology led to more deaths in World War I. First explain why defense was stronger than attack. Then name ONE weapon built to break the deadlock and explain how it added to the dead.",
+        "placeholder": "Defense was stronger than attack because... so... One new weapon was... It added to the dead because..."
       },
       {
-        "num": "3",
-        "skill": "Argumentation",
-        "text": "Write a one-sentence claim answering this question: Which did more to make World War I's casualties unprecedented, new military technology, or total-war mobilization that kept whole societies fighting? Then provide one specific piece of evidence that supports your claim.",
-        "placeholder": "State your one-sentence claim, then provide one specific piece of evidence..."
+        "num": "03",
+        "skill": "Claims and Evidence in Sources",
+        "text": "The Bryce Report of 1915 argued that it was \"proved\" that the German army had massacred civilians in Belgium. Identify TWO pieces of evidence the report used, and for each, say who gave it or where it came from.",
+        "placeholder": "The report's claim was... One piece of evidence was..., which came from... A second piece of evidence was..., which came from..."
       }
     ],
-    "builderBody": "Build a prompt to share your thinking with your AI Coach. The coach will give you feedback on your historical reasoning, suggest stronger evidence, and push your analysis deeper.",
     "submitNote": "Organize your thinking here, submit your final work in Canvas.",
-    "footerNote": "Topic 7.3, Conducting World War I",
+    "footerNote": "",
     "navPrev": {
       "href": "#",
-      "label": "← Map &amp; Geography"
+      "label": "&#8592; Map &amp; Geography"
     },
     "navNext": {
       "href": "#",
-      "label": "Content Delivery →"
+      "label": "Content Delivery &#8594;"
     },
     "lessonFile": "",
-    "padQuestionNumbers": false,
+    "padQuestionNumbers": true
   },
   "7.4": {
     "topicKey": "7.4",

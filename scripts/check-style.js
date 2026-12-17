@@ -107,6 +107,9 @@ const ALLOWED_STRINGS = [
   'Chinese Labour Corps',  // name of the British labor corps raised in China, 1916
   'International Labour Organization',  // name of the United Nations agency, founded 1919
   'Indian in blood and colour',  // Macaulay's Minute on Indian Education, 1835, quoted in his spelling (Topic 6.1)
+  'Defence of the Realm Act',  // name of the British statute of 8 August 1914 (Topic 7.3)
+  'systematically organised massacres',  // the Bryce Report, 1915, quoted in its spelling (Topic 7.3)
+  'every available man for its defence',  // Gandhi's letter to the Viceroy, April 1918, quoted in his spelling (Topic 7.3)
 ];
 
 /** A misconception note always carries this exact label. */
