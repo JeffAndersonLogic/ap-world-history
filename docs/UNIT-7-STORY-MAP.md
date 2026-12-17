@@ -118,10 +118,19 @@ the economic answer, 7.5 the empires that survived and changed hands, 7.6 and 7.
 
 ### 7.3 Conducting World War I
 
-- **Story spine (proposal):** the first total war: governments mobilized whole populations, at home
-  and in their colonies, with propaganda and new weapons, and the dead multiplied.
-- **Reasoning move:** Continuity and Change (pp. 127 and 128), answering LO C. Suggested skill 3.B.
+- **Story spine (drafted 2026-12-17, `docs/TOPIC-7-3-STORY-DRAFT.md`):** The powers expected a short
+  war. New weapons froze the front and multiplied the dead, so governments mobilized everything, at
+  home and in the colonies, with propaganda, art, media and fierce nationalism: the first total war.
+  War changed from a contest of armies to a contest of whole societies; empire and nationalism kept
+  going. (Wall version: A short war froze. New weapons multiplied the dead. Whole societies, and their
+  colonies, were made to fight.)
+- **Reasoning move:** Continuity and Change (pp. 127 and 128), answering LO C. Suggested skill 3.B,
+  modeled on the Bryce Report (1915) and practiced on Gandhi's April 1918 letter to the Viceroy.
 - **This topic owns:** KC-6.2.IV.A.i and KC-6.1.III.C.i.
+- **Bridge only:** the causes of the war (7.2); the colonies' postwar demands and the mandates (7.5 and
+  Unit 8); the Armenian genocide, which happened during this war (7.8).
+- **Hands to 7.4:** "Governments learned in the war how to run a whole economy. After the war, and after
+  the crash of 1929, how would they use that power?"
 
 ### 7.4 Economy in the Interwar Period
 
