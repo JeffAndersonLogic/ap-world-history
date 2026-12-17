@@ -12023,76 +12023,81 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "06",
           "module": "Checkpoint 1",
           "label": "Module 06, Checkpoint 1",
-          "prompt": "Explain why World War I is considered the first total war, and describe how governments mobilized their populations for it. Your response must define total war, use at least two specific mobilization strategies from the Key Concept (propaganda, art, media, intensified nationalism), and include the colonies, not just the home countries.",
+          "prompt": "Explain how new military technology led to increased levels of wartime casualties in World War I. Explain why defense was stronger than attack on the Western Front, and use at least one more new weapon (gas, tanks, aircraft or submarines) to show how it added to the dead.",
           "skill": "",
           "skills": [],
           "skillRaw": "",
           "skillFrom": "",
           "terms": [
-            "total war",
-            "mobilization",
-            "propaganda",
-            "recruitment posters",
-            "war art",
-            "newsreels",
-            "censorship",
-            "intensified nationalism",
-            "colonial troops",
-            "home front"
+            "machine gun",
+            "artillery",
+            "barbed wire",
+            "railways",
+            "trench warfare",
+            "stalemate",
+            "attrition",
+            "poison gas",
+            "tank",
+            "aircraft",
+            "U-boat",
+            "casualties",
+            "Somme"
           ],
           "criteria": [
-            "Define total war: civilians, industries, and government institutions all mobilized.",
-            "Use at least two specific mobilization strategies with concrete examples (Kitchener poster, official war art, newsreels).",
-            "Include colonial mobilization explicitly, troops, labor, and resources from the colonies."
+            "Explain the mechanism: what the defender had, what the attacker had, and why attacks failed.",
+            "Name at least one more new weapon and what it did.",
+            "Use one number, such as the first day of the Somme or the war's total."
           ],
           "learningTargets": [
-            "I can explain why World War I is considered the first total war.",
-            "I can explain how governments used propaganda, art, media, and intensified nationalism to mobilize populations in home countries and colonies."
+            "I can explain how new military technology led to increased levels of wartime casualties."
           ],
           "successCriteria": [
-            "I can define total war, civilians, industries, and government institutions all mobilized for the war effort, and use specific evidence to explain why World War I was the first war to fit that definition.",
-            "I can use specific evidence such as recruitment posters, government-commissioned art, newsreels, and colonial troops and labor to explain how governments mobilized populations in both home countries and colonies."
+            "I can explain why defense was stronger than attack (machine guns, artillery, rifles, wire and railways against men on foot), and how that and new weapons such as gas, tanks, aircraft and submarines raised casualties."
           ]
         },
         "checkpoint-two-response": {
           "ord": "10",
           "module": "Checkpoint 2",
           "label": "Module 10, Checkpoint 2",
-          "prompt": "Explain how new military technology led to increased levels of wartime casualties in World War I. Use at least three specific technologies, explain the mechanism for each (how it killed or wounded at new scale), and end with one sentence on an ethical question this human cost raised.",
+          "prompt": "Explain how World War I changed the way governments fought a war. Define total war, use at least two of the strategies the Key Concept names (propaganda, art, media, intensified nationalism) with a specific example of each, include the colonies as well as the home countries, and name one thing that kept going.",
           "skill": "",
           "skills": [],
           "skillRaw": "",
           "skillFrom": "",
           "terms": [
-            "machine guns",
-            "trench warfare",
-            "stalemate",
-            "tanks",
-            "aircraft",
-            "chemical weapons",
-            "mustard gas",
-            "artillery",
-            "casualties",
-            "Somme",
-            "Verdun"
+            "total war",
+            "home front",
+            "conscription",
+            "munitions",
+            "rationing",
+            "censorship",
+            "propaganda",
+            "war art",
+            "nationalism",
+            "colonial troops",
+            "India",
+            "French West Africa",
+            "carriers"
           ],
           "criteria": [
-            "Name at least three specific technologies as evidence.",
-            "Explain the mechanism: how did each technology raise casualty levels (e.g., machine guns → massed attacks fail → trench stalemate → battles of attrition)?",
-            "Close with one ethical question the unprecedented human cost raised."
+            "Define total war and give evidence that the government mobilized civilians, industry and itself.",
+            "Use two of the Key Concept's strategies, each with a specific example.",
+            "Include the colonies, and name one thing that kept going (empire, nationalism, soldiers on foot)."
           ],
           "learningTargets": [
-            "I can explain how new military technology led to increased levels of wartime casualties."
+            "I can explain why World War I is called the first total war, and what changed and what kept going in the way war was fought.",
+            "I can explain how governments used propaganda, art, media and intensified nationalism to mobilize people at home and in the colonies."
           ],
           "successCriteria": [
-            "I can connect specific technologies, machine guns, trench warfare, tanks, aircraft, and chemical weapons, to the unprecedented casualty levels of World War I and the ethical questions they raised."
+            "I can define total war (civilians, industry and the government itself all mobilized), give specific evidence that World War I fits it, and name one thing that kept going.",
+            "I can use specific evidence, such as recruiting posters, the Somme film, official war art, the party truces of 1914, and soldiers and workers from India, Africa and China, to explain how governments mobilized people at home and in the colonies."
           ]
         },
         "evidence-response": {
           "ord": "07",
           "module": "Evidence Lab",
           "label": "Module 07, Evidence Lab",
-          "prompt": "Develop a claim about how World War I became a total war. Use at least two cards from different categories, military, political, economic, or imperial, and explain how they corroborate or complicate one another.",
+          "prompt": "Make a claim about how World War I changed the way war was fought. Use one card about the battlefield and one about the home front or the colonies, and explain how they fit together. Then say what your cards cannot show.",
           "skill": "",
           "skills": [],
           "skillRaw": "",
@@ -12154,7 +12159,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "01",
           "module": "Map & Geography Check",
           "label": "Module 01, Map & Geography Check",
-          "prompt": "Where the rival blocs collided, fronts formed and froze into trench stalemate. Using the map, explain why the war's geography pushed governments toward total mobilization at home, and toward drawing troops and resources from their colonies overseas.",
+          "prompt": "Find the Western Front and the three arrows that point to it. Using the map, explain why a war fought in Europe needed soldiers and workers from India, West Africa and China, and name one place where Africans worked for the war in Africa itself.",
           "skill": "",
           "skills": [],
           "skillRaw": "",
@@ -12168,7 +12173,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "08",
           "module": "Primary Source",
           "label": "Module 08, Primary Source",
-          "prompt": "What specific new military technology does Owen describe, and what does his account reveal about its human cost? Owen calls the patriotic motto 'the old Lie.' How does this poem answer the propaganda posters and intensified nationalism you studied in this topic? Consider the author's situation, a serving officer writing for a home-front audience. How does that sourcing strengthen or limit this poem as evidence about how governments conducted the war?",
+          "prompt": "What new weapon does Owen describe, and what does he say it did to a man? Owen calls the old motto \"the old Lie.\" What is his argument, and what evidence from the poem does he use to support it? Owen wrote as an officer who had been in the fighting. How does that make the poem useful as evidence about the war, and what might it leave out?",
           "skill": "",
           "skills": [],
           "skillRaw": "",
@@ -12182,12 +12187,12 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "05",
           "module": "AP Skill Builder",
           "label": "Module 05, AP Skill Builder",
-          "prompt": "Choose one propaganda poster from this lesson (Kitchener or Uncle Sam). In two to three sentences, analyze it using at least two HIPP elements, historical situation, intended audience, purpose, or point of view, and explain how the poster served the government’s total-war mobilization.",
-          "skill": "Sourcing",
+          "prompt": "Gandhi argues that Indians should give the empire \"every available man\" but no more money. Choose one of these two claims, and identify the evidence Gandhi uses to support it. Quote his words, and say where that evidence comes from.",
+          "skill": "Claims and Evidence",
           "skills": [
-            "Sourcing"
+            "Claims and Evidence"
           ],
-          "skillRaw": "Sourcing practice",
+          "skillRaw": "Claims and evidence in sources practice",
           "skillFrom": "skillBuilder.label",
           "terms": [],
           "criteria": [],

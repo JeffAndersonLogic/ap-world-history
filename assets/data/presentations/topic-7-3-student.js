@@ -252,7 +252,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "visual": {
           "ai": true,
           "url": "../assets/images/topics/7-3/airship-london-1915.jpg",
-          "alt": "A historical reconstruction, AI-generated: a German airship caught in the beams of searchlights over the rooftops and chimneys of London at night, 1915 to 1916, with people on a rooftop looking up",
+          "alt": "A historical reconstruction, AI-generated: a German airship caught in the beams of searchlights over the rooftops and chimneys of London at night, 1915 to 1916, with a man in a cloth cap and a woman in a shawl on a rooftop looking up",
           "position": "50% 40%"
         }
       }
@@ -508,8 +508,9 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "kind": "Captured diaries",
-            "text": "Diaries taken from German soldiers.",
-            "from": "German soldiers"
+            "quoted": true,
+            "text": "... diaries taken from the German dead.",
+            "from": "German soldiers killed in the fighting"
           }
         ],
         "limit": "Statements no one swore to, from people readers could not name, could not be checked by readers."
@@ -596,7 +597,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "visual": {
           "ai": true,
           "url": "../assets/images/topics/7-3/carriers-east-africa-1917.jpg",
-          "alt": "A historical reconstruction, AI-generated: a long line of African carriers with loads on their heads walking along a dusty track through the East African bush in 1917, with acacia trees and dry grass",
+          "alt": "A historical reconstruction, AI-generated: a long line of African carriers with loads on their heads walking along a dusty track through the East African bush in 1917, some with numbered identity discs on cords, while a British officer in khaki and a sun helmet walks beside the line, with acacia trees and dry grass",
           "position": "50% 50%"
         }
       }

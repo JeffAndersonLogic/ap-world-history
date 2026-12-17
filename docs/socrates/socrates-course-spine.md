@@ -1032,22 +1032,22 @@ Strong answer checklist: Trace the steps in order, from 28 June to 4 August 1914
 
 ## 7.3 Conducting World War I
 
-**Where this sits.** Unit 7: Global Conflict, c. 1900 to the present. The first total war: how governments mobilized whole societies — home countries and colonies — and how new military technology drove casualties to unprecedented levels
+**Where this sits.** Unit 7: Global Conflict, c. 1900 to the present. The first total war: how governments mobilized whole societies, at home and in the colonies, and how new weapons raised casualties to a new level
 
 **College Board key concepts.**
 - Unit 7: Learning Objective C (Learning Objective): Explain how governments used a variety of methods to conduct war.
 - KC-6.2.IV.A.i (Governance): World War I was the first total war. Governments used a variety of strategies, including political propaganda, art, media, and intensified forms of nationalism, to mobilize populations (both in the home countries and the colonies) for the purpose of waging war.
 - KC-6.1.III.C.i (Technology and Innovation): New military technology led to increased levels of wartime casualties.
 
-**Expected evidence terms.** total war, mobilization, propaganda, recruitment posters, war art, newsreels, censorship, intensified nationalism, colonial troops, home front, machine guns, trench warfare, stalemate, tanks, aircraft, chemical weapons, mustard gas, artillery, casualties, Somme, Verdun.
+**Expected evidence terms.** machine gun, artillery, barbed wire, railways, trench warfare, stalemate, attrition, poison gas, tank, aircraft, U-boat, casualties, Somme, total war, home front, conscription, munitions, rationing, censorship, propaganda, war art, nationalism, colonial troops, India, French West Africa, carriers.
 
-**AP skill focus.** Sourcing practice.
+**AP skill focus.** Claims and evidence in sources practice.
 
-**Checkpoint 1 prompt.** Explain why World War I is considered the first total war, and describe how governments mobilized their populations for it. Your response must define total war, use at least two specific mobilization strategies from the Key Concept (propaganda, art, media, intensified nationalism), and include the colonies, not just the home countries.
-Strong answer checklist: Define total war: civilians, industries, and government institutions all mobilized. Use at least two specific mobilization strategies with concrete examples (Kitchener poster, official war art, newsreels). Include colonial mobilization explicitly, troops, labor, and resources from the colonies.
+**Checkpoint 1 prompt.** Explain how new military technology led to increased levels of wartime casualties in World War I. Explain why defense was stronger than attack on the Western Front, and use at least one more new weapon (gas, tanks, aircraft or submarines) to show how it added to the dead.
+Strong answer checklist: Explain the mechanism: what the defender had, what the attacker had, and why attacks failed. Name at least one more new weapon and what it did. Use one number, such as the first day of the Somme or the war's total.
 
-**Checkpoint 2 prompt.** Explain how new military technology led to increased levels of wartime casualties in World War I. Use at least three specific technologies, explain the mechanism for each (how it killed or wounded at new scale), and end with one sentence on an ethical question this human cost raised.
-Strong answer checklist: Name at least three specific technologies as evidence. Explain the mechanism: how did each technology raise casualty levels (e.g., machine guns → massed attacks fail → trench stalemate → battles of attrition)? Close with one ethical question the unprecedented human cost raised.
+**Checkpoint 2 prompt.** Explain how World War I changed the way governments fought a war. Define total war, use at least two of the strategies the Key Concept names (propaganda, art, media, intensified nationalism) with a specific example of each, include the colonies as well as the home countries, and name one thing that kept going.
+Strong answer checklist: Define total war and give evidence that the government mobilized civilians, industry and itself. Use two of the Key Concept's strategies, each with a specific example. Include the colonies, and name one thing that kept going (empire, nationalism, soldiers on foot).
 
 ## 7.4 Economy in the Interwar Period
 

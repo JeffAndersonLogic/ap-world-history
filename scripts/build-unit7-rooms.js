@@ -118,11 +118,11 @@ const scenarios = [
   },
   {
     id: '7.3', unit: '7', topicTitle: 'Conducting World War I', file: 'the-ministry-of-information.html',
-    title: 'The *Ministry of Information*', location: 'London propaganda board', date: '1917',
+    title: 'The *Ministry of Information*', location: 'London propaganda board', date: 'Spring 1918',
     lessonUrl: '../../unit-7/lesson-7-3-conducting-wwi.html',
-    alignment: { theme: 'Governance (GOV) and Culture and Developments (CDI)', objective: 'Explain how governments mobilized populations and resources to conduct World War I.', skill: 'Causation and sourcing', keyConcepts: ['KC-6.2.IV.B–C', 'Total war and mass mobilization', 'Propaganda and military technology'] },
+    alignment: { theme: 'Technology and Innovation (TEC), with Governance (GOV)', objective: 'Explain how governments used a variety of methods to conduct war.', skill: 'Continuity and change, with claims and evidence in sources (3.B)', keyConcepts: ['KC-6.2.IV.A.i', 'KC-6.1.III.C.i'] },
     premise: [
-      'After years of trench warfare, casualties and shortages are eroding morale. Britain needs soldiers, loans, food conservation, industrial labor, and support across its empire. Newspapers and film can mobilize the public, but censorship and atrocity claims can damage trust when they are false or incomplete.',
+      'Britain created a Ministry of Information in early 1918, after more than three years of trench warfare, as casualties and shortages wore down morale. Britain needs soldiers, loans, food conservation, industrial labor, and support across its empire. Newspapers and film can mobilize the public, but censorship and atrocity claims can damage trust when they are false or incomplete.',
       'The board receives front-line photographs, casualty figures, recruitment targets, and requests from colonial offices. It must decide what citizens and colonial subjects see and how openly propaganda acknowledges sacrifice.',
       'Your campaign will reveal how total war draws civilians, media, industry, and empire into military conduct.'
     ],
@@ -139,7 +139,7 @@ const scenarios = [
       E('censorship', 'Press Censorship', 'States restricted operational information and influenced reporting from the front.', 'Creates the trust-versus-security dilemma.'),
       E('film', 'Wartime Film', 'Official films brought selected battlefield images to mass audiences.', 'Shows new media expanding state reach.'),
       E('women', 'Women’s War Work', 'Women entered munitions, transport, agriculture, and nursing in large numbers.', 'Connects total war to changing gender roles.'),
-      E('colonies', 'Colonial Mobilization', 'European empires recruited millions of colonial soldiers, laborers, and resources.', 'Makes the war global and reveals unequal citizenship.'),
+      E('colonies', 'Colonial Mobilization', 'European empires recruited well over a million colonial soldiers and laborers, from about 1.4 million Indians to West African soldiers, Chinese workers and East African carriers.', 'Makes the war global and reveals unequal citizenship.'),
       E('rationing', 'Rationing and Bonds', 'Governments regulated consumption and borrowed from citizens to sustain the war economy.', 'Shows civilian households becoming part of strategy.'),
       E('letters', 'Soldiers’ Letters', 'Private correspondence carried front-line experience around official narratives despite censorship.', 'Limits the ministry’s ability to control information completely.')
     ],
@@ -160,7 +160,7 @@ const scenarios = [
         O('bargain', 'Negotiate with organized groups', 'Create labor and colonial advisory councils tied to production commitments.', 'Grievances become actionable and mobilization more inclusive.', 'Councils may slow policy and expose unequal power.', 'Participation increases capacity by sharing authority.')
       ])
     ],
-    reflectionPrompt: 'Explain how propaganda, censorship, colonial manpower, and industrial labor made World War I a total war. Source one campaign choice by purpose, audience, and limitation.',
+    reflectionPrompt: 'Explain what changed in the way Britain fought World War I, and what kept going, using propaganda, censorship, colonial manpower and industrial labor. Then pick one piece of evidence your campaign relied on, and say what claim it was used to support.',
     sources: [
       { label: 'Imperial War Museums, How propaganda was used in World War I', url: 'https://www.iwm.org.uk/history/how-was-propaganda-used-in-world-war-one' },
       { label: 'British Library, World War One propaganda', url: 'https://www.bl.uk/world-war-one/articles/propaganda-as-a-weapon' },
