@@ -215,7 +215,7 @@ done in Belgium. Its argument: "It is proved" that the German army carried out "
 systematically organised massacres of the civil population." Its evidence, in its own words: "More than
 1,200 depositions" (written statements) from Belgian witnesses and British soldiers, taken down by
 lawyers who "had no authority to administer an oath", with the witnesses' names left out; and diaries
-taken from German soldiers. The report was translated and spread around the world. Identifying that
+taken from dead German soldiers. The report was translated and spread around the world. Identifying that
 evidence is the skill. Historians later found that the German army really did kill about 6,500 Belgian
 and French civilians in 1914, but that some of the report's worst stories could not be confirmed. A
 student who identifies the evidence can see both why the report persuaded people and why it needed

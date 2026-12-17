@@ -1426,16 +1426,18 @@ module.exports = [
     subtitle: 'Topic 7.3 \u00b7 Conducting World War I',
     highlights: [
       { zone: 'westernEurope', label: 'WESTERN FRONT', tone: 'gold', legend: 'Western Front: trench deadlock in France and Belgium' },
-      { zone: 'easternEurope', label: 'EASTERN FRONT', tone: 'slate', legend: 'Eastern Front: mobile war, Russian collapse in 1917' },
-      { zone: 'swAsia', label: 'OTTOMAN FRONTS', tone: 'sand', legend: 'Gallipoli, Mesopotamia, and the Arab Revolt' },
-      { zone: 'centralAfrica', label: 'AFRICAN CAMPAIGNS', tone: 'sage', legend: 'Campaigns in the German African colonies' },
-      { zone: 'southAsia', label: 'COLONIAL TROOPS', tone: 'bronze', legend: 'Over a million Indian troops and laborers served' },
-      { zone: 'australia', label: 'DOMINION TROOPS', tone: 'plum', legend: 'Australian, New Zealand, and Canadian forces' }
+      { zone: 'easternEurope', label: 'EASTERN FRONT', tone: 'slate', legend: 'Eastern Front: longer, and it moved more' },
+      { zone: 'southAsia', label: 'INDIA', tone: 'bronze', legend: 'India: about 1.4 million served' },
+      { zone: 'westAfrica', label: 'FRENCH WEST AFRICA', tone: 'sage', legend: 'French West Africa: about 200,000 soldiers' },
+      { zone: 'eastAfrica', label: 'EAST AFRICA', tone: 'sand', legend: 'East Africa: a war fought with carriers' },
+      { zone: 'eastAsia', label: 'CHINA', tone: 'plum', legend: 'China: about 140,000 workers to France' }
     ],
     flows: [
-      { from: 'southAsia', to: 'westernEurope', label: 'colonial troops to Europe', bow: 0.24 },
-      { from: 'australia', to: 'swAsia', label: 'ANZAC forces to Gallipoli', bow: 0.2 }
-    ]
+      { from: 'southAsia', to: 'westernEurope', label: 'Indian soldiers to France', bow: 0.24 },
+      { from: 'westAfrica', to: 'westernEurope', label: 'West African soldiers', bow: -0.18 },
+      { from: 'eastAsia', to: 'westernEurope', label: 'Chinese workers', bow: 0.3 }
+    ],
+    note: 'BeHistorical instructional map. Shaded regions mark places, not borders, and are approximate; coastlines are simplified for classroom projection.'
   },
   {
     id: 'topic-7-6',

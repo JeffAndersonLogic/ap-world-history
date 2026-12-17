@@ -30,19 +30,19 @@ window.BEHISTORICAL_LESSON = {
     unit: "Unit 7: Global Conflict",
     topic: "Topic 7.3",
     title: "Conducting World War I",
-    subtitle: "The first total war: how governments mobilized whole societies — home countries and colonies — and how new military technology drove casualties to unprecedented levels",
+    subtitle: "The first total war: how governments mobilized whole societies, at home and in the colonies, and how new weapons raised casualties to a new level",
     feedbackToolUrl: "https://student.magicschool.ai/s/login?joinCode=czwb9Q",
     canvasSubmissionNote: "Organize your thinking here, submit your final work in Canvas."
   },
 
   learningTargets: [
     {
-      target: "I can explain why World War I is considered the first total war.",
+      target: "I can explain why World War I is called the first total war, and what changed and what kept going in the way war was fought.",
       kc: "KC-6.2.IV.A.i",
       theme: "Technology and Innovation"
     },
     {
-      target: "I can explain how governments used propaganda, art, media, and intensified nationalism to mobilize populations in home countries and colonies.",
+      target: "I can explain how governments used propaganda, art, media and intensified nationalism to mobilize people at home and in the colonies.",
       kc: "KC-6.2.IV.A.i",
       theme: "Technology and Innovation"
     },
@@ -55,17 +55,17 @@ window.BEHISTORICAL_LESSON = {
 
   successCriteria: [
     {
-      criteria: "I can define total war, civilians, industries, and government institutions all mobilized for the war effort, and use specific evidence to explain why World War I was the first war to fit that definition.",
+      criteria: "I can define total war (civilians, industry and the government itself all mobilized), give specific evidence that World War I fits it, and name one thing that kept going.",
       kc: "KC-6.2.IV.A.i",
       theme: "Technology and Innovation"
     },
     {
-      criteria: "I can use specific evidence such as recruitment posters, government-commissioned art, newsreels, and colonial troops and labor to explain how governments mobilized populations in both home countries and colonies.",
+      criteria: "I can use specific evidence, such as recruiting posters, the Somme film, official war art, the party truces of 1914, and soldiers and workers from India, Africa and China, to explain how governments mobilized people at home and in the colonies.",
       kc: "KC-6.2.IV.A.i",
       theme: "Technology and Innovation"
     },
     {
-      criteria: "I can connect specific technologies, machine guns, trench warfare, tanks, aircraft, and chemical weapons, to the unprecedented casualty levels of World War I and the ethical questions they raised.",
+      criteria: "I can explain why defense was stronger than attack (machine guns, artillery, rifles, wire and railways against men on foot), and how that and new weapons such as gas, tanks, aircraft and submarines raised casualties.",
       kc: "KC-6.1.III.C.i",
       theme: "Technology and Innovation"
     }
@@ -100,113 +100,113 @@ window.BEHISTORICAL_LESSON = {
 
   lecture: {
     title: "Conducting World War I: The First Total War",
-    intro: "Use these cards to track how governments waged the first total war, mobilizing civilians, industries, art, media, and colonial empires, and how new military technology drove casualties to levels no one had imagined.",
+    intro: "Use these cards to follow the change: a short war of armies became a long war of whole societies. Look in three places, the battlefield, the home front and the empire, and ask what changed and what kept going.",
     videos: [
       {
-        title: "Heimler's History — AP World Topic 7.3",
+        title: "Heimler's History: AP World Topic 7.3",
         url: "https://www.youtube.com/results?search_query=Heimler+AP+World+7.3+Conducting+World+War+I",
         previewImage: "../assets/images/commons/cheshire-regiment-trench-somme-1916-a90b72.jpg",
-        prompt: "Watch for the meaning of total war, the strategies governments used to mobilize home and colonial populations, and how new technology raised casualty levels."
+        prompt: "Watch for the meaning of total war, the strategies governments used to mobilize people at home and in the colonies, and how new technology raised casualties."
       }
     ],
     segments: [
       {
-        title: "The First Total War",
+        title: "I. A Short War That Froze",
         bullets: [
-          "Pick up where Topic 7.2 ended: the alliance chain reaction has detonated, the armies have marched, and the war has not ended by Christmas. The question now is **how entire societies, not just armies, wage war**.",
-          "World War I was the **first total war**: **civilians, industries, and government institutions** were all mobilized for the war effort.",
-          "Factories converted to munitions; food and fuel were rationed; women entered war industries; governments took control of railroads, prices, and news, the line between battlefront and home front dissolved."
+          "In August 1914 every great power expected a **short war**, like the wars Europe remembered: Prussia beat Austria in seven weeks in 1866, and France's main armies were broken in about six weeks in 1870.",
+          "By Christmas the armies on the Western Front had **dug in**: a line of trenches more than 400 miles long, from the coast of Belgium to Switzerland, that hardly moved for more than three years.",
+          "So the question of the topic: **how do you fight a war no one can win quickly?** Look for the answer on the battlefield, on the home front and in the empire."
         ],
         image: {
-          title: "British trench on the Somme, 1916",
-          caption: "Men of the Cheshire Regiment in a trench on the Somme, the industrial battlefield that whole societies were mobilized to supply.",
+          title: "European alliances, 1914",
+          caption: "A modern historical map of Europe in 1914, drawn for Wikimedia Commons (CC BY-SA 2.5): the two groups of powers whose armies met on the Western and Eastern Fronts. Not a document from the period.",
+          url: "../assets/images/commons/map-europe-alliances-1914-en-45b938.svg",
+          sourceUrl: "https://commons.wikimedia.org/wiki/File:Map_Europe_alliances_1914-en.svg"
+        }
+      },
+      {
+        title: "II. New Weapons, a Frozen Front",
+        bullets: [
+          "A defender had **machine guns**, **quick-firing artillery**, rifles, **barbed wire** in front and **railways** behind. An attacker had men on foot. So **defense was stronger than attack**.",
+          "An attack could take a trench, sometimes a second, but not break through. The war became a **stalemate**, and the generals tried **attrition**: wear the enemy down until he ran out of men.",
+          "On **1 July 1916**, the first day of the Battle of the Somme, the British Army suffered **57,470** casualties, about **19,240** of them killed. Shells, more than bullets, did most of the killing and wounding."
+        ],
+        image: {
+          title: "A captured trench on the Somme, July 1916",
+          caption: "Men of A Company, 11th Battalion, the Cheshire Regiment, in a German trench they had captured at Ovillers-la-Boisselle, July 1916; one keeps watch while others sleep. Photograph by John Warwick Brooke, an official British army photographer. Public domain.",
           url: "../assets/images/commons/cheshire-regiment-trench-somme-1916-a90b72.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:Cheshire_Regiment_trench_Somme_1916.jpg"
         }
       },
       {
-        title: "Propaganda as a Weapon",
+        title: "III. Weapons to Break the Deadlock",
         bullets: [
-          "Governments turned persuasion into a weapon: **political propaganda**, posters, pamphlets, and films, shaped public opinion on an industrial scale.",
-          "Propaganda **demonized the enemy**, turning rival nations into monsters and atrocity stories into recruiting tools.",
-          "Enlistment became **patriotic duty**: Lord Kitchener's **'Your Country Needs You'** in Britain and **'Uncle Sam Wants You'** in the United States made the state's demand personal, one pointing finger at a time."
+          "**Poison gas**: chlorine near Ypres on **22 April 1915**, then phosgene and, from 1917, **mustard gas**. Gas masks answered each new gas.",
+          "**Tanks**, first sent into battle by the British on **15 September 1916**, could cross wire and trenches. **Aircraft** went from watching the enemy to fighting and bombing, and German airships and airplanes bombed British towns.",
+          "German **U-boats** sank merchant ships, and on **7 May 1915** the liner **Lusitania**, killing nearly 1,200 people.",
+          "By November 1918 about **9 million** soldiers had been killed and about **21 million** wounded. Kept going: soldiers on foot, millions of **horses**, and disease."
         ],
         image: {
-          title: "Lord Kitchener recruitment poster",
-          caption: "'Britons: Lord Kitchener Wants You' (1914), the pointing finger that made enlistment a personal, patriotic demand.",
-          url: "../assets/images/commons/kitchener-britons-1b6165.jpg",
-          sourceUrl: "https://commons.wikimedia.org/wiki/File:Kitchener-Britons.jpg"
-        }
-      },
-      {
-        title: "Media & Art Mobilized",
-        bullets: [
-          "Persuasion did not stop at posters: governments **commissioned artists** to paint the war, sending official war artists to the front to frame the struggle for audiences at home.",
-          "**Newsreels and radio broadcasts** carried curated images and stories of the war into theaters and homes, sustaining morale through years of casualty lists.",
-          "Censorship worked alongside celebration: the same ministries that commissioned art and film also controlled what newspapers could print, the war was presented as a **collective struggle** that no citizen stood outside of."
-        ],
-        image: {
-          title: "Gassed, by John Singer Sargent",
-          caption: "Sargent's 'Gassed' (1919), commissioned by the British government as official war art, and a record of what the war actually did.",
-          url: "../assets/images/commons/sargent-john-singer-ra-gassed-google-art-project-b9d67a.jpg",
-          sourceUrl: "https://commons.wikimedia.org/wiki/File:Sargent%2C_John_Singer_%28RA%29_-_Gassed_-_Google_Art_Project.jpg"
-        }
-      },
-      {
-        title: "Intensified Nationalism",
-        bullets: [
-          "The nationalism that helped cause the war (Topic 7.2) was now **intensified** and weaponized to sustain it: the war was framed as a fight for **national honor and survival**, not policy.",
-          "**National myths and narratives of destiny**, Germany's **Weltpolitik** and its claim to a 'place in the sun,' France's sacred soil, Britain's defense of civilization, told each population that defeat meant national extinction.",
-          "Intensified nationalism made compromise politically impossible: after so much sacrifice in a war for survival, no government could settle for less than victory."
-        ],
-        image: {
-          title: "Uncle Sam — 'I Want You'",
-          caption: "James Montgomery Flagg's Uncle Sam (1917), the nation personified, recruiting its citizens for a war of national destiny.",
-          url: "../assets/images/commons/j-m-flagg-i-want-you-for-u-s-army-poster-1917-f105b7.jpg",
-          sourceUrl: "https://commons.wikimedia.org/wiki/File:J._M._Flagg%2C_I_Want_You_for_U.S._Army_poster_%281917%29.jpg"
-        }
-      },
-      {
-        title: "Mobilizing the Colonies",
-        bullets: [
-          "The Key Concept is explicit: governments mobilized populations **'both in the home countries and the colonies.'** A European war became a world war partly because Europe ruled the world.",
-          "**Colonial troops** fought on every front: over a million Indian soldiers served the British Empire; France deployed hundreds of thousands of West African, North African, and Indochinese troops.",
-          "Colonies supplied **labor and resources** as well as soldiers, porters, laborers, raw materials, food, and taxes, and the fighting itself spread to Africa, the Middle East, and the Pacific.",
-          "Remember this card in Unit 8: colonial subjects who bled for empires would invoice that sacrifice in the **independence movements** to come."
-        ],
-        image: {
-          title: "Indian bicycle troops on the Somme, 1916",
-          caption: "Indian cyclist troops at the Battle of the Somme, colonial soldiers mobilized into a European war on a global scale.",
-          url: "../assets/images/commons/indian-bicycle-troops-somme-1916-iwm-q-3983-e6155c.jpg",
-          sourceUrl: "https://commons.wikimedia.org/wiki/File:Indian_bicycle_troops_Somme_1916_IWM_Q_3983.jpg"
-        }
-      },
-      {
-        title: "New Military Technology",
-        bullets: [
-          "**Machine guns** made massed infantry attacks suicidal and drove both sides into **trench warfare**, a static, fortified stalemate stretching from the Channel to Switzerland.",
-          "**Tanks** were invented to break the entrenched deadlock; **aircraft** evolved from reconnaissance to fighters and bombers in four years.",
-          "**Chemical weapons**, chlorine and **mustard gas**, inflicted agonizing immediate casualties and left survivors with burned lungs, blindness, and lifelong damage.",
-          "Each innovation answered a battlefield problem and created a new horror, technology's **intended and unintended consequences** (the TEC theme) written in casualty lists."
-        ],
-        image: {
-          title: "British Mark I tank, Somme, 1916",
-          caption: "A British Mark I tank in September 1916, industrial innovation built to break the trench deadlock that machine guns had created.",
+          title: "A British Mark I tank, September 1916",
+          caption: "A British Mark I tank, named C-15, near Thiepval on the Somme, 25 September 1916, ten days after tanks first went into battle. The wire frame on its roof was meant to throw off grenades. Photograph by Ernest Brooks. Public domain.",
           url: "../assets/images/commons/british-mark-i-male-tank-somme-25-september-1916-81ff6c.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:British_Mark_I_male_tank_Somme_25_September_1916.jpg"
         }
       },
       {
-        title: "The Human Cost",
+        title: "IV. A Whole Society at War",
         bullets: [
-          "Put the two Key Concepts together: **total-war mobilization** fed entire societies into a battlefield ruled by **industrial technology**, and the result was casualties on an unprecedented scale.",
-          "Roughly **20 million died** and 21 million more were wounded; single battles, the Somme, Verdun, consumed hundreds of thousands of men for a few miles of mud.",
-          "The scale forced **ethical questions** that outlived the war: What may a state demand of its citizens? What limits, if any, apply to weapons? Who answers for the dead?",
-          "Hold this synthesis, mobilization plus technology equals unprecedented cost, it anchors the **Topic 7.9** causation capstone, just like the closing frames of 7.1 and 7.2."
+          "**Total war**: a war in which **civilians, industry and the government itself** are all mobilized for the war, not only the army.",
+          "Britain relied on volunteers until early 1916, then began **conscription**. After a shortage of shells in 1915, a **Ministry of Munitions** ran the factories; by 1918 almost a million British women made munitions.",
+          "Governments took over railways, set prices, **rationed** food and sold **war bonds**. Britain's **Defence of the Realm Act** (8 August 1914) let the government censor the press. Britain's blockade cut Germany's food imports, and German families went hungry."
         ],
         image: {
-          title: "Gassed, by John Singer Sargent",
-          caption: "The cost rendered as official art: blinded soldiers led in file past a field of casualties, total war's answer to the question 'what did it cost?'",
+          title: "The home front",
+          caption: "",
+          url: "",
+          sourceUrl: ""
+        }
+      },
+      {
+        title: "V. Propaganda, Art, Media and Nationalism",
+        bullets: [
+          "**Intensified nationalism**: on 4 August 1914 France's leaders called for a **\"sacred union\"** and Germany's parties agreed to a **party truce**. The nationalism of Topic 7.2 kept going, made stronger by governments.",
+          "**Propaganda**: posters such as \"Britons: Lord Kitchener Wants You\" (1914), and writers such as Arthur Conan Doyle, Thomas Hardy and H. G. Wells, asked by Britain's government in secret to write for the cause.",
+          "**Media**: newspapers printed what the censors allowed; the official film *The Battle of the Somme* (1916) was seen by about 20 million people in Britain in six weeks, by one estimate. **Art**: Britain sent official war artists to the front from 1916.",
+          "Ask of each: **who made it**, and **what did it want people to do**?"
+        ],
+        image: {
+          title: "\"Britons: Lord Kitchener Wants You\", 1914",
+          caption: "British recruiting poster, 1914, after Alfred Leete's cover for the magazine London Opinion. Made when Britain still relied on volunteers. Public domain.",
+          url: "../assets/images/commons/kitchener-britons-1b6165.jpg",
+          sourceUrl: "https://commons.wikimedia.org/wiki/File:Kitchener-Britons.jpg"
+        }
+      },
+      {
+        title: "VI. Mobilizing the Colonies",
+        bullets: [
+          "The Key Concept says governments mobilized people **\"both in the home countries and the colonies.\"**",
+          "**India**: about 1.4 million Indians served in the war, about a million of them overseas. **French West Africa**: about 200,000 soldiers, the *tirailleurs sénégalais*. Britain and France also brought about 140,000 workers from **China**, which was not a colony.",
+          "In **East Africa**, hundreds of thousands of African men were made to carry supplies; at least 95,000 carriers in British service died, most from disease, hunger and overwork.",
+          "Empires recruited with **pay, quotas, force and promises**. Whether the promises were kept is the story of Topic 7.5."
+        ],
+        image: {
+          title: "Indian cyclist troops on the Somme, July 1916",
+          caption: "Indian cyclist troops at a crossroads on the Fricourt to Mametz road, Somme, July 1916. Photograph by John Warwick Brooke. Public domain.",
+          url: "../assets/images/commons/indian-bicycle-troops-somme-1916-iwm-q-3983-e6155c.jpg",
+          sourceUrl: "https://commons.wikimedia.org/wiki/File:Indian_bicycle_troops_Somme_1916_IWM_Q_3983.jpg"
+        }
+      },
+      {
+        title: "VII. What Changed, and What Kept Going",
+        bullets: [
+          "**Changed**: war went from a contest of armies to a contest of **whole societies**. The government reached into factories, kitchens, newspapers, art and colonies, and new weapons multiplied the dead.",
+          "**Kept going**: **empire**, relied on more than ever; **nationalism**, made stronger by governments; and much of the old way of fighting, soldiers on foot and horses in their millions.",
+          "The war ended with the armistice of **11 November 1918**. Governments had learned to run a whole economy, and Topic 7.4 asks what they would do with that power."
+        ],
+        image: {
+          title: "Gassed, by John Singer Sargent, 1919",
+          caption: "John Singer Sargent's painting Gassed, finished in 1919 for Britain's War Memorials Committee, from what he saw near Arras in August 1918. Official war art, painted after the fighting it shows. Imperial War Museum. Public domain.",
           url: "../assets/images/commons/sargent-john-singer-ra-gassed-google-art-project-b9d67a.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:Sargent%2C_John_Singer_%28RA%29_-_Gassed_-_Google_Art_Project.jpg"
         }
@@ -218,20 +218,20 @@ window.BEHISTORICAL_LESSON = {
     title: "Map: A European War Fought by the World",
     url: "../assets/images/instructional-maps/topic-7-3.svg",
     sourceUrl: "../assets/images/instructional-maps/topic-7-3.svg",
-    caption: "The alliance blocs of 1914, where they collided, the fronts froze into trench lines; behind each bloc stood a global empire mobilized for total war.",
-    intro: "Use the map to connect geography to total war: the Western and Eastern fronts formed where the alliance blocs met, and behind every European belligerent stood colonies whose troops, labor, and resources were pulled into the war.",
-    prompt: "Where the rival blocs collided, fronts formed and froze into trench stalemate. Using the map, explain why the war's geography pushed governments toward total mobilization at home, and toward drawing troops and resources from their colonies overseas.",
+    caption: "A BeHistorical instructional map: the two fronts in Europe, and the colonies and countries whose soldiers and workers were brought into the war. Shaded regions mark places, not borders.",
+    intro: "Use the map to see both parts of the Key Concept: the fronts in Europe where the war froze, and the places far from Europe whose people the empires mobilized to fight it.",
+    prompt: "Find the Western Front and the three arrows that point to it. Using the map, explain why a war fought in Europe needed soldiers and workers from India, West Africa and China, and name one place where Africans worked for the war in Africa itself.",
     notes: [
-      "The **Western Front** froze into a trench line across Belgium and France; the **Eastern Front** stretched across far greater distances between Germany, Austria-Hungary, and Russia.",
-      "**Machine guns and artillery** made the fronts nearly immovable, stalemate is what made the war long, and a long war is what made it total.",
-      "Every major belligerent except Austria-Hungary commanded **overseas colonies**, the war's manpower and resources were global even when its trenches were European.",
-      "Fighting spread beyond Europe to **Africa, the Middle East, and the Pacific**, carried by the same empires that drew their colonies into the mobilization."
+      "The **Western Front** froze into a line of trenches across Belgium and France; the **Eastern Front**, far longer, moved much more.",
+      "The arrows show people brought to France: **Indian soldiers**, **West African soldiers** and **Chinese workers**.",
+      "In **East Africa**, Britain fought to take Germany's colony, and hundreds of thousands of African carriers moved its supplies.",
+      "The fronts were in Europe; the people who fought and worked for the war came from around the world."
     ]
   },
 
   deepReading: {
     title: "When a War Stops Being Fought by Armies",
-    desc: "A textbook-depth companion that defines total war as an industrial capacity rather than a level of suffering, explains why defensive firepower froze the front and what finally moved it, and gives the colonial troops and labor the criteria ask for and most answers omit. Optional, and useful when a checkpoint asks why this was the first total war.",
+    desc: "A longer companion to the First & 10: why the front froze and what finally moved it, how governments ran whole societies for the war, and how the empires mobilized their colonies. Optional, for students who want more depth.",
     url: "deep-reading-topic-7-3-conducting-wwi.html"
   },
 
@@ -242,49 +242,49 @@ window.BEHISTORICAL_LESSON = {
 
   images: [
     {
-      title: "Lord Kitchener recruitment poster",
+      title: "\"Britons: Lord Kitchener Wants You\", 1914",
       url: "../assets/images/commons/kitchener-britons-1b6165.jpg",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:Kitchener-Britons.jpg",
-      caption: "'Britons: Lord Kitchener Wants You' (1914), state persuasion at industrial scale.",
-      prompt: "Read this poster as evidence: what mobilization strategy from KC-6.2.IV.A.i does it document, and how does it work on its audience?"
+      caption: "British recruiting poster, 1914, made when Britain still relied on volunteers.",
+      prompt: "What does this poster ask the viewer to do, and which of the Key Concept's strategies does it show?"
     },
     {
-      title: "British trench on the Somme, 1916",
+      title: "A captured trench on the Somme, July 1916",
       url: "../assets/images/commons/cheshire-regiment-trench-somme-1916-a90b72.jpg",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:Cheshire_Regiment_trench_Somme_1916.jpg",
-      caption: "Trench warfare on the Somme, the stalemate that machine guns built.",
-      prompt: "What does this photograph reveal about how new military technology changed the experience and the casualty levels of warfare?"
+      caption: "British soldiers in a captured German trench at Ovillers-la-Boisselle, July 1916. Official photograph.",
+      prompt: "What does this photograph show about how the armies on the Western Front lived and fought?"
     },
     {
-      title: "Indian bicycle troops on the Somme, 1916",
+      title: "Indian cyclist troops on the Somme, July 1916",
       url: "../assets/images/commons/indian-bicycle-troops-somme-1916-iwm-q-3983-e6155c.jpg",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:Indian_bicycle_troops_Somme_1916_IWM_Q_3983.jpg",
-      caption: "Colonial troops on the Western Front, the empire mobilized.",
-      prompt: "How does this image support the claim that governments mobilized populations 'both in the home countries and the colonies'?"
+      caption: "Indian soldiers in France, 1916. Official photograph.",
+      prompt: "How does this photograph support the claim that governments mobilized people \"both in the home countries and the colonies\"?"
     },
     {
-      title: "Gassed, by John Singer Sargent",
+      title: "Gassed, by John Singer Sargent, 1919",
       url: "../assets/images/commons/sargent-john-singer-ra-gassed-google-art-project-b9d67a.jpg",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:Sargent%2C_John_Singer_%28RA%29_-_Gassed_-_Google_Art_Project.jpg",
-      caption: "Sargent's 'Gassed' (1919), government-commissioned art recording the human cost of chemical weapons.",
-      prompt: "This painting is both government-commissioned art AND a record of technological horror. How can one source serve as evidence for both Key Concepts in this topic?"
+      caption: "Official war art, painted for a British government committee after the war.",
+      prompt: "This painting is official war art and a picture of a new weapon's cost. How can one source be evidence for both Key Concepts?"
     }
   ],
 
   evidenceLab: {
     title: "Evidence Lab: Reading Total War Through Evidence",
-    task: "Choose one image and explain which part of this topic it best documents, total-war mobilization (propaganda, art, media, nationalism, colonies) or new military technology and its casualties, and what it reveals about how governments conducted World War I.",
-    prompt: "This image shows... It is evidence of [mobilization strategy / colonial mobilization / new military technology] because... It helps explain how governments conducted total war because..."
+    task: "Choose one card and explain which part of this topic it is evidence for: total war (mobilizing people at home or in the colonies) or new military technology and its casualties.",
+    prompt: "This card shows... It is evidence of... because... What it cannot show is..."
   },
 
   primarySource: {
-    title: "Primary Source: Wilfred Owen, 'Dulce et Decorum Est' (1917–1918)",
-    intro: "Wilfred Owen wrote from inside the war this topic describes, a British officer on the Western Front, killed one week before the Armistice. His most famous poem describes a gas attack and then turns directly on the patriotic propaganda of the home front. The Latin title quotes a line schoolchildren learned: 'It is sweet and fitting to die for one's country.'",
-    text: "Gas! GAS! Quick, boys!, An ecstasy of fumbling, fitting the clumsy helmets just in time; but someone still was yelling out and stumbling, and flound'ring like a man in fire or lime... If you could hear, at every jolt, the blood come gargling from the froth-corrupted lungs, my friend, you would not tell with such high zest to children ardent for some desperate glory, the old Lie: Dulce et decorum est pro patria mori.",
+    title: "Primary Source: Wilfred Owen, \"Dulce et Decorum Est\" (written 1917 to 1918)",
+    intro: "Wilfred Owen was a British officer on the Western Front. He wrote this poem in 1917 and 1918 and was killed on 4 November 1918, a week before the armistice; it was published after his death. The poem describes a gas attack and then turns on the people at home who told children that war is glorious. Its Latin title and last lines quote the Roman poet Horace: \"It is sweet and fitting to die for one's country.\"",
+    text: "Gas! GAS! Quick, boys! ... Fitting the clumsy helmets just in time; / But someone still was yelling out and stumbling / And flound'ring like a man in fire or lime ... // If you could hear, at every jolt, the blood / Come gargling from the froth-corrupted lungs, ... / My friend, you would not tell with such high zest / To children ardent for some desperate glory, / The old Lie: Dulce et decorum est / Pro patria mori.",
     questions: [
-      "What specific new military technology does Owen describe, and what does his account reveal about its human cost?",
-      "Owen calls the patriotic motto 'the old Lie.' How does this poem answer the propaganda posters and intensified nationalism you studied in this topic?",
-      "Consider the author's situation, a serving officer writing for a home-front audience. How does that sourcing strengthen or limit this poem as evidence about how governments conducted the war?"
+      "What new weapon does Owen describe, and what does he say it did to a man?",
+      "Owen calls the old motto \"the old Lie.\" What is his argument, and what evidence from the poem does he use to support it?",
+      "Owen wrote as an officer who had been in the fighting. How does that make the poem useful as evidence about the war, and what might it leave out?"
     ]
   }
 };

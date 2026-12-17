@@ -36,75 +36,82 @@
     note: 'Read the First & 10, answer the three questions and rate your confidence, then return to the 7.3 lesson path.'
   };
 
+  lesson.classPresentation = {
+    title: 'Class Slides: The First Total War',
+    desc: 'How do you fight a war no one can win quickly? New weapons froze the front and multiplied the dead, so governments put whole societies to work for the war, at home and in the colonies, with propaganda, art, media and fierce nationalism. Follow what changed, and what kept going.',
+    url: 'presentation-topic-7-3-student.html'
+  };
+
   lesson.map = {
     ...lesson.map,
     key: [
-      { label: 'The fronts: where the blocs collided', detail: 'The Western Front froze into a trench line across Belgium and France; the Eastern Front sprawled between Germany, Austria-Hungary, and Russia. Machine guns and artillery made the lines nearly immovable, and a stalemated war became a long war.' },
-      { label: 'Stalemate made the war total', detail: 'Because no army could break through, victory came to depend on which society could out-produce, out-supply, and out-endure the other. That is why governments mobilized factories, food, finance, media, and morale, total war was the answer to the deadlock.' },
-      { label: 'The empires behind the map', detail: 'Nearly every European belligerent commanded an overseas empire. Colonial troops, laborers, raw materials, and taxes flowed into the war, over a million Indian soldiers for Britain, hundreds of thousands of African and Indochinese troops for France.' },
-      { label: 'Geographic takeaway', detail: 'The trenches were European but the war was global: mobilization reached from the home front to the colonies, and the fighting itself spread to Africa, the Middle East, and the Pacific. KC-6.2.IV.A.i’s phrase “both in the home countries and the colonies” is visible on any world map of 1914–1918.' }
+      { label: 'The fronts', detail: 'The Western Front froze into a line of trenches across Belgium and France by the end of 1914, and hardly moved until 1918. The Eastern Front, between Germany, Austria-Hungary and Russia, was far longer and moved much more.' },
+      { label: 'People brought to France', detail: 'The three arrows: about a million Indian soldiers and non-combatants served overseas, many in France; about 134,000 soldiers from French West Africa fought in Europe; about 140,000 Chinese workers worked behind the lines in France.' },
+      { label: 'The war in Africa', detail: 'In East Africa, Britain fought to take Germany\'s colony from 1914 to 1918. With few roads, hundreds of thousands of African carriers moved its supplies on their heads, and at least 95,000 of those in British service died.' },
+      { label: 'Geographic takeaway', detail: 'The trenches were in Europe, but the people who fought and worked for the war came from around the world. That is the Key Concept\'s "both in the home countries and the colonies" on a map.' }
     ]
   };
 
   lesson.stableImages = {
-    map: '../assets/images/commons/map-europe-alliances-1914-en-45b938.svg',
+    map: '../assets/images/instructional-maps/topic-7-3.svg',
     first10: '../assets/images/commons/cheshire-regiment-trench-somme-1916-a90b72.jpg',
     contentDelivery: '../assets/images/commons/british-mark-i-male-tank-somme-25-september-1916-81ff6c.jpg',
     beSurreal: '../assets/images/commons/kitchener-britons-1b6165.jpg',
-    skill: '../assets/images/commons/j-m-flagg-i-want-you-for-u-s-army-poster-1917-f105b7.jpg',
-    checkpoint1: '../assets/images/commons/kitchener-britons-1b6165.jpg',
+    skill: '../assets/images/commons/indian-bicycle-troops-somme-1916-iwm-q-3983-e6155c.jpg',
+    checkpoint1: '../assets/images/commons/british-mark-i-male-tank-somme-25-september-1916-81ff6c.jpg',
     evidence: '../assets/images/commons/indian-bicycle-troops-somme-1916-iwm-q-3983-e6155c.jpg',
     source: '../assets/images/commons/sargent-john-singer-ra-gassed-google-art-project-b9d67a.jpg',
     beInTheRoom: '../assets/images/commons/j-m-flagg-i-want-you-for-u-s-army-poster-1917-f105b7.jpg',
-    checkpoint2: '../assets/images/commons/british-mark-i-male-tank-somme-25-september-1916-81ff6c.jpg'
+    checkpoint2: '../assets/images/commons/kitchener-britons-1b6165.jpg'
   };
 
   lesson.beInTheRoom = {
     url: '../beintheroom/unit-7/the-ministry-of-information.html',
-    desc: 'Join Britain’s 1917 information ministry and decide how propaganda, censorship, labor, and colonial service can mobilize total war without destroying public trust.'
+    desc: 'Work in Britain\'s wartime propaganda office and decide how far posters, films, censorship and colonial recruiting can push a whole society to keep fighting without losing its trust.'
   };
 
   lesson.beSurreal = {
     title: 'BeSurreal: The Secret War of the Famous Authors',
-    text: 'In September 1914, the British government quietly summoned the most famous writers in the English language to a building called Wellington House, Arthur Conan Doyle, H.G. Wells, Thomas Hardy, Rudyard Kipling, and more than twenty others. Their mission: write pamphlets, articles, and books supporting the war, published through ordinary commercial presses so readers would never suspect government involvement. Wellington House produced over a thousand propaganda publications, and its existence stayed secret for years. Some of the most "independent" voices of the war were, in fact, the state speaking through its novelists.',
-    prompt: 'Why would secret propaganda written by trusted authors be more effective than posters signed by the government? What does Wellington House suggest about how total war blurred the line between persuasion and deception?'
+    text: 'On 2 September 1914, a month into the war, Britain\'s government quietly invited about twenty-five of the country\'s best-known writers to a meeting at Wellington House in London. Among them were Arthur Conan Doyle, the creator of Sherlock Holmes, the novelist Thomas Hardy and H. G. Wells, who wrote The War of the Worlds. They agreed to write for the war: pamphlets, articles and books, printed by ordinary publishers, so that readers would not know the government was behind them. The office was kept secret, and the public learned the whole story only years after the war.',
+    prompt: 'Why might a pamphlet by a famous novelist persuade readers more than a poster signed by the government? What does Wellington House show about how a government at war worked on its own people\'s minds?'
   };
 
   lesson.skillBuilder = {
-    label: 'Sourcing practice',
-    title: 'HIPP a Propaganda Poster: Reading Persuasion as Evidence',
-    intro: 'Topic 7.3 hands you a gift for the AP exam: propaganda is the perfect source for practicing HIPP analysis, Historical situation, Intended audience, Purpose, and Point of view. A propaganda poster is never a neutral window onto the war; it is a weapon aimed at its audience, and your job is to analyze the aim. Work through the Kitchener "Your Country Needs You" poster (or Uncle Sam) with the steps below.',
+    label: 'Claims and evidence in sources practice',
+    title: 'Identify the Evidence: Gandhi\'s Letter, April 1918',
+    intro: 'A source that argues makes a claim and gives evidence for it. To identify the evidence, first find the claim: what does the writer want the reader to believe or do? Then find what the writer offers to prove it, and name where each piece comes from: something the writer saw, a number, an event, a document, another person. In class you did this with the Bryce Report. Now try it on a letter from a colony. In April 1918, after a war conference called by the Viceroy, Britain\'s ruler of India, Mohandas Gandhi wrote to the Viceroy about what India should give to the war.',
     steps: [
-      { label: 'Historical situation', text: 'Britain, 1914: no conscription until 1916, so the army depended entirely on volunteers, at the exact moment machine guns and trench warfare began consuming men faster than any war in history. The poster exists because the state needed bodies and could not yet compel them.' },
-      { label: 'Intended audience & purpose', text: 'Audience: young men of military age, and, just as deliberately, the families and communities watching whether they enlisted. Purpose: convert enlistment from a choice into a personal, patriotic obligation. The pointing finger and direct address ("YOU") collapse the distance between the state and one individual reader.' },
-      { label: 'Point of view & limitation', text: 'The poster embodies the government’s point of view: war as duty and honor, with the costs invisible, no trenches, no gas, no casualty lists. That silence is evidence too: compare it with Wilfred Owen’s "old Lie" to see exactly what official persuasion omitted. A strong essay uses the poster as evidence of mobilization strategy, never as evidence of what war was actually like.' }
+      { label: 'The source', text: '"I recognize that in the hour of its danger we must give ... ungrudging and unequivocal support to the Empire of which we aspire in the near future to be partners in the same sense as the Dominions overseas. ... I have been coming into most intimate touch with the ryots [peasant farmers] ever since my return from South Africa to India, and I wish to assure you that the desire for Home Rule has widely penetrated them. ... We must perceive that, if we serve to save the Empire, we have in that very act secured Home Rule. Whilst, therefore, it is clear to me that we should give to the Empire every available man for its defence, I fear that I cannot say the same thing about financial assistance. My intimate intercourse with the ryots convinces me that India has already donated to the Imperial Exchequer [the government\'s treasury] beyond her capacity." (Mohandas Gandhi, letter to the Viceroy of India, April 1918)' },
+      { label: 'Find the claim', text: 'Gandhi makes two claims: what India should give the empire, and what it should not give. Say each one in your own words.' },
+      { label: 'Find the evidence', text: 'For one claim, find what Gandhi offers to support it. Name where that evidence comes from: his own experience, the war\'s danger, or the hope of what India could become.' },
+      { label: 'Name it, do not judge it', text: 'You are identifying the evidence, not deciding whether Gandhi was right. Use his words, in quotation marks.' }
     ],
-    prompt: 'Choose one propaganda poster from this lesson (Kitchener or Uncle Sam). In two to three sentences, analyze it using at least two HIPP elements, historical situation, intended audience, purpose, or point of view, and explain how the poster served the government’s total-war mobilization.'
+    prompt: 'Gandhi argues that Indians should give the empire "every available man" but no more money. Choose one of these two claims, and identify the evidence Gandhi uses to support it. Quote his words, and say where that evidence comes from.'
   };
 
   lesson.checkpoints = [
     {
-      title: 'Checkpoint 1: The First Total War',
-      subtitle: 'Checks Learning Targets 1–2 and Success Criteria 1–2.',
-      cardDesc: 'Total war defined; propaganda, art, media, nationalism, and colonial mobilization.',
-      learningTargets: [lesson.learningTargets[0].target, lesson.learningTargets[1].target],
-      successCriteria: [lesson.successCriteria[0].criteria, lesson.successCriteria[1].criteria],
-      prompt: 'Explain why World War I is considered the first total war, and describe how governments mobilized their populations for it. Your response must define total war, use at least two specific mobilization strategies from the Key Concept (propaganda, art, media, intensified nationalism), and include the colonies, not just the home countries.',
-      responseType: 'Checkpoint 1',
-      terms: ['total war', 'mobilization', 'propaganda', 'recruitment posters', 'war art', 'newsreels', 'censorship', 'intensified nationalism', 'colonial troops', 'home front'],
-      focus: ['Define total war: civilians, industries, and government institutions all mobilized.', 'Use at least two specific mobilization strategies with concrete examples (Kitchener poster, official war art, newsreels).', 'Include colonial mobilization explicitly, troops, labor, and resources from the colonies.']
-    },
-    {
-      title: 'Checkpoint 2: Technology and the Human Cost',
+      title: 'Checkpoint 1: New Weapons, More Dead',
       subtitle: 'Checks Learning Target 3 and Success Criteria 3.',
-      cardDesc: 'Machine guns, trenches, tanks, aircraft, chemical weapons, and unprecedented casualties.',
+      cardDesc: 'Why defense was stronger than attack, and how new weapons raised casualties.',
       learningTargets: [lesson.learningTargets[2].target],
       successCriteria: [lesson.successCriteria[2].criteria],
-      prompt: 'Explain how new military technology led to increased levels of wartime casualties in World War I. Use at least three specific technologies, explain the mechanism for each (how it killed or wounded at new scale), and end with one sentence on an ethical question this human cost raised.',
+      prompt: 'Explain how new military technology led to increased levels of wartime casualties in World War I. Explain why defense was stronger than attack on the Western Front, and use at least one more new weapon (gas, tanks, aircraft or submarines) to show how it added to the dead.',
+      responseType: 'Checkpoint 1',
+      terms: ['machine gun', 'artillery', 'barbed wire', 'railways', 'trench warfare', 'stalemate', 'attrition', 'poison gas', 'tank', 'aircraft', 'U-boat', 'casualties', 'Somme'],
+      focus: ['Explain the mechanism: what the defender had, what the attacker had, and why attacks failed.', 'Name at least one more new weapon and what it did.', 'Use one number, such as the first day of the Somme or the war\'s total.']
+    },
+    {
+      title: 'Checkpoint 2: The First Total War',
+      subtitle: 'Checks Learning Targets 1 and 2 and Success Criteria 1 and 2.',
+      cardDesc: 'Total war at home and in the colonies: what changed in the way war was fought, and what kept going.',
+      learningTargets: [lesson.learningTargets[0].target, lesson.learningTargets[1].target],
+      successCriteria: [lesson.successCriteria[0].criteria, lesson.successCriteria[1].criteria],
+      prompt: 'Explain how World War I changed the way governments fought a war. Define total war, use at least two of the strategies the Key Concept names (propaganda, art, media, intensified nationalism) with a specific example of each, include the colonies as well as the home countries, and name one thing that kept going.',
       responseType: 'Checkpoint 2',
-      skill: 'Causation',
-      terms: ['machine guns', 'trench warfare', 'stalemate', 'tanks', 'aircraft', 'chemical weapons', 'mustard gas', 'artillery', 'casualties', 'Somme', 'Verdun'],
-      focus: ['Name at least three specific technologies as evidence.', 'Explain the mechanism: how did each technology raise casualty levels (e.g., machine guns → massed attacks fail → trench stalemate → battles of attrition)?', 'Close with one ethical question the unprecedented human cost raised.']
+      skill: 'Continuity and Change',
+      terms: ['total war', 'home front', 'conscription', 'munitions', 'rationing', 'censorship', 'propaganda', 'war art', 'nationalism', 'colonial troops', 'India', 'French West Africa', 'carriers'],
+      focus: ['Define total war and give evidence that the government mobilized civilians, industry and itself.', 'Use two of the Key Concept\'s strategies, each with a specific example.', 'Include the colonies, and name one thing that kept going (empire, nationalism, soldiers on foot).']
     }
   ];
 
@@ -113,59 +120,56 @@
   lesson.evidenceLab = {
     title: 'Evidence Lab: Build and Test a Claim',
     task: "Work this as an evidence pool, not a worksheet. Choose at least two cards that genuinely fit the claim you want to make, name a specific detail in each, explain the inference you draw from that detail, and say whether your cards corroborate or complicate one another. Reject a card that does not fit rather than forcing it in, and state one limitation of the evidence you kept. Captions identify the object and its provenance. The conclusion is yours.",
-    prompt: 'Develop a claim about how World War I became a total war. Use at least two cards from different categories, military, political, economic, or imperial, and explain how they corroborate or complicate one another.'
+    prompt: 'Make a claim about how World War I changed the way war was fought. Use one card about the battlefield and one about the home front or the colonies, and explain how they fit together. Then say what your cards cannot show.'
   };
 
   lesson.images = [
     {
-      title: 'Lord Kitchener recruitment poster',
+      title: '"Britons: Lord Kitchener Wants You", 1914',
       url: '../assets/images/commons/kitchener-britons-1b6165.jpg',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:Kitchener-Britons.jpg',
-      caption: '\'Britons: Lord Kitchener Wants You\' (1914), a British recruitment poster produced before conscription began.',
-      prompt: 'NOTICE the direction of the gaze and the wording of the demand. INFER what the state assumed would move a volunteer. Which mobilization strategy from KC-6.2.IV.A.i does this document, and what does a poster not prove about how many enlisted?'
+      caption: 'British recruiting poster, 1914, after Alfred Leete\'s cover for the magazine London Opinion. Made when Britain still relied on volunteers; conscription began in 1916. Public domain.',
+      prompt: 'NOTICE where Kitchener\'s eyes and finger point, and what the words ask. INFER why a government without conscription made a poster like this. Which of the Key Concept\'s strategies does it show, and what can a poster not tell you about how many men joined?'
     },
     {
-      title: 'British trench on the Somme, 1916',
+      title: 'A captured trench on the Somme, July 1916',
       url: '../assets/images/commons/cheshire-regiment-trench-somme-1916-a90b72.jpg',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:Cheshire_Regiment_trench_Somme_1916.jpg',
-      caption: 'Photograph of men of the Cheshire Regiment in a trench on the Somme, 1916. Official photography, taken with army permission.',
-      prompt: 'NOTICE the construction of the position and the posture of the men. INFER what this tells you about how the front had settled. What did official permission make more likely to be photographed, and less likely?'
+      caption: 'Men of A Company, 11th Battalion, the Cheshire Regiment, in a German trench they had captured at Ovillers-la-Boisselle on the Somme, July 1916; one keeps watch while others sleep. Photograph by John Warwick Brooke, an official British army photographer. Public domain.',
+      prompt: 'NOTICE how deep the trench is, what it is built from, and what the men are doing. INFER what life in a frozen front was like. An official photographer took this with the army\'s permission: what might he have been allowed to show, and what not?'
     },
     {
-      title: 'Indian bicycle troops on the Somme, 1916',
+      title: 'A British Mark I tank, September 1916',
+      url: '../assets/images/commons/british-mark-i-male-tank-somme-25-september-1916-81ff6c.jpg',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:British_Mark_I_male_tank_Somme_25_September_1916.jpg',
+      caption: 'A British Mark I tank, named C-15, near Thiepval on the Somme, 25 September 1916, ten days after tanks first went into battle. The wire frame on its roof was meant to throw off grenades. Photograph by Ernest Brooks. Public domain.',
+      prompt: 'NOTICE the tank\'s shape, its tracks and the wire frame on top. INFER what problem on the battlefield it was built to solve. How does it show new technology made to break the deadlock, and what can a photograph not tell you about whether it worked?'
+    },
+    {
+      title: 'Indian cyclist troops on the Somme, July 1916',
       url: '../assets/images/commons/indian-bicycle-troops-somme-1916-iwm-q-3983-e6155c.jpg',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:Indian_bicycle_troops_Somme_1916_IWM_Q_3983.jpg',
-      caption: 'Indian troops at a crossroads on the Somme, 1916. More than a million soldiers from British India served overseas during the war.',
-      prompt: 'NOTICE who is in the frame and where they are. INFER what colonial manpower did for European belligerents. How does this support the claim that governments mobilized populations in the home countries and the colonies, and what would you need to argue about consequences for the colonies?'
+      caption: 'Indian cyclist troops at a crossroads on the Fricourt to Mametz road, Somme, July 1916. About a million Indian soldiers and non-combatants served overseas in the war. Photograph by John Warwick Brooke. Public domain.',
+      prompt: 'NOTICE who is in the photograph and where they are. INFER what the British Empire needed from India. How does this card support the Key Concept\'s "both in the home countries and the colonies", and what can it not tell you about why these men joined?'
     },
     {
-      title: 'Gassed, by John Singer Sargent',
+      title: 'Gassed, by John Singer Sargent, 1919',
       url: '../assets/images/commons/sargent-john-singer-ra-gassed-google-art-project-b9d67a.jpg',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:Sargent%2C_John_Singer_%28RA%29_-_Gassed_-_Google_Art_Project.jpg',
-      caption: 'Painted in 1919 on a British government commission, after the war ended. Later memory of the conflict rather than a record made during it.',
-      prompt: 'NOTICE how the figures move and what the background shows. INFER what the commissioning government was willing to have represented. This is both state-commissioned art and a record of chemical weapons: which claim does each of those facts support?'
+      caption: 'John Singer Sargent\'s painting Gassed, finished in 1919 for Britain\'s War Memorials Committee, from what he saw near Arras in August 1918. Official war art, painted after the events it shows. Imperial War Museum. Public domain.',
+      prompt: 'NOTICE the bandaged eyes, the hands on shoulders and the men lying on the ground. INFER what this new weapon did. A government committee paid for this painting: why might it want a picture of its own wounded, and how is that different from a photograph?'
     },
     {
-      title: 'The Somme in numbers',
-      label: 'Quantitative battle record · 1 July to 18 November 1916',
+      title: 'The Bryce Report, May 1915',
+      label: 'Government report · Britain, May 1915 · quoted',
       sourceText: [
-        'The Battle of the Somme produced over one million combined casualties.',
-        'Roughly 57,000 British casualties fell on the first day alone.',
-        'The front moved by about six miles over four and a half months.'
+        '"It is proved ... That there were in many parts of Belgium deliberate and systematically organised massacres of the civil population ..."',
+        '"More than 1,200 depositions made by these witnesses have been submitted to and considered by the Committee."',
+        '"The depositions were in all cases taken down in this country by gentlemen of legal knowledge and experience, though, of course, they had no authority to administer an oath."',
+        '"... it was found necessary to give an absolute promise that names should not be disclosed. For this reason names have been omitted."'
       ],
-      caption: 'Casualty and ground figures for a single battle, the standard rounded counts used by historians.',
-      prompt: 'What claim about industrialized warfare do these three figures together support that any one of them alone does not? What does casualty scale not reveal about strategy or about the experience of the men in it?'
-    },
-    {
-      title: 'Defence of the Realm Act',
-      label: 'Legal record · Britain, passed 8 August 1914',
-      sourceText: [
-        'Passed four days after Britain entered the war.',
-        'Gave the government powers to censor publications, requisition',
-        'land and factories, and control labor and alcohol.'
-      ],
-      caption: 'A statute, in force for the duration of the war, extending state power over civilian life.',
-      prompt: 'How does this card move the argument beyond battlefield technology? Note that it is one state\'s law: what limit should you attach when generalizing from Britain to total war everywhere?'
+      caption: 'Lines quoted from the Report of the Committee on Alleged German Outrages, written by a committee led by Viscount Bryce and published by Britain\'s government in May 1915. Historians later found that the German army killed about 6,500 Belgian and French civilians in 1914, and that some of the report\'s stories could not be confirmed.',
+      prompt: 'NOTICE the claim in the first line and the evidence in the others. INFER why the report persuaded many readers in 1915, and why a careful reader would still want to check it. What does this card show about how governments used propaganda, and what can it not show by itself?'
     }
   ];
 
