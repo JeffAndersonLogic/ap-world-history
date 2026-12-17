@@ -32,12 +32,12 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "frame-subtitle",
       "eyebrow": "",
       "title": "Why did the old empires fall after 1900, and what changed when they did?",
-      "subtitle": "China, 1900: soldiers of foreign armies fight the Boxers, in a print of the time.",
+      "subtitle": "China, 1900: foreign armies fight Chinese forces, in a colored print.",
       "template": {
         "visual": {
           "url": "../assets/images/commons/boxer-rebellion-3e23f3.jpg",
-          "alt": "A colored print of fighting in China in 1900: on the right, ranks of foreign soldiers in dark and red uniforms fire rifles and a cannon; on the left, Boxer fighters in red and blue fall back through smoke, with a walled city burning in the background",
-          "credit": "Print of the Boxer War, 1900 · Public domain",
+          "alt": "A colored print of a battle in China in 1900: on the right, ranks of foreign soldiers fire rifles and a cannon; on the left, Chinese fighters with banners fall back through smoke, with a walled city burning in the background",
+          "credit": "Print of a battle of 1900, artist unknown · Public domain",
           "fit": "contain"
         }
       }
@@ -242,7 +242,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "1910",
-            "text": "Díaz, aged eighty, has his challenger **Madero** arrested and declares himself the winner. Madero calls a revolt.",
+            "text": "Díaz, nearly eighty, has his challenger **Madero** arrested and declares himself the winner. Madero calls a revolt.",
             "key": true
           },
           {
@@ -256,8 +256,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
         ],
         "visual": {
           "url": "../assets/images/commons/emiliano-zapata-1914-1e927e.jpg",
-          "alt": "A studio photograph of Emiliano Zapata in 1914: a man with a large mustache in a dark jacket and wide sombrero, with a sash across his chest, holding a rifle and a sword",
-          "credit": "Emiliano Zapata, 1914 · Public domain",
+          "alt": "A studio portrait of Emiliano Zapata: a man with a large curled mustache in a dark suit jacket, waistcoat and patterned tie, facing the camera",
+          "credit": "Emiliano Zapata, dated 1914 · Public domain",
           "position": "50% 30%"
         },
         "caption": "Emiliano Zapata, 1914: a posed portrait"
@@ -366,11 +366,11 @@ window.BEHISTORICAL_STUDENT_DECK = {
         ],
         "visual": {
           "url": "../assets/images/commons/19170704-riot-on-nevsky-prosp-petrograd-12addc.jpg",
-          "alt": "A black-and-white photograph of a wide city street in Petrograd on 4 July 1917: people run and scatter in every direction across the pavement, and some lie on the ground",
-          "credit": "Viktor Bulla, Petrograd, 4 July 1917 · Public domain",
+          "alt": "A black-and-white photograph of a wide city street in Petrograd on 4 July 1917 (17 July by our calendar): people run and scatter in every direction across the pavement, and some lie on the ground",
+          "credit": "Viktor Bulla, Petrograd, 4 (17) July 1917 · Public domain",
           "position": "50% 50%"
         },
-        "caption": "Petrograd, 4 July 1917, between the two revolutions"
+        "caption": "Petrograd, 4 July 1917 by the old calendar, between the two revolutions"
       }
     },
     {
@@ -566,8 +566,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "template": {
         "visual": {
           "url": "../assets/images/commons/kemal-ataturk-portrait-d0bfe1.jpg",
-          "alt": "A black-and-white portrait photograph of Mustafa Kemal, a man with light swept-back hair and a dark suit and tie, looking to one side",
-          "credit": "Mustafa Kemal · Public domain",
+          "alt": "A black-and-white portrait photograph of Mustafa Kemal, about 1918, in Ottoman army uniform and a fur hat, with a sash and medals, facing the camera",
+          "credit": "Mustafa Kemal, about 1918 · Public domain",
           "fit": "contain"
         }
       }

@@ -98,7 +98,7 @@ window.BEHISTORICAL_TEACHING = {
       { label: 'III', title: 'Mexico: a political crisis', kc: 'KC-6.2.II.D', points: [
         'Díaz since 1876: railways, foreign money, landless villages',
         'The 1910 election: Madero arrested, Díaz declared the winner',
-        'Zapata and Villa; almost a million fewer people by 1921',
+        'Zapata and Villa; more than 800,000 fewer people by 1921',
         'The Constitution of 1917: land, oil, workers, Church'
       ] },
       { label: 'IV', title: 'Russia: war breaks the tsar', kc: 'KC-6.2.I.A', points: [
@@ -251,7 +251,7 @@ window.BEHISTORICAL_TEACHING = {
     {
       phase: 'question', kind: 'frame-subtitle',
       title: 'Why did the old empires fall after 1900, and what changed when they did?',
-      subtitle: 'China, 1900: soldiers of foreign armies fight the Boxers, in a print of the time.',
+      subtitle: 'China, 1900: foreign armies fight Chinese forces, in a colored print.',
       notes: {
         minutes: 1,
         keys: [
@@ -260,7 +260,7 @@ window.BEHISTORICAL_TEACHING = {
           'Ask what brings an old empire down'
         ],
         land: [
-          'The picture is a colored print of the fighting in China in 1900: soldiers of the foreign armies, in the uniforms of several nations, firing on Boxers in red and blue. Its artist is not recorded. It shows the war as the foreign side wanted to see it, so treat it as a scene of the time, not as a record of the battle.',
+          'The picture is a colored print of a battle in 1900 between the foreign armies and Chinese forces, probably the fighting at Tianjin. Its artist and the date it was printed are not recorded, so treat it as a picture of the war, not a record of a battle.',
           'Let students guess what could bring down an empire that had ruled for more than 250 years. Keep the guesses: some will be inside pressures, some outside. Section I sorts them.',
           'Do not answer yet.'
         ],
@@ -464,7 +464,7 @@ window.BEHISTORICAL_TEACHING = {
       template: {
         steps: [
           { label: 'Díaz', text: 'In power since 1876. Railways and **foreign money**; village land swallowed by estates.' },
-          { label: '1910', text: 'Díaz, aged eighty, has his challenger **Madero** arrested and declares himself the winner. Madero calls a revolt.', key: true },
+          { label: '1910', text: 'Díaz, nearly eighty, has his challenger **Madero** arrested and declares himself the winner. Madero calls a revolt.', key: true },
           { label: '1911', text: 'Rebels win in the north. In May **Díaz resigns** and leaves Mexico.' },
           { label: 'A decade', text: '**Zapata** fights for village land; **Villa** raises armies in the north. Leaders fight each other.' }
         ]
@@ -481,7 +481,7 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'Porfirio Díaz had held power, with one four-year break, since 1876. He brought order and railways. Foreign investors, many from the United States and Britain, put well over a billion dollars into Mexico\'s railways, mines and oil. The gains went to a few. Huge estates called haciendas swallowed village land, and by 1910 most rural families owned no land of their own.',
           'The political crisis is the Key Concept\'s phrase: a moment when people stop accepting the government\'s right to rule. In 1910 Díaz was eighty. When Francisco Madero, a wealthy reformer, ran against him, Díaz had him arrested and declared himself the winner again. Madero escaped to Texas and called for a revolt to begin on 20 November 1910. By May 1911 Díaz had resigned and left Mexico.',
-          'The revolution did not stop with a new president. In the south Emiliano Zapata led villagers who wanted their land back, under the cry "Land and Liberty." In the north Pancho Villa raised armies of ranch hands, miners and farmers. Leaders fought each other for most of a decade, and the census of 1921 counted almost a million fewer Mexicans than the census of 1910.',
+          'The revolution did not stop with a new president. In the south Emiliano Zapata led villagers who wanted their land back, under the cry "Land and Liberty." In the north Pancho Villa raised armies of ranch hands, miners and farmers. Leaders fought each other for most of a decade, and the census of 1921 counted more than 800,000 fewer Mexicans than the census of 1910.',
           'The photograph is a posed studio portrait of Zapata from 1914. He chose how he appeared: what does he want the viewer to see?'
         ],
         ask: 'What was the political crisis, and why did it start a revolution rather than just a change of president?',
@@ -574,7 +574,7 @@ window.BEHISTORICAL_TEACHING = {
           'In February 1917 by Russia\'s old calendar (March by ours), women workers in Petrograd marched for bread. Strikes spread, and soldiers sent to stop the crowds joined them instead. Within days Nicholas II gave up the throne, and more than three hundred years of Romanov rule were over. That revolution was not communist.',
           'A Provisional Government, meant to rule until an elected assembly could meet, took over. It kept Russia in the war and put off giving land to the peasants. Lenin\'s Bolsheviks promised "Peace, Land, and Bread." In October 1917 (November by our calendar) they seized power in Petrograd: the communist revolution of the Key Concept.',
           'In March 1918 Lenin made peace with Germany and gave up huge lands to get it. The Bolsheviks then won a long civil war, and by the end of 1922 most of the old empire\'s land was back under one government in Moscow, the Soviet Union.',
-          'The photograph, by Viktor Bulla, is Nevsky Prospekt in Petrograd on 4 July 1917: a crowd scatters as troops open fire, between the two revolutions. It shows how unstable the months of the Provisional Government were. Name what it shows and do not dwell on it.'
+          'The photograph, by Viktor Bulla, is Nevsky Prospekt in Petrograd on 4 July 1917 (17 July by our calendar): a crowd scatters as troops open fire, between the two revolutions. It shows how unstable the months of the Provisional Government were. Name what it shows and do not dwell on it.'
         ],
         ask: 'Which of the two revolutions was communist, and what happened between them?',
         listenFor: 'October. Between them the Provisional Government kept fighting the war and put off land reform, which gave the Bolsheviks their promise.',

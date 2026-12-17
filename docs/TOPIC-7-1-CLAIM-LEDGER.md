@@ -109,3 +109,25 @@ calendar.
 | 11 | Slide 16 calls Díaz "a ruler for life" | Fixed: "a strongman in power for decades", "rule by a family or by one man". |
 | 12 | Checkpoint 2 asks for "the political crisis" without saying what Russia's was | Fixed: the checklist names it for both countries (February 1917; the stolen election of 1910). |
 | 13 | Slide 14 teaches collectivization (7.4's) as a result row | Fixed: the row stops at the peasant seizures and says the state later took the land back (Topic 7.4). The teacher notes keep 1929 as a labeled bridge. |
+
+### Pass 1 (resumed 2026-12-17): history reviewer (15 findings; the pass 1 page-truth fixes named to it so they were not re-reported)
+
+Checked and confirmed by the reviewer: the April Theses lines and the Decree on Land quoted word for word against marxists.org, and the topic's dates for the indemnity, Wuchang, the abdication, the Ottoman debt, the Young Turks, Sèvres and Lausanne, the sultanate and republic, Madero, Brest-Litovsk and the Constitution's articles.
+
+| # | Finding | Disposition |
+|---|---|---|
+| 1 | Zapata alt text describes a different photograph (sombrero, sash, rifle, sword) | Fixed: alt text describes the studio portrait (suit jacket, waistcoat, tie). Confirmed against the slide screenshot. |
+| 2 | Kemal alt text describes a suit and swept-back hair | Fixed: uniform, fur hat, sash and medals, about 1918 (Commons: Australian War Memorial P04621.002). Confirmed against the slide screenshot. |
+| 3 | Boxer print captions name Boxer fighters and say "published at the time"; Commons describes a battle between Qing forces and the Eight-Nation Alliance (filed under the Battle of Tientsin), sourced from a modern museum book | Fixed on the Evidence Lab caption and prompt, slide 3 subtitle, alt text, credit and notes, and the lesson captions: a battle between Chinese forces and the foreign armies, probably Tianjin; artist and date of printing not recorded. |
+| 4 | Constitution plate drops "comprised" without an ellipsis | Rejected: the plate cites the *Mexican Review* printing (Vol. I, No. 6, Washington, March 1917, "Translated for The Mexican Review by H. N. Branch"), whose Article 27 reads "The ownership of lands and waters within the limits of the national territory is vested originally in the Nation" with no "comprised". The reviewer compared a different 1917 printing (American Academy of Political and Social Science). Checked against the archive.org text of the cited issue. |
+| 5 | The plate's caption names a publication the reviewer could not find | Rejected: the same archive.org scan is that issue, and its title page reads "Mexican Review ... Washington, D. C., March, 1917, No. 6". |
+| 6 | Deep reading calls the exam abolition the "proximate cause" of the Qing fall, then warns against saying it caused the fall | Fixed: "one of the deepest causes"; the file header changed to match. |
+| 7 | Deep reading says the Provisional Government fell over "one decision", then names two or three | Fixed in the thesis, heading, contents line and closing card: two decisions it put off, the war and the land. |
+| 8 | Deep reading says the empires that cleared the threshold in 1500 are three that failed in 1900 (the Qing did not exist in 1500; Russia is not a 3.1 land empire) | Fixed: the Ottomans around 1500 and the Manchu Qing in the 1600s, two of the empires that failed in 1900. |
+| 9 | First & 10 takeaway says "the Ottomans lost their debts" | Fixed: "lost control of their taxes to foreign lenders". |
+| 10 | BeInTheRoom reflection asks for causation and comparison | Already fixed in pass 1 (page-truth finding 8). |
+| 11 | "4 July 1917" is an old-calendar date given without saying so, unlike every other Russian date in the course | Fixed: captions say "4 July 1917 (17 July by our calendar)"; the slide caption and credit mark the old calendar. |
+| 12 | Zapata date rests only on the Commons page, and "chosen by its subject" is unsupported | Fixed: "dated 1914 on its archive page"; "a posed portrait, not a candid record". |
+| 13 | Slide 10 says Díaz was "aged eighty" at Madero's arrest (June 1910; Díaz turned 80 in September) | Fixed: "nearly eighty". The First & 10's "In 1910 Díaz was eighty" kept: true for that year. |
+| 14 | "Almost a million fewer Mexicans" in 1921 than 1910: the censuses give 15,160,369 and 14,334,780, about 826,000 | Fixed on the First & 10, slide notes and keys: "more than 800,000 fewer". |
+| 15 | "450 million taels (ounces)" treats a tael as an ounce (the customs tael was about 37.8 g) | Fixed: "a tael was a little more than an ounce". |

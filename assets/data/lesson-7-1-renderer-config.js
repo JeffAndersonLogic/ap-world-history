@@ -140,21 +140,21 @@
       title: 'The Boxer Rebellion',
       url: '../assets/images/commons/boxer-rebellion-3e23f3.jpg',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:Boxer_Rebellion.jpg',
-      caption: 'A colored print of the fighting in China in 1900, published at the time; its artist is not recorded. It shows foreign soldiers firing on Boxer fighters.',
-      prompt: 'NOTICE who the artist puts in the front and in neat ranks, and who is shown falling back. INFER whose side the print was made for. What does the defeat of the Boxers, and the indemnity China paid afterward, suggest about Qing authority?'
+      caption: 'A colored print of a battle between Chinese forces and the foreign armies in 1900, probably the fighting at Tianjin. Its artist and the date it was printed are not recorded.',
+      prompt: 'NOTICE how the artist shows each side. INFER whose side the print was made for. What does China\'s defeat in 1900, and the indemnity it paid afterward, suggest about Qing authority?'
     },
     {
       title: 'Demonstrators on Nevsky Prospekt, Petrograd, 1917',
       url: '../assets/images/commons/19170704-riot-on-nevsky-prosp-petrograd-12addc.jpg',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:19170704_Riot_on_Nevsky_prosp_Petrograd.jpg',
-      caption: 'Photograph by Viktor Bulla on Nevsky Prospekt in Petrograd, 4 July 1917, as a crowd scatters under fire, between the February and October revolutions.',
+      caption: 'Photograph by Viktor Bulla on Nevsky Prospekt in Petrograd, 4 July 1917 (17 July by our calendar), as a crowd scatters under fire, between the February and October revolutions.',
       prompt: 'NOTICE what the crowd is doing and what the street looks like. INFER what this suggests about who controlled public order in mid-1917. What does a single street photograph not tell you about why the Provisional Government fell?'
     },
     {
       title: 'Emiliano Zapata, 1914',
       url: '../assets/images/commons/emiliano-zapata-1914-1e927e.jpg',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:Emiliano_Zapata,_1914.jpg',
-      caption: 'Studio photograph of Emiliano Zapata during the Mexican Revolution. A posed self-presentation, chosen by its subject, rather than a candid record.',
+      caption: 'A posed studio portrait of Emiliano Zapata during the Mexican Revolution, dated 1914 on its archive page. A posed portrait, not a candid record.',
       prompt: 'NOTICE how Zapata has chosen to dress and pose for this studio portrait. INFER what audience that presentation is aimed at. Why does a posed portrait tell us more about how a leader wanted to be seen than about the land reform he fought for?'
     },
     {

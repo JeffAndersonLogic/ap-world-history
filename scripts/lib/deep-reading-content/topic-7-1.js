@@ -21,10 +21,10 @@
  *   1. 1905 is the rehearsal and it belongs in the chain. A student who starts
  *      the Russian story in 1917 cannot explain why the Provisional Government
  *      behaved as it did, because they have not met the Duma.
- *   2. The Provisional Government fell over one decision, staying in the war,
+ *   2. The Provisional Government fell over two deferred decisions, the war and the land,
  *      and that is the most transferable fact in the topic: a government with
  *      no legitimacy of its own cannot afford an unpopular policy.
- *   3. The Qing case is the one where reform itself is the proximate cause. The
+ *   3. The Qing case is the one where reform itself is a deep cause. The
  *      dynasty abolished the examinations in 1905 and dissolved the loyalty of
  *      the class those examinations had recruited.
  */
@@ -49,7 +49,7 @@ module.exports = {
       `<b>01 The squeeze:</b> why an industrial army breaks an agrarian treasury.`,
       `<b>02 The Ottomans:</b> debt administered by foreigners, and a revolution that hardened into its opposite.`,
       `<b>03 The Qing:</b> indemnities, and the reform that dissolved the dynasty&rsquo;s own support.`,
-      `<b>04 Russia:</b> 1905, February, the Provisional Government&rsquo;s one fatal decision, and October.`,
+      `<b>04 Russia:</b> 1905, February, the decisions the Provisional Government put off, and October.`,
       `<b>05 Mexico:</b> a stolen election, a decade of war, and the Constitution of 1917.`,
       `<b>Then the closing section</b>, which turns all of it into explanations of what changed and what kept going.`
     ]
@@ -92,7 +92,7 @@ module.exports = {
       useThis: {
         tool: `The fiscal-military squeeze. <em>The mechanism is that great-power status came to require manufactured weapons bought with industrial output or foreign currency, while an agrarian tax base yields little, slowly, through intermediaries, so the state must borrow, centralize or concede, and each of those three raises revenue by creating a constituency with a reason and a means to oppose it.</em>`,
         limit: `It explains the pressure, not the timing, and the timing is not one story. For Russia and the Ottomans the First World War is exactly the accelerant, turning a chronic condition into an acute one. The Qing fell in February <span class="num">1912</span>, before that war began, so its acute cause is the railway nationalization and the provincial revolt in section 03. Name the war for two of the three, and do not let it reach backward over China.`,
-        comparison: `Against the <em>gunpowder empires</em> in Topic 3.1: there too a military technology forced a fiscal reorganization, and the states that could pay expanded. This is the same mechanism four centuries later with the threshold raised, and the empires that cleared it in <span class="num">1500</span> are three of the ones that failed to clear it in <span class="num">1900</span>.`
+        comparison: `Against the <em>gunpowder empires</em> in Topic 3.1: there too a military technology forced a fiscal reorganization, and the states that could pay expanded. This is the same mechanism four centuries later with the threshold raised, and the Ottomans, who cleared it around <span class="num">1500</span>, and the Manchu Qing, who cleared it in the <span class="num">1600</span>s, are two of the empires that failed to clear it in <span class="num">1900</span>.`
       },
       terms: [
         ['Fiscal-military state', 'A state organized to raise the revenue its armed forces require, which is the thing all three empires in this chapter were failing to become.'],
@@ -165,7 +165,7 @@ module.exports = {
       name: 'The Qing: The Reform That Dissolved Its Own Support',
       navLabel: 'The Qing',
       dates: 'c. 1895 to 1912 &nbsp;·&nbsp; Indemnity, reform, abdication',
-      thesis: `The Qing case has a twist the other two do not, and it is the most interesting thing in this chapter. The dynasty's most serious modernizing reform is also the proximate cause of its fall, because it abolished the institution that had been manufacturing its supporters for a thousand years.`,
+      thesis: `The Qing case has a twist the other two do not, and it is the most interesting thing in this chapter. The dynasty's most serious modernizing reform is also one of the deepest causes of its fall, because it abolished the institution that had been manufacturing its supporters for a thousand years.`,
       parts: [
         {
           heading: 'The external factor: defeat priced in silver',
@@ -212,7 +212,7 @@ module.exports = {
       name: 'Russia: The Chain, in Order',
       navLabel: 'Russia',
       dates: '1905 to 1917 &nbsp;·&nbsp; Rehearsal, February, October',
-      thesis: `The success criteria ask you to trace a chain, so this section is written as one. The single most useful fact in it is that the Provisional Government fell over one decision, and that the decision was one it felt it had no authority to avoid.`,
+      thesis: `The success criteria ask you to trace a chain, so this section is written as one. The single most useful fact in it is that the Provisional Government fell over two decisions it put off, the war and the land, decisions it felt it had no authority to make.`,
       parts: [
         {
           heading: '1905: the rehearsal',
@@ -231,7 +231,7 @@ module.exports = {
           ]
         },
         {
-          heading: 'The one fatal decision, and October',
+          heading: 'The decisions it put off, and October',
           blocks: [
             { p: `The Provisional Government continued the war. The reasoning was not stupid: it was provisional, unelected, bound by treaty commitments to allies whose loans Russia depended on, and it believed only a constituent assembly could make a decision of that size. But it meant asking an exhausted population to keep dying for a policy it had not chosen, from a government nobody had elected.` },
             { p: `It also postponed land redistribution to that same future assembly, while peasant soldiers were deserting to be present when the land was divided. Two enormous questions, peace and land, both deferred by a government with no mandate to defer them.` },
@@ -334,7 +334,7 @@ module.exports = {
       },
       {
         category: 'Sequence',
-        title: 'The Provisional Government fell over one decision it felt unable to avoid',
+        title: 'The Provisional Government fell over two decisions it put off, the war and the land',
         body: `Bloody Sunday in 1905 destroyed the tsar as the people's protector; the October Manifesto conceded a Duma that was then restricted and dissolved. War brought supply failure, bread shortage and immense casualties, and Nicholas taking command in 1915 attached every defeat to his name. In February 1917 the Petrograd garrison refused to fire and he abdicated, leaving dual power: a Provisional Government with formal authority and a Petrograd Soviet whose Order No. 1 decided whether soldiers obeyed. The government continued the war and deferred land reform to a future assembly, because unelected and treaty-bound it felt it could do neither. Peace, land and bread names exactly those three gaps, and after Kornilov the Bolsheviks held the soviet majorities to act on them.`
       },
       {

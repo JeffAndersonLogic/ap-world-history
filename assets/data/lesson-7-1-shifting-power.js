@@ -139,7 +139,7 @@ window.BEHISTORICAL_LESSON = {
         ],
         image: {
           title: "The Boxer War, 1900",
-          caption: "A colored print of the fighting in China in 1900; its artist is not recorded.",
+          caption: "A colored print of a battle in China in 1900 between Chinese forces and the foreign armies; its artist is not recorded.",
           url: "../assets/images/commons/boxer-rebellion-3e23f3.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:Boxer_Rebellion.jpg"
         }
@@ -153,7 +153,7 @@ window.BEHISTORICAL_LESSON = {
         ],
         image: {
           title: "Emiliano Zapata, 1914",
-          caption: "A posed studio portrait of Emiliano Zapata, leader of the villagers of Morelos, in 1914.",
+          caption: "A posed studio portrait of Emiliano Zapata, leader of the villagers of Morelos, dated 1914 on its archive page.",
           url: "../assets/images/commons/emiliano-zapata-1914-1e927e.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:Emiliano_Zapata,_1914.jpg"
         }
@@ -167,7 +167,7 @@ window.BEHISTORICAL_LESSON = {
         ],
         image: {
           title: "Nevsky Prospekt, Petrograd, 4 July 1917",
-          caption: "Viktor Bulla's photograph of a crowd scattering under fire, between the February and October revolutions.",
+          caption: "Viktor Bulla's photograph of a crowd scattering under fire on 4 July 1917 (17 July by our calendar), between the February and October revolutions.",
           url: "../assets/images/commons/19170704-riot-on-nevsky-prosp-petrograd-12addc.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:19170704_Riot_on_Nevsky_prosp_Petrograd.jpg"
         }
@@ -241,14 +241,14 @@ window.BEHISTORICAL_LESSON = {
       title: "The Boxer War, 1900",
       url: "../assets/images/commons/boxer-rebellion-3e23f3.jpg",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:Boxer_Rebellion.jpg",
-      caption: "A colored print of the fighting in China in 1900. Its artist is not recorded; after the war the foreign powers made the Qing pay 450 million taels of silver.",
+      caption: "A colored print of a battle in China in 1900. Its artist is not recorded; after the war the foreign powers made the Qing pay 450 million taels of silver.",
       prompt: "Is this picture better evidence of a pressure from inside the Qing empire or from outside it? Can it be both?"
     },
     {
       title: "Nevsky Prospekt, Petrograd, 4 July 1917",
       url: "../assets/images/commons/19170704-riot-on-nevsky-prosp-petrograd-12addc.jpg",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:19170704_Riot_on_Nevsky_prosp_Petrograd.jpg",
-      caption: "Viktor Bulla's photograph of a crowd scattering under fire on 4 July 1917, between the February and October revolutions.",
+      caption: "Viktor Bulla's photograph of a crowd scattering under fire on 4 July 1917 (17 July by our calendar), between the February and October revolutions.",
       prompt: "What does this street photograph suggest about how much control the Provisional Government had over Petrograd in the summer of 1917?"
     },
     {

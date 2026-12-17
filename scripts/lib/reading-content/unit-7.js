@@ -87,7 +87,7 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "For China the pressure from outside came first. In the 1800s Britain, France and other powers beat the Qing in war and forced unequal treaties on China (Topic 6.5). In 1895 Japan beat China too. In 1900 a peasant movement called the <span class=\"kt\">Boxers</span> attacked foreigners and Chinese Christians in northern China, and the Qing court backed them. An army from eight foreign nations marched into Beijing. The peace of 1901 made China pay 450 million taels (ounces) of silver, with interest, over 39 years."
+            "html": "For China the pressure from outside came first. In the 1800s Britain, France and other powers beat the Qing in war and forced unequal treaties on China (Topic 6.5). In 1895 Japan beat China too. In 1900 a peasant movement called the <span class=\"kt\">Boxers</span> attacked foreigners and Chinese Christians in northern China, and the Qing court backed them. An army from eight foreign nations marched into Beijing. The peace of 1901 made China pay 450 million taels of silver (a tael was a little more than an ounce), with interest, over 39 years."
           },
           {
             "type": "p",
@@ -122,7 +122,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "The revolution did not stop with a new president. In the south, Emiliano Zapata led villagers who wanted their land back, under the cry \"Land and Liberty.\" In the north, Pancho Villa led armies of ranch hands, miners and farmers. Leaders fought each other for most of a decade. The census of 1921 counted almost a million fewer Mexicans than the census of 1910."
+            "html": "The revolution did not stop with a new president. In the south, Emiliano Zapata led villagers who wanted their land back, under the cry \"Land and Liberty.\" In the north, Pancho Villa led armies of ranch hands, miners and farmers. Leaders fought each other for most of a decade. The census of 1921 counted more than 800,000 fewer Mexicans than the census of 1910."
           },
           {
             "type": "p",
@@ -212,7 +212,7 @@ module.exports = {
         }
       }
     ],
-    "takeaway": "In 1900 the West dominated the world, and four old orders stood beside it: the Qing in China, Díaz in Mexico, the Romanov tsars in Russia and the Ottoman sultans. Each fell when pressure from inside met pressure from outside. In China, foreign wars, the Boxer indemnity and foreign loans met reformers and New Army soldiers the court had trained, and the emperor gave up the throne in 1912; generals and warlords then held power. In Mexico, a rigged election in 1910 was the political crisis, foreign money and landless villages the deeper pressure; the Constitution of 1917 challenged who owned the land and the oil, though generals still ruled. In Russia, defeat by Japan and Bloody Sunday cracked the tsar's rule in 1905, and the First World War broke it in February 1917; the Bolsheviks seized power in October, and these changes led to communist revolution under one-party rule. The Ottomans lost their debts, their Balkan lands and then the war, and Mustafa Kemal founded the Republic of Turkey in 1923, while Britain and France took the Arab lands as mandates. New states replaced the old orders. Strong rulers, foreign pressure and the West's place at the top kept going.",
+    "takeaway": "In 1900 the West dominated the world, and four old orders stood beside it: the Qing in China, Díaz in Mexico, the Romanov tsars in Russia and the Ottoman sultans. Each fell when pressure from inside met pressure from outside. In China, foreign wars, the Boxer indemnity and foreign loans met reformers and New Army soldiers the court had trained, and the emperor gave up the throne in 1912; generals and warlords then held power. In Mexico, a rigged election in 1910 was the political crisis, foreign money and landless villages the deeper pressure; the Constitution of 1917 challenged who owned the land and the oil, though generals still ruled. In Russia, defeat by Japan and Bloody Sunday cracked the tsar's rule in 1905, and the First World War broke it in February 1917; the Bolsheviks seized power in October, and these changes led to communist revolution under one-party rule. The Ottomans lost control of their taxes to foreign lenders, then their Balkan lands and then the war, and Mustafa Kemal founded the Republic of Turkey in 1923, while Britain and France took the Arab lands as mandates. New states replaced the old orders. Strong rulers, foreign pressure and the West's place at the top kept going.",
     "checkBadge": "Check Your Thinking",
     "checkTitle": "Three Questions, Supported Answers Only",
     "questions": [
