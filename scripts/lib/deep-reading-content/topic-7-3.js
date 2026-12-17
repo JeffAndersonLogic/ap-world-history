@@ -235,7 +235,7 @@ module.exports = {
       useThis: {
         tool: `Capacity failure as the ending condition of a total war. <em>The mechanism is that when armies can be re-equipped faster than they can be destroyed, victory comes to whichever coalition can still supply food, materials, manpower and consent when the other cannot, so the decisive events are a blockade, an ally leaving, an industrial power joining, and mutiny at home rather than a battle.</em>`,
         limit: `Capacity is not the whole story. The Allied offensives of late <span class="num">1918</span> were genuine military successes using new methods, so avoid writing that Germany simply collapsed on its own.`,
-        comparison: `Against <em>Topic 7.1</em>: four empires ended in or just after this war, the Russian, German, Austro-Hungarian and Ottoman. Each of them had to carry an industrial war, and each failed in its own way; Topic 7.5 follows what came after.`
+        comparison: `Against <em>Topic 7.1</em>: four empires fell during this war or in the few years after it: the Russian, German, Austro-Hungarian and Ottoman (the last in 1922). Each of them had to carry an industrial war, and each failed in its own way; Topic 7.5 follows what came after.`
       },
       terms: [
         ['Brest-Litovsk', 'The March 1918 treaty ending Russia\'s war, which released German divisions west and set the clock for the spring offensives.'],
