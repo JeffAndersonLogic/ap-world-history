@@ -113,7 +113,7 @@ window.BEHISTORICAL_LESSON = {
       {
         title: "I. A Short War That Froze",
         bullets: [
-          "In August 1914 every great power expected a **short war**, like the wars Europe remembered: Prussia beat Austria in seven weeks in 1866, and France's main armies were broken in about six weeks in 1870.",
+          "In August 1914 most leaders expected a **short war**, like the wars Europe remembered: Prussia beat Austria in seven weeks in 1866, and France's main armies were broken in about six weeks in 1870. Britain's war minister, Lord Kitchener, was one of the few who warned it could last years.",
           "By Christmas the armies on the Western Front had **dug in**: a line of trenches more than 400 miles long, from the coast of Belgium to Switzerland, that hardly moved for more than three years.",
           "So the question of the topic: **how do you fight a war no one can win quickly?** Look for the answer on the battlefield, on the home front and in the empire."
         ],
@@ -162,7 +162,7 @@ window.BEHISTORICAL_LESSON = {
         ],
         image: {
           title: "The home front",
-          caption: "",
+          caption: "BeHistorical artwork standing in for a home-front photograph; no historical picture is shown on this card yet.",
           url: "",
           sourceUrl: ""
         }

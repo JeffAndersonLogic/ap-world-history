@@ -529,7 +529,7 @@ module.exports = {
     "showFooterNote": false,
     "headerSubtitle": "Topic 7.3, Conducting World War I &nbsp;|&nbsp; AP World History: Modern",
     "titleHtml": "The First <em>Total</em> War",
-    "deck": "In August 1914 every great power expected a short war. By Christmas the armies in the west had dug into trenches, and they hardly moved for more than three years. How do you fight a war that no one can win quickly? The governments' answer was to use everything they had, at home and in their colonies.",
+    "deck": "In August 1914 most leaders expected a short war. By Christmas the armies in the west had dug into trenches, and they hardly moved for more than three years. How do you fight a war that no one can win quickly? The governments' answer was to use everything they had, at home and in their colonies.",
     "skillTags": [
       "Continuity and Change",
       "Claims and Evidence in Sources"
@@ -564,7 +564,7 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "Topic 7.2 ended with Europe's great powers at war in August 1914, and the war already spreading to Africa, the Middle East and the Pacific. Every one of those powers expected a short war. The wars Europe remembered had been short: in 1866 Prussia beat Austria in seven weeks, and in 1870 it broke France's main armies in about six weeks. Soldiers marching off in 1914 were told they would be home by Christmas."
+            "html": "Topic 7.2 ended with Europe's great powers at war in August 1914, and the war already spreading to Africa, the Middle East and the Pacific. Most of their leaders expected a short war; Britain's war minister, Lord Kitchener, was one of the few who warned it could last three years or more. The wars Europe remembered had been short: in 1866 Prussia beat Austria in seven weeks, and in 1870 it broke France's main armies in about six weeks. Soldiers marching off in 1914 were told they would be home by Christmas."
           },
           {
             "type": "p",
@@ -600,7 +600,7 @@ module.exports = {
         ],
         "callout": {
           "label": "AP Thinking, Continuity and Change",
-          "raw": "<p><strong>A number needs a mechanism.</strong> \"New weapons caused more deaths\" is true but thin. Say how it worked: guns, wire and railways made defense stronger than attack, <em>so</em> armies dug in, <em>so</em> every attempt to break through sent men on foot across ground the guns already covered.</p>"
+          "raw": "<p><strong>New weapons, old way of attacking.</strong> The weapons changed fast; the way armies attacked did not. Until 1918, attackers still crossed open ground on foot, now against machine guns, wire and quick-firing guns. Name both halves: what changed (the weapons) and what kept going (the attack on foot), <em>so</em> casualties rose.</p>"
         }
       },
       {
@@ -650,7 +650,7 @@ module.exports = {
         ],
         "callout": {
           "label": "AP Thinking, Continuity and Change",
-          "raw": "<p><strong>Name what changed.</strong> \"The war was bigger\" is not a change you can prove. \"For the first time, Britain's government ran the factories, rationed the food and drafted the men\" is. A change claim names who did something new, and what they did.</p>"
+          "raw": "<p><strong>Name what changed.</strong> \"The war was bigger\" is not a change you can prove. \"In 1916 Britain's government began drafting men into the army, which it had never done before\" is. A change claim names who did something new, and what they did.</p>"
         }
       },
       {

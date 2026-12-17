@@ -92,7 +92,7 @@ window.BEHISTORICAL_TEACHING = {
     required: ['02 First & 10', '05 Skill Builder', '06 Checkpoint 1', '07 Evidence Lab', '10 Checkpoint 2'],
     sections: [
       { label: 'I', title: 'A short war that froze', kc: 'Unit 7: Learning Objective C', points: [
-        'Every great power expected a short war, as in 1866 and 1870',
+        'Most leaders expected a short war, as in 1866 and 1870',
         'By Christmas 1914, trenches from the Belgian coast to Switzerland',
         'Three places to look: the battlefield, the home front, the empire'
       ] },
@@ -280,7 +280,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         land: [
           'The picture is an AI reconstruction, not a photograph: a British front-line trench in Flanders in December 1914, with sandbags, duckboards and wire, soldiers in greatcoats and soft caps (steel helmets were not issued until 1915 and 1916), and a ruined farm behind. It is a scene, not evidence.',
-          'Tell it plainly: in August 1914 every army marched off expecting to be home by Christmas. By Christmas they were in holes like this one, in a line that ran from the coast of Belgium to Switzerland, and it hardly moved for more than three years.',
+          'Tell it plainly: in August 1914 most soldiers marched off expecting to be home by Christmas. By Christmas they were in holes like this one, in a line that ran from the coast of Belgium to Switzerland, and it hardly moved for more than three years.',
           'Do not answer the question yet. Let students guess, and keep the guesses: the lesson tests them in three places.'
         ],
         ask: 'If neither side can win quickly, what does each side need more of?',
@@ -350,7 +350,7 @@ window.BEHISTORICAL_TEACHING = {
       footer: 'The plans were for **weeks**. The war lasted **four years and three months**.',
       template: {
         date: '1914',
-        before: { tag: 'August', title: '"Home by Christmas."', text: 'The wars Europe remembered were short: **seven weeks** in 1866, about **six weeks** to break France\'s main armies in 1870.' },
+        before: { tag: 'August · a popular hope', title: '“Home by Christmas.”', text: 'The wars Europe remembered were short: **seven weeks** in 1866, about **six weeks** to break France\'s main armies in 1870.' },
         after: { tag: 'December', title: 'A line of trenches.', text: 'From the **Belgian coast** to **Switzerland**, more than 400 miles, and it hardly moved for more than three years.' }
       },
       notes: {
@@ -363,7 +363,7 @@ window.BEHISTORICAL_TEACHING = {
           'This is the change the topic is about'
         ],
         land: [
-          'The wars Europe\'s leaders remembered were short. In 1866 Prussia beat Austria in seven weeks. In 1870 the German states broke France\'s main armies in about six weeks (the war itself went on into 1871). Each side in 1914 planned for a quick victory, and soldiers were told they would be home by Christmas.',
+          'The wars Europe\'s leaders remembered were short. In 1866 Prussia beat Austria in seven weeks. In 1870 the German states broke France\'s main armies in about six weeks (the war itself went on into 1871). Each side in 1914 planned for a quick victory, and soldiers were told they would be home by Christmas. A few disagreed: Britain\'s war minister, Lord Kitchener, warned in 1914 that the war could last three years or more.',
           'It did not happen. The French and British stopped the German advance at the Marne in September 1914; each side then tried to get around the other\'s northern flank, toward the sea. By the end of the year the armies on the Western Front had dug in, along a line of trenches more than 400 miles long, from the coast of Belgium to the border of Switzerland.',
           'Say the change plainly: a short war of armies became a long war that used up whole societies. The rest of the lesson asks how, and what kept going.'
         ],
@@ -503,7 +503,7 @@ window.BEHISTORICAL_TEACHING = {
       kc: 'KC-6.1.III.C.i', title: 'The dead multiplied. Some things did not change.',
       footer: 'By 1918 the armies combined guns, infantry, tanks and aircraft, and **the front moved again**.',
       template: {
-        date: '1914 to 1918',
+        date: '1914–18',
         before: { tag: 'Before', items: ['Short wars between armies', 'Most soldiers died of disease, not wounds'] },
         after: { tag: 'Changed', items: ['About **9 million** soldiers killed', 'About **21 million** wounded', 'Civilians bombed, sunk and starved'] },
         continued: { tag: 'Kept going', items: ['Soldiers walked into battle', 'Millions of **horses** pulled the guns', 'Disease still killed'] }
@@ -811,7 +811,7 @@ window.BEHISTORICAL_TEACHING = {
           'The picture behind the words is a real photograph: Indian cyclist troops at a crossroads on the Fricourt to Mametz road, on the Somme, July 1916, taken by John Warwick Brooke. It shows that Indian soldiers were in France; it is not about Gandhi.',
           'In April 1918, after a war conference called by the Viceroy of India, Mohandas Gandhi wrote to the Viceroy, Britain\'s ruler of India. Read the words aloud: Indians should give the empire "every available man for its defence," because "if we serve to save the Empire, we have in that very act secured Home Rule."',
           'This surprises students, and it should. Gandhi went from village to village asking men to enlist; "hardly one or two," he wrote later in his autobiography, would come forward at first. It shows colonial nationalism used to mobilize for an empire, in hope of self-rule. Do not judge it here; 7.5 and Unit 8 carry what came after.',
-          'This is the Skill Builder\'s source. Students will identify the evidence Gandhi uses to support his argument; today, only name the argument and its reason.'
+          'This is the Skill Builder\'s source. Today, name his first claim (soldiers) and its reason together. The Skill Builder gives students the rest of the letter and asks them to identify the evidence for his second claim, that India should give no more money.'
         ],
         ask: 'What does Gandhi argue, and what reason does he give for it?',
         listenFor: 'That Indians should serve in Britain\'s army, because serving to save the empire would win India Home Rule (self-government).'
@@ -880,14 +880,14 @@ window.BEHISTORICAL_TEACHING = {
         ],
         land: [
           'Modules 05, 06, 07 and 10 are required today, with the First & 10 (the build\'s call, story draft decision 2). Each button opens the lesson page.',
-          'The Skill Builder (Module 05) teaches 3.B and asks students to identify the evidence Gandhi uses in his April 1918 letter to support his argument that Indians should enlist.',
+          'The Skill Builder (Module 05) teaches 3.B and asks students to identify the evidence Gandhi uses in his April 1918 letter to support his second claim, that India should give no more money; the slide modeled only his first claim, about soldiers.',
           'Checkpoint 1 (Module 06), with no coach, checks the technology Key Concept: how new weapons raised casualties, with the mechanism. Give feedback in the room.',
           'The Evidence Lab (Module 07) holds no AI pictures: real photographs, posters, a painting and the words of a report, each captioned for what it is.',
           'Checkpoint 2 (Module 10) asks for the whole Continuity and Change argument: how the war changed the way governments fought, at home and in the colonies, and what kept going. Socrates is told the skill is Continuity and Change. The revised answer in the box is what goes to Canvas.',
           'Early finishers, optional: the Primary Source (Module 08), Wilfred Owen\'s "Dulce et Decorum Est", which argues against the propaganda, or the BeInTheRoom, The Ministry of Information.'
         ],
         ask: 'Does your answer name a change and a continuity, each with specific evidence?',
-        listenFor: 'Skill Builder: two pieces of evidence Gandhi uses, each with where it comes from. Checkpoint 1: a weapon, the mechanism and the casualties. Checkpoint 2: total war at home and in the colonies, a strategy named, and what kept going.'
+        listenFor: 'Skill Builder: the evidence Gandhi gives for his money claim, quoted, with where it comes from (his own contact with the farmers). Checkpoint 1: a weapon, the mechanism and the casualties. Checkpoint 2: total war at home and in the colonies, a strategy named, and what kept going.'
       }
     },
     {

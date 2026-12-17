@@ -139,7 +139,7 @@ story map and the deep audit.
 
 ## 3. The ninth-grade story
 
-**In August 1914 every great power expected a short war.** The wars Europe remembered had been short:
+**In August 1914 most leaders expected a short war** (Britain's war minister, Kitchener, was one of the few who warned of a long one). The wars Europe remembered had been short:
 Prussia beat Austria in seven weeks in 1866 and broke France's main armies in about six weeks in 1870.
 Soldiers marching off in 1914 were told they would be home before the leaves fell, or by Christmas.
 By Christmas the armies on the Western Front were not moving at all. They had dug in. A line of

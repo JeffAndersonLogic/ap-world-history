@@ -106,8 +106,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "template": {
         "date": "1914",
         "before": {
-          "tag": "August",
-          "title": "\"Home by Christmas.\"",
+          "tag": "August · a popular hope",
+          "title": "“Home by Christmas.”",
           "text": "The wars Europe remembered were short: **seven weeks** in 1866, about **six weeks** to break France's main armies in 1870."
         },
         "after": {
@@ -264,7 +264,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "footer": "By 1918 the armies combined guns, infantry, tanks and aircraft, and **the front moved again**.",
       "kc": "KC-6.1.III.C.i",
       "template": {
-        "date": "1914 to 1918",
+        "date": "1914–18",
         "before": {
           "tag": "Before",
           "items": [

@@ -116,7 +116,7 @@ module.exports = {
           blocks: [
             { p: `Consider what a defender had by <span class="num">1914</span>. Magazine rifles accurate at long range. The <span class="kt">machine gun</span>, which lets a handful of men cover a wide frontage with continuous fire. Quick-firing artillery ranged on ground the defender has already measured. Barbed wire, which does not stop an attacker but holds them still exactly where the machine guns are pointed. Entrenchments and concrete, which let defenders survive bombardment. And railways behind the line, which move reserves to a threatened point faster than an attacker can advance on foot.` },
             { p: `Now consider what an attacker had. Men walking. That is the imbalance in one line, and it explains the shape of the war better than any account of personalities. An attack could take the first trench and sometimes the second, and then had to cross broken ground on foot, out of range of its own artillery, against reserves arriving by train. Advances stopped not because soldiers would not go on but because the means of exploiting a breakthrough did not yet exist.` },
-            { p: `The <span class="num">1916</span> battles are what this produced at scale. Verdun was fought explicitly as attrition, on the reasoning that the position mattered enough to the French that they would keep feeding men into its defense. The Somme opened with a bombardment intended to cut the wire and destroy the defenders and did neither adequately, and the British suffered enormous casualties on the first day. Both battles lasted months and moved the line very little.` }
+            { p: `The <span class="num">1916</span> battles are what this produced at scale. Verdun is often described as a battle of attrition: the German commander, Erich von Falkenhayn, later wrote that he meant to make the French keep feeding men into its defense, though historians disagree about whether that was his plan at the start or an explanation written afterwards. The Somme opened with a bombardment intended to cut the wire and destroy the defenders and did neither adequately, and the British suffered enormous casualties on the first day. Both battles lasted months and moved the line very little.` }
           ]
         },
         {
@@ -140,7 +140,7 @@ module.exports = {
       },
       terms: [
         ['Machine gun', 'The weapon that let a few defenders cover a wide frontage with continuous fire, the core of the defensive advantage.'],
-        ['Attrition', 'A strategy of imposing losses the enemy cannot replace rather than seizing ground, the explicit logic of Verdun.'],
+        ['Attrition', 'A strategy of imposing losses the enemy cannot replace rather than seizing ground, the logic Falkenhayn later claimed for Verdun.'],
         ['Break in and breakthrough', 'The distinction that defines the deadlock: attacks could enter a defensive position and could not pass through it into open ground.'],
         ['Combined arms', 'Coordinating artillery, infantry, tanks and aircraft to one plan, the method that restored movement by 1918.'],
         ['Learning curve', 'The documented improvement in tactics and technique across the war, which revised the picture of static incompetence and is itself debated.']
@@ -222,7 +222,7 @@ module.exports = {
           heading: 'Capacity failing, and the shape of the ending',
           blocks: [
             { p: `What ended the war was not the capture of Berlin. It was the failure of the Central Powers' capacity, in exactly the terms of section 01: Germany's allies collapsed in sequence through autumn <span class="num">1918</span>, the blockade had degraded food supply and civilian health badly, an influenza pandemic was spreading through exhausted populations worldwide, naval crews mutinied at Kiel, and revolution spread through German cities. The Kaiser abdicated and a new German government signed an armistice on 11 November <span class="num">1918</span>.` },
-            { p: `Note the sequencing, because it matters enormously for Topic 7.6. The armistice was signed when German armies still stood on foreign soil and no Allied army had entered Germany. That fact, entirely explicable in terms of collapsing capacity, was later exploited by the claim that the army had been betrayed at home rather than defeated, which became a foundation of Nazi politics. A war that ends through the failure of a home front is a war whose ending can be denied.` },
+            { p: `Note one fact for Topic 7.6: when the armistice was signed, German armies still stood on foreign soil and no Allied army had entered Germany. What later Germans made of that belongs to 7.6.` },
             { p: `The costs are enormous and the figures are estimates rather than counts, so use ranges. Military deaths are usually put at somewhere around nine to ten million, with civilian deaths of a comparable order once famine, disease and displacement are included, and the <span class="num">1918</span> to <span class="num">1919</span> influenza pandemic killed a further number that modern estimates place in the tens of millions worldwide. Attach any figure you use to what kind of number it is, exactly as the Topic 4.3 chapter teaches.` },
             { note: {
               kind: 'misconception',
@@ -235,14 +235,13 @@ module.exports = {
       useThis: {
         tool: `Capacity failure as the ending condition of a total war. <em>The mechanism is that when armies can be re-equipped faster than they can be destroyed, victory comes to whichever coalition can still supply food, materials, manpower and consent when the other cannot, so the decisive events are a blockade, an ally leaving, an industrial power joining, and mutiny at home rather than a battle.</em>`,
         limit: `Capacity is not the whole story. The Allied offensives of late <span class="num">1918</span> were genuine military successes using new methods, so avoid writing that Germany simply collapsed on its own.`,
-        comparison: `Against <em>Topic 7.1</em>: three empires that could not carry the fiscal weight of an industrial army are three of the states that came apart under the weight of an industrial war. The Ottoman, Russian, Austro-Hungarian and German empires all ended in or immediately after this war, which is the single largest political consequence in the unit.`
+        comparison: `Against <em>Topic 7.1</em>: four empires ended in or just after this war, the Russian, German, Austro-Hungarian and Ottoman. Each of them had to carry an industrial war, and each failed in its own way; Topic 7.5 follows what came after.`
       },
       terms: [
         ['Brest-Litovsk', 'The March 1918 treaty ending Russia\'s war, which released German divisions west and set the clock for the spring offensives.'],
         ['Zimmermann telegram', 'The intercepted German proposal of an alliance with Mexico, which with submarine warfare brought the United States into the war in 1917.'],
         ['Spring Offensives', 'Germany\'s 1918 attempt to win in the west before American strength arrived, which advanced far and could not be sustained.'],
         ['Armistice', 'The ceasefire of 11 November 1918, not a surrender and not the peace, which was negotiated separately at Paris in 1919.'],
-        ['Stab-in-the-back myth', 'The false claim that an undefeated German army was betrayed at home, made possible because the armistice came before any invasion of Germany.']
       ]
     }
   ],
@@ -255,7 +254,7 @@ module.exports = {
       {
         category: 'Definition',
         title: 'Total war is a capacity, not a level of suffering',
-        body: `A war is total when the state mobilizes civilians, industry and government institutions for the effort, and treats the enemy's capacity to do the same as a target. Industrialization is the precondition: a factory system replaces losses faster than battle inflicts them, so beating an army no longer ends a war and the fighting continues until the capacity behind it fails. Test 1914 to 1918 against that and it fits on every count: conscription and women entering war industry, governments directing factories and railways, new ministries of munitions, food and information with rationing and censorship, and attacks on capacity itself through the British blockade, German unrestricted submarine warfare and the first bombing of cities. Civilians had suffered in every earlier war; what is new is that mobilizing them made them targets.`
+        body: `A war is total when the state mobilizes civilians, industry and government institutions for the effort, and treats the enemy's capacity to do the same as a target. Industrialization is the precondition: a factory system replaces losses faster than battle inflicts them, so beating an army no longer ends a war and the fighting continues until the capacity behind it fails. Test 1914 to 1918 against that and it fits on every count: conscription and women entering war industry, governments directing factories and railways, new ministries of munitions, food and information with rationing and censorship, and attacks on capacity itself through the British blockade, German unrestricted submarine warfare and bombing raids on cities. Civilians had suffered in every earlier war; what is new is that mobilizing them made them targets.`
       },
       {
         category: 'Mechanism',
@@ -275,7 +274,7 @@ module.exports = {
       {
         category: 'Consequence',
         title: 'A war that ends in collapse at home is a war whose ending can be denied',
-        body: `The Central Powers lost when their capacity failed: allies collapsing through autumn 1918, blockade-degraded food supply and civilian health, influenza spreading through exhausted populations, naval mutiny at Kiel and revolution in German cities, alongside genuine Allied military success using the new combined-arms methods. The armistice of 11 November 1918 was a ceasefire, not a surrender and not the peace, which was negotiated at Paris in 1919 while the blockade continued. Crucially, German armies still stood on foreign soil and no Allied army had entered Germany, which let the stab-in-the-back myth claim an undefeated army had been betrayed at home. Topic 7.6 is what that myth was used to build.`
+        body: `The Central Powers lost when their capacity failed: allies collapsing through autumn 1918, blockade-degraded food supply and civilian health, influenza spreading through exhausted populations, naval mutiny at Kiel and revolution in German cities, alongside genuine Allied military success using the new combined-arms methods. The armistice of 11 November 1918 was a ceasefire, not a surrender and not the peace, which was negotiated at Paris in 1919 while the blockade continued. German armies still stood on foreign soil when it was signed, a fact Topic 7.6 picks up.`
       }
     ]
   }
