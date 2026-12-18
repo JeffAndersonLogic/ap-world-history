@@ -123,11 +123,13 @@ function todaySteps(day) {
   if (day.jigsaw) {
     steps.push('<li><b>Read your half of the story.</b> Your teacher will tell you whether you are Partner A or Partner B.</li>');
     steps.push('<li><b>Teach your partner.</b> Trade your evidence so you both have all of it.</li>');
-    steps.push('<li><b>Read the last section and the source together.</b></li>');
+    steps.push('<li class="full-only"><b>With your class: read the last section and the source aloud.</b></li>');
+    steps.push('<li class="short-only"><b>With your class: read the source aloud.</b> Read the last section on your own if there is time.</li>');
   } else {
     steps.push('<li><b>Read the story.</b> As you read, write down one detail from each section that helps answer the question.</li>');
     steps.push(`<li><b>With a partner: ${esc(day.partner.title.toLowerCase())}.</b></li>`);
-    steps.push(`<li><b>With a partner: read the source.</b></li>`);
+    steps.push('<li class="full-only"><b>With a partner: read the source.</b></li>');
+    steps.push('<li class="short-only"><b>With your class: read the source aloud.</b></li>');
   }
   steps.push(`<li><b>On your own: ${day.response.kind === 'argument' ? 'write your argument' : 'write your response'}.</b> This is the one thing you turn in today.</li>`);
   steps.push('<li><b>Submit.</b> Copy your work from this page and paste it into the Canvas assignment.</li>');
@@ -159,7 +161,10 @@ ${p.rows.map((r) => `          <tr><th scope="row">${esc(r)}</th>${p.columns.map
       </table></div>`;
     if (p.after) body += `\n      <p class="full-only">${esc(p.after)}</p>`;
   }
-  if (p.steps) body = `      <ol class="sd-steps">\n${p.steps.map((s) => `        <li>${esc(s)}</li>`).join('\n')}\n      </ol>`;
+  // A step is a string, or { text, short } when the Wednesday version differs.
+  const step = (s) => (typeof s === 'string' ? esc(s)
+    : `<span class="full-only">${esc(s.text)}</span><span class="short-only">${esc(s.short)}</span>`);
+  if (p.steps) body = `      <ol class="sd-steps">\n${p.steps.map((s) => `        <li>${step(s)}</li>`).join('\n')}\n      </ol>`;
   if (p.shortNote) body += `\n      <p class="sd-short-note short-only">${esc(p.shortNote)}</p>`;
   return `  <section class="sd-box sd-partner" id="partner" aria-labelledby="partner-h">
     <p class="sd-kicker">With a partner</p>
@@ -183,7 +188,7 @@ ${src.text.map((t) => `      <p>${esc(t)}</p>`).join('\n')}
     <div class="sd-discuss">
       <p><b>Talk it through with your partner.</b></p>
       <ol>
-${src.partnerQuestions.map((q) => `        <li>${esc(q)}</li>`).join('\n')}
+${src.partnerQuestions.map((q, i) => `        <li${i === (src.shortQuestion || 0) ? '' : ' class="full-only"'}>${esc(q)}</li>`).join('\n')}
       </ol>
     </div>
   </section>`;
@@ -310,7 +315,7 @@ ${responseBlock(day)}
 
   <section class="sd-box sd-deeper" aria-labelledby="deeper-h">
     <h2 id="deeper-h">Go Deeper</h2>
-    <p>Each topic in today's story also has its own page in BeHistorical, with its own reading, sources, and practice.</p>
+    <p>Each topic in today's story also has a full lesson page in BeHistorical, and the eBook tells the same history region by region.</p>
     <ul>
 ${day.goDeeper.map((g) => `      <li><a href="${esc(g.href)}">${esc(g.text)}</a></li>`).join('\n')}
     </ul>
@@ -358,7 +363,7 @@ function renderTeacherDay(day) {
           <p><b>Reasoning process.</b> ${esc(t.reasoningProcess)}. <b>Suggested skill.</b> ${esc(t.suggestedSkill.code)} ${esc(t.suggestedSkill.name)}: ${esc(t.suggestedSkill.text)}</p>
         </div>`;
   }).join('\n');
-  const kcRows = kcs.map((kc) => `          <tr><td><b>${esc(kc.code)}</b><br>Topic ${esc(kc.topic)}</td><td>${esc(kc.text)}</td><td>${kc.taughtOn ? `<em>Taught on Day ${kc.taughtOn}</em>` : kc.sections.length ? kc.sections.map(esc).join('<br>') : '<em>Review: carried by the whole argument</em>'}</td></tr>`).join('\n');
+  const kcRows = kcs.map((kc) => `          <tr><td><b>${esc(kc.code)}</b><br>Topic ${esc(kc.topic)}</td><td>${esc(kc.text)}</td><td>${kc.taughtOn ? `<em>Taught on Day ${kc.taughtOn}</em>` : kc.sections.length ? kc.sections.map(esc).join('<br>') : '<em>Unit review only: not taught in this story</em>'}</td></tr>`).join('\n');
   const w = day.response.kind === 'argument' ? 'Step' : 'Part';
   const wedLine = `${partNames(wednesdayParts(day), day.response.kind)} only`;
   return `  <section class="tp-day" id="day-${day.number}">
@@ -498,7 +503,8 @@ const CRITERIA = {
   argument: [
     'The claim answers "to what extent" and says how much, and for whom.',
     'The evidence of change and the evidence of continuity are specific and accurate.',
-    'The reasoning explains why the evidence supports the claim.',
+    // Step 4, the reasoning, is not in the Wednesday version.
+    { text: 'The reasoning explains why the evidence supports the claim.', wednesdayDrops: true },
     'Complete sentences in your own words, written on your own.'
   ]
 };
@@ -512,21 +518,22 @@ function canvasBody(day, version) {
   const wed = wednesdayParts(day);
   const word = r.kind === 'argument' ? 'argument' : 'response';
   const pw = r.kind === 'argument' ? 'Step' : 'Part';
-  const link = (short) => `<a href="${esc(pageUrl(day, short))}">${esc(day.title)}</a>`;
+  const link = (short, label) => `<a href="${esc(pageUrl(day, short))}">${esc(label || 'today\'s story page')}</a>`;
+  const anyWednesday = meetings.some((m) => isWednesday(m.date));
 
   let partsHtml;
   if (version === 'wednesday') {
-    partsHtml = [para(`Short Wednesday version. Open the story page with this link: ${link(true)}. Answer <strong>${esc(partNames(wed, r.kind))}</strong> only.`), list(wed.map((p) => `<strong>${pw} ${esc(p.label)}${p.name ? `: ${esc(p.name)}` : ''}.</strong> ${esc(p.prompt)}`))].join('\n');
+    partsHtml = [para(`Short Wednesday version. Open ${link(true, 'the short version of the story page')} and answer <strong>${esc(partNames(wed, r.kind))}</strong> only.`), list(wed.map((p) => `<strong>${pw} ${esc(p.label)}${p.name ? `: ${esc(p.name)}` : ''}.</strong> ${esc(p.prompt)}`))].join('\n');
   } else {
     const lines = meetings.map((m) => {
       const short = isWednesday(m.date);
-      return `<strong>${esc(m.c.label)}, ${esc(longDate(m.date))}:</strong> ${short ? `short Wednesday block. Use ${link(true)} and answer ${esc(partNames(wed, r.kind))}.` : `use ${link(false)} and answer ${esc(partNames(all, r.kind))}.`}`;
+      return `<strong>${esc(m.c.label)}, ${esc(longDate(m.date))}:</strong> ${short ? `short Wednesday block. Open ${link(true, 'the short version of the story page')} and answer ${esc(partNames(wed, r.kind))}.` : `open ${link(false, 'the story page')} and answer ${esc(partNames(all, r.kind))}.`}`;
     });
-    partsHtml = [list(lines), list(all.map((p) => `<strong>${pw} ${esc(p.label)}${p.name ? `: ${esc(p.name)}` : ''}.</strong> ${esc(p.prompt)}${p.wednesday ? '' : ' <em>(Not on a short Wednesday.)</em>'}`))].join('\n');
+    partsHtml = [list(lines), list(all.map((p) => `<strong>${pw} ${esc(p.label)}${p.name ? `: ${esc(p.name)}` : ''}.</strong> ${esc(p.prompt)}${p.wednesday || !anyWednesday ? '' : ' <em>(Not on a short Wednesday.)</em>'}`))].join('\n');
   }
 
   const required = list([
-    version === 'wednesday' ? `Open today's story page: ${link(true)}.` : `Open today's story page with the link for your class day under ${r.kind === 'argument' ? 'Your Argument' : 'Your Response'}.`,
+    version === 'wednesday' ? `Open ${link(true, 'the short version of today\'s story page')}.` : `Open today's story page with the link for your class day under ${r.kind === 'argument' ? 'Your Argument' : 'Your Response'}.`,
     'Complete the warm-up, the reading, and the partner work in class. These are not turned in.',
     `Write your ${word} on the story page, on your own.`,
     `Press <strong>Copy my ${word} for Canvas</strong>, paste it into the Text Entry box below, check that every ${r.kind === 'argument' ? 'step' : 'part'} arrived, and submit.`
@@ -539,7 +546,7 @@ function canvasBody(day, version) {
     row('THE QUESTION', para(`<strong>${esc(day.question)}</strong>`, true)),
     row('REQUIRED WORK', [para('This is the one assignment you submit today.'), required].join('\n')),
     row(r.kind === 'argument' ? 'YOUR ARGUMENT' : 'YOUR RESPONSE', [r.prompt ? para(`<strong>${esc(r.prompt)}</strong>`) : '', partsHtml].filter(Boolean).join('\n')),
-    row('SUCCESS CRITERIA', list(CRITERIA[r.kind])),
+    row('SUCCESS CRITERIA', list(CRITERIA[r.kind].filter((c) => !(version === 'wednesday' && c.wednesdayDrops)).map((c) => (typeof c === 'string' ? c : c.text)))),
     '    </tbody>',
     '</table>'
   ].join('\n');

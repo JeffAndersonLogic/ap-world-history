@@ -35,6 +35,8 @@ body{background:var(--paper);color:var(--ink);font-family:var(--font-body);font-
 /* ── the Wednesday switch ───────────────────────────────────────────────── */
 .short-only{display:none}
 .is-short .short-only{display:block}
+.is-short li.short-only{display:list-item}
+.is-short span.short-only{display:inline}
 .is-short .full-only{display:none}
 
 /* ── focus and skip link (same rules as the deep readings) ──────────────── */

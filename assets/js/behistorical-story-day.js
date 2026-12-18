@@ -81,7 +81,7 @@
     var prompt = text(document, '.sd-prompt');
     var version = short ? 'Short Wednesday version' : 'Regular version';
     var parts = visibleParts().map(function (el) {
-      return { label: text(el, '.sd-part-label'), prompt: text(el, '.sd-part-prompt'), answer: el.querySelector('textarea').value.trim() };
+      return { code: el.getAttribute('data-part'), label: text(el, '.sd-part-label'), prompt: text(el, '.sd-part-prompt'), answer: el.querySelector('textarea').value.trim() };
     });
 
     var plain = [eyebrow, title, version, '', 'Question: ' + question];
@@ -105,8 +105,9 @@
       }).join('') +
       '</div>';
 
-    var blanks = parts.filter(function (p) { return !p.answer; }).map(function (p) { return p.label; });
-    return { plain: plain.join('\n'), html: html, blanks: blanks };
+    var blanks = parts.filter(function (p) { return !p.answer; }).map(function (p) { return p.code; });
+    var word = parts.length ? parts[0].label.split(' ')[0] : 'Part';
+    return { plain: plain.join('\n'), html: html, blanks: blanks, word: word };
   }
 
   function copySelected(html) {
@@ -146,8 +147,10 @@
   function done(doc) {
     if (doc.blanks.length) {
       var one = doc.blanks.length === 1;
-      var names = one ? doc.blanks[0] : doc.blanks.slice(0, -1).join(', ') + ' and ' + doc.blanks[doc.blanks.length - 1];
-      say('Copied, but ' + names + (one ? ' is' : ' are') + ' still blank. Finish ' + (one ? 'it' : 'them') + ' before you submit, then copy again.');
+      // "Part B is", "Steps 1 and 4 are", "Steps 1, 2, and 4 are"
+      var b = doc.blanks;
+      var list = one ? b[0] : b.length === 2 ? b[0] + ' and ' + b[1] : b.slice(0, -1).join(', ') + ', and ' + b[b.length - 1];
+      say('Copied, but ' + doc.word + (one ? ' ' : 's ') + list + (one ? ' is' : ' are') + ' still blank. Finish ' + (one ? 'it' : 'them') + ', then copy again.');
     } else {
       say('Copied. Paste it into the Canvas assignment and submit.');
     }
