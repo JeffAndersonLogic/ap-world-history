@@ -190,6 +190,33 @@ const DAYS = [
       ]
     },
 
+    // A short teacher talk after the launch and before the reading (Jeff,
+    // 2026-12-18), so students who struggle with the reading start with the
+    // map. It uses slides from the existing topic decks, by number and title;
+    // the test checks each title is in that deck's data. It frames the question
+    // and stops short of answering Part C or the continuity half of Part B: slide 18 of the 5.6 deck ("Same
+    // pattern, different results") is left out for that reason.
+    miniLecture: {
+      purpose: 'Give every student the big picture before reading: where factory production spread, how far the world\'s manufacturing moved, and why a few governments built industry themselves. Stop before explaining why Japan\'s industry lasted and Egypt\'s did not, which is Part C, and before saying how production in India and China continued, which is half of Part B.',
+      slides: [
+        {
+          topic: '5.4', slide: 8, title: 'Where the new methods went.', short: false,
+          say: 'Factory production began in Britain and then spread to the United States, Belgium, the German states, Russia, and Japan. Like Britain, the first places it reached needed coal or water power and money to invest, and most borrowed British machines and know-how.'
+        },
+        {
+          topic: '5.4', slide: 13, title: 'The world\'s shares moved.', short: true,
+          say: 'Around 1750, China made about one-third of the world\'s manufactured goods and India about one-quarter. By 1900, Europe and the United States made more than four-fifths. These are estimates, but the direction and the size of the change are clear. What happened to India\'s and China\'s own makers is for you to find in the reading.'
+        },
+        {
+          topic: '5.6', slide: 6, title: 'Most factories were private. A few states built their own.', short: true,
+          say: 'In Britain and the United States, private owners built the first factories. A small number of governments feared that a country without industry could be beaten in war or forced to sign treaties on another power\'s terms, so they planned, paid for, and protected industry themselves. Historians call this state-sponsored industrialization.',
+          ask: 'Why would a ruler build factories instead of waiting for merchants to do it?',
+          listenFor: 'A strong army, speed, and control: the factories serve the state\'s goals.'
+        }
+      ],
+      preview: 'Today\'s story follows four governments that tried to make their states stronger: Egypt, the Ottoman Empire, Qing China, and Japan. As you read, watch for the four questions on the partner chart for Egypt and Japan: why the government wanted industry, what it built, who paid and who did the work, and what happened in the end. For the Ottoman Empire and Qing China, watch for one reform and one example of resistance to reform.',
+    },
+
     // What the teacher models aloud before students write, on a parallel
     // question, so the model shows the move without answering the real prompt.
     modelIt: {
@@ -210,20 +237,22 @@ const DAYS = [
 
     plan: {
       regular: [
-        { minutes: 6, label: 'Warm-up', detail: 'Students list two causes of Britain\'s industrialization from Topic 5.3 and explain one. Take two answers aloud from volunteers; do not collect.' },
-        { minutes: 4, label: 'Launch the question', detail: 'Put the 1750 and 1900 manufacturing shares side by side and read the day\'s question aloud. Ask students to predict one reason a state might fail to industrialize.' },
-        { minutes: 24, label: 'Read the story', detail: 'Individual reading of all seven sections. Students write down one detail from each section that helps answer the question.' },
+        { minutes: 4, label: 'Warm-up', detail: 'Students list two causes of Britain\'s industrialization from Topic 5.3 and explain one. Take one or two answers aloud from volunteers; do not collect.' },
+        { minutes: 2, label: 'Launch the question', detail: 'Read the day\'s question aloud. Ask students to predict one reason a state might fail to industrialize.' },
+        { minutes: 10, label: 'Mini-lecture', detail: 'Set up the story before students read: the three slides and the preview in the Mini-lecture section above. Students listen and take notes; the lecture frames the question and does not answer Part C or the continuity half of Part B.' },
+        { minutes: 20, label: 'Read the story', detail: 'Individual reading of all seven sections. Students write down one detail from each section that helps answer the question.' },
         { minutes: 12, label: 'Partner: build the comparison', detail: 'Partners fill the four-row chart for Egypt and Japan, then place the Ottoman Empire and Qing China. Circulate and listen for the difference between why each state acted and why the results differed.' },
-        { minutes: 8, label: 'Partner: read the Charter Oath', detail: 'Partners read the source and answer its two discussion questions aloud to each other.' },
+        { minutes: 6, label: 'Partner: read the Charter Oath', detail: 'Partners read the source and answer its two discussion questions aloud to each other.' },
         { minutes: 6, label: 'Model the move', detail: 'Think aloud through the parallel question on Egypt: identify one way, then add one specific detail. Write the sample where students can see it.' },
         { minutes: 25, label: 'Write on your own', detail: 'Students answer Parts A, B, and C individually. No partner talk during this time.', protected: true },
         { minutes: 5, label: 'Submit', detail: 'Students copy their response from the page and paste it into the Canvas assignment, then check that all three parts arrived.' }
       ],
       wednesday: [
-        { minutes: 4, label: 'Warm-up', detail: 'Students list two causes of Britain\'s industrialization from Topic 5.3. Take one answer aloud.' },
-        { minutes: 2, label: 'Launch the question', detail: 'Show the 1750 and 1900 shares and read the question aloud.' },
-        { minutes: 20, label: 'Read the story', detail: 'Individual reading of all seven sections.' },
-        { minutes: 8, label: 'Partner: build the comparison', detail: 'Partners fill only the first and last rows of the chart (why the state acted, and what happened to its industry in the end).' },
+        { minutes: 3, label: 'Warm-up', detail: 'Students list two causes of Britain\'s industrialization from Topic 5.3. Take one answer aloud.' },
+        { minutes: 2, label: 'Launch the question', detail: 'Read the question aloud.' },
+        { minutes: 6, label: 'Mini-lecture', detail: 'The short version in the Mini-lecture section above: two slides, then the preview of what to watch for.' },
+        { minutes: 17, label: 'Read the story', detail: 'Individual reading of all seven sections.' },
+        { minutes: 6, label: 'Partner: build the comparison', detail: 'Partners fill only the first and last rows of the chart (why the state acted, and what happened to its industry in the end).' },
         { minutes: 6, label: 'Read the Charter Oath together', detail: 'Read the source aloud as a class and discuss its first question.' },
         { minutes: 4, label: 'Model the move', detail: 'Think aloud through the parallel question on Egypt.' },
         { minutes: 22, label: 'Write on your own', detail: 'Students answer Parts B and C only.', protected: true },

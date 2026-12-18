@@ -26,6 +26,8 @@
  *      no minute count anywhere a student reads.
  *   7. Every Go Deeper link lands on a file that exists, at an id that exists.
  *   8. Canvas names are ASCII, distinct, and match the student page and drafts.
+ *   9. A day with a mini-lecture names slides that are really in its topic
+ *      decks, and both of its plans give the mini-lecture time.
  *
  * Each check is a function that returns its problems, run once on the real
  * pilot and once on a damaged copy that it must catch (the negative controls).
@@ -221,6 +223,29 @@ function canvasProblems(days, drafts) {
   return out;
 }
 
+// ── 9. Mini-lecture ─────────────────────────────────────────────────────────
+
+// The deck's slides live in teacher/data/topic-N-N-teaching*.js; a slide's
+// title must appear there as written, so a renamed or removed slide fails.
+function miniLectureProblems(day) {
+  const m = day.miniLecture;
+  if (!m) return [];
+  const out = [];
+  for (const x of m.slides) {
+    const id = x.topic.replace('.', '-');
+    if (!fs.existsSync(path.join(ROOT, 'teacher', `present-topic-${id}.html`))) { out.push(`Day ${day.number}: there is no Topic ${x.topic} deck`); continue; }
+    const data = fs.readdirSync(path.join(ROOT, 'teacher', 'data')).filter((f) => f.startsWith(`topic-${id}-teaching`))
+      .map((f) => fs.readFileSync(path.join(ROOT, 'teacher', 'data', f), 'utf8')).join('\n');
+    const js = JSON.stringify(x.title).slice(1, -1);
+    if (!data.includes(x.title) && !data.includes(js) && !data.includes(x.title.replace(/'/g, "\\'"))) out.push(`Day ${day.number}: the Topic ${x.topic} deck has no slide titled "${x.title}"`);
+  }
+  if (!m.slides.some((x) => x.short)) out.push(`Day ${day.number}: the Wednesday mini-lecture has no slides`);
+  for (const which of ['regular', 'wednesday']) {
+    if (!day.plan[which].some((r) => r.label === 'Mini-lecture')) out.push(`Day ${day.number}: the ${which} plan has no Mini-lecture row`);
+  }
+  return out;
+}
+
 // ── run ──────────────────────────────────────────────────────────────────────
 
 function expectClean(label, problems) { check(label, problems.length === 0, problems.join('\n      ')); }
@@ -305,6 +330,15 @@ expectClean('Canvas names are ASCII, distinct, and in the drafts', canvasProblem
   expectCaught('a Canvas name with a non-ASCII dash is caught', canvasProblems(bad, drafts));
 }
 for (const day of DAYS) check(`Day ${day.number}: the student page names its Canvas assignment`, html[day.number].includes(`<b>${day.canvasName}</b>`));
+
+check('Day 1 has a mini-lecture', Boolean(DAYS[0].miniLecture));
+for (const day of DAYS) expectClean(`Day ${day.number}: every mini-lecture slide is in its deck, and both plans give it time`, miniLectureProblems(day));
+{
+  const bad = clone(DAYS[0]); bad.miniLecture.slides[0].title = 'A slide that is not in the deck.';
+  expectCaught('a mini-lecture slide missing from its deck is caught', miniLectureProblems(bad));
+  const bad2 = clone(DAYS[0]); bad2.plan.wednesday = bad2.plan.wednesday.filter((r) => r.label !== 'Mini-lecture');
+  expectCaught('a plan with no time for the mini-lecture is caught', miniLectureProblems(bad2));
+}
 
 console.log(`\n${'─'.repeat(60)}`);
 if (failed) {

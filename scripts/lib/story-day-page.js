@@ -120,6 +120,7 @@ const FONTS = '<link rel="preconnect" href="https://fonts.googleapis.com">\n<lin
 
 function todaySteps(day) {
   const steps = ['<li><b>Warm up.</b> Answer the Start Here question below.</li>'];
+  if (day.miniLecture) steps.push('<li><b>Listen and take notes.</b> Your teacher gives a short talk that sets up today\'s story.</li>');
   if (day.jigsaw) {
     steps.push('<li><b>Read your half of the story.</b> Your teacher will tell you whether you are Partner A or Partner B.</li>');
     steps.push('<li><b>Teach your partner.</b> Trade your evidence so you both have all of it.</li>');
@@ -351,6 +352,25 @@ ${body}
         </table></div>`;
 }
 
+// The deck a mini-lecture slide comes from, as the teacher page links it.
+function deckHref(topic) {
+  return `../teacher/present-topic-${topic.replace('.', '-')}.html`;
+}
+
+function miniLectureBlock(day) {
+  const m = day.miniLecture;
+  if (!m) return '';
+  const item = (x) => `      <li><b><a href="${esc(deckHref(x.topic))}">Topic ${esc(x.topic)} deck</a>, slide ${x.slide}: "${esc(x.title)}"</b>${x.short ? '' : ' <em>(Regular block only)</em>'}<br>${esc(x.say)}${x.ask ? `<br><b>Ask.</b> ${esc(x.ask)} <b>Listen for.</b> ${esc(x.listenFor)}` : ''}</li>`;
+  return `    <h3>Mini-lecture, before the reading</h3>
+    <p>${esc(m.purpose)}</p>
+    <ol>
+${m.slides.map(item).join('\n')}
+      <li><b>Preview what to watch for</b> (no slide; point to the partner chart on the student page).<br>${esc(m.preview)}</li>
+    </ol>
+
+`;
+}
+
 function renderTeacherDay(day) {
   const kcs = dayKeyConcepts(day);
   const meetings = ['green', 'silver'].map((k) => ({ c: lookupCohort(k), date: day.dates[k] }));
@@ -396,7 +416,7 @@ ${day.response.parts.map((p) => `      <li><b>${w} ${esc(p.label)}${p.name ? `: 
     </ul>
     <p>Wednesday version: ${esc(wedLine)}. What a successful response sounds like is in AndersonLogic-OS, <code>04_PRODUCTS/BeHistorical/Assessments/Story-Days-Pilot-Model-Responses.md</code>, kept out of this public site.</p>
 
-    <h3>Model the move (on a parallel question)</h3>
+${miniLectureBlock(day)}    <h3>Model the move (on a parallel question)</h3>
     <p><b>The move.</b> ${esc(day.modelIt.move)}</p>
     <p><b>Parallel question.</b> ${esc(day.modelIt.prompt)}</p>
     <p><b>Think-aloud sample.</b> ${esc(day.modelIt.sample)}</p>
