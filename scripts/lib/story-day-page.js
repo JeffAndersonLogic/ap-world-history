@@ -495,7 +495,7 @@ function list(items, ordered) {
 
 const CRITERIA = {
   saq: [
-    'Each part answers exactly what it asks: identify, describe, or explain.',
+    'Each part does exactly what its verb asks, such as describe or explain.',
     'Each part includes at least one specific historical detail, such as a person, place, law, event, or date.',
     'An "explain" answer shows how or why, not only what happened.',
     'Complete sentences in your own words, written without help.'
@@ -505,6 +505,7 @@ const CRITERIA = {
     'The evidence of change and the evidence of continuity are specific and accurate.',
     // Step 4, the reasoning, is not in the Wednesday version.
     { text: 'The reasoning explains why the evidence supports the claim.', wednesdayDrops: true },
+    { text: 'The reasoning names one response to industrialization from today\'s story and explains what caused it.', wednesdayDrops: true },
     'Complete sentences in your own words, written without help.'
   ]
 };
