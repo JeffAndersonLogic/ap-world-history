@@ -66,7 +66,7 @@ const DAYS = [
       ['monopoly', 'control of buying or selling by a single buyer or seller'],
       ['conscription', 'a law requiring men to serve in the army; also called a draft'],
       ['unequal treaty', 'a treaty forced on a weaker country that gives a stronger country rights it does not give in return'],
-      ['Meiji Restoration', 'the 1868 change of government that ended the shogun\'s rule, returned power, at least in name, to Japan\'s emperor, Meiji, and began a period of rapid reform']
+      ['Meiji Restoration', 'the 1868 change of government that ended the rule of the shogun (Japan\'s military ruler), gave power back to Emperor Meiji, at least in name, and began a period of rapid reform']
     ],
 
     story: [
@@ -84,7 +84,7 @@ const DAYS = [
         heading: 'How the Factory Spread',
         kcs: ['KC-5.1.I.D'],
         paragraphs: [
-          'Britain\'s leaders knew that the new machines were valuable. British law banned skilled machine workers from leaving the country and banned the export of textile machines. The knowledge escaped anyway, because people carried it in their heads. In 1789, Samuel Slater, who had learned the cotton trade in an English mill, sailed to the United States without telling anyone what he knew. In Pawtucket, Rhode Island, he built water-powered spinning machines from memory. In what is now Belgium, John Cockerill, the son of an English machine maker, built machine works and ironworks near Liège, a region rich in coal. Britain gave up the ban on skilled workers leaving in 1824 and the ban on exporting textile machines in 1843.',
+          'Britain\'s leaders knew that the new machines were valuable. British law banned skilled machine workers from leaving the country and banned the export of textile machines. The knowledge escaped anyway, because people carried it in their heads. In 1789, Samuel Slater, who had learned the cotton trade in an English mill, sailed to the United States without telling anyone what he knew. In Pawtucket, Rhode Island, he built water-powered spinning machines from memory. In what is now Belgium, John Cockerill, the son of an English machine maker, built factories that made machines, and ironworks, near Liège, in a region rich in coal. Britain gave up the ban on skilled workers leaving in 1824 and the ban on exporting textile machines in 1843.',
           'Factories spread first across northwestern Europe and then farther east, to places such as the Ruhr valley in the German states. In the United States, wealthy Boston merchants paid for large cotton mills at Lowell, Massachusetts, beginning in the 1820s. Russia and Japan industrialized later, mostly after 1870. In the early 1870s, a Welsh engineer named John Hughes built ironworks in the coal country of the southern Russian Empire. In Japan, the Osaka Spinning Company opened in 1883 with British spinning machines driven by steam. By 1900, industrial methods had spread from northwestern Europe to other parts of Europe, the United States, Russia, and Japan.'
         ]
       },
@@ -93,7 +93,7 @@ const DAYS = [
         heading: 'The Old Makers Kept Making',
         kcs: ['KC-5.1.II.B'],
         paragraphs: [
-          'A falling share did not mean that Asia and the Middle East stopped producing goods. Indian weavers kept working on handlooms, and many of them switched to cheaper machine-spun thread so that they could keep weaving. In 1908, about a million people in a single province of northern India still earned their living by weaving cloth on handlooms. India also built factories of its own: the first steam-powered cotton mill in Bombay (now Mumbai) began spinning in 1856. In China, farm families kept weaving cloth at home.',
+          'A falling share did not mean that Asia and the Middle East stopped producing goods. Indian weavers kept working on handlooms, and many of them switched to cheaper machine-spun thread so that they could keep weaving. In 1908, just after the period of this story, about a million people in a single province of northern India still earned their living by weaving cloth on handlooms. India also built factories of its own: the first steam-powered cotton mill in Bombay (now Mumbai) began spinning in 1856. In China, farm families kept weaving cloth at home.',
           'What changed was that these regions made a smaller part of a world total that was growing very quickly. Machine-made cloth from Lancashire, in northwest England, was cheaper than handwoven cloth, even in India itself. Political power mattered too. Much of India was ruled by the British East India Company, and British cotton cloth entered India at a tax of only 2½ percent, while Britain had earlier taxed Indian cloth heavily. From about 1830, India bought more cotton cloth than it sold, and it shipped raw cotton to British mills.'
         ]
       },
@@ -103,9 +103,9 @@ const DAYS = [
         kcs: ['KC-5.1.V.C'],
         paragraphs: [
           'In Britain and the United States, private owners and investors built the first factories. A small number of governments took a different path. They planned, paid for, and protected industry themselves. Historians call this state-sponsored industrialization. These governments wanted modern armies and the factories to supply them, because they could see that a state without industry could be defeated in war or forced to accept another power\'s terms.',
-          'Egypt under Muhammad Ali is one of the clearest examples. Muhammad Ali became the Ottoman governor of Egypt in 1805, and by 1811 he had defeated his rivals and ruled the province alone. He wanted an army strong enough to hold Egypt for himself and his family. His government took control of Egypt\'s farming. It bought crops from peasants at low prices and sold them abroad at higher prices, acting as a monopoly. From the 1820s, long-staple cotton, which makes strong and fine thread, became Egypt\'s most valuable export.',
-          'With that income, the government built cotton mills and weapons works, using machines and experts brought from Europe. By the early 1830s, about 30 cotton mills employed about 30,000 workers, many of them making cloth and uniforms for the army. Most of these workers were forced to work there rather than hired. For a time, the strategy worked: his new army was strong enough to fight the sultan himself. In 1831, although Egypt was still officially part of the Ottoman Empire, his forces invaded Syria and defeated the sultan\'s armies more than once.',
-          'The strategy did not last. In 1840, Britain, Austria, Russia, and Prussia sided with the sultan, and British warships and Ottoman troops forced the Egyptian army out of Syria. In the settlement of 1841, Egypt had to cut its army to 18,000 soldiers in peacetime and obey a trade treaty that the Ottoman government had signed with Britain in 1838, which ended Egypt\'s monopolies and opened it to cheap foreign goods. The factories also had problems of their own. Egypt had almost no coal, so many machines were turned by animals instead of steam engines; the drafted workers resisted; and the managers had little experience. By the mid-1840s, most of the factories had failed.'
+          'Egypt under Muhammad Ali is one of the clearest examples. Muhammad Ali became the Ottoman governor of Egypt in 1805, and by 1811 he had defeated his rivals and ruled the province alone. He wanted an army strong enough to hold Egypt for himself and his family. His government took control of Egypt\'s farming. Peasants had to sell their crops to the government, which paid low prices and sold the crops abroad for more. The government had become a monopoly, the only buyer. From the 1820s, long-staple cotton, which makes strong and fine thread, became Egypt\'s most valuable export.',
+          'With that income, the government built cotton mills and weapons works, using machines and experts brought from Europe. By the early 1830s, about 30 cotton mills employed about 30,000 workers, many of them making cloth and uniforms for the army. Most of these workers were forced to work there rather than hired. For a time, the strategy worked: Muhammad Ali\'s new army was strong enough to fight the sultan, the ruler of the Ottoman Empire. In 1831, although Egypt was still officially part of the Ottoman Empire, his forces invaded Syria and defeated the sultan\'s armies more than once.',
+          'The strategy did not last. In 1840, Britain, Austria, Russia, and Prussia sided with the sultan, and British warships and Ottoman troops forced the Egyptian army out of Syria. In the settlement of 1841, Egypt had to cut its army to 18,000 soldiers in peacetime. Egypt also had to obey a trade treaty that the Ottoman government had signed with Britain in 1838. That treaty ended Egypt\'s monopolies and opened Egypt to cheap foreign goods. The factories also had problems of their own. Egypt had almost no coal, so many machines were turned by animals instead of steam engines; the workers forced into the mills resisted; and the managers had little experience. By the mid-1840s, most of the factories had failed.'
         ]
       },
       {
@@ -114,8 +114,8 @@ const DAYS = [
         kcs: ['KC-5.1.V.B'],
         paragraphs: [
           'The Ottoman Empire and Qing China also tried to reform and modernize their economies and armies, and in both, some officials and powerful groups resisted the reforms.',
-          'Ottoman reform began before the industrial powers pressed on the empire. After losing a war to Russia, Sultan Selim III built a new army in the 1790s, trained and equipped in the European style. The Janissaries, the empire\'s old army corps, saw it as a threat, and a revolt overthrew Selim in 1807. Later, the armies, warships, and trade of the industrializing states pushed the empire to keep reforming. In 1839, a program of reforms called the Tanzimat, a Turkish word meaning "reorganization," promised all subjects safety for their lives and property, and in 1856 the government promised equal treatment to Christians and Jews as well as Muslims. The government also brought in factory machines from Europe and built telegraph lines. In 1876 the empire adopted a constitution and an elected parliament, but two years later Sultan Abdulhamid II shut the parliament down.',
-          'Qing China felt the same pressure after it lost wars to Britain and France. In China, officials such as Li Hongzhang led the Self-Strengthening Movement beginning in the 1860s. They built arsenals to make modern weapons and shipyards to build steamships, while keeping China\'s traditional system of government. Conservative officials objected to teaching Western subjects, arguing that a country\'s strength rested on moral values rather than on technical skill. In 1898, the young Guangxu Emperor ordered sweeping reforms, but after about one hundred days the Empress Dowager Cixi and officials who opposed the reforms stopped them and placed the emperor under guard.'
+          'Ottoman reform began before the industrial powers put pressure on the empire. After losing a war to Russia, Sultan Selim III built a new army in the 1790s, trained and equipped in the European style. The Janissaries, the empire\'s old army corps, saw it as a threat, and a revolt overthrew Selim in 1807. Later, the armies, warships, and trade of the industrializing states pushed the empire to keep reforming. In 1839, a program of reforms called the Tanzimat, a Turkish word meaning "reorganization," promised all subjects safety for their lives and property, and in 1856 the government promised equal treatment to Christians and Jews as well as Muslims. The government also brought in factory machines from Europe and built telegraph lines. In 1876 the empire adopted a constitution and an elected parliament, but two years later Sultan Abdulhamid II shut the parliament down.',
+          'Qing China felt the same pressure after it lost wars to Britain and France. In China, officials such as Li Hongzhang led the Self-Strengthening Movement beginning in the 1860s. They built arsenals (weapons factories) to make modern weapons and shipyards to build steamships, while keeping China\'s traditional system of government. Conservative officials objected to teaching Western subjects, arguing that a country\'s strength rested on moral values rather than on technical skill. In 1898, the young Guangxu Emperor ordered sweeping reforms, but after about one hundred days the Empress Dowager Cixi, the emperor\'s aunt, who held real power, and officials who opposed the reforms stopped them and placed the emperor under guard.'
         ]
       },
       {
@@ -124,8 +124,8 @@ const DAYS = [
         kcs: ['KC-5.2.II.A', 'KC-5.1.V.C'],
         paragraphs: [
           'In 1853, Commodore Matthew Perry of the United States Navy sailed warships into Edo Bay, near present-day Tokyo, and demanded that Japan open its ports to trade. Japan had no navy that could stop him. A treaty of 1854 opened two ports to American ships. Treaties of 1858 opened more ports to American and European merchants, allowed foreigners accused of crimes in Japan to be tried in their own countries\' courts, and took away Japan\'s control over its own tariffs (taxes on imported goods). Agreements like these are called unequal treaties. Many samurai, members of Japan\'s hereditary warrior class, blamed the shogun, the military ruler who governed Japan in the emperor\'s name.',
-          'Late in 1867, the last shogun handed his powers back to the emperor. In 1868, a group of young samurai took control of the government in the name of the fifteen-year-old Emperor Meiji. This change is called the Meiji Restoration. The new government\'s slogan was "Rich country, strong army." It set out to change Japanese society. In 1871 it took away the old lords\' right to rule their own territories and put all of Japan under a single central government. A national school system began in 1872, and a law of 1873 drafted men from every class into a national army. This kind of law is called conscription. A new land tax, which farmers paid in money instead of rice, gave the government money to spend. From 1871 to 1873, a group of Japanese leaders traveled through the United States and Europe, a journey called the Iwakura Mission, to study how those countries were governed and how their industries worked.',
-          'At the same time, the government built industry directly. In 1872 it opened Japan\'s first railway, between Tokyo and Yokohama, and the Tomioka Silk Mill, where a French engineer trained Japanese workers, most of them young women, to reel silk by machine. The government also built telegraph lines, shipyards, mines, and factories. Running so many businesses cost the government more than it could afford, so in 1880 it decided to sell many of its factories and mines to private investors, while keeping its weapons works. Business families such as Mitsui and Mitsubishi bought them and grew into large business groups called zaibatsu.',
+          'Late in 1867, the last shogun handed his powers back to the emperor. In 1868, a group of young samurai took control of the government in the name of the fifteen-year-old Emperor Meiji. This change is called the Meiji Restoration. The new government\'s slogan was "Rich country, strong army." It set out to change Japanese society. In 1871 it took away the great lords\' right to rule their own territories and put all of Japan under a single central government. A national school system began in 1872, and a law of 1873 drafted men from every class into a national army. This kind of law is called conscription. A new land tax, which farmers paid in money instead of rice, gave the government money to spend. From 1871 to 1873, on a journey called the Iwakura Mission, a group of Japanese leaders traveled through the United States and Europe to study how those countries were governed and how their industries worked.',
+          'At the same time, the government built industry directly. In 1872 it opened Japan\'s first railway, between Tokyo and Yokohama, and the Tomioka Silk Mill, where a French engineer trained Japanese workers, most of them young women, to reel silk, or unwind silk thread from cocoons, by machine. The government also built telegraph lines, shipyards, mines, and factories. Running so many businesses cost the government more than it could afford, so in 1880 it decided to sell many of its factories and mines to private investors, while keeping its weapons works. Business families such as Mitsui and Mitsubishi bought them and grew into large business groups called zaibatsu.',
           'The results showed in war. In 1894 and 1895, Japan fought China over control of Korea and won. China gave up its claim over Korea, gave the island of Taiwan to Japan, and paid Japan a large sum of silver. Japan, which had been forced to open its ports only forty years earlier, had become a regional power in East Asia.'
         ]
       },
@@ -134,7 +134,7 @@ const DAYS = [
         heading: 'Back to the Question',
         kcs: ['KC-5.1.V.C', 'KC-5.2.II.A'],
         paragraphs: [
-          'Egypt and Japan used state power to build industry for a similar reason: their rulers wanted armies strong enough to stand up to more powerful states. Both governments bought foreign machines, hired foreign experts, and relied on farmers to pay much of the cost, Egypt through its control of crops and Japan through its land tax. The difference lies in what happened next. Japan was never conquered or colonized. It reformed its whole society, it had coal of its own to run steam engines, and it handed its industries to private companies that kept them growing. Egypt was a province of the Ottoman Empire, European powers forced it to cut its army and open its markets, it had almost no coal, and its factories depended on drafted workers. Japan, too, had to accept unequal treaties that kept it from raising its tariffs, so outside pressure alone does not explain the difference. Historians still debate which cause mattered most.'
+          'Egypt and Japan used state power to build industry for a similar reason: their rulers wanted armies strong enough to stand up to more powerful states. Both governments bought foreign machines, hired foreign experts, and relied on farmers to pay much of the cost, Egypt through its control of crops and Japan through its land tax. The difference lies in what happened next. Japan was never conquered or colonized. It reformed its whole society, it had coal of its own to run steam engines, and it handed its industries to private companies that kept them growing. Egypt was different in four ways. It was a province of the Ottoman Empire. European powers forced it to cut its army and open its markets. It had almost no coal. And its factories depended on forced labor. Japan, too, had to accept unequal treaties that kept it from raising its tariffs, so outside pressure alone does not explain the difference. Historians still debate which cause mattered most.'
         ]
       }
     ],
@@ -179,14 +179,14 @@ const DAYS = [
     response: {
       kind: 'saq',
       heading: 'Your Response',
-      intro: 'Answer each part on your own, in complete sentences, using the source and the story. Each part needs one clear answer supported by a specific historical detail.',
+      intro: 'Answer each part on your own, in complete sentences, using the source and the story. Answer everything each part asks, and support each answer with a specific historical detail.',
       // Part B assesses Topic 5.4 and Parts A and C Topic 5.6. The Wednesday
       // version keeps B and C so a short day still assesses both topics.
       sourceId: 'charter-oath',
       parts: [
-        { label: 'A', prompt: 'Identify ONE way the Charter Oath shows how Japan\'s new leaders planned to change the country.', wednesday: false },
-        { label: 'B', prompt: 'Describe ONE change in where the world\'s manufactured goods were made between 1750 and 1900, and ONE way production in India or China continued.', wednesday: true },
-        { label: 'C', prompt: 'Explain ONE reason Japan\'s state-sponsored industrialization lasted, while most of Egypt\'s state factories had failed by the mid-1840s.', wednesday: true }
+        { label: 'A', topic: '5.6', prompt: 'Identify ONE way the Charter Oath shows how Japan\'s new leaders planned to change the country.', wednesday: false },
+        { label: 'B', topic: '5.4', prompt: 'Describe ONE change in where the world\'s manufactured goods were made between 1750 and 1900, and ONE way production in India or China continued.', wednesday: true },
+        { label: 'C', topic: '5.6', prompt: 'Explain ONE reason Japan\'s state-sponsored industrialization lasted, while most of Egypt\'s state factories had failed by the mid-1840s.', wednesday: true }
       ]
     },
 
@@ -202,7 +202,7 @@ const DAYS = [
       'Bairoch\'s estimates of the world\'s manufacturing shares in 1750 and 1900 (KC-5.1.II.B)',
       'India\'s handloom weavers and Bombay\'s first steam-powered mill: production continued while the share fell (KC-5.1.II.B)',
       'Slater, Cockerill, Lowell, Hughes, and the Osaka Spinning Company: the spread to other parts of Europe, the United States, Russia, and Japan (KC-5.1.I.D)',
-      'Muhammad Ali\'s cotton monopoly, state mills, drafted workers, the 1840 to 1841 settlement, and the 1838 trade treaty (KC-5.1.V.C)',
+      'Muhammad Ali\'s cotton monopoly, state mills, forced labor, the 1840 to 1841 settlement, and the 1838 trade treaty (KC-5.1.V.C)',
       'Selim III and the Janissaries, the Tanzimat, Self-Strengthening, and the end of the 1898 reforms (KC-5.1.V.B)',
       'Perry, the unequal treaties, the Meiji reforms and land tax, the state railway and Tomioka mill, the 1880 decision to sell, and victory over China in 1895 (KC-5.2.II.A, KC-5.1.V.C)',
       'The Charter Oath, 1868, Article 5 above all (KC-5.2.II.A)'
@@ -223,7 +223,7 @@ const DAYS = [
         { minutes: 4, label: 'Warm-up', detail: 'Students list two causes of Britain\'s industrialization from Topic 5.3. Take one answer aloud.' },
         { minutes: 2, label: 'Launch the question', detail: 'Show the 1750 and 1900 shares and read the question aloud.' },
         { minutes: 20, label: 'Read the story', detail: 'Individual reading of all seven sections.' },
-        { minutes: 8, label: 'Partner: build the comparison', detail: 'Partners fill only the first and last rows of the chart (why the state acted, and what happened by 1900).' },
+        { minutes: 8, label: 'Partner: build the comparison', detail: 'Partners fill only the first and last rows of the chart (why the state acted, and what happened to its industry in the end).' },
         { minutes: 6, label: 'Read the Charter Oath together', detail: 'Read the source aloud as a class and discuss its first question.' },
         { minutes: 4, label: 'Model the move', detail: 'Think aloud through the parallel question on Egypt.' },
         { minutes: 22, label: 'Write on your own', detail: 'Students answer Parts B and C only.', protected: true },
@@ -258,13 +258,13 @@ const DAYS = [
 
     terms: [
       ['fossil fuel', 'a fuel, such as coal or oil, formed from the remains of plants and animals buried for millions of years'],
-      ['internal combustion engine', 'an engine that burns its fuel inside the engine itself'],
+      ['internal combustion engine', 'an engine that burns its fuel inside its cylinders, instead of in a separate boiler as a steam engine does'],
       ['second industrial revolution', 'the new methods for making steel, chemicals, electricity, and precision machinery after about 1850'],
       ['mercantilism', 'the belief that a country grows strong by selling more to other countries than it buys from them, and that governments should use tariffs, bans, and monopolies to make that happen'],
       ['tariff', 'a tax on goods brought in from another country'],
       ['free trade', 'a policy that lets goods cross borders without heavy tariffs'],
       ['limited liability', 'a rule that limits what an investor can lose to the money the investor put into a company'],
-      ['share', 'a small piece of ownership in a company; its owner gets part of the profits'],
+      ['share', 'here, a small piece of ownership in a company; its owner gets part of the profits'],
       ['stock market', 'a place where people buy and sell shares in companies'],
       ['transnational business', 'a company that operates in more than one country']
     ],
@@ -275,7 +275,7 @@ const DAYS = [
         heading: 'Energy From Underground',
         kcs: ['KC-5.1.I.B'],
         paragraphs: [
-          'In 1750, almost all the energy used in the world came from muscles, wood, wind, and flowing water. Food powered the muscles of people and animals, wood provided heat, and wind and flowing water turned mills. Britain was the main exception: it already burned coal for about half of its energy, mostly for heat. Each of these older sources had limits. A water wheel works only beside a strong stream, a forest takes decades to grow back, and a horse gets tired.',
+          'In 1750, almost all the energy used in the world came from muscles, wood, wind, and flowing water. Food powered the muscles of people and animals, wood provided heat, and wind and flowing water turned mills. Britain was the main exception: by 1700, England already burned coal for about half of its energy, mostly for heat. Each of these older sources had limits. A water wheel works only beside a strong stream, a forest takes decades to grow back, and a horse gets tired.',
           'Coal and oil are fossil fuels: the remains of plants and tiny sea creatures, buried for millions of years, with energy stored inside them. Machines made it possible to use that energy. In 1765, James Watt found a way to make the steam engine use far less coal, and in the 1780s he and his partner, Matthew Boulton, built engines that could turn wheels and drive factory machines. A mill no longer had to sit beside a river. Steam engines needed coal, and coal mines needed steam engines to pump out water, so each helped the other grow. By 1900, coal supplied about half of all the energy used in the world.',
           'Oil came next. In 1859, Edwin Drake drilled a well in Pennsylvania and struck oil, which was used at first mainly to make kerosene for lamps. In 1886, Carl Benz in Germany patented a car powered by an internal combustion engine that burned a fuel made from oil. Most of the changes that engine brought, such as trucks, tractors, and airplanes, came after 1900. Historians call this whole shift the fossil fuels revolution: machines let people use energy that had been stored for millions of years, far more than muscles, wood, wind, and water could provide.'
         ]
@@ -286,7 +286,7 @@ const DAYS = [
         kcs: ['KC-5.1.I.E'],
         paragraphs: [
           'After about 1850, new methods of production created what historians call the second industrial revolution. Steel, which is stronger and tougher than ordinary iron, had been slow and costly to make. In 1856, Henry Bessemer showed that blowing air through melted iron could turn it into steel quickly. The United States made about 69,000 tons of steel in 1870 and about 10 million tons in 1900. Steel became rails, bridges, ships, and machines.',
-          'Chemistry became an industry as well. In 1856, a young London chemistry student named William Perkin made a purple dye from chemicals found in coal tar, and German companies such as BASF built laboratories to invent new dyes. Electricity began to reach cities: in 1882, Thomas Edison\'s Pearl Street Station in New York began selling electric power for lighting. Precision machinery, meanwhile, could cut metal parts so exactly that one part fit any copy of the same machine. These interchangeable parts made it easier to build and repair machines from typewriters to locomotives.'
+          'Chemistry became an industry as well. In 1856, a young London chemistry student named William Perkin made a purple dye from chemicals found in coal tar, and German companies such as BASF built laboratories to invent new dyes. Electricity began to reach cities: in 1882, Thomas Edison\'s Pearl Street Station in New York began selling electric power for lighting. Precision machinery, meanwhile, could cut metal parts so exactly that one part fit any copy of the same machine. Parts made this way are called interchangeable parts, and they made it easier to build and repair machines from typewriters to locomotives.'
         ]
       },
       {
@@ -295,8 +295,8 @@ const DAYS = [
         kcs: ['KC-5.1.IV'],
         paragraphs: [
           'Coal and steel built the machines that moved goods, people, and news. Before railroads, heavy goods could be moved cheaply only by water, so the interiors of continents were hard to reach. The Liverpool and Manchester Railway, opened in England in 1830, was the first railway to link two cities with trains pulled by steam locomotives. Railways then spread quickly. Russia had 27 kilometers of railway in 1840 and more than 53,000 kilometers in 1900. India\'s first passenger train ran in 1853, and in 1869 the first railroad across the United States was completed.',
-          'Under sail, emigrants from Norway took about 53 days on average for the whole trip to America. By steamship, the Atlantic crossing from England took about two weeks in the 1860s, and the fastest ships of the 1870s crossed in about a week. The telegraph sent messages as pulses of electricity along a wire. From 1866, a cable under the Atlantic Ocean carried messages between Europe and North America in minutes rather than weeks.',
-          'Together, these technologies opened the interiors of continents to trade and settlement. In 1870, wheat cost 57.6 percent more in Liverpool, England, than in Chicago; by 1913, the gap was only 15.6 percent, because wheat grown in the middle of North America could now be carried cheaply to British markets. People moved too. About 55 million Europeans moved to the Americas and Australia between 1850 and 1914, and millions of Indians and Chinese moved to Southeast Asia and the lands around the Indian Ocean.'
+          'Steamships made ocean travel much faster. Under sail, emigrants from Norway took about 53 days on average for the whole trip to America. By steamship in the 1860s, the Atlantic crossing from England took about two weeks, and the fastest ships of the 1870s crossed in about a week. The telegraph sent messages as pulses of electricity along a wire. From 1866, a cable under the Atlantic Ocean carried messages between Europe and North America in minutes rather than weeks.',
+          'Together, these technologies opened the interiors of continents to trade and settlement. In 1870, wheat cost 57.6 percent more in Liverpool, England, than in Chicago; by 1913, just after the period of this story, the gap was only 15.6 percent, because wheat grown in the middle of North America could now be carried cheaply to British markets. People moved too. About 55 million Europeans moved to the Americas and Australia between 1850 and the start of World War I in 1914, and millions of Indians and Chinese moved to Southeast Asia and the lands around the Indian Ocean.'
         ]
       },
       {
@@ -308,7 +308,7 @@ const DAYS = [
           'The first practice was selling shares, small pieces of ownership in a company, to many investors at once. Each British railway company needed its own act of Parliament, which allowed it to raise money from many shareholders and to buy the land for its line. That is how the railways of the 1830s and 1840s were paid for. During a railway boom in the 1840s, crowds of British investors rushed to buy railway shares. Investors could also sell their shares to someone else on the stock market, so their money was not locked up for good.',
           'The second practice was limited liability. Laws passed in 1855 and 1856 let almost any group of investors form a company in which they could lose only the money they had put in, not everything they owned. With less to lose, many more people with modest savings were willing to invest.',
           'The third practice was banking that crossed borders. Banks lent money to companies, exchanged one country\'s money for another\'s, and paid bills between ports thousands of miles apart.',
-          'As trade and production stretched around the world, some businesses grew to match. The Hongkong and Shanghai Banking Corporation, known today as HSBC, opened in Hong Kong in 1865 to finance trade along the China coast, and by 1900 it worked in 16 countries and territories. In England, William Lever built a soap company with oils from tropical plants and in 1890 turned it into a limited company that later sold shares to the public. In the late 1890s, his company, Lever Brothers, opened soap works in Australia and the United States. Companies like these, which operate in more than one country, are called transnational businesses.'
+          'As trade and production stretched around the world, some businesses grew to match. The Hongkong and Shanghai Banking Corporation, known today as HSBC, opened in Hong Kong in 1865 to finance trade along the China coast, and by 1900 it worked in 16 countries and territories. In England, William Lever built a soap company with oils from tropical plants and in 1890 turned it into a limited company, a company with limited liability, that later sold shares to the public. In the late 1890s, his company, Lever Brothers, opened soap works in Australia and the United States. Companies like these, which operate in more than one country, are called transnational businesses.'
         ]
       },
       {
@@ -317,7 +317,7 @@ const DAYS = [
         kcs: ['KC-5.1.III.A'],
         paragraphs: [
           'Under mercantilism, European governments had tried to grow strong by selling more than they bought. They taxed imports, banned some foreign goods, and gave a few companies the sole right to trade in a region. In 1776, the Scottish thinker Adam Smith attacked these rules in The Wealth of Nations. Smith argued that if another country could make a good more cheaply, a nation should buy it and put its own workers to making what they made best. Later writers called this approach laissez-faire, a French phrase meaning roughly "let them do it."',
-          'Smith\'s ideas spread slowly, and other pressures mattered as much as his arguments. Britain\'s Corn Laws (in Britain, "corn" meant grain such as wheat) kept out cheap foreign grain to protect landowners, who sat in Parliament. A law of 1815 banned foreign wheat until British prices rose very high. In 1838, factory owners and merchants in Manchester began a campaign against the Corn Laws, arguing that cheap bread would help workers and that countries that sold grain to Britain could afford to buy British cloth. When a disease destroyed much of Ireland\'s potato crop in 1845 and famine began, Prime Minister Robert Peel decided the Corn Laws had to go. Parliament repealed (canceled) them in 1846. A policy of trading without heavy tariffs is called free trade. By 1860, Britain had ended its tariffs on imported factory goods, and that year Britain and France agreed to cut tariffs on each other\'s goods, and similar treaties followed across Western Europe. Not every country followed: from 1879, Germany placed tariffs on imported grain and iron again, and the United States kept its tariffs high.'
+          'Smith\'s ideas spread slowly, and other pressures mattered as much as his arguments. Britain\'s Corn Laws (in Britain, "corn" meant grain such as wheat) kept out cheap foreign grain to protect landowners, who sat in Parliament. A law of 1815 banned foreign wheat until British prices rose very high. In 1838, factory owners and merchants in Manchester began a campaign against the Corn Laws, arguing that cheap bread would help workers and that countries that sold grain to Britain could afford to buy British cloth. When a disease destroyed much of Ireland\'s potato crop in 1845 and famine began, Prime Minister Robert Peel decided the Corn Laws had to go. The campaigners used Smith\'s arguments, and his ideas helped persuade Parliament, along with the famine and the pressure of manufacturers. Parliament repealed (canceled) them in 1846. A policy of trading without heavy tariffs is called free trade. By 1860, Britain had ended its tariffs on imported factory goods. That same year, Britain and France agreed to cut tariffs on each other\'s goods, and similar treaties soon followed across Western Europe. Not every country followed: from 1879, Germany placed tariffs on imported grain and iron again, and the United States kept its tariffs high.'
         ]
       },
       {
@@ -325,7 +325,7 @@ const DAYS = [
         heading: 'Who Gained?',
         kcs: ['KC-5.1'],
         paragraphs: [
-          'Factories kept improving the ways they made goods, so goods became more available, more affordable, and more varied. By 1815, even the coarsest cotton yarn cost about a third of what it had in the early 1780s, after accounting for rising prices. Soap that grocers had once cut from long bars now came in wrapped bars with brand names, and ships and railways brought tea, fruit, and wheat from distant places to city markets.',
+          'Factories kept improving the ways they made goods, so goods became more available, more affordable, and more varied. By 1815, even the coarsest cotton yarn cost about a third of what it had cost in the early 1780s, even after the general rise in prices is taken into account. Soap that grocers had once cut from long bars now came in wrapped bars with brand names, and ships and railways brought tea, fruit, and wheat from distant places to city markets.',
           'Not everyone gained equally. In Britain, one careful estimate finds that working families\' standard of living, meaning how well they could afford to eat, dress, and live, rose by less than 15 percent from the 1780s to the 1850s, although most historians agree it rose much faster from about 1860 to 1900. Many city workers remained poor, and many of the people who grew the cotton, palm oil, and tea that industry used did not share in the gains. In short, industrial capitalism, an economy in which private owners run businesses for profit, raised standards of living, but only for some people.'
         ]
       }
@@ -335,12 +335,12 @@ const DAYS = [
       title: 'Rank the Technologies',
       intro: 'With a partner, rank these five technologies from most to least important in changing the world between 1750 and 1900: the steam engine, the railroad, the steamship, the telegraph, and the internal combustion engine.',
       steps: [
-        'Agree on a ranking and write it down.',
+        { text: 'Agree on a ranking and write it down.', short: 'Agree on your first and last choices and write them down.' },
         'For your first choice, write one sentence that explains its effect, using a specific detail from the story.',
         'For your last choice, write one sentence that explains why you ranked it last. (Hint: check when its biggest effects arrived.)',
         'Then answer together: which of the three practices in "Paying for It" do you think mattered most for building railroads, and why?'
       ],
-      shortNote: 'Short Wednesday: agree on only your first and last choices, with one reason for each. Skip step 4.'
+      shortNote: 'Short Wednesday: do steps 1 to 3 for your first and last choices only, and skip step 4.'
     },
 
     sources: [
@@ -372,9 +372,9 @@ const DAYS = [
       // version keeps B and C so a short day still assesses both topics.
       sourceId: 'smith',
       parts: [
-        { label: 'A', prompt: 'Describe Adam Smith\'s argument about trade in these passages.', wednesday: false },
-        { label: 'B', prompt: 'Explain ONE way railroads, steamships, or the telegraph changed trade or migration in the 1800s.', wednesday: true },
-        { label: 'C', prompt: 'Explain ONE way new practices in business and finance made it possible to build large and costly projects such as railroads.', wednesday: true }
+        { label: 'A', topic: '5.7', prompt: 'Describe Adam Smith\'s argument about trade in the passages from The Wealth of Nations.', wednesday: false },
+        { label: 'B', topic: '5.5', prompt: 'Explain ONE way railroads, steamships, or the telegraph changed trade or migration in the 1800s.', wednesday: true },
+        { label: 'C', topic: '5.7', prompt: 'Explain ONE way new practices in banking and finance made it possible to build large and costly projects such as railroads.', wednesday: true }
       ]
     },
 
@@ -482,7 +482,7 @@ const DAYS = [
         kcs: ['KC-5.1.VI.C'],
         paragraphs: [
           'The fastest change of all was where people lived. The growth of cities is called urbanization. Manchester, England\'s great cotton town, had about 23,000 people in 1773, about 70,000 in 1801, and more than 300,000 by 1851, counting the larger area the city then covered. The 1851 census found, for the first time, that more than half the people of England and Wales lived in towns.',
-          'No city was prepared for growth that fast. Coal smoke hung over the new industrial towns, and waste ran into the rivers. Many wages barely paid the rent, and whole families lived in a single room or a damp cellar. The new streets often had no sewers, no clean water, and no garbage collection, so diseases spread through dirty water and crowded rooms. Cholera killed about 53,000 people in England and Wales in 1848 and 1849. In the 1840s, a baby born in Manchester could expect to live only about 25 to 28 years on average, because so many babies and young children died, compared with about 40 to 42 years for England and Wales as a whole. Arrests for crime also rose, although historians note that part of the rise came from new police forces catching more offenders. The same problems appeared wherever industry drew people in. In New York in 1890, the reporter Jacob Riis wrote that three-fourths of the city\'s people lived in tenements, crowded apartment buildings for poor renters.'
+          'No city was prepared for growth that fast. Coal smoke hung over the new industrial towns, and waste ran into the rivers. Many wages barely paid the rent, and whole families lived in a single room or a damp cellar. The new streets often had no sewers, no clean water, and no garbage collection, so diseases spread through dirty water and crowded rooms. Cholera killed about 53,000 people in England and Wales in 1848 and 1849. In the 1840s, a baby born in Manchester could expect to live only about 25 to 28 years on average, compared with about 40 to 42 years for England and Wales as a whole. The average was low because so many babies and young children died. Arrests for crime also rose, although historians note that part of the rise came from new police forces catching more offenders. The same problems appeared wherever industry drew people in. In New York in 1890, the reporter Jacob Riis wrote that three-fourths of the city\'s people lived in tenements, crowded apartment buildings for poor renters.'
         ]
       },
       {
@@ -491,7 +491,7 @@ const DAYS = [
         kcs: ['KC-5.1.V.A'],
         paragraphs: [
           'A single worker who asked for more pay could simply be fired, so workers looked for strength in numbers by forming labor unions. At first, in Britain, joining together to demand higher wages was a crime under the Combination Acts of 1799 and 1800. Parliament repealed (canceled) those laws in 1824, but the risks remained. In 1834, six farm laborers from the village of Tolpuddle were sentenced to seven years in a prison colony in Australia for swearing a secret oath when they formed a union. Huge protests followed, and the six men were pardoned in 1836. Workers and their allies also pressed Parliament for laws to protect them. In 1847, after years of campaigning, Parliament limited women and young people in textile mills to ten hours of work a day.',
-          'Unions grew stronger. In 1868 British unions formed a national body, the Trades Union Congress, and a law of 1871 gave unions legal standing. Unions fought for better working conditions, shorter hours, and higher wages. Workers also built political movements and parties. The Chartists of the 1830s and 1840s demanded the vote for every man over 21. In Germany, two workers\' parties united in 1875, and in 1890 the party took the name Social Democratic Party. In Britain, the Labour Party took its name in 1906. Many of these parties wanted more than better pay. They wanted a different kind of society altogether.'
+          'Unions grew stronger. In 1868 British unions formed a national body, the Trades Union Congress, and a law of 1871 made unions legal and protected their funds. Unions fought for better working conditions, shorter hours, and higher wages. Workers also built political movements and parties. The Chartists, a British movement of the 1830s and 1840s, demanded the vote for every man over 21. In Germany, two workers\' parties united in 1875, and in 1890 the party took the name Social Democratic Party. In Britain, the Labour Party took its name in 1906. Many of these parties wanted more than better pay. They wanted a different kind of society altogether.'
         ]
       },
       {
@@ -517,7 +517,7 @@ const DAYS = [
         heading: 'Weighing the Change',
         kcs: ['KC-5.1', 'KC-5.1.IV'],
         paragraphs: [
-          'Between 1750 and 1900, industrialization changed how goods were made, how far they traveled, where people lived, and how society was ranked. Railroads, steamships, and the telegraph carried goods and people farther than ever before, and goods became cheaper and more varied. New classes formed, and workers, reformers, and governments changed laws that had stood for generations.',
+          'Between 1750 and 1900, industrialization changed how goods were made, how far they traveled, where people lived, and how society was ranked. Railroads and steamships carried goods and people farther than ever before, the telegraph carried news faster than ever before, and goods became cheaper and more varied. New classes formed, and workers, reformers, and governments changed laws that had stood for generations.',
           'Some things continued. Landed families kept much of their wealth and power. Women of every class had fewer rights than men, and women who earned wages were usually paid less. Most of the world\'s people still lived in the countryside, and many city workers remained poor in 1900. Standards of living rose, but only for some. To decide how much industrialization changed people\'s lives, you must weigh the evidence of change against the evidence of continuity, and decide which mattered more for the people you are writing about.'
         ]
       }
@@ -530,7 +530,7 @@ const DAYS = [
         'While you read, write down two pieces of evidence of change and one piece of evidence of continuity from your sections.',
         'Teach your partner your three pieces of evidence. Your partner writes them down.',
         { text: 'Read "Weighing the Change" and the Wallace source aloud with your class.', short: 'Read the Wallace source aloud with your class. Read "Weighing the Change" on your own if there is time.' },
-        'Before you write on your own, tell your partner your claim in one sentence. Your partner asks you one question about it.'
+        'Before you write on your own, tell your partner your claim in one or two sentences. Your partner asks you one question about it.'
       ]
     },
 
@@ -538,13 +538,14 @@ const DAYS = [
       {
         id: 'wallace',
         title: 'Alfred Russel Wallace, The Wonderful Century, 1898',
-        intro: 'Alfred Russel Wallace was a British naturalist who worked out the theory of evolution by natural selection on his own, separately from Charles Darwin. In 1898, near the end of the century, he wrote a book weighing the century\'s "Successes" and its "Failures." Wallace also held views that most scientists rejected: for example, he counted vaccination among the century\'s failures. He also believed that land should not be privately owned. Read him as a strong critic of his own time, not a neutral judge. The first passage is from his preface; the second opens a chapter he called "The Demon of Greed."',
+        intro: 'Alfred Russel Wallace was a British naturalist who worked out the theory of evolution by natural selection on his own, separately from Charles Darwin. In 1898, near the end of the century, he wrote a book weighing the century\'s "Successes" and its "Failures." Some of his views were unusual. He counted vaccination among the century\'s failures, which most scientists rejected, and he believed that land should not be privately owned. Read him as a strong critic of his own time, not a neutral judge. The first passage is from his preface; the second opens a chapter he called "The Demon of Greed."',
         text: [
           'A comparative estimate of the number and importance of these achievements leads to the conclusion that not only is our century superior to any that have gone before it, but that it may be best compared with the whole preceding historical period. ... But this is only one side of the shield. Along with these marvellous Successes — perhaps in consequence of them — there have been equally striking Failures, some intellectual, but for the most part moral and social.',
           'One of the most prominent features of our century has been the enormous and continuous growth of wealth, without any corresponding increase in the well-being of the whole people ...'
         ],
         words: 'comparative estimate: a comparison; superior to: better than; the whole preceding historical period: all of history before it; one side of the shield: one side of the story; in consequence of: as a result of; prominent features: important characteristics; corresponding increase: a matching rise; well-being: health and comfort; intellectual: about ideas; moral: about right and wrong.',
-        shortNote: 'Short Wednesday: your class reads this source aloud together and talks through the second question.',
+        shortNote: 'Short Wednesday: your class reads this source aloud together and talks through the question below.',
+        classRead: true,
         shortQuestion: 1,
         attribution: 'Alfred Russel Wallace, The Wonderful Century: Its Successes and Its Failures (New York: Dodd, Mead and Company, 1898), Preface and chapter XX, p. 343, from the Cornell University Library copy at the Internet Archive.',
         from: 'Topic 5.10, Primary Source',
@@ -562,16 +563,16 @@ const DAYS = [
       prompt: 'Evaluate the extent to which industrialization changed people\'s lives between 1750 and 1900.',
       parts: [
         { label: '1', name: 'Your claim', prompt: 'Answer the question with a claim that says how much industrialization changed people\'s lives, and for whom. Avoid "it changed a lot" without saying how or for whom.', wednesday: true },
-        { label: '2', name: 'Evidence of change', prompt: 'Give one specific piece of evidence that shows a change, and explain what it shows.', wednesday: true },
+        { label: '2', name: 'Evidence of change', prompt: 'Give one specific piece of evidence from today\'s story that shows a change, and explain what it shows.', wednesday: true },
         { label: '3', name: 'Evidence of continuity', prompt: 'Give one specific piece of evidence that shows something stayed the same, and explain what it shows.', wednesday: true },
-        { label: '4', name: 'Your reasoning', prompt: 'Explain why your evidence supports your claim. Which mattered more for the people you wrote about, the change or the continuity, and why?', wednesday: false }
+        { label: '4', name: 'Your reasoning', prompt: 'Explain why your evidence supports your claim. Which mattered more for the people you wrote about, the change or the continuity, and why? Include one response to industrialization from today\'s story, such as a union, socialism, or a reform, and explain what caused it.', wednesday: false }
       ]
     },
 
     modelIt: {
       move: 'A claim that answers "to what extent": say how much, for whom, and what stayed the same.',
       prompt: 'To what extent did railroads change trade between 1830 and 1900?',
-      sample: 'Railroads greatly changed how far and how cheaply goods could travel over land, because they reached the interiors of continents where no river or canal went, but they did not replace ships, since heavy goods crossing oceans still moved most cheaply by water.'
+      sample: 'Railroads greatly changed trade for farmers and merchants far from rivers, because they could now send heavy goods cheaply from the interiors of continents to distant markets, but goods crossing oceans still moved by ship.'
     },
 
     evidence: [

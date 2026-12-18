@@ -186,7 +186,7 @@ ${src.text.map((t) => `      <p>${esc(t)}</p>`).join('\n')}
     <p class="sd-words"><b>Words to know.</b> ${esc(src.words)}</p>
     <p class="sd-cite">${esc(src.attribution)}</p>
     <div class="sd-discuss">
-      <p><b>Talk it through with your partner.</b></p>
+      ${src.classRead ? '<p><b>Talk it through with your class.</b></p>' : '<p class="full-only"><b>Talk it through with your partner.</b></p>\n      <p class="short-only"><b>Talk it through with your class.</b></p>'}
       <ol>
 ${src.partnerQuestions.map((q, i) => `        <li${i === (src.shortQuestion || 0) ? '' : ' class="full-only"'}>${esc(q)}</li>`).join('\n')}
       </ol>
@@ -392,7 +392,7 @@ ${day.evidence.map((e) => `      <li>${esc(e)}</li>`).join('\n')}
 
     <h3>The one submission</h3>
     ${day.response.prompt ? `<p><b>Prompt.</b> ${esc(day.response.prompt)}</p>\n    ` : ''}<ul>
-${day.response.parts.map((p) => `      <li><b>${w} ${esc(p.label)}${p.name ? `: ${esc(p.name)}` : ''}.</b> ${esc(p.prompt)}${p.wednesday ? '' : ' <em>(Regular block only)</em>'}</li>`).join('\n')}
+${day.response.parts.map((p) => `      <li><b>${w} ${esc(p.label)}${p.name ? `: ${esc(p.name)}` : ''}${p.topic ? ` (Topic ${esc(p.topic)})` : ''}.</b> ${esc(p.prompt)}${p.wednesday ? '' : ' <em>(Regular block only)</em>'}</li>`).join('\n')}
     </ul>
     <p>Wednesday version: ${esc(wedLine)}. What a successful response sounds like is in AndersonLogic-OS, <code>04_PRODUCTS/BeHistorical/Assessments/Story-Days-Pilot-Model-Responses.md</code>, kept out of this public site.</p>
 
@@ -498,14 +498,14 @@ const CRITERIA = {
     'Each part answers exactly what it asks: identify, describe, or explain.',
     'Each part includes at least one specific historical detail, such as a person, place, law, event, or date.',
     'An "explain" answer shows how or why, not only what happened.',
-    'Complete sentences in your own words.'
+    'Complete sentences in your own words, written without help.'
   ],
   argument: [
     'The claim answers "to what extent" and says how much, and for whom.',
     'The evidence of change and the evidence of continuity are specific and accurate.',
     // Step 4, the reasoning, is not in the Wednesday version.
     { text: 'The reasoning explains why the evidence supports the claim.', wednesdayDrops: true },
-    'Complete sentences in your own words, written on your own.'
+    'Complete sentences in your own words, written without help.'
   ]
 };
 
@@ -523,7 +523,7 @@ function canvasBody(day, version) {
 
   let partsHtml;
   if (version === 'wednesday') {
-    partsHtml = [para(`Short Wednesday version. Open ${link(true, 'the short version of the story page')} and answer <strong>${esc(partNames(wed, r.kind))}</strong> only.`), list(wed.map((p) => `<strong>${pw} ${esc(p.label)}${p.name ? `: ${esc(p.name)}` : ''}.</strong> ${esc(p.prompt)}`))].join('\n');
+    partsHtml = [para(`Short Wednesday version. Answer <strong>${esc(partNames(wed, r.kind))}</strong> only.`), list(wed.map((p) => `<strong>${pw} ${esc(p.label)}${p.name ? `: ${esc(p.name)}` : ''}.</strong> ${esc(p.prompt)}`))].join('\n');
   } else {
     const lines = meetings.map((m) => {
       const short = isWednesday(m.date);
@@ -533,7 +533,7 @@ function canvasBody(day, version) {
   }
 
   const required = list([
-    version === 'wednesday' ? `Open ${link(true, 'the short version of today\'s story page')}.` : `Open today's story page with the link for your class day under ${r.kind === 'argument' ? 'Your Argument' : 'Your Response'}.`,
+    version === 'wednesday' ? `Open ${link(true, 'the short version of today\'s story page')}.` : `Open today's story page using the link for your class day in the ${r.kind === 'argument' ? 'Your Argument' : 'Your Response'} row below.`,
     'Complete the warm-up, the reading, and the partner work in class. These are not turned in.',
     `Write your ${word} on the story page, on your own.`,
     `Press <strong>Copy my ${word} for Canvas</strong>, paste it into the Text Entry box below, check that every ${r.kind === 'argument' ? 'step' : 'part'} arrived, and submit.`

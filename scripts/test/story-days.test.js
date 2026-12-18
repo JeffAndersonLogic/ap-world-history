@@ -20,7 +20,8 @@
  *   4. Every regular plan fills the 90-minute block and every Wednesday plan the
  *      Wednesday block, and Day 3 protects at least 30 minutes, in both plans,
  *      for the individual continuity-and-change argument.
- *   5. Every Wednesday version keeps at least one part and drops at least one.
+ *   5. Every Wednesday version keeps at least one part and drops at least one,
+ *      and on a short-answer day both versions assess every topic of the day.
  *   6. No dash in a student page's own prose (quoted sources keep theirs), and
  *      no minute count anywhere a student reads.
  *   7. Every Go Deeper link lands on a file that exists, at an id that exists.
@@ -162,6 +163,22 @@ function wednesdayProblems(days) {
   return out;
 }
 
+// Each short-answer part names the topic it assesses. Both versions of the
+// submission must assess every topic the day teaches; the argument (Day 3)
+// draws on all of its topics at once, so it is exempt.
+function topicAssessmentProblems(days) {
+  const out = [];
+  for (const day of days) {
+    if (day.response.kind !== 'saq') continue;
+    for (const [which, parts] of [['regular', day.response.parts], ['Wednesday', page.wednesdayParts(day)]]) {
+      for (const t of day.topics) {
+        if (!parts.some((p) => p.topic === t)) out.push(`Day ${day.number}: the ${which} submission assesses nothing from Topic ${t}`);
+      }
+    }
+  }
+  return out;
+}
+
 // ── 6. Prose rules ───────────────────────────────────────────────────────────
 
 const DASH = /[\u2013\u2014]/;
@@ -260,6 +277,12 @@ expectClean('every Wednesday version keeps at least one part and drops at least 
 {
   const bad = clone(DAYS); for (const p of bad[0].response.parts) p.wednesday = false;
   expectCaught('a Wednesday version with no parts is caught', wednesdayProblems(bad));
+}
+
+expectClean('each short-answer day assesses every one of its topics, in both versions', topicAssessmentProblems(DAYS));
+{
+  const bad = clone(DAYS); bad[0].response.parts.find((p) => p.topic === '5.4').wednesday = false;
+  expectCaught('a Wednesday version that drops a topic is caught', topicAssessmentProblems(bad));
 }
 
 for (const day of DAYS) {

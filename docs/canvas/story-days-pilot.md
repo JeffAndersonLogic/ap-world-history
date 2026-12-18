@@ -66,7 +66,7 @@ ASCII only, and labeled by content (`CANVAS-BUILD-GUIDE.md`, Section 2). Points 
             <td style="vertical-align: top; background-color: #fffdf7;">
                 <p style="font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif; font-size: 15px; line-height: 1.55; color: #151718; margin: 0 0 10px;">This is the one assignment you submit today.</p>
                 <ol style="margin: 0 0 0 18px; padding: 0; font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif; font-size: 15px; line-height: 1.5; color: #151718;">
-                    <li style="margin: 0 0 6px 0;">Open today's story page with the link for your class day under Your Response.</li>
+                    <li style="margin: 0 0 6px 0;">Open today's story page using the link for your class day in the Your Response row below.</li>
                     <li style="margin: 0 0 6px 0;">Complete the warm-up, the reading, and the partner work in class. These are not turned in.</li>
                     <li style="margin: 0 0 6px 0;">Write your response on the story page, on your own.</li>
                     <li style="margin: 0 0 6px 0;">Press <strong>Copy my response for Canvas</strong>, paste it into the Text Entry box below, check that every part arrived, and submit.</li>
@@ -98,7 +98,7 @@ ASCII only, and labeled by content (`CANVAS-BUILD-GUIDE.md`, Section 2). Points 
                     <li style="margin: 0 0 6px 0;">Each part answers exactly what it asks: identify, describe, or explain.</li>
                     <li style="margin: 0 0 6px 0;">Each part includes at least one specific historical detail, such as a person, place, law, event, or date.</li>
                     <li style="margin: 0 0 6px 0;">An "explain" answer shows how or why, not only what happened.</li>
-                    <li style="margin: 0 0 6px 0;">Complete sentences in your own words.</li>
+                    <li style="margin: 0 0 6px 0;">Complete sentences in your own words, written without help.</li>
                 </ul>
             </td>
         </tr>
@@ -151,7 +151,7 @@ ASCII only, and labeled by content (`CANVAS-BUILD-GUIDE.md`, Section 2). Points 
                 <h3 style="font-family: Montserrat, Arial, Helvetica, sans-serif; font-size: 13px; font-weight: bold; letter-spacing: 0.12em; text-transform: uppercase; color: #6b3e1f; margin: 0;">YOUR RESPONSE</h3>
             </td>
             <td style="vertical-align: top; background-color: #fffdf7;">
-                <p style="font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif; font-size: 15px; line-height: 1.55; color: #151718; margin: 0 0 10px;">Short Wednesday version. Open <a href="https://behistorical.com/stories/industrial-power.html?short=1">the short version of the story page</a> and answer <strong>Parts B and C</strong> only.</p>
+                <p style="font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif; font-size: 15px; line-height: 1.55; color: #151718; margin: 0 0 10px;">Short Wednesday version. Answer <strong>Parts B and C</strong> only.</p>
                 <ul style="margin: 0 0 0 18px; padding: 0; font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif; font-size: 15px; line-height: 1.5; color: #151718;">
                     <li style="margin: 0 0 6px 0;"><strong>Part B.</strong> Describe ONE change in where the world's manufactured goods were made between 1750 and 1900, and ONE way production in India or China continued.</li>
                     <li style="margin: 0 0 6px 0;"><strong>Part C.</strong> Explain ONE reason Japan's state-sponsored industrialization lasted, while most of Egypt's state factories had failed by the mid-1840s.</li>
@@ -167,7 +167,7 @@ ASCII only, and labeled by content (`CANVAS-BUILD-GUIDE.md`, Section 2). Points 
                     <li style="margin: 0 0 6px 0;">Each part answers exactly what it asks: identify, describe, or explain.</li>
                     <li style="margin: 0 0 6px 0;">Each part includes at least one specific historical detail, such as a person, place, law, event, or date.</li>
                     <li style="margin: 0 0 6px 0;">An "explain" answer shows how or why, not only what happened.</li>
-                    <li style="margin: 0 0 6px 0;">Complete sentences in your own words.</li>
+                    <li style="margin: 0 0 6px 0;">Complete sentences in your own words, written without help.</li>
                 </ul>
             </td>
         </tr>
@@ -223,7 +223,7 @@ ASCII only, and labeled by content (`CANVAS-BUILD-GUIDE.md`, Section 2). Points 
             <td style="vertical-align: top; background-color: #fffdf7;">
                 <p style="font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif; font-size: 15px; line-height: 1.55; color: #151718; margin: 0 0 10px;">This is the one assignment you submit today.</p>
                 <ol style="margin: 0 0 0 18px; padding: 0; font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif; font-size: 15px; line-height: 1.5; color: #151718;">
-                    <li style="margin: 0 0 6px 0;">Open today's story page with the link for your class day under Your Response.</li>
+                    <li style="margin: 0 0 6px 0;">Open today's story page using the link for your class day in the Your Response row below.</li>
                     <li style="margin: 0 0 6px 0;">Complete the warm-up, the reading, and the partner work in class. These are not turned in.</li>
                     <li style="margin: 0 0 6px 0;">Write your response on the story page, on your own.</li>
                     <li style="margin: 0 0 6px 0;">Press <strong>Copy my response for Canvas</strong>, paste it into the Text Entry box below, check that every part arrived, and submit.</li>
@@ -240,9 +240,9 @@ ASCII only, and labeled by content (`CANVAS-BUILD-GUIDE.md`, Section 2). Points 
                     <li style="margin: 0 0 6px 0;"><strong>Silver Day, Friday, January 8:</strong> open <a href="https://behistorical.com/stories/railroad.html">the story page</a> and answer Parts A, B, and C.</li>
                 </ul>
                 <ul style="margin: 0 0 0 18px; padding: 0; font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif; font-size: 15px; line-height: 1.5; color: #151718;">
-                    <li style="margin: 0 0 6px 0;"><strong>Part A.</strong> Describe Adam Smith's argument about trade in these passages.</li>
+                    <li style="margin: 0 0 6px 0;"><strong>Part A.</strong> Describe Adam Smith's argument about trade in the passages from The Wealth of Nations.</li>
                     <li style="margin: 0 0 6px 0;"><strong>Part B.</strong> Explain ONE way railroads, steamships, or the telegraph changed trade or migration in the 1800s.</li>
-                    <li style="margin: 0 0 6px 0;"><strong>Part C.</strong> Explain ONE way new practices in business and finance made it possible to build large and costly projects such as railroads.</li>
+                    <li style="margin: 0 0 6px 0;"><strong>Part C.</strong> Explain ONE way new practices in banking and finance made it possible to build large and costly projects such as railroads.</li>
                 </ul>
             </td>
         </tr>
@@ -255,7 +255,7 @@ ASCII only, and labeled by content (`CANVAS-BUILD-GUIDE.md`, Section 2). Points 
                     <li style="margin: 0 0 6px 0;">Each part answers exactly what it asks: identify, describe, or explain.</li>
                     <li style="margin: 0 0 6px 0;">Each part includes at least one specific historical detail, such as a person, place, law, event, or date.</li>
                     <li style="margin: 0 0 6px 0;">An "explain" answer shows how or why, not only what happened.</li>
-                    <li style="margin: 0 0 6px 0;">Complete sentences in your own words.</li>
+                    <li style="margin: 0 0 6px 0;">Complete sentences in your own words, written without help.</li>
                 </ul>
             </td>
         </tr>
@@ -308,10 +308,10 @@ ASCII only, and labeled by content (`CANVAS-BUILD-GUIDE.md`, Section 2). Points 
                 <h3 style="font-family: Montserrat, Arial, Helvetica, sans-serif; font-size: 13px; font-weight: bold; letter-spacing: 0.12em; text-transform: uppercase; color: #6b3e1f; margin: 0;">YOUR RESPONSE</h3>
             </td>
             <td style="vertical-align: top; background-color: #fffdf7;">
-                <p style="font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif; font-size: 15px; line-height: 1.55; color: #151718; margin: 0 0 10px;">Short Wednesday version. Open <a href="https://behistorical.com/stories/railroad.html?short=1">the short version of the story page</a> and answer <strong>Parts B and C</strong> only.</p>
+                <p style="font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif; font-size: 15px; line-height: 1.55; color: #151718; margin: 0 0 10px;">Short Wednesday version. Answer <strong>Parts B and C</strong> only.</p>
                 <ul style="margin: 0 0 0 18px; padding: 0; font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif; font-size: 15px; line-height: 1.5; color: #151718;">
                     <li style="margin: 0 0 6px 0;"><strong>Part B.</strong> Explain ONE way railroads, steamships, or the telegraph changed trade or migration in the 1800s.</li>
-                    <li style="margin: 0 0 6px 0;"><strong>Part C.</strong> Explain ONE way new practices in business and finance made it possible to build large and costly projects such as railroads.</li>
+                    <li style="margin: 0 0 6px 0;"><strong>Part C.</strong> Explain ONE way new practices in banking and finance made it possible to build large and costly projects such as railroads.</li>
                 </ul>
             </td>
         </tr>
@@ -324,7 +324,7 @@ ASCII only, and labeled by content (`CANVAS-BUILD-GUIDE.md`, Section 2). Points 
                     <li style="margin: 0 0 6px 0;">Each part answers exactly what it asks: identify, describe, or explain.</li>
                     <li style="margin: 0 0 6px 0;">Each part includes at least one specific historical detail, such as a person, place, law, event, or date.</li>
                     <li style="margin: 0 0 6px 0;">An "explain" answer shows how or why, not only what happened.</li>
-                    <li style="margin: 0 0 6px 0;">Complete sentences in your own words.</li>
+                    <li style="margin: 0 0 6px 0;">Complete sentences in your own words, written without help.</li>
                 </ul>
             </td>
         </tr>
@@ -380,7 +380,7 @@ ASCII only, and labeled by content (`CANVAS-BUILD-GUIDE.md`, Section 2). Points 
             <td style="vertical-align: top; background-color: #fffdf7;">
                 <p style="font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif; font-size: 15px; line-height: 1.55; color: #151718; margin: 0 0 10px;">This is the one assignment you submit today.</p>
                 <ol style="margin: 0 0 0 18px; padding: 0; font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif; font-size: 15px; line-height: 1.5; color: #151718;">
-                    <li style="margin: 0 0 6px 0;">Open today's story page with the link for your class day under Your Argument.</li>
+                    <li style="margin: 0 0 6px 0;">Open today's story page using the link for your class day in the Your Argument row below.</li>
                     <li style="margin: 0 0 6px 0;">Complete the warm-up, the reading, and the partner work in class. These are not turned in.</li>
                     <li style="margin: 0 0 6px 0;">Write your argument on the story page, on your own.</li>
                     <li style="margin: 0 0 6px 0;">Press <strong>Copy my argument for Canvas</strong>, paste it into the Text Entry box below, check that every step arrived, and submit.</li>
@@ -399,9 +399,9 @@ ASCII only, and labeled by content (`CANVAS-BUILD-GUIDE.md`, Section 2). Points 
                 </ul>
                 <ul style="margin: 0 0 0 18px; padding: 0; font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif; font-size: 15px; line-height: 1.5; color: #151718;">
                     <li style="margin: 0 0 6px 0;"><strong>Step 1: Your claim.</strong> Answer the question with a claim that says how much industrialization changed people's lives, and for whom. Avoid &quot;it changed a lot&quot; without saying how or for whom.</li>
-                    <li style="margin: 0 0 6px 0;"><strong>Step 2: Evidence of change.</strong> Give one specific piece of evidence that shows a change, and explain what it shows.</li>
+                    <li style="margin: 0 0 6px 0;"><strong>Step 2: Evidence of change.</strong> Give one specific piece of evidence from today's story that shows a change, and explain what it shows.</li>
                     <li style="margin: 0 0 6px 0;"><strong>Step 3: Evidence of continuity.</strong> Give one specific piece of evidence that shows something stayed the same, and explain what it shows.</li>
-                    <li style="margin: 0 0 6px 0;"><strong>Step 4: Your reasoning.</strong> Explain why your evidence supports your claim. Which mattered more for the people you wrote about, the change or the continuity, and why?</li>
+                    <li style="margin: 0 0 6px 0;"><strong>Step 4: Your reasoning.</strong> Explain why your evidence supports your claim. Which mattered more for the people you wrote about, the change or the continuity, and why? Include one response to industrialization from today's story, such as a union, socialism, or a reform, and explain what caused it.</li>
                 </ul>
             </td>
         </tr>
@@ -414,7 +414,7 @@ ASCII only, and labeled by content (`CANVAS-BUILD-GUIDE.md`, Section 2). Points 
                     <li style="margin: 0 0 6px 0;">The claim answers "to what extent" and says how much, and for whom.</li>
                     <li style="margin: 0 0 6px 0;">The evidence of change and the evidence of continuity are specific and accurate.</li>
                     <li style="margin: 0 0 6px 0;">The reasoning explains why the evidence supports the claim.</li>
-                    <li style="margin: 0 0 6px 0;">Complete sentences in your own words, written on your own.</li>
+                    <li style="margin: 0 0 6px 0;">Complete sentences in your own words, written without help.</li>
                 </ul>
             </td>
         </tr>
@@ -468,10 +468,10 @@ ASCII only, and labeled by content (`CANVAS-BUILD-GUIDE.md`, Section 2). Points 
             </td>
             <td style="vertical-align: top; background-color: #fffdf7;">
                 <p style="font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif; font-size: 15px; line-height: 1.55; color: #151718; margin: 0 0 10px;"><strong>Evaluate the extent to which industrialization changed people's lives between 1750 and 1900.</strong></p>
-                <p style="font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif; font-size: 15px; line-height: 1.55; color: #151718; margin: 0 0 10px;">Short Wednesday version. Open <a href="https://behistorical.com/stories/industrial-city.html?short=1">the short version of the story page</a> and answer <strong>Steps 1, 2, and 3</strong> only.</p>
+                <p style="font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif; font-size: 15px; line-height: 1.55; color: #151718; margin: 0 0 10px;">Short Wednesday version. Answer <strong>Steps 1, 2, and 3</strong> only.</p>
                 <ul style="margin: 0 0 0 18px; padding: 0; font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif; font-size: 15px; line-height: 1.5; color: #151718;">
                     <li style="margin: 0 0 6px 0;"><strong>Step 1: Your claim.</strong> Answer the question with a claim that says how much industrialization changed people's lives, and for whom. Avoid &quot;it changed a lot&quot; without saying how or for whom.</li>
-                    <li style="margin: 0 0 6px 0;"><strong>Step 2: Evidence of change.</strong> Give one specific piece of evidence that shows a change, and explain what it shows.</li>
+                    <li style="margin: 0 0 6px 0;"><strong>Step 2: Evidence of change.</strong> Give one specific piece of evidence from today's story that shows a change, and explain what it shows.</li>
                     <li style="margin: 0 0 6px 0;"><strong>Step 3: Evidence of continuity.</strong> Give one specific piece of evidence that shows something stayed the same, and explain what it shows.</li>
                 </ul>
             </td>
@@ -484,7 +484,7 @@ ASCII only, and labeled by content (`CANVAS-BUILD-GUIDE.md`, Section 2). Points 
                 <ul style="margin: 0 0 0 18px; padding: 0; font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif; font-size: 15px; line-height: 1.5; color: #151718;">
                     <li style="margin: 0 0 6px 0;">The claim answers "to what extent" and says how much, and for whom.</li>
                     <li style="margin: 0 0 6px 0;">The evidence of change and the evidence of continuity are specific and accurate.</li>
-                    <li style="margin: 0 0 6px 0;">Complete sentences in your own words, written on your own.</li>
+                    <li style="margin: 0 0 6px 0;">Complete sentences in your own words, written without help.</li>
                 </ul>
             </td>
         </tr>
