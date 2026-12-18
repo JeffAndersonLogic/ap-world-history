@@ -429,7 +429,7 @@
   function clearPlayer() {
     clearTimeout(loadTimer);
     if (!player) return;
-    player.onplaying = player.onended = player.onerror = null;
+    player.onplaying = player.onended = player.onerror = player.onprogress = null;
     player.pause();
     player.removeAttribute('src');
     player.load();
@@ -452,9 +452,15 @@
       entry.status.textContent = 'Listening with device voice';
       speakNext(token);
     }
+    function waitForData() {
+      clearTimeout(loadTimer);
+      loadTimer = setTimeout(fallback, 30000);
+    }
+    audio.onprogress = waitForData;
     audio.onplaying = function () {
       if (player !== audio || token !== session) return;
       clearTimeout(loadTimer);
+      audio.onprogress = null;
       entry.status.textContent = 'Listening';
     };
     audio.onended = function () { if (player === audio) finish(token, true); };
@@ -463,7 +469,7 @@
       encodeURIComponent(recordingName(entry.section, entry.chunks));
     audio.playbackRate = rate;
     entry.status.textContent = 'Loading recording…';
-    loadTimer = setTimeout(fallback, 8000);
+    waitForData();
     // Call play inside the button gesture for Safari on iPhone.
     try {
       var promise = audio.play();
