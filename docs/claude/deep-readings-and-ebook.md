@@ -303,35 +303,20 @@ WCAG 2.1 AA contract in the section above is a separate layer, and nothing here
 may weaken it: real buttons, real labels, one shared focus ring, no ARIA where
 native HTML already says the thing, and nothing that starts speaking on its own.
 
-**The HTML stays the source of truth.** Narration reads the rendered DOM of the
-section in front of the student, so a revised chapter is a revised narration on
-the next page load, with nothing to regenerate and nothing that can fall behind.
+**The HTML stays the source of truth.** Listen first requests a pre-rendered
+MP3 named for the section identifier, length and fingerprint of the currently
+visible transcript. The offline renderer calls the player's own DOM extractor.
+A change to the text, including opening an optional panel, selects a different
+asset. If the track is missing or blocked, the device voice reads the visible
+text. Browsers with audio playback can use the recordings without Web Speech.
 
-**That is why there are no MP3 files and no speech API.** An audio file is a
-second copy of the content, and the moment a paragraph is edited nothing in this
-repo can tell you which copy a student heard. It is the same failure the content
-model exists to refuse, and it would be worse here, because a stale recording
-sounds exactly as authoritative as a current one. A paid TTS service adds the
-second failure on top of the first: it would mean the reading, and eventually a
-student's page, leaving the device. `window.speechSynthesis` is the browser's
-own engine and it costs nothing. The single stored value is the playback rate, a
-number, under `behistorical-listen-rate`.
-
-**This repository has no speech backend, which is not the same as "nothing
-leaves the device", and the difference is worth stating precisely.** The voice
-ranking below deliberately prefers a network voice, Chrome's Google voices and
-Edge's Natural ones, because they are the difference between narration a student
-uses and narration a student turns off after one paragraph. A network voice means
-the browser sends the text it is speaking to that vendor's own service. What is
-sent is **the published chapter**, which is already public on GitHub Pages, and
-never a student's writing: no student response is on an eBook page, the pages
-carry no capture block, and narration reads only the rendered chapter DOM. So the
-guarantee to make in writing is the narrow one: **no student work is transmitted,
-and this repository sends nothing anywhere itself.** Do not restore "nothing is
-sent anywhere", which is what this said until 2026-09-14 and is not true of a
-network voice. If on-device-only ever becomes the requirement, it is a one-line
-change to the scoring in `assets/js/behistorical-listen.js` and a real cost in
-voice quality, so make it a decision rather than a cleanup.
+**Recordings.** The ebook-audio workflow exports the published chapters in
+Chromium and renders missing tracks with Kokoro v1.0, using the American English
+Michael voice. It publishes MP3s to per-volume GitHub prereleases. There is no
+per-listener synthesis charge and no student input in the generation pipeline.
+One track per section preserves the section buttons and whole-chapter queue.
+Release assets are immutable by convention. For a narrator change, use a new
+edition in both the release workflow and player. Keep source voice memos private.
 
 **One section speaks at a time, page-wide.** Starting anywhere cancels
 everywhere, playback stops on `pagehide`, and there is never more than one
@@ -431,7 +416,7 @@ Found while building this, and worth knowing before changing any of it:
   down, because "Google US English" still earns four points from its name alone
   and would win the retry and fail again identically.
 
-##### iOS cannot be fixed from a web page
+##### Device-voice fallback on iOS
 
 **Every browser on iOS is WebKit, so Chrome on an iPhone is Safari's speech
 engine.** WebKit deliberately withholds the downloadable voices from the web.
@@ -449,9 +434,7 @@ no amount of code here improves it.
 Screen, and Safari's Listen to Page, both use the downloaded voices and both
 work on the eBook, because the eBook is ordinary semantic HTML with a real
 `<main>` landmark. If iPhone listening matters for a student, that is the answer
-to give them, not this feature. The other way to fix it would be a paid TTS
-service, which means the reading leaving the device, and that is refused for the
-reasons at the top of this section.
+to give them, not this feature. The first-choice MP3 works independently of the system voice list.
 
 macOS Safari has the same withholding, which is why the novelty voices matter
 there: they are exposed while the good ones are not.

@@ -1,51 +1,5 @@
-/* ─────────────────────────────────────────────────────────────────────────────
- * BeHistorical, "Listen to this section"
- *
- * One implementation of section narration, for every eBook section that exists
- * and every one that has not been written yet.
- *
- * This is an INSTRUCTIONAL enhancement, not an accessibility feature and not a
- * substitute for one. A student who uses a screen reader already has a better
- * tool than this for hearing the page; what this is for is the student who
- * reads slowly, the student who reads better with the words coming in through
- * two channels at once, and the student catching up on three weeks in May with
- * headphones on. The eBook's WCAG 2.1 AA contract is a separate layer and this
- * file must never weaken it: real buttons, real labels, the stylesheet's one
- * focus ring, no ARIA where native HTML already says the thing, and nothing
- * that starts talking on its own.
- *
- * ── The rules that shape the code ────────────────────────────────────────────
- *
- * 1. The HTML is the source of truth. Narration reads the rendered DOM of the
- *    section in front of the student, so a revised chapter is a revised
- *    narration on the next page load with nothing to regenerate. This is the
- *    whole reason there are no MP3 files: an audio file is a second copy of the
- *    content, and the moment a paragraph is edited nothing in this repo can
- *    tell you which copy a student heard. That is the failure the content model
- *    exists to refuse, and it would be worse here than anywhere else, because a
- *    stale recording sounds exactly as authoritative as a current one.
- *
- * 2. Nothing leaves the device. window.speechSynthesis is the browser's own
- *    engine. No API key, no third party, no student text over the wire. The one
- *    thing stored is the playback rate, a number, under one key.
- *
- * 3. One narration at a time, page-wide. Two sections talking over each other
- *    is not a degraded experience, it is noise, so starting anywhere cancels
- *    everywhere.
- *
- * 4. Controls are generated here and nowhere else. The renderer marks a section
- *    with data-listenable and leaves a data-listen-mount slot; this file builds
- *    the buttons. Forty-three sections hand-wired would be forty-three places
- *    for the next change to miss one, which is precisely how the First & 10
- *    capture block went missing twice.
- *
- * ── Capability detection ─────────────────────────────────────────────────────
- *
- * If the browser has no speech synthesis, this file injects nothing at all. A
- * disabled button that never becomes enabled reads as something broken; an
- * absent button reads as a feature this browser does not have, which is the
- * truth. The page is unchanged in every other respect.
- * ──────────────────────────────────────────────────────────────────────────── */
+/* BeHistorical section and chapter narration. Prefer a pre-rendered recording
+ * matching the visible text. The device voice also works offline. */
 
 (function () {
   'use strict';
@@ -95,10 +49,11 @@
   var synth = window.speechSynthesis;
   var Utterance = window.SpeechSynthesisUtterance;
 
-  if (!synth || typeof Utterance !== 'function' ||
-      typeof synth.speak !== 'function' || typeof synth.cancel !== 'function') {
-    return;                       // no engine, no controls, no broken buttons
-  }
+  var deviceSpeech = !!(synth && typeof Utterance === 'function' &&
+    typeof synth.speak === 'function' && typeof synth.cancel === 'function');
+  var recordings = typeof window.Audio === 'function';
+
+  if (!recordings && !deviceSpeech) return;
 
   /* ── stored rate ─────────────────────────────────────────────────────────
    * localStorage can throw outright: Chrome raises SecurityError when site data
@@ -428,6 +383,23 @@
     return chosenVoice;
   }
 
+  // Include the visible transcript in the asset name. Expanding a details box
+  // or revising a paragraph selects a different recording automatically.
+  function recordingName(section, chunks) {
+    var text = chunks.join('\n');
+    var hash = 2166136261;
+    for (var i = 0; i < text.length; i++) {
+      hash = Math.imul(hash ^ text.charCodeAt(i), 16777619);
+    }
+    return section.id + '-' + text.length + '-' + (hash >>> 0).toString(16) + '.mp3';
+  }
+
+  // The offline renderer runs this exact extractor against the built volumes.
+  window.BeHistoricalRecording = Object.freeze({
+    transcript: collect,
+    filename: recordingName
+  });
+
   /* ── playback ────────────────────────────────────────────────────────────
    *
    * One active entry, page-wide, and one session token.
@@ -448,6 +420,59 @@
      so a student who starts one section by hand gets exactly one section. */
   var chain = [];
 
+  var sharedAudio = null;
+  var player = null;
+  var loadTimer;
+  var volume = location.pathname.split('/').pop().replace(/\.html$/, '');
+  var releaseBase = 'https://github.com/JeffAndersonLogic/ap-world-history/releases/download/ebook-audio-v1-';
+
+  function clearPlayer() {
+    clearTimeout(loadTimer);
+    if (!player) return;
+    player.onplaying = player.onended = player.onerror = null;
+    player.pause();
+    player.removeAttribute('src');
+    player.load();
+    player = null;
+  }
+
+  function playRecording(entry, token) {
+    if (!sharedAudio) sharedAudio = new Audio();
+    var audio = player = sharedAudio;
+    function fallback() {
+      if (token !== session || player !== audio) return;
+      clearPlayer();
+      if (!deviceSpeech) {
+        finish(token);
+        entry.status.textContent = 'Recording unavailable. Try again.';
+        return;
+      }
+      // Respect a pause pressed while the recording was loading.
+      if (entry.state === 'paused') { entry.awaitingSpeech = true; return; }
+      entry.status.textContent = 'Listening with device voice';
+      speakNext(token);
+    }
+    audio.onplaying = function () {
+      if (player !== audio || token !== session) return;
+      clearTimeout(loadTimer);
+      entry.status.textContent = 'Listening';
+    };
+    audio.onended = function () { if (player === audio) finish(token, true); };
+    audio.onerror = fallback;
+    audio.src = releaseBase + encodeURIComponent(volume) + '/' +
+      encodeURIComponent(recordingName(entry.section, entry.chunks));
+    audio.playbackRate = rate;
+    entry.status.textContent = 'Loading recording…';
+    loadTimer = setTimeout(fallback, 8000);
+    // Call play inside the button gesture for Safari on iPhone.
+    try {
+      var promise = audio.play();
+      if (promise) promise.catch(function (e) {
+        if (e.name !== 'AbortError') fallback();
+      });
+    } catch (e) { fallback(); }
+  }
+
   function start(entry, keepChain) {
     var chunks = collect(entry.section);
     if (!chunks.length) return;               // nothing to read, so nothing to do
@@ -461,12 +486,14 @@
     active = entry;
     entry.chunks = chunks;
     entry.index = 0;
+    entry.awaitingSpeech = false;
     setState(entry, 'playing');
 
     /* Deferred by one turn on purpose. In Chrome a speak() issued in the same
        task as a cancel() is sometimes swallowed, which shows up as a Listen
        button that does nothing on the second section a student tries. */
-    window.setTimeout(function () { speakNext(token); }, 0);
+    if (recordings) playRecording(entry, token);
+    else window.setTimeout(function () { speakNext(token); }, 0);
   }
 
   function speakNext(token) {
@@ -531,6 +558,7 @@
     var entry = active;
     active = null;
     session++;
+    clearPlayer();
     if (entry) setState(entry, 'idle');
     /* A section that reached its end, in a chapter being read through, hands
        on to the next section, and the page follows so the words being spoken
@@ -549,18 +577,29 @@
     session++;
     var entry = active;
     active = null;
-    try { synth.cancel(); } catch (e) { /* nothing left to cancel */ }
+    try { if (deviceSpeech) synth.cancel(); } catch (e) { /* nothing left to cancel */ }
+    clearPlayer();
     if (entry) setState(entry, 'idle');
   }
 
   function togglePause() {
     if (!active) return;
     if (active.state === 'playing') {
-      try { synth.pause(); } catch (e) { return; }
+      try { if (player) player.pause(); else if (!active.awaitingSpeech) synth.pause(); } catch (e) { return; }
       setState(active, 'paused');
     } else if (active.state === 'paused') {
-      try { synth.resume(); } catch (e) { return; }
       setState(active, 'playing');
+      if (player) {
+        var token = session;
+        player.play().catch(function (e) {
+          if (token === session && player && e.name !== 'AbortError') player.onerror();
+        });
+      } else if (active.awaitingSpeech) {
+        active.awaitingSpeech = false;
+        speakNext(session);
+      } else {
+        try { synth.resume(); } catch (e) { stop(); }
+      }
     }
   }
 
@@ -705,6 +744,7 @@
    *  paragraph they were in the middle of, which is a worse outcome than a
    *  sentence at the old speed. */
   function syncRate() {
+    if (player) player.playbackRate = rate;
     for (var i = 0; i < entries.length; i++) {
       if (entries[i].select.value !== String(rate)) entries[i].select.value = String(rate);
     }
@@ -758,9 +798,7 @@
        beforeunload: beforeunload disqualifies the page from the back/forward
        cache, and the cost of that is paid on every navigation by every student
        to solve a problem pagehide already solves. */
-    window.addEventListener('pagehide', function () {
-      try { synth.cancel(); } catch (e) { /* going away anyway */ }
-    });
+    window.addEventListener('pagehide', stop);
   }
 
   if (document.readyState === 'loading') {

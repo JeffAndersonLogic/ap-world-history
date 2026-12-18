@@ -89,7 +89,8 @@ const OTHER_VOLUMES = require(path.join(ROOT, 'scripts', 'build-ebook.js'))
  * dropped and the test would then be driving the real engine while believing
  * it had a stub, which is the one failure mode a stub must not have.
  */
-const stubWith = (voices) => `(() => {
+const stubWith = (voices, recordings = false) => `(() => {
+  if (!${recordings}) Object.defineProperty(window, 'Audio', { value: undefined, configurable: true });
   const VOICES = ${JSON.stringify(voices || [])};
   const state = { spoken: [], cancels: 0, pauses: 0, resumes: 0, current: null, paused: false };
   window.__speech = state;
@@ -141,7 +142,8 @@ const stubWith = (voices) => `(() => {
 const STUB = stubWith([]);
 
 /** speechSynthesis absent entirely, for the graceful-degradation case. */
-const NO_SPEECH = `Object.defineProperty(window, 'speechSynthesis', { value: undefined, configurable: true });
+const NO_SPEECH = `Object.defineProperty(window, 'Audio', { value: undefined, configurable: true });
+Object.defineProperty(window, 'speechSynthesis', { value: undefined, configurable: true });
 Object.defineProperty(window, 'SpeechSynthesisUtterance', { value: undefined, configurable: true });`;
 
 /** The module defers its first speak() by one turn, to dodge a Chrome bug where
@@ -855,6 +857,58 @@ const tick = page => page.waitForTimeout(30);
   check('the page is otherwise intact', degraded.links > 40, `${degraded.links} links`);
   check('no page errors without a speech engine', bareErrors.length === 0, bareErrors.slice(0, 2).join(' | '));
   await bare.close();
+
+  // Exercise the recording path with a real HTMLMediaElement and a local
+  // two-second PCM fixture. No browser or vendor voice is involved.
+  const recordingPage = await browser.newPage();
+  const requested = [];
+  const wav = Buffer.alloc(44 + 32000);
+  wav.write('RIFF'); wav.writeUInt32LE(wav.length - 8, 4); wav.write('WAVEfmt ', 8);
+  wav.writeUInt32LE(16, 16); wav.writeUInt16LE(1, 20); wav.writeUInt16LE(1, 22);
+  wav.writeUInt32LE(8000, 24); wav.writeUInt32LE(16000, 28); wav.writeUInt16LE(2, 32);
+  wav.writeUInt16LE(16, 34); wav.write('data', 36); wav.writeUInt32LE(wav.length - 44, 40);
+  await recordingPage.addInitScript(() => {
+    Object.defineProperty(window, 'speechSynthesis', { value: undefined });
+  });
+  await recordingPage.route('**/*', async route => {
+    const resource = route.request().url();
+    if (resource.startsWith('http://localhost:')) return route.continue();
+    if (resource.includes('/releases/download/ebook-audio-v1-')) {
+      requested.push(resource);
+      if (requested.length === 1) return route.fulfill({ contentType: 'audio/wav', body: wav });
+    }
+    return route.abort();
+  });
+  await recordingPage.goto(url(VOLUME));
+  const section = recordingPage.locator('[data-listenable]').first();
+  const status = section.locator('.bh-listen-status');
+  await section.locator('.bh-listen-play').click();
+  await recordingPage.waitForFunction(() => document.querySelector('.bh-listen-status').textContent === 'Listening');
+  await section.locator('.bh-listen-toggle').click();
+  check('recording plays and pauses without Web Speech', await status.textContent() === 'Paused');
+  await section.locator('select').selectOption('1.5');
+  await section.locator('.bh-listen-toggle').click();
+  await recordingPage.waitForFunction(() => document.querySelector('.bh-listen').dataset.state === 'idle');
+  check('a resumed recording finishes', await status.textContent() === '');
+  await section.locator('h2').first().evaluate(h => { h.textContent += ' Edited'; });
+  await section.locator('.bh-listen-play').click();
+  await recordingPage.waitForFunction(() => document.querySelector('.bh-listen-status').textContent.includes('unavailable'));
+  check('revised text never requests its old recording', requested.length === 2 && requested[0] !== requested[1]);
+  await recordingPage.close();
+
+  // When the asset is missing but the device can speak, exercise the real
+  // error path, including the first chunk and cancellation.
+  const fallbackPage = await browser.newPage();
+  await fallbackPage.addInitScript(stubWith([], true));
+  await fallbackPage.route('**/*', route => route.request().url().startsWith('http://localhost:')
+    ? route.continue() : route.abort());
+  await fallbackPage.goto(url(VOLUME));
+  await fallbackPage.locator('.bh-listen-play').first().click();
+  await fallbackPage.waitForFunction(() => window.__speech.spoken.length > 0);
+  check('an unavailable track falls back to the current text',
+    await fallbackPage.evaluate(() => window.__speech.spoken[0].text.startsWith(document.querySelector('[data-listenable] h2').textContent)));
+  await fallbackPage.locator('.bh-listen-stop').first().click();
+  await fallbackPage.close();
 
   check('no page errors anywhere in the run', errors.length === 0, errors.slice(0, 3).join(' | '));
 
