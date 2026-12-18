@@ -76,7 +76,9 @@ const CASES = [
   ['scripts/build-skills-map.js', 'assets/data/skills-map.js', appendSpace],
   ['scripts/build-skills-map.js', 'teacher/skills-lens.html', insideLensBlock],
   ['scripts/build-instructional-maps.js', 'assets/images/instructional-maps/topic-4-2-voyages.svg', appendSpace],
-  ['scripts/build-module-art.js', 'assets/images/module-art/unit-5/topic-5-3/evidence-06.svg', appendSpace]
+  ['scripts/build-module-art.js', 'assets/images/module-art/unit-5/topic-5-3/evidence-06.svg', appendSpace],
+  ['scripts/build-story-days.js', 'stories/industrial-city.html', appendSpace],
+  ['scripts/build-story-days.js', 'docs/canvas/story-days-pilot.md', appendSpace]
 ];
 
 // A slot whose art is missing altogether, the failure found in Unit 5 on
