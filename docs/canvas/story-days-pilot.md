@@ -48,7 +48,7 @@ ASCII only, and labeled by content (`CANVAS-BUILD-GUIDE.md`, Section 2). Points 
                 <h3 style="font-family: Montserrat, Arial, Helvetica, sans-serif; font-size: 13px; font-weight: bold; letter-spacing: 0.12em; text-transform: uppercase; color: #6b3e1f; margin: 0;">OVERVIEW</h3>
             </td>
             <td style="vertical-align: top; background-color: #fffdf7;">
-                <p style="font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif; font-size: 15px; line-height: 1.55; color: #151718; margin: 0;">In 1750 most of the world's manufactured goods were made by hand, and most of them were made in Asia. By 1900, factories in Europe, the United States, Russia, and Japan produced most of the world's goods. This story follows how factory production spread and why some governments that tried to build industry succeeded while others did not.</p>
+                <p style="font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif; font-size: 15px; line-height: 1.55; color: #151718; margin: 0;">In 1750 most of the world's manufactured goods were made by hand, and most of them were made in Asia. By 1900, factories in Europe, the United States, Russia, and Japan produced most of the world's manufactured goods. This story follows how factory production spread and why some governments that tried to build industry succeeded while others did not.</p>
             </td>
         </tr>
         <tr>
@@ -66,7 +66,7 @@ ASCII only, and labeled by content (`CANVAS-BUILD-GUIDE.md`, Section 2). Points 
             <td style="vertical-align: top; background-color: #fffdf7;">
                 <p style="font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif; font-size: 15px; line-height: 1.55; color: #151718; margin: 0 0 10px;">This is the one assignment you submit today.</p>
                 <ol style="margin: 0 0 0 18px; padding: 0; font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif; font-size: 15px; line-height: 1.5; color: #151718;">
-                    <li style="margin: 0 0 6px 0;">Open today's story page: <a href="https://behistorical.com/stories/industrial-power.html">Who Could Build an Industrial Power?</a>.</li>
+                    <li style="margin: 0 0 6px 0;">Open today's story page with the link for your class day under Your Response.</li>
                     <li style="margin: 0 0 6px 0;">Complete the warm-up, the reading, and the partner work in class. These are not turned in.</li>
                     <li style="margin: 0 0 6px 0;">Write your response on the story page, on your own.</li>
                     <li style="margin: 0 0 6px 0;">Press <strong>Copy my response for Canvas</strong>, paste it into the Text Entry box below, check that every part arrived, and submit.</li>
@@ -83,9 +83,9 @@ ASCII only, and labeled by content (`CANVAS-BUILD-GUIDE.md`, Section 2). Points 
                     <li style="margin: 0 0 6px 0;"><strong>Silver Day, Wednesday, January 6:</strong> short Wednesday block. Use <a href="https://behistorical.com/stories/industrial-power.html?short=1">Who Could Build an Industrial Power?</a> and answer Parts A and C.</li>
                 </ul>
                 <ul style="margin: 0 0 0 18px; padding: 0; font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif; font-size: 15px; line-height: 1.5; color: #151718;">
-                    <li style="margin: 0 0 6px 0;"><strong>A.</strong> Identify ONE way the Charter Oath shows how Japan's new leaders planned to change the country.</li>
-                    <li style="margin: 0 0 6px 0;"><strong>B.</strong> Explain ONE reason the Meiji government decided to build industry itself after 1868. <em>(Not on a short Wednesday.)</em></li>
-                    <li style="margin: 0 0 6px 0;"><strong>C.</strong> Explain ONE reason Japan's state-sponsored industrialization lasted, while most of Egypt's state factories had failed by the mid-1840s.</li>
+                    <li style="margin: 0 0 6px 0;"><strong>Part A.</strong> Identify ONE way the Charter Oath shows how Japan's new leaders planned to change the country.</li>
+                    <li style="margin: 0 0 6px 0;"><strong>Part B.</strong> Explain ONE reason the Meiji government decided to build industry itself after 1868. <em>(Not on a short Wednesday.)</em></li>
+                    <li style="margin: 0 0 6px 0;"><strong>Part C.</strong> Explain ONE reason Japan's state-sponsored industrialization lasted, while most of Egypt's state factories had failed by the mid-1840s.</li>
                 </ul>
             </td>
         </tr>
@@ -121,7 +121,7 @@ ASCII only, and labeled by content (`CANVAS-BUILD-GUIDE.md`, Section 2). Points 
                 <h3 style="font-family: Montserrat, Arial, Helvetica, sans-serif; font-size: 13px; font-weight: bold; letter-spacing: 0.12em; text-transform: uppercase; color: #6b3e1f; margin: 0;">OVERVIEW</h3>
             </td>
             <td style="vertical-align: top; background-color: #fffdf7;">
-                <p style="font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif; font-size: 15px; line-height: 1.55; color: #151718; margin: 0;">In 1750 most of the world's manufactured goods were made by hand, and most of them were made in Asia. By 1900, factories in Europe, the United States, Russia, and Japan produced most of the world's goods. This story follows how factory production spread and why some governments that tried to build industry succeeded while others did not.</p>
+                <p style="font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif; font-size: 15px; line-height: 1.55; color: #151718; margin: 0;">In 1750 most of the world's manufactured goods were made by hand, and most of them were made in Asia. By 1900, factories in Europe, the United States, Russia, and Japan produced most of the world's manufactured goods. This story follows how factory production spread and why some governments that tried to build industry succeeded while others did not.</p>
             </td>
         </tr>
         <tr>
@@ -153,8 +153,8 @@ ASCII only, and labeled by content (`CANVAS-BUILD-GUIDE.md`, Section 2). Points 
             <td style="vertical-align: top; background-color: #fffdf7;">
                 <p style="font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif; font-size: 15px; line-height: 1.55; color: #151718; margin: 0 0 10px;">Short Wednesday version. Open the story page with this link: <a href="https://behistorical.com/stories/industrial-power.html?short=1">Who Could Build an Industrial Power?</a>. Answer <strong>Parts A and C</strong> only.</p>
                 <ul style="margin: 0 0 0 18px; padding: 0; font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif; font-size: 15px; line-height: 1.5; color: #151718;">
-                    <li style="margin: 0 0 6px 0;"><strong>A.</strong> Identify ONE way the Charter Oath shows how Japan's new leaders planned to change the country.</li>
-                    <li style="margin: 0 0 6px 0;"><strong>C.</strong> Explain ONE reason Japan's state-sponsored industrialization lasted, while most of Egypt's state factories had failed by the mid-1840s.</li>
+                    <li style="margin: 0 0 6px 0;"><strong>Part A.</strong> Identify ONE way the Charter Oath shows how Japan's new leaders planned to change the country.</li>
+                    <li style="margin: 0 0 6px 0;"><strong>Part C.</strong> Explain ONE reason Japan's state-sponsored industrialization lasted, while most of Egypt's state factories had failed by the mid-1840s.</li>
                 </ul>
             </td>
         </tr>
@@ -223,7 +223,7 @@ ASCII only, and labeled by content (`CANVAS-BUILD-GUIDE.md`, Section 2). Points 
             <td style="vertical-align: top; background-color: #fffdf7;">
                 <p style="font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif; font-size: 15px; line-height: 1.55; color: #151718; margin: 0 0 10px;">This is the one assignment you submit today.</p>
                 <ol style="margin: 0 0 0 18px; padding: 0; font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif; font-size: 15px; line-height: 1.5; color: #151718;">
-                    <li style="margin: 0 0 6px 0;">Open today's story page: <a href="https://behistorical.com/stories/railroad.html">Who Could Afford a Railroad?</a>.</li>
+                    <li style="margin: 0 0 6px 0;">Open today's story page with the link for your class day under Your Response.</li>
                     <li style="margin: 0 0 6px 0;">Complete the warm-up, the reading, and the partner work in class. These are not turned in.</li>
                     <li style="margin: 0 0 6px 0;">Write your response on the story page, on your own.</li>
                     <li style="margin: 0 0 6px 0;">Press <strong>Copy my response for Canvas</strong>, paste it into the Text Entry box below, check that every part arrived, and submit.</li>
@@ -240,9 +240,9 @@ ASCII only, and labeled by content (`CANVAS-BUILD-GUIDE.md`, Section 2). Points 
                     <li style="margin: 0 0 6px 0;"><strong>Silver Day, Friday, January 8:</strong> use <a href="https://behistorical.com/stories/railroad.html">Who Could Afford a Railroad?</a> and answer Parts A, B, and C.</li>
                 </ul>
                 <ul style="margin: 0 0 0 18px; padding: 0; font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif; font-size: 15px; line-height: 1.5; color: #151718;">
-                    <li style="margin: 0 0 6px 0;"><strong>A.</strong> Describe Adam Smith's argument about trade in the passage.</li>
-                    <li style="margin: 0 0 6px 0;"><strong>B.</strong> Explain ONE way Britain's trade policy changed between 1815 and 1860 in the direction Smith recommended. <em>(Not on a short Wednesday.)</em></li>
-                    <li style="margin: 0 0 6px 0;"><strong>C.</strong> Explain ONE way new practices in business and finance made it possible to build large and costly projects such as railroads.</li>
+                    <li style="margin: 0 0 6px 0;"><strong>Part A.</strong> Describe Adam Smith's argument about trade in the passage.</li>
+                    <li style="margin: 0 0 6px 0;"><strong>Part B.</strong> Explain ONE way Britain's trade policy changed between 1815 and 1860 in the direction Smith recommended. <em>(Not on a short Wednesday.)</em></li>
+                    <li style="margin: 0 0 6px 0;"><strong>Part C.</strong> Explain ONE way new practices in business and finance made it possible to build large and costly projects such as railroads.</li>
                 </ul>
             </td>
         </tr>
@@ -310,8 +310,8 @@ ASCII only, and labeled by content (`CANVAS-BUILD-GUIDE.md`, Section 2). Points 
             <td style="vertical-align: top; background-color: #fffdf7;">
                 <p style="font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif; font-size: 15px; line-height: 1.55; color: #151718; margin: 0 0 10px;">Short Wednesday version. Open the story page with this link: <a href="https://behistorical.com/stories/railroad.html?short=1">Who Could Afford a Railroad?</a>. Answer <strong>Parts A and C</strong> only.</p>
                 <ul style="margin: 0 0 0 18px; padding: 0; font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif; font-size: 15px; line-height: 1.5; color: #151718;">
-                    <li style="margin: 0 0 6px 0;"><strong>A.</strong> Describe Adam Smith's argument about trade in the passage.</li>
-                    <li style="margin: 0 0 6px 0;"><strong>C.</strong> Explain ONE way new practices in business and finance made it possible to build large and costly projects such as railroads.</li>
+                    <li style="margin: 0 0 6px 0;"><strong>Part A.</strong> Describe Adam Smith's argument about trade in the passage.</li>
+                    <li style="margin: 0 0 6px 0;"><strong>Part C.</strong> Explain ONE way new practices in business and finance made it possible to build large and costly projects such as railroads.</li>
                 </ul>
             </td>
         </tr>
@@ -380,10 +380,10 @@ ASCII only, and labeled by content (`CANVAS-BUILD-GUIDE.md`, Section 2). Points 
             <td style="vertical-align: top; background-color: #fffdf7;">
                 <p style="font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif; font-size: 15px; line-height: 1.55; color: #151718; margin: 0 0 10px;">This is the one assignment you submit today.</p>
                 <ol style="margin: 0 0 0 18px; padding: 0; font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif; font-size: 15px; line-height: 1.5; color: #151718;">
-                    <li style="margin: 0 0 6px 0;">Open today's story page: <a href="https://behistorical.com/stories/industrial-city.html">Who Gained From the Industrial City?</a>.</li>
+                    <li style="margin: 0 0 6px 0;">Open today's story page with the link for your class day under Your Argument.</li>
                     <li style="margin: 0 0 6px 0;">Complete the warm-up, the reading, and the partner work in class. These are not turned in.</li>
                     <li style="margin: 0 0 6px 0;">Write your argument on the story page, on your own.</li>
-                    <li style="margin: 0 0 6px 0;">Press <strong>Copy my argument for Canvas</strong>, paste it into the Text Entry box below, check that every part arrived, and submit.</li>
+                    <li style="margin: 0 0 6px 0;">Press <strong>Copy my argument for Canvas</strong>, paste it into the Text Entry box below, check that every step arrived, and submit.</li>
                 </ol>
             </td>
         </tr>
@@ -398,10 +398,10 @@ ASCII only, and labeled by content (`CANVAS-BUILD-GUIDE.md`, Section 2). Points 
                     <li style="margin: 0 0 6px 0;"><strong>Silver Day, Tuesday, January 12:</strong> use <a href="https://behistorical.com/stories/industrial-city.html">Who Gained From the Industrial City?</a> and answer Steps 1, 2, 3, and 4.</li>
                 </ul>
                 <ul style="margin: 0 0 0 18px; padding: 0; font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif; font-size: 15px; line-height: 1.5; color: #151718;">
-                    <li style="margin: 0 0 6px 0;"><strong>1: Your claim.</strong> Answer the question with a claim that says how much industrialization changed people's lives, and for whom. Avoid &quot;it changed a lot&quot; without saying how or for whom.</li>
-                    <li style="margin: 0 0 6px 0;"><strong>2: Evidence of change.</strong> Give one specific piece of evidence that shows a change, and explain what it shows.</li>
-                    <li style="margin: 0 0 6px 0;"><strong>3: Evidence of continuity.</strong> Give one specific piece of evidence that shows something stayed the same, and explain what it shows.</li>
-                    <li style="margin: 0 0 6px 0;"><strong>4: Your reasoning.</strong> Explain why your evidence supports your claim. Which mattered more for the people you wrote about, the change or the continuity, and why? <em>(Not on a short Wednesday.)</em></li>
+                    <li style="margin: 0 0 6px 0;"><strong>Step 1: Your claim.</strong> Answer the question with a claim that says how much industrialization changed people's lives, and for whom. Avoid &quot;it changed a lot&quot; without saying how or for whom.</li>
+                    <li style="margin: 0 0 6px 0;"><strong>Step 2: Evidence of change.</strong> Give one specific piece of evidence that shows a change, and explain what it shows.</li>
+                    <li style="margin: 0 0 6px 0;"><strong>Step 3: Evidence of continuity.</strong> Give one specific piece of evidence that shows something stayed the same, and explain what it shows.</li>
+                    <li style="margin: 0 0 6px 0;"><strong>Step 4: Your reasoning.</strong> Explain why your evidence supports your claim. Which mattered more for the people you wrote about, the change or the continuity, and why? <em>(Not on a short Wednesday.)</em></li>
                 </ul>
             </td>
         </tr>
@@ -458,7 +458,7 @@ ASCII only, and labeled by content (`CANVAS-BUILD-GUIDE.md`, Section 2). Points 
                     <li style="margin: 0 0 6px 0;">Open today's story page: <a href="https://behistorical.com/stories/industrial-city.html?short=1">Who Gained From the Industrial City?</a>.</li>
                     <li style="margin: 0 0 6px 0;">Complete the warm-up, the reading, and the partner work in class. These are not turned in.</li>
                     <li style="margin: 0 0 6px 0;">Write your argument on the story page, on your own.</li>
-                    <li style="margin: 0 0 6px 0;">Press <strong>Copy my argument for Canvas</strong>, paste it into the Text Entry box below, check that every part arrived, and submit.</li>
+                    <li style="margin: 0 0 6px 0;">Press <strong>Copy my argument for Canvas</strong>, paste it into the Text Entry box below, check that every step arrived, and submit.</li>
                 </ol>
             </td>
         </tr>
@@ -470,9 +470,9 @@ ASCII only, and labeled by content (`CANVAS-BUILD-GUIDE.md`, Section 2). Points 
                 <p style="font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif; font-size: 15px; line-height: 1.55; color: #151718; margin: 0 0 10px;"><strong>Evaluate the extent to which industrialization changed people's lives between 1750 and 1900.</strong></p>
                 <p style="font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif; font-size: 15px; line-height: 1.55; color: #151718; margin: 0 0 10px;">Short Wednesday version. Open the story page with this link: <a href="https://behistorical.com/stories/industrial-city.html?short=1">Who Gained From the Industrial City?</a>. Answer <strong>Steps 1, 2, and 3</strong> only.</p>
                 <ul style="margin: 0 0 0 18px; padding: 0; font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif; font-size: 15px; line-height: 1.5; color: #151718;">
-                    <li style="margin: 0 0 6px 0;"><strong>1: Your claim.</strong> Answer the question with a claim that says how much industrialization changed people's lives, and for whom. Avoid &quot;it changed a lot&quot; without saying how or for whom.</li>
-                    <li style="margin: 0 0 6px 0;"><strong>2: Evidence of change.</strong> Give one specific piece of evidence that shows a change, and explain what it shows.</li>
-                    <li style="margin: 0 0 6px 0;"><strong>3: Evidence of continuity.</strong> Give one specific piece of evidence that shows something stayed the same, and explain what it shows.</li>
+                    <li style="margin: 0 0 6px 0;"><strong>Step 1: Your claim.</strong> Answer the question with a claim that says how much industrialization changed people's lives, and for whom. Avoid &quot;it changed a lot&quot; without saying how or for whom.</li>
+                    <li style="margin: 0 0 6px 0;"><strong>Step 2: Evidence of change.</strong> Give one specific piece of evidence that shows a change, and explain what it shows.</li>
+                    <li style="margin: 0 0 6px 0;"><strong>Step 3: Evidence of continuity.</strong> Give one specific piece of evidence that shows something stayed the same, and explain what it shows.</li>
                 </ul>
             </td>
         </tr>
