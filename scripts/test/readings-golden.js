@@ -601,8 +601,16 @@ const accepted = new Set();
 const failures = [];
 console.log(`\n${W}Unit readings, content preserved${X} ${D}(${fromDisk ? 'baseline: files on disk' : 'baseline: committed fixture'})${X}\n`);
 
+// A combined lesson (scripts/lib/combined-lessons.js) is new writing: there is
+// no hand-authored original to preserve, so this check has nothing to compare
+// it with. It is named here rather than skipped in silence. Its review is the
+// independent reviewer loop, and its CED coverage is ced-source.test.js.
+const { combinedLesson } = require('../lib/combined-lessons');
+const newCombined = [];
+
 for (const topic of allTopics()) {
   const rel = `${topic.unitDir}/${topic.sourceFile}`;
+  if (combinedLesson(topic.topicKey)) { newCombined.push(`${topic.topicKey} (${combinedLesson(topic.topicKey).label})`); continue; }
   let before;
   if (fromDisk) {
     const p = path.join(ROOT, rel);
@@ -661,6 +669,7 @@ for (const f of failures) {
 }
 
 console.log(`\n${'─'.repeat(60)}`);
+for (const c of newCombined) console.log(`${Y}Not compared:${X} ${D}combined lesson ${c} is new writing with no original; ced-source.test.js and the reviewer loop cover it.${X}`);
 if (accepted.size) {
   console.log(`${Y}Deliberate changes since the originals:${X}`);
   for (const why of accepted) console.log(`  ${D}${why}${X}`);

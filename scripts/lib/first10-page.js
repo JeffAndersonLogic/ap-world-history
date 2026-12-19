@@ -4,6 +4,7 @@ const fs = require('fs');
 const path = require('path');
 const { CAPTURE_BLOCK } = require('./first10-capture-block');
 const { TRIAL_CLASS, usesLabelTrial, trialLinks } = require('./label-typography-trial');
+const { combinedLesson } = require('./combined-lessons');
 
 function esc(value) {
   return String(value == null ? '' : value)
@@ -71,10 +72,15 @@ function renderFirst10Page(options) {
 
 
   const bandTitleHtml = titleHtml || `<em>${esc(title)}</em>`;
-  const subtitleLine = headerSubtitle || `Topic ${esc(topicId)}, ${esc(title)} &nbsp;|&nbsp; AP World History: Modern`;
-  const documentTitle = docTitle || `BeHistorical — Module 02 | First &amp; 10 | Topic ${esc(topicId)} ${esc(title)}`;
-  const storedLabel = topicLabel || `Topic ${esc(topicId)}: ${esc(title)}`;
-  const footNote = footerNote || `Topic ${esc(topicId)}, ${esc(title)}`;
+  // A combined lesson (scripts/lib/combined-lessons.js) is named by its label,
+  // never by its internal id; topicId stays the storage key. Every other
+  // reading gets "Topic <id>" exactly as before.
+  const combined = combinedLesson(topicId);
+  const named = combined ? esc(combined.label) : `Topic ${esc(topicId)}`;
+  const subtitleLine = headerSubtitle || `${named}, ${esc(title)} &nbsp;|&nbsp; AP World History: Modern`;
+  const documentTitle = docTitle || `BeHistorical — Module 02 | First &amp; 10 | ${named} ${esc(title)}`;
+  const storedLabel = topicLabel || `${named}: ${esc(title)}`;
+  const footNote = footerNote || `${named}, ${esc(title)}`;
   const prev = navPrev || { label: '← Map &amp; Geography', href: lessonHref };
   const next = navNext || { label: 'Content Delivery →', href: `${lessonHref}#lecture` };
   const bandSkills = skillTagList || skills;
@@ -101,7 +107,7 @@ function renderFirst10Page(options) {
       : `AP Thinking, ${esc(section.skill || skills[index] || skills[0])}`;
     const calloutBody = (section.callout && section.callout.html)
       ? section.callout.html
-      : esc(section.coaching || `Connect this section to the Topic ${topicId} learning objective with specific evidence and an explained relationship.`);
+      : esc(section.coaching || `Connect this section to the ${combined ? `${combined.label} learning objectives` : `Topic ${topicId} learning objective`} with specific evidence and an explained relationship.`);
     return `
     <section class="section">
       <span class="section-number">${section.number != null ? section.number : index + 1}</span>

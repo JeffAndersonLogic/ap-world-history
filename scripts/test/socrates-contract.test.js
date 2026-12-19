@@ -221,8 +221,10 @@ console.log('\nPer-topic context block completeness');
 const spine = fs.readFileSync(path.join(DOCS, 'socrates-course-spine.md'), 'utf8');
 const entries = spine.split(/^## /m).slice(1);
 
-if (entries.length !== 77) fail(`spine has ${entries.length} topic entries, expected 77`);
-else ok('spine covers all 77 topics');
+// One entry per lesson, read off the lesson files (scripts/lib/course-inventory.js).
+const expectedEntries = require('../lib/course-inventory').courseLessonCount();
+if (entries.length !== expectedEntries) fail(`spine has ${entries.length} topic entries, expected ${expectedEntries}, one per lesson`);
+else ok(`spine covers all ${expectedEntries} lessons`);
 
 let incomplete = 0;
 for (const e of entries) {

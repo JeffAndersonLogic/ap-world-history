@@ -2110,6 +2110,48 @@ window.BH_SYNC_CONFIG = Object.freeze({
 })(typeof window !== 'undefined' ? window : globalThis);
 // ── END INLINED SYNC ────────────────────────────────────────────────────────
 
+// ── BEGIN INLINED COMBINED LESSONS ──────────────────────────────────────────
+//
+// Derived from scripts/lib/combined-lessons.js by
+// scripts/build-combined-lessons.js. Do not hand-edit: the offline suite
+// re-derives this block and fails the push on drift. Register a combined
+// lesson there and rebuild.
+const BH_COMBINED_LESSONS = {
+  "5.57": {
+    "label": "Topics 5.5 and 5.7",
+    "short": "5.5 + 5.7",
+    "topics": [
+      "5.5",
+      "5.7"
+    ],
+    "closing": null
+  },
+  "5.89": {
+    "label": "Topics 5.8 and 5.9, with 5.10",
+    "short": "5.8 + 5.9 + 5.10",
+    "topics": [
+      "5.8",
+      "5.9"
+    ],
+    "closing": "5.10"
+  }
+};
+// ── END INLINED COMBINED LESSONS ────────────────────────────────────────────
+
+// The topic as a student reads it. A combined lesson, one page teaching two CED
+// topics (scripts/lib/combined-lessons.js), shows its label with every topic
+// number in it, never its internal id; every other page
+// shows meta.topic exactly as before. Storage keys keep using meta.topic.
+function combinedLessonEntry() {
+  const id = String((L && L.meta && L.meta.topic) || '').replace(/^Topic\s+/i, '').trim();
+  return Object.prototype.hasOwnProperty.call(BH_COMBINED_LESSONS, id) ? BH_COMBINED_LESSONS[id] : null;
+}
+
+function topicDisplayLabel() {
+  const entry = combinedLessonEntry();
+  return entry ? entry.label : String((L && L.meta && L.meta.topic) || '');
+}
+
 function sanitizeImageUrl(url) {
   const value = String(url || '').trim();
   if (!value) return '';
@@ -2228,10 +2270,10 @@ function applyKeyConceptLabels() {
 
 if (L) {
   applyKeyConceptLabels();
-  document.title = `BeHistorical | AP World ${L.meta.topic} ${L.meta.title}`;
-  byId('lesson-title').textContent = `${L.meta.topic}, ${L.meta.title}`;
+  document.title = `BeHistorical | AP World ${topicDisplayLabel()} ${L.meta.title}`;
+  byId('lesson-title').textContent = `${topicDisplayLabel()}, ${L.meta.title}`;
   byId('lesson-subtitle').textContent = L.meta.subtitle;
-  byId('footer-topic-label').textContent = `${L.meta.topic}, ${L.meta.title} · Think Like a Historian.`;
+  byId('footer-topic-label').textContent = `${topicDisplayLabel()}, ${L.meta.title} · Think Like a Historian.`;
   byId('lecture-title').textContent = L.lecture.title || 'Concept Cards';
   byId('lecture-intro').textContent = L.lecture.intro || 'Use these cards from the main page. Each card opens a projection-friendly pop-up with enlarged content and a related visual.';
 
@@ -3091,7 +3133,7 @@ function openYukichi(id) {
 function renderCheckpoint(cp, id) {
   if (!cp) return '<p>Checkpoint data not found.</p>';
   const msMode = cp.magicSchoolMode || (id === 'checkpoint-one-response' ? 'Checkpoint 1' : 'Checkpoint 2');
-  const topic = (L && L.meta && L.meta.topic) ? L.meta.topic : 'Topic';
+  const topic = (L && L.meta && L.meta.topic) ? topicDisplayLabel() : 'Topic';
   const cpMsDefault = (L && L.meta && L.meta.feedbackToolUrl) || 'https://student.magicschool.ai/s/login?joinCode=czwb9Q';
   const msUrl = (typeof window !== 'undefined' && window.BHClassroom)
     ? window.BHClassroom.resolveMagicSchoolUrl(cpMsDefault)
@@ -3226,7 +3268,7 @@ function generateCheckpointPrompt(responseId) {
   // is what took the graded eval from 75% to 89% on the rubric and from 81% to
   // 100% on the mechanical checks. See docs/socrates/socrates-paste-contract.md.
   const prompt = BH_COACH.buildCoachPrompt({
-    topic: String(topic).replace(/^Topic\s+/i, ''),
+    topic: String(topic).replace(/^Topics?\s+/i, ''),
     module: msMode,
     title: topicTitle,
     span: BH_COACH.unitPeriod(topic),
@@ -4008,8 +4050,9 @@ function workTopicId() {
 function workHeading() {
   const id = workTopicId();
   const title = (L.meta && L.meta.title) || '';
+  const combined = combinedLessonEntry();
   return {
-    line1: 'AP World History' + (id ? ', Topic ' + id : ''),
+    line1: 'AP World History' + (combined ? ', ' + combined.label : (id ? ', Topic ' + id : '')),
     line2: title
   };
 }

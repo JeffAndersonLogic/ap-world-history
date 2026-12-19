@@ -63,6 +63,7 @@ const { cohort: lookupCohort } = require('./lib/cohorts.js');
 const { unitModules, foundationsModules } = require('./lib/module-list.js');
 const { renderPastePage, anchorFor } = require('./lib/canvas-paste-page.js');
 const { partLabel, pickNumbered, partProblems } = require('./lib/topic-parts');
+const { dayDisplay, combinedLesson } = require('./lib/combined-lessons');
 
 const ROOT = path.resolve(__dirname, '..');
 const OUT = path.join(ROOT, 'docs', 'canvas', 'calendar-events.md');
@@ -207,6 +208,10 @@ const OVERVIEWS = {
   '5.3': "Even before Paris argued about rights, a different revolution had begun in Britain: a change in how things were made. Today you find out why it began there. Nature gave Britain coal, iron, and water close together, and a shortage of wood that pushed it to coal. People built the rest: better farms, growing towns, laws that protected property, cotton from abroad, and money to invest. Then you see what the factory changed: it put the work in one place and gave each worker one small job.",
   '5.4': "The factory did not stay in Britain. Today you follow where it went and what carried it there: skilled people like Samuel Slater, who built spinning machines in America from memory, then British machines and investors' money, to other parts of Europe, the United States, Russia, and Japan. Then you find out what happened to India and China, which made most of the world's goods in 1750. They kept making cloth and ships, but their share of the world's goods shrank.",
   '5.5': "Factories needed power, and most coal was still burned for heat. Today you follow how machines unlocked the energy stored in coal and then oil, from Newcomen's mine pump and Watt's engine to the first cars. Then you see what that energy made: cheap steel, new dyes, electric power, and precise machines. Finally you trace how railroads, steamships, and the telegraph reached the middle of continents, and how that led to more trade and more migration.",
+  // Day 1 of the January 2027 pilot: the 5.6 lesson, opened by a short check
+  // on 5.4 (scripts/lib/day-plans.js). Found by its short form, which a day
+  // naming two topic numbers looks up before its own topic number.
+  '5.4 + 5.6': "Class opens with a quick look back at Topic 5.4: where factory methods spread from Britain, and which parts of the world made a larger or a smaller share of the world's goods between 1750 and 1900. Then the lesson is Topic 5.6. Most early factories were built by private owners, but a few governments decided not to wait. Today you follow two of them. In Egypt, Muhammad Ali used the money from cotton to build state mills that supplied his army, until European pressure, missing coal, and forced labor closed most of them. In Japan, Perry's warships pushed a new government to reform the country, build railways and silk mills, and sell them to private companies, and Japan became a regional power. Then you find the pattern the two share, and the difference in what happened.",
   '5.6': "Most early factories were built by private owners, but a few governments decided not to wait. Today you follow two of them. In Egypt, Muhammad Ali used the money from cotton to build state mills that supplied his army, until European pressure, missing coal, and forced labor closed most of them. In Japan, Perry's warships pushed a new government to reform the country, build railways and silk mills, and sell them to private companies, and Japan became a regional power. Then you find the pattern the two share, and the difference in what happened.",
   '5.7': "Factories made more goods than ever, and between 1750 and 1900 the world around them changed. Today you follow three changes: Britain dropped its old trade rules for free trade, partly because of Adam Smith's ideas; new tools such as limited liability, stock markets, and banks let businesses like HSBC and Lever's soap company work across borders; and goods became cheaper and more varied, raising living standards for some. Then you connect one change to another, and find what stayed the same.",
   '5.8': "Industry made some people rich and left many working long hours for little pay, and it made a few countries strong enough to push others around. Today you follow the people who called for change: workers who formed unions and parties, thinkers like Karl Marx who imagined a different society, reformers and governments who changed laws, and the Ottoman and Qing governments, which tried to modernize while people inside resisted. You will also practice sourcing: who made a source, why, and for whom.",
@@ -438,6 +443,9 @@ function buildIndex() {
     const key = String(data.meta.topic || '').replace(/^Topic\s*/i, '').trim();
     if (!key) continue;
     const unitNum = (key.match(/^(\d+)/) || [, ''])[1];
+    // A combined lesson is named by its label, never its internal id
+    // (scripts/lib/combined-lessons.js).
+    const combined = combinedLesson(key);
     index.set(key.toLowerCase(), {
       key,
       unit: data.meta.unit || '',
@@ -448,7 +456,7 @@ function buildIndex() {
       modules: unitModules(data),
       moduleDescs: deriveModuleDescs(data),
       href: `${BASE_URL}/unit-${unitNum}/${name.replace(/^lesson-/, 'lesson-').replace(/\.js$/, '.html')}`,
-      linkText: `Topic ${key} - ${data.meta.title || ''}`
+      linkText: `${combined ? combined.label : `Topic ${key}`} - ${data.meta.title || ''}`
     });
   }
 
@@ -1051,11 +1059,16 @@ function build() {
       warn(`${entry.date}: homework with no later ${entry.cohort} meeting, so it carries no due date.`);
     }
 
+    // A day naming more than one topic number (a combined lesson, or a day
+    // opening with a check on another topic) is titled with all of them.
+    const display = found ? dayDisplay(entry) : { paired: false };
+
     days.push({
       date: entry.date,
       cohort: c,
       courseName,
       code,
+      display,
       isTopicDay,
       unit: entry.unit || (found ? found.unit : ''),
       title: entry.topicTitle || (found ? found.title : ''),
@@ -1092,7 +1105,10 @@ function build() {
     const eventKey = day.part ? `${day.code}|${day.part}` : day.code;
     let topic = byCode.get(eventKey);
     if (!topic) {
-      let overview = (day.part && OVERVIEWS[`${day.code} Day ${day.part}`]) || OVERVIEWS[day.code];
+      const paired = day.display.paired;
+      const named = paired ? day.display.label : `Topic ${day.code}`;
+      let overview = (day.part && OVERVIEWS[`${day.code} Day ${day.part}`]) ||
+        (paired && OVERVIEWS[day.display.short]) || OVERVIEWS[day.code];
       if (!overview) {
         overview = day.title || day.code ? esc((index.get(String(day.code).toLowerCase()) || {}).subtitle || '') : '';
         warn(`${day.code}: no OVERVIEW prose written. Falling back to the lesson subtitle; add an entry to OVERVIEWS in scripts/build-canvas-events.js.`);
@@ -1102,16 +1118,19 @@ function build() {
         courseName: day.courseName,
         unit: day.unit,
         title: day.title,
+        paired,
+        short: paired ? day.display.short : day.code,
         heading: day.isTopicDay
-          ? `Topic ${day.code}${day.partLabel ? ', ' + day.partLabel : ''}${day.title ? ': ' + day.title : ''}`
+          ? `${named}${day.partLabel ? ', ' + day.partLabel : ''}${day.title ? ': ' + day.title : ''}`
           : (day.title || day.code),
         part: day.part,
         partLabel: day.partLabel,
-        topicHeading: day.isTopicDay ? `Topic ${day.code}${day.title ? ': ' + day.title : ''}` : (day.title || day.code),
+        topicHeading: day.isTopicDay ? `${named}${day.title ? ': ' + day.title : ''}` : (day.title || day.code),
         targetsAll: day.targetsAll,
         criteriaAll: day.criteriaAll,
         overview,
-        assignmentOverview: ASSIGNMENT_OVERVIEWS[day.code] || (day.part && OVERVIEWS[day.code]) || overview,
+        assignmentOverview: (paired && ASSIGNMENT_OVERVIEWS[day.display.short]) || ASSIGNMENT_OVERVIEWS[day.code] ||
+          (day.part && OVERVIEWS[day.code]) || overview,
         targets: day.targets,
         criteria: day.criteria,
         modules: day.modules,
@@ -1255,7 +1274,7 @@ function build() {
     out.push(`## ${topic.heading}`);
     out.push('');
     // A day with no topic number (a work day, an exam) has its title as its code; say it once.
-    const eventTitle = `APW - ${topic.code}${topic.part ? ' Day ' + topic.part : ''}${topic.title && topic.title !== topic.code ? ' - ' + topic.title : ''}`;
+    const eventTitle = `APW - ${topic.paired ? topic.short : topic.code}${topic.part ? ' Day ' + topic.part : ''}${topic.title && topic.title !== topic.code ? ' - ' + topic.title : ''}`;
     out.push(`**Event title:** \`${eventTitle}\``);
     out.push('');
     out.push('**Assign to, one row per section:**');
@@ -1274,7 +1293,7 @@ function build() {
     eventEntries.push({
       anchor: anchorFor(topic.part ? `${topic.code}-day-${topic.part}` : topic.code),
       unit: topic.unit,
-      navLabel: topic.part ? `${topic.code} Day ${topic.part}` : /^(\d+\.\d+|F\d+)$/i.test(topic.code) ? topic.code : topic.heading,
+      navLabel: topic.part ? `${topic.short || topic.code} Day ${topic.part}` : topic.paired ? topic.short : /^(\d+\.\d+|F\d+)$/i.test(topic.code) ? topic.code : topic.heading,
       heading: topic.heading,
       titleLabel: 'Event title',
       title: eventTitle,
@@ -1449,7 +1468,7 @@ function build() {
   for (const topic of built) {
     asg.push(`## ${topic.heading}`);
     asg.push('');
-    asg.push(`**Topic:** \`${topic.code}\`  **Full title:** ${topic.title || '(none)'}`);
+    asg.push(`**Topic:** \`${topic.code}\`${topic.paired ? ` (${topic.short})` : ''}  **Full title:** ${topic.title || '(none)'}`);
     asg.push('');
     const requiredLine = `${topic.required.length} of ${topic.modules.length} modules, ` +
       `${topic.required.map((m) => m.number).join(', ')}` +
@@ -1473,7 +1492,7 @@ function build() {
     assignmentEntries.push({
       anchor: anchorFor(topic.code),
       unit: topic.unit,
-      navLabel: /^(\d+\.\d+|F\d+)$/i.test(topic.code) ? topic.code : topic.heading,
+      navLabel: topic.paired ? topic.short : /^(\d+\.\d+|F\d+)$/i.test(topic.code) ? topic.code : topic.heading,
       heading: topic.heading,
       meta: [['Required', requiredLine],
         ['Assignment name', 'Not generated: it must match PowerSchool character for character. See Section 2 of CANVAS-BUILD-GUIDE.md.']],

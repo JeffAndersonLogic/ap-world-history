@@ -118,7 +118,9 @@ if (documentedShape === 0) failures.push('negative control: no topic uses the do
 if (preFixBroken !== documentedShape) {
   failures.push(`negative control: pre-fix renderer failed ${preFixBroken} topics, expected ${documentedShape}`);
 }
-if (checked < 71) failures.push(`only ${checked} unit lessons checked, expected 71`);
+// Every unit lesson, read off the data files (scripts/lib/course-inventory.js).
+const expectedUnit = require('../lib/course-inventory').unitLessonCount();
+if (checked < expectedUnit) failures.push(`only ${checked} unit lessons checked, expected ${expectedUnit}`);
 
 if (failures.length) {
   console.error(`besurreal-render: ${failures.length} failure(s)`);

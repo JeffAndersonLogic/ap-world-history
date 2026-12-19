@@ -483,7 +483,15 @@ sectionDone(`${fDataFiles.length} foundations data files`);
 // What the README's "Current build" section is allowed to claim. Filled by the
 // sections that already count these things, so the front of the repository
 // cannot state a figure nothing produced. See the last section in this file.
-const INVENTORY = { unitTopics: dataFiles.length, foundations: fDataFiles.length };
+// A combined lesson (scripts/lib/combined-lessons.js) is a lesson stack but not
+// an AP topic of its own, so it is counted on its own line.
+const COMBINED_IDS = new Set(require('./lib/combined-lessons').combinedLessons().map(e => e.id));
+const isCombinedData = f => { const m = path.basename(f).match(/^lesson-(\d+)-(\d+)-/); return !!(m && COMBINED_IDS.has(`${m[1]}.${m[2]}`)); };
+const INVENTORY = {
+  unitTopics: dataFiles.filter(f => !isCombinedData(f)).length,
+  combined: dataFiles.filter(isCombinedData).length,
+  foundations: fDataFiles.length
+};
 
 // 5b. Foundations 10-module structure
 section('Foundations renderer, 10-module standard');
@@ -2012,6 +2020,7 @@ section('README current inventory');
   } else {
     const claims = [
       ['unitTopics', `<!--count:unit-topics-->${INVENTORY.unitTopics}`, 'AP topic lesson stacks'],
+      ['combined', `<!--count:combined-lessons-->${INVENTORY.combined}`, 'combined lesson stacks'],
       ['foundations', `<!--count:foundations-->${INVENTORY.foundations}`, 'Foundations topic stacks'],
       ['scenarios', `<!--count:linked-scenarios-->${INVENTORY.scenarios}`, 'BeInTheRoom scenarios linked from a lesson']
     ];
@@ -2026,7 +2035,7 @@ section('README current inventory');
       }
     }
   }
-  sectionDone(`README inventory matches this run: ${INVENTORY.unitTopics} unit topics, ${INVENTORY.foundations} Foundations stacks, ${INVENTORY.scenarios} linked scenarios`);
+  sectionDone(`README inventory matches this run: ${INVENTORY.unitTopics} unit topics, ${INVENTORY.combined} combined lessons, ${INVENTORY.foundations} Foundations stacks, ${INVENTORY.scenarios} linked scenarios`);
 }
 
 // ── Summary ───────────────────────────────────────────────────────────────────

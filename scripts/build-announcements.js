@@ -26,6 +26,7 @@ const fs = require('fs');
 const path = require('path');
 const { COHORTS, cohort: lookupCohort, nextCohortKey } = require('./lib/cohorts.js');
 const { unitModules, foundationsModules } = require('./lib/module-list.js');
+const { dayDisplay, combinedLesson } = require('./lib/combined-lessons.js');
 
 const ROOT = path.resolve(__dirname, '..');
 const OUT = path.join(ROOT, 'assets', 'data', 'announcements.js');
@@ -399,11 +400,24 @@ function main() {
       if (!h.due) h.due = due;
     }
 
+    /* A day that names more than one topic number, a combined lesson or a day
+       that opens with a check on another topic, shows the numbers in front of
+       its title ("5.4 + 5.6 · ..."), so a student reading the wall sees both.
+       The numbers come from scripts/lib/combined-lessons.js, never from the
+       title, and a one-topic day prints exactly as before. */
+    const display = dayDisplay(entry);
+    for (const n of display.numbers) {
+      if (n !== wanted && !index.get(n.toLowerCase()) && !combinedLesson(n)) {
+        problems.push(`${entry.date}: opensWith names topic "${n}", which has no lesson data`);
+      }
+    }
+    const title = (entry.topicTitle || (found ? found.title : '')) + (entry.part ? ', ' + partLabel(entry, calendar) : '');
+
     days.push({
       date: entry.date,
       cohort: entry.cohort || '',
       unit: entry.unit || (found ? found.unit : ''),
-      topic: (entry.topicTitle || (found ? found.title : '')) + (entry.part ? ', ' + partLabel(entry, calendar) : ''),
+      topic: display.paired ? `${display.short} · ${title}` : title,
       targets,
       criteria,
       modules,

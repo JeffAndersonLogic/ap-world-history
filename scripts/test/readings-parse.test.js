@@ -60,11 +60,15 @@ const files = readingFiles();
 let failures = 0;
 let blocks = 0;
 
-if (files.length !== 77) {
-  console.error(`  FAIL expected 77 readings, found ${files.length}`);
+// One reading per lesson, read off the lesson files rather than typed, so a
+// new lesson (a combined lesson, scripts/lib/combined-lessons.js) moves the
+// denominator with it and a missing reading still fails.
+const expectedReadings = require('../lib/course-inventory').courseLessonCount();
+if (files.length !== expectedReadings) {
+  console.error(`  FAIL expected ${expectedReadings} readings, one per lesson, found ${files.length}`);
   failures++;
 } else {
-  console.log(`  ok   found all 77 readings`);
+  console.log(`  ok   found all ${expectedReadings} readings, one per lesson`);
 }
 
 for (const rel of files) {
