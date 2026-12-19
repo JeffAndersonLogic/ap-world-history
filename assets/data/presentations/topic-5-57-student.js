@@ -458,7 +458,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "timeline-lanes",
       "eyebrow": "V · New Rules for Trade · Others Follow, for a While",
       "title": "Others followed, for a while.",
-      "footer": "Cheap grain by rail and ship pushed Britain toward free trade and Germany back away from it.",
+      "footer": "In the late 1870s cheap grain by rail and ship pushed Germany back to tariffs. Britain kept free trade.",
       "kc": "KC-5.1.III.A",
       "template": {
         "range": [
@@ -716,9 +716,9 @@ window.BEHISTORICAL_STUDENT_DECK = {
         ],
         "links": [
           "so",
-          "so",
           "and",
-          "which led to"
+          "and",
+          "so"
         ]
       }
     },

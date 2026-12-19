@@ -167,7 +167,9 @@ const imgLines = sel => [...document.querySelectorAll(sel)].map(i => `[IMG src=$
   let canvas = '';
   for (const f of ['docs/canvas/assignments.md', 'docs/canvas/calendar-events.md']) {
     const s = fs.existsSync(path.join(ROOT, f)) ? fs.readFileSync(path.join(ROOT, f), 'utf8') : '';
-    const i = s.indexOf(`## Topic ${topic}:`);
+    // A combined lesson's Canvas heading is its label ("## Topics 5.5 and 5.7:").
+    const combined = require('./lib/combined-lessons').combinedLesson(topic);
+    const i = s.indexOf(combined ? `## ${combined.label}:` : `## Topic ${topic}:`);
     if (i < 0) continue;
     const j = s.indexOf('\n## Topic', i + 5);
     canvas += `\n===== ${f}\n` + strip(s.slice(i, j < 0 ? undefined : j));

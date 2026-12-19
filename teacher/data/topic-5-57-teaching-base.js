@@ -1266,7 +1266,7 @@ window.BEHISTORICAL_TEACHING = {
       "eyebrow": "V · New Rules for Trade · Others Follow, for a While",
       "kc": "KC-5.1.III.A",
       "title": "Others followed, for a while.",
-      "footer": "Cheap grain by rail and ship pushed Britain toward free trade and Germany back away from it.",
+      "footer": "In the late 1870s cheap grain by rail and ship pushed Germany back to tariffs. Britain kept free trade.",
       "template": {
         "range": [
           1840,
@@ -1331,7 +1331,7 @@ window.BEHISTORICAL_TEACHING = {
           "The change spread: the Cobden-Chevalier Treaty of 23 January 1860 cut tariffs between Britain and France, and was the first of a series of \"most favoured nation\" treaties Britain negotiated in the 1860s, which were widely copied across Europe (Encyclopedia.com; Wikipedia, citing Nye, Irwin, and O'Rourke and Williamson).",
           "Germany was not one country until 1871: in the 1860s its states, joined in a customs union (the Zollverein) led by Prussia, kept tariffs low (grain duties were abolished in 1853). And partly reversed: from 1879 Germany put duties on grain and livestock, after cheap American and Russian grain drove prices down, and on iron, after a slump that began in 1873 (Wikipedia, \"German tariff of 1879\"; Britannica as quoted). The United States' Morrill Tariff of 1861 \"began a long period of protectionism that lasted until 1913\"; the McKinley Tariff of 1890 raised average duties to about 49 percent.",
           "Britain stayed with free trade through 1900. This slide is the \"carried on\" of the trade row: tariffs did not disappear.",
-          "The join between the two topics: the same railways and ships that closed the wheat price gap (section IV) brought the cheap American and Russian grain that German farmers asked to be protected from in 1879. Technology pushed one country toward free trade and another away from it."
+          "The join between the two topics: the same railways and ships that closed the wheat price gap (section IV) brought the cheap American and Russian grain that German farmers asked to be protected from in 1879. Britain, which had repealed its Corn Laws in 1846, decades before this grain arrived, kept free trade and its cheap bread; Germany protected its farmers. The same technology met two different policies."
         ],
         "ask": "What is the continuity on this slide?",
         "listenFor": "Tariffs never disappeared: the United States kept them high, and Germany brought them back. That is a reversal in Germany and a continuity in America.",
@@ -1656,9 +1656,9 @@ window.BEHISTORICAL_TEACHING = {
         ],
         "links": [
           "so",
-          "so",
           "and",
-          "which led to"
+          "and",
+          "so"
         ]
       },
       "notes": {
@@ -1672,7 +1672,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         "land": [
           "The retelling slide: both topics as one chain of causes. Ask students to close their notes and redraw it, five boxes and the arrows, then compare with the slide.",
-          "Point to the Key Concepts: the first box is KC-5.1.I.B and KC-5.1.I.E, the second KC-5.1.IV, the third KC-5.1.III.A, the fourth KC-5.1.III.B, the fifth KC-5.1. The arrows are causes (5.5's reasoning move); the footer is the continuity (5.7's).",
+          "Point to the Key Concepts: the first box is KC-5.1.I.B and KC-5.1.I.E, the second KC-5.1.IV, the third KC-5.1.III.A, the fourth KC-5.1.III.B, the fifth KC-5.1. The arrows from power to reach and from money to goods are causes (5.5's reasoning move); rules and money grew beside the reach, which is why their arrows say \"and\": free trade came in 1846 for its own reasons (Smith, manufacturers, the famine), then let the cheap grain that railways and steamships carried reach British families. The footer is the continuity (5.7's).",
           "The key link is new money: railways and steamship lines cost more than families could pay, so limited liability and stock markets let thousands of investors pay for them, and businesses grew across borders.",
           "Correct the myths here if they come up, naming the opposite mistake each time. \"Watt invented the steam engine\": Newcomen's engine pumped mines from 1712; Watt made engines use far less coal and turn wheels (do not swing to \"Watt changed nothing\"). \"By 1900 the world ran on electricity and cars\": motors gave under 5 percent of American factory power in 1899 and the United States had about 8,000 cars in 1900 (do not swing to \"electricity did not matter\": it was new and growing). \"Adam Smith said government should do nothing\": he gave it three duties (do not swing to \"Smith wanted government to steer trade\"). \"Free trade won everywhere\": Germany went back to tariffs in 1879 and the United States kept them (do not swing to \"nothing changed\": Britain repealed the Corn Laws). \"Industry made everyone richer\": the CED says \"for some\" (do not swing to \"no one gained\")."
         ],

@@ -167,7 +167,7 @@ module.exports = {
         ],
         "callout": {
           "label": "AP Thinking, Continuity and Change",
-          "raw": "<p><strong>Changed, and continued.</strong> Western Europe <em>began</em> to move from mercantilism to free trade. Britain changed and stayed changed; Germany changed and then went back; the United States kept its tariffs. The same new technology, cheap grain by rail and ship, pushed Britain toward free trade and pushed Germany away from it.</p>"
+          "raw": "<p><strong>Changed, and continued.</strong> Western Europe <em>began</em> to move from mercantilism to free trade. Britain changed and stayed changed; Germany changed and then went back; the United States kept its tariffs. When cheap grain by rail and ship arrived in the late 1870s, Britain, which had dropped its Corn Laws in 1846, let it in, and Germany put up tariffs against it: the same new technology met two different rules.</p>"
         }
       },
       {
