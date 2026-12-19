@@ -3895,6 +3895,96 @@ deleted row in the schedule and every affected date moves with it.
 </table>
 ```
 
+## Topics 5.8 and 5.9, with 5.10: Industrial Society and Calls for Change
+
+**Event title:** `APW - 5.8 + 5.9 + 5.10 - Industrial Society and Calls for Change`
+
+**Assign to, one row per section:**
+
+| Section | Taught | Work due |
+| --- | --- | --- |
+| Green Day | Monday, January 11 | no later meeting |
+| Silver Day | Tuesday, January 12 | no later meeting |
+
+```html
+<div style="background-color: #1a1c1d; border-top: 4px solid #c9a46a; padding: 14px 18px; color: #f5f0e7;">
+    <img src="https://behistorical.com/assets/logos/behistorical-wordmark-light.png" alt="BeHistorical" style="display: block; height: 30px; width: auto; max-width: 100%; border: 0;">
+    <div style="font-family: Montserrat, Arial, Helvetica, sans-serif; font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: #c9a46a; padding-top: 4px;">AP World History &middot; Unit 5: Revolutions</div>
+    <div style="font-family: Cinzel, 'Trajan Pro', Georgia, serif; font-size: 17px; font-weight: bold; color: #f5f0e7; padding-top: 6px;">Topics 5.8 and 5.9, with 5.10: Industrial Society and Calls for Change</div>
+    <div style="padding-top: 10px; font-family: Montserrat, Arial, Helvetica, sans-serif; font-size: 13px; color: #f5f0e7;">
+        <span style="display: inline-block; padding-right: 22px;"><span style="display: inline-block; width: 22px; height: 22px; line-height: 20px; text-align: center; border: 2px solid #2F5C46; border-radius: 50%; background-color: #2F5C46; color: #1a1c1d; font-family: Montserrat, Arial, Helvetica, sans-serif; font-weight: bold; font-size: 12px; vertical-align: middle;">G</span><span style="padding-left: 8px; font-weight: bold; letter-spacing: 0.12em; text-transform: uppercase; color: #7FB496;">Green Day</span><span style="padding-left: 8px; color: #f5f0e7;">Monday, January 11</span></span>
+        <span style="display: inline-block; padding-right: 22px;"><span style="display: inline-block; width: 22px; height: 22px; line-height: 20px; text-align: center; border: 2px solid #8A9298; border-radius: 50%; background-color: transparent; color: #8A9298; font-family: Montserrat, Arial, Helvetica, sans-serif; font-weight: bold; font-size: 12px; vertical-align: middle;">S</span><span style="padding-left: 8px; font-weight: bold; letter-spacing: 0.12em; text-transform: uppercase; color: #B9C1C6;">Silver Day</span><span style="padding-left: 8px; color: #f5f0e7;">Tuesday, January 12</span></span>
+    </div>
+</div>
+<table style="border-collapse: collapse; width: 100%; border-color: #ddd2be; border-style: solid;" border="1" cellpadding="10">
+    <tbody>
+        <tr>
+            <td style="width: 22%; vertical-align: top; background-color: #f5f0e7; border-left: 5px solid #6b3e1f;">
+                <h3 style="font-family: Montserrat, Arial, Helvetica, sans-serif; font-size: 13px; font-weight: bold; letter-spacing: 0.12em; text-transform: uppercase; color: #6b3e1f; margin: 0;">OVERVIEW</h3>
+            </td>
+            <td style="vertical-align: top; background-color: #fffdf7;">
+                <p style="font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif; font-size: 15px; line-height: 1.55; color: #151718; margin: 0;">Today two topics tell one story, and you finish by judging the whole unit. First you see what industry did to society: it added a middle class and a working class beside the old landed families, sent working-class women and children into wage jobs while middle-class women were kept to the home, and packed people into cities that could not keep up. Then you meet the people who answered: workers who formed unions and parties, thinkers such as Karl Marx, reformers and governments that passed new laws, and Ottoman and Qing officials who tried to modernize against resistance at home. Last, you decide how much industrialization really changed life between 1750 and 1900.</p>
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 22%; vertical-align: top; background-color: #f5f0e7; border-left: 5px solid #6b3e1f;">
+                <h3 style="font-family: Montserrat, Arial, Helvetica, sans-serif; font-size: 13px; font-weight: bold; letter-spacing: 0.12em; text-transform: uppercase; color: #6b3e1f; margin: 0;">LEARNING TARGETS</h3>
+            </td>
+            <td style="vertical-align: top; background-color: #fffdf7;">
+                <ul style="margin: 0 0 0 18px; padding: 0; font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif; font-size: 15px; line-height: 1.5; color: #151718;">
+                    <li style="margin: 0 0 6px 0;">I can explain how industrialization rebuilt the ladder of rank, with a new middle class and industrial working class, and why women and often children in working-class families earned wages while middle-class women were increasingly limited to the home.</li>
+                    <li style="margin: 0 0 6px 0;">I can explain how discontent with who held power encouraged socialism and the communism of Karl Marx, and why the Ottoman and Qing governments tried to modernize their economies and armies, and who resisted.</li>
+                    <li style="margin: 0 0 6px 0;">I can explain the challenges of rapid urbanization, and how workers' unions, movements, and parties, and political, social, educational, and urban reforms, answered the changes industrial capitalism brought.</li>
+                    <li style="margin: 0 0 6px 0;">I can make an argument about the extent to which industrialization changed life between 1750 and 1900, using a change, a response to it, and a continuity.</li>
+                </ul>
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 22%; vertical-align: top; background-color: #f5f0e7; border-left: 5px solid #6b3e1f;">
+                <h3 style="font-family: Montserrat, Arial, Helvetica, sans-serif; font-size: 13px; font-weight: bold; letter-spacing: 0.12em; text-transform: uppercase; color: #6b3e1f; margin: 0;">SUCCESS CRITERIA</h3>
+            </td>
+            <td style="vertical-align: top; background-color: #fffdf7;">
+                <ul style="margin: 0 0 0 18px; padding: 0; font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif; font-size: 15px; line-height: 1.5; color: #151718;">
+                    <li style="margin: 0 0 6px 0;">I can name the two new classes and say where each one's place came from, and explain why working-class women and children earned wages while middle-class women were increasingly kept to the home, with a detail for each class.</li>
+                    <li style="margin: 0 0 6px 0;">I can explain what socialism meant and what Marx predicted and called communism, and explain what pushed the Ottoman or Qing government to modernize, with one reform and one person or group who resisted it.</li>
+                    <li style="margin: 0 0 6px 0;">I can name challenges of rapid urbanization with a detail, and explain how one union, workers' party, or reform (political, social, educational, or urban) answered a problem of industrial life, and who pushed it.</li>
+                    <li style="margin: 0 0 6px 0;">I can write a claim that judges how much industrialization changed life for working families, and support it with one change in daily life, one response to it, one continuity, and an explanation of how my evidence connects.</li>
+                </ul>
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 22%; vertical-align: top; background-color: #f5f0e7; border-left: 5px solid #6b3e1f;">
+                <h3 style="font-family: Montserrat, Arial, Helvetica, sans-serif; font-size: 13px; font-weight: bold; letter-spacing: 0.12em; text-transform: uppercase; color: #6b3e1f; margin: 0;">TONIGHT'S WORK</h3>
+            </td>
+            <td style="vertical-align: top; background-color: #fffdf7;">
+                <ul style="margin: 0 0 0 18px; padding: 0; font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif; font-size: 15px; line-height: 1.5; color: #151718;">
+                    <li style="margin: 0 0 8px 0;">Finish Checkpoint 2, and any other required module you did not complete in class, then submit once with Gather All My Work.
+                    </li>
+                </ul>
+                <p style="margin: 12px 0 0 0;">
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 22%; vertical-align: top; background-color: #f5f0e7; border-left: 5px solid #6b3e1f;">
+                <h3 style="font-family: Montserrat, Arial, Helvetica, sans-serif; font-size: 13px; font-weight: bold; letter-spacing: 0.12em; text-transform: uppercase; color: #6b3e1f; margin: 0;">BeHistorical Link</h3>
+            </td>
+            <td style="vertical-align: top; background-color: #fffdf7;">
+                <p style="font-family: Montserrat, Arial, Helvetica, sans-serif; font-size: 14px; margin: 0;"><a class="inline_disabled" href="https://behistorical.com/unit-5/lesson-5-89-industrial-society-and-calls-for-change.html" target="_blank" rel="noopener" style="color: #6b3e1f; font-weight: bold;">Topics 5.8 and 5.9, with 5.10 - Industrial Society and Calls for Change</a></p>
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 22%; vertical-align: top; background-color: #f5f0e7; border-left: 5px solid #6b3e1f;">
+                <h3 style="font-family: Montserrat, Arial, Helvetica, sans-serif; font-size: 13px; font-weight: bold; letter-spacing: 0.12em; text-transform: uppercase; color: #6b3e1f; margin: 0;">ASSIGNMENT</h3>
+            </td>
+            <td style="vertical-align: top; background-color: #fffdf7;">
+                <p style="font-family: Montserrat, Arial, Helvetica, sans-serif; font-size: 14px; color: #57544c; margin: 0;">[INSERT ASSIGNMENT LINK]</p>
+            </td>
+        </tr>
+    </tbody>
+</table>
+```
+
 **Class days with their Canvas event in another file.** These days split
 their dates by class period, which one event per cohort cannot express, so
 their paste-ready events are kept in the file named on each line:
@@ -3986,4 +4076,4 @@ Quizzes & Exams slide.
 
 ---
 
-42 events, built from 84 class days (42 green, 42 silver), plus 2 quiz/exam event(s).
+43 events, built from 86 class days (43 green, 43 silver), plus 2 quiz/exam event(s).

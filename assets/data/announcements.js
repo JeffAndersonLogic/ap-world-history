@@ -2706,7 +2706,8 @@ window.BEHISTORICAL_ANNOUNCEMENTS = {
       homework: [
         { text: 'Finish Checkpoint 2, and any other required module you did not complete in class, then submit once with Gather All My Work.', due: 'Monday, January 11' }
       ],
-      homeworkDue: 'Monday, January 11'
+      homeworkDue: 'Monday, January 11',
+      dueDate: '2027-01-11'
     },
     /* 2027-01-08  <-  lesson-5-57-power-money-and-markets.js */
     {
@@ -2734,7 +2735,62 @@ window.BEHISTORICAL_ANNOUNCEMENTS = {
       homework: [
         { text: 'Finish Checkpoint 2, and any other required module you did not complete in class, then submit once with Gather All My Work.', due: 'Tuesday, January 12' }
       ],
-      homeworkDue: 'Tuesday, January 12'
+      homeworkDue: 'Tuesday, January 12',
+      dueDate: '2027-01-12'
+    },
+    /* 2027-01-11  <-  lesson-5-89-industrial-society-and-calls-for-change.js */
+    {
+      date: '2027-01-11',
+      cohort: 'green',
+      unit: 'Unit 5: Revolutions',
+      topic: '5.8 + 5.9 + 5.10 · Industrial Society and Calls for Change',
+      learningTargets: [
+        { text: 'I can explain how industrialization rebuilt the ladder of rank, with a new middle class and industrial working class, and why women and often children in working-class families earned wages while middle-class women were increasingly limited to the home.', label: 'Social Interactions and Organization' },
+        { text: 'I can explain how discontent with who held power encouraged socialism and the communism of Karl Marx, and why the Ottoman and Qing governments tried to modernize their economies and armies, and who resisted.', label: 'Social Interactions and Organization' },
+        { text: 'I can explain the challenges of rapid urbanization, and how workers\' unions, movements, and parties, and political, social, educational, and urban reforms, answered the changes industrial capitalism brought.', label: 'Social Interactions and Organization' }
+      ],
+      successCriteria: [
+        { text: 'I can name the two new classes and say where each one\'s place came from, and explain why working-class women and children earned wages while middle-class women were increasingly kept to the home, with a detail for each class.', label: 'Social Interactions and Organization' },
+        { text: 'I can explain what socialism meant and what Marx predicted and called communism, and explain what pushed the Ottoman or Qing government to modernize, with one reform and one person or group who resisted it.', label: 'Social Interactions and Organization' },
+        { text: 'I can name challenges of rapid urbanization with a detail, and explain how one union, workers\' party, or reform (political, social, educational, or urban) answered a problem of industrial life, and who pushed it.', label: 'Social Interactions and Organization' }
+      ],
+      modules: [
+        { number: '02', title: 'First & 10 Reading' },
+        { number: '05', title: 'AP Skill Builder' },
+        { number: '06', title: 'Checkpoint 1' },
+        { number: '08', title: 'Primary Source' },
+        { number: '10', title: 'Checkpoint 2' }
+      ],
+      homework: [
+        { text: 'Finish Checkpoint 2, and any other required module you did not complete in class, then submit once with Gather All My Work.' }
+      ]
+    },
+    /* 2027-01-12  <-  lesson-5-89-industrial-society-and-calls-for-change.js */
+    {
+      date: '2027-01-12',
+      cohort: 'silver',
+      unit: 'Unit 5: Revolutions',
+      topic: '5.8 + 5.9 + 5.10 · Industrial Society and Calls for Change',
+      learningTargets: [
+        { text: 'I can explain how industrialization rebuilt the ladder of rank, with a new middle class and industrial working class, and why women and often children in working-class families earned wages while middle-class women were increasingly limited to the home.', label: 'Social Interactions and Organization' },
+        { text: 'I can explain how discontent with who held power encouraged socialism and the communism of Karl Marx, and why the Ottoman and Qing governments tried to modernize their economies and armies, and who resisted.', label: 'Social Interactions and Organization' },
+        { text: 'I can explain the challenges of rapid urbanization, and how workers\' unions, movements, and parties, and political, social, educational, and urban reforms, answered the changes industrial capitalism brought.', label: 'Social Interactions and Organization' }
+      ],
+      successCriteria: [
+        { text: 'I can name the two new classes and say where each one\'s place came from, and explain why working-class women and children earned wages while middle-class women were increasingly kept to the home, with a detail for each class.', label: 'Social Interactions and Organization' },
+        { text: 'I can explain what socialism meant and what Marx predicted and called communism, and explain what pushed the Ottoman or Qing government to modernize, with one reform and one person or group who resisted it.', label: 'Social Interactions and Organization' },
+        { text: 'I can name challenges of rapid urbanization with a detail, and explain how one union, workers\' party, or reform (political, social, educational, or urban) answered a problem of industrial life, and who pushed it.', label: 'Social Interactions and Organization' }
+      ],
+      modules: [
+        { number: '02', title: 'First & 10 Reading' },
+        { number: '05', title: 'AP Skill Builder' },
+        { number: '06', title: 'Checkpoint 1' },
+        { number: '08', title: 'Primary Source' },
+        { number: '10', title: 'Checkpoint 2' }
+      ],
+      homework: [
+        { text: 'Finish Checkpoint 2, and any other required module you did not complete in class, then submit once with Gather All My Work.' }
+      ]
     }
   ],
 

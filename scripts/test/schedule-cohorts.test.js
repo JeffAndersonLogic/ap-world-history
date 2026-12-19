@@ -261,7 +261,11 @@ for (const day of announcements.days || []) {
   if (sched && sched.canvasEventIn) continue;   // checked above
   const label = COHORT_LABEL[day.cohort];
   const taught = longDate(day.date);
-  const wanted = `| ${label} | ${taught} | ${day.homeworkDue} |`;
+  // The last day on the schedule has no later meeting to derive a due date
+  // from, and none is invented: Canvas prints "no later meeting" (Day 3 of the
+  // January 2027 pilot, before Day 4's dates were set).
+  const due = day.homeworkDue || (undated.includes(day.date) ? 'no later meeting' : day.homeworkDue);
+  const wanted = `| ${label} | ${taught} | ${due} |`;
   if (!events.includes(wanted)) {
     mismatched.push(`${day.date}: no Canvas Assign to row "${wanted.trim()}"`);
   }

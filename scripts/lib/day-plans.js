@@ -136,6 +136,48 @@ const DAY_PLANS = [
         ]
       }
     }
+  },
+  {
+    id: 'day-3',
+    days: { green: '2027-01-11', silver: '2027-01-12' },
+    lesson: { topic: '5.89' },
+    deck: { topic: '5.8 and 5.9, with 5.10', href: 'topic-5-89-os.html' },
+    summary: 'The combined lesson for Topics 5.8 and 5.9, closing with 5.10: what industry changed in society, who answered and how, and how much changed, on one page with its own deck. Both rooms meet for 90 minutes on this day, so they run the same plan, the same five required modules and the same Checkpoint 2.',
+
+    notes: [
+      'The deck tells 5.9 first (sections I to III, what industry changed) and 5.8 second (IV to VI, who answered), then 5.10\'s question (VII). Say the hinge aloud, because Checkpoint 2 needs it: every change in I to III has an answer in IV to VI.',
+      'Do not let Britain eat the old empires: if time runs short, shorten the 5.10 review slides (25 to 29), never slides 22 and 23 (the Ottoman Empire and Qing China).',
+      'Do not give a verdict on how much changed. The deck gives the evidence and the frame (slide 30 and the retelling table); the judgment is the students\', in Checkpoint 2.',
+      'Work Time runs the four modules on the deck\'s Work Time slide, in order: Skill Builder (Engels and the directory), Checkpoint 1 with no coach, the Primary Source (the Communist Manifesto), then Checkpoint 2. Students submit once, with Gather All My Work. Homework, as the board and Canvas say: finish Checkpoint 2 and any other required module, then submit once.',
+      'No later class is on the schedule yet, so Canvas shows no due date for Day 3. Add Day 4 to the schedule, or type a homeworkDue, once the date is set.'
+    ],
+
+    plans: {
+      green: {
+        minutes: 90,
+        steps: [
+          { activity: 'beready', label: 'BeReady', minutes: 3, slides: 'Deck, slide 2', what: 'Three prompts from memory (5.7, 5.3, 5.5), then the bridge: what did industry do to the people who made the goods?' },
+          { activity: 'launch', label: 'The question and the road map', minutes: 2, slides: 'Deck, slides 3 and 4', what: 'Pose the question over Wyld\'s Manchester (1852); show the seven sections.' },
+          { activity: 'first10', label: 'First & 10 (Module 02)', minutes: 16, slides: 'Deck, slide 5', what: 'Students read "Industrial Society and Calls for Change" and keep three columns. It covers two topics and 5.10\'s question, so it is longer than one topic\'s reading. Do not cut it.' },
+          { activity: 'lecture', label: 'The story', minutes: 31, slides: 'Deck, slides 6 to 30', what: 'A new ladder (slides 6 to 8), work and home (9 and 10), crowded cities and the sourcing model (11 to 15), workers and thinkers (16 to 19), reformers and governments (20 and 21), old empires (22 and 23), how much changed (24 to 30).' },
+          { activity: 'retell', label: 'Retell, then both objectives in a sentence', minutes: 5, slides: 'Deck, slides 31 to 33', what: 'Students redraw the change-and-answer table; correct the myths here; then one sentence for each topic.' },
+          { activity: 'worktime', label: 'Work Time: 05, 06, 08, 10', minutes: 32, slides: 'Deck, slide 34', what: 'Skill Builder, Checkpoint 1 with no coach, the Primary Source (Marx and Engels, 1848), then Checkpoint 2, the independent writing. Give feedback in the room; protect the writing time.' },
+          { activity: 'close', label: 'Landing sentence', minutes: 1, slides: 'Deck, slide 35', what: 'Land the spine; next is Unit 6.' }
+        ]
+      },
+      silver: {
+        minutes: 90,
+        steps: [
+          { activity: 'beready', label: 'BeReady', minutes: 3, slides: 'Deck, slide 2', what: 'As Green.' },
+          { activity: 'launch', label: 'The question and the road map', minutes: 2, slides: 'Deck, slides 3 and 4', what: 'As Green.' },
+          { activity: 'first10', label: 'First & 10 (Module 02)', minutes: 16, slides: 'Deck, slide 5', what: 'As Green. Do not cut it.' },
+          { activity: 'lecture', label: 'The story', minutes: 31, slides: 'Deck, slides 6 to 30', what: 'As Green.' },
+          { activity: 'retell', label: 'Retell, then both objectives in a sentence', minutes: 5, slides: 'Deck, slides 31 to 33', what: 'As Green.' },
+          { activity: 'worktime', label: 'Work Time: 05, 06, 08, 10', minutes: 32, slides: 'Deck, slide 34', what: 'As Green: the same modules, the same Checkpoint 2, the same protected writing time.' },
+          { activity: 'close', label: 'Landing sentence', minutes: 1, slides: 'Deck, slide 35', what: 'As Green.' }
+        ]
+      }
+    }
   }
 ];
 

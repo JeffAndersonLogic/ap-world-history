@@ -287,6 +287,16 @@ const DECKS = [
     backUrl: 'lesson-5-10-continuity-and-change-in-the-industrial-age.html#lecture'
   },
   {
+    // Combined lesson: Topics 5.8 and 5.9, with 5.10 (docs/claude/combined-lessons.md).
+    key: '5.89',
+    sources: [
+      'teacher/data/topic-5-89-teaching-base.js',
+      'teacher/data/topic-5-89-presentation-assets.js'
+    ],
+    student: 'assets/data/presentations/topic-5-89-student.js',
+    backUrl: 'lesson-5-89-industrial-society-and-calls-for-change.html#lecture'
+  },
+  {
     key: '6.1',
     sources: [
       'teacher/data/topic-6-1-teaching-base.js',
@@ -584,6 +594,7 @@ function buildDeck(deck) {
     '5.8': topic31Slides,
     '5.9': topic31Slides,
     '5.10': topic31Slides,
+    '5.89': topic31Slides,
     '6.1': topic31Slides,
     '6.2': topic31Slides,
     '6.3': topic31Slides,
