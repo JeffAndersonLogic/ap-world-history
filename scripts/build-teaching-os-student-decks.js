@@ -10,6 +10,7 @@
 const fs = require('fs');
 const path = require('path');
 const vm = require('vm');
+const { combinedLesson } = require('./lib/combined-lessons');
 
 const ROOT = path.join(__dirname, '..');
 
@@ -247,6 +248,16 @@ const DECKS = [
     ],
     student: 'assets/data/presentations/topic-5-7-student.js',
     backUrl: 'lesson-5-7-economic-developments-and-innovations.html#lecture'
+  },
+  {
+    // Combined lesson: Topics 5.5 and 5.7 (docs/claude/combined-lessons.md).
+    key: '5.57',
+    sources: [
+      'teacher/data/topic-5-57-teaching-base.js',
+      'teacher/data/topic-5-57-presentation-assets.js'
+    ],
+    student: 'assets/data/presentations/topic-5-57-student.js',
+    backUrl: 'lesson-5-57-power-money-and-markets.html#lecture'
   },
   {
     key: '5.8',
@@ -569,6 +580,7 @@ function buildDeck(deck) {
     '5.5': topic31Slides,
     '5.6': topic31Slides,
     '5.7': topic31Slides,
+    '5.57': topic31Slides,
     '5.8': topic31Slides,
     '5.9': topic31Slides,
     '5.10': topic31Slides,
@@ -585,7 +597,9 @@ function buildDeck(deck) {
   };
   return {
     meta: {
-      topic: `Topic ${deck.key}`,
+      // A combined lesson is named by its label, never its internal id
+      // (docs/claude/combined-lessons.md).
+      topic: combinedLesson(deck.key) ? combinedLesson(deck.key).label : `Topic ${deck.key}`,
       title: teaching.meta.title,
       backUrl: deck.backUrl
     },

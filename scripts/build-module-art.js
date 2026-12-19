@@ -1,6 +1,8 @@
 #!/usr/bin/env node
 'use strict';
 
+const { combinedLesson } = require('./lib/combined-lessons');
+
 /**
  * Builds deterministic, local artwork for every module card and media fallback.
  * The artwork is intentionally diagrammatic: it is historically neutral,
@@ -133,7 +135,10 @@ for (let unit = 1; unit <= 9; unit++) {
     const topicMatch = String(L.meta && L.meta.topic || '').match(/(\d+\.\d+)/);
     if (!topicMatch) throw new Error(`Could not determine topic for ${shellPath}`);
     const topicKey = topicMatch[1].replace('.', '-');
-    const topicCode = `Topic ${topicMatch[1]}`;
+    // A combined lesson is named by its label, never its internal id
+    // (scripts/lib/combined-lessons.js; docs/claude/combined-lessons.md).
+    const combined = combinedLesson(topicMatch[1]);
+    const topicCode = combined ? combined.label : `Topic ${topicMatch[1]}`;
     const topicTitle = L.meta.title;
     const outDir = path.join(OUTPUT, `unit-${unit}`, `topic-${topicKey}`);
     const modules = L.modules || defaultModules(L);

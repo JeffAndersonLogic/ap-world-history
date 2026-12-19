@@ -10,7 +10,7 @@
  *
  * Why it exists. A paired day teaches more than one topic number inside the
  * routine students already know, to two rooms on two block lengths: Green
- * meets for 90 minutes, Silver for 80 (Jeff, 2026-12-19). Both rooms do every
+ * meets for 90 minutes, Silver usually for 80 (Jeff, 2026-12-19; Silver's Day 2 is a Friday, 90 minutes). Both rooms do every
  * activity and the same Checkpoint 2; on Silver's day the lecture examples are
  * shorter, and the students' own writing time is protected. The decks carry
  * one plan each, for one topic, so the day's plan lives here instead, and the
@@ -90,6 +90,48 @@ const DAY_PLANS = [
           { activity: 'retell', label: 'Retell and say it in one sentence', minutes: 4, slides: '5.6 deck, slides 19 and 20', what: 'One minute shorter: take the one-sentence answer from two students, not the whole room.' },
           { activity: 'worktime', label: 'Work Time: 05, 06, 08, 10', minutes: 36, slides: '5.6 deck, slide 21', what: 'Protected: the same 36 minutes as Green. Skill Builder, Checkpoint 1 with no coach, the Primary Source (the Charter Oath), then Checkpoint 2.' },
           { activity: 'close', label: 'Landing sentence', minutes: 1, slides: '5.6 deck, slide 22', what: 'One sentence, then dismiss.' }
+        ]
+      }
+    }
+  },
+  {
+    id: 'day-2',
+    days: { green: '2027-01-07', silver: '2027-01-08' },
+    lesson: { topic: '5.57' },
+    deck: { topic: '5.5 and 5.7', href: 'topic-5-57-os.html' },
+    summary: 'The combined lesson for Topics 5.5 and 5.7: one story in which new machines and new money build each other, on one page with its own deck. Both rooms meet for 90 minutes on this day (Silver meets on a Friday), so they run the same plan, the same five required modules and the same Checkpoint 2.',
+
+    notes: [
+      'This is the first day students meet 5.5. Day 1\'s 5.6 reading mentioned it; if a student says so, today is that story.',
+      'The deck has two halves, technology (sections II to IV) and the economy (V to VII). Say the two hinges aloud, because Checkpoint 2 needs them: cheap wheat from far away needed free trade to reach British families (end of IV), and railways cost more than any family could pay (start of VI).',
+      'Do not let the technology half eat the free-trade section: if time runs short, shorten slides 8 to 10, never slides 14 to 16.',
+      'Work Time runs the four modules on the deck\'s Work Time slide, in order: Skill Builder, Checkpoint 1 with no coach, the Primary Source (Adam Smith), then Checkpoint 2. Students submit once, with Gather All My Work. Homework, as the board and Canvas say: finish Checkpoint 2 and any other required module, then submit once.',
+      'The deck\'s last slide says "Next, Topic 5.8." The next class is Topics 5.8 and 5.9 together, closing with 5.10, so say so.'
+    ],
+
+    plans: {
+      green: {
+        minutes: 90,
+        steps: [
+          { activity: 'beready', label: 'BeReady', minutes: 4, slides: 'Deck, slide 2', what: 'Three prompts from memory (5.3, 4.5, 5.6), then the bridge: power and money, both scarce in 1750.' },
+          { activity: 'launch', label: 'The question and the road map', minutes: 2, slides: 'Deck, slides 3 and 4', what: 'Pose the question over the 1874 railroad print; show the seven sections.' },
+          { activity: 'first10', label: 'First & 10 (Module 02)', minutes: 15, slides: 'Deck, slide 5', what: 'Students read "Power, Money, and Markets" and build one chain. It covers two topics, so it is longer than one topic\'s reading. Do not cut it.' },
+          { activity: 'lecture', label: 'The story', minutes: 27, slides: 'Deck, slides 6 to 22', what: 'Power and new methods (slides 6 to 10), reach (11 to 13), new rules for trade (14 to 16), new money and bigger business (17 to 20), cheaper goods for some (21 and 22).' },
+          { activity: 'retell', label: 'Retell, then both objectives in a sentence', minutes: 5, slides: 'Deck, slides 23 to 25', what: 'Students redraw the five-link chain; correct the myths here; then one sentence for each topic.' },
+          { activity: 'worktime', label: 'Work Time: 05, 06, 08, 10', minutes: 35, slides: 'Deck, slide 26', what: 'Skill Builder, Checkpoint 1 with no coach, the Primary Source (Adam Smith, 1776), then Checkpoint 2. Give feedback in the room; protect the writing time.' },
+          { activity: 'close', label: 'Landing sentence', minutes: 2, slides: 'Deck, slide 27', what: 'Land the spine; Day 3 is 5.8 and 5.9.' }
+        ]
+      },
+      silver: {
+        minutes: 90,
+        steps: [
+          { activity: 'beready', label: 'BeReady', minutes: 4, slides: 'Deck, slide 2', what: 'As Green.' },
+          { activity: 'launch', label: 'The question and the road map', minutes: 2, slides: 'Deck, slides 3 and 4', what: 'As Green.' },
+          { activity: 'first10', label: 'First & 10 (Module 02)', minutes: 15, slides: 'Deck, slide 5', what: 'As Green. Do not cut it.' },
+          { activity: 'lecture', label: 'The story', minutes: 27, slides: 'Deck, slides 6 to 22', what: 'As Green.' },
+          { activity: 'retell', label: 'Retell, then both objectives in a sentence', minutes: 5, slides: 'Deck, slides 23 to 25', what: 'As Green.' },
+          { activity: 'worktime', label: 'Work Time: 05, 06, 08, 10', minutes: 35, slides: 'Deck, slide 26', what: 'As Green: the same modules, the same Checkpoint 2, the same protected writing time.' },
+          { activity: 'close', label: 'Landing sentence', minutes: 2, slides: 'Deck, slide 27', what: 'As Green.' }
         ]
       }
     }

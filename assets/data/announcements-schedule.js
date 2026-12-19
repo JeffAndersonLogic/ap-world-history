@@ -1420,11 +1420,7 @@ window.BEHISTORICAL_SCHEDULE = {
       opensWith: '5.4',
       topicTitle: 'How Industry Spread, and Why a Few States Built Industry Themselves',
       modules: ['02', '05', '06', '08', '10'],
-      homework: 'Finish Checkpoint 2, and any other required 5.6 module you did not complete in class.',
-      // Typed only until Day 2 is added: Green's next meeting, which
-      // the builder will then derive itself. schedule-cohorts.test.js fails this
-      // override the moment it repeats the derived date, so delete it then.
-      homeworkDue: 'Thursday, January 7'
+      homework: 'Finish Checkpoint 2, and any other required 5.6 module you did not complete in class.'
     },
     {
       date: '2027-01-06',
@@ -1433,11 +1429,39 @@ window.BEHISTORICAL_SCHEDULE = {
       opensWith: '5.4',
       topicTitle: 'How Industry Spread, and Why a Few States Built Industry Themselves',
       modules: ['02', '05', '06', '08', '10'],
-      homework: 'Finish Checkpoint 2, and any other required 5.6 module you did not complete in class.',
-      // Typed only until Day 2 is added: Silver's next meeting, which
-      // the builder will then derive itself. schedule-cohorts.test.js fails this
-      // override the moment it repeats the derived date, so delete it then.
-      homeworkDue: 'Friday, January 8'
+      homework: 'Finish Checkpoint 2, and any other required 5.6 module you did not complete in class.'
+    },
+
+    /* ---- Day 2, Topics 5.5 and 5.7 ------ */
+    // The combined lesson page (internal id 5.57, unit-5/lesson-5-57-power-
+    // money-and-markets.html): one story that joins the technology of the
+    // industrial age (5.5) to free trade, banking and finance, and cheaper
+    // goods (5.7). Both rooms meet for 90 minutes and run the same activities
+    // and the same Checkpoint 2; the timed plan is teacher-only, in
+    // scripts/lib/day-plans.js. Students see "5.5 + 5.7", never the id.
+    {
+      date: '2027-01-07',
+      cohort: 'green',
+      topic: '5.57',
+      topicTitle: 'Power, Money, and Markets',
+      modules: ['02', '05', '06', '08', '10'],
+      homework: 'Finish Checkpoint 2, and any other required module you did not complete in class, then submit once with Gather All My Work.',
+      // Typed only until Day 3 is added: Green's next meeting (Monday,
+      // January 11, Jeff's pilot plan of 2026-12-19), which the builder will
+      // then derive itself. schedule-cohorts.test.js fails this override the
+      // moment it repeats the derived date, so delete it then.
+      homeworkDue: 'Monday, January 11'
+    },
+    {
+      date: '2027-01-08',
+      cohort: 'silver',
+      topic: '5.57',
+      topicTitle: 'Power, Money, and Markets',
+      modules: ['02', '05', '06', '08', '10'],
+      homework: 'Finish Checkpoint 2, and any other required module you did not complete in class, then submit once with Gather All My Work.',
+      // Typed only until Day 3 is added: Silver's next meeting (Tuesday,
+      // January 12), as above.
+      homeworkDue: 'Tuesday, January 12'
     }
   ],
 

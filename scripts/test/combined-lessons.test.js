@@ -92,6 +92,20 @@ for (const e of combinedLessons()) {
   check(`${e.id} has a lesson shell and a First & 10 reading`, pages.some(f => f.startsWith('lesson-')) && pages.some(f => /^first-and-10-.*(?<!-capture)\.html$/.test(f)), pages.join(', '));
   const leaks = pages.filter(f => idLeaks(fs.readFileSync(path.join(unitDir, f), 'utf8'), e.id));
   check(`${e.id}'s pages never print the internal id`, leaks.length === 0, leaks.join(', '));
+  // Nor do its generated pictures and its student deck: the module and fallback art (an SVG's
+  // <title> is its accessible name and shows when the picture is opened on
+  // its own) and the instructional map. The art printed "Topic 5.57" until
+  // 2026-12-19, found by the session that built 5.57.
+  const key = e.id.replace('.', '-');
+  const artDir = path.join(ROOT, 'assets', 'images', 'module-art', `unit-${e.id.split('.')[0]}`, `topic-${key}`);
+  const pictures = (fs.existsSync(artDir) ? fs.readdirSync(artDir).map(f => path.join(artDir, f)) : [])
+    .concat([path.join(ROOT, 'assets', 'images', 'instructional-maps', `topic-${key}.svg`),
+      // The generated student slide deck: its meta.topic fills the deck's top
+      // bar and the browser tab, and printed "Topic 5.57" until 2026-12-19.
+      path.join(ROOT, 'assets', 'data', 'presentations', `topic-${key}-student.js`)].filter(f => fs.existsSync(f)));
+  check(`${e.id} has generated module art`, pictures.length > 1, artDir);
+  const pictureLeaks = pictures.filter(f => idLeaks(fs.readFileSync(f, 'utf8'), e.id)).map(f => path.relative(ROOT, f));
+  check(`${e.id}'s generated pictures and student deck never print the internal id`, pictureLeaks.length === 0, pictureLeaks.join(', '));
 }
 
 // ── 2. one pattern for a topic key, in three places ─────────────────────────

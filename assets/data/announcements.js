@@ -2650,7 +2650,8 @@ window.BEHISTORICAL_ANNOUNCEMENTS = {
       homework: [
         { text: 'Finish Checkpoint 2, and any other required 5.6 module you did not complete in class.', due: 'Thursday, January 7' }
       ],
-      homeworkDue: 'Thursday, January 7'
+      homeworkDue: 'Thursday, January 7',
+      dueDate: '2027-01-07'
     },
     /* 2027-01-06  <-  lesson-5-6-industrialization-government-and-society.js */
     {
@@ -2676,7 +2677,64 @@ window.BEHISTORICAL_ANNOUNCEMENTS = {
       homework: [
         { text: 'Finish Checkpoint 2, and any other required 5.6 module you did not complete in class.', due: 'Friday, January 8' }
       ],
-      homeworkDue: 'Friday, January 8'
+      homeworkDue: 'Friday, January 8',
+      dueDate: '2027-01-08'
+    },
+    /* 2027-01-07  <-  lesson-5-57-power-money-and-markets.js */
+    {
+      date: '2027-01-07',
+      cohort: 'green',
+      unit: 'Unit 5: Revolutions',
+      topic: '5.5 + 5.7 · Power, Money, and Markets',
+      learningTargets: [
+        { text: 'I can explain how machines such as the steam engine and the internal combustion engine let people use the energy stored in coal and oil, and how new methods of making steel, chemicals, electricity, and precision machinery after 1850 changed what factories could make.', label: 'Technology and Innovation' },
+        { text: 'I can explain how and why Britain and other Western European countries began to move from mercantilism to free trade, including Adam Smith\'s ideas and the repeal of the Corn Laws, and where tariffs stayed or came back.', label: 'Economic Systems' },
+        { text: 'I can explain how railroads, steamships, and the telegraph reached the interiors of continents and led to more trade and migration, how big businesses that crossed borders relied on new banking and finance, and how goods became cheaper and more varied, for some.', label: 'Technology and Innovation; Economic Systems' }
+      ],
+      successCriteria: [
+        { text: 'I can explain step by step how one machine (Newcomen\'s or Watt\'s steam engine, or the internal combustion engine) let people use energy stored in a fossil fuel, give one piece of evidence that the energy available grew, and explain what one new method of the second industrial revolution (steel, chemicals, electricity, or precision machinery) let people make.', label: 'Technology and Innovation' },
+        { text: 'I can explain one idea from Adam Smith that challenged mercantilism, explain one cause of Britain\'s change to free trade with a detail such as the 1846 repeal of the Corn Laws, and name one country where tariffs stayed high or came back by 1900.', label: 'Economic Systems' },
+        { text: 'I can explain as a chain of causes how one technology of power or reach, and one practice in banking or finance (limited liability, stock markets, or banks), helped a business or trade reach more people, using a business that crossed borders (HSBC or Lever Brothers) or the railways; and I can explain how this made goods more available, affordable, or varied, and why living standards rose only for some.', label: 'Technology and Innovation; Economic Systems' }
+      ],
+      modules: [
+        { number: '02', title: 'First & 10 Reading' },
+        { number: '05', title: 'AP Skill Builder' },
+        { number: '06', title: 'Checkpoint 1' },
+        { number: '08', title: 'Primary Source' },
+        { number: '10', title: 'Checkpoint 2' }
+      ],
+      homework: [
+        { text: 'Finish Checkpoint 2, and any other required module you did not complete in class, then submit once with Gather All My Work.', due: 'Monday, January 11' }
+      ],
+      homeworkDue: 'Monday, January 11'
+    },
+    /* 2027-01-08  <-  lesson-5-57-power-money-and-markets.js */
+    {
+      date: '2027-01-08',
+      cohort: 'silver',
+      unit: 'Unit 5: Revolutions',
+      topic: '5.5 + 5.7 · Power, Money, and Markets',
+      learningTargets: [
+        { text: 'I can explain how machines such as the steam engine and the internal combustion engine let people use the energy stored in coal and oil, and how new methods of making steel, chemicals, electricity, and precision machinery after 1850 changed what factories could make.', label: 'Technology and Innovation' },
+        { text: 'I can explain how and why Britain and other Western European countries began to move from mercantilism to free trade, including Adam Smith\'s ideas and the repeal of the Corn Laws, and where tariffs stayed or came back.', label: 'Economic Systems' },
+        { text: 'I can explain how railroads, steamships, and the telegraph reached the interiors of continents and led to more trade and migration, how big businesses that crossed borders relied on new banking and finance, and how goods became cheaper and more varied, for some.', label: 'Technology and Innovation; Economic Systems' }
+      ],
+      successCriteria: [
+        { text: 'I can explain step by step how one machine (Newcomen\'s or Watt\'s steam engine, or the internal combustion engine) let people use energy stored in a fossil fuel, give one piece of evidence that the energy available grew, and explain what one new method of the second industrial revolution (steel, chemicals, electricity, or precision machinery) let people make.', label: 'Technology and Innovation' },
+        { text: 'I can explain one idea from Adam Smith that challenged mercantilism, explain one cause of Britain\'s change to free trade with a detail such as the 1846 repeal of the Corn Laws, and name one country where tariffs stayed high or came back by 1900.', label: 'Economic Systems' },
+        { text: 'I can explain as a chain of causes how one technology of power or reach, and one practice in banking or finance (limited liability, stock markets, or banks), helped a business or trade reach more people, using a business that crossed borders (HSBC or Lever Brothers) or the railways; and I can explain how this made goods more available, affordable, or varied, and why living standards rose only for some.', label: 'Technology and Innovation; Economic Systems' }
+      ],
+      modules: [
+        { number: '02', title: 'First & 10 Reading' },
+        { number: '05', title: 'AP Skill Builder' },
+        { number: '06', title: 'Checkpoint 1' },
+        { number: '08', title: 'Primary Source' },
+        { number: '10', title: 'Checkpoint 2' }
+      ],
+      homework: [
+        { text: 'Finish Checkpoint 2, and any other required module you did not complete in class, then submit once with Gather All My Work.', due: 'Tuesday, January 12' }
+      ],
+      homeworkDue: 'Tuesday, January 12'
     }
   ],
 

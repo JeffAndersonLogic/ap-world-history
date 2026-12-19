@@ -66,6 +66,7 @@ const TOOLS = [
   { kind: 'lesson', unit: '5', key: '5.5', title: 'Technology of the Industrial Age', href: 'topic-5-5-os.html', undated: true },
   { kind: 'lesson', unit: '5', key: '5.6', title: "Industrialization: Government's Role from 1750 to 1900", href: 'topic-5-6-os.html' },
   { kind: 'lesson', unit: '5', key: '5.7', title: 'Economic Developments and Innovations in the Industrial Age', href: 'topic-5-7-os.html', undated: true },
+  { kind: 'lesson', unit: '5', key: '5.57', title: 'Topics 5.5 and 5.7: Power, Money, and Markets', href: 'topic-5-57-os.html' },
   { kind: 'lesson', unit: '5', key: '5.8', title: 'Reactions to the Industrial Economy from 1750 to 1900', href: 'topic-5-8-os.html', undated: true },
   { kind: 'lesson', unit: '5', key: '5.9', title: 'Society and the Industrial Age', href: 'topic-5-9-os.html', undated: true },
   { kind: 'lesson', unit: '5', key: '5.10', title: 'Continuity and Change in the Industrial Age', href: 'topic-5-10-os.html', undated: true },
