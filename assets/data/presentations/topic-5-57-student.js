@@ -104,7 +104,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "story-steps",
       "eyebrow": "I · The World of 1750 · Power, About 1750",
       "title": "Energy came from things that grow, blow and flow.",
-      "footer": "Until about 1900, wood and other things that grow were still the world's largest source of energy.",
+      "footer": "Until about 1900, wood and other things that grow still gave as much of the world's energy as coal, or more.",
       "kc": "KC-5.1.I.B",
       "template": {
         "steps": [
@@ -320,7 +320,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "split-mirror",
       "eyebrow": "IV · Longer Reach · Ships and Wires",
       "title": "Goods and people by steamship. News by wire.",
-      "footer": "Before, news traveled only as fast as a horse or a ship.",
+      "footer": "Before the electric telegraph, long-distance news mostly traveled as fast as a horse or a ship.",
       "kc": "KC-5.1.IV",
       "template": {
         "left": {
@@ -622,7 +622,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "text": "In **1929** Lever Brothers and Dutch margarine makers form **Unilever**."
           }
         ],
-        "proves": "It protected its brand across the ocean, and in 1929 became part of the College Board's Unilever."
+        "proves": "It protected its brand across the ocean; in 1929 it joined Dutch margarine makers to form Unilever, a company the College Board names."
       }
     },
     {
@@ -689,7 +689,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "cause-chain",
       "eyebrow": "Put It Together · One Chain",
       "title": "More power. Longer reach. New rules, new money. Cheaper goods, for some.",
-      "footer": "Did not change: tariffs in Germany and the United States; selling shares; gains for some, not all.",
+      "footer": "Did not change: the United States kept high tariffs (Germany changed, then went back); selling shares; gains for some, not all.",
       "template": {
         "steps": [
           {
@@ -706,7 +706,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "New money",
-            "text": "Limited liability, stock markets, banks; HSBC and Lever cross borders",
+            "text": "Shares with limited liability, stock markets, banks; HSBC and Lever cross borders",
             "key": true
           },
           {

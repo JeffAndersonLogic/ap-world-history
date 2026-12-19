@@ -154,8 +154,8 @@ drove grain prices down, and from 1879 Germany put tariffs back on grain and iro
 kept its tariffs high. Britain, which had chosen free trade in 1846 for its own reasons, kept it and
 let the cheap grain in; Germany protected its farmers. The same technology met two different rules.
 
-**Part 4: Bigger business, new money.** A railway or a steamship line cost more than any family could
-pay. Companies that sold shares were not new (the VOC, 1602), but three practices in banking and
+**Part 4: Bigger business, new money.** A railway cost more than any family could
+pay (many steamship lines stayed partnerships, helped by mail payments). Companies that sold shares were not new (the VOC, 1602), but three practices in banking and
 finance changed who could invest and how. Each British railway company got its own Act of Parliament, which gave its investors limited
 liability: an owner could lose only what he had put in. Laws of 1855 and 1856 gave the same
 protection to almost any company, without asking Parliament. Stock markets let investors buy and sell shares; in the mid-1840s
@@ -165,7 +165,7 @@ grew to match. The bank known today as HSBC opened in Hong Kong in 1865 to serve
 in Shanghai and London; by 1900 it worked in 16 countries and territories. William Lever sold
 Sunlight Soap from 1884, made with oils from tropical plants; he registered its name in the United
 States, became a limited company in 1890, and sold shares to the public from 1894. In 1929 Lever
-Brothers joined Dutch margarine makers to form Unilever, the company the CED names.
+Brothers joined Dutch margarine makers to form Unilever, twin companies in England and the Netherlands,, the company the CED names.
 
 **Part 5: Cheaper goods, for some.** Factories kept improving how they made things, and trains and
 ships kept carrying goods farther, so goods became more available, affordable and varied. By 1815

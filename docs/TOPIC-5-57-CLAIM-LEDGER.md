@@ -103,3 +103,29 @@ History, 8 findings, all fixed:
 Verified by the history reviewer and kept: the Smith quotations (Gutenberg #3300), every picture credit against its holder's record, the 55 million, the wheat gap, the Corn Law sequence, the tariff, Bessemer, Perkin, Pearl Street and cable dates.
 
 **Adjacent findings in the original pages (not edited; the originals are never edited in this build):** the original 5.7 deck's slide 12 and its First & 10 place the 1855 limited-liability law beside the 1840s railway boom in the same way (history 1), and its slide 15 says "Lever applies to register Sunlight" under the 1886 registration document (history 5). The original 5.5 reading says "Energy and steel built the machines that moved things" ahead of railways from 1830 (history 3).
+
+### Pass 2 (2026-12-19): two fresh reviewers on a new packet
+
+Page truth, 10 findings: 8 fixed, 2 rejected.
+1. Wood against coal around 1900 read three ways. **Fixed:** "as much of the world's energy as coal, or more" on slide 6 and the reading (the 5.5 ledger's figures: biomass 6,111 TWh, coal 5,728 TWh in 1900).
+2. The retelling footer said Germany's tariffs did not change. **Fixed:** "the United States kept high tariffs (Germany changed, then went back)".
+3. The First & 10 process callout modeled Newcomen, a Checkpoint 1 choice. **Fixed:** an everyday water-pump example.
+4. Germany's 1879 "answered" link was modeled in the reading and on slide 16 while it sat on the Skill Builder's List B. **Fixed:** removed from List B.
+5. Slide 11, "1904: trains can cross to the Pacific." **Rejected:** verified in the 5.5 ledger (through Manchuria and the Circum-Baikal line); a different country from the 1869 entry, so no contradiction.
+6. Slide 12 footer, news "only as fast as a horse or a ship," ignores optical telegraphs. **Fixed:** "Before the electric telegraph, long-distance news mostly traveled as fast as a horse or a ship."
+7. Slide 20 "the College Board's Unilever" confusing and overclaiming. **Fixed:** "in 1929 it joined Dutch margarine makers to form Unilever, a company the College Board names."
+8. "263 railway Acts in 1846" (the 5.7 ledger notes sources give 263 or 272). **Fixed:** "hundreds of railway Acts in the mid-1840s".
+9. Continuity and change not assessed in Checkpoint 2. **Rejected:** Checkpoint 2 declares one reasoning process, Causation, as the brief requires; continuity and change is assessed in Checkpoint 1 step 4 and First & 10 Q2.
+10. Checkpoint 2 step 1 allowed an ocean crossing, skipping "interior regions." **Fixed:** "in the interior of a continent (steamboats went up rivers, too)".
+
+History, 6 findings, all fixed:
+1. Surfaces still said limited liability, stock markets and banks "paid for railways" (Canvas overview, takeaway, criterion 3, Checkpoint 2 step 2, Skill Builder list). **Fixed:** railways were paid for mainly by shares sold to many investors with limited liability under their own Acts; banks sit with HSBC (Reed, Investment in Railways in Britain; Harris, Industrializing English Law).
+2. "A railway or a steamship line cost more than any few partners could pay" is wrong for steamship lines: Cunard was a partnership with a mail subsidy until 1878 (Wikipedia, Cunard Line; Hyde). **Fixed:** railways only, with a parenthesis on steamship partnerships.
+3. The only affordability figure (cotton yarn by 1815) predates every later link in the chain. **Fixed:** labeled "before any railway", with the wheat price gap as the later example, in the reading, the lecture card and slide 21's notes.
+4. "Coal tar gave the first dyes made from chemicals." **Fixed:** "the first synthetic dyes to sell well", matching slide 10.
+5. Interchangeable parts presented as a post-1850 invention. **Fixed:** machine tools improving since the early 1800s; interchangeable parts spread widely after 1850.
+6. Unilever "one company." **Fixed:** "run as twin companies in England and the Netherlands."
+
+Not counted by the reviewer, recorded here: the LoC record for the 1805 Adam Smith engraving says only "Stipple engraving by MacKenzie"; "after James Tassie" and "for an 1805 edition" come from the 5.7 ledger's reading of the print's own lettering ("Engraved for Chapman's Edition of Wealth of Nations 1805"). Kept.
+
+**Adjacent findings in the original 5.7 page:** its First & 10 and lecture card say "a railway or a steamship line cost more than any few partners could pay" and call Unilever "one company"; its First & 10 credits coal tar with "the first" dyes only in the 5.5 reading's "Name the link" box. Not edited (originals are never edited in this build).

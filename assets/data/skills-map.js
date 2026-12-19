@@ -9346,7 +9346,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "10",
           "module": "Checkpoint 2",
           "label": "Module 10, Checkpoint 2",
-          "prompt": "Explain how new technology and new ways of raising money worked together to change what people could buy between 1750 and 1900, as a chain of causes. (1) Choose ONE technology of reach (the railroad, the steamship, or the telegraph). Explain what it made possible in the interior of a continent or across an ocean, and how that led to more trade or more migration, with a detail from the lesson. (2) Explain why railways or steamship lines needed more money than one family had, and how ONE practice in banking or finance (limited liability, stock markets, or banks) raised or moved that money. (3) Use ONE business that crossed borders, HSBC or Lever Brothers, to show a company that relied on both global trade and new banking or finance. (4) Explain how this chain made goods more available, more affordable, or more varied, and why living standards rose only for some.",
+          "prompt": "Explain how new technology and new ways of raising money worked together to change what people could buy between 1750 and 1900, as a chain of causes. (1) Choose ONE technology of reach (the railroad, the steamship, or the telegraph). Explain what it made possible in the interior of a continent (steamboats went up rivers, too), and how that led to more trade or more migration, with a detail from the lesson. (2) Explain why a railway needed more money than one family had, and how selling shares to many investors, with limited liability and a stock market, raised that money. (3) Use ONE business that crossed borders, HSBC (a bank) or Lever Brothers, to show a company that relied on both global trade and new banking or finance. (4) Explain how this chain made goods more available, more affordable, or more varied, and why living standards rose only for some.",
           "skill": "",
           "skills": [],
           "skillRaw": "",
@@ -9406,7 +9406,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           ],
           "criteria": [
             "Explain what one technology of reach made possible, and how it led to more trade or migration.",
-            "Explain why it needed new money, and how one banking or finance practice raised it.",
+            "Explain why a railway needed new money, and how selling shares raised it.",
             "Use HSBC or Lever Brothers as a business that relied on both.",
             "Explain how the chain made goods cheaper or more varied, and why only for some."
           ],
@@ -9414,7 +9414,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
             "I can explain how railroads, steamships, and the telegraph reached the interiors of continents and led to more trade and migration, how big businesses that crossed borders relied on new banking and finance, and how goods became cheaper and more varied, for some."
           ],
           "successCriteria": [
-            "I can explain as a chain of causes how a railroad, steamship, or telegraph led to more trade or migration, and how one practice in banking or finance (limited liability, stock markets, or banks) paid for it or helped a business cross borders (HSBC or Lever Brothers); and I can explain how this made goods more available, affordable, or varied, and why living standards rose only for some."
+            "I can explain as a chain of causes how a railroad, steamship, or telegraph led to more trade or migration, and how selling shares, with limited liability and stock markets, paid for it, or how banking or finance helped a business cross borders (HSBC or Lever Brothers); and I can explain how this made goods more available, affordable, or varied, and why living standards rose only for some."
           ]
         },
         "evidence-response": {
@@ -9509,7 +9509,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "05",
           "module": "AP Skill Builder",
           "label": "Module 05, AP Skill Builder",
-          "prompt": "Now do it with the history. Choose ONE development from List A and ONE from List B. List A, technology: Watt's steam engine; Bessemer steel; railroads; steamships; the telegraph. List B, the economy: Britain's repeal of the Corn Laws (1846); Germany's tariffs (1879); limited liability (1855 and 1856); stock markets; HSBC (1865); Lever's Sunlight Soap and its sale of shares (1894); cheaper and more varied goods. First, say exactly what changed in each. Second, choose the kind of link: did one cause the other, make it possible, or answer it? Third, explain how the link works, with a detail from the lesson for each. Fourth, write the connection in one sentence using the frame.",
+          "prompt": "Now do it with the history. Choose ONE development from List A and ONE from List B. List A, technology: Watt's steam engine; Bessemer steel; railroads; steamships; the telegraph. List B, the economy: Britain's repeal of the Corn Laws (1846); limited liability (railway Acts, then the laws of 1855 and 1856); stock markets; HSBC (1865); Lever's Sunlight Soap and its sale of shares (1894); cheaper and more varied goods. First, say exactly what changed in each. Second, choose the kind of link: did one cause the other, make it possible, or answer it? Third, explain how the link works, with a detail from the lesson for each. Fourth, write the connection in one sentence using the frame.",
           "skill": "",
           "skills": [],
           "skillRaw": "Making connections practice",

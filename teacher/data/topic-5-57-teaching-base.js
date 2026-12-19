@@ -720,7 +720,7 @@ window.BEHISTORICAL_TEACHING = {
       "eyebrow": "I · The World of 1750 · Power, About 1750",
       "kc": "KC-5.1.I.B",
       "title": "Energy came from things that grow, blow and flow.",
-      "footer": "Until about 1900, wood and other things that grow were still the world's largest source of energy.",
+      "footer": "Until about 1900, wood and other things that grow still gave as much of the world's energy as coal, or more.",
       "template": {
         "steps": [
           {
@@ -1053,7 +1053,7 @@ window.BEHISTORICAL_TEACHING = {
       "eyebrow": "IV · Longer Reach · Ships and Wires",
       "kc": "KC-5.1.IV",
       "title": "Goods and people by steamship. News by wire.",
-      "footer": "Before, news traveled only as fast as a horse or a ship.",
+      "footer": "Before the electric telegraph, long-distance news mostly traveled as fast as a horse or a ship.",
       "template": {
         "left": {
           "name": "Steamships"
@@ -1414,7 +1414,7 @@ window.BEHISTORICAL_TEACHING = {
           "Less risk, more investors: \"made possible\""
         ],
         "land": [
-          "Start from the BeReady question: a railway cost more than any few partners could pay. So each British railway company asked Parliament for its own Act, which made it a company whose investors could lose only what they put in; that is how crowds bought railway shares in the mid-1840s (263 railway Acts passed in 1846 alone). The 1855 and 1856 laws then gave the same protection to almost any company, without asking Parliament: soap makers, mills and shops, Lever Brothers among them. Do not say the 1855 law paid for the railways.",
+          "Start from the BeReady question: a railway cost more than any few partners could pay. So each British railway company asked Parliament for its own Act, which made it a company whose investors could lose only what they put in; that is how crowds bought railway shares in the mid-1840s (hundreds of railway Acts passed in the mid-1840s; sources give 263 or 272 for 1846). The 1855 and 1856 laws then gave the same protection to almost any company, without asking Parliament: soap makers, mills and shops, Lever Brothers among them. Do not say the 1855 law paid for the railways.",
           "KC-5.1.III.B: transnational businesses \"relied on new practices in banking and finance.\" Limited-liability corporations are one of the CED's examples.",
           "Continuity: the VOC sold shares in 1602 and they were traded in Amsterdam (4.5). Change: from 1720 the Bubble Act forbade forming joint-stock companies without a royal charter or act of Parliament; it was repealed in 1825 (Wikipedia; the Insolvency Service's Technical Manual, chapter 75). The Limited Liability Act of 1855 \"first expressly allowed limited liability for corporations that could be established by the general public\"; the Joint Stock Companies Act of 1856 let \"any group of seven people\" register a limited company (banks and insurers were excluded, so \"almost any\"). France's laws of 1863 and 1867 removed the need for government permission (Freedeman).",
           "Do not say the Companies Act of 1862 created limited liability: it consolidated the law that 1855 and 1856 had made. The old 5.7 said 1862.",
@@ -1502,7 +1502,7 @@ window.BEHISTORICAL_TEACHING = {
             "text": "In **1929** Lever Brothers and Dutch margarine makers form **Unilever**."
           }
         ],
-        "proves": "It protected its brand across the ocean, and in 1929 became part of the College Board's Unilever."
+        "proves": "It protected its brand across the ocean; in 1929 it joined Dutch margarine makers to form Unilever, a company the College Board names."
       },
       "notes": {
         "minutes": 2,
@@ -1560,13 +1560,15 @@ window.BEHISTORICAL_TEACHING = {
           "Cloth: yarn prices fell to a third by 1815",
           "Soap: wrapped bars with a brand name",
           "Food from afar by rail and steamship",
-          "Cause: continued improvement in manufacturing methods"
+          "Cause: continued improvement in manufacturing methods",
+          "Yarn fell before railways; wheat fell after"
         ],
         "land": [
           "KC-5.1: \"continued improvement in manufacturing methods that increased the availability, affordability, and variety of consumer goods.\"",
           "Cloth: around 1750 cotton thread was spun by hand. Harley found that \"the real price of even the coarsest weft yarns fell to only a third of their early 1780s level by 1815.\" The economic historian Knick Harley on cloth: cloth prices \"fell impressively in real terms before the end of the Napoleonic Wars because the price of yarn had fallen so much. Cloth prices continued to fall thereafter as technology improved in weaving and finishing\" (Oxford working paper 81).",
           "Soap: Lever sold soap in wrapped packs bearing the brand name, unusual at the time (MyLearning, with the Port Sunlight Museum). Food from afar: 5.5 showed wheat prices in Liverpool and Chicago drawing together as rail, steamships and the telegraph joined the markets.",
-          "Ask students to sort the three steps under the three words: cheaper cloth is affordability; branded soap is variety; food from afar is availability."
+          "Ask students to sort the three steps under the three words: cheaper cloth is affordability; branded soap is variety; food from afar is availability.",
+          "Chronology for Checkpoint 2: the cotton yarn price fell before 1815, from spinning machines, before any railway. For the later links in the chain, use cheaper wheat from far away (the Liverpool and Chicago gap, 57.6 percent in 1870, 15.6 percent by 1913) and branded soap made from tropical oils."
         ],
         "ask": "Which step is affordability, which is availability, which is variety?",
         "listenFor": "Cloth: affordability. Fruit and wheat from afar: availability. Branded soap: variety (and availability).",
@@ -1630,7 +1632,7 @@ window.BEHISTORICAL_TEACHING = {
       "kind": "cause-chain",
       "eyebrow": "Put It Together · One Chain",
       "title": "More power. Longer reach. New rules, new money. Cheaper goods, for some.",
-      "footer": "Did not change: tariffs in Germany and the United States; selling shares; gains for some, not all.",
+      "footer": "Did not change: the United States kept high tariffs (Germany changed, then went back); selling shares; gains for some, not all.",
       "template": {
         "steps": [
           {
@@ -1647,7 +1649,7 @@ window.BEHISTORICAL_TEACHING = {
           },
           {
             "label": "New money",
-            "text": "Limited liability, stock markets, banks; HSBC and Lever cross borders",
+            "text": "Shares with limited liability, stock markets, banks; HSBC and Lever cross borders",
             "key": true
           },
           {
@@ -1674,7 +1676,7 @@ window.BEHISTORICAL_TEACHING = {
         "land": [
           "The retelling slide: both topics as one chain of causes. Ask students to close their notes and redraw it, five boxes and the arrows, then compare with the slide.",
           "Point to the Key Concepts: the first box is KC-5.1.I.B and KC-5.1.I.E, the second KC-5.1.IV, the third KC-5.1.III.A, the fourth KC-5.1.III.B, the fifth KC-5.1. The arrows from power to reach and from money to goods are causes (5.5's reasoning move); rules and money grew beside the reach, which is why their arrows say \"and\": free trade came in 1846 for its own reasons (Smith, manufacturers, the famine), then let the cheap grain that railways and steamships carried reach British families. The footer is the continuity (5.7's).",
-          "The key link is new money: railways and steamship lines cost more than families could pay, so limited liability and stock markets let thousands of investors pay for them, and businesses grew across borders.",
+          "The key link is new money: a railway cost more than families could pay, so each railway company sold shares to thousands of investors with limited liability (its own Act of Parliament), traded on stock markets; from 1855 almost any company could do the same, and businesses grew across borders. Banks moved money for traders (HSBC); they did not pay for British railways, which were paid for mainly with shares.",
           "Correct the myths here if they come up, naming the opposite mistake each time. \"Watt invented the steam engine\": Newcomen's engine pumped mines from 1712; Watt made engines use far less coal and turn wheels (do not swing to \"Watt changed nothing\"). \"By 1900 the world ran on electricity and cars\": motors gave under 5 percent of American factory power in 1899 and the United States had about 8,000 cars in 1900 (do not swing to \"electricity did not matter\": it was new and growing). \"Adam Smith said government should do nothing\": he gave it three duties (do not swing to \"Smith wanted government to steer trade\"). \"Free trade won everywhere\": Germany went back to tariffs in 1879 and the United States kept them (do not swing to \"nothing changed\": Britain repealed the Corn Laws). \"Industry made everyone richer\": the CED says \"for some\" (do not swing to \"no one gained\")."
         ],
         "ask": "Which arrow is the one that joins the two topics?",
@@ -1793,7 +1795,7 @@ window.BEHISTORICAL_TEACHING = {
         "land": [
           "The pilot routine (Jeff, 2026-12-19): 02 First & 10, 05 Skill Builder, 06 Checkpoint 1, 08 Primary Source and 10 Checkpoint 2, gathered with Gather All My Work into one Canvas submission. The First & 10 is done; these are the other four, in order.",
           "Skill Builder (5.B): one development from List A (technology) and one from List B (the economy), the kind of link, a detail for each, one sentence. Checkpoint 1 (independent, no coach): a machine and its fuel, one new method, one of Smith's ideas and a cause of 1846, and where tariffs stayed or came back. Primary Source: Smith's Wealth of Nations; question 3 asks how railways and steamships made his advice matter for bread.",
-          "Checkpoint 2 (Causation): one technology of reach (railroad, steamship or telegraph) and the trade or migration it led to, why it needed more money than a family had and one practice that raised it, HSBC or Lever as a business that relied on both, and cheaper goods for some. No student can earn full credit from one topic alone.",
+          "Checkpoint 2 (Causation): one technology of reach (railroad, steamship or telegraph) and the trade or migration it led to, why a railway needed more money than a family had and how selling shares, with limited liability and stock markets, raised it, HSBC or Lever as a business that relied on both, and cheaper goods for some. No student can earn full credit from one topic alone.",
           "Protect the independent writing time: Checkpoint 1 has no coach; Checkpoint 2 may use Socrates and finishes at home if needed. Early finishers: the Evidence Lab (Module 07) or BeSurreal (Module 04)."
         ],
         "ask": "Which link will you use in Checkpoint 2?",
