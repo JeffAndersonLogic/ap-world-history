@@ -76,6 +76,34 @@ they refuse: such a pairing needs a different scheme, not a rules change made in
    titles the event "APW - 5.5 + 5.7 - <title>" and heads it "Topics 5.5 and 5.7: <title>".
    Write its Canvas `OVERVIEWS` entry under its short form, `'5.5 + 5.7'`, or under `'5.57'`.
    Delete the temporary `homeworkDue` on the day before it (the schedule test says when).
+7. Map: add a spec to `scripts/lib/instructional-map-specs.js` with `id: 'topic-5-57'` (the
+   file name) and `code` and `subtitle` naming the label, never the id; `npm run build:maps`.
+8. Deck (Jeff, 2026-12-19: every combined lesson has its own deck covering every Key Concept
+   of its topics). Files `teacher/data/topic-5-57-{teaching-base,presentation-assets,
+   visual-assets,teaching}.js`, `teacher/topic-5-57-os.html`, `teacher/topic-5-57-story-os.html`,
+   `teacher/present-topic-5-57.html`, `unit-5/presentation-topic-5-57-student.html`; register
+   it in `DECKS` (and the converter map) in `scripts/build-teaching-os-student-decks.js` and in
+   `TOOLS` in `scripts/build-teacher-index.js` without `undated`, so Today routes to it.
+   `meta.topic` is the id (it keys the Key Concept band); add `meta.label: 'Topics 5.5 and
+   5.7'`, which the projector's hold screen and the briefing print. The story-os page copied
+   from another topic prints `'Topic '+T.meta.topic` on its hold screen: replace it with
+   `T.meta.label||('Topic '+T.meta.topic)`, as `topic-5-57-story-os.html` does. With two
+   learning objectives, give each its own synthesis slide (`kc` is one code per slide).
+9. Unit hub (Jeff, 2026-12-19): a standard two-layer `a.unit-card` in a separate "Combined
+   Lessons" section after the topic grid of `unit-N/index.html` (5.57's is there), with the
+   short form in its number line ("TOPICS 5.5 + 5.7"). The topic cards stay as they are.
+10. Review packets: `node scripts/capture-topic-for-review.js 5.57 <dir>` works; it tells the
+    reviewer which CED entries and picture folders to read and finds the Canvas text by label.
+11. Model answers for the checkpoints go to AndersonLogic-OS
+    (`04_PRODUCTS/BeHistorical/Assessments/`), never here.
+
+**Places the internal id reached a student, all now named by the label:** the AI coach's
+reference file and a reading's title (found by session 1); the module artwork's SVG titles
+(`build-module-art.js`) and the student deck's top bar and browser tab
+(`build-teaching-os-student-decks.js`), found while building 5.57; and the projector hold
+screen. The one place it stays is the `#BHV|...|topic=5.57|...` record line at the foot of a
+Gather All My Work paste, which the teacher's Skills Lens parses; it is a data contract, not a
+heading, and changing it would break the parser.
 
 **The original topic pages and their data are never edited.**
 
@@ -86,8 +114,9 @@ they refuse: such a pairing needs a different scheme, not a rules change made in
   objective). A registered lesson with no page prints `NOT BUILT YET` by name.
 - `combined-lessons.test.js`: the id rule and backup key shape, the registry's copy of the
   rules' pattern, the labels, the renderer's inlined table (`npm run build:combined-lessons`
-  after any registry change; `--check` is in the suite), and that a built lesson's pages never
-  print its internal id.
+  after any registry change; `--check` is in the suite), and that a built lesson's pages, its
+  generated module art and map, and its generated student deck never print its internal id
+  (the art and deck checks were added with 5.57 and shown failing before their fixes).
 - `readings-golden.js` names a combined reading as new writing with no original, rather than
   failing on it or skipping it in silence.
 - Lesson counts in `readings-parse.test.js`, `socrates-contract.test.js` and
