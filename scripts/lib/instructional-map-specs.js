@@ -459,6 +459,41 @@ module.exports = [
     note: 'Each arrow joins the two ends of a line, cable or voyage; it is not the exact path. Regions are approximate.'
   },
   {
+    // The combined lesson for Topics 5.5 and 5.7 (docs/claude/combined-lessons.md).
+    // Its file is keyed on the internal id; the map prints only the topic numbers.
+    id: 'topic-5-57',
+    code: 'Topics 5.5 and 5.7',
+    title: 'Power, Reach and Money, 1846 to 1879',
+    subtitle: 'Topics 5.5 and 5.7 \u00b7 Power, Money, and Markets',
+    highlights: [
+      { zone: 'britain', label: 'BRITAIN', labelSide: 'left', tone: 'gold', legend: 'Britain: 225 million tons of coal in 1900; free trade from 1846' },
+      { zone: [-78.5, 41, 4, 2.4], label: 'PENNSYLVANIA', labelSide: 'above', tone: 'bronze', legend: 'Pennsylvania: oil from 1859' },
+      { zone: [10.5, 51.5, 3.2, 2.4], label: 'GERMANY', labelSide: 'right', tone: 'slate', legend: 'Germany: tariffs back on grain from 1879' },
+      { zone: [118.5, 27, 4.5, 6.5], label: 'HONG KONG & SHANGHAI', labelSide: 'right', tone: 'sage', legend: 'Hong Kong and Shanghai: HSBC opens, 1865' }
+    ],
+    flows: [
+      { from: [-95.9, 41.3], to: [-121.5, 38.6], label: 'Across the US, 1869', bow: -0.25 },
+      { from: [-10.3, 51.9], to: [-53.4, 47.9], label: 'Atlantic cable, 1866', bow: 0.18 },
+      { from: [-1, 50.8], to: [72.8, 19], label: 'By steamship through Suez, from 1869', bow: 0.22 },
+      { from: [116, 26], to: [3, 52.5], label: '1865', bow: -0.18 }
+    ],
+    points: [
+      { at: [-79.7, 41.6], label: 'Titusville' },
+      { at: [72.8, 19], label: 'Bombay', note: 'cable, 1870' }
+    ],
+    legend: [
+      { kind: 'area', tone: 'gold', text: 'Britain: coal; Corn Laws repealed, 1846' },
+      { kind: 'area', tone: 'bronze', text: 'Pennsylvania: oil from 1859, at Titusville' },
+      { kind: 'area', tone: 'slate', text: 'Germany: tariffs back on grain and iron from 1879' },
+      { kind: 'area', tone: 'sage', text: 'Hong Kong and Shanghai: HSBC opens, 1865' },
+      { kind: 'flow', step: 1, text: 'Railroad across the United States, 1869' },
+      { kind: 'flow', step: 2, text: 'Telegraph cable across the Atlantic, 1866' },
+      { kind: 'flow', step: 3, text: 'Steamships through the Suez Canal, from 1869' },
+      { kind: 'flow', step: 4, text: 'HSBC opens an office in London, 1865' }
+    ],
+    note: 'Each arrow joins two places; it is not the exact path. Regions are approximate.'
+  },
+  {
     id: 'topic-5-6',
     code: 'Topic 5.6',
     title: 'Two States Build Industry, 1820s to 1895',

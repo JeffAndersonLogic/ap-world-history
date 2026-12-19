@@ -728,6 +728,40 @@ window.BEHISTORICAL_KEY_CONCEPTS = {
       "text": "Nationalism also became a major force shaping the historical development of states and empires"
     }
   ],
+  "5.57": [
+    {
+      "code": "Unit 5: Learning Objective F",
+      "text": "Explain how technology shaped economic production over time."
+    },
+    {
+      "code": "KC-5.1.I.B",
+      "text": "The development of machines, including steam engines and the internal combustion engine, made it possible to take advantage of both existing and vast newly discovered resources of energy stored in fossil fuels, specifically coal and oil. The fossil fuels revolution greatly increased the energy available to human societies."
+    },
+    {
+      "code": "KC-5.1.I.E",
+      "text": "The “second industrial revolution” led to new methods in the production of steel, chemicals, electricity, and precision machinery during the second half of the 19th century."
+    },
+    {
+      "code": "KC-5.1.IV",
+      "text": "Railroads, steamships, and the telegraph made exploration, development, and communication possible in interior regions globally, which led to increased trade and migration."
+    },
+    {
+      "code": "Unit 5: Learning Objective H",
+      "text": "Explain the development of economic systems, ideologies, and institutions and how they contributed to change in the period from 1750 to 1900."
+    },
+    {
+      "code": "KC-5.1.III.A",
+      "text": "Western European countries began abandoning mercantilism and adopting free trade policies, partly in response to the growing acceptance of Adam Smith’s theories of laissez-faire capitalism and free markets."
+    },
+    {
+      "code": "KC-5.1.III.B",
+      "text": "The global nature of trade and production contributed to the proliferation of large-scale transnational businesses that relied on new practices in banking and finance."
+    },
+    {
+      "code": "KC-5.1",
+      "text": "The development of industrial capitalism led to increased standards of living for some, and to continued improvement in manufacturing methods that increased the availability, affordability, and variety of consumer goods."
+    }
+  ],
   "6.1": [
     {
       "code": "Unit 6: Learning Objective A",
