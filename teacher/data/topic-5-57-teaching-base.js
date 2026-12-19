@@ -1335,7 +1335,7 @@ window.BEHISTORICAL_TEACHING = {
           "The join between the two topics: the same railways and ships that closed the wheat price gap (section IV) brought the cheap American and Russian grain that German farmers asked to be protected from in 1879. Britain, which had repealed its Corn Laws in 1846, decades before this grain arrived, kept free trade and its cheap bread; Germany protected its farmers. The same technology met two different policies."
         ],
         "ask": "What is the continuity on this slide?",
-        "listenFor": "Tariffs never disappeared: the United States kept them high, and Germany brought them back. That is a reversal in Germany and a continuity in America.",
+        "listenFor": "Tariffs never disappeared: the United States raised them in 1861 and kept them high, and Germany brought them back. A reversal in Germany; a continuity in America from 1861 to 1900.",
         "ap": "KC-5.1.III.A (\"began\"); Continuity and Change."
       }
     },
@@ -1547,9 +1547,9 @@ window.BEHISTORICAL_TEACHING = {
             "text": "Ships and railways bring **fruit, tea and wheat** to city markets."
           },
           {
-            "label": "The cause",
+            "label": "The causes",
             "key": true,
-            "text": "**Continued improvement in manufacturing methods.**"
+            "text": "**Better manufacturing methods** (the CED's words) and **cheaper transport** by rail and steamship."
           }
         ]
       },
@@ -1632,7 +1632,7 @@ window.BEHISTORICAL_TEACHING = {
       "kind": "cause-chain",
       "eyebrow": "Put It Together · One Chain",
       "title": "More power. Longer reach. New rules, new money. Cheaper goods, for some.",
-      "footer": "Did not change: the United States kept high tariffs (Germany changed, then went back); selling shares; gains for some, not all.",
+      "footer": "Did not change: tariffs never disappeared (the US kept them high from 1861; Germany went back to them); selling shares; gains for some, not all.",
       "template": {
         "steps": [
           {
@@ -1654,14 +1654,14 @@ window.BEHISTORICAL_TEACHING = {
           },
           {
             "label": "Cheaper goods",
-            "text": "More available, affordable and varied, for some"
+            "text": "Better methods and cheaper transport: more available, affordable and varied, for some"
           }
         ],
         "links": [
           "so",
           "and",
           "and",
-          "so"
+          "and"
         ]
       },
       "notes": {
@@ -1675,12 +1675,12 @@ window.BEHISTORICAL_TEACHING = {
         ],
         "land": [
           "The retelling slide: both topics as one chain of causes. Ask students to close their notes and redraw it, five boxes and the arrows, then compare with the slide.",
-          "Point to the Key Concepts: the first box is KC-5.1.I.B and KC-5.1.I.E, the second KC-5.1.IV, the third KC-5.1.III.A, the fourth KC-5.1.III.B, the fifth KC-5.1. The arrows from power to reach and from money to goods are causes (5.5's reasoning move); rules and money grew beside the reach, which is why their arrows say \"and\": free trade came in 1846 for its own reasons (Smith, manufacturers, the famine), then let the cheap grain that railways and steamships carried reach British families. The footer is the continuity (5.7's).",
+          "Point to the Key Concepts: the first box is KC-5.1.I.B and KC-5.1.I.E, the second KC-5.1.IV, the third KC-5.1.III.A, the fourth KC-5.1.III.B, the fifth KC-5.1. The arrow from power to reach is a cause (5.5's reasoning move); rules, money and cheaper goods grew beside the reach, which is why their arrows say \"and\". Cheaper goods came from better manufacturing methods and cheaper transport, not from the new money: free trade came in 1846 for its own reasons (Smith, manufacturers, the famine), then let the cheap grain that railways and steamships carried reach British families. The footer is the continuity (5.7's).",
           "The key link is new money: a railway cost more than families could pay, so each railway company sold shares to thousands of investors with limited liability (its own Act of Parliament), traded on stock markets; from 1856 almost any company could do the same, and businesses grew across borders. Banks moved money for traders (HSBC); they did not pay for British railways, which were paid for mainly with shares.",
           "Correct the myths here if they come up, naming the opposite mistake each time. \"Watt invented the steam engine\": Newcomen's engine pumped mines from 1712; Watt made engines use far less coal and turn wheels (do not swing to \"Watt changed nothing\"). \"By 1900 the world ran on electricity and cars\": motors gave under 5 percent of American factory power in 1899 and the United States had about 8,000 cars in 1900 (do not swing to \"electricity did not matter\": it was new and growing). \"Adam Smith said government should do nothing\": he gave it three duties (do not swing to \"Smith wanted government to steer trade\"). \"Free trade won everywhere\": Germany went back to tariffs in 1879 and the United States kept them (do not swing to \"nothing changed\": Britain repealed the Corn Laws). \"Industry made everyone richer\": the CED says \"for some\" (do not swing to \"no one gained\")."
         ],
         "ask": "Which arrow is the one that joins the two topics?",
-        "listenFor": "Reach to rules (cheap grain needed free trade to reach British families) or power to money (railways needed investors)."
+        "listenFor": "Reach to money (railways needed investors), or rules and reach together (free trade, already chosen in 1846, let the cheap grain in)."
       }
     },
     {

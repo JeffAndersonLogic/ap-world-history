@@ -153,3 +153,25 @@ History, 10 findings, all fixed:
 10. Success criterion 3's "paid for it" could mean a steamship. **Fixed:** "paid for railways".
 
 **The trend.** Pass 1 found 13, pass 2 16, pass 3 16 (each fixed before the next). The size of the findings fell: pass 1 and 2 each found a wrong causal link at the heart of the lesson (who paid for railways); pass 3's largest was the wording of the chain itself, and the rest were dates and qualifiers. Under the safety valve (three passes still finding defects), a targeted fourth pass follows, then the loop stops.
+
+### Pass 4 (2026-12-19): one targeted history reviewer, default model (the safety valve)
+
+Read only the surfaces where pass 3 found defects: the First & 10, the lecture cards, the map
+key, criterion 3, the Skill Builder, Checkpoint 2, and slides 1, 2, 4, 13, 16, 18, 20 to 23 with
+their notes. 3 findings, all fixed:
+1. The retelling chain's last arrow ("so") credited new money with cheaper goods, which the lesson
+   dates earlier and the CED gives to manufacturing methods. **Fixed:** the link is "and", box 5
+   reads "Better methods and cheaper transport", and the notes say cheaper goods did not come
+   from the new money.
+2. Slide 21 put rail and steamship transport under a box reading only "manufacturing methods".
+   **Fixed:** "The causes: better manufacturing methods (the CED's words) and cheaper transport by
+   rail and steamship."
+3. Slide 23 called US tariffs unchanged across the lesson's span; the US raised them in 1861
+   (Morrill Tariff; Taussig). **Fixed:** "tariffs never disappeared (the US kept them high from
+   1861 ...)"; slide 16's listen-for matches.
+
+**The loop stops here** under the safety valve. Verified sound by pass 4: the Zollverein grain
+duties (1853), HSBC's 1865 openings and 16 countries and territories by 1900, the 55 million
+figure, and the dates and laws it re-read. The findings fell from causal errors at the lesson's
+center (passes 1 and 2) to wording of the chain and dates (pass 3) to three wording slips on
+the deck (pass 4). No NEEDS JEFF row remains open.

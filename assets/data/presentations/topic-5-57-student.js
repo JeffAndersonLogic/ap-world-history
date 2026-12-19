@@ -646,9 +646,9 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "text": "Ships and railways bring **fruit, tea and wheat** to city markets."
           },
           {
-            "label": "The cause",
+            "label": "The causes",
             "key": true,
-            "text": "**Continued improvement in manufacturing methods.**"
+            "text": "**Better manufacturing methods** (the CED's words) and **cheaper transport** by rail and steamship."
           }
         ]
       }
@@ -689,7 +689,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "cause-chain",
       "eyebrow": "Put It Together · One Chain",
       "title": "More power. Longer reach. New rules, new money. Cheaper goods, for some.",
-      "footer": "Did not change: the United States kept high tariffs (Germany changed, then went back); selling shares; gains for some, not all.",
+      "footer": "Did not change: tariffs never disappeared (the US kept them high from 1861; Germany went back to them); selling shares; gains for some, not all.",
       "template": {
         "steps": [
           {
@@ -711,14 +711,14 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "Cheaper goods",
-            "text": "More available, affordable and varied, for some"
+            "text": "Better methods and cheaper transport: more available, affordable and varied, for some"
           }
         ],
         "links": [
           "so",
           "and",
           "and",
-          "so"
+          "and"
         ]
       }
     },
