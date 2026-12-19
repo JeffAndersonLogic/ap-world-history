@@ -25,7 +25,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "text": "Who paid for the first factories in Egypt and Japan?"
           }
         ],
-        "turn": "A factory needs **power** and **money**. In 1750 power came from muscles, wood, wind and water, and money came from **families or the state**. What happened when **both grew**?"
+        "turn": "A factory needs **power** and **money**. In 1750 power came from muscles, wood, wind and water, and money came mostly from **families and partners, or the state**. What happened when **both grew**?"
       }
     },
     {
@@ -104,7 +104,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "story-steps",
       "eyebrow": "I · The World of 1750 · Power, About 1750",
       "title": "Energy came from things that grow, blow and flow.",
-      "footer": "Until about 1900, wood and other things that grow still gave as much of the world's energy as coal, or more.",
+      "footer": "Around 1900, wood and other things that grow still gave about half of the world's energy, about as much as coal.",
       "kc": "KC-5.1.I.B",
       "template": {
         "steps": [
@@ -371,7 +371,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "label": "Asia",
             "key": true,
-            "text": "**29 million** Indians, **19 million** Chinese: to Southeast Asia and the Indian Ocean rim, 1846 to 1940."
+            "text": "**29 million** Indians, **19 million** Chinese: to Southeast Asia and the Indian Ocean rim, 1846 to 1940; many later went home."
           }
         ],
         "visual": {
@@ -458,7 +458,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "timeline-lanes",
       "eyebrow": "V · New Rules for Trade · Others Follow, for a While",
       "title": "Others followed, for a while.",
-      "footer": "In the late 1870s cheap grain by rail and ship pushed Germany back to tariffs. Britain kept free trade.",
+      "footer": "Cheap grain by rail and ship, and a slump for its iron makers, pushed Germany back to tariffs in 1879. Britain kept free trade.",
       "kc": "KC-5.1.III.A",
       "template": {
         "range": [
@@ -525,7 +525,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "continuity-change",
       "eyebrow": "VI · New Money, Bigger Business · Old Idea, New Rules",
       "title": "Selling shares was old. Who could do it changed.",
-      "footer": "Railways won limited liability one Act at a time; from 1855 almost any company could have it.",
+      "footer": "Railways won limited liability one Act at a time; from 1856 almost any company could have it.",
       "kc": "KC-5.1.III.B",
       "template": {
         "date": "1855",
@@ -540,7 +540,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "after": {
           "tag": "After",
           "items": [
-            "1855: almost any company, without asking Parliament",
+            "1855: larger companies, without asking Parliament",
             "1856: almost any seven people can register",
             "France follows, 1863 and 1867"
           ]
@@ -593,7 +593,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "panels": [
           {
             "tag": "1886 · Warrington, England",
-            "text": "Lever Bros. registers a **Sunlight** soap label in the United States.",
+            "text": "Lever Bros. registers a **Sunlight** trademark in the United States.",
             "visual": {
               "url": "../assets/images/topics/5-7/lever-sunlight-self-washer-trademark-1886.jpg",
               "alt": "A yellowed United States trademark form headed Trade-Mark, Lever Bros., Soap for household and all other purposes, registered August 31, 1886, with a small printed label pasted in the middle reading Sunlight, the Self-Washer Tablet",
@@ -664,22 +664,22 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "name": "Gained"
         },
         "right": {
-          "name": "Gained little"
+          "name": "Gained less"
         },
         "rows": [
           {
-            "label": "When",
+            "label": "Which years",
             "left": "British working families, much faster from about 1860",
             "right": "British working families, 1780s to 1850s: under 15 percent, by one estimate"
           },
           {
-            "label": "Buyers, growers",
-            "left": "Buyers of the new goods",
+            "label": "Who made the goods",
+            "left": "Factory owners and investors",
             "right": "Many who grew the cotton, palm oil and tea (Unit 6)"
           },
           {
-            "label": "In cities",
-            "left": "Families with wages to spend on new goods",
+            "label": "In the cities",
+            "left": "Families with steady wages",
             "right": "Many of the city poor (Topic 5.9)"
           }
         ]

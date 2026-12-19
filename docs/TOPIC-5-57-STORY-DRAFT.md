@@ -152,7 +152,7 @@ open markets, and the famine forced the issue. And the change was not for good e
 late 1870s cheap grain from the American prairies and from Russia, carried by railways and ships,
 drove grain prices down, and from 1879 Germany put tariffs back on grain and iron. The United States
 kept its tariffs high. Britain, which had chosen free trade in 1846 for its own reasons, kept it and
-let the cheap grain in; Germany protected its farmers. The same technology met two different rules.
+let the cheap grain in; Germany protected its farmers and its iron makers. The same technology met two different rules.
 
 **Part 4: Bigger business, new money.** A railway cost more than any family could
 pay (many steamship lines stayed partnerships, helped by mail payments). Companies that sold shares were not new (the VOC, 1602), but three practices in banking and
@@ -184,8 +184,8 @@ gains went to some and not others.
 **So, how did technology shape production, and how did economic systems and institutions change?**
 Machines unlocked coal and then oil, and new methods made steel, chemicals, electricity and precise
 machines; railroads, steamships and the telegraph carried goods, people and news into the interiors
-of continents, so trade and migration grew. That trade, and those costly machines, needed new rules
-and new money: Britain and much of Western Europe moved toward free trade, partly persuaded by Adam
+of continents, so trade and migration grew. Building those costly railways needed new money, and free trade,
+chosen in Britain in 1846 for its own reasons, later let the cheap grain in: Britain and much of Western Europe moved toward free trade, partly persuaded by Adam
 Smith, and limited liability, stock markets and banks let businesses such as HSBC and Lever Brothers
 grow across borders. Together they made goods cheaper and more varied, for some.
 

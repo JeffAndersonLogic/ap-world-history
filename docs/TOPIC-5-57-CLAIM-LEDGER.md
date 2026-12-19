@@ -129,3 +129,27 @@ History, 6 findings, all fixed:
 Not counted by the reviewer, recorded here: the LoC record for the 1805 Adam Smith engraving says only "Stipple engraving by MacKenzie"; "after James Tassie" and "for an 1805 edition" come from the 5.7 ledger's reading of the print's own lettering ("Engraved for Chapman's Edition of Wealth of Nations 1805"). Kept.
 
 **Adjacent findings in the original 5.7 page:** its First & 10 and lecture card say "a railway or a steamship line cost more than any few partners could pay" and call Unilever "one company"; its First & 10 credits coal tar with "the first" dyes only in the 5.5 reading's "Name the link" box. Not edited (originals are never edited in this build).
+
+### Pass 3 (2026-12-19): two fresh reviewers on a new packet
+
+Page truth, 6 findings, all fixed (two partly):
+1. Wood against coal around 1900 still read as a contradiction. **Fixed** with one wording everywhere: coal "about half ... about as much as wood and other things that grow" (the 5.5 ledger's Our World in Data figures, biomass 6,111 TWh and coal 5,728 TWh in 1900, put them nearly equal). The reviewer's "biomass two-fifths" was from memory and is not adopted.
+2. BeReady: money in 1750 "came from families or the state" erased chartered companies. **Fixed:** "mostly from families and partners, or the state".
+3. Slide 22's row labels hard to decode, a circular cell. **Fixed:** "Which years", "Who made the goods" (factory owners and investors), "In the cities" (families with steady wages); the column is "Gained less".
+4. The 5.7 video prompt gave Smith as the sole cause; slide 16 gave grain as the sole cause of 1879. **Fixed** (and see history 8).
+5. Continuity and change taught but not assessed in Checkpoint 2 (raised a second time). **Fixed:** Checkpoint 2 step 4 now ends "Then name ONE thing that did not change between 1750 and 1900"; the declared reasoning process stays Causation.
+6. Slide 13's Asian migration totals are departures. **Fixed:** "many later went home".
+
+History, 10 findings, all fixed:
+1. The reading's "each link made the next one possible" ran backward twice: free trade (1846) came before the 1860s reach, and the new money came before the railways. **Fixed** in the support card, the Section 1 callout, the Section 7 summary and the deck's preflight, road map and preflight-avoid notes: railways needed new money; free trade, chosen in 1846 for its own reasons, later let cheap grain in; not every arrow is a cause.
+2. "By 1815, before any railway": the Surrey Iron Railway (1803) and the Middleton Railway's steam locomotives (1812) came first. **Fixed:** "years before the first steam railway between two cities (1830)".
+3. The 1855 law credited with "almost any company". **Fixed:** 1855, larger registered companies (about 25 or more owners); 1856, almost any seven people (Wikipedia, Limited Liability Act 1855).
+4. "Iron built the first steamships": the first had wooden hulls. **Fixed:** iron engines; iron hulls from the 1840s.
+5. Lecture card 4 dropped "after allowing for rising prices" from Harley's real-price figure. **Fixed.**
+6. Pearl Street "began selling" power in 1882; billing began in January 1883. **Fixed:** "began supplying".
+7. The 1886 Lever document is a registered trademark reading "Sunlight" the "Self-Washer" Tablet, not a label. **Fixed** on the panel and in the notes.
+8. Germany's 1879 tariff given one cause in the callouts and slide 16. **Fixed:** cheap grain and a slump for its iron makers (Wikipedia, German tariff of 1879; Marriage of Iron and Rye), on the reading, slide 16, the lecture card and the map key.
+9. Map key "where coal and oil came from." **Fixed:** "Two places where coal and oil were mined."
+10. Success criterion 3's "paid for it" could mean a steamship. **Fixed:** "paid for railways".
+
+**The trend.** Pass 1 found 13, pass 2 16, pass 3 16 (each fixed before the next). The size of the findings fell: pass 1 and 2 each found a wrong causal link at the heart of the lesson (who paid for railways); pass 3's largest was the wording of the chain itself, and the rest were dates and qualifiers. Under the safety valve (three passes still finding defects), a targeted fourth pass follows, then the loop stops.

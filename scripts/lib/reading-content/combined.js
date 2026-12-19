@@ -39,7 +39,7 @@ module.exports = {
       "Making Connections"
     ],
     "supportCards": {
-      "beforeYouRead": "<strong>More power. Longer reach. New rules, new money. Cheaper goods, for some.</strong> As you read, build one chain of causes. Each link made the next one possible. Also keep a short list of what did not change.",
+      "beforeYouRead": "<strong>More power. Longer reach. New rules, new money. Cheaper goods, for some.</strong> As you read, build one chain. Some links caused the next one; others grew up beside them and worked with them. Also keep a short list of what did not change.",
       "readingTarget": "How did new machines and new money change what the world could make, sell, and buy between 1750 and 1900?"
     },
     "vocabulary": [
@@ -75,7 +75,7 @@ module.exports = {
         ],
         "callout": {
           "label": "AP Thinking, Causation",
-          "raw": "<p><strong>Build one chain.</strong> This lesson joins two topics: 5.5, how technology changed what the world could make, and 5.7, how trade, business, and goods changed. They are one story, because each change made the next one possible. Start your chain here, with two problems: limited power and limited money.</p>"
+          "raw": "<p><strong>Build one chain.</strong> This lesson joins two topics: 5.5, how technology changed what the world could make, and 5.7, how trade, business, and goods changed. They are one story, because the changes worked together: some caused the next, and others grew up beside them. Start your chain here, with two problems: limited power and limited money.</p>"
         }
       },
       {
@@ -93,7 +93,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "Britain mined about 65 million tons of coal in 1854 and about 225 million tons in 1900. By about 1900, coal supplied about half of all the energy used in the whole world. Historians call this the fossil fuels revolution: machines let people use energy that had been stored for millions of years."
+            "html": "Britain mined about 65 million tons of coal in 1854 and about 225 million tons in 1900. By about 1900, coal supplied about half of all the energy used in the whole world, about as much as wood and other things that grow. Historians call this the fossil fuels revolution: machines let people use energy that had been stored for millions of years."
           },
           {
             "type": "p",
@@ -116,7 +116,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "<strong>Steel.</strong> Steel is stronger and tougher than ordinary iron, but it was slow and costly to make. In 1856 Henry Bessemer showed that blowing air through melted iron burned out the impurities and made steel quickly. The United States made about 69,000 tons of steel in 1870 and about 10 million tons in 1900. Steel became rails, bridges, ships, and machines. <strong>Chemicals.</strong> In 1856 William Perkin, an eighteen-year-old London chemistry student, made a purple dye, mauve, from coal tar, and German companies such as BASF, founded in 1865, built laboratories to invent new dyes. <strong>Electricity.</strong> In 1882 Thomas Edison's Pearl Street Station in New York began selling electric power, though in 1899 electric motors gave less than 5 percent of the power in American factories. <strong>Precision machinery.</strong> Machine tools, improving since the early 1800s, cut metal parts so exactly that one part fit any copy of the same machine, and after 1850 these interchangeable parts spread widely."
+            "html": "<strong>Steel.</strong> Steel is stronger and tougher than ordinary iron, but it was slow and costly to make. In 1856 Henry Bessemer showed that blowing air through melted iron burned out the impurities and made steel quickly. The United States made about 69,000 tons of steel in 1870 and about 10 million tons in 1900. Steel became rails, bridges, ships, and machines. <strong>Chemicals.</strong> In 1856 William Perkin, an eighteen-year-old London chemistry student, made a purple dye, mauve, from coal tar, and German companies such as BASF, founded in 1865, built laboratories to invent new dyes. <strong>Electricity.</strong> In 1882 Thomas Edison's Pearl Street Station in New York began supplying electric power, though in 1899 electric motors gave less than 5 percent of the power in American factories. <strong>Precision machinery.</strong> Machine tools, improving since the early 1800s, cut metal parts so exactly that one part fit any copy of the same machine, and after 1850 these interchangeable parts spread widely."
           }
         ],
         "callout": {
@@ -131,7 +131,7 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "Coal drove the machines that moved things. Iron built the first railways and steamships, and from the 1860s and 1870s cheaper steel made longer-lasting rails and, later, stronger ships. Before them, heavy goods moved cheaply only by water, and the interiors of continents, far from a river or the sea, were hard to reach. Russia had 27 kilometers of railway in 1840 and more than 53,000 in 1900. India's first passenger train ran from Bombay to Thane in 1853, and in 1869 the first railroad across the United States was finished at Promontory Summit, Utah."
+            "html": "Coal drove the machines that moved things. Iron built the first railways and the engines of the first steamships, whose hulls were wood until iron hulls spread from the 1840s; from the 1860s and 1870s cheaper steel made longer-lasting rails and, later, stronger ships. Before them, heavy goods moved cheaply only by water, and the interiors of continents, far from a river or the sea, were hard to reach. Russia had 27 kilometers of railway in 1840 and more than 53,000 in 1900. India's first passenger train ran from Bombay to Thane in 1853, and in 1869 the first railroad across the United States was finished at Promontory Summit, Utah."
           },
           {
             "type": "p",
@@ -167,7 +167,7 @@ module.exports = {
         ],
         "callout": {
           "label": "AP Thinking, Continuity and Change",
-          "raw": "<p><strong>Changed, and continued.</strong> Western Europe <em>began</em> to move from mercantilism to free trade. Britain changed and stayed changed; Germany changed and then went back; the United States kept its tariffs. When cheap grain by rail and ship arrived in the late 1870s, Britain, which had dropped its Corn Laws in 1846, let it in, and Germany put up tariffs against it: the same new technology met two different rules.</p>"
+          "raw": "<p><strong>Changed, and continued.</strong> Western Europe <em>began</em> to move from mercantilism to free trade. Britain changed and stayed changed; Germany changed and then went back; the United States kept its tariffs. When cheap grain by rail and ship arrived in the late 1870s, Britain, which had dropped its Corn Laws in 1846 for its own reasons, let it in. Germany put up tariffs, partly against that grain and partly to protect its iron industry after a slump: the same new technology met two different rules.</p>"
         }
       },
       {
@@ -190,7 +190,7 @@ module.exports = {
         ],
         "callout": {
           "label": "AP Thinking, Making Connections",
-          "raw": "<p><strong>How does one development relate to another?</strong> It can cause it, make it possible, or answer it. Section 5 has one: cheap grain by rail and ship led Germany to answer with tariffs in 1879. That is an \"answered\" link. As you read this section, look for a link of a different kind.</p>"
+          "raw": "<p><strong>How does one development relate to another?</strong> It can cause it, make it possible, or answer it. Section 5 has one: cheap grain by rail and ship was one reason Germany answered with tariffs in 1879 (a slump in its iron industry was another). That is an \"answered\" link. As you read this section, look for a link of a different kind.</p>"
         }
       },
       {
@@ -200,7 +200,7 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "Factories kept improving how they made things, and trains and ships kept carrying goods farther, so goods became more available, more affordable, and more varied. Spinning machines came first: by 1815, before any railway, even the coarsest cotton yarn cost about a third of what it had in the early 1780s, even after taking rising prices into account. Later, trains and steamships made food from far away cheaper too: the wheat price gap between Chicago and Liverpool fell from 57.6 percent in 1870 to 15.6 percent by 1913. Soap that grocers had cut from long bars came in wrapped, branded bars like Sunlight. Fruit, tea, and wheat arrived from far away."
+            "html": "Factories kept improving how they made things, and trains and ships kept carrying goods farther, so goods became more available, more affordable, and more varied. Spinning machines came first: by 1815, years before the first steam railway between two cities (1830), even the coarsest cotton yarn cost about a third of what it had in the early 1780s, even after taking rising prices into account. Later, trains and steamships made food from far away cheaper too: the wheat price gap between Chicago and Liverpool fell from 57.6 percent in 1870 to 15.6 percent by 1913. Soap that grocers had cut from long bars came in wrapped, branded bars like Sunlight. Fruit, tea, and wheat arrived from far away."
           },
           {
             "type": "p",
@@ -208,7 +208,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "So, how did technology and the economy change between 1750 and 1900? Machines unlocked the energy in coal and then oil, and new methods made steel, chemicals, electricity, and precise machines. Railroads, steamships, and the telegraph carried goods, people, and news into the interiors of continents, so trade and migration grew. That trade, and those costly machines, needed new rules and new money: Britain and much of Western Europe moved toward free trade, partly persuaded by Adam Smith, and shares with limited liability, stock markets, and banks let businesses such as HSBC and Lever Brothers grow across borders. Together they made goods cheaper and more varied, for some."
+            "html": "So, how did technology and the economy change between 1750 and 1900? Machines unlocked the energy in coal and then oil, and new methods made steel, chemicals, electricity, and precise machines. Railroads, steamships, and the telegraph carried goods, people, and news into the interiors of continents, so trade and migration grew. Building those costly railways needed new money: shares sold to many investors with limited liability, traded on stock markets. Free trade, adopted in Britain in 1846 for its own reasons and partly persuaded by Adam Smith, later let the cheap grain that trains and ships carried reach British families. And banks and shares let businesses such as HSBC and Lever Brothers grow across borders. Together they made goods cheaper and more varied, for some."
           },
           {
             "type": "p",
@@ -217,11 +217,11 @@ module.exports = {
         ],
         "callout": {
           "label": "AP Thinking, Continuity and Change",
-          "raw": "<p><strong>Four things that did not change.</strong> \"By 1900 everything ran on coal and electricity\": wood and other things that grow still gave as much of the world's energy as coal, or more. \"Free trade won everywhere\": Germany brought tariffs back and the United States kept them. \"Companies that sell shares were invented in the 1800s\": the VOC sold shares in 1602. \"Industry made everyone richer\": it raised living standards for some.</p>"
+          "raw": "<p><strong>Four things that did not change.</strong> \"By 1900 everything ran on coal and electricity\": wood and other things that grow still gave about half of the world's energy, about as much as coal. \"Free trade won everywhere\": Germany brought tariffs back and the United States kept them. \"Companies that sell shares were invented in the 1800s\": the VOC sold shares in 1602. \"Industry made everyone richer\": it raised living standards for some.</p>"
         }
       }
     ],
-    "takeaway": "In 1750 power came from muscles, wood, wind, and water, trade followed mercantilist rules, and most businesses belonged to families. Then machines unlocked the energy in coal and oil: Watt's engines turned wheels from the 1780s, and by about 1900 coal gave about half the world's energy. After 1850 new methods made steel, chemicals, electricity, and precise machines. Railroads, steamships, and the telegraph reached the interiors of continents, so trade and migration grew. Britain repealed its Corn Laws in 1846 and moved to free trade, partly persuaded by Adam Smith, though Germany brought tariffs back from 1879. Railways cost more than families had, so each railway company sold shares to thousands of investors with limited liability; from 1855 almost any company could do the same, stock markets let investors trade shares, and businesses such as HSBC, a bank, and Lever Brothers crossed borders. Goods became cheaper and more varied, for some. More power. Longer reach. New rules, new money. Cheaper goods, for some.",
+    "takeaway": "In 1750 power came from muscles, wood, wind, and water, trade followed mercantilist rules, and most businesses belonged to families. Then machines unlocked the energy in coal and oil: Watt's engines turned wheels from the 1780s, and by about 1900 coal gave about half the world's energy. After 1850 new methods made steel, chemicals, electricity, and precise machines. Railroads, steamships, and the telegraph reached the interiors of continents, so trade and migration grew. Britain repealed its Corn Laws in 1846 and moved to free trade, partly persuaded by Adam Smith, though Germany brought tariffs back from 1879. Railways cost more than families had, so each railway company sold shares to thousands of investors with limited liability; from 1855 and 1856 almost any company could do the same, stock markets let investors trade shares, and businesses such as HSBC, a bank, and Lever Brothers crossed borders. Goods became cheaper and more varied, for some. More power. Longer reach. New rules, new money. Cheaper goods, for some.",
     "checkBadge": "Check Your Thinking",
     "checkTitle": "Three Questions, Supported Answers Only",
     "questions": [

@@ -69,7 +69,7 @@ window.BEHISTORICAL_LESSON = {
       theme: "Economic Systems"
     },
     {
-      criteria: "I can explain as a chain of causes how a railroad, steamship, or telegraph led to more trade or migration, and how selling shares, with limited liability and stock markets, paid for it, or how banking or finance helped a business cross borders (HSBC or Lever Brothers); and I can explain how this made goods more available, affordable, or varied, and why living standards rose only for some.",
+      criteria: "I can explain as a chain of causes how a railroad, steamship, or telegraph led to more trade or migration, and how selling shares, with limited liability and stock markets, paid for railways, or how banking or finance helped a business cross borders (HSBC or Lever Brothers); and I can explain how this made goods more available, affordable, or varied, and why living standards rose only for some.",
       kc: "KC-5.1.IV; KC-5.1.III.B; KC-5.1",
       theme: "Technology and Innovation; Economic Systems"
     }
@@ -140,7 +140,7 @@ window.BEHISTORICAL_LESSON = {
         title: "The Economics of the Industrial Revolution [AP World History Review—Unit 5 Topic 7]",
         url: "https://youtu.be/U42LG2ex3Bc",
         youtubeId: "U42LG2ex3Bc",
-        prompt: "Use this clip to review how industrial capitalism changed trade and business. As you watch, explain how Adam Smith's ideas pushed countries away from mercantilism toward free trade, and name one new kind of business or banking practice that grew with global trade."
+        prompt: "Use this clip to review how industrial capitalism changed trade and business. As you watch, explain one way Adam Smith's ideas, and one other cause, pushed Britain away from mercantilism toward free trade, and name one new kind of business or banking practice that grew with global trade."
       }
     ],
     segments: [
@@ -149,7 +149,7 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "**Before:** in 1750 almost all the energy used in the world came from muscles, wood, wind, and water. Each had a limit: a water wheel works only where a stream flows strongly, and a forest takes decades to grow back.",
           "**The steam engine:** in 1712 Thomas Newcomen set up a steam engine to pump water out of a coal mine. James Watt's separate chamber (1765, patented 1769) let engines use less than a third of the coal, and in the 1780s Watt and Matthew Boulton built engines that turned wheels, so mills could run on coal instead of rivers.",
-          "**How much more:** Britain mined about 65 million tons of coal in 1854 and about 225 million tons in 1900. By about 1900, coal supplied about half of all the energy used in the world.",
+          "**How much more:** Britain mined about 65 million tons of coal in 1854 and about 225 million tons in 1900. By about 1900, coal supplied about half of all the energy used in the world, about as much as wood and other things that grow.",
           "**Oil and a new engine:** Edwin Drake struck oil at Titusville, Pennsylvania, in 1859; for the rest of the century most oil became kerosene, a lamp fuel. Nikolaus Otto built an internal combustion engine in 1876, and Carl Benz patented a car in 1886. But the United States had only about 8,000 cars in 1900.",
           "**New methods after 1850:** Bessemer steel (1856), dyes made from coal tar (Perkin, 1856; BASF, 1865), electric power (Edison's Pearl Street Station, 1882), and precise machine tools that made interchangeable parts."
         ],
@@ -183,7 +183,7 @@ window.BEHISTORICAL_LESSON = {
           "**A new argument:** in 1776 Adam Smith published The Wealth of Nations: \"If a foreign country can supply us with a commodity cheaper than we ourselves can make it, better buy it of them ...\" Later writers called ideas like his laissez-faire, French for roughly \"let them do it.\"",
           "**Britain changes the rules:** the Corn Laws kept out cheap foreign grain to keep prices high for landowners. Manchester factory owners and merchants campaigned against them from 1838; famine struck Ireland in 1845; and in 1846 Parliament repealed them. By 1860 Britain had ended its tariffs on imported factory goods.",
           "**Partly in response:** Smith's ideas were part of the reason, but only part. Manufacturers who wanted cheap food and open markets, and the famine, mattered too.",
-          "**Others follow, for a while:** treaties in the 1860s lowered tariffs across much of Western Europe. Then cheap grain from the American prairies and Russia, helped by railways and ships, drove grain prices down, and from 1879 Germany put tariffs back on grain and iron. The United States kept its tariffs high."
+          "**Others follow, for a while:** treaties in the 1860s lowered tariffs across much of Western Europe. Then cheap grain from the American prairies and Russia, helped by railways and ships, drove grain prices down, and from 1879 Germany put tariffs back on grain and on iron, whose makers had been hit by a slump. The United States kept its tariffs high."
         ],
         image: {
           title: "Adam Smith, engraved in 1805",
@@ -199,7 +199,7 @@ window.BEHISTORICAL_LESSON = {
           "**Stock markets:** a stock market is where people buy and sell shares. In the mid-1840s crowds of British investors rushed to buy railway shares.",
           "**A bank across borders:** the bank known today as HSBC opened in Hong Kong in 1865 to serve trade with China, then in Shanghai and London. By 1900 it worked in 16 countries and territories.",
           "**Soap across the ocean:** William Lever began selling Sunlight Soap in 1884, made with oils from tropical plants, registered its name in the United States, became a limited company in 1890, and sold shares to the public from 1894. In 1929 Lever Brothers and Dutch margarine makers joined to form Unilever, run as twin companies in England and the Netherlands.",
-          "**Cheaper goods, for some:** spinning machines came first: by 1815, before any railway, the coarsest cotton yarn cost about a third of its early 1780s price; later, cheaper transport cut the price of wheat from far away; soap came in wrapped, branded bars; fruit, tea, and wheat came from far away. But one careful estimate finds British working families' standard of living rose by less than 15 percent from the 1780s to the 1850s, faster after about 1860, and many city workers and the people who grew the cotton, palm oil, and tea gained little."
+          "**Cheaper goods, for some:** spinning machines came first: by 1815, years before the first steam railway between two cities, the coarsest cotton yarn cost about a third of its early 1780s price, after allowing for rising prices; later, cheaper transport cut the price of wheat from far away; soap came in wrapped, branded bars; fruit, tea, and wheat came from far away. But one careful estimate finds British working families' standard of living rose by less than 15 percent from the 1780s to the 1850s, faster after about 1860, and many city workers and the people who grew the cotton, palm oil, and tea gained little."
         ],
         image: {
           title: "Fruit Stands on the Dock, Liverpool, 1893",

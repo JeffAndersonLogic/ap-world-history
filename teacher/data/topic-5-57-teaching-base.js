@@ -552,7 +552,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         "land": [
           "CED pp. 104 and 106 (scripts/lib/ced-source/unit-5.js). Topic 5.5, learning objective F: explain how technology shaped economic production over time; Key Concepts KC-5.1.I.B (machines and fossil fuels), KC-5.1.I.E (the second industrial revolution) and KC-5.1.IV (railroads, steamships and the telegraph in interior regions, leading to trade and migration); reasoning process Causation; skill 1.B. Topic 5.7, learning objective H: explain the development of economic systems, ideologies and institutions and how they contributed to change from 1750 to 1900; Key Concepts KC-5.1.III.A (from mercantilism to free trade, partly from Adam Smith), KC-5.1.III.B (transnational businesses relying on banking and finance) and KC-5.1 (living standards for some; cheaper, more varied goods); reasoning process Continuity and Change; skill 5.B.",
-          "The story joins them as one chain: machines unlocked coal and oil; railroads, steamships and the telegraph reached the interiors of continents; that trade needed new rules (free trade) and those costly machines needed new money (limited liability, stock markets, banks); and goods became cheaper and more varied, for some. Story: docs/TOPIC-5-57-STORY-DRAFT.md.",
+          "The story joins them as one chain: machines unlocked coal and oil; railroads, steamships and the telegraph reached the interiors of continents; building those costly railways needed new money (shares with limited liability, stock markets); free trade came to Britain in 1846 for its own reasons and later let the cheap grain that trains and ships carried reach British families; banks and shares let businesses cross borders; and goods became cheaper and more varied, for some. Not every arrow is a cause: rules and money grew beside the reach. Story: docs/TOPIC-5-57-STORY-DRAFT.md.",
           "All three 5.7 Key Concepts must land, free trade included: section V carries KC-5.1.III.A on three slides. It is the one most easily squeezed by a long technology half.",
           "Cut for time and kept on the original 5.5 and 5.7 decks: Jevons on coal, the Bessemer practice slide, ranking the five technologies, why \"partly,\" and the stock exchanges print. Teach them only if the class is ahead.",
           "Bridge only: the factory system (5.3), the spread of industry (5.4), state-built industry (5.6, Day 1), workers and reformers (5.8, Day 3), city poverty (5.9), migrants' reasons, the opium trade and Unilever's Congo plantations (Unit 6).",
@@ -560,7 +560,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         "ask": "What is the one sentence I want every student to leave with?",
         "listenFor": "New machines and new money built each other: coal, steam and steel made more and reached farther, free trade and new finance let big businesses cross borders, and goods got cheaper, for some.",
-        "avoid": "Avoid two lectures in a row, technology and then economics. Every section hands to the next with a cause: reach needed rules; machines needed money. And avoid \"industry made everyone richer\": the CED says \"for some.\""
+        "avoid": "Avoid two lectures in a row, technology and then economics. Join the sections aloud: railways needed new money; free trade, already chosen in 1846, let the cheap grain in. Do not say the railways caused the 1846 repeal. And avoid \"industry made everyone richer\": the CED says \"for some.\""
       }
     },
     {
@@ -583,7 +583,7 @@ window.BEHISTORICAL_TEACHING = {
             "text": "Who paid for the first factories in Egypt and Japan?"
           }
         ],
-        "turn": "A factory needs **power** and **money**. In 1750 power came from muscles, wood, wind and water, and money came from **families or the state**. What happened when **both grew**?"
+        "turn": "A factory needs **power** and **money**. In 1750 power came from muscles, wood, wind and water, and money came mostly from **families and partners, or the state**. What happened when **both grew**?"
       },
       "notes": {
         "minutes": 4,
@@ -682,7 +682,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         "land": [
           "Read the seven headers aloud before the First & 10. Sections II to IV are Topic 5.5 (KC-5.1.I.B, KC-5.1.I.E, KC-5.1.IV); V to VII are Topic 5.7 (KC-5.1.III.A, KC-5.1.III.B, KC-5.1). Section I sets up both.",
-          "Say the hinge now: reach (IV) is why the rules of trade (V) mattered, and costly machines are why new money (VI) mattered."
+          "Say the hinges now: railways needed new money (VI); and free trade (V), chosen in 1846 for its own reasons, later let the cheap grain that trains and ships carried (IV) reach British families."
         ],
         "ask": "Which half do you expect to matter more for what your family buys today?",
         "listenFor": "Any reasoned guess; return to it at the retelling slide."
@@ -720,7 +720,7 @@ window.BEHISTORICAL_TEACHING = {
       "eyebrow": "I · The World of 1750 · Power, About 1750",
       "kc": "KC-5.1.I.B",
       "title": "Energy came from things that grow, blow and flow.",
-      "footer": "Until about 1900, wood and other things that grow still gave as much of the world's energy as coal, or more.",
+      "footer": "Around 1900, wood and other things that grow still gave about half of the world's energy, about as much as coal.",
       "template": {
         "steps": [
           {
@@ -1128,7 +1128,7 @@ window.BEHISTORICAL_TEACHING = {
           {
             "label": "Asia",
             "key": true,
-            "text": "**29 million** Indians, **19 million** Chinese: to Southeast Asia and the Indian Ocean rim, 1846 to 1940."
+            "text": "**29 million** Indians, **19 million** Chinese: to Southeast Asia and the Indian Ocean rim, 1846 to 1940; many later went home."
           }
         ]
       },
@@ -1267,7 +1267,7 @@ window.BEHISTORICAL_TEACHING = {
       "eyebrow": "V · New Rules for Trade · Others Follow, for a While",
       "kc": "KC-5.1.III.A",
       "title": "Others followed, for a while.",
-      "footer": "In the late 1870s cheap grain by rail and ship pushed Germany back to tariffs. Britain kept free trade.",
+      "footer": "Cheap grain by rail and ship, and a slump for its iron makers, pushed Germany back to tariffs in 1879. Britain kept free trade.",
       "template": {
         "range": [
           1840,
@@ -1375,7 +1375,7 @@ window.BEHISTORICAL_TEACHING = {
       "eyebrow": "VI · New Money, Bigger Business · Old Idea, New Rules",
       "kc": "KC-5.1.III.B",
       "title": "Selling shares was old. Who could do it changed.",
-      "footer": "Railways won limited liability one Act at a time; from 1855 almost any company could have it.",
+      "footer": "Railways won limited liability one Act at a time; from 1856 almost any company could have it.",
       "template": {
         "date": "1855",
         "before": {
@@ -1389,7 +1389,7 @@ window.BEHISTORICAL_TEACHING = {
         "after": {
           "tag": "After",
           "items": [
-            "1855: almost any company, without asking Parliament",
+            "1855: larger companies, without asking Parliament",
             "1856: almost any seven people can register",
             "France follows, 1863 and 1867"
           ]
@@ -1407,14 +1407,14 @@ window.BEHISTORICAL_TEACHING = {
         "keys": [
           "Railways: limited liability Act by Act, 1840s",
           "Continuity: shares since the VOC, 1602",
-          "From 1855: any company, no Act needed",
+          "1855 larger companies; 1856 almost any",
           "1855: owners lose only what they put in",
           "1856: almost any seven people can register",
           "Not 1862: that law consolidated",
           "Less risk, more investors: \"made possible\""
         ],
         "land": [
-          "Start from the BeReady question: a railway cost more than any few partners could pay. So each British railway company asked Parliament for its own Act, which made it a company whose investors could lose only what they put in; that is how crowds bought railway shares in the mid-1840s (hundreds of railway Acts passed in the mid-1840s; sources give 263 or 272 for 1846). The 1855 and 1856 laws then gave the same protection to almost any company, without asking Parliament: soap makers, mills and shops, Lever Brothers among them. Do not say the 1855 law paid for the railways.",
+          "Start from the BeReady question: a railway cost more than any few partners could pay. So each British railway company asked Parliament for its own Act, which made it a company whose investors could lose only what they put in; that is how crowds bought railway shares in the mid-1840s (hundreds of railway Acts passed in the mid-1840s; sources give 263 or 272 for 1846). The 1855 law then gave the same protection to larger registered companies (about 25 or more owners), and the 1856 law to almost any seven people, without asking Parliament: soap makers, mills and shops, Lever Brothers among them. Do not say the 1855 law paid for the railways.",
           "KC-5.1.III.B: transnational businesses \"relied on new practices in banking and finance.\" Limited-liability corporations are one of the CED's examples.",
           "Continuity: the VOC sold shares in 1602 and they were traded in Amsterdam (4.5). Change: from 1720 the Bubble Act forbade forming joint-stock companies without a royal charter or act of Parliament; it was repealed in 1825 (Wikipedia; the Insolvency Service's Technical Manual, chapter 75). The Limited Liability Act of 1855 \"first expressly allowed limited liability for corporations that could be established by the general public\"; the Joint Stock Companies Act of 1856 let \"any group of seven people\" register a limited company (banks and insurers were excluded, so \"almost any\"). France's laws of 1863 and 1867 removed the need for government permission (Freedeman).",
           "Do not say the Companies Act of 1862 created limited liability: it consolidated the law that 1855 and 1856 had made. The old 5.7 said 1862.",
@@ -1485,7 +1485,7 @@ window.BEHISTORICAL_TEACHING = {
         "panels": [
           {
             "tag": "1886 · Warrington, England",
-            "text": "Lever Bros. registers a **Sunlight** soap label in the United States."
+            "text": "Lever Bros. registers a **Sunlight** trademark in the United States."
           },
           {
             "tag": "1891 · Port Sunlight, England",
@@ -1508,7 +1508,7 @@ window.BEHISTORICAL_TEACHING = {
         "minutes": 2,
         "keys": [
           "Unilever formed 1929: say so plainly",
-          "Sunlight 1884; US label registered 1886, name 1887",
+          "Sunlight 1884; US trademark registered 1886",
           "Real US trademark filings, 1886 and 1891",
           "Limited company 1890; shares sold 1894",
           "Congo plantations are Unit 6: bridge only"
@@ -1516,7 +1516,7 @@ window.BEHISTORICAL_TEACHING = {
         "land": [
           "Unilever is the CED's second example for KC-5.1.III.B: \"Unilever based in England and the Netherlands and operating in British West Africa and the Belgian Congo.\" Say plainly that Unilever was formed on 2 September 1929, when Lever Brothers joined Margarine Unie, itself formed in 1927 from the Dutch firms of Jurgens and Van den Bergh (Wikipedia; Grace's Guide). Lever's company began its plantations in the Belgian Congo in 1911, where its agents forcibly recruited Congolese workers (Wikipedia, \"Huileries du Congo Belge\"). That is Unit 6: name it as a bridge and move on.",
           "The 1880s: Unilever's history dates Sunlight to 1884, \"a soap that contain[s] copra or [palm] kernel oil\"; other sources say 1885. Port Sunlight was developed from 1888. The Jurgens family were butter traders in Oss by the early 1800s; two Jurgens brothers formed the firm Gebroeders Jurgens there in 1854, and the family made margarine from 1871 (Unilever Archives, \"Formation of Unilever\"; Wikipedia, \"Antoon Jurgens\"); the Van den Berghs were exporting butter to England by 1870 and made margarine from the 1870s.",
-          "The pictures are real documents: two United States trademark registrations for Sunlight Soap, filed by Lever Bros. of Warrington, England (dated 31 August 1886 in the Library of Congress record), and Lever Brothers, Limited, of Port Sunlight, England (registered 5 May 1891), each with its label or advertisement pasted in (Library of Congress, no known restrictions). The 1891 filing (application filed 24 February 1891) protected a design, \"several pictures of hands showing each sign of the deaf-and-dumb alphabet, and the word Sunlight,\" with the advertisement attached; the advertisement promises that \"a girl of twelve or thirteen can do a large wash.\" The Sunlight word mark itself was filed on 2 August 1886 and registered on 24 May 1887 (USPTO Reg. No. 0014441, via Justia), so the 1886 picture is the registration of a Sunlight label (No. 13,624, registered 31 August 1886), and the Sunlight name itself was filed in 1886 and registered in 1887.",
+          "The pictures are real documents: two United States trademark registrations for Sunlight Soap, filed by Lever Bros. of Warrington, England (dated 31 August 1886 in the Library of Congress record), and Lever Brothers, Limited, of Port Sunlight, England (registered 5 May 1891), each with its label or advertisement pasted in (Library of Congress, no known restrictions). The 1891 filing (application filed 24 February 1891) protected a design, \"several pictures of hands showing each sign of the deaf-and-dumb alphabet, and the word Sunlight,\" with the advertisement attached; the advertisement promises that \"a girl of twelve or thirteen can do a large wash.\" The Sunlight word mark itself was filed on 2 August 1886 and registered on 24 May 1887 (USPTO Reg. No. 0014441, via Justia), so the 1886 picture is a registered trademark reading \"Sunlight\" the \"Self-Washer\" Tablet (No. 13,624, registered 31 August 1886); the plain word mark Sunlight was filed in 1886 and registered in 1887.",
           "Finance: Lever and Co. became a private limited company, Lever Brothers, Limited, in 1890, and a public company selling shares in 1894 (Grace's Guide; the National Library of Australia's guide to the Lever Brothers records). That is the \"relied on new practices in banking and finance\" link for Lever.",
           "Lever sold soap in wrapped packs bearing the Sunlight name, unusual at the time, where grocers had cut soap from long bars (MyLearning, with the Port Sunlight Museum). That is section VII's \"variety\" and \"availability.\""
         ],
@@ -1568,7 +1568,7 @@ window.BEHISTORICAL_TEACHING = {
           "Cloth: around 1750 cotton thread was spun by hand. Harley found that \"the real price of even the coarsest weft yarns fell to only a third of their early 1780s level by 1815.\" The economic historian Knick Harley on cloth: cloth prices \"fell impressively in real terms before the end of the Napoleonic Wars because the price of yarn had fallen so much. Cloth prices continued to fall thereafter as technology improved in weaving and finishing\" (Oxford working paper 81).",
           "Soap: Lever sold soap in wrapped packs bearing the brand name, unusual at the time (MyLearning, with the Port Sunlight Museum). Food from afar: 5.5 showed wheat prices in Liverpool and Chicago drawing together as rail, steamships and the telegraph joined the markets.",
           "Ask students to sort the three steps under the three words: cheaper cloth is affordability; branded soap is variety; food from afar is availability.",
-          "Chronology for Checkpoint 2: the cotton yarn price fell before 1815, from spinning machines, before any railway. For the later links in the chain, use cheaper wheat from far away (the Liverpool and Chicago gap, 57.6 percent in 1870, 15.6 percent by 1913) and branded soap made from tropical oils."
+          "Chronology for Checkpoint 2: the cotton yarn price (after allowing for rising prices) fell by 1815, from spinning machines, years before the first steam railway between two cities (1830). For the later links in the chain, use cheaper wheat from far away (the Liverpool and Chicago gap, 57.6 percent in 1870, 15.6 percent by 1913) and branded soap made from tropical oils."
         ],
         "ask": "Which step is affordability, which is availability, which is variety?",
         "listenFor": "Cloth: affordability. Fruit and wheat from afar: availability. Branded soap: variety (and availability).",
@@ -1587,22 +1587,22 @@ window.BEHISTORICAL_TEACHING = {
           "name": "Gained"
         },
         "right": {
-          "name": "Gained little"
+          "name": "Gained less"
         },
         "rows": [
           {
-            "label": "When",
+            "label": "Which years",
             "left": "British working families, much faster from about 1860",
             "right": "British working families, 1780s to 1850s: under 15 percent, by one estimate"
           },
           {
-            "label": "Buyers, growers",
-            "left": "Buyers of the new goods",
+            "label": "Who made the goods",
+            "left": "Factory owners and investors",
             "right": "Many who grew the cotton, palm oil and tea (Unit 6)"
           },
           {
-            "label": "In cities",
-            "left": "Families with wages to spend on new goods",
+            "label": "In the cities",
+            "left": "Families with steady wages",
             "right": "Many of the city poor (Topic 5.9)"
           }
         ]
@@ -1676,7 +1676,7 @@ window.BEHISTORICAL_TEACHING = {
         "land": [
           "The retelling slide: both topics as one chain of causes. Ask students to close their notes and redraw it, five boxes and the arrows, then compare with the slide.",
           "Point to the Key Concepts: the first box is KC-5.1.I.B and KC-5.1.I.E, the second KC-5.1.IV, the third KC-5.1.III.A, the fourth KC-5.1.III.B, the fifth KC-5.1. The arrows from power to reach and from money to goods are causes (5.5's reasoning move); rules and money grew beside the reach, which is why their arrows say \"and\": free trade came in 1846 for its own reasons (Smith, manufacturers, the famine), then let the cheap grain that railways and steamships carried reach British families. The footer is the continuity (5.7's).",
-          "The key link is new money: a railway cost more than families could pay, so each railway company sold shares to thousands of investors with limited liability (its own Act of Parliament), traded on stock markets; from 1855 almost any company could do the same, and businesses grew across borders. Banks moved money for traders (HSBC); they did not pay for British railways, which were paid for mainly with shares.",
+          "The key link is new money: a railway cost more than families could pay, so each railway company sold shares to thousands of investors with limited liability (its own Act of Parliament), traded on stock markets; from 1856 almost any company could do the same, and businesses grew across borders. Banks moved money for traders (HSBC); they did not pay for British railways, which were paid for mainly with shares.",
           "Correct the myths here if they come up, naming the opposite mistake each time. \"Watt invented the steam engine\": Newcomen's engine pumped mines from 1712; Watt made engines use far less coal and turn wheels (do not swing to \"Watt changed nothing\"). \"By 1900 the world ran on electricity and cars\": motors gave under 5 percent of American factory power in 1899 and the United States had about 8,000 cars in 1900 (do not swing to \"electricity did not matter\": it was new and growing). \"Adam Smith said government should do nothing\": he gave it three duties (do not swing to \"Smith wanted government to steer trade\"). \"Free trade won everywhere\": Germany went back to tariffs in 1879 and the United States kept them (do not swing to \"nothing changed\": Britain repealed the Corn Laws). \"Industry made everyone richer\": the CED says \"for some\" (do not swing to \"no one gained\")."
         ],
         "ask": "Which arrow is the one that joins the two topics?",
