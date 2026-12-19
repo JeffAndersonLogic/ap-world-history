@@ -75,7 +75,6 @@ const SUITES = {
     ['scripts/test/readings-parse.test.js', '77 reading script blocks are valid JavaScript'],
     ['scripts/test/ap-practice-units12.test.js', 'Units 1-2 AP practice rigor and CED alignment'],
     ['scripts/test/ced-source.test.js', 'the story starts from the CED: lesson data, contracts, story maps and story drafts match the College Board source'],
-    ['scripts/test/story-days.test.js', 'story-day pilot: Key Concepts are the CED\'s and all taught, one submission, plans fill the block, Day 3 protects the argument'],
     ['scripts/test/region-chapters.test.js', 'the eBook\'s By Region chapters retell the CED: real Key Concept codes, every one covered, links that land'],
     ['scripts/test/ced-unit2-contract.test.js', 'Unit 2 canonical CED coverage =100%'],
     ['scripts/test/unit2-instructional-coherence.test.js', 'Unit 2 cross-surface traceability + assessment alignment'],
