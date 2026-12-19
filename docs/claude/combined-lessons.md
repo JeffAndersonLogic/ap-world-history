@@ -98,9 +98,10 @@ they refuse: such a pairing needs a different scheme, not a rules change made in
 
 `scripts/lib/day-plans.js`, built into `teacher/day-plans.html` by `npm run build:day-plans`
 and linked from the command center's Today panel on the day itself, holds each paired day's
-opener and a timed plan per room: Green meets for 90 minutes, Silver for 80. Both rooms run
-every activity and the same Checkpoint 2; on Silver's day the lecture examples shorten, and
-the First & 10 and Work Time keep Green's minutes. An opener reuses existing deck slides by
+opener and a timed plan per room. Block length is set per day, not per room: most days are
+90 minutes, and Silver's Wednesday, 2027-01-06 (Day 1), is 80. Day 2 is 90 minutes in both
+rooms. Both rooms run every activity and the same Checkpoint 2; on a shorter day the lecture
+examples shorten, and the First & 10 and Work Time keep the longer day's minutes. An opener reuses existing deck slides by
 `phase` id, so the build reads their numbers and titles from the deck and fails on a phase
 that is gone. `scripts/test/day-plans.test.js` refuses a plan whose minutes do not fill the
 block, whose Silver reading or writing time is shorter than Green's, whose rooms run different

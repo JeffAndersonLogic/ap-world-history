@@ -9,9 +9,10 @@
  * the board, Canvas and the lesson pages carry none of this.
  *
  * Why it exists. A paired day teaches more than one topic number inside the
- * routine students already know, to two rooms on two block lengths: Green
- * meets for 90 minutes, Silver usually for 80 (Jeff, 2026-12-19; Silver's Day 2 is a Friday, 90 minutes). Both rooms do every
- * activity and the same Checkpoint 2; on Silver's day the lecture examples are
+ * routine students already know, to two rooms whose block length is set per day:
+ * most days are 90 minutes, and Silver's Wednesday, 2027-01-06, is 80 (Jeff,
+ * 2026-12-19). Both rooms do every
+ * activity and the same Checkpoint 2; on a shorter day the lecture examples are
  * shorter, and the students' own writing time is protected. The decks carry
  * one plan each, for one topic, so the day's plan lives here instead, and the
  * decks stay exactly as they are on an ordinary day.
