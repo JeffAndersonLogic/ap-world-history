@@ -525,14 +525,14 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "continuity-change",
       "eyebrow": "VI · New Money, Bigger Business · Old Idea, New Rules",
       "title": "Selling shares was old. Who could do it changed.",
-      "footer": "With less to lose, many more people with modest savings could invest.",
+      "footer": "Railways won limited liability one Act at a time; from 1855 almost any company could have it.",
       "kc": "KC-5.1.III.B",
       "template": {
         "date": "1855",
         "before": {
           "tag": "Before",
           "items": [
-            "1720 to 1825: a company with shares needed permission",
+            "Limited liability only by a charter or an Act of Parliament, one company at a time",
             "Most businesses: a family or a few partners",
             "A partner could lose his house"
           ]
@@ -540,7 +540,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "after": {
           "tag": "After",
           "items": [
-            "1855: owners lose only what they put in",
+            "1855: almost any company, without asking Parliament",
             "1856: almost any seven people can register",
             "France follows, 1863 and 1867"
           ]
@@ -593,7 +593,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "panels": [
           {
             "tag": "1886 · Warrington, England",
-            "text": "Lever applies to register **Sunlight** in the United States.",
+            "text": "Lever Bros. registers a **Sunlight** soap label in the United States.",
             "visual": {
               "url": "../assets/images/topics/5-7/lever-sunlight-self-washer-trademark-1886.jpg",
               "alt": "A yellowed United States trademark form headed Trade-Mark, Lever Bros., Soap for household and all other purposes, registered August 31, 1886, with a small printed label pasted in the middle reading Sunlight, the Self-Washer Tablet",
@@ -622,7 +622,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "text": "In **1929** Lever Brothers and Dutch margarine makers form **Unilever**."
           }
         ],
-        "proves": "It crossed borders, and in 1929 became part of the College Board's Unilever."
+        "proves": "It protected its brand across the ocean, and in 1929 became part of the College Board's Unilever."
       }
     },
     {

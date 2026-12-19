@@ -69,7 +69,7 @@ window.BEHISTORICAL_LESSON = {
       theme: "Economic Systems"
     },
     {
-      criteria: "I can explain as a chain of causes how one technology of power or reach, and one practice in banking or finance (limited liability, stock markets, or banks), helped a business or trade reach more people, using a business that crossed borders (HSBC or Lever Brothers) or the railways; and I can explain how this made goods more available, affordable, or varied, and why living standards rose only for some.",
+      criteria: "I can explain as a chain of causes how a railroad, steamship, or telegraph led to more trade or migration, and how one practice in banking or finance (limited liability, stock markets, or banks) paid for it or helped a business cross borders (HSBC or Lever Brothers); and I can explain how this made goods more available, affordable, or varied, and why living standards rose only for some.",
       kc: "KC-5.1.IV; KC-5.1.III.B; KC-5.1",
       theme: "Technology and Innovation; Economic Systems"
     }
@@ -164,9 +164,9 @@ window.BEHISTORICAL_LESSON = {
         title: "Longer Reach: Railroads, Steamships, and the Telegraph",
         bullets: [
           "**Railroads:** Russia had 27 kilometers of railway in 1840 and more than 53,000 in 1900. India's first passenger train ran from Bombay to Thane in 1853, and the first railroad across the United States was finished at Promontory Summit, Utah, in 1869.",
-          "**Steamships:** under sail, emigrants from Norway took about 53 days on average for the whole trip to America; by steamship, the Atlantic crossing from England took about two weeks in the 1860s. The Suez Canal, opened in 1869, mostly served steamships.",
+          "**Steamships:** under sail, emigrants from Norway took about 53 days on average for the whole trip to America; by steamship, the ocean crossing alone, from England, took about two weeks in the 1860s (a shorter measure than the whole trip, so not an exact comparison). The Suez Canal, opened in 1869, mostly served steamships. In 1854 the steamer Pleiad explored far up the Niger and Benue rivers in West Africa, and none of its crew died, because they took quinine against malaria.",
           "**The telegraph:** Samuel Morse's line from Washington to Baltimore opened in 1844. From 1866, cables under the Atlantic carried messages without a lasting break; in 1870 a cable reached Bombay, and in 1871 cables reached Hong Kong.",
-          "**More trade:** in 1870 wheat cost 57.6 percent more in Liverpool, England, than in Chicago; by 1913 the gap was 15.6 percent.",
+          "**More trade:** in 1870 wheat cost 57.6 percent more in Liverpool, England, than in Chicago; by 1913 the gap was 15.6 percent, partly because trains and steamships carried the wheat more cheaply.",
           "**More migration:** about 55 million Europeans moved to the Americas and Australia between 1850 and 1914. Why people moved is Unit 6."
         ],
         image: {
@@ -195,7 +195,7 @@ window.BEHISTORICAL_LESSON = {
       {
         title: "New Money, Bigger Business, Cheaper Goods",
         bullets: [
-          "**Old and new:** companies that sold shares were not new (the VOC, 1602, Topic 4.5), but a railway or a steamship line cost more than any few partners could pay. A law of 1855 let a company's owners lose only what they had put in (limited liability), and a law of 1856 let almost any group of seven or more people in Britain register such a company.",
+          "**Old and new:** companies that sold shares were not new (the VOC, 1602, Topic 4.5), but a railway or a steamship line cost more than any few partners could pay. Each British railway company got its own Act of Parliament, which let it sell shares to investors who could lose only what they had put in (limited liability). A law of 1855 gave ordinary companies the same protection without asking Parliament, and a law of 1856 let almost any group of seven or more people in Britain register such a company.",
           "**Stock markets:** a stock market is where people buy and sell shares. In the mid-1840s crowds of British investors rushed to buy railway shares.",
           "**A bank across borders:** the bank known today as HSBC opened in Hong Kong in 1865 to serve trade with China, then in Shanghai and London. By 1900 it worked in 16 countries and territories.",
           "**Soap across the ocean:** William Lever began selling Sunlight Soap in 1884, made with oils from tropical plants, registered its name in the United States, became a limited company in 1890, and sold shares to the public from 1894. In 1929 Lever Brothers and Dutch margarine makers joined to form Unilever.",
@@ -212,7 +212,7 @@ window.BEHISTORICAL_LESSON = {
   },
 
   map: {
-    title: "Power, Reach and Money, 1846 to 1879",
+    title: "Power, Reach and Money, 1846 to 1900",
     url: "../assets/images/instructional-maps/topic-5-57.svg",
     sourceUrl: "../assets/images/instructional-maps/topic-5-57.svg",
     caption: "A BeHistorical map of the places in this lesson: where coal and oil came from, three lines that reached across continents and oceans, where trade rules changed, and where a bank was founded to serve trade with China.",
@@ -235,7 +235,7 @@ window.BEHISTORICAL_LESSON = {
 
   primarySource: {
     title: "Primary Source: Adam Smith, The Wealth of Nations, 1776",
-    intro: "Adam Smith was a Scottish thinker, once a professor, who wrote about how countries grow rich. In 1776 he published The Wealth of Nations, a long book that attacked what he called \"the mercantile system\": the tariffs, bans, and monopolies European governments used to control trade. These are two short passages from Book IV, chapter 2, and one sentence from chapter 8, in his own words. He wrote them before the first railway and before the first steamship crossed an ocean.",
+    intro: "Adam Smith was a Scottish thinker, once a professor, who wrote about how countries grow rich. In 1776 he published The Wealth of Nations, a long book that attacked what he called \"the mercantile system\": the tariffs, bans, and monopolies European governments used to control trade. These are two short passages from Book IV, chapter 2, and one sentence from chapter 8, in his own words. He wrote them before the first steam railway, and before any steamship crossed an ocean.",
     attribution: "Adam Smith, An Inquiry into the Nature and Causes of the Wealth of Nations (London, 1776), Book IV, chapter 2 (two passages, shortened) and chapter 8 (one sentence), from the public-domain text at Project Gutenberg",
     text: "It is the maxim of every prudent master of a family, never to attempt to make at home what it will cost him more to make than to buy. The tailor does not attempt to make his own shoes, but buys them of the shoemaker. The shoemaker does not attempt to make his own clothes, but employs a tailor. ...<br><br>What is prudence in the conduct of every private family, can scarce be folly in that of a great kingdom. If a foreign country can supply us with a commodity cheaper than we ourselves can make it, better buy it of them with some part of the produce of our own industry, employed in a way in which we have some advantage. ...<br><br>Consumption is the sole end and purpose of all production; and the interest of the producer ought to be attended to, only so far as it may be necessary for promoting that of the consumer.<br><br><em>Words to know: maxim means a rule to live by; prudent means sensible and careful; master of a family means the head of a household; prudence means good sense; scarce be folly means can hardly be foolish; commodity means a good for sale; produce of our own industry means what our own work makes; consumption means buying and using goods; the sole end and purpose means the only goal; attended to means cared about.</em>",
     questions: [

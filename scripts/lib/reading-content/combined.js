@@ -102,7 +102,7 @@ module.exports = {
         ],
         "callout": {
           "label": "AP Thinking, Developments and Processes",
-          "raw": "<p><strong>Explain a process step by step.</strong> Say what the problem was, what the new machine did, what that made possible, and what followed. Watt's engine: mills were stuck beside rivers; his engine turned wheels with coal; so a mill could be built wherever coal could reach; so mills crowded into towns.</p>"
+          "raw": "<p><strong>Explain a process step by step.</strong> Say what the problem was, what the new machine did, what that made possible, and what followed. Newcomen's engine, for example: deep coal mines flooded; his engine pumped the water out; so miners could dig deeper; so more coal came up. Try the same four steps on Watt's engine.</p>"
         }
       },
       {
@@ -121,7 +121,7 @@ module.exports = {
         ],
         "callout": {
           "label": "AP Thinking, Causation",
-          "raw": "<p><strong>Name the link.</strong> Coal ran the furnaces that made steel, and coal tar gave the first dyes made from chemicals. As you read on, notice what the railroads and steamships were made of, and how much they cost.</p>"
+          "raw": "<p><strong>Name the link.</strong> Coal ran the furnaces that made steel, and coal tar gave the first dyes made from chemicals. As you read on, notice what drove the railroads and steamships, what they came to be made of, and how much they cost.</p>"
         }
       },
       {
@@ -131,15 +131,15 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "Steel and coal built and drove the machines that moved things. Before them, heavy goods moved cheaply only by water, and the interiors of continents, far from a river or the sea, were hard to reach. Russia had 27 kilometers of railway in 1840 and more than 53,000 in 1900. India's first passenger train ran from Bombay to Thane in 1853, and in 1869 the first railroad across the United States was finished at Promontory Summit, Utah."
+            "html": "Coal drove the machines that moved things. Iron built the first railways and steamships, and from the 1860s and 1870s cheaper steel made longer-lasting rails and, later, stronger ships. Before them, heavy goods moved cheaply only by water, and the interiors of continents, far from a river or the sea, were hard to reach. Russia had 27 kilometers of railway in 1840 and more than 53,000 in 1900. India's first passenger train ran from Bombay to Thane in 1853, and in 1869 the first railroad across the United States was finished at Promontory Summit, Utah."
           },
           {
             "type": "p",
-            "html": "Under sail, emigrants from Norway took about 53 days on average for the whole trip to America. By steamship, the Atlantic crossing from England took about two weeks in the 1860s. And news stopped waiting for ships. A <span class=\"kt\">telegraph</span> sends messages as pulses of electricity along a wire. Samuel Morse's line from Washington to Baltimore opened in 1844. From 1866, cables under the Atlantic carried messages without a lasting break; in 1870 a cable reached Bombay, and in 1871 cables reached Hong Kong."
+            "html": "Under sail, emigrants from Norway took about 53 days on average for the whole trip to America. By steamship, the ocean crossing alone, from England, took about two weeks in the 1860s (a shorter measure than the whole trip, so not an exact comparison, but a big change). Steamboats also opened rivers to exploration: in 1854 the steamer Pleiad went far up the Niger and Benue rivers in West Africa, and none of its crew died, because they took quinine, a medicine against malaria. What European empires did with this reach is Unit 6. And news stopped waiting for ships. A <span class=\"kt\">telegraph</span> sends messages as pulses of electricity along a wire. Samuel Morse's line from Washington to Baltimore opened in 1844. From 1866, cables under the Atlantic carried messages without a lasting break; in 1870 a cable reached Bombay, and in 1871 cables reached Hong Kong."
           },
           {
             "type": "p",
-            "html": "So trade and migration grew. In 1870 wheat cost 57.6 percent more in Liverpool, England, than in Chicago. By 1913 the gap was only 15.6 percent, because trains and steamships carried North American wheat to British workers. About 55 million Europeans moved to the Americas and Australia between 1850 and 1914. Why people moved, and what they found, is Unit 6."
+            "html": "So trade and migration grew. In 1870 wheat cost 57.6 percent more in Liverpool, England, than in Chicago. By 1913 the gap was only 15.6 percent, partly because trains and steamships carried North American wheat to British workers more cheaply. About 55 million Europeans moved to the Americas and Australia between 1850 and 1914. Why people moved, and what they found, is Unit 6."
           }
         ],
         "callout": {
@@ -154,7 +154,7 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "Cheap wheat from far away helped British families only if the law let it in. In 1776 a Scottish thinker, Adam Smith, published <em>The Wealth of Nations</em> (you met his pin workshop in Topic 5.3). Smith attacked what he called \"the mercantile system.\" A sensible family never makes at home what it would cost more to make than to buy, he wrote, and a country should do the same: \"If a foreign country can supply us with a commodity cheaper than we ourselves can make it, better buy it of them.\" Later writers called ideas like his laissez-faire, French for \"let them do it.\" Trading without heavy taxes on imports and exports is called <span class=\"kt\">free trade</span>."
+            "html": "Cheap wheat from far away helped British families only if the law let it in. In 1776 a Scottish thinker, Adam Smith, published <em>The Wealth of Nations</em> (you met his pin workshop in Topic 5.3). Smith attacked what he called \"the mercantile system.\" A sensible family never makes at home what it would cost more to make than to buy, he wrote, and a country should do the same: \"If a foreign country can supply us with a commodity cheaper than we ourselves can make it, better buy it of them ...\" Later writers called ideas like his laissez-faire, French for \"let them do it.\" Trading without heavy taxes on imports and exports is called <span class=\"kt\">free trade</span>."
           },
           {
             "type": "p",
@@ -177,11 +177,11 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "A railway or a steamship line cost more than any few partners could pay. Companies that sold shares to many investors were not new: the VOC had done it in 1602 (Topic 4.5). What changed was who could form one, and how much its owners could lose. In Britain a law of 1855 gave companies <span class=\"kt\">limited liability</span>: an owner could lose only what he had put in, not everything he owned. A law of 1856 let almost any group of seven or more people register such a company."
+            "html": "A railway or a steamship line cost more than any few partners could pay. Companies that sold shares to many investors were not new: the VOC had done it in 1602 (Topic 4.5). In Britain each railway company asked Parliament for its own Act, which let it sell shares to thousands of investors who had <span class=\"kt\">limited liability</span>: an owner could lose only what he had put in, not everything he owned. Then the rules changed for everyone else. A law of 1855 let ordinary companies have limited liability without asking Parliament, and a law of 1856 let almost any group of seven or more people register such a company."
           },
           {
             "type": "p",
-            "html": "A <span class=\"kt\">stock market</span> is where people buy and sell shares, so an investor can get money back by selling to someone else. London had had a stock exchange since the 1700s, and in the mid-1840s crowds of British investors rushed to buy railway shares. Banks lent to companies, changed one currency into another, and paid bills between ports far apart."
+            "html": "A <span class=\"kt\">stock market</span> is where people buy and sell shares, so an investor can get money back by selling to someone else. London had had a stock exchange since the 1700s, and in the mid-1840s crowds of British investors rushed to buy railway shares (Parliament passed 263 railway Acts in 1846 alone). Banks lent to companies, changed one currency into another, and paid bills between ports far apart."
           },
           {
             "type": "p",
@@ -190,7 +190,7 @@ module.exports = {
         ],
         "callout": {
           "label": "AP Thinking, Making Connections",
-          "raw": "<p><strong>How does one development relate to another?</strong> It can cause it, make it possible, or answer it. Railways made new finance necessary, because they cost more than families had. Limited liability and stock markets made it possible for thousands of investors to pay for them. Try one link yourself: how did the telegraph relate to a bank like HSBC?</p>"
+          "raw": "<p><strong>How does one development relate to another?</strong> It can cause it, make it possible, or answer it. Section 5 has one: cheap grain by rail and ship led Germany to answer with tariffs in 1879. That is an \"answered\" link. As you read this section, look for a link of a different kind.</p>"
         }
       },
       {

@@ -29,6 +29,7 @@
 window.BEHISTORICAL_TEACHING = {
   "meta": {
     "topic": "5.57",
+    "label": "Topics 5.5 and 5.7",
     "minutes": 90,
     "title": "Power, Money, and Markets",
     "subtitle": "New machines and new money built each other. Coal, steam and steel let factories make far more and carried goods, people and news into the interiors of continents; those costly machines and that global trade needed new rules and new money, so free trade, limited liability, stock markets and banks let big businesses cross borders; and goods became cheaper and more varied, for some.",
@@ -428,7 +429,7 @@ window.BEHISTORICAL_TEACHING = {
       "minutes": 2,
       "slide": 18,
       "range": "40-42",
-      "teacher": "Railways cost more than families had",
+      "teacher": "Railways: limited liability Act by Act, 1840s",
       "students": "What changed, and what did not?"
     },
     {
@@ -546,7 +547,7 @@ window.BEHISTORICAL_TEACHING = {
           "Objectives F and H; six Key Concepts",
           "Free trade and Smith are required, not optional",
           "\"For some,\" never \"for everyone\"",
-          "Checkpoint 2 needs both topics",
+          "Checkpoint 2 needs both topics, KC-5.1.IV included",
           "Myths: outline Watch for list"
         ],
         "land": [
@@ -555,7 +556,7 @@ window.BEHISTORICAL_TEACHING = {
           "All three 5.7 Key Concepts must land, free trade included: section V carries KC-5.1.III.A on three slides. It is the one most easily squeezed by a long technology half.",
           "Cut for time and kept on the original 5.5 and 5.7 decks: Jevons on coal, the Bessemer practice slide, ranking the five technologies, why \"partly,\" and the stock exchanges print. Teach them only if the class is ahead.",
           "Bridge only: the factory system (5.3), the spread of industry (5.4), state-built industry (5.6, Day 1), workers and reformers (5.8, Day 3), city poverty (5.9), migrants' reasons, the opium trade and Unilever's Congo plantations (Unit 6).",
-          "Checkpoint 2 declares Causation and cannot be answered from one topic: a technology, the money it needed, a business that crossed borders, and cheaper goods for some."
+          "Checkpoint 2 declares Causation and cannot be answered from one topic: a railroad, steamship or telegraph and the trade or migration it led to, the money it needed, a business that crossed borders, and cheaper goods for some. Checkpoint 1 assesses KC-5.1.I.B, KC-5.1.I.E and KC-5.1.III.A; Checkpoint 2 assesses KC-5.1.IV, KC-5.1.III.B and KC-5.1."
         ],
         "ask": "What is the one sentence I want every student to leave with?",
         "listenFor": "New machines and new money built each other: coal, steam and steel made more and reached farther, free trade and new finance let big businesses cross borders, and goods got cheaper, for some.",
@@ -599,7 +600,7 @@ window.BEHISTORICAL_TEACHING = {
           "Prompt 1 is the power problem (section I and II); prompt 2 is the trade rules (section V); prompt 3 is the money problem (section VI): who pays when the state does not?"
         ],
         "ask": "If a family wanted to build a railway in 1840, where would the money come from?",
-        "listenFor": "Not from one family: it cost too much. Section VI is the answer."
+        "listenFor": "Not from one family: it cost too much. A railway company sold shares to thousands of investors (section VI)."
       }
     },
     {
@@ -1096,7 +1097,7 @@ window.BEHISTORICAL_TEACHING = {
           "Suez: opened 17 November 1869. Sailing ships rarely used it, because the Red Sea's winds were hard to sail against, so it mostly served steamships and hastened the decline of sail (Max Fletcher, Journal of Economic History, 1958); Daudin, Morys and O'Rourke (2008) put it more absolutely, \"could only be used by steamships,\" which the slide narrows to \"mostly.\"",
           "Up rivers, into the interior: in 1854 the steamer Pleiad went up the Niger and far up the Benue, about 250 miles beyond earlier explorers, with no deaths among its crew, who took quinine every day against malaria (William Balfour Baikie's expedition; British Society for the History of Medicine). What European empires did with that reach is Unit 6.",
           "Telegraph: Samuel Morse sent \"What hath God wrought?\" from the Capitol in Washington to Baltimore on 24 May 1844 (Library of Congress). The 1858 Atlantic cable worked only a few weeks; the Great Eastern landed a working cable at Heart's Content, Newfoundland, on 27 July 1866 (IET Archives). That cable failed in 1872, but from 1866 there was always at least one cable working, so say \"cables carried messages without a lasting break,\" not \"one cable lasted.\" The Red Sea cable reached Bombay in 1870. \"Minutes,\" not \"seconds\": early cables were slow (Queen Victoria's 1858 message took about 16 hours to send).",
-          "Add one date the 5.5 deck did not need: in 1871 telegraph cables reached Hong Kong, joining it to Shanghai and, through Singapore and Bombay, to London (Gwulo; atlantic-cable.com). Section VI's bank in Hong Kong depended on wires like these."
+          "Add one date the 5.5 deck did not need: in 1871 telegraph cables reached Hong Kong, joining it to Shanghai and, through Singapore and Bombay, to London (Gwulo; atlantic-cable.com). Section VI's bank in Hong Kong was founded in 1865, six years before the cables arrived; from 1871 it could use wires like these."
         ],
         "ask": "Which one changes trade more: faster ships, or faster news?",
         "listenFor": "Either can be argued: ships move the goods, but news lets a merchant know the price before he ships. The best answers say they worked together.",
@@ -1374,13 +1375,13 @@ window.BEHISTORICAL_TEACHING = {
       "eyebrow": "VI · New Money, Bigger Business · Old Idea, New Rules",
       "kc": "KC-5.1.III.B",
       "title": "Selling shares was old. Who could do it changed.",
-      "footer": "With less to lose, many more people with modest savings could invest.",
+      "footer": "Railways won limited liability one Act at a time; from 1855 almost any company could have it.",
       "template": {
         "date": "1855",
         "before": {
           "tag": "Before",
           "items": [
-            "1720 to 1825: a company with shares needed permission",
+            "Limited liability only by a charter or an Act of Parliament, one company at a time",
             "Most businesses: a family or a few partners",
             "A partner could lose his house"
           ]
@@ -1388,7 +1389,7 @@ window.BEHISTORICAL_TEACHING = {
         "after": {
           "tag": "After",
           "items": [
-            "1855: owners lose only what they put in",
+            "1855: almost any company, without asking Parliament",
             "1856: almost any seven people can register",
             "France follows, 1863 and 1867"
           ]
@@ -1404,16 +1405,16 @@ window.BEHISTORICAL_TEACHING = {
       "notes": {
         "minutes": 2,
         "keys": [
-          "Railways cost more than families had",
+          "Railways: limited liability Act by Act, 1840s",
           "Continuity: shares since the VOC, 1602",
-          "Before 1825: a company needed permission",
+          "From 1855: any company, no Act needed",
           "1855: owners lose only what they put in",
           "1856: almost any seven people can register",
           "Not 1862: that law consolidated",
           "Less risk, more investors: \"made possible\""
         ],
         "land": [
-          "Start from the BeReady question: a railway or a steamship line cost more than any few partners could pay, and in the mid-1840s crowds of British investors bought railway shares. That is why the rules below mattered.",
+          "Start from the BeReady question: a railway cost more than any few partners could pay. So each British railway company asked Parliament for its own Act, which made it a company whose investors could lose only what they put in; that is how crowds bought railway shares in the mid-1840s (263 railway Acts passed in 1846 alone). The 1855 and 1856 laws then gave the same protection to almost any company, without asking Parliament: soap makers, mills and shops, Lever Brothers among them. Do not say the 1855 law paid for the railways.",
           "KC-5.1.III.B: transnational businesses \"relied on new practices in banking and finance.\" Limited-liability corporations are one of the CED's examples.",
           "Continuity: the VOC sold shares in 1602 and they were traded in Amsterdam (4.5). Change: from 1720 the Bubble Act forbade forming joint-stock companies without a royal charter or act of Parliament; it was repealed in 1825 (Wikipedia; the Insolvency Service's Technical Manual, chapter 75). The Limited Liability Act of 1855 \"first expressly allowed limited liability for corporations that could be established by the general public\"; the Joint Stock Companies Act of 1856 let \"any group of seven people\" register a limited company (banks and insurers were excluded, so \"almost any\"). France's laws of 1863 and 1867 removed the need for government permission (Freedeman).",
           "Do not say the Companies Act of 1862 created limited liability: it consolidated the law that 1855 and 1856 had made. The old 5.7 said 1862.",
@@ -1484,7 +1485,7 @@ window.BEHISTORICAL_TEACHING = {
         "panels": [
           {
             "tag": "1886 · Warrington, England",
-            "text": "Lever applies to register **Sunlight** in the United States."
+            "text": "Lever Bros. registers a **Sunlight** soap label in the United States."
           },
           {
             "tag": "1891 · Port Sunlight, England",
@@ -1501,13 +1502,13 @@ window.BEHISTORICAL_TEACHING = {
             "text": "In **1929** Lever Brothers and Dutch margarine makers form **Unilever**."
           }
         ],
-        "proves": "It crossed borders, and in 1929 became part of the College Board's Unilever."
+        "proves": "It protected its brand across the ocean, and in 1929 became part of the College Board's Unilever."
       },
       "notes": {
         "minutes": 2,
         "keys": [
           "Unilever formed 1929: say so plainly",
-          "Sunlight Soap, 1884; US trademark filed 1886, registered 1887",
+          "Sunlight 1884; US label registered 1886, name 1887",
           "Real US trademark filings, 1886 and 1891",
           "Limited company 1890; shares sold 1894",
           "Congo plantations are Unit 6: bridge only"
@@ -1515,7 +1516,7 @@ window.BEHISTORICAL_TEACHING = {
         "land": [
           "Unilever is the CED's second example for KC-5.1.III.B: \"Unilever based in England and the Netherlands and operating in British West Africa and the Belgian Congo.\" Say plainly that Unilever was formed on 2 September 1929, when Lever Brothers joined Margarine Unie, itself formed in 1927 from the Dutch firms of Jurgens and Van den Bergh (Wikipedia; Grace's Guide). Lever's company began its plantations in the Belgian Congo in 1911, where its agents forcibly recruited Congolese workers (Wikipedia, \"Huileries du Congo Belge\"). That is Unit 6: name it as a bridge and move on.",
           "The 1880s: Unilever's history dates Sunlight to 1884, \"a soap that contain[s] copra or [palm] kernel oil\"; other sources say 1885. Port Sunlight was developed from 1888. The Jurgens family were butter traders in Oss by the early 1800s; two Jurgens brothers formed the firm Gebroeders Jurgens there in 1854, and the family made margarine from 1871 (Unilever Archives, \"Formation of Unilever\"; Wikipedia, \"Antoon Jurgens\"); the Van den Berghs were exporting butter to England by 1870 and made margarine from the 1870s.",
-          "The pictures are real documents: two United States trademark registrations for Sunlight Soap, filed by Lever Bros. of Warrington, England (dated 31 August 1886 in the Library of Congress record), and Lever Brothers, Limited, of Port Sunlight, England (registered 5 May 1891), each with its label or advertisement pasted in (Library of Congress, no known restrictions). The 1891 filing (application filed 24 February 1891) protected a design, \"several pictures of hands showing each sign of the deaf-and-dumb alphabet, and the word Sunlight,\" with the advertisement attached; the advertisement promises that \"a girl of twelve or thirteen can do a large wash.\" The Sunlight word mark itself was filed on 2 August 1886 and registered on 24 May 1887 (USPTO Reg. No. 0014441, via Justia), so say \"applied to register in 1886\", not \"registered by 1886\".",
+          "The pictures are real documents: two United States trademark registrations for Sunlight Soap, filed by Lever Bros. of Warrington, England (dated 31 August 1886 in the Library of Congress record), and Lever Brothers, Limited, of Port Sunlight, England (registered 5 May 1891), each with its label or advertisement pasted in (Library of Congress, no known restrictions). The 1891 filing (application filed 24 February 1891) protected a design, \"several pictures of hands showing each sign of the deaf-and-dumb alphabet, and the word Sunlight,\" with the advertisement attached; the advertisement promises that \"a girl of twelve or thirteen can do a large wash.\" The Sunlight word mark itself was filed on 2 August 1886 and registered on 24 May 1887 (USPTO Reg. No. 0014441, via Justia), so the 1886 picture is the registration of a Sunlight label (No. 13,624, registered 31 August 1886), and the Sunlight name itself was filed in 1886 and registered in 1887.",
           "Finance: Lever and Co. became a private limited company, Lever Brothers, Limited, in 1890, and a public company selling shares in 1894 (Grace's Guide; the National Library of Australia's guide to the Lever Brothers records). That is the \"relied on new practices in banking and finance\" link for Lever.",
           "Lever sold soap in wrapped packs bearing the Sunlight name, unusual at the time, where grocers had cut soap from long bars (MyLearning, with the Port Sunlight Museum). That is section VII's \"variety\" and \"availability.\""
         ],
@@ -1786,13 +1787,13 @@ window.BEHISTORICAL_TEACHING = {
           "Skill Builder: List A technology, List B economy",
           "Checkpoint 1: no coach, feedback in the room",
           "Primary Source: Smith, then railways and bread",
-          "Checkpoint 2: one chain across both topics",
+          "Checkpoint 2: reach, money, goods, one chain",
           "Gather All My Work: one Canvas submission"
         ],
         "land": [
           "The pilot routine (Jeff, 2026-12-19): 02 First & 10, 05 Skill Builder, 06 Checkpoint 1, 08 Primary Source and 10 Checkpoint 2, gathered with Gather All My Work into one Canvas submission. The First & 10 is done; these are the other four, in order.",
           "Skill Builder (5.B): one development from List A (technology) and one from List B (the economy), the kind of link, a detail for each, one sentence. Checkpoint 1 (independent, no coach): a machine and its fuel, one new method, one of Smith's ideas and a cause of 1846, and where tariffs stayed or came back. Primary Source: Smith's Wealth of Nations; question 3 asks how railways and steamships made his advice matter for bread.",
-          "Checkpoint 2 (Causation): one technology, why it needed more money than a family had and one practice that raised it, HSBC or Lever as a business that relied on both, and cheaper goods for some. No student can earn full credit from one topic alone.",
+          "Checkpoint 2 (Causation): one technology of reach (railroad, steamship or telegraph) and the trade or migration it led to, why it needed more money than a family had and one practice that raised it, HSBC or Lever as a business that relied on both, and cheaper goods for some. No student can earn full credit from one topic alone.",
           "Protect the independent writing time: Checkpoint 1 has no coach; Checkpoint 2 may use Socrates and finishes at home if needed. Early finishers: the Evidence Lab (Module 07) or BeSurreal (Module 04)."
         ],
         "ask": "Which link will you use in Checkpoint 2?",

@@ -131,7 +131,7 @@ Pearl Street Station (1882) sold electric power, though in 1899 motors gave less
 the power in American factories. And machine tools cut parts so exactly that one fit any copy:
 interchangeable parts.
 
-**Part 2: Longer reach.** Steel and coal built and drove the machines that moved things. Russia had
+**Part 2: Longer reach.** Coal drove the machines that moved things; iron built the first railways and steamships, and from the 1860s and 1870s cheaper steel made longer-lasting rails and later stronger ships. Russia had
 27 kilometers of railway in 1840 and more than 53,000 in 1900; the first railroad across the United
 States was finished in 1869. By steamship the Atlantic crossing from England took about two weeks in
 the 1860s, against about 53 days under sail for emigrants from Norway. From 1866 cables under the
@@ -142,7 +142,7 @@ cost 57.6 percent more in Liverpool than in Chicago in 1870 and 15.6 percent mor
 
 **Part 3: New rules for trade.** Cheap wheat from far away was only useful to British buyers if the
 law let it in. In 1776 Adam Smith had attacked "the mercantile system": "If a foreign country can
-supply us with a commodity cheaper than we ourselves can make it, better buy it of them." Later
+supply us with a commodity cheaper than we ourselves can make it, better buy it of them ..." Later
 writers called ideas like his laissez-faire. Britain's Corn Laws kept out cheap foreign grain to
 protect landowners. Manchester's factory owners and merchants campaigned against them from 1838;
 famine struck Ireland in 1845; and in 1846 Parliament repealed them. By 1860 Britain had ended its
@@ -156,8 +156,9 @@ let the cheap grain in; Germany protected its farmers. The same technology met t
 
 **Part 4: Bigger business, new money.** A railway or a steamship line cost more than any family could
 pay. Companies that sold shares were not new (the VOC, 1602), but three practices in banking and
-finance changed who could invest and how. Limited liability (Britain, 1855 and 1856) meant an owner
-could lose only what he had put in. Stock markets let investors buy and sell shares; in the mid-1840s
+finance changed who could invest and how. Each British railway company got its own Act of Parliament, which gave its investors limited
+liability: an owner could lose only what he had put in. Laws of 1855 and 1856 gave the same
+protection to almost any company, without asking Parliament. Stock markets let investors buy and sell shares; in the mid-1840s
 crowds of British investors bought railway shares. And banks lent money, changed currencies and paid
 bills between distant ports. With trade and production stretching around the world, some businesses
 grew to match. The bank known today as HSBC opened in Hong Kong in 1865 to serve trade with China, then

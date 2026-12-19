@@ -201,7 +201,7 @@ const PRIORITY_LABELS=[['must','Must land'],['should','Should land'],['could','C
 function briefingData(){
   const T=window.BEHISTORICAL_TEACHING||{},m=T.meta||{};
   return{
-    topic:m.topic||'',title:m.title||'',spine:m.subtitle||'',question:m.essentialQuestion||'',
+    topic:m.topic||'',named:m.label||('Topic '+(m.topic||'')),title:m.title||'',spine:m.subtitle||'',question:m.essentialQuestion||'',
     focus:m.apFocus||'',target:m.endTarget||'',minutes:m.minutes||'',priorities:T.priorities||{},
     outline:T.outline&&Array.isArray(T.outline.sections)&&T.outline.sections.length?T.outline:null,
     flow:(T.flow||[]).filter(f=>f&&f.label),
@@ -262,7 +262,7 @@ function outlineBody(o){
 
 function briefingText(){
   const d=briefingData(),out=[];
-  out.push('BeHistorical · Topic '+d.topic+' Briefing');
+  out.push('BeHistorical · '+d.named+' Briefing');
   out.push(d.title+(d.spine?': '+d.spine:''));
   out.push('');
   if(d.outline)out.push(...outlineText(d.outline),'');
@@ -328,7 +328,7 @@ function printBriefing(){
   let holder=document.getElementById('bhbPrint');
   if(!holder){holder=document.createElement('div');holder.id='bhbPrint';document.body.appendChild(holder);}
   const d=briefingData();
-  holder.innerHTML='<div class="bhb-print-kicker">BeHistorical &middot; Teaching OS</div><h1>Topic '+escHTML(d.topic)+' Briefing: '+escHTML(d.title)+'</h1>'+briefingBody()+'<p class="bhb-print-link">'+escHTML(shareLink())+'</p>';
+  holder.innerHTML='<div class="bhb-print-kicker">BeHistorical &middot; Teaching OS</div><h1>'+escHTML(d.named)+' Briefing: '+escHTML(d.title)+'</h1>'+briefingBody()+'<p class="bhb-print-link">'+escHTML(shareLink())+'</p>';
   holder.querySelectorAll('details').forEach(x=>{x.open=true});
   document.documentElement.classList.add('bhb-printing');
   const done=()=>{document.documentElement.classList.remove('bhb-printing');window.removeEventListener('afterprint',done)};
@@ -451,7 +451,7 @@ function installBriefing(){
   drawer.className='bhb-drawer';
   drawer.id='bhbDrawer';
   drawer.innerHTML='<section class="bhb-panel" role="dialog" aria-modal="true" aria-labelledby="bhbTitle" tabindex="-1">'
-    +'<div class="bhb-head"><div><div class="bhb-kicker">Before class</div><h2 id="bhbTitle">Topic '+escHTML(d.topic)+' Briefing</h2></div><button class="btn" type="button" id="bhbClose">Close</button></div>'
+    +'<div class="bhb-head"><div><div class="bhb-kicker">Before class</div><h2 id="bhbTitle">'+escHTML(d.named)+' Briefing</h2></div><button class="btn" type="button" id="bhbClose">Close</button></div>'
     +briefingBody()+shareSection()+'</section>';
   document.body.appendChild(drawer);
   const panel=drawer.querySelector('.bhb-panel'),close=drawer.querySelector('#bhbClose');

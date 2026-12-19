@@ -69,7 +69,37 @@ caption); **RC** renderer config (Skill Builder, checkpoints, Evidence Lab, map 
 | In the late 1870s cheap grain from the American prairies and from Russia, helped by railways and carried by ship, drove grain prices down; from 1879 Germany put tariffs back on grain | F10, Deck, LD | Wikipedia, "German tariff of 1879": world grain prices fell from the late 1870s, largely because American prairie land opened after the Civil War, with railway expansion making grain cheaper, Russian grain too; Germany became a net importer; the tariff followed. That grain crossed the Atlantic by ship is the 5.5 ledger's Liverpool and Chicago row. Kept to "helped push", not "caused". | NARROWED |
 | Cheap foreign wheat was useful to British buyers only if the law let it in (the link from reach to free trade) | F10, Deck | A logical link between two verified rows (the wheat price gap; the Corn Laws' purpose of keeping foreign grain out). Not a claim that repeal was caused by transport. | VERIFIED |
 | Muscles and wood still gave about as much of the world's energy as coal until about 1900 (as a continuity) | F10, Deck | 5.5 ledger (coal "nearly as much as wood and other things that grow" by about 1900) and the 5.10 reading's "coal passed them only between 1900 and 1910" | VERIFIED |
+| British railway companies got limited liability one at a time, each from its own Act of Parliament (263 railway Acts in 1846); the 1855 and 1856 laws gave it to almost any company without asking Parliament | F10, LD, Deck (slide 18 and BeReady notes) | Accounting Historians Journal vol. 11: before 1855 limited liability "could only be conferred by Act of Parliament or Royal Charter", and a railway's private Act "incorporated the railway as a limited liability company"; Wikipedia, Railway Mania (263 Acts, 1846). Replaces "a law of 1855 gave companies limited liability" placed after the railway problem (review pass 1, history 1) | NARROWED |
+| Iron built the first railways and steamships; cheaper steel from the 1860s and 1870s, longer-lasting rails, later stronger ships | F10, Story | Replaces "Steel and coal built and drove" (review pass 1, history 3): Bessemer steel from 1856; early rails were wrought iron; steel hulls from the 1880s (standard account) | NARROWED |
+| In 1854 the steamer Pleiad went far up the Niger and Benue, and no crew died, using quinine (exploration) | F10, LD | 5.5 ledger | VERIFIED |
+| Smith wrote before the first steam railway and before any steamship crossed an ocean | PS intro | Replaces "before the first railway" (review pass 1, history 4): horse-drawn wagonways long predate 1776 (Middleton Railway, Act of 1758) | NARROWED |
+| HSBC (1865) was founded six years before telegraph cables reached Hong Kong (1871) | Deck notes | Replaces "depended on wires like these" (review pass 1, history 6) | NARROWED |
+| The 1886 picture is the US registration of a Sunlight label (No. 13,624, 31 August 1886); the Sunlight word mark was filed 1886, registered 1887 | Deck slide 20 and notes | The document itself; USPTO Reg. No. 0014441 via the 5.7 ledger (review pass 1, history 5 and page truth 4) | NARROWED |
+| Wheat gap narrowed "partly because" trains and steamships carried wheat more cheaply; steam crossing time is a shorter measure than the whole sail trip | F10, LD | 5.5 ledger and its deck notes (review pass 1, page truth 5) | NARROWED |
 
 ## Review findings
 
-(Filled in as each independent review pass reports.)
+### Pass 1 (2026-12-19): two fresh reviewers, page truth (cheaper model) and history (default model)
+
+Both were cut off once by the account's usage limit and resumed, not relaunched.
+
+Page truth, 5 findings, all fixed:
+1. "Topic 5.57" on the projector's hold screen for the preflight slide (and the briefing). **Fixed:** the deck carries `meta.label`, the hold screen and the shared briefing print it.
+2. No checkpoint required KC-5.1.IV (Checkpoint 2 let a student pick the steam engine or steel). **Fixed:** Checkpoint 2 step 1 now requires a railroad, steamship or telegraph and the trade or migration it led to; target and criterion 3 match.
+3. Two First & 10 callouts were near-model answers to Q1 and Q3. **Fixed:** the process callout models Newcomen's pump; the connections callout points to Germany's 1879 "answered" link and asks students to find another kind.
+4. The 1886 Lever panel said "applies to register" under a document printed "Registered Aug. 31, 1886", and "proves: it crossed borders" overclaimed. **Fixed** (row above).
+5. Sail (53 days, whole trip) against steam (two weeks, crossing) read as like for like; the wheat gap was given a single cause. **Fixed** (row above). The minor point that "exploration" was untaught is fixed too (Pleiad row).
+
+History, 8 findings, all fixed:
+1. The 1855 law set beside the 1840s railway boom as its cause. **Fixed** (row above); the most important finding of the pass.
+2. The internal id on the projected cover: same as page truth 1.
+3. Steel credited with building the early railways and steamships. **Fixed** (row above).
+4. "Before the first railway." **Fixed** (row above).
+5. The 1886 Lever document: same as page truth 4.
+6. HSBC said to depend on the telegraph from 1865. **Fixed** (row above).
+7. Smith's sentence closed with a full stop where it continues. **Fixed:** "better buy it of them ..."
+8. The map title "1846 to 1879" did not cover its 1900 coal figure. **Fixed:** "1846 to 1900".
+
+Verified by the history reviewer and kept: the Smith quotations (Gutenberg #3300), every picture credit against its holder's record, the 55 million, the wheat gap, the Corn Law sequence, the tariff, Bessemer, Perkin, Pearl Street and cable dates.
+
+**Adjacent findings in the original pages (not edited; the originals are never edited in this build):** the original 5.7 deck's slide 12 and its First & 10 place the 1855 limited-liability law beside the 1840s railway boom in the same way (history 1), and its slide 15 says "Lever applies to register Sunlight" under the 1886 registration document (history 5). The original 5.5 reading says "Energy and steel built the machines that moved things" ahead of railways from 1830 (history 3).

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="map-title map-desc">
-  <title id="map-title">Power, Reach and Money, 1846 to 1879</title>
-  <desc id="map-desc">Topics 5.5 and 5.7 instructional map for AP World History: Power, Reach and Money, 1846 to 1879. Topics 5.5 and 5.7 · Power, Money, and Markets</desc>
+  <title id="map-title">Power, Reach and Money, 1846 to 1900</title>
+  <desc id="map-desc">Topics 5.5 and 5.7 instructional map for AP World History: Power, Reach and Money, 1846 to 1900. Topics 5.5 and 5.7 · Power, Money, and Markets</desc>
   <defs>
     <linearGradient id="paper" x1="0" x2="1" y1="0" y2="1">
       <stop offset="0" stop-color="#FFFDF7"/><stop offset="1" stop-color="#F1E7D5"/>
@@ -104,7 +104,7 @@
   <g id="titleband">
     <rect x="0" y="0" width="1600" height="118" fill="url(#paper)" opacity=".93"/>
     <rect x="0" y="118" width="1600" height="5" fill="#C9A46A"/>
-    <text class="title" x="46" y="62">Power, Reach and Money, 1846 to 1879</text>
+    <text class="title" x="46" y="62">Power, Reach and Money, 1846 to 1900</text>
     <text class="subtitle" x="48" y="97">Topics 5.5 and 5.7 · Power, Money, and Markets</text>
   </g>
 

@@ -463,7 +463,7 @@ module.exports = [
     // Its file is keyed on the internal id; the map prints only the topic numbers.
     id: 'topic-5-57',
     code: 'Topics 5.5 and 5.7',
-    title: 'Power, Reach and Money, 1846 to 1879',
+    title: 'Power, Reach and Money, 1846 to 1900',
     subtitle: 'Topics 5.5 and 5.7 \u00b7 Power, Money, and Markets',
     highlights: [
       { zone: 'britain', label: 'BRITAIN', labelSide: 'left', tone: 'gold', legend: 'Britain: 225 million tons of coal in 1900; free trade from 1846' },
