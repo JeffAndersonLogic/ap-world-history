@@ -179,6 +179,10 @@ const imgLines = sel => [...document.querySelectorAll(sel)].map(i => `[IMG src=$
   const brief = fs.readFileSync(path.join(ROOT, 'docs', 'review-brief-template.md'), 'utf8')
     .replace(/\{\{TOPIC\}\}/g, topic).replace(/\{\{KEY\}\}/g, key).replace(/\{\{UNIT\}\}/g, topic.split('.')[0])
     .replace(/\{\{REVIEW_DIR\}\}/g, OUT).replace(/\{\{ROOT\}\}/g, ROOT).replace(/\{\{SLIDES\}\}/g, String(slideCount));
-  fs.writeFileSync(path.join(OUT, 'REVIEW-BRIEF.md'), brief);
+  // A combined lesson has no CED entry or picture folder of its own: name the
+  // topics it combines, so the reviewer reads the right CED pages.
+  const comb = require('./lib/combined-lessons').combinedLesson(topic);
+  const note = comb ? `\n\n**This is a combined lesson.** Students see it as "${comb.label}" and must never see the internal id ${topic}. It teaches ${require('./lib/combined-lessons').allTopics(comb).join(', ')} together: read the CED entries ${require('./lib/combined-lessons').allTopics(comb).map(t => `'${t}'`).join(' and ')} in \`scripts/lib/ced-source/unit-${topic.split('.')[0]}.js\` (there is no entry '${topic}'), the story map's sections for each, and the pictures in ${require('./lib/combined-lessons').allTopics(comb).map(t => `\`assets/images/topics/${t.replace('.', '-')}/\``).join(' and ')}. A defect specific to a combined lesson: a checkpoint a student could finish using only one of its topics, or the internal id shown to a student.\n` : '';
+  fs.writeFileSync(path.join(OUT, 'REVIEW-BRIEF.md'), brief.replace(/\n## What you may read/, `${note}\n## What you may read`));
   console.log(`Topic ${topic}: packet written to ${OUT} (${cards} module cards, ${lectures} lecture cards, ${slideCount} teacher slides${FONT_DIR ? ', brand fonts' : ', fallback fonts: set BHT_FONT_DIR for the brand faces'})`);
 })().catch(e => { console.error(e); process.exit(1); });
