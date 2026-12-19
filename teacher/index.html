@@ -304,7 +304,7 @@ a{color:inherit}
           </a>
           <a class="tc-lesson-row" data-topic="5.6" href="topic-5-6-os.html">
             <span class="tc-topic-pill">Topic 5.6</span>
-            <span class="tc-lesson-title">Industrialization: Government's Role from 1750 to 1900 <small class="tc-undated">(not on the schedule yet)</small></span>
+            <span class="tc-lesson-title">Industrialization: Government's Role from 1750 to 1900</span>
             <span class="tc-open">Open <span aria-hidden="true">&rarr;</span></span>
           </a>
           <a class="tc-lesson-row" data-topic="5.7" href="topic-5-7-os.html">
@@ -427,6 +427,12 @@ a{color:inherit}
         <p>Analyze Canvas submissions for completion, response quality, and AP skill trends across the year.</p>
         <span class="tc-utility-open">Open Skills Lens <span aria-hidden="true">&rarr;</span></span>
       </a>
+      <a class="tc-utility-card" href="day-plans.html">
+        <span class="tc-utility-kicker">Student work</span>
+        <h3>Paired-Day Plans</h3>
+        <p>The January 2027 pilot days that pair topics: each day's opener and a timed plan for Green's 90 minutes and Silver's 80.</p>
+        <span class="tc-utility-open">Open Paired-Day Plans <span aria-hidden="true">&rarr;</span></span>
+      </a>
       <a class="tc-utility-card" href="class-pulse.html">
         <span class="tc-utility-kicker">Student work</span>
         <h3>Class Pulse</h3>
@@ -459,6 +465,7 @@ a{color:inherit}
 </div>
 <script id="tc-ros-data" type="application/json">[{"key":"1.4","out":"run-of-show-topic-1-4.html"},{"key":"1.5","out":"run-of-show-topic-1-5.html"},{"key":"1.6","out":"run-of-show-topic-1-6.html"}]</script>
 <script id="tc-interactive-data" type="application/json">[{"key":"1.7","out":"command-center-topic-1-7.html"},{"key":"2.1","out":"topic-2-1-os.html"},{"key":"2.2","out":"topic-2-2-os.html"},{"key":"2.3","out":"topic-2-3-os.html"},{"key":"2.4","out":"topic-2-4-os.html"},{"key":"2.5","out":"topic-2-5-os.html"},{"key":"2.6","out":"topic-2-6-os.html"},{"key":"2.7","out":"topic-2-7-os.html"},{"key":"3.1","out":"topic-3-1-os.html"},{"key":"3.2","out":"topic-3-2-os.html"},{"key":"3.3","out":"topic-3-3-os.html"},{"key":"3.4","out":"topic-3-4-os.html"},{"key":"4.1","out":"topic-4-1-os.html"},{"key":"4.2","out":"topic-4-2-os.html"},{"key":"4.3","out":"topic-4-3-os.html"},{"key":"4.4","out":"topic-4-4-os.html"},{"key":"4.5","out":"topic-4-5-os.html"},{"key":"4.6","out":"topic-4-6-os.html"},{"key":"4.7","out":"topic-4-7-os.html"},{"key":"4.8","out":"topic-4-8-os.html"},{"key":"5.1","out":"topic-5-1-os.html"},{"key":"5.2","out":"topic-5-2-os.html"},{"key":"5.3","out":"topic-5-3-os.html"},{"key":"5.4","out":"topic-5-4-os.html"},{"key":"5.5","out":"topic-5-5-os.html"},{"key":"5.6","out":"topic-5-6-os.html"},{"key":"5.7","out":"topic-5-7-os.html"},{"key":"5.8","out":"topic-5-8-os.html"},{"key":"5.9","out":"topic-5-9-os.html"},{"key":"5.10","out":"topic-5-10-os.html"},{"key":"6.1","out":"topic-6-1-os.html"},{"key":"6.2","out":"topic-6-2-os.html"},{"key":"6.3","out":"topic-6-3-os.html"},{"key":"6.4","out":"topic-6-4-os.html"},{"key":"6.5","out":"topic-6-5-os.html"},{"key":"6.6","out":"topic-6-6-os.html"},{"key":"6.7","out":"topic-6-7-os.html"},{"key":"6.8","out":"topic-6-8-os.html"},{"key":"7.1","out":"topic-7-1-os.html"},{"key":"7.2","out":"topic-7-2-os.html"}]</script>
+<script id="tc-plan-data" type="application/json">{"2027-01-05":{"cohort":"green","label":"Topics 5.4 and 5.6","href":"day-plans.html#day-1"},"2027-01-06":{"cohort":"silver","label":"Topics 5.4 and 5.6","href":"day-plans.html#day-1"}}</script>
 <script id="tc-cohort-data" type="application/json">{"green":{"key":"green","label":"Green Day","short":"Green","letter":"G","metal":"verdigris","mark":"#2F5C46","ink":"#2F5C46","tint":"#E7EFE9","onDark":"#7FB496","filled":true},"silver":{"key":"silver","label":"Silver Day","short":"Silver","letter":"S","metal":"pewter","mark":"#8A9298","ink":"#545B5F","tint":"#ECEEEF","onDark":"#B9C1C6","filled":false}}</script>
 <script src="../assets/data/announcements-schedule.js"></script>
 <script>
@@ -501,6 +508,7 @@ function teacherBriefingHref(href) {
   var ROS = JSON.parse(document.getElementById('tc-ros-data').textContent);
   var INTERACTIVE = JSON.parse(document.getElementById('tc-interactive-data').textContent);
   var COHORTS = JSON.parse(document.getElementById('tc-cohort-data').textContent);
+  var PLANS = JSON.parse(document.getElementById('tc-plan-data').textContent);
   var box = document.getElementById('tc-today');
   var sched = window.BEHISTORICAL_SCHEDULE;
   if (!sched) { box.className = 'tc-today empty'; box.innerHTML = '<h2>Today</h2><p>Could not load the schedule.</p>'; return; }
@@ -528,6 +536,10 @@ function teacherBriefingHref(href) {
   var dayEntry = (sched.days || []).filter(function(d){ return d && d.date === found.date && d.cohort === found.cohort && d.topic === found.topic; })[0];
   var partSuffix = dayEntry && dayEntry.part ? ', Day ' + esc(dayEntry.part) : '';
   var topicSuffix = found.topic ? ' &middot; Topic ' + esc(found.topic) + partSuffix : '';
+  // A paired day (scripts/lib/day-plans.js) names both topic numbers and links
+  // its plan: the opener and the timing for this room.
+  var plan = Object.prototype.hasOwnProperty.call(PLANS, found.date) && PLANS[found.date].cohort === found.cohort ? PLANS[found.date] : null;
+  if (plan && found.topic) topicSuffix = ' &middot; ' + esc(plan.label) + partSuffix;
   var head = todayKicker + '<h2>' + esc(cohortInfo.label || 'Today') + topicSuffix + '</h2>';
 
   if (found.kind === 'noclass') {
@@ -553,6 +565,9 @@ function teacherBriefingHref(href) {
     box.className = 'tc-today empty';
     box.innerHTML = head
       + '<p>Topic ' + esc(found.topic) + ' does not have a teacher command surface yet.</p>';
+  }
+  if (plan && found.topic) {
+    box.innerHTML += '<a class="tc-today-brief" href="' + esc(plan.href) + '">Today&rsquo;s plan: the opener and the timing</a>';
   }
 })();
 </script>

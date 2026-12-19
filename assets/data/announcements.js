@@ -2625,6 +2625,58 @@ window.BEHISTORICAL_ANNOUNCEMENTS = {
       ],
       homework: [],
       note: 'Half day. S3 final 8:30 to 10:00, S4 final 10:10 to 11:40. Release at 11:40.'
+    },
+    /* 2027-01-05  <-  lesson-5-6-industrialization-government-and-society.js */
+    {
+      date: '2027-01-05',
+      cohort: 'green',
+      unit: 'Unit 5: Revolutions',
+      topic: '5.4 + 5.6 · How Industry Spread, and Why a Few States Built Their Own',
+      learningTargets: [
+        { text: 'I can explain why a small number of governments built industry themselves, and the causes and effects of Muhammad Ali\'s strategy in Egypt: what his government built, how it paid for it, and why most of the factories closed.', label: 'Governance' },
+        { text: 'I can explain how pressure from the United States and Europe led to reforms in Japan that supported industry and made Japan a regional power, and identify a pattern Japan shares with Egypt and a difference in their results.', label: 'Governance' }
+      ],
+      successCriteria: [
+        { text: 'I can explain one reason Muhammad Ali\'s government built factories (such as wanting an army like the European one that beat Egypt\'s rulers in 1798, or his aim to hold Egypt for his family), describe what it built and how it paid for it (such as about 30 cotton mills, paid for by the state\'s control of cotton), and explain two causes of the result, one from outside Egypt (such as the European powers siding with the sultan in 1840, or the army cut to 18,000 in 1841) and one from inside (such as almost no coal, or drafted workers).', label: 'Governance' },
+        { text: 'I can trace Japan\'s chain from Perry\'s warships and the unequal treaties to one Meiji reform, to the industry the state built (such as the 1872 railway or the Tomioka Silk Mill), to what happened to that industry after 1880, to evidence of regional power (such as the 1895 victory over China and Taiwan); and I can name one link Japan shares with Egypt (the pattern) and one difference in what happened next.', label: 'Governance' }
+      ],
+      modules: [
+        { number: '02', title: 'First & 10 Reading' },
+        { number: '05', title: 'AP Skill Builder' },
+        { number: '06', title: 'Checkpoint 1' },
+        { number: '08', title: 'Primary Source' },
+        { number: '10', title: 'Checkpoint 2' }
+      ],
+      homework: [
+        { text: 'Finish Checkpoint 2, and any other required 5.6 module you did not complete in class.', due: 'Thursday, January 7' }
+      ],
+      homeworkDue: 'Thursday, January 7'
+    },
+    /* 2027-01-06  <-  lesson-5-6-industrialization-government-and-society.js */
+    {
+      date: '2027-01-06',
+      cohort: 'silver',
+      unit: 'Unit 5: Revolutions',
+      topic: '5.4 + 5.6 · How Industry Spread, and Why a Few States Built Their Own',
+      learningTargets: [
+        { text: 'I can explain why a small number of governments built industry themselves, and the causes and effects of Muhammad Ali\'s strategy in Egypt: what his government built, how it paid for it, and why most of the factories closed.', label: 'Governance' },
+        { text: 'I can explain how pressure from the United States and Europe led to reforms in Japan that supported industry and made Japan a regional power, and identify a pattern Japan shares with Egypt and a difference in their results.', label: 'Governance' }
+      ],
+      successCriteria: [
+        { text: 'I can explain one reason Muhammad Ali\'s government built factories (such as wanting an army like the European one that beat Egypt\'s rulers in 1798, or his aim to hold Egypt for his family), describe what it built and how it paid for it (such as about 30 cotton mills, paid for by the state\'s control of cotton), and explain two causes of the result, one from outside Egypt (such as the European powers siding with the sultan in 1840, or the army cut to 18,000 in 1841) and one from inside (such as almost no coal, or drafted workers).', label: 'Governance' },
+        { text: 'I can trace Japan\'s chain from Perry\'s warships and the unequal treaties to one Meiji reform, to the industry the state built (such as the 1872 railway or the Tomioka Silk Mill), to what happened to that industry after 1880, to evidence of regional power (such as the 1895 victory over China and Taiwan); and I can name one link Japan shares with Egypt (the pattern) and one difference in what happened next.', label: 'Governance' }
+      ],
+      modules: [
+        { number: '02', title: 'First & 10 Reading' },
+        { number: '05', title: 'AP Skill Builder' },
+        { number: '06', title: 'Checkpoint 1' },
+        { number: '08', title: 'Primary Source' },
+        { number: '10', title: 'Checkpoint 2' }
+      ],
+      homework: [
+        { text: 'Finish Checkpoint 2, and any other required 5.6 module you did not complete in class.', due: 'Friday, January 8' }
+      ],
+      homeworkDue: 'Friday, January 8'
     }
   ],
 

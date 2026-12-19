@@ -25,6 +25,7 @@ const fs = require('fs');
 const path = require('path');
 const vm = require('vm');
 const { execFileSync } = require('child_process');
+const { dayDisplay } = require('../lib/combined-lessons');
 
 const ROOT = path.resolve(__dirname, '..', '..');
 let failures = 0;
@@ -139,6 +140,66 @@ else ok('every derived due date is that cohort\'s own next meeting');
 
 if (undated.length) {
   console.log('  note homework with no later meeting in the schedule: ' + undated.join(', '));
+}
+
+/* An override that says what the derivation would say anyway is a stale
+   override waiting to happen: the next schedule change moves the derived date
+   and leaves the typed one behind. It is allowed only while it says something
+   the schedule cannot, such as a due date at a meeting not added yet.
+   Written 2026-12-19; the four Semester 1 overrides older than the rule (the
+   Eras 2 Exam and the Unit 3 Quiz) are left as the records they are, the same
+   way ced-source.test.js grandfathers drafts older than its rule. */
+const OVERRIDE_RULE_DATE = '2026-12-19';
+const WEEKDAY_NAMES = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+const MONTH_NAMES = ['January', 'February', 'March', 'April', 'May', 'June', 'July',
+  'August', 'September', 'October', 'November', 'December'];
+function longDateOf(iso) {
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(iso || ''));
+  if (!m) return '';
+  const d = new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3]), 12);
+  return WEEKDAY_NAMES[d.getDay()] + ', ' + MONTH_NAMES[d.getMonth()] + ' ' + d.getDate();
+}
+function redundantOverrides(list) {
+  const sorted = list.filter((d) => d && d.date).slice().sort((a, b) => String(a.date).localeCompare(String(b.date)));
+  const out = [];
+  for (const d of sorted) {
+    if (!d.homeworkDue || String(d.date) < OVERRIDE_RULE_DATE) continue;
+    const next = sorted.find((x) => x.cohort === d.cohort && String(x.date) > String(d.date));
+    if (next && longDateOf(next.date) === d.homeworkDue) {
+      out.push(`${d.date}: homeworkDue '${d.homeworkDue}' is now the derived date; delete the override`);
+    }
+  }
+  return out;
+}
+{
+  const control = [
+    { date: '2027-01-05', cohort: 'green', homeworkDue: 'Thursday, January 7' },
+    { date: '2027-01-06', cohort: 'silver' },
+    { date: '2027-01-07', cohort: 'green' }
+  ];
+  if (redundantOverrides(control).length !== 1) fail('control: an override equal to the derived date was not caught');
+  else if (redundantOverrides(control.slice(0, 2)).length !== 0) fail('control: an override with no later meeting was refused');
+  const stale = redundantOverrides(days);
+  if (stale.length) fail(stale.join('; '));
+  else ok('no homeworkDue override repeats the date the schedule already derives (control caught one)');
+}
+
+/* A day that opens with a check on another topic (`opensWith`, Day 1 of the
+   January 2027 pilot) names that topic on the board and in Canvas. Both rooms
+   get the same lesson, so both must open the same way. */
+{
+  const opens = new Map();
+  for (const d of days) {
+    const topic = String(d.topic || '').trim();
+    if (!topic) continue;
+    const key = d.part ? `${topic}|${d.part}` : topic;
+    const val = [].concat(d.opensWith || []).join(',');
+    if (!opens.has(key)) opens.set(key, new Set());
+    opens.get(key).add(val);
+  }
+  const split = [...opens].filter(([, v]) => v.size > 1).map(([k]) => k);
+  if (split.length) fail('a topic opens with a different check in the two rooms: ' + split.join(', '));
+  else ok('every topic opens the same way in both rooms');
 }
 
 /* ---- 4. readings are structured, not packed into a sentence ---- */
@@ -296,7 +357,9 @@ const topicsWithList = [...byAssignment].map(([topic, parts]) => {
 }).filter(([, e]) => e[0].list);
 const listNotPrinted = [];
 for (const [key, entries] of topicsWithList) {
-  const heading = `## Topic ${key}`;
+  // A day naming two topic numbers is headed with both (scripts/lib/combined-lessons.js).
+  const firstDay = days.find((d) => String(d.topic || '').trim() === key && !d.canvasEventIn) || { topic: key };
+  const heading = `## ${dayDisplay(firstDay).label || `Topic ${key}`}`;
   const alt = `## Foundations ${key.replace(/^F/i, '')}`;
   const at = assignments.includes(heading) ? assignments.indexOf(heading)
     : assignments.indexOf(alt);

@@ -546,9 +546,9 @@ window.BEHISTORICAL_STUDENT_DECK = {
     },
     {
       "kind": "launch-pad",
-      "eyebrow": "Work Time · Modules 05, 06, 10",
+      "eyebrow": "Work Time · Modules 05, 06, 08, 10",
       "title": "Now you connect the two chains.",
-      "footer": "In this order. Checkpoint 2 not finished in class? It is homework.",
+      "footer": "In this order. Not finished in class? Finish Checkpoint 2, and any other required module, at home.",
       "template": {
         "modules": [
           {
@@ -561,6 +561,12 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "code": "Module 06",
             "name": "Checkpoint 1",
             "note": "Egypt's strategy. On your own, no coach.",
+            "url": "../unit-5/lesson-5-6-industrialization-government-and-society.html#modules"
+          },
+          {
+            "code": "Module 08",
+            "name": "Primary Source",
+            "note": "The Charter Oath: three short answers.",
             "url": "../unit-5/lesson-5-6-industrialization-government-and-society.html#modules"
           },
           {

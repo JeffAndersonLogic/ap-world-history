@@ -64,7 +64,7 @@ const TOOLS = [
   { kind: 'lesson', unit: '5', key: '5.3', title: 'The Industrial Revolution Begins', href: 'topic-5-3-os.html' },
   { kind: 'lesson', unit: '5', key: '5.4', title: 'Industrialization Spreads in the Period from 1750 to 1900', href: 'topic-5-4-os.html', undated: true },
   { kind: 'lesson', unit: '5', key: '5.5', title: 'Technology of the Industrial Age', href: 'topic-5-5-os.html', undated: true },
-  { kind: 'lesson', unit: '5', key: '5.6', title: "Industrialization: Government's Role from 1750 to 1900", href: 'topic-5-6-os.html', undated: true },
+  { kind: 'lesson', unit: '5', key: '5.6', title: "Industrialization: Government's Role from 1750 to 1900", href: 'topic-5-6-os.html' },
   { kind: 'lesson', unit: '5', key: '5.7', title: 'Economic Developments and Innovations in the Industrial Age', href: 'topic-5-7-os.html', undated: true },
   { kind: 'lesson', unit: '5', key: '5.8', title: 'Reactions to the Industrial Economy from 1750 to 1900', href: 'topic-5-8-os.html', undated: true },
   { kind: 'lesson', unit: '5', key: '5.9', title: 'Society and the Industrial Age', href: 'topic-5-9-os.html', undated: true },
@@ -86,6 +86,7 @@ const TOOLS = [
     href: require('./lib/ap-guide-deck').deckFiles(page).html
   })),
   { kind: 'primary', label: 'Skills Lens', desc: 'Analyze Canvas submissions for completion, response quality, and AP skill trends across the year.', href: 'skills-lens.html' },
+  { kind: 'primary', label: 'Paired-Day Plans', desc: 'The January 2027 pilot days that pair topics: each day\'s opener and a timed plan for Green\'s 90 minutes and Silver\'s 80.', href: 'day-plans.html' },
   { kind: 'primary', label: 'Class Pulse', desc: 'A formative read of submitted Checkpoint 1 and 2 answers, by criterion, for your own class only. Never used for grades.', href: 'class-pulse.html' },
   { kind: 'authoring', label: 'Slide Templates', desc: 'Explore every Teaching OS layout, including 5 new migration templates (flow ribbons, push and pull, round trip, fine print, departure board), with examples and slide data to copy.', href: 'slide-templates.html' },
   { kind: 'legacy', label: 'Run of Show', desc: 'Standalone pacing pages for Topics 1.4–1.6, before those lessons move into the integrated Teaching OS.', href: ROS_INDEX_OUT },
@@ -120,7 +121,7 @@ const rosTopics = ROS_TOPICS.map(topic => {
 
 const titles = Object.fromEntries(TOOLS.filter(t => t.kind === 'lesson').map(t => [t.key, t.title || '']));
 const outputs = [
-  ['index.html', renderTeacherIndex(TOOLS, rosTopics, COHORTS, INTERACTIVE_TOPICS)],
+  ['index.html', renderTeacherIndex(TOOLS, rosTopics, COHORTS, INTERACTIVE_TOPICS, require('./build-day-plans.js').todayEntries())],
   [MANIFEST_OUT, renderTeacherTodayManifest(rosTopics, COHORTS, INTERACTIVE_TOPICS, titles)],
 ];
 let drift = false;

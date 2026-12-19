@@ -23,7 +23,7 @@ function esc(s) {
   return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 }
 
-function renderTeacherIndex(tools, rosTopics, cohorts, interactiveTopics = []) {
+function renderTeacherIndex(tools, rosTopics, cohorts, interactiveTopics = [], dayPlans = {}) {
   const teaching = tools.filter(t => t.kind === 'lesson');
   const primary = tools.filter(t => t.kind === 'primary');
   const authoring = tools.filter(t => t.kind === 'authoring');
@@ -90,6 +90,9 @@ function renderTeacherIndex(tools, rosTopics, cohorts, interactiveTopics = []) {
 
   const rosData = JSON.stringify(rosTopics).replace(/</g, '\\u003c');
   const interactiveData = JSON.stringify(interactiveTopics).replace(/</g, '\\u003c');
+  // Paired-day plans by date (scripts/build-day-plans.js todayEntries): the
+  // Today panel names both topic numbers and links the day's plan.
+  const planData = JSON.stringify(dayPlans).replace(/</g, '\\u003c');
   const cohortData = JSON.stringify(cohorts).replace(/</g, '\\u003c');
 
   return `<!DOCTYPE html>
@@ -268,6 +271,7 @@ ${legacyRows}          </div>
 </div>
 <script id="tc-ros-data" type="application/json">${rosData}</script>
 <script id="tc-interactive-data" type="application/json">${interactiveData}</script>
+<script id="tc-plan-data" type="application/json">${planData}</script>
 <script id="tc-cohort-data" type="application/json">${cohortData}</script>
 <script src="../assets/data/announcements-schedule.js"></script>
 <script>
@@ -281,6 +285,7 @@ ${String(teacherBriefingHref)}
   var ROS = JSON.parse(document.getElementById('tc-ros-data').textContent);
   var INTERACTIVE = JSON.parse(document.getElementById('tc-interactive-data').textContent);
   var COHORTS = JSON.parse(document.getElementById('tc-cohort-data').textContent);
+  var PLANS = JSON.parse(document.getElementById('tc-plan-data').textContent);
   var box = document.getElementById('tc-today');
   var sched = window.BEHISTORICAL_SCHEDULE;
   if (!sched) { box.className = 'tc-today empty'; box.innerHTML = '<h2>Today</h2><p>Could not load the schedule.</p>'; return; }
@@ -308,6 +313,10 @@ ${String(teacherBriefingHref)}
   var dayEntry = (sched.days || []).filter(function(d){ return d && d.date === found.date && d.cohort === found.cohort && d.topic === found.topic; })[0];
   var partSuffix = dayEntry && dayEntry.part ? ', Day ' + esc(dayEntry.part) : '';
   var topicSuffix = found.topic ? ' &middot; Topic ' + esc(found.topic) + partSuffix : '';
+  // A paired day (scripts/lib/day-plans.js) names both topic numbers and links
+  // its plan: the opener and the timing for this room.
+  var plan = Object.prototype.hasOwnProperty.call(PLANS, found.date) && PLANS[found.date].cohort === found.cohort ? PLANS[found.date] : null;
+  if (plan && found.topic) topicSuffix = ' &middot; ' + esc(plan.label) + partSuffix;
   var head = todayKicker + '<h2>' + esc(cohortInfo.label || 'Today') + topicSuffix + '</h2>';
 
   if (found.kind === 'noclass') {
@@ -333,6 +342,9 @@ ${String(teacherBriefingHref)}
     box.className = 'tc-today empty';
     box.innerHTML = head
       + '<p>Topic ' + esc(found.topic) + ' does not have a teacher command surface yet.</p>';
+  }
+  if (plan && found.topic) {
+    box.innerHTML += '<a class="tc-today-brief" href="' + esc(plan.href) + '">Today&rsquo;s plan: the opener and the timing</a>';
   }
 })();
 </script>

@@ -50,6 +50,8 @@
     "eval:turns": "node scripts/test/socrates-turns.js",
     "build:coach-prompt": "node scripts/build-coach-prompt.js",
     "build:classroom-config": "node scripts/build-classroom-config.js",
+    "build:combined-lessons": "node scripts/build-combined-lessons.js",
+    "build:day-plans": "node scripts/build-day-plans.js",
     "build:save-health": "node scripts/build-save-health.js",
     "build:sync": "node scripts/build-sync.js",
     "check:style": "node scripts/check-style.js",

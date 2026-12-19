@@ -24,9 +24,12 @@
  * closed.
  * Retelling slide: the two cases side by side (phase 'retell').
  *
- * Class dates: not yet scheduled (the schedule ends with the Era 3 Exam,
- * 2026-11-23 and 2026-11-24), so the architecture test cannot compare Work
- * Time with the schedule yet: keep outline.required and the launch pad equal.
+ * Class dates: Green 2027-01-05 and Silver 2027-01-06, Day 1 of the January
+ * 2027 paired-lesson pilot, opened by a short 5.4 check that lives outside
+ * this deck (scripts/lib/day-plans.js). Scheduling it (2026-12-19) brought
+ * the January routine's required list, 02, 05, 06, 08 and 10, so the
+ * Primary Source joined outline.required and the launch pad; the
+ * architecture test compares both with the schedule.
  * Required modules (Jeff's rule of 2026-10-23: 02, 06 and 10 on every topic,
  * plus at least one chosen): 02 First & 10, 05 Skill Builder, 06 Checkpoint 1
  * and 10 Checkpoint 2; 05 practises the CED's suggested skill, 5.A. The build
@@ -76,7 +79,7 @@ window.BEHISTORICAL_TEACHING = {
     ],
     could: [
       'Point students who want more depth to the eBook chapter, "Industry on Purpose."',
-      'Send students who finish Work Time early to the Evidence Lab (Module 07), or to the Primary Source, the Charter Oath (1868), as an extension.',
+      'Send students who finish Work Time early to the Evidence Lab (Module 07).',
       'For a class that is ahead: Japan also had to accept low tariffs. Why does that matter to the "Europe killed Egypt\'s factories" explanation? (slide 18).'
     ]
   },
@@ -88,7 +91,7 @@ window.BEHISTORICAL_TEACHING = {
   // new. Required modules are Jeff's rule of 2026-10-23; the topic is not on
   // the schedule yet.
   outline: {
-    required: ['02 First & 10', '05 Skill Builder', '06 Checkpoint 1', '10 Checkpoint 2'],
+    required: ['02 First & 10', '05 Skill Builder', '06 Checkpoint 1', '08 Primary Source', '10 Checkpoint 2'],
     sections: [
       { label: 'I', title: 'The exception: a few states built industry', kc: 'KC-5.1.V.C', points: [
         'Britain and the US: private owners built the first factories',
@@ -187,7 +190,7 @@ window.BEHISTORICAL_TEACHING = {
     { id: 'difference', label: 'The Difference', range: '43-45', minutes: 2, teacher: 'Four reasons the results differed.', students: 'Choose the strongest reason.', slide: 18 },
     { id: 'retell', label: 'Two States, One Pattern', range: '45-49', minutes: 4, teacher: 'Students redraw the two chains; correct the three myths here.', students: 'Retell the whole topic.', slide: 19 },
     { id: 'synthesis', label: 'Say It in One Sentence', range: '49-50', minutes: 1, teacher: 'The objective, answered.', students: 'Fill the sentence from memory.', slide: 20 },
-    { id: 'worktime', label: 'Work Time', range: '50-80', minutes: 30, teacher: 'Modules 05, 06 and 10, in that order: the Skill Builder, Checkpoint 1 with no coach, then Checkpoint 2. Give feedback in the room; Checkpoint 2 finishes at home if needed.', students: 'Skill Builder, Checkpoint 1, Checkpoint 2.', slide: 21 },
+    { id: 'worktime', label: 'Work Time', range: '50-80', minutes: 30, teacher: 'Modules 05, 06, 08 and 10, in that order: the Skill Builder, Checkpoint 1 with no coach, the Primary Source (the Charter Oath) as three short answers, then Checkpoint 2. Give feedback in the room; Checkpoint 2 finishes at home if needed.', students: 'Skill Builder, Checkpoint 1, Primary Source, Checkpoint 2.', slide: 21 },
     { id: 'close', label: 'Landing Sentence', range: '80-82', minutes: 2, teacher: 'Land the answer and hand off to 5.7.', students: 'Say the topic in one sentence.', slide: 22 }
   ],
 
@@ -803,33 +806,36 @@ window.BEHISTORICAL_TEACHING = {
       }
     },
     {
-      phase: 'worktime', kind: 'launch-pad', eyebrow: 'Work Time · Modules 05, 06, 10',
+      phase: 'worktime', kind: 'launch-pad', eyebrow: 'Work Time · Modules 05, 06, 08, 10',
       title: 'Now you connect the two chains.',
-      footer: 'In this order. Checkpoint 2 not finished in class? It is homework.',
+      footer: 'In this order. Not finished in class? Finish Checkpoint 2, and any other required module, at home.',
       template: {
         modules: [
           { code: 'Module 05', name: 'Skill Builder', note: 'Find the pattern across Egypt and Japan, then the difference.', url: '../unit-5/lesson-5-6-industrialization-government-and-society.html#modules' },
           { code: 'Module 06', name: 'Checkpoint 1', note: 'Egypt\'s strategy. On your own, no coach.', url: '../unit-5/lesson-5-6-industrialization-government-and-society.html#modules' },
+          { code: 'Module 08', name: 'Primary Source', note: 'The Charter Oath: three short answers.', url: '../unit-5/lesson-5-6-industrialization-government-and-society.html#modules' },
           { code: 'Module 10', name: 'Checkpoint 2', note: 'Japan\'s chain and the pattern, with Socrates.', url: '../unit-5/lesson-5-6-industrialization-government-and-society.html#modules' }
         ]
       },
       notes: {
         minutes: 30,
         keys: [
-          'All three required today, in order',
+          'All four required today, in order',
           'Skill Builder: the pattern, then the difference',
           'Checkpoint 1: Egypt, no coach',
+          'Primary Source: three short answers',
           'Checkpoint 2: Japan\'s chain and the pattern',
-          'Checkpoint 2 unfinished = homework',
+          'Unfinished required modules = homework',
           'Early finishers: Evidence Lab'
         ],
         land: [
-          'This one slide replaces five (Checkpoint 1, the Skill Builder, Myth and Evidence, the Evidence Lab and Checkpoint 2, 2026-11-08). Modules 05, 06 and 10 are all required today (Jeff\'s rule of 2026-10-23: 02, 06 and 10 on every topic, plus at least one chosen). Each button opens its module.',
+          'This one slide replaces five (Checkpoint 1, the Skill Builder, Myth and Evidence, the Evidence Lab and Checkpoint 2, 2026-11-08). Modules 05, 06, 08 and 10 are all required today, from the schedule (Jeff\'s exam-writing spine of 2026-11-22: 02, 05, 06, 08 and 10 on every topic from 5.1 on; the Primary Source joined this launch pad on 2026-12-19, when 5.6 was first scheduled). Each button opens its module. Four modules is a full Work Time: Checkpoint 2 finishes at home if it must.',
           'The Skill Builder (Module 05) practises the CED\'s suggested skill for 5.6, 5.A, on the topic\'s two cases. The module models the frame on the race case, then asks for the pattern across Egypt and Japan, then the difference. Circulate for students who name a shared link that is really in both cases (fear of stronger powers; state money; foreign machines and experts; farmers paying; the army as the goal), not a fact true of only one. If a student needs the frame, give it aloud (slide 16): "Both ___ and ___ ___. That is the pattern. But ___ ___, while ___ ___, because ___." Ask "What is one link that shows up in both chains?" and listen for: both bought foreign machines and hired foreign experts; both were paid for by farmers; both were driven by fear of stronger powers.',
           'Checkpoint 1 (Module 06), with no coach, is the diagnostic. It assesses Target 1 (KC-5.1.V.C): why a government built industry itself (for example Muhammad Ali\'s Egypt), what it did, and two causes of the result, one from outside the country and one from inside. Give feedback in the room. Ask which cause from outside Egypt they used, and which from inside; listen for the 1840 and 1841 settlement or the 1838 treaty, and missing coal, drafted workers or new managers.',
+          'The Primary Source (Module 08) is the Charter Oath of April 1868, the same Article 5 students read together on slide 12. Its three short answers ask for one example of Japan seeking knowledge abroad and what the Oath says that knowledge was for; one old custom or rule the Meiji government ended in the 1870s and how ending it helped build industry or a stronger state; and why the young samurai who had just taken power would make these promises in public in 1868. Listen for an answer that uses a detail from the lesson, not a restatement of the article.',
           'Checkpoint 2 (Module 10): how did outside pressure lead to Japan\'s industry and power, and what pattern does Japan share with Egypt? Students trace Japan\'s chain from Perry to regional power, with evidence for each link, including what happened to the state\'s businesses after 1880, then name one link Japan shares with Egypt and one difference in the results. It assesses Target 2 (KC-5.2.II.A) and the learning objective, and declares Causation: draft, Socrates, revise. If it is not finished in class, it is homework.',
           'A strong Checkpoint 2 answer: in 1853 Perry\'s warships forced Japan to open its ports, and the treaties of 1854 and 1858 let foreigners be tried in their own courts and took away Japan\'s control of its trade; in 1868 the Meiji leaders took power, abolished the domains in 1871 and created a land tax paid in money, which paid for the state\'s railway from Tokyo to Yokohama and the Tomioka Silk Mill in 1872; from 1880 the government sold most of its industries to companies such as Mitsui and Mitsubishi; in 1894 Britain agreed to end its foreign courts in Japan, and in 1895 Japan defeated China and took Taiwan. Like Egypt, Japan\'s government built industry with foreign machines and experts because it feared stronger powers; unlike Egypt, whose mills mostly closed after Europe cut its army in 1841, Japan\'s industry lasted, because it was independent, reformed its whole society, had coal and handed its industries to private companies.',
-          'Early finishers: the Evidence Lab (Module 07, optional when the deck was built, now the early-finisher option). The cards pair real objects (Couder\'s portrait of Muhammad Ali, the Japanese broadsheet of Perry\'s ship, the Iwakura Mission photograph, the 1872 Takanawa railway print, Kiyochika\'s 1895 war cartoon) with the 1841 decree\'s army clause as a text card. Students choose at least two cards and say what kind of source each is (a commissioned portrait, a broadsheet sold to the public, a posed photograph, a print made to sell, wartime propaganda), which link in which chain it shows, and one thing it cannot tell them: whether the strategy worked, because a portrait, a print or a photograph shows a moment or a message, not the result. Or the Primary Source, the Charter Oath (1868), as an extension.'
+          'Early finishers: the Evidence Lab (Module 07, optional when the deck was built, now the early-finisher option). The cards pair real objects (Couder\'s portrait of Muhammad Ali, the Japanese broadsheet of Perry\'s ship, the Iwakura Mission photograph, the 1872 Takanawa railway print, Kiyochika\'s 1895 war cartoon) with the 1841 decree\'s army clause as a text card. Students choose at least two cards and say what kind of source each is (a commissioned portrait, a broadsheet sold to the public, a posed photograph, a print made to sell, wartime propaganda), which link in which chain it shows, and one thing it cannot tell them: whether the strategy worked, because a portrait, a print or a photograph shows a moment or a message, not the result.'
         ],
         ask: 'Where in your answer is the cause, and where is the effect?',
         listenFor: 'Checkpoint 2: outside pressure as the cause; reform, industry and regional power as the effects, with the links between them explained.'

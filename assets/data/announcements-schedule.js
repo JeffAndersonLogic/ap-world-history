@@ -1380,6 +1380,56 @@ window.BEHISTORICAL_SCHEDULE = {
       ],
       note: 'Half day. S3 final 8:30 to 10:00, S4 final 10:10 to 11:40. Release at 11:40.',
       canvasEventIn: 'docs/canvas/finals-week-semester-1.md'
+    },
+
+    /* ==== SEMESTER 2, JANUARY 2027 PAIRED-LESSON PILOT ============ */
+    // Jeff, 2026-12-19: Spring 2027 condenses Units 5 to 9 by pairing related
+    // topics inside the routine students already know (the five required
+    // modules of 2026-11-22, gathered into one Canvas submission). The
+    // alternation carries on from finals week: Silver met last, on
+    // December 18, so Green meets first.
+    //
+    //   Day 1  5.4 + 5.6        the existing 5.6 page, opened by a 5.4 check
+    //   Day 2  5.5 + 5.7        a combined lesson page, internal id 5.57
+    //   Day 3  5.8 + 5.9, 5.10  a combined lesson page, internal id 5.89
+    //
+    // Combined lessons are registered in scripts/lib/combined-lessons.js; a
+    // day names one by its internal id (topic: '5.57') and the board and
+    // Canvas print its topic numbers. Days 2 and 3 are added here only once
+    // their pages exist. See docs/claude/combined-lessons.md.
+
+    /* ---- Day 1, Topics 5.4 and 5.6 ------ */
+    // The existing 5.6 page, unchanged. `opensWith: '5.4'` is the brief
+    // map-and-manufacturing-share check that opens class (oral, or two lines
+    // jotted; nothing extra is turned in), so the board and Canvas name both
+    // topic numbers; the required modules and Checkpoint 2 are 5.6's, the same
+    // for both rooms. The opener and the timed plan for Green's 90 minutes and
+    // Silver's 80 are teacher-only, in scripts/lib/day-plans.js.
+    {
+      date: '2027-01-05',
+      cohort: 'green',
+      topic: '5.6',
+      opensWith: '5.4',
+      topicTitle: 'How Industry Spread, and Why a Few States Built Their Own',
+      modules: ['02', '05', '06', '08', '10'],
+      homework: 'Finish Checkpoint 2, and any other required 5.6 module you did not complete in class.',
+      // Typed only until Day 2 is added: Green's next meeting, which
+      // the builder will then derive itself. schedule-cohorts.test.js fails this
+      // override the moment it repeats the derived date, so delete it then.
+      homeworkDue: 'Thursday, January 7'
+    },
+    {
+      date: '2027-01-06',
+      cohort: 'silver',
+      topic: '5.6',
+      opensWith: '5.4',
+      topicTitle: 'How Industry Spread, and Why a Few States Built Their Own',
+      modules: ['02', '05', '06', '08', '10'],
+      homework: 'Finish Checkpoint 2, and any other required 5.6 module you did not complete in class.',
+      // Typed only until Day 2 is added: Silver's next meeting, which
+      // the builder will then derive itself. schedule-cohorts.test.js fails this
+      // override the moment it repeats the derived date, so delete it then.
+      homeworkDue: 'Friday, January 8'
     }
   ],
 

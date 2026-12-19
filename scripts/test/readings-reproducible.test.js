@@ -23,6 +23,7 @@ const G = '\x1b[32m', R = '\x1b[31m', W = '\x1b[1m', D = '\x1b[2m', X = '\x1b[0m
 
 const SUITES = [
   ['scripts/build-classroom-config.js', 'classroom config vs scripts/lib/classroom-config.js'],
+  ['scripts/build-combined-lessons.js', 'combined-lesson labels inlined in the renderer vs scripts/lib/combined-lessons.js'],
   ['scripts/build-save-health.js', 'inlined save health vs assets/js/behistorical-save-health.js'],
   ['scripts/build-sync.js', 'inlined backup engine and its switch vs assets/js/behistorical-sync.js and scripts/lib/sync-config.js'],
   ['scripts/build-foundations-readings.js', 'Foundations readings vs foundations-f10-content.js'],
@@ -37,6 +38,7 @@ const SUITES = [
   ['scripts/build-key-concepts.js', 'Key Concept band data vs each lesson\'s collegeBoardKeyConcepts'],
   ['scripts/build-run-of-show.js', 'Run of Show pacing pages vs each topic\'s runOfShow block'],
   ['scripts/build-teacher-index.js', 'teacher command center vs its declared tools and Run of Show topics'],
+  ['scripts/build-day-plans.js', 'paired-day plans page vs scripts/lib/day-plans.js, the schedule and the decks'],
   // These six ignored --check, and rewrote their files instead, until 2026-12-03.
   // scripts/test/builder-check.test.js proves each one can fail.
   ['scripts/build-unit3-rooms.js', 'Unit 3 BeInTheRoom pages vs their scenarios'],

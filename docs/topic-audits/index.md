@@ -54,13 +54,14 @@ in this folder, the schedule, and git history.
 | 5.1 | 2026-11-30 | 2026-12-01 | Fresh | 2026-12-01 | `topic-5-1-2026-12-01.md` |
 | 5.2 | 2026-12-02 | 2026-12-03 | Stale | 2026-10-21 | `topic-5-2-2026-10-21.md` |
 | 5.3 | 2026-12-08 | 2026-12-09 | Stale | 2026-12-03 | `topic-5-3-2026-12-03.md` |
+| 5.6 | 2027-01-05 | 2027-01-06 | Stale | 2026-10-24 | `topic-5-6-2026-10-24.md` |
 
 ## Totals
 
 | State | Topics | Meaning |
 |---|---|---|
 | Fresh | 1 | audited, and nothing has changed since |
-| Stale | 14 | the topic changed after its audit |
+| Stale | 15 | the topic changed after its audit |
 | Review | 0 | a file shared across the unit changed after its audit |
 | Never | 20 | no audit record exists |
 
