@@ -99,7 +99,7 @@ function planProblems(plan, ctx) {
 
 function planText(plan) {
   const out = [plan.summary].concat(plan.notes || []);
-  if (plan.opener) out.push(plan.opener.how, plan.opener.bridge, ...plan.opener.slides.flatMap(s => [s.prompt, s.listenFor, s.backup || '']));
+  if (plan.opener) out.push(plan.opener.how, plan.opener.bridge, ...plan.opener.slides.flatMap(s => [s.prompt, s.listenFor, s.show, s.backup || '']));
   for (const p of Object.values(plan.plans || {})) for (const s of p.steps) out.push(s.label, s.what, s.slides);
   return out.filter(Boolean);
 }
@@ -148,8 +148,8 @@ function renderPlan(plan, ctx) {
           const slide = deck.slides[n];
           return `<li>
           <div class="dp-slide">Slide ${n + 1}: <strong>${esc(slide.title)}</strong>${slide.kc ? ` <span class="dp-kc">${esc(slide.kc)}</span>` : ''}</div>
-          <p class="dp-prompt">Ask: &ldquo;${esc(s.prompt)}&rdquo;</p>
-          <p><span class="dp-k">Listen for</span> ${esc(s.listenFor)}</p>
+          ${s.prompt ? `<p class="dp-prompt">Ask: &ldquo;${esc(s.prompt)}&rdquo;</p>
+          <p><span class="dp-k">Listen for</span> ${esc(s.listenFor)}</p>` : `<p><span class="dp-k">Show</span> ${esc(s.show)}</p>`}
           ${s.backup ? `<p><span class="dp-k">If needed</span> ${esc(s.backup)}</p>` : ''}
         </li>`;
         }).join('\n        ')}

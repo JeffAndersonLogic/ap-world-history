@@ -195,6 +195,7 @@ file. **Read the file before changing what it covers**, and when a script commen
 | Topic audit records and their freshness check | `docs/claude/topic-audits.md` | Topic audits |
 | Socrates, checkpoints, BeInTheRoom pastes (every topic build) | `docs/claude/socrates.md` | Socrates, the AI Coach; The reasoning skill in the Checkpoint 2 paste; Checkpoint 1 is independent; Checkpoint 2 finishes in class, or at home; What a scenario pastes |
 | The schedule, required modules, the board, Canvas (every topic build) | `docs/claude/schedule-board-and-canvas.md` | Green and Silver; Today's Required Modules; The wordmark in Canvas |
+| A combined lesson (two topics on one page), a paired day, the paired-day plans | `docs/claude/combined-lessons.md` | Two kinds of paired day; The registry; The internal id; Building a combined lesson; Paired-day plans |
 | Kelly's classroom link, the Skills Lens, Gather All My Work, retired surfaces | `docs/claude/classrooms-skills-lens-and-retired.md` | Two Classrooms, One Site; the Skills Lens notes; BeCurrent and Canvas Packets retired |
 | The ship flow, branches, the gate, CI, the branch rule (full text of the short form above) | `docs/claude/git-and-the-gate.md` | Git; The teaching freeze, retired; The Gate; The branch rule |
 | The First & 10 template, a wrapper, a reading builder, a reading migration | `docs/claude/first10-readings.md` | The Content Model; First & 10 Reading Standard: Required structure, Delivery pattern, CSS class names, Prohibited patterns, Capture wrapper pattern |

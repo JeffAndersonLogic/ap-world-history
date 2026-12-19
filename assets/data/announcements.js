@@ -2631,7 +2631,7 @@ window.BEHISTORICAL_ANNOUNCEMENTS = {
       date: '2027-01-05',
       cohort: 'green',
       unit: 'Unit 5: Revolutions',
-      topic: '5.4 + 5.6 · How Industry Spread, and Why a Few States Built Their Own',
+      topic: '5.4 + 5.6 · How Industry Spread, and Why a Few States Built Industry Themselves',
       learningTargets: [
         { text: 'I can explain why a small number of governments built industry themselves, and the causes and effects of Muhammad Ali\'s strategy in Egypt: what his government built, how it paid for it, and why most of the factories closed.', label: 'Governance' },
         { text: 'I can explain how pressure from the United States and Europe led to reforms in Japan that supported industry and made Japan a regional power, and identify a pattern Japan shares with Egypt and a difference in their results.', label: 'Governance' }
@@ -2657,7 +2657,7 @@ window.BEHISTORICAL_ANNOUNCEMENTS = {
       date: '2027-01-06',
       cohort: 'silver',
       unit: 'Unit 5: Revolutions',
-      topic: '5.4 + 5.6 · How Industry Spread, and Why a Few States Built Their Own',
+      topic: '5.4 + 5.6 · How Industry Spread, and Why a Few States Built Industry Themselves',
       learningTargets: [
         { text: 'I can explain why a small number of governments built industry themselves, and the causes and effects of Muhammad Ali\'s strategy in Egypt: what his government built, how it paid for it, and why most of the factories closed.', label: 'Governance' },
         { text: 'I can explain how pressure from the United States and Europe led to reforms in Japan that supported industry and made Japan a regional power, and identify a pattern Japan shares with Egypt and a difference in their results.', label: 'Governance' }

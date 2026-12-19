@@ -64,6 +64,13 @@ check(`the ${COMBINED_LESSONS.length} registered combined lessons follow the id 
 check('the id rule gives 5.57 for 5.5 and 5.7, and 5.89 for 5.8 and 5.9',
   idFor(['5.5', '5.7']) === '5.57' && idFor(['5.8', '5.9']) === '5.89');
 
+// The internal id printed anywhere on a page except as the reading's storage key.
+function idLeaks(html, id) {
+  return html.split(`TOPIC_KEY='${id}'`).join('').includes(id);
+}
+check('control: a page printing "Topic 5.57" is caught', idLeaks("<h1>Topic 5.57, Power</h1>", '5.57'));
+check('control: a reading whose only 5.57 is its storage key passes', !idLeaks("var TOPIC_KEY='5.57';var TOPIC_LABEL='Topics 5.5 and 5.7: Power';", '5.57'));
+
 // No lesson data file other than the combined lesson's own may use its prefix,
 // and a combined lesson's data file must say the id it is registered under.
 const dataDir = path.join(ROOT, 'assets', 'data');
@@ -77,6 +84,14 @@ for (const e of combinedLessons()) {
   check(`${e.id} has exactly one lesson data file`, files.length === 1, files.join(', '));
   const src = fs.readFileSync(path.join(dataDir, files[0]), 'utf8');
   check(`${e.id}'s data file says meta.topic "Topic ${e.id}"`, new RegExp(`topic:\\s*["']Topic ${e.id.replace('.', '\\.')}["']`).test(src));
+  // Its pages (shell, First & 10 reading, capture wrapper, any deep reading)
+  // never print the internal id. The reading's storage key is the one place
+  // it belongs.
+  const unitDir = path.join(ROOT, `unit-${e.id.split('.')[0]}`);
+  const pages = fs.readdirSync(unitDir).filter(f => f.endsWith('.html') && f.includes(`-${e.id.replace('.', '-')}-`));
+  check(`${e.id} has a lesson shell and a First & 10 reading`, pages.some(f => f.startsWith('lesson-')) && pages.some(f => /^first-and-10-.*(?<!-capture)\.html$/.test(f)), pages.join(', '));
+  const leaks = pages.filter(f => idLeaks(fs.readFileSync(path.join(unitDir, f), 'utf8'), e.id));
+  check(`${e.id}'s pages never print the internal id`, leaks.length === 0, leaks.join(', '));
 }
 
 // ── 2. one pattern for a topic key, in three places ─────────────────────────

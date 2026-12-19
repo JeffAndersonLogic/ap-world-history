@@ -26,15 +26,16 @@
  *
  * Class dates: Green 2027-01-05 and Silver 2027-01-06, Day 1 of the January
  * 2027 paired-lesson pilot, opened by a short 5.4 check that lives outside
- * this deck (scripts/lib/day-plans.js). Scheduling it (2026-12-19) brought
- * the January routine's required list, 02, 05, 06, 08 and 10, so the
- * Primary Source joined outline.required and the launch pad; the
- * architecture test compares both with the schedule.
- * Required modules (Jeff's rule of 2026-10-23: 02, 06 and 10 on every topic,
- * plus at least one chosen): 02 First & 10, 05 Skill Builder, 06 Checkpoint 1
- * and 10 Checkpoint 2; 05 practises the CED's suggested skill, 5.A. The build
- * also launched 07 (Evidence Lab) as optional; it is now the early-finisher
- * option.
+ * this deck (scripts/lib/day-plans.js).
+ * Required modules: 02 First & 10, 05 Skill Builder, 06 Checkpoint 1,
+ * 08 Primary Source and 10 Checkpoint 2, Jeff's exam-writing spine of
+ * 2026-11-22 (all five on every topic from 5.1 on). The deck was built on
+ * 2026-10-24 under the earlier rule of 2026-10-23 (02, 06 and 10, plus at
+ * least one chosen) and launched 02, 05, 06 and 10; the Primary Source joined
+ * outline.required, the road map and the launch pad on 2026-12-19, when 5.6
+ * was first scheduled and the architecture test began comparing them with
+ * the schedule. 05 practises the CED's suggested skill, 5.A. The build also
+ * launched 07 (Evidence Lab) as optional; it is now the early-finisher option.
  *
  * Outline format, 2026-11-08 (Jeff: the 4.4 outline is the standard for every
  * topic; slides that only point to a module are cut; the lecture tells the
@@ -88,8 +89,8 @@ window.BEHISTORICAL_TEACHING = {
   // Section headers match the road-map slide and follow the First & 10's six
   // sections. Every point is from this deck's own slides and notes, the First
   // & 10 "Industry on Purpose" or docs/TOPIC-5-6-STORY-DRAFT.md; nothing is
-  // new. Required modules are Jeff's rule of 2026-10-23; the topic is not on
-  // the schedule yet.
+  // new. Required modules are the schedule's (Jeff's exam-writing spine of
+  // 2026-11-22); 5.6 is scheduled for 2027-01-05 and 2027-01-06.
   outline: {
     required: ['02 First & 10', '05 Skill Builder', '06 Checkpoint 1', '08 Primary Source', '10 Checkpoint 2'],
     sections: [
@@ -298,7 +299,7 @@ window.BEHISTORICAL_TEACHING = {
           { label: '✓', text: 'Put it together: two states, one pattern', key: true }
         ],
         thenLabel: 'Then',
-        then: 'Skill Builder · Checkpoint 1 · Checkpoint 2'
+        then: 'Skill Builder · Checkpoint 1 · Primary Source · Checkpoint 2'
       },
       notes: {
         minutes: 1,
@@ -829,7 +830,7 @@ window.BEHISTORICAL_TEACHING = {
           'Early finishers: Evidence Lab'
         ],
         land: [
-          'This one slide replaces five (Checkpoint 1, the Skill Builder, Myth and Evidence, the Evidence Lab and Checkpoint 2, 2026-11-08). Modules 05, 06, 08 and 10 are all required today, from the schedule (Jeff\'s exam-writing spine of 2026-11-22: 02, 05, 06, 08 and 10 on every topic from 5.1 on; the Primary Source joined this launch pad on 2026-12-19, when 5.6 was first scheduled). Each button opens its module. Four modules is a full Work Time: Checkpoint 2 finishes at home if it must.',
+          'This one slide replaces five (Checkpoint 1, the Skill Builder, Myth and Evidence, the Evidence Lab and Checkpoint 2, 2026-11-08). Modules 05, 06, 08 and 10 are all required today, from the schedule (Jeff\'s exam-writing spine of 2026-11-22: 02, 05, 06, 08 and 10 on every topic from 5.1 on; the deck predates that rule, and the Primary Source joined this launch pad on 2026-12-19, when 5.6 was first scheduled). Each button opens its module. Four modules is a full Work Time: Checkpoint 2 finishes at home if it must.',
           'The Skill Builder (Module 05) practises the CED\'s suggested skill for 5.6, 5.A, on the topic\'s two cases. The module models the frame on the race case, then asks for the pattern across Egypt and Japan, then the difference. Circulate for students who name a shared link that is really in both cases (fear of stronger powers; state money; foreign machines and experts; farmers paying; the army as the goal), not a fact true of only one. If a student needs the frame, give it aloud (slide 16): "Both ___ and ___ ___. That is the pattern. But ___ ___, while ___ ___, because ___." Ask "What is one link that shows up in both chains?" and listen for: both bought foreign machines and hired foreign experts; both were paid for by farmers; both were driven by fear of stronger powers.',
           'Checkpoint 1 (Module 06), with no coach, is the diagnostic. It assesses Target 1 (KC-5.1.V.C): why a government built industry itself (for example Muhammad Ali\'s Egypt), what it did, and two causes of the result, one from outside the country and one from inside. Give feedback in the room. Ask which cause from outside Egypt they used, and which from inside; listen for the 1840 and 1841 settlement or the 1838 treaty, and missing coal, drafted workers or new managers.',
           'The Primary Source (Module 08) is the Charter Oath of April 1868, the same Article 5 students read together on slide 12. Its three short answers ask for one example of Japan seeking knowledge abroad and what the Oath says that knowledge was for; one old custom or rule the Meiji government ended in the 1870s and how ending it helped build industry or a stronger state; and why the young samurai who had just taken power would make these promises in public in 1868. Listen for an answer that uses a detail from the lesson, not a restatement of the article.',

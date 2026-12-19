@@ -46,6 +46,7 @@
 
 'use strict';
 
+const { combinedLesson } = require('./lib/combined-lessons');
 const fs = require('fs');
 const path = require('path');
 const { loadCourse, contextBlock } = require("./lib/socrates-course");
@@ -171,6 +172,12 @@ function teachMeKnowledgeDoc() {
 
 function spineEntry(t) {
   const lines = [`## ${t.id} ${t.title}`, ''];
+  // A combined lesson (scripts/lib/combined-lessons.js) is filed under its
+  // internal id, which students never see: their paste names its topic numbers.
+  const combined = combinedLesson(t.id);
+  if (combined) {
+    lines.push(`**Students see this lesson as ${combined.label}.** It teaches those topics together on one page. A paste that names those topic numbers together means this entry; use those numbers with the student, never this entry's number.`, '');
+  }
   lines.push(`**Where this sits.** ${t.unit}${t.span ? `, ${t.span}` : ''}.`
     + (t.period ? ` ${t.period}` : ''), '');
   if (t.kcs.length) {

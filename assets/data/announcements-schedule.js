@@ -50,6 +50,9 @@
        7.1 to 7.9      Unit 7
        8.1 to 8.9      Unit 8
        9.1 to 9.9      Unit 9
+       5.57, 5.89      combined lessons, one page teaching two topics
+                       (scripts/lib/combined-lessons.js); the board and
+                       Canvas print their topic numbers, never this id
 
    A DAY ENTRY:
 
@@ -92,6 +95,11 @@
                     Leave it out and the board lists all ten and no
                     Canvas assignment is generated for that topic.
 
+       opensWith    optional, a topic number the class opens with a
+                    short check on, before the day's own topic:
+                    opensWith: '5.4' on a 5.6 day. The board and Canvas
+                    then name both numbers ("5.4 + 5.6"). Both rooms
+                    must open the same way.
        homeworkDue  optional override, e.g. 'Friday'. Leave it out
                     and the builder uses this cohort's next meeting.
        note         optional one line callout ('Bring your Chromebook')
@@ -1410,7 +1418,7 @@ window.BEHISTORICAL_SCHEDULE = {
       cohort: 'green',
       topic: '5.6',
       opensWith: '5.4',
-      topicTitle: 'How Industry Spread, and Why a Few States Built Their Own',
+      topicTitle: 'How Industry Spread, and Why a Few States Built Industry Themselves',
       modules: ['02', '05', '06', '08', '10'],
       homework: 'Finish Checkpoint 2, and any other required 5.6 module you did not complete in class.',
       // Typed only until Day 2 is added: Green's next meeting, which
@@ -1423,7 +1431,7 @@ window.BEHISTORICAL_SCHEDULE = {
       cohort: 'silver',
       topic: '5.6',
       opensWith: '5.4',
-      topicTitle: 'How Industry Spread, and Why a Few States Built Their Own',
+      topicTitle: 'How Industry Spread, and Why a Few States Built Industry Themselves',
       modules: ['02', '05', '06', '08', '10'],
       homework: 'Finish Checkpoint 2, and any other required 5.6 module you did not complete in class.',
       // Typed only until Day 2 is added: Silver's next meeting, which

@@ -174,6 +174,19 @@ The shared rules are `scripts/lib/topic-parts.js`, read by both builders.
 `scripts/test/topic-parts.test.js` checks them with negative controls and checks the real
 board and Canvas files; `schedule-cohorts.test.js` compares the two rooms day by day.
 
+## Paired days and combined lessons
+
+Added 2026-12-19 for the January 2027 pilot. A day can name more than one topic number: a
+combined lesson (`topic: '5.57'`, one page teaching 5.5 and 5.7) or an existing page opened by
+a short check on another topic (`topic: '5.6', opensWith: '5.4'`). Both builders read the
+numbers from `scripts/lib/combined-lessons.js`: the board prints "5.4 + 5.6 · <title>", and
+Canvas titles the event "APW - 5.4 + 5.6 - <title>" and heads the event and the assignment
+"Topics 5.4 and 5.6: <title>". A one-topic day prints exactly as before.
+`schedule-cohorts.test.js` fails a topic that opens differently in the two rooms, and, from
+2026-12-19 on, a `homeworkDue` override that repeats the date the schedule already derives
+(Day 1 types its due date only until Day 2 is scheduled). The full rules, and the teacher-only
+paired-day plans, are in `docs/claude/combined-lessons.md`.
+
 ## The wordmark in Canvas
 
 The supplied Globe O artwork is now the canonical brand (Jeff, 2026-10-30).

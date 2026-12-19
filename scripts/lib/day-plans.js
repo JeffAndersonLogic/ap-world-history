@@ -39,13 +39,16 @@ const DAY_PLANS = [
 
     opener: {
       deck: { topic: '5.4', href: 'topic-5-4-os.html', base: 'teacher/data/topic-5-4-teaching-base.js' },
-      how: 'Open the 5.4 deck and go straight to these two slides. This class has not had a 5.4 lesson, so show each slide for a moment, then ask. Take quick answers aloud, or have students jot two lines; nothing is collected.',
+      how: 'Open the 5.4 deck and go straight to these three slides. This class has not had a 5.4 lesson, so this is a first look, not a review: show each slide for a moment, then ask. Take quick answers aloud, or have students jot two lines; nothing is collected.',
       slides: [
         {
           phase: 'spread',
+          show: 'No question yet. Walk the six stops in date order: Britain, then other parts of Europe, the United States, Russia and Japan.'
+        },
+        {
+          phase: 'carriers',
           prompt: 'How did factory methods reach a new country?',
-          listenFor: 'Someone brought them: people who knew the machines (Slater in the United States, Cockerill in Belgium, Hughes in Russia), British machines (the English engine on the 1835 German railway, the spindles in Osaka), and money to pay before the factory earned. The map shows where they went: other parts of Europe, the United States, Russia and Japan.',
-          backup: 'If the room is stuck on "how," the next 5.4 slide, "Three things traveled together.", names the three carriers: people, machines and money.'
+          listenFor: 'Three things traveled together: people who knew the machines (Slater, Cockerill, Hughes), machines from Britain (the Nuremberg engine, the Osaka spindles), and money to pay before the factory earned (the Boston merchants at Lowell).'
         },
         {
           phase: 'shares',
@@ -53,24 +56,25 @@ const DAY_PLANS = [
           listenFor: 'Europe and the United States gained: about a quarter of the world\'s manufacturing in 1750, over four-fifths by 1900. China (about a third to about 6 percent) and India (about a quarter to under 2 percent) lost share. Say "estimates." A smaller share is not the same as making nothing: India and China kept making goods, much of it by hand.'
         }
       ],
-      bridge: 'Japan is the last stop on the 5.4 map. Turn to 5.6 with the question on its BeReady slide: if factories made some countries strong, and you ruled a country without them, would you wait for private owners to build them, or build them yourself?'
+      bridge: 'Ask who paid for the factories so far: private owners, like Arkwright at Cromford (Topic 5.3) and the Boston merchants at Lowell. The 5.6 deck\'s slide 6 starts from that rule, so this class needs it before slide 6. Then turn to 5.6 with the closing question on its BeReady slide: if factories made some countries strong, and you ruled a country without them, would you wait for private owners to build them, or build them yourself? If a student points out that Japan\'s stop on the map, the Osaka Spinning Company, was private: it was, and 5.6 shows the government building mills first, from 1872, then selling most of them from 1880.'
     },
 
     // Shared by both rooms, said once.
     notes: [
-      'Skip the 5.6 deck\'s BeReady slide (slide 2) on this day. Its questions retrieve 5.4 and 5.5, and this class meets 5.5 on Day 2; the opener stands in for it. Ask its closing question aloud as the bridge (above).',
-      'The 5.6 First & 10 says "Topic 5.5 showed how steam, steel, railroads, and the telegraph let industry make far more." This class meets 5.5 next class. If a student asks, say so; the reading does not need it to make sense.',
-      'Work Time runs the four modules on the 5.6 deck\'s Work Time slide, in order. Checkpoint 2 not finished in class is homework, due at the next class.'
+      'Skip the 5.6 deck\'s BeReady slide (slide 2) on this day. Its questions retrieve 5.3, 5.4 and 5.5, and this class meets 5.5 on Day 2; the opener and its bridge stand in for it.',
+      'The 5.6 First & 10 says "Topic 5.5 showed how steam, steel, railroads, and the telegraph let industry make far more and reach far farther." This class meets 5.5 next class. If a student asks, say so; the reading does not need it to make sense.',
+      'Work Time runs the four modules on the 5.6 deck\'s Work Time slide, in order. The minutes below replace the deck\'s own run of show for this day. Homework, as the board and Canvas say: finish Checkpoint 2, and any other required 5.6 module you did not complete in class.',
+      'The deck\'s last slide says "Next, Topic 5.7." The next class is Topics 5.5 and 5.7 together, so say both.'
     ],
 
     plans: {
       green: {
         minutes: 90,
         steps: [
-          { activity: 'opener', label: 'Opener: the 5.4 check', minutes: 8, slides: '5.4 deck, the two slides above', what: 'Both prompts, about four minutes a slide, then the bridge.' },
+          { activity: 'opener', label: 'Opener: the 5.4 check', minutes: 8, slides: '5.4 deck, the three slides above', what: 'About a minute on the map, about two and a half minutes on each prompt, then the bridge.' },
           { activity: 'launch', label: 'The question and the road map', minutes: 2, slides: '5.6 deck, slides 3 and 4', what: 'Pose the question over the 1872 railway print; show the six sections.' },
           { activity: 'first10', label: 'First & 10 (Module 02)', minutes: 12, slides: '5.6 deck, slide 5', what: 'Students read "Industry on Purpose" and build the two chains.' },
-          { activity: 'lecture', label: 'The story', minutes: 25, slides: '5.6 deck, slides 6 to 18', what: 'Egypt (slides 6 to 10), Japan (11 to 15), the pattern and the difference (16 to 18), at the deck\'s own pace.' },
+          { activity: 'lecture', label: 'The story', minutes: 25, slides: '5.6 deck, slides 6 to 18', what: 'The exception and Egypt (slides 6 to 10), Japan (11 to 15), the pattern and the difference (16 to 18), about two minutes faster than the deck\'s own pace.' },
           { activity: 'retell', label: 'Retell and say it in one sentence', minutes: 5, slides: '5.6 deck, slides 19 and 20', what: 'Students redraw the two chains; correct the myths here.' },
           { activity: 'worktime', label: 'Work Time: 05, 06, 08, 10', minutes: 36, slides: '5.6 deck, slide 21', what: 'Skill Builder, Checkpoint 1 with no coach, the Primary Source (the Charter Oath), then Checkpoint 2. Give feedback in the room.' },
           { activity: 'close', label: 'Landing sentence', minutes: 2, slides: '5.6 deck, slide 22', what: 'Land the answer.' }
@@ -79,10 +83,10 @@ const DAY_PLANS = [
       silver: {
         minutes: 80,
         steps: [
-          { activity: 'opener', label: 'Opener: the 5.4 check', minutes: 6, slides: '5.4 deck, the two slides above', what: 'Both prompts, aloud only, then the bridge.' },
+          { activity: 'opener', label: 'Opener: the 5.4 check', minutes: 6, slides: '5.4 deck, the three slides above', what: 'The map briefly, then both prompts answered aloud, with no time to jot, then the bridge.' },
           { activity: 'launch', label: 'The question and the road map', minutes: 2, slides: '5.6 deck, slides 3 and 4', what: 'As Green.' },
           { activity: 'first10', label: 'First & 10 (Module 02)', minutes: 12, slides: '5.6 deck, slide 5', what: 'The full reading time, as Green. Do not cut it.' },
-          { activity: 'lecture', label: 'The story, with shorter examples', minutes: 19, slides: '5.6 deck, slides 6 to 18', what: 'Six minutes shorter than Green. Give each case one example, not every one: on slide 10 name the four causes and take one ranking, not a debate; on slide 12 read Article 5 only, because the Primary Source returns to the Oath in Work Time; skip slide 16, the everyday race model, because the Skill Builder models the same frame.' },
+          { activity: 'lecture', label: 'The story, with shorter examples', minutes: 19, slides: '5.6 deck, slides 6 to 18', what: 'Six minutes shorter than Green. Give each case one example, not every one: on slide 10 name the four causes and take one ranking, not a debate; on slide 12 read the article once and move on, because the Primary Source returns to the Oath in Work Time; skip slide 16, the everyday race model, because the Skill Builder models the same frame.' },
           { activity: 'retell', label: 'Retell and say it in one sentence', minutes: 4, slides: '5.6 deck, slides 19 and 20', what: 'One minute shorter: take the one-sentence answer from two students, not the whole room.' },
           { activity: 'worktime', label: 'Work Time: 05, 06, 08, 10', minutes: 36, slides: '5.6 deck, slide 21', what: 'Protected: the same 36 minutes as Green. Skill Builder, Checkpoint 1 with no coach, the Primary Source (the Charter Oath), then Checkpoint 2.' },
           { activity: 'close', label: 'Landing sentence', minutes: 1, slides: '5.6 deck, slide 22', what: 'One sentence, then dismiss.' }

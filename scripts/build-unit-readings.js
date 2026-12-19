@@ -36,7 +36,9 @@ const UNITS = fs.existsSync(DIR)
 function build(topic) {
   return renderFirst10Page({
     topicId: topic.topicKey,
-    title: (topic.topicLabel || '').replace(/^(Topic\s*)?[\d.]+\s*[-:–]\s*/, ''),
+    // A combined lesson's reading sets `title` and leaves the topic label to
+    // the template, which names it from scripts/lib/combined-lessons.js.
+    title: topic.title || (topic.topicLabel || '').replace(/^(Topic\s*)?[\d.]+\s*[-:–]\s*/, ''),
     subtitle: topic.deck,
     vocabulary: topic.vocabulary,
     sections: topic.sections,

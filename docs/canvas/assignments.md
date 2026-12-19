@@ -3199,9 +3199,9 @@ block so the short name can be written from them, not guessed at here.
 </table>
 ```
 
-## Topics 5.4 and 5.6: How Industry Spread, and Why a Few States Built Their Own
+## Topics 5.4 and 5.6: How Industry Spread, and Why a Few States Built Industry Themselves
 
-**Topic:** `5.6` (5.4 + 5.6)  **Full title:** How Industry Spread, and Why a Few States Built Their Own
+**Topic:** `5.6` (5.4 + 5.6)  **Full title:** How Industry Spread, and Why a Few States Built Industry Themselves
 
 **Required:** 5 of 10 modules, 02, 05, 06, 08, 10
 
@@ -3216,7 +3216,7 @@ block so the short name can be written from them, not guessed at here.
 <div style="background-color: #1a1c1d; border-top: 4px solid #c9a46a; padding: 14px 18px; color: #f5f0e7;">
     <img src="https://behistorical.com/assets/logos/behistorical-wordmark-light.png" alt="BeHistorical" style="display: block; height: 30px; width: auto; max-width: 100%; border: 0;">
     <div style="font-family: Montserrat, Arial, Helvetica, sans-serif; font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: #c9a46a; padding-top: 4px;">AP World History &middot; Unit 5: Revolutions</div>
-    <div style="font-family: Cinzel, 'Trajan Pro', Georgia, serif; font-size: 17px; font-weight: bold; color: #f5f0e7; padding-top: 6px;">Topics 5.4 and 5.6: How Industry Spread, and Why a Few States Built Their Own</div>
+    <div style="font-family: Cinzel, 'Trajan Pro', Georgia, serif; font-size: 17px; font-weight: bold; color: #f5f0e7; padding-top: 6px;">Topics 5.4 and 5.6: How Industry Spread, and Why a Few States Built Industry Themselves</div>
     <div style="padding-top: 10px; font-family: Montserrat, Arial, Helvetica, sans-serif; font-size: 13px; color: #f5f0e7;">
         <span style="display: inline-block; padding-right: 22px;"><span style="display: inline-block; width: 22px; height: 22px; line-height: 20px; text-align: center; border: 2px solid #2F5C46; border-radius: 50%; background-color: #2F5C46; color: #1a1c1d; font-family: Montserrat, Arial, Helvetica, sans-serif; font-weight: bold; font-size: 12px; vertical-align: middle;">G</span><span style="padding-left: 8px; font-weight: bold; letter-spacing: 0.12em; text-transform: uppercase; color: #7FB496;">Green Day</span><span style="padding-left: 8px; color: #f5f0e7;">Tuesday, January 5</span></span>
         <span style="display: inline-block; padding-right: 22px;"><span style="display: inline-block; width: 22px; height: 22px; line-height: 20px; text-align: center; border: 2px solid #8A9298; border-radius: 50%; background-color: transparent; color: #8A9298; font-family: Montserrat, Arial, Helvetica, sans-serif; font-weight: bold; font-size: 12px; vertical-align: middle;">S</span><span style="padding-left: 8px; font-weight: bold; letter-spacing: 0.12em; text-transform: uppercase; color: #B9C1C6;">Silver Day</span><span style="padding-left: 8px; color: #f5f0e7;">Wednesday, January 6</span></span>
@@ -3229,7 +3229,7 @@ block so the short name can be written from them, not guessed at here.
                 <h3 style="font-family: Montserrat, Arial, Helvetica, sans-serif; font-size: 13px; font-weight: bold; letter-spacing: 0.12em; text-transform: uppercase; color: #6b3e1f; margin: 0;">OVERVIEW</h3>
             </td>
             <td style="vertical-align: top; background-color: #fffdf7;">
-                <p style="font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif; font-size: 15px; line-height: 1.55; color: #151718; margin: 0;">Class opens with a quick look back at Topic 5.4: where factory methods spread from Britain, and which parts of the world made a larger or a smaller share of the world's goods between 1750 and 1900. Then the lesson is Topic 5.6. Most early factories were built by private owners, but a few governments decided not to wait. Today you follow two of them. In Egypt, Muhammad Ali used the money from cotton to build state mills that supplied his army, until European pressure, missing coal, and forced labor closed most of them. In Japan, Perry's warships pushed a new government to reform the country, build railways and silk mills, and sell them to private companies, and Japan became a regional power. Then you find the pattern the two share, and the difference in what happened.</p>
+                <p style="font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif; font-size: 15px; line-height: 1.55; color: #151718; margin: 0;">Class opens with a quick first look at Topic 5.4: where factory methods spread from Britain, and which parts of the world made a larger or a smaller share of the world's goods between 1750 and 1900. Then the lesson is Topic 5.6. Most early factories were built by private owners, but a few governments decided not to wait. Today you follow two of them. In Egypt, Muhammad Ali used the money from cotton to build state mills that supplied his army, until trouble from outside and inside Egypt closed most of them. In Japan, Perry's warships pushed a new government to reform the country, build railways and silk mills, and sell them to private companies, and Japan became a regional power. Then you find the pattern the two share, and the difference in what happened.</p>
             </td>
         </tr>
         <tr>

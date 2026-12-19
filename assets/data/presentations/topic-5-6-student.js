@@ -83,7 +83,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           }
         ],
         "thenLabel": "Then",
-        "then": "Skill Builder · Checkpoint 1 · Checkpoint 2"
+        "then": "Skill Builder · Checkpoint 1 · Primary Source · Checkpoint 2"
       }
     },
     {
