@@ -1115,7 +1115,7 @@ window.BEHISTORICAL_TEACHING = {
           "Pollution: coal smoke, rivers of waste",
           "Infrastructure: no sewers, water, rubbish collection",
           "Housing: families in one room or cellar",
-          "Crime charges rose to early 1840s",
+          "Crime charges rose until the late 1840s (peaks 1842, 1848)",
           "More police also meant more charges"
         ],
         "land": [
@@ -1658,7 +1658,7 @@ window.BEHISTORICAL_TEACHING = {
         "land": [
           "Selim III's New Order (Nizam-ı Cedid), from the 1790s: a new infantry in European-style uniforms, with imported firearms and French instructors. The Janissaries and important conservative ulema opposed it; a revolt overthrew him in May 1807.",
           "June 1826: Mahmud II destroyed the Janissary corps and built a new army along European lines.",
-          "The Edict of Gülhane, 3 November 1839 (Inalcik's translation): \"perfect security for life, honor, and property\"; \"a regular system of assessing taxes\"; regular conscription; \"The Muslim and non-Muslim subjects of our lofty Sultanate shall, without exception, enjoy our imperial concessions.\" The 1856 decree made Muslims and non-Muslims legally equal, which \"was not well perceived by many Muslims who traditionally enjoyed a superior status.\"",
+          "The Edict of Gülhane, 3 November 1839 (Inalcik's translation): \"perfect security for life, honor, and property\"; \"a regular system of assessing taxes\"; regular conscription; \"The Muslim and non-Muslim subjects of our lofty Sultanate shall, without exception, enjoy our imperial concessions.\" The 1856 decree made Muslims and non-Muslims legally equal, which many Muslims, used to a superior legal status, resented.",
           "The state fez factory (Feshane) was opened under Mahmud II in the 1830s and fitted with steam engines and machines from Britain, France and Belgium from 1843 (History of Istanbul, \"Industrial Organizations in Istanbul\": redesigned in 1843 with steam machinery from England, France and Belgium; Ergün and Ciritci, 2026: steam engines from 1843, machines 1843 to 1851; TDV İslâm Ansiklopedisi gives 1849 to 1851 for the machines; sources disagree on when it moved to Eyüp); the photograph, by Abdullah Frères for Abdulhamid II's albums (1880 to 1893), shows it later. The telegraph from 1855. The constitution of December 1876; parliament dissolved and the constitution suspended in February 1878."
         ],
         "ask": "Who resisted, and what were they protecting?",

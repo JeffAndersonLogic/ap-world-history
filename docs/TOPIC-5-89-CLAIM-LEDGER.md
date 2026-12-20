@@ -144,3 +144,19 @@ History, 4 findings:
 4. "Charged with crimes until the early 1840s" left out the second peak in 1848 that slide 12's notes give. **Fixed** on the reading, lecture card and story: "until the late 1840s."
 
 Trend: 14, then 10 (6 supported), then 13 (10 supported), every one in pass 3 small: no wrong fact on a checkpoint, no CED gap, and the history reviewer found "no material historical error on the student surfaces." Three full passes still found defects, so one targeted fourth pass follows, under the safety valve.
+
+### Pass 4 (2026-12-20): targeted, one fresh history reviewer on the default model
+
+Read only the surfaces where pass 3 found defects (Canvas text, Evidence Lab captions and alt text, the map, the Primary Source, lecture cards 2, 3, 4 and 6, both checkpoints, reading Sections 3, 4, 6 and 7, and the notes of slides 12, 17, 21, 22, 29 and 31), with pass 3's corrections named. 5 findings, all fixed:
+
+1. Map: Germany's shape was tiny under London's label, "OTTOMAN EMPIRE" ran east over Iran, and Britain's and the Ottoman Empire's tans were nearly the same. **Fixed** in the map spec: a larger Germany, London's note moved left, the Ottoman label west of Anatolia, the Ottoman Empire in plum and the United States in sand; re-rendered and looked at.
+2. Map: two key lines ran out of the key box. **Fixed**: every key line shortened and checked in the render.
+3. Slide 12's key point still said crime charges rose "to early 1840s." **Fixed**: "until the late 1840s (peaks 1842, 1848)."
+4. The Canvas overview said middle-class women "were kept to the home," against the CED's "increasingly." **Fixed**: "were increasingly expected to stay home."
+5. The fez factory caption dated its machines to 1843 as settled (sources give 1843 to 1851); slide 22's notes quoted an unnamed source on the 1856 decree. **Fixed**: "steam engines were installed from 1843, and machines ... followed over the next years"; the quotation is now a plain paraphrase. The original 5.8 caption is an adjacent finding.
+
+## The loop stops here, on the safety valve
+
+Three full passes each found supported defects (14, then 6 of 10, then 10 of 13), so a targeted fourth pass ran and its five findings were fixed; under the rule the loop now stops whatever pass 4 found. The trend was downward in weight: pass 1 found the two significant problems (Checkpoint 2 not assessing a displayed target, a wrong parliament date on four surfaces); passes 3 and 4 found no wrong fact on a checkpoint, no CED gap and no material historical error on the student surfaces, and mostly wording, captions, notes and the map's layout. Nothing is marked NEEDS JEFF. One claim is inherited and could not be re-verified online by any reviewer: the Whellan directory sentence, VERIFIED in the 5.8 ledger from the 1853 copy.
+
+Adjacent findings (original pages, not edited): the original 5.8 reading, lecture card and map key say "a constitution and parliament came in 1876" (the parliament first met in 1877); the original 5.8 Punch 1843 alt text calls the seated man fat; the original 5.8 fez factory caption dates the machines to 1843; the original 5.10 slide says "under 2% of manufacturing" without "the world's."

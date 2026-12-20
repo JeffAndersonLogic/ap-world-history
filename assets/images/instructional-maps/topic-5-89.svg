@@ -68,9 +68,9 @@
 
   <g id="highlights">
     <ellipse cx="791.1" cy="200.0" rx="40.0" ry="33.3" fill="#C9A46A" fill-opacity="0.5" stroke="#6B3E1F" stroke-width="4"/>
-    <ellipse cx="364.4" cy="283.3" rx="97.8" ry="44.4" fill="#B49AA8" fill-opacity="0.5" stroke="#6B4A5A" stroke-width="4"/>
-    <ellipse cx="848.9" cy="211.1" rx="15.1" ry="14.4" fill="#9FB0AE" fill-opacity="0.5" stroke="#4E6260" stroke-width="4"/>
-    <ellipse cx="946.7" cy="283.3" rx="48.9" ry="27.8" fill="#D2B48C" fill-opacity="0.5" stroke="#8E7A55" stroke-width="4"/>
+    <ellipse cx="364.4" cy="283.3" rx="97.8" ry="44.4" fill="#D2B48C" fill-opacity="0.5" stroke="#8E7A55" stroke-width="4"/>
+    <ellipse cx="848.9" cy="216.7" rx="22.2" ry="20.0" fill="#9FB0AE" fill-opacity="0.5" stroke="#4E6260" stroke-width="4"/>
+    <ellipse cx="946.7" cy="283.3" rx="48.9" ry="27.8" fill="#B49AA8" fill-opacity="0.5" stroke="#6B4A5A" stroke-width="4"/>
     <ellipse cx="1297.8" cy="311.1" rx="66.7" ry="61.1" fill="#B6C2A2" fill-opacity="0.5" stroke="#5E6B4C" stroke-width="4"/>
   </g>
   <g id="flows">
@@ -79,20 +79,22 @@
   <g id="region-labels">
     <text class="region halo" x="733.1" y="159.0" text-anchor="end" fill="#1A1C1D"><tspan x="733.1" dy="0">BRITAIN</tspan></text>
     <text class="region halo" x="364.4" y="353.8" text-anchor="middle" fill="#1A1C1D"><tspan x="364.4" dy="0">UNITED STATES</tspan></text>
-    <text class="region halo" x="882.0" y="170.1" text-anchor="start" fill="#1A1C1D"><tspan x="882.0" dy="0">GERMANY</tspan></text>
-    <text class="region halo" x="1013.6" y="326.3" text-anchor="start" fill="#1A1C1D"><tspan x="1013.6" dy="0">OTTOMAN EMPIRE</tspan></text>
+    <text class="region halo" x="889.1" y="223.7" text-anchor="start" fill="#1A1C1D"><tspan x="889.1" dy="0">GERMANY</tspan></text>
+    <text class="region halo" x="879.8" y="314.3" text-anchor="end" fill="#1A1C1D"><tspan x="879.8" dy="0">OTTOMAN EMPIRE</tspan></text>
     <text class="region halo" x="1297.8" y="398.2" text-anchor="middle" fill="#1A1C1D"><tspan x="1297.8" dy="0">QING CHINA</tspan></text>
   </g>
   <g id="places">
     <circle class="city" cx="790.0" cy="202.9" r="10"/>
     <text class="place halo" x="770.0" y="198.9" text-anchor="end">Manchester</text>
     <text class="placenote halo" x="770.0" y="220.9" text-anchor="end">300,000+ people by 1851</text>
+    <line class="leader" x1="799.4" y1="213.8" x2="779.4" y2="241.8"/>
     <circle class="city" cx="799.4" cy="213.8" r="10"/>
-    <text class="place halo" x="819.4" y="209.8" text-anchor="start">London</text>
-    <text class="placenote halo" x="819.4" y="231.8" text-anchor="start">new sewers after 1858</text>
+    <text class="place halo" x="779.4" y="257.8" text-anchor="end">London</text>
+    <text class="placenote halo" x="779.4" y="279.8" text-anchor="end">sewers after 1858</text>
+    <line class="leader" x1="471.1" y1="273.8" x2="491.1" y2="301.8"/>
     <circle class="city" cx="471.1" cy="273.8" r="10"/>
-    <text class="place halo" x="491.1" y="269.8" text-anchor="start">New York</text>
-    <text class="placenote halo" x="491.1" y="291.8" text-anchor="start">Riis, 1890</text>
+    <text class="place halo" x="491.1" y="317.8" text-anchor="start">New York</text>
+    <text class="placenote halo" x="491.1" y="339.8" text-anchor="start">Riis, 1890</text>
     <circle class="city" cx="928.9" cy="272.2" r="10"/>
     <text class="place halo" x="948.9" y="268.2" text-anchor="start">Istanbul</text>
     <text class="placenote halo" x="948.9" y="290.2" text-anchor="start">the sultan</text>
@@ -111,11 +113,11 @@
   <g id="legend" transform="translate(46,721)">
     <rect x="0" y="0" width="640" height="211" rx="14" fill="url(#paper)" stroke="#3E4447" stroke-width="2" opacity=".97"/>
     <text class="small" x="18" y="28" font-weight="700">Map Key</text>
-      <rect x="18" y="38" width="40" height="23" rx="4" fill="#C9A46A" fill-opacity=".6" stroke="#6B3E1F" stroke-width="3"/><text class="small" x="74" y="56">Britain: more than half in towns by 1851; union ban lifted, 1824; Labour, 1906</text>
-      <rect x="18" y="71" width="40" height="23" rx="4" fill="#B49AA8" fill-opacity=".6" stroke="#6B4A5A" stroke-width="3"/><text class="small" x="74" y="89">United States: Manhattan about 1.4 million people by 1890</text>
-      <rect x="18" y="104" width="40" height="23" rx="4" fill="#9FB0AE" fill-opacity=".6" stroke="#4E6260" stroke-width="3"/><text class="small" x="74" y="122">Germany: socialist meetings and papers banned, 1878 to 1890; insurance, 1883 to 1889</text>
-      <rect x="18" y="137" width="40" height="23" rx="4" fill="#D2B48C" fill-opacity=".6" stroke="#8E7A55" stroke-width="3"/><text class="small" x="74" y="155">Ottoman Empire: Tanzimat reforms from 1839; parliament shut, 1878</text>
-      <rect x="18" y="170" width="40" height="23" rx="4" fill="#B6C2A2" fill-opacity=".6" stroke="#5E6B4C" stroke-width="3"/><text class="small" x="74" y="188">Qing China: Self-Strengthening from the 1860s; reforms stopped, 1898</text>
+      <rect x="18" y="38" width="40" height="23" rx="4" fill="#C9A46A" fill-opacity=".6" stroke="#6B3E1F" stroke-width="3"/><text class="small" x="74" y="56">Britain: half in towns by 1851; unions legal from 1824</text>
+      <rect x="18" y="71" width="40" height="23" rx="4" fill="#D2B48C" fill-opacity=".6" stroke="#8E7A55" stroke-width="3"/><text class="small" x="74" y="89">United States: Manhattan about 1.4 million by 1890</text>
+      <rect x="18" y="104" width="40" height="23" rx="4" fill="#9FB0AE" fill-opacity=".6" stroke="#4E6260" stroke-width="3"/><text class="small" x="74" y="122">Germany: socialist meetings banned, 1878 to 1890</text>
+      <rect x="18" y="137" width="40" height="23" rx="4" fill="#B49AA8" fill-opacity=".6" stroke="#6B4A5A" stroke-width="3"/><text class="small" x="74" y="155">Ottoman Empire: Tanzimat from 1839; parliament shut, 1878</text>
+      <rect x="18" y="170" width="40" height="23" rx="4" fill="#B6C2A2" fill-opacity=".6" stroke="#5E6B4C" stroke-width="3"/><text class="small" x="74" y="188">Qing China: Self-Strengthening; reforms stopped, 1898</text>
   </g>
 
   <rect x="0" y="948" width="1600" height="52" fill="url(#paper)" opacity=".93"/>
