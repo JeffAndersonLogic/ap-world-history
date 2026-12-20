@@ -105,6 +105,16 @@ screen. The one place it stays is the `#BHV|...|topic=5.57|...` record line at t
 Gather All My Work paste, which the teacher's Skills Lens parses; it is a data contract, not a
 heading, and changing it would break the parser.
 
+**Two things found building 5.89, the first lesson with a closing topic.** Its Socrates spine
+entry quoted the union of three CED pages and came to 8,218 characters, over the 6,000-character
+paste bound in `socrates-contract.test.js`; `build-socrates.js` now names the closing topic's
+review Key Concepts by code (its own entry quotes them in full), and the checkpoint terms and
+prompts were tightened. And the last day on the schedule has no later meeting, so no due date is
+derived and none may be invented: Canvas now says "no later meeting" in both the assignment and
+the event (the event used to say "nothing assigned", which is false when homework is set), and
+`schedule-cohorts.test.js` expects that row. Add the next day, or a `homeworkDue`, once its date
+is known.
+
 **The original topic pages and their data are never edited.**
 
 ## What checks it

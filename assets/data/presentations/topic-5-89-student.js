@@ -719,7 +719,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "tag": "1750",
           "items": [
             "Goods made by hand",
-            "Britain: under 2% of manufacturing"
+            "Britain: under 2% of the world's manufacturing"
           ]
         },
         "after": {
@@ -727,7 +727,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "items": [
             "Coarse yarn: a third of 1780s real price, 1815",
             "Branded goods: Sunlight soap, 1884",
-            "Europe and US: four-fifths of manufacturing, 1900"
+            "Europe and US: four-fifths of the world's manufacturing, 1900"
           ]
         },
         "continued": {
@@ -955,7 +955,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "label": "Cities",
             "cells": [
               "Smoke, crowding, disease, crime",
-              "Sewers, police, housing inquiries",
+              "New sewers, after 1858",
               "Many still poor in 1900"
             ]
           },
@@ -969,8 +969,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
           }
         ],
         "result": {
-          "label": "Judge",
-          "text": "Read across one row, then say how much changed, and for whom."
+          "label": "Redraw",
+          "text": "Close your notes and redraw the table from memory."
         }
       }
     },

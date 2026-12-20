@@ -184,7 +184,7 @@ window.BEHISTORICAL_TEACHING = {
           "label": "Cities",
           "cells": [
             "Smoke, crowding, disease, crime",
-            "Sewers, police, housing inquiries",
+            "New sewers, after 1858",
             "Many still poor in 1900"
           ]
         },
@@ -541,7 +541,7 @@ window.BEHISTORICAL_TEACHING = {
       "slide": 31,
       "range": "52-55",
       "teacher": "Redraw it from memory: four rows, three columns",
-      "students": "Read one row across: how much did that part of life change, and for whom?"
+      "students": "Which row changed working families' lives the most, and why?"
     },
     {
       "id": "synthesis",
@@ -1608,7 +1608,7 @@ window.BEHISTORICAL_TEACHING = {
           "Keep \"in part\": a Christian duty too"
         ],
         "land": [
-          "Sickness insurance, May 1883; accident insurance, July 1884; old-age and disability insurance, June 1889.",
+          "Sickness insurance, June 1883 (passed by the Reichstag on 31 May); accident insurance, July 1884; old-age and disability insurance, June 1889.",
           "The emperor's message of November 1881, Bismarck's program: cure discontent \"not only through the repression of Social Democratic excesses\" but by \"the consistent and positive promotion of workers' welfare.\" Bismarck to the Reichstag, March 1884: the socialist leaders need \"dissatisfied classes\"; \"dissatisfied workers are just what they need.\"",
           "Keep \"in part\": the message also spoke of a Christian duty to the poor."
         ],
@@ -1706,7 +1706,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         "land": [
           "Self-Strengthening, after the Taiping Rebellion and the Opium Wars: the Zongli Yamen (1861, Prince Gong); the Tongwen Guan language school (1862); the Jiangnan Arsenal, Shanghai (1865, Zeng Guofan and Li Hongzhang); the Fuzhou navy yard (1866, Zuo Zongtang); the China Merchants' Steam Navigation Company (1872, Li). The aim (Columbia, Asia for Educators): keep \"the strong essence of Chinese civilization while adding superior technology from abroad.\"",
-          "1867: Woren, Grand Secretary and the emperor's tutor, to the throne (Huters's translation): \"establishing a country rests on valuing propriety and righteousness, not on schemes and stratagems.\" The court overruled him; about 98 applied and about 30 were admitted (Zhao; Lei). This is the BeInTheRoom.",
+          "1867: Woren, Grand Secretary and the emperor's tutor, to the throne (Huters's translation): \"establishing a country rests on valuing propriety and righteousness, not on schemes and stratagems.\" The court overruled him; about 98 applied and about 30 were admitted (Zhao; Lei). (The original 5.8 lesson's BeInTheRoom is this debate; today's is the 1884 Housing Commission.)",
           "June to September 1898: the Guangxu Emperor's reform decrees; Cixi's coup on 21 September; the emperor confined; six reformers executed.",
           "Do not say Cixi spent the navy's money and so China lost. Elman: her Summer Palace spending \"did not use up the imperial treasury or leave nothing for the Chinese navy,\" though it limited the fleet. For the 1894 battle of the Yalu he points to Qing fleets never under one command, Japan's faster ships, quick-firing guns and better naval leadership, and Chinese ships short of shells (his diagnosis of 1884 to 1885 was disorganization and poor training; he also notes Japanese crews were better trained by 1894, p. 295).",
           "The photograph is by Liang Shitai (See Tay), 1879, during Grant's tour of the world; the print is titled as taken at Tianjin."
@@ -1729,7 +1729,7 @@ window.BEHISTORICAL_TEACHING = {
           "tag": "1750",
           "items": [
             "Goods made by hand",
-            "Britain: under 2% of manufacturing"
+            "Britain: under 2% of the world's manufacturing"
           ]
         },
         "after": {
@@ -1737,7 +1737,7 @@ window.BEHISTORICAL_TEACHING = {
           "items": [
             "Coarse yarn: a third of 1780s real price, 1815",
             "Branded goods: Sunlight soap, 1884",
-            "Europe and US: four-fifths of manufacturing, 1900"
+            "Europe and US: four-fifths of the world's manufacturing, 1900"
           ]
         },
         "continued": {
@@ -2089,7 +2089,7 @@ window.BEHISTORICAL_TEACHING = {
             "label": "Cities",
             "cells": [
               "Smoke, crowding, disease, crime",
-              "Sewers, police, housing inquiries",
+              "New sewers, after 1858",
               "Many still poor in 1900"
             ]
           },
@@ -2103,8 +2103,8 @@ window.BEHISTORICAL_TEACHING = {
           }
         ],
         "result": {
-          "label": "Judge",
-          "text": "Read across one row, then say how much changed, and for whom."
+          "label": "Redraw",
+          "text": "Close your notes and redraw the table from memory."
         }
       },
       "notes": {
@@ -2118,10 +2118,10 @@ window.BEHISTORICAL_TEACHING = {
         ],
         "land": [
           "The retelling slide. Students redraw it from memory: four rows, three columns. Reading across a row joins a 5.9 change to a 5.8 answer and to what kept going, which is exactly what Checkpoint 2 asks for, with the student's own row and evidence.",
-          "\"Housing inquiries\": the Royal Commission on the Housing of the Working Classes, appointed in 1884 (the optional BeInTheRoom). \"Police\": towns set up police forces from the 1830s and 1840s (section III).",
+          "The table is retrieval, not a finished Checkpoint 2: Checkpoint 2 also asks for a claim, a detail for each part and a connection, in the student's own words. Do not read a row aloud as an answer to it.",
           "Correct the myths here if they come up (outline, Watch for). \"Middle-class women did not work\": they ran large households and servants, and many women's lives did not fit the ideal; the CED says \"increasingly limited.\" \"Industry ended the aristocracy\": Salisbury, a marquess, was prime minister in 1900. \"China and the Ottoman Empire refused to change\": both governments built arsenals, factories and schools, and the resistance came from inside. Each time, do not swing to the opposite mistake."
         ],
-        "ask": "Read one row across: how much did that part of life change, and for whom?",
+        "ask": "Which row changed working families' lives the most, and why?",
         "listenFor": "A judgment with both halves: a change, the answer to it, and what kept going.",
         "ap": "Learning objectives I and J joined, and the frame for objective K."
       }

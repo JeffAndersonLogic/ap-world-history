@@ -74,3 +74,29 @@ Source; **Deck** teacher deck; **CV** Canvas text; **Map** the instructional map
 | Bismarck's insurance laws (1883 to 1889) were made for a German Empire that was itself new in 1871 | F10, Deck | Joins two inherited rows: the German Empire was proclaimed at Versailles on 18 January 1871 (5.10 ledger); the laws date 1883, 1884 and 1889 (5.8 ledger). Bismarck was its chancellor throughout. | VERIFIED |
 | Engels, who described Manchester's workers' streets in 1845, co-wrote the Manifesto in 1848 | F10, PS, Deck | Both inherited 5.8 rows; the 5.8 Primary Source already asks students to join them. | VERIFIED |
 | A royal commission inquired into the housing of the working classes in 1884 (retelling slide: "housing inquiries") | Deck | Royal Commission on the Housing of the Working Classes, appointed 1884, reported 1885 (5.9 ledger, BeInTheRoom section). | VERIFIED |
+
+## Review findings
+
+### Pass 1 (2026-12-20): two fresh reviewers, page truth (cheaper model) and history (default model)
+
+Page truth, 10 findings:
+
+1. Checkpoint 2 displayed Learning Target 3 (urbanization) without assessing it: step 2 let a student skip the city. **Fixed**: step 2 now asks for one challenge of rapid urbanization, with a detail (KC-5.1.VI.C is assessed); card description and checklist follow.
+2. Three First & 10 sections showed the template's default "Connect this section to the ... learning objectives" sentence. **Fixed**: real callouts for Sections 2 (continuity and change), 3 (comparison) and 5 (causation).
+3. The retelling table maps one to one onto Checkpoint 2. **Partly accepted**: the retelling slide is required content and its cells carry no details, claim or connection, so it is not a finished answer; its footer no longer scripts Checkpoint 2's step 5 ("Redraw the table from memory"), and the notes tell the teacher not to read a row aloud as an answer.
+4. Primary Source question 2 invited students to equate Marx's two classes with the lesson's middle and working classes. **Fixed**: it now asks for Marx's two classes from the word box, and for one middle-class group (clerks, doctors) that does not fit his two camps.
+5. "In both classes women were paid less" contradicted "middle-class women stayed out of paid work." **Fixed** on the lecture card, the reading and the story: "women had fewer rights than men, and women who earned wages were usually paid less."
+6. Slide 24, "Britain: under 2% of manufacturing," did not say of what. **Fixed**: "of the world's manufacturing" (both lines). The same wording on the original 5.10 deck is an adjacent finding.
+7. KC-5.1.IV and KC-5.3.I.A were listed on the page but taught only on slides. **Fixed**: lecture card 6 and reading Section 7 now carry railroads, steamships and the telegraph leading to trade and migration, and the Enlightenment's reason, religion in public life, natural rights and the social contract.
+8. The retelling table's "police, housing inquiries" were not taught as responses on the student's page. **Fixed**: "New sewers, after 1858."
+9. The linked BeInTheRoom is labelled Topic 5.9. **Partly accepted**: the scenario is the original 5.9 page's and is not edited; the Module 09 description now says it was built for Topic 5.9 and how it joins today's topics.
+10. "KC-5.3.IV.A.II" printed in capitals in the targets. **Rejected**: the renderer upper-cases every target's code on every lesson page (the original 5.8 page shows the same); the CED panel prints the CED's form.
+
+History, 4 findings:
+
+1. "A constitution and parliament came in 1876": the parliament first met on 19 March 1877 and was prorogued in February 1878. **Fixed** on the reading, lecture card, map key and story: "A constitution came in 1876 and a parliament first met in 1877." Slide 22's "1876 to 1878" range stands. The original 5.8 reading, lecture card and map key carry the same wording: adjacent finding.
+2. Slide 23's notes said "This is the BeInTheRoom" of the Woren debate. **Fixed**: the notes now say that is the original 5.8 lesson's scenario and today's is the 1884 Housing Commission.
+3. "In 1890 ... Riis photographed": the holder dates the photograph about 1890 and the book does not date it. **Fixed**: "In his 1890 book, the reporter Jacob Riis printed his flash photograph of a room ..."
+4. Slide 21's notes gave "May 1883" for health insurance, the Reichstag vote, beside law dates for 1884 and 1889. **Fixed**: "June 1883 (passed by the Reichstag on 31 May)."
+
+Checked and supported by the history reviewer: every quotation (Manifesto 1888, Engels 1887, Beeton, Riis), Feinstein's estimate, Tsurumi's 62 percent, the Kilburn and Punch credits, the Housing Commission's facts, and the joining sentences. Not verifiable online: the Whellan directory sentence (inherited, VERIFIED in the 5.8 ledger from the 1853 copy).

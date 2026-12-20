@@ -131,8 +131,8 @@ domestic service, or sewing at home, paid by the piece. In Japan in 1900, about 
 in private factories were women. In middle-class families one earner was enough, so the wife was
 increasingly expected to run the home and raise the children; Isabella Beeton's best-seller of 1861
 compared the mistress of a house to "the commander of an army." The "domestics" she commanded were
-servants, most of them working-class women. What kept going: in both classes women were paid less and
-had fewer rights than men.
+servants, most of them working-class women. What kept going: in both classes women had fewer rights
+than men, and women who earned wages were usually paid less.
 
 **Part 3: cities that could not keep up (5.9).** Manchester had about 23,000 people in a count of 1773
 and more than 300,000 by 1851, counting the larger borough; that year, for the first time, more than half
@@ -142,8 +142,8 @@ crises (cholera killed about 53,000 people in England and Wales in 1848 and 1849
 with crimes (though the numbers also rose because towns set up police). In the 1840s a baby born in
 Manchester could expect to live only about 25 to 28 years, against about 40 to 42 for England and Wales
 as a whole. The same happened wherever global capitalism drew people in: Manhattan grew from about
-515,000 people in 1850 to about 1.4 million in 1890, many of them immigrants, and in 1890 Jacob Riis
-photographed a room "not thirteen feet either way" where twelve men and women slept.
+515,000 people in 1850 to about 1.4 million in 1890, many of them immigrants, and in his 1890 book Jacob Riis
+printed his flash photograph of a room "not thirteen feet either way" where twelve men and women slept.
 
 **The hinge: one city, two pictures.** Two writers described Manchester. Friedrich Engels, a young German
 who worked in a cotton business his father partly owned, wrote in 1845 about the filth of the workers'
@@ -178,7 +178,7 @@ insurance (1884) and pensions (1889), hoping in part to win workers away from th
 **Part 6: old empires modernize, and meet resistance (5.8).** For the Ottoman Empire and Qing China, the
 pressure came less from their own factories than from stronger powers' armies, warships and trade. The
 Ottoman Tanzimat, from 1839, promised all subjects safety and fair taxes, and the state built factories and
-telegraph lines; a constitution came in 1876, and in 1878 Sultan Abdulhamid II shut the parliament down.
+telegraph lines; a constitution came in 1876 and a parliament first met in 1877, and in 1878 Sultan Abdulhamid II shut it down.
 In China, Self-Strengthening officials built the Jiangnan Arsenal (1865) and a navy yard at Fuzhou (1866);
 in 1867 Woren, the emperor's tutor, opposed teaching Western mathematics, and in 1898 the Empress Dowager
 Cixi stopped the Guangxu Emperor's hundred days of reform.
@@ -240,7 +240,7 @@ Evidence inherited from the 5.8, 5.9 and 5.10 stories keeps their wording and th
 | Socialism; the Manifesto, 1848, in its own words | KC-5.3.IV.A.ii | The ideas. |
 | Reform Acts 1867, 1884; Factory Act 1833; Mines Act 1842; Education Acts 1870, 1880; sewers after 1858 | KC-5.1.V.D | Four kinds of reform. |
 | Bismarck 1878; 1883, 1884, 1889 | KC-5.1.V.D | A government reforming to undercut its critics. |
-| Tanzimat 1839; 1876 and 1878 | KC-5.1.V.B | Ottoman reform and resistance. |
+| Tanzimat 1839; constitution 1876, parliament 1877, shut 1878 | KC-5.1.V.B | Ottoman reform and resistance. |
 | Jiangnan 1865, Fuzhou 1866; Woren 1867; 1898 | KC-5.1.V.B | Qing reform and resistance. |
 | Living standards: under 15 percent, 1780s to 1850s; faster from about 1860 | KC-5.1 ("for some"); LO K | Real gains, slow and unequal. |
 | 55 million Europeans moved, 1850 to 1914 | KC-5.1.IV | The rails and ships that filled the cities. |
@@ -283,7 +283,7 @@ A change-and-answer table a student can redraw from memory:
 |---|---|---|
 | A new ladder: middle class, working class | Workers' unions and parties; the vote, 1832, 1867, 1884 | Landed families on top; no votes for women |
 | Work left home, split by class | Ten-hour law, Factory and Mines Acts, schools | Women paid less, with fewer rights |
-| Cities that could not keep up | Sewers, police, housing inquiries | Many still poor in 1900 |
+| Cities that could not keep up | New sewers, after 1858 | Many still poor in 1900 |
 | Industrial states grew stronger | Ottoman and Qing reform, resisted at home | Old rulers kept power |
 
 Result line: **New classes. Crowded cities. Calls for change. A new ladder, still a ladder.**

@@ -333,7 +333,11 @@ module.exports = {
             "type": "p",
             "html": "And the old top kept going. Landed families kept their land, their titles, and much of their power. In 1900 Britain's prime minister, Lord Salisbury, was a marquess, a high-ranking noble. The ladder had new rungs. It was still a ladder."
           }
-        ]
+        ],
+        "callout": {
+          "label": "AP Thinking, Continuity and Change",
+          "raw": "<p><strong>Say both halves.</strong> For the ladder of rank, name one thing that changed and one thing that kept going. A historian who names only the change, or only the continuity, has told half the story.</p>"
+        }
       },
       {
         "number": "3",
@@ -350,9 +354,13 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "In middle-class families, one earner was enough. So the wife was increasingly expected to stay out of paid work and to run the home and raise the children. In 1861 Isabella Beeton's best-selling Book of Household Management compared the mistress of a house to \"the commander of an army.\" The \"domestics\" she commanded were servants, most of them working-class women. In both classes, women were paid less and had fewer rights than men."
+            "html": "In middle-class families, one earner was enough. So the wife was increasingly expected to stay out of paid work and to run the home and raise the children. In 1861 Isabella Beeton's best-selling Book of Household Management compared the mistress of a house to \"the commander of an army.\" The \"domestics\" she commanded were servants, most of them working-class women. In both classes, women had fewer rights than men, and women who earned wages were usually paid less."
           }
-        ]
+        ],
+        "callout": {
+          "label": "AP Thinking, Comparison",
+          "raw": "<p><strong>Same industry, different lives.</strong> Compare the women of the two classes: what did their lives have in common, and what made them differ? The College Board's answer turns on one idea: whether the family needed another wage.</p>"
+        }
       },
       {
         "number": "4",
@@ -369,7 +377,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "In the 1840s, a baby born in Manchester could expect to live only about 25 to 28 years, against about 40 to 42 for England and Wales as a whole. The averages are pulled down by the many babies and young children who died. And it was not only Britain. The same thing happened wherever global trade and industry drew people in. Manhattan, in New York, grew from about 515,000 people in 1850 to about 1.4 million in 1890, many of them immigrants. In 1890 the reporter Jacob Riis photographed a room \"not thirteen feet either way\" where twelve men and women slept, paying \"five cents a spot.\""
+            "html": "In the 1840s, a baby born in Manchester could expect to live only about 25 to 28 years, against about 40 to 42 for England and Wales as a whole. The averages are pulled down by the many babies and young children who died. And it was not only Britain. The same thing happened wherever global trade and industry drew people in. Manhattan, in New York, grew from about 515,000 people in 1850 to about 1.4 million in 1890, many of them immigrants. In his 1890 book, the reporter Jacob Riis printed his flash photograph of a room \"not thirteen feet either way\" where twelve men and women slept, paying \"five cents a spot.\""
           },
           {
             "type": "p",
@@ -398,7 +406,11 @@ module.exports = {
             "type": "p",
             "html": "Some thinkers did not want to fix the factory system; they wanted to replace it. They were angry at who held power, not only at low wages. <span class=\"kt\">Socialism</span> was the idea that land, factories, and the other things a society uses to make wealth should be owned and run in common, for everyone, not by private owners for their own profit. In 1848 Karl Marx and the same Friedrich Engels published The Communist Manifesto. It opened its first section: \"The history of all hitherto existing society is the history of class struggles.\" Industry, Marx argued, was splitting society into two classes, owners and workers. One day the workers would overthrow the owners, end private ownership of factories and land, and build a society with no classes. He called that end point <span class=\"kt\">communism</span>. By 1900, no revolution like the one Marx predicted had won lasting power in an industrial country."
           }
-        ]
+        ],
+        "callout": {
+          "label": "AP Thinking, Causation",
+          "raw": "<p><strong>Conditions, then calls.</strong> Link a condition from Section 4 to a call for change in this section. Ask what workers or thinkers wanted, and whether they wanted to fix the system or replace it.</p>"
+        }
       },
       {
         "number": "6",
@@ -415,7 +427,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "Outside Europe, the pressure was different. The Ottoman Empire and Qing China had few factories of their own. Their pressure came from stronger powers, and more and more from the industrial powers' armies, warships, and trade. Both governments tried to modernize their economies and armies. From 1839 the Ottoman <span class=\"kt\">Tanzimat</span> (\"reorganization\") promised all subjects safety and fair taxes, and the state built factories and telegraph lines. A constitution and parliament came in 1876, but in 1878 Sultan Abdulhamid II shut the parliament down. In China, after defeats in the Opium Wars (Unit 6) and the Taiping Rebellion, officials led <span class=\"kt\">Self-Strengthening</span> from the 1860s: arsenals such as the Jiangnan Arsenal in Shanghai (1865) and a navy yard at Fuzhou (1866). In 1867 Woren, the emperor's tutor, opposed teaching Western mathematics at the government's language school. In 1898 the Empress Dowager Cixi and officials who opposed reform stopped the Guangxu Emperor's hundred days of reforms."
+            "html": "Outside Europe, the pressure was different. The Ottoman Empire and Qing China had few factories of their own. Their pressure came from stronger powers, and more and more from the industrial powers' armies, warships, and trade. Both governments tried to modernize their economies and armies. From 1839 the Ottoman <span class=\"kt\">Tanzimat</span> (\"reorganization\") promised all subjects safety and fair taxes, and the state built factories and telegraph lines. A constitution came in 1876 and a parliament first met in 1877, but in 1878 Sultan Abdulhamid II shut it down. In China, after defeats in the Opium Wars (Unit 6) and the Taiping Rebellion, officials led <span class=\"kt\">Self-Strengthening</span> from the 1860s: arsenals such as the Jiangnan Arsenal in Shanghai (1865) and a navy yard at Fuzhou (1866). In 1867 Woren, the emperor's tutor, opposed teaching Western mathematics at the government's language school. In 1898 the Empress Dowager Cixi and officials who opposed reform stopped the Guangxu Emperor's hundred days of reforms."
           }
         ],
         "callout": {
@@ -438,7 +450,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "Not every big change of these years was industry's. Enlightenment thinkers argued that people are born with natural rights, and those ideas came before the revolutions of 1775 to 1826, which built new nation-states. Nationalism, a new loyalty to the nation, joined Italy into one kingdom in 1861 and created a German Empire in 1871. The two revolutions met. Workers used the language of rights to demand the vote, as the Chartists did, and Bismarck's insurance laws were made for a German Empire that was itself new in 1871."
+            "html": "Railroads, steamships, and the telegraph had reached the interiors of continents, and trade and migration grew: about 55 million Europeans moved to the Americas and Australia between 1850 and 1914, and many of them filled cities such as New York. But not every big change of these years was industry's. Enlightenment thinkers used reason to question old traditions, including the role of religion in public life, and argued that people are born with natural rights and that government is a social contract. Those ideas came before the revolutions of 1775 to 1826, which built new nation-states. Nationalism, a new loyalty to the nation, joined Italy into one kingdom in 1861 and created a German Empire in 1871. The two revolutions met. Workers used the language of rights to demand the vote, as the Chartists did, and Bismarck's insurance laws were made for a German Empire that was itself new in 1871."
           },
           {
             "type": "p",

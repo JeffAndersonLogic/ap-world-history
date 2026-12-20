@@ -23,7 +23,7 @@
       { label: "London", detail: "Cholera killed about 53,000 people in England and Wales in 1848 and 1849. After the \"Great Stink\" of 1858, London built new sewers. The Chartists met on Kennington Common on 10 April 1848 to send their petition for the vote." },
       { label: "New York", detail: "Manhattan grew from about 515,000 people in 1850 to about 1.4 million in 1890, many of them immigrants. In 1890 Jacob Riis wrote that \"three-fourths of its people live in the tenements.\"" },
       { label: "Germany", detail: "Workers' parties united in 1875 and in 1890 won more votes than any other party. Bismarck's government banned socialist meetings from 1878 to 1890 and gave workers health, accident, and old-age insurance in laws of 1883, 1884, and 1889." },
-      { label: "The Ottoman Empire", detail: "From 1839 the Tanzimat reforms promised all subjects security and fair taxes, and the state built factories and telegraph lines. A constitution and parliament came in 1876; in 1878 Sultan Abdulhamid II shut the parliament down." },
+      { label: "The Ottoman Empire", detail: "From 1839 the Tanzimat reforms promised all subjects security and fair taxes, and the state built factories and telegraph lines. A constitution came in 1876, and a parliament first met in 1877; in 1878 Sultan Abdulhamid II shut it down." },
       { label: "Qing China", detail: "From the 1860s, Self-Strengthening officials built arsenals, a navy yard, and a steamship company. In 1898 the Guangxu Emperor's hundred days of reforms were stopped by the Empress Dowager Cixi and officials who opposed them." },
       { label: "Reading the map", detail: "The map shows only the places this lesson names, and the shaded regions are approximate." }
     ]
@@ -50,7 +50,7 @@
 
   lesson.beInTheRoom = {
     url: '../beintheroom/unit-5/the-housing-commission.html',
-    desc: lesson.beInTheRoom.desc
+    desc: lesson.beInTheRoom.desc + " Built for Topic 5.9, it joins today's topics: a trade-union leader sits on a government inquiry into the industrial city's housing crisis."
   };
 
   lesson.skillBuilder = {
@@ -87,14 +87,14 @@
     {
       title: "Checkpoint 2: How Much Did Industry Change Life?",
       subtitle: "Checks Learning Targets 3 and 4 and Success Criteria 3 and 4, and Unit 5 Learning Objectives I, J, and K: the causes and effects of calls for change, how industrialization changed social hierarchies and standards of living, and the extent to which industrialization brought change from 1750 to 1900.",
-      cardDesc: "A claim about how much industrialization changed life for working families, with one change in daily life, one response to it, one continuity, and how they connect.",
+      cardDesc: "A claim about how much industrialization changed life for working families, with one challenge of rapid urbanization, one response to the problems of industrial life, one continuity, and how they connect.",
       learningTargets: [lesson.learningTargets[2].target, lesson.learningTargets[3].target],
       successCriteria: [lesson.successCriteria[2].criteria, lesson.successCriteria[3].criteria],
-      prompt: "How much did industrialization change life for working families between 1750 and 1900? (1) Write a claim that takes a side: a great extent, a limited extent, or greatly in some ways and little in others. (2) Explain ONE change in working families' daily lives, in the city (such as crowded housing or disease) or at work (such as women and children earning wages), with a detail. (3) Explain ONE response: a union, a workers' party, or a reform. Say who pushed it and what it changed by 1900, with a detail. (4) Explain ONE thing that kept going for working families, with a detail. (5) Explain how your change and your response connect, and say how much life changed, and for whom.",
+      prompt: "How much did industrialization change life for working families between 1750 and 1900? (1) Write a claim that takes a side: a great extent, a limited extent, or greatly in some ways and little in others. (2) Explain ONE challenge of rapid urbanization that changed working families' daily lives (pollution, poverty, crime, disease, crowded housing, or no sewers), with a detail. (3) Explain ONE response: a union, a workers' party, or a reform. Say who pushed it and what it changed by 1900, with a detail. (4) Explain ONE thing that kept going for working families, with a detail. (5) Explain how your change and your response connect, and say how much life changed, and for whom.",
       responseType: "Checkpoint 2",
       skill: "Continuity and Change",
       terms: ["extent", "change", "continuity", "kept going", "for some", "working class", "wages", "women", "children", "urbanization", "pollution", "poverty", "crime", "cholera", "housing", "tenement", "sewers", "Manchester", "300,000", "life expectancy", "New York", "union", "Trades Union Congress", "ten hours", "Chartists", "vote", "Social Democratic Party", "Labour Party", "reform", "Reform Act", "1867", "Factory Act", "Mines Act", "Education Act", "Great Stink", "Bismarck", "insurance", "Salisbury", "ladder", "paid less", "standard of living", "farming"],
-      focus: ["Take a side on how much life changed.", "One change in daily life, with a detail.", "One response, who pushed it, and what it changed.", "One thing that kept going, with a detail.", "Connect them: how much changed, and for whom."]
+      focus: ["Take a side on how much life changed.", "One challenge of rapid urbanization, with a detail.", "One response, who pushed it, and what it changed.", "One thing that kept going, with a detail.", "Connect them: how much changed, and for whom."]
     }
   ];
 
