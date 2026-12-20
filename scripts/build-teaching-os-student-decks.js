@@ -608,9 +608,11 @@ function buildDeck(deck) {
   };
   return {
     meta: {
-      // A combined lesson is named by its label, never its internal id
-      // (docs/claude/combined-lessons.md).
-      topic: combinedLesson(deck.key) ? combinedLesson(deck.key).label : `Topic ${deck.key}`,
+      // meta.topic keys the Key Concept band; a combined lesson also carries
+      // its label, which the student renderer prints instead of the internal
+      // id (docs/claude/combined-lessons.md).
+      topic: `Topic ${deck.key}`,
+      ...(combinedLesson(deck.key) ? { label: combinedLesson(deck.key).label } : {}),
       title: teaching.meta.title,
       backUrl: deck.backUrl
     },

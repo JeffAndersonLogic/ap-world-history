@@ -42,6 +42,8 @@
  */
 
 'use strict';
+// A combined lesson's briefing is named by its label (docs/claude/combined-lessons.md).
+const combinedName = key => { const c = require('../lib/combined-lessons').combinedLesson(key); return c ? c.label : `Topic ${key}`; };
 const http = require('http');
 const fs = require('fs');
 const path = require('path');
@@ -177,7 +179,7 @@ async function main() {
       await page.click('[role="dialog"] [data-bhb="text"]');
       await page.waitForTimeout(50);
       const text = norm(await readClipboard(page));
-      check(`${deck.key} Copy briefing text copies the briefing`, text.includes(`Topic ${deck.key} Briefing`) && text.includes(target) && text.includes(must) && text.includes('#briefing'));
+      check(`${deck.key} Copy briefing text copies the briefing`, text.includes(`${combinedName(deck.key)} Briefing`) && text.includes(target) && text.includes(must) && text.includes('#briefing'));
       await page.evaluate(() => { window.print = () => {}; });
       await page.click('[role="dialog"] [data-bhb="print"]');
       await page.emulateMedia({ media: 'print' });

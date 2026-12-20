@@ -92,7 +92,7 @@ for (const e of combinedLessons()) {
   check(`${e.id} has a lesson shell and a First & 10 reading`, pages.some(f => f.startsWith('lesson-')) && pages.some(f => /^first-and-10-.*(?<!-capture)\.html$/.test(f)), pages.join(', '));
   const leaks = pages.filter(f => idLeaks(fs.readFileSync(path.join(unitDir, f), 'utf8'), e.id));
   check(`${e.id}'s pages never print the internal id`, leaks.length === 0, leaks.join(', '));
-  // Nor do its generated pictures and its student deck: the module and fallback art (an SVG's
+  // Nor do its generated pictures: the module and fallback art (an SVG's
   // <title> is its accessible name and shows when the picture is opened on
   // its own) and the instructional map. The art printed "Topic 5.57" until
   // 2026-12-19, found by the session that built 5.57.
@@ -100,13 +100,25 @@ for (const e of combinedLessons()) {
   const artDir = path.join(ROOT, 'assets', 'images', 'module-art', `unit-${e.id.split('.')[0]}`, `topic-${key}`);
   const pictures = (fs.existsSync(artDir) ? fs.readdirSync(artDir).map(f => path.join(artDir, f)) : [])
     .concat([path.join(ROOT, 'assets', 'images', 'instructional-maps', `topic-${key}.svg`),
-      // The generated student slide deck: its meta.topic fills the deck's top
-      // bar and the browser tab, and printed "Topic 5.57" until 2026-12-19.
-      path.join(ROOT, 'assets', 'data', 'presentations', `topic-${key}-student.js`)].filter(f => fs.existsSync(f)));
+    ].filter(f => fs.existsSync(f)));
   check(`${e.id} has generated module art`, pictures.length > 1, artDir);
   const pictureLeaks = pictures.filter(f => idLeaks(fs.readFileSync(f, 'utf8'), e.id)).map(f => path.relative(ROOT, f));
-  check(`${e.id}'s generated pictures and student deck never print the internal id`, pictureLeaks.length === 0, pictureLeaks.join(', '));
+  check(`${e.id}'s generated pictures never print the internal id`, pictureLeaks.length === 0, pictureLeaks.join(', '));
+  // The generated student slide deck keeps meta.topic as the id (it keys the
+  // Key Concept band) and carries the label, which the student renderer
+  // prints in the top bar and the tab. Until 2026-12-19 the bar printed
+  // "Topic 5.57"; the first fix replaced meta.topic and lost the band.
+  const deckFile = path.join(ROOT, 'assets', 'data', 'presentations', `topic-${key}-student.js`);
+  if (fs.existsSync(deckFile)) {
+    const deckSrc = fs.readFileSync(deckFile, 'utf8');
+    const deckLabel = (deckSrc.match(/"meta":\s*\{[^}]*"label":\s*"([^"]*)"/) || [])[1];
+    check(`${e.id}'s student deck carries its label`, deckLabel === e.label, String(deckLabel));
+    check(`${e.id}'s student deck prints the id nowhere but meta.topic`, !idLeaks(deckSrc.replace(`"topic": "Topic ${e.id}"`, ''), e.id));
+  }
 }
+
+check('the student deck renderer prints a deck\'s label before its topic',
+  /textContent=D\.meta\.label\|\|D\.meta\.topic/.test(fs.readFileSync(path.join(ROOT, 'assets', 'js', 'behistorical-student-presentation-v1.js'), 'utf8')));
 
 // ── 2. one pattern for a topic key, in three places ─────────────────────────
 const rules = fs.readFileSync(path.join(ROOT, 'firestore', 'firestore.rules'), 'utf8');
