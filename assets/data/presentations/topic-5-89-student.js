@@ -520,7 +520,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
               {
                 "year": 1886,
                 "label": "1886",
-                "text": "AFL founded"
+                "text": "American Federation of Labor"
               }
             ]
           }

@@ -121,3 +121,26 @@ History, 3 findings plus 1 caution:
 4. Caution: whether the 1890 book printed the Bayard Street plate as a photograph or a drawing made from it. **Narrowed**: "printed a picture made from his flash photograph."
 
 Trend: pass 1 found 14 (two significant: Checkpoint 2 not assessing a displayed target, a wrong parliament date on four surfaces); pass 2 found 10, of which 6 were supported, all small (one target clause, wording, one overstatement of Italian unification, one layout clip). Pass 3 follows.
+
+### Pass 3 (2026-12-20): two fresh reviewers on a recaptured packet
+
+Page truth, 9 findings:
+
+1. The Canvas assignment printed a builder's note ("No later meeting in the schedule, so no due date is derived") inside the HTML students see. **Fixed** in `build-canvas-events.js`: a day with no derived due date now says "Your teacher will tell you the due date."
+2. The Punch 1843 alt text described a "fat man" in the chair; the man in the chair is thin, the stout man sits on GOLD sacks in the mine, and a chain divides the halves. **Fixed** after viewing the picture. The original 5.8 page's alt text has the same error: adjacent finding.
+3. The map key said "socialists banned, 1878 to 1890." **Fixed**: "socialist meetings and papers banned."
+4. "Patrician and plebeian were rich and common citizens": patricians were defined by birth. **Fixed**: "the old noble families ... and its common citizens."
+5. The synthesis cloze slides restate Checkpoint 1 content. **Rejected**: they are the course's standard AP synthesis slides (one per learning objective), whose words are the objective's content, not an answer to the checkpoint's four steps with details.
+6. Slide 17's "AFL founded" was an undefined acronym. **Fixed**: "American Federation of Labor."
+7. Migration and wheat figures run past 1900 without a plain flag on the student page. **Fixed** on the reading and lecture card: "(a pattern that ran just past this unit)." Slide 25 keeps its inherited flags.
+8. The reading's Section 3 callout said "Comparison," not a reasoning process of these topics or in its pills. **Fixed**: relabelled Continuity and Change, with the "what changed was where" framing.
+9. The internal id appears in web addresses. **Rejected**: file names are keyed on the id by design (`docs/claude/combined-lessons.md`, The internal id); no visible text shows it.
+
+History, 4 findings:
+
+1. Slide 22's notes quoted Todorova's "rifles" and then corrected a "guns" the slide never says. **Fixed**: "a new infantry in European-style uniforms, with imported firearms and French instructors."
+2. Lecture card 3's caption said "Someone has written 'Chartist meeting' on the sheet," which the cropped picture does not show. **Fixed**: sentence removed.
+3. Slide 29's notes said "Greece was declared independent in 1830." **Fixed**: declared independence in 1822, recognized by the great powers in 1830.
+4. "Charged with crimes until the early 1840s" left out the second peak in 1848 that slide 12's notes give. **Fixed** on the reading, lecture card and story: "until the late 1840s."
+
+Trend: 14, then 10 (6 supported), then 13 (10 supported), every one in pass 3 small: no wrong fact on a checkpoint, no CED gap, and the history reviewer found "no material historical error on the student surfaces." Three full passes still found defects, so one targeted fourth pass follows, under the safety valve.

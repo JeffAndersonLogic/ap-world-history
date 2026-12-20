@@ -358,8 +358,8 @@ module.exports = {
           }
         ],
         "callout": {
-          "label": "AP Thinking, Comparison",
-          "raw": "<p><strong>Same industry, different lives.</strong> Compare the women of the two classes: what did their lives have in common, and what made them differ? The College Board's answer turns on one idea: whether the family needed another wage.</p>"
+          "label": "AP Thinking, Continuity and Change",
+          "raw": "<p><strong>Same industry, different lives.</strong> Women had always worked. What changed was where they worked, and the answer split by class: what did the two classes' women have in common, and what made them differ? The College Board's answer turns on one idea: whether the family needed another wage.</p>"
         }
       },
       {
@@ -373,7 +373,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "People arrived faster than anyone could build homes, sewers, and water pipes. The College Board names six challenges. Coal smoke hung over the towns and waste ran into the rivers (pollution). Wages barely paid the rent (poverty). Whole families lived in one room or a cellar (housing shortages). New streets had no sewers or clean water (insufficient infrastructure). Cholera, a disease spread by dirty water, killed about 53,000 people in England and Wales in 1848 and 1849 (public health crises). And more people were charged with crimes until the early 1840s, though the numbers also rose because towns set up police (increased crime)."
+            "html": "People arrived faster than anyone could build homes, sewers, and water pipes. The College Board names six challenges. Coal smoke hung over the towns and waste ran into the rivers (pollution). Wages barely paid the rent (poverty). Whole families lived in one room or a cellar (housing shortages). New streets had no sewers or clean water (insufficient infrastructure). Cholera, a disease spread by dirty water, killed about 53,000 people in England and Wales in 1848 and 1849 (public health crises). And more people were charged with crimes until the late 1840s, though the numbers also rose because towns set up police (increased crime)."
           },
           {
             "type": "p",
@@ -450,7 +450,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "Railroads, steamships, and the telegraph had reached the interiors of continents, and trade and migration grew: about 55 million Europeans moved to the Americas and Australia between 1850 and 1914, and many of them filled cities such as New York. But not every big change of these years was industry's. Enlightenment thinkers used reason to question old traditions, including the role of religion in public life, and argued that people are born with natural rights and that government is a social contract. Those ideas came before the revolutions of 1775 to 1826, which built new nation-states. Nationalism, a new loyalty to the nation, made most of Italy one kingdom in 1861 (Rome joined in 1870) and created a German Empire in 1871. The two revolutions met. Workers used the language of rights to demand the vote, as the Chartists did, and Bismarck's insurance laws were made for a German Empire that was itself new in 1871."
+            "html": "Railroads, steamships, and the telegraph had reached the interiors of continents, and trade and migration grew: about 55 million Europeans moved to the Americas and Australia between 1850 and 1914 (a pattern that ran just past this unit), and many of them filled cities such as New York. But not every big change of these years was industry's. Enlightenment thinkers used reason to question old traditions, including the role of religion in public life, and argued that people are born with natural rights and that government is a social contract. Those ideas came before the revolutions of 1775 to 1826, which built new nation-states. Nationalism, a new loyalty to the nation, made most of Italy one kingdom in 1861 (Rome joined in 1870) and created a German Empire in 1871. The two revolutions met. Workers used the language of rights to demand the vote, as the Chartists did, and Bismarck's insurance laws were made for a German Empire that was itself new in 1871."
           },
           {
             "type": "p",

@@ -518,7 +518,7 @@ module.exports = [
     legend: [
       { kind: 'area', tone: 'gold', text: 'Britain: more than half in towns by 1851; union ban lifted, 1824; Labour, 1906' },
       { kind: 'area', tone: 'plum', text: 'United States: Manhattan about 1.4 million people by 1890' },
-      { kind: 'area', tone: 'slate', text: 'Germany: socialists banned, 1878 to 1890; insurance laws, 1883 to 1889' },
+      { kind: 'area', tone: 'slate', text: 'Germany: socialist meetings and papers banned, 1878 to 1890; insurance, 1883 to 1889' },
       { kind: 'area', tone: 'sand', text: 'Ottoman Empire: Tanzimat reforms from 1839; parliament shut, 1878' },
       { kind: 'area', tone: 'sage', text: 'Qing China: Self-Strengthening from the 1860s; reforms stopped, 1898' }
     ],

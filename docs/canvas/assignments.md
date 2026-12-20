@@ -3564,7 +3564,7 @@ block so the short name can be written from them, not guessed at here.
             <td style="vertical-align: top; background-color: #fffdf7;">
                 <p style="font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif; font-size: 14px; color: #57544c; margin: 0 0 10px;">Most of this work is meant to be completed during class. If it is not finished in the block, the next class meeting is the normal soft deadline, and the hard deadline is before the next unit exam, unless your teacher tells you otherwise.</p>
                 <p style="margin: 0;">
-                    <span style="font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif; font-size: 15px; color: #57544c;">No later meeting in the schedule, so no due date is derived.</span>
+                    <span style="font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif; font-size: 15px; color: #57544c;">Your teacher will tell you the due date.</span>
                 </p>
             </td>
         </tr>

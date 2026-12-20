@@ -113,7 +113,7 @@
     <text class="small" x="18" y="28" font-weight="700">Map Key</text>
       <rect x="18" y="38" width="40" height="23" rx="4" fill="#C9A46A" fill-opacity=".6" stroke="#6B3E1F" stroke-width="3"/><text class="small" x="74" y="56">Britain: more than half in towns by 1851; union ban lifted, 1824; Labour, 1906</text>
       <rect x="18" y="71" width="40" height="23" rx="4" fill="#B49AA8" fill-opacity=".6" stroke="#6B4A5A" stroke-width="3"/><text class="small" x="74" y="89">United States: Manhattan about 1.4 million people by 1890</text>
-      <rect x="18" y="104" width="40" height="23" rx="4" fill="#9FB0AE" fill-opacity=".6" stroke="#4E6260" stroke-width="3"/><text class="small" x="74" y="122">Germany: socialists banned, 1878 to 1890; insurance laws, 1883 to 1889</text>
+      <rect x="18" y="104" width="40" height="23" rx="4" fill="#9FB0AE" fill-opacity=".6" stroke="#4E6260" stroke-width="3"/><text class="small" x="74" y="122">Germany: socialist meetings and papers banned, 1878 to 1890; insurance, 1883 to 1889</text>
       <rect x="18" y="137" width="40" height="23" rx="4" fill="#D2B48C" fill-opacity=".6" stroke="#8E7A55" stroke-width="3"/><text class="small" x="74" y="155">Ottoman Empire: Tanzimat reforms from 1839; parliament shut, 1878</text>
       <rect x="18" y="170" width="40" height="23" rx="4" fill="#B6C2A2" fill-opacity=".6" stroke="#5E6B4C" stroke-width="3"/><text class="small" x="74" y="188">Qing China: Self-Strengthening from the 1860s; reforms stopped, 1898</text>
   </g>

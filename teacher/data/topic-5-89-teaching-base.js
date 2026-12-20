@@ -1399,7 +1399,7 @@ window.BEHISTORICAL_TEACHING = {
               {
                 "year": 1886,
                 "label": "1886",
-                "text": "AFL founded"
+                "text": "American Federation of Labor"
               }
             ]
           }
@@ -1656,7 +1656,7 @@ window.BEHISTORICAL_TEACHING = {
           "Constitution 1876; parliament dissolved February 1878"
         ],
         "land": [
-          "Selim III's New Order: \"a new infantry ... with European-style uniforms, imported rifles, and French instructors\" (Todorova). The course says \"guns\": infantry of the 1790s mostly carried muskets. The Janissaries and important conservative ulema opposed it; a revolt overthrew him in May 1807.",
+          "Selim III's New Order (Nizam-ı Cedid), from the 1790s: a new infantry in European-style uniforms, with imported firearms and French instructors. The Janissaries and important conservative ulema opposed it; a revolt overthrew him in May 1807.",
           "June 1826: Mahmud II destroyed the Janissary corps and built a new army along European lines.",
           "The Edict of Gülhane, 3 November 1839 (Inalcik's translation): \"perfect security for life, honor, and property\"; \"a regular system of assessing taxes\"; regular conscription; \"The Muslim and non-Muslim subjects of our lofty Sultanate shall, without exception, enjoy our imperial concessions.\" The 1856 decree made Muslims and non-Muslims legally equal, which \"was not well perceived by many Muslims who traditionally enjoyed a superior status.\"",
           "The state fez factory (Feshane) was opened under Mahmud II in the 1830s and fitted with steam engines and machines from Britain, France and Belgium from 1843 (History of Istanbul, \"Industrial Organizations in Istanbul\": redesigned in 1843 with steam machinery from England, France and Belgium; Ergün and Ciritci, 2026: steam engines from 1843, machines 1843 to 1851; TDV İslâm Ansiklopedisi gives 1849 to 1851 for the machines; sources disagree on when it moved to Eyüp); the photograph, by Abdullah Frères for Abdulhamid II's albums (1880 to 1893), shows it later. The telegraph from 1855. The constitution of December 1876; parliament dissolved and the constitution suspended in February 1878."
@@ -1997,7 +1997,7 @@ window.BEHISTORICAL_TEACHING = {
           "Kept going: kings; women's votes (NZ 1893)"
         ],
         "land": [
-          "KC-5.3.II.i: nationalism also became a major force shaping the historical development of states and empires. From 5.2: Italian nationalists joined most of Italy into one kingdom in 1861 (Rome in 1870); the German Empire was proclaimed on 18 January 1871 at Versailles; Greece was declared independent in 1830, and Serbia, Montenegro and Romania were recognized in 1878.",
+          "KC-5.3.II.i: nationalism also became a major force shaping the historical development of states and empires. From 5.2: Italian nationalists joined most of Italy into one kingdom in 1861 (Rome in 1870); the German Empire was proclaimed on 18 January 1871 at Versailles; Greece, which had declared independence in 1822, was recognized as independent by the great powers in 1830, and Serbia, Montenegro and Romania were recognized in 1878.",
           "Where the two revolutions met: Prussia's railways and iron and steel helped it win the wars that united Germany (Showalter, Railroads and Rifles, 1975); nationalism and fear of stronger powers pushed Meiji Japan to build railways and mills to make the nation strong (5.6); and in Britain the Chartists, workers in industrial towns, used the language of rights to demand the vote (section IV). And Bismarck's insurance laws of section V were made for a German Empire that was itself new in 1871.",
           "What kept going (5.1): in 1900 kings and emperors still ruled most of Europe, and women could vote in national elections almost nowhere; New Zealand, in 1893, was the first self-governing country where all adult women could.",
           "The picture: First Steam Train Leaving Yokohama, a woodblock print in three sheets signed Baidō Kunimasa, about 1872 (the Library of Congress catalogs it under Utagawa Kunisada); Japan's first railway opened in 1872. A print made to sell (verified for 5.6)."

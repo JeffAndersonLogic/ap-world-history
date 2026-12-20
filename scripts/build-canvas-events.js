@@ -915,7 +915,7 @@ function dueCell(topic) {
     );
   });
   if (out.length === 2) {
-    out.push(`                    <span style="font-family: ${BODY}; font-size: 15px; color: ${MUTED};">No later meeting in the schedule, so no due date is derived.</span>`);
+    out.push(`                    <span style="font-family: ${BODY}; font-size: 15px; color: ${MUTED};">Your teacher will tell you the due date.</span>`);
   }
   out.push('                </p>');
   return out.join('\n');

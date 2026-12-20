@@ -132,7 +132,7 @@
     },
     {
       title: "\"Capital and Labour,\" Punch, 1843",
-      alt: "A two-part cartoon. In the upper part, a fat man in a fine chair sips wine while servants wait on him and a little dog lies on a cushion. In the lower part, under the ground, thin men, women, and small children drag carts and crouch in a dark mine, some on crutches.",
+      alt: "A two-part cartoon divided by a chain. In the upper part, a thin, well-dressed man lounges in a fine armchair holding a wine glass while a footman in livery waits with a tray, and a lady and a lapdog rest on cushions nearby. In the lower part, inside a mine, thin men, women, and small children crawl through tunnels, haul carts, and huddle in rags, some on crutches, while a stout man sits on sacks marked GOLD. At the left, a woman leans on an anchor beside a small winged figure.",
       url: "../assets/images/commons/punch-1843-reichtum-und-armut-7927a6.png",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:Punch_1843_-_Reichtum_und_Armut.png",
       caption: "A cartoon by R. J. Hamerton, signed \"Shallabala,\" printed in the London magazine Punch in 1843 (volume 5, page 49), the year after the Mines Act of 1842 barred women, girls, and boys under ten from working inside mines.",
