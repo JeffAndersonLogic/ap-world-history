@@ -494,6 +494,37 @@ module.exports = [
     note: 'Each arrow joins two places; it is not the exact path. Regions are approximate.'
   },
   {
+    // The combined lesson for Topics 5.8 and 5.9, closing with 5.10
+    // (docs/claude/combined-lessons.md). Its file is keyed on the internal id;
+    // the map prints only the topic numbers.
+    id: 'topic-5-89',
+    code: 'Topics 5.8 and 5.9, with 5.10',
+    title: 'Industrial Society and Calls for Change, 1773 to 1906',
+    subtitle: 'Topics 5.8 and 5.9, with 5.10 \u00b7 Industrial Society and Calls for Change',
+    highlights: [
+      { zone: 'britain', label: 'BRITAIN', labelSide: 'left', tone: 'gold', legend: 'Britain: more than half in towns by 1851; unions, Chartists, reforms' },
+      { zone: 'unitedStates', label: 'UNITED STATES', tone: 'plum', legend: 'United States: Manhattan about 1.4 million people by 1890' },
+      { zone: [11, 52, 3.4, 2.6], label: 'GERMANY', labelSide: 'right', tone: 'slate', legend: 'Germany: workers\u2019 party; insurance laws, 1883 to 1889' },
+      { zone: 'anatolia', label: 'OTTOMAN EMPIRE', labelSide: 'right', tone: 'sand', legend: 'Ottoman Empire: Tanzimat reforms from 1839; parliament shut, 1878' },
+      { zone: 'eastAsia', label: 'QING CHINA', tone: 'sage', legend: 'Qing China: Self-Strengthening from the 1860s; reforms stopped, 1898' }
+    ],
+    points: [
+      { at: [-2.24, 53.48], label: 'Manchester', note: '300,000+ people by 1851', side: 'left' },
+      { at: [-0.13, 51.51], label: 'London', note: 'new sewers after 1858' },
+      { at: [-74.0, 40.71], label: 'New York', note: 'Riis, 1890' },
+      { at: [29, 41], label: 'Istanbul', note: 'the sultan' },
+      { at: [116.4, 39.9], label: 'Beijing', note: 'the Qing court' }
+    ],
+    legend: [
+      { kind: 'area', tone: 'gold', text: 'Britain: more than half in towns by 1851; union ban lifted, 1824; Labour, 1906' },
+      { kind: 'area', tone: 'plum', text: 'United States: Manhattan about 1.4 million people by 1890' },
+      { kind: 'area', tone: 'slate', text: 'Germany: socialists banned, 1878 to 1890; insurance laws, 1883 to 1889' },
+      { kind: 'area', tone: 'sand', text: 'Ottoman Empire: Tanzimat reforms from 1839; parliament shut, 1878' },
+      { kind: 'area', tone: 'sage', text: 'Qing China: Self-Strengthening from the 1860s; reforms stopped, 1898' }
+    ],
+    note: 'The map shows only the places this lesson names. Regions are approximate.'
+  },
+  {
     id: 'topic-5-6',
     code: 'Topic 5.6',
     title: 'Two States Build Industry, 1820s to 1895',

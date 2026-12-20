@@ -56,6 +56,7 @@ in this folder, the schedule, and git history.
 | 5.3 | 2026-12-08 | 2026-12-09 | Stale | 2026-12-03 | `topic-5-3-2026-12-03.md` |
 | 5.6 | 2027-01-05 | 2027-01-06 | Stale | 2026-10-24 | `topic-5-6-2026-10-24.md` |
 | 5.57 | 2027-01-07 | 2027-01-08 | Never | - | - |
+| 5.89 | 2027-01-11 | 2027-01-12 | Never | - | - |
 
 ## Totals
 
@@ -64,7 +65,7 @@ in this folder, the schedule, and git history.
 | Fresh | 1 | audited, and nothing has changed since |
 | Stale | 15 | the topic changed after its audit |
 | Review | 0 | a file shared across the unit changed after its audit |
-| Never | 21 | no audit record exists |
+| Never | 22 | no audit record exists |
 
 ## Is the weekly sweep alive?
 

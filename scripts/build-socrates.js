@@ -170,6 +170,9 @@ function teachMeKnowledgeDoc() {
   return [GEN, '', buildTeachMeKnowledgeDocument(guides).trim(), ''].join('\n');
 }
 
+let SPINE_TOPICS = [];
+const spineTopicById = id => SPINE_TOPICS.find(x => x.id === id) || null;
+
 function spineEntry(t) {
   const lines = [`## ${t.id} ${t.title}`, ''];
   // A combined lesson (scripts/lib/combined-lessons.js) is filed under its
@@ -182,8 +185,19 @@ function spineEntry(t) {
     + (t.period ? ` ${t.period}` : ''), '');
   if (t.kcs.length) {
     lines.push('**College Board key concepts.**');
-    t.kcs.forEach(k => lines.push(`- ${k.code}${k.theme ? ` (${k.theme})` : ''}: ${k.text}`
-      + (k.examples.length ? ` Illustrative examples: ${k.examples.join(', ')}.` : '')));
+    // A combined lesson that closes with a unit's synthesis topic (5.89 closes
+    // with 5.10) carries that topic's review Key Concepts too. They are quoted
+    // in full in the closing topic's own entry, so here they are named by code,
+    // which keeps a three-page union inside the paste-size bound.
+    const closing = combined && combined.closing ? spineTopicById(combined.closing) : null;
+    const review = closing ? new Set(closing.kcs.filter(k => !/Learning Objective/.test(k.code)).map(k => k.code)) : new Set();
+    const named = [];
+    t.kcs.forEach(k => {
+      if (review.has(k.code)) { named.push(k.code); return; }
+      lines.push(`- ${k.code}${k.theme ? ` (${k.theme})` : ''}: ${k.text}`
+        + (k.examples.length ? ` Illustrative examples: ${k.examples.join(', ')}.` : ''));
+    });
+    if (named.length) lines.push(`- Review Key Concepts of Topic ${combined.closing}, quoted in full in its own entry: ${named.join(', ')}.`);
     lines.push('');
   }
   // No learning targets and no success criteria here on purpose. Those reach the
@@ -371,6 +385,7 @@ function contractDoc(topics) {
 // ── Write or check ───────────────────────────────────────────────────────────
 
 const { topics, problems } = loadCourse();
+SPINE_TOPICS = topics;
 
 if (!topics.length) problems.push('no topics resolved at all, the lesson data read is broken');
 

@@ -11,6 +11,9 @@
  * not move. Edit here, then run `npm run build:readings`; never hand-edit the
  * generated unit-5/first-and-10-topic-5-57-*.html.
  *
+ * 5.89 is written from docs/TOPIC-5-89-STORY-DRAFT.md the same way, from the 5.8,
+ * 5.9 and 5.10 readings and docs/TOPIC-5-89-CLAIM-LEDGER.md.
+ *
  * 5.57 is written from docs/TOPIC-5-57-STORY-DRAFT.md. Its facts carry the
  * wording of the 5.5 and 5.7 readings' approved rows, or a row of
  * docs/TOPIC-5-57-CLAIM-LEDGER.md.
@@ -242,6 +245,237 @@ module.exports = {
         "skill": "Making Connections",
         "text": "Using Sections 4 and 6, choose ONE technology (railroads, steamships, or the telegraph) and ONE new practice in banking or finance, or ONE business that crossed borders. Explain how the two are connected: did one cause the other, make it possible, or answer it? Give a detail for each.",
         "placeholder": "I chose... and... They are connected because... For example..."
+      }
+    ],
+    "submitNote": "Organize your thinking here, submit your final work in Canvas.",
+    "navPrev": {
+      "href": "#",
+      "label": "&#8592; Map &amp; Geography"
+    },
+    "navNext": {
+      "href": "#",
+      "label": "Content Delivery &#8594;"
+    },
+    "lessonFile": "",
+    "padQuestionNumbers": true
+  },
+  "5.89": {
+    "topicKey": "5.89",
+    "title": "Industrial Society and Calls for Change",
+    "sourceFile": "first-and-10-topic-5-89-industrial-society-and-calls-for-change.html",
+    "unitDir": "unit-5",
+    "moduleBadge": "Module 02",
+    "moduleName": "First &amp; 10 Reading",
+    "readingEyebrow": "First &amp; 10 Reading",
+    "supportHeadings": {
+      "before": "The Story to Hold Onto",
+      "target": "Question for Today"
+    },
+    "showFooter": true,
+    "showFooterNote": false,
+    "titleHtml": "Industrial Society and <em>Calls</em> for Change",
+    "deck": "Industry made more goods, for some. This reading asks what it did to the people who made them, and what they and others did about it: how industry rebuilt the ladder of rank, split women's lives by class, and packed people into cities that could not keep up, and how workers, thinkers, reformers, and governments answered. At the end, you judge how much life really changed between 1750 and 1900.",
+    "skillTags": [
+      "Continuity and Change",
+      "Causation",
+      "Sourcing and Situation"
+    ],
+    "supportCards": {
+      "beforeYouRead": "<strong>New classes. Crowded cities. Calls for change. A new ladder, still a ladder.</strong> As you read, keep three columns: what industry changed, who answered and how, and what kept going.",
+      "readingTarget": "How much did industrialization change life for working families between 1750 and 1900, and how did people answer the changes?"
+    },
+    "vocabulary": [
+      "Middle Class",
+      "Working Class",
+      "Urbanization",
+      "Labor Union",
+      "Socialism",
+      "Communism",
+      "Reform",
+      "Tanzimat",
+      "Self-Strengthening",
+      "Continuity"
+    ],
+    "sections": [
+      {
+        "number": "1",
+        "label": "The Question",
+        "heading": "A Ladder of Land and Birth",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "Topic 5.7 ended on a turn. Machines and new money made goods cheaper and more varied, but living standards rose only \"for some.\" Not everyone gained from the new economy, and not everyone accepted it. This reading asks two questions about the people who worked in the mills, mines, and docks. What did industry do to their lives? And what did they, and others, do about it?"
+          },
+          {
+            "type": "p",
+            "html": "Start with what was already there. In 1750 most people in Britain, as almost everywhere, lived in the countryside. Society was a ladder of rank. At the top were landowning families: the aristocracy, nobles with titles, and the gentry, landowners just below them. Their wealth and rank came from land they inherited. Below them were farmers, craftsmen, and laborers. Most families worked together, on the farm or at home: women spun thread, and children helped as soon as they could."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Continuity and Change",
+          "raw": "<p><strong>Keep three columns.</strong> This lesson joins two topics: 5.9, how industry changed society, and 5.8, how people called for change. It ends with 5.10's question: how much changed? For every part of the story, ask what changed, who answered, and what kept going. A <span class=\"kt\">continuity</span> is something that kept going while other things changed.</p>"
+        }
+      },
+      {
+        "number": "2",
+        "label": "A New Ladder",
+        "heading": "Two New Classes, and an Old Top",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "Industry did not end the ladder of rank. It rebuilt it, with two groups bigger and more important than ever. The <span class=\"kt\">middle class</span> was made up of factory owners, merchants, and bankers, and the people who ran things for them, from engineers, doctors, and lawyers to managers and clerks. Their place came from money they made and the education they paid for, not from land or titles. In Britain, the Reform Act of 1832 gave the vote to most middle-class men in the towns."
+          },
+          {
+            "type": "p",
+            "html": "The industrial <span class=\"kt\">working class</span> was made up of people who owned no land and no tools. They lived on the wages they earned in mills, mines, docks, and workshops, at the hours the employer set."
+          },
+          {
+            "type": "p",
+            "html": "And the old top kept going. Landed families kept their land, their titles, and much of their power. In 1900 Britain's prime minister, Lord Salisbury, was a marquess, a high-ranking noble. The ladder had new rungs. It was still a ladder."
+          }
+        ]
+      },
+      {
+        "number": "3",
+        "label": "Work and Home",
+        "heading": "Work and Home, Split by Class",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "Women and children had always worked. What changed was where they worked, and the answer split by class. The College Board puts it this way: \"While women and often children in working class families typically held wage-earning jobs to supplement their families’ income, middle-class women who did not have the same economic demands to satisfy were increasingly limited to roles in the household or roles focused on child development.\""
+          },
+          {
+            "type": "p",
+            "html": "In working-class families, one wage was rarely enough. So women and often children took wage-earning jobs to add to the family's income. In a survey of British textile mills in 1833, women and girls were a majority of the workers in most kinds of mill. Many more worked in domestic service, the largest job for women, or sewed at home, paid by the piece. Women were usually paid less than men. The same pattern spread with industry: in Japan in 1900, about 62 percent of the workers in private factories were women, most of them in textile mills."
+          },
+          {
+            "type": "p",
+            "html": "In middle-class families, one earner was enough. So the wife was increasingly expected to stay out of paid work and to run the home and raise the children. In 1861 Isabella Beeton's best-selling Book of Household Management compared the mistress of a house to \"the commander of an army.\" The \"domestics\" she commanded were servants, most of them working-class women. In both classes, women were paid less and had fewer rights than men."
+          }
+        ]
+      },
+      {
+        "number": "4",
+        "label": "Crowded Cities",
+        "heading": "Cities That Could Not Keep Up",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "The fastest change was where people lived. <span class=\"kt\">Urbanization</span> means the growth of towns and cities as people move into them. Manchester, the great cotton town, had about 23,000 people in a count of 1773, about 70,000 at the first census in 1801, and more than 300,000 by 1851, counting the larger borough. That year's census found, for the first time, more than half the people of England and Wales living in towns."
+          },
+          {
+            "type": "p",
+            "html": "People arrived faster than anyone could build homes, sewers, and water pipes. The College Board names six challenges. Coal smoke hung over the towns and waste ran into the rivers (pollution). Wages barely paid the rent (poverty). Whole families lived in one room or a cellar (housing shortages). New streets had no sewers or clean water (insufficient infrastructure). Cholera, a disease spread by dirty water, killed about 53,000 people in England and Wales in 1848 and 1849 (public health crises). And more people were charged with crimes until the early 1840s, though the numbers also rose because towns set up police (increased crime)."
+          },
+          {
+            "type": "p",
+            "html": "In the 1840s, a baby born in Manchester could expect to live only about 25 to 28 years, against about 40 to 42 for England and Wales as a whole. The averages are pulled down by the many babies and young children who died. And it was not only Britain. The same thing happened wherever global trade and industry drew people in. Manhattan, in New York, grew from about 515,000 people in 1850 to about 1.4 million in 1890, many of them immigrants. In 1890 the reporter Jacob Riis photographed a room \"not thirteen feet either way\" where twelve men and women slept, paying \"five cents a spot.\""
+          },
+          {
+            "type": "p",
+            "html": "Two writers described Manchester in these years. Friedrich Engels, a young German who worked in a cotton business his father partly owned, wrote a book in 1845 about the filth and crowding of its workers' streets. A business directory printed in Manchester by Whellan and Company in the early 1850s opened instead with the city's \"tall chimneys,\" which \"betoken the activity, enterprise, and wealth of its inhabitants.\" Same city, two pictures."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Sourcing and Situation",
+          "raw": "<p><strong>Ask who, why, and for whom.</strong> When two sources describe the same thing differently, do not just pick one. Ask who made each, what each maker wanted, and who each was written for. Then decide what each can and cannot tell you. You will try it on Engels and the directory in the Skill Builder.</p>"
+        }
+      },
+      {
+        "number": "5",
+        "label": "Calls for Change",
+        "heading": "Workers Organize, Thinkers Imagine",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "People did not simply accept these conditions. At first, organizing was a crime: Britain's Combination Acts of 1799 and 1800 made it illegal for workers to join together to demand higher wages or shorter hours. Parliament repealed them in 1824. From then on, workers could form a <span class=\"kt\">labor union</span>: a group of workers who bargain with their employer together, and who can strike, stopping work together, when bargaining fails. Unions formed the Trades Union Congress in 1868, and a law of 1871 gave them legal standing. A law of 1847 limited women and young people in textile mills to ten hours of work a day, from 1848."
+          },
+          {
+            "type": "p",
+            "html": "Workers also wanted a voice in government. From 1838 the Chartists, a mass movement of working people, demanded a vote for every man; Parliament rejected their petitions in 1839, 1842, and 1848. Workers' parties formed in different countries. In Germany, two workers' parties united in 1875, and in 1890 they won more votes than any other party, renaming themselves the Social Democratic Party. In Britain, unions and socialists founded a committee in 1900 that became the Labour Party in 1906. Many of these parties wanted more than better pay: they wanted a different kind of society."
+          },
+          {
+            "type": "p",
+            "html": "Some thinkers did not want to fix the factory system; they wanted to replace it. They were angry at who held power, not only at low wages. <span class=\"kt\">Socialism</span> was the idea that land, factories, and the other things a society uses to make wealth should be owned and run in common, for everyone, not by private owners for their own profit. In 1848 Karl Marx and the same Friedrich Engels published The Communist Manifesto. It opened its first section: \"The history of all hitherto existing society is the history of class struggles.\" Industry, Marx argued, was splitting society into two classes, owners and workers. One day the workers would overthrow the owners, end private ownership of factories and land, and build a society with no classes. He called that end point <span class=\"kt\">communism</span>. By 1900, no revolution like the one Marx predicted had won lasting power in an industrial country."
+          }
+        ]
+      },
+      {
+        "number": "6",
+        "label": "Reformers and Empires",
+        "heading": "Reformers, Governments, and Old Empires",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "Other people tried to fix the worst problems without overthrowing anything. A <span class=\"kt\">reform</span> changes a law or a system to fix a problem. The College Board says \"governments, organizations, and individuals\" pushed four kinds. <strong>Political:</strong> Britain's Reform Acts of 1867 and 1884 gave the vote to many working men, though no woman could vote in a British national election until 1918. <strong>Social:</strong> the Factory Act of 1833 banned children under nine from most textile mills, and the Mines Act of 1842 stopped women, girls, and boys under ten from working inside mines. <strong>Educational:</strong> the Education Act of 1870 set up public elementary schools, and from 1880 children had to attend. <strong>Urban:</strong> after the \"Great Stink\" of 1858, when the River Thames, which carried London's sewage, smelled foul, London built a huge system of new sewers."
+          },
+          {
+            "type": "p",
+            "html": "Some governments reformed to defeat their critics. In Germany, Otto von Bismarck, the chancellor, banned the socialists in 1878. Then he gave workers health insurance (1883), insurance for injuries at work (1884), and pensions for old age and disability (1889), hoping in part to win workers away from the socialists."
+          },
+          {
+            "type": "p",
+            "html": "Outside Europe, the pressure was different. The Ottoman Empire and Qing China had few factories of their own. Their pressure came from stronger powers, and more and more from the industrial powers' armies, warships, and trade. Both governments tried to modernize their economies and armies. From 1839 the Ottoman <span class=\"kt\">Tanzimat</span> (\"reorganization\") promised all subjects safety and fair taxes, and the state built factories and telegraph lines. A constitution and parliament came in 1876, but in 1878 Sultan Abdulhamid II shut the parliament down. In China, after defeats in the Opium Wars (Unit 6) and the Taiping Rebellion, officials led <span class=\"kt\">Self-Strengthening</span> from the 1860s: arsenals such as the Jiangnan Arsenal in Shanghai (1865) and a navy yard at Fuzhou (1866). In 1867 Woren, the emperor's tutor, opposed teaching Western mathematics at the government's language school. In 1898 the Empress Dowager Cixi and officials who opposed reform stopped the Guangxu Emperor's hundred days of reforms."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Causation",
+          "raw": "<p><strong>Cause, call, effect.</strong> Every call for change in this section had a cause and an effect. For each one, ask what pushed people to act, what they wanted, and what actually happened. Some calls won what they asked for. Others failed, or were stopped by people who held power.</p>"
+        }
+      },
+      {
+        "number": "7",
+        "label": "How Much Changed?",
+        "heading": "Weigh It Like a Historian",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "Topic 5.10 asks the College Board's question for the whole unit: to what extent did industrialization bring change from 1750 to 1900? \"To what extent\" means how much. To measure a change, a historian asks three things. How big was it? How far did it reach, to which places and which people? And what kept going beside it?"
+          },
+          {
+            "type": "p",
+            "html": "For working families in industrial cities, a lot changed: where they lived, where and how long they worked, and, by 1900, their unions, votes, schools, and sewers. In Britain, one careful estimate finds that working families' standard of living rose by less than 15 percent from the 1780s to the 1850s; most historians agree it grew much faster from about 1860 to 1900. But a lot kept going. The ladder of rank was still a ladder. Many city workers were still poor in 1900, and women could vote in national elections almost nowhere. Most of the world's people still farmed: in India, the census of 1901 found about two-thirds of the people living by farming."
+          },
+          {
+            "type": "p",
+            "html": "Not every big change of these years was industry's. Enlightenment thinkers argued that people are born with natural rights, and those ideas came before the revolutions of 1775 to 1826, which built new nation-states. Nationalism, a new loyalty to the nation, joined Italy into one kingdom in 1861 and created a German Empire in 1871. The two revolutions met. Workers used the language of rights to demand the vote, as the Chartists did, and Bismarck's insurance laws were made for a German Empire that was itself new in 1871."
+          },
+          {
+            "type": "p",
+            "html": "So, what did industry change, and how did people answer? It rebuilt the ladder of rank, split women's lives by class, and packed people into cities that could not keep up. Workers answered with unions and parties, thinkers such as Marx imagined a different society, and governments, organizations, and individuals pushed reforms; the Ottoman and Qing governments reformed under pressure from the industrial powers, against resistance at home. How much all of that changed life, and for whom, is the judgment you will make."
+          },
+          {
+            "type": "p",
+            "html": "Industrial states now needed raw materials and markets, and had new tools to take them. That is Unit 6."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Continuity and Change",
+          "raw": "<p><strong>A judgment needs both sides.</strong> \"Everything changed\" and \"nothing changed\" are both easy to write and hard to defend. A strong judgment names something that changed and something that kept going, and says for whom the change was greatest.</p>"
+        }
+      }
+    ],
+    "takeaway": "In 1750 most people lived in the countryside, and landed families sat at the top of a ladder of rank. Industry rebuilt the ladder: a middle class rose by money and education, a working class lived on wages, and landed families kept much of their power. Working-class women and often children earned wages, while middle-class women were increasingly kept to the home. Cities such as Manchester and New York grew faster than anyone could build homes and sewers, bringing pollution, poverty, crowding, disease, and crime. Workers formed unions and parties, socialists and Marx imagined a society without private owners, and governments, organizations, and individuals pushed political, social, educational, and urban reforms. The Ottoman and Qing governments reformed under pressure from the industrial powers, and met resistance at home. Life changed a great deal for working families, but much kept going. New classes. Crowded cities. Calls for change. A new ladder, still a ladder.",
+    "checkBadge": "Check Your Thinking",
+    "checkTitle": "Three Questions, Supported Answers Only",
+    "questions": [
+      {
+        "num": "01",
+        "skill": "Continuity and Change",
+        "text": "Using Section 2, explain ONE way industry changed the ladder of rank and ONE way the old ladder kept going. Give a detail for each.",
+        "placeholder": "One change was... One thing that kept going was..."
+      },
+      {
+        "num": "02",
+        "skill": "Causation",
+        "text": "Using Sections 4 and 5, choose ONE problem of the industrial city and ONE way workers organized. Explain how conditions like that problem pushed workers to organize, and what they wanted.",
+        "placeholder": "One problem was... Workers organized by... because... They wanted..."
+      },
+      {
+        "num": "03",
+        "skill": "Causation",
+        "text": "Using Section 6, explain what pushed the Ottoman OR the Qing government to modernize, and name one person or group who resisted.",
+        "placeholder": "The ... government modernized because... One reform was... was resisted by..."
       }
     ],
     "submitNote": "Organize your thinking here, submit your final work in Canvas.",

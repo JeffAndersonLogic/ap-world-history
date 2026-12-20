@@ -762,6 +762,72 @@ window.BEHISTORICAL_KEY_CONCEPTS = {
       "text": "The development of industrial capitalism led to increased standards of living for some, and to continued improvement in manufacturing methods that increased the availability, affordability, and variety of consumer goods."
     }
   ],
+  "5.89": [
+    {
+      "code": "Unit 5: Learning Objective I",
+      "text": "Explain the causes and effects of calls for changes in industrial societies from 1750 to 1900."
+    },
+    {
+      "code": "KC-5.1.V.D",
+      "text": "In response to the social and economic changes brought about by industrial capitalism, some governments, organizations, and individuals promoted various types of political, social, educational, and urban reforms."
+    },
+    {
+      "code": "KC-5.1.V.A",
+      "text": "In industrialized states, many workers organized themselves, often in labor unions, to improve working conditions, limit hours, and gain higher wages. Workers’ movements and political parties emerged in different areas, promoting alternative visions of society."
+    },
+    {
+      "code": "KC-5.3.IV.A.ii",
+      "text": "Discontent with established power structures encouraged the development of various ideologies, including those espoused by Karl Marx, and the ideas of socialism and communism."
+    },
+    {
+      "code": "KC-5.1.V.B",
+      "text": "In response to the expansion of industrializing states, some governments in Asia and Africa, including the Ottoman Empire and Qing China, sought to reform and modernize their economies and militaries. Reform efforts were often resisted by some members of government or established elite groups."
+    },
+    {
+      "code": "Unit 5: Learning Objective J",
+      "text": "Explain how industrialization caused change in existing social hierarchies and standards of living."
+    },
+    {
+      "code": "KC-5.1.VI.A",
+      "text": "New social classes, including the middle class and the industrial working class, developed."
+    },
+    {
+      "code": "KC-5.1.VI.B",
+      "text": "While women and often children in working class families typically held wage-earning jobs to supplement their families’ income, middle-class women who did not have the same economic demands to satisfy were increasingly limited to roles in the household or roles focused on child development."
+    },
+    {
+      "code": "KC-5.1.VI.C",
+      "text": "The rapid urbanization that accompanied global capitalism at times led to a variety of challenges, including pollution, poverty, increased crime, public health crises, housing shortages, and insufficient infrastructure to accommodate urban growth."
+    },
+    {
+      "code": "Unit 5: Learning Objective K",
+      "text": "Explain the extent to which industrialization brought change from 1750 to 1900."
+    },
+    {
+      "code": "KC-5.1",
+      "text": "The development of industrial capitalism led to increased standards of living for some, and to continued improvement in manufacturing methods that increased the availability, affordability, and variety of consumer goods."
+    },
+    {
+      "code": "KC-5.1.IV",
+      "text": "Railroads, steamships, and the telegraph made exploration, development, and communication possible in interior regions globally, which led to increased trade and migration."
+    },
+    {
+      "code": "KC-5.3",
+      "text": "The 18th century marked the beginning of an intense period of revolution and rebellion against existing governments, leading to the establishment of new nation-states around the world."
+    },
+    {
+      "code": "KC-5.3.I.A",
+      "text": "Enlightenment philosophies applied new ways of understanding and empiricist approaches to both the natural world and human relationships; they also reexamined the role that religion played in public life and emphasized the importance of reason. Philosophers developed new political ideas about the individual, natural rights, and the social contract."
+    },
+    {
+      "code": "KC-5.3.I",
+      "text": "The rise and diffusion of Enlightenment thought that questioned established traditions in all areas of life often preceded revolutions and rebellions against existing governments."
+    },
+    {
+      "code": "KC-5.3.II.i",
+      "text": "Nationalism also became a major force shaping the historical development of states and empires"
+    }
+  ],
   "6.1": [
     {
       "code": "Unit 6: Learning Objective A",

@@ -1445,12 +1445,7 @@ window.BEHISTORICAL_SCHEDULE = {
       topic: '5.57',
       topicTitle: 'Power, Money, and Markets',
       modules: ['02', '05', '06', '08', '10'],
-      homework: 'Finish Checkpoint 2, and any other required module you did not complete in class, then submit once with Gather All My Work.',
-      // Typed only until Day 3 is added: Green's next meeting (Monday,
-      // January 11, Jeff's pilot plan of 2026-12-19), which the builder will
-      // then derive itself. schedule-cohorts.test.js fails this override the
-      // moment it repeats the derived date, so delete it then.
-      homeworkDue: 'Monday, January 11'
+      homework: 'Finish Checkpoint 2, and any other required module you did not complete in class, then submit once with Gather All My Work.'
     },
     {
       date: '2027-01-08',
@@ -1458,10 +1453,32 @@ window.BEHISTORICAL_SCHEDULE = {
       topic: '5.57',
       topicTitle: 'Power, Money, and Markets',
       modules: ['02', '05', '06', '08', '10'],
-      homework: 'Finish Checkpoint 2, and any other required module you did not complete in class, then submit once with Gather All My Work.',
-      // Typed only until Day 3 is added: Silver's next meeting (Tuesday,
-      // January 12), as above.
-      homeworkDue: 'Tuesday, January 12'
+      homework: 'Finish Checkpoint 2, and any other required module you did not complete in class, then submit once with Gather All My Work.'
+    },
+
+    /* ---- Day 3, Topics 5.8 and 5.9, closing with 5.10 ------ */
+    // The combined lesson page (internal id 5.89, unit-5/lesson-5-89-
+    // industrial-society-and-calls-for-change.html): one story that joins how
+    // industry changed society (5.9) to the calls for change it caused (5.8),
+    // and closes on 5.10's question, how much changed. Both rooms meet for 90
+    // minutes and run the same activities and the same Checkpoint 2; the timed
+    // plan is teacher-only, in scripts/lib/day-plans.js. Students see
+    // "5.8 + 5.9 + 5.10", never the id.
+    {
+      date: '2027-01-11',
+      cohort: 'green',
+      topic: '5.89',
+      topicTitle: 'Industrial Society and Calls for Change',
+      modules: ['02', '05', '06', '08', '10'],
+      homework: 'Finish Checkpoint 2, and any other required module you did not complete in class, then submit once with Gather All My Work.'
+    },
+    {
+      date: '2027-01-12',
+      cohort: 'silver',
+      topic: '5.89',
+      topicTitle: 'Industrial Society and Calls for Change',
+      modules: ['02', '05', '06', '08', '10'],
+      homework: 'Finish Checkpoint 2, and any other required module you did not complete in class, then submit once with Gather All My Work.'
     }
   ],
 
