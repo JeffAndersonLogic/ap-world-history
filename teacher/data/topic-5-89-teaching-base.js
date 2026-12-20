@@ -2133,7 +2133,7 @@ window.BEHISTORICAL_TEACHING = {
       "kc": "Unit 5: Learning Objective J",
       "title": "Say it in one sentence: society.",
       "template": {
-        "frame": "Industry added a ___ class and a working class beside landed families who kept their ___; it sent working-class women and children into ___ jobs while middle-class women were kept to the ___; and it packed people into ___ that could not keep up.",
+        "frame": "Industry made a ___ class and a working class; landed families kept their ___; working women and children took ___ jobs; middle-class women kept to the ___; and ___ grew too fast.",
         "words": [
           "middle",
           "power",
@@ -2164,7 +2164,7 @@ window.BEHISTORICAL_TEACHING = {
       "kc": "Unit 5: Learning Objective I",
       "title": "Say it in one sentence: calls for change.",
       "template": {
-        "frame": "Hard work and crowded cities led workers to form ___ and parties; anger at who held power led thinkers like ___ to imagine a new society; governments passed ___; and outside powers pushed old empires to ___, against ___ inside.",
+        "frame": "Workers formed ___ and parties; thinkers like ___ imagined a new society; governments passed ___; and outside powers pushed old empires to ___, against ___ inside.",
         "words": [
           "unions",
           "Marx",
@@ -2185,7 +2185,7 @@ window.BEHISTORICAL_TEACHING = {
           "Learning objective I: the causes and effects of calls for changes in industrial societies, 1750 to 1900. Students fill it from memory, then add one example for each part."
         ],
         "ask": "Which part of your sentence is a cause, and which an effect?",
-        "listenFor": "Causes: hard work, crowded cities, anger, outside pressure. Effects: unions, ideas, reforms, modernization and resistance."
+        "listenFor": "Effects in the frame: unions, new ideas, reforms, modernization and resistance. Causes students add: hard work, crowded cities, anger at who held power, outside pressure."
       }
     },
     {

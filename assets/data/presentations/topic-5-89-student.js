@@ -981,7 +981,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "title": "Say it in one sentence: society.",
       "kc": "Unit 5: Learning Objective J",
       "template": {
-        "frame": "Industry added a ___ class and a working class beside landed families who kept their ___; it sent working-class women and children into ___ jobs while middle-class women were kept to the ___; and it packed people into ___ that could not keep up.",
+        "frame": "Industry made a ___ class and a working class; landed families kept their ___; working women and children took ___ jobs; middle-class women kept to the ___; and ___ grew too fast.",
         "words": [
           "middle",
           "power",
@@ -998,7 +998,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "title": "Say it in one sentence: calls for change.",
       "kc": "Unit 5: Learning Objective I",
       "template": {
-        "frame": "Hard work and crowded cities led workers to form ___ and parties; anger at who held power led thinkers like ___ to imagine a new society; governments passed ___; and outside powers pushed old empires to ___, against ___ inside.",
+        "frame": "Workers formed ___ and parties; thinkers like ___ imagined a new society; governments passed ___; and outside powers pushed old empires to ___, against ___ inside.",
         "words": [
           "unions",
           "Marx",
