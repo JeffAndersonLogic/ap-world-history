@@ -1974,7 +1974,7 @@ window.BEHISTORICAL_TEACHING = {
         "steps": [
           {
             "label": "Joined",
-            "text": "Italy, 1861. The German Empire, 1871."
+            "text": "Most of Italy, 1861 (Rome, 1870). The German Empire, 1871."
           },
           {
             "label": "Pulled away",
@@ -1983,7 +1983,7 @@ window.BEHISTORICAL_TEACHING = {
           {
             "label": "They met",
             "key": true,
-            "text": "Prussia's railways helped it unite Germany; Japan built mills to make the nation strong."
+            "text": "Prussia's railways helped unite Germany; Japan built mills to strengthen the nation."
           }
         ]
       },
@@ -2117,7 +2117,7 @@ window.BEHISTORICAL_TEACHING = {
           "Myths: keep the history's \"and\""
         ],
         "land": [
-          "The retelling slide. Students redraw it from memory: four rows, three columns. Reading across a row joins a 5.9 change to a 5.8 answer and to what kept going, which is exactly what Checkpoint 2 asks for, with the student's own row and evidence.",
+          "The retelling slide. Students redraw it from memory: four rows, three columns. Reading across a row joins a 5.9 change to a 5.8 answer and to what kept going, the same moves Checkpoint 2 practices, which students make with their own evidence, details and claim.",
           "The table is retrieval, not a finished Checkpoint 2: Checkpoint 2 also asks for a claim, a detail for each part and a connection, in the student's own words. Do not read a row aloud as an answer to it.",
           "Correct the myths here if they come up (outline, Watch for). \"Middle-class women did not work\": they ran large households and servants, and many women's lives did not fit the ideal; the CED says \"increasingly limited.\" \"Industry ended the aristocracy\": Salisbury, a marquess, was prime minister in 1900. \"China and the Ottoman Empire refused to change\": both governments built arsenals, factories and schools, and the resistance came from inside. Each time, do not swing to the opposite mistake."
         ],

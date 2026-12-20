@@ -2752,7 +2752,7 @@ window.BEHISTORICAL_ANNOUNCEMENTS = {
       successCriteria: [
         { text: 'I can name the two new classes and say where each one\'s place came from, and explain why working-class women and children earned wages while middle-class women were increasingly kept to the home, with a detail for each class.', label: 'Social Interactions and Organization' },
         { text: 'I can explain what socialism meant and what Marx predicted and called communism, and explain what pushed the Ottoman or Qing government to modernize, with one reform and one person or group who resisted it.', label: 'Social Interactions and Organization' },
-        { text: 'I can name challenges of rapid urbanization with a detail, and explain how one union, workers\' party, or reform (political, social, educational, or urban) answered a problem of industrial life, and who pushed it.', label: 'Social Interactions and Organization' }
+        { text: 'I can name a challenge of rapid urbanization with a detail, and explain how one union, workers\' party, or reform (political, social, educational, or urban) answered a problem of industrial life, and who pushed it.', label: 'Social Interactions and Organization' }
       ],
       modules: [
         { number: '02', title: 'First & 10 Reading' },
@@ -2779,7 +2779,7 @@ window.BEHISTORICAL_ANNOUNCEMENTS = {
       successCriteria: [
         { text: 'I can name the two new classes and say where each one\'s place came from, and explain why working-class women and children earned wages while middle-class women were increasingly kept to the home, with a detail for each class.', label: 'Social Interactions and Organization' },
         { text: 'I can explain what socialism meant and what Marx predicted and called communism, and explain what pushed the Ottoman or Qing government to modernize, with one reform and one person or group who resisted it.', label: 'Social Interactions and Organization' },
-        { text: 'I can name challenges of rapid urbanization with a detail, and explain how one union, workers\' party, or reform (political, social, educational, or urban) answered a problem of industrial life, and who pushed it.', label: 'Social Interactions and Organization' }
+        { text: 'I can name a challenge of rapid urbanization with a detail, and explain how one union, workers\' party, or reform (political, social, educational, or urban) answered a problem of industrial life, and who pushed it.', label: 'Social Interactions and Organization' }
       ],
       modules: [
         { number: '02', title: 'First & 10 Reading' },

@@ -172,7 +172,7 @@ in a British national election until 1918). Social: the Factory Act of 1833 bann
 from most textile mills; the Mines Act of 1842 stopped women, girls and boys under ten from working inside
 mines. Educational: the Education Act of 1870 set up public elementary schools, and from 1880 children had
 to attend. Urban: after the "Great Stink" of 1858, London built a huge system of new sewers. In Germany
-Otto von Bismarck banned the socialists in 1878 and then gave workers health insurance (1883), accident
+Otto von Bismarck banned socialist groups, meetings and newspapers in 1878 (socialists could still run for election) and then gave workers health insurance (1883), accident
 insurance (1884) and pensions (1889), hoping in part to win workers away from the socialists.
 
 **Part 6: old empires modernize, and meet resistance (5.8).** For the Ottoman Empire and Qing China, the
@@ -191,7 +191,7 @@ one careful estimate, and much faster from about 1860. But much kept going: the 
 many city workers were still poor in 1900, women still could not vote, and most of the world's people
 still farmed (about two-thirds in India in 1901). And not every great change of the era was industry's:
 Enlightenment ideas came before the revolutions of 1775 to 1826, which built new nation-states, and
-nationalism joined Italy (1861) and Germany (1871). The two revolutions met: workers used the language of
+nationalism made most of Italy one kingdom (1861; Rome, 1870) and created a German Empire (1871). The two revolutions met: workers used the language of
 rights to demand the vote, as the Chartists did, and Bismarck's insurance laws were made for a German
 Empire that was itself new in 1871.
 

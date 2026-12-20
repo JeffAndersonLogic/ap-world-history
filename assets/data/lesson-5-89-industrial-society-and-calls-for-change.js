@@ -77,12 +77,12 @@ window.BEHISTORICAL_LESSON = {
       theme: "Social Interactions and Organization"
     },
     {
-      criteria: "I can name challenges of rapid urbanization with a detail, and explain how one union, workers' party, or reform (political, social, educational, or urban) answered a problem of industrial life, and who pushed it.",
+      criteria: "I can name a challenge of rapid urbanization with a detail, and explain how one union, workers' party, or reform (political, social, educational, or urban) answered a problem of industrial life, and who pushed it.",
       kc: "KC-5.1.VI.C; KC-5.1.V.A; KC-5.1.V.D",
       theme: "Social Interactions and Organization"
     },
     {
-      criteria: "I can write a claim that judges how much industrialization changed life for working families, and support it with one change in daily life, one response to it, one continuity, and an explanation of how my evidence connects.",
+      criteria: "I can write a claim that judges how much industrialization changed life for working families, and support it with one challenge of city life, one response to it, one continuity in the ladder of rank or women's lives, and an explanation of how my evidence connects.",
       kc: "Unit 5: Learning Objective K; KC-5.1",
       theme: "Continuity and Change"
     }
@@ -227,7 +227,7 @@ window.BEHISTORICAL_LESSON = {
           "**How fast:** Manchester had about 23,000 people in a count of 1773, about 70,000 at the first national census in 1801, and more than 300,000 by 1851, counting the larger borough. That year's census found, for the first time, more than half the people of England and Wales living in towns.",
           "**Six challenges:** pollution (coal smoke, waste in the rivers); poverty (wages that barely paid the rent); housing shortages (families in one room or a cellar); insufficient infrastructure (no sewers or clean water); public health crises (cholera killed about 53,000 people in England and Wales in 1848 and 1849); and increased crime (more people were charged with crimes until the early 1840s, though the numbers also rose because towns set up police).",
           "**Standards of living:** in the 1840s a baby born in Manchester could expect to live only about 25 to 28 years, against about 40 to 42 for England and Wales as a whole. The averages are pulled down by the many babies and young children who died.",
-          "**Not only Britain:** the College Board ties these challenges to \"global capitalism.\" Manhattan grew from about 515,000 people in 1850 to about 1.4 million in 1890, many of them immigrants. In his 1890 book, the reporter Jacob Riis printed his flash photograph of a room \"not thirteen feet either way\" where twelve men and women slept, for \"five cents a spot.\""
+          "**Not only Britain:** the College Board ties these challenges to \"global capitalism.\" Manhattan grew from about 515,000 people in 1850 to about 1.4 million in 1890, many of them immigrants. In his 1890 book, the reporter Jacob Riis printed a picture made from his flash photograph of a room \"not thirteen feet either way\" where twelve men and women slept, for \"five cents a spot.\""
         ],
         image: {
           title: "\"A Court for King Cholera,\" Punch, 1852",
@@ -260,7 +260,7 @@ window.BEHISTORICAL_LESSON = {
           "**Social:** the Factory Act of 1833 banned children under nine from most textile mills and sent inspectors to check; the Mines Act of 1842 stopped women, girls, and boys under ten from working inside mines.",
           "**Educational:** the Education Act of 1870 set up public elementary schools where church schools were not enough; from 1880 children had to attend.",
           "**Urban:** after the \"Great Stink\" of the hot summer of 1858, when the River Thames, which carried London's sewage, smelled foul, London's engineer Joseph Bazalgette built a huge system of new sewers.",
-          "**A government reforms to defeat its critics:** Germany's chancellor, Otto von Bismarck, banned the socialists in 1878, then gave workers health insurance (1883), insurance for injuries at work (1884), and pensions for old age and disability (1889), hoping in part to win workers away from the socialists."
+          "**A government reforms to defeat its critics:** Germany's chancellor, Otto von Bismarck, banned socialist groups, meetings, and newspapers in 1878 (socialists could still run for election), then gave workers health insurance (1883), insurance for injuries at work (1884), and pensions for old age and disability (1889), hoping in part to win workers away from the socialists."
         ],
         image: {
           title: "\"Capital and Labour,\" Punch, 1843",
@@ -289,9 +289,9 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "**Measure it:** to judge how much something changed, ask how big the change was, how far it reached (to which places and which people), and what kept going beside it.",
           "**For working families in industrial cities, a great deal changed:** where they lived, where and how long they worked, and, by 1900, their unions, votes, schools, and sewers. In Britain, one careful estimate finds that working families' standard of living rose by less than 15 percent from the 1780s to the 1850s; most historians agree it grew much faster from about 1860 to 1900.",
-          "**Much kept going:** the ladder of rank was still a ladder, many city workers were still poor in 1900, and women still could not vote in national elections almost anywhere. Most of the world's people still farmed: in India, the census of 1901 found about two-thirds of the people living by farming.",
+          "**Much kept going:** the ladder of rank was still a ladder, many city workers were still poor in 1900, and women could vote in national elections almost nowhere. Most of the world's people still farmed: in India, the census of 1901 found about two-thirds of the people living by farming.",
           "**Railroads, steamships, and the telegraph** reached the interiors of continents and led to more trade and migration: about 55 million Europeans moved to the Americas and Australia between 1850 and 1914, and migrants filled cities such as New York.",
-          "**Not every change was industry's:** Enlightenment thinkers used reason to question old traditions, including the church's role in public life, and argued for natural rights and a social contract between rulers and the ruled. Those ideas came before the revolutions of 1775 to 1826, which built new nation-states, and nationalism joined Italy (1861) and Germany (1871) into new states. The two revolutions met: workers used the language of rights to demand the vote, as the Chartists did, and Bismarck's insurance laws were made for a German Empire that was itself new in 1871."
+          "**Not every change was industry's:** Enlightenment thinkers used reason to question old traditions, including the church's role in public life, and argued for natural rights and a social contract between rulers and the ruled. Those ideas came before the revolutions of 1775 to 1826, which built new nation-states, and nationalism made most of Italy one kingdom in 1861 (Rome joined in 1870) and created a German Empire in 1871. The two revolutions met: workers used the language of rights to demand the vote, as the Chartists did, and Bismarck's insurance laws were made for a German Empire that was itself new in 1871."
         ],
         image: {
           title: "The Chartist Meeting on Kennington Common, 1848",
@@ -332,7 +332,7 @@ window.BEHISTORICAL_LESSON = {
     text: "The history of all hitherto existing society is the history of class struggles. Freeman and slave, patrician and plebeian, lord and serf, guild-master and journeyman, in a word, oppressor and oppressed, stood in constant opposition to one another ...<br><br>Society as a whole is more and more splitting up into two great hostile camps, into two great classes directly facing each other ...<br><br>In this sense, the theory of the Communists may be summed up in the single sentence: Abolition of private property. ...<br><br>The Communists disdain to conceal their views and aims. They openly declare that their ends can be attained only by the forcible overthrow of all existing social conditions. Let the ruling classes tremble at a Communistic revolution. The proletarians have nothing to lose but their chains. They have a world to win. Working Men of All Countries, Unite!<br><br><em>Words to know: hitherto existing means up to now; patrician and plebeian were rich and common citizens of ancient Rome; a journeyman was a skilled worker employed by a master; hostile means enemy; abolition means ending; disdain to conceal means refuse to hide; forcible overthrow means overthrow by force.</em>",
     questions: [
       "Point of view and purpose: why would a small group of radicals want its ideas written down and printed for workers? Quote one line that shows what the authors wanted their readers to do.",
-      "Historical situation: the Manifesto says society is splitting into \"two great classes.\" Name the two classes Marx meant (use the words to know). Using the lesson, explain how what Engels saw in Manchester, a city that grew from about 23,000 people in 1773 to more than 300,000 by 1851, might help explain that claim. Then name one group in the lesson's new middle class, such as clerks or doctors, that does not fit neatly into Marx's two camps.",
+      "Historical situation: the Manifesto says society is splitting into \"two great classes.\" Name the two classes Marx meant (use the words to know). Using the lesson, explain how what Engels saw in Manchester, a city that grew from about 23,000 people in 1773 to more than 300,000 by 1851, might help explain that claim. Then name one group in the lesson's new middle class that does not fit neatly into Marx's two camps.",
       "Using the lesson, explain how British workers mostly answered the problems of industrial life by 1900: give one union, workers' party, or reform with a detail. Then say whether that answer fits the Manifesto's call for \"forcible overthrow,\" and why or why not."
     ]
   },

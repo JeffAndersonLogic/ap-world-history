@@ -875,7 +875,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "steps": [
           {
             "label": "Joined",
-            "text": "Italy, 1861. The German Empire, 1871."
+            "text": "Most of Italy, 1861 (Rome, 1870). The German Empire, 1871."
           },
           {
             "label": "Pulled away",
@@ -884,7 +884,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "label": "They met",
             "key": true,
-            "text": "Prussia's railways helped it unite Germany; Japan built mills to make the nation strong."
+            "text": "Prussia's railways helped unite Germany; Japan built mills to strengthen the nation."
           }
         ],
         "visual": {

@@ -377,7 +377,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "In the 1840s, a baby born in Manchester could expect to live only about 25 to 28 years, against about 40 to 42 for England and Wales as a whole. The averages are pulled down by the many babies and young children who died. And it was not only Britain. The same thing happened wherever global trade and industry drew people in. Manhattan, in New York, grew from about 515,000 people in 1850 to about 1.4 million in 1890, many of them immigrants. In his 1890 book, the reporter Jacob Riis printed his flash photograph of a room \"not thirteen feet either way\" where twelve men and women slept, paying \"five cents a spot.\""
+            "html": "In the 1840s, a baby born in Manchester could expect to live only about 25 to 28 years, against about 40 to 42 for England and Wales as a whole. The averages are pulled down by the many babies and young children who died. And it was not only Britain. The same thing happened wherever global trade and industry drew people in. Manhattan, in New York, grew from about 515,000 people in 1850 to about 1.4 million in 1890, many of them immigrants. In his 1890 book, the reporter Jacob Riis printed a picture made from his flash photograph of a room \"not thirteen feet either way\" where twelve men and women slept, paying \"five cents a spot.\""
           },
           {
             "type": "p",
@@ -423,7 +423,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "Some governments reformed to defeat their critics. In Germany, Otto von Bismarck, the chancellor, banned the socialists in 1878. Then he gave workers health insurance (1883), insurance for injuries at work (1884), and pensions for old age and disability (1889), hoping in part to win workers away from the socialists."
+            "html": "Some governments reformed to defeat their critics. In Germany, Otto von Bismarck, the chancellor, banned socialist groups, meetings, and newspapers in 1878, though socialists could still run for election. Then he gave workers health insurance (1883), insurance for injuries at work (1884), and pensions for old age and disability (1889), hoping in part to win workers away from the socialists."
           },
           {
             "type": "p",
@@ -450,7 +450,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "Railroads, steamships, and the telegraph had reached the interiors of continents, and trade and migration grew: about 55 million Europeans moved to the Americas and Australia between 1850 and 1914, and many of them filled cities such as New York. But not every big change of these years was industry's. Enlightenment thinkers used reason to question old traditions, including the role of religion in public life, and argued that people are born with natural rights and that government is a social contract. Those ideas came before the revolutions of 1775 to 1826, which built new nation-states. Nationalism, a new loyalty to the nation, joined Italy into one kingdom in 1861 and created a German Empire in 1871. The two revolutions met. Workers used the language of rights to demand the vote, as the Chartists did, and Bismarck's insurance laws were made for a German Empire that was itself new in 1871."
+            "html": "Railroads, steamships, and the telegraph had reached the interiors of continents, and trade and migration grew: about 55 million Europeans moved to the Americas and Australia between 1850 and 1914, and many of them filled cities such as New York. But not every big change of these years was industry's. Enlightenment thinkers used reason to question old traditions, including the role of religion in public life, and argued that people are born with natural rights and that government is a social contract. Those ideas came before the revolutions of 1775 to 1826, which built new nation-states. Nationalism, a new loyalty to the nation, made most of Italy one kingdom in 1861 (Rome joined in 1870) and created a German Empire in 1871. The two revolutions met. Workers used the language of rights to demand the vote, as the Chartists did, and Bismarck's insurance laws were made for a German Empire that was itself new in 1871."
           },
           {
             "type": "p",

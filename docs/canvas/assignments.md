@@ -3530,8 +3530,8 @@ block so the short name can be written from them, not guessed at here.
                 <ul style="margin: 0 0 0 18px; padding: 0; font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif; font-size: 15px; line-height: 1.5; color: #151718;">
                     <li style="margin: 0 0 6px 0;">I can name the two new classes and say where each one's place came from, and explain why working-class women and children earned wages while middle-class women were increasingly kept to the home, with a detail for each class.</li>
                     <li style="margin: 0 0 6px 0;">I can explain what socialism meant and what Marx predicted and called communism, and explain what pushed the Ottoman or Qing government to modernize, with one reform and one person or group who resisted it.</li>
-                    <li style="margin: 0 0 6px 0;">I can name challenges of rapid urbanization with a detail, and explain how one union, workers' party, or reform (political, social, educational, or urban) answered a problem of industrial life, and who pushed it.</li>
-                    <li style="margin: 0 0 6px 0;">I can write a claim that judges how much industrialization changed life for working families, and support it with one change in daily life, one response to it, one continuity, and an explanation of how my evidence connects.</li>
+                    <li style="margin: 0 0 6px 0;">I can name a challenge of rapid urbanization with a detail, and explain how one union, workers' party, or reform (political, social, educational, or urban) answered a problem of industrial life, and who pushed it.</li>
+                    <li style="margin: 0 0 6px 0;">I can write a claim that judges how much industrialization changed life for working families, and support it with one challenge of city life, one response to it, one continuity in the ladder of rank or women's lives, and an explanation of how my evidence connects.</li>
                 </ul>
             </td>
         </tr>

@@ -100,3 +100,24 @@ History, 4 findings:
 4. Slide 21's notes gave "May 1883" for health insurance, the Reichstag vote, beside law dates for 1884 and 1889. **Fixed**: "June 1883 (passed by the Reichstag on 31 May)."
 
 Checked and supported by the history reviewer: every quotation (Manifesto 1888, Engels 1887, Beeton, Riis), Feinstein's estimate, Tsurumi's 62 percent, the Kilburn and Punch credits, the Housing Commission's facts, and the joining sentences. Not verifiable online: the Whellan directory sentence (inherited, VERIFIED in the 5.8 ledger from the 1853 copy).
+
+### Pass 2 (2026-12-20): two fresh reviewers on a recaptured packet
+
+Page truth, 7 findings:
+
+1. Checkpoint 2 displayed objective J (social hierarchies) without assessing it. **Fixed**: step 4 now asks for one thing that kept going in the ladder of rank or in women's lives. Success Criteria 3 and 4 now match the prompt's "a challenge" and its parts.
+2. Lecture card 6's "could not vote ... almost anywhere" was a double negative that read against the reading. **Fixed** to the reading's "could vote in national elections almost nowhere."
+3. Primary Source question 2 named its own answer ("such as clerks or doctors"). **Fixed**: removed.
+4. Slide 15 (the 2.B model) shows what each Manchester source says. **Rejected**: those are the quotations the Skill Builder itself prints in full; the model gives no purpose, audience or judgment, which is the task.
+5. The retelling table's Cities row is a challenge, a response and a continuity. **Rejected**, as in pass 1: the retelling slide is required, carries no claim, connection or detail beyond retrieval, and Checkpoint 2 now requires the continuity from the ladder or women's lives, which the row does not supply. The speaker note no longer calls it "exactly what Checkpoint 2 asks for."
+6. "About 55 million Europeans, 1850 to 1914" might be a 1846 to 1940 figure. **Rejected**: inherited from the 5.5 ledger (Hatton and Williamson, VERIFIED), and the pass 2 history reviewer confirmed it independently.
+7. Slide 29's "They met" row clipped its box in the brand fonts. **Fixed**: shortened.
+
+History, 3 findings plus 1 caution:
+
+1. "Bismarck banned the socialists in 1878" read against the party winning most votes in 1890; the law banned groups, meetings and newspapers, not candidates. **Fixed** on the reading, lecture card 4 and the story.
+2. "Joined Italy into one kingdom in 1861" overstated: Venetia joined in 1866 and Rome in 1870. **Fixed** on the reading, lecture card 6, slide 29 ("Most of Italy, 1861 (Rome, 1870)") and the story.
+3. Manchester "about 23,000" in 1773: the count gives 24,386 for the township, of whom all but 1,905 (about 22,500) lived in the town. **Rejected**: "about 23,000" is the town figure rounded, as the 5.9 ledger records, and a secondary source gives 23,000; the growth claim is unaffected.
+4. Caution: whether the 1890 book printed the Bayard Street plate as a photograph or a drawing made from it. **Narrowed**: "printed a picture made from his flash photograph."
+
+Trend: pass 1 found 14 (two significant: Checkpoint 2 not assessing a displayed target, a wrong parliament date on four surfaces); pass 2 found 10, of which 6 were supported, all small (one target clause, wording, one overstatement of Italian unification, one layout clip). Pass 3 follows.
