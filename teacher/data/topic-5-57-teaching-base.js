@@ -1110,7 +1110,7 @@ window.BEHISTORICAL_TEACHING = {
       "eyebrow": "IV · Longer Reach · More Trade, More Migration",
       "kc": "KC-5.1.IV",
       "title": "More trade. More migration.",
-      "footer": "Why people moved, and what they found, is Unit 6.",
+      "footer": "Many of the Asian migrants later went home. Why people moved is Unit 6.",
       "template": {
         "steps": [
           {
@@ -1128,7 +1128,7 @@ window.BEHISTORICAL_TEACHING = {
           {
             "label": "Asia",
             "key": true,
-            "text": "**29 million** Indians, **19 million** Chinese: to Southeast Asia and the Indian Ocean rim, 1846 to 1940; many later went home."
+            "text": "**29 million** Indians, **19 million** Chinese: to Southeast Asia and the Indian Ocean rim, 1846 to 1940."
           }
         ]
       },
@@ -1267,7 +1267,7 @@ window.BEHISTORICAL_TEACHING = {
       "eyebrow": "V · New Rules for Trade · Others Follow, for a While",
       "kc": "KC-5.1.III.A",
       "title": "Others followed, for a while.",
-      "footer": "Cheap grain by rail and ship, and a slump for its iron makers, pushed Germany back to tariffs in 1879. Britain kept free trade.",
+      "footer": "Cheap grain and an iron slump pushed Germany back to tariffs in 1879; Britain kept free trade.",
       "template": {
         "range": [
           1840,
@@ -1381,7 +1381,7 @@ window.BEHISTORICAL_TEACHING = {
         "before": {
           "tag": "Before",
           "items": [
-            "Limited liability only by a charter or an Act of Parliament, one company at a time",
+            "Limited liability only by an Act or a charter, one company at a time",
             "Most businesses: a family or a few partners",
             "A partner could lose his house"
           ]
