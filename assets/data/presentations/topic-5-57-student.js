@@ -37,12 +37,10 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "template": {
         "place": "top",
         "visual": {
-          "url": "../assets/images/topics/5-5/currier-ives-lightning-express-1874.jpg",
-          "alt": "A color print of two black steam locomotives with red cowcatchers pulling out side by side from a busy station, smoke pouring from their stacks; behind them red and yellow freight and mail cars marked From Ocean to Ocean, Through to the Pacific and U.S. Mail, and a river and bridge in the distance",
-          "credit": "Currier & Ives, American Railroad Scene: Lightning Express Trains Leaving the Junction, color lithograph, 1874 · Library of Congress · Public domain",
-          "ratio": 1.678,
-          "position": "50% 55%",
-          "tagPos": "bl"
+          "ai": true,
+          "url": "../assets/images/topics/5-5/factory-city-from-the-hills-reconstruction.jpg",
+          "alt": "A reconstruction: from a grassy hillside a barefoot girl in a shawl and a younger boy, with two goats beside them, look down on a brick factory city where dozens of tall chimneys pour black smoke into a golden sky, a steam train crosses a stone viaduct over the river, and rows of small brick houses crowd around two churches",
+          "position": "50% 60%"
         }
       }
     },
@@ -318,35 +316,41 @@ window.BEHISTORICAL_STUDENT_DECK = {
       }
     },
     {
-      "kind": "split-mirror",
+      "kind": "split-scenes",
       "eyebrow": "IV · Longer Reach · Ships and Wires",
       "title": "Goods and people by steamship. News by wire.",
       "footer": "Before the electric telegraph, long-distance news mostly traveled as fast as a horse or a ship.",
       "kc": "KC-5.1.IV",
       "template": {
         "left": {
-          "name": "Steamships"
+          "name": "Steamships",
+          "items": [
+            "**Before:** sail, Norway to America, about 53 days (whole trip)",
+            "**After:** steam, England to America, about two weeks (crossing only, 1860s)",
+            "**Reach:** Suez Canal, 1869; steamboats up rivers"
+          ],
+          "visual": {
+            "ai": true,
+            "url": "../assets/images/topics/5-5/great-eastern-laying-cable-reconstruction.jpg",
+            "alt": "A reconstruction, seen from above: a huge black iron ship with six masts, three smoking funnels and a great paddle wheel on its side steams across a gray ocean, a thin cable running from its stern down into the water, with two smaller steamships in the distance",
+            "position": "50% 58%"
+          }
         },
         "right": {
-          "name": "The telegraph"
-        },
-        "rows": [
-          {
-            "label": "Before",
-            "left": "Sail, Norway to America: about 53 days (whole trip)",
-            "right": "A letter: as fast as the ship carrying it"
-          },
-          {
-            "label": "After",
-            "left": "Steam, England to America: about two weeks (crossing only, 1860s)",
-            "right": "A message along a wire: minutes"
-          },
-          {
-            "label": "Reach",
-            "left": "Suez Canal, 1869: mostly steamships; steamboats up rivers",
-            "right": "Morse, 1844; across the Atlantic, 1866; to Bombay, 1870"
+          "name": "The telegraph",
+          "items": [
+            "**Before:** a letter, as fast as the ship carrying it",
+            "**After:** a message along a wire, minutes",
+            "**Reach:** Morse, 1844; across the Atlantic, 1866; to Bombay, 1870"
+          ],
+          "visual": {
+            "url": "../assets/images/topics/5-5/great-eastern-atlantic-cable-1866.jpg",
+            "alt": "An engraving of the same ship, a huge iron steamship with six masts, four funnels and American and British flags, beside a smaller ship with three masts at the left, while men in rowing boats wave in the foreground",
+            "credit": "Illustrated London News, 14 July 1866 · Library of Congress · Public domain",
+            "ratio": 1.357,
+            "position": "50% 60%"
           }
-        ]
+        }
       }
     },
     {
@@ -415,44 +419,40 @@ window.BEHISTORICAL_STUDENT_DECK = {
       }
     },
     {
-      "kind": "timeline",
+      "kind": "cine-lower",
       "eyebrow": "V · New Rules for Trade · The Change",
       "title": "Britain changes its rules.",
       "footer": "Seventy years passed between Smith's book and Britain's repeal of the Corn Laws.",
       "kc": "KC-5.1.III.A",
       "template": {
-        "range": [
-          1810,
-          1865
-        ],
-        "tick": 10,
-        "events": [
+        "beats": [
           {
-            "year": 1815,
             "label": "1815",
             "text": "Corn Law: foreign wheat banned unless prices are high"
           },
           {
-            "year": 1838,
             "label": "1838",
             "text": "Manchester campaign begins (later the Anti-Corn Law League)"
           },
           {
-            "year": 1845,
             "label": "1845",
             "text": "Famine begins in Ireland"
           },
           {
-            "year": 1846,
             "label": "1846",
             "text": "Parliament repeals the Corn Laws"
           },
           {
-            "year": 1860,
             "label": "1860",
             "text": "Britain ends its tariffs on factory goods"
           }
-        ]
+        ],
+        "visual": {
+          "ai": true,
+          "url": "../assets/images/topics/5-7/big-loaf-little-loaf-reconstruction.jpg",
+          "alt": "A reconstruction: in a packed square of brick buildings and factory chimneys, two workmen in flat caps hold up loaves of bread on tall poles, one loaf huge and one tiny, while a man in a dark coat speaks from a wooden platform and people watch from windows and rooftops",
+          "position": "50% 0%"
+        }
       }
     },
     {
@@ -556,15 +556,12 @@ window.BEHISTORICAL_STUDENT_DECK = {
       }
     },
     {
-      "kind": "case-file",
+      "kind": "scene-case",
       "eyebrow": "VI · New Money, Bigger Business · A Bank Across Borders",
       "title": "A bank built for trade with China.",
       "kc": "KC-5.1.III.B",
       "template": {
-        "tag": "Bank",
-        "place": "Hong Kong",
-        "date": "1865",
-        "rows": [
+        "steps": [
           {
             "label": "Who",
             "text": "**Thomas Sutherland**, a Scot working for a shipping firm, with a committee of merchant firms"
@@ -575,14 +572,19 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "Where",
-            "text": "Hong Kong in March; **Shanghai** a month later; **London** that July; 16 countries and territories by 1900"
+            "text": "**Hong Kong**, March 1865; **Shanghai** a month later; **London** that July; 16 countries and territories by 1900"
           },
           {
             "label": "Shadow",
-            "text": "One founding firm, Dent and Company, had grown rich **trading opium** into China (Unit 6)"
+            "text": "One founding firm, Dent and Company, grew rich **trading opium** into China (Unit 6)"
           }
         ],
-        "proves": "Global trade needed banking that crossed borders, and the bank became a transnational business itself."
+        "proves": "Global trade needed banking that crossed borders, and the bank became a transnational business itself.",
+        "visual": {
+          "ai": true,
+          "url": "../assets/images/topics/5-7/hong-kong-harbor-silver-reconstruction.jpg",
+          "alt": "A reconstruction: on a stone balcony with white arches, a Chinese merchant in a long blue robe and a European merchant in a black coat stand side by side looking over a harbor at sunset, crowded with Chinese junks, sailing ships and a steamship, below green hills; behind them an open wooden chest overflows with silver coins"
+        }
       }
     },
     {
@@ -655,35 +657,31 @@ window.BEHISTORICAL_STUDENT_DECK = {
       }
     },
     {
-      "kind": "split-mirror",
+      "kind": "scene-case",
       "eyebrow": "VII · Cheaper Goods, for Some · For Some",
       "title": "Living standards rose, for some.",
       "footer": "The College Board's words are exact: standards of living rose \"for some.\"",
       "kc": "KC-5.1",
       "template": {
-        "left": {
-          "name": "Gained"
-        },
-        "right": {
-          "name": "Gained less"
-        },
-        "rows": [
+        "steps": [
           {
             "label": "Which years",
-            "left": "British working families, much faster from about 1860",
-            "right": "British working families, 1780s to 1850s: under 15 percent, by one estimate"
+            "text": "British working families: **under 15 percent** better off, 1780s to 1850s, by one estimate; **much faster** from about 1860"
           },
           {
             "label": "Who made the goods",
-            "left": "Factory owners and investors",
-            "right": "Many who grew the cotton, palm oil and tea (Unit 6)"
+            "text": "**Gained:** factory owners and investors. **Gained less:** many who grew the cotton, palm oil and tea (Unit 6)"
           },
           {
             "label": "In the cities",
-            "left": "Families with steady wages",
-            "right": "Many of the city poor (Topic 5.9)"
+            "text": "**Gained:** families with steady wages. **Gained less:** many of the city poor (Topic 5.9)"
           }
-        ]
+        ],
+        "visual": {
+          "ai": true,
+          "url": "../assets/images/topics/5-7/paris-department-store-reconstruction.jpg",
+          "alt": "A reconstruction: a woman in a worn shawl with a bundle on her arm and a small child stand outside in the rain, looking through tall open doors into a glowing department store, where well-dressed shoppers walk among counters, hanging fabrics and a grand staircase under a glass dome"
+        }
       }
     },
     {

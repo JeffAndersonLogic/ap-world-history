@@ -533,6 +533,126 @@
       "rationale": "Jeff uploaded it on 2026-10-30 (JeffAndersonLogic-patch-25) for Topic 4.8, into the 4-4 folder by mistake. An unshipped session (claude/sharp-pasteur-uag20v) proposed it for the 4.8 landing slide, replacing the Cieza woodcut there. Saved here on 2026-12-03 at Jeff's request so that branch can be deleted; not yet placed.",
       "status": "held",
       "placements": []
+    },
+    {
+      "path": "assets/images/topics/5-5/factory-city-from-the-hills-reconstruction.jpg",
+      "blobSha": "c5a5f24220d6bf8212fe51c8191bb9135c41d7f9",
+      "reviewedAt": "2026-12-23",
+      "classification": "ai-reconstruction",
+      "dimensions": {
+        "width": 1344,
+        "height": 756
+      },
+      "metadataCheck": "C2PA manifest present (Google). No visible generator mark.",
+      "observedSubject": "Two barefoot children and two goats on a hillside above a brick factory city with smoking chimneys, a steam train on a viaduct, a river and two churches.",
+      "limits": "AI generated: a scene-setter, never evidence and never in the Evidence Lab. No real city is shown; the layout echoes William Wyld, Manchester from Kersal Moor (1852).",
+      "rationale": "Jeff uploaded it on 2026-12-23 and asked for it in the 5.5 + 5.7 deck.",
+      "status": "placed",
+      "placements": [
+        {
+          "topic": "5.57",
+          "teacherSlide": 3,
+          "phase": "question",
+          "template": "frame-subtitle",
+          "purpose": "Opens the deck: a world that runs on growing things looks down on one that runs on coal. Replaces the Currier & Ives Lightning Express print, which stays on the 5.5 deck."
+        }
+      ]
+    },
+    {
+      "path": "assets/images/topics/5-5/great-eastern-laying-cable-reconstruction.jpg",
+      "blobSha": "c2001d7643a448d14acdc7a63f4039ef70f8aa18",
+      "reviewedAt": "2026-12-23",
+      "classification": "ai-reconstruction",
+      "dimensions": {
+        "width": 1344,
+        "height": 756
+      },
+      "metadataCheck": "C2PA manifest present (Google). No visible generator mark.",
+      "observedSubject": "A black iron ship with six masts, three funnels and side paddle wheels, a cable trailing from its stern, two steamships in the distance.",
+      "limits": "AI generated: a scene-setter, never evidence and never in the Evidence Lab. Three funnels where the 1866 print shows four; the teacher notes use the mismatch as a sourcing check.",
+      "rationale": "Jeff uploaded it on 2026-12-23 and asked for it in the 5.5 + 5.7 deck.",
+      "status": "placed",
+      "placements": [
+        {
+          "topic": "5.57",
+          "teacherSlide": 12,
+          "phase": "ships",
+          "template": "split-scenes",
+          "purpose": "Steamships side of the slide, beside the real 1866 engraving of the same ship on the telegraph side."
+        }
+      ]
+    },
+    {
+      "path": "assets/images/topics/5-7/big-loaf-little-loaf-reconstruction.jpg",
+      "blobSha": "a06ec4e938092298237bbff77af0bdb67b10b4ea",
+      "reviewedAt": "2026-12-23",
+      "classification": "ai-reconstruction",
+      "dimensions": {
+        "width": 1344,
+        "height": 756
+      },
+      "metadataCheck": "C2PA manifest present (Google). No visible generator mark.",
+      "observedSubject": "Two workmen hold a huge loaf and a tiny loaf on poles over a crowded brick square; a speaker on a platform; chimneys behind.",
+      "limits": "AI generated: a scene-setter, never evidence and never in the Evidence Lab. No particular town or day. Loaves on poles are documented (docs/TOPIC-5-57-CLAIM-LEDGER.md), but the real ones carried words.",
+      "rationale": "Jeff uploaded it on 2026-12-23 and asked for it in the 5.5 + 5.7 deck.",
+      "status": "placed",
+      "placements": [
+        {
+          "topic": "5.57",
+          "teacherSlide": 15,
+          "phase": "corn-laws",
+          "template": "cine-lower",
+          "purpose": "The free-trade campaign behind the five dates of the Corn Laws."
+        }
+      ]
+    },
+    {
+      "path": "assets/images/topics/5-7/hong-kong-harbor-silver-reconstruction.jpg",
+      "blobSha": "5ef91981b0b16dbd895e05a7b04e8ddb3e6d42f5",
+      "reviewedAt": "2026-12-23",
+      "classification": "ai-reconstruction",
+      "dimensions": {
+        "width": 1344,
+        "height": 756
+      },
+      "metadataCheck": "C2PA manifest present (Google). No visible generator mark.",
+      "observedSubject": "A Chinese merchant and a European merchant on an arcaded balcony above a harbor of junks, sailing ships and a steamship; an open chest of silver coins.",
+      "limits": "AI generated: a scene-setter, never evidence and never in the Evidence Lab. The men are nobody in particular; the buildings and the open chest are invented.",
+      "rationale": "Jeff uploaded it on 2026-12-23 and asked for it in the 5.5 + 5.7 deck.",
+      "status": "placed",
+      "placements": [
+        {
+          "topic": "5.57",
+          "teacherSlide": 19,
+          "phase": "hsbc",
+          "template": "scene-case",
+          "purpose": "The trade and the silver that a bank with offices in several ports served."
+        }
+      ]
+    },
+    {
+      "path": "assets/images/topics/5-7/paris-department-store-reconstruction.jpg",
+      "blobSha": "9b7dec7fd76dbee8b5f50f75ab468970e80c4dbd",
+      "reviewedAt": "2026-12-23",
+      "classification": "ai-reconstruction",
+      "dimensions": {
+        "width": 1344,
+        "height": 756
+      },
+      "metadataCheck": "C2PA manifest present (Google). No visible generator mark.",
+      "observedSubject": "A woman in a shawl and a child in the rain look through open doors into a department store with a grand staircase and glass dome.",
+      "limits": "AI generated: a scene-setter, never evidence and never in the Evidence Lab. Not a named store.",
+      "rationale": "Jeff uploaded it on 2026-12-23 and asked for it in the 5.5 + 5.7 deck.",
+      "status": "placed",
+      "placements": [
+        {
+          "topic": "5.57",
+          "teacherSlide": 22,
+          "phase": "for-some",
+          "template": "scene-case",
+          "purpose": "Goods inside, a poor family outside: \"for some.\""
+        }
+      ]
     }
   ]
 }

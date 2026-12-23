@@ -115,7 +115,7 @@ const DAY_PLANS = [
         minutes: 90,
         steps: [
           { activity: 'beready', label: 'BeReady', minutes: 4, slides: 'Deck, slide 2', what: 'Three prompts from memory (5.3, 4.5, 5.6), then the bridge: power and money, both scarce in 1750.' },
-          { activity: 'launch', label: 'The question and the road map', minutes: 2, slides: 'Deck, slides 3 and 4', what: 'Pose the question over the 1874 railroad print; show the seven sections.' },
+          { activity: 'launch', label: 'The question and the road map', minutes: 2, slides: 'Deck, slides 3 and 4', what: 'Pose the question over the picture of the factory city; show the seven sections.' },
           { activity: 'first10', label: 'First & 10 (Module 02)', minutes: 15, slides: 'Deck, slide 5', what: 'Students read "Power, Money, and Markets" and build one chain. It covers two topics, so it is longer than one topic\'s reading. Do not cut it.' },
           { activity: 'lecture', label: 'The story', minutes: 27, slides: 'Deck, slides 6 to 22', what: 'Power and new methods (slides 6 to 10), reach (11 to 13), new rules for trade (14 to 16), new money and bigger business (17 to 20), cheaper goods for some (21 and 22).' },
           { activity: 'retell', label: 'Retell, then both objectives in a sentence', minutes: 5, slides: 'Deck, slides 23 to 25', what: 'Students redraw the five-link chain; correct the myths here; then one sentence for each topic.' },

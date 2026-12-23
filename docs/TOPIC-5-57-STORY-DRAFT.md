@@ -294,9 +294,12 @@ preceded Germany's 1879 tariff; a railway cost more than a family could pay (5.7
 
 ## 10. Visual requirements per beat
 
-Every picture is already in the repository, verified by the 5.5 and 5.7 builds; no new picture is
-sourced. Question slide: the Currier & Ives Lightning Express (1874). Landing: the Liverpool dock fruit
-stands (1893). The rest reuse each original slide's picture.
+**Updated 2026-12-23: Jeff supplied five AI-generated reconstructions**, placed on the question
+slide (factory city), ships and wires (the Great Eastern, beside the real 1866 print of the same
+ship), the Corn Laws (big loaf, little loaf), HSBC (Hong Kong harbor) and "for some" (a Paris
+department store). Each is labeled on screen and none is used as evidence. The story and its claims
+did not change. The landing keeps the Liverpool dock fruit stands (1893), and every other slide
+reuses its original picture, verified by the 5.5 and 5.7 builds.
 
 ## 11. Calls made in this build (reported for Jeff to overrule)
 

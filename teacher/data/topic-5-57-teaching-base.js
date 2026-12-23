@@ -24,6 +24,9 @@
  * new. The original decks are untouched. Cut for time and kept on the
  * original decks: Jevons, the Bessemer practice, ranking the five
  * technologies, why "partly", and the stock exchanges print.
+ * Slides 3, 12, 15, 19 and 22 were rebuilt on 2026-12-23 around Jeff's five
+ * uploaded pictures (teacher/data/topic-5-57-presentation-assets.js). Their
+ * claims are unchanged; the layouts are ones that hold a picture.
  * Required modules (the pilot routine, Jeff 2026-12-19): 02, 05, 06, 08, 10.
  */
 window.BEHISTORICAL_TEACHING = {
@@ -294,8 +297,8 @@ window.BEHISTORICAL_TEACHING = {
       "minutes": 1,
       "slide": 3,
       "range": "4-5",
-      "teacher": "Real print: Currier and Ives, 1874",
-      "students": "Predict: who paid for this railroad, and what did it change about what people could buy?"
+      "teacher": "Reconstruction, not a source: AI generated",
+      "students": "Predict: who paid for the mills and the railroad in this picture, and what did they change about what people could buy?"
     },
     {
       "id": "roadmap",
@@ -612,17 +615,17 @@ window.BEHISTORICAL_TEACHING = {
       "notes": {
         "minutes": 1,
         "keys": [
-          "Real print: Currier and Ives, 1874",
-          "Freight cars: \"From Ocean to Ocean,\" \"U.S. Mail\"",
-          "Someone had to pay for every car and rail",
-          "Made to sell: idealized, not a photograph"
+          "Reconstruction, not a source: AI generated",
+          "Hill: goats, grass, bare feet; city: coal and steam",
+          "Train on the viaduct, smoke from every mill",
+          "Someone had to pay for all of it"
         ],
         "land": [
-          "The picture is a real print: Currier and Ives, American Railroad Scene: Lightning Express Trains Leaving the Junction, color lithograph, New York, 1874, drawn by Parsons and Atwater (Library of Congress, no known restrictions). Margins trimmed.",
-          "Look at the freight cars on the right: \"From Ocean to Ocean,\" \"Through to the Pacific,\" and a car marked \"U.S. Mail.\" Goods, people and news across a continent: 5.5. Now ask who paid for the engines, the cars and the track: 5.7.",
-          "A print made to sell, not a photograph: Currier and Ives sold cheap, cheerful prints of American life. The scene is idealized."
+          "The picture is an AI-generated historical reconstruction of a British factory city in the mid-1800s, not a photograph of a real place and not evidence. It sets up the day in one look.",
+          "Start on the hill: two children, goats and grass, a world that runs on things that grow. Then the valley: mills, coal smoke, a steam train on a viaduct. That is 5.5. Now ask who paid for the mills, the engine and the viaduct, and who bought what they made: 5.7.",
+          "The composition echoes a real painting students may know from Topic 5.3: William Wyld, Manchester from Kersal Moor, 1852, which also sets people and goats on a hill above the chimneys."
         ],
-        "ask": "Predict: who paid for this railroad, and what did it change about what people could buy?",
+        "ask": "Predict: who paid for the mills and the railroad in this picture, and what did they change about what people could buy?",
         "listenFor": "Any reasoned guess; return to it at the retelling slide."
       }
     },
@@ -1049,35 +1052,28 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       "phase": "ships",
-      "kind": "split-mirror",
+      "kind": "split-scenes",
       "eyebrow": "IV · Longer Reach · Ships and Wires",
       "kc": "KC-5.1.IV",
       "title": "Goods and people by steamship. News by wire.",
       "footer": "Before the electric telegraph, long-distance news mostly traveled as fast as a horse or a ship.",
       "template": {
         "left": {
-          "name": "Steamships"
+          "name": "Steamships",
+          "items": [
+            "**Before:** sail, Norway to America, about 53 days (whole trip)",
+            "**After:** steam, England to America, about two weeks (crossing only, 1860s)",
+            "**Reach:** Suez Canal, 1869; steamboats up rivers"
+          ]
         },
         "right": {
-          "name": "The telegraph"
-        },
-        "rows": [
-          {
-            "label": "Before",
-            "left": "Sail, Norway to America: about 53 days (whole trip)",
-            "right": "A letter: as fast as the ship carrying it"
-          },
-          {
-            "label": "After",
-            "left": "Steam, England to America: about two weeks (crossing only, 1860s)",
-            "right": "A message along a wire: minutes"
-          },
-          {
-            "label": "Reach",
-            "left": "Suez Canal, 1869: mostly steamships; steamboats up rivers",
-            "right": "Morse, 1844; across the Atlantic, 1866; to Bombay, 1870"
-          }
-        ]
+          "name": "The telegraph",
+          "items": [
+            "**Before:** a letter, as fast as the ship carrying it",
+            "**After:** a message along a wire, minutes",
+            "**Reach:** Morse, 1844; across the Atlantic, 1866; to Bombay, 1870"
+          ]
+        }
       },
       "notes": {
         "minutes": 1,
@@ -1089,7 +1085,8 @@ window.BEHISTORICAL_TEACHING = {
           "Pleiad up the Niger, 1854: quinine against malaria",
           "Morse 1844; Atlantic cable 1866; Bombay 1870",
           "\"Minutes,\" not \"seconds\"",
-          "1871: cables reach Hong Kong"
+          "1871: cables reach Hong Kong",
+          "Same ship twice: AI picture left, 1866 print right"
         ],
         "land": [
           "KC-5.1.IV: steamships and the telegraph made \"exploration, development, and communication possible in interior regions globally.\" The left side is exploration and development; the right side is communication.",
@@ -1097,7 +1094,8 @@ window.BEHISTORICAL_TEACHING = {
           "Suez: opened 17 November 1869. Sailing ships rarely used it, because the Red Sea's winds were hard to sail against, so it mostly served steamships and hastened the decline of sail (Max Fletcher, Journal of Economic History, 1958); Daudin, Morys and O'Rourke (2008) put it more absolutely, \"could only be used by steamships,\" which the slide narrows to \"mostly.\"",
           "Up rivers, into the interior: in 1854 the steamer Pleiad went up the Niger and far up the Benue, about 250 miles beyond earlier explorers, with no deaths among its crew, who took quinine every day against malaria (William Balfour Baikie's expedition; British Society for the History of Medicine). What European empires did with that reach is Unit 6.",
           "Telegraph: Samuel Morse sent \"What hath God wrought?\" from the Capitol in Washington to Baltimore on 24 May 1844 (Library of Congress). The 1858 Atlantic cable worked only a few weeks; the Great Eastern landed a working cable at Heart's Content, Newfoundland, on 27 July 1866 (IET Archives). That cable failed in 1872, but from 1866 there was always at least one cable working, so say \"cables carried messages without a lasting break,\" not \"one cable lasted.\" The Red Sea cable reached Bombay in 1870. \"Minutes,\" not \"seconds\": early cables were slow (Queen Victoria's 1858 message took about 16 hours to send).",
-          "Add one date the 5.5 deck did not need: in 1871 telegraph cables reached Hong Kong, joining it to Shanghai and, through Singapore and Bombay, to London (Gwulo; atlantic-cable.com). Section VI's bank in Hong Kong was founded in 1865, six years before the cables arrived; from 1871 it could use wires like these."
+          "Add one date the 5.5 deck did not need: in 1871 telegraph cables reached Hong Kong, joining it to Shanghai and, through Singapore and Bombay, to London (Gwulo; atlantic-cable.com). Section VI's bank in Hong Kong was founded in 1865, six years before the cables arrived; from 1871 it could use wires like these.",
+          "The pictures show one ship, the Great Eastern. On the left is an AI-generated reconstruction of it paying out the cable over the stern; on the right is a real print from the Illustrated London News, 14 July 1866, as it left Sheerness with the Atlantic cable on board (Library of Congress). Count the funnels: the reconstruction has three, the print shows four. When they disagree, trust the print. It is a quick lesson in why a reconstruction is not evidence."
         ],
         "ask": "Which one changes trade more: faster ships, or faster news?",
         "listenFor": "Either can be argued: ships move the goods, but news lets a merchant know the price before he ships. The best answers say they worked together.",
@@ -1201,40 +1199,30 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       "phase": "corn-laws",
-      "kind": "timeline",
+      "kind": "cine-lower",
       "eyebrow": "V · New Rules for Trade · The Change",
       "kc": "KC-5.1.III.A",
       "title": "Britain changes its rules.",
       "footer": "Seventy years passed between Smith's book and Britain's repeal of the Corn Laws.",
       "template": {
-        "range": [
-          1810,
-          1865
-        ],
-        "tick": 10,
-        "events": [
+        "beats": [
           {
-            "year": 1815,
             "label": "1815",
             "text": "Corn Law: foreign wheat banned unless prices are high"
           },
           {
-            "year": 1838,
             "label": "1838",
             "text": "Manchester campaign begins (later the Anti-Corn Law League)"
           },
           {
-            "year": 1845,
             "label": "1845",
             "text": "Famine begins in Ireland"
           },
           {
-            "year": 1846,
             "label": "1846",
             "text": "Parliament repeals the Corn Laws"
           },
           {
-            "year": 1860,
             "label": "1860",
             "text": "Britain ends its tariffs on factory goods"
           }
@@ -1248,13 +1236,15 @@ window.BEHISTORICAL_TEACHING = {
           "1838: Manchester campaign; the League, 1839",
           "1845: famine in Ireland",
           "1846: repeal; Peel's party splits",
-          "1860: tariffs on factory goods end"
+          "1860: tariffs on factory goods end",
+          "Big loaf: free trade. Little loaf: Corn Laws"
         ],
         "land": [
           "The Corn Laws (\"corn\" meant grain) kept grain prices, and landowners' rents, high. The Importation Act of 1815 did not tax grain: it banned foreign wheat until the British price reached 80 shillings a quarter. The Importation of Corn Act of 1828 replaced the ban with a sliding tariff, highest when British prices were low, which Peel lowered in 1842 (Wikipedia, \"Corn Laws\": the laws at first worked by \"forbidding importation below a set price\"). Landowners filled Parliament.",
           "In September 1838 factory owners and merchants in Manchester formed an Anti-Corn Law Association, which led in 1839 to the national Anti-Corn Law League, led by Richard Cobden and John Bright (EBSCO; Encyclopedia.com). Its arguments: cheap bread for workers, and countries that sold grain to Britain would buy British cloth.",
           "In 1845 potato blight brought famine to Ireland. The historian Charles Read: the famine \"contributed to Peel's decision that the Corn Laws should be repealed.\" Peel's bill cut the duty step by step until 1 February 1849, then left a duty of one shilling a quarter (the bill as printed in The Spectator, 14 March 1846). It passed the Commons in May 1846; most of Peel's own party voted against him, and the party split.",
-          "By 1860: under the treaty with France, Britain swept away \"the duties on all manufactured goods\" (Encyclopaedia Britannica, 1911), keeping a few taxes, such as those on tea, sugar and wine, mainly to raise money (The Spectator, February 1860)."
+          "By 1860: under the treaty with France, Britain swept away \"the duties on all manufactured goods\" (Encyclopaedia Britannica, 1911), keeping a few taxes, such as those on tea, sugar and wine, mainly to raise money (The Spectator, February 1860).",
+          "The picture is an AI-generated reconstruction of a free-trade rally, not a source, and no particular town or day. The loaves are real history: in the early 1840s workers in a branch of the Anti-Corn Law League marched with a small loaf marked \"Taxed Loaf\" and a large one marked \"Untaxed Loaf\" on poles (Konishi, \"Free Trade without Words,\" History, 2023), and \"Big Loaf or Little Loaf?\" was a cry of the 1841 election (The Peel Web). Chartists carried loaves of their own, with a different message. The real loaves carried words; these do not, so ask students what each one stands for."
         ],
         "ask": "Which date is the turning point, and why that one?",
         "listenFor": "1846: the repeal. Some may argue 1860, when the change reached factory goods. Both are defensible with evidence.",
@@ -1427,15 +1417,12 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       "phase": "hsbc",
-      "kind": "case-file",
+      "kind": "scene-case",
       "eyebrow": "VI · New Money, Bigger Business · A Bank Across Borders",
       "kc": "KC-5.1.III.B",
       "title": "A bank built for trade with China.",
       "template": {
-        "tag": "Bank",
-        "place": "Hong Kong",
-        "date": "1865",
-        "rows": [
+        "steps": [
           {
             "label": "Who",
             "text": "**Thomas Sutherland**, a Scot working for a shipping firm, with a committee of merchant firms"
@@ -1446,11 +1433,11 @@ window.BEHISTORICAL_TEACHING = {
           },
           {
             "label": "Where",
-            "text": "Hong Kong in March; **Shanghai** a month later; **London** that July; 16 countries and territories by 1900"
+            "text": "**Hong Kong**, March 1865; **Shanghai** a month later; **London** that July; 16 countries and territories by 1900"
           },
           {
             "label": "Shadow",
-            "text": "One founding firm, Dent and Company, had grown rich **trading opium** into China (Unit 6)"
+            "text": "One founding firm, Dent and Company, grew rich **trading opium** into China (Unit 6)"
           }
         ],
         "proves": "Global trade needed banking that crossed borders, and the bank became a transnational business itself."
@@ -1462,13 +1449,15 @@ window.BEHISTORICAL_TEACHING = {
           "Sutherland, 1865: better banking for traders",
           "Hong Kong, Shanghai, London; 16 by 1900",
           "Dent and Company: opium; name it, move on",
-          "The chain: global trade, then the bank"
+          "The chain: global trade, then the bank",
+          "Reconstruction: two merchants, silver, a busy harbor"
         ],
         "land": [
           "HSBC is the CED's first example for KC-5.1.III.B.",
           "HSBC's own history timeline (hsbc.com): founded by \"Thomas Sutherland, a young Scotsman\" working in Hong Kong for a shipping firm, who \"recognised that businesses needed better local banking facilities\"; it opened \"in Hong Kong on 3 March 1865, and in Shanghai a month later\"; \"In July 1865, the bank opened an office in London to facilitate foreign exchange services for clients in China and India\"; \"By the turn of the 20th century, we operated in 16 countries and territories.\" Sutherland worked for the P&O steamship company.",
           "The committee: Francis Chomley, a partner in Dent and Company, chaired its first meeting on 6 August 1864; Dent's was one of the two great opium-trading houses on the China coast (Wikipedia, \"Dent & Co.\" and \"Francis Chomley\"; South China Morning Post, \"Bank was built on shipping and opium trade\"). The Opium Wars and the treaty ports are Unit 6; name them and move on.",
-          "Read the Key Concept as a chain here: \"the global nature of trade\" (trade between China, India and Europe) \"contributed to\" a \"transnational business\" (HSBC), which itself offered banking services, loans and the changing of money, to other traders."
+          "Read the Key Concept as a chain here: \"the global nature of trade\" (trade between China, India and Europe) \"contributed to\" a \"transnational business\" (HSBC), which itself offered banking services, loans and the changing of money, to other traders.",
+          "The picture is an AI-generated reconstruction of Hong Kong harbor in the 1860s, not a source: the two men are nobody in particular, and the buildings and the open chest of silver are invented for the scene. Use it for the problem the bank solved. Silver was the main money of trade on the China coast, and it is heavy, slow to move and easy to steal; a bank with offices in several ports could settle a payment on paper instead. Junks and steamships share the water."
         ],
         "ask": "Connect it: how did global trade relate to the founding of this bank?",
         "listenFor": "Merchants trading between China and the world needed a bank that could lend and change money in many ports, so global trade made the bank necessary.",
@@ -1577,33 +1566,24 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       "phase": "for-some",
-      "kind": "split-mirror",
+      "kind": "scene-case",
       "eyebrow": "VII · Cheaper Goods, for Some · For Some",
       "kc": "KC-5.1",
       "title": "Living standards rose, for some.",
       "footer": "The College Board's words are exact: standards of living rose \"for some.\"",
       "template": {
-        "left": {
-          "name": "Gained"
-        },
-        "right": {
-          "name": "Gained less"
-        },
-        "rows": [
+        "steps": [
           {
             "label": "Which years",
-            "left": "British working families, much faster from about 1860",
-            "right": "British working families, 1780s to 1850s: under 15 percent, by one estimate"
+            "text": "British working families: **under 15 percent** better off, 1780s to 1850s, by one estimate; **much faster** from about 1860"
           },
           {
             "label": "Who made the goods",
-            "left": "Factory owners and investors",
-            "right": "Many who grew the cotton, palm oil and tea (Unit 6)"
+            "text": "**Gained:** factory owners and investors. **Gained less:** many who grew the cotton, palm oil and tea (Unit 6)"
           },
           {
             "label": "In the cities",
-            "left": "Families with steady wages",
-            "right": "Many of the city poor (Topic 5.9)"
+            "text": "**Gained:** families with steady wages. **Gained less:** many of the city poor (Topic 5.9)"
           }
         ]
       },
@@ -1614,12 +1594,14 @@ window.BEHISTORICAL_TEACHING = {
           "Feinstein: under 15 percent, 1780s to 1850s",
           "Real wages grew faster from about 1860",
           "Historians disagree: \"by one estimate\"",
-          "City poor are 5.9; growers are Unit 6"
+          "City poor are 5.9; growers are Unit 6",
+          "Reconstruction: who is inside, who is outside?"
         ],
         "land": [
           "KC-5.1: industrial capitalism \"led to increased standards of living for some.\"",
           "The measure: the economic historian Charles Feinstein estimated that the average working-class family's standard of living in Britain improved \"by less than 15 percent between the 1780s and 1850s\" (Journal of Economic History, 1998); in his account more substantial gains came only from the 1860s. Floud and Johnson's Cambridge Economic History of Modern Britain: most historians accept that real wages grew significantly from 1851 to 1913, while height and infant mortality give a less optimistic picture up to 1900. Not every historian agrees on the early years: Lindert and Williamson (Economic History Review, 1983) found much faster real-wage growth from 1820 to 1850, and Feinstein's paper was written to answer them, so the slide says \"by one estimate.\"",
-          "The right column points forward and does not teach: the city poor are 5.9; the growers of raw materials in colonies are Unit 6."
+          "The right column points forward and does not teach: the city poor are 5.9; the growers of raw materials in colonies are Unit 6.",
+          "The picture is an AI-generated reconstruction of a Paris department store in the late 1800s, not a source and not a named store. Read it as the Key Concept: inside, more goods and more kinds of goods than any small shop could hold; outside in the rain, a woman and child looking in. The goods are available; not everyone can afford them."
         ],
         "ask": "Why does the College Board say \"for some,\" not \"for all\"?",
         "listenFor": "Gains came late for workers and never reached many people; the measures disagree; who you were and where you lived mattered.",
