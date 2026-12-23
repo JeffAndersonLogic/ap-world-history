@@ -255,7 +255,7 @@ Evidence inherited from the 5.8, 5.9 and 5.10 stories keeps their wording and th
    the first textile mills? (c) 5.5, what carried millions of Europeans across the oceans? **Bridge:**
    "Industry made more goods, for some. What did it do to the people who made them, and what did they do
    about it?"
-3. **Question**, over Wyld's Manchester (1852): How did industry change life for working families, and
+3. **Question**, over a reconstruction of families walking to the mills (since 2026-12-23; before that, Wyld's Manchester, 1852): How did industry change life for working families, and
    how did people answer it?
 4. Road map. 5. First & 10.
 6. **I · A new ladder**: the ladder before (LO J); two new classes (KC-5.1.VI.A); the old top kept going
@@ -308,9 +308,14 @@ The new claims, all in the joining links and Checkpoint 2, are listed there.
 
 ## 10. Visual requirements per beat
 
-Every picture is already in the repository, verified by the 5.8, 5.9 and 5.10 builds; no new picture is
-sourced. Question slide: Wyld's Manchester (1852). Landing: the Kennington Common daguerreotype (1848).
-The rest reuse each original slide's picture.
+**Updated 2026-12-23: Jeff supplied five AI-generated reconstructions**, placed on the question slide
+(families walking to the mills), the middle-class wife (a town house, with Beeton's words), six challenges
+(a crowded street with one pump), from a crime to legal standing (a Chartist torchlight meeting) and the
+Ottoman Empire (the parliament opening in 1877, above the real fez factory photograph). Each is labeled on
+screen and none is used as evidence. The story did not change; slide 16's footer gained one sentence on the
+Chartists' torchlight meetings. Wyld's Manchester (1852) stays on the growth slide, the landing keeps the
+Kennington Common daguerreotype (1848), and every other slide reuses its original picture, verified by the
+5.8, 5.9 and 5.10 builds.
 
 ## 11. Calls made in this build (reported for Jeff to overrule)
 

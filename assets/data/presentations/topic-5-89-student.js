@@ -35,12 +35,12 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "title": "How did industry change life for working families, and how did people answer it?",
       "subtitle": "Topics 5.8 and 5.9, with 5.10, 1750 to 1900.",
       "template": {
+        "place": "top",
         "visual": {
-          "url": "../assets/images/commons/wyld-william-manchester-from-kersal-moor-with-rustic-figures-and-goats-98dd3c.jpg",
-          "alt": "A watercolor of a green hillside with trees, where two women sit and two goats graze, looking across a river valley to a town of church spires and dozens of tall factory chimneys trailing smoke into a hazy golden sky",
-          "credit": "William Wyld, Manchester from Kersal Moor, 1852 · Royal Collection · Public domain",
-          "ratio": 1.561,
-          "position": "50% 50%"
+          "ai": true,
+          "url": "../assets/images/topics/5-9/mill-workers-at-dawn-reconstruction.jpg",
+          "alt": "A reconstruction: on a frosty morning before sunrise, hundreds of men, women and children in caps and shawls walk away from us down a cobbled street beside a canal, toward tall brick mills with lit windows and smoking chimneys, past a row of small brick houses",
+          "position": "50% 60%"
         }
       }
     },
@@ -233,19 +233,39 @@ window.BEHISTORICAL_STUDENT_DECK = {
       }
     },
     {
-      "kind": "source-quote",
+      "kind": "story-scene",
       "eyebrow": "II · Work and Home · The Middle-Class Wife",
       "title": "The middle-class wife, in a best-seller of 1861.",
+      "subtitle": "Isabella Beeton, The Book of Household Management",
       "footer": "Her \"domestics\" were servants: most of them working-class women.",
       "kc": "KC-5.1.VI.B",
       "template": {
-        "quote": "As with the commander of an army, or the leader of any enterprise, so is it with the mistress of a house. ... so will her domestics follow in her path.",
-        "attribution": {
-          "author": "Isabella Beeton",
-          "work": "The Book of Household Management",
-          "year": "1861"
-        },
-        "notice": "Who gives the orders in this house, and who follows them?"
+        "caption": "One house, two classes",
+        "steps": [
+          {
+            "label": "A leader",
+            "text": "\"As with **the commander of an army**, ..."
+          },
+          {
+            "label": "The wife",
+            "text": "so is it with **the mistress of a house**. ..."
+          },
+          {
+            "label": "The servants",
+            "text": "so will **her domestics** follow in her path.\""
+          },
+          {
+            "label": "Notice",
+            "key": true,
+            "text": "Who gives the orders in this house, and who follows them?"
+          }
+        ],
+        "visual": {
+          "ai": true,
+          "url": "../assets/images/topics/5-9/middle-class-townhouse-reconstruction.jpg",
+          "alt": "A reconstruction: a tall brick town house on a snowy evening. Through the lit upstairs windows a mother in a wide dress sits with a small girl while an older girl plays the piano; a man in a top hat stands at the front door; at the bottom right a servant in a white cap and apron, carrying a bucket, stands at the steps down to the basement",
+          "position": "50% 50%"
+        }
       }
     },
     {
@@ -285,40 +305,36 @@ window.BEHISTORICAL_STUDENT_DECK = {
       }
     },
     {
-      "kind": "branch-tree",
+      "kind": "scene-case",
       "eyebrow": "III · Crowded Cities · Six Challenges",
       "title": "Six challenges, all made worse by growth too fast.",
       "footer": "The College Board names all six. \"At times\": not every town, not every year.",
       "kc": "KC-5.1.VI.C",
       "template": {
-        "claimLabel": "What made them worse",
-        "claim": "**Rapid urbanization** outran the cities' homes, pipes and police.",
-        "branches": [
+        "steps": [
+          {
+            "label": "What made them worse",
+            "key": true,
+            "text": "**Rapid urbanization** outran the cities' homes, pipes and police."
+          },
           {
             "label": "The environment",
-            "note": "Smoke in the air, waste in the water",
-            "items": [
-              "Pollution",
-              "Insufficient infrastructure"
-            ]
+            "text": "**Pollution** and **insufficient infrastructure**: smoke in the air, waste in the water."
           },
           {
             "label": "Homes and money",
-            "note": "Wages that barely paid the rent",
-            "items": [
-              "Poverty",
-              "Housing shortages"
-            ]
+            "text": "**Poverty** and **housing shortages**: wages that barely paid the rent."
           },
           {
             "label": "Health and safety",
-            "note": "Disease and disorder in crowded streets",
-            "items": [
-              "Public health crises",
-              "Increased crime"
-            ]
+            "text": "**Public health crises** and **increased crime**: disease and disorder in crowded streets."
           }
-        ]
+        ],
+        "visual": {
+          "ai": true,
+          "url": "../assets/images/topics/5-9/crowded-street-shared-pump-reconstruction.jpg",
+          "alt": "A reconstruction: a muddy street curves between two long rows of small brick houses with cramped yards and washing lines; about fifteen women and children with buckets wait in line at one water pump, while a steam train crosses a viaduct and factory chimneys smoke behind"
+        }
       }
     },
     {
@@ -421,49 +437,41 @@ window.BEHISTORICAL_STUDENT_DECK = {
       }
     },
     {
-      "kind": "timeline",
+      "kind": "cine-lower",
       "eyebrow": "IV · Workers and Thinkers · At First, a Crime",
       "title": "From a crime to a legal standing.",
-      "footer": "Workers organized to improve conditions, limit hours and raise wages.",
+      "footer": "Unions sought better conditions, shorter hours, higher wages. By torchlight in 1838, the Chartists sought the vote.",
       "kc": "KC-5.1.V.A",
       "template": {
-        "range": [
-          1790,
-          1880
-        ],
-        "tick": 10,
-        "events": [
+        "beats": [
           {
-            "year": 1799,
             "label": "1799",
             "text": "Combination Acts ban unions"
           },
           {
-            "year": 1824,
             "label": "1824",
             "text": "Ban repealed; 1825 law limits unions"
           },
           {
-            "year": 1834,
             "label": "1834",
             "text": "Tolpuddle laborers sentenced"
           },
           {
-            "year": 1847,
             "label": "1847",
             "text": "Ten hours for mill women, youths"
           },
           {
-            "year": 1868,
-            "label": "1868",
-            "text": "Trades Union Congress"
-          },
-          {
-            "year": 1871,
-            "label": "1871",
-            "text": "Unions given legal standing"
+            "label": "1868 and 1871",
+            "key": true,
+            "text": "Trades Union Congress; then unions given legal standing"
           }
-        ]
+        ],
+        "visual": {
+          "ai": true,
+          "url": "../assets/images/topics/5-8/chartist-torchlight-meeting-reconstruction.jpg",
+          "alt": "A reconstruction: at night on a hillside above a mill town, thousands of working men, women and children hold burning torches, with more torches winding down the hill behind them; a speaker stands on a wooden cart with one arm raised, and a boy in front holds a pole with a red cap on top",
+          "position": "50% 50%"
+        }
       }
     },
     {
@@ -644,7 +652,6 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "title": "Reform, and the people who fought it.",
       "kc": "KC-5.1.V.B",
       "template": {
-        "caption": "The Imperial Fez Factory, Istanbul, 1880s",
         "steps": [
           {
             "label": "1790s to 1807",
@@ -664,13 +671,27 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "text": "A constitution and parliament; **Abdulhamid II shuts it down**."
           }
         ],
-        "visual": {
-          "url": "../assets/images/topics/5-8/ottoman-imperial-fez-factory-interior-1880s.jpg",
-          "alt": "An old black-and-white photograph of a long factory hall, with leather belts running at angles from wheels on the ceiling down to rows of machines, and finished brimless hats on the workbenches in front",
-          "credit": "Abdullah Frères, Imperial Fez Factory, Istanbul, 1880 to 1893 · Library of Congress · Public domain",
-          "ratio": 1.228,
-          "position": "50% 50%"
-        }
+        "pictures": [
+          {
+            "visual": {
+              "ai": true,
+              "url": "../assets/images/topics/5-8/ottoman-parliament-opening-reconstruction.jpg",
+              "alt": "A reconstruction: inside a vast palace hall with marble columns and a huge crystal chandelier, rows of men in red fezzes, with some in turbans and Arab headdress, face an empty gold throne; a man in uniform stands in front of it while another reads at a gold stand, and guests in dark suits watch from the balconies",
+              "position": "35% 50%"
+            },
+            "caption": "The parliament opens, 1877"
+          },
+          {
+            "visual": {
+              "url": "../assets/images/topics/5-8/ottoman-imperial-fez-factory-interior-1880s.jpg",
+              "alt": "An old black-and-white photograph of a long factory hall, with leather belts running at angles from wheels on the ceiling down to rows of machines, and finished brimless hats on the workbenches in front",
+              "credit": "Abdullah Frères, Imperial Fez Factory, Istanbul, 1880 to 1893 · Library of Congress · Public domain",
+              "ratio": 1.228,
+              "position": "50% 50%"
+            },
+            "caption": "The Imperial Fez Factory, 1880s"
+          }
+        ]
       }
     },
     {

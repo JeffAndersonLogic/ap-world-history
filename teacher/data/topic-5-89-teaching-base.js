@@ -27,6 +27,11 @@
  * original decks are untouched. Cut for time and kept on the original decks:
  * Tolpuddle and the Charter slide, the Ottoman and Qing comparison, the "by
  * 1900" New York slide, Wallace, and 5.10's starting-line and reach slides.
+ * Slides 3, 10, 12, 16 and 22 were rebuilt on 2026-12-23 around Jeff's five
+ * uploaded pictures (teacher/data/topic-5-89-presentation-assets.js). Their
+ * claims are unchanged, except that slide 16's footer now also names the
+ * Chartists' torchlight meetings of 1838; the layouts are ones that hold a
+ * picture.
  * Required modules (the pilot routine, Jeff 2026-12-19): 02, 05, 06, 08, 10.
  */
 window.BEHISTORICAL_TEACHING = {
@@ -288,8 +293,8 @@ window.BEHISTORICAL_TEACHING = {
       "minutes": 1,
       "slide": 3,
       "range": "3-4",
-      "teacher": "Real painting: Wyld, Manchester from Kersal Moor, 1852",
-      "students": "Predict: what was life like under that smoke, and who would try to change it?"
+      "teacher": "Reconstruction, not a source: AI generated",
+      "students": "Predict: what was life like for the families in this picture, and who would try to change it?"
     },
     {
       "id": "roadmap",
@@ -677,16 +682,17 @@ window.BEHISTORICAL_TEACHING = {
       "notes": {
         "minutes": 1,
         "keys": [
-          "Real painting: Wyld, Manchester from Kersal Moor, 1852",
-          "Chimneys and smoke beyond the river",
-          "Painted for a royal collection, from far away",
+          "Reconstruction, not a source: AI generated",
+          "Whole families: men, women, children",
+          "Before sunrise, all walking to the mills",
           "Predict, then return at the retelling slide"
         ],
         "land": [
-          "The picture is a real watercolor: William Wyld, Manchester from Kersal Moor, signed and dated 1852, Royal Collection (verified for 5.9).",
-          "Two women and their goats on the hill; beyond the river, Manchester's spires and factory chimneys under smoke. The painter chose a distant, golden view: it shows the new town, not the lives under the smoke. Sections I to III go under the smoke; sections IV to VI meet the people who tried to change it."
+          "The picture is an AI-generated historical reconstruction of a British mill town in the mid-1800s, not a photograph of a real place and not evidence. It sets up the day in one look.",
+          "Look at who is walking: men, women and children, in the dark, in the cold, all in one direction. The mills are already lit. Sections I to III ask what industry did to these families' rank, work, homes and cities; sections IV to VI meet the people who tried to change it.",
+          "A real picture of a mill town is coming: William Wyld's Manchester from Kersal Moor, 1852, on slide 11. Wyld shows the smoke from far away; this picture imagines the street under it."
         ],
-        "ask": "Predict: what was life like under that smoke, and who would try to change it?",
+        "ask": "Predict: what was life like for the families in this picture, and who would try to change it?",
         "listenFor": "Any reasoned guess; return to it at the retelling slide."
       }
     },
@@ -987,19 +993,33 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       "phase": "beeton",
-      "kind": "source-quote",
+      "kind": "story-scene",
       "eyebrow": "II · Work and Home · The Middle-Class Wife",
       "kc": "KC-5.1.VI.B",
       "title": "The middle-class wife, in a best-seller of 1861.",
+      "subtitle": "Isabella Beeton, The Book of Household Management",
       "footer": "Her \"domestics\" were servants: most of them working-class women.",
       "template": {
-        "quote": "As with the commander of an army, or the leader of any enterprise, so is it with the mistress of a house. ... so will her domestics follow in her path.",
-        "attribution": {
-          "author": "Isabella Beeton",
-          "work": "The Book of Household Management",
-          "year": "1861"
-        },
-        "notice": "Who gives the orders in this house, and who follows them?"
+        "caption": "One house, two classes",
+        "steps": [
+          {
+            "label": "A leader",
+            "text": "\"As with **the commander of an army**, ..."
+          },
+          {
+            "label": "The wife",
+            "text": "so is it with **the mistress of a house**. ..."
+          },
+          {
+            "label": "The servants",
+            "text": "so will **her domestics** follow in her path.\""
+          },
+          {
+            "label": "Notice",
+            "key": true,
+            "text": "Who gives the orders in this house, and who follows them?"
+          }
+        ]
       },
       "notes": {
         "minutes": 1,
@@ -1008,14 +1028,16 @@ window.BEHISTORICAL_TEACHING = {
           "The home as her command, not idleness",
           "Her \"domestics\" = servants, working-class women",
           "One class's home ran on another's wages",
-          "Separate spheres: an ideal that grew"
+          "Separate spheres: an ideal that grew",
+          "AI picture: mother upstairs, servant at the basement steps"
         ],
         "land": [
-          "Isabella Beeton, The Book of Household Management (London: S. O. Beeton, 1861; first published in monthly parts, 1859 to 1861), chapter I, paragraph 1, word for word. It was written for the wives of middle-class households.",
+          "Isabella Beeton, The Book of Household Management (London: S. O. Beeton, 1861; first published in monthly parts, 1859 to 1861), chapter I, paragraph 1, word for word: \"As with the commander of an army, or the leader of any enterprise, so is it with the mistress of a house.\" The slide shortens it with an ellipsis. It was written for the wives of middle-class households.",
           "KC-5.1.VI.B, second half: middle-class women, whose families did not have the same economic demands, were increasingly limited to roles in the household or roles focused on child development. Beeton shows the ideal: the home as the wife's command.",
           "Running such a house was real work. Do not let students conclude that middle-class women did nothing.",
           "Her \"domestics\" were servants, most of them working-class women: the two halves of the Key Concept meet in one house.",
-          "Historians call the idea \"separate spheres\" (Davidoff and Hall, Family Fortunes, 1987). Others (Vickery, 1993) warn that many women's lives never fit it; the CED's word \"increasingly\" makes the same point."
+          "Historians call the idea \"separate spheres\" (Davidoff and Hall, Family Fortunes, 1987). Others (Vickery, 1993) warn that many women's lives never fit it; the CED's word \"increasingly\" makes the same point.",
+          "The picture is an AI-generated reconstruction, not a real house and not evidence; the evidence on this slide is Beeton's own words. Use it to find the two classes in one house: the mother with her daughters upstairs, the husband at the front door, and the servant with a bucket at the steps down to the basement. The house is grand: many middle-class families lived in smaller ones, with one servant."
         ],
         "ask": "Who gives the orders in this house, and who follows them?",
         "listenFor": "The mistress gives orders; servants, working-class women, follow them.",
@@ -1064,7 +1086,7 @@ window.BEHISTORICAL_TEACHING = {
           "Manchester: about 23,000 people in a local count of 1773 to 1774 (the physician Thomas Percival's count, with the historian John Whitaker); about 70,000 in the township at the first national census in 1801 (Manchester City Council's table: 70,409); more than 300,000 by 1851 (counting the borough; the township alone was under 200,000). The figures depend on the boundary, so the deck says \"about\" and \"more than.\"",
           "The 1851 census was the first to record more than half the people of England and Wales living in towns (Davenport, Economic History Review 2020: \"by 1851 over half the population lived in settlements of 2,500 or more\"). It was a narrow majority.",
           "The CED's word is \"rapid.\" Growth this fast outran every system a town had.",
-          "The picture is Wyld's 1852 watercolor again: the town's chimneys, a year after the census."
+          "The picture is a real watercolor: William Wyld, Manchester from Kersal Moor, signed and dated 1852, a year after the census (Royal Collection; verified for 5.9). Two women and their goats on the hill; beyond the river, Manchester's spires and chimneys under smoke. The painter chose a distant, golden view: it shows the new town, not the lives under the smoke."
         ],
         "ask": "Why does the speed of growth matter more than the size?",
         "listenFor": "Nobody could build houses, sewers and water pipes as fast as people arrived.",
@@ -1073,38 +1095,29 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       "phase": "challenges",
-      "kind": "branch-tree",
+      "kind": "scene-case",
       "eyebrow": "III · Crowded Cities · Six Challenges",
       "kc": "KC-5.1.VI.C",
       "title": "Six challenges, all made worse by growth too fast.",
       "footer": "The College Board names all six. \"At times\": not every town, not every year.",
       "template": {
-        "claimLabel": "What made them worse",
-        "claim": "**Rapid urbanization** outran the cities' homes, pipes and police.",
-        "branches": [
+        "steps": [
+          {
+            "label": "What made them worse",
+            "key": true,
+            "text": "**Rapid urbanization** outran the cities' homes, pipes and police."
+          },
           {
             "label": "The environment",
-            "note": "Smoke in the air, waste in the water",
-            "items": [
-              "Pollution",
-              "Insufficient infrastructure"
-            ]
+            "text": "**Pollution** and **insufficient infrastructure**: smoke in the air, waste in the water."
           },
           {
             "label": "Homes and money",
-            "note": "Wages that barely paid the rent",
-            "items": [
-              "Poverty",
-              "Housing shortages"
-            ]
+            "text": "**Poverty** and **housing shortages**: wages that barely paid the rent."
           },
           {
             "label": "Health and safety",
-            "note": "Disease and disorder in crowded streets",
-            "items": [
-              "Public health crises",
-              "Increased crime"
-            ]
+            "text": "**Public health crises** and **increased crime**: disease and disorder in crowded streets."
           }
         ]
       },
@@ -1116,13 +1129,15 @@ window.BEHISTORICAL_TEACHING = {
           "Infrastructure: no sewers, water, rubbish collection",
           "Housing: families in one room or cellar",
           "Crime charges rose until the late 1840s (peaks 1842, 1848)",
-          "More police also meant more charges"
+          "More police also meant more charges",
+          "AI picture: one pump, a long line, smoke behind"
         ],
         "land": [
-          "KC-5.1.VI.C lists six: pollution, poverty, increased crime, public health crises, housing shortages, and insufficient infrastructure to accommodate urban growth. The three branches are a teaching sort, not the CED's.",
+          "KC-5.1.VI.C lists six: pollution, poverty, increased crime, public health crises, housing shortages, and insufficient infrastructure to accommodate urban growth. The three groups are a teaching sort, not the CED's.",
           "Pollution: coal smoke over the towns and waste in the rivers (Engels on the Irk, 1845, at the end of this section). Infrastructure: new streets with no sewers, clean water or rubbish collection. Housing: whole families in one room or a damp cellar.",
           "Crime, with care: the number of people charged with serious crimes in England and Wales rose to peaks in 1842 and 1848 and then fell (Gatrell and Hadden, 1972). Historians warn these numbers measure prosecutions, which grew as towns set up police forces (the Digital Panopticon). Never say \"crime exploded.\"",
-          "\"At times\" is the CED's qualifier: not every town, not every year."
+          "\"At times\" is the CED's qualifier: not every town, not every year.",
+          "The picture is an AI-generated reconstruction, not a real street and not evidence. Shared pumps were real: the National Archives' lesson on Victorian industrial towns describes a pump and privy in the street that probably served at least twenty houses, with waste soaking into the wells. Have students find what the picture can show (smoke, crowding, one pump for a whole street) and what it cannot (disease in the water, crime). The next slide has the real evidence: John Snow's map of deaths around one pump."
         ],
         "ask": "Which two challenges feed each other most?",
         "listenFor": "Housing shortages and public health: crowded rooms with no clean water spread disease. Or poverty and housing.",
@@ -1279,47 +1294,33 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       "phase": "crime",
-      "kind": "timeline",
+      "kind": "cine-lower",
       "eyebrow": "IV · Workers and Thinkers · At First, a Crime",
       "kc": "KC-5.1.V.A",
       "title": "From a crime to a legal standing.",
-      "footer": "Workers organized to improve conditions, limit hours and raise wages.",
+      "footer": "Unions sought better conditions, shorter hours, higher wages. By torchlight in 1838, the Chartists sought the vote.",
       "template": {
-        "range": [
-          1790,
-          1880
-        ],
-        "tick": 10,
-        "events": [
+        "beats": [
           {
-            "year": 1799,
             "label": "1799",
             "text": "Combination Acts ban unions"
           },
           {
-            "year": 1824,
             "label": "1824",
             "text": "Ban repealed; 1825 law limits unions"
           },
           {
-            "year": 1834,
             "label": "1834",
             "text": "Tolpuddle laborers sentenced"
           },
           {
-            "year": 1847,
             "label": "1847",
             "text": "Ten hours for mill women, youths"
           },
           {
-            "year": 1868,
-            "label": "1868",
-            "text": "Trades Union Congress"
-          },
-          {
-            "year": 1871,
-            "label": "1871",
-            "text": "Unions given legal standing"
+            "label": "1868 and 1871",
+            "key": true,
+            "text": "Trades Union Congress; then unions given legal standing"
           }
         ]
       },
@@ -1331,13 +1332,16 @@ window.BEHISTORICAL_TEACHING = {
           "1824 repeal; 1825 act limits unions",
           "Tolpuddle, 1834: transportation; pardoned 1836",
           "1847: ten hours for mill women, youths",
-          "TUC 1868; legal standing 1871"
+          "TUC 1868; legal standing 1871",
+          "AI picture: Chartists by torchlight, autumn 1838"
         ],
         "land": [
           "KC-5.1.V.A: \"many workers organized themselves, often in labor unions, to improve working conditions, limit hours, and gain higher wages.\"",
           "The Combination Acts of 1799 and 1800 voided agreements \"for obtaining an advance of wages\" or \"lessening or altering their ... usual hours.\" Repealed in 1824; the 1825 act limited what unions could lawfully do.",
           "Tolpuddle, Dorset, 1834: six farm laborers sentenced to seven years' transportation for swearing a secret oath (under a 1797 act against \"unlawful oaths\") when forming a union; pardoned in 1836 after a mass protest (a petition of about 800,000 names).",
-          "The Factories Act of 1847 limited women and young persons in textile mills to ten hours a day from 1 May 1848. The first Trades Union Congress met in Manchester in June 1868. The Trade Union Act of 1871: a union's purposes are not unlawful \"by reason merely that they are in restraint of trade.\""
+          "The Factories Act of 1847 limited women and young persons in textile mills to ten hours a day from 1 May 1848. The first Trades Union Congress met in Manchester in June 1868. The Trade Union Act of 1871: a union's purposes are not unlawful \"by reason merely that they are in restraint of trade.\"",
+          "The picture is an AI-generated reconstruction, not evidence, and no particular town. It imagines a Chartist torchlight meeting. In the autumn of 1838 working people met by torchlight in Lancashire and nearby cotton towns, among them Bolton, Bury, Oldham and Hyde; in December a royal proclamation declared torchlight meetings illegal, and the preacher J. R. Stephens was arrested. Like the unions of 1799, they were treated as a crime at first.",
+          "Keep two things apart: a union bargains over work; the Chartists demanded the vote. The last slide returns to them in a real photograph, Kennington Common, 1848. The red cap on the pole is a cap of liberty, an old sign of protest; that one was carried at such a meeting is the picture's guess."
         ],
         "ask": "Which date was a turning point, and what was it a turning point from?",
         "listenFor": "1824 (from a crime to allowed, with limits) or 1871 (to legal standing).",
@@ -1624,7 +1628,6 @@ window.BEHISTORICAL_TEACHING = {
       "kc": "KC-5.1.V.B",
       "title": "Reform, and the people who fought it.",
       "template": {
-        "caption": "The Imperial Fez Factory, Istanbul, 1880s",
         "steps": [
           {
             "label": "1790s to 1807",
@@ -1653,13 +1656,15 @@ window.BEHISTORICAL_TEACHING = {
           "Gülhane, 1839: security, fair taxes, conscription, all subjects",
           "1856 equality resented by many Muslims",
           "Fez factory steam machines from 1843; telegraph 1855",
-          "Constitution 1876; parliament dissolved February 1878"
+          "Constitution 1876; parliament dissolved February 1878",
+          "Top: AI picture, parliament opens, 1877. Below: real photograph"
         ],
         "land": [
           "Selim III's New Order (Nizam-ı Cedid), from the 1790s: a new infantry in European-style uniforms, with imported firearms and French instructors. The Janissaries and important conservative ulema opposed it; a revolt overthrew him in May 1807.",
           "June 1826: Mahmud II destroyed the Janissary corps and built a new army along European lines.",
           "The Edict of Gülhane, 3 November 1839 (Inalcik's translation): \"perfect security for life, honor, and property\"; \"a regular system of assessing taxes\"; regular conscription; \"The Muslim and non-Muslim subjects of our lofty Sultanate shall, without exception, enjoy our imperial concessions.\" The 1856 decree made Muslims and non-Muslims legally equal, which many Muslims, used to a superior legal status, resented.",
-          "The state fez factory (Feshane) was opened under Mahmud II in the 1830s and fitted with steam engines and machines from Britain, France and Belgium from 1843 (History of Istanbul, \"Industrial Organizations in Istanbul\": redesigned in 1843 with steam machinery from England, France and Belgium; Ergün and Ciritci, 2026: steam engines from 1843, machines 1843 to 1851; TDV İslâm Ansiklopedisi gives 1849 to 1851 for the machines; sources disagree on when it moved to Eyüp); the photograph, by Abdullah Frères for Abdulhamid II's albums (1880 to 1893), shows it later. The telegraph from 1855. The constitution of December 1876; parliament dissolved and the constitution suspended in February 1878."
+          "The state fez factory (Feshane) was opened under Mahmud II in the 1830s and fitted with steam engines and machines from Britain, France and Belgium from 1843 (History of Istanbul, \"Industrial Organizations in Istanbul\": redesigned in 1843 with steam machinery from England, France and Belgium; Ergün and Ciritci, 2026: steam engines from 1843, machines 1843 to 1851; TDV İslâm Ansiklopedisi gives 1849 to 1851 for the machines; sources disagree on when it moved to Eyüp); the photograph, by Abdullah Frères for Abdulhamid II's albums (1880 to 1893), shows it later. The telegraph from 1855. The constitution of December 1876; parliament dissolved and the constitution suspended in February 1878.",
+          "The top picture is an AI-generated reconstruction, not evidence. It imagines the opening of the first Ottoman parliament, on 19 March 1877, in Dolmabahçe Palace in Istanbul, where the sultan's speech was read to the deputies. Where each person stands, the empty throne and the guests on the balconies are the picture's guesses, and some of those guests look too modern. Point to the mix of fezzes, turbans, robes and church dress: a parliament for all the empire's subjects. Less than a year later Abdulhamid II closed it. The lower picture is the real photograph."
         ],
         "ask": "Who resisted, and what were they protecting?",
         "listenFor": "The Janissaries (their place in the army), conservative scholars, Muslims who lost their higher status, the sultan (his power).",

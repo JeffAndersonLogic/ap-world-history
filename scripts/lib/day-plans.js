@@ -157,7 +157,7 @@ const DAY_PLANS = [
         minutes: 90,
         steps: [
           { activity: 'beready', label: 'BeReady', minutes: 3, slides: 'Deck, slide 2', what: 'Three prompts from memory (5.7, 5.3, 5.5), then the bridge: what did industry do to the people who made the goods?' },
-          { activity: 'launch', label: 'The question and the road map', minutes: 2, slides: 'Deck, slides 3 and 4', what: 'Pose the question over Wyld\'s Manchester (1852); show the seven sections.' },
+          { activity: 'launch', label: 'The question and the road map', minutes: 2, slides: 'Deck, slides 3 and 4', what: 'Pose the question over the picture of families walking to the mills; show the seven sections.' },
           { activity: 'first10', label: 'First & 10 (Module 02)', minutes: 16, slides: 'Deck, slide 5', what: 'Students read "Industrial Society and Calls for Change" and keep three columns. It covers two topics and 5.10\'s question, so it is longer than one topic\'s reading. Do not cut it.' },
           { activity: 'lecture', label: 'The story', minutes: 31, slides: 'Deck, slides 6 to 30', what: 'A new ladder (slides 6 to 8), work and home (9 and 10), crowded cities and the sourcing model (11 to 15), workers and thinkers (16 to 19), reformers and governments (20 and 21), old empires (22 and 23), how much changed (24 to 30).' },
           { activity: 'retell', label: 'Retell, then both objectives in a sentence', minutes: 5, slides: 'Deck, slides 31 to 33', what: 'Students redraw the change-and-answer table; correct the myths here; then one sentence for each topic.' },

@@ -653,6 +653,126 @@
           "purpose": "Goods inside, a poor family outside: \"for some.\""
         }
       ]
+    },
+    {
+      "path": "assets/images/topics/5-9/mill-workers-at-dawn-reconstruction.jpg",
+      "blobSha": "f36f39827f614012f6a8d6a3f2690e1628c16e3f",
+      "reviewedAt": "2026-12-23",
+      "classification": "ai-reconstruction",
+      "dimensions": {
+        "width": 1344,
+        "height": 756
+      },
+      "metadataCheck": "C2PA manifest present (Google). No visible generator mark.",
+      "observedSubject": "Hundreds of men, women and children walk down a frosty cobbled street beside a canal toward lit brick mills with smoking chimneys.",
+      "limits": "AI generated: a scene-setter, never evidence and never in the Evidence Lab. No real town is shown.",
+      "rationale": "Jeff uploaded it on 2026-12-23 and asked for it in the 5.8 + 5.9 deck.",
+      "status": "placed",
+      "placements": [
+        {
+          "topic": "5.89",
+          "teacherSlide": 3,
+          "phase": "question",
+          "template": "frame-subtitle",
+          "purpose": "Opens the deck on the working families the question asks about. Replaces Wyld's Manchester (1852), which stays on slide 11."
+        }
+      ]
+    },
+    {
+      "path": "assets/images/topics/5-9/middle-class-townhouse-reconstruction.jpg",
+      "blobSha": "50625f5cb8d18d40d37fd861f11f5f51c687d30b",
+      "reviewedAt": "2026-12-23",
+      "classification": "ai-reconstruction",
+      "dimensions": {
+        "width": 1344,
+        "height": 756
+      },
+      "metadataCheck": "C2PA manifest present (Google). No visible generator mark.",
+      "observedSubject": "A brick town house in snow: a mother and two girls in the lit upstairs windows, a man in a top hat at the door, a servant with a bucket at the basement steps.",
+      "limits": "AI generated: a scene-setter, never evidence and never in the Evidence Lab. No real house is shown, and it is grander than many middle-class homes.",
+      "rationale": "Jeff uploaded it on 2026-12-23 and asked for it in the 5.8 + 5.9 deck.",
+      "status": "placed",
+      "placements": [
+        {
+          "topic": "5.89",
+          "teacherSlide": 10,
+          "phase": "beeton",
+          "template": "story-scene",
+          "purpose": "Two classes in one house, beside Beeton's own words."
+        }
+      ]
+    },
+    {
+      "path": "assets/images/topics/5-9/crowded-street-shared-pump-reconstruction.jpg",
+      "blobSha": "01a6d3110c3844489f9d4b1c03a4cdc143def2bc",
+      "reviewedAt": "2026-12-23",
+      "classification": "ai-reconstruction",
+      "dimensions": {
+        "width": 1344,
+        "height": 756
+      },
+      "metadataCheck": "C2PA manifest present (Google). No visible generator mark.",
+      "observedSubject": "Women and children line up at one water pump in a muddy street between curving rows of small brick houses; a train on a viaduct and factory chimneys behind.",
+      "limits": "AI generated: a scene-setter, never evidence and never in the Evidence Lab. No real street is shown. It cannot show disease or crime.",
+      "rationale": "Jeff uploaded it on 2026-12-23 and asked for it in the 5.8 + 5.9 deck.",
+      "status": "placed",
+      "placements": [
+        {
+          "topic": "5.89",
+          "teacherSlide": 12,
+          "phase": "challenges",
+          "template": "scene-case",
+          "purpose": "Smoke, crowding and one shared pump: the six challenges in one street."
+        }
+      ]
+    },
+    {
+      "path": "assets/images/topics/5-8/chartist-torchlight-meeting-reconstruction.jpg",
+      "blobSha": "2628033a7ace516f32667eda46729173df52e7af",
+      "reviewedAt": "2026-12-23",
+      "classification": "ai-reconstruction",
+      "dimensions": {
+        "width": 1344,
+        "height": 756
+      },
+      "metadataCheck": "C2PA manifest present (Google). No visible generator mark.",
+      "observedSubject": "Thousands of working people with torches on a hillside above a mill town; a speaker on a cart; blank banners; a red cap on a pole.",
+      "limits": "AI generated: a scene-setter, never evidence and never in the Evidence Lab. No particular town. Torchlight meetings in 1838 are documented (docs/TOPIC-5-89-CLAIM-LEDGER.md); the red cap at one is not.",
+      "rationale": "Jeff uploaded it on 2026-12-23 and asked for it in the 5.8 + 5.9 deck.",
+      "status": "placed",
+      "placements": [
+        {
+          "topic": "5.89",
+          "teacherSlide": 16,
+          "phase": "crime",
+          "template": "cine-lower",
+          "purpose": "Working people organizing, treated as a crime at first; sets up the real 1848 Chartist photograph on the last slide."
+        }
+      ]
+    },
+    {
+      "path": "assets/images/topics/5-8/ottoman-parliament-opening-reconstruction.jpg",
+      "blobSha": "6f8a0af36d3524fbb46db6a22a4f9beabf8d54c7",
+      "reviewedAt": "2026-12-23",
+      "classification": "ai-reconstruction",
+      "dimensions": {
+        "width": 1344,
+        "height": 756
+      },
+      "metadataCheck": "C2PA manifest present (Google). No visible generator mark.",
+      "observedSubject": "Rows of men in fezzes, turbans and Arab headdress face an empty gold throne in a palace hall; a uniformed man reads at a gold stand; guests watch from balconies.",
+      "limits": "AI generated: a scene-setter, never evidence and never in the Evidence Lab. The 1877 opening is documented; the arrangement of people, the empty throne and the balcony guests are invented, and some guests look too modern.",
+      "rationale": "Jeff uploaded it on 2026-12-23 and asked for it in the 5.8 + 5.9 deck.",
+      "status": "placed",
+      "placements": [
+        {
+          "topic": "5.89",
+          "teacherSlide": 22,
+          "phase": "ottoman",
+          "template": "story-scene",
+          "purpose": "The parliament Abdulhamid II shut down, above the real Imperial Fez Factory photograph."
+        }
+      ]
     }
   ]
 }
