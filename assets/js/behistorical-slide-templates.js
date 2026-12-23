@@ -308,6 +308,10 @@ function timelineSpans(s){
   return board('timeline-spans',themeOf(t,'paper'),pad(head(s)+grow(`<div class="bht-sp"><svg viewBox="0 0 1128 370" aria-hidden="true">${svg}</svg>${labels}</div>`)+foot(s.footer)));
 }
 
+/* An event's label is pinned by its bottom edge, 12 units above its lane, so a
+   long one grows upward and never runs into the line (lesson 5.89's "American
+   Federation of Labor" did). The minimum height, 66 of 440 units, starts one-
+   and two-line labels level with each other. */
 function timelineLanes(s){
   const t=s.template||{},lanes=arr(t.lanes).slice(0,3),all=lanes.flatMap(l=>arr(l.events).map(e=>num(e.year,0))),ax=axis(t,all);
   const X0=210,X1=1128,xp=y=>X0+(y-ax.y0)/(ax.y1-ax.y0)*(X1-X0),n=Math.max(1,lanes.length),laneY=i=>Math.round(120+i*Math.min(180,280/Math.max(1,n-1)));
@@ -319,7 +323,7 @@ function timelineLanes(s){
     arr(l.events).slice(0,5).forEach(e=>{
       const x=xp(num(e.year,ax.y0));
       svg+=`<circle cx="${x.toFixed(0)}" cy="${ly}" r="9" class="pt ${cls}"></circle>`;
-      labels+=`<div class="bht-ln-ev ${cls}" style="left:${((x-64)/1128*100).toFixed(2)}%;top:${((ly-78)/440*100).toFixed(2)}%"><b>${esc(e.label||e.year)}</b><span>${esc(e.text)}</span></div>`;
+      labels+=`<div class="bht-ln-ev ${cls}" style="left:${((x-64)/1128*100).toFixed(2)}%;bottom:${((440-ly+12)/440*100).toFixed(2)}%"><b>${esc(e.label||e.year)}</b><span>${esc(e.text)}</span></div>`;
     });
   });
   return board('timeline-lanes',themeOf(t,'dark'),pad(head(s)+grow(`<div class="bht-ln"><svg viewBox="0 0 1128 440" aria-hidden="true">${svg}</svg>${labels}</div>`)+foot(s.footer)));
@@ -2112,7 +2116,7 @@ ol.bht-rm{gap:0}
 .bht-ln .pt{stroke:var(--bg);stroke-width:3}.bht-ln .pt.a{fill:#c9a46a}.bht-ln .pt.b{fill:#d2b48c}
 .paper .bht-ln .pt.a{fill:#6b3e1f}.paper .bht-ln .pt.b{fill:#8c5a2b}
 .bht-ln-name{position:absolute;left:0;font:800 22u/1.1 'Cinzel',Georgia,serif;color:var(--head);width:18%}
-.bht-ln-ev{position:absolute;width:11.35%;text-align:center}
+.bht-ln-ev{position:absolute;width:11.35%;min-height:15%;text-align:center}
 .bht-ln-ev b{display:block;font:900 20u/1.15 'Cinzel',Georgia,serif;color:#c9a46a}
 .bht-ln-ev.b b{color:#d2b48c}
 .paper .bht-ln-ev b{color:#6b3e1f}
