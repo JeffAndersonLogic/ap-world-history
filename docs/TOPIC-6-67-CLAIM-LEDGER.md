@@ -117,3 +117,13 @@ required", because sources differ on which government ordered it.
 | 5 | "The form" and "the estate" were never introduced | FIXED: "the written contract", "the plantation", on the reading, lecture card 4 and the model answer |
 | 6 | Slide 15's note said the Evidence Lab card has more of the form; it has less | FIXED |
 | 7 | Notes on slides 16 and 30 told the teacher to reveal or cover parts of a slide that shows everything at once | FIXED |
+
+### Pass 3, history (2026-12-24): 3 findings, all accepted
+
+| # | Finding | Disposition |
+|---|---|---|
+| 1 | "Gold Mountain wives ran households" was said of all of them. A review of Hsu (Project MUSE, 47021) says "some of these households were headed by" them, those who outlived their parents-in-law; and slide 19's listen-for gave the Sutera wives' work to Taishan too | NARROWED everywhere: they raised their children without their husbands, often for decades, and some ran the whole household (reading, lecture card 5, map text, slide 19 and notes, briefing, story, model answers). The 6.7 originals and the scenario are an adjacent finding |
+| 2 | Victoria's 1855 £10 tax was on "every Chinese arrival"; the act says "any male adult native of China" | FIXED on slide 23 and its note: each Chinese man (foundingdocs.gov.au, transcript of the act) |
+| 3 | Slide 2's note accepted "land and many workers" for beef and guano | FIXED: guano needed no farmland; beef needed land and few workers |
+
+Trend: pass 1, 23; pass 2, 15; pass 3, 10. No myth after pass 1; what is left is scope and wording.

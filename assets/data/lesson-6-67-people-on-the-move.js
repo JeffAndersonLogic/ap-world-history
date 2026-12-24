@@ -261,7 +261,7 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "**Migrants tended to be men.** In 1890 there were more than 25 Chinese men in the United States for every Chinese woman. The word \"tended\" matters: Irish women left in about the same numbers as Irish men.",
           "**Sicily:** in the town of Sutera, wives had always handled the everyday money. While their husbands were in America they also made the big decisions alone, with the **remittances** (money sent home), and dealt with officials themselves. Some bought or built a house on their own. (Most of Sutera's men left just after 1900.)",
-          "**Taishan:** \"Gold Mountain wives\" in southern China ran households, often for decades, while their husbands worked in California.",
+          "**Taishan:** \"Gold Mountain wives\" in southern China raised their children without their husbands, often for decades, while the men worked in California. Some ran the whole household.",
           "**The limit:** the money still came from the men, and most Taishan wives still lived in their husbands' families."
         ],
         image: {

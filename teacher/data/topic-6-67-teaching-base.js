@@ -247,7 +247,7 @@ window.BEHISTORICAL_TEACHING = {
       },
       {
         "myth": "\"Migration only changed the place migrants reached.\"",
-        "fix": "It changed the place they left too: in Sutera and Taishan, wives made the big decisions alone."
+        "fix": "It changed the place they left too: in Sutera wives made the big decisions alone; in Taishan some ran the whole household."
       },
       {
         "myth": "\"Migration freed women.\"",
@@ -424,7 +424,7 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       "id": "taishan",
-      "label": "Two places, the same new job.",
+      "label": "Two places, new work for wives.",
       "minutes": 1,
       "slide": 19,
       "range": "38-39",
@@ -651,13 +651,13 @@ window.BEHISTORICAL_TEACHING = {
         "keys": [
           "No notes; fast answers, no reteaching",
           "6.5: warships and treaties, loans, control of the trade",
-          "6.4: cotton, palm oil, guano, beef: land and workers",
+          "6.4: cotton, palm oil, guano, beef: land, workers or both",
           "5.1: slavery, 1834 (apprenticeship ended 1838)",
           "Bridge: 6.5's hand-off"
         ],
         "land": [
           "No notes. Take fast answers and do not reteach.",
-          "Accept: warships and unequal treaties, loans and investment, control of the ships and markets (6.5); Egyptian cotton, West African palm oil, Peruvian guano, Argentine beef, each needing land and many workers (6.4); slavery, which Britain ended in most of its colonies in 1834, with apprenticeship ending in 1838 (5.1).",
+          "Accept: warships and unequal treaties, loans and investment, control of the ships and markets (6.5); Egyptian cotton, West African palm oil, Peruvian guano, Argentine beef, most of them needing many workers (guano needed no farmland; beef needed land and few workers) (6.4); slavery, which Britain ended in most of its colonies in 1834, with apprenticeship ending in 1838 (5.1).",
           "Prompt 2 sets up the pull: export economies wanted workers. Prompt 3 sets up section II: when slavery ended, planters looked for new workers."
         ],
         "ask": "If a sugar planter could no longer hold people as property, where would the planter look for workers?",
@@ -1470,9 +1470,10 @@ window.BEHISTORICAL_TEACHING = {
       "kind": "balance",
       "eyebrow": "III · The Place They Left · Gold Mountain Wives",
       "kc": "KC-5.4.III.A",
-      "title": "Two places, the same new job.",
+      "title": "Two places, new work for wives.",
       "template": {
-        "job": "Run the home",
+        "jobLabel": "New role",
+        "job": "More on her own",
         "left": {
           "tag": "Italy",
           "name": "Sutera, Sicily",
@@ -1483,7 +1484,7 @@ window.BEHISTORICAL_TEACHING = {
           "tag": "China",
           "name": "Taishan, Guangdong",
           "when": "1850s on",
-          "text": "\"Gold Mountain wives\" raised the children and ran households, often for decades."
+          "text": "\"Gold Mountain wives\" raised children without their husbands, often for decades. Some ran the whole household."
         },
         "claimLabel": "New roles, with limits",
         "claim": "Women took on work men had held, on money sent from **abroad**; in Taishan, inside the **husband's family**."
@@ -1499,11 +1500,11 @@ window.BEHISTORICAL_TEACHING = {
         ],
         "land": [
           "Taishan (then called Xinning), a county in Guangdong near Canton, sent many of the Chinese who went to California. Villagers called California \"Gold Mountain\", and the wives who stayed behind \"Gold Mountain wives.\"",
-          "A man might come home for a visit every few years, father a child, and leave again. His wife raised the children and ran the household, often for decades, on money he sent home. Why did she not go with him? Leave that question open: the Skill Builder asks students to work it out from the reading.",
-          "Put the two places side by side: the same new job, held by women in two societies with almost nothing else in common. And the same limit: these were new roles paid for with money from abroad. In Taishan most wives also lived with their husbands' parents and answered to them."
+          "A man might come home for a visit every few years, father a child, and leave again. His wife raised the children without him, often for decades, on money he sent home, and some wives ran the whole household; a review of Madeline Hsu's study says these were often the wives who had outlived their husband's parents. Why did she not go with him? Leave that question open: the Skill Builder asks students to work it out from the reading.",
+          "Put the two places side by side: new work, done by women in two societies with almost nothing else in common. And the same limit: these were new roles paid for with money from abroad. In Taishan most wives also lived with their husbands' parents and answered to them."
         ],
         "ask": "What changed for these women, and what did not?",
-        "listenFor": "They made big decisions alone and faced officials; they still depended on his money, and in Taishan they lived in the husband's family."
+        "listenFor": "In Sutera they made big decisions alone and faced officials; in Taishan they raised children alone, and some ran the household. They still depended on his money, and in Taishan they lived in the husband's family."
       }
     },
     {
@@ -1667,7 +1668,7 @@ window.BEHISTORICAL_TEACHING = {
             "year": "1855",
             "place": "Victoria",
             "law": "Chinese immigration act",
-            "did": "A **£10** tax on every Chinese arrival"
+            "did": "A **£10** tax on each Chinese man who came"
           },
           {
             "year": "1875",
@@ -1718,7 +1719,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         "land": [
           "States began to control who could cross their borders, and many of the best-known walls were built against Asian migrants. Read the wall from the bottom up.",
-          "1855, the colony of Victoria in Australia: a £10 tax on every Chinese arrival, and a limit on how many a ship could carry. 1875, the United States: the Page Act barred women brought in for prostitution and had American consuls in Asia check women before they sailed, and officials screened Chinese women so hard, before they sailed and again when they landed, that few Chinese women came after 1875. 1882: the Chinese Exclusion Act, which stopped Chinese laborers from coming for ten years, was renewed, and said no Chinese immigrant could become a citizen. 1885, Canada: a $50 head tax on most Chinese immigrants (merchants and students were exempt), raised later.",
+          "1855, the colony of Victoria in Australia: a £10 tax on each Chinese man who arrived, and a limit on how many a ship could carry. 1875, the United States: the Page Act barred women brought in for prostitution and had American consuls in Asia check women before they sailed, and officials screened Chinese women so hard, before they sailed and again when they landed, that few Chinese women came after 1875. 1882: the Chinese Exclusion Act, which stopped Chinese laborers from coming for ten years, was renewed, and said no Chinese immigrant could become a citizen. 1885, Canada: a $50 head tax on most Chinese immigrants (merchants and students were exempt), raised later.",
           "1897, Natal: a test in a European language that let officials keep out Indians without naming them. 1901, Australia, just past the period: the same idea as a dictation test, on which the White Australia policy was built.",
           "The later laws copied the earlier ones: Natal's test was taken up in Australia. The CED's two examples of regulation, the Chinese Exclusion Act and the White Australia policy, are both on this wall."
         ],

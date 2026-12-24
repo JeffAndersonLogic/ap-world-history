@@ -1126,7 +1126,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "In <strong>Sutera</strong>, a town in Sicily, wives had always handled the family's everyday money. While their husbands worked in America, they also made the big decisions alone, and they went to the officials themselves. Some bought or built a house on their own. They paid with <span class=\"kt\">remittances</span>, the money migrants sent home. (Most of Sutera's men left just after 1900, at the very end of this unit's years.) In <strong>Taishan</strong>, a county in southern China, women called \"Gold Mountain wives\" ran households for years, often for decades, while their husbands worked in California."
+            "html": "In <strong>Sutera</strong>, a town in Sicily, wives had always handled the family's everyday money. While their husbands worked in America, they also made the big decisions alone, and they went to the officials themselves. Some bought or built a house on their own. They paid with <span class=\"kt\">remittances</span>, the money migrants sent home. (Most of Sutera's men left just after 1900, at the very end of this unit's years.) In <strong>Taishan</strong>, a county in southern China, women called \"Gold Mountain wives\" raised their children without their husbands, often for decades, while the men worked in California. Some ran the whole household."
           },
           {
             "type": "p",
