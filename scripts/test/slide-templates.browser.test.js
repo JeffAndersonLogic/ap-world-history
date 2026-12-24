@@ -586,6 +586,37 @@ function measureAnnotatedFit({ label, ratio }) {
     await page.close();
   }
 
+  /* A lane label sits above its lane, however many lines it takes: a three-line
+     one once ran into the line. The control pins labels by the top again. */
+  {
+    const page = await browser.newPage({ viewport: { width: 1400, height: 900 } });
+    await hermetic(page);
+    await page.goto(`${origin}/teacher/slide-templates.html`, { waitUntil: 'load' });
+    const lanes = await page.evaluate(() => {
+      const stage = document.querySelector('.stage');
+      stage.style.cssText = 'width:1280px;height:720px;aspect-ratio:auto';
+      stage.innerHTML = window.BHSlideTemplates.render({ kind: 'timeline-lanes', title: 't', template: { range: [1860, 1910], tick: 10, lanes: [
+        { name: 'A', events: [{ year: 1870, label: '1870', text: 'Short' }, { year: 1890, label: '1890', text: 'Socialist meetings banned' }] },
+        { name: 'B', events: [{ year: 1886, label: '1886', text: 'International Confederation Representatives' }] }] } });
+      const measure = () => {
+        const dots = [...stage.querySelectorAll('.bht-ln circle')].map(c => c.getBoundingClientRect().top);
+        return [...stage.querySelectorAll('.bht-ln-ev')].map((ev, i) => {
+          const span = ev.querySelector('span').getBoundingClientRect();
+          return { lines: Math.round(span.height / parseFloat(getComputedStyle(ev.querySelector('span')).lineHeight)), clear: span.bottom <= dots[i] + 0.5 };
+        });
+      };
+      const now = measure();
+      stage.querySelectorAll('.bht-ln-ev').forEach(ev => {
+        const box = ev.parentElement.getBoundingClientRect(), y = ev.getBoundingClientRect().bottom - box.top;
+        ev.style.bottom = 'auto'; ev.style.top = `${y - box.height * 0.15}px`;
+      });
+      return { now, control: measure() };
+    });
+    check('a three-line lane label stays above its lane', lanes.now.some(l => l.lines >= 3) && lanes.now.every(l => l.clear), JSON.stringify(lanes.now));
+    check('control: a lane label pinned by its top is caught running into the lane', lanes.control.some(l => !l.clear), JSON.stringify(lanes.control));
+    await page.close();
+  }
+
   /* Negative control: a Venn whose left list is pushed across the right
      circle's edge, which is the shape the 3.2 first draft shipped, must be
      caught; so must a name dropped onto a circle. */
