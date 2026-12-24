@@ -30,15 +30,26 @@ window.BEHISTORICAL_STUDENT_DECK = {
       }
     },
     {
-      "kind": "frame-subtitle",
+      "kind": "story-scene",
       "eyebrow": "The Question",
       "title": "How did states sell an empire at home, and how did they take one abroad?",
-      "subtitle": "Topics 6.1 and 6.2. Cecil Rhodes astride Africa, Punch magazine, 1892.",
+      "footer": "Topics 6.1 and 6.2, from 1750 to 1900.",
       "template": {
         "place": "top",
+        "caption": "Cecil Rhodes in Punch, 1892",
+        "steps": [
+          {
+            "label": "At home",
+            "text": "A cartoon drawn for **British readers**. Who had to be persuaded?"
+          },
+          {
+            "label": "Abroad",
+            "text": "His boots on a continent where **other people lived**. How was it taken?"
+          }
+        ],
         "visual": {
           "url": "../assets/images/commons/punch-rhodes-colossus-8330fa.png",
-          "alt": "A black-and-white cartoon of a giant man in a pith helmet and boots standing with one foot at each end of the map of Africa, arms spread wide, holding a telegraph wire that runs across the continent",
+          "alt": "A black-and-white cartoon of a giant bareheaded man in boots, holding a pith helmet up in one hand, standing with one foot at each end of the map of Africa, arms spread wide, holding a telegraph wire that runs across the continent",
           "credit": "Sambourne, The Rhodes Colossus, Punch, 1892 · Public domain",
           "ratio": 0.772,
           "position": "50% 30%",
@@ -101,14 +112,14 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "story-scene",
       "eyebrow": "I · Power Was Not Enough · 1",
       "title": "Power was not enough.",
-      "footer": "The arguments a government used are called **ideologies**: ideas about how the world works and what is right.",
+      "footer": "Many of these arguments were **ideologies**: ideas about how the world works and what is right.",
       "kc": "Unit 6: Learning Objective A",
       "template": {
         "caption": "Jules Ferry, photographed by the Nadar studio, Paris",
         "steps": [
           {
             "label": "Parliaments",
-            "text": "Elected parliaments **voted the money** for many expeditions."
+            "text": "In Britain, France and Germany, elected parliaments **voted the money**."
           },
           {
             "label": "Voters",
@@ -141,7 +152,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "split-matrix",
       "eyebrow": "I · Power Was Not Enough · 2",
       "title": "One speech, three reasons: Paris, 28 July 1885.",
-      "footer": "Ferry urged the Chamber of Deputies to vote the government's request for money for an expedition to Madagascar. The Chamber voted the money.",
+      "footer": "Ferry urged the Chamber of Deputies to vote more money for a **war in Madagascar** that had begun in 1883. The Chamber voted the money.",
       "kc": "KC-5.2.III",
       "template": {
         "columns": [
@@ -181,7 +192,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "story-scene",
       "eyebrow": "II · Four Ideas · Science",
       "title": "\"Science\" says the strong should rule.",
-      "footer": "The twist: **Spencer himself opposed imperialism** all his life.",
+      "footer": "The twist: Spencer ranked races too, but he **opposed conquering them**.",
       "kc": "KC-5.2.III",
       "template": {
         "caption": "Herbert Spencer, who coined \"survival of the fittest\"",
@@ -196,7 +207,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "The misuse",
-            "text": "Others: races and nations compete like animals, so the strong rightly rule."
+            "text": "Applied to people: races compete like animals, so the strong should rule."
           },
           {
             "label": "Old belief",
@@ -311,7 +322,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "notice": "Which of Ferry's reasons is Clemenceau attacking?",
         "visual": {
           "url": "../assets/images/commons/georges-clemenceau-nadar-d28afd.jpg",
-          "alt": "An oval sepia portrait photograph of a man with short hair and a drooping moustache, in a dark suit and bow tie, looking to the right",
+          "alt": "An oval sepia portrait photograph of a man with short hair and a drooping moustache, in a dark suit and bow tie, looking to the left",
           "credit": "Georges Clemenceau, photograph by Nadar, probably 1870s · Public domain",
           "ratio": 0.778,
           "position": "50% 30%"
@@ -337,7 +348,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "At home",
-            "text": "Livingstone, 1857: \"an open path for commerce and Christianity.\""
+            "text": "Livingstone, 1857, in words reported as: \"an open path for commerce and Christianity.\""
           },
           {
             "label": "Abroad",
@@ -377,15 +388,15 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "note": "More than one idea at once",
             "items": [
               "Ferry: race, nation, duty",
-              "Bülow: flag and faith"
+              "Kipling: ranking and duty"
             ]
           },
           {
             "label": "They were hard to argue with",
             "note": "Every result became evidence",
             "items": [
-              "Success: \"proof\"",
-              "Resistance: \"proof\" too"
+              "Won? \"Fitter.\"",
+              "Resisted? \"Uncivilized.\""
             ]
           }
         ]
@@ -394,27 +405,31 @@ window.BEHISTORICAL_STUDENT_DECK = {
     {
       "kind": "story-steps",
       "eyebrow": "III · From a Vote to a Conquest · 1",
-      "title": "Madagascar: a reason, a treaty, a war, a colony.",
+      "title": "Madagascar: sold in Paris while it was being fought for.",
       "footer": "Sold in Paris, taken on the island. **No one from Madagascar voted in the Chamber.**",
       "kc": "KC-5.2.I.C",
       "template": {
         "steps": [
           {
-            "label": "July 1885",
-            "text": "**The reason.** Ferry gives his three reasons; the Chamber votes the money."
+            "label": "1883",
+            "text": "**A war.** French warships attack Madagascar's ports."
           },
           {
-            "label": "December 1885",
-            "text": "**The treaty.** France gains control of Madagascar's dealings with other countries."
+            "label": "July 1885",
+            "text": "**The vote.** Ferry gives his reasons. The war gets more money."
+          },
+          {
+            "label": "Dec. 1885",
+            "text": "**A treaty** ends it. France controls foreign affairs."
           },
           {
             "label": "1895",
-            "text": "**The war.** A French army takes the capital."
+            "text": "**A second war.** A French army takes the capital."
           },
           {
             "label": "1896",
             "key": true,
-            "text": "**The colony.** France annexes the island; its queen is exiled in 1897."
+            "text": "**The colony.** France annexes the island."
           }
         ]
       }
@@ -501,7 +516,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "caption": "Before: a company's warehouse, Amsterdam",
           "visual": {
             "url": "../assets/images/commons/voc-faaae0.jpg",
-            "alt": "A black-and-white engraving of a large three-storey warehouse with a central clock tower, with a shipyard in front of it where workers build a ship's hull among stacks of timber, and a sailing ship moored in the water in the foreground",
+            "alt": "A black-and-white engraving of a very long warehouse, several storeys high, with a central clock tower, with a shipyard in front of it where workers build a ship's hull among stacks of timber, and a sailing ship moored in the water in the foreground",
             "credit": "Joseph Mulder · Public domain",
             "ratio": 1.262,
             "position": "50% 50%"
@@ -514,7 +529,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "1799",
-            "text": "Dutch East India Company's charter ends; the **Dutch state** takes its lands."
+            "text": "The **Dutch state** takes its company's lands, then tightens and spreads its rule."
           },
           {
             "label": "1858",
@@ -576,15 +591,15 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kc": "KC-5.2.I.B",
       "template": {
         "left": {
-          "name": "Giving up land"
+          "name": "Older powers"
         },
         "right": {
-          "name": "Taking land"
+          "name": "Newer powers"
         },
         "rows": [
           {
             "label": "Asia",
-            "left": "Portugal keeps small footholds: Goa, Macau, part of Timor",
+            "left": "Portugal is left with small footholds: Goa, Macau, part of Timor",
             "right": "Britain takes Burma; France takes Vietnam, Cambodia and Laos"
           },
           {
@@ -647,7 +662,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "footer": "The claims became borders later, through **dozens of treaties** and through **conquest**.",
       "kc": "KC-5.2.I.C",
       "template": {
-        "caption": "The Berlin Conference, engraving after Adalbert von Roessler, 1884",
+        "caption": "The Berlin Conference, engraving after Adalbert von Roessler, 1884 or 1885",
         "steps": [
           {
             "label": "When",
@@ -702,7 +717,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "Tools",
-            "text": "**Unit 5** tools (steamships, quinine, rifles) make wars short."
+            "text": "**Unit 5** tools (steamships, quinine, rifles) made many wars short."
           },
           {
             "label": "Control",
@@ -888,7 +903,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "footer": "Alike, different, and **why**: that is a comparison.",
       "kc": "Unit 6: Learning Objective B",
       "template": {
-        "frame": "{{Road A}} and {{Road B}} both ended with {{a state ruling others' land}}, but they differed in {{one of the three questions}}, because {{a reason}}.",
+        "frame": "{{Road A}} and {{Road B}} were alike because {{what they shared}}, but they differed in {{one of the three questions}}, because {{a reason}}.",
         "exampleLabel": "Filled in, with Unit 4",
         "example": "From Unit 4: **Spain in the Americas** and **Portugal in the Indian Ocean** both ended with **European rule over land or trade others had controlled**, but they differed in **who moved in**: thousands of Spanish settlers, a few Portuguese at trading forts, because **Spain conquered land empires while Portugal mostly sought trade**."
       }
@@ -931,7 +946,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "frame-subtitle",
       "eyebrow": "The Hand-off",
       "title": "Sold at home. Taken abroad. One destination.",
-      "subtitle": "The Berlin Conference, 1884. Next, Topic 6.3: every one of those maps was drawn over people who were already there. What did they do?",
+      "subtitle": "The Berlin Conference, 1884 to 1885. Next, Topic 6.3: every one of those claims was made over people who were already there. What did they do?",
       "template": {
         "visual": {
           "url": "../assets/images/commons/kongokonferenz-e96b3e.jpg",

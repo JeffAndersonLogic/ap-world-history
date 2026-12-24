@@ -52,3 +52,47 @@ Surface codes: **F10** First & 10; **LD** lesson data; **RC** renderer config; *
 | Some roads are older than some of the ideas (Louisiana 1803, Waitangi 1840; "survival of the fittest" 1864) | F10, LD, Deck | Plain chronology from the rows above. It stops the retelling from claiming the ideas caused every road. | VERIFIED |
 
 ## Review findings
+
+Two fresh reviewers per pass read a rendered packet, not the build. H = history, P = page truth,
+readability, CED and ownership.
+
+### Pass 1, 2026-12-24 (17 findings: 16 fixed here, 1 fixed in part and reported)
+
+| # | Finding | Disposition |
+|---|---|---|
+| H1 | Madagascar: France had been at war there since 1883; the July 1885 money was for that war and the December 1885 treaty ended it, so "a reason, a treaty, a war, a colony" was the wrong order | FIXED on every surface of this lesson (reading, question 2, takeaway, card 4, map key and legend, Module 09 card, slides 7 and 14, notes, outline, story). Checked: "Franco-Hova Wars" and "First Madagascar expedition" (Tamatave bombarded June 1883; treaty 17 December 1885). The original 6.1 page, deck and its BeInTheRoom scenario say "expedition" and never mention the war: an adjacent finding for Jeff |
+| H2 | "Empire-building states were run by elected parliaments" is not true of Russia or of Leopold's Congo | FIXED: Britain, France and Germany named; Russia's tsar had no elected parliament until 1906 |
+| H3 | Spencer cleared of racial ranking | FIXED: he ranked races too, and opposed conquering them |
+| H4 | "They did a job nothing else could" is a sole-cause claim | FIXED |
+| H5 | Unit 5 tools "make wars short", without limit | FIXED: "many wars" |
+| H6 | Burma dated only to the last of three wars (notes) | FIXED |
+| H7 | Kipling "in the poem's own words and punctuation" | FIXED: printings differ slightly in punctuation |
+| H, not counted | Dates of the Clemenceau portrait and Kipling print | NO CHANGE: both settled in the 6.1 ledger ("probably", from the file record; the 1899 copyright line is printed on the picture) |
+| P1 | The Madagascar Vote saves its reflection under 6.1, so Gather All My Work on this page never found it | FIXED in the renderer (`beInTheRoom.topicKey`) with a check in `combined-lessons.test.js` shown to fail on a wrong key. **5.89 has the same gap** and was left alone: reported to Jeff |
+| P2 | Card 7 and slide 26 gave away half of Checkpoint 2; slide 22 is a finished comparison | FIXED: the likeness is off both; Checkpoint 2 asks for a pair other than India and New Zealand |
+| P3 | "Strengthened their control" (KC-5.2.I.A) not visible in the deck | FIXED on slide 16 (the Dutch state) |
+| P4 | Ideology defined as any argument a government used | FIXED: "many of the arguments" |
+| P5 | "Bülow: flag and faith" cites a line students never saw | FIXED: replaced with Kipling |
+| P6 | Slide 18's "Giving up land" over land Portugal kept | FIXED: older and newer powers |
+| P7 | Livingstone's words shown as an exact quotation | FIXED: "in words reported as" |
+| P8 | Slide 3's text over the engraving | FIXED: new layout, text beside the cartoon |
+| P9 | The scenario's AP Reflection wording | NOT FIXED HERE: the scenario belongs to the original 6.1; adjacent finding for Jeff |
+| P10 | A note about a matrix this deck does not have; a fan that "turns" in 1858 | FIXED: note rewritten; "the same cloth fan swings overhead" (the original 6.2 page still says turns) |
+
+### Pass 2, 2026-12-24 (13 findings, one found by both reviewers: 10 fixed here, 3 reported)
+
+| # | Finding | Disposition |
+|---|---|---|
+| H1 | Article 6 of the Berlin Act bound the powers in the Congo region, not over all African land | FIXED in the reading, lecture card 6, the Evidence Lab caption, slide 28's notes and the story |
+| H2 | The Madagascar Vote never says France was already at war there | REPORTED: the scenario belongs to the original 6.1; adjacent finding for Jeff |
+| H3 | Alt text: Rhodes holds his helmet, Clemenceau faces left, the warehouse is taller than three storeys | FIXED in this deck; the original 6.1 and 6.2 decks carry the same descriptions (adjacent) |
+| H4, P3 | The map key's last line runs out of its box | FIXED: shortened |
+| H5 | Catholic missionaries "since the 1860s" (scenario) | REPORTED with H2 |
+| H6 | Berlin engraving dated two ways | FIXED: 1884 or 1885 |
+| P1 | Lecture card 7 opens Road 4 on India, which is the contrast | FIXED: "India was not one of these" |
+| P2 | Slide 8's text runs out of its card | FIXED |
+| P4 | "To doubt the empire was to doubt your own country" stated as fact | FIXED: supporters could say so |
+| P5 | Slide 13: "proof" of what? | FIXED |
+| P6 | "Every one of those maps" with no maps shown | FIXED: "those claims" |
+| P7 | The scenario's AP Reflection wording | REPORTED (same as pass 1, P9) |
+

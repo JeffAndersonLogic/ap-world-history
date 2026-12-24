@@ -56,7 +56,7 @@ window.BEHISTORICAL_TEACHING = {
         "title": "Power was not enough",
         "kc": "Unit 6: Learning Objective A",
         "points": [
-          "Elected parliaments voted the money; voters chose them",
+          "In Britain, France and Germany, elected parliaments voted the money",
           "Governments needed soldiers; missions needed donors",
           "Ferry, 28 July 1885: factories, rank, duty",
           "The Chamber voted the money"
@@ -67,7 +67,7 @@ window.BEHISTORICAL_TEACHING = {
         "title": "Four ideas",
         "kc": "KC-5.2.III",
         "points": [
-          "Science: Spencer's phrase, 1864, carried to races; Spencer opposed imperialism",
+          "Science: Spencer's phrase, 1864, applied to races; Spencer ranked races but opposed conquest",
           "Nation: colonies as rank; Bülow, 1897, \"place in the sun\"",
           "Duty: Macaulay 1835, Kipling 1899; Clemenceau's answer",
           "Faith: missionary societies from the 1790s; Vietnam, 1858",
@@ -80,7 +80,7 @@ window.BEHISTORICAL_TEACHING = {
         "title": "From a vote to a conquest",
         "kc": "KC-5.2.I.C",
         "points": [
-          "Madagascar: vote and treaty 1885, war 1895, colony 1896",
+          "Madagascar: war from 1883, vote and treaty 1885, second war 1895, colony 1896",
           "A map shows where, not how",
           "Three questions: who before, how, who moved in"
         ]
@@ -365,7 +365,7 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       "id": "madagascar",
-      "label": "Madagascar: a reason, a treaty, a war, a colony.",
+      "label": "Madagascar: sold in Paris while it was being fought for.",
       "minutes": 2,
       "slide": 14,
       "range": "32-34",
@@ -537,7 +537,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         "land": [
           "CED pp. 116 and 117 (scripts/lib/ced-source/unit-6.js). Topic 6.1, learning objective A: explain how ideologies contributed to the development of imperialism from 1750 to 1900; Key Concept KC-5.2.III (Social Darwinism, nationalism, the civilizing mission, the desire to religiously convert indigenous populations); reasoning process Causation. Topic 6.2, learning objective B: compare processes by which state power shifted in various parts of the world from 1750 to 1900; Key Concepts KC-5.2.I.A, KC-5.2.I.B, KC-5.2.I.C, KC-5.2.I.D and KC-5.2.II.B; reasoning process Comparison. Both suggest skill 4.B, contextualization.",
-          "The story joins them at Madagascar: Ferry's speech of July 1885 won a vote; a treaty followed in December 1885, a war in 1895 and annexation in 1896. A reason became a treaty, a war and a colony. Story: docs/TOPIC-6-12-STORY-DRAFT.md.",
+          "The story joins them at Madagascar: France had been at war there since 1883; Ferry's speech of July 1885 helped win a vote for more money; a treaty ended that war in December 1885; a second war came in 1895 and annexation in 1896. The selling and the taking went on together. Story: docs/TOPIC-6-12-STORY-DRAFT.md.",
           "Do not teach \"first the ideas, then the roads.\" Some roads are older than some of the ideas: Louisiana, 1803, and Waitangi, 1840, come before \"survival of the fittest,\" 1864. The ideas helped; they did not start every road.",
           "Cut for time and kept on the original 6.1 and 6.2 decks: the Rhodes quotation, the soap advertisement as a 4.B model (it is an Evidence Lab card here), and the five-row matrix of roads.",
           "Bridge only: factories' needs (5.10, then 6.4 and 6.5); the 1857 rebellion, Samory Touré, the Asante as resisters and resistance in Madagascar (6.3); the Congo's rubber as an economy (6.4); Unit 5's tools.",
@@ -592,9 +592,8 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       "phase": "question",
-      "kind": "frame-subtitle",
+      "kind": "story-scene",
       "title": "How did states sell an empire at home, and how did they take one abroad?",
-      "subtitle": "Topics 6.1 and 6.2. Cecil Rhodes astride Africa, Punch magazine, 1892.",
       "notes": {
         "minutes": 1,
         "keys": [
@@ -612,9 +611,21 @@ window.BEHISTORICAL_TEACHING = {
         "listenFor": "Pride in the nation, money, a sense of superiority, spreading Christianity: any of the four, in students' words."
       },
       "template": {
-        "place": "top"
+        "place": "top",
+        "caption": "Cecil Rhodes in Punch, 1892",
+        "steps": [
+          {
+            "label": "At home",
+            "text": "A cartoon drawn for **British readers**. Who had to be persuaded?"
+          },
+          {
+            "label": "Abroad",
+            "text": "His boots on a continent where **other people lived**. How was it taken?"
+          }
+        ]
       },
-      "eyebrow": "The Question"
+      "eyebrow": "The Question",
+      "footer": "Topics 6.1 and 6.2, from 1750 to 1900."
     },
     {
       "phase": "roadmap",
@@ -705,13 +716,13 @@ window.BEHISTORICAL_TEACHING = {
       "eyebrow": "I · Power Was Not Enough · 1",
       "kc": "Unit 6: Learning Objective A",
       "title": "Power was not enough.",
-      "footer": "The arguments a government used are called **ideologies**: ideas about how the world works and what is right.",
+      "footer": "Many of these arguments were **ideologies**: ideas about how the world works and what is right.",
       "template": {
         "caption": "Jules Ferry, photographed by the Nadar studio, Paris",
         "steps": [
           {
             "label": "Parliaments",
-            "text": "Elected parliaments **voted the money** for many expeditions."
+            "text": "In Britain, France and Germany, elected parliaments **voted the money**."
           },
           {
             "label": "Voters",
@@ -742,9 +753,9 @@ window.BEHISTORICAL_TEACHING = {
           "So: persuade people at home"
         ],
         "land": [
-          "By the late 1800s the empire-building states were run more and more by elected parliaments: Britain widened the vote in 1867 and 1884; France's Chamber of Deputies was elected by universal male suffrage under the laws of 1875; Germany's Reichstag was elected by universal male suffrage from 1871. Taxpayers paid for many of the armies and fleets sent overseas, and voters chose the people who voted the money.",
+          "By the late 1800s elected parliaments voted money for overseas armies in three of the empire-building states: Britain widened the vote in 1867 and 1884; France's Chamber of Deputies was elected by universal male suffrage under the laws of 1875; Germany's Reichstag was elected by universal male suffrage from 1871. Not every empire worked this way: Russia had no elected national parliament until 1906. Taxpayers paid for many of the armies and fleets sent overseas, and voters chose the people who voted the money.",
           "Governments needed young men willing to serve as soldiers and officials, and churchgoers gave the money that sent missionaries abroad. Cheap newspapers carried colonial campaigns to millions of readers.",
-          "So a government that wanted an empire had to persuade. The arguments it used are ideologies, and the CED names four that \"were used to justify imperialism.\"",
+          "So a government that wanted an empire had to persuade. Many of the arguments it used are ideologies, and the CED names four that \"were used to justify imperialism.\"",
           "The photograph is Jules Ferry, whose speech is the next slide: a politician who needed votes."
         ],
         "ask": "Name two groups at home an empire needed, and what it needed from each.",
@@ -758,7 +769,7 @@ window.BEHISTORICAL_TEACHING = {
       "eyebrow": "I · Power Was Not Enough · 2",
       "kc": "KC-5.2.III",
       "title": "One speech, three reasons: Paris, 28 July 1885.",
-      "footer": "Ferry urged the Chamber of Deputies to vote the government's request for money for an expedition to Madagascar. The Chamber voted the money.",
+      "footer": "Ferry urged the Chamber of Deputies to vote more money for a **war in Madagascar** that had begun in 1883. The Chamber voted the money.",
       "template": {
         "columns": [
           {
@@ -796,14 +807,14 @@ window.BEHISTORICAL_TEACHING = {
         "minutes": 2,
         "keys": [
           "Ferry, 28 July 1885, Chamber of Deputies",
-          "Money for a Madagascar expedition",
+          "More money for the war in Madagascar",
           "His words: economic, civilization, patriotic",
           "Two of the three are ideologies",
           "He was trying to win a vote",
           "The Chamber voted the money"
         ],
         "land": [
-          "On 28 July 1885, Jules Ferry, prime minister of France until his government fell on 30 March 1885, spoke in the Chamber of Deputies in a debate on money for a military expedition to Madagascar.",
+          "On 28 July 1885, Jules Ferry, prime minister of France until his government fell on 30 March 1885, spoke in the Chamber of Deputies in a debate on more money for a war France had been fighting against the kingdom of Madagascar since 1883.",
           "He named his own three kinds of reasons: \"economic ideas,\" \"ideas of civilization,\" and ideas \"of a political and patriotic order\" (the Assemblée nationale's text; translations are the build's, and the \"superior races\" sentence is Ruth Kleinman's, in the Fordham Sourcebook, which misdates the speech to 1884).",
           "The economic reason belongs to 6.4 and 6.5; today is about the other two, which are ideologies. Ferry was not describing the world: he was trying to win a vote, and he won it.",
           "Ferry spoke in French; every quotation from him is a translation, and the slide says so."
@@ -819,7 +830,7 @@ window.BEHISTORICAL_TEACHING = {
       "eyebrow": "II · Four Ideas · Science",
       "kc": "KC-5.2.III",
       "title": "\"Science\" says the strong should rule.",
-      "footer": "The twist: **Spencer himself opposed imperialism** all his life.",
+      "footer": "The twist: Spencer ranked races too, but he **opposed conquering them**.",
       "template": {
         "caption": "Herbert Spencer, who coined \"survival of the fittest\"",
         "steps": [
@@ -833,7 +844,7 @@ window.BEHISTORICAL_TEACHING = {
           },
           {
             "label": "The misuse",
-            "text": "Others: races and nations compete like animals, so the strong rightly rule."
+            "text": "Applied to people: races compete like animals, so the strong should rule."
           },
           {
             "label": "Old belief",
@@ -851,16 +862,16 @@ window.BEHISTORICAL_TEACHING = {
         "keys": [
           "Darwin 1859: natural selection",
           "Spencer 1864: \"survival of the fittest\"",
-          "Others applied it to races and nations",
+          "Applied to races and nations",
           "Old racial ranking, new scientific dress",
           "Power turned into proof",
-          "Spencer opposed imperialism"
+          "Spencer ranked races, opposed conquest"
         ],
         "land": [
           "In On the Origin of Species (1859) Charles Darwin argued that living things change over many generations because those best suited to their surroundings tend to survive and reproduce. In Principles of Biology (1864) Herbert Spencer called this \"survival of the fittest.\"",
           "Social Darwinism carried the idea where the biology does not go: to human races and nations, which, it said, compete like animals, so the strong rightly rule the weak. It took an older belief in a racial hierarchy, a ranking of peoples with Europeans on top, and dressed it as science at a time when many readers trusted science above almost anything (5.1).",
           "Its trick was to turn power into proof: if Britain ruled India, that \"showed\" the British were fitter, so British rule was natural.",
-          "The twist: Spencer remained an opponent of imperialism and militarism all his life, and attacked the Boer War. Once an idea is out in the world, the people who use it decide what it is for."
+          "The twist: Spencer applied evolution to human societies himself and ranked races, with Europeans at the top; Social Statics (1851) even said empire had once served civilization by clearing away peoples he called inferior. Yet he opposed imperialism and militarism, and attacked the Boer War. Once an idea is out in the world, the people who use it decide what it is for."
         ],
         "ask": "Why is \"we rule them, so we must be fitter\" a circular argument?",
         "listenFor": "It uses the result (ruling) as proof of the cause (being fitter); it never tests the claim.",
@@ -1034,7 +1045,7 @@ window.BEHISTORICAL_TEACHING = {
           },
           {
             "label": "At home",
-            "text": "Livingstone, 1857: \"an open path for commerce and Christianity.\""
+            "text": "Livingstone, 1857, in words reported as: \"an open path for commerce and Christianity.\""
           },
           {
             "label": "Abroad",
@@ -1087,15 +1098,15 @@ window.BEHISTORICAL_TEACHING = {
             "note": "More than one idea at once",
             "items": [
               "Ferry: race, nation, duty",
-              "Bülow: flag and faith"
+              "Kipling: ranking and duty"
             ]
           },
           {
             "label": "They were hard to argue with",
             "note": "Every result became evidence",
             "items": [
-              "Success: \"proof\"",
-              "Resistance: \"proof\" too"
+              "Won? \"Fitter.\"",
+              "Resisted? \"Uncivilized.\""
             ]
           }
         ]
@@ -1111,8 +1122,8 @@ window.BEHISTORICAL_TEACHING = {
         ],
         "land": [
           "This is the objective's answer. The ideas were not the only cause: factories wanted cotton, rubber and markets (6.4 and 6.5), and industrial tools such as steamships, rifles and quinine made conquest easier (Unit 5's technology; sections III to VI show the conquests).",
-          "What the ideas did was different. They persuaded: parliaments to vote the money, young men to volunteer, churchgoers to give, officials to believe they were doing good.",
-          "They reinforced each other: Ferry put race, nation and duty in one speech; Bülow put flag and faith in one sentence.",
+          "The ideas made empire sound right, not only profitable. They helped persuade parliaments to vote the money, young men to volunteer, churchgoers to give, officials to believe they were doing good.",
+          "They reinforced each other: Ferry put race, nation and duty in one speech; Kipling called the people of the Philippines half child and their rule a burden, a ranking and a duty together.",
           "They were hard to argue with: if a conquest succeeded, Social Darwinism called it proof; if a people resisted, the civilizing mission called it a sign they needed civilizing."
         ],
         "ask": "Name one cause of imperialism that was not an idea.",
@@ -1125,26 +1136,30 @@ window.BEHISTORICAL_TEACHING = {
       "kind": "story-steps",
       "eyebrow": "III · From a Vote to a Conquest · 1",
       "kc": "KC-5.2.I.C",
-      "title": "Madagascar: a reason, a treaty, a war, a colony.",
+      "title": "Madagascar: sold in Paris while it was being fought for.",
       "footer": "Sold in Paris, taken on the island. **No one from Madagascar voted in the Chamber.**",
       "template": {
         "steps": [
           {
-            "label": "July 1885",
-            "text": "**The reason.** Ferry gives his three reasons; the Chamber votes the money."
+            "label": "1883",
+            "text": "**A war.** French warships attack Madagascar's ports."
           },
           {
-            "label": "December 1885",
-            "text": "**The treaty.** France gains control of Madagascar's dealings with other countries."
+            "label": "July 1885",
+            "text": "**The vote.** Ferry gives his reasons. The war gets more money."
+          },
+          {
+            "label": "Dec. 1885",
+            "text": "**A treaty** ends it. France controls foreign affairs."
           },
           {
             "label": "1895",
-            "text": "**The war.** A French army takes the capital."
+            "text": "**A second war.** A French army takes the capital."
           },
           {
             "label": "1896",
             "key": true,
-            "text": "**The colony.** France annexes the island; its queen is exiled in 1897."
+            "text": "**The colony.** France annexes the island."
           }
         ]
       },
@@ -1152,19 +1167,20 @@ window.BEHISTORICAL_TEACHING = {
         "minutes": 2,
         "keys": [
           "The hinge: both topics in one place",
-          "Idea: Ferry, 28 July 1885",
+          "First war, 1883 to 1885",
+          "Ideas: Ferry, 28 July 1885",
           "Diplomacy: treaty, December 1885",
-          "War: capital taken, 1895",
+          "Second war: capital taken, 1895",
           "Colony 1896; queen exiled 1897"
         ],
         "land": [
           "This slide joins the two topics. Section II asked what the ideas claimed; this shows one of them, with other reasons beside it, helping a real conquest happen. Point back to Ferry's three reasons.",
-          "By the treaty of 17 December 1885 France gained control of Madagascar's dealings with other countries. France called the island its protectorate; the queen's government did not agree that it had given that much away. In 1895 a French army took the capital, Antananarivo. In 1896 France annexed the island by law, and in February 1897 it deposed Queen Ranavalona III and sent her into exile.",
+          "The fighting came before the vote. French warships bombarded the port of Tamatave in June 1883, and the money voted in July 1885 was for that war. The treaty of 17 December 1885 ended it, and France gained control of Madagascar's dealings with other countries. France called the island its protectorate; the queen's government did not agree that it had given that much away. In 1895 a French army took the capital, Antananarivo. In 1896 France annexed the island by law, and in February 1897 it deposed Queen Ranavalona III and sent her into exile.",
           "It is also KC-5.2.I.C in one place: diplomacy and warfare used together. Be careful with cause: the vote of 1885 did not make the war of 1895 certain. Ten years and other decisions lie between them.",
           "People in Madagascar resisted. Name it and leave it for Topic 6.3. The BeInTheRoom scenario puts students in the Chamber for the 1885 vote."
         ],
         "ask": "Which step was diplomacy, and which was war?",
-        "listenFor": "The treaty of December 1885 was diplomacy; the army of 1895 was war.",
+        "listenFor": "The treaty of December 1885 was diplomacy; there were two wars, 1883 to 1885 and 1895.",
         "avoid": "Avoid saying Ferry's speech caused the conquest by itself. It helped win a vote; factories, rivalry and an army did their part.",
         "ap": "Causation meets Comparison: a reason helps cause a process, and the process can then be compared with others."
       }
@@ -1221,7 +1237,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         "land": [
           "The objective asks students to compare processes. These three questions are the categories of comparison: every road can be described by who held power before, how it changed hands, and who moved in.",
-          "Have students copy them at the top of their notes. Return to them on every road, and on the matrix.",
+          "Have students copy them at the top of their notes. Return to them on every road.",
           "The five scenes are AI-generated reconstructions, one for each road the lesson visits (the Queen's proclamation in India, Japanese troops landing on Taiwan, a French column in West Africa, a settler farm in New Zealand, Russian troops at Tashkent). They are labeled on the slide; they help students picture each road and are not evidence of what any of those days looked like."
         ],
         "ask": "Why compare how, and not just where?",
@@ -1247,7 +1263,7 @@ window.BEHISTORICAL_TEACHING = {
           },
           {
             "label": "1799",
-            "text": "Dutch East India Company's charter ends; the **Dutch state** takes its lands."
+            "text": "The **Dutch state** takes its company's lands, then tightens and spreads its rule."
           },
           {
             "label": "1858",
@@ -1343,15 +1359,15 @@ window.BEHISTORICAL_TEACHING = {
       "footer": "Here power often changed hands by a **treaty at the end of a war**. The islanders did not sign.",
       "template": {
         "left": {
-          "name": "Giving up land"
+          "name": "Older powers"
         },
         "right": {
-          "name": "Taking land"
+          "name": "Newer powers"
         },
         "rows": [
           {
             "label": "Asia",
-            "left": "Portugal keeps small footholds: Goa, Macau, part of Timor",
+            "left": "Portugal is left with small footholds: Goa, Macau, part of Timor",
             "right": "Britain takes Burma; France takes Vietnam, Cambodia and Laos"
           },
           {
@@ -1378,7 +1394,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         "land": [
           "In the 1500s Spain and Portugal built great empires across the oceans; by the 1800s they were fading. Portugal kept only small footholds in Asia, such as Goa, Macau and part of Timor.",
-          "Newer industrial powers moved in: Britain took Burma (1885 to 1886); France built French Indochina from Vietnam, Cambodia and Laos (1860s to 1893); Germany proclaimed a protectorate over part of New Guinea in 1884.",
+          "Newer industrial powers moved in: Britain took Burma in three wars (1824 to 1826, 1852, 1885), none of it from Portugal; France built French Indochina from Vietnam, Cambodia and Laos (1860s to 1893); Germany proclaimed a protectorate over part of New Guinea in 1884.",
           "Japan beat Qing China in 1894 to 1895; by the Treaty of Shimonoseki (17 April 1895), \"China cedes to Japan in perpetuity and full sovereignty\" the island of Formosa (Taiwan). The United States beat Spain in 1898; by the Treaty of Paris (10 December 1898), Spain ceded the Philippines and Guam (and Puerto Rico, in the Caribbean), and the United States paid $20 million. The United States annexed Hawai'i in July 1898, five years after its queen was overthrown.",
           "In 1899 Spain sold the Caroline and Northern Mariana Islands to Germany.",
           "Students see both treaties in the Evidence Lab.",
@@ -1442,7 +1458,7 @@ window.BEHISTORICAL_TEACHING = {
       "title": "Diplomacy: rules, not borders.",
       "footer": "The claims became borders later, through **dozens of treaties** and through **conquest**.",
       "template": {
-        "caption": "The Berlin Conference, engraving after Adalbert von Roessler, 1884",
+        "caption": "The Berlin Conference, engraving after Adalbert von Roessler, 1884 or 1885",
         "steps": [
           {
             "label": "When",
@@ -1511,7 +1527,7 @@ window.BEHISTORICAL_TEACHING = {
           },
           {
             "label": "Tools",
-            "text": "**Unit 5** tools (steamships, quinine, rifles) make wars short."
+            "text": "**Unit 5** tools (steamships, quinine, rifles) made many wars short."
           },
           {
             "label": "Control",
@@ -1600,7 +1616,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         "ask": "Which of the three questions makes India and New Zealand look most different?",
         "listenFor": "Who moved in: officials who would leave against settlers who stayed and took the land.",
-        "ap": "A difference with a reason: settlers wanted land to live on, so the fight was over land and who had authority over it. Keep this reason in the room's talk rather than on the slide: it is half of a Checkpoint 2 answer."
+        "ap": "A difference with a reason: settlers wanted land to live on, so the fight was over land and who had authority over it. This is the class's worked comparison, so Checkpoint 2 asks for a different pair."
       }
     },
     {
@@ -1762,7 +1778,7 @@ window.BEHISTORICAL_TEACHING = {
       "title": "Say it in one sentence: the roads.",
       "footer": "Alike, different, and **why**: that is a comparison.",
       "template": {
-        "frame": "{{Road A}} and {{Road B}} both ended with {{a state ruling others' land}}, but they differed in {{one of the three questions}}, because {{a reason}}.",
+        "frame": "{{Road A}} and {{Road B}} were alike because {{what they shared}}, but they differed in {{one of the three questions}}, because {{a reason}}.",
         "exampleLabel": "Filled in, with Unit 4",
         "example": "From Unit 4: **Spain in the Americas** and **Portugal in the Indian Ocean** both ended with **European rule over land or trade others had controlled**, but they differed in **who moved in**: thousands of Spanish settlers, a few Portuguese at trading forts, because **Spain conquered land empires while Portugal mostly sought trade**."
       },
@@ -1843,7 +1859,7 @@ window.BEHISTORICAL_TEACHING = {
       "kind": "frame-subtitle",
       "eyebrow": "The Hand-off",
       "title": "Sold at home. Taken abroad. One destination.",
-      "subtitle": "The Berlin Conference, 1884. Next, Topic 6.3: every one of those maps was drawn over people who were already there. What did they do?",
+      "subtitle": "The Berlin Conference, 1884 to 1885. Next, Topic 6.3: every one of those claims was made over people who were already there. What did they do?",
       "template": {},
       "notes": {
         "minutes": 2,
@@ -1855,7 +1871,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         "land": [
           "Land the spine: four ideas sold it, five roads took it, and every road ended with one state ruling land that other people had ruled.",
-          "The picture is a wood engraving of the Berlin Conference after a drawing by the German artist Adalbert von Roessler, published in the magazine Über Land und Meer in 1884 or 1885. It holds both halves: men deciding rules about a continent on the wall, in an agreement that also promised, in Article 6, to care for the \"moral and material well-being\" of the people whose land was being claimed. No African state was invited.",
+          "The picture is a wood engraving of the Berlin Conference after a drawing by the German artist Adalbert von Roessler, published in the magazine Über Land und Meer in 1884 or 1885. It holds both halves: men deciding rules about a continent on the wall, in an agreement that also promised, in Article 6, to care for the \"moral and material well-being\" of the people of the Congo region. No African state was invited.",
           "Leave the 6.3 question open; do not answer it."
         ],
         "ask": "Say both topics in one sentence, with one example.",

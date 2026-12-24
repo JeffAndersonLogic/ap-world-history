@@ -75,18 +75,18 @@ the world, and they had new tools to take them. But having the power to take a p
 as having a reason, and having a reason is not the same as holding the land. Empire had to be sold
 at home, and it had to be taken abroad. This is the story of both halves.
 
-**Part 1: Power was not enough.** By the late 1800s the countries building empires were run more and
-more by elected parliaments. Taxpayers paid for many of the armies sent overseas, voters chose the
+**Part 1: Power was not enough.** By the late 1800s elected parliaments in Britain, France and Germany
+voted the money (Russia had none until 1906). Taxpayers paid for many of the armies sent overseas, voters chose the
 people who voted the money, governments needed young men willing to serve, and churchgoers paid to
 send missionaries. So a government had to persuade. On 28 July 1885 Jules Ferry urged France's
-Chamber of Deputies to vote money for an expedition to Madagascar. He gave three kinds of reasons:
+Chamber of Deputies to vote more money for a war France had been fighting in Madagascar since 1883. He gave three kinds of reasons:
 factories needed places to sell; France must not "descend from the first rank to the third or the
 fourth"; and "the superior races have a right because they have a duty. They have the duty to
 civilize the inferior races." The Chamber voted the money.
 
 **Part 2: Four ideas that sold empire.** *Science.* Social Darwinism took Herbert Spencer's phrase
 "survival of the fittest" (1864) and applied it to races and nations, so that power became proof.
-Spencer himself opposed imperialism. *The nation.* After 1871 the great powers kept score with
+Spencer ranked races too, but opposed conquering them. *The nation.* After 1871 the great powers kept score with
 colonies; in 1897 Bülow demanded Germany's "place in the sun." *Duty.* The civilizing mission called
 rule a sacrifice: Macaulay in 1835, Kipling's "White Man's burden" in 1899. Clemenceau answered
 Ferry: "Superior races? Inferior races? That is easily said!" *Faith.* From the 1790s churchgoers
@@ -95,11 +95,11 @@ became an argument, and in 1858 France and Spain sent warships to Vietnam, givin
 missionaries as a reason. The ideas were one cause among several. They persuaded, they reinforced
 each other, and they were hard to argue with.
 
-**Part 3: From a vote to a conquest.** Follow Ferry's vote to the island. In December 1885 France and
-Madagascar signed a treaty that gave France control of Madagascar's dealings with other countries.
-France said that made the island its protectorate; the queen's government did not agree. In 1895 a
-French army took the capital. In 1896 France made Madagascar a colony, and in 1897 it sent Queen
-Ranavalona III into exile. A reason sold in Paris became a treaty, then a war, then a colony. That is
+**Part 3: From a vote to a conquest.** Follow Ferry's vote to the island. The money was for a war already
+being fought. In December 1885 a treaty ended it and gave France control of Madagascar's dealings with other countries.
+France said that made the island its protectorate; the queen's government did not agree. In 1895 came a second war,
+and a French army took the capital. In 1896 France made Madagascar a colony, and in 1897 it sent Queen
+Ranavalona III into exile. The selling in Paris and the taking on the island went on together. That is
 one road. There were others, and some were older than these ideas. To compare them, ask three
 questions: Who held power before? How did it change hands? Who moved in?
 
@@ -114,8 +114,8 @@ United States took the Philippines from Spain in 1898, each by a treaty after a 
 
 **Part 5: Road 3, war and diplomacy in Africa.** At Berlin, 1884 to 1885, fourteen states agreed on
 rules for claiming African land; no African state was invited. The conference did not draw Africa's
-borders. The treaty even carried one of the four ideas inside it: Article 6 promised to care for the
-"moral and material well-being" of the peoples being claimed. Then treaties pressed on African
+borders. The treaty even carried one of the four ideas inside it: in Article 6 the powers in the
+Congo region promised to care for the "moral and material well-being" of the people living there. Then treaties pressed on African
 rulers, and armies, turned claims into control: France inland from Senegal, Britain against the
 Asante. By 1914 only Ethiopia and Liberia were independent.
 
@@ -131,7 +131,7 @@ such as factories' needs and new tools. States then took and held land by five r
 in who held power before, how it changed hands and who moved in. Every road ended with one state
 ruling land that other people had ruled.
 
-**And it hands on a turn.** Every one of those maps was drawn over people who were already there. In
+**And it hands on a turn.** Every one of those claims was made over people who were already there. In
 Topic 6.3: what did they do?
 
 ## 4. The spine
@@ -184,7 +184,7 @@ the arrow into "five roads" is "helped", not "caused".
   Asante as resisters, Madagascar's later resistance (6.3); the rubber economy (6.4); Unit 5's tools.
 - **Dropped for time, kept on the original pages:** Rhodes's 1877 quotation slide, the soap
   advertisement as the 4.B model (it stays an Evidence Lab card), the Livingstone lecture card.
-- **Hands to 6.3:** "Every one of those maps was drawn over people who were already there."
+- **Hands to 6.3:** "Every one of those claims was made over people who were already there."
 
 ## 9. Fact-check list
 

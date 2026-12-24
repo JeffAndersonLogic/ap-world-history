@@ -325,6 +325,16 @@ const DECKS = [
     backUrl: 'lesson-6-12-reasons-and-roads-to-empire.html#lecture'
   },
   {
+    // Combined lesson: Topics 6.4 and 6.5 (docs/claude/combined-lessons.md).
+    key: '6.45',
+    sources: [
+      'teacher/data/topic-6-45-teaching-base.js',
+      'teacher/data/topic-6-45-presentation-assets.js'
+    ],
+    student: 'assets/data/presentations/topic-6-45-student.js',
+    backUrl: 'lesson-6-45-what-the-land-gave-who-set-the-terms.html#lecture'
+  },
+  {
     key: '6.3',
     sources: [
       'teacher/data/topic-6-3-teaching-base.js',
@@ -608,6 +618,7 @@ function buildDeck(deck) {
     '6.1': topic31Slides,
     '6.2': topic31Slides,
     '6.12': topic31Slides,
+    '6.45': topic31Slides,
     '6.3': topic31Slides,
     '6.4': topic31Slides,
     '6.5': topic31Slides,

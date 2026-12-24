@@ -2143,6 +2143,15 @@ const BH_COMBINED_LESSONS = {
       "6.2"
     ],
     "closing": null
+  },
+  "6.45": {
+    "label": "Topics 6.4 and 6.5",
+    "short": "6.4 + 6.5",
+    "topics": [
+      "6.4",
+      "6.5"
+    ],
+    "closing": null
   }
 };
 // ── END INLINED COMBINED LESSONS ────────────────────────────────────────────
@@ -3848,8 +3857,18 @@ const BEINTHEROOM_REFLECTION_PROMPT = 'Step out of character and explain what th
 // whatever prompt text it actually showed, and this pulls it back in under the
 // beintheroom-response id WORK_ITEMS already declares. See
 // assets/js/behistorical-beintheroom-capture.js.
+//
+// A scenario saves under its OWN topic, so a combined lesson that links one
+// (6.1 and 6.2 on one page, linking 6.1's Madagascar Vote) has to say which:
+// lesson.beInTheRoom.topicKey. Without it the page looked under its internal
+// id, found nothing, and left the reflection out of the Canvas submission
+// (found by a reviewer of the 6.1 + 6.2 lesson, 2026-12-24).
+function beInTheRoomTopicKey() {
+  return String((L.beInTheRoom && L.beInTheRoom.topicKey) || workTopicId() || '');
+}
+
 function injectBeInTheRoomAnswer(stored) {
-  const topicKey = workTopicId();
+  const topicKey = beInTheRoomTopicKey();
   if (!topicKey) return;
   const raw = BHDraftStore.get(`behistorical-beintheroom-${topicKey}`);
   if (!raw) return;
@@ -4369,7 +4388,7 @@ function syncApplyLocal(id, value) {
   }
 
   if (id === 'beintheroom-response') {
-    const key = `behistorical-beintheroom-${workTopicId()}`;
+    const key = `behistorical-beintheroom-${beInTheRoomTopicKey()}`;
     let cur = {};
     try { cur = JSON.parse(BHDraftStore.get(key) || '{}') || {}; } catch (e) { cur = {}; }
     // `parts` would put the old words back in their separate boxes.

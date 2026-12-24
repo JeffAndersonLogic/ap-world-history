@@ -149,9 +149,9 @@ window.BEHISTORICAL_LESSON = {
       {
         title: "Power Was Not Enough",
         bullets: [
-          "By the late 1800s, parliaments **voted the money** for armies overseas, and voters chose those parliaments. Governments needed young men willing to serve as soldiers and officials, and churchgoers paid for missions.",
-          "So a government that wanted an empire had to **persuade people at home**. The arguments it used were **ideologies**, ideas about how the world works and what is right.",
-          "On 28 July 1885, Jules Ferry urged France's Chamber of Deputies to vote money for an expedition to Madagascar. He gave three kinds of reasons: economic, \"civilization,\" and \"political and patriotic\" (translated from French). The Chamber voted the money."
+          "By the late 1800s, elected parliaments in Britain, France and Germany **voted money** for armies overseas, and voters chose those parliaments. Governments needed young men willing to serve as soldiers and officials, and churchgoers paid for missions.",
+          "So a government that wanted an empire had to **persuade people at home**. Many of the arguments it used were **ideologies**, ideas about how the world works and what is right.",
+          "On 28 July 1885, Jules Ferry urged France's Chamber of Deputies to vote more money for a war France had been fighting in Madagascar since 1883. He gave three kinds of reasons: economic, \"civilization,\" and \"political and patriotic\" (translated from French). The Chamber voted the money."
         ],
         image: {
           title: "Jules Ferry",
@@ -164,8 +164,8 @@ window.BEHISTORICAL_LESSON = {
         title: "Two Ideas: Science and the Nation",
         bullets: [
           "**Social Darwinism** took a phrase from the study of living things, Herbert Spencer's \"survival of the fittest\" (1864), and carried it to human races and nations: they compete like animals, so the strong rightly rule the weak. It dressed an old **racial hierarchy** in the language of science.",
-          "Its trick was to turn power into proof: ruling others was taken as evidence of being \"fitter.\" **Spencer himself opposed imperialism all his life.**",
-          "**Nationalism** made colonies a way to keep score. After Germany unified in 1871 the great powers measured themselves against each other. In 1897 Germany's Bernhard von Bülow demanded \"our **place in the sun**\" (translated from German). To doubt the empire was to doubt your own country."
+          "Its trick was to turn power into proof: ruling others was taken as evidence of being \"fitter.\" Spencer ranked races too, but **he opposed conquering them**.",
+          "**Nationalism** made colonies a way to keep score. After Germany unified in 1871 the great powers measured themselves against each other. In 1897 Germany's Bernhard von Bülow demanded \"our **place in the sun**\" (translated from German). Supporters could say that anyone who doubted the empire doubted the country."
         ],
         image: {
           title: "The Rhodes Colossus (Punch, 1892)",
@@ -192,7 +192,7 @@ window.BEHISTORICAL_LESSON = {
         title: "From a Vote to a Conquest: Madagascar",
         bullets: [
           "A few days after Ferry spoke, **Georges Clemenceau** answered him: \"Superior races? Inferior races? That is easily said!\" (translated from French). He lost: the money was voted.",
-          "In December 1885 a treaty gave France control of Madagascar's dealings with other countries. In 1895 a French army took the capital, and in 1896 France made the island a colony. A reason sold in Paris became a treaty, then a war, then a colony.",
+          "That December a treaty ended the war and gave France control of Madagascar's dealings with other countries. In 1895 a second war took the capital, and in 1896 France made the island a colony. War, a vote, a treaty, a second war, a colony: selling the empire at home and taking it abroad went on together.",
           "The ideas were **one cause among several**: factories' needs (Topics 6.4 and 6.5) and industrial ships and weapons (Unit 5) mattered too. And some land was taken long before some of these ideas existed: the United States bought Louisiana in 1803.",
           "To compare the ways states took land, ask three questions: **Who held power before? How did it change hands? Who moved in?**"
         ],
@@ -221,22 +221,22 @@ window.BEHISTORICAL_LESSON = {
         title: "Road 3: War and Diplomacy in Africa",
         bullets: [
           "**Diplomacy:** at the **Berlin Conference**, 1884 to 1885, fourteen states, with no African state invited, agreed on **rules** for claiming African land. The conference **did not draw Africa's borders**; most were drawn in later treaties.",
-          "One of the four ideas was written into the agreement: Article 6 promised to care for the \"moral and material well-being\" of the peoples whose land was being claimed.",
+          "One of the four ideas was written into the agreement: in Article 6 the powers with land or influence in the Congo region promised to care for the \"moral and material well-being\" of the people living there.",
           "**Warfare:** France sent armies inland from Senegal and formed **French West Africa** beginning in 1895. Britain fought the Asante kingdom more than once. Steamships, quinine against malaria and faster-firing rifles (Unit 5) made many of these wars short and one-sided. By 1914 only Ethiopia and Liberia were still independent."
         ],
         image: {
           title: "The Berlin Conference, 1884",
           url: "../assets/images/commons/kongokonferenz-e96b3e.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:Kongokonferenz.jpg",
-          caption: "A wood engraving of the Berlin Conference after a drawing by the German artist Adalbert von Roessler, 1884, with a map of Africa on the wall."
+          caption: "A wood engraving of the Berlin Conference after a drawing by the German artist Adalbert von Roessler, published in 1884 or 1885, with a map of Africa on the wall."
         }
       },
       {
         title: "Roads 4 and 5: Settlers and Neighbors",
         bullets: [
-          "**Road 4, settlers who came to stay.** Around 1900 about a thousand British men in the top civil service, with Indian clerks and soldiers, ruled most of India, and most British people there expected to go home. In a **settler colony**, newcomers took land and stayed. In New Zealand, after the **Treaty of Waitangi** (1840), settlers outnumbered Māori by 1858, and wars over authority and land were fought from 1845 to 1872.",
+          "**Road 4, settlers who came to stay.** India was **not** one of these: around 1900 about a thousand British men in the top civil service, with Indian clerks and soldiers, ruled most of it, and most British people there expected to go home. A **settler colony** was different: newcomers took land and stayed. In New Zealand, after the **Treaty of Waitangi** (1840), settlers outnumbered Māori by 1858, and wars over authority and land were fought from 1845 to 1872.",
           "**Road 5, growing next door.** The **United States, Russia and Japan** conquered and settled the land beside them. The United States bought Louisiana (1803), forced Native nations west after 1830, and took California and the Southwest from Mexico (1848). Russia took Tashkent (1865) and Samarkand (1868). Japan sent settlers to Hokkaido from 1869, onto Ainu land.",
-          "**Alike:** every road ended with **one state ruling land that other people had ruled**. **Different:** who held power before, how it changed hands, and who moved in."
+          "Two roads can start in different places and still end in the same one. To compare them, use the three questions from the Madagascar card."
         ],
         image: {
           title: "The Registan, Samarkand",
@@ -268,7 +268,7 @@ window.BEHISTORICAL_LESSON = {
   },
   primarySource: {
     title: "Primary Source: Kipling, \"The White Man's Burden\" (1899)",
-    intro: "In 1899, as the United States decided whether to keep the Philippines, which it had taken from Spain in 1898, the British writer Rudyard Kipling published a poem urging Americans to rule them. This is its first stanza, in the poem's own words and punctuation. The full poem is in the public domain.",
+    intro: "In 1899, as the United States decided whether to keep the Philippines, which it had taken from Spain in 1898, the British writer Rudyard Kipling published a poem urging Americans to rule them. This is its first stanza, in the poem's own words (printings differ slightly in punctuation). The full poem is in the public domain.",
     text: "Take up the White Man's burden— / Send forth the best ye breed— / Go bind your sons to exile / To serve your captives' need; / To wait in heavy harness, / On fluttered folk and wild— / Your new-caught, sullen peoples, / Half-devil and half-child. (Rudyard Kipling, \"The White Man's Burden,\" 1899)",
     questions: [
       "Kipling calls ruling the Philippines a \"burden.\" Which of the four ideas (science, the nation, duty, or faith) does that word belong to, and how can you tell?",
@@ -279,12 +279,13 @@ window.BEHISTORICAL_LESSON = {
   beSurreal: {
     title: "BeSurreal: Same Desk, New Ruler",
     desc: "Calcutta, 1 November 1858. You are a clerk in the East India Company's offices, and today a proclamation says your employer no longer rules India.",
-    intro: "You are a clerk in the offices of the East India Company in Calcutta, and you have copied its letters and accounts for eleven years. This morning, 1 November 1858, a proclamation from Queen Victoria is read in the city. It says the Queen has taken upon herself the government of the territories the Company ruled, and that everyone now working for the Company keeps their post. You walk back to your desk. The same ledgers are stacked on it, the same fan turns overhead, the same rains will come next year. Only the name at the top of the paper has changed.",
+    intro: "You are a clerk in the offices of the East India Company in Calcutta, and you have copied its letters and accounts for eleven years. This morning, 1 November 1858, a proclamation from Queen Victoria is read in the city. It says the Queen has taken upon herself the government of the territories the Company ruled, and that everyone now working for the Company keeps their post. You walk back to your desk. The same ledgers are stacked on it, the same cloth fan swings overhead, the same rains will come next year. Only the name at the top of the paper has changed.",
     detail: "Last year a great rebellion shook northern India, and Parliament in London decided that a company should no longer rule it. Nobody in your office was asked.",
     prompt: "Make a list: what changed in your office today, and what stayed the same? Then explain why a change of ruler can matter even when the border, the land and the clerks stay the same. Last, look back at the four ideas that sold empire at home. Which one might a speaker in London use to explain why the Queen should rule India, and what would you want to ask that speaker?"
   },
   beInTheRoom: {
     url: "../beintheroom/unit-6/the-madagascar-vote.html",
-    desc: "On 28 July 1885 Jules Ferry urged France's Chamber of Deputies to vote the government's request for money for a military expedition to Madagascar, with reasons about French factories, France's rank among the great powers, and a “duty to civilize.” You are a deputy, and you must decide how to vote. Nobody from Madagascar sits in the Chamber."
+    desc: "On 28 July 1885 Jules Ferry urged France's Chamber of Deputies to vote the government's request for more money for its war in Madagascar, with reasons about French factories, France's rank among the great powers, and a “duty to civilize.” You are a deputy, and you must decide how to vote. Nobody from Madagascar sits in the Chamber.",
+    topicKey: "6.1"
   }
 };

@@ -700,9 +700,53 @@ module.exports = [
       { kind: 'area', tone: 'sand', text: 'Road 3 \u00b7 West Africa: French and British treaties and wars' },
       { kind: 'area', tone: 'gold', text: 'Road 4 \u00b7 New Zealand: British settler colony after 1840' },
       { kind: 'area', tone: 'slate', text: 'Road 5 \u00b7 Central Asia: Russia conquers neighbors, 1865 to 1876' },
-      { kind: 'flow', step: 1, text: 'Road 3 \u00b7 Paris to Madagascar: a vote in 1885, conquest in 1895' }
+      { kind: 'flow', step: 1, text: 'Road 3 \u00b7 Paris to Madagascar: war money, 1885; conquest, 1895' }
     ],
     note: 'Other dots: Road 2, Taiwan and the Philippines; Road 5, Hokkaido and the American West. The arrow joins two places; it is not a route. Shaded regions are approximate.'
+  },
+
+  // Combined lesson 6.45 (Topics 6.4 and 6.5; docs/TOPIC-6-45-STORY-DRAFT.md): what
+  // each place sold, and who set the terms, on one map.
+  {
+    id: 'topic-6-45',
+    code: 'Topics 6.4 and 6.5',
+    title: 'What the Land Gave, Who Set the Terms, 1750 to 1900',
+    subtitle: 'Topics 6.4 and 6.5 \u00b7 What the Land Gave, Who Set the Terms',
+    highlights: [
+      { zone: 'egypt', label: 'COTTON', tone: 'gold', legend: 'Egypt, cotton: loans and debt, then British occupation, 1882' },
+      { zone: 'nigerDelta', label: 'PALM OIL', labelSide: 'left', tone: 'sage', legend: 'Niger Delta, palm oil: British firms, then force, 1887' },
+      { zone: 'riverPlate', label: 'MEAT', labelSide: 'left', tone: 'plum', legend: 'Argentina and Uruguay, meat: independent; British money' },
+      { zone: 'andes', label: 'GUANO', labelSide: 'left', tone: 'slate', legend: 'Peru, guano: its own government controlled the sale' },
+      { zone: 'eastAsia', label: 'TEA', tone: 'sand', legend: 'China, tea: Opium Wars and unequal treaties' },
+      { zone: 'southAsia', label: 'OPIUM, COTTON', labelSide: 'below', tone: 'bronze', legend: 'India, opium and cotton: ruled by the British' }
+    ],
+    points: [
+      { at: [-0.12, 51.5], label: 'Britain', note: 'factories, cities, banks', side: 'left' },
+      { at: [-60.0, -3.1], label: 'Amazon', note: 'rubber, wild trees', side: 'right' },
+      { at: [21.5, -1.5], label: 'Congo basin', note: 'rubber, wild vines', side: 'right' },
+      { at: [24.77, -28.74], label: 'Kimberley', note: 'diamonds, from 1871', side: 'right' },
+      { at: [113.26, 23.13], label: 'Canton', note: 'opium destroyed, 1839', side: 'right' },
+      { at: [-58.38, -34.6], label: 'Buenos Aires', note: 'docks, 1887 to 1897', side: 'right' }
+    ],
+    flows: [
+      { from: 'southAsia', to: 'eastAsia', label: 'opium to China', bow: 0.2 },
+      { from: 'britain', to: 'riverPlate', label: 'British money', bow: 0.18 },
+      { from: 'egypt', to: 'britain', label: 'cotton to Britain', bow: -0.2 },
+      { from: 'nigerDelta', to: 'britain', label: 'palm oil to Britain', bow: 0.12 }
+    ],
+    legend: [
+      { kind: 'area', tone: 'gold', text: 'Egypt: debt, then British occupation, 1882' },
+      { kind: 'area', tone: 'sage', text: 'Niger Delta: British protectorate, 1885' },
+      { kind: 'area', tone: 'plum', text: 'Argentina, Uruguay: independent; British money' },
+      { kind: 'area', tone: 'slate', text: 'Peru: its government controlled guano sales' },
+      { kind: 'area', tone: 'sand', text: 'China: not a colony; unequal treaties' },
+      { kind: 'area', tone: 'bronze', text: 'India: ruled by the British' },
+      { kind: 'flow', step: 1, text: 'Opium from British India to China' },
+      { kind: 'flow', step: 2, text: 'British money to Argentina' },
+      { kind: 'flow', step: 3, text: 'Egyptian cotton to Britain' },
+      { kind: 'flow', step: 4, text: 'Palm oil to Britain' }
+    ],
+    note: 'Labels in capitals name what each place sold. Arrows join two places; they are not routes. Shaded regions mark places, not borders, and are approximate.'
   },
   // ── Unit 6 ──────────────────────────────────────────────────────────────────
   {

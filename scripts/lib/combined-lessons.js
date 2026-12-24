@@ -54,7 +54,8 @@ const COMBINED_LESSONS = [
   // closing with the unit's synthesis topic, 5.10. Built by its own session.
   { id: '5.89', topics: ['5.8', '5.9'], closing: '5.10' },
   // Unit 6 (Jeff, 2026-12-24): three pairings, built without class dates.
-  { id: '6.12', topics: ['6.1', '6.2'] }
+  { id: '6.12', topics: ['6.1', '6.2'] },
+  { id: '6.45', topics: ['6.4', '6.5'] }
 ];
 
 // The shape firestore/firestore.rules accepts for a topic key, after the

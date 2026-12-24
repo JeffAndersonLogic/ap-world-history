@@ -19,7 +19,7 @@
     key: [
       {
         label: "Paris, Madagascar, and Arrow 1",
-        detail: "In July 1885 Jules Ferry urged France's Chamber of Deputies to vote money for an expedition to Madagascar. France took the island's capital in 1895 and made it a colony in 1896 (Road 3, war and diplomacy)."
+        detail: "In July 1885 Jules Ferry urged France's Chamber of Deputies to vote more money for a war in Madagascar that had begun in 1883. A treaty ended that war in December 1885. France fought again in 1895, took the island's capital, and made it a colony in 1896 (Road 3, war and diplomacy)."
       },
       {
         label: "Berlin",
@@ -73,7 +73,8 @@
 
   lesson.beInTheRoom = {
     url: "../beintheroom/unit-6/the-madagascar-vote.html",
-    desc: "On 28 July 1885 Jules Ferry urged France's Chamber of Deputies to vote the government's request for money for a military expedition to Madagascar, with reasons about French factories, France's rank among the great powers, and a “duty to civilize.” You are a deputy, and you must decide how to vote. Nobody from Madagascar sits in the Chamber. In this lesson you know what came next: a treaty in December 1885, and a conquest ten years later."
+    topicKey: "6.1",
+    desc: "On 28 July 1885 Jules Ferry urged France's Chamber of Deputies to vote the government's request for more money for its war in Madagascar, with reasons about French factories, France's rank among the great powers, and a “duty to civilize.” You are a deputy, and you must decide how to vote. Nobody from Madagascar sits in the Chamber. France had been at war there since 1883. In this lesson you know what came next: a treaty that ended that war in December 1885, and a conquest ten years later."
   };
 
   lesson.skillBuilder = {
@@ -171,7 +172,7 @@
       successCriteria: [
         lesson.successCriteria[2].criteria
       ],
-      prompt: "Explain how empires were justified and how they were built between 1750 and 1900. (1) Choose ONE of the four ideologies and explain how it helped empire happen: who did it persuade, and to do what? Use a specific example. Then name ONE cause of empire that was not an idea. (2) Choose TWO of the five ways states took land, with a specific example of each, and explain one way they were alike. (3) Explain one way they were different: who held power before, how it changed hands, or who moved in. (4) Explain why they were different.",
+      prompt: "Explain how empires were justified and how they were built between 1750 and 1900. (1) Choose ONE of the four ideologies and explain how it helped empire happen: who did it persuade, and to do what? Use a specific example. Then name ONE cause of empire that was not an idea. (2) Choose TWO of the five ways states took land, with a specific example of each, and explain one way they were alike. Choose a pair other than India and New Zealand, which the class compared together. (3) Explain one way they were different: who held power before, how it changed hands, or who moved in. (4) Explain why they were different.",
       responseType: "Checkpoint 2",
       skill: "Comparison",
       terms: [
@@ -241,7 +242,7 @@
         "Art. 35: the Powers must establish “authority in the regions occupied ... sufficient to protect existing rights ...”"
       ],
       alt: "Text plate. General Act of the Berlin Conference, 26 February 1885. Article 6: the Powers must “care for the improvement of the conditions of [the native tribes’] moral and material well-being.” Article 35: the Powers must establish “authority in the regions occupied ... sufficient to protect existing rights.”",
-      caption: "Two of the articles that fourteen states, with no African state invited, agreed at Berlin. Article 35 applies to new claims on the coast.",
+      caption: "Two of the articles that fourteen states, with no African state invited, agreed at Berlin. Article 6 covers the Congo region; Article 35 applies to new claims on the coast.",
       prompt: "Which of the four ideas can you hear in Article 6? What does Article 35 say a power must set up in the places it occupies? Why might governments want both sentences in the same agreement, and who was not there to answer Article 6?"
     },
     {

@@ -156,6 +156,41 @@ check('no label is typed in the renderer outside the inlined table', labelsTyped
 const shows = ['lesson-title', 'footer-topic-label'].every(id => new RegExp(`byId\\('${id}'\\)\\.textContent = \`\\$\\{topicDisplayLabel\\(\\)\\}`).test(renderer));
 check('the page header and footer read the topic through topicDisplayLabel()', shows);
 check('Gather All My Work heads the paste with the label', /line1: 'AP World History' \+ \(combined \? ', ' \+ combined\.label/.test(renderer));
+// A linked BeInTheRoom scenario saves the reflection under the scenario's own
+// topic, not the combined lesson's id, so the lesson must name that topic or
+// the answer never reaches Gather All My Work (found 2026-12-24).
+const roomKeyProblem = (scenarioId, declared) => scenarioId === declared ? ''
+  : `the scenario saves under ${scenarioId}, the lesson reads ${declared || 'its internal id'}`;
+check('control: a lesson that does not name its scenario\'s topic is caught', roomKeyProblem('6.1', undefined) !== '');
+check('control: a lesson that names the wrong topic is caught', roomKeyProblem('6.1', '6.2') !== '');
+check('control: a lesson that names it passes', roomKeyProblem('6.1', '6.1') === '');
+// 5.89 predates the check: reported to Jeff on 2026-12-24, not changed here.
+const ROOM_KEY_KNOWN = new Set(['5.89']);
+for (const e of combinedLessons()) {
+  const f = fs.readdirSync(dataDir).find(n => n.startsWith(`lesson-${e.id.replace('.', '-')}-`) && !/renderer-config|standards-addon/.test(n));
+  if (!f) continue;
+  // The same stub page scripts/build-skills-map.js loads every lesson with.
+  const ctx = { window: {}, document: {
+    addEventListener() {}, getElementById: () => null, querySelectorAll: () => [], querySelector: () => null,
+    createElement: () => ({ style: {}, setAttribute() {}, appendChild() {} }),
+    head: { appendChild() {} }, body: { appendChild() {} }
+  } };
+  ctx.globalThis = ctx.window;
+  for (const n of [f, `lesson-${e.id.replace('.', '-')}-renderer-config.js`]) {
+    if (fs.existsSync(path.join(dataDir, n))) require('vm').runInNewContext(fs.readFileSync(path.join(dataDir, n), 'utf8'), ctx);
+  }
+  const lesson = Object.values(ctx.window).find(v => v && v.meta && v.meta.topic) || {};
+  const room = lesson.beInTheRoom || {};
+  if (!room.url) continue;
+  const html = fs.readFileSync(path.join(ROOT, `unit-${e.id.split('.')[0]}`, room.url), 'utf8');
+  const scenarioId = (html.match(/SCENARIO\s*=\s*\{\s*"?id"?\s*:\s*["']([\d.]+)["']/) || [])[1];
+  const problem = roomKeyProblem(scenarioId, room.topicKey);
+  if (problem && ROOM_KEY_KNOWN.has(e.id)) console.log(`  NOTE  ${e.id} (${e.label}): known gap, ${problem}`);
+  else check(`${e.id} reads its scenario's reflection`, !problem, problem);
+}
+check('the renderer reads and restores under the declared scenario topic',
+  (renderer.match(/behistorical-beintheroom-\$\{(?:topicKey|beInTheRoomTopicKey\(\))\}/g) || []).length === 2 && /const topicKey = beInTheRoomTopicKey\(\);/.test(renderer));
+
 check('storage keys still use meta.topic', /function workTopicId\(\) \{\n  return String\(\(L\.meta && L\.meta\.topic\) \|\| ''\)/.test(renderer));
 
 console.log(failed ? `\n  FAIL  ${failed} check(s) failed\n` : '\n  PASS  combined lessons\n');

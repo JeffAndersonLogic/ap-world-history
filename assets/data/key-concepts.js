@@ -1006,6 +1006,28 @@ window.BEHISTORICAL_KEY_CONCEPTS = {
       "text": "The United States, Russia, and Japan expanded their land holdings by conquering and settling neighboring territories."
     }
   ],
+  "6.45": [
+    {
+      "code": "Unit 6: Learning Objective D",
+      "text": "Explain how various environmental factors contributed to the development of the global economy from 1750 to 1900."
+    },
+    {
+      "code": "KC-5.1.II.A",
+      "text": "The need for raw materials for factories and increased food supplies for the growing population in urban centers led to the growth of export economies around the world that specialized in commercial extraction of natural resources and the production of food and industrial crops. The profits from these raw materials were used to purchase finished goods."
+    },
+    {
+      "code": "Unit 6: Learning Objective E",
+      "text": "Explain how various economic factors contributed to the development of the global economy from 1750 to 1900."
+    },
+    {
+      "code": "KC-5.2.I.E",
+      "text": "Industrialized states and businesses within those states practiced economic imperialism primarily in Asia and Latin America."
+    },
+    {
+      "code": "KC-5.1.II.C",
+      "text": "Trade in some commodities was organized in a way that gave merchants and companies based in Europe and the U.S. a distinct economic advantage."
+    }
+  ],
   "7.1": [
     {
       "code": "Unit 7: Learning Objective A",

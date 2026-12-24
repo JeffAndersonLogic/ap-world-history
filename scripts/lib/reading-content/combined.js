@@ -553,11 +553,11 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "Start at home. By the late 1800s, the countries building empires were run more and more by elected parliaments. Taxpayers paid for many of the armies sent overseas, and voters chose the people who voted that money. Governments needed young men willing to serve as soldiers and officials. Churchgoers gave the money that sent missionaries abroad. So a government that wanted an empire had to <strong>persuade</strong> people. The arguments it used were <span class=\"kt\">ideologies</span>: sets of ideas that explain how the world works and say what is right."
+            "html": "Start at home. By the late 1800s, elected parliaments in countries such as Britain, France and Germany voted the money their governments spent. (Not every empire worked this way: Russia's tsar had no elected parliament until 1906.) Taxpayers paid for many of the armies sent overseas, and voters chose the people who voted that money. Governments needed young men willing to serve as soldiers and officials. Churchgoers gave the money that sent missionaries abroad. So a government that wanted an empire had to <strong>persuade</strong> people. Many of the arguments it used were <span class=\"kt\">ideologies</span>: sets of ideas that explain how the world works and say what is right."
           },
           {
             "type": "p",
-            "html": "Watch one politician do it. On 28 July 1885 Jules Ferry, who had been France's prime minister until that spring, asked France's elected Chamber of Deputies to pay for a military expedition to Madagascar, a large island off the southeast coast of Africa. He gave three kinds of reasons (his words are translated from French). France's factories needed new places to sell their goods. A great nation that stayed at home would \"descend from the first rank to the third or the fourth.\" And third:"
+            "html": "Watch one politician do it. On 28 July 1885 Jules Ferry, who had been France's prime minister until that spring, asked France's elected Chamber of Deputies for more money for a war France had been fighting since 1883 in Madagascar, a large island off the southeast coast of Africa. He gave three kinds of reasons (his words are translated from French). France's factories needed new places to sell their goods. A great nation that stayed at home would \"descend from the first rank to the third or the fourth.\" And third:"
           },
           {
             "type": "pull",
@@ -580,15 +580,15 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "<strong>Science.</strong> In 1859 Charles Darwin argued that living things change over many generations, because the creatures best suited to their surroundings tend to survive and have young. In 1864 the English writer Herbert Spencer gave that idea a catchy name: \"survival of the fittest.\" Other writers carried it where Darwin's biology does not go, to human races and nations. Races and nations, they said, compete like animals, and the strong rightly rule the weak. That is <span class=\"kt\">Social Darwinism</span>. It dressed a much older ranking of races, with Europeans at the top, in the language of science."
+            "html": "<strong>Science.</strong> In 1859 Charles Darwin argued that living things change over many generations, because the creatures best suited to their surroundings tend to survive and have young. In 1864 the English writer Herbert Spencer gave that idea a catchy name: \"survival of the fittest.\" Then the idea was carried where Darwin's biology does not go, to human races and nations. Races and nations, people said, compete like animals, and the strong rightly rule the weak. That is <span class=\"kt\">Social Darwinism</span>. It dressed a much older ranking of races, with Europeans at the top, in the language of science."
           },
           {
             "type": "p",
-            "html": "Its trick was to turn power into proof. If Britain ruled India, that showed the British were \"fitter,\" so British rule was natural. Yet Spencer himself opposed imperialism all his life. Once an idea is out in the world, the people who use it decide what it is for."
+            "html": "Its trick was to turn power into proof. If Britain ruled India, that showed the British were \"fitter,\" so British rule was natural. Spencer himself ranked races this way, yet he opposed conquering them. Others used his phrase to defend conquest. Once an idea is out in the world, the people who use it decide what it is for."
           },
           {
             "type": "p",
-            "html": "<strong>The nation.</strong> You met <span class=\"kt\">nationalism</span>, loyalty to a nation, in Unit 5, building new states such as Italy (1861) and Germany (1871). After 1871 the great powers measured themselves against each other, and colonies became a way to keep score. That was Ferry's \"first rank\" argument. In 1897 Germany's foreign secretary, Bernhard von Bülow, told the German parliament: \"we do not want to put anyone in our shadow, but we also demand our place in the sun\" (translated from German). To doubt the empire was to doubt your own country."
+            "html": "<strong>The nation.</strong> You met <span class=\"kt\">nationalism</span>, loyalty to a nation, in Unit 5, building new states such as Italy (1861) and Germany (1871). After 1871 the great powers measured themselves against each other, and colonies became a way to keep score. That was Ferry's \"first rank\" argument. In 1897 Germany's foreign secretary, Bernhard von Bülow, told the German parliament: \"we do not want to put anyone in our shadow, but we also demand our place in the sun\" (translated from German). Supporters of empire could say that anyone who doubted it doubted the country."
           }
         ],
         "callout": {
@@ -615,7 +615,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "So the four ideas were not the only causes of empire, but they did a job nothing else could. They <strong>persuaded</strong> people. They <strong>reinforced each other</strong>: Ferry put race, nation and duty into one speech. And they were <strong>hard to argue with</strong>: if a conquest succeeded, Social Darwinism called that proof, and if a people resisted, the civilizing mission called that a sign they needed civilizing."
+            "html": "So the four ideas were not the only causes of empire, and not the only arguments for it. But they made empire sound right, not only profitable. They <strong>persuaded</strong> people. They <strong>reinforced each other</strong>: Ferry put race, nation and duty into one speech. And they were <strong>hard to argue with</strong>: if a conquest succeeded, Social Darwinism called that proof, and if a people resisted, the civilizing mission called that a sign they needed civilizing."
           }
         ],
         "callout": {
@@ -630,11 +630,11 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "Now follow Ferry's vote to the island. In December 1885 France and Madagascar signed a treaty that gave France control of Madagascar's dealings with other countries. France said that made the island its <span class=\"kt\">protectorate</span>, a place that keeps its own ruler but is under a stronger state's control. The queen's government did not agree that it had given that much away. In 1895 a French army took the capital. In 1896 France made Madagascar a colony, and in 1897 it sent Queen Ranavalona III into exile."
+            "html": "Now follow Ferry's vote to the island. French warships had been attacking Madagascar's ports since 1883, and the money he won was for that war. In December 1885 a treaty ended the war and gave France control of Madagascar's dealings with other countries. France said that made the island its <span class=\"kt\">protectorate</span>, a place that keeps its own ruler but is under a stronger state's control. The queen's government did not agree that it had given that much away. In 1895 came a second war, and a French army took the capital. In 1896 France made Madagascar a colony, and in 1897 it sent Queen Ranavalona III into exile."
           },
           {
             "type": "p",
-            "html": "A reason sold in Paris became a treaty, then a war, then a colony. That is one road to empire. There were others, and some of them were older than some of these ideas: the United States bought Louisiana in 1803, long before anyone wrote \"survival of the fittest.\""
+            "html": "A war, a vote, a treaty, a second war, a colony: the selling in Paris and the taking on the island went on together. That is one road to empire. There were others, and some of them were older than some of these ideas: the United States bought Louisiana in 1803, long before anyone wrote \"survival of the fittest.\""
           },
           {
             "type": "p",
@@ -680,7 +680,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "Read the agreement and you can hear one of the four ideas inside it. In Article 6 the powers promised to care for the \"moral and material well-being\" of the peoples whose land they were claiming. Those peoples had no seat in the room."
+            "html": "Read the agreement and you can hear one of the four ideas inside it. In Article 6 the powers with land or influence in the Congo region promised to care for the \"moral and material well-being\" of the people living there. Those peoples had no seat in the room."
           },
           {
             "type": "p",
@@ -720,7 +720,7 @@ module.exports = {
         }
       }
     ],
-    "takeaway": "Industrial states had the power to take other people's land, but empire had to be sold at home and taken abroad. Four ideologies did the selling. Social Darwinism dressed an old racial ranking as science. Nationalism made colonies a scoreboard (Ferry's \"first rank,\" 1885; Bülow's \"place in the sun,\" 1897). The civilizing mission called rule a duty (Ferry, 1885; Kipling, 1899). The desire to convert people sent missionaries abroad and gave governments a reason to act (Vietnam, 1858). The ideas were one cause among several: they persuaded voters, soldiers, donors and officials. In Madagascar, a vote in Paris in 1885 led to a treaty, a war in 1895, and a colony in 1896. States took land by five roads: governments took over from companies or a king (Dutch lands, 1799; India, 1858; the Congo, 1908); new powers took lands in Asia and the Pacific as Spain and Portugal faded (Taiwan, 1895; the Philippines, 1898); Europeans used diplomacy (Berlin set rules, not borders) and war in Africa; settlers moved in to stay (New Zealand after 1840); and the United States, Russia and Japan conquered and settled their neighbors. Four ideas, five roads, one destination: a state ruling land that other people had ruled.",
+    "takeaway": "Industrial states had the power to take other people's land, but empire had to be sold at home and taken abroad. Four ideologies did the selling. Social Darwinism dressed an old racial ranking as science. Nationalism made colonies a scoreboard (Ferry's \"first rank,\" 1885; Bülow's \"place in the sun,\" 1897). The civilizing mission called rule a duty (Ferry, 1885; Kipling, 1899). The desire to convert people sent missionaries abroad and gave governments a reason to act (Vietnam, 1858). The ideas were one cause among several: they persuaded voters, soldiers, donors and officials. In Madagascar, France was already at war when Paris voted more money in 1885; a treaty that year, a second war in 1895 and a colony in 1896 followed. States took land by five roads: governments took over from companies or a king (Dutch lands, 1799; India, 1858; the Congo, 1908); new powers took lands in Asia and the Pacific as Spain and Portugal faded (Taiwan, 1895; the Philippines, 1898); Europeans used diplomacy (Berlin set rules, not borders) and war in Africa; settlers moved in to stay (New Zealand after 1840); and the United States, Russia and Japan conquered and settled their neighbors. Four ideas, five roads, one destination: a state ruling land that other people had ruled.",
     "checkBadge": "Check Your Thinking",
     "checkTitle": "Three Questions, Supported Answers Only",
     "questions": [
@@ -733,14 +733,260 @@ module.exports = {
       {
         "num": "02",
         "skill": "Developments and Processes",
-        "text": "Using Section 4, explain how France went from a speech in Paris to ruling Madagascar. Put the steps in order, and say which step was diplomacy and which was war.",
-        "placeholder": "First, in 1885... Then... The diplomacy was... The war was..."
+        "text": "Using Section 4, explain how France went from a speech in Paris to ruling Madagascar. Put the steps in order, and say which step was diplomacy and which steps were war.",
+        "placeholder": "The war began in... In July 1885... Then... The diplomacy was... The wars were..."
       },
       {
         "num": "03",
         "skill": "Comparison",
         "text": "Using Sections 5 to 7, choose TWO of the five roads. Explain one way they were alike and one way they were different, with a specific example from each road.",
         "placeholder": "Road ___ and Road ___ were alike because both... They were different because... For example..."
+      }
+    ],
+    "submitNote": "Organize your thinking here, submit your final work in Canvas.",
+    "navPrev": {
+      "href": "#",
+      "label": "&#8592; Map &amp; Geography"
+    },
+    "navNext": {
+      "href": "#",
+      "label": "Content Delivery &#8594;"
+    },
+    "lessonFile": "",
+    "padQuestionNumbers": true
+  },
+  "6.45": {
+    "topicKey": "6.45",
+    "title": "What the Land Gave, Who Set the Terms",
+    "sourceFile": "first-and-10-topic-6-45-what-the-land-gave-who-set-the-terms.html",
+    "unitDir": "unit-6",
+    "moduleBadge": "Module 02",
+    "moduleName": "First &amp; 10 Reading",
+    "readingEyebrow": "First &amp; 10 Reading",
+    "supportHeadings": {
+      "before": "The Story to Hold Onto",
+      "target": "Question for Today"
+    },
+    "showFooter": true,
+    "showFooterNote": false,
+    "titleHtml": "What the Land Gave, <em>Who Set the Terms</em>",
+    "deck": "Factories needed raw materials and growing cities needed food, so whole regions of the world came to sell one or two things abroad. What each could sell depended on its land. But who decided the price, the ships, the loans and the rules? This reading follows the goods from the ground they came from to the people who set the terms.",
+    "skillTags": [
+      "Continuity and Change",
+      "Causation",
+      "Contextualization"
+    ],
+    "supportCards": {
+      "beforeYouRead": "<strong>The land decided what a place could sell. Factories and cities decided how much. Whoever set the terms kept the advantage.</strong> As you read, make a table with four columns: <strong>Place, What did the land give?, Who wanted it?, Who set the terms, and how?</strong>",
+      "readingTarget": "How did the land, and the people who controlled the money and the trade, build a world economy between 1750 and 1900?"
+    },
+    "vocabulary": [
+      "Raw Materials",
+      "Export Economy",
+      "Industrial Crop",
+      "Broker",
+      "Guano",
+      "Finished Goods",
+      "Economic Imperialism",
+      "Investment",
+      "Opium Wars",
+      "Unequal Treaty",
+      "Tariff",
+      "Creditor",
+      "Commodity"
+    ],
+    "sections": [
+      {
+        "number": "1",
+        "label": "The Demand",
+        "heading": "Hungry Factories, Hungry Cities",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "Topic 6.3 ended with a turn: even where people kept their land, the world economy reached them. So what did the industrial countries want from them, and who decided the price?"
+          },
+          {
+            "type": "p",
+            "html": "By the 1800s Britain's factories turned out cloth, soap, machines and rails. Every factory needed <span class=\"kt\">raw materials</span>, the unprocessed things a factory turns into products, and many of them could not be grown or dug in Britain: cotton to spin, oils to make soap and to grease machines, and later rubber."
+          },
+          {
+            "type": "p",
+            "html": "At the same time, the people who worked in the factories lived in growing cities. By 1851 more than half the people of England and Wales lived in towns, and people in towns buy their food rather than grow it. So the industrial countries needed two things from the rest of the world: <strong>raw materials for factories and food for city workers.</strong>"
+          },
+          {
+            "type": "p",
+            "html": "Around the world, whole regions came to specialize in one or two of those things, grown or dug for sale abroad. Historians call that an <span class=\"kt\">export economy</span>. Where each one grew up depended on the land."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Causation",
+          "raw": "<p><strong>The land alone did not make an export economy.</strong> A river or a mine had been there for centuries. What changed was that factories and cities far away suddenly wanted what it held. Keep both halves in every answer: what the land gave, and who wanted it.</p>"
+        }
+      },
+      {
+        "number": "2",
+        "label": "What the Land Gave",
+        "heading": "Crops for Factories",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "<strong>Cotton in Egypt.</strong> The Nile gave water and the sun gave heat. From the 1820s the ruler, Muhammad Ali, made farmers grow a new long-fibered cotton that British spinners prized, and had canals dug to water it in summer, when the Nile ran low. A crop grown to supply factories is an <span class=\"kt\">industrial crop</span>. Then, from 1861 to 1865, the American Civil War cut off cotton from the United States South, where most of Britain's cotton had come from. British mills turned to Egypt, prices soared, and Egyptian farmers planted far more. When the war ended, American cotton came back and prices fell. Remember that rise and fall. Egypt comes back in Section 6."
+          },
+          {
+            "type": "p",
+            "html": "<strong>Palm oil in West Africa.</strong> Oil palms grew in the forest belt near the coast, many of them in groves that the villages around them tended. People there had cooked with palm oil for centuries. After Britain ended its own slave trade in 1807, British merchants turned more and more to palm oil, to make soap and candles and to grease machines. Britain's imports rose from under 200 tons a year in the late 1790s to more than 30,000 tons a year by the early 1850s. African producers gathered and pressed the fruit, and African traders called <span class=\"kt\">brokers</span>, the middlemen of the trade, carried the oil down the rivers to European ships."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Continuity and Change",
+          "raw": "<p>Palm oil was not new to West Africa (<em>continuity</em>). Who wanted it, and how much, was new (<em>change</em>). <strong>For every export, ask whether the good itself was new, or only the buyer.</strong></p>"
+        }
+      },
+      {
+        "number": "3",
+        "label": "What the Land Gave",
+        "heading": "Riches Already There, and Food for Cities",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "Some exports were not grown at all. They were taken from what was already there. <strong>Rubber</strong> came from trees that grew wild in the Amazon rainforest and from wild vines in the Congo basin. Factories wanted it once it could be made tough and stretchy (1839), and wanted far more once the air-filled bicycle tire arrived in 1888. In the Congo, King Leopold II of Belgium ruled the land as his own state. From 1891 his state claimed the forests' rubber, and his agents and soldiers forced villages to bring it in, punishing those who brought too little with beatings, hostage-taking and killing."
+          },
+          {
+            "type": "p",
+            "html": "On the dry coast of <strong>Peru</strong> it almost never rains, so the droppings of millions of seabirds, called <span class=\"kt\">guano</span>, piled up on offshore islands and dried. Guano is a powerful fertilizer, something spread on fields to make crops grow. From the 1840s Peru sold it to farmers in Britain and the United States, whose worn-out fields fed growing cities. Farther south, the rainless Atacama coast also held guano, and Chile took most of it from Peru and Bolivia in a war (1879 to 1884). In <strong>South Africa</strong>, diamonds lay in pipes of old volcanic rock, and miners rushed to Kimberley in 1871 to dig them for wealthy buyers in Britain and the rest of Europe."
+          },
+          {
+            "type": "p",
+            "html": "<strong>Meat from Argentina and Uruguay</strong> fed the cities. The pampas are flat grasslands where cattle can graze all year. At first the cattle were worth their hides and salted beef. Then, from 1877, ships with freezing machines carried frozen meat across the Atlantic, and from the 1880s frozen beef and mutton went to Britain's cities. <strong>The grass was old. The cold ship was new.</strong>"
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Environment",
+          "raw": "<p>The College Board asks about <strong>various environmental factors</strong>. An environmental factor is something about a place's land, water or climate. Do not just write \"the environment.\" Name it: a river, a rainless coast, a forest belt, a grassland, a kind of rock.</p>"
+        }
+      },
+      {
+        "number": "4",
+        "label": "The Turn",
+        "heading": "An Old Pattern and a New Question",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "What did the sellers do with the money? They bought <span class=\"kt\">finished goods</span>, the manufactured products of the industrial countries: cotton cloth, tools, guns, rails and locomotives. On the Niger Delta, European traders handed African brokers cloth, salt, cooking pots and guns on credit, and the brokers paid them back in palm oil."
+          },
+          {
+            "type": "p",
+            "html": "Raw goods out, finished goods back was an <strong>old pattern</strong>. Since the 1500s, silver and sugar had flowed from the Americas to Europe (Unit 4). What was <strong>new</strong> was what the goods were for (factories and city food), how much moved and how fast (steamships, railways, refrigeration), and the places drawn in, many of them not colonies."
+          },
+          {
+            "type": "p",
+            "html": "It sounds like a fair trade. But every trade has <strong>terms</strong>: the price, the taxes, the ships, the loans, the rules. Sometimes the seller set them. Peru's government owned the guano and controlled its sale, and buyers complained about the price. Often, though, the terms were set by someone far away. Industrial countries wanted buyers for what their factories made, and cheap raw materials. Their banks wanted places for <span class=\"kt\">investment</span>, putting money into a business, a loan or a project abroad to earn a profit."
+          },
+          {
+            "type": "p",
+            "html": "Sometimes they took a place and ruled it as a colony (Topic 6.2). Often they did not need to. When an industrial state or its businesses control another country's trade or money without ruling it, historians call it <span class=\"kt\">economic imperialism</span>. The College Board says it happened \"primarily in Asia and Latin America.\" <em>Primarily</em> means mostly, not only."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Causation",
+          "raw": "<p>For every case in the rest of this reading, ask three questions. <strong>What was the push?</strong> (What did the industrial country or its businesses want?) <strong>What was the tool?</strong> (How did they get it?) <strong>Who set the terms?</strong></p>"
+        }
+      },
+      {
+        "number": "5",
+        "label": "China",
+        "heading": "Warships and Treaties",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "People in Britain drank more and more Chinese tea, but China wanted few British goods, so British merchants paid in silver. They needed something China would buy. They found opium, a drug made from poppies. The East India Company, which ruled much of India, controlled opium growing in Bengal as a monopoly and sold the opium at auction in Calcutta to private merchants, many of them British, who smuggled it into China, where it was banned. American merchants carried opium from the Ottoman Empire. Opium coming into China rose from about 4,000 chests a year in 1790 to about 40,000 by the late 1830s, and silver flowed out of China to pay for it."
+          },
+          {
+            "type": "p",
+            "html": "In 1839 the emperor's commissioner, <strong>Lin Zexu</strong>, seized more than 20,000 chests of opium at Canton and destroyed it. Britain sent warships. In the first of the <span class=\"kt\">Opium Wars</span> (1839 to 1842), British steam warships and guns beat China's war junks and forts. The <strong>Treaty of Nanjing</strong> (1842) opened five Chinese ports to British merchants, gave Hong Kong to Britain, made China pay $21 million, and promised a fixed, published <span class=\"kt\">tariff</span>, the tax a country charges on goods coming in or going out. A second treaty in 1843 set the tariffs low and let British subjects in China be tried in British courts. From 1856 to 1860 <strong>Britain and France</strong> fought China together and forced more: eleven more ports, and a legal opium trade."
+          },
+          {
+            "type": "p",
+            "html": "Historians call agreements like these <span class=\"kt\">unequal treaties</span>: China signed them after losing a war, and they gave rights to foreigners and none like them to China. <strong>China kept its emperor and its government. But it could no longer set its own tariffs, judge foreigners on its own soil, or keep opium out.</strong>"
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Contextualization",
+          "raw": "<p>Why did a war about opium end in a treaty about ports and tariffs? Put it inside the bigger story: Britain's factories needed buyers, and its merchants needed something to trade for tea. <strong>What Britain wanted from China was trade on its own terms, not China itself to rule.</strong></p>"
+        }
+      },
+      {
+        "number": "6",
+        "label": "Argentina and Egypt",
+        "heading": "Loans and Debt",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "<strong>Argentina</strong> had been independent since 1816, and it sold more and more to Europe: wool and hides, and later beef and wheat. But Buenos Aires sat on a wide, shallow river, and big ships had to anchor about twelve miles out. In 1882 Argentina's Congress approved new docks, drawn by a British engineer and paid for with money raised in London through a British bank, Barings. They were built from 1887 to 1897. British companies also came to own many of Argentina's railways. Argentina's leaders invited the money, and its landowners grew rich. But the loans had to be repaid in London, and when the boom collapsed in 1890, Argentina's economy shrank by about a tenth in a year. <strong>Historians still argue whether this was empire.</strong>"
+          },
+          {
+            "type": "p",
+            "html": "<strong>Egypt</strong> shows how an export could turn into a debt. During the American Civil War, cotton money poured in. Egypt's rulers borrowed heavily from European banks in those years and after, and Isma'il, who ruled from 1863, spent the loans on railways and canals and on finishing the Suez Canal, which opened in 1869. Then cotton prices fell, but the loans still had to be repaid. In 1875, deep in debt, Isma'il sold Egypt's shares in the canal to Britain. In 1876 a commission acting for Egypt's European <span class=\"kt\">creditors</span>, the people and banks a debt is owed to, began overseeing Egypt's debts. In 1882, after an Egyptian revolt led by Ahmed Urabi, Britain invaded and occupied Egypt. <strong>Control through debt ended in an army.</strong>"
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Causation",
+          "raw": "<p>Careful with cause. Cotton did not cause Egypt's debt by itself: costly loans and big building projects did much of it. And Egypt is in Africa. That is one reason to notice the word <em>primarily</em> in the College Board's sentence.</p>"
+        }
+      },
+      {
+        "number": "7",
+        "label": "The Trade Itself",
+        "heading": "Who Ran the Trade?",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "A <span class=\"kt\">commodity</span> is a raw good bought and sold in bulk, like cotton or palm oil. The College Board says trade in <em>some</em> commodities was organized to give merchants and companies in Europe and the United States the advantage. To see how, follow a crop after it leaves the field. Growing it was only the first step. Then someone lent money, shipped it, sold it, and turned it into finished goods."
+          },
+          {
+            "type": "p",
+            "html": "<strong>Cotton.</strong> India had been the world's great maker of cotton cloth; by the mid-1800s it sent raw cotton to Britain and bought back British machine-made cloth. In Egypt, European firms ran the export houses of Alexandria, which bought the crop for shipment overseas, and the banks that financed them. The steps that made the most money were mostly in European hands."
+          },
+          {
+            "type": "p",
+            "html": "<strong>Palm oil.</strong> African brokers ran the trade inland, but European firms owned the ships, and the oil was sold in Britain, above all in Liverpool. When prices fell in the 1880s, British firms wanted to buy straight from the producers. <strong>Jaja of Opobo</strong>, who had been enslaved as a boy and rose to become a broker-king, sold palm oil directly to buyers in Britain and taxed British traders. In 1887 a British official invited him to talks, seized him aboard a British ship, and had him sent into exile. When trade did not deliver the terms British firms wanted, force followed."
+          },
+          {
+            "type": "p",
+            "html": "So what built this world economy? <strong>The land decided what a place could sell. The factories and the cities decided how much the world would buy. And whoever set the terms kept the advantage.</strong> By 1900 much of Asia, Africa and Latin America sold raw goods and food and bought finished goods, while the most profitable steps stayed in Europe and the United States."
+          },
+          {
+            "type": "p",
+            "html": "Goods were not the only thing the new steamships carried. In Topic 6.6: people."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Continuity and Change",
+          "raw": "<p>A strong claim names both halves: \"<strong>___ continued from earlier, but ___ changed, because ___.</strong>\" For example, from Unit 5: cloth was still made in Britain, as before 1750, but now machines in factories made it, because of the Industrial Revolution.</p>"
+        }
+      }
+    ],
+    "takeaway": "Between 1750 and 1900, factories that needed raw materials and cities that needed food turned regions around the world into export economies, each shaped by its land, water or climate: Egyptian cotton, West African palm oil, wild rubber from the Amazon and the Congo, Peruvian guano, South African diamonds, and meat from the pampas. The profits bought finished goods. Raw goods out, finished goods back was an old pattern; the purpose, the amount, the speed and the places were new. Industrial states and their businesses often set the terms without ruling, mostly in Asia and Latin America. In China they used the Opium Wars and unequal treaties. In Argentina they used investment. In Egypt debt ended in occupation in 1882. The trade in some commodities, such as opium, cotton and palm oil, was organized so that merchants and companies in Europe and the United States held the profitable steps. The land decided what; demand decided how much; whoever set the terms kept the advantage.",
+    "checkBadge": "Check Your Thinking",
+    "checkTitle": "Three Questions, Supported Answers Only",
+    "questions": [
+      {
+        "num": "01",
+        "skill": "Causation",
+        "text": "Using Sections 1 to 3, choose TWO exports that came from different environments. For each, explain what the land, water or climate gave, and who wanted the export and why.",
+        "placeholder": "The first export... The land gave... It was wanted by... because..."
+      },
+      {
+        "num": "02",
+        "skill": "Causation",
+        "text": "Using Section 5, explain how Britain came to set the terms of China's trade without ruling China. Say what Britain wanted, what it used to get it, and one thing China could no longer control.",
+        "placeholder": "Britain wanted... It used... After that China could no longer..."
+      },
+      {
+        "num": "03",
+        "skill": "Continuity and Change",
+        "text": "Using Section 4 and one other section, explain one thing about world trade that continued from Unit 4 and one thing that changed between 1750 and 1900. Use one place from the reading as your example.",
+        "placeholder": "One thing that continued was... One thing that changed was... For example, in..."
       }
     ],
     "submitNote": "Organize your thinking here, submit your final work in Canvas.",
