@@ -190,7 +190,7 @@ Strong answer checklist: A claim with the sentence frame and a yardstick. A chai
 - KC-5.2.I.D (Governance): Europeans established settler colonies in some parts of their empires. Illustrative examples: New Zealand.
 - KC-5.2.II.B (Governance): The United States, Russia, and Japan expanded their land holdings by conquering and settling neighboring territories.
 
-**Expected evidence terms.** persuade, parliament, voters, taxpayers, money, soldiers, serve, churchgoers, missionaries, Social Darwinism, survival of the fittest, fittest, race, nationalism, rank, place in the sun, civilizing mission, duty, burden, convert, Christianity, ideology, company, king, government, India, 1858, Dutch East India Company, 1799, Congo, Leopold, Belgium, Japan, Taiwan, China, 1895, United States, Philippines, Spain, 1898, Madagascar, France, French West Africa, Asante, Britain, treaty, diplomacy, war, settlers, New Zealand, Māori, Maori, Waitangi, Algeria, Louisiana, Mexico, Russia, Tashkent, Samarkand, Hokkaido, Ainu, persuaded, conversion, Ferry, 1885, Kipling, Bülow, factories, raw materials, markets, steamships, both, alike, similar, different, whereas, unlike, because, Berlin Conference, West Africa, officials, Central Asia, next door.
+**Expected evidence terms.** persuade, parliament, voters, soldiers, churchgoers, Social Darwinism, fittest, nationalism, rank, civilizing mission, duty, convert, missionaries, company, king, government, treaty, war, diplomacy, settlers, neighbors, India, Congo, Taiwan, Philippines, Madagascar, West Africa, New Zealand, Louisiana, Hokkaido, persuaded, money, Ferry, Kipling, Bülow, factories, markets, steamships, alike, different, whereas, because, officials.
 
 **AP skill focus.** Contextualization practice.
 

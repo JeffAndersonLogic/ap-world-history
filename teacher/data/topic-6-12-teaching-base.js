@@ -27,7 +27,7 @@ window.BEHISTORICAL_TEACHING = {
     "must": [
       "Tell both topics as one story: sold at home, taken abroad (the retelling slide).",
       "Teach all four ideologies by name (section II), each with who it persuaded.",
-      "Teach all five roads, each on its banded slide: KC-5.2.I.A (IV), KC-5.2.I.B (V), KC-5.2.I.C (III and VI), KC-5.2.I.D and KC-5.2.II.B (VII).",
+      "Teach all five roads, each on its banded slide: KC-5.2.I.A and KC-5.2.I.B (IV), KC-5.2.I.C (III and V), KC-5.2.I.D and KC-5.2.II.B (VI).",
       "Say \"helped,\" not \"caused\": the ideas were one cause among several.",
       "Protect Work Time for the four modules, Checkpoint 1 without a coach."
     ],
@@ -87,21 +87,12 @@ window.BEHISTORICAL_TEACHING = {
       },
       {
         "label": "IV",
-        "title": "A government takes over",
+        "title": "Takeovers and new flags",
         "kc": "KC-5.2.I.A",
         "points": [
-          "Dutch East India Company's lands, 1799",
-          "India, 1858, after the rebellion of 1857",
-          "Royal Niger Company's lands, 1900",
-          "Congo: Leopold's own state, 1885; Belgium's, 1908; forced labor went on"
-        ]
-      },
-      {
-        "label": "V",
-        "title": "New flags over Asia and the Pacific",
-        "kc": "KC-5.2.I.B",
-        "points": [
-          "Spain and Portugal fade",
+          "Road 1: Dutch East India Company's lands, 1799; India, 1858; Royal Niger lands, 1900",
+          "Congo: Leopold's own state, 1885; Belgium's, 1908; forced labor went on",
+          "Road 2 (KC-5.2.I.B): Spain and Portugal fade",
           "Britain in Burma; France in Vietnam, Cambodia, Laos; Germany in New Guinea",
           "Japan takes Taiwan, 1895; the United States the Philippines, 1898",
           "A treaty after a war; the islanders did not sign"
@@ -109,7 +100,7 @@ window.BEHISTORICAL_TEACHING = {
         "skill": "You model 4.B on Taiwan, 1895: the event, the bigger story, the connection. Students practice it on the Berlin Conference in the Skill Builder."
       },
       {
-        "label": "VI",
+        "label": "V",
         "title": "Africa: war and diplomacy",
         "kc": "KC-5.2.I.C",
         "points": [
@@ -120,7 +111,7 @@ window.BEHISTORICAL_TEACHING = {
         ]
       },
       {
-        "label": "VII",
+        "label": "VI",
         "title": "Settlers and neighbors",
         "kc": "KC-5.2.I.D",
         "points": [
@@ -464,7 +455,7 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       "id": "retell",
-      "label": "Four ideas sold it. Five roads took it. One destination.",
+      "label": "Four ideas. Five roads. One destination.",
       "minutes": 4,
       "slide": 24,
       "range": "48-52",
@@ -603,7 +594,7 @@ window.BEHISTORICAL_TEACHING = {
       "phase": "question",
       "kind": "frame-subtitle",
       "title": "How did states sell an empire at home, and how did they take one abroad?",
-      "subtitle": "Topics 6.1 and 6.2, 1750 to 1900. Cecil Rhodes astride Africa, in the British magazine Punch, 1892.",
+      "subtitle": "Topics 6.1 and 6.2. Cecil Rhodes astride Africa, Punch magazine, 1892.",
       "notes": {
         "minutes": 1,
         "keys": [
@@ -647,18 +638,14 @@ window.BEHISTORICAL_TEACHING = {
           },
           {
             "label": "IV",
-            "text": "A government takes over"
+            "text": "Takeovers and new flags"
           },
           {
             "label": "V",
-            "text": "New flags over Asia and the Pacific"
-          },
-          {
-            "label": "VI",
             "text": "Africa: war and diplomacy"
           },
           {
-            "label": "VII",
+            "label": "VI",
             "text": "Settlers and neighbors"
           },
           {
@@ -676,11 +663,11 @@ window.BEHISTORICAL_TEACHING = {
           "Two topics, one road",
           "I and II: 6.1, the selling",
           "III: the joint, Madagascar",
-          "IV to VII: 6.2, the taking",
+          "IV to VI: 6.2, the taking",
           "Each story slide names its section"
         ],
         "land": [
-          "Read the seven headers aloud before the First & 10. Sections I and II are Topic 6.1 (KC-5.2.III); section III follows one vote to one conquest; sections IV to VII are Topic 6.2, the five roads (KC-5.2.I.A, KC-5.2.I.B, KC-5.2.I.C, then KC-5.2.I.D and KC-5.2.II.B together)."
+          "Read the six headers aloud before the First & 10. Sections I and II are Topic 6.1 (KC-5.2.III); section III follows one vote to one conquest; sections IV to VI are Topic 6.2, the five roads (KC-5.2.I.A and KC-5.2.I.B together, KC-5.2.I.C, then KC-5.2.I.D and KC-5.2.II.B together)."
         ],
         "ask": "Which do you expect was harder: persuading people at home, or taking the land?",
         "listenFor": "Any reasoned guess; return to it at the retelling slide."
@@ -1123,7 +1110,7 @@ window.BEHISTORICAL_TEACHING = {
           "Other causes: factories, new tools"
         ],
         "land": [
-          "This is the objective's answer. The ideas were not the only cause: factories wanted cotton, rubber and markets (6.4 and 6.5), and industrial tools such as steamships, rifles and quinine made conquest easier (Unit 5's technology; sections III to VII show the conquests).",
+          "This is the objective's answer. The ideas were not the only cause: factories wanted cotton, rubber and markets (6.4 and 6.5), and industrial tools such as steamships, rifles and quinine made conquest easier (Unit 5's technology; sections III to VI show the conquests).",
           "What the ideas did was different. They persuaded: parliaments to vote the money, young men to volunteer, churchgoers to give, officials to believe they were doing good.",
           "They reinforced each other: Ferry put race, nation and duty in one speech; Bülow put flag and faith in one sentence.",
           "They were hard to argue with: if a conquest succeeded, Social Darwinism called it proof; if a people resisted, the civilizing mission called it a sign they needed civilizing."
@@ -1245,7 +1232,7 @@ window.BEHISTORICAL_TEACHING = {
     {
       "phase": "company",
       "kind": "cine-lower",
-      "eyebrow": "IV · A Government Takes Over · Road 1",
+      "eyebrow": "IV · Takeovers and New Flags · Road 1",
       "kc": "KC-5.2.I.A",
       "title": "Same land, new ruler.",
       "footer": "Historians call it **direct control**: the state itself, not a business, now governed.",
@@ -1304,7 +1291,7 @@ window.BEHISTORICAL_TEACHING = {
     {
       "phase": "congo",
       "kind": "cine-handover",
-      "eyebrow": "IV · A Government Takes Over · Road 1, the Congo",
+      "eyebrow": "IV · Takeovers and New Flags · Road 1, the Congo",
       "kc": "KC-5.2.I.A",
       "title": "A king's colony becomes a country's.",
       "template": {
@@ -1350,7 +1337,7 @@ window.BEHISTORICAL_TEACHING = {
     {
       "phase": "asia",
       "kind": "cine-banner",
-      "eyebrow": "V · New Flags over Asia and the Pacific · Road 2",
+      "eyebrow": "IV · Takeovers and New Flags · Road 2",
       "kc": "KC-5.2.I.B",
       "title": "Old empires faded. New ones moved in.",
       "footer": "Here power often changed hands by a **treaty at the end of a war**. The islanders did not sign.",
@@ -1405,7 +1392,7 @@ window.BEHISTORICAL_TEACHING = {
     {
       "phase": "context",
       "kind": "cine-context",
-      "eyebrow": "V · New Flags · Contextualize It",
+      "eyebrow": "IV · Takeovers and New Flags · Contextualize It",
       "kc": "KC-5.2.I.B",
       "title": "Contextualize: put one event inside the bigger story.",
       "footer": "The skill is 4.B: one specific event, the bigger story it sits in, and how they connect.",
@@ -1450,7 +1437,7 @@ window.BEHISTORICAL_TEACHING = {
     {
       "phase": "berlin",
       "kind": "story-scene",
-      "eyebrow": "VI · Africa: War and Diplomacy · Road 3",
+      "eyebrow": "V · Africa: War and Diplomacy · Road 3",
       "kc": "KC-5.2.I.C",
       "title": "Diplomacy: rules, not borders.",
       "footer": "The claims became borders later, through **dozens of treaties** and through **conquest**.",
@@ -1504,7 +1491,7 @@ window.BEHISTORICAL_TEACHING = {
     {
       "phase": "warfare",
       "kind": "cine-chain",
-      "eyebrow": "VI · Africa: War and Diplomacy · Road 3, Armies",
+      "eyebrow": "V · Africa: War and Diplomacy · Road 3, Armies",
       "kc": "KC-5.2.I.C",
       "title": "Warfare turned claims into control.",
       "footer": "By 1914 only **Ethiopia** and **Liberia** were still independent.",
@@ -1564,7 +1551,7 @@ window.BEHISTORICAL_TEACHING = {
     {
       "phase": "settlers",
       "kind": "cine-mirror",
-      "eyebrow": "VII · Settlers and Neighbors · Road 4",
+      "eyebrow": "VI · Settlers and Neighbors · Road 4",
       "kc": "KC-5.2.I.D",
       "title": "Ask \"who moved in?\" and the two colonies split apart.",
       "footer": "France did something similar in **Algeria** after 1830.",
@@ -1619,7 +1606,7 @@ window.BEHISTORICAL_TEACHING = {
     {
       "phase": "nextdoor",
       "kind": "cine-trio",
-      "eyebrow": "VII · Settlers and Neighbors · Road 5",
+      "eyebrow": "VI · Settlers and Neighbors · Road 5",
       "kc": "KC-5.2.II.B",
       "title": "These empires also grew without crossing an ocean.",
       "footer": "At home this was often called growth, not empire. For the people who lived there, **conquest and settlers looked the same**.",
@@ -1682,30 +1669,30 @@ window.BEHISTORICAL_TEACHING = {
       "phase": "retell",
       "kind": "cause-chain",
       "eyebrow": "Put It Together · Both Topics",
-      "title": "Four ideas sold it. Five roads took it. One destination.",
-      "footer": "Some roads are **older** than some of the ideas: Louisiana, 1803; \"survival of the fittest,\" 1864. The ideas helped. They were not the only cause.",
+      "title": "Four ideas. Five roads. One destination.",
+      "footer": "Some roads are **older** than some of the ideas: Louisiana, 1803; \"survival of the fittest,\" 1864.",
       "template": {
         "steps": [
           {
             "label": "The need",
-            "text": "Empire needs people at home to **pay, serve, give and believe**."
+            "text": "An empire needs people at home to pay, serve, give and believe."
           },
           {
             "label": "Four ideas",
-            "text": "**Science, nation, duty, faith**."
+            "text": "Science, the nation, duty and faith persuade them."
           },
           {
             "label": "What they won",
-            "text": "Votes for money, recruits, donors; beside factories' needs and new tools."
+            "text": "Money, recruits and donors, beside factories' needs and new tools."
           },
           {
             "label": "Five roads",
-            "text": "**Take over; treaty after a war; war and diplomacy; settlers; next door**."
+            "text": "A takeover. New flags in Asia. War and diplomacy in Africa. Settlers. Growing next door."
           },
           {
             "label": "One destination",
             "key": true,
-            "text": "One state ruling land that **other people had ruled**."
+            "text": "One state ruling land that other people had ruled."
           }
         ],
         "links": [

@@ -33,7 +33,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "frame-subtitle",
       "eyebrow": "The Question",
       "title": "How did states sell an empire at home, and how did they take one abroad?",
-      "subtitle": "Topics 6.1 and 6.2, 1750 to 1900. Cecil Rhodes astride Africa, in the British magazine Punch, 1892.",
+      "subtitle": "Topics 6.1 and 6.2. Cecil Rhodes astride Africa, Punch magazine, 1892.",
       "template": {
         "place": "top",
         "visual": {
@@ -67,18 +67,14 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "IV",
-            "text": "A government takes over"
+            "text": "Takeovers and new flags"
           },
           {
             "label": "V",
-            "text": "New flags over Asia and the Pacific"
-          },
-          {
-            "label": "VI",
             "text": "Africa: war and diplomacy"
           },
           {
-            "label": "VII",
+            "label": "VI",
             "text": "Settlers and neighbors"
           },
           {
@@ -496,7 +492,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
     },
     {
       "kind": "cine-lower",
-      "eyebrow": "IV · A Government Takes Over · Road 1",
+      "eyebrow": "IV · Takeovers and New Flags · Road 1",
       "title": "Same land, new ruler.",
       "footer": "Historians call it **direct control**: the state itself, not a business, now governed.",
       "kc": "KC-5.2.I.A",
@@ -544,7 +540,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
     },
     {
       "kind": "cine-handover",
-      "eyebrow": "IV · A Government Takes Over · Road 1, the Congo",
+      "eyebrow": "IV · Takeovers and New Flags · Road 1, the Congo",
       "title": "A king's colony becomes a country's.",
       "kc": "KC-5.2.I.A",
       "template": {
@@ -574,7 +570,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
     },
     {
       "kind": "cine-banner",
-      "eyebrow": "V · New Flags over Asia and the Pacific · Road 2",
+      "eyebrow": "IV · Takeovers and New Flags · Road 2",
       "title": "Old empires faded. New ones moved in.",
       "footer": "Here power often changed hands by a **treaty at the end of a war**. The islanders did not sign.",
       "kc": "KC-5.2.I.B",
@@ -612,7 +608,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
     },
     {
       "kind": "cine-context",
-      "eyebrow": "V · New Flags · Contextualize It",
+      "eyebrow": "IV · Takeovers and New Flags · Contextualize It",
       "title": "Contextualize: put one event inside the bigger story.",
       "footer": "The skill is 4.B: one specific event, the bigger story it sits in, and how they connect.",
       "kc": "KC-5.2.I.B",
@@ -646,7 +642,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
     },
     {
       "kind": "story-scene",
-      "eyebrow": "VI · Africa: War and Diplomacy · Road 3",
+      "eyebrow": "V · Africa: War and Diplomacy · Road 3",
       "title": "Diplomacy: rules, not borders.",
       "footer": "The claims became borders later, through **dozens of treaties** and through **conquest**.",
       "kc": "KC-5.2.I.C",
@@ -686,7 +682,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
     },
     {
       "kind": "cine-chain",
-      "eyebrow": "VI · Africa: War and Diplomacy · Road 3, Armies",
+      "eyebrow": "V · Africa: War and Diplomacy · Road 3, Armies",
       "title": "Warfare turned claims into control.",
       "footer": "By 1914 only **Ethiopia** and **Liberia** were still independent.",
       "kc": "KC-5.2.I.C",
@@ -730,7 +726,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
     },
     {
       "kind": "cine-mirror",
-      "eyebrow": "VII · Settlers and Neighbors · Road 4",
+      "eyebrow": "VI · Settlers and Neighbors · Road 4",
       "title": "Ask \"who moved in?\" and the two colonies split apart.",
       "footer": "France did something similar in **Algeria** after 1830.",
       "kc": "KC-5.2.I.D",
@@ -774,7 +770,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
     },
     {
       "kind": "cine-trio",
-      "eyebrow": "VII · Settlers and Neighbors · Road 5",
+      "eyebrow": "VI · Settlers and Neighbors · Road 5",
       "title": "These empires also grew without crossing an ocean.",
       "footer": "At home this was often called growth, not empire. For the people who lived there, **conquest and settlers looked the same**.",
       "kc": "KC-5.2.II.B",
@@ -833,30 +829,30 @@ window.BEHISTORICAL_STUDENT_DECK = {
     {
       "kind": "cause-chain",
       "eyebrow": "Put It Together · Both Topics",
-      "title": "Four ideas sold it. Five roads took it. One destination.",
-      "footer": "Some roads are **older** than some of the ideas: Louisiana, 1803; \"survival of the fittest,\" 1864. The ideas helped. They were not the only cause.",
+      "title": "Four ideas. Five roads. One destination.",
+      "footer": "Some roads are **older** than some of the ideas: Louisiana, 1803; \"survival of the fittest,\" 1864.",
       "template": {
         "steps": [
           {
             "label": "The need",
-            "text": "Empire needs people at home to **pay, serve, give and believe**."
+            "text": "An empire needs people at home to pay, serve, give and believe."
           },
           {
             "label": "Four ideas",
-            "text": "**Science, nation, duty, faith**."
+            "text": "Science, the nation, duty and faith persuade them."
           },
           {
             "label": "What they won",
-            "text": "Votes for money, recruits, donors; beside factories' needs and new tools."
+            "text": "Money, recruits and donors, beside factories' needs and new tools."
           },
           {
             "label": "Five roads",
-            "text": "**Take over; treaty after a war; war and diplomacy; settlers; next door**."
+            "text": "A takeover. New flags in Asia. War and diplomacy in Africa. Settlers. Growing next door."
           },
           {
             "label": "One destination",
             "key": true,
-            "text": "One state ruling land that **other people had ruled**."
+            "text": "One state ruling land that other people had ruled."
           }
         ],
         "links": [

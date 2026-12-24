@@ -163,10 +163,10 @@ Shorter for the wall: **Four ideas sold empire. Five roads took it. One destinat
 
 Preflight. BeReady. The question. Road map. First & 10. **I · Power was not enough** (the need;
 Ferry). **II · Four ideas** (science; nation; duty; Clemenceau; faith; how the ideas helped).
-**III · From a vote to a conquest** (Madagascar; three questions). **IV · A government takes over**
-(companies; the Congo). **V · New flags over Asia and the Pacific** (the exchange; the 4.B model on
-Taiwan). **VI · Africa: war and diplomacy** (Berlin; warfare). **VII · Settlers and neighbors**
-(India against New Zealand; growing next door). Retelling. Two synthesis slides, one per objective.
+**III · From a vote to a conquest** (Madagascar; three questions). **IV · Takeovers and new flags**
+(road 1, companies and the Congo; road 2, Asia and the Pacific; the 4.B model on Taiwan).
+**V · Africa: war and diplomacy** (road 3: Berlin; warfare). **VI · Settlers and neighbors** (roads 4 and 5:
+India against New Zealand; growing next door). Retelling. Two synthesis slides, one per objective.
 Work Time. Landing and the hand-off to 6.3.
 
 ## 7. Retelling slide
