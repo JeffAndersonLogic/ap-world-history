@@ -730,7 +730,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kc": "KC-5.4",
       "template": {
         "centerLabel": "The chain",
-        "center": "The world economy helped set off the others.",
+        "center": "Each one fed the next.",
         "nodes": [
           {
             "tag": "KC-5.1",

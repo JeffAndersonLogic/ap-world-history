@@ -1735,7 +1735,7 @@ window.BEHISTORICAL_TEACHING = {
       "footer": "**Pushback** answered the new rulers. Factories came first; then empire **widened** the world economy.",
       "template": {
         "centerLabel": "The chain",
-        "center": "The world economy helped set off the others.",
+        "center": "Each one fed the next.",
         "nodes": [
           {
             "tag": "KC-5.1",
