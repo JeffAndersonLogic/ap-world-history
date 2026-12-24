@@ -716,7 +716,7 @@ module.exports = [
       { zone: 'egypt', label: 'COTTON', tone: 'gold', legend: 'Egypt, cotton: loans and debt, then British occupation, 1882' },
       { zone: 'nigerDelta', label: 'PALM OIL', labelSide: 'left', tone: 'sage', legend: 'Niger Delta, palm oil: British firms, then force, 1887' },
       { zone: 'riverPlate', label: 'MEAT', labelSide: 'left', tone: 'plum', legend: 'Argentina and Uruguay, meat: independent; British money' },
-      { zone: 'andes', label: 'GUANO', labelSide: 'left', tone: 'slate', legend: 'Peru, guano: its own government controlled the sale' },
+      { zone: [-76.3, -12.5, 2.6, 5.5], label: 'GUANO', labelSide: 'left', tone: 'slate', legend: 'Peru, guano: its own government controlled the sale' },
       { zone: 'eastAsia', label: 'TEA', tone: 'sand', legend: 'China, tea: Opium Wars and unequal treaties' },
       { zone: 'southAsia', label: 'OPIUM, COTTON', labelSide: 'below', tone: 'bronze', legend: 'India, opium and cotton: ruled by the British' }
     ],
@@ -731,8 +731,8 @@ module.exports = [
     flows: [
       { from: 'southAsia', to: 'eastAsia', label: 'opium to China', bow: 0.2 },
       { from: 'britain', to: 'riverPlate', label: 'British money', bow: 0.18 },
-      { from: 'egypt', to: 'britain', label: 'cotton to Britain', bow: -0.2 },
-      { from: 'nigerDelta', to: 'britain', label: 'palm oil to Britain', bow: 0.12 }
+      { from: 'egypt', to: [2.6, 47.6], label: 'cotton to Britain', bow: -0.2 },
+      { from: 'nigerDelta', to: [-1.6, 47], label: 'palm oil to Britain', bow: 0.12 }
     ],
     legend: [
       { kind: 'area', tone: 'gold', text: 'Egypt: debt, then British occupation, 1882' },

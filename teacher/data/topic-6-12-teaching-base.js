@@ -437,7 +437,7 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       "id": "settlers",
-      "label": "Ask \"who moved in?\" and the two colonies split apart.",
+      "label": "Ask \"who moved in?\" and the two colonies look very different",
       "minutes": 2,
       "slide": 22,
       "range": "45-47",
@@ -884,7 +884,7 @@ window.BEHISTORICAL_TEACHING = {
       "eyebrow": "II · Four Ideas · The Nation",
       "kc": "KC-5.2.III",
       "title": "Colonies became a way to keep score.",
-      "footer": "**Nationalism** made empire feel like patriotism: to doubt the empire was to doubt your own country.",
+      "footer": "**Nationalism** made empire feel like patriotism: supporters could say that to doubt the empire was to doubt your country.",
       "template": {
         "steps": [
           {
@@ -924,7 +924,7 @@ window.BEHISTORICAL_TEACHING = {
           "Colonies = rank",
           "Ferry: \"first rank\"",
           "Bülow, 6 December 1897: \"place in the sun\"",
-          "Doubting empire = doubting your country"
+          "Supporters: doubting empire = doubting your country"
         ],
         "land": [
           "Topics 5.1 and 5.2 showed nationalism building new states: Italy in 1861, Germany in 1871. After 1871 the great powers measured themselves against each other, and colonies became a way to keep score.",
@@ -1341,7 +1341,7 @@ window.BEHISTORICAL_TEACHING = {
         "land": [
           "At the Berlin Conference the powers accepted the claims of King Leopold II's association to the Congo basin. From 1885 the Congo Free State was Leopold's own state, joined to Belgium only by having the same king. This is the CED's other example of KC-5.2.I.A.",
           "His agents and the state's army forced people to collect wild rubber, with beatings, hostage-taking, mutilation and killing. Many people died; historians still argue about how many, so give no number.",
-          "Missionaries and the British consul Roger Casement (report of 1904) exposed it; a commission Leopold appointed confirmed much of it in 1905. The Belgian Chamber voted to annex on 20 August 1908 (83 to 54) and the Senate on 9 September (63 to 24); Belgium took over on 15 November 1908, just after the unit's period.",
+          "Missionaries and the British consul Roger Casement (report of 1904) exposed it; a commission Leopold appointed confirmed much of it in 1905. The Belgian Chamber voted to annex on 20 August 1908 (83 to 54) and the Senate on 9 September; Belgium took over on 15 November 1908, just after the unit's period.",
           "Forced labor continued under Belgian rule. A change of ruler is not a change of treatment.",
           "The picture is an AI-generated reconstruction, labeled on the slide, of a parliament chamber voting in 1908: men in frock coats, and nobody from the Congo in the room. It evokes the vote; it is not the real Belgian chamber or evidence of that day. The slide shows the vote, not the Congo, on purpose: do not project atrocity photographs."
         ],
@@ -1397,7 +1397,7 @@ window.BEHISTORICAL_TEACHING = {
           "Newer industrial powers moved in: Britain took Burma in three wars (1824 to 1826, 1852, 1885), none of it from Portugal; France built French Indochina from Vietnam, Cambodia and Laos (1860s to 1893); Germany proclaimed a protectorate over part of New Guinea in 1884.",
           "Japan beat Qing China in 1894 to 1895; by the Treaty of Shimonoseki (17 April 1895), \"China cedes to Japan in perpetuity and full sovereignty\" the island of Formosa (Taiwan). The United States beat Spain in 1898; by the Treaty of Paris (10 December 1898), Spain ceded the Philippines and Guam (and Puerto Rico, in the Caribbean), and the United States paid $20 million. The United States annexed Hawai'i in July 1898, five years after its queen was overthrown.",
           "In 1899 Spain sold the Caroline and Northern Mariana Islands to Germany.",
-          "Students see both treaties in the Evidence Lab.",
+          "Students see the Treaty of Shimonoseki in the Evidence Lab.",
           "The banner is an AI-generated reconstruction, labeled on the slide, of Japanese troops landing near Keelung on Taiwan in late May 1895, after China had signed the island away: the treaty came first, and the island still had to be taken. It evokes the landing; it is not evidence of what that day looked like."
         ],
         "ask": "Name the two new powers in this row that were not European.",
@@ -1495,8 +1495,8 @@ window.BEHISTORICAL_TEACHING = {
         ],
         "land": [
           "The conference met in Berlin from 15 November 1884 to 26 February 1885, when the General Act was signed. Fourteen states sent representatives; no African state was invited, and the Sultan of Zanzibar's request to send one was refused.",
-          "In 1870, apart from French Algeria and Britain's Cape Colony and Natal in the south, European states held mostly trading posts on Africa's coasts.",
-          "Article 34: a power taking new land on the African coast must notify the other signatories. Article 35: the signatories \"recognize the obligation to insure the establishment of authority in the regions occupied by them on the coasts of the African Continent sufficient to protect existing rights, and, as the case may be, freedom of trade and of transit\" (effective occupation). It does not say \"control,\" and protectorates were outside it. Both apply to new coastal claims. Students read both in the Evidence Lab.",
+          "In 1870, apart from French Algeria, Portugal's Angola and Mozambique, and Britain's Cape Colony and Natal in the south, European states held mostly trading posts on Africa's coasts.",
+          "Article 34: a power taking new land on the African coast must notify the other signatories. Article 35: the signatories \"recognize the obligation to insure the establishment of authority in the regions occupied by them on the coasts of the African Continent sufficient to protect existing rights, and, as the case may be, freedom of trade and of transit\" (effective occupation). It does not say \"control,\" and protectorates were outside it. Both apply to new coastal claims. Students read Article 35, beside Article 6, in the Evidence Lab.",
           "The conference did not draw Africa's borders. Even the Congo association's borders were set in separate treaties signed alongside it, and later revised. The United States (April 1884), Germany (November 1884) and the other powers recognized Leopold's association in separate agreements before and during the conference, not in the General Act. Most borders were drawn over the next two decades in treaties between European powers."
         ],
         "ask": "What did the Berlin Conference decide, and what did it not decide?",
@@ -1515,7 +1515,7 @@ window.BEHISTORICAL_TEACHING = {
         "steps": [
           {
             "label": "Rules",
-            "text": "Claims agreed among the powers in **Europe**."
+            "text": "Rules for claiming land, agreed in **Europe**."
           },
           {
             "label": "Treaties",
@@ -1569,7 +1569,7 @@ window.BEHISTORICAL_TEACHING = {
       "kind": "cine-mirror",
       "eyebrow": "VI · Settlers and Neighbors · Road 4",
       "kc": "KC-5.2.I.D",
-      "title": "Ask \"who moved in?\" and the two colonies split apart.",
+      "title": "Ask \"who moved in?\" and the two colonies look very different.",
       "footer": "France did something similar in **Algeria** after 1830.",
       "template": {
         "left": {
@@ -1840,7 +1840,7 @@ window.BEHISTORICAL_TEACHING = {
           "All four required, in order",
           "Skill Builder: 4.B on Berlin",
           "Checkpoint 1: no coach, feedback in the room",
-          "Primary Source: the poem, then the treaty",
+          "Primary Source: the poem, then how the Philippines changed hands",
           "Checkpoint 2: one idea, two roads",
           "Gather All My Work: one Canvas submission"
         ],

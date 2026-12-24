@@ -164,7 +164,7 @@ window.BEHISTORICAL_LESSON = {
         title: "Two Ideas: Science and the Nation",
         bullets: [
           "**Social Darwinism** took a phrase from the study of living things, Herbert Spencer's \"survival of the fittest\" (1864), and carried it to human races and nations: they compete like animals, so the strong rightly rule the weak. It dressed an old **racial hierarchy** in the language of science.",
-          "Its trick was to turn power into proof: ruling others was taken as evidence of being \"fitter.\" Spencer ranked races too, but **he opposed conquering them**.",
+          "In 1900 the scientist **Karl Pearson** told a British lecture audience that a nation stays strong by contest, \"chiefly by way of war with inferior races.\" Spencer ranked races too, but **he opposed conquering them**.",
           "**Nationalism** made colonies a way to keep score. After Germany unified in 1871 the great powers measured themselves against each other. In 1897 Germany's Bernhard von Bülow demanded \"our **place in the sun**\" (translated from German). Supporters could say that anyone who doubted the empire doubted the country."
         ],
         image: {
@@ -214,7 +214,7 @@ window.BEHISTORICAL_LESSON = {
           title: "Japan's army at Pyongyang, 1894",
           url: "../assets/images/topics/5-6/kokunimasa-pyongyang-victory-1894.jpg",
           sourceUrl: "https://www.loc.gov/pictures/item/2008660405/",
-          caption: "\"Our army's great victory at Pyongyang Castle,\" a Japanese woodblock print by Utagawa Kokunimasa, 1894, celebrating a victory in the war with China that ended with Taiwan becoming Japanese (Library of Congress)."
+          caption: "\"Our army's great victory at Pyongyang Castle,\" one sheet of a three-sheet Japanese woodblock print by Utagawa Kokunimasa, 1894, celebrating a victory in the war with China that ended with Taiwan becoming Japanese (Library of Congress)."
         }
       },
       {

@@ -667,7 +667,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "visual": {
           "ai": true,
           "url": "../assets/images/topics/6-5/buenos-aires-lighters-1880.jpg",
-          "alt": "A historical reconstruction, AI-generated: in the shallow brown water of the river at Buenos Aires, men in work shirts and wide hats move sacks between small sailing boats and high-wheeled carts whose horses stand in the water, while larger sailing ships and steamships lie at anchor farther out and the domes and towers of the city line the shore",
+          "alt": "A historical reconstruction, AI-generated: in the shallow brown water of the river at Buenos Aires, men in work shirts and wide hats move hides and bales between small sailing boats and high-wheeled carts whose horses stand in the water, while larger sailing ships and steamships lie at anchor farther out and the domes and towers of the city line the shore",
           "position": "50% 55%"
         }
       }
@@ -729,7 +729,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "cine-banner",
       "eyebrow": "VI · Who Ran the Trade? · Cotton",
       "title": "Cotton: who held the steps that made the most money?",
-      "footer": "Lending, shipping, spinning and weaving: the money steps were in **European hands**.",
+      "footer": "Lending, shipping, spinning and weaving: the money steps were **mostly** in European hands.",
       "kc": "KC-5.1.II.C",
       "template": {
         "left": {
@@ -752,7 +752,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "label": "Bought",
             "left": "British **machine-made cloth** (5.4)",
-            "right": "**Loans** from European banks"
+            "right": "European goods; it also **borrowed** from European banks"
           },
           {
             "label": "The money steps",
@@ -869,7 +869,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "cells": [
               "Tea",
               "British tea drinkers",
-              "Britain, then France, by war and treaty"
+              "Britain, later with France, by war and treaty"
             ]
           }
         ],

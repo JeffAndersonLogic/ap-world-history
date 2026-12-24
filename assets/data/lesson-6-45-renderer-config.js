@@ -232,8 +232,8 @@
         "“... owing to his cutting down the vine, he clears it off, and every year he has to go further and further afield for a load.”"
       ],
       alt: "Text plate. Mary Kingsley, Travels in West Africa, abridged edition, 1897, chapter Trade and Labour in West Africa: “Take rubber, for example, one of the main exports. Owing to the wasteful methods employed in its collection it gets stamped out of districts. ... owing to his cutting down the vine, he clears it off, and every year he has to go further and further afield for a load.”",
-      caption: "A British traveler who went to West Africa on two trips, in 1893 to 1894 and in 1894 to 1895, and traded along the way. She wrote for readers in Britain, and this chapter drew criticism from missionary societies.",
-      prompt: "What does Kingsley say happens to wild rubber vines when the rubber is collected? What does that suggest would happen to a place that sold only wild rubber? Whom does she blame, and how might her being a trader shape that?"
+      caption: "A British traveler who went to West Africa on two trips, in 1893 to 1894 and in 1894 to 1895, and traded along the way. She wrote for readers in Britain, and this chapter drew criticism from missionary societies. In the second excerpt, \"he\" is the person who collects the rubber.",
+      prompt: "What does Kingsley say happens to wild rubber vines when the rubber is collected? What does that suggest would happen to a place that sold only wild rubber? Kingsley traded in West Africa herself. How might being a trader shape what she noticed?"
     },
     {
       title: "Congo rubber in the 1911 Britannica",

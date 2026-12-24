@@ -580,7 +580,7 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "<strong>Science.</strong> In 1859 Charles Darwin argued that living things change over many generations, because the creatures best suited to their surroundings tend to survive and have young. In 1864 the English writer Herbert Spencer gave that idea a catchy name: \"survival of the fittest.\" Then the idea was carried where Darwin's biology does not go, to human races and nations. Races and nations, people said, compete like animals, and the strong rightly rule the weak. That is <span class=\"kt\">Social Darwinism</span>. It dressed a much older ranking of races, with Europeans at the top, in the language of science."
+            "html": "<strong>Science.</strong> In 1859 Charles Darwin argued that living things change over many generations, because the creatures best suited to their surroundings tend to survive and have young. In 1864 the English writer Herbert Spencer gave that idea a catchy name: \"survival of the fittest.\" Then the idea was carried where Darwin's biology does not go, to human races and nations. Races and nations, people said, compete like animals, and the strong rightly rule the weak. That is <span class=\"kt\">Social Darwinism</span>. It dressed a much older ranking of races, with Europeans at the top, in the language of science. In November 1900, while British soldiers were fighting a war in South Africa, the British scientist Karl Pearson told a lecture audience in Newcastle that a nation stays strong by contest, \"chiefly by way of war with inferior races.\" He called this the scientific view of a nation, and he wanted his listeners to accept wars abroad as natural."
           },
           {
             "type": "p",
@@ -661,7 +661,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "<strong>Road 2: new flags over Asia and the Pacific.</strong> Spain and Portugal had built great empires in the 1500s. By the 1800s they were fading, and newer powers moved in. Britain took Burma. France took Vietnam, Cambodia and Laos. Germany took part of New Guinea. Two of the new powers were not European. <strong>Japan</strong> beat Qing China in a war, and in the 1895 peace treaty China gave Japan the island of <strong>Taiwan</strong>. The <strong>United States</strong> beat Spain in 1898, and in that treaty Spain gave up the <strong>Philippines</strong>, the same islands Kipling wrote about the next year. Here power changed hands by a treaty at the end of a war, signed by two governments. The people who lived on the islands did not sign."
+            "html": "<strong>Road 2: new flags over Asia and the Pacific.</strong> Spain and Portugal had built great empires in the 1500s. By the 1800s they were fading, and newer powers moved in. Britain took Burma. France took Vietnam, Cambodia and Laos. Germany took part of New Guinea. Two of the new powers were not European. <strong>Japan</strong> beat Qing China in a war, and in the 1895 peace treaty China gave Japan the island of <strong>Taiwan</strong>. The <strong>United States</strong> beat Spain in 1898, and in that treaty Spain gave up the <strong>Philippines</strong>, the same islands Kipling wrote about the next year. In Taiwan and the Philippines, power changed hands by a treaty at the end of a war, signed by two governments. The people who lived on the islands did not sign."
           }
         ],
         "callout": {
@@ -727,8 +727,8 @@ module.exports = {
       {
         "num": "01",
         "skill": "Causation",
-        "text": "Using Sections 1 to 3, choose ONE of the four ideologies. Explain what it claimed, who at home it helped persuade, and what those people then did for the empire. Use a detail from the reading.",
-        "placeholder": "I chose... It claimed that... It helped persuade... to... For example..."
+        "text": "Using Sections 1 to 3, choose ONE of the four ideologies. Explain what it claimed, who at home it was meant to persuade, and what it asked them to believe or do. Use a detail from the reading.",
+        "placeholder": "I chose... It claimed that... It was meant to persuade... to... For example..."
       },
       {
         "num": "02",

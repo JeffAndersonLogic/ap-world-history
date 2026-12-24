@@ -232,7 +232,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "cause-chain",
       "eyebrow": "II · Four Ideas · The Nation",
       "title": "Colonies became a way to keep score.",
-      "footer": "**Nationalism** made empire feel like patriotism: to doubt the empire was to doubt your own country.",
+      "footer": "**Nationalism** made empire feel like patriotism: supporters could say that to doubt the empire was to doubt your country.",
       "kc": "KC-5.2.III",
       "template": {
         "steps": [
@@ -648,7 +648,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "visual": {
           "url": "../assets/images/topics/5-6/kokunimasa-pyongyang-victory-1894.jpg",
           "alt": "A colored Japanese woodblock print of Japanese army officers in dark uniforms and peaked caps, some on horseback, gathered around a map spread on the ground under a red and white rising-sun flag, with soldiers behind them",
-          "credit": "Utagawa Kokunimasa, 1894 · Library of Congress 2008660405",
+          "credit": "Utagawa Kokunimasa, 1894 (one sheet of a three-sheet print) · Library of Congress 2008660405",
           "ratio": 0.683,
           "position": "50% 40%",
           "fit": "contain"
@@ -705,7 +705,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "steps": [
           {
             "label": "Rules",
-            "text": "Claims agreed among the powers in **Europe**."
+            "text": "Rules for claiming land, agreed in **Europe**."
           },
           {
             "label": "Treaties",
@@ -742,7 +742,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
     {
       "kind": "cine-mirror",
       "eyebrow": "VI · Settlers and Neighbors · Road 4",
-      "title": "Ask \"who moved in?\" and the two colonies split apart.",
+      "title": "Ask \"who moved in?\" and the two colonies look very different.",
       "footer": "France did something similar in **Algeria** after 1830.",
       "kc": "KC-5.2.I.D",
       "template": {

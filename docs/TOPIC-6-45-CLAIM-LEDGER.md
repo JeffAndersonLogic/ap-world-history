@@ -44,3 +44,17 @@ Surface codes: **F10** First & 10; **LD** lesson data; **RC** renderer config; *
 | In the 1850s Peru's government, not a foreign company, owned the guano and controlled its sale | F10, LD, Deck, PS | Encyclopedia.com, "Guano Industry" (national monopoly declared 1841; consignment sales through merchant houses, above all Antony Gibbs and Sons of London); 6.4 ledger. A British firm sold it on commission and lent against it, so the lesson never says Peru was free of foreign influence. | NARROWED |
 
 ## Review findings
+
+### Pass 1, 2026-12-24 (10 findings, two found by both reviewers: all 8 distinct defects fixed)
+
+| # | Finding | Disposition |
+|---|---|---|
+| H1 | Slide 19's notes say the treaty is the Primary Source | FIXED: Articles 2 and 10 are an Evidence Lab card |
+| H2 | Slide 25: "the money steps were in European hands" drops "mostly" | FIXED |
+| H3, P4 | Slide 25: Egypt "bought" loans | FIXED: "European goods; it also borrowed from European banks" |
+| H4, P2 | Map: arrows 3 and 4 hide their heads under Britain's dot | FIXED: both stop short |
+| H, minor | Alt text says sacks; the picture shows hides and bales | FIXED |
+| P1 | Kingsley card: the prompt asks whom she blames, but the excerpt never says | FIXED: the prompt asks only what the card shows, and the caption says who "he" is; 6.4's own card shares the cut but not the prompt |
+| P3 | A caption explains the picture's file name | FIXED in this lesson; the original 6.5 captions keep it (adjacent) |
+| P5 | The guano region covers half of South America's west coast | FIXED: Peru's coast only |
+| P6 | Slide 27: "Britain, then France" reads as one after the other | FIXED: "Britain, later with France" |

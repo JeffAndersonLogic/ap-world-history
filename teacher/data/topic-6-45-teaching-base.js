@@ -175,7 +175,7 @@ window.BEHISTORICAL_TEACHING = {
           "cells": [
             "Tea",
             "British tea drinkers",
-            "Britain, then France"
+            "Britain, later with France"
           ]
         }
       ]
@@ -1455,12 +1455,12 @@ window.BEHISTORICAL_TEACHING = {
           "$21 million; $6 million for the opium (Art. 4)",
           "Cohong (Hong merchants) abolished (Art. 5)",
           "A fixed, published tariff (Art. 10)",
-          "Students read five articles in the Primary Source"
+          "Articles 2 and 10 are an Evidence Lab card"
         ],
         "land": [
           "The Treaty of Nanjing (1842) ended the war. China had to open five ports to British merchants (Canton, Amoy, Foochow, Ningpo and Shanghai), give the island of Hong Kong to Britain, and pay $21 million, six million of it \"as the value of the opium which was delivered up at Canton\" (Article 4).",
           "It ended the old system that let foreigners trade only through licensed Chinese merchants at Canton (the Cohong, Article 5), and it promised \"a fair and regular Tariff\" (Article 10): a fixed, published tax on goods coming in and going out. A port opened to foreign trade by a treaty like this is called a treaty port.",
-          "It was signed on 29 August 1842 aboard a British warship, the Cornwallis. Students read parts of five articles in the Primary Source (Module 08)."
+          "It was signed on 29 August 1842 aboard a British warship, the Cornwallis. Articles 2 and 10 are an Evidence Lab card (Module 07). The Primary Source, Fillmore in 1850, shows a buyer asking instead."
         ],
         "ask": "Which of these terms are about trade, and which one is about land?",
         "listenFor": "Ports, money for the opium and the tariff are about trade; Hong Kong is the only land."
@@ -1717,7 +1717,7 @@ window.BEHISTORICAL_TEACHING = {
       "eyebrow": "VI · Who Ran the Trade? · Cotton",
       "kc": "KC-5.1.II.C",
       "title": "Cotton: who held the steps that made the most money?",
-      "footer": "Lending, shipping, spinning and weaving: the money steps were in **European hands**.",
+      "footer": "Lending, shipping, spinning and weaving: the money steps were **mostly** in European hands.",
       "template": {
         "left": {
           "name": "India"
@@ -1739,7 +1739,7 @@ window.BEHISTORICAL_TEACHING = {
           {
             "label": "Bought",
             "left": "British **machine-made cloth** (5.4)",
-            "right": "**Loans** from European banks"
+            "right": "European goods; it also **borrowed** from European banks"
           },
           {
             "label": "The money steps",
@@ -1884,7 +1884,7 @@ window.BEHISTORICAL_TEACHING = {
             "cells": [
               "Tea",
               "British tea drinkers",
-              "Britain, then France, by war and treaty"
+              "Britain, later with France, by war and treaty"
             ]
           }
         ],

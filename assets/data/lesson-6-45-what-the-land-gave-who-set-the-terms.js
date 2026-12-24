@@ -229,7 +229,7 @@ window.BEHISTORICAL_LESSON = {
           title: "Dock 1 of the Madero port, Buenos Aires, about 1900",
           url: "../assets/images/commons/puerto-madero-silos-1900-fec157.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:Puerto_madero_silos_1900.jpg",
-          caption: "Photograph, about 1900, photographer unknown. Brick warehouses and hydraulic cranes along Dock 1 (the sign reads \"DIQUE-1 SECCION-4\"), with horse-drawn carts on the quay. The file is named \"silos\", but it shows warehouses."
+          caption: "Photograph, about 1900, photographer unknown. Brick warehouses and hydraulic cranes along Dock 1 (the sign reads \"DIQUE-1 SECCION-4\"), with horse-drawn carts on the quay."
         }
       },
       {

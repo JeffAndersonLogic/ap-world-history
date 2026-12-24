@@ -24,6 +24,7 @@ Surface codes: **F10** First & 10; **LD** lesson data; **RC** renderer config; *
 | By the late 1800s empire-building states were run more and more by elected parliaments; taxpayers paid for many of the armies; governments needed young men willing to serve; churchgoers paid for missionaries | F10, LD, Deck, RC | 6.1 ledger | VERIFIED |
 | Ferry, 28 July 1885, Chamber of Deputies, Madagascar credits; his three kinds of reasons; "first rank to the third or the fourth"; "a right because they have a duty"; the Chamber voted the money; translated from French | F10, LD, Deck, RC | 6.1 ledger | VERIFIED |
 | Clemenceau answered a few days later: "Superior races? Inferior races? That is easily said!" | F10, LD, Deck | 6.1 ledger | VERIFIED |
+| In November 1900, in Newcastle, during the war in South Africa, Karl Pearson told a lecture audience that a nation stays strong by contest, "chiefly by way of war with inferior races", and called this the scientific view of a nation | F10, LD | Karl Pearson, *National Life from the Standpoint of Science*, address delivered at Newcastle, 19 November 1900, to the Literary and Philosophical Society (HathiTrust record). The sentence "kept up to a high pitch of external efficiency by contest, chiefly by way of war with inferior races" is on p. 36 of the 1905 printing (Google Books) and in the Fordham Internet History Sourcebook (sourcebooks.fordham.edu/mod/1900pearsonl.asp); read in search excerpts, since both sites are blocked here. Added in pass 3 so Social Darwinism has an audience and an ask like the other three ideas. | VERIFIED |
 | Darwin 1859; Spencer coined "survival of the fittest" 1864 and opposed imperialism all his life; Social Darwinism applied it to races and nations | F10, LD, Deck | 6.1 ledger | VERIFIED |
 | Italy 1861, Germany 1871; Bülow, 6 December 1897, "our place in the sun" | F10, LD, Deck, Map | 6.1 ledger | VERIFIED |
 | Macaulay, 1835, English-language schools; Kipling, 1899, on the Philippines, first stanza verbatim; paternalism | F10, LD, PS, Deck, Map | 6.1 ledger | NARROWED |
@@ -96,3 +97,23 @@ readability, CED and ownership.
 | P6 | "Every one of those maps" with no maps shown | FIXED: "those claims" |
 | P7 | The scenario's AP Reflection wording | REPORTED (same as pass 1, P9) |
 
+### Pass 3, 2026-12-24 (13 findings, one found by both reviewers: 12 fixed)
+
+| # | Finding | Disposition |
+|---|---|---|
+| H1 | Two slide notes send the teacher to Evidence Lab cards this lesson does not have | FIXED: notes name the Treaty of Shimonoseki, and Article 35 beside Article 6 |
+| H2 | Road 2: "power changed hands by a treaty" read as covering Burma too | FIXED: limited to Taiwan and the Philippines |
+| H3 | Slide 20's note leaves Angola and Mozambique out of 1870 | FIXED |
+| H4, P4 | Slide 9 states the supporters' argument as fact | FIXED: "supporters could say that ..." (the pass 2 fix had reached the reading and card, not the slide) |
+| H5 | The Pyongyang print is one sheet of three | FIXED in the caption and the slide credit; the original 6.2 page has the same caption (adjacent) |
+| H6 | Three Evidence Lab alt texts drop the ellipses students see | FIXED, and the proclamation's too |
+| H7 | A note promises a treaty in the Primary Source | FIXED |
+| H, unconfirmed | Belgian Senate vote given as 63 to 24; another source says 53 | NARROWED: the note keeps the date and drops the Senate count |
+| P1 | Enlarged pictures open behind the module window | FIXED on this page; true on every lesson page, so reported to Jeff as a site-wide finding |
+| P2 | Evidence Lab cards crop documents and pictures the prompts ask about | FIXED on this page (whole picture shown); site-wide finding |
+| P3 | Social Darwinism has no audience or action a student could name | FIXED: Pearson, 1900, in the reading and card; Q1 and Checkpoint 2 now ask who the idea was meant to persuade and what it asked of them |
+| P5 | "Claims agreed among the powers in Europe" brings back the myth | FIXED: "Rules for claiming land, agreed in Europe" |
+| P6 | "Split apart" misreads | FIXED: "look very different" |
+
+Three full passes still found defects, so one targeted fourth pass follows (one history reviewer, on
+the surfaces above), then the loop stops.
