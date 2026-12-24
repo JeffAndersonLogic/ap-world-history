@@ -1103,7 +1103,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "Britain ended slavery in most of its colonies in 1834. Sugar planters still wanted workers they could control, and recruiters found them in India. Under <span class=\"kt\">indentured servitude</span>, a worker signed a contract to work for one employer for a set number of years, usually five, in return for the voyage, a wage and a place to live. More than a million Indians went, to Mauritius, Trinidad and other colonies. The contract had teeth: a worker who left the estate could be fined or jailed, and the form signed in India did not say so. Chinese workers sent to Cuba and Peru signed for eight years, and many had been tricked or kidnapped."
+            "html": "Britain ended slavery in most of its colonies in 1834. Sugar planters still wanted workers they could control, and recruiters found them in India. Under <span class=\"kt\">indentured servitude</span>, a worker signed a contract to work for one employer for a set number of years, usually five, in return for the voyage, a wage and a place to live. More than a million Indians went, to Mauritius, Trinidad and other colonies. The contract had teeth: a worker who left the estate could be fined or jailed, and the form offered to workers going to Fiji did not say so. Chinese workers sent to Cuba and Peru signed for eight years, and many had been tricked or kidnapped."
           },
           {
             "type": "p",
@@ -1149,7 +1149,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "Not everyone welcomed them. <span class=\"kt\">Prejudice</span>, a judgment about a whole group made before knowing them, came in degrees. It could be words: in San Francisco a political party made \"The Chinese must go!\" its slogan. It could be fire: in Philadelphia in 1844, mobs angry at Irish Catholic immigrants burned two of their churches. It could be killing: in 1885, white miners at Rock Springs, Wyoming, killed at least 28 Chinese miners, and no one was convicted. In Trinidad in 1884, police fired on the Hosay processions and killed at least nine people."
+            "html": "Not everyone welcomed them. <span class=\"kt\">Prejudice</span>, a judgment about a whole group made before knowing them, came in degrees. It could be words: in San Francisco a political party made \"The Chinese must go!\" its slogan. It could be fire: in Philadelphia in 1844, mobs angry at Irish Catholic immigrants burned two of their churches. It could be killing: in 1885, white miners at Rock Springs, Wyoming, killed at least 28 Chinese miners, and no one was convicted. In Trinidad in 1884, police fired on the Hosay processions and killed at least nine people; one historian counts 22."
           },
           {
             "type": "p",

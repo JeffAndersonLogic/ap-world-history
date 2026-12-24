@@ -228,7 +228,7 @@
       label: "Photograph · Trinidad, late 1800s; photographer and holder unknown",
       url: "../assets/images/commons/muharram-in-trinidad-and-tobago-photographed-in-1885-90f1ae.jpg",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:Muharram_in_Trinidad_and_Tobago_photographed_in_1885.jpg",
-      alt: "An old black-and-white photograph. Three tall, many-storied tower models, richly decorated, stand on wheeled carts in front of a field of sugar cane, with low wooded hills behind. A large crowd of men, many in turbans and some in brimmed hats, stands around them.",
+      alt: "An old black-and-white photograph. Three tall, many-storied tower models, richly decorated, stand on wheeled carts in front of a field of sugar cane, with low wooded hills behind. A large crowd of people, many in turbans, some in brimmed hats and some with veiled heads, stands around them.",
       caption: "The Muharram procession, which Indians in Trinidad called Hosay. The tall towers are models of the tomb of Husayn, the grandson of the Prophet Muhammad. A copy shared online dates it to March 1885, but it names no photographer or archive, and the procession is held in the month of Muharram, which fell in October that year, so its date is uncertain.",
       prompt: "What does this photograph show Indian workers carried with them to Trinidad? Look at the crowd: who has come to watch? The photograph cannot tell you what the people in it believed or felt: what other evidence would you need?"
     },

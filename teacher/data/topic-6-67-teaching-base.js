@@ -1402,7 +1402,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         "land": [
           "Most of the people who crossed oceans for work were young men, and many planned to come home. The 1890 United States census counted more than 25 Chinese men for every Chinese woman (about 27 to 1 in its own tables).",
-          "Indian indentured workers were mostly men too. From 1868 the Government of India required recruiters to send 40 women for every 100 men, a rule made because so few women had been going.",
+          "Indian indentured workers were mostly men too. From the late 1860s officials required recruiters to send 40 women for every 100 men, a rule made because so few women had been going.",
           "More than a million Sicilians left their island between 1880 and 1914, most of them men.",
           "The CED says migrants \"tended to be\" male, and it means tended. Irish women left in about the same numbers as Irish men, and many went alone, to work as servants in American cities. A pattern with an exception is still a pattern."
         ],
@@ -1614,7 +1614,7 @@ window.BEHISTORICAL_TEACHING = {
       "eyebrow": "IV · The Place They Reached · Not Always Welcome",
       "kc": "KC-5.4.III.C",
       "title": "Prejudice came in degrees.",
-      "footer": "Europeans could become **citizens**. The Chinese **could not**.",
+      "footer": "European immigrants could become **citizens**. Chinese immigrants **could not**.",
       "template": {
         "steps": [
           {
@@ -1648,7 +1648,7 @@ window.BEHISTORICAL_TEACHING = {
         "land": [
           "Receiving societies wanted migrant labor, but many did not want the migrants. The CED says prejudice came in \"various degrees\", and the stairs show the range.",
           "Words: in San Francisco, a party led by Denis Kearney, himself an immigrant from Ireland, made \"The Chinese must go!\" its slogan. Riots: in Philadelphia in 1844, mobs angry at Irish Catholic immigrants burned two Catholic churches, St. Michael's and St. Augustine's, and people were killed in the street fighting. Killings: at Rock Springs, Wyoming, in 1885, white miners killed at least 28 Chinese miners, and no one was convicted; in New Orleans in 1891, a mob killed eleven Italian men who had been held in jail after the murder of the city's police chief. The Hosay killings of 1884 on the last slide were a government's own police.",
-          "The top step is worst for a whole people: a law that names them. Prejudice was racial as well as religious. European migrants who had lived in the United States long enough could become citizens. The Chinese could not: the Exclusion Act of 1882 said so.",
+          "The top step is worst for a whole people: a law that names them. Prejudice was racial as well as religious. European migrants who had lived in the United States long enough could become citizens. Chinese immigrants could not: the Exclusion Act of 1882 said so.",
           "Do not use \"No Irish need apply\" signs as evidence: how common they were is disputed."
         ],
         "ask": "Why is a law worse for a whole people than a riot, even though a riot is more violent?",
@@ -1732,7 +1732,7 @@ window.BEHISTORICAL_TEACHING = {
       "eyebrow": "V · One Effect of Four · Tied Together",
       "kc": "KC-5.4",
       "title": "Migration was one effect of four.",
-      "footer": "**Pushback** answered the new rulers. Factories came first; then empire **widened** the world economy.",
+      "footer": "**Pushback** answered the new rulers. Factories drove the new empires of the 1800s; empire then **widened** the world economy.",
       "template": {
         "centerLabel": "The chain",
         "center": "Each one fed the next.",
@@ -1766,7 +1766,7 @@ window.BEHISTORICAL_TEACHING = {
         "land": [
           "The turn of the lesson. Until now: why people moved, and what it changed. From here: how much did it matter, next to everything else imperialism changed? That is Topic 6.8.",
           "Go around the loop. Factories wanted raw materials and buyers (KC-5.1). States and companies took land and set the terms to get them (KC-5.2). Plantations and mines pulled migrants, many of them indentured (KC-5.4), and their work fed the factories again. Pushback (KC-5.3) is off the loop: conquest provoked resistance.",
-          "Factories came first, so they are one cause of empire; then empire widened the world economy, which makes that wider economy an effect as well. Other causes mattered too: rivalry between states, and the ideas of Topic 6.1."
+          "Factories drove the new empire-building of the 1800s, so they are one cause of empire (Britain ruled in Bengal before the factories); then empire widened the world economy, which makes that wider economy an effect as well. Other causes mattered too: rivalry between states, and the ideas of Topic 6.1."
         ],
         "ask": "Where does migration sit on this loop: is it a cause, an effect, or both?",
         "listenFor": "Both: plantations and mines pulled migrants, and their work fed the factories.",
@@ -2391,7 +2391,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         "land": [
           "Land the spine: a reason to leave, a way to go, and work at the other end; both ends changed; weigh it by how many, how long, how deep.",
-          "The picture is a wood engraving of the Berlin Conference from the magazine Über Land und Meer (1884 or 1885), which students met in Topic 6.2: the powers' delegates around a map of Africa, and no African state at the table.",
+          "The picture is a wood engraving of the Berlin Conference from the magazine Über Land und Meer (1884 or 1885), which students met in Topic 6.2: the powers' delegates at a table, with a large map of Africa on the wall, and no African state at the table.",
           "The empires were built in competition, and by 1914 that competition helped push the powers toward war. That is Unit 7. Name it; do not teach it."
         ],
         "ask": "Say all three topics in one sentence, with one example.",

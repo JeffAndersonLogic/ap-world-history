@@ -246,7 +246,7 @@ window.BEHISTORICAL_LESSON = {
         title: "Many Did Not",
         bullets: [
           "**Enslaved:** the College Board says the new world economy **continued** to rely on coerced labor. About 2.8 million more enslaved Africans were landed in the Americas after Britain and the United States banned their slave trades (1807 and 1808), most in Brazil and Cuba.",
-          "**Under a contract:** where Britain had ended slavery, planters turned to **indentured servitude**. More than a million Indians went overseas between 1834 and 1917, usually for five years. A worker who left the estate could be fined or jailed, and the form signed in India did not say so. About 125,000 Chinese reached Cuba and about 100,000 reached Peru on eight-year contracts, and many had been tricked or kidnapped.",
+          "**Under a contract:** where Britain had ended slavery, planters turned to **indentured servitude**. More than a million Indians went overseas between 1834 and 1917, usually for five years. A worker who left the estate could be fined or jailed, and the form offered to workers going to Fiji did not say so. About 125,000 Chinese reached Cuba and about 100,000 reached Peru on eight-year contracts, and many had been tricked or kidnapped.",
           "**Sentenced:** Britain shipped more than 162,000 **convicts** to Australia from 1788 to 1868."
         ],
         image: {
@@ -290,7 +290,7 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "**New rulers:** older empires grew and new ones were built. British India held about 230 million people under direct rule around 1900. In 1870 Europeans held mostly the edges of Africa; by 1914 only Ethiopia and Liberia were independent.",
           "**A world economy built around the factories:** factory goods became cheaper, easier to find, and came in more kinds, and life got better **for some**. Even Argentina and China, which were no one's colonies, were pulled in.",
-          "**Pushback:** new nations had been born in revolution since the late 1700s, such as Haiti. Empires met rebellion too: India in 1857, Ethiopia at Adwa in 1896, and the Indian National Congress in 1885.",
+          "**Pushback:** new nations had been born in revolution since the late 1700s, such as Haiti. Empires met pushback too: a rising in India in 1857, the Indian National Congress, first held in 1885, and Ethiopia's victory at Adwa in 1896.",
           "**People on the move:** empires and the world economy helped set migration off. You have this evidence already, in the first six cards."
         ],
         image: {

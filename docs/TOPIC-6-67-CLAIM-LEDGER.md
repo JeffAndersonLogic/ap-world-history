@@ -89,3 +89,19 @@ The history reviewer could not open Reeder's article (the host is blocked here).
 | 5 | Slide 17's "few had been going" read as few workers | FIXED: "made because so few women had been going" |
 | 6 | Slide 18 asked "who did his jobs?" above a row, Houses, that was never his job | FIXED: "what changed for his wife?", column "What changed" |
 | 7 | Slide 23's note said White Australia was on the wall; the words were not | FIXED: the 1901 brick names it |
+
+### Pass 2, history (2026-12-24): 8 findings, 7 accepted, 1 rejected
+
+| # | Finding | Disposition |
+|---|---|---|
+| 1 | Lecture card 7 called Adwa and the Indian National Congress rebellions | FIXED: "pushback", with a rising, a victory and a Congress each named as what it was |
+| 2 | Hosay deaths: the reading gave only "at least nine" | FIXED in part: the reading now adds "one historian counts 22", as the slide does. "Many accounts say 22" rejected: they repeat one historian (P. Mohapatra), and the report to Parliament gave 13 (6.7 ledger) |
+| 3 | "About 14 days" should be 15, by Hatton's average for 1863 to 1869 | REJECTED: his Table 2 gives 14.4, 14.6 and 14.0 days for 1867, 1868 and 1869, which is what "by the late 1860s" says (6.6 ledger) |
+| 4 | Slide 22: "The Chinese could not" become citizens leaves out Chinese Americans born in the United States | FIXED: "Chinese immigrants could not" |
+| 5 | The missing penalty was said of every indentured Indian's form; the evidence is Fiji's form | FIXED on the reading, lecture card 4 and the model answer: "the form offered to workers going to Fiji" |
+| 6 | Slide 24: "Factories came first" forgets Bengal, ruled before the factories | FIXED: "Factories drove the new empires of the 1800s"; the note names Bengal |
+| 7 | Hosay photograph alt text said the crowd was all men | FIXED: "people", some with veiled heads (looked at again, enlarged) |
+| 8 | Slide 35's note put the Berlin delegates around a map; it hangs on the wall | FIXED |
+
+Also narrowed while checking: the 40 women per 100 men rule is now "From the late 1860s officials
+required", because sources differ on which government ordered it.

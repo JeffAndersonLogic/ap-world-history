@@ -648,7 +648,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "compounding-stairs",
       "eyebrow": "IV · The Place They Reached · Not Always Welcome",
       "title": "Prejudice came in degrees.",
-      "footer": "Europeans could become **citizens**. The Chinese **could not**.",
+      "footer": "European immigrants could become **citizens**. Chinese immigrants **could not**.",
       "kc": "KC-5.4.III.C",
       "template": {
         "steps": [
@@ -726,7 +726,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "feedback-loop",
       "eyebrow": "V · One Effect of Four · Tied Together",
       "title": "Migration was one effect of four.",
-      "footer": "**Pushback** answered the new rulers. Factories came first; then empire **widened** the world economy.",
+      "footer": "**Pushback** answered the new rulers. Factories drove the new empires of the 1800s; empire then **widened** the world economy.",
       "kc": "KC-5.4",
       "template": {
         "centerLabel": "The chain",
