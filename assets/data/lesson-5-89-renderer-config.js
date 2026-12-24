@@ -50,6 +50,7 @@
 
   lesson.beInTheRoom = {
     url: '../beintheroom/unit-5/the-housing-commission.html',
+    topicKey: '5.9',
     desc: lesson.beInTheRoom.desc + " Built for Topic 5.9, it joins today's topics: a trade-union leader sits on a government inquiry into the industrial city's housing crisis."
   };
 

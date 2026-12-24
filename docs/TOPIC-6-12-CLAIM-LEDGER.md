@@ -129,3 +129,7 @@ the surfaces above), then the loop stops.
 
 The loop stops here under the stop rule. The passes trended down: 17, 13, 12, then 4 small items, with
 no false statement left in student text. Pearson's date, place, quotation and meaning were confirmed.
+
+### After the build: the reported findings, corrected at Jeff's request (2026-12-24)
+
+Jeff: "Do the fixes and ship it." In the originals of 6.1 and 6.2, with the wording already checked above: the 1885 vote is more money for a war that began in 1883 (page, map, reading, deck, BeInTheRoom); Catholic missionaries worked "openly in its capital" since the 1860s; The Madagascar Vote has its own reflection question; the Rhodes, Clemenceau and warehouse descriptions; descriptions for the Rhodes cartoon and the soap advertisement; the Pyongyang print is one sheet of three; the fan swings. Site-wide: an enlarged picture opens in front of the module window (`lightbox-sweep.js` now checks it). 5.89 now names its scenario's topic, so its reflection is collected.

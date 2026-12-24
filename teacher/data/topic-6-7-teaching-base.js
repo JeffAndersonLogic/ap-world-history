@@ -97,7 +97,7 @@ window.BEHISTORICAL_TEACHING = {
       ] },
       { label: 'II', title: 'Who stayed, and what they took on', kc: 'KC-5.4.III.A', points: [
         'Sutera, Sicily: wives managed money, houses and officials',
-        'Taishan: Gold Mountain wives ran households, often for decades',
+        'Taishan: Gold Mountain wives raised children without their husbands, often for decades',
         'New roles, with limits'
       ] },
       { label: 'III', title: 'A home away from home', kc: 'KC-5.4.III.B', points: [
@@ -126,7 +126,7 @@ window.BEHISTORICAL_TEACHING = {
       title: 'Put it together',
       columns: ['At home', 'Abroad'],
       rows: [
-        { label: 'Chinese', cells: ['Gold Mountain wives ran households', 'Chinatown and the Six Companies; exclusion, 1882'] },
+        { label: 'Chinese', cells: ['Gold Mountain wives raised children without their husbands', 'Chinatown and the Six Companies; exclusion, 1882'] },
         { label: 'Italians', cells: ['Sicilian wives managed money and land', 'Mutual aid (Buenos Aires, 1858); New Orleans, 1891'] },
         { label: 'Indians', cells: ['Mostly men left', 'Hosay in Trinidad; Natal\'s test, 1897'] },
         { label: 'Irish', cells: ['Women left too', 'Catholic parishes; Philadelphia, 1844'] }
@@ -422,13 +422,13 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       phase: 'taishan', kind: 'balance', eyebrow: 'II · Who Stayed · Gold Mountain Wives',
-      kc: 'KC-5.4.III.A', title: 'Two villages, the same new job.',
+      kc: 'KC-5.4.III.A', title: 'Two places, new work for wives.',
       template: {
-        job: 'Run the home',
+        jobLabel: 'New role', job: 'More on her own',
         left: { tag: 'Italy', name: 'Sutera, Sicily', when: '1880 to 1920', text: 'Wives bought or built houses on their own and faced officials while men were away.' },
-        right: { tag: 'China', name: 'Taishan, Guangdong', when: '1880s on', text: '"Gold Mountain wives" raised the children and ran households, often for decades.' },
+        right: { tag: 'China', name: 'Taishan, Guangdong', when: '1880s on', text: '"Gold Mountain wives" raised the children without their husbands, often for decades. Some ran the whole household.' },
         claimLabel: 'New roles, with limits',
-        claim: 'Women took on work men had held, on money sent from **abroad**; in Taishan, inside the **husband\'s family**.'
+        claim: 'Wives did more on their own, on money sent from **abroad**; most Taishan wives still lived in the **husband\'s family**.'
       },
       notes: {
         minutes: 2,
@@ -441,11 +441,11 @@ window.BEHISTORICAL_TEACHING = {
         ],
         land: [
           'Taishan (then called Xinning), a county in Guangdong near Canton, sent many of the Chinese who went to California. Villagers called California "Gold Mountain", and the wives who stayed behind "Gold Mountain wives."',
-          'A man might come home for a visit every few years, father a child, and leave again. His wife raised the children and ran the household, often for decades, on money he sent home. Many families chose to keep wives in the village, and after 1875 American law also kept most of them from joining their husbands: that is section V, and the connection on slide 18.',
-          'Put the two villages side by side: the same new job, held by women in two societies with almost nothing else in common. And the same limit: these were new roles paid for with money from abroad. In Taishan most wives also lived with their husbands\' parents and answered to them.'
+          'A man might come home for a visit every few years, father a child, and leave again. His wife raised the children without him, often for decades, on money he sent home, and some wives ran the whole household; a review of Madeline Hsu\'s study says these were often the wives who had outlived their husband\'s parents. Many families chose to keep wives in the village, and after 1875 American law also kept most of them from joining their husbands: that is section V, and the connection on slide 18.',
+          'Put the two places side by side: new work, done by women in two societies with almost nothing else in common. And the same limit: these were new roles paid for with money from abroad. In Taishan most wives also lived with their husbands\' parents and answered to them.'
         ],
         ask: 'What changed for these women, and what did not?',
-        listenFor: 'They made big decisions alone, bought or built houses and faced officials; they still depended on his money, and in Taishan they lived in the husband\'s family.'
+        listenFor: 'In Sutera they made big decisions alone and faced officials, and some bought or built houses; in Taishan they raised children without their husbands, and some ran the whole household. They still depended on his money, and in Taishan most lived in the husband\'s family.'
       }
     },
     {
@@ -609,7 +609,7 @@ window.BEHISTORICAL_TEACHING = {
       kc: 'KC-5.4.III.C', title: 'States built walls against migrants from Asia, one law at a time.',
       template: {
         bricks: [
-          { year: '1855', place: 'Victoria', law: 'Chinese immigration act', did: 'A **£10** tax on every Chinese arrival' },
+          { year: '1855', place: 'Victoria', law: 'Chinese immigration act', did: 'A **£10** tax on each Chinese man who came' },
           { year: '1875', place: 'United States', law: 'Page Act', did: 'Kept most **Chinese women** from coming' },
           { year: '1882', place: 'United States', law: 'Chinese Exclusion Act', did: 'No Chinese **laborers** for ten years', key: true },
           { year: '1885', place: 'Canada', law: 'Chinese Immigration Act', did: 'A **$50** head tax' },
@@ -633,7 +633,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         land: [
           'States began to control who could cross their borders, and many of the best-known walls were built against Asian migrants. Read the wall from the bottom up.',
-          '1855, the colony of Victoria in Australia: a £10 tax on every Chinese arrival, and a limit on how many a ship could carry. 1875, the United States: the Page Act barred women brought in for prostitution and had American consuls in Asia check women before they sailed, and officials screened Chinese women so hard, before they sailed and again when they landed, that few Chinese women came after 1875. 1882: the Chinese Exclusion Act (next slide). 1885, Canada: a $50 head tax on most Chinese immigrants (merchants and students were exempt), raised later.',
+          '1855, the colony of Victoria in Australia: a £10 tax on each Chinese man who arrived, and a limit on how many a ship could carry. 1875, the United States: the Page Act barred women brought in for prostitution and had American consuls in Asia check women before they sailed, and officials screened Chinese women so hard, before they sailed and again when they landed, that few Chinese women came after 1875. 1882: the Chinese Exclusion Act (next slide). 1885, Canada: a $50 head tax on most Chinese immigrants (merchants and students were exempt), raised later.',
           '1897, Natal: a test in a European language that let officials keep out Indians without naming them. 1901, Australia, just past the period: the same idea as a dictation test, on which the White Australia policy was built (slide 17).',
           'The later laws copied the earlier ones: Natal\'s test was taken up in Australia. The CED\'s two examples of regulation, the Chinese Exclusion Act and the White Australia policy, are both on this wall.'
         ],
@@ -718,7 +718,7 @@ window.BEHISTORICAL_TEACHING = {
         center: 'Each step fed the next, and the last fed the first.',
         nodes: [
           { tag: 'United States', name: 'Exclusion laws', text: 'The Page Act and the 1882 act kept Chinese wives out', key: true },
-          { tag: 'Taishan', name: 'Wives at home', text: 'Gold Mountain wives ran households, often for decades' },
+          { tag: 'Taishan', name: 'Wives at home', text: 'Gold Mountain wives raised children without their husbands, often for decades' },
           { tag: 'San Francisco', name: 'Chinatown of men', text: 'Mostly men: 25 to 1 across the U.S., 1890' },
           { tag: 'Washington, 1892', name: 'Prejudice grows', text: 'A House report: they "have no families here"; exclusion renewed' }
         ]
@@ -728,19 +728,19 @@ window.BEHISTORICAL_TEACHING = {
         keys: [
           '5.B: how one development relates to another',
           'Laws kept wives out (III.C)',
-          'So wives ran households in Taishan (III.A)',
+          'So wives raised children without their husbands in Taishan (III.A)',
           'So Chinatown stayed mostly men (III.B)',
           '1892: a House report used it to renew exclusion',
           'Both ends tied together'
         ],
         land: [
           'Model the skill: name two developments, say how one led to the other, and give a fact for each link. 5.B asks students to explain how a historical development relates to another.',
-          'Go around the loop. The exclusion laws kept Chinese wives out of the United States (KC-5.4.III.C). So many wives stayed in Taishan and ran households for decades (KC-5.4.III.A). So Chinatown stayed a community mostly of men (across the United States, more than 25 Chinese men for every woman in 1890), who leaned even harder on the district associations (KC-5.4.III.B).',
+          'Go around the loop. The exclusion laws kept Chinese wives out of the United States (KC-5.4.III.C). So many wives stayed in Taishan and raised children without their husbands for decades (KC-5.4.III.A). So Chinatown stayed a community mostly of men (across the United States, more than 25 Chinese men for every woman in 1890), who leaned even harder on the district associations (KC-5.4.III.B).',
           'And the loop closed. In 1892, the year Congress renewed exclusion, a House committee report said of the Chinese: "They, as a rule, have no families here", and used that as a reason to keep them out. The laws made the community mostly men, and the mostly male community was then used to defend the laws.',
           'That is why the slide is a loop and not a line: each development made the next one stronger.'
         ],
         ask: 'Pick one arrow. What is the cause, what is the effect, and what fact proves the link?',
-        listenFor: 'For example: exclusion kept wives in China, so women in Taishan ran households for decades; or a community of men was used in 1892 to argue for renewing exclusion.'
+        listenFor: 'For example: exclusion kept wives in China, so women in Taishan raised children without their husbands for decades; or a community of men was used in 1892 to argue for renewing exclusion.'
       }
     },
     {

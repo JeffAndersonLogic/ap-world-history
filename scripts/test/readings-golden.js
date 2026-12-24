@@ -393,7 +393,10 @@ const approvedUnit5Rewrite = !fromDisk && fs.existsSync(unit5SourcePath)
 // through three independent review passes (docs/TOPIC-6-1-CLAIM-LEDGER.md, "Review findings");
 // approved under Jeff's standing rule of 2026-10-12, the loop stopping at its three-pass safety
 // valve. Against main (8f02a3da) only the 6.1 entry changed.
-const APPROVED_UNIT6_REWRITE_BLOB = '87f2403879a24fbd27b1fcfea2d33228ce35e98f';
+// 2026-12-24: one sentence in the 6.1 entry corrected at Jeff's request ("Do the fixes"). The July
+// 1885 vote was more money for a war France had been fighting in Madagascar since 1883, not a new
+// expedition (docs/TOPIC-6-12-CLAIM-LEDGER.md, pass 1, H1). Nothing else in the file changed.
+const APPROVED_UNIT6_REWRITE_BLOB = 'fa0e9ed4b44f838b34d265ce5062189d77d7c2ca';
 const unit6SourcePath = path.join(ROOT, 'scripts', 'lib', 'reading-content', 'unit-6.js');
 const approvedUnit6Rewrite = !fromDisk && fs.existsSync(unit6SourcePath)
   && gitBlobSha(fs.readFileSync(unit6SourcePath, 'utf8')) === APPROVED_UNIT6_REWRITE_BLOB;

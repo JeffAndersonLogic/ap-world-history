@@ -815,7 +815,7 @@ module.exports = [
       { at: [2.35, 48.86], label: 'Paris', note: 'Ferry and Clemenceau, 1885' },
       { at: [13.4, 52.52], label: 'Berlin', note: 'Bülow, 1897' },
       { at: [-0.13, 51.51], label: 'London', note: 'missionary societies, 1795 and 1799', side: 'left' },
-      { at: [46.9, -19], label: 'Madagascar', note: 'French expedition, 1885' }
+      { at: [46.9, -19], label: 'Madagascar', note: 'France at war, 1883 to 1885' }
     ],
     legend: [
       { kind: 'area', tone: 'sage', text: 'India: Macaulay argues for English-language schools, 1835' },
@@ -823,7 +823,7 @@ module.exports = [
       { kind: 'area', tone: 'slate', text: 'China: Bülow demands Germany\u2019s \u201cplace in the sun,\u201d 1897' },
       { kind: 'area', tone: 'gold', text: 'Philippines: Kipling urges the United States to rule, 1899' },
       { kind: 'area', tone: 'sand', text: 'Southern Africa: Rhodes makes a diamond fortune, from the 1870s' },
-      { kind: 'flow', step: 1, text: 'Paris to Madagascar: Ferry urges a vote for expedition money, 1885' },
+      { kind: 'flow', step: 1, text: 'Paris to Madagascar: Ferry urges a vote for war money, 1885' },
       { kind: 'flow', step: 2, text: 'Berlin to China: Bülow\u2019s speech on German claims in China, 1897' }
     ],
     note: 'The map shows only the places this topic names. Arrows join two places; they are not routes. Regions are approximate.'

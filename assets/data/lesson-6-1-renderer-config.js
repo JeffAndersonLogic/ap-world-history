@@ -5,7 +5,7 @@
   lesson.meta.feedbackToolUrl = 'https://student.magicschool.ai/s/login?joinCode=czwb9Q';
   lesson.beInTheRoom = {
     url: '../beintheroom/unit-6/the-madagascar-vote.html',
-    desc: 'On 28 July 1885 Jules Ferry urged France\'s Chamber of Deputies to vote the government\'s request for money for a military expedition to Madagascar, with reasons about French factories, France\'s rank among the great powers, and a “duty to civilize.” You are a deputy, and you must decide how to vote. Nobody from Madagascar sits in the Chamber.'
+    desc: 'On 28 July 1885 Jules Ferry urged France\'s Chamber of Deputies to vote the government\'s request for more money for its war in Madagascar, with reasons about French factories, France\'s rank among the great powers, and a “duty to civilize.” You are a deputy, and you must decide how to vote. Nobody from Madagascar sits in the Chamber. France has been at war there since 1883.'
   };
   lesson.classPresentation = {
     title: 'Class Slides: Selling Empire at Home',
@@ -22,6 +22,7 @@
       "title": "The Rhodes Colossus (Punch, 1892)",
       "url": "../assets/images/commons/punch-rhodes-colossus-8330fa.png",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Punch_Rhodes_Colossus.png",
+      "alt": "A black-and-white cartoon. A giant man in boots, with a rifle slung across him, stands with one foot at the southern tip of Africa and the other at the north. His arms are stretched wide. One hand holds up his helmet, and both hold a telegraph wire that runs down to his feet. The map of Africa beneath him is dark and shows no people.",
       "caption": "A cartoon by Edward Linley Sambourne in the British magazine Punch, December 1892. Cecil Rhodes stands astride Africa from Cape Town in the south to Cairo in the north, holding a telegraph wire.",
       "prompt": "NOTICE how big the cartoonist drew Rhodes and how Africa looks beneath him. INFER which of the four ideas this picture could stir in a British reader: pride in the nation, a belief in racial superiority, or both. What does the cartoon leave out about the people who lived on the land under his feet?"
     },
@@ -29,6 +30,7 @@
       "title": "A soap advertisement, 1899",
       "url": "../assets/images/commons/the-first-step-toward-lightening-the-white-man-s-burden-in-through-tea-33acae.jpg",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_first_step_toward_lightening_the_White_man's_burden_in_through_teacing_the_virtues_of_cleanliness_LCCN2002715038.jpg",
+      "alt": "A page from The Cosmopolitan. In an oval picture, a white-haired officer in a white uniform washes his hands at a basin in a ship's cabin. Around it are ships and crates of Pears' soap. At lower right a standing figure in a long coat and hat holds something out to a dark-skinned person, nearly unclothed, who crouches on the ground. The words read: The first step towards lightening The White Man's Burden is through teaching the virtues of cleanliness. Pears' Soap is a potent factor in brightening the dark corners of the earth as civilization advances, while amongst the cultured of all nations it holds the highest place. It is the ideal toilet soap.",
       "caption": "An advertisement for Pears' Soap in the advertising pages of the American magazine Cosmopolitan, 1899, the year of Kipling's poem. It shows a naval officer washing his hands (Library of Congress).",
       "prompt": "NOTICE the words under the picture, the phrase they borrow from Kipling, and the small scene in the lower right corner. INFER which of the four ideas a soap company expected its readers to recognize. What does an advertisement like this suggest about how far that idea had spread by 1899?"
     },
@@ -39,7 +41,7 @@
         "“The superior races have a right because they have a duty. They have the duty to civilize the inferior races.”",
         "A nation that stays at home would “descend from the first rank to the third or the fourth.”"
       ],
-      "caption": "Jules Ferry, a former prime minister of France, urging the Chamber of Deputies to vote money for a military expedition to Madagascar.",
+      "caption": "Jules Ferry, a former prime minister of France, urging the Chamber of Deputies to vote more money for France's war in Madagascar, which had begun in 1883.",
       "prompt": "Which of the four ideologies does each quotation belong to? Ferry needed the deputies' votes: why might a speaker put two different kinds of reasons in one speech?"
     },
     {

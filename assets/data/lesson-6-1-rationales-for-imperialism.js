@@ -101,13 +101,13 @@ window.BEHISTORICAL_LESSON = {
     caption: "BeHistorical reference map. Dots mark places named in this topic; shaded regions mark places these arguments and events were about. Regions are approximate.",
     notes: [
       "Find Paris and Berlin, where Ferry and Bülow made their speeches, and London, where the London Missionary Society and the Church Missionary Society were founded.",
-      "Follow arrow 1 from Paris to Madagascar: in 1885 Jules Ferry urged France's parliament to vote money for an expedition there.",
+      "Follow arrow 1 from Paris to Madagascar: in 1885 Jules Ferry urged France's parliament to vote more money for France's war there.",
       "Follow arrow 2 from Berlin to China: in 1897 Bernhard von Bülow told Germany's parliament that Germany demanded its \"place in the sun.\"",
       "Find India, Vietnam, the Philippines, and southern Africa, and read what the key says happened or was argued about each.",
       "Notice the distance: the people each argument was about lived far from the rooms where it was made."
     ],
     key: [
-      { label: "Paris", detail: "In July 1885 Jules Ferry urged the Chamber of Deputies to vote money for an expedition to Madagascar, and Georges Clemenceau answered him." },
+      { label: "Paris", detail: "In July 1885 Jules Ferry urged the Chamber of Deputies to vote more money for a war in Madagascar that had begun in 1883, and Georges Clemenceau answered him." },
       { label: "Berlin", detail: "In 1897 Bernhard von Bülow told the German parliament that Germany demanded \"our place in the sun,\" in a speech about German claims in China." },
       { label: "London", detail: "The London Missionary Society (1795) and the Church Missionary Society (1799), paid for by churchgoers, sent missionaries to Asia, Africa, and the Pacific." },
       { label: "India", detail: "In 1835 Thomas Macaulay argued for English-language schools in British India." },
@@ -139,7 +139,7 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "By the late 1800s, parliaments **voted the money** for armies overseas, and voters chose those parliaments. Governments needed young men willing to serve as soldiers and officials, and churchgoers paid for missions.",
           "So a government that wanted an empire had to **persuade people at home**. The arguments it used were **ideologies**, ideas about how the world works and what is right.",
-          "On 28 July 1885, Jules Ferry urged France's Chamber of Deputies to vote the government's request for money for an expedition to Madagascar, and gave three kinds of reasons: economic, \"civilization,\" and \"political and patriotic\" (translated from French). The Chamber voted the money."
+          "On 28 July 1885, Jules Ferry urged France's Chamber of Deputies to vote the government's request for more money for a war in Madagascar that had begun in 1883, and gave three kinds of reasons: economic, \"civilization,\" and \"political and patriotic\" (translated from French). The Chamber voted the money."
         ],
         image: {
           title: "Jules Ferry",
@@ -231,7 +231,7 @@ window.BEHISTORICAL_LESSON = {
   beSurreal: {
     title: "BeSurreal: Before the Vote",
     desc: "Paris, July 1885. You are a deputy in France's parliament, and in a few days you vote on money for a war in Madagascar.",
-    intro: "You are a deputy in France's Chamber of Deputies, elected by the men of a small town in the south. Tonight, 28 July 1885, you walk home along the Seine after a long sitting. This afternoon Jules Ferry spoke for the money to send soldiers to Madagascar: new markets for French factories, France's rank among the great powers, and the \"duty to civilize the inferior races.\" The deputies around you cheered and shouted. Your voters back home are farmers and shopkeepers, and their taxes would pay for the expedition. Your priest reminds you that French missionaries work in Madagascar. The newspaper you read at breakfast says France must not fall behind Britain and Germany. In a few days, after Georges Clemenceau answers Ferry, you will vote on the money.",
+    intro: "You are a deputy in France's Chamber of Deputies, elected by the men of a small town in the south. Tonight, 28 July 1885, you walk home along the Seine after a long sitting. This afternoon Jules Ferry spoke for more money for the war France has been fighting in Madagascar since 1883: new markets for French factories, France's rank among the great powers, and the \"duty to civilize the inferior races.\" The deputies around you cheered and shouted. Your voters back home are farmers and shopkeepers, and their taxes would pay for the war. Your priest reminds you that French missionaries work in Madagascar. The newspaper you read at breakfast says France must not fall behind Britain and Germany. In a few days, after Georges Clemenceau answers Ferry, you will vote on the money.",
     detail: "You have never been to Madagascar. Nobody from Madagascar sits in the Chamber. The only people you have to answer to tonight are in France.",
     prompt: "Which of Ferry's reasons would be hardest for you to vote against, and why? Who in your town would that reason persuade? Then name one question nobody in the Chamber asked the people of Madagascar. Use your answer to explain how an argument for empire did its work at home."
   },
@@ -246,7 +246,7 @@ window.BEHISTORICAL_LESSON = {
       { label: "Connect them", text: "Say how the bigger story explains the specific thing. Example: \"Because towns were competing, the board member argued that a stadium would keep the town from falling behind its neighbors.\"" },
       { label: "Write it in one sentence", text: "Use this frame: \"[Specific thing] happened inside [bigger story]: [how the bigger story explains it].\"" }
     ],
-    prompt: "Now do it with a real speech. On 28 July 1885, Jules Ferry urged France's Chamber of Deputies to vote the government's request for money for a military expedition to Madagascar. He said that France's factories needed new places to sell their goods; that a great nation that stayed at home would \"descend from the first rank to the third or the fourth\"; and that the superior races had \"the duty to civilize the inferior races\" (translated from French). First, describe the specific thing: who spoke, where, when, and what he was asking for. Second, name ONE bigger story from the lesson that this speech is part of: rivalry among the great powers after 1871, industrial factories looking for markets (Unit 5), or a parliament that had to be persuaded to pay. Third, explain how that bigger story helps explain why Ferry said what he said. Fourth, write one sentence with the frame.",
+    prompt: "Now do it with a real speech. On 28 July 1885, Jules Ferry urged France's Chamber of Deputies to vote the government's request for more money for its war in Madagascar, which had begun in 1883. He said that France's factories needed new places to sell their goods; that a great nation that stayed at home would \"descend from the first rank to the third or the fourth\"; and that the superior races had \"the duty to civilize the inferior races\" (translated from French). First, describe the specific thing: who spoke, where, when, and what he was asking for. Second, name ONE bigger story from the lesson that this speech is part of: rivalry among the great powers after 1871, industrial factories looking for markets (Unit 5), or a parliament that had to be persuaded to pay. Third, explain how that bigger story helps explain why Ferry said what he said. Fourth, write one sentence with the frame.",
     criteria: [
       "I described the specific thing: who spoke, where, when, and what he asked for.",
       "I named one bigger story the speech is part of, with a detail from the lesson.",

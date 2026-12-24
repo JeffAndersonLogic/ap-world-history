@@ -77,6 +77,7 @@ const SUITES = {
     ['scripts/test/ced-source.test.js', 'the story starts from the CED: lesson data, contracts, story maps and story drafts match the College Board source'],
     ['scripts/test/day-plans.test.js', 'paired-day plans: both rooms run every activity, Silver keeps its writing time, the opener points at real slides, teacher only'],
     ['scripts/test/combined-lessons.test.js', 'combined lessons: the id rule, the backup key shape, and both topic numbers wherever a student reads the topic'],
+    ['scripts/test/evidence-text-card.test.js', 'Evidence Lab text cards draw every word of the excerpt they were given'],
     ['scripts/test/region-chapters.test.js', 'the eBook\'s By Region chapters retell the CED: real Key Concept codes, every one covered, links that land'],
     ['scripts/test/ced-unit2-contract.test.js', 'Unit 2 canonical CED coverage =100%'],
     ['scripts/test/unit2-instructional-coherence.test.js', 'Unit 2 cross-surface traceability + assessment alignment'],

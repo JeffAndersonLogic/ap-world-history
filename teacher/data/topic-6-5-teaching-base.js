@@ -510,7 +510,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         land: [
           'Model the move out loud. Specific event: the Treaty of Nanjing, 1842, opened five ports and promised a fixed, published tariff (set in 1843). Bigger story: Britain\'s factories needed buyers, Britain\'s tea drinkers needed silver to pay China, and British merchants had found opium to sell instead. Connection: what Britain wanted from China was trade on its own terms. That is why a war about opium ended in a treaty about ports and tariffs.',
-          'The picture is Edward Duncan\'s print, published in London in 1843 and dedicated to the directors of the East India Company, of the Company\'s iron steamship Nemesis destroying Chinese war junks in Anson\'s Bay, near Canton, on 7 January 1841 (National Maritime Museum, Greenwich). It was made for the Company that owned the ship: a British point of view, not a neutral record.',
+          'The picture is Edward Duncan\'s print, published in London in 1843 and dedicated to the directors of the East India Company, of the Company\'s iron steamship Nemesis destroying Chinese war junks in Anson\'s Bay, near Canton, on 7 January 1841 (National Maritime Museum, Greenwich). It was dedicated to the directors of the Company that owned the ship: a British point of view, not a neutral record.',
           'Context has to explain, not just come before. "In 1842 there was imperialism" is not yet contextualization.',
           'The Skill Builder (Module 05) asks students to contextualize the Buenos Aires docks themselves, so this model uses a different event on purpose.'
         ],

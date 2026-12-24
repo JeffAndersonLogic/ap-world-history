@@ -752,7 +752,7 @@ window.BEHISTORICAL_TEACHING = {
           'The footer is the 6.D step. Whatever a student ranks first, something argues back: for migration, it reached fewer people than new rulers or the economy did. A strong answer names that and rewrites the sentence to fit it.'
         ],
         ask: 'What is missing from the weak answer, and what would you add?',
-        listenFor: 'A yardstick and evidence: for example, by how deep, migration changed families at both ends, as in Taishan, where wives ran households for decades.'
+        listenFor: 'A yardstick and evidence: for example, by how deep, migration changed families at both ends, as in Taishan, where wives raised children without their husbands for decades.'
       }
     },
     {

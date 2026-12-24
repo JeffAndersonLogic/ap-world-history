@@ -4,7 +4,7 @@
  *
  * Opens the Map and Evidence Lab modules on every lesson page, Unit and
  * Foundations, and asserts that every image ALREADY MARKED as a button really
- * opens the lightbox. Prints only failures; silence is a pass.
+ * opens the lightbox, in front of the module window. Prints only failures; silence is a pass.
  *
  * Read that limit precisely, because it is easy to over-claim from a green run.
  * The selector below is `#pop-body img[role="button"]`, so an image that lost
@@ -61,7 +61,12 @@ const srv = http.createServer((q,r)=>{const rel=decodeURIComponent(q.url.split('
   });
   fs.readdirSync(path.join(ROOT,'foundations')).filter(f=>/^foundations-\d.*\.html$/.test(f)).sort()
     .forEach(f=>pages.push('foundations/'+f));
-  let bad = 0;
+  let bad = 0, controlled = false;
+  const onTop = () => {
+    const box = document.getElementById('lightbox');
+    const top = document.elementFromPoint(innerWidth / 2, innerHeight / 2);
+    return box.classList.contains('show') && !!top && box.contains(top);
+  };
   for (const f of pages) {
     const pg = await b.newPage();
     const errs = []; pg.on('pageerror', e => errs.push(e.message));
@@ -87,7 +92,19 @@ const srv = http.createServer((q,r)=>{const rel=decodeURIComponent(q.url.split('
       for (let i = 0; i < n && opened; i++) {
         await pg.evaluate(k => document.querySelectorAll('#pop-body img[role="button"]')[k].click(), i);
         await pg.waitForTimeout(60);
-        opened = await pg.evaluate(() => document.getElementById('lightbox').classList.contains('show'));
+        // Open is not enough: until 2026-12-24 the enlarged picture opened BEHIND
+        // the module window on every page, and this sweep was green throughout.
+        // What is on top at the center of the screen has to be the lightbox.
+        opened = await pg.evaluate(onTop);
+        if (!controlled && opened) {
+          controlled = true;
+          const caught = await pg.evaluate(() => {
+            const box = document.getElementById('lightbox'); box.style.zIndex = '100'; return true;
+          }) && !(await pg.evaluate(onTop));
+          await pg.evaluate(() => { document.getElementById('lightbox').style.zIndex = ''; });
+          console.log(`  ${caught ? 'ok   ' : 'FAIL '} control: a lightbox behind the module window is caught`);
+          if (!caught) bad++;
+        }
         await pg.evaluate(() => closeLightbox());
         await pg.waitForTimeout(40);
       }

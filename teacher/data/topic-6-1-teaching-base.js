@@ -352,7 +352,7 @@ window.BEHISTORICAL_TEACHING = {
     {
       phase: 'ferry', kind: 'split-matrix', eyebrow: 'I · Why an Empire Needed Reasons · 2',
       kc: 'KC-5.2.III', title: 'One speech, three reasons: Paris, 28 July 1885.',
-      footer: 'Ferry urged the Chamber of Deputies to vote the government\'s request for money for an expedition to Madagascar. The Chamber voted the money.',
+      footer: 'Ferry urged the Chamber of Deputies to vote the government\'s request for more money for a war in Madagascar that had begun in 1883. The Chamber voted the money.',
       template: {
         columns: [{ name: 'Ferry said (translated from French)' }, { name: 'The kind of reason' }],
         rows: [
@@ -365,14 +365,14 @@ window.BEHISTORICAL_TEACHING = {
         minutes: 3,
         keys: [
           'Ferry, 28 July 1885, Chamber of Deputies',
-          'Money for a Madagascar expedition',
+          'More money for the war in Madagascar',
           'His words: economic, civilization, patriotic',
           'Two of the three are ideologies',
           'He was trying to win a vote',
           'The Chamber voted the money'
         ],
         land: [
-          'On 28 July 1885, Jules Ferry, prime minister of France until his government fell on 30 March 1885, spoke in the Chamber of Deputies in a debate on money for a military expedition to Madagascar.',
+          'On 28 July 1885, Jules Ferry, prime minister of France until his government fell on 30 March 1885, spoke in the Chamber of Deputies in a debate on more money for the war in Madagascar, which had begun in 1883. A treaty ended that war in December 1885; France fought again in 1895 and annexed the island in 1896.',
           'He named his own three kinds of reasons: "economic ideas," "ideas of civilization," and ideas "of a political and patriotic order" (the Assemblée nationale\'s text; translations are the build\'s, and the "superior races" sentence is Ruth Kleinman\'s, in the Fordham Sourcebook, which misdates the speech to 1884).',
           'The economic reason belongs to 6.4 and 6.5; today is about the other two, which are ideologies. Ferry was not describing the world: he was trying to win a vote, and he won it.',
           'Ferry spoke in French; every quotation from him is a translation, and the slide says so.'

@@ -177,7 +177,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "caption": "Before: a company's warehouse, Amsterdam",
           "visual": {
             "url": "../assets/images/commons/voc-faaae0.jpg",
-            "alt": "A black-and-white engraving of a large three-storey warehouse with a central clock tower, with a shipyard in front of it where workers build a ship's hull among stacks of timber, and a sailing ship moored in the water in the foreground",
+            "alt": "A black-and-white engraving of a very long warehouse, several storeys high, with a central clock tower, with a shipyard in front of it where workers build a ship's hull among stacks of timber, and a sailing ship moored in the water in the foreground",
             "credit": "Joseph Mulder · Public domain",
             "ratio": 1.262,
             "position": "50% 50%"
@@ -309,7 +309,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "visual": {
           "url": "../assets/images/topics/5-6/kokunimasa-pyongyang-victory-1894.jpg",
           "alt": "A colored Japanese woodblock print of Japanese army officers in dark uniforms and peaked caps, some on horseback, gathered around a map spread on the ground under a red and white rising-sun flag, with soldiers behind them",
-          "credit": "Utagawa Kokunimasa, 1894 · Library of Congress 2008660405",
+          "credit": "Utagawa Kokunimasa, 1894 (one sheet of a three-sheet print) · Library of Congress 2008660405",
           "ratio": 0.683,
           "position": "50% 40%",
           "fit": "contain"

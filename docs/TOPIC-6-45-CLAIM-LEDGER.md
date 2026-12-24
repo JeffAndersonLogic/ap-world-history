@@ -100,3 +100,7 @@ Surface codes: **F10** First & 10; **LD** lesson data; **RC** renderer config; *
 | T4 | Docks card: "The article does not say who paid"; students see excerpts, not the article | FIXED: "These excerpts do not say" |
 
 Findings by pass: 8, 8, 16, 4. T2 and T3 came from this session's own trimming in pass 3, not from the original wording.
+
+### After the build: the reported findings, corrected at Jeff's request (2026-12-24)
+
+The text card sets a long excerpt smaller instead of dropping its ending: eleven cards on 3.4, 5.7, 6.3, 6.4, 6.5, 6.6 and 6.8 had lost words (`scripts/test/evidence-text-card.test.js` now fails the push). In the originals: the Nemesis print is "dedicated to" the Company's directors; the dock caption no longer explains its file name (6.5 and 6.8); The Customs House Loan says Hawkshaw "is to design" the docks.

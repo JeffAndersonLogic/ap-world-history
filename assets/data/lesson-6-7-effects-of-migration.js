@@ -159,7 +159,7 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "**Home society:** the place a migrant left, and the family still living there. When the men left, someone still had to pay the debts and the rent, deal with officials and raise the children.",
           "**Sicily:** in the town of Sutera, a historian found, wives had always handled the everyday money; while their husbands were in America they also made the big decisions alone, such as buying or building a house with the **remittances** (money sent home), and dealt with officials themselves.",
-          "**Taishan:** in this county of southern China, \"Gold Mountain wives\" ran households, often for decades, while their husbands worked in California and came home only for visits.",
+          "**Taishan:** in this county of southern China, \"Gold Mountain wives\" raised their children without their husbands, often for decades, while the men worked in California and came home only for visits. Some ran the whole household.",
           "**New roles, with limits:** the money still came from the men abroad, and in Taishan most wives still lived in their husbands' families."
         ],
         image: { title: "", url: "", sourceUrl: "", caption: "BeHistorical topic artwork, not a historical picture." }
@@ -210,7 +210,7 @@ window.BEHISTORICAL_LESSON = {
       {
         title: "Walls of Law",
         bullets: [
-          "**1855, Victoria (Australia):** a £10 tax on every Chinese arrival, and a limit on Chinese passengers per ship. **1875, the United States:** the Page Act, which kept most Chinese women from coming.",
+          "**1855, Victoria (Australia):** a £10 tax on each Chinese man who came, and a limit on Chinese passengers per ship. **1875, the United States:** the Page Act, which kept most Chinese women from coming.",
           "**1882, the Chinese Exclusion Act:** stopped Chinese laborers from coming for ten years and barred Chinese immigrants from citizenship. Renewed in 1892, made permanent in 1902, repealed in 1943.",
           "**1885, Canada:** a $50 **head tax** on most Chinese immigrants, raised later. **1897, Natal:** a test in a European language that kept out Indians without naming them.",
           "**1901, Australia, just after this period:** a **dictation test** of 50 words in any European language the officer chose. From 1902 to 1909 only 52 of 1,359 people given it passed. The White Australia policy was built on it."
@@ -220,7 +220,7 @@ window.BEHISTORICAL_LESSON = {
       {
         title: "Both Ends, Tied Together",
         bullets: [
-          "**The connection:** the laws that kept Chinese wives out of the United States kept them in Taishan, running households for decades, and kept Chinatown mostly men, who leaned even harder on their associations.",
+          "**The connection:** the laws that kept Chinese wives out of the United States kept them in Taishan, raising children without their husbands for decades, and kept Chinatown mostly men, who leaned even harder on their associations.",
           "**The loop closed:** in 1892, the year exclusion was renewed, a House committee report said the Chinese \"as a rule, have no families here\", and used it as a reason to keep them out.",
           "**Women took over at home. Migrants built home away from home. Many hosts built walls.**"
         ],
@@ -240,7 +240,7 @@ window.BEHISTORICAL_LESSON = {
     title: "BeSurreal: The Letter From Gold Mountain",
     desc: "A village in Taishan, southern China, 1887. A letter arrives from California, with money folded inside, and you have to decide what to do with it.",
     intro: "This is a made-up scene, built from things that really happened. It is 1887, in a village in Taishan county, in southern China. Your husband left for California ten years ago, before the law of 1882 shut out new laborers, and he has been home once since then, with a paper that let him come back. You live with his parents and your two children. Today a letter arrives from him, with money folded inside. He writes that work is harder to find now, that he cannot send for you because American law will not let you in, and that he will come home for a visit when he has saved enough. Your father-in-law is old. The rice harvest was poor. A neighbor wants to sell a field. The money in your hand is more than the field costs.",
-    detail: "Many families in Taishan lived on money sent from California. A wife whose husband was abroad was called a \"Gold Mountain wife\", and many ran their households for years or decades.",
+    detail: "Many families in Taishan lived on money sent from California. A wife whose husband was abroad was called a \"Gold Mountain wife\", and many raised their children without their husbands for years or decades. Some ran the whole household.",
     prompt: "What do you do with the money: buy the field, save it, or spend it on the family? Who do you have to ask first, and who decides? Then explain one way your life has changed because your husband left, and one way it has not."
   },
 

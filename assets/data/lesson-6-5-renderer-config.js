@@ -58,7 +58,7 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Hon._E.I._Co._Iron_Steam_Ship_Nemesis,_..._with_boats_of_Sulphur,_Calliope,_Larne_and_Starling,_destroying_the_Chinese_War_Junks,_in_Anson's_Bay,_Jany_7th_1841_PAH8893.jpg",
       "alt": "A print of a battle at sea. Wooden Chinese war junks fill the scene; one in the center blows apart in flames, and small boats full of sailors row among them. Off to the right lies a dark steamship with a smoking funnel.",
       "caption": "Its title calls it the East India Company's iron steamship Nemesis, with boats from four British warships, destroying Chinese war junks on 7 January 1841, in the first Opium War. The print was dedicated to the Company's chairman and directors.",
-      "prompt": "What does the artist show the Nemesis doing? Who owned the ship, and who was the print made for? How might that shape the way the battle is shown?"
+      "prompt": "What does the artist show the Nemesis doing? Who owned the ship, and who was the print dedicated to? How might that shape the way the battle is shown?"
     },
     {
       "title": "Dock 1 of the Madero port, Buenos Aires",
@@ -66,7 +66,7 @@
       "url": "../assets/images/commons/puerto-madero-silos-1900-fec157.jpg",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Puerto_madero_silos_1900.jpg",
       "alt": "An old photograph of a dock. A long row of brick warehouses runs along the quay, with hydraulic cranes in front of them and horse-drawn carts below; a painted sign on one building reads DIQUE-1 SECCION-4.",
-      "caption": "Brick warehouses and hydraulic cranes along Dock 1 of the docks built from 1887 to 1897 (the sign reads \"DIQUE-1 SECCION-4\", Dock 1, Section 4). The file is named \"silos\", but it shows warehouses.",
+      "caption": "Brick warehouses and hydraulic cranes along Dock 1 of the docks built from 1887 to 1897 (the sign reads \"DIQUE-1 SECCION-4\", Dock 1, Section 4).",
       "prompt": "What was this dock built to do? Look at the cranes, the warehouses and the carts. What can this photograph not tell you about who paid for the dock or who earned the most from it?"
     },
     {

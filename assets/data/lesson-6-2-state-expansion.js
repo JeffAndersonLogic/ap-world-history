@@ -195,7 +195,7 @@ window.BEHISTORICAL_LESSON = {
           title: "Japan's army at Pyongyang, 1894",
           url: "../assets/images/topics/5-6/kokunimasa-pyongyang-victory-1894.jpg",
           sourceUrl: "https://www.loc.gov/pictures/item/2008660405/",
-          caption: "\"Our army's great victory at Pyongyang Castle,\" a Japanese woodblock print by Utagawa Kokunimasa, 1894, celebrating a victory in the war with China that ended with Taiwan becoming Japanese (Library of Congress)."
+          caption: "\"Our army's great victory at Pyongyang Castle,\" a Japanese woodblock print by Utagawa Kokunimasa, 1894 (one sheet of three), celebrating a victory in the war with China that ended with Taiwan becoming Japanese (Library of Congress)."
         }
       },
       {
@@ -267,7 +267,7 @@ window.BEHISTORICAL_LESSON = {
   beSurreal: {
     title: "BeSurreal: Same Desk, New Ruler",
     desc: "Calcutta, 1 November 1858. You are a clerk in the East India Company's offices, and today a proclamation says your employer no longer rules India.",
-    intro: "You are a clerk in the offices of the East India Company in Calcutta, and you have copied its letters and accounts for eleven years. This morning, 1 November 1858, a proclamation from Queen Victoria is read in the city. It says the Queen has taken upon herself the government of the territories the Company ruled, and that everyone now working for the Company keeps their post. You walk back to your desk. The same ledgers are stacked on it, the same fan turns overhead, the same rains will come next year. Only the name at the top of the paper has changed.",
+    intro: "You are a clerk in the offices of the East India Company in Calcutta, and you have copied its letters and accounts for eleven years. This morning, 1 November 1858, a proclamation from Queen Victoria is read in the city. It says the Queen has taken upon herself the government of the territories the Company ruled, and that everyone now working for the Company keeps their post. You walk back to your desk. The same ledgers are stacked on it, the same cloth fan swings overhead, the same rains will come next year. Only the name at the top of the paper has changed.",
     detail: "Last year a great rebellion shook northern India, and Parliament in London decided that a company should no longer rule it. Nobody in your office was asked.",
     prompt: "Make a list: what changed in your office today, and what stayed the same? Then explain why a change of ruler can matter even when the border, the land and the clerks stay the same. Use your answer to explain one road by which state power shifted between 1750 and 1900."
   },

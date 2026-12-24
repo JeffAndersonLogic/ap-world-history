@@ -84,7 +84,7 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "Watch one politician do it. On 28 July 1885, Jules Ferry, who had been France's prime minister until that spring, stood up in the Chamber of Deputies, France's elected parliament. The deputies were debating whether to pay for a military expedition to Madagascar, a large island off the southeast coast of Africa. Ferry said he had three kinds of reasons: \"economic ideas,\" \"ideas of civilization,\" and ideas \"of a political and patriotic order.\" (His words here are translated from French.)"
+            "html": "Watch one politician do it. On 28 July 1885, Jules Ferry, who had been France's prime minister until that spring, stood up in the Chamber of Deputies, France's elected parliament. The deputies were debating whether to spend more money on a war in Madagascar, a large island off the southeast coast of Africa, where French forces had been fighting since 1883. Ferry said he had three kinds of reasons: \"economic ideas,\" \"ideas of civilization,\" and ideas \"of a political and patriotic order.\" (His words here are translated from French.)"
           },
           {
             "type": "p",

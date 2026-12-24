@@ -140,3 +140,7 @@ Trend: pass 1, 23; pass 2, 15; pass 3, 10. No myth after pass 1; what is left is
 
 Findings by pass: 23, 15, 10, 5. Passes 2 to 4 found scope and wording, no new myth. After three
 passes that found defects, the fourth was targeted, and the loop stops here (build-topic, Phase 9C).
+
+### After the build: the reported findings, corrected at Jeff's request (2026-12-24)
+
+The 6.7 originals (reading, deep reading, eBook, page, deck), the 6.8 deck note, The Exclusion Hearing and the slide template example now say Gold Mountain wives raised children without their husbands and some ran the whole household; Victoria's 1855 tax is on each Chinese man.

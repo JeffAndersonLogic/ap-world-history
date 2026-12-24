@@ -36,7 +36,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "template": {
         "visual": {
           "url": "../assets/images/commons/punch-rhodes-colossus-8330fa.png",
-          "alt": "A black-and-white cartoon of a giant man in a pith helmet and boots standing with one foot at each end of the map of Africa, arms spread wide, holding a telegraph wire that runs across the continent",
+          "alt": "A black-and-white cartoon of a giant bareheaded man in boots, holding a pith helmet up in one hand, standing with one foot at each end of the map of Africa, arms spread wide, holding a telegraph wire that runs across the continent",
           "credit": "Sambourne, The Rhodes Colossus, Punch, 1892 · Public domain",
           "ratio": 0.772,
           "position": "50% 30%",
@@ -140,7 +140,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "split-matrix",
       "eyebrow": "I · Why an Empire Needed Reasons · 2",
       "title": "One speech, three reasons: Paris, 28 July 1885.",
-      "footer": "Ferry urged the Chamber of Deputies to vote the government's request for money for an expedition to Madagascar. The Chamber voted the money.",
+      "footer": "Ferry urged the Chamber of Deputies to vote the government's request for more money for a war in Madagascar that had begun in 1883. The Chamber voted the money.",
       "kc": "KC-5.2.III",
       "template": {
         "columns": [
@@ -232,7 +232,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "notice": "What does \"the finest race\" assume about everyone else?",
         "visual": {
           "url": "../assets/images/commons/punch-rhodes-colossus-8330fa.png",
-          "alt": "A black-and-white cartoon of a giant man in a pith helmet and boots standing with one foot at each end of the map of Africa, arms spread wide, holding a telegraph wire that runs across the continent",
+          "alt": "A black-and-white cartoon of a giant bareheaded man in boots, holding a pith helmet up in one hand, standing with one foot at each end of the map of Africa, arms spread wide, holding a telegraph wire that runs across the continent",
           "credit": "Edward Linley Sambourne, The Rhodes Colossus, Punch, 10 December 1892 · Public domain",
           "ratio": 0.772,
           "position": "50% 30%"
@@ -333,7 +333,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "notice": "Which of Ferry's reasons is Clemenceau attacking?",
         "visual": {
           "url": "../assets/images/commons/georges-clemenceau-nadar-d28afd.jpg",
-          "alt": "An oval sepia portrait photograph of a man with short hair and a drooping moustache, in a dark suit and bow tie, looking to the right",
+          "alt": "An oval sepia portrait photograph of a man with short hair and a drooping moustache, in a dark suit and bow tie, looking to the left",
           "credit": "Georges Clemenceau, photograph by Nadar, probably 1870s · Public domain",
           "ratio": 0.778,
           "position": "50% 30%"
@@ -529,7 +529,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "template": {
         "visual": {
           "url": "../assets/images/commons/punch-rhodes-colossus-8330fa.png",
-          "alt": "A black-and-white cartoon of a giant man in a pith helmet and boots standing with one foot at each end of the map of Africa, arms spread wide, holding a telegraph wire that runs across the continent",
+          "alt": "A black-and-white cartoon of a giant bareheaded man in boots, holding a pith helmet up in one hand, standing with one foot at each end of the map of Africa, arms spread wide, holding a telegraph wire that runs across the continent",
           "credit": "Sambourne, The Rhodes Colossus, Punch, 1892 · Public domain",
           "ratio": 0.772,
           "position": "50% 30%",

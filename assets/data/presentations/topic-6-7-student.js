@@ -199,10 +199,11 @@ window.BEHISTORICAL_STUDENT_DECK = {
     {
       "kind": "balance",
       "eyebrow": "II · Who Stayed · Gold Mountain Wives",
-      "title": "Two villages, the same new job.",
+      "title": "Two places, new work for wives.",
       "kc": "KC-5.4.III.A",
       "template": {
-        "job": "Run the home",
+        "jobLabel": "New role",
+        "job": "More on her own",
         "left": {
           "tag": "Italy",
           "name": "Sutera, Sicily",
@@ -213,10 +214,10 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "tag": "China",
           "name": "Taishan, Guangdong",
           "when": "1880s on",
-          "text": "\"Gold Mountain wives\" raised the children and ran households, often for decades."
+          "text": "\"Gold Mountain wives\" raised the children without their husbands, often for decades. Some ran the whole household."
         },
         "claimLabel": "New roles, with limits",
-        "claim": "Women took on work men had held, on money sent from **abroad**; in Taishan, inside the **husband's family**."
+        "claim": "Wives did more on their own, on money sent from **abroad**; most Taishan wives still lived in the **husband's family**."
       }
     },
     {
@@ -400,7 +401,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "year": "1855",
             "place": "Victoria",
             "law": "Chinese immigration act",
-            "did": "A **£10** tax on every Chinese arrival"
+            "did": "A **£10** tax on each Chinese man who came"
           },
           {
             "year": "1875",
@@ -532,7 +533,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "tag": "Taishan",
             "name": "Wives at home",
-            "text": "Gold Mountain wives ran households, often for decades"
+            "text": "Gold Mountain wives raised children without their husbands, often for decades"
           },
           {
             "tag": "San Francisco",

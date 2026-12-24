@@ -164,8 +164,6 @@ const roomKeyProblem = (scenarioId, declared) => scenarioId === declared ? ''
 check('control: a lesson that does not name its scenario\'s topic is caught', roomKeyProblem('6.1', undefined) !== '');
 check('control: a lesson that names the wrong topic is caught', roomKeyProblem('6.1', '6.2') !== '');
 check('control: a lesson that names it passes', roomKeyProblem('6.1', '6.1') === '');
-// 5.89 predates the check: reported to Jeff on 2026-12-24, not changed here.
-const ROOM_KEY_KNOWN = new Set(['5.89']);
 for (const e of combinedLessons()) {
   const f = fs.readdirSync(dataDir).find(n => n.startsWith(`lesson-${e.id.replace('.', '-')}-`) && !/renderer-config|standards-addon/.test(n));
   if (!f) continue;
@@ -185,8 +183,7 @@ for (const e of combinedLessons()) {
   const html = fs.readFileSync(path.join(ROOT, `unit-${e.id.split('.')[0]}`, room.url), 'utf8');
   const scenarioId = (html.match(/SCENARIO\s*=\s*\{\s*"?id"?\s*:\s*["']([\d.]+)["']/) || [])[1];
   const problem = roomKeyProblem(scenarioId, room.topicKey);
-  if (problem && ROOM_KEY_KNOWN.has(e.id)) console.log(`  NOTE  ${e.id} (${e.label}): known gap, ${problem}`);
-  else check(`${e.id} reads its scenario's reflection`, !problem, problem);
+  check(`${e.id} reads its scenario's reflection`, !problem, problem);
 }
 check('the renderer reads and restores under the declared scenario topic',
   (renderer.match(/behistorical-beintheroom-\$\{(?:topicKey|beInTheRoomTopicKey\(\))\}/g) || []).length === 2 && /const topicKey = beInTheRoomTopicKey\(\);/.test(renderer));

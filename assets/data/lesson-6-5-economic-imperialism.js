@@ -164,7 +164,7 @@ window.BEHISTORICAL_LESSON = {
           title: "The Nemesis destroying Chinese war junks, Anson's Bay, 7 January 1841",
           url: "../assets/images/commons/the-hon-e-i-co-iron-steam-ship-nemesis-with-boats-of-sulphur-calliope-30f381.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:The_Hon._E.I._Co._Iron_Steam_Ship_Nemesis,_..._with_boats_of_Sulphur,_Calliope,_Larne_and_Starling,_destroying_the_Chinese_War_Junks,_in_Anson's_Bay,_Jany_7th_1841_PAH8893.jpg",
-          caption: "Print painted and engraved by Edward Duncan, published in London in 1843 and dedicated to the directors of the East India Company, whose iron steamship Nemesis it shows. National Maritime Museum, Greenwich. A British picture made for the Company: a point of view, not a neutral record."
+          caption: "Print painted and engraved by Edward Duncan, published in London in 1843 and dedicated to the directors of the East India Company, whose iron steamship Nemesis it shows. National Maritime Museum, Greenwich. A British picture dedicated to the Company's directors: a point of view, not a neutral record."
         }
       },
       {
@@ -187,7 +187,7 @@ window.BEHISTORICAL_LESSON = {
           title: "Dock 1 of the Madero port, Buenos Aires, about 1900",
           url: "../assets/images/commons/puerto-madero-silos-1900-fec157.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:Puerto_madero_silos_1900.jpg",
-          caption: "Photograph, about 1900, photographer unknown. Brick warehouses and hydraulic cranes along Dock 1 (the sign reads \"DIQUE-1 SECCION-4\"), with horse-drawn carts on the quay. The file is named \"silos\", but it shows warehouses."
+          caption: "Photograph, about 1900, photographer unknown. Brick warehouses and hydraulic cranes along Dock 1 (the sign reads \"DIQUE-1 SECCION-4\"), with horse-drawn carts on the quay."
         }
       },
       {

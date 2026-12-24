@@ -71,7 +71,7 @@ module.exports = {
           heading: 'Who took over, and what did not change',
           blocks: [
             { p: `<b>Sicily.</b> A historian who studied one Sicilian town, Sutera, found that the wives of men in America had always handled the family's everyday money. With their husbands away, they also made the big decisions on their own, such as buying or building a house, and went to the town officials themselves: things husbands had done, or had decided together with their wives. Sicily's emigration peaked just after 1900, so most of this evidence comes from 1900 to 1920. Most of Sutera's migrants came home again. Some stopped writing or sending money, and a few never came back at all: when one husband's money stopped coming, his wife asked the town's mayor to have the Italian consulate find him.` },
-            { p: `<b>Taishan.</b> In the villages of Taishan, in southern China, many families lived on money from abroad. Men went to California, which people there called Gold Mountain, and a man might come home for a visit every few years and then leave again. His wife, a <span class="kt">Gold Mountain wife</span>, raised the children and ran the household, often for decades. American law, the Page Act of <span class="num">1875</span> and then the Exclusion Act of <span class="num">1882</span>, kept most of these wives from joining their husbands, so the arrangement that was meant to last a few years could last a lifetime.` },
+            { p: `<b>Taishan.</b> In the villages of Taishan, in southern China, many families lived on money from abroad. Men went to California, which people there called Gold Mountain, and a man might come home for a visit every few years and then leave again. His wife, a <span class="kt">Gold Mountain wife</span>, raised the children without him, often for decades, and some wives ran the whole household. American law, the Page Act of <span class="num">1875</span> and then the Exclusion Act of <span class="num">1882</span>, kept most of these wives from joining their husbands, so the arrangement that was meant to last a few years could last a lifetime.` },
             { p: `Now the honest part. The women took on <b>new roles</b>, but the money still came from the men abroad, and in Taishan most of them still lived inside their husbands' families, often under the eye of a mother-in-law. So the change was real and it was limited: the roles were new, and what the family lived on was not. That is exactly what the College Board's sentence claims, roles "formerly occupied by men", and no more.` },
             { note: {
               kind: 'howknow',
@@ -89,7 +89,7 @@ module.exports = {
       terms: [
         ['Tended to be male', 'The College Board\'s wording: most long-distance labor migrants were men, with exceptions such as the Irish.'],
         ['Remittances', 'Money migrants sent home, which in many villages became the family\'s main income.'],
-        ['Gold Mountain wife', 'A woman in a Taishan village whose husband worked in California, running the household for years or decades.'],
+        ['Gold Mountain wife', 'A woman in a Taishan village whose husband worked in California, raising the children without him for years or decades.'],
         ['Qiaopi', 'A letter and a remittance sent together from an overseas Chinese migrant to a family in China.'],
         ['Return migration', 'Going home again, which many migrants planned and the steamship made easier.']
       ]
@@ -195,7 +195,7 @@ module.exports = {
         {
           heading: 'Brick by brick',
           blocks: [
-            { p: `<b>1855, Victoria (Australia):</b> a tax of ten pounds on every Chinese arrival, and a limit on how many Chinese passengers a ship could carry. <b>1875, the United States:</b> the <b>Page Act</b> barred women brought in for prostitution and had American consuls in Asia check women before they sailed, and officials screened Chinese women so hard, before they sailed and again when they landed, that few Chinese women came after 1875.` },
+            { p: `<b>1855, Victoria (Australia):</b> a tax of ten pounds on each Chinese man who came, and a limit on how many Chinese passengers a ship could carry. <b>1875, the United States:</b> the <b>Page Act</b> barred women brought in for prostitution and had American consuls in Asia check women before they sailed, and officials screened Chinese women so hard, before they sailed and again when they landed, that few Chinese women came after 1875.` },
             { p: `<b>1882, the United States:</b> the <span class="kt">Chinese Exclusion Act</span> stopped Chinese laborers from entering for ten years and said no court could make a Chinese immigrant a citizen. It did not stop every Chinese person: Chinese people who were not laborers, such as merchants, could still come with papers proving it. Congress renewed it in <span class="num">1892</span>, made it permanent in <span class="num">1902</span>, and did not repeal it until <span class="num">1943</span>.` },
             { p: `<b>1885, Canada:</b> a head tax of fifty dollars on most Chinese immigrants (merchants, students and a few others were exempt), raised later. Canada chose a price instead of a ban; the price did the work of a ban for many families.` }
           ]
@@ -211,7 +211,7 @@ module.exports = {
         {
           heading: 'How the two ends were tied together',
           blocks: [
-            { p: `Now put the two halves of this chapter side by side. The laws that kept Chinese wives out of the United States kept them in Taishan, running households for decades, and kept Chinatown mostly men, who leaned even harder on the district associations. Then the circle closed. In <span class="num">1892</span>, the year Congress renewed exclusion, a House committee wrote that the Chinese "as a rule, have no families here", and used it as a reason to keep them out. A law split families; the split families became the argument for the next law.` },
+            { p: `Now put the two halves of this chapter side by side. The laws that kept Chinese wives out of the United States kept them in Taishan, raising children without their husbands for decades, and kept Chinatown mostly men, who leaned even harder on the district associations. Then the circle closed. In <span class="num">1892</span>, the year Congress renewed exclusion, a House committee wrote that the Chinese "as a rule, have no families here", and used it as a reason to keep them out. A law split families; the split families became the argument for the next law.` },
             { p: `That is the connection the course's skill 5.B asks you to make: one development, exclusion, relates to another, the new roles of women at home, because it kept the wives in Taishan longer, so roles meant to last a few years lasted for decades, and the community of men it left in Chinatown was then used as an argument for more exclusion.` }
           ]
         }
