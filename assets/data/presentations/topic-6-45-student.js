@@ -388,7 +388,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "continued": {
           "tag": "Kept going",
           "items": [
-            "Raw goods out to the industrial world",
+            "Raw goods out to Europe",
             "Finished goods back"
           ]
         }
