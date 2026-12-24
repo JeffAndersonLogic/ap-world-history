@@ -246,7 +246,7 @@ window.BEHISTORICAL_LESSON = {
         title: "Many Did Not",
         bullets: [
           "**Enslaved:** the College Board says the new world economy **continued** to rely on coerced labor. About 2.8 million more enslaved Africans were landed in the Americas after Britain and the United States banned their slave trades (1807 and 1808), most in Brazil and Cuba.",
-          "**Under a contract:** where Britain had ended slavery, planters turned to **indentured servitude**. More than a million Indians went overseas between 1834 and 1917, usually for five years. A worker who left the estate could be fined or jailed, and the form offered to workers going to Fiji did not say so. About 125,000 Chinese reached Cuba and about 100,000 reached Peru on eight-year contracts, and many had been tricked or kidnapped.",
+          "**Under a contract:** where Britain had ended slavery, planters turned to **indentured servitude**. More than a million Indians went overseas between 1834 and 1917, usually for five years. A worker who left the plantation could be fined or jailed, and the written contract offered to workers going to Fiji did not say so. About 125,000 Chinese reached Cuba and about 100,000 reached Peru on eight-year contracts, and many had been tricked or kidnapped.",
           "**Sentenced:** Britain shipped more than 162,000 **convicts** to Australia from 1788 to 1868."
         ],
         image: {
@@ -259,7 +259,7 @@ window.BEHISTORICAL_LESSON = {
       {
         title: "The Place They Left",
         bullets: [
-          "**Migrants tended to be men.** In 1890 there were more than 25 Chinese men in the United States for every Chinese woman. *Tended* matters: Irish women left in about the same numbers as Irish men.",
+          "**Migrants tended to be men.** In 1890 there were more than 25 Chinese men in the United States for every Chinese woman. The word \"tended\" matters: Irish women left in about the same numbers as Irish men.",
           "**Sicily:** in the town of Sutera, wives had always handled the everyday money. While their husbands were in America they also made the big decisions alone, with the **remittances** (money sent home), and dealt with officials themselves. Some bought or built a house on their own. (Most of Sutera's men left just after 1900.)",
           "**Taishan:** \"Gold Mountain wives\" in southern China ran households, often for decades, while their husbands worked in California.",
           "**The limit:** the money still came from the men, and most Taishan wives still lived in their husbands' families."
@@ -291,6 +291,7 @@ window.BEHISTORICAL_LESSON = {
           "**New rulers:** older empires grew and new ones were built. British India held about 230 million people under direct rule around 1900. In 1870 Europeans held mostly the edges of Africa; by 1914 only Ethiopia and Liberia were independent.",
           "**A world economy built around the factories:** factory goods became cheaper, easier to find, and came in more kinds, and life got better **for some**. Even Argentina and China, which were no one's colonies, were pulled in.",
           "**Pushback:** new nations had been born in revolution since the late 1700s, such as Haiti. Empires met pushback too: a rising in India in 1857, the Indian National Congress, first held in 1885, and Ethiopia's victory at Adwa in 1896.",
+          "**How long?** India stayed under British rule until 1947 and most African colonies until the 1960s. China did not win back control of its tariffs until about 1930. The Congress went on to lead India's movement for independence.",
           "**People on the move:** empires and the world economy helped set migration off. You have this evidence already, in the first six cards."
         ],
         image: {

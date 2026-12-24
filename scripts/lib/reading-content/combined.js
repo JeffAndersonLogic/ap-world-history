@@ -1103,7 +1103,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "Britain ended slavery in most of its colonies in 1834. Sugar planters still wanted workers they could control, and recruiters found them in India. Under <span class=\"kt\">indentured servitude</span>, a worker signed a contract to work for one employer for a set number of years, usually five, in return for the voyage, a wage and a place to live. More than a million Indians went, to Mauritius, Trinidad and other colonies. The contract had teeth: a worker who left the estate could be fined or jailed, and the form offered to workers going to Fiji did not say so. Chinese workers sent to Cuba and Peru signed for eight years, and many had been tricked or kidnapped."
+            "html": "Britain ended slavery in most of its colonies in 1834. Sugar planters still wanted workers they could control, and recruiters found them in India. Under <span class=\"kt\">indentured servitude</span>, a worker signed a contract to work for one employer for a set number of years, usually five, in return for the voyage, a wage and a place to live. More than a million Indians went, to Mauritius, Trinidad and other colonies. The contract had teeth: a worker who left the plantation could be fined or jailed, and the written contract offered to workers going to Fiji did not say so. Chinese workers sent to Cuba and Peru signed for eight years, and many had been tricked or kidnapped."
           },
           {
             "type": "p",
@@ -1184,7 +1184,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "Which mattered most? You need a <span class=\"kt\">yardstick</span>, a measure you use on all of them so that the comparison is fair. This class uses three. <strong>How many</strong> people did it reach? <strong>How long</strong> did it last? <strong>How deep</strong> did it go, into daily life and into who made the decisions? The answer can change with the yardstick. That is not a problem. It is why you must say which one you are using."
+            "html": "Which mattered most? You need a <span class=\"kt\">yardstick</span>, a measure you use on all of them so that the comparison is fair. This class uses three. <strong>How many</strong> people did it reach? <strong>How long</strong> did it last? <strong>How deep</strong> did it go, into daily life and into who made the decisions? Each effect lasted past 1900: India stayed under British rule until 1947 and most African colonies until the 1960s, China did not win back control of its tariffs until about 1930, and the Congress went on to lead India's movement for independence. The answer can change with the yardstick. That is not a problem. It is why you must say which one you are using."
           }
         ],
         "callout": {

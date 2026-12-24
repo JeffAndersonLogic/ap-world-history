@@ -754,7 +754,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
     {
       "kind": "perspective-bands",
       "eyebrow": "V · One Effect of Four · Three Yardsticks",
-      "title": "“Mattered most” needs a ruler.",
+      "title": "“Mattered most” needs a yardstick.",
       "footer": "The objective says **relative**: which mattered **more**, which **less**, and by what measure.",
       "kc": "Unit 6: Learning Objective I",
       "template": {

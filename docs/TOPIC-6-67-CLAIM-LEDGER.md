@@ -105,3 +105,15 @@ The history reviewer could not open Reeder's article (the host is blocked here).
 
 Also narrowed while checking: the 40 women per 100 men rule is now "From the late 1860s officials
 required", because sources differ on which government ordered it.
+
+### Pass 3, page truth and readability (2026-12-24): 7 findings, all accepted
+
+| # | Finding | Disposition |
+|---|---|---|
+| 1 | Checkpoint 2 lets a student choose "how long", but nothing on the page said how long the other three effects lasted; only the slides did | FIXED: one fact for each effect in the reading (section 6) and on lecture card 7. India to 1947 and most African colonies to the 1960s (6.8 ledger); China's tariffs until about 1930 (C. Wang, "How China Recovered Tariff Autonomy", 1930: treaties of 1928, new tariff February 1929, Japan last, 6 May 1930); the Congress and independence (6.8 ledger) |
+| 2 | Slide 25's title, "needs a ruler", reads as a king one slide before "A few rulers" | FIXED: "needs a yardstick" |
+| 3 | The Exclusion Act card asks students to read a sentence that is only in cursive | FIXED: the caption prints it |
+| 4 | "Tended matters" could not be parsed without quotation marks | FIXED |
+| 5 | "The form" and "the estate" were never introduced | FIXED: "the written contract", "the plantation", on the reading, lecture card 4 and the model answer |
+| 6 | Slide 15's note said the Evidence Lab card has more of the form; it has less | FIXED |
+| 7 | Notes on slides 16 and 30 told the teacher to reveal or cover parts of a slide that shows everything at once | FIXED |

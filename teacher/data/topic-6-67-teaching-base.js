@@ -478,7 +478,7 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       "id": "yardsticks",
-      "label": "“Mattered most” needs a ruler.",
+      "label": "“Mattered most” needs a yardstick.",
       "minutes": 1,
       "slide": 25,
       "range": "45-46",
@@ -1277,7 +1277,7 @@ window.BEHISTORICAL_TEACHING = {
           "An indentured servant signed a contract to work for one employer for a set number of years, usually five, in return for the passage, a wage, a place to live and, after ten years, the right to a free passage home. These are clauses from the form a recruiter offered intending emigrants in Madras in 1912, for Fiji, printed in K. L. Gillion's history of Indian migration to Fiji. Read them aloud; the ellipses mark cuts.",
           "Then read what the form leaves out. Under colonial law a worker who left the estate without a pass or refused work could be fined or jailed. Gillion shows these penal sanctions \"were not mentioned in the agreements the emigrants signed in India.\"",
           "That is what \"semicoerced\" means: not enslaved (the worker signed, could not be sold, and the term ended), and not free (for five years, leaving was a crime).",
-          "The Evidence Lab (Module 07) has a card with more of the same form."
+          "The Evidence Lab (Module 07) has a card on clauses 9 and 10, the way home."
         ],
         "ask": "What is missing from the agreement, and why would it matter to the person signing?",
         "listenFor": "The penalties. A person who did not know that leaving the estate could mean jail could not really weigh the choice.",
@@ -1352,7 +1352,7 @@ window.BEHISTORICAL_TEACHING = {
         "land": [
           "Learning objective G asks for economic factors. The biggest is the pull: factories, mines, plantations and growing cities wanted workers. Who decided how those workers came sorted migration into its varied patterns.",
           "Read the line left to right. Free: Italians, Lebanese merchants, British engineers. Pressed: the Irish in the Famine, who chose, but under hunger. Bound: Japanese in Hawaii and Indians in Mauritius and the Caribbean, who chose to sign, after which the contract decided. Tricked: many Chinese sent to Cuba and Peru. Forced: convicts and the enslaved.",
-          "Have students place a group they read about before you reveal it. Some will argue that the Irish belong further right, or that indentured Indians belong further right; that argument is the skill."
+          "Before you move to this slide, ask students to place a group they read about. Some will argue that the Irish belong further right, or that indentured Indians belong further right; that argument is the skill."
         ],
         "ask": "Where would you put Indian indentured workers, and why?",
         "listenFor": "Bound: they chose to sign (though recruiters often misled them), and the contract, with its penalties, decided for five years.",
@@ -1778,7 +1778,7 @@ window.BEHISTORICAL_TEACHING = {
       "kind": "perspective-bands",
       "eyebrow": "V · One Effect of Four · Three Yardsticks",
       "kc": "Unit 6: Learning Objective I",
-      "title": "“Mattered most” needs a ruler.",
+      "title": "“Mattered most” needs a yardstick.",
       "footer": "The objective says **relative**: which mattered **more**, which **less**, and by what measure.",
       "template": {
         "voices": [
@@ -1816,7 +1816,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         "land": [
           "The objective does not ask what imperialism caused. It asks for the relative significance of its effects: which mattered more and which less. A list of four effects with no ranking has not answered it.",
-          "\"Mattered most\" needs a measure, the way \"tallest\" needs a ruler. Three yardsticks: how many people did it reach; how long did it last; how deep did it go, meaning how much it changed people's everyday lives and who got to make the decisions.",
+          "\"Mattered most\" needs a measure, the way \"tallest\" needs a measuring tape. Three yardsticks: how many people did it reach; how long did it last; how deep did it go, meaning how much it changed people's everyday lives and who got to make the decisions.",
           "The CED's sample activity ranks the effects \"based on the amount of change each caused.\" The three yardsticks are three ways of measuring the amount of change."
         ],
         "ask": "Which yardstick would you trust most to decide what mattered, and why?",
@@ -2156,7 +2156,7 @@ window.BEHISTORICAL_TEACHING = {
           "Longer is stronger here"
         ],
         "land": [
-          "This is skill 6.D, done in the open. Start from the first claim, with the blue text covered: \"The most significant effect of imperialism was a new world economy, because it reached the most people.\" It is a claim, not a fact. The blue text shows the moves; it is not in the College Board's frame on purpose, so students build their own claim about migration in Checkpoint 2.",
+          "This is skill 6.D, done in the open. Read the first claim aloud, without the blue text: \"The most significant effect of imperialism was a new world economy, because it reached the most people.\" It is a claim, not a fact. The blue text shows the moves; it is not in the College Board's frame on purpose, so students build their own claim about migration in Checkpoint 2.",
           "Corroborate (mark 1): find other evidence that agrees, from other places. The economy reached China and Argentina, which kept their own governments, and Egypt, the Niger Delta and the Congo on another continent. The claim holds across several regions.",
           "Qualify (mark 2): find the evidence that argues back, and limit the claim to fit it. Reaching people is not the same as ruling them. Where conquest came, as in the Congo and India, new rulers went deeper: they decided the laws and the taxes, and in the Congo they forced the work. And the gains went only \"for some.\"",
           "Modify (mark 3): rewrite the claim so it fits all the evidence, and name the yardstick (how many people it reached). Read the revised version aloud. It is longer, and it is stronger, because it says what the evidence says, including the part that argued back. The CED's 6.D asks for exactly this: a complex argument that uses diverse and alternative evidence."

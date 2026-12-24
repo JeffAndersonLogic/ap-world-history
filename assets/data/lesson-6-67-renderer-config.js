@@ -238,7 +238,7 @@
       url: "../assets/images/commons/chineseexclusionact-b655cf.jpg",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:Chineseexclusionact.JPG",
       alt: "A handwritten page under a printed heading, “Congress of the United States, At the First Session”. The title reads “An Act To execute certain treaty stipulations relating to Chinese.” The text begins “Whereas, In the opinion of the Government of the United States the coming of Chinese laborers to this country endangers the good order of certain localities within the territory thereof” and goes on to sections 1, 2 and the start of 3.",
-      caption: "The first page of the act as Congress passed it, kept by the National Archives. Its first section stops Chinese laborers from coming for ten years. Section 2 fines a ship's captain who brings one. Section 3 lets laborers who were already in the country stay.",
+      caption: "The first page of the act as Congress passed it, kept by the National Archives. Its first section stops Chinese laborers from coming for ten years. Section 2 fines a ship's captain who brings one. Section 3 lets laborers who were already in the country stay. The writing is cursive. It begins: “Whereas, In the opinion of the Government of the United States the coming of Chinese laborers to this country endangers the good order of certain localities within the territory thereof...”",
       prompt: "Read the first lines after \"Whereas\". What reason does the law give for stopping Chinese laborers? What does it say is in danger? What reasons might a Chinese worker have had for coming that this page never mentions?"
     },
     {
