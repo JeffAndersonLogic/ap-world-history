@@ -275,7 +275,7 @@ window.BEHISTORICAL_LESSON = {
         title: "The Place They Reached",
         bullets: [
           "**Ethnic enclaves:** neighborhoods where people from one homeland lived together. In San Francisco's Chinatown, associations housed newcomers and lent money, and the streets had temples, theaters and newspapers. In Trinidad, Indian workers carried on the Muharram procession, called **Hosay** there.",
-          "**Degrees of prejudice:** words (\"The Chinese must go!\"), burned churches (Philadelphia, 1844), and killings (Rock Springs, Wyoming, 1885, at least 28 Chinese miners).",
+          "**Degrees of prejudice:** words (\"The Chinese must go!\"), Irish Catholic churches burned by mobs (Philadelphia, 1844), and killings (Rock Springs, Wyoming, 1885, at least 28 Chinese miners).",
           "**Walls of law:** the Page Act (1875) kept most Chinese women out of the United States, and the **Chinese Exclusion Act** (1882) stopped Chinese laborers. Canada (1885), Natal (1897) and Australia (1901) built walls of their own."
         ],
         image: {
@@ -289,7 +289,7 @@ window.BEHISTORICAL_LESSON = {
         title: "One Effect of Four",
         bullets: [
           "**New rulers:** older empires grew and new ones were built. British India held about 230 million people under direct rule around 1900. In 1870 Europeans held mostly the edges of Africa; by 1914 only Ethiopia and Liberia were independent.",
-          "**A world economy built around the factories:** factory goods became cheaper, easier to find, and came in more kinds, and life got better **for some**. Even Argentina and China, which no one had conquered, were pulled in.",
+          "**A world economy built around the factories:** factory goods became cheaper, easier to find, and came in more kinds, and life got better **for some**. Even Argentina and China, which were no one's colonies, were pulled in.",
           "**Pushback:** new nations had been born in revolution since the late 1700s, such as Haiti. Empires met rebellion too: India in 1857, Ethiopia at Adwa in 1896, and the Indian National Congress in 1885.",
           "**People on the move:** empires and the world economy helped set migration off. You have this evidence already, in the first six cards."
         ],

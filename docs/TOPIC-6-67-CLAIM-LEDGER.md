@@ -77,3 +77,15 @@ Surface codes: **F10** First & 10; **LD** lesson data; **RC** renderer config; *
 | H7 | Slide 18's listen-for calls handling money new | FIXED: "Big purchases" |
 
 The history reviewer could not open Reeder's article (the host is blocked here). The Sutera claims rest on the page-cited reading of it in `docs/TOPIC-6-7-CLAIM-LEDGER.md`, passes 1, 3 and 4.
+
+### Pass 2, page truth and readability (2026-12-24): 7 findings, all accepted
+
+| # | Finding | Disposition |
+|---|---|---|
+| 1 | Slide 9 never said which crossing took 40 days and then 14: its template does not draw the slide's title or footer | FIXED: the route is in the "before" label, the railways are in the "after" text |
+| 2 | Philadelphia, 1844, never said the churches were immigrants' churches, so it did not read as prejudice against migrants | FIXED on the reading, lecture card 6, slide 22 and its note: mobs angry at Irish Catholic immigrants |
+| 3 | Slide 17's evidence for Sicily was a total, which shows nothing about men | FIXED: the total with the historian's own words, "mostly men" (Reeder 2001) |
+| 4 | Slide 29 and slide 28's question gave "most armed resistance defeated" as the measure of how many people pushback reached | FIXED: "far fewer joined than were ruled" |
+| 5 | Slide 17's "few had been going" read as few workers | FIXED: "made because so few women had been going" |
+| 6 | Slide 18 asked "who did his jobs?" above a row, Houses, that was never his job | FIXED: "what changed for his wife?", column "What changed" |
+| 7 | Slide 23's note said White Australia was on the wall; the words were not | FIXED: the 1901 brick names it |

@@ -1149,7 +1149,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "Not everyone welcomed them. <span class=\"kt\">Prejudice</span>, a judgment about a whole group made before knowing them, came in degrees. It could be words: in San Francisco a political party made \"The Chinese must go!\" its slogan. It could be fire: in Philadelphia in 1844, mobs burned two Catholic churches. It could be killing: in 1885, white miners at Rock Springs, Wyoming, killed at least 28 Chinese miners, and no one was convicted. In Trinidad in 1884, police fired on the Hosay processions and killed at least nine people."
+            "html": "Not everyone welcomed them. <span class=\"kt\">Prejudice</span>, a judgment about a whole group made before knowing them, came in degrees. It could be words: in San Francisco a political party made \"The Chinese must go!\" its slogan. It could be fire: in Philadelphia in 1844, mobs angry at Irish Catholic immigrants burned two of their churches. It could be killing: in 1885, white miners at Rock Springs, Wyoming, killed at least 28 Chinese miners, and no one was convicted. In Trinidad in 1884, police fired on the Hosay processions and killed at least nine people."
           },
           {
             "type": "p",
@@ -1176,7 +1176,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "<strong>A world economy built around the factories.</strong> Factories kept improving, so goods such as cloth and soap became cheaper, easier to find, and came in more kinds. Life got better <em>for some</em>. Whole regions sold raw goods and bought finished ones. It reached countries that no one had conquered: Argentina's railways ran on British money, and China lost control of its own tariffs."
+            "html": "<strong>A world economy built around the factories.</strong> Factories kept improving, so goods such as cloth and soap became cheaper, easier to find, and came in more kinds. Life got better <em>for some</em>. Whole regions sold raw goods and bought finished ones. It reached countries that were no empire's colonies: Argentina's railways ran on British money, and China lost control of its own tariffs."
           },
           {
             "type": "p",

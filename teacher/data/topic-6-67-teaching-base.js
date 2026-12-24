@@ -415,12 +415,12 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       "id": "jobs",
-      "label": "When the husband went to America, who did his jobs?",
+      "label": "When the husband went to America, what changed for his wife?",
       "minutes": 2,
       "slide": 18,
       "range": "36-38",
       "teacher": "KC-5.4.III.A: \"in the home society\"",
-      "students": "Which of these jobs do you think changed a wife's life the most, and why?"
+      "students": "Which of these changes do you think changed a wife's life the most, and why?"
     },
     {
       "id": "taishan",
@@ -510,7 +510,7 @@ window.BEHISTORICAL_TEACHING = {
       "slide": 28,
       "range": "48-49",
       "teacher": "Three AI reconstructions from Topic 6.3",
-      "students": "Pushback scores low on \"how many\", because most armed resistance was defeated. Which yardstick gives it a higher score, and why?"
+      "students": "Pushback scores low on \"how many\", because far fewer people joined than were ruled. Which yardstick gives it a higher score, and why?"
     },
     {
       "id": "board",
@@ -939,14 +939,14 @@ window.BEHISTORICAL_TEACHING = {
       "template": {
         "date": "Steam",
         "before": {
-          "tag": "1850s · Sail",
+          "tag": "1850s · Liverpool to New York by sail",
           "title": "About 40 days.",
           "text": "A sailing ship left when the wind and the cargo allowed, and the passage was long and dangerous."
         },
         "after": {
-          "tag": "Late 1860s · Steam",
+          "tag": "Late 1860s · By steam",
           "title": "About 14 days.",
-          "text": "Steamships crossed faster and sailed on a timetable, so a migrant could plan the trip."
+          "text": "Steamships crossed faster and sailed on a timetable, so a migrant could plan the trip. Railways ran to the ports, and on to the cities."
         }
       },
       "notes": {
@@ -1380,14 +1380,14 @@ window.BEHISTORICAL_TEACHING = {
             "label": "Who left",
             "priority": "Mostly men",
             "responseLabel": "The evidence",
-            "response": "A rule of **40 women for every 100 men**: few had been going"
+            "response": "A rule of **40 women for every 100 men**, made because so few women had been going"
           },
           {
             "name": "Sicilians",
             "label": "Who left",
             "priority": "Mostly men, many planning to come home",
             "responseLabel": "The evidence",
-            "response": "More than **a million** left, 1880 to 1914"
+            "response": "A historian counts over **a million** who left, 1880 to 1914, \"mostly men\""
           }
         ]
       },
@@ -1415,7 +1415,7 @@ window.BEHISTORICAL_TEACHING = {
       "kind": "role-swap",
       "eyebrow": "III · The Place They Left · Sutera, Sicily",
       "kc": "KC-5.4.III.A",
-      "title": "When the husband went to America, who did his jobs?",
+      "title": "When the husband went to America, what changed for his wife?",
       "template": {
         "place": "Sutera, Sicily, 1880 to 1920",
         "before": {
@@ -1426,7 +1426,7 @@ window.BEHISTORICAL_TEACHING = {
           "label": "While he was away",
           "who": "The wife"
         },
-        "jobsLabel": "The job",
+        "jobsLabel": "What changed",
         "jobs": [
           {
             "job": "Big purchases",
@@ -1460,8 +1460,8 @@ window.BEHISTORICAL_TEACHING = {
           "A historian who studied one Sicilian town, Sutera, found that wives had always handled the family's everyday money; with their husbands in America they also made the big decisions alone and went to the town officials themselves, and some bought or built a house on their own.",
           "The bottom line matters as much as the swap: these were new roles, but the money still came from the men abroad, and in Taishan most wives also lived inside their husbands' families."
         ],
-        "ask": "Which of these jobs do you think changed a wife's life the most, and why?",
-        "listenFor": "Any job with a reason. Big purchases and dealing with officials took women into public life they had not been part of before."
+        "ask": "Which of these changes do you think changed a wife's life the most, and why?",
+        "listenFor": "Any row with a reason. Big purchases and dealing with officials took women into public life they had not been part of before."
       },
       "footer": "One town, studied by one historian. Most of its men left **just after 1900**, and most **came home again**."
     },
@@ -1623,7 +1623,7 @@ window.BEHISTORICAL_TEACHING = {
           },
           {
             "label": "Riots",
-            "text": "Philadelphia, 1844: mobs burn two **Catholic churches**."
+            "text": "Philadelphia, 1844: mobs burn two **Irish Catholic** churches."
           },
           {
             "label": "Killings",
@@ -1647,7 +1647,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         "land": [
           "Receiving societies wanted migrant labor, but many did not want the migrants. The CED says prejudice came in \"various degrees\", and the stairs show the range.",
-          "Words: in San Francisco, a party led by Denis Kearney, himself an immigrant from Ireland, made \"The Chinese must go!\" its slogan. Riots: in Philadelphia in 1844, anti-Catholic mobs burned two Catholic churches, St. Michael's and St. Augustine's, and people were killed in the street fighting. Killings: at Rock Springs, Wyoming, in 1885, white miners killed at least 28 Chinese miners, and no one was convicted; in New Orleans in 1891, a mob killed eleven Italian men who had been held in jail after the murder of the city's police chief. The Hosay killings of 1884 on the last slide were a government's own police.",
+          "Words: in San Francisco, a party led by Denis Kearney, himself an immigrant from Ireland, made \"The Chinese must go!\" its slogan. Riots: in Philadelphia in 1844, mobs angry at Irish Catholic immigrants burned two Catholic churches, St. Michael's and St. Augustine's, and people were killed in the street fighting. Killings: at Rock Springs, Wyoming, in 1885, white miners killed at least 28 Chinese miners, and no one was convicted; in New Orleans in 1891, a mob killed eleven Italian men who had been held in jail after the murder of the city's police chief. The Hosay killings of 1884 on the last slide were a government's own police.",
           "The top step is worst for a whole people: a law that names them. Prejudice was racial as well as religious. European migrants who had lived in the United States long enough could become citizens. The Chinese could not: the Exclusion Act of 1882 said so.",
           "Do not use \"No Irish need apply\" signs as evidence: how common they were is disputed."
         ],
@@ -1698,7 +1698,7 @@ window.BEHISTORICAL_TEACHING = {
             "year": "1901",
             "place": "Australia",
             "law": "Immigration Restriction Act",
-            "did": "A **dictation test**: 50 words"
+            "did": "**White Australia**: a 50-word dictation test"
           }
         ],
         "againstLabel": "Built against",
@@ -1907,7 +1907,7 @@ window.BEHISTORICAL_TEACHING = {
         "land": [
           "KC-5.1: \"The development of industrial capitalism led to increased standards of living for some, and to continued improvement in manufacturing methods that increased the availability, affordability, and variety of consumer goods.\" The words \"for some\" are easy to drop and they matter.",
           "In the industrial countries the gains were real: palm oil made soap and candles, and cotton cloth got cheap. The raw materials came from people in Egypt, the Niger Delta and the Congo, who mostly did not set the price.",
-          "It is wider than new rulers, because it reached countries no one had conquered. China kept its emperor but lost control of its own tariffs after the Opium Wars, and British money owned most of Argentina's railways by the early 1900s."
+          "It is wider than new rulers, because it reached countries that were no one's colonies. China kept its emperor but lost control of its own tariffs after the Opium Wars, and British money owned most of Argentina's railways by the early 1900s."
         ],
         "ask": "Finish the sentence: the world economy raised standards of living for ___, but not for ___.",
         "listenFor": "For many people in industrial countries; not for most of the people who grew, gathered or dug the raw goods."
@@ -1968,7 +1968,7 @@ window.BEHISTORICAL_TEACHING = {
           "Kept: at Adwa on 1 March 1896, the army of Emperor Menelik II defeated an Italian army, and Ethiopia stayed independent. Built: the Sokoto Caliphate in West Africa, the Zulu Kingdom, the Cherokee Nation with its written constitution of 1827, and the Mahdist state in Sudan, 1885 to 1898. Not all of these answered empire: Sokoto (a jihad against the Hausa kings, from 1804) and the Zulu Kingdom grew mostly from causes of their own, before European rule reached them; the Cherokee and the Mahdist state did answer outside pressure. Asked: in December 1885, 72 delegates met in Bombay as the Indian National Congress, which in the next century would lead India's movement for independence.",
           "Broke: some movements followed religious hope and broke the people who tried them, as the Xhosa Cattle-Killing did in 1856 and 1857. Changed: the rising of 1857 failed, and in 1858 Parliament ended the East India Company's rule."
         ],
-        "ask": "Pushback scores low on \"how many\", because most armed resistance was defeated. Which yardstick gives it a higher score, and why?",
+        "ask": "Pushback scores low on \"how many\", because far fewer people joined than were ruled. Which yardstick gives it a higher score, and why?",
         "listenFor": "How long: Ethiopia stayed independent, and the Congress's question outlasted British rule in India. Or how deep: it built, kept or broke states."
       }
     },
@@ -2040,7 +2040,7 @@ window.BEHISTORICAL_TEACHING = {
             "cells": [
               {
                 "level": 2,
-                "text": "Many places; most armed resistance **defeated**"
+                "text": "Many places; far fewer **joined** than were ruled"
               },
               {
                 "level": 3,

@@ -208,14 +208,14 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "template": {
         "date": "Steam",
         "before": {
-          "tag": "1850s · Sail",
+          "tag": "1850s · Liverpool to New York by sail",
           "title": "About 40 days.",
           "text": "A sailing ship left when the wind and the cargo allowed, and the passage was long and dangerous."
         },
         "after": {
-          "tag": "Late 1860s · Steam",
+          "tag": "Late 1860s · By steam",
           "title": "About 14 days.",
-          "text": "Steamships crossed faster and sailed on a timetable, so a migrant could plan the trip."
+          "text": "Steamships crossed faster and sailed on a timetable, so a migrant could plan the trip. Railways ran to the ports, and on to the cities."
         }
       }
     },
@@ -498,14 +498,14 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "label": "Who left",
             "priority": "Mostly men",
             "responseLabel": "The evidence",
-            "response": "A rule of **40 women for every 100 men**: few had been going"
+            "response": "A rule of **40 women for every 100 men**, made because so few women had been going"
           },
           {
             "name": "Sicilians",
             "label": "Who left",
             "priority": "Mostly men, many planning to come home",
             "responseLabel": "The evidence",
-            "response": "More than **a million** left, 1880 to 1914"
+            "response": "A historian counts over **a million** who left, 1880 to 1914, \"mostly men\""
           }
         ]
       }
@@ -513,7 +513,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
     {
       "kind": "role-swap",
       "eyebrow": "III · The Place They Left · Sutera, Sicily",
-      "title": "When the husband went to America, who did his jobs?",
+      "title": "When the husband went to America, what changed for his wife?",
       "footer": "One town, studied by one historian. Most of its men left **just after 1900**, and most **came home again**.",
       "kc": "KC-5.4.III.A",
       "template": {
@@ -526,7 +526,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "label": "While he was away",
           "who": "The wife"
         },
-        "jobsLabel": "The job",
+        "jobsLabel": "What changed",
         "jobs": [
           {
             "job": "Big purchases",
@@ -658,7 +658,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "Riots",
-            "text": "Philadelphia, 1844: mobs burn two **Catholic churches**."
+            "text": "Philadelphia, 1844: mobs burn two **Irish Catholic** churches."
           },
           {
             "label": "Killings",
@@ -713,7 +713,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "year": "1901",
             "place": "Australia",
             "law": "Immigration Restriction Act",
-            "did": "A **dictation test**: 50 words"
+            "did": "**White Australia**: a 50-word dictation test"
           }
         ],
         "againstLabel": "Built against",
@@ -965,7 +965,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "cells": [
               {
                 "level": 2,
-                "text": "Many places; most armed resistance **defeated**"
+                "text": "Many places; far fewer **joined** than were ruled"
               },
               {
                 "level": 3,
