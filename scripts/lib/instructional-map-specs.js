@@ -666,6 +666,44 @@ module.exports = [
     note: 'The map shows only the places this topic names. Shares are historians\u2019 estimates. Regions are approximate.'
   },
 
+  // Combined lesson 6.12 (Topics 6.1 and 6.2; docs/TOPIC-6-12-STORY-DRAFT.md): both
+  // halves on one map, where the arguments were made and where land was taken.
+  {
+    id: 'topic-6-12',
+    code: 'Topics 6.1 and 6.2',
+    title: 'Where Empire Was Sold, and Where It Was Taken, 1799 to 1908',
+    subtitle: 'Topics 6.1 and 6.2 \u00b7 Reasons and Roads to Empire',
+    highlights: [
+      { zone: 'southAsia', label: 'INDIA', labelSide: 'left', tone: 'bronze', legend: 'Road 1 \u00b7 India: government replaces company, 1858' },
+      { zone: 'indonesia', label: 'DUTCH EAST INDIES', tone: 'sage', legend: 'Road 1 \u00b7 Dutch East Indies: state replaces company, 1799' },
+      { zone: 'centralAfrica', label: 'CONGO', tone: 'plum', legend: 'Road 1 \u00b7 Congo: a king\u2019s state, 1885; Belgium\u2019s, 1908' },
+      { zone: 'westAfrica', label: 'WEST AFRICA', labelSide: 'left', tone: 'sand', legend: 'Road 3 \u00b7 West Africa: French and British treaties and wars' },
+      { zone: 'newZealand', label: 'NEW ZEALAND', labelSide: 'left', tone: 'gold', legend: 'Road 4 \u00b7 New Zealand: British settler colony after 1840' },
+      { zone: 'centralAsia', label: 'CENTRAL ASIA', labelSide: 'above', tone: 'slate', legend: 'Road 5 \u00b7 Central Asia: Russia conquers neighbors, 1865 to 1876' }
+    ],
+    flows: [
+      { from: [2.35, 48.86], to: [46.9, -19], label: 'a vote, then an army' }
+    ],
+    points: [
+      { at: [2.35, 48.86], label: 'Paris', note: 'Ferry\u2019s speech, 1885', side: 'left' },
+      { at: [13.4, 52.52], label: 'Berlin', note: 'conference, 1884 to 1885' },
+      { at: [46.9, -19], label: 'Madagascar', note: 'French colony, 1896', side: 'right' },
+      { at: [121.0, 23.7], label: 'Taiwan', note: 'to Japan, 1895' },
+      { at: [121.0, 14.6], label: 'Philippines', note: 'to the United States, 1898', side: 'right' },
+      { at: [142.5, 43.2], label: 'Hokkaido', note: 'Japanese settlers from 1869' },
+      { at: [-110, 37], label: 'American West', note: 'U.S. expansion, 1803 to 1848' }
+    ],
+    legend: [
+      { kind: 'area', tone: 'bronze', text: 'Road 1 \u00b7 India: government replaces company, 1858' },
+      { kind: 'area', tone: 'sage', text: 'Road 1 \u00b7 Dutch East Indies: state replaces company, 1799' },
+      { kind: 'area', tone: 'plum', text: 'Road 1 \u00b7 Congo: a king\u2019s state, 1885; Belgium\u2019s, 1908' },
+      { kind: 'area', tone: 'sand', text: 'Road 3 \u00b7 West Africa: French and British treaties and wars' },
+      { kind: 'area', tone: 'gold', text: 'Road 4 \u00b7 New Zealand: British settler colony after 1840' },
+      { kind: 'area', tone: 'slate', text: 'Road 5 \u00b7 Central Asia: Russia conquers neighbors, 1865 to 1876' },
+      { kind: 'flow', step: 1, text: 'Road 3 \u00b7 Paris to Madagascar: a vote in 1885, conquest in 1895' }
+    ],
+    note: 'Other dots: Road 2, Taiwan and the Philippines; Road 5, Hokkaido and the American West. The arrow joins two places; it is not a route. Shaded regions are approximate.'
+  },
   // ── Unit 6 ──────────────────────────────────────────────────────────────────
   {
     id: 'topic-6-1',

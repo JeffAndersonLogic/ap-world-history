@@ -972,6 +972,40 @@ window.BEHISTORICAL_KEY_CONCEPTS = {
       "text": "As a result of the emergence of transoceanic empires and a global capitalist economy, migration patterns changed dramatically, and the numbers of migrants increased significantly."
     }
   ],
+  "6.12": [
+    {
+      "code": "Unit 6: Learning Objective A",
+      "text": "Explain how ideologies contributed to the development of imperialism from 1750 to 1900."
+    },
+    {
+      "code": "KC-5.2.III",
+      "text": "A range of cultural, religious, and racial ideologies were used to justify imperialism, including Social Darwinism, nationalism, the concept of the civilizing mission, and the desire to religiously convert indigenous populations."
+    },
+    {
+      "code": "Unit 6: Learning Objective B",
+      "text": "Compare processes by which state power shifted in various parts of the world from 1750 to 1900."
+    },
+    {
+      "code": "KC-5.2.I.A",
+      "text": "Some states with existing colonies strengthened their control over those colonies and in some cases assumed direct control over colonies previously held by non-state entities."
+    },
+    {
+      "code": "KC-5.2.I.B",
+      "text": "European states as well as the United States and Japan acquired territories throughout Asia and the Pacific, while Spanish and Portuguese influence declined."
+    },
+    {
+      "code": "KC-5.2.I.C",
+      "text": "Many European states used both warfare and diplomacy to expand their empires in Africa."
+    },
+    {
+      "code": "KC-5.2.I.D",
+      "text": "Europeans established settler colonies in some parts of their empires."
+    },
+    {
+      "code": "KC-5.2.II.B",
+      "text": "The United States, Russia, and Japan expanded their land holdings by conquering and settling neighboring territories."
+    }
+  ],
   "7.1": [
     {
       "code": "Unit 7: Learning Objective A",

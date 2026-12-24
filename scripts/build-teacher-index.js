@@ -73,6 +73,7 @@ const TOOLS = [
   { kind: 'lesson', unit: '5', key: '5.89', title: 'Topics 5.8 and 5.9, with 5.10: Industrial Society and Calls for Change', href: 'topic-5-89-os.html' },
   { kind: 'lesson', unit: '6', key: '6.1', title: 'Rationales for Imperialism', href: 'topic-6-1-os.html', undated: true },
   { kind: 'lesson', unit: '6', key: '6.2', title: 'State Expansion', href: 'topic-6-2-os.html', undated: true },
+  { kind: 'lesson', unit: '6', key: '6.12', title: 'Topics 6.1 and 6.2: Reasons and Roads to Empire', href: 'topic-6-12-os.html', undated: true },
   { kind: 'lesson', unit: '6', key: '6.3', title: 'Indigenous Responses to State Expansion', href: 'topic-6-3-os.html', undated: true },
   { kind: 'lesson', unit: '6', key: '6.4', title: 'Global Economic Development', href: 'topic-6-4-os.html', undated: true },
   { kind: 'lesson', unit: '6', key: '6.5', title: 'Economic Imperialism', href: 'topic-6-5-os.html', undated: true },

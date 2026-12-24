@@ -1047,6 +1047,32 @@ Strong answer checklist: The four effects, with one piece of evidence each. One 
 **Checkpoint 2 prompt.** Explain the relative significance of the effects of imperialism from 1750 to 1900. (1) Claim: the class example ranked the world economy first, so choose one of the other three effects: new rulers, pushback, or people on the move. Finish the sentence "While imperialism had many effects, including ___, the most significant was ___ because ___." Name your yardstick: how many, how long or how deep. (2) Cause: explain how the effect you chose helped cause another effect, as a chain: "Because ___, ___, which led to ___." (3) Argue back: give one piece of evidence that argues against your claim, then rewrite your claim so it fits that evidence too. Any of those three can be defended; a ranking is defended by its yardstick and its evidence.
 Strong answer checklist: A claim with the sentence frame and a yardstick. A chain: how your effect helped cause another. Evidence that argues back, and the rewritten claim.
 
+## 6.12 Reasons and Roads to Empire
+
+**Students see this lesson as Topics 6.1 and 6.2.** It teaches those topics together on one page. A paste that names those topic numbers together means this entry; use those numbers with the student, never this entry's number.
+
+**Where this sits.** Unit 6: Consequences of Industrialization, c. 1750 to c. 1900. Empire had to be sold at home and taken abroad. Four ideas did the selling: science, the nation, duty, and faith. Five roads did the taking, and every road ended with one state ruling land that other people had ruled.
+
+**College Board key concepts.**
+- Unit 6: Learning Objective A (Learning Objective): Explain how ideologies contributed to the development of imperialism from 1750 to 1900.
+- KC-5.2.III (Cultural Developments and Interactions): A range of cultural, religious, and racial ideologies were used to justify imperialism, including Social Darwinism, nationalism, the concept of the civilizing mission, and the desire to religiously convert indigenous populations.
+- Unit 6: Learning Objective B (Learning Objective): Compare processes by which state power shifted in various parts of the world from 1750 to 1900.
+- KC-5.2.I.A (Governance): Some states with existing colonies strengthened their control over those colonies and in some cases assumed direct control over colonies previously held by non-state entities. Illustrative examples: Shift from the private ownership of the Congo by King Leopold II to the Belgium government, Shift from the Dutch East India Company to Dutch government control in Indonesia and Southeast Asia.
+- KC-5.2.I.B (Governance): European states as well as the United States and Japan acquired territories throughout Asia and the Pacific, while Spanish and Portuguese influence declined.
+- KC-5.2.I.C (Governance): Many European states used both warfare and diplomacy to expand their empires in Africa. Illustrative examples: Britain in West Africa, Belgium in the Congo, French in West Africa.
+- KC-5.2.I.D (Governance): Europeans established settler colonies in some parts of their empires. Illustrative examples: New Zealand.
+- KC-5.2.II.B (Governance): The United States, Russia, and Japan expanded their land holdings by conquering and settling neighboring territories.
+
+**Expected evidence terms.** persuade, parliament, voters, taxpayers, money, soldiers, serve, churchgoers, missionaries, Social Darwinism, survival of the fittest, fittest, race, nationalism, rank, place in the sun, civilizing mission, duty, burden, convert, Christianity, ideology, company, king, government, India, 1858, Dutch East India Company, 1799, Congo, Leopold, Belgium, Japan, Taiwan, China, 1895, United States, Philippines, Spain, 1898, Madagascar, France, French West Africa, Asante, Britain, treaty, diplomacy, war, settlers, New Zealand, Māori, Maori, Waitangi, Algeria, Louisiana, Mexico, Russia, Tashkent, Samarkand, Hokkaido, Ainu, persuaded, conversion, Ferry, 1885, Kipling, Bülow, factories, raw materials, markets, steamships, both, alike, similar, different, whereas, unlike, because, Berlin Conference, West Africa, officials, Central Asia, next door.
+
+**AP skill focus.** Contextualization practice.
+
+**Checkpoint 1 prompt.** Answer in three steps. Lists are fine for steps 2 and 3. (1) Name ONE group of people at home that a government building an empire in the late 1800s needed, say what it needed from them, and explain why that meant it had to persuade them. (2) Four ideas: for Social Darwinism, nationalism, the civilizing mission, and the desire to convert people to Christianity, write one sentence each saying what the idea claimed about empire. (3) Five roads: give ONE example of each, and say who held power before and who held it after: a government taking over from a company or a king; a new power taking land in Asia or the Pacific from an older empire; land taken in Africa by diplomacy or war (say which); a settler colony; and a state growing next door.
+Strong answer checklist: Name one group an empire needed, and why it had to be persuaded. Say what each of the four ideas claimed. Give one example of each of the five roads. For each example, say who held power before and after.
+
+**Checkpoint 2 prompt.** Explain how empires were justified and how they were built between 1750 and 1900. (1) Choose ONE of the four ideologies and explain how it helped empire happen: who did it persuade, and to do what? Use a specific example. Then name ONE cause of empire that was not an idea. (2) Choose TWO of the five ways states took land, with a specific example of each, and explain one way they were alike. (3) Explain one way they were different: who held power before, how it changed hands, or who moved in. (4) Explain why they were different.
+Strong answer checklist: Explain who one idea persuaded, and to do what, with an example, and name a cause that was not an idea. Choose two ways states took land, with an example of each, and explain how they were alike. Explain one way they were different. Explain why they were different.
+
 ## 7.1 Shifting Power After 1900
 
 **Where this sits.** Unit 7: Global Conflict, c. 1900 to the present. How pressure from inside and pressure from outside broke the Qing, Russian and Ottoman empires and the old order in Mexico, and what changed and what kept going when they fell

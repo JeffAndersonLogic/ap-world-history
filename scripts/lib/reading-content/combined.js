@@ -501,5 +501,258 @@ module.exports = {
     },
     "lessonFile": "",
     "padQuestionNumbers": true
+  },
+  "6.12": {
+    "topicKey": "6.12",
+    "title": "Reasons and Roads to Empire",
+    "sourceFile": "first-and-10-topic-6-12-reasons-and-roads-to-empire.html",
+    "unitDir": "unit-6",
+    "moduleBadge": "Module 02",
+    "moduleName": "First &amp; 10 Reading",
+    "readingEyebrow": "First &amp; 10 Reading",
+    "supportHeadings": {
+      "before": "The Story to Hold Onto",
+      "target": "Question for Today"
+    },
+    "showFooter": true,
+    "showFooterNote": false,
+    "titleHtml": "Reasons and <em>Roads</em> to Empire",
+    "deck": "By 1900 a handful of states ruled much of the world. This reading asks two questions about how that happened. How did governments convince people at home that taking other people's land was right? And how did they actually take it? Four ideas answer the first question. Five roads answer the second.",
+    "skillTags": [
+      "Causation",
+      "Comparison",
+      "Contextualization"
+    ],
+    "supportCards": {
+      "beforeYouRead": "<strong>Four ideas sold empire. Five roads took it. One destination.</strong> As you read, keep two lists. For each idea: who at home did it persuade? For each road: who held power before, how did it change hands, and who moved in?",
+      "readingTarget": "How did states sell an empire at home, and how did they take one abroad, between 1750 and 1900?"
+    },
+    "vocabulary": [
+      "Imperialism",
+      "Ideology",
+      "Social Darwinism",
+      "Nationalism",
+      "Civilizing Mission",
+      "Missionary",
+      "Protectorate",
+      "Direct Control",
+      "Annex",
+      "Berlin Conference",
+      "Settler Colony",
+      "Land Empire"
+    ],
+    "sections": [
+      {
+        "number": "1",
+        "label": "The Need",
+        "heading": "Power Was Not Enough",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "Unit 5 ended with a turn. Industrial states needed raw materials and markets from the rest of the world, and they had new tools to take them. <span class=\"kt\">Imperialism</span>, one country taking control of other lands and peoples, is what Unit 6 is about. But having the power to take a place is not the same as having a reason. And having a reason is not the same as holding the land. Empire had to be <strong>sold at home</strong>, and it had to be <strong>taken abroad</strong>. This reading tells both halves."
+          },
+          {
+            "type": "p",
+            "html": "Start at home. By the late 1800s, the countries building empires were run more and more by elected parliaments. Taxpayers paid for many of the armies sent overseas, and voters chose the people who voted that money. Governments needed young men willing to serve as soldiers and officials. Churchgoers gave the money that sent missionaries abroad. So a government that wanted an empire had to <strong>persuade</strong> people. The arguments it used were <span class=\"kt\">ideologies</span>: sets of ideas that explain how the world works and say what is right."
+          },
+          {
+            "type": "p",
+            "html": "Watch one politician do it. On 28 July 1885 Jules Ferry, who had been France's prime minister until that spring, asked France's elected Chamber of Deputies to pay for a military expedition to Madagascar, a large island off the southeast coast of Africa. He gave three kinds of reasons (his words are translated from French). France's factories needed new places to sell their goods. A great nation that stayed at home would \"descend from the first rank to the third or the fourth.\" And third:"
+          },
+          {
+            "type": "pull",
+            "html": "\"The superior races have a right because they have a duty. They have the duty to civilize the inferior races.\""
+          },
+          {
+            "type": "p",
+            "html": "Ferry was not describing the world. He was trying to win a vote. The Chamber voted the money."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Causation",
+          "raw": "<p><strong>One cause, not the cause.</strong> The College Board asks how ideologies <em>contributed to</em> imperialism. Look at Ferry's first reason: factories needing buyers is not an ideology. Keep a separate list of causes that are not ideas.</p>"
+        }
+      },
+      {
+        "number": "2",
+        "label": "Two Ideas",
+        "heading": "Science and the Nation",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "<strong>Science.</strong> In 1859 Charles Darwin argued that living things change over many generations, because the creatures best suited to their surroundings tend to survive and have young. In 1864 the English writer Herbert Spencer gave that idea a catchy name: \"survival of the fittest.\" Other writers carried it where Darwin's biology does not go, to human races and nations. Races and nations, they said, compete like animals, and the strong rightly rule the weak. That is <span class=\"kt\">Social Darwinism</span>. It dressed a much older ranking of races, with Europeans at the top, in the language of science."
+          },
+          {
+            "type": "p",
+            "html": "Its trick was to turn power into proof. If Britain ruled India, that showed the British were \"fitter,\" so British rule was natural. Yet Spencer himself opposed imperialism all his life. Once an idea is out in the world, the people who use it decide what it is for."
+          },
+          {
+            "type": "p",
+            "html": "<strong>The nation.</strong> You met <span class=\"kt\">nationalism</span>, loyalty to a nation, in Unit 5, building new states such as Italy (1861) and Germany (1871). After 1871 the great powers measured themselves against each other, and colonies became a way to keep score. That was Ferry's \"first rank\" argument. In 1897 Germany's foreign secretary, Bernhard von Bülow, told the German parliament: \"we do not want to put anyone in our shadow, but we also demand our place in the sun\" (translated from German). To doubt the empire was to doubt your own country."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Causation",
+          "raw": "<p><strong>Ask who, and to do what.</strong> An idea helps cause something only when it moves someone to act. For each idea, name the people it was meant to win over, then name what they did: vote, pay, serve, give, or believe.</p>"
+        }
+      },
+      {
+        "number": "3",
+        "label": "Two More Ideas",
+        "heading": "Duty and Faith",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "<strong>Duty.</strong> The <span class=\"kt\">civilizing mission</span> was the claim that ruling other peoples was a duty, even a sacrifice, because the rulers were bringing them something better: schools, railways, law, medicine. In British India in 1835, the official Thomas Macaulay argued for English-language schools to create \"a class of persons, Indian in blood and colour, but English in taste, in opinions, in morals, and in intellect.\" In 1899 the British poet Rudyard Kipling urged the United States, which had just taken the Philippines, to \"Take up the White Man's burden.\" This treats whole peoples as children who need a guardian. The people being \"civilized\" were never asked, and they already had civilizations of their own."
+          },
+          {
+            "type": "p",
+            "html": "Some people at home said so out loud. A few days after Ferry's speech, Georges Clemenceau answered him in the same chamber: \"Superior races? Inferior races? That is easily said!\" (translated from French). The justifications were arguments, and arguments could be answered."
+          },
+          {
+            "type": "p",
+            "html": "<strong>Faith.</strong> From the 1790s, churchgoers in Britain paid for new missionary societies. Each <span class=\"kt\">missionary</span> they sent went abroad to bring people to Christianity. Catholic missions grew too, many of them French. Most missionaries went for their faith, not for a flag. But the desire to convert people became an argument for empire. At home, it made empire sound like an act of love. Abroad, an attack on missionaries could become a reason to act: in 1858 France and Spain sent warships to Vietnam and gave the execution of Catholic missionaries as a reason."
+          },
+          {
+            "type": "p",
+            "html": "So the four ideas were not the only causes of empire, but they did a job nothing else could. They <strong>persuaded</strong> people. They <strong>reinforced each other</strong>: Ferry put race, nation and duty into one speech. And they were <strong>hard to argue with</strong>: if a conquest succeeded, Social Darwinism called that proof, and if a people resisted, the civilizing mission called that a sign they needed civilizing."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Causation",
+          "raw": "<p><strong>A myth to drop.</strong> \"Europeans ruled because they were more advanced\" is the ideology talking, not the history. It is what the justifications claimed. Your job is to explain what the claim did, not to repeat it.</p>"
+        }
+      },
+      {
+        "number": "4",
+        "label": "Both Halves",
+        "heading": "From a Vote to a Conquest",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "Now follow Ferry's vote to the island. In December 1885 France and Madagascar signed a treaty that gave France control of Madagascar's dealings with other countries. France said that made the island its <span class=\"kt\">protectorate</span>, a place that keeps its own ruler but is under a stronger state's control. The queen's government did not agree that it had given that much away. In 1895 a French army took the capital. In 1896 France made Madagascar a colony, and in 1897 it sent Queen Ranavalona III into exile."
+          },
+          {
+            "type": "p",
+            "html": "A reason sold in Paris became a treaty, then a war, then a colony. That is one road to empire. There were others, and some of them were older than some of these ideas: the United States bought Louisiana in 1803, long before anyone wrote \"survival of the fittest.\""
+          },
+          {
+            "type": "p",
+            "html": "A map of 1900 shows <em>where</em> power ended up, not <em>how</em> it got there. To compare the roads, ask the same three questions of every one: <strong>Who held power before? How did it change hands? Who moved in?</strong>"
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Comparison",
+          "raw": "<p>The College Board asks you to <strong>compare processes</strong>: the ways power shifted, not a list of empires. The three questions give you the differences. Keep reading for what all the roads shared.</p>"
+        }
+      },
+      {
+        "number": "5",
+        "label": "Roads 1 and 2",
+        "heading": "Takeovers and New Flags",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "<strong>Road 1: a government takes over from a company or a king.</strong> In Unit 4 you met joint-stock companies that could trade, raise soldiers and rule land. When the Dutch East India Company's charter ran out on 31 December 1799, the Dutch government took over its lands, and over the 1800s it tightened and spread its rule across what is now Indonesia. In India, after a great rebellion in 1857 (Topic 6.3), Britain's Parliament ended the British East India Company's rule in 1858. The border did not change. The ruler did. Historians call that <span class=\"kt\">direct control</span>: the state itself, not a business, now governed."
+          },
+          {
+            "type": "p",
+            "html": "The strangest case was the Congo. From 1885 it was not Belgium's colony. It was <strong>King Leopold II's own state</strong>. His agents forced people to collect wild rubber, with beatings, hostage-taking and killing. Reports of the violence helped push Belgium's parliament to act, and in 1908 it voted to <span class=\"kt\">annex</span> the Congo, to take it over. That is just after this unit ends, but it finishes the story. Forced labor went on for years under Belgian rule too."
+          },
+          {
+            "type": "p",
+            "html": "<strong>Road 2: new flags over Asia and the Pacific.</strong> Spain and Portugal had built great empires in the 1500s. By the 1800s they were fading, and newer powers moved in. Britain took Burma. France took Vietnam, Cambodia and Laos. Germany took part of New Guinea. Two of the new powers were not European. <strong>Japan</strong> beat Qing China in a war, and in the 1895 peace treaty China gave Japan the island of <strong>Taiwan</strong>. The <strong>United States</strong> beat Spain in 1898, and in that treaty Spain gave up the <strong>Philippines</strong>, the same islands Kipling wrote about the next year. Here power changed hands by a treaty at the end of a war, signed by two governments. The people who lived on the islands did not sign."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Contextualization",
+          "raw": "<p><strong>Put one event inside a bigger story.</strong> Japan taking Taiwan in 1895 makes more sense inside Topic 5.6: a country that had industrialized quickly now had the ships, the army and the wish to be treated as a great power. Context should <em>explain</em> the event, not just come before it.</p>"
+        }
+      },
+      {
+        "number": "6",
+        "label": "Road 3",
+        "heading": "Africa: War and Diplomacy",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "<strong>Road 3 used two tools together.</strong> <strong>Diplomacy</strong> set the rules. From November 1884 to February 1885, at the <span class=\"kt\">Berlin Conference</span>, fourteen states agreed on rules for claiming African land, and no African state was invited. A power that took new land on the coast had to tell the other powers and set up enough authority there to protect existing rights and trade. <strong>The conference did not draw Africa's borders.</strong> Most were drawn later, in treaties between European powers and in treaties that European agents pressed on African rulers, who often did not understand them as giving away their land."
+          },
+          {
+            "type": "p",
+            "html": "Read the agreement and you can hear one of the four ideas inside it. In Article 6 the powers promised to care for the \"moral and material well-being\" of the peoples whose land they were claiming. Those peoples had no seat in the room."
+          },
+          {
+            "type": "p",
+            "html": "<strong>Warfare</strong> turned claims into control. France sent armies inland from Senegal for years and joined its conquests into French West Africa, beginning in 1895. Britain fought the Asante kingdom in West Africa more than once. Tools from Unit 5, such as steamships, the medicine quinine against malaria, and rifles that fired faster, made many of these wars short and one-sided. By 1914 only two African states, Ethiopia and Liberia, were still independent."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Comparison",
+          "raw": "<p><strong>A myth to drop:</strong> \"The Berlin Conference divided Africa.\" It set <em>rules</em> for claiming land. The claims became borders later, through treaties and conquest. Diplomacy and war were two tools on one road.</p>"
+        }
+      },
+      {
+        "number": "7",
+        "label": "Roads 4 and 5",
+        "heading": "Settlers and Neighbors",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "<strong>Road 4: settlers who came to stay.</strong> Around 1900, about a thousand British men in the top civil service ruled most of India, with Indian clerks and an army of mostly Indian soldiers. Most British people there expected to go home one day. A <span class=\"kt\">settler colony</span> was different: large numbers of people from the ruling country moved in, took land and made it their home. In New Zealand, British officials and Māori chiefs signed the Treaty of Waitangi in 1840. The English text gave the Queen full \"Sovereignty.\" The Māori text, which most chiefs signed, used a word closer to \"governorship\" and promised the chiefs full authority over their lands. By 1858 settlers outnumbered Māori, and wars over authority and land were fought from 1845 to 1872. France sent settlers to Algeria after 1830."
+          },
+          {
+            "type": "p",
+            "html": "<strong>Road 5: growing next door.</strong> The United States, Russia and Japan also conquered and settled the land beside them, building <span class=\"kt\">land empires</span>. The United States bought Louisiana from France in 1803, forced Native nations west of the Mississippi River after 1830, and took California and the Southwest from Mexico in a war that ended in 1848. Russia pushed into Central Asia and took Tashkent in 1865 and Samarkand in 1868. Japan annexed Hokkaido, just across a narrow strait, in 1869 and sent settlers onto the land of the Ainu people. At home this was often called growth, not empire. For the people who already lived there, it looked much the same."
+          },
+          {
+            "type": "p",
+            "html": "So, how did ideas help cause empire, and how were the ways of taking it different? <strong>Four ideas</strong>, beside other causes such as factories' needs and new tools, persuaded the people an empire needed at home. <strong>Five roads</strong> took the land, and they differed in who held power before, how it changed hands, and who moved in. <strong>Every road ended in the same place: one state ruling land that other people had ruled.</strong>"
+          },
+          {
+            "type": "p",
+            "html": "Every one of those maps was drawn over people who were already there. In Topic 6.3: what did they do?"
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Comparison",
+          "raw": "<p>A strong comparison says <strong>how two processes were alike, how they were different, and why</strong>. The \"why\" is usually the hardest part. Ask what the state wanted from the land, and who was already ruling it.</p>"
+        }
+      }
+    ],
+    "takeaway": "Industrial states had the power to take other people's land, but empire had to be sold at home and taken abroad. Four ideologies did the selling. Social Darwinism dressed an old racial ranking as science. Nationalism made colonies a scoreboard (Ferry's \"first rank,\" 1885; Bülow's \"place in the sun,\" 1897). The civilizing mission called rule a duty (Ferry, 1885; Kipling, 1899). The desire to convert people sent missionaries abroad and gave governments a reason to act (Vietnam, 1858). The ideas were one cause among several: they persuaded voters, soldiers, donors and officials. In Madagascar, a vote in Paris in 1885 led to a treaty, a war in 1895, and a colony in 1896. States took land by five roads: governments took over from companies or a king (Dutch lands, 1799; India, 1858; the Congo, 1908); new powers took lands in Asia and the Pacific as Spain and Portugal faded (Taiwan, 1895; the Philippines, 1898); Europeans used diplomacy (Berlin set rules, not borders) and war in Africa; settlers moved in to stay (New Zealand after 1840); and the United States, Russia and Japan conquered and settled their neighbors. Four ideas, five roads, one destination: a state ruling land that other people had ruled.",
+    "checkBadge": "Check Your Thinking",
+    "checkTitle": "Three Questions, Supported Answers Only",
+    "questions": [
+      {
+        "num": "01",
+        "skill": "Causation",
+        "text": "Using Sections 1 to 3, choose ONE of the four ideologies. Explain what it claimed, who at home it helped persuade, and what those people then did for the empire. Use a detail from the reading.",
+        "placeholder": "I chose... It claimed that... It helped persuade... to... For example..."
+      },
+      {
+        "num": "02",
+        "skill": "Developments and Processes",
+        "text": "Using Section 4, explain how France went from a speech in Paris to ruling Madagascar. Put the steps in order, and say which step was diplomacy and which was war.",
+        "placeholder": "First, in 1885... Then... The diplomacy was... The war was..."
+      },
+      {
+        "num": "03",
+        "skill": "Comparison",
+        "text": "Using Sections 5 to 7, choose TWO of the five roads. Explain one way they were alike and one way they were different, with a specific example from each road.",
+        "placeholder": "Road ___ and Road ___ were alike because both... They were different because... For example..."
+      }
+    ],
+    "submitNote": "Organize your thinking here, submit your final work in Canvas.",
+    "navPrev": {
+      "href": "#",
+      "label": "&#8592; Map &amp; Geography"
+    },
+    "navNext": {
+      "href": "#",
+      "label": "Content Delivery &#8594;"
+    },
+    "lessonFile": "",
+    "padQuestionNumbers": true
   }
 };
