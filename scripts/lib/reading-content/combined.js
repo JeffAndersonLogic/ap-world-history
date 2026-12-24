@@ -1057,7 +1057,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "Then a crisis could turn a hard life into an impossible one. In 1845 a disease called the potato blight began to rot the crop most poor families in <strong>Ireland</strong> lived on, and it came back year after year. By 1852 about a million people had died and more than a million had left. In Mount Lebanon it was the price of silk, which fell in the 1890s. In rural Japan it was falling crop prices and heavy land taxes in the 1880s."
+            "html": "Then a crisis could turn a hard life into an impossible one. In 1845 a disease called the potato blight began to rot the crop most poor families in <strong>Ireland</strong> lived on, and it came back in most of the years that followed. By 1852 about a million people had died and more than a million had left. In Mount Lebanon it was the price of silk, which fell in the 1890s. In rural Japan it was falling crop prices and heavy land taxes in the 1880s."
           }
         ],
         "callout": {
@@ -1080,7 +1080,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "A shorter trip could also be made twice. Many Italians who worked in Argentina went home with their savings, and some crossed every year for the harvest. Many Lebanese merchants sold goods in the Americas and then went home to build houses. Going home again, for a season or for good, is <span class=\"kt\">return migration</span>."
+            "html": "A shorter trip could also be made twice. Many Italians who worked in Argentina went home with their savings, and some crossed every year for the harvest. Many Lebanese merchants sold goods in the Americas and then went home to build houses. Many Japanese farm workers went home from Hawaii when their contracts ended. Going home again, for a season or for good, is <span class=\"kt\">return migration</span>."
           }
         ],
         "callout": {
@@ -1126,7 +1126,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "In <strong>Sutera</strong>, a town in Sicily, wives had always handled the family's everyday money. While their husbands worked in America, they also made the big decisions alone, such as buying or building a house, and they went to the officials themselves. They paid with <span class=\"kt\">remittances</span>, the money migrants sent home. In <strong>Taishan</strong>, a county in southern China, women called \"Gold Mountain wives\" ran households for years, often for decades, while their husbands worked in California."
+            "html": "In <strong>Sutera</strong>, a town in Sicily, wives had always handled the family's everyday money. While their husbands worked in America, they also made the big decisions alone, and they went to the officials themselves. Some bought or built a house on their own. They paid with <span class=\"kt\">remittances</span>, the money migrants sent home. (Most of Sutera's men left just after 1900, at the very end of this unit's years.) In <strong>Taishan</strong>, a county in southern China, women called \"Gold Mountain wives\" ran households for years, often for decades, while their husbands worked in California."
           },
           {
             "type": "p",
@@ -1145,7 +1145,7 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "A newcomer needed a bed, a job, a loan, and someone who spoke the same language. So migrants from one homeland settled together, in neighborhoods called <span class=\"kt\">ethnic enclaves</span>. In San Francisco's Chinatown, associations of men from the same districts housed newcomers, lent money and settled quarrels, and the streets had temples, theaters and Chinese newspapers. Irish parishes in Boston and New York gave a church, a school and help in hard times. Indian workers in Trinidad carried a procession of mourning, the Muslim month of Muharram, from India. There it was called Hosay, and Hindus and people of African descent joined in. <strong>Enclaves met needs, and they carried a culture across the sea.</strong>"
+            "html": "A newcomer needed a bed, a job, a loan, and someone who spoke the same language. So migrants from one homeland settled together, in neighborhoods called <span class=\"kt\">ethnic enclaves</span>. In San Francisco's Chinatown, associations of men from the same districts housed newcomers, lent money and settled quarrels, and the streets had temples, theaters and Chinese newspapers. Irish parishes in Boston and New York gave a church, a school and help in hard times. Indian workers brought to Trinidad a Muslim procession of mourning, held each year in the month of Muharram. There it was called Hosay, and Hindus and people of African descent joined in. <strong>Enclaves met needs, and they carried a culture across the sea.</strong>"
           },
           {
             "type": "p",
@@ -1168,7 +1168,7 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "Migration did not happen by itself. Empires and a new world economy helped set it off. So it is one effect among several, and historians ask how much each one mattered compared with the others. That is <span class=\"kt\">relative significance</span>. Here are three other effects to set beside it, all from this unit."
+            "html": "Migration did not happen by itself. Empires and a new world economy helped set it off. So it is one effect among several, and historians ask how much each one mattered compared with the others. That is <span class=\"kt\">relative significance</span>. Here are three other effects to set beside it."
           },
           {
             "type": "p",
@@ -1239,7 +1239,7 @@ module.exports = {
       {
         "num": "03",
         "skill": "Argumentation",
-        "text": "Using Section 6, choose ONE of these: new rulers, or the world economy built around the factories. Measure it with TWO of the three yardsticks, using a fact for each.",
+        "text": "Using Sections 6 and 7, choose ONE of these: new rulers, or the world economy built around the factories. Measure it with TWO of the three yardsticks, using a fact for each.",
         "placeholder": "I chose... By how..., it... because... By how..., it... because..."
       }
     ],

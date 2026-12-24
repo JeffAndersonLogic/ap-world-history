@@ -240,10 +240,10 @@
       label: "Encyclopedia · “Congo Free State,” Encyclopaedia Britannica, 11th edition (1910 to 1911)",
       sourceText: [
         "“The principal industry is the collection of caoutchouc ... from the rubber vines, which exist in seemingly inexhaustible quantities. The value of the rubber exported, which in 1886 was only £6000, had risen in 1900 to £1,158,000.”",
-        "“... in 1891 ... a secret decree was issued ... reserving to the state the monopoly of ivory and rubber ...”"
+        "“... in 1891 ... a secret decree ... reserving to the state the monopoly of ivory and rubber in the ‘vacant lands’ ...”"
       ],
-      alt: "Text plate. “Congo Free State,” Encyclopaedia Britannica, 11th edition, 1910 to 1911: “The principal industry is the collection of caoutchouc ... from the rubber vines, which exist in seemingly inexhaustible quantities. The value of the rubber exported, which in 1886 was only £6000, had risen in 1900 to £1,158,000.” And: “... in 1891 ... a secret decree was issued ... reserving to the state the monopoly of ivory and rubber ...”",
-      caption: "Caoutchouc (say “COW-chook”) is raw rubber. The Congo Free State was ruled by King Leopold II of Belgium as his own state until 1908. A monopoly means only the state could take and sell the rubber.",
+      alt: "Text plate. “Congo Free State,” Encyclopaedia Britannica, 11th edition, 1910 to 1911: “The principal industry is the collection of caoutchouc ... from the rubber vines, which exist in seemingly inexhaustible quantities. The value of the rubber exported, which in 1886 was only £6000, had risen in 1900 to £1,158,000.” And: “... in 1891 ... a secret decree ... reserving to the state the monopoly of ivory and rubber in the ‘vacant lands’ ...”",
+      caption: "Caoutchouc (say “COW-chook”) is raw rubber. The Congo Free State was ruled by King Leopold II of Belgium as his own state until 1908. A monopoly means only the state could take and sell the rubber there. It called land “vacant” if it said no one lived on it or farmed it.",
       prompt: "By about how many times did the value of Congo rubber exports grow between 1886 and 1900? Where did the rubber come from? The writer calls the vines “seemingly inexhaustible”: what did the supply look like to him, and what does Kingsley's card say happens to wild rubber vines?"
     },
     {
@@ -261,11 +261,11 @@
       title: "The opium trade in the 1911 Britannica",
       label: "Encyclopedia · “Opium,” Encyclopaedia Britannica, 11th edition (1910 to 1911)",
       sourceText: [
-        "“... in 1776 the annual export reached 1000 chests ... Although the importation was forbidden ... in 1796 ... the trade ... had increased during 1820–1830 to 16,877 chests ...”",
+        "“... in 1776 the annual export reached 1000 chests ... the importation was forbidden ... in 1796 ... the trade ... had increased during 1820–1830 to 16,877 chests per annum.”",
         "“... 20,201 chests ... were destroyed by the Chinese commissioner Lin ... The importation ... continued and was legalized in 1858.”"
       ],
-      alt: "Text plate. “Opium,” Encyclopaedia Britannica, 11th edition, 1910 to 1911: “... in 1776 the annual export reached 1000 chests ... Although the importation was forbidden ... in 1796 ... the trade ... had increased during 1820 to 1830 to 16,877 chests ...” And: “... 20,201 chests ... were destroyed by the Chinese commissioner Lin ... The importation ... continued and was legalized in 1858.”",
-      caption: "A British encyclopedia, written about seventy years after the first Opium War. \"The annual export\" means opium sent each year from Company-ruled India to China. Commissioner Lin is Lin Zexu.",
+      alt: "Text plate. “Opium,” Encyclopaedia Britannica, 11th edition, 1910 to 1911: “... in 1776 the annual export reached 1000 chests ... the importation was forbidden ... in 1796 ... the trade ... had increased during 1820 to 1830 to 16,877 chests per annum.” And: “... 20,201 chests ... were destroyed by the Chinese commissioner Lin ... The importation ... continued and was legalized in 1858.”",
+      caption: "A British encyclopedia, written about seventy years after the first Opium War. \"The annual export\" means opium sent each year from Company-ruled India to China; \"per annum\" also means each year. Commissioner Lin is Lin Zexu.",
       prompt: "How did the opium trade change between 1776 and the 1820s? What did China's government do about it in 1796, and did it work? What happened to the opium trade after the first war, by 1858?"
     },
     {
@@ -277,7 +277,7 @@
       ],
       alt: "Text plate. “Buenos Aires (city),” Encyclopaedia Britannica, 11th edition, 1910 to 1911: “... ocean-going vessels of over 15 ft. draught were compelled to anchor in the outer roads some 12 m. from the city ...” And: “... in 1887 work was begun on plans executed by Sir John Hawkshaw for a series of four docks and two basins in front of the city ... The total cost ... up to 1908 was about £8,000,000 sterling ...”",
       caption: "A British encyclopedia. The first excerpt describes the city before the new port. \"15 ft. draught\" means ships that sat more than 15 feet deep in the water; \"12 m.\" is twelve miles; \"£8,000,000 sterling\" is eight million British pounds. Sir John Hawkshaw was a British engineer.",
-      prompt: "What problem did big ships have at Buenos Aires before the new port? Who drew the plans for the docks, and where was he from? The article does not say who paid for the port: what other evidence would you need to find out?"
+      prompt: "What problem did big ships have at Buenos Aires before the new port? Who drew the plans for the docks, and where was he from? These excerpts do not say who paid for the port: what other evidence would you need to find out?"
     },
     {
       title: "The Nemesis in Anson's Bay, 1841",

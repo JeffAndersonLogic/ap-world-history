@@ -757,7 +757,7 @@ module.exports = [
     title: 'Who Moved, Who Decided, and the Walls, 1750 to 1901',
     subtitle: 'Topics 6.6, 6.7 and 6.8 \u00b7 People on the Move',
     highlights: [
-      { zone: [-98, 38.5, 17, 7], label: 'U.S. 1875, 1882', labelSide: 'below', tone: 'slate', legend: 'United States: Page Act 1875, Chinese Exclusion Act 1882' },
+      { zone: [-102.5, 39, 22.5, 7], label: 'U.S. 1875, 1882', labelSide: 'below', tone: 'slate', legend: 'United States: Page Act 1875, Chinese Exclusion Act 1882' },
       { zone: [-104, 57, 17, 4.5], label: 'Canada 1885', labelSide: 'above', tone: 'slate', legend: 'Canada: a $50 head tax on Chinese immigrants, 1885' },
       { zone: [30.5, -28.8, 3.2, 2.6], label: 'Natal 1897', labelSide: 'right', tone: 'slate', legend: 'Natal: a European-language test, 1897' },
       { zone: 'australia', label: 'Australia 1855, 1901', tone: 'slate', legend: 'Victoria: a tax on Chinese, 1855. Australia: dictation test, 1901' }
@@ -778,7 +778,9 @@ module.exports = [
       { from: [88.36, 22.57], to: [-58, 9.4], via: [[24, -43], [-12, -14]], tone: 'bronze', label: 'Indians to Trinidad' },
       { from: [112.8, 22.25], to: [-78.8, 22], via: [[28, -26], [-5, 3]], tone: 'bronze', label: 'Chinese to Cuba' },
       { from: [3, 6.4], to: [-38.5, -13], tone: 'plum', label: 'Enslaved Africans to Brazil', bow: 0.15 },
-      { from: [-0.1, 51.5], to: [148, -33.9], via: [[18, -30], [100, -31]], tone: 'plum', label: 'Convicts to Australia' }
+      { from: [-0.1, 51.5], to: [148, -33.9], via: [[18, -30], [100, -31]], tone: 'plum', label: 'Convicts to Australia' },
+      // Arrow 3 again, coming in from the left edge (no label, so no second badge).
+      { from: [-180, 33], to: [-126.5, 37.4], tone: 'sky', bow: -0.06 }
     ],
     legend: [
       { kind: 'flow', step: 1, tone: 'sky', text: 'Irish to New York: chose' },

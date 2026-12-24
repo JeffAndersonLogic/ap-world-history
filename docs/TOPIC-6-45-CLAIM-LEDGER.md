@@ -89,3 +89,14 @@ Surface codes: **F10** First & 10; **LD** lesson data; **RC** renderer config; *
 | H5 | Palm oil greased factories' machines; it was not wanted by machine makers | FIXED |
 | H6 | Notes: Dock 1 opened in 1890 (the South Basin in 1889); Liebig's company dates from December 1865, the works are older | FIXED |
 | B1 | The Evidence Lab text card draws six lines and drops the rest without a mark: four cards here lost their endings (Nanjing, Congo, opium, docks) | FIXED: each excerpt trimmed to fit, with its cuts marked. The original pages lose the same words (adjacent) |
+
+### Pass 4, targeted, 2026-12-24 (one history reviewer, only the surfaces pass 3 changed; 4 findings; the loop stops here)
+
+| # | Finding | Disposition |
+|---|---|---|
+| T1 | Slide 14 says "Raw goods out to the industrial world" continued from before 1750, when there was no industrial world | FIXED: "to Europe" |
+| T2 | Opium card: the new cut dropped "per annum", so 16,877 chests a year reads as a ten-year total | FIXED: words restored, and glossed |
+| T3 | Congo card: the new cut dropped "in the 'vacant lands'", so the decree seems to cover all rubber | FIXED: words restored, and glossed (the same card on 6.67 too) |
+| T4 | Docks card: "The article does not say who paid"; students see excerpts, not the article | FIXED: "These excerpts do not say" |
+
+Findings by pass: 8, 8, 16, 4. T2 and T3 came from this session's own trimming in pass 3, not from the original wording.

@@ -12633,7 +12633,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "06",
           "module": "Checkpoint 1",
           "label": "Module 06, Checkpoint 1",
-          "prompt": "(1) Explain what pushed people out of Ireland and out of ONE other place. Then list TWO things steamships and railways changed about migration. (2) Name ONE group that chose to go and the work they went for. Then explain what an indentured worker agreed to and ONE way that worker was not fully free, and name ONE other group that was forced to move. (3) Explain who usually left and who usually stayed. Then give ONE new role a woman took on in Sicily or Taishan, and ONE thing that did not change. (4) Choose ONE ethnic enclave: what need did it meet, and what culture did it carry? Then give ONE example of prejudice against migrants and ONE law, and say what the law did.",
+          "prompt": "(1) Explain what pushed people out of Ireland and out of ONE other place. Then explain how steamships and railways changed where migrants went AND whether they came back. (2) Name ONE group that chose to go and the work they went for. Then explain what an indentured worker agreed to and ONE way that worker was not fully free, and name ONE other group that was forced to move. (3) Explain who usually left and who usually stayed. Then give ONE new role a woman took on in Sicily or Taishan, and ONE thing that did not change. (4) Choose ONE ethnic enclave: what need did it meet, and what culture did it carry? Then give ONE example of prejudice against migrants and ONE law, and say what the law did.",
           "skill": "",
           "skills": [],
           "skillRaw": "",
@@ -12647,11 +12647,8 @@ window.BEHISTORICAL_SKILLS_MAP = {
             "railway",
             "cities",
             "return",
-            "chose",
-            "work",
             "indentured",
             "contract",
-            "five years",
             "fined",
             "jailed",
             "enslaved",
@@ -12663,14 +12660,13 @@ window.BEHISTORICAL_SKILLS_MAP = {
             "decisions",
             "enclave",
             "association",
-            "temple",
             "Hosay",
             "prejudice",
             "Exclusion Act",
             "head tax"
           ],
           "criteria": [
-            "Two pushes, and two things steam and rails changed.",
+            "Two pushes, and how steam and rails changed where people went and their return.",
             "Who chose, how an indentured worker was not fully free, and who was forced.",
             "One new role at home, and one thing that did not change.",
             "One enclave, one example of prejudice, and what one law did."
@@ -12680,7 +12676,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
             "I can explain how migration changed the places people left and the places they reached: new roles for women, ethnic enclaves, prejudice, and laws that tried to keep migrants out."
           ],
           "successCriteria": [
-            "I can explain the push from Ireland and from one other place, name two things steamships and railways changed, and give one group that chose to go and two that were not fully free.",
+            "I can explain the push from Ireland and from one other place, say how steam and rails changed where people went and whether they came back, and give one group that chose to go and two that were not fully free.",
             "I can name one new role a woman took on at home and one thing that stayed the same, describe one enclave (the need it met and the culture it carried), and give one example of prejudice and one law."
           ]
         },
@@ -12688,7 +12684,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "10",
           "module": "Checkpoint 2",
           "label": "Module 10, Checkpoint 2",
-          "prompt": "How much did migration matter, compared with the other effects of imperialism between 1750 and 1900? Choose ONE other effect to set beside it: new rulers, the world economy, or pushback. (1) Make a claim. Say which of the two mattered more, and name your yardstick: how many, how long, or how deep. You may use this frame: \"While imperialism had many effects, including ___, the most significant was ___ because ___.\" (2) Explain why ONE group moved and ONE change that caused in the place they left or the place they reached, and measure the change with your yardstick. (3) Give ONE specific piece of evidence for the other effect, measured with the same yardstick. (4) Give ONE piece of evidence that argues against your claim, and rewrite the claim so it fits all your evidence.",
+          "prompt": "How much did migration matter, compared with the other effects of imperialism between 1750 and 1900? Choose ONE other effect to set beside it: new rulers, the world economy, or pushback. (1) Make a claim. Say which of the two mattered more, and name your yardstick: how many, how long, or how deep. You may use this frame: \"While imperialism had many effects, including ___, the most significant was ___ because ___.\" (2) Explain why ONE group moved and ONE change their move caused in the place they left or the place they reached, and measure that change with your yardstick. (3) Give ONE specific piece of evidence for the other effect, measured with the same yardstick. (4) Give ONE piece of evidence that argues against your claim, and rewrite the claim so it fits all your evidence.",
           "skill": "",
           "skills": [],
           "skillRaw": "",
@@ -12701,7 +12697,6 @@ window.BEHISTORICAL_SKILLS_MAP = {
             "how long",
             "how deep",
             "millions",
-            "decades",
             "decisions",
             "families",
             "wives",
@@ -12712,15 +12707,13 @@ window.BEHISTORICAL_SKILLS_MAP = {
             "Congo",
             "Africa",
             "world economy",
-            "Argentina",
             "China",
             "tariffs",
             "pushback",
             "Adwa",
             "1857",
             "Congress",
-            "although",
-            "but"
+            "although"
           ],
           "criteria": [
             "A claim that ranks the two effects and names a yardstick.",
@@ -12785,7 +12778,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "02",
           "module": "First & 10, Question 3",
           "label": "Module 02, First & 10, Question 3",
-          "prompt": "Using Section 6, choose ONE of these: new rulers, or the world economy built around the factories. Measure it with TWO of the three yardsticks, using a fact for each.",
+          "prompt": "Using Sections 6 and 7, choose ONE of these: new rulers, or the world economy built around the factories. Measure it with TWO of the three yardsticks, using a fact for each.",
           "skill": "Argumentation",
           "skills": [
             "Argumentation"
@@ -12801,7 +12794,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "01",
           "module": "Map & Geography Check",
           "label": "Module 01, Map & Geography Check",
-          "prompt": "Choose one blue arrow and one arrow of another color. For each, who moved, and who decided? Then find arrow 3, which crosses the Pacific to San Francisco: what stands at the end of it on this map, and in which years was it built?",
+          "prompt": "Choose one blue arrow and one arrow of another color. For each, who moved, and who decided? Then find arrow 3, which crosses the Pacific to San Francisco: which grey area does it reach, and what years are written on that area?",
           "skill": "",
           "skills": [],
           "skillRaw": "",
@@ -12815,7 +12808,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "08",
           "module": "Primary Source",
           "label": "Module 08, Primary Source",
-          "prompt": "Find one benefit and one detriment in Naoroji's list. Which effect of imperialism does each one belong to: new rulers, a world economy built around the factories, pushback, or people on the move? Naoroji weighs British rule three ways: morally, politically and materially. By which one does he judge it most harshly? Quote the words that show it. Naoroji's list says nothing about the more than a million Indians who left under contracts. How does his purpose, to argue that British rule was taking India's wealth, help explain what he put in? If you added migration to his list, would you put it under benefits, detriments or both? Say why, with one fact from today.",
+          "prompt": "Find one benefit and one detriment in Naoroji's list. Which effect of imperialism does each one belong to: new rulers, a world economy built around the factories, pushback, or people on the move? Naoroji weighs British rule three ways: morally, politically and materially. By which one does he judge it most harshly? Quote the words that show it. Naoroji's list says nothing about the Indians who were leaving under contracts. How does his purpose, to argue that British rule was taking India's wealth, help explain what he put in and what he left out? If you added migration to his list, would you put it under benefits, detriments or both? Say why, with one fact from today.",
           "skill": "",
           "skills": [],
           "skillRaw": "",

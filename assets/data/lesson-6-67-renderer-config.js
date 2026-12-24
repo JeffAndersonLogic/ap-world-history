@@ -109,7 +109,7 @@
         lesson.successCriteria[0].criteria,
         lesson.successCriteria[1].criteria
       ],
-      prompt: "(1) Explain what pushed people out of Ireland and out of ONE other place. Then list TWO things steamships and railways changed about migration. (2) Name ONE group that chose to go and the work they went for. Then explain what an indentured worker agreed to and ONE way that worker was not fully free, and name ONE other group that was forced to move. (3) Explain who usually left and who usually stayed. Then give ONE new role a woman took on in Sicily or Taishan, and ONE thing that did not change. (4) Choose ONE ethnic enclave: what need did it meet, and what culture did it carry? Then give ONE example of prejudice against migrants and ONE law, and say what the law did.",
+      prompt: "(1) Explain what pushed people out of Ireland and out of ONE other place. Then explain how steamships and railways changed where migrants went AND whether they came back. (2) Name ONE group that chose to go and the work they went for. Then explain what an indentured worker agreed to and ONE way that worker was not fully free, and name ONE other group that was forced to move. (3) Explain who usually left and who usually stayed. Then give ONE new role a woman took on in Sicily or Taishan, and ONE thing that did not change. (4) Choose ONE ethnic enclave: what need did it meet, and what culture did it carry? Then give ONE example of prejudice against migrants and ONE law, and say what the law did.",
       responseType: "Checkpoint 1",
       skill: "Causation",
       terms: [
@@ -121,11 +121,8 @@
         "railway",
         "cities",
         "return",
-        "chose",
-        "work",
         "indentured",
         "contract",
-        "five years",
         "fined",
         "jailed",
         "enslaved",
@@ -137,14 +134,13 @@
         "decisions",
         "enclave",
         "association",
-        "temple",
         "Hosay",
         "prejudice",
         "Exclusion Act",
         "head tax"
       ],
       focus: [
-        "Two pushes, and two things steam and rails changed.",
+        "Two pushes, and how steam and rails changed where people went and their return.",
         "Who chose, how an indentured worker was not fully free, and who was forced.",
         "One new role at home, and one thing that did not change.",
         "One enclave, one example of prejudice, and what one law did."
@@ -160,7 +156,7 @@
       successCriteria: [
         lesson.successCriteria[2].criteria
       ],
-      prompt: "How much did migration matter, compared with the other effects of imperialism between 1750 and 1900? Choose ONE other effect to set beside it: new rulers, the world economy, or pushback. (1) Make a claim. Say which of the two mattered more, and name your yardstick: how many, how long, or how deep. You may use this frame: \"While imperialism had many effects, including ___, the most significant was ___ because ___.\" (2) Explain why ONE group moved and ONE change that caused in the place they left or the place they reached, and measure the change with your yardstick. (3) Give ONE specific piece of evidence for the other effect, measured with the same yardstick. (4) Give ONE piece of evidence that argues against your claim, and rewrite the claim so it fits all your evidence.",
+      prompt: "How much did migration matter, compared with the other effects of imperialism between 1750 and 1900? Choose ONE other effect to set beside it: new rulers, the world economy, or pushback. (1) Make a claim. Say which of the two mattered more, and name your yardstick: how many, how long, or how deep. You may use this frame: \"While imperialism had many effects, including ___, the most significant was ___ because ___.\" (2) Explain why ONE group moved and ONE change their move caused in the place they left or the place they reached, and measure that change with your yardstick. (3) Give ONE specific piece of evidence for the other effect, measured with the same yardstick. (4) Give ONE piece of evidence that argues against your claim, and rewrite the claim so it fits all your evidence.",
       responseType: "Checkpoint 2",
       skill: "Causation",
       terms: [
@@ -171,7 +167,6 @@
         "how long",
         "how deep",
         "millions",
-        "decades",
         "decisions",
         "families",
         "wives",
@@ -182,15 +177,13 @@
         "Congo",
         "Africa",
         "world economy",
-        "Argentina",
         "China",
         "tariffs",
         "pushback",
         "Adwa",
         "1857",
         "Congress",
-        "although",
-        "but"
+        "although"
       ],
       focus: [
         "A claim that ranks the two effects and names a yardstick.",
@@ -216,7 +209,7 @@
         "Population of Ireland, census of 1851: 6,552,385"
       ],
       alt: "Text plate. Population of Ireland, census of 1841: 8,175,124. Population of Ireland, census of 1851: 6,552,385.",
-      caption: "Ireland's official census counted everyone in the country every ten years. The potato blight struck in 1845 and came back year after year until about 1852.",
+      caption: "Ireland's official census counted everyone in the country every ten years. The potato blight struck in 1845 and came back in most of the years until about 1852.",
       prompt: "How many fewer people lived in Ireland in 1851 than in 1841? The census counts people; it does not say why they are gone. What two things happened to the missing people, and what other evidence would you need to know how many of each?"
     },
     {
@@ -246,7 +239,7 @@
       sourceUrl: "https://commons.wikimedia.org/wiki/File:Chineseexclusionact.JPG",
       alt: "A handwritten page under a printed heading, “Congress of the United States, At the First Session”. The title reads “An Act To execute certain treaty stipulations relating to Chinese.” The text begins “Whereas, In the opinion of the Government of the United States the coming of Chinese laborers to this country endangers the good order of certain localities within the territory thereof” and goes on to sections 1, 2 and the start of 3.",
       caption: "The first page of the act as Congress passed it, kept by the National Archives. Its first section stops Chinese laborers from coming for ten years. Section 2 fines a ship's captain who brings one. Section 3 lets laborers who were already in the country stay.",
-      prompt: "Read the first lines after \"Whereas\". What reason does the law give for stopping Chinese laborers? What does it say is in danger? What does the law not say about who the laborers were or why they came?"
+      prompt: "Read the first lines after \"Whereas\". What reason does the law give for stopping Chinese laborers? What does it say is in danger? What reasons might a Chinese worker have had for coming that this page never mentions?"
     },
     {
       title: "A new ruler for India",
@@ -264,10 +257,10 @@
       label: "Encyclopedia · “Congo Free State,” Encyclopaedia Britannica, 11th edition (1910 to 1911)",
       sourceText: [
         "“The principal industry is the collection of caoutchouc ... from the rubber vines, which exist in seemingly inexhaustible quantities. The value of the rubber exported, which in 1886 was only £6000, had risen in 1900 to £1,158,000.”",
-        "“... in 1891 ... a secret decree was issued ... reserving to the state the monopoly of ivory and rubber ...”"
+        "“... in 1891 ... a secret decree ... reserving to the state the monopoly of ivory and rubber in the ‘vacant lands’ ...”"
       ],
-      alt: "Text plate. “Congo Free State,” Encyclopaedia Britannica, 11th edition, 1910 to 1911: “The principal industry is the collection of caoutchouc ... from the rubber vines, which exist in seemingly inexhaustible quantities. The value of the rubber exported, which in 1886 was only £6000, had risen in 1900 to £1,158,000.” And: “... in 1891 ... a secret decree was issued ... reserving to the state the monopoly of ivory and rubber ...”",
-      caption: "Caoutchouc (say “COW-chook”) is raw rubber. The Congo Free State was ruled by King Leopold II of Belgium as his own state until 1908. A monopoly means only the state could take and sell the rubber.",
+      alt: "Text plate. “Congo Free State,” Encyclopaedia Britannica, 11th edition, 1910 to 1911: “The principal industry is the collection of caoutchouc ... from the rubber vines, which exist in seemingly inexhaustible quantities. The value of the rubber exported, which in 1886 was only £6000, had risen in 1900 to £1,158,000.” And: “... in 1891 ... a secret decree ... reserving to the state the monopoly of ivory and rubber in the ‘vacant lands’ ...”",
+      caption: "Caoutchouc (say “COW-chook”) is raw rubber. The Congo Free State was ruled by King Leopold II of Belgium as his own state until 1908. A monopoly means only the state could take and sell the rubber there. It called land “vacant” if it said no one lived on it or farmed it.",
       prompt: "By about how many times did the value of Congo rubber exports grow between 1886 and 1900? Which two effects of imperialism does this card show at once? The encyclopedia gives a value in pounds: what does that number measure, and what does it leave out about the people who gathered the rubber?"
     }
   ];

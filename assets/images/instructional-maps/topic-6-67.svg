@@ -76,7 +76,7 @@
   </g>
 
   <g id="highlights">
-    <ellipse cx="364.4" cy="286.1" rx="75.6" ry="38.9" fill="#9FB0AE" fill-opacity="0.5" stroke="#4E6260" stroke-width="4"/>
+    <ellipse cx="344.4" cy="283.3" rx="100.0" ry="38.9" fill="#9FB0AE" fill-opacity="0.5" stroke="#4E6260" stroke-width="4"/>
     <ellipse cx="337.8" cy="183.3" rx="75.6" ry="25.0" fill="#9FB0AE" fill-opacity="0.5" stroke="#4E6260" stroke-width="4"/>
     <ellipse cx="935.6" cy="660.0" rx="14.2" ry="14.4" fill="#9FB0AE" fill-opacity="0.5" stroke="#4E6260" stroke-width="4"/>
     <ellipse cx="1395.6" cy="638.9" rx="84.4" ry="50.0" fill="#9FB0AE" fill-opacity="0.5" stroke="#4E6260" stroke-width="4"/>
@@ -103,9 +103,11 @@
     <path class="flow" d="M799.6,213.9 C813.0,289.4 805.9,590.3 880.0,666.7 C954.1,743.1 1148.1,668.6 1244.4,672.2 C1340.7,675.8 1422.2,685.6 1457.8,688.3" stroke-dasharray="18 13" style="stroke:#6B4A5A" marker-end="url(#arrow-plum)"/>
     <circle class="badge" cx="1053.9" cy="696.7" r="17" style="fill:#6B4A5A"/>
     <text class="badgenum" x="1053.9" y="703.7" text-anchor="middle">7</text>
+    <path class="flow" d="M0.0,316.7 Q117.4,290.2 237.8,292.2" stroke-dasharray="18 13" style="stroke:#3E5878" marker-end="url(#arrow-sky)"/>
+    
   </g>
   <g id="region-labels">
-    <text class="region halo" x="400.4" y="315.0" text-anchor="middle" fill="#1A1C1D"><tspan x="400.4" dy="0">U.S. 1875, 1882</tspan></text>
+    <text class="region halo" x="308.4" y="348.2" text-anchor="middle" fill="#1A1C1D"><tspan x="308.4" dy="0">U.S. 1875, 1882</tspan></text>
     <text class="region halo" x="337.8" y="158.3" text-anchor="middle" fill="#1A1C1D"><tspan x="337.8" dy="0">Canada 1885</tspan></text>
     <text class="region halo" x="1015.8" y="655.0" text-anchor="start" fill="#1A1C1D"><tspan x="1015.8" dy="0">Natal 1897</tspan></text>
     <text class="region halo" x="1395.6" y="726.9" text-anchor="middle" fill="#1A1C1D"><tspan x="1395.6" dy="0">Australia 1855,</tspan><tspan x="1395.6" dy="25">1901</tspan></text>

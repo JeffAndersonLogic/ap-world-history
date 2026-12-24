@@ -49,3 +49,31 @@ Surface codes: **F10** First & 10; **LD** lesson data; **RC** renderer config; *
 
 ## Review findings
 
+
+### Pass 1, 2026-12-24 (16 page findings, 7 history findings)
+
+| # | Finding | Disposition |
+|---|---|---|
+| P1 | The BeInTheRoom answers the Skill Builder (the law kept wives from joining husbands) | REJECTED: the Skill Builder is Module 05 and required; the scenario is Module 09, optional, and comes after it. It belongs to 6.7 and is not edited here |
+| P2 | Primary Source question 3: "more than a million Indians" is the total to 1917; Naoroji wrote in 1871 | FIXED: "the Indians who were leaving"; "what he put in and what he left out" |
+| P3 | Checkpoint 1 shows a target about cities and return, but asks only for "two things" steam changed | FIXED: the prompt, success criterion 1 and the checklist all ask where people went and whether they came back |
+| P4 | The map's arrow 3 stopped at the right edge; the grey area did not reach San Francisco; the question was a riddle | FIXED: the arrow arrives from the left edge, the area covers California, and the question is plain |
+| P5, H4, H5 | Slide 19: "Two villages" (a town and a county); "1880s on" (men left Taishan from the 1850s) | FIXED: "Two places"; "1850s on" |
+| P6 | The board's "Most of all" and "Deepest" rank effects above the row students must fill | FIXED: "of these three" |
+| P7 | Reading: "a procession of mourning, the Muslim month of Muharram" | FIXED |
+| P8 | Question 3 points to Section 6 only; the depth fact is in Section 7 | FIXED: Sections 6 and 7 |
+| P9 | Exclusion Act card asks what the law "does not say", but students see one page of it | FIXED: "that this page never mentions" |
+| P10 | Checkpoint 2: "ONE change that caused in" | FIXED |
+| P11 | Slide 28's "Built states" picture shows Sokoto, which did not answer empire | FIXED: the Mahdist scene from 6.3 |
+| P12 | The world economy is called both a cause and an effect of imperialism | FIXED on slide 24: factories came first, then empire widened the world economy |
+| P13 | Slide 1's note says the reading covers Hawaii | FIXED: the reading now has a sentence on Japanese workers going home from Hawaii (KC-5.4.I.B) |
+| P14 | Slide 30's notes say red ink; the added words are blue | FIXED |
+| P15 | Slide 22: "A law names one people: 1882" | FIXED: the Chinese Exclusion Act is named |
+| P16 | "all from this unit", then Haiti | FIXED |
+| H1 | Slide 17 says Indian migrants went "on indenture contracts"; most did not | FIXED: the row is "Indian contract workers" |
+| H2 | Sutera's men left mostly after 1900, not flagged | FIXED in the reading, lecture card 5 and slide 18 (Reeder; 6.7 ledger pass 4) |
+| H3 | Wives "bought or built" houses alone reads as all of them | NARROWED to "some" on every surface. Reeder, p. 380 (6.7 ledger): over 75 percent bought or built a house, 1900 to 1920, but not always while the husband was away |
+| H6 | The blight did not strike every year (1847 was light) | FIXED in the reading and on the census card |
+| H7 | Slide 18's listen-for calls handling money new | FIXED: "Big purchases" |
+
+The history reviewer could not open Reeder's article (the host is blocked here). The Sutera claims rest on the page-cited reading of it in `docs/TOPIC-6-7-CLAIM-LEDGER.md`, passes 1, 3 and 4.

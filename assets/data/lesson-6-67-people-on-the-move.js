@@ -57,7 +57,7 @@ window.BEHISTORICAL_LESSON = {
   ],
   successCriteria: [
     {
-      criteria: "I can explain the push from Ireland and from one other place, name two things steamships and railways changed, and give one group that chose to go and two that were not fully free.",
+      criteria: "I can explain the push from Ireland and from one other place, say how steam and rails changed where people went and whether they came back, and give one group that chose to go and two that were not fully free.",
       kc: "KC-5.4.I; KC-5.4.I.B; KC-5.4.II.A; KC-5.4.II.B",
       theme: "Humans and the Environments; Economic Systems"
     },
@@ -260,7 +260,7 @@ window.BEHISTORICAL_LESSON = {
         title: "The Place They Left",
         bullets: [
           "**Migrants tended to be men.** In 1890 there were more than 25 Chinese men in the United States for every Chinese woman. *Tended* matters: Irish women left in about the same numbers as Irish men.",
-          "**Sicily:** in the town of Sutera, wives had always handled the everyday money. While their husbands were in America they also made the big decisions alone, such as buying or building a house with the **remittances** (money sent home), and dealt with officials themselves.",
+          "**Sicily:** in the town of Sutera, wives had always handled the everyday money. While their husbands were in America they also made the big decisions alone, with the **remittances** (money sent home), and dealt with officials themselves. Some bought or built a house on their own. (Most of Sutera's men left just after 1900.)",
           "**Taishan:** \"Gold Mountain wives\" in southern China ran households, often for decades, while their husbands worked in California.",
           "**The limit:** the money still came from the men, and most Taishan wives still lived in their husbands' families."
         ],
@@ -323,7 +323,7 @@ window.BEHISTORICAL_LESSON = {
     sourceUrl: "../assets/images/instructional-maps/topic-6-67.svg",
     caption: "BeHistorical reference map. Seven numbered arrows join a place people left to a place they went; the color says who decided. Grey areas passed laws against Asian migrants, in the years shown. Arrows are not routes, and places are approximate.",
     intro: "Start with the color of each arrow. Blue: the migrants chose. Bronze: they went under a contract. Plum: they were forced. Then find the grey areas, where governments passed laws to keep migrants out, and the two dots marked \"wives stayed\".",
-    prompt: "Choose one blue arrow and one arrow of another color. For each, who moved, and who decided? Then find arrow 3, which crosses the Pacific to San Francisco: what stands at the end of it on this map, and in which years was it built?"
+    prompt: "Choose one blue arrow and one arrow of another color. For each, who moved, and who decided? Then find arrow 3, which crosses the Pacific to San Francisco: which grey area does it reach, and what years are written on that area?"
   },
   first10: {
     title: "First & 10: People on the Move, and What Mattered Most",
@@ -351,7 +351,7 @@ window.BEHISTORICAL_LESSON = {
     questions: [
       "Find one benefit and one detriment in Naoroji's list. Which effect of imperialism does each one belong to: new rulers, a world economy built around the factories, pushback, or people on the move?",
       "Naoroji weighs British rule three ways: morally, politically and materially. By which one does he judge it most harshly? Quote the words that show it.",
-      "Naoroji's list says nothing about the more than a million Indians who left under contracts. How does his purpose, to argue that British rule was taking India's wealth, help explain what he put in? If you added migration to his list, would you put it under benefits, detriments or both? Say why, with one fact from today."
+      "Naoroji's list says nothing about the Indians who were leaving under contracts. How does his purpose, to argue that British rule was taking India's wealth, help explain what he put in and what he left out? If you added migration to his list, would you put it under benefits, detriments or both? Say why, with one fact from today."
     ]
   },
   beSurreal: {

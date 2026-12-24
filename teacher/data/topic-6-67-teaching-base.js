@@ -424,7 +424,7 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       "id": "taishan",
-      "label": "Two villages, the same new job.",
+      "label": "Two places, the same new job.",
       "minutes": 1,
       "slide": 19,
       "range": "38-39",
@@ -616,7 +616,7 @@ window.BEHISTORICAL_TEACHING = {
           "CED pp. 121 to 124 (scripts/lib/ced-source/unit-6.js). Topic 6.6, learning objectives F and G: the environmental and the economic factors that contributed to patterns of migration; Key Concepts KC-5.4.I, KC-5.4.I.B, KC-5.4.II.A and KC-5.4.II.B; skill 5.B. Topic 6.7, learning objective H: how and why new patterns of migration affected society; Key Concepts KC-5.4.III.A, B and C; skill 5.B. Topic 6.8, learning objective I: the relative significance of the effects of imperialism; the four review Key Concepts; skill 6.D. All three topics carry the reasoning process Causation.",
           "What joins them: the journey. Part one asks why people went and who decided. Part two visits both ends. Part three sets migration beside new rulers, the world economy and pushback, and asks how much it mattered. Story: docs/TOPIC-6-67-STORY-DRAFT.md.",
           "Left for students on purpose. The Skill Builder asks how American laws relate to the wives of Taishan, so the slides do not say it: if a student sees the link early, tell them to save it. The board in section V leaves the row for people on the move empty, because Checkpoint 2 asks students to measure migration themselves.",
-          "Cut for time and kept on the original decks: Hawaii, the Chinese contract workers in Cuba and Peru, the convict ships, the dictation test, the cloth bazaar and the Congo rubber post. The reading tells the first four in a sentence or two.",
+          "Cut for time and kept on the original decks: Hawaii, the Chinese contract workers in Cuba and Peru, the convict ships, the dictation test, the cloth bazaar and the Congo rubber post. The reading gives each of the first four a sentence or two (its \"language test\" is the dictation test).",
           "Pictures: the Hosay photograph and the Berlin Conference engraving are real. The other scenes are AI-generated reconstructions, labeled on their slides; they are never evidence."
         ],
         "ask": "What is the one sentence I want every student to leave with?",
@@ -1376,9 +1376,9 @@ window.BEHISTORICAL_TEACHING = {
             "response": "More than **25** Chinese men for every Chinese woman in the United States, 1890"
           },
           {
-            "name": "Indians",
+            "name": "Indian contract workers",
             "label": "Who left",
-            "priority": "Mostly men, on indenture contracts",
+            "priority": "Mostly men",
             "responseLabel": "The evidence",
             "response": "A rule of **40 women for every 100 men**: few had been going"
           },
@@ -1436,7 +1436,7 @@ window.BEHISTORICAL_TEACHING = {
           {
             "job": "Houses",
             "before": "Land, not houses, showed a man's wealth",
-            "after": "A house **she bought or built** showed her standing"
+            "after": "A house **bought or built** showed **her** standing"
           },
           {
             "job": "Officials",
@@ -1457,32 +1457,32 @@ window.BEHISTORICAL_TEACHING = {
         ],
         "land": [
           "KC-5.4.III.A is about the place migrants left, not the place they reached. The women in it are the wives, mothers and daughters who stayed.",
-          "A historian who studied one Sicilian town, Sutera, found that wives had always handled the family's everyday money; with their husbands in America they also made the big decisions alone, bought or built houses, and went to the town officials themselves.",
+          "A historian who studied one Sicilian town, Sutera, found that wives had always handled the family's everyday money; with their husbands in America they also made the big decisions alone and went to the town officials themselves, and some bought or built a house on their own.",
           "The bottom line matters as much as the swap: these were new roles, but the money still came from the men abroad, and in Taishan most wives also lived inside their husbands' families."
         ],
         "ask": "Which of these jobs do you think changed a wife's life the most, and why?",
-        "listenFor": "Any job with a reason. Money and dealing with officials took women into public life they had not been part of before."
+        "listenFor": "Any job with a reason. Big purchases and dealing with officials took women into public life they had not been part of before."
       },
-      "footer": "One town, studied by one historian. Most of its men **came home again**."
+      "footer": "One town, studied by one historian. Most of its men left **just after 1900**, and most **came home again**."
     },
     {
       "phase": "taishan",
       "kind": "balance",
       "eyebrow": "III · The Place They Left · Gold Mountain Wives",
       "kc": "KC-5.4.III.A",
-      "title": "Two villages, the same new job.",
+      "title": "Two places, the same new job.",
       "template": {
         "job": "Run the home",
         "left": {
           "tag": "Italy",
           "name": "Sutera, Sicily",
           "when": "1880 to 1920",
-          "text": "Wives bought or built houses on their own and faced officials while men were away."
+          "text": "Wives made big decisions alone and faced officials while men were away. Some bought or built a house."
         },
         "right": {
           "tag": "China",
           "name": "Taishan, Guangdong",
-          "when": "1880s on",
+          "when": "1850s on",
           "text": "\"Gold Mountain wives\" raised the children and ran households, often for decades."
         },
         "claimLabel": "New roles, with limits",
@@ -1500,10 +1500,10 @@ window.BEHISTORICAL_TEACHING = {
         "land": [
           "Taishan (then called Xinning), a county in Guangdong near Canton, sent many of the Chinese who went to California. Villagers called California \"Gold Mountain\", and the wives who stayed behind \"Gold Mountain wives.\"",
           "A man might come home for a visit every few years, father a child, and leave again. His wife raised the children and ran the household, often for decades, on money he sent home. Why did she not go with him? Leave that question open: the Skill Builder asks students to work it out from the reading.",
-          "Put the two villages side by side: the same new job, held by women in two societies with almost nothing else in common. And the same limit: these were new roles paid for with money from abroad. In Taishan most wives also lived with their husbands' parents and answered to them."
+          "Put the two places side by side: the same new job, held by women in two societies with almost nothing else in common. And the same limit: these were new roles paid for with money from abroad. In Taishan most wives also lived with their husbands' parents and answered to them."
         ],
         "ask": "What changed for these women, and what did not?",
-        "listenFor": "They made big decisions alone, bought or built houses and faced officials; they still depended on his money, and in Taishan they lived in the husband's family."
+        "listenFor": "They made big decisions alone and faced officials; they still depended on his money, and in Taishan they lived in the husband's family."
       }
     },
     {
@@ -1631,7 +1631,7 @@ window.BEHISTORICAL_TEACHING = {
           },
           {
             "label": "Laws",
-            "text": "A law names one people: 1882."
+            "text": "1882: the **Chinese Exclusion Act** names one people."
           }
         ]
       },
@@ -1732,7 +1732,7 @@ window.BEHISTORICAL_TEACHING = {
       "eyebrow": "V · One Effect of Four · Tied Together",
       "kc": "KC-5.4",
       "title": "Migration was one effect of four.",
-      "footer": "**Pushback** answered the new rulers. The economy **helped set off** the rest; it was not the only cause.",
+      "footer": "**Pushback** answered the new rulers. Factories came first; then empire **widened** the world economy.",
       "template": {
         "centerLabel": "The chain",
         "center": "The world economy helped set off the others.",
@@ -1766,7 +1766,7 @@ window.BEHISTORICAL_TEACHING = {
         "land": [
           "The turn of the lesson. Until now: why people moved, and what it changed. From here: how much did it matter, next to everything else imperialism changed? That is Topic 6.8.",
           "Go around the loop. Factories wanted raw materials and buyers (KC-5.1). States and companies took land and set the terms to get them (KC-5.2). Plantations and mines pulled migrants, many of them indentured (KC-5.4), and their work fed the factories again. Pushback (KC-5.3) is off the loop: conquest provoked resistance.",
-          "The economy helped set off the others. Other causes mattered too: rivalry between states, and the ideas of Topic 6.1."
+          "Factories came first, so they are one cause of empire; then empire widened the world economy, which makes that wider economy an effect as well. Other causes mattered too: rivalry between states, and the ideas of Topic 6.1."
         ],
         "ask": "Where does migration sit on this loop: is it a cause, an effect, or both?",
         "listenFor": "Both: plantations and mines pulled migrants, and their work fed the factories.",
@@ -1963,7 +1963,7 @@ window.BEHISTORICAL_TEACHING = {
           "Broke: the Xhosa Cattle-Killing"
         ],
         "land": [
-          "The three pictures are AI reconstructions students saw in Topic 6.3: the Ethiopian army near Adwa, scholars in Hausaland in the 1820s, and the first Indian National Congress in Bombay. Each is labeled on the slide, and each is a scene, not evidence.",
+          "The three pictures are AI reconstructions students saw in Topic 6.3: the Ethiopian army near Adwa, the Mahdi's followers by the Nile in the 1880s, and the first Indian National Congress in Bombay. Each is labeled on the slide, and each is a scene, not evidence.",
           "Empires pushed, and people pushed back. KC-5.3 begins with the revolutions of Unit 5, such as Haiti's; in Unit 6 the College Board places anticolonial movements and rebellions under it (KC-5.3.III.D and III.E), so pushback is an effect with results of its own. Ask of each response: what did it build, keep, change or break?",
           "Kept: at Adwa on 1 March 1896, the army of Emperor Menelik II defeated an Italian army, and Ethiopia stayed independent. Built: the Sokoto Caliphate in West Africa, the Zulu Kingdom, the Cherokee Nation with its written constitution of 1827, and the Mahdist state in Sudan, 1885 to 1898. Not all of these answered empire: Sokoto (a jihad against the Hausa kings, from 1804) and the Zulu Kingdom grew mostly from causes of their own, before European rule reached them; the Cherokee and the Mahdist state did answer outside pressure. Asked: in December 1885, 72 delegates met in Bombay as the Indian National Congress, which in the next century would lead India's movement for independence.",
           "Broke: some movements followed religious hope and broke the people who tried them, as the Xhosa Cattle-Killing did in 1856 and 1857. Changed: the rising of 1857 failed, and in 1858 Parliament ended the East India Company's rule."
@@ -2011,7 +2011,7 @@ window.BEHISTORICAL_TEACHING = {
               {
                 "level": 4,
                 "top": true,
-                "text": "**Deepest** where conquest came: laws, taxes, borders"
+                "text": "**Deepest of these three** where conquest came: laws, taxes, borders"
               }
             ]
           },
@@ -2022,7 +2022,7 @@ window.BEHISTORICAL_TEACHING = {
               {
                 "level": 4,
                 "top": true,
-                "text": "**Most of all**, even China and Argentina"
+                "text": "**Most of these three**: even China and Argentina"
               },
               {
                 "level": 3,
@@ -2156,10 +2156,10 @@ window.BEHISTORICAL_TEACHING = {
           "Longer is stronger here"
         ],
         "land": [
-          "This is skill 6.D, done in the open. Start from the first claim, with the red ink covered: \"The most significant effect of imperialism was a new world economy, because it reached the most people.\" It is a claim, not a fact. The red ink shows the moves; it is not in the College Board's frame on purpose, so students build their own claim about migration in Checkpoint 2.",
+          "This is skill 6.D, done in the open. Start from the first claim, with the blue text covered: \"The most significant effect of imperialism was a new world economy, because it reached the most people.\" It is a claim, not a fact. The blue text shows the moves; it is not in the College Board's frame on purpose, so students build their own claim about migration in Checkpoint 2.",
           "Corroborate (mark 1): find other evidence that agrees, from other places. The economy reached China and Argentina, which kept their own governments, and Egypt, the Niger Delta and the Congo on another continent. The claim holds across several regions.",
           "Qualify (mark 2): find the evidence that argues back, and limit the claim to fit it. Reaching people is not the same as ruling them. Where conquest came, as in the Congo and India, new rulers went deeper: they decided the laws and the taxes, and in the Congo they forced the work. And the gains went only \"for some.\"",
-          "Modify (mark 3): rewrite the claim so it fits all the evidence, and name the yardstick (how many people it reached). Read the red-ink version aloud. It is longer, and it is stronger, because it says what the evidence says, including the part that argued back. The CED's 6.D asks for exactly this: a complex argument that uses diverse and alternative evidence."
+          "Modify (mark 3): rewrite the claim so it fits all the evidence, and name the yardstick (how many people it reached). Read the revised version aloud. It is longer, and it is stronger, because it says what the evidence says, including the part that argued back. The CED's 6.D asks for exactly this: a complex argument that uses diverse and alternative evidence."
         ],
         "ask": "The new claim is longer. Why is it stronger, not just wordier?",
         "listenFor": "Because it answers the evidence that argued back instead of ignoring it, so someone who brings up the Congo cannot knock it down."

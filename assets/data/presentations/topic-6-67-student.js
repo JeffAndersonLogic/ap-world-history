@@ -494,9 +494,9 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "response": "More than **25** Chinese men for every Chinese woman in the United States, 1890"
           },
           {
-            "name": "Indians",
+            "name": "Indian contract workers",
             "label": "Who left",
-            "priority": "Mostly men, on indenture contracts",
+            "priority": "Mostly men",
             "responseLabel": "The evidence",
             "response": "A rule of **40 women for every 100 men**: few had been going"
           },
@@ -514,7 +514,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "role-swap",
       "eyebrow": "III · The Place They Left · Sutera, Sicily",
       "title": "When the husband went to America, who did his jobs?",
-      "footer": "One town, studied by one historian. Most of its men **came home again**.",
+      "footer": "One town, studied by one historian. Most of its men left **just after 1900**, and most **came home again**.",
       "kc": "KC-5.4.III.A",
       "template": {
         "place": "Sutera, Sicily, 1880 to 1920",
@@ -536,7 +536,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "job": "Houses",
             "before": "Land, not houses, showed a man's wealth",
-            "after": "A house **she bought or built** showed her standing"
+            "after": "A house **bought or built** showed **her** standing"
           },
           {
             "job": "Officials",
@@ -551,7 +551,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
     {
       "kind": "balance",
       "eyebrow": "III · The Place They Left · Gold Mountain Wives",
-      "title": "Two villages, the same new job.",
+      "title": "Two places, the same new job.",
       "kc": "KC-5.4.III.A",
       "template": {
         "job": "Run the home",
@@ -559,12 +559,12 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "tag": "Italy",
           "name": "Sutera, Sicily",
           "when": "1880 to 1920",
-          "text": "Wives bought or built houses on their own and faced officials while men were away."
+          "text": "Wives made big decisions alone and faced officials while men were away. Some bought or built a house."
         },
         "right": {
           "tag": "China",
           "name": "Taishan, Guangdong",
-          "when": "1880s on",
+          "when": "1850s on",
           "text": "\"Gold Mountain wives\" raised the children and ran households, often for decades."
         },
         "claimLabel": "New roles, with limits",
@@ -666,7 +666,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "Laws",
-            "text": "A law names one people: 1882."
+            "text": "1882: the **Chinese Exclusion Act** names one people."
           }
         ]
       }
@@ -726,7 +726,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "feedback-loop",
       "eyebrow": "V · One Effect of Four · Tied Together",
       "title": "Migration was one effect of four.",
-      "footer": "**Pushback** answered the new rulers. The economy **helped set off** the rest; it was not the only cause.",
+      "footer": "**Pushback** answered the new rulers. Factories came first; then empire **widened** the world economy.",
       "kc": "KC-5.4",
       "template": {
         "centerLabel": "The chain",
@@ -876,8 +876,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
             ],
             "visual": {
               "ai": true,
-              "url": "../assets/images/topics/6-3/sokoto-scholars-1820s.jpg",
-              "alt": "A historical reconstruction, AI-generated: under a thatched shade roof in a mud-brick compound in Hausaland, five Muslim scholars in white and indigo robes, most in white turbans, sit on woven mats: an old teacher explains, a young student writes on a wooden board, one copies a loose manuscript page and another reads a single leaf, with loose pages in tooled leather satchels, small ink pots, a reed pen and clay water jars, and a low flat-roofed earthen building with small pinnacles across the sandy yard",
+              "url": "../assets/images/topics/6-3/mahdist-army-sudan-1884.jpg",
+              "alt": "A historical reconstruction, AI-generated: a vast crowd of the Mahdi's followers in white tunics sewn with colored square patches and white caps stands on sandy ground by the Nile under plain white, yellow and green banners, with riders on camels and horses at the edges and date palms and mud-brick houses across the water, under a hot pale sky",
               "position": "50% 50%"
             }
           },
@@ -936,7 +936,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
               {
                 "level": 4,
                 "top": true,
-                "text": "**Deepest** where conquest came: laws, taxes, borders"
+                "text": "**Deepest of these three** where conquest came: laws, taxes, borders"
               }
             ]
           },
@@ -947,7 +947,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
               {
                 "level": 4,
                 "top": true,
-                "text": "**Most of all**, even China and Argentina"
+                "text": "**Most of these three**: even China and Argentina"
               },
               {
                 "level": 3,
