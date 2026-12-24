@@ -853,7 +853,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "On the dry coast of <strong>Peru</strong> it almost never rains, so the droppings of millions of seabirds, called <span class=\"kt\">guano</span>, piled up on offshore islands and dried. Guano is a powerful fertilizer, something spread on fields to make crops grow. From the 1840s Peru sold it to farmers in Britain and the United States, whose worn-out fields fed growing cities. Farther south, the rainless Atacama coast also held guano, and Chile took most of it from Peru and Bolivia in a war (1879 to 1884). In <strong>South Africa</strong>, diamonds lay in pipes of old volcanic rock, and miners rushed to Kimberley in 1871 to dig them for wealthy buyers in Britain and the rest of Europe."
+            "html": "On the dry coast of <strong>Peru</strong> it almost never rains, so the droppings of millions of seabirds, called <span class=\"kt\">guano</span>, piled up on offshore islands and dried. Guano is a powerful fertilizer, something spread on fields to make crops grow. From the 1840s Peru sold it to farmers in Britain, whose fields fed growing cities, and to farmers in the United States, who spread it on worn-out wheat, cotton and tobacco fields. Farther south, the rainless Atacama coast also held guano, and Chile took most of it from Peru and Bolivia in a war (1879 to 1884). In <strong>South Africa</strong>, diamonds lay in pipes of old volcanic rock, and miners rushed to Kimberley in 1871 to dig them for wealthy buyers in Britain and the rest of Europe."
           },
           {
             "type": "p",
@@ -903,7 +903,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "In 1839 the emperor's commissioner, <strong>Lin Zexu</strong>, seized more than 20,000 chests of opium at Canton and destroyed it. Britain sent warships. In the first of the <span class=\"kt\">Opium Wars</span> (1839 to 1842), British steam warships and guns beat China's war junks and forts. The <strong>Treaty of Nanjing</strong> (1842) opened five Chinese ports to British merchants, gave Hong Kong to Britain, made China pay $21 million, and promised a fixed, published <span class=\"kt\">tariff</span>, the tax a country charges on goods coming in or going out. A second treaty in 1843 set the tariffs low and let British subjects in China be tried in British courts. From 1856 to 1860 <strong>Britain and France</strong> fought China together and forced more: eleven more ports, and a legal opium trade."
+            "html": "In 1839 the emperor's commissioner, <strong>Lin Zexu</strong>, seized more than 20,000 chests of opium at Canton and destroyed it. Britain sent warships. In the first of the <span class=\"kt\">Opium Wars</span> (1839 to 1842), British steam warships and guns beat China's war junks and forts. The <strong>Treaty of Nanjing</strong> (1842) opened five Chinese ports to British merchants, gave Hong Kong to Britain, made China pay $21 million, and promised a fixed, published <span class=\"kt\">tariff</span>, the tax a country charges on goods coming in or going out. A second treaty in 1843 set the tariffs low and let British subjects in China be tried in British courts. In a second war (1856 to 1860) <strong>Britain, soon joined by France</strong>, fought China again and forced more: eleven more ports, and a legal opium trade."
           },
           {
             "type": "p",
@@ -922,7 +922,7 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "<strong>Argentina</strong> had been independent since 1816, and it sold more and more to Europe: wool and hides, and later beef and wheat. But Buenos Aires sat on a wide, shallow river, and big ships had to anchor about twelve miles out. In 1882 Argentina's Congress approved new docks, drawn by a British engineer and paid for with money raised in London through a British bank, Barings. They were built from 1887 to 1897. British companies also came to own many of Argentina's railways. Argentina's leaders invited the money, and its landowners grew rich. But the loans had to be repaid in London, and when the boom collapsed in 1890, Argentina's economy shrank by about a tenth in a year. <strong>Historians still argue whether this was empire.</strong>"
+            "html": "<strong>Argentina</strong> had been independent since 1816, and it sold more and more to Europe: wool and hides, and later beef and wheat. But Buenos Aires sat on a wide, shallow river, and big ships had to anchor about twelve miles out. In 1882 Argentina's Congress approved a plan for new docks. A British engineer designed them, and the money was raised in London through a British bank, Barings. They were built from 1887 to 1897. British companies also came to own many of Argentina's railways. Argentina's leaders invited the money, and its landowners grew rich. But the loans had to be repaid in London, and when the boom collapsed in 1890, Argentina's economy shrank by about a tenth in a year. <strong>Historians still argue whether this was empire.</strong>"
           },
           {
             "type": "p",
@@ -949,7 +949,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "<strong>Palm oil.</strong> African brokers ran the trade inland, but European firms owned the ships, and the oil was sold in Britain, above all in Liverpool. When prices fell in the 1880s, British firms wanted to buy straight from the producers. <strong>Jaja of Opobo</strong>, who had been enslaved as a boy and rose to become a broker-king, sold palm oil directly to buyers in Britain and taxed British traders. In 1887 a British official invited him to talks, seized him aboard a British ship, and had him sent into exile. When trade did not deliver the terms British firms wanted, force followed."
+            "html": "<strong>Palm oil.</strong> African brokers ran the trade inland, but European firms owned the ships, and the oil was sold in Britain, above all in Liverpool. When prices fell in the 1880s, British firms wanted to go inland and buy straight from the producers. <strong>Jaja of Opobo</strong> stood in the way. He had been enslaved as a boy and rose to become a broker-king. He controlled the trade inland, shipped oil to Britain himself, and taxed British traders. In 1887 a British official invited him to talks, seized him aboard a British ship, and had him sent into exile. When trade did not deliver the terms British firms wanted, force followed."
           },
           {
             "type": "p",
@@ -987,6 +987,260 @@ module.exports = {
         "skill": "Continuity and Change",
         "text": "Using Section 4 and one other section, explain one thing about world trade that continued from Unit 4 and one thing that changed between 1750 and 1900. Use one place from the reading as your example.",
         "placeholder": "One thing that continued was... One thing that changed was... For example, in..."
+      }
+    ],
+    "submitNote": "Organize your thinking here, submit your final work in Canvas.",
+    "navPrev": {
+      "href": "#",
+      "label": "&#8592; Map &amp; Geography"
+    },
+    "navNext": {
+      "href": "#",
+      "label": "Content Delivery &#8594;"
+    },
+    "lessonFile": "",
+    "padQuestionNumbers": true
+  },
+  "6.67": {
+    "topicKey": "6.67",
+    "title": "People on the Move, and What Mattered Most",
+    "sourceFile": "first-and-10-topic-6-67-people-on-the-move.html",
+    "unitDir": "unit-6",
+    "moduleBadge": "Module 02",
+    "moduleName": "First &amp; 10 Reading",
+    "readingEyebrow": "First &amp; 10 Reading",
+    "supportHeadings": {
+      "before": "The Story to Hold Onto",
+      "target": "Question for Today"
+    },
+    "showFooter": true,
+    "showFooterNote": false,
+    "titleHtml": "People on the Move, <em>and What Mattered Most</em>",
+    "deck": "Between 1750 and 1900 millions of people left home, more than ever before. Some chose to go. Some were tricked, sentenced or enslaved. This reading follows them from the village they left to the city or plantation they reached, asks what changed at both ends, and then asks a harder question: of everything empires and factories did to the world, what mattered most?",
+    "skillTags": [
+      "Causation",
+      "Making Connections",
+      "Argumentation"
+    ],
+    "supportCards": {
+      "beforeYouRead": "<strong>A reason to leave, a way to go, and work at the other end. Both ends changed. How much did it matter? Weigh it: how many, how long, how deep.</strong> As you read, make a table with four columns: <strong>Who moved?, Why did they leave?, Who decided?, What changed?</strong>",
+      "readingTarget": "Why did millions of people move between 1750 and 1900, what did it change, and how much did it matter next to the other effects of imperialism?"
+    },
+    "vocabulary": [
+      "Push Factor",
+      "Pull Factor",
+      "Urbanization",
+      "Return Migration",
+      "Coerced Labor",
+      "Indentured Servitude",
+      "Convict Labor",
+      "Remittance",
+      "Ethnic Enclave",
+      "Prejudice",
+      "Chinese Exclusion Act",
+      "Relative Significance",
+      "Yardstick"
+    ],
+    "sections": [
+      {
+        "number": "1",
+        "label": "A Reason to Leave",
+        "heading": "Too Many People, Too Little Land",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "Goods were not the only thing the new steamships and railways carried. They carried people. From 1846 to 1940, a historian counted three great streams of long-distance migration, each of roughly fifty million journeys. One ran from Europe to the Americas. One ran from India and southern China to Southeast Asia and the lands around the Indian Ocean. One ran from northern China, Russia, Korea and Japan into Manchuria, Siberia and Central Asia. (The two Asian streams grew most after 1900.)"
+          },
+          {
+            "type": "p",
+            "html": "A reason to leave home is called a <span class=\"kt\">push factor</span>. For many families it began with numbers. Europe had about 190 million people in 1800 and more than 400 million by 1900. China's population had about doubled in the 1700s. In farming villages, family land was split among more children, until a piece could no longer feed a family. This happened in countries with many factories and in countries with few. Millions left Britain and Germany. Millions also left southern China, where land was short and war had ruined whole districts."
+          },
+          {
+            "type": "p",
+            "html": "Then a crisis could turn a hard life into an impossible one. In 1845 a disease called the potato blight began to rot the crop most poor families in <strong>Ireland</strong> lived on, and it came back year after year. By 1852 about a million people had died and more than a million had left. In Mount Lebanon it was the price of silk, which fell in the 1890s. In rural Japan it was falling crop prices and heavy land taxes in the 1880s."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Causation",
+          "raw": "<p>The College Board asks for <strong>environmental</strong> factors and <strong>economic</strong> factors. The potato blight was environmental. A falling silk price was economic. Many migrants were pushed by both: say which is which.</p>"
+        }
+      },
+      {
+        "number": "2",
+        "label": "A Way to Go",
+        "heading": "Steam, Rails and the Pull of Cities",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "A reason to leave is not enough. People also need a way to go. In the 1850s, under sail, an emigrant ship took about 40 days from Liverpool to New York. By the late 1860s a steamship took about 14. The ticket did not get cheaper, but the trip got much shorter, and steamships left on a timetable. Railways carried people to the ports and away from them."
+          },
+          {
+            "type": "p",
+            "html": "And there was work at the other end. A reason to go to one place in particular is a <span class=\"kt\">pull factor</span>. Factories, docks, mines, plantations and building sites all wanted workers. Because ships and trains ran to cities, that is where more and more migrants went, from across the ocean and from farms in the same country. Buenos Aires grew from about 180,000 people in 1869 to well over 600,000 in 1895, and nearly half of them had been born in Europe. The growth of cities is called <span class=\"kt\">urbanization</span>."
+          },
+          {
+            "type": "p",
+            "html": "A shorter trip could also be made twice. Many Italians who worked in Argentina went home with their savings, and some crossed every year for the harvest. Many Lebanese merchants sold goods in the Americas and then went home to build houses. Going home again, for a season or for good, is <span class=\"kt\">return migration</span>."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Causation",
+          "raw": "<p>Three causes had to meet: <strong>a reason to leave, a way to go, and work at the other end.</strong> Take one away and the story changes. Steamships without hungry villages would have carried fewer people. Hungry villages without steam and rails would still have sent people, but fewer of them, more slowly, and fewer would have come home.</p>"
+        }
+      },
+      {
+        "number": "3",
+        "label": "Who Decided?",
+        "heading": "Many Chose. Many Did Not.",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "<strong>Many people chose to go, often in search of work.</strong> Irish men worked on docks and railways in the United States, and Irish women as servants. Italians built and farmed in Argentina. Most Chinese who went to California in these years chose to go, many on borrowed money that they had to pay back out of their wages. And not every migrant was poor: British engineers went to India to build railways."
+          },
+          {
+            "type": "p",
+            "html": "But the new world economy also continued to rely on people who did not choose freely. Work that people are forced to do is <span class=\"kt\">coerced labor</span>. One kind was slavery. Britain banned its slave trade in 1807 and the United States in 1808, yet about 2.8 million more enslaved Africans were landed in the Americas after that, most in Brazil and Cuba. Slavery itself lasted in Cuba until 1886 and in Brazil until 1888."
+          },
+          {
+            "type": "p",
+            "html": "Britain ended slavery in most of its colonies in 1834. Sugar planters still wanted workers they could control, and recruiters found them in India. Under <span class=\"kt\">indentured servitude</span>, a worker signed a contract to work for one employer for a set number of years, usually five, in return for the voyage, a wage and a place to live. More than a million Indians went, to Mauritius, Trinidad and other colonies. The contract had teeth: a worker who left the estate could be fined or jailed, and the form signed in India did not say so. Chinese workers sent to Cuba and Peru signed for eight years, and many had been tricked or kidnapped."
+          },
+          {
+            "type": "p",
+            "html": "Others were sentenced. Britain shipped more than 162,000 prisoners to Australia between 1788 and 1868. Prisoners made to work are called <span class=\"kt\">convict labor</span>."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Causation",
+          "raw": "<p>Free and forced are two ends of a line, and many migrants stood somewhere between. A man who signed a contract he could not read, or left because his children were starving, made a choice. <strong>Ask how much of a choice it was.</strong></p>"
+        }
+      },
+      {
+        "number": "4",
+        "label": "The Place They Left",
+        "heading": "New Roles at Home",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "Every migrant left a place behind, and it changed. Migrants tended to be men. In 1890 there were more than 25 Chinese men in the United States for every Chinese woman. (Tended is the right word: Irish women left in about the same numbers as Irish men.) So in many villages the person missing was a husband or a son, and someone still had to deal with the debts, the officials and the children."
+          },
+          {
+            "type": "p",
+            "html": "In <strong>Sutera</strong>, a town in Sicily, wives had always handled the family's everyday money. While their husbands worked in America, they also made the big decisions alone, such as buying or building a house, and they went to the officials themselves. They paid with <span class=\"kt\">remittances</span>, the money migrants sent home. In <strong>Taishan</strong>, a county in southern China, women called \"Gold Mountain wives\" ran households for years, often for decades, while their husbands worked in California."
+          },
+          {
+            "type": "p",
+            "html": "These were new roles, and they had limits. The money still came from the men. Most Taishan wives still lived in their husbands' families. Most of Sutera's men came home again."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Cause and Effect",
+          "raw": "<p>An effect is stronger when you can name its limit. <strong>\"Women gained new roles, but the money still came from men abroad\"</strong> says more than \"women gained power.\"</p>"
+        }
+      },
+      {
+        "number": "5",
+        "label": "The Place They Reached",
+        "heading": "A Home Away from Home, and Walls",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "A newcomer needed a bed, a job, a loan, and someone who spoke the same language. So migrants from one homeland settled together, in neighborhoods called <span class=\"kt\">ethnic enclaves</span>. In San Francisco's Chinatown, associations of men from the same districts housed newcomers, lent money and settled quarrels, and the streets had temples, theaters and Chinese newspapers. Irish parishes in Boston and New York gave a church, a school and help in hard times. Indian workers in Trinidad carried a procession of mourning, the Muslim month of Muharram, from India. There it was called Hosay, and Hindus and people of African descent joined in. <strong>Enclaves met needs, and they carried a culture across the sea.</strong>"
+          },
+          {
+            "type": "p",
+            "html": "Not everyone welcomed them. <span class=\"kt\">Prejudice</span>, a judgment about a whole group made before knowing them, came in degrees. It could be words: in San Francisco a political party made \"The Chinese must go!\" its slogan. It could be fire: in Philadelphia in 1844, mobs burned two Catholic churches. It could be killing: in 1885, white miners at Rock Springs, Wyoming, killed at least 28 Chinese miners, and no one was convicted. In Trinidad in 1884, police fired on the Hosay processions and killed at least nine people."
+          },
+          {
+            "type": "p",
+            "html": "Then it became law. In 1875 the Page Act kept most Chinese women from entering the United States. In 1882 the <span class=\"kt\">Chinese Exclusion Act</span> stopped Chinese laborers from coming and said no Chinese immigrant could become a citizen. Canada put a tax on most Chinese arrivals in 1885. Natal, in southern Africa, set a language test in 1897, and Australia built its White Australia policy on another in 1901. States were now deciding who could cross their borders, and many decided by race."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Making Connections",
+          "raw": "<p>The two ends of a journey were tied together. What happened in the place migrants reached could change the place they had left. <strong>Keep the laws of this section and the wives of Section 4 in mind: the Skill Builder asks you to connect them.</strong></p>"
+        }
+      },
+      {
+        "number": "6",
+        "label": "One Effect of Four",
+        "heading": "What Mattered Most?",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "Migration did not happen by itself. Empires and a new world economy helped set it off. So it is one effect among several, and historians ask how much each one mattered compared with the others. That is <span class=\"kt\">relative significance</span>. Here are three other effects to set beside it, all from this unit."
+          },
+          {
+            "type": "p",
+            "html": "<strong>New rulers.</strong> Industrial states made old empires bigger and built new ones. By 1900 British India held about 230 million people under direct rule, and about 60 million more under Indian princes the British oversaw. In 1870 Europeans held mostly the edges of Africa. By 1914 only Ethiopia and Liberia were independent."
+          },
+          {
+            "type": "p",
+            "html": "<strong>A world economy built around the factories.</strong> Factories kept improving, so goods such as cloth and soap became cheaper, easier to find, and came in more kinds. Life got better <em>for some</em>. Whole regions sold raw goods and bought finished ones. It reached countries that no one had conquered: Argentina's railways ran on British money, and China lost control of its own tariffs."
+          },
+          {
+            "type": "p",
+            "html": "<strong>Pushback.</strong> Since the late 1700s people had been rising against governments they rejected, and new nations were born, as Haiti was in 1804 (Unit 5). Empires met the same answer. In 1857 a great rising shook British India. In 1896 Ethiopia beat an Italian army at Adwa and stayed independent. In 1885 the Indian National Congress met for the first time to ask for a share in governing."
+          },
+          {
+            "type": "p",
+            "html": "Which mattered most? You need a <span class=\"kt\">yardstick</span>, a measure you use on all of them so that the comparison is fair. This class uses three. <strong>How many</strong> people did it reach? <strong>How long</strong> did it last? <strong>How deep</strong> did it go, into daily life and into who made the decisions? The answer can change with the yardstick. That is not a problem. It is why you must say which one you are using."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Argumentation",
+          "raw": "<p>\"Migration was important\" is not a claim about significance. <strong>\"By how many people it reached, ___ mattered more than ___, because ___\"</strong> is, because someone could test it.</p>"
+        }
+      },
+      {
+        "number": "7",
+        "label": "The Judgment",
+        "heading": "Let the Evidence Argue Back",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "Suppose you say: \"The most significant effect of imperialism was new rulers, because they went the deepest.\" Now test it. First, <strong>corroborate</strong>: find other evidence that agrees. In King Leopold's Congo, the new rulers claimed the rubber in the forests and forced villages to bring it in. Next, <strong>qualify</strong>: find evidence that argues back. China and Argentina kept their own governments, so new rulers did not reach everyone. Last, <strong>modify</strong>: rewrite the claim so it fits all the evidence. \"Where conquest came, new rulers went the deepest, but the world economy reached places no empire ruled.\""
+          },
+          {
+            "type": "p",
+            "html": "The new claim is longer, and it is stronger, because it has already answered the best argument against it. Now it is your turn with migration. You have the evidence: who moved, why, who decided, and what changed at both ends."
+          },
+          {
+            "type": "p",
+            "html": "So why did millions move, and what did it change? <strong>They had a reason to leave, a way to go, and work at the other end. Many chose, and many did not. Women took on new roles in the places they left. In the places they reached, migrants built a home away from home, and many hosts built walls.</strong> How much that mattered is for you to argue."
+          },
+          {
+            "type": "p",
+            "html": "One more thing to carry forward. The empires of this unit were built in competition with one another. In Unit 7, that competition helps push the great powers toward war."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Argumentation",
+          "raw": "<p><strong>Corroborate, qualify, modify.</strong> Evidence that argues back is not something to hide. Put it in your claim, with a word like <em>although</em>, <em>but</em> or <em>except where</em>.</p>"
+        }
+      }
+    ],
+    "takeaway": "Between 1750 and 1900 millions moved because three things met: a reason to leave (growing populations, too little land, and crises such as Ireland's potato blight), a way to go (steamships and railways, which also drew migrants to cities and let many return), and work at the other end. Many chose to go. But the world economy continued to rely on enslaved people, on Indian and Chinese indentured workers, and on convicts. In the places they left, women took on new roles. In the places they reached, migrants built ethnic enclaves, and met prejudice and laws such as the Chinese Exclusion Act of 1882. Migration was one effect of imperialism beside new rulers, a world economy built around the factories, and pushback. To say which mattered most, choose a yardstick (how many, how long, how deep) and let the evidence argue back.",
+    "checkBadge": "Check Your Thinking",
+    "checkTitle": "Three Questions, Supported Answers Only",
+    "questions": [
+      {
+        "num": "01",
+        "skill": "Causation",
+        "text": "Using Sections 1 to 3, choose ONE group that moved. Explain why its people left, how they traveled or were taken, what work was waiting for them, and how much of the decision was their own.",
+        "placeholder": "I chose... They left because... They traveled... The work was... The decision was..."
+      },
+      {
+        "num": "02",
+        "skill": "Causation",
+        "text": "Using Sections 4 and 5, explain one way migration changed a place people left and one way it changed a place they reached. Use a named place for each, and say why the change happened.",
+        "placeholder": "In..., the place they left,... because... In..., the place they reached,... because..."
+      },
+      {
+        "num": "03",
+        "skill": "Argumentation",
+        "text": "Using Section 6, choose ONE of these: new rulers, or the world economy built around the factories. Measure it with TWO of the three yardsticks, using a fact for each.",
+        "placeholder": "I chose... By how..., it... because... By how..., it... because..."
       }
     ],
     "submitNote": "Organize your thinking here, submit your final work in Canvas.",

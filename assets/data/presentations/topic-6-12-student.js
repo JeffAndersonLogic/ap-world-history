@@ -578,7 +578,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "visual": {
           "ai": true,
           "url": "../assets/images/topics/6-2/belgian-chamber-congo-vote-1908.jpg",
-          "alt": "A historical reconstruction, AI-generated: a parliament chamber in Brussels, 1908, with dark wooden benches, marble columns and chandeliers, where bearded men in dark frock coats sit and stand, one deputy speaking with his hand raised while others raise theirs, and a clerk writes at a table below the presiding officer",
+          "alt": "A historical reconstruction, AI-generated: a parliament chamber in Brussels, 1908, with dark wooden benches, marble columns and chandeliers, where bearded men in dark frock coats sit and stand, one deputy speaking with his hand raised while another raises his, and clerks write at tables below the presiding officer",
           "position": "50% 40%"
         }
       }

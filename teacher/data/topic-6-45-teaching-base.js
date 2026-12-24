@@ -116,7 +116,7 @@ window.BEHISTORICAL_TEACHING = {
         "title": "Who ran the trade?",
         "kc": "KC-5.1.II.C",
         "points": [
-          "Cotton: lending, shipping, spinning, weaving in European hands",
+          "Cotton: lending, shipping, spinning, weaving mostly in European hands",
           "Palm oil: British firms owned the ships and the market",
           "Jaja of Opobo sold direct; seized and exiled, 1887"
         ]
@@ -884,7 +884,7 @@ window.BEHISTORICAL_TEACHING = {
           "Industrial crop, CED example. Who controlled the trade and kept the profits is section VI; here the brokers are who carried the oil."
         ],
         "ask": "Palm oil was old in West Africa. What was new after 1807?",
-        "listenFor": "The buyer and the amount: British soap and candle makers and machine shops, and imports from under 200 tons a year to more than 30,000.",
+        "listenFor": "The buyer and the amount: British soap and candle makers, and factories that needed grease, and imports from under 200 tons a year to more than 30,000.",
         "avoid": "Avoid calling palm oil a plantation crop in this period: most came from wild and village-tended (semi-wild) palms. It is still an industrial crop, as the Key Concept counts it and as Checkpoint 1 asks: people tended the groves and the oil went to factories."
       }
     },
@@ -896,7 +896,7 @@ window.BEHISTORICAL_TEACHING = {
       "title": "A place that sold one thing: who says so, and why?",
       "footer": "Who wrote it, for whom and why tells you **what the source can show**.",
       "template": {
-        "quote": "The Oil Rivers ... subsist entirely on palm oil for it. ... [W]ere a cheap substitute to be found for palm oil at home, the population of the Oil Rivers ... would starve.",
+        "quote": "The Oil Rivers, which send out the greatest quantity of trade ... subsist entirely on palm oil for it. ... [W]ere a cheap substitute to be found for palm oil at home, the population of the Oil Rivers ... would starve.",
         "attribution": {
           "author": "Mary Kingsley",
           "work": "Travels in West Africa",
@@ -956,7 +956,7 @@ window.BEHISTORICAL_TEACHING = {
           {
             "label": "Who wanted it",
             "cells": [
-              "Factories, after Goodyear (**1839**); bicycle **tires**, **1888**",
+              "Factories, once rubber could be made **tough** (1839); bicycle **tires**, **1888**",
               "The same factories, then car tires"
             ]
           },
@@ -1043,20 +1043,20 @@ window.BEHISTORICAL_TEACHING = {
           "Rainless coast: guano stays dry and rich",
           "Nitrogen: fertilizer",
           "Exports from the 1840s",
-          "Farms that fed cities: the KC's food half",
+          "Some of it went to farms that fed cities: the KC's food half",
           "The state owned the guano and sold it",
           "Atacama: guano and nitrates; Chile took them in the War of the Pacific",
           "Chinese indentured workers: 6.6's"
         ],
         "land": [
           "On Peru's coast it almost never rains, and millions of seabirds nested on offshore islands such as the Chincha Islands. Over centuries their droppings piled up and dried; rain would have washed the nitrogen out. Guano was a powerful fertilizer.",
-          "From the 1840s Peru dug guano and sold it to farmers in Britain and the United States, whose worn-out fields fed growing cities. That ties guano to the KC's second kind of demand: food for cities.",
-          "Peru's government owned the guano and sold it through contracts with merchant houses; historians estimate the state kept well over half of the money: \"approximately two-thirds of the profits\" in Paul Gootenberg's book Imagining Development, and \"60 percent of final sales\" in his encyclopedia article \"Guano Industry\", from Shane Hunt's figures. Hold on to this one: Peru's own government set the terms. Fillmore's message, today's Primary Source, asks it to change them. Farther south, the rainless Atacama coast also held guano and nitrates, and Chile took most of it from Peru and Bolivia in the War of the Pacific (1879 to 1884).",
+          "From the 1840s Peru dug guano and sold it to farmers in Britain, whose fields fed growing cities, and in the United States, who spread it on worn-out wheat, cotton and tobacco fields. The food half ties guano to the KC's second kind of demand: food for cities.",
+          "Peru's government owned the guano and sold it through contracts with merchant houses; historians estimate the state kept well over half of the money: \"60 percent of final sales\" in Paul Gootenberg's encyclopedia article \"Guano Industry\", from Shane Hunt's figures. Hold on to this one: Peru's own government set the terms. Fillmore's message, today's Primary Source, asks it to change them. Farther south, the rainless Atacama coast also held guano and nitrates, and Chile took most of it from Peru and Bolivia in the War of the Pacific (1879 to 1884).",
           "Much of the digging was done by Chinese indentured workers under harsh conditions; that is 6.6's story. Mention it only if asked."
         ],
         "ask": "Why could guano pile up only on a coast like this one?",
         "listenFor": "Because it almost never rains there, so the droppings dried and kept their nitrogen instead of washing away.",
-        "ap": "This export answers both halves of the objective: an environmental factor (the climate) and the global economy (fertilizer for the farms that fed industrial cities)."
+        "ap": "This export answers both halves of the objective: an environmental factor (the climate) and the global economy (fertilizer for farms, some of which fed industrial cities)."
       }
     },
     {
@@ -1096,14 +1096,14 @@ window.BEHISTORICAL_TEACHING = {
         "keys": [
           "Pampas: grass all year",
           "Tasajo (salted dried beef) for enslaved workers",
-          "Liebig's extract, Fray Bentos, from 1865",
+          "Liebig's extract, Fray Bentos, 1860s",
           "Le Frigorifique, 1876 to 1877; Paraguay, 1877",
           "Freezing plants in Buenos Aires province, 1880s",
           "Food for cities: the KC's second half"
         ],
         "land": [
           "The pampas of Argentina and Uruguay are flat grasslands where cattle graze all year. At first the cattle were worth their hides and salted dried beef (tasajo), much of it shipped to feed enslaved workers in Brazil and Cuba.",
-          "Then new ways to move meat opened a bigger market. From December 1865, at Fray Bentos in Uruguay, the Liebig company boiled beef down into meat extract for European kitchens. In 1876 and 1877 the French ship Le Frigorifique carried chilled meat across the Atlantic, and from 1877 ships with freezing machines carried frozen meat (the Paraguay, 1877 to 1878). From the 1880s freezing plants in Buenos Aires province sent frozen mutton and beef to Britain.",
+          "Then new ways to move meat opened a bigger market. In the 1860s, at Fray Bentos in Uruguay, beef was boiled down into meat extract for European kitchens; the Liebig company was founded in London in December 1865 to run the business. In 1876 and 1877 the French ship Le Frigorifique carried chilled meat across the Atlantic, and from 1877 ships with freezing machines carried frozen meat (the Paraguay, 1877 to 1878). From the 1880s freezing plants in Buenos Aires province sent frozen mutton and beef to Britain.",
           "Food for cities, CED example. Refrigeration itself was not new; the refrigerated ship that could cross an ocean was.",
           "This slide does the reasoning move inside one export: the grass and the herds continued; what changed was where the meat could go and who ate it."
         ],
@@ -1179,7 +1179,7 @@ window.BEHISTORICAL_TEACHING = {
         "after": {
           "tag": "1750 to 1900",
           "items": [
-            "Inputs for **factories** and **food for cities**",
+            "Raw materials for **factories** and **food for cities**",
             "Far more, far faster: **steamships, railways, refrigerated ships**",
             "From rainforests to desert islands, many **not colonies** (Argentina, Peru)"
           ]
@@ -1329,7 +1329,7 @@ window.BEHISTORICAL_TEACHING = {
           },
           {
             "label": "Bengal",
-            "text": "The Company sells **opium** at auction in **Calcutta**."
+            "text": "The **East India Company** sells **opium** at auction in **Calcutta**."
           },
           {
             "label": "Canton",
@@ -1503,7 +1503,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         "land": [
           "Model the move out loud. Specific event: the Treaty of Nanjing, 1842, opened five ports and promised a fixed, published tariff (set in 1843). Bigger story: Britain's factories needed buyers, Britain's tea drinkers needed silver to pay China, and British merchants had found opium to sell instead. Connection: what Britain wanted from China was trade on its own terms. That is why a war about opium ended in a treaty about ports and tariffs.",
-          "The picture is Edward Duncan's print, published in London in 1843 and dedicated to the directors of the East India Company, of the Company's iron steamship Nemesis destroying Chinese war junks in Anson's Bay, near Canton, on 7 January 1841 (National Maritime Museum, Greenwich). It was made for the Company that owned the ship: a British point of view, not a neutral record.",
+          "The picture is Edward Duncan's print, published in London in 1843 and dedicated to the directors of the East India Company, of the Company's iron steamship Nemesis destroying Chinese war junks in Anson's Bay, near Canton, on 7 January 1841 (National Maritime Museum, Greenwich). A London print seller published it, and the artist dedicated it to the directors of the Company that owned the ship: a British point of view, not a neutral record.",
           "Context has to explain, not just come before. \"In 1842 there was imperialism\" is not yet contextualization.",
           "The Skill Builder (Module 05) asks students to contextualize the Buenos Aires docks themselves, so this model uses a different event on purpose."
         ],
@@ -1520,7 +1520,7 @@ window.BEHISTORICAL_TEACHING = {
       "title": "China kept its emperor. It lost control of its trade.",
       "footer": "Britain **and France** expanded their influence in China through the Opium Wars.",
       "template": {
-        "date": "1860",
+        "date": "1856",
         "before": {
           "tag": "1843",
           "items": [
@@ -1532,7 +1532,7 @@ window.BEHISTORICAL_TEACHING = {
         "after": {
           "tag": "1856 to 1860",
           "items": [
-            "**Britain and France** fight China together",
+            "**Britain**, then **France** too, fights China again",
             "**Eleven** more treaty ports",
             "Foreign diplomats in **Beijing**; opium made **legal**"
           ]
@@ -1558,7 +1558,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         "land": [
           "A second treaty in 1843 set China's tariffs low (five percent on goods the list did not name). It gave Britain extraterritoriality: British subjects in China were tried in British consuls' courts, not Chinese courts. And it promised Britain any right China gave another country. Historians call treaties like these unequal treaties: China signed them after losing a war, and they gave rights to foreigners and none like them to China.",
-          "In the Second Opium War (1856 to 1860), Britain and France fought China together and forced more: eleven more treaty ports, foreign diplomats living in Beijing, and the opium trade made legal (1858). This is the CED's example word for word: \"Britain and France expanding their influence in China through the Opium Wars.\"",
+          "In the Second Opium War (1856 to 1860), Britain, joined by France in 1857, fought China again and forced more: eleven more treaty ports, foreign diplomats living in Beijing, and the opium trade made legal (1858). This is the CED's example word for word: \"Britain and France expanding their influence in China through the Opium Wars.\"",
           "China kept its emperor and its government. But it could no longer set its own tariffs, judge foreigners on its own soil, or keep opium out."
         ],
         "ask": "What did China keep, and what did it lose?",
@@ -1577,11 +1577,11 @@ window.BEHISTORICAL_TEACHING = {
         "beats": [
           {
             "label": "1882",
-            "text": "Congress approves Madero's plan, drawn by a British engineer."
+            "text": "Congress approves a local merchant's plan for new docks."
           },
           {
             "label": "1887",
-            "text": "Work begins, paid for with money raised in London."
+            "text": "Work begins: a **British** engineer's design, money raised in **London**."
           },
           {
             "label": "1890",
@@ -1605,12 +1605,12 @@ window.BEHISTORICAL_TEACHING = {
           "Eduardo Madero, merchant; plan approved 1882",
           "Sir John Hawkshaw, British engineer",
           "Barings raised the money in London",
-          "First dock 1889, last 1897",
+          "South Basin 1889, Dock 1 1890, last dock 1897",
           "Huergo's rival plan lost in 1882; used later for Puerto Nuevo"
         ],
         "land": [
           "Argentina had been independent since the 1810s, and it sold wool and hides to Europe, mostly to France and Belgium, and later beef (section II) and wheat, much of it to Britain. But Buenos Aires sat on a wide, shallow river. Big ships had to anchor about twelve miles out, and goods came ashore in small boats or in carts driven out into the water.",
-          "In 1882 Argentina's Congress approved a plan for new docks from a merchant named Eduardo Madero. The plan was drawn by a British engineer, Sir John Hawkshaw, and the money was raised in London through Barings, a British bank. Work began in 1887; the first dock opened in 1889 and the last in 1897. An Argentine engineer, Luis Huergo, had proposed a rival plan; Congress chose Madero's after a bitter debate. Students argue that vote in the BeInTheRoom, The Port Vote.",
+          "In 1882 Argentina's Congress approved a plan for new docks from a merchant named Eduardo Madero. A British engineer, Sir John Hawkshaw, backed it, and his firm's detailed plans came a few years later; the money was raised in London through Barings, a British bank. Work began in 1887; the South Basin opened in 1889, Dock 1 in 1890 and the last dock in 1897. (Sources disagree on who drew the 1882 sketch, so do not say Hawkshaw drew it.) An Argentine engineer, Luis Huergo, had proposed a rival plan; Congress chose Madero's, and the argument went on for years. Students argue that vote in the BeInTheRoom, The Port Vote.",
           "British companies built and owned many of Argentina's railways, most of them by the early 1900s, and the main lines ran to Buenos Aires and its port. The 1911 Britannica's description of the port is an Evidence Lab card; the Skill Builder asks students to contextualize the docks."
         ],
         "ask": "What was the tool in Argentina?",
@@ -1786,7 +1786,7 @@ window.BEHISTORICAL_TEACHING = {
           },
           {
             "label": "Jaja",
-            "text": "Sells direct to British buyers and taxes British traders."
+            "text": "Stands in between: ships oil to Britain himself and taxes British traders."
           },
           {
             "label": "1887",
@@ -1817,7 +1817,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         "ask": "Why did the British seize Jaja?",
         "listenFor": "With prices falling, British firms wanted to control the trade themselves; Jaja controlled it and taxed them, so they removed him.",
-        "avoid": "Avoid \"Jaja was a slave trader.\" He was enslaved as a boy and became a palm oil broker-king."
+        "avoid": "Avoid \"Jaja was a slave trader.\" He was enslaved as a boy and became a palm oil broker-king. His trading houses, like the others in the Delta, also used enslaved workers, so do not make him a simple hero."
       }
     },
     {
@@ -1851,7 +1851,7 @@ window.BEHISTORICAL_TEACHING = {
             "label": "West Africa",
             "cells": [
               "Forest belt: palm oil",
-              "Soap, candle and machine makers",
+              "Soap and candle makers; factories, for grease",
               "British firms; force in 1887"
             ]
           },
@@ -1867,7 +1867,7 @@ window.BEHISTORICAL_TEACHING = {
             "label": "Peru",
             "cells": [
               "Rainless coast: guano",
-              "Farms that fed cities",
+              "Farmers in Britain and the United States",
               "Peru's own government"
             ]
           },
@@ -1955,7 +1955,7 @@ window.BEHISTORICAL_TEACHING = {
       "template": {
         "frame": "Because {{the push}}, {{who}} used {{the tool}} to control {{what}}, so {{who}} set the terms and gained {{what}}.",
         "exampleLabel": "Filled in, with a case from outside today's lesson",
-        "example": "Because **European banks and investors held Ottoman loans and wanted to be repaid**, **the creditors** used **a debt administration, set up in 1881,** to control **some of the empire's taxes**, so **the creditors** set the terms and gained **repayment from those taxes**."
+        "example": "Because **British merchants wanted to sell more in Siam**, **Britain** used **a treaty, signed in 1855,** to control **Siam's tax on imports**, so **Britain** set the terms and gained **a low tax on its goods**."
       },
       "notes": {
         "minutes": 1,
@@ -1967,8 +1967,8 @@ window.BEHISTORICAL_TEACHING = {
           "The example is outside today's cases on purpose"
         ],
         "land": [
-          "This is the shape Checkpoint 2 asks for: the economic push, the tool, and who set the terms and gained. The push is always what the lenders, merchants or factories wanted, here repayment, not the borrower's trouble. The filled-in example uses the Ottoman Empire, which is not one of today's cases, so the slide models the move without answering Checkpoint 2.",
-          "The fact behind it: after the Ottoman government stopped paying its foreign loans in full in the 1870s, a decree of December 1881 set up the Ottoman Public Debt Administration, run by representatives of its European creditors, to collect certain Ottoman taxes and pay the bondholders.",
+          "This is the shape Checkpoint 2 asks for: the economic push, the tool, and who set the terms and gained. The push is always what the lenders, merchants or factories wanted, here a market for their goods. The filled-in example uses Siam (Thailand today), which is not one of today's cases, so the slide models the move without answering Checkpoint 2.",
+          "The fact behind it: the Bowring Treaty of 1855 between Britain and Siam limited Siam's import duty to three percent and gave British subjects their own consul's court. Siam kept its king and was never a colony.",
           "Have two or three students say a different case aloud before Work Time."
         ],
         "ask": "Give me one of today's cases and say the sentence.",

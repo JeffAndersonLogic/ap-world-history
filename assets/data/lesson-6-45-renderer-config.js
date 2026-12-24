@@ -26,7 +26,7 @@
         detail: "The land: oil palms of the forest belt. The terms: African brokers ran the trade inland; British firms owned the ships and the market. Britain declared a protectorate over the coast in 1885 and exiled Jaja of Opobo in 1887."
       },
       {
-        label: "Argentina, meat (arrow 2)",
+        label: "Argentina, meat (arrow 2: British money coming in)",
         detail: "The land: the pampas, grass all year. The terms: Argentina was independent and invited British money, which built the Buenos Aires docks (1887 to 1897) and many railways."
       },
       {
@@ -240,9 +240,9 @@
       label: "Encyclopedia · “Congo Free State,” Encyclopaedia Britannica, 11th edition (1910 to 1911)",
       sourceText: [
         "“The principal industry is the collection of caoutchouc ... from the rubber vines, which exist in seemingly inexhaustible quantities. The value of the rubber exported, which in 1886 was only £6000, had risen in 1900 to £1,158,000.”",
-        "“... in 1891 ... a secret decree was issued (Sept. 21) reserving to the state the monopoly of ivory and rubber in the ‘vacant lands’ ...”"
+        "“... in 1891 ... a secret decree was issued ... reserving to the state the monopoly of ivory and rubber ...”"
       ],
-      alt: "Text plate. “Congo Free State,” Encyclopaedia Britannica, 11th edition, 1910 to 1911: “The principal industry is the collection of caoutchouc ... from the rubber vines, which exist in seemingly inexhaustible quantities. The value of the rubber exported, which in 1886 was only £6000, had risen in 1900 to £1,158,000.” And: “in 1891 ... a secret decree was issued (Sept. 21) reserving to the state the monopoly of ivory and rubber in the ‘vacant lands’ ...”",
+      alt: "Text plate. “Congo Free State,” Encyclopaedia Britannica, 11th edition, 1910 to 1911: “The principal industry is the collection of caoutchouc ... from the rubber vines, which exist in seemingly inexhaustible quantities. The value of the rubber exported, which in 1886 was only £6000, had risen in 1900 to £1,158,000.” And: “... in 1891 ... a secret decree was issued ... reserving to the state the monopoly of ivory and rubber ...”",
       caption: "Caoutchouc (say “COW-chook”) is raw rubber. The Congo Free State was ruled by King Leopold II of Belgium as his own state until 1908. A monopoly means only the state could take and sell the rubber.",
       prompt: "By about how many times did the value of Congo rubber exports grow between 1886 and 1900? Where did the rubber come from? The writer calls the vines “seemingly inexhaustible”: what did the supply look like to him, and what does Kingsley's card say happens to wild rubber vines?"
     },
@@ -261,22 +261,22 @@
       title: "The opium trade in the 1911 Britannica",
       label: "Encyclopedia · “Opium,” Encyclopaedia Britannica, 11th edition (1910 to 1911)",
       sourceText: [
-        "“... in 1776 the annual export reached 1000 chests, and 5054 chests in 1790. Although the importation was forbidden by the Chinese imperial authorities in 1796 ... the trade continued and had increased during 1820–1830 to 16,877 chests per annum.”",
-        "“... 20,201 chests of opium ... valued at £2,000,000, were destroyed by the Chinese commissioner Lin ... The importation of opium continued and was legalized in 1858.”"
+        "“... in 1776 the annual export reached 1000 chests ... Although the importation was forbidden by the Chinese imperial authorities in 1796 ... the trade ... had increased during 1820–1830 to 16,877 chests per annum.”",
+        "“... 20,201 chests of opium ... were destroyed by the Chinese commissioner Lin ... The importation of opium continued and was legalized in 1858.”"
       ],
-      alt: "Text plate. “Opium,” Encyclopaedia Britannica, 11th edition, 1910 to 1911: “In 1776 the annual export reached 1000 chests, and 5054 chests in 1790. Although the importation was forbidden by the Chinese imperial authorities in 1796 ... the trade continued and had increased during 1820-1830 to 16,877 chests per annum.” And: “20,201 chests of opium ... valued at £2,000,000, were destroyed by the Chinese commissioner Lin ... The importation of opium continued and was legalized in 1858.”",
-      caption: "A British encyclopedia, written about seventy years after the first Opium War. \"The annual export\" means opium sent each year from Company-ruled India to China; \"per annum\" means each year. Commissioner Lin is Lin Zexu. Old counts differ: modern historians put the 1790 figure at about 4,000 chests.",
+      alt: "Text plate. “Opium,” Encyclopaedia Britannica, 11th edition, 1910 to 1911: “... in 1776 the annual export reached 1000 chests ... Although the importation was forbidden by the Chinese imperial authorities in 1796 ... the trade ... had increased during 1820 to 1830 to 16,877 chests per annum.” And: “... 20,201 chests of opium ... were destroyed by the Chinese commissioner Lin ... The importation of opium continued and was legalized in 1858.”",
+      caption: "A British encyclopedia, written about seventy years after the first Opium War. \"The annual export\" means opium sent each year from Company-ruled India to China; \"per annum\" means each year. Commissioner Lin is Lin Zexu.",
       prompt: "How did the opium trade change between 1776 and the 1820s? What did China's government do about it in 1796, and did it work? What happened to the opium trade after the first war, by 1858?"
     },
     {
       title: "The Buenos Aires docks in the 1911 Britannica",
       label: "Encyclopedia · “Buenos Aires (city),” Encyclopaedia Britannica, 11th edition (1910 to 1911)",
       sourceText: [
-        "“Previously to the construction of the new port, ocean-going vessels of over 15 ft. draught were compelled to anchor in the outer roads some 12 m. from the city ...”",
-        "“... in 1887 work was begun on plans executed by Sir John Hawkshaw for a series of four docks and two basins in front of the city ... The total cost of the new port works up to 1908 was about £8,000,000 sterling ($40,000,000 gold).”"
+        "“... ocean-going vessels of over 15 ft. draught were compelled to anchor in the outer roads some 12 m. from the city ...”",
+        "“... in 1887 work was begun on plans executed by Sir John Hawkshaw for a series of four docks and two basins in front of the city ... The total cost ... up to 1908 was about £8,000,000 sterling ...”"
       ],
-      alt: "Text plate. “Buenos Aires (city),” Encyclopaedia Britannica, 11th edition, 1910 to 1911: “Previously to the construction of the new port, ocean-going vessels of over 15 ft. draught were compelled to anchor in the outer roads some 12 m. from the city.” And: “In 1887 work was begun on plans executed by Sir John Hawkshaw for a series of four docks and two basins in front of the city. The total cost of the new port works up to 1908 was about £8,000,000 sterling ($40,000,000 gold).”",
-      caption: "A British encyclopedia. \"15 ft. draught\" means ships that sat more than 15 feet deep in the water; \"12 m.\" is twelve miles; \"£8,000,000 sterling\" is eight million British pounds, and \"$40,000,000 gold\" is the same cost in Argentine gold pesos. Sir John Hawkshaw was a British engineer.",
+      alt: "Text plate. “Buenos Aires (city),” Encyclopaedia Britannica, 11th edition, 1910 to 1911: “... ocean-going vessels of over 15 ft. draught were compelled to anchor in the outer roads some 12 m. from the city ...” And: “... in 1887 work was begun on plans executed by Sir John Hawkshaw for a series of four docks and two basins in front of the city ... The total cost ... up to 1908 was about £8,000,000 sterling ...”",
+      caption: "A British encyclopedia. The first excerpt describes the city before the new port. \"15 ft. draught\" means ships that sat more than 15 feet deep in the water; \"12 m.\" is twelve miles; \"£8,000,000 sterling\" is eight million British pounds. Sir John Hawkshaw was a British engineer.",
       prompt: "What problem did big ships have at Buenos Aires before the new port? Who drew the plans for the docks, and where was he from? The article does not say who paid for the port: what other evidence would you need to find out?"
     },
     {
@@ -286,7 +286,7 @@
       sourceUrl: "https://commons.wikimedia.org/wiki/File:The_Hon._E.I._Co._Iron_Steam_Ship_Nemesis,_..._with_boats_of_Sulphur,_Calliope,_Larne_and_Starling,_destroying_the_Chinese_War_Junks,_in_Anson's_Bay,_Jany_7th_1841_PAH8893.jpg",
       alt: "A print of a battle at sea. Wooden Chinese war junks fill the scene; one in the center blows apart in flames, and small boats full of sailors row among them. Off to the right lies a dark steamship with a smoking funnel.",
       caption: "Its title calls it the East India Company's iron steamship Nemesis, with boats from four British warships, destroying Chinese war junks on 7 January 1841, in the first Opium War. The print was dedicated to the Company's chairman and directors.",
-      prompt: "What does the artist show the Nemesis doing? Who owned the ship, and who was the print made for? How might that shape the way the battle is shown?"
+      prompt: "What does the artist show the Nemesis doing? Who owned the ship, and who was the print dedicated to? How might that shape the way the battle is shown?"
     }
   ];
 

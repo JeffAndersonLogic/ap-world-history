@@ -1,0 +1,51 @@
+# Combined Lesson 6.67 Claim Ledger: Topics 6.6 and 6.7, with 6.8
+
+**Status: open. Started with the story draft on 2026-12-24. Independent review passes follow
+(Phase 9); their findings and dispositions go at the end.**
+
+**How this ledger works.** This lesson is condensed from three built and reviewed topics. Almost every
+historical claim is carried over from a row of the 6.6, 6.7 or 6.8 claim ledger, checked there against
+sources and read by independent reviewers. Those rows are listed by claim and are not re-verified unless
+the wording changed. Every new claim has its own row. **The CED decides scope; scholarship decides
+truth.** Status is exactly one of VERIFIED, NARROWED, REMOVED, NEEDS JEFF.
+
+Surface codes: **F10** First & 10; **LD** lesson data; **RC** renderer config; **PS** Primary Source;
+**Deck** teacher deck; **CV** Canvas text; **Map** the instructional map; **BR** BeInTheRoom.
+
+## Inherited claims (wording kept from the original ledgers)
+
+| Claim | Where it appears | Source | Status |
+|---|---|---|---|
+| Three great streams, 1846 to 1940, each roughly fifty million journeys (McKeown); the two Asian streams grew most after 1900 | F10, LD, Deck | 6.6 ledger | VERIFIED |
+| Europe about 190 million (1800), over 400 million (1900); China about doubled in the 1700s to about 300 million; plots split smaller; Germany and Britain also sent millions | F10, LD, Deck | 6.6 ledger | VERIFIED |
+| Ireland: blight 1845 to 1852, about a million dead, more than a million left; 8.2 to 6.6 million; tiny rented plots | F10, LD, RC, Deck | 6.6 ledger | VERIFIED |
+| Southern China (land, war), Mount Lebanon (silk prices, 1890s), rural Japan (prices, land taxes, 1880s) | F10, LD, Deck | 6.6 ledger | VERIFIED |
+| Liverpool to New York about 40 days (1850s, sail), about 14 (late 1860s, steam); fares did not fall | F10, LD, Deck | 6.6 ledger (Hatton) | NARROWED |
+| Buenos Aires about 180,000 (1869) to well over 600,000 (1895), nearly half born in Europe; some Italians crossed every year for the harvest; many Italians, Japanese and Lebanese went home | F10, LD, RC, Deck, Map | 6.6 ledger | VERIFIED |
+| About 2.8 million enslaved Africans landed after the bans, most in Brazil and Cuba; slavery to 1886 and 1888 | F10, LD, Deck, Map | 6.6 ledger | VERIFIED |
+| Indian indenture: more than a million, 1834 to 1917; usually five years; fines or jail; the form did not say so; the Madras form, 1912, quoted | F10, LD, RC, Deck, Map | 6.6 ledger (Gillion) | VERIFIED |
+| Chinese to Cuba about 125,000 and Peru about 100,000, eight-year contracts, many tricked or kidnapped, trade ended 1874 | F10, LD, Deck, Map | 6.6 ledger | NARROWED |
+| Convicts: more than 162,000 to Australia, 1788 to 1868 | F10, LD, Deck, Map | 6.6 ledger | VERIFIED |
+| More than 25 Chinese men per Chinese woman in the United States, 1890; 40 women per 100 men rule, from 1868; Irish women about as many as men | F10, LD, Deck | 6.7 ledger | VERIFIED |
+| Sutera: wives had always handled everyday money; with husbands away they made big decisions alone, bought or built houses and went to the officials; most migrants came home; the money still came from the men | F10, LD, Deck, RC | 6.7 ledger (Reeder 2001 and 2003) | NARROWED |
+| Taishan: Gold Mountain wives ran households, often for decades, inside husbands' families; many families chose to keep wives in the village | F10, LD, RC, Deck, BR | 6.7 ledger (Hsu) | NARROWED |
+| Chinatown's associations and the Six Companies; Singapore; Trinidad 1845, Natal 1860; Hosay; Irish parishes; Unione e Benevolenza, 1858 | F10, LD, Deck, Map | 6.7 ledger | VERIFIED |
+| San Fernando, 30 October 1884: at least nine killed (one historian counts 22) | F10, LD, Deck | 6.7 ledger | NARROWED |
+| Philadelphia 1844; Kearney; Rock Springs 1885, at least 28; New Orleans 1891, eleven | F10, LD, Deck | 6.7 ledger | VERIFIED |
+| Victoria 1855; Page Act 1875; Exclusion Act 1882, renewed 1892, permanent 1902, repealed 1943, no naturalization; Canada 1885; Natal 1897; Australia 1901, 52 of 1,359 | F10, LD, RC, Deck, Map | 6.7 ledger | VERIFIED |
+| British India about 230 million directly and 60 million under princes; Africa 1870 and 1914; the Congo's forced rubber, about £6,000 (1886) to over £1,100,000 (1900) | F10, LD, RC, Deck | 6.8 ledger | VERIFIED |
+| Raw cotton out, British cloth back; China's tariffs; British money in Argentina's railways; cheaper and more varied goods; gains "for some" | F10, LD, Deck | 6.8 ledger | NARROWED |
+| Pushback: Haiti (Unit 5); 1857 and 1858; Adwa, 1 March 1896; the Cherokee constitution 1827; the Congress, December 1885, 72 delegates | F10, LD, Deck | 6.8 ledger | VERIFIED |
+| Naoroji, 1871, quoted; the CED's sentence frame, adapted | PS, Deck, RC | 6.8 ledger | VERIFIED |
+| Every picture caption and credit | LD, RC, Deck | 6.6, 6.7 and 6.8 ledgers | VERIFIED |
+
+## New claims in this lesson
+
+| Claim | Where it appears | Source and what it actually says | Status |
+|---|---|---|---|
+| Most Chinese who went to California were not contract workers like those sent to Cuba and Peru; many borrowed the fare | F10, Deck, Map, LD | EH.net review of M. Ngai, *The Chinese Question*: "virtually no historians believe" that most were slaves or indentured on fixed-term contracts, though how free they were is debated; Wikipedia, "Credit-ticket system", citing Cloud and Galenson (1987): passage advanced and repaid, with no fixed term. Worded as "most chose to go, many on borrowed money", with the debt named. | NARROWED |
+| Migration was partly an effect of the other effects: a world economy that wanted workers, and empires that recruited and shipped them | F10, LD, Deck | CED KC-5.4 itself: migration changed "as a result of the emergence of transoceanic empires and a global capitalist economy." Population and crises at home were causes too, so "helped set off", never "caused". | VERIFIED |
+| Tens of millions of long-distance journeys had been made by 1900 | LD, RC (coach terms only), teacher notes | 6.8 ledger (McKeown's annual series). Kept off the yardstick board on purpose: students supply it. | VERIFIED |
+
+## Review findings
+

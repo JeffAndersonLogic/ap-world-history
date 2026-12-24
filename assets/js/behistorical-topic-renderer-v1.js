@@ -2152,6 +2152,15 @@ const BH_COMBINED_LESSONS = {
       "6.5"
     ],
     "closing": null
+  },
+  "6.67": {
+    "label": "Topics 6.6 and 6.7, with 6.8",
+    "short": "6.6 + 6.7 + 6.8",
+    "topics": [
+      "6.6",
+      "6.7"
+    ],
+    "closing": "6.8"
   }
 };
 // ── END INLINED COMBINED LESSONS ────────────────────────────────────────────

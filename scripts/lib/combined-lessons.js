@@ -55,7 +55,8 @@ const COMBINED_LESSONS = [
   { id: '5.89', topics: ['5.8', '5.9'], closing: '5.10' },
   // Unit 6 (Jeff, 2026-12-24): three pairings, built without class dates.
   { id: '6.12', topics: ['6.1', '6.2'] },
-  { id: '6.45', topics: ['6.4', '6.5'] }
+  { id: '6.45', topics: ['6.4', '6.5'] },
+  { id: '6.67', topics: ['6.6', '6.7'], closing: '6.8' }
 ];
 
 // The shape firestore/firestore.rules accepts for a topic key, after the

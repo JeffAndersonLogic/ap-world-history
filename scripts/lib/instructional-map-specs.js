@@ -725,7 +725,7 @@ module.exports = [
       { at: [-60.0, -3.1], label: 'Amazon', note: 'rubber, wild trees', side: 'right' },
       { at: [21.5, -1.5], label: 'Congo basin', note: 'rubber, wild vines', side: 'right' },
       { at: [24.77, -28.74], label: 'Kimberley', note: 'diamonds, from 1871', side: 'right' },
-      { at: [113.26, 23.13], label: 'Canton', note: 'opium destroyed, 1839', side: 'right' },
+      { at: [113.26, 23.13], label: 'Canton', note: 'opium seized, 1839', side: 'right' },
       { at: [-58.38, -34.6], label: 'Buenos Aires', note: 'docks, 1887 to 1897', side: 'right' }
     ],
     flows: [
@@ -747,6 +747,50 @@ module.exports = [
       { kind: 'flow', step: 4, text: 'Palm oil to Britain' }
     ],
     note: 'Labels in capitals name what each place sold. Arrows join two places; they are not routes. Shaded regions mark places, not borders, and are approximate.'
+  },
+
+  // Combined lesson 6.67 (Topics 6.6 and 6.7, with 6.8;
+  // docs/TOPIC-6-67-STORY-DRAFT.md): who decided, and where the walls went up.
+  {
+    id: 'topic-6-67',
+    code: 'Topics 6.6 and 6.7, with 6.8',
+    title: 'Who Moved, Who Decided, and the Walls, 1750 to 1901',
+    subtitle: 'Topics 6.6, 6.7 and 6.8 \u00b7 People on the Move',
+    highlights: [
+      { zone: [-98, 38.5, 17, 7], label: 'U.S. 1875, 1882', labelSide: 'below', tone: 'slate', legend: 'United States: Page Act 1875, Chinese Exclusion Act 1882' },
+      { zone: [-104, 57, 17, 4.5], label: 'Canada 1885', labelSide: 'above', tone: 'slate', legend: 'Canada: a $50 head tax on Chinese immigrants, 1885' },
+      { zone: [30.5, -28.8, 3.2, 2.6], label: 'Natal 1897', labelSide: 'right', tone: 'slate', legend: 'Natal: a European-language test, 1897' },
+      { zone: 'australia', label: 'Australia 1855, 1901', tone: 'slate', legend: 'Victoria: a tax on Chinese, 1855. Australia: dictation test, 1901' }
+    ],
+    points: [
+      { at: [112.8, 22.25], label: 'Taishan', note: 'wives stayed', side: 'right' },
+      { at: [13.7, 37.6], label: 'Sicily', note: 'wives stayed', side: 'right' },
+      { at: [-122.4, 37.8], label: 'San Francisco', note: 'arrow 3 arrives here', side: 'left' },
+      { at: [-61.5, 10.6], label: 'Trinidad', side: 'left' },
+      { at: [-82.4, 23.1], label: 'Cuba', side: 'right' },
+      { at: [-74, 40.7], label: 'New York', side: 'right' },
+      { at: [-58.38, -34.6], label: 'Buenos Aires', side: 'left' }
+    ],
+    flows: [
+      { from: [-8, 53.3], to: [-70.5, 42.2], tone: 'sky', label: 'Irish to New York', bow: -0.12 },
+      { from: [9, 44.4], to: [-55.8, -31.6], tone: 'sky', label: 'Italians to Buenos Aires', bow: 0.1 },
+      { from: [112.8, 22.25], to: [179, 33], tone: 'sky', label: 'Chinese to San Francisco', bow: -0.12 },
+      { from: [88.36, 22.57], to: [-58, 9.4], via: [[24, -43], [-12, -14]], tone: 'bronze', label: 'Indians to Trinidad' },
+      { from: [112.8, 22.25], to: [-78.8, 22], via: [[28, -26], [-5, 3]], tone: 'bronze', label: 'Chinese to Cuba' },
+      { from: [3, 6.4], to: [-38.5, -13], tone: 'plum', label: 'Enslaved Africans to Brazil', bow: 0.15 },
+      { from: [-0.1, 51.5], to: [148, -33.9], via: [[18, -30], [100, -31]], tone: 'plum', label: 'Convicts to Australia' }
+    ],
+    legend: [
+      { kind: 'flow', step: 1, tone: 'sky', text: 'Irish to New York: chose' },
+      { kind: 'flow', step: 2, tone: 'sky', text: 'Italians to Buenos Aires: chose' },
+      { kind: 'flow', step: 3, tone: 'sky', text: 'Chinese to San Francisco: chose, many in debt' },
+      { kind: 'flow', step: 4, tone: 'bronze', text: 'Indians to Trinidad, from 1845: a contract' },
+      { kind: 'flow', step: 5, tone: 'bronze', text: 'Chinese to Cuba, from 1847: a contract' },
+      { kind: 'flow', step: 6, tone: 'plum', text: 'Enslaved Africans to Brazil: forced' },
+      { kind: 'flow', step: 7, tone: 'plum', text: 'Convicts to Australia, to 1868: forced' },
+      { kind: 'area', tone: 'slate', text: 'Grey: a wall of law, with its year' }
+    ],
+    note: 'Arrows join two places; they are not routes. Arrow 3 crosses the Pacific: the right edge and the left edge are the same ocean.'
   },
   // ── Unit 6 ──────────────────────────────────────────────────────────────────
   {

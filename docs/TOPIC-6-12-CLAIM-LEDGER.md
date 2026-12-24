@@ -117,3 +117,15 @@ readability, CED and ownership.
 
 Three full passes still found defects, so one targeted fourth pass follows (one history reviewer, on
 the surfaces above), then the loop stops.
+
+### Pass 4, targeted, 2026-12-24 (4 small findings, none in what students read or see projected as fact: all fixed)
+
+| # | Finding | Disposition |
+|---|---|---|
+| T1 | The Rhodes cartoon and the soap advertisement have no alt text, so a screen-reader user cannot answer their prompts | FIXED: both described from the pictures; the original 6.1 page has the same gap (adjacent) |
+| T2 | Slide 20's notes: the Ottoman Empire recognized Leopold's association only later in 1885; slide 17's notes put the recognition at the conference | FIXED in both |
+| T3 | Slide 18's question says "this row"; Japan and the United States are in two rows | FIXED: "on this slide" |
+| T4 | Slide 17's alt text miscounts the clerks and raised hands | FIXED |
+
+The loop stops here under the stop rule. The passes trended down: 17, 13, 12, then 4 small items, with
+no false statement left in student text. Pearson's date, place, quotation and meaning were confirmed.

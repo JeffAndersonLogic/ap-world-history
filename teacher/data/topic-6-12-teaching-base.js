@@ -406,7 +406,7 @@ window.BEHISTORICAL_TEACHING = {
       "slide": 18,
       "range": "38-40",
       "teacher": "Spain and Portugal fade",
-      "students": "Name the two new powers in this row that were not European."
+      "students": "Name the two new powers on this slide that were not European."
     },
     {
       "id": "context",
@@ -1339,7 +1339,7 @@ window.BEHISTORICAL_TEACHING = {
           "Just after the period, on purpose"
         ],
         "land": [
-          "At the Berlin Conference the powers accepted the claims of King Leopold II's association to the Congo basin. From 1885 the Congo Free State was Leopold's own state, joined to Belgium only by having the same king. This is the CED's other example of KC-5.2.I.A.",
+          "In separate agreements around the time of the Berlin Conference, the powers accepted the claims of King Leopold II's association to the Congo basin. From 1885 the Congo Free State was Leopold's own state, joined to Belgium only by having the same king. This is the CED's other example of KC-5.2.I.A.",
           "His agents and the state's army forced people to collect wild rubber, with beatings, hostage-taking, mutilation and killing. Many people died; historians still argue about how many, so give no number.",
           "Missionaries and the British consul Roger Casement (report of 1904) exposed it; a commission Leopold appointed confirmed much of it in 1905. The Belgian Chamber voted to annex on 20 August 1908 (83 to 54) and the Senate on 9 September; Belgium took over on 15 November 1908, just after the unit's period.",
           "Forced labor continued under Belgian rule. A change of ruler is not a change of treatment.",
@@ -1400,7 +1400,7 @@ window.BEHISTORICAL_TEACHING = {
           "Students see the Treaty of Shimonoseki in the Evidence Lab.",
           "The banner is an AI-generated reconstruction, labeled on the slide, of Japanese troops landing near Keelung on Taiwan in late May 1895, after China had signed the island away: the treaty came first, and the island still had to be taken. It evokes the landing; it is not evidence of what that day looked like."
         ],
-        "ask": "Name the two new powers in this row that were not European.",
+        "ask": "Name the two new powers on this slide that were not European.",
         "listenFor": "Japan and the United States.",
         "ap": "Three questions: before, Spain or Qing China; how, a treaty after a war, with a payment in 1898; who moved in, officials and soldiers."
       }
@@ -1497,7 +1497,7 @@ window.BEHISTORICAL_TEACHING = {
           "The conference met in Berlin from 15 November 1884 to 26 February 1885, when the General Act was signed. Fourteen states sent representatives; no African state was invited, and the Sultan of Zanzibar's request to send one was refused.",
           "In 1870, apart from French Algeria, Portugal's Angola and Mozambique, and Britain's Cape Colony and Natal in the south, European states held mostly trading posts on Africa's coasts.",
           "Article 34: a power taking new land on the African coast must notify the other signatories. Article 35: the signatories \"recognize the obligation to insure the establishment of authority in the regions occupied by them on the coasts of the African Continent sufficient to protect existing rights, and, as the case may be, freedom of trade and of transit\" (effective occupation). It does not say \"control,\" and protectorates were outside it. Both apply to new coastal claims. Students read Article 35, beside Article 6, in the Evidence Lab.",
-          "The conference did not draw Africa's borders. Even the Congo association's borders were set in separate treaties signed alongside it, and later revised. The United States (April 1884), Germany (November 1884) and the other powers recognized Leopold's association in separate agreements before and during the conference, not in the General Act. Most borders were drawn over the next two decades in treaties between European powers."
+          "The conference did not draw Africa's borders. Even the Congo association's borders were set in separate treaties signed alongside it, and later revised. The United States (April 1884), Germany (November 1884) and the other powers, except the Ottoman Empire, which followed later in 1885, recognized Leopold's association in separate agreements before the conference closed, not in the General Act. Most borders were drawn over the next two decades in treaties between European powers."
         ],
         "ask": "What did the Berlin Conference decide, and what did it not decide?",
         "listenFor": "It set rules for claiming land; it did not divide Africa or draw the borders.",

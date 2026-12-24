@@ -335,6 +335,16 @@ const DECKS = [
     backUrl: 'lesson-6-45-what-the-land-gave-who-set-the-terms.html#lecture'
   },
   {
+    // Combined lesson: Topics 6.6 and 6.7, with 6.8 (docs/claude/combined-lessons.md).
+    key: '6.67',
+    sources: [
+      'teacher/data/topic-6-67-teaching-base.js',
+      'teacher/data/topic-6-67-presentation-assets.js'
+    ],
+    student: 'assets/data/presentations/topic-6-67-student.js',
+    backUrl: 'lesson-6-67-people-on-the-move.html#lecture'
+  },
+  {
     key: '6.3',
     sources: [
       'teacher/data/topic-6-3-teaching-base.js',
@@ -619,6 +629,7 @@ function buildDeck(deck) {
     '6.2': topic31Slides,
     '6.12': topic31Slides,
     '6.45': topic31Slides,
+    '6.67': topic31Slides,
     '6.3': topic31Slides,
     '6.4': topic31Slides,
     '6.5': topic31Slides,

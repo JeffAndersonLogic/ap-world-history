@@ -1028,6 +1028,68 @@ window.BEHISTORICAL_KEY_CONCEPTS = {
       "text": "Trade in some commodities was organized in a way that gave merchants and companies based in Europe and the U.S. a distinct economic advantage."
     }
   ],
+  "6.67": [
+    {
+      "code": "Unit 6: Learning Objective F",
+      "text": "Explain how various environmental factors contributed to the development of varied patterns of migration from 1750 to 1900."
+    },
+    {
+      "code": "Unit 6: Learning Objective G",
+      "text": "Explain how various economic factors contributed to the development of varied patterns of migration from 1750 to 1900."
+    },
+    {
+      "code": "KC-5.4.I",
+      "text": "Migration in many cases was influenced by changes in demographics in both industrialized and unindustrialized societies that presented challenges to existing patterns of living."
+    },
+    {
+      "code": "KC-5.4.I.B",
+      "text": "Because of the nature of new modes of transportation, both internal and external migrants increasingly relocated to cities. This pattern contributed to the significant global urbanization of the 19th century. The new methods of transportation also allowed for many migrants to return, periodically or permanently, to their home societies."
+    },
+    {
+      "code": "KC-5.4.II.A",
+      "text": "Many individuals chose freely to relocate, often in search of work."
+    },
+    {
+      "code": "KC-5.4.II.B",
+      "text": "The new global capitalist economy continued to rely on coerced and semicoerced labor migration, including enslavement Chinese and Indian indentured servitude, and convict labor."
+    },
+    {
+      "code": "Unit 6: Learning Objective H",
+      "text": "Explain how and why new patterns of migration affected society from 1750 to 1900."
+    },
+    {
+      "code": "KC-5.4.III.A",
+      "text": "Migrants tended to be male, leaving women to take on new roles in the home society that had been formerly occupied by men."
+    },
+    {
+      "code": "KC-5.4.III.B",
+      "text": "Migrants often created ethnic enclaves in different parts of the world that helped transplant their culture into new environments."
+    },
+    {
+      "code": "KC-5.4.III.C",
+      "text": "Receiving societies did not always embrace immigrants, as seen in the various degrees of ethnic and racial prejudice and the ways states attempted to regulate the increased flow of people across their borders."
+    },
+    {
+      "code": "Unit 6: Learning Objective I",
+      "text": "Explain the relative significance of the effects of imperialism from 1750 to 1900."
+    },
+    {
+      "code": "KC-5.1",
+      "text": "The development of industrial capitalism led to increased standards of living for some, and to continued improvement in manufacturing methods that increased the availability, affordability, and variety of consumer goods."
+    },
+    {
+      "code": "KC-5.2",
+      "text": "As states industrialized, they also expanded existing overseas empires and established new colonies and transoceanic relationships."
+    },
+    {
+      "code": "KC-5.3",
+      "text": "The 18th century marked the beginning of an intense period of revolution and rebellion against existing governments, leading to the establishment of new nation-states around the world."
+    },
+    {
+      "code": "KC-5.4",
+      "text": "As a result of the emergence of transoceanic empires and a global capitalist economy, migration patterns changed dramatically, and the numbers of migrants increased significantly."
+    }
+  ],
   "7.1": [
     {
       "code": "Unit 7: Learning Objective A",

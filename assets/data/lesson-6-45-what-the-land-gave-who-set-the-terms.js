@@ -209,19 +209,19 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "Britain paid silver for tea until its merchants found **opium**. The **East India Company** controlled opium growing in Bengal as a monopoly and sold it at auction; private merchants smuggled it into China, where it was banned. American merchants carried opium from the Ottoman Empire.",
           "In 1839 **Lin Zexu** destroyed more than 20,000 chests. Britain sent warships and won the first **Opium War**. The **Treaty of Nanjing** (1842) opened five ports, gave Hong Kong to Britain, and promised a fixed **tariff**, set low in 1843, when British subjects also got their own courts in China.",
-          "From 1856 to 1860 **Britain and France** fought China together: eleven more ports, and opium made legal. China kept its emperor and its government, but could no longer set its own tariffs, judge foreigners on its soil, or keep opium out."
+          "In a second war, 1856 to 1860, **Britain, soon joined by France**, forced more: eleven more ports, and opium made legal. China kept its emperor and its government, but could no longer set its own tariffs, judge foreigners on its soil, or keep opium out."
         ],
         image: {
           title: "The Nemesis destroying Chinese war junks, Anson's Bay, 7 January 1841",
           url: "../assets/images/commons/the-hon-e-i-co-iron-steam-ship-nemesis-with-boats-of-sulphur-calliope-30f381.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:The_Hon._E.I._Co._Iron_Steam_Ship_Nemesis,_..._with_boats_of_Sulphur,_Calliope,_Larne_and_Starling,_destroying_the_Chinese_War_Junks,_in_Anson's_Bay,_Jany_7th_1841_PAH8893.jpg",
-          caption: "Print painted and engraved by Edward Duncan, published in London in 1843 and dedicated to the directors of the East India Company, whose iron steamship Nemesis it shows. National Maritime Museum, Greenwich. A British picture made for the Company: a point of view, not a neutral record."
+          caption: "Print painted and engraved by Edward Duncan, published in London in 1843 and dedicated to the directors of the East India Company, whose iron steamship Nemesis it shows. National Maritime Museum, Greenwich. A British picture, sold by a London print publisher: a point of view, not a neutral record."
         }
       },
       {
         title: "Argentina and Egypt: Loans and Debt",
         bullets: [
-          "**Argentina** was independent. In 1882 its Congress approved new docks for Buenos Aires, drawn by a British engineer and paid for with money raised in London through **Barings** bank. British companies came to own many of its railways. Landowners grew rich on exports, but the loans were owed in London, and when the boom collapsed in 1890 the economy shrank by about a tenth. Historians still argue whether this was empire.",
+          "**Argentina** was independent. In 1882 its Congress approved a plan for new docks at Buenos Aires. A British engineer designed them, and the money was raised in London through **Barings** bank. British companies came to own many of its railways. Landowners grew rich on exports, but the loans were owed in London, and when the boom collapsed in 1890 the economy shrank by about a tenth. Historians still argue whether this was empire.",
           "**Egypt** borrowed heavily from European banks during its cotton boom and after it, for railways, canals and the **Suez Canal** (1869). Cotton prices fell; the loans still had to be repaid. In 1875 its ruler, Isma'il, sold Egypt's canal shares to Britain. In 1876 a commission acting for its European **creditors** began overseeing its debts.",
           "In 1882, after a revolt led by Ahmed Urabi, Britain invaded and occupied Egypt. Control through debt ended in an army."
         ],
@@ -237,7 +237,7 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "**Follow the crop past the field.** Growing it was one step. Lending, shipping, selling, spinning and weaving were others.",
           "**Cotton:** India, once the world's great maker of cotton cloth, sent raw cotton to Britain and bought British machine-made cloth. In Egypt, European firms ran Alexandria's export houses and the banks that financed them.",
-          "**Palm oil:** European firms owned the ships, and the oil was sold in Britain. **Jaja of Opobo**, a broker-king, sold directly to buyers in Britain and taxed British traders. In 1887 a British official invited him to talks, seized him, and had him exiled.",
+          "**Palm oil:** European firms owned the ships, and the oil was sold in Britain. British firms wanted to buy straight from the producers, but **Jaja of Opobo**, a broker-king, controlled the trade inland, shipped oil to Britain himself, and taxed British traders. In 1887 a British official invited him to talks, seized him, and had him exiled.",
           "Not every trade worked this way: the College Board says \"**some** commodities.\""
         ],
         image: {
@@ -254,7 +254,7 @@ window.BEHISTORICAL_LESSON = {
     url: "../assets/images/instructional-maps/topic-6-45.svg",
     sourceUrl: "../assets/images/instructional-maps/topic-6-45.svg",
     caption: "BeHistorical reference map. Shaded regions mark places this lesson follows, labeled with what each sold; dots mark places named in the lesson. Regions are approximate and are not borders.",
-    intro: "Start with the shaded regions: each one is labeled with a good it sold. The key says what the land gave and who set the terms. The numbered arrows show goods moving one way and money moving the other.",
+    intro: "Start with the shaded regions: each one is labeled with a good it sold. The key says what the land gave and who set the terms. Arrows 1, 3 and 4 show goods being sold. Arrow 2 shows British money going into Argentina.",
     prompt: "Choose one place whose own government set the terms of its trade and one place where someone else came to set them. For each, what did the land give, and who wanted it? Then follow arrow 2: what moved from Britain to Argentina, and how is it different from what moves on the other arrows?"
   },
   first10: {
@@ -275,7 +275,7 @@ window.BEHISTORICAL_LESSON = {
     questions: [
       "Who is Fillmore, who is he speaking to, and whose wishes is he speaking for? What does he want?",
       "Fillmore says Peru would \"promote its own best interests\" by removing \"restraints on this traffic\" (limits on this trade). Peru's government owned the guano and controlled its sale. Who was setting the terms of this trade in 1850, and why might Peru's leaders have disagreed with him?",
-      "Eight years earlier Britain had also wanted to change another country's terms of trade. Using the lesson, compare what Fillmore uses here with what Britain used to get the Treaty of Nanjing. What does the comparison show about how a buyer could change the terms?"
+      "Eight years earlier Britain had also wanted to change another country's terms of trade. Using the lesson, compare how Fillmore tries to get Peru to change its terms with how Britain got China to change its terms in the Treaty of Nanjing. What does the comparison show about how a buyer could change the terms?"
     ]
   },
   beSurreal: {
@@ -283,7 +283,7 @@ window.BEHISTORICAL_LESSON = {
     desc: "London, the 1880s. You pick up a cheap bar of soap in a corner shop, and it starts to tell you where it came from.",
     intro: "It is a wet evening in London in the 1880s. You work in a factory, and on the way home you stop at a corner shop and buy a bar of soap, cheap enough for a factory worker to afford. As you hold it, it seems to speak. It was made in a soap works in England, it says, but it did not start there. Its oil was pressed from the fruit of palm trees in the forests of West Africa, carried in canoes down the rivers of the Niger Delta by African traders, poured into barrels at the coast and shipped to Liverpool. And the cloth those traders took home in exchange, it adds, was woven in a cotton mill in Lancashire, in the north of England.",
     detail: "In the late 1790s Britain bought under 200 tons of palm oil a year. By the early 1850s it bought more than 30,000 tons a year.",
-    prompt: "Trace the bar of soap back to where it began. What did the land give, and who in West Africa did the work? Then ask the soap a harder question: at each step of its trip (the forest, the river, the ship, the soap works, the shop), who could set the price, and who had to take it?"
+    prompt: "Trace the bar of soap back to where it began. What did the land give, and who in West Africa did the work? Then ask the soap a harder question, using the reading: who ran the trade on the river, who owned the ships, and what happened in 1887 to a broker-king who sold straight to buyers in Britain? Who was setting the terms by then?"
   },
   beInTheRoom: {
     url: "../beintheroom/unit-6/the-customs-house-loan.html",

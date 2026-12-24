@@ -58,3 +58,34 @@ Surface codes: **F10** First & 10; **LD** lesson data; **RC** renderer config; *
 | P3 | A caption explains the picture's file name | FIXED in this lesson; the original 6.5 captions keep it (adjacent) |
 | P5 | The guano region covers half of South America's west coast | FIXED: Peru's coast only |
 | P6 | Slide 27: "Britain, then France" reads as one after the other | FIXED: "Britain, later with France" |
+
+### Pass 2, 2026-12-24
+
+| # | Finding | Disposition |
+|---|---|---|
+| P1 | Map card says goods move one way and money the other; the arrow 2 heading reads as meat | FIXED in the intro and the key heading |
+| P2 | BeSurreal asks who set the price at five steps the lesson never covers | FIXED: asks only what the reading tells |
+| P3 | Primary Source question 3: "what Fillmore uses" has no object | FIXED |
+| H1 | The Nemesis print is called "made for the Company"; its lettering shows only a London print publisher and a dedication to the directors | FIXED on lecture card 6, the slide's notes and the Evidence Lab question. The original 6.5 page has the same wording (adjacent) |
+| H2 | "Bitter debate" in Congress over the port plans is not supported; sources disagree on how long the 1882 debate was | NARROWED: "the argument went on for years" |
+| H3 | Gootenberg's "approximately two-thirds of the profits" could not be found again | REMOVED; the confirmed "60 percent of final sales" stays |
+| H4 | The note on Jaja leaves out that Delta trading houses, his included, used enslaved workers | FIXED in the note |
+| H5 | Who drew the 1882 sketch (most sources say Hawkshaw, one says Guillermo White) | KEPT: most sources credit Hawkshaw |
+
+### Pass 3, 2026-12-24 (9 page findings, 6 history findings, 1 found by the builder)
+
+| # | Finding | Disposition |
+|---|---|---|
+| P1 | Map question asks who wanted each good; the key does not say | FIXED: buyers added to the key |
+| P2 | Slide 29's Ottoman debt example is a near-model for Checkpoint 2's Egypt path | FIXED: now Siam, the Bowring Treaty of 1855 (import duty limited to three percent) |
+| P3 | Slide 9: "for it" points at nothing after the cut | FIXED: clause restored |
+| P4 | Slide 26 and reading section 7 do not say Jaja stood between the firms and the producers | FIXED on both, and on the lecture card |
+| P5 | Slide 21's large date reads 1860; the events start in 1856 | FIXED |
+| P6 to P9 | Goodyear, "the Company", Madero and "inputs" appear on slides before students have met them | FIXED: plain words, or the full name |
+| H1 | The 1882 dock plan is said to be already drawn by Hawkshaw; sources differ on who drew the sketch, and his firm's detailed plans came by 1885 or 1886 | NARROWED everywhere: a British engineer designed the docks. The Port Vote scenario says "has drawn his plan" (adjacent: it belongs to 6.5) |
+| H2 | American guano buyers are said to have fed cities; much of it went on tobacco and cotton | FIXED in the reading and slides |
+| H3 | France did not fight from 1856; it joined in 1857 | FIXED in the reading, lecture card and slide 21 |
+| H4 | The opium was destroyed at Humen, not at Canton | FIXED on the map: "opium seized, 1839" |
+| H5 | Palm oil greased factories' machines; it was not wanted by machine makers | FIXED |
+| H6 | Notes: Dock 1 opened in 1890 (the South Basin in 1889); Liebig's company dates from December 1865, the works are older | FIXED |
+| B1 | The Evidence Lab text card draws six lines and drops the rest without a mark: four cards here lost their endings (Nanjing, Congo, opium, docks) | FIXED: each excerpt trimmed to fit, with its cuts marked. The original pages lose the same words (adjacent) |
