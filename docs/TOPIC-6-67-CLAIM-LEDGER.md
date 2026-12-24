@@ -127,3 +127,16 @@ required", because sources differ on which government ordered it.
 | 3 | Slide 2's note accepted "land and many workers" for beef and guano | FIXED: guano needed no farmland; beef needed land and few workers |
 
 Trend: pass 1, 23; pass 2, 15; pass 3, 10. No myth after pass 1; what is left is scope and wording.
+
+### Pass 4, targeted (2026-12-24): 5 findings, all accepted. The loop is stopped.
+
+| # | Finding | Disposition |
+|---|---|---|
+| 1 | Slide 19's band and the map text still gave every Taishan wife "work men had held" and a home in the husband's family | NARROWED: "did more on their own"; "most Taishan wives" |
+| 2 | Slide 17 said "young men"; only one of its rows is about age, and the CED says "male" | NARROWED: "men"; the note says many were young |
+| 3 | Slide 18's left column, "The husband", sat above "Husband and wife decided together" | FIXED: "With him home". The strip "What did not change" is now "The limit", as on card 5, because Checkpoint 1 asks for the other phrase |
+| 4 | Slide 15's note gave Fiji's ten-year free passage as a term of indenture everywhere | FIXED: said of Fiji's form |
+| 5 | Slide 23's note said the later laws copied the earlier ones, from one example | NARROWED: "some" |
+
+Findings by pass: 23, 15, 10, 5. Passes 2 to 4 found scope and wording, no new myth. After three
+passes that found defects, the fourth was targeted, and the loop stops here (build-topic, Phase 9C).

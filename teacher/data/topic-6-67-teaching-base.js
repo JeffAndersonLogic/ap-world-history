@@ -80,7 +80,7 @@ window.BEHISTORICAL_TEACHING = {
         "title": "The place they left",
         "kc": "KC-5.4.III.A",
         "points": [
-          "Mostly young men; Irish women about equal",
+          "Mostly men; Irish women about equal",
           "Sutera: wives decided alone, on remittances",
           "Taishan: Gold Mountain wives, often for decades",
           "The limit: the money still came from the men"
@@ -406,7 +406,7 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       "id": "wholeft",
-      "label": "Most who crossed were young men.",
+      "label": "Most who crossed were men.",
       "minutes": 1,
       "slide": 17,
       "range": "35-36",
@@ -1274,7 +1274,7 @@ window.BEHISTORICAL_TEACHING = {
           "Semicoerced: neither slavery nor a free contract"
         ],
         "land": [
-          "An indentured servant signed a contract to work for one employer for a set number of years, usually five, in return for the passage, a wage, a place to live and, after ten years, the right to a free passage home. These are clauses from the form a recruiter offered intending emigrants in Madras in 1912, for Fiji, printed in K. L. Gillion's history of Indian migration to Fiji. Read them aloud; the ellipses mark cuts.",
+          "An indentured servant signed a contract to work for one employer for a set number of years, usually five, in return for the passage, a wage and a place to live. Fiji's form also promised a free passage home after ten years. These are clauses from the form a recruiter offered intending emigrants in Madras in 1912, for Fiji, printed in K. L. Gillion's history of Indian migration to Fiji. Read them aloud; the ellipses mark cuts.",
           "Then read what the form leaves out. Under colonial law a worker who left the estate without a pass or refused work could be fined or jailed. Gillion shows these penal sanctions \"were not mentioned in the agreements the emigrants signed in India.\"",
           "That is what \"semicoerced\" means: not enslaved (the worker signed, could not be sold, and the term ended), and not free (for five years, leaving was a crime).",
           "The Evidence Lab (Module 07) has a card on clauses 9 and 10, the way home."
@@ -1362,9 +1362,9 @@ window.BEHISTORICAL_TEACHING = {
     {
       "phase": "wholeft",
       "kind": "perspective-bands",
-      "eyebrow": "III · The Place They Left · Mostly Young Men",
+      "eyebrow": "III · The Place They Left · Mostly Men",
       "kc": "KC-5.4.III.A",
-      "title": "Most who crossed were young men.",
+      "title": "Most who crossed were men.",
       "footer": "The exception: **Irish women** left in about equal numbers, many to work as **servants**.",
       "template": {
         "voices": [
@@ -1401,7 +1401,7 @@ window.BEHISTORICAL_TEACHING = {
           "\"Tended to be\": a pattern with an exception"
         ],
         "land": [
-          "Most of the people who crossed oceans for work were young men, and many planned to come home. The 1890 United States census counted more than 25 Chinese men for every Chinese woman (about 27 to 1 in its own tables).",
+          "Most of the people who crossed oceans for work were men, many of them young, and many planned to come home. The 1890 United States census counted more than 25 Chinese men for every Chinese woman (about 27 to 1 in its own tables).",
           "Indian indentured workers were mostly men too. From the late 1860s officials required recruiters to send 40 women for every 100 men, a rule made because so few women had been going.",
           "More than a million Sicilians left their island between 1880 and 1914, most of them men.",
           "The CED says migrants \"tended to be\" male, and it means tended. Irish women left in about the same numbers as Irish men, and many went alone, to work as servants in American cities. A pattern with an exception is still a pattern."
@@ -1420,7 +1420,7 @@ window.BEHISTORICAL_TEACHING = {
         "place": "Sutera, Sicily, 1880 to 1920",
         "before": {
           "label": "Before he left",
-          "who": "The husband"
+          "who": "With him home"
         },
         "after": {
           "label": "While he was away",
@@ -1444,7 +1444,7 @@ window.BEHISTORICAL_TEACHING = {
             "after": "She went to the **town officials** herself"
           }
         ],
-        "keptLabel": "What did not change",
+        "keptLabel": "The limit",
         "kept": "The money still came from **him**, and the family depended on whether he kept sending it."
       },
       "notes": {
@@ -1487,7 +1487,7 @@ window.BEHISTORICAL_TEACHING = {
           "text": "\"Gold Mountain wives\" raised children without their husbands, often for decades. Some ran the whole household."
         },
         "claimLabel": "New roles, with limits",
-        "claim": "Women took on work men had held, on money sent from **abroad**; in Taishan, inside the **husband's family**."
+        "claim": "Wives did more on their own, on money sent from **abroad**; most Taishan wives still lived in the **husband's family**."
       },
       "notes": {
         "minutes": 1,
@@ -1721,7 +1721,7 @@ window.BEHISTORICAL_TEACHING = {
           "States began to control who could cross their borders, and many of the best-known walls were built against Asian migrants. Read the wall from the bottom up.",
           "1855, the colony of Victoria in Australia: a £10 tax on each Chinese man who arrived, and a limit on how many a ship could carry. 1875, the United States: the Page Act barred women brought in for prostitution and had American consuls in Asia check women before they sailed, and officials screened Chinese women so hard, before they sailed and again when they landed, that few Chinese women came after 1875. 1882: the Chinese Exclusion Act, which stopped Chinese laborers from coming for ten years, was renewed, and said no Chinese immigrant could become a citizen. 1885, Canada: a $50 head tax on most Chinese immigrants (merchants and students were exempt), raised later.",
           "1897, Natal: a test in a European language that let officials keep out Indians without naming them. 1901, Australia, just past the period: the same idea as a dictation test, on which the White Australia policy was built.",
-          "The later laws copied the earlier ones: Natal's test was taken up in Australia. The CED's two examples of regulation, the Chinese Exclusion Act and the White Australia policy, are both on this wall."
+          "Some later laws copied earlier ones: Natal's test was taken up in Australia. The CED's two examples of regulation, the Chinese Exclusion Act and the White Australia policy, are both on this wall."
         ],
         "ask": "Natal and Australia never named Indians or Chinese in their tests. Why use a test instead?",
         "listenFor": "A test kept the same people out without saying so; the officer decided who took it and in what language."

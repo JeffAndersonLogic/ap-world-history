@@ -480,8 +480,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
     },
     {
       "kind": "perspective-bands",
-      "eyebrow": "III · The Place They Left · Mostly Young Men",
-      "title": "Most who crossed were young men.",
+      "eyebrow": "III · The Place They Left · Mostly Men",
+      "title": "Most who crossed were men.",
       "footer": "The exception: **Irish women** left in about equal numbers, many to work as **servants**.",
       "kc": "KC-5.4.III.A",
       "template": {
@@ -520,7 +520,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "place": "Sutera, Sicily, 1880 to 1920",
         "before": {
           "label": "Before he left",
-          "who": "The husband"
+          "who": "With him home"
         },
         "after": {
           "label": "While he was away",
@@ -544,7 +544,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "after": "She went to the **town officials** herself"
           }
         ],
-        "keptLabel": "What did not change",
+        "keptLabel": "The limit",
         "kept": "The money still came from **him**, and the family depended on whether he kept sending it."
       }
     },
@@ -569,7 +569,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "text": "\"Gold Mountain wives\" raised children without their husbands, often for decades. Some ran the whole household."
         },
         "claimLabel": "New roles, with limits",
-        "claim": "Women took on work men had held, on money sent from **abroad**; in Taishan, inside the **husband's family**."
+        "claim": "Wives did more on their own, on money sent from **abroad**; most Taishan wives still lived in the **husband's family**."
       }
     },
     {

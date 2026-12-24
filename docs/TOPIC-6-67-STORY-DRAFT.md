@@ -86,7 +86,7 @@ Africans were landed in Brazil and Cuba long after the bans. Where slavery ended
 indentured workers from India. Chinese workers were tricked or kidnapped onto ships for Cuba and Peru.
 Convicts were sentenced.
 
-**Part 3: The place they left.** Most migrants were young men. In Sutera, a Sicilian town, wives had
+**Part 3: The place they left.** Most migrants were men. In Sutera, a Sicilian town, wives had
 always handled the everyday money; with husbands abroad they made the big decisions alone and went to
 the officials themselves. In Taishan, "Gold Mountain wives" raised their children without their husbands, often for decades, and some ran the whole household. The roles were
 new. The money still came from the men.

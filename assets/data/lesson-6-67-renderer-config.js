@@ -35,7 +35,7 @@
       },
       {
         label: "Taishan and Sicily",
-        detail: "Two places many men left. Most wives stayed, and took on new work."
+        detail: "Two places many men left. Most wives stayed, and did more on their own."
       }
     ]
   };
