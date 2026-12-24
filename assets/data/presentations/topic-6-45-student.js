@@ -202,7 +202,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "footer": "Who wrote it, for whom and why tells you **what the source can show**.",
       "kc": "KC-5.1.II.A",
       "template": {
-        "quote": "The Oil Rivers ... subsist entirely on palm oil for it. ... [W]ere a cheap substitute to be found for palm oil at home, the population of the Oil Rivers ... would starve.",
+        "quote": "The Oil Rivers, which send out the greatest quantity of trade ... subsist entirely on palm oil for it. ... [W]ere a cheap substitute to be found for palm oil at home, the population of the Oil Rivers ... would starve.",
         "attribution": {
           "author": "Mary Kingsley",
           "work": "Travels in West Africa",
@@ -241,7 +241,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "label": "Who wanted it",
             "cells": [
-              "Factories, after Goodyear (**1839**); bicycle **tires**, **1888**",
+              "Factories, once rubber could be made **tough** (1839); bicycle **tires**, **1888**",
               "The same factories, then car tires"
             ]
           },
@@ -380,7 +380,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "after": {
           "tag": "1750 to 1900",
           "items": [
-            "Inputs for **factories** and **food for cities**",
+            "Raw materials for **factories** and **food for cities**",
             "Far more, far faster: **steamships, railways, refrigerated ships**",
             "From rainforests to desert islands, many **not colonies** (Argentina, Peru)"
           ]
@@ -472,7 +472,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "Bengal",
-            "text": "The Company sells **opium** at auction in **Calcutta**."
+            "text": "The **East India Company** sells **opium** at auction in **Calcutta**."
           },
           {
             "label": "Canton",
@@ -602,7 +602,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "footer": "Britain **and France** expanded their influence in China through the Opium Wars.",
       "kc": "KC-5.2.I.E",
       "template": {
-        "date": "1860",
+        "date": "1856",
         "before": {
           "tag": "1843",
           "items": [
@@ -614,7 +614,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "after": {
           "tag": "1856 to 1860",
           "items": [
-            "**Britain and France** fight China together",
+            "**Britain**, then **France** too, fights China again",
             "**Eleven** more treaty ports",
             "Foreign diplomats in **Beijing**; opium made **legal**"
           ]
@@ -638,11 +638,11 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "beats": [
           {
             "label": "1882",
-            "text": "Congress approves Madero's plan, drawn by a British engineer."
+            "text": "Congress approves a local merchant's plan for new docks."
           },
           {
             "label": "1887",
-            "text": "Work begins, paid for with money raised in London."
+            "text": "Work begins: a **British** engineer's design, money raised in **London**."
           },
           {
             "label": "1890",
@@ -786,7 +786,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "Jaja",
-            "text": "Sells direct to British buyers and taxes British traders."
+            "text": "Stands in between: ships oil to Britain himself and taxes British traders."
           },
           {
             "label": "1887",
@@ -836,7 +836,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "label": "West Africa",
             "cells": [
               "Forest belt: palm oil",
-              "Soap, candle and machine makers",
+              "Soap and candle makers; factories, for grease",
               "British firms; force in 1887"
             ]
           },
@@ -852,7 +852,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "label": "Peru",
             "cells": [
               "Rainless coast: guano",
-              "Farms that fed cities",
+              "Farmers in Britain and the United States",
               "Peru's own government"
             ]
           },
@@ -906,7 +906,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "template": {
         "frame": "Because {{the push}}, {{who}} used {{the tool}} to control {{what}}, so {{who}} set the terms and gained {{what}}.",
         "exampleLabel": "Filled in, with a case from outside today's lesson",
-        "example": "Because **European banks and investors held Ottoman loans and wanted to be repaid**, **the creditors** used **a debt administration, set up in 1881,** to control **some of the empire's taxes**, so **the creditors** set the terms and gained **repayment from those taxes**."
+        "example": "Because **British merchants wanted to sell more in Siam**, **Britain** used **a treaty, signed in 1855,** to control **Siam's tax on imports**, so **Britain** set the terms and gained **a low tax on its goods**."
       }
     },
     {

@@ -19,19 +19,19 @@
     key: [
       {
         label: "Egypt, cotton (arrow 3)",
-        detail: "The land: Nile water and sun. The terms: loans from European banks, a commission acting for its creditors from 1876, and British occupation from 1882. Egypt kept its own ruler and was not annexed."
+        detail: "The land: Nile water and sun. The buyers: textile mills in Europe. The terms: loans from European banks, a commission acting for its creditors from 1876, and British occupation from 1882. Egypt kept its own ruler and was not annexed."
       },
       {
         label: "Niger Delta, palm oil (arrow 4)",
-        detail: "The land: oil palms of the forest belt. The terms: African brokers ran the trade inland; British firms owned the ships and the market. Britain declared a protectorate over the coast in 1885 and exiled Jaja of Opobo in 1887."
+        detail: "The land: oil palms of the forest belt. The buyers: British makers of soap and candles, and factories that needed grease. The terms: African brokers ran the trade inland; British firms owned the ships and the market. Britain declared a protectorate over the coast in 1885 and exiled Jaja of Opobo in 1887."
       },
       {
         label: "Argentina, meat (arrow 2: British money coming in)",
-        detail: "The land: the pampas, grass all year. The terms: Argentina was independent and invited British money, which built the Buenos Aires docks (1887 to 1897) and many railways."
+        detail: "The land: the pampas, grass all year. The buyers: workers in Britain's cities. The terms: Argentina was independent and invited British money, which built the Buenos Aires docks (1887 to 1897) and many railways."
       },
       {
         label: "Peru, guano",
-        detail: "The land: a rainless coast and millions of seabirds. The terms: Peru's own government owned the guano and controlled its sale, from the 1840s."
+        detail: "The land: a rainless coast and millions of seabirds. The buyers: farmers in Britain and the United States. The terms: Peru's own government owned the guano and controlled its sale, from the 1840s."
       },
       {
         label: "China, tea",
@@ -250,10 +250,10 @@
       title: "The Treaty of Nanjing",
       label: "Treaty · Britain and China, signed 29 August 1842, Articles 2 and 10 (the treaty's English text)",
       sourceText: [
-        "“His Majesty the Emperor of China agrees, that British Subjects, with their families and establishments, shall be allowed to reside, for the purpose of carrying on their mercantile pursuits, without molestation or restraint, at the cities and towns of Canton, Amoy, Foochowfoo, Ningpo, and Shanghai ...”",
-        "“His Majesty the Emperor of China agrees to establish at all the Ports which are ... to be thrown open for the resort of British Merchants, a fair and regular Tariff of Export and Import Customs and other Dues ...”"
+        "“His Majesty the Emperor of China agrees, that British Subjects ... shall be allowed to reside, for the purpose of carrying on their mercantile pursuits ... at ... Canton, Amoy, Foochowfoo, Ningpo, and Shanghai ...”",
+        "“... agrees to establish at all the Ports ... a fair and regular Tariff of Export and Import Customs ...”"
       ],
-      alt: "Text plate. Treaty of Nanjing, 29 August 1842, Article 2: “His Majesty the Emperor of China agrees, that British Subjects, with their families and establishments, shall be allowed to reside, for the purpose of carrying on their mercantile pursuits, without molestation or restraint, at the cities and towns of Canton, Amoy, Foochowfoo, Ningpo, and Shanghai.” Article 10: “His Majesty the Emperor of China agrees to establish at all the Ports which are ... to be thrown open for the resort of British Merchants, a fair and regular Tariff of Export and Import Customs and other Dues.”",
+      alt: "Text plate. Treaty of Nanjing, 29 August 1842, Article 2: “His Majesty the Emperor of China agrees, that British Subjects ... shall be allowed to reside, for the purpose of carrying on their mercantile pursuits ... at ... Canton, Amoy, Foochowfoo, Ningpo, and Shanghai ...” Article 10: “... agrees to establish at all the Ports ... a fair and regular Tariff of Export and Import Customs ...”",
       caption: "Signed aboard a British warship at Nanjing after China lost the first Opium War. \"Mercantile pursuits\" means trading; a tariff is a tax on goods coming in or going out.",
       prompt: "What does China agree to in these two articles? Who gains from each? China signed this after losing a war. Does \"agrees\" mean China wanted this? Who decided what was \"fair\"?"
     },
@@ -261,11 +261,11 @@
       title: "The opium trade in the 1911 Britannica",
       label: "Encyclopedia · “Opium,” Encyclopaedia Britannica, 11th edition (1910 to 1911)",
       sourceText: [
-        "“... in 1776 the annual export reached 1000 chests ... Although the importation was forbidden by the Chinese imperial authorities in 1796 ... the trade ... had increased during 1820–1830 to 16,877 chests per annum.”",
-        "“... 20,201 chests of opium ... were destroyed by the Chinese commissioner Lin ... The importation of opium continued and was legalized in 1858.”"
+        "“... in 1776 the annual export reached 1000 chests ... Although the importation was forbidden ... in 1796 ... the trade ... had increased during 1820–1830 to 16,877 chests ...”",
+        "“... 20,201 chests ... were destroyed by the Chinese commissioner Lin ... The importation ... continued and was legalized in 1858.”"
       ],
-      alt: "Text plate. “Opium,” Encyclopaedia Britannica, 11th edition, 1910 to 1911: “... in 1776 the annual export reached 1000 chests ... Although the importation was forbidden by the Chinese imperial authorities in 1796 ... the trade ... had increased during 1820 to 1830 to 16,877 chests per annum.” And: “... 20,201 chests of opium ... were destroyed by the Chinese commissioner Lin ... The importation of opium continued and was legalized in 1858.”",
-      caption: "A British encyclopedia, written about seventy years after the first Opium War. \"The annual export\" means opium sent each year from Company-ruled India to China; \"per annum\" means each year. Commissioner Lin is Lin Zexu.",
+      alt: "Text plate. “Opium,” Encyclopaedia Britannica, 11th edition, 1910 to 1911: “... in 1776 the annual export reached 1000 chests ... Although the importation was forbidden ... in 1796 ... the trade ... had increased during 1820 to 1830 to 16,877 chests ...” And: “... 20,201 chests ... were destroyed by the Chinese commissioner Lin ... The importation ... continued and was legalized in 1858.”",
+      caption: "A British encyclopedia, written about seventy years after the first Opium War. \"The annual export\" means opium sent each year from Company-ruled India to China. Commissioner Lin is Lin Zexu.",
       prompt: "How did the opium trade change between 1776 and the 1820s? What did China's government do about it in 1796, and did it work? What happened to the opium trade after the first war, by 1858?"
     },
     {
