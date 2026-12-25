@@ -253,7 +253,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "ai": true,
           "url": "../assets/images/topics/7-12/morelos-sugar-estate-1912.jpg",
           "alt": "A historical reconstruction, AI-generated: a farming family in Morelos, Mexico, about 1912, in white cotton clothes and straw hats, walks along a dirt road past a field of sugar cane, seen from behind, with the worn white walls and tall brick chimney of a sugar estate and a line of mountains beyond",
-          "position": "40% 50%"
+          "position": "24% 50%"
         }
       }
     },
