@@ -17,6 +17,9 @@
  * 5.57 is written from docs/TOPIC-5-57-STORY-DRAFT.md. Its facts carry the
  * wording of the 5.5 and 5.7 readings' approved rows, or a row of
  * docs/TOPIC-5-57-CLAIM-LEDGER.md.
+ *
+ * 7.12 is written from docs/TOPIC-7-12-STORY-DRAFT.md, from the 7.1 and 7.2 readings
+ * and docs/TOPIC-7-12-CLAIM-LEDGER.md.
  */
 
 module.exports = {
@@ -1241,6 +1244,271 @@ module.exports = {
         "skill": "Argumentation",
         "text": "Using Sections 6 and 7, choose ONE of these: new rulers, or the world economy built around the factories. Measure it with TWO of the three yardsticks, using a fact for each.",
         "placeholder": "I chose... By how..., it... because... By how..., it... because..."
+      }
+    ],
+    "submitNote": "Organize your thinking here, submit your final work in Canvas.",
+    "navPrev": {
+      "href": "#",
+      "label": "&#8592; Map &amp; Geography"
+    },
+    "navNext": {
+      "href": "#",
+      "label": "Content Delivery &#8594;"
+    },
+    "lessonFile": "",
+    "padQuestionNumbers": true
+  },
+  "7.12": {
+    "topicKey": "7.12",
+    "title": "Old Orders and Rival Powers",
+    "sourceFile": "first-and-10-topic-7-12-old-orders-and-rival-powers.html",
+    "unitDir": "unit-7",
+    "moduleBadge": "Module 02",
+    "moduleName": "First &amp; 10 Reading",
+    "readingEyebrow": "First &amp; 10 Reading",
+    "supportHeadings": {
+      "before": "The Story to Hold Onto",
+      "target": "Question for Today"
+    },
+    "showFooter": true,
+    "showFooterNote": false,
+    "titleHtml": "Old Orders and <em>Rival Powers</em>",
+    "deck": "In 1900 a few powers sat on top of the world, and some very old governments stood beside them. By 1923 four of those old governments were gone, and the powers had fought a world war against each other. This reading follows both stories, because they turn out to be one.",
+    "skillTags": [
+      "Continuity and Change",
+      "Causation",
+      "Contextualization"
+    ],
+    "supportCards": {
+      "beforeYouRead": "<strong>Two old orders broke. Rivals went to war. The war finished two more. Much kept going.</strong> As you read, keep one chart with four rows: China, Mexico, Russia, the Ottomans. For each one, write the pressure from inside, the pressure from outside, the year it broke, and what kept going.",
+      "readingTarget": "Why did old orders break after 1900, why did the strongest powers go to war with each other, and what did that war change?"
+    },
+    "vocabulary": [
+      "Dynasty",
+      "Indemnity",
+      "Political Crisis",
+      "Revolution",
+      "Alliance",
+      "Nationalism",
+      "Ultimatum",
+      "Mobilization",
+      "Provisional Government",
+      "Bolsheviks",
+      "Communism",
+      "Continuity"
+    ],
+    "sections": [
+      {
+        "number": "1",
+        "label": "1900",
+        "heading": "On Top of the World",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "On 28 August 1900, soldiers of eight foreign powers marched through the Forbidden City in Beijing, the palace of China's emperors. They came from Russia, Japan, Britain, the United States, France, Germany, Italy and Austria-Hungary. That day they looked like one club, on top of the world. By the spring of 1917 all eight were in the same war, six on one side and two on the other. This reading asks two questions. What happened to the old order in that palace, and to others like it? And what happened to the club?"
+          },
+          {
+            "type": "p",
+            "html": "Start with who held power. In 1900 the industrial powers of the West, Britain, France, Germany, the United States and others, dominated the world. Among them they held colonies on every continent where people lived. Beside them stood older orders. Three were huge land empires, each ruled by a <span class=\"kt\">dynasty</span>, a family that hands down power: the Qing in China, the Romanovs in Russia, and the Ottomans, whose lands ran from the Balkans to Arabia. Mexico was different. It was a republic, but one man, Porfirio Díaz, had run it for most of the years since 1876."
+          },
+          {
+            "type": "p",
+            "html": "Each of them was being squeezed. <strong>Pressure from inside</strong> came from people who wanted land, bread, a say in government, or a nation of their own. <strong>Pressure from outside</strong> came from foreign armies, foreign lenders and foreign owners. An old government could often survive one kind. The two together were much harder to survive, because each made the other worse."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Continuity and Change",
+          "raw": "<p><strong>Ask both halves.</strong> When a government falls, the change is easy to see. The harder question is what stayed the same. Think of a school that gets a new principal and a new name: which of its rules and habits are still there in the fall?</p>"
+        }
+      },
+      {
+        "number": "2",
+        "label": "First Cracks",
+        "heading": "China and Mexico Break",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "<strong>China.</strong> For sixty years foreign powers had beaten the Qing in war and forced one-sided treaties on them. Japan beat China in 1895. In 1900 a peasant movement called the Boxers attacked foreigners and Chinese Christians, the court backed them, and the eight powers sent the army you met in the palace. The settlement made China pay an <span class=\"kt\">indemnity</span>, a payment a loser owes a winner, of 450 million taels of silver, with interest, over 39 years."
+          },
+          {
+            "type": "p",
+            "html": "So the court tried to save itself by changing. It built a modern army, opened new schools, sent students abroad and let the provinces elect assemblies. But the new officers had learned new ideas, the students wanted a stronger China, and the provincial leaders wanted a real say. In 1911 the court took over plans for provincial railways and turned to foreign banks to pay for them, and protests spread. On 10 October 1911 soldiers of the New Army rebelled in the city of Wuchang, and province after province broke away. On 12 February 1912 the court gave up the throne for the emperor, a boy of six. More than two thousand years of rule by emperors were over, and China became a republic. Yet a general, Yuan Shikai, held the real power, after him local generals split the country, and foreign powers kept their special rights."
+          },
+          {
+            "type": "p",
+            "html": "<strong>Mexico.</strong> Díaz had brought railways and foreign money, but the gains went to a few. Great estates had swallowed village land, and by 1910 most families in the countryside owned no land of their own. That year Díaz, who was nearly eighty, had his challenger, Francisco Madero, arrested, and then declared himself the winner of the election. This was a <span class=\"kt\">political crisis</span>, a moment when people stop accepting a government's right to rule. Madero called for a revolt, and in May 1911 Díaz resigned and left the country."
+          },
+          {
+            "type": "p",
+            "html": "The crisis had opened something deeper. In Morelos, a small state of sugar estates south of Mexico City, Emiliano Zapata led villagers who wanted their fields back. In the north Pancho Villa raised armies of ranch hands and miners. It had become a <span class=\"kt\">revolution</span>, a fight to change how society itself was ordered, and leaders fought each other for most of a decade. The Constitution of 1917 said large estates could be broken up and gave workers an eight-hour day. Yet generals still ruled, and the largest handouts of land came only in the 1930s."
+          },
+          {
+            "type": "p",
+            "html": "Notice the dates. China and Mexico broke <strong>before</strong> the world war began."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Causation",
+          "raw": "<p><strong>Look for the link between the two pressures.</strong> A leaky roof is an outside problem and a tired beam is an inside one. The rain that comes through the leak is what rots the beam. In your chart, draw an arrow wherever one kind of pressure made the other kind worse.</p>"
+        }
+      },
+      {
+        "number": "3",
+        "label": "Rivals",
+        "heading": "The Strongest Squeeze Each Other",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "Now go back to the club. The powers on top wanted the same things: land, raw materials such as rubber and copper, and markets for what their factories made. By 1914 seven European states had claimed almost all of Africa. There was little left to take without taking it from a rival. Germany, united only in 1871, had come late and wanted more."
+          },
+          {
+            "type": "p",
+            "html": "Twice Germany challenged France over Morocco, in North Africa. In 1905 Germany's Kaiser landed there and spoke up for Morocco's independence. In 1911 a German gunboat anchored off the port of Agadir. Britain backed France both times. Both crises were settled without a war, but they pushed Britain and France closer together and left Germany feeling surrounded."
+          },
+          {
+            "type": "p",
+            "html": "The rivalry reached the sea as well. From 1898 Germany passed laws to build a great battle fleet. Britain, an island that depended on its navy to protect its trade and its empire, answered in 1906 with HMS <em>Dreadnought</em>, a battleship so fast and so heavily armed that it made every older one out of date. Both countries raced to build more like it. Britain stayed ahead, but it now saw Germany as its main rival."
+          },
+          {
+            "type": "p",
+            "html": "Competing for empire did not start the war. It did something slower. It taught the strongest powers to see each other as threats."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Causation",
+          "raw": "<p><strong>Long causes and quick ones.</strong> A forest can be dry for years before a match falls. When you explain a big event, say which causes made it possible and which ones set it off, and do not mix them up.</p>"
+        }
+      },
+      {
+        "number": "4",
+        "label": "Three Dangers",
+        "heading": "Land, Promises and Pride",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "Three things turned that rivalry into something much more dangerous."
+          },
+          {
+            "type": "p",
+            "html": "<strong>Quarrels over land.</strong> France had lost Alsace and part of Lorraine to Germany in 1871. The hottest quarrel, though, was in the Balkans, in southeastern Europe, and it grew out of the other story in this reading. As the Ottoman Empire lost its lands there, its neighbors argued over who would get them. Austria-Hungary, which had run Bosnia since 1878, made it officially part of its empire in 1908. Serbia, next door, wanted Bosnia's people, many of them Serbs and other South Slavs, in a bigger Serbia. Russia backed Serbia but had to back down. Then, in the Balkan Wars of 1912 and 1913, Serbia nearly doubled in size."
+          },
+          {
+            "type": "p",
+            "html": "<strong>A web of promises.</strong> An <span class=\"kt\">alliance</span> is a promise between countries to help each other in war. Germany, Austria-Hungary and Italy formed one group. France and Russia formed another, and Britain settled its quarrels with both. The alliances were meant to scare rivals out of fighting, but they had flaws. They could pull all of Europe into one local quarrel. Some of their terms were secret. Britain had not promised France or Russia that it would fight, so no one was sure what it would do. And if Germany had to fight Russia, its plan was to beat France first, by marching through Belgium, a neutral country that Britain and other powers had promised to protect."
+          },
+          {
+            "type": "p",
+            "html": "<strong>Pride in the nation.</strong> <span class=\"kt\">Nationalism</span> is fierce loyalty to one's nation, or the wish for a nation of one's own. In Bosnia, some young South Slavs wanted to be free of Austria-Hungary. The rulers of Austria-Hungary, an empire of many peoples, feared that if one people left, others would follow. And the leaders of the great powers feared that backing down would make their country look weak."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Causation",
+          "raw": "<p><strong>\"Flawed\" is a claim. Prove it.</strong> The College Board calls the alliance system <em>flawed</em>. When a source or a textbook uses a judging word, ask what the evidence for it is. Here there are four flaws to choose from.</p>"
+        }
+      },
+      {
+        "number": "5",
+        "label": "Summer 1914",
+        "heading": "Five Weeks",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "On 28 June 1914, in Sarajevo, the capital of Bosnia, a nineteen-year-old named Gavrilo Princip shot Archduke Franz Ferdinand, next in line to the throne of Austria-Hungary, and his wife Sophie. A secret Serbian society had given Princip's group its weapons. Leaders had been murdered before in these years without a great war. This time the choices went differently."
+          },
+          {
+            "type": "p",
+            "html": "On 5 and 6 July Germany promised to stand by Austria-Hungary and left the decision about Serbia to its leaders. Historians call this the Blank Check. On 23 July Austria-Hungary sent Serbia an <span class=\"kt\">ultimatum</span>, a list of demands with a deadline, and its leaders expected Serbia to refuse. Serbia accepted some demands, many of them with conditions, and refused one outright, and on 28 July Austria-Hungary declared war. On 30 July Russia ordered the <span class=\"kt\">mobilization</span> of its whole army, which means calling up its soldiers and moving them toward its borders. On 1 August Germany declared war on Russia, and on 3 August on France. On 4 August German armies crossed into Belgium, and Britain declared war on Germany."
+          },
+          {
+            "type": "p",
+            "html": "No machine did this. At each step someone chose. But each choice left the next leader with less time and fewer ways out. Italy, Germany's own ally, chose to stay out in 1914 and joined the other side in 1915."
+          },
+          {
+            "type": "p",
+            "html": "And because the powers were empires, a war in Europe was a world war almost at once. India, Canada, Australia, New Zealand and South Africa were at war as soon as Britain was. Fighting began in West Africa in August, and Indian soldiers were in France by the end of September. In China, Japan attacked Germany's base at Qingdao. Fourteen years earlier the two had marched through the same palace."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Developments and Processes",
+          "raw": "<p><strong>Explain a process, do not just list it.</strong> For each step say three things: what happened, who chose it, and why it led to the next step. A list of dates is a timeline. A list of dates joined by \"so\" is an explanation.</p>"
+        }
+      },
+      {
+        "number": "6",
+        "label": "The War Breaks Two More",
+        "heading": "Russia and the Ottomans",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "<strong>Russia.</strong> In 1905 Russia had lost a war to Japan, and soldiers had fired on workers carrying a petition to the tsar's palace. Revolts spread, but the army stayed loyal and Tsar Nicholas II kept his throne. In 1917 he was still ruling almost alone, and peasants still wanted land. What was new was the world war. Millions of his soldiers had been killed, wounded or captured, and bread was short in the cities."
+          },
+          {
+            "type": "p",
+            "html": "On 8 March 1917 (23 February by Russia's old calendar) women workers in the capital, Petrograd, marched for bread. Strikes spread, and this time the soldiers joined the crowds. Within days the tsar gave up the throne, and more than three hundred years of Romanov rule were over. A <span class=\"kt\">Provisional Government</span>, meant to rule only until an election could be held, took his place. It stayed in the war and put off giving land to the peasants. That November (October by the old calendar) a party called the <span class=\"kt\">Bolsheviks</span>, led by Lenin and promising \"Peace, Land, and Bread,\" seized power. Their aim was <span class=\"kt\">communism</span>, a system in which land and factories belong to everyone together and not to private owners. So Russia had two revolutions in one year, and only the second was communist. By the end of 1922, after a civil war, most of the old empire was the Soviet Union. It still had rulers no one could vote out, and a secret police."
+          },
+          {
+            "type": "p",
+            "html": "<strong>The Ottomans.</strong> This empire had been losing land and borrowing money for decades. From 1881 a council run for its foreign lenders collected some of its taxes. In 1908 a group of officers and officials, the Young Turks, forced the sultan to bring back a constitution, but the losses went on. In 1914 the empire joined Germany's side, and in 1918 it lost. The winners planned to divide even its Turkish heartland. Mustafa Kemal, an Ottoman officer, led a national army from the town of Ankara and stopped them. The rule of the sultans ended in 1922, and on 29 October 1923 the Republic of Turkey was declared, with Kemal as its president and other Ottoman officers beside him."
+          },
+          {
+            "type": "p",
+            "html": "The war ended two more monarchies in 1918: Germany's Kaiser gave up his throne, and Austria-Hungary broke apart into new states."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Contextualization",
+          "raw": "<p><strong>Use the bigger story to explain the timing.</strong> When something finally breaks, ask why it broke <em>then</em>. A bridge that has been rusting for years comes down in the week of the flood. The rust is a cause. The flood is the context that explains the date.</p>"
+        }
+      },
+      {
+        "number": "7",
+        "label": "1923",
+        "heading": "What Changed, What Kept Going",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "By 1923 your chart is full. Four old orders had broken, and each had been squeezed from inside and from outside. China and Mexico broke before the war. In Russia and the Ottoman Empire the troubles were old, but the war pushed them past the point of saving. In place of an emperor, a dictator, a tsar and a sultan there were two new republics, a new constitution and the first communist state."
+          },
+          {
+            "type": "p",
+            "html": "Now look at the last column. <span class=\"kt\">Continuity</span> means what stays the same while other things change, and there was plenty of it: generals in charge in China and Mexico, rulers no one could vote out in Russia, the old empire's officers at the head of the new Turkey. The largest continuity sat on top. Britain and France came out of the war ruling <em>more</em> land than before, including most of the Ottomans' Arab lands. The empires at sea would give way too, but later in the century."
+          },
+          {
+            "type": "p",
+            "html": "<strong>Two old orders broke. Rivals went to war. The war finished two more. Much kept going.</strong>"
+          },
+          {
+            "type": "p",
+            "html": "In August 1914 the powers expected the war to be short. Topic 7.3 asks what they found instead: how do you fight a war that uses up a whole society?"
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Continuity and Change",
+          "raw": "<p><strong>A myth to drop:</strong> \"The First World War brought down the old empires.\" Check the dates in your chart. For two of the four rows that cannot be true, and for the other two it is only part of the answer.</p>"
+        }
+      }
+    ],
+    "takeaway": "In 1900 the West dominated the world, and four old orders stood beside it under pressure from inside and outside. Two broke before the war: Qing China (1912), brought down by officers, students and provincial leaders its own reforms had trained, and Díaz's Mexico (1911), where a stolen election became a revolution over land. Meanwhile the strongest powers became rivals as they competed for empire, resources and sea power. Quarrels over land in the Balkans, a flawed web of alliances and intense nationalism turned that rivalry into a world war in five weeks of decisions after the murder at Sarajevo (28 June 1914). The war then helped break two old orders already in trouble: Russia, where the tsar fell in March 1917 and the communist Bolsheviks took power that November, and the Ottoman Empire, replaced by the Republic of Turkey (1923). New states replaced old ones, but much kept going: generals, rulers no one could vote out, and the power of Britain and France.",
+    "checkBadge": "Check Your Thinking",
+    "checkTitle": "Three Questions, Supported Answers Only",
+    "questions": [
+      {
+        "num": "01",
+        "skill": "Continuity and Change",
+        "text": "Using Section 2, choose China or Mexico. Name one pressure from inside and one pressure from outside, explain how the old order broke, and name one thing that kept going afterward.",
+        "placeholder": "I chose... Inside, ... Outside, ... The old order broke when... One thing that kept going was..."
+      },
+      {
+        "num": "02",
+        "skill": "Developments and Processes",
+        "text": "Using Sections 4 and 5, choose THREE steps from the five weeks between 28 June and 4 August 1914. For each step, say who made a choice, what they chose, and how it led to the next step.",
+        "placeholder": "First, ... chose to... so... Next, ... chose to... so... Then, ..."
+      },
+      {
+        "num": "03",
+        "skill": "Causation",
+        "text": "Using Section 6, choose Russia or the Ottoman Empire. Name one trouble it already had before 1914, then explain what the war did that the old trouble had not done by itself.",
+        "placeholder": "I chose... Before 1914 it already... The war..."
       }
     ],
     "submitNote": "Organize your thinking here, submit your final work in Canvas.",
