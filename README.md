@@ -12,7 +12,7 @@ had not, and nothing existed that could tell a current figure from a remembered
 one. Update the number, not the marker.
 
 - All <!--count:unit-topics-->71 AP topic lesson stacks are present on disk.
-- <!--count:combined-lessons-->5 combined lesson stacks are built, each one page teaching two CED topics together for spring 2027 (one closes with a third topic). They are registered in `scripts/lib/combined-lessons.js`, which lists the ones still to build.
+- <!--count:combined-lessons-->6 combined lesson stacks are built, each one page teaching two CED topics together for spring 2027 (one closes with a third topic). They are registered in `scripts/lib/combined-lessons.js`, which lists the ones still to build.
 - Unit 9 Topics 9.4–9.9 are built, CED-aligned, and linked.
 - <!--count:linked-scenarios-->63 BeInTheRoom scenarios are linked from a lesson module. That is the denominator to quote: scenario *files* on disk is a larger number, because a few sit unlinked on purpose, and "non-capstone" was a third count used in an earlier version of this list.
 - Foundations includes <!--count:foundations-->6 complete pre-course topic stacks.

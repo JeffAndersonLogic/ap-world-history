@@ -262,7 +262,7 @@ window.BEHISTORICAL_TEACHING = {
       "minutes": 1,
       "slide": 3,
       "range": "4-5",
-      "teacher": "Beijing, summer 1900: eight foreign armies",
+      "teacher": "An AI reconstruction of the palace, labeled",
       "students": "What do you think happened to the palace, and what happened to the club?"
     },
     {
@@ -568,19 +568,20 @@ window.BEHISTORICAL_TEACHING = {
       "kind": "frame-subtitle",
       "eyebrow": "The Question",
       "title": "Why did old orders fall, and why did rival powers go to war?",
-      "subtitle": "China, 1900: foreign armies fight Chinese forces, in a colored print. Within seventeen years China has no emperor, and all eight of the powers that sent armies are in one war.",
+      "subtitle": "Beijing, August 1900: soldiers of eight foreign powers have marched through the palace of China's emperors. Within seventeen years there is no emperor, and all eight powers are in one war.",
       "template": {},
       "notes": {
         "minutes": 1,
         "keys": [
+          "An AI reconstruction of the palace, labeled",
           "Beijing, summer 1900: eight foreign armies",
           "They looked like one club",
           "By 1917: six against two",
           "What happened to the palace? The club?"
         ],
         "land": [
-          "The picture is a colored print of a battle in 1900 between the foreign armies and Chinese forces, probably the fighting at Tianjin. Its artist and the date it was printed are not recorded, so treat it as a picture of the war, not a record of a battle.",
-          "On 28 August 1900 soldiers of eight foreign powers marched through the Forbidden City in Beijing, the palace of China's emperors. Russia, Japan, Britain, the United States, France, Germany, Italy and Austria-Hungary had come together, and that summer they looked like one club on top of the world. Seventeen years later all eight had joined the same war, six on one side and two on the other.",
+          "The picture is an AI reconstruction, not a photograph: the great courtyard of the Forbidden City, the palace of China's emperors, in the late summer of 1900. The court had fled. On 28 August soldiers of eight foreign powers marched through the palace. It is a scene, not evidence.",
+          "Russia, Japan, Britain, the United States, France, Germany, Italy and Austria-Hungary had come together, and that summer they looked like one club on top of the world. Seventeen years later all eight had joined the same war, six on one side and two on the other.",
           "Two questions run through the day: what happened to the palace, and what happened to the club? Do not answer them yet."
         ],
         "ask": "What do you think happened to the palace, and what happened to the club?",
@@ -864,7 +865,7 @@ window.BEHISTORICAL_TEACHING = {
       "title": "A stolen election became a revolution.",
       "footer": "Mexico was a **republic**, not an empire. Its old order broke mostly from inside.",
       "template": {
-        "caption": "Emiliano Zapata, a studio portrait",
+        "caption": "A sugar estate in Morelos, about 1912",
         "steps": [
           {
             "label": "The anger",
@@ -892,10 +893,10 @@ window.BEHISTORICAL_TEACHING = {
           "The crisis: the election of 1910",
           "The anger under it: land",
           "Constitution of 1917: land, workers, oil",
-          "Kept: generals; most land waits until 1930s"
+          "AI scene, labeled; land handouts mostly 1930s"
         ],
         "land": [
-          "The photograph is a posed studio portrait of Zapata, said to date from 1914. Ask how it presents him: what does the picture want the viewer to see?",
+          "The picture is an AI reconstruction, not a photograph: villagers in Morelos, about 1912, look across a field of sugar cane at an estate's buildings. It is a scene, not evidence. Ask whose land they think it was.",
           "Porfirio Díaz had held power, with one four-year break, since 1876. Railways and foreign money came in; the gains went to a few. Estates called haciendas swallowed village land, and by 1910 most rural families owned none.",
           "The political crisis is the Key Concept's phrase. In 1910 Díaz had his challenger, Francisco Madero, arrested and declared himself the winner. Madero escaped to Texas and called for a revolt. By May 1911 Díaz had resigned and left Mexico. The revolution did not stop there: in Morelos, south of the capital, Emiliano Zapata led villagers who wanted their fields back from the sugar estates.",
           "The Constitution of 1917 challenged the social order, not only the government: land and what lies beneath it belonged first to the nation, large estates could be broken up for villages, and workers got an eight-hour day and the right to strike. What kept going: generals ran the country, and the largest handouts of land came only in the 1930s."

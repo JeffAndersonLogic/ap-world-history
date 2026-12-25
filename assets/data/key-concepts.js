@@ -1216,6 +1216,32 @@ window.BEHISTORICAL_KEY_CONCEPTS = {
       "text": "States around the world challenged the existing political and social order, including the Mexican Revolution that arose as a result of political crisis."
     }
   ],
+  "7.12": [
+    {
+      "code": "Unit 7: Learning Objective A",
+      "text": "Explain how internal and external factors contributed to change in various states after 1900."
+    },
+    {
+      "code": "KC-6.2.I",
+      "text": "The West dominated the global political order at the beginning of the 20th century, but both land-based and maritime empires gave way to new states by the century’s end."
+    },
+    {
+      "code": "KC-6.2.I.A",
+      "text": "The older, land-based Ottoman, Russian, and Qing empires collapsed due to a combination of internal and external factors. These changes in Russia eventually led to communist revolution."
+    },
+    {
+      "code": "KC-6.2.II.D",
+      "text": "States around the world challenged the existing political and social order, including the Mexican Revolution that arose as a result of political crisis."
+    },
+    {
+      "code": "Unit 7: Learning Objective B",
+      "text": "Explain the causes and consequences of World War I."
+    },
+    {
+      "code": "KC-6.2.IV.B.i",
+      "text": "The causes of World War I included imperialist expansion and competition for resources. In addition, territorial and regional conflicts combined with a flawed alliance system and intense nationalism to escalate the tensions into global conflict."
+    }
+  ],
   "8.1": [
     {
       "code": "Unit 8: Learning Objective A",

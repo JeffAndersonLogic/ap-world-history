@@ -1297,6 +1297,30 @@ Strong answer checklist: Name a distinct cause for WWI and a distinct cause for 
 **Checkpoint 2 prompt.** Develop a defensible claim that evaluates the relative significance of the causes of global conflict in the period 1900 to the present. Rank at least two causes from most to least significant and support your ranking with specific evidence from at least two different topics in Unit 7. Use at least one piece of weighing language: most significant because, more significant than, underlying cause, immediate trigger, necessary condition, enabling condition, or without which.
 Strong answer checklist: Open with a defensible claim naming the most significant cause. Support the claim with specific evidence from at least two Unit 7 topics. Use at least one piece of weighing language to explain why one cause outranks another.
 
+## 7.12 Old Orders and Rival Powers
+
+**Students see this lesson as Topics 7.1 and 7.2.** It teaches those topics together on one page. A paste that names those topic numbers together means this entry; use those numbers with the student, never this entry's number.
+
+**Where this sits.** Unit 7: Global Conflict, c. 1900 to the present. In 1900 a few great powers sat on top of the world, and old orders stood beside them. Two of those old orders broke. Then the great powers went to war with each other, and the war finished two more. Much kept going.
+
+**College Board key concepts.**
+- Unit 7: Learning Objective A (Learning Objective): Explain how internal and external factors contributed to change in various states after 1900.
+- KC-6.2.I (Governance): The West dominated the global political order at the beginning of the 20th century, but both land-based and maritime empires gave way to new states by the century’s end.
+- KC-6.2.I.A (Governance): The older, land-based Ottoman, Russian, and Qing empires collapsed due to a combination of internal and external factors. These changes in Russia eventually led to communist revolution.
+- KC-6.2.II.D (Governance): States around the world challenged the existing political and social order, including the Mexican Revolution that arose as a result of political crisis.
+- Unit 7: Learning Objective B (Learning Objective): Explain the causes and consequences of World War I.
+- KC-6.2.IV.B.i (Governance): The causes of World War I included imperialist expansion and competition for resources. In addition, territorial and regional conflicts combined with a flawed alliance system and intense nationalism to escalate the tensions into global conflict.
+
+**Expected evidence terms.** inside, outside, indemnity, Boxer War, reforms, New Army, Wuchang, Díaz, Madero, election, estates, Zapata, foreign owners, empire, rivals, Morocco, Dreadnought, Balkans, Bosnia, Serbia, alliances, Belgium, nationalism, South Slavs, Franz Ferdinand, Princip, Blank Check, ultimatum, mobilize, alliance, because, led to, tsar, 1905, bread, Petrograd, Provisional Government, Bolsheviks, communist, debt, Young Turks, Mustafa Kemal, Ankara, Republic of Turkey, changed, kept going.
+
+**AP skill focus.** Contextualization practice.
+
+**Checkpoint 1 prompt.** Answer in two steps. (1) Choose the Qing Empire in China OR Díaz's Mexico. Name one pressure from inside the country and one pressure from outside it, with a specific fact for each. Then explain how they helped break the old order. (2) World War I had four causes: competing for empire, quarrels over land, a flawed system of alliances, and intense nationalism. Write one sentence for each cause. Give a specific fact, and say how it raised the danger of war.
+Strong answer checklist: Name one pressure from inside, with a fact. Name one pressure from outside, with a fact. Explain how they helped break the old order. Give one fact for each of the four causes of the war, and say how it raised the danger.
+
+**Checkpoint 2 prompt.** Explain how one murder led to a world war, and what the war helped bring down. (1) Connect the murder in Sarajevo to a world war in three steps. For each step, name a leader or government, the decision it made, and which of the four causes was at work. (2) Choose the Russian OR the Ottoman Empire. Explain how World War I helped break it, and name one trouble it already had before the war. (3) For the empire you chose, name one important thing that changed and one important thing that kept going, with a specific fact for each.
+Strong answer checklist: Connect the murder to a world war in three steps, each with a decision and a cause. Explain how the war helped break the empire you chose. Name one trouble that empire already had before the war. Name one change and one thing that kept going, with a fact for each.
+
 ## 8.1 Setting the Stage for the Cold War and Decolonization
 
 **Where this sits.** Unit 8: Cold War and Decolonization, c. 1900 to the present. How unfulfilled promises, exhausted empires, and two rising superpowers set the terms for the world after 1945

@@ -33,13 +33,13 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "frame-subtitle",
       "eyebrow": "The Question",
       "title": "Why did old orders fall, and why did rival powers go to war?",
-      "subtitle": "China, 1900: foreign armies fight Chinese forces, in a colored print. Within seventeen years China has no emperor, and all eight of the powers that sent armies are in one war.",
+      "subtitle": "Beijing, August 1900: soldiers of eight foreign powers have marched through the palace of China's emperors. Within seventeen years there is no emperor, and all eight powers are in one war.",
       "template": {
         "visual": {
-          "url": "../assets/images/commons/boxer-rebellion-3e23f3.jpg",
-          "alt": "A colored print of a battle in China in 1900: on the right, ranks of foreign soldiers fire rifles and a cannon; on the left, Chinese fighters with banners fall back through smoke, with a walled city burning in the background",
-          "credit": "Print of a battle of 1900, artist unknown · Public domain",
-          "fit": "contain"
+          "ai": true,
+          "url": "../assets/images/topics/7-12/forbidden-city-1900.jpg",
+          "alt": "A historical reconstruction, AI-generated: the great stone courtyard of the Forbidden City in Beijing in the summer of 1900, with weeds between the paving stones, a vast wooden hall with a double yellow-tiled roof on white marble terraces, and two palace servants in plain blue robes sweeping in front of it with straw brooms",
+          "position": "50% 45%"
         }
       }
     },
@@ -229,7 +229,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "footer": "Mexico was a **republic**, not an empire. Its old order broke mostly from inside.",
       "kc": "KC-6.2.II.D",
       "template": {
-        "caption": "Emiliano Zapata, a studio portrait",
+        "caption": "A sugar estate in Morelos, about 1912",
         "steps": [
           {
             "label": "The anger",
@@ -250,10 +250,10 @@ window.BEHISTORICAL_STUDENT_DECK = {
           }
         ],
         "visual": {
-          "url": "../assets/images/commons/emiliano-zapata-1914-1e927e.jpg",
-          "alt": "A studio portrait of Emiliano Zapata: a man with a large curled mustache in a dark suit jacket, waistcoat and patterned tie, facing the camera",
-          "credit": "Emiliano Zapata, dated 1914 · Public domain",
-          "position": "50% 30%"
+          "ai": true,
+          "url": "../assets/images/topics/7-12/morelos-sugar-estate-1912.jpg",
+          "alt": "A historical reconstruction, AI-generated: a farming family in Morelos, Mexico, about 1912, in white cotton clothes and straw hats, walks along a dirt road past a field of sugar cane, seen from behind, with the worn white walls and tall brick chimney of a sugar estate and a line of mountains beyond",
+          "position": "40% 50%"
         }
       }
     },

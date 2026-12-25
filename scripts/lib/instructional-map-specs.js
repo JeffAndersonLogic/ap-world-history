@@ -1612,6 +1612,38 @@ module.exports = [
     ],
     note: 'Raw goods went to industrial Britain and finished goods came back. Dots mark places named in this topic. Shaded regions mark places, not borders, and are approximate.'
   },
+
+  // Combined lesson 7.12 (Topics 7.1 and 7.2; docs/TOPIC-7-12-STORY-DRAFT.md): the
+  // four old orders, and where the war between the powers began and spread.
+  {
+    id: 'topic-7-12',
+    code: 'Topics 7.1 and 7.2',
+    title: 'Where the Old Orders Broke, and Where the War Spread, 1900 to 1923',
+    subtitle: 'Topics 7.1 and 7.2 \u00b7 Old Orders and Rival Powers',
+    highlights: [
+      { zone: [106, 34, 14, 9], label: 'QING CHINA', labelSide: 'above', tone: 'gold', legend: 'Qing Empire: broke before the war, 1911 to 1912' },
+      { zone: 'mexico', label: 'MEXICO', labelSide: 'left', tone: 'sage', legend: 'D\u00edaz\u2019s Mexico: broke before the war, 1911' },
+      { zone: [68, 60, 38, 8], label: 'RUSSIAN EMPIRE', tone: 'slate', legend: 'Russian Empire: broke during the war, 1917' },
+      { zone: [37, 36.5, 10, 5], label: 'OTTOMAN EMPIRE', labelSide: 'below', tone: 'plum', legend: 'Ottoman Empire: broke after the war, 1918 to 1923' }
+    ],
+    points: [
+      { at: [18.4, 43.86], label: 'Sarajevo', note: 'the murder, 28 June 1914', side: 'left' },
+      { at: [30.3, 59.9], label: 'Petrograd', note: 'bread march, 8 March 1917', side: 'left' },
+      { at: [32.9, 39.9], label: 'Ankara', note: 'Republic of Turkey, 1923', side: 'right' },
+      { at: [-9.6, 30.4], label: 'Agadir', note: 'crisis over Morocco, 1911', side: 'left' },
+      { at: [1.2, 7.5], label: 'Togoland', note: 'fighting, August 1914', side: 'left' },
+      { at: [120.4, 36.1], label: 'Qingdao', note: 'Japan attacks, 1914', side: 'right' },
+      { at: [114.3, 30.6], label: 'Wuchang', note: 'soldiers rebel, 1911', side: 'right' },
+      { at: [-99, 18.7], label: 'Morelos', note: 'Zapata\u2019s villages', side: 'right' }
+    ],
+    legend: [
+      { kind: 'area', tone: 'gold', text: 'Qing Empire: broke before the war, 1911 to 1912' },
+      { kind: 'area', tone: 'sage', text: 'D\u00edaz\u2019s Mexico: broke before the war, 1911' },
+      { kind: 'area', tone: 'slate', text: 'Russian Empire: broke during the war, 1917' },
+      { kind: 'area', tone: 'plum', text: 'Ottoman Empire: broke after the war, 1918 to 1923' }
+    ],
+    note: 'The dots mark places in the story. Shaded regions show roughly where each old order stood, not its borders.'
+  },
   // ── Unit 7 ──────────────────────────────────────────────────────────────────
   {
     id: 'topic-7-3',
