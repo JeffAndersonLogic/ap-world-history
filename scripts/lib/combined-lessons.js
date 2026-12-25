@@ -56,7 +56,11 @@ const COMBINED_LESSONS = [
   // Unit 6 (Jeff, 2026-12-24): three pairings, built without class dates.
   { id: '6.12', topics: ['6.1', '6.2'] },
   { id: '6.45', topics: ['6.4', '6.5'] },
-  { id: '6.67', topics: ['6.6', '6.7'], closing: '6.8' }
+  { id: '6.67', topics: ['6.6', '6.7'], closing: '6.8' },
+  // Unit 7 (Jeff, 2026-12-25): the first of three pairings, built without a
+  // class date. 7.4 with 7.5 and 7.6 with 7.7 wait for the January pilot; 7.3
+  // and 7.8 are taught alone.
+  { id: '7.12', topics: ['7.1', '7.2'] }
 ];
 
 // The shape firestore/firestore.rules accepts for a topic key, after the
