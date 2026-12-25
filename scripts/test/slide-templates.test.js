@@ -134,6 +134,29 @@ const fitOf = v => (T.render({ kind: 'frame-question', title: 't', template: { v
 check('a visual that asks to be shown whole is not cropped', fitOf({ url: 'm.png', fit: 'contain' }) === 'contain');
 check('control: a visual that does not ask is cropped to fill', fitOf({ url: 'm.png' }) === 'cover');
 
+/* The note-taker's set (round 21, 2026-12-25). Its one promise is that the
+   highlighted words are the notes, so the markup has to come out as a mark in
+   every template that takes it, never as raw equals signs; and with
+   reveal: 'click' a slide has to open on its first piece alone, with what the
+   class is asked to answer already showing. */
+const NOTE_KINDS = ['boil-down', 'notebook-page', 'growing-chart', 'sketch-steps', 'margin-codes'];
+const REVEAL_KINDS = NOTE_KINDS.filter(k => k !== 'growing-chart');
+const exampleOf = k => (EX.find(e => e.slide.kind === k) || {}).slide || { kind: k };
+const highlights = h => /<mark>[^<]+<\/mark>/.test(h.replace(/<div class="bht-pen">.*?<\/div>/, '')) && !/==/.test(h);
+const opensOnFirst = h => /bht-steps steps" data-at="1"/.test(h) && (h.match(/class="[^"]* st on"/g) || []).length === 1 && (h.match(/class="[^"]* st"/g) || []).length >= 1;
+const withReveal = k => { const e = exampleOf(k); return T.render({ ...e, template: { ...e.template, reveal: 'click' } }); };
+for (const k of NOTE_KINDS) check(`${k} prints ==words== in the highlighter`, highlights(T.render(exampleOf(k))));
+for (const k of REVEAL_KINDS) {
+  check(`${k} opens on its first piece when revealed by click`, opensOnFirst(withReveal(k)));
+  check(`${k} shows everything when it is not`, !/bht-steps|data-at/.test(T.render({ ...exampleOf(k), template: { ...exampleOf(k).template, reveal: undefined } })));
+}
+check('a held-back piece is hidden by the stylesheet, its question or event is not', ['bht-bd-rows', 'bht-np-rows', 'bht-sk'].every(c => T.css.includes(`.${c}.steps .st:not(.on) .ink{visibility:hidden}`)) && T.css.includes('.bht-mg.steps .st:not(.on) .ans{visibility:hidden}'));
+check('the notebook page prints ___ as a blank', /<i class="bk"/.test(T.render(exampleOf('notebook-page'))));
+check('highlighted text is still escaped', T.render({ kind: 'boil-down', template: { core: '==<script>x</script>==' } }).includes('<mark>&lt;script&gt;'));
+check('control: raw equals signs are caught', !highlights('<p>==not marked==</p><mark>x</mark>'));
+check('control: a slide with no highlighted words is caught', !highlights(T.render({ kind: 'boil-down', template: { sentence: 'plain' } })));
+check('control: a slide that shows every piece at once is caught', !opensOnFirst(withReveal('margin-codes').replace(/ st"/g, ' st on"')));
+
 /* Wiring, for every deck. */
 const { DECKS } = require('../build-teaching-os-student-decks.js');
 console.log('\n  Wiring\n');

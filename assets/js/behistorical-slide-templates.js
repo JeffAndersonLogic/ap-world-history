@@ -24,8 +24,9 @@
  * label printed into the picture.
  *
  * Text: `**bold**` is the one markup allowed in authored strings, and
- * `[[phrase]]` marks an error in a Fix the Error passage. Everything else is
- * escaped.
+ * `[[phrase]]` marks an error in a Fix the Error passage. The note-taking
+ * templates (round 21) add `==phrase==`, highlighted for students to write
+ * down, and `___`, a blank to fill in. Everything else is escaped.
  *
  * Every size below is written in design pixels on a 1280x720 board, as `64u`,
  * and becomes calc(64*var(--u)), where --u is 1/1280 of the board width. The
@@ -1685,6 +1686,108 @@ function fuseAndPowder(s){
   return board('fuse-and-powder','dark',pad(head(s)+grow(`${lab(t.powderLabel,'The powder')}<div class="bht-pf-kegs" style="grid-template-columns:repeat(${Math.max(1,K.length)},minmax(0,1fr))">${kegs}</div>${lab(t.fuseLabel,'The fuse')}<div class="bht-pf-fuse" style="grid-template-columns:calc(150*var(--u)) repeat(${Math.max(1,S.length)},minmax(0,1fr)) calc(204*var(--u))">${spark}${steps}${end}</div>`)+foot(s.footer),'tight'));
 }
 
+/* ── round 21: the note-taker's set (Topics 7.1 and 7.2, 2026-12-25; round 20 is
+   on the Topic 7.3 branch) ─────────────────────────────────────────────────
+   Five layouts made for taking notes, asked for by Jeff. They share one rule,
+   so "what do I write down?" always has the same answer: words marked
+   ==like this== are printed in one highlighter color, and the highlighted
+   words are the notes. `___` prints a blank to fill in. With reveal: 'click'
+   a slide opens on its first piece and adds one per press (the stepper at the
+   bottom of this file), so a class writes or predicts before it sees the
+   next one. */
+const PEN='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.2-5L16.5 3.7a1.8 1.8 0 0 1 2.6 0l1.2 1.2a1.8 1.8 0 0 1 0 2.6L8 19.8z"/><path d="M14.5 5.7l3.8 3.8"/></svg>';
+const note=v=>rich(v).replace(/==(.+?)==/g,'<mark>$1</mark>').replace(/_{3,}/g,'<i class="bk" aria-label="blank"></i>');
+function noteHead(s,key){return `<div class="bht-nh"><div class="hd">${head(s)}</div><div class="bht-pen">${PEN}<span>${key||'<mark>Highlighted</mark> = write it down'}</span></div></div>`;}
+const stepAttrs=t=>t.reveal==='click'?{cls:' bht-steps steps',data:' data-at="1"',on:i=>i===0?' st on':' st',res:' bht-steps-res steps'}:{cls:'',data:'',on:()=>'',res:''};
+
+/* Boil it down: one full sentence, the short note it shrinks to, and the few
+   words or signs that hold it all, each line smaller in words and larger in
+   type. A strip of shorthand signs sits beside it. For teaching students how
+   to take a note, once, near the start of a lesson. */
+function boilDown(s){
+  const t=s.template||{},r=stepAttrs(t),K=arr(t.keys).slice(0,6);
+  const row=(i,cls,lab,txt)=>txt?`<div class="bht-bd-row ${cls}${r.on(i)}"><span class="lab"><em>${i+1}</em>${esc(lab)}</span><p class="ink">${note(txt)}</p></div>`:'';
+  const keys=K.length?`<aside class="bht-bd-keys"><span>${esc(t.keysLabel||'Shorthand')}</span>${K.map(k=>`<div><b>${esc(k.sign)}</b><p>${esc(k.means)}</p></div>`).join('')}</aside>`:'';
+  return board('boil-down','dark',pad(noteHead(s)+grow(`<div class="bht-bd${K.length?'':' solo'}"><div class="bht-bd-rows${r.cls}"${r.data}>${row(0,'full',t.sentenceLabel||'The whole sentence',t.sentence)}${row(1,'short',t.noteLabel||'Your note',t.note)}${row(2,'core',t.coreLabel||'In a few words',t.core)}</div>${keys}</div>`)+foot(s.footer),'tight'));
+}
+
+/* The notebook page: a page of notes as it should look on the student's desk.
+   Up to four rows, each a question in the margin and one to three short lines
+   beside it, and a summary line across the bottom with blanks to finish. An
+   optional picture is clipped to the page. With reveal: 'click' every question
+   shows from the start and its notes appear one row at a time, so the class
+   answers first. */
+function notebookPage(s){
+  const t=s.template||{},r=stepAttrs(t),R=arr(t.rows).slice(0,4),v=t.visual;
+  const rows=R.map((x,i)=>`<div class="bht-np-row${r.on(i)}"><div class="cue">${note(x.cue)}</div><div class="ink">${arr(x.lines).slice(0,3).map(l=>`<p>${note(l)}</p>`).join('')}</div></div>`).join('');
+  const sum=t.summary?`<div class="bht-np-sum"><span>${esc(t.summaryLabel||'Finish the summary')}</span><p>${note(t.summary)}</p></div>`:'';
+  return board('notebook-page','dark',pad(noteHead(s)+grow(`<div class="bht-np${v?' pic':''}"><div class="bht-np-page"><div class="bht-np-rows${r.cls}"${r.data}>${rows}</div>${sum}</div>${v?`<div class="bht-np-pic">${frame(v,'',{})}${t.caption?`<p>${rich(t.caption)}</p>`:''}</div>`:''}</div>`)+foot(s.footer),'tight'));
+}
+
+/* The growing chart: one chart that comes back through a lesson with a row
+   more each time, and comes back full on the retelling slide. Up to six rows;
+   a row's state is done, now (lit, the one to write) or next (named, its cells
+   left as dotted lines). band: true makes a row one line across the chart, for
+   an event the other rows sit before and after. */
+function growingChart(s){
+  const t=s.template||{},C=arr(t.columns).slice(0,5),R=arr(t.rows).slice(0,6);
+  const hd=`<div class="bht-gc-row hd"><div>${esc(t.rowLabel||'')}</div>${C.map(c=>`<div>${esc(c)}</div>`).join('')}</div>`;
+  const rows=R.map(x=>{
+    const st=x.state==='now'||x.state==='next'?x.state:'done';
+    if(x.band)return `<div class="bht-gc-band ${st}"><b>${esc(x.name)}</b><p>${st==='next'?'<i class="dot"></i>':note(x.text)}</p></div>`;
+    const cells=C.map((_,i)=>`<div class="c">${st==='next'?'<i class="dot"></i>':`<p>${note(arr(x.cells)[i]||'')}</p>`}</div>`).join('');
+    return `<div class="bht-gc-row ${st}"><div class="c nm"><b>${esc(x.name)}</b>${x.note?`<span>${esc(x.note)}</span>`:''}</div>${cells}</div>`;
+  }).join('');
+  return board('growing-chart','dark',pad(noteHead(s,t.penKey?note(t.penKey):'')+grow(`<div class="bht-gc" style="--cols:${Math.max(1,C.length)}">${hd}${rows}</div>`)+foot(s.footer),'tight'));
+}
+
+/* Sketch it: a diagram a student can draw in two to four moves. Each frame
+   repeats the drawing so far and adds its own nodes and lines, new ones in
+   highlighter, with one sentence under it saying what the new line means.
+   Nodes are short codes, spelled out in the key, because a student has to
+   draw them. Lines: promise (solid), loose (dashed, not a promise to fight),
+   backs (thin) and plan (a red arrow). x and y are percent of the frame. */
+const SKETCH_LINES={promise:'Promise to fight together',loose:'Friendly, but no promise',backs:'Backs it up',plan:'War plan'};
+function sketchSteps(s){
+  const t=s.template||{},r=stepAttrs(t),F=arr(t.frames).slice(0,4),n=Math.max(1,F.length),W=260,H=200;
+  const at={},used=[];let nodes=[],links=[];
+  const out=F.map((f,i)=>{
+    const newN=arr(f.nodes),newL=arr(f.links);
+    newN.forEach(q=>{at[String(q.id)]={x:Math.round(num(q.x,50)*W/100),y:Math.round(num(q.y,50)*H/100)};});
+    nodes=nodes.map(q=>({q:q.q,fresh:false})).concat(newN.map(q=>({q,fresh:true})));
+    links=links.map(q=>({q:q.q,fresh:false})).concat(newL.map(q=>({q,fresh:true})));
+    const svg=links.map(({q,fresh})=>{
+      const a=at[String(q.from)],b=at[String(q.to)];if(!a||!b)return '';
+      const type=Object.prototype.hasOwnProperty.call(SKETCH_LINES,q.type)?q.type:'promise';if(used.indexOf(type)<0)used.push(type);
+      let tip='',bx=b.x,by=b.y;
+      if(type==='plan'){const dx=b.x-a.x,dy=b.y-a.y,d=Math.hypot(dx,dy)||1,ux=dx/d,uy=dy/d,back=24;bx=Math.round(b.x-ux*back);by=Math.round(b.y-uy*back);const px=-uy,py=ux;tip=`<polygon class="plan" points="${bx},${by} ${Math.round(bx-ux*13+px*8)},${Math.round(by-uy*13+py*8)} ${Math.round(bx-ux*13-px*8)},${Math.round(by-uy*13-py*8)}"/>`;}
+      return `<line class="${type}${fresh?' new':''}" x1="${a.x}" y1="${a.y}" x2="${bx}" y2="${by}"/>${tip}`;
+    }).join('');
+    const dots=nodes.map(({q,fresh})=>{const p=at[String(q.id)];return `<span class="nd${fresh?' new':''}" style="left:${(p.x/W*100).toFixed(1)}%;top:${(p.y/H*100).toFixed(1)}%">${esc(q.id)}</span>`;}).join('');
+    return `<div class="bht-sk-f${r.on(i)}"><div class="nt"><em>${i+1}</em><b>${esc(f.label)}</b></div><div class="draw"><div class="ink"><svg viewBox="0 0 ${W} ${H}" aria-hidden="true">${svg}</svg>${dots}</div></div><p class="ink">${note(f.text)}</p></div>`;
+  }).join('');
+  const names=arr(t.names).slice(0,10).map(x=>`<span><b>${esc(x.id)}</b> ${esc(x.name)}</span>`).join('');
+  const L=t.lines||{};
+  const kinds=used.map(k=>`<span class="ln"><svg viewBox="0 0 44 12" aria-hidden="true"><line class="${k}" x1="2" y1="6" x2="${k==='plan'?30:42}" y2="6"/>${k==='plan'?'<polygon class="plan" points="42,6 29,0 29,12"/>':''}</svg>${esc(L[k]||SKETCH_LINES[k])}</span>`).join('');
+  return board('sketch-steps','dark',pad(noteHead(s,'Draw the <mark>new part</mark> each time')+grow(`<div class="bht-sk${r.cls}"${r.data} style="grid-template-columns:repeat(${n},minmax(0,1fr))">${out}</div><div class="bht-sk-key"><div>${kinds}</div>${names?`<div>${names}</div>`:''}</div>`)+foot(s.footer),'tight'));
+}
+
+/* Code the margin: up to eight events in order, each with an empty box where
+   the student writes a letter for the idea at work, from a key of two to five
+   codes across the top. Every row carries its answer: the codes and a few
+   words of why. The first row is worked as the model. With reveal: 'click' the
+   boxes stay empty until each row is pressed, so the class codes first. */
+function marginCodes(s){
+  const t=s.template||{},r=stepAttrs(t),K=arr(t.codes).slice(0,5),R=arr(t.rows).slice(0,8);
+  const idx=c=>K.findIndex(k=>String(k.letter)===String(c));
+  const key=K.map((k,i)=>`<div class="k c${i+1}"><em>${esc(k.letter)}</em><span>${esc(k.name)}</span></div>`).join('');
+  const rows=R.map((x,i)=>{
+    const cs=arr(x.codes).filter(c=>idx(c)>=0);
+    return `<div class="bht-mg-row${r.on(i)}"><div class="box"><span class="ans">${cs.map(c=>`<em class="c${idx(c)+1}">${esc(c)}</em>`).join('')}</span></div><span class="dt">${esc(x.date)}</span><p>${note(x.text)}</p><p class="why ans">${rich(x.why)}</p></div>`;
+  }).join('');
+  return board('margin-codes','dark',pad(noteHead(s,t.penKey?note(t.penKey):'Write the <mark>letter</mark> in your margin')+`<div class="bht-mg-key">${key}</div>`+grow(`<div class="bht-mg${r.cls}"${r.data}>${rows}</div>`)+foot(s.footer),'tight'));
+}
+
 const KINDS={
   'focus-lens':focusLens,'causal-fork':causalFork,'convergence':convergence,
   'perspective-bands':perspectiveBands,'scale-ladder':scaleLadder,
@@ -1745,7 +1848,10 @@ const KINDS={
   'promise-check':promiseCheck,'succession-board':successionBoard,
   /* round 19 */
   'near-misses':nearMisses,'pact-web':pactWeb,'calendar-month':calendarMonth,
-  'telegram-stack':telegramStack,'fuse-and-powder':fuseAndPowder
+  'telegram-stack':telegramStack,'fuse-and-powder':fuseAndPowder,
+  /* round 21 (20 is on the Topic 7.3 branch) */
+  'boil-down':boilDown,'notebook-page':notebookPage,'growing-chart':growingChart,
+  'sketch-steps':sketchSteps,'margin-codes':marginCodes
 };
 
 /* ── the Key Concept band ─────────────────────────────────────────────── */
@@ -3613,6 +3719,123 @@ a.bht-lp-mod:hover,a.bht-lp-mod:focus-visible{background:rgba(201,164,106,.16);o
 .bht-pf-end>b{font:800 22u/1.15 'Cinzel',Georgia,serif;color:#fffdf7}
 .bht-pf-end p{font-size:15u;line-height:1.32;color:#fde3da}
 .bht-pf-end p b{font-weight:700;color:#fffdf7}
+/* round 21: the note-taker's set */
+.bht-boil-down .bht-h,.bht-notebook-page .bht-h,.bht-growing-chart .bht-h,.bht-sketch-steps .bht-h,.bht-margin-codes .bht-h{font-size:34u;max-width:none}
+.bht mark{background:#ffe066;color:#17130a;border-radius:3u;padding:0 4u;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.bht mark b{color:inherit}
+.bht i.bk{display:inline-block;width:96u;height:0;border-bottom:3u solid currentColor;margin:0 3u;vertical-align:baseline}
+.bht-nh{display:flex;align-items:flex-start;justify-content:space-between;gap:28u}
+.bht-nh .hd{display:flex;flex-direction:column;gap:10u;min-width:0}
+.bht-pen{flex:none;display:flex;align-items:center;gap:9u;border:1.5u solid #6d6440;border-radius:999u;padding:7u 15u 7u 12u;background:#1b1a13}
+.bht-pen svg{width:19u;height:19u;fill:none;stroke:#ffe066;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.bht-pen span{font:700 14u/1.2 'Montserrat',Helvetica,sans-serif;color:#f5f0e7;white-space:nowrap}
+
+.bht-bd{display:grid;grid-template-columns:minmax(0,1fr) 236u;gap:30u;align-items:stretch}
+.bht-bd.solo{grid-template-columns:minmax(0,1fr)}
+.bht-bd-rows{display:flex;flex-direction:column;gap:14u}
+.bht-bd-row{position:relative;display:flex;flex-direction:column;gap:8u;background:#1a1d1f;border-left:6u solid #59605f;border-radius:0 10u 10u 0;padding:15u 24u 17u}
+.bht-bd-row.short{width:86%;border-left-color:#c9a46a;background:#211d16}
+.bht-bd-row.core{width:72%;border-left-color:#ffe066;background:#26230f}
+.bht-bd-row .lab{display:flex;align-items:center;gap:10u;font:800 13u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#d2c6b2}
+.bht-bd-row .lab em{font-style:normal;width:24u;height:24u;border-radius:50%;display:grid;place-items:center;background:#f5f0e7;color:#101213;font-size:13u;letter-spacing:0}
+.bht-bd-row.full p{font-size:22u;line-height:1.5;color:#e6dccb}
+.bht-bd-row.short p{font:700 25u/1.4 'Libre Baskerville',Georgia,serif;color:#fffdf7}
+.bht-bd-row.core p{font:800 34u/1.25 'Cinzel',Georgia,serif;color:#fffdf7}
+.bht-bd-keys{display:flex;flex-direction:column;justify-content:center;gap:11u;border:1.5u dashed #59605f;border-radius:10u;padding:16u 18u}
+.bht-bd-keys>span{font:800 13u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+.bht-bd-keys>div{display:grid;grid-template-columns:54u minmax(0,1fr);gap:10u;align-items:center}
+.bht-bd-keys b{font:800 23u/1.1 'Montserrat',Helvetica,sans-serif;color:#ffe066}
+.bht-bd-keys p{font-size:17.5u;line-height:1.3;color:var(--fg)}
+.bht-bd-rows.steps .st:not(.on) .ink{visibility:hidden}
+
+.bht-np{display:grid;grid-template-columns:minmax(0,1fr);gap:24u;align-items:stretch}
+.bht-np.pic{grid-template-columns:minmax(0,1fr) 330u}
+.bht-np-page{position:relative;background:#fbf7ec;color:#1f1a14;border-radius:8u;padding:12u 26u 14u 0;box-shadow:0 10u 30u rgba(0,0,0,.5);--head:#1f1a14;--fg:#1f1a14}
+.bht-np-page:before{content:'';position:absolute;left:246u;top:0;bottom:0;width:2u;background:#cf5a4a}
+.bht-np-rows{display:flex;flex-direction:column}
+.bht-np-row{display:grid;grid-template-columns:246u minmax(0,1fr);border-bottom:1.5u solid #b9cbd8;min-height:80u}
+.bht-np-row .cue{padding:12u 18u 11u 26u;font:700 18.5u/1.32 'Montserrat',Helvetica,sans-serif;color:#8c2f22;display:flex;align-items:center}
+.bht-np-row .ink{padding:11u 0 11u 24u;display:flex;flex-direction:column;justify-content:center;gap:5u}
+.bht-np-row .ink p{font:400 20u/1.42 'Libre Baskerville',Georgia,serif;color:#1f1a14}
+.bht-np-row .ink p b{color:#1f1a14}
+.bht-np-sum{position:relative;margin:13u 0 0 26u;padding:12u 20u 13u;background:#efe6d2;border-radius:6u}
+.bht-np-sum span{font:800 12.5u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.13em;text-transform:uppercase;color:#6b3e1f}
+.bht-np-sum p{margin-top:5u;font:700 20u/1.5 'Libre Baskerville',Georgia,serif;color:#1f1a14}
+.bht-np-pic{display:flex;flex-direction:column;gap:10u;min-height:0}
+.bht-np-pic .bht-frame{flex:1 1 auto;position:relative;min-height:260u;border-radius:8u;overflow:hidden}
+.bht-np-pic p{font-size:15.5u;line-height:1.38;color:#d8ccb8}
+.bht-np-rows.steps .st:not(.on) .ink{visibility:hidden}
+
+.bht-gc{display:flex;flex-direction:column;gap:6u}
+.bht-gc-row{display:grid;grid-template-columns:172u repeat(var(--cols),minmax(0,1fr));gap:6u}
+.bht-gc-row.hd div{font:800 13u/1.25 'Montserrat',Helvetica,sans-serif;letter-spacing:.09em;text-transform:uppercase;color:var(--acc);padding:2u 12u 4u}
+.bht-gc-row .c{display:flex;align-items:center;min-width:0;background:#1a1d1f;border-radius:6u;padding:9u 12u;min-height:56u}
+.bht-gc-row .c p{font-size:16u;line-height:1.36;color:var(--fg)}
+.bht-gc-row .c.nm{flex-direction:column;align-items:flex-start;justify-content:center;gap:2u;border-left:5u solid #c9a46a}
+.bht-gc-row .c.nm b{font:800 19u/1.15 'Cinzel',Georgia,serif;color:var(--head)}
+.bht-gc-row .c.nm span{font:600 12.5u/1.3 'Montserrat',Helvetica,sans-serif;color:#d2c6b2}
+.bht-gc-row.now .c{background:#26230f;padding:13u 14u;min-height:92u;box-shadow:inset 0 0 0 1.5u #857839}
+.bht-gc-row.now .c p{font-size:18.5u;line-height:1.4;color:#fffdf7}
+.bht-gc-row.now .c.nm{border-left-color:#ffe066}
+.bht-gc-row.now .c.nm b{font-size:22u}
+.bht-gc-row.next .c{background:transparent;box-shadow:inset 0 0 0 1.5u #3a4042}
+.bht-gc-row.next .c.nm{border-left-color:#59605f}
+.bht-gc-row.next .c.nm b,.bht-gc-row.next .c.nm span{color:#b4bbbd}
+.bht-gc i.dot{display:block;width:100%;height:0;border-bottom:3u dotted #6b7375}
+.bht-gc-band{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20u;align-items:center;background:#5c1a12;border-radius:6u;padding:10u 16u;min-height:46u}
+.bht-gc-band b{font:800 18u/1.2 'Cinzel',Georgia,serif;color:#fffdf7}
+.bht-gc-band p{font-size:16.5u;line-height:1.36;color:#fde3da}
+.bht-gc-band.next{background:transparent;box-shadow:inset 0 0 0 1.5u #7a4a42}
+.bht-gc-band.next b{color:#e8b9ae}
+
+.bht-sk{display:grid;gap:16u;align-items:stretch}
+.bht-sk-f{display:flex;flex-direction:column;gap:9u;min-width:0}
+.bht-sk-f .nt{display:flex;align-items:center;gap:10u}
+.bht-sk-f .nt em{font:900 15u/1 'Montserrat',Helvetica,sans-serif;font-style:normal;flex:none;width:28u;height:28u;border-radius:50%;display:grid;place-items:center;background:#ffe066;color:#17130a}
+.bht-sk-f .nt b{font:800 18.5u/1.2 'Cinzel',Georgia,serif;color:var(--head)}
+.bht-sk-f .draw{background:#fbf7ec;border-radius:8u;padding:6u}
+.bht-sk-f .draw .ink{position:relative;width:100%;aspect-ratio:260/200}
+.bht-sk-f .draw svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.bht-sk line{stroke:#6a6458;stroke-width:3.5;stroke-linecap:round}
+.bht-sk line.new{stroke:#17130a;stroke-width:5}
+.bht-sk line.loose{stroke-dasharray:9 8}
+.bht-sk line.backs{stroke-width:2.2}
+.bht-sk line.backs.new{stroke-width:3}
+.bht-sk line.plan,.bht-sk line.plan.new{stroke:#b3261a;stroke-width:4.5}
+.bht-sk polygon.plan{fill:#b3261a}
+.bht-sk .nd{position:absolute;transform:translate(-50%,-50%);min-width:44u;text-align:center;font:800 14.5u/1 'Montserrat',Helvetica,sans-serif;color:#1f1a14;background:#fbf7ec;border:2.5u solid #6a6458;border-radius:999u;padding:7u 8u}
+.bht-sk .nd.new{background:#ffe066;border-color:#17130a}
+.bht-sk-f>p{font-size:17u;line-height:1.4;color:var(--fg)}
+.bht-sk-key{margin-top:14u;display:flex;flex-direction:column;gap:7u;border-top:1u solid var(--rulec);padding-top:11u}
+.bht-sk-key>div{display:flex;flex-wrap:wrap;gap:5u 22u}
+.bht-sk-key span{display:inline-flex;align-items:center;gap:7u;font:600 13.5u/1.3 'Montserrat',Helvetica,sans-serif;color:#e6dccb}
+.bht-sk-key b{color:#ffe066;font-weight:800}
+.bht-sk-key svg{width:44u;height:12u;flex:none}
+.bht-sk-key line{stroke:#f5f0e7;stroke-width:4;stroke-linecap:round}
+.bht-sk-key line.loose{stroke-dasharray:7 7}
+.bht-sk-key line.backs{stroke-width:2}
+.bht-sk-key line.plan{stroke:#f08a75}
+.bht-sk-key polygon.plan{fill:#f08a75}
+.bht-sk.steps .st:not(.on) .ink{visibility:hidden}
+
+.bht-mg-key{display:flex;flex-wrap:wrap;gap:8u 14u}
+.bht-mg-key .k{display:flex;align-items:center;gap:9u;background:#1a1d1f;border-radius:999u;padding:5u 16u 5u 5u}
+.bht-mg-key .k span{font:700 15u/1.2 'Montserrat',Helvetica,sans-serif;color:#f5f0e7}
+.bht-mg-key em,.bht-mg-row em{font:900 16u/1 'Montserrat',Helvetica,sans-serif;font-style:normal;width:30u;height:30u;border-radius:50%;display:inline-grid;place-items:center;color:#101213;background:#c9a46a}
+.bht-mg-key .c1 em,.bht-mg-row em.c1{background:#f0b45c}
+.bht-mg-key .c2 em,.bht-mg-row em.c2{background:#9bd0a4}
+.bht-mg-key .c3 em,.bht-mg-row em.c3{background:#93c4ea}
+.bht-mg-key .c4 em,.bht-mg-row em.c4{background:#f29c86}
+.bht-mg-key .c5 em,.bht-mg-row em.c5{background:#d3b6ea}
+.bht-mg{display:flex;flex-direction:column;gap:6u}
+.bht-mg-row{display:grid;grid-template-columns:84u 104u minmax(0,1.25fr) minmax(0,1fr);gap:16u;align-items:center;background:#1a1d1f;border-radius:8u;padding:6u 18u 6u 7u;min-height:56u}
+.bht-mg-row .box{align-self:stretch;min-height:40u;border:2.5u solid #ffe066;border-radius:6u;display:grid;place-items:center;background:#101213}
+.bht-mg-row .box .ans{display:flex;gap:5u}
+.bht-mg-row .dt{font:800 15u/1.2 'Montserrat',Helvetica,sans-serif;color:var(--acc)}
+.bht-mg-row p{font-size:19u;line-height:1.34;color:var(--fg)}
+.bht-mg-row p.why{font-size:16u;color:#d8ccb8;font-style:italic}
+.bht-mg-row p.why b{font-style:normal}
+.bht-mg.steps .st:not(.on) .ans{visibility:hidden}
 `.replace(/(-?)(\d+(?:\.\d+)?)u\b/g,'calc($1$2*var(--u))')
  /* The sign goes inside calc(): -7u used to become -calc(7*var(--u)), which
     is invalid CSS, so the browser dropped the whole declaration. That is how
