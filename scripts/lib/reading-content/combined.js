@@ -1522,5 +1522,270 @@ module.exports = {
     },
     "lessonFile": "",
     "padQuestionNumbers": true
+  },
+  "7.45": {
+    "topicKey": "7.45",
+    "title": "Crisis and Control Between the Wars",
+    "sourceFile": "first-and-10-topic-7-45-crisis-and-control-between-the-wars.html",
+    "unitDir": "unit-7",
+    "moduleBadge": "Module 02",
+    "moduleName": "First &amp; 10 Reading",
+    "readingEyebrow": "First &amp; 10 Reading",
+    "supportHeadings": {
+      "before": "The Story to Hold Onto",
+      "target": "Question for Today"
+    },
+    "showFooter": true,
+    "showFooterNote": false,
+    "titleHtml": "Crisis and Control <em>Between the Wars</em>",
+    "deck": "The First World War ended in 1918 and the Second began in 1939. In the years between, empires held on, the world economy crashed, and governments took charge as never before in peacetime. One word runs under all of it: control. Who had it, over what, and who pushed back?",
+    "skillTags": [
+      "Comparison",
+      "Continuity and Change",
+      "Sourcing"
+    ],
+    "supportCards": {
+      "beforeYouRead": "<strong>Empires held on, and some grew. The economy crashed. Governments took charge. People pushed back.</strong> As you read, keep a control chart with five rows: United States, Italy, Brazil, Mexico, Soviet Union. For each one, write what the government took control of, and who was helped or hurt. Leave space under it for a map row.",
+      "readingTarget": "How did governments answer economic crisis after 1900, and what changed and what stayed the same in who ruled whose land?"
+    },
+    "vocabulary": [
+      "Mandate",
+      "League of Nations",
+      "Great Depression",
+      "New Deal",
+      "Fascism",
+      "Corporation",
+      "Expropriation",
+      "Five-Year Plan",
+      "Collective Farm",
+      "Manchukuo",
+      "Indian National Congress",
+      "Strike"
+    ],
+    "sections": [
+      {
+        "number": "1",
+        "label": "The Peace, 1919",
+        "heading": "Whose Land Is It?",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "Early in the morning of 6 April 1930, on a beach in western India, Mohandas Gandhi bent down and picked up a lump of salty mud. That was a crime. India was a British colony, and under British law Indians could not collect or sell their own salt. The government controlled it, and taxed it. One handful of mud raised two of the biggest questions of the years between the wars. <strong>How much should a government control what people make, buy and sell? And who gets to rule whose land?</strong>"
+          },
+          {
+            "type": "p",
+            "html": "Start with the land. By the end of the First World War four empires had broken: the German, Austro-Hungarian, Russian and Ottoman. But the empires of the winners held on. In 1919 Britain still ruled India, France still ruled much of West Africa, and Japan still ruled Korea and Taiwan. That is the main thing to remember about these years: most colonies stayed colonies."
+          },
+          {
+            "type": "p",
+            "html": "Some empires even grew. Germany had to give up its colonies, and the Ottoman Empire lost its Arab lands. The winners divided these places among themselves and called them <span class=\"kt\">mandates</span>. A mandate was land ruled by a stronger country, which was supposed to report to a new organization, the <span class=\"kt\">League of Nations</span>. For the Arab lands, the promise was that the people would one day stand alone. The League's own rules called the well-being of these peoples \"a sacred trust of civilisation.\" France took most of Cameroon and Togo, and also Syria and Lebanon. Britain took most of German East Africa, and also Palestine and Iraq. Japan took Germany's islands in the North Pacific."
+          },
+          {
+            "type": "p",
+            "html": "The people who lived there were given no vote on it. In July 1919 a congress of Syrians met in Damascus. It wrote that Arabs were \"by no means less developed\" than peoples in Europe had been when they won their independence, and it asked for \"absolutely complete political independence.\" A year later a French army marched into Damascus. This was land gained <strong>by treaty settlement</strong>: not in a new war, but in the agreements that ended the last one."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Sourcing",
+          "raw": "<p><strong>Ask who wrote the kind words.</strong> \"A sacred trust\" sounds generous. Before you believe a promise, ask who made it, who was in the room, and what they stood to gain. Then look for someone who was not in the room.</p>"
+        }
+      },
+      {
+        "number": "2",
+        "label": "The Crash, 1929",
+        "heading": "Too Big to Fix Alone",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "Now the other question, control of the economy. During the war, governments had run railways, set prices and rationed food. When peace came, many of them handed the controls back."
+          },
+          {
+            "type": "p",
+            "html": "Then came the <span class=\"kt\">Great Depression</span>, the worst economic crisis of the century. In the 1920s American banks and investors had lent heavily abroad, above all to Germany. The lending slowed, and in October 1929 prices on the New York stock market collapsed. The crash was only the start. Over the next few years about 9,000 American banks failed. Loans dried up. Countries put taxes on each other's goods to protect their own factories, which left everyone selling less."
+          },
+          {
+            "type": "p",
+            "html": "It spread because the world was tied together by trade. Between 1929 and 1933 the value of world trade fell by about two-thirds. In the United States about one worker in four had no job. In Germany about six million people were out of work. Farmers who grew crops to sell abroad were hit just as hard: in Burma the price of rice fell by about half in a year, and coffee from Brazil fell from about 22 cents a pound to about 8."
+          },
+          {
+            "type": "p",
+            "html": "A crisis this big could not be fixed by one family, one factory or one bank. People looked to their governments."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Contextualization",
+          "raw": "<p><strong>Two causes, in order.</strong> The College Board says governments did more <em>following World War I and the onset of the Great Depression</em>. The war showed governments that they could run an economy. The Depression gave them a reason to do it again.</p>"
+        }
+      },
+      {
+        "number": "3",
+        "label": "Taking Charge",
+        "heading": "Four Governments, Four Ways",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "Governments began to take a more active part in economic life. They did not all do the same thing."
+          },
+          {
+            "type": "p",
+            "html": "<strong>The United States, a democracy.</strong> From 1933 President Franklin D. Roosevelt's <span class=\"kt\">New Deal</span> spent government money on jobs building roads, dams and schools. It set new rules for banks, and in 1935 it created Social Security, which paid pensions to older people. At first those pensions left out farm workers and people who worked in other families' homes, which shut out about two-thirds of Black workers. The New Deal brought relief, but unemployment stayed high until the next war."
+          },
+          {
+            "type": "p",
+            "html": "<strong>Italy, a dictatorship.</strong> Benito Mussolini's government was built on <span class=\"kt\">fascism</span>, the belief that the nation comes before the person and that one leader must be obeyed. It had already banned strikes and independent unions in 1926. In 1934 it set up 22 <span class=\"kt\">corporations</span>. In fascist Italy that word did not mean a company. It meant a council that joined the owners and the workers of one industry under the state. On paper both sides had a seat. In practice workers had lost their power to bargain. By the end of the 1930s the state controlled most of Italy's shipbuilding and nearly half of its steel."
+          },
+          {
+            "type": "p",
+            "html": "<strong>Brazil, a strong ruler with a popular following.</strong> Getúlio Vargas took power in 1930. To push the price of coffee back up, his government bought coffee and destroyed it, about 78 million sacks by 1944. It built up industry, and it gave city workers a minimum wage and other protections. It also put the unions under government control and, from 1937, ruled without an elected congress and banned strikes."
+          },
+          {
+            "type": "p",
+            "html": "<strong>Mexico, an elected president with wide support.</strong> The Constitution of 1917 had promised land to villages. In the 1930s President Lázaro Cárdenas kept that promise on a huge scale: about 44 million acres, more than all the presidents before him together. In March 1938 foreign oil companies refused to obey Mexico's Supreme Court in a dispute over wages. Cárdenas announced an <span class=\"kt\">expropriation</span>, which means a government takes over private property, usually with a promise to pay. Thousands of people brought gifts to help with the debt: wedding rings, silver, even chickens."
+          },
+          {
+            "type": "p",
+            "html": "Look for the pattern. All four governments moved in to steer the economy. They differed in who had a say, and in who was left out."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Comparison",
+          "raw": "<p><strong>Same, different, because.</strong> \"The United States had the New Deal and Italy had corporations\" is two facts, not a comparison. Name something they share, name one way they differ, then give a reason for the difference. Try it with a democracy and a dictatorship.</p>"
+        }
+      },
+      {
+        "number": "4",
+        "label": "The Soviet Plan, 1928",
+        "heading": "The Heaviest Hand",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "One government had not waited for the crash. In October 1928, a year <strong>before</strong> it, the Soviet Union began its first <span class=\"kt\">Five-Year Plan</span>. In this communist state the government owned the big factories, and the plan told each one how much to make. So this was not an answer to the Depression. It was an answer to a fear of falling behind. Joseph Stalin, the country's ruler, said in 1931: \"We are fifty or a hundred years behind the advanced countries. We must make good this distance in ten years.\""
+          },
+          {
+            "type": "p",
+            "html": "At Magnitogorsk, on empty grassland near the Ural Mountains, a giant steelworks went up while its workers lived in tents and barracks. By official figures, the country made about 4 million tons of steel in 1928 and nearly 18 million in 1937."
+          },
+          {
+            "type": "p",
+            "html": "The cost was terrible. The plan needed grain to feed the cities and to sell abroad for machines. So the government forced farmers to give up their own fields and join <span class=\"kt\">collective farms</span>, large farms under state control. Families who resisted, or who were simply called rich, could be arrested. In 1930 and 1931 about 1.8 million people were deported, sent by force to distant places. Then the state took so much grain that people starved, and it went on selling some of that grain abroad. The famine of 1932 and 1933 killed at least 5 million people. The worst suffering was in Ukraine and Kazakhstan. Topic 7.8 returns to this famine."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Comparison",
+          "raw": "<p><strong>Check the date before you compare.</strong> You can compare the Soviet plan with the other four rows of your chart, because in every row a government takes control. You cannot say the Depression caused it. 1928 comes before 1929.</p>"
+        }
+      },
+      {
+        "number": "5",
+        "label": "Land Again, 1931",
+        "heading": "Japan Takes Manchuria",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "The crisis also reached back to the map. Japan already had an empire. The Depression hit it hard: sales of silk to America collapsed, and farm families lost the money they lived on. Some army officers had long wanted Manchuria, in the northeast of China, for its soybeans, coal and iron. Hard times made more people in Japan willing to follow them."
+          },
+          {
+            "type": "p",
+            "html": "On 18 September 1931 Japanese officers blew up a small piece of their own railway near the city of Mukden and blamed China. Then their army began to take the whole region. They acted without orders from Tokyo, and the government soon went along. In 1932 they declared a new country called <span class=\"kt\">Manchukuo</span> and put a famous face in front of it: Puyi, who had been the last emperor of China when he was a small boy. Japanese officers made the real decisions."
+          },
+          {
+            "type": "p",
+            "html": "The League of Nations investigated, and voted 42 to 1 that Manchuria belonged to China. The one vote was Japan's. Japan walked out of the League and kept the land. In 1940 its government announced a \"Greater East Asia Co-Prosperity Sphere.\" The name promised that Asian peoples would grow rich together. It meant an Asia run by Japan. This was land gained <strong>by conquest</strong>."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Continuity and Change",
+          "raw": "<p><strong>Two ways to grow an empire.</strong> France got Syria by treaty settlement. Japan got Manchuria by conquest. Add both to the map row under your chart. In each case, notice the new name that covered what was going on: \"mandate,\" \"Manchukuo.\"</p>"
+        }
+      },
+      {
+        "number": "6",
+        "label": "People Push Back",
+        "heading": "India and West Africa",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "Go back to the beach. The <span class=\"kt\">Indian National Congress</span> was founded in 1885 and spent its early years asking politely for a bigger say. In April 1919, in the city of Amritsar, a British officer ordered his soldiers to fire into a crowd in a walled garden. By the government's own count they killed at least 379 people. Soon Congress turned to mass protest, and in December 1929 it demanded complete independence."
+          },
+          {
+            "type": "p",
+            "html": "Gandhi chose salt because everybody needed it, rich or poor, Hindu or Muslim. After his handful of mud, women, men and children along the coast made salt together and broke the law on purpose, without using violence. More than 60,000 people went to jail. In 1937 Indians voted in governments for their own provinces, but Britain kept control of the army and foreign affairs. The British Empire in India had been pushed. It had not fallen."
+          },
+          {
+            "type": "p",
+            "html": "People pushed back against French rule in West Africa too, in congresses and in strikes. In February 1927 Lamine Senghor, a veteran from Senegal who had been gassed while fighting for France, spoke to an international congress in Brussels. \"It is a lie that slavery has been abolished,\" he said. \"It has only been modernized.\""
+          },
+          {
+            "type": "p",
+            "html": "In January 1933, in Lomé, the capital of the French mandate of Togo, the governor raised taxes because the Depression had cut his income. Market women led thousands of people through the streets, and the new taxes were suspended. In September 1938 railway workers at Thiès, in Senegal, went on <span class=\"kt\">strike</span>, refusing to work until they got better pay. Soldiers shot six of them dead."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Causation",
+          "raw": "<p><strong>Join the two halves.</strong> The protest in Lomé belongs to both topics. The Depression cut trade, so the governor lost income, so he raised taxes, so people marched. When one example links two stories, use it.</p>"
+        }
+      },
+      {
+        "number": "7",
+        "label": "1939",
+        "heading": "What Changed, What Kept Going",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "By 1939 a lot had changed. Germany's colonies and the Ottomans' Arab lands had new rulers. Japan held Manchuria. Governments did far more in their economies than they had in 1914. Protest movements in India had millions of supporters, and people in West Africa had marched and gone on strike."
+          },
+          {
+            "type": "p",
+            "html": "But look at the whole map. <strong>Most of the colonies of 1919 were still colonies in 1939.</strong> That is the largest continuity of these years. The great empires overseas would break up only after another world war."
+          },
+          {
+            "type": "p",
+            "html": "<strong>Empires held on, and some grew. The economy crashed. Governments took charge. People pushed back.</strong>"
+          },
+          {
+            "type": "p",
+            "html": "The peace of 1919 had left angry losers and unhappy winners. The crash had left millions without work. Topic 7.6 asks the next question: why did that lead to a second world war?"
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Continuity and Change",
+          "raw": "<p><strong>A myth to drop:</strong> \"The First World War ended the age of empires.\" It ended some empires. Use your map row to show what happened to the others.</p>"
+        }
+      }
+    ],
+    "takeaway": "After the First World War, Western and Japanese empires mostly kept their colonies. Some gained more: Britain, France and Japan took former German and Ottoman lands as League of Nations mandates, by treaty settlement, and Japan took Manchuria by conquest in 1931 and called it Manchukuo. Meanwhile the Great Depression that began in 1929 pushed governments into a more active role in the economy. The New Deal in the United States, the corporations of fascist Italy, and the popular governments of Vargas in Brazil and Cárdenas in Mexico all steered the economy, but they differed in who had a say. The Soviet Union had started earlier, in 1928, and went furthest: its Five-Year Plans built heavy industry fast, and its forced collective farms helped cause a famine that killed at least 5 million people. Colonized people pushed back, from the Indian National Congress to congresses, marches and strikes against French rule in West Africa. In 1939 most of the empires overseas were still standing.",
+    "checkBadge": "Check Your Thinking",
+    "checkTitle": "Three Questions, Supported Answers Only",
+    "questions": [
+      {
+        "num": "01",
+        "skill": "Comparison",
+        "text": "Using Sections 3 and 4, choose TWO governments from your control chart. Explain one way their control of the economy was similar and one way it was different, and give a reason for the difference.",
+        "placeholder": "I chose... and... Both governments... One difference was... because..."
+      },
+      {
+        "num": "02",
+        "skill": "Sourcing",
+        "text": "Using Section 1, compare the League's words, \"a sacred trust of civilisation,\" with the words of the congress in Damascus. Who was speaking each time, and what did each one want?",
+        "placeholder": "The League's rules were written by... They wanted... The congress in Damascus was... It wanted..."
+      },
+      {
+        "num": "03",
+        "skill": "Continuity and Change",
+        "text": "Using Sections 1, 5, 6 and 7, name one empire that gained land after 1918 and explain how it got it. Then describe one way people resisted imperial rule, and say what stayed the same by 1939.",
+        "placeholder": "... gained... by... People resisted when... By 1939, what stayed the same was..."
+      }
+    ],
+    "submitNote": "Organize your thinking here, submit your final work in Canvas.",
+    "navPrev": {
+      "href": "#",
+      "label": "&#8592; Map &amp; Geography"
+    },
+    "navNext": {
+      "href": "#",
+      "label": "Content Delivery &#8594;"
+    },
+    "lessonFile": "",
+    "padQuestionNumbers": true
   }
 };
