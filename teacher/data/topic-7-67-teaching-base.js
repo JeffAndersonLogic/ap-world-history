@@ -1818,7 +1818,7 @@ window.BEHISTORICAL_TEACHING = {
         "terms": [
           {
             "word": "Bombers",
-            "note": "could reach any city"
+            "note": "could reach cities far from the front"
           },
           {
             "word": "New bombs",

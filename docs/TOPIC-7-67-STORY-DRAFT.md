@@ -148,7 +148,7 @@ write to a newspaper asking for a second victory, over racism at home. While it 
 murdered six million Jewish people. That was not a way of fighting. It is the Holocaust, and Topic 7.8
 is about it.
 
-**VII. New weapons, more dead.** Bombers could now reach any city. German raids killed more than 43,000
+**VII. New weapons, more dead.** Bombers could now reach cities far from any battlefield. German raids killed more than 43,000
 people in Britain in 1940 and 1941. British and American **fire-bombing** burned Hamburg in July 1943
 (about 35,000 to 40,000 dead). In one night in March 1945 American fire bombs killed about 100,000 people
 in Tokyo. On 6 August 1945 one plane dropped one **atomic bomb** on Hiroshima: between 70,000 and 140,000
