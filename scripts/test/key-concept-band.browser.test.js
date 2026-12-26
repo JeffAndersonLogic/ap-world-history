@@ -227,7 +227,10 @@ function report(label, results) {
   const first = await page.evaluate(() => window.BEHISTORICAL_STUDENT_DECK.slides.findIndex(s => s.kc));
   for (let k = 0; k < first; k++) await page.keyboard.press('ArrowRight');
   const rerender = async () => { await page.keyboard.press('ArrowRight'); await page.keyboard.press('ArrowLeft'); await page.waitForTimeout(60); return page.evaluate(measure); };
-  const long = await page.evaluate(() => { const k = window.BEHISTORICAL_KEY_CONCEPTS['2.6'][0]; const was = k.text; k.text = (was + ' ').repeat(6); return was; });
+  // Twelve copies, not six: past 480 characters the band grows to five lines
+  // (Topic 7.7 needs them), and six copies then fit in some fonts. This has to
+  // overflow the tallest band there is, whatever faces the machine draws in.
+  const long = await page.evaluate(() => { const k = window.BEHISTORICAL_KEY_CONCEPTS['2.6'][0]; const was = k.text; k.text = (was + ' ').repeat(12); return was; });
   const lr = await rerender();
   check('control: wording too long for the band is caught', lr.band && lr.problems.some(p => /overflows/.test(p)), lr.problems.join('; '));
   await page.evaluate(was => { window.BEHISTORICAL_KEY_CONCEPTS['2.6'][0].text = was; }, long);
