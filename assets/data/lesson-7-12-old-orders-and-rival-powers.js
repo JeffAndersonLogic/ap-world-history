@@ -192,7 +192,7 @@ window.BEHISTORICAL_LESSON = {
         ],
         image: {
           title: "European alliances, 1914",
-          caption: "A modern map of the two groups in 1914, drawn for Wikimedia Commons; not a document from the period. One group: Germany, Austria-Hungary and Italy. The other: France, Russia and Britain. The map colors Britain like its two friends, but Britain had not promised to fight.",
+          caption: "A modern map of the two groups in 1914, drawn for Wikimedia Commons; not a document from the period. One group: Germany, Austria-Hungary and Italy. The other: France, Russia and Britain. The map colors Britain like its two friends, but Britain had not promised to fight. It also calls Serbia an ally of Russia: Russia backed Serbia, but no treaty made it fight.",
           url: "../assets/images/commons/map-europe-alliances-1914-en-45b938.svg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:Map_Europe_alliances_1914-en.svg"
         }

@@ -253,7 +253,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "ai": true,
           "url": "../assets/images/topics/7-12/morelos-sugar-estate-1912.jpg",
           "alt": "A historical reconstruction, AI-generated: a farming family in Morelos, Mexico, about 1912, seen from behind on a dirt road between fields of tall sugar cane: a father and small son in white cotton and straw hats, and a mother in a blue shawl, with the white walls, tiled roofs and tall smoking chimney of a sugar mill and a line of mountains beyond",
-          "position": "24% 50%"
+          "position": "38% 50%"
         }
       }
     },

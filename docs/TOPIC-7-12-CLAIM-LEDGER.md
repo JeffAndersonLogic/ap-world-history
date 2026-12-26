@@ -68,6 +68,7 @@ model answers (AndersonLogic-OS); **Pic** the five new recreations.
 
 | Picture: the bay of Agadir, July 1911: an old man on a wall, a boy with a donkey, fishing boats, a grey warship with two funnels | Deck, Pic | SMS *Panther* had two funnels and anchored off Agadir on 1 July 1911 (7.2 ledger). The ship is drawn too large and the notes say so. | NARROWED |
 | Picture: a government telegraph room in Berlin, July 1914: an old official, a bald clerk at a brass key, a young clerk with a paper tape | Deck, Pic | Telegraph keys, paper-tape printing telegraphs and electric desk lamps were all in use before 1914. The room is invented, not copied from a photograph; the alt text names no real person, and the slide labels it AI. | NARROWED |
+| The French mobilization poster went up on the afternoon of 1 August 1914, a few hours before Germany declared war on Russia | LD (Evidence Lab) | First Paris posters about 4 p.m.; Germany's declaration on Russia about 7 p.m. (Wikipedia, "1914 French mobilization"; OUPblog, "1 August 1914: Germany declares war on Russia"). The two countries' clocks differed by about an hour, so the page gives no clock times. | VERIFIED |
 | Slide 24's worked example: taxes without consent led colonists to dump cargoes of British tea in Boston harbor, and Britain closed the port and passed harsher laws | Deck | The Boston Port Act (31 March 1774) closed the port as a direct answer to the destruction of the tea on 16 December 1773; the other Coercive Acts followed that spring (text of the act: Avalon Project, Yale). | VERIFIED |
 | Skill Builder: heads of state murdered without a world war: the president of France (1894), the king of Italy (1900), the president of the United States (1901), the king of Greece (1913) | RC | Carnot, 24 June 1894; Umberto I, 29 July 1900; McKinley, shot 6 September 1901; George I of Greece, 18 March 1913. Standard chronology. | VERIFIED |
 | Two months' fighting at Qingdao ended with its surrender on 7 November 1914 | LD (BeSurreal), RC (map key) | 7.2 ledger. | VERIFIED |
@@ -162,3 +163,17 @@ world war, so it matches the chart on the slides.
 Fixed from the builder's own checks: the Boston Port Act speaks of "cargoes" of tea, so slide 24 does too;
 the note on the *Dreadnought* picture says the ship and shore are not drawn exactly; and the telegraph
 room was remade, because the two clerks in the 7.2 deck's picture look alike (Jeff's rule).
+
+### Pass 4, targeted, 2026-12-26 (one fresh history reviewer; 5 findings, 5 fixed; the loop stops here by rule)
+
+| # | Finding | Disposition |
+|---|---|---|
+| T1 | The poster question, rewritten in pass 3, made Germany's declaration on Russia the reason France mobilized; France acted a few hours earlier | FIXED: students look at Russia's step of 30 July and at Germany's war plan |
+| T2 | The model responses said defeat in 1918 finished what the new nations had begun; the Arab lands went to Britain and France | FIXED |
+| T3 | The Blank Check note still described the old telegraph picture | FIXED: one clerk at a key, one reading a tape; the machines are not drawn exactly |
+| T4 | The alliance map calls Serbia an ally of Russia; the lesson says no treaty stood behind that | FIXED in the caption |
+| T5 | A model answer used a detail the student's page does not have (support in the soviets) | FIXED: cut |
+
+The four passes ran 31, 18, 8 and 5 findings. T1 was an error a pass 3 fix put in, which is why the
+last pass reads the corrected surfaces. The builder also moved the crop on the Mexico slide, which had cut
+the mother out of the family.
