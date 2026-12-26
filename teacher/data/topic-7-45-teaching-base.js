@@ -78,7 +78,7 @@ window.BEHISTORICAL_TEACHING = {
         "title": "Governments take charge",
         "kc": "KC-6.3.I.B",
         "points": [
-          "Two causes: practice in the war, a reason in the Depression",
+          "Two causes: World War I, then the Depression",
           "United States: New Deal, 1933; Social Security, 1935",
           "Italy: 22 corporations, 1934; no strikes",
           "Brazil: coffee, minimum wage, state unions. Mexico: land, and oil in 1938"
@@ -587,7 +587,7 @@ window.BEHISTORICAL_TEACHING = {
             "text": "What is a colony?"
           }
         ],
-        "turn": "The war is over. Two things have changed hands: **the economy** and **the map**. Today: who takes control of each?"
+        "turn": "The war is over. Two questions are open: who controls **the economy**, and who rules **which land**?"
       },
       "notes": {
         "minutes": 4,
@@ -789,7 +789,7 @@ window.BEHISTORICAL_TEACHING = {
         },
         "situation": "Paris, 1919. The war is won, and Germany's colonies and the Ottomans' Arab lands need a ruler.",
         "audience": "The governments that will sign the treaty, and a public told the war was for freedom.",
-        "purpose": "To let the winners rule new land without calling it a conquest.",
+        "purpose": "**Your turn:** what did the writers want people to believe?",
         "pov": "Written by the **winners**. No one from the mandates chose these words."
       },
       "notes": {
@@ -804,7 +804,7 @@ window.BEHISTORICAL_TEACHING = {
         "land": [
           "Model the skill: sourcing and situation. Do not stop at who wrote it. Say how it changes your reading.",
           "Say it aloud: \"The countries that wrote this were about to rule these places. So this sentence is strong evidence of how they wanted their rule to look. It is weak evidence of whether the people really needed ruling.\"",
-          "The words are quoted exactly; the dots mark cuts. The purpose on the slide is a reading of the source, not a line from it. Ask whether students agree.",
+          "The words are quoted exactly; the dots mark cuts. You model situation, audience and point of view; students supply the purpose. Module 08 asks them to finish the job on their own, so do not write the so what on the board.",
           "Students read more of this article beside the Damascus resolution in Module 08, and practice the same skill on a president's speech in Module 05."
         ],
         "ask": "How does knowing who wrote this change the way you read \"a sacred trust\"?",
@@ -876,7 +876,7 @@ window.BEHISTORICAL_TEACHING = {
       "eyebrow": "II · The Crash, 1929 · Around the World",
       "kc": "KC-6.3.I.B",
       "title": "One crisis reached people who had never owned a stock.",
-      "footer": "When the buyers stop buying, the **growers** go hungry first.",
+      "footer": "When buyers stop buying, **growers** on the other side of the world lose their income too.",
       "template": {
         "levels": [
           {
@@ -892,7 +892,7 @@ window.BEHISTORICAL_TEACHING = {
           {
             "label": "Burma, a British colony",
             "change": "Rice crashes",
-            "connection": "The price falls by about **half in one year**. Farmers still owe their taxes and debts."
+            "connection": "The price falls by about **half in one year**. At first, taxes and debts stay the same."
           }
         ]
       },
@@ -906,7 +906,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         "land": [
           "Unit 6 tied the world together: factories in one place, coffee, rice, silk and rubber in another. So when buyers in New York and Berlin stopped buying, prices fell for farmers in Brazil and Burma.",
-          "Burma was ruled by Britain. A farmer there got half as much for the same rice, while taxes and debts were set in money and did not fall with the price.",
+          "Burma was ruled by Britain. A farmer there got half as much for the same rice, while at first his taxes and debts did not fall with the price. A rebellion broke out in Burma in December 1930, and from 1931 the government began to cut tax rates.",
           "Leave Japan for section V: silk sales to America collapsed, and that is where the crisis meets the map."
         ],
         "ask": "How did a crash in New York reach a rice farmer in Burma?",
@@ -916,21 +916,21 @@ window.BEHISTORICAL_TEACHING = {
     {
       "phase": "boil",
       "kind": "boil-down",
-      "eyebrow": "III · Governments Take Charge · How to Take This Note",
+      "eyebrow": "II · The Crash, 1929 · How to Take This Note",
       "kc": "KC-6.3.I.B",
       "title": "Shrink the sentence. Keep the idea.",
       "template": {
-        "sentence": "World War I had taught governments to ==run parts of the economy==, and the Great Depression gave them ==a reason to step in again==, so they took ==a more active role== in what people made, bought and sold.",
-        "note": "WWI = practice; Depression = reason → gov't does more in economy",
-        "core": "==war + crash → gov't steps in==",
+        "sentence": "To protect their own factories, countries put ==taxes on goods from other countries==, but when every country did it, ==nobody could sell abroad==, so ==trade shrank== and even more people lost their jobs.",
+        "note": "Every country taxes imports → nobody sells abroad → trade ↓ → jobs ↓",
+        "core": "==import taxes ↑ → trade ↓ → jobs ↓==",
         "keys": [
           {
             "sign": "→",
             "means": "leads to"
           },
           {
-            "sign": "+",
-            "means": "together with"
+            "sign": "↑ ↓",
+            "means": "more, less"
           },
           {
             "sign": "gov't",
@@ -941,8 +941,8 @@ window.BEHISTORICAL_TEACHING = {
             "means": "is not the same as"
           },
           {
-            "sign": "↑ ↓",
-            "means": "more, less"
+            "sign": "w/",
+            "means": "with"
           }
         ],
         "reveal": "click"
@@ -951,17 +951,17 @@ window.BEHISTORICAL_TEACHING = {
         "minutes": 2,
         "keys": [
           "Students shrink it first, then press",
-          "Two reasons, not one",
-          "War: railways, prices, rationing",
-          "Depression: too big to fix alone"
+          "Each country tried to protect itself",
+          "Together they made it worse",
+          "So people turned to their governments"
         ],
         "land": [
           "Same routine as the last combined lesson: students write their own short note, then press to compare. A different short note is fine if a partner can say the whole sentence back.",
-          "The Key Concept names two causes, in order: \"Following World War I and the onset of the Great Depression.\" During the war governments had run railways, set prices and rationed food. Afterward many handed the controls back. The Depression brought governments back in."
+          "Each step looked sensible for one country and hurt everyone together. That is why no single family, factory or country could fix it, and why people turned to their governments."
         ],
         "ask": "Read your short note to a partner. Can they say the whole sentence back?",
-        "listenFor": "Both causes, the war and the Depression, and the result.",
-        "ap": "KC-6.3.I.B in student words."
+        "listenFor": "The taxes, the lost trade and the lost jobs, in that order.",
+        "ap": "The causes behind KC-6.3.I.B. The next section shows what governments did."
       }
     },
     {
@@ -976,7 +976,7 @@ window.BEHISTORICAL_TEACHING = {
         "steps": [
           {
             "label": "1933",
-            "text": "President Franklin D. **Roosevelt** promises a **New Deal**."
+            "text": "President Franklin D. **Roosevelt** takes office and begins the **New Deal**."
           },
           {
             "label": "Jobs",
@@ -1003,6 +1003,7 @@ window.BEHISTORICAL_TEACHING = {
           "Relief, not the end of the Depression"
         ],
         "land": [
+          "Start the section with the Key Concept's own two causes: \"Following World War I and the onset of the Great Depression.\" Ask what the war had already taught governments to do (run railways, set prices, ration food), then what the Depression added. Keep it to a question; Checkpoint 1 asks for both.",
           "The photograph is real: Franklin D. Roosevelt signing the Social Security Act on 14 August 1935.",
           "Congress passed the laws and voters could throw the government out, so this is the case where people had the most say. But not everyone was covered. Farm workers and house workers were left out of the first pensions, which shut out about two-thirds of Black workers.",
           "Say plainly that the New Deal gave relief and changed what Americans expected from government. It did not end the Depression."
@@ -1398,7 +1399,7 @@ window.BEHISTORICAL_TEACHING = {
                 "type": "loose"
               }
             ],
-            "text": "America stops buying ==silk==. Farm families lose their income."
+            "text": "America's spending on Japanese ==silk== collapses. Farm families lose their income."
           },
           {
             "label": "The trick, 1931",
@@ -1439,7 +1440,7 @@ window.BEHISTORICAL_TEACHING = {
                 "type": "backs"
               }
             ],
-            "text": "They call it ==Manchukuo==. The League votes 42 to 1. Japan leaves."
+            "text": "They call it ==Manchukuo==. In ==1933== the League votes 42 to 1, and Japan leaves."
           }
         ],
         "reveal": "click"
@@ -1572,7 +1573,7 @@ window.BEHISTORICAL_TEACHING = {
         "side": "right",
         "quote": "It is a lie that slavery has been abolished. It has only been modernized.",
         "who": "Lamine Senghor, a veteran from Senegal, to a congress against colonial rule",
-        "when": "Brussels, February 1927 · English translation, 1927",
+        "when": "Brussels, February 1927 · The speaker in this scene is invented, not a likeness",
         "question": "What might he have seen in the colonies that he would call **modern slavery**?"
       },
       "notes": {
@@ -1587,7 +1588,7 @@ window.BEHISTORICAL_TEACHING = {
           "The picture is an AI reconstruction, not a photograph: delegates listening in a hall in Brussels in February 1927. The figures are invented people. It is a scene, not evidence. A real photograph of Senghor speaking is an Evidence Lab card.",
           "Lamine Senghor had fought for France in the First World War and been gassed. He died in November 1927, a few months after this speech.",
           "People from India, China, Africa, the Middle East and Latin America came to the same hall. Resistance in one empire was starting to talk to resistance in another.",
-          "France had ended slavery in its colonies in 1848, but colonial governments still forced people to work on roads and railways."
+          "France ended slavery in its older colonies in 1848, and by decree across French West Africa only in 1905, when Senghor was a boy or a teenager. After that, colonial governments still forced people to work on roads and railways. The English words are a translation printed in 1927."
         ],
         "ask": "Why did it matter that the speaker was a veteran?",
         "listenFor": "He had fought for France, so France could not easily say he was its enemy."
@@ -1614,7 +1615,7 @@ window.BEHISTORICAL_TEACHING = {
           "items": [
             "**Railway workers** strike for better pay",
             "Soldiers shoot **six** of them dead",
-            "About 90 more are wounded"
+            "The strikers then win **higher pay**"
           ]
         }
       },
@@ -1625,12 +1626,12 @@ window.BEHISTORICAL_TEACHING = {
           "Lomé, January 1933: taxes and the Depression",
           "Increase suspended; soldiers came later",
           "Thiès, September 1938: pay",
-          "Six strikers shot dead"
+          "Six shot dead; then pay was raised"
         ],
         "land": [
           "Both pictures are AI reconstructions, not photographs. They are scenes, not evidence.",
           "Lomé is where the two topics meet. The Depression cut the colony's income, so the French governor raised taxes, some of them on market women. In January 1933 thousands of people, most of them women, marched. The increases were suspended. Soldiers were brought in afterward, and people were killed in February; sources disagree on how many.",
-          "In September 1938 railway workers at Thiès went on strike for better pay. Soldiers opened fire and killed six of them.",
+          "In September 1938 railway workers at Thiès went on strike. They wanted better pay, and the strike began when one of their leaders, Cheikh Diack, was ordered to another post. Soldiers opened fire and killed six of them. About 90 people were hurt, about half of them soldiers and police. The government then agreed to raise pay, and the strike ended.",
           "These are the CED's \"West African resistance (strikes/congresses) to French rule.\""
         ],
         "ask": "How did the Great Depression reach a market in Lomé?",
@@ -1735,7 +1736,7 @@ window.BEHISTORICAL_TEACHING = {
           "year": "1919",
           "name": "The peace",
           "items": [
-            "Empires at sea keep their colonies",
+            "The winners' empires keep their colonies",
             "The winners share out **mandates**"
           ]
         },
@@ -1889,7 +1890,7 @@ window.BEHISTORICAL_TEACHING = {
       "template": {
         "frame": "Both {{one government}} and {{another}} took control of {{part of the economy}}, but {{the first}} {{did it this way}} while {{the second}} {{did it another way}}, because {{a reason}}.",
         "exampleLabel": "Filled in, with an earlier topic",
-        "example": "From Unit 6: Both **Britain** and **Japan** took control of **land overseas**, but **Britain** **ruled colonies on several continents** while **Japan** **took land close to home**, because **Japan started building its empire much later**."
+        "example": "From Unit 6: Both **Britain** and **Japan** took control of **land overseas**, but **Britain** **ruled colonies on several continents** while **Japan** **took land close to home**, because **its army and navy could most easily reach its neighbors**."
       },
       "notes": {
         "minutes": 1,
@@ -1960,7 +1961,7 @@ window.BEHISTORICAL_TEACHING = {
           {
             "code": "Module 06",
             "name": "Checkpoint 1",
-            "note": "Governments and the economy. On your own, no coach.",
+            "note": "Governments take charge. On your own, no coach.",
             "url": "../unit-7/lesson-7-45-crisis-and-control-between-the-wars.html#modules"
           },
           {
@@ -1989,7 +1990,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         "land": [
           "The routine of the paired days: 02 First & 10, 05 Skill Builder, 06 Checkpoint 1, 08 Primary Source and 10 Checkpoint 2, gathered with Gather All My Work into one Canvas submission. The First & 10 is done; these are the other four, in order.",
-          "Skill Builder (2.C): Cárdenas's radio speech of 18 March 1938. Checkpoint 1 (Comparison, independent, no coach): two reasons governments did more, two of the four governments compared, then the Soviet plan. Primary Source: Article 22 beside the resolution from Damascus.",
+          "Skill Builder (2.C): Cárdenas's radio speech of 18 March 1938. Checkpoint 1 (Comparison, independent, no coach): two reasons governments did more, two of the four governments compared, then the Soviet plan, and last the salt law, which joins the two topics. Primary Source: Article 22 beside the resolution from Damascus.",
           "Checkpoint 2 (Continuity and Change): a colony an empire kept, one gain by treaty and one by conquest, resistance in India and West Africa, one link to the Depression, and a judgment.",
           "Protect the independent writing time. Checkpoint 2 may use Socrates and finishes at home if needed. Early finishers: the Evidence Lab (Module 07) or the oil order (Module 09)."
         ],
@@ -2013,7 +2014,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         "land": [
           "Land the spine, one sentence at a time, and have students point to the part of their chart that proves each one.",
-          "The picture is the one we started with, an AI reconstruction and not evidence. Now students can say why a handful of salt mattered: the salt law was control of an economy and control of a country.",
+          "The picture is the one we started with, an AI reconstruction and not evidence. Ask students to say why a handful of salt mattered. They answered it in Checkpoint 1.",
           "Leave the 7.6 question open; do not answer it."
         ],
         "ask": "Say both topics in one sentence, with one example.",

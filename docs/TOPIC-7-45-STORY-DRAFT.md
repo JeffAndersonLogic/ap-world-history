@@ -161,7 +161,7 @@ congress in Brussels: "It is a lie that slavery has been abolished. It has only 
 January 1933, in Lomé, in the mandate of Togo, the governor raised taxes because the Depression had
 cut his income. Market women led thousands of people through the streets, and the new taxes were
 suspended. In September 1938 railway workers at Thiès, in Senegal, went on strike for better pay.
-Soldiers shot six of them dead.
+Soldiers shot six of them dead. The government then agreed to raise their pay.
 
 **VII. 1939: what changed, what kept going.** Empires had changed hands and grown. Governments
 everywhere did more than they had in 1914. Protest movements now had millions of supporters. But look

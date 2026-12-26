@@ -1545,7 +1545,7 @@ module.exports = {
       "Sourcing"
     ],
     "supportCards": {
-      "beforeYouRead": "<strong>Empires held on, and some grew. The economy crashed. Governments took charge. People pushed back.</strong> As you read, keep a control chart with five rows: United States, Italy, Brazil, Mexico, Soviet Union. For each one, write what the government took control of, and who was helped or hurt. Leave space under it for a map row.",
+      "beforeYouRead": "<strong>Empires held on, and some grew. The economy crashed. Governments took charge. People pushed back.</strong> As you read, keep a control chart with five rows: United States, Italy, Brazil, Mexico, Soviet Union. Give it three columns: who ruled, what it took charge of, and who was left out or paid the price. Leave space under it for a map row.",
       "readingTarget": "How did governments answer economic crisis after 1900, and what changed and what stayed the same in who ruled whose land?"
     },
     "vocabulary": [
@@ -1614,7 +1614,7 @@ module.exports = {
         ],
         "callout": {
           "label": "AP Thinking, Contextualization",
-          "raw": "<p><strong>Two causes, in order.</strong> The College Board says governments did more <em>following World War I and the onset of the Great Depression</em>. The war showed governments that they could run an economy. The Depression gave them a reason to do it again.</p>"
+          "raw": "<p><strong>Two causes, in order.</strong> The College Board says governments did more <em>following World War I and the onset of the Great Depression</em>. This section shows both. What had governments already learned to do during the war? What did the Depression add?</p>"
         }
       },
       {
@@ -1686,11 +1686,11 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "On 18 September 1931 Japanese officers blew up a small piece of their own railway near the city of Mukden and blamed China. Then their army began to take the whole region. They acted without orders from Tokyo, and the government soon went along. In 1932 they declared a new country called <span class=\"kt\">Manchukuo</span> and put a famous face in front of it: Puyi, who had been the last emperor of China when he was a small boy. Japanese officers made the real decisions."
+            "html": "On 18 September 1931 Japanese officers blew up a small piece of their own railway near the city of Mukden and blamed China. Then their army began to take the whole region. They acted without orders from Tokyo, and the government soon went along. In 1932 they declared a new country called <span class=\"kt\">Manchukuo</span> and put a famous face in front of it: Puyi, who had been the last emperor of China when he was a small boy. Japanese officers made the real decisions. This was land gained <strong>by conquest</strong>."
           },
           {
             "type": "p",
-            "html": "The League of Nations investigated, and voted 42 to 1 that Manchuria belonged to China. The one vote was Japan's. Japan walked out of the League and kept the land. In 1940 its government announced a \"Greater East Asia Co-Prosperity Sphere.\" The name promised that Asian peoples would grow rich together. It meant an Asia run by Japan. This was land gained <strong>by conquest</strong>."
+            "html": "The League of Nations investigated, and voted 42 to 1 that Manchuria belonged to China. The one vote was Japan's. Japan walked out of the League and kept the land. In 1940 its government announced a \"Greater East Asia Co-Prosperity Sphere.\" The name promised that Asian peoples would grow rich together. It meant an Asia run by Japan."
           }
         ],
         "callout": {
@@ -1717,12 +1717,12 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "In January 1933, in Lomé, the capital of the French mandate of Togo, the governor raised taxes because the Depression had cut his income. Market women led thousands of people through the streets, and the new taxes were suspended. In September 1938 railway workers at Thiès, in Senegal, went on <span class=\"kt\">strike</span>, refusing to work until they got better pay. Soldiers shot six of them dead."
+            "html": "In January 1933, in Lomé, the capital of the French mandate of Togo, the governor raised taxes because the Depression had cut his income. Market women led thousands of people through the streets, and the new taxes were suspended. In September 1938 railway workers at Thiès, in Senegal, went on <span class=\"kt\">strike</span>, refusing to work until they got better pay. Soldiers shot six of them dead. The government then agreed to raise their pay, and the strike ended."
           }
         ],
         "callout": {
           "label": "AP Thinking, Causation",
-          "raw": "<p><strong>Join the two halves.</strong> The protest in Lomé belongs to both topics. The Depression cut trade, so the governor lost income, so he raised taxes, so people marched. When one example links two stories, use it.</p>"
+          "raw": "<p><strong>Join the two halves.</strong> The protest in Lomé belongs to both topics. Trace it backward: why did the governor want more money in 1933? When one example links two stories, use it.</p>"
         }
       },
       {
@@ -1736,7 +1736,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "But look at the whole map. <strong>Most of the colonies of 1919 were still colonies in 1939.</strong> That is the largest continuity of these years. The great empires overseas would break up only after another world war."
+            "html": "But look at the whole map. <strong>Most of the colonies of 1919 were still colonies in 1939.</strong> The great empires overseas would break up only after another world war."
           },
           {
             "type": "p",

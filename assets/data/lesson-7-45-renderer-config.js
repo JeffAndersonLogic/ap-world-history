@@ -20,8 +20,8 @@
         detail: "The government had already begun its first Five-Year Plan in 1928, a year before the crash. At Magnitogorsk a steelworks rose on empty grassland."
       },
       {
-        label: "Mandates: Syria and Iraq, Cameroon and Togo, Tanganyika",
-        detail: "Land taken from the Ottoman Empire and Germany and divided between France and Britain after the war. This is gain by treaty settlement. Not every mandate is shaded."
+        label: "Mandates: Syria and Iraq, Cameroon, Tanganyika",
+        detail: "Land taken from the Ottoman Empire and Germany and divided between France and Britain after the war. This is gain by treaty settlement. Not every mandate is shaded: Togo, where Lomé is, was one too."
       },
       {
         label: "Manchuria, Mukden",
@@ -37,7 +37,7 @@
       },
       {
         label: "Lomé and Thiès",
-        detail: "In Lomé in January 1933 market women led a protest against new taxes. At Thiès in September 1938 railway workers went on strike for better pay."
+        detail: "In Lomé in January 1933 market women led a protest against new taxes. At Thiès in September 1938 railway workers went on strike, and won higher pay after soldiers shot six of them dead."
       }
     ]
   };
@@ -101,11 +101,11 @@
   lesson.checkpoints = [
     {
       title: "Checkpoint 1: Governments Take Charge",
-      subtitle: "Checks Learning Targets 1 and 2 and Success Criteria 1 and 2.",
-      cardDesc: "Why governments did more, how two of them compare, and what the Soviet plan built and what it cost.",
+      subtitle: "Checks Learning Targets 1 and 2 and Success Criteria 1 and 2. The last step begins Learning Target 3.",
+      cardDesc: "Why governments did more, how two of them compare, what the Soviet plan built and cost, and what one law about salt controlled.",
       learningTargets: [lesson.learningTargets[0].target, lesson.learningTargets[1].target],
       successCriteria: [lesson.successCriteria[0].criteria, lesson.successCriteria[1].criteria],
-      prompt: "Answer in three steps. (1) Give two reasons governments took a more active role in the economy after 1918: one that comes from World War I and one that comes from the Great Depression. (2) Choose TWO of these governments: the United States, Italy, Brazil, Mexico. Explain one way their control of the economy was similar and one way it was different, with a specific fact for each government. Then give a reason for the difference. (3) The Soviet Union: say what the government controlled under the Five-Year Plans, name one thing the plan built, and explain what it cost the people. Then explain why the first plan was not an answer to the Great Depression.",
+      prompt: "Answer in four steps. (1) Give two reasons governments took a more active role in the economy after 1918: one that comes from World War I and one that comes from the Great Depression. (2) Choose TWO of these governments: the United States, Italy, Brazil, Mexico. Explain one way their control of the economy was similar and one way it was different, with a specific fact for each government. Then give a reason for the difference. (3) The Soviet Union: say what the government controlled under the Five-Year Plans, name one thing the plan built, and explain what it cost the people. Then say why the first plan was not an answer to the Great Depression. (4) Join the economy to the map: under British rule it was a crime for Indians to make or sell their own salt. Explain how that one law gave Britain control over people's daily lives and over the country.",
       responseType: "Checkpoint 1",
       skill: "Comparison",
       terms: [
@@ -132,14 +132,15 @@
         "steel",
         "collective farms",
         "famine",
-        "1928"
+        "1928",
+        "salt"
       ],
       focus: [
         "Give one reason from World War I and one from the Great Depression.",
         "Explain one similarity between two governments, with a fact for each.",
         "Explain one difference between them, and give a reason for it.",
-        "Say what the Soviet government controlled, one thing the plan built, and what it cost the people.",
-        "Explain why the first Five-Year Plan was not an answer to the Great Depression."
+        "Say what the Soviet government controlled, one thing the plan built, what it cost the people, and why the plan was not an answer to the Great Depression.",
+        "Explain how Britain's salt law in India was control of both an economy and a country."
       ]
     },
     {
@@ -214,9 +215,9 @@
       title: "The Five-Year Plan in Four Years, 1930",
       url: "../assets/images/commons/1930-db4587.jpg",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:1930._%D0%9F%D1%8F%D1%82%D0%B8%D0%BB%D0%B5%D1%82%D0%BA%D0%B0_%D0%B2_%D1%87%D0%B5%D1%82%D1%8B%D1%80%D0%B5_%D0%B3%D0%BE%D0%B4%D0%B0._%D0%9A%D1%80%D0%B5%D0%BF%D0%B8_%D0%9E%D0%91%D0%9E%D0%A0%D0%9E%D0%9D%D0%A3_%D0%A1%D0%A1%D0%A1%D0%A0!.jpg",
-      caption: "Soviet poster by Grigory Roze, 1930. The red flag at the top left reads \"The Five-Year Plan in four years.\" The large words at the bottom read \"Strengthen the defense of the USSR!\"",
+      caption: "Soviet poster by Grigory Roze, 1930. The red flag at the top left reads \"The Five-Year Plan in four years.\" The large words at the bottom read \"Strengthen the defense of the USSR!\" The green monsters stand for enemies the government warned about: German fascists (the crocodile made of tanks, marked with swastikas), the Church (the cannon in priest's robes, lettered \"Crusade\") and the Social Democrats, a rival party (the frog, with \"slander\" on its tongue).",
       prompt: "NOTICE what is painted red on the left and what is painted green on the right, and which side is pushing forward. INFER what reason this poster gives people for working faster. Compare it with Stalin's words in the lesson about being behind. What would a farmer on a collective farm want to add to this picture?",
-      alt: "A yellow poster. On the left are a red factory and a pointed red shape pushing to the right. On the right are green monsters: a crocodile with aircraft for a body, a creature with a cannon for a head, and a frog with goggles."
+      alt: "A yellow poster. On the left are a red factory and a pointed red shape pushing to the right. On the right are green monsters: a crocodile whose body is a line of tanks, with swastikas on its helmet and eyes; a figure in church robes with a cannon for a head; and a frog with glasses."
     },
     {
       title: "A Crowd in Damascus, 1920",
@@ -239,7 +240,7 @@
       url: "../assets/images/commons/lamine-senghor-a5855c.jpg",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:Lamine_Senghor.jpg",
       caption: "Lamine Senghor, a veteran from Senegal, at the congress against colonial rule in Brussels, Belgium, February 1927. Printed in the congress's own book, Berlin, 1927. He told the congress: \"It is a lie that slavery has been abolished. It has only been modernized.\"",
-      prompt: "NOTICE his hands and the way he leans. INFER why the people who ran the congress chose this picture for their book. Then read his words. France had ended slavery in its colonies long before. What do you think he meant by \"modernized\"?",
+      prompt: "NOTICE his hands and the way he leans. INFER why the people who ran the congress chose this picture for their book. Then read his words. France had outlawed slavery in West Africa in 1905. What do you think he meant by \"modernized\"?",
       alt: "A black and white photograph of a man in a dark suit and tie, seen from the side, leaning forward as if speaking. One hand is a raised fist."
     }
   ];

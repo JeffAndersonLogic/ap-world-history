@@ -76,6 +76,31 @@ model answers (AndersonLogic-OS); **Pic** the new recreations.
 | Thiès: about 90 wounded | Deck | Lescanne: "Les 6 morts et les 90 blessés du 27 septembre". | VERIFIED |
 | Italian corporations poster: the museum's file says 1931, but it lists 22 corporations set up in 1934 | Evidence Lab | Read from the full-size file; *Foreign Affairs*, July 1935. "Probably printed then or later" is our reading and is worded as one. | NARROWED |
 
+| Thiès: about 90 hurt, about half of them soldiers and police; pay raised afterward; trigger was the transfer of Cheikh Diack | F10, LD, Deck | Lescanne ("quatre-vingt-dix blessés (dont quarante-sept pour les forces de l'ordre)"); Bangali 2021, pp. 45 to 46 (80 lightly and 12 badly wounded); pay raise: French Wikipedia, "Massacre de Thiès", citing Mbengue 1975, not opened directly. A 2019 study by Iba Der Thiam counts 7 dead; the official count of six is used. | NARROWED |
+| Slavery ended by decree across French West Africa in 1905 | Deck, EL | Roberts and Klein, *Journal of African History*, 1980 (abstract). | VERIFIED |
+| Burma: tax rates cut from 1931, after the rebellion began in December 1930 | Deck notes | Ian Brown, *A Colonial Economy in Crisis*, 2005, pp. 79 to 80. | VERIFIED |
+| Coffee in 1932 about half its price of early 1929 (10.6 cents, annual average) | BeSurreal | World Bank coffee report, Table 1, Santos 4. | VERIFIED |
+
 ## Review findings
 
-None yet.
+### Pass 1 (2026-12-26): one page reviewer, one history reviewer
+
+31 findings. 27 fixed, 4 sent on or answered below.
+
+**History (13), all supported.** Fixed: the 1936 map's gaps are named in its caption; Burma's taxes (note
+and footer); Thiès wounded, trigger and outcome; the coffee price in BeSurreal; the invented speaker on the
+Brussels slide is now said to be invented on the slide itself; slavery's end in French West Africa (1905);
+the caption on Wienerberger's photograph (it is a 1935 book's caption, not his); the Soviet poster's monsters
+described correctly and explained; Roosevelt "takes office and begins" in 1933; the League vote dated 1933;
+the Social Security sentence on lecture card 3. **Not fixed here:** the wrong Key Concept code on the
+BeInTheRoom page, which belongs to Topic 7.4 (adjacent finding, below).
+
+**Page truth (18).** Fixed: near-answers to both checkpoints on the reading, card 3 and the Boil It Down slide;
+the purpose line of the Article 22 slide, now left to students; "Empires at sea"; the BeReady turn; silk;
+the garbled pension sentence; one set of chart columns everywhere; "your ten-year-old"; where "by conquest"
+points; growers "first"; the example sentence on Britain and Japan; Togo in the map key; Checkpoint 1 now has
+a step (the salt law) that needs Topic 7.5; both video cards now open the video itself, checked against
+YouTube's own title and channel. **Not fixed here:** three findings on *The Oil Expropriation Order* (its
+evidence cards give away the decision, its label and return link say Topic 7.4, its prompts read above ninth
+grade). It is Topic 7.4's page, shared unchanged by the combined lesson, and optional here. Reported to Jeff
+as an adjacent finding.

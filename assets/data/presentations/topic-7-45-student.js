@@ -26,7 +26,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "text": "What is a colony?"
           }
         ],
-        "turn": "The war is over. Two things have changed hands: **the economy** and **the map**. Today: who takes control of each?"
+        "turn": "The war is over. Two questions are open: who controls **the economy**, and who rules **which land**?"
       }
     },
     {
@@ -147,7 +147,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         },
         "situation": "Paris, 1919. The war is won, and Germany's colonies and the Ottomans' Arab lands need a ruler.",
         "audience": "The governments that will sign the treaty, and a public told the war was for freedom.",
-        "purpose": "To let the winners rule new land without calling it a conquest.",
+        "purpose": "**Your turn:** what did the writers want people to believe?",
         "pov": "Written by the **winners**. No one from the mandates chose these words."
       }
     },
@@ -193,7 +193,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "scale-ladder",
       "eyebrow": "II · The Crash, 1929 · Around the World",
       "title": "One crisis reached people who had never owned a stock.",
-      "footer": "When the buyers stop buying, the **growers** go hungry first.",
+      "footer": "When buyers stop buying, **growers** on the other side of the world lose their income too.",
       "kc": "KC-6.3.I.B",
       "template": {
         "levels": [
@@ -210,28 +210,28 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "label": "Burma, a British colony",
             "change": "Rice crashes",
-            "connection": "The price falls by about **half in one year**. Farmers still owe their taxes and debts."
+            "connection": "The price falls by about **half in one year**. At first, taxes and debts stay the same."
           }
         ]
       }
     },
     {
       "kind": "boil-down",
-      "eyebrow": "III · Governments Take Charge · How to Take This Note",
+      "eyebrow": "II · The Crash, 1929 · How to Take This Note",
       "title": "Shrink the sentence. Keep the idea.",
       "kc": "KC-6.3.I.B",
       "template": {
-        "sentence": "World War I had taught governments to ==run parts of the economy==, and the Great Depression gave them ==a reason to step in again==, so they took ==a more active role== in what people made, bought and sold.",
-        "note": "WWI = practice; Depression = reason → gov't does more in economy",
-        "core": "==war + crash → gov't steps in==",
+        "sentence": "To protect their own factories, countries put ==taxes on goods from other countries==, but when every country did it, ==nobody could sell abroad==, so ==trade shrank== and even more people lost their jobs.",
+        "note": "Every country taxes imports → nobody sells abroad → trade ↓ → jobs ↓",
+        "core": "==import taxes ↑ → trade ↓ → jobs ↓==",
         "keys": [
           {
             "sign": "→",
             "means": "leads to"
           },
           {
-            "sign": "+",
-            "means": "together with"
+            "sign": "↑ ↓",
+            "means": "more, less"
           },
           {
             "sign": "gov't",
@@ -242,8 +242,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "means": "is not the same as"
           },
           {
-            "sign": "↑ ↓",
-            "means": "more, less"
+            "sign": "w/",
+            "means": "with"
           }
         ],
         "reveal": "click"
@@ -260,7 +260,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "steps": [
           {
             "label": "1933",
-            "text": "President Franklin D. **Roosevelt** promises a **New Deal**."
+            "text": "President Franklin D. **Roosevelt** takes office and begins the **New Deal**."
           },
           {
             "label": "Jobs",
@@ -578,7 +578,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
                 "type": "loose"
               }
             ],
-            "text": "America stops buying ==silk==. Farm families lose their income."
+            "text": "America's spending on Japanese ==silk== collapses. Farm families lose their income."
           },
           {
             "label": "The trick, 1931",
@@ -619,7 +619,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
                 "type": "backs"
               }
             ],
-            "text": "They call it ==Manchukuo==. The League votes 42 to 1. Japan leaves."
+            "text": "They call it ==Manchukuo==. In ==1933== the League votes 42 to 1, and Japan leaves."
           }
         ],
         "reveal": "click"
@@ -700,7 +700,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "side": "right",
         "quote": "It is a lie that slavery has been abolished. It has only been modernized.",
         "who": "Lamine Senghor, a veteran from Senegal, to a congress against colonial rule",
-        "when": "Brussels, February 1927 · English translation, 1927",
+        "when": "Brussels, February 1927 · The speaker in this scene is invented, not a likeness",
         "question": "What might he have seen in the colonies that he would call **modern slavery**?",
         "visual": {
           "ai": true,
@@ -736,7 +736,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "items": [
             "**Railway workers** strike for better pay",
             "Soldiers shoot **six** of them dead",
-            "About 90 more are wounded"
+            "The strikers then win **higher pay**"
           ],
           "visual": {
             "ai": true,
@@ -826,7 +826,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "year": "1919",
           "name": "The peace",
           "items": [
-            "Empires at sea keep their colonies",
+            "The winners' empires keep their colonies",
             "The winners share out **mandates**"
           ]
         },
@@ -943,7 +943,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "template": {
         "frame": "Both {{one government}} and {{another}} took control of {{part of the economy}}, but {{the first}} {{did it this way}} while {{the second}} {{did it another way}}, because {{a reason}}.",
         "exampleLabel": "Filled in, with an earlier topic",
-        "example": "From Unit 6: Both **Britain** and **Japan** took control of **land overseas**, but **Britain** **ruled colonies on several continents** while **Japan** **took land close to home**, because **Japan started building its empire much later**."
+        "example": "From Unit 6: Both **Britain** and **Japan** took control of **land overseas**, but **Britain** **ruled colonies on several continents** while **Japan** **took land close to home**, because **its army and navy could most easily reach its neighbors**."
       }
     },
     {
@@ -982,7 +982,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "code": "Module 06",
             "name": "Checkpoint 1",
-            "note": "Governments and the economy. On your own, no coach.",
+            "note": "Governments take charge. On your own, no coach.",
             "url": "../unit-7/lesson-7-45-crisis-and-control-between-the-wars.html#modules"
           },
           {

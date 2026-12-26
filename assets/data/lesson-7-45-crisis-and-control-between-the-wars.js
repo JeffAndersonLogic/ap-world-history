@@ -118,13 +118,13 @@ window.BEHISTORICAL_LESSON = {
     videos: [
       {
         title: "Heimler's History, AP World Topic 7.4",
-        url: "https://www.youtube.com/results?search_query=Heimler+AP+World+7.4+Economy+in+the+Interwar+Period",
+        url: "https://www.youtube.com/watch?v=7AlF1WByj1Y",
         previewImage: "../assets/images/commons/unemployed-men-queued-outside-a-depression-soup-kitchen-opened-in-chic-4934af.jpg",
         prompt: "Watch for what each government took control of. Then check the date the Soviet plan began: was it before or after the crash?"
       },
       {
         title: "Heimler's History, AP World Topic 7.5",
-        url: "https://www.youtube.com/results?search_query=Heimler+AP+World+7.5+Unresolved+Tensions+After+World+War+I",
+        url: "https://www.youtube.com/watch?v=vh-0VnSFb-0",
         previewImage: "../assets/images/commons/world-1936-empires-colonies-territory-6d7758.png",
         prompt: "Watch for three things that could happen to a colony between the wars: it stayed under the same empire, it was handed to a new one, or its people pushed back."
       }
@@ -163,11 +163,11 @@ window.BEHISTORICAL_LESSON = {
       {
         title: "Governments Take Charge",
         bullets: [
-          "**United States:** Roosevelt's **New Deal** (from 1933) paid for jobs, set rules for banks and began **Social Security** in 1935. At first its pensions left out farm and house workers, about two-thirds of Black workers.",
+          "**United States:** Roosevelt's **New Deal** (from 1933) paid for jobs, set rules for banks and began **Social Security** in 1935. At first its pensions left out farm and house workers, which shut out about two-thirds of Black workers.",
           "**Italy:** Mussolini's **fascist** government banned strikes, then in 1934 set up 22 **corporations** that joined owners and workers under the state. Workers had already lost the power to bargain.",
           "**Brazil:** Vargas bought and destroyed coffee to raise its price, built up industry and gave city workers new protections. He also controlled the unions and, from 1937, ruled without an elected congress.",
           "**Mexico:** Cárdenas gave about 44 million acres of land to villages and in March 1938 took over the property of foreign oil companies, an **expropriation**.",
-          "**Same:** each government moved in to steer the economy. **Different:** who had a say, and who was left out."
+          "Read down the four. What is the **same** about what these governments did? What is **different**, and why?"
         ],
         image: {
           title: "Lázaro Cárdenas, 1937",
@@ -186,7 +186,7 @@ window.BEHISTORICAL_LESSON = {
         ],
         image: {
           title: "On the road, 1933",
-          caption: "Country people walking away in search of food, near Kharkiv in Soviet Ukraine, 1933. The Austrian engineer Alexander Wienerberger, who worked there, took photographs like this in secret and titled this one \"Hunger drives the farmers to migrate.\"",
+          caption: "Country people walking away in search of food, near Kharkiv in Soviet Ukraine, 1933. The Austrian engineer Alexander Wienerberger, who worked there, took photographs like this in secret. A book printed in Vienna in 1935 gave it the caption \"Hunger drives the farmers to migrate.\"",
           url: "../assets/images/commons/abb-10-der-hunger-treibt-die-bauern-auf-der-wanderung-045d72.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:Abb._10._Der_Hunger_treibt_die_Bauern_auf_der_Wanderung.jpg"
         }
@@ -196,8 +196,8 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "Japan already ruled Korea and Taiwan. When sales of silk to America collapsed, more people in Japan were willing to follow officers who had long wanted **Manchuria** for its soybeans, coal and iron.",
           "On 18 September 1931 officers blew up a small piece of their own railway near **Mukden**, blamed China and took the region. Tokyo had not ordered it, but it soon went along.",
-          "In 1932 they declared a new country, **Manchukuo**, with China's last emperor, Puyi, as its head. Japanese officers made the decisions.",
-          "The League of Nations voted 42 to 1 against Japan. Japan left the League and kept the land. In 1940 it announced a **Greater East Asia Co-Prosperity Sphere**: an Asia run by Japan. This is land gained **by conquest**."
+          "In 1932 they declared a new country, **Manchukuo**, with China's last emperor, Puyi, as its head. Japanese officers made the decisions. This is land gained **by conquest**.",
+          "The League of Nations voted 42 to 1 against Japan. Japan left the League and kept the land. In 1940 it announced a **Greater East Asia Co-Prosperity Sphere**: an Asia run by Japan."
         ],
         image: {
           title: "The League's investigators, 1932",
@@ -211,7 +211,7 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "**India:** the **Indian National Congress** (founded 1885) moved from polite requests to mass protest after the shooting at **Amritsar** in 1919. On 6 April 1930 **Gandhi** broke the salt law, and more than 60,000 people went to jail in the campaign.",
           "In 1937 Indians elected governments in their provinces. Britain kept the army and foreign affairs.",
-          "**West Africa under French rule:** **Lamine Senghor** spoke at a congress in Brussels in 1927. Market women led a march against new taxes in **Lomé** in 1933, and the taxes were suspended. Railway workers went on strike at **Thiès** in 1938, and soldiers shot six dead."
+          "**West Africa under French rule:** **Lamine Senghor** spoke at a congress in Brussels in 1927. Market women led a march against new taxes in **Lomé** in 1933, and the taxes were suspended. Railway workers went on strike at **Thiès** in 1938, soldiers shot six dead, and then the government raised pay."
         ],
         image: {
           title: "The Salt March, 1930",
@@ -229,7 +229,7 @@ window.BEHISTORICAL_LESSON = {
         ],
         image: {
           title: "Empires and colonies of the world, 1936",
-          caption: "A modern map drawn from the borders of 1936. Each empire has its own color.",
+          caption: "A modern map drawn from the borders of 1936. Each empire has its own color. It has gaps: it leaves out France's mandate in Syria and Lebanon, and it colors Egypt and Iraq as British, although both were officially independent by then.",
           url: "../assets/images/commons/world-1936-empires-colonies-territory-6d7758.png",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:World_1936_empires_colonies_territory.png"
         }
@@ -268,9 +268,9 @@ window.BEHISTORICAL_LESSON = {
   beSurreal: {
     title: "BeSurreal: The Coffee Fire",
     desc: "Near the port of Santos, Brazil, 1932. Your job is to burn good coffee. The government pays you to do it.",
-    intro: "You used to carry sacks of coffee onto ships. Now the ships are half empty. In New York a pound of coffee that sold for more than 20 cents in 1929 brings about 8. So the government of Getúlio Vargas buys up coffee nobody will pay for, and you shovel it onto a fire. The smoke smells like breakfast. Sack after sack goes in, and your own family drinks its coffee weak, to save money. A man from the ministry says officials have even tested coffee as fuel in a railway engine.",
+    intro: "You used to carry sacks of coffee onto ships. Now the ships are half empty. In New York a pound of coffee that sold for more than 20 cents in 1929 brings about half of that. So the government of Getúlio Vargas buys up coffee nobody will pay for, and you shovel it onto a fire. The smoke smells like breakfast. Sack after sack goes in, and your own family drinks its coffee weak, to save money. A man from the ministry says officials have even tested coffee as fuel in a railway engine.",
     detail: "This scene imagines one worker in a real place and time. Between 1931 and 1944 Brazil destroyed about 78 million sacks of coffee, roughly what the whole world drank in three years. The railway test, in 1932, was only a test.",
-    prompt: "Explain to your ten-year-old why a government would pay people to burn good food. Use the words price and control. Then name one person this plan helps and one person it does not help. Finally, compare: what did ONE other government in the lesson do about the same crisis?"
+    prompt: "Explain to a ten-year-old why a government would pay people to burn good food. Use the words price and control. Then name one person this plan helps and one person it does not help. Finally, compare: what did ONE other government in the lesson do about the same crisis?"
   },
   beInTheRoom: {
     url: "../beintheroom/unit-7/the-oil-expropriation-order.html",
