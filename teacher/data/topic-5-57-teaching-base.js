@@ -138,10 +138,10 @@ window.BEHISTORICAL_TEACHING = {
         "points": [
           "Hinge: a railway cost more than any family could pay",
           "Shares were old (VOC, 1602)",
-          "Limited liability, 1855; registration for almost any seven people, 1856",
+          "Limited liability: railways by Act, 1840s; ordinary companies, 1855; almost any seven people, 1856",
           "Stock markets: railway shares in the mid-1840s",
           "HSBC, 1865: Hong Kong, Shanghai, London; 16 countries and territories by 1900",
-          "Lever: Sunlight 1884; limited company 1890; shares 1894; Unilever 1929"
+          "Lever: Sunlight 1884; limited company 1890; shares 1894; Unilever agreed 1929, began 1930"
         ],
         "skill": "You model 5.B Making Connections on the bus route and the food court, then on railways and new finance. Students practice it in the Skill Builder, joining one technology to one economic change."
       },
@@ -238,7 +238,7 @@ window.BEHISTORICAL_TEACHING = {
       },
       {
         "term": "Limited Liability",
-        "def": "An owner can lose only the money he put into a company, not everything he owns (Britain, 1855)."
+        "def": "An owner can lose only the money he put into a company, not everything he owns. British railways got it one Act at a time; from 1855 ordinary companies could have it too."
       },
       {
         "term": "Stock Market",
@@ -450,7 +450,7 @@ window.BEHISTORICAL_TEACHING = {
       "minutes": 2,
       "slide": 20,
       "range": "44-46",
-      "teacher": "Unilever formed 1929: say so plainly",
+      "teacher": "Unilever: agreed 1929, began 1930; say so plainly",
       "students": "Why would an English soap maker bother to protect his brand name in the United States?"
     },
     {
@@ -1484,26 +1484,26 @@ window.BEHISTORICAL_TEACHING = {
         "rows": [
           {
             "label": "Then",
-            "text": "**Sunlight Soap** from 1884; a **limited company** from 1890; shares sold from 1894."
+            "text": "**Sunlight Soap** from 1884; a **limited company** in 1890; public shares, 1894."
           },
           {
             "label": "Later",
-            "text": "In **1929** Lever Brothers and Dutch margarine makers form **Unilever**."
+            "text": "**1929**: Lever Brothers and Dutch margarine makers agree to join. **Unilever** begins in 1930."
           }
         ],
-        "proves": "It protected its brand across the ocean; in 1929 it joined Dutch margarine makers to form Unilever, a company the College Board names."
+        "proves": "It crossed borders, and later became part of the College Board's Unilever."
       },
       "notes": {
         "minutes": 2,
         "keys": [
-          "Unilever formed 1929: say so plainly",
+          "Unilever: agreed 1929, began 1930; say so plainly",
           "Sunlight 1884; US trademark registered 1886",
           "Real US trademark filings, 1886 and 1891",
           "Limited company 1890; shares sold 1894",
           "Congo plantations are Unit 6: bridge only"
         ],
         "land": [
-          "Unilever is the CED's second example for KC-5.1.III.B: \"Unilever based in England and the Netherlands and operating in British West Africa and the Belgian Congo.\" Say plainly that Unilever was formed on 2 September 1929, when Lever Brothers joined Margarine Unie, itself formed in 1927 from the Dutch firms of Jurgens and Van den Bergh (Wikipedia; Grace's Guide). Lever's company began its plantations in the Belgian Congo in 1911, where its agents forcibly recruited Congolese workers (Wikipedia, \"Huileries du Congo Belge\"). That is Unit 6: name it as a bridge and move on.",
+          "Unilever is the CED's second example for KC-5.1.III.B: \"Unilever based in England and the Netherlands and operating in British West Africa and the Belgian Congo.\" Say plainly that it is later than this unit: Lever Brothers and Margarine Unie, itself formed in 1927 from the Dutch firms of Jurgens and Van den Bergh, signed the agreement on 2 September 1929, and Unilever was officially established on 1 January 1930 (Unilever's own history, 1900 to 1950; Grace's Guide). Lever's company began its plantations in the Belgian Congo in 1911, where its agents forcibly recruited Congolese workers (Wikipedia, \"Huileries du Congo Belge\"). That is Unit 6: name it as a bridge and move on.",
           "The 1880s: Unilever's history dates Sunlight to 1884, \"a soap that contain[s] copra or [palm] kernel oil\"; other sources say 1885. Port Sunlight was developed from 1888. The Jurgens family were butter traders in Oss by the early 1800s; two Jurgens brothers formed the firm Gebroeders Jurgens there in 1854, and the family made margarine from 1871 (Unilever Archives, \"Formation of Unilever\"; Wikipedia, \"Antoon Jurgens\"); the Van den Berghs were exporting butter to England by 1870 and made margarine from the 1870s.",
           "The pictures are real documents: two United States trademark registrations for Sunlight Soap, filed by Lever Bros. of Warrington, England (dated 31 August 1886 in the Library of Congress record), and Lever Brothers, Limited, of Port Sunlight, England (registered 5 May 1891), each with its label or advertisement pasted in (Library of Congress, no known restrictions). The 1891 filing (application filed 24 February 1891) protected a design, \"several pictures of hands showing each sign of the deaf-and-dumb alphabet, and the word Sunlight,\" with the advertisement attached; the advertisement promises that \"a girl of twelve or thirteen can do a large wash.\" The Sunlight word mark itself was filed on 2 August 1886 and registered on 24 May 1887 (USPTO Reg. No. 0014441, via Justia), so the 1886 picture is a registered trademark reading \"Sunlight\" the \"Self-Washer\" Tablet (No. 13,624, registered 31 August 1886); the plain word mark Sunlight was filed in 1886 and registered in 1887.",
           "Finance: Lever and Co. became a private limited company, Lever Brothers, Limited, in 1890, and a public company selling shares in 1894 (Grace's Guide; the National Library of Australia's guide to the Lever Brothers records). That is the \"relied on new practices in banking and finance\" link for Lever.",

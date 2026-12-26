@@ -618,14 +618,14 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "rows": [
           {
             "label": "Then",
-            "text": "**Sunlight Soap** from 1884; a **limited company** from 1890; shares sold from 1894."
+            "text": "**Sunlight Soap** from 1884; a **limited company** in 1890; public shares, 1894."
           },
           {
             "label": "Later",
-            "text": "In **1929** Lever Brothers and Dutch margarine makers form **Unilever**."
+            "text": "**1929**: Lever Brothers and Dutch margarine makers agree to join. **Unilever** begins in 1930."
           }
         ],
-        "proves": "It protected its brand across the ocean; in 1929 it joined Dutch margarine makers to form Unilever, a company the College Board names."
+        "proves": "It crossed borders, and later became part of the College Board's Unilever."
       }
     },
     {

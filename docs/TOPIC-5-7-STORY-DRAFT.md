@@ -214,10 +214,11 @@ in Britain usually took a special grant from the government (a royal charter or 
 few partners, as Richard Arkwright's mill at Cromford (Topic 5.3) was. If a partnership failed, each partner
 could lose his house and savings to pay its debts.
 
-**Three new tools.** Industry needed far more money than a family had: a railway or a steamship line
-cost more than any few partners could pay. Three practices in banking and finance changed that.
-- **Limited liability.** A law of 1855 let companies formed by ordinary investors limit what their
-  owners could lose to what they had put in, not everything they owned, and a law of 1856 let almost
+**Three new tools.** Industry needed far more money than a family had: a railway
+cost more than any few partners could pay. Each British railway company asked Parliament for its own Act, which let it
+sell shares to investors who could lose only what they had put in; hundreds passed in the mid-1840s. Three practices in banking and finance changed that.
+- **Limited liability.** Railway companies got it one Act at a time. A law of 1855 let ordinary companies limit what their
+  owners could lose to what they had put in, not everything they owned, without asking Parliament, and a law of 1856 let almost
   any group of seven or more people in Britain register such a company. France passed similar laws in 1863 and 1867. With less to lose,
   thousands of people with modest savings could invest.
 - **Stock markets.** Shares could be bought and sold on a stock exchange, so an investor could get
@@ -239,7 +240,7 @@ plants such as coconut and palm kernels; he registered its name in the United St
 a factory town, Port Sunlight, from 1888. In 1890 the business became a limited company, Lever Brothers,
 Limited, and from 1894 it sold shares to the public. In the Netherlands, the Jurgens and Van den Bergh families
 turned butter trading into margarine factories and sold across the North Sea to England. In 1929, after
-this unit, Lever Brothers and the Dutch margarine makers joined into one company, Unilever, based in
+this unit, Lever Brothers and the Dutch margarine makers agreed to join; the new company, Unilever, began on 1 January 1930, based in
 both England and the Netherlands and running plantations and trading firms in British West Africa and
 the Belgian Congo: the company the CED names grew out of these nineteenth-century businesses.
 

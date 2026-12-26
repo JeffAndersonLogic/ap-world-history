@@ -114,7 +114,7 @@ module.exports = {
         {
           heading: 'Crops paid for factories',
           blocks: [
-            { p: `His government took control of Egypt's farming. It told peasants what crops to plant, bought the crops at low prices, and sold them abroad at higher ones. When there is only one allowed buyer or seller, that is a <span class="kt">monopoly</span>. From <span class="num">1821</span> peasants grew a new crop for sale, long-staple cotton. Within a few years it was Egypt's main export, and it earned a great deal of money.` },
+            { p: `His government took control of Egypt's farming. It told peasants what crops to plant and made them sell the crops to the government, at a low price the government set. Then the government sold the crops abroad at a higher price. When there is only one seller, that is a <span class="kt">monopoly</span>: foreign merchants who wanted Egypt's crops had to buy them from the government. From <span class="num">1821</span> peasants grew a new crop for sale, long-staple cotton. Within a few years it was Egypt's main export, and it earned a great deal of money.` },
             { p: `With the money from its crop monopolies, first on grain and other crops and from the 1820s above all on cotton, the government built factories from the late 1810s: cotton mills, and works for weapons, sugar and other goods. It bought machines in Europe and hired European experts to run them. By the early 1830s about 30 cotton mills employed about 30,000 workers, many of them making cloth and uniforms for the army. He controlled Egypt's trade, so he could limit how much cheap British cloth came in, to protect the mills.` },
             { note: {
               kind: 'howknow',
@@ -136,7 +136,7 @@ module.exports = {
         comparison: `Against Japan (section 05): both governments made farmers pay; Egypt through a monopoly on crops, Japan through a land tax.`
       },
       terms: [
-        ['Monopoly', 'Control of a trade by one buyer or seller, here the government.'],
+        ['Monopoly', 'A market with only one seller. Muhammad Ali\'s government was the only seller of Egypt\'s crops abroad. (A market with only one buyer is a monopsony. The peasants faced that too: they had to sell to the government.)'],
         ['Conscription', 'Forcing people to serve in the army.'],
         ['Long-staple cotton', 'Cotton with long fibers, which makes strong, fine thread.']
       ]
@@ -190,12 +190,12 @@ module.exports = {
       name: 'Japan\'s Reforms',
       navLabel: 'Japan\'s reforms',
       dates: '1853 to 1873 &nbsp;·&nbsp; Outside pressure, inside reform',
-      thesis: `American and European warships and unequal treaties pushed Japan's new Meiji government to reform the country before it built industry.`,
+      thesis: `American and European warships and unequal treaties pushed Japan's new Meiji government to reform the country. In the same years, it began to build industry.`,
       parts: [
         {
           heading: 'Ships and treaties',
           blocks: [
-            { p: `In <span class="num">1853</span> an American naval officer, Commodore Matthew Perry, sailed warships into Edo Bay, near today's Tokyo, and demanded that Japan open its ports to trade. Japan had no navy that could stop him. Treaties in <span class="num">1854</span> and <span class="num">1858</span> opened Japanese ports to Americans and Europeans, let foreigners accused of crimes in Japan be tried in their own countries' courts, and took away Japan's control over its own trade. A tariff agreement of <span class="num">1866</span> held Japan's taxes on most imports to about 5 percent, and Japan did not win back full control of them until 1911. A treaty forced on a weaker country that gives the stronger side rights it does not give back is an <span class="kt">unequal treaty</span>.` }
+            { p: `In <span class="num">1853</span> an American naval officer, Commodore Matthew Perry, sailed warships into Edo Bay, near today's Tokyo, and demanded that Japan open its ports to trade. Japan had no navy that could stop him. A first treaty, in <span class="num">1854</span>, let American ships stop at two Japanese ports, Shimoda and Hakodate, for supplies, but it did not open Japan to trade. A second treaty, in <span class="num">1858</span>, did. It opened more ports, let Americans accused of crimes in Japan be tried in their own country's courts, and set the taxes Japan could charge on foreign goods, so Japan lost control over its own trade. European countries soon signed treaties like it. A tariff agreement of <span class="num">1866</span> held Japan's taxes on most imports to about 5 percent, and Japan did not win back full control of them until 1911. A treaty forced on a weaker country that gives the stronger side rights it does not give back is an <span class="kt">unequal treaty</span>.` }
           ]
         },
         {
@@ -205,9 +205,9 @@ module.exports = {
           ]
         },
         {
-          heading: 'Reform first',
+          heading: 'Reform inside Japan',
           blocks: [
-            { p: `The Meiji leaders changed Japan itself. In <span class="num">1871</span> they abolished the domains of the old lords and made one central state. A national school system began in <span class="num">1872</span>. A conscription law of <span class="num">1873</span> drafted men of every class into a national army, though it excused many men. The samurai lost their privileges step by step. In <span class="num">1876</span> they lost the right to wear swords in public. A new land tax, paid in money instead of rice, gave the government money to spend. From 1871 to 1873 a group of leaders, the Iwakura Mission, toured the United States and Europe to study how they worked.` }
+            { p: `The Meiji leaders changed Japan itself, and they began to build industry in the same years, as section 05 tells. In <span class="num">1871</span> they abolished the domains of the old lords and made one central state. A national school system began in <span class="num">1872</span>. A conscription law of <span class="num">1873</span> drafted men of every class into a national army, though it excused many men. The samurai lost their privileges step by step. In <span class="num">1876</span> they lost the right to wear swords in public. From <span class="num">1873</span> a new land tax, paid in money instead of rice, gave the government a steady income to spend. From 1871 to 1873 a group of leaders, the Iwakura Mission, toured the United States and Europe to study how they worked.` }
           ]
         }
       ],

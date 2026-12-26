@@ -80,7 +80,7 @@ module.exports = {
           heading: 'Two classes grow',
           blocks: [
             { p: `Industry made two groups bigger and more important than ever. The <span class="kt">middle class</span> included factory owners, merchants and bankers, and the people who ran things for them, from engineers, doctors and lawyers to managers and clerks. Their place came from money they made and the education they paid for, not from land or titles. In <span class="num">1832</span> the Reform Act gave the vote, in the towns, to men who occupied property worth ten pounds a year: in effect, most middle-class men. It excluded women by its own wording.` },
-            { p: `The <span class="kt">industrial working class</span> was made up of people who owned no land and no tools, and lived on the wages they earned in mills, mines, docks and workshops, at the hours the employer set. Their unions and parties are Topic 5.8's story.` }
+            { p: `The <span class="kt">industrial working class</span> was made up of people who depended mainly on the wages they earned in mills, mines, docks and workshops, at the hours the employer set. The mills, mines and machines belonged to the employer, though some skilled workers owned the tools they brought to work. Their unions and parties are Topic 5.8's story.` }
           ]
         },
         {
@@ -103,7 +103,7 @@ module.exports = {
       terms: [
         ['Social hierarchy', 'A ladder of rank: who is on top and who is below.'],
         ['Middle class', 'Owners, merchants, bankers, professionals and clerks, whose rank came from money and education.'],
-        ['Industrial working class', 'People with no land or tools who lived on wages.']
+        ['Industrial working class', 'People who depended mainly on wages, working in mills, mines and workshops that others owned.']
       ]
     },
 
@@ -127,7 +127,7 @@ module.exports = {
         {
           heading: 'The middle-class home',
           blocks: [
-            { p: `In middle-class families the husband's earnings were enough, so the wife was increasingly expected to stay out of paid work and to run the home and raise the children. Writers called the home a woman's proper "sphere"; historians call the idea <span class="kt">separate spheres</span>. In <span class="num">1861</span> Isabella Beeton's best-selling <em>Book of Household Management</em>, in its first chapter, "The Mistress," begins: "As with the commander of an army, or the leader of any enterprise, so is it with the mistress of a house. Her spirit will be seen through the whole establishment; and just in proportion as she performs her duties intelligently and thoroughly, so will her domestics follow in her path."` },
+            { p: `Many middle-class families could live on the husband's earnings, and that became the ideal: the wife was increasingly expected to stay out of paid work and to run the home and raise the children. Not every family could afford it, and some middle-class women earned money or ran businesses. Writers called the home a woman's proper "sphere"; historians call the idea <span class="kt">separate spheres</span>. In <span class="num">1861</span> Isabella Beeton's best-selling <em>Book of Household Management</em>, in its first chapter, "The Mistress," begins: "As with the commander of an army, or the leader of any enterprise, so is it with the mistress of a house. Her spirit will be seen through the whole establishment; and just in proportion as she performs her duties intelligently and thoroughly, so will her domestics follow in her path."` },
             { p: `Running such a house was real work, and the "domestics" who followed the mistress were servants, most of them working-class women. One class's home ran on the other class's wages.` },
             { note: {
               kind: 'howknow',

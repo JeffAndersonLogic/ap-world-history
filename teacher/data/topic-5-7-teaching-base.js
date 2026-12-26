@@ -129,11 +129,11 @@ window.BEHISTORICAL_TEACHING = {
       { label: 'V', title: 'Bigger business', kc: 'KC-5.1.III.B', points: [
         'The chain: global trade, then transnational businesses, relying on banking and finance',
         'Shares were old (the VOC, 1602); before 1825 a company with shares needed permission',
-        '1855: limited liability; 1856: almost any seven people can register',
+        'Limited liability: railways by Act, 1840s; ordinary companies, 1855; almost any seven people, 1856',
         'Stock markets: London since the 1700s; railway boom, 1840s; eight cities, 1886',
         'HSBC, 1865: Hong Kong, Shanghai, London; 16 countries and territories by 1900',
         'Lever: Sunlight Soap, 1884; US trademark filed 1886; shares sold, 1894',
-        'Unilever formed 1929, Lever plus Dutch margarine makers: date it honestly'
+        'Unilever, Lever plus Dutch margarine makers: agreed 1929, began 1930; date it honestly'
       ], skill: 'You model 5.B Making Connections out loud on an everyday case, the bus route and the mall\'s food court, with the frame "A relates to B because A caused / made possible / answered B" (slide 11). Then the deck uses the links on the history: limited liability made more investing possible (slide 12); global trade made a bank like HSBC necessary (slide 14). Students practice it in the Skill Builder.' },
       { label: 'VI', title: 'Cheaper goods, for some', kc: 'KC-5.1', points: [
         'CED: goods more available, affordable and varied',
@@ -155,7 +155,7 @@ window.BEHISTORICAL_TEACHING = {
       { term: 'Free Trade', def: 'A policy of letting goods cross a country\'s borders without heavy tariffs.' },
       { term: 'Laissez-Faire', def: 'French for roughly "let them do it": let people trade without the government steering them. Later writers\' name for ideas like Smith\'s.' },
       { term: 'Tariff', def: 'A tax on imported goods.' },
-      { term: 'Limited Liability', def: 'An owner can lose only the money he put into a company, not everything he owns (Britain, 1855).' },
+      { term: 'Limited Liability', def: 'An owner can lose only the money he put into a company, not everything he owns. British railways got it one Act at a time; from 1855 ordinary companies could have it too.' },
       { term: 'Stock Market', def: 'A place where people buy and sell shares, so an investor can get money back by selling to someone else.' },
       { term: 'Transnational Business', def: 'A company that works in more than one country.' },
       { term: 'Standard of Living', def: 'How well a family lives: what it can afford to eat, wear and buy.' }
@@ -183,7 +183,7 @@ window.BEHISTORICAL_TEACHING = {
     { id: 'shares', label: 'Old Idea, New Rules', range: '30-32', minutes: 2, teacher: 'Shares since 1602; limited liability, 1855 and 1856.', students: 'Say what changed and what did not.', slide: 12 },
     { id: 'stock', label: 'Stock Markets', range: '32-34', minutes: 2, teacher: 'The World\'s Exchanges, 1886.', students: 'Say why an investor wants a market.', slide: 13 },
     { id: 'hsbc', label: 'A Bank Across Borders', range: '34-36', minutes: 2, teacher: 'HSBC, 1865.', students: 'Connect trade to the bank.', slide: 14 },
-    { id: 'lever', label: 'Soap Across the Ocean', range: '36-38', minutes: 2, teacher: 'Lever, 1884 to 1888; Unilever, 1929.', students: 'Read the trademark filing.', slide: 15 },
+    { id: 'lever', label: 'Soap Across the Ocean', range: '36-38', minutes: 2, teacher: 'Lever, 1884 to 1888; Unilever, agreed 1929, began 1930.', students: 'Read the trademark filing.', slide: 15 },
     { id: 'goods', label: 'More, Cheaper, More Kinds', range: '38-40', minutes: 2, teacher: 'Consumer goods.', students: 'Give one example of each word.', slide: 16 },
     { id: 'for-some', label: 'For Some', range: '40-42', minutes: 2, teacher: 'Who gained, and who did not.', students: 'Explain "for some."', slide: 17 },
     { id: 'retell', label: 'Three Rows', range: '42-46', minutes: 4, teacher: 'Students redraw the table; correct the myths here if they come up.', students: 'Retell the whole topic.', slide: 18 },
@@ -222,7 +222,7 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'CED p. 106. One learning objective, H (Economic Systems): explain the development of economic systems, ideologies, and institutions and how they contributed to change in the period from 1750 to 1900. The reasoning process is Continuity and Change (p. 95); the suggested skill is 5.B, explain how a historical development or process relates to another historical development or process.',
           'Key Concepts: KC-5.1.III.A (Western European countries began abandoning mercantilism and adopting free trade policies, partly in response to the growing acceptance of Adam Smith\'s theories of laissez-faire capitalism and free markets); KC-5.1.III.B (the global nature of trade and production contributed to the proliferation of large-scale transnational businesses that relied on new practices in banking and finance); KC-5.1 (the development of industrial capitalism led to increased standards of living for some, and to continued improvement in manufacturing methods that increased the availability, affordability, and variety of consumer goods).',
-          'The CED\'s illustrative examples, which it calls optional: HSBC; Unilever, "based in England and the Netherlands and operating in British West Africa and the Belgian Congo"; stock markets; limited-liability corporations. All four are used. Unilever was formed in 1929, out of Lever Brothers and the Dutch margarine makers; the deck says so (slide 15). There is no CED sample activity for 5.7.',
+          'The CED\'s illustrative examples, which it calls optional: HSBC; Unilever, "based in England and the Netherlands and operating in British West Africa and the Belgian Congo"; stock markets; limited-liability corporations. All four are used. Unilever was agreed in 1929 and began in 1930, out of Lever Brothers and the Dutch margarine makers; the deck says so (slide 15). There is no CED sample activity for 5.7.',
           'Owns: free trade replacing mercantilism (KC-5.1.III.A), transnational businesses and the banking and finance they relied on (KC-5.1.III.B), consumer goods and living standards for some (KC-5.1). Bridge only: mercantilism and the VOC (4.5); Smith\'s pin workshop (5.3); factory methods and cheap cloth (5.3) and railways and steamships (5.5); state-built industry (5.6, the hand-off in); workers, unions, reformers and Marx (5.8, the hand-off out); classes and city poverty (5.9); economic imperialism, debts, the opium trade and the treaty ports, and Unilever\'s Congo plantations (Unit 6, Topic 6.5). The gold standard is not taught: no Unit 5 Key Concept names it.',
           'The old 5.7 spent half the lesson on Latin American debt, the Ottoman Public Debt Administration and the treaty ports. That is 6.5. If a student raises it, say so and park it.',
           'Three myths, in the outline\'s Watch for list and corrected on the retelling slide (18) if they come up: "Adam Smith said government should do nothing"; "free trade won everywhere"; "companies that sell shares were invented in the 1800s." The reading adds a fourth, "industry made everyone richer," answered on slide 17.'
@@ -534,22 +534,23 @@ window.BEHISTORICAL_TEACHING = {
       footer: 'With less to lose, many more people with modest savings could invest.',
       template: {
         date: '1855',
-        before: { tag: 'Before', items: ['1720 to 1825: a company with shares needed permission', 'Most businesses: a family or a few partners', 'A partner could lose his house'] },
-        after: { tag: 'After', items: ['1855: owners lose only what they put in', '1856: almost any seven people can register', 'France follows, 1863 and 1867'] },
+        before: { tag: 'Before', items: ['Limited liability only by an Act or a charter, as each railway had', 'Most businesses: a family or a few partners', 'A partner could lose his house'] },
+        after: { tag: 'After', items: ['1855: larger companies, without asking Parliament', '1856: almost any seven people can register', 'France follows, 1863 and 1867'] },
         continued: { tag: 'Continued', items: ['Companies sold shares, as the VOC had in 1602', 'People bought and sold shares in markets'] }
       },
       notes: {
         minutes: 2,
         keys: [
           'Continuity: shares since the VOC, 1602',
-          'Before 1825: a company needed permission',
-          '1855: owners lose only what they put in',
+          'Railways: limited liability Act by Act, 1840s',
+          '1855: larger companies, no Act needed',
           '1856: almost any seven people can register',
           'Not 1862: that law consolidated',
           'Less risk, more investors: "made possible"'
         ],
         land: [
           'KC-5.1.III.B: transnational businesses "relied on new practices in banking and finance." Limited-liability corporations are one of the CED\'s examples.',
+          'The railways came first. Each British railway company asked Parliament for its own Act, which made it a company whose investors could lose only what they put in; that is how crowds bought railway shares in the mid-1840s (hundreds of railway Acts; sources give 263 or 272 for 1846). The 1855 law then gave the same protection to larger registered companies (about 25 or more owners), and the 1856 law to almost any seven people, without asking Parliament. Do not say the 1855 law paid for the railways.',
           'Continuity: the VOC sold shares in 1602 and they were traded in Amsterdam (4.5). Change: from 1720 the Bubble Act forbade forming joint-stock companies without a royal charter or act of Parliament; it was repealed in 1825 (Wikipedia; the Insolvency Service\'s Technical Manual, chapter 75). The Limited Liability Act of 1855 "first expressly allowed limited liability for corporations that could be established by the general public"; the Joint Stock Companies Act of 1856 let "any group of seven people" register a limited company (banks and insurers were excluded, so "almost any"). France\'s laws of 1863 and 1867 removed the need for government permission (Freedeman).',
           'Do not say the Companies Act of 1862 created limited liability: it consolidated the law that 1855 and 1856 had made. The old 5.7 said 1862.',
           'Mechanism, in one line: limited liability lowered the risk of investing, so more people invested, so companies could raise more money. That is a "made possible" link (slide 11).'
@@ -637,21 +638,21 @@ window.BEHISTORICAL_TEACHING = {
         ],
         rows: [
           { label: 'Then', text: '**Sunlight Soap** from 1884; a **limited company** from 1890; shares sold from 1894.' },
-          { label: 'Later', text: 'In **1929** Lever Brothers and Dutch margarine makers form **Unilever**.' }
+          { label: 'Later', text: '**1929**: Lever Brothers and Dutch margarine makers agree to join. **Unilever** begins in 1930.' }
         ],
-        proves: 'It crossed borders, and in 1929 became part of the College Board\'s Unilever.'
+        proves: 'It crossed borders, and later became part of the College Board\'s Unilever.'
       },
       notes: {
         minutes: 2,
         keys: [
-          'Unilever formed 1929: say so plainly',
+          'Unilever: agreed 1929, began 1930; say so plainly',
           'Sunlight Soap, 1884; US trademark filed 1886, registered 1887',
           'Real US trademark filings, 1886 and 1891',
           'Limited company 1890; shares sold 1894',
           'Congo plantations are Unit 6: bridge only'
         ],
         land: [
-          'Unilever is the CED\'s second example for KC-5.1.III.B: "Unilever based in England and the Netherlands and operating in British West Africa and the Belgian Congo." Say plainly that Unilever was formed on 2 September 1929, when Lever Brothers joined Margarine Unie, itself formed in 1927 from the Dutch firms of Jurgens and Van den Bergh (Wikipedia; Grace\'s Guide). Lever\'s company began its plantations in the Belgian Congo in 1911, where its agents forcibly recruited Congolese workers (Wikipedia, "Huileries du Congo Belge"). That is Unit 6: name it as a bridge and move on.',
+          'Unilever is the CED\'s second example for KC-5.1.III.B: "Unilever based in England and the Netherlands and operating in British West Africa and the Belgian Congo." Say plainly that it is later than this unit: Lever Brothers and Margarine Unie, itself formed in 1927 from the Dutch firms of Jurgens and Van den Bergh, signed the agreement on 2 September 1929, and Unilever was officially established on 1 January 1930 (Unilever\'s own history, 1900 to 1950; Grace\'s Guide). Lever\'s company began its plantations in the Belgian Congo in 1911, where its agents forcibly recruited Congolese workers (Wikipedia, "Huileries du Congo Belge"). That is Unit 6: name it as a bridge and move on.',
           'The 1880s: Unilever\'s history dates Sunlight to 1884, "a soap that contain[s] copra or [palm] kernel oil"; other sources say 1885. Port Sunlight was developed from 1888. The Jurgens family were butter traders in Oss by the early 1800s; two Jurgens brothers formed the firm Gebroeders Jurgens there in 1854, and the family made margarine from 1871 (Unilever Archives, "Formation of Unilever"; Wikipedia, "Antoon Jurgens"); the Van den Berghs were exporting butter to England by 1870 and made margarine from the 1870s.',
           'The pictures are real documents: two United States trademark registrations for Sunlight Soap, filed by Lever Bros. of Warrington, England (dated 31 August 1886 in the Library of Congress record), and Lever Brothers, Limited, of Port Sunlight, England (registered 5 May 1891), each with its label or advertisement pasted in (Library of Congress, no known restrictions). The 1891 filing (application filed 24 February 1891) protected a design, "several pictures of hands showing each sign of the deaf-and-dumb alphabet, and the word Sunlight," with the advertisement attached; the advertisement promises that "a girl of twelve or thirteen can do a large wash." The Sunlight word mark itself was filed on 2 August 1886 and registered on 24 May 1887 (USPTO Reg. No. 0014441, via Justia), so say "applied to register in 1886", not "registered by 1886".',
           'Finance: Lever and Co. became a private limited company, Lever Brothers, Limited, in 1890, and a public company selling shares in 1894 (Grace\'s Guide; the National Library of Australia\'s guide to the Lever Brothers records). That is the "relied on new practices in banking and finance" link for Lever.',
@@ -814,7 +815,7 @@ window.BEHISTORICAL_TEACHING = {
           'Circulate for students who explain how the link works, not only that one came first: "limited liability made it less risky to invest, so more people bought shares" is a link; "limited liability came in 1855 and then companies grew" is a sequence. Ask which kind of link they chose, and why; listen for: limited liability made big companies possible; global trade caused the need for HSBC; better factory methods caused cheaper cloth.',
           'Checkpoint 1 (Module 06), with no coach, is the diagnostic. It assesses Target 1 (KC-5.1.III.A): the old rules, one of Smith\'s ideas, one cause of Britain\'s change with a detail, and one country where tariffs stayed high or came back. Give feedback in the room. Ask for their "before," and where tariffs stayed or came back; listen for mercantilism\'s tariffs, bans or monopolies, and America keeping high tariffs or Germany bringing them back from 1879.',
           'Checkpoint 2 (Module 10) asks students to explain how one banking or finance practice helped a business that crossed borders to grow, one way goods changed and why only for some, how one development relates to another, and one thing that continued. Draft, Socrates, revise. It assesses Target 2 (KC-5.1.III.B, with KC-5.1) and the learning objective, and declares Continuity and Change. If it is not finished in class, it is homework.',
-          'A strong Checkpoint 2 answer: before 1825 forming a company with shares in Britain usually took the government\'s permission, and partners could lose everything; the laws of 1855 and 1856 gave limited liability, so many more people could invest, and stock markets let them sell their shares; HSBC, opened in Hong Kong in 1865 to bank for merchants trading with China, opened in Shanghai and London the same year and worked in 16 countries and territories by 1900, so global trade made a bank that crossed borders; better factory methods made cotton cloth cheaper and turned soap into a wrapped, branded product like Lever\'s Sunlight, which he applied to register in the United States in 1886; British working families\' living standards rose very little before the 1850s and faster after about 1860, but many city poor and the growers of raw materials did not share the gains; selling shares itself continued from the VOC of 1602.',
+          'A strong Checkpoint 2 answer: in 1750 most businesses belonged to a family or a few partners, who could lose everything; railway companies got limited liability from Parliament one Act at a time, and the laws of 1855 and 1856 opened it to ordinary companies, so many more people could invest, and stock markets let them sell their shares; HSBC, opened in Hong Kong in 1865 to bank for merchants trading with China, opened in Shanghai and London the same year and worked in 16 countries and territories by 1900, so global trade made a bank that crossed borders; better factory methods made cotton cloth cheaper and turned soap into a wrapped, branded product like Lever\'s Sunlight, which he applied to register in the United States in 1886; British working families\' living standards rose very little before the 1850s and faster after about 1860, but many city poor and the growers of raw materials did not share the gains; selling shares itself continued from the VOC of 1602.',
           'Early finishers: the Evidence Lab (Module 07, optional when the deck was built, now the early-finisher option). The cards are real objects (the 1891 Sunlight trademark advertisement, "The World\'s Exchanges" of 1886, the Royal Exchange photochrom, the Liverpool dock photograph of 1893, the 1805 engraving of Smith) and Smith\'s "three duties" as a text card. Students choose at least two cards and say what kind of source each is (a company\'s own advertisement, a print made to sell, a tourist photograph, a portrait made after death), which row it is evidence for (trade, business or goods), and one thing it cannot tell them: who could afford the soap, how much money the exchanges moved, where the fruit came from, whether people agreed with Smith. Or the Primary Source, Smith\'s Wealth of Nations, as an extension.'
         ],
         ask: 'Where in your answer is the change, and where is the continuity?',

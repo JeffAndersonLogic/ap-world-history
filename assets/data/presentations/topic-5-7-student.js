@@ -293,7 +293,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "before": {
           "tag": "Before",
           "items": [
-            "1720 to 1825: a company with shares needed permission",
+            "Limited liability only by an Act or a charter, as each railway had",
             "Most businesses: a family or a few partners",
             "A partner could lose his house"
           ]
@@ -301,7 +301,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "after": {
           "tag": "After",
           "items": [
-            "1855: owners lose only what they put in",
+            "1855: larger companies, without asking Parliament",
             "1856: almost any seven people can register",
             "France follows, 1863 and 1867"
           ]
@@ -417,10 +417,10 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "Later",
-            "text": "In **1929** Lever Brothers and Dutch margarine makers form **Unilever**."
+            "text": "**1929**: Lever Brothers and Dutch margarine makers agree to join. **Unilever** begins in 1930."
           }
         ],
-        "proves": "It crossed borders, and in 1929 became part of the College Board's Unilever."
+        "proves": "It crossed borders, and later became part of the College Board's Unilever."
       }
     },
     {

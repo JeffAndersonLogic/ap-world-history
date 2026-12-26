@@ -163,3 +163,9 @@ Read only the surfaces where pass 3 found defects (Canvas text, Evidence Lab cap
 Three full passes each found supported defects (14, then 6 of 10, then 10 of 13), so a targeted fourth pass ran and its five findings were fixed; under the rule the loop now stops whatever pass 4 found. The trend was downward in weight: pass 1 found the two significant problems (Checkpoint 2 not assessing a displayed target, a wrong parliament date on four surfaces); passes 3 and 4 found no wrong fact on a checkpoint, no CED gap and no material historical error on the student surfaces, and mostly wording, captions, notes and the map's layout. Nothing is marked NEEDS JEFF. One claim is inherited and could not be re-verified online by any reviewer: the Whellan directory sentence, VERIFIED in the 5.8 ledger from the 1853 copy.
 
 Adjacent findings (original pages, not edited): the original 5.8 reading, lecture card and map key say "a constitution and parliament came in 1876" (the parliament first met in 1877); the original 5.8 Punch 1843 alt text calls the seated man fat; the original 5.8 fez factory caption dates the machines to 1843; the original 5.10 slide says "under 2% of manufacturing" without "the world's."
+
+## Corrections, 2026-12-26
+
+An outside accuracy review supplied by Jeff was evaluated and applied. The findings that touch this topic, their
+sources and the decisions are in `docs/UNIT-5-ACCURACY-REVIEW-2026-12-26.md` (findings 6 to 8). Where an earlier row here
+disagrees, that file is the later decision.

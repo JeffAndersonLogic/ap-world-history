@@ -997,3 +997,9 @@ continents", the Anti-Corn Law League's date, Japan's "control of its own trade"
 apostrophes in quotations. Every one is fixed above, each checked against the reviewer's source and
 the course's topic readings. Jeff approved finishing and shipping this branch after pass 5 on
 2026-12-08 ("Go and ship it"); if he wants a sixth pass, it starts from this ledger.
+
+## Corrections, 2026-12-26
+
+An outside accuracy review supplied by Jeff was evaluated and applied. The findings that touch this topic, their
+sources and the decisions are in `docs/UNIT-5-ACCURACY-REVIEW-2026-12-26.md` (findings 1, 2, 3, 5, 7 and 8). Where an earlier row here
+disagrees, that file is the later decision.

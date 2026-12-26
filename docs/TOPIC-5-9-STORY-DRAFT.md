@@ -157,8 +157,9 @@ showed that work moving into the factory).
   from engineers, doctors and lawyers to managers and clerks. Their place came from money they made and
   the education they paid for, not from land or titles. In Britain, the Reform Act of 1832 gave the vote
   to most middle-class men in the towns.
-- The **industrial working class**: people who owned no land and no tools, and lived on the wages they
-  earned in mills, mines, docks and workshops, at the hours the employer set.
+- The **industrial working class**: people who depended mainly on the wages they
+  earned in mills, mines, docks and workshops, at the hours the employer set. The mills and machines were
+  the employer's, though some skilled workers owned the tools they brought to work.
 - **What kept going:** the old landed families kept their land, their titles and much of their power. In
   1900 Britain's prime minister, Lord Salisbury, was a marquess. Rich middle-class families often bought
   country houses and married into the gentry. The ladder had new rungs; it was still a ladder.
@@ -170,8 +171,9 @@ worked, and how the answer split by class.
   majority of factory workers), in other people's houses as servants, or sewing piecework at home. Women
   were usually paid less than men. The same pattern spread with industry: in Japan in 1900, women made up
   about 62 percent of the workers in private factories, most of them in textile mills.
-- In **middle-class** families, one earner was enough, so the wife was increasingly expected to stay out
-  of paid work and run the home and raise the children. Writers called the home a woman's proper "sphere"
+- Many **middle-class** families could live on one earner's pay, and that became the ideal: the wife was
+  increasingly expected to stay out of paid work and run the home and raise the children. Not every family
+  could afford it, and some middle-class women earned money or ran businesses. Writers called the home a woman's proper "sphere"
   (historians call the idea *separate spheres*). In 1861 Isabella Beeton's *Book of Household Management*
   opened: "As with the commander of an army, or the leader of any enterprise, so is it with the mistress
   of a house." The "domestics" she would command were servants, most of them working-class women.
@@ -237,7 +239,7 @@ Shorter for the wall: **New classes. Split homes. Crowded cities. A new ladder, 
 |---|---|---|
 | The ladder of land and birth before industry; the household as a workplace | LO J ("existing social hierarchies") | The **baseline**: what was already true. |
 | The middle class's sources of rank; the Reform Act of 1832 | KC-5.1.VI.A | A **new class** that rose by money and education. |
-| Wage workers with no land or tools | KC-5.1.VI.A | A **new class** that lived on wages. |
+| Workers who depended mainly on wages | KC-5.1.VI.A | A **new class** that lived on wages. |
 | Lord Salisbury, a marquess, prime minister in 1900 | LO J (continuity) | The old top **kept going**. |
 | Women and girls a majority of British factory workers in the 1830s; servants; Japan's mills, 1900 | KC-5.1.VI.B | Working-class women and children **earned wages** to support the family. |
 | Mrs Beeton (1861); the Currier & Ives "Middle Age" print (1868) | KC-5.1.VI.B | The **middle-class ideal** of the wife at home. |

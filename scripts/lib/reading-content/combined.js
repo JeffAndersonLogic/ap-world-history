@@ -191,7 +191,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "With trade and production stretching around the world, some businesses grew to match. A <span class=\"kt\">transnational business</span> is a company that works in more than one country. The bank known today as HSBC opened in Hong Kong in March 1865, to give local businesses better banking for their trade with China, then in Shanghai and London the same year. By 1900 it worked in 16 countries and territories. In England, William Lever began selling Sunlight Soap in 1884, made with oils from tropical plants such as coconut and palm kernels. He registered its name in the United States, and to pay for growth his business became a limited company, Lever Brothers, Limited, in 1890, and sold shares to the public from 1894. In 1929, after this unit, Lever Brothers and Dutch margarine makers joined to form Unilever, run as twin companies in England and the Netherlands."
+            "html": "With trade and production stretching around the world, some businesses grew to match. A <span class=\"kt\">transnational business</span> is a company that works in more than one country. The bank known today as HSBC opened in Hong Kong in March 1865, to give local businesses better banking for their trade with China, then in Shanghai and London the same year. By 1900 it worked in 16 countries and territories. In England, William Lever began selling Sunlight Soap in 1884, made with oils from tropical plants such as coconut and palm kernels. He registered its name in the United States, and to pay for growth his business became a limited company, Lever Brothers, Limited, in 1890, and sold shares to the public from 1894. In 1929, after this unit, Lever Brothers and Dutch margarine makers signed an agreement to join. The new company, Unilever, began on January 1, 1930, run as twin companies in England and the Netherlands."
           }
         ],
         "callout": {
@@ -330,7 +330,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "The industrial <span class=\"kt\">working class</span> was made up of people who owned no land and no tools. They lived on the wages they earned in mills, mines, docks, and workshops, at the hours the employer set."
+            "html": "The industrial <span class=\"kt\">working class</span> was made up of people who depended mainly on the wages they earned in mills, mines, docks, and workshops, at the hours the employer set. The mills, mines, and machines belonged to the employer, though some skilled workers owned the tools they brought to work."
           },
           {
             "type": "p",
@@ -357,7 +357,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "In middle-class families, one earner was enough. So the wife was increasingly expected to stay out of paid work and to run the home and raise the children. In 1861 Isabella Beeton's best-selling Book of Household Management compared the mistress of a house to \"the commander of an army.\" The \"domestics\" she commanded were servants, most of them working-class women. In both classes, women had fewer rights than men, and women who earned wages were usually paid less."
+            "html": "Many middle-class families could live on one earner's pay, and that became the ideal. The wife was increasingly expected to stay out of paid work and to run the home and raise the children. But an ideal is not every family's life. Some families could not afford it, and some middle-class women earned money or ran businesses. In 1861 Isabella Beeton's best-selling Book of Household Management compared the mistress of a house to \"the commander of an army.\" The \"domestics\" she commanded were servants, most of them working-class women. In both classes, women had fewer rights than men, and women who earned wages were usually paid less."
           }
         ],
         "callout": {
@@ -430,7 +430,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "Outside Europe, the pressure was different. The Ottoman Empire and Qing China had few factories of their own. Their pressure came from stronger powers, and more and more from the industrial powers' armies, warships, and trade. Both governments tried to modernize their economies and armies. From 1839 the Ottoman <span class=\"kt\">Tanzimat</span> (\"reorganization\") promised all subjects safety and fair taxes, and the state built factories and telegraph lines. A constitution came in 1876 and a parliament first met in 1877, but in 1878 Sultan Abdulhamid II shut it down. In China, after defeats in the Opium Wars (Unit 6) and the Taiping Rebellion, officials led <span class=\"kt\">Self-Strengthening</span> from the 1860s: arsenals such as the Jiangnan Arsenal in Shanghai (1865) and a navy yard at Fuzhou (1866). In 1867 Woren, the emperor's tutor, opposed teaching Western mathematics at the government's language school. In 1898 the Empress Dowager Cixi and officials who opposed reform stopped the Guangxu Emperor's hundred days of reforms."
+            "html": "Outside Europe, the pressure was different. The Ottoman Empire and Qing China had few factories of their own. Their pressure came from stronger powers, and more and more from the industrial powers' armies, warships, and trade. Both governments tried to modernize their economies and armies. From 1839 the Ottoman <span class=\"kt\">Tanzimat</span> (\"reorganization\") promised all subjects safety and fair taxes, and the state built factories and telegraph lines. A constitution came in 1876 and a parliament first met in 1877, but in 1878 Sultan Abdulhamid II shut it down. In China, after losing the Opium Wars (Unit 6), and while still fighting the Taiping rebels in a huge civil war, Qing officials began <span class=\"kt\">Self-Strengthening</span> in the early 1860s. Qing forces captured the rebels' capital, Nanjing, in 1864. The officials built arsenals such as the Jiangnan Arsenal in Shanghai (1865) and a navy yard at Fuzhou (1866). In 1867 Woren, the emperor's tutor, opposed teaching Western mathematics at the government's language school. In 1898 the Empress Dowager Cixi and officials who opposed reform stopped the Guangxu Emperor's hundred days of reforms."
           }
         ],
         "callout": {

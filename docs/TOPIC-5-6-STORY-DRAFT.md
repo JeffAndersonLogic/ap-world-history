@@ -161,7 +161,7 @@ he, and his family after him, could hold it, even against the sultan. Strength m
 army meant guns, uniforms and ships.
 
 **What Muhammad Ali built.** His government took control of Egypt's farming: it told peasants what to
-grow, bought their crops at low prices, and sold them abroad at higher ones. A new crop, long-staple
+grow, made them sell their crops to it at low prices it set, and, as the only seller (a monopoly), sold them abroad at higher ones. A new crop, long-staple
 cotton, first grown for sale in 1820, began to earn a great deal. With that money, from the late 1810s his government built
 factories: cotton mills, and works for weapons, sugar and other goods, with machines bought in Europe
 and European experts to run them. By the early 1830s about 30 cotton mills employed about 30,000
@@ -188,8 +188,9 @@ Unit 6.)
 
 **Japan: ships that changed a government.** In 1853 an American naval officer, Commodore Matthew
 Perry, sailed warships into Edo Bay, near today's Tokyo, and demanded that Japan open its ports to
-trade. Japan had no navy that could stop him. Treaties in 1854 and 1858 opened Japanese ports to
-Americans and Europeans, let foreigners accused of crimes in Japan be tried by their own countries'
+trade. Japan had no navy that could stop him. A treaty of 1854 let American ships stop at two ports
+for supplies, without opening trade. A treaty of 1858, soon followed by treaties with European countries, opened
+more ports to trade, let foreigners accused of crimes in Japan be tried by their own countries'
 courts, and took away Japan's control over its own trade. These were unequal treaties. Some samurai
 blamed the shogun, the military ruler who governed in the emperor's name, for giving in.
 
@@ -198,17 +199,17 @@ governed in the name of the teenage emperor, Meiji. This is the Meiji Restoratio
 new government promised, in the Charter Oath, that "Knowledge shall be sought throughout the world so
 as to strengthen the foundations of imperial rule." The government's slogan was "Rich country, strong army."
 
-**Reform first.** The Meiji leaders changed Japan itself. In 1871 they abolished the domains of the old
+**Reform inside Japan.** The Meiji leaders changed Japan itself, and began to build industry in the same years. In 1871 they abolished the domains of the old
 lords and made one central state. The samurai lost their privileges, and men of every class were
-drafted into a national army. A national school system began in 1872. A new land tax, paid in money
-instead of rice, gave the government money to spend. From 1871 to 1873 a group of leaders, the Iwakura
+drafted into a national army. A national school system began in 1872. From 1873 a new land tax, paid in
+money instead of rice, gave the government a steady income to spend. From 1871 to 1873 a group of leaders, the Iwakura
 Mission, toured the United States and Europe to study how they worked.
 
-**Then the state built industry.** The government built Japan's first railway, from Tokyo to Yokohama,
-opened in 1872 with British engineers. In the same year it opened the Tomioka Silk Mill, with French
+**The state built industry in the same years.** The government built Japan's first railway, from Tokyo to Yokohama,
+opened in 1872 with British engineers and money borrowed in London. In the same year it opened the Tomioka Silk Mill, with French
 machines and a French engineer, Paul Brunat, to teach Japanese workers, mostly young women, to reel
 silk by machine. It built telegraph lines, shipyards, mines and factories for weapons and for goods
-such as cement, glass and cloth. Farmers paid for much of this through the land tax, and some samurai
+such as cement, glass and cloth. Farmers paid for much of this through their taxes, from 1873 the new land tax, and some samurai
 rebelled against losing their place; the new army of drafted commoners crushed the last great revolt
 in 1877.
 

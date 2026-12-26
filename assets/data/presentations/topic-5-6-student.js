@@ -269,7 +269,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "1854, 1858",
-            "text": "Treaties open ports and let foreigners be tried in **their own courts**."
+            "text": "First, stops for **supplies** only. Then ports open to trade, with **foreign courts**."
           },
           {
             "label": "Lost",
@@ -305,9 +305,9 @@ window.BEHISTORICAL_STUDENT_DECK = {
     },
     {
       "kind": "story-scene",
-      "eyebrow": "IV · Japan Reforms · Reform First",
-      "title": "Japan changed itself before it built factories.",
-      "footer": "Reform made industry possible, and paid for it.",
+      "eyebrow": "IV · Japan Reforms · Reform Inside Japan",
+      "title": "Japan changed itself while it built industry.",
+      "footer": "Reform supported industry, and helped pay for it.",
       "kc": "KC-5.2.II.A",
       "template": {
         "steps": [
@@ -321,12 +321,12 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "1873",
-            "text": "Men of **every class** are drafted, with many exemptions; by **1876** samurai lose the right to wear swords."
+            "text": "Men of **every class** are drafted, many excused. In **1876** samurai lose their swords."
           },
           {
-            "label": "Tax",
+            "label": "1873",
             "key": true,
-            "text": "A **land tax paid in money** gives the government money to spend."
+            "text": "A **land tax paid in money** gives the government a steady income."
           }
         ],
         "visual": {

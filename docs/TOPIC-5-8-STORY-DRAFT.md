@@ -270,9 +270,9 @@ Istanbul, 1835) and telegraph lines (from 1855). Many Muslims resented the 1856 
 which ended their place as the ruling community. In 1876 the empire got a constitution and a parliament, and in 1878 the new
 sultan, Abdulhamid II, shut the parliament down.
 
-**Qing China.** After defeats by Britain and France in the Opium Wars (Unit 6) and the Taiping
-Rebellion, officials such as Zeng Guofan and Li Hongzhang led the Self-Strengthening Movement from the
-1860s: arsenals such as the Jiangnan Arsenal in Shanghai (1865), a navy yard at Fuzhou (1866), a school
+**Qing China.** After losing the Opium Wars to Britain and France (Unit 6), and while still fighting the Taiping
+rebels (defeated in 1864), officials such as Zeng Guofan and Li Hongzhang began the Self-Strengthening
+Movement in the early 1860s: arsenals such as the Jiangnan Arsenal in Shanghai (1865), a navy yard at Fuzhou (1866), a school
 for foreign languages (1862), and a steamship company (1872). In 1867 the court's plan to teach Western
 astronomy and mathematics at the language school met fierce opposition from Woren, a Grand Secretary and the
 emperor's tutor, who wrote that "establishing a country rests on valuing propriety and righteousness, not

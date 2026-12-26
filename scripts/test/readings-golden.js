@@ -382,7 +382,17 @@ const approvedUnit4Rewrite = !fromDisk && fs.existsSync(unit4SourcePath)
 // 2026-12-08: main merged into claude/ebook-regional-reading-status-n1uc9j. The pin is now the
 // merge of both sides above: the branch's 5.2, 5.4, 5.5, 5.6, 5.7 and 5.8 fixes plus main's 5.1
 // audit and 5.3 audit sentences. No sentence was written for the merge itself.
-const APPROVED_UNIT5_REWRITE_BLOB = 'd343d0b86fb8cb1fe1a373ad10fbb33bbf82f815';
+// 2026-12-26: an outside accuracy review of 5.4 to 5.10 that Jeff supplied and asked to have
+// evaluated and applied (docs/UNIT-5-ACCURACY-REVIEW-2026-12-26.md has each finding, its source
+// and what was done). In 5.6: a monopoly is one seller, not "one buyer or seller"; the treaties of
+// 1854 (supplies) and 1858 (trade) are told apart; reform and the first state industries are told
+// as happening in the same years, the land tax is dated 1873 and the railway's London loan is
+// named; "Weeks later" now follows the 1894 agreement it refers to, not the 1911 date. In 5.7: the
+// railway companies' own Acts come before the laws of 1855 and 1856; Unilever was agreed in 1929
+// and began on January 1, 1930. In 5.9: the working class "depended mainly on" wages, and some
+// skilled workers owned their tools; the one-earner middle-class home is an ideal. Against the
+// blob d343d0b8 only those sentences in 5.6, 5.7 and 5.9 changed.
+const APPROVED_UNIT5_REWRITE_BLOB = '0635b8962db1004e28e1880ac007d099295eb234';
 const unit5SourcePath = path.join(ROOT, 'scripts', 'lib', 'reading-content', 'unit-5.js');
 const approvedUnit5Rewrite = !fromDisk && fs.existsSync(unit5SourcePath)
   && gitBlobSha(fs.readFileSync(unit5SourcePath, 'utf8')) === APPROVED_UNIT5_REWRITE_BLOB;

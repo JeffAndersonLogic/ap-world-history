@@ -76,7 +76,7 @@ window.BEHISTORICAL_TEACHING = {
         'Middle class: owners, merchants, bankers, professionals, clerks',
         'Rank from money and education, not land or titles',
         '1832 Reform Act: most middle-class men in towns get the vote',
-        'Industrial working class: no land, no tools, lives on wages, employer\'s hours',
+        'Industrial working class: depends mainly on wages; employer\'s mills, machines and hours',
         'Kept going: landed families keep land, titles, power',
         'Lord Salisbury, a marquess, prime minister in 1900'
       ] },
@@ -89,7 +89,7 @@ window.BEHISTORICAL_TEACHING = {
           'Japan, 1900: about 62 percent of private factory workers women'
         ] },
         { name: 'Middle-class families', points: [
-          'One earner enough, so the wife increasingly kept home',
+          'The ideal: one earner, so the wife increasingly kept home; not every family could afford it',
           'Separate spheres: men at work and politics, women at home',
           'Beeton, 1861: the mistress of a house as a commander',
           'Her "domestics" were working-class women',
@@ -122,7 +122,7 @@ window.BEHISTORICAL_TEACHING = {
     vocabulary: [
       { term: 'Social hierarchy', def: 'A ladder of rank: who is on top and who is below.' },
       { term: 'Middle class', def: 'Owners, merchants, bankers, professionals and clerks, whose rank came from money and education.' },
-      { term: 'Industrial working class', def: 'People with no land or tools who lived on wages from mills, mines, docks and workshops.' },
+      { term: 'Industrial working class', def: 'People who depended mainly on wages from mills, mines, docks and workshops that others owned.' },
       { term: 'Wages', def: 'Pay for work, by the hour, day, week or piece.' },
       { term: 'Domestic service', def: 'Work as a maid, cook or other servant in someone else\'s house. The largest job for women in Britain.' },
       { term: 'Separate spheres', def: 'The idea that men belonged in work and politics and women in the home.' },
@@ -349,7 +349,7 @@ window.BEHISTORICAL_TEACHING = {
         right: { name: 'Industrial working class' },
         rows: [
           { label: 'Who', left: 'Factory owners, merchants, bankers, doctors, lawyers, managers, clerks', right: 'Mill, mine, dock and workshop workers' },
-          { label: 'Their place came from', left: 'Money they made, education they paid for', right: 'Wages, with no land and no tools' },
+          { label: 'Their place came from', left: 'Money they made, education they paid for', right: 'The wages an employer paid them' },
           { label: 'A gain', left: 'Most middle-class men in towns win the vote, 1832', right: 'Unions and parties (Topic 5.8)' }
         ]
       },
@@ -358,13 +358,13 @@ window.BEHISTORICAL_TEACHING = {
         keys: [
           'Middle class: owners to clerks',
           'Rank from money and education, not birth',
-          'Working class: no land, no tools, wages',
+          'Working class: depends on wages; employer owns the mill',
           'Hours set by the employer',
           '1832: most middle-class men in towns vote'
         ],
         land: [
           'KC-5.1.VI.A names two new classes. The middle class: factory owners, merchants and bankers, and the people who ran things for them, from engineers, doctors and lawyers to managers and clerks. Their place came from money they made and the education they paid for, not from land or titles.',
-          'The industrial working class: people who owned no land and no tools and lived on the wages they earned in mills, mines, docks and workshops, at the hours the employer set.',
+          'The industrial working class: people who depended mainly on the wages they earned in mills, mines, docks and workshops, at the hours the employer set. Do not say they owned "no tools": the mills and machines were the employer\'s, but some skilled workers owned the tools they brought to work (the Science Museum Group keeps the stamped tool chest of a Manchester railway carpenter, John Henry Hacking, 1880 to 1895).',
           'The Reform Act of 1832 gave the vote, in the boroughs, to men occupying property worth £10 a year: in the National Archives\' words, "in effect most middle-class men gained the vote and some skilled craftsmen." Women were excluded by the act\'s own wording, and most working men stayed out until 1867 and 1884 (5.8\'s Reform Acts).',
           'The working class\'s own gains (unions, the Charter, parties) are 5.8\'s: name them, do not reteach them.'
         ],
@@ -460,7 +460,7 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'Isabella Beeton, The Book of Household Management (London: S. O. Beeton, 1861; first published in monthly parts, 1859 to 1861), chapter I, paragraph 1, word for word. It was written for the wives of middle-class households.',
           'KC-5.1.VI.B, second half: middle-class women, whose families did not have the same economic demands, were increasingly limited to roles in the household or roles focused on child development. Beeton shows the ideal: the home as the wife\'s command.',
-          'Running such a house was real work. Do not let students conclude that middle-class women did nothing.',
+          'Running such a house was real work. Do not let students conclude that middle-class women did nothing, or that every middle-class family lived on one income: not all could afford the ideal, and women ran many Victorian businesses (census-based estimates put them at about 27 to 30 percent of business owners in England and Wales, 1851 to 1911, though that counts women of every class).',
           'Her "domestics" were servants, most of them working-class women: the two halves of the Key Concept meet in one house.',
           'Historians call the idea "separate spheres" (Davidoff and Hall, Family Fortunes, 1987). Others (Vickery, 1993) warn that many women\'s lives never fit it; the CED\'s word "increasingly" makes the same point.'
         ],
@@ -475,7 +475,7 @@ window.BEHISTORICAL_TEACHING = {
       footer: 'The College Board gives the reason for the split: money.',
       template: {
         left: { name: 'Working-class women', items: ['Earn wages for the family', 'Mills, service, piecework', 'Children often earn too'] },
-        right: { name: 'Middle-class women', items: ['Family can live on one earner', 'Increasingly kept to the home', 'Run the house, raise the children'] },
+        right: { name: 'Middle-class women', items: ['The ideal: one earner is enough', 'Increasingly kept to the home', 'Run the house, raise the children'] },
         bothLabel: 'Kept going in both',
         both: ['Paid less than men', 'Fewer rights: a wife\'s property in her husband\'s control until 1870 and 1882']
       },
