@@ -239,7 +239,7 @@
       url: "../assets/images/commons/lamine-senghor-a5855c.jpg",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:Lamine_Senghor.jpg",
       caption: "Lamine Senghor, a veteran from Senegal, at the congress against colonial rule in Brussels, Belgium, February 1927. Printed in the congress's own book, Berlin, 1927. He told the congress: \"It is a lie that slavery has been abolished. It has only been modernized.\"",
-      prompt: "NOTICE his hands and the way he leans. INFER why the people who ran the congress chose this picture for their book. Then read his words. France had outlawed slavery in West Africa in 1905. What do you think he meant by \"modernized\"?",
+      prompt: "NOTICE his hands and the way he leans. INFER why the people who ran the congress chose this picture for their book. Then read his words. In 1905 France had made it a crime to sell or enslave people in West Africa. What do you think he meant by \"modernized\"?",
       alt: "A black and white photograph of a man in a dark suit and tie, seen from the side, leaning forward as if speaking. One hand is a raised fist."
     }
   ];

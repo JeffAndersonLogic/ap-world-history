@@ -112,7 +112,7 @@ window.BEHISTORICAL_TEACHING = {
         "points": [
           "All four governments limited freedom",
           "Germany: foreign radio, People's Court, forced workers. Soviet Union: camps",
-          "Britain: \"enemy aliens\". United States: Japanese Americans",
+          "Britain: people from enemy countries. United States: Japanese Americans",
           "The difference: criticize, go to court, vote. James G. Thompson"
         ]
       },
@@ -149,7 +149,7 @@ window.BEHISTORICAL_TEACHING = {
           "cells": [
             "Drafted women, December 1941",
             "Churchill's speeches, posters, vans in the colonies",
-            "Locked up “enemy aliens”, refugees too"
+            "Locked up people from enemy countries, refugees too"
           ]
         },
         {
@@ -1002,6 +1002,10 @@ window.BEHISTORICAL_TEACHING = {
             "name": "Germany"
           },
           {
+            "id": "AUT",
+            "name": "Austria"
+          },
+          {
             "id": "CZE",
             "name": "Czechoslovakia"
           },
@@ -1070,16 +1074,26 @@ window.BEHISTORICAL_TEACHING = {
             "nodes": [
               {
                 "id": "GER",
-                "x": 18,
-                "y": 14
+                "x": 22,
+                "y": 12
+              },
+              {
+                "id": "AUT",
+                "x": 11,
+                "y": 40
               },
               {
                 "id": "CZE",
-                "x": 20,
-                "y": 42
+                "x": 33,
+                "y": 40
               }
             ],
             "links": [
+              {
+                "from": "GER",
+                "to": "AUT",
+                "type": "plan"
+              },
               {
                 "from": "GER",
                 "to": "CZE",
@@ -1093,8 +1107,8 @@ window.BEHISTORICAL_TEACHING = {
             "nodes": [
               {
                 "id": "POL",
-                "x": 46,
-                "y": 36
+                "x": 57,
+                "y": 38
               },
               {
                 "id": "USR",
@@ -1436,7 +1450,7 @@ window.BEHISTORICAL_TEACHING = {
             "label": "What people heard",
             "priority": "“Comrades! Citizens! **Brothers and sisters!**”",
             "responseLabel": "Notice",
-            "response": "He spoke of **family and country**, not only of communism"
+            "response": "He called it a “**patriotic war**.” That is **nationalism**: pride in your nation"
           },
           {
             "name": "German radio, by about 1942",
@@ -1957,7 +1971,7 @@ window.BEHISTORICAL_TEACHING = {
             "cells": [
               "==Drafted women==, December 1941",
               "Churchill's speeches, ==posters==, vans in the colonies",
-              "Locked up ==“enemy aliens”==, refugees too"
+              "Locked up ==people from enemy countries==, refugees too"
             ]
           },
           {

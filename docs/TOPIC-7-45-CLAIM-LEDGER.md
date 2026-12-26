@@ -80,6 +80,8 @@ model answers (AndersonLogic-OS); **Pic** the new recreations.
 | Slavery ended by decree across French West Africa in 1905 | Deck, EL | Roberts and Klein, *Journal of African History*, 1980 (abstract). | VERIFIED |
 | Burma: tax rates cut from 1931, after the rebellion began in December 1930 | Deck notes | Ian Brown, *A Colonial Economy in Crisis*, 2005, pp. 79 to 80. | VERIFIED |
 | Coffee in 1932 about half its price of early 1929 (10.6 cents, annual average) | BeSurreal | World Bank coffee report, Table 1, Santos 4. | VERIFIED |
+| Thiès settlement: no strikers punished, and the government would look into the demands | F10, LD, Map, Deck | Agreement of 30 September 1938, as printed in *Revue internationale* 147 (internationalism.org): "1) Pas de sanctions ... 4) Examen des revendications." Tambour adds that the governor would not commit himself on court cases; in the slide notes. | VERIFIED |
+| In 1905 a French decree made selling or enslaving people a crime in French West Africa | Evidence Lab, Deck notes | Decree of 12 December 1905, Article 1, in Rossi's article; historians disagree on whether it covered slavery inside households. | NARROWED |
 
 ## Review findings
 
@@ -146,3 +148,14 @@ as an adjacent finding.
 2. The Oil Expropriation Order: wrong Key Concept code, paraphrased objective, extra reasoning skill. The room is 7.4's own page; adjacent finding.
 3. The same room gives an adviser evidence from after the decision (the decree itself, and the gifts of 12 April). Adjacent finding.
 Quotations, captions and credits: none wrong.
+
+### Pass 4, targeted (2026-12-26): one fresh history reviewer
+
+No clear factual error. The five corrected sentences hold, and nine widely repeated figures were checked
+against sources and hold.
+1. "France had outlawed slavery in West Africa in 1905" states a debated legal point as settled. Fixed: the
+   decree made selling or enslaving people a crime.
+2. The reviewer could not confirm the Thiès settlement. The builder found the text of the agreement: the
+   wording stands. Row added above.
+
+The loop is closed: 31, 16, 11 and then 1 defect.

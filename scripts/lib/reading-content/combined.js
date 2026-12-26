@@ -1885,7 +1885,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "Hitler wanted to tear up the treaty, take land in the east and rule over the people there. In public he hid it. In May 1935 he said, \"Germany needs peace and desires peace.\" In November 1937, behind closed doors, he told his top commanders that Germany's problem \"can be solved only by the use of force.\" Building up an army and planning to use it to get what you want is called <span class=\"kt\">militarism</span>. The College Board names several causes of this war, and it puts one word in front of this cause: <strong>especially</strong>."
+            "html": "Hitler wanted to tear up the treaty, take land in the east and rule over the people there. In public he hid it. In May 1935 he said, \"Germany needs peace and desires peace.\" In November 1937, behind closed doors, he told his top commanders that Germany's problem \"can be solved only by the use of force.\" Building up an army and planning to use it to get what you want is called <span class=\"kt\">militarism</span>. The College Board names several causes of this war, and it puts the word <strong>especially</strong> in front of one: the rise of fascist and totalitarian governments. In Germany that rise brought militarism."
           }
         ],
         "callout": {
@@ -1900,11 +1900,11 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "Older empires already had land. Some leaders wanted theirs. Japan was short of coal, iron and farmland, and Manchuria, in China, had all three. Japan's army took it in 1931, and in July 1937 Japan began a full war against China. Some historians say World War II really began there. Italy's leader, Mussolini, wanted a new Roman Empire. He also wanted revenge, because Ethiopia had beaten an Italian army in 1896. In October 1935 Italy invaded Ethiopia, one of the few African countries that Europeans did not rule, and used poison gas. Ethiopia's emperor, Haile Selassie, went to the League of Nations in person and warned it: \"God and history will remember your judgment.\" The League had limited trade with Italy, but it had left out oil. It did not save Ethiopia."
+            "html": "Older empires already had land. Some leaders wanted theirs. Japan was short of coal, iron and farmland, and Manchuria, in China, had all three. Japan's army took it in 1931, and in July 1937 Japan began a full war against China. Some historians say World War II really began there. Italy's leader, Mussolini, wanted a new Roman Empire. He also wanted revenge, because Ethiopia had beaten an Italian army in 1896. In October 1935 Italy invaded Ethiopia, one of the few African countries that Europeans did not rule, and used poison gas. Ethiopia's emperor, Haile Selassie, went to the League of Nations in person in June 1936 and warned it: \"God and history will remember your judgment.\" The League had limited trade with Italy, but it had left out oil. Two weeks after he spoke, even those limits ended."
           },
           {
             "type": "p",
-            "html": "Hitler was watching. In March 1936 he sent soldiers into the Rhineland, and nobody stopped him. In March 1938 he took Austria. In September 1938, at a meeting in Munich, Britain and France agreed to let him have part of Czechoslovakia. The Czechs were not in the room. This was <span class=\"kt\">appeasement</span>, which means giving an aggressive country what it wants in order to avoid a war. The leaders had reasons. They remembered the last war, their armies were not ready, and they had empires to protect. Britain's prime minister, Neville Chamberlain, told a crowd, \"I believe it is peace for our time.\""
+            "html": "Hitler had been watching. In March 1936, while Italy was still fighting in Ethiopia, he sent soldiers into the Rhineland, and nobody stopped him. In March 1938 he took Austria. In September 1938, at a meeting in Munich, Britain and France agreed to let him have part of Czechoslovakia. The Czechs were not in the room. This was <span class=\"kt\">appeasement</span>, which means giving an aggressive country what it wants in order to avoid a war. The leaders had reasons. They remembered the last war, their armies were not ready, and they had empires to protect. Britain's prime minister, Neville Chamberlain, told a crowd, \"I believe it is peace for our time.\""
           },
           {
             "type": "p",
@@ -1931,7 +1931,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "<strong>They tried to win people over.</strong> <span class=\"kt\">Propaganda</span> is information made to get people to think or act a certain way. It came in posters, films, songs and, above all, radio. In May 1941 nearly 54 million Americans listened to one talk by President Franklin D. Roosevelt. By about 1942 some 70 percent of German homes could listen to a radio. In July 1941 Stalin spoke to the Soviet people. His government had spent years teaching communism and had closed thousands of churches. But he opened with words about family: \"Comrades! Citizens! Brothers and sisters!\""
+            "html": "<strong>They tried to win people over.</strong> <span class=\"kt\">Propaganda</span> is information made to get people to think or act a certain way. It came in posters, films, songs and, above all, radio. In May 1941 nearly 54 million Americans listened to one talk by President Franklin D. Roosevelt. By about 1942 some 70 percent of German homes could listen to a radio. In July 1941 Stalin spoke to the Soviet people. His government had spent years teaching communism and had closed thousands of churches. But he opened with words about family: \"Comrades! Citizens! Brothers and sisters!\" He called the fight a \"patriotic war.\" This is <span class=\"kt\">nationalism</span>: pride in your own nation and loyalty to it. Governments on both sides turned it up to get people to fight, work and give."
           },
           {
             "type": "p",
@@ -1954,7 +1954,7 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "Here is where the governments differed most. In Germany it was a crime to listen to a foreign radio station. The punishment was prison, and people who spread what they had heard could be put to death. One Nazi court, the People's Court, sentenced more than 5,000 people to death. By August 1944 about 7.6 million foreigners were working in Germany, most of them by force. In the Soviet Union the government took people's private radios away. A worker who left a war job without permission could get five to eight years in a prison camp."
+            "html": "Here is where the governments differed most. In Germany it was a crime to listen to a foreign radio station. The punishment was prison, and people who spread what they had heard could be put to death. One Nazi court, the People's Court, sentenced more than 5,000 people to death. By August 1944 about 7.6 million foreigners were working in Germany, most of them by force. In the Soviet Union the government took people's private radios away. A worker who left a war job without permission could get five to eight years in a prison camp. Control like this did not end with the war. When Stalin died in 1953, about 2.5 million people were in Soviet prison camps and labor colonies."
           },
           {
             "type": "p",

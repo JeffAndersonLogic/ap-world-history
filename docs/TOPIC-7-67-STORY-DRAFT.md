@@ -99,14 +99,16 @@ who disagreed. It was also **totalitarian**: it tried to control every part of l
 Union under Stalin, which was communist, not fascist. Hitler wanted to break the treaty, take land in
 the east and rule it. He hid it. In May 1935 he told the world, "Germany needs peace and desires peace."
 In November 1937 he told his top commanders behind closed doors that Germany's problem "can be solved
-only by the use of force." This is the cause the College Board puts first: **especially** these governments.
+only by the use of force." This is the cause the College Board marks: **especially** the rise of
+fascist and totalitarian governments, which in Germany brought militarism.
 
 **IV. Land by force, 1931 to 1941.** Old empires had land. Some leaders wanted theirs. Japan was short of
 coal, iron and farmland; Mussolini wanted a new Roman Empire, and revenge for Italy's defeat in 1896. Japan took
 Manchuria in 1931 and began a full war against China in July 1937; some historians say World War II
 began there. Italy invaded Ethiopia in October 1935 and used poison gas. The emperor, Haile Selassie,
 went to the League of Nations himself and warned, "God and history will remember your judgment." The
-League had put a ban on some trade with Italy, but left out oil. By then Italy had won. Hitler was watching. In 1936 he sent troops into the Rhineland, and nobody
+League had put a ban on some trade with Italy, but left out oil. By then Italy had won, and two weeks later
+even the ban ended. Hitler had been watching. In March 1936, while Italy was still fighting, he sent troops into the Rhineland, and nobody
 stopped him. In March 1938 he took Austria. In September 1938, at Munich, Britain and France let him have
 part of Czechoslovakia, without the Czechs in the room. This was **appeasement**: giving an aggressive
 country what it wants, to avoid a war. Its leaders had reasons: memories of the last war, armies that
@@ -125,7 +127,8 @@ government used many of the same tools.
   reach of the German army, and workers started the machines before the roofs were on.
 - **Words and pictures.** Posters, films and, above all, radio. In May 1941 nearly 54 million Americans
   listened to one talk by Roosevelt. In July 1941 Stalin, whose government had closed thousands of
-  churches, did not begin with communism. He began, "Comrades! Citizens! Brothers and sisters!" In
+  churches, did not begin with communism. He began, "Comrades! Citizens! Brothers and sisters!" and called
+  the fight a "patriotic war." That is **nationalism**, turned up on both sides. In
   Germany, by about 1942, some 70 percent of homes could listen to Hitler.
 - **Ideologies.** Fascism told Germans that the nation came before any person ("You are nothing, your nation
   is everything"). Communism had put Soviet factories and farms under the state, so the government could order
@@ -139,7 +142,8 @@ government used many of the same tools.
 station was a crime, punished with prison; spreading what you heard could bring death. A People's Court
 sentenced more than 5,000 people to death. By August 1944 about 7.6 million foreigners were working in
 Germany, most of them by force. In the Soviet Union, leaving a war job without permission meant five to
-eight years in a camp, and the government took away people's private radios. Democracies
+eight years in a camp, and the government took away people's private radios. It did not end
+with the war: when Stalin died in 1953, about 2.5 million people were in Soviet camps and labor colonies. Democracies
 limited freedom too. Britain locked up thousands of "enemy aliens," many of them Jewish refugees from
 Hitler. The United States forced about 120,000 people of Japanese descent from their homes into camps;
 nearly 70,000 were citizens. Black Americans fought in a segregated army. But in Britain and the United

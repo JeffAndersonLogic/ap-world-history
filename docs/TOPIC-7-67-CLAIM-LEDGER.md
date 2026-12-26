@@ -101,6 +101,9 @@ model answers (AndersonLogic-OS); **Pic** the new recreations.
 | Mussolini wanted a new Roman Empire, and revenge for Italy's defeat by Ethiopia in 1896 | F10, LD, Deck | World History Encyclopedia, "Italo-Ethiopian Wars"; several other accounts agree on both motives. | VERIFIED |
 | Nazi slogan: "Du bist nichts, dein Volk ist alles" ("You are nothing, your nation is everything") | F10, Deck | Buchenwald Memorial teaching materials; German Historical Museum (LeMO), "Volksgemeinschaft". "Volk" is people or nation. | VERIFIED |
 | Soviet factories and farms were already under state control when the war began | F10, LD, Deck | The Five-Year Plans and collective farms, 7.4 (KC-6.3.I.A.i). | VERIFIED |
+| Stalin, 3 July 1941, called the fight a "patriotic war"; nationalism was turned up on both sides | F10, LD, Deck | Marxists.org, 1941 text: "in this patriotic war against German fascism"; the CED: "intensified forms of nationalism". | VERIFIED |
+| Two weeks after the speech of 30 June 1936 the League's trade limits on Italy ended | F10, Source intro | The Assembly acted on 4 July and sanctions ended on 15 July 1936 (EBSCO Research Starters; *Proceedings*, September 1936). | VERIFIED |
+| When Stalin died in 1953, about 2.5 million people were in Soviet prison camps and labor colonies | F10, LD | Beria's report of 26 March 1953: 2,526,402; archival totals 2.4 to 2.6 million (Applebaum; Wikipedia, "Gulag"). | VERIFIED |
 
 ## Review findings
 
@@ -130,3 +133,14 @@ model answers (AndersonLogic-OS); **Pic** the new recreations.
 The reviewer could not open Holbrook (1985) for the Gold Coast vans; the builder's own row records what it says.
 
 **Builder's own finding:** "Bombers could reach any city" (slide 25, story) was too strong. Fixed: cities far from the front.
+
+### Pass 2 (2026-12-26): two fresh reviewers
+
+**Page (7), all fixed:**
+1. "Intensified forms of nationalism" and "and beyond" (KC-6.2.IV.A.ii) were on the band and not taught. Now in the reading, cards 5 and 6, and the radio slide.
+2. "Especially" was attached to militarism. The College Board attaches it to the rise of fascist and totalitarian regimes. Fixed in the reading, card 3 and the story.
+3. The Primary Source asked how the League answered, and the page did not say. The introduction and the reading now do. The Rhineland now comes before the speech in time ("had been watching").
+4. Slide 11's drawing left out Austria. Added.
+5. The map question's answer was printed in order in the key. New question.
+6. "Enemy aliens" was never explained. Replaced by "people from enemy countries".
+7. Five hard words in the Primary Source and the Skill Builder now have meanings beside them.

@@ -1588,7 +1588,7 @@ window.BEHISTORICAL_TEACHING = {
           "The picture is an AI reconstruction, not a photograph: delegates listening in a hall in Brussels in February 1927. The figures are invented people. It is a scene, not evidence. A real photograph of Senghor speaking is an Evidence Lab card.",
           "Lamine Senghor had fought for France in the First World War and been gassed. He died in November 1927, a few months after this speech.",
           "People from India, China, Africa, the Middle East and Latin America came to the same hall. Resistance in one empire was starting to talk to resistance in another.",
-          "France ended slavery in its older colonies in 1848, and by decree across French West Africa only in 1905, when Senghor was a boy or a teenager. After that, colonial governments still forced people to work on roads and railways. The English words are a translation printed in 1927."
+          "France ended slavery in its older colonies in 1848. Only in 1905 did a decree make selling or enslaving people a crime across French West Africa, when Senghor was a boy or a teenager. After that, colonial governments still forced people to work on roads and railways. The English words are a translation printed in 1927."
         ],
         "ask": "Why did it matter that the speaker was a veteran?",
         "listenFor": "He had fought for France, so France could not easily say he was its enemy."
@@ -1631,7 +1631,7 @@ window.BEHISTORICAL_TEACHING = {
         "land": [
           "Both pictures are AI reconstructions, not photographs. They are scenes, not evidence.",
           "Lomé is where the two topics meet. The Depression cut the colony's income, so the French governor raised taxes, some of them on market women. In January 1933 thousands of people, most of them women, marched. The increases were suspended. Soldiers were brought in afterward, and people were killed in February; sources disagree on how many.",
-          "In September 1938 railway workers at Thiès went on strike. They had been asking for better pay, and the strike began when one of their leaders, Cheikh Diack, was ordered to another post. Soldiers opened fire and killed at least six of them. Counts differ: one study gives six dead and about 90 people hurt; the historian Iba Der Thiam counts seven dead and 125 hurt. Within days there was a deal: no striker would be punished, and the government would look into the demands. Some accounts say pay was raised too.",
+          "In September 1938 railway workers at Thiès went on strike. They had been asking for better pay, and the strike began when one of their leaders, Cheikh Diack, was ordered to another post. Soldiers opened fire and killed at least six of them. Counts differ: one study gives six dead and about 90 people hurt; the historian Iba Der Thiam counts seven dead and 125 hurt. Within days there was a deal: no striker would be punished, and the government would look into the demands. Some accounts say pay was raised too, and one says the governor would promise nothing about court cases.",
           "These are the CED's \"West African resistance (strikes/congresses) to French rule.\""
         ],
         "ask": "How did the Great Depression reach a market in Lomé?",

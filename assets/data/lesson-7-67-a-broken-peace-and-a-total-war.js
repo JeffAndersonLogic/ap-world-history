@@ -162,7 +162,7 @@ window.BEHISTORICAL_LESSON = {
           "Hitler was not voted into office as head of the government. On **30 January 1933** the president **appointed** him, because the men around the president thought they could control him.",
           "In six months he had suspended basic rights, made laws without parliament and banned every other party.",
           "Germany was now **fascist**, like Italy under Mussolini: one leader, one party, the nation above every person's rights. It was also **totalitarian**: it tried to control every part of life. So did the Soviet Union under Stalin, which was communist, not fascist.",
-          "In public Hitler spoke of peace. In private, in November 1937, he told his commanders that Germany's problem could be solved \"only by the use of force.\" This is **militarism**, and it is the cause the College Board marks with the word **especially**."
+          "In public Hitler spoke of peace. In private, in November 1937, he told his commanders that Germany's problem could be solved \"only by the use of force.\" This is **militarism**. The College Board puts the word **especially** in front of one cause: the rise of fascist and totalitarian governments like this one."
         ],
         image: {
           title: "Nuremberg, 1935",
@@ -192,6 +192,7 @@ window.BEHISTORICAL_LESSON = {
           "**Total war** means that a government uses all its people and resources to fight, and that enemy civilians become targets too.",
           "**Work:** Britain began to draft women in December 1941. American car factories switched to war goods in February 1942. The Soviet Union moved about 1,500 large factories east, away from the German army.",
           "**Words and pictures:** posters, films and radio. Nearly 54 million Americans heard one talk by Roosevelt in May 1941. By about 1942 some 70 percent of German homes could listen to a radio.",
+          "**Nationalism**, pride in your own nation and loyalty to it, was turned up on both sides. Stalin, a communist, called the fight a \"patriotic war.\"",
           "**Ideologies:** fascism told Germans that the nation came before any person. Communism had put Soviet factories and farms under the state, so it could order all of them into the war.",
           "**Colonies:** Britain's Indian Army grew to about 2.5 million, and more than 500,000 Africans served in British forces. Colonial governments also forced people to work, and in Bengal a famine tied to the war killed about 2 to 3 million people."
         ],
@@ -206,7 +207,7 @@ window.BEHISTORICAL_LESSON = {
         title: "What You Were Not Allowed to Say",
         bullets: [
           "**Germany:** listening to a foreign radio station was a crime. The **People's Court** sentenced more than 5,000 people to death. By August 1944 about 7.6 million foreigners worked in Germany, most of them by force.",
-          "**Soviet Union:** the government took away private radios. Leaving a war job without permission could mean five to eight years in a camp.",
+          "**Soviet Union:** the government took away private radios. Leaving a war job without permission could mean five to eight years in a camp. When Stalin died in 1953, about 2.5 million people were still in its camps and labor colonies.",
           "**Britain** locked up thousands of people from enemy countries, many of them Jewish refugees. **The United States** forced about 120,000 people of Japanese descent into camps; nearly 70,000 were citizens.",
           "The difference: in Britain and the United States people could still criticize the government, go to court and vote it out.",
           "Nazi Germany also murdered six million Jewish people. That was not a way of fighting. It is the **Holocaust**, and Topic 7.8 is about it."
@@ -242,7 +243,7 @@ window.BEHISTORICAL_LESSON = {
     sourceUrl: "../assets/images/instructional-maps/topic-7-67.svg",
     caption: "BeHistorical reference map. Shaded regions are approximate, and only some of the countries in the war are shown.",
     intro: "The gold countries took land by force in the 1930s. The green countries were fighting Germany by the end of 1941. The dots mark places in the story.",
-    prompt: "Put these places in order by date: Mukden, Addis Ababa, Munich, Warsaw, Pearl Harbor. Then look at how far apart they are. What does the map show about why this is called a world war?"
+    prompt: "Read the dates on the map. Which places had already been invaded before Germany invaded Poland in September 1939? Then look at how far apart all the places are. What does the map show about why this is called a world war?"
   },
   first10: {
     title: "First & 10: A Broken Peace and a Total War",
@@ -257,7 +258,7 @@ window.BEHISTORICAL_LESSON = {
   },
   primarySource: {
     title: "Primary Source: An Emperor Warns the World, 1936",
-    intro: "On 30 June 1936 Emperor Haile Selassie of Ethiopia spoke to the League of Nations in Geneva, Switzerland. Italy had invaded his country in October 1935, and Italian troops had entered his capital, Addis Ababa, in May 1936. The League had limited trade with Italy, but not in oil, and its strongest members were now ready to stop even that. He spoke in Amharic, a language of Ethiopia; this is an English translation (published by BlackPast). An ellipsis marks words left out. Some words to know: “aggression” means attacking another country; the “Covenant” is the League's set of rules, which promised that members would protect each other; “impunity” means without being punished; “drenched” means soaked.",
+    intro: "On 30 June 1936 Emperor Haile Selassie of Ethiopia spoke to the League of Nations in Geneva, Switzerland. Italy had invaded his country in October 1935, and Italian troops had entered his capital, Addis Ababa, in May 1936. The League had limited trade with Italy, but not in oil, and its strongest members were now ready to stop even that. Two weeks after he spoke, the limits ended. He spoke in Amharic, a language of Ethiopia; this is an English translation (published by BlackPast). An ellipsis marks words left out. Some words to know: “aggression” means attacking another country; the “Covenant” is the League's set of rules, which promised that members would protect each other; “impunity” means without being punished; “drenched” means soaked; a “precedent” is an earlier example; “vaporize” means to turn into a fine mist; “collective security” means that all members protect each one; “integrity” here means keeping all of your land.",
     text: "I, Haile Selassie I, Emperor of Ethiopia, am here today to claim that justice which is due to my people, and the assistance promised to it eight months ago ... There is no precedent for a Head of State himself speaking in this assembly. ... Special sprayers were installed on board aircraft so that they could vaporize, over vast areas of territory, a fine, death-dealing rain. ... soldiers, women, children, cattle, rivers, lakes and pastures were drenched continually with this deadly rain. ... It is not merely a question of the settlement of Italian aggression. ... It is collective security: it is the very existence of the League of Nations. ... It is the value of promises made to small States that their integrity and their independence shall be respected and ensured. ... Should it happen that a strong Government finds it may with impunity destroy a weak people, then the hour strikes for that weak people to appeal to the League of Nations to give its judgment in all freedom. God and history will remember your judgment.",
     questions: [
       "Situation: What had already happened to Ethiopia when he gave this speech? Why does that matter for how you read it?",
