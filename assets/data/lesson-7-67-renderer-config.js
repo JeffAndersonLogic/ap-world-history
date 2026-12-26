@@ -201,7 +201,7 @@ lesson.images = [
     title: "“Peace for Our Time,” 30 September 1938",
     url: "../assets/images/commons/munichagreement-025cfc.jpg",
     sourceUrl: "https://commons.wikimedia.org/wiki/File:MunichAgreement.jpg",
-    caption: "Britain's prime minister, Neville Chamberlain, back from Munich, at Heston airport near London. He holds up a paper that he and Hitler had signed that morning. It said that their two peoples wished never to go to war with one another again. He spoke the words in the title later that day, outside his house.",
+    caption: "Britain's prime minister, Neville Chamberlain, back from Munich, at Heston airport near London. He holds up a paper that he and Hitler had signed that morning. It said that their two peoples wished never to go to war with one another again. He spoke the words in the title later that day, from a window of his house in London.",
     prompt: "NOTICE the size of the crowd, the microphones, and what he is holding up. INFER what the people there hoped the paper meant. Less than six months later Hitler took Prague. What can this photograph not tell you about whether everyone in Britain agreed?",
     alt: "A black-and-white photograph of a very large crowd of people in hats around an airplane. In the middle a man in a dark coat stands at a group of microphones and holds up a sheet of paper."
   },

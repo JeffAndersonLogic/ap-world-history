@@ -97,7 +97,7 @@ parliament. By July the Nazi Party was the only legal party. Germany was now **f
 under Mussolini: one leader, one party, the nation above every person's rights, and force for anyone
 who disagreed. It was also **totalitarian**: it tried to control every part of life. So was the Soviet
 Union under Stalin, which was communist, not fascist. Hitler wanted to break the treaty, take land in
-the east and rule it, and he had said so for years. What he hid was that he was ready to use force. In May 1935 he told the world, "Germany needs peace and desires peace."
+the east and rule it, and he had said so for years. Once in power, he hid that he was ready to use force. In May 1935 he told the world, "Germany needs peace and desires peace."
 In November 1937 he told his top commanders behind closed doors that Germany's problem "can be solved
 only by the use of force." This is the cause the College Board marks: **especially** the rise of
 fascist and totalitarian governments, which in Germany brought militarism.

@@ -177,3 +177,10 @@ The reviewer could not open Holbrook (1985) for the Gold Coast vans; the builder
 8. Card 5's caption: the shells are all around her. Fixed.
 9. "Art" (KC-6.2.IV.A.ii) was only on the band. Fixed in the reading and card 5.
 10. "Bring people with them" was an idiom. Fixed.
+
+**History (3), all fixed:**
+1. "Vote it out" was wrong for wartime Britain. Already corrected from page finding 1.
+2. "What he hid in public was that he was ready to use force": *Mein Kampf* had said so in the 1920s. Now: once
+   he was in power, he hid it.
+3. Chamberlain spoke the words from a window of Number 10, not outside it (GOV.UK). Caption fixed.
+Fourteen widely repeated figures were checked, with no defect found.

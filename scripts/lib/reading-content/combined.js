@@ -1885,7 +1885,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "Hitler wanted to tear up the treaty, take land in the east and rule over the people there. He had said so for years. What he hid in public was that he was ready to use force to get it. In May 1935 he said, \"Germany needs peace and desires peace.\" In November 1937, behind closed doors, he told his top commanders that Germany's problem \"can be solved only by the use of force.\" Building up an army and planning to use it to get what you want is called <span class=\"kt\">militarism</span>. The College Board names several causes of this war, and it puts the word <strong>especially</strong> in front of one: the rise of fascist and totalitarian governments. In Germany that rise brought militarism."
+            "html": "Hitler wanted to tear up the treaty, take land in the east and rule over the people there. He had said so for years. But once he was in power, he hid in public that he was ready to use force to get it. In May 1935 he said, \"Germany needs peace and desires peace.\" In November 1937, behind closed doors, he told his top commanders that Germany's problem \"can be solved only by the use of force.\" Building up an army and planning to use it to get what you want is called <span class=\"kt\">militarism</span>. The College Board names several causes of this war, and it puts the word <strong>especially</strong> in front of one: the rise of fascist and totalitarian governments. In Germany that rise brought militarism."
           }
         ],
         "callout": {
