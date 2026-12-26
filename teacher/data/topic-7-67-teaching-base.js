@@ -388,7 +388,7 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       "id": "totalwar",
-      "label": "“The front line runs through the factories.”",
+      "label": "So where is the front line?",
       "minutes": 1,
       "slide": 15,
       "range": "35-36",
@@ -465,7 +465,7 @@ window.BEHISTORICAL_TEACHING = {
       "slide": 23,
       "range": "46-48",
       "teacher": "Slow down; these are people",
-      "students": "What is getting smaller as you go down, and what is not?"
+      "students": "What gets smaller from left to right, and what does not?"
     },
     {
       "id": "why",
@@ -1016,12 +1016,12 @@ window.BEHISTORICAL_TEACHING = {
               {
                 "id": "JPN",
                 "x": 88,
-                "y": 40
+                "y": 50
               },
               {
                 "id": "CHN",
-                "x": 66,
-                "y": 52
+                "x": 68,
+                "y": 62
               }
             ],
             "links": [
@@ -1039,11 +1039,11 @@ window.BEHISTORICAL_TEACHING = {
               {
                 "id": "ITA",
                 "x": 20,
-                "y": 58
+                "y": 66
               },
               {
                 "id": "ETH",
-                "x": 38,
+                "x": 44,
                 "y": 88
               }
             ],
@@ -1061,13 +1061,13 @@ window.BEHISTORICAL_TEACHING = {
             "nodes": [
               {
                 "id": "GER",
-                "x": 16,
-                "y": 20
+                "x": 18,
+                "y": 14
               },
               {
                 "id": "CZE",
-                "x": 36,
-                "y": 36
+                "x": 20,
+                "y": 42
               }
             ],
             "links": [
@@ -1084,13 +1084,13 @@ window.BEHISTORICAL_TEACHING = {
             "nodes": [
               {
                 "id": "POL",
-                "x": 44,
-                "y": 14
+                "x": 46,
+                "y": 36
               },
               {
                 "id": "USR",
-                "x": 70,
-                "y": 16
+                "x": 76,
+                "y": 14
               }
             ],
             "links": [
@@ -1285,7 +1285,7 @@ window.BEHISTORICAL_TEACHING = {
       "kind": "cine-quote",
       "eyebrow": "V · Everyone Into the War",
       "kc": "KC-6.2.IV.A.ii",
-      "title": "“The front line runs through the factories.”",
+      "title": "So where is the front line?",
       "template": {
         "side": "right",
         "quote": "The front line runs through the factories. The workmen are soldiers with different weapons but the same courage.",
@@ -1697,33 +1697,34 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       "phase": "raids",
-      "kind": "scale-ladder",
+      "kind": "cause-chain",
       "eyebrow": "VII · New Weapons, More Dead",
       "kc": "KC-6.1.III.C.ii",
       "title": "From months, to days, to one night, to one bomb.",
       "footer": "**Fire-bombing** used bombs made to start huge fires. The **atomic bomb** did it with a single plane.",
       "template": {
-        "levels": [
+        "steps": [
           {
-            "label": "Britain, 1940 to 1941",
-            "change": "Eight months of raids",
-            "connection": "More than **43,000** people killed."
+            "label": "Eight months",
+            "text": "Britain, 1940 to 1941. More than **43,000** people killed."
           },
           {
-            "label": "Hamburg, July 1943",
-            "change": "A few nights of fire",
-            "connection": "About **35,000 to 40,000** killed."
+            "label": "A few nights",
+            "text": "Hamburg, July 1943. Firestorm. About **35,000 to 40,000** killed."
           },
           {
-            "label": "Tokyo, March 1945",
-            "change": "One night of fire",
-            "connection": "About **100,000** killed."
+            "label": "One night",
+            "text": "Tokyo, March 1945. Fire bombs. About **100,000** killed."
           },
           {
-            "label": "Hiroshima, 6 August 1945",
-            "change": "One plane, one bomb",
-            "connection": "**70,000 to 140,000** dead by the end of the year."
+            "label": "One bomb",
+            "text": "Hiroshima, 6 August 1945. **70,000 to 140,000** dead by the end of the year."
           }
+        ],
+        "links": [
+          "less time",
+          "less time",
+          "one plane"
         ]
       },
       "notes": {
@@ -1736,12 +1737,12 @@ window.BEHISTORICAL_TEACHING = {
           "Ranges: records burned with the cities"
         ],
         "land": [
-          "Slow down here. Read the middle column first: the time gets shorter each time. Then read the right column.",
+          "Slow down here. Read the four headings first: the time gets shorter each time. Then read the numbers.",
           "German raids killed more than 43,000 people in Britain. British and American raids burned Hamburg in July 1943. American planes burned Tokyo on the night of 9 to 10 March 1945. On 6 August 1945 one American plane dropped one atomic bomb on Hiroshima, and on 9 August another on Nagasaki, where 40,000 to 70,000 people died.",
           "The numbers are ranges because records and whole families were burned together, and with the atomic bombs people went on dying for months.",
           "If students ask whether the bombs ended the war: Japan surrendered days later, and the Soviet Union had also just attacked Japan. Historians still debate how much each one mattered."
         ],
-        "ask": "What is getting smaller as you go down, and what is not?",
+        "ask": "What gets smaller from left to right, and what does not?",
         "listenFor": "The time and the number of planes get smaller. The number of dead does not.",
         "avoid": "Avoid saying the atomic bombs killed far more people than any other raid. Tokyo's toll was in the same range."
       }
@@ -1986,9 +1987,7 @@ window.BEHISTORICAL_TEACHING = {
           "Soviet Union",
           "radio",
           "posters",
-          "factory work",
           "criticize the government",
-          "vote",
           "sent to prison"
         ],
         "prompt": "Add one real fact for each half of your sentence. Then use your chart only to check."

@@ -302,12 +302,12 @@ window.BEHISTORICAL_STUDENT_DECK = {
               {
                 "id": "JPN",
                 "x": 88,
-                "y": 40
+                "y": 50
               },
               {
                 "id": "CHN",
-                "x": 66,
-                "y": 52
+                "x": 68,
+                "y": 62
               }
             ],
             "links": [
@@ -325,11 +325,11 @@ window.BEHISTORICAL_STUDENT_DECK = {
               {
                 "id": "ITA",
                 "x": 20,
-                "y": 58
+                "y": 66
               },
               {
                 "id": "ETH",
-                "x": 38,
+                "x": 44,
                 "y": 88
               }
             ],
@@ -347,13 +347,13 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "nodes": [
               {
                 "id": "GER",
-                "x": 16,
-                "y": 20
+                "x": 18,
+                "y": 14
               },
               {
                 "id": "CZE",
-                "x": 36,
-                "y": 36
+                "x": 20,
+                "y": 42
               }
             ],
             "links": [
@@ -370,13 +370,13 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "nodes": [
               {
                 "id": "POL",
-                "x": 44,
-                "y": 14
+                "x": 46,
+                "y": 36
               },
               {
                 "id": "USR",
-                "x": 70,
-                "y": 16
+                "x": 76,
+                "y": 14
               }
             ],
             "links": [
@@ -502,7 +502,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
     {
       "kind": "cine-quote",
       "eyebrow": "V · Everyone Into the War",
-      "title": "“The front line runs through the factories.”",
+      "title": "So where is the front line?",
       "kc": "KC-6.2.IV.A.ii",
       "template": {
         "side": "right",
@@ -666,8 +666,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "visual": {
           "ai": true,
           "url": "../assets/images/topics/7-67/recreation-gold-coast-cinema-van-1941.jpg",
-          "alt": "A historical reconstruction, AI-generated: a village in the Gold Coast, now Ghana, at sunset in 1941: an old man in bright woven cloth sits on a carved stool, a man in a white shirt speaks to people beside a white screen, a woman holds a baby, a farmer leans on a hoe, two children sit on the ground, a woman in blue cloth folds her arms, and a dark green van with a loudspeaker is parked under a tree",
-          "position": "62% 50%"
+          "alt": "A historical reconstruction, AI-generated: an open space in a village in the Gold Coast, now Ghana, at sunset in 1941: a white cloth screen hangs between two poles beside a dark green van with a loudspeaker on its roof, an old man in bright woven cloth sits on a carved stool, and a man in a white shirt speaks with his hands to people who have gathered",
+          "position": "22% 50%"
         }
       }
     },
@@ -802,33 +802,34 @@ window.BEHISTORICAL_STUDENT_DECK = {
       }
     },
     {
-      "kind": "scale-ladder",
+      "kind": "cause-chain",
       "eyebrow": "VII · New Weapons, More Dead",
       "title": "From months, to days, to one night, to one bomb.",
       "footer": "**Fire-bombing** used bombs made to start huge fires. The **atomic bomb** did it with a single plane.",
       "kc": "KC-6.1.III.C.ii",
       "template": {
-        "levels": [
+        "steps": [
           {
-            "label": "Britain, 1940 to 1941",
-            "change": "Eight months of raids",
-            "connection": "More than **43,000** people killed."
+            "label": "Eight months",
+            "text": "Britain, 1940 to 1941. More than **43,000** people killed."
           },
           {
-            "label": "Hamburg, July 1943",
-            "change": "A few nights of fire",
-            "connection": "About **35,000 to 40,000** killed."
+            "label": "A few nights",
+            "text": "Hamburg, July 1943. Firestorm. About **35,000 to 40,000** killed."
           },
           {
-            "label": "Tokyo, March 1945",
-            "change": "One night of fire",
-            "connection": "About **100,000** killed."
+            "label": "One night",
+            "text": "Tokyo, March 1945. Fire bombs. About **100,000** killed."
           },
           {
-            "label": "Hiroshima, 6 August 1945",
-            "change": "One plane, one bomb",
-            "connection": "**70,000 to 140,000** dead by the end of the year."
+            "label": "One bomb",
+            "text": "Hiroshima, 6 August 1945. **70,000 to 140,000** dead by the end of the year."
           }
+        ],
+        "links": [
+          "less time",
+          "less time",
+          "one plane"
         ]
       }
     },
@@ -998,9 +999,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "Soviet Union",
           "radio",
           "posters",
-          "factory work",
           "criticize the government",
-          "vote",
           "sent to prison"
         ],
         "prompt": "Add one real fact for each half of your sentence. Then use your chart only to check."

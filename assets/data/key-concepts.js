@@ -1279,11 +1279,11 @@ window.BEHISTORICAL_KEY_CONCEPTS = {
     },
     {
       "code": "KC-6.2.IV.A.ii",
-      "text": "World War II was a total war. Governments used a variety of strategies, including political propaganda, art, media, and intensified forms of nationalism, to mobilize populations (both in the home countries and the colonies or former colonies) for the purpose of waging war. Governments used ideologies, including fascism and communism to mobilize all of their state's resources for war and, in the case of totalitarian states, to repress basic freedoms and dominate many aspects of daily life during the course of the conflicts and beyond."
+      "text": "World War II was a total war. Governments used a variety of strategies, including political propaganda, art, media, and intensified forms of nationalism, to mobilize populations (both in the home countries and the colonies or former colonies) for the purpose of waging war. Governments used ideologies, including fascism and communism to mobilize all of their state’s resources for war and, in the case of totalitarian states, to repress basic freedoms and dominate many aspects of daily life during the course of the conflicts and beyond."
     },
     {
       "code": "KC-6.1.III.C.ii",
-      "text": "New military technology and new tactics, including the atomic bomb, fire-bombing, and the waging of \"total war\" led to increased levels of wartime casualties."
+      "text": "New military technology and new tactics, including the atomic bomb, fire-bombing, and the waging of “total war” led to increased levels of wartime casualties."
     }
   ],
   "8.1": [
