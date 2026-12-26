@@ -1878,6 +1878,9 @@ const KINDS={
    the deck on the page. A slide with no `kc` comes back untouched. */
 
 const KC_TWO_LINES=250;
+/* Past this a sentence runs to five lines. Only KC-6.2.IV.A.ii (Topic 7.7, 539
+   characters) is this long; the next longest, 458, fits the three-line band. */
+const KC_FOUR_LINES=480;
 function deckTopic(){
   if(typeof window==='undefined')return '';
   const d=window.BEHISTORICAL_TEACHING||window.BEHISTORICAL_STUDENT_DECK;
@@ -1897,8 +1900,8 @@ function keyConcept(code,topic){
    between two slides that both carry a band. Three lines only when some KC on
    this deck needs them. */
 function bandLines(topic){
-  const long=deckSlides().some(x=>{const k=x&&x.kc&&keyConcept(x.kc,topic);return k&&k.text.length>KC_TWO_LINES;});
-  return long?3:2;
+  const longest=deckSlides().reduce((n,x)=>{const k=x&&x.kc&&keyConcept(x.kc,topic);return Math.max(n,k?k.text.length:0);},0);
+  return longest>KC_FOUR_LINES?5:longest>KC_TWO_LINES?3:2;
 }
 function withKeyConcept(s,html){
   if(!s||typeof s.kc!=='string'||!s.kc)return html;
@@ -3901,6 +3904,7 @@ const MOTION_CSS=`
 const KC_CSS=`
 .bhkc{--u:calc(min(100cqw,177.7778cqh)/1280);--bhkc-h:64u;--bhkc-k:.91111;position:absolute;inset:0;container-type:size;background:#030404;overflow:hidden}
 .bhkc.bhkc-l3{--bhkc-h:88u;--bhkc-k:.87778}
+.bhkc.bhkc-l5{--bhkc-h:120u;--bhkc-k:.83333}
 .bhkc-band{position:absolute;left:0;right:0;top:0;height:var(--bhkc-h);display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:20u;align-items:center;padding:0 max(40u,calc((100cqw - 1280*var(--u))/2 + 40u));background:#07090a;border-bottom:1.5u solid #364044;text-align:left}
 .bhkc-code{font:900 13u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.16em;text-transform:none;color:#c9a46a;white-space:nowrap}
 .bhkc-text{font:400 16u/1.36 'Libre Baskerville',Georgia,serif;color:#ddd6ca;letter-spacing:0;text-shadow:none;overflow-wrap:break-word}

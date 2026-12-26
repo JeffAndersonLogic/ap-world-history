@@ -1522,5 +1522,519 @@ module.exports = {
     },
     "lessonFile": "",
     "padQuestionNumbers": true
+  },
+  "7.45": {
+    "topicKey": "7.45",
+    "title": "Crisis and Control Between the Wars",
+    "sourceFile": "first-and-10-topic-7-45-crisis-and-control-between-the-wars.html",
+    "unitDir": "unit-7",
+    "moduleBadge": "Module 02",
+    "moduleName": "First &amp; 10 Reading",
+    "readingEyebrow": "First &amp; 10 Reading",
+    "supportHeadings": {
+      "before": "The Story to Hold Onto",
+      "target": "Question for Today"
+    },
+    "showFooter": true,
+    "showFooterNote": false,
+    "titleHtml": "Crisis and Control <em>Between the Wars</em>",
+    "deck": "The First World War ended in 1918 and the Second began in 1939. In the years between, empires held on, the world economy crashed, and governments took charge as never before in peacetime. One word runs under all of it: control. Who had it, over what, and who pushed back?",
+    "skillTags": [
+      "Comparison",
+      "Continuity and Change",
+      "Sourcing"
+    ],
+    "supportCards": {
+      "beforeYouRead": "<strong>Empires held on, and some grew. The economy crashed. Governments took charge. People pushed back.</strong> As you read, keep a control chart with five rows: United States, Italy, Brazil, Mexico, Soviet Union. Give it three columns: who ruled, what it took charge of, and who was left out or paid the price. Leave space under it for a map row.",
+      "readingTarget": "How did governments answer economic crisis after 1900, and what changed and what stayed the same in who ruled whose land?"
+    },
+    "vocabulary": [
+      "Mandate",
+      "League of Nations",
+      "Great Depression",
+      "New Deal",
+      "Fascism",
+      "Corporation",
+      "Expropriation",
+      "Five-Year Plan",
+      "Collective Farm",
+      "Manchukuo",
+      "Indian National Congress",
+      "Strike"
+    ],
+    "sections": [
+      {
+        "number": "1",
+        "label": "The Peace, 1919",
+        "heading": "Whose Land Is It?",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "Early in the morning of 6 April 1930, on a beach in western India, Mohandas Gandhi bent down and picked up a lump of salty mud. That was a crime. India was a British colony, and under British law Indians could not collect or sell their own salt. The government controlled it, and taxed it. One handful of mud raised two of the biggest questions of the years between the wars. <strong>How much should a government control what people make, buy and sell? And who gets to rule whose land?</strong>"
+          },
+          {
+            "type": "p",
+            "html": "Start with the land. By the end of the First World War four empires had broken: the German, Austro-Hungarian, Russian and Ottoman. But the empires of the winners held on. In 1919 Britain still ruled India, France still ruled much of West Africa, and Japan still ruled Korea and Taiwan. That is the main thing to remember about these years: most colonies stayed colonies."
+          },
+          {
+            "type": "p",
+            "html": "Some empires even grew. Germany had to give up its colonies, and the Ottoman Empire lost its Arab lands. The winners divided these places among themselves and called them <span class=\"kt\">mandates</span>. A mandate was land ruled by a stronger country, which was supposed to report to a new organization, the <span class=\"kt\">League of Nations</span>. For the Arab lands, the promise was that the people would one day stand alone. The League's own rules called the well-being of these peoples \"a sacred trust of civilisation.\" France took most of Cameroon and Togo, and also Syria and Lebanon. Britain took most of German East Africa and called it Tanganyika, and also took Palestine and Iraq. Japan took Germany's islands in the North Pacific."
+          },
+          {
+            "type": "p",
+            "html": "The people who lived there were given no vote on it. In July 1919 a congress of Syrians met in Damascus. It wrote that Arabs were \"by no means less developed\" than peoples in Europe had been when they won their independence, and it asked for \"absolutely complete political independence.\" The winners gave Syria to France anyway, and in July 1920 a French army defeated the Syrians outside Damascus and marched in. Most of the mandates changed hands without a new war, through the agreements that ended the last one. That is land gained <strong>by treaty settlement</strong>."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Sourcing",
+          "raw": "<p><strong>Ask who wrote the kind words.</strong> \"A sacred trust\" sounds generous. Before you believe a promise, ask who made it, who was in the room, and what they stood to gain. Then look for someone who was not in the room.</p>"
+        }
+      },
+      {
+        "number": "2",
+        "label": "The Crash, 1929",
+        "heading": "Too Big to Fix Alone",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "Now the other question, control of the economy. During the war, governments had run railways, set prices and rationed food. When peace came, many of them handed the controls back. But people had now seen what a government could do."
+          },
+          {
+            "type": "p",
+            "html": "Then came the <span class=\"kt\">Great Depression</span>, the worst economic crisis of the century. In the 1920s American banks and investors had lent heavily abroad, above all to Germany. The lending slowed, and in October 1929 prices on the New York stock market collapsed. The crash was only the start. Over the next few years about 9,000 American banks failed. Loans dried up. Countries put taxes on each other's goods to protect their own factories, which left everyone selling less."
+          },
+          {
+            "type": "p",
+            "html": "It spread because the world was tied together by trade. Between 1929 and 1933 the value of world trade fell by about two-thirds. In the United States about one worker in four had no job. In Germany about six million people were out of work. Farmers who grew crops to sell abroad were hit just as hard: in Burma the price of rice fell by about half in a year, and coffee from Brazil fell from about 22 cents a pound to about 8."
+          },
+          {
+            "type": "p",
+            "html": "A crisis this big could not be fixed by one family, one factory or one bank. People looked to their governments."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Contextualization",
+          "raw": "<p><strong>Two causes, in order.</strong> The College Board says governments did more <em>following World War I and the onset of the Great Depression</em>. This section shows both. What had governments already learned to do during the war? What did the Depression add?</p>"
+        }
+      },
+      {
+        "number": "3",
+        "label": "Taking Charge",
+        "heading": "Four Governments, Four Ways",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "Governments began to take a more active part in economic life. They did not all do the same thing."
+          },
+          {
+            "type": "p",
+            "html": "<strong>The United States, a democracy.</strong> From 1933 President Franklin D. Roosevelt's <span class=\"kt\">New Deal</span> spent government money on jobs building roads, dams and schools. It set new rules for banks, and in 1935 it created Social Security, which paid pensions to older people. At first those pensions left out farm workers and people who worked in other families' homes, which shut out about two-thirds of Black workers. The New Deal brought relief, but unemployment stayed high until the next war."
+          },
+          {
+            "type": "p",
+            "html": "<strong>Italy, a dictatorship.</strong> Benito Mussolini's government was built on <span class=\"kt\">fascism</span>, the belief that the nation comes before the person and that one leader must be obeyed. It had already banned strikes and independent unions in 1926. In 1934 it set up 22 <span class=\"kt\">corporations</span>. In fascist Italy that word did not mean a company. It meant a council that joined the owners and the workers of one industry under the state. On paper both sides had a seat. In practice workers had lost their power to bargain. By the end of the 1930s the state controlled most of Italy's shipbuilding and nearly half of its steel."
+          },
+          {
+            "type": "p",
+            "html": "<strong>Brazil, a strong ruler with a popular following.</strong> Getúlio Vargas took power in 1930. To push the price of coffee back up, his government bought coffee and destroyed it, about 78 million sacks by 1944. It built up industry, and it gave city workers a minimum wage and other protections. It also put the unions under government control and, from 1937, ruled without an elected congress and banned strikes."
+          },
+          {
+            "type": "p",
+            "html": "<strong>Mexico, an elected president with wide support.</strong> The Constitution of 1917 had promised land to villages. In the 1930s President Lázaro Cárdenas kept that promise on a huge scale: about 44 million acres, more than all the presidents before him together. In March 1938 foreign oil companies refused to obey Mexico's Supreme Court in a dispute over wages. Cárdenas announced an <span class=\"kt\">expropriation</span>, which means a government takes over private property, usually with a promise to pay. Thousands of people brought gifts to help with the debt: wedding rings, silver, even chickens."
+          },
+          {
+            "type": "p",
+            "html": "Look for the pattern. All four governments moved in to steer the economy. They differed in who had a say, and in who was left out."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Comparison",
+          "raw": "<p><strong>Same, different, because.</strong> \"The United States had the New Deal and Italy had corporations\" is two facts, not a comparison. Name something they share, name one way they differ, then give a reason for the difference. Try it with a democracy and a dictatorship.</p>"
+        }
+      },
+      {
+        "number": "4",
+        "label": "The Soviet Plan, 1928",
+        "heading": "The Heaviest Hand",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "One government had not waited for the crash. In October 1928, a year <strong>before</strong> it, the Soviet Union began its first <span class=\"kt\">Five-Year Plan</span>. In this communist state the government owned the big factories, and the plan told each one how much to make. So this was not an answer to the Depression. It was an answer to a fear of falling behind. Joseph Stalin, the country's ruler, said in 1931: \"We are fifty or a hundred years behind the advanced countries. We must make good this distance in ten years.\""
+          },
+          {
+            "type": "p",
+            "html": "At Magnitogorsk, on empty grassland near the Ural Mountains, a giant steelworks went up while its workers lived in tents and barracks. By official figures, the country made about 4 million tons of steel in 1928 and nearly 18 million in 1937."
+          },
+          {
+            "type": "p",
+            "html": "The cost was terrible. The plan needed grain to feed the cities and to sell abroad for machines. So the government forced farmers to give up their own fields and join <span class=\"kt\">collective farms</span>, large farms under state control. Families who resisted, or who were simply called rich, could be arrested. In 1930 and 1931 about 1.8 million people were deported, sent by force to distant places. Then the state took so much grain that people starved, and it went on selling some of that grain abroad. The famine of 1932 and 1933 killed at least 5 million people. The worst suffering was in Ukraine and Kazakhstan. Topic 7.8 returns to this famine."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Comparison",
+          "raw": "<p><strong>Check the date before you compare.</strong> You can compare the Soviet plan with the other four rows of your chart, because in every row a government takes control. You cannot say the Depression caused it. 1928 comes before 1929.</p>"
+        }
+      },
+      {
+        "number": "5",
+        "label": "Land Again, 1931",
+        "heading": "Japan Takes Manchuria",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "The crisis also reached back to the map. Japan already had an empire. The Depression hit it hard: sales of silk to America collapsed, and farm families lost the money they lived on. Some army officers had long wanted Manchuria, in the northeast of China, for its soybeans, coal and iron. Hard times made more people in Japan willing to follow them."
+          },
+          {
+            "type": "p",
+            "html": "On 18 September 1931 Japanese officers blew up a small piece of their own railway near the city of Mukden and blamed China. Then their army began to take the whole region. They acted without orders from Tokyo, and the government soon went along. In 1932 they declared a new country called <span class=\"kt\">Manchukuo</span> and put a famous face in front of it: Puyi, who had been the last emperor of China when he was a small boy. Japanese officers made the real decisions. This was land gained <strong>by conquest</strong>."
+          },
+          {
+            "type": "p",
+            "html": "The League of Nations investigated, and voted 42 to 1 that Manchuria belonged to China. The one vote was Japan's. Japan walked out of the League and kept the land. In 1940 its government announced a \"Greater East Asia Co-Prosperity Sphere.\" The name promised that Asian peoples would grow rich together. It meant an Asia run by Japan."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Continuity and Change",
+          "raw": "<p><strong>Two ways to grow an empire.</strong> Britain and France got most of Germany's colonies in Africa by treaty settlement. Japan got Manchuria by conquest. Add both to the map row under your chart. In each case, notice the new name that covered what was going on: \"mandate,\" \"Manchukuo.\"</p>"
+        }
+      },
+      {
+        "number": "6",
+        "label": "People Push Back",
+        "heading": "India and West Africa",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "Go back to the beach. The <span class=\"kt\">Indian National Congress</span> was founded in 1885 and spent its early years asking politely for a bigger say. In April 1919, in the city of Amritsar, a British officer ordered his soldiers to fire into a crowd in a walled garden. By the government's own count they killed at least 379 people. Soon Congress turned to mass protest, and in December 1929 it demanded complete independence."
+          },
+          {
+            "type": "p",
+            "html": "Gandhi chose salt because everybody needed it, rich or poor, Hindu or Muslim. After his handful of mud, women, men and children along the coast made salt together and broke the law on purpose, without using violence. More than 60,000 people went to jail. In 1937 Indians voted in governments for their own provinces, but Britain kept control of the army and foreign affairs. The British Empire in India had been pushed. It had not fallen."
+          },
+          {
+            "type": "p",
+            "html": "People pushed back against French rule in West Africa too, in congresses and in strikes. In February 1927 Lamine Senghor, a veteran from Senegal who had been gassed while fighting for France, spoke to an international congress in Brussels. \"It is a lie that slavery has been abolished,\" he said. \"It has only been modernized.\""
+          },
+          {
+            "type": "p",
+            "html": "In January 1933, in Lomé, the capital of the French mandate of Togo, the governor raised taxes because the Depression had cut his income. Market women led thousands of people through the streets, and the new taxes were suspended. In September 1938 railway workers at Thiès, in Senegal, went on <span class=\"kt\">strike</span>: they stopped work together. They had been asking for better pay, and then one of their leaders was ordered away to another town. Soldiers shot at least six of them dead. Within days the government made a deal. No striker would be punished, and it would look into what they asked for."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Causation",
+          "raw": "<p><strong>Join the two halves.</strong> The protest in Lomé belongs to both topics. Trace it backward: why did the governor want more money in 1933? When one example links two stories, use it.</p>"
+        }
+      },
+      {
+        "number": "7",
+        "label": "1939",
+        "heading": "What Changed, What Kept Going",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "By 1939 a lot had changed. Germany's colonies and the Ottomans' Arab lands had new rulers. Japan held Manchuria. Governments did far more in their economies than they had in 1914. Protest movements in India had millions of supporters, and people in West Africa had marched and gone on strike."
+          },
+          {
+            "type": "p",
+            "html": "But look at the whole map. <strong>Most of the colonies of 1919 were still colonies in 1939.</strong> The great empires overseas would break up only after another world war."
+          },
+          {
+            "type": "p",
+            "html": "<strong>Empires held on, and some grew. The economy crashed. Governments took charge. People pushed back.</strong>"
+          },
+          {
+            "type": "p",
+            "html": "The peace of 1919 had left angry losers and unhappy winners. The crash had left millions without work. Topic 7.6 asks the next question: why did that lead to a second world war?"
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Continuity and Change",
+          "raw": "<p><strong>A myth to drop:</strong> \"The First World War ended the age of empires.\" It ended some empires. Use your map row to show what happened to the others.</p>"
+        }
+      }
+    ],
+    "takeaway": "<strong>Empires held on, and some grew. The economy crashed. Governments took charge. People pushed back.</strong> Before you answer the questions, check your chart: do you have five governments, and one line for the map that shows land kept, land gained and people pushing back?",
+    "checkBadge": "Check Your Thinking",
+    "checkTitle": "Three Questions, Supported Answers Only",
+    "questions": [
+      {
+        "num": "01",
+        "skill": "Comparison",
+        "text": "Using Sections 3 and 4, choose TWO governments from your control chart. Explain one way their control of the economy was similar and one way it was different, and give a reason for the difference.",
+        "placeholder": "I chose... and... Both governments... One difference was... because..."
+      },
+      {
+        "num": "02",
+        "skill": "Sourcing",
+        "text": "Using Section 1, compare the League's words, \"a sacred trust of civilisation,\" with the words of the congress in Damascus. Who was speaking each time, and what did each one want?",
+        "placeholder": "The League's rules were written by... They wanted... The congress in Damascus was... It wanted..."
+      },
+      {
+        "num": "03",
+        "skill": "Continuity and Change",
+        "text": "Using Sections 1, 5, 6 and 7, name one empire that gained land after 1918 and explain how it got it. Then describe one way people resisted imperial rule, and say what stayed the same by 1939.",
+        "placeholder": "... gained... by... People resisted when... By 1939, what stayed the same was..."
+      }
+    ],
+    "submitNote": "Organize your thinking here, submit your final work in Canvas.",
+    "navPrev": {
+      "href": "#",
+      "label": "&#8592; Map &amp; Geography"
+    },
+    "navNext": {
+      "href": "#",
+      "label": "Content Delivery &#8594;"
+    },
+    "lessonFile": "",
+    "padQuestionNumbers": true
+  },
+  "7.67": {
+    "topicKey": "7.67",
+    "title": "A Broken Peace and a Total War",
+    "sourceFile": "first-and-10-topic-7-67-a-broken-peace-and-a-total-war.html",
+    "unitDir": "unit-7",
+    "moduleBadge": "Module 02",
+    "moduleName": "First &amp; 10 Reading",
+    "readingEyebrow": "First &amp; 10 Reading",
+    "supportHeadings": {
+      "before": "The Story to Hold Onto",
+      "target": "Question for Today"
+    },
+    "showFooter": true,
+    "showFooterNote": false,
+    "titleHtml": "A Broken Peace <em>and a Total War</em>",
+    "deck": "Only twenty years after the First World War, the world went to war again. This time the war reached into kitchens, schools and factories across the world. Why did it start? And how did governments get whole nations to fight it?",
+    "skillTags": [
+      "Causation",
+      "Comparison",
+      "Sourcing"
+    ],
+    "supportCards": {
+      "beforeYouRead": "<strong>The peace was weak. Hard times opened the door. Dictators took land by force. Then whole nations fought, and most of the dead were civilians.</strong> As you read, keep two sets of notes. For Sections 1 to 4, make a list of causes, and put a star by the one you think mattered most. For Sections 5 and 6, make a chart with four rows: Britain, United States, Germany, Soviet Union. Give it three columns: put people to work, won them over, limited freedom.",
+      "readingTarget": "What caused World War II and what came after it, and how were governments similar and different in the ways they fought it?"
+    },
+    "vocabulary": [
+      "Treaty of Versailles",
+      "Nazi Party",
+      "Fascism",
+      "Totalitarian",
+      "Militarism",
+      "Appeasement",
+      "Total War",
+      "Mobilize",
+      "Propaganda",
+      "Fire-bombing",
+      "Atomic Bomb",
+      "Civilian"
+    ],
+    "sections": [
+      {
+        "number": "1",
+        "label": "The Peace, 1919",
+        "heading": "A Peace That Could Not Last",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "In 1933 the new government of Germany began pushing a cheap radio called the People's Receiver. It cost 76 marks, about half the price of a similar set. Why would a government want a radio in every kitchen? Hold on to that question. The answer runs through this whole story."
+          },
+          {
+            "type": "p",
+            "html": "Start with the peace. The <span class=\"kt\">Treaty of Versailles</span> of 1919 took from Germany about 13 percent of its land in Europe and all its colonies. It cut the German army to 100,000 men and allowed no air force. No German soldiers could enter the Rhineland, the region next to France. In Article 231 Germany had to accept \"responsibility\" for the loss and damage of the war, and to pay for it. In 1921 the bill, called reparations, was set at 132 billion gold marks. Germans of almost every party hated the treaty."
+          },
+          {
+            "type": "p",
+            "html": "But the peace was also weak. Germany paid only about a sixth of the bill, and in the 1930s the winners stopped making Germany obey the rules. Even two of the winners felt cheated. Italian nationalists called their victory \"mutilated,\" as if a piece had been cut off. At the peace conference Japan had asked for a promise of racial equality in the rules of the new League of Nations, and was turned down. The peace had left many people angry, and nobody strong enough to guard it."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Causation",
+          "raw": "<p><strong>Hated and weak are two different problems.</strong> One gave people a reason to break the peace. The other meant that nobody would stop them. As you read on, look for a moment when each problem mattered.</p>"
+        }
+      },
+      {
+        "number": "2",
+        "label": "Hard Times",
+        "heading": "The Depression Opens the Door",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "In 1928, with jobs coming back, Adolf Hitler's <span class=\"kt\">Nazi Party</span> won only 2.6 percent of the German vote. Then the world economy crashed. This was the Great Depression. By 1932 about six million Germans were out of work. Millions of others, such as shopkeepers and farmers, still had something and were afraid of losing it."
+          },
+          {
+            "type": "p",
+            "html": "The Nazis promised work, order and a strong Germany. They blamed Jews, Communists and the treaty for everything that had gone wrong. The blame they put on Jews was a lie. In July 1932 they won about 37 percent of the vote. That was more than any other party, but it was not a majority."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Causation",
+          "raw": "<p><strong>Check the dates.</strong> The treaty was nine years old in 1928, and most Germans were not voting for Hitler. What changed between 1928 and 1932? A cause can wait for years until something else sets it off.</p>"
+        }
+      },
+      {
+        "number": "3",
+        "label": "Dictators",
+        "heading": "One Leader, One Party",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "Voters did not make Hitler the head of the government. On 30 January 1933 the president of Germany <strong>appointed</strong> him chancellor, because the men around the president thought they could control him. They were wrong. In February the government suspended basic rights. In March it won the power to make laws without parliament. By July every other party was against the law."
+          },
+          {
+            "type": "p",
+            "html": "Germany was now a fascist state, as Italy already was under Benito Mussolini. <span class=\"kt\">Fascism</span> means one leader, one party, the nation above every person's rights, and force against anyone who disagrees. Germany was also <span class=\"kt\">totalitarian</span>: its government tried to control every part of life. So did the government of the Soviet Union under Joseph Stalin, which was communist, not fascist."
+          },
+          {
+            "type": "p",
+            "html": "Hitler wanted to tear up the treaty, take land in the east and rule over the people there. He had said so for years. But for his first years in power, he hid in public that he was ready to use force to get it. In May 1935 he said, \"Germany needs peace and desires peace.\" In November 1937, behind closed doors, he told his top commanders that Germany's problem \"can be solved only by the use of force.\" Building up an army and planning to use it to get what you want is called <span class=\"kt\">militarism</span>. The College Board names several causes of this war, and it puts the word <strong>especially</strong> in front of one: the rise of fascist and totalitarian governments. In Germany that rise brought militarism."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Sourcing",
+          "raw": "<p><strong>Ask who was in the room.</strong> Hitler spoke of peace when the whole world was listening and of force when only a few men were. An officer wrote up the second meeting five days later, from short notes, and historians still argue over how exact a plan it was. Which of the two would you trust more, and why?</p>"
+        }
+      },
+      {
+        "number": "4",
+        "label": "Land by Force",
+        "heading": "Nobody Stops Them, 1931 to 1941",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "Older empires already had land. Some leaders wanted theirs. Japan was short of coal, iron and farmland, and Manchuria, in China, had all three. Japan's army took it in 1931, and in July 1937 Japan began a full war against China. Some historians say World War II really began there. Italy's leader, Mussolini, wanted a new Roman Empire. He also wanted revenge, because Ethiopia had beaten an Italian army in 1896. In October 1935 Italy invaded Ethiopia, one of the few African countries that Europeans did not rule, and used poison gas. Ethiopia's emperor, Haile Selassie, went to the League of Nations in person in June 1936 and warned it: \"God and history will remember your judgment.\" The League had limited trade with Italy, but it had left out oil. Two weeks after he spoke, even those limits ended."
+          },
+          {
+            "type": "p",
+            "html": "Hitler had been watching. In March 1936, while Italy was still fighting in Ethiopia, he sent soldiers into the Rhineland, and nobody stopped him. In March 1938 he took Austria. In September 1938, at a meeting in Munich, Britain and France agreed to let him have part of Czechoslovakia. The Czechs were not in the room. This was <span class=\"kt\">appeasement</span>, which means giving an aggressive country what it wants in order to avoid a war. The leaders had reasons. They remembered the last war, their armies were not ready, and they had empires to protect. Britain's prime minister, Neville Chamberlain, told a crowd, \"I believe it is peace for our time.\""
+          },
+          {
+            "type": "p",
+            "html": "Less than six months later Hitler broke his promise and took the city of Prague. In August 1939 Germany and the Soviet Union promised not to attack each other, and secretly agreed to divide Poland. On 1 September 1939 Germany invaded Poland. Two days later Britain and France declared war. On 17 September the Soviet Union invaded Poland from the east. In June 1941 Germany broke its promise and invaded the Soviet Union too. In Asia, Japan pushed south, and the United States cut off its oil. In December 1941 Japan attacked the American navy at Pearl Harbor, in Hawaii, and Germany declared war on the United States. Now the wars in Asia and Europe were one world war."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Causation",
+          "raw": "<p><strong>A myth to drop:</strong> \"The war started because of the Treaty of Versailles.\" The treaty is one cause. Use your list to say what each of the others added, and be ready to say which one you starred and why.</p>"
+        }
+      },
+      {
+        "number": "5",
+        "label": "Total War",
+        "heading": "Everyone Into the War",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "This was a <span class=\"kt\">total war</span>. That means a government uses all its people and all its resources to fight, and enemy <span class=\"kt\">civilians</span>, people who are not soldiers, become targets too. In August 1940 the British prime minister, Winston Churchill, said it in one line: \"The front line runs through the factories.\" To <span class=\"kt\">mobilize</span> is to get people and resources ready and use them for the war. Every government did it, and many of the tools were the same."
+          },
+          {
+            "type": "p",
+            "html": "<strong>They put people to work.</strong> In December 1941 Britain began to draft women as well as men. In February 1942 American car factories stopped making cars and built for the war. When Germany invaded the Soviet Union in 1941, the Soviet government moved about 1,500 large factories east, out of reach. In some of them workers started the machines before the roof was on."
+          },
+          {
+            "type": "p",
+            "html": "<strong>They tried to win people over.</strong> <span class=\"kt\">Propaganda</span> is information made to get people to think or act a certain way. It came in art such as posters, in films and songs and, above all, by radio. In May 1941 nearly 54 million Americans listened to one talk by President Franklin D. Roosevelt. By about 1942 some 70 percent of German homes could listen to a radio. In July 1941 Stalin spoke to the Soviet people. His government had spent years teaching communism and had closed thousands of churches. But his opening words also spoke to them as family: \"Comrades! Citizens! Brothers and sisters!\" He called the fight a \"patriotic war.\" This is <span class=\"kt\">nationalism</span>: pride in your own nation and loyalty to it. Governments on both sides turned it up to get people to fight, work and give."
+          },
+          {
+            "type": "p",
+            "html": "<strong>They used ideologies.</strong> An ideology is a set of ideas about how a country should be run, and it can tell people what they owe the state. In Germany fascism said that the nation came before any person. One Nazi slogan was \"You are nothing, your nation is everything.\" A government that says so can ask for anything. In the Soviet Union communism had already put the factories and farms under the control of the state, so the government could order all of them into the war. Leaders in Britain and the United States used ideas too: they told people that they were fighting for freedom."
+          },
+          {
+            "type": "p",
+            "html": "<strong>They reached into their colonies.</strong> Britain's Indian Army grew to about 2.5 million soldiers, and more than 500,000 Africans served in British forces. In the Gold Coast, now Ghana, four vans with movie screens had shown war films to more than 500,000 people by the end of 1941, and asked villagers for food, savings and rubber. Not everyone had a choice: colonial governments also forced people to work. In 1943, in Bengal in eastern India, decisions made for the war helped turn a food shortage into a famine that killed about 2 to 3 million people."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Comparison",
+          "raw": "<p><strong>Start with what is the same.</strong> Write one method that at least three of the four governments in your chart used, with a fact for each. The differences are in the next section.</p>"
+        }
+      },
+      {
+        "number": "6",
+        "label": "Freedom",
+        "heading": "What You Were Not Allowed to Say",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "Here is where the governments differed most. In Germany it was a crime to listen to a foreign radio station. The punishment was prison, and people who spread what they had heard could be put to death. One Nazi court, the People's Court, sentenced more than 5,000 people to death. By August 1944 about 7.6 million foreigners were working in Germany, most of them by force. In the Soviet Union the government took people's private radios away. A worker who left a war job without permission could get five to eight years in a prison camp. Control like this did not end with the war. When Stalin died in 1953, about 2.5 million people were in Soviet prison camps and labor colonies."
+          },
+          {
+            "type": "p",
+            "html": "Democracies limited freedom too. Britain locked up thousands of people from enemy countries, and many of them were Jews who had run from Hitler. The United States forced about 120,000 people of Japanese descent out of their homes and into camps. Nearly 70,000 of them were American citizens. Black Americans fought in a segregated army. But in Britain and the United States people could still criticize the government in print and go to court. Why the difference? In Germany and the Soviet Union one party ruled, and nobody could remove it. In Britain and the United States leaders had to answer to elected lawmakers and to voters. Britain put off its general elections until 1945, but when many members of Parliament turned against Chamberlain in 1940, he had to resign. In January 1942 a young Black American, James G. Thompson, wrote to a newspaper asking for two victories: one over enemies abroad and one over racism at home. In Germany or the Soviet Union a public letter like that could have sent him to prison, or worse."
+          },
+          {
+            "type": "p",
+            "html": "While it fought, Nazi Germany also murdered six million Jewish people. That was not a way of winning the war. It was a crime of its own, the Holocaust, and Topic 7.8 is about it."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Comparison",
+          "raw": "<p><strong>Do not stop at \"both sides did it.\"</strong> A strong comparison says how much, to whom, and what a person could do about it. Finish your third column with one fact for each country.</p>"
+        }
+      },
+      {
+        "number": "7",
+        "label": "The Cost",
+        "heading": "New Weapons, More Dead",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "In a total war, cities were targets, and new weapons could reach them. German air raids killed more than 43,000 people in Britain in 1940 and 1941. British and American planes then used <span class=\"kt\">fire-bombing</span>, dropping bombs made to start huge fires. In July 1943 about 35,000 to 40,000 people died in Hamburg, Germany. In a single night in March 1945 about 100,000 died in Tokyo, Japan. On 6 August 1945 one American plane dropped one <span class=\"kt\">atomic bomb</span> on Hiroshima. Between 70,000 and 140,000 people were dead by the end of the year. Three days later a second bomb killed 40,000 to 70,000 in Nagasaki. Japan surrendered."
+          },
+          {
+            "type": "p",
+            "html": "At least 60 million people had died, about three times as many as in the First World War. Most of them were civilians."
+          },
+          {
+            "type": "p",
+            "html": "The war changed who had power. In October 1945 countries started the United Nations to try again to keep the peace. The two strongest countries left were the United States and the Soviet Union. Europe's empires were weaker, and by 1960 about three dozen new countries in Asia and Africa ruled themselves. Unit 8 tells that story."
+          },
+          {
+            "type": "p",
+            "html": "So why would a government want a radio in every kitchen? Because in a total war the kitchen is part of the front. <strong>The peace was weak. Hard times opened the door. Dictators took land by force. Then whole nations fought, and most of the dead were civilians.</strong>"
+          },
+          {
+            "type": "p",
+            "html": "Governments had learned how to use everyone. Some also decided that whole groups of people should not exist. Topic 7.8 asks how that could happen."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Causation",
+          "raw": "<p><strong>Two reasons, not one.</strong> Ask one question about the weapons: what could they do that older weapons could not? Ask another about total war: what did it change about who counted as a target? Then put your two answers together.</p>"
+        }
+      }
+    ],
+    "takeaway": "<strong>The peace was weak. Hard times opened the door. Dictators took land by force. Then whole nations fought, and most of the dead were civilians.</strong> Before you answer the questions, check your notes: do you have at least four causes, one method that several governments shared, and one way they differed about freedom?",
+    "checkBadge": "Check Your Thinking",
+    "checkTitle": "Three Questions, Supported Answers Only",
+    "questions": [
+      {
+        "num": "01",
+        "skill": "Causation",
+        "text": "Using Sections 1 to 4, explain TWO causes of World War II. Then say how one of them made the other more dangerous.",
+        "placeholder": "One cause was... Another cause was... The first made the second more dangerous because..."
+      },
+      {
+        "num": "02",
+        "skill": "Sourcing",
+        "text": "Using Section 3, compare what Hitler said in May 1935 with what he said in November 1937. Who was listening each time, and how does that change what you believe?",
+        "placeholder": "In 1935 he was speaking to... In 1937 he was speaking to... So I believe..."
+      },
+      {
+        "num": "03",
+        "skill": "Comparison",
+        "text": "Using Sections 5 and 6, choose one democracy and one totalitarian state. Explain one way they fought the war in a similar way and one important difference, with a fact for each.",
+        "placeholder": "I chose... and... Both governments... An important difference was..."
+      }
+    ],
+    "submitNote": "Organize your thinking here, submit your final work in Canvas.",
+    "navPrev": {
+      "href": "#",
+      "label": "&#8592; Map &amp; Geography"
+    },
+    "navNext": {
+      "href": "#",
+      "label": "Content Delivery &#8594;"
+    },
+    "lessonFile": "",
+    "padQuestionNumbers": true
   }
 };

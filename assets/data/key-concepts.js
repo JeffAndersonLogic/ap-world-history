@@ -1242,6 +1242,50 @@ window.BEHISTORICAL_KEY_CONCEPTS = {
       "text": "The causes of World War I included imperialist expansion and competition for resources. In addition, territorial and regional conflicts combined with a flawed alliance system and intense nationalism to escalate the tensions into global conflict."
     }
   ],
+  "7.45": [
+    {
+      "code": "Unit 7: Learning Objective D",
+      "text": "Explain how different governments responded to economic crisis after 1900."
+    },
+    {
+      "code": "KC-6.3.I.B",
+      "text": "Following World War I and the onset of the Great Depression, governments began to take a more active role in economic life."
+    },
+    {
+      "code": "KC-6.3.I.A.i",
+      "text": "In the Soviet Union, the government controlled the national economy through the Five Year Plans, often implementing repressive policies, with negative repercussions for the population."
+    },
+    {
+      "code": "Unit 7: Learning Objective E",
+      "text": "Explain the continuities and changes in territorial holdings from 1900 to the present."
+    },
+    {
+      "code": "KC-6.2.I.B",
+      "text": "Between the two world wars, Western and Japanese imperial states predominantly maintained control over colonial holdings; in some cases, they gained additional territories through conquest or treaty settlement and in other cases faced anti-imperial resistance."
+    }
+  ],
+  "7.67": [
+    {
+      "code": "Unit 7: Learning Objective F",
+      "text": "Explain the causes and consequences of World War II."
+    },
+    {
+      "code": "KC-6.2.IV.B.ii",
+      "text": "The causes of World War II included the unsustainable peace settlement after World War I, the global economic crisis engendered by the Great Depression, continued imperialist aspirations, and especially the rise to power of fascist and totalitarian regimes that resulted in the aggressive militarism of Nazi Germany under Adolf Hitler."
+    },
+    {
+      "code": "Unit 7: Learning Objective G",
+      "text": "Explain similarities and differences in how governments used a variety of methods to conduct war."
+    },
+    {
+      "code": "KC-6.2.IV.A.ii",
+      "text": "World War II was a total war. Governments used a variety of strategies, including political propaganda, art, media, and intensified forms of nationalism, to mobilize populations (both in the home countries and the colonies or former colonies) for the purpose of waging war. Governments used ideologies, including fascism and communism to mobilize all of their state’s resources for war and, in the case of totalitarian states, to repress basic freedoms and dominate many aspects of daily life during the course of the conflicts and beyond."
+    },
+    {
+      "code": "KC-6.1.III.C.ii",
+      "text": "New military technology and new tactics, including the atomic bomb, fire-bombing, and the waging of “total war” led to increased levels of wartime casualties."
+    }
+  ],
   "8.1": [
     {
       "code": "Unit 8: Learning Objective A",
