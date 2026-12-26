@@ -190,8 +190,8 @@ worked, and how the answer split by class.
   that barely paid the rent (poverty); whole families in one room or a cellar (housing shortages); no
   sewers or clean water for the new streets (insufficient infrastructure); and diseases that spread through
   dirty water and crowded rooms. Cholera reached Britain in 1831 and killed about 53,000 people in England
-  and Wales in 1848 and 1849 (public health crises). More people were also charged with crimes, which rose
-  until the early 1840s, though historians warn that the numbers also grew because towns set up police.
+  and Wales in 1848 and 1849 (public health crises). More people were also charged with serious crimes,
+  with peaks in 1842 and 1848, though historians warn that the numbers also grew because towns set up police.
 - **What it did to standards of living:** in the 1840s, a baby born in Manchester could expect to live only
   about 25 to 28 years, against about 40 to 42 for England and Wales as a whole (the low numbers are
   pulled down by the many babies and children who died). Comfortable families lived in cleaner streets and,
@@ -246,7 +246,7 @@ Shorter for the wall: **New classes. Split homes. Crowded cities. A new ladder, 
 | Married women's property before 1870 and 1882 | KC-5.1.VI.B (continuity) | Women's **lower place kept going** in both classes. |
 | Manchester, 1773 to 1851; the 1851 census | KC-5.1.VI.C ("rapid urbanization") | How **fast** the cities grew. |
 | Cholera, 1831 and 1848 to 1849; Manchester's life expectancy in the 1840s | KC-5.1.VI.C ("public health crises"); LO J ("standards of living") | What the speed did to **health and life**. |
-| Crime charges to the early 1840s, and the police | KC-5.1.VI.C ("increased crime") | A challenge, **read with care**. |
+| Crime charges, peaks in 1842 and 1848, and the police | KC-5.1.VI.C ("increased crime") | A challenge, **read with care**. |
 | Manhattan, 1850 to 1890; Riis (1890) | KC-5.1.VI.C ("global capitalism") | The **same pattern** outside Britain. |
 
 Named examples are evidence inside a claim. None earns its own slide unless the story needs it.

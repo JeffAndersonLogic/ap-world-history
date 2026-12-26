@@ -267,8 +267,8 @@ Mahmud II destroyed the Janissaries. In 1839 the government announced the Tanzim
 promises of security of life, honor and property for all subjects, fair taxes and regular military
 service; a decree of 1856 promised equality to non-Muslim subjects. The state built factories (a fez factory in
 Istanbul, 1835) and telegraph lines (from 1855). Many Muslims resented the 1856 promise of equality,
-which ended their place as the ruling community. In 1876 the empire got a constitution and a parliament, and in 1878 the new
-sultan, Abdulhamid II, shut the parliament down.
+which ended their place as the ruling community. In 1876 the empire got a constitution, in 1877 its first
+parliament met, and in 1878 the new sultan, Abdulhamid II, shut the parliament down.
 
 **Qing China.** After losing the Opium Wars to Britain and France (Unit 6), and while still fighting the Taiping
 rebels (defeated in 1864), officials such as Zeng Guofan and Li Hongzhang began the Self-Strengthening

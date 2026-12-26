@@ -227,3 +227,6 @@ Adjacent finding from the 2026-11-21 pass (`docs/UNIT-5-BY-REGION-CLAIM-LEDGER.m
 An outside accuracy review supplied by Jeff was evaluated and applied. The findings that touch this topic, their
 sources and the decisions are in `docs/UNIT-5-ACCURACY-REVIEW-2026-12-26.md` (findings 7, 8 and 10). Where an earlier row here
 disagrees, that file is the later decision.
+
+**2026-12-26, later the same day:** Crime charges: "peaks in 1842 and 1848" replaces the single end date on every surface. Figures and sources are in
+docs/UNIT-5-ACCURACY-REVIEW-2026-12-26.md.

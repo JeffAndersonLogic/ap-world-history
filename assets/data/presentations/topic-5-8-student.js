@@ -432,7 +432,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "label": "1876 to 1878",
             "key": true,
-            "text": "A constitution and parliament; **Abdulhamid II shuts it down**."
+            "text": "A constitution, then a parliament (1877); **Abdulhamid II shuts it down**."
           }
         ],
         "visual": {

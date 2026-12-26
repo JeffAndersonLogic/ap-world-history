@@ -140,7 +140,7 @@ and more than 300,000 by 1851, counting the larger borough; that year, for the f
 the people of England and Wales lived in towns. People arrived faster than anyone could build homes,
 sewers and water pipes: pollution, poverty, housing shortages, too little infrastructure, public health
 crises (cholera killed about 53,000 people in England and Wales in 1848 and 1849), and more people charged
-with serious crimes until the late 1840s (though the numbers also rose because towns set up police). In the 1840s a baby born in
+with serious crimes, with peaks in 1842 and 1848 (though the numbers also rose because towns set up police). In the 1840s a baby born in
 Manchester could expect to live only about 25 to 28 years, against about 40 to 42 for England and Wales
 as a whole. The same happened wherever global capitalism drew people in: Manhattan grew from about
 515,000 people in 1850 to about 1.4 million in 1890, many of them immigrants, and in his 1890 book Jacob Riis

@@ -376,7 +376,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "People arrived faster than anyone could build homes, sewers, and water pipes. The College Board names six challenges. Coal smoke hung over the towns and waste ran into the rivers (pollution). Wages barely paid the rent (poverty). Whole families lived in one room or a cellar (housing shortages). New streets had no sewers or clean water (insufficient infrastructure). Cholera, a disease spread by dirty water, killed about 53,000 people in England and Wales in 1848 and 1849 (public health crises). And more people were charged with crimes until the late 1840s, though the numbers also rose because towns set up police (increased crime)."
+            "html": "People arrived faster than anyone could build homes, sewers, and water pipes. The College Board names six challenges. Coal smoke hung over the towns and waste ran into the rivers (pollution). Wages barely paid the rent (poverty). Whole families lived in one room or a cellar (housing shortages). New streets had no sewers or clean water (insufficient infrastructure). Cholera, a disease spread by dirty water, killed about 53,000 people in England and Wales in 1848 and 1849 (public health crises). And more people were charged with serious crimes, with peaks in 1842 and 1848, though the numbers also rose because towns set up police (increased crime)."
           },
           {
             "type": "p",

@@ -666,7 +666,7 @@ window.BEHISTORICAL_TEACHING = {
           { label: '1790s to 1807', text: 'Selim III\'s **New Order** army; Janissaries and scholars oppose; **a revolt overthrows him**.' },
           { label: '1826', text: 'Mahmud II **destroys the Janissaries**.' },
           { label: '1839 to 1876', text: 'The **Tanzimat**: equal rights promised, factories, telegraph; many Muslims resent equality.' },
-          { label: '1876 to 1878', key: true, text: 'A constitution and parliament; **Abdulhamid II shuts it down**.' }
+          { label: '1876 to 1878', key: true, text: 'A constitution, then a parliament (1877); **Abdulhamid II shuts it down**.' }
         ]
       },
       notes: {
@@ -677,13 +677,13 @@ window.BEHISTORICAL_TEACHING = {
           'Gülhane, 1839: security, fair taxes, conscription, all subjects',
           '1856 equality resented by many Muslims',
           'Fez factory steam machines from 1843; telegraph 1855',
-          'Constitution 1876; parliament dissolved February 1878'
+          'Constitution 1876; parliament meets 1877, dissolved 1878'
         ],
         land: [
           'Selim III\'s New Order: "a new infantry ... with European-style uniforms, imported rifles, and French instructors" (Todorova). The course says "guns": infantry of the 1790s mostly carried muskets. The Janissaries and important conservative ulema opposed it; a revolt overthrew him in May 1807.',
           'June 1826: Mahmud II destroyed the Janissary corps and built a new army along European lines.',
           'The Edict of Gülhane, 3 November 1839 (Inalcik\'s translation): "perfect security for life, honor, and property"; "a regular system of assessing taxes"; regular conscription; "The Muslim and non-Muslim subjects of our lofty Sultanate shall, without exception, enjoy our imperial concessions." The 1856 decree made Muslims and non-Muslims legally equal, which "was not well perceived by many Muslims who traditionally enjoyed a superior status."',
-          'The state fez factory (Feshane) was opened under Mahmud II in the 1830s and fitted with steam engines and machines from Britain, France and Belgium from 1843 (History of Istanbul, "Industrial Organizations in Istanbul": redesigned in 1843 with steam machinery from England, France and Belgium; Ergün and Ciritci, 2026: steam engines from 1843, machines 1843 to 1851; TDV İslâm Ansiklopedisi gives 1849 to 1851 for the machines; sources disagree on when it moved to Eyüp); the photograph, by Abdullah Frères for Abdulhamid II\'s albums (1880 to 1893), shows it later. The telegraph from 1855. The constitution of December 1876; parliament dissolved and the constitution suspended in February 1878.'
+          'The state fez factory (Feshane) was opened under Mahmud II in the 1830s and fitted with steam engines and machines from Britain, France and Belgium from 1843 (History of Istanbul, "Industrial Organizations in Istanbul": redesigned in 1843 with steam machinery from England, France and Belgium; Ergün and Ciritci, 2026: steam engines from 1843, machines 1843 to 1851; TDV İslâm Ansiklopedisi gives 1849 to 1851 for the machines; sources disagree on when it moved to Eyüp); the photograph, by Abdullah Frères for Abdulhamid II\'s albums (1880 to 1893), shows it later. The telegraph from 1855. The constitution of December 1876; the first parliament opened on 19 March 1877; parliament dissolved and the constitution suspended in February 1878.'
         ],
         ask: 'Who resisted, and what were they protecting?',
         listenFor: 'The Janissaries (their place in the army), conservative scholars, Muslims who lost their higher status, the sultan (his power).',

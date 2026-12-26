@@ -1128,7 +1128,7 @@ window.BEHISTORICAL_TEACHING = {
           "Pollution: coal smoke, rivers of waste",
           "Infrastructure: no sewers, water, rubbish collection",
           "Housing: families in one room or cellar",
-          "Crime charges rose until the late 1840s (peaks 1842, 1848)",
+          "Crime charges peaked in 1842 and again in 1848",
           "More police also meant more charges",
           "AI picture: one pump, a long line, smoke behind"
         ],

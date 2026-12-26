@@ -169,3 +169,6 @@ Adjacent findings (original pages, not edited): the original 5.8 reading, lectur
 An outside accuracy review supplied by Jeff was evaluated and applied. The findings that touch this topic, their
 sources and the decisions are in `docs/UNIT-5-ACCURACY-REVIEW-2026-12-26.md` (findings 6 to 8). Where an earlier row here
 disagrees, that file is the later decision.
+
+**2026-12-26, later the same day:** Crime charges: "peaks in 1842 and 1848" replaces the single end date on every surface. Figures and sources are in
+docs/UNIT-5-ACCURACY-REVIEW-2026-12-26.md.

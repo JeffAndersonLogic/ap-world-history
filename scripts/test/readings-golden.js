@@ -392,7 +392,11 @@ const approvedUnit4Rewrite = !fromDisk && fs.existsSync(unit4SourcePath)
 // and began on January 1, 1930. In 5.9: the working class "depended mainly on" wages, and some
 // skilled workers owned their tools; the one-earner middle-class home is an ideal. Against the
 // blob d343d0b8 only those sentences in 5.6, 5.7 and 5.9 changed.
-const APPROVED_UNIT5_REWRITE_BLOB = '0635b8962db1004e28e1880ac007d099295eb234';
+// 2026-12-26, later: two dates fixed at Jeff's request ("Check both dates against sources and fix
+// them"; sources in the same review file). In 5.8 the constitution (1876) and the first parliament
+// (1877) are told apart. In 5.9 charges for serious crimes peaked in 1842 and 1848. Against the
+// blob 0635b896 only those sentences changed.
+const APPROVED_UNIT5_REWRITE_BLOB = '0167a05cc2f012efe7b4a415eaf32a4a6e79c250';
 const unit5SourcePath = path.join(ROOT, 'scripts', 'lib', 'reading-content', 'unit-5.js');
 const approvedUnit5Rewrite = !fromDisk && fs.existsSync(unit5SourcePath)
   && gitBlobSha(fs.readFileSync(unit5SourcePath, 'utf8')) === APPROVED_UNIT5_REWRITE_BLOB;

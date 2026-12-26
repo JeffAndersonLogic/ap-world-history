@@ -693,3 +693,6 @@ Adjacent finding from the 2026-11-21 pass (`docs/UNIT-5-BY-REGION-CLAIM-LEDGER.m
 An outside accuracy review supplied by Jeff was evaluated and applied. The findings that touch this topic, their
 sources and the decisions are in `docs/UNIT-5-ACCURACY-REVIEW-2026-12-26.md` (finding 6). Where an earlier row here
 disagrees, that file is the later decision.
+
+**2026-12-26, later the same day:** The first Ottoman parliament: the constitution (1876) and the first parliament (1877) are now dated separately on the reading, lecture card, map key, slide and story. Figures and sources are in
+docs/UNIT-5-ACCURACY-REVIEW-2026-12-26.md.

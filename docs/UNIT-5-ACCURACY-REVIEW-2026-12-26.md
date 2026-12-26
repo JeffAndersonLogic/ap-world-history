@@ -31,6 +31,17 @@ Marx's argument, not the reading's own claim.
 - 5.6 said "Japan won back full control of its taxes on foreign goods only in 1911. Weeks later, in 1894 and
   1895, Japan fought China." "Weeks later" meant the July 1894 agreement with Britain. **Fixed.**
 
+- Two dates on which a reading and its combined lesson disagreed, checked and fixed at Jeff's request the same day:
+  - **Crime charges (5.9, 5.89).** 5.9 said charges rose "until the early 1840s", 5.89 "until the late 1840s". Neither
+    was right. Persons committed for trial in England and Wales: 27,187 (1840), 27,760 (1841), 31,309 (1842), 29,591
+    (1843), 26,542 (1844), 24,303 (1845), 25,107 (1846), 28,833 (1847), 30,349 (1848). Both now give the two peaks,
+    1842 and 1848, and say "serious crimes", because the figures count trials. Sources: Hansard, House of Commons,
+    14 March 1848, for 1840 to 1846; Henry Mayhew, *Morning Chronicle*, Letter XLIII, 19 March 1850, for the same
+    years and 1847 and 1848. This agrees with Gatrell and Hadden, already in the 5.9 ledger. **Fixed.**
+  - **The Ottoman parliament (5.8).** The 5.8 reading, lecture card, map key and slide put the constitution and the
+    parliament together in 1876. The constitution was proclaimed on 23 December 1876; the first parliament opened on
+    19 March 1877 (5.89 ledger, History of Istanbul; Deep Reading 5.8). 5.8 now matches 5.89. **Fixed.**
+
 ## Where the corrections went
 
 The same sentences were on surfaces the review did not read, so they were corrected there too: the lecture cards
