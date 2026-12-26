@@ -1242,6 +1242,28 @@ window.BEHISTORICAL_KEY_CONCEPTS = {
       "text": "The causes of World War I included imperialist expansion and competition for resources. In addition, territorial and regional conflicts combined with a flawed alliance system and intense nationalism to escalate the tensions into global conflict."
     }
   ],
+  "7.45": [
+    {
+      "code": "Unit 7: Learning Objective D",
+      "text": "Explain how different governments responded to economic crisis after 1900."
+    },
+    {
+      "code": "KC-6.3.I.B",
+      "text": "Following World War I and the onset of the Great Depression, governments began to take a more active role in economic life."
+    },
+    {
+      "code": "KC-6.3.I.A.i",
+      "text": "In the Soviet Union, the government controlled the national economy through the Five Year Plans, often implementing repressive policies, with negative repercussions for the population."
+    },
+    {
+      "code": "Unit 7: Learning Objective E",
+      "text": "Explain the continuities and changes in territorial holdings from 1900 to the present."
+    },
+    {
+      "code": "KC-6.2.I.B",
+      "text": "Between the two world wars, Western and Japanese imperial states predominantly maintained control over colonial holdings; in some cases, they gained additional territories through conquest or treaty settlement and in other cases faced anti-imperial resistance."
+    }
+  ],
   "8.1": [
     {
       "code": "Unit 8: Learning Objective A",
