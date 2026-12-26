@@ -23,6 +23,12 @@ Every script below also has an `npm run` alias; see `package.json`.
   reviewers read. Teacher slides only, on purpose; see its header. Set `BHT_FONT_DIR` for the
   brand fonts. **Not in any suite**: it produces review material and checks nothing. Exits 2
   without playwright-core.
+- `node scripts/build-outside-review.js X.Y <out-dir>`, recapture the topic and write the three files
+  Jeff takes to a different AI for the outside review (build-topic skill, 9E): the prompt to paste
+  (`docs/outside-review-prompt-template.md`, with the defect definition copied from
+  `docs/review-brief-template.md`), one text file and one PDF of slides and pictures. Refuses to
+  write inside the repository. Exits 1 when a slide, picture, CED entry or section is missing.
+  **Not in any suite.**
 - `node scripts/source-evidence-images.js [topic] [--apply]`, verify staged Module
   07 image candidates against Commons and apply only the ones that resolve.
   Candidates live in `scripts/lib/evidence-image-candidates.js` and are loaded by

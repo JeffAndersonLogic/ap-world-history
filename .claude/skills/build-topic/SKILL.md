@@ -1,6 +1,6 @@
 ---
 name: build-topic
-description: "Run the full BeHistorical production line for one topic, one fresh session per topic, starting, always, from the College Board CED itself (scripts/lib/ced-source/unit-N.js, never a copy of it): CED, existing-course check, ninth-grade story, spine, approval gate, First & 10 written from the approved story, then the Teaching OS deck from the same story, the other module surfaces, schedule and required-module choice, Canvas event and assignment, a claim-ledger accuracy loop with independent reviewers, audit, and verification. Runs end to end without stopping for Jeff (his standing rule of 2026-10-12): the independent reviewer loop stands in for his story and reading approvals, and the build stops once, finished, before shipping. Use whenever Jeff says 'update topic 4.2', 'plan Topic 3.1', 'build 3.2', 'mirror Unit 2 for Unit 3', 'start the next topic', 'what does this topic still need', or '/build-topic'. This is the conductor: it sequences the other skills and points at the two authoring documents rather than restating them. Not for auditing an already-built topic (topic-audit), choosing pictures (presentation-images), or shipping (ship-to-main)."
+description: "Run the full BeHistorical production line for one topic, one fresh session per topic, starting, always, from the College Board CED itself (scripts/lib/ced-source/unit-N.js, never a copy of it): CED, existing-course check, ninth-grade story, spine, approval gate, First & 10 written from the approved story, then the Teaching OS deck from the same story, the other module surfaces, schedule and required-module choice, Canvas event and assignment, a claim-ledger accuracy loop with two passes of independent reviewers, audit, verification, and a ready-to-paste outside review for a different AI. Runs end to end without stopping for Jeff (his standing rule of 2026-10-12): the independent reviewer loop stands in for his story and reading approvals, and the build stops once, finished, before shipping. Use whenever Jeff says 'update topic 4.2', 'plan Topic 3.1', 'build 3.2', 'mirror Unit 2 for Unit 3', 'start the next topic', 'what does this topic still need', pastes back an outside review ('outside review for 4.2'), or '/build-topic'. This is the conductor: it sequences the other skills and points at the two authoring documents rather than restating them. Not for auditing an already-built topic (topic-audit), choosing pictures (presentation-images), or shipping (ship-to-main)."
 ---
 
 # Build Topic
@@ -74,9 +74,11 @@ the four. Green tests prove plumbing, not history.
   his again.
 - **Ask Jeff nothing mid-build.** Every default he would otherwise be asked for is set below:
   dates (Phase 8), required modules (Phase 8), pictures (Phase 6), approvals (Phases 4 and 5).
-  The only things that may stop a build are a missing credential for an external service, and
-  a review loop that is still finding defects after three full passes and the targeted fourth
-  (Phase 9C).
+  The only thing that may stop a build is a missing credential for an external service. The
+  review loop never does: it ends after two passes (Phase 9C), and the outside review (9E)
+  happens after the build is finished.
+- `/build-topic X.Y outside`, or Jeff pasting findings that begin `OUTSIDE REVIEW`: go straight
+  to "When the findings come back" in Phase 9E, on that topic's working branch.
 - **One fresh session per topic** is the default (Jeff, 2026-10-05). See "A unit, one topic per
   session" below.
 
@@ -94,7 +96,7 @@ trade for the accuracy loop. So nothing may depend on conversation memory:
   branch, say so in the report, and never start from a `main` that lacks it, or the two
   readings will collide when both ship.
 - **Do not start the next topic's session until the previous topic's build has finished**
-  (its review loop passed and its reading fingerprint moved), because a correction to one
+  (its two review passes are closed and its reading fingerprint moved), because a correction to one
   reading can change what the next one bridges from.
 - **Carry lessons forward through the files.** The previous topic's audit record and claim
   ledger say which defect classes turned up. Read them in Phase 0 and search this topic for
@@ -468,8 +470,8 @@ list the dates as the one open item in the report. Never invent a school day.
 
 **The standard:** every sentence a student reads or Jeff projects is historically accurate, on
 this topic's spine, readable by a ninth grader, and about something actually on the page.
-"Done" means proven, not believed. Run the loop below until it comes back clean, then the
-technical checks.
+"Done" means proven, not believed. Run the two passes below, then the technical checks, then make
+the outside review files.
 
 ### 9A. The claim ledger
 
@@ -552,7 +554,7 @@ screenshots, which is the same packet the reviewers read:
    and BeInTheRoom included (topic-audit Step 4). The only acceptable leftover hits are the
    lesson's own warnings against a myth.
 
-### 9C. Independent review, repeated
+### 9C. Independent review, two passes at most
 
 The builder shares the build's blind spots, and a checker that shares a failure mode with the
 thing it checks confirms the bug. So launch a **fresh subagent that has not seen your
@@ -614,25 +616,28 @@ the commits but not one reviewer's reasoning, so a whole extra pass was spent re
 the lost passes had already found. A `PENDING` row is also the exact resume point for a
 session that picks the work up.
 
-**Then a fresh reviewer runs a full pass**, never only a check of the corrected spots, since a
-fix can break something nearby. Repeat until a full pass turns up no supported defect.
+**Then run pass 2, with fresh reviewers and a fresh packet**: a full pass, never only a check of
+the corrected spots, since a fix can break something nearby.
 
-**Stop rule.** Stop when a fresh reviewer's full pass finds no supported defect **and** every
-ledger row has a status. Green tests, fatigue and "probably fine" are not stopping conditions.
-Neither is hedging until a report goes quiet. The defect definition is what keeps this from
-running forever on style objections. **Safety valve, with a targeted fourth pass** (Jeff,
-2026-12-14): if three full passes in a row still find supported defects, fix what they found,
-then run **one fourth pass, targeted**: a single fresh history reviewer, on the default model,
-reading only the surfaces where pass 3 found defects (in practice usually the deep reading, the
-longest text and the one written furthest from the story), with the same defect definition and
-the corrections already made named so they are not re-reported. Fix its supported findings, log
-them in the ledger, and then stop the loop whatever it found, leading the report with it,
-because something systemic may be wrong (the story, a source the topic leans on, or a renderer)
-and a fifth pass will not fix it. Say plainly whether the passes were trending down to small
-items (4.1: 38, 25, then 10 defects, no new myths after pass 1) or still finding big ones. The
-fourth pass exists because 6.6's third pass found a claim repeated on every surface (steam made
-the crossing "cheap"; the cited source says fares did not fall), so a third pass that still
-finds defects cannot be assumed to have found the last of them.
+**Stop rule: two passes at most, then the topic goes outside** (Jeff, 2026-12-26). If pass 1 finds
+no supported defect, skip pass 2. Otherwise fix what pass 2 found and stop, whatever it found.
+There is no third pass and no targeted fourth. This replaces the 2026-12-14 rule (three passes and a
+targeted fourth). Through 7.12, nearly every topic still had supported defects at pass 3, so more
+passes were not reaching a clean one. The inside reviewers never see the builder's reasoning, but
+they run on the same family of model as the builder, and the builder judges every finding and
+writes every fix. The third look now comes from outside that loop (9E).
+
+Before leaving the loop:
+
+- **Every ledger row has a status** and no finding is still `PENDING`. Green tests, fatigue and
+  "probably fine" do not close a row, and neither does hedging until a report goes quiet.
+- **Check pass 2's fixes yourself, one at a time**, because no inside reviewer will read them:
+  reopen the source, compare it with the new sentence, and grep every surface for the old wording.
+  One of 7.12's defects was an error that a pass 3 fix had put in.
+- **Say plainly how the passes went**: the counts, and whether pass 2 was down to small items or
+  still finding big ones (a wrong claim repeated across surfaces, a misread source). If it was
+  still finding big ones, lead the report with that and say the topic should not ship before the
+  outside review.
 
 ### 9D. Technical verification
 
@@ -656,6 +661,47 @@ finds defects cannot be assumed to have found the last of them.
    `docs/topic-audits/`; then run `npm run build:audit-index`, or `npm test` fails on drift
    (3.1's 10-05 CI run did).
 
+### 9E. The outside review: a different AI reads it cold
+
+Two inside passes, then a reviewer that is not part of this build at all (Jeff, 2026-12-26). It
+takes the place of the old third and fourth passes, so a topic that skips it has had less review
+than earlier topics did. **It does not hold up the build:** finish 9D, commit, make the files, and
+report. Jeff runs it before he says "ship it".
+
+**Make the files last, after the final fix is committed:**
+`node scripts/build-outside-review.js X.Y <scratch-dir>/outside` (with `BHT_FONT_DIR` set). It
+recaptures the topic and writes three files: `1-PASTE-THIS-PROMPT.md`, the text file and the PDF of
+slides and pictures. Read the prompt and open the PDF once. **Send Jeff all three** (the
+SendUserFile tool), since he cannot reach this container's folders, and never commit them. If a
+later fix changes the topic, make and send them again. Never add the story draft, the claim ledger
+or a list of what the inside passes found: a reviewer who is told where the errors were looks there.
+
+**Which AI, in this order:**
+
+1. **ChatGPT**, on its strongest reasoning model with web search on. A different company's model has
+   different blind spots, which is the point.
+2. **Gemini**, on the same terms, if ChatGPT will not take the files or Jeff prefers it. Use both
+   for a topic where pass 2 was still finding big errors.
+3. **A fresh Claude chat** only when neither is available. It is new to the material but is the same
+   family of model as the builder and the inside reviewers, so it is the weakest of the three.
+
+**When the findings come back** (Jeff pastes them here, or into a new session as "outside review
+for X.Y"):
+
+1. Check the `build` commit on the first line against the branch. If the topic has changed since,
+   check whether each finding still applies.
+2. Write every finding into the ledger under "Outside review", with the reviewer's name, each
+   marked `PENDING`, then commit and push before fixing anything (9C).
+3. **The outside reviewer does not have the last word either.** Judge each finding by 9C's rule and
+   defect definition. Open every source it cites yourself: a chat assistant can cite a page that
+   does not say what it claims, or does not exist. Fix the supported ones, reject the rest with a
+   one-line reason.
+4. Check each fix as in 9C, rebuild, and rerun 9D's steps 1 to 3 on what changed. If the First & 10
+   changed, move the reading fingerprint again (Phase 5, step 8).
+5. **Then stop.** One outside round, whatever it found, and no new inside pass. Report what it
+   found, what was fixed, what was rejected and why, and whether anything was big enough that Jeff
+   should take the corrected topic to a second outside reviewer.
+
 ## Phase 10: Report
 
 Tell Jeff, in plain language (he is a teacher, not a programmer):
@@ -665,15 +711,20 @@ Tell Jeff, in plain language (he is a teacher, not a programmer):
    the exact sentence from Phase 4), by his approval, or by an explicit waiver
 3. The claim ledger in totals (VERIFIED, NARROWED, REMOVED, NEEDS JEFF), then **every NEEDS
    JEFF item listed** with a recommendation
-4. What each independent reviewer found, and whether the last pass was clean
-5. The required modules and dates chosen, each with its reason, plus the minutes and launch
+4. What each independent reviewer found in the two passes, and whether pass 2 was down to small
+   items or still finding big ones
+5. **The outside review, as the next thing for him to do:** the three files, which AI to use (9E),
+   and these steps: open a new chat there, turn on web search, attach files 2 and 3, paste file 1,
+   then paste the whole answer back here. Say plainly that it has not happened yet
+6. The required modules and dates chosen, each with its reason, plus the minutes and launch
    count, so Jeff can overrule them
-6. Which checks ran, which skipped, and which were shown able to fail
-7. Adjacent findings
-8. Where the topic's Class Pulse model answers are (AndersonLogic-OS path)
-9. What is left for him: Canvas steps, dates still needed, pictures to upload, decisions
+7. Which checks ran, which skipped, and which were shown able to fail
+8. Adjacent findings
+9. Where the topic's Class Pulse model answers are (AndersonLogic-OS path)
+10. What is left for him: Canvas steps, dates still needed, pictures to upload, decisions
 
-Keep the states separate: built, committed, tested, verified, shipped. Never call something
+Keep the states separate: built, committed, tested, verified, reviewed
+outside, shipped. Never call something
 done or live without the evidence for that state.
 
 Commit on a working branch with the house message shape (see `96c5837`). Do not push to `main`.
