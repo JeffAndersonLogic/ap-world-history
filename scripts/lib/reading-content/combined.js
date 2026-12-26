@@ -1717,7 +1717,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "In January 1933, in Lomé, the capital of the French mandate of Togo, the governor raised taxes because the Depression had cut his income. Market women led thousands of people through the streets, and the new taxes were suspended. In September 1938 railway workers at Thiès, in Senegal, went on <span class=\"kt\">strike</span>: they stopped work together. They had been asking for better pay, and then one of their leaders was ordered away to another town. Soldiers shot six of them dead. Within days the government made a deal. No striker would be punished, and it would look into what they asked for."
+            "html": "In January 1933, in Lomé, the capital of the French mandate of Togo, the governor raised taxes because the Depression had cut his income. Market women led thousands of people through the streets, and the new taxes were suspended. In September 1938 railway workers at Thiès, in Senegal, went on <span class=\"kt\">strike</span>: they stopped work together. They had been asking for better pay, and then one of their leaders was ordered away to another town. Soldiers shot at least six of them dead. Within days the government made a deal. No striker would be punished, and it would look into what they asked for."
           }
         ],
         "callout": {
@@ -1839,11 +1839,11 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "Start with the peace. The <span class=\"kt\">Treaty of Versailles</span> of 1919 took from Germany about 13 percent of its land in Europe and all its colonies. It cut the German army to 100,000 men and allowed no air force. No German soldiers could enter the Rhineland, the region next to France. In Article 231 Germany had to accept \"responsibility\" for the loss and damage of the war, and in 1921 the bill was set at 132 billion gold marks. Germans of almost every party hated the treaty."
+            "html": "Start with the peace. The <span class=\"kt\">Treaty of Versailles</span> of 1919 took from Germany about 13 percent of its land in Europe and all its colonies. It cut the German army to 100,000 men and allowed no air force. No German soldiers could enter the Rhineland, the region next to France. In Article 231 Germany had to accept \"responsibility\" for the loss and damage of the war, and to pay for it. In 1921 the bill, called reparations, was set at 132 billion gold marks. Germans of almost every party hated the treaty."
           },
           {
             "type": "p",
-            "html": "But the peace was also weak. Germany paid only about a sixth of the bill, and in the 1930s the winners stopped making Germany obey the rules. Even two of the winners felt cheated. Italian nationalists called their victory \"mutilated,\" as if a piece had been cut off. Japan had asked the new League of Nations to promise that all races would be treated equally, and was turned down. The peace had left many people angry, and nobody strong enough to guard it."
+            "html": "But the peace was also weak. Germany paid only about a sixth of the bill, and in the 1930s the winners stopped making Germany obey the rules. Even two of the winners felt cheated. Italian nationalists called their victory \"mutilated,\" as if a piece had been cut off. At the peace conference Japan had asked for a promise of racial equality in the rules of the new League of Nations, and was turned down. The peace had left many people angry, and nobody strong enough to guard it."
           }
         ],
         "callout": {
@@ -1896,11 +1896,11 @@ module.exports = {
       {
         "number": "4",
         "label": "Land by Force",
-        "heading": "Nobody Stops Them, 1931 to 1939",
+        "heading": "Nobody Stops Them, 1931 to 1941",
         "blocks": [
           {
             "type": "p",
-            "html": "Older empires already had land. Some leaders wanted theirs. Japan took Manchuria, in China, in 1931, and in July 1937 it began a full war against China. Some historians say World War II really began there. In October 1935 Italy invaded Ethiopia, one of the few African countries that Europeans did not rule, and used poison gas. Ethiopia's emperor, Haile Selassie, went to the League of Nations in person and warned it: \"God and history will remember your judgment.\" The League had limited trade with Italy, but it had left out oil. It did not save Ethiopia."
+            "html": "Older empires already had land. Some leaders wanted theirs. Japan was short of coal, iron and farmland, and Manchuria, in China, had all three. Japan's army took it in 1931, and in July 1937 Japan began a full war against China. Some historians say World War II really began there. Italy's leader, Mussolini, wanted a new Roman Empire. He also wanted revenge, because Ethiopia had beaten an Italian army in 1896. In October 1935 Italy invaded Ethiopia, one of the few African countries that Europeans did not rule, and used poison gas. Ethiopia's emperor, Haile Selassie, went to the League of Nations in person and warned it: \"God and history will remember your judgment.\" The League had limited trade with Italy, but it had left out oil. It did not save Ethiopia."
           },
           {
             "type": "p",
@@ -1932,6 +1932,10 @@ module.exports = {
           {
             "type": "p",
             "html": "<strong>They tried to win people over.</strong> <span class=\"kt\">Propaganda</span> is information made to get people to think or act a certain way. It came in posters, films, songs and, above all, radio. In May 1941 nearly 54 million Americans listened to one talk by President Franklin D. Roosevelt. By about 1942 some 70 percent of German homes could listen to a radio. In July 1941 Stalin spoke to the Soviet people. His government had spent years teaching communism and had closed thousands of churches. But he opened with words about family: \"Comrades! Citizens! Brothers and sisters!\""
+          },
+          {
+            "type": "p",
+            "html": "<strong>They used ideologies.</strong> An ideology is a set of ideas about how a country should be run, and it can tell people what they owe the state. In Germany fascism said that the nation came before any person. One Nazi slogan was \"You are nothing, your nation is everything.\" A government that says so can ask for anything. In the Soviet Union communism had already put the factories and farms under the control of the state, so the government could order all of them into the war. Leaders in Britain and the United States used ideas too: they told people that they were fighting for freedom."
           },
           {
             "type": "p",
@@ -1994,7 +1998,7 @@ module.exports = {
         ],
         "callout": {
           "label": "AP Thinking, Causation",
-          "raw": "<p><strong>Two reasons, not one.</strong> New weapons made it possible to kill far more people. Total war made leaders willing to aim at cities. Explain how the two worked together.</p>"
+          "raw": "<p><strong>Two reasons, not one.</strong> Ask one question about the weapons: what could they do that older weapons could not? Ask another about total war: what did it change about who counted as a target? Then put your two answers together.</p>"
         }
       }
     ],

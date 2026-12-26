@@ -80,8 +80,8 @@ kept German troops out of the Rhineland, next to France. In Article 231 Germany 
 "responsibility" for the loss and damage of the war, and in 1921 the bill was set at 132 billion gold
 marks. Germans of almost every party hated it. But the peace was also weak. Germany paid only about
 a sixth of that bill, and the winners stopped making it obey the rules. Even two of the winners felt
-cheated: Italian nationalists called theirs a "mutilated victory," and Japan had asked the new League of
-Nations to promise that all races would be treated equally and was refused. The peace left people
+cheated: Italian nationalists called theirs a "mutilated victory," and at the peace
+conference Japan had asked for racial equality in the rules of the new League of Nations and was refused. The peace left people
 angry, and nobody strong enough to guard it.
 
 **II. The Depression opens the door.** In 1928, with jobs coming back, Hitler's **Nazi Party** won only
@@ -101,7 +101,8 @@ the east and rule it. He hid it. In May 1935 he told the world, "Germany needs p
 In November 1937 he told his top commanders behind closed doors that Germany's problem "can be solved
 only by the use of force." This is the cause the College Board puts first: **especially** these governments.
 
-**IV. Land by force, 1931 to 1939.** Old empires had land. Some leaders wanted theirs. Japan took
+**IV. Land by force, 1931 to 1941.** Old empires had land. Some leaders wanted theirs. Japan was short of
+coal, iron and farmland; Mussolini wanted a new Roman Empire, and revenge for Italy's defeat in 1896. Japan took
 Manchuria in 1931 and began a full war against China in July 1937; some historians say World War II
 began there. Italy invaded Ethiopia in October 1935 and used poison gas. The emperor, Haile Selassie,
 went to the League of Nations himself and warned, "God and history will remember your judgment." The
@@ -126,6 +127,9 @@ government used many of the same tools.
   listened to one talk by Roosevelt. In July 1941 Stalin, whose government had closed thousands of
   churches, did not begin with communism. He began, "Comrades! Citizens! Brothers and sisters!" In
   Germany, by about 1942, some 70 percent of homes could listen to Hitler.
+- **Ideologies.** Fascism told Germans that the nation came before any person ("You are nothing, your nation
+  is everything"). Communism had put Soviet factories and farms under the state, so the government could order
+  all of them into the war. Britain and the United States told people they were fighting for freedom.
 - **The colonies.** Britain's Indian Army grew to about 2.5 million. More than 500,000 Africans served
   in British forces. In the Gold Coast (now Ghana), four cinema vans had shown war films to more than
   500,000 people by the end of 1941, and asked villagers for food, savings and rubber. Colonial governments

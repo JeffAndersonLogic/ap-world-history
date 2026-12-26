@@ -65,7 +65,7 @@ model answers (AndersonLogic-OS); **Pic** the new recreations.
 | 1937: elected governments in India's provinces; Britain kept defense and foreign affairs | F10, LD, Deck, RC | Government of India Act 1935, s. 11(1). Congress governed in most of the 11 provinces. | NARROWED |
 | Lamine Senghor, Brussels, February 1927, gassed in the war, quoted | F10, LD, Deck, Evidence Lab, Pic | David Murphy, Strathprints 71856 and thetricontinental.org; *Living Age*, 15 May 1927: "It is a lie that slavery has been abolished. It has only been modernized." One translation only. | VERIFIED |
 | Lomé, January 1933: higher taxes on market women in the Depression; protest of thousands, most of them women; the increases suspended | F10, LD, Deck, Pic | Lawrance, *African Studies Review*, abstract; African Feminist Forum: 3,000 to 5,000 people, 80 per cent women. Troops came afterward and people were killed in February; the notes say so and the count is disputed. | NARROWED |
-| Thiès, late September 1938: railway workers who had been asking for better pay struck when a leader was transferred; soldiers shot six dead | F10, LD, Deck, Pic | Lescanne: "Les 6 morts et les 90 blessés du 27 septembre". Sources differ by a day, so only the month is printed. | NARROWED |
+| Thiès, late September 1938: railway workers who had been asking for better pay struck when a leader was transferred; soldiers shot at least six dead | F10, LD, Deck, Pic | Lescanne: "Les 6 morts et les 90 blessés du 27 septembre". Sources differ by a day, so only the month is printed. | NARROWED |
 | In 1939 most of the colonies of 1919 were still under imperial rule; exceptions include Egypt (1922, with limits) and Iraq (1932, with British bases) | F10, LD, Deck, RC, Map | Standard chronology; Hansard, 28 February 1922. | VERIFIED |
 | Slide notes only: Taiwan ruled by Japan from 1895 and Korea from 1910; raw silk Japan's largest export; Manchuria wanted for soybeans, coal and iron and as a guard against the Soviet Union | Deck | Unit 6 ledgers (Taiwan, Korea); University of Tokyo lecture CEHJ-9 ("the largest exporting item"); cmcarchive.org, "Mukden Incident". | VERIFIED |
 | Slide notes only: Senghor died in November 1927; France ended slavery in its colonies in 1848; colonial governments still forced people to work on roads and railways | Deck | Murphy, Strathprints 71856 (died 25 November 1927); standard chronology (decree of 27 April 1848; forced labor ended in 1946). | VERIFIED |
@@ -140,3 +140,9 @@ as an adjacent finding.
 7. A note on slide 26 told the teacher to change words that are not on the slide. Fixed.
 8. The Checkpoint 2 coach prompt carries every learning target of the lesson, not only the ones that checkpoint shows. True of every lesson: the shared renderer does it on purpose (its comment gives the evaluation results). Reported as an adjacent finding, not changed.
 - "Turkish Empire" in Source A is now explained in the word list.
+
+**History (3; one on this lesson's own surfaces):**
+1. Thiès: six dead was stated as settled. Lescanne counts six dead and 90 hurt; Iba Der Thiam's book counts seven dead and 125 hurt. Fixed: "at least six" on every surface, both counts in the slide 22 notes.
+2. The Oil Expropriation Order: wrong Key Concept code, paraphrased objective, extra reasoning skill. The room is 7.4's own page; adjacent finding.
+3. The same room gives an adviser evidence from after the decision (the decree itself, and the gifts of 12 April). Adjacent finding.
+Quotations, captions and credits: none wrong.

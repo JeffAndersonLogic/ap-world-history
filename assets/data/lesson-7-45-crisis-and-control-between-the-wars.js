@@ -211,7 +211,7 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "**India:** the **Indian National Congress** (founded 1885) moved from polite requests to mass protest after the shooting at **Amritsar** in 1919. On 6 April 1930 **Gandhi** broke the salt law, and more than 60,000 people went to jail in the campaign.",
           "In 1937 Indians elected governments in their provinces. Britain kept the army and foreign affairs.",
-          "**West Africa under French rule:** **Lamine Senghor** spoke at a congress in Brussels in 1927. Market women led a march against new taxes in **Lomé** in 1933, and the taxes were suspended. Railway workers went on strike at **Thiès** in 1938, soldiers shot six dead, and within days the government promised not to punish the strikers and to look into their demands."
+          "**West Africa under French rule:** **Lamine Senghor** spoke at a congress in Brussels in 1927. Market women led a march against new taxes in **Lomé** in 1933, and the taxes were suspended. Railway workers went on strike at **Thiès** in 1938, soldiers shot at least six dead, and within days the government promised not to punish the strikers and to look into their demands."
         ],
         image: {
           title: "The Salt March, 1930",

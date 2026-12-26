@@ -920,8 +920,8 @@ window.BEHISTORICAL_TEACHING = {
       "kc": "KC-6.3.I.B",
       "title": "Shrink the sentence. Keep the idea.",
       "template": {
-        "sentence": "To protect their own factories, countries put ==taxes on goods from other countries==, but when every country did it, ==nobody could sell abroad==, so ==trade shrank== and even more people lost their jobs.",
-        "note": "Every country taxes imports → nobody sells abroad → trade ↓ → jobs ↓",
+        "sentence": "To protect their own factories, countries put ==taxes on goods from other countries==, but when every country did it, ==everyone sold less abroad==, so ==trade shrank== and even more people lost their jobs.",
+        "note": "Every country taxes imports → everyone sells less abroad → trade ↓ → jobs ↓",
         "core": "==import taxes ↑ → trade ↓ → jobs ↓==",
         "keys": [
           {
@@ -1614,7 +1614,7 @@ window.BEHISTORICAL_TEACHING = {
           "name": "Thiès, September 1938",
           "items": [
             "**Railway workers** strike when a leader is sent away",
-            "Soldiers shoot **six** of them dead",
+            "Soldiers shoot **at least six** of them dead",
             "A deal: **no striker is punished**"
           ]
         }
@@ -1626,12 +1626,12 @@ window.BEHISTORICAL_TEACHING = {
           "Lomé, January 1933: taxes and the Depression",
           "Increase suspended; soldiers came later",
           "Thiès, September 1938: pay",
-          "Six shot dead; then a deal"
+          "At least six shot dead; then a deal"
         ],
         "land": [
           "Both pictures are AI reconstructions, not photographs. They are scenes, not evidence.",
           "Lomé is where the two topics meet. The Depression cut the colony's income, so the French governor raised taxes, some of them on market women. In January 1933 thousands of people, most of them women, marched. The increases were suspended. Soldiers were brought in afterward, and people were killed in February; sources disagree on how many.",
-          "In September 1938 railway workers at Thiès went on strike. They had been asking for better pay, and the strike began when one of their leaders, Cheikh Diack, was ordered to another post. Soldiers opened fire and killed six of them. About 90 people were hurt, about half of them soldiers and police. Within days there was a deal: no striker would be punished, and the government would look into the demands. Some accounts say pay was raised too.",
+          "In September 1938 railway workers at Thiès went on strike. They had been asking for better pay, and the strike began when one of their leaders, Cheikh Diack, was ordered to another post. Soldiers opened fire and killed at least six of them. Counts differ: one study gives six dead and about 90 people hurt; the historian Iba Der Thiam counts seven dead and 125 hurt. Within days there was a deal: no striker would be punished, and the government would look into the demands. Some accounts say pay was raised too.",
           "These are the CED's \"West African resistance (strikes/congresses) to French rule.\""
         ],
         "ask": "How did the Great Depression reach a market in Lomé?",
@@ -1902,7 +1902,7 @@ window.BEHISTORICAL_TEACHING = {
         "land": [
           "Learning objective D: \"Explain how different governments responded to economic crisis after 1900.\" The frame makes students compare, not list: one thing alike, one thing different, and a reason.",
           "The example comes from Unit 6 on purpose, so the slide models the move without answering Checkpoint 1. Have two or three students say one aloud.",
-          "If a student uses the Soviet Union, ask them to change \"economic crisis\" to \"falling behind\": its plan started before the crash."
+          "If a student uses the Soviet Union, make sure the \"because\" is about falling behind richer countries, not about the crash: its plan started first."
         ],
         "ask": "Say the sentence with any two governments from your chart.",
         "listenFor": "For example, two governments that both acted on jobs, with a difference in whether workers could strike, and a reason such as who ruled.",

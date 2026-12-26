@@ -130,9 +130,9 @@ window.BEHISTORICAL_LESSON = {
         title: "A Peace That Could Not Last, 1919",
         bullets: [
           "The **Treaty of Versailles** took from Germany about 13 percent of its land in Europe and all its colonies. It cut the army to 100,000 men, allowed no air force, and kept German soldiers out of the **Rhineland**.",
-          "Germany had to accept **\"responsibility\"** for the loss and damage of the war. In 1921 the bill was set at 132 billion gold marks. Germans of almost every party hated the treaty.",
+          "Germany had to accept **\"responsibility\"** for the loss and damage of the war. In 1921 the bill, called **reparations**, was set at 132 billion gold marks. Germans of almost every party hated the treaty.",
           "The peace was also **weak**. Germany paid only about a sixth of the bill, and in the 1930s the winners stopped making it obey the rules.",
-          "Italian nationalists called their victory \"mutilated.\" Japan asked the League of Nations to promise equal treatment for all races and was turned down."
+          "Italian nationalists called their victory \"mutilated.\" At the peace conference Japan asked for racial equality in the rules of the new League of Nations and was turned down."
         ],
         image: {
           title: "The treaty, 1919",
@@ -172,10 +172,10 @@ window.BEHISTORICAL_LESSON = {
         }
       },
       {
-        title: "Land by Force, 1931 to 1939",
+        title: "Land by Force, 1931 to 1941",
         bullets: [
-          "**Japan** took Manchuria in 1931 and began a full war against China in July **1937**. Some historians say World War II began there.",
-          "**Italy** invaded **Ethiopia** in October 1935 and used poison gas. The League of Nations limited trade with Italy but left out oil.",
+          "**Japan** wanted coal, iron and farmland. It took Manchuria in 1931 and began a full war against China in July **1937**. Some historians say World War II began there.",
+          "**Italy**'s leader wanted a new Roman Empire, and revenge for a defeat in 1896. Italy invaded **Ethiopia** in October 1935 and used poison gas. The League of Nations limited trade with Italy but left out oil.",
           "**Germany** sent troops into the Rhineland in 1936 and took Austria in March 1938. At **Munich** in September 1938 Britain and France let Hitler have part of Czechoslovakia. This was **appeasement**. Less than six months later he took Prague.",
           "In August 1939 Germany and the Soviet Union secretly agreed to divide Poland. On **1 September 1939** Germany invaded, and two days later Britain and France declared war. In December **1941** Japan attacked Pearl Harbor, and the wars in Asia and Europe became one."
         ],
@@ -192,6 +192,7 @@ window.BEHISTORICAL_LESSON = {
           "**Total war** means that a government uses all its people and resources to fight, and that enemy civilians become targets too.",
           "**Work:** Britain began to draft women in December 1941. American car factories switched to war goods in February 1942. The Soviet Union moved about 1,500 large factories east, away from the German army.",
           "**Words and pictures:** posters, films and radio. Nearly 54 million Americans heard one talk by Roosevelt in May 1941. By about 1942 some 70 percent of German homes could listen to a radio.",
+          "**Ideologies:** fascism told Germans that the nation came before any person. Communism had put Soviet factories and farms under the state, so it could order all of them into the war.",
           "**Colonies:** Britain's Indian Army grew to about 2.5 million, and more than 500,000 Africans served in British forces. Colonial governments also forced people to work, and in Bengal a famine tied to the war killed about 2 to 3 million people."
         ],
         image: {

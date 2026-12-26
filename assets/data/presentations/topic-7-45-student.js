@@ -221,8 +221,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "title": "Shrink the sentence. Keep the idea.",
       "kc": "KC-6.3.I.B",
       "template": {
-        "sentence": "To protect their own factories, countries put ==taxes on goods from other countries==, but when every country did it, ==nobody could sell abroad==, so ==trade shrank== and even more people lost their jobs.",
-        "note": "Every country taxes imports → nobody sells abroad → trade ↓ → jobs ↓",
+        "sentence": "To protect their own factories, countries put ==taxes on goods from other countries==, but when every country did it, ==everyone sold less abroad==, so ==trade shrank== and even more people lost their jobs.",
+        "note": "Every country taxes imports → everyone sells less abroad → trade ↓ → jobs ↓",
         "core": "==import taxes ↑ → trade ↓ → jobs ↓==",
         "keys": [
           {
@@ -735,7 +735,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "name": "Thiès, September 1938",
           "items": [
             "**Railway workers** strike when a leader is sent away",
-            "Soldiers shoot **six** of them dead",
+            "Soldiers shoot **at least six** of them dead",
             "A deal: **no striker is punished**"
           ],
           "visual": {

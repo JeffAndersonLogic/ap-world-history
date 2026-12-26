@@ -37,7 +37,7 @@
       },
       {
         label: "Lomé and Thiès",
-        detail: "In Lomé in January 1933 market women led a protest against new taxes. At Thiès in September 1938 railway workers went on strike. Soldiers shot six of them dead, and the government then promised not to punish the strikers."
+        detail: "In Lomé in January 1933 market women led a protest against new taxes. At Thiès in September 1938 railway workers went on strike. Soldiers shot at least six of them dead, and the government then promised not to punish the strikers."
       }
     ]
   };

@@ -101,7 +101,7 @@ window.BEHISTORICAL_TEACHING = {
         "points": [
           "Total war: use everyone, and target everyone",
           "Work: women, car factories, 1,500 factories moved east",
-          "Words: radio, posters, nationalism turned up",
+          "Words: radio, posters, nationalism turned up. Ideologies as tools",
           "Colonies: Indian Army, cinema vans, forced work, Bengal"
         ]
       },
@@ -423,11 +423,20 @@ window.BEHISTORICAL_TEACHING = {
       "students": "Why did Stalin begin with \"brothers and sisters\"?"
     },
     {
-      "id": "colonies",
-      "label": "People in the colonies were pulled in too.",
+      "id": "ideology",
+      "label": "Two ideologies go to war.",
       "minutes": 1,
       "slide": 19,
       "range": "40-41",
+      "teacher": "The CED names both ideologies",
+      "students": "The two ideologies hated each other. What did both of them say a person owes the state?"
+    },
+    {
+      "id": "colonies",
+      "label": "People in the colonies were pulled in too.",
+      "minutes": 1,
+      "slide": 20,
+      "range": "41-42",
       "teacher": "An AI reconstruction of a van, labeled",
       "students": "Why might a farmer in the Gold Coast help Britain win? Why might he not?"
     },
@@ -435,8 +444,8 @@ window.BEHISTORICAL_TEACHING = {
       "id": "chart",
       "label": "Two columns in. Where is the difference?",
       "minutes": 1,
-      "slide": 20,
-      "range": "41-42",
+      "slide": 21,
+      "range": "42-43",
       "teacher": "Students fill two columns, then compare",
       "students": "Which country do you think limited freedom? All four, or only two?"
     },
@@ -444,8 +453,8 @@ window.BEHISTORICAL_TEACHING = {
       "id": "codes",
       "label": "What could happen to you?",
       "minutes": 2,
-      "slide": 21,
-      "range": "42-44",
+      "slide": 22,
+      "range": "43-45",
       "teacher": "Row 1 is the model",
       "students": "All four countries are on this list. So was there any difference?"
     },
@@ -453,8 +462,8 @@ window.BEHISTORICAL_TEACHING = {
       "id": "difference",
       "label": "He asked for two victories.",
       "minutes": 2,
-      "slide": 22,
-      "range": "44-46",
+      "slide": 23,
+      "range": "45-47",
       "teacher": "Public criticism, in wartime, in print",
       "students": "Does this letter prove that the United States was free, or that it was not?"
     },
@@ -462,8 +471,8 @@ window.BEHISTORICAL_TEACHING = {
       "id": "raids",
       "label": "From months, to days, to one night, to one bomb.",
       "minutes": 2,
-      "slide": 23,
-      "range": "46-48",
+      "slide": 24,
+      "range": "47-49",
       "teacher": "Slow down; these are people",
       "students": "What gets smaller from left to right, and what does not?"
     },
@@ -471,8 +480,8 @@ window.BEHISTORICAL_TEACHING = {
       "id": "why",
       "label": "Why were most of the dead civilians?",
       "minutes": 1,
-      "slide": 24,
-      "range": "48-49",
+      "slide": 25,
+      "range": "49-50",
       "teacher": "Technology made it possible",
       "students": "Which half matters more: that they could, or that they would?"
     },
@@ -480,8 +489,8 @@ window.BEHISTORICAL_TEACHING = {
       "id": "after",
       "label": "The world tries again to keep the peace.",
       "minutes": 1,
-      "slide": 25,
-      "range": "49-50",
+      "slide": 26,
+      "range": "50-51",
       "teacher": "Objective F: consequences too",
       "students": "What was missing from the League that the United Nations had?"
     },
@@ -489,8 +498,8 @@ window.BEHISTORICAL_TEACHING = {
       "id": "retell",
       "label": "Four causes brought the war. Four governments fought it.",
       "minutes": 3,
-      "slide": 26,
-      "range": "50-53",
+      "slide": 27,
+      "range": "51-54",
       "teacher": "Show it, hide it, redraw from memory",
       "students": "Cover the names. Can you tell which government is which from the three columns?"
     },
@@ -498,8 +507,8 @@ window.BEHISTORICAL_TEACHING = {
       "id": "synthesis",
       "label": "Say it in one sentence: why it came.",
       "minutes": 1,
-      "slide": 27,
-      "range": "53-54",
+      "slide": 28,
+      "range": "54-55",
       "teacher": "Objective F, answered in one sentence",
       "students": "Say the sentence with any two causes from your list."
     },
@@ -507,17 +516,17 @@ window.BEHISTORICAL_TEACHING = {
       "id": "synthcompare",
       "label": "Say it in one sentence: how they fought it.",
       "minutes": 1,
-      "slide": 28,
-      "range": "54-55",
+      "slide": 29,
+      "range": "55-56",
       "teacher": "Objective G, answered in one sentence",
       "students": "Which half of your sentence is harder to prove?"
     },
     {
       "id": "worktime",
       "label": "Now you explain it.",
-      "minutes": 33,
-      "slide": 29,
-      "range": "55-88",
+      "minutes": 32,
+      "slide": 30,
+      "range": "56-88",
       "teacher": "All four required, in order",
       "students": "Which cause did you put first, and has it changed since you read?"
     },
@@ -525,7 +534,7 @@ window.BEHISTORICAL_TEACHING = {
       "id": "close",
       "label": "In a total war, the kitchen is part of the front.",
       "minutes": 2,
-      "slide": 30,
+      "slide": 31,
       "range": "88-90",
       "teacher": "Back to the kitchen: now answer it",
       "students": "So why would a government want a radio in every kitchen?"
@@ -1126,7 +1135,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         "land": [
           "Four moves. Students copy the drawing and add the new part each time.",
-          "One: Japan had taken Manchuria in 1931. In July 1937 fighting near Beijing grew into a full war with China, and some historians say World War II began there. Two: Italy already ruled Eritrea and part of Somalia. In October 1935 it invaded Ethiopia, one of the few African countries Europeans did not rule, and used poison gas.",
+          "One: Japan had taken Manchuria in 1931. It was short of coal, iron and farmland, and Manchuria had all three. In July 1937 fighting near Beijing grew into a full war with China, and some historians say World War II began there. Two: Italy already ruled Eritrea and part of Somalia. Mussolini wanted a new Roman Empire, and revenge for Italy's defeat by Ethiopia in 1896. In October 1935 Italy invaded Ethiopia, one of the few African countries Europeans did not rule, and used poison gas.",
           "Three: Germany sent troops into the Rhineland in 1936, took Austria in March 1938, the edge of Czechoslovakia in October 1938 and Prague in March 1939. Four: on 23 August 1939 Germany and the Soviet Union promised not to attack each other, and secretly divided Poland. Germany invaded on 1 September, the Soviet Union on 17 September.",
           "The Key Concept calls this \"continued imperialist aspirations.\" Continued is the word to stress. Britain and France already had empires, and they had taken them by force too."
         ],
@@ -1252,7 +1261,7 @@ window.BEHISTORICAL_TEACHING = {
           },
           {
             "label": "Empire",
-            "note": "Japan and Italy wanted land, as others already had"
+            "note": "Japan wanted coal, iron and land; Italy, a new Rome"
           },
           {
             "label": "Dictators",
@@ -1456,6 +1465,57 @@ window.BEHISTORICAL_TEACHING = {
         "ask": "Why did Stalin begin with \"brothers and sisters\"?",
         "listenFor": "He needed people who did not love communism to fight for their homes and families.",
         "ap": "\"Intensified forms of nationalism\": Stalin's first words are the best example in the lesson."
+      }
+    },
+    {
+      "phase": "ideology",
+      "kind": "split-mirror",
+      "eyebrow": "V · Everyone Into the War · Ideas",
+      "kc": "KC-6.2.IV.A.ii",
+      "title": "Two ideologies go to war.",
+      "footer": "An **ideology** is a set of ideas about how a country should be run, and what people **owe** it.",
+      "template": {
+        "left": {
+          "name": "Fascism, in Germany"
+        },
+        "right": {
+          "name": "Communism, in the Soviet Union"
+        },
+        "rows": [
+          {
+            "label": "The idea",
+            "left": "The **nation** comes before any person",
+            "right": "The **state** runs the economy for the workers"
+          },
+          {
+            "label": "What it looked like",
+            "left": "A slogan: “You are nothing, your nation is **everything**.”",
+            "right": "Factories and farms already under **state control**"
+          },
+          {
+            "label": "In the war",
+            "left": "The government can ask for **any sacrifice**",
+            "right": "The government can order **every factory** to change or move"
+          }
+        ]
+      },
+      "notes": {
+        "minutes": 1,
+        "keys": [
+          "The CED names both ideologies",
+          "Not a cause here: a tool",
+          "Different ideas, same demand",
+          "Democracies: \"we fight for freedom\""
+        ],
+        "land": [
+          "The Key Concept says governments \"used ideologies, including fascism and communism to mobilize all of their state's resources for war.\" Section III taught fascism as a cause. Here it is a tool.",
+          "The slogan is a common Nazi one: \"Du bist nichts, dein Volk ist alles.\" If the nation is everything, then any sacrifice can be asked for.",
+          "In the Soviet Union the plans of the 1930s had already put the factories and farms under the state (Topic 7.4). That is why it could move about 1,500 factories by order.",
+          "Britain and the United States used ideas as well. They told people that they were fighting for freedom, which is the very promise James G. Thompson held them to."
+        ],
+        "ask": "The two ideologies hated each other. What did both of them say a person owes the state?",
+        "listenFor": "Everything the state asks for. The difference in what a person could refuse comes in section VI.",
+        "ap": "This is the reason students need for Checkpoint 2, step 2: why the governments differed."
       }
     },
     {
@@ -1777,12 +1837,12 @@ window.BEHISTORICAL_TEACHING = {
           {
             "from": 0,
             "to": 1,
-            "label": "Made it possible"
+            "label": "Made what possible?"
           },
           {
             "from": 2,
             "to": 2,
-            "label": "Made leaders willing"
+            "label": "Changed what for leaders?"
           }
         ]
       },
@@ -2042,7 +2102,7 @@ window.BEHISTORICAL_TEACHING = {
         ]
       },
       "notes": {
-        "minutes": 33,
+        "minutes": 32,
         "keys": [
           "All four required, in order",
           "Skill Builder: 3.D on Hiroshima",

@@ -97,7 +97,23 @@ model answers (AndersonLogic-OS); **Pic** the new recreations.
 | Soldiers of the West African Frontier Force carry off stones that marked the edge of Italy's empire, border of Kenya and Italian Somaliland, 1941 | Evidence Lab | Imperial War Museums, E 2003: "remove monumental stones placed by the Italians to mark the boundary of their new empire". Photographer H. J. Clements, British army. | VERIFIED |
 | By June 1936 the League's strongest members were ready to end the limits on trade with Italy | LD (Primary Source) | The League ended sanctions in July 1936, two weeks after the speech; Britain's government had announced on 18 June that it would propose this. | VERIFIED |
 | Wilson, in the chair, said the racial equality vote had to be unanimous although most votes were in favor | Deck notes | Shimazu, as in the row above. | VERIFIED |
+| Japan was short of coal, iron and farmland, and Manchuria had them | F10, LD, Deck | *Business History* 2024 (ironmaking in Manchuria): Ishihara Kanji's 1931 plan names Anshan iron and Fushun coal; Economy of Manchukuo. | VERIFIED |
+| Mussolini wanted a new Roman Empire, and revenge for Italy's defeat by Ethiopia in 1896 | F10, LD, Deck | World History Encyclopedia, "Italo-Ethiopian Wars"; several other accounts agree on both motives. | VERIFIED |
+| Nazi slogan: "Du bist nichts, dein Volk ist alles" ("You are nothing, your nation is everything") | F10, Deck | Buchenwald Memorial teaching materials; German Historical Museum (LeMO), "Volksgemeinschaft". "Volk" is people or nation. | VERIFIED |
+| Soviet factories and farms were already under state control when the war began | F10, LD, Deck | The Five-Year Plans and collective farms, 7.4 (KC-6.3.I.A.i). | VERIFIED |
 
 ## Review findings
 
-None yet.
+### Pass 1 (2026-12-26): one page reviewer, one history reviewer
+
+**Page (10):**
+1. "Governments used ideologies, including fascism and communism" (KC-6.2.IV.A.ii) was only on the band, never taught. Fixed: a paragraph in the reading, a bullet on card 5, a new slide, the story.
+2. The Munich Table shows KC-6.2.IV.D, a Unit 8 code. Adjacent finding: the room is 7.6's own page.
+3. Checkpoint 1 asks why Japan or Italy wanted land, and the page did not say. Fixed in the reading, card 4 and slides.
+4. Japan asked for racial equality at the 1919 peace conference, not of the League, which did not exist yet. Fixed on every surface.
+5. The section 7 callout and slide 25's labels came close to answering Checkpoint 2, step 4. Fixed: both are now questions.
+6. The Skill Builder sentence frame broke in two on screen. Fixed.
+7. The map key named Accra, which is not on the map. Fixed.
+8. The Munich Table's questions are hard to decode. Adjacent finding.
+9. "Reparations" was a focus term no surface used. Fixed: now defined in the reading and card 1.
+10. "1931 to 1939" and "1931 to 1941" for the same section. Fixed: 1941.

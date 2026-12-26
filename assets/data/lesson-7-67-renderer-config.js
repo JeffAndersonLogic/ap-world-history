@@ -35,8 +35,8 @@ lesson.map = { ...lesson.map, ...{
       detail: "Japan attacked the American navy in Hawaii in December 1941. The war was now fought around the world."
     },
     {
-      label: "Accra and Bengal",
-      detail: "Two places under British rule. From Accra, vans with movie screens carried war films to villages in the Gold Coast (now Ghana). In Bengal a famine tied to the war killed about 2 to 3 million people."
+      label: "The Gold Coast and Bengal",
+      detail: "Two places under British rule. Vans with movie screens carried war films to villages in the Gold Coast, now Ghana. In Bengal a famine tied to the war killed about 2 to 3 million people."
     },
     {
       label: "Hiroshima, 1945",
@@ -92,7 +92,7 @@ lesson.skillBuilder = {
       text: "Find evidence that shows a part is wrong. Example: a photograph shows that the second register was never turned on."
     }
   ],
-  prompt: "Now try it. On 9 August 1945, three days after the bomb on Hiroshima, President Harry Truman spoke to Americans by radio. SOURCE A, his claim: “The world will note that the first atomic bomb was dropped on Hiroshima, a military base. That was because we wished in this first attack to avoid, insofar as possible, the killing of civilians.” In 1946 a United States government team that had gone to Japan to study the damage published its report. The team did not choose the targets. SOURCE B, from the report: “As the headquarters of the Second Army and of the Chugoku Regional Army, it was one of the most important military command stations in Japan.” And also: “Hiroshima and Nagasaki were chosen as targets because of their concentration of activities and population.” First, put Truman's claim in your own words. It has two parts: what Hiroshima was, and why it was chosen. Second, copy words from Source B that support one part. Third, copy words from Source B that modify or refute the other part. Fourth, finish this sentence: “Source B ... Truman's claim, because ...” Use support, modify or refute.",
+  prompt: "Now try it. On 9 August 1945, three days after the bomb on Hiroshima, President Harry Truman spoke to Americans by radio. SOURCE A, his claim: “The world will note that the first atomic bomb was dropped on Hiroshima, a military base. That was because we wished in this first attack to avoid, insofar as possible, the killing of civilians.” In 1946 a United States government team that had gone to Japan to study the damage published its report. The team did not choose the targets. SOURCE B, from the report: “As the headquarters of the Second Army and of the Chugoku Regional Army, it was one of the most important military command stations in Japan.” And also: “Hiroshima and Nagasaki were chosen as targets because of their concentration of activities and population.” First, put Truman's claim in your own words. It has two parts: what Hiroshima was, and why it was chosen. Second, copy words from Source B that support one part. Third, copy words from Source B that modify or refute the other part. Fourth, finish this sentence: “Source B ______ Truman's claim, because ______.” Use support, modify or refute.",
   criteria: [
     "I put both parts of Truman's claim in my own words.",
     "I copied words from the report that support one part, and said how.",

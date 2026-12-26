@@ -489,7 +489,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "Empire",
-            "note": "Japan and Italy wanted land, as others already had"
+            "note": "Japan wanted coal, iron and land; Italy, a new Rome"
           },
           {
             "label": "Dictators",
@@ -632,6 +632,38 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "priority": "Hitler and the news his government chose, in some **70 percent** of homes",
             "responseLabel": "Notice",
             "response": "Listening to **another country's** station was a crime"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "split-mirror",
+      "eyebrow": "V · Everyone Into the War · Ideas",
+      "title": "Two ideologies go to war.",
+      "footer": "An **ideology** is a set of ideas about how a country should be run, and what people **owe** it.",
+      "kc": "KC-6.2.IV.A.ii",
+      "template": {
+        "left": {
+          "name": "Fascism, in Germany"
+        },
+        "right": {
+          "name": "Communism, in the Soviet Union"
+        },
+        "rows": [
+          {
+            "label": "The idea",
+            "left": "The **nation** comes before any person",
+            "right": "The **state** runs the economy for the workers"
+          },
+          {
+            "label": "What it looked like",
+            "left": "A slogan: “You are nothing, your nation is **everything**.”",
+            "right": "Factories and farms already under **state control**"
+          },
+          {
+            "label": "In the war",
+            "left": "The government can ask for **any sacrifice**",
+            "right": "The government can order **every factory** to change or move"
           }
         ]
       }
@@ -862,12 +894,12 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "from": 0,
             "to": 1,
-            "label": "Made it possible"
+            "label": "Made what possible?"
           },
           {
             "from": 2,
             "to": 2,
-            "label": "Made leaders willing"
+            "label": "Changed what for leaders?"
           }
         ]
       }
