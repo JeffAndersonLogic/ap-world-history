@@ -144,3 +144,16 @@ The reviewer could not open Holbrook (1985) for the Gold Coast vans; the builder
 5. The map question's answer was printed in order in the key. New question.
 6. "Enemy aliens" was never explained. Replaced by "people from enemy countries".
 7. Five hard words in the Primary Source and the Skill Builder now have meanings beside them.
+
+**History (6), all fixed:**
+1. "In public he hid it" covered three aims, two of them published in the Nazi program (1920) and *Mein Kampf*.
+   Now: he had said so for years; what he hid was that he was ready to use force.
+2. Slide 22 gave death as the penalty for spreading foreign news. The decree of 1 September 1939 says prison,
+   and death "in particularly serious cases." Fixed.
+3. Slide 9 gave the confidence to the president. It was the men around him (Meissner's affidavit). Fixed.
+4. The Lissitzky poster was designed in 1941 and printed in 1942 (its own imprint). Caption and title fixed.
+5. "Your grandparents came from Japan": most of the citizens held were the children of immigrants (Densho).
+   Fixed: parents.
+6. Slide 7's snowy scene stood beside "July 1932". Fixed: the slide says it imagines the winter before.
+- The builder also narrowed the People's Court caption: the archive does not say that a trial is opening.
+- The reviewer could not open Holbrook (1985) for the Gold Coast vans; the builder's row records what it says.

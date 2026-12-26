@@ -134,14 +134,14 @@ window.BEHISTORICAL_STUDENT_DECK = {
     },
     {
       "kind": "frame-number",
-      "eyebrow": "II · Hard Times Open the Door · Germany, July 1932",
+      "eyebrow": "II · Hard Times Open the Door · Germany",
       "title": "What the crash did to the vote.",
       "kc": "KC-6.2.IV.B.ii",
       "template": {
         "number": "37%",
         "unit": "of the vote for the Nazi Party",
         "range": "July 1932",
-        "text": "In 1928, before the crash, it had been **2.6 percent**. Now it was the biggest party, but still **not a majority**.",
+        "text": "In 1928, before the crash, it had been **2.6 percent**. Now it was the biggest party, but still **not a majority**. The picture imagines Berlin the winter before.",
         "visual": {
           "ai": true,
           "url": "../assets/images/topics/7-67/recreation-berlin-no-work-1932.jpg",
@@ -195,7 +195,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "steps": [
           {
             "label": "30 January 1933",
-            "text": "The president **appoints** Hitler chancellor, sure that he can be controlled."
+            "text": "The president **appoints** Hitler chancellor. The men around the president are sure Hitler can be controlled."
           },
           {
             "label": "February",
@@ -793,7 +793,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "codes": [
               "S"
             ],
-            "why": "Prison. For spreading what you heard: death."
+            "why": "Prison. For spreading what you heard: prison, or even death."
           },
           {
             "date": "Britain, 1940",
@@ -813,7 +813,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "date": "United States, 1942",
-            "text": "Your ==grandparents came from Japan==.",
+            "text": "Your ==parents came from Japan==.",
             "codes": [
               "L"
             ],

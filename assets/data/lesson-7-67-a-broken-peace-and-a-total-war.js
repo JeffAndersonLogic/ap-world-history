@@ -214,7 +214,7 @@ window.BEHISTORICAL_LESSON = {
         ],
         image: {
           title: "The People's Court, Berlin, 1944",
-          caption: "Roland Freisler (center), the head of the People's Court, gives the Nazi salute as a trial opens. An army general and the chief prosecutor stand beside him. German Federal Archives.",
+          caption: "Roland Freisler (center), the head of the People's Court, gives the Nazi salute in the courtroom. An army general and the chief prosecutor stand beside him. German Federal Archives.",
           url: "../assets/images/commons/bundesarchiv-bild-151-39-23-volksgerichtshof-reinecke-freisler-lautz-0279ef.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_151-39-23%2C_Volksgerichtshof%2C_Reinecke%2C_Freisler%2C_Lautz.jpg"
         }

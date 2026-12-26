@@ -214,10 +214,10 @@ lesson.images = [
     alt: "A color poster. A blond woman in a dark work coat and blue shirt throws both arms wide against an orange sky. Lines of planes fly over her, and factories with smoking chimneys and tanks are behind her feet. The words read: Women of Britain, come into the factories."
   },
   {
-    title: "Everything for the Front! 1941",
+    title: "Everything for the Front!",
     url: "../assets/images/commons/everything-for-the-front-ussr-wwii-propaganda-poster-1386e4.jpg",
     sourceUrl: "https://commons.wikimedia.org/wiki/File:Everything_for_the_Front%2C_USSR_WWII_propaganda_poster.jpg",
-    caption: "Soviet poster by El Lissitzky, 1941. The words at the top ask for more tanks, planes, guns and shells. The large words at the bottom read “Everything for the front! Everything for victory!”",
+    caption: "Soviet poster, designed by El Lissitzky in 1941 and printed in 1942. The words at the top ask for more tanks, planes, guns and shells. The large words at the bottom read “Everything for the front! Everything for victory!”",
     prompt: "NOTICE the two faces, and what is behind them and around them. INFER who this poster is talking to and what it wants from them. Compare it with the British poster: what do both want? What could happen to a Soviet worker who left a war job without permission, and does the poster say so?",
     alt: "A red, black and white poster. The faces of a young man with goggles on his forehead and a young woman look to the right. Behind them is a huge factory floor. A bomber with red stars flies above them and a tank with a red star rolls in front. Large Russian words run across the top and bottom."
   },
