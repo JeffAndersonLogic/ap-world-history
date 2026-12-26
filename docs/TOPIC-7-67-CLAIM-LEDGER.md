@@ -35,7 +35,7 @@ model answers (AndersonLogic-OS); **Pic** the new recreations.
 | Basic rights suspended 28 February; laws without parliament 23 March; one legal party 14 July 1933 | F10, LD, Deck | USHMM, Reichstag Fire Decree, Enabling Act, Law Against the Founding of New Parties. | VERIFIED |
 | Fascism; totalitarian (student definitions) | F10, LD, Deck | USHMM, "Fascism"; Merriam-Webster. "Tries to control", because no state controlled everything. | NARROWED |
 | Hitler, 21 May 1935: "Germany needs peace and desires peace." | F10, Deck | Norman Baynes, *The Speeches of Adolf Hitler* (Oxford, 1942), p. 1220. | VERIFIED |
-| Hitler, 5 November 1937, in private: the problem "can be solved only by the use of force" | F10, Deck | GHDI, Hossbach record: "Germany's problem can be solved only by the use of force, and this is never without attendant risk." Written from memory five days later; historians dispute whether it was a plan (notes and slide). | VERIFIED |
+| Hitler, 5 November 1937, in private: the problem "can be solved only by the use of force" | F10, Deck | GHDI, Hossbach record: "Germany's problem can be solved only by the use of force, and this is never without attendant risk." Written up five days later from keyword notes (Bussmann, *VfZ* 16, 1968: "aufgrund von stichwortartigen Notizen"); historians dispute whether it was a plan (notes and slide). | VERIFIED |
 | Japan took Manchuria in 1931; full war with China from July 1937; some historians date World War II from then | F10, LD, Deck, Map | US Office of the Historian; History.com: "what some historians consider the start". | VERIFIED |
 | Italy invaded Ethiopia on 3 October 1935, used poison gas, and entered Addis Ababa on 5 May 1936 | F10, LD, Deck, Map | EBSCO; SIPRI, "Italo-Ethiopian war". No tonnage or gas death toll is given. | VERIFIED |
 | The League limited trade with Italy but left out oil | F10, LD, Deck, PS | EBSCO: "not a prohibition against the sale of iron, coal, and oil". Never says oil would have stopped Italy. | VERIFIED |
@@ -117,3 +117,16 @@ model answers (AndersonLogic-OS); **Pic** the new recreations.
 8. The Munich Table's questions are hard to decode. Adjacent finding.
 9. "Reparations" was a focus term no surface used. Fixed: now defined in the reading and card 1.
 10. "1931 to 1939" and "1931 to 1941" for the same section. Fixed: 1941.
+
+**History (8):**
+1. The Munich Table's Key Concept code. Adjacent finding, as above.
+2. The Hossbach record was called "from memory". Bussmann (1968) and 1000dokumente.de say it was written up from keyword notes. Fixed in the reading, the slide and its notes.
+3. Roosevelt's 27 May 1941 address was called "a friendly talk". It announced an unlimited national emergency. Fixed.
+4. The Munich Table says Czechoslovakia lacked an "equal seat"; it was not invited. Adjacent finding.
+5. The Munich Table offers a March 1939 card in a scene set in September 1938. Adjacent finding.
+6. The Munich Table's Holocaust Museum link is dead (404, confirmed). Adjacent finding.
+7. The map key implied that the Soviet Union was fighting Japan in 1941. Fixed: "Fighting Germany by the end of 1941", key and introduction.
+8. Accra is not on the map. Already fixed (page finding 7).
+The reviewer could not open Holbrook (1985) for the Gold Coast vans; the builder's own row records what it says.
+
+**Builder's own finding:** "Bombers could reach any city" (slide 25, story) was too strong. Fixed: cities far from the front.

@@ -128,7 +128,7 @@
     <rect x="0" y="0" width="640" height="145" rx="14" fill="url(#paper)" stroke="#3E4447" stroke-width="2" opacity=".97"/>
     <text class="small" x="18" y="28" font-weight="700">Map Key</text>
       <rect x="18" y="38" width="40" height="23" rx="4" fill="#C9A46A" fill-opacity=".6" stroke="#6B3E1F" stroke-width="3"/><text class="small" x="74" y="56">Took land by force in the 1930s</text>
-      <rect x="18" y="71" width="40" height="23" rx="4" fill="#B6C2A2" fill-opacity=".6" stroke="#5E6B4C" stroke-width="3"/><text class="small" x="74" y="89">Fought against them by the end of 1941</text>
+      <rect x="18" y="71" width="40" height="23" rx="4" fill="#B6C2A2" fill-opacity=".6" stroke="#5E6B4C" stroke-width="3"/><text class="small" x="74" y="89">Fighting Germany by the end of 1941</text>
       <rect x="18" y="104" width="40" height="23" rx="4" fill="#9FB0AE" fill-opacity=".6" stroke="#4E6260" stroke-width="3"/><text class="small" x="74" y="122">British colonies that sent soldiers and supplies: two examples</text>
   </g>
 

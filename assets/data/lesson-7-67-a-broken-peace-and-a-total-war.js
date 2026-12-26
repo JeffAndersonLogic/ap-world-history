@@ -241,7 +241,7 @@ window.BEHISTORICAL_LESSON = {
     url: "../assets/images/instructional-maps/topic-7-67.svg",
     sourceUrl: "../assets/images/instructional-maps/topic-7-67.svg",
     caption: "BeHistorical reference map. Shaded regions are approximate, and only some of the countries in the war are shown.",
-    intro: "The gold countries took land by force in the 1930s. The green countries fought against them by the end of 1941. The dots mark places in the story.",
+    intro: "The gold countries took land by force in the 1930s. The green countries were fighting Germany by the end of 1941. The dots mark places in the story.",
     prompt: "Put these places in order by date: Mukden, Addis Ababa, Munich, Warsaw, Pearl Harbor. Then look at how far apart they are. What does the map show about why this is called a world war?"
   },
   first10: {

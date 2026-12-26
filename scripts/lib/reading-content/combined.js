@@ -1890,7 +1890,7 @@ module.exports = {
         ],
         "callout": {
           "label": "AP Thinking, Sourcing",
-          "raw": "<p><strong>Ask who was in the room.</strong> Hitler spoke of peace when the whole world was listening and of force when only a few men were. An officer wrote the second meeting down from memory five days later, and historians still argue over how exact a plan it was. Which of the two would you trust more, and why?</p>"
+          "raw": "<p><strong>Ask who was in the room.</strong> Hitler spoke of peace when the whole world was listening and of force when only a few men were. An officer wrote up the second meeting five days later, from short notes, and historians still argue over how exact a plan it was. Which of the two would you trust more, and why?</p>"
         }
       },
       {

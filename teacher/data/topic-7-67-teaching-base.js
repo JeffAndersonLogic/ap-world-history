@@ -949,7 +949,7 @@ window.BEHISTORICAL_TEACHING = {
           {
             "label": "How we know",
             "left": "It was **printed** at the time",
-            "right": "An officer wrote it down **from memory**, five days later"
+            "right": "An officer wrote it up **five days later**, from short notes"
           }
         ]
       },
@@ -959,13 +959,13 @@ window.BEHISTORICAL_TEACHING = {
           "Model 2.C out loud",
           "Purpose changes with the audience",
           "Let students say the so what",
-          "Second source: notes from memory",
+          "Second source: written up five days later",
           "They practice on Haile Selassie, Module 08"
         ],
         "land": [
           "Model the skill: audience and purpose. Do not stop at who heard it. Say how it changes your reading.",
           "Say it aloud: \"When everyone was listening he wanted other countries to stay calm, so the first line is strong evidence of what he wanted them to believe. It is weak evidence of what he planned.\" Then ask students to do the second one.",
-          "Be fair about the second source. It is known as the Hossbach record, after the officer who wrote it. He did it from memory five days after the meeting, and historians still argue over how exact a plan it was. It is not a tape recording. But what happened next fits it.",
+          "Be fair about the second source. It is known as the Hossbach record, after the officer who wrote it. He kept no word-for-word record. He wrote this up five days after the meeting, from short notes, and historians still argue over how exact a plan it was. It is not a tape recording. But what happened next fits it.",
           "Students practice the same skill on Haile Selassie's speech in Module 08."
         ],
         "ask": "Which of the two would you trust more to tell you his aims? What is the problem with it?",
@@ -1427,7 +1427,7 @@ window.BEHISTORICAL_TEACHING = {
           {
             "name": "Roosevelt, May 1941",
             "label": "What people heard",
-            "priority": "A friendly talk from the White House. Nearly **54 million** Americans listened",
+            "priority": "A warning from the White House: the country faces an **emergency**. Nearly **54 million** Americans listened",
             "responseLabel": "Notice",
             "response": "They could **turn it off**, and newspapers could argue with him"
           },

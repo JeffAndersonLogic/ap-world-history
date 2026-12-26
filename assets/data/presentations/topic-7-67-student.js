@@ -246,7 +246,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "label": "How we know",
             "left": "It was **printed** at the time",
-            "right": "An officer wrote it down **from memory**, five days later"
+            "right": "An officer wrote it up **five days later**, from short notes"
           }
         ]
       }
@@ -615,7 +615,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "name": "Roosevelt, May 1941",
             "label": "What people heard",
-            "priority": "A friendly talk from the White House. Nearly **54 million** Americans listened",
+            "priority": "A warning from the White House: the country faces an **emergency**. Nearly **54 million** Americans listened",
             "responseLabel": "Notice",
             "response": "They could **turn it off**, and newspapers could argue with him"
           },

@@ -1690,9 +1690,9 @@ module.exports = [
       { zone: [10.5, 51.5, 5, 3.5], label: 'GERMANY', labelSide: 'above', tone: 'gold', legend: 'Took land by force in the 1930s' },
       { zone: [12.5, 42.5, 4.5, 4], label: 'ITALY', labelSide: 'left', tone: 'gold', legend: 'Took land by force in the 1930s' },
       { zone: 'japan', label: 'JAPAN', labelSide: 'right', tone: 'gold', legend: 'Took land by force in the 1930s' },
-      { zone: [-3, 53, 3.6, 3.6], label: 'BRITAIN', labelSide: 'left', tone: 'sage', legend: 'Fought against them by the end of 1941' },
-      { zone: 'unitedStates', label: 'UNITED STATES', labelSide: 'above', tone: 'sage', legend: 'Fought against them by the end of 1941' },
-      { zone: [84, 60, 32, 8], label: 'SOVIET UNION', labelSide: 'above', tone: 'sage', legend: 'Fought against them by the end of 1941' },
+      { zone: [-3, 53, 3.6, 3.6], label: 'BRITAIN', labelSide: 'left', tone: 'sage', legend: 'Fighting Germany by the end of 1941' },
+      { zone: 'unitedStates', label: 'UNITED STATES', labelSide: 'above', tone: 'sage', legend: 'Fighting Germany by the end of 1941' },
+      { zone: [84, 60, 32, 8], label: 'SOVIET UNION', labelSide: 'above', tone: 'sage', legend: 'Fighting Germany by the end of 1941' },
       { zone: [77, 20, 8, 8], label: 'INDIA', labelSide: 'left', tone: 'slate', legend: 'British colonies that sent soldiers and supplies: two examples' },
       { zone: [-1.2, 8, 3.5, 3.5], label: 'GOLD COAST', labelSide: 'left', tone: 'slate', legend: 'British colonies that sent soldiers and supplies: two examples' }
     ],
@@ -1708,7 +1708,7 @@ module.exports = [
     ],
     legend: [
       { kind: 'area', tone: 'gold', text: 'Took land by force in the 1930s' },
-      { kind: 'area', tone: 'sage', text: 'Fought against them by the end of 1941' },
+      { kind: 'area', tone: 'sage', text: 'Fighting Germany by the end of 1941' },
       { kind: 'area', tone: 'slate', text: 'British colonies that sent soldiers and supplies: two examples' }
     ],
     note: 'The dots mark places in the story. Shaded regions are approximate, not borders. Many more countries and colonies were in the war.'
