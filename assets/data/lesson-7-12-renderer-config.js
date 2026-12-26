@@ -31,7 +31,7 @@
       },
       {
         label: "Togoland and Qingdao",
-        detail: "The war reached both within weeks because Germany held both. British and French forces took Togoland, a German colony, in August 1914. Japan attacked Germany's base at Qingdao and took it that November."
+        detail: "Togoland was a German colony in West Africa; British and French forces took it in August 1914. Qingdao was a German naval base in China; Japan attacked it and took it that November."
       },
       {
         label: "Russian Empire, Petrograd",
@@ -102,12 +102,12 @@
 
   lesson.checkpoints = [
     {
-      title: "Checkpoint 1: One Old Order, Four Causes",
+      title: "Checkpoint 1: Two Old Orders, Four Causes",
       subtitle: "Checks Learning Targets 1 and 2 and Success Criteria 1 and 2.",
-      cardDesc: "How pressure from inside and outside broke one old order before the war, and one fact for each of the four causes of World War I.",
+      cardDesc: "How two old orders broke before the war, in China and in Mexico, and one fact for each of the four causes of World War I.",
       learningTargets: [lesson.learningTargets[0].target, lesson.learningTargets[1].target],
       successCriteria: [lesson.successCriteria[0].criteria, lesson.successCriteria[1].criteria],
-      prompt: "Answer in two steps. (1) Choose the Qing Empire in China OR Díaz's Mexico. Name one pressure from inside the country and one pressure from outside it, with a specific fact for each. Then explain how they helped break the old order. (2) World War I had four causes: competing for empire, quarrels over land, a flawed system of alliances, and intense nationalism. Write one sentence for each cause. Give a specific fact, and say how it raised the danger of war.",
+      prompt: "Answer in three steps. (1) Qing China: name one pressure from inside the empire and one pressure from outside it, with a specific fact for each. Then explain how they helped break the empire. (2) Mexico: in one or two sentences, explain how the political crisis of 1910 became a revolution. (3) World War I had four causes: competing for empire, quarrels over land, a flawed system of alliances, and intense nationalism. Write one sentence for each cause. Give a specific fact, and say how it raised the danger of war.",
       responseType: "Checkpoint 1",
       terms: [
         "inside",
@@ -138,7 +138,8 @@
       focus: [
         "Name one pressure from inside, with a fact.",
         "Name one pressure from outside, with a fact.",
-        "Explain how they helped break the old order.",
+        "Explain how they helped break the empire.",
+        "Explain how Mexico's political crisis of 1910 became a revolution.",
         "Give one fact for each of the four causes of the war, and say how it raised the danger."
       ]
     },
@@ -148,7 +149,7 @@
       cardDesc: "The steps from Sarajevo to a world war, how the war helped break one more empire, and what changed and what kept going.",
       learningTargets: [lesson.learningTargets[2].target],
       successCriteria: [lesson.successCriteria[2].criteria],
-      prompt: "Explain how one murder led to a world war, and what the war helped bring down. (1) Connect the murder in Sarajevo to a world war in three steps. For each step, name a leader or government and the decision it made, and explain how that decision pushed the next government to act. Then name one of the four causes and say where you see it in your chain. (2) Choose the Russian OR the Ottoman Empire. Explain how World War I helped break it, and name one trouble it already had before the war. (3) For the empire you chose, name one important thing that changed and one important thing that kept going, with a specific fact for each.",
+      prompt: "Explain how one murder led to a world war, and what the war helped bring down. (1) Connect the murder in Sarajevo to a world war in three steps. For each step, name a leader or government and the decision it made, and explain how that decision pushed the next government to act. Then name one of the four causes and say where you see it in your chain. (2) Choose the Russian OR the Ottoman Empire. Explain how World War I helped break it, and name one trouble it already had before the war. (3) For the empire you chose, name one important thing that changed and one important thing that kept going, with a specific fact for each. (4) Russia had two revolutions in 1917. In one or two sentences, explain how the fall of the tsar led to a communist revolution.",
       responseType: "Checkpoint 2",
       skill: "Causation",
       terms: [
@@ -181,14 +182,15 @@
         "Connect the murder to a world war in three steps, say how each decision pushed the next one, and name one cause at work.",
         "Explain how the war helped break the empire you chose.",
         "Name one trouble that empire already had before the war.",
-        "Name one change and one thing that kept going, with a fact for each."
+        "Name one change and one thing that kept going, with a fact for each.",
+        "Explain how the fall of the tsar led to a communist revolution."
       ]
     }
   ];
 
   lesson.evidenceLab = {
     title: "Evidence Lab: Old Orders and Rival Powers",
-    task: "Choose at least two evidence cards. Say what kind of source each one is and who made it, name one precise detail from each rather than summarizing it, explain what that detail shows, and name one thing each source cannot tell you. The caption identifies the source; it does not supply your conclusion.",
+    task: "Choose at least two evidence cards. Say what kind of source each one is and who made it (or say that the card does not tell you), name one precise detail from each rather than summarizing it, explain what that detail shows, and name one thing each source cannot tell you. The caption identifies the source; it does not supply your conclusion.",
     prompt: "Make a claim about how the old political order changed between 1900 and 1923. Support it with one card about an old order breaking (the Boxer print, the Mexican Constitution, or the Decree on Land) and one card about the war (the Balkan map, the German cartoon, or the French poster). Then explain one connection between your two cards, or say why there is none."
   };
 
@@ -217,7 +219,7 @@
       title: "The Balkans after the Balkan Wars, about 1914",
       url: "../assets/images/commons/pre-world-war-i-map-of-the-balkan-peninsula-showing-the-borders-after-826663.jpg",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:Pre-World_War_I_map_of_the_Balkan_peninsula_showing_the_borders_after_the_treaty_of_Treaty_of_Bucharest_in_1913.jpg",
-      caption: "Les Balkans, a Belgian wall map (second edition, Perin, Brussels, about 1914) showing the borders set by the Treaty of Bucharest in 1913. The names are in French: Serbie is Serbia, Bulgarie Bulgaria, Roumanie Romania, Grèce Greece, Albanie Albania, Turquie the Ottoman Empire. Hongrie (Hungary) and Bosnie (Bosnia), top left, belonged to Austria-Hungary. Public domain.",
+      caption: "Les Balkans, a Belgian wall map (second edition, Perin, Brussels, about 1914) showing the borders after the Balkan Wars of 1912 and 1913. The names are in French: Serbie is Serbia, Bulgarie Bulgaria, Roumanie Romania, Grèce Greece, Albanie Albania, Turquie the Ottoman Empire. Hongrie (Hungary) and Bosnie (Bosnia), top left, belonged to Austria-Hungary. Public domain.",
       prompt: "NOTICE how little land in Europe the Ottoman Empire (Turquie) still holds, and how far south Serbia (Serbie) now reaches. INFER why a bigger Serbia alarmed Austria-Hungary, its neighbor to the north and west. What does this map show about the regional conflict that a map of the alliances leaves out?",
       alt: "A colored wall map of the Balkan peninsula with French labels. Serbia is in the middle, Austria-Hungary's lands, labeled Hongrie and Bosnie, are at the top left, and the Ottoman Empire, labeled Turquie, holds only a small corner of Europe near Istanbul."
     },
@@ -234,7 +236,7 @@
       url: "../assets/images/commons/ordre-de-mobilisation-generale-affiche-imprimerie-nationale-1er-aout-1-ed58c5.jpg",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:Ordre_de_mobilisation_g%C3%A9n%C3%A9rale._Affiche._Imprimerie_nationale._%281er_ao%C3%BBt_1914%29._%2812085204525%29.jpg",
       caption: "Poster ordering the general mobilization of the French army and navy, posted across France on 1 August 1914. The printer's line at the bottom reads 1904; the date was written in by hand: \"Le premier jour de la mobilisation est le dimanche deux août 1914\" (\"The first day of mobilization is Sunday, 2 August 1914\"). Scan by the BDIC (now La contemporaine), Nanterre, via Wikimedia Commons, CC BY 2.0.",
-      prompt: "NOTICE which words were printed and which were written in by hand, and who the order calls up (find TOUS LES HOMMES, \"all men\", and TROUPES COLONIALES, \"colonial troops\"). INFER what a poster printed years ahead, with only the date left blank, tells you about how ready the great powers were for war. Which step of the five weeks is this, and what did Germany do the same day?",
+      prompt: "NOTICE which words were printed and which were written in by hand, and who the order calls up (find TOUS LES HOMMES, \"all men\", and TROUPES COLONIALES, \"colonial troops\"). INFER what a poster printed years ahead, with only the date left blank, tells you about how ready France was for war. Which step of the five weeks is this, and what did Germany do the same day?",
       alt: "A printed French poster headed with crossed flags and the words Armée de Terre et Armée de Mer, Ordre de Mobilisation Générale. The date, 2 August 1914, is written in by hand."
     },
     {
@@ -245,7 +247,7 @@
         "(2) The landed estates ... shall be placed at the disposal of the volost land committees and the uyezd Soviets of Peasants' Deputies pending the convocation of the Constituent Assembly."
       ],
       alt: "A printed plate of the Decree on Land, 1917: (1) Landed proprietorship is abolished forthwith without any compensation. (2) The landed estates ... shall be placed at the disposal of the volost land committees and the uyezd Soviets of Peasants' Deputies pending the convocation of the Constituent Assembly.",
-      caption: "The first two points of the land decree Lenin read to the Congress of Soviets the day after the Bolsheviks took power, in the English translation published on marxists.org. A volost was a rural district; an uyezd was a county.",
+      caption: "The first two points of the land decree Lenin read to the Congress of Soviets the day after the Bolsheviks took power, in the English translation published on marxists.org. Some words to know: landed proprietorship means landlords owning the land; forthwith means at once; pending the convocation of means until the meeting of. A volost was a rural district; an uyezd was a county.",
       prompt: "NOTICE who loses land in point (1) and who decides what happens to it in point (2). INFER what the decree promised peasants. What would you need to know about the years after 1917 before you could say the promise was kept?"
     }
   ];

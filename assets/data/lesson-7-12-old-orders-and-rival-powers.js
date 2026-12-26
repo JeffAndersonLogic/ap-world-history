@@ -56,7 +56,7 @@ window.BEHISTORICAL_LESSON = {
   ],
   successCriteria: [
     {
-      criteria: "I can choose the Qing Empire or Díaz's Mexico, name one pressure from inside and one from outside with a fact for each, and explain how they helped break the old order.",
+      criteria: "I can name one pressure from inside and one from outside the Qing Empire, with a fact for each, explain how they helped break it, and explain how a political crisis in Mexico became a revolution.",
       kc: "KC-6.2.I.A; KC-6.2.II.D",
       theme: "Governance"
     },
@@ -66,7 +66,7 @@ window.BEHISTORICAL_LESSON = {
       theme: "Governance"
     },
     {
-      criteria: "I can connect the murder in Sarajevo to a world war through decisions leaders made, explain how the war helped break the Russian or Ottoman Empire, and name one change and one thing that kept going, with a fact for each.",
+      criteria: "I can connect the murder in Sarajevo to a world war through decisions leaders made, explain how the war helped break the Russian or Ottoman Empire, name one change and one thing that kept going, with a fact for each, and explain how the fall of the tsar led to a communist revolution.",
       kc: "KC-6.2.I.A; KC-6.2.IV.B.i; Unit 7: Learning Objectives A and B",
       theme: "Governance"
     }
@@ -249,12 +249,12 @@ window.BEHISTORICAL_LESSON = {
   },
   primarySource: {
     title: "Primary Source: Two Promises, 1914 and 1917",
-    intro: "Two short documents, one from each half of the story. SOURCE A is a telegram of 6 July 1914, eight days after the murder in Sarajevo. Germany's chancellor, Theobald von Bethmann Hollweg, sent it to Germany's ambassador in Vienna, the capital of Austria-Hungary. Historians call the promise in it the “Blank Check.” (English translation in Outbreak of the World War: German Documents Collected by Karl Kautsky, Carnegie Endowment for International Peace, 1924, No. 15.) SOURCE B is from Lenin's April Theses, published in the Bolshevik newspaper Pravda on 7 April 1917 (20 April by our calendar), weeks after the tsar fell. (English translation in Lenin's Collected Works, Volume 24, Progress Publishers, 1964, as published on marxists.org.) An ellipsis marks words left out. Some words to know: a soviet was a council elected by workers, soldiers or peasants; “confiscation” means taking property without paying for it.",
+    intro: "Two short documents, one from each half of the story. SOURCE A is a telegram of 6 July 1914, eight days after the murder in Sarajevo. Germany's chancellor, Theobald von Bethmann Hollweg, sent it to Germany's ambassador in Vienna, the capital of Austria-Hungary. Historians call the promise in it the “Blank Check.” (English translation in Outbreak of the World War: German Documents Collected by Karl Kautsky, Carnegie Endowment for International Peace, 1924, No. 15.) SOURCE B is from Lenin's April Theses, published in the Bolshevik newspaper Pravda on 7 April 1917 (20 April by our calendar), weeks after the tsar fell. (English translation in Lenin's Collected Works, Volume 24, Progress Publishers, 1964, as published on marxists.org.) An ellipsis marks words left out. Some words to know: in Source A, “His Majesty” is Germany's emperor, Kaiser Wilhelm II, and Franz Joseph is the emperor of Austria-Hungary; “not within his competence” means it is not his business to decide. In Source B, a soviet was a council elected by workers, soldiers or peasants; “confiscation” means taking property without paying for it.",
     text: "SOURCE A: Finally, as far as concerns Serbia, His Majesty, of course, can not interfere in the dispute now going on between Austria-Hungary and that country, as it is a matter not within his competence. The Emperor Franz Joseph may, however, rest assured that His Majesty will faithfully stand by Austria-Hungary, as is required by the obligations of his alliance and of his ancient friendship. / SOURCE B: 3) No support for the Provisional Government; the utter falsity of all its promises should be made clear ... 6) ... Confiscation of all landed estates. Nationalisation of all lands in the country, the land to be disposed of by the local Soviets of Agricultural Labourers' and Peasants' Deputies.",
     questions: [
       "Source A: Copy the words that make the promise, and copy the words that say what Germany will not do about Serbia. Put each one into your own words. Which of the four causes of the war does this telegram show?",
       "Source B: What does Lenin want done about the Provisional Government and about the land? Why might a peasant who had no land, in the third year of a war, like these words?",
-      "Put the two sources in one chain. Using the lesson, explain how the kind of decision in Source A helped lead, three years later, to a Russia in which Lenin could publish Source B."
+      "Put the two sources in one chain. Using the lesson, explain in three steps how Germany's promise in Source A helped lead to a world war, how the war helped bring down the tsar, and why many people in Russia were then ready to listen to Lenin in Source B."
     ]
   },
   beSurreal: {

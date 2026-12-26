@@ -1280,7 +1280,7 @@ module.exports = {
       "Contextualization"
     ],
     "supportCards": {
-      "beforeYouRead": "<strong>Two old orders broke. Rivals went to war. The war finished two more. Much kept going.</strong> As you read, keep one chart with four rows: China, Mexico, Russia, the Ottomans. For each one, write the pressure from inside, the pressure from outside, the year it broke, and what kept going.",
+      "beforeYouRead": "<strong>Two old orders broke. Rivals went to war. The war finished two more. Much kept going.</strong> As you read, keep one chart with four rows: China, Mexico, Russia, the Ottomans. Leave an empty line after Mexico: the world war will go there. For each one, write the pressure from inside, the pressure from outside, the year it broke, and what kept going.",
       "readingTarget": "Why did old orders break after 1900, why did the strongest powers go to war with each other, and what did that war change?"
     },
     "vocabulary": [

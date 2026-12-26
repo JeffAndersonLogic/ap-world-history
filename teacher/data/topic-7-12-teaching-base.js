@@ -514,8 +514,8 @@ window.BEHISTORICAL_TEACHING = {
           "Taking notes is part of this lesson. Five slides are built for it: Boil It Down teaches the shorthand, the Notebook Pages show what a page should look like, the Growing Chart comes back with a row more each time, Sketch It draws the alliances one move at a time, and Code the Margin has students label each step of the five weeks. Most reveal one piece per press: let students write first, then press.",
           "Cut for time and kept on the original 7.1 and 7.2 decks: the Mexican Constitution slide, the Bolshevik promise check, the near misses, the war plan as its own chain, the telegram stack and the calendar.",
           "Bridge only: how the war was fought (7.3), economies between the wars (7.4), mandates (7.5), the next war (7.6), the Armenian genocide (7.8, which is never a side point: if a student asks, say it is real, it belongs to these years, and the course studies it on its own day), and the end of the empires at sea (Unit 8).",
-          "Checkpoint 1 assesses one early fall and the four causes. Checkpoint 2 declares Causation and assesses both objectives: three steps to a world war, then how the war helped finish Russia or the Ottoman Empire, then one change and one continuity.",
-          "Pictures: five new scenes made for this lesson, and three from the 7.2 deck (Agadir, the Balkan border, the telegraph room), are AI-generated reconstructions, labeled on their slides. They set a scene and are never evidence. The Evidence Lab holds only real objects."
+          "Checkpoint 1 assesses the two early falls, China and Mexico, and the four causes. Checkpoint 2 declares Causation and assesses both objectives: three steps to a world war, then how the war helped finish Russia or the Ottoman Empire, then one change and one continuity, then how the fall of the tsar led to a communist revolution.",
+          "Pictures: six new scenes made for this lesson, and two from the 7.2 deck (the Balkan border, the telegraph room), are AI-generated reconstructions, labeled on their slides. They set a scene and are never evidence. The Evidence Lab holds only real objects."
         ],
         "ask": "What is the one sentence I want every student to leave with?",
         "listenFor": "Pressure from inside and outside broke two old orders before 1914; competition for empire, quarrels over land, a web of promises and national pride turned one murder into a world war; the war helped finish two more old orders, and much kept going.",
@@ -965,7 +965,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         "land": [
           "Students fill the first two rows of their own chart, then check against the slide. The lit row, Mexico, is the one they have just heard.",
-          "Read the two rows down, not across. Under \"Kept going\" both show men of the old world still holding power. Under \"Broke\" both dates come before 1914. The empty rows are named on purpose, so students can see where the story is going.",
+          "Read the two rows down, not across. Under \"Kept going\", China shows a man of the old order still in power; Mexico shows new men ruling in an old way, as generals. Under \"Broke\" both dates come before 1914. The empty rows are named on purpose, so students can see where the story is going.",
           "Keep the chart open: it comes back full at the end of the lesson."
         ],
         "ask": "What is alike in the last column for China and Mexico?",
@@ -1012,7 +1012,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         "land": [
           "Bridge first: we have seen what the strong did to old orders. The strong were not a team. They wanted land, raw materials and markets, and by 1914 almost all of Africa was claimed, so there was little left to take without taking it from a rival.",
-          "The picture is an AI reconstruction, not a photograph: the bay of Agadir, on Morocco's Atlantic coast, in July 1911, seen from the old hilltop town, with a grey steamship, smoke rising from its funnels, out in the bay. The real Panther was a small gunboat, smaller than the ship drawn here, and the real Agadir of 1911 was smaller than the town drawn here. It is a scene, not evidence.",
+          "The picture is an AI reconstruction, not a photograph: the bay of Agadir, on Morocco's Atlantic coast, in July 1911, seen from a crumbling wall on the hill, with a grey steamship, smoke rising from its funnels, out in the bay. The real Panther was a small gunboat, smaller than the ship drawn here. It is a scene, not evidence.",
           "Twice Germany challenged France over Morocco. In 1905 Kaiser Wilhelm II landed at Tangier and spoke up for Morocco's independence, a challenge to France's plans there. At a conference at Algeciras, in Spain, in 1906, Britain backed France.",
           "On 1 July 1911 a small German gunboat, the Panther, anchored off Agadir. Germany said it was protecting German interests; it wanted compensation for letting France take Morocco. In July a British minister, David Lloyd George, warned Germany in a public speech. In November Germany accepted a slice of the French Congo, in central Africa, and let France make Morocco a protectorate.",
           "War was avoided both times. But each crisis pushed Britain and France closer together and left Germany feeling surrounded. Competition for empire did not start the war; it taught the powers to distrust each other."
@@ -1364,9 +1364,9 @@ window.BEHISTORICAL_TEACHING = {
       "title": "A promise with the amount left blank.",
       "template": {
         "quote": "Finally, as far as concerns Serbia, His Majesty, of course, can not interfere in the dispute now going on between Austria-Hungary and that country ... The Emperor Franz Joseph may, however, rest assured that His Majesty will faithfully stand by Austria-Hungary, as is required by the obligations of his alliance and of his ancient friendship.",
-        "who": "Theobald von Bethmann Hollweg, Germany's chancellor, to the German ambassador in Vienna",
+        "who": "Germany's chancellor to the German ambassador in Vienna. His Majesty is Germany's Kaiser; Franz Joseph is Austria-Hungary's emperor.",
         "when": "6 July 1914 · English translation, 1924",
-        "question": "What does Germany **leave to Vienna**, and what does it **promise**?"
+        "question": "What does Germany **leave to Austria-Hungary**, and what does it **promise**?"
       },
       "notes": {
         "minutes": 2,
@@ -1505,7 +1505,7 @@ window.BEHISTORICAL_TEACHING = {
           {
             "label": "The empires",
             "change": "From 4 August",
-            "connection": "**India, Canada, Australia, New Zealand** and **South Africa** at war with Britain. Fighting in German **Togoland**."
+            "connection": "**India, Canada, Australia, New Zealand** and **South Africa** enter the war on Britain's side. Fighting in German **Togoland**."
           },
           {
             "label": "Beyond Europe",
@@ -1590,7 +1590,7 @@ window.BEHISTORICAL_TEACHING = {
           "How the war was fought is Topic 7.3. The peace is 7.5 and 7.6."
         ],
         "ask": "Say it in one sentence: why 1917 and not 1905?",
-        "listenFor": "Because the First World War broke the army and emptied the bread shops, so the soldiers who had saved the tsar in 1905 joined the crowds in 1917.",
+        "listenFor": "Because the First World War broke the army and emptied the bread shops, and the soldiers in the capital joined the crowds, when most of the army had obeyed the tsar in 1905.",
         "ap": "Contextualization (4.B), modeled: the event, the bigger story, and how the bigger story explains the timing.",
         "avoid": "Avoid \"the war caused the Russian Revolution\" on its own. The troubles were old; the war is why they broke the tsar when they did."
       }
@@ -1653,7 +1653,7 @@ window.BEHISTORICAL_TEACHING = {
       "template": {
         "rows": [
           {
-            "cue": "What was old trouble?",
+            "cue": "What trouble did it already have?",
             "lines": [
               "==Debt== to foreign lenders; land lost for a century",
               "Peoples who wanted nations of their own"
@@ -1788,21 +1788,18 @@ window.BEHISTORICAL_TEACHING = {
       "kc": "Unit 7: Learning Objective A",
       "title": "Say it in one sentence: the old orders.",
       "template": {
-        "frame": "In ___, pressure from inside, such as ___, and pressure from outside, such as ___, broke the old order. Afterward ___ changed, but ___ kept going.",
+        "frame": "In ___, pressure from inside, such as ___, and pressure from outside, such as ___, broke the old order. Afterward the old ruler was gone, but ___ kept going.",
         "words": [
+          "New Army officers",
+          "people without land",
+          "peoples who wanted nations",
           "the indemnity",
           "foreign owners",
           "the world war",
-          "foreign debt",
-          "reforms",
-          "land",
-          "the emperor",
-          "the dictator",
-          "the tsar",
-          "the sultan",
-          "generals"
+          "army men in charge",
+          "rulers no one could vote out"
         ],
-        "prompt": "Fill it in from memory. Use your chart only to check."
+        "prompt": "Name the country yourself. Then use your chart only to check."
       },
       "notes": {
         "minutes": 1,
@@ -1829,7 +1826,7 @@ window.BEHISTORICAL_TEACHING = {
       "template": {
         "frame": "{{A cause}} helped turn a crisis into a war, because it led {{someone}} to {{a choice they made}}, and so {{what happened next}}.",
         "exampleLabel": "Filled in, with an earlier war",
-        "example": "From Unit 5: **Taxes made without their consent** helped turn a quarrel into a war, because they led **American colonists** to **boycott British goods**, and so **Britain sent soldiers and passed harsher laws**."
+        "example": "From Unit 5: **Taxes made without their consent** helped turn a quarrel into a war, because they led **American colonists** to **dump a cargo of British tea in Boston harbor**, and so **Britain closed the port and passed harsher laws**."
       },
       "notes": {
         "minutes": 1,
@@ -1864,7 +1861,7 @@ window.BEHISTORICAL_TEACHING = {
           {
             "code": "Module 06",
             "name": "Checkpoint 1",
-            "note": "One old order, four causes. On your own, no coach.",
+            "note": "Two old orders, four causes. On your own, no coach.",
             "url": "../unit-7/lesson-7-12-old-orders-and-rival-powers.html#modules"
           },
           {
@@ -1893,8 +1890,8 @@ window.BEHISTORICAL_TEACHING = {
         ],
         "land": [
           "The routine of the paired days: 02 First & 10, 05 Skill Builder, 06 Checkpoint 1, 08 Primary Source and 10 Checkpoint 2, gathered with Gather All My Work into one Canvas submission. The First & 10 is done; these are the other four, in order.",
-          "Skill Builder (4.B): why this murder, when others before it had not started a world war. Checkpoint 1 (independent, no coach): one early fall with its two pressures, then a fact for each of the four causes. Primary Source: Germany's telegram of 6 July 1914 and Lenin's theses of April 1917.",
-          "Checkpoint 2 (Causation): three steps from the murder to a world war, then how the war helped finish Russia or the Ottoman Empire, then one change and one thing that kept going. No student can earn full credit from one topic alone.",
+          "Skill Builder (4.B): why this murder, when others before it had not started a world war. Checkpoint 1 (independent, no coach): China with its two pressures, Mexico's crisis, then a fact for each of the four causes. Primary Source: Germany's telegram of 6 July 1914 and Lenin's theses of April 1917.",
+          "Checkpoint 2 (Causation): three steps from the murder to a world war, then how the war helped finish Russia or the Ottoman Empire, then one change and one thing that kept going, then how the fall of the tsar led to a communist revolution. No student can earn full credit from one topic alone.",
           "Protect the independent writing time. Checkpoint 2 may use Socrates and finishes at home if needed. Early finishers: the Evidence Lab (Module 07) or the Petrograd order (Module 09)."
         ],
         "ask": "Which three steps, and which empire, will you use in Checkpoint 2?",

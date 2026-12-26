@@ -1,10 +1,10 @@
 # Combined Lesson 7.12 Image Prompts: AI Historical Reconstructions for the Deck
 
 **Written 2026-12-25** in the 7.12 build (Topics 7.1 and 7.2). Jeff asked for five new photorealistic
-cinematic historical recreations, "extremely historically accurate". All five were made. Each sits in
-a different place and season: a palace in Beijing, a sugar estate in Mexico, a shipyard in England, a
-bread line in Petrograd and a hill town in Anatolia. No violence is pictured. Three more scenes in the
-deck (Agadir, the Balkan border, the telegraph room) come from the 7.2 deck and are recorded in
+cinematic historical recreations, "extremely historically accurate". All five were made, and a sixth
+(Agadir) was added in review pass 2. Each of the five sits in a different place and season: a palace in Beijing, a sugar estate in Mexico, a shipyard in England, a
+bread line in Petrograd and a hill town in Anatolia. No violence is pictured. Two more scenes in the
+deck (the Balkan border, the telegraph room) come from the 7.2 deck and are recorded in
 `docs/TOPIC-7-2-IMAGE-PROMPTS.md`.
 
 Generator: Canva's image generation. Each was placed full-bleed on a 16:9 page, exported at 1920x1080,
@@ -27,20 +27,22 @@ evidence, and not on the lesson page's lecture cards, which have no AI label.
 
 File: `forbidden-city-1900.jpg`
 
-**Prompt as used.** "Photorealistic cinematic wide view of a vast empty palace courtyard in the
-Forbidden City, Beijing, winter dawn, 1912. A great hall with yellow tiled double roofs and red columns
-stands on three tiers of white marble terraces. No signs or writing. In front, far apart on the grey
-stone paving, an old palace servant with a long braid and dark blue robe sweeps with a broom, and a
-younger, taller servant carries two buckets on a pole. Weeds grow between the stones. Cold pale light."
+**Prompt as used.** "Photorealistic cinematic wide view of a vast empty palace courtyard in the Forbidden
+City, Beijing, on a hot summer day in August 1900. A great hall with yellow tiled double roofs and red
+columns stands on three tiers of white marble terraces. No signs or writing. Tall green weeds and grass
+grow between the grey paving stones. Far apart in front, a thin old palace servant with a shaved forehead
+and grey braid, in a light loose cotton robe, sweeps with a straw broom, and a younger, broader servant in
+dark blue thin cotton trousers and shirt with a black braid carries two buckets on a pole. Bright hazy
+sunlight."
 
-**Check before use, and result.** Three marble terraces with a carved central ramp: yes. Double-eaved
-tiled roof, red columns: yes. Queues: yes. Two people, clearly different in age, build and task: yes.
-Nothing in the scene fixes a year between 1900 and 1912, so the slide says "about 1900".
-**Painted out or corrected:** two modern lightning rods on the roof; the front of both men's heads,
-which the generator left unshaved (Qing men shaved it); invented characters on the name board.
-**Not exact:** the hall has fewer bays than the Hall of Supreme Harmony, so the slide says the hall is
+**Check before use, and result.** Marble terraces with a carved central ramp: yes. Double-eaved tiled
+roof, red columns: yes. Shaved heads and queues: yes. Summer clothes and green weeds, to match the
+slide's "August 1900": yes. Two people, clearly different in age, build, clothes and task: yes.
+**Corrected by hand:** the old man's braid made grey; an invented character on the name board.
+**Not exact:** the hall has fewer bays than the Hall of Supreme Harmony, so the notes say the hall is
 not drawn exactly.
-**Rejected:** a first version with two terraces and no visible queues.
+**Rejected:** a version with two terraces and no visible queues; a winter version, with padded jackets
+and dead weeds, that did not fit August (review pass 2).
 
 ## 2. A sugar estate in Morelos, Mexico, about 1912 (the Mexico slide)
 
@@ -113,3 +115,20 @@ building the picture does not show.
 **Rejected:** a row of near-identical men in front of an "Assembly building" that did not look like the
 real one (a long, low building with a tall arched main storey); a street with a television aerial,
 electric cables and skylights.
+
+## 6. The bay of Agadir, Morocco, July 1911 (the Morocco slide)
+
+File: `agadir-bay-1911.jpg`. Made in review pass 2, because the 7.2 deck's Agadir picture shows two men
+who look like copies of each other. The 7.2 deck still uses its own picture.
+
+**Prompt as used.** "Photorealistic cinematic wide view over the bay of Agadir, Morocco, on a clear morning
+in July 1911, seen from a crumbling mud-brick wall on a dry hilltop. In the left foreground two very
+different people look out to sea: a heavyset old fisherman with a white beard, a loose undyed cream wool
+robe and a brown skullcap, seated on the wall; and, a few steps away, a tall thin boy of fourteen,
+bareheaded with short dark hair, in a short faded blue tunic and bare feet, standing beside a loaded
+donkey. Below, a long empty sandy beach with a few small wooden fishing boats. Far out in the bay a small
+grey steamship with two tall funnels lies at anchor. No modern buildings, no lettering."
+
+**Check before use, and result.** Two different people: yes. Two funnels, as the *Panther* had: yes.
+Wooden boats, no modern buildings: yes. **Not exact:** the ship is drawn larger than the real gunboat,
+and the notes say so.

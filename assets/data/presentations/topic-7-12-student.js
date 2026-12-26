@@ -38,7 +38,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "visual": {
           "ai": true,
           "url": "../assets/images/topics/7-12/forbidden-city-1900.jpg",
-          "alt": "A historical reconstruction, AI-generated: the great stone courtyard of the Forbidden City in Beijing, about 1900, with dry weeds between the paving stones, a vast wooden hall with a double tiled roof on three white marble terraces, an old servant with a long braid sweeping with a broom, and a younger servant with a long braid carrying two wooden buckets on a pole",
+          "alt": "A historical reconstruction, AI-generated: the great stone courtyard of the Forbidden City in Beijing, about 1900, on a hot, hazy day in summer, with green weeds between the paving stones, a vast wooden hall with a double tiled roof on three white marble terraces, an old servant in a light cotton robe with a thin grey braid sweeping with a broom, and a younger servant in dark blue cotton, far across the courtyard, carrying two wooden buckets on a pole",
           "position": "50% 45%"
         }
       }
@@ -334,8 +334,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
         ],
         "visual": {
           "ai": true,
-          "url": "../assets/images/topics/7-2/agadir-1911.jpg",
-          "alt": "A historical reconstruction, AI-generated: the bay of Agadir in Morocco in July 1911, seen from crumbling mud-brick walls on a hilltop where two Moroccan men in hooded robes look out to sea beside a donkey, with fishing boats on the beach below and a small grey warship with two funnels at anchor far out in the bay",
+          "url": "../assets/images/topics/7-12/agadir-bay-1911.jpg",
+          "alt": "A historical reconstruction, AI-generated: the bay of Agadir in Morocco in July 1911, seen from a crumbling mud-brick wall on a dry hilltop: an old man with a white beard sits on the wall, a barefoot boy in a blue tunic stands beside a loaded donkey, wooden fishing boats lie on the beach below, and a grey warship with two funnels is far out in the bay",
           "position": "50% 50%"
         }
       }
@@ -614,9 +614,9 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kc": "KC-6.2.IV.B.i",
       "template": {
         "quote": "Finally, as far as concerns Serbia, His Majesty, of course, can not interfere in the dispute now going on between Austria-Hungary and that country ... The Emperor Franz Joseph may, however, rest assured that His Majesty will faithfully stand by Austria-Hungary, as is required by the obligations of his alliance and of his ancient friendship.",
-        "who": "Theobald von Bethmann Hollweg, Germany's chancellor, to the German ambassador in Vienna",
+        "who": "Germany's chancellor to the German ambassador in Vienna. His Majesty is Germany's Kaiser; Franz Joseph is Austria-Hungary's emperor.",
         "when": "6 July 1914 · English translation, 1924",
-        "question": "What does Germany **leave to Vienna**, and what does it **promise**?",
+        "question": "What does Germany **leave to Austria-Hungary**, and what does it **promise**?",
         "visual": {
           "ai": true,
           "url": "../assets/images/topics/7-2/foreign-ministry-telegraph-1914.jpg",
@@ -721,7 +721,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "label": "The empires",
             "change": "From 4 August",
-            "connection": "**India, Canada, Australia, New Zealand** and **South Africa** at war with Britain. Fighting in German **Togoland**."
+            "connection": "**India, Canada, Australia, New Zealand** and **South Africa** enter the war on Britain's side. Fighting in German **Togoland**."
           },
           {
             "label": "Beyond Europe",
@@ -814,7 +814,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "template": {
         "rows": [
           {
-            "cue": "What was old trouble?",
+            "cue": "What trouble did it already have?",
             "lines": [
               "==Debt== to foreign lenders; land lost for a century",
               "Peoples who wanted nations of their own"
@@ -909,21 +909,18 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "title": "Say it in one sentence: the old orders.",
       "kc": "Unit 7: Learning Objective A",
       "template": {
-        "frame": "In ___, pressure from inside, such as ___, and pressure from outside, such as ___, broke the old order. Afterward ___ changed, but ___ kept going.",
+        "frame": "In ___, pressure from inside, such as ___, and pressure from outside, such as ___, broke the old order. Afterward the old ruler was gone, but ___ kept going.",
         "words": [
+          "New Army officers",
+          "people without land",
+          "peoples who wanted nations",
           "the indemnity",
           "foreign owners",
           "the world war",
-          "foreign debt",
-          "reforms",
-          "land",
-          "the emperor",
-          "the dictator",
-          "the tsar",
-          "the sultan",
-          "generals"
+          "army men in charge",
+          "rulers no one could vote out"
         ],
-        "prompt": "Fill it in from memory. Use your chart only to check."
+        "prompt": "Name the country yourself. Then use your chart only to check."
       }
     },
     {
@@ -935,7 +932,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "template": {
         "frame": "{{A cause}} helped turn a crisis into a war, because it led {{someone}} to {{a choice they made}}, and so {{what happened next}}.",
         "exampleLabel": "Filled in, with an earlier war",
-        "example": "From Unit 5: **Taxes made without their consent** helped turn a quarrel into a war, because they led **American colonists** to **boycott British goods**, and so **Britain sent soldiers and passed harsher laws**."
+        "example": "From Unit 5: **Taxes made without their consent** helped turn a quarrel into a war, because they led **American colonists** to **dump a cargo of British tea in Boston harbor**, and so **Britain closed the port and passed harsher laws**."
       }
     },
     {
@@ -954,7 +951,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "code": "Module 06",
             "name": "Checkpoint 1",
-            "note": "One old order, four causes. On your own, no coach.",
+            "note": "Two old orders, four causes. On your own, no coach.",
             "url": "../unit-7/lesson-7-12-old-orders-and-rival-powers.html#modules"
           },
           {

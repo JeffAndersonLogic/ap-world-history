@@ -64,8 +64,10 @@ model answers (AndersonLogic-OS); **Pic** the five new recreations.
 | Picture: a farming family of Morelos in white cotton, straw hats and a blue rebozo, on a road between cane fields, with a working sugar mill | Deck, Pic | H. A. Mejía García, "Zapatistas ¿harapientos y de huaraches?", *Revista BiCentenario*: most of the rural people of Morelos wore *calzones* and *cotones de manta* (coarse cotton), "guaraches" and palm sombreros; some Zapatistas dressed better. Morelos as a state of sugar estates: Womack, *Zapata and the Mexican Revolution* (1968). | VERIFIED |
 | Picture: a bread line in Petrograd in the last weeks of winter, 1917: ten people of different ages, most of them women, old snow in the street | Deck, Pic | Bread was short in the capital in February and early March 1917 and women queued for hours (Hasegawa, *The February Revolution: Petrograd, 1917*). The slide dates the line to the winter, and the march to March 1917; the picture is not of the march. | VERIFIED |
 | Picture: a street in old Ankara, October 1923: a farmer in a wrapped cap, a clerk in a fez, two women in headscarves, a carter | Deck, Pic | Fezzes were worn until the hat law of 1925. The Republic was declared in the Assembly's building on 29 October 1923 (War of Independence Museum, Ankara); the picture does not show that building and the notes say so. | NARROWED |
-| Picture: the Forbidden City, about 1900: a palace hall on three marble terraces, weeds in the courtyard, an old servant sweeping and a younger one carrying buckets, both with queues | Deck, Pic | Three-tier marble base and double-eaved hall as in the outer court (Palace Museum, Beijing); the hall is not drawn exactly and the notes say so. | NARROWED |
+| Picture: the Forbidden City, about 1900: a palace hall on three marble terraces, green weeds in the courtyard in summer, an old servant sweeping and a younger one carrying buckets, both with queues | Deck, Pic | Three-tier marble base and double-eaved hall as in the outer court (Palace Museum, Beijing); the hall is not drawn exactly and the notes say so. | NARROWED |
 
+| Picture: the bay of Agadir, July 1911: an old man on a wall, a boy with a donkey, fishing boats, a grey warship with two funnels | Deck, Pic | SMS *Panther* had two funnels and anchored off Agadir on 1 July 1911 (7.2 ledger). The ship is drawn too large and the notes say so. | NARROWED |
+| Slide 24's worked example: taxes without consent led colonists to dump a cargo of British tea in Boston harbor, and Britain closed the port and passed harsher laws | Deck | The Boston Port Act (31 March 1774) closed the port as a direct answer to the destruction of the tea on 16 December 1773; the other Coercive Acts followed that spring (text of the act: Avalon Project, Yale). | VERIFIED |
 | Skill Builder: heads of state murdered without a world war: the president of France (1894), the king of Italy (1900), the president of the United States (1901), the king of Greece (1913) | RC | Carnot, 24 June 1894; Umberto I, 29 July 1900; McKinley, shot 6 September 1901; George I of Greece, 18 March 1913. Standard chronology. | VERIFIED |
 | Two months' fighting at Qingdao ended with its surrender on 7 November 1914 | LD (BeSurreal), RC (map key) | 7.2 ledger. | VERIFIED |
 | Togoland was taken by British and French forces in August 1914 | RC (map key), Map | The German governor surrendered on 26 August 1914 (standard chronology; 7.2 ledger for the fighting). | VERIFIED |
@@ -84,7 +86,7 @@ readability, CED and ownership.
 | P3 | The Constitution card's prompt pointed at words not in the excerpt | FIXED |
 | P4 | The map question could not be answered from the map | FIXED: students read the Sarajevo note first |
 | P5 | Checkpoint 1 showed a target it did not assess (the murder of 1914) | FIXED: Target 2 ends at how each cause raised the danger of war; the murder moved to Target 3 |
-| P6 | A checkpoint choice can skip Mexico's crisis or Russia's communist revolution | REJECTED: a choice samples a target; both are taught to every student in the reading, the cards, the slides and the chart |
+| P6 | (Taken up again in pass 2, P1 and P2.) A checkpoint choice can skip Mexico's crisis or Russia's communist revolution | REJECTED: a choice samples a target; both are taught to every student in the reading, the cards, the slides and the chart |
 | P7 | The slide 23 word bank could not fill the frame | FIXED: new bank |
 | P8 | A myth callout treated Mexico as an old empire | FIXED in the reading and the deck: "all four old orders" |
 | P9 | The Balkan map card did not say which land was Austria-Hungary, and its alt text was wrong | FIXED: Hongrie and Bosnie explained; alt text corrected |
@@ -116,3 +118,29 @@ click-to-reveal steps used up its shots. The script was fixed, and pass 2 reads 
 
 The reviewer also asked for the wording of Kautsky No. 15 to be checked: the archive.org text of the
 1924 edition reads "can not interfere" and "Emperor Franz Joseph", as quoted.
+
+### Pass 2, 2026-12-26 (19 findings, 18 after one repeat: 17 fixed, 1 left as an adjacent finding)
+
+| # | Finding | Disposition |
+|---|---|---|
+| P1 | Checkpoint 2 shows the communist revolution in its target, and no student has to explain it | FIXED: everyone now answers step 4, how the fall of the tsar led to a communist revolution. This overturns pass 1's rejection of P6: a second reviewer found the same gap, and a checkpoint must assess the target it shows |
+| P2 | Checkpoint 1 lets a student skip Mexico | FIXED: no choice now. Step 1 is Qing China, step 2 is Mexico's crisis, step 3 is the four causes |
+| P3 | The map question's answer was printed in the key above it | FIXED: the key says what each place was; the student makes the link |
+| P4, H1 | Slide 18: India and the dominions "at war with Britain" reads as fighting Britain | FIXED: "enter the war on Britain's side" |
+| P5 | The Blank Check never says who "His Majesty" and Franz Joseph are | FIXED on the card and the slide; "not within his competence" explained |
+| P6 | Primary Source question 3 had to be decoded | FIXED: three named steps |
+| P7 | The slide 23 word bank still did not fill the frame (the template prints eight chips at most) | FIXED: new frame and eight chips that fit all four old orders |
+| P8 | The Decree on Land in legal English | FIXED: three phrases explained in the caption |
+| P9 | The two men in the borrowed Agadir picture are copies | FIXED: new picture |
+| P10 | The Petrograd room links back to Topic 7.1 | NOT FIXED HERE: the room belongs to 7.1 and opens in a new tab; adjacent finding |
+| P11 | "What was old trouble?" | FIXED: "What trouble did it already have?" |
+| P12 | Two Evidence Lab prompts asked for more than the cards give | FIXED |
+| H2 | Slide 24's example said boycotts led Britain to send soldiers; the troop orders of 1768 came first | FIXED: the destruction of the tea and the closing of Boston's port |
+| H3 | The palace picture showed winter; the slide says August | FIXED: new picture |
+| H4 | The slide 10 note said old-order men still held power in Mexico | FIXED: new men ruling in an old way, as generals |
+| H5 | The Balkan map caption credited its borders to the Treaty of Bucharest, which did not set the Ottoman border | FIXED: "after the Balkan Wars of 1912 and 1913" |
+| H6 | The Ottoman order "broke" 1918 to 1923 on the map, 1922 to 1923 in the chart | FIXED: 1922 to 1923 |
+| H7 | A note made the soldiers of 1905 and 1917 the same men | FIXED |
+
+Also fixed from the reviewer's notes: the reading tells students to leave a line in their chart for the
+world war, so it matches the chart on the slides.

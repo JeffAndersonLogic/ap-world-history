@@ -1624,7 +1624,7 @@ module.exports = [
       { zone: [106, 34, 14, 9], label: 'QING CHINA', labelSide: 'above', tone: 'gold', legend: 'Qing Empire: broke before the war, 1911 to 1912' },
       { zone: 'mexico', label: 'MEXICO', labelSide: 'left', tone: 'sage', legend: 'D\u00edaz\u2019s Mexico: broke before the war, 1911' },
       { zone: [68, 60, 38, 8], label: 'RUSSIAN EMPIRE', tone: 'slate', legend: 'Russian Empire: broke during the war, 1917' },
-      { zone: [37, 36.5, 10, 5], label: 'OTTOMAN EMPIRE', labelSide: 'below', tone: 'plum', legend: 'Ottoman Empire: broke after the war, 1918 to 1923' }
+      { zone: [37, 36.5, 10, 5], label: 'OTTOMAN EMPIRE', labelSide: 'below', tone: 'plum', legend: 'Ottoman Empire: broke after the war, 1922 to 1923' }
     ],
     points: [
       { at: [18.4, 43.86], label: 'Sarajevo', note: 'the murder, 28 June 1914', side: 'left' },
@@ -1640,7 +1640,7 @@ module.exports = [
       { kind: 'area', tone: 'gold', text: 'Qing Empire: broke before the war, 1911 to 1912' },
       { kind: 'area', tone: 'sage', text: 'D\u00edaz\u2019s Mexico: broke before the war, 1911' },
       { kind: 'area', tone: 'slate', text: 'Russian Empire: broke during the war, 1917' },
-      { kind: 'area', tone: 'plum', text: 'Ottoman Empire: broke after the war, 1918 to 1923' }
+      { kind: 'area', tone: 'plum', text: 'Ottoman Empire: broke after the war, 1922 to 1923' }
     ],
     note: 'The dots mark places in the story. Shaded regions show roughly where each old order stood, not its borders.'
   },

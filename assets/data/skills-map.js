@@ -14625,7 +14625,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "06",
           "module": "Checkpoint 1",
           "label": "Module 06, Checkpoint 1",
-          "prompt": "Answer in two steps. (1) Choose the Qing Empire in China OR Díaz's Mexico. Name one pressure from inside the country and one pressure from outside it, with a specific fact for each. Then explain how they helped break the old order. (2) World War I had four causes: competing for empire, quarrels over land, a flawed system of alliances, and intense nationalism. Write one sentence for each cause. Give a specific fact, and say how it raised the danger of war.",
+          "prompt": "Answer in three steps. (1) Qing China: name one pressure from inside the empire and one pressure from outside it, with a specific fact for each. Then explain how they helped break the empire. (2) Mexico: in one or two sentences, explain how the political crisis of 1910 became a revolution. (3) World War I had four causes: competing for empire, quarrels over land, a flawed system of alliances, and intense nationalism. Write one sentence for each cause. Give a specific fact, and say how it raised the danger of war.",
           "skill": "",
           "skills": [],
           "skillRaw": "",
@@ -14659,7 +14659,8 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "criteria": [
             "Name one pressure from inside, with a fact.",
             "Name one pressure from outside, with a fact.",
-            "Explain how they helped break the old order.",
+            "Explain how they helped break the empire.",
+            "Explain how Mexico's political crisis of 1910 became a revolution.",
             "Give one fact for each of the four causes of the war, and say how it raised the danger."
           ],
           "learningTargets": [
@@ -14667,7 +14668,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
             "I can explain four causes of World War I (competing for empire, quarrels over land, a flawed system of alliances, and intense nationalism) and how each one raised the danger of war."
           ],
           "successCriteria": [
-            "I can choose the Qing Empire or Díaz's Mexico, name one pressure from inside and one from outside with a fact for each, and explain how they helped break the old order.",
+            "I can name one pressure from inside and one from outside the Qing Empire, with a fact for each, explain how they helped break it, and explain how a political crisis in Mexico became a revolution.",
             "I can name the four causes of World War I, give one specific fact for each, and say how it raised the danger of war."
           ]
         },
@@ -14675,7 +14676,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "10",
           "module": "Checkpoint 2",
           "label": "Module 10, Checkpoint 2",
-          "prompt": "Explain how one murder led to a world war, and what the war helped bring down. (1) Connect the murder in Sarajevo to a world war in three steps. For each step, name a leader or government and the decision it made, and explain how that decision pushed the next government to act. Then name one of the four causes and say where you see it in your chain. (2) Choose the Russian OR the Ottoman Empire. Explain how World War I helped break it, and name one trouble it already had before the war. (3) For the empire you chose, name one important thing that changed and one important thing that kept going, with a specific fact for each.",
+          "prompt": "Explain how one murder led to a world war, and what the war helped bring down. (1) Connect the murder in Sarajevo to a world war in three steps. For each step, name a leader or government and the decision it made, and explain how that decision pushed the next government to act. Then name one of the four causes and say where you see it in your chain. (2) Choose the Russian OR the Ottoman Empire. Explain how World War I helped break it, and name one trouble it already had before the war. (3) For the empire you chose, name one important thing that changed and one important thing that kept going, with a specific fact for each. (4) Russia had two revolutions in 1917. In one or two sentences, explain how the fall of the tsar led to a communist revolution.",
           "skill": "",
           "skills": [],
           "skillRaw": "",
@@ -14710,13 +14711,14 @@ window.BEHISTORICAL_SKILLS_MAP = {
             "Connect the murder to a world war in three steps, say how each decision pushed the next one, and name one cause at work.",
             "Explain how the war helped break the empire you chose.",
             "Name one trouble that empire already had before the war.",
-            "Name one change and one thing that kept going, with a fact for each."
+            "Name one change and one thing that kept going, with a fact for each.",
+            "Explain how the fall of the tsar led to a communist revolution."
           ],
           "learningTargets": [
             "I can explain how one murder in 1914 became a world war, how the war helped bring down the Russian and Ottoman empires, how change in Russia led to a communist revolution, and what changed and what kept going after the old orders fell."
           ],
           "successCriteria": [
-            "I can connect the murder in Sarajevo to a world war through decisions leaders made, explain how the war helped break the Russian or Ottoman Empire, and name one change and one thing that kept going, with a fact for each."
+            "I can connect the murder in Sarajevo to a world war through decisions leaders made, explain how the war helped break the Russian or Ottoman Empire, name one change and one thing that kept going, with a fact for each, and explain how the fall of the tsar led to a communist revolution."
           ]
         },
         "evidence-response": {
@@ -14799,7 +14801,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "08",
           "module": "Primary Source",
           "label": "Module 08, Primary Source",
-          "prompt": "Source A: Copy the words that make the promise, and copy the words that say what Germany will not do about Serbia. Put each one into your own words. Which of the four causes of the war does this telegram show? Source B: What does Lenin want done about the Provisional Government and about the land? Why might a peasant who had no land, in the third year of a war, like these words? Put the two sources in one chain. Using the lesson, explain how the kind of decision in Source A helped lead, three years later, to a Russia in which Lenin could publish Source B.",
+          "prompt": "Source A: Copy the words that make the promise, and copy the words that say what Germany will not do about Serbia. Put each one into your own words. Which of the four causes of the war does this telegram show? Source B: What does Lenin want done about the Provisional Government and about the land? Why might a peasant who had no land, in the third year of a war, like these words? Put the two sources in one chain. Using the lesson, explain in three steps how Germany's promise in Source A helped lead to a world war, how the war helped bring down the tsar, and why many people in Russia were then ready to listen to Lenin in Source B.",
           "skill": "",
           "skills": [],
           "skillRaw": "",
