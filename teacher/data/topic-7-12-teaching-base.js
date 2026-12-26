@@ -1788,7 +1788,7 @@ window.BEHISTORICAL_TEACHING = {
       "kc": "Unit 7: Learning Objective A",
       "title": "Say it in one sentence: the old orders.",
       "template": {
-        "frame": "In ___, pressure from inside, such as ___, and pressure from outside, such as ___, broke the old order. Afterward the old ruler was gone, but ___ kept going.",
+        "frame": "In ___, pressure from inside, such as ___, and from outside, such as ___, broke the old order, but ___ kept going.",
         "words": [
           "New Army officers",
           "people without land",
@@ -1810,7 +1810,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         "land": [
           "Learning objective A: \"Explain how internal and external factors contributed to change in various states after 1900.\" The frame asks for both kinds of factor and for the topic's reasoning move, Continuity and Change.",
-          "A strong version: In China, pressure from inside, such as officers and students trained by the court's own reforms, and pressure from outside, such as lost wars and the indemnity, broke the old order. Afterward the emperor was gone, but his own army commander held the power."
+          "A strong version: In China, pressure from inside, such as officers and students trained by the court's own reforms, and from outside, such as lost wars and the indemnity, broke the old order, but the power of the emperor's own army commander kept going."
         ],
         "ask": "Which blank is hardest to fill?",
         "listenFor": "Usually the last one. The change is easy to see; the continuity takes thought."

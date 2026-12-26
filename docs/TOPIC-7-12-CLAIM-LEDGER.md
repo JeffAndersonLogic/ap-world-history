@@ -175,5 +175,6 @@ room was remade, because the two clerks in the 7.2 deck's picture look alike (Je
 | T5 | A model answer used a detail the student's page does not have (support in the soviets) | FIXED: cut |
 
 The four passes ran 31, 18, 8 and 5 findings. T1 was an error a pass 3 fix put in, which is why the
-last pass reads the corrected surfaces. The builder also moved the crop on the Mexico slide, which had cut
+last pass reads the corrected surfaces. The browser suite then caught slide 23's sentence
+running 12 pixels past its box, so the frame was shortened. The builder also moved the crop on the Mexico slide, which had cut
 the mother out of the family.

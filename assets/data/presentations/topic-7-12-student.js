@@ -909,7 +909,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "title": "Say it in one sentence: the old orders.",
       "kc": "Unit 7: Learning Objective A",
       "template": {
-        "frame": "In ___, pressure from inside, such as ___, and pressure from outside, such as ___, broke the old order. Afterward the old ruler was gone, but ___ kept going.",
+        "frame": "In ___, pressure from inside, such as ___, and from outside, such as ___, broke the old order, but ___ kept going.",
         "words": [
           "New Army officers",
           "people without land",
