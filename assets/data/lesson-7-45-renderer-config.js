@@ -37,7 +37,7 @@
       },
       {
         label: "Lomé and Thiès",
-        detail: "In Lomé in January 1933 market women led a protest against new taxes. At Thiès in September 1938 railway workers went on strike, and won higher pay after soldiers shot six of them dead."
+        detail: "In Lomé in January 1933 market women led a protest against new taxes. At Thiès in September 1938 railway workers went on strike. Soldiers shot six of them dead, and the government then promised not to punish the strikers."
       }
     ]
   };
@@ -89,10 +89,9 @@
         text: "Say how that changes your reading. Example: “Because the company wants to end the complaints, the poster is strong evidence of what it wants people to think, and weak evidence of how the food tastes.”"
       }
     ],
-    prompt: "Now do it with a speech. On the evening of 18 March 1938 President Lázaro Cárdenas spoke to the whole of Mexico by radio. Foreign oil companies had refused to obey the Supreme Court in a dispute over wages, and he was about to take over their property. He said: “In how many of the villages bordering on the oil fields is there a hospital, or school or social center, or a sanitary water supply ...?” And he said: “I ask the entire Nation for moral and material support sufficient to carry out so justified, important, and indispensable a decision.” (English translation published by the Government of Mexico, 1940.) First, say who is speaking and what was happening. Second, say who he was speaking to. Third, say what he wanted them to think or do, and copy the words that show it. Fourth, finish this sentence: “Because Cárdenas wanted ..., this speech is strong evidence of ..., but weak evidence of ...”",
+    prompt: "Now do it with a speech. On the evening of 18 March 1938 President Lázaro Cárdenas spoke to the whole of Mexico by radio. Foreign oil companies had refused to obey the Supreme Court in a dispute over wages, and he was about to take over their property. He said: “In how many of the villages bordering on the oil fields is there a hospital, or school or social center, or a sanitary water supply ...?” And he said: “I ask the entire Nation for moral and material support sufficient to carry out so justified, important, and indispensable a decision.” (English translation published by the Government of Mexico, 1940.) First, look at the situation: why does it matter that he chose the radio, and that very evening, to say this? Second, say what he wanted his listeners to think or do, and copy the words that show it. Third, finish this sentence: “Because Cárdenas wanted ..., this speech is strong evidence of ..., but weak evidence of ...”",
     criteria: [
-      "I said who was speaking and what was happening at the time.",
-      "I named the audience.",
+      "I explained why it matters that he spoke by radio, to the whole country, on that evening.",
       "I explained what he wanted them to think or do, and copied words that show it.",
       "I explained what the speech is strong evidence of and what it is weak evidence of, and why."
     ]
@@ -201,7 +200,7 @@
       sourceUrl: "https://commons.wikimedia.org/wiki/File:WPA-Work-Pays-America-Poster.jpg",
       caption: "Poster for the Works Progress Administration, a New Deal program that hired people without jobs. Designed by Vera Bock for the government's own Federal Art Project, between 1936 and 1941. Library of Congress.",
       prompt: "NOTICE who the two people are, what each one holds, and what they are doing. INFER what the government wanted Americans to believe about its jobs program. The government paid for this poster. What can it not tell you about how well the program worked?",
-      alt: "A bright poster headed Work Pays America! Prosperity. A farmer with a rake and a laborer with a shovel shake hands across a stalk of wheat, standing on a map of the United States. At the bottom: Works Progress Administration."
+      alt: "A bright poster headed Work Pays America! Prosperity. A farmer with a rake and a laborer with a sledgehammer shake hands across a stalk of wheat, standing on a map of the United States. At the bottom: Works Progress Administration."
     },
     {
       title: "The Corporate Order of the Fascist State",

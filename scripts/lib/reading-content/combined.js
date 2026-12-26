@@ -1582,7 +1582,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "The people who lived there were given no vote on it. In July 1919 a congress of Syrians met in Damascus. It wrote that Arabs were \"by no means less developed\" than peoples in Europe had been when they won their independence, and it asked for \"absolutely complete political independence.\" A year later a French army marched into Damascus. This was land gained <strong>by treaty settlement</strong>: not in a new war, but in the agreements that ended the last one."
+            "html": "The people who lived there were given no vote on it. In July 1919 a congress of Syrians met in Damascus. It wrote that Arabs were \"by no means less developed\" than peoples in Europe had been when they won their independence, and it asked for \"absolutely complete political independence.\" The winners gave Syria to France anyway, and in July 1920 a French army defeated the Syrians outside Damascus and marched in. Most of the mandates changed hands without a new war, through the agreements that ended the last one. That is land gained <strong>by treaty settlement</strong>."
           }
         ],
         "callout": {
@@ -1695,7 +1695,7 @@ module.exports = {
         ],
         "callout": {
           "label": "AP Thinking, Continuity and Change",
-          "raw": "<p><strong>Two ways to grow an empire.</strong> France got Syria by treaty settlement. Japan got Manchuria by conquest. Add both to the map row under your chart. In each case, notice the new name that covered what was going on: \"mandate,\" \"Manchukuo.\"</p>"
+          "raw": "<p><strong>Two ways to grow an empire.</strong> Britain and France got most of Germany's colonies in Africa by treaty settlement. Japan got Manchuria by conquest. Add both to the map row under your chart. In each case, notice the new name that covered what was going on: \"mandate,\" \"Manchukuo.\"</p>"
         }
       },
       {
@@ -1717,7 +1717,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "In January 1933, in Lomé, the capital of the French mandate of Togo, the governor raised taxes because the Depression had cut his income. Market women led thousands of people through the streets, and the new taxes were suspended. In September 1938 railway workers at Thiès, in Senegal, went on <span class=\"kt\">strike</span>, refusing to work until they got better pay. Soldiers shot six of them dead. The government then agreed to raise their pay, and the strike ended."
+            "html": "In January 1933, in Lomé, the capital of the French mandate of Togo, the governor raised taxes because the Depression had cut his income. Market women led thousands of people through the streets, and the new taxes were suspended. In September 1938 railway workers at Thiès, in Senegal, went on <span class=\"kt\">strike</span>: they stopped work together. They had been asking for better pay, and then one of their leaders was ordered away to another town. Soldiers shot six of them dead. Within days the government made a deal. No striker would be punished, and it would look into what they asked for."
           }
         ],
         "callout": {
@@ -1753,7 +1753,7 @@ module.exports = {
         }
       }
     ],
-    "takeaway": "After the First World War, Western and Japanese empires mostly kept their colonies. Some gained more: Britain, France and Japan took former German and Ottoman lands as League of Nations mandates, by treaty settlement, and Japan took Manchuria by conquest in 1931 and called it Manchukuo. Meanwhile the Great Depression that began in 1929 pushed governments into a more active role in the economy. The New Deal in the United States, the corporations of fascist Italy, and the popular governments of Vargas in Brazil and Cárdenas in Mexico all steered the economy, but they differed in who had a say. The Soviet Union had started earlier, in 1928, and went furthest: its Five-Year Plans built heavy industry fast, and its forced collective farms helped cause a famine that killed at least 5 million people. Colonized people pushed back, from the Indian National Congress to congresses, marches and strikes against French rule in West Africa. In 1939 most of the empires overseas were still standing.",
+    "takeaway": "<strong>Empires held on, and some grew. The economy crashed. Governments took charge. People pushed back.</strong> Before you answer the questions, check your chart: do you have five governments, and one line for the map that shows land kept, land gained and people pushing back?",
     "checkBadge": "Check Your Thinking",
     "checkTitle": "Three Questions, Supported Answers Only",
     "questions": [

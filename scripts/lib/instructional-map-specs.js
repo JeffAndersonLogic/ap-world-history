@@ -1679,6 +1679,40 @@ module.exports = [
     ],
     note: 'The dots mark places in the story. Shaded regions are approximate, not borders. Not every mandate is shown.'
   },
+  {
+    // Combined lesson 7.67 (Topics 7.6 and 7.7). Who took land by force in the
+    // 1930s, who fought them by the end of 1941, and the places in the story.
+    id: 'topic-7-67',
+    code: 'Topics 7.6 and 7.7',
+    title: 'From Broken Peace to Total War, 1931 to 1945',
+    subtitle: 'Topics 7.6 and 7.7 \u00b7 A Broken Peace and a Total War',
+    highlights: [
+      { zone: [10.5, 51.5, 5, 3.5], label: 'GERMANY', labelSide: 'above', tone: 'gold', legend: 'Took land by force in the 1930s' },
+      { zone: [12.5, 42.5, 4.5, 4], label: 'ITALY', labelSide: 'left', tone: 'gold', legend: 'Took land by force in the 1930s' },
+      { zone: 'japan', label: 'JAPAN', labelSide: 'right', tone: 'gold', legend: 'Took land by force in the 1930s' },
+      { zone: [-3, 53, 3.6, 3.6], label: 'BRITAIN', labelSide: 'left', tone: 'sage', legend: 'Fought against them by the end of 1941' },
+      { zone: 'unitedStates', label: 'UNITED STATES', labelSide: 'above', tone: 'sage', legend: 'Fought against them by the end of 1941' },
+      { zone: [84, 60, 32, 8], label: 'SOVIET UNION', labelSide: 'above', tone: 'sage', legend: 'Fought against them by the end of 1941' },
+      { zone: [77, 20, 8, 8], label: 'INDIA', labelSide: 'left', tone: 'slate', legend: 'British colonies that sent soldiers and supplies: two examples' },
+      { zone: [-1.2, 8, 3.5, 3.5], label: 'GOLD COAST', labelSide: 'left', tone: 'slate', legend: 'British colonies that sent soldiers and supplies: two examples' }
+    ],
+    points: [
+      { at: [123.4, 41.8], label: 'Mukden', note: 'Manchuria, 1931', side: 'left' },
+      { at: [38.7, 9.0], label: 'Addis Ababa', note: 'taken by Italy, May 1936', side: 'right' },
+      { at: [116.4, 39.9], label: 'Beijing', note: 'full war, July 1937', side: 'left' },
+      { at: [11.6, 48.1], label: 'Munich', note: 'September 1938', side: 'left' },
+      { at: [21.0, 52.2], label: 'Warsaw', note: 'invaded, 1939', side: 'right' },
+      { at: [-157.9, 21.3], label: 'Pearl Harbor', note: 'December 1941', side: 'right' },
+      { at: [88.4, 22.6], label: 'Bengal', note: 'famine, 1943', side: 'right' },
+      { at: [132.5, 34.4], label: 'Hiroshima', note: 'August 1945', side: 'left' }
+    ],
+    legend: [
+      { kind: 'area', tone: 'gold', text: 'Took land by force in the 1930s' },
+      { kind: 'area', tone: 'sage', text: 'Fought against them by the end of 1941' },
+      { kind: 'area', tone: 'slate', text: 'British colonies that sent soldiers and supplies: two examples' }
+    ],
+    note: 'The dots mark places in the story. Shaded regions are approximate, not borders. Many more countries and colonies were in the war.'
+  },
   // ── Unit 7 ──────────────────────────────────────────────────────────────────
   {
     id: 'topic-7-3',

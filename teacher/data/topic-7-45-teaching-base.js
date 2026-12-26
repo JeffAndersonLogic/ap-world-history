@@ -147,7 +147,7 @@ window.BEHISTORICAL_TEACHING = {
           "label": "Italy",
           "cells": [
             "Mussolini, a dictator",
-            "Industries, through 22 corporations",
+            "Owners and workers, in 22 corporations",
             "Workers: no strikes or free unions"
           ]
         },
@@ -558,7 +558,7 @@ window.BEHISTORICAL_TEACHING = {
         "land": [
           "CED pp. 133 and 134 (scripts/lib/ced-source/unit-7.js). Topic 7.4, learning objective D: explain how different governments responded to economic crisis after 1900; Key Concepts KC-6.3.I.B and KC-6.3.I.A.i; reasoning process Comparison; skill 2.C. Topic 7.5, learning objective E: explain the continuities and changes in territorial holdings from 1900 to the present; Key Concept KC-6.2.I.B; reasoning process Continuity and Change; skill 2.C. The seven illustrative examples on the two pages are optional; this deck uses all of them.",
           "One word joins the topics: control. Control of what people make, buy and sell (7.4) and control of other people's land (7.5). The salt law of British India is both at once, so the day opens and closes on the beach at Dandi. Story: docs/TOPIC-7-45-STORY-DRAFT.md.",
-          "Note-taking slides: two Notebook Pages, a Boil It Down, a Sketch It for Japan, a Code the Margin for resistance, and the Growing Chart, which comes back three times and ends as the retelling slide.",
+          "Note-taking slides: a Notebook Page, a Boil It Down, a Sketch It for Japan, a Code the Margin for resistance, and the Growing Chart, which comes twice: after Mexico, and finished as the retelling slide.",
           "Bridge only: war economies (7.3), Hitler, Ethiopia and the next war (7.6), the famine as mass atrocity (7.8), independence (Unit 8).",
           "Pictures: six new scenes made for this lesson are AI-generated reconstructions, labeled on their slides. They set a scene and are never evidence. The photographs from the time carry their own credits."
         ],
@@ -613,7 +613,7 @@ window.BEHISTORICAL_TEACHING = {
       "kind": "frame-subtitle",
       "eyebrow": "The Question",
       "title": "Who controls what people buy and sell? And who rules whose land?",
-      "subtitle": "The coast of western India, spring 1930. These villagers are making salt. That is a crime.",
+      "subtitle": "The coast of western India, spring 1930. These villagers are making salt. That is a crime. (None of them is Gandhi.)",
       "notes": {
         "minutes": 1,
         "keys": [
@@ -765,11 +765,11 @@ window.BEHISTORICAL_TEACHING = {
         "land": [
           "This is the first notebook page of the day. Read the question in the margin, let students write from the reading, then press.",
           "Start with what did not change: the empires of the winners kept their colonies. Then the change: they added to them. Germany had to give up its colonies in the Treaty of Versailles. The Ottoman Empire lost its Arab lands. The winners divided these places among themselves; the League of Nations did not choose who got which. The British Empire came out of the war larger than it had ever been.",
-          "A mandate was supposed to be a kind of trust: the ruling country reported to the League every year and was meant to prepare the people to stand alone. Belgium, South Africa, Australia and New Zealand held mandates too.",
+          "A mandate was supposed to be a kind of trust, and the ruling country reported to the League every year. For the Arab lands the promise was independence one day. For the mandates in Africa and the Pacific no such promise was made. Belgium, South Africa, Australia and New Zealand held mandates too.",
           "On 2 July 1919 a congress in Damascus asked for \"absolutely complete political independence.\" In July 1920 a French army beat Syrian forces outside the city and marched in. Section VI comes back to people who push back."
         ],
         "ask": "What is the difference between a mandate and a colony, on paper and in practice?",
-        "listenFor": "On paper the ruler answered to the League and was preparing the people to rule themselves. In practice, foreigners governed and people had not chosen them.",
+        "listenFor": "On paper the ruler answered to the League, and in the Arab lands was only there until the people could stand alone. In practice, foreigners governed and people had not chosen them.",
         "ap": "Continuity first: \"predominantly maintained control\" is the Key Concept's main clause. Gains by treaty settlement come second.",
         "avoid": "Avoid \"the League of Nations took the colonies.\" The winners divided them."
       }
@@ -787,7 +787,7 @@ window.BEHISTORICAL_TEACHING = {
           "work": "Article 22",
           "year": "1919"
         },
-        "situation": "Paris, 1919. The war is won, and Germany's colonies and the Ottomans' Arab lands need a ruler.",
+        "situation": "Paris, 1919. The war is won, and the winners are deciding who will rule Germany's colonies and the Ottomans' Arab lands.",
         "audience": "The governments that will sign the treaty, and a public told the war was for freedom.",
         "purpose": "**Your turn:** what did the writers want people to believe?",
         "pov": "Written by the **winners**. No one from the mandates chose these words."
@@ -922,7 +922,7 @@ window.BEHISTORICAL_TEACHING = {
       "template": {
         "sentence": "To protect their own factories, countries put ==taxes on goods from other countries==, but when every country did it, ==nobody could sell abroad==, so ==trade shrank== and even more people lost their jobs.",
         "note": "Every country taxes imports → nobody sells abroad → trade ↓ → jobs ↓",
-        "core": "==import taxes ↑ → trade ↓ → jobs ↓==",
+        "core": "==import taxes ↑ → trade ↓ → jobs ↓==",
         "keys": [
           {
             "sign": "→",
@@ -1189,7 +1189,7 @@ window.BEHISTORICAL_TEACHING = {
             "name": "Italy",
             "cells": [
               "A ==dictator==, Mussolini",
-              "Whole industries, through ==22 corporations==",
+              "Owners and workers, in ==22 corporations==; much of ==shipbuilding and steel==",
               "Workers: ==no strikes==, no free unions"
             ]
           },
@@ -1477,7 +1477,7 @@ window.BEHISTORICAL_TEACHING = {
           {
             "name": "Mandate, 1919",
             "label": "The name said",
-            "priority": "We hold this land in **trust** until the people can stand alone",
+            "priority": "We hold this land in **trust** for its people. In the Arab lands: until they can **stand alone**",
             "responseLabel": "In fact",
             "response": "France and Britain **governed**. In Syria, people had asked for independence first"
           },
@@ -1613,9 +1613,9 @@ window.BEHISTORICAL_TEACHING = {
         "right": {
           "name": "Thiès, September 1938",
           "items": [
-            "**Railway workers** strike for better pay",
+            "**Railway workers** strike when a leader is sent away",
             "Soldiers shoot **six** of them dead",
-            "The strikers then win **higher pay**"
+            "A deal: **no striker is punished**"
           ]
         }
       },
@@ -1626,12 +1626,12 @@ window.BEHISTORICAL_TEACHING = {
           "Lomé, January 1933: taxes and the Depression",
           "Increase suspended; soldiers came later",
           "Thiès, September 1938: pay",
-          "Six shot dead; then pay was raised"
+          "Six shot dead; then a deal"
         ],
         "land": [
           "Both pictures are AI reconstructions, not photographs. They are scenes, not evidence.",
           "Lomé is where the two topics meet. The Depression cut the colony's income, so the French governor raised taxes, some of them on market women. In January 1933 thousands of people, most of them women, marched. The increases were suspended. Soldiers were brought in afterward, and people were killed in February; sources disagree on how many.",
-          "In September 1938 railway workers at Thiès went on strike. They wanted better pay, and the strike began when one of their leaders, Cheikh Diack, was ordered to another post. Soldiers opened fire and killed six of them. About 90 people were hurt, about half of them soldiers and police. The government then agreed to raise pay, and the strike ended.",
+          "In September 1938 railway workers at Thiès went on strike. They had been asking for better pay, and the strike began when one of their leaders, Cheikh Diack, was ordered to another post. Soldiers opened fire and killed six of them. About 90 people were hurt, about half of them soldiers and police. Within days there was a deal: no striker would be punished, and the government would look into the demands. Some accounts say pay was raised too.",
           "These are the CED's \"West African resistance (strikes/congresses) to French rule.\""
         ],
         "ask": "How did the Great Depression reach a market in Lomé?",
@@ -1825,7 +1825,7 @@ window.BEHISTORICAL_TEACHING = {
             "name": "Italy",
             "cells": [
               "A ==dictator==, Mussolini",
-              "Whole industries, through ==22 corporations==",
+              "Owners and workers, in ==22 corporations==; much of ==shipbuilding and steel==",
               "Workers: ==no strikes==, no free unions"
             ]
           },
@@ -1890,7 +1890,7 @@ window.BEHISTORICAL_TEACHING = {
       "template": {
         "frame": "Both {{one government}} and {{another}} took control of {{part of the economy}}, but {{the first}} {{did it this way}} while {{the second}} {{did it another way}}, because {{a reason}}.",
         "exampleLabel": "Filled in, with an earlier topic",
-        "example": "From Unit 6: Both **Britain** and **Japan** took control of **land overseas**, but **Britain** **ruled colonies on several continents** while **Japan** **took land close to home**, because **its army and navy could most easily reach its neighbors**."
+        "example": "From Unit 6: Both **Britain** and **Japan** took control of **land overseas**, but **Britain** **ruled colonies on several continents** while **Japan** **took land close to home**, because **Britain had spent centuries building a navy and trading posts around the world, and Japan had not**."
       },
       "notes": {
         "minutes": 1,
@@ -1927,7 +1927,7 @@ window.BEHISTORICAL_TEACHING = {
           "marching",
           "going on strike"
         ],
-        "prompt": "Add one real place for each blank you fill. Then use your chart only to check."
+        "prompt": "After your sentence, name one real place for each part: held on, treaty settlement, conquest, pushed back."
       },
       "notes": {
         "minutes": 1,

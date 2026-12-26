@@ -160,8 +160,9 @@ Lamine Senghor, a Senegalese veteran who had been gassed fighting for France, to
 congress in Brussels: "It is a lie that slavery has been abolished. It has only been modernized." In
 January 1933, in Lomé, in the mandate of Togo, the governor raised taxes because the Depression had
 cut his income. Market women led thousands of people through the streets, and the new taxes were
-suspended. In September 1938 railway workers at Thiès, in Senegal, went on strike for better pay.
-Soldiers shot six of them dead. The government then agreed to raise their pay.
+suspended. In September 1938 railway workers at Thiès, in Senegal, had been asking
+for better pay, and went on strike when one of their leaders was sent away. Soldiers shot six of them
+dead. Within days the government promised not to punish the strikers and to look into their demands.
 
 **VII. 1939: what changed, what kept going.** Empires had changed hands and grown. Governments
 everywhere did more than they had in 1914. Protest movements now had millions of supporters. But look

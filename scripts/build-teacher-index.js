@@ -86,6 +86,7 @@ const TOOLS = [
   { kind: 'lesson', unit: '7', key: '7.2', title: 'Causes of World War I', href: 'topic-7-2-os.html', undated: true },
   { kind: 'lesson', unit: '7', key: '7.12', title: 'Topics 7.1 and 7.2: Old Orders and Rival Powers', href: 'topic-7-12-os.html', undated: true },
   { kind: 'lesson', unit: '7', key: '7.45', title: 'Topics 7.4 and 7.5: Crisis and Control Between the Wars', href: 'topic-7-45-os.html', undated: true },
+  { kind: 'lesson', unit: '7', key: '7.67', title: 'Topics 7.6 and 7.7: A Broken Peace and a Total War', href: 'topic-7-67-os.html', undated: true },
   // The AP Exam Guide's teacher decks, one per question type, read off the
   // guide's own page list so a new page reaches the command center by itself.
   ...require('./build-ap-guide.js').PAGES.map(page => ({

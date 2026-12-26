@@ -15044,12 +15044,240 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "05",
           "module": "AP Skill Builder",
           "label": "Module 05, AP Skill Builder",
-          "prompt": "Now do it with a speech. On the evening of 18 March 1938 President Lázaro Cárdenas spoke to the whole of Mexico by radio. Foreign oil companies had refused to obey the Supreme Court in a dispute over wages, and he was about to take over their property. He said: “In how many of the villages bordering on the oil fields is there a hospital, or school or social center, or a sanitary water supply ...?” And he said: “I ask the entire Nation for moral and material support sufficient to carry out so justified, important, and indispensable a decision.” (English translation published by the Government of Mexico, 1940.) First, say who is speaking and what was happening. Second, say who he was speaking to. Third, say what he wanted them to think or do, and copy the words that show it. Fourth, finish this sentence: “Because Cárdenas wanted ..., this speech is strong evidence of ..., but weak evidence of ...”",
+          "prompt": "Now do it with a speech. On the evening of 18 March 1938 President Lázaro Cárdenas spoke to the whole of Mexico by radio. Foreign oil companies had refused to obey the Supreme Court in a dispute over wages, and he was about to take over their property. He said: “In how many of the villages bordering on the oil fields is there a hospital, or school or social center, or a sanitary water supply ...?” And he said: “I ask the entire Nation for moral and material support sufficient to carry out so justified, important, and indispensable a decision.” (English translation published by the Government of Mexico, 1940.) First, look at the situation: why does it matter that he chose the radio, and that very evening, to say this? Second, say what he wanted his listeners to think or do, and copy the words that show it. Third, finish this sentence: “Because Cárdenas wanted ..., this speech is strong evidence of ..., but weak evidence of ...”",
           "skill": "Sourcing",
           "skills": [
             "Sourcing"
           ],
           "skillRaw": "Sourcing and situation practice",
+          "skillFrom": "skillBuilder.label",
+          "terms": [],
+          "criteria": [],
+          "learningTargets": [],
+          "successCriteria": []
+        }
+      }
+    },
+    "7.67": {
+      "id": "7.67",
+      "kind": "unit",
+      "unit": 7,
+      "unitTitle": "Global Conflict",
+      "title": "A Broken Peace and a Total War",
+      "reading": "unit-7/first-and-10-topic-7-67-a-broken-peace-and-a-total-war.html",
+      "terms": [],
+      "order": [
+        "map-check-response",
+        "first10-q1",
+        "first10-q2",
+        "first10-q3",
+        "skill-builder-response",
+        "checkpoint-one-response",
+        "evidence-response",
+        "primary-source-response",
+        "checkpoint-two-response"
+      ],
+      "slots": {
+        "checkpoint-one-response": {
+          "ord": "06",
+          "module": "Checkpoint 1",
+          "label": "Module 06, Checkpoint 1",
+          "prompt": "Explain why the world went back to war only twenty years after the last one. (1) The peace: explain one way the settlement after World War I made another war more likely. (2) The Great Depression: explain how it helped the Nazis grow, with a fact. (3) Empire: choose Japan or Italy. Say what land it took, and why it wanted it. (4) Dictators: explain how Hitler's government led to war in Europe, with two specific actions it took between 1933 and 1939. (5) Your judgment: which of these four causes mattered most? Give a reason, and explain how it worked together with one other cause.",
+          "skill": "",
+          "skills": [],
+          "skillRaw": "",
+          "skillFrom": "",
+          "terms": [
+            "because",
+            "led to",
+            "Treaty of Versailles",
+            "reparations",
+            "Rhineland",
+            "unemployment",
+            "Nazi Party",
+            "1928",
+            "1932",
+            "appointed",
+            "fascism",
+            "totalitarian",
+            "militarism",
+            "Manchuria",
+            "China",
+            "Ethiopia",
+            "League of Nations",
+            "Austria",
+            "Munich",
+            "appeasement",
+            "Czechoslovakia",
+            "Poland"
+          ],
+          "criteria": [
+            "Explain one way the peace settlement made another war more likely.",
+            "Explain how the Great Depression helped the Nazis grow, with a fact.",
+            "Say what land Japan or Italy took, and why it wanted it.",
+            "Explain how Hitler's government led to war, with two specific actions.",
+            "Choose the cause that mattered most, give a reason, and connect it to one other cause."
+          ],
+          "learningTargets": [
+            "I can explain the causes of World War II: a weak and hated peace, the Great Depression, countries that still wanted empires, and especially the rise of fascist and totalitarian governments such as Nazi Germany."
+          ],
+          "successCriteria": [
+            "I can explain four causes of the war with a specific fact for each, say which one mattered most, and show how it worked together with another cause."
+          ]
+        },
+        "checkpoint-two-response": {
+          "ord": "10",
+          "module": "Checkpoint 2",
+          "label": "Module 10, Checkpoint 2",
+          "prompt": "Compare how governments fought World War II. Choose ONE democracy (Britain or the United States) and ONE totalitarian state (Germany or the Soviet Union). (1) Alike: explain one method both governments used to get people to work, fight or support the war, with a fact for each. (2) Different: explain one important difference in what people were free to say or do, with a fact for each, and give a reason for the difference. (3) The colonies: explain one way a government used people in a colony for the war. (4) The cost: name one new weapon or way of bombing, and explain how it and the idea of total war together raised the number of civilians who died. (5) After: explain one consequence of the war.",
+          "skill": "",
+          "skills": [],
+          "skillRaw": "",
+          "skillFrom": "",
+          "terms": [
+            "both",
+            "however",
+            "because",
+            "total war",
+            "mobilize",
+            "propaganda",
+            "radio",
+            "posters",
+            "factories",
+            "draft",
+            "women",
+            "Churchill",
+            "Roosevelt",
+            "Hitler",
+            "Stalin",
+            "People's Court",
+            "forced labor",
+            "prison camp",
+            "Japanese Americans",
+            "Indian Army",
+            "Gold Coast",
+            "Bengal",
+            "fire-bombing",
+            "atomic bomb",
+            "civilians",
+            "United Nations"
+          ],
+          "criteria": [
+            "Explain one method that both governments used, with a fact for each.",
+            "Explain one important difference in what people were free to say or do, with a fact for each and a reason.",
+            "Explain one way a government used people in a colony for the war.",
+            "Explain how a new weapon or way of bombing and the idea of total war together raised the number of civilian dead.",
+            "Explain one consequence of the war."
+          ],
+          "learningTargets": [
+            "I can compare how governments got people at home and in the colonies to fight a total war, and explain how totalitarian states used the war to control daily life and take away basic freedoms.",
+            "I can explain how new weapons and new ways of fighting raised the number of dead, and name what came after the war."
+          ],
+          "successCriteria": [
+            "I can name one method that a democracy and a totalitarian state both used, one important difference in what people were free to do, a fact for each, and a reason for the difference. I can also explain one way a government used people in a colony.",
+            "I can explain how fire-bombing, the atomic bomb and the idea of total war led to more deaths, most of them civilian, and explain one consequence of the war."
+          ]
+        },
+        "evidence-response": {
+          "ord": "07",
+          "module": "Evidence Lab",
+          "label": "Module 07, Evidence Lab",
+          "prompt": "Make a claim about how governments tried to bring people with them. Support it with two cards from two different countries. Then explain one way your two governments did the same thing and one way they did not.",
+          "skill": "",
+          "skills": [],
+          "skillRaw": "",
+          "skillFrom": "",
+          "terms": [],
+          "criteria": [],
+          "learningTargets": [],
+          "successCriteria": []
+        },
+        "first10-q1": {
+          "ord": "02",
+          "module": "First & 10, Question 1",
+          "label": "Module 02, First & 10, Question 1",
+          "prompt": "Using Sections 1 to 4, explain TWO causes of World War II. Then say how one of them made the other more dangerous.",
+          "skill": "Causation",
+          "skills": [
+            "Causation"
+          ],
+          "skillRaw": "Causation",
+          "skillFrom": "reading q-skill badge",
+          "terms": [],
+          "criteria": [],
+          "learningTargets": [],
+          "successCriteria": []
+        },
+        "first10-q2": {
+          "ord": "02",
+          "module": "First & 10, Question 2",
+          "label": "Module 02, First & 10, Question 2",
+          "prompt": "Using Section 3, compare what Hitler said in May 1935 with what he said in November 1937. Who was listening each time, and how does that change what you believe?",
+          "skill": "Sourcing",
+          "skills": [
+            "Sourcing"
+          ],
+          "skillRaw": "Sourcing",
+          "skillFrom": "reading q-skill badge",
+          "terms": [],
+          "criteria": [],
+          "learningTargets": [],
+          "successCriteria": []
+        },
+        "first10-q3": {
+          "ord": "02",
+          "module": "First & 10, Question 3",
+          "label": "Module 02, First & 10, Question 3",
+          "prompt": "Using Sections 5 and 6, choose one democracy and one totalitarian state. Explain one way they fought the war in a similar way and one important difference, with a fact for each.",
+          "skill": "Comparison",
+          "skills": [
+            "Comparison"
+          ],
+          "skillRaw": "Comparison",
+          "skillFrom": "reading q-skill badge",
+          "terms": [],
+          "criteria": [],
+          "learningTargets": [],
+          "successCriteria": []
+        },
+        "map-check-response": {
+          "ord": "01",
+          "module": "Map & Geography Check",
+          "label": "Module 01, Map & Geography Check",
+          "prompt": "Put these places in order by date: Mukden, Addis Ababa, Munich, Warsaw, Pearl Harbor. Then look at how far apart they are. What does the map show about why this is called a world war?",
+          "skill": "",
+          "skills": [],
+          "skillRaw": "",
+          "skillFrom": "",
+          "terms": [],
+          "criteria": [],
+          "learningTargets": [],
+          "successCriteria": []
+        },
+        "primary-source-response": {
+          "ord": "08",
+          "module": "Primary Source",
+          "label": "Module 08, Primary Source",
+          "prompt": "Situation: What had already happened to Ethiopia when he gave this speech? Why does that matter for how you read it? Audience and purpose: Copy one sentence that is about Ethiopia and one that is about every small country in the world. Why did he need both to reach the people in that room? So what: He was a ruler who had lost his country to Italy. What is this speech strong evidence of? What would you want to check in another source before you relied on it? Then explain what Hitler could have learned from how the League answered.",
+          "skill": "",
+          "skills": [],
+          "skillRaw": "",
+          "skillFrom": "",
+          "terms": [],
+          "criteria": [],
+          "learningTargets": [],
+          "successCriteria": []
+        },
+        "skill-builder-response": {
+          "ord": "05",
+          "module": "AP Skill Builder",
+          "label": "Module 05, AP Skill Builder",
+          "prompt": "Now try it. On 9 August 1945, three days after the bomb on Hiroshima, President Harry Truman spoke to Americans by radio. SOURCE A, his claim: “The world will note that the first atomic bomb was dropped on Hiroshima, a military base. That was because we wished in this first attack to avoid, insofar as possible, the killing of civilians.” In 1946 a United States government team that had gone to Japan to study the damage published its report. The team did not choose the targets. SOURCE B, from the report: “As the headquarters of the Second Army and of the Chugoku Regional Army, it was one of the most important military command stations in Japan.” And also: “Hiroshima and Nagasaki were chosen as targets because of their concentration of activities and population.” First, put Truman's claim in your own words. It has two parts: what Hiroshima was, and why it was chosen. Second, copy words from Source B that support one part. Third, copy words from Source B that modify or refute the other part. Fourth, finish this sentence: “Source B ... Truman's claim, because ...” Use support, modify or refute.",
+          "skill": "Claims and Evidence",
+          "skills": [
+            "Claims and Evidence"
+          ],
+          "skillRaw": "Claims and evidence practice",
           "skillFrom": "skillBuilder.label",
           "terms": [],
           "criteria": [],

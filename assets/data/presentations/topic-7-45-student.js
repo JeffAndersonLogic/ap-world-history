@@ -33,7 +33,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "frame-subtitle",
       "eyebrow": "The Question",
       "title": "Who controls what people buy and sell? And who rules whose land?",
-      "subtitle": "The coast of western India, spring 1930. These villagers are making salt. That is a crime.",
+      "subtitle": "The coast of western India, spring 1930. These villagers are making salt. That is a crime. (None of them is Gandhi.)",
       "template": {
         "visual": {
           "ai": true,
@@ -145,7 +145,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "work": "Article 22",
           "year": "1919"
         },
-        "situation": "Paris, 1919. The war is won, and Germany's colonies and the Ottomans' Arab lands need a ruler.",
+        "situation": "Paris, 1919. The war is won, and the winners are deciding who will rule Germany's colonies and the Ottomans' Arab lands.",
         "audience": "The governments that will sign the treaty, and a public told the war was for freedom.",
         "purpose": "**Your turn:** what did the writers want people to believe?",
         "pov": "Written by the **winners**. No one from the mandates chose these words."
@@ -223,7 +223,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "template": {
         "sentence": "To protect their own factories, countries put ==taxes on goods from other countries==, but when every country did it, ==nobody could sell abroad==, so ==trade shrank== and even more people lost their jobs.",
         "note": "Every country taxes imports → nobody sells abroad → trade ↓ → jobs ↓",
-        "core": "==import taxes ↑ → trade ↓ → jobs ↓==",
+        "core": "==import taxes ↑ → trade ↓ → jobs ↓==",
         "keys": [
           {
             "sign": "→",
@@ -413,7 +413,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "name": "Italy",
             "cells": [
               "A ==dictator==, Mussolini",
-              "Whole industries, through ==22 corporations==",
+              "Owners and workers, in ==22 corporations==; much of ==shipbuilding and steel==",
               "Workers: ==no strikes==, no free unions"
             ]
           },
@@ -636,7 +636,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "name": "Mandate, 1919",
             "label": "The name said",
-            "priority": "We hold this land in **trust** until the people can stand alone",
+            "priority": "We hold this land in **trust** for its people. In the Arab lands: until they can **stand alone**",
             "responseLabel": "In fact",
             "response": "France and Britain **governed**. In Syria, people had asked for independence first"
           },
@@ -734,9 +734,9 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "right": {
           "name": "Thiès, September 1938",
           "items": [
-            "**Railway workers** strike for better pay",
+            "**Railway workers** strike when a leader is sent away",
             "Soldiers shoot **six** of them dead",
-            "The strikers then win **higher pay**"
+            "A deal: **no striker is punished**"
           ],
           "visual": {
             "ai": true,
@@ -896,7 +896,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "name": "Italy",
             "cells": [
               "A ==dictator==, Mussolini",
-              "Whole industries, through ==22 corporations==",
+              "Owners and workers, in ==22 corporations==; much of ==shipbuilding and steel==",
               "Workers: ==no strikes==, no free unions"
             ]
           },
@@ -943,7 +943,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "template": {
         "frame": "Both {{one government}} and {{another}} took control of {{part of the economy}}, but {{the first}} {{did it this way}} while {{the second}} {{did it another way}}, because {{a reason}}.",
         "exampleLabel": "Filled in, with an earlier topic",
-        "example": "From Unit 6: Both **Britain** and **Japan** took control of **land overseas**, but **Britain** **ruled colonies on several continents** while **Japan** **took land close to home**, because **its army and navy could most easily reach its neighbors**."
+        "example": "From Unit 6: Both **Britain** and **Japan** took control of **land overseas**, but **Britain** **ruled colonies on several continents** while **Japan** **took land close to home**, because **Britain had spent centuries building a navy and trading posts around the world, and Japan had not**."
       }
     },
     {
@@ -963,7 +963,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "marching",
           "going on strike"
         ],
-        "prompt": "Add one real place for each blank you fill. Then use your chart only to check."
+        "prompt": "After your sentence, name one real place for each part: held on, treaty settlement, conquest, pushed back."
       }
     },
     {

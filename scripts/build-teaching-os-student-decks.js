@@ -435,6 +435,16 @@ const DECKS = [
     ],
     student: 'assets/data/presentations/topic-7-45-student.js',
     backUrl: 'lesson-7-45-crisis-and-control-between-the-wars.html#lecture'
+  },
+  {
+    // Combined lesson: Topics 7.6 and 7.7 (docs/claude/combined-lessons.md).
+    key: '7.67',
+    sources: [
+      'teacher/data/topic-7-67-teaching-base.js',
+      'teacher/data/topic-7-67-presentation-assets.js'
+    ],
+    student: 'assets/data/presentations/topic-7-67-student.js',
+    backUrl: 'lesson-7-67-a-broken-peace-and-a-total-war.html#lecture'
   }
 ];
 
@@ -651,6 +661,7 @@ function buildDeck(deck) {
     '6.45': topic31Slides,
     '7.12': topic31Slides,
     '7.45': topic31Slides,
+    '7.67': topic31Slides,
     '6.67': topic31Slides,
     '6.3': topic31Slides,
     '6.4': topic31Slides,

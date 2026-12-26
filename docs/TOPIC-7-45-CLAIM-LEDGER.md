@@ -65,7 +65,7 @@ model answers (AndersonLogic-OS); **Pic** the new recreations.
 | 1937: elected governments in India's provinces; Britain kept defense and foreign affairs | F10, LD, Deck, RC | Government of India Act 1935, s. 11(1). Congress governed in most of the 11 provinces. | NARROWED |
 | Lamine Senghor, Brussels, February 1927, gassed in the war, quoted | F10, LD, Deck, Evidence Lab, Pic | David Murphy, Strathprints 71856 and thetricontinental.org; *Living Age*, 15 May 1927: "It is a lie that slavery has been abolished. It has only been modernized." One translation only. | VERIFIED |
 | Lomé, January 1933: higher taxes on market women in the Depression; protest of thousands, most of them women; the increases suspended | F10, LD, Deck, Pic | Lawrance, *African Studies Review*, abstract; African Feminist Forum: 3,000 to 5,000 people, 80 per cent women. Troops came afterward and people were killed in February; the notes say so and the count is disputed. | NARROWED |
-| Thiès, late September 1938: railway workers struck for better pay; soldiers shot six dead | F10, LD, Deck, Pic | Lescanne: "Les 6 morts et les 90 blessés du 27 septembre". Sources differ by a day, so only the month is printed. | NARROWED |
+| Thiès, late September 1938: railway workers who had been asking for better pay struck when a leader was transferred; soldiers shot six dead | F10, LD, Deck, Pic | Lescanne: "Les 6 morts et les 90 blessés du 27 septembre". Sources differ by a day, so only the month is printed. | NARROWED |
 | In 1939 most of the colonies of 1919 were still under imperial rule; exceptions include Egypt (1922, with limits) and Iraq (1932, with British bases) | F10, LD, Deck, RC, Map | Standard chronology; Hansard, 28 February 1922. | VERIFIED |
 | Slide notes only: Taiwan ruled by Japan from 1895 and Korea from 1910; raw silk Japan's largest export; Manchuria wanted for soybeans, coal and iron and as a guard against the Soviet Union | Deck | Unit 6 ledgers (Taiwan, Korea); University of Tokyo lecture CEHJ-9 ("the largest exporting item"); cmcarchive.org, "Mukden Incident". | VERIFIED |
 | Slide notes only: Senghor died in November 1927; France ended slavery in its colonies in 1848; colonial governments still forced people to work on roads and railways | Deck | Murphy, Strathprints 71856 (died 25 November 1927); standard chronology (decree of 27 April 1848; forced labor ended in 1946). | VERIFIED |
@@ -76,7 +76,7 @@ model answers (AndersonLogic-OS); **Pic** the new recreations.
 | Thiès: about 90 wounded | Deck | Lescanne: "Les 6 morts et les 90 blessés du 27 septembre". | VERIFIED |
 | Italian corporations poster: the museum's file says 1931, but it lists 22 corporations set up in 1934 | Evidence Lab | Read from the full-size file; *Foreign Affairs*, July 1935. "Probably printed then or later" is our reading and is worded as one. | NARROWED |
 
-| Thiès: about 90 hurt, about half of them soldiers and police; pay raised afterward; trigger was the transfer of Cheikh Diack | F10, LD, Deck | Lescanne ("quatre-vingt-dix blessés (dont quarante-sept pour les forces de l'ordre)"); Bangali 2021, pp. 45 to 46 (80 lightly and 12 badly wounded); pay raise: French Wikipedia, "Massacre de Thiès", citing Mbengue 1975, not opened directly. A 2019 study by Iba Der Thiam counts 7 dead; the official count of six is used. | NARROWED |
+| Thiès: about 90 hurt, about half of them soldiers and police; trigger was the transfer of Cheikh Diack; the deal of 30 September promised no sanctions and a look at the demands. A pay raise is reported by one line of sources and not by another, so it is in the notes only, as "some accounts" | F10, LD, Deck | Lescanne ("quatre-vingt-dix blessés (dont quarante-sept pour les forces de l'ordre)"); Bangali 2021, pp. 45 to 46 (80 lightly and 12 badly wounded); pay raise: French Wikipedia, "Massacre de Thiès", citing Mbengue 1975, not opened directly. A 2019 study by Iba Der Thiam counts 7 dead; the official count of six is used. | NARROWED |
 | Slavery ended by decree across French West Africa in 1905 | Deck, EL | Roberts and Klein, *Journal of African History*, 1980 (abstract). | VERIFIED |
 | Burma: tax rates cut from 1931, after the rebellion began in December 1930 | Deck notes | Ian Brown, *A Colonial Economy in Crisis*, 2005, pp. 79 to 80. | VERIFIED |
 | Coffee in 1932 about half its price of early 1929 (10.6 cents, annual average) | BeSurreal | World Bank coffee report, Table 1, Santos 4. | VERIFIED |
@@ -104,3 +104,26 @@ YouTube's own title and channel. **Not fixed here:** three findings on *The Oil 
 evidence cards give away the decision, its label and return link say Topic 7.4, its prompts read above ninth
 grade). It is Topic 7.4's page, shared unchanged by the combined lesson, and optional here. Reported to Jeff
 as an adjacent finding.
+
+### Pass 2 (2026-12-26): two fresh reviewers, 16 findings, 16 fixed
+
+**Page truth, readability, CED, ownership (10):**
+1. The First & 10's closing note answered Question 3 and much of Checkpoint 2. Fixed: it is now the spine and a check of the student's own chart.
+2. The Skill Builder's directions gave away its first two answers. Fixed: students explain why radio, and that evening, mattered.
+3. WPA poster: the laborer holds a sledgehammer, not a shovel. Fixed (both reviewers found it).
+4. Primary Source asked "why those four countries" with nothing on the page to answer from. Fixed: a line in the words to know.
+5. Slide 7 said the land "needed a ruler", which is the winners' view. Fixed: "the winners are deciding who will rule".
+6. Teacher Preflight miscounted the note-taking slides. Fixed.
+7. Slide 27's direction could not be followed as written. Fixed.
+8. Slide 26's model sentence gave a reason that explained only one of its two countries. Fixed.
+9. "Whole industries, through 22 corporations" overstated Italy's control. Fixed: what the state joined, and what it owned much of.
+10. Slide 10: a lone arrow on its own line. Fixed.
+
+**History (6):**
+1. Thiès: the strike's trigger was the transfer of a leader, and the pay raise is not in every account of the settlement. Fixed on every surface, the model answers included.
+2. Syria was the lesson's example of land gained without a war, one sentence after a French army marched in. Fixed: the reading says France took it by force, and the clean example is now Germany's colonies in Africa.
+3. The promise of independence was printed for every mandate; Article 22 makes it only for the former Ottoman lands. Fixed on slides 6 and 19.
+4. The sledgehammer, as above.
+5. BeSurreal said the ships were half empty; it was the price that fell, not the shipments. Fixed.
+6. The kneeling man in the salt picture could be taken for Gandhi. Fixed: slide 3 says none of the villagers is Gandhi.
+
