@@ -195,7 +195,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "steps": [
           {
             "label": "30 January 1933",
-            "text": "The president **appoints** Hitler chancellor. The men around the president are sure Hitler can be controlled."
+            "text": "The president **appoints** Hitler chancellor. His advisers think they can control Hitler."
           },
           {
             "label": "February",
