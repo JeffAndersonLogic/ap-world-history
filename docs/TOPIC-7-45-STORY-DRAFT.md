@@ -91,7 +91,7 @@ complete political independence." A year later a French army marched into Damasc
 **by treaty settlement**.
 
 **II. The crash, 1929.** During the war, governments had run railways, set prices and rationed food.
-After it, many handed the controls back. Then came the worst economic crisis of the century. Banks in
+After it, many handed the controls back, but people had now seen what a government could do. Then came the worst economic crisis of the century. Banks in
 the United States had lent heavily abroad, above all to Germany. The lending slowed, and in October
 1929 prices on the New York stock market collapsed. What followed was worse than the crash: about
 9,000 American banks failed or closed, loans dried up, and countries put taxes on each other's goods.

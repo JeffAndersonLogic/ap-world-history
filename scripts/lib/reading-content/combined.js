@@ -1578,7 +1578,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "Some empires even grew. Germany had to give up its colonies, and the Ottoman Empire lost its Arab lands. The winners divided these places among themselves and called them <span class=\"kt\">mandates</span>. A mandate was land ruled by a stronger country, which was supposed to report to a new organization, the <span class=\"kt\">League of Nations</span>. For the Arab lands, the promise was that the people would one day stand alone. The League's own rules called the well-being of these peoples \"a sacred trust of civilisation.\" France took most of Cameroon and Togo, and also Syria and Lebanon. Britain took most of German East Africa, and also Palestine and Iraq. Japan took Germany's islands in the North Pacific."
+            "html": "Some empires even grew. Germany had to give up its colonies, and the Ottoman Empire lost its Arab lands. The winners divided these places among themselves and called them <span class=\"kt\">mandates</span>. A mandate was land ruled by a stronger country, which was supposed to report to a new organization, the <span class=\"kt\">League of Nations</span>. For the Arab lands, the promise was that the people would one day stand alone. The League's own rules called the well-being of these peoples \"a sacred trust of civilisation.\" France took most of Cameroon and Togo, and also Syria and Lebanon. Britain took most of German East Africa and called it Tanganyika, and also took Palestine and Iraq. Japan took Germany's islands in the North Pacific."
           },
           {
             "type": "p",
@@ -1597,7 +1597,7 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "Now the other question, control of the economy. During the war, governments had run railways, set prices and rationed food. When peace came, many of them handed the controls back."
+            "html": "Now the other question, control of the economy. During the war, governments had run railways, set prices and rationed food. When peace came, many of them handed the controls back. But people had now seen what a government could do."
           },
           {
             "type": "p",

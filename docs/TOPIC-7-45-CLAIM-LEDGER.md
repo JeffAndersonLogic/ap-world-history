@@ -127,3 +127,16 @@ as an adjacent finding.
 5. BeSurreal said the ships were half empty; it was the price that fell, not the shipments. Fixed.
 6. The kneeling man in the salt picture could be taken for Gandhi. Fixed: slide 3 says none of the villagers is Gandhi.
 
+
+### Pass 3 (2026-12-26): two fresh reviewers
+
+**Page (8, plus one small item):**
+1. Checkpoint 1 asks for a reason that comes from World War I, but the page only said that controls were handed back, and card 2 dated the "start" of the more active role to the Depression. Fixed in the reading, card 2 and the story: people had now seen what a government could do, and the crash pushed governments much further.
+2. Slide 10 had students copy "nobody could sell abroad". False absolute. Fixed: "everyone sold less abroad".
+3. Checkpoint 1 step 4 said the salt law "gave" Britain control over the country. Britain already ruled it. Fixed: "shows Britain's control".
+4. The Oil Expropriation Order returns students to Topic 7.4, not to this lesson. Not changed here: the room is 7.4's own page and both room scripts are shared. Reported as an adjacent finding.
+5. The same room has the wrong Key Concept code, an extra reasoning skill and hard language. Same disposition.
+6. "Tanganyika" was never tied to "German East Africa". Fixed in the reading and card 1.
+7. A note on slide 26 told the teacher to change words that are not on the slide. Fixed.
+8. The Checkpoint 2 coach prompt carries every learning target of the lesson, not only the ones that checkpoint shows. True of every lesson: the shared renderer does it on purpose (its comment gives the evaluation results). Reported as an adjacent finding, not changed.
+- "Turkish Empire" in Source A is now explained in the word list.
