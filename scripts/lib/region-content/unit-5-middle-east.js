@@ -153,7 +153,7 @@ module.exports = {
         {
           heading: 'Crops paid for factories',
           blocks: [
-            { p: `His government took control of Egypt's farming. It told peasants what to plant. It bought their crops at low prices and sold them abroad at higher prices. When there is only one allowed buyer or seller, that is a <span class="kt">monopoly</span>. The first monopolies were on grain and other crops. In <span class="num">1821</span> Egypt began to grow a new crop for sale abroad, <span class="kt">long-staple cotton</span>. Its long fibers make strong, fine thread. Within a few years it was Egypt's most important crop.` },
+            { p: `His government took control of Egypt's farming. It told peasants what to plant. Peasants had to sell their crops to the government, at a low price it set. The government then sold the crops abroad at higher prices. When there is only one seller, that is a <span class="kt">monopoly</span>. The first monopolies were on grain and other crops. In <span class="num">1821</span> Egypt began to grow a new crop for sale abroad, <span class="kt">long-staple cotton</span>. Its long fibers make strong, fine thread. Within a few years it was Egypt's most important crop.` },
             { p: `The money from these crop monopolies paid for factories. From the late 1810s, the government built cotton mills and works for weapons, sugar and other goods. It bought European machines and hired European experts. By the early 1830s about 30 cotton mills employed about 30,000 workers. Many of them made cloth and uniforms for the army. Muhammad Ali used his control of trade to limit cheap British cloth in Egypt, to protect the mills.` },
             { p: `The workers did not choose these jobs. They were drafted, just as Egyptian peasants had long been forced to dig canals. From <span class="num">1822</span> peasants were drafted into the army too. Forcing people to serve in the army is called <span class="kt">conscription</span>. By the early 1830s the army had about 130,000 soldiers. In the 1820s Muhammad Ali also sent Egyptian students to Europe to learn its sciences.` },
             { p: `This is <span class="kt">state-sponsored industry</span>: industry that a government plans, pays for and protects. In Egypt the government also owned the factories (<a href="#chapter-t5-6">Topic 5.6</a>).` }
@@ -185,7 +185,7 @@ module.exports = {
       ],
       terms: [
         ['State-sponsored industry', `Industry that a government plans, pays for and protects.`],
-        ['Monopoly', `Control of a trade by one buyer or seller. Here the seller was the government.`],
+        ['Monopoly', `A market with only one seller. Here the seller was the government.`],
         ['Conscription', `Forcing people to serve in the army.`],
         ['Hereditary', `Passed down from parent to child.`]
       ]

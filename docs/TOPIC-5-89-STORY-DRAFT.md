@@ -119,8 +119,8 @@ on the farm or at home.
 **Part 1: a new ladder (5.9).** Industry did not end the ladder of rank; it rebuilt it. A **middle class**
 of factory owners, merchants, bankers, engineers, doctors, lawyers, managers and clerks rose by money
 they made and the education they paid for; in Britain the Reform Act of 1832 gave the vote to most
-middle-class men in the towns. An **industrial working class** owned no land and no tools and lived on
-wages, at the hours the employer set. And the old top kept going: in 1900 Britain's prime minister,
+middle-class men in the towns. An **industrial working class** depended mainly on
+wages, at the hours the employer set, in mills and mines the employer owned. And the old top kept going: in 1900 Britain's prime minister,
 Lord Salisbury, was a marquess.
 
 **Part 2: work and home, split by class (5.9).** Women and children had always worked; what changed was
@@ -128,8 +128,9 @@ where, and the answer split by class. In working-class families one wage was rar
 often children earned wages to add to the family's income: in textile mills (in a survey of British
 textile mills in 1833, women and girls were a majority of the workers in most kinds of mill), in
 domestic service, or sewing at home, paid by the piece. In Japan in 1900, about 62 percent of the workers
-in private factories were women. In middle-class families one earner was enough, so the wife was
-increasingly expected to run the home and raise the children; Isabella Beeton's best-seller of 1861
+in private factories were women. Many middle-class families could live on one earner's pay, and that became
+the ideal: the wife was increasingly expected to run the home and raise the children, though not every family
+could afford it; Isabella Beeton's best-seller of 1861
 compared the mistress of a house to "the commander of an army." The "domestics" she commanded were
 servants, most of them working-class women. What kept going: in both classes women had fewer rights
 than men, and women who earned wages were usually paid less.
@@ -179,7 +180,8 @@ insurance (1884) and pensions (1889), hoping in part to win workers away from th
 pressure came less from their own factories than from stronger powers' armies, warships and trade. The
 Ottoman Tanzimat, from 1839, promised all subjects safety and fair taxes, and the state built factories and
 telegraph lines; a constitution came in 1876 and a parliament first met in 1877, and in 1878 Sultan Abdulhamid II shut it down.
-In China, Self-Strengthening officials built the Jiangnan Arsenal (1865) and a navy yard at Fuzhou (1866);
+In China, after losing the Opium Wars and while still fighting the Taiping rebels (defeated in 1864), officials began
+Self-Strengthening in the early 1860s. They built the Jiangnan Arsenal (1865) and a navy yard at Fuzhou (1866);
 in 1867 Woren, the emperor's tutor, opposed teaching Western mathematics, and in 1898 the Empress Dowager
 Cixi stopped the Guangxu Emperor's hundred days of reform.
 
@@ -227,7 +229,7 @@ Evidence inherited from the 5.8, 5.9 and 5.10 stories keeps their wording and th
 |---|---|---|
 | The ladder of land and birth in 1750 | LO J ("existing") | The baseline. |
 | Middle class by money and education; 1832 | KC-5.1.VI.A | A new class. |
-| Wage workers with no land or tools | KC-5.1.VI.A | A new class. |
+| Workers who depended mainly on wages | KC-5.1.VI.A | A new class. |
 | Salisbury, a marquess, 1900 | LO J; LO K (continuity) | The old top kept going. |
 | 1833 mill survey; domestic service; Japan 62 percent, 1900 | KC-5.1.VI.B | Working-class women and children earned. |
 | Beeton, 1861 | KC-5.1.VI.B | The middle-class ideal. |

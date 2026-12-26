@@ -178,3 +178,9 @@ duties (1853), HSBC's 1865 openings and 16 countries and territories by 1900, th
 figure, and the dates and laws it re-read. The findings fell from causal errors at the lesson's
 center (passes 1 and 2) to wording of the chain and dates (pass 3) to three wording slips on
 the deck (pass 4). No NEEDS JEFF row remains open.
+
+## Corrections, 2026-12-26
+
+An outside accuracy review supplied by Jeff was evaluated and applied. The findings that touch this topic, their
+sources and the decisions are in `docs/UNIT-5-ACCURACY-REVIEW-2026-12-26.md` (finding 5). Where an earlier row here
+disagrees, that file is the later decision.

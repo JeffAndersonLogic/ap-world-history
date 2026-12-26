@@ -221,3 +221,9 @@ servants (about one in three were servants alone)". No other surface carries the
 ## Correction from the Unit 5 by Region review (2026-11-22)
 
 Adjacent finding from the 2026-11-21 pass (`docs/UNIT-5-BY-REGION-CLAIM-LEDGER.md`, Britain): "Snow showed the route was the water" was stronger than the regional ledger's pass 1 narrowing (C6). In 1849 Snow argued that dirty water carried cholera; in 1854 he traced a London outbreak to one pump; many doctors were not persuaded for years. **NARROWED** on the deep reading (section 04 paragraph and its "Use this" limit), the Primary Source prompt in the renderer config ("traced a cholera outbreak to one water pump, adding to his argument"), and the teacher note on slide 14.
+
+## Corrections, 2026-12-26
+
+An outside accuracy review supplied by Jeff was evaluated and applied. The findings that touch this topic, their
+sources and the decisions are in `docs/UNIT-5-ACCURACY-REVIEW-2026-12-26.md` (findings 7, 8 and 10). Where an earlier row here
+disagrees, that file is the later decision.

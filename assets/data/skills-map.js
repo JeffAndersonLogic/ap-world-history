@@ -8264,6 +8264,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
             "United States",
             "Unilever",
             "1929",
+            "1930",
             "transnational",
             "cotton cloth",
             "cheaper",

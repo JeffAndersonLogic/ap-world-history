@@ -81,7 +81,7 @@ window.BEHISTORICAL_TEACHING = {
         "points": [
           "1750: landed families on top, by birth",
           "Middle class: rank from money and education; vote 1832",
-          "Working class: no land, no tools, wages",
+          "Working class: depends on wages; employer owns the mill",
           "Kept going: Salisbury, a marquess, PM in 1900"
         ]
       },
@@ -210,7 +210,7 @@ window.BEHISTORICAL_TEACHING = {
       },
       {
         "term": "Working Class",
-        "def": "People with no land and no tools, who lived on wages."
+        "def": "People who depended mainly on wages, in mills and mines that others owned."
       },
       {
         "term": "Urbanization",
@@ -855,7 +855,7 @@ window.BEHISTORICAL_TEACHING = {
           {
             "label": "Their place came from",
             "left": "Money they made, education they paid for",
-            "right": "Wages, with no land and no tools"
+            "right": "The wages an employer paid them"
           },
           {
             "label": "A gain",
@@ -869,13 +869,13 @@ window.BEHISTORICAL_TEACHING = {
         "keys": [
           "Middle class: owners to clerks",
           "Rank from money and education, not birth",
-          "Working class: no land, no tools, wages",
+          "Working class: depends on wages; employer owns the mill",
           "Hours set by the employer",
           "1832: most middle-class men in towns vote"
         ],
         "land": [
           "KC-5.1.VI.A names two new classes. The middle class: factory owners, merchants and bankers, and the people who ran things for them, from engineers, doctors and lawyers to managers and clerks. Their place came from money they made and the education they paid for, not from land or titles.",
-          "The industrial working class: people who owned no land and no tools and lived on the wages they earned in mills, mines, docks and workshops, at the hours the employer set.",
+          "The industrial working class: people who depended mainly on the wages they earned in mills, mines, docks and workshops, at the hours the employer set. Do not say they owned \"no tools\": the mills and machines were the employer's, but some skilled workers owned the tools they brought to work (the Science Museum Group keeps the stamped tool chest of a Manchester railway carpenter, John Henry Hacking, 1880 to 1895).",
           "The Reform Act of 1832 gave the vote, in the boroughs, to men occupying property worth £10 a year: in the National Archives' words, \"in effect most middle-class men gained the vote and some skilled craftsmen.\" Women were excluded by the act's own wording, and most working men stayed out until 1867 and 1884 (section V's Reform Acts).",
           "The working class's own gains (unions, the Charter, parties) come in section IV: name them here, teach them there."
         ],
@@ -1034,7 +1034,7 @@ window.BEHISTORICAL_TEACHING = {
         "land": [
           "Isabella Beeton, The Book of Household Management (London: S. O. Beeton, 1861; first published in monthly parts, 1859 to 1861), chapter I, paragraph 1, word for word: \"As with the commander of an army, or the leader of any enterprise, so is it with the mistress of a house.\" The slide shortens it with an ellipsis. It was written for the wives of middle-class households.",
           "KC-5.1.VI.B, second half: middle-class women, whose families did not have the same economic demands, were increasingly limited to roles in the household or roles focused on child development. Beeton shows the ideal: the home as the wife's command.",
-          "Running such a house was real work. Do not let students conclude that middle-class women did nothing.",
+          "Running such a house was real work. Do not let students conclude that middle-class women did nothing, or that every middle-class family lived on one income: not all could afford the ideal, and women ran many Victorian businesses (census-based estimates put them at about 27 to 30 percent of business owners in England and Wales, 1851 to 1911, though that counts women of every class).",
           "Her \"domestics\" were servants, most of them working-class women: the two halves of the Key Concept meet in one house.",
           "Historians call the idea \"separate spheres\" (Davidoff and Hall, Family Fortunes, 1987). Others (Vickery, 1993) warn that many women's lives never fit it; the CED's word \"increasingly\" makes the same point.",
           "The picture is an AI-generated reconstruction, not a real house and not evidence; the evidence on this slide is Beeton's own words. Use it to find the two classes in one house: the mother with her daughters upstairs, the husband at the front door, and the servant with a bucket at the steps down to the basement. The house is grand: many middle-class families lived in smaller ones, with one servant."
@@ -1710,7 +1710,7 @@ window.BEHISTORICAL_TEACHING = {
           "Photograph: Li and Grant, 1879"
         ],
         "land": [
-          "Self-Strengthening, after the Taiping Rebellion and the Opium Wars: the Zongli Yamen (1861, Prince Gong); the Tongwen Guan language school (1862); the Jiangnan Arsenal, Shanghai (1865, Zeng Guofan and Li Hongzhang); the Fuzhou navy yard (1866, Zuo Zongtang); the China Merchants' Steam Navigation Company (1872, Li). The aim (Columbia, Asia for Educators): keep \"the strong essence of Chinese civilization while adding superior technology from abroad.\"",
+          "Self-Strengthening began after the Qing lost the Opium Wars and while they were still fighting the Taiping rebels, whom they defeated (Nanjing fell to Qing forces in July 1864). Do not say the Qing were \"defeated in\" the Taiping Rebellion, or that reform waited until it ended. The steps: the Zongli Yamen (1861, Prince Gong); the Tongwen Guan language school (1862); the Jiangnan Arsenal, Shanghai (1865, Zeng Guofan and Li Hongzhang); the Fuzhou navy yard (1866, Zuo Zongtang); the China Merchants' Steam Navigation Company (1872, Li). The aim (Columbia, Asia for Educators): keep \"the strong essence of Chinese civilization while adding superior technology from abroad.\"",
           "1867: Woren, Grand Secretary and the emperor's tutor, to the throne (Huters's translation): \"establishing a country rests on valuing propriety and righteousness, not on schemes and stratagems.\" The court overruled him; about 98 applied and about 30 were admitted (Zhao; Lei). (The original 5.8 lesson's BeInTheRoom is this debate; today's is the 1884 Housing Commission.)",
           "June to September 1898: the Guangxu Emperor's reform decrees; Cixi's coup on 21 September; the emperor confined; six reformers executed.",
           "Do not say Cixi spent the navy's money and so China lost. Elman: her Summer Palace spending \"did not use up the imperial treasury or leave nothing for the Chinese navy,\" though it limited the fleet. For the 1894 battle of the Yalu he points to Qing fleets never under one command, Japan's faster ships, quick-firing guns and better naval leadership, and Chinese ships short of shells (his diagnosis of 1884 to 1885 was disorganization and poor training; he also notes Japanese crews were better trained by 1894, p. 295).",

@@ -46,7 +46,7 @@ reasoning processes). This draft quotes that file and nothing else for what the 
   required): transnational businesses, HSBC and "Unilever based in England and the Netherlands and
   operating in British West Africa and the Belgian Congo"; financial instruments, stock markets and
   limited-liability corporations. This story uses all four, because each carries a link in the chain,
-  and dates Unilever honestly (it was formed in 1929, out of nineteenth-century businesses).
+  and dates Unilever honestly (it was agreed in 1929 and began in 1930, out of nineteenth-century businesses).
 - Sample activity: none.
 
 ### The combined lesson
@@ -165,7 +165,7 @@ grew to match. The bank known today as HSBC opened in Hong Kong in 1865 to serve
 in Shanghai and London; by 1900 it worked in 16 countries and territories. William Lever sold
 Sunlight Soap from 1884, made with oils from tropical plants; he registered its name in the United
 States, became a limited company in 1890, and sold shares to the public from 1894. In 1929 Lever
-Brothers joined Dutch margarine makers to form Unilever, twin companies in England and the Netherlands,, the company the CED names.
+Brothers and Dutch margarine makers agreed to join; Unilever began on 1 January 1930, twin companies in England and the Netherlands, the company the CED names.
 
 **Part 5: Cheaper goods, for some.** Factories kept improving how they made things, and trains and
 ships kept carrying goods farther, so goods became more available, affordable and varied. By 1815

@@ -141,7 +141,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "label": "Their place came from",
             "left": "Money they made, education they paid for",
-            "right": "Wages, with no land and no tools"
+            "right": "The wages an employer paid them"
           },
           {
             "label": "A gain",
@@ -264,7 +264,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "right": {
           "name": "Middle-class women",
           "items": [
-            "Family can live on one earner",
+            "The ideal: one earner is enough",
             "Increasingly kept to the home",
             "Run the house, raise the children"
           ],

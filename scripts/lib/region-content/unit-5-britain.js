@@ -260,7 +260,7 @@ module.exports = {
           blocks: [
             { p: `Most businesses belonged to a family or a few partners. If a partnership failed, each partner could lose his house to pay its debts. Railways cost far more than a family could pay. Every railway company needed its own act of Parliament. The act let it raise money from many investors and buy the land for its line, even from owners who refused to sell.` },
             { p: `Investors bought <span class="kt">shares</span>. A share is a small part of a company, and its owner gets part of the profits. People traded shares on the London <span class="kt">stock exchange</span> (a market for shares). A law of <span class="num">1855</span> gave larger companies <span class="kt">limited liability</span>: an owner could lose only the money he put in, not his house. From <span class="num">1856</span> almost any group of seven or more people could form such a company.` },
-            { p: `In <span class="num">1884</span> William Lever began selling Sunlight Soap, made with oils from tropical plants. In <span class="num">1886</span> he applied to register the Sunlight name in the United States, and it was registered in <span class="num">1887</span>. In the late 1890s his company, Lever Brothers, opened soap works in Australia and the United States. It had become <span class="kt">transnational</span>: it worked across the borders of many countries. In <span class="num">1929</span>, long after this unit ends, it joined Dutch firms to form Unilever.` }
+            { p: `In <span class="num">1884</span> William Lever began selling Sunlight Soap, made with oils from tropical plants. In <span class="num">1886</span> he applied to register the Sunlight name in the United States, and it was registered in <span class="num">1887</span>. In the late 1890s his company, Lever Brothers, opened soap works in Australia and the United States. It had become <span class="kt">transnational</span>: it worked across the borders of many countries. In <span class="num">1929</span>, long after this unit ends, it agreed to join Dutch firms. The new company, Unilever, began in <span class="num">1930</span>.` }
           ]
         },
         {
@@ -302,7 +302,7 @@ module.exports = {
         {
           heading: 'Two new classes, and the old one',
           blocks: [
-            { p: `The <span class="kt">middle class</span> ran from factory owners and bankers to doctors and clerks. Their place came from money and education, not land or titles. In <span class="num">1832</span> the Reform Act gave the vote to most middle-class men in the towns. The <span class="kt">industrial working class</span> owned no land or tools. They lived on wages, at the hours the employer set.` },
+            { p: `The <span class="kt">middle class</span> ran from factory owners and bankers to doctors and clerks. Their place came from money and education, not land or titles. In <span class="num">1832</span> the Reform Act gave the vote to most middle-class men in the towns. The <span class="kt">industrial working class</span> depended mainly on wages, at the hours the employer set. The mills and machines belonged to the employer. Some skilled workers owned the tools they brought to work.` },
             { p: `The old landed families kept their land, titles and much of their power. From <span class="num">1895</span> to <span class="num">1902</span>, a term that ran just past this unit's end, the prime minister was Lord Salisbury. He was a great landowner.` }
           ]
         },
@@ -310,7 +310,7 @@ module.exports = {
           heading: 'Women\'s two lives',
           blocks: [
             { p: `In working-class families one wage was rarely enough, so women and often children earned too. Many worked in mills. Even more worked as servants in other people's houses. The <span class="kt">census</span> of <span class="num">1851</span> (the government's count of the people) shows that about one in three women with a recorded job was a servant.` },
-            { p: `In middle-class families the husband's pay was enough. The wife was more and more expected to stay home, run the house and raise the children. Historians call this ideal <span class="kt">separate spheres</span>. Isabella Beeton's best-selling book of <span class="num">1861</span> compared the mistress of a house to "the commander of an army." Such a household ran on servants, most of them working-class women.` }
+            { p: `Many middle-class families could live on the husband's pay. The wife was more and more expected to stay home, run the house and raise the children. But not every family could afford that, and some women earned money or ran businesses. Historians call this ideal <span class="kt">separate spheres</span>. Isabella Beeton's best-selling book of <span class="num">1861</span> compared the mistress of a house to "the commander of an army." Such a household ran on servants, most of them working-class women.` }
           ]
         },
         {
@@ -338,7 +338,7 @@ module.exports = {
       ],
       terms: [
         ['Middle class', `Owners, professionals and clerks, whose rank came from money and education.`],
-        ['Industrial working class', `People with no land or tools who lived on wages.`],
+        ['Industrial working class', `People who depended mainly on wages, in mills and mines that others owned.`],
         ['Separate spheres', `The idea that men belonged at work and women at home.`]
       ]
     },

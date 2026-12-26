@@ -1571,7 +1571,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "So his government took control of Egypt's farming. It told peasants what to grow, bought their crops at low prices, and sold them abroad at higher ones. When only one buyer or seller is allowed, that is a <span class=\"kt\">monopoly</span>. From 1821 peasants grew a new crop for sale: long-staple cotton. Its long fibers make strong, fine thread. Within a few years it was Egypt's main export, and it earned a great deal of money."
+            "html": "So his government took control of Egypt's farming. It told peasants what to grow and made them sell their crops to the government, at a low price the government set. Then the government sold the crops abroad at a higher price. When there is only one seller, that is a <span class=\"kt\">monopoly</span>: foreign merchants who wanted Egypt's crops had to buy them from the government. From 1821 peasants grew a new crop for sale: long-staple cotton. Its long fibers make strong, fine thread. Within a few years it was Egypt's main export, and it earned a great deal of money."
           },
           {
             "type": "p",
@@ -1617,7 +1617,7 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "In 1853 an American naval officer, Commodore Matthew Perry, sailed warships into Edo Bay, near today's Tokyo, and demanded that Japan open its ports to trade. Japan had no navy that could stop him. Treaties in 1854 and 1858 opened Japanese ports to Americans and Europeans, let foreigners accused of crimes in Japan be tried in their own countries' courts, and took away Japan's control over its own trade. A treaty forced on a weaker country, giving the stronger side rights it does not give back, is an <span class=\"kt\">unequal treaty</span>. Some samurai blamed the shogun, the military ruler who governed Japan in the emperor's name."
+            "html": "In 1853 an American naval officer, Commodore Matthew Perry, sailed warships into Edo Bay, near today's Tokyo, and demanded that Japan open its ports to trade. Japan had no navy that could stop him. A first treaty, in 1854, let American ships stop at two Japanese ports for supplies, but it did not open Japan to trade. A second treaty, in 1858, did. It opened more ports, let Americans accused of crimes in Japan be tried in their own country's courts, and set the taxes Japan could charge on foreign goods, so Japan lost control over its own trade. European countries soon signed treaties like it. A treaty forced on a weaker country, giving the stronger side rights it does not give back, is an <span class=\"kt\">unequal treaty</span>. Some samurai blamed the shogun, the military ruler who governed Japan in the emperor's name."
           },
           {
             "type": "p",
@@ -1625,7 +1625,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "The Meiji leaders changed Japan itself first. In 1871 they abolished the lands of the old lords and made one central state. A national school system began in 1872. A law of 1873 drafted men of every class into a national army, though it excused many men. The samurai lost their special rights step by step. In 1876 they lost the right to wear swords in public. A new land tax, paid in money instead of rice, gave the government money to spend. From 1871 to 1873 a group of leaders, the Iwakura Mission, toured the United States and Europe to study how they worked."
+            "html": "The Meiji leaders changed Japan itself, and they began to build industry in the same years. In 1871 they abolished the lands of the old lords and made one central state. A national school system began in 1872. A law of 1873 drafted men of every class into a national army, though it excused many men. The samurai lost their special rights step by step. In 1876 they lost the right to wear swords in public. From 1873 a new land tax, paid in money instead of rice, gave the government a steady income to spend. From 1871 to 1873 a group of leaders, the Iwakura Mission, toured the United States and Europe to study how they worked."
           }
         ],
         "callout": {
@@ -1640,7 +1640,7 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "Then the state built industry. The government built Japan's first railway, from Tokyo to Yokohama, which opened in 1872 with British engineers. In the same year it opened the Tomioka Silk Mill, with French machines and a French engineer, Paul Brunat, to teach Japanese workers, mostly young women, to reel silk by machine. It built telegraph lines, shipyards, mines, and factories for weapons and for goods such as cement, glass, and cloth. Farmers paid for much of this through the land tax. Some samurai rebelled against losing their place, and in 1877 the new army of drafted commoners crushed the last great revolt."
+            "html": "The state did not wait for its reforms to be finished before it built industry. With British engineers, and money borrowed in London, it built Japan's first railway, from Tokyo to Yokohama, which opened in 1872. In the same year it opened the Tomioka Silk Mill, with French machines and a French engineer, Paul Brunat, to teach Japanese workers, mostly young women, to reel silk by machine. It built telegraph lines, shipyards, mines, and factories for weapons and for goods such as cement, glass, and cloth. Farmers paid for much of this through their taxes, and from 1873 through the new land tax. Some samurai rebelled against losing their place, and in 1877 the new army of drafted commoners crushed the last great revolt."
           },
           {
             "type": "p",
@@ -1648,7 +1648,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "Japan grew strong. To win back its own courts, it rewrote its laws on French and German models, and in July 1894 Britain agreed to end the foreign courts in Japan from 1899, so that foreigners there would be tried by Japanese law; other countries followed. Japan won back full control of its taxes on foreign goods only in 1911. Weeks later, in 1894 and 1895, Japan fought China over Korea and won. In the Treaty of Shimonoseki, China gave up its claim over Korea, gave the island of Taiwan to Japan, and agreed to pay 200 million taels of silver (a tael is a Chinese measure of silver). Japan, forced to open its ports forty years before, was now a <span class=\"kt\">regional power</span>, a state strong enough to win wars and gain land in its own part of the world, with a colony of its own. What empires did with that power is Unit 6."
+            "html": "Japan grew strong. To win back its own courts, it rewrote its laws on French and German models, and in July 1894 Britain agreed to end the foreign courts in Japan from 1899, so that foreigners there would be tried by Japanese law; other countries followed. Japan won back full control of its taxes on foreign goods only in 1911. Weeks after that 1894 agreement with Britain, Japan went to war with China over Korea, and in 1895 it won. In the Treaty of Shimonoseki, China gave up its claim over Korea, gave the island of Taiwan to Japan, and agreed to pay 200 million taels of silver (a tael is a Chinese measure of silver). Japan, forced to open its ports forty years before, was now a <span class=\"kt\">regional power</span>, a state strong enough to win wars and gain land in its own part of the world, with a colony of its own. What empires did with that power is Unit 6."
           }
         ],
         "callout": {
@@ -1849,11 +1849,11 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "Industry needed far more money than a family had. A railway or a steamship line cost more than a few partners could pay. Three practices in banking and finance helped:"
+            "html": "Industry needed far more money than a family had. A railway cost more than a few partners could pay. So in Britain each railway company asked Parliament for its own Act, which let it sell shares to thousands of investors who could lose only the money they had put in. Parliament passed hundreds of these railway Acts in the mid-1840s. Three practices in banking and finance helped businesses raise money:"
           },
           {
             "type": "p",
-            "html": "<strong>Limited liability.</strong> A law of 1855 let companies formed by ordinary investors limit what their owners could lose to the money they had put in, not everything they owned, and a law of 1856 let almost any group of seven or more people in Britain register such a company. This is <span class=\"kt\">limited liability</span>. France passed similar laws in 1863 and 1867. With less to lose, many more people with modest savings could invest."
+            "html": "<strong>Limited liability.</strong> When an owner can lose only the money he put in, not everything he owns, that is <span class=\"kt\">limited liability</span>. The railway companies got it one Act at a time. Then the rules changed for everyone else: a law of 1855 let ordinary companies have limited liability without asking Parliament, and a law of 1856 let almost any group of seven or more people in Britain register such a company. France passed similar laws in 1863 and 1867. With less to lose, many more people with modest savings could invest."
           },
           {
             "type": "p",
@@ -1888,7 +1888,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "In 1929, after the years this unit covers, Lever's company and the Dutch margarine makers joined into one company, Unilever, based in both England and the Netherlands. It ran plantations and trading companies in British West Africa and the Belgian Congo. The big company the College Board names grew out of these nineteenth-century businesses."
+            "html": "In 1929, after the years this unit covers, Lever's company and the Dutch margarine makers signed an agreement to join. The new company, Unilever, began on January 1, 1930, based in both England and the Netherlands. It ran plantations and trading companies in British West Africa and the Belgian Congo. The big company the College Board names grew out of these nineteenth-century businesses."
           }
         ],
         "callout": {
@@ -2281,7 +2281,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "The second was the <span class=\"kt\">industrial working class</span>: people who owned no land and no tools, and lived on the <span class=\"kt\">wages</span> they earned in mills, mines, docks and workshops, at the hours the employer set. These were the workers who organized in Topic 5.8."
+            "html": "The second was the <span class=\"kt\">industrial working class</span>: people who depended mainly on the <span class=\"kt\">wages</span> they earned in mills, mines, docks and workshops, at the hours the employer set. The mills, mines and machines belonged to the employer, though some skilled workers owned the tools they brought to work. These were the workers who organized in Topic 5.8."
           },
           {
             "type": "p",
@@ -2323,7 +2323,7 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "In middle-class families, the husband's earnings were enough. So the wife was increasingly expected to stay out of paid work and to run the home and raise the children. Writers called the home a woman's proper \"sphere\"; historians call the idea <span class=\"kt\">separate spheres</span>: men in the world of work and politics, women in the home."
+            "html": "Many middle-class families could live on the husband's earnings, and that became the ideal. The wife was increasingly expected to stay out of paid work and to run the home and raise the children. Not every family could afford this, and some middle-class women earned money or ran businesses. Writers called the home a woman's proper \"sphere\"; historians call the idea <span class=\"kt\">separate spheres</span>: men in the world of work and politics, women in the home."
           },
           {
             "type": "p",

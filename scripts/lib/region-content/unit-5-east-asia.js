@@ -212,7 +212,7 @@ module.exports = {
           heading: 'Ships and treaties',
           blocks: [
             { p: `In <span class="num">1853</span> Commodore Matthew Perry sailed American warships into Edo Bay. Edo is today's Tokyo. Perry demanded that Japan open its ports to trade. Japan had no navy that could stop him.` },
-            { p: `Treaties in <span class="num">1854</span> and <span class="num">1858</span> opened Japanese ports to Americans and Europeans. Foreigners accused of crimes in Japan would be tried in their own countries' courts. Japan also lost the right to set its own <span class="kt">tariffs</span> (taxes on imported goods). From <span class="num">1866</span> they were held to about 5 percent on most imports.` },
+            { p: `A first treaty, in <span class="num">1854</span>, let American ships stop at two ports for supplies. It did not open Japan to trade. A second treaty, in <span class="num">1858</span>, opened more ports to trade, and European countries soon signed treaties like it. Foreigners accused of crimes in Japan would be tried in their own countries' courts. Japan also lost the right to set its own <span class="kt">tariffs</span> (taxes on imported goods). From <span class="num">1866</span> they were held to about 5 percent on most imports.` },
             { p: `A treaty like this is an <span class="kt">unequal treaty</span>. A stronger country forces it on a weaker one, and only the stronger side gains rights.` }
           ]
         },
@@ -228,7 +228,7 @@ module.exports = {
           heading: 'Reforming Japan itself',
           blocks: [
             { p: `The Meiji leaders changed Japan itself. They began to build industry in the same years, as the next section tells. Before, local lords had ruled their own lands, called <span class="kt">domains</span>. In <span class="num">1871</span> the leaders abolished the domains and made one central state.` },
-            { p: `A national school system began in <span class="num">1872</span>. A law of <span class="num">1873</span> made army service a duty for men of every class, not only samurai. But the law excused many men. A new land tax, paid in money instead of rice, gave the government money to spend.` },
+            { p: `A national school system began in <span class="num">1872</span>. A law of <span class="num">1873</span> made army service a duty for men of every class, not only samurai. But the law excused many men. From <span class="num">1873</span> a new land tax, paid in money instead of rice, gave the government a steady income to spend.` },
             { p: `The samurai lost their special rights step by step. In <span class="num">1876</span> they lost even the right to wear swords in public. Some samurai rebelled. In <span class="num">1877</span> the new army of drafted commoners crushed the last great revolt (<a href="#chapter-t5-6">Topic 5.6</a>).` },
             { p: `From <span class="num">1871</span> to <span class="num">1873</span> a group of Japan's leaders toured the United States and Europe to study how those countries worked. This trip is called the Iwakura Mission.` },
             { note: {
@@ -268,9 +268,9 @@ module.exports = {
         {
           heading: 'The state builds',
           blocks: [
-            { p: `The government built Japan's first railway, from Tokyo to Yokohama. It opened in <span class="num">1872</span>, built with British engineers.` },
+            { p: `The government built Japan's first railway, from Tokyo to Yokohama. It opened in <span class="num">1872</span>, built with British engineers and money borrowed in London.` },
             { p: `The same year the government opened the Tomioka Silk Mill. It had French machines and a French engineer named Paul Brunat. He taught Japanese workers to reel silk by machine. To reel silk is to unwind the thread from silkworm cocoons. Most of the workers were young women. The plan was for the method to spread to other mills.` },
-            { p: `The government also built telegraph lines and factories for weapons and for goods such as cement and glass. It took over shipyards and mines that had been begun under the shogun. Farmers paid for much of it through the land tax.` },
+            { p: `The government also built telegraph lines and factories for weapons and for goods such as cement and glass. It took over shipyards and mines that had been begun under the shogun. Farmers paid for much of it through their taxes, and from <span class="num">1873</span> through the new land tax.` },
             { p: `This is <span class="kt">state-sponsored industry</span>: industry that a government plans, pays for and protects. <a href="#r5-middle-east-egypt">The Middle East chapter</a> tells how Egypt's ruler tried the same thing earlier, and why most of his factories failed.` }
           ]
         },

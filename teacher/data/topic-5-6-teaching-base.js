@@ -122,17 +122,17 @@ window.BEHISTORICAL_TEACHING = {
       ] },
       { label: 'IV', title: 'Japan: pressure, then reform', kc: 'KC-5.2.II.A', points: [
         '1853: Perry\'s warships in Edo Bay; Japan has no navy to stop him',
-        'Treaties of 1854 and 1858: ports opened, foreigners tried in their own courts, trade control lost',
+        '1854: American ships may stop for supplies. 1858: trade opened, foreigners tried in their own courts, trade control lost',
         'Unequal treaties; some samurai blame the shogun',
         'Late 1867: the shogun hands power back; early 1868: young samurai take the court and rule in the teenage emperor\'s name',
         'Charter Oath: seek knowledge worldwide "to strengthen the foundations of imperial rule"',
         'The slogan: "Rich country, strong army"',
-        'Reform first: domains abolished (1871), schools (1872), a draft of every class (1873, with exemptions), a land tax paid in money'
+        'Reform, while industry begins: domains abolished (1871), schools (1872), a draft of every class (1873, with exemptions), a land tax paid in money (from 1873)'
       ] },
       { label: 'V', title: 'Japan builds, sells and grows strong', kc: 'KC-5.2.II.A', points: [
         '1872: the state\'s railway, Tokyo to Yokohama, with British engineers',
         '1872: the Tomioka Silk Mill, with French machines and a French engineer',
-        'Telegraphs, shipyards, mines, weapons works; farmers paid through the land tax',
+        'Telegraphs, shipyards, mines, weapons works; farmers paid, from 1873 through the land tax',
         '1880: too costly to run, so most are sold to private investors',
         'Mitsui and Mitsubishi grow into zaibatsu',
         'July 1894: new laws win Britain\'s promise to end the foreign courts (from 1899), before the war',
@@ -150,12 +150,12 @@ window.BEHISTORICAL_TEACHING = {
     ],
     wrap: { title: 'Put it together', columns: ['The threat', 'The strategy', 'The result'], rows: [
       { label: 'Egypt, Muhammad Ali', cells: ['Armies like Napoleon\'s, and the sultan', 'A cotton monopoly pays for state mills that supply an army', 'Wins wars; then Europe cuts the army, coal is missing, and most mills close by the mid-1840s'] },
-      { label: 'Japan, the Meiji era', cells: ['Perry\'s warships, 1853, and the unequal treaties', 'Reform first; state railways and mills, sold to private companies from 1880', 'Industry lasts; Japan beats China and takes Taiwan: a regional power'] },
+      { label: 'Japan, the Meiji era', cells: ['Perry\'s warships, 1853, and the unequal treaties', 'Reforms, with state railways and mills in the same years; most sold to private companies from 1880', 'Industry lasts; Japan beats China and takes Taiwan: a regional power'] },
       { label: 'The pattern', cells: ['Fear of stronger powers', 'State money, foreign machines and experts, farmers paying', 'Japan\'s lasted, Egypt\'s mostly closed: the difference'] }
     ] },
     vocabulary: [
       { term: 'State-Sponsored Industry', def: 'Industry that a government plans, pays for and protects.' },
-      { term: 'Monopoly', def: 'When only one buyer or seller is allowed. Muhammad Ali\'s government bought Egypt\'s crops cheap and sold them abroad.' },
+      { term: 'Monopoly', def: 'A market with only one seller. Egypt\'s peasants had to sell their crops to the government, at a low price it set, and only the government sold them abroad.' },
       { term: 'Conscription', def: 'Forcing people to serve. Egypt drafted peasants into its army and mills; Japan drafted men of every class.' },
       { term: 'Unequal Treaty', def: 'A treaty forced on a weaker country, giving the stronger side rights it does not give back.' },
       { term: 'Meiji Restoration', def: 'Late in 1867 the last shogun handed power back to the emperor; early in 1868 young samurai took control of the court and governed in the name of the fifteen-year-old emperor, Meiji.' },
@@ -183,7 +183,7 @@ window.BEHISTORICAL_TEACHING = {
     { id: 'egypt-why', label: 'Why Did Egypt\'s Factories Close?', range: '26-28', minutes: 2, teacher: 'Rank four causes historians weigh.', students: 'Rank and defend number one.', slide: 10 },
     { id: 'japan-threat', label: 'Japan: Ships and Treaties', range: '28-30', minutes: 2, teacher: 'Perry and the unequal treaties.', students: 'Name what the treaties took away.', slide: 11 },
     { id: 'oath', label: 'The Charter Oath', range: '30-32', minutes: 2, teacher: 'Article 5, read together.', students: 'Say what it promises, and why.', slide: 12 },
-    { id: 'japan-reform', label: 'Japan: Reform First', range: '32-34', minutes: 2, teacher: 'The reforms that supported industry.', students: 'Link one reform to industry.', slide: 13 },
+    { id: 'japan-reform', label: 'Japan: Reform Inside', range: '32-34', minutes: 2, teacher: 'The reforms that supported industry.', students: 'Link one reform to industry.', slide: 13 },
     { id: 'japan-build', label: 'Japan: Build It, Then Sell It', range: '34-36', minutes: 2, teacher: 'Railway, silk mill, shipyards; the 1880 sale.', students: 'Say who started it and who carried it on.', slide: 14 },
     { id: 'japan-power', label: 'Japan: A Regional Power', range: '36-38', minutes: 2, teacher: 'New laws and the treaties; the war with China; Shimonoseki.', students: 'Give one piece of evidence.', slide: 15 },
     { id: 'model', label: 'Find the Pattern', range: '38-40', minutes: 2, teacher: 'Model 5.A on an everyday case.', students: 'Say the pattern and the difference.', slide: 16 },
@@ -426,7 +426,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         land: [
           'KC-5.1.V.C, with the CED\'s example: "Muhammad Ali\'s development of a cotton textile industry in Egypt."',
-          'Control of farming: "the peasants were told what crops to plant ... The government bought directly from the peasants and sold directly to the buyer" (LoC Country Study). Panza and Williamson (Economic History Review, 2015): "the state purchased agricultural commodities (cotton and wheat) at low prices." A monopoly: one buyer. Long-staple cotton: 1820 was a trial of a few bales; peasants first grew it for sale in 1821, when 944 qantars were exported, and 222,070 qantars went abroad in 1824, so within a few years it was Egypt\'s main export (Roger Owen, British Academy, dates its introduction to 1820; Ahmeti and Rizaj, Journal of European Economic History, 2024; ALCOTEXA). Say "grown for sale from 1821", not "from 1820".',
+          'Control of farming: "the peasants were told what crops to plant ... The government bought directly from the peasants and sold directly to the buyer" (LoC Country Study). Panza and Williamson (Economic History Review, 2015): "the state purchased agricultural commodities (cotton and wheat) at low prices." A monopoly is one seller: abroad, only the government sold Egypt\'s crops. It was also the only buyer the peasants were allowed, which economists call a monopsony; if a student asks, that second word explains how the state got the crops cheap. Long-staple cotton: 1820 was a trial of a few bales; peasants first grew it for sale in 1821, when 944 qantars were exported, and 222,070 qantars went abroad in 1824, so within a few years it was Egypt\'s main export (Roger Owen, British Academy, dates its introduction to 1820; Ahmeti and Rizaj, Journal of European Economic History, 2024; ALCOTEXA). Say "grown for sale from 1821", not "from 1820".',
           'Factories: Joel Beinin (MERIP, 1981): "Beginning in 1819 his regime built European style factories," with textiles "the leading element"; "By the early 1830s 30 cotton mills were in operation with a labor force of 30,000." The Country Study: "Workers were drafted into factories to weave on government looms," with "foreign advisers and imported machinery," protected by embargoes on "cheap British textiles." Say "limited", not "kept out": the protection came through his control of Egypt\'s trade, not a total ban. Many mills made cloth for army uniforms (OER Project).',
           'The army: Khaled Fahmy (International Review of Social History, 1998): the first order to draft Egyptian peasants came in early 1822, and the army reached "130,000 troops less than ten years later." He writes that the schools, factories and hospitals "were all founded to serve it."'
         ],
@@ -507,7 +507,7 @@ window.BEHISTORICAL_TEACHING = {
         steps: [
           { label: '1853', text: 'Commodore **Perry** sails American warships into Edo Bay. Japan has **no navy** to stop him.' },
           { label: 'Demand', text: 'Open Japan\'s ports to **trade**.' },
-          { label: '1854, 1858', text: 'Treaties open ports and let foreigners be tried in **their own courts**.' },
+          { label: '1854, 1858', text: 'First, stops for **supplies** only. Then ports open to trade, with **foreign courts**.' },
           { label: 'Lost', key: true, text: 'Japan\'s control of its **own trade**: these are unequal treaties.' }
         ]
       },
@@ -516,14 +516,14 @@ window.BEHISTORICAL_TEACHING = {
         keys: [
           'KC-5.2.II.A begins: U.S. and European influence',
           '1853: Perry\'s warships; Japan has no navy',
-          '1854, 1858: ports opened, foreign courts',
+          '1854: supplies only; 1858: trade, foreign courts',
           'Japan loses control of its own trade',
           'Shogun hands power back, 1867; samurai take court, 1868',
           'Real Japanese broadsheet of Perry\'s ship'
         ],
         land: [
           'KC-5.2.II.A begins here: "The expansion of U.S. and European influence in Asia led to internal reform in Japan."',
-          'Columbia University\'s Asia for Educators: in 1853 Perry\'s squadron entered the bay near Edo (Tokyo); "It was clear that Commodore Perry could impose his demands by force. The Japanese had no navy with which to defend themselves." The 1854 treaty allowed "trade at two ports"; the 1858 treaty "opened more ports." The treaties "limited its control over its own foreign trade and required that crimes concerning foreigners in Japan be tried not in Japanese but in Western courts." Britain, Russia, France and the Netherlands made treaties too. A tariff convention of 1866 set import duties at a uniform 5 percent (Japan Customs); Japan won back full control of its tariffs only in 1911.',
+          'Columbia University\'s Asia for Educators: in 1853 Perry\'s squadron entered the bay near Edo (Tokyo); "It was clear that Commodore Perry could impose his demands by force. The Japanese had no navy with which to defend themselves." Keep the two treaties apart. The 1854 treaty (Kanagawa) opened Shimoda and Hakodate for "refueling and provisioning American ships"; it "was not a commercial treaty, and it did not guarantee the right to trade" (U.S. Office of the Historian; Columbia\'s summary, "trade at two ports," is looser). The 1858 treaty (Harris) was the first true commercial treaty: more ports, American consular courts (Article VI), and duties fixed by treaty (Article IV). Columbia: the treaties "limited its control over its own foreign trade and required that crimes concerning foreigners in Japan be tried not in Japanese but in Western courts." Britain, Russia, France and the Netherlands made treaties too. A tariff convention of 1866 set import duties at a uniform 5 percent (Japan Customs); Japan won back full control of its tariffs only in 1911.',
           'Some samurai blamed the shogun for giving in. Late in 1867 he handed his powers back to the emperor, and early in 1868 they took control of the court (slide 12).',
           'The picture is a real Japanese broadsheet: "United States of North America: Perry arrives in Uraga, Sōshū Province," woodblock print (Library of Congress, no known restrictions). It shows Perry\'s steamship, an American sailor, a strip of coast labeled Shimoda and Izu, and the crests of the lords ordered to guard the coast. The Library dates it only to between 1850 and 1900; a later pencil note on the back of its mount gives the date of Perry\'s arrival, 8 July 1853. It is the right-hand sheet of a two-sheet print; the Library says the left sheet has a map of the Sagami (Sōshū) coast.'
         ],
@@ -560,15 +560,15 @@ window.BEHISTORICAL_TEACHING = {
       }
     },
     {
-      phase: 'japan-reform', kind: 'story-scene', eyebrow: 'IV · Japan Reforms · Reform First',
-      kc: 'KC-5.2.II.A', title: 'Japan changed itself before it built factories.',
-      footer: 'Reform made industry possible, and paid for it.',
+      phase: 'japan-reform', kind: 'story-scene', eyebrow: 'IV · Japan Reforms · Reform Inside Japan',
+      kc: 'KC-5.2.II.A', title: 'Japan changed itself while it built industry.',
+      footer: 'Reform supported industry, and helped pay for it.',
       template: {
         steps: [
           { label: '1871', text: 'The old lords\' domains are **abolished**: one central state.' },
           { label: '1872', text: 'A national **school system** begins.' },
-          { label: '1873', text: 'Men of **every class** are drafted, with many exemptions; by **1876** samurai lose the right to wear swords.' },
-          { label: 'Tax', key: true, text: 'A **land tax paid in money** gives the government money to spend.' }
+          { label: '1873', text: 'Men of **every class** are drafted, many excused. In **1876** samurai lose their swords.' },
+          { label: '1873', key: true, text: 'A **land tax paid in money** gives the government a steady income.' }
         ]
       },
       notes: {
@@ -577,17 +577,18 @@ window.BEHISTORICAL_TEACHING = {
           'KC-5.2.II.A\'s middle link: reform supported industry',
           '1871: domains abolished, one central state',
           'Schools 1872; draft of every class 1873; swords banned 1876',
-          'Land tax in money paid for industry',
+          'Land tax in money, from 1873, helped pay for industry',
           'Real photograph: the Iwakura Mission'
         ],
         land: [
           'KC-5.2.II.A\'s middle link: "internal reform in Japan that supported industrialization." Ask how each reform supported industry.',
           'Columbia, Asia for Educators: "in 1871 these domains were abolished and transformed into prefectures of a unified central state"; "The samurai lost their class privileges"; "a national army based on universal conscription"; "in 1872 the government established a national system to educate the entire population"; "A national land tax system was established that required payment in money instead of rice ... This gave the government money to spend to build up the strength of the nation." Keep the dates apart (2026-11-22): the conscription law came in 1873, with many exemptions, and samurai lost the right to wear swords in public in 1876; do not fold them into 1871.',
-          'Links to industry: one central state could plan for the whole country; schools trained workers and engineers; the land tax paid for the railways and factories on slide 14; men freed from class rules could choose new work.',
+          'Links to industry: one central state could plan for the whole country; schools trained workers and engineers; the land tax, from 1873, helped pay for the mines, shipyards and factories on slide 14; men freed from class rules could choose new work.',
+          'Do not teach "reform first, then industry" (corrected 2026-12-26). The two overlap: the railway (October 1872) and Tomioka (November 1872) opened before the land tax law of 1873, and the railway was paid for partly with a loan raised in London in 1870. The Key Concept says reform "supported" industrialization, not that it came first.',
           'The picture is a real photograph: five leaders of the Iwakura Mission, which toured the United States and Europe from December 1871 to September 1873 to study how they worked. Iwakura Tomomi, in the center, wears Japanese dress; the others wear Western suits (public domain, mirrored from Wikimedia Commons).'
         ],
         ask: 'Pick one reform. How did it help Japan build industry?',
-        listenFor: 'The land tax paid for factories; schools trained workers; one government could plan railways across the country.',
+        listenFor: 'The land tax helped pay for factories; schools trained workers; one government could plan railways across the country.',
         ap: 'KC-5.2.II.A (internal reform that supported industrialization).'
       }
     },
@@ -611,7 +612,7 @@ window.BEHISTORICAL_TEACHING = {
           'Shipyards, mines, munitions, consumer industries',
           '1880: too costly, so sell most',
           'Mitsui and Mitsubishi buy; zaibatsu grow',
-          'Farmers paid through the land tax',
+          'Farmers paid, from 1873 through the land tax',
           'Check the prediction: the government paid first'
         ],
         land: [
@@ -835,7 +836,7 @@ window.BEHISTORICAL_TEACHING = {
           'Checkpoint 1 (Module 06), with no coach, is the diagnostic. It assesses Target 1 (KC-5.1.V.C): why a government built industry itself (for example Muhammad Ali\'s Egypt), what it did, and two causes of the result, one from outside the country and one from inside. Give feedback in the room. Ask which cause from outside Egypt they used, and which from inside; listen for the 1840 and 1841 settlement or the 1838 treaty, and missing coal, drafted workers or new managers.',
           'The Primary Source (Module 08) is the Charter Oath of April 1868, the same Article 5 students read together on slide 12. Its three short answers ask for one example of Japan seeking knowledge abroad and what the Oath says that knowledge was for; one old custom or rule the Meiji government ended in the 1870s and how ending it helped build industry or a stronger state; and why the young samurai who had just taken power would make these promises in public in 1868. Listen for an answer that uses a detail from the lesson, not a restatement of the article.',
           'Checkpoint 2 (Module 10): how did outside pressure lead to Japan\'s industry and power, and what pattern does Japan share with Egypt? Students trace Japan\'s chain from Perry to regional power, with evidence for each link, including what happened to the state\'s businesses after 1880, then name one link Japan shares with Egypt and one difference in the results. It assesses Target 2 (KC-5.2.II.A) and the learning objective, and declares Causation: draft, Socrates, revise. If it is not finished in class, it is homework.',
-          'A strong Checkpoint 2 answer: in 1853 Perry\'s warships forced Japan to open its ports, and the treaties of 1854 and 1858 let foreigners be tried in their own courts and took away Japan\'s control of its trade; in 1868 the Meiji leaders took power, abolished the domains in 1871 and created a land tax paid in money, which paid for the state\'s railway from Tokyo to Yokohama and the Tomioka Silk Mill in 1872; from 1880 the government sold most of its industries to companies such as Mitsui and Mitsubishi; in 1894 Britain agreed to end its foreign courts in Japan, and in 1895 Japan defeated China and took Taiwan. Like Egypt, Japan\'s government built industry with foreign machines and experts because it feared stronger powers; unlike Egypt, whose mills mostly closed after Europe cut its army in 1841, Japan\'s industry lasted, because it was independent, reformed its whole society, had coal and handed its industries to private companies.',
+          'A strong Checkpoint 2 answer: Perry\'s warships of 1853 led to a treaty in 1854 that let American ships stop for supplies, and the treaties of 1858 opened ports to trade, let foreigners be tried in their own courts and took away Japan\'s control of its trade; in 1868 the Meiji leaders took power, and they reformed Japan and built industry in the same years: they abolished the domains in 1871, opened the railway from Tokyo to Yokohama and the Tomioka Silk Mill in 1872, and from 1873 brought in a land tax paid in money that helped pay for more; from 1880 the government sold most of its industries to companies such as Mitsui and Mitsubishi; in 1894 Britain agreed to end its foreign courts in Japan, and in 1895 Japan defeated China and took Taiwan. Like Egypt, Japan\'s government built industry with foreign machines and experts because it feared stronger powers; unlike Egypt, whose mills mostly closed after Europe cut its army in 1841, Japan\'s industry lasted, because it was independent, reformed its whole society, had coal and handed its industries to private companies.',
           'Early finishers: the Evidence Lab (Module 07, optional when the deck was built, now the early-finisher option). The cards pair real objects (Couder\'s portrait of Muhammad Ali, the Japanese broadsheet of Perry\'s ship, the Iwakura Mission photograph, the 1872 Takanawa railway print, Kiyochika\'s 1895 war cartoon) with the 1841 decree\'s army clause as a text card. Students choose at least two cards and say what kind of source each is (a commissioned portrait, a broadsheet sold to the public, a posed photograph, a print made to sell, wartime propaganda), which link in which chain it shows, and one thing it cannot tell them: whether the strategy worked, because a portrait, a print or a photograph shows a moment or a message, not the result.'
         ],
         ask: 'Where in your answer is the cause, and where is the effect?',

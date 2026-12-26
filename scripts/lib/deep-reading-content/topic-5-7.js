@@ -30,7 +30,7 @@
  *      Concepts, so the chapter is Continuity and Change throughout.
  *   2. The CED's "partly" and "for some," each given its evidence.
  *   3. The CED's four examples, with Unilever dated honestly: the company
- *      was formed in 1929, out of businesses that grew in this period.
+ *      was agreed in 1929 and began in 1930, out of businesses that grew in this period.
  */
 
 module.exports = {
@@ -172,7 +172,7 @@ module.exports = {
         {
           heading: 'Limited liability',
           blocks: [
-            { p: `A railway or a steamship line cost more than any few partners could pay. A law of <span class="num">1855</span> let companies formed by ordinary investors limit what their owners could lose to the money they had put in, not everything they owned, and a law of <span class="num">1856</span> let almost any group of seven or more people in Britain register such a company. This is <span class="kt">limited liability</span>. France passed similar laws in 1863 and 1867. With less to lose, many more people with modest savings could invest.` }
+            { p: `A railway cost more than any few partners could pay. So in Britain each railway company asked Parliament for its own Act, which let it sell shares to thousands of investors who could lose only the money they had put in, not everything they owned. This is <span class="kt">limited liability</span>. Parliament passed hundreds of these railway Acts in the mid-1840s. Then the rules changed for everyone else. A law of <span class="num">1855</span> let ordinary companies have limited liability without asking Parliament, and a law of <span class="num">1856</span> let almost any group of seven or more people in Britain register such a company. France passed similar laws in 1863 and 1867. With less to lose, many more people with modest savings could invest.` }
           ]
         },
         {
@@ -202,7 +202,7 @@ module.exports = {
       accent: 'gold',
       name: 'Businesses Across Borders',
       navLabel: 'Across borders',
-      dates: '1860s to 1929 &nbsp;·&nbsp; HSBC, Lever, Unilever',
+      dates: '1860s to 1930 &nbsp;·&nbsp; HSBC, Lever, Unilever',
       thesis: `As trade and production stretched around the world, some businesses grew to work in many countries at once, relying on banking and finance to do it.`,
       parts: [
         {
@@ -219,7 +219,7 @@ module.exports = {
             { note: {
               kind: 'howknow',
               label: 'How we know: the dates of Unilever',
-              html: `The College Board names Unilever, "based in England and the Netherlands and operating in British West Africa and the Belgian Congo." That company did not exist until <span class="num">1929</span>, when Lever Brothers joined the Dutch margarine makers, who had merged in 1927. Lever's company began plantations in the Belgian Congo in 1911, and how it treated the Congolese who worked them is part of Unit 6. So Unilever is where these nineteenth-century businesses ended up, not a company of the years this unit covers.`
+              html: `The College Board names Unilever, "based in England and the Netherlands and operating in British West Africa and the Belgian Congo." That company did not exist until January 1, <span class="num">1930</span>. Lever Brothers and the Dutch margarine makers, who had merged in 1927, had signed the agreement to join in September <span class="num">1929</span>. Lever's company began plantations in the Belgian Congo in 1911, and how it treated the Congolese who worked them is part of Unit 6. So Unilever is where these nineteenth-century businesses ended up, not a company of the years this unit covers.`
             } }
           ]
         }
@@ -290,7 +290,7 @@ module.exports = {
       {
         category: 'Continuity and Change',
         title: 'Business and goods',
-        body: `Evidence to sort: the VOC's shares (1602); the government's permission needed from 1720 to 1825; family partnerships; limited liability (laws of 1855 and 1856); France's laws (1863 and 1867); the railway share boom (mid-1840s); "The World's Exchanges" (1886); HSBC (1865); Sunlight Soap (1884), its U.S. trademark (filed 1886, registered 1887), Port Sunlight (1888); Unilever (1929); cheaper cotton cloth; wrapped, branded soap; living standards rising little to the 1850s and faster after about 1860.`
+        body: `Evidence to sort: the VOC's shares (1602); the government's permission needed from 1720 to 1825; family partnerships; limited liability (railway Acts, one company at a time; then the laws of 1855 and 1856); France's laws (1863 and 1867); the railway share boom (mid-1840s); "The World's Exchanges" (1886); HSBC (1865); Sunlight Soap (1884), its U.S. trademark (filed 1886, registered 1887), Port Sunlight (1888); Unilever (agreed 1929, began 1930); cheaper cotton cloth; wrapped, branded soap; living standards rising little to the 1850s and faster after about 1860.`
       },
       {
         category: 'Making Connections',
