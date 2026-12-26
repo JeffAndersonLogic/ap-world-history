@@ -1858,11 +1858,11 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "In 1928, with jobs coming back, Adolf Hitler's <span class=\"kt\">Nazi Party</span> won only 2.6 percent of the German vote. Then the world economy crashed. By 1932 about six million Germans were out of work. Millions of others, such as shopkeepers and farmers, still had something and were afraid of losing it."
+            "html": "In 1928, with jobs coming back, Adolf Hitler's <span class=\"kt\">Nazi Party</span> won only 2.6 percent of the German vote. Then the world economy crashed. This was the Great Depression. By 1932 about six million Germans were out of work. Millions of others, such as shopkeepers and farmers, still had something and were afraid of losing it."
           },
           {
             "type": "p",
-            "html": "The Nazis promised work, order and a strong Germany. They blamed Jews, Communists and the treaty for everything that had gone wrong. In July 1932 they won about 37 percent of the vote. That was more than any other party, but it was not a majority."
+            "html": "The Nazis promised work, order and a strong Germany. They blamed Jews, Communists and the treaty for everything that had gone wrong. The blame they put on Jews was a lie. In July 1932 they won about 37 percent of the vote. That was more than any other party, but it was not a majority."
           }
         ],
         "callout": {
@@ -1908,7 +1908,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "Less than six months later Hitler broke his promise and took the city of Prague. In August 1939 Germany and the Soviet Union promised not to attack each other, and secretly agreed to divide Poland. On 1 September 1939 Germany invaded Poland. Two days later Britain and France declared war. In Asia, Japan pushed south, and the United States cut off its oil. In December 1941 Japan attacked the American navy at Pearl Harbor, in Hawaii. Now the wars in Asia and Europe were one world war."
+            "html": "Less than six months later Hitler broke his promise and took the city of Prague. In August 1939 Germany and the Soviet Union promised not to attack each other, and secretly agreed to divide Poland. On 1 September 1939 Germany invaded Poland. Two days later Britain and France declared war. On 17 September the Soviet Union invaded Poland from the east. In June 1941 Germany broke its promise and invaded the Soviet Union too. In Asia, Japan pushed south, and the United States cut off its oil. In December 1941 Japan attacked the American navy at Pearl Harbor, in Hawaii, and Germany declared war on the United States. Now the wars in Asia and Europe were one world war."
           }
         ],
         "callout": {
@@ -1931,7 +1931,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "<strong>They tried to win people over.</strong> <span class=\"kt\">Propaganda</span> is information made to get people to think or act a certain way. It came in posters, films, songs and, above all, radio. In May 1941 nearly 54 million Americans listened to one talk by President Franklin D. Roosevelt. By about 1942 some 70 percent of German homes could listen to a radio. In July 1941 Stalin spoke to the Soviet people. His government had spent years teaching communism and had closed thousands of churches. But he opened with words about family: \"Comrades! Citizens! Brothers and sisters!\" He called the fight a \"patriotic war.\" This is <span class=\"kt\">nationalism</span>: pride in your own nation and loyalty to it. Governments on both sides turned it up to get people to fight, work and give."
+            "html": "<strong>They tried to win people over.</strong> <span class=\"kt\">Propaganda</span> is information made to get people to think or act a certain way. It came in art such as posters, in films and songs and, above all, by radio. In May 1941 nearly 54 million Americans listened to one talk by President Franklin D. Roosevelt. By about 1942 some 70 percent of German homes could listen to a radio. In July 1941 Stalin spoke to the Soviet people. His government had spent years teaching communism and had closed thousands of churches. But he opened with words about family: \"Comrades! Citizens! Brothers and sisters!\" He called the fight a \"patriotic war.\" This is <span class=\"kt\">nationalism</span>: pride in your own nation and loyalty to it. Governments on both sides turned it up to get people to fight, work and give."
           },
           {
             "type": "p",
@@ -1958,7 +1958,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "Democracies limited freedom too. Britain locked up thousands of people from enemy countries, and many of them were Jews who had run from Hitler. The United States forced about 120,000 people of Japanese descent out of their homes and into camps. Nearly 70,000 of them were American citizens. Black Americans fought in a segregated army. But in Britain and the United States people could still criticize the government in print, go to court and vote it out. In January 1942 a young Black American, James G. Thompson, wrote to a newspaper asking for two victories: one over enemies abroad and one over racism at home. In Germany or the Soviet Union a public letter like that could have sent him to prison, or worse."
+            "html": "Democracies limited freedom too. Britain locked up thousands of people from enemy countries, and many of them were Jews who had run from Hitler. The United States forced about 120,000 people of Japanese descent out of their homes and into camps. Nearly 70,000 of them were American citizens. Black Americans fought in a segregated army. But in Britain and the United States people could still criticize the government in print and go to court. Why the difference? In Germany and the Soviet Union one party ruled, and nobody could remove it. In Britain and the United States leaders had to answer to elected lawmakers and to voters. Britain put off its general elections until 1945, but when many members of Parliament turned against Chamberlain in 1940, he had to resign. In January 1942 a young Black American, James G. Thompson, wrote to a newspaper asking for two victories: one over enemies abroad and one over racism at home. In Germany or the Soviet Union a public letter like that could have sent him to prison, or worse."
           },
           {
             "type": "p",

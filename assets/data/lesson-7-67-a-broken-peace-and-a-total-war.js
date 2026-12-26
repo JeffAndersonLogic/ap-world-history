@@ -66,7 +66,7 @@ window.BEHISTORICAL_LESSON = {
       theme: "Governance"
     },
     {
-      criteria: "I can explain how fire-bombing, the atomic bomb and the idea of total war led to more deaths, most of them civilian, and explain one consequence of the war.",
+      criteria: "I can explain how a new weapon or way of bombing, together with the idea of total war, led to more deaths, most of them civilian, and explain one consequence of the war.",
       kc: "KC-6.1.III.C.ii; Unit 7: Learning Objectives F and G",
       theme: "Technology and Innovation"
     }
@@ -145,8 +145,8 @@ window.BEHISTORICAL_LESSON = {
         title: "The Depression Opens the Door",
         bullets: [
           "In **1928**, with jobs coming back, Hitler's **Nazi Party** won only 2.6 percent of the German vote.",
-          "Then came the crash. By **1932** about six million Germans were out of work, and many others were afraid of losing what they had.",
-          "The Nazis promised work, order and a strong Germany. They blamed Jews, Communists and the treaty.",
+          "Then came the crash, and the **Great Depression**. By **1932** about six million Germans were out of work, and many others were afraid of losing what they had.",
+          "The Nazis promised work, order and a strong Germany. They blamed Jews, Communists and the treaty. The blame they put on Jews was a lie.",
           "In July 1932 they won about 37 percent, more than any other party but **not a majority**."
         ],
         image: {
@@ -177,7 +177,8 @@ window.BEHISTORICAL_LESSON = {
           "**Japan** wanted coal, iron and farmland. It took Manchuria in 1931 and began a full war against China in July **1937**. Some historians say World War II began there.",
           "**Italy**'s leader wanted a new Roman Empire, and revenge for a defeat in 1896. Italy invaded **Ethiopia** in October 1935 and used poison gas. The League of Nations limited trade with Italy but left out oil.",
           "**Germany** sent troops into the Rhineland in 1936 and took Austria in March 1938. At **Munich** in September 1938 Britain and France let Hitler have part of Czechoslovakia. This was **appeasement**. Less than six months later he took Prague.",
-          "In August 1939 Germany and the Soviet Union secretly agreed to divide Poland. On **1 September 1939** Germany invaded, and two days later Britain and France declared war. In December **1941** Japan attacked Pearl Harbor, and the wars in Asia and Europe became one."
+          "In August 1939 Germany and the Soviet Union secretly agreed to divide Poland. On **1 September 1939** Germany invaded, and two days later Britain and France declared war. The Soviet Union invaded Poland from the east on 17 September.",
+          "In June **1941** Germany broke its promise and invaded the Soviet Union. In December 1941 Japan attacked Pearl Harbor, Germany declared war on the United States, and the wars in Asia and Europe became one."
         ],
         image: {
           title: "Shanghai, September 1937",
@@ -191,14 +192,14 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "**Total war** means that a government uses all its people and resources to fight, and that enemy civilians become targets too.",
           "**Work:** Britain began to draft women in December 1941. American car factories switched to war goods in February 1942. The Soviet Union moved about 1,500 large factories east, away from the German army.",
-          "**Words and pictures:** posters, films and radio. Nearly 54 million Americans heard one talk by Roosevelt in May 1941. By about 1942 some 70 percent of German homes could listen to a radio.",
+          "**Words and pictures:** art such as posters, films and radio. Nearly 54 million Americans heard one talk by Roosevelt in May 1941. By about 1942 some 70 percent of German homes could listen to a radio.",
           "**Nationalism**, pride in your own nation and loyalty to it, was turned up on both sides. Stalin, a communist, called the fight a \"patriotic war.\"",
           "**Ideologies:** fascism told Germans that the nation came before any person. Communism had put Soviet factories and farms under the state, so it could order all of them into the war.",
           "**Colonies:** Britain's Indian Army grew to about 2.5 million, and more than 500,000 Africans served in British forces. Colonial governments also forced people to work, and in Bengal a famine tied to the war killed about 2 to 3 million people."
         ],
         image: {
           title: "Moscow, January 1942",
-          caption: "N. V. Klimanova, a factory worker, shapes parts for artillery shells. Olga Ignatovich took the photograph for a Soviet newspaper. Look for the finished shells behind her.",
+          caption: "N. V. Klimanova, a factory worker, shapes parts for artillery shells. Olga Ignatovich took the photograph for a Soviet newspaper. Look for the shells all around her.",
           url: "../assets/images/commons/76-825e56.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:%D0%A1%D1%82%D0%B0%D1%85%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0_%D0%9D.%D0%92._%D0%9A%D0%BB%D0%B8%D0%BC%D0%B0%D0%BD%D0%BE%D0%B2%D0%B0_%D0%B7%D0%B0_%D0%BE%D0%B1%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%BE%D0%B9_%D0%B4%D0%B5%D1%82%D0%B0%D0%BB%D0%B5%D0%B9_76-%D0%BC%D0%BC_%D1%81%D0%BD%D0%B0%D1%80%D1%8F%D0%B4%D0%BE%D0%B2.jpg"
         }
@@ -209,7 +210,7 @@ window.BEHISTORICAL_LESSON = {
           "**Germany:** listening to a foreign radio station was a crime. The **People's Court** sentenced more than 5,000 people to death. By August 1944 about 7.6 million foreigners worked in Germany, most of them by force.",
           "**Soviet Union:** the government took away private radios. Leaving a war job without permission could mean five to eight years in a camp. When Stalin died in 1953, about 2.5 million people were still in its camps and labor colonies.",
           "**Britain** locked up thousands of people from enemy countries, many of them Jewish refugees. **The United States** forced about 120,000 people of Japanese descent into camps; nearly 70,000 were citizens.",
-          "The difference: in Britain and the United States people could still criticize the government, go to court and vote it out.",
+          "The difference: in Britain and the United States people could still criticize the government and go to court. **Why?** One party ruled Germany and the Soviet Union, and nobody could remove it. British and American leaders had to answer to elected lawmakers and to voters.",
           "Nazi Germany also murdered six million Jewish people. That was not a way of fighting. It is the **Holocaust**, and Topic 7.8 is about it."
         ],
         image: {

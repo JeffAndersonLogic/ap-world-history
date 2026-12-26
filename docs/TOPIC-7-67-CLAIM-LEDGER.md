@@ -104,6 +104,8 @@ model answers (AndersonLogic-OS); **Pic** the new recreations.
 | Stalin, 3 July 1941, called the fight a "patriotic war"; nationalism was turned up on both sides | F10, LD, Deck | Marxists.org, 1941 text: "in this patriotic war against German fascism"; the CED: "intensified forms of nationalism". | VERIFIED |
 | Two weeks after the speech of 30 June 1936 the League's trade limits on Italy ended | F10, Source intro | The Assembly acted on 4 July and sanctions ended on 15 July 1936 (EBSCO Research Starters; *Proceedings*, September 1936). | VERIFIED |
 | When Stalin died in 1953, about 2.5 million people were in Soviet prison camps and labor colonies | F10, LD | Beria's report of 26 March 1953: 2,526,402; archival totals 2.4 to 2.6 million (Applebaum; Wikipedia, "Gulag"). | VERIFIED |
+| Britain put off its general elections until 1945; Parliament turned against Chamberlain in May 1940 and he resigned | F10, Deck notes | Prolongation of Parliament Act 1940; House of Commons Library, "General Election Dates": general elections were postponed in both world wars. The Norway debate and the resignation of 10 May 1940 are standard chronology. | VERIFIED |
+| The Soviet Union invaded Poland on 17 September 1939; Germany invaded the Soviet Union in June 1941; Germany declared war on the United States in December 1941 | F10, LD, Deck notes | Standard chronology: 17 September 1939, 22 June 1941, 11 December 1941. | VERIFIED |
 
 ## Review findings
 
@@ -157,3 +159,21 @@ The reviewer could not open Holbrook (1985) for the Gold Coast vans; the builder
 6. Slide 7's snowy scene stood beside "July 1932". Fixed: the slide says it imagines the winter before.
 - The builder also narrowed the People's Court caption: the archive does not say that a trial is opening.
 - The reviewer could not open Holbrook (1985) for the Gold Coast vans; the builder's row records what it says.
+
+### Pass 3 (2026-12-26): two fresh reviewers
+
+**Page (10; 9 fixed, 1 left with a reason):**
+1. The reason for the difference about freedom was never taught. Fixed in the reading and card 6. The reviewer's
+   suggested sentence said Britain "still had elections"; its general elections were postponed until 1945, so
+   the page says that leaders had to answer to elected lawmakers and voters. "Vote it out" went for the same reason.
+2. Slide 29's word bank nearly wrote Checkpoint 2, steps 1 and 2. Fixed.
+3. The reading and card 4 skipped the Soviet invasion of Poland, the German attack of June 1941 and how the
+   United States came to fight Germany. Added.
+4. The Nazi blame was not marked as false for students. Fixed: "The blame they put on Jews was a lie."
+5. "Great Depression" was never used in the story. Fixed.
+6. Checkpoint 1 can be finished with Topic 7.6 alone. Left: Checkpoint 1 assesses objective F whole, and Checkpoint 2
+   needs both topics. The combined lesson 7.12 divides its checkpoints the same way.
+7. Success Criterion 3 asked for more than Checkpoint 2 does. Fixed.
+8. Card 5's caption: the shells are all around her. Fixed.
+9. "Art" (KC-6.2.IV.A.ii) was only on the band. Fixed in the reading and card 5.
+10. "Bring people with them" was an idiom. Fixed.

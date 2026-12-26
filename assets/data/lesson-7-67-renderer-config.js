@@ -193,7 +193,7 @@ lesson.checkpoints = [
 lesson.evidenceLab = {
   title: "Evidence Lab: A Broken Peace and a Total War",
   task: "Choose at least two evidence cards. Say what kind of source each one is and who made it (or say that the card does not tell you), name one precise detail from each rather than summarizing it, explain what that detail shows, and name one thing each source cannot tell you. The caption identifies the source; it does not supply your conclusion.",
-  prompt: "Make a claim about how governments tried to bring people with them. Support it with two cards from two different countries. Then explain one way your two governments did the same thing and one way they did not."
+  prompt: "Make a claim about how governments tried to win people over to the war. Support it with two cards from two different countries. Then explain one way your two governments did the same thing and one way they did not."
 };
 
 lesson.images = [

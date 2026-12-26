@@ -15175,14 +15175,14 @@ window.BEHISTORICAL_SKILLS_MAP = {
           ],
           "successCriteria": [
             "I can name one method that a democracy and a totalitarian state both used, one important difference in what people were free to do, a fact for each, and a reason for the difference. I can also explain one way a government used people in a colony.",
-            "I can explain how fire-bombing, the atomic bomb and the idea of total war led to more deaths, most of them civilian, and explain one consequence of the war."
+            "I can explain how a new weapon or way of bombing, together with the idea of total war, led to more deaths, most of them civilian, and explain one consequence of the war."
           ]
         },
         "evidence-response": {
           "ord": "07",
           "module": "Evidence Lab",
           "label": "Module 07, Evidence Lab",
-          "prompt": "Make a claim about how governments tried to bring people with them. Support it with two cards from two different countries. Then explain one way your two governments did the same thing and one way they did not.",
+          "prompt": "Make a claim about how governments tried to win people over to the war. Support it with two cards from two different countries. Then explain one way your two governments did the same thing and one way they did not.",
           "skill": "",
           "skills": [],
           "skillRaw": "",

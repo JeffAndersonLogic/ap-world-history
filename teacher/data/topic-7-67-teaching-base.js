@@ -1529,7 +1529,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         "ask": "The two ideologies hated each other. What did both of them say a person owes the state?",
         "listenFor": "Everything the state asks for. The difference in what a person could refuse comes in section VI.",
-        "ap": "This is the reason students need for Checkpoint 2, step 2: why the governments differed."
+        "ap": "It feeds Checkpoint 2, step 1. The reason the governments differed about freedom, for step 2, comes in section VI."
       }
     },
     {
@@ -1760,7 +1760,7 @@ window.BEHISTORICAL_TEACHING = {
         "land": [
           "James G. Thompson was 26 and worked in the cafeteria of an aircraft factory in Wichita, Kansas. He asked whether he should \"sacrifice my life to live half American\". The newspaper, read by Black Americans across the country, turned his idea into the Double V campaign.",
           "The letter shows two things at once. It is evidence that American freedom had a hole in it: Black men were being drafted into a segregated army. And it is evidence that a person could say so, in print, in the middle of a war.",
-          "That is the difference students need: how much was limited, for whom, and what a person could do about it. In Britain and the United States people could still criticize, go to court and vote. In Germany and the Soviet Union a letter like this could cost you your freedom or your life.",
+          "That is the difference students need: how much was limited, for whom, and what a person could do about it. In Britain and the United States people could still criticize and go to court, and their leaders had to answer to elected lawmakers and to voters. (Britain put off its general elections until 1945, but Parliament pushed Chamberlain out in 1940.) In Germany and the Soviet Union a letter like this could cost you your freedom or your life.",
           "Say one more thing plainly. While it fought, Nazi Germany also murdered six million Jewish people. That was not a way of fighting. It is the Holocaust, and Topic 7.8 is about it."
         ],
         "ask": "Does this letter prove that the United States was free, or that it was not?",
@@ -2061,8 +2061,7 @@ window.BEHISTORICAL_TEACHING = {
           "Soviet Union",
           "radio",
           "posters",
-          "criticize the government",
-          "sent to prison"
+          "factories"
         ],
         "prompt": "Add one real fact for each half of your sentence. Then use your chart only to check."
       },
@@ -2075,7 +2074,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         "land": [
           "Learning objective G: \"Explain similarities and differences in how governments used a variety of methods to conduct war.\" The frame puts the similarity first and the difference second.",
-          "The word bank gives the ideas. Students must supply the facts, which is where the thinking is."
+          "The word bank gives countries and methods only. Students must supply what a person could still do, what could happen, and the facts, which is where the thinking is."
         ],
         "ask": "Which half of your sentence is harder to prove?",
         "listenFor": "Usually the difference, because students need a fact about what could happen to a person in each place."

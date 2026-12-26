@@ -1045,8 +1045,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "Soviet Union",
           "radio",
           "posters",
-          "criticize the government",
-          "sent to prison"
+          "factories"
         ],
         "prompt": "Add one real fact for each half of your sentence. Then use your chart only to check."
       }

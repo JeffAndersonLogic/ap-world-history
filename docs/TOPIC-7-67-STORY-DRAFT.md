@@ -85,7 +85,7 @@ conference Japan had asked for racial equality in the rules of the new League of
 angry, and nobody strong enough to guard it.
 
 **II. The Depression opens the door.** In 1928, with jobs coming back, Hitler's **Nazi Party** won only
-2.6 percent of the vote. Then came the crash. By 1932 about six million Germans had no work. Other
+2.6 percent of the vote. Then came the crash, and the Great Depression. By 1932 about six million Germans had no work. Other
 people, shopkeepers and farmers above all, were afraid they would be next. The Nazis promised work,
 order and a strong Germany, and they blamed Jews, Communists and the treaty. In July 1932 they won 37
 percent. That was the most of any party, and still not a majority.
@@ -115,7 +115,8 @@ country what it wants, to avoid a war. Its leaders had reasons: memories of the 
 were not ready, an empire to protect. The British prime minister, Neville Chamberlain, said, "I believe
 it is peace for our time." Less than six months later Hitler broke the promise and took Prague. In August 1939
 Germany and the Soviet Union promised not to attack each other, and secretly split Poland between them.
-On 1 September 1939 Germany invaded Poland. Two days later Britain and France declared war. In December 1941
+On 1 September 1939 Germany invaded Poland. Two days later Britain and France declared war. On 17 September the
+Soviet Union invaded from the east. In June 1941 Germany broke its promise and invaded the Soviet Union. In December 1941
 Japan, cut off from American oil after it moved into Southeast Asia, attacked Pearl Harbor, and the
 wars in Europe and Asia became one world war.
 
@@ -147,7 +148,7 @@ with the war: when Stalin died in 1953, about 2.5 million people were in Soviet 
 limited freedom too. Britain locked up thousands of "enemy aliens," many of them Jewish refugees from
 Hitler. The United States forced about 120,000 people of Japanese descent from their homes into camps;
 nearly 70,000 were citizens. Black Americans fought in a segregated army. But in Britain and the United
-States people could still criticize the government, vote and go to court; James G. Thompson could
+States people could still criticize the government and go to court, because leaders had to answer to elected lawmakers and voters; James G. Thompson could
 write to a newspaper asking for a second victory, over racism at home. While it fought, Nazi Germany also
 murdered six million Jewish people. That was not a way of fighting. It is the Holocaust, and Topic 7.8
 is about it.
