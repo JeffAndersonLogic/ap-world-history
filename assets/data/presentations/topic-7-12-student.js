@@ -207,8 +207,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "cue": "Why did that backfire?",
             "lines": [
-              "Reforms ==trained the people who turned on it==",
-              "Officers, students, provincial leaders"
+              "Reforms ==trained the people who turned on it==: officers, students",
+              "New assemblies gave provincial leaders a voice"
             ]
           },
           {
@@ -276,8 +276,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "cells": [
               "Officers and students ==trained by reforms==",
               "Lost wars; the ==indemnity==",
-              "==1912==: republic",
-              "==Generals==; foreign special rights"
+              "==1912==: a republic",
+              "The emperor's ==own commander== rules; foreign special rights"
             ]
           },
           {
@@ -285,7 +285,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "state": "now",
             "cells": [
               "Villagers without land; a ==stolen election==",
-              "Foreign owners of railways, mines and oil",
+              "Foreign owners of mines and oil; foreign loans",
               "==1911==: Díaz resigns; revolution",
               "==Generals== rule; big land handouts wait until the 1930s"
             ]
