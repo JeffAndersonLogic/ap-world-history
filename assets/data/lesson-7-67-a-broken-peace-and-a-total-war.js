@@ -208,7 +208,7 @@ window.BEHISTORICAL_LESSON = {
         title: "What You Were Not Allowed to Say",
         bullets: [
           "**Germany:** listening to a foreign radio station was a crime. The **People's Court** sentenced more than 5,000 people to death. By August 1944 about 7.6 million foreigners worked in Germany, most of them by force.",
-          "**Soviet Union:** the government took away private radios. Leaving a war job without permission could mean five to eight years in a camp. When Stalin died in 1953, about 2.5 million people were still in its camps and labor colonies.",
+          "**Soviet Union:** the government took away private radios. Leaving a war job without permission could mean five to eight years in a camp. When Stalin died in 1953, about 2.5 million people were in its camps and labor colonies.",
           "**Britain** locked up thousands of people from enemy countries, many of them Jewish refugees. **The United States** forced about 120,000 people of Japanese descent into camps; nearly 70,000 were citizens.",
           "The difference: in Britain and the United States people could still criticize the government and go to court. **Why?** One party ruled Germany and the Soviet Union, and nobody could remove it. British and American leaders had to answer to elected lawmakers and to voters.",
           "Nazi Germany also murdered six million Jewish people. That was not a way of fighting. It is the **Holocaust**, and Topic 7.8 is about it."

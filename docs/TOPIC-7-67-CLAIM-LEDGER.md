@@ -100,7 +100,7 @@ model answers (AndersonLogic-OS); **Pic** the new recreations.
 | Japan was short of coal, iron and farmland, and Manchuria had them | F10, LD, Deck | *Business History* 2024 (ironmaking in Manchuria): Ishihara Kanji's 1931 plan names Anshan iron and Fushun coal; Economy of Manchukuo. | VERIFIED |
 | Mussolini wanted a new Roman Empire, and revenge for Italy's defeat by Ethiopia in 1896 | F10, LD, Deck | World History Encyclopedia, "Italo-Ethiopian Wars"; several other accounts agree on both motives. | VERIFIED |
 | Nazi slogan: "Du bist nichts, dein Volk ist alles" ("You are nothing, your nation is everything") | F10, Deck | Buchenwald Memorial teaching materials; German Historical Museum (LeMO), "Volksgemeinschaft". "Volk" is people or nation. | VERIFIED |
-| Soviet factories and farms were already under state control when the war began | F10, LD, Deck | The Five-Year Plans and collective farms, 7.4 (KC-6.3.I.A.i). | VERIFIED |
+| Soviet factories and farms were already under state control when the war began | F10, LD, Deck | Large industry was nationalized by the decree of 28 June 1918; collective farms and Five-Year Plans in the 1930s, 7.4 (KC-6.3.I.A.i). | VERIFIED |
 | Stalin, 3 July 1941, called the fight a "patriotic war"; nationalism was turned up on both sides | F10, LD, Deck | Marxists.org, 1941 text: "in this patriotic war against German fascism"; the CED: "intensified forms of nationalism". | VERIFIED |
 | Two weeks after the speech of 30 June 1936 the League's trade limits on Italy ended | F10, Source intro | The Assembly acted on 4 July and sanctions ended on 15 July 1936 (EBSCO Research Starters; *Proceedings*, September 1936). | VERIFIED |
 | When Stalin died in 1953, about 2.5 million people were in Soviet prison camps and labor colonies | F10, LD | Beria's report of 26 March 1953: 2,526,402; archival totals 2.4 to 2.6 million (Applebaum; Wikipedia, "Gulag"). | VERIFIED |
@@ -184,3 +184,16 @@ The reviewer could not open Holbrook (1985) for the Gold Coast vans; the builder
    he was in power, he hid it.
 3. Chamberlain spoke the words from a window of Number 10, not outside it (GOV.UK). Caption fixed.
 Fourteen widely repeated figures were checked, with no defect found.
+
+### Pass 4, targeted (2026-12-26): one fresh history reviewer
+
+Four small defects, all fixed:
+1. Hitler threatened force in public by September 1938 (Sportpalast speech, 26 September). Now: "for his first
+   years in power" he hid it.
+2. Slide 19's notes credited the plans of the 1930s with putting factories under the state. Large industry was
+   nationalized in 1918. Fixed.
+3. "Still" in Soviet camps in 1953 suggested wartime prisoners. Removed.
+4. "Comrades" is not a family word. Now: "his opening words also spoke to them as family".
+- Added to slide 23's notes: Britain shut the *Daily Worker* from January 1941 to September 1942.
+
+The loop is closed: 18, 13, 13 and then 4 defects, no new myth after pass 1.

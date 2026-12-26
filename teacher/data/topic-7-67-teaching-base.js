@@ -1466,7 +1466,7 @@ window.BEHISTORICAL_TEACHING = {
         "keys": [
           "Back to the kitchen radio",
           "Everyone used it; the rules differed",
-          "Stalin: family words, not party words",
+          "Stalin: family words beside party words",
           "Nationalism, turned up",
           "Column two of the chart"
         ],
@@ -1524,7 +1524,7 @@ window.BEHISTORICAL_TEACHING = {
         "land": [
           "The Key Concept says governments \"used ideologies, including fascism and communism to mobilize all of their state's resources for war.\" Section III taught fascism as a cause. Here it is a tool.",
           "The slogan is a common Nazi one: \"Du bist nichts, dein Volk ist alles.\" If the nation is everything, then any sacrifice can be asked for.",
-          "In the Soviet Union the plans of the 1930s had already put the factories and farms under the state (Topic 7.4). That is why it could move about 1,500 factories by order.",
+          "In the Soviet Union the state had owned the big factories since the revolution, and in the 1930s it took control of the farms too (Topic 7.4). That is why it could move about 1,500 factories by order.",
           "Britain and the United States used ideas as well. They told people that they were fighting for freedom, which is the very promise James G. Thompson held them to."
         ],
         "ask": "The two ideologies hated each other. What did both of them say a person owes the state?",
@@ -1760,7 +1760,7 @@ window.BEHISTORICAL_TEACHING = {
         "land": [
           "James G. Thompson was 26 and worked in the cafeteria of an aircraft factory in Wichita, Kansas. He asked whether he should \"sacrifice my life to live half American\". The newspaper, read by Black Americans across the country, turned his idea into the Double V campaign.",
           "The letter shows two things at once. It is evidence that American freedom had a hole in it: Black men were being drafted into a segregated army. And it is evidence that a person could say so, in print, in the middle of a war.",
-          "That is the difference students need: how much was limited, for whom, and what a person could do about it. In Britain and the United States people could still criticize and go to court, and their leaders had to answer to elected lawmakers and to voters. (Britain put off its general elections until 1945, but Parliament pushed Chamberlain out in 1940.) In Germany and the Soviet Union a letter like this could cost you your freedom or your life.",
+          "That is the difference students need: how much was limited, for whom, and what a person could do about it. In Britain and the United States people could still criticize and go to court, and their leaders had to answer to elected lawmakers and to voters. (Britain put off its general elections until 1945, but Parliament pushed Chamberlain out in 1940.) Britain did shut down one Communist newspaper, the Daily Worker, from January 1941 to September 1942. In Germany and the Soviet Union a letter like this could cost you your freedom or your life.",
           "Say one more thing plainly. While it fought, Nazi Germany also murdered six million Jewish people. That was not a way of fighting. It is the Holocaust, and Topic 7.8 is about it."
         ],
         "ask": "Does this letter prove that the United States was free, or that it was not?",

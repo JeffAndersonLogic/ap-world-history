@@ -1885,7 +1885,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "Hitler wanted to tear up the treaty, take land in the east and rule over the people there. He had said so for years. But once he was in power, he hid in public that he was ready to use force to get it. In May 1935 he said, \"Germany needs peace and desires peace.\" In November 1937, behind closed doors, he told his top commanders that Germany's problem \"can be solved only by the use of force.\" Building up an army and planning to use it to get what you want is called <span class=\"kt\">militarism</span>. The College Board names several causes of this war, and it puts the word <strong>especially</strong> in front of one: the rise of fascist and totalitarian governments. In Germany that rise brought militarism."
+            "html": "Hitler wanted to tear up the treaty, take land in the east and rule over the people there. He had said so for years. But for his first years in power, he hid in public that he was ready to use force to get it. In May 1935 he said, \"Germany needs peace and desires peace.\" In November 1937, behind closed doors, he told his top commanders that Germany's problem \"can be solved only by the use of force.\" Building up an army and planning to use it to get what you want is called <span class=\"kt\">militarism</span>. The College Board names several causes of this war, and it puts the word <strong>especially</strong> in front of one: the rise of fascist and totalitarian governments. In Germany that rise brought militarism."
           }
         ],
         "callout": {
@@ -1931,7 +1931,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "<strong>They tried to win people over.</strong> <span class=\"kt\">Propaganda</span> is information made to get people to think or act a certain way. It came in art such as posters, in films and songs and, above all, by radio. In May 1941 nearly 54 million Americans listened to one talk by President Franklin D. Roosevelt. By about 1942 some 70 percent of German homes could listen to a radio. In July 1941 Stalin spoke to the Soviet people. His government had spent years teaching communism and had closed thousands of churches. But he opened with words about family: \"Comrades! Citizens! Brothers and sisters!\" He called the fight a \"patriotic war.\" This is <span class=\"kt\">nationalism</span>: pride in your own nation and loyalty to it. Governments on both sides turned it up to get people to fight, work and give."
+            "html": "<strong>They tried to win people over.</strong> <span class=\"kt\">Propaganda</span> is information made to get people to think or act a certain way. It came in art such as posters, in films and songs and, above all, by radio. In May 1941 nearly 54 million Americans listened to one talk by President Franklin D. Roosevelt. By about 1942 some 70 percent of German homes could listen to a radio. In July 1941 Stalin spoke to the Soviet people. His government had spent years teaching communism and had closed thousands of churches. But his opening words also spoke to them as family: \"Comrades! Citizens! Brothers and sisters!\" He called the fight a \"patriotic war.\" This is <span class=\"kt\">nationalism</span>: pride in your own nation and loyalty to it. Governments on both sides turned it up to get people to fight, work and give."
           },
           {
             "type": "p",
