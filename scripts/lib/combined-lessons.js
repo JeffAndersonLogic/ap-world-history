@@ -57,10 +57,11 @@ const COMBINED_LESSONS = [
   { id: '6.12', topics: ['6.1', '6.2'] },
   { id: '6.45', topics: ['6.4', '6.5'] },
   { id: '6.67', topics: ['6.6', '6.7'], closing: '6.8' },
-  // Unit 7 (Jeff, 2026-12-25): the first of three pairings, built without a
-  // class date. 7.4 with 7.5 and 7.6 with 7.7 wait for the January pilot; 7.3
-  // and 7.8 are taught alone.
-  { id: '7.12', topics: ['7.1', '7.2'] }
+  // Unit 7 (Jeff, 2026-12-25): three pairings, built without class dates; 7.3
+  // and 7.8 are taught alone. The second pairing was held for the January pilot
+  // until Jeff asked for the next Unit 7 topics on 2026-12-26.
+  { id: '7.12', topics: ['7.1', '7.2'] },
+  { id: '7.45', topics: ['7.4', '7.5'] }
 ];
 
 // The shape firestore/firestore.rules accepts for a topic key, after the

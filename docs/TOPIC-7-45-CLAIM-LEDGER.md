@@ -1,0 +1,73 @@
+# Combined Lesson 7.45 Claim Ledger: Topics 7.4 and 7.5, Crisis and Control Between the Wars
+
+**Status: open. Started with the story draft on 2026-12-26. Independent review passes follow
+(Phase 9); their findings and dispositions go at the end.**
+
+**How this ledger works.** The original 7.4 and 7.5 pages have not been through the review loop, so
+nothing is inherited from them. Every claim was researched afresh on 2026-12-26 by two separate
+fact-checking passes that opened the sources quoted here.
+
+**The CED decides scope; scholarship decides truth.** `scripts/lib/ced-source/unit-7.js`, pp. 133 and
+134.
+
+Status is exactly one of VERIFIED, NARROWED, REMOVED, NEEDS JEFF.
+
+Surface codes: **F10** First & 10; **LD** lesson data; **RC** renderer config; **PS** Primary Source;
+**Deck** teacher deck; **CV** Canvas text; **Map** the instructional map; **BR** BeInTheRoom; **MA**
+model answers (AndersonLogic-OS); **Pic** the new recreations.
+
+## Claims
+
+| Claim | Where it appears | Source and what it actually says | Status |
+|---|---|---|---|
+| 6 April 1930, Dandi: Gandhi picked up a lump of salty mud, breaking the salt law. The march began 12 March with 78 chosen marchers and covered about 240 miles | F10, LD, Deck, BeSurreal | Duke, *Pinching Salt* (sites.duke.edu/bisforbapu): "the band of 78 male marchers whom Gandhi handpicked"; arrival 5 April, salt on the morning of 6 April. | VERIFIED |
+| Under British law Indians could not collect or sell their own salt; the government controlled and taxed it | F10, LD, Deck | UW-Madison Nonviolence Project, "Salt March": the 1882 Salt Act "prohibited Indians from collecting or selling salt". | VERIFIED |
+| More than 60,000 people were jailed in the salt campaign | F10, LD, Deck | Swarthmore Global Nonviolent Action Database: "arrested and imprisoned over 60,000 people", a campaign total. No date is attached on the page. | VERIFIED |
+| Women, men and children along the coast made salt | F10, Deck, Pic | Gandhi, 27 April 1930, quoted by Duke: "Hundreds of thousands of people, including women or children from many villages, have participated in the open manufacture and sale of contraband salt"; captions of 1930 photographs in the Alkazi Collection. Women are never shown or named as marchers. | VERIFIED |
+| The war broke four empires: German, Austro-Hungarian, Russian, Ottoman | F10, Deck | 7.1 and 7.12 ledgers. | VERIFIED |
+| Germany gave up its colonies; the winners divided them, and the Ottomans' Arab lands, among themselves as mandates | F10, LD, Deck, Map | League of Nations, *The Mandates System* (1945), pp. 19 to 21: "the League of Nations played no part in the designation of the mandatory Powers". Versailles, Art. 119 (Avalon): Germany renounced its possessions to the Principal Allied and Associated Powers. Ottoman lands were not part of Versailles; San Remo, April 1920. | NARROWED |
+| Who got what: France most of Cameroon and Togo, Syria and Lebanon; Britain most of German East Africa (Tanganyika), Palestine and Iraq; Japan Germany's islands in the North Pacific | F10, LD, Deck, Map, Evidence Lab | *The Mandates System* (1945). Belgium took Ruanda-Urundi and Britain part of Cameroon and Togo, so "most of" stays for Cameroon and Togo. South Africa, Australia and New Zealand also held mandates. | VERIFIED |
+| Article 22: "a sacred trust of civilisation"; "peoples not yet able to stand by themselves"; the wishes of the former Ottoman communities "must be a principal consideration" | F10, PS, Deck, Evidence Lab | League Covenant, Avalon Project, Yale. Quoted word for word with cuts marked. | VERIFIED |
+| July 1919, Damascus: the Syrian Congress asked for "absolutely complete political independence" and said its people were "by no means less developed" than the Bulgarians, Serbians, Greeks and Romanians at the start of their independence | F10, PS, Deck | King-Crane report, FRUS 1919, Paris Peace Conference, vol. XII, doc. 380 (resolution of 2 July 1919), articles 1 and 3. A much-copied version ("not less advanced") is not in this text and is not used. Articles 4 and 5 accept technical help from the United States, or else Britain, for up to 20 years; the page says the Congress refused rule, not all help. Article 7, on Zionist migration, is left out and the cut is marked. | NARROWED |
+| A French army defeated Syrian forces at Maysalun on 24 July 1920 and entered Damascus the next day | F10, LD, Deck | Standard chronology; BnF press photographs of Damascus, 1920. | VERIFIED |
+| After the war the British Empire reached its largest size, about a quarter of the world's land | LD, Deck | About 35.5 million square km in 1920 (Taagepera's figures, as reported). No exact year or percentage is given. | NARROWED |
+| During the war governments ran railways, set prices and rationed food | F10, LD, Deck | British railways taken over 4 August 1914; US railroads, December 1917; Austrian bread cards, April 1915 (habsburger.net); British rationing 1918 (IWM). | VERIFIED |
+| US lending abroad, above all to Germany, slowed before the crash of October 1929 | F10, Deck | US State Department, "The Dawes Plan": American loans "had helped prop up the German economy until 1928; when these loans dried up, Germany's economy floundered." | VERIFIED |
+| The crash did not cause the Depression alone; about 9,000 American banks failed or closed, 1930 to 1933 | F10, LD, Deck | Federal Reserve History, "Stock Market Crash of 1929"; encyclopedia.com, "Banking Panics": "More than nine thousand banks failed". Some reopened, so "failed or closed". | VERIFIED |
+| World trade fell by about two-thirds in value, 1929 to 1933 | F10, LD, Deck | Kindleberger's chart: almost $3 billion a month in January 1929 to just over $1 billion in March 1933. WTO, *World Trade Report 2007*: 60 per cent in dollar terms by 1932, nearly one third in real terms. "In value" is always printed. | NARROWED |
+| Unemployment: about one worker in four in the United States (1933); about six million people in Germany (early 1932) | F10, LD, Deck | National Archives, *Prologue*: "a 25-percent unemployment rate"; Hansard, 27 April 1933: 6,034,100 registered at the end of March 1932. | VERIFIED |
+| Rice in Burma fell by about half in a year; coffee in Brazil from about 22 cents a pound to 8 | F10, LD, Deck | Rangoon rice, 382.8 rupees per 100 baskets (June 1930) to 175.0 (June 1931), Ian Brown, *A Colonial Economy in Crisis*; coffee 22.5 to 8 cents, 1929 to 1931. | VERIFIED |
+| New Deal from 1933: jobs, roads, dams, schools, bank rules; Social Security Act, 14 August 1935 | F10, LD, Deck, RC | National Archives, milestone documents; NPS on the WPA (8.5 million is a total over eight years and is only ever printed as one). | VERIFIED |
+| Social Security's pensions at first left out farm and domestic workers, about two-thirds of Black workers | F10, Deck | Larry DeWitt, *Social Security Bulletin* 70:4: about 65 per cent, and 27 per cent of white workers. No motive is stated. | VERIFIED |
+| The New Deal did not end the Depression; unemployment stayed high until the next war | F10, Deck, RC | Federal Reserve History, "The Great Depression": "beginning in 1929 and ending during World War II." | VERIFIED |
+| Italy: strikes and independent unions banned in 1926; 22 corporations in 1934; workers had lost the power to bargain | F10, LD, Deck, RC | Pasetti, *The Fascist Labour Charter*: "abolition of the right to strike and lockout", "strict subordination to the state"; *Foreign Affairs*, July 1935: "twenty-two newly-established Italian corporations". | VERIFIED |
+| By the late 1930s the Italian state controlled most shipbuilding and nearly half of steelmaking | F10, Deck | *Journal of European Economic History* 1/2015 (IRI: "about eight tenths of the shipbuilding industry"); steel about 45 per cent, from an abstract. Mussolini's "three-quarters of the economy" boast is not used. | NARROWED |
+| Brazil: Vargas took power in 1930; about 78 million sacks of coffee destroyed, 1931 to 1944; unions run by the state, strikes a crime, no congress from November 1937; minimum wage in force 1940 | F10, LD, Deck, BeSurreal, RC | UMass Economics, citing Fausto: "approximately 78 million sacks (equivalent to the worldwide consumption for three years)"; US country study on Brazil: strikes classified "as crimes", unions "government-controlled". | VERIFIED |
+| Brazil tested coffee as fuel for locomotives | BeSurreal | Daily Coffee News, 2021: a 1932 test, 2,912 kg burned in two hours. Said as a test, never as normal practice. | NARROWED |
+| Mexico: Cárdenas gave out about 44 million acres, more than all earlier presidents together | F10, LD, Deck, RC | US country study: "almost 18 million hectares--more than twice as much land as all of his predecessors combined". | VERIFIED |
+| 18 March 1938: the oil companies refused to obey Mexico's Supreme Court in a wage dispute; Cárdenas took over the property of about 17 companies | F10, LD, Deck, RC | US State Department, "Mexican Expropriation of Foreign Oil": the companies "defied both the commission and the Mexican Supreme Court". Not every foreign company was taken (Daniels's cable, 19 March 1938), so "foreign oil companies", never "all". | NARROWED |
+| 12 April 1938: thousands brought gifts to the Palace of Fine Arts, wedding rings, silver and chickens among them; the gifts were a sign of support and did not pay the debt | F10, LD, Deck, Pic | *El Universal*, "Con joyas y gallinas se pagó la deuda"; TIME, 25 April 1938. No source mentions pigs. The hall is indoors. | VERIFIED |
+| Cárdenas's speech, quoted | RC (Skill Builder), Deck | "The President's Message to the Nation", *Mexico's Oil* (Mexico City: Government of Mexico, 1940), as printed by Routledge and Cengage; the two agree on every line used. | VERIFIED |
+| The first Five-Year Plan began in October 1928, before the crash | F10, LD, Deck, RC, Map | EBSCO: "implemented on October 1, 1928". | VERIFIED |
+| Stalin, 4 February 1931: "We are fifty or a hundred years behind the advanced countries. We must make good this distance in ten years." | F10, Deck | *Works*, vol. 13 (Moscow, 1954), marxists.org. The "crushed" wording belongs to another translation and is not mixed in. | VERIFIED |
+| Steel: about 4 million tons in 1928 to nearly 18 million in 1937, by official figures | F10, LD, Deck | 4.3 and 17.7 million. "By official figures" is always printed. | VERIFIED |
+| Magnitogorsk: built on empty grassland from 1929; workers in tents and barracks | F10, Deck, Pic | John Scott, *Behind the Urals*: "Nearly all the workers were living in tents or temporary barracks." The first furnace ran on 1 February 1932, so no finished furnace is shown in use. | VERIFIED |
+| About 1.8 million people deported as "kulaks", 1930 and 1931 | F10, LD, Deck | Sciences Po, *Dekulakisation*: "nearly 1.8 million". Pages say people "called" rich; many were not. | VERIFIED |
+| Famine, 1932 and 1933: at least 5 million dead; worst in Ukraine and Kazakhstan; grain exports cut but never stopped | F10, LD, Deck, RC | Davies and Wheatcroft, *The Years of Hunger*: "5.5 to 6.5 million"; exports of 1.6 million tons in 1932/33. Intent and the word genocide are left to 7.8. | NARROWED |
+| Japan already ruled Taiwan and Korea; silk sales to the US collapsed after 1929 | F10, LD, Deck | University of Tokyo lecture CEHJ-9: "a sharp decline in raw silk export, the largest exporting item, to the U.S." | VERIFIED |
+| Officers had wanted Manchuria before the Depression; hard times made more Japanese willing to support them | F10, Deck, RC | cmcarchive.org (planning from about 1929); Louise Young, "When Fascism Met Empire". The Depression is never given as the cause. | NARROWED |
+| 18 September 1931: officers blew up a small piece of the railway near Mukden and blamed China; the government went along | F10, LD, Deck, Map | cmcarchive.org, "Mukden Incident": cabinet "policy of non-expansion", then endorsement of troops on 22 September. | VERIFIED |
+| Manchukuo 1932; Puyi its head (Chief Executive), emperor from 1934; officers decided | F10, LD, Deck | cmcarchive.org, "Puyi": "he had no meaningful authority: all executive decisions were made by Kwantung Army officers". Abdicated 12 February 1912, aged six. | VERIFIED |
+| League vote 42 to 1, 24 February 1933; Japan then left | F10, LD, Deck | UPI, 1933: "adopted, 42 to 1, Japan voting against it"; Siam abstained; formal notice 27 March 1933. | VERIFIED |
+| Greater East Asia Co-Prosperity Sphere, announced 1 August 1940 | F10, LD, Deck, Map | Janis Mimura, *Asia-Pacific Journal* 9:49. | VERIFIED |
+| Indian National Congress, founded December 1885; mass campaigns after 1919; complete independence demanded December 1929 | F10, LD, Deck, RC | Ohio State, *Origins*, April 2019; the exact December day is disputed and not printed. | VERIFIED |
+| Amritsar, 13 April 1919: Indian Army soldiers under a British officer fired on a crowd in a walled garden; official count 379 dead; Congress estimated about 1,000 | F10, LD, Deck | Ohio State, *Origins*; Hunter Commission figure. Never "British troops". | VERIFIED |
+| 1937: elected governments in India's provinces; Britain kept defense and foreign affairs | F10, LD, Deck, RC | Government of India Act 1935, s. 11(1). Congress governed in most of the 11 provinces. | NARROWED |
+| Lamine Senghor, Brussels, February 1927, gassed in the war, quoted | F10, LD, Deck, Evidence Lab, Pic | David Murphy, Strathprints 71856 and thetricontinental.org; *Living Age*, 15 May 1927: "It is a lie that slavery has been abolished. It has only been modernized." One translation only. | VERIFIED |
+| Lomé, January 1933: higher taxes on market women in the Depression; protest of thousands, most of them women; the increases suspended | F10, LD, Deck, Pic | Lawrance, *African Studies Review*, abstract; African Feminist Forum: 3,000 to 5,000 people, 80 per cent women. Troops came afterward and people were killed in February; the notes say so and the count is disputed. | NARROWED |
+| Thiès, late September 1938: railway workers struck for better pay; soldiers shot six dead | F10, LD, Deck, Pic | Lescanne: "Les 6 morts et les 90 blessés du 27 septembre". Sources differ by a day, so only the month is printed. | NARROWED |
+| In 1939 most of the colonies of 1919 were still under imperial rule; exceptions include Egypt (1922, with limits) and Iraq (1932, with British bases) | F10, LD, Deck, RC, Map | Standard chronology; Hansard, 28 February 1922. | VERIFIED |
+
+## Review findings
+
+None yet.
