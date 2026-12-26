@@ -1787,5 +1787,250 @@ module.exports = {
     },
     "lessonFile": "",
     "padQuestionNumbers": true
+  },
+  "7.67": {
+    "topicKey": "7.67",
+    "title": "A Broken Peace and a Total War",
+    "sourceFile": "first-and-10-topic-7-67-a-broken-peace-and-a-total-war.html",
+    "unitDir": "unit-7",
+    "moduleBadge": "Module 02",
+    "moduleName": "First &amp; 10 Reading",
+    "readingEyebrow": "First &amp; 10 Reading",
+    "supportHeadings": {
+      "before": "The Story to Hold Onto",
+      "target": "Question for Today"
+    },
+    "showFooter": true,
+    "showFooterNote": false,
+    "titleHtml": "A Broken Peace <em>and a Total War</em>",
+    "deck": "Only twenty years after the First World War, the world went to war again. This time the war reached into kitchens, schools and factories across the world. Why did it start? And how did governments get whole nations to fight it?",
+    "skillTags": [
+      "Causation",
+      "Comparison",
+      "Sourcing"
+    ],
+    "supportCards": {
+      "beforeYouRead": "<strong>The peace was weak. Hard times opened the door. Dictators took land by force. Then whole nations fought, and most of the dead were civilians.</strong> As you read, keep two sets of notes. For Sections 1 to 4, make a list of causes, and put a star by the one you think mattered most. For Sections 5 and 6, make a chart with four rows: Britain, United States, Germany, Soviet Union. Give it three columns: put people to work, won them over, limited freedom.",
+      "readingTarget": "What caused World War II and what came after it, and how were governments similar and different in the ways they fought it?"
+    },
+    "vocabulary": [
+      "Treaty of Versailles",
+      "Nazi Party",
+      "Fascism",
+      "Totalitarian",
+      "Militarism",
+      "Appeasement",
+      "Total War",
+      "Mobilize",
+      "Propaganda",
+      "Fire-bombing",
+      "Atomic Bomb",
+      "Civilian"
+    ],
+    "sections": [
+      {
+        "number": "1",
+        "label": "The Peace, 1919",
+        "heading": "A Peace That Could Not Last",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "In 1933 the new government of Germany began pushing a cheap radio called the People's Receiver. It cost 76 marks, about half the price of a similar set. Why would a government want a radio in every kitchen? Hold on to that question. The answer runs through this whole story."
+          },
+          {
+            "type": "p",
+            "html": "Start with the peace. The <span class=\"kt\">Treaty of Versailles</span> of 1919 took from Germany about 13 percent of its land in Europe and all its colonies. It cut the German army to 100,000 men and allowed no air force. No German soldiers could enter the Rhineland, the region next to France. In Article 231 Germany had to accept \"responsibility\" for the loss and damage of the war, and in 1921 the bill was set at 132 billion gold marks. Germans of almost every party hated the treaty."
+          },
+          {
+            "type": "p",
+            "html": "But the peace was also weak. Germany paid only about a sixth of the bill, and in the 1930s the winners stopped making Germany obey the rules. Even two of the winners felt cheated. Italian nationalists called their victory \"mutilated,\" as if a piece had been cut off. Japan had asked the new League of Nations to promise that all races would be treated equally, and was turned down. The peace had left many people angry, and nobody strong enough to guard it."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Causation",
+          "raw": "<p><strong>Hated and weak are two different problems.</strong> One gave people a reason to break the peace. The other meant that nobody would stop them. As you read on, look for a moment when each problem mattered.</p>"
+        }
+      },
+      {
+        "number": "2",
+        "label": "Hard Times",
+        "heading": "The Depression Opens the Door",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "In 1928, with jobs coming back, Adolf Hitler's <span class=\"kt\">Nazi Party</span> won only 2.6 percent of the German vote. Then the world economy crashed. By 1932 about six million Germans were out of work. Millions of others, such as shopkeepers and farmers, still had something and were afraid of losing it."
+          },
+          {
+            "type": "p",
+            "html": "The Nazis promised work, order and a strong Germany. They blamed Jews, Communists and the treaty for everything that had gone wrong. In July 1932 they won about 37 percent of the vote. That was more than any other party, but it was not a majority."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Causation",
+          "raw": "<p><strong>Check the dates.</strong> The treaty was nine years old in 1928, and most Germans were not voting for Hitler. What changed between 1928 and 1932? A cause can wait for years until something else sets it off.</p>"
+        }
+      },
+      {
+        "number": "3",
+        "label": "Dictators",
+        "heading": "One Leader, One Party",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "Voters did not make Hitler the head of the government. On 30 January 1933 the president of Germany <strong>appointed</strong> him chancellor, because the men around the president thought they could control him. They were wrong. In February the government suspended basic rights. In March it won the power to make laws without parliament. By July every other party was against the law."
+          },
+          {
+            "type": "p",
+            "html": "Germany was now a fascist state, as Italy already was under Benito Mussolini. <span class=\"kt\">Fascism</span> means one leader, one party, the nation above every person's rights, and force against anyone who disagrees. Germany was also <span class=\"kt\">totalitarian</span>: its government tried to control every part of life. So did the government of the Soviet Union under Joseph Stalin, which was communist, not fascist."
+          },
+          {
+            "type": "p",
+            "html": "Hitler wanted to tear up the treaty, take land in the east and rule over the people there. In public he hid it. In May 1935 he said, \"Germany needs peace and desires peace.\" In November 1937, behind closed doors, he told his top commanders that Germany's problem \"can be solved only by the use of force.\" Building up an army and planning to use it to get what you want is called <span class=\"kt\">militarism</span>. The College Board names several causes of this war, and it puts one word in front of this cause: <strong>especially</strong>."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Sourcing",
+          "raw": "<p><strong>Ask who was in the room.</strong> Hitler spoke of peace when the whole world was listening and of force when only a few men were. An officer wrote the second meeting down from memory five days later, and historians still argue over how exact a plan it was. Which of the two would you trust more, and why?</p>"
+        }
+      },
+      {
+        "number": "4",
+        "label": "Land by Force",
+        "heading": "Nobody Stops Them, 1931 to 1939",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "Older empires already had land. Some leaders wanted theirs. Japan took Manchuria, in China, in 1931, and in July 1937 it began a full war against China. Some historians say World War II really began there. In October 1935 Italy invaded Ethiopia, one of the few African countries that Europeans did not rule, and used poison gas. Ethiopia's emperor, Haile Selassie, went to the League of Nations in person and warned it: \"God and history will remember your judgment.\" The League had limited trade with Italy, but it had left out oil. It did not save Ethiopia."
+          },
+          {
+            "type": "p",
+            "html": "Hitler was watching. In March 1936 he sent soldiers into the Rhineland, and nobody stopped him. In March 1938 he took Austria. In September 1938, at a meeting in Munich, Britain and France agreed to let him have part of Czechoslovakia. The Czechs were not in the room. This was <span class=\"kt\">appeasement</span>, which means giving an aggressive country what it wants in order to avoid a war. The leaders had reasons. They remembered the last war, their armies were not ready, and they had empires to protect. Britain's prime minister, Neville Chamberlain, told a crowd, \"I believe it is peace for our time.\""
+          },
+          {
+            "type": "p",
+            "html": "Less than six months later Hitler broke his promise and took the city of Prague. In August 1939 Germany and the Soviet Union promised not to attack each other, and secretly agreed to divide Poland. On 1 September 1939 Germany invaded Poland. Two days later Britain and France declared war. In Asia, Japan pushed south, and the United States cut off its oil. In December 1941 Japan attacked the American navy at Pearl Harbor, in Hawaii. Now the wars in Asia and Europe were one world war."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Causation",
+          "raw": "<p><strong>A myth to drop:</strong> \"The war started because of the Treaty of Versailles.\" The treaty is one cause. Use your list to say what each of the others added, and be ready to say which one you starred and why.</p>"
+        }
+      },
+      {
+        "number": "5",
+        "label": "Total War",
+        "heading": "Everyone Into the War",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "This was a <span class=\"kt\">total war</span>. That means a government uses all its people and all its resources to fight, and enemy <span class=\"kt\">civilians</span>, people who are not soldiers, become targets too. In August 1940 the British prime minister, Winston Churchill, said it in one line: \"The front line runs through the factories.\" To <span class=\"kt\">mobilize</span> is to get people and resources ready and use them for the war. Every government did it, and many of the tools were the same."
+          },
+          {
+            "type": "p",
+            "html": "<strong>They put people to work.</strong> In December 1941 Britain began to draft women as well as men. In February 1942 American car factories stopped making cars and built for the war. When Germany invaded the Soviet Union in 1941, the Soviet government moved about 1,500 large factories east, out of reach. In some of them workers started the machines before the roof was on."
+          },
+          {
+            "type": "p",
+            "html": "<strong>They tried to win people over.</strong> <span class=\"kt\">Propaganda</span> is information made to get people to think or act a certain way. It came in posters, films, songs and, above all, radio. In May 1941 nearly 54 million Americans listened to one talk by President Franklin D. Roosevelt. By about 1942 some 70 percent of German homes could listen to a radio. In July 1941 Stalin spoke to the Soviet people. His government had spent years teaching communism and had closed thousands of churches. But he opened with words about family: \"Comrades! Citizens! Brothers and sisters!\""
+          },
+          {
+            "type": "p",
+            "html": "<strong>They reached into their colonies.</strong> Britain's Indian Army grew to about 2.5 million soldiers, and more than 500,000 Africans served in British forces. In the Gold Coast, now Ghana, four vans with movie screens had shown war films to more than 500,000 people by the end of 1941, and asked villagers for food, savings and rubber. Not everyone had a choice: colonial governments also forced people to work. In 1943, in Bengal in eastern India, decisions made for the war helped turn a food shortage into a famine that killed about 2 to 3 million people."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Comparison",
+          "raw": "<p><strong>Start with what is the same.</strong> Write one method that at least three of the four governments in your chart used, with a fact for each. The differences are in the next section.</p>"
+        }
+      },
+      {
+        "number": "6",
+        "label": "Freedom",
+        "heading": "What You Were Not Allowed to Say",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "Here is where the governments differed most. In Germany it was a crime to listen to a foreign radio station. The punishment was prison, and people who spread what they had heard could be put to death. One Nazi court, the People's Court, sentenced more than 5,000 people to death. By August 1944 about 7.6 million foreigners were working in Germany, most of them by force. In the Soviet Union the government took people's private radios away. A worker who left a war job without permission could get five to eight years in a prison camp."
+          },
+          {
+            "type": "p",
+            "html": "Democracies limited freedom too. Britain locked up thousands of people from enemy countries, and many of them were Jews who had run from Hitler. The United States forced about 120,000 people of Japanese descent out of their homes and into camps. Nearly 70,000 of them were American citizens. Black Americans fought in a segregated army. But in Britain and the United States people could still criticize the government in print, go to court and vote it out. In January 1942 a young Black American, James G. Thompson, wrote to a newspaper asking for two victories: one over enemies abroad and one over racism at home. In Germany or the Soviet Union a public letter like that could have sent him to prison, or worse."
+          },
+          {
+            "type": "p",
+            "html": "While it fought, Nazi Germany also murdered six million Jewish people. That was not a way of winning the war. It was a crime of its own, the Holocaust, and Topic 7.8 is about it."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Comparison",
+          "raw": "<p><strong>Do not stop at \"both sides did it.\"</strong> A strong comparison says how much, to whom, and what a person could do about it. Finish your third column with one fact for each country.</p>"
+        }
+      },
+      {
+        "number": "7",
+        "label": "The Cost",
+        "heading": "New Weapons, More Dead",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "In a total war, cities were targets, and new weapons could reach them. German air raids killed more than 43,000 people in Britain in 1940 and 1941. British and American planes then used <span class=\"kt\">fire-bombing</span>, dropping bombs made to start huge fires. In July 1943 about 35,000 to 40,000 people died in Hamburg, Germany. In a single night in March 1945 about 100,000 died in Tokyo, Japan. On 6 August 1945 one American plane dropped one <span class=\"kt\">atomic bomb</span> on Hiroshima. Between 70,000 and 140,000 people were dead by the end of the year. Three days later a second bomb killed 40,000 to 70,000 in Nagasaki. Japan surrendered."
+          },
+          {
+            "type": "p",
+            "html": "At least 60 million people had died, about three times as many as in the First World War. Most of them were civilians."
+          },
+          {
+            "type": "p",
+            "html": "The war changed who had power. In October 1945 countries started the United Nations to try again to keep the peace. The two strongest countries left were the United States and the Soviet Union. Europe's empires were weaker, and by 1960 about three dozen new countries in Asia and Africa ruled themselves. Unit 8 tells that story."
+          },
+          {
+            "type": "p",
+            "html": "So why would a government want a radio in every kitchen? Because in a total war the kitchen is part of the front. <strong>The peace was weak. Hard times opened the door. Dictators took land by force. Then whole nations fought, and most of the dead were civilians.</strong>"
+          },
+          {
+            "type": "p",
+            "html": "Governments had learned how to use everyone. Some also decided that whole groups of people should not exist. Topic 7.8 asks how that could happen."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Causation",
+          "raw": "<p><strong>Two reasons, not one.</strong> New weapons made it possible to kill far more people. Total war made leaders willing to aim at cities. Explain how the two worked together.</p>"
+        }
+      }
+    ],
+    "takeaway": "<strong>The peace was weak. Hard times opened the door. Dictators took land by force. Then whole nations fought, and most of the dead were civilians.</strong> Before you answer the questions, check your notes: do you have at least four causes, one method that several governments shared, and one way they differed about freedom?",
+    "checkBadge": "Check Your Thinking",
+    "checkTitle": "Three Questions, Supported Answers Only",
+    "questions": [
+      {
+        "num": "01",
+        "skill": "Causation",
+        "text": "Using Sections 1 to 4, explain TWO causes of World War II. Then say how one of them made the other more dangerous.",
+        "placeholder": "One cause was... Another cause was... The first made the second more dangerous because..."
+      },
+      {
+        "num": "02",
+        "skill": "Sourcing",
+        "text": "Using Section 3, compare what Hitler said in May 1935 with what he said in November 1937. Who was listening each time, and how does that change what you believe?",
+        "placeholder": "In 1935 he was speaking to... In 1937 he was speaking to... So I believe..."
+      },
+      {
+        "num": "03",
+        "skill": "Comparison",
+        "text": "Using Sections 5 and 6, choose one democracy and one totalitarian state. Explain one way they fought the war in a similar way and one important difference, with a fact for each.",
+        "placeholder": "I chose... and... Both governments... An important difference was..."
+      }
+    ],
+    "submitNote": "Organize your thinking here, submit your final work in Canvas.",
+    "navPrev": {
+      "href": "#",
+      "label": "&#8592; Map &amp; Geography"
+    },
+    "navNext": {
+      "href": "#",
+      "label": "Content Delivery &#8594;"
+    },
+    "lessonFile": "",
+    "padQuestionNumbers": true
   }
 };

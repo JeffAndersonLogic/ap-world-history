@@ -1,0 +1,95 @@
+# Combined Lesson 7.67 Claim Ledger: Topics 7.6 and 7.7, A Broken Peace and a Total War
+
+**Status: open. Started with the story draft on 2026-12-26. Independent review passes follow
+(Phase 9); their findings and dispositions go at the end.**
+
+**How this ledger works.** The original 7.6 and 7.7 pages have not been through the review loop, so
+nothing is inherited from them. Every claim was researched afresh on 2026-12-26 by two separate
+fact-checking passes that opened the sources quoted here. Where a source refused to open and only a
+search excerpt was seen, the row says "excerpt".
+
+**The CED decides scope; scholarship decides truth.** `scripts/lib/ced-source/unit-7.js`, pp. 135 and
+136.
+
+Status is exactly one of VERIFIED, NARROWED, REMOVED, NEEDS JEFF.
+
+Surface codes: **F10** First & 10; **LD** lesson data; **RC** renderer config; **PS** Primary Source;
+**Deck** teacher deck; **CV** Canvas text; **Map** the instructional map; **BR** BeInTheRoom; **MA**
+model answers (AndersonLogic-OS); **Pic** the new recreations.
+
+## Claims: causes and consequences (Topic 7.6)
+
+| Claim | Where it appears | Source and what it actually says | Status |
+|---|---|---|---|
+| Germany lost about 13 percent of its land in Europe and all its colonies | F10, LD, Deck | USHMM, "Treaty of Versailles": "Germany lost 13 percent of its territory"; "all German overseas colonies were taken away". | VERIFIED |
+| Army capped at 100,000; no air force; no troops in the Rhineland | F10, LD, Deck | Treaty of Versailles, Arts. 160, 198, 42 to 44 (Avalon). | VERIFIED |
+| Article 231 made Germany accept "responsibility" for loss and damage; it does not say guilt | F10, LD, Deck | Avalon: "Germany accepts the responsibility of Germany and her allies for causing all the loss and damage"; Sally Marks 1978: the article "makes no mention of war guilt". | VERIFIED |
+| Reparations set at 132 billion gold marks in 1921; about a sixth was paid | F10, LD, Deck | US State Department, "The Dawes Plan"; Marks: "20 billion marks is approximately what Germany paid". Lower counts exist, so "about a sixth". | NARROWED |
+| Italian nationalists called the peace a "mutilated victory", although Italy gained land | F10, LD, Deck | History.com; standard. | VERIFIED |
+| Japan asked in 1919 that the League promise equal treatment of races, and was refused | F10, Deck | N. Shimazu, Oxford thesis abstract: a majority of the commission voted yes; Wilson ruled it had to be unanimous. No vote count is printed for "no". Japan's first aim was its own standing (notes). | VERIFIED |
+| Nazi vote: 2.6 percent (May 1928), 37.4 percent (July 1932), the most of any party and not a majority | F10, LD, Deck, RC | German Bundestag, "Elections in the Weimar Republic". | VERIFIED |
+| Hyperinflation in 1923 did not bring Hitler to power | Deck notes, watch list | Same; prices were falling in 1930 to 1932. | VERIFIED |
+| About six million Germans registered without work, 1932 | F10, LD, Deck, Pic | GHDI: 1932, "when the crisis reached its peak". | VERIFIED |
+| Nazi votes came more from people who feared losing what they had than from people without work, who leaned Communist | F10, Deck notes | King et al., *Journal of Economic History* 2008. | VERIFIED |
+| Hitler was appointed chancellor on 30 January 1933; the men around the president thought they could control him | F10, LD, Deck | USHMM: "Hindenburg appointed Hitler chancellor on January 30." | VERIFIED |
+| Basic rights suspended 28 February; laws without parliament 23 March; one legal party 14 July 1933 | F10, LD, Deck | USHMM, Reichstag Fire Decree, Enabling Act, Law Against the Founding of New Parties. | VERIFIED |
+| Fascism; totalitarian (student definitions) | F10, LD, Deck | USHMM, "Fascism"; Merriam-Webster. "Tries to control", because no state controlled everything. | NARROWED |
+| Hitler, 21 May 1935: "Germany needs peace and desires peace." | F10, Deck | Norman Baynes, *The Speeches of Adolf Hitler* (Oxford, 1942), p. 1220. | VERIFIED |
+| Hitler, 5 November 1937, in private: the problem "can be solved only by the use of force" | F10, Deck | GHDI, Hossbach record: "Germany's problem can be solved only by the use of force, and this is never without attendant risk." Written from memory five days later; historians dispute whether it was a plan (notes and slide). | VERIFIED |
+| Japan took Manchuria in 1931; full war with China from July 1937; some historians date World War II from then | F10, LD, Deck, Map | US Office of the Historian; History.com: "what some historians consider the start". | VERIFIED |
+| Italy invaded Ethiopia on 3 October 1935, used poison gas, and entered Addis Ababa on 5 May 1936 | F10, LD, Deck, Map | EBSCO; SIPRI, "Italo-Ethiopian war". No tonnage or gas death toll is given. | VERIFIED |
+| The League limited trade with Italy but left out oil | F10, LD, Deck, PS | EBSCO: "not a prohibition against the sale of iron, coal, and oil". Never says oil would have stopped Italy. | VERIFIED |
+| Haile Selassie, 30 June 1936: "God and history will remember your judgment." | F10, LD, Deck, PS | Appeal to the League (translated from Amharic); BlackPast and American Rhetoric texts agree. "It is us today..." is not in the speech and is not used. | VERIFIED |
+| German troops entered the Rhineland on 7 March 1936; Austria, 12 March 1938 | F10, LD, Deck, Map | USHMM, "German Prewar Expansion". | VERIFIED |
+| Munich, 29 to 30 September 1938: Britain, France, Italy and Germany agreed Germany would take the Sudetenland; Czechoslovakia was not in the room | F10, LD, Deck, BR | USHMM, "Neville Chamberlain". | VERIFIED |
+| Reasons for appeasement: memory of the last war, forces not ready, the empire to protect | F10, LD, Deck | IWM, "How Britain Hoped to Avoid War with Germany in the 1930s". | VERIFIED |
+| Chamberlain, 30 September 1938: "I believe it is peace for our time." | F10, Deck | USHMM timeline. Said at Downing Street, not at the airport. | VERIFIED |
+| Germany took Prague on 15 March 1939, less than six months after Munich | F10, LD, Deck | USHMM. 30 September to 15 March is five and a half months. | VERIFIED |
+| 23 August 1939: Germany and the Soviet Union promised not to attack each other and secretly split Eastern Europe, Poland included | F10, LD, Deck | Avalon, secret protocol. | VERIFIED |
+| 1 September 1939, Germany invades Poland; 3 September, Britain and France declare war; 17 September, the Soviet Union invades from the east | F10, LD, Deck, Map, Pic | USHMM, "Invasion of Poland". | VERIFIED |
+| In 1941 the United States cut off oil after Japan moved into southern Indochina; Japan attacked Pearl Harbor on 7 December | F10, LD, Deck | US Office of the Historian; Japan Center for Asian Historical Records. The embargo followed the expansion. | VERIFIED |
+| At least 60 million dead, most of them civilians | F10, LD, Deck, RC | Ranges run from 60 to 85 million. National WWII Museum: 15 million battle deaths, 45 million civilians (excerpt); EBSCO: nearly 70 million, 40 million of them civilians (excerpt). | NARROWED |
+| About three times as many as World War I | F10, LD | About 20 million, soldiers and civilians together. | NARROWED |
+| The United Nations began on 24 October 1945 | F10, LD, Deck | UN, "History of the UN". | VERIFIED |
+| Between 1945 and 1960 three dozen new states in Asia and Africa won self-rule or independence | F10, LD, Deck | US Office of the Historian, "Decolonization of Asia and Africa". | VERIFIED |
+
+## Claims: conducting the war (Topic 7.7)
+
+| Claim | Where it appears | Source and what it actually says | Status |
+|---|---|---|---|
+| The People's Receiver, 1933: 76 marks, about half the price of a similar radio | F10, LD, Deck, Pic | USHMM, "German Radio: The People's Receiver". | VERIFIED |
+| By about 1942 some 70 percent of German homes could listen to radio | F10, LD, Deck | German Historical Institute: 16 million households, about 70 percent. The figure covers all radios, not the People's Receiver alone. | NARROWED |
+| Churchill, 20 August 1940: "The front line runs through the factories." | F10, Deck | Hansard, 20 August 1940. Said in Parliament. | VERIFIED |
+| December 1941: Britain began to draft women | F10, LD, Deck, RC | UK Parliament, "Living Heritage" (excerpt); date undisputed. | VERIFIED |
+| February 1942: American car factories stopped making cars | F10, LD, Deck | Teachinghistory.org. The day differs by source, so only the month. | VERIFIED |
+| About 1,500 large Soviet factories moved east, 1941 and 1942; machines started before the roofs were on | F10, LD, Deck, Pic | Michigan State University, "Wartime Evacuation": 1,523 large enterprises. Roofless shops: widely described in accounts of the evacuation; the picture shows one invented shop. | NARROWED |
+| 27 May 1941: nearly 54 million Americans heard Roosevelt | F10, LD, Deck | Library of Congress essay, Hooper ratings: "nearly 54 million people (of roughly 82 million adult Americans)". Never called the largest. | VERIFIED |
+| Stalin, 3 July 1941: "Comrades! Citizens! Brothers and sisters!" | F10, LD, Deck | 1941 English text, ibiblio. | VERIFIED |
+| Stalin's government had closed thousands of churches; in 1943 it let the Orthodox Church choose a patriarch | F10, Deck notes | About 50,000 before 1917; estimates for 1939 run from a few hundred to 2,700 (Davis; Alexeev). Michigan State University for 1943. | VERIFIED |
+| Britain's Indian Army grew from about 200,000 to about 2.5 million, all of them volunteers, not drafted | F10, LD, Deck | Widely agreed (Raghavan; Wikipedia, "Indian Army during World War II", citing Sumner), excerpts. Many joined for pay (notes). | NARROWED |
+| More than 500,000 Africans served in British forces | F10, LD, Deck | Killingray, *Fighting for Britain* (excerpt), two sources. | VERIFIED |
+| Gold Coast cinema vans: from mid-1940; four vans reached over 500,000 people by the end of 1941; asked for food, savings, rubber and palm kernels | F10, LD, Deck, Pic | Holbrook, *Journal of African History* 1985, at first and second hand; *Colonial Cinema*, January 1944. No source shows a Gold Coast show asking men to enlist, so none says it. | VERIFIED |
+| Colonial governments forced Africans to work for the war | F10, LD | Fall and Roberts (French West Africa; tin in Nigeria). | VERIFIED |
+| Bengal famine, 1943 to 1944: about 2 to 3 million dead; a war-famine | F10, LD, Deck | Ó Gráda: "Crucially, the famine was a war-famine." No single person is blamed. | NARROWED |
+| Germany: listening to foreign stations was a crime punished with prison; spreading the news could bring death | F10, LD, Deck | Decree of 1 September 1939, GHDI. | VERIFIED |
+| The People's Court sentenced more than 5,000 people to death | F10, LD, Deck | zukunft-braucht-erinnerung.de: "mehr als 5.000 Todesurteile". Not all for the same charge. | VERIFIED |
+| About 7.6 million foreign workers and prisoners in Germany, August 1944, most of them by force | F10, LD, Deck | Free University Berlin, Forced Labor archive. 13 million is the whole-war total and is never mixed in. | VERIFIED |
+| Soviet Union: leaving a war job without permission meant five to eight years in a camp, from December 1941 | F10, LD, Deck | Hoover Institution chapter. | VERIFIED |
+| The Soviet government took away private radios in 1941; people heard wired loudspeakers | F10, Deck | worldwar2database.com. | VERIFIED |
+| Britain locked up thousands of "enemy aliens", Jewish refugees among them | F10, LD, Deck | UK National Archives, "Internees". | VERIFIED |
+| About 120,000 people of Japanese descent forced into camps; nearly 70,000 were citizens | F10, LD, Deck | US National Archives, Executive Order 9066. The Archives' own page gives about 122,000 and nearly 70,000. | NARROWED |
+| Black Americans served in a segregated military; ordered to integrate in 1948 | F10, Deck | US National Archives, Executive Order 9981. | VERIFIED |
+| James G. Thompson's letter, *Pittsburgh Courier*, 31 January 1942, asked for a second victory, over enemies within | F10, Deck | USHMM Perspectives, letter text. | VERIFIED |
+| Nazi Germany murdered six million Jewish people | F10, LD, Deck | USHMM. Named once and handed to 7.8. | VERIFIED |
+| Air raids killed more than 43,000 people in Britain, September 1940 to May 1941 | F10, LD, Deck | IWM factsheet. | VERIFIED |
+| Hamburg, July 1943: about 35,000 to 40,000 dead | F10, LD, Deck | University of Hamburg. | NARROWED |
+| Tokyo, night of 9 to 10 March 1945: about 100,000 dead (estimates vary) | F10, LD, Deck, RC | US Strategic Bombing Survey and later estimates. | NARROWED |
+| Hiroshima, 6 August 1945: 70,000 to 140,000 dead by the end of 1945; Nagasaki, 9 August: 40,000 to 70,000 | F10, LD, Deck | Wellerstein, *Bulletin of the Atomic Scientists*, 2020. | NARROWED |
+| Whether the bombs or the Soviet attack mattered more to Japan's surrender is debated | Deck notes | National Security Archive, 2020. | VERIFIED |
+| Truman, 9 August 1945: Hiroshima, "a military base"; "to avoid, insofar as possible, the killing of civilians" | RC (Skill Builder), Deck | Radio Report on the Potsdam Conference, American Presidency Project. | VERIFIED |
+| US Strategic Bombing Survey, 1946: chosen "because of their concentration of activities and population"; the city held an army headquarters | RC (Skill Builder) | *The Effects of the Atomic Bombs on Hiroshima and Nagasaki*, ibiblio. The Survey studied the damage; it did not choose the targets, and the page says so. | VERIFIED |
+| Japanese schoolgirls pasted paper for balloon bombs; more than 9,000 launched from November 1944 | Deck, Pic, BeSurreal | Smithsonian, *Annals of Flight* and Smithsonian Magazine (excerpts, two agree). | VERIFIED |
+
+## Review findings
+
+None yet.

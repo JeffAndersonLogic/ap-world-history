@@ -61,7 +61,8 @@ const COMBINED_LESSONS = [
   // and 7.8 are taught alone. The second pairing was held for the January pilot
   // until Jeff asked for the next Unit 7 topics on 2026-12-26.
   { id: '7.12', topics: ['7.1', '7.2'] },
-  { id: '7.45', topics: ['7.4', '7.5'] }
+  { id: '7.45', topics: ['7.4', '7.5'] },
+  { id: '7.67', topics: ['7.6', '7.7'] }
 ];
 
 // The shape firestore/firestore.rules accepts for a topic key, after the
