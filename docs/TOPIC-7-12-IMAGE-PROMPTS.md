@@ -11,91 +11,105 @@ Generator: Canva's image generation. Each was placed full-bleed on a 16:9 page, 
 checked at full size against its list, and only then saved to `assets/images/topics/7-12/`. Canva
 refused many longer prompts; the prompts below are the ones that produced the accepted pictures.
 
+**No repeated people** (Jeff, 2026-12-25: "Avoid repetition in masses of people looking the same").
+The first versions of the bread line, the shipyard and Ankara filled the scene with near-copies of one
+person. All five pictures were remade. The method that works: ask for a small number of people and
+describe each one (age, build, clothes, job, posture) instead of asking for a crowd, then check every
+face and coat at full size. A picture with look-alikes is rejected.
+
+Small anachronisms were painted out by hand after export; each entry says which.
+
 Rules (`docs/PRESENTATION-AUTHORING.md`, "AI-generated images"): each carries exactly
 `Historical Reconstruction - AI Generated` on the slide; **never in the Evidence Lab**, never called
 evidence, and not on the lesson page's lecture cards, which have no AI label.
 
-## 1. The Forbidden City, Beijing, summer 1900 (the question slide)
+## 1. The Forbidden City, Beijing, about 1900 (the question slide)
 
 File: `forbidden-city-1900.jpg`
 
-**Prompt as used.** "Photorealistic wide view of an empty stone courtyard in an old Chinese imperial
-palace, summer morning in 1900. White marble terraces, a huge wooden hall with red columns and a
-double roof of yellow glazed tiles. Weeds between the paving stones. Two palace servants in plain blue
-robes sweep the ground."
+**Prompt as used.** "Photorealistic cinematic wide view of a vast empty palace courtyard in the
+Forbidden City, Beijing, winter dawn, 1912. A great hall with yellow tiled double roofs and red columns
+stands on three tiers of white marble terraces. No signs or writing. In front, far apart on the grey
+stone paving, an old palace servant with a long braid and dark blue robe sweeps with a broom, and a
+younger, taller servant carries two buckets on a pole. Weeds grow between the stones. Cold pale light."
 
-**Check before use, and result.** Double-eaved roof of yellow glazed tiles, red columns, white marble
-terraces with a carved central ramp: yes. Weeds in the paving, as Western visitors of 1900 described:
-yes. No soldiers, tourists, barriers, wires or readable lettering: yes. It is a palace hall of the
-right kind, not a portrait of one named hall (the Hall of Supreme Harmony stands on three terraces;
-this one shows two), so no slide names a hall. The servants' hair is not clearly shown; Qing men
-outside the clergy wore a queue.
+**Check before use, and result.** Three marble terraces with a carved central ramp: yes. Double-eaved
+tiled roof, red columns: yes. Queues: yes. Two people, clearly different in age, build and task: yes.
+Nothing in the scene fixes a year between 1900 and 1912, so the slide says "about 1900".
+**Painted out or corrected:** two modern lightning rods on the roof; the front of both men's heads,
+which the generator left unshaved (Qing men shaved it); invented characters on the name board.
+**Not exact:** the hall has fewer bays than the Hall of Supreme Harmony, so the slide says the hall is
+not drawn exactly.
+**Rejected:** a first version with two terraces and no visible queues.
 
 ## 2. A sugar estate in Morelos, Mexico, about 1912 (the Mexico slide)
 
 File: `morelos-sugar-estate-1912.jpg`
 
-**Prompt as used.** "Wide photorealistic landscape, Morelos, Mexico, about 1912. A field of ripe sugar
-cane fills the middle ground. Behind it an old white sugar mill with arches and a tall brick chimney,
-then blue volcanic mountains. In front, a farming family in simple white cotton clothes, sandals and
-straw hats walks along a dirt road past the cane, seen from behind. Warm evening light."
+**Prompt as used.** "Photorealistic wide view of a sugar estate in Morelos, Mexico, 1912, late sun. A
+white sugar mill in good repair with tiled roofs, stone arches and one tall smoking brick chimney. Tall
+green sugar cane, blue mountains. A farming family in white cotton, straw hats and a blue shawl walks
+along the dirt road, seen from behind."
 
-**Check before use, and result.** The crop is sugar cane in flower: yes. White cotton shirt and full
-length trousers, a rebozo, straw hats: yes. A mill with a chimney: yes. No wires, motor traffic or
-lettering: yes.
-**Corrected after export:** the generator drew a purple jacaranda beside the mill. The jacaranda is a
-South American tree that became common in Mexico only later in the twentieth century, so its
-blossom was recolored as ordinary green leaves.
-**Rejected:** an earlier version drew corn, not cane, and trousers that stopped at the knee.
+**Check before use, and result.** Sugar cane, not corn: yes. A mill in working order: yes. White cotton
+and straw hats, a rebozo, sandals: yes. A father, a mother and a small boy, each distinct: yes.
+**Painted out:** two electric lamps on the mill wall and tire treads in the dirt road.
+**Rejected:** corn instead of cane; a mill drawn as a ruin; a purple jacaranda, a tree common in Mexico
+only later.
 
 ## 3. HMS *Dreadnought* on the building slip, Portsmouth, January 1906 (the naval race slide)
 
 File: `dreadnought-slip-1906.jpg`
 
-**Prompt as used.** "Photorealistic cinematic historical reconstruction, wide 16:9 film still,
-documentary realism, 35mm film grain. A British royal dockyard in January 1906 on a cold grey winter
-morning: the enormous unfinished steel hull of a ship under construction towers on a sloping timber
-slipway, seen from low near the bow, its riveted dark steel plates wet with rain, surrounded by tall
-wooden scaffolding poles, plank staging and heavy timber shoring. The hull is bare: no funnels, no
-masts, no guns. Hundreds of dockyard workers in flat caps, bowler hats, dark wool jackets, waistcoats
-and heavy boots stream along the muddy yard beneath it at the start of a shift, small against the
-hull. A small steam crane, stacks of steel plates, coal smoke, brick workshops with arched windows.
-Muted natural colours, breath in the cold air, calm pale sky across the top of the frame. Historically
-accurate to 1906: no modern cranes, no cars, no hard hats, no high-visibility clothing, no electric
-floodlights, no text, no lettering, no signs, no watermark."
+**Prompt as used.** "Photorealistic wide scene, British shipyard, winter 1906. A huge new steel ship
+hull, clean dark grey plates, stands on a slipway inside timber scaffolding. In the yard below, seven
+shipbuilders of different ages do different jobs: an old foreman in a bowler hat reads a plan, a boy
+carries a bucket, a heavy man in a leather apron warms his hands at a brazier, a tall man and a short
+man lift a plank. Grey sky, brick workshops."
 
-**Check before use, and result.** A bare hull with no guns, funnels or masts (she was launched on 10
-February 1906 and fitted out afterward): yes. Wooden scaffolding, flat caps, no modern crane: yes.
+**Check before use, and result.** Riveted hull with no guns, funnels or masts in view (she was launched
+on 10 February 1906 and fitted out afterward): yes. All-timber scaffolding and keel blocks: yes. Every
+worker a different age, build and job: yes.
+**Painted out:** two lattice cranes of a later type, broken window panes in a working dockyard, and the
+generator's mark in the corner.
+**Rejected:** a first version with a stream of near-identical men in flat caps, a rusty hull and metal
+scaffold tubes.
 
 ## 4. A bread line in Petrograd, winter's end, 1917 (the Russia slide)
 
 File: `petrograd-bread-line-1917.jpg`
 
-**Prompt as used.** "Photorealistic cinematic film still, wide 16:9, muted overcast daylight.
-Petrograd, Russia, winter's end 1917. Long line of working women and grandmothers waiting outside a
-bakery with a plain unmarked wooden door on a stone street, stretching away along the wall. Each woman
-wears a wool headscarf or shawl, a long dark coat and an ankle-length skirt with felt boots, some hold
-empty baskets. Old grey snow heaped at the kerb, wet trodden ice. Plain stone apartment buildings with
-tall windows, bare walls, pale sky across the top third. Period accurate to 1917, no modern objects, no
-lettering."
+**Prompt as used.** "Photorealistic cinematic film still, muted overcast daylight. Petrograd, Russia, late
+winter 1917. A loose, uneven bread queue of about eleven people outside a plain wooden bakery door on a
+snowy stone street, every person clearly a different individual. A bent old woman with a walking stick in
+a black fringed shawl; a tall young mother in a grey coat with a baby wrapped in her shawl; a boy of ten
+in an oversized cap holding a sack; a stout woman in a sheepskin coat with a red patterned kerchief,
+talking to a thin girl in a pale wool scarf; an elderly man with a white beard and fur hat; a woman in a
+worn town coat and small felt hat; a teenage girl sitting on the step hugging an empty basket; two
+neighbours turned toward each other further back. Different ages, heights, builds, faces, clothes,
+colours and poses, irregular gaps between them. Long skirts, felt boots, dirty snow at the kerb. No
+repeated faces, no repeated clothing, no modern objects, no lettering."
 
-**Check before use, and result.** Headscarves, long coats, ankle-length skirts, felt boots, dirty
-snow: yes. No signs, no modern clothing: yes.
-**Rejected:** an earlier picture of a march showed women in jeans, a modern street lamp and signs.
+**Check before use, and result.** Headscarves, long coats and skirts, old snow: yes. Ten people and a
+baby, no two alike: yes. No street lamps or signs: yes.
+**Rejected:** a march with women in jeans and a modern street lamp; a long line of women with the same
+face and coat, under street lamps and signs of the wrong kind.
 
-## 5. The Assembly building, Ankara, late October 1923 (the close)
+## 5. A street in old Ankara, October 1923 (the close)
 
-File: `ankara-assembly-1923.jpg`
+File: `ankara-street-1923.jpg`
 
-**Prompt as used.** "Photorealistic cinematic film still, wide 16:9. The dry hillside town of Ankara,
-Anatolia, in autumn 1923, golden late-day light. A modest two-storey stone building with a red tile
-roof, wide eaves and pointed-arch windows stands beside an unpaved road. A small calm crowd of
-townspeople seen from behind waits in front of it: men in dark wool coats and red felt fezzes or
-lambskin caps, farmers in baggy trousers and cloth sashes, a horse-drawn cart. Behind, brown hills with
-an old stone castle on the ridge and mud-brick houses. Big clear sky across the top third. Period
-accurate, no modern objects, no lettering, no flags."
+**Prompt as used.** "Golden evening in a small Anatolian hill town, autumn 1923. A few neighbours of very
+different ages and dress talk outside a two-storey stone house with a red tile roof and pointed-arch
+windows: an old farmer with a stick, a young clerk in a red fez, a boy on a wall, two women in white
+headscarves and patterned skirts, a carter with his horse. An old castle on the hill behind.
+Photorealistic, cinematic, wide." The result was square; it was cropped to 16:9 on the export page, which
+also cut out the boy at the left edge.
 
-**Check before use, and result.** Two storeys, rough stone, pointed arches, tiled roof with wide eaves:
-yes, like the first Assembly building. Fezzes and lambskin caps (the hat law came in 1925): yes. The
-citadel on its ridge: yes. The real building has a projecting entrance the picture leaves out, so the
-slide says "Ankara" and does not name the building.
+**Check before use, and result.** Fezzes and wrapped caps (the hat law came in 1925): yes. Five people,
+none alike: yes. No wires, aerials, cars or lettering: yes.
+**Not shown:** the Assembly building. The slide says the Republic was declared in the town, in a
+building the picture does not show.
+**Rejected:** a row of near-identical men in front of an "Assembly building" that did not look like the
+real one (a long, low building with a tall arched main storey); a street with a television aerial,
+electric cables and skylights.

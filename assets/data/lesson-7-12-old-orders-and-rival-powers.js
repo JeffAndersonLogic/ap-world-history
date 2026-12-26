@@ -44,12 +44,12 @@ window.BEHISTORICAL_LESSON = {
       theme: "Governance"
     },
     {
-      target: "I can explain four causes of World War I (competing for empire, quarrels over land, a flawed system of alliances, and intense nationalism) and how they turned one murder in 1914 into a world war.",
+      target: "I can explain four causes of World War I (competing for empire, quarrels over land, a flawed system of alliances, and intense nationalism) and how each one raised the danger of war.",
       kc: "KC-6.2.IV.B.i",
       theme: "Governance"
     },
     {
-      target: "I can explain how World War I helped bring down the Russian and Ottoman empires, how change in Russia led to a communist revolution, and what changed and what kept going after the old orders fell.",
+      target: "I can explain how one murder in 1914 became a world war, how the war helped bring down the Russian and Ottoman empires, how change in Russia led to a communist revolution, and what changed and what kept going after the old orders fell.",
       kc: "KC-6.2.I.A; Unit 7: Learning Objectives A and B",
       theme: "Governance"
     }
@@ -61,7 +61,7 @@ window.BEHISTORICAL_LESSON = {
       theme: "Governance"
     },
     {
-      criteria: "I can name the four causes of World War I and give one specific fact for each.",
+      criteria: "I can name the four causes of World War I, give one specific fact for each, and say how it raised the danger of war.",
       kc: "KC-6.2.IV.B.i",
       theme: "Governance"
     },
@@ -145,8 +145,8 @@ window.BEHISTORICAL_LESSON = {
         title: "China: The Cure Brought Down the Patient",
         bullets: [
           "Outside: Japan beat China in 1895, and eight foreign powers beat it in the **Boxer War** of 1900. China then owed them an **indemnity**, a payment for the war, of **450 million taels** of silver, with interest.",
-          "Inside: the court tried to save itself with reforms: a **New Army**, new schools and elected assemblies. The reforms trained the officers, students and local leaders who turned on it.",
-          "New Army soldiers rebelled at **Wuchang** on 10 October 1911, and the court gave up the throne for the child emperor Puyi on 12 February 1912. China became a republic. Kept going: generals held power, and foreign powers kept their special rights."
+          "Inside: the court tried to save itself with reforms: a **New Army**, new schools and elected assemblies. The reforms trained the officers and students who turned on it, and the assemblies gave local leaders a voice.",
+          "New Army soldiers rebelled at **Wuchang** on 10 October 1911, and the court gave up the throne for the child emperor Puyi on 12 February 1912. China was now a republic. Kept going: Yuan Shikai, the emperor's own army commander, took power, and foreign powers kept their special rights."
         ],
         image: {
           title: "The Boxer War, 1900",
@@ -158,7 +158,7 @@ window.BEHISTORICAL_LESSON = {
       {
         title: "Mexico: A Stolen Election Becomes a Revolution",
         bullets: [
-          "Mexico was a republic, but Porfirio Díaz had run it for decades. Foreigners owned much of its railways, mines and oil, and big **estates** had swallowed village land.",
+          "Mexico was a republic, but Porfirio Díaz had run it for decades. Foreign companies owned much of its mines and oil, and big **estates** had swallowed village land.",
           "The **political crisis**: in 1910 Díaz had his challenger, **Francisco Madero**, arrested and declared himself the winner. Díaz resigned in May 1911, but **Emiliano Zapata** and the villagers of Morelos fought on for their land.",
           "The **Constitution of 1917** challenged the old order: large estates could be broken up, and workers got an eight-hour day. Kept going: generals in power. The largest handouts of land came only in the 1930s."
         ],
@@ -217,7 +217,7 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "**Russia:** the tsar survived a lost war and a revolution in 1905. In March 1917, with millions of soldiers killed, wounded or captured and bread short in the cities, he did not. The **Provisional Government** stayed in the war, and in November Lenin's **Bolsheviks** seized power: a **communist revolution**.",
           "**The Ottomans:** the empire had lost land and owed money for decades. It joined Germany's side in 1914 and lost. **Mustafa Kemal** led a national army from Ankara; the sultanate ended in 1922, and the **Republic of Turkey** was declared in October 1923.",
-          "**What kept going:** generals held power in China and Mexico, Russia had rulers no one could vote out, Ottoman officers led Turkey, and Britain and France ruled more land than before."
+          "**What kept going:** the emperor's own commander ruled China's republic, generals ruled Mexico, Russia had rulers no one could vote out, Ottoman officers led Turkey, and Britain and France ruled more land than before."
         ],
         image: {
           title: "Mustafa Kemal",
@@ -234,7 +234,7 @@ window.BEHISTORICAL_LESSON = {
     sourceUrl: "../assets/images/instructional-maps/topic-7-12.svg",
     caption: "BeHistorical reference map. The shaded regions mark roughly where the four old orders stood; the dots mark places in the story. Regions are approximate.",
     intro: "Start with the four shaded regions: the old orders that fell between 1911 and 1923. Then find Sarajevo, where the murder of June 1914 took place, and the places far from Europe where the war was fought within months.",
-    prompt: "Find Sarajevo. Which shaded old order used to rule the land around it? Which one backed Serbia, Austria-Hungary's neighbor, in 1914? Then find Togoland and Qingdao. Why would a war that began over Sarajevo reach a place in Africa and a place in China?"
+    prompt: "Find Sarajevo and read its note. Which old order once ruled there, and which empire annexed the land in 1908? Then find Togoland and Qingdao. Why would a war that began over Sarajevo reach a place in Africa and a place in China?"
   },
   first10: {
     title: "First & 10: Old Orders and Rival Powers",
@@ -252,7 +252,7 @@ window.BEHISTORICAL_LESSON = {
     intro: "Two short documents, one from each half of the story. SOURCE A is a telegram of 6 July 1914, eight days after the murder in Sarajevo. Germany's chancellor, Theobald von Bethmann Hollweg, sent it to Germany's ambassador in Vienna, the capital of Austria-Hungary. Historians call the promise in it the “Blank Check.” (English translation in Outbreak of the World War: German Documents Collected by Karl Kautsky, Carnegie Endowment for International Peace, 1924, No. 15.) SOURCE B is from Lenin's April Theses, published in the Bolshevik newspaper Pravda on 7 April 1917 (20 April by our calendar), weeks after the tsar fell. (English translation in Lenin's Collected Works, Volume 24, Progress Publishers, 1964, as published on marxists.org.) An ellipsis marks words left out. Some words to know: a soviet was a council elected by workers, soldiers or peasants; “confiscation” means taking property without paying for it.",
     text: "SOURCE A: Finally, as far as concerns Serbia, His Majesty, of course, can not interfere in the dispute now going on between Austria-Hungary and that country, as it is a matter not within his competence. The Emperor Franz Joseph may, however, rest assured that His Majesty will faithfully stand by Austria-Hungary, as is required by the obligations of his alliance and of his ancient friendship. / SOURCE B: 3) No support for the Provisional Government; the utter falsity of all its promises should be made clear ... 6) ... Confiscation of all landed estates. Nationalisation of all lands in the country, the land to be disposed of by the local Soviets of Agricultural Labourers' and Peasants' Deputies.",
     questions: [
-      "Source A: What does Germany promise Austria-Hungary, and what does it leave for Austria-Hungary to decide about Serbia? Which of the four causes of the war does this telegram show?",
+      "Source A: Copy the words that make the promise, and copy the words that say what Germany will not do about Serbia. Put each one into your own words. Which of the four causes of the war does this telegram show?",
       "Source B: What does Lenin want done about the Provisional Government and about the land? Why might a peasant who had no land, in the third year of a war, like these words?",
       "Put the two sources in one chain. Using the lesson, explain how the kind of decision in Source A helped lead, three years later, to a Russia in which Lenin could publish Source B."
     ]
@@ -260,7 +260,7 @@ window.BEHISTORICAL_LESSON = {
   beSurreal: {
     title: "BeSurreal: The Palace Sweeper",
     desc: "Beijing, November 1914. You have worked in the Forbidden City for twenty years. There is no empire now, but there is still a boy emperor in the palace.",
-    intro: "You sweep courtyards in the Forbidden City in Beijing. In August 1900 you hid behind a gate and watched the soldiers of eight foreign powers march through the palace. In 1912 the court gave up the throne. But the boy who was the last emperor, Puyi, is eight years old now, and he still lives in the back half of the palace, with servants who still bow to him. Out in the city, soldiers and officials answer to a president who used to be a general. This month a newspaper says that Japan has taken Qingdao, a port on China's coast, from Germany. In 1900 the Japanese and the Germans marched past you side by side.",
+    intro: "You sweep courtyards in the Forbidden City in Beijing. In August 1900 you hid behind a gate and watched the soldiers of eight foreign powers march through the palace. In 1912 the court gave up the throne. But the boy who was the last emperor, Puyi, is eight years old now, and he still lives in the back half of the palace, with servants who still bow to him. Out in the city, soldiers and officials answer to a president who used to be a general. This month a newspaper says that Japan has taken Qingdao, a port on China's coast, from Germany. In 1900 the Japanese and the Germans marched past you in the same parade.",
     detail: "This scene imagines one worker in a real place. Under the agreement of 1912, the former emperor kept his title and could go on living in the palace for a time. Qingdao surrendered to Japan on 7 November 1914.",
     prompt: "Make two lists: what has changed in China since 1900, and what has kept going? Use at least one thing you can see from inside the palace and one thing from the newspaper. Then answer: two of the powers that marched past you together in 1900 have just fought each other, on China's land. What does that tell you about the powers on top of the world, and about how much power China's new republic has?"
   },

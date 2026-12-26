@@ -91,10 +91,10 @@ alone. Together they do.
 
 **II. First cracks.** *China.* Foreign powers had beaten the Qing again and again; after 1900 they
 made China pay 450 million taels of silver, with interest. So the court reformed to survive: a New
-Army, new schools, elected provincial assemblies. The reforms trained the very officers, students
-and local leaders who turned on it. In October 1911 New Army soldiers rebelled in Wuchang, and on 12
+Army, new schools, elected provincial assemblies. The reforms trained the very officers and students
+who turned on it, and the assemblies gave local leaders a voice. In October 1911 New Army soldiers rebelled in Wuchang, and on 12
 February 1912 the court gave up the throne for a six-year-old emperor. China became a republic.
-What kept going: generals held the power, and foreign powers kept their special rights. *Mexico.*
+What kept going: the emperor's own commander, Yuan Shikai, and many of his officials held the power, and foreign powers kept their special rights. *Mexico.*
 In 1910 Díaz had his challenger, Francisco Madero, arrested and declared himself the winner. That
 political crisis opened a much deeper anger about land. Villagers in Morelos, led by Emiliano
 Zapata, fought to get their fields back from the sugar estates. Díaz fell in 1911, and the
@@ -137,11 +137,11 @@ ended in 1922, and in October 1923 the Republic of Turkey was declared. The war 
 German and Austro-Hungarian monarchies in 1918.
 
 **VII. What changed, what kept going.** By 1923 all four old orders were gone. Their names, flags
-and rulers had changed. Much had not: generals held power in China and Mexico, Russia had rulers no
+and rulers had changed. Much had not: the emperor's own commander ruled China's republic, generals ruled Mexico, Russia had rulers no
 one could vote out and a secret police, Ottoman officers led Turkey, and Britain and France, still
 on top, ruled more land than before. The empires at sea gave way only later in the century (Unit 8).
 
-**Hand-off to 7.3.** The powers expected a short war. How do you fight a war that uses up a whole
+**Hand-off to 7.3.** Many people hoped for a short war. How do you fight a war that uses up a whole
 society?
 
 ## 4. The spine

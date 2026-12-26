@@ -1332,11 +1332,11 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "So the court tried to save itself by changing. It built a modern army, opened new schools, sent students abroad and let the provinces elect assemblies. But the new officers had learned new ideas, the students wanted a stronger China, and the provincial leaders wanted a real say. In 1911 the court took over plans for provincial railways and turned to foreign banks to pay for them, and protests spread. On 10 October 1911 soldiers of the New Army rebelled in the city of Wuchang, and province after province broke away. On 12 February 1912 the court gave up the throne for the emperor, a boy of six. More than two thousand years of rule by emperors were over, and China became a republic. Yet a general, Yuan Shikai, held the real power, after him local generals split the country, and foreign powers kept their special rights."
+            "html": "So the court tried to save itself by changing. It built a modern army, opened new schools, sent students abroad and let the provinces elect assemblies. But the new officers had learned new ideas, the students wanted a stronger China, and the provincial leaders wanted a real say. In 1911 the court took over plans for provincial railways and turned to foreign banks to pay for them, and protests spread. On 10 October 1911 soldiers of the New Army rebelled in the city of Wuchang, and province after province broke away. On 12 February 1912 the court gave up the throne for the emperor, a boy of six. More than two thousand years of rule by emperors were over, and China was now a republic. Yet much of the old order was still there. Yuan Shikai, who had commanded the emperor's own army, became president, many of the old officials stayed on, and foreign powers kept their special rights. After Yuan died in 1916, local generals split the country among them."
           },
           {
             "type": "p",
-            "html": "<strong>Mexico.</strong> Díaz had brought railways and foreign money, but the gains went to a few. Great estates had swallowed village land, and by 1910 most families in the countryside owned no land of their own. That year Díaz, who was nearly eighty, had his challenger, Francisco Madero, arrested, and then declared himself the winner of the election. This was a <span class=\"kt\">political crisis</span>, a moment when people stop accepting a government's right to rule. Madero called for a revolt, and in May 1911 Díaz resigned and left the country."
+            "html": "<strong>Mexico.</strong> Díaz had brought railways and foreign money, but foreign companies came to own much of the mines and oil, and the gains went to a few. Great estates had swallowed village land, and by 1910 most families in the countryside owned no land of their own. That year Díaz, who was nearly eighty, had his challenger, Francisco Madero, arrested, and then declared himself the winner of the election. This was a <span class=\"kt\">political crisis</span>, a moment when people stop accepting a government's right to rule. Madero called for a revolt, and in May 1911 Díaz resigned and left the country."
           },
           {
             "type": "p",
@@ -1367,7 +1367,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "The rivalry reached the sea as well. From 1898 Germany passed laws to build a great battle fleet. Britain, an island that depended on its navy to protect its trade and its empire, answered in 1906 with HMS <em>Dreadnought</em>, a battleship so fast and so heavily armed that it made every older one out of date. Both countries raced to build more like it. Britain stayed ahead, but it now saw Germany as its main rival."
+            "html": "The rivalry reached the sea as well. From 1898 Germany passed laws to build a great battle fleet. Britain, an island, depended on its navy to protect its trade and its empire. In 1906 it launched HMS <em>Dreadnought</em>, a battleship so fast and so heavily armed that it made every older one out of date. Both countries raced to build more like it. Britain stayed ahead, but it now saw Germany as its main rival."
           },
           {
             "type": "p",
@@ -1440,7 +1440,7 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "<strong>Russia.</strong> In 1905 Russia had lost a war to Japan, and soldiers had fired on workers carrying a petition to the tsar's palace. Revolts spread, but the army stayed loyal and Tsar Nicholas II kept his throne. In 1917 he was still ruling almost alone, and peasants still wanted land. What was new was the world war. Millions of his soldiers had been killed, wounded or captured, and bread was short in the cities."
+            "html": "<strong>Russia.</strong> In 1905 Russia had lost a war to Japan, and soldiers had fired on workers carrying a petition to the tsar's palace. Revolts spread, even in parts of the army, but enough soldiers obeyed the tsar, Nicholas II, for him to keep his throne. In 1917 he was still ruling almost alone, and peasants still wanted land. What was new was the world war. Millions of his soldiers had been killed, wounded or captured, and bread was short in the cities."
           },
           {
             "type": "p",
@@ -1471,7 +1471,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "Now look at the last column. <span class=\"kt\">Continuity</span> means what stays the same while other things change, and there was plenty of it: generals in charge in China and Mexico, rulers no one could vote out in Russia, the old empire's officers at the head of the new Turkey. The largest continuity sat on top. Britain and France came out of the war ruling <em>more</em> land than before, including most of the Ottomans' Arab lands. The empires at sea would give way too, but later in the century."
+            "html": "Now look at the last column. <span class=\"kt\">Continuity</span> means what stays the same while other things change, and there was plenty of it: the emperor's own commander and his officials in charge of China's new republic, generals still ruling Mexico, rulers no one could vote out in Russia, the old empire's officers at the head of the new Turkey. The largest continuity sat on top. Britain and France came out of the war ruling <em>more</em> land than before, including most of the Ottomans' Arab lands. The empires at sea would give way too, but later in the century."
           },
           {
             "type": "p",
@@ -1479,16 +1479,16 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "In August 1914 the powers expected the war to be short. Topic 7.3 asks what they found instead: how do you fight a war that uses up a whole society?"
+            "html": "In August 1914 many people hoped the war would be short. Topic 7.3 asks what they found instead: how do you fight a war that uses up a whole society?"
           }
         ],
         "callout": {
           "label": "AP Thinking, Continuity and Change",
-          "raw": "<p><strong>A myth to drop:</strong> \"The First World War brought down the old empires.\" Check the dates in your chart. For two of the four rows that cannot be true, and for the other two it is only part of the answer.</p>"
+          "raw": "<p><strong>A myth to drop:</strong> \"The First World War brought down all four old orders.\" Check the dates in your chart. For two of the four rows that cannot be true, and for the other two it is only part of the answer.</p>"
         }
       }
     ],
-    "takeaway": "In 1900 the West dominated the world, and four old orders stood beside it under pressure from inside and outside. Two broke before the war: Qing China (1912), brought down by officers, students and provincial leaders its own reforms had trained, and Díaz's Mexico (1911), where a stolen election became a revolution over land. Meanwhile the strongest powers became rivals as they competed for empire, resources and sea power. Quarrels over land in the Balkans, a flawed web of alliances and intense nationalism turned that rivalry into a world war in five weeks of decisions after the murder at Sarajevo (28 June 1914). The war then helped break two old orders already in trouble: Russia, where the tsar fell in March 1917 and the communist Bolsheviks took power that November, and the Ottoman Empire, replaced by the Republic of Turkey (1923). New states replaced old ones, but much kept going: generals, rulers no one could vote out, and the power of Britain and France.",
+    "takeaway": "In 1900 the West dominated the world, and four old orders stood beside it under pressure from inside and outside. Two broke before the war: Qing China (1912), brought down by officers and students its own reforms had trained and provincial leaders its new assemblies had given a voice, and Díaz's Mexico (1911), where a stolen election became a revolution over land. Meanwhile the strongest powers became rivals as they competed for empire, resources and sea power. Quarrels over land in the Balkans, a flawed web of alliances and intense nationalism turned that rivalry into a world war in five weeks of decisions after the murder at Sarajevo (28 June 1914). The war then helped break two old orders already in trouble: Russia, where the tsar fell in March 1917 and the communist Bolsheviks took power that November, and the Ottoman Empire, replaced by the Republic of Turkey (1923). New states replaced old ones, but much kept going: men of the old order in power, rulers no one could vote out, and the power of Britain and France.",
     "checkBadge": "Check Your Thinking",
     "checkTitle": "Three Questions, Supported Answers Only",
     "questions": [

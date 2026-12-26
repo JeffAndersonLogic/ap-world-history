@@ -151,6 +151,12 @@ const imgLines = sel => [...document.querySelectorAll(sel)].map(i => `[IMG src=$
     for (let i = 0; i < slides.length; i++) {
       if (i) await q.keyboard.press('ArrowRight');
       await q.waitForTimeout(250);
+      // A click-to-reveal slide swallows each press until every piece shows, so
+      // reveal it all here: otherwise the shots run out before the deck does and
+      // the last slides are never captured (found on 7.12, 2026-12-25).
+      const waiting = () => document.querySelectorAll('#stage .steps > .st:not(.on), #stage .bht-jy-res.steps:not(.on), #stage .bht-steps-res.steps:not(.on)').length;
+      for (let k = 0; k < 40 && await q.evaluate(waiting); k++) await q.keyboard.press('ArrowRight');
+      await q.waitForTimeout(150);
       await q.evaluate(() => window.scrollTo(0, 0));
       await q.screenshot({ path: path.join(OUT, 'slides', `teacher-${String(i + 1).padStart(2, '0')}.png`) });
       texts.push(`--- teacher slide ${i + 1} ---\n` + await q.evaluate(() => (document.getElementById('stage') || document.body).innerText));

@@ -277,6 +277,8 @@ The wording was settled on 2026-09-23, replacing three variants that had grown u
 
 Topic 2.3 is the case: its slide illustrations are AI-generated and labeled, and its Evidence Lab uses the Borobudur ship relief and a Song celadon bowl instead.
 
+**No repeated people** (Jeff, 2026-12-25). In an AI picture with several people, no two may look alike in face, clothes or pose. Prompt for a few people and describe each one, rather than asking for a crowd, and reject or remake a picture with look-alikes. The method and the rejected versions are in `docs/TOPIC-7-12-IMAGE-PROMPTS.md`.
+
 **Never write a Commons filename from memory.** A plausible filename is not evidence that the asset exists.
 
 A genuinely new remote visual must be fetched or otherwise verified before it becomes production slide data.

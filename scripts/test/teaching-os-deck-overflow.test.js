@@ -174,14 +174,15 @@ function shellFor(key) {
       // A slide that builds one piece per click (a journey with animate:
       // 'click', 2026-12-06) takes one press per piece before #next leaves it.
       // Build it fully first, so the walk measures the whole slide and its
-      // next press really moves on; otherwise 5.3 read as 18 slides of 22.
+      // next press really moves on; otherwise 5.3 read as 18 slides of 22. The
+      // note-taking templates (.bht-steps, 2026-12-25) step the same way.
       const unbuilt = () => page.evaluate(() => {
-        const j = document.querySelector('#stage .bht-jy.steps');
+        const j = document.querySelector('#stage .bht-jy.steps,#stage .bht-steps.steps');
         const b = j && j.closest('.bht-slide');
-        return !!(j && (j.querySelector(':scope > .st:not(.on)') || (b && b.querySelector('.bht-jy-res.steps:not(.on)'))));
+        return !!(j && (j.querySelector(':scope > .st:not(.on)') || (b && b.querySelector('.bht-jy-res.steps:not(.on),.bht-steps-res.steps:not(.on)'))));
       });
       for (let i = 0; i < total; i++) {
-        for (let k = 0; k < 12 && await unbuilt(); k++) { await page.click('#next').catch(() => {}); await page.waitForTimeout(60); }
+        for (let k = 0; k < 40 && await unbuilt(); k++) { await page.click('#next').catch(() => {}); await page.waitForTimeout(60); }
         seen.push(await page.evaluate(() => {
           const stage = document.querySelector('#stage');
           const slide = stage.querySelector('.slide') || stage.firstElementChild;

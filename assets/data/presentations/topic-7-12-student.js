@@ -38,7 +38,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "visual": {
           "ai": true,
           "url": "../assets/images/topics/7-12/forbidden-city-1900.jpg",
-          "alt": "A historical reconstruction, AI-generated: the great stone courtyard of the Forbidden City in Beijing in the summer of 1900, with weeds between the paving stones, a vast wooden hall with a double yellow-tiled roof on white marble terraces, and two palace servants in plain blue robes sweeping in front of it with straw brooms",
+          "alt": "A historical reconstruction, AI-generated: the great stone courtyard of the Forbidden City in Beijing, about 1900, with dry weeds between the paving stones, a vast wooden hall with a double tiled roof on three white marble terraces, an old servant with a long braid sweeping with a broom, and a younger servant with a long braid carrying two wooden buckets on a pole",
           "position": "50% 45%"
         }
       }
@@ -233,7 +233,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "steps": [
           {
             "label": "The anger",
-            "text": "Villages lose their fields to big **estates**; foreigners own railways, mines and oil."
+            "text": "Villages lose their fields to big **estates**; foreign companies own much of the mines and oil."
           },
           {
             "label": "1910",
@@ -252,7 +252,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "visual": {
           "ai": true,
           "url": "../assets/images/topics/7-12/morelos-sugar-estate-1912.jpg",
-          "alt": "A historical reconstruction, AI-generated: a farming family in Morelos, Mexico, about 1912, in white cotton clothes and straw hats, walks along a dirt road past a field of sugar cane, seen from behind, with the worn white walls and tall brick chimney of a sugar estate and a line of mountains beyond",
+          "alt": "A historical reconstruction, AI-generated: a farming family in Morelos, Mexico, about 1912, seen from behind on a dirt road between fields of tall sugar cane: a father and small son in white cotton and straw hats, and a mother in a blue shawl, with the white walls, tiled roofs and tall smoking chimney of a sugar mill and a line of mountains beyond",
           "position": "24% 50%"
         }
       }
@@ -373,8 +373,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "visual": {
           "ai": true,
           "url": "../assets/images/topics/7-12/dreadnought-slip-1906.jpg",
-          "alt": "A historical reconstruction, AI-generated: the hull of a battleship under construction at Portsmouth in January 1906: bare riveted steel inside tall wooden scaffolding on a building slip, with shipyard workers in flat caps and heavy jackets below and a grey winter sky above",
-          "position": "50% 40%"
+          "alt": "A historical reconstruction, AI-generated: the riveted steel hull of a battleship on a building slip at Portsmouth in January 1906, inside tall wooden scaffolding, with shipbuilders at different jobs in the yard below: an old foreman in a bowler hat reads a plan, a boy carries a bucket, a man in a leather apron warms his hands at a fire, and two men lift a plank",
+          "position": "50% 45%"
         }
       }
     },
@@ -741,7 +741,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "label": "The bigger story",
           "name": "The First World War",
           "date": "1914 to 1918",
-          "text": "A total war: millions of soldiers, and whole economies run for the front."
+          "text": "Millions of soldiers at the front, and trains that carry men and shells before food."
         },
         "hits": [
           {
@@ -801,7 +801,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "visual": {
           "ai": true,
           "url": "../assets/images/topics/7-12/petrograd-bread-line-1917.jpg",
-          "alt": "A historical reconstruction, AI-generated: a long line of women in headscarves, heavy coats, long skirts and felt boots waits with baskets along the wall of a building in Petrograd, in the last weeks of the winter of 1917, with dirty snow piled along the street",
+          "alt": "A historical reconstruction, AI-generated: men, women and children of different ages wait in a bread line along a stone building in Petrograd, in the last weeks of the winter of 1917: a seated girl with a basket, a bent old woman with a stick, a mother holding a baby, a boy with a sack and an old bearded man in a fur hat, with dirty snow on the street",
           "position": "50% 30%"
         }
       }
@@ -864,14 +864,14 @@ window.BEHISTORICAL_STUDENT_DECK = {
               "Officers and students ==trained by reforms==",
               "Lost wars; the ==indemnity==",
               "==1912==: a republic",
-              "==Generals==; foreign special rights"
+              "The emperor's ==own commander== rules; foreign special rights"
             ]
           },
           {
             "name": "Díaz's Mexico",
             "cells": [
               "Villagers without land; a ==stolen election==",
-              "Foreign owners of railways, mines and oil",
+              "Foreign owners of mines and oil; foreign loans",
               "==1911==: Díaz resigns; revolution",
               "==Generals== rule; big land handouts wait until the 1930s"
             ]
@@ -911,13 +911,16 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "template": {
         "frame": "In ___, pressure from inside, such as ___, and pressure from outside, such as ___, broke the old order. Afterward ___ changed, but ___ kept going.",
         "words": [
-          "China",
-          "Mexico",
-          "Russia",
-          "the Ottomans",
+          "the indemnity",
+          "foreign owners",
+          "the world war",
+          "foreign debt",
           "reforms",
           "land",
-          "debt",
+          "the emperor",
+          "the dictator",
+          "the tsar",
+          "the sultan",
           "generals"
         ],
         "prompt": "Fill it in from memory. Use your chart only to check."
@@ -973,12 +976,12 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "frame-subtitle",
       "eyebrow": "The Hand-off",
       "title": "Two old orders broke. Rivals went to war. The war finished two more. Much kept going.",
-      "subtitle": "Ankara, late October 1923: a new republic, led by officers of the old empire. Next, Topic 7.3: the powers had expected a short war. How do you fight a war that uses up a whole society?",
+      "subtitle": "Ankara, late October 1923: a new republic, led by officers of the old empire. Next, Topic 7.3: many people had hoped for a short war. How do you fight a war that uses up a whole society?",
       "template": {
         "visual": {
           "ai": true,
-          "url": "../assets/images/topics/7-12/ankara-assembly-1923.jpg",
-          "alt": "A historical reconstruction, AI-generated: townspeople in wool coats, fezzes and lambskin caps stand outside a two-storey stone building with pointed-arch windows in Ankara in late October 1923, with a horse and cart on a dirt road, houses on a dry hillside and an old castle on the ridge above",
+          "url": "../assets/images/topics/7-12/ankara-street-1923.jpg",
+          "alt": "A historical reconstruction, AI-generated: a street in old Ankara in October 1923: a white-bearded farmer in a wrapped cap talks with a young clerk in a red fez and dark suit, two women in white headscarves and patterned shawls talk by a wooden door, and a carter stands with a horse and a cart of sacks and fruit, with stone houses on the hillside behind",
           "position": "50% 45%"
         }
       }

@@ -135,7 +135,7 @@ window.BEHISTORICAL_TEACHING = {
           "cells": [
             "Reforms trained the rebels; lost wars, the indemnity",
             "1912, a republic",
-            "Generals; foreign special rights"
+            "The emperor's own commander rules; foreign special rights"
           ]
         },
         {
@@ -216,7 +216,7 @@ window.BEHISTORICAL_TEACHING = {
     ],
     "watch": [
       {
-        "myth": "\"The world war brought down the old empires.\"",
+        "myth": "\"The world war brought down all four old orders.\"",
         "fix": "China and Mexico broke before 1914. But do not swing to \"the war did not matter\": it is why Russia and the Ottoman Empire fell when they did."
       },
       {
@@ -233,7 +233,7 @@ window.BEHISTORICAL_TEACHING = {
       },
       {
         "myth": "\"The new states were democracies.\"",
-        "fix": "Generals, one party or a strong leader held power in all four. The names changed more than the way they were ruled."
+        "fix": "A general, one party or a strong leader held power in all four, and most people still had little say."
       }
     ]
   },
@@ -392,7 +392,7 @@ window.BEHISTORICAL_TEACHING = {
       "students": "Which row could take a different letter, and what is your reason?"
     },
     {
-      "id": "world",
+      "id": "worldwar",
       "label": "The empires carried the war around the world.",
       "minutes": 1,
       "slide": 18,
@@ -504,22 +504,22 @@ window.BEHISTORICAL_TEACHING = {
         "keys": [
           "One story: the squeeze, the war, the squeeze again",
           "Objectives A and B; four Key Concepts",
-          "Two falls before the war, two after",
+          "Two falls before, one during, one after",
           "Students keep one chart and add to it",
           "Checkpoint 2 needs both topics"
         ],
         "land": [
           "CED pp. 130 and 131 (scripts/lib/ced-source/unit-7.js). Topic 7.1, learning objective A: explain how internal and external factors contributed to change in various states after 1900; Key Concepts KC-6.2.I, KC-6.2.I.A and KC-6.2.II.D; reasoning process Continuity and Change; skill 4.B. Topic 7.2, learning objective B: explain the causes and consequences of World War I; Key Concept KC-6.2.IV.B.i; reasoning process Causation; skill 1.B. The CED names no illustrative examples for either topic.",
-          "The story joins them twice. The Ottoman retreat from the Balkans (7.1) opened the quarrel between Austria-Hungary and Serbia in which the war began (7.2). Then the war (7.2) helped finish the Romanovs and the Ottomans (7.1). So the four falls are told in two pairs: China and Mexico before the war, Russia and the Ottoman Empire after it. Story: docs/TOPIC-7-12-STORY-DRAFT.md.",
+          "The story joins them twice. The Ottoman retreat from the Balkans (7.1) opened the quarrel between Austria-Hungary and Serbia in which the war began (7.2). Then the war (7.2) helped finish the Romanovs and the Ottomans (7.1). So the four falls are told in two pairs: China and Mexico before the war, then the two the war finished: Russia during it (1917) and the Ottoman Empire after it (1922 to 1923). Story: docs/TOPIC-7-12-STORY-DRAFT.md.",
           "Taking notes is part of this lesson. Five slides are built for it: Boil It Down teaches the shorthand, the Notebook Pages show what a page should look like, the Growing Chart comes back with a row more each time, Sketch It draws the alliances one move at a time, and Code the Margin has students label each step of the five weeks. Most reveal one piece per press: let students write first, then press.",
           "Cut for time and kept on the original 7.1 and 7.2 decks: the Mexican Constitution slide, the Bolshevik promise check, the near misses, the war plan as its own chain, the telegram stack and the calendar.",
           "Bridge only: how the war was fought (7.3), economies between the wars (7.4), mandates (7.5), the next war (7.6), the Armenian genocide (7.8, which is never a side point: if a student asks, say it is real, it belongs to these years, and the course studies it on its own day), and the end of the empires at sea (Unit 8).",
           "Checkpoint 1 assesses one early fall and the four causes. Checkpoint 2 declares Causation and assesses both objectives: three steps to a world war, then how the war helped finish Russia or the Ottoman Empire, then one change and one continuity.",
-          "Pictures: five new scenes made for this lesson, and two from the 7.2 deck, are AI-generated reconstructions, labeled on their slides. They set a scene and are never evidence. The Evidence Lab holds only real objects."
+          "Pictures: five new scenes made for this lesson, and three from the 7.2 deck (Agadir, the Balkan border, the telegraph room), are AI-generated reconstructions, labeled on their slides. They set a scene and are never evidence. The Evidence Lab holds only real objects."
         ],
         "ask": "What is the one sentence I want every student to leave with?",
         "listenFor": "Pressure from inside and outside broke two old orders before 1914; competition for empire, quarrels over land, a web of promises and national pride turned one murder into a world war; the war helped finish two more old orders, and much kept going.",
-        "avoid": "Avoid \"the war brought down the old empires.\" Two of the four orders fell before it began, and the other two were already in trouble. Avoid \"Mexico's empire\": it was a republic run by one man."
+        "avoid": "Avoid \"the war brought down all four old orders.\" Two of the four orders fell before it began, and the other two were already in trouble. Avoid \"Mexico's empire\": it was a republic run by one man."
       }
     },
     {
@@ -580,7 +580,7 @@ window.BEHISTORICAL_TEACHING = {
           "What happened to the palace? The club?"
         ],
         "land": [
-          "The picture is an AI reconstruction, not a photograph: the great courtyard of the Forbidden City, the palace of China's emperors, in the late summer of 1900. The court had fled. On 28 August soldiers of eight foreign powers marched through the palace. It is a scene, not evidence.",
+          "The picture is an AI reconstruction, not a photograph: the great courtyard of the Forbidden City, the palace of China's emperors, about 1900; the hall is not drawn exactly. In August 1900 the court fled, and on 28 August soldiers of eight foreign powers marched through the palace. It is a scene, not evidence.",
           "Russia, Japan, Britain, the United States, France, Germany, Italy and Austria-Hungary had come together, and that summer they looked like one club on top of the world. Seventeen years later all eight had joined the same war, six on one side and two on the other.",
           "Two questions run through the day: what happened to the palace, and what happened to the club? Do not answer them yet."
         ],
@@ -733,7 +733,7 @@ window.BEHISTORICAL_TEACHING = {
         "keys": [
           "KC-6.2.I: the West dominated in 1900",
           "Four old orders: three dynasties, one strongman",
-          "Two fall before 1914, two after",
+          "Two fall before 1914, two later",
           "The West stayed on top, for now"
         ],
         "land": [
@@ -743,7 +743,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         "ask": "Find 1914 on the track. How many old orders fell before it, and how many after?",
         "listenFor": "Two before (Mexico and China), two after (Russia and the Ottomans). So the war cannot be the whole explanation.",
-        "ap": "Continuity and Change: four new states (change) inside a world the West still led (continuity)."
+        "ap": "Continuity and Change: three new states and a new constitution (change) inside a world the West still led (continuity)."
       }
     },
     {
@@ -843,14 +843,14 @@ window.BEHISTORICAL_TEACHING = {
           "450 million taels, with interest",
           "Reforms from 1901: army, schools, assemblies",
           "The reformed army rebelled at Wuchang",
-          "12 February 1912: a republic",
-          "Kept: generals; foreign special rights"
+          "12 February 1912: the last emperor steps down",
+          "Kept: men of the old order; foreign rights"
         ],
         "land": [
           "Ask each margin question aloud and let students write an answer from the reading before you press for the notes.",
           "Outside: foreign powers had beaten the Qing in war and forced unequal treaties on China for sixty years (6.5). Japan beat China in 1895. In 1900 the Boxers, a peasant movement, attacked foreigners and Chinese Christians, and the court backed them; the armies of eight powers took Beijing. The settlement of 1901 made China pay 450 million taels of silver, with interest, over 39 years. That payment is the indemnity.",
-          "The cure: from 1901 the court built a modern New Army, opened schools, sent students to Japan, ended the old examinations (1905) and let the provinces elect assemblies (1909). Those reforms trained the officers, students and provincial leaders who turned on it. The pressure from outside produced the pressure from inside.",
-          "On 10 October 1911 New Army soldiers rebelled in Wuchang, and province after province broke away. On 12 February 1912 the court gave up the throne for the emperor, Puyi, who was six. China became a republic. What kept going: a general, Yuan Shikai, took power, and after he died in 1916 generals called warlords ruled their own regions. Foreign powers kept their special rights in the port cities."
+          "The cure: from 1901 the court expanded a modern New Army, begun after the defeat of 1895, opened schools, sent students to Japan, ended the old examinations (1905) and let the provinces elect assemblies (1909). Those reforms trained the officers and students who turned on it, and the assemblies gave provincial leaders a voice. The pressure from outside produced the pressure from inside.",
+          "On 10 October 1911 New Army soldiers rebelled in Wuchang, and province after province broke away. On 12 February 1912 the court gave up the throne for the emperor, Puyi, who was six. The rebels had declared a republic on 1 January, and now it was the only government. What kept going: Yuan Shikai, who had commanded the emperor's own army, became president, and many of the old officials stayed on. After he died in 1916 generals called warlords ruled their own regions; that was a change, since the emperors had kept their generals under civilian control. Foreign powers kept their special rights in the port cities."
         ],
         "ask": "How did pressure from outside create pressure from inside?",
         "listenFor": "The defeats forced the court to reform, and the reforms trained the people who rebelled.",
@@ -869,7 +869,7 @@ window.BEHISTORICAL_TEACHING = {
         "steps": [
           {
             "label": "The anger",
-            "text": "Villages lose their fields to big **estates**; foreigners own railways, mines and oil."
+            "text": "Villages lose their fields to big **estates**; foreign companies own much of the mines and oil."
           },
           {
             "label": "1910",
@@ -896,8 +896,8 @@ window.BEHISTORICAL_TEACHING = {
           "AI scene, labeled; land handouts mostly 1930s"
         ],
         "land": [
-          "The picture is an AI reconstruction, not a photograph: villagers in Morelos, about 1912, look across a field of sugar cane at an estate's buildings. It is a scene, not evidence. Ask whose land they think it was.",
-          "Porfirio Díaz had held power, with one four-year break, since 1876. Railways and foreign money came in; the gains went to a few. Estates called haciendas swallowed village land, and by 1910 most rural families owned none.",
+          "The picture is an AI reconstruction, not a photograph: villagers in Morelos, about 1912, walk between fields of sugar cane toward an estate's mill. It is a scene, not evidence. Ask whose land they think it was.",
+          "Porfirio Díaz had held power, with one four-year break, since 1876. Foreign money built railways, and foreign companies came to own much of the mines and oil; the gains went to a few. Estates called haciendas swallowed village land, and by 1910 most rural families owned none.",
           "The political crisis is the Key Concept's phrase. In 1910 Díaz had his challenger, Francisco Madero, arrested and declared himself the winner. Madero escaped to Texas and called for a revolt. By May 1911 Díaz had resigned and left Mexico. The revolution did not stop there: in Morelos, south of the capital, Emiliano Zapata led villagers who wanted their fields back from the sugar estates.",
           "The Constitution of 1917 challenged the social order, not only the government: land and what lies beneath it belonged first to the nation, large estates could be broken up for villages, and workers got an eight-hour day and the right to strike. What kept going: generals ran the country, and the largest handouts of land came only in the 1930s."
         ],
@@ -965,11 +965,11 @@ window.BEHISTORICAL_TEACHING = {
         ],
         "land": [
           "Students fill the first two rows of their own chart, then check against the slide. The lit row, Mexico, is the one they have just heard.",
-          "Read the two rows down, not across. Under \"Kept going\" both say generals. Under \"Broke\" both dates come before 1914. The empty rows are named on purpose, so students can see where the story is going.",
+          "Read the two rows down, not across. Under \"Kept going\" both show men of the old world still holding power. Under \"Broke\" both dates come before 1914. The empty rows are named on purpose, so students can see where the story is going.",
           "Keep the chart open: it comes back full at the end of the lesson."
         ],
         "ask": "What is alike in the last column for China and Mexico?",
-        "listenFor": "Generals held the power afterward. The name of the government changed more than the way it ruled.",
+        "listenFor": "In both, most people still had little say in who ruled them. In China the emperor's own commander became president; in Mexico generals still ruled, as Díaz, himself a general, had.",
         "ap": "Learning objective A: internal and external factors, and change after 1900, in two states."
       }
     },
@@ -1063,7 +1063,7 @@ window.BEHISTORICAL_TEACHING = {
           "Britain ahead; Germany the main rival"
         ],
         "land": [
-          "The picture is an AI reconstruction, not a photograph: HMS Dreadnought on the building slip at Portsmouth in January 1906, a few weeks before its launch on 10 February, a bare steel hull inside wooden scaffolding. It is a scene, not evidence.",
+          "The picture is an AI reconstruction, not a photograph: HMS Dreadnought on the building slip at Portsmouth in January 1906, a few weeks before its launch on 10 February, an unfinished steel hull inside wooden scaffolding. It is a scene, not evidence.",
           "From 1898 Germany passed laws to build a fleet of battleships. Its leaders wanted a navy that would make Germany count as a world power. Britain depended on its navy to protect its islands, its trade and its empire. Dreadnought was faster than any battleship before it, with a main battery of big guns only, and it made older battleships out of date. Both countries raced to build more like it.",
           "Keep the numbers out of it. Counts of battleships by 1914 differ by source, so the slide says only that Britain stayed ahead."
         ],
@@ -1116,7 +1116,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         "land": [
           "The picture is an AI reconstruction, not a photograph: a new border post in the Balkan hills in 1913, after the Balkan Wars moved the borders, with a peasant family and an ox cart waiting to cross. It is a scene, not evidence.",
-          "Some quarrels over land were inside Europe. In 1871 Germany had taken Alsace-Lorraine, two border provinces, from France, and the French had not forgotten it. The hottest quarrel was in the Balkans, the mountainous southeast corner of Europe, where the Ottoman Empire had been losing land for a century (7.1).",
+          "Some quarrels over land were inside Europe. In 1871 Germany had taken Alsace and part of Lorraine from France, and the French had not forgotten it. The hottest quarrel was in the Balkans, the mountainous southeast corner of Europe, where the Ottoman Empire had been losing land for a century (7.1).",
           "Austria-Hungary had run Bosnia since 1878, and in 1908 it annexed it, making it officially part of the empire. Serbia, next door, wanted Bosnia's South Slavs in a bigger Serbia and was furious. Russia, Serbia's protector, had to back down when Germany stood by Austria-Hungary.",
           "In the Balkan Wars of 1912 and 1913, Serbia and its neighbors took almost all of the Ottomans' land in Europe, then fought each other over it. Serbia's territory nearly doubled. To Austria-Hungary, an empire of many peoples, a bigger and bolder Serbia looked like a danger to its own survival. And Russia did not want to back down a second time."
         ],
@@ -1381,7 +1381,7 @@ window.BEHISTORICAL_TEACHING = {
           "Set the scene first. On 28 June 1914 Gavrilo Princip, a member of Young Bosnia, shot Archduke Franz Ferdinand, the heir to Austria-Hungary's throne, and his wife Sophie in Sarajevo, in Bosnia. Austria-Hungary's leaders blamed Serbia and decided to punish it. First they asked Germany.",
           "The picture is an AI reconstruction, not a photograph: a foreign ministry telegraph room at night in July 1914, clerks at telegraph keys and an official reading a telegram. Decisions in 1914 traveled by telegram. It is a scene, not evidence.",
           "The words are the telegram's own, from the English translation of the German documents published in 1924 (Outbreak of the World War: German Documents Collected by Karl Kautsky, No. 15). The cut is marked. Germany's chancellor, Theobald von Bethmann Hollweg, sent it on 6 July to the German ambassador in Vienna, confirming what the Kaiser had told Austria-Hungary's ambassador the day before.",
-          "Read it in two halves. First: Serbia is Austria-Hungary's business, not Germany's. Second: Germany will \"faithfully stand by\" Austria-Hungary, as its alliance requires, without asking what Vienna plans. Historians call this the Blank Check, like a signed check with the amount left blank: Vienna could decide what to do about Serbia, knowing Germany would back it.",
+          "Read it in two halves. First: Serbia is Austria-Hungary's business, not Germany's. Second: Germany will \"faithfully stand by\" Austria-Hungary, as its alliance requires, without setting any limit. Historians call this the Blank Check, like a signed check with the amount left blank: Vienna could decide what to do about Serbia, knowing Germany would back it.",
           "Which cause is this? The web of promises: an alliance turned into backing for a decision the ally would make alone."
         ],
         "ask": "What does this telegram leave to Vienna, and what does it promise?",
@@ -1489,7 +1489,7 @@ window.BEHISTORICAL_TEACHING = {
       }
     },
     {
-      "phase": "world",
+      "phase": "worldwar",
       "kind": "scale-ladder",
       "eyebrow": "V · Five Weeks · A World War",
       "kc": "KC-6.2.IV.B.i",
@@ -1544,7 +1544,7 @@ window.BEHISTORICAL_TEACHING = {
           "label": "The bigger story",
           "name": "The First World War",
           "date": "1914 to 1918",
-          "text": "A total war: millions of soldiers, and whole economies run for the front."
+          "text": "Millions of soldiers at the front, and trains that carry men and shells before food."
         },
         "hits": [
           {
@@ -1585,7 +1585,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         "land": [
           "This slide does two jobs. It names a consequence of the war, which learning objective B asks for: four empires that lost it, or were broken by it, fell. And it models skill 4.B, contextualization: placing one event inside the bigger story that explains it.",
-          "The event: the tsar fell in 1917. The question that makes it a skill: why then, and not in 1905? In 1904 and 1905 Russia lost a war to Japan. In January 1905 troops fired on workers marching to the tsar's palace with a petition. Strikes and revolts spread, and Nicholas II agreed to an elected parliament but kept the final say. He survived because most of the army stayed loyal.",
+          "The event: the tsar fell in 1917. The question that makes it a skill: why then, and not in 1905? In 1904 and 1905 Russia lost a war to Japan. In January 1905 troops fired on workers marching to the tsar's palace with a petition. Strikes and revolts spread, and Nicholas II agreed to an elected parliament but kept the final say. He survived because most of the army still obeyed, though there were mutinies.",
           "By 1917 the troubles were the same: a tsar who ruled alone, peasants who wanted land. What was new was the war. Millions of soldiers had been killed, wounded or captured. Trains carried men and shells instead of food, and prices in the cities soared.",
           "How the war was fought is Topic 7.3. The peace is 7.5 and 7.6."
         ],
@@ -1634,7 +1634,7 @@ window.BEHISTORICAL_TEACHING = {
           "Soviet Union, end of 1922"
         ],
         "land": [
-          "The picture is an AI reconstruction, not a photograph: women in line outside a bakery in Petrograd near the end of the winter of 1917, before the marches began. It is a scene, not evidence.",
+          "The picture is an AI reconstruction, not a photograph: people of every age, most of them women, in line for bread in Petrograd near the end of the winter of 1917, before the marches began. It is a scene, not evidence.",
           "On 8 March 1917 (23 February by the calendar Russia still used) women workers in Petrograd marched for bread. Strikes spread, and soldiers sent to stop the crowds joined them. Within days Nicholas II gave up the throne, and three hundred years of Romanov rule were over. That revolution was not communist.",
           "A Provisional Government, meant to rule until an elected assembly could meet, kept Russia in the war and put off giving land to the peasants. Lenin's Bolsheviks promised \"Peace, Land, and Bread,\" and in November 1917 (October by the old calendar) they seized power. This is the Key Concept's \"eventually led to communist revolution.\"",
           "Afterward: peace with Germany in March 1918, years of civil war, and by the end of 1922 the Soviet Union. What kept going was the way of ruling: rulers no one could vote out, and a secret police."
@@ -1724,14 +1724,14 @@ window.BEHISTORICAL_TEACHING = {
               "Officers and students ==trained by reforms==",
               "Lost wars; the ==indemnity==",
               "==1912==: a republic",
-              "==Generals==; foreign special rights"
+              "The emperor's ==own commander== rules; foreign special rights"
             ]
           },
           {
             "name": "Díaz's Mexico",
             "cells": [
               "Villagers without land; a ==stolen election==",
-              "Foreign owners of railways, mines and oil",
+              "Foreign owners of mines and oil; foreign loans",
               "==1911==: Díaz resigns; revolution",
               "==Generals== rule; big land handouts wait until the 1930s"
             ]
@@ -1775,7 +1775,7 @@ window.BEHISTORICAL_TEACHING = {
           "The retelling slide: the students' own chart, finished. Show it, then hide it and have them redraw it from memory: four rows, the war across the middle, and as many cells as they can.",
           "The rows and columns are both objectives. Inside and outside are learning objective A's internal and external factors; Broke is the change; Kept going is the continuity. The band is learning objective B's causes, and the two rows under it are among its consequences.",
           "The cells stay short labels on purpose. Checkpoint 2 asks students to explain the links; the chart does not do that for them.",
-          "Myths, corrected from these rows. \"The war brought down the old empires\": the top two rows are above the band. \"One murder caused the war\": read the four causes in the band. \"Russia had one revolution\": tsar, then Bolsheviks. \"The new states were democracies\": read the last column. \"Mexico was an empire\": it was a republic run by one man. \"The alliances made the war automatic\": Italy stayed out in 1914, and every step was a choice."
+          "Myths, corrected from these rows. \"The war brought down all four old orders\": the top two rows are above the band. \"One murder caused the war\": read the four causes in the band. \"Russia had one revolution\": tsar, then Bolsheviks. \"The new states were democracies\": read the last column. \"Mexico was an empire\": it was a republic run by one man. \"The alliances made the war automatic\": Italy stayed out in 1914, and every step was a choice."
         ],
         "ask": "Cover the middle band. Which two rows still make sense without it, and which two do not?",
         "listenFor": "China and Mexico still make sense. Russia and the Ottomans need the war to explain why they fell when they did."
@@ -1790,13 +1790,16 @@ window.BEHISTORICAL_TEACHING = {
       "template": {
         "frame": "In ___, pressure from inside, such as ___, and pressure from outside, such as ___, broke the old order. Afterward ___ changed, but ___ kept going.",
         "words": [
-          "China",
-          "Mexico",
-          "Russia",
-          "the Ottomans",
+          "the indemnity",
+          "foreign owners",
+          "the world war",
+          "foreign debt",
           "reforms",
           "land",
-          "debt",
+          "the emperor",
+          "the dictator",
+          "the tsar",
+          "the sultan",
           "generals"
         ],
         "prompt": "Fill it in from memory. Use your chart only to check."
@@ -1810,7 +1813,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         "land": [
           "Learning objective A: \"Explain how internal and external factors contributed to change in various states after 1900.\" The frame asks for both kinds of factor and for the topic's reasoning move, Continuity and Change.",
-          "A strong version: In China, pressure from inside, such as officers and students trained by the court's own reforms, and pressure from outside, such as lost wars and the indemnity, broke the old order. Afterward the emperor was gone, but generals held the power."
+          "A strong version: In China, pressure from inside, such as officers and students trained by the court's own reforms, and pressure from outside, such as lost wars and the indemnity, broke the old order. Afterward the emperor was gone, but his own army commander held the power."
         ],
         "ask": "Which blank is hardest to fill?",
         "listenFor": "Usually the last one. The change is easy to see; the continuity takes thought."
@@ -1903,7 +1906,7 @@ window.BEHISTORICAL_TEACHING = {
       "kind": "frame-subtitle",
       "eyebrow": "The Hand-off",
       "title": "Two old orders broke. Rivals went to war. The war finished two more. Much kept going.",
-      "subtitle": "Ankara, late October 1923: a new republic, led by officers of the old empire. Next, Topic 7.3: the powers had expected a short war. How do you fight a war that uses up a whole society?",
+      "subtitle": "Ankara, late October 1923: a new republic, led by officers of the old empire. Next, Topic 7.3: many people had hoped for a short war. How do you fight a war that uses up a whole society?",
       "template": {},
       "notes": {
         "minutes": 2,
@@ -1915,12 +1918,12 @@ window.BEHISTORICAL_TEACHING = {
         ],
         "land": [
           "Land the spine, one sentence at a time, and have students point to the part of their chart that proves each one.",
-          "The picture is an AI reconstruction, not a photograph: townspeople outside the building where Turkey's Grand National Assembly met, in Ankara, in the last days of October 1923. The Republic was declared there on 29 October. The real building stands today as a museum; this drawing leaves out details of its entrance. It is a scene, not evidence.",
+          "The picture is an AI reconstruction, not a photograph: townspeople in a street of old Ankara, in the last days of October 1923. The Republic was declared in the town on 29 October, in the Assembly's building, which the picture does not show. It is a scene, not evidence.",
           "It holds both halves of the last sentence: a new state where an empire had been, led by Mustafa Kemal, a man the old empire had trained.",
           "Leave the 7.3 question open; do not answer it."
         ],
         "ask": "Say both topics in one sentence, with one example.",
-        "listenFor": "The spine with a real case: China or Mexico before the war, one of the four causes, Russia or the Ottomans after it."
+        "listenFor": "The spine with a real case: China or Mexico before the war, one of the four causes, Russia during it or the Ottomans after it."
       }
     }
   ]

@@ -148,7 +148,7 @@
       cardDesc: "The steps from Sarajevo to a world war, how the war helped break one more empire, and what changed and what kept going.",
       learningTargets: [lesson.learningTargets[2].target],
       successCriteria: [lesson.successCriteria[2].criteria],
-      prompt: "Explain how one murder led to a world war, and what the war helped bring down. (1) Connect the murder in Sarajevo to a world war in three steps. For each step, name a leader or government, the decision it made, and which of the four causes was at work. (2) Choose the Russian OR the Ottoman Empire. Explain how World War I helped break it, and name one trouble it already had before the war. (3) For the empire you chose, name one important thing that changed and one important thing that kept going, with a specific fact for each.",
+      prompt: "Explain how one murder led to a world war, and what the war helped bring down. (1) Connect the murder in Sarajevo to a world war in three steps. For each step, name a leader or government and the decision it made, and explain how that decision pushed the next government to act. Then name one of the four causes and say where you see it in your chain. (2) Choose the Russian OR the Ottoman Empire. Explain how World War I helped break it, and name one trouble it already had before the war. (3) For the empire you chose, name one important thing that changed and one important thing that kept going, with a specific fact for each.",
       responseType: "Checkpoint 2",
       skill: "Causation",
       terms: [
@@ -178,7 +178,7 @@
         "kept going"
       ],
       focus: [
-        "Connect the murder to a world war in three steps, each with a decision and a cause.",
+        "Connect the murder to a world war in three steps, say how each decision pushed the next one, and name one cause at work.",
         "Explain how the war helped break the empire you chose.",
         "Name one trouble that empire already had before the war.",
         "Name one change and one thing that kept going, with a fact for each."
@@ -211,21 +211,21 @@
       ],
       alt: "A printed plate of the Mexican Constitution of 1917: Article 27: The ownership of lands and waters ... is vested originally in the Nation ... necessary measures shall be taken to divide large landed estates ... Article 123: Eight hours shall be the maximum limit of a day's work.",
       caption: "Lines from Articles 27 and 123, in the English translation by H. N. Branch published in The Mexican Review, Washington, D.C., March 1917. An ellipsis marks words left out.",
-      prompt: "NOTICE who comes first in Article 27, the Nation or private owners, and what Article 123 gives workers. INFER which problems from Díaz's Mexico these lines were meant to answer. What can a constitution not tell you about whether its promises were carried out?"
+      prompt: "NOTICE who Article 27 says first owns the land and water, what it says about large estates, and what Article 123 gives workers. INFER which problems from Díaz's Mexico these lines were meant to answer. What can a constitution not tell you about whether its promises were carried out?"
     },
     {
       title: "The Balkans after the Balkan Wars, about 1914",
       url: "../assets/images/commons/pre-world-war-i-map-of-the-balkan-peninsula-showing-the-borders-after-826663.jpg",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:Pre-World_War_I_map_of_the_Balkan_peninsula_showing_the_borders_after_the_treaty_of_Treaty_of_Bucharest_in_1913.jpg",
-      caption: "Les Balkans, a Belgian wall map (second edition, Perin, Brussels, about 1914) showing the borders set by the Treaty of Bucharest in 1913. The names are in French: Serbie is Serbia, Bulgarie Bulgaria, Roumanie Romania, Grèce Greece, Albanie Albania, Turquie the Ottoman Empire. Public domain.",
+      caption: "Les Balkans, a Belgian wall map (second edition, Perin, Brussels, about 1914) showing the borders set by the Treaty of Bucharest in 1913. The names are in French: Serbie is Serbia, Bulgarie Bulgaria, Roumanie Romania, Grèce Greece, Albanie Albania, Turquie the Ottoman Empire. Hongrie (Hungary) and Bosnie (Bosnia), top left, belonged to Austria-Hungary. Public domain.",
       prompt: "NOTICE how little land in Europe the Ottoman Empire (Turquie) still holds, and how far south Serbia (Serbie) now reaches. INFER why a bigger Serbia alarmed Austria-Hungary, its neighbor to the north and west. What does this map show about the regional conflict that a map of the alliances leaves out?",
-      alt: "A colored wall map of the Balkan peninsula with French labels. Serbia, Greece, Bulgaria, Romania, Montenegro and Albania are each a different color, and the Ottoman Empire, labeled Turquie, holds only a small corner of Europe near Istanbul."
+      alt: "A colored wall map of the Balkan peninsula with French labels. Serbia is in the middle, Austria-Hungary's lands, labeled Hongrie and Bosnie, are at the top left, and the Ottoman Empire, labeled Turquie, holds only a small corner of Europe near Istanbul."
     },
     {
       title: "Der Stänker (The Troublemaker), 1914",
       url: "../assets/images/commons/kladderadatsch-1914-der-stanker-e4941e.png",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:Kladderadatsch_1914_Der_St%C3%A4nker.png",
-      caption: "A five-panel caricature by Willibald Krain in the Berlin satirical weekly Kladderadatsch, 9 August 1914, drawn for German readers in the first week of the war. The captions, translated from the German: panels 1 and 2, \"The neighbors (every five minutes): This really cannot go on any longer!\"; panel 3, \"Austria: Pull the knife out at once!\"; panel 4, \"(The Russian suddenly turns out the light)\"; panel 5, \"Everyone shouts at once, full of misunderstanding: Out with the knife! At the noise a new guest comes running.\" German readers would have recognized the small troublemaker as Serbia. A cartoon takes a side; it is not a record of what happened.",
+      caption: "A five-panel caricature by Willibald Krain in the Berlin satirical weekly Kladderadatsch, 9 August 1914, drawn for German readers in the second week of the war. The captions, translated from the German: panels 1 and 2, \"The neighbors (every five minutes): This really cannot go on any longer!\"; panel 3, \"Austria: Pull the knife out at once!\"; panel 4, \"(The Russian suddenly turns out the light)\"; panel 5, \"Everyone shouts at once, full of misunderstanding: Out with the knife! At the noise a new guest comes running.\" German readers would have recognized the small troublemaker as Serbia. A cartoon takes a side; it is not a record of what happened.",
       prompt: "NOTICE what the small troublemaker (Serbia) does at the table, what happens to the Austrian soldier, and what the Russian does in panel 4. INFER what German readers in August 1914 were meant to believe about who started the war and who made it spread. What can a cartoon like this show about nationalism, and what can it not show about the decisions made in July?",
       alt: "A cartoon in five panels. A small man makes trouble at a tavern table, stabs an Austrian soldier, and a Russian turns out the light. In the last panel everyone is fighting."
     },

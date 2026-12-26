@@ -60,11 +60,11 @@ model answers (AndersonLogic-OS); **Pic** the five new recreations.
 | In 1914 Japan attacked Germany's base at Qingdao, in China: two of the eight, now enemies | F10, LD (BeSurreal), Deck | 7.2 ledger (Japan's declaration, 23 August; Qingdao taken 7 November 1914). | VERIFIED |
 | After 1912 the boy who had been emperor kept living in the Forbidden City; he was put out in November 1924 | LD (BeSurreal) | Wikipedia, "Articles of Favourable Treatment of the Great Qing Emperor after His Abdication" and "Puyi": he kept his title and lived in the Inner Court until Feng Yuxiang expelled him on 5 November 1924. | VERIFIED |
 | The Ottoman retreat from the Balkans opened the quarrel in which the war began | F10, LD, Deck | 7.2 ledger (Bosnia 1878 and 1908; the Balkan Wars) read with 7.1's (nearly all European land lost, 1912 to 1913). Clark, *The Sleepwalkers*, ch. 5, treats the Italian war in Libya and the Balkan Wars as the opening of the road to 1914. Said as "opened a quarrel", never as the cause of the war. | VERIFIED |
-| Picture: HMS Dreadnought on the building slip at Portsmouth, January 1906, a bare hull in wooden scaffolding (launched 10 February 1906) | Deck, Pic | Keel laid 2 October 1905, launched 10 February 1906 by Edward VII; a photograph of 30 December 1905 shows the hull in timber scaffolding (Wikipedia, "HMS Dreadnought (1906)"; Portsmouth dockyard histories). No worker count or hours are stated. | VERIFIED |
-| Picture: a farming family of Morelos in white cotton and straw hats beside a cane field and sugar estate (a purple jacaranda, a tree common in Mexico only later, was recolored green) | Deck, Pic | H. A. Mejía García, "Zapatistas ¿harapientos y de huaraches?", *Revista BiCentenario*: most of the rural people of Morelos wore *calzones* and *cotones de manta* (coarse cotton), "guaraches" and palm sombreros; some Zapatistas dressed better. Morelos as a state of sugar estates: Womack, *Zapata and the Mexican Revolution* (1968). | VERIFIED |
-| Picture: a bread line in Petrograd in the last weeks of winter, 1917: women in headscarves, long coats, long skirts and felt boots, old snow in the street | Deck, Pic | Bread was short in the capital in February and early March 1917 and women queued for hours (Hasegawa, *The February Revolution: Petrograd, 1917*). The slide dates the line to the winter, and the march to March 1917; the picture is not of the march. | VERIFIED |
-| Picture: Ankara, late October 1923: a two-storey stone building like the first Assembly building, townspeople in fezzes and lambskin caps, the citadel above | Deck, Pic | The Assembly met in a two-storey building of Ankara andesite from 23 April 1920 to 15 October 1924 (War of Independence Museum, Ankara). Fezzes were worn until the hat law of 1925. The picture leaves out the real entrance, so the slide does not name the building. | NARROWED |
-| Picture: the Forbidden City, summer 1900: a palace hall, weeds in the courtyard, two servants sweeping | Deck, Pic | Yellow-tiled double roof and marble terraces as in the outer and inner court halls; the slide names the palace, not a hall. | NARROWED |
+| Picture: HMS Dreadnought on the building slip at Portsmouth, January 1906, an unfinished hull in wooden scaffolding, shipbuilders at work (launched 10 February 1906) | Deck, Pic | Keel laid 2 October 1905, launched 10 February 1906 by Edward VII; a photograph of 30 December 1905 shows the hull in timber scaffolding (Wikipedia, "HMS Dreadnought (1906)"; Portsmouth dockyard histories). No worker count or hours are stated. | VERIFIED |
+| Picture: a farming family of Morelos in white cotton, straw hats and a blue rebozo, on a road between cane fields, with a working sugar mill | Deck, Pic | H. A. Mejía García, "Zapatistas ¿harapientos y de huaraches?", *Revista BiCentenario*: most of the rural people of Morelos wore *calzones* and *cotones de manta* (coarse cotton), "guaraches" and palm sombreros; some Zapatistas dressed better. Morelos as a state of sugar estates: Womack, *Zapata and the Mexican Revolution* (1968). | VERIFIED |
+| Picture: a bread line in Petrograd in the last weeks of winter, 1917: ten people of different ages, most of them women, old snow in the street | Deck, Pic | Bread was short in the capital in February and early March 1917 and women queued for hours (Hasegawa, *The February Revolution: Petrograd, 1917*). The slide dates the line to the winter, and the march to March 1917; the picture is not of the march. | VERIFIED |
+| Picture: a street in old Ankara, October 1923: a farmer in a wrapped cap, a clerk in a fez, two women in headscarves, a carter | Deck, Pic | Fezzes were worn until the hat law of 1925. The Republic was declared in the Assembly's building on 29 October 1923 (War of Independence Museum, Ankara); the picture does not show that building and the notes say so. | NARROWED |
+| Picture: the Forbidden City, about 1900: a palace hall on three marble terraces, weeds in the courtyard, an old servant sweeping and a younger one carrying buckets, both with queues | Deck, Pic | Three-tier marble base and double-eaved hall as in the outer court (Palace Museum, Beijing); the hall is not drawn exactly and the notes say so. | NARROWED |
 
 | Skill Builder: heads of state murdered without a world war: the president of France (1894), the king of Italy (1900), the president of the United States (1901), the king of Greece (1913) | RC | Carnot, 24 June 1894; Umberto I, 29 July 1900; McKinley, shot 6 September 1901; George I of Greece, 18 March 1913. Standard chronology. | VERIFIED |
 | Two months' fighting at Qingdao ended with its surrender on 7 November 1914 | LD (BeSurreal), RC (map key) | 7.2 ledger. | VERIFIED |
@@ -72,4 +72,47 @@ model answers (AndersonLogic-OS); **Pic** the five new recreations.
 
 ## Review findings
 
-Filled in by the Phase 9C reviewer loop.
+Two fresh reviewers per pass read a rendered packet, not the build. H = history, P = page truth,
+readability, CED and ownership.
+
+### Pass 1, 2026-12-25 (31 findings: 30 fixed, 1 rejected)
+
+| # | Finding | Disposition |
+|---|---|---|
+| P1 | Primary Source A's answer was printed in the First & 10 | FIXED: students copy the document's words and restate them |
+| P2 | The five-weeks slide projected a finished answer to Checkpoint 2, part 1 | FIXED: the task now asks how each decision pushed the next government to act, which the slide does not give |
+| P3 | The Constitution card's prompt pointed at words not in the excerpt | FIXED |
+| P4 | The map question could not be answered from the map | FIXED: students read the Sarajevo note first |
+| P5 | Checkpoint 1 showed a target it did not assess (the murder of 1914) | FIXED: Target 2 ends at how each cause raised the danger of war; the murder moved to Target 3 |
+| P6 | A checkpoint choice can skip Mexico's crisis or Russia's communist revolution | REJECTED: a choice samples a target; both are taught to every student in the reading, the cards, the slides and the chart |
+| P7 | The slide 23 word bank could not fill the frame | FIXED: new bank |
+| P8 | A myth callout treated Mexico as an old empire | FIXED in the reading and the deck: "all four old orders" |
+| P9 | The Balkan map card did not say which land was Austria-Hungary, and its alt text was wrong | FIXED: Hongrie and Bosnie explained; alt text corrected |
+| P10 | First & 10 question 1 had almost no outside pressure for Mexico to find | FIXED: the reading now says foreign companies owned much of the mines and oil |
+| P11 | "Total war", a Topic 7.3 idea, on the context slide | FIXED: removed |
+| H1 | The Ankara building did not look like the Assembly's building | FIXED: new picture, a street; the notes say the building is not shown |
+| H2 | The Petrograd street lamps and signs were wrong for 1917 | FIXED: new picture |
+| H3 | China's rule by generals was called a continuity; it was a change | FIXED on every surface: the continuity is the emperor's own commander, his officials and the foreign special rights |
+| H4 | Notes said Russia fell after the war | FIXED: two before, one during it (1917), one after it (1922 to 1923) |
+| H5 | Foreign owners of Mexico's railways: the government held most of the main lines by 1909 | FIXED: foreign companies owned much of the mines and oil; foreign money built the railways |
+| H6 | "The powers expected a short war" | FIXED: many people hoped for a short war |
+| H7 | The *Dreadnought* was described as bare steel | FIXED: "unfinished", and a new picture |
+| H8 | The Forbidden City's terraces, queues and name board | FIXED: new picture, corrected by hand; notes say the hall is not drawn exactly |
+| H9 | The Morelos mill was drawn as a ruin | FIXED: new picture of a working mill |
+| H10 | Britain "answered" Germany with the *Dreadnought* | FIXED: Britain launched it in 1906 |
+| H11 | In 1905 "the army stayed loyal" ignores the mutinies | FIXED: enough soldiers obeyed the tsar |
+| H12 | The Republic of China was proclaimed on 1 January 1912, before the abdication | FIXED: 12 February is the last emperor stepping down |
+| H13 | The preflight miscounted the borrowed AI scenes | FIXED: three |
+| H14 | The New Army was begun after 1895, not in 1901 | FIXED: expanded from 1901 |
+| H15 | The reforms did not train the provincial leaders | FIXED: the assemblies gave them a voice |
+| H16 | The Blank Check "without asking what Vienna plans" | FIXED: "without setting any limit" |
+| H17 | "Four new states" on the timeline | FIXED: three new states and a new constitution |
+| H18 | The Balkan map card's alt text (same as P9) | FIXED |
+| H19 | The *Kladderadatsch* cartoon (9 August 1914) is from the second week of the war | FIXED here; the same caption on the 7.2 page is an adjacent finding |
+| H20 | Germany took Alsace and part of Lorraine | FIXED |
+
+The packet itself had missed slides 18 to 26: the capture script pressed the arrow key once per slide, so
+click-to-reveal steps used up its shots. The script was fixed, and pass 2 reads all 26 slides.
+
+The reviewer also asked for the wording of Kautsky No. 15 to be checked: the archive.org text of the
+1924 edition reads "can not interfere" and "Emperor Franz Joseph", as quoted.
