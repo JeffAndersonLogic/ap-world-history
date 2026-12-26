@@ -283,7 +283,7 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       "id": "question",
-      "label": "Who is in control: of what people buy and sell, and of whose land?",
+      "label": "Who controls what people buy and sell? And who rules whose land?",
       "minutes": 1,
       "slide": 3,
       "range": "4-5",
@@ -612,7 +612,7 @@ window.BEHISTORICAL_TEACHING = {
       "phase": "question",
       "kind": "frame-subtitle",
       "eyebrow": "The Question",
-      "title": "Who is in control: of what people buy and sell, and of whose land?",
+      "title": "Who controls what people buy and sell? And who rules whose land?",
       "subtitle": "The coast of western India, spring 1930. These villagers are making salt. That is a crime.",
       "notes": {
         "minutes": 1,
@@ -665,8 +665,7 @@ window.BEHISTORICAL_TEACHING = {
           },
           {
             "label": "VII",
-            "text": "1939: what changed?",
-            "key": true
+            "text": "1939: what changed?"
           }
         ],
         "thenLabel": "Then",
@@ -824,20 +823,20 @@ window.BEHISTORICAL_TEACHING = {
         "steps": [
           {
             "label": "Loans slow",
-            "text": "American banks lend less abroad, above all to **Germany**"
+            "text": "American banks lend less abroad, above all to Germany"
           },
           {
             "label": "October 1929",
-            "text": "Prices **collapse** on the New York stock market"
+            "text": "Prices collapse on the New York stock market"
           },
           {
             "label": "Banks fail",
             "key": true,
-            "text": "About **9,000** American banks fail or close, and lending dries up"
+            "text": "About 9,000 American banks fail or close, and lending dries up"
           },
           {
             "label": "Trade shrinks",
-            "text": "Countries **tax each other's goods**; world trade falls by about **two-thirds** in value"
+            "text": "Countries tax each other's goods; world trade falls by about two-thirds in value"
           },
           {
             "label": "Work disappears",
@@ -990,7 +989,7 @@ window.BEHISTORICAL_TEACHING = {
           {
             "label": "1935",
             "key": true,
-            "text": "**Social Security**: pensions for old age. At first farm and house workers are left out."
+            "text": "**Social Security** pensions. Farm and house workers are left out at first."
           }
         ]
       },
@@ -1139,7 +1138,7 @@ window.BEHISTORICAL_TEACHING = {
           {
             "label": "Who gained",
             "left": "Village families, who farm it together or in plots",
-            "right": "Oil workers, and the **Mexican state**"
+            "right": "The **Mexican state**, which now runs the oil"
           }
         ]
       },
@@ -1297,7 +1296,7 @@ window.BEHISTORICAL_TEACHING = {
           {
             "label": "1932 to 1933",
             "key": true,
-            "text": "The state takes so much grain that people **starve**. Some is still sold abroad."
+            "text": "The state takes so much grain that people **starve**."
           }
         ]
       },
@@ -1366,12 +1365,12 @@ window.BEHISTORICAL_TEACHING = {
             "nodes": [
               {
                 "id": "JPN",
-                "x": 68,
-                "y": 62
+                "x": 80,
+                "y": 64
               },
               {
                 "id": "KOR",
-                "x": 46,
+                "x": 42,
                 "y": 56
               }
             ],
@@ -1388,8 +1387,8 @@ window.BEHISTORICAL_TEACHING = {
             "nodes": [
               {
                 "id": "USA",
-                "x": 88,
-                "y": 28
+                "x": 86,
+                "y": 20
               }
             ],
             "links": [
@@ -1406,13 +1405,13 @@ window.BEHISTORICAL_TEACHING = {
             "nodes": [
               {
                 "id": "MAN",
-                "x": 40,
-                "y": 20
+                "x": 38,
+                "y": 18
               },
               {
                 "id": "CHN",
-                "x": 16,
-                "y": 56
+                "x": 13,
+                "y": 44
               }
             ],
             "links": [
@@ -1429,8 +1428,8 @@ window.BEHISTORICAL_TEACHING = {
             "nodes": [
               {
                 "id": "LoN",
-                "x": 22,
-                "y": 90
+                "x": 28,
+                "y": 88
               }
             ],
             "links": [
@@ -1570,6 +1569,7 @@ window.BEHISTORICAL_TEACHING = {
       "kc": "KC-6.2.I.B",
       "title": "A veteran of France's war speaks.",
       "template": {
+        "side": "right",
         "quote": "It is a lie that slavery has been abolished. It has only been modernized.",
         "who": "Lamine Senghor, a veteran from Senegal, to a congress against colonial rule",
         "when": "Brussels, February 1927 · English translation, 1927",
@@ -1604,7 +1604,7 @@ window.BEHISTORICAL_TEACHING = {
         "left": {
           "name": "Lomé, January 1933",
           "items": [
-            "The Depression cuts the governor's income, so he **raises taxes**",
+            "In the Depression the governor **raises taxes**",
             "**Market women** lead thousands through the streets",
             "The new taxes are **suspended**"
           ]
@@ -1613,7 +1613,8 @@ window.BEHISTORICAL_TEACHING = {
           "name": "Thiès, September 1938",
           "items": [
             "**Railway workers** strike for better pay",
-            "Soldiers shoot **six** of them dead"
+            "Soldiers shoot **six** of them dead",
+            "About 90 more are wounded"
           ]
         }
       },

@@ -32,7 +32,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
     {
       "kind": "frame-subtitle",
       "eyebrow": "The Question",
-      "title": "Who is in control: of what people buy and sell, and of whose land?",
+      "title": "Who controls what people buy and sell? And who rules whose land?",
       "subtitle": "The coast of western India, spring 1930. These villagers are making salt. That is a crime.",
       "template": {
         "visual": {
@@ -76,8 +76,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "VII",
-            "text": "1939: what changed?",
-            "key": true
+            "text": "1939: what changed?"
           }
         ],
         "thenLabel": "Then",
@@ -162,20 +161,20 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "steps": [
           {
             "label": "Loans slow",
-            "text": "American banks lend less abroad, above all to **Germany**"
+            "text": "American banks lend less abroad, above all to Germany"
           },
           {
             "label": "October 1929",
-            "text": "Prices **collapse** on the New York stock market"
+            "text": "Prices collapse on the New York stock market"
           },
           {
             "label": "Banks fail",
             "key": true,
-            "text": "About **9,000** American banks fail or close, and lending dries up"
+            "text": "About 9,000 American banks fail or close, and lending dries up"
           },
           {
             "label": "Trade shrinks",
-            "text": "Countries **tax each other's goods**; world trade falls by about **two-thirds** in value"
+            "text": "Countries tax each other's goods; world trade falls by about two-thirds in value"
           },
           {
             "label": "Work disappears",
@@ -274,7 +273,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "label": "1935",
             "key": true,
-            "text": "**Social Security**: pensions for old age. At first farm and house workers are left out."
+            "text": "**Social Security** pensions. Farm and house workers are left out at first."
           }
         ],
         "visual": {
@@ -378,14 +377,14 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "label": "Who gained",
             "left": "Village families, who farm it together or in plots",
-            "right": "Oil workers, and the **Mexican state**"
+            "right": "The **Mexican state**, which now runs the oil"
           }
         ],
         "visual": {
           "ai": true,
           "url": "../assets/images/topics/7-45/bellas-artes-gifts-1938.jpg",
           "alt": "A historical reconstruction, AI-generated: people line up with gifts inside the Palace of Fine Arts in Mexico City on 12 April 1938: an old woman in a dark blue shawl holds a hen, a woman in a gray suit and small hat takes off a ring, a farmer in white cotton stands by a sack of corn, and a woman in a flowered dress holds a copper pot, while a clerk with glasses writes in a big book at a desk",
-          "position": "50% 45%"
+          "position": "50% 34%"
         }
       }
     },
@@ -491,7 +490,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "label": "1932 to 1933",
             "key": true,
-            "text": "The state takes so much grain that people **starve**. Some is still sold abroad."
+            "text": "The state takes so much grain that people **starve**."
           }
         ],
         "visual": {
@@ -546,12 +545,12 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "nodes": [
               {
                 "id": "JPN",
-                "x": 68,
-                "y": 62
+                "x": 80,
+                "y": 64
               },
               {
                 "id": "KOR",
-                "x": 46,
+                "x": 42,
                 "y": 56
               }
             ],
@@ -568,8 +567,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "nodes": [
               {
                 "id": "USA",
-                "x": 88,
-                "y": 28
+                "x": 86,
+                "y": 20
               }
             ],
             "links": [
@@ -586,13 +585,13 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "nodes": [
               {
                 "id": "MAN",
-                "x": 40,
-                "y": 20
+                "x": 38,
+                "y": 18
               },
               {
                 "id": "CHN",
-                "x": 16,
-                "y": 56
+                "x": 13,
+                "y": 44
               }
             ],
             "links": [
@@ -609,8 +608,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "nodes": [
               {
                 "id": "LoN",
-                "x": 22,
-                "y": 90
+                "x": 28,
+                "y": 88
               }
             ],
             "links": [
@@ -698,6 +697,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "title": "A veteran of France's war speaks.",
       "kc": "KC-6.2.I.B",
       "template": {
+        "side": "right",
         "quote": "It is a lie that slavery has been abolished. It has only been modernized.",
         "who": "Lamine Senghor, a veteran from Senegal, to a congress against colonial rule",
         "when": "Brussels, February 1927 · English translation, 1927",
@@ -720,7 +720,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "left": {
           "name": "Lomé, January 1933",
           "items": [
-            "The Depression cuts the governor's income, so he **raises taxes**",
+            "In the Depression the governor **raises taxes**",
             "**Market women** lead thousands through the streets",
             "The new taxes are **suspended**"
           ],
@@ -735,7 +735,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "name": "Thiès, September 1938",
           "items": [
             "**Railway workers** strike for better pay",
-            "Soldiers shoot **six** of them dead"
+            "Soldiers shoot **six** of them dead",
+            "About 90 more are wounded"
           ],
           "visual": {
             "ai": true,

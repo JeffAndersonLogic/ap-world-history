@@ -67,6 +67,14 @@ model answers (AndersonLogic-OS); **Pic** the new recreations.
 | Lomé, January 1933: higher taxes on market women in the Depression; protest of thousands, most of them women; the increases suspended | F10, LD, Deck, Pic | Lawrance, *African Studies Review*, abstract; African Feminist Forum: 3,000 to 5,000 people, 80 per cent women. Troops came afterward and people were killed in February; the notes say so and the count is disputed. | NARROWED |
 | Thiès, late September 1938: railway workers struck for better pay; soldiers shot six dead | F10, LD, Deck, Pic | Lescanne: "Les 6 morts et les 90 blessés du 27 septembre". Sources differ by a day, so only the month is printed. | NARROWED |
 | In 1939 most of the colonies of 1919 were still under imperial rule; exceptions include Egypt (1922, with limits) and Iraq (1932, with British bases) | F10, LD, Deck, RC, Map | Standard chronology; Hansard, 28 February 1922. | VERIFIED |
+| Slide notes only: Taiwan ruled by Japan from 1895 and Korea from 1910; raw silk Japan's largest export; Manchuria wanted for soybeans, coal and iron and as a guard against the Soviet Union | Deck | Unit 6 ledgers (Taiwan, Korea); University of Tokyo lecture CEHJ-9 ("the largest exporting item"); cmcarchive.org, "Mukden Incident". | VERIFIED |
+| Slide notes only: Senghor died in November 1927; France ended slavery in its colonies in 1848; colonial governments still forced people to work on roads and railways | Deck | Murphy, Strathprints 71856 (died 25 November 1927); standard chronology (decree of 27 April 1848; forced labor ended in 1946). | VERIFIED |
+| Mexico's Constitution of 1917, Article 27: estates can be divided, and what is under the ground belongs to the nation | Deck | 7.1 and 7.12 ledgers; Article 27, text. | VERIFIED |
+| Mussolini in power since 1922, before the crash | Deck | Standard chronology. | VERIFIED |
+| Volta Redonda steelworks under construction, 1940s | Deck | Arquivo Nacional file; its page date (30 April 1941) looks too early for a nearly finished furnace, so "1940s". | NARROWED |
+| Kharkiv food market, 1933, photograph by Alexander Wienerberger, an Austrian engineer | Deck | Commons file "Abb. 6"; Wienerberger's own numbered plates. | VERIFIED |
+| Thiès: about 90 wounded | Deck | Lescanne: "Les 6 morts et les 90 blessés du 27 septembre". | VERIFIED |
+| Italian corporations poster: the museum's file says 1931, but it lists 22 corporations set up in 1934 | Evidence Lab | Read from the full-size file; *Foreign Affairs*, July 1935. "Probably printed then or later" is our reading and is worded as one. | NARROWED |
 
 ## Review findings
 
