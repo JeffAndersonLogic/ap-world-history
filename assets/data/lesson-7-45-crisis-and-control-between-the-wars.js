@@ -83,7 +83,6 @@ window.BEHISTORICAL_LESSON = {
       theme: "Economic Systems",
       text: "Following World War I and the onset of the Great Depression, governments began to take a more active role in economic life.",
       illustrativeExamples: [
-        "Government intervention in the economy:",
         "The New Deal",
         "The fascist corporatist economy",
         "Governments with strong popular support in Brazil and Mexico"
@@ -92,7 +91,7 @@ window.BEHISTORICAL_LESSON = {
     {
       code: "KC-6.3.I.A.i",
       theme: "Economic Systems",
-      text: "In the Soviet Union, the government controlled the national economy through the Five-Year Plans, often implementing repressive policies, with negative repercussions for the population.",
+      text: "In the Soviet Union, the government controlled the national economy through the Five Year Plans, often implementing repressive policies, with negative repercussions for the population.",
       illustrativeExamples: []
     },
     {
@@ -106,10 +105,8 @@ window.BEHISTORICAL_LESSON = {
       theme: "Governance",
       text: "Between the two world wars, Western and Japanese imperial states predominantly maintained control over colonial holdings; in some cases, they gained additional territories through conquest or treaty settlement and in other cases faced anti-imperial resistance.",
       illustrativeExamples: [
-        "Territorial gains:",
         "Transfer of former German colonies to Great Britain and France under the system of League of Nations mandates",
-        "Manchukuo / Greater East Asia Co-Prosperity Sphere",
-        "Anti-imperial resistance:",
+        "Manchukuo/Greater East Asia Co-Prosperity Sphere",
         "Indian National Congress",
         "West African resistance (strikes/congresses) to French rule"
       ]
