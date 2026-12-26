@@ -145,7 +145,7 @@ lesson.checkpoints = [
   },
   {
     title: "Checkpoint 2: How They Fought It",
-    subtitle: "Checks Learning Targets 2 and 3, Success Criteria 2 and 3, and Unit 7 Learning Objective G: similarities and differences in how governments conducted war.",
+    subtitle: "Checks Learning Targets 2 and 3, Success Criteria 2 and 3, and Unit 7 Learning Objectives F and G: the consequences of World War II, and similarities and differences in how governments conducted war.",
     cardDesc: "A democracy and a totalitarian state compared, the colonies, the new weapons, and what came after.",
     learningTargets: [lesson.learningTargets[1].target, lesson.learningTargets[2].target],
     successCriteria: [lesson.successCriteria[1].criteria, lesson.successCriteria[2].criteria],

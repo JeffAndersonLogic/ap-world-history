@@ -50,7 +50,7 @@ window.BEHISTORICAL_LESSON = {
     },
     {
       target: "I can explain how new weapons and new ways of fighting raised the number of dead, and name what came after the war.",
-      kc: "KC-6.1.III.C.ii; Unit 7: Learning Objective F",
+      kc: "KC-6.1.III.C.ii; Unit 7: Learning Objectives F and G",
       theme: "Technology and Innovation"
     }
   ],
@@ -67,7 +67,7 @@ window.BEHISTORICAL_LESSON = {
     },
     {
       criteria: "I can explain how fire-bombing, the atomic bomb and the idea of total war led to more deaths, most of them civilian, and explain one consequence of the war.",
-      kc: "KC-6.1.III.C.ii; Unit 7: Learning Objective F",
+      kc: "KC-6.1.III.C.ii; Unit 7: Learning Objectives F and G",
       theme: "Technology and Innovation"
     }
   ],
