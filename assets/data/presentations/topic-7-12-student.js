@@ -619,9 +619,9 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "question": "What does Germany **leave to Austria-Hungary**, and what does it **promise**?",
         "visual": {
           "ai": true,
-          "url": "../assets/images/topics/7-2/foreign-ministry-telegraph-1914.jpg",
-          "alt": "A historical reconstruction, AI-generated: a government telegraph room at night in July 1914: under green-shaded desk lamps, two clerks in waistcoats work brass telegraph keys and a printing telegraph with a paper tape, while an official in a dark frock coat reads a telegram form, with a wall clock and tall windows onto the night",
-          "position": "40% 50%"
+          "url": "../assets/images/topics/7-12/foreign-ministry-telegraph-1914.jpg",
+          "alt": "A historical reconstruction, AI-generated: a government telegraph room in Berlin at night in July 1914: a tall old official with white hair, a grey moustache and spectacles reads a telegram form, a heavy, bald clerk with a brown beard works a brass telegraph key at a long desk, and a thin young clerk with fair hair reads a paper tape from a printing telegraph, by the light of green-shaded lamps",
+          "position": "50% 45%"
         },
         "side": "right"
       }
@@ -932,7 +932,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "template": {
         "frame": "{{A cause}} helped turn a crisis into a war, because it led {{someone}} to {{a choice they made}}, and so {{what happened next}}.",
         "exampleLabel": "Filled in, with an earlier war",
-        "example": "From Unit 5: **Taxes made without their consent** helped turn a quarrel into a war, because they led **American colonists** to **dump a cargo of British tea in Boston harbor**, and so **Britain closed the port and passed harsher laws**."
+        "example": "From Unit 5: **Taxes made without their consent** helped turn a quarrel into a war, because they led **American colonists** to **dump cargoes of British tea in Boston harbor**, and so **Britain closed the port and passed harsher laws**."
       }
     },
     {

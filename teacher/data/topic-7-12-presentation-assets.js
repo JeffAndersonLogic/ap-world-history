@@ -4,8 +4,8 @@
  *
  * New AI reconstructions for this lesson are in assets/images/topics/7-12/.
  * Their prompts, "check before use" lists and check results are in
- * docs/TOPIC-7-12-IMAGE-PROMPTS.md. Three more scenes come from the 7.2 deck
- * and were checked there. Every one carries ai:true, so the renderer labels it
+ * docs/TOPIC-7-12-IMAGE-PROMPTS.md. One more scene, the Balkan border, comes from the
+ * 7.2 deck and was checked there. Every one carries ai:true, so the renderer labels it
  * exactly "Historical Reconstruction - AI Generated". They set a scene, are
  * never evidence and never appear in the Evidence Lab.
  */
@@ -24,8 +24,8 @@ const DREADNOUGHT=made('dreadnought-slip-1906.jpg','the riveted steel hull of a 
 const BREAD=made('petrograd-bread-line-1917.jpg','men, women and children of different ages wait in a bread line along a stone building in Petrograd, in the last weeks of the winter of 1917: a seated girl with a basket, a bent old woman with a stick, a mother holding a baby, a boy with a sack and an old bearded man in a fur hat, with dirty snow on the street','50% 30%');
 const ANKARA=made('ankara-street-1923.jpg','a street in old Ankara in October 1923: a white-bearded farmer in a wrapped cap talks with a young clerk in a red fez and dark suit, two women in white headscarves and patterned shawls talk by a wooden door, and a carter stands with a horse and a cart of sacks and fruit, with stone houses on the hillside behind','50% 45%');
 const AGADIR=made('agadir-bay-1911.jpg',"the bay of Agadir in Morocco in July 1911, seen from a crumbling mud-brick wall on a dry hilltop: an old man with a white beard sits on the wall, a barefoot boy in a blue tunic stands beside a loaded donkey, wooden fishing boats lie on the beach below, and a grey warship with two funnels is far out in the bay",'50% 50%');
+const TELEGRAPH=made('foreign-ministry-telegraph-1914.jpg','a government telegraph room in Berlin at night in July 1914: a tall old official with white hair, a grey moustache and spectacles reads a telegram form, a heavy, bald clerk with a brown beard works a brass telegraph key at a long desk, and a thin young clerk with fair hair reads a paper tape from a printing telegraph, by the light of green-shaded lamps','50% 45%');
 const BALKAN=ai('balkan-border-1913.jpg','a new border post in the misty autumn hills of the Balkans in 1913: a small wooden hut, a carved stone border marker and a red-and-white barrier across a muddy road, where one of two border guards in grey-brown uniforms reads a paper while a peasant family in wool clothes and a headscarf waits beside an ox cart piled with bundles and a wooden chest','50% 45%');
-const TELEGRAPH=ai('foreign-ministry-telegraph-1914.jpg','a government telegraph room at night in July 1914: under green-shaded desk lamps, two clerks in waistcoats work brass telegraph keys and a printing telegraph with a paper tape, while an official in a dark frock coat reads a telegram form, with a wall clock and tall windows onto the night','40% 50%');
 const by=phase=>T.slides.find(s=>s.phase===phase);
 const set=(phase,add)=>{const s=by(phase);if(s)s.template=Object.assign({},s.template||{},add);};
 set('question',{visual:PALACE});

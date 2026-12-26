@@ -515,7 +515,7 @@ window.BEHISTORICAL_TEACHING = {
           "Cut for time and kept on the original 7.1 and 7.2 decks: the Mexican Constitution slide, the Bolshevik promise check, the near misses, the war plan as its own chain, the telegram stack and the calendar.",
           "Bridge only: how the war was fought (7.3), economies between the wars (7.4), mandates (7.5), the next war (7.6), the Armenian genocide (7.8, which is never a side point: if a student asks, say it is real, it belongs to these years, and the course studies it on its own day), and the end of the empires at sea (Unit 8).",
           "Checkpoint 1 assesses the two early falls, China and Mexico, and the four causes. Checkpoint 2 declares Causation and assesses both objectives: three steps to a world war, then how the war helped finish Russia or the Ottoman Empire, then one change and one continuity, then how the fall of the tsar led to a communist revolution.",
-          "Pictures: six new scenes made for this lesson, and two from the 7.2 deck (the Balkan border, the telegraph room), are AI-generated reconstructions, labeled on their slides. They set a scene and are never evidence. The Evidence Lab holds only real objects."
+          "Pictures: seven new scenes made for this lesson, and one from the 7.2 deck (the Balkan border), are AI-generated reconstructions, labeled on their slides. They set a scene and are never evidence. The Evidence Lab holds only real objects."
         ],
         "ask": "What is the one sentence I want every student to leave with?",
         "listenFor": "Pressure from inside and outside broke two old orders before 1914; competition for empire, quarrels over land, a web of promises and national pride turned one murder into a world war; the war helped finish two more old orders, and much kept going.",
@@ -899,7 +899,7 @@ window.BEHISTORICAL_TEACHING = {
           "The picture is an AI reconstruction, not a photograph: villagers in Morelos, about 1912, walk between fields of sugar cane toward an estate's mill. It is a scene, not evidence. Ask whose land they think it was.",
           "Porfirio Díaz had held power, with one four-year break, since 1876. Foreign money built railways, and foreign companies came to own much of the mines and oil; the gains went to a few. Estates called haciendas swallowed village land, and by 1910 most rural families owned none.",
           "The political crisis is the Key Concept's phrase. In 1910 Díaz had his challenger, Francisco Madero, arrested and declared himself the winner. Madero escaped to Texas and called for a revolt. By May 1911 Díaz had resigned and left Mexico. The revolution did not stop there: in Morelos, south of the capital, Emiliano Zapata led villagers who wanted their fields back from the sugar estates.",
-          "The Constitution of 1917 challenged the social order, not only the government: land and what lies beneath it belonged first to the nation, large estates could be broken up for villages, and workers got an eight-hour day and the right to strike. What kept going: generals ran the country, and the largest handouts of land came only in the 1930s."
+          "The Constitution of 1917 challenged the social order, not only the government: land and what lies beneath it belonged first to the nation, large estates could be broken up for villages, and workers got an eight-hour day and the right to strike. What kept going: power went to generals. Díaz had been one, and by the end of 1920 another, Álvaro Obregón, was president. The largest handouts of land came only in the 1930s."
         ],
         "ask": "Why did a quarrel about an election turn into a revolution?",
         "listenFor": "The anger underneath was about land and who got the gains, so the fighting went on after Díaz left.",
@@ -1063,7 +1063,7 @@ window.BEHISTORICAL_TEACHING = {
           "Britain ahead; Germany the main rival"
         ],
         "land": [
-          "The picture is an AI reconstruction, not a photograph: HMS Dreadnought on the building slip at Portsmouth in January 1906, a few weeks before its launch on 10 February, an unfinished steel hull inside wooden scaffolding. It is a scene, not evidence.",
+          "The picture is an AI reconstruction, not a photograph: HMS Dreadnought on the building slip at Portsmouth in January 1906, a few weeks before its launch on 10 February, an unfinished steel hull inside wooden scaffolding. The ship and the shore are not drawn exactly. It is a scene, not evidence.",
           "From 1898 Germany passed laws to build a fleet of battleships. Its leaders wanted a navy that would make Germany count as a world power. Britain depended on its navy to protect its islands, its trade and its empire. Dreadnought was faster than any battleship before it, with a main battery of big guns only, and it made older battleships out of date. Both countries raced to build more like it.",
           "Keep the numbers out of it. Counts of battleships by 1914 differ by source, so the slide says only that Britain stayed ahead."
         ],
@@ -1826,7 +1826,7 @@ window.BEHISTORICAL_TEACHING = {
       "template": {
         "frame": "{{A cause}} helped turn a crisis into a war, because it led {{someone}} to {{a choice they made}}, and so {{what happened next}}.",
         "exampleLabel": "Filled in, with an earlier war",
-        "example": "From Unit 5: **Taxes made without their consent** helped turn a quarrel into a war, because they led **American colonists** to **dump a cargo of British tea in Boston harbor**, and so **Britain closed the port and passed harsher laws**."
+        "example": "From Unit 5: **Taxes made without their consent** helped turn a quarrel into a war, because they led **American colonists** to **dump cargoes of British tea in Boston harbor**, and so **Britain closed the port and passed harsher laws**."
       },
       "notes": {
         "minutes": 1,

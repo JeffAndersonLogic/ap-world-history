@@ -99,7 +99,8 @@ In 1910 Díaz had his challenger, Francisco Madero, arrested and declared himsel
 political crisis opened a much deeper anger about land. Villagers in Morelos, led by Emiliano
 Zapata, fought to get their fields back from the sugar estates. Díaz fell in 1911, and the
 Constitution of 1917 promised to break up large estates and gave workers an eight-hour day. What
-kept going: generals ruled, and the largest handouts of land came only in the 1930s. **Neither of these
+kept going: power went to generals (Díaz had been one, and by the end of 1920 another was president),
+and the largest handouts of land came only in the 1930s. **Neither of these
 falls needed a world war.**
 
 **III. The strongest squeeze each other.** The powers on top were not a team. They wanted land, raw

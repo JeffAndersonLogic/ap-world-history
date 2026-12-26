@@ -1340,7 +1340,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "The crisis had opened something deeper. In Morelos, a small state of sugar estates south of Mexico City, Emiliano Zapata led villagers who wanted their fields back. In the north Pancho Villa raised armies of ranch hands and miners. It had become a <span class=\"kt\">revolution</span>, a fight to change how society itself was ordered, and leaders fought each other for most of a decade. The Constitution of 1917 said large estates could be broken up and gave workers an eight-hour day. Yet generals still ruled, and the largest handouts of land came only in the 1930s."
+            "html": "The crisis had opened something deeper. In Morelos, a small state of sugar estates south of Mexico City, Emiliano Zapata led villagers who wanted their fields back. In the north Pancho Villa raised armies of ranch hands and miners. It had become a <span class=\"kt\">revolution</span>, a fight to change how society itself was ordered, and leaders fought each other for most of a decade. The Constitution of 1917 said large estates could be broken up and gave workers an eight-hour day. Yet power still went to generals: Díaz had been one, and by the end of 1920 another was president. The largest handouts of land came only in the 1930s."
           },
           {
             "type": "p",

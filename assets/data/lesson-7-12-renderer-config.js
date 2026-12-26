@@ -149,7 +149,7 @@
       cardDesc: "The steps from Sarajevo to a world war, how the war helped break one more empire, and what changed and what kept going.",
       learningTargets: [lesson.learningTargets[2].target],
       successCriteria: [lesson.successCriteria[2].criteria],
-      prompt: "Explain how one murder led to a world war, and what the war helped bring down. (1) Connect the murder in Sarajevo to a world war in three steps. For each step, name a leader or government and the decision it made, and explain how that decision pushed the next government to act. Then name one of the four causes and say where you see it in your chain. (2) Choose the Russian OR the Ottoman Empire. Explain how World War I helped break it, and name one trouble it already had before the war. (3) For the empire you chose, name one important thing that changed and one important thing that kept going, with a specific fact for each. (4) Russia had two revolutions in 1917. In one or two sentences, explain how the fall of the tsar led to a communist revolution.",
+      prompt: "Explain how one murder led to a world war, and what the war helped bring down. (1) Connect the murder in Sarajevo to a world war in three steps. For each step, name a leader or government and the decision it made, and explain how that decision pushed the next government to act. Then name one of the four causes and say where you see it in your chain. (2) Choose the Russian OR the Ottoman Empire. Explain how World War I helped break it. Then name one trouble from inside that empire that it already had before the war, and explain how that trouble and the war worked together. (3) For the empire you chose, name one important thing that changed and one important thing that kept going, with a specific fact for each. (4) Russia had two revolutions in 1917. In one or two sentences, explain how the fall of the tsar led to a communist revolution.",
       responseType: "Checkpoint 2",
       skill: "Causation",
       terms: [
@@ -170,7 +170,7 @@
         "Provisional Government",
         "Bolsheviks",
         "communist",
-        "debt",
+        "peasants",
         "Young Turks",
         "Mustafa Kemal",
         "Ankara",
@@ -181,7 +181,7 @@
       focus: [
         "Connect the murder to a world war in three steps, say how each decision pushed the next one, and name one cause at work.",
         "Explain how the war helped break the empire you chose.",
-        "Name one trouble that empire already had before the war.",
+        "Name one trouble from inside that empire before the war, and explain how it and the war worked together.",
         "Name one change and one thing that kept going, with a fact for each.",
         "Explain how the fall of the tsar led to a communist revolution."
       ]
@@ -191,7 +191,7 @@
   lesson.evidenceLab = {
     title: "Evidence Lab: Old Orders and Rival Powers",
     task: "Choose at least two evidence cards. Say what kind of source each one is and who made it (or say that the card does not tell you), name one precise detail from each rather than summarizing it, explain what that detail shows, and name one thing each source cannot tell you. The caption identifies the source; it does not supply your conclusion.",
-    prompt: "Make a claim about how the old political order changed between 1900 and 1923. Support it with one card about an old order breaking (the Boxer print, the Mexican Constitution, or the Decree on Land) and one card about the war (the Balkan map, the German cartoon, or the French poster). Then explain one connection between your two cards, or say why there is none."
+    prompt: "Make a claim about how the old political order changed between 1900 and 1923. Support it with one card about an old order under pressure or breaking (the Boxer print, the Mexican Constitution, or the Decree on Land) and one card about the war (the Balkan map, the German cartoon, or the French poster). Then explain one connection between your two cards, or say why there is none."
   };
 
   lesson.images = [
@@ -201,7 +201,7 @@
       sourceUrl: "https://commons.wikimedia.org/wiki/File:Boxer_Rebellion.jpg",
       caption: "A colored print of a battle between Chinese forces and the foreign armies in 1900, probably the fighting at Tianjin. Its artist and the date it was printed are not recorded.",
       prompt: "NOTICE how the artist shows each side. INFER whose side the print was made for. Then use it: is this a pressure from inside China or from outside it, and what did the defeat of 1900 cost the Qing court afterward?",
-      alt: "A colored print of a battle in China in 1900: on the right, ranks of foreign soldiers fire rifles and a cannon; on the left, Chinese fighters with banners fall back through smoke, with a walled city burning in the background."
+      alt: "A colored print of a battle in China in 1900: on the right, ranks of foreign soldiers fire rifles and a cannon; on the left, crowded ranks of Chinese fighters with banners fire back while shells burst among them and some fall. A long wall stands under smoke at the upper left, and buildings burn at the upper right."
     },
     {
       title: "The Mexican Constitution of 1917",
@@ -236,7 +236,7 @@
       url: "../assets/images/commons/ordre-de-mobilisation-generale-affiche-imprimerie-nationale-1er-aout-1-ed58c5.jpg",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:Ordre_de_mobilisation_g%C3%A9n%C3%A9rale._Affiche._Imprimerie_nationale._%281er_ao%C3%BBt_1914%29._%2812085204525%29.jpg",
       caption: "Poster ordering the general mobilization of the French army and navy, posted across France on 1 August 1914. The printer's line at the bottom reads 1904; the date was written in by hand: \"Le premier jour de la mobilisation est le dimanche deux août 1914\" (\"The first day of mobilization is Sunday, 2 August 1914\"). Scan by the BDIC (now La contemporaine), Nanterre, via Wikimedia Commons, CC BY 2.0.",
-      prompt: "NOTICE which words were printed and which were written in by hand, and who the order calls up (find TOUS LES HOMMES, \"all men\", and TROUPES COLONIALES, \"colonial troops\"). INFER what a poster printed years ahead, with only the date left blank, tells you about how ready France was for war. Which step of the five weeks is this, and what did Germany do the same day?",
+      prompt: "NOTICE which words were printed and which were written in by hand, and who the order calls up (find TOUS LES HOMMES, \"all men\", and TROUPES COLONIALES, \"colonial troops\"). INFER what a poster printed years ahead, with only the date left blank, tells you about how ready France was for war. The poster went up on 1 August. Find that date in the five weeks: what did Germany do that day, and why would France then call up its army?",
       alt: "A printed French poster headed with crossed flags and the words Armée de Terre et Armée de Mer, Ordre de Mobilisation Générale. The date, 2 August 1914, is written in by hand."
     },
     {

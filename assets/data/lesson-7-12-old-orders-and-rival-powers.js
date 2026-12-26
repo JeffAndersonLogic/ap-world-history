@@ -49,7 +49,7 @@ window.BEHISTORICAL_LESSON = {
       theme: "Governance"
     },
     {
-      target: "I can explain how one murder in 1914 became a world war, how the war helped bring down the Russian and Ottoman empires, how change in Russia led to a communist revolution, and what changed and what kept going after the old orders fell.",
+      target: "I can explain how one murder in 1914 became a world war, how the war helped bring down the Russian or the Ottoman Empire, how change in Russia led to a communist revolution, and what changed and what kept going after the old orders fell.",
       kc: "KC-6.2.I.A; Unit 7: Learning Objectives A and B",
       theme: "Governance"
     }
@@ -160,7 +160,7 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "Mexico was a republic, but Porfirio Díaz had run it for decades. Foreign companies owned much of its mines and oil, and big **estates** had swallowed village land.",
           "The **political crisis**: in 1910 Díaz had his challenger, **Francisco Madero**, arrested and declared himself the winner. Díaz resigned in May 1911, but **Emiliano Zapata** and the villagers of Morelos fought on for their land.",
-          "The **Constitution of 1917** challenged the old order: large estates could be broken up, and workers got an eight-hour day. Kept going: generals in power. The largest handouts of land came only in the 1930s."
+          "The **Constitution of 1917** challenged the old order: large estates could be broken up, and workers got an eight-hour day. Kept going: power for generals. Díaz had been one, and by the end of 1920 another was president. The largest handouts of land came only in the 1930s."
         ],
         image: {
           title: "Emiliano Zapata, 1914",
@@ -192,7 +192,7 @@ window.BEHISTORICAL_LESSON = {
         ],
         image: {
           title: "European alliances, 1914",
-          caption: "A modern historical map of the two groups in 1914, drawn for Wikimedia Commons; not a document from the period.",
+          caption: "A modern map of the two groups in 1914, drawn for Wikimedia Commons; not a document from the period. One group: Germany, Austria-Hungary and Italy. The other: France, Russia and Britain. The map colors Britain like its two friends, but Britain had not promised to fight.",
           url: "../assets/images/commons/map-europe-alliances-1914-en-45b938.svg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:Map_Europe_alliances_1914-en.svg"
         }

@@ -1,10 +1,10 @@
 # Combined Lesson 7.12 Image Prompts: AI Historical Reconstructions for the Deck
 
 **Written 2026-12-25** in the 7.12 build (Topics 7.1 and 7.2). Jeff asked for five new photorealistic
-cinematic historical recreations, "extremely historically accurate". All five were made, and a sixth
-(Agadir) was added in review pass 2. Each of the five sits in a different place and season: a palace in Beijing, a sugar estate in Mexico, a shipyard in England, a
-bread line in Petrograd and a hill town in Anatolia. No violence is pictured. Two more scenes in the
-deck (the Balkan border, the telegraph room) come from the 7.2 deck and are recorded in
+cinematic historical recreations, "extremely historically accurate". All five were made. A sixth
+(Agadir) was added in review pass 2, and a seventh (the telegraph room) after pass 3. Each of the five sits in a different place and season: a palace in Beijing, a sugar estate in Mexico, a shipyard in England, a
+bread line in Petrograd and a hill town in Anatolia. No violence is pictured. One more scene in the
+deck, the Balkan border, comes from the 7.2 deck and is recorded in
 `docs/TOPIC-7-2-IMAGE-PROMPTS.md`.
 
 Generator: Canva's image generation. Each was placed full-bleed on a 16:9 page, exported at 1920x1080,
@@ -132,3 +132,21 @@ grey steamship with two tall funnels lies at anchor. No modern buildings, no let
 **Check before use, and result.** Two different people: yes. Two funnels, as the *Panther* had: yes.
 Wooden boats, no modern buildings: yes. **Not exact:** the ship is drawn larger than the real gunboat,
 and the notes say so.
+
+## 7. A government telegraph room, Berlin, July 1914 (the Blank Check slide)
+
+File: `foreign-ministry-telegraph-1914.jpg` in `assets/images/topics/7-12/`. Made after review pass 3,
+because the two clerks in the 7.2 deck's picture of the same name look alike. The 7.2 deck still uses its
+own picture.
+
+**Prompt as used.** "Photorealistic cinematic view of a government telegraph room in Berlin at night, July
+1914. Three clearly different people. On the left, standing, a tall official of about sixty with a grey
+moustache, thinning white hair and round spectacles, in a black frock coat, reads a paper telegram form.
+At the long wooden desk sits a stout bald clerk of fifty with a thick brown beard, in shirtsleeves and a
+green waistcoat, working a brass telegraph key. Beyond him a thin blond clerk of twenty, clean shaven, in
+a dark grey jacket, stands and holds a paper tape coming out of a brass printing telegraph. Dark wood
+walls, shelves of papers, tall dark windows, warm electric desk lamps. No readable writing, no flags."
+
+**Check before use, and result.** Three people, none alike: yes. Electric desk lamps, brass keys and a
+paper-tape telegraph, all in use by 1914: yes. No flags, telephones of a later type or readable words: yes.
+**Not exact:** the room and its machines are not copied from a photograph of the real office.

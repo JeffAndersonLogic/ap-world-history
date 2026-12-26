@@ -32,7 +32,7 @@ model answers (AndersonLogic-OS); **Pic** the five new recreations.
 | Mexico: well over a billion dollars of foreign investment; estates took village land; most rural families owned no land by 1910 | F10, LD, Deck | 7.1 ledger | NARROWED |
 | Díaz had Madero arrested in 1910 and declared himself the winner; revolt called for 20 November 1910; Díaz resigned May 1911 | F10, LD, Deck, Map | 7.1 ledger | VERIFIED |
 | Zapata in Morelos, "Land and Liberty"; Villa in the north; leaders fought each other for most of a decade | F10, LD, Deck | 7.1 ledger | VERIFIED |
-| Constitution of 1917: Article 27 (land), Article 123 (eight-hour day, right to strike); the largest handouts of land came in the 1930s; generals ruled | F10, LD, Deck, RC | 7.1 ledger | VERIFIED |
+| Constitution of 1917: Article 27 (land), Article 123 (eight-hour day, right to strike); the largest handouts of land came in the 1930s; Díaz had been a general, and by the end of 1920 General Álvaro Obregón was president (Carranza, president 1917 to 1920, was a civilian) | F10, LD, Deck, RC | 7.1 ledger | VERIFIED |
 | Seven European states had claimed almost all of Africa; only Ethiopia and Liberia independent by 1914 | F10, LD, Deck | 7.2 ledger | VERIFIED |
 | Germany united 1871; Bülow, 1897, "place in the sun" | F10, Deck | 7.2 ledger | VERIFIED |
 | Morocco, 1905 to 1906 and 1911: Tangier, Algeciras, the Panther at Agadir, the November 1911 settlement; Britain backed France; both settled | F10, LD, Deck, Map | 7.2 ledger | VERIFIED |
@@ -67,7 +67,8 @@ model answers (AndersonLogic-OS); **Pic** the five new recreations.
 | Picture: the Forbidden City, about 1900: a palace hall on three marble terraces, green weeds in the courtyard in summer, an old servant sweeping and a younger one carrying buckets, both with queues | Deck, Pic | Three-tier marble base and double-eaved hall as in the outer court (Palace Museum, Beijing); the hall is not drawn exactly and the notes say so. | NARROWED |
 
 | Picture: the bay of Agadir, July 1911: an old man on a wall, a boy with a donkey, fishing boats, a grey warship with two funnels | Deck, Pic | SMS *Panther* had two funnels and anchored off Agadir on 1 July 1911 (7.2 ledger). The ship is drawn too large and the notes say so. | NARROWED |
-| Slide 24's worked example: taxes without consent led colonists to dump a cargo of British tea in Boston harbor, and Britain closed the port and passed harsher laws | Deck | The Boston Port Act (31 March 1774) closed the port as a direct answer to the destruction of the tea on 16 December 1773; the other Coercive Acts followed that spring (text of the act: Avalon Project, Yale). | VERIFIED |
+| Picture: a government telegraph room in Berlin, July 1914: an old official, a bald clerk at a brass key, a young clerk with a paper tape | Deck, Pic | Telegraph keys, paper-tape printing telegraphs and electric desk lamps were all in use before 1914. The room is invented, not copied from a photograph; the alt text names no real person, and the slide labels it AI. | NARROWED |
+| Slide 24's worked example: taxes without consent led colonists to dump cargoes of British tea in Boston harbor, and Britain closed the port and passed harsher laws | Deck | The Boston Port Act (31 March 1774) closed the port as a direct answer to the destruction of the tea on 16 December 1773; the other Coercive Acts followed that spring (text of the act: Avalon Project, Yale). | VERIFIED |
 | Skill Builder: heads of state murdered without a world war: the president of France (1894), the king of Italy (1900), the president of the United States (1901), the king of Greece (1913) | RC | Carnot, 24 June 1894; Umberto I, 29 July 1900; McKinley, shot 6 September 1901; George I of Greece, 18 March 1913. Standard chronology. | VERIFIED |
 | Two months' fighting at Qingdao ended with its surrender on 7 November 1914 | LD (BeSurreal), RC (map key) | 7.2 ledger. | VERIFIED |
 | Togoland was taken by British and French forces in August 1914 | RC (map key), Map | The German governor surrendered on 26 August 1914 (standard chronology; 7.2 ledger for the fighting). | VERIFIED |
@@ -144,3 +145,20 @@ The reviewer also asked for the wording of Kautsky No. 15 to be checked: the arc
 
 Also fixed from the reviewer's notes: the reading tells students to leave a line in their chart for the
 world war, so it matches the chart on the slides.
+
+### Pass 3, 2026-12-26 (8 findings, all low or medium: 7 fixed, 1 left as an adjacent finding)
+
+| # | Finding | Disposition |
+|---|---|---|
+| P1 | Checkpoint 2 step 2 could be answered with an outside trouble only, so Learning Objective A was not shown | FIXED: "one trouble from inside that empire", and how it and the war worked together; the criterion and the model responses match |
+| P2 | The Boxer print's alt text put the fire on the left and described a retreat | FIXED after looking at the print: the buildings burn at the upper right |
+| P3 | The alliance map colors Britain like its allies, and shows the groups by color only | FIXED: the caption names both groups and says Britain had not promised to fight |
+| P4 | Target 3 said Russian and Ottoman; the checkpoint asks for one | FIXED: "or" |
+| P5 | The French poster is not one of the five weeks' steps, but the prompt called it one | FIXED: students find 1 August and say what Germany did |
+| P6 | The Boxer print shows an old order under pressure, not breaking | FIXED: "under pressure or breaking" |
+| P7 | "Duma" is not explained in the Petrograd room | NOT FIXED HERE: the room belongs to 7.1; adjacent finding |
+| H1 | "Generals still ruled" followed the Constitution of 1917, when the president, Carranza, was a civilian | FIXED on the reading, card 3, the slide note and the story |
+
+Fixed from the builder's own checks: the Boston Port Act speaks of "cargoes" of tea, so slide 24 does too;
+the note on the *Dreadnought* picture says the ship and shore are not drawn exactly; and the telegraph
+room was remade, because the two clerks in the 7.2 deck's picture look alike (Jeff's rule).
