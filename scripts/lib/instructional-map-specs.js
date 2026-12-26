@@ -1644,6 +1644,41 @@ module.exports = [
     ],
     note: 'The dots mark places in the story. Shaded regions show roughly where each old order stood, not its borders.'
   },
+  {
+    // Combined lesson 7.45 (Topics 7.4 and 7.5). Two stories: governments that
+    // took charge, and land that changed hands. Not every mandate is shaded.
+    id: 'topic-7-45',
+    code: 'Topics 7.4 and 7.5',
+    title: 'Who Took Control, and Who Pushed Back, 1919 to 1939',
+    subtitle: 'Topics 7.4 and 7.5 \u00b7 Crisis and Control Between the Wars',
+    highlights: [
+      { zone: 'unitedStates', label: 'UNITED STATES', labelSide: 'above', tone: 'sage', legend: 'Governments that took charge after the war and the crash' },
+      { zone: 'mexico', label: 'MEXICO', labelSide: 'left', tone: 'sage', legend: 'Governments that took charge after the war and the crash' },
+      { zone: 'brazil', label: 'BRAZIL', tone: 'sage', legend: 'Governments that took charge after the war and the crash' },
+      { zone: [12.5, 43, 5, 4], label: 'ITALY', labelSide: 'left', tone: 'sage', legend: 'Governments that took charge after the war and the crash' },
+      { zone: [70, 60, 36, 8], label: 'SOVIET UNION', labelSide: 'above', tone: 'plum', legend: 'Soviet Union: Five-Year Plans from 1928, before the crash' },
+      { zone: [41, 33.5, 7, 4], label: 'SYRIA, IRAQ', labelSide: 'above', tone: 'slate', legend: 'Gained by treaty settlement: some of the mandates' },
+      { zone: [12, 5.5, 4, 5], label: 'CAMEROON', labelSide: 'right', tone: 'slate', legend: 'Gained by treaty settlement: some of the mandates' },
+      { zone: [35, -6, 5, 5], label: 'TANGANYIKA', labelSide: 'right', tone: 'slate', legend: 'Gained by treaty settlement: some of the mandates' },
+      { zone: [126, 46.5, 8, 5], label: 'MANCHURIA', labelSide: 'right', tone: 'gold', legend: 'Gained by conquest: Manchuria, 1931' }
+    ],
+    points: [
+      { at: [36.3, 33.5], label: 'Damascus', note: 'Syrian Congress, 1919', side: 'left' },
+      { at: [59.0, 53.4], label: 'Magnitogorsk', note: 'steelworks from 1929', side: 'right' },
+      { at: [74.9, 31.6], label: 'Amritsar', note: 'shooting, April 1919', side: 'right' },
+      { at: [72.8, 20.9], label: 'Dandi', note: 'salt, 6 April 1930', side: 'right' },
+      { at: [1.2, 6.1], label: 'Lom\u00e9', note: 'tax protest, 1933', side: 'left' },
+      { at: [-16.9, 14.8], label: 'Thi\u00e8s', note: 'rail strike, 1938', side: 'left' },
+      { at: [123.4, 41.8], label: 'Mukden', note: 'railway blast, 1931', side: 'left' }
+    ],
+    legend: [
+      { kind: 'area', tone: 'sage', text: 'Governments that took charge after the war and the crash' },
+      { kind: 'area', tone: 'plum', text: 'Soviet Union: Five-Year Plans from 1928, before the crash' },
+      { kind: 'area', tone: 'slate', text: 'Gained by treaty settlement: some of the mandates' },
+      { kind: 'area', tone: 'gold', text: 'Gained by conquest: Manchuria, 1931' }
+    ],
+    note: 'The dots mark places in the story. Shaded regions are approximate, not borders. Not every mandate is shown.'
+  },
   // ── Unit 7 ──────────────────────────────────────────────────────────────────
   {
     id: 'topic-7-3',
