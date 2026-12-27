@@ -115,7 +115,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "Other writers then carried the idea where Darwin's biology does not go: to human races and nations. Races and nations, they said, compete like animals, and the strong rightly rule the weak. That is <span class=\"kt\">Social Darwinism</span>. It took a much older belief in a <span class=\"kt\">racial hierarchy</span>, a ranking of peoples with Europeans at the top, and dressed it in the language of science, at a time when many readers trusted science more than anything (Topic 5.1)."
+            "html": "Darwin later wrote about human ancestry and race himself, in 1871, and he shared many of the prejudices of his time. But natural selection only describes how living things change. It does not say who should rule. Other writers claimed that it did. Races and nations, they said, compete like animals, and the strong rightly rule the weak. That is <span class=\"kt\">Social Darwinism</span>. It took a much older belief in a <span class=\"kt\">racial hierarchy</span>, a ranking of peoples with Europeans at the top, and dressed it in the language of science, at a time when many readers trusted science more than anything (Topic 5.1)."
           },
           {
             "type": "p",

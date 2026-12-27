@@ -150,3 +150,7 @@ The 6.7 originals (reading, deep reading, eBook, page, deck), the 6.8 deck note,
 An outside accuracy review supplied by Jeff was evaluated and applied. The findings that touch this topic, their
 sources and the decisions are in `docs/UNIT-6-ACCURACY-REVIEW-2026-12-27.md` (findings 4 and 5). Where an earlier row here
 disagrees, that file is the later decision.
+
+## Corrections, 2026-12-27, second set
+
+See `docs/UNITS-5-AND-6-ACCURACY-REVIEW-2026-12-27.md`, finding 1 and 5. Where a row above disagrees, that file is the later decision.

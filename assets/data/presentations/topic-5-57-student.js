@@ -701,7 +701,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "New rules",
-            "text": "Britain moves to free trade, 1846; partly Adam Smith"
+            "text": "Britain moves to free trade, 1846 to 1860; partly Adam Smith"
           },
           {
             "label": "New money",

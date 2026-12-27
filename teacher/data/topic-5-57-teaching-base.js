@@ -185,7 +185,7 @@ window.BEHISTORICAL_TEACHING = {
           "label": "Rules",
           "cells": [
             "Smith's ideas, manufacturers, the famine; cheap grain",
-            "Britain free trade from 1846; tariffs cut in the 1860s",
+            "Britain: Corn Laws end 1846, free trade by 1860",
             "Germany back to tariffs, 1879; US kept them"
           ]
         },
@@ -555,7 +555,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         "land": [
           "CED pp. 104 and 106 (scripts/lib/ced-source/unit-5.js). Topic 5.5, learning objective F: explain how technology shaped economic production over time; Key Concepts KC-5.1.I.B (machines and fossil fuels), KC-5.1.I.E (the second industrial revolution) and KC-5.1.IV (railroads, steamships and the telegraph in interior regions, leading to trade and migration); reasoning process Causation; skill 1.B. Topic 5.7, learning objective H: explain the development of economic systems, ideologies and institutions and how they contributed to change from 1750 to 1900; Key Concepts KC-5.1.III.A (from mercantilism to free trade, partly from Adam Smith), KC-5.1.III.B (transnational businesses relying on banking and finance) and KC-5.1 (living standards for some; cheaper, more varied goods); reasoning process Continuity and Change; skill 5.B.",
-          "The story joins them as one chain: machines unlocked coal and oil; railroads, steamships and the telegraph reached the interiors of continents; building those costly railways needed new money (shares with limited liability, stock markets); free trade came to Britain in 1846 for its own reasons and later let the cheap grain that trains and ships carried reach British families; banks and shares let businesses cross borders; and goods became cheaper and more varied, for some. Not every arrow is a cause: rules and money grew beside the reach. Story: docs/TOPIC-5-57-STORY-DRAFT.md.",
+          "The story joins them as one chain: machines unlocked coal and oil; railroads, steamships and the telegraph reached the interiors of continents; building those costly railways needed new money (shares with limited liability, stock markets); Britain moved to free trade for its own reasons (Corn Laws repealed in 1846, tariffs on factory goods gone by 1860), which later let the cheap grain that trains and ships carried reach British families; banks and shares let businesses cross borders; and goods became cheaper and more varied, for some. Not every arrow is a cause: rules and money grew beside the reach. Story: docs/TOPIC-5-57-STORY-DRAFT.md.",
           "All three 5.7 Key Concepts must land, free trade included: section V carries KC-5.1.III.A on three slides. It is the one most easily squeezed by a long technology half.",
           "Cut for time and kept on the original 5.5 and 5.7 decks: Jevons on coal, the Bessemer practice slide, ranking the five technologies, why \"partly,\" and the stock exchanges print. Teach them only if the class is ahead.",
           "Bridge only: the factory system (5.3), the spread of industry (5.4), state-built industry (5.6, Day 1), workers and reformers (5.8, Day 3), city poverty (5.9), migrants' reasons, the opium trade and Unilever's Congo plantations (Unit 6).",
@@ -563,7 +563,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         "ask": "What is the one sentence I want every student to leave with?",
         "listenFor": "New machines and new money built each other: coal, steam and steel made more and reached farther, free trade and new finance let big businesses cross borders, and goods got cheaper, for some.",
-        "avoid": "Avoid two lectures in a row, technology and then economics. Join the sections aloud: railways needed new money; free trade, already chosen in 1846, let the cheap grain in. Do not say the railways caused the 1846 repeal. And avoid \"industry made everyone richer\": the CED says \"for some.\""
+        "avoid": "Avoid two lectures in a row, technology and then economics. Join the sections aloud: railways needed new money; the Corn Laws, already repealed in 1846, no longer kept the cheap grain out. Do not say Britain had free trade in 1846: repeal was one step, and tariffs on factory goods went by 1860. Do not say the railways caused the 1846 repeal. And avoid \"industry made everyone richer\": the CED says \"for some.\""
       }
     },
     {
@@ -685,7 +685,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         "land": [
           "Read the seven headers aloud before the First & 10. Sections II to IV are Topic 5.5 (KC-5.1.I.B, KC-5.1.I.E, KC-5.1.IV); V to VII are Topic 5.7 (KC-5.1.III.A, KC-5.1.III.B, KC-5.1). Section I sets up both.",
-          "Say the hinges now: railways needed new money (VI); and free trade (V), chosen in 1846 for its own reasons, later let the cheap grain that trains and ships carried (IV) reach British families."
+          "Say the hinges now: railways needed new money (VI); and free trade (V), which Britain moved to for its own reasons between 1846 and 1860, later let the cheap grain that trains and ships carried (IV) reach British families."
         ],
         "ask": "Which half do you expect to matter more for what your family buys today?",
         "listenFor": "Any reasoned guess; return to it at the retelling slide."
@@ -1627,7 +1627,7 @@ window.BEHISTORICAL_TEACHING = {
           },
           {
             "label": "New rules",
-            "text": "Britain moves to free trade, 1846; partly Adam Smith"
+            "text": "Britain moves to free trade, 1846 to 1860; partly Adam Smith"
           },
           {
             "label": "New money",
@@ -1657,12 +1657,12 @@ window.BEHISTORICAL_TEACHING = {
         ],
         "land": [
           "The retelling slide: both topics as one chain of causes. Ask students to close their notes and redraw it, five boxes and the arrows, then compare with the slide.",
-          "Point to the Key Concepts: the first box is KC-5.1.I.B and KC-5.1.I.E, the second KC-5.1.IV, the third KC-5.1.III.A, the fourth KC-5.1.III.B, the fifth KC-5.1. The arrow from power to reach is a cause (5.5's reasoning move); rules, money and cheaper goods grew beside the reach, which is why their arrows say \"and\". Cheaper goods came from better manufacturing methods and cheaper transport, not from the new money: free trade came in 1846 for its own reasons (Smith, manufacturers, the famine), then let the cheap grain that railways and steamships carried reach British families. The footer is the continuity (5.7's).",
+          "Point to the Key Concepts: the first box is KC-5.1.I.B and KC-5.1.I.E, the second KC-5.1.IV, the third KC-5.1.III.A, the fourth KC-5.1.III.B, the fifth KC-5.1. The arrow from power to reach is a cause (5.5's reasoning move); rules, money and cheaper goods grew beside the reach, which is why their arrows say \"and\". Cheaper goods came from better manufacturing methods and cheaper transport, not from the new money: Britain moved to free trade between 1846 and 1860 for its own reasons (Smith, manufacturers, the famine), which then let the cheap grain that railways and steamships carried reach British families. The footer is the continuity (5.7's).",
           "The key link is new money: a railway cost more than families could pay, so each railway company sold shares to thousands of investors with limited liability (its own Act of Parliament), traded on stock markets; from 1856 almost any company could do the same, and businesses grew across borders. Banks moved money for traders (HSBC); they did not pay for British railways, which were paid for mainly with shares.",
           "Correct the myths here if they come up, naming the opposite mistake each time. \"Watt invented the steam engine\": Newcomen's engine pumped mines from 1712; Watt made engines use far less coal and turn wheels (do not swing to \"Watt changed nothing\"). \"By 1900 the world ran on electricity and cars\": motors gave under 5 percent of American factory power in 1899 and the United States had about 8,000 cars in 1900 (do not swing to \"electricity did not matter\": it was new and growing). \"Adam Smith said government should do nothing\": he gave it three duties (do not swing to \"Smith wanted government to steer trade\"). \"Free trade won everywhere\": Germany went back to tariffs in 1879 and the United States kept them (do not swing to \"nothing changed\": Britain repealed the Corn Laws). \"Industry made everyone richer\": the CED says \"for some\" (do not swing to \"no one gained\")."
         ],
         "ask": "Which arrow is the one that joins the two topics?",
-        "listenFor": "Reach to money (railways needed investors), or rules and reach together (free trade, already chosen in 1846, let the cheap grain in)."
+        "listenFor": "Reach to money (railways needed investors), or rules and reach together (the Corn Laws, already repealed in 1846, no longer kept the cheap grain out)."
       }
     },
     {

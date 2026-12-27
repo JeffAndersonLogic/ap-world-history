@@ -218,7 +218,7 @@ window.BEHISTORICAL_LESSON = {
         title: "A Way to Go, and a Way Back",
         bullets: [
           "**Faster:** from Liverpool to New York took an emigrant about 40 days in the 1850s, under sail, and about 14 by the late 1860s, by **steamship**. The fare did not get cheaper, but the trip got much shorter.",
-          "**To cities:** ships and railways ran to cities, so migrants from abroad and from farms nearby went there. Buenos Aires grew from about 180,000 people in 1869 to well over 600,000 in 1895. The growth of cities is **urbanization**.",
+          "**To cities:** ships and railways ran to cities, so migrants from abroad and from farms nearby went there. Buenos Aires grew from about 180,000 people in 1869 to well over 600,000 in 1895. When a growing share of people live in towns and cities, that is **urbanization**.",
           "**And back:** many Italians came home from Argentina, and some crossed every year for the harvest. Many Lebanese merchants and Japanese farm workers went home too. This is **return migration**."
         ],
         image: {
@@ -245,7 +245,7 @@ window.BEHISTORICAL_LESSON = {
       {
         title: "Many Did Not",
         bullets: [
-          "**Enslaved:** the College Board says the new world economy **continued** to rely on coerced labor. About 2.8 million more enslaved Africans were landed in the Americas after Britain and the United States banned their slave trades (1807 and 1808), most in Brazil and Cuba.",
+          "**Enslaved:** the College Board says the new world economy **continued** to rely on coerced labor. About 2.8 million more enslaved Africans were landed in the Americas after Britain banned its slave trade (1807) and the United States banned bringing enslaved people in from abroad (1808), most in Brazil and Cuba.",
           "**Under a contract:** where Britain had ended slavery, planters turned to **indentured servitude**. More than a million Indians went overseas between 1834 and 1917, usually for five years. A worker who left the plantation could be fined or jailed, and the written contract offered to workers going to Fiji did not say so. About 125,000 Chinese reached Cuba and about 100,000 reached Peru on eight-year contracts, and many had been tricked or kidnapped.",
           "**Sentenced:** Britain shipped more than 162,000 **convicts** to Australia from 1788 to 1868."
         ],

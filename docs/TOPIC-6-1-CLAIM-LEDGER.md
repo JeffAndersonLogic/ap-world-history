@@ -127,3 +127,7 @@ Pass 2 found 11 findings (7 page truth, 4 history). 9 were fixed and 2 rejected 
 Pass 3 found 10 findings (7 page truth, 3 history): 6 fixed or narrowed, 2 logged as course-wide adjacent findings and 2 rejected with reasons. The history reviewer again found no error in any date, quotation, attribution or picture credit.
 
 **Loop result: stopped at the safety valve.** Three full passes in a row each found supported defects, so the loop stopped after fixing pass 3, as the build-topic rule requires. The trend was down and to small items: 18 fixes in pass 1, 9 in pass 2, 6 in pass 3. After pass 1, no reviewer found an error in a date, quotation, attribution or credit; the later findings were scope (6.2 material in the deep reading), wording that overreached (Korea, a superlative, a map title), and page truth. Two findings recurred across passes and were fixed properly on the third raising: the 6.2 pointer for industrial tools, and Rhodes as the Social Darwinism example.
+
+## Corrections, 2026-12-27, second set
+
+See `docs/UNITS-5-AND-6-ACCURACY-REVIEW-2026-12-27.md`, finding 3. Where a row above disagrees, that file is the later decision.

@@ -172,3 +172,7 @@ disagrees, that file is the later decision.
 
 **2026-12-26, later the same day:** Crime charges: "peaks in 1842 and 1848" replaces the single end date on every surface. Figures and sources are in
 docs/UNIT-5-ACCURACY-REVIEW-2026-12-26.md.
+
+## Corrections, 2026-12-27, second set
+
+See `docs/UNITS-5-AND-6-ACCURACY-REVIEW-2026-12-27.md`, finding 1. Where a row above disagrees, that file is the later decision.

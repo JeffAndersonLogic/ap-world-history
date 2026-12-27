@@ -214,7 +214,7 @@ window.BEHISTORICAL_TEACHING = {
       },
       {
         "term": "Urbanization",
-        "def": "The growth of towns and cities as people move into them."
+        "def": "A growing share of people living in towns and cities."
       },
       {
         "term": "Labor Union",

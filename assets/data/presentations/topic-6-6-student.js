@@ -383,7 +383,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "year": 1807,
             "label": "1807 and 1808",
-            "text": "Britain, then the United States, ban their slave trades."
+            "text": "Britain bans its slave trade; the U.S. bans importing enslaved people."
           },
           {
             "year": 1836,

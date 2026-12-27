@@ -173,7 +173,7 @@ module.exports = {
         {
           heading: 'How fast',
           blocks: [
-            { p: `<span class="kt">Urbanization</span> is the growth of cities. Manchester, the great cotton town, had about <span class="num">23,000</span> people in a count made in <span class="num">1773</span>, about <span class="num">70,000</span> in the township at the first national census in <span class="num">1801</span>, and more than <span class="num">300,000</span> in the borough by <span class="num">1851</span>. (The numbers depend on where the town's edge is drawn: the borough was larger than the old township.) In <span class="num">1851</span> the census found, for the first time, more than half the people of England and Wales living in towns, though only just.` }
+            { p: `<span class="kt">Urbanization</span> means that a growing share of people live in towns and cities. (A city can grow without that share rising, if the countryside grows just as fast.) In Britain the cities grew and the share rose too. Manchester, the great cotton town, had about <span class="num">23,000</span> people in a count made in <span class="num">1773</span>, about <span class="num">70,000</span> in the township at the first national census in <span class="num">1801</span>, and more than <span class="num">300,000</span> in the borough by <span class="num">1851</span>. (The numbers depend on where the town's edge is drawn: the borough was larger than the old township.) In <span class="num">1851</span> the census found, for the first time, more than half the people of England and Wales living in towns, though only just.` }
           ]
         },
         {
@@ -194,7 +194,7 @@ module.exports = {
         comparison: `Against Wyld's 1852 watercolor of Manchester: from a hilltop, the town is golden smoke and spires. Up close, it was the six challenges.`
       },
       terms: [
-        ['Urbanization', 'The growth of cities, as people move from the countryside to towns.'],
+        ['Urbanization', 'A growing share of people living in towns and cities. A city can grow without that share rising.'],
         ['Infrastructure', 'The shared systems a city needs: sewers, clean water, streets, rubbish collection.']
       ]
     },

@@ -216,8 +216,7 @@ map its coal and minerals, and others went to the mines of southern Africa. Most
 
 **V. Bound to go.** But the new world economy, the CED says, **continued** to rely on people who did not
 choose.
-- **Enslavement continued.** Britain banned its slave trade in 1807 and the United States in 1808, but
-  about 2.8 million more enslaved Africans were landed in the Americas before the trade ended in the
+- **Enslavement continued.** Britain banned its slave trade in 1807, and from 1808 the United States banned bringing enslaved people in from abroad (buying and selling them inside the country went on). But about 2.8 million more enslaved Africans were landed in the Americas before the trade ended in the
   1860s, most of them in Brazil and Cuba. Slavery itself lasted in Cuba until 1886 and Brazil until 1888.
 - **Indenture grew where slavery ended.** Britain ended slavery in most of its colonies in 1834 (apprenticeship ended in
   1838; Topic 5.1). Sugar planters in Mauritius, British Guiana and Trinidad wanted workers to replace the

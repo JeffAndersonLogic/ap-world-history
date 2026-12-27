@@ -189,7 +189,7 @@ window.BEHISTORICAL_TEACHING = {
       },
       {
         "term": "Urbanization",
-        "def": "The growth of cities, as more and more people come to live in them."
+        "def": "A growing share of people living in towns and cities."
       },
       {
         "term": "Return Migration",
@@ -1130,7 +1130,7 @@ window.BEHISTORICAL_TEACHING = {
           {
             "year": 1807,
             "label": "1807 and 1808",
-            "text": "Britain, then the United States, ban their slave trades."
+            "text": "Britain bans its slave trade; the U.S. bans importing enslaved people."
           },
           {
             "year": 1836,
@@ -1153,14 +1153,14 @@ window.BEHISTORICAL_TEACHING = {
         "minutes": 1,
         "keys": [
           "The Key Concept's word: \"continued\"",
-          "Bans: Britain 1807, United States 1808",
+          "Bans: Britain 1807; U.S. imports 1808",
           "About 2.8 million more landed, mostly Brazil and Cuba",
           "Last known voyages reached Cuba in the 1860s",
           "Slavery: Cuba to 1886, Brazil to 1888",
           "Abolition itself is 5.1's: a bridge only"
         ],
         "land": [
-          "The new world economy, the CED says, continued to rely on people who did not choose. Britain banned its slave trade in 1807 and the United States in 1808, but about 2.8 million more enslaved Africans were landed in the Americas before the trade ended in the 1860s, most of them in Brazil and Cuba (the Trans-Atlantic Slave Trade Database).",
+          "The new world economy, the CED says, continued to rely on people who did not choose. Britain banned its slave trade in 1807. From 1808 the United States banned importing enslaved people, but the trade inside the country went on, and it moved about a million people. About 2.8 million more enslaved Africans were landed in the Americas before the trade ended in the 1860s, most of them in Brazil and Cuba (the Trans-Atlantic Slave Trade Database).",
           "Slavery itself lasted in Cuba until 1886 and Brazil until 1888, on plantations producing sugar and coffee for the world market.",
           "This is the first of KC-5.4.II.B's four kinds of coerced migration. No one on this ribbon chose to go."
         ],

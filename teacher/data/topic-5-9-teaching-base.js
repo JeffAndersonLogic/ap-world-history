@@ -126,7 +126,7 @@ window.BEHISTORICAL_TEACHING = {
       { term: 'Wages', def: 'Pay for work, by the hour, day, week or piece.' },
       { term: 'Domestic service', def: 'Work as a maid, cook or other servant in someone else\'s house. The largest job for women in Britain.' },
       { term: 'Separate spheres', def: 'The idea that men belonged in work and politics and women in the home.' },
-      { term: 'Urbanization', def: 'The growth of cities, as people move from the countryside to towns.' },
+      { term: 'Urbanization', def: 'A growing share of people living in towns and cities.' },
       { term: 'Public health', def: 'The health of a whole population, and what a community does to protect it.' },
       { term: 'Infrastructure', def: 'The shared systems a city needs: sewers, clean water, streets, rubbish collection.' },
       { term: 'Tenement', def: 'A crowded apartment building for poor renters.' },

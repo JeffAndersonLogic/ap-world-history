@@ -44,9 +44,7 @@ Key Concepts, in the CED's order:
   railroads, steamships and the telegraph "made ... possible" the reach into interiors, "which led
   to" more trade and migration. The answer this story builds is a **chain of causes: machines unlocked
   the energy stored in coal and then oil; that energy, with new ways of making steel, chemicals,
-  electricity and precise machines, let the world make far more than before; and railroads,
-  steamships and the telegraph, built from that steel and driven by that coal, carried goods, people
-  and news into the interiors of continents, so trade and migration grew.**
+  electricity and precise machines, let the world make far more than before; and railroads and steamships, built from that steel and driven by that coal, carried goods and people into the interiors of continents, and the telegraph, run on electricity, carried news, so trade and migration grew.**
 - **Suggested skill:** 1.B Developments and Processes, "Explain a historical concept, development, or
   process." Students explain a process step by step: what the problem was, what the new technology
   did, what it made possible, and what followed.
@@ -246,9 +244,7 @@ came later.
 steam engine, and later the internal combustion engine, let people use the energy stored in coal and
 oil, which greatly increased the energy available. That energy, and new methods for making steel,
 chemicals, electricity and precise machines after 1850, let factories make far more goods, and new
-kinds of goods. Railroads, steamships and the telegraph, built of that steel and driven by that coal,
-carried goods, people and news into the interiors of continents, which led to more trade and more
-migration.
+kinds of goods. Railroads and steamships, built of that steel and driven by that coal, carried goods and people into the interiors of continents. The telegraph, which ran on electricity, carried news there. Together they led to more trade and more migration.
 
 **And it hands on a turn.** A few governments did not wait for these machines to arrive on their
 own: they decided to build industry themselves. That is Topic 5.6.

@@ -9271,7 +9271,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "06",
           "module": "Checkpoint 1",
           "label": "Module 06, Checkpoint 1",
-          "prompt": "Answer in four steps. (1) Choose ONE machine: Newcomen's steam engine, Watt's steam engine, or the internal combustion engine. Explain step by step how it let people use the energy stored in coal or oil, and give ONE piece of evidence that the energy people had grew greatly. (2) Choose ONE new method of the second industrial revolution (steel, chemicals, electricity, or precision machinery) and explain what it let people make or do. (3) Explain ONE idea Adam Smith used to argue against mercantilism, and ONE cause of Britain's change to free trade in 1846. (4) Name ONE country where tariffs stayed high or came back by 1900, and say what happened there.",
+          "prompt": "Answer in four steps. (1) Choose ONE machine: Newcomen's steam engine, Watt's steam engine, or the internal combustion engine. Explain step by step how it let people use the energy stored in coal or oil, and give ONE piece of evidence that the energy people had grew greatly. (2) Choose ONE new method of the second industrial revolution (steel, chemicals, electricity, or precision machinery) and explain what it let people make or do. (3) Explain ONE idea Adam Smith used to argue against mercantilism, and ONE cause of Britain's 1846 step toward free trade, the repeal of the Corn Laws. (4) Name ONE country where tariffs stayed high or came back by 1900, and say what happened there.",
           "skill": "",
           "skills": [],
           "skillRaw": "",

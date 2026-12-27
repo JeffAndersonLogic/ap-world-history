@@ -164,8 +164,7 @@ inferior races." Ferry was not describing the world. He was trying to win a vote
 **II. "Science" says so: Social Darwinism.** In 1859 Charles Darwin argued that living things change
 over many generations because the creatures best suited to their surroundings tend to survive and have
 young (natural selection). In 1864 the English writer Herbert Spencer called this "survival of the
-fittest." Other writers then carried the idea where Darwin's biology does not go: to human races and
-nations, which, they said, compete like animals, so that the strong rightly rule the weak. That is
+fittest." Darwin wrote about human ancestry and race himself in 1871, and shared many of the prejudices of his time. But natural selection only describes how living things change; it does not say who should rule. Other writers claimed that it did: races and nations, they said, compete like animals, so the strong rightly rule the weak. That is
 **Social Darwinism**. It took a much older belief in a **racial hierarchy**, a ranking of peoples with
 Europeans on top, and dressed it in the language of science, at a time when many readers trusted
 science more than anything (5.1). Its trick was to turn power into proof: if Britain ruled India, that
