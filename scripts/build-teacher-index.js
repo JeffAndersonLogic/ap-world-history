@@ -85,6 +85,7 @@ const TOOLS = [
   { kind: 'lesson', unit: '7', key: '7.1', title: 'Shifting Power After 1900', href: 'topic-7-1-os.html', undated: true },
   { kind: 'lesson', unit: '7', key: '7.2', title: 'Causes of World War I', href: 'topic-7-2-os.html', undated: true },
   { kind: 'lesson', unit: '7', key: '7.3', title: 'Conducting World War I', href: 'topic-7-3-os.html', undated: true },
+  { kind: 'lesson', unit: '7', key: '7.4', title: 'Economy in the Interwar Period', href: 'topic-7-4-os.html', undated: true },
   { kind: 'lesson', unit: '7', key: '7.12', title: 'Topics 7.1 and 7.2: Old Orders and Rival Powers', href: 'topic-7-12-os.html', undated: true },
   { kind: 'lesson', unit: '7', key: '7.45', title: 'Topics 7.4 and 7.5: Crisis and Control Between the Wars', href: 'topic-7-45-os.html', undated: true },
   { kind: 'lesson', unit: '7', key: '7.67', title: 'Topics 7.6 and 7.7: A Broken Peace and a Total War', href: 'topic-7-67-os.html', undated: true },
