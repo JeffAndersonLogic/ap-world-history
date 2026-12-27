@@ -149,7 +149,8 @@
     {
       title: 'Brazil: Coffee Smoke, 1933',
       label: 'Magazine report · United States, 13 March 1933 · quoted',
-      alt: 'Two quotations. Time magazine: "Day after day, month after month, clouds of oily, aromatic smoke billow up from the dumps on which Brazil\'s Government continues to burn coffee in a frantic effort to support its price." Later in the same report: "Results thus far barely permit Brazilian statesmen to say: Our wholesale burning has prevented a greater drop in coffee prices than might otherwise have occurred."',
+      // Curly quotation marks on purpose: the renderer does not escape alt text, so a straight one ends it.
+      alt: 'Two quotations. Time magazine: “Day after day, month after month, clouds of oily, aromatic smoke billow up from the dumps on which Brazil\'s Government continues to burn coffee in a frantic effort to support its price.” Later in the same report: “Results thus far barely permit Brazilian statesmen to say: ‘Our wholesale burning has prevented a greater drop in coffee prices than might otherwise have occurred.’”',
       sourceText: [
         '"Day after day, month after month, clouds of oily, aromatic smoke billow up from the dumps on which Brazil\'s Government continues to burn coffee in a frantic effort to support its price."',
         '"Results thus far barely permit Brazilian statesmen to say: \'Our wholesale burning has prevented a greater drop in coffee prices than might otherwise have occurred.\'"'
