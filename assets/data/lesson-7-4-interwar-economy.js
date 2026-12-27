@@ -30,24 +30,24 @@ window.BEHISTORICAL_LESSON = {
     unit: "Unit 7: Global Conflict",
     topic: "Topic 7.4",
     title: "Economy in the Interwar Period",
-    subtitle: "Four answers to one collapse: how democratic, fascist, communist, and popular-nationalist governments took a more active role in economic life after World War I and the Great Depression",
+    subtitle: "After a world war and a world depression, governments took charge of jobs, prices, land and factories: what each one controlled, who gained and who paid, and who could say no",
     feedbackToolUrl: "https://student.magicschool.ai/s/login?joinCode=czwb9Q",
     canvasSubmissionNote: "Organize your thinking here, submit your final work in Canvas."
   },
 
   learningTargets: [
     {
-      target: "I can explain why governments took a more active role in economic life after World War I and the onset of the Great Depression.",
+      target: "I can explain why governments took a more active role in economic life after World War I and the start of the Great Depression.",
       kc: "KC-6.3.I.B",
       theme: "Economic Systems"
     },
     {
-      target: "I can explain how the Soviet Union controlled its national economy through the Five-Year Plans and describe the repercussions for its population.",
+      target: "I can explain how the Soviet government controlled the national economy through the Five-Year Plans, and how its repressive policies harmed the population.",
       kc: "KC-6.3.I.A.i",
       theme: "Economic Systems"
     },
     {
-      target: "I can compare government intervention in the economy across the New Deal, the fascist corporatist economy, and governments with strong popular support in Brazil and Mexico.",
+      target: "I can compare how different governments responded to economic crisis: what they took charge of, who gained and who paid, and who could say no.",
       kc: "KC-6.3.I.B",
       theme: "Economic Systems"
     }
@@ -55,17 +55,17 @@ window.BEHISTORICAL_LESSON = {
 
   successCriteria: [
     {
-      criteria: "I can connect the exhaustion of total war and the 1929 stock market crash, unemployment, business failures, and collapsing global trade, to the end of hands-off government and the turn toward state intervention in economic life.",
+      criteria: "I can use both causes, the war (governments had already run railways, prices and factories) and the Great Depression (failed banks, lost jobs, shrinking trade), to explain why people wanted governments to act.",
       kc: "KC-6.3.I.B",
       theme: "Economic Systems"
     },
     {
-      criteria: "I can use specific evidence, the first Five-Year Plan, rapid industrialization, forced collectivization, forced labor, and the famine in Ukraine, to explain how Soviet state control of the economy produced negative repercussions for the population.",
+      criteria: "I can use specific evidence, such as targets set in Moscow, collective farms, deportations and the famine of the early 1930s, to explain how the Five-Year Plans controlled the economy and harmed the population.",
       kc: "KC-6.3.I.A.i",
       theme: "Economic Systems"
     },
     {
-      criteria: "I can compare the New Deal, the fascist corporatist economy, and the state-led economies of Brazil and Mexico as ideologically distinct forms of government intervention responding to the same economic crisis.",
+      criteria: "I can compare two governments with one similarity and one difference, support each with a specific detail, and give a reason for the difference.",
       kc: "KC-6.3.I.B",
       theme: "Economic Systems"
     }
@@ -98,185 +98,201 @@ window.BEHISTORICAL_LESSON = {
     {
       code: "KC-6.3.I.A.i",
       theme: "Economic Systems",
-      text: "In the Soviet Union, the government controlled the national economy through the Five-Year Plans, often implementing repressive policies, with negative repercussions for the population.",
+      text: "In the Soviet Union, the government controlled the national economy through the Five Year Plans, often implementing repressive policies, with negative repercussions for the population.",
       illustrativeExamples: []
     }
   ],
 
   lecture: {
-    title: "Economy in the Interwar Period: Four Answers to One Crisis",
-    intro: "Use these cards to track how the Great Depression ended the era of hands-off government, and how democratic, fascist, communist, and popular-nationalist states each answered the same collapse with a different kind of intervention.",
+    title: "Economy in the Interwar Period: Governments Take Charge",
+    intro: "Use these cards to compare five governments. Ask each one the same four questions: What went wrong? What did it take charge of? Who gained, and who paid? Who could say no?",
     videos: [
       {
-        title: "Heimler's History — AP World Topic 7.4",
-        url: "https://www.youtube.com/results?search_query=Heimler+AP+World+7.4+Economy+in+the+Interwar+Period",
-        previewImage: "../assets/images/commons/crowd-outside-nyse-dd023c.jpg",
-        prompt: "Watch for why governments took a more active economic role after WWI and the Depression, the Soviet Five-Year Plans and their human cost, and the New Deal, fascist corporatist, and Brazilian/Mexican responses."
+        title: "Heimler's History, AP World Topic 7.4",
+        url: "https://www.youtube.com/watch?v=7AlF1WByj1Y",
+        previewImage: "../assets/images/commons/unemployed-men-queued-outside-a-depression-soup-kitchen-opened-in-chic-4934af.jpg",
+        prompt: "Watch for what each government took charge of. Then check the date the Soviet plan began: was it before or after the crash?"
       }
     ],
     segments: [
       {
-        title: "The Bill Comes Due",
+        title: "I. A Country Burns Its Coffee",
         bullets: [
-          "Topic 7.3's total war did not end when the guns stopped: it left Europe's economies **exhausted**, indebted, inflated, and dependent on American loans.",
-          "In October 1929 the **stock market crash** triggered the **Great Depression**: mass **unemployment**, **business failures**, and **collapsing global trade** spread the disaster worldwide.",
-          "The crisis killed the old answer. The era of **hands-off government** was over, after 1929 the question was no longer **whether** governments would intervene in economic life, but **how**."
+          "In **June 1931**, near the port of Santos, Brazil's government began to burn coffee. By 1944 it had destroyed about **78 million sacks**, about as much as the whole world drank in three years.",
+          "*Time* magazine wrote in 1933 that \"clouds of oily, aromatic smoke\" rose from the dumps in \"a frantic effort to **support its price**.\"",
+          "The question of the topic: **why would a government burn its own country's coffee?** And why was a government running the coffee business at all?"
         ],
         image: {
-          title: "Crowd outside the New York Stock Exchange, October 1929",
-          caption: "The crash that went global, solemn crowds gather on Wall Street as the market collapses in October 1929.",
+          title: "Free coffee in Chicago, February 1931",
+          caption: "Men without jobs wait outside a kitchen in Chicago that offered free soup, coffee and doughnuts, February 1931. That June, Brazil began to burn coffee it could not sell. U.S. National Archives. Public domain.",
+          url: "../assets/images/commons/unemployed-men-queued-outside-a-depression-soup-kitchen-opened-in-chic-4934af.jpg",
+          sourceUrl: "https://commons.wikimedia.org/wiki/File:Unemployed_men_queued_outside_a_depression_soup_kitchen_opened_in_Chicago_by_Al_Capone%2C_02-1931_-_NARA_-_541927.jpg"
+        }
+      },
+      {
+        title: "II. How the World Economy Broke",
+        bullets: [
+          "**The war came first.** From 1914 to 1918 governments ran railways, set prices and told factories what to make. Most of those controls came off within a few years, but people had seen what a government could do.",
+          "**Then the money stopped.** American banks lent to Germany, Germany paid **reparations** to Britain and France, and they paid their war debts to the United States. The circle ran on American loans, and those were slowing by 1928.",
+          "In **October 1929** prices on the New York **stock market** crashed. About **9,000** American banks failed from 1930 to 1933. Countries raised **tariffs**, and world trade fell by about two-thirds in value.",
+          "In 1933 about **1 in 4** American workers had no job. This was the **Great Depression**, and people wanted someone to act."
+        ],
+        image: {
+          title: "Wall Street, October 1929",
+          caption: "Crowds in the street outside the New York Stock Exchange at the time of the crash, October 1929. Public domain.",
           url: "../assets/images/commons/crowd-outside-nyse-dd023c.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:Crowd_outside_nyse.jpg"
         }
       },
       {
-        title: "The New Deal",
+        title: "III. The United States: The New Deal",
         bullets: [
-          "**Franklin D. Roosevelt's New Deal** was the democratic answer in the United States: **relief, recovery, reform**.",
-          "The **Social Security Act** built a permanent safety net; the **Works Progress Administration (WPA)** put millions directly on the government payroll building roads, schools, and public art.",
-          "The New Deal did not end capitalism or democracy, it **permanently expanded government's role within them**, a lasting shift toward intervention inside a constitutional system."
+          "**Franklin Roosevelt** became president in March 1933 and began the **New Deal**. The government hired millions of people without jobs. The Civilian Conservation Corps alone planted about three billion trees.",
+          "It paid farmers to grow less, so that prices would rise. In 1933 cotton farmers were paid to **plow up** about 10 million acres.",
+          "In 1935 **Social Security** set up pensions for old age. At first it left out farm and household workers, which shut out most Black workers. Many landowners took the cotton money and pushed Black and white **sharecroppers** off the land.",
+          "**Who could say no?** The Supreme Court struck down two of the New Deal's biggest laws, and voters could remove the president. In 1936 they kept him. The New Deal did not end the Depression: about 19 percent of workers had no job in 1938."
         ],
         image: {
-          title: "Signing of the Social Security Act, 1935",
-          caption: "President Roosevelt signs the Social Security Act, the democratic state taking permanent responsibility for economic security.",
-          url: "../assets/images/commons/signing-of-the-social-security-act-7d6214.jpg",
-          sourceUrl: "https://commons.wikimedia.org/wiki/File:Signing_Of_The_Social_Security_Act.jpg"
-        }
-      },
-      {
-        title: "The Fascist Corporatist Economy",
-        bullets: [
-          "**Mussolini's Italy** built the **fascist corporatist economy**: the state organized **corporations** that partnered government with major industries, sector by sector.",
-          "**Labor unions were curtailed** and absorbed into state-run syndicates, workers lost independent bargaining power in exchange for promised national unity.",
-          "Fascist economics chased **self-sufficiency (autarky)** and **nationalist economic goals**, prestige projects and rearmament, at the cost of **individual rights**.",
-          "Intervention here served the state, not the citizen: the corporatist economy was mobilization economics wearing a peacetime uniform."
-        ],
-        image: {
-          title: "Benito Mussolini",
-          caption: "Mussolini, architect of the fascist corporatist economy, state-organized industry in service of nationalist goals.",
-          url: "../assets/images/commons/mussolini-biografia-5affd8.jpg",
-          sourceUrl: "https://commons.wikimedia.org/wiki/File:Mussolini_biografia.jpg"
-        }
-      },
-      {
-        title: "The Soviet Five-Year Plans",
-        bullets: [
-          "**Stalin's first Five-Year Plan (1928–1932)** put the entire national economy under state control, targeting **rapid industrialization** at any cost.",
-          "**Forced collectivization** seized peasant land into state farms; **peasant resistance** was answered with deportation and **forced labor**.",
-          "The result in Ukraine was catastrophic **famine**, the **Holodomor**, with millions dead while the state exported grain.",
-          "The Plans built steel mills and dams on a staggering scale, but the pattern is the Key Concept's: **state control prioritizing output over human well-being**, with repressive policies and negative repercussions for the population."
-        ],
-        image: {
-          title: "Joseph Stalin",
-          caption: "Stalin, who placed the Soviet economy under total state control through the Five-Year Plans, industrialization purchased with repression and famine.",
-          url: "../assets/images/commons/jstalin-secretary-general-cccp-1942-4a754d.jpg",
-          sourceUrl: "https://commons.wikimedia.org/wiki/File:JStalin_Secretary_general_CCCP_1942.jpg"
-        }
-      },
-      {
-        title: "Brazil & Mexico: State-Led Nationalism",
-        bullets: [
-          "The illustrative examples include **governments with strong popular support in Brazil and Mexico**, state-led intervention with a nationalist face.",
-          "In Brazil, **Getúlio Vargas** built **state-owned enterprises** and pushed **import substitution industrialization (ISI)**, manufacturing at home what the country had imported.",
-          "Mexico delivered the promises of its Revolution (Topic 7.1): sweeping **land reform** under Cárdenas, then the 1938 **oil nationalization** and the founding of **Pemex**, foreign companies out, national ownership in.",
-          "Both governments tied economic intervention to **national pride and popular legitimacy**, a third path that was neither Washington's, Rome's, nor Moscow's."
-        ],
-        image: {
-          title: "Economic crisis and political opportunity",
-          caption: "BeHistorical topic artwork for this card. Collapse in trade and employment made radical political answers plausible in places where they had been marginal.",
-          url: "",
-          sourceUrl: ""
-        }
-      },
-      {
-        title: "Four Answers to One Crisis",
-        bullets: [
-          "Line them up: **democratic** intervention (New Deal), **fascist** intervention (corporatist economy), **communist** intervention (Five-Year Plans), and **popular-nationalist** intervention (Brazil and Mexico).",
-          "The similarity is the Key Concept: after WWI and the Depression, **every** government took a more active role in economic life.",
-          "The differences are ideological: who controls the economy, who benefits, and what happens to rights, a ready-made **comparison** frame for essays.",
-          "Foreshadow Topic 7.6: the Depression is not just an episode, it is itself a **cause of the next war**, the economic despair that extremism fed on. Keep the thread for the **7.9** causation capstone."
-        ],
-        image: {
-          title: "Migrant Mother, 1936",
-          caption: "Dorothea Lange's 'Migrant Mother', the human face of the crisis that forced every kind of government to answer the same question.",
+          title: "Dorothea Lange's photograph of a mother in California, 1936",
+          caption: "Florence Owens Thompson and three of her children at a camp of pea pickers in Nipomo, California, March 1936. Dorothea Lange took the picture for a New Deal agency, the Resettlement Administration. It is often called \"Migrant Mother.\" Library of Congress. Public domain.",
           url: "../assets/images/commons/lange-migrantmother02-99276b.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:Lange-MigrantMother02.jpg"
+        }
+      },
+      {
+        title: "IV. Italy: The Fascist Corporatist Economy",
+        bullets: [
+          "**Benito Mussolini** and his Fascist Party had ruled Italy since 1922. **Fascism** put the nation and its leader above the rights of any person.",
+          "**Corporatism**, on paper: owners and workers of each industry sit together in one body, a **corporation**, with the state in charge. The government banned strikes and independent unions in **1926** and set up 22 corporations in **1934**.",
+          "In practice, owners stayed in control of their companies, and workers' pay was cut in 1927, 1930 and 1934. When big banks failed, the government created a state company, **IRI**, in 1933 to take over the businesses they had owned.",
+          "**Who could say no?** No court or election could stop Mussolini. The king could dismiss him, and did not until 1943."
+        ],
+        image: {
+          title: "\"The Corporate Order of the Fascist State\"",
+          caption: "Italian propaganda poster, 1930s: the parts of Italy's economy drawn inside one eagle, with the Fascist Party and the ministries near its head. The museum's file dates it 1931, but it lists 22 corporations, and those were set up in 1934. The Wolfsonian. Public domain.",
+          url: "../assets/images/commons/ordinamento-corporativo-dello-stato-fascista-order-of-the-corporate-st-d072ee.jpg",
+          sourceUrl: "https://commons.wikimedia.org/wiki/File:Ordinamento_Corporativo_dello_Stato_Fascista_(Order_of_the_Corporate_Structure_of_the_Fascist_State)_Edizioni_di_Propaganda%2C_Corporativa_Fascist_Italy_Mussolini_Eagle_poster_1931_Wolfsonian_WOLF018877_Unknown_designer_No_copyright.tif"
+        }
+      },
+      {
+        title: "V. Brazil and Mexico: Governments the Crowds Cheered",
+        bullets: [
+          "**Brazil.** Coffee earned about 70 percent of the money Brazil made from selling abroad, and its price fell from about 22 cents a pound (1929) to about 8 (1931). **Getúlio Vargas** took power in 1930. His government bought the extra coffee and burned it, so that less was for sale. Growers in Colombia sold more instead.",
+          "Vargas gave city workers labor laws and a **minimum wage** (1940), and many cheered him. The state ran the unions, and in **1937** he closed congress and ruled as a dictator. Farm workers got little.",
+          "**Mexico.** Here the trouble was older than the crash. **Lázaro Cárdenas** (president, 1934 to 1940) used the Constitution of 1917 to give out about **44 million acres**, most of it as **ejidos**, land held by a village. On **18 March 1938** he took over the property of foreign oil companies: **nationalization**.",
+          "**Who could say no?** After 1937, no one could vote Vargas out. In Mexico one party won every presidential election, but Cárdenas left when his term ended."
+        ],
+        image: {
+          title: "Lázaro Cárdenas, 1937",
+          caption: "Mexico's president, Lázaro Cárdenas, in the dark suit and tie, among a crowd beside a train in 1937, the year he took over the foreign-owned railways. The oil followed in 1938. Photographer unknown. Public domain.",
+          url: "../assets/images/commons/lazaro-cardenas-nacionaliza-ferrocarriles-1937-f41107.jpg",
+          sourceUrl: "https://commons.wikimedia.org/wiki/File:Lazaro_Cardenas_nacionaliza_ferrocarriles_1937.jpg"
+        }
+      },
+      {
+        title: "VI. The Soviet Union: The Five-Year Plans",
+        bullets: [
+          "The first **Five-Year Plan** began on **1 October 1928**, a year **before** the crash. The Soviet Union was a poor country of farmers, its cities were short of grain, and its leaders feared richer enemies.",
+          "In a **command economy** the government decides what is made, how much and at what price. Planners in Moscow set the targets. By official figures, steel went from about 4 million tons (1928) to nearly 18 million (1937), though many targets were missed.",
+          "**Collectivization** forced peasants onto **collective farms**, so the state could take their grain to feed cities and to sell abroad for machines. About **1.8 million** people called \"rich peasants\" (**kulaks**) were deported in 1930 and 1931.",
+          "The state kept taking grain while people starved. In the early 1930s at least **5 million** people died of hunger and the diseases that came with it, worst of all in **Ukraine** and **Kazakhstan**. No one could safely say no."
+        ],
+        image: {
+          title: "On the road, 1933",
+          caption: "Country people walking in search of food, Soviet Ukraine, 1933. Photograph by Alexander Wienerberger, an Austrian engineer who worked there. A book printed in Vienna in 1935 gave it the caption \"Hunger drives the peasants to wander\" (translated from German). Public domain.",
+          url: "../assets/images/commons/abb-10-der-hunger-treibt-die-bauern-auf-der-wanderung-045d72.jpg",
+          sourceUrl: "https://commons.wikimedia.org/wiki/File:Abb._10._Der_Hunger_treibt_die_Bauern_auf_der_Wanderung.jpg"
+        }
+      },
+      {
+        title: "VII. Who Could Say No?",
+        bullets: [
+          "**The same:** all five governments did more in their economies than most governments had done in peacetime before 1914.",
+          "**Different:** the American, Italian, Brazilian and Mexican governments steered economies that were mostly in private hands. The Soviet government ran nearly everything.",
+          "**The question to carry:** when a plan hurt people, who could stop it? Courts and voters, a king, a term limit, or no one? Your chart holds the answers.",
+          "Governments took charge at home. Most people in Africa, and many in Asia, lived under someone else's government. Topic 7.5 asks what happened when they asked for a say."
+        ],
+        image: {
+          title: "Steel in Brazil, 1940s",
+          caption: "Workers face the national steelworks being built at Volta Redonda, Brazil, in the 1940s, a government project begun under Vargas. Arquivo Nacional. Public domain.",
+          url: "../assets/images/commons/construcao-da-companhia-siderurgica-nacional-csn-0c47bb.jpg",
+          sourceUrl: "https://commons.wikimedia.org/wiki/File:Constru%C3%A7%C3%A3o_da_Companhia_Sider%C3%BArgica_Nacional_(CSN).tif"
         }
       }
     ]
   },
 
   map: {
-    title: "Map: The Interwar World, c. 1936",
-    url: "../assets/images/commons/world-1936-empires-colonies-territory-6d7758.png",
-    sourceUrl: "https://commons.wikimedia.org/wiki/File:World_1936_empires_colonies_territory.png",
-    caption: "The world of the mid-1930s, empires, new states, and rival economic systems, all working through the same global depression.",
-    intro: "Use the map to see why the Depression was global and the answers were national: a worldwide trading system collapsed together, but each state, the United States, Italy, the Soviet Union, Brazil, Mexico, answered inside its own borders and ideology.",
-    prompt: "Locate the United States, Italy, the Soviet Union, Brazil, and Mexico. Each answered the same global depression with a different form of state intervention. What about each country's situation, political system, resources, recent history, helps explain why its answer took the form it did?",
+    title: "Map: Five Governments Take Charge",
+    url: "../assets/images/instructional-maps/topic-7-4.svg",
+    sourceUrl: "../assets/images/instructional-maps/topic-7-4.svg",
+    caption: "A BeHistorical instructional map: the five governments this topic compares, and places in the story. Shaded regions mark places, not borders.",
+    intro: "Use the map to find the five governments you will compare and the places where the story happens. Look for the one country that is shaded differently, and use the key to see why.",
+    prompt: "Find the five countries. The Soviet Union has its own color. Use the date in the key and the date beside New York to explain why the Soviet plan could not have been a response to the crash. Then choose one other country and name one place on the map that shows its government taking charge.",
     notes: [
-      "**Global trade collapsed** after 1929, economies connected by exports, loans, and empire dragged each other down.",
-      "The **United States** answered within democracy (New Deal); **Italy** within fascism (corporatist economy); the **Soviet Union** within communism (Five-Year Plans).",
-      "**Brazil and Mexico** built state-led national economies with strong popular support, ISI, land reform, and oil nationalization.",
-      "One crisis, four ideological answers, and everywhere, government took a **more active role in economic life**."
+      "A **crash in New York** in October 1929 reached places that lived by selling one crop abroad, such as Brazil's coffee ports.",
+      "**Four governments** are shaded alike: the United States, Italy, Brazil and Mexico. Each one steered an economy that was mostly in private hands.",
+      "The **Soviet Union** is shaded differently: its Five-Year Plan began in 1928, before the crash, and its government ran nearly the whole economy.",
+      "The famine of the early 1930s was worst in **Ukraine** and **Kazakhstan**, both inside the Soviet Union."
     ]
   },
 
   deepReading: {
     title: "Who Runs the Economy Now",
-    desc: "A textbook-depth companion that gives the Depression a transmission mechanism, bank failure, the gold standard, tariffs and commodity collapse, and then does the Soviet Five-Year Plans with both halves of the accounting: rapid heavy industrialization, and the famine, deportation and camp labor that paid for it. Optional, and useful when a checkpoint asks about state control of the economy.",
+    desc: "A longer companion to the First & 10: how a crash in one country became a depression in most of the world, what the New Deal, fascist Italy, Vargas and Cárdenas really did, and how the Soviet plans built steel mills and starved villages. Optional, for students who want more depth.",
     url: "deep-reading-topic-7-4-interwar-economy.html"
   },
 
   first10: {
-    title: "First & 10: When the Money Stopped",
-    note: "Read the First & 10 narrative, answer the three questions, build your AI Coach prompt, then return to the 7.4 lesson path."
+    title: "First & 10: Governments Take Charge",
+    note: "Read the First & 10, answer the three questions and rate your confidence, then return to the 7.4 lesson path."
   },
 
   images: [
     {
-      title: "Crowd outside the New York Stock Exchange, October 1929",
-      url: "../assets/images/commons/crowd-outside-nyse-dd023c.jpg",
-      sourceUrl: "https://commons.wikimedia.org/wiki/File:Crowd_outside_nyse.jpg",
-      caption: "Wall Street, October 1929, the crash that triggered the global Depression.",
-      prompt: "What does this photograph capture about the onset of the crisis, and why did a crash in New York become a worldwide depression?"
+      title: "\"Work Pays America!\"",
+      url: "../assets/images/commons/wpa-work-pays-america-poster-f14854.jpg",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:WPA-Work-Pays-America-Poster.jpg",
+      caption: "Poster for the Works Progress Administration, a New Deal jobs program, 1936 to 1941.",
+      prompt: "What does this poster want Americans to believe about the government's jobs program?"
     },
     {
-      title: "Migrant Mother, 1936",
-      url: "../assets/images/commons/lange-migrantmother02-99276b.jpg",
-      sourceUrl: "https://commons.wikimedia.org/wiki/File:Lange-MigrantMother02.jpg",
-      caption: "Dorothea Lange's photograph of Florence Owens Thompson, commissioned by a New Deal agency to document the Depression.",
-      prompt: "This image was made FOR the government (a New Deal documentary project). How does that sourcing shape what it shows, and what does it reveal about why governments felt compelled to act?"
+      title: "\"The Corporate Order of the Fascist State\"",
+      url: "../assets/images/commons/ordinamento-corporativo-dello-stato-fascista-order-of-the-corporate-st-d072ee.jpg",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Ordinamento_Corporativo_dello_Stato_Fascista_(Order_of_the_Corporate_Structure_of_the_Fascist_State)_Edizioni_di_Propaganda%2C_Corporativa_Fascist_Italy_Mussolini_Eagle_poster_1931_Wolfsonian_WOLF018877_Unknown_designer_No_copyright.tif",
+      caption: "Italian propaganda poster, 1930s.",
+      prompt: "What does the shape of this chart say about who is in charge of owners and workers?"
     },
     {
-      title: "Signing of the Social Security Act, 1935",
-      url: "../assets/images/commons/signing-of-the-social-security-act-7d6214.jpg",
-      sourceUrl: "https://commons.wikimedia.org/wiki/File:Signing_Of_The_Social_Security_Act.jpg",
-      caption: "FDR signs Social Security into law, democratic government taking a permanent role in economic life.",
-      prompt: "How does this image document KC-6.3.I.B, governments taking 'a more active role in economic life', within a democracy rather than a dictatorship?"
+      title: "Lázaro Cárdenas, 1937",
+      url: "../assets/images/commons/lazaro-cardenas-nacionaliza-ferrocarriles-1937-f41107.jpg",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Lazaro_Cardenas_nacionaliza_ferrocarriles_1937.jpg",
+      caption: "Mexico's president among a crowd beside a train, 1937.",
+      prompt: "What does this photograph suggest about Cárdenas's support, and what can it not prove?"
     },
     {
-      title: "Joseph Stalin",
-      url: "../assets/images/commons/jstalin-secretary-general-cccp-1942-4a754d.jpg",
-      sourceUrl: "https://commons.wikimedia.org/wiki/File:JStalin_Secretary_general_CCCP_1942.jpg",
-      caption: "Stalin, the Five-Year Plans put the whole Soviet economy under state command.",
-      prompt: "Pair this portrait with what you know of collectivization and the Holodomor: what did total state control of an economy cost the population it claimed to serve?"
+      title: "At the food market in Kharkiv, 1933",
+      url: "../assets/images/commons/abb-6-auf-dem-lebensmittelmarkt-in-charkow-c16d81.jpg",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Abb._6._Auf_dem_Lebensmittelmarkt_in_Charkow.jpg",
+      caption: "Photograph by Alexander Wienerberger, Soviet Ukraine, 1933.",
+      prompt: "How does this photograph help explain what the Five-Year Plans cost the population?"
     }
   ],
 
   evidenceLab: {
-    title: "Evidence Lab: Reading the Crisis and the Responses",
-    task: "Choose one image and explain what it reveals about the economic crisis after 1929 or about one government's response to it, and which ideology that response served.",
-    prompt: "This image shows... It is evidence of [the crisis / democratic intervention / fascist intervention / communist intervention] because... It helps explain how governments responded to economic crisis because..."
+    title: "Evidence Lab: Reading Five Governments Through Evidence",
+    task: "Choose one card and explain what it shows about how one government took charge of its economy, who gained or who paid.",
+    prompt: "This card shows... It is evidence that... because... What it cannot show is..."
   },
 
   primarySource: {
-    title: "Primary Source: Franklin D. Roosevelt, First Inaugural Address (1933)",
-    intro: "Roosevelt took office in March 1933 at the bottom of the Depression, a quarter of American workers unemployed, banks failing by the thousand. His first inaugural address announced that the federal government would now act in the economy on a scale never seen in peacetime. Notice the language he reaches for: the vocabulary of the total war you studied in Topic 7.3.",
-    text: "This great Nation will endure as it has endured, will revive and will prosper... the only thing we have to fear is fear itself. This Nation asks for action, and action now. Our greatest primary task is to put people to work... It can be accomplished in part by direct recruiting by the Government itself, treating the task as we would treat the emergency of a war. I shall ask the Congress for the one remaining instrument to meet the crisis, broad Executive power to wage a war against the emergency, as great as the power that would be given to me if we were in fact invaded by a foreign foe.",
+    title: "Primary Source: Franklin D. Roosevelt, First Inaugural Address (4 March 1933)",
+    intro: "Franklin Roosevelt became president of the United States on 4 March 1933. About one worker in four had no job, and banks across the country had closed their doors. He gave this speech at the Capitol in Washington, and millions of people heard it on the radio. Three dots (...) mark words left out.",
+    text: "This Nation asks for action, and action now. Our greatest primary task is to put people to work. ... It can be accomplished in part by direct recruiting by the Government itself, treating the task as we would treat the emergency of a war ... // But in the event that the Congress shall fail to take one of these two courses, and in the event that the national emergency is still critical, I shall not evade the clear course of duty that will then confront me. I shall ask the Congress for the one remaining instrument to meet the crisis--broad Executive power to wage a war against the emergency, as great as the power that would be given to me if we were in fact invaded by a foreign foe.",
     questions: [
-      "What new role does Roosevelt claim for the federal government in economic life, and what specific actions does he promise?",
-      "Roosevelt repeatedly borrows the language of war, 'direct recruiting,' 'wage a war against the emergency.' How does this echo the total-war mobilization of Topic 7.3, and why would that vocabulary persuade his audience in 1933?",
-      "Compare the power Roosevelt requests with the power Stalin or Mussolini simply took. What does that difference reveal about democratic versus authoritarian responses to the same crisis?"
+      "What does Roosevelt say the government itself should do about jobs?",
+      "Twice Roosevelt compares the crisis to a war. What had Americans seen their government do in World War I that would make this comparison persuasive?",
+      "Roosevelt says he will ask Congress for more power, and only if Congress fails to act first. What do those two conditions tell you about who could say no to him?"
     ]
   }
 };

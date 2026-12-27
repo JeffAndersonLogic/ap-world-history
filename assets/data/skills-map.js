@@ -13455,77 +13455,83 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "06",
           "module": "Checkpoint 1",
           "label": "Module 06, Checkpoint 1",
-          "prompt": "Explain why governments took a more active role in economic life after World War I and the onset of the Great Depression, then use the Soviet Union as your case study: how did the Five-Year Plans control the national economy, and what were the repercussions for the population?",
+          "prompt": "Explain how the Soviet government controlled the national economy through the Five-Year Plans, and how its policies harmed the population. Include one thing the plans built, one repressive policy, and the link between them: how did building factories lead to hunger in the villages?",
           "skill": "",
           "skills": [],
           "skillRaw": "",
           "skillFrom": "",
           "terms": [
-            "Great Depression",
-            "stock market crash",
-            "unemployment",
-            "global trade",
-            "Five-Year Plans",
-            "rapid industrialization",
+            "Five-Year Plan",
+            "command economy",
+            "targets",
+            "steel",
+            "Magnitogorsk",
             "collectivization",
-            "forced labor",
-            "Holodomor",
-            "repressive policies"
+            "collective farm",
+            "kulaks",
+            "deportation",
+            "grain",
+            "famine",
+            "Ukraine",
+            "Kazakhstan"
           ],
           "criteria": [
-            "Connect WWI exhaustion and the 1929 crash to the end of hands-off government.",
-            "Explain the mechanism of the Five-Year Plans: state control, industrialization targets, collectivization.",
-            "Name the repercussions for the population explicitly, repression, forced labor, and the famine in Ukraine."
+            "Say how the government controlled the economy: who decided what was made.",
+            "Name one repressive policy and what it did to people.",
+            "Explain the link between the factories and the famine."
           ],
           "learningTargets": [
-            "I can explain why governments took a more active role in economic life after World War I and the onset of the Great Depression.",
-            "I can explain how the Soviet Union controlled its national economy through the Five-Year Plans and describe the repercussions for its population."
+            "I can explain how the Soviet government controlled the national economy through the Five-Year Plans, and how its repressive policies harmed the population."
           ],
           "successCriteria": [
-            "I can connect the exhaustion of total war and the 1929 stock market crash, unemployment, business failures, and collapsing global trade, to the end of hands-off government and the turn toward state intervention in economic life.",
-            "I can use specific evidence, the first Five-Year Plan, rapid industrialization, forced collectivization, forced labor, and the famine in Ukraine, to explain how Soviet state control of the economy produced negative repercussions for the population."
+            "I can use specific evidence, such as targets set in Moscow, collective farms, deportations and the famine of the early 1930s, to explain how the Five-Year Plans controlled the economy and harmed the population."
           ]
         },
         "checkpoint-two-response": {
           "ord": "10",
           "module": "Checkpoint 2",
           "label": "Module 10, Checkpoint 2",
-          "prompt": "Compare government intervention in the economy across at least two of the CED's illustrative examples, the New Deal, the fascist corporatist economy, and governments with strong popular support in Brazil and Mexico. Identify one similarity and one difference, and explain what the difference reveals about each government's ideology.",
+          "prompt": "First, explain why governments took a more active role in economic life after World War I and the start of the Great Depression. Then compare how two of these governments responded: the United States, Italy, Brazil, Mexico or the Soviet Union. Give one similarity and one difference, support each with a specific detail, and explain a reason for the difference.",
           "skill": "",
           "skills": [],
           "skillRaw": "",
           "skillFrom": "",
           "terms": [
+            "World War I",
+            "Great Depression",
             "New Deal",
-            "Social Security Act",
-            "WPA",
-            "corporatist economy",
+            "Social Security",
+            "Supreme Court",
+            "fascism",
+            "corporation",
             "Mussolini",
-            "autarky",
             "Vargas",
-            "import substitution industrialization",
+            "coffee",
+            "minimum wage",
             "Cárdenas",
-            "Pemex",
-            "oil nationalization",
-            "land reform"
+            "land reform",
+            "nationalization",
+            "Five-Year Plan"
           ],
           "criteria": [
-            "Use at least two illustrative examples with specific evidence for each.",
-            "Name one precise similarity (all expanded the state's economic role) and one precise difference (rights, control, beneficiaries).",
-            "Close with what the difference reveals: ideology shaped how each state intervened."
+            "Use both causes, the war and the Depression.",
+            "Name one similarity and one difference, each with a detail from both countries.",
+            "Give a reason for the difference. The fourth column of your chart, who could say no, can help."
           ],
           "learningTargets": [
-            "I can compare government intervention in the economy across the New Deal, the fascist corporatist economy, and governments with strong popular support in Brazil and Mexico."
+            "I can explain why governments took a more active role in economic life after World War I and the start of the Great Depression.",
+            "I can compare how different governments responded to economic crisis: what they took charge of, who gained and who paid, and who could say no."
           ],
           "successCriteria": [
-            "I can compare the New Deal, the fascist corporatist economy, and the state-led economies of Brazil and Mexico as ideologically distinct forms of government intervention responding to the same economic crisis."
+            "I can use both causes, the war (governments had already run railways, prices and factories) and the Great Depression (failed banks, lost jobs, shrinking trade), to explain why people wanted governments to act.",
+            "I can compare two governments with one similarity and one difference, support each with a specific detail, and give a reason for the difference."
           ]
         },
         "evidence-response": {
           "ord": "07",
           "module": "Evidence Lab",
           "label": "Module 07, Evidence Lab",
-          "prompt": "Compare government responses to interwar economic crisis. Use evidence from at least two political systems and explain what the responses reveal about changing expectations of the state.",
+          "prompt": "Make a claim that compares how two governments took charge of their economies. Use at least one card about each government, and explain what the cards show about who gained or who paid. Then say what your cards cannot show. Remember who made each one: several were made by the government itself.",
           "skill": "",
           "skills": [],
           "skillRaw": "",
@@ -13539,13 +13545,11 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "02",
           "module": "First & 10, Question 1",
           "label": "Module 02, First & 10, Question 1",
-          "prompt": "Explain why governments took a more active role in economic life after World War I and the onset of the Great Depression. Your answer should trace the chain: how did the war and then the crash discredit hands-off government? Use at least two specific effects of the Depression as evidence.",
-          "skill": "Causation",
-          "skills": [
-            "Causation"
-          ],
-          "skillRaw": "Causation",
-          "skillFrom": "reading q-skill badge",
+          "prompt": "Explain why governments took a bigger part in economic life after World War I. Use BOTH causes, the war and the Great Depression, and give ONE specific example of something a government took charge of.",
+          "skill": "",
+          "skills": [],
+          "skillRaw": "Cause and Effect",
+          "skillFrom": "",
           "terms": [],
           "criteria": [],
           "learningTargets": [],
@@ -13555,7 +13559,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "02",
           "module": "First & 10, Question 2",
           "label": "Module 02, First & 10, Question 2",
-          "prompt": "Compare the New Deal and the Soviet Five-Year Plans as government responses to economic crisis. Identify one meaningful similarity and one meaningful difference, and make sure your difference addresses the repercussions for each population, not just the policies.",
+          "prompt": "Choose TWO of the five governments. Explain ONE way their responses were similar and ONE way they were different. Use a specific detail from each country.",
           "skill": "Comparison",
           "skills": [
             "Comparison"
@@ -13571,12 +13575,12 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "02",
           "module": "First & 10, Question 3",
           "label": "Module 02, First & 10, Question 3",
-          "prompt": "Write a one-sentence claim answering this question: Did government intervention in the interwar economy do more to strengthen states or to serve their populations? Then support your claim with one specific piece of evidence from any of the responses you studied (New Deal, fascist corporatist economy, Five-Year Plans, Brazil, or Mexico).",
-          "skill": "Argumentation",
+          "prompt": "Stalin's words \"Either we do this, or we shall be forced to the wall\" are from November 1928. Use the date to explain why the first Five-Year Plan was NOT a response to the stock market crash. Then explain what problem Stalin said it would solve.",
+          "skill": "Sourcing",
           "skills": [
-            "Argumentation"
+            "Sourcing"
           ],
-          "skillRaw": "Argumentation",
+          "skillRaw": "Sourcing",
           "skillFrom": "reading q-skill badge",
           "terms": [],
           "criteria": [],
@@ -13587,7 +13591,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "01",
           "module": "Map & Geography Check",
           "label": "Module 01, Map & Geography Check",
-          "prompt": "Locate the United States, Italy, the Soviet Union, Brazil, and Mexico. Each answered the same global depression with a different form of state intervention. What about each country's situation, political system, resources, recent history, helps explain why its answer took the form it did?",
+          "prompt": "Find the five countries. The Soviet Union has its own color. Use the date in the key and the date beside New York to explain why the Soviet plan could not have been a response to the crash. Then choose one other country and name one place on the map that shows its government taking charge.",
           "skill": "",
           "skills": [],
           "skillRaw": "",
@@ -13601,7 +13605,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "08",
           "module": "Primary Source",
           "label": "Module 08, Primary Source",
-          "prompt": "What new role does Roosevelt claim for the federal government in economic life, and what specific actions does he promise? Roosevelt repeatedly borrows the language of war, 'direct recruiting,' 'wage a war against the emergency.' How does this echo the total-war mobilization of Topic 7.3, and why would that vocabulary persuade his audience in 1933? Compare the power Roosevelt requests with the power Stalin or Mussolini simply took. What does that difference reveal about democratic versus authoritarian responses to the same crisis?",
+          "prompt": "What does Roosevelt say the government itself should do about jobs? Twice Roosevelt compares the crisis to a war. What had Americans seen their government do in World War I that would make this comparison persuasive? Roosevelt says he will ask Congress for more power, and only if Congress fails to act first. What do those two conditions tell you about who could say no to him?",
           "skill": "",
           "skills": [],
           "skillRaw": "",
@@ -13615,12 +13619,12 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "05",
           "module": "AP Skill Builder",
           "label": "Module 05, AP Skill Builder",
-          "prompt": "In three to four sentences, compare TWO government responses to the interwar economic crisis (choose from: the New Deal, the fascist corporatist economy, the Soviet Five-Year Plans, Brazil/Mexico). Name one specific similarity, one specific difference, and explain what the difference reveals about the ideology behind each response.",
-          "skill": "Comparison",
+          "prompt": "Explain how Stalin's audience and purpose affect how a historian can use this speech. Finish this sentence, then add a second sentence that quotes words from the speech to support it: \"Because Stalin was trying to ..., this source is useful for showing ..., but it cannot show ...\"",
+          "skill": "Sourcing",
           "skills": [
-            "Comparison"
+            "Sourcing"
           ],
-          "skillRaw": "Comparison practice",
+          "skillRaw": "Sourcing and situation practice",
           "skillFrom": "skillBuilder.label",
           "terms": [],
           "criteria": [],

@@ -182,12 +182,12 @@ window.BEHISTORICAL_TEACHING = {
     { id: 'roadmap', label: 'Road Map', range: '5-6', minutes: 1, teacher: 'Read the seven headers.', students: 'Head a chart with five rows.', slide: 4 },
     { id: 'first10', label: 'First & 10', range: '6-19', minutes: 13, teacher: 'Read "Governments Take Charge" in class.', students: 'Read, answer three questions, rate confidence.', slide: 5 },
     { id: 'puzzle', label: 'I: The Puzzle', range: '19-21', minutes: 2, teacher: 'Time\'s words, then the four questions.', students: 'Copy the four chart headings.', slide: 6 },
-    { id: 'broke', label: 'II: How It Broke', range: '21-26', minutes: 5, teacher: 'The war as rehearsal, the loan circle, the crash.', students: 'Trace the circle, then break it.', slide: 8 },
+    { id: 'rehearsal', label: 'II: How It Broke', range: '21-26', minutes: 5, teacher: 'The war as rehearsal, the loan circle, the crash.', students: 'Trace the circle, then break it.', slide: 8 },
     { id: 'newdeal', label: 'III: The New Deal', range: '26-31', minutes: 5, teacher: 'What it did, who it missed, who could stop it.', students: 'Row 1 of the chart.', slide: 11 },
-    { id: 'italy', label: 'IV: Fascist Italy', range: '31-35', minutes: 4, teacher: 'The poster, then paper against practice.', students: 'Row 2 of the chart.', slide: 14 },
-    { id: 'latin', label: 'V: Brazil and Mexico', range: '35-46', minutes: 11, teacher: 'Coffee answered, Vargas, Cárdenas; model 2.C.', students: 'Source a speech; rows 3 and 4.', slide: 17 },
-    { id: 'soviet', label: 'VI: The Five-Year Plans', range: '46-55', minutes: 9, teacher: 'The date, the fear, the control, the cost.', students: 'Explain why the date matters.', slide: 23 },
-    { id: 'retell', label: 'VII: Who Could Say No?', range: '55-62', minutes: 7, teacher: 'Compare the five, then hide the chart.', students: 'Finish row 5; retell from the chart.', slide: 28 },
+    { id: 'poster', label: 'IV: Fascist Italy', range: '31-35', minutes: 4, teacher: 'The poster, then paper against practice.', students: 'Row 2 of the chart.', slide: 14 },
+    { id: 'coffee', label: 'V: Brazil and Mexico', range: '35-46', minutes: 11, teacher: 'Coffee answered, Vargas, Cárdenas; model 2.C.', students: 'Source a speech; rows 3 and 4.', slide: 17 },
+    { id: 'before', label: 'VI: The Five-Year Plans', range: '46-55', minutes: 9, teacher: 'The date, the fear, the control, the cost.', students: 'Explain why the date matters.', slide: 23 },
+    { id: 'brakes', label: 'VII: Who Could Say No?', range: '55-62', minutes: 7, teacher: 'Compare the five, then hide the chart.', students: 'Finish row 5; retell from the chart.', slide: 28 },
     { id: 'worktime', label: 'Work Time', range: '62-88', minutes: 26, teacher: 'Launch four modules, then circulate.', students: 'Skill Builder, Checkpoint 1, Evidence Lab, Checkpoint 2.', slide: 30 },
     { id: 'close', label: 'Landing', range: '88-90', minutes: 2, teacher: 'One sentence, and the hand-off to 7.5.', students: 'Say the topic in one sentence.', slide: 31 }
   ],
@@ -276,7 +276,7 @@ window.BEHISTORICAL_TEACHING = {
           { label: 'IV', text: 'The fascist corporatist economy' },
           { label: 'V', text: 'Governments the crowds cheered' },
           { label: 'VI', text: 'The Five-Year Plans' },
-          { label: 'VII', text: 'Who could say no?', key: true }
+          { label: 'VII', text: 'Who could say no?' }
         ],
         thenLabel: 'Then', then: 'Skill Builder · Checkpoint 1 · Evidence Lab · Checkpoint 2'
       },
@@ -510,19 +510,19 @@ window.BEHISTORICAL_TEACHING = {
       title: 'How Italy\'s government drew its economy.',
       footer: 'A corporation here is **not a company**. Who is in charge of an eagle?',
       template: {
-        side: 'left', caption: 'Italian government poster, about 1931',
+        side: 'left', caption: 'Italian propaganda poster, 1930s',
         steps: [
           { label: 'Since 1922', text: 'Benito **Mussolini** and his Fascist Party rule Italy.' },
           { label: 'Fascism', text: 'The nation and its **leader** come above any person\'s rights.' },
           { label: 'The plan', key: true, text: 'Owners and workers of each industry join one **corporation**, with the state in charge.' },
-          { label: 'The poster', text: 'All of it fits inside **one eagle**.' }
+          { label: 'The poster', text: 'It lists all **22 corporations** inside one eagle.' }
         ]
       },
       notes: {
         minutes: 1,
-        keys: ['A real poster, made by the regime', 'Shows how the government wanted to be seen', 'Fascism: nation and leader above everyone', 'Mussolini in power since 1922', 'A corporation here is not a company'],
+        keys: ['A real poster, printed 1934 or later', 'Shows how the government wanted to be seen', 'Fascism: nation and leader above everyone', 'Mussolini in power since 1922', 'A corporation here is not a company'],
         land: [
-          'The poster is real, made by Mussolini\'s government about 1931. Its title means "the corporate order of the Fascist State." It is a source about what the regime wanted people to believe, not proof of how the economy worked.',
+          'The poster is real, printed as Fascist propaganda. The museum that holds it dates it 1931, but it lists 22 corporations, and those were set up in 1934, so it was probably printed then or later. Its title means "the corporate order of the Fascist State." It is a source about what the regime wanted people to believe, not proof of how the economy worked.',
           'Fascism puts the nation and its leader above the rights of any person. Mussolini and his party had been in power since 1922, before the crash, and by the end of 1926 every other party was banned.',
           'Define the word: a corporation here is an official body that joins the owners and the workers of one industry, with the state in charge. It is not a company.'
         ],
@@ -753,7 +753,7 @@ window.BEHISTORICAL_TEACHING = {
         minutes: 1,
         keys: ['A real Soviet poster, 1930', 'Swastikas on the crocodile: name them first', 'The monsters: enemies from abroad', 'Poor, farming country among rich ones', 'Cities short of grain in 1928', 'Do not work through Stalin\'s 1928 speech'],
         land: [
-          'The poster is real, printed in 1930. The flag says "The Five-Year Plan in four years"; the words at the bottom say "Strengthen the defense of the USSR!" The monsters stand for the enemies the government said were closing in from abroad: the crocodile is built of tanks, the cannon is labeled "crusade" and wears a priest\'s cloth, and the frog\'s tongue says "slander."',
+          'The poster is real, printed in 1930. The flag says "The Five-Year Plan in four years"; the words at the bottom say "Strengthen the defense of the USSR!" The monsters stand for enemies the government warned about: the crocodile built of tanks is German fascists, the cannon labeled "crusade" in a priest\'s cloth is the Church, and the frog whose tongue says "slander" is the Social Democrats, a rival party.',
           'The crocodile wears swastikas. Say so before a student does: the Soviet artist put them there to mark an enemy. Hitler was not yet in power in 1930; Topic 7.6 tells that story.',
           'What went wrong in the Soviet Union was not the crash. It was a poor country of farmers, ruled by a Communist government, among richer capitalist countries. Its leaders believed they would be crushed if they did not catch up. And in 1928 its cities were short of grain.',
           'The poster is propaganda. It shows what the government wanted people to fear. The Skill Builder gives students Stalin\'s own words from November 1928, so leave that speech for them.'
@@ -925,7 +925,7 @@ window.BEHISTORICAL_TEACHING = {
         modules: [
           { code: 'Module 05', name: 'Skill Builder', note: 'Source a speech by Stalin, 1928.', url: '../unit-7/lesson-7-4-interwar-economy.html#modules' },
           { code: 'Module 06', name: 'Checkpoint 1', note: 'On your own, no coach.', url: '../unit-7/lesson-7-4-interwar-economy.html#modules' },
-          { code: 'Module 07', name: 'Evidence Lab', note: 'Photographs, posters and a law, 1931 to 1937.', url: '../unit-7/lesson-7-4-interwar-economy.html#modules' },
+          { code: 'Module 07', name: 'Evidence Lab', note: 'Posters, photographs and a magazine report.', url: '../unit-7/lesson-7-4-interwar-economy.html#modules' },
           { code: 'Module 10', name: 'Checkpoint 2', note: 'Draft, work with Socrates, revise.', url: '../unit-7/lesson-7-4-interwar-economy.html#modules' }
         ]
       },
@@ -952,7 +952,7 @@ window.BEHISTORICAL_TEACHING = {
         minutes: 2,
         keys: ['A real photograph: Soviet Ukraine, 1933', 'Hungry peasants on the road', 'The people who paid', 'Say the topic in one sentence', 'Hand off to 7.5'],
         land: [
-          'The photograph is real, taken in 1933 by Alexander Wienerberger. His caption says that hunger is driving the peasants to wander. Let it sit a moment before you speak.',
+          'The photograph is real, taken in 1933 by Alexander Wienerberger. The caption printed with it in a 1935 book says that hunger is driving the peasants to wander. Let it sit a moment before you speak.',
           'The sentence on the slide answers learning objective D. Governments took charge after the war and the Depression, and they differed in what they controlled, who gained and who paid, and whether anyone could say no.',
           'Leave the 7.5 question open. Do not answer it.'
         ],

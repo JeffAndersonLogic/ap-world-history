@@ -75,8 +75,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "VII",
-            "text": "Who could say no?",
-            "key": true
+            "text": "Who could say no?"
           }
         ],
         "thenLabel": "Then",
@@ -363,7 +362,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kc": "KC-6.3.I.B",
       "template": {
         "side": "left",
-        "caption": "Italian government poster, about 1931",
+        "caption": "Italian propaganda poster, 1930s",
         "steps": [
           {
             "label": "Since 1922",
@@ -380,13 +379,13 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "The poster",
-            "text": "All of it fits inside **one eagle**."
+            "text": "It lists all **22 corporations** inside one eagle."
           }
         ],
         "visual": {
           "url": "../assets/images/commons/ordinamento-corporativo-dello-stato-fascista-order-of-the-corporate-st-d072ee.jpg",
           "alt": "A black-and-white Italian poster titled Ordinamento Corporativo dello Stato Fascista: a huge dark eagle whose chest and wings are filled with boxes of small print joined by lines",
-          "credit": "Italy, about 1931 · Public domain",
+          "credit": "Italy, 1930s · The Wolfsonian · Public domain",
           "position": "50% 50%"
         }
       }
@@ -1077,7 +1076,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "code": "Module 07",
             "name": "Evidence Lab",
-            "note": "Photographs, posters and a law, 1931 to 1937.",
+            "note": "Posters, photographs and a magazine report.",
             "url": "../unit-7/lesson-7-4-interwar-economy.html#modules"
           },
           {

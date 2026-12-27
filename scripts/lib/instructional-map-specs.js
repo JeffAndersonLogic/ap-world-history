@@ -1645,6 +1645,35 @@ module.exports = [
     note: 'The dots mark places in the story. Shaded regions show roughly where each old order stood, not its borders.'
   },
   {
+    // Topic 7.4. The five governments the lesson compares, and the places in
+    // the story. The Soviet Union has its own color because its plan began
+    // before the crash and its government ran nearly everything.
+    id: 'topic-7-4',
+    code: 'Topic 7.4',
+    title: 'Five Governments Take Charge, 1928 to 1940',
+    subtitle: 'Topic 7.4 \u00b7 Economy in the Interwar Period',
+    highlights: [
+      { zone: 'unitedStates', label: 'UNITED STATES', labelSide: 'above', tone: 'sage', legend: 'Steered an economy that was mostly in private hands' },
+      { zone: 'mexico', label: 'MEXICO', labelSide: 'left', tone: 'sage', legend: 'Steered an economy that was mostly in private hands' },
+      { zone: 'brazil', label: 'BRAZIL', tone: 'sage', legend: 'Steered an economy that was mostly in private hands' },
+      { zone: [12.5, 43, 5, 4], label: 'ITALY', labelSide: 'left', tone: 'sage', legend: 'Steered an economy that was mostly in private hands' },
+      { zone: [72, 54, 42, 11], label: 'SOVIET UNION', labelSide: 'below', tone: 'plum', legend: 'Ran nearly the whole economy; first Five-Year Plan, 1928' }
+    ],
+    points: [
+      { at: [-74.0, 40.7], label: 'New York', note: 'stock crash, Oct. 1929', side: 'right' },
+      { at: [-46.3, -23.9], label: 'Santos', note: 'coffee burned from 1931', side: 'right' },
+      { at: [-99.1, 19.4], label: 'Mexico City', note: 'oil speech, 18 March 1938', side: 'left' },
+      { at: [12.5, 41.9], label: 'Rome', note: '22 corporations, 1934', side: 'right' },
+      { at: [36.2, 50.0], label: 'Kharkiv', note: 'famine, 1932 to 1933', side: 'right' },
+      { at: [59.0, 53.4], label: 'Magnitogorsk', note: 'steelworks from 1929', side: 'right' }
+    ],
+    legend: [
+      { kind: 'area', tone: 'sage', text: 'Steered an economy that was mostly in private hands' },
+      { kind: 'area', tone: 'plum', text: 'Ran nearly the whole economy; first Five-Year Plan, 1928' }
+    ],
+    note: 'BeHistorical instructional map. The dots mark places in the story. Shaded regions are approximate, not borders.'
+  },
+  {
     // Combined lesson 7.45 (Topics 7.4 and 7.5). Two stories: governments that
     // took charge, and land that changed hands. Not every mandate is shaded.
     id: 'topic-7-45',

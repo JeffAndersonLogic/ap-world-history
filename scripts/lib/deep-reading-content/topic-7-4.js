@@ -3,31 +3,17 @@
 /**
  * Topic 7.4, Economy in the Interwar Period: the deep reading.
  *
- * Why this exists. The success criteria ask a student to connect the exhaustion
- * of total war and the 1929 crash to the end of hands-off government, and then
- * to explain Soviet Five-Year Plans with their consequences for the population.
- * Those look like two separate topics and they are one: both are answers to the
- * question of how much of an economy a state should run, asked by governments
- * that had just discovered during the war that they could run one.
+ * Rewritten 2026-12-27 from docs/TOPIC-7-4-STORY-DRAFT.md, for the topic rebuild.
+ * The older chapter told the Five-Year Plans as one of several answers to the
+ * crash, left out Italy, Brazil and Mexico (three of the CED's own examples) and
+ * spent its room on Germany, which is Topic 7.6's.
  *
- * The organizing argument: the interwar period is a global experiment in state
- * economic control, with several competing answers, and the war is the reason
- * the experiment was possible. Every ministry that had directed factories from
- * 1914 to 1918 was proof of concept. What the Depression did was destroy the
- * credibility of the alternative.
- *
- * Three things carried deliberately:
- *
- *   1. The Depression's transmission mechanism, not just its existence. Gold
- *      standard plus tariffs plus bank failure is how a New York crash reaches
- *      a Brazilian coffee grower, and a student without the chain has weather
- *      rather than history.
- *   2. The Five-Year Plans get honest accounting on both sides: real and rapid
- *      heavy industrialization, and famine, forced labor and terror. Writing
- *      only one is a failure of the topic.
- *   3. The Holodomor belongs here as economic policy and again in Topic 7.8 as
- *      atrocity, and the chapter says so, because that dual placement is itself
- *      the argument about what collectivization was.
+ * What this chapter adds to the First & 10: the roads a crash travels, who was
+ * left out of the New Deal, what Italy's charter really said, how to read a
+ * speech made to win support, and the grain that ties the steel to the famine.
+ * It asks every government the lesson's four questions. The famine is taught as
+ * policy here; the debate over intent belongs to Topic 7.8. Every claim is a
+ * row in docs/TOPIC-7-4-CLAIM-LEDGER.md.
  */
 
 module.exports = {
@@ -39,233 +25,244 @@ module.exports = {
   docTitle: 'BeHistorical | Deep Reading | Topic 7.4: Who Runs the Economy Now',
   eyebrow: 'Topic 7.4 &nbsp;·&nbsp; Deep Reading &nbsp;·&nbsp; AP World History: Modern',
   titleHtml: 'Who Runs the Economy <em>Now</em>',
-  deck: `Between the wars, governments everywhere answered a question they had never had to ask: how much of an economy should the state run? They asked it because the war had proved they could, and they had to answer it because the Depression destroyed the case for leaving things alone. This chapter is the transmission mechanism of a global slump and the competing answers it produced, including the most extreme one.`,
-  meta: ['Four sections', 'The war\'s lesson, the crash, the answers, the cost', 'Read alongside the First & 10'],
+  deck: `A world war showed that governments could run an economy, and a world depression made people demand that they try. This chapter goes deeper into five governments that took charge. Ask each one the same four questions: what went wrong, what did it take charge of, who gained and who paid, and who could say no?`,
+  meta: ['Four sections', 'The crash, the New Deal and Italy, Brazil and Mexico, the Soviet plans', 'Read alongside the First & 10'],
   footerNote: 'Topic 7.4 &nbsp;·&nbsp; Who Runs the Economy Now &nbsp;·&nbsp; Companion to the First &amp; 10',
 
   howTo: {
     heading: 'How to Use This',
-    intro: `Section 01 is the war's economic legacy, which is why the rest is possible. Section 02 is how a crash in one country became a slump everywhere, and it is the mechanism the success criteria want. Section 03 is the range of answers, and section 04 is the Soviet case in the detail the criteria specify, with both sides of the ledger.`,
+    intro: `Each section takes one part of the story further than the First & 10 could. You do not have to read all four. If you are comparing two governments for Checkpoint 2, read the sections about them.`,
     steps: [
-      `<b>01 What the war taught governments:</b> ministries, debt, and a precedent.`,
-      `<b>02 The transmission mechanism:</b> how <span class="num">1929</span> in New York reached a farm in Brazil.`,
-      `<b>03 The answers:</b> deflation, the New Deal, autarky, and why democracies were on trial.`,
-      `<b>04 The Soviet answer:</b> Five-Year Plans, collectivization, and the accounting on both sides.`,
-      `<b>Then the closing section</b>, which turns all of it into comparison sentences you can write.`
+      `<b>01 The rehearsal and the crash:</b> how one country's crash reached the world.`,
+      `<b>02 The New Deal and the corporations:</b> the United States and Italy.`,
+      `<b>03 Governments the crowds cheered:</b> Brazil and Mexico.`,
+      `<b>04 The government that ran everything:</b> the Soviet Union.`,
+      `<b>Then the closing section</b>, which shows four explanations with the claim, the evidence and the reason in place.`
     ]
   },
 
   empires: [
-    // ── 01 ────────────────────────────────────────────────────────────────────
     {
-      id: 'legacy',
+      id: 'break',
       num: '01',
       accent: 'gold',
-      name: 'What the War Left in the Filing Cabinet',
-      navLabel: 'The war\'s legacy',
-      dates: '1918 to 1929 &nbsp;·&nbsp; Precedent, debt, and a fragile order',
-      thesis: `Before <span class="num">1914</span> the respectable position across most of the industrial world was that governments should balance budgets, hold the currency to gold, and otherwise leave the economy alone. Four years of total war produced a working demonstration that they could do the opposite, and that demonstration does not disappear when the shooting stops.`,
+      name: "The Rehearsal and the Crash",
+      navLabel: "How it broke",
+      dates: "1914 to 1933 &nbsp;·&nbsp; The war, the loans, the crash",
+      thesis: `Two things had to happen before governments took charge. A war had to show that they could. Then the world economy had to break so badly that people demanded it.`,
       parts: [
         {
-          heading: 'The precedent',
+          heading: "What the war left behind",
           blocks: [
-            { p: `The Topic 7.3 chapter describes what states built to fight: ministries directing factories, allocation of raw materials, control of railways and shipping, rationing, price controls, direction of labor, and borrowing on a scale nobody had contemplated. All of it was justified as emergency measure and all of it worked well enough to win a war.` },
-            { p: `Two things follow. The administrative capacity is now real: the departments existed, the statistics were being collected, and a generation of officials knew how to do it. And the political argument has changed: a government that could organize an economy to produce shells can be asked why it cannot organize one to produce houses, and it was asked, loudly, by populations that had been promised something for their sacrifice.` }
+            { p: `Before <span class="num">1914</span> most governments of rich countries left prices and jobs to <span class="kt">the market</span>, meaning the choices of buyers and sellers. The First World War changed that for four years. Governments ran railways, set prices and told factories what to make (Topic <span class="num">7.3</span>). In the United States the government ran the country's railroads from the end of <span class="num">1917</span> until March <span class="num">1920</span>, and a War Industries Board decided which factories got steel first.` },
+            { p: `When the war ended, most of these controls came off within a few years. Most leaders wanted to go back to normal. But the experience stayed. Officials had learned how to collect the numbers, set a price and hire people by the thousand. In the 1930s, when the United States government built new agencies in a hurry, some of them were copied from the ones it had used in the war.` }
           ]
         },
         {
-          heading: 'The debts, and a reconstruction that depended on a circle',
+          heading: "Money that moved in a circle",
           blocks: [
-            { p: `The war was financed by borrowing, and the resulting obligations formed a circuit worth understanding because it broke. Germany owed <span class="kt">reparations</span> to the Allies under the Versailles settlement. Britain and France owed war debts to the United States. Germany, unable to pay from a damaged economy, borrowed heavily from American lenders, notably after the Dawes Plan of <span class="num">1924</span> restructured the schedule.` },
-            { p: `Follow the money round: American loans to Germany funded German reparations to Britain and France, which funded their war debt payments to the United States. That circuit made the mid-<span class="num">1920</span>s look like recovery, and it had one obvious vulnerability, which is that it depended entirely on American lending continuing. When American capital stopped flowing outward after <span class="num">1929</span>, the whole circle stopped at once.` },
-            { p: `The other inherited commitment was the <span class="kt">gold standard</span>, which most states worked to restore in the <span class="num">1920</span>s as a symbol of a return to normality. Section 02 is about why that decision turned a severe recession into a global depression.` },
-            { note: {
-              kind: 'misconception',
-              label: 'Common mistake to avoid',
-              html: `Do not write that the <span class="num">1920</span>s were simply a boom that ended in a crash. The decade looked very different depending on where you stood. The United States saw real growth; Germany passed through hyperinflation in <span class="num">1923</span> before stabilizing on borrowed money; Britain had persistently high unemployment through the decade and a general strike in <span class="num">1926</span>; agricultural prices were weak across much of the world for years before <span class="num">1929</span>, which mattered enormously to producer economies in Latin America, Africa and Asia. "Roaring twenties" describes a particular experience in particular countries, and a global answer should say whose decade it was.`
-            } }
+            { p: `The peace had a weak spot, and it was money. Germany owed <span class="kt">reparations</span>, payments for war damage, mostly to France and Britain. France and Britain owed the United States for what they had borrowed during the war. Germany could not pay out of its own pocket, so it borrowed from American banks.` },
+            { p: `Follow one dollar. An American bank lends it to Germany. Germany pays it to France. France pays it back to the United States. As long as Americans kept lending, everyone could pay. In <span class="num">1928</span> the lending began to slow, because Americans could make more money buying stocks in New York.` }
+          ]
+        },
+        {
+          heading: "How a crash became a depression",
+          blocks: [
+            { p: `In October <span class="num">1929</span> prices on the New York stock market fell hard. A stock market crash does not have to ruin the world. This one did, because the trouble traveled along four roads at once.` },
+            { p: `<b>Banks.</b> About <span class="num">9,000</span> American banks failed between <span class="num">1930</span> and <span class="num">1933</span>. When a bank closed, families lost their savings, and shops and farms lost the loans they lived on. <b>Loans abroad.</b> American lending to other countries dried up, and the circle broke. <b>Trade.</b> The United States raised its <span class="kt">tariffs</span>, taxes on goods from other countries, in <span class="num">1930</span>. Other countries raised theirs. Each one was protecting its own workers, and together they shrank the trade that all of them needed. By <span class="num">1933</span> the value of world trade had fallen by about two-thirds. <b>Prices.</b> Countries that lived by selling one crop or one metal abroad were hit very hard. Brazil's coffee sold for about <span class="num">22</span> cents a pound in New York in <span class="num">1929</span>, and about <span class="num">8</span> cents in <span class="num">1931</span>.` },
+            { p: `This was the <span class="kt">Great Depression</span>. In <span class="num">1933</span> about one American worker in four had no job. In early <span class="num">1932</span> about six million Germans were registered as out of work.` },
+            { note: { kind: 'howknow', label: 'How we know: the countries that left gold first', html: `Many countries had tied their money to gold: a fixed amount of money could always be traded for a fixed weight of it. This was the gold standard. In a slump it was a trap. A government that was losing gold had to raise interest rates and cut spending, which put more people out of work. How do historians know that this made the Depression worse? They compared countries. Britain gave up gold in <span class="num">1931</span>, the United States in <span class="num">1933</span> and France not until <span class="num">1936</span>. In general, the earlier a country left, the earlier its recovery began. One country's story could be luck. The same pattern across many countries is evidence.` } },
+            { note: { kind: 'misconception', label: 'Common mistake to avoid', html: `Do not write that the tariff of <span class="num">1930</span> caused the Great Depression. The slump had already begun in <span class="num">1929</span>. Historians agree that tariffs made it worse, and disagree about how much.` } }
           ]
         }
       ],
       useThis: {
-        tool: `Emergency capacity becoming permanent capacity. <em>The mechanism is that a state which builds ministries, statistics and expertise to run an economy in wartime still has them afterward, so the question stops being whether government can direct an economy, which has been demonstrated, and becomes whether it should, which is a political argument the pre-war consensus is much less able to win.</em>`,
-        limit: `Capacity is not the same as use. Most governments dismantled a great deal of their war machinery in the early <span class="num">1920</span>s and tried to return to the old orthodoxy, so this explains why intervention was available in the <span class="num">1930</span>s rather than why it happened.`,
-        comparison: `Against the <em>mercantilist</em> states in Topic 4.5: those directed trade to accumulate bullion and to deny it to rivals. This is a different aim, managing employment and output inside a national economy, using instruments that only an industrial state with a statistical apparatus could operate.`
+        tool: `Two causes, not one. <em>The war showed that a government could run an economy, and the Depression made people demand that it try. The Key Concept names both, so an explanation that starts in <span class="num">1929</span> has lost half of the answer.</em>`,
+        limit: `The war explains why governments knew how to act. It does not explain why they waited until the 1930s, because most of them gave the controls up in the 1920s. The Depression explains the timing.`,
+        comparison: `Compare the <em>mercantilist</em> governments of Unit <span class="num">4</span>, which also took charge of trade. They wanted to pull in gold and silver and keep them from rivals. Governments in the 1930s wanted jobs and steady prices at home.`
       },
       terms: [
-        ['Reparations', 'The payments required of Germany under the Versailles settlement, the obligation at the center of the interwar debt circuit.'],
-        ['Dawes Plan', 'The 1924 restructuring of German reparations that opened the way to large American lending and the mid-decade recovery.'],
-        ['Gold standard', 'Fixing a currency to a set weight of gold, restored in the 1920s as a mark of normality and the channel that spread the Depression.'],
-        ['Hyperinflation', 'The 1923 collapse of the German currency, which destroyed savings and shaped German politics long before the Depression arrived.'],
-        ['Laissez-faire', 'The pre-war orthodoxy that government should balance budgets, hold to gold and leave the economy alone, which the 1930s discredited.']
+        ["The market", "The choices of buyers and sellers, which set prices and jobs when a government leaves them alone."],
+        ["Reparations", "Payments that Germany had to make for the damage of the First World War."],
+        ["Tariff", "A tax on goods from another country, meant to protect sellers at home."],
+        ["Gold standard", "A promise to trade a country's money for a fixed weight of gold. In a slump it forced governments to cut when they needed to spend."],
+        ["Great Depression", "The worldwide economic collapse that began in 1929: failed banks, lost jobs, falling prices and shrinking trade."]
       ]
     },
 
-    // ── 02 ────────────────────────────────────────────────────────────────────
     {
-      id: 'transmission',
+      id: 'newdeal',
       num: '02',
-      accent: 'rust',
-      name: 'How a Crash Became a Depression Everywhere',
-      navLabel: 'Transmission',
-      dates: '1929 to 1933 &nbsp;·&nbsp; The chain',
-      thesis: `The stock market crash of October <span class="num">1929</span> is the famous event and it is not the mechanism. A stock market can fall without producing a decade of mass unemployment. What turned a crash into a global depression is a chain with four links, and a student who can name them is doing economics rather than describing weather.`,
-      parts: [
-        {
-          heading: 'The four links',
-          blocks: [
-            { p: `<b>1. Banks fail, and credit disappears.</b> Falling asset prices and defaults put banks under strain, depositors withdraw in panic, and banks that would have been solvent in calm conditions collapse. Each failure destroys deposits and withdraws lending from businesses that were viable. The United States saw waves of bank failures into <span class="num">1933</span>, and central banks generally did not act as aggressively as later practice would suggest, partly because of the second link.` },
-            { p: `<b>2. The gold standard exports the contraction.</b> Under a fixed gold parity a country losing gold must raise interest rates and cut spending to defend the exchange rate, which is exactly the opposite of what a slumping economy needs. So the gold standard took a contraction in one country and transmitted it to its trading partners as a policy obligation. This is the single most important link and it is the one most often missed. Countries that left gold earlier, as Britain did in <span class="num">1931</span>, generally began recovering earlier, which is the evidence that the mechanism is real.` },
-            { p: `<b>3. Tariffs collapse world trade.</b> Governments protected domestic producers by raising tariffs, the United States notably with the Smoot-Hawley tariff of <span class="num">1930</span>, and trading partners retaliated. The result is the classic composition problem: each tariff is rational for one country and the sum of them shrinks the trade that everyone's exports depend on. World trade contracted enormously in the early <span class="num">1930</span>s.` },
-            { p: `<b>4. Commodity prices collapse, and the periphery is hit hardest.</b> Economies that exported one or two primary products, and Unit 5 explains how many were structured that way, faced prices that fell further and faster than manufactured goods prices. A Brazilian coffee grower, a Chilean nitrate miner, an Egyptian cotton farmer, a Malayan rubber tapper or a Gold Coast cocoa farmer had no domestic market to fall back on. Colonies could not devalue, could not set tariffs, and in several cases were required to keep servicing debt.` }
-          ]
-        },
-        {
-          heading: 'What the chain tells you',
-          blocks: [
-            { p: `Two conclusions worth writing. First, the Depression is global because the world was integrated, so it is direct evidence for the interconnection Topic 4.8 and Unit 5 build. A slump could not have spread this way in <span class="num">1750</span>.` },
-            { p: `Second, the worst damage was done by policy responses that were orthodox and defensible at the time. Defending gold, balancing budgets and protecting home industry were the respectable positions, and doing them all at once during a contraction made it far worse. That is why the Depression is the event that breaks the orthodoxy: not because anyone argued it into retreat, but because following it produced a catastrophe in plain view.` },
-            { note: {
-              kind: 'howknow',
-              label: 'How we know: the countries that left gold first recovered first',
-              html: `The claim that the gold standard transmitted and deepened the Depression is not a matter of opinion, and the evidence has a pleasing shape: it is a natural experiment created by the fact that different countries abandoned gold in different years. Britain and others left in <span class="num">1931</span>, the United States effectively in <span class="num">1933</span>, France and the remaining gold bloc not until the mid-<span class="num">1930</span>s, and the recovery dates line up with the exit dates rather than with anything else. That comparative pattern is the backbone of the modern account. It is worth noticing what makes it persuasive: not one country's story, which could be explained a dozen ways, but the same relationship holding across many countries that differed in almost everything else.`
-            } }
-          ]
-        }
-      ],
-      useThis: {
-        tool: `The gold standard as a transmission belt. <em>The mechanism is that a fixed exchange rate obliges a country losing gold to raise rates and cut spending, which deepens its own contraction and passes the pressure to partners who must then do the same, so a shock in one economy becomes a shared policy of contraction that nobody can unilaterally escape without leaving the system.</em>`,
-        limit: `Gold is one link of four, and bank failure, tariffs and commodity collapse each did independent damage, so present it as the link that made escape hardest rather than the sole cause.`,
-        comparison: `Against the <em>price revolution</em> in Topic 4.5: both are monetary shocks transmitted worldwide by an integrated market, and the direction is opposite. Silver inflows raised prices across sixteenth-century Europe including in states with no colonies; a gold-standard contraction lowered them across the twentieth-century world including in states with no stock market.`
-      },
-      terms: [
-        ['Bank run', 'A panic withdrawal of deposits that destroys otherwise solvent banks and removes credit from viable businesses.'],
-        ['Smoot-Hawley', 'The 1930 United States tariff that raised duties sharply and drew retaliation, part of the collapse in world trade.'],
-        ['Protectionism', 'Shielding home producers with tariffs and quotas, rational for one country and collectively destructive when all adopt it.'],
-        ['Primary product exporter', 'An economy dependent on one or two raw exports, most exposed to the Depression because commodity prices fell furthest.'],
-        ['Deflation', 'A general fall in prices, which raises the real burden of debt and gives buyers a reason to wait, deepening a slump.']
-      ]
-    },
-
-    // ── 03 ────────────────────────────────────────────────────────────────────
-    {
-      id: 'answers',
-      num: '03',
       accent: 'iron',
-      name: 'The Competing Answers',
-      navLabel: 'The answers',
-      dates: '1931 to 1939 &nbsp;·&nbsp; Deflation, deficit, autarky',
-      thesis: `Every government faced the same question and they did not give the same answer, which is what makes this a comparison topic. The answers matter beyond economics, because a democracy that could not deliver recovery was making the argument for the people who said democracy could not deliver anything.`,
+      name: "The New Deal and the Corporations",
+      navLabel: "US and Italy",
+      dates: "1922 to 1943 &nbsp;·&nbsp; The United States and Italy",
+      thesis: `Roosevelt's America and Mussolini's Italy both set up new government bodies to manage the economy. On paper they can sound alike. The difference shows when you ask who could strike, who could go to court, and who could vote.`,
       parts: [
         {
-          heading: 'Three broad responses',
+          heading: "The United States: put people to work",
           blocks: [
-            { p: `<b>Hold the line.</b> Defend gold, balance the budget, cut public spending and wages, and wait for prices to adjust. This was the initial orthodox response nearly everywhere and it prolonged the contraction, which is why nearly everyone eventually abandoned it.` },
-            { p: `<b>Spend and regulate.</b> Leave gold, let the currency fall, and use the state to support demand, employment and prices directly. The clearest case is the <span class="kt">New Deal</span> in the United States from <span class="num">1933</span>: bank regulation and deposit insurance, public works and employment programs, farm price supports, and new labor protections. Historians continue to argue about how much of the recovery it produced, with a common view that it relieved suffering and restored confidence substantially while full recovery came only with rearmament and war spending. Say that as the argument it is.` },
-            { p: `The intellectual case for this response was made most influentially by John Maynard Keynes, who argued that in a slump private spending falls short of what full employment requires and government can and should make up the gap. Note the sequence honestly: much of the policy came before the theory was fully published in <span class="num">1936</span>, so this is not a case of governments implementing an economist. It is a case of an economist explaining, and then justifying, what desperate governments had already started doing.` },
-            { p: `<b>Autarky and rearmament.</b> Pursue national self-sufficiency behind closed borders, direct the economy from the center, and spend heavily on armaments. Germany after <span class="num">1933</span> is the case: public works, rearmament, controls on trade and currency, and the suppression of independent trade unions. Unemployment fell substantially and quickly. It is essential to write what that recovery was built on, which was deficit-financed military spending, coercive labor arrangements, exclusion of Jews and others from the economy, and an increasingly explicit intention to solve resource shortage by conquest. The Topic 7.6 chapter follows that to its conclusion.` }
+            { p: `Franklin Roosevelt became president on <span class="num">4</span> March <span class="num">1933</span>. That day he told the country that putting people to work should be treated "as we would treat the emergency of a war." His program was called the <span class="kt">New Deal</span>. It did not follow one plan. It tried many things, kept some and dropped others.` },
+            { p: `The government hired people. More than <span class="num">2.5</span> million young men joined the Civilian Conservation Corps, which planted about three billion trees. The Works Progress Administration gave jobs to about <span class="num">8.5</span> million people over eight years, and they built roads, schools and parks. The government raised farm prices by paying farmers to grow less. In <span class="num">1933</span> the cotton was already in the ground, so farmers were paid to plow up about <span class="num">10</span> million acres of it, and the government bought and killed about six million young pigs. Henry Wallace, who ran the program, called it "a shocking commentary on civilization" to have to destroy a growing crop. Then he did it, for the same reason that Brazil burned coffee.` },
+            { p: `In <span class="num">1935</span> two laws changed what Americans could expect from their government. The Wagner Act protected many workers' right to join a union and to strike. The <span class="kt">Social Security Act</span> set up pensions for old age.` }
           ]
         },
         {
-          heading: 'Why this is a political topic',
+          heading: "Who was left out",
           blocks: [
-            { p: `Here is the connection the criteria want. Mass unemployment on this scale is not only an economic condition, it is a legitimacy test, and parliamentary governments across Europe were visibly failing it: coalitions fell, orthodox policy made things worse, and the visible remedy on offer was patience.` },
-            { p: `Movements promising decisive action gained where the failure was most visible and where democratic institutions were newest and least trusted. That is a mechanism rather than a mood, and it has a limit worth naming: the Depression was severe in the United States, Britain and the Scandinavian countries too, and their democracies held. So economic distress raised the probability of a turn to authoritarian solutions without determining it, and the difference lies in how established the institutions were, how the political system handled coalitions, and what the recent past had been. Germany's had included defeat, a peace settlement widely regarded as unjust, and the hyperinflation of <span class="num">1923</span>.` }
+            { p: `The new pensions did not cover farm workers or people who worked in other people's homes. About two-thirds of Black workers had jobs of those two kinds, and so were shut out at first. The cotton payments went mainly to landowners. They were supposed to share the money with the <span class="kt">sharecroppers</span>, families who farmed someone else's land for part of the crop. Many did not, and many Black and white sharecropping families were pushed off the land.` },
+            { p: `People could push back. A poultry company in Brooklyn took the government to court, and in May <span class="num">1935</span> the Supreme Court struck down the law that set codes for industry. In January <span class="num">1936</span> it struck down the farm law too, and the government had to write a new one. In November <span class="num">1936</span> voters judged the rest. Roosevelt won <span class="num">46</span> of the <span class="num">48</span> states. But the vote was not open to everyone: in much of the South, Black citizens were kept from voting by taxes, tests and threats.` },
+            { p: `Did it work? It fed people, gave millions of them work and made banks safer. It did not end the Depression. About <span class="num">19</span> percent of workers were still without a regular job in <span class="num">1938</span>. (If you count the people on government work programs as employed, the figure is about <span class="num">12.5</span> percent.)` }
+          ]
+        },
+        {
+          heading: "Italy: one corporation for each industry",
+          blocks: [
+            { p: `Benito Mussolini's Fascists took power in <span class="num">1922</span>, seven years before the crash. <span class="kt">Fascism</span> put the nation and its leader above the rights of any person. By the end of <span class="num">1926</span> every other party was banned.` },
+            { p: `The Fascists promised to end the fight between owners and workers. In <span class="num">1926</span> they banned strikes and independent unions. In place of the fight there would be <span class="kt">corporatism</span>: in each industry, owners and workers would sit in one body, called a corporation, with the state in charge. The word has nothing to do with a company such as a car maker. The government announced the idea in a Charter of Labor in <span class="num">1927</span>, and set up <span class="num">22</span> corporations in <span class="num">1934</span>.` },
+            { p: `Read the charter closely and you can see who had less to fear. It called private business "the most effective" way to serve the nation, and said that the state would step in only when private business was "lacking or insufficient," or when "the political interests of the State" were at stake. Owners stayed in control of their companies. Workers' pay was cut in <span class="num">1927</span>, <span class="num">1930</span> and <span class="num">1934</span>, and they had no union of their own to argue for them.` },
+            { p: `The Depression did push the state further in. When Italy's biggest banks were failing, the government created a state company, <span class="kt">IRI</span>, in January <span class="num">1933</span>. It took over the businesses that the banks had owned. By the late 1930s the state controlled about four-fifths of Italy's shipbuilding and nearly half of its steel. That was not the corporations' doing. It was a rescue.` },
+            { note: { kind: 'misconception', label: 'Common mistake to avoid', html: `Do not write that Mussolini "set up corporatism because of the Great Depression." The ban on strikes came in <span class="num">1926</span> and the charter in <span class="num">1927</span>. The Depression explains IRI. The other pieces answer an older trouble: strikes and factory takeovers in the years just after the war.` } }
           ]
         }
       ],
       useThis: {
-        tool: `Economic failure as a legitimacy test. <em>The mechanism is that a government's claim on obedience rests partly on competence, so sustained mass unemployment that orthodox policy visibly worsens transfers credibility to whoever promises decisive action, which raises the return on anti-democratic politics without guaranteeing it succeeds.</em>`,
-        limit: `It is probabilistic and the counterexamples matter. Severe depression did not overturn democracy in the United States, Britain or Scandinavia, so name the additional conditions rather than treating the slump as sufficient.`,
-        comparison: `Against the <em>Russian Provisional Government</em> in Topic 7.1: the same mechanism in a sharper form. A government that cannot deliver on the thing its population most needs loses to whoever will promise it, and in both cases the promise was more decisive than the plan behind it.`
+        tool: `The same act can mean different things. <em>A government that sets pay and prices while courts, elections and unions survive can be stopped or changed when it hurts people. A government that has banned all three cannot.</em>`,
+        limit: `Do not make the New Deal sound free of harm or force. It left many people out, and the people most often left out were also the ones kept from voting.`,
+        comparison: `Compare <em>Britain's wartime government</em> in Topic <span class="num">7.3</span>. It also told factories what to make and limited strikes. It gave most of those powers back when the war ended.`
       },
       terms: [
-        ['New Deal', 'The United States response from 1933: bank regulation, public works and employment programs, farm price supports and labor protections.'],
-        ['Keynesian argument', 'The case that private spending falls short of full employment in a slump and that government should make up the gap, published in 1936.'],
-        ['Autarky', 'National economic self-sufficiency behind closed borders, pursued by Germany, Italy and Japan and pointing toward conquest for resources.'],
-        ['Public works', 'State-funded construction used to create employment directly, common to responses that otherwise had little in common.'],
-        ['Legitimacy test', 'The judgment a population makes of a government\'s competence, which mass unemployment turned against parliamentary systems in several countries.']
+        ["New Deal", "Franklin Roosevelt's program, from 1933, of government jobs, farm price supports, bank rules and pensions."],
+        ["Social Security Act", "The 1935 law that set up old-age pensions in the United States. It left out farm and household workers at first."],
+        ["Sharecropper", "A farmer who worked someone else's land and paid with part of the crop."],
+        ["Fascism", "A form of government that puts the nation and its leader above the rights of any person and allows no other party."],
+        ["Corporatism", "The Fascist plan to put the owners and workers of each industry in one body under the state."],
+        ["IRI", "The state company Italy created in 1933 to take over businesses its failing banks had owned."]
       ]
     },
 
-    // ── 04 ────────────────────────────────────────────────────────────────────
+    {
+      id: 'crowds',
+      num: '03',
+      accent: 'rust',
+      name: "Governments the Crowds Cheered",
+      navLabel: "Brazil and Mexico",
+      dates: "1930 to 1945 &nbsp;·&nbsp; Vargas and Cárdenas",
+      thesis: `Getúlio Vargas and Lázaro Cárdenas were both popular, and both took charge of what their countries sold to the world. One of them made himself a dictator. The other went home when his term ended.`,
+      parts: [
+        {
+          heading: "Brazil: burn it to save it",
+          blocks: [
+            { p: `In the late 1920s coffee earned Brazil about <span class="num">70</span> percent of the money it made from selling abroad. Brazil had already been buying and storing extra coffee to keep the price up. Then the price collapsed anyway. In <span class="num">1930</span> Vargas took power in an armed revolt.` },
+            { p: `His government had warehouses full of coffee that no one would buy. In June <span class="num">1931</span>, on the mudflats near the port of Santos, it began to burn it. By <span class="num">1944</span> about <span class="num">78</span> million sacks were gone, about as much as the whole world drank in three years. The idea was simple: less coffee for sale should mean a higher price. Most of the money to buy the coffee came from a new tax on coffee sold abroad, so the growers were partly paying for their own rescue.` },
+            { p: `Did it work? Officials said the price would have fallen further without it. The old price did not come back, and growers in Colombia and Central America sold more while Brazil burned. Historians of the economy still argue about a second effect: whether paying growers for coffee kept money moving inside Brazil and helped the country recover sooner.` }
+          ]
+        },
+        {
+          heading: "Vargas and the workers",
+          blocks: [
+            { p: `Vargas saw that Brazil's cities were growing and that their workers had no one speaking for them. He gave them labor laws, official unions and, on <span class="num">1</span> May <span class="num">1940</span>, a <span class="kt">minimum wage</span>. Many workers were grateful, and said so in huge rallies. But the unions needed the government's approval, and the government could remove their leaders. An assembly elected Vargas president in <span class="num">1934</span>. In November <span class="num">1937</span>, with an election less than two months away, he closed congress, banned political parties and ruled as a dictator until <span class="num">1945</span>. Strikes became illegal.` },
+            { p: `Farm workers were left out of most of it. They were the people who picked the coffee.` }
+          ]
+        },
+        {
+          heading: "Mexico: an old promise",
+          blocks: [
+            { p: `Mexico's trouble was older than the Depression. A small number of owners held much of the best land, and foreign companies pumped almost all of the oil. The Constitution of <span class="num">1917</span>, written during the revolution (Topic <span class="num">7.1</span>), said that the nation could divide the great estates and that it owned what lay under the ground. For years not much of the promise was kept.` },
+            { p: `Cárdenas, president from <span class="num">1934</span> to <span class="num">1940</span>, kept more of it than anyone before him. He gave out about <span class="num">44</span> million acres, more than twice as much as all the earlier presidents together. Most of it went to villages as <span class="kt">ejidos</span>, land that a community held together.` },
+            { p: `The oil came to a head in <span class="num">1938</span>. Workers had gone on strike for better pay, a labor board had ordered a raise, and on <span class="num">1</span> March the Supreme Court told the companies to obey. They refused. On the evening of <span class="num">18</span> March Cárdenas announced on the radio that the nation was taking over their property. This is <span class="kt">nationalization</span>. The largest company was British and Dutch, and American companies came second. Crowds filled the center of Mexico City to support him, and in April women lined up to give jewelry, and even chickens, to help pay the bill. The gifts showed support. They did not pay the debt. Mexico paid the American companies about $<span class="num">29</span> million under an agreement of <span class="num">1942</span>, and the British one about $<span class="num">130</span> million under an agreement of <span class="num">1947</span>.` },
+            { note: { kind: 'howknow', label: 'How we know: reading a speech made to win support', html: `In his radio address Cárdenas asked, "In how many of the villages bordering on the oil fields is there a hospital, or school or social center, or a sanitary water supply ...?" He expected listeners to answer: none. Is it evidence that no village had a hospital? No. It is a question in a speech meant to win support, on the night he needed it most. It is strong evidence of how he wanted Mexicans to see the companies. To find out about the villages themselves, a historian would look for records made by people who were not trying to win that argument: health reports, company accounts, letters from workers.` } }
+          ]
+        }
+      ],
+      useThis: {
+        tool: `Popular is not the same as free. <em>A leader can give people something real, win their honest support, and still take away their power to say no. Ask for both halves: what did people gain, and what could they no longer do?</em>`,
+        limit: `Mexico was not a model democracy. Cárdenas brought the workers' and farmers' groups into the ruling party, and that party won every presidential election until <span class="num">2000</span>. What sets him apart from Vargas is that he obeyed the rule that a president serves one term.`,
+        comparison: `Compare the <em>export economies</em> of Topic <span class="num">6.4</span>. Coffee, guano, rubber and oil had tied countries to buyers far away. In the 1930s Brazil and Mexico tried to take some of that control back.`
+      },
+      terms: [
+        ["Minimum wage", "The lowest pay an employer is allowed by law to give."],
+        ["Ejido", "Land in Mexico held by a village community and not by a single owner."],
+        ["Nationalization", "When a government takes over a business or resource and runs it for the nation."],
+        ["Expropriation", "The legal act of taking private property for public use, normally with payment to the owner."]
+      ]
+    },
+
     {
       id: 'soviet',
       num: '04',
       accent: 'oxide',
-      name: 'The Soviet Answer, and Its Cost',
-      navLabel: 'The Soviet plans',
-      dates: '1928 to 1939 &nbsp;·&nbsp; Plans, collectivization, famine',
-      thesis: `The Soviet Union removed the market altogether, and the success criteria ask for both halves of what followed: a genuinely rapid transformation of a largely agrarian economy into an industrial one, and consequences for the population that include famine, forced labor and terror. An answer with only one half fails the topic whichever half it keeps.`,
+      name: "The Government That Ran Everything",
+      navLabel: "The Soviet plans",
+      dates: "1928 to 1941 &nbsp;·&nbsp; Five-Year Plans, collectivization, famine",
+      thesis: `The Soviet government did not steer its economy. It ran it. The first plan began a year before the crash, so it was not an answer to the Depression. It built an industrial country very fast, and it took the cost out of the lives of the people in the villages.`,
       parts: [
         {
-          heading: 'The problem Stalin was solving',
+          heading: "What the leaders were afraid of",
           blocks: [
-            { p: `After the civil war, Lenin's New Economic Policy had restored a limited market in agriculture and small trade. The leadership argument that Stalin won was about whether that could continue, and the case for ending it was strategic: a largely peasant economy could not equip a modern army, the Soviet Union expected eventual attack by hostile industrial powers, and the capital for industrialization would have to come from inside because foreign lending was not available on any terms it would accept.` },
-            { p: `"Inside" meant agriculture. The state needed grain to feed industrial cities and to export for the machinery it could not build, and it wanted that grain at prices it set rather than prices peasants would accept. <span class="kt">Collectivization</span> is the instrument: consolidate peasant holdings into collective and state farms, which the state can requisition from directly, and eliminate the independent peasant producer as a category.` }
+            { p: `In <span class="num">1928</span> the Soviet Union was a poor country, and most of its people were farmers. It was the only large state with a Communist government, among richer countries that wanted Communism to fail. In the First World War Russia had been beaten by Germany, which had far better factories, and foreign troops had landed on Russian soil in the civil war that followed. That winter the cities had run short of grain, because peasants would not sell at the low price the state offered.` },
+            { p: `Joseph Stalin's answer was speed. In November <span class="num">1928</span> he told the Communist Party's leaders that the country had to catch up with the richest countries. "Either we do this," he said, "or we shall be forced to the wall." Some party leaders thought he was moving too fast and squeezing the peasants too hard. Within about two years they had lost the argument and their positions.` }
           ]
         },
         {
-          heading: 'The Five-Year Plans: what they achieved',
+          heading: "The Five-Year Plans",
           blocks: [
-            { p: `The first <span class="kt">Five-Year Plan</span> from <span class="num">1928</span> set output targets across the economy, with overwhelming priority on heavy industry: coal, steel, electricity, machinery, chemicals. New industrial cities were built from very little, Magnitogorsk being the standard example, and enormous projects like the Dnieper dam became emblems of the effort.` },
-            { p: `The results in heavy industry were real and rapid, and honesty requires saying so. Steel, coal, electricity and machine-tool output rose several times over across the <span class="num">1930</span>s, and the Soviet Union entered the Second World War with an industrial base capable of out-producing Germany in tanks and artillery, which the Topic 7.7 chapter shows mattered decisively. Treat the published figures carefully, because targets were political and reporting was pressured, so plan fulfilment claims are propaganda documents as well as statistics; the direction and the rough scale are well established even where specific numbers are disputed.` },
-            { p: `The costs inside the plan were also structural rather than accidental. Consumer goods and housing were starved of investment for a decade, quality was frequently poor because plans rewarded quantity, and shortage was chronic. A system that can build a steel plant quickly is not thereby a system that can supply shoes.` }
+            { p: `The first <span class="kt">Five-Year Plan</span> began on <span class="num">1</span> October <span class="num">1928</span>. In a <span class="kt">command economy</span> the government decides what is made, how much, and at what price. Planners in Moscow gave each industry a target, and almost everything went into heavy industry: steel, coal, electric power and machines. New cities grew up around new mills. At Magnitogorsk, beyond the Ural Mountains, an American named John Scott worked as a welder and wrote down what he saw: nearly all the workers lived in tents or in temporary barracks, through a winter of bitter cold.` },
+            { p: `The growth was real. By official figures, steel rose from about <span class="num">4</span> million tons in <span class="num">1928</span> to nearly <span class="num">18</span> million in <span class="num">1937</span>. Be careful with the official figures, because managers were afraid to report bad news, and many targets were missed. In <span class="num">1931</span>, with the capitalist world out of work, a Soviet trade office in New York said that more than <span class="num">100,000</span> people had applied to come. In January <span class="num">1933</span> Stalin announced that unemployment was over.` },
+            { p: `Life in the cities was hard. Bread was rationed until <span class="num">1935</span>, housing was crowded, and workers' real pay, meaning what it could buy, fell. For a time the government even took away the shared day of rest. Workers were put on different shifts of a five-day week so that the machines never stopped, and a husband and wife could have different days off. A letter printed in the newspaper <i>Pravda</i> complained, "It is no holiday if you have to have it alone."` }
           ]
         },
         {
-          heading: 'The cost to the population, stated plainly',
+          heading: "What it cost the villages",
           blocks: [
-            { p: `<b>Collectivization was violently resisted and violently enforced.</b> Peasants who resisted were labeled <span class="kt">kulaks</span>, a category applied far beyond any real class of prosperous farmers, and were dispossessed, deported to remote regions or sent to camps. Many slaughtered livestock rather than surrender it, and Soviet herds took years to recover.` },
-            { p: `<b>Famine followed, and its worst incidence was in Ukraine.</b> The famine of <span class="num">1932</span> to <span class="num">1933</span> killed millions across Ukraine, Kazakhstan, the North Caucasus and other grain regions. Estimates vary substantially and the historiography is contested; ranges commonly given for Ukraine alone run into the millions, and totals across the affected regions higher again. What is not in dispute is that the state continued requisitioning grain, restricted peasant movement out of starving districts, and rejected outside acknowledgment of the crisis. Ukraine names this the <span class="kt">Holodomor</span> and a considerable number of governments and scholars classify it as genocide; others argue for a catastrophe of policy directed at peasants and resisters generally rather than at Ukrainians as a nation. Name the dispute and note that the human facts are agreed either way. The Topic 7.8 chapter takes this up as atrocity, and the fact that it appears in both chapters is the argument.` },
-            { p: `<b>Forced labor was built into the system.</b> The camp network expanded enormously and prisoners were used on canals, railways, mining and timber in remote regions, so a share of the industrial achievement rests on it directly. And the purges of the later <span class="num">1930</span>s executed or imprisoned very large numbers, including much of the army's senior officer corps, with consequences visible in <span class="num">1941</span>.` },
-            { note: {
-              kind: 'misconception',
-              label: 'Common mistake to avoid',
-              html: `Do not write that the Five-Year Plans "worked" or that they "failed," because both sentences hide the question that matters. They achieved rapid heavy industrialization from a low base, at a speed no market economy matched in that decade, and they did it by extracting the capital from the countryside by force, at the cost of famine, deportation and camp labor. The honest formulation names the trade and the person who made it: the state decided that industrial capacity was worth those lives, and the population never got to weigh in. That sentence is also the answer to the criteria's phrase "repercussions for its population", which is asking you not to describe the plans without their human accounting.`
-            } }
+            { p: `New cities needed food, and foreign machines had to be paid for with something the world would buy. The answer to both was grain. So the government changed who controlled the land. <span class="kt">Collectivization</span> forced peasants to give up their own fields and animals and join large farms controlled by the state. In <span class="num">1929</span> about <span class="num">4</span> percent of peasant households were on collective farms. By <span class="num">1936</span> it was more than <span class="num">90</span> percent.` },
+            { p: `Peasants fought it. Many killed their animals so that they would not have to hand them over. Those who resisted, or who were simply called <span class="kt">kulaks</span>, supposedly rich peasants, were arrested. About <span class="num">1.8</span> million people were deported to empty, distant regions in <span class="num">1930</span> and <span class="num">1931</span>.` },
+            { p: `Then the state took too much grain, and kept taking it. Groups of activists searched houses and poked the floors and walls with metal rods. A law of <span class="num">7</span> August <span class="num">1932</span> said that a person who took grain from a collective farm could be shot. Starving people were stopped from leaving parts of Ukraine to look for food. Some grain was still sold abroad. In the early 1930s at least <span class="num">5</span> million people died of hunger and the diseases that came with it, worst of all in Ukraine, where about <span class="num">3.9</span> million died, and Kazakhstan, where about <span class="num">1.5</span> million died.` },
+            { p: `The government's policies caused this famine. In Ukraine it is remembered as the <span class="kt">Holodomor</span>, "death by hunger." Whether it was also meant to destroy the Ukrainians as a people is a question for Topic <span class="num">7.8</span>. It is asked about the reason. It is not a question about whether these people died, or about who took the grain.` },
+            { p: `The plans used prisoners too. More than <span class="num">100,000</span> of them dug a canal to the White Sea between <span class="num">1931</span> and <span class="num">1933</span>, mostly by hand. Thousands died there.` },
+            { note: { kind: 'misconception', label: 'Common mistake to avoid', html: `Do not write that the Five-Year Plans "worked" or "failed." Either word hides half of the story. They built heavy industry faster than most people thought possible, and they did it by taking food by force from people who then starved. Write both, and say who decided. The people who paid were never asked.` } }
           ]
         }
       ],
       useThis: {
-        tool: `Extracting investment capital from agriculture by force. <em>The mechanism is that industrialization requires capital, and a state that cannot borrow abroad and will not let a market set prices can take it from the countryside instead, by consolidating peasant holdings into farms the state can requisition from directly, which supplies grain for cities and export at prices the state sets and destroys the peasantry's capacity to withhold it.</em>`,
-        limit: `It bought speed in heavy industry and it did not build a functioning consumer economy, and the famine, deportations and purges are consequences of the method rather than unfortunate accompaniments to it.`,
-        comparison: `Against <em>British industrialization</em> in Topic 5.3: capital there came from commerce, agricultural improvement, colonial trade and reinvested profit over generations, and the state's role was largely legal and infrastructural. The Soviet case compresses a century into a decade by substituting compulsion for time, which is the comparison worth writing.`
+        tool: `One policy paid for the other. <em>The state needed grain to feed new cities and to buy machines, so it took control of the farms, and it kept taking grain after there was not enough left to live on. The factories and the famine belong in the same sentence.</em>`,
+        limit: `The famine was not the price of planning in general. Other governments planned parts of their economies without starving anyone. What made this one so deadly was a plan with no limit and a country where no one could safely object.`,
+        comparison: `Compare <em>industrialization in Britain</em> (Unit <span class="num">5</span>). There it took several generations, and most of the money came from private owners. The Soviet government tried to do it in about ten years, and used force in place of time.`
       },
       terms: [
-        ['Five-Year Plan', 'The Soviet system of centrally set output targets from 1928, prioritizing coal, steel, electricity and machinery over consumer goods.'],
-        ['Collectivization', 'The forced consolidation of peasant holdings into collective and state farms, the instrument for extracting grain at state-set prices.'],
-        ['Kulak', 'The label for a supposedly prosperous peasant, applied far beyond any real class and used to justify dispossession and deportation.'],
-        ['Holodomor', 'The 1932 to 1933 famine in Ukraine, named as genocide by Ukraine and many governments and scholars, with the classification contested.'],
-        ['Forced labor camps', 'The expanding Soviet camp network whose prisoners built canals, railways and mines, making coerced labor part of the industrial achievement.']
+        ["Five-Year Plan", "The Soviet system of targets for the whole economy, set by the government. The first began on 1 October 1928."],
+        ["Command economy", "An economy in which the government decides what is made, how much, and at what price."],
+        ["Collectivization", "Forcing peasants to give up their own land and animals and join large farms controlled by the state."],
+        ["Kulak", "The word the Soviet government used for a \"rich\" peasant. It was used against many people who were not rich."],
+        ["Holodomor", "The Ukrainian name for the famine of 1932 and 1933, meaning death by hunger."]
       ]
     }
   ],
 
   closing: {
-    heading: 'Building an Answer That Scores',
-    navLabel: 'Building a comparison',
-    intro: `Each card is a full explanation: the claim, the specific evidence, and the reason. The second is the mechanism the success criteria want, and the last is the one that has to carry both halves.`,
+    heading: 'Building an Explanation',
+    navLabel: 'Building an explanation',
+    intro: `Each card has a claim, specific evidence and a reason. The two comparison cards also show the shape of a comparison: one similarity, one difference, and why.`,
     pairs: [
       {
-        category: 'Continuity',
-        title: 'The war proved a government could run an economy',
-        body: `Before 1914 the orthodox position was balanced budgets, gold, and leaving the economy alone. Four years of total war produced ministries directing factories, allocation of raw materials, state control of railways and shipping, rationing, price control and direction of labor, all of it justified as emergency and all of it demonstrably workable. That left both the administrative capacity and the political argument in place: a state that organized shell production can be asked why it cannot organize housing. Most governments dismantled the machinery in the 1920s and tried to return to orthodoxy, which is why the war explains why intervention was available in the 1930s rather than why it happened. The Depression supplied the reason.`
+        category: "Cause",
+        title: "The war showed that governments could, and the Depression made people demand that they try",
+        body: `Between <span class="num">1914</span> and <span class="num">1918</span> governments ran railways, set prices and directed factories. Most of the controls came off in the 1920s. Then American loans slowed, stock prices crashed in October <span class="num">1929</span>, about <span class="num">9,000</span> American banks failed, and the value of world trade fell by about two-thirds. With one American worker in four out of work, people turned to the one thing big enough to act. Use both causes: the first explains how governments knew what to do, and the second explains why they did it then.`
       },
       {
-        category: 'Mechanism',
-        title: 'Four links carried a New York crash to a cocoa farm',
-        body: `A stock market can fall without causing a decade of unemployment, so name the chain. Bank failures destroyed deposits and withdrew credit from viable businesses. The gold standard obliged countries losing gold to raise rates and cut spending, the opposite of what a slump needs, and passed that contraction to trading partners as an obligation. Tariffs, Smoot-Hawley in 1930 and the retaliation that followed, collapsed world trade, each tariff rational alone and destructive in sum. And commodity prices fell furthest, so economies exporting one or two primary products, Brazilian coffee, Chilean nitrates, Egyptian cotton, Malayan rubber, Gold Coast cocoa, were hit hardest with no domestic market and, if colonial, no power to devalue or set tariffs.`
+        category: "Comparison",
+        title: "Both the United States and Italy set up new bodies, and only one could be told no",
+        body: `Similarity: Roosevelt's and Mussolini's governments both took a bigger part in the economy and both rescued failing banks. Difference: the New Deal protected many workers' right to strike, and the Supreme Court struck down two of its biggest laws, while Italy banned strikes in <span class="num">1926</span> and had no court or election that could stop Mussolini. Reason: the United States kept its elections and courts, and Fascism allowed no other power beside the leader and the state.`
       },
       {
-        category: 'Comparison',
-        title: 'The Depression put democracy on trial and the verdict was not uniform',
-        body: `Governments gave three broad answers: hold the line with gold and balanced budgets, which prolonged the contraction; spend and regulate, as in the New Deal's bank regulation, public works, farm price supports and labor protections, whose contribution to recovery historians still argue about; or autarky and rearmament, as in Germany after 1933, where unemployment fell fast on deficit-financed military spending, coercive labor, and exclusion of Jews and others from the economy. Sustained unemployment that orthodox policy worsened transferred credibility to whoever promised decisive action. But democracy held in the United States, Britain and Scandinavia under comparable distress, so distress raised the probability without determining the outcome.`
+        category: "Comparison",
+        title: "Vargas and Cárdenas were both cheered, and only one went home",
+        body: `Similarity: both men won support by giving ordinary people something real, a minimum wage in Brazil and about <span class="num">44</span> million acres of land in Mexico, and both tied workers' groups to the government. Difference: Vargas closed congress in <span class="num">1937</span> and ruled as a dictator, and Cárdenas left when his term ended in <span class="num">1940</span>. Reason: Mexico's constitution, written after a revolution that began against a president who would not leave, allowed one term, and Cárdenas obeyed it.`
       },
       {
-        category: 'Accounting',
-        title: 'The plans industrialized fast and the countryside paid for it',
-        body: `Unable to borrow abroad and unwilling to let a market set prices, the Soviet state took its investment capital from agriculture by force: collectivization consolidated peasant holdings into farms it could requisition directly, supplying grain for cities and export at prices it set. The first Five-Year Plan from 1928 prioritized coal, steel, electricity and machinery, output rose several times over, new cities like Magnitogorsk were built from very little, and the USSR entered the next war able to out-produce Germany in tanks. The same method produced dekulakization and deportation, the famine of 1932 to 1933 whose worst incidence was in Ukraine and which Ukraine names the Holodomor, an expanding camp system whose prisoners built canals and mines, and purges that gutted the officer corps. Write the trade and name who made it.`
+        category: "Cause and effect",
+        title: "Steel and hunger came from the same plan",
+        body: `To feed new cities and to buy foreign machines the Soviet state needed grain at a price it set, so it forced peasants onto collective farms. Steel rose from about <span class="num">4</span> million tons to nearly <span class="num">18</span> million by official figures. About <span class="num">1.8</span> million people were deported, and at least <span class="num">5</span> million died in the famine of the early 1930s, because the state kept taking grain while people starved. The link is the grain: name it, and the two halves of the story become one explanation.`
       }
     ]
   }

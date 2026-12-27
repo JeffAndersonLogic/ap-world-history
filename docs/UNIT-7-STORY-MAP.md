@@ -134,9 +134,12 @@ the economic answer, 7.5 the empires that survived and changed hands, 7.6 and 7.
 
 ### 7.4 Economy in the Interwar Period
 
-- **Story spine (proposal):** after the war and the Depression, governments took a bigger role in
-  the economy, in different ways: the New Deal, fascist corporatism, popular governments in Brazil
-  and Mexico, and the Soviet Five-Year Plans, with their human cost.
+- **Story spine (drafted 2026-12-27, `docs/TOPIC-7-4-STORY-DRAFT.md`):** The war showed that governments
+  could run an economy, and the Depression made people demand that they try. Five governments took
+  charge. They differed in what they controlled, who gained and who paid, and whether anyone could say
+  no. The Soviet government took control of everything, starting a year before the crash, and millions
+  paid with their lives. (Wall version: The market broke. Governments took charge. Ask who gained, who
+  paid, and who could say no.)
 - **Reasoning move:** Comparison (pp. 127 and 128), answering LO D. Suggested skill 2.C.
 - **This topic owns:** KC-6.3.I.B and KC-6.3.I.A.i.
 

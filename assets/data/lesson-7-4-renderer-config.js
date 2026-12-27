@@ -37,79 +37,87 @@
 
   lesson.first10 = {
     ...lesson.first10,
-    title: 'First & 10: When the Money Stopped',
+    title: 'First & 10: Governments Take Charge',
     embedUrl: 'first-and-10-topic-7-4-interwar-economy-capture.html?v=response-id-fix-v1',
-    note: 'Read the First & 10 narrative, answer the three questions, build your AI Coach prompt, then return to the 7.4 lesson path.'
+    note: 'Read the First & 10, answer the three questions and rate your confidence, then return to the 7.4 lesson path.'
+  };
+
+  lesson.classPresentation = {
+    title: 'Class Slides: Governments Take Charge',
+    desc: 'Why would a government burn its own country\'s coffee? A world war showed that governments could run an economy, and a world depression made people demand that they try. Compare five governments, one row of your chart at a time: what went wrong, what they took charge of, who gained and who paid, and who could say no.',
+    url: 'presentation-topic-7-4-student.html'
   };
 
   lesson.map = {
     ...lesson.map,
     key: [
-      { label: 'A global crisis', detail: 'The 1929 crash spread along the arteries of a connected world economy, trade, loans, and empires transmitted the collapse from Wall Street to every continent. Unemployment, business failures, and collapsing global trade were worldwide facts by 1932.' },
-      { label: 'National answers, rival ideologies', detail: 'The United States answered within democracy (the New Deal); Italy within fascism (the corporatist economy); the Soviet Union within communism (the Five-Year Plans, launched even before the crash). Same crisis, ideologically opposite machinery.' },
-      { label: 'The Latin American path', detail: 'Brazil under Vargas and Mexico under Cárdenas built state-led national economies with strong popular support: state-owned enterprises, import substitution industrialization, land reform, and the 1938 oil nationalization that created Pemex.' },
-      { label: 'Geographic takeaway', detail: 'One depression, four answers. Everywhere on the map, KC-6.3.I.B holds: after World War I and the onset of the Great Depression, governments took a more active role in economic life, the disagreement was about who controls, who benefits, and at what cost to rights.' }
+      { label: 'Governments that steered', detail: 'The United States, Italy, Brazil and Mexico. Their governments took charge of some things (jobs, crop prices, failed banks\' companies, land, oil), while most farms and businesses stayed in private hands.' },
+      { label: 'The government that ran nearly everything', detail: 'The Soviet Union. Its first Five-Year Plan began on 1 October 1928, a year before the crash, so it was answering a different trouble: a poor country of farmers, short of grain, afraid of richer enemies.' },
+      { label: 'Places in the story', detail: 'New York, where stock prices crashed in October 1929. Santos, the port where Brazil began to burn coffee in June 1931. Mexico City, where Cárdenas announced on 18 March 1938 that the nation was taking over foreign oil companies\' property. Rome, where Mussolini ruled. Magnitogorsk, a steel city begun in 1929. Kharkiv, in Ukraine, where people starved in 1933.' },
+      { label: 'Geographic takeaway', detail: 'The Depression spread along loans and trade, so countries far from New York felt it. But each government answered inside its own borders, with its own rules about who could say no.' }
     ]
   };
 
   lesson.stableImages = {
-    map: '../assets/images/commons/world-1936-empires-colonies-territory-6d7758.png',
-    first10: '../assets/images/commons/crowd-outside-nyse-dd023c.jpg',
-    contentDelivery: '../assets/images/commons/lange-migrantmother02-99276b.jpg',
-    beSurreal: '../assets/images/commons/crowd-outside-nyse-dd023c.jpg',
-    skill: '../assets/images/commons/signing-of-the-social-security-act-7d6214.jpg',
-    checkpoint1: '../assets/images/commons/lange-migrantmother02-99276b.jpg',
-    evidence: '../assets/images/commons/crowd-outside-nyse-dd023c.jpg',
+    map: '../assets/images/instructional-maps/topic-7-4.svg',
+    first10: '../assets/images/commons/unemployed-men-queued-outside-a-depression-soup-kitchen-opened-in-chic-4934af.jpg',
+    contentDelivery: '../assets/images/commons/signing-of-the-social-security-act-7d6214.jpg',
+    beSurreal: '../assets/images/module-art/unit-7/topic-7-4/besurreal.svg',
+    skill: '../assets/images/commons/1930-db4587.jpg',
+    checkpoint1: '../assets/images/commons/abb-10-der-hunger-treibt-die-bauern-auf-der-wanderung-045d72.jpg',
+    evidence: '../assets/images/commons/wpa-work-pays-america-poster-f14854.jpg',
     source: '../assets/images/commons/signing-of-the-social-security-act-7d6214.jpg',
-    beInTheRoom: '../assets/images/commons/emiliano-zapata-1914-1e927e.jpg',
-    checkpoint2: '../assets/images/commons/jstalin-secretary-general-cccp-1942-4a754d.jpg'
+    beInTheRoom: '../assets/images/commons/lazaro-cardenas-nacionaliza-ferrocarriles-1937-f41107.jpg',
+    checkpoint2: '../assets/images/commons/ordinamento-corporativo-dello-stato-fascista-order-of-the-corporate-st-d072ee.jpg'
   };
 
   lesson.beInTheRoom = {
     url: '../beintheroom/unit-7/the-oil-expropriation-order.html',
-    desc: 'Join Cárdenas’s March 1938 council and decide how Mexican oil nationalization should balance sovereignty, labor rights, compensation, technical capacity, and foreign pressure.'
+    desc: 'Mexico City, 18 March 1938. Foreign oil companies have refused to obey Mexico\'s Supreme Court. Sit with President Cárdenas\'s advisers and decide what the government should do about the oil, and who will pay for it.'
   };
 
   lesson.beSurreal = {
-    title: 'BeSurreal: The Trains That Ran on Coffee',
-    text: 'When world coffee prices collapsed after 1929, Brazil, supplier of most of the world\'s coffee, found itself drowning in beans nobody could afford. The Vargas government bought the surplus and destroyed it to prop up prices: tens of millions of bags were burned, dumped at sea, even mixed into road surfacing. And because coffee burns, some Brazilian locomotives were actually fired with coffee beans instead of coal, trains literally running on the crop that had crashed. The destruction of mountains of perfectly good coffee, while people elsewhere stood in bread lines, became one of the Depression\'s strangest images of a broken global market.',
-    prompt: 'Brazil burned food to save its economy while other countries could not feed their unemployed. What does this paradox reveal about how the global market had failed, and why governments everywhere concluded they had to intervene?'
+    title: 'BeSurreal: The Coffee You Could Smell from an Airplane',
+    text: 'In the early 1930s a German writer named Heinrich Jacob was flying low over Brazil when the smell of coffee filled his airplane. "An aromatic yet pungent odour was rising from beneath and permeated the cabin," he wrote. Soon it was too strong to bear, and his ears were ringing. Below him the government was burning the country\'s own coffee. It was slow work: a heap of 15,000 sacks could smolder for up to three weeks. The government also tried dumping coffee into the sea, turning it into fertilizer and even feeding it to a train engine. In March 1933 Time magazine reported that more than 14 million sacks were already gone: the "greatest wilful, peacetime destruction of property on record."',
+    prompt: 'In the same years, people without jobs stood in line for free coffee in Chicago. How could there be too much coffee and not enough coffee at the same time? What does that tell you about what had broken in the world economy?'
   };
 
   lesson.skillBuilder = {
-    label: 'Comparison practice',
-    title: 'Four Answers to One Crisis: Building a Comparison Argument',
-    intro: 'Topic 7.4 is the AP\'s favorite kind of comparison: one common cause (the Depression), multiple responses (New Deal, fascist corporatist economy, Five-Year Plans, Brazil and Mexico). A weak answer describes each response separately; a strong one names a precise similarity, a precise difference, and what the difference reveals about ideology. Build the frame below.',
+    label: 'Sourcing and situation practice',
+    title: 'Who Is He Talking To? Stalin, November 1928',
+    intro: 'A source is useful for some questions and not for others. To find out which, ask who is speaking, to whom, when and why. In class you did this with President Cárdenas, who spoke by radio to a whole nation. Now do it with a very different speech. On 19 November 1928 Joseph Stalin, the leader of the Soviet Communist Party, spoke to a meeting of the party\'s Central Committee, its top officials. The first Five-Year Plan was seven weeks old. Some of the officials in the party thought the plan was moving too fast and pressing the peasants too hard.',
     steps: [
-      { label: 'Name the similarity (with evidence)', text: 'All four responses fit KC-6.3.I.B: government took a more active role in economic life. Evidence: the WPA put millions on the federal payroll; Mussolini\'s corporations fused state and industry; the Five-Year Plans put the whole economy under state command; Vargas built state-owned enterprises and Cárdenas nationalized oil. The similarity is real and specific, not just "governments did stuff."' },
-      { label: 'Name the difference (with evidence)', text: 'The responses differed in who controlled the economy and what happened to rights. The New Deal expanded intervention inside democracy, courts, elections, and unions survived. The fascist corporatist economy curtailed unions and individual rights in service of nationalist goals. The Soviet plans abolished private control entirely and enforced the system with repression, collectivization, forced labor, and famine. Brazil and Mexico tied state ownership to popular nationalism.' },
-      { label: 'Say what the difference reveals', text: 'Finish with the analytical payoff: the same economic crisis was refracted through ideology. Where power was accountable, intervention came with rights attached; where it was not, intervention became an instrument of state power over the population, most catastrophically in the Soviet case, where the Key Concept itself notes "repressive policies, with negative repercussions for the population."' }
+      { label: 'The source', text: '"We have overtaken and outstripped the advanced capitalist countries in the sense of establishing a new political system, the Soviet system. That is good. But it is not enough. In order to secure the final victory of socialism in our country, we must also overtake and outstrip these countries technically and economically [in machines and in wealth]. Either we do this, or we shall be forced to the wall. ... The independence of our country cannot be upheld unless we have an adequate industrial basis for defence. ... That is why a fast rate of development of our industry is necessary and imperative [something that must be done]." (Joseph Stalin, speech to the Central Committee, 19 November 1928)' },
+      { label: 'Situation', text: 'What had just begun when Stalin spoke, and what had not happened yet? Check the date against the crash of 1929.' },
+      { label: 'Audience and purpose', text: 'Who was in the room, and what did Stalin need them to accept? Find the words he uses to push them.' },
+      { label: 'Use and limit', text: 'What is this speech good evidence of? Then name something important about the Five-Year Plan that a speech like this would not tell you.' }
     ],
-    prompt: 'In three to four sentences, compare TWO government responses to the interwar economic crisis (choose from: the New Deal, the fascist corporatist economy, the Soviet Five-Year Plans, Brazil/Mexico). Name one specific similarity, one specific difference, and explain what the difference reveals about the ideology behind each response.'
+    prompt: 'Explain how Stalin\'s audience and purpose affect how a historian can use this speech. Finish this sentence, then add a second sentence that quotes words from the speech to support it: "Because Stalin was trying to ..., this source is useful for showing ..., but it cannot show ..."'
   };
 
   lesson.checkpoints = [
     {
-      title: 'Checkpoint 1: Crisis and Command — Why Governments Stepped In',
-      subtitle: 'Checks Learning Targets 1–2 and Success Criteria 1–2.',
-      cardDesc: 'The Depression ends laissez-faire; the Soviet Five-Year Plans and their human cost.',
-      learningTargets: [lesson.learningTargets[0].target, lesson.learningTargets[1].target],
-      successCriteria: [lesson.successCriteria[0].criteria, lesson.successCriteria[1].criteria],
-      prompt: 'Explain why governments took a more active role in economic life after World War I and the onset of the Great Depression, then use the Soviet Union as your case study: how did the Five-Year Plans control the national economy, and what were the repercussions for the population?',
+      title: 'Checkpoint 1: The Plan and Its Cost',
+      subtitle: 'Checks Learning Target 2 and Success Criteria 2.',
+      cardDesc: 'How the Soviet government controlled the economy through the Five-Year Plans, and what it cost the population.',
+      learningTargets: [lesson.learningTargets[1].target],
+      successCriteria: [lesson.successCriteria[1].criteria],
+      prompt: 'Explain how the Soviet government controlled the national economy through the Five-Year Plans, and how its policies harmed the population. Include one thing the plans built, one repressive policy, and the link between them: how did building factories lead to hunger in the villages?',
       responseType: 'Checkpoint 1',
-      terms: ['Great Depression', 'stock market crash', 'unemployment', 'global trade', 'Five-Year Plans', 'rapid industrialization', 'collectivization', 'forced labor', 'Holodomor', 'repressive policies'],
-      focus: ['Connect WWI exhaustion and the 1929 crash to the end of hands-off government.', 'Explain the mechanism of the Five-Year Plans: state control, industrialization targets, collectivization.', 'Name the repercussions for the population explicitly, repression, forced labor, and the famine in Ukraine.']
+      terms: ['Five-Year Plan', 'command economy', 'targets', 'steel', 'Magnitogorsk', 'collectivization', 'collective farm', 'kulaks', 'deportation', 'grain', 'famine', 'Ukraine', 'Kazakhstan'],
+      focus: ['Say how the government controlled the economy: who decided what was made.', 'Name one repressive policy and what it did to people.', 'Explain the link between the factories and the famine.']
     },
     {
-      title: 'Checkpoint 2: Comparing the Answers',
-      subtitle: 'Checks Learning Target 3 and Success Criteria 3.',
-      cardDesc: 'New Deal vs. fascist corporatism vs. Brazil and Mexico, intervention across ideologies.',
-      learningTargets: [lesson.learningTargets[2].target],
-      successCriteria: [lesson.successCriteria[2].criteria],
-      prompt: 'Compare government intervention in the economy across at least two of the CED\'s illustrative examples, the New Deal, the fascist corporatist economy, and governments with strong popular support in Brazil and Mexico. Identify one similarity and one difference, and explain what the difference reveals about each government\'s ideology.',
+      title: 'Checkpoint 2: Compare Two Governments',
+      subtitle: 'Checks Learning Targets 1 and 3 and Success Criteria 1 and 3.',
+      cardDesc: 'Why governments took charge after the war and the crash, and how two of them did it differently.',
+      learningTargets: [lesson.learningTargets[0].target, lesson.learningTargets[2].target],
+      successCriteria: [lesson.successCriteria[0].criteria, lesson.successCriteria[2].criteria],
+      prompt: 'First, explain why governments took a more active role in economic life after World War I and the start of the Great Depression. Then compare how two of these governments responded: the United States, Italy, Brazil, Mexico or the Soviet Union. Give one similarity and one difference, support each with a specific detail, and explain a reason for the difference.',
       responseType: 'Checkpoint 2',
-      terms: ['New Deal', 'Social Security Act', 'WPA', 'corporatist economy', 'Mussolini', 'autarky', 'Vargas', 'import substitution industrialization', 'Cárdenas', 'Pemex', 'oil nationalization', 'land reform'],
-      focus: ['Use at least two illustrative examples with specific evidence for each.', 'Name one precise similarity (all expanded the state\'s economic role) and one precise difference (rights, control, beneficiaries).', 'Close with what the difference reveals: ideology shaped how each state intervened.']
+      skill: 'Comparison',
+      terms: ['World War I', 'Great Depression', 'New Deal', 'Social Security', 'Supreme Court', 'fascism', 'corporation', 'Mussolini', 'Vargas', 'coffee', 'minimum wage', 'Cárdenas', 'land reform', 'nationalization', 'Five-Year Plan'],
+      focus: ['Use both causes, the war and the Depression.', 'Name one similarity and one difference, each with a detail from both countries.', 'Give a reason for the difference. The fourth column of your chart, who could say no, can help.']
     }
   ];
 
@@ -118,62 +126,59 @@
   lesson.evidenceLab = {
     title: 'Evidence Lab: Build and Test a Claim',
     task: "Work this as an evidence pool, not a worksheet. Choose at least two cards that genuinely fit the claim you want to make, name a specific detail in each, explain the inference you draw from that detail, and say whether your cards corroborate or complicate one another. Reject a card that does not fit rather than forcing it in, and state one limitation of the evidence you kept. Captions identify the object and its provenance. The conclusion is yours.",
-    prompt: 'Compare government responses to interwar economic crisis. Use evidence from at least two political systems and explain what the responses reveal about changing expectations of the state.'
+    prompt: 'Make a claim that compares how two governments took charge of their economies. Use at least one card about each government, and explain what the cards show about who gained or who paid. Then say what your cards cannot show. Remember who made each one: several were made by the government itself.'
   };
 
   lesson.images = [
     {
-      title: 'Crowd outside the New York Stock Exchange, October 1929',
-      url: '../assets/images/commons/crowd-outside-nyse-dd023c.jpg',
-      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Crowd_outside_nyse.jpg',
-      caption: 'Photograph taken on Wall Street during the October 1929 crash.',
-      prompt: 'NOTICE who has gathered and what they appear to be doing. INFER what the crowd suggests about confidence in financial institutions. Why is a crash photograph weak evidence for the causes of a decade-long depression?'
+      title: 'United States: "Work Pays America!"',
+      alt: 'A bright poster headed Work Pays America! Prosperity. A farmer with a rake and a laborer with a sledgehammer shake hands across a stalk of wheat, standing on a map of the United States. At the bottom: Works Progress Administration',
+      url: '../assets/images/commons/wpa-work-pays-america-poster-f14854.jpg',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:WPA-Work-Pays-America-Poster.jpg',
+      caption: 'Poster for the Works Progress Administration, a New Deal program that hired people without jobs. Designed by Vera Bock for the government\'s own Federal Art Project, between 1936 and 1941. Library of Congress. Public domain.',
+      prompt: 'NOTICE who the two people are, what each one holds and what they are doing. INFER what the government wanted Americans to believe about its jobs program. Who is missing from this picture of America at work, and what can a poster not tell you about how well the program worked?'
     },
     {
-      title: 'Migrant Mother, 1936',
-      url: '../assets/images/commons/lange-migrantmother02-99276b.jpg',
-      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Lange-MigrantMother02.jpg',
-      caption: 'Dorothea Lange, 1936, photographed for the US Farm Security Administration, a federal agency documenting rural poverty to build support for relief programs.',
-      prompt: 'NOTICE the composition and where the photographer stood. INFER what a government agency wanted this image to accomplish. How does knowing the commissioner change what the photograph is good evidence for?'
+      title: 'Italy: "The Corporate Order of the Fascist State"',
+      alt: 'A tall poster in the shape of an eagle. A large letter M is on its neck. In its chest is a black panel headed Corporazioni with two columns of names, joined by lines to white boxes of small print on both wings. Boxes at the top name the Fascist Party and government ministries',
+      url: '../assets/images/commons/ordinamento-corporativo-dello-stato-fascista-order-of-the-corporate-st-d072ee.jpg',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Ordinamento_Corporativo_dello_Stato_Fascista_(Order_of_the_Corporate_Structure_of_the_Fascist_State)_Edizioni_di_Propaganda%2C_Corporativa_Fascist_Italy_Mussolini_Eagle_poster_1931_Wolfsonian_WOLF018877_Unknown_designer_No_copyright.tif',
+      caption: 'Italian propaganda poster published by the trade fair of Padua; its designer is not known. The Wolfsonian museum\'s file dates it 1931, but the black panel lists 22 corporations, and those were set up in 1934, so it was probably printed then or later. Corporazioni means corporations; Partito Nazionale Fascista is the National Fascist Party; Ministeri are government ministries. Public domain.',
+      prompt: 'NOTICE the shape that holds the chart together, and which boxes are nearest its head. INFER who is meant to be in charge of the owners and workers listed below. What does a chart like this leave out about how much say workers really had?'
     },
     {
-      title: 'Signing of the Social Security Act, 1935',
-      url: '../assets/images/commons/signing-of-the-social-security-act-7d6214.jpg',
-      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Signing_Of_The_Social_Security_Act.jpg',
-      caption: 'Photograph of President Roosevelt signing the Social Security Act, 14 August 1935, surrounded by legislators.',
-      prompt: 'NOTICE who is arranged around the desk and how the moment is staged. INFER what the ceremony was meant to communicate about the state\'s new role. What does the signing of a law not tell you about whom it actually reached?'
-    },
-    {
-      title: 'German hyperinflation',
-      label: 'Quantitative record · Germany, 1923',
+      title: 'Brazil: Coffee Smoke, 1933',
+      label: 'Magazine report · United States, 13 March 1933 · quoted',
       sourceText: [
-        'In January 1923 the mark traded near 18,000 to the US dollar.',
-        'By November 1923 it had fallen to roughly 4.2 trillion to the dollar.',
-        'Savings, pensions and fixed incomes lost their value.'
+        '"Day after day, month after month, clouds of oily, aromatic smoke billow up from the dumps on which Brazil\'s Government continues to burn coffee in a frantic effort to support its price."',
+        'Brazilian officials, quoted in the same report: "Our wholesale burning has prevented a greater drop in coffee prices than might otherwise have occurred."'
       ],
-      caption: 'Exchange-rate figures across a single year, the standard rounded values used by historians.',
-      prompt: 'What political argument could this economic evidence support? What should you avoid reading backward into 1923 from what happened in Germany ten years later?'
+      caption: 'Two lines quoted from "Brazil: Smoke & Mirth," a report in Time, an American news magazine, 13 March 1933. "Support its price" means keep the price from falling.',
+      prompt: 'NOTICE the words the magazine chooses ("frantic") and the words the officials choose ("prevented"). INFER what each one thinks of the burning. The officials say the price would have fallen further without it. What evidence would you need before you believed them?'
     },
     {
-      title: 'US unemployment',
-      label: 'Quantitative record · United States, 1933',
-      sourceText: [
-        'Unemployment reached roughly one quarter of the labor force in 1933.',
-        'Thousands of banks had failed in the preceding three years.'
-      ],
-      caption: 'The scale of the American crisis at its deepest point, stated as a share of the workforce.',
-      prompt: 'How strong is this as evidence that expanded government intervention was necessary? Which of the other cards must be paired with it before that argument holds?'
+      title: 'Mexico: Lázaro Cárdenas, 1937',
+      alt: 'A black-and-white photograph of a crowd of men, women and children in light clothes and wide hats beside a passenger train. President Cárdenas, in a dark suit and tie, stands among them at the steps of a train car',
+      url: '../assets/images/commons/lazaro-cardenas-nacionaliza-ferrocarriles-1937-f41107.jpg',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Lazaro_Cardenas_nacionaliza_ferrocarriles_1937.jpg',
+      caption: 'President Lázaro Cárdenas, in the dark suit and tie, in a crowd beside a train, 1937. That year his government took over Mexico\'s foreign-owned railways; the oil followed in March 1938. The photographer is not known. Public domain.',
+      prompt: 'NOTICE where the president stands, what he is wearing and what the people around him are wearing. INFER why a photograph like this would help a president who was taking on powerful foreign companies. What can one crowd not tell you about how much support he had?'
     },
     {
-      title: 'Soviet Five-Year Plans',
-      label: 'State-planning record · first plan, 1928 to 1932',
-      sourceText: [
-        'Investment was directed by the state toward heavy industry.',
-        'Output targets were set centrally and enforced through the party.',
-        'Agriculture was collectivized, at severe human cost.'
-      ],
-      caption: 'The Soviet response to industrial backwardness, run through central planning rather than markets.',
-      prompt: 'How does this response differ in goals and political structure from the New Deal evidence above? Build the comparison without treating all state economic action as the same thing.'
+      title: 'Soviet Union: "The Five-Year Plan in Four Years," 1930',
+      alt: 'A yellow poster. On the left are a red factory and a pointed red shape pushing to the right. On the right are green monsters: a crocodile whose body is a line of tanks, with swastikas on its helmet and eyes; a figure in church robes with a cannon for a head; and a frog with glasses',
+      url: '../assets/images/commons/1930-db4587.jpg',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:1930._%D0%9F%D1%8F%D1%82%D0%B8%D0%BB%D0%B5%D1%82%D0%BA%D0%B0_%D0%B2_%D1%87%D0%B5%D1%82%D1%8B%D1%80%D0%B5_%D0%B3%D0%BE%D0%B4%D0%B0._%D0%9A%D1%80%D0%B5%D0%BF%D0%B8_%D0%9E%D0%91%D0%9E%D0%A0%D0%9E%D0%9D%D0%A3_%D0%A1%D0%A1%D0%A1%D0%A0!.jpg',
+      caption: 'Soviet poster by Grigory Roze, 1930. The red flag at the top left reads "The Five-Year Plan in four years." The large words at the bottom read "Strengthen the defense of the USSR!" The green monsters stand for enemies the government warned about: German fascists (the crocodile made of tanks, marked with swastikas), the Church (the cannon in priest\'s robes, lettered "Crusade") and the Social Democrats, a rival party (the frog, with "slander" on its tongue). Public domain.',
+      prompt: 'NOTICE what is painted red on the left and what is painted green on the right. INFER what reason this poster gives people for working faster. What would a farmer on a collective farm want to add to this picture?'
+    },
+    {
+      title: 'Soviet Union: At the Food Market in Kharkiv, 1933',
+      alt: 'A black-and-white photograph of two men in caps and a woman in a headscarf behind a rough table with glass bottles and wicker baskets, looking at the camera, with other people crowded around them',
+      url: '../assets/images/commons/abb-6-auf-dem-lebensmittelmarkt-in-charkow-c16d81.jpg',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Abb._6._Auf_dem_Lebensmittelmarkt_in_Charkow.jpg',
+      caption: 'People selling milk by the bottle at a food market in Kharkiv, in Soviet Ukraine, 1933, during the famine. Photograph by Alexander Wienerberger, an Austrian engineer who worked there. It was printed in Vienna in 1935 in a book that told the outside world about the famine. Public domain.',
+      prompt: 'NOTICE what is for sale and how much of it there is, and the faces of the people. INFER what this market tells you about food in a Soviet city in 1933. Put it beside the 1930 poster: do they corroborate or complicate each other? Why might a foreigner be the one to show this?'
     }
   ];
 

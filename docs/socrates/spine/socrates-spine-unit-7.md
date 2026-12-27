@@ -73,22 +73,22 @@ Strong answer checklist: Define total war and give evidence that the government 
 
 ## 7.4 Economy in the Interwar Period
 
-**Where this sits.** Unit 7: Global Conflict, c. 1900 to the present. Four answers to one collapse: how democratic, fascist, communist, and popular-nationalist governments took a more active role in economic life after World War I and the Great Depression
+**Where this sits.** Unit 7: Global Conflict, c. 1900 to the present. After a world war and a world depression, governments took charge of jobs, prices, land and factories: what each one controlled, who gained and who paid, and who could say no
 
 **College Board key concepts.**
 - Unit 7: Learning Objective D (Learning Objective): Explain how different governments responded to economic crisis after 1900.
 - KC-6.3.I.B (Economic Systems): Following World War I and the onset of the Great Depression, governments began to take a more active role in economic life. Illustrative examples: The New Deal, The fascist corporatist economy, Governments with strong popular support in Brazil and Mexico.
 - KC-6.3.I.A.i (Economic Systems): In the Soviet Union, the government controlled the national economy through the Five Year Plans, often implementing repressive policies, with negative repercussions for the population.
 
-**Expected evidence terms.** Great Depression, stock market crash, unemployment, global trade, Five-Year Plans, rapid industrialization, collectivization, forced labor, Holodomor, repressive policies, New Deal, Social Security Act, WPA, corporatist economy, Mussolini, autarky, Vargas, import substitution industrialization, Cárdenas, Pemex, oil nationalization, land reform.
+**Expected evidence terms.** Five-Year Plan, command economy, targets, steel, Magnitogorsk, collectivization, collective farm, kulaks, deportation, grain, famine, Ukraine, Kazakhstan, World War I, Great Depression, New Deal, Social Security, Supreme Court, fascism, corporation, Mussolini, Vargas, coffee, minimum wage, Cárdenas, land reform, nationalization.
 
-**AP skill focus.** Comparison practice.
+**AP skill focus.** Sourcing and situation practice.
 
-**Checkpoint 1 prompt.** Explain why governments took a more active role in economic life after World War I and the onset of the Great Depression, then use the Soviet Union as your case study: how did the Five-Year Plans control the national economy, and what were the repercussions for the population?
-Strong answer checklist: Connect WWI exhaustion and the 1929 crash to the end of hands-off government. Explain the mechanism of the Five-Year Plans: state control, industrialization targets, collectivization. Name the repercussions for the population explicitly, repression, forced labor, and the famine in Ukraine.
+**Checkpoint 1 prompt.** Explain how the Soviet government controlled the national economy through the Five-Year Plans, and how its policies harmed the population. Include one thing the plans built, one repressive policy, and the link between them: how did building factories lead to hunger in the villages?
+Strong answer checklist: Say how the government controlled the economy: who decided what was made. Name one repressive policy and what it did to people. Explain the link between the factories and the famine.
 
-**Checkpoint 2 prompt.** Compare government intervention in the economy across at least two of the CED's illustrative examples, the New Deal, the fascist corporatist economy, and governments with strong popular support in Brazil and Mexico. Identify one similarity and one difference, and explain what the difference reveals about each government's ideology.
-Strong answer checklist: Use at least two illustrative examples with specific evidence for each. Name one precise similarity (all expanded the state's economic role) and one precise difference (rights, control, beneficiaries). Close with what the difference reveals: ideology shaped how each state intervened.
+**Checkpoint 2 prompt.** First, explain why governments took a more active role in economic life after World War I and the start of the Great Depression. Then compare how two of these governments responded: the United States, Italy, Brazil, Mexico or the Soviet Union. Give one similarity and one difference, support each with a specific detail, and explain a reason for the difference.
+Strong answer checklist: Use both causes, the war and the Depression. Name one similarity and one difference, each with a detail from both countries. Give a reason for the difference. The fourth column of your chart, who could say no, can help.
 
 ## 7.5 Unresolved Tensions After World War I
 
