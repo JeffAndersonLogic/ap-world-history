@@ -578,7 +578,7 @@ window.BEHISTORICAL_TEACHING = {
       template: {
         steps: [
           { label: 'Too much', text: 'Brazil has far more coffee than anyone will buy, and the price collapses.' },
-          { label: 'Buy it', text: 'The government buys the extra coffee, mostly with a **new tax** on coffee sold abroad.' },
+          { label: 'Buy it', text: 'The government buys the extra coffee, at first mostly with a **new tax** on coffee sold abroad.' },
           { label: 'Burn it', key: true, text: 'It destroys the coffee, so **less is for sale**.' },
           { label: 'The catch', text: 'Growers in **Colombia** and other countries sell more.' }
         ]
@@ -588,7 +588,7 @@ window.BEHISTORICAL_TEACHING = {
         keys: ['Return to the opening guesses', 'Less for sale, price should rise', 'Same idea as US cotton, 1933', 'Paid for by a tax on exported coffee', 'Slowed the fall at best', 'Rivals sold more'],
         land: [
           'Go back to the guesses from the opening slide. Now walk the reasoning. When there is less of something for sale and people still want it, the price goes up.',
-          'The money came mostly from a new tax on coffee sold abroad, so the growers were largely paying to have their own coffee burned.',
+          'At first the money came mostly from a new tax on coffee sold abroad; from 1933 the government relied more on credit. Historians disagree about who really paid the tax: the growers, or coffee buyers in other countries.',
           'Did it work? Time magazine wrote in 1933 that the results "barely" let Brazil\'s leaders say that it had prevented a bigger fall. The price did not come back in the 1930s, and other growers, Colombia above all, sold more. Economists still argue over how much the policy helped Brazil\'s economy as a whole.',
           'Connect it to the United States: the cotton plowed up in 1933 was the same idea.'
         ],

@@ -932,7 +932,7 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "Now back to the coffee. In 1930, as coffee prices fell, Getúlio Vargas took power in Brazil in an armed revolt. His government bought coffee that no one else would buy and burned it. With less coffee for sale, the price should stop falling. Most of the money came from a new tax on coffee sold abroad. The burning may have slowed the fall, but it did not bring the old price back, and Colombia and other growers sold more."
+            "html": "Now back to the coffee. In 1930, as coffee prices fell, Getúlio Vargas took power in Brazil in an armed revolt. His government bought coffee that no one else would buy and burned it. With less coffee for sale, the price should stop falling. At first, most of the money came from a new tax on coffee sold abroad. The burning may have slowed the fall, but it did not bring the old price back, and Colombia and other growers sold more."
           },
           {
             "type": "p",

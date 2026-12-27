@@ -154,7 +154,7 @@ him, and did not until 1943.
 
 **Brazil and Mexico: governments with strong popular support.** In Brazil, **Getúlio Vargas** took power in
 an armed revolt in 1930, as coffee collapsed. His government bought the coffee no one would buy and burned
-it, so that less coffee on the market would hold the price up. The money came mostly from a new tax on
+it, so that less coffee on the market would hold the price up. At first the money came mostly from a new tax on
 exported coffee. It may have slowed the fall. It did not bring the price back, and Colombia and other
 growers sold more. Vargas also reached out to city workers. He gave them labor laws and, in 1940, a
 **minimum wage**, and many of them cheered him. In return the state ran the unions. In 1937 he closed

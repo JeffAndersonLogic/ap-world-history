@@ -24,7 +24,7 @@ Portuguese, Spanish, Italian and Russian are the build's own.
 | *Time*, 13 March 1933: "Day after day, month after month, clouds of oily, aromatic smoke billow up from the dumps on which Brazil's Government continues to burn coffee in a frantic effort to support its price." | SD, F10, Deck, RC | *Time* archive, "Brazil: Smoke & Mirth" (time.com/archive/6750863/brazil-smoke-mirth/). Quoted word for word; "a reporter" is not claimed, "*Time* magazine wrote" is | VERIFIED |
 | Coffee earned Brazil about 70 percent of its export money in the late 1920s | SD, F10, LD, Deck | CPDOC/FGV, "Café": more than 70% for 1920 to 1930, 69% for 1927 to 1930; Peláez, 71% for 1929 | VERIFIED |
 | Coffee price in New York, about 22 cents a pound (1929) to under 9 (1931) | SD, F10, LD, Deck | Pendergrast, 22.5 to 8 cents; *Time*, 1933: Santos coffee "in 1931 not quite 9¢". The sources differ, so "under 9" everywhere | NARROWED |
-| The government bought surplus coffee, mostly with a new tax on exported coffee, and destroyed it | SD, F10, DR, Deck, MA | Peláez: "A compra e destruição dos estoques foram financiadas, principalmente, pelos novos impostos de exportação" | VERIFIED |
+| The government bought surplus coffee, at first mostly with a new tax on exported coffee, and destroyed it | SD, F10, DR, Deck, MA | Peláez: "A compra e destruição dos estoques foram financiadas, principalmente, pelos novos impostos de exportação" (May 1931 to February 1933); Cardoso, *RBE* 1979, p. 390: 65 percent taxes in those months; p. 391: more credit from 1933 | NARROWED |
 | Burning may have slowed the fall in price; it did not bring the price back; Colombia and others sold more | SD, F10, LD, DR, Deck | CPDOC: "sem com isso influenciar significativamente o nível dos preços"; *Time*, 1933, Brazilian officials: it "prevented a greater drop"; Pendergrast, *Uncommon Grounds*: Colombia, Venezuela and Central America sold more. Economists (Furtado, Peláez) disagree on the wider effect | NARROWED |
 | In the war governments ran railways, set prices and decided what factories made; the US government ran the railroads from the end of 1917 until 1 March 1920 | SD, F10, LD, DR, Deck | National Archives, RG 14 (Proclamation 1419, 26 December 1917; "returned to private control on March 1, 1920"); RG 61 (War Industries Board: "Set priorities in commodity production and delivery. Arranged price-fixing agreements") | VERIFIED |
 | Most wartime controls were taken off within a few years | SD, F10, DR, Deck | Britannica 1922, "Rationing" (British food rationing ended November 1920); Univ. of Hertfordshire (some German controls until 1922) | NARROWED |
@@ -174,3 +174,15 @@ The browser suite also found a dead link on the deck page (`lesson-7-4-conductin
 | H4 | Slide note: "More than twice all earlier presidents together" rests on one of two official counts | ACCEPTED. "Far more than" |
 | H5 | Deep reading: Stalin "announced" the end of unemployment in January 1933 | ACCEPTED. The speech dates it two years earlier |
 | Not verified by the reviewer | 15,000 sacks and three weeks; 65 and 27 percent; the charter's English wording | Each has its own source in the rows above (Peláez 1971; DeWitt 2010; the regime's 1935 English version) |
+
+### Pass 4, 2026-12-27 (targeted: one fresh history reviewer on the surfaces where pass 3 found defects)
+
+| # | Finding | Disposition |
+|---|---|---|
+| H1 | Who paid the coffee tax: slide 17's notes said growers "largely", the deep reading "partly" | ACCEPTED. Cardoso (1979), pp. 373 to 374, reports Fishlow's argument that the tax fell almost entirely on foreign buyers. Both now say historians disagree |
+| H2 | "Most of the money came from a new tax" holds only to early 1933 | ACCEPTED. "At first" on the First & 10, deep reading, slide 17, its notes and the story |
+| H3 (optional) | "The American companies" left out Sinclair, which settled alone in 1940 | ACCEPTED. Maurer, HBS 10-108 |
+
+**The loop stopped here, at its safety valve** (three full passes, then one targeted pass). Supported findings fell
+25, 19, 7, then 3. None changed the topic's argument, a Key Concept or a checkpoint. The corrections to pass 4 were made by the
+builder from the reviewer's quoted sources and have not themselves been read by another reviewer.

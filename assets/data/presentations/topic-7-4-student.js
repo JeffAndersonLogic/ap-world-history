@@ -488,7 +488,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "Buy it",
-            "text": "The government buys the extra coffee, mostly with a **new tax** on coffee sold abroad."
+            "text": "The government buys the extra coffee, at first mostly with a **new tax** on coffee sold abroad."
           },
           {
             "label": "Burn it",
