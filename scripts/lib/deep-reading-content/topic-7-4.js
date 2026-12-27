@@ -37,7 +37,7 @@ module.exports = {
       `<b>02 The New Deal and the corporations:</b> the United States and Italy.`,
       `<b>03 Governments the crowds cheered:</b> Brazil and Mexico.`,
       `<b>04 The government that ran everything:</b> the Soviet Union.`,
-      `<b>Then the closing section</b>, which shows four explanations with the claim, the evidence and the reason in place.`
+      `<b>Then the closing section</b>, which shows how to build a cause, a similarity, a difference and a reason.`
     ]
   },
 
@@ -242,27 +242,27 @@ module.exports = {
   closing: {
     heading: 'Building an Explanation',
     navLabel: 'Building an explanation',
-    intro: `Each card has a claim, specific evidence and a reason. The two comparison cards also show the shape of a comparison: one similarity, one difference, and why.`,
+    intro: `Four short cards on the parts of a good answer. Each one tells you what to look for and leaves the last step to you.`,
     pairs: [
       {
         category: "Cause",
-        title: "The war showed that governments could, and the Depression made people demand that they try",
-        body: `Between <span class="num">1914</span> and <span class="num">1918</span> governments ran railways, set prices and directed factories. Most of the controls came off in the 1920s. Then American loans slowed, stock prices crashed in October <span class="num">1929</span>, about <span class="num">9,000</span> American banks failed, and the value of world trade fell by about two-thirds. With one American worker in four out of work, people turned to the one thing big enough to act. Use both causes: the first explains how governments knew what to do, and the second explains why they did it then.`
+        title: "Use both halves of the cause",
+        body: `A weak explanation starts in <span class="num">1929</span>. A strong one has two parts, because the Key Concept names two: the First World War and the Great Depression. Section <span class="num">01</span> gives you evidence for each. For the war, look for what governments learned to do. For the Depression, look for what broke. Then write the sentence that joins them. Which one explains how governments could act, and which one explains when they did?`
       },
       {
-        category: "Comparison",
-        title: "Both the United States and Italy set up new bodies, and only one could be told no",
-        body: `Similarity: Roosevelt's and Mussolini's governments both took a bigger part in the economy and both rescued failing banks. Difference: the New Deal protected many workers' right to strike, and the Supreme Court struck down two of its biggest laws, while Italy banned strikes in <span class="num">1926</span> and had no court or election that could stop Mussolini. Reason: the United States kept its elections and courts, and Fascism allowed no other power beside the leader and the state.`
+        category: "Similarity",
+        title: "A similarity has to be true of both sides",
+        body: `"Both governments helped people" is too loose to test. Name one thing that both governments did, and a detail from each. For example, Brazil and the United States both destroyed crops to push up prices: Brazil burned coffee, and American farmers were paid to plow up cotton. That is a similarity a reader can check. Find another one, with a different pair.`
       },
       {
-        category: "Comparison",
-        title: "Vargas and Cárdenas were both cheered, and only one went home",
-        body: `Similarity: both men won support by giving ordinary people something real, a minimum wage in Brazil and about <span class="num">44</span> million acres of land in Mexico, and both tied workers' groups to the government. Difference: Vargas closed congress in <span class="num">1937</span> and ruled as a dictator, and Cárdenas left when his term ended in <span class="num">1940</span>. Reason: Mexico's constitution, written after a revolution that began against a president who would not leave, allowed one term, and Cárdenas obeyed it.`
+        category: "Difference",
+        title: "Ask the same question of both governments",
+        body: `A difference is only useful if you ask both governments the same question. "The United States had elections and the Soviet Union had steel" compares nothing. Pick one question from your chart, such as who could say no, and answer it for both. Use an event as evidence, such as a court ruling, a ban or an election, and give its date.`
       },
       {
-        category: "Cause and effect",
-        title: "Steel and hunger came from the same plan",
-        body: `To feed new cities and to buy foreign machines the Soviet state needed grain at a price it set, so it forced peasants onto collective farms. Steel rose from about <span class="num">4</span> million tons to nearly <span class="num">18</span> million by official figures. About <span class="num">1.8</span> million people were deported, and at least <span class="num">5</span> million died in the famine of the early 1930s, because the state kept taking grain while people starved. The link is the grain: name it, and the two halves of the story become one explanation.`
+        category: "Reason",
+        title: "The part most answers leave out",
+        body: `A comparison is not finished until it says why the two governments were different. Look at what each country was like before its government took charge. Did it have courts and elections that worked? What had gone wrong first? What did it sell to the rest of the world? Then test your reason: if it were taken away, would the difference still be there?`
       }
     ]
   }
