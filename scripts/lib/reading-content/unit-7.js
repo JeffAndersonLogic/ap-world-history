@@ -1002,7 +1002,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "And in each place, something different happened when the plan hurt people. In the United States, a court could stop a law and voters could remove a president. In the Soviet Union, the plan went on while millions starved."
+            "html": "When a plan hurt people, the places differed in who could stop it. In the United States, a court could stop a law and voters could remove a president. In the Soviet Union, the plan went on while millions starved."
           },
           {
             "type": "p",

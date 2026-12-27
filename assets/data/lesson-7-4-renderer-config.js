@@ -52,7 +52,7 @@
     ...lesson.map,
     key: [
       { label: 'Governments that steered', detail: 'The United States, Italy, Brazil and Mexico. Their governments took charge of some things (jobs, crop prices, failed banks\' companies, land, oil), while most farms and businesses stayed in private hands.' },
-      { label: 'The government that ran nearly everything', detail: 'The Soviet Union. Its first Five-Year Plan began on 1 October 1928, a year before the crash, so it was answering a different trouble: a poor country of farmers, short of grain, afraid of richer enemies.' },
+      { label: 'The government that ran nearly everything', detail: 'The Soviet Union. The government set targets for the whole economy. Its first Five-Year Plan is counted from 1 October 1928.' },
       { label: 'Places in the story', detail: 'New York, where stock prices crashed in October 1929. Santos, the port where Brazil began to burn coffee in June 1931. Mexico City, where Cárdenas announced on 18 March 1938 that the nation was taking over foreign oil companies\' property. Rome, where Mussolini ruled. Magnitogorsk, a steel city begun in 1929. Kharkiv, in Ukraine, where people starved in 1933.' },
       { label: 'Geographic takeaway', detail: 'The Depression spread along loans and trade, so countries far from New York felt it. But each government answered inside its own borders, with its own rules about who could say no.' }
     ]

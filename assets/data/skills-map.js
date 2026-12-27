@@ -13605,7 +13605,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "08",
           "module": "Primary Source",
           "label": "Module 08, Primary Source",
-          "prompt": "What does Roosevelt say the government itself should do about jobs? Twice Roosevelt compares the crisis to a war. What had Americans seen their government do in World War I that would make this comparison persuasive? Roosevelt says he will ask Congress for more power, and only if Congress fails to act first. What do those two conditions tell you about who could say no to him?",
+          "prompt": "What does Roosevelt say the government itself should do about jobs? Twice Roosevelt compares the crisis to a war. What had Americans seen their government do in World War I that would make this comparison persuasive? Roosevelt says he will ask Congress for more power only if Congress fails to act and the emergency is still critical. What do those two conditions, and the fact that he has to ask, tell you about who could say no to him?",
           "skill": "",
           "skills": [],
           "skillRaw": "",

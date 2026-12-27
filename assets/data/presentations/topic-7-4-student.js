@@ -248,7 +248,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "story-scene",
       "eyebrow": "III · The New Deal",
       "title": "The United States: jobs, prices, pensions.",
-      "footer": "Paying farmers to destroy a crop: where have you seen **that idea** today?",
+      "footer": "Paying farmers to destroy a crop: where did you see **that idea** earlier in this lesson?",
       "kc": "KC-6.3.I.B",
       "template": {
         "caption": "Social Security is signed, 14 August 1935",
@@ -330,7 +330,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "cells": [
               "The ==crash==, failed banks, no jobs",
               "==Jobs==, farm prices, ==pensions==",
-              "Millions got work; many farm and household workers ==left out==",
+              "Millions got work; farm and household workers ==left out of pensions==",
               "==Courts== and ==voters==: two big laws struck down"
             ],
             "state": "now"
@@ -409,7 +409,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "text": "Strikes and free unions **banned in 1926**. Pay cut in **1927, 1930 and 1934**."
           },
           {
-            "item": "Owners share control",
+            "item": "Owners and workers decide together",
             "result": "broken",
             "text": "The 22 corporations of **1934** had little real power. **Owners** still ran their companies."
           },
@@ -444,7 +444,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "cells": [
               "The ==crash==, failed banks, no jobs",
               "==Jobs==, farm prices, ==pensions==",
-              "Millions got work; many farm and household workers ==left out==",
+              "Millions got work; farm and household workers ==left out of pensions==",
               "==Courts== and ==voters==: two big laws struck down"
             ],
             "state": "done"
@@ -534,7 +534,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         ],
         "visual": {
           "url": "../assets/images/commons/construcao-da-companhia-siderurgica-nacional-csn-0c47bb.jpg",
-          "alt": "A black-and-white photograph of a huge steelworks being built: a tall blast furnace, scaffolding and cranes, with three workers seen from behind in the foreground",
+          "alt": "A black-and-white photograph of a huge steelworks being built: a tall blast furnace, scaffolding and cranes",
           "credit": "Volta Redonda, Brazil, 1940s · Arquivo Nacional · Public domain",
           "position": "50% 35%"
         }
@@ -622,7 +622,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "cells": [
               "The ==crash==, failed banks, no jobs",
               "==Jobs==, farm prices, ==pensions==",
-              "Millions got work; many farm and household workers ==left out==",
+              "Millions got work; farm and household workers ==left out of pensions==",
               "==Courts== and ==voters==: two big laws struck down"
             ],
             "state": "done"
@@ -754,18 +754,20 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kc": "KC-6.3.I.A.i",
       "template": {
         "plate": "Soviet Union, from 1928",
+        "tookLabel": "What it did",
+        "fromLabel": "Who felt it",
         "levers": [
           {
             "name": "Factories",
             "year": "1928",
-            "took": "Moscow sets targets for steel, coal and power",
+            "took": "Sets targets for steel, coal and power",
             "from": "Managers",
             "pull": 1
           },
           {
             "name": "Land",
             "year": "By 1936",
-            "took": "More than 90 percent of peasant homes in collective farms",
+            "took": "Puts more than 90 percent of peasant homes in collective farms",
             "from": "Peasants",
             "pull": 0.9,
             "key": true
@@ -773,7 +775,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "name": "Grain",
             "year": "1932",
-            "took": "Taken by quota; hiding it is a crime",
+            "took": "Takes a quota from every village; hiding grain is a crime",
             "from": "Villages",
             "pull": 1,
             "key": true
@@ -781,21 +783,21 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "name": "Food",
             "year": "To 1935",
-            "took": "Bread rationed in the cities",
+            "took": "Rations bread in the cities",
             "from": "City families",
             "pull": 0.8
           },
           {
             "name": "Unions",
             "year": "1930s",
-            "took": "No free unions, no strikes",
+            "took": "Allows no free unions",
             "from": "Workers",
             "pull": 1
           },
           {
             "name": "News",
             "year": "1930s",
-            "took": "Only what the state allowed",
+            "took": "Prints only what the state allows",
             "from": "Everyone",
             "pull": 1
           }
@@ -921,7 +923,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "cells": [
               {
                 "level": 1,
-                "text": "Backed the government on **oil**"
+                "text": "Companies could **appeal**; the Court ruled against them"
               },
               {
                 "level": 2,
@@ -1006,7 +1008,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "cells": [
               "The ==crash==, failed banks, no jobs",
               "==Jobs==, farm prices, ==pensions==",
-              "Millions got work; many farm and household workers ==left out==",
+              "Millions got work; farm and household workers ==left out of pensions==",
               "==Courts== and ==voters==: two big laws struck down"
             ],
             "state": "done"
@@ -1045,7 +1047,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "name": "Soviet Union",
             "cells": [
               "==1928==, before the crash: poor, short of grain, afraid",
-              "==Everything==: factories, farms, prices",
+              "==Nearly everything==: factories, farms, prices",
               "Industry grew; ==at least 5 million== starved",
               "==No one==, safely"
             ],

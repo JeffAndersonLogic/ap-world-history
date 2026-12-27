@@ -214,7 +214,7 @@ window.BEHISTORICAL_LESSON = {
         ],
         image: {
           title: "Steel in Brazil, 1940s",
-          caption: "Workers face the national steelworks being built at Volta Redonda, Brazil, in the 1940s, a government project begun under Vargas. Arquivo Nacional. Public domain.",
+          caption: "Workers handle a cable in front of the national steelworks being built at Volta Redonda, Brazil, in the 1940s, a government project begun under Vargas. Arquivo Nacional. Public domain.",
           url: "../assets/images/commons/construcao-da-companhia-siderurgica-nacional-csn-0c47bb.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:Constru%C3%A7%C3%A3o_da_Companhia_Sider%C3%BArgica_Nacional_(CSN).tif"
         }
@@ -232,7 +232,7 @@ window.BEHISTORICAL_LESSON = {
     notes: [
       "A **crash in New York** in October 1929 reached places that lived by selling one crop abroad, such as Brazil's coffee ports.",
       "**Four governments** are shaded alike: the United States, Italy, Brazil and Mexico. Each one steered an economy that was mostly in private hands.",
-      "The **Soviet Union** is shaded differently: its Five-Year Plan began in 1928, before the crash, and its government ran nearly the whole economy.",
+      "The **Soviet Union** is shaded differently: its government ran nearly the whole economy through its Five-Year Plans.",
       "The famine of the early 1930s was worst in **Ukraine** and **Kazakhstan**, both inside the Soviet Union."
     ]
   },
@@ -292,7 +292,7 @@ window.BEHISTORICAL_LESSON = {
     questions: [
       "What does Roosevelt say the government itself should do about jobs?",
       "Twice Roosevelt compares the crisis to a war. What had Americans seen their government do in World War I that would make this comparison persuasive?",
-      "Roosevelt says he will ask Congress for more power, and only if Congress fails to act first. What do those two conditions tell you about who could say no to him?"
+      "Roosevelt says he will ask Congress for more power only if Congress fails to act and the emergency is still critical. What do those two conditions, and the fact that he has to ask, tell you about who could say no to him?"
     ]
   }
 };

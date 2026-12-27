@@ -137,3 +137,19 @@ Page truth (P) and history (H).
 | H11 | "A rival party" misleads in a one-party state | ACCEPTED. "Socialist parties in other countries that opposed the Communists" |
 
 The browser suite also found a dead link on the deck page (`lesson-7-4-conducting-wwi.html`, left from the 7.3 shell). Fixed.
+
+### Pass 2, 2026-12-27 (two fresh reviewers)
+
+| # | Finding | Disposition |
+|---|---|---|
+| P1 | The map pop-out printed the answer to its own question | ACCEPTED. The key now gives only the date |
+| P2 | Slide 25's TOOK and FROM labels reversed the meaning ("Took: No free unions") | ACCEPTED. "What it did" and "Who felt it", with every line rewritten as an action |
+| P3 | Chart: "left out" of what? | ACCEPTED. "Left out of pensions" |
+| P4 | First & 10 section 7: "in each place, something different happened" | ACCEPTED. "The places differed in who could stop it" |
+| P5 | Primary Source question named one of its two conditions | ACCEPTED. Both named |
+| P6 | BeInTheRoom decision 2 did not fit two of the three choices in decision 1 | ACCEPTED. "If the nation takes the property, tonight or later, the constitution says the owners must be paid" (Article 27: expropriation "by means of indemnification") |
+| P7 | Slide 15: "Owners share control" was not promised in the charter | ACCEPTED. "Owners and workers decide together" |
+| P8 | "Everything" in the Soviet row | ACCEPTED. "Nearly everything" |
+| P9 | Slide 28: Mexico's court cell still showed no brake | ACCEPTED. "Companies could appeal; the Court ruled against them" |
+| P10 | Volta Redonda caption and alt text | ACCEPTED. The men handle a cable; the slide's crop shows no workers, so its alt text names none |
+| P11 | "Where have you seen that idea today?" reads as present-day life | ACCEPTED. "Earlier in this lesson" |

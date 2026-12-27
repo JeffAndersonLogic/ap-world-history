@@ -53,11 +53,11 @@
    slide is the same chart they built. */
 const COLUMNS = ['What went wrong', 'What it took charge of', 'Who gained, who paid', 'Who could say no'];
 const ROWS = {
-  us: { name: 'United States', cells: ['The ==crash==, failed banks, no jobs', '==Jobs==, farm prices, ==pensions==', 'Millions got work; many farm and household workers ==left out==', '==Courts== and ==voters==: two big laws struck down'] },
+  us: { name: 'United States', cells: ['The ==crash==, failed banks, no jobs', '==Jobs==, farm prices, ==pensions==', 'Millions got work; farm and household workers ==left out of pensions==', '==Courts== and ==voters==: two big laws struck down'] },
   italy: { name: 'Italy', cells: ['==Strikes== after the war; then ==failed banks==', '22 ==corporations==; the banks\' companies', 'Owners stayed in control; workers\' ==pay cut==', '==No strikes==, no other parties; only the king'] },
   brazil: { name: 'Brazil', cells: ['The price of ==coffee== collapsed', 'Coffee, burned; a ==minimum wage==', 'City workers gained; ==farm workers== got little', 'After ==1937==, no congress, no parties, no strikes'] },
   mexico: { name: 'Mexico', cells: ['Old trouble: ==land== and ==oil== in few hands', '44 million acres; ==foreign oil==, 1938', 'Villages got ==land==; foreign companies lost their oil', 'One ruling party, but he ==left== after ==one term=='] },
-  soviet: { name: 'Soviet Union', cells: ['==1928==, before the crash: poor, short of grain, afraid', '==Everything==: factories, farms, prices', 'Industry grew; ==at least 5 million== starved', '==No one==, safely'] }
+  soviet: { name: 'Soviet Union', cells: ['==1928==, before the crash: poor, short of grain, afraid', '==Nearly everything==: factories, farms, prices', 'Industry grew; ==at least 5 million== starved', '==No one==, safely'] }
 };
 const chart = (done, now, next) => ({
   rowLabel: 'Government',
@@ -439,7 +439,7 @@ window.BEHISTORICAL_TEACHING = {
     {
       phase: 'newdeal', kind: 'story-scene', eyebrow: 'III · The New Deal', kc: 'KC-6.3.I.B',
       title: 'The United States: jobs, prices, pensions.',
-      footer: 'Paying farmers to destroy a crop: where have you seen **that idea** today?',
+      footer: 'Paying farmers to destroy a crop: where did you see **that idea** earlier in this lesson?',
       template: {
         caption: 'Social Security is signed, 14 August 1935',
         steps: [
@@ -537,7 +537,7 @@ window.BEHISTORICAL_TEACHING = {
         promise: { label: 'The plan', text: 'Owners and workers of each industry, side by side in one corporation, with the state in charge and no more strikes.', who: 'The Fascist government\'s plan', when: '1926 to 1934' },
         rows: [
           { item: 'Workers have a voice', result: 'broken', text: 'Strikes and free unions **banned in 1926**. Pay cut in **1927, 1930 and 1934**.' },
-          { item: 'Owners share control', result: 'broken', text: 'The 22 corporations of **1934** had little real power. **Owners** still ran their companies.' },
+          { item: 'Owners and workers decide together', result: 'broken', text: 'The 22 corporations of **1934** had little real power. **Owners** still ran their companies.' },
           { item: 'The state is in charge', result: 'partly', text: 'From **1933** a state company, **IRI**, takes over what failed banks had owned: by the late 1930s, about **four-fifths** of shipbuilding.' }
         ],
         verdict: { label: 'Who could say no?', text: 'No court or election could stop Mussolini. The **king** could, and did not until **1943**.' }
@@ -767,14 +767,14 @@ window.BEHISTORICAL_TEACHING = {
       title: 'The government pulled every lever.',
       footer: 'The other four governments **steered** an economy mostly in private hands. This one **ran** it.',
       template: {
-        plate: 'Soviet Union, from 1928',
+        plate: 'Soviet Union, from 1928', tookLabel: 'What it did', fromLabel: 'Who felt it',
         levers: [
-          { name: 'Factories', year: '1928', took: 'Moscow sets targets for steel, coal and power', from: 'Managers', pull: 1 },
-          { name: 'Land', year: 'By 1936', took: 'More than 90 percent of peasant homes in collective farms', from: 'Peasants', pull: 0.9, key: true },
-          { name: 'Grain', year: '1932', took: 'Taken by quota; hiding it is a crime', from: 'Villages', pull: 1, key: true },
-          { name: 'Food', year: 'To 1935', took: 'Bread rationed in the cities', from: 'City families', pull: 0.8 },
-          { name: 'Unions', year: '1930s', took: 'No free unions, no strikes', from: 'Workers', pull: 1 },
-          { name: 'News', year: '1930s', took: 'Only what the state allowed', from: 'Everyone', pull: 1 }
+          { name: 'Factories', year: '1928', took: 'Sets targets for steel, coal and power', from: 'Managers', pull: 1 },
+          { name: 'Land', year: 'By 1936', took: 'Puts more than 90 percent of peasant homes in collective farms', from: 'Peasants', pull: 0.9, key: true },
+          { name: 'Grain', year: '1932', took: 'Takes a quota from every village; hiding grain is a crime', from: 'Villages', pull: 1, key: true },
+          { name: 'Food', year: 'To 1935', took: 'Rations bread in the cities', from: 'City families', pull: 0.8 },
+          { name: 'Unions', year: '1930s', took: 'Allows no free unions', from: 'Workers', pull: 1 },
+          { name: 'News', year: '1930s', took: 'Prints only what the state allows', from: 'Everyone', pull: 1 }
         ]
       },
       notes: {
@@ -863,7 +863,7 @@ window.BEHISTORICAL_TEACHING = {
             { level: 3, top: true, text: 'Strikes protected for **many**' }
           ] },
           { name: 'Mexico', cells: [
-            { level: 1, text: 'Backed the government on **oil**' },
+            { level: 1, text: 'Companies could **appeal**; the Court ruled against them' },
             { level: 2, text: '**One party** wins; one term each' },
             { level: 2, text: 'Could strike, but **tied to the party**' }
           ] },
@@ -890,7 +890,7 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'This opens up the fourth column. The bars are a judgment from the evidence, not a measurement, so invite students to move one and defend it.',
           'The United States had real brakes, but not everyone could use them: many Black citizens in the South were kept from voting, and farm and household workers were left out of the law that protected strikes.',
-          'Mexico sits in the middle. In the oil dispute the Supreme Court ruled against the companies, on the same side as the government, so it is weak evidence of a brake. One party won every presidential election until 2000, but a president served one term and left.',
+          'Mexico sits in the middle. In the oil dispute the companies could appeal to the Supreme Court, which is something. But the Court ruled on the same side as the government, so it is weak evidence of a brake. One party won every presidential election until 2000, but a president served one term and left.',
           'Italy and the Soviet Union look the same here. Push on that. The difference is how much the government controlled: Italian owners kept their companies; the Soviet state took nearly everything, down to a family\'s grain.',
           'Then the comparison the lesson wants: when a plan hurt people, a court or an election could stop it in the United States. In the Soviet Union it went on while millions starved.'
         ],
