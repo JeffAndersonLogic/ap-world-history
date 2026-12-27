@@ -113,11 +113,10 @@ loans, which were already slowing in 1928. In **October 1929** prices on the New
 crashed. People and businesses stopped spending. About 9,000 American banks failed between 1930 and 1933,
 and people's savings went with them. Loans to other countries dried up. In 1930 the United States raised
 its **tariffs** (taxes on imports), other countries raised theirs, and by 1933 the value of world trade had
-fallen by about two-thirds. This was the **Great Depression**: the tariff did not cause it, but it made it
-worse. About one American worker in four had no job in 1933; about six million Germans were registered as
+fallen by about two-thirds. This was the **Great Depression**: the tariff did not cause it, but it helped to shrink trade. About one American worker in four had no job in 1933; about six million Germans were registered as
 unemployed in early 1932. In countries that lived by selling one crop, the price of that crop collapsed.
 Coffee earned Brazil about 70 percent of its export money, and between 1929 and 1931 the price of its
-coffee in New York fell from about 22 cents a pound to about 8.
+coffee in New York fell from about 22 cents a pound to under 9.
 
 People who had lost their jobs, farms and savings wanted someone to act, and the only thing big enough to
 act was the government. So governments took charge again. **But not in the same way.** To compare them, ask
@@ -137,7 +136,7 @@ gained: farm workers and household workers were left out of Social Security at f
 Black workers, and landowners who took the cotton money pushed many Black and white sharecroppers off the
 land. But people could say no. The **Supreme Court** struck down two of the New Deal's biggest laws, in
 1935 and 1936, and voters could throw Roosevelt out; in 1936 they reelected him in a landslide. The New
-Deal did not end the Depression: about 19 percent of workers were still out of work in 1938.
+Deal did not end the Depression: about 19 percent of workers were still without a regular job in 1938.
 
 **Italy: the fascist corporatist economy.** Benito Mussolini's Fascists had been in power since 1922, and by
 the end of 1926 every other party was banned. **Fascism** put the nation and its leader above everyone's
@@ -163,7 +162,7 @@ people who grew the coffee, got little of it.
 In Mexico the trouble was older than the crash: a few owners held most of the land, and foreign companies
 owned the oil. The Constitution of 1917, written in the revolution (7.1), said that the nation could
 take back both. **Lázaro Cárdenas**, president from 1934 to 1940, did. He gave out about 44 million acres,
-more than twice as much as all the presidents before him together, most of it as **ejidos**, land held by a
+far more than all the presidents before him together, most of it as **ejidos**, land held by a
 village community. In 1938 foreign oil companies refused to obey a Mexican Supreme Court ruling on workers'
 pay, and on 18 March Cárdenas went on the radio and announced that the nation was taking over their
 property. This is **nationalization**. Crowds filled Mexico City to support him, and women lined up to give

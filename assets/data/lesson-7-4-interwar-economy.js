@@ -150,7 +150,7 @@ window.BEHISTORICAL_LESSON = {
           "**Franklin Roosevelt** became president in March 1933 and began the **New Deal**. The government hired millions of people without jobs. The Civilian Conservation Corps alone planted about three billion trees.",
           "It paid farmers to grow less, so that prices would rise. In 1933 cotton farmers were paid to **plow up** about 10 million acres.",
           "In 1935 **Social Security** set up pensions for old age. At first it left out farm and household workers, which shut out most Black workers. Many landowners took the cotton money and pushed Black and white **sharecroppers** off the land.",
-          "**Who could say no?** The Supreme Court struck down two of the New Deal's biggest laws, and voters could remove the president. In 1936 they kept him. The New Deal did not end the Depression: about 19 percent of workers had no job in 1938."
+          "**Who could say no?** The Supreme Court struck down two of the New Deal's biggest laws, and voters could remove the president. In 1936 they kept him. The New Deal did not end the Depression: about 19 percent of workers were still without a regular job in 1938."
         ],
         image: {
           title: "Dorothea Lange's photograph of a mother in California, 1936",
@@ -177,14 +177,14 @@ window.BEHISTORICAL_LESSON = {
       {
         title: "V. Brazil and Mexico: Governments the Crowds Cheered",
         bullets: [
-          "**Brazil.** Coffee earned about 70 percent of the money Brazil made from selling abroad, and its price fell from about 22 cents a pound (1929) to about 8 (1931). **Getúlio Vargas** took power in 1930. His government bought the extra coffee and burned it, so that less was for sale. Growers in Colombia sold more instead.",
+          "**Brazil.** Coffee earned about 70 percent of the money Brazil made from selling abroad, and its price fell from about 22 cents a pound (1929) to under 9 (1931). **Getúlio Vargas** took power in 1930. His government bought the extra coffee and burned it, so that less was for sale. Growers in Colombia sold more instead.",
           "Vargas gave city workers labor laws and a **minimum wage** (1940), and many cheered him. The state ran the unions, and in **1937** he closed congress and ruled as a dictator. Farm workers got little.",
           "**Mexico.** Here the trouble was older than the crash. **Lázaro Cárdenas** (president, 1934 to 1940) used the Constitution of 1917 to give out about **44 million acres**, most of it as **ejidos**, land held by a village. On **18 March 1938** he took over the property of foreign oil companies: **nationalization**.",
           "**Who could say no?** After 1937, no one could vote Vargas out. In Mexico one party won every presidential election, but Cárdenas left when his term ended."
         ],
         image: {
           title: "Lázaro Cárdenas, 1937",
-          caption: "Mexico's president, Lázaro Cárdenas, in the dark suit and tie, among a crowd beside a train in 1937, the year he took over the foreign-owned railways. The oil followed in 1938. Photographer unknown. Public domain.",
+          caption: "Mexico's president, Lázaro Cárdenas, in the dark suit and tie, among a crowd beside a train in 1937, the year his government took full control of the national railways, which it had partly owned. The oil followed in 1938. Photographer unknown. Public domain.",
           url: "../assets/images/commons/lazaro-cardenas-nacionaliza-ferrocarriles-1937-f41107.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:Lazaro_Cardenas_nacionaliza_ferrocarriles_1937.jpg"
         }
@@ -228,7 +228,7 @@ window.BEHISTORICAL_LESSON = {
     sourceUrl: "../assets/images/instructional-maps/topic-7-4.svg",
     caption: "A BeHistorical instructional map: the five governments this topic compares, and places in the story. Shaded regions mark places, not borders.",
     intro: "Use the map to find the five governments you will compare and the places where the story happens. Look for the one country that is shaded differently, and use the key to see why.",
-    prompt: "Find the five countries. The Soviet Union has its own color. Use the date in the key and the date beside New York to explain why the Soviet plan could not have been a response to the crash. Then choose one other country and name one place on the map that shows its government taking charge.",
+    prompt: "Find the five countries. The Soviet Union has its own color. Use the date in the key and the date beside New York to explain why the Soviet plan could not have been a response to the crash. Then choose Italy, Brazil or Mexico and name one place on the map that shows its government taking charge.",
     notes: [
       "A **crash in New York** in October 1929 reached places that lived by selling one crop abroad, such as Brazil's coffee ports.",
       "**Four governments** are shaded alike: the United States, Italy, Brazil and Mexico. Each one steered an economy that was mostly in private hands.",
@@ -287,8 +287,8 @@ window.BEHISTORICAL_LESSON = {
 
   primarySource: {
     title: "Primary Source: Franklin D. Roosevelt, First Inaugural Address (4 March 1933)",
-    intro: "Franklin Roosevelt became president of the United States on 4 March 1933. About one worker in four had no job, and banks across the country had closed their doors. He gave this speech at the Capitol in Washington, and millions of people heard it on the radio. Three dots (...) mark words left out.",
-    text: "This Nation asks for action, and action now. Our greatest primary task is to put people to work. ... It can be accomplished in part by direct recruiting by the Government itself, treating the task as we would treat the emergency of a war ... // But in the event that the Congress shall fail to take one of these two courses, and in the event that the national emergency is still critical, I shall not evade the clear course of duty that will then confront me. I shall ask the Congress for the one remaining instrument to meet the crisis--broad Executive power to wage a war against the emergency, as great as the power that would be given to me if we were in fact invaded by a foreign foe.",
+    intro: "Franklin Roosevelt became president of the United States on 4 March 1933. About one worker in four had no job, and banks across the country had closed their doors. He gave this speech at the Capitol in Washington, and millions of people heard it on the radio. Three dots (...) mark words left out, and square brackets [ ] hold words added to help you.",
+    text: "This Nation asks for action, and action now. Our greatest primary task is to put people to work. ... It can be accomplished in part by direct recruiting by the Government itself, treating the task as we would treat the emergency of a war ... But in the event that the Congress shall fail to take one of these two courses [the two ways he hoped Congress would act], and in the event that the national emergency is still critical, I shall not evade the clear course of duty that will then confront me. I shall ask the Congress for the one remaining instrument to meet the crisis--broad Executive power to wage a war against the emergency, as great as the power that would be given to me if we were in fact invaded by a foreign foe.",
     questions: [
       "What does Roosevelt say the government itself should do about jobs?",
       "Twice Roosevelt compares the crisis to a war. What had Americans seen their government do in World War I that would make this comparison persuasive?",

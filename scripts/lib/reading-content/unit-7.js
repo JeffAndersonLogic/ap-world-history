@@ -863,7 +863,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "In 1933 about one American worker in four had no job. In early 1932 about six million Germans were registered as unemployed. Countries that lived by selling one crop were hit another way: the price of the crop collapsed. In 1929 a pound of Brazilian coffee sold in New York for about 22 cents. In 1931 it sold for about 8. People who had lost jobs, farms and savings wanted someone to act, and they turned to the government."
+            "html": "In 1933 about one American worker in four had no job. In early 1932 about six million Germans were registered as unemployed. Countries that lived by selling one crop were hit another way: the price of the crop collapsed. In 1929 a pound of Brazilian coffee sold in New York for about 22 cents. In 1931 it sold for less than 9. People who had lost jobs, farms and savings wanted someone to act, and they turned to the government."
           }
         ],
         "callout": {
@@ -890,7 +890,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "But people could say no. The Supreme Court struck down two of the New Deal's biggest laws, in 1935 and 1936. Voters could remove Roosevelt; in 1936 they reelected him by a huge margin. The New Deal helped millions of people, but it did not end the Depression. In 1938 about 19 percent of workers were still out of work."
+            "html": "But people could say no. The Supreme Court struck down two of the New Deal's biggest laws, in 1935 and 1936. Voters could remove Roosevelt; in 1936 they reelected him by a huge margin. The New Deal helped millions of people, but it did not end the Depression. In 1938 about 19 percent of workers were still without a regular job."
           }
         ],
         "callout": {
@@ -909,7 +909,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "The Fascists promised to end the fight between owners and workers. Their plan was called <span class=\"kt\">corporatism</span>: in each part of the economy, owners and workers would sit together in one body, called a corporation, with the state in charge. In 1926 the government banned strikes and independent unions. In 1934 it set up 22 corporations. On paper, both sides had a voice."
+            "html": "In 1919 and 1920, just after the war, Italian workers had held thousands of strikes and taken over factories. The Fascists promised to end the fight between owners and workers. Their plan was called <span class=\"kt\">corporatism</span>: in each part of the economy, owners and workers would sit together in one body, called a corporation, with the state in charge. In 1926 the government banned strikes and independent unions. In 1934 it set up 22 corporations. On paper, both sides had a voice."
           },
           {
             "type": "p",
@@ -940,7 +940,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "Mexico's trouble was older than the crash. A few owners held much of the best land, and foreign companies owned most of the oil. The Constitution of 1917, written during the revolution (Topic 7.1), said the nation could take back both. Lázaro Cárdenas, president from 1934 to 1940, used it. He gave out about 44 million acres, more than twice as much as all the presidents before him put together. Most of it became <span class=\"kt\">ejidos</span>, land held by a village community."
+            "html": "Mexico's trouble was older than the crash. A few owners held much of the best land, and foreign companies owned most of the oil. The Constitution of 1917, written during the revolution (Topic 7.1), said the nation could take back both. Lázaro Cárdenas, president from 1934 to 1940, used it. He gave out about 44 million acres, far more than all the presidents before him put together. Most of it became <span class=\"kt\">ejidos</span>, land held by a village community."
           },
           {
             "type": "p",

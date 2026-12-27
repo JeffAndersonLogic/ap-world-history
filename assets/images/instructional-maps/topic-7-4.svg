@@ -80,7 +80,7 @@
     <text class="region halo" x="364.4" y="226.9" text-anchor="middle" fill="#1A1C1D"><tspan x="364.4" dy="0">UNITED STATES</tspan></text>
     <text class="region halo" x="284.2" y="355.2" text-anchor="end" fill="#1A1C1D"><tspan x="284.2" dy="0">MEXICO</tspan></text>
     <text class="region halo" x="544.9" y="672.2" text-anchor="middle" fill="#1A1C1D"><tspan x="544.9" dy="0">BRAZIL</tspan></text>
-    <text class="region halo" x="815.3" y="232.1" text-anchor="end" fill="#1A1C1D"><tspan x="815.3" dy="0">ITALY</tspan></text>
+    <text class="region halo" x="855.6" y="321.3" text-anchor="middle" fill="#1A1C1D"><tspan x="855.6" dy="0">ITALY</tspan></text>
     <text class="region halo" x="1120.0" y="323.1" text-anchor="middle" fill="#1A1C1D"><tspan x="1120.0" dy="0">SOVIET UNION</tspan></text>
   </g>
   <g id="places">

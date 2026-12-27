@@ -85,10 +85,10 @@
   lesson.skillBuilder = {
     label: 'Sourcing and situation practice',
     title: 'Who Is He Talking To? Stalin, November 1928',
-    intro: 'A source is useful for some questions and not for others. To find out which, ask who is speaking, to whom, when and why. In class you did this with President Cárdenas, who spoke by radio to a whole nation. Now do it with a very different speech. On 19 November 1928 Joseph Stalin, the leader of the Soviet Communist Party, spoke to a meeting of the party\'s Central Committee, its top officials. The first Five-Year Plan was seven weeks old. Some of the officials in the party thought the plan was moving too fast and pressing the peasants too hard.',
+    intro: 'A source is useful for some questions and not for others. To find out which, ask who is speaking, to whom, when and why. In class you did this with President Cárdenas, who spoke by radio to a whole nation. Now do it with a very different speech. On 19 November 1928 Joseph Stalin, the leader of the Soviet Communist Party, spoke to a meeting of the party\'s Central Committee, its top officials. The government later counted its first Five-Year Plan from 1 October 1928, seven weeks before this speech, but the finished plan was not approved until April 1929. Some of the officials in the party thought industry was being pushed too fast and pressing the peasants too hard.',
     steps: [
       { label: 'The source', text: '"We have overtaken and outstripped the advanced capitalist countries in the sense of establishing a new political system, the Soviet system. That is good. But it is not enough. In order to secure the final victory of socialism in our country, we must also overtake and outstrip these countries technically and economically [in machines and in wealth]. Either we do this, or we shall be forced to the wall. ... The independence of our country cannot be upheld unless we have an adequate industrial basis for defence. ... That is why a fast rate of development of our industry is necessary and imperative [something that must be done]." (Joseph Stalin, speech to the Central Committee, 19 November 1928)' },
-      { label: 'Situation', text: 'What had just begun when Stalin spoke, and what had not happened yet? Check the date against the crash of 1929.' },
+      { label: 'Situation', text: 'What was the government starting when Stalin spoke, and what had not happened yet? Check the date against the crash of 1929.' },
       { label: 'Audience and purpose', text: 'Who was in the room, and what did Stalin need them to accept? Find the words he uses to push them.' },
       { label: 'Use and limit', text: 'What is this speech good evidence of? Then name something important about the Five-Year Plan that a speech like this would not tell you.' }
     ],
@@ -161,7 +161,7 @@
       alt: 'A black-and-white photograph of a crowd of men, women and children in light clothes and wide hats beside a passenger train. President Cárdenas, in a dark suit and tie, stands among them at the steps of a train car',
       url: '../assets/images/commons/lazaro-cardenas-nacionaliza-ferrocarriles-1937-f41107.jpg',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:Lazaro_Cardenas_nacionaliza_ferrocarriles_1937.jpg',
-      caption: 'President Lázaro Cárdenas, in the dark suit and tie, in a crowd beside a train, 1937. That year his government took over Mexico\'s foreign-owned railways; the oil followed in March 1938. The photographer is not known. Public domain.',
+      caption: 'President Lázaro Cárdenas, in the dark suit and tie, in a crowd beside a train, 1937. That year his government took full control of the national railways, which it had partly owned; the oil followed in March 1938. The photographer is not known. Public domain.',
       prompt: 'NOTICE where the president stands, what he is wearing and what the people around him are wearing. INFER why a photograph like this would help a president who was taking on powerful foreign companies. What can one crowd not tell you about how much support he had?'
     },
     {
@@ -169,7 +169,7 @@
       alt: 'A yellow poster. On the left are a red factory and a pointed red shape pushing to the right. On the right are green monsters: a crocodile whose body is a line of tanks, with swastikas on its helmet and eyes; a figure in church robes with a cannon for a head; and a frog with glasses',
       url: '../assets/images/commons/1930-db4587.jpg',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:1930._%D0%9F%D1%8F%D1%82%D0%B8%D0%BB%D0%B5%D1%82%D0%BA%D0%B0_%D0%B2_%D1%87%D0%B5%D1%82%D1%8B%D1%80%D0%B5_%D0%B3%D0%BE%D0%B4%D0%B0._%D0%9A%D1%80%D0%B5%D0%BF%D0%B8_%D0%9E%D0%91%D0%9E%D0%A0%D0%9E%D0%9D%D0%A3_%D0%A1%D0%A1%D0%A1%D0%A0!.jpg',
-      caption: 'Soviet poster by Grigory Roze, 1930. The red flag at the top left reads "The Five-Year Plan in four years." The large words at the bottom read "Strengthen the defense of the USSR!" The green monsters stand for enemies the government warned about: German fascists (the crocodile made of tanks, marked with swastikas), the Church (the cannon in priest\'s robes, lettered "Crusade") and the Social Democrats, a rival party (the frog, with "slander" on its tongue). Public domain.',
+      caption: 'Soviet poster by Grigory Roze, 1930. The red flag at the top left reads "The Five-Year Plan in four years." The large words at the bottom read "Strengthen the defense of the USSR!" The green monsters stand for enemies the government warned about: German fascists (the crocodile made of tanks, marked with swastikas), the Church (the cannon in priest\'s robes, lettered "Crusade") and the Social Democrats, socialist parties in other countries that opposed the Communists (the frog, with "slander" on its tongue). Public domain.',
       prompt: 'NOTICE what is painted red on the left and what is painted green on the right. INFER what reason this poster gives people for working faster. What would a farmer on a collective farm want to add to this picture?'
     },
     {

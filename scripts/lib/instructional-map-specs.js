@@ -1656,7 +1656,7 @@ module.exports = [
       { zone: 'unitedStates', label: 'UNITED STATES', labelSide: 'above', tone: 'sage', legend: 'Steered an economy that was mostly in private hands' },
       { zone: 'mexico', label: 'MEXICO', labelSide: 'left', tone: 'sage', legend: 'Steered an economy that was mostly in private hands' },
       { zone: 'brazil', label: 'BRAZIL', tone: 'sage', legend: 'Steered an economy that was mostly in private hands' },
-      { zone: [12.5, 43, 5, 4], label: 'ITALY', labelSide: 'left', tone: 'sage', legend: 'Steered an economy that was mostly in private hands' },
+      { zone: [12.5, 43, 5, 4], label: 'ITALY', labelSide: 'below', tone: 'sage', legend: 'Steered an economy that was mostly in private hands' },
       { zone: [72, 54, 42, 11], label: 'SOVIET UNION', labelSide: 'below', tone: 'plum', legend: 'Ran nearly the whole economy; first Five-Year Plan, 1928' }
     ],
     points: [

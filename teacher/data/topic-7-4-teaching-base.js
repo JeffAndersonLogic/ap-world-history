@@ -54,9 +54,9 @@
 const COLUMNS = ['What went wrong', 'What it took charge of', 'Who gained, who paid', 'Who could say no'];
 const ROWS = {
   us: { name: 'United States', cells: ['The ==crash==, failed banks, no jobs', '==Jobs==, farm prices, ==pensions==', 'Millions got work; many farm and household workers ==left out==', '==Courts== and ==voters==: two big laws struck down'] },
-  italy: { name: 'Italy', cells: ['Strikes after the war; then ==failed banks==', '22 ==corporations==; the banks\' companies', 'Owners stayed in control; workers\' ==pay cut==', '==No strikes==, no other parties; only the king'] },
+  italy: { name: 'Italy', cells: ['==Strikes== after the war; then ==failed banks==', '22 ==corporations==; the banks\' companies', 'Owners stayed in control; workers\' ==pay cut==', '==No strikes==, no other parties; only the king'] },
   brazil: { name: 'Brazil', cells: ['The price of ==coffee== collapsed', 'Coffee, burned; a ==minimum wage==', 'City workers gained; ==farm workers== got little', 'After ==1937==, no congress, no parties, no strikes'] },
-  mexico: { name: 'Mexico', cells: ['Old trouble: ==land== and ==oil== in few hands', '44 million acres; ==foreign oil==, 1938', 'Villages and oil workers gained; oil companies lost', 'One ruling party, but he ==left== after ==one term=='] },
+  mexico: { name: 'Mexico', cells: ['Old trouble: ==land== and ==oil== in few hands', '44 million acres; ==foreign oil==, 1938', 'Villages got ==land==; foreign companies lost their oil', 'One ruling party, but he ==left== after ==one term=='] },
   soviet: { name: 'Soviet Union', cells: ['==1928==, before the crash: poor, short of grain, afraid', '==Everything==: factories, farms, prices', 'Industry grew; ==at least 5 million== starved', '==No one==, safely'] }
 };
 const chart = (done, now, next) => ({
@@ -167,7 +167,7 @@ window.BEHISTORICAL_TEACHING = {
     ],
     watch: [
       { myth: '"The Five-Year Plan was Stalin\'s answer to the Depression."', fix: 'It began on 1 October 1928. The crash came in October 1929.' },
-      { myth: '"The New Deal ended the Great Depression."', fix: 'It brought help and changed what people expected of government. About 19 percent of workers were still out of work in 1938.' },
+      { myth: '"The New Deal ended the Great Depression."', fix: 'It brought help and changed what people expected of government. About 19 percent of workers were still without a regular job in 1938.' },
       { myth: '"Corporatism means companies ran Italy."', fix: 'A corporation here was an official body of owners and workers under the state, not a company. In practice owners did keep control of their firms.' },
       { myth: '"The famine was just a bad harvest."', fix: 'The state kept taking grain, and kept selling some abroad, while people starved. Government policy caused it.' },
       { myth: '"The crash caused the Depression by itself."', fix: 'Failed banks, vanishing loans and shrinking trade turned a crash into a depression.' },
@@ -417,17 +417,17 @@ window.BEHISTORICAL_TEACHING = {
           { label: 'October 1929', text: 'Prices crash on the New York **stock market**' },
           { label: 'Banks fail', text: 'About **9,000** American banks, 1930 to 1933. Savings are gone' },
           { label: 'Trade shrinks', text: 'Countries raise **tariffs**. World trade falls by about two-thirds in value' },
-          { label: 'Prices fall', text: 'Brazil\'s coffee: about **22 cents** a pound in 1929, **8** in 1931' },
+          { label: 'Prices fall', text: 'Brazil\'s coffee: about **22 cents** a pound in 1929, under **9** in 1931' },
           { label: 'No work', key: true, text: '**1 in 4** US workers, 1933. About **6 million** Germans, early 1932' }
         ],
         links: ['then', 'and', 'and', 'so']
       },
       notes: {
         minutes: 2,
-        keys: ['Second cause: "the onset of the Great Depression"', 'The crash did not do it alone', 'About 9,000 US banks failed', 'Trade: two-thirds in VALUE', 'Coffee: 22 cents to 8', 'Tariffs made it worse; did not start it'],
+        keys: ['Second cause: "the onset of the Great Depression"', 'The crash did not do it alone', 'About 9,000 US banks failed', 'Trade: two-thirds in VALUE', 'Coffee: 22 cents to under 9', 'Tariffs hurt trade; did not start it'],
         land: [
           'This is the second half of the Key Concept, "the onset of the Great Depression." Walk the chain. The crash did not cause the Depression alone. Failed banks, vanishing loans and shrinking trade turned a crash into the worst economic collapse of the century.',
-          'Tariffs are taxes on goods from abroad. The United States raised its tariffs in 1930 and other countries raised theirs. Economists agree this made things worse, and disagree about how much. It did not start the Depression.',
+          'Tariffs are taxes on goods from abroad. The United States raised its tariffs in 1930 and other countries raised theirs. Most historians think this helped shrink trade; they disagree about how much the American tariff deepened the slump. It did not start the Depression.',
           'Say "in value" about trade. Prices were falling too, so the amount of goods fell by less.',
           'Point to the coffee price. The people in Chicago had no money, so they bought less, and Brazil\'s growers could not sell. That is what sits between the two halves of the opening slide.'
         ],
@@ -472,16 +472,16 @@ window.BEHISTORICAL_TEACHING = {
         rows: [
           { label: 'Farms', left: '**Landowners**: checks for growing less', right: '**Sharecroppers**, Black and white: many pushed off the land' },
           { label: 'Pensions', left: 'Workers in **shops and factories**', right: '**Farm and household workers**, left out at first' },
-          { label: 'Jobs', left: '**Millions** hired by the government', right: 'About **19 percent** still out of work in 1938' }
+          { label: 'Jobs', left: '**Millions** hired by the government', right: 'In 1938, about **19 percent** still without a regular job' }
         ]
       },
       notes: {
         minutes: 2,
-        keys: ['Read across each row', 'Sharecroppers: farmed someone else\'s land for a share', 'About two-thirds of Black workers left out at first', '1938: about 19 percent still out of work', 'Court said no; voters could have'],
+        keys: ['Read across each row', 'Sharecroppers: farmed someone else\'s land for a share', 'About two-thirds of Black workers left out at first', '1938: about 19 percent without a regular job', 'Court said no; voters could have'],
         land: [
           'Read each row across. Sharecroppers farmed someone else\'s land and paid with a share of the crop. When landowners were paid to grow less, many sharecroppers, Black and white, were pushed off the land.',
           'Social Security at first left out farm workers and household workers. That shut out about 65 percent of Black workers and 27 percent of white workers. Historians disagree about why Congress did it, so say what it did.',
-          'The New Deal did not end the Depression. About 19 percent of workers were out of work in 1938. (That figure counts people in government relief jobs as unemployed. Counting them as employed gives about 12.5 percent.)',
+          'The New Deal did not end the Depression. About 19 percent of workers were without a regular job in 1938. (That figure counts people in government relief jobs as unemployed. Counting them as employed gives about 12.5 percent.)',
           'The footer is the fourth question. The Supreme Court struck down the National Industrial Recovery Act (27 May 1935) and the farm law, the Agricultural Adjustment Act (6 January 1936). Voters could have removed Roosevelt in 1936; he won 523 electoral votes to 8. Many Black citizens in the South were kept from voting at all.'
         ],
         ask: 'Who in this country could tell the president no?',
@@ -512,7 +512,7 @@ window.BEHISTORICAL_TEACHING = {
       template: {
         side: 'left', caption: 'Italian propaganda poster, 1930s',
         steps: [
-          { label: 'Since 1922', text: 'Benito **Mussolini** and his Fascist Party rule Italy.' },
+          { label: 'Since 1922', text: 'After a wave of strikes, **Mussolini** and his Fascists take power.' },
           { label: 'Fascism', text: 'The nation and its **leader** come above any person\'s rights.' },
           { label: 'The plan', key: true, text: 'Owners and workers of each industry join one **corporation**, with the state in charge.' },
           { label: 'The poster', text: 'It lists all **22 corporations** inside one eagle.' }
@@ -523,7 +523,7 @@ window.BEHISTORICAL_TEACHING = {
         keys: ['A real poster, printed 1934 or later', 'Shows how the government wanted to be seen', 'Fascism: nation and leader above everyone', 'Mussolini in power since 1922', 'A corporation here is not a company'],
         land: [
           'The poster is real, printed as Fascist propaganda. The museum that holds it dates it 1931, but it lists 22 corporations, and those were set up in 1934, so it was probably printed then or later. Its title means "the corporate order of the Fascist State." It is a source about what the regime wanted people to believe, not proof of how the economy worked.',
-          'Fascism puts the nation and its leader above the rights of any person. Mussolini and his party had been in power since 1922, before the crash, and by the end of 1926 every other party was banned.',
+          'Fascism puts the nation and its leader above the rights of any person. In 1919 and 1920 there were thousands of strikes, and workers took over factories; the Fascists said they would end that fight. Mussolini and his party had been in power since 1922, before the crash, and by the end of 1926 every other party was banned.',
           'Define the word: a corporation here is an official body that joins the owners and the workers of one industry, with the state in charge. It is not a company.'
         ],
         ask: 'What does it say about a worker to draw them as one feather on an eagle?',
@@ -639,7 +639,7 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'The picture is an AI reconstruction, labeled on the slide: people bringing gifts to the Palace of Fine Arts in Mexico City in April 1938 to help pay the oil companies. It is a scene, not evidence. The gifts did not pay the debt; they showed how many people stood behind the decision.',
           'Bring back the second BeReady question. The Constitution of 1917 said the nation could divide large estates and owned what is under the ground. Cárdenas, president from 1934 to 1940, used it.',
-          'Land: almost 18 million hectares, about 44 million acres, more than twice as much as all the presidents before him together. Most of it became ejidos, land held by a village community.',
+          'Land: almost 18 million hectares, about 44 million acres, far more than all the presidents before him together. Most of it became ejidos, land held by a village community.',
           'Oil: in 1938 foreign companies refused to obey a Supreme Court ruling about workers\' pay. On 18 March the government took over their property. That is nationalization. Mexico later paid them. Say "foreign oil companies," not "all the oil companies."',
           'He also brought workers\' and farmers\' groups into the ruling party, which tied them to the government. But when his term ended in 1940, he left.'
         ],
@@ -711,7 +711,7 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       phase: 'before', kind: 'timeline-spans', eyebrow: 'VI · The Five-Year Plans · Check the Date', kc: 'KC-6.3.I.A.i',
-      title: 'The Soviet plan came before the crash.',
+      title: 'Which came first?',
       footer: 'A plan that starts in **1928** cannot be an answer to a crash in **1929**.',
       template: {
         range: [1925, 1945], tick: 5,
@@ -727,7 +727,7 @@ window.BEHISTORICAL_TEACHING = {
         minutes: 1,
         keys: ['Read the start of each bar', '1 October 1928 comes first', 'Not an answer to the crash', 'First & 10 question 03'],
         land: [
-          'Have students read where each bar starts. The first Five-Year Plan began on 1 October 1928, a full year before the New York crash.',
+          'Have students read where each bar starts. The first Five-Year Plan is officially counted from 1 October 1928, a full year before the New York crash. The Party approved the finished plan in April 1929, still months before the crash.',
           'So the Soviet government was answering something else. The next slide shows what.',
           'The bars are drawn to the nearest year. The third Five-Year Plan was cut short by the German invasion in 1941. The New Deal has no official end; most historians stop it about 1938 or 1939.'
         ],
@@ -753,7 +753,7 @@ window.BEHISTORICAL_TEACHING = {
         minutes: 1,
         keys: ['A real Soviet poster, 1930', 'Swastikas on the crocodile: name them first', 'The monsters: enemies from abroad', 'Poor, farming country among rich ones', 'Cities short of grain in 1928', 'Do not work through Stalin\'s 1928 speech'],
         land: [
-          'The poster is real, printed in 1930. The flag says "The Five-Year Plan in four years"; the words at the bottom say "Strengthen the defense of the USSR!" The monsters stand for enemies the government warned about: the crocodile built of tanks is German fascists, the cannon labeled "crusade" in a priest\'s cloth is the Church, and the frog whose tongue says "slander" is the Social Democrats, a rival party.',
+          'The poster is real, printed in 1930. The flag says "The Five-Year Plan in four years"; the words at the bottom say "Strengthen the defense of the USSR!" The monsters stand for enemies the government warned about: the crocodile built of tanks is German fascists, the cannon labeled "crusade" in a priest\'s cloth is the Church, and the frog whose tongue says "slander" is the Social Democrats, socialist parties in other countries that opposed the Communists.',
           'The crocodile wears swastikas. Say so before a student does: the Soviet artist put them there to mark an enemy. Hitler was not yet in power in 1930; Topic 7.6 tells that story.',
           'What went wrong in the Soviet Union was not the crash. It was a poor country of farmers, ruled by a Communist government, among richer capitalist countries. Its leaders believed they would be crushed if they did not catch up. And in 1928 its cities were short of grain.',
           'The poster is propaganda. It shows what the government wanted people to fear. The Skill Builder gives students Stalin\'s own words from November 1928, so leave that speech for them.'
@@ -863,12 +863,12 @@ window.BEHISTORICAL_TEACHING = {
             { level: 3, top: true, text: 'Strikes protected for **many**' }
           ] },
           { name: 'Mexico', cells: [
-            { level: 2, text: 'Ruled on the **oil** dispute' },
+            { level: 1, text: 'Backed the government on **oil**' },
             { level: 2, text: '**One party** wins; one term each' },
             { level: 2, text: 'Could strike, but **tied to the party**' }
           ] },
           { name: 'Brazil after 1937', cells: [
-            { level: 1, text: 'Vargas rules by **decree**' },
+            { level: 0, text: 'Vargas rules by **decree**' },
             { level: 0, text: '**No elections**, no parties' },
             { level: 0, text: 'Strikes **illegal**' }
           ] },
@@ -890,7 +890,7 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'This opens up the fourth column. The bars are a judgment from the evidence, not a measurement, so invite students to move one and defend it.',
           'The United States had real brakes, but not everyone could use them: many Black citizens in the South were kept from voting, and farm and household workers were left out of the law that protected strikes.',
-          'Mexico sits in the middle. The Supreme Court had ruled on the oil workers\' pay. One party won every presidential election until 2000, but a president served one term and left.',
+          'Mexico sits in the middle. In the oil dispute the Supreme Court ruled against the companies, on the same side as the government, so it is weak evidence of a brake. One party won every presidential election until 2000, but a president served one term and left.',
           'Italy and the Soviet Union look the same here. Push on that. The difference is how much the government controlled: Italian owners kept their companies; the Soviet state took nearly everything, down to a family\'s grain.',
           'Then the comparison the lesson wants: when a plan hurt people, a court or an election could stop it in the United States. In the Soviet Union it went on while millions starved.'
         ],
@@ -911,7 +911,7 @@ window.BEHISTORICAL_TEACHING = {
           'This is the slide the lesson drives toward: the students\' own chart, finished. Fill in the Soviet row. Then hide the slide and have them rebuild it from memory.',
           'Reading across a row tells one government\'s story. Reading down a column makes a comparison, which is the learning objective and the reasoning process together.',
           'Have pairs say one sentence that uses two rows: a similarity, a difference and a reason.',
-          'Myths, corrected from these rows. "The Five-Year Plan was an answer to the Depression": read the date in the Soviet row. "The New Deal ended the Depression": it helped millions, and about 19 percent were still out of work in 1938. "Corporatism meant rule by companies": a corporation was an official body under the state. "The famine was just a bad harvest": the state kept taking grain. "The crash did it alone": failed banks, loans and trade did the rest.'
+          'Myths, corrected from these rows. "The Five-Year Plan was an answer to the Depression": read the date in the Soviet row. "The New Deal ended the Depression": it helped millions, and about 19 percent were still without a regular job in 1938. "Corporatism meant rule by companies": a corporation was an official body under the state. "The famine was just a bad harvest": the state kept taking grain. "The crash did it alone": failed banks, loans and trade did the rest.'
         ],
         ask: 'Pick two rows. What is the same, what is different, and why?',
         listenFor: 'Both governments named, the same question used for both, and a reason, such as who could say no or what went wrong first.'

@@ -108,6 +108,15 @@ const server = http.createServer((req, res) => {
    a separate check proves the fixed template draws the same slide cleanly. */
 const PRE_FIX_STAIRS_CSS = '.bht-st{align-items:end!important;flex:none!important}.bht-st-col i{flex-shrink:0!important;min-height:0!important}';
 function withPreFixStairs(slide) { return slide.kind === 'compounding-stairs'; }
+/* The span chart before the Topic 7.4 fix (2026-12-27): with four or five spans
+   the last one sat at 330 of 370 units, on the row of year labels, and its bar
+   hid two years. The fixed template ends the last bar above that row. This puts
+   the last label back where the old layout drew it, (330 - 8) / 370. */
+const PRE_FIX_SPANS_CSS = '.bht-sp-lab:last-child{top:87.03%!important}';
+function preFixCss(slide) {
+  if (withPreFixStairs(slide)) return PRE_FIX_STAIRS_CSS;
+  return slide.kind === 'timeline-spans' ? PRE_FIX_SPANS_CSS : null;
+}
 const BROKEN = [
       { name: 'matrix headers under the title', slide: { kind: 'split-matrix', eyebrow: 'The Whole Topic', title: 'One chain, four kinds of change.', footer: 'Read each column top to bottom: that is the chain. Retell the whole topic from this slide.',
         template: { columns: [{ name: 'Beliefs' }, { name: 'Technologies' }, { name: 'Cities' }, { name: 'Travelers' }], rows: [
@@ -721,7 +730,11 @@ function measureAnnotatedFit({ label, ratio }) {
       check('webfonts: nothing collides inside a real deck slide', hit.length === 0, hit.map(b => `${b.id} ${b.collide}px [${b.collideWhat}]`).join(' | ') || `${boards.length} slides`);
       for (const b of BROKEN) {
         await draw(b.slide);
-        const restore = withPreFixStairs(b.slide) ? await page.addStyleTag({ content: PRE_FIX_STAIRS_CSS }) : null;
+        if (b.slide.kind === 'timeline-spans') {
+          const fixed = (await page.evaluate(measureBoards, 'control'))[0] || {};
+          check(`webfonts: the fixed template draws the same slide cleanly (${b.name})`, fixed.collide <= 2 && fixed.worst <= 2, `${fixed.collide}px [${fixed.collideWhat}], edge +${fixed.worst}px`);
+        }
+        const css = preFixCss(b.slide), restore = css ? await page.addStyleTag({ content: css }) : null;
         const m = (await page.evaluate(measureBoards, 'control'))[0] || {};
         if (restore) await restore.evaluate(el => el.remove());
         check(`webfonts control: a collision is caught (${b.name})`, m.collide > 2 && m.worst <= 2, `${m.collide}px [${m.collideWhat}], edge +${m.worst}px`);

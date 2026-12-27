@@ -294,13 +294,15 @@ function timeline(s){
   return board('timeline',themeOf(t,'paper'),pad(head(s)+grow(`<div class="bht-tl"><svg viewBox="0 0 1128 330" aria-hidden="true">${svg}</svg><div class="bht-tl-labs">${labels}</div></div>`)+foot(s.footer)));
 }
 
+/* The last bar ends above the grid's foot (330 units), so it never covers the
+   year labels under it. At 300 it hid two of Topic 7.4's. */
 function timelineSpans(s){
   const t=s.template||{},sp=arr(t.spans).slice(0,5),ax=axis(t,sp.flatMap(x=>[num(x.start,0),num(x.end,0)]));
-  const X0=200,X1=1128,xp=y=>X0+(y-ax.y0)/(ax.y1-ax.y0)*(X1-X0),gap=Math.min(105,300/Math.max(1,sp.length-1||1));
+  const X0=200,X1=1128,xp=y=>X0+(y-ax.y0)/(ax.y1-ax.y0)*(X1-X0),gap=Math.min(105,270/Math.max(1,sp.length-1||1));
   let svg=ticks(ax.y0,ax.y1,t.tick,xp,0,330,'grid'),labels='';
   const tones=['bronze','ox','steel','rust','iron'];
   sp.forEach((x,i)=>{
-    const yy=30+i*gap,a=xp(num(x.start,ax.y0)),b=xp(num(x.end,ax.y0));
+    const yy=20+i*gap,a=xp(num(x.start,ax.y0)),b=xp(num(x.end,ax.y0));
     const lab=x.range||`${num(x.start,'')} to ${num(x.end,'')}`;
     const inside=b>1128-130;
     svg+=`<rect x="${a.toFixed(0)}" y="${yy}" width="${Math.max(6,b-a).toFixed(0)}" height="34" rx="17" class="${tones[i%5]}"></rect><text x="${inside?(b-14).toFixed(0):(b+12).toFixed(0)}" y="${yy+23}" class="rl ${inside?'in':''}">${esc(lab)}</text>`;

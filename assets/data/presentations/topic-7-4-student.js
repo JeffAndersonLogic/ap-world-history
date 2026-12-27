@@ -228,7 +228,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "Prices fall",
-            "text": "Brazil's coffee: about **22 cents** a pound in 1929, **8** in 1931"
+            "text": "Brazil's coffee: about **22 cents** a pound in 1929, under **9** in 1931"
           },
           {
             "label": "No work",
@@ -306,7 +306,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "label": "Jobs",
             "left": "**Millions** hired by the government",
-            "right": "About **19 percent** still out of work in 1938"
+            "right": "In 1938, about **19 percent** still without a regular job"
           }
         ]
       }
@@ -366,7 +366,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "steps": [
           {
             "label": "Since 1922",
-            "text": "Benito **Mussolini** and his Fascist Party rule Italy."
+            "text": "After a wave of strikes, **Mussolini** and his Fascists take power."
           },
           {
             "label": "Fascism",
@@ -452,7 +452,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "name": "Italy",
             "cells": [
-              "Strikes after the war; then ==failed banks==",
+              "==Strikes== after the war; then ==failed banks==",
               "22 ==corporations==; the banks' companies",
               "Owners stayed in control; workers' ==pay cut==",
               "==No strikes==, no other parties; only the king"
@@ -630,7 +630,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "name": "Italy",
             "cells": [
-              "Strikes after the war; then ==failed banks==",
+              "==Strikes== after the war; then ==failed banks==",
               "22 ==corporations==; the banks' companies",
               "Owners stayed in control; workers' ==pay cut==",
               "==No strikes==, no other parties; only the king"
@@ -652,7 +652,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "cells": [
               "Old trouble: ==land== and ==oil== in few hands",
               "44 million acres; ==foreign oil==, 1938",
-              "Villages and oil workers gained; oil companies lost",
+              "Villages got ==land==; foreign companies lost their oil",
               "One ruling party, but he ==left== after ==one term=="
             ],
             "state": "now"
@@ -667,7 +667,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
     {
       "kind": "timeline-spans",
       "eyebrow": "VI · The Five-Year Plans · Check the Date",
-      "title": "The Soviet plan came before the crash.",
+      "title": "Which came first?",
       "footer": "A plan that starts in **1928** cannot be an answer to a crash in **1929**.",
       "kc": "KC-6.3.I.A.i",
       "template": {
@@ -920,8 +920,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "name": "Mexico",
             "cells": [
               {
-                "level": 2,
-                "text": "Ruled on the **oil** dispute"
+                "level": 1,
+                "text": "Backed the government on **oil**"
               },
               {
                 "level": 2,
@@ -937,7 +937,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "name": "Brazil after 1937",
             "cells": [
               {
-                "level": 1,
+                "level": 0,
                 "text": "Vargas rules by **decree**"
               },
               {
@@ -1014,7 +1014,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "name": "Italy",
             "cells": [
-              "Strikes after the war; then ==failed banks==",
+              "==Strikes== after the war; then ==failed banks==",
               "22 ==corporations==; the banks' companies",
               "Owners stayed in control; workers' ==pay cut==",
               "==No strikes==, no other parties; only the king"
@@ -1036,7 +1036,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "cells": [
               "Old trouble: ==land== and ==oil== in few hands",
               "44 million acres; ==foreign oil==, 1938",
-              "Villages and oil workers gained; oil companies lost",
+              "Villages got ==land==; foreign companies lost their oil",
               "One ruling party, but he ==left== after ==one term=="
             ],
             "state": "done"
