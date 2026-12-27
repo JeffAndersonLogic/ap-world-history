@@ -144,7 +144,8 @@ rights. The Fascist government's answer to a troubled economy was **corporatism*
 each industry would sit together in one body, a **corporation**, with the state in charge, and no one would
 fight over pay. In 1926 it banned strikes and independent unions, and in 1934 it set up 22 corporations.
 On paper, both sides had a voice. In practice, owners kept control of their companies, and workers, with no
-union of their own and no right to strike, had their pay cut in 1927, 1930 and 1934. When the Depression
+union of their own and no right to strike, could not refuse the government's pay cuts of 1927, 1930 and
+1934. (Prices were falling too, so the story never says that everyone got poorer.) When the Depression
 broke Italy's big banks, the government created a state company, **IRI**, in 1933 to take over the
 businesses the banks had owned; by the late 1930s the state controlled about four-fifths of Italy's
 shipbuilding and nearly half its steel. No court or election could stop Mussolini. The king could dismiss
@@ -160,7 +161,7 @@ congress, banned parties and made himself dictator, and strikes became illegal. 
 people who grew the coffee, got little of it.
 
 In Mexico the trouble was older than the crash: a few owners held most of the land, and foreign companies
-owned the oil. The Constitution of 1917, written in the revolution (7.1), said that the nation could
+pumped most of the oil. The Constitution of 1917, written in the revolution (7.1), said that the nation could
 take back both. **Lázaro Cárdenas**, president from 1934 to 1940, did. He gave out about 44 million acres,
 far more than all the presidents before him together, most of it as **ejidos**, land held by a
 village community. In 1938 foreign oil companies refused to obey a Mexican Supreme Court ruling on workers'

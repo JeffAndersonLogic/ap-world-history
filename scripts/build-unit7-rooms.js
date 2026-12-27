@@ -173,7 +173,7 @@ const scenarios = [
     lessonUrl: '../../unit-7/lesson-7-4-interwar-economy.html',
     alignment: { theme: 'Economics Systems (ECN)', objective: 'Explain how different governments responded to economic crisis after 1900.', skill: 'Comparison, with sourcing and situation (2.C)', keyConcepts: ['KC-6.3.I.B'] },
     premise: [
-      'Foreign companies own almost all of Mexico’s oil. Last year their workers went on strike for better pay, and a government labor board ordered the companies to raise wages by about 26 million pesos a year. On 1 March 1938 Mexico’s Supreme Court agreed with the board. For months the companies said that they could not pay that much. Two days ago they offered the full raise, but only if they could keep control over how the work is run. They have still not obeyed the Court.',
+      'Foreign companies produce almost all of Mexico’s oil. Last year their workers went on strike for better pay, and a government labor board ordered the companies to raise wages by about 26 million pesos a year. In early March 1938 Mexico’s Supreme Court agreed with the board. For months the companies said that they could not pay that much. In the past week they have offered the full raise, but only if they could keep control over how the work is run. They have still not obeyed the Court.',
       'It is now the evening of 18 March. President Lázaro Cárdenas will speak to the country by radio tonight. The Constitution of 1917 says that what lies under the ground belongs to the nation. He could take over the companies’ property, which is called expropriation. But Mexico would have to pay for it, run it and find someone to buy the oil.',
       'You sit with his advisers. In a few hours the whole country will hear what you decide.'
     ],
@@ -186,11 +186,11 @@ const scenarios = [
     ],
     evidence: [
       E('constitution', 'Constitution of 1917, Article 27', 'Mexico’s constitution, written during its revolution, says that oil and minerals under the ground belong to the nation.', 'Gives the president a legal reason to act.'),
-      E('owners', 'Who Owns the Oil', 'One company, Mexican Eagle, part of a British and Dutch group, produces more than 60 percent of Mexico’s oil. American companies produce about 30 percent.', 'Shows how little of the oil business Mexicans control.'),
+      E('owners', 'Who Produces the Oil', 'One company, Mexican Eagle, part of a British and Dutch group, produces more than 60 percent of Mexico’s oil. American companies produce about 30 percent.', 'Shows how little of the oil business Mexicans control.'),
       E('strike', 'The Strike of 1937', 'Oil workers from many companies joined one union and went on strike in May 1937 for better pay and conditions.', 'Shows that the crisis began with workers, not with the president.'),
-      E('court', 'The Supreme Court, 1 March 1938', 'The Court rejected the companies’ appeal and ordered them to pay the raise. They have not obeyed.', 'Turns a fight over wages into a question of who is in charge.'),
+      E('court', 'The Supreme Court, early March 1938', 'The Court rejected the companies’ appeal and ordered them to pay the raise. They have not obeyed.', 'Turns a fight over wages into a question of who is in charge.'),
       E('camps', 'Two Kinds of Camp', 'The president plans to say tonight that the foreign staff live in comfort, and the Mexican workers in “misery, drabness, and insalubrity” (unhealthy conditions).', 'Explains the anger. It is also the words of one side, chosen to win support.'),
-      E('companies', 'What the Companies Say', 'At first the companies said that the raise would ruin them. This week they offered to pay the full 26 million pesos, but they still refuse the board’s rules about how the work is run and who controls hiring.', 'Shows that a deal might be possible, and what they will not give up.'),
+      E('companies', 'What the Companies Say', 'At first the companies said that the raise would ruin them. In the past week they have offered to pay the full 26 million pesos, but they still refuse the board’s rules about how the work is run and who controls hiring.', 'Shows that a deal might be possible, and what they will not give up.'),
       E('buyers', 'Tankers and Buyers', 'The companies own the tanker ships, and they and their partners buy and sell much of the world’s oil.', 'Warns that oil you own is worth nothing if no one will carry it or buy it.'),
       E('trade', 'Oil and Hard Times', 'Oil and silver are among the main things Mexico sells abroad, and the Depression has already hurt its trade.', 'Shows what the government could lose.')
     ],
@@ -214,6 +214,8 @@ const scenarios = [
     reflectionPrompt: 'Compare your decision with how one other government in this topic took charge of its economy: the United States, Italy, Brazil or the Soviet Union. Name one similarity and one difference in what the government controlled or who could say no, and give a reason for the difference.',
     sources: [
       { label: 'U.S. Office of the Historian, Mexican Expropriation of Foreign Oil, 1938', url: 'https://history.state.gov/milestones/1937-1945/mexican-oil' },
+      { label: 'U.S. Office of the Historian, Telegram from the American Ambassador in Mexico, 4 March 1938', url: 'https://history.state.gov/historicaldocuments/frus1938v05/d680' },
+      { label: 'U.S. Office of the Historian, Telegram from the American Ambassador in Mexico, 16 March 1938', url: 'https://history.state.gov/historicaldocuments/frus1938v05/d682' },
       { label: 'Encyclopaedia Britannica, Lázaro Cárdenas', url: 'https://www.britannica.com/biography/Lazaro-Cardenas' }
     ]
   },

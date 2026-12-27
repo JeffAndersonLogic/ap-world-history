@@ -913,7 +913,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "In practice, the corporations had little real power over big companies, and owners stayed in control of them. Workers had no union of their own and no right to strike, and their pay was cut in 1927, 1930 and 1934. When the Depression broke Italy's biggest banks, the government went further. In 1933 it created a state company called IRI to take over the businesses those banks had owned. By the late 1930s the state controlled about four-fifths of Italy's shipbuilding and nearly half of its steel."
+            "html": "In practice, the corporations had little real power over big companies, and owners stayed in control of them. The government cut workers' pay in 1927, 1930 and 1934. Prices were falling too, but workers had no union of their own and no right to strike, so they had no way to refuse. When the Depression broke Italy's biggest banks, the government went further. In 1933 it created a state company called IRI to take over the businesses those banks had owned. By the late 1930s the state controlled about four-fifths of Italy's shipbuilding and nearly half of its steel."
           },
           {
             "type": "p",
@@ -940,7 +940,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "Mexico's trouble was older than the crash. A few owners held much of the best land, and foreign companies owned most of the oil. The Constitution of 1917, written during the revolution (Topic 7.1), said the nation could take back both. Lázaro Cárdenas, president from 1934 to 1940, used it. He gave out about 44 million acres, far more than all the presidents before him put together. Most of it became <span class=\"kt\">ejidos</span>, land held by a village community."
+            "html": "Mexico's trouble was older than the crash. A few owners held much of the best land, and foreign companies pumped most of the oil. The Constitution of 1917, written during the revolution (Topic 7.1), said the nation could take back both. Lázaro Cárdenas, president from 1934 to 1940, used it. He gave out about 44 million acres, far more than all the presidents before him put together. Most of it became <span class=\"kt\">ejidos</span>, land held by a village community."
           },
           {
             "type": "p",
@@ -1015,7 +1015,7 @@ module.exports = {
         }
       }
     ],
-    "takeaway": "World War I showed that <strong>governments could run an economy</strong>, and the <strong>Great Depression</strong> made people demand that they try. In the United States, the <strong>New Deal</strong> paid for jobs, farm prices and pensions, and courts and voters could say no. Italy's <strong>fascist corporatist economy</strong> put owners and workers under the state, banned strikes and left owners in control. In Brazil, Vargas burned coffee and gave city workers a minimum wage, then ruled as a dictator. In Mexico, Cárdenas gave out land and <strong>nationalized</strong> foreign oil, then left when his term ended. The Soviet Union's <strong>Five-Year Plans</strong>, begun in 1928, before the crash, put nearly the whole economy under the state, and <strong>collectivization</strong> and grain seizures led to a famine that killed at least 5 million people. Compare them by asking who gained, who paid, and who could say no.",
+    "takeaway": "World War I showed that <strong>governments could run an economy</strong>, and the <strong>Great Depression</strong> made people demand that they try. In the United States, the <strong>New Deal</strong> paid for jobs, farm prices and pensions, and courts and voters could say no. Italy's <strong>fascist corporatist economy</strong> put owners and workers under the state, banned strikes and left owners in control. In Brazil, Vargas burned coffee, made himself dictator in 1937, and gave city workers a minimum wage in 1940. In Mexico, Cárdenas gave out land and <strong>nationalized</strong> foreign oil, then left when his term ended. The Soviet Union's <strong>Five-Year Plans</strong>, begun in 1928, before the crash, put nearly the whole economy under the state, and <strong>collectivization</strong> and grain seizures led to a famine that killed at least 5 million people. Compare them by asking who gained, who paid, and who could say no.",
     "checkBadge": "Check Your Thinking",
     "checkTitle": "Three Questions, Five Governments",
     "questions": [

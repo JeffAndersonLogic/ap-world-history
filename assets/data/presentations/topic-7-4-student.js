@@ -406,7 +406,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "item": "Workers have a voice",
             "result": "broken",
-            "text": "Strikes and free unions **banned in 1926**. Pay cut in **1927, 1930 and 1934**."
+            "text": "Strikes and free unions **banned in 1926**. Pay cut by order in **1927, 1930 and 1934**."
           },
           {
             "item": "Owners and workers decide together",
@@ -416,7 +416,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "item": "The state is in charge",
             "result": "partly",
-            "text": "From **1933** a state company, **IRI**, takes over what failed banks had owned: by the late 1930s, about **four-fifths** of shipbuilding."
+            "text": "From **1933** a state company, **IRI**, takes over what failed banks had owned. By the late 1930s the state controls about **four-fifths** of shipbuilding."
           }
         ],
         "verdict": {

@@ -164,7 +164,7 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "**Benito Mussolini** and his Fascist Party had ruled Italy since 1922. **Fascism** put the nation and its leader above the rights of any person.",
           "**Corporatism**, on paper: owners and workers of each industry sit together in one body, a **corporation**, with the state in charge. The government banned strikes and independent unions in **1926** and set up 22 corporations in **1934**.",
-          "In practice, owners stayed in control of their companies, and workers' pay was cut in 1927, 1930 and 1934. When big banks failed, the government created a state company, **IRI**, in 1933 to take over the businesses they had owned.",
+          "In practice, owners stayed in control of their companies. The government cut workers' pay in 1927, 1930 and 1934, and workers had no way to refuse. When big banks failed, the government created a state company, **IRI**, in 1933 to take over the businesses they had owned.",
           "**Who could say no?** No court or election could stop Mussolini. The king could dismiss him, and did not until 1943."
         ],
         image: {

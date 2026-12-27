@@ -536,9 +536,9 @@ window.BEHISTORICAL_TEACHING = {
       template: {
         promise: { label: 'The plan', text: 'Owners and workers of each industry, side by side in one corporation, with the state in charge and no more strikes.', who: 'The Fascist government\'s plan', when: '1926 to 1934' },
         rows: [
-          { item: 'Workers have a voice', result: 'broken', text: 'Strikes and free unions **banned in 1926**. Pay cut in **1927, 1930 and 1934**.' },
+          { item: 'Workers have a voice', result: 'broken', text: 'Strikes and free unions **banned in 1926**. Pay cut by order in **1927, 1930 and 1934**.' },
           { item: 'Owners and workers decide together', result: 'broken', text: 'The 22 corporations of **1934** had little real power. **Owners** still ran their companies.' },
-          { item: 'The state is in charge', result: 'partly', text: 'From **1933** a state company, **IRI**, takes over what failed banks had owned: by the late 1930s, about **four-fifths** of shipbuilding.' }
+          { item: 'The state is in charge', result: 'partly', text: 'From **1933** a state company, **IRI**, takes over what failed banks had owned. By the late 1930s the state controls about **four-fifths** of shipbuilding.' }
         ],
         verdict: { label: 'Who could say no?', text: 'No court or election could stop Mussolini. The **king** could, and did not until **1943**.' }
       },
