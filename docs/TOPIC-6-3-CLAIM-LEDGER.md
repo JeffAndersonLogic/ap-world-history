@@ -191,3 +191,9 @@ Pass 3 was not clean, and it is the third round, so the loop stops here under th
 skill's stopping rule (a clean round or three rounds). Every finding of all three passes is fixed
 or carries a reasoned disposition above. No reviewer in any pass found a central claim of the
 story wrong.
+
+## Corrections, 2026-12-27
+
+An outside accuracy review supplied by Jeff was evaluated and applied. The findings that touch this topic, their
+sources and the decisions are in `docs/UNIT-6-ACCURACY-REVIEW-2026-12-27.md` (finding 2). Where an earlier row here
+disagrees, that file is the later decision.

@@ -763,7 +763,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "name": "How many?",
             "label": "It measures",
-            "priority": "How many people the effect reached",
+            "priority": "How many people or places the effect reached",
             "responseLabel": "For example",
             "response": "British India: about **230 million** people ruled directly"
           },
@@ -822,7 +822,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "balance",
       "eyebrow": "V · One Effect of Four · A World Economy",
       "title": "Cheaper goods, better lives, for some.",
-      "footer": "It reached lands that **kept their own governments**: China lost control of its tariffs; Argentina's railways ran on British money.",
+      "footer": "It reached lands that **kept their own governments**: China could not set its own tariffs; Argentina's railways ran on British money.",
       "kc": "KC-5.1",
       "template": {
         "jobLabel": "The question",
@@ -910,7 +910,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "yardsticks": [
           {
             "label": "How many?",
-            "hint": "People it reached"
+            "hint": "People or places it reached"
           },
           {
             "label": "How long?",
@@ -948,7 +948,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
               {
                 "level": 4,
                 "top": true,
-                "text": "**Most of these three**: even China and Argentina"
+                "text": "**Most places of these three**: even China and Argentina"
               },
               {
                 "level": 3,
@@ -1013,13 +1013,13 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "del": "The"
           },
           {
-            "ins": "By how many people it reached, the"
+            "ins": "By how many places it reached, the"
           },
           {
             "text": "most significant effect of imperialism was a new world economy, because it reached"
           },
           {
-            "del": "the most people."
+            "del": "the most places."
           },
           {
             "ins": "even China and Argentina, which kept their own governments;",

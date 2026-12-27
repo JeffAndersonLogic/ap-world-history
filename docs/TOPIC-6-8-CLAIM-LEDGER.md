@@ -151,3 +151,9 @@ Read only the surfaces where pass 3 found defects: the First & 10, the deep read
 | H8 | Green key heading "without a colony" while a green arrow starts in the Congo | **Fixed.** "Green: the world economy", with China and Argentina named as the lands that kept their own governments. |
 
 Pass 4 trend: 8 defects on the targeted surfaces, all accepted. Five of the eight were knock-on effects of pass 3's own corrections (a sentence broken in the rewrite, a map question a key change made unanswerable, a deck panel and a note not carried along) and three were old wording the earlier passes missed (the 1858 transfer, the cause of 1857, the green key). No wrong date or number. Under the stop rule the loop ends here.
+
+## Corrections, 2026-12-27
+
+An outside accuracy review supplied by Jeff was evaluated and applied. The findings that touch this topic, their
+sources and the decisions are in `docs/UNIT-6-ACCURACY-REVIEW-2026-12-27.md` (findings 4 and 5). Where an earlier row here
+disagrees, that file is the later decision.

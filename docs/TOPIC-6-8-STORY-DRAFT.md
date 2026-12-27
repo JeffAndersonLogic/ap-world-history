@@ -48,8 +48,8 @@ content, they are the unit's big statements, gathered for the argument:
 - **Reasoning move:** Causation, the CED's reasoning process for 6.8 (Unit at a Glance, pp. 113 and 114).
   The objective asks for the **relative significance of the effects** of imperialism: not a list of what
   empire caused, but a judgment about which effects mattered **more** and which **less**, and why. A
-  significance judgment needs a measure, so the story gives three: **How many people did it reach? How
-  long did it last? How deep did it go?** (how much it changed daily life, and who made the decisions).
+  significance judgment needs a measure, so the story gives three: **How many people or places did it
+  reach? How long did it last? How deep did it go?** (how much it changed daily life, and who made the decisions).
 - **Suggested skill:** 6.D Argumentation, "Corroborate, qualify, or modify an argument using diverse and
   alternative evidence in order to develop a complex argument." The deck models the move on one claim,
   in the open: it **corroborates** it with evidence from other continents, **qualifies** it with the
@@ -145,7 +145,7 @@ the College Board's question, and you already have the evidence from Topics 6.1 
 things imperialism changed between 1750 and 1900, which mattered most?**
 
 "Mattered most" needs a measure, the way "tallest" needs a ruler. A historian uses three yardsticks.
-**How many people did it reach?** **How long did it last?** **How deep did it go**: how much did it
+**How many people or places did it reach?** **How long did it last?** **How deep did it go**: how much did it
 change people's everyday lives, and who got to make the decisions? And because the College Board wants
 an argument, not a list, the last step is to test your answer against the evidence that argues back.
 
@@ -171,11 +171,11 @@ late 1790s to more than 30,000 by the early 1850s), Congo rubber (exports worth 
 over £1,100,000 in 1900), Peruvian guano, South African diamonds, Argentine beef (6.4). The profits bought
 finished goods: raw goods out, finished goods back. And whoever set the terms kept the advantage (6.5):
 India, once the world's great maker of cotton cloth, sent raw cotton to Britain and bought back British
-cloth; China kept its emperor but lost control of its own tariffs after the Opium Wars; British money
+cloth; China kept its emperor but lost the power to set its own tariffs after the Opium Wars; British money
 built Argentina's docks and, by the early 1900s, owned most of its railways; Egypt's debt ended in British
 occupation in 1882. In the industrial countries, KC-5.1's gains were real **for some**: palm oil made soap
-and candles, and cotton cloth was cheap. **How many?** The most of any effect: it reached even lands no
-empire ruled. **How deep?** It changed what people grew, gathered and dug, and what they bought, and the
+and candles, and cotton cloth was cheap. **How many?** The most places of any effect: it reached even lands no
+empire ruled. (Nobody counted the people it reached.) **How deep?** It changed what people grew, gathered and dug, and what they bought, and the
 most profitable steps (making the goods, shipping them, lending the money) stayed in Europe and the United
 States. **How long?** The pattern lasted; single booms did not. The richest guano islands were dug out by
 the 1870s, and Asian plantations ended the Amazon's rubber boom by the 1910s.
@@ -201,12 +201,13 @@ northern Chinese, Russians, Koreans and Japanese to Manchuria, Siberia and Centr
 1917. Migration changed both ends (6.7): women at home in Sicily and Taishan took on roles men had held;
 migrants built enclaves from San Francisco to Singapore; and many receiving societies built walls of law,
 from the Chinese Exclusion Act (1882) to Australia's dictation test (1901). **How many?** Tens of millions of
-journeys by 1900, and more after: fewer people than the hundreds of millions who got new rulers, though a
-migration also changed the village a migrant left. **How deep?** It changed families at both ends.
+journeys by 1900, and more after: fewer people moved than lived under new rulers, though a
+migration also changed the village a migrant left, and nobody counted everyone it touched. **How deep?** It changed families at both ends.
 **How long?** San Francisco's Chinatown is still there.
 
 **V. Weigh it.** Put the four on the three yardsticks and the ranking changes with the yardstick. By
-**how many people**, the world economy comes first: it reached lands with no foreign flag. By **how deep**,
+**how many places**, the world economy comes first: it reached lands with no foreign flag. Which effect reached the
+most people stays open. By **how deep**,
 new rulers come first where conquest came: people lost the right to make their own laws. By **how long**,
 it is close: the pattern of trade, the Congress's question and the enclaves all outlasted 1900. And the
 effects were tied together: factories wanted raw materials and buyers; states and companies took land and
@@ -216,10 +217,10 @@ reason to rank it higher.
 
 **VI. Make the argument (6.D).** Here is one claim, tested in the open.
 - **Claim:** "The most significant effect of imperialism was a new world economy built around the
-  factories, because it reached the most people."
+  factories, because it reached the most places."
 - **Corroborate** (other evidence that agrees, from other places): it reached China and Argentina, which
   no empire ruled; it reached Egypt, the Niger Delta and the Congo, on another continent.
-- **Qualify** (the evidence that argues back): reaching people is not the same as ruling them. Where
+- **Qualify** (the evidence that argues back): reaching a place is not the same as ruling it. Where
   conquest came, as in the Congo and India, new rulers went deeper: they decided the laws and the taxes,
   and in the Congo forced the work. And the gains went "to some."
 - **Modify** (the claim rewritten to fit all the evidence): "While imperialism had many effects, including
@@ -240,7 +241,7 @@ competitors turned on each other. That is Unit 7.
 ## 4. The spine
 
 **Every effect of imperialism was real; which mattered most depends on how you measure it. Measure it with
-three yardsticks (how many people it reached, how long it lasted, how deep it went), then let the evidence
+three yardsticks (how many people or places it reached, how long it lasted, how deep it went), then let the evidence
 argue back: corroborate, qualify, modify.**
 
 Wall version: **Weigh it, don't list it. How many? How long? How deep? Then let the evidence argue back.**
@@ -262,7 +263,7 @@ again with its source.
 |---|---|---|---|
 | India: about 230 million ruled directly and about 60 million under princes, by about a thousand British men at the top of the civil service, around 1900 (6.2) | New rulers | How many people a new ruler could reach | The "how many" yardstick for rule |
 | Africa: trading posts on the coasts in 1870 (apart from Algeria and the south); only Ethiopia and Liberia independent by 1914; no African state at Berlin (6.2) | New rulers | How fast and how far conquest went, and who was not asked | The "how deep" yardstick: who made the decisions |
-| China kept its emperor; Argentina was never a colony (6.5) | Economy | Economic reach without a flag | Why the economy can rank first by "how many" |
+| China kept its emperor; Argentina was never a colony (6.5) | Economy | Economic reach without a flag | Why the economy can rank first by "how many places" |
 | Palm oil imports, under 200 tons to over 30,000 a year; Congo rubber £6,000 to over £1,100,000 (6.4) | Economy | The scale of the new export economies | The economy changed what people grew and gathered |
 | India sent raw cotton and bought British cloth; Egypt's debt and 1882 (6.5) | Economy | Whoever set the terms kept the advantage | "For some": the gains were unequal |
 | Soap and candles from palm oil; cheap cotton cloth (6.4, 5.7) | Economy (KC-5.1) | Gains for some, in industrial countries | KC-5.1's "increased standards of living for some" |

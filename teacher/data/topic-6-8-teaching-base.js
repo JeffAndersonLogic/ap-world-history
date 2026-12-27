@@ -61,13 +61,13 @@ window.BEHISTORICAL_TEACHING = {
     subtitle: 'Weigh it, don\'t list it. How many? How long? How deep? Then let the evidence argue back.',
     essentialQuestion: 'Of all the things imperialism changed between 1750 and 1900, which mattered most, and how would you prove it?',
     apFocus: 'Causation, with Argumentation 6.D',
-    endTarget: 'Students can explain four effects of imperialism from 1750 to 1900 with evidence from Unit 6: new rulers (KC-5.2), a world economy built around the factories that raised standards of living for some (KC-5.1), pushback that built, kept, changed or broke states (KC-5.3), and people on the move (KC-5.4). They can measure an effect with three yardsticks (how many people it reached, how long it lasted, how deep it went), explain how one effect helped cause another, and answer the learning objective with the CED\'s sentence frame, then corroborate, qualify or modify their claim with evidence that argues back (6.D).'
+    endTarget: 'Students can explain four effects of imperialism from 1750 to 1900 with evidence from Unit 6: new rulers (KC-5.2), a world economy built around the factories that raised standards of living for some (KC-5.1), pushback that built, kept, changed or broke states (KC-5.3), and people on the move (KC-5.4). They can measure an effect with three yardsticks (how many people or places it reached, how long it lasted, how deep it went), explain how one effect helped cause another, and answer the learning objective with the CED\'s sentence frame, then corroborate, qualify or modify their claim with evidence that argues back (6.D).'
   },
 
   priorities: {
     must: [
       'Answer the objective\'s word "relative": not what imperialism changed, but which effects mattered more and which less, and by what measure.',
-      'Give the three yardsticks and use them on every effect: how many people it reached, how long it lasted, how deep it went.',
+      'Give the three yardsticks and use them on every effect: how many people or places it reached, how long it lasted, how deep it went.',
       'Band all four review Key Concepts to an effect: KC-5.2 new rulers, KC-5.1 the world economy ("for some"), KC-5.3 pushback, KC-5.4 people on the move.',
       'Model 6.D once in the open on the redline: corroborate, qualify, modify.',
       'Land the spine on the yardstick board: the ranking changes with the yardstick, and the effects were tied together.'
@@ -88,7 +88,7 @@ window.BEHISTORICAL_TEACHING = {
     sections: [
       { label: 'I', title: 'The Question and the Yardsticks', kc: 'Unit 6: Learning Objective I', points: [
         '"Relative": which mattered more, and which less',
-        'How many people did it reach?',
+        'How many people or places did it reach?',
         'How long did it last?',
         'How deep did it go: daily life and who decided?'
       ] },
@@ -131,14 +131,14 @@ window.BEHISTORICAL_TEACHING = {
       columns: ['How many?', 'How long?', 'How deep?'],
       rows: [
         { label: 'New rulers', cells: ['Hundreds of millions', 'Most colonies independent by the 1960s', 'Deepest where conquest came'] },
-        { label: 'World economy', cells: ['Most of all, even China and Argentina', 'The pattern lasted; booms did not', 'What people grew, dug and bought'] },
+        { label: 'World economy', cells: ['Most places of all, even China and Argentina', 'The pattern lasted; booms did not', 'What people grew, dug and bought'] },
         { label: 'Pushback', cells: ['Many places; most armed resistance defeated', 'Ethiopia; the Congress\'s question', 'Built, kept, changed or broke states'] },
         { label: 'On the move', cells: ['Tens of millions of journeys by 1900', 'Chinatown is still there', 'Families at both ends'] }
       ]
     },
     vocabulary: [
       { term: 'Relative Significance', def: 'How much an event or effect mattered compared with the others, not only what it changed.' },
-      { term: 'Yardstick', def: 'A measure you use to compare things fairly, such as how many people an effect reached.' },
+      { term: 'Yardstick', def: 'A measure you use to compare things fairly, such as how many people or places an effect reached.' },
       { term: 'Direct Rule', def: 'Rule in which the colonial government itself made the laws and collected the taxes.' },
       { term: 'Export Economy', def: 'A place that grew, gathered or dug a few products to sell abroad.' },
       { term: 'Standard of Living', def: 'The comfort people could afford: food, clothing, housing and goods.' },
@@ -150,7 +150,7 @@ window.BEHISTORICAL_TEACHING = {
       { term: 'Modify', def: 'Rewrite a claim so it fits all the evidence.' }
     ],
     watch: [
-      { myth: '"There is one right answer."', fix: 'The ranking changes with the yardstick. By how many people, the world economy comes first; by how deep, new rulers come first where conquest came. A ranking is defended by its yardstick and its evidence.' },
+      { myth: '"There is one right answer."', fix: 'The ranking changes with the yardstick. By how many places, the world economy comes first; by how deep, new rulers come first where conquest came. A ranking is defended by its yardstick and its evidence.' },
       { myth: '"A list of effects is an argument."', fix: 'The objective says "relative." An answer that names four effects and ranks none of them has not answered it.' },
       { myth: '"The effects happened separately."', fix: 'They were tied together: factories wanted raw materials, states took land to get them, people pushed back, and plantations and mines pulled migrants.' },
       { myth: '"Imperialism only meant new flags."', fix: 'The world economy reached China and Argentina, which kept their own governments.' },
@@ -220,7 +220,7 @@ window.BEHISTORICAL_TEACHING = {
           'Ten pictures are AI reconstructions, each labeled on the slide: four new (Liverpool, a district office, a bazaar, a Congo rubber post) and six students saw earlier in the unit; the close uses the real Berlin Conference engraving. They are scenes, never evidence. The Evidence Lab keeps six real objects. No picture shows violence.'
         ],
         ask: 'What is the one sentence I want every student to leave with?',
-        listenFor: 'Every effect of imperialism was real, and which mattered most depends on the yardstick: by how many people, the world economy; by how deep, new rulers where conquest came; and a strong claim takes in the evidence that argues back.',
+        listenFor: 'Every effect of imperialism was real, and which mattered most depends on the yardstick: by how many places, the world economy; by how deep, new rulers where conquest came; and a strong claim takes in the evidence that argues back.',
         avoid: 'Avoid re-teaching any earlier topic. One sentence per case, then weigh it.'
       }
     },
@@ -337,7 +337,7 @@ window.BEHISTORICAL_TEACHING = {
       footer: 'The objective says **relative**: which mattered **more**, which **less**, and by what measure.',
       template: {
         voices: [
-          { name: 'How many?', label: 'It measures', priority: 'How many people the effect reached', responseLabel: 'For example', response: 'British India: about **230 million** people ruled directly' },
+          { name: 'How many?', label: 'It measures', priority: 'How many people or places the effect reached', responseLabel: 'For example', response: 'British India: about **230 million** people ruled directly' },
           { name: 'How long?', label: 'It measures', priority: 'How long the change lasted', responseLabel: 'For example', response: 'San Francisco\'s Chinatown is **still there**' },
           { name: 'How deep?', label: 'It measures', priority: 'How much it changed daily life, and who decided', responseLabel: 'For example', response: 'In the Congo, agents **forced** villages to bring in rubber' }
         ]
@@ -353,7 +353,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         land: [
           'The objective does not ask what imperialism caused. It asks for the relative significance of its effects: which mattered more and which less. A list of four effects with no ranking has not answered it.',
-          '"Mattered most" needs a measure, the way "tallest" needs a ruler. Three yardsticks: how many people did it reach; how long did it last; how deep did it go, meaning how much it changed people\'s everyday lives and who got to make the decisions.',
+          '"Mattered most" needs a measure, the way "tallest" needs a ruler. Three yardsticks: how many people or places did it reach; how long did it last; how deep did it go, meaning how much it changed people\'s everyday lives and who got to make the decisions.',
           'The CED\'s sample activity ranks the effects "based on the amount of change each caused." The three yardsticks are three ways of measuring the amount of change.',
           'Each example on the slide comes back later: India in section II, Chinatown in section V, the Congo in sections III and VII.'
         ],
@@ -396,7 +396,7 @@ window.BEHISTORICAL_TEACHING = {
     {
       phase: 'bazaar', kind: 'cine-context', eyebrow: 'III · A World Economy',
       kc: 'KC-5.1', title: 'Raw cotton out, factory cloth back.',
-      footer: 'It reached lands that **kept their own governments**: China lost control of its tariffs; British money owned most of Argentina\'s railways.',
+      footer: 'It reached lands that **kept their own governments**: China could not set its own tariffs; British money owned most of Argentina\'s railways.',
       template: {
         caption: 'A cloth seller, a village couple and a weaver across the lane, northern India, about 1885.',
         event: { label: 'In the bazaar', text: 'A village couple buys cloth. Across the lane, a **weaver** works at a hand loom.' },
@@ -416,11 +416,11 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'The picture is an AI reconstruction of a cloth bazaar in northern India about 1885: a cloth seller showing cloth to a village couple, and a handloom weaver across the lane. It is a scene, not evidence, and it does not show where that cloth was made. The pattern is in the words.',
           'Factories needed raw materials, and industrial cities needed food. Together they turned region after region into an export economy: Egyptian cotton, West African palm oil, Congo rubber, Peruvian guano, South African diamonds, Argentine beef (6.4). The profits bought finished goods: raw goods out, finished goods back.',
-          'Whoever set the terms kept the advantage (6.5). India, once the world\'s great maker of cotton cloth, sent raw cotton to Britain and bought back British factory cloth. China kept its emperor but lost control of its own tariffs after the Opium Wars. British money built Argentina\'s docks and, by the early 1900s, owned most of its railways. Egypt borrowed heavily, could not pay, and in 1882 was occupied by Britain.',
+          'Whoever set the terms kept the advantage (6.5). India, once the world\'s great maker of cotton cloth, sent raw cotton to Britain and bought back British factory cloth. China kept its emperor but lost the power to set its own tariffs after the Opium Wars. British money built Argentina\'s docks and, by the early 1900s, owned most of its railways. Egypt borrowed heavily, could not pay, and in 1882 was occupied by Britain.',
           'That is why this effect is wider than new rulers: it reached lands that kept their own governments. KC-5.2 calls these "transoceanic relationships."'
         ],
         ask: 'This effect reached China and Argentina, which kept their own governments. What does that do to its score on "how many"?',
-        listenFor: 'It raises it: the world economy reached more people than any empire did.'
+        listenFor: 'It raises it: the world economy reached more places than any empire did. If a student says "more people", ask how we would know. Nobody counted them.'
       }
     },
     {
@@ -449,10 +449,10 @@ window.BEHISTORICAL_TEACHING = {
           'Follow one export from where it started to the farthest people it touched. In the villages of King Leopold\'s Congo Free State, agents forced people to bring in wild rubber, with beatings, hostage-taking and killing (6.2, 6.4).',
           'Rubber exports from the Congo were worth about £6,000 in 1886 and over £1,100,000 in 1900. The profits went to Leopold and to the companies that held the land.',
           'At the outer ring, factories in industrial countries made rubber into bicycle tires, hoses and insulated wire. The same export was a convenience at one end and forced labor at the other.',
-          'Ask which ring changed most. The answer depends on the yardstick: the outer ring reached the most people; the inner ring went deepest.'
+          'Ask which ring changed most. The answer depends on the yardstick: the outer ring spread the widest; the inner ring went deepest.'
         ],
         ask: 'Which ring did Congo rubber change most, and by which yardstick?',
-        listenFor: 'The villages, by how deep: forced labor and violence. The factories and buyers, by how many: the most people, but the least change to their lives.'
+        listenFor: 'The villages, by how deep: forced labor and violence. The factories and buyers, by how many places: the widest spread, but the least change to their lives.'
       }
     },
     {
@@ -550,7 +550,7 @@ window.BEHISTORICAL_TEACHING = {
           'Many chose to go; many did not choose freely. More than a million Indians went overseas between 1834 and 1917 under indenture.',
           'Migration changed both ends (6.7): women at home in Sicily and Taishan took on roles men had held; migrants built enclaves from San Francisco to Singapore; and many receiving societies built walls of law, from the Chinese Exclusion Act (1882) to Australia\'s dictation test (1901).'
         ],
-        ask: 'Migration reached fewer people than new rulers did. Which yardstick might still rank it high?',
+        ask: 'Fewer people moved than lived under new rulers. Which yardstick might still rank it high?',
         listenFor: 'How deep: it changed families at both ends. Or how long: enclaves like Chinatown are still there.'
       }
     },
@@ -629,9 +629,9 @@ window.BEHISTORICAL_TEACHING = {
       template: {
         claimLabel: 'One claim, revised',
         parts: [
-          { del: 'The' }, { ins: 'By how many people it reached, the' },
+          { del: 'The' }, { ins: 'By how many places it reached, the' },
           { text: 'most significant effect of imperialism was a new world economy, because it reached' },
-          { del: 'the most people.' },
+          { del: 'the most places.' },
           { ins: 'even China and Argentina, which kept their own governments;', mark: '1' },
           { ins: 'but in the Congo and India, where it came with conquest,', mark: '2' },
           { ins: 'new rulers went deeper.', mark: '3' }
@@ -654,10 +654,10 @@ window.BEHISTORICAL_TEACHING = {
           'Longer is stronger here'
         ],
         land: [
-          'This is skill 6.D, done in the open. Start from the first claim, with the red ink covered: "The most significant effect of imperialism was a new world economy, because it reached the most people." It is a claim, not a fact. The red ink shows the moves; it is not in the College Board\'s frame on purpose, so students build their own frame answer in Checkpoint 2, with a different effect.',
+          'This is skill 6.D, done in the open. Start from the first claim, with the red ink covered: "The most significant effect of imperialism was a new world economy, because it reached the most places." It is a claim, not a fact. The red ink shows the moves; it is not in the College Board\'s frame on purpose, so students build their own frame answer in Checkpoint 2, with a different effect.',
           'Corroborate (mark 1): find other evidence that agrees, from other places. The economy reached China and Argentina, which kept their own governments, and Egypt, the Niger Delta and the Congo on another continent. The claim holds across several regions.',
-          'Qualify (mark 2): find the evidence that argues back, and limit the claim to fit it. Reaching people is not the same as ruling them. Where conquest came, as in the Congo and India, new rulers went deeper: they decided the laws and the taxes, and in the Congo they forced the work. And the gains went only "for some."',
-          'Modify (mark 3): rewrite the claim so it fits all the evidence, and name the yardstick (how many people it reached). Read the red-ink version aloud. It is longer, and it is stronger, because it says what the evidence says, including the part that argued back. The CED\'s 6.D asks for exactly this: a complex argument that uses diverse and alternative evidence.'
+          'Qualify (mark 2): find the evidence that argues back, and limit the claim to fit it. Reaching a place is not the same as ruling it. Where conquest came, as in the Congo and India, new rulers went deeper: they decided the laws and the taxes, and in the Congo they forced the work. And the gains went only "for some."',
+          'Modify (mark 3): rewrite the claim so it fits all the evidence, and name the yardstick (how many places it reached). Say "places", not "people": the evidence shows how widely the economy spread, and nobody counted the people. Which effect reached the most people stays an open question. Read the red-ink version aloud. It is longer, and it is stronger, because it says what the evidence says, including the part that argued back. The CED\'s 6.D asks for exactly this: a complex argument that uses diverse and alternative evidence.'
         ],
         ask: 'The new claim is longer. Why is it stronger, not just wordier?',
         listenFor: 'Because it answers the evidence that argued back instead of ignoring it, so someone who brings up the Congo cannot knock it down.'
@@ -665,11 +665,11 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       phase: 'congo', kind: 'cine-lower', eyebrow: 'VII · Make the Argument · The Evidence That Argues Back',
-      kc: 'KC-5.2', title: 'Reaching people is not ruling them.',
+      kc: 'KC-5.2', title: 'Reaching a place is not ruling it.',
       footer: 'Where the economy came **with conquest**, it went deepest.',
       template: {
         beats: [
-          { label: 'The claim', text: 'The world economy reached the **most** people.' },
+          { label: 'The claim', text: 'The world economy reached the **most** places.' },
           { label: 'Argues back', text: 'In the Congo, the economy came with a **new ruler**: King Leopold.' },
           { label: 'Forced work', text: 'Agents forced villages to bring in rubber, with **beatings** and **hostage-taking**.' },
           { label: 'So', key: true, text: 'By how deep, **new rulers** come first where conquest came.' }
@@ -687,10 +687,10 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'The picture is an AI reconstruction of a rubber collection post in the Congo basin about 1900: villagers waiting with baskets of rubber at a hanging scale, a sentry with a stick, and a European agent writing in a ledger. It is a scene, not evidence, and it shows no violence on purpose. The violence is in the words.',
           'This is mark 2 on the redline. In King Leopold\'s Congo Free State, the world economy did not arrive by trade alone. It arrived with a new ruler, and agents forced villages to bring in rubber, with beatings, hostage-taking and killing (6.2, 6.4).',
-          'So the claim that the economy mattered most because it reached the most people has to be limited: where the economy came with conquest, new rulers went deepest. That is why "how deep" can put new rulers first even though "how many" puts the economy first.'
+          'So the claim that the economy mattered most because it reached the most places has to be limited: where the economy came with conquest, new rulers went deepest. That is why "how deep" can put new rulers first even though "how many places" puts the economy first.'
         ],
         ask: 'What does this one place add to the claim on the redline?',
-        listenFor: 'A limit: reaching people is not ruling them, and where conquest came, new rulers changed lives more deeply than trade alone did.'
+        listenFor: 'A limit: reaching a place is not ruling it, and where conquest came, new rulers changed lives more deeply than trade alone did.'
       }
     },
     {
@@ -698,11 +698,11 @@ window.BEHISTORICAL_TEACHING = {
       kc: 'Unit 6: Learning Objective I', title: 'One ranking, and how to change it.',
       template: {
         rankedByLabel: 'Ranked by',
-        rankedBy: 'How many people it reached',
+        rankedBy: 'How many places it reached',
         places: [
           { rank: 1, name: 'A world economy', reason: 'Reached even lands that kept their own governments, from **China** to **Argentina**' },
-          { rank: 2, name: 'New rulers', reason: '**Hundreds of millions**, from India to almost all of Africa' },
-          { rank: 3, name: 'People on the move', reason: '**Tens of millions** of journeys by 1900' }
+          { rank: 2, name: 'New rulers', reason: 'India, Southeast Asia and almost all of Africa, but **not** China or Argentina' },
+          { rank: 3, name: 'People on the move', reason: 'From **some** homelands to some ports, farms and cities' }
         ],
         othersLabel: 'Also in the running',
         others: [
@@ -714,13 +714,13 @@ window.BEHISTORICAL_TEACHING = {
         minutes: 2,
         keys: [
           'One defensible ranking, by one yardstick',
-          'By how many: economy, rulers, migration',
+          'By how many places: economy, rulers, migration',
           'By how deep: new rulers first where conquest came',
           'Other rankings can be defended',
           'Defended by yardstick and evidence, not "right answer"'
         ],
         land: [
-          'This is the CED\'s sample activity: rank the effects from most to least significant. The podium shows one ranking, by one yardstick: how many people each effect reached.',
+          'This is the CED\'s sample activity: rank the effects from most to least significant. The podium shows one ranking, by one yardstick: how many places each effect reached. It does not say which effect reached the most people. The evidence cannot: British India\'s figure counts people alive around 1900, the migration figures add up journeys to 1940 (some people went twice), and nobody counted the people the world economy reached.',
           'Change the yardstick and the podium changes. By how deep, new rulers come first where conquest came. A student can also argue that migration mattered most (it changed both ends and is still visible today) or that pushback did (Ethiopia kept its independence; the Congress\'s question led to independence).',
           'Return to the guesses from BeReady and the road map. Did anyone\'s change? What made it change? A ranking is defended by its yardstick and its evidence, not by being the one right answer.'
         ],
@@ -762,7 +762,7 @@ window.BEHISTORICAL_TEACHING = {
       template: {
         effectsLabel: 'Effect',
         yardsticks: [
-          { label: 'How many?', hint: 'People it reached' },
+          { label: 'How many?', hint: 'People or places it reached' },
           { label: 'How long?', hint: 'How long it lasted' },
           { label: 'How deep?', hint: 'Daily life and decisions' }
         ],
@@ -773,7 +773,7 @@ window.BEHISTORICAL_TEACHING = {
             { level: 4, top: true, text: '**Deepest** where conquest came: laws, taxes, borders' }
           ] },
           { tag: 'KC-5.1', name: 'A world economy', cells: [
-            { level: 4, top: true, text: '**Most of all**, even China and Argentina' },
+            { level: 4, top: true, text: '**Most places**, even China and Argentina' },
             { level: 3, text: 'The pattern lasted; single **booms** did not' },
             { level: 3, text: 'What people grew, dug and bought' }
           ] },
@@ -789,7 +789,7 @@ window.BEHISTORICAL_TEACHING = {
           ] }
         ],
         verdictLabel: 'Verdict',
-        verdict: 'By how many, the **economy**. By how deep, **new rulers** where conquest came. By how long, it is close. And the economy **helped set off** the rest.'
+        verdict: 'By how many places, the **economy**. By how deep, **new rulers** where conquest came. By how long, it is close. And the economy **helped set off** the rest.'
       },
       notes: {
         minutes: 5,
@@ -863,7 +863,7 @@ window.BEHISTORICAL_TEACHING = {
           'The sentence on the slide is the method that answers learning objective I: weigh the effects with a yardstick, and let the evidence argue back.'
         ],
         ask: 'What is the one-sentence answer to Topic 6.8?',
-        listenFor: 'Which effect of imperialism mattered most depends on the yardstick: by how many people, the world economy; by how deep, new rulers where conquest came; and the effects were tied together.'
+        listenFor: 'Which effect of imperialism mattered most depends on the yardstick: by how many places, the world economy; by how deep, new rulers where conquest came; and the effects were tied together.'
       }
     }
   ]

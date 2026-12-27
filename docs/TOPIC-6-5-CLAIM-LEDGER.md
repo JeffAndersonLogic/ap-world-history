@@ -222,3 +222,9 @@ Reviewer findings and dispositions:
 | P6 | Buenos Aires: ships too close is only partly a flaw (inner roads) | Accepted; noted beside the logged flaw. |
 | P7 | Opobo: roof material and bare-chested porters are taste, not defects | Accepted; left in the log as observations. |
 | P8 | Slide 19: the one shared AI tag sits far from the row thumbnails | Supported; a shared-template matter, logged as an adjacent finding in the 6.5 audit record. |
+
+## Corrections, 2026-12-27
+
+An outside accuracy review supplied by Jeff was evaluated and applied. The findings that touch this topic, their
+sources and the decisions are in `docs/UNIT-6-ACCURACY-REVIEW-2026-12-27.md` (finding 4). Where an earlier row here
+disagrees, that file is the later decision.

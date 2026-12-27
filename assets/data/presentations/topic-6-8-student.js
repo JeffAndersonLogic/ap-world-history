@@ -108,7 +108,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "name": "How many?",
             "label": "It measures",
-            "priority": "How many people the effect reached",
+            "priority": "How many people or places the effect reached",
             "responseLabel": "For example",
             "response": "British India: about **230 million** people ruled directly"
           },
@@ -167,7 +167,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "cine-context",
       "eyebrow": "III · A World Economy",
       "title": "Raw cotton out, factory cloth back.",
-      "footer": "It reached lands that **kept their own governments**: China lost control of its tariffs; British money owned most of Argentina's railways.",
+      "footer": "It reached lands that **kept their own governments**: China could not set its own tariffs; British money owned most of Argentina's railways.",
       "kc": "KC-5.1",
       "template": {
         "caption": "A cloth seller, a village couple and a weaver across the lane, northern India, about 1885.",
@@ -465,13 +465,13 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "del": "The"
           },
           {
-            "ins": "By how many people it reached, the"
+            "ins": "By how many places it reached, the"
           },
           {
             "text": "most significant effect of imperialism was a new world economy, because it reached"
           },
           {
-            "del": "the most people."
+            "del": "the most places."
           },
           {
             "ins": "even China and Argentina, which kept their own governments;",
@@ -509,14 +509,14 @@ window.BEHISTORICAL_STUDENT_DECK = {
     {
       "kind": "cine-lower",
       "eyebrow": "VII · Make the Argument · The Evidence That Argues Back",
-      "title": "Reaching people is not ruling them.",
+      "title": "Reaching a place is not ruling it.",
       "footer": "Where the economy came **with conquest**, it went deepest.",
       "kc": "KC-5.2",
       "template": {
         "beats": [
           {
             "label": "The claim",
-            "text": "The world economy reached the **most** people."
+            "text": "The world economy reached the **most** places."
           },
           {
             "label": "Argues back",
@@ -547,7 +547,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kc": "Unit 6: Learning Objective I",
       "template": {
         "rankedByLabel": "Ranked by",
-        "rankedBy": "How many people it reached",
+        "rankedBy": "How many places it reached",
         "places": [
           {
             "rank": 1,
@@ -557,12 +557,12 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "rank": 2,
             "name": "New rulers",
-            "reason": "**Hundreds of millions**, from India to almost all of Africa"
+            "reason": "India, Southeast Asia and almost all of Africa, but **not** China or Argentina"
           },
           {
             "rank": 3,
             "name": "People on the move",
-            "reason": "**Tens of millions** of journeys by 1900"
+            "reason": "From **some** homelands to some ports, farms and cities"
           }
         ],
         "othersLabel": "Also in the running",
@@ -597,7 +597,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "yardsticks": [
           {
             "label": "How many?",
-            "hint": "People it reached"
+            "hint": "People or places it reached"
           },
           {
             "label": "How long?",
@@ -635,7 +635,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
               {
                 "level": 4,
                 "top": true,
-                "text": "**Most of all**, even China and Argentina"
+                "text": "**Most places**, even China and Argentina"
               },
               {
                 "level": 3,
@@ -685,7 +685,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           }
         ],
         "verdictLabel": "Verdict",
-        "verdict": "By how many, the **economy**. By how deep, **new rulers** where conquest came. By how long, it is close. And the economy **helped set off** the rest."
+        "verdict": "By how many places, the **economy**. By how deep, **new rulers** where conquest came. By how long, it is close. And the economy **helped set off** the rest."
       }
     },
     {

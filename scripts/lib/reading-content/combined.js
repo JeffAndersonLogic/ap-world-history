@@ -856,7 +856,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "On the dry coast of <strong>Peru</strong> it almost never rains, so the droppings of millions of seabirds, called <span class=\"kt\">guano</span>, piled up on offshore islands and dried. Guano is a powerful fertilizer, something spread on fields to make crops grow. From the 1840s Peru sold it to farmers in Britain, whose fields fed growing cities, and to farmers in the United States, who spread it on worn-out wheat, cotton and tobacco fields. Farther south, the rainless Atacama coast also held guano, and Chile took most of it from Peru and Bolivia in a war (1879 to 1884). In <strong>South Africa</strong>, diamonds lay in pipes of old volcanic rock, and miners rushed to Kimberley in 1871 to dig them for wealthy buyers in Britain and the rest of Europe."
+            "html": "On the dry coast of <strong>Peru</strong> it almost never rains, so the droppings of millions of seabirds, called <span class=\"kt\">guano</span>, piled up on offshore islands and dried. Guano is a powerful fertilizer, something spread on fields to make crops grow. From the 1840s Peru sold it to farmers in Britain, whose fields fed growing cities, and to farmers in the United States, who spread it on worn-out wheat, cotton and tobacco fields. Farther south, the rainless Atacama coast held guano and also nitrates, another fertilizer. Chile took most of that coast from Peru and Bolivia in the War of the Pacific (1879 to 1884). Peru went on selling guano, but Chile now held the nitrates. In <strong>South Africa</strong>, diamonds lay in pipes of old volcanic rock, and miners rushed to Kimberley in 1871 to dig them for wealthy buyers in Britain and the rest of Europe."
           },
           {
             "type": "p",
@@ -910,7 +910,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "Historians call agreements like these <span class=\"kt\">unequal treaties</span>: China signed them after losing a war, and they gave rights to foreigners and none like them to China. <strong>China kept its emperor and its government. But it could no longer set its own tariffs, judge foreigners on its own soil, or keep opium out.</strong>"
+            "html": "Historians call agreements like these <span class=\"kt\">unequal treaties</span>: China signed them after losing a war, and they gave rights to foreigners and none like them to China. <strong>China kept its emperor and its government. But it could no longer set its own tariffs, judge foreigners on its own soil, or keep opium out. (China's government still received the tariff money. What it could not do was raise the rate.)</strong>"
           }
         ],
         "callout": {
@@ -1179,7 +1179,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "<strong>A world economy built around the factories.</strong> Factories kept improving, so goods such as cloth and soap became cheaper, easier to find, and came in more kinds. Life got better <em>for some</em>. Whole regions sold raw goods and bought finished ones. It reached countries that were no empire's colonies: Argentina's railways ran on British money, and China lost control of its own tariffs."
+            "html": "<strong>A world economy built around the factories.</strong> Factories kept improving, so goods such as cloth and soap became cheaper, easier to find, and came in more kinds. Life got better <em>for some</em>. Whole regions sold raw goods and bought finished ones. It reached countries that were no empire's colonies: Argentina's railways ran on British money, and China lost the power to set its own tariffs."
           },
           {
             "type": "p",
@@ -1187,12 +1187,12 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "Which mattered most? You need a <span class=\"kt\">yardstick</span>, a measure you use on all of them so that the comparison is fair. This class uses three. <strong>How many</strong> people did it reach? <strong>How long</strong> did it last? <strong>How deep</strong> did it go, into daily life and into who made the decisions? Each effect lasted past 1900: India stayed under British rule until 1947 and most African colonies until the 1960s, China did not win back control of its tariffs until about 1930, and the Congress went on to lead India's movement for independence. The answer can change with the yardstick. That is not a problem. It is why you must say which one you are using."
+            "html": "Which mattered most? You need a <span class=\"kt\">yardstick</span>, a measure you use on all of them so that the comparison is fair. This class uses three. <strong>How many</strong> people or places did it reach? <strong>How long</strong> did it last? <strong>How deep</strong> did it go, into daily life and into who made the decisions? Each effect lasted past 1900: India stayed under British rule until 1947 and most African colonies until the 1960s, China did not win back the power to set its tariffs until about 1930, and the Congress went on to lead India's movement for independence. The answer can change with the yardstick. That is not a problem. It is why you must say which one you are using."
           }
         ],
         "callout": {
           "label": "AP Thinking, Argumentation",
-          "raw": "<p>\"Migration was important\" is not a claim about significance. <strong>\"By how many people it reached, ___ mattered more than ___, because ___\"</strong> is, because someone could test it.</p>"
+          "raw": "<p>\"Migration was important\" is not a claim about significance. <strong>\"By how many places it reached, ___ mattered more than ___, because ___\"</strong> is, because someone could test it.</p>"
         }
       },
       {

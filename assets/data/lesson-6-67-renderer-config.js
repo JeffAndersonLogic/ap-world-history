@@ -250,7 +250,7 @@
       ],
       alt: "Text plate. Queen Victoria's proclamation, 1 November 1858: “We have resolved ... to take upon Ourselves the Government of the territories in India, heretofore administered ... by the Honourable East India Company.” And, to the Native Princes of India: “all treaties and engagements made with them by or under the authority of the ... Company are by Us accepted, and will be scrupulously maintained.”",
       caption: "Issued in the Queen's name after Parliament ended the East India Company's rule in India in 1858.",
-      prompt: "Which effect does this document show: new rulers, the world economy, pushback, or people on the move? It came in 1858, while the rising that began in 1857 was still being put down: how could a rising that failed still cause this? Measure it with one yardstick: how many people did the change reach, how long did it last, or how deep did it go?"
+      prompt: "Which effect does this document show: new rulers, the world economy, pushback, or people on the move? It came in 1858, while the rising that began in 1857 was still being put down: how could a rising that failed still cause this? Measure it with one yardstick: how many people or places did the change reach, how long did it last, or how deep did it go?"
     },
     {
       title: "Congo rubber in the 1911 Britannica",

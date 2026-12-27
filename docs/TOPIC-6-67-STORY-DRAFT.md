@@ -98,7 +98,7 @@ dictation test (1901).
 
 **Part 5: One effect of four.** Migration was one effect of imperialism and the world economy. It came
 beside new rulers, a world economy built around the factories, and pushback. Which mattered most? That
-needs a yardstick: how many people, how long, how deep.
+needs a yardstick: how many people or places, how long, how deep.
 
 **Part 6: Let the evidence argue back.** Make a claim, name its yardstick, find what agrees, find what
 argues back, and rewrite the claim to fit both. The model tests the world economy. Migration's row on

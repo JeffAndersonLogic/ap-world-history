@@ -144,3 +144,9 @@ passes that found defects, the fourth was targeted, and the loop stops here (bui
 ### After the build: the reported findings, corrected at Jeff's request (2026-12-24)
 
 The 6.7 originals (reading, deep reading, eBook, page, deck), the 6.8 deck note, The Exclusion Hearing and the slide template example now say Gold Mountain wives raised children without their husbands and some ran the whole household; Victoria's 1855 tax is on each Chinese man.
+
+## Corrections, 2026-12-27
+
+An outside accuracy review supplied by Jeff was evaluated and applied. The findings that touch this topic, their
+sources and the decisions are in `docs/UNIT-6-ACCURACY-REVIEW-2026-12-27.md` (findings 4 and 5). Where an earlier row here
+disagrees, that file is the later decision.

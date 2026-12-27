@@ -291,7 +291,7 @@ window.BEHISTORICAL_LESSON = {
           "**New rulers:** older empires grew and new ones were built. British India held about 230 million people under direct rule around 1900. In 1870 Europeans held mostly the edges of Africa; by 1914 only Ethiopia and Liberia were independent.",
           "**A world economy built around the factories:** factory goods became cheaper, easier to find, and came in more kinds, and life got better **for some**. Even Argentina and China, which were no one's colonies, were pulled in.",
           "**Pushback:** new nations had been born in revolution since the late 1700s, such as Haiti. Empires met pushback too: a rising in India in 1857, the Indian National Congress, first held in 1885, and Ethiopia's victory at Adwa in 1896.",
-          "**How long?** India stayed under British rule until 1947 and most African colonies until the 1960s. China did not win back control of its tariffs until about 1930. The Congress went on to lead India's movement for independence.",
+          "**How long?** India stayed under British rule until 1947 and most African colonies until the 1960s. China did not win back the power to set its tariffs until about 1930. The Congress went on to lead India's movement for independence.",
           "**People on the move:** empires and the world economy helped set migration off. You have this evidence already, in the first six cards."
         ],
         image: {
@@ -305,7 +305,7 @@ window.BEHISTORICAL_LESSON = {
         title: "What Mattered Most?",
         bullets: [
           "**Relative significance** means how much one effect mattered compared with the others.",
-          "**A yardstick** is a measure you use on all of them. **How many** people did it reach? **How long** did it last? **How deep** did it go, into daily life and into who made the decisions?",
+          "**A yardstick** is a measure you use on all of them. **How many** people or places did it reach? **How long** did it last? **How deep** did it go, into daily life and into who made the decisions?",
           "**Then let the evidence argue back.** **Corroborate:** find evidence that agrees. **Qualify:** find evidence that limits your claim. **Modify:** rewrite the claim so it fits both.",
           "**What comes next:** the empires were built in competition, and in Unit 7 that competition helps push the great powers toward war."
         ],

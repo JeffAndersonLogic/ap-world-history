@@ -143,7 +143,7 @@ window.BEHISTORICAL_TEACHING = {
     ],
     watch: [
       { myth: '"Economic imperialism means no force."', fix: 'Warships opened China; Britain occupied Egypt in 1882; Jaja was seized in 1887. When trade or debt did not deliver the terms, force followed.' },
-      { myth: '"China became a colony."', fix: 'China kept its emperor and its government. It lost control of its tariffs, of foreigners in its courts, and of opium.' },
+      { myth: '"China became a colony."', fix: 'China kept its emperor and its government. It lost the power to set its tariffs, to try foreigners in its courts, and to keep opium out.' },
       { myth: '"Argentina was a British colony."', fix: 'Argentina was independent and its own leaders invited the British money. Historians argue whether the British hold on its trade and debts was empire.' },
       { myth: '"The Opium War was only about drugs."', fix: 'It began over the opium Lin seized, but the treaties that ended it were about ports, tariffs and courts: trade on Britain\'s terms.' },
       { myth: '"Every commodity trade worked this way."', fix: 'The CED says "some commodities": name which, and show how. Historians still debate how far British merchants controlled Chile\'s copper before 1900; the big American-owned mines came only after 1904.' }
@@ -538,15 +538,15 @@ window.BEHISTORICAL_TEACHING = {
           'Most-favored-nation clause',
           'Second Opium War, 1856 to 1860: Britain and France',
           'Opium legal, 1858',
-          'China lost: tariffs, courts, opium'
+          'China lost: setting tariff rates, trying foreigners, banning opium'
         ],
         land: [
           'A second treaty in 1843 set China\'s tariffs low (five percent on goods the list did not name). It gave Britain extraterritoriality: British subjects in China were tried in British consuls\' courts, not Chinese courts. And it promised Britain any right China gave another country. Historians call treaties like these unequal treaties: China signed them after losing a war, and they gave rights to foreigners and none like them to China.',
           'In the Second Opium War (1856 to 1860), Britain and France fought China together and forced more: eleven more treaty ports, foreign diplomats living in Beijing, and the opium trade made legal (1858). This is the CED\'s example word for word: "Britain and France expanding their influence in China through the Opium Wars."',
-          'China kept its emperor and its government. But it could no longer set its own tariffs, judge foreigners on its own soil, or keep opium out.'
+          'China kept its emperor and its government. But it could no longer set its own tariffs, judge foreigners on its own soil, or keep opium out. Be exact about the tariffs: the treaties fixed the rate, they did not take the money. The Qing government went on receiving customs revenue, about a quarter to a third of the central government\'s income by the late 1800s, and foreign banks lent against it.'
         ],
         ask: 'What did China keep, and what did it lose?',
-        listenFor: 'It kept its emperor and its government; it lost control of its tariffs, of foreigners in its courts, and of opium.',
+        listenFor: 'It kept its emperor and its government; it lost the power to set its tariffs, to try foreigners in its courts, and to keep opium out.',
         avoid: 'Avoid "China became a colony." It never did; that is the point of economic imperialism.'
       }
     },
@@ -765,7 +765,7 @@ window.BEHISTORICAL_TEACHING = {
           'This is the slide the lesson drives toward. Show it, then hide it and have students redraw the four rows from memory.',
           'The rows are the two Key Concepts: China and Argentina are KC-5.2.I.E\'s cases (states and businesses, Asia and Latin America); Egypt\'s cotton, the palm oil trade and the opium inside the China row are KC-5.1.II.C\'s commodities. The columns are the reasoning move: the push is the objective\'s economic factor; the tool and who set the terms are the effect.',
           'The cells stay short labels on purpose. Checkpoint 2 asks students to explain the chain; the table does not do that for them.',
-          'Myths, corrected from these rows. "Economic imperialism means no force": the tool column says warships, an army and force against Jaja. "China became a colony": China kept its emperor; it lost its tariffs and courts. "Argentina was a British colony": its leaders invited the money. "The Opium War was only about drugs": the treaties were about ports and tariffs. "Every commodity trade worked this way": the CED says "some"; name which, and show how.'
+          'Myths, corrected from these rows. "Economic imperialism means no force": the tool column says warships, an army and force against Jaja. "China became a colony": China kept its emperor; it lost the power to set tariffs and to try foreigners. "Argentina was a British colony": its leaders invited the money. "The Opium War was only about drugs": the treaties were about ports and tariffs. "Every commodity trade worked this way": the CED says "some"; name which, and show how.'
         ],
         ask: 'Which column changes most from case to case, and which stays the same?',
         listenFor: 'The tool changes (warships, loans, control of the trade); who set the terms stays the same: industrial states and their companies.'

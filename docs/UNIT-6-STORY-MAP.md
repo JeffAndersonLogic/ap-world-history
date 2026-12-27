@@ -214,7 +214,7 @@ pulled together unequally, which is why its one Comparison topic matters.
 ### 6.8 Causation in the Imperial Age
 
 - **Story spine:** Argue which effects of imperialism mattered most from 1750 to 1900, and say what
-  "mattered most" means (how many people, how long it lasted, how deep it went).
+  "mattered most" means (how many people or places, how long it lasted, how deep it went).
 - **Reasoning move:** Causation (CED Unit at a Glance, pp. 113 and 114), answering LO I: the relative significance of the
   effects of imperialism. Suggested skill 6.D Argumentation: corroborate, qualify or modify an
   argument. The CED's sample activity has students list four effects, list what changed under each,

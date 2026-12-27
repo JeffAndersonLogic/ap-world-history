@@ -43,7 +43,7 @@ module.exports = {
 
   howTo: {
     heading: 'How to Use This',
-    intro: `The First &amp; 10 gave you the four effects and the three yardsticks: how many people did it reach, how long did it last, how deep did it go. Each section here takes one effect and measures it more carefully, including the evidence that cuts against it. Section 05 puts them together, and the closing section gives the case for each effect. If you learn one move from this chapter, learn the last one: a claim gets stronger when it answers the evidence against it.`,
+    intro: `The First &amp; 10 gave you the four effects and the three yardsticks: how many people or places did it reach, how long did it last, how deep did it go. Each section here takes one effect and measures it more carefully, including the evidence that cuts against it. Section 05 puts them together, and the closing section gives the case for each effect. If you learn one move from this chapter, learn the last one: a claim gets stronger when it answers the evidence against it.`,
     steps: [
       `<b>01 New rulers:</b> how few ruled how many, and where rule went deepest.`,
       `<b>02 A world economy:</b> reach without a flag, who set the terms, and who gained.`,
@@ -87,7 +87,7 @@ module.exports = {
       ],
       useThis: {
         tool: `Rule is measured by who decides. <em>Because new rulers decided the laws, the taxes and the borders for hundreds of millions of people who were not asked, as at the Berlin Conference, imperial rule changed who held power more deeply than any other effect, and most deeply where it came by conquest, as in the Congo.</em>`,
-        limit: `New rulers did not reach everyone: China kept its emperor and Argentina had been independent since 1816, so by "how many" this effect ranks below the world economy.`,
+        limit: `New rulers did not reach everyone: China kept its emperor and Argentina had been independent since 1816, so by how many places it reached, this effect ranks below the world economy.`,
         comparison: `Against <em>Topic 6.2</em>: there you learned how states expanded. Here the question is what their expansion did, and how much: the same facts, weighed instead of told.`
       },
       terms: [
@@ -129,8 +129,8 @@ module.exports = {
         }
       ],
       useThis: {
-        tool: `Reach is not the same as rule. <em>Because factories needed raw materials and buyers everywhere, the world economy reached even lands that kept their own governments, like China and Argentina, and changed what people grew, made and bought, so by "how many" it ranks above every other effect.</em>`,
-        limit: `Reaching people is not ruling them. Where the economy came without conquest, people kept more of their own decisions; and the gains went "for some", not to everyone.`,
+        tool: `Reach is not the same as rule. <em>Because factories needed raw materials and buyers everywhere, the world economy reached even lands that kept their own governments, like China and Argentina, and changed what people grew, made and bought, so by how many places it reached, it ranks above every other effect.</em>`,
+        limit: `Reaching a place is not ruling it, and nobody counted how many people the world economy reached. Where the economy came without conquest, people kept more of their own decisions; and the gains went "for some", not to everyone.`,
         comparison: `Against <em>Topic 6.5</em>: there you learned the motives and methods of economic imperialism. Here you weigh what it did: wide reach, unequal gains, and booms that ended.`
       },
       terms: [
@@ -206,13 +206,13 @@ module.exports = {
           heading: 'Both ends of the journey',
           blocks: [
             { p: `Migration changed two places at once (Topic 6.7). At home in Sicily and Taishan, wives took on roles that men had held: big decisions, houses, dealing with officials. Where migrants arrived, they built <span class="kt">ethnic enclaves</span> that carried their language, faith and food into a new place, from San Francisco's Chinatown to Singapore's river and Trinidad's Hosay. And many receiving societies built walls of law, from the Chinese Exclusion Act in the United States (<span class="num">1882</span>) to Australia's dictation test (<span class="num">1901</span>).` },
-            { p: `<b>How deep and how long.</b> A migration changed families at both ends, which is a deep change for the people it reached. And it lasted: San Francisco's Chinatown is still there, and so are the Indian communities of Trinidad, Mauritius and South Africa. By "how many", though, it reached fewer people than the hundreds of millions who got new rulers.` }
+            { p: `<b>How deep and how long.</b> A migration changed families at both ends, which is a deep change for the people it reached. And it lasted: San Francisco's Chinatown is still there, and so are the Indian communities of Trinidad, Mauritius and South Africa. By "how many", though, be careful. Fewer people moved than lived under new rulers, but the two numbers are different kinds: the figure for British India comes from a count of the people alive around <span class="num">1900</span>, and the migration figures add up journeys over many years, some of them by the same person twice. Nobody counted the families and villages that migration touched.` }
           ]
         }
       ],
       useThis: {
         tool: `Migration was an effect and a link. <em>Because plantations and mines in the world economy needed workers, and indenture replaced enslaved labor in many sugar colonies, more than a million Indians went overseas under contract, so migration shows how the economic effect helped set off a human one.</em>`,
-        limit: `Migration reached tens of millions of journeys by 1900, fewer than the people under new rulers, and its biggest numbers came after 1900.`,
+        limit: `Migration came to tens of millions of journeys by 1900, not a count of people, and its biggest numbers came after 1900.`,
         comparison: `Against <em>Topics 6.6 and 6.7</em>: there you learned why people moved and what their moving changed. Here you weigh it: a deep change for fewer people, and one that lasted.`
       },
       terms: [
@@ -235,7 +235,7 @@ module.exports = {
         {
           heading: 'The ranking changes with the yardstick',
           blocks: [
-            { p: `Put the four effects on the three yardsticks. By <b>how many people</b>, the world economy comes first: it reached lands that kept their own governments. By <b>how deep</b>, new rulers come first where conquest came: people lost the right to make their own laws. By <b>how long</b>, it is close: the pattern of trade, Ethiopia's independence, the Congress's question and the enclaves all outlasted <span class="num">1900</span>.` },
+            { p: `Put the four effects on the three yardsticks. By <b>how many places</b>, the world economy comes first: it reached lands that kept their own governments. Which effect reached the most <b>people</b> is an open question, because nobody counted the people the world economy reached. By <b>how deep</b>, new rulers come first where conquest came: people lost the right to make their own laws. By <b>how long</b>, it is close: the pattern of trade, Ethiopia's independence, the Congress's question and the enclaves all outlasted <span class="num">1900</span>.` },
             { p: `That is not a weakness in the method. It is the reason the College Board asks for <span class="kt">relative significance</span> rather than a list: two careful historians can rank the same effects differently and both be doing good history, as long as each names the yardstick and brings the evidence.` }
           ]
         },
@@ -243,7 +243,7 @@ module.exports = {
           heading: 'Tied together, and argued back',
           blocks: [
             { p: `<b>The chain.</b> The effects did not happen separately. Factories wanted raw materials and buyers. States and companies took land and set terms to get them. People pushed back, and empires changed how they ruled in answer, as Britain did in India in <span class="num">1858</span>, when the Crown took over from the East India Company. And plantations and mines that needed workers pulled millions of migrants, many of them indentured after slavery ended. So the world economy <b>helped set off</b> the other effects. That is a reason to rank it high, but it is an argument you make, not a fact you look up: other causes mattered too, including the ideas you met in Topic 6.1 and the rivalry between states.` },
-            { p: `<b>The claim that argues back.</b> Start with a claim: the world economy mattered most, because it reached the most people. <span class="kt">Corroborate</span> it with evidence from other places: China and Argentina, which kept their own governments and were reached anyway. <span class="kt">Qualify</span> it with the evidence that argues back: in the Congo and India, where the economy came with conquest, new rulers went deeper. Then <span class="kt">modify</span> it to fit all of it: keep the yardstick, and build the limit into the claim, so that it says the economy reached the most people but that where it came with conquest, new rulers went deeper. The new claim is longer and stronger, because someone who brings up the Congo cannot knock it down.` },
+            { p: `<b>The claim that argues back.</b> Start with a claim: the world economy mattered most, because it reached the most places. <span class="kt">Corroborate</span> it with evidence from other places: China and Argentina, which kept their own governments and were reached anyway. <span class="kt">Qualify</span> it with the evidence that argues back: in the Congo and India, where the economy came with conquest, new rulers went deeper. Then <span class="kt">modify</span> it to fit all of it: keep the yardstick, and build the limit into the claim, so that it says the economy reached the most places but that where it came with conquest, new rulers went deeper. The new claim is longer and stronger, because someone who brings up the Congo cannot knock it down.` },
             { note: {
               kind: 'misconception',
               label: 'Common mistake to avoid',
@@ -259,7 +259,7 @@ module.exports = {
       },
       terms: [
         ['Relative significance', 'How much an effect mattered compared with the others, not only what it changed.'],
-        ['Yardstick', 'A measure used to compare things fairly, such as how many people an effect reached.'],
+        ['Yardstick', 'A measure used to compare things fairly, such as how many people or places an effect reached.'],
         ['Corroborate', 'Find other evidence that agrees with a claim, from other places.'],
         ['Qualify', 'Find the evidence that argues back, and limit the claim to fit it.'],
         ['Modify', 'Rewrite a claim so it fits all the evidence.']
@@ -279,13 +279,13 @@ module.exports = {
       },
       {
         category: 'Argumentation (6.D)',
-        title: 'The case for the world economy: how many',
+        title: 'The case for the world economy: how many places',
         body: `<b>For:</b> it reached lands that kept their own governments. China could not set its own tariffs after the Opium Wars, British money owned most of Argentina's railways by the early <span class="num">1900s</span>, and plantations that needed workers pulled more than a million Indians overseas under indenture. <b>Against:</b> in the Congo it came with conquest, and new rulers went deeper.`
       },
       {
         category: 'Argumentation (6.D)',
         title: 'The case for people on the move: how deep and how long',
-        body: `<b>For:</b> it changed both ends of the journey. Wives in Sicily and Taishan took on roles men had held, enclaves carried language and faith to new cities, and San Francisco's Chinatown is still there. <b>Against:</b> tens of millions of journeys by <span class="num">1900</span> is fewer than the hundreds of millions of people under new rulers.`
+        body: `<b>For:</b> it changed both ends of the journey. Wives in Sicily and Taishan took on roles men had held, enclaves carried language and faith to new cities, and San Francisco's Chinatown is still there. <b>Against:</b> tens of millions of journeys by <span class="num">1900</span> means fewer people moved than lived under new rulers.`
       },
       {
         category: 'Argumentation (6.D)',

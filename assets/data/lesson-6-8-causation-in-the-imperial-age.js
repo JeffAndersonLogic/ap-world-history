@@ -37,7 +37,7 @@ window.BEHISTORICAL_LESSON = {
       kc: "KC-5.1, KC-5.2, KC-5.3 and KC-5.4, the four effects"
     },
     {
-      target: "I can measure how significant an effect was with a yardstick (how many people it reached, how long it lasted, how deep it went) and explain why a ranking changes when the yardstick changes.",
+      target: "I can measure how significant an effect was with a yardstick (how many people or places it reached, how long it lasted, how deep it went) and explain why a ranking changes when the yardstick changes.",
       kc: "Unit 6 Learning Objective I, relative significance"
     },
     {
@@ -157,7 +157,7 @@ window.BEHISTORICAL_LESSON = {
         title: "Today You Are the Judge",
         bullets: [
           "**Relative significance:** not only what an effect changed, but how much it mattered compared with the others. A list of effects is not an answer.",
-          "**A yardstick** is a measure you use to compare things fairly. This topic uses three: **How many** people did it reach? **How long** did it last? **How deep** did it go, into everyday life and into who made the decisions?",
+          "**A yardstick** is a measure you use to compare things fairly. This topic uses three: **How many** people or places did it reach? **How long** did it last? **How deep** did it go, into everyday life and into who made the decisions?",
           "**Four effects**, one for each of the unit's big ideas: new rulers, a world economy built around the factories, pushback, and people on the move."
         ],
         image: { title: "", url: "", sourceUrl: "", caption: "BeHistorical topic artwork, not a historical picture." }
@@ -182,7 +182,7 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "**Export economy:** a place that grew, gathered or dug a few products to sell abroad. Britain's imports of West African palm oil rose from under 200 tons a year in the late 1790s to more than 30,000 tons a year by the early 1850s.",
           "**Congo rubber:** exports worth about £6,000 in 1886 and over £1,100,000 in 1900. Egypt grew cotton, Peru dug guano, South Africa mined diamonds, Argentina shipped beef.",
-          "**Who set the terms:** India sent raw cotton to Britain and bought back British factory cloth. China lost control of its own tariffs after the Opium Wars. British money owned most of Argentina's railways by the early 1900s.",
+          "**Who set the terms:** India sent raw cotton to Britain and bought back British factory cloth. China lost the power to set its own tariffs after the Opium Wars. British money owned most of Argentina's railways by the early 1900s.",
           "**Cheaper and more goods:** factories kept improving how they made things, so goods such as cloth and soap became easier to find, cheaper, and came in more kinds.",
           "**\"For some\":** the College Board says industrial capitalism raised the standard of living \"for some.\" The people who gathered the rubber and grew the cotton mostly did not set the price."
         ],
@@ -220,7 +220,7 @@ window.BEHISTORICAL_LESSON = {
       {
         title: "The Ranking Changes with the Yardstick",
         bullets: [
-          "**By how many:** the world economy comes first. It reached lands that kept their own governments, like China and Argentina.",
+          "**By how many places:** the world economy comes first. It reached lands that kept their own governments, like China and Argentina. Which effect reached the most **people** is an open question: nobody counted.",
           "**By how deep:** new rulers come first where conquest came. People lost the right to make their own laws.",
           "**By how long:** it is close. The pattern of trade, the Congress's question and the enclaves all outlasted 1900.",
           "**Tied together:** factories wanted raw materials and buyers; states and companies took land to get them; people pushed back; plantations and mines pulled millions of migrants. So the world economy **helped set off** the other effects. That is a reason you have to argue, not a fact you can look up."
@@ -230,9 +230,9 @@ window.BEHISTORICAL_LESSON = {
       {
         title: "Let the Evidence Argue Back",
         bullets: [
-          "**Claim:** the most significant effect of imperialism was a new world economy built around the factories, because it reached the most people.",
+          "**Claim:** the most significant effect of imperialism was a new world economy built around the factories, because it reached the most places.",
           "**Corroborate** (find evidence that agrees): it reached China, Argentina, Egypt, the Niger Delta and the Congo.",
-          "**Qualify** (limit the claim to fit evidence that argues back): reaching people is not ruling them. Where conquest came, as in the Congo and India, new rulers went deeper.",
+          "**Qualify** (limit the claim to fit evidence that argues back): reaching a place is not ruling it. Where conquest came, as in the Congo and India, new rulers went deeper.",
           "**Modify** (rewrite the claim to fit all the evidence): add the part that argued back. Other rankings can be defended, by their yardstick and their evidence.",
           "**What comes next:** the empires were built in competition, and by 1914 that competition helped push the powers toward war. That is Unit 7."
         ],
@@ -253,7 +253,7 @@ window.BEHISTORICAL_LESSON = {
     desc: "Bombay, the first day of 1901. Your editor wants one article on the biggest change of the last hundred years, and one headline, not four.",
     intro: "This is a made-up scene, built from things that really happened. It is the first day of January 1901, in Bombay, the port city in western India where the Indian National Congress first met in 1885. You write for a newspaper there. Your editor drops a note on your desk: a new century begins today, and the paper wants one article on the biggest change the last hundred years brought to the world. From the office window you can see the harbor, where bales of raw cotton go out and bales of British factory cloth come in. A steamer at the dock is taking on passengers who are going overseas to work. On your desk is a report of the Congress, which met again last month, as it has every December since 1885, and beside it a new tax notice from the British government of Bombay. Your editor wants one headline, not four.",
     detail: "Your four choices are this topic's four effects: new rulers, a world economy built around the factories, pushback, and people on the move. Every one of them can be seen from your desk. The hard part is choosing.",
-    prompt: "Write your headline and the first two sentences of your article. Name your yardstick: how many people the change reached, how long it lasted, or how deep it went. Then write the one sentence your editor might use to argue back, and say how you would answer it."
+    prompt: "Write your headline and the first two sentences of your article. Name your yardstick: how many people or places the change reached, how long it lasted, or how deep it went. Then write the one sentence your editor might use to argue back, and say how you would answer it."
   },
 
   skillBuilder: {
@@ -282,13 +282,13 @@ window.BEHISTORICAL_LESSON = {
       cardDesc: "Explain the four effects of imperialism with evidence, then measure one with two yardsticks and show how a ranking changes when the yardstick changes.",
       learningTargets: [
         "I can explain four effects of imperialism from 1750 to 1900 (new rulers, a world economy built around the factories, pushback that built and kept states, and people on the move) with one piece of evidence for each.",
-        "I can measure how significant an effect was with a yardstick (how many people it reached, how long it lasted, how deep it went) and explain why a ranking changes when the yardstick changes."
+        "I can measure how significant an effect was with a yardstick (how many people or places it reached, how long it lasted, how deep it went) and explain why a ranking changes when the yardstick changes."
       ],
       successCriteria: [
         "I can name the four effects and give one accurate piece of evidence from the reading for each.",
         "I can measure one effect with two yardsticks, with evidence for each, and explain how a second effect's rank changes when the yardstick changes."
       ],
-      prompt: "Answer in three steps. (1) The four effects: name the four effects of imperialism in this topic (new rulers, a world economy built around the factories, pushback, people on the move), and give one piece of evidence from the reading for each. (2) Measure one: choose ONE effect and measure it with TWO yardsticks (how many people it reached, how long it lasted, how deep it went), with one piece of evidence for each. (3) Change the yardstick: in class, new rulers moved up when the yardstick changed to how deep. Choose a different effect, pushback or people on the move, and explain how its rank changes from one yardstick to another.",
+      prompt: "Answer in three steps. (1) The four effects: name the four effects of imperialism in this topic (new rulers, a world economy built around the factories, pushback, people on the move), and give one piece of evidence from the reading for each. (2) Measure one: choose ONE effect and measure it with TWO yardsticks (how many people or places it reached, how long it lasted, how deep it went), with one piece of evidence for each. (3) Change the yardstick: in class, new rulers moved up when the yardstick changed to how deep. Choose a different effect, pushback or people on the move, and explain how its rank changes from one yardstick to another.",
       responseType: "Checkpoint 1",
       skill: "Causation",
       terms: ["new rulers", "rulers", "colony", "colonies", "empire", "empires", "direct rule", "British India", "India", "230 million", "Berlin Conference", "Congo", "Leopold", "Taiwan", "Philippines", "Ethiopia", "Liberia", "world economy", "economy", "export economy", "factories", "raw materials", "palm oil", "rubber", "cotton", "guano", "beef", "Argentina", "China", "tariffs", "Egypt", "standard of living", "for some", "pushback", "resistance", "rebellion", "1857", "Adwa", "1896", "Menelik", "Sokoto", "Zulu", "Cherokee", "Mahdist", "Congress", "Indian National Congress", "1885", "migration", "migrants", "people on the move", "indenture", "indentured", "Trinidad", "Chinatown", "enclave", "Exclusion Act", "fifty million", "yardstick", "how many", "how long", "how deep", "most", "first", "rank", "ranking", "significant", "significance"],

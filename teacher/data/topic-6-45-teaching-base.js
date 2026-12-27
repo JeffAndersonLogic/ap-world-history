@@ -249,7 +249,7 @@ window.BEHISTORICAL_TEACHING = {
       },
       {
         "myth": "\"China became a colony.\"",
-        "fix": "China kept its emperor and its government. It lost control of its tariffs, of foreigners in its courts, and of opium."
+        "fix": "China kept its emperor and its government. It lost the power to set its tariffs, to try foreigners in its courts, and to keep opium out."
       },
       {
         "myth": "\"Argentina was a British colony.\"",
@@ -1051,7 +1051,7 @@ window.BEHISTORICAL_TEACHING = {
         "land": [
           "On Peru's coast it almost never rains, and millions of seabirds nested on offshore islands such as the Chincha Islands. Over centuries their droppings piled up and dried; rain would have washed the nitrogen out. Guano was a powerful fertilizer.",
           "From the 1840s Peru dug guano and sold it to farmers in Britain, whose fields fed growing cities, and in the United States, who spread it on worn-out wheat, cotton and tobacco fields. The food half ties guano to the KC's second kind of demand: food for cities.",
-          "Peru's government owned the guano and sold it through contracts with merchant houses; historians estimate the state kept well over half of the money: \"60 percent of final sales\" in Paul Gootenberg's encyclopedia article \"Guano Industry\", from Shane Hunt's figures. Hold on to this one: Peru's own government set the terms. Fillmore's message, today's Primary Source, asks it to change them. Farther south, the rainless Atacama coast also held guano and nitrates, and Chile took most of it from Peru and Bolivia in the War of the Pacific (1879 to 1884).",
+          "Peru's government owned the guano and sold it through contracts with merchant houses; historians estimate the state kept well over half of the money: \"60 percent of final sales\" in Paul Gootenberg's encyclopedia article \"Guano Industry\", from Shane Hunt's figures. Hold on to this one: Peru's own government set the terms. Fillmore's message, today's Primary Source, asks it to change them. Farther south, the rainless Atacama coast also held guano and nitrates, and Chile took most of that coast from Peru and Bolivia in the War of the Pacific (1879 to 1884). The war changed who held the nitrates; Peru went on exporting guano.",
           "Much of the digging was done by Chinese indentured workers under harsh conditions; that is 6.6's story. Mention it only if asked."
         ],
         "ask": "Why could guano pile up only on a coast like this one?",
@@ -1554,15 +1554,15 @@ window.BEHISTORICAL_TEACHING = {
           "Most-favored-nation clause",
           "Second Opium War, 1856 to 1860: Britain and France",
           "Opium legal, 1858",
-          "China lost: tariffs, courts, opium"
+          "China lost: setting tariff rates, trying foreigners, banning opium"
         ],
         "land": [
           "A second treaty in 1843 set China's tariffs low (five percent on goods the list did not name). It gave Britain extraterritoriality: British subjects in China were tried in British consuls' courts, not Chinese courts. And it promised Britain any right China gave another country. Historians call treaties like these unequal treaties: China signed them after losing a war, and they gave rights to foreigners and none like them to China.",
           "In the Second Opium War (1856 to 1860), Britain, joined by France in 1857, fought China again and forced more: eleven more treaty ports, foreign diplomats living in Beijing, and the opium trade made legal (1858). This is the CED's example word for word: \"Britain and France expanding their influence in China through the Opium Wars.\"",
-          "China kept its emperor and its government. But it could no longer set its own tariffs, judge foreigners on its own soil, or keep opium out."
+          "China kept its emperor and its government. But it could no longer set its own tariffs, judge foreigners on its own soil, or keep opium out. Be exact about the tariffs: the treaties fixed the rate, they did not take the money. The Qing government went on receiving customs revenue, about a quarter to a third of the central government's income by the late 1800s, and foreign banks lent against it."
         ],
         "ask": "What did China keep, and what did it lose?",
-        "listenFor": "It kept its emperor and its government; it lost control of its tariffs, of foreigners in its courts, and of opium.",
+        "listenFor": "It kept its emperor and its government; it lost the power to set its tariffs, to try foreigners in its courts, and to keep opium out.",
         "avoid": "Avoid \"China became a colony.\" It never did; that is the point of economic imperialism."
       }
     },

@@ -229,7 +229,7 @@ window.BEHISTORICAL_TEACHING = {
       },
       {
         "term": "Yardstick",
-        "def": "A measure you use to compare things fairly, such as how many people an effect reached."
+        "def": "A measure you use to compare things fairly, such as how many people or places an effect reached."
       }
     ],
     "watch": [
@@ -255,7 +255,7 @@ window.BEHISTORICAL_TEACHING = {
       },
       {
         "myth": "\"There is one right answer.\"",
-        "fix": "The ranking changes with the yardstick. By how many people, the world economy comes first; by how deep, new rulers come first where conquest came. A ranking is defended by its yardstick and its evidence."
+        "fix": "The ranking changes with the yardstick. By how many places, the world economy comes first; by how deep, new rulers come first where conquest came. A ranking is defended by its yardstick and its evidence."
       }
     ]
   },
@@ -1786,7 +1786,7 @@ window.BEHISTORICAL_TEACHING = {
           {
             "name": "How many?",
             "label": "It measures",
-            "priority": "How many people the effect reached",
+            "priority": "How many people or places the effect reached",
             "responseLabel": "For example",
             "response": "British India: about **230 million** people ruled directly"
           },
@@ -1817,7 +1817,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         "land": [
           "The objective does not ask what imperialism caused. It asks for the relative significance of its effects: which mattered more and which less. A list of four effects with no ranking has not answered it.",
-          "\"Mattered most\" needs a measure, the way \"tallest\" needs a measuring tape. Three yardsticks: how many people did it reach; how long did it last; how deep did it go, meaning how much it changed people's everyday lives and who got to make the decisions.",
+          "\"Mattered most\" needs a measure, the way \"tallest\" needs a measuring tape. Three yardsticks: how many people or places did it reach; how long did it last; how deep did it go, meaning how much it changed people's everyday lives and who got to make the decisions.",
           "The CED's sample activity ranks the effects \"based on the amount of change each caused.\" The three yardsticks are three ways of measuring the amount of change."
         ],
         "ask": "Which yardstick would you trust most to decide what mattered, and why?",
@@ -1908,12 +1908,12 @@ window.BEHISTORICAL_TEACHING = {
         "land": [
           "KC-5.1: \"The development of industrial capitalism led to increased standards of living for some, and to continued improvement in manufacturing methods that increased the availability, affordability, and variety of consumer goods.\" The words \"for some\" are easy to drop and they matter.",
           "In the industrial countries the gains were real: palm oil made soap and candles, and cotton cloth got cheap. The raw materials came from people in Egypt, the Niger Delta and the Congo, who mostly did not set the price.",
-          "It is wider than new rulers, because it reached countries that were no one's colonies. China kept its emperor but lost control of its own tariffs after the Opium Wars, and British money owned most of Argentina's railways by the early 1900s."
+          "It is wider than new rulers, because it reached countries that were no one's colonies. China kept its emperor but lost the power to set its own tariffs after the Opium Wars, and British money owned most of Argentina's railways by the early 1900s."
         ],
         "ask": "Finish the sentence: the world economy raised standards of living for ___, but not for ___.",
         "listenFor": "For many people in industrial countries; not for most of the people who grew, gathered or dug the raw goods."
       },
-      "footer": "It reached lands that **kept their own governments**: China lost control of its tariffs; Argentina's railways ran on British money."
+      "footer": "It reached lands that **kept their own governments**: China could not set its own tariffs; Argentina's railways ran on British money."
     },
     {
       "phase": "pushback",
@@ -1985,7 +1985,7 @@ window.BEHISTORICAL_TEACHING = {
         "yardsticks": [
           {
             "label": "How many?",
-            "hint": "People it reached"
+            "hint": "People or places it reached"
           },
           {
             "label": "How long?",
@@ -2023,7 +2023,7 @@ window.BEHISTORICAL_TEACHING = {
               {
                 "level": 4,
                 "top": true,
-                "text": "**Most of these three**: even China and Argentina"
+                "text": "**Most places of these three**: even China and Argentina"
               },
               {
                 "level": 3,
@@ -2085,7 +2085,7 @@ window.BEHISTORICAL_TEACHING = {
           "Do not fill in the row for the class"
         ],
         "land": [
-          "Read the three finished rows. Each cell is one piece of evidence and a judgment about its weight. The economy leads on how many. New rulers lead on how deep, where conquest came. How long is close.",
+          "Read the three finished rows. Each cell is one piece of evidence and a judgment about its weight. The economy leads on how many places; nobody counted the people it reached. New rulers lead on how deep, where conquest came. How long is close.",
           "The row for people on the move is empty on purpose: Checkpoint 2 asks students to measure migration and set it beside one of the other three. Give one quiet minute for students to sketch the row in their notes from the reading. Do not fill it in for the class.",
           "The meters are not measurements. A student who moves one and defends the move with evidence is doing exactly what learning objective I asks."
         ],
@@ -2106,13 +2106,13 @@ window.BEHISTORICAL_TEACHING = {
             "del": "The"
           },
           {
-            "ins": "By how many people it reached, the"
+            "ins": "By how many places it reached, the"
           },
           {
             "text": "most significant effect of imperialism was a new world economy, because it reached"
           },
           {
-            "del": "the most people."
+            "del": "the most places."
           },
           {
             "ins": "even China and Argentina, which kept their own governments;",
@@ -2157,10 +2157,10 @@ window.BEHISTORICAL_TEACHING = {
           "Longer is stronger here"
         ],
         "land": [
-          "This is skill 6.D, done in the open. Read the first claim aloud, without the blue text: \"The most significant effect of imperialism was a new world economy, because it reached the most people.\" It is a claim, not a fact. The blue text shows the moves; it is not in the College Board's frame on purpose, so students build their own claim about migration in Checkpoint 2.",
+          "This is skill 6.D, done in the open. Read the first claim aloud, without the blue text: \"The most significant effect of imperialism was a new world economy, because it reached the most places.\" It is a claim, not a fact. The blue text shows the moves; it is not in the College Board's frame on purpose, so students build their own claim about migration in Checkpoint 2.",
           "Corroborate (mark 1): find other evidence that agrees, from other places. The economy reached China and Argentina, which kept their own governments, and Egypt, the Niger Delta and the Congo on another continent. The claim holds across several regions.",
-          "Qualify (mark 2): find the evidence that argues back, and limit the claim to fit it. Reaching people is not the same as ruling them. Where conquest came, as in the Congo and India, new rulers went deeper: they decided the laws and the taxes, and in the Congo they forced the work. And the gains went only \"for some.\"",
-          "Modify (mark 3): rewrite the claim so it fits all the evidence, and name the yardstick (how many people it reached). Read the revised version aloud. It is longer, and it is stronger, because it says what the evidence says, including the part that argued back. The CED's 6.D asks for exactly this: a complex argument that uses diverse and alternative evidence."
+          "Qualify (mark 2): find the evidence that argues back, and limit the claim to fit it. Reaching a place is not the same as ruling it. Where conquest came, as in the Congo and India, new rulers went deeper: they decided the laws and the taxes, and in the Congo they forced the work. And the gains went only \"for some.\"",
+          "Modify (mark 3): rewrite the claim so it fits all the evidence, and name the yardstick (how many places it reached). Say \"places\", not \"people\": the evidence shows how widely the economy spread, and nobody counted the people. Which effect reached the most people stays an open question. Read the revised version aloud. It is longer, and it is stronger, because it says what the evidence says, including the part that argued back. The CED's 6.D asks for exactly this: a complex argument that uses diverse and alternative evidence."
         ],
         "ask": "The new claim is longer. Why is it stronger, not just wordier?",
         "listenFor": "Because it answers the evidence that argued back instead of ignoring it, so someone who brings up the Congo cannot knock it down."

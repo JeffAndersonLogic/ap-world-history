@@ -103,7 +103,7 @@ module.exports = {
       accent: 'iron',
       name: 'The Cartridge Is the Trigger, and It Is Not the Cause',
       navLabel: '1857',
-      dates: 'May 1857 to 1858 &nbsp;·&nbsp; Meerut, Delhi, and the end of the Company',
+      dates: 'May 1857 to 1858 &nbsp;·&nbsp; Meerut, Delhi, and the end of Company rule',
       thesis: `The <span class="kt">Indian Rebellion of 1857</span> began over rifle cartridges and was about annexation, land revenue and a decade of the East India Company treating Indian rulers as removable. It was defeated, and it destroyed the form of government that defeated it, which is why a student who writes "it failed" has stopped one sentence too early.`,
       parts: [
         {
@@ -119,7 +119,7 @@ module.exports = {
           heading: 'What it changed by losing',
           blocks: [
             { p: `The rebellion was not general. Large parts of India remained quiet, the Punjab and much of the south did not rise, Sikh and Gurkha troops fought for the Company, and many princes stayed loyal, which is a substantial part of why it was suppressed. The suppression was severe, with reprisals against civilian populations and mass executions, and the fighting and its aftermath killed far more people than the battles themselves.` },
-            { p: `Then the outcomes, and they are the reason this case belongs at the center of the topic. The <b>East India Company was abolished</b> in <span class="num">1858</span> and India passed to direct Crown rule under a Secretary of State and a Viceroy, ending the extraordinary arrangement by which a chartered trading company had governed a subcontinent. The Queen's Proclamation of November <span class="num">1858</span> promised no further annexations and non-interference in religion, and the princely states, about two-fifths of the territory, were preserved for the rest of British rule as a deliberate bulwark.` },
+            { p: `Then the outcomes, and they are the reason this case belongs at the center of the topic. <b>East India Company rule ended</b> in <span class="num">1858</span> (the Company itself, with no country left to govern, was not formally dissolved until <span class="num">1874</span>), and India passed to direct Crown rule under a Secretary of State and a Viceroy, ending the extraordinary arrangement by which a chartered trading company had governed a subcontinent. The Queen's Proclamation of November <span class="num">1858</span> promised no further annexations and non-interference in religion, and the princely states, about two-fifths of the territory, were preserved for the rest of British rule as a deliberate bulwark.` },
             { p: `The army was rebuilt around the fear the rebellion had produced: a much higher proportion of European troops, artillery reserved almost entirely to Europeans, and recruitment shifted toward the groups that had stayed loyal, which was then rationalized into the doctrine of <b>martial races</b>, a classification with no basis in evidence that shaped Indian recruitment into the twentieth century. Communal and caste categories were more sharply codified in census and administration, on the reasoning that a divided population was a safer one.` },
             { p: `So the accurate summary is that the rebellion failed comprehensively in its immediate aims and reorganized the British Indian state from the top down, and that much of the machinery Indian nationalists confronted in the twentieth century (Unit 8) was built in response to it. That is what a defeated rebellion can do.` }
           ]
@@ -134,7 +134,7 @@ module.exports = {
         ['Doctrine of Lapse', 'The Company policy of annexing princely states whose rulers died without a natural heir, refusing adopted heirs.'],
         ['Annexation of Awadh', 'The 1856 seizure that removed a court, its patronage and the status of the region supplying many Bengal Army sepoys.'],
         ['Sepoy', 'An Indian soldier in the East India Company\'s army, a professional of a modern army.'],
-        ['Government of India Act 1858', 'The law abolishing the East India Company and transferring India to direct Crown rule.'],
+        ['Government of India Act 1858', 'The law that ended East India Company rule and transferred India to direct Crown rule. The Company itself was dissolved in 1874.'],
         ['Martial races', 'The post-1857 recruitment doctrine favoring groups that had stayed loyal, rationalized as an inherent quality.']
       ]
     },

@@ -203,3 +203,9 @@ checkpoint answers handed over; pass 3 found two moderate items (a prompt that s
 answer, and a figure pair from a weaker source) and otherwise layout, wording and a glossary term.
 Every quotation was matched to its original text in passes 1, 2 and 3. Fixes made after pass 3
 were not re-reviewed by a fresh reviewer.
+
+## Corrections, 2026-12-27
+
+An outside accuracy review supplied by Jeff was evaluated and applied. The findings that touch this topic, their
+sources and the decisions are in `docs/UNIT-6-ACCURACY-REVIEW-2026-12-27.md` (finding 3). Where an earlier row here
+disagrees, that file is the later decision.

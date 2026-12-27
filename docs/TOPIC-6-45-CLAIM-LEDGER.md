@@ -104,3 +104,9 @@ Findings by pass: 8, 8, 16, 4. T2 and T3 came from this session's own trimming i
 ### After the build: the reported findings, corrected at Jeff's request (2026-12-24)
 
 The text card sets a long excerpt smaller instead of dropping its ending: eleven cards on 3.4, 5.7, 6.3, 6.4, 6.5, 6.6 and 6.8 had lost words (`scripts/test/evidence-text-card.test.js` now fails the push). In the originals: the Nemesis print is "dedicated to" the Company's directors; the dock caption no longer explains its file name (6.5 and 6.8); The Customs House Loan says Hawkshaw "is to design" the docks.
+
+## Corrections, 2026-12-27
+
+An outside accuracy review supplied by Jeff was evaluated and applied. The findings that touch this topic, their
+sources and the decisions are in `docs/UNIT-6-ACCURACY-REVIEW-2026-12-27.md` (findings 3 and 4). Where an earlier row here
+disagrees, that file is the later decision.

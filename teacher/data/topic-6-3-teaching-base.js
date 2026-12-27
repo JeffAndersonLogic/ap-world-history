@@ -427,7 +427,7 @@ window.BEHISTORICAL_TEACHING = {
           'The scene is an AI-generated reconstruction, labeled on the slide, of sepoys on the parade ground at Meerut on the evening of the rising. It evokes the moment; it is not evidence of what that evening looked like.'
         ],
         ask: 'The rebellion failed. What did it change anyway?',
-        listenFor: 'Who governed India: the Company was ended and the British government ruled directly.',
+        listenFor: 'Who governed India: the Company\'s rule ended and the British government ruled directly.',
         avoid: 'Avoid "the cartridges caused 1857." They were the trigger; the annexations and lost thrones were the push. Avoid calling it "the first war of independence" as a fact: that is a later name and an argument about its meaning.'
       }
     },

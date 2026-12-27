@@ -171,7 +171,7 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "**What the land gave:** on Peru's coast it almost never rains, so the droppings of millions of seabirds, called **guano**, piled up on offshore islands and dried. Guano is rich in nitrogen, a powerful **fertilizer**.",
           "**Who wanted it:** from the 1840s, farmers in Britain and the United States, whose worn-out fields fed growing cities. In 1850 President Millard Fillmore told Congress it was the government's duty to get guano \"at a reasonable price.\"",
-          "**Who sold it:** Peru's government owned the guano and controlled its sale. Farther south, the rainless Atacama coast also held guano and nitrates (another fertilizer), and Chile took most of it from Peru and Bolivia in the War of the Pacific (1879 to 1884)."
+          "**Who sold it:** Peru's government owned the guano and controlled its sale. Farther south, the rainless Atacama coast also held guano and nitrates (another fertilizer), and Chile took most of that coast from Peru and Bolivia in the War of the Pacific (1879 to 1884). Peru went on selling guano, but Chile now held the nitrates."
         ],
         image: { title: "", url: "", sourceUrl: "", caption: "BeHistorical topic artwork, not a historical picture." }
       },

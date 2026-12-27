@@ -215,3 +215,9 @@ Act articles 34 and 35, Waitangi articles 1 and 2, Shimonoseki article 2, the Tr
 article III) and the vote counts of 20 August and 9 September 1908, and found them all correct.
 
 Pass 4 found 13 findings (6 page truth, 7 history); 3 were found by both reviewers, so 10 distinct defects. All 10 were fixed, one (the Ainu man's hair) only in part. Three of the four AI pictures the reviewers flagged had passed my own check, which is why a fresh reviewer looks at the pictures and not only the text. Because pass 4 still found supported defects, the loop did not end on a clean pass; it is the fourth pass, past the three-pass safety valve, run only because Jeff's new templates and pictures changed the deck.
+
+## Corrections, 2026-12-27
+
+An outside accuracy review supplied by Jeff was evaluated and applied. The findings that touch this topic, their
+sources and the decisions are in `docs/UNIT-6-ACCURACY-REVIEW-2026-12-27.md` (finding 1). Where an earlier row here
+disagrees, that file is the later decision.

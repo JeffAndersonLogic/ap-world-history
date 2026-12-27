@@ -417,7 +417,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         land: [
           'At the Berlin Conference the powers accepted the claims of King Leopold II\'s association to the Congo basin. From 1885 the Congo Free State was Leopold\'s own state, joined to Belgium only by having the same king. This is the CED\'s other example of KC-5.2.I.A.',
-          'His agents and the state\'s army forced people to collect wild rubber, with beatings, hostage-taking, mutilation and killing. Many people died; historians still argue about how many, so give no number.',
+          'His agents and the state\'s army forced people to collect wild rubber, with beatings, hostage-taking, mutilation and killing. Violence, hunger and disease killed a great many people; historians still argue about how many, so give no number. The population also fell because fewer children were born and because people fled, so a figure for the fall in population is not a count of deaths.',
           'Missionaries and the British consul Roger Casement (report of 1904) exposed it; a commission Leopold appointed confirmed much of it in 1905. The Belgian Chamber voted to annex on 20 August 1908 (83 to 54) and the Senate on 9 September (63 to 24); Belgium took over on 15 November 1908, just after the unit\'s period.',
           'Forced labor continued under Belgian rule. A change of ruler is not a change of treatment.',
           'The picture is an AI-generated reconstruction, labeled on the slide, of a parliament chamber voting in 1908: men in frock coats, and nobody from the Congo in the room. It evokes the vote; it is not the real Belgian chamber or evidence of that day. The slide shows the vote, not the Congo, on purpose: do not project atrocity photographs.'
