@@ -183,7 +183,7 @@ window.BEHISTORICAL_TEACHING = {
       { term: 'Coke', def: 'A fuel made by baking coal. From 1709 Darby made iron with it instead of charcoal, made from scarce wood.' },
       { term: 'Canals', def: 'Waterways dug by hand: people improving on nature to float heavy goods.' },
       { term: 'Enclosure', def: 'Fencing the old shared village fields into private farms, often with permission from Parliament, so they could be farmed the new way.' },
-      { term: 'Urbanization', def: 'The growth of towns and cities. It put many workers close together and gave them neighbors to sell to.' },
+      { term: 'Urbanization', def: 'A growing share of people living in towns and cities. It put many workers close together and gave them neighbors to sell to.' },
       { term: 'Patent', def: 'The sole right to use a new invention for up to fourteen years, granted to the true and first inventor under a law of 1624.' },
       { term: 'Capital', def: 'Money used to build something that makes more money.' },
       { term: 'Factory system', def: 'Production gathered in a single place, around one source of power.' },

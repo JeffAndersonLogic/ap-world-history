@@ -920,11 +920,11 @@ window.BEHISTORICAL_TEACHING = {
         "land": [
           "Mary Kingsley, Travels in West Africa (abridged edition, 1897), chapter \"Trade and Labour in West Africa.\" In full: \"The Oil Rivers, which send out the greatest quantity of trade on the West Coast possessions, subsist entirely on palm oil for it. Were anything to happen to the oil palms in the way of blight, or were a cheap substitute to be found for palm oil at home, the population of the Oil Rivers, even at its present density, would starve.\" The slide shortens it, marked by the ellipses and the bracket.",
           "Kingsley was a British writer who made two trips to West Africa, in 1893 to 1894 and in 1894 to 1895, and traded along the way. She wrote for readers in Britain, and missionary societies criticized this chapter. She argued for traders.",
-          "Then ask what the source can show. It is good evidence that a British observer saw a whole region tied to one export and one buyer. Because she is arguing for the trade, she stresses how much the region needs it; she does not give the view of the people who lived there.",
+          "Then ask what the source can show. It is good evidence that a British observer saw a whole region tied to one export. Because she is arguing for the trade, she stresses how much the region needs it; she does not give the view of the people who lived there.",
           "This is 2.B: point of view, purpose, situation and audience. Students practice it on Fillmore in the Primary Source, and her words on wild rubber are an Evidence Lab card."
         ],
         "ask": "What can this source show about an export economy, and what might Kingsley's purpose lead her to stress?",
-        "listenFor": "It shows a region that depended on one export and one buyer; she argues for the trade, so she stresses how much the region needed it.",
+        "listenFor": "It shows a region that depended on one export; she argues for the trade, so she stresses how much the region needed it.",
         "ap": "This is 2.B. Name all four cards before judging what the source can show."
       }
     },

@@ -131,7 +131,7 @@ module.exports = {
           heading: 'What people built',
           blocks: [
             { p: `Another factor is better farming. Farmers planted turnips and clover in place of leaving fields empty to rest, so the same land grew more food. Landowners also fenced shared village fields into private farms. This was <span class="kt">enclosure</span>. Historians still argue how much it added to the harvest.` },
-            { p: `Another factor is <span class="kt">urbanization</span> (the growth of towns). Larger harvests helped feed more people: about 8 million in <span class="num">1761</span> and about 10.5 million in <span class="num">1801</span>. A smaller share of them farmed, and many moved to towns. Manchester had about 23,000 people in <span class="num">1773</span>.` },
+            { p: `Another factor is <span class="kt">urbanization</span> (a growing share of people living in towns). Larger harvests helped feed more people: about 8 million in <span class="num">1761</span> and about 10.5 million in <span class="num">1801</span>. A smaller share of them farmed, and many moved to towns. Manchester had about 23,000 people in <span class="num">1773</span>.` },
             { p: `Another factor is the legal protection of private property. Owners could count on the law to protect what they owned and earned. A law of <span class="num">1624</span> banned most monopolies but still let the crown give an inventor a <span class="kt">patent</span>. A patent was the sole right to use a new invention, for up to fourteen years. In <span class="num">1769</span> Richard Arkwright patented a spinning machine.` },
             { p: `Another factor is resources from abroad. Cotton does not grow in Britain. By the 1780s most of the cotton spun in Manchester was grown by enslaved people in the Caribbean and South America. After the 1790s, more and more came from the United States.` },
             { p: `The last factor is <span class="kt">capital</span>: money used to build something that makes more money. Merchants and landowners had saved money from trade. Part of that trade was in enslaved people and the sugar they grew. Some savers were ready to risk their money on mills.` },
@@ -148,7 +148,7 @@ module.exports = {
                 `<a href="#chapter-t5-3">Topic 5.3</a>: "A variety of factors contributed to the growth of industrial production and eventually resulted in the Industrial Revolution, including:" the seven below.`,
                 `1. "Proximity to waterways; access to rivers and canals": boats carry heavy goods cheaply.`,
                 `2. "Geographical distribution of coal, iron, and timber": where these were found.`,
-                `3. "Urbanization": the growth of towns.`,
+                `3. "Urbanization": a growing share of people living in towns.`,
                 `4. "Improved agricultural productivity": more food from the same land.`,
                 `5. "Legal protection of private property": laws that protect what people own, including new inventions.`,
                 `6. "Access to foreign resources": goods from abroad, such as cotton.`,

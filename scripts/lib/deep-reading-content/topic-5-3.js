@@ -180,7 +180,7 @@ module.exports = {
         {
           heading: 'Towns',
           blocks: [
-            { p: `Many of the people who did not farm lived in towns. <span class="kt">Urbanization</span>, the growth of towns and cities, put many workers close together, and gave them neighbors to sell to. Manchester, a town of about <span class="num">23,000</span> people in <span class="num">1773</span>, counted <span class="num">70,409</span> in the census of <span class="num">1801</span>.` }
+            { p: `Many of the people who did not farm lived in towns. <span class="kt">Urbanization</span> means that a growing share of people live in towns and cities. It put many workers close together, and gave them neighbors to sell to. Manchester, a town of about <span class="num">23,000</span> people in <span class="num">1773</span>, counted <span class="num">70,409</span> in the census of <span class="num">1801</span>.` }
           ]
         }
       ],
@@ -192,7 +192,7 @@ module.exports = {
       terms: [
         ['Agricultural productivity', 'How much food a farm grows for each field and each worker.'],
         ['Enclosure', 'Fencing off shared village fields into private farms, often by act of Parliament.'],
-        ['Urbanization', 'The growth of towns and cities, as more people live in them.']
+        ['Urbanization', 'A growing share of people living in towns and cities.']
       ]
     },
 

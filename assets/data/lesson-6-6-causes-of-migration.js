@@ -190,7 +190,7 @@ window.BEHISTORICAL_LESSON = {
         title: "Steam and Rails: Faster and Two-Way",
         bullets: [
           "**Faster:** Liverpool to New York took an emigrant about 40 days in the 1850s, under sail; by the late 1860s, on a **steamship**, about 14. Steamships left on a timetable.",
-          "**To cities:** Buenos Aires grew from about 180,000 people in 1869 to well over 600,000 in 1895, and nearly half had been born in Europe. Millions more moved from farms to factory towns in their own countries. This growth of cities is **urbanization**.",
+          "**To cities:** Buenos Aires grew from about 180,000 people in 1869 to well over 600,000 in 1895, and nearly half had been born in Europe. Millions more moved from farms to factory towns in their own countries. When a growing share of people live in towns and cities, that is **urbanization**.",
           "**And back:** a shorter trip could be made more than once. Going home again, for a season or for good, is **return migration**."
         ],
         image: { title: "", url: "", sourceUrl: "", caption: "BeHistorical topic artwork, not a historical picture." }
@@ -208,7 +208,7 @@ window.BEHISTORICAL_LESSON = {
         title: "Enslavement Continued",
         bullets: [
           "**Continued:** the College Board says the new world economy **continued** to rely on coerced labor. Coerced labor is work people are forced to do.",
-          "**After the bans:** Britain banned its slave trade in 1807 and the United States in 1808, but about 2.8 million more enslaved Africans were landed in the Americas before the trade ended in the 1860s, most in Brazil and Cuba.",
+          "**After the bans:** Britain banned its slave trade in 1807, and from 1808 the United States banned bringing enslaved people in from abroad, but about 2.8 million more enslaved Africans were landed in the Americas before the trade ended in the 1860s, most in Brazil and Cuba.",
           "**Slavery itself** lasted in Cuba until 1886 and in Brazil until 1888."
         ],
         image: { title: "", url: "", sourceUrl: "", caption: "BeHistorical topic artwork, not a historical picture." }

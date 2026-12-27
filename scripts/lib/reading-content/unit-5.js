@@ -906,7 +906,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "Many of the rest lived in towns. <span class=\"kt\">Urbanization</span>, the growth of towns and cities, put many workers close together and gave them neighbors to sell to. Manchester, a town of about 23,000 people in 1773, counted 70,409 in the census of 1801."
+            "html": "Many of the rest lived in towns. <span class=\"kt\">Urbanization</span> means that a growing share of people live in towns and cities. It put many workers close together and gave them neighbors to sell to. Manchester, a town of about 23,000 people in 1773, counted 70,409 in the census of 1801."
           }
         ],
         "callout": {
@@ -1447,7 +1447,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "So, how did technology shape economic production between 1750 and 1900? Machines such as the steam engine, and later the internal combustion engine, let people use the energy stored in coal and oil, which greatly increased the energy available. That energy, and new methods for making steel, chemicals, electricity, and precise machines after 1850, let factories make far more goods, and new kinds of goods. Railroads, steamships, and the telegraph, built of that steel and driven by that coal, carried goods, people, and news into the interiors of continents, which led to more trade and more migration."
+            "html": "So, how did technology shape economic production between 1750 and 1900? Machines such as the steam engine, and later the internal combustion engine, let people use the energy stored in coal and oil, which greatly increased the energy available. That energy, and new methods for making steel, chemicals, electricity, and precise machines after 1850, let factories make far more goods, and new kinds of goods. Railroads and steamships, built of that steel and driven by that coal, carried goods and people into the interiors of continents. The telegraph, which ran on electricity, carried news there. Together they led to more trade and more migration."
           },
           {
             "type": "p",
@@ -2354,7 +2354,7 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "The fastest change of all was where people lived. <span class=\"kt\">Urbanization</span> is the growth of cities, as people move from the countryside to towns. Manchester, the great cotton town, had about 23,000 people in a count of 1773, about 70,000 at the first national census in 1801, and more than 300,000 by 1851, counting the larger borough. That year's census found, for the first time, more than half the people of England and Wales living in towns."
+            "html": "The fastest change of all was where people lived. <span class=\"kt\">Urbanization</span> means that a growing share of people live in towns and cities. (A city can grow without that share rising, if the countryside grows just as fast.) In Britain the cities grew and the share rose too. Manchester, the great cotton town, had about 23,000 people in a count of 1773, about 70,000 at the first national census in 1801, and more than 300,000 by 1851, counting the larger borough. That year's census found, for the first time, more than half the people of England and Wales living in towns."
           },
           {
             "type": "p",

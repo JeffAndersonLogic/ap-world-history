@@ -214,7 +214,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "So, how did technology and the economy change between 1750 and 1900? Machines unlocked the energy in coal and then oil, and new methods made steel, chemicals, electricity, and precise machines. Railroads, steamships, and the telegraph carried goods, people, and news into the interiors of continents, so trade and migration grew. Building those costly railways needed new money: shares sold to many investors with limited liability, traded on stock markets. Free trade, adopted in Britain in 1846 for its own reasons and partly persuaded by Adam Smith, later let the cheap grain that trains and ships carried reach British families. And banks and shares let businesses such as HSBC and Lever Brothers grow across borders. Together they made goods cheaper and more varied, for some."
+            "html": "So, how did technology and the economy change between 1750 and 1900? Machines unlocked the energy in coal and then oil, and new methods made steel, chemicals, electricity, and precise machines. Railroads, steamships, and the telegraph carried goods, people, and news into the interiors of continents, so trade and migration grew. Building those costly railways needed new money: shares sold to many investors with limited liability, traded on stock markets. Britain moved to free trade step by step, for its own reasons and partly persuaded by Adam Smith: it repealed the Corn Laws in 1846 and had ended its tariffs on factory goods by 1860. That later let the cheap grain that trains and ships carried reach British families. And banks and shares let businesses such as HSBC and Lever Brothers grow across borders. Together they made goods cheaper and more varied, for some."
           },
           {
             "type": "p",
@@ -227,7 +227,7 @@ module.exports = {
         }
       }
     ],
-    "takeaway": "In 1750 power came from muscles, wood, wind, and water, trade followed mercantilist rules, and most businesses belonged to families. Then machines unlocked the energy in coal and oil: Watt's engines turned wheels from the 1780s, and by about 1900 coal gave about half the world's energy. After 1850 new methods made steel, chemicals, electricity, and precise machines. Railroads, steamships, and the telegraph reached the interiors of continents, so trade and migration grew. Britain repealed its Corn Laws in 1846 and moved to free trade, partly persuaded by Adam Smith, though Germany brought tariffs back from 1879. Railways cost more than families had, so each railway company sold shares to thousands of investors with limited liability; from 1855 and 1856 almost any company could do the same, stock markets let investors trade shares, and businesses such as HSBC, a bank, and Lever Brothers crossed borders. Goods became cheaper and more varied, for some. More power. Longer reach. New rules, new money. Cheaper goods, for some.",
+    "takeaway": "In 1750 power came from muscles, wood, wind, and water, trade followed mercantilist rules, and most businesses belonged to families. Then machines unlocked the energy in coal and oil: Watt's engines turned wheels from the 1780s, and by about 1900 coal gave about half the world's energy. After 1850 new methods made steel, chemicals, electricity, and precise machines. Railroads, steamships, and the telegraph reached the interiors of continents, so trade and migration grew. Britain repealed its Corn Laws in 1846, a big step toward the free trade it had reached by 1860, partly persuaded by Adam Smith, though Germany brought tariffs back from 1879. Railways cost more than families had, so each railway company sold shares to thousands of investors with limited liability; from 1855 and 1856 almost any company could do the same, stock markets let investors trade shares, and businesses such as HSBC, a bank, and Lever Brothers crossed borders. Goods became cheaper and more varied, for some. More power. Longer reach. New rules, new money. Cheaper goods, for some.",
     "checkBadge": "Check Your Thinking",
     "checkTitle": "Three Questions, Supported Answers Only",
     "questions": [
@@ -372,7 +372,7 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "The fastest change was where people lived. <span class=\"kt\">Urbanization</span> means the growth of towns and cities as people move into them. Manchester, the great cotton town, had about 23,000 people in a count of 1773, about 70,000 at the first census in 1801, and more than 300,000 by 1851, counting the larger borough. That year's census found, for the first time, more than half the people of England and Wales living in towns."
+            "html": "The fastest change was where people lived. <span class=\"kt\">Urbanization</span> means that a growing share of people live in towns and cities. (A city can grow without that share rising, if the countryside grows just as fast.) In Britain the cities grew and the share rose too. Manchester, the great cotton town, had about 23,000 people in a count of 1773, about 70,000 at the first census in 1801, and more than 300,000 by 1851, counting the larger borough. That year's census found, for the first time, more than half the people of England and Wales living in towns."
           },
           {
             "type": "p",
@@ -583,7 +583,7 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "<strong>Science.</strong> In 1859 Charles Darwin argued that living things change over many generations, because the creatures best suited to their surroundings tend to survive and have young. In 1864 the English writer Herbert Spencer gave that idea a catchy name: \"survival of the fittest.\" Then the idea was carried where Darwin's biology does not go, to human races and nations. Races and nations, people said, compete like animals, and the strong rightly rule the weak. That is <span class=\"kt\">Social Darwinism</span>. It dressed a much older ranking of races, with Europeans at the top, in the language of science. In November 1900, while British soldiers were fighting a war in South Africa, the British scientist Karl Pearson told a lecture audience in Newcastle that a nation stays strong by contest, \"chiefly by way of war with inferior races.\" He called this the scientific view of a nation, and he wanted his listeners to accept wars abroad as natural."
+            "html": "<strong>Science.</strong> In 1859 Charles Darwin argued that living things change over many generations, because the creatures best suited to their surroundings tend to survive and have young. In 1864 the English writer Herbert Spencer gave that idea a catchy name: \"survival of the fittest.\" Darwin later wrote about human ancestry and race himself, in 1871, and he shared many of the prejudices of his time. But natural selection only describes how living things change. It does not say who should rule. Other people claimed that it did. Races and nations, they said, compete like animals, and the strong rightly rule the weak. That is <span class=\"kt\">Social Darwinism</span>. It dressed a much older ranking of races, with Europeans at the top, in the language of science. In November 1900, while British soldiers were fighting a war in South Africa, the British scientist Karl Pearson told a lecture audience in Newcastle that a nation stays strong by contest, \"chiefly by way of war with inferior races.\" He called this the scientific view of a nation, and he wanted his listeners to accept wars abroad as natural."
           },
           {
             "type": "p",
@@ -1079,7 +1079,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "And there was work at the other end. A reason to go to one place in particular is a <span class=\"kt\">pull factor</span>. Factories, docks, mines, plantations and building sites all wanted workers. Because ships and trains ran to cities, that is where more and more migrants went, from across the ocean and from farms in the same country. Buenos Aires grew from about 180,000 people in 1869 to well over 600,000 in 1895, and nearly half of them had been born in Europe. The growth of cities is called <span class=\"kt\">urbanization</span>."
+            "html": "And there was work at the other end. A reason to go to one place in particular is a <span class=\"kt\">pull factor</span>. Factories, docks, mines, plantations and building sites all wanted workers. Because ships and trains ran to cities, that is where more and more migrants went, from across the ocean and from farms in the same country. Buenos Aires grew from about 180,000 people in 1869 to well over 600,000 in 1895, and nearly half of them had been born in Europe. When a growing share of people live in towns and cities, that is <span class=\"kt\">urbanization</span>, and migration was one of its main causes."
           },
           {
             "type": "p",
@@ -1102,7 +1102,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "But the new world economy also continued to rely on people who did not choose freely. Work that people are forced to do is <span class=\"kt\">coerced labor</span>. One kind was slavery. Britain banned its slave trade in 1807 and the United States in 1808, yet about 2.8 million more enslaved Africans were landed in the Americas after that, most in Brazil and Cuba. Slavery itself lasted in Cuba until 1886 and in Brazil until 1888."
+            "html": "But the new world economy also continued to rely on people who did not choose freely. Work that people are forced to do is <span class=\"kt\">coerced labor</span>. One kind was slavery. Britain banned its slave trade in 1807, and from 1808 the United States banned bringing enslaved people in from abroad (buying and selling them inside the country went on). Yet about 2.8 million more enslaved Africans were landed in the Americas after that, most in Brazil and Cuba. Slavery itself lasted in Cuba until 1886 and in Brazil until 1888."
           },
           {
             "type": "p",

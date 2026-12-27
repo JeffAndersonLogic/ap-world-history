@@ -396,7 +396,11 @@ const approvedUnit4Rewrite = !fromDisk && fs.existsSync(unit4SourcePath)
 // them"; sources in the same review file). In 5.8 the constitution (1876) and the first parliament
 // (1877) are told apart. In 5.9 charges for serious crimes peaked in 1842 and 1848. Against the
 // blob 0635b896 only those sentences changed.
-const APPROVED_UNIT5_REWRITE_BLOB = '0167a05cc2f012efe7b4a415eaf32a4a6e79c250';
+// 2026-12-27: more findings from the same outside review, which Jeff supplied to be applied
+// (docs/UNITS-5-AND-6-ACCURACY-REVIEW-2026-12-27.md). In 5.3 and 5.9 urbanization is a growing
+// share of people living in towns, not city growth alone. In 5.5 the closing summary no longer has
+// coal driving the telegraph. Against the blob 0167a05c only those sentences changed.
+const APPROVED_UNIT5_REWRITE_BLOB = 'acf26332c082a8efaa0778a43d6523d6e6b16789';
 const unit5SourcePath = path.join(ROOT, 'scripts', 'lib', 'reading-content', 'unit-5.js');
 const approvedUnit5Rewrite = !fromDisk && fs.existsSync(unit5SourcePath)
   && gitBlobSha(fs.readFileSync(unit5SourcePath, 'utf8')) === APPROVED_UNIT5_REWRITE_BLOB;
@@ -410,7 +414,10 @@ const approvedUnit5Rewrite = !fromDisk && fs.existsSync(unit5SourcePath)
 // 2026-12-24: one sentence in the 6.1 entry corrected at Jeff's request ("Do the fixes"). The July
 // 1885 vote was more money for a war France had been fighting in Madagascar since 1883, not a new
 // expedition (docs/TOPIC-6-12-CLAIM-LEDGER.md, pass 1, H1). Nothing else in the file changed.
-const APPROVED_UNIT6_REWRITE_BLOB = 'fa0e9ed4b44f838b34d265ce5062189d77d7c2ca';
+// 2026-12-27: one passage in the 6.1 entry corrected from an outside review Jeff supplied
+// (docs/UNITS-5-AND-6-ACCURACY-REVIEW-2026-12-27.md). Darwin did write about human ancestry and
+// race (1871); what natural selection does not do is say who should rule. Nothing else changed.
+const APPROVED_UNIT6_REWRITE_BLOB = '4d48cb365689edce64fbb1689a4febf037ccdbc4';
 const unit6SourcePath = path.join(ROOT, 'scripts', 'lib', 'reading-content', 'unit-6.js');
 const approvedUnit6Rewrite = !fromDisk && fs.existsSync(unit6SourcePath)
   && gitBlobSha(fs.readFileSync(unit6SourcePath, 'utf8')) === APPROVED_UNIT6_REWRITE_BLOB;

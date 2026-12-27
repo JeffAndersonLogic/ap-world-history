@@ -39,7 +39,7 @@ module.exports = {
     steps: [
       `<b>01 Two kinds of demand:</b> factories that needed raw materials, and cities that needed food.`,
       `<b>02 What the land could grow:</b> cotton on the Nile, and the palm oil brokers of West Africa.`,
-      `<b>03 Rubber:</b> a resource nobody planted, and why that pushed toward force.`,
+      `<b>03 Rubber:</b> a wild resource, and why that pushed toward force.`,
       `<b>04 A rainless coast and volcanic rock:</b> guano in Peru and diamonds in South Africa.`,
       `<b>05 Food for the cities:</b> the pampas, and the ship that kept meat cold.`,
       `<b>06 Old and new:</b> an old pattern at a new scale, and why booms ended.`,
@@ -142,10 +142,10 @@ module.exports = {
       id: 'rubber',
       num: '03',
       accent: 'rust',
-      name: 'Rubber: A Resource Nobody Planted',
+      name: 'Rubber: A Wild Resource',
       navLabel: 'Rubber',
       dates: '1839 to 1900 &nbsp;·&nbsp; The Amazon and the Congo basin',
-      thesis: `Rubber in this period was not planted. It was taken from trees and vines that grew wild in the rainforests of the Amazon and the Congo basin. You cannot plant more wild rubber when demand rises, so getting more meant sending people farther into the forest, and in the Congo, King Leopold II's state forced them to go.`,
+      thesis: `In the Amazon and the Congo basin, rubber was taken from trees and vines that grew wild in the rainforest. A wild supply cannot be grown faster when demand rises, so getting more from these places meant sending people farther into the forest, and in the Congo, King Leopold II's state forced them to go.`,
       parts: [
         {
           heading: 'Why the demand grew',
@@ -159,6 +159,7 @@ module.exports = {
             { p: `<b>The Amazon.</b> Rubber trees grew wild, scattered among other trees across the rainforest. Tappers walked long trails from tree to tree to collect the sap. More rubber meant more trails and more days of walking.` },
             { p: `<b>The Congo basin.</b> Rubber came from wild vines in the forest. The Congo Free State was King Leopold II's own state, not yet a Belgian colony (that came in <span class="num">1908</span>). A secret decree of <span class="num">1891</span> claimed for the state the rubber and ivory of the "vacant lands." State agents and the companies working with them set quotas, and armed men in the villages beat people, took hostages and killed those who brought in too little.` },
             { p: `The mechanism is in the plant. Collectors often cut the vines down to drain them, so the nearby supply ran out and they had to go farther each year. Mary Kingsley saw the same thing in West Africa: the collector "clears it off, and every year he has to go further and further afield for a load." A wild supply cannot be grown faster on demand. When a state wanted more rubber anyway, what it could push harder was people.` },
+            { p: `Rubber could be planted elsewhere. Seedlings grown from Brazilian seeds were planted in Singapore in <span class="num">1877</span>. But the plantations of Southeast Asia took decades to grow large, so before <span class="num">1900</span> most of the world's rubber still came from the wild.` },
             { note: {
               kind: 'howknow',
               label: 'How we know: a reference book counted the growth',
@@ -168,7 +169,7 @@ module.exports = {
         }
       ],
       useThis: {
-        tool: `A wild resource cannot be grown on demand. <em>Because wild rubber could not be planted, a rise in demand could only be met by more people working farther into the forest, which is why the Congo state turned to force.</em>`,
+        tool: `A wild resource cannot be grown on demand. <em>Because the Congo's rubber grew wild, the state could get more of it quickly only by sending more people farther into the forest, and it chose to use force to do so.</em>`,
         limit: `Wild rubber did not force anyone by itself. Force came from a state that wanted more rubber and was willing to use soldiers to get it; where gatherers could refuse or move away, they could bargain.`,
         comparison: `Against <em>palm oil</em> in Section 02: both forest products sold to British factories, but palm oil came from palms people already gathered and tended near their villages, while Congo rubber was gathered under a foreign state that claimed the forest for itself and forced villages to bring it in.`
       },
@@ -318,7 +319,7 @@ module.exports = {
       {
         category: 'Causation',
         title: 'Why wild rubber led to force',
-        body: `In this period rubber came from trees and vines that grew wild, not from plantations. When the air-filled bicycle tire arrived in 1888, demand for rubber jumped. But collectors often cut the vines down to drain them, so the nearby supply ran out and each year they had to go farther into the forest. A wild supply could not be grown faster on demand. So in the Congo, where King Leopold II's state claimed the rubber from 1891, the state pushed people instead, with quotas enforced by beatings, hostage-taking and killing. The environment set the limit; the state's choice turned that limit into force.`
+        body: `In the Amazon and the Congo basin, rubber came from trees and vines that grew wild. (Rubber was planted in Singapore from 1877, but Asian plantations were still small in 1900.) When the air-filled bicycle tire arrived in 1888, demand for rubber jumped. But collectors often cut the vines down to drain them, so the nearby supply ran out and each year they had to go farther into the forest. A wild supply could not be grown faster on demand. So in the Congo, where King Leopold II's state claimed the rubber from 1891, the state pushed people instead, with quotas enforced by beatings, hostage-taking and killing. The environment set the limit; the state's choice turned that limit into force.`
       },
       {
         category: 'Comparison',

@@ -110,3 +110,7 @@ The text card sets a long excerpt smaller instead of dropping its ending: eleven
 An outside accuracy review supplied by Jeff was evaluated and applied. The findings that touch this topic, their
 sources and the decisions are in `docs/UNIT-6-ACCURACY-REVIEW-2026-12-27.md` (findings 3 and 4). Where an earlier row here
 disagrees, that file is the later decision.
+
+## Corrections, 2026-12-27, second set
+
+See `docs/UNITS-5-AND-6-ACCURACY-REVIEW-2026-12-27.md`, finding 4b. Where a row above disagrees, that file is the later decision.

@@ -139,3 +139,7 @@ Jeff: "Do the fixes and ship it." In the originals of 6.1 and 6.2, with the word
 An outside accuracy review supplied by Jeff was evaluated and applied. The findings that touch this topic, their
 sources and the decisions are in `docs/UNIT-6-ACCURACY-REVIEW-2026-12-27.md` (finding 1). Where an earlier row here
 disagrees, that file is the later decision.
+
+## Corrections, 2026-12-27, second set
+
+See `docs/UNITS-5-AND-6-ACCURACY-REVIEW-2026-12-27.md`, finding 3. Where a row above disagrees, that file is the later decision.

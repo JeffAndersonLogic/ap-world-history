@@ -151,7 +151,7 @@ Europe. Smith's ideas were part of the reason, but only part: manufacturers want
 open markets, and the famine forced the issue. And the change was not for good everywhere. In the
 late 1870s cheap grain from the American prairies and from Russia, carried by railways and ships,
 drove grain prices down, and from 1879 Germany put tariffs back on grain and iron. The United States
-kept its tariffs high. Britain, which had chosen free trade in 1846 for its own reasons, kept it and
+kept its tariffs high. Britain, which had repealed the Corn Laws in 1846 and reached free trade by 1860 for its own reasons, kept it and
 let the cheap grain in; Germany protected its farmers and its iron makers. The same technology met two different rules.
 
 **Part 4: Bigger business, new money.** A railway cost more than any family could
@@ -223,7 +223,7 @@ Evidence inherited from the 5.5 and 5.7 stories keeps their wording and their le
 | Wheat gap 57.6 to 15.6 percent; 55 million Europeans | KC-5.1.IV | More trade, more migration. |
 | Mercantilism (4.5); Smith 1776 in his own words | KC-5.1.III.A | The before, and the idea. |
 | Corn Laws repealed 1846; tariffs on factory goods ended by 1860; 1860s treaties | KC-5.1.III.A | The change, "partly" from Smith. |
-| Cheap prairie and Russian grain by rail and ship; Germany's tariff of 1879; US tariffs | KC-5.1.III.A ("began") and KC-5.1.IV | **The joining link**: the same technology met two different rules (Britain free trade since 1846; Germany back to tariffs). Continuity. |
+| Cheap prairie and Russian grain by rail and ship; Germany's tariff of 1879; US tariffs | KC-5.1.III.A ("began") and KC-5.1.IV | **The joining link**: the same technology met two different rules (Britain free trade by 1860; Germany back to tariffs). Continuity. |
 | Railways cost more than a family could pay; the 1840s railway-share boom | KC-5.1.III.B and KC-5.1.IV | **The joining link**: technology needed new money. |
 | Limited liability 1855 and 1856; stock markets; banks; the VOC, 1602 | KC-5.1.III.B | New tools; what was old. |
 | HSBC 1865, 16 countries and territories by 1900; Hong Kong cables 1871 | KC-5.1.III.B | A transnational business built on trade, banking and the wire. |
@@ -263,7 +263,7 @@ A cause chain a student can redraw from memory, five links, each naming its topi
 
 **More power** (steam engines unlock coal, then oil; new methods: steel, chemicals, electricity,
 precise machines) **→ longer reach** (railroads, steamships, the telegraph into interiors; more trade
-and migration) **→ new rules** (free trade in Britain from 1846, partly Smith; tariffs back in Germany
+and migration) **→ new rules** (free trade in Britain, 1846 to 1860, partly Smith; tariffs back in Germany
 from 1879) **→ new money** (limited liability, stock markets, banks; HSBC, Lever) **→ cheaper goods,
 for some.**
 

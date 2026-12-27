@@ -139,7 +139,7 @@ window.BEHISTORICAL_TEACHING = {
     ],
     watch: [
       { myth: '"Racist ideas caused imperialism."', fix: 'They contributed: one cause among several, working by persuading people at home.' },
-      { myth: '"Darwin said empires were natural."', fix: 'Others carried Spencer\'s phrase to races and nations; Spencer opposed imperialism.' },
+      { myth: '"Darwin said empires were natural."', fix: 'Natural selection describes change; it does not say who should rule. Others claimed it did. Spencer opposed imperialism.' },
       { myth: '"Everyone at home agreed."', fix: 'Clemenceau answered Ferry in the same chamber; the arguments had to win votes.' },
       { myth: '"Missionaries went to build empires."', fix: 'Most went for their faith; the desire to convert became an argument others used.' }
     ]
@@ -408,13 +408,13 @@ window.BEHISTORICAL_TEACHING = {
         ],
         land: [
           'In On the Origin of Species (1859) Charles Darwin argued that living things change over many generations because those best suited to their surroundings tend to survive and reproduce. In Principles of Biology (1864) Herbert Spencer called this "survival of the fittest."',
-          'Social Darwinism carried the idea where the biology does not go: to human races and nations, which, it said, compete like animals, so the strong rightly rule the weak. It took an older belief in a racial hierarchy, a ranking of peoples with Europeans on top, and dressed it as science at a time when many readers trusted science above almost anything (5.1).',
+          'Darwin wrote about human ancestry and race himself in The Descent of Man (1871), and shared many prejudices of his time. But natural selection describes how living things change; it does not say who should rule. Social Darwinism claimed that it did: human races and nations, it said, compete like animals, so the strong rightly rule the weak. It took an older belief in a racial hierarchy, a ranking of peoples with Europeans on top, and dressed it as science at a time when many readers trusted science above almost anything (5.1).',
           'Its trick was to turn power into proof: if Britain ruled India, that "showed" the British were fitter, so British rule was natural.',
           'The twist: Spencer remained an opponent of imperialism and militarism all his life, and attacked the Boer War. Once an idea is out in the world, the people who use it decide what it is for.'
         ],
         ask: 'Why is "we rule them, so we must be fitter" a circular argument?',
         listenFor: 'It uses the result (ruling) as proof of the cause (being fitter); it never tests the claim.',
-        avoid: 'Do not say Darwin justified empire. The slide makes no claim about Darwin\'s politics.'
+        avoid: 'Do not say natural selection justified empire, and do not say Darwin never wrote about race: he did, in 1871.'
       }
     },
     {

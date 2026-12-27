@@ -219,3 +219,6 @@ Run under the targeted-fourth-pass rule Jeff adopted on 2026-12-14 (build-topic 
 
 The loop now stops, as the rule requires, whatever pass 4 found. The trend: 17, 18, 15, then 10 in one text, with no myth on a student's required surface after pass 3 except the journeys-versus-people wording, which pass 4 caught on the First & 10 and slide 6 as well.
 
+## Corrections, 2026-12-27, second set
+
+See `docs/UNITS-5-AND-6-ACCURACY-REVIEW-2026-12-27.md`, finding 1 and 5. Where a row above disagrees, that file is the later decision.

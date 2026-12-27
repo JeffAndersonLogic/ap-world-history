@@ -294,3 +294,7 @@ record, the map's arrow ends, and the December 1900 room, and found no anachroni
 6. Slide 11's screw threads. **Fixed** as page truth 7.
 7. "One reached Bombay" read as if an Atlantic cable reached India. **Fixed** on the reading, chapter, lecture card and room card: "in 1870 another undersea cable, through the Red Sea, reached Bombay."
 8. The chapter quoted "from typewriters to locomotives" without a source. **Fixed:** "as the American Society of Mechanical Engineers puts it."
+
+## Corrections, 2026-12-27, second set
+
+See `docs/UNITS-5-AND-6-ACCURACY-REVIEW-2026-12-27.md`, finding 2a. Where a row above disagrees, that file is the later decision.

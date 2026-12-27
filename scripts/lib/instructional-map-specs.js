@@ -466,7 +466,7 @@ module.exports = [
     title: 'Power, Reach and Money, 1846 to 1900',
     subtitle: 'Topics 5.5 and 5.7 \u00b7 Power, Money, and Markets',
     highlights: [
-      { zone: 'britain', label: 'BRITAIN', labelSide: 'left', tone: 'gold', legend: 'Britain: 225 million tons of coal in 1900; free trade from 1846' },
+      { zone: 'britain', label: 'BRITAIN', labelSide: 'left', tone: 'gold', legend: 'Britain: 225 million tons of coal in 1900; Corn Laws repealed, 1846' },
       { zone: [-78.5, 41, 4, 2.4], label: 'PENNSYLVANIA', labelSide: 'above', tone: 'bronze', legend: 'Pennsylvania: oil from 1859' },
       { zone: [10.5, 51.5, 3.2, 2.4], label: 'GERMANY', labelSide: 'right', tone: 'slate', legend: 'Germany: tariffs back on grain from 1879' },
       { zone: [118.5, 27, 4.5, 6.5], label: 'HONG KONG & SHANGHAI', labelSide: 'right', tone: 'sage', legend: 'Hong Kong and Shanghai: HSBC opens, 1865' }
