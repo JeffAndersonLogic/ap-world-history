@@ -286,11 +286,12 @@ combined lesson 7.4 + 7.5, or a slide built from type and drawn shapes.
 
 | Beat | What it must carry | Kind |
 |---|---|---|
-| Question slide | Coffee being destroyed | A real photograph if one can be verified; else the puzzle in words |
+| Question slide | The puzzle | The line for free coffee in Chicago, February 1931. No verified photograph of the burning was found, so the burning is told in words |
 | II | The war as rehearsal | 7.3's munitions factory reconstruction |
 | II | The crash spreading | The crowd outside the stock exchange, 1929; a cause chain |
 | III | Government jobs | WPA poster; the Social Security signing; the soup kitchen line |
-| IV | Corporatism on paper | The regime's own 1931 poster of the "corporate order" |
+| IV | Corporatism on paper | The regime's own poster, 1930s, of the "corporate order" |
+| V | Vargas and industry | The Volta Redonda steelworks, a real photograph from the 1940s |
 | V | Popular support | The gifts at the Palace of Fine Arts (reconstruction, 7.45) |
 | VI | The plan and its cost | The 1930 plan poster; Magnitogorsk camp (reconstruction, 7.45); the Kharkiv street photograph, 1933 |
 | Map | Five governments | A generated map |

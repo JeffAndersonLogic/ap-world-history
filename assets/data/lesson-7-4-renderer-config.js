@@ -78,7 +78,7 @@
 
   lesson.beSurreal = {
     title: 'BeSurreal: The Coffee You Could Smell from an Airplane',
-    text: 'In the early 1930s a German writer named Heinrich Jacob was flying low over Brazil when the smell of coffee filled his airplane. "An aromatic yet pungent odour was rising from beneath and permeated the cabin," he wrote. Soon it was too strong to bear, and his ears were ringing. Below him the government was burning the country\'s own coffee. It was slow work: a heap of 15,000 sacks could smolder for up to three weeks. The government also tried dumping coffee into the sea, turning it into fertilizer and even feeding it to a train engine. In March 1933 Time magazine reported that more than 14 million sacks were already gone: the "greatest wilful, peacetime destruction of property on record."',
+    text: 'In the early 1930s a German writer named Heinrich Jacob was flying low over Brazil when the smell of coffee filled his airplane. "An aromatic yet pungent odour was rising from beneath and permeated the cabin," he wrote. Soon it was too strong to bear, and his ears were ringing. Below him the government was burning the country\'s own coffee. It was slow work: a heap of 15,000 sacks could smolder for up to three weeks. The government also tried dumping coffee into the sea, turning it into fertilizer and, in one test, burning it in a train engine. In March 1933 Time magazine reported that more than 14 million sacks were already gone: the "greatest wilful, peacetime destruction of property on record."',
     prompt: 'In the same years, people without jobs stood in line for free coffee in Chicago. How could there be too much coffee and not enough coffee at the same time? What does that tell you about what had broken in the world economy?'
   };
 
