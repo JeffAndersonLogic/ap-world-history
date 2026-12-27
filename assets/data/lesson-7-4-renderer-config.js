@@ -149,12 +149,13 @@
     {
       title: 'Brazil: Coffee Smoke, 1933',
       label: 'Magazine report · United States, 13 March 1933 · quoted',
+      alt: 'Two quotations. Time magazine: "Day after day, month after month, clouds of oily, aromatic smoke billow up from the dumps on which Brazil\'s Government continues to burn coffee in a frantic effort to support its price." Later in the same report: "Results thus far barely permit Brazilian statesmen to say: Our wholesale burning has prevented a greater drop in coffee prices than might otherwise have occurred."',
       sourceText: [
         '"Day after day, month after month, clouds of oily, aromatic smoke billow up from the dumps on which Brazil\'s Government continues to burn coffee in a frantic effort to support its price."',
-        'Brazilian officials, quoted in the same report: "Our wholesale burning has prevented a greater drop in coffee prices than might otherwise have occurred."'
+        '"Results thus far barely permit Brazilian statesmen to say: \'Our wholesale burning has prevented a greater drop in coffee prices than might otherwise have occurred.\'"'
       ],
-      caption: 'Two lines quoted from "Brazil: Smoke & Mirth," a report in Time, an American news magazine, 13 March 1933. "Support its price" means keep the price from falling.',
-      prompt: 'NOTICE the words the magazine chooses ("frantic") and the words the officials choose ("prevented"). INFER what each one thinks of the burning. The officials say the price would have fallen further without it. What evidence would you need before you believed them?'
+      caption: 'Two lines quoted from "Brazil: Smoke & Mirth," a report in Time, an American news magazine, 13 March 1933. "Support its price" means keep the price from falling. "Statesmen" are government leaders. The magazine is telling its readers what Brazil\'s leaders could claim, not naming a person who said it.',
+      prompt: 'NOTICE two word choices: "frantic" in the first line and "barely" in the second. INFER what the magazine thinks of the burning, and of the claim that it kept the price from falling further. What evidence would you need before you believed that claim?'
     },
     {
       title: 'Mexico: Lázaro Cárdenas, 1937',

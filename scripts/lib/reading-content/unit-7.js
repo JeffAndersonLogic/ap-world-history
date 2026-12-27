@@ -828,7 +828,7 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "In June 1931, on the mudflats beside the port of Santos, Brazil's government began to burn coffee. There was nothing wrong with most of it. Workers emptied sack after sack onto long mounds, and the fires smoldered day and night. \"Day after day, month after month,\" <em>Time</em> magazine wrote in 1933, \"clouds of oily, aromatic smoke billow up from the dumps.\" By 1944 Brazil had destroyed about 78 million sacks. That was about as much coffee as the whole world drank in three years."
+            "html": "In June 1931, on the mudflats beside the port of Santos, Brazil's government began to burn coffee. At first it was the lower-grade coffee. Soon good coffee was burning too. Workers emptied sack after sack onto long mounds, and the fires smoldered day and night. \"Day after day, month after month,\" <em>Time</em> magazine wrote in 1933, \"clouds of oily, aromatic smoke billow up from the dumps.\" By 1944 Brazil had destroyed about 78 million sacks. That was about as much coffee as the whole world drank in three years."
           },
           {
             "type": "p",

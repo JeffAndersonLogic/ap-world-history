@@ -589,7 +589,7 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'Go back to the guesses from the opening slide. Now walk the reasoning. When there is less of something for sale and people still want it, the price goes up.',
           'The money came mostly from a new tax on coffee sold abroad, so the growers were largely paying to have their own coffee burned.',
-          'Did it work? Brazilian officials said it prevented a bigger fall. The price did not come back in the 1930s, and other growers, Colombia above all, sold more. Economists still argue over how much the policy helped Brazil\'s economy as a whole.',
+          'Did it work? Time magazine wrote in 1933 that the results "barely" let Brazil\'s leaders say that it had prevented a bigger fall. The price did not come back in the 1930s, and other growers, Colombia above all, sold more. Economists still argue over how much the policy helped Brazil\'s economy as a whole.',
           'Connect it to the United States: the cotton plowed up in 1933 was the same idea.'
         ],
         ask: 'So why would a government burn its own country\'s coffee?',
@@ -635,7 +635,7 @@ window.BEHISTORICAL_TEACHING = {
       },
       notes: {
         minutes: 2,
-        keys: ['An AI reconstruction, labeled: April 1938', 'BeReady question 2 comes back', '44 million acres; ejidos', 'More than twice all earlier presidents together', 'Oil: companies defied the Supreme Court', 'Nationalization; Mexico later paid'],
+        keys: ['An AI reconstruction, labeled: April 1938', 'BeReady question 2 comes back', '44 million acres; ejidos', 'Far more than all earlier presidents together', 'Oil: companies defied the Supreme Court', 'Nationalization; Mexico later paid'],
         land: [
           'The picture is an AI reconstruction, labeled on the slide: people bringing gifts to the Palace of Fine Arts in Mexico City in April 1938 to help pay the oil companies. It is a scene, not evidence. The gifts did not pay the debt; they showed how many people stood behind the decision.',
           'Bring back the second BeReady question. The Constitution of 1917 said the nation could divide large estates and owned what is under the ground. Cárdenas, president from 1934 to 1940, used it.',

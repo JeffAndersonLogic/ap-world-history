@@ -180,7 +180,7 @@ window.BEHISTORICAL_LESSON = {
           "**Brazil.** Coffee earned about 70 percent of the money Brazil made from selling abroad, and its price fell from about 22 cents a pound (1929) to under 9 (1931). **Getúlio Vargas** took power in 1930. His government bought the extra coffee and burned it, so that less was for sale. Growers in Colombia sold more instead.",
           "Vargas gave city workers labor laws and a **minimum wage** (1940), and many cheered him. The state ran the unions, and in **1937** he closed congress and ruled as a dictator. Farm workers got little.",
           "**Mexico.** Here the trouble was older than the crash. **Lázaro Cárdenas** (president, 1934 to 1940) used the Constitution of 1917 to give out about **44 million acres**, most of it as **ejidos**, land held by a village. On **18 March 1938** he took over the property of foreign oil companies: **nationalization**.",
-          "**Who could say no?** After 1937, no one could vote Vargas out. In Mexico one party won every presidential election, but Cárdenas left when his term ended."
+          "**Who could say no?** After 1937, no one could vote Vargas out. In Mexico one party won every presidential election until 2000, but Cárdenas left when his term ended."
         ],
         image: {
           title: "Lázaro Cárdenas, 1937",

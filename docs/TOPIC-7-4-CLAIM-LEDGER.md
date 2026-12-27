@@ -161,3 +161,16 @@ The browser suite also found a dead link on the deck page (`lesson-7-4-conductin
 | H6 | Slide 15 gave the four-fifths figure to IRI alone | ACCEPTED. "The state controls" |
 | H7 | Volta Redonda caption | Same as P10 |
 | H8 | "Own the oil" conflicts with Article 27 | ACCEPTED. "Produce" and "pumped" |
+
+### Pass 3, 2026-12-27 (two fresh reviewers)
+
+| # | Finding | Disposition |
+|---|---|---|
+| P1 | The Time card's two quotations were drawn as a picture, with no text for a screen reader | ACCEPTED. The card's alt text now carries both quotations in full |
+| P2 | Lecture card V: "one party won every presidential election" had no end date | ACCEPTED. "Until 2000", as on the other surfaces |
+| H1 | Deep reading: Wallace "wrote ... Then he did it" reversed the order | ACCEPTED. The line is from his 1934 book; the plow-up was 1933. Time, 15 October 1934, quotes it in full |
+| H2 | First & 10: "nothing wrong with most of it" of the June 1931 fires | ACCEPTED. A Tribuna, Santos, 8 June 1931: "incineração de cafés baixos" (low-grade). Now "At first it was the lower-grade coffee. Soon good coffee was burning too." |
+| H3 | Evidence Lab: Time's own wording given as a quotation from officials | ACCEPTED. Time: "Results thus far barely permit Brazilian statesmen to say: ..." The lead-in is printed, the caption says whose words they are, the prompt asks about "frantic" and "barely"; deep reading and slide note match |
+| H4 | Slide note: "More than twice all earlier presidents together" rests on one of two official counts | ACCEPTED. "Far more than" |
+| H5 | Deep reading: Stalin "announced" the end of unemployment in January 1933 | ACCEPTED. The speech dates it two years earlier |
+| Not verified by the reviewer | 15,000 sacks and three weeks; 65 and 27 percent; the charter's English wording | Each has its own source in the rows above (Peláez 1971; DeWitt 2010; the regime's 1935 English version) |

@@ -93,8 +93,9 @@ cover comparison and the Soviet case.
 
 ## 3. The ninth-grade story
 
-**In June 1931, on the mudflats beside the port of Santos, Brazil's government began to burn coffee.** It
-was good to drink. It lay in long mounds, sack after sack was emptied onto them, and the fires smoldered
+**In June 1931, on the mudflats beside the port of Santos, Brazil's government began to burn coffee.** At
+first it was the lower-grade coffee; soon good coffee was burning too. It lay in long mounds, sack after
+sack was emptied onto them, and the fires smoldered
 day and night. In 1933 a reporter for *Time* wrote that "day after day, month after month, clouds of oily,
 aromatic smoke billow up from the dumps." By 1944 Brazil had destroyed about 78 million sacks, about as
 much coffee as the whole world drank in three years. **Why would a government pay to destroy the thing its
