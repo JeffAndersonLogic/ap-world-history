@@ -785,166 +785,271 @@ module.exports = {
     "moduleName": "First &amp; 10 Reading",
     "readingEyebrow": "First &amp; 10 Reading",
     "supportHeadings": {
-      "before": "Before You Read",
-      "target": "Reading Target"
+      "before": "The Story to Hold Onto",
+      "target": "Question for Today"
     },
     "showFooter": true,
-    "showFooterNote": true,
+    "showFooterNote": false,
     "headerSubtitle": "Topic 7.4, Economy in the Interwar Period &nbsp;|&nbsp; AP World History: Modern",
-    "titleHtml": "When the Money <em>Stopped</em>",
-    "deck": "Total war left the world's economies exhausted; then, in October 1929, the American stock market crashed and the exhaustion became collapse. Unemployment, business failures, and a global trading system in ruins forced every kind of government to answer the same question: what is the state's job when the economy fails? The era of hands-off government was over. A democracy, a fascist dictatorship, a communist state, and two popular-nationalist governments in Latin America gave four very different answers, and comparing them is exactly what this topic asks of you.",
+    "titleHtml": "Governments Take <em>Charge</em>",
+    "deck": "In 1931 Brazil's government began to burn millions of sacks of its own coffee. Why would a government pay to destroy the thing its country lived on? The answer runs through a world war, a crash and five governments that each decided to take charge of the economy, in very different ways.",
     "skillTags": [
-      "Causation",
       "Comparison",
-      "Argumentation"
+      "Sourcing"
     ],
     "supportCards": {
-      "beforeYouRead": "Hold one similarity and many differences. The similarity is the Key Concept itself: after WWI and the Depression, <strong>every government took a more active role in economic life</strong>. The differences are ideological, track for each response: who controls the economy, who benefits, and what happens to individual rights. The Soviet case gets its own Key Concept; give its human cost special attention.",
-      "readingTarget": "By the end, you should be able to explain why governments intervened after World War I and the onset of the Great Depression, explain how the Soviet Five-Year Plans controlled the economy and what they cost the population, and compare the New Deal, the fascist corporatist economy, and the state-led economies of Brazil and Mexico."
+      "beforeYouRead": "<strong>The war showed that governments could run an economy → the Depression made people demand that they try → five governments took charge, but they differed in what they controlled, who gained and who paid, and whether anyone could say no.</strong> The Soviet Union took control of nearly everything, starting a year before the crash, and millions of people died.",
+      "readingTarget": "How did different governments respond to economic crisis after World War I? What did each one take charge of, who gained and who paid, and who could say no?"
     },
     "vocabulary": [
-      "Great Depression",
+      "Market",
+      "Reparations",
       "Stock Market Crash",
+      "Tariffs",
+      "Great Depression",
       "New Deal",
-      "Social Security Act",
-      "WPA",
-      "Corporatist Economy",
-      "Mussolini",
-      "Five-Year Plans",
+      "Social Security",
+      "Fascism",
+      "Corporatism",
+      "Minimum Wage",
+      "Ejidos",
+      "Nationalization",
+      "Five-Year Plan",
+      "Command Economy",
       "Collectivization",
-      "Holodomor",
-      "Vargas",
-      "Import Substitution",
-      "Cárdenas",
-      "Pemex",
-      "Land Reform"
+      "Kulaks",
+      "Famine"
     ],
     "sections": [
       {
         "number": "1",
-        "label": "Contextualization",
-        "heading": "The Bill Comes Due",
+        "label": "The Puzzle",
+        "heading": "A Country Burns Its Coffee",
         "blocks": [
           {
             "type": "p",
-            "html": "The total war of Topic 7.3 was an economic event as much as a military one. Four years of feeding whole societies into the front left Europe <span class=\"kt\">exhausted</span>, governments buried in debt, currencies inflated, trade networks broken, and recovery propped up by American loans. The world economy of the 1920s was a convalescent leaning on one crutch."
+            "html": "In June 1931, on the mudflats beside the port of Santos, Brazil's government began to burn coffee. There was nothing wrong with most of it. Workers emptied sack after sack onto long mounds, and the fires smoldered day and night. \"Day after day, month after month,\" <em>Time</em> magazine wrote in 1933, \"clouds of oily, aromatic smoke billow up from the dumps.\" By 1944 Brazil had destroyed about 78 million sacks. That was about as much coffee as the whole world drank in three years."
           },
           {
             "type": "p",
-            "html": "In October 1929 the crutch snapped. The <span class=\"kt\">stock market crash</span> in New York triggered the <span class=\"kt\">Great Depression</span>: banks failed, credit vanished, and the disaster traveled outward along every artery of the connected world economy. By 1932, <span class=\"kt\">unemployment</span> reached a quarter of the workforce in the United States and Germany; <span class=\"kt\">business failures</span> spread by the tens of thousands; <span class=\"kt\">global trade collapsed</span> to a fraction of its former volume. Coffee rotted in Brazil while bread lines lengthened in Berlin, the market had failed everywhere at once."
+            "html": "Coffee was what Brazil lived on. In the late 1920s it earned about 70 percent of the money the country made from selling goods abroad. So why would a government pay to destroy it? And why was a government running the coffee business at all?"
           },
           {
             "type": "p",
-            "html": "The crisis ended an era. Through the 19th century, the reigning answer had been laissez-faire, government keeps its hands off the economy. After 1929 that answer was politically dead. The Key Concept states the turn precisely: following World War I and the onset of the Great Depression, <span class=\"kt\">governments began to take a more active role in economic life</span>. The question was no longer <em>whether</em> to intervene. It was <em>how</em>, and the answers split along ideology."
+            "html": "The answer is the story of this topic. In the years after World War I, governments in many countries took a much bigger part in economic life than they had taken in peacetime before. But they did not all do it the same way."
           }
         ],
         "callout": {
-          "label": "AP Thinking, Causation",
-          "raw": "<p>Chain the causes in order: <strong>total war exhausts the world economy → the 1929 crash turns exhaustion into collapse → unemployment, business failures, and collapsing trade discredit hands-off government → states intervene. On the exam, the Depression is both an effect (of WWI's economic damage) and a cause (of intervention everywhere, and, as Topic 7.6 will show, of the next war).</strong></p>"
+          "label": "AP Thinking, Comparison",
+          "raw": "<p><strong>Four questions to ask every government.</strong> You can only compare things when you ask the same questions of each one. As you read, ask four: What went <em>wrong</em>? What did the government <em>take charge</em> of? Who <em>gained</em>, and who <em>paid</em>? And who could <em>say no</em>?</p>"
         }
       },
       {
         "number": "2",
-        "label": "Key Concept",
-        "heading": "Two Answers in the West: The New Deal and the Corporatist Economy",
+        "label": "From War to Crash",
+        "heading": "How the World Economy Broke",
         "blocks": [
           {
             "type": "p",
-            "html": "The first illustrative example is the <span class=\"kt\">New Deal</span>, the democratic answer. Franklin D. Roosevelt's program promised <span class=\"kt\">relief, recovery, reform</span>: the <span class=\"kt\">Social Security Act</span> built a permanent safety net for the old and unemployed; the <span class=\"kt\">Works Progress Administration (WPA)</span> put millions directly on the government payroll, building roads, bridges, schools, even murals and plays. The New Deal did not abolish capitalism or suspend the Constitution; it permanently <span class=\"kt\">expanded government's role inside a democracy</span>, with courts, elections, and unions intact."
+            "html": "Governments had practiced for this. In World War I they took over railways, set prices and decided what factories made (Topic 7.3). The United States government ran the country's railroads from the end of 1917 until 1920. When the war was over, most of these controls were taken off within a few years, and most governments left prices and jobs mainly to the <span class=\"kt\">market</span>, to buyers and sellers. But people had seen what a government could do."
           },
           {
             "type": "p",
-            "html": "Mussolini's Italy gave the authoritarian answer: the <span class=\"kt\">fascist corporatist economy</span>. The state organized <span class=\"kt\">corporations</span>, sector-by-sector bodies partnering government with major industries, to direct production toward nationalist goals. Independent <span class=\"kt\">labor unions were curtailed</span> and absorbed into state syndicates; strikes were banned. Fascist economics pursued <span class=\"kt\">self-sufficiency</span> and national power, rearmament, prestige projects, autarky, and paid for them with <span class=\"kt\">individual rights</span>. Intervention here served the state, not the citizen."
+            "html": "After the war the world's money moved in a circle. American banks lent money to Germany. Germany paid <span class=\"kt\">reparations</span>, payments for war damage, to Britain and France. Britain and France used that money to pay back what they had borrowed from the United States during the war. The whole circle ran on American loans, and by 1928 those loans were already slowing."
+          },
+          {
+            "type": "p",
+            "html": "In October 1929 came the <span class=\"kt\">stock market crash</span>: prices on the New York stock market fell suddenly and very far. People and businesses stopped spending. About 9,000 American banks failed between 1930 and 1933, and many families lost their savings. Loans to other countries dried up. In 1930 the United States raised its <span class=\"kt\">tariffs</span>, taxes on goods from abroad, and other countries raised theirs. By 1933 the value of world trade had fallen by about two-thirds. Economists still argue about how much each of these mattered. Together they made the <span class=\"kt\">Great Depression</span>, the worst economic collapse of the 20th century."
+          },
+          {
+            "type": "p",
+            "html": "In 1933 about one American worker in four had no job. In early 1932 about six million Germans were registered as unemployed. Countries that lived by selling one crop were hit another way: the price of the crop collapsed. In 1929 a pound of Brazilian coffee sold in New York for about 22 cents. In 1931 it sold for about 8. People who had lost jobs, farms and savings wanted someone to act, and they turned to the government."
           }
         ],
         "callout": {
-          "label": "AP Thinking, Comparison",
-          "raw": "<p>Here is your first precise comparison pair. <strong>Similarity: both the New Deal and the corporatist economy put the state deep into economic life, public payrolls, industrial policy, social programs. Difference: the New Deal worked within democratic accountability (elections, courts, unions survived); the corporatist economy dismantled exactly those checks. The difference is not degree of intervention, it is what the intervention served.</strong></p>"
+          "label": "AP Thinking, Cause and Effect",
+          "raw": "<p><strong>Two causes, in order.</strong> Governments took a bigger part in the economy because of the war <em>and</em> the Depression. The war showed that a government could run an economy. The Depression made people demand that it try. A strong answer uses both.</p>"
         }
       },
       {
         "number": "3",
-        "label": "Key Concept",
-        "heading": "The Soviet Five-Year Plans — Control and Its Cost",
+        "label": "The United States",
+        "heading": "The New Deal",
         "blocks": [
           {
             "type": "p",
-            "html": "The Soviet Union gets its own Key Concept, and the wording deserves close reading: the government <span class=\"kt\">controlled the national economy through the Five-Year Plans</span>, often implementing <span class=\"kt\">repressive policies</span>, with <span class=\"kt\">negative repercussions for the population</span>. Stalin's first <span class=\"kt\">Five-Year Plan (1928–1932)</span>, launched even before the Wall Street crash, aimed at <span class=\"kt\">rapid industrialization</span> at any cost: steel mills, dams, tractor factories, entire cities like Magnitogorsk willed into existence by state command."
+            "html": "Franklin Roosevelt became president of the United States in March 1933. Putting people to work, he said that day, should be treated \"as we would treat the emergency of a war,\" and some of his new agencies were copied from wartime ones. His program was called the <span class=\"kt\">New Deal</span>."
           },
           {
             "type": "p",
-            "html": "The cost fell on the countryside. <span class=\"kt\">Forced collectivization</span> seized peasant land and livestock into state farms; <span class=\"kt\">peasant resistance</span>, millions slaughtered their animals rather than surrender them, was answered with deportations to <span class=\"kt\">forced labor</span> camps. Grain quotas stripped villages bare while the state exported food to buy machinery. In Ukraine the result was the <span class=\"kt\">Holodomor</span>: a famine that killed millions in 1932–1933 while the harvests that could have saved them were sold abroad."
+            "html": "It created jobs. More than 2.5 million young men joined the Civilian Conservation Corps, which planted about three billion trees. The Works Progress Administration gave work to about 8.5 million people over eight years, building roads, schools and parks. It tried to raise farm prices, too. In 1933 the government paid cotton farmers to plow up about 10 million acres of growing cotton, and it bought and killed about 6 million young pigs. Brazil was not the only country destroying what its farmers had raised in order to raise its price. And it tried to make life safer. In 1935 a new law protected many workers' right to join a union and to strike, and <span class=\"kt\">Social Security</span> set up pensions for old age."
           },
           {
             "type": "p",
-            "html": "Hold both halves of the truth. The Plans worked, by their own measure: the USSR industrialized in a decade at a speed no market economy had matched, which is why the Soviet model looked attractive to many observers during the capitalist Depression. But the Key Concept's verdict is the one to remember: <span class=\"kt\">state control prioritized output over human well-being</span>, and the population paid."
-          }
-        ],
-        "callout": {
-          "label": "AP Thinking, Argumentation",
-          "raw": "<p>Beware the efficiency trap. <strong>A claim like \"the Five-Year Plans were the most effective Depression response\" needs a definition of effective: fastest industrial growth, yes, but purchased with collectivization, forced labor, and famine. A strong argument states its criteria (growth? rights? human cost?) before ranking the responses. The CED hands you the counterweight: \"repressive policies, with negative repercussions for the population.\"</strong></p>"
-        }
-      },
-      {
-        "number": "4",
-        "label": "Key Concept",
-        "heading": "Brazil, Mexico, and the Comparison Frame",
-        "blocks": [
-          {
-            "type": "p",
-            "html": "The third illustrative example often gets skipped, do not skip it: <span class=\"kt\">governments with strong popular support in Brazil and Mexico</span>. In Brazil, <span class=\"kt\">Getúlio Vargas</span> answered the collapse of coffee prices with a state-led national economy: <span class=\"kt\">state-owned enterprises</span> in steel and oil, and <span class=\"kt\">import substitution industrialization (ISI)</span>, building at home the manufactured goods Brazil had always imported."
+            "html": "Not everyone gained. At first Social Security left out farm workers and household workers, and that shut out about two-thirds of Black workers. Many landowners took the government's cotton money and pushed Black and white sharecroppers off the land."
           },
           {
             "type": "p",
-            "html": "Mexico's intervention delivered the unfinished promises of its Revolution, the one you studied in Topic 7.1. Under <span class=\"kt\">Lázaro Cárdenas</span>, the government carried out sweeping <span class=\"kt\">land reform</span>, distributing tens of millions of acres to villages, finally honoring the demand Zapata had died for. Then in 1938 Cárdenas <span class=\"kt\">nationalized the oil industry</span>, expelling foreign companies and founding <span class=\"kt\">Pemex</span>, a state oil monopoly that made economic sovereignty a matter of national pride. Crowds filled the Zócalo to donate jewelry and chickens toward the compensation payments: intervention with <span class=\"kt\">strong popular support</span>, exactly as the CED says."
-          },
-          {
-            "type": "p",
-            "html": "Now assemble the comparison frame this topic is built for: <span class=\"kt\">four answers to one crisis</span>, democratic (New Deal), fascist (corporatist economy), communist (Five-Year Plans), and popular-nationalist (Brazil and Mexico). The similarity is universal: a more active state. The differences are ideological: who controls, who benefits, what happens to rights. And keep the thread for Topic 7.6, the Depression's despair is fuel for the extremism that causes the next war."
+            "html": "But people could say no. The Supreme Court struck down two of the New Deal's biggest laws, in 1935 and 1936. Voters could remove Roosevelt; in 1936 they reelected him by a huge margin. The New Deal helped millions of people, but it did not end the Depression. In 1938 about 19 percent of workers were still out of work."
           }
         ],
         "callout": {
           "label": "AP Thinking, Comparison",
-          "raw": "<p>The CED's illustrative examples ARE the comparison set, use them by name. <strong>One sentence each on the New Deal, the fascist corporatist economy, and Brazil/Mexico, plus the Soviet Key Concept, gives you four ideologically distinct data points for the same phenomenon: government taking a more active role in economic life. That is a ready-made continuity-and-comparison paragraph for the Unit 7 essay.</strong></p>"
+          "raw": "<p><strong>Fill in the first row.</strong> Went wrong: the crash, failed banks, no jobs. Took charge of: jobs, farm prices, old-age pensions. Now finish it yourself: who gained, who paid, and who could say no? Keep the same four questions for the next country.</p>"
+        }
+      },
+      {
+        "number": "4",
+        "label": "Italy",
+        "heading": "The Fascist Corporatist Economy",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "In Italy, Benito Mussolini and his Fascist Party had been in power since 1922, long before the crash. <span class=\"kt\">Fascism</span> put the nation and its leader above the rights of any person. By the end of 1926 every other party was banned."
+          },
+          {
+            "type": "p",
+            "html": "The Fascists promised to end the fight between owners and workers. Their plan was called <span class=\"kt\">corporatism</span>: in each part of the economy, owners and workers would sit together in one body, called a corporation, with the state in charge. In 1926 the government banned strikes and independent unions. In 1934 it set up 22 corporations. On paper, both sides had a voice."
+          },
+          {
+            "type": "p",
+            "html": "In practice, the corporations had little real power over big companies, and owners stayed in control of them. Workers had no union of their own and no right to strike, and their pay was cut in 1927, 1930 and 1934. When the Depression broke Italy's biggest banks, the government went further. In 1933 it created a state company called IRI to take over the businesses those banks had owned. By the late 1930s the state controlled about four-fifths of Italy's shipbuilding and nearly half of its steel."
+          },
+          {
+            "type": "p",
+            "html": "No court and no election could stop Mussolini. The king had the power to dismiss him, and did not use it until 1943."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Comparison",
+          "raw": "<p><strong>On paper, and in practice.</strong> A government's own description of its plan is not proof of how the plan worked. Roosevelt's America and Mussolini's Italy both set up new bodies to manage the economy. To compare them, look past the names and ask who could strike, who could sue, and who could vote.</p>"
+        }
+      },
+      {
+        "number": "5",
+        "label": "Brazil and Mexico",
+        "heading": "Governments the Crowds Cheered",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "Now back to the coffee. In 1930, as coffee prices fell, Getúlio Vargas took power in Brazil in an armed revolt. His government bought coffee that no one else would buy and burned it. With less coffee for sale, the price should stop falling. Most of the money came from a new tax on coffee sold abroad. The burning may have slowed the fall, but it did not bring the old price back, and Colombia and other growers sold more."
+          },
+          {
+            "type": "p",
+            "html": "Vargas also reached out to workers in the cities. He gave them labor laws and, in 1940, a <span class=\"kt\">minimum wage</span>, the lowest pay an employer was allowed to give, and many of them cheered him. In return, the state ran the unions. In 1937 Vargas closed congress, banned political parties and made himself dictator, and strikes became illegal. Farm workers, the people who grew the coffee, gained very little."
+          },
+          {
+            "type": "p",
+            "html": "Mexico's trouble was older than the crash. A few owners held much of the best land, and foreign companies owned most of the oil. The Constitution of 1917, written during the revolution (Topic 7.1), said the nation could take back both. Lázaro Cárdenas, president from 1934 to 1940, used it. He gave out about 44 million acres, more than twice as much as all the presidents before him put together. Most of it became <span class=\"kt\">ejidos</span>, land held by a village community."
+          },
+          {
+            "type": "p",
+            "html": "In 1938 the foreign oil companies refused to obey a ruling by Mexico's Supreme Court about workers' pay. On 18 March Cárdenas went on the radio and told the country that the nation was taking over their property. This is <span class=\"kt\">nationalization</span>. \"I ask the entire Nation,\" he said, \"for moral and material support.\" Huge crowds came out for him, and women lined up to give jewelry, and even chickens, to help pay the companies. Mexico later did pay them."
+          },
+          {
+            "type": "p",
+            "html": "Cárdenas brought workers' and farmers' groups into the ruling party, which tied them to the government, and that party went on to win every presidential election until 2000. But when his term ended in 1940, he left office."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Sourcing",
+          "raw": "<p><strong>Who is the speaker talking to?</strong> Cárdenas spoke on the radio, to the whole country. He needed ordinary Mexicans behind him, because powerful companies and their governments were against him. That is why his <em>audience</em> matters: it shows what he needed. It is also a limit. A speech made to win support tells you his side, and not what the companies would say.</p>"
+        }
+      },
+      {
+        "number": "6",
+        "label": "The Soviet Union",
+        "heading": "The Five-Year Plans",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "The Soviet Union was not answering the crash. Its first <span class=\"kt\">Five-Year Plan</span> began on 1 October 1928, a full year before the stock market fell. Its leaders feared something else. Theirs was a poor country of farmers, ruled by a Communist government, among richer capitalist countries, and its cities were short of grain. \"Either we do this,\" Joseph Stalin told leaders of the Communist Party in November 1928, \"or we shall be forced to the wall.\" He meant that the country had to catch up with the richest countries, fast."
+          },
+          {
+            "type": "p",
+            "html": "The other governments in this topic steered an economy that was mostly in private hands. The Soviet government ran the whole thing. In a <span class=\"kt\">command economy</span>, the government decides what is made, how much, and at what price. Planners in Moscow set targets for steel, coal and electric power. New cities rose around new steel mills. At Magnitogorsk the first workers lived in tents. By official figures, steel output grew from about 4 million tons in 1928 to nearly 18 million in 1937, though many targets were missed. The government claimed that it had ended unemployment."
+          },
+          {
+            "type": "p",
+            "html": "The people paid for it. The state needed grain to feed the new cities and to sell abroad for foreign machines. So it forced peasants to give up their land and animals and join large farms controlled by the state. This was <span class=\"kt\">collectivization</span>. In 1929 about 4 percent of peasant households were in collective farms. By 1936 it was more than 90 percent. Peasants who fought back, or who were simply called <span class=\"kt\">kulaks</span> (rich peasants), were arrested, and about 1.8 million people were sent away to distant, empty regions in 1930 and 1931."
+          },
+          {
+            "type": "p",
+            "html": "Groups of activists searched homes and poked the ground with metal rods to find hidden grain. A law of August 1932 said that a person who took grain from a collective farm could be shot. The state kept taking grain, and kept selling some of it abroad, while people starved. In the <span class=\"kt\">famine</span> of the early 1930s at least 5 million people died of hunger and the diseases that came with it. Ukraine and Kazakhstan suffered worst. The government's own policies caused it. Topic 7.8 returns to this famine and to the question of what the government intended."
+          },
+          {
+            "type": "p",
+            "html": "Workers in the cities paid too. Bread was rationed until 1935, and their pay bought less than before. More than 100,000 prisoners were made to dig a canal to the White Sea, and thousands of them died. Who could say no? No one could do it safely. There was one party, and there were no free elections, no independent unions, no free newspapers, and no court that could stop the plan."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Comparison",
+          "raw": "<p><strong>A difference in kind.</strong> Every government in this topic took a bigger part in the economy. Only one took control of nearly all of it. Do not write that the Soviet Union \"did the same thing, but more.\" Say what was different: who owned the farms and factories, and what happened to people who objected.</p>"
+        }
+      },
+      {
+        "number": "7",
+        "label": "The Comparison",
+        "heading": "Who Could Say No?",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "So why would a government burn its own country's coffee? Because the world economy had broken, people wanted someone to act, and the war had shown that a government could. That part of the story is the same in many countries."
+          },
+          {
+            "type": "p",
+            "html": "The differences are what this topic asks you to explain. Roosevelt's government paid people to work and to grow less. Mussolini's put owners and workers under the state and left the owners in charge. Vargas and Cárdenas won cheering crowds with wages and land, but Vargas ruled as a dictator, and Cárdenas went home when his term was over. Stalin's government took control of nearly everything."
+          },
+          {
+            "type": "p",
+            "html": "And in each place, something different happened when the plan hurt people. In the United States, a court could stop a law and voters could remove a president. In the Soviet Union, the plan went on while millions starved."
+          },
+          {
+            "type": "p",
+            "html": "Governments took charge at home. But most people in Africa, and many in Asia, lived under someone else's government. What happened when they asked for a say? That is Topic 7.5."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Comparison",
+          "raw": "<p><strong>From a list to a comparison.</strong> \"The United States had the New Deal and the Soviet Union had Five-Year Plans\" is a list. A comparison names one similarity, one difference, and a <em>reason</em> for the difference. Try the fourth question: how did it matter whether anyone could say no?</p>"
         }
       }
     ],
-    "takeaway": "After World War I exhausted the world's economies, the <strong>1929 crash</strong> brought the <strong>Great Depression</strong>, unemployment, business failures, collapsing global trade, and ended the era of hands-off government: <strong>governments began to take a more active role in economic life</strong>. The answers split by ideology. The <strong>New Deal</strong> (Social Security, WPA) expanded the state inside American democracy. <strong>Mussolini's fascist corporatist economy</strong> fused state and industry while curtailing unions and rights. <strong>Stalin's Five-Year Plans</strong> put the whole Soviet economy under state command, rapid industrialization bought with forced collectivization, forced labor, and the <strong>Holodomor</strong> famine: repressive policies with negative repercussions for the population. And in Latin America, <strong>Vargas's Brazil</strong> (state enterprises, ISI) and <strong>Cárdenas's Mexico</strong> (land reform, the 1938 oil nationalization that created Pemex) built state-led economies with strong popular support. One crisis, four answers, same intervention, different ideologies, very different human costs.",
+    "takeaway": "World War I showed that <strong>governments could run an economy</strong>, and the <strong>Great Depression</strong> made people demand that they try. In the United States, the <strong>New Deal</strong> paid for jobs, farm prices and pensions, and courts and voters could say no. Italy's <strong>fascist corporatist economy</strong> put owners and workers under the state, banned strikes and left owners in control. In Brazil, Vargas burned coffee and gave city workers a minimum wage, then ruled as a dictator. In Mexico, Cárdenas gave out land and <strong>nationalized</strong> foreign oil, then left when his term ended. The Soviet Union's <strong>Five-Year Plans</strong>, begun in 1928, before the crash, put nearly the whole economy under the state, and <strong>collectivization</strong> and grain seizures led to a famine that killed at least 5 million people. Compare them by asking who gained, who paid, and who could say no.",
     "checkBadge": "Check Your Thinking",
-    "checkTitle": "Three Questions, Three AP Skills",
+    "checkTitle": "Three Questions, Five Governments",
     "questions": [
       {
-        "num": "1",
-        "skill": "Causation",
-        "text": "Explain why governments took a more active role in economic life after World War I and the onset of the Great Depression. Your answer should trace the chain: how did the war and then the crash discredit hands-off government? Use at least two specific effects of the Depression as evidence.",
-        "placeholder": "Total war left economies... Then the 1929 crash... As a result, governments..."
+        "num": "01",
+        "skill": "Cause and Effect",
+        "text": "Explain why governments took a bigger part in economic life after World War I. Use BOTH causes, the war and the Great Depression, and give ONE specific example of something a government took charge of.",
+        "placeholder": "The war mattered because... The Great Depression mattered because... One example is..."
       },
       {
-        "num": "2",
+        "num": "02",
         "skill": "Comparison",
-        "text": "Compare the New Deal and the Soviet Five-Year Plans as government responses to economic crisis. Identify one meaningful similarity and one meaningful difference, and make sure your difference addresses the repercussions for each population, not just the policies.",
-        "placeholder": "Both responses... However, they differed because... For the population, this meant..."
+        "text": "Choose TWO of the five governments. Explain ONE way their responses were similar and ONE way they were different. Use a specific detail from each country.",
+        "placeholder": "I chose... and... They were similar because both... They were different because..., while..."
       },
       {
-        "num": "3",
-        "skill": "Argumentation",
-        "text": "Write a one-sentence claim answering this question: Did government intervention in the interwar economy do more to strengthen states or to serve their populations? Then support your claim with one specific piece of evidence from any of the responses you studied (New Deal, fascist corporatist economy, Five-Year Plans, Brazil, or Mexico).",
-        "placeholder": "State your one-sentence claim, then provide one specific piece of evidence..."
+        "num": "03",
+        "skill": "Sourcing",
+        "text": "Stalin's words \"Either we do this, or we shall be forced to the wall\" are from November 1928. Use the date to explain why the first Five-Year Plan was NOT a response to the stock market crash. Then explain what problem Stalin said it would solve.",
+        "placeholder": "The date matters because... The problem he was trying to solve was..."
       }
     ],
-    "builderBody": "Build a prompt to share your thinking with your AI Coach. The coach will give you feedback on your historical reasoning, suggest stronger evidence, and push your analysis deeper.",
     "submitNote": "Organize your thinking here, submit your final work in Canvas.",
-    "footerNote": "Topic 7.4, Economy in the Interwar Period",
+    "footerNote": "",
     "navPrev": {
       "href": "#",
-      "label": "← Map &amp; Geography"
+      "label": "&#8592; Map &amp; Geography"
     },
     "navNext": {
       "href": "#",
-      "label": "Content Delivery →"
+      "label": "Content Delivery &#8594;"
     },
     "lessonFile": "",
-    "padQuestionNumbers": false,
+    "padQuestionNumbers": true
   },
   "7.5": {
     "topicKey": "7.5",
