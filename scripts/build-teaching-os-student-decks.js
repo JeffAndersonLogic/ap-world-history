@@ -417,6 +417,15 @@ const DECKS = [
     backUrl: 'lesson-7-2-causes-wwi.html#lecture'
   },
   {
+    key: '7.3',
+    sources: [
+      'teacher/data/topic-7-3-teaching-base.js',
+      'teacher/data/topic-7-3-presentation-assets.js'
+    ],
+    student: 'assets/data/presentations/topic-7-3-student.js',
+    backUrl: 'lesson-7-3-conducting-wwi.html#lecture'
+  },
+  {
     // Combined lesson: Topics 7.1 and 7.2 (docs/claude/combined-lessons.md).
     key: '7.12',
     sources: [
@@ -670,7 +679,8 @@ function buildDeck(deck) {
     '6.7': topic31Slides,
     '6.8': topic31Slides,
     '7.1': topic31Slides,
-    '7.2': topic31Slides
+    '7.2': topic31Slides,
+    '7.3': topic31Slides
   };
   return {
     meta: {
