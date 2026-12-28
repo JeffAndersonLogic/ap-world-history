@@ -33,7 +33,7 @@ model answers (AndersonLogic-OS); **Pic** the new recreations.
 | After the war the British Empire reached its largest size, about a quarter of the world's land | LD, Deck | About 35.5 million square km in 1920 (Taagepera's figures, as reported). No exact year or percentage is given. | NARROWED |
 | During the war governments ran railways, set prices and rationed food | F10, LD, Deck | British railways taken over 4 August 1914; US railroads, December 1917; Austrian bread cards, April 1915 (habsburger.net); British rationing 1918 (IWM). | VERIFIED |
 | US lending abroad, above all to Germany, slowed before the crash of October 1929 | F10, Deck | US State Department, "The Dawes Plan": American loans "had helped prop up the German economy until 1928; when these loans dried up, Germany's economy floundered." | VERIFIED |
-| The crash did not cause the Depression alone; about 9,000 American banks failed or closed, 1930 to 1933 | F10, LD, Deck | Federal Reserve History, "Stock Market Crash of 1929"; encyclopedia.com, "Banking Panics": "More than nine thousand banks failed". Some reopened, so "failed or closed". | VERIFIED |
+| The crash did not cause the Depression alone; the US downturn began in August 1929; about 9,000 American banks closed, 1930 to 1933, some only for a time | F10, LD, Deck | Federal Reserve History, "Stock Market Crash of 1929"; encyclopedia.com, "Banking Panics": "More than nine thousand banks failed". Federal Reserve History, "The Great Depression": "began in August 1929". Federal Reserve Bulletin, 1937: 9,096 suspensions, some temporary, so "closed". | NARROWED |
 | World trade fell by about two-thirds in value, 1929 to 1933 | F10, LD, Deck | Kindleberger's chart: almost $3 billion a month in January 1929 to just over $1 billion in March 1933. WTO, *World Trade Report 2007*: 60 per cent in dollar terms by 1932, nearly one third in real terms. "In value" is always printed. | NARROWED |
 | Unemployment: about one worker in four in the United States (1933); about six million people in Germany (early 1932) | F10, LD, Deck | National Archives, *Prologue*: "a 25-percent unemployment rate"; Hansard, 27 April 1933: 6,034,100 registered at the end of March 1932. | VERIFIED |
 | Rice in Burma fell by about half in a year; coffee in Brazil from about 22 cents a pound to under 9 | F10, LD, Deck | Rangoon rice, 382.8 rupees per 100 baskets (June 1930) to 175.0 (June 1931), Ian Brown, *A Colonial Economy in Crisis*; coffee 22.5 to 8 cents, 1929 to 1931 (Pendergrast); *Time*, 13 March 1933: Santos coffee "in 1931 not quite 9¢". The sources differ, so "under 9". | NARROWED |
@@ -169,3 +169,13 @@ Found while Topic 7.4 was built and reviewed on its own; the wording matches the
 | Coffee fell from about 22 cents a pound "to about 8" (First & 10, slide on the crash, its notes) | "to under 9" | Pendergrast says 8 cents; *Time*, 13 March 1933, says "in 1931 not quite 9¢" |
 | Photo caption, 1937: "the year he took over the railways" | "the year his government took full control of the national railways, which it had partly owned" | The Mexican state had held a majority share since 1908 |
 | Soviet poster caption: the Social Democrats, "a rival party" | "socialist parties in other countries that opposed the Communists" | The poster (Roze, 1930) points abroad; the Soviet Union had one legal party |
+
+### Corrections after shipping, 2026-12-28 (Jeff: "Yes publish and fix errors")
+
+Three wordings that ChatGPT's outside review caught in the individual Topic 7.4 and that this lesson shared.
+
+| Was | Now | Source |
+|---|---|---|
+| The crash "started a slide" (slide 8, "How a crash became a depression"; First & 10; lecture card) | The US economy began to shrink in August 1929 and the crash made it worse; the slide is "How a downturn became a depression". The slide 9 notes add that Brazil's coffee price was falling before the crash | Federal Reserve History, "The Great Depression"; *Time*, "Coffee Crisis", 21 October 1929 |
+| About 9,000 American banks "failed" | "closed", some only for a time | Federal Reserve Bulletin, 1937 |
+| "After banks and companies failed, the state also bought into industry" (Italy, slide notes) | The biggest banks nearly failed; the state rescued them and took over the companies they had owned, 1933 | See the IRI rows of `docs/TOPIC-7-4-CLAIM-LEDGER.md` |

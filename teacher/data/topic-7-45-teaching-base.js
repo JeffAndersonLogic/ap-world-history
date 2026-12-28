@@ -67,8 +67,8 @@ window.BEHISTORICAL_TEACHING = {
         "title": "The crash, 1929",
         "kc": "KC-6.3.I.B",
         "points": [
-          "American loans to Germany slow; Wall Street, October 1929",
-          "About 9,000 banks; trade down by about two-thirds in value",
+          "American loans to Germany slow; US downturn from August 1929; Wall Street, October",
+          "About 9,000 banks close; trade down by about two-thirds in value",
           "One worker in four in the US; six million people in Germany",
           "Rice in Burma, coffee in Brazil"
         ]
@@ -328,7 +328,7 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       "id": "crash",
-      "label": "How a crash became a depression.",
+      "label": "How a downturn became a depression.",
       "minutes": 2,
       "slide": 8,
       "range": "24-26",
@@ -342,7 +342,7 @@ window.BEHISTORICAL_TEACHING = {
       "slide": 9,
       "range": "26-27",
       "teacher": "Unemployment in rich countries",
-      "students": "How did a crash in New York reach a rice farmer in Burma?"
+      "students": "How did trouble in New York and Berlin reach a rice farmer in Burma?"
     },
     {
       "id": "boil",
@@ -817,8 +817,8 @@ window.BEHISTORICAL_TEACHING = {
       "kind": "cause-chain",
       "eyebrow": "II · The Crash, 1929",
       "kc": "KC-6.3.I.B",
-      "title": "How a crash became a depression.",
-      "footer": "The crash on **Wall Street** started a slide. It did not cause the Great Depression alone.",
+      "title": "How a downturn became a depression.",
+      "footer": "The US economy was **already shrinking** when Wall Street crashed. The crash made it worse.",
       "template": {
         "steps": [
           {
@@ -826,13 +826,13 @@ window.BEHISTORICAL_TEACHING = {
             "text": "American banks lend less abroad, above all to Germany"
           },
           {
-            "label": "October 1929",
-            "text": "Prices collapse on the New York stock market"
+            "label": "1929",
+            "text": "The US economy starts to shrink in August. In October the New York stock market crashes"
           },
           {
-            "label": "Banks fail",
+            "label": "Banks close",
             "key": true,
-            "text": "About 9,000 American banks fail or close, and lending dries up"
+            "text": "About 9,000 American banks close, some only for a time, and lending dries up"
           },
           {
             "label": "Trade shrinks",
@@ -854,14 +854,14 @@ window.BEHISTORICAL_TEACHING = {
         "minutes": 2,
         "keys": [
           "Loans to Germany slowed first",
-          "October 1929: prices collapse",
-          "About 9,000 US banks failed or closed",
+          "August 1929: US downturn. October: crash",
+          "About 9,000 US banks closed, some for a time",
           "World trade: down two-thirds in value",
           "Too big for one family or bank"
         ],
         "land": [
-          "Tell it as a chain, one link at a time. After the war, American banks had lent heavily abroad, above all to Germany. In 1928 that lending slowed. In October 1929 prices on the New York stock market collapsed.",
-          "What followed was worse than the crash. Between 1930 and 1933 about 9,000 American banks failed or closed. Loans dried up. Countries put taxes on each other's goods to protect their own makers, which cut trade further. Between 1929 and 1933 the value of world trade fell by about two-thirds.",
+          "Tell it as a chain, one link at a time. After the war, American banks had lent heavily abroad, above all to Germany. In 1928 that lending slowed. The United States economy itself began to shrink in August 1929. In October prices on the New York stock market collapsed, and that made things worse.",
+          "What followed was worse than the crash. Between 1930 and 1933 about 9,000 American banks closed their doors. Some opened again later, but many families lost savings. Loans dried up. Countries put taxes on each other's goods to protect their own makers, which cut trade further. Between 1929 and 1933 the value of world trade fell by about two-thirds.",
           "In the United States about one worker in four had no job in 1933. In Germany about six million people were out of work in early 1932."
         ],
         "ask": "Which link in this chain could one bank or one family have stopped?",
@@ -905,11 +905,11 @@ window.BEHISTORICAL_TEACHING = {
           "The world economy of Unit 6 breaks"
         ],
         "land": [
-          "Unit 6 tied the world together: factories in one place, coffee, rice, silk and rubber in another. So when buyers in New York and Berlin stopped buying, prices fell for farmers in Brazil and Burma.",
+          "Unit 6 tied the world together: factories in one place, coffee, rice, silk and rubber in another. So when buyers in New York and Berlin stopped buying, prices fell for farmers in Brazil and Burma. In Brazil the price of coffee was already falling before the crash, because there was more coffee than anyone would buy.",
           "Burma was ruled by Britain. A farmer there got half as much for the same rice, while at first his taxes and debts did not fall with the price. A rebellion broke out in Burma in December 1930, and from 1931 the government began to cut tax rates.",
           "Leave Japan for section V: silk sales to America collapsed, and that is where the crisis meets the map."
         ],
-        "ask": "How did a crash in New York reach a rice farmer in Burma?",
+        "ask": "How did trouble in New York and Berlin reach a rice farmer in Burma?",
         "listenFor": "Buyers had less money, so the price of what the farmer sold fell."
       }
     },
@@ -1057,7 +1057,7 @@ window.BEHISTORICAL_TEACHING = {
         "land": [
           "Italy's fascist government began before the crash: Mussolini had been in power since 1922, and strikes and independent unions were banned in 1926. In 1934 the state set up 22 corporations. A corporation here is not a company. It is an official body that joined the owners and the workers of one industry under the state.",
           "On paper both sides had a seat. In practice workers had lost the two tools that gave them power: their own unions and the strike.",
-          "After banks and companies failed, the state also bought into industry. By the late 1930s it controlled most of Italy's shipbuilding and nearly half its steel."
+          "When Italy's biggest banks nearly failed, the state rescued them and, in 1933, took over the companies they had owned. By the late 1930s it controlled most of Italy's shipbuilding and nearly half its steel."
         ],
         "ask": "If both sides had a seat, why did workers have so little power?",
         "listenFor": "They could not strike or have their own union, so they had no way to make the other side listen.",

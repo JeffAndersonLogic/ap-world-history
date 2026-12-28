@@ -154,8 +154,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
     {
       "kind": "cause-chain",
       "eyebrow": "II · The Crash, 1929",
-      "title": "How a crash became a depression.",
-      "footer": "The crash on **Wall Street** started a slide. It did not cause the Great Depression alone.",
+      "title": "How a downturn became a depression.",
+      "footer": "The US economy was **already shrinking** when Wall Street crashed. The crash made it worse.",
       "kc": "KC-6.3.I.B",
       "template": {
         "steps": [
@@ -164,13 +164,13 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "text": "American banks lend less abroad, above all to Germany"
           },
           {
-            "label": "October 1929",
-            "text": "Prices collapse on the New York stock market"
+            "label": "1929",
+            "text": "The US economy starts to shrink in August. In October the New York stock market crashes"
           },
           {
-            "label": "Banks fail",
+            "label": "Banks close",
             "key": true,
-            "text": "About 9,000 American banks fail or close, and lending dries up"
+            "text": "About 9,000 American banks close, some only for a time, and lending dries up"
           },
           {
             "label": "Trade shrinks",

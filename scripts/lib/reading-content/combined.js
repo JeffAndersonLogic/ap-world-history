@@ -1601,7 +1601,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "Then came the <span class=\"kt\">Great Depression</span>, the worst economic crisis of the century. In the 1920s American banks and investors had lent heavily abroad, above all to Germany. The lending slowed, and in October 1929 prices on the New York stock market collapsed. The crash was only the start. Over the next few years about 9,000 American banks failed. Loans dried up. Countries put taxes on each other's goods to protect their own factories, which left everyone selling less."
+            "html": "Then came the <span class=\"kt\">Great Depression</span>, the worst economic crisis of the century. In the 1920s American banks and investors had lent heavily abroad, above all to Germany. The lending slowed, and in August 1929 the United States economy began to shrink. In October prices on the New York stock market collapsed, and things got much worse. Over the next few years about 9,000 American banks closed. Some opened again, but many families lost savings. Loans dried up. Countries put taxes on each other's goods to protect their own factories, which left everyone selling less."
           },
           {
             "type": "p",

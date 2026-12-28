@@ -92,9 +92,9 @@ complete political independence." A year later a French army marched into Damasc
 
 **II. The crash, 1929.** During the war, governments had run railways, set prices and rationed food.
 After it, many handed the controls back, but people had now seen what a government could do. Then came the worst economic crisis of the century. Banks in
-the United States had lent heavily abroad, above all to Germany. The lending slowed, and in October
-1929 prices on the New York stock market collapsed. What followed was worse than the crash: about
-9,000 American banks failed or closed, loans dried up, and countries put taxes on each other's goods.
+the United States had lent heavily abroad, above all to Germany. The lending slowed, and in August 1929
+the United States economy began to shrink. In October prices on the New York stock market collapsed, and
+things got much worse: about 9,000 American banks closed (some only for a time), loans dried up, and countries put taxes on each other's goods.
 Between 1929 and 1933 the value of world trade fell by about two-thirds. About one worker in four was
 out of work in the United States; in Germany about six million people were. In Burma the price of rice
 fell by about half in a year. In Brazil coffee fell from about 22 cents a pound to under 9. A crisis on this

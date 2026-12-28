@@ -149,7 +149,7 @@ window.BEHISTORICAL_LESSON = {
         title: "The Crash, 1929",
         bullets: [
           "In the war, governments had **run railways, set prices and rationed food**. When peace came, many handed the controls back, but people had now seen what a government could do.",
-          "American loans to Europe slowed, New York stock prices collapsed in **October 1929**, and about 9,000 American banks failed in the years that followed. Countries taxed each other's goods, and the **value of world trade fell by about two-thirds**.",
+          "American loans to Europe slowed, and the United States economy began to shrink in August 1929. New York stock prices collapsed in **October 1929**, and about 9,000 American banks closed in the years that followed, some only for a time. Countries taxed each other's goods, and the **value of world trade fell by about two-thirds**.",
           "It reached everyone who sold to the world: about one American worker in four had no job, about six million Germans were out of work, and the price of **rice in Burma** fell by about half in a year.",
           "People turned to their governments. That pushed governments much further into a **more active role** in the economy."
         ],
