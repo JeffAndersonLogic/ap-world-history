@@ -1605,7 +1605,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "It spread because the world was tied together by trade. Between 1929 and 1933 the value of world trade fell by about two-thirds. In the United States about one worker in four had no job. In Germany about six million people were out of work. Farmers who grew crops to sell abroad were hit just as hard: in Burma the price of rice fell by about half in a year, and coffee from Brazil fell from about 22 cents a pound to about 8."
+            "html": "It spread because the world was tied together by trade. Between 1929 and 1933 the value of world trade fell by about two-thirds. In the United States about one worker in four had no job. In Germany about six million people were out of work. Farmers who grew crops to sell abroad were hit just as hard: in Burma the price of rice fell by about half in a year, and coffee from Brazil fell from about 22 cents a pound to under 9."
           },
           {
             "type": "p",

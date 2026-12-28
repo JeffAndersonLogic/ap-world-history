@@ -97,7 +97,7 @@ the United States had lent heavily abroad, above all to Germany. The lending slo
 9,000 American banks failed or closed, loans dried up, and countries put taxes on each other's goods.
 Between 1929 and 1933 the value of world trade fell by about two-thirds. About one worker in four was
 out of work in the United States; in Germany about six million people were. In Burma the price of rice
-fell by about half in a year. In Brazil coffee fell from about 22 cents a pound to 8. A crisis on this
+fell by about half in a year. In Brazil coffee fell from about 22 cents a pound to under 9. A crisis on this
 scale was too big for any family, factory or bank to fix alone. People looked to their governments.
 
 **III. Governments take charge.** They did not all do the same thing.

@@ -171,7 +171,7 @@ window.BEHISTORICAL_LESSON = {
         ],
         image: {
           title: "Lázaro Cárdenas, 1937",
-          caption: "Mexico's president, Lázaro Cárdenas, in the dark suit and tie, among villagers beside a train in 1937, the year he took over the railways. The oil followed in 1938.",
+          caption: "Mexico's president, Lázaro Cárdenas, in the dark suit and tie, among villagers beside a train in 1937, the year his government took full control of the national railways, which it had partly owned. The oil followed in 1938.",
           url: "../assets/images/commons/lazaro-cardenas-nacionaliza-ferrocarriles-1937-f41107.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:Lazaro_Cardenas_nacionaliza_ferrocarriles_1937.jpg"
         }

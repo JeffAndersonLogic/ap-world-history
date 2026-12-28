@@ -36,7 +36,7 @@ model answers (AndersonLogic-OS); **Pic** the new recreations.
 | The crash did not cause the Depression alone; about 9,000 American banks failed or closed, 1930 to 1933 | F10, LD, Deck | Federal Reserve History, "Stock Market Crash of 1929"; encyclopedia.com, "Banking Panics": "More than nine thousand banks failed". Some reopened, so "failed or closed". | VERIFIED |
 | World trade fell by about two-thirds in value, 1929 to 1933 | F10, LD, Deck | Kindleberger's chart: almost $3 billion a month in January 1929 to just over $1 billion in March 1933. WTO, *World Trade Report 2007*: 60 per cent in dollar terms by 1932, nearly one third in real terms. "In value" is always printed. | NARROWED |
 | Unemployment: about one worker in four in the United States (1933); about six million people in Germany (early 1932) | F10, LD, Deck | National Archives, *Prologue*: "a 25-percent unemployment rate"; Hansard, 27 April 1933: 6,034,100 registered at the end of March 1932. | VERIFIED |
-| Rice in Burma fell by about half in a year; coffee in Brazil from about 22 cents a pound to 8 | F10, LD, Deck | Rangoon rice, 382.8 rupees per 100 baskets (June 1930) to 175.0 (June 1931), Ian Brown, *A Colonial Economy in Crisis*; coffee 22.5 to 8 cents, 1929 to 1931. | VERIFIED |
+| Rice in Burma fell by about half in a year; coffee in Brazil from about 22 cents a pound to under 9 | F10, LD, Deck | Rangoon rice, 382.8 rupees per 100 baskets (June 1930) to 175.0 (June 1931), Ian Brown, *A Colonial Economy in Crisis*; coffee 22.5 to 8 cents, 1929 to 1931 (Pendergrast); *Time*, 13 March 1933: Santos coffee "in 1931 not quite 9¢". The sources differ, so "under 9". | NARROWED |
 | New Deal from 1933: jobs, roads, dams, schools, bank rules; Social Security Act, 14 August 1935 | F10, LD, Deck, RC | National Archives, milestone documents; NPS on the WPA (8.5 million is a total over eight years and is only ever printed as one). | VERIFIED |
 | Social Security's pensions at first left out farm and domestic workers, about two-thirds of Black workers | F10, Deck | Larry DeWitt, *Social Security Bulletin* 70:4: about 65 per cent, and 27 per cent of white workers. No motive is stated. | VERIFIED |
 | The New Deal did not end the Depression; unemployment stayed high until the next war | F10, Deck, RC | Federal Reserve History, "The Great Depression": "beginning in 1929 and ending during World War II." | VERIFIED |
@@ -159,3 +159,13 @@ against sources and hold.
    wording stands. Row added above.
 
 The loop is closed: 31, 16, 11 and then 1 defect.
+
+### Corrections after shipping, 2026-12-27 (Jeff: "Yes, fix the three errors in the combined lesson")
+
+Found while Topic 7.4 was built and reviewed on its own; the wording matches the one checked there.
+
+| Was | Now | Source |
+|---|---|---|
+| Coffee fell from about 22 cents a pound "to about 8" (First & 10, slide on the crash, its notes) | "to under 9" | Pendergrast says 8 cents; *Time*, 13 March 1933, says "in 1931 not quite 9¢" |
+| Photo caption, 1937: "the year he took over the railways" | "the year his government took full control of the national railways, which it had partly owned" | The Mexican state had held a majority share since 1908 |
+| Soviet poster caption: the Social Democrats, "a rival party" | "socialist parties in other countries that opposed the Communists" | The poster (Roze, 1930) points abroad; the Soviet Union had one legal party |

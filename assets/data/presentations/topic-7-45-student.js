@@ -205,7 +205,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "label": "Brazil",
             "change": "Coffee crashes",
-            "connection": "From about **22 cents** a pound to **8**, 1929 to 1931."
+            "connection": "From about **22 cents** a pound to under **9**, 1929 to 1931."
           },
           {
             "label": "Burma, a British colony",
