@@ -305,15 +305,17 @@ exactly `Historical Reconstruction - AI Generated` and never appear in the Evide
 needs one, in this order: (1) a picture already verified in the repo; (2) a real historical
 object, painting or map from Wikimedia Commons, staged and verified with
 `scripts/source-evidence-images.js` and read against its caption with `--describe`;
-(3) **if an image generator is available to the session**, an AI reconstruction generated from
-a prompt written to the standard in `docs/TOPIC-4-1-IMAGE-PROMPTS.md`, checked by eye against its
-"check before use" list, saved to `assets/images/topics/X-Y/`, and labeled
-`Historical Reconstruction - AI Generated`. Any generator counts (Jeff, 2026-12-14): a Gemini key
-in `GEMINI_API_KEY`, or the Canva connector's image generation, which made the AI pictures in the
-recent Unit 6 builds (it allows about one image every few minutes and refuses weapon wording). Record the
-generator in `docs/TOPIC-X-Y-IMAGE-PROMPTS.md`, and trim or paint out any generator mark the
-same way on every picture. With no generator at all, AI pictures are skipped, the prompts are
-saved to that file, and the report says so. A real object outranks
+(3) **an AI reconstruction that Jeff makes from a prompt you write**
+(Jeff, 2026-12-28: "just give me the scene prompts for me to paste in. Not doing API"). **Never use
+the Canva connector's image generation for a BeHistorical build** (it uses up his plan), and do not ask
+for an image API key. Reuse a scene already in `assets/images/topics/` first, a combined lesson's
+included. For each beat still without a picture, write the prompt to the standard in
+`docs/TOPIC-4-1-IMAGE-PROMPTS.md`, with its slide, file name, "check before use" list and source, in
+`docs/TOPIC-X-Y-IMAGE-PROMPTS.md`. Build the slide so it works without the picture, and put each prompt
+in the final report in its own copyable block, with the upload folder `assets/images/topics/X-Y/`. When
+Jeff's pictures arrive, check each by eye against its list, trim any generator mark the same way on every
+one, and wire it in with **presentation-images**, labeled `Historical Reconstruction - AI Generated`.
+A real object outranks
 an AI scene wherever one exists. **Vary the slide templates** across the deck by the shape of
 each idea, and reuse a template only where the shape repeats.
 

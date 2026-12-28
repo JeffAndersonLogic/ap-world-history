@@ -1,9 +1,18 @@
 # Topic 7.5 Image Prompts: AI Historical Reconstructions for the Deck
 
-**Written 2026-12-28, before the 7.5 story draft.** Jeff pastes each prompt into the Gemini or ChatGPT app and
-uploads the result: no API key and no Canva (his decision, 2026-12-28; Canva "kills my usage"). None of these has been
-generated yet. Each scene comes from something the CED names for 7.5, so the story will have a place for it; a scene
-the finished story does not need is dropped.
+**Written 2026-12-28.** Jeff pastes each prompt into the Gemini or ChatGPT app and uploads the result: no API key and
+no Canva (his decision, 2026-12-28; Canva "kills my usage"). None of these has been generated yet.
+
+**Checked against the finished 7.5 deck** (branch `claude/charming-clarke-mnlsbk`, `fe5cce24`, built in another session
+the same day and not shipped). That build was told to make no new pictures, so these are an optional upgrade:
+
+| Scene | Slide in that deck | Worth making? |
+|---|---|---|
+| 5. Damascus, 1919 | `syria`, "Damascus, 2 July 1919": no picture, and its template takes one | Yes, first |
+| 1. Mukden station, 1931 | `mukden`, "A small explosion, a large conquest.": no picture; needs a new layout or its own slide | Yes |
+| 2. Geneva, 1933 | `answers`, "What was said, and what the League found.": no picture; needs a new layout or its own slide | Yes |
+| 3. Lahore, 1929 | None: December 1929 is only in the slide notes | Only if Jeff wants it |
+| 4. Cameroon classroom, 1922 | None: the deck does not teach the change of school language | Skip unless the story adds it |
 
 **Already made, and reused from the combined lesson** (`assets/images/topics/7-45/`): the salt makers in Gujarat, the
 Brussels congress, the market women of Lomé, the rail yard at Thiès. No new India salt or West Africa scene is needed.
@@ -16,7 +25,7 @@ real person's face is recreated and no violence is pictured.
 
 File: `mukden-station-1931.jpg`. **CED:** "additional territories through conquest"; Manchukuo.
 
-**Prompt.** Photorealistic cinematic historical reconstruction, wide 16:9 film still, 35mm film grain. A crowded railway platform in Mukden, Manchuria, northern China, on a gray early morning in late September 1931. Chinese families are leaving the city by train after Japanese troops took it. In the foreground, four people, all different: a tired grandmother in a dark padded cotton jacket sits on a rolled quilt; a father in a long plain blue cotton gown and felt hat lifts a wicker trunk; a mother in a simple dark jacket and trousers holds a sleeping toddler; a boy of about ten grips a cloth bundle and looks back toward the city. Behind them, a black steam locomotive and old wooden passenger cars packed with people, steam drifting across the platform. Cold, muted light, quiet worry. No soldiers in the foreground, no weapons, no violence. No text, no signs, no lettering, no flags, no watermark.
+**Prompt.** Photorealistic cinematic historical reconstruction, wide 16:9 film still, 35mm film grain. A crowded railway platform in Mukden, Manchuria, northern China, on a gray early morning in late September 1931. Chinese families are leaving the city by train after Japanese troops took it. In the foreground, four people, all different: a tired grandmother in a plain dark cotton jacket sits on a rolled quilt; a father in a long plain blue cotton gown and felt hat lifts a wicker trunk; a mother in a simple dark jacket and trousers holds a sleeping toddler; a boy of about ten grips a cloth bundle and looks back toward the city. Behind them, a black steam locomotive and old wooden passenger cars packed with people, steam drifting across the platform. Cold, muted light, quiet worry. No soldiers in the foreground, no weapons, no violence. No text, no signs, no lettering, no flags, no watermark.
 
 **Check before use.** Steam engine and wooden cars, not modern ones; September, so no snow; no readable signs;
 nobody in imperial-era queues; four different faces.
