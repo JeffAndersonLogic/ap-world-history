@@ -147,7 +147,7 @@ window.BEHISTORICAL_LESSON = {
           "This part is easy to miss. Britain still ruled India, France still ruled most of West Africa, and Japan still ruled Korea and Taiwan. With its mandates, the **British Empire** was the largest in history, about a quarter of the world's land.",
           "**Local people did the work.** In India about **1,000** top officials, some of them Indian, sat above about **350 million** people. Indian clerks, police and soldiers did most of the daily work of ruling, and more than 500 Indian princes ruled their own states under British control.",
           "**Laws and taxes.** In French West Africa an official could fine or jail most Africans without any court. People owed a tax in cash, and in most places each man also had to work about 8 to 13 days a year for no pay.",
-          "**Force.** In **March 1919** more than a million Koreans joined marches for independence. Japanese police and soldiers crushed the movement. Japan counted about 550 dead; a Korean count was about 7,500."
+          "**Force.** In **March 1919** Koreans began to march for independence, and more than a million joined in the weeks that followed. Japanese police and soldiers crushed the movement. Japan counted about 550 dead; a Korean count was about 7,500."
         ],
         image: {
           title: "Whose land?",
@@ -160,7 +160,7 @@ window.BEHISTORICAL_LESSON = {
         title: "IV. Japan Takes Manchuria (C)",
         bullets: [
           "Army officers wanted all of **Manchuria**, in the northeast of China: its coal, iron and soybeans, and a barrier against the Soviet Union. When the Depression hurt Japan, more people were ready to listen to them.",
-          "On **18 September 1931** Japanese officers set off a small explosion on their own railway near **Mukden** and blamed the Chinese. They had no orders from Tokyo, but the government went along. This was gaining land **by conquest**.",
+          "On **18 September 1931** Japanese officers set off a small explosion on their own railway near **Mukden** and blamed the Chinese. They had no orders from Tokyo, but the government went along. Within months the army held Manchuria, a land about as big as France and Germany together. This was gaining land **by conquest**.",
           "In 1932 a new country was announced: **Manchukuo**. Its ruler was **Puyi**, who had been China's last emperor as a child. Japanese officers made the decisions, so it was a **puppet state**.",
           "The new state said it was made \"by the will of the thirty million people.\" A League commission found no \"genuine and spontaneous independence movement.\" The League voted 42 to 1 against Japan. Japan left the League and kept Manchuria. In 1940 it announced a plan for a region under its leadership, the **Greater East Asia Co-Prosperity Sphere**."
         ],
@@ -174,7 +174,7 @@ window.BEHISTORICAL_LESSON = {
       {
         title: "V. India Finds the Weak Point (P)",
         bullets: [
-          "The **Indian National Congress**, begun in **1885**, asked for Indians to have a say in their own government. More than a million Indians served overseas in the war, and many hoped for self-rule. A law of December 1919 gave a small share of provincial government. But first, in March, came a law that let the government jail people without a trial.",
+          "The **Indian National Congress**, begun in **1885**, asked for Indians to have a say in their own government. More than a million Indians served overseas in the war, and many hoped for self-rule. A law of December 1919 gave Indians a small share in governing the provinces. But first, in March, came a law that let the government jail people without a trial.",
           "On **13 April 1919** in **Amritsar** a British officer ordered Indian Army soldiers to fire on a crowd in a walled garden. The official count was 379 dead; the Congress said about 1,000.",
           "**Gandhi** saw the weak point: the empire ran on Indian work. In 1920 he asked Indians to leave British schools, courts and jobs and stop buying British cloth. On **6 April 1930**, after a walk of about 240 miles, he broke the law by making salt. More than 60,000 people were jailed in that campaign.",
           "**Changed:** by 1937 about 30 million Indians had the right to vote, about half of them used it, and the Congress governed most provinces. **Not changed:** most adults could not vote, and Britain kept the army and foreign affairs."

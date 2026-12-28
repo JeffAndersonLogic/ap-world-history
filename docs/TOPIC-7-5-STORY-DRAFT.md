@@ -125,7 +125,7 @@ few hold so many?
 - **Law.** In French West Africa an official could fine or jail an African without any court.
 - **Taxes and work.** The people who were ruled paid for it. West Africans under France owed a tax in cash, and in
   most colonies each man also had to work about 8 to 13 days a year on roads and public works for no pay.
-- **Force.** When Koreans marched for independence in March 1919, more than a million joined. Japan's police
+- **Force.** When Koreans began to march for independence in March 1919, more than a million joined within weeks. Japan's police
   and soldiers crushed the movement. Japan counted about 550 dead; a Korean count was about 7,500.
 
 **Japan took more land by conquest.** Japan's army guarded a railway in Manchuria, in the northeast of China.
@@ -135,8 +135,8 @@ Union. When the Depression hurt Japan, more people were ready to listen. On the 
 the Chinese. They had no orders from Tokyo, but the government went along. In a few months they held a land
 bigger than France and Germany together. In March 1932 Japan announced a new country there, **Manchukuo**. Its
 ruler was Puyi, the last emperor of China (7.1), and Japanese officers made the decisions. The new state said it had been
-created "by the will of the thirty million people." A League commission went to look. It
-reported that there had been no "genuine and spontaneous independence movement." The League voted 42 to 1
+created "by the will of the thirty million people." A League commission, already sent to find
+out what had happened in Manchuria, reported that there had been no "genuine and spontaneous independence movement." The League voted 42 to 1
 against Japan. Japan left the League and kept Manchuria. In 1940 Japan announced a plan for a region
 under its leadership, much of it not yet in its hands, with a friendly name, the **Greater East Asia Co-Prosperity Sphere**: Asian peoples doing well together, with Japan at the
 center. Put it beside "a sacred trust." Both empires said that they were ruling for the good of the ruled.

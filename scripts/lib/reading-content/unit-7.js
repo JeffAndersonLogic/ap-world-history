@@ -1163,7 +1163,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "Third, they used force. In March 1919 more than a million Koreans joined marches for independence from Japan. Japanese police and soldiers crushed the movement. Japan counted about 550 dead; a Korean count was about 7,500. Korea stayed Japanese."
+            "html": "Third, they used force. In March 1919 Koreans began to march for independence from Japan. More than a million joined in the weeks that followed. Japanese police and soldiers crushed the movement. Japan counted about 550 dead; a Korean count was about 7,500. Korea stayed Japanese."
           }
         ],
         "callout": {
@@ -1186,7 +1186,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "In March 1932 a new country was announced there, called <span class=\"kt\">Manchukuo</span>. Its first ruler was Puyi, who as a child had been the last emperor of China (Topic 7.1). It looked like a country, but Japanese officers made the decisions. A state like that, with a local face and a foreign master, is called a <span class=\"kt\">puppet state</span>. The new state said it had been created \"by the will of the thirty million people.\" The League of Nations sent a commission to look. It reported that there had been no \"genuine and spontaneous independence movement.\" In 1933 the League voted against Japan, 42 to 1. Japan left the League and kept Manchuria."
+            "html": "In March 1932 a new country was announced there, called <span class=\"kt\">Manchukuo</span>. Its first ruler was Puyi, who as a child had been the last emperor of China (Topic 7.1). It looked like a country, but Japanese officers made the decisions. A state like that, with a local face and a foreign master, is called a <span class=\"kt\">puppet state</span>. The new state said it had been created \"by the will of the thirty million people.\" The League of Nations had already sent a commission to find out what had happened in Manchuria. It reported that there had been no \"genuine and spontaneous independence movement.\" In 1933 the League voted against Japan, 42 to 1. Japan left the League and kept Manchuria."
           },
           {
             "type": "p",
@@ -1195,7 +1195,7 @@ module.exports = {
         ],
         "callout": {
           "label": "AP Thinking, Sourcing",
-          "raw": "<p><strong>What does each speaker need?</strong> Manchukuo's leaders needed the world to believe that the people had chosen the new state. The League's commission had been sent to find out if that was true. When two sources disagree, ask what each one was <em>for</em>. Then ask which one had a reason to check.</p>"
+          "raw": "<p><strong>What does each speaker need?</strong> Manchukuo's leaders needed the world to believe that the people had chosen the new state. The League's commission had been sent to find out what had happened in Manchuria. When two sources disagree, ask what each one was <em>for</em>. Then ask which one had a reason to check.</p>"
         }
       },
       {

@@ -310,7 +310,7 @@ window.BEHISTORICAL_TEACHING = {
       footer: 'Koreans, Egyptians and Syrians asked for **independence**. Indians protested a **law** made without their consent.',
       template: {
         steps: [
-          { label: 'Korea, March', text: 'More than a **million** people join marches. Japan rules Korea.' },
+          { label: 'Korea, March', text: 'Marches begin. More than a **million** people join. Japan rules Korea.' },
           { label: 'Egypt, March', text: 'Crowds, strikes, a **revolt**. Britain rules Egypt.' },
           { label: 'India, April', text: 'Protests against a harsh new **law**. Britain rules India.' },
           { label: 'Syria, July', key: true, text: 'A congress asks for **independence**. The Ottomans are gone. Who comes next?' }
@@ -438,14 +438,15 @@ window.BEHISTORICAL_TEACHING = {
         attribution: { author: 'Covenant of the League of Nations', work: 'Article 22', year: '1919' },
         situation: 'The war is won. German and Ottoman land has **no ruler decided** yet.',
         audience: '**The world**: newspapers, voters at home, and people who had heard Wilson\'s words.',
-        purpose: 'To explain why the winners will rule this land **without calling it conquest**.',
-        pov: 'The **winners** of the war, the countries about to receive the land.'
+        purpose: 'What did the writers want readers to **believe** about ruling this land?',
+        pov: 'Who wrote these words? What were they **about to get**?'
       },
       notes: {
         minutes: 2,
         keys: ['Model 2.C out loud', 'Point of view: the winners', 'Purpose: explain why they will rule', 'Audience: people who had heard "consent"'],
         land: [
-          'This is the model for the skill (2.C). Think aloud through each box: situation, audience, purpose, point of view.',
+          'This is the model for the skill (2.C). The first two boxes are filled in: read them aloud. The last two are questions, because First & 10 Question 3 asks for the same thinking. Take answers aloud and do not write them on the board.',
+          'Purpose: to explain why the winners would rule this land without calling it conquest. Point of view: the winners of the war, the countries about to receive the land.',
           'The key move is to connect the box to the words. The writers were about to receive the land, so a phrase like "not yet able" helps them. It explains why the people there cannot rule themselves yet, and why someone else should.',
           'Be fair: some of the writers believed it. A point of view is not the same as a lie.'
         ],
@@ -556,7 +557,7 @@ window.BEHISTORICAL_TEACHING = {
       title: 'Korea marched. Japan stayed.',
       footer: 'Two counts, because **each side did its own counting**. Write **P** and **H**.',
       template: {
-        left: { name: 'Koreans', note: 'March 1919: more than a million people march for independence.' },
+        left: { name: 'Koreans', note: 'From March 1919, more than a million people march for independence.' },
         right: { name: 'Japan', note: 'It has ruled Korea since 1910. Police and soldiers crush the marches.' },
         between: { label: 'The question', name: 'Korea', note: 'Who rules it?' },
         disputes: [
@@ -926,7 +927,7 @@ window.BEHISTORICAL_TEACHING = {
         reveal: 'click',
         codes: CODES,
         rows: [
-          { date: 'March 1919', text: 'More than a million ==Koreans== march. Japan keeps Korea.', codes: ['P', 'H'], why: 'They asked; force held the colony.' },
+          { date: 'March 1919', text: '==Koreans== march for independence. Japan keeps Korea.', codes: ['P', 'H'], why: 'They asked; force held the colony.' },
           { date: 'May 1919', text: 'The winners share out most of ==Germany\'s colonies==.', codes: ['T'], why: 'Mandates: land by agreement.' },
           { date: 'July 1920', text: 'A French army takes ==Damascus==.', codes: ['T'], why: 'A mandate, made real by an army.' },
           { date: 'April 1930', text: 'Gandhi makes ==salt== at Dandi.', codes: ['P'], why: 'He broke the law in public.' },

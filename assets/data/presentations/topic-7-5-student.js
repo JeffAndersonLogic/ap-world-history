@@ -118,7 +118,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "steps": [
           {
             "label": "Korea, March",
-            "text": "More than a **million** people join marches. Japan rules Korea."
+            "text": "Marches begin. More than a **million** people join. Japan rules Korea."
           },
           {
             "label": "Egypt, March",
@@ -288,8 +288,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
         },
         "situation": "The war is won. German and Ottoman land has **no ruler decided** yet.",
         "audience": "**The world**: newspapers, voters at home, and people who had heard Wilson's words.",
-        "purpose": "To explain why the winners will rule this land **without calling it conquest**.",
-        "pov": "The **winners** of the war, the countries about to receive the land."
+        "purpose": "What did the writers want readers to **believe** about ruling this land?",
+        "pov": "Who wrote these words? What were they **about to get**?"
       }
     },
     {
@@ -426,7 +426,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "template": {
         "left": {
           "name": "Koreans",
-          "note": "March 1919: more than a million people march for independence."
+          "note": "From March 1919, more than a million people march for independence."
         },
         "right": {
           "name": "Japan",
@@ -940,7 +940,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "rows": [
           {
             "date": "March 1919",
-            "text": "More than a million ==Koreans== march. Japan keeps Korea.",
+            "text": "==Koreans== march for independence. Japan keeps Korea.",
             "codes": [
               "P",
               "H"
