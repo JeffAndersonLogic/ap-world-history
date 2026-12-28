@@ -403,7 +403,7 @@ window.BEHISTORICAL_TEACHING = {
     {
       phase: 'ukraine', kind: 'story-steps', eyebrow: 'II · Before the Law · Ukraine', kc: KC,
       title: 'Ukraine: how policy became famine.',
-      footer: 'Historians agree on this part: the government\'s **own policies** caused the famine.',
+      footer: 'Most historians agree on this part: the government\'s **own policies** caused the famine.',
       template: {
         steps: [
           { label: '1932', text: 'Villages are told to hand over **more grain** than they can spare.' },
@@ -414,7 +414,7 @@ window.BEHISTORICAL_TEACHING = {
       },
       notes: {
         minutes: 2,
-        keys: ['7.4 taught the farms; this is why', 'Quota, blacklist, closed border', 'Ukrainian writers and teachers arrested', 'Kazakhstan lost a larger share', 'Policy caused it: agreed'],
+        keys: ['7.4 taught the farms; this is why', 'Quota, blacklist, closed border', 'Ukrainian writers and teachers arrested', 'Kazakhstan lost a larger share', 'Policy caused it: most agree'],
         land: [
           'Topic 7.4 told how the state took over the farms and how at least 5 million people died across the Soviet Union. It left one question for today: what did the government intend?',
           'The steps are in the documents. A decree of 18 November 1932 ordered "immediate suspension of delivery of goods" to blacklisted places. An order of 22 January 1933, signed by Stalin and Molotov, stopped peasants from leaving Ukraine and the Kuban, a region next to it where many Ukrainians lived.',
@@ -819,7 +819,7 @@ window.BEHISTORICAL_TEACHING = {
           { label: '1930s', text: 'Belgium puts each person\'s group on an **identity card**.' },
           { label: '1990', text: 'An army of **Tutsi exiles** attacks. War begins.' },
           { label: '1993', text: 'A **peace deal** says power will be shared.' },
-          { label: 'The extremists', key: true, text: 'They reject it. They spread a **lie**: every Tutsi helps the invading army.' }
+          { label: 'The extremists', key: true, text: 'They reject it. Since 1990 they have spread a **lie**: every Tutsi helps the invaders.' }
         ],
         links: ['later', 'then', 'but']
       },
@@ -941,7 +941,7 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'This is the slide the lesson drives toward. Check rows 4 and 5, then hide it and have pairs rebuild the chart from memory.',
           'One partner says a causation sentence from one row: "... attacked ... because ..., and it happened then because ..." The other says a connection sentence from two rows: "... is connected to ... because ..."',
-          'Correct the myths here. Same causes every time? Read down the columns. Extremists held power in every row. War comes back in three rows, but it does a different job in each.'
+          'Correct the myths here. Same causes every time? Read down the columns. Extremists held power in every row. War comes back in four rows, but it does a different job in each. Ukraine is the exception.'
         ],
         ask: 'What is the one thing true of every row?',
         listenFor: 'An extremist group held power and chose a group to destroy or break.'
@@ -981,7 +981,7 @@ window.BEHISTORICAL_TEACHING = {
         minutes: 2,
         keys: ['A modern photograph: Kigali memorial gardens', 'Say the topic in one sentence', 'Leave a quiet moment', 'Hand off to 7.9'],
         land: [
-          'The photograph shows the gardens of the Kigali Genocide Memorial, with the city behind, in July 2012.',
+          'The photograph shows the gardens of the Kigali Genocide Memorial in July 2012.',
           'The sentence on the slide answers learning objective H. Give the class a quiet moment before they pack up.',
           'Leave the 7.9 question open.'
         ],

@@ -1766,7 +1766,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "Why then? Stalin wanted grain to feed the cities and pay for factories. He also feared peasants who fought back, and a Ukraine that might want to be its own nation. Historians agree that the government's own policies caused the famine. They disagree about what it meant to do: break the peasants, or destroy Ukrainians as a people. The Soviet government said that there was no famine, and for more than fifty years families spoke of it only in private. Nobody who gave the orders ever stood trial for it."
+            "html": "Why then? Stalin wanted grain to feed the cities and pay for factories. He also feared peasants who fought back, and a Ukraine that might want to be its own nation. Most historians agree that the government's own policies caused the famine. They disagree about what it meant to do: break the peasants, or destroy Ukrainians as a people. The Soviet government said that there was no famine, and for more than fifty years families spoke of it only in private. Nobody who gave the orders ever stood trial for it."
           }
         ],
         "callout": {
@@ -1850,7 +1850,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "In Rwanda, Hutu and <span class=\"kt\">Tutsi</span> spoke one language and lived as neighbors. In colonial times Belgium had favored the Tutsi, and had put each person's group on an identity card. After independence, Hutu politicians ruled. In 1990 an army of Tutsi who had lived in exile attacked, and a war began. In 1993 a peace deal said that power would be shared. Hutu extremists near the president would not accept it. They needed an enemy, so they told a lie: that every Tutsi, even a neighbor, was secretly helping the invading army. A radio station repeated it day after day."
+            "html": "In Rwanda, Hutu and <span class=\"kt\">Tutsi</span> spoke one language and lived as neighbors. In colonial times Belgium had favored the Tutsi, and had put each person's group on an identity card. After independence, Hutu politicians ruled. In 1990 an army of Tutsi who had lived in exile attacked, and a war began. In 1993 a peace deal said that power would be shared. Hutu extremists near the president would not accept it. Since the war began they had told a lie: that every Tutsi, even a neighbor, was secretly helping the invading army. Now a radio station repeated it again and again."
           },
           {
             "type": "p",
@@ -1859,7 +1859,7 @@ module.exports = {
         ],
         "callout": {
           "label": "AP Thinking, Causation",
-          "raw": "<p><strong>Same crime, different causes.</strong> In Cambodia the chance was a revolution. In Rwanda it was a war, and a peace deal that extremists did not want. Avoid writing \"it happened again for the same reasons.\" Say what was different.</p>"
+          "raw": "<p><strong>Two mass atrocities, different causes.</strong> In Cambodia the chance was a revolution. In Rwanda it was a war, and a peace deal that extremists did not want. Avoid writing \"it happened again for the same reasons.\" Say what was different.</p>"
         }
       },
       {

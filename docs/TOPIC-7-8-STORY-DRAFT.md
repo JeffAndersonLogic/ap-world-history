@@ -100,7 +100,7 @@ When starving people tried to leave and find food, an order of January 1933 stop
 Ukraine. The police arrested thousands of Ukrainian writers, teachers and church leaders in the same years.
 About 3.5 to 3.9 million people died in Ukraine. Millions more died in other parts of the Soviet Union, and
 Kazakhstan lost an even larger share of its people. Why then? Stalin wanted grain to pay for factories, and he
-feared both the peasants and a separate Ukrainian nation. Historians agree that the government's policies caused
+feared both the peasants and a separate Ukrainian nation. Most historians agree that the government's policies caused
 the famine. They still argue about what it intended: to break the peasants, or to destroy Ukrainians as a
 people. The answer matters, because intent is what the word genocide is about.
 
@@ -144,8 +144,8 @@ ended it in January 1979.
 **Rwanda, 1994.** Hutu and Tutsi in Rwanda spoke one language and lived as neighbors. Belgian rulers had favored
 the Tutsi and in the 1930s put everyone's group on an identity card. After 1959 Hutu politicians ruled and many
 Tutsi fled. In 1990 an army of Tutsi exiles attacked, and a war began. In 1993 a peace deal said that power would
-be shared. Hutu extremists around the president did not want to share it. They told a lie: that every Tutsi, even
-a neighbor, was secretly helping the invading army. A radio station repeated it. In January 1994 the general who led a small UN force warned that the killing was being
+be shared. Hutu extremists around the president did not want to share it. Since the war began they had told a lie: that every
+Tutsi, even a neighbor, was secretly helping the invading army. Now a radio station repeated it. In January 1994 the general who led a small UN force warned that the killing was being
 planned. The UN told him that his orders did not allow him to act. In April the president's plane was shot down,
 and the extremists took over the government. For about a hundred days soldiers, militias and many ordinary
 people killed Tutsi, and Hutu who stood against it. The dead numbered at least 500,000, and many estimates are

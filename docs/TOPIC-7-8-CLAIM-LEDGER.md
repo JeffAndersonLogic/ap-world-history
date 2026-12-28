@@ -106,7 +106,8 @@ Relations of the United States*; HREC is the Holodomor Research and Education Co
 | Ukraine, what followed: the Soviet government denied the famine; families spoke of it in private for more than fifty years; nobody who gave the orders stood trial | F10, LD, DR | Denial and the late opening of records are standard in the sources above; a Kyiv court ruled in 2010 on leaders who were already dead, so "no court" is not said | VERIFIED |
 | Cambodia, August 1979: Pol Pot and Ieng Sary convicted of genocide while absent | DR | International Crimes Database: "convicted Pol Pot and Ieng Sary of genocide ... the trials were held without the presence of the accused" | VERIFIED |
 | Dallaire planned to seize weapons "within the next 36 hours" and had some doubts about the informer | RC, DR, Deck | Cable, paragraphs 9 and 11, both pages, National Security Archive | VERIFIED |
-| The radio director's genocide conviction was reversed in 2007; the conviction for public incitement stood | DR | ICTR Appeals Chamber summary, 28 November 2007 | VERIFIED |
+| The radio director's genocide conviction was reversed in 2007; a conviction for public incitement stood, because he did not prevent or punish his staff's incitement | DR | ICTR Appeals Chamber summary, 28 November 2007: affirmed "pursuant to Article 6(3)" | NARROWED |
+| Most historians agree that Soviet policies caused the famine; a few give more weight to harvests | F10, LD, DR, Deck, SD | Mark Tauger, Carl Beck Papers 1506 (2001), argues for natural disaster and discusses the historians who reject that view | NARROWED (it had said "historians agree") |
 
 ## Review findings
 
@@ -165,3 +166,15 @@ already found a higher minimum for S-21.
 
 Trend: 17, 12, then 14 findings. Three full passes found defects, so the safety valve applies: one targeted
 fourth pass by a fresh history reviewer on the surfaces pass 3 changed, then the loop stops.
+
+### Pass 4 (28 December 2026), one fresh history reviewer, targeted
+
+**6 findings, 6 supported and fixed.** The wording written in pass 3 on the radio director's appeal was itself
+wrong (he was held responsible for not stopping his staff); "historians agree" on the cause of the Soviet
+famine is now "most historians agree"; "Same crime" for Cambodia and Rwanda contradicted the 2018 verdicts;
+the lie about Tutsi dated from 1990 and not from the 1993 deal; the chart has war in four rows, not three; the
+closing slide's description named things the crop does not show.
+
+The loop stops here by rule. Findings by pass: 17, 12, 14, then 6. No pass found a myth or an invented fact.
+The items that mattered most were Lemkin's question tied to the wrong event (pass 1) and Rwanda's missing
+"why this group?" (pass 3).

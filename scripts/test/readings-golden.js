@@ -456,7 +456,13 @@ const approvedUnit6Rewrite = !fromDisk && fs.existsSync(unit6SourcePath)
 // 2026-12-28: Topic 7.5 corrected again after ChatGPT's outside review and one fresh check of the
 // corrected passages (same ledger, last two sections); approved under Jeff's standing rule of
 // 2026-10-12. Against 123ecdd0 still only the 7.5 entry changed.
-const APPROVED_UNIT7_REWRITE_BLOB = '785b9f4bf5fc87bf4989dfac5ca874ae2345f37f';
+// 2026-12-28: Topic 7.8's story-first rewrite, "A Crime Without a Name", written from the CED
+// (scripts/lib/ced-source/unit-7.js, p. 137) and docs/TOPIC-7-8-STORY-DRAFT.md, then corrected
+// through three independent review passes and one targeted fourth history pass (docs/TOPIC-7-8-
+// CLAIM-LEDGER.md, "Review findings"); approved under Jeff's standing rule of 2026-10-12, the
+// loop stopping at its safety valve. Against 785b9f4b (which carries 7.1 to 7.5) only the 7.8
+// entry changed.
+const APPROVED_UNIT7_REWRITE_BLOB = '64a438f2893e8872579ce9d8be26dd8f8823442f';
 const unit7SourcePath = path.join(ROOT, 'scripts', 'lib', 'reading-content', 'unit-7.js');
 const approvedUnit7Rewrite = !fromDisk && fs.existsSync(unit7SourcePath)
   && gitBlobSha(fs.readFileSync(unit7SourcePath, 'utf8')) === APPROVED_UNIT7_REWRITE_BLOB;
@@ -708,6 +714,10 @@ for (const topic of allTopics()) {
   }
   if (approvedUnit7Rewrite && topic.topicKey === '7.5') {
     if (all.length) accepted.add('Topic 7.5 (2026-12-28, after three review passes and a targeted fourth) First & 10 story-first rewrite approved under the standing rule; guarded by the exact authored Unit 7 source Git blob hash.');
+    continue;
+  }
+  if (approvedUnit7Rewrite && topic.topicKey === '7.8') {
+    if (all.length) accepted.add('Topic 7.8 (2026-12-28, after three review passes and a targeted fourth) First & 10 story-first rewrite approved under the standing rule; guarded by the exact authored Unit 7 source Git blob hash.');
     continue;
   }
   const diffs = [];

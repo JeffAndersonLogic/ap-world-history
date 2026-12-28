@@ -243,7 +243,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "story-steps",
       "eyebrow": "II · Before the Law · Ukraine",
       "title": "Ukraine: how policy became famine.",
-      "footer": "Historians agree on this part: the government's **own policies** caused the famine.",
+      "footer": "Most historians agree on this part: the government's **own policies** caused the famine.",
       "kc": "KC-6.2.III.C",
       "template": {
         "steps": [
@@ -823,7 +823,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "label": "The extremists",
             "key": true,
-            "text": "They reject it. They spread a **lie**: every Tutsi helps the invading army."
+            "text": "They reject it. Since 1990 they have spread a **lie**: every Tutsi helps the invaders."
           }
         ],
         "links": [
@@ -1074,7 +1074,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "template": {
         "visual": {
           "url": "../assets/images/commons/grounds-of-kigali-genocide-memorial-with-city-in-the-distance-kigali-r-42949c.jpg",
-          "alt": "A garden with a small blue pool and fountain, red paths and palm trees, with the hills and buildings of a city behind",
+          "alt": "A memorial garden with a lawn, palm trees, a wooden bench and a white fence",
           "credit": "Kigali Genocide Memorial, July 2012 · Adam Jones · CC BY-SA 3.0",
           "position": "50% 55%"
         }

@@ -134,7 +134,7 @@ window.BEHISTORICAL_LESSON = {
           "In Topic 7.4 Stalin's government took over the farms, and a famine killed at least 5 million people across the Soviet Union. About **3.5 to 3.9 million** of them died in **Ukraine**. Kazakhstan lost an even larger share of its people.",
           "Villages were told to hand over more grain than they could spare. A village that fell short could go on a **blacklist**, and no goods could reach it. In **January 1933** an order signed by Stalin stopped peasants from leaving Ukraine to look for food.",
           "**Why then?** Stalin wanted grain for the cities and the factories. He also feared peasants who fought back, and a Ukraine that might want to be its own nation. Police arrested thousands of Ukrainian writers, teachers and church leaders.",
-          "Historians agree that the government's own policies caused the famine. They disagree about its **intent**: to break the peasants, or to destroy Ukrainians as a people. Ukraine calls the famine the **Holodomor**, which means death by hunger.",
+          "Most historians agree that the government's own policies caused the famine. They disagree about its **intent**: to break the peasants, or to destroy Ukrainians as a people. Ukraine calls the famine the **Holodomor**, which means death by hunger.",
           "**What followed?** The Soviet government said that there was no famine, and for more than fifty years families spoke of it only in private. Nobody who gave the orders ever stood trial for it."
         ],
         image: {
@@ -194,7 +194,7 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "Hutu and **Tutsi** spoke one language and lived as neighbors. It was not an ancient hatred. When Belgium ruled Rwanda it favored the Tutsi, and in the 1930s it put each person's group on an **identity card**.",
           "**Why then?** In 1990 an army of Tutsi exiles attacked, and a war began. In 1993 a peace deal said that power would be shared. **Hutu extremists** would not accept it.",
-          "**Why this group?** The extremists said that every Tutsi, even a neighbor, was secretly helping the invading army. It was a lie. A private radio station repeated it.",
+          "**Why this group?** Since the war began extremists had said that every Tutsi, even a neighbor, was secretly helping the invading army. It was a lie. In 1993 a private radio station began to repeat it.",
           "In **January 1994** the general of a small UN force warned that a mass killing was being planned. He was told that his orders did not let him act. In April the president's plane was shot down, and extremists took over the government.",
           "In about a hundred days soldiers, militias and many ordinary people murdered Tutsi, and Hutu who stood against the killing: at least **500,000** people, and many estimates are 800,000 or more. The UN voted to make its force smaller. The killing ended when the army led by Tutsi won the war. That army killed civilians too."
         ],
