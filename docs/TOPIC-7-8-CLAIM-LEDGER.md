@@ -53,7 +53,7 @@ Relations of the United States*; HREC is the Holodomor Research and Education Co
 | Offices shared the work: police, transport ministry, foreign office | SD, F10, LD, DR, Deck | USHMM, "German Railways and the Holocaust": "the Transport Ministry organized train schedules" | VERIFIED |
 | Warsaw ghetto, 19 April to 16 May 1943: about 700 young fighters | SD, F10, LD, DR, Deck | USHMM | VERIFIED |
 | Dawid Graber, 19, August 1942: "What we were unable to cry and shriek out to the world we buried in the ground" | RC, DR, Deck | Jewish Historical Institute and USHMM, *Catalog and Guide*. The Institute's website translates it a little differently; the catalog's wording is used throughout | VERIFIED |
-| 17 December 1942: eleven Allied governments condemned "this bestial policy of cold-blooded extermination" | SD, F10, RC, DR, Deck | Hansard, 17 December 1942 | VERIFIED |
+| 17 December 1942: eleven Allied governments condemned "this bestial policy of cold-blooded extermination" | SD | Hansard, 17 December 1942 | VERIFIED |
 | Genocide Convention, 9 December 1948, 56 votes to none; in force 12 January 1951; the United States ratified it in 1988 | SD, F10, LD, PS, DR, Deck, MA | UN Audiovisual Library ("unanimous vote of the 56 participants"); UN Treaty Collection | VERIFIED |
 | Lemkin died in August 1959, poor; few people came to his funeral | DR, Deck notes | *Democracy Journal*: "Only a handful of mourners"; *New Republic*: "forgot to pay his rent, was evicted, went without food". "Seven people" is disputed | NARROWED |
 | Lemkin slept on park benches | removed from RC (BeSurreal) | Not in any source found | REMOVED |
@@ -86,6 +86,20 @@ Relations of the United States*; HREC is the Holodomor Research and Education Co
 | Srebrenica, July 1995: about 8,000 Bosnian Muslim men and boys; two courts called it genocide | DR | ICTY; ICJ, 2007 | VERIFIED |
 | More than 250,000 Jewish survivors in displaced persons camps and cities, 1945 to 1952 | LD, DR, Deck | USHMM, "Displaced Persons" | VERIFIED |
 | Oneg Shabbat archive: collected in the Warsaw ghetto, buried in metal boxes and milk cans; one can dug up in December 1950 | SD, F10, RC, DR, Deck | USHMM, "The Oneg Shabbat Archive" | VERIFIED |
+| S-21 had been a high school (Tuol Svay Prey) in Phnom Penh | LD, Deck | Tuol Sleng Genocide Museum: "Tuol Sleng Primary School and Tuol Svay Prey High School"; USHMM: "housed in a former school" | VERIFIED |
+| S-21: "a court counted 11,742 prisoners killed, at the least" | Deck | ECCC: "at the very least, 11,742 prisoners were executed". Replaces "at least 12,000", which rounded a minimum upward | NARROWED |
+| Warsaw before the war: more than 350,000 Jews, about 30 percent of the city; the Great Synagogue blown up 16 May 1943 | LD, Deck | USHMM, "Warsaw" | VERIFIED |
+| Proxmire: 11 January 1967; more than 3,000 speeches; "national shame"; Senate vote 19 February 1986; US joined 1988 | RC (BeSurreal) | US Senate, "William Proxmire and the Genocide Treaty"; USHMM gives 3,211 speeches, so "more than 3,000" is printed | VERIFIED |
+| Akayesu judgment: "the systematic checking of identity cards ..."; "with the specific intent to destroy the Tutsi group, as such" | RC, DR | ICTR-96-4-T, 2 September 1998, text at the University of Minnesota Human Rights Library | VERIFIED |
+| Akayesu tried to stop the killers before 18 April 1994 and changed after a meeting that day; witnesses saw him in a military jacket; at least 2,000 Tutsi killed in Taba | DR | Same judgment: "before 18 April 1994 the Accused did attempt to prevent violence"; "a marked change ... took place after 18 April 1994" | VERIFIED |
+| Dallaire's cable, paragraph 5: "HAS TRAINED 1700 MEN IN RGF MILITARY CAMPS OUTSIDE THE CAPITAL" | RC | Scan read, National Security Archive | VERIFIED |
+| Morgenthau: "harrowing reports of eye witnesses"; "Protests as well as threats are unavailing"; "nothing short of actual force" | RC, DR, Deck | Same telegram 858 | VERIFIED |
+| Denmark, October 1943: more than 7,000 Jews taken by boat to Sweden | DR | USHMM, "Rescue in Denmark" | VERIFIED |
+| Warsaw ghetto: more than 400,000 people; tens of thousands dead of hunger and disease | DR | USHMM: "over 400,000 Jews"; "83,000 Jews died of starvation and disease" between 1940 and mid-1942 | VERIFIED |
+| Killing centers: about 2.7 million Jews | DR, Deck notes | USHMM | VERIFIED |
+| More than half of Germany's Jews left before the war stopped most travel | DR | USHMM: about 282,000 had left Germany by September 1939, of about 523,000 (including the Saar) | VERIFIED |
+| Rwanda's prisons: more than 120,000 people, in space for about 12,000 | DR, Deck | UN outreach page ("more than 120,000"); HRW ("130,000 ... prison space designed to accommodate 12,000") | VERIFIED |
+| Heimler's History video for 7.8 is the video linked | LD | YouTube oEmbed: "Mass Atrocities in the 20th Century [AP World History Review, Unit 7 Topic 8]" | VERIFIED |
 
 ## Review findings
 

@@ -1833,19 +1833,31 @@ module.exports = [
     ]
   },
   {
+    // Topic 7.8. The five cases the lesson teaches, colored by the one date that
+    // divides the topic: before or after the Genocide Convention of 1948. The
+    // dots are the four places where leaders were tried.
     id: 'topic-7-8',
     code: 'Topic 7.8',
-    title: 'Mass Atrocities After 1900',
-    subtitle: 'Topic 7.8 \u00b7 Where, and under what conditions',
+    title: 'Before the Law and After It: Five Cases, Four Courts',
+    subtitle: 'Topic 7.8 \u00b7 Mass Atrocities After 1900',
     highlights: [
-      { zone: 'anatolia', label: 'ARMENIANS, 1915', tone: 'slate', legend: 'Armenian genocide under the Ottoman Empire, 1915' },
-      { zone: 'europe', label: 'THE HOLOCAUST', tone: 'plum', legend: 'The Holocaust: European Jews, Roma, and others, 1941-1945' },
-      { zone: 'eastAsia', label: 'NANJING, 1937', tone: 'sand', legend: 'Japanese atrocities in China, from 1937' },
-      { zone: 'centralAfrica', label: 'RWANDA, 1994', tone: 'sage', legend: 'Rwandan genocide, 1994' },
-      { zone: 'easternEurope', label: 'BOSNIA, 1992-95', tone: 'bronze', legend: 'Ethnic cleansing in the former Yugoslavia' },
-      { zone: 'seAsia', label: 'CAMBODIA, 1975-79', tone: 'gold', legend: 'Khmer Rouge mass killing in Cambodia' }
+      { zone: [40.5, 38.6, 5.5, 2.8], label: 'ARMENIANS, 1915', labelSide: 'right', tone: 'sage', legend: 'Before the Genocide Convention of December 1948' },
+      { zone: [33, 49.4, 6, 3], label: 'UKRAINE, 1932-33', labelSide: 'right', tone: 'sage', legend: 'Before the Genocide Convention of December 1948' },
+      { zone: [16.5, 52.4, 9, 4.6], label: 'THE HOLOCAUST, 1941 TO 1945', labelSide: 'above', tone: 'sage', legend: 'Before the Genocide Convention of December 1948' },
+      { zone: [105, 12.6, 3.4, 3], label: 'CAMBODIA, 1975-79', labelSide: 'above', tone: 'plum', legend: 'After the Convention' },
+      { zone: [29.9, -1.9, 2.6, 2.6], label: 'RWANDA, 1994', labelSide: 'above', tone: 'plum', legend: 'After the Convention' }
     ],
-    note: 'BeHistorical instructional map. Locations are marked so students can analyze the political conditions that made mass violence possible, and the international responses that did or did not follow.'
+    points: [
+      { at: [11.1, 49.5], label: 'Nuremberg', note: 'trial, 1945 to 1946', side: 'left' },
+      { at: [36.7, -3.4], label: 'Arusha', note: 'UN court for Rwanda', side: 'right' },
+      { at: [104.9, 11.6], label: 'Phnom Penh', note: 'verdict, 2018', side: 'right' },
+      { at: [4.3, 52.1], label: 'The Hague', note: 'court from 2002', side: 'left' }
+    ],
+    legend: [
+      { kind: 'area', tone: 'sage', text: 'Before the Genocide Convention of December 1948' },
+      { kind: 'area', tone: 'plum', text: 'After the Convention' }
+    ],
+    note: 'The dots mark courts named in this lesson. Shaded regions are approximate, not borders. The Nazis murdered Jews from nearly all of occupied Europe.'
   },
 
   // ── Unit 8 ──────────────────────────────────────────────────────────────────

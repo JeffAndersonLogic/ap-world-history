@@ -24,199 +24,239 @@
 })();
 
 window.BEHISTORICAL_LESSON = {
-
   meta: {
     course: "AP WORLD HISTORY",
     unit: "Unit 7: Global Conflict",
     topic: "Topic 7.8",
     title: "Mass Atrocities After 1900",
-    subtitle: "How the rise of extremist groups in power led to genocide, ethnic violence, and the attempted destruction of specific populations — and how the world responded with new legal frameworks, from the Genocide Convention to the International Criminal Court",
+    subtitle: "Extremist groups took power and set out to destroy groups of people they called enemies: why it happened to these people, why it happened then, and what survivors and the world did next",
     feedbackToolUrl: "https://student.magicschool.ai/s/login?joinCode=czwb9Q",
     canvasSubmissionNote: "Organize your thinking here, submit your final work in Canvas."
   },
-
   learningTargets: [
     {
-      target: "I can explain how the rise of extremist groups in power led to the attempted destruction of specific populations, notably the Holocaust.",
+      target: "I can explain how the Nazis, an extremist group in power, set out to destroy the Jews of Europe in the Holocaust.",
       kc: "KC-6.2.III.C",
       theme: "Social Interactions and Organization"
     },
     {
-      target: "I can explain the causes of mass atrocities after 1900, including the Armenian Genocide, the Holodomor, the Cambodian Genocide, and the Rwandan Genocide.",
+      target: "I can explain the causes of another mass atrocity after 1900: why it happened to that group, and why it happened then.",
       kc: "KC-6.2.III.C",
       theme: "Social Interactions and Organization"
     },
     {
-      target: "I can explain the consequences of mass atrocities, including cultural trauma, international legal frameworks, and political change.",
+      target: "I can explain what followed from mass atrocities after 1900, and how one event is connected to another.",
       kc: "KC-6.2.III.C",
       theme: "Social Interactions and Organization"
     }
   ],
-
   successCriteria: [
     {
-      criteria: "I can use the Nazi regime's ideology of racial supremacy and antisemitism as evidence that the rise of extremist groups in power led to the Holocaust, the systematic murder of approximately six million Jews during World War II.",
+      criteria: "I can explain how the Nazis moved from lies and laws to mass murder, and what the war made possible.",
       kc: "KC-6.2.III.C",
       theme: "Social Interactions and Organization"
     },
     {
-      criteria: "I can identify specific causes in at least two cases, the Young Turk government's campaign against Armenians, Soviet forced collectivization in Ukraine, the Khmer Rouge's ideology in Cambodia, or colonial-era ethnic divisions exploited in Rwanda, and explain how each cause led to mass atrocity.",
+      criteria: "I can explain why one other group (the Armenians, the people of Ukraine, a group in Cambodia, or the Tutsi of Rwanda) was attacked at that time, and say one way the causes were different from the causes of the Holocaust.",
       kc: "KC-6.2.III.C",
       theme: "Social Interactions and Organization"
     },
     {
-      criteria: "I can name specific consequences, the Genocide Convention, the International Criminal Court, post-genocide reconciliation in Rwanda, and lasting cultural trauma, and explain how mass atrocities after 1900 produced both immediate human suffering and long-term institutional and cultural change.",
+      criteria: "I can explain one consequence for people and one consequence for law, and connect two events with a reason after the word \"because.\"",
       kc: "KC-6.2.III.C",
       theme: "Social Interactions and Organization"
     }
   ],
-
   collegeBoardKeyConcepts: [
     {
-      code: "Thematic Focus, Social Interactions and Organization (SIO)",
-      theme: "Social Interactions and Organization",
-      text: "",
+      code: "Unit 7: Learning Objective H",
+      theme: "Learning Objective",
+      text: "Explain the various causes and consequences of mass atrocities in the period from 1900 to the present.",
       illustrativeExamples: []
+    },
+    {
+      code: "KC-6.2.III.C",
+      theme: "Social Interactions and Organization",
+      text: "The rise of extremist groups in power led to the attempted destruction of specific populations, notably the Nazi killing of the Jews in the Holocaust during World War II, and to other atrocities, acts of genocide, or ethnic violence.",
+      illustrativeExamples: [
+        "Armenians in the Ottoman Empire during and after World War I",
+        "Cambodia during the late 1970s",
+        "Tutsi in Rwanda in the 1990s",
+        "Ukraine in the Soviet Union in the 1920s and 1930s"
+      ]
     }
   ],
-
   lecture: {
-    title: "Mass Atrocities After 1900: Causes and Consequences",
-    intro: "Use these cards to trace the causes and consequences of mass atrocities after 1900. The Key Concept names the pattern: extremist groups in power led to the attempted destruction of specific populations. The illustrative examples span the century, from the Armenian Genocide during World War I through the Rwandan Genocide in the 1990s. Study the causes, study the consequences, and look for the structure that repeats.",
+    title: "Mass Atrocities After 1900: A Crime Without a Name",
+    intro: "Ask two questions about every case: Why this group? Why then? The answers are not the same from case to case. Then follow one thread through all of it: a student's question becomes a word, the word becomes a law, and the law, much later, reaches a court. Take your time. This is hard to read.",
     videos: [
       {
-        title: "Heimler's History — AP World Topic 7.8",
-        url: "https://www.youtube.com/results?search_query=Heimler+AP+World+7.8+Mass+Atrocities",
-        prompt: "Watch for how extremist groups in power led to the attempted destruction of specific populations, the causes specific to each case, and the consequences, including international legal frameworks like the Genocide Convention and the ICC."
+        title: "Heimler's History, AP World Topic 7.8",
+        url: "https://www.youtube.com/watch?v=-zGOqCqqX-w",
+        previewImage: "../assets/images/commons/armenian-genocide-memorial-complex-landscape-in-the-morning-after-comm-5a75fe.jpg",
+        prompt: "Choose one case in the video. Listen for one reason it happened to that group and one reason it happened at that time. If a number in the video is different from the number on this page, write down both. Counts of the dead are estimates, and historians do not all agree."
       }
     ],
     segments: [
       {
-        title: "Why We Study This",
+        title: "I. A Crime With No Name",
         bullets: [
-          "In Topic 7.7 you saw **total state power over populations**, governments mobilizing everything for war, with totalitarian states using ideology to repress basic freedoms and dominate daily life. Now follow that power to its **most extreme result.**",
-          "The Key Concept states the claim: the **rise of extremist groups in power** led to the **attempted destruction of specific populations.** This topic asks why it happened and what followed.",
-          "The purpose is clear: historians study **mass atrocities** to understand their **causes and consequences** and to recognize the **patterns that precede them.** That analytical frame, not graphic detail, is what the CED tests.",
-          "Ground it in the thematic focus: **Social Interactions and Organization (SIO)**, how societies **group their members**, how those norms govern interactions, and what happens when a regime **defines a group as an enemy.**"
+          "During World War I the government of the Ottoman Empire deported and killed huge numbers of its own Armenian people. After the war **Talaat Pasha**, one of its top leaders, was sentenced to death by a court in his own country. He had already escaped to Germany.",
+          "In **March 1921** an Armenian named Soghomon Tehlirian shot Talaat dead in Berlin. A jury let Tehlirian go.",
+          "**Raphael Lemkin**, a Polish Jewish law student, later remembered his question: \"Why is a man punished when he kills another man, yet the killing of a million is a lesser crime than the killing of an individual?\" The law had no answer.",
+          "A **mass atrocity** is terrible violence, on purpose, against a very large number of people. In each case here, **extremists** held power: people who will use any means, violence included, to force their idea of how a country should be."
         ],
-        image: { title: '', caption: '', url: '', sourceUrl: '' }
+        image: {
+          title: "Raphael Lemkin",
+          caption: "Raphael Lemkin, who later made the word \"genocide.\" The photograph has no date. Center for Jewish History, New York. No known copyright restrictions.",
+          url: "../assets/images/commons/raphael-lemkin-photograph-6-ff1aaa.jpg",
+          sourceUrl: "https://commons.wikimedia.org/wiki/File:Raphael_Lemkin,_Photograph_6.jpg"
+        }
       },
       {
-        title: "Causes: Extremism in Power",
+        title: "II. Before the Law: The Armenians, 1915",
         bullets: [
-          "The Key Concept's named example: the **Nazi regime's** ideology of **racial supremacy** and **antisemitism** drove the systematic dehumanization of Jews and other minority groups through **propaganda, exclusion, and persecution.**",
-          "The result was the **Holocaust**, the systematic murder of approximately **six million Jews** during World War II, along with millions of Roma, disabled persons, political prisoners, and others deemed enemies of the state.",
-          "This is the KC's core claim in action: when an **extremist group** holds **unchecked state power**, it can redefine who belongs to the nation, and attempt to destroy those it excludes.",
-          "The structure is what matters for the exam: **ideology in power → dehumanization of a defined group → attempted destruction.** Every illustrative example follows a version of this arc."
+          "**Why this group?** About 1.5 million Armenians, most of them Christians, lived in the Ottoman Empire. The nationalists in control, often called the **Young Turks**, wanted a nation that was Turkish and Muslim.",
+          "**Why then?** In **January 1915** Russia badly beat an Ottoman army near many Armenian towns. Most Armenian soldiers had been loyal. Some Armenians had joined the Russians. The leaders blamed Armenians as a people.",
+          "In **April 1915** Armenian leaders were arrested in the capital. From May families were forced from their homes and marched toward the desert of Syria. Many were killed; many died of hunger, thirst and disease. At least **664,000** people died, and possibly as many as **1.2 million**.",
+          "**What followed?** Britain, France and Russia promised to punish the leaders, but most got away. Survivors began again in other lands. Most historians call it a **genocide**. The government of Turkey says that it was not."
         ],
-        image: { title: '', caption: '', url: '', sourceUrl: '' }
+        image: {
+          title: "An orphanage in Alexandropol",
+          caption: "Children at an orphanage of Near East Relief, an American charity, in Alexandropol (now Gyumri, Armenia). They stand so that they spell out \"America we thank you.\" The year is not certain. The photographer is not recorded. Public domain.",
+          url: "../assets/images/commons/armenian-orphans-of-the-near-east-relief-orphanage-in-alexandropol-now-30902e.jpg",
+          sourceUrl: "https://commons.wikimedia.org/wiki/File:Armenian_orphans_of_the_Near_East_Relief_orphanage_in_Alexandropol_(now_Gyumri,_Armenia).jpg"
+        }
       },
       {
-        title: "The Armenian Genocide",
+        title: "II. Before the Law: Ukraine, 1932 and 1933",
         bullets: [
-          "**Armenians in the Ottoman Empire during and after World War I.** The **Young Turk government** launched a campaign of **mass deportation and extermination**, driven by fear of disloyalty during wartime and the desire to maintain territorial control.",
-          "An estimated **1.5 million Armenians** were killed through execution, forced marches into the desert, starvation, and systematic violence. The Armenian population of Anatolia was nearly destroyed.",
-          "Callback to **Topic 7.1**: you studied the Ottoman Empire's decline and the pressures of nationalism and imperial collapse. The Armenian Genocide occurred inside that collapse, wartime crisis and nationalist ideology converging on a vulnerable minority.",
-          "The same structure applies: **extremist ideology** (ethnic nationalism), **unchecked state authority** (wartime emergency), **dehumanization** (accusations of disloyalty), and **crisis conditions** (the war itself)."
+          "In Topic 7.4 Stalin's government took over the farms, and a famine killed at least 5 million people across the Soviet Union. About **3.5 to 3.9 million** of them died in **Ukraine**. Kazakhstan lost an even larger share of its people.",
+          "Villages were told to hand over more grain than they could spare. A village that fell short could go on a **blacklist**, and no goods could reach it. In **January 1933** an order signed by Stalin stopped peasants from leaving Ukraine to look for food.",
+          "**Why then?** Stalin wanted grain for the cities and the factories. He also feared peasants who fought back, and a Ukraine that might want to be its own nation. Police arrested thousands of Ukrainian writers, teachers and church leaders.",
+          "Historians agree that the government's own policies caused the famine. They disagree about its **intent**: to break the peasants, or to destroy Ukrainians as a people. Ukraine calls the famine the **Holodomor**, which means death by hunger."
         ],
-        image: { title: '', caption: '', url: '', sourceUrl: '' }
+        image: {
+          title: "A memorial in Kyiv",
+          caption: "The memorial to the victims of the famine in Kyiv, Ukraine. A modern photograph, July 2012, by Andriy155. CC BY 3.0.",
+          url: "../assets/images/commons/holodomor-genocide-memorial-kyiv-62adee.jpg",
+          sourceUrl: "https://commons.wikimedia.org/wiki/File:Holodomor_Genocide_Memorial_Kyiv.JPG"
+        }
       },
       {
-        title: "The Holodomor (1932–1933)",
+        title: "III. The Holocaust: From Lies to Mass Murder",
         bullets: [
-          "**Ukraine in the Soviet Union in the 1920s and 1930s.** A **man-made famine** produced by **forced collectivization** and **grain requisitioning** under Stalin's regime aimed at suppressing **Ukrainian nationalism** and consolidating state control.",
-          "Callback to the **Five-Year Plans** from **Topic 7.4**: you studied Soviet industrialization and collectivized agriculture. The Holodomor was collectivization turned into a weapon, the state seizing grain from a population it sought to break.",
-          "**Millions perished.** The famine was not a natural disaster; it was the result of deliberate state policy targeting a specific national population.",
-          "The structure holds: **ideological control** (Stalinist communism), **unchecked state power** (the command economy and political repression), **a defined target** (Ukrainian national identity), and **crisis conditions** manufactured by the state itself."
+          "**Why this group?** In 1933 Jews were less than one percent of the people of Germany. **Antisemitism**, the hatred of Jews, was centuries old. The Nazis said Jews were a separate race and an enemy inside the nation, and blamed them for losing World War I. None of it was true.",
+          "**Step by step.** 1933: Jews were pushed out of government jobs. **1935**: a law took away their citizenship. **November 1938**: more than 1,400 synagogues burned, and about 26,000 Jewish men were sent to camps. Most countries would not agree to take more refugees.",
+          "**Why then?** War. Germany conquered Poland in 1939 and invaded the Soviet Union in 1941, and millions more Jews came under Nazi rule. Many were forced into a **ghetto**. Units shot Jews town by town. Then came camps built for killing. By 1945 the Nazis and those who helped them had murdered **six million Jews**, two out of every three in Europe. This is the **Holocaust**.",
+          "They also murdered more than 3 million Soviet prisoners of war, at least 250,000 Roma and at least 250,000 people with disabilities. Jews **resisted**: about 700 young people fought in the Warsaw ghetto in 1943, and others buried an archive so that the truth would be found."
         ],
-        image: { title: '', caption: '', url: '', sourceUrl: '' }
+        image: {
+          title: "The Great Synagogue of Warsaw",
+          caption: "The Great Synagogue of Warsaw, Poland, before 1898. Before the war about three in ten people in the city were Jewish. German forces blew this building up on 16 May 1943. The photographer is not recorded. Public domain.",
+          url: "../assets/images/commons/wielka-synagoga-w-warszawie-przed-1898-4f97be.jpg",
+          sourceUrl: "https://commons.wikimedia.org/wiki/File:Wielka_Synagoga_w_Warszawie_przed_1898.jpg"
+        }
       },
       {
-        title: "Cambodia (1975–1979)",
+        title: "IV. A Word and a Law",
         bullets: [
-          "The **Khmer Rouge** under **Pol Pot** seized power and attempted to force an **agrarian communist transformation**, emptying cities, abolishing money, and dismantling modern institutions in pursuit of a radical ideological vision.",
-          "**Intellectuals, professionals, and ethnic minorities** were systematically targeted. An estimated **1.7 million deaths** resulted from execution, forced labor, and starvation, roughly a quarter of the country's population.",
-          "The same structure: **extremist ideology** (radical agrarian communism), **total state control** (the Khmer Rouge dismantled every institution), **dehumanization** (anyone connected to education, urban life, or minority identity became an enemy), and **crisis conditions** produced by the regime itself.",
-          "Cambodia shows that the pattern is not limited to one region or one ideology, **any extremist group with unchecked power** can produce mass atrocity."
+          "Lemkin escaped to the United States. The Nazis murdered 49 members of his family. In **1944** he joined a Greek word for a people, *genos*, to *-cide*, from Latin, which means killing: **genocide**, the attempt to destroy a group of people because of who they are.",
+          "At **Nuremberg** in 1945 and 1946 the Allies put 22 Nazi leaders on trial. The judges said that crimes are \"committed by men, not by abstract entities.\" A leader could not hide behind his government. But genocide was still not a crime in law.",
+          "On **9 December 1948** the United Nations passed the **Genocide Convention**, 56 votes to none. A convention is an agreement between countries. This one made two promises: to **prevent** genocide and to **punish** it.",
+          "It protects national, ethnic, racial and religious groups. Political groups were left off the list. Someone must prove **intent**: that the leaders meant to destroy the group."
         ],
-        image: { title: '', caption: '', url: '', sourceUrl: '' }
+        image: {
+          title: "On trial at Nuremberg",
+          caption: "Nazi leaders in the dock at Nuremberg, Germany, 1945 or 1946. Photograph by Ray D'Addario, U.S. National Archives. Public domain.",
+          url: "../assets/images/commons/nuremberg-trials-looking-down-on-defendants-dock-circa-1945-1946-nara-fffe03.jpg",
+          sourceUrl: "https://commons.wikimedia.org/wiki/File:Nuremberg_Trials._Looking_down_on_defendants_dock,_circa_1945-1946._-_NARA_-_540127.jpg"
+        }
       },
       {
-        title: "Rwanda (1994)",
+        title: "V. After the Law: Cambodia, 1975 to 1979",
         bullets: [
-          "The **Tutsi population** was targeted by the **Hutu majority government** in a genocide that killed an estimated **800,000 Tutsis and moderate Hutus** in roughly **100 days.**",
-          "The roots ran deep: **colonial policies** had entrenched ethnic divisions by favoring the **Tutsi minority** under Belgian rule, creating long-standing resentment that post-independence governments exploited rather than healed.",
-          "**Radio propaganda** dehumanized Tutsis and called for their destruction. The **international community's failure to intervene** allowed the killing to continue at extraordinary speed.",
-          "The same structure, one more time: **extremist ideology** (Hutu Power), **state authority weaponized** (the government organized the killing), **dehumanization** (propaganda and colonial-era categories), and **crisis conditions** (the civil war and assassination of the president)."
+          "On **17 April 1975** the **Khmer Rouge**, a Communist army, won a civil war and took the capital, Phnom Penh. That same day they began ordering its two million people out to the countryside.",
+          "**Why these groups?** The Khmer Rouge wanted a nation of farmers with no money, no religion and no foreign ways, and they wanted it at once. City people, teachers, monks and old officials were treated as enemies. So were the Vietnamese, and the Cham, who are Muslims.",
+          "**Why then?** They had just won, and nobody inside the country could stop them.",
+          "Between **1.5 and 2 million** people died in less than four years. Many were killed; many others died of hunger, overwork and disease. Most were Khmer, the same people as their rulers. Vietnam's army drove the Khmer Rouge from the capital in January 1979."
         ],
-        image: { title: '', caption: '', url: '', sourceUrl: '' }
+        image: {
+          title: "A school that became a prison",
+          caption: "Buildings of a former high school in Phnom Penh. The Khmer Rouge made it a secret prison called S-21. Today it is the Tuol Sleng Genocide Museum. A modern photograph, 2009, by Adam Jones. CC BY-SA 3.0.",
+          url: "../assets/images/commons/tuol-sleng-s21-phnom-penh-01-ae1288.jpg",
+          sourceUrl: "https://commons.wikimedia.org/wiki/File:Tuol_Sleng_-_S21_-_Phnom_Penh_-_01.JPG"
+        }
       },
       {
-        title: "Consequences",
+        title: "V. After the Law: Rwanda, 1994",
         bullets: [
-          "**Cultural trauma** carried by survivors and descendants, communities shattered, histories interrupted, intergenerational pain that persists long after the killing stops.",
-          "**International legal frameworks** built in response: the **Genocide Convention (1948)** defined genocide in international law for the first time; the **International Criminal Court (ICC)** was established to prosecute individuals for genocide, crimes against humanity, and war crimes.",
-          "**Political change and reconciliation efforts**: post-genocide **Rwanda** undertook community-based justice (gacaca courts) and national reconciliation; the Nuremberg and Tokyo tribunals established the precedent that individuals, not just states, bear responsibility for atrocities.",
-          "**Global awareness and human rights advocacy**: each atrocity strengthened the argument that the international community has a responsibility to prevent genocide, even as the repeated failure to act revealed how far practice lagged behind principle."
+          "Hutu and **Tutsi** spoke one language and lived as neighbors. It was not an ancient hatred. When Belgium ruled Rwanda it favored the Tutsi, and in the 1930s it put each person's group on an **identity card**.",
+          "**Why then?** In 1990 an army of Tutsi exiles attacked, and a war began. In 1993 a peace deal said that power would be shared. **Hutu extremists** would not accept it. A private radio station called the Tutsi the enemy.",
+          "In **January 1994** the general of a small UN force warned that a mass killing was being planned. He was told that his orders did not let him act. In April the president's plane was shot down, and extremists took over the government.",
+          "In about a hundred days soldiers, militias and many ordinary people murdered Tutsi, and Hutu who stood against the killing: at least **500,000** people, and many estimates are 800,000 or more. The UN voted to make its force smaller. The killing ended when the army led by Tutsi won the war. That army killed civilians too."
         ],
-        image: { title: '', caption: '', url: '', sourceUrl: '' }
+        image: {
+          title: "Names at the memorial in Kigali",
+          caption: "Part of a wall of names at the Kigali Genocide Memorial, Rwanda. A modern photograph, July 2007, by Fanny Schertzer. CC BY-SA 3.0.",
+          url: "../assets/images/commons/kigali-memorial-centre-5-b318c2.jpg",
+          sourceUrl: "https://commons.wikimedia.org/wiki/File:Kigali_Memorial_Centre_5.jpg"
+        }
       },
       {
-        title: "Recognizing the Pattern",
+        title: "VI. What Followed",
         bullets: [
-          "Across all five cases the **same structure recurs**: an **extremist ideology in power**, the **dehumanization of a defined group**, **crisis conditions** that create opportunity, and **unchecked state authority** that removes restraints.",
-          "This is the analytical frame the CED tests: not graphic detail, but **causation**, what conditions produce mass atrocity, and what consequences follow when a society fails to prevent it.",
-          "The **Causes and Consequences Matrix** module asks you to map this pattern yourself, regime, conditions, target, and consequences, across the five cases. Building the matrix is the exam-level skill: using specific evidence to support a causal argument.",
-          "Carry the thread forward: **Topic 7.9** asks you to explain causes and consequences across the entire unit. The mass-atrocity pattern, extremism plus unchecked power, is one of the strongest causal threads you can pull through the **7.9 capstone.**"
+          "**For people:** whole communities were gone. After 1945 more than 250,000 Jewish survivors lived for a time in camps and cities for people who had lost their homes, and many went on to new countries. In Rwanda survivors and killers had to live near each other again.",
+          "**For memory:** survivors built memorials, recorded what they had seen and taught their children the names.",
+          "**For law:** in **1998** a UN court found Jean-Paul Akayesu, a Rwandan mayor, guilty of genocide. No international court had done that before. In Rwanda, village courts called **gacaca** heard more than a million cases. In **2018** a court in Cambodia found two old Khmer Rouge leaders guilty of genocide. Since 2002 there has been a permanent **International Criminal Court**. The United States, Russia and China have not joined it.",
+          "The promise to prevent was broken. The promise to punish was partly kept, and late. You have now seen what caused the wars, and what caused the atrocities. **Which causes of global conflict mattered most?** That is Topic 7.9."
         ],
-        image: { title: '', caption: '', url: '', sourceUrl: '' }
+        image: {
+          title: "A village court in Rwanda",
+          caption: "A gacaca hearing in Rwanda, 29 July 2006. Photograph by Scott Chacon. CC BY 2.0.",
+          url: "../assets/images/commons/gacaca-trial-58adc0.jpg",
+          sourceUrl: "https://commons.wikimedia.org/wiki/File:Gacaca_trial.jpg"
+        }
       }
     ]
   },
-
   map: {
-    title: "Map: Mass Atrocities After 1900",
+    title: "Map: Before the Law and After It",
     url: "../assets/images/instructional-maps/topic-7-8.svg",
     sourceUrl: "../assets/images/instructional-maps/topic-7-8.svg",
-    caption: "Five cases, four continents, the geography of mass atrocities after 1900 spans the Ottoman Empire, Nazi-occupied Europe, Soviet Ukraine, Cambodia, and Rwanda.",
-    intro: "Use the map to locate the five cases named in the CED's illustrative examples. Geography matters: each atrocity occurred in a specific political and territorial context, imperial collapse, wartime occupation, Cold War instability, post-colonial division. Connecting place to cause strengthens your causal argument.",
-    prompt: "Locate the Ottoman Empire (Armenia), Nazi Germany and occupied Europe, Soviet Ukraine, Cambodia, and Rwanda on the map. For each location, identify one geographic or political factor that contributed to the conditions enabling mass atrocity. How does the geographic spread of these cases support the argument that mass atrocities are not limited to one region or one ideology?",
+    caption: "A BeHistorical instructional map: the five cases in this lesson, before and after the Genocide Convention of December 1948, and four courts. Shaded regions are approximate, not borders. The Nazis murdered Jews from nearly all of occupied Europe.",
+    intro: "Two colors divide the map at one date: December 1948, when the United Nations passed a law against genocide. The dots are courts where leaders were tried.",
+    prompt: "First, look at the two colors. What does the second color tell you about what the law of 1948 did not do? Then look at the four dots, and use the map key to match courts to cases. Which two cases have no court on this map? What might it mean for survivors when almost nobody is punished?",
     notes: [
-      "**The Ottoman Empire / Armenia**, the Armenian Genocide took place during the collapse of the Ottoman Empire and World War I, in Anatolia and the Syrian desert.",
-      "**Nazi Germany / Eastern Europe**, the Holocaust was centered in occupied Poland and Eastern Europe, where the Nazi regime built the infrastructure of systematic killing.",
-      "**Soviet Ukraine**, the Holodomor struck Ukraine's agricultural heartland, where forced collectivization and grain seizure produced a man-made famine.",
-      "**Cambodia**, the Khmer Rouge emptied cities and forced the population into agrarian labor camps across the country.",
-      "**Rwanda**, a small, densely populated country in Central Africa where colonial-era ethnic divisions were weaponized into genocide."
+      "**Green** marks cases before the Genocide Convention. **Purple** marks cases after it.",
+      "**Nuremberg**: Nazi leaders on trial, 1945 to 1946. **Arusha**, in Tanzania: the UN court for Rwanda, which gave its first verdict in 1998. **Phnom Penh**: verdicts against Khmer Rouge leaders, the last in 2018. **The Hague**: the International Criminal Court, from 2002.",
+      "The shaded part of Europe is where the largest number of Jews lived before the war. People were deported to their deaths from much farther away.",
+      "After World War I courts in Constantinople, the Ottoman capital, did sentence several leaders for the killing of the Armenians. Most of them had already left the country."
     ]
   },
-
   deepReading: {
-    title: "What States Did With Their New Capacity",
-    desc: "A textbook-depth companion that gives five recurring conditions behind mass atrocity and then tests them against the Armenian Genocide, the Holodomor, Cambodia and Rwanda, does the Holocaust as an escalation through steps that each passed without cost, and assesses what was built afterward. Names contested classifications as contested. Optional, and useful when a checkpoint asks for causes and consequences.",
+    title: "From a Question to a Courtroom",
+    desc: "A longer companion to the First & 10. Read what an ambassador wrote home in 1915, what Stalin's order said and left out, how a law of 1935 became mass murder by 1941, how one man got the world to make a law, what the United Nations was told about Rwanda, and what the courts could and could not repair. Optional, for students who want to know more.",
     url: "deep-reading-topic-7-8-mass-atrocities.html"
   },
-
   first10: {
-    title: "First & 10: Mass Atrocities After 1900",
-    note: "Read the First & 10 narrative, answer the three questions, build your AI Coach prompt, then return to the 7.8 lesson path."
+    title: "First & 10: A Crime Without a Name",
+    note: "Read the First & 10, answer the three questions and rate your confidence, then return to the 7.8 lesson path. It is hard to read. Take your time."
   },
-
   images: [],
-
   evidenceLab: {
-    title: "Evidence Lab: Causes and Consequences Across Cases",
-    task: "Choose one mass atrocity from the illustrative examples and identify the specific evidence, the regime in power, the ideology, the targeted population, and the consequences, that supports the Key Concept's claim that extremist groups in power led to the attempted destruction of specific populations. Use evidence from the concept cards.",
-    prompt: "The [case] illustrates the Key Concept because... The extremist group in power was... The targeted population was... The specific cause was... The consequence was... This is evidence that..."
+    title: "Evidence Lab: Build and Test a Claim",
+    task: "Choose one card about why a mass atrocity happened and one card about what people or courts did about it. Name a detail in each.",
+    prompt: "My claim is... One card shows... The other card shows... What these cards cannot show is..."
   },
-
   primarySource: {
-    title: "Primary Source: Convention on the Prevention and Punishment of the Crime of Genocide (1948), Article II",
-    intro: "After the Holocaust, the international community sought to define genocide in law so that it could be recognized, prevented, and punished. In 1948, the United Nations adopted the Genocide Convention, the first human rights treaty approved by the General Assembly. Article II defines genocide not by scale but by intent: the deliberate attempt to destroy a group in whole or in part. Read the definition as a consequence of the atrocities you have studied, and as an attempt to prevent future ones.",
-    text: "In the present Convention, genocide means any of the following acts committed with intent to destroy, in whole or in part, a national, ethnical, racial or religious group, as such: (a) Killing members of the group; (b) Causing serious bodily or mental harm to members of the group; (c) Deliberately inflicting on the group conditions of life calculated to bring about its physical destruction in whole or in part; (d) Imposing measures intended to prevent births within the group; (e) Forcibly transferring children of the group to another group.",
+    title: "Primary Source: The Genocide Convention, 1948",
+    intro: "The United Nations passed this agreement on 9 December 1948, three years after the end of World War II. The countries that join it are called the \"Contracting Parties.\" Raphael Lemkin had worked for years to get it. These are four of its nineteen articles. \"Undertake\" means promise. \"Intent\" is what someone means to do. \"Ethnical\" means ethnic. \"Constitutionally responsible rulers\" are the leaders of a government.",
+    text: "Article 1. The Contracting Parties confirm that genocide, whether committed in time of peace or in time of war, is a crime under international law which they undertake to prevent and to punish.<br><br>Article 2. In the present Convention, genocide means any of the following acts committed with intent to destroy, in whole or in part, a national, ethnical, racial or religious group, as such: (a) Killing members of the group; (b) Causing serious bodily or mental harm to members of the group; (c) Deliberately inflicting on the group conditions of life calculated to bring about its physical destruction in whole or in part; (d) Imposing measures intended to prevent births within the group; (e) Forcibly transferring children of the group to another group.<br><br>Article 4. Persons committing genocide or any of the other acts enumerated in Article 3 shall be punished, whether they are constitutionally responsible rulers, public officials or private individuals.<br><br>Article 8. Any Contracting Party may call upon the competent organs of the United Nations to take such action under the Charter of the United Nations as they consider appropriate for the prevention and suppression of acts of genocide ...",
     questions: [
-      "The Convention defines genocide by intent, 'committed with intent to destroy, in whole or in part.' Why does the definition focus on intent rather than on the number of victims? How does this legal definition help distinguish genocide from other forms of mass violence?",
-      "Apply Article II to one of the illustrative examples (the Holocaust, the Armenian Genocide, the Holodomor, Cambodia, or Rwanda). Which specific clause, (a) through (e), most directly describes what happened in your chosen case? Use evidence from the concept cards.",
-      "The Genocide Convention was adopted in 1948, after the Holocaust. But the Armenian Genocide occurred decades earlier, and the Rwandan Genocide occurred decades later. What does the gap between the Convention's adoption and the continued occurrence of genocide suggest about the relationship between international law and the prevention of mass atrocities?"
+      "Article 2 says that the acts must be done \"with intent to destroy\" a group. Why would the writers put intent in the law? How does that one word help explain why historians still argue about Ukraine?",
+      "Article 4 says that rulers can be punished. Think back to Talaat Pasha in 1921. What problem does this article try to fix?",
+      "Read Article 8 again. It says that a country \"may\" ask the United Nations to act. What does the word \"may\" leave open? Use what happened in Rwanda in 1994 to explain why that matters."
     ]
   }
 };

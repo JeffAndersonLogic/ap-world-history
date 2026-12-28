@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="map-title map-desc">
-  <title id="map-title">Mass Atrocities After 1900</title>
-  <desc id="map-desc">Topic 7.8 instructional map for AP World History: Mass Atrocities After 1900. Topic 7.8 · Where, and under what conditions</desc>
+  <title id="map-title">Before the Law and After It: Five Cases, Four Courts</title>
+  <desc id="map-desc">Topic 7.8 instructional map for AP World History: Before the Law and After It: Five Cases, Four Courts. Topic 7.8 · Mass Atrocities After 1900</desc>
   <defs>
     <linearGradient id="paper" x1="0" x2="1" y1="0" y2="1">
       <stop offset="0" stop-color="#FFFDF7"/><stop offset="1" stop-color="#F1E7D5"/>
@@ -67,46 +67,51 @@
   </g>
 
   <g id="highlights">
-    <ellipse cx="946.7" cy="283.3" rx="48.9" ry="27.8" fill="#9FB0AE" fill-opacity="0.5" stroke="#4E6260" stroke-width="4"/>
-    <ellipse cx="871.1" cy="222.2" rx="115.6" ry="61.1" fill="#B49AA8" fill-opacity="0.5" stroke="#6B4A5A" stroke-width="4"/>
-    <ellipse cx="1297.8" cy="311.1" rx="66.7" ry="61.1" fill="#D2B48C" fill-opacity="0.5" stroke="#8E7A55" stroke-width="4"/>
-    <ellipse cx="888.9" cy="500.0" rx="57.8" ry="44.4" fill="#B6C2A2" fill-opacity="0.5" stroke="#5E6B4C" stroke-width="4"/>
-    <ellipse cx="915.6" cy="216.7" rx="66.7" ry="44.4" fill="#C08552" fill-opacity="0.5" stroke="#8C5A2B" stroke-width="4"/>
-    <ellipse cx="1266.7" cy="455.6" rx="57.8" ry="55.6" fill="#C9A46A" fill-opacity="0.5" stroke="#6B3E1F" stroke-width="4"/>
+    <ellipse cx="980.0" cy="285.6" rx="24.4" ry="15.6" fill="#B6C2A2" fill-opacity="0.5" stroke="#5E6B4C" stroke-width="4"/>
+    <ellipse cx="946.7" cy="225.6" rx="26.7" ry="16.7" fill="#B6C2A2" fill-opacity="0.5" stroke="#5E6B4C" stroke-width="4"/>
+    <ellipse cx="873.3" cy="208.9" rx="40.0" ry="25.6" fill="#B6C2A2" fill-opacity="0.5" stroke="#5E6B4C" stroke-width="4"/>
+    <ellipse cx="1266.7" cy="430.0" rx="15.1" ry="16.7" fill="#B49AA8" fill-opacity="0.5" stroke="#6B4A5A" stroke-width="4"/>
+    <ellipse cx="932.9" cy="510.6" rx="11.6" ry="14.4" fill="#B49AA8" fill-opacity="0.5" stroke="#6B4A5A" stroke-width="4"/>
   </g>
   <g id="flows">
     
   </g>
   <g id="region-labels">
-    <text class="region halo" x="946.7" y="337.1" text-anchor="middle" fill="#1A1C1D"><tspan x="946.7" dy="0">ARMENIANS, 1915</tspan></text>
-    <text class="region halo" x="871.1" y="297.3" text-anchor="middle" fill="#1A1C1D"><tspan x="871.1" dy="0">THE HOLOCAUST</tspan></text>
-    <text class="region halo" x="1297.8" y="398.2" text-anchor="middle" fill="#1A1C1D"><tspan x="1297.8" dy="0">NANJING, 1937</tspan></text>
-    <text class="region halo" x="888.9" y="570.4" text-anchor="middle" fill="#1A1C1D"><tspan x="888.9" dy="0">RWANDA, 1994</tspan></text>
-    <text class="region halo" x="915.6" y="263.1" text-anchor="middle" fill="#1A1C1D"><tspan x="915.6" dy="0">BOSNIA, 1992-95</tspan></text>
-    <text class="region halo" x="1266.7" y="537.1" text-anchor="middle" fill="#1A1C1D"><tspan x="1266.7" dy="0">CAMBODIA,</tspan><tspan x="1266.7" dy="25">1975-79</tspan></text>
+    <text class="region halo" x="1022.4" y="292.6" text-anchor="start" fill="#1A1C1D"><tspan x="1022.4" dy="0">ARMENIANS, 1915</tspan></text>
+    <text class="region halo" x="991.3" y="232.6" text-anchor="start" fill="#1A1C1D"><tspan x="991.3" dy="0">UKRAINE, 1932-33</tspan></text>
+    <text class="region halo" x="933.3" y="158.3" text-anchor="middle" fill="#1A1C1D"><tspan x="933.3" dy="0">THE HOLOCAUST,</tspan><tspan x="933.3" dy="25">1941 TO 1945</tspan></text>
+    <text class="region halo" x="1266.7" y="364.3" text-anchor="middle" fill="#1A1C1D"><tspan x="1266.7" dy="0">CAMBODIA,</tspan><tspan x="1266.7" dy="25">1975-79</tspan></text>
+    <text class="region halo" x="932.9" y="472.1" text-anchor="middle" fill="#1A1C1D"><tspan x="932.9" dy="0">RWANDA, 1994</tspan></text>
   </g>
   <g id="places">
-    
+    <circle class="city" cx="849.3" cy="225.0" r="10"/>
+    <text class="place halo" x="829.3" y="257.0" text-anchor="end">Nuremberg</text>
+    <text class="placenote halo" x="829.3" y="279.0" text-anchor="end">trial, 1945 to 1946</text>
+    <circle class="city" cx="963.1" cy="518.9" r="10"/>
+    <text class="place halo" x="983.1" y="514.9" text-anchor="start">Arusha</text>
+    <text class="placenote halo" x="983.1" y="536.9" text-anchor="start">UN court for Rwanda</text>
+    <circle class="city" cx="1266.2" cy="435.6" r="10"/>
+    <text class="place halo" x="1286.2" y="431.6" text-anchor="start">Phnom Penh</text>
+    <text class="placenote halo" x="1286.2" y="453.6" text-anchor="start">verdict, 2018</text>
+    <circle class="city" cx="819.1" cy="210.6" r="10"/>
+    <text class="place halo" x="799.1" y="194.6" text-anchor="end">The Hague</text>
+    <text class="placenote halo" x="799.1" y="216.6" text-anchor="end">court from 2002</text>
   </g>
 
   <g id="titleband">
     <rect x="0" y="0" width="1600" height="118" fill="url(#paper)" opacity=".93"/>
     <rect x="0" y="118" width="1600" height="5" fill="#C9A46A"/>
-    <text class="title" x="46" y="62">Mass Atrocities After 1900</text>
-    <text class="subtitle" x="48" y="97">Topic 7.8 · Where, and under what conditions</text>
+    <text class="title" x="46" y="62">Before the Law and After It: Five Cases, Four Courts</text>
+    <text class="subtitle" x="48" y="97">Topic 7.8 · Mass Atrocities After 1900</text>
   </g>
 
-  <g id="legend" transform="translate(46,688)">
-    <rect x="0" y="0" width="640" height="244" rx="14" fill="url(#paper)" stroke="#3E4447" stroke-width="2" opacity=".97"/>
+  <g id="legend" transform="translate(46,820)">
+    <rect x="0" y="0" width="640" height="112" rx="14" fill="url(#paper)" stroke="#3E4447" stroke-width="2" opacity=".97"/>
     <text class="small" x="18" y="28" font-weight="700">Map Key</text>
-      <rect x="18" y="38" width="40" height="23" rx="4" fill="#9FB0AE" fill-opacity=".6" stroke="#4E6260" stroke-width="3"/><text class="small" x="74" y="56">Armenian genocide under the Ottoman Empire, 1915</text>
-      <rect x="18" y="71" width="40" height="23" rx="4" fill="#B49AA8" fill-opacity=".6" stroke="#6B4A5A" stroke-width="3"/><text class="small" x="74" y="89">The Holocaust: European Jews, Roma, and others, 1941-1945</text>
-      <rect x="18" y="104" width="40" height="23" rx="4" fill="#D2B48C" fill-opacity=".6" stroke="#8E7A55" stroke-width="3"/><text class="small" x="74" y="122">Japanese atrocities in China, from 1937</text>
-      <rect x="18" y="137" width="40" height="23" rx="4" fill="#B6C2A2" fill-opacity=".6" stroke="#5E6B4C" stroke-width="3"/><text class="small" x="74" y="155">Rwandan genocide, 1994</text>
-      <rect x="18" y="170" width="40" height="23" rx="4" fill="#C08552" fill-opacity=".6" stroke="#8C5A2B" stroke-width="3"/><text class="small" x="74" y="188">Ethnic cleansing in the former Yugoslavia</text>
-      <rect x="18" y="203" width="40" height="23" rx="4" fill="#C9A46A" fill-opacity=".6" stroke="#6B3E1F" stroke-width="3"/><text class="small" x="74" y="221">Khmer Rouge mass killing in Cambodia</text>
+      <rect x="18" y="38" width="40" height="23" rx="4" fill="#B6C2A2" fill-opacity=".6" stroke="#5E6B4C" stroke-width="3"/><text class="small" x="74" y="56">Before the Genocide Convention of December 1948</text>
+      <rect x="18" y="71" width="40" height="23" rx="4" fill="#B49AA8" fill-opacity=".6" stroke="#6B4A5A" stroke-width="3"/><text class="small" x="74" y="89">After the Convention</text>
   </g>
 
   <rect x="0" y="948" width="1600" height="52" fill="url(#paper)" opacity=".93"/>
-  <text class="tiny" x="46" y="980">BeHistorical instructional map. Locations are marked so students can analyze the political conditions that made mass violence possible, and the international responses that did or did not follow.</text>
+  <text class="tiny" x="46" y="980">The dots mark courts named in this lesson. Shaded regions are approximate, not borders. The Nazis murdered Jews from nearly all of occupied Europe.</text>
 </svg>

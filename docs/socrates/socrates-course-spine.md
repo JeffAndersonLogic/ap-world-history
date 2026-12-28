@@ -1259,21 +1259,21 @@ Strong answer checklist: Name specific new technology and tactics: the atomic bo
 
 ## 7.8 Mass Atrocities After 1900
 
-**Where this sits.** Unit 7: Global Conflict, c. 1900 to the present. How the rise of extremist groups in power led to genocide, ethnic violence, and the attempted destruction of specific populations — and how the world responded with new legal frameworks, from the Genocide Convention to the International Criminal Court
+**Where this sits.** Unit 7: Global Conflict, c. 1900 to the present. Extremist groups took power and set out to destroy groups of people they called enemies: why it happened to these people, why it happened then, and what survivors and the world did next
 
 **College Board key concepts.**
 - Unit 7: Learning Objective H (Learning Objective): Explain the various causes and consequences of mass atrocities in the period from 1900 to the present.
 - KC-6.2.III.C (Social Interactions and Organization): The rise of extremist groups in power led to the attempted destruction of specific populations, notably the Nazi killing of the Jews in the Holocaust during World War II, and to other atrocities, acts of genocide, or ethnic violence. Illustrative examples: Armenians in the Ottoman Empire during and after World War I, Cambodia during the late 1970s, Tutsi in Rwanda in the 1990s, Ukraine in the Soviet Union in the 1920s and 1930s.
 
-**Expected evidence terms.** extremist groups, attempted destruction, Holocaust, Armenian Genocide, Holodomor, Khmer Rouge, Tutsi, genocide, ethnic violence, dehumanization, cultural trauma, Genocide Convention, International Criminal Court, ICC, reconciliation, human rights, international law, survivors, consequences, prevention.
+**Expected evidence terms.** extremist, antisemitism, Reich Citizenship Law, Holocaust, ghetto, World War II, Young Turks, deportation, blacklist, intent, Khmer Rouge, Tutsi, Hutu extremists, identity card, survivors, orphans, memorial, Oneg Shabbat archive, Nuremberg, genocide, Raphael Lemkin, Genocide Convention, Akayesu, gacaca, International Criminal Court, prevent, punish.
 
-**AP skill focus.** Causation practice.
+**AP skill focus.** Making Connections practice: how one development is related to another.
 
-**Checkpoint 1 prompt.** Explain how the rise of extremist groups in power led to the attempted destruction of specific populations after 1900. Use evidence from at least two cases (the Holocaust, the Armenian Genocide, the Holodomor, Cambodia, or Rwanda) and identify the specific causes, the ideology in power, the targeted population, and the conditions that enabled the atrocity.
-Strong answer checklist: Name the extremist group in power and its ideology for at least two cases. Identify the targeted population in each case. Explain the conditions that enabled each atrocity, not just what happened, but why.
+**Checkpoint 1 prompt.** First, explain how the Nazis moved from lies and laws to the mass murder of the Jews of Europe, and what the war made possible. Then choose ONE other case: the Armenians, Ukraine, Cambodia or Rwanda. Explain why that group was attacked, and why it happened at that time. Finish by saying ONE way the causes of your second case were different from the causes of the Holocaust.
+Strong answer checklist: For the Holocaust, name one step before the war and say what it did to people. Say what changed when the war began. For your second case, answer both questions: why this group, and why then. Say what was different. "It was the same" is not an answer here.
 
-**Checkpoint 2 prompt.** Explain the consequences of mass atrocities after 1900. Use specific evidence to discuss at least two types of consequences, cultural trauma carried by survivors and descendants, international legal frameworks (the Genocide Convention, the ICC), political change and reconciliation efforts, or global awareness and human rights advocacy. Explain how the atrocities produced these consequences.
-Strong answer checklist: Name at least two specific consequences with evidence. Explain the causal connection, how the atrocities produced these consequences. Consider both immediate consequences (trauma, political change) and long-term consequences (legal frameworks, advocacy).
+**Checkpoint 2 prompt.** First, explain TWO things that followed from mass atrocities after 1900: ONE for the people who lived through them, and ONE for law or courts. Use a specific example for each. Then make a connection. Choose two events from this topic that you have not already joined in the Skill Builder, and explain how the first one led to the second or made it possible. Give a reason after the word "because."
+Strong answer checklist: Name one consequence for people, with an example. Name one consequence for law or courts, with an example. Join two events. After "because," give a link, not only a date.
 
 ## 7.9 Causation in Global Conflict
 

@@ -3,29 +3,16 @@
 /**
  * Topic 7.8, Mass Atrocities After 1900: the deep reading.
  *
- * Why this exists. The success criteria ask for the Holocaust explained through
- * the rise of an extremist regime, for specific causes in at least two further
- * cases from the Armenian Genocide, the Holodomor, Cambodia and Rwanda, and for
- * consequences including the Genocide Convention, the International Criminal
- * Court, reconciliation in Rwanda and lasting cultural trauma.
+ * Rewritten 2026-12-28 from docs/TOPIC-7-8-STORY-DRAFT.md, for the topic rebuild.
+ * The older chapter gave "five recurring conditions" and tested every case
+ * against them, which taught that all mass atrocities have the same causes. The
+ * CED asks for "various causes", so this chapter keeps the two questions of the
+ * First & 10 (why this group? why then?) and lets the answers differ.
  *
- * The organizing argument, and the volume's spine arriving at its darkest: the
- * atrocities of this century were not committed by mobs. They were committed by
- * states, using the same capacities the rest of Unit 7 describes, censuses,
- * railways, bureaucracies, ideology and mobilized populations, turned on a
- * population inside the state's own reach. That is why this topic belongs in
- * this unit and not in a separate box about human wickedness.
- *
- * Three things carried deliberately:
- *
- *   1. A shared mechanism, written once and then tested against the cases, so
- *      a student has an analytical tool rather than five sad stories.
- *   2. Contested classifications are named as contested, with the human facts
- *      stated as agreed, because that is both honest and what the exam rewards.
- *   3. The chapter is written to be read by teenagers, some of whom will have
- *      family history in it. It is direct about what happened and does not
- *      dwell gratuitously, and it gives the survivors and resisters their
- *      place rather than presenting only victims.
+ * What it adds to the First & 10: what an ambassador wrote home, what a Soviet
+ * order said and left out, who did the work of the Holocaust, how the word
+ * became a law, a mayor who changed sides, and what courts can and cannot do.
+ * Every claim is a row in docs/TOPIC-7-8-CLAIM-LEDGER.md.
  */
 
 module.exports = {
@@ -34,127 +21,118 @@ module.exports = {
   sourceFile: 'deep-reading-topic-7-8-mass-atrocities.html',
   lessonFile: 'lesson-7-8-mass-atrocities.html',
 
-  docTitle: 'BeHistorical | Deep Reading | Topic 7.8: What States Did With Their New Capacity',
+  docTitle: 'BeHistorical | Deep Reading | Topic 7.8: From a Question to a Courtroom',
   eyebrow: 'Topic 7.8 &nbsp;·&nbsp; Deep Reading &nbsp;·&nbsp; AP World History: Modern',
-  titleHtml: 'What States Did With Their New <em>Capacity</em>',
-  deck: `The mass killings of the twentieth century were not carried out by mobs in the dark. They were carried out by governments, using censuses, identity papers, railways, radio and organized bureaucracies, against populations already inside their reach. This chapter is about the shared mechanism, the specific cases, and what the world built afterward to try to make it prosecutable.`,
-  meta: ['Four sections', 'The mechanism, the cases, the Holocaust, the response', 'Read alongside the First & 10'],
-  footerNote: 'Topic 7.8 &nbsp;·&nbsp; What States Did With Their New Capacity &nbsp;·&nbsp; Companion to the First &amp; 10',
+  titleHtml: 'From a Question to a <em>Courtroom</em>',
+  deck: `Why is the killing of a million people a lesser crime than the killing of one? This chapter follows that question through telegrams, orders, laws and verdicts. It is about terrible things. Read it at your own speed, and stop when you need to.`,
+  meta: ['Six sections', 'The Armenians, Ukraine, the Holocaust, the Genocide Convention, Rwanda, the courts', 'Read alongside the First & 10'],
+  footerNote: 'Topic 7.8 &nbsp;·&nbsp; From a Question to a Courtroom &nbsp;·&nbsp; Companion to the First &amp; 10',
 
   howTo: {
     heading: 'How to Use This',
-    intro: `This chapter treats difficult material directly. Section 01 gives you the shared mechanism, which is the analytical tool the whole topic needs. Section 02 tests it against three cases, section 03 is the Holocaust in the detail the criteria specify, and section 04 is what was built afterward and how well it has worked.`,
+    intro: `Each section takes one part of the story further than the First & 10 could. You do not have to read all six. For every case keep asking the same two questions: Why this group? Why then? The answers will not be the same.`,
     steps: [
-      `<b>01 The shared mechanism:</b> the conditions that recur, and the state capacity behind them.`,
-      `<b>02 Three cases:</b> Armenians, Ukraine, Cambodia and Rwanda, each with its specific cause.`,
-      `<b>03 The Holocaust:</b> ideology, escalation, and why bureaucracy is part of the explanation.`,
-      `<b>04 Afterward:</b> Nuremberg, the Genocide Convention, the ICC, and the record since.`,
-      `<b>Then the closing section</b>, which turns all of it into comparison sentences you can write.`
+      `<b>01 What the ambassador wrote:</b> the Armenians, <span class="num">1915</span> to <span class="num">1921</span>.`,
+      `<b>02 What the order left out:</b> Ukraine, <span class="num">1932</span> and <span class="num">1933</span>.`,
+      `<b>03 From a law to a murder:</b> the Holocaust, <span class="num">1933</span> to <span class="num">1945</span>.`,
+      `<b>04 The man with the briefcase:</b> how a word became a law.`,
+      `<b>05 The mayor who changed:</b> Rwanda, <span class="num">1994</span>.`,
+      `<b>06 What a courtroom can do:</b> Cambodia, Bosnia, Rwanda and the courts.`,
+      `<b>Then the closing section</b>, which shows how to build an answer about causes and connections.`
     ]
   },
 
   empires: [
     // ── 01 ────────────────────────────────────────────────────────────────────
     {
-      id: 'mechanism',
+      id: 'armenians',
       num: '01',
       accent: 'gold',
-      name: 'The Shared Mechanism',
-      navLabel: 'The mechanism',
-      dates: 'c. 1900 to now &nbsp;·&nbsp; What recurs',
-      thesis: `These events happened in different decades, on three continents, under regimes with incompatible ideologies. They share a structure, and having that structure is what lets you write about a case you have not memorized.`,
+      name: 'What the Ambassador Wrote',
+      navLabel: 'The Armenians',
+      dates: '1915 to 1921 &nbsp;·&nbsp; Constantinople and Berlin',
+      thesis: `The world was told about the killing of the Armenians while it was happening. Knowing was not the same as stopping it.`,
       parts: [
         {
-          heading: 'Five conditions that recur',
+          heading: 'A nation that left people out',
           blocks: [
-            { p: `<b>1. A group is defined and made visible.</b> Before a population can be targeted it must be identifiable, and modern states are extremely good at this: censuses, identity documents recording ethnicity or religion, registration lists, property records. This is administrative work, and it usually happens years before any violence.` },
-            { p: `<b>2. An ideology makes the group the explanation for a crisis.</b> Not simply prejudice, which is ancient, but a theory in which the group is the reason for defeat, hunger, humiliation or backwardness. That converts hostility into a program, because if the group is the cause then removing it is the solution.` },
-            { p: `<b>3. Legal exclusion comes first.</b> Rights are removed by law in steps: from citizenship, employment, property, education, movement, marriage. Each step is a test of whether anyone objects, and each one that passes without cost makes the next cheaper.` },
-            { p: `<b>4. A crisis provides cover and urgency.</b> War is the most common. It concentrates power, silences dissent, moves populations, distracts outside attention, and supplies the language of emergency and security in which extraordinary measures are justified.` },
-            { p: `<b>5. The state's capacity does the work.</b> Trains, telegraphs, radio, card indexes, camps, conscripted personnel and a chain of command that divides a killing into many small administrative acts, most of which are performed by people who never see the outcome.` },
-            { p: `That fifth condition is the one that makes this a Unit 7 topic. Every capacity in the list is a capacity the rest of this unit describes states developing for other purposes.` }
+            { p: `The Ottoman Empire had ruled many peoples for centuries. By <span class="num">1914</span> it had lost most of its land in Europe (Topic <span class="num">7.1</span>), and the men who ran it had a new idea of what should be saved. They belonged to a party that people called the <span class="kt">Young Turks</span>. They wanted a nation that was Turkish and Muslim. About <span class="num">1.5</span> million Armenians, most of them Christians, lived in the empire, many of them in the east.` },
+            { p: `Armenians had suffered mass killings before, in the <span class="num">1890s</span>. What was new in <span class="num">1915</span> was a government that was at war, that had just been beaten badly by Russia, and that wanted someone to blame. Most Armenian soldiers had been loyal. But some Armenians had joined Russian forces, and in the spring armed Armenians held part of the city of Van against the government. The leaders used this against every Armenian, including children and people who lived far from any fighting.` }
           ]
         },
         {
-          heading: 'Why "they were monsters" is not an explanation',
+          heading: 'A telegram to Washington',
           blocks: [
-            { p: `The instinct is to explain atrocity by the wickedness of the people who committed it, and it is the least useful available answer for two reasons.` },
-            { p: `It does not fit the evidence. The number of people required to carry out killing on this scale is large, and the documented participants overwhelmingly were not unusual before or afterward: clerks, police, railway staff, soldiers, neighbors. Explanations that survive contact with the sources emphasize ideology, obedience, careful division of tasks, group pressure, incentive, and a legal process that had already redefined the victims as outside the community.` },
-            { p: `And it removes the lesson. If atrocity requires monsters, nothing is transferable and there is nothing to watch for. If it requires a definition, an ideology, a legal ratchet, a crisis and a bureaucracy, then those are five things that can be observed and, in principle, interrupted. That is the version worth teaching, and it is also the version the sources support.` },
-            { note: {
-              kind: 'misconception',
-              label: 'Common mistake to avoid',
-              html: `Do not write that these events were unimaginable or that nobody knew. In most of these cases a great deal was known at the time, by governments, journalists and neighbors. Reports of the Armenian deportations reached the outside world during the First World War and were published; Allied governments had substantial information about the killing of Jews during the Second World War; the Rwandan genocide was reported as it happened and the United Nations force on the ground had warned of preparations beforehand. Writing that the world did not know is comforting and inaccurate. The harder and truer statement is that knowing did not produce action, and section 04 is about the institutions built to change that.`
-            } }
+            { p: `Henry Morgenthau was the American ambassador in Constantinople. The United States was not yet in the war, so his people could still travel and send reports. On <span class="num">16</span> July <span class="num">1915</span> he sent this to Washington: "Deportation of and excesses against peaceful Armenians is increasing and from harrowing reports of eye witnesses it appears that a campaign of race extermination is in progress under a pretext of reprisal against rebellion." A <span class="kt">pretext</span> is a false reason that hides the real one.` },
+            { p: `The next lines are easy to skip, but they matter. Morgenthau wrote that "protests as well as threats are unavailing," which means that they did not work. He believed that "nothing short of actual force" would stop it, and that the United States was "not in a position" to use force.` },
+            { p: `Britain, France and Russia were already at war with the Ottomans. In May they had said that they would "hold personally responsible" the members of the government. They won the war three years later.` }
+          ]
+        },
+        {
+          heading: 'Justice, almost',
+          blocks: [
+            { p: `After the defeat, Ottoman courts did put some officials on trial. In July <span class="num">1919</span> a court sentenced Talaat Pasha and other leaders to death. They were not in the room. They had left the country. The Allies had their own plans for a trial, and then dropped them as a new Turkish state grew strong and politics changed.` },
+            { p: `So when Soghomon Tehlirian shot Talaat in Berlin in March <span class="num">1921</span>, a law student named Raphael Lemkin saw something strange. The courts had a clear law about one man with a gun. They had no law at all about a government that had destroyed most of a people. This is where the thread of the topic begins.` },
+            { note: { kind: 'misconception', label: 'Common mistake to avoid', html: `Do not write that historians are evenly split about whether this was genocide. Most scholars who study it say that it was. The government of Turkey says that it was not, and calls that name "legally unfounded." A government's position and a disagreement among historians are two different things. Name whose view it is.` } }
           ]
         }
       ],
       useThis: {
-        tool: `Bureaucratic capacity turned inward. <em>The mechanism is that a modern state builds registers, identity documents, railways and a chain of command in order to tax, conscript and govern, and those same instruments allow a population to be defined, located, concentrated and moved, with the work divided into small administrative steps that individually require no unusual person to perform.</em>`,
-        limit: `Capacity explains scale and method rather than intention. Plenty of states had censuses and railways and did not do this, so the ideology and the political decision are doing the causal work and the capacity is what made the decision executable.`,
-        comparison: `Against the <em>Spanish colonial registers</em> in Topic 4.7: there a parish record of ancestry attached legal consequence to descent for life. The instrument is recognizably the same, a state writing down who someone is so it can treat them accordingly, and what changes in the twentieth century is the speed, the reach and what the categories were used for.`
+        tool: `A cause with two layers. <em>The idea of a Turkish and Muslim nation explains why the Armenians were attacked. The war and the defeat of January 1915 help explain why it happened then.</em>`,
+        limit: `Morgenthau reported what witnesses told him. He did not see the deportations himself. His telegram is strong evidence about what governments knew in July <span class="num">1915</span>, and weaker evidence about any one place.`,
+        comparison: `Compare the <em>millet</em> system of the older Ottoman Empire, which let Christians and Jews run many of their own affairs under a Muslim ruler. An empire can live with many peoples. A nation that wants to be only one people may not.`
       },
       terms: [
-        ['Genocide', 'Acts committed with intent to destroy, in whole or in part, a national, ethnic, racial or religious group as such, as defined in the 1948 Convention.'],
-        ['Dehumanization', 'Representing a group as vermin, disease or infestation, which is a documented precursor because it removes the target from the moral community.'],
-        ['Legal ratchet', 'The stepwise removal of rights by law, each step testing whether anyone objects and making the next step cheaper.'],
-        ['Perpetrator studies', 'The research field examining who carried out atrocities and why, whose findings emphasize ordinary participants over unusual individuals.'],
-        ['Bystander', 'The individual, institution or state that knows and does not act, a category the postwar legal framework was partly designed to address.']
+        ['Young Turks', 'The nationalist party that controlled the Ottoman government during World War I.'],
+        ['Deportation', 'Forcing people to leave the place where they live.'],
+        ['Pretext', 'A false reason that hides the real one.']
       ]
     },
 
     // ── 02 ────────────────────────────────────────────────────────────────────
     {
-      id: 'cases',
+      id: 'ukraine',
       num: '02',
       accent: 'rust',
-      name: 'Testing the Mechanism',
-      navLabel: 'The cases',
-      dates: '1915 to 1994 &nbsp;·&nbsp; Four cases, four specific causes',
-      thesis: `The success criteria ask for specific causes in at least two cases. Here are four, each written so the cause is nameable, and each showing the section 01 mechanism with a different ideology plugged into the second condition.`,
+      name: 'What the Order Left Out',
+      navLabel: 'Ukraine',
+      dates: '1932 and 1933 &nbsp;·&nbsp; Moscow and Ukraine',
+      thesis: `No document in this section says "starve them." To understand what happened, you have to read what the orders say, what they leave out, and what they did to people.`,
       parts: [
         {
-          heading: 'The Armenian Genocide, 1915',
+          heading: 'Three orders',
           blocks: [
-            { p: `<b>The specific cause.</b> The Ottoman empire had spent a century losing territory to nationalist movements, as Topic 7.1 describes, and the Young Turk leadership had narrowed from Ottoman pluralism toward Turkish nationalism. In <span class="num">1915</span>, at war with Russia and having suffered a catastrophic defeat in the Caucasus, that leadership treated the Christian Armenian population of eastern Anatolia as a potential fifth column aligned with the Russian enemy.` },
-            { p: `<b>What happened.</b> Armenian community leaders and intellectuals were arrested in Constantinople in April <span class="num">1915</span>. Armenian men in the Ottoman army were disarmed and put into labor units. The remaining population was deported from Anatolia in forced marches toward the Syrian desert, with mass killings, starvation, exposure and assault along the routes. Estimates of Armenian deaths commonly range from around six hundred thousand to over a million, with the wide range reflecting genuine uncertainty about pre-war population and about deaths from starvation and disease during deportation. Assyrian and Greek Orthodox populations were also killed and deported in the same period.` },
-            { p: `<b>The dispute.</b> Most historians of the period, and a large and growing number of governments, classify this as genocide. The Turkish state has consistently rejected that classification, characterizing the deaths as wartime casualties and intercommunal violence in a collapsing empire rather than an intentional program of destruction. Name the dispute, note where the weight of scholarly opinion sits, and note that the deaths themselves are not what is contested.` },
-            { p: `<b>Why it matters for what follows.</b> The Polish-Jewish lawyer Raphael Lemkin, who coined the word <span class="kt">genocide</span> in <span class="num">1944</span> and drove the campaign for the Convention, cited the Armenian case as formative in his thinking about why international law had no name for the crime.` }
+            { p: `The first kind of order was a number. Each part of the Soviet Union was told how much grain to hand over. For Ukraine in <span class="num">1932</span> the numbers were set too high to meet.` },
+            { p: `The second came on <span class="num">18</span> November <span class="num">1932</span>. Farms that did not deliver enough went on a <span class="kt">blacklist</span>. For them the order demanded "immediate suspension of delivery of goods," and the removal of "all available goods" from their shops. It spoke of farms that were "maliciously sabotaging" the plan. In other words, a farm that had no grain was treated as a farm that was hiding it.` },
+            { p: `The third came on <span class="num">22</span> January <span class="num">1933</span>, signed by Vyacheslav Molotov and Joseph Stalin. Peasants were leaving Ukraine "for bread." The order put those words in quotation marks. It said the flight had been "organized by enemies of Soviet rule," and it told officials to stop peasants from leaving Ukraine and the region next to it, the North Caucasus. More than <span class="num">225,000</span> people were caught, and most were sent back to their villages.` }
           ]
         },
         {
-          heading: 'Ukraine 1932 to 1933, and Cambodia 1975 to 1979',
+          heading: 'Peasants, or Ukrainians?',
           blocks: [
-            { p: `<b>The Holodomor.</b> Topic 7.4 covers the policy; here is the cause stated for this topic. Forced collectivization met resistance, and the Soviet state responded by intensifying grain requisitioning from regions that had not met targets, restricting peasant movement so people could not leave starving districts, and refusing to acknowledge the famine or accept relief. Millions died, with the heaviest incidence in Ukraine and severe famine also in Kazakhstan and the North Caucasus. Ukraine and many governments and scholars classify it as genocide directed at Ukrainians as a nation; others argue for a catastrophe of class policy against peasants and resisters generally. The measures, the movement restrictions and the death toll are not in dispute, and the classification is. The fact that this event appears both as economic policy and as atrocity is itself the argument about what it was.` },
-            { p: `<b>Cambodia.</b> The <span class="kt">Khmer Rouge</span> took power in <span class="num">1975</span> after a civil war intensified by the spillover of the Vietnam War, including heavy American bombing of Cambodian territory. The specific cause is ideological in an unusually pure form: a program to create an agrarian communist society immediately, by abolishing cities, money, markets, schools and religion, and by eliminating anyone associated with the old order. Cities were emptied within days. People were killed or worked and starved to death in rural labor camps, with targets including the educated, urban populations, officials of the previous government, ethnic and religious minorities including Cham Muslims and Vietnamese, and eventually large numbers of party members purged as traitors. Estimates of deaths commonly run to around one and a half to two million, roughly a fifth or more of the population, and rest substantially on demographic reconstruction and on mass grave surveys. Vietnamese invasion ended the regime in <span class="num">1979</span>.` }
+            { p: `About <span class="num">3.5</span> to <span class="num">3.9</span> million people died in Ukraine. Historians agree that the government's own policies caused the famine. They disagree about <span class="kt">intent</span>, which means what the leaders were trying to do.` },
+            { p: `Some point out that people starved in Russia too, and that in Kazakhstan about <span class="num">1.5</span> million people died, about a quarter of everyone there. To these historians, Stalin was at war with peasants everywhere. He wanted their grain and an end to their resistance.` },
+            { p: `Others point to what was special about Ukraine. The border was closed around it and the North Caucasus, where many Ukrainians lived. In the same years the police arrested thousands of Ukrainian writers, teachers and church leaders. To these historians, Stalin was trying to break a people that might want its own country.` },
+            { p: `Ukraine calls the famine the <span class="kt">Holodomor</span>, which means death by hunger. In <span class="num">1953</span> Raphael Lemkin called what happened in Ukraine "perhaps the classic example of Soviet genocide." He meant the whole attack: on the writers, on the church and on the peasants together.` }
           ]
         },
         {
-          heading: 'Rwanda, 1994',
+          heading: 'Silence',
           blocks: [
-            { p: `<b>The specific cause, and it begins in the colonial period.</b> Hutu and Tutsi were social categories in pre-colonial Rwanda, with some mobility between them. German and then Belgian colonial administration hardened them into fixed racial classifications, governed indirectly through Tutsi elites on a theory of Tutsi racial superiority, and, decisively, issued identity cards recording ethnicity. That is section 01's first condition installed by a colonial state and inherited by an independent one.` },
-            { p: `<b>The immediate causes.</b> Post-independence politics reversed the hierarchy, producing cycles of violence and Tutsi refugee populations in neighboring countries. By the early <span class="num">1990</span>s Rwanda faced a civil war against a rebel force based in Uganda, economic crisis driven partly by collapsing coffee prices, and pressure for power-sharing. Extremist elements within the Hutu-dominated regime prepared for mass killing: militia were organized and armed, lists were drawn up, and radio, above all a private station broadcasting incitement, dehumanized Tutsi as inyenzi, cockroaches.` },
-            { p: `<b>What happened.</b> After the president's plane was shot down on 6 April <span class="num">1994</span>, organized killing began within hours. Over roughly a hundred days, an estimated eight hundred thousand or more Tutsi and moderate Hutu were murdered, much of it by neighbors using machetes, coordinated by local officials and directed in part by radio. The United Nations force present was small, its commander's warnings had not produced reinforcement, and it was reduced rather than strengthened as the killing began. The genocide ended when the rebel Rwandan Patriotic Front took the country militarily.` },
-            { p: `Rwanda is the case that most directly indicts the section 04 institutions, because the legal framework existed, the information was available, and the response did not come.` },
-            { note: {
-              kind: 'howknow',
-              label: 'How we know: the perpetrators kept records, and the survivors testified',
-              html: `Evidence for these events comes from three kinds of source and their convergence is what makes the record solid. <b>Perpetrator records:</b> deportation orders, transport schedules, requisition quotas, party correspondence and, in Cambodia, the photographs and forced confessions the regime itself produced at its interrogation center. <b>Survivor and witness testimony:</b> collected at the time by diplomats, missionaries and journalists, and afterward in enormous oral history projects and in court. <b>Physical and demographic evidence:</b> exhumations, forensic survey of grave sites, and population reconstruction from censuses before and after. Denial of these events generally works by attacking one category alone, usually testimony, as unreliable. The reason the historical record holds is that three independent kinds of evidence, produced by people with opposite interests, say the same thing.`
-            } }
+            { p: `The Soviet government told the world that there was no famine. It went on selling grain to other countries. Inside the country people learned not to speak about it. For more than fifty years families in Ukraine passed the story on in private. After Ukraine became independent in <span class="num">1991</span>, the records began to open, memorials went up, and in <span class="num">2006</span> its parliament declared that the Holodomor was a genocide.` },
+            { note: { kind: 'misconception', label: 'Common mistake to avoid', html: `"Historians disagree about Ukraine" does not mean that they disagree about whether it happened, or about who caused it. They agree on both. Be exact about what the argument is about: what the government meant to do.` } }
           ]
         }
       ],
       useThis: {
-        tool: `Colonial categories inherited by an independent state. <em>The mechanism is that indirect rule requires a colonizer to designate which local group governs, and hardening a fluid social distinction into a fixed racial one recorded on identity documents leaves an independent successor state with a population already sorted, labeled and documented, so a later regime seeking a target does not have to build the category.</em>`,
-        limit: `It explains the availability of the category, not the decision to use it. Rwanda's genocide required a specific political crisis, organized preparation and an incitement campaign in the early <span class="num">1990</span>s, and colonial classification alone did not make that inevitable.`,
-        comparison: `Against the <em>casta</em> system in Topic 4.7: both are colonial states writing ancestry into an administrative record with legal consequences attached, and the Rwandan case shows what such a record can be used for once it outlives the state that made it and meets a regime with a different purpose.`
+        tool: `A cause that comes from a plan. <em>The state wanted grain for cities and factories and feared resistance in Ukraine. When hungry people tried to leave, it closed the way out.</em>`,
+        limit: `Orders tell you what leaders wanted done and what they said about it to each other. They do not tell you everything the leaders thought. That is why intent is so hard to prove, and why the argument goes on.`,
+        comparison: `Compare the famine in <em>Ireland</em> in the <span class="num">1840s</span> (Topic <span class="num">6.6</span>), which began with a plant disease. In both, food left the country while people starved. In Ukraine the state itself took the grain and closed the way out.`
       },
       terms: [
-        ['Armenian Genocide', 'The 1915 Ottoman deportations and killings of the Armenian population, classified as genocide by most historians and many states and denied by Turkey.'],
-        ['Holodomor', 'The 1932 to 1933 famine in Ukraine caused by requisitioning and movement restrictions, classified as genocide by Ukraine and many others and disputed.'],
-        ['Khmer Rouge', 'The Cambodian regime of 1975 to 1979 that emptied cities and killed on the order of one and a half to two million in pursuit of instant agrarian communism.'],
-        ['Identity cards', 'The Belgian colonial documents recording Rwandan ethnicity, which fixed a fluid category and left it available to a later regime.'],
-        ['Incitement', 'Public calls to violence, prosecuted as a crime after Rwanda because radio broadcasting was central to organizing the killing.']
+        ['Blacklist', 'In Ukraine in 1932, a list of farms and villages that were cut off from all goods.'],
+        ['Holodomor', 'The Ukrainian name for the famine of 1932 and 1933. It means death by hunger.'],
+        ['Intent', 'What someone is trying to do. It must be proved before a killing can be called genocide.']
       ]
     },
 
@@ -163,123 +141,229 @@ module.exports = {
       id: 'holocaust',
       num: '03',
       accent: 'iron',
-      name: 'The Holocaust',
+      name: 'From a Law to a Murder',
       navLabel: 'The Holocaust',
-      dates: '1933 to 1945 &nbsp;·&nbsp; Ideology, escalation, industry',
-      thesis: `The success criteria ask you to explain the Holocaust as the consequence of an extremist regime taking power. That is right, and the part to get precise is the escalation: the regime that took office in <span class="num">1933</span> did not begin by killing, and the path from exclusion to murder ran through steps each of which made the next one thinkable.`,
+      dates: '1933 to 1945 &nbsp;·&nbsp; Germany and occupied Europe',
+      thesis: `In <span class="num">1933</span> the Jews of Germany were citizens. By <span class="num">1945</span> six million of the Jews of Europe had been murdered. Between those two dates there were many steps, and at each one many people could have acted differently.`,
       parts: [
         {
-          heading: 'The ideology, stated exactly',
+          heading: 'Making neighbors into strangers',
           blocks: [
-            { p: `Nazi antisemitism drew on centuries of European Christian anti-Jewish hostility and differed from it in one decisive respect: it was racial rather than religious. On this theory Jewishness was inherited and biological, which meant conversion changed nothing, and Jews were held responsible for Germany's defeat in <span class="num">1918</span>, for the Versailles settlement, for the hyperinflation, for the Depression, and simultaneously for both communism and finance capitalism.` },
-            { p: `Note the structure, because it is section 01's second condition in its clearest form. Every crisis in the German experience of the previous fifteen years was assigned to one cause, and the cause was a group defined by descent. That is what makes an ideology genocidal rather than merely bigoted: it identifies a population whose removal is presented as the solution to everything.` },
-            { p: `The regime's targets extended beyond Jews and this belongs in a complete answer. Roma and Sinti were murdered in very large numbers. Disabled people were killed under the so-called euthanasia program from <span class="num">1939</span>, which developed the gassing techniques and trained personnel later used elsewhere, so it is a direct technical precursor rather than a separate episode. Soviet prisoners of war died in the millions in German captivity. Poles and other Slavic populations were killed and enslaved under occupation policy. Gay men, Jehovah's Witnesses and political prisoners were imprisoned and killed.` }
+            { p: `About <span class="num">505,000</span> Jews lived in Germany in <span class="num">1933</span>, less than one person in a hundred. About <span class="num">100,000</span> German Jews had served in the army in World War I. The Nazis said that none of this counted. They claimed that Jews were a race and that belonging was a matter of blood. No science supports this.` },
+            { p: `Laws turned the lie into daily life. In April <span class="num">1933</span> Jews lost their jobs in government. In September <span class="num">1935</span> the <span class="kt">Reich Citizenship Law</span> said that a citizen had to be "of German or related blood" and that only a citizen had "full political rights." Another law of the same day banned marriage between Jews and other Germans. When officials had to decide who was a Jew, they looked mostly at the religion of a person's grandparents. There was no blood test for a race, because there was no race to test for.` }
           ]
         },
         {
-          heading: 'The escalation',
+          heading: 'Doors that closed',
           blocks: [
-            { p: `<b>Exclusion, <span class="num">1933</span> to <span class="num">1939</span>.</b> Boycotts of Jewish businesses; exclusion from the civil service, then from professions; the Nuremberg Laws of <span class="num">1935</span>, which stripped citizenship and criminalized marriage and relationships between Jews and other Germans; expropriation of property; and in November <span class="num">1938</span> the pogrom known as Kristallnacht, in which synagogues were burned and thousands were arrested, with the Jewish community then fined for the damage. Emigration was pressed and made expensive, and other countries' immigration limits closed off much of the escape.` },
-            { p: `<b>Concentration and ghettoization, <span class="num">1939</span> to <span class="num">1941</span>.</b> The invasion of Poland brought millions more Jews under German control, and the population was concentrated into sealed ghettos where overcrowding, deliberate starvation rations and disease killed very large numbers before any camp existed.` },
-            { p: `<b>Mass shooting, from <span class="num">1941</span>.</b> With the invasion of the Soviet Union, <span class="kt">Einsatzgruppen</span>, mobile killing units following the army, shot Jewish communities at the edges of their own towns, with the assistance of local auxiliaries in many places. Babi Yar outside Kyiv is the best-known single site. This phase killed on an enormous scale and is often underweighted by students who picture only camps.` },
-            { p: `<b>Industrialized murder, <span class="num">1942</span> to <span class="num">1945</span>.</b> The Wannsee Conference in January <span class="num">1942</span> coordinated departments for what the regime called the Final Solution; it did not initiate the killing, which was already underway, and its significance is administrative. Extermination camps, Auschwitz-Birkenau, Treblinka, Sobibor, Belzec, Chelmno, Majdanek, killed arriving deportees by gas. Around six million Jews were murdered, roughly two-thirds of Europe's Jewish population.` },
-            { p: `The role of bureaucracy is the thing to write about, because it is what makes this case distinctive rather than merely enormous. Railway timetables were drawn up and the transports were billed. Property was inventoried. Firms competed for contracts. Personnel were rotated. The killing was divided into steps performed by people who did their part of it in an office. That is state capacity, built for other purposes across the period this unit covers, turned onto a population inside the state's reach.` },
-            { p: `Resistance existed and belongs in the account. The Warsaw Ghetto Uprising in <span class="num">1943</span>, revolts at Treblinka and Sobibor, Jewish partisan units, and the sustained work of rescuers across occupied Europe, including whole communities in Denmark and Bulgaria that acted to protect Jewish populations. Writing only victims is its own kind of inaccuracy.` },
-            { note: {
-              kind: 'howknow',
-              label: 'How we know: the documentation is overwhelming and it is largely German',
-              html: `The Holocaust is among the most thoroughly documented events in history, and the largest body of evidence was produced by the perpetrators: orders, transport records, camp registers, construction contracts for crematoria, procurement files, photographs, and the reports the killing units filed on their own activity with running totals. Add the physical sites and forensic evidence, the records of the liberating armies, the Nuremberg trial evidence, and tens of thousands of survivor testimonies. Denial does not rest on any competing evidence, because none exists; it works by attacking individual documents in isolation while ignoring that independent categories produced by people with opposing interests corroborate each other. Understanding why the record is so strong is part of understanding why denial is a political project rather than a historical argument.`
-            } }
+            { p: `Many Jews tried to leave. In July <span class="num">1938</span> people from <span class="num">32</span> countries met at Evian, in France, to talk about the refugees. One after another they said that they were sorry, and that they could not take more. The Dominican Republic was the exception.` },
+            { p: `Four months later, on <span class="num">9</span> and <span class="num">10</span> November, Nazis burned more than <span class="num">1,400</span> synagogues in Germany and Austria, smashed Jewish shops and homes, and sent about <span class="num">26,000</span> Jewish men to concentration camps. It is often called <span class="kt">Kristallnacht</span>, the night of broken glass. More than half of Germany's Jews did manage to leave before the war stopped most travel. Many of them went to countries that Germany later conquered.` }
+          ]
+        },
+        {
+          heading: 'What the war changed',
+          blocks: [
+            { p: `Germany's conquests brought millions of Jews under Nazi rule. In Poland they were forced into ghettos. In Warsaw more than <span class="num">400,000</span> people were shut into a small part of the city, and tens of thousands died there of hunger and disease.` },
+            { p: `When Germany invaded the Soviet Union in June <span class="num">1941</span>, special units followed the army and shot Jews, first mostly men, and soon women and children too. On <span class="num">29</span> and <span class="num">30</span> September they murdered <span class="num">33,771</span> people at <span class="kt">Babyn Yar</span>, a ravine outside Kyiv. We know the number because the killers wrote it down in a report. About two million Jews were shot in all.` },
+            { p: `From late <span class="num">1941</span> the Nazis built killing centers, places whose purpose was murder. About <span class="num">2.7</span> million Jews were killed in them, most of them within hours of getting off a train. In January <span class="num">1942</span> fifteen officials met in a house on a lake at Wannsee, near Berlin, to plan how their offices would work together. They were not deciding whether to do it. That had been decided.` }
+          ]
+        },
+        {
+          heading: 'Who did the work',
+          blocks: [
+            { p: `The police planned the deportations. The Transport Ministry made the timetables. The Foreign Office asked other governments to hand over their Jews. In country after country local police and officials helped. Some people did it out of hatred, some for money or a promotion, some because they were told to.` },
+            { p: `Others refused, or hid people. In Denmark, in October <span class="num">1943</span>, ordinary Danes helped more than <span class="num">7,000</span> Jews cross the sea to Sweden in small boats. It shows that a choice was possible, though in Poland the punishment for hiding a Jew was often death.` },
+            { p: `Jews resisted in many ways. In the Warsaw ghetto a secret group led by the historian Emanuel Ringelblum collected thousands of papers: diaries, school essays, candy wrappers, orders on the wall. They buried them in boxes and milk cans. Dawid Graber, who was nineteen, helped bury the first part in August <span class="num">1942</span>. He wrote: "I would love to see the moment in which the great treasure will be dug up and scream the truth at the world." He did not live to see it. Searchers found the first boxes in <span class="num">1946</span>, and workers found two milk cans in <span class="num">1950</span>.` },
+            { note: { kind: 'misconception', label: 'Common mistake to avoid', html: `The Holocaust did not begin with camps, and it was not a plan written in <span class="num">1933</span> and then carried out line by line. It grew step by step. That is harder to explain, and it is a better answer, because it shows where people could have stopped it.` } }
           ]
         }
       ],
       useThis: {
-        tool: `Escalation through steps that each pass without cost. <em>The mechanism is that a regime removing a group's rights proceeds by increments, and each measure that meets no effective resistance from courts, churches, professions, neighbors or other states both establishes the group as legitimately treatable that way and tells the regime what it can get away with next, so the distance from boycott to murder is covered in stages none of which announces itself as the last.</em>`,
-        limit: `Escalation describes the path and not the destination. Historians debate how far the outcome was intended from the start against how far it emerged through radicalization under wartime conditions, and the incremental model does not settle that argument.`,
-        comparison: `Against the <em>casta</em> hierarchy in Topic 4.7: both write descent into law with consequences attached, and the Nuremberg Laws show what the same instrument does in a state with twentieth-century administrative reach, police power and an ideology that treats the category as a problem to be solved rather than a hierarchy to be maintained.`
+        tool: `A chain of causes. <em>A lie about race led to laws. The laws left Jews without protection. The war put millions more of them under Nazi rule and hid what was done. Many offices, each doing a part, made murder possible on a scale of millions.</em>`,
+        limit: `A chain can sound as if it had to happen. It did not. At Evian, in the offices and in the towns, people chose.`,
+        comparison: `Compare <em>total war</em> (Topic <span class="num">7.7</span>). Governments used factories, railways and offices to fight other countries. The Nazis used the same tools against people who had no army.`
       },
       terms: [
-        ['Nuremberg Laws', 'The 1935 laws stripping German Jews of citizenship and criminalizing marriage and relationships with other Germans.'],
-        ['Kristallnacht', 'The November 1938 pogrom of burned synagogues and mass arrests, after which the Jewish community was fined for the damage.'],
-        ['Einsatzgruppen', 'Mobile killing units that shot Jewish communities in the occupied Soviet territories from 1941, a phase students often underweight.'],
-        ['Wannsee Conference', 'The January 1942 meeting coordinating departments for the Final Solution, administratively significant and not the start of the killing.'],
-        ['Warsaw Ghetto Uprising', 'The 1943 armed revolt in the Warsaw ghetto, part of the resistance that belongs in any complete account.']
+        ['Antisemitism', 'Hatred of Jews.'],
+        ['Reich Citizenship Law', 'The law of September 1935 that took citizenship away from Jews in Germany.'],
+        ['Ghetto', 'A closed-off, crowded part of a city where the Nazis forced Jews to live.'],
+        ['Killing center', 'A camp built for murder.']
       ]
     },
 
     // ── 04 ────────────────────────────────────────────────────────────────────
     {
-      id: 'afterward',
+      id: 'lemkin',
       num: '04',
       accent: 'oxide',
-      name: 'What Was Built Afterward',
-      navLabel: 'The response',
-      dates: '1945 to now &nbsp;·&nbsp; Law, courts, memory',
-      thesis: `The success criteria ask for consequences, and there are three kinds: a new body of international law, a set of institutions to apply it, and a cultural inheritance carried by the societies involved. The law is genuinely new in world history, and its record is mixed enough to be worth assessing honestly.`,
+      name: 'The Man With the Briefcase',
+      navLabel: 'A word and a law',
+      dates: '1941 to 1988 &nbsp;·&nbsp; Nuremberg, Paris, Washington',
+      thesis: `The world had a crime without a name. One stubborn man gave it a name, and then spent years asking for a law to go with it.`,
       parts: [
         {
-          heading: 'The law',
+          heading: 'Making a word',
           blocks: [
-            { p: `<b>Nuremberg, <span class="num">1945</span> to <span class="num">1946</span>.</b> The International Military Tribunal tried surviving German leaders, with parallel trials in Tokyo for Japanese leaders. Its lasting contribution is two principles: that individuals, including heads of state and officials, can be held personally criminally responsible under international law, and that following orders is not by itself a defense. It also established the category of crimes against humanity. The standing criticism, made at the time and since, is that it was victors' justice, applying law partly formulated after the acts and not examining Allied conduct such as area bombing.` },
-            { p: `<b>The Genocide Convention, <span class="num">1948</span>.</b> Adopted by the United Nations after Lemkin's campaign, it defines genocide as acts committed with intent to destroy, in whole or in part, a national, ethnic, racial or religious group as such, and obliges parties to prevent and punish it. Two features matter for using it accurately: the requirement of <b>intent to destroy the group as such</b> is what makes legal classification genuinely difficult and is why several cases in this chapter are disputed, and political groups were excluded from the definition during drafting, which is why the Cambodian killings, largely of the regime's own population on political and class grounds, fit awkwardly.` },
-            { p: `<b>The Universal Declaration of Human Rights, <span class="num">1948</span>.</b> Adopted the day after the Convention, and a claim that rights attach to people as such rather than being granted by states, which is the Unit 5 argument of Topic 5.1 restated as an international instrument.` }
+            { p: `Raphael Lemkin escaped from Poland after the German invasion of <span class="num">1939</span> and reached the United States in <span class="num">1941</span>. He read the laws the Germans had made for the countries they ruled, and he saw a pattern in them: a people could be destroyed by attacks on its food, its schools, its language and its leaders, as well as by killing.` },
+            { p: `In <span class="num">1944</span> he published a long book about it. In it he made a new word from the Greek <em>genos</em>, a people, and <em>-cide</em>, from Latin, killing. It meant "the destruction of a nation or of an ethnic group." He later learned that <span class="num">49</span> members of his own family, his parents among them, had been murdered.` }
           ]
         },
         {
-          heading: 'The institutions, and the record',
+          heading: 'Nuremberg was not enough',
           blocks: [
-            { p: `The Convention obliged prevention and created no court to enforce it, and for decades there was none. The Cold War of Unit 8 froze the Security Council, and prosecutions did not follow.` },
-            { p: `That changed in the <span class="num">1990</span>s. The United Nations created ad hoc tribunals for the former Yugoslavia in <span class="num">1993</span> and for Rwanda in <span class="num">1994</span>. The Rwanda tribunal produced the first conviction for genocide by an international court, and also the first conviction of a media figure for incitement, which is a legal consequence directly shaped by the mechanism of section 02. The Yugoslav tribunal indicted a sitting head of state. The <span class="kt">International Criminal Court</span>, established by the Rome Statute of <span class="num">1998</span> and operating from <span class="num">2002</span>, is the permanent successor.` },
-            { p: `Assess it honestly, because the criteria ask for consequences rather than for praise. The ICC has real limits: several of the most powerful states, including the United States, China and Russia, are not parties, it depends on state cooperation to make arrests and has no police force, proceedings are slow and expensive, and it has faced sustained criticism, particularly from African governments, that its early caseload focused disproportionately on Africa. Set against that, the principle that a head of state can be tried is now established in practice rather than only on paper, which was not true in <span class="num">1900</span>.` },
-            { p: `<b>Rwanda's own response</b> is worth knowing as a distinct model. Facing more accused than any court system could try, Rwanda revived and adapted <span class="kt">gacaca</span>, community courts in which local panels heard cases publicly, with reduced sentences for confession and participation in reconstruction. They processed an enormous caseload and are assessed variously: as a pragmatic route to accountability and public truth-telling that no formal system could have delivered, and as proceedings lacking defense representation and vulnerable to false accusation. Both assessments are held by serious observers.` },
-            { p: `<b>Cultural trauma</b> is the third consequence and it is not soft. It shapes the politics of the societies involved for generations: German memory culture and its legal prohibitions on Holocaust denial, the centrality of the genocide to Rwandan national policy, the Armenian diaspora's recognition campaigns and the diplomatic consequences of denial, and Cambodia's tribunal decades later. These are political facts with measurable effects, not merely feelings.` },
-            { note: {
-              kind: 'misconception',
-              label: 'Common mistake to avoid',
-              html: `Do not write that "never again" worked, and do not write that it meant nothing. Both are lazy. Since <span class="num">1948</span> the world has seen Cambodia, Rwanda, Srebrenica in <span class="num">1995</span>, Darfur and others, so the Convention did not prevent genocide. It did create a name, a legal definition, a duty to act that states must now argue their way out of rather than ignore silently, and eventually courts that have convicted people including heads of state. The accurate assessment is that prevention has largely failed and accountability has partially succeeded, and that the gap between them is where the argument about international institutions actually sits. That sentence is worth more than either slogan.`
-            } }
+            { p: `The trial of <span class="num">22</span> Nazi leaders at Nuremberg set a rule that still matters. "Crimes against international law are committed by men, not by abstract entities," the judges wrote, "and only by punishing individuals who commit such crimes can the provisions of international law be enforced." An abstract entity is something like a state, which cannot sit in a cell.` },
+            { p: `But the judges mostly punished what the Nazis had done during the war. What about a government that attacked its own people in a time of peace? Lemkin wanted a law with no such gap. That is why Article <span class="num">1</span> of the Convention says "whether committed in time of peace or in time of war."` }
+          ]
+        },
+        {
+          heading: 'What it took to get 56 votes',
+          blocks: [
+            { p: `At the new United Nations Lemkin had no office and no title. He carried a stuffed briefcase and waited in hallways for delegates. The countries argued about every line. One argument was about whether to protect political groups as well as national, ethnic, racial and religious ones. Some countries said that they might not join if political groups were on the list. In the end they were left off.` },
+            { p: `The Convention passed on <span class="num">9</span> December <span class="num">1948</span>, by <span class="num">56</span> votes to none. The law could reach "rulers, public officials or private individuals." It promised to prevent and to punish. But it set up no court and no force. Someone would have to act.` },
+            { p: `The United States did not join until <span class="num">1988</span>. Some senators feared that the law would be used against the United States, for example over the way it treated Black Americans. Lemkin never saw it. He died in <span class="num">1959</span>, poor and worn out, and only a few people came to his funeral.` },
+            { note: { kind: 'misconception', label: 'Common mistake to avoid', html: `Do not say that the Convention covers every mass killing. It covers acts meant to destroy a group of one of four kinds. Other terrible crimes have other names in law, such as <em>crimes against humanity</em>. A crime does not have to be genocide to be terrible.` } }
           ]
         }
       ],
       useThis: {
-        tool: `Individual criminal responsibility under international law. <em>The mechanism is that a state cannot be imprisoned and its officials can, so making individuals personally liable for acts committed in an official capacity, and removing superior orders as a defense, attaches a potential cost to the people who actually sign and execute the orders rather than to an abstraction, which is the only enforcement point international law has ever found.</em>`,
-        limit: `It works only where the accused can be arrested, which requires state cooperation the court cannot compel, so the principle is established and its application remains selective and slow.`,
-        comparison: `Against the <em>League of Nations</em> in Topic 7.5: the same structural problem, an international body with a rule and no independent force, answered differently. The League tried to deter states and had nothing to deter them with; this framework targets individuals, who can be arrested when they travel or when their government changes, which is a narrower lever and a real one.`
+        tool: `A connection with a link in it. <em>The killing of the Armenians is connected to the Genocide Convention because it showed Lemkin that no law could reach a government that destroyed its own people, and he worked to make one.</em>`,
+        limit: `One man did not make the law alone. The Holocaust had shocked the world, and many countries, women's groups and religious groups pushed for the Convention.`,
+        comparison: `Compare the movement to <em>end slavery</em> (Topic <span class="num">5.1</span>). There too, people who had no army changed what governments were allowed to do, and changing the law was not the same as ending the crime.`
       },
       terms: [
-        ['Nuremberg Trials', 'The 1945 to 1946 tribunal establishing individual criminal responsibility and that superior orders are not by themselves a defense.'],
-        ['Genocide Convention', 'The 1948 treaty defining genocide by intent to destroy a group as such, excluding political groups, and obliging prevention and punishment.'],
-        ['International Criminal Court', 'The permanent court established by the 1998 Rome Statute, operating from 2002, without several major states as parties and with no police force.'],
-        ['Gacaca', 'Rwanda\'s adapted community courts, which processed an enormous caseload and are assessed both as pragmatic accountability and as procedurally weak.'],
-        ['Crimes against humanity', 'The Nuremberg category covering widespread or systematic attacks on civilian populations, distinct from genocide and easier to establish.']
+        ['Genocide', 'The attempt to destroy a group of people because of who they are.'],
+        ['Convention', 'An agreement between countries.'],
+        ['Crimes against humanity', 'Large-scale attacks on ordinary people, such as mass murder or deportation, whether or not the goal is to destroy a whole group.']
+      ]
+    },
+
+    // ── 05 ────────────────────────────────────────────────────────────────────
+    {
+      id: 'rwanda',
+      num: '05',
+      accent: 'gold',
+      name: 'The Mayor Who Changed',
+      navLabel: 'Rwanda',
+      dates: '1930s to 1994 &nbsp;·&nbsp; Rwanda and New York',
+      thesis: `Rwanda is often described as an old hatred that exploded. The evidence shows something else: a plan made by people in power, a war they used, and choices made in every town.`,
+      parts: [
+        {
+          heading: 'A line on a card',
+          blocks: [
+            { p: `Hutu, Tutsi and Twa spoke one language, shared a religion and lived on the same hills. The words had long been used, and most rulers had been Tutsi, but people sometimes moved from one group to another. Belgium, which ruled Rwanda after World War I, made the line hard. It decided that Tutsi alone should be officials. In the <span class="num">1930s</span> it wrote each person's group on an <span class="kt">identity card</span>.` },
+            { p: `Around independence the Belgians changed sides and backed Hutu leaders. From <span class="num">1959</span> thousands of Tutsi were killed and hundreds of thousands left the country. In October <span class="num">1990</span> an army led by those exiles and their children, the Rwandan Patriotic Front, attacked from Uganda.` }
+          ]
+        },
+        {
+          heading: 'The people who did not want peace',
+          blocks: [
+            { p: `In August <span class="num">1993</span> the government and the RPF signed a peace deal to share power. For the small circle around the president, sharing meant losing. They trained militias. A new private radio station, RTLM, mixed popular music with warnings that Tutsi were the enemy.` },
+            { p: `On <span class="num">11</span> January <span class="num">1994</span> General Roméo Dallaire, who led the small UN force, sent a cable to New York. An informer who trained militia fighters had been told to list all the Tutsi in the capital. "He suspects it is for their extermination," Dallaire wrote. The general wanted to seize the hidden weapons. The answer was that his orders did not allow it.` },
+            { p: `On <span class="num">6</span> April the president's plane was shot down. Who did it is still not settled. Within hours extremists were killing leaders who wanted peace, and Tutsi.` }
+          ]
+        },
+        {
+          heading: 'Taba, April 1994',
+          blocks: [
+            { p: `Jean-Paul Akayesu was the mayor of a town called Taba. For the first days he tried to keep the killers out. His police fought militia fighters who had come from the capital, and killed three of them. For almost two weeks Taba was mostly quiet.` },
+            { p: `On <span class="num">18</span> April the new government called the mayors to a meeting. After that day, the judges later found, Akayesu changed. Witnesses said that he now wore a military jacket. He told a crowd to unite against the enemy, and people understood that he meant the Tutsi. At least <span class="num">2,000</span> Tutsi were killed in Taba.` },
+            { p: `Why does one town matter? It shows how the plan worked. Orders came down through officials, and officials who held back were threatened, replaced or won over. Many ordinary people took part, out of fear, out of greed, or because they believed the radio. Human Rights Watch found that others "refused to come, even at the risk of their lives."` },
+            { p: `At least half a million people were murdered in about a hundred days, and many estimates are <span class="num">800,000</span> or more. On <span class="num">21</span> April the UN Security Council had voted to cut its force to <span class="num">270</span>. The killing ended in July, when the RPF won the war. RPF soldiers also killed thousands of civilians. Those crimes were not a genocide, but they were crimes, and few people were ever tried for them.` },
+            { note: { kind: 'misconception', label: 'Common mistake to avoid', html: `Avoid "ancient tribal hatred." It explains nothing about <em>why <span class="num">1994</span></em>, and it lets the planners disappear. Ask who gave orders, who gained, and what they were afraid of losing.` } }
+          ]
+        }
+      ],
+      useThis: {
+        tool: `Old causes and new ones. <em>The identity cards of the 1930s made it possible to pick out victims. The war of 1990 and the peace deal of 1993 explain why extremists chose to act in 1994.</em>`,
+        limit: `Akayesu told his story in court, where he had a reason to make himself look powerless. The judges compared it with what many witnesses said. You should ask the same of any witness: what did this person want us to believe?`,
+        comparison: `Compare the <em>casta</em> labels of Spanish America (Topic <span class="num">4.7</span>), which officials and priests wrote down in records. When a government writes a line on a form, the line can become harder than it was before.`
+      },
+      terms: [
+        ['Identity card', 'In Rwanda, a card every adult carried that named the person\'s group.'],
+        ['RTLM', 'A private radio station in Rwanda that called Tutsi the enemy.'],
+        ['Militia', 'An armed group of people who are not regular soldiers.']
+      ]
+    },
+
+    // ── 06 ────────────────────────────────────────────────────────────────────
+    {
+      id: 'courts',
+      num: '06',
+      accent: 'rust',
+      name: 'What a Courtroom Can Do',
+      navLabel: 'The courts',
+      dates: '1993 to today &nbsp;·&nbsp; Arusha, Phnom Penh, The Hague',
+      thesis: `For almost fifty years the promise to punish was words on paper. Then courts began to act. What they did, and what they could not do, are both part of the answer.`,
+      parts: [
+        {
+          heading: 'Three verdicts',
+          blocks: [
+            { p: `<b>Rwanda.</b> On <span class="num">2</span> September <span class="num">1998</span> a United Nations court found Jean-Paul Akayesu guilty of genocide. No international court had ever given that verdict before. The judges looked for intent, and found it in his words and in what was done in front of him. In <span class="num">2003</span> the same court convicted men who had used a radio station and a newspaper. A judge told one of them: "Without a firearm, machete or any physical weapon, you caused the death of thousands of innocent civilians."` },
+            { p: `<b>Bosnia.</b> As Yugoslavia broke apart, a war began in Bosnia in <span class="num">1992</span>. In July <span class="num">1995</span> Bosnian Serb forces took the town of Srebrenica, which the United Nations had promised to protect, and murdered about <span class="num">8,000</span> Bosnian Muslim men and boys. Two international courts have called it genocide.` },
+            { p: `<b>Cambodia.</b> Vietnam's army drove out the Khmer Rouge in January <span class="num">1979</span>. But Vietnam was on the Soviet side in the Cold War, so many countries would not accept the new government. For more than ten years Cambodia's seat at the United Nations stayed with the Khmer Rouge and their partners. A court did not open until <span class="num">2006</span>. In <span class="num">2018</span> it found two old men guilty of genocide. Nuon Chea was guilty of genocide against the Vietnamese and the Cham, and Khieu Samphan against the Vietnamese. Most of the dead were Khmer, and for them the verdict was a different one: crimes against humanity.` }
+          ]
+        },
+        {
+          heading: 'Why the Khmer Rouge does not fit the law',
+          blocks: [
+            { p: `The <span class="kt">Khmer Rouge</span> wanted to turn Cambodia into a country of farmers with no classes, no money and no religion. They decided that whole kinds of people stood in the way: city people, teachers, monks, soldiers of the old government. Survivors remember a saying: "To keep you is no gain; to lose you is no loss."` },
+            { p: `Look back at the four kinds of groups in the Genocide Convention. "Teachers" and "city people" are not among them. A political or social group is not protected. So the law that Lemkin fought for could name only part of what happened in Cambodia. The decision made in <span class="num">1948</span> to leave political groups out had a consequence seventy years later.` }
+          ]
+        },
+        {
+          heading: 'Neighbors',
+          blocks: [
+            { p: `After <span class="num">1994</span> more than <span class="num">120,000</span> people were locked up in Rwanda, in prisons built for about <span class="num">12,000</span>. Ordinary courts could not have tried them all for a very long time. So the government used <span class="kt">gacaca</span>, village courts where neighbors sat as judges in the open air. From <span class="num">2005</span> to <span class="num">2012</span> they heard well over a million cases, many of them about stolen property.` },
+            { p: `Some families learned at last where their relatives were buried. Human Rights Watch praised the speed and the open talk. It also found that many of the accused did not get a fair trial, that some witnesses were frightened into silence, and that crimes by the winning army were kept out.` }
+          ]
+        },
+        {
+          heading: 'A permanent court',
+          blocks: [
+            { p: `Since <span class="num">2002</span> there has been an <span class="kt">International Criminal Court</span> in The Hague. About <span class="num">125</span> countries belong to it. The United States, Russia and China do not. It cannot try anything that happened before <span class="num">2002</span>, and it has no police of its own, so it needs countries to arrest the people it charges.` },
+            { p: `For survivors, a verdict is only one kind of answer. Many wrote or recorded what they had seen. They built memorials in Yerevan, Kyiv, Warsaw, Phnom Penh and Kigali. They taught children the names. When people today argue about whether to use the word genocide, they are arguing partly about the past and partly about what countries have promised to do.` },
+            { note: { kind: 'misconception', label: 'Common mistake to avoid', html: `Two answers are too simple: "the law changed everything" and "the law changed nothing." The law did not prevent Cambodia, Rwanda or Srebrenica. It did make it possible to put leaders on trial. Say both, with an example of each.` } }
+          ]
+        }
+      ],
+      useThis: {
+        tool: `A consequence with a limit. <em>The Genocide Convention gave judges in 1998 a crime they could name and prove. It did not give anyone the will to stop that crime in 1994.</em>`,
+        limit: `Court records are rich evidence, but a trial looks at one person and at what can be proved. It leaves out much of what survivors remember.`,
+        comparison: `Compare <em>Nuremberg</em>. There the winners of a war judged the losers. In Arusha and Phnom Penh judges from several countries sat together, in courts that the United Nations set up or supported. Does that change how fair a trial seems? Why?`
+      },
+      terms: [
+        ['Khmer Rouge', 'The Communist movement that ruled Cambodia from 1975 to 1979.'],
+        ['Cham', 'A Muslim people of Cambodia.'],
+        ['Gacaca', 'Village courts in Rwanda where neighbors judged cases from the genocide. Say "ga-CHA-cha."'],
+        ['International Criminal Court', 'A permanent court in The Hague, open since 2002, that can try individual people for genocide and other grave crimes.']
       ]
     }
   ],
 
   closing: {
-    heading: 'Building an Answer That Scores',
-    navLabel: 'Building a comparison',
-    intro: `Each card is a full explanation: the claim, the specific evidence, and the reason. The first is the analytical tool, and the last is the assessment the success criteria ask for.`,
+    heading: 'Building an Answer About Causes and Connections',
+    navLabel: 'Building an answer',
+    intro: `Four short cards on the parts of a good answer. Each one tells you what to look for and leaves the last step to you.`,
     pairs: [
       {
-        category: 'Mechanism',
-        title: 'Five conditions recur, and the fifth is what makes this a Unit 7 topic',
-        body: `A group is defined and made visible through censuses, identity documents and registers. An ideology makes that group the explanation for a crisis, which converts hostility into a program because removing the group becomes the solution. Rights are stripped by law in steps, each testing whether anyone objects. A crisis, usually war, supplies cover, urgency and the language of security. And the state's capacity does the work: trains, radio, card indexes, camps and a chain of command that divides killing into small administrative acts. Every one of those capacities is something the rest of this unit shows states building for other purposes. "They were monsters" fails because the documented participants were mostly ordinary, and because it leaves nothing to watch for.`
+        category: 'Cause',
+        title: 'Why this group?',
+        body: `Look for an idea that the people in power had about the nation, and for what they said was wrong with the group. Then check it. Was it true? In every case here the accusation was false or was laid on a whole people for what a few had done. Say what the idea was and whose idea it was.`
       },
       {
-        category: 'Causes',
-        title: 'Same mechanism, different ideology in the second slot',
-        body: `In 1915 an Ottoman leadership that had narrowed toward Turkish nationalism, at war with Russia and reeling from defeat in the Caucasus, treated Armenians as a fifth column and deported them into the Syrian desert, with deaths commonly estimated from around six hundred thousand to over a million. In 1932 to 1933 Soviet requisitioning, movement restrictions and refusal of relief produced famine deaths in the millions, heaviest in Ukraine. The Khmer Rouge from 1975 pursued instant agrarian communism by emptying cities and killing perhaps one and a half to two million. In Rwanda in 1994, colonial identity cards had fixed a fluid category, and after 6 April organized militia, local officials and radio incitement killed an estimated eight hundred thousand or more in about a hundred days.`
+        category: 'Cause',
+        title: 'Why then?',
+        body: `Look for what changed: a war, a defeat, a victory, a plan, a peace deal. An old hatred cannot explain a new date by itself. Choose a case and name the thing that gave its leaders their chance.`
       },
       {
-        category: 'Escalation',
-        title: 'The Holocaust ran from boycott to murder through steps that each passed',
-        body: `Nazi antisemitism was racial rather than religious, so conversion changed nothing, and it assigned defeat in 1918, Versailles, hyperinflation, the Depression, communism and finance capitalism to one group defined by descent. Then the stages: boycotts and professional exclusion, the Nuremberg Laws of 1935 stripping citizenship, expropriation, Kristallnacht in 1938; ghettoization after the invasion of Poland; Einsatzgruppen shootings from 1941 in the occupied Soviet territories; and industrialized killing in extermination camps, with Wannsee in January 1942 coordinating departments rather than initiating anything. Around six million Jews were murdered, alongside Roma and Sinti, disabled people killed in a program that developed the techniques, Soviet prisoners, Poles and others. Railway billing and procurement files are the point: this was administered.`
+        category: 'Comparison',
+        title: 'What is different?',
+        body: `War helps explain both <span class="num">1915</span> and <span class="num">1941</span>. Did it do the same job? In one case leaders had just lost a battle. In the other they were winning. Finish the thought in your own words, and you will have something better than "both happened during a war."`
       },
       {
-        category: 'Assessment',
-        title: 'Prevention largely failed and accountability partially succeeded',
-        body: `Nuremberg established that individuals including officials bear personal criminal responsibility and that superior orders are not a defense. The 1948 Genocide Convention defined the crime by intent to destroy a group as such, excluded political groups during drafting, which is why Cambodia fits awkwardly, and obliged prevention while creating no court. Cambodia, Rwanda, Srebrenica in 1995 and Darfur followed, so prevention failed. But the 1990s tribunals for Yugoslavia and Rwanda produced the first international genocide conviction and the first conviction of a media figure for incitement, and indicted a sitting head of state, and the ICC has operated since 2002 without several major powers as parties and with no police force. Rwanda's gacaca courts are assessed both as pragmatic accountability and as procedurally weak.`
+        category: 'Connection',
+        title: 'What comes after "because"?',
+        body: `Choose two events that are years apart. Write "... is connected to ... because ..." and cover the last part with your hand. If the sentence still says the same thing, you have only put the events in order. Go back to the section and find the link: a person, a word, a law, a lesson that someone learned.`
       }
     ]
   }

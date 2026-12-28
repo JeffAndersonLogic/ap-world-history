@@ -231,7 +231,7 @@ window.BEHISTORICAL_TEACHING = {
         minutes: 1,
         keys: ['A modern photograph, April 2023', 'A memorial is a consequence', 'Twelve slabs lean over a flame', 'Take ideas; do not answer yet'],
         land: [
-          'The photograph is modern. The memorial opened in Yerevan, the capital of Armenia, in 1967. A tall spire stands beside a ring of twelve leaning slabs, and a flame burns inside the ring.',
+          'The photograph is modern. The memorial opened in Yerevan, the capital of Armenia, in 1967. A tall spire stands beside a ring of twelve leaning slabs, at the bottom of the picture, and a flame burns inside the ring.',
           'Mass atrocity: terrible violence, on purpose, against a very large number of people. The question has two halves, causes and consequences. A memorial belongs to the second half.'
         ],
         ask: 'Who is a memorial for?',
@@ -358,7 +358,7 @@ window.BEHISTORICAL_TEACHING = {
       template: {
         messages: [
           { date: '24 May 1915', from: 'Britain, France, Russia', to: 'the Ottoman government', quoted: true, text: '... they will hold personally responsible [for] these crimes all members of the Ottoman Government ...', effect: 'A promise to **punish**.' },
-          { date: '16 July 1915', from: 'The US ambassador', to: 'Washington', quoted: true, key: true, text: '... a campaign of race extermination is in progress under a pretext of reprisal against rebellion.', effect: '**Pretext**: a false reason that hides the real one.' },
+          { date: '16 July 1915', from: 'The US ambassador', to: 'Washington', quoted: true, key: true, text: '... a campaign of race extermination is in progress under a pretext of reprisal against rebellion.', effect: 'Protests do **not** stop it. A **pretext** is a false reason.' },
           { date: '1919 to 1921', from: 'After the war', to: 'the leaders', text: 'Ottoman courts sentence several leaders to death. Most have already left the country.', effect: 'The Allies\' promise is **not kept**.' }
         ],
         source: 'Slip 1: Foreign Relations of the United States, 1915, Supplement. Slip 2: Henry Morgenthau, telegram 858, US National Archives.'
@@ -376,11 +376,13 @@ window.BEHISTORICAL_TEACHING = {
       }
     },
     {
-      phase: 'orphans', kind: 'cine-lower', eyebrow: 'II · Before the Law · What Followed', kc: KC,
+      phase: 'orphans', kind: 'story-scene', eyebrow: 'II · Before the Law · What Followed', kc: KC,
       title: 'The children who lived.',
       footer: 'Turkey\'s position is a **government\'s** position. It is not half of the historians.',
       template: {
-        beats: [
+        side: 'left',
+        caption: 'They stand so that they spell "America we thank you." Alexandropol, now Gyumri, Armenia',
+        steps: [
           { label: 'The dead', text: 'At least **664,000** people, possibly as many as 1.2 million.' },
           { label: 'The living', text: 'Survivors begin again in other lands. An American charity runs this **orphanage**.' },
           { label: 'The name', key: true, text: 'Most historians call it a **genocide**. The government of Turkey says it was not.' }
@@ -629,13 +631,14 @@ window.BEHISTORICAL_TEACHING = {
       }
     },
     {
-      phase: 'resist', kind: 'cine-lower', eyebrow: 'III · The Holocaust · Resistance', kc: KC,
+      phase: 'resist', kind: 'story-scene', eyebrow: 'III · The Holocaust · Resistance', kc: KC,
       title: 'Some fought with weapons. Some fought with paper.',
       template: {
-        beats: [
+        caption: 'A milk can from the buried archive, now in a museum in Washington',
+        steps: [
           { label: 'Weapons', text: 'April 1943: about **700** young Jews in the Warsaw ghetto fight German forces for nearly a month.' },
           { label: 'Paper', text: 'Others collect diaries, letters and posters, and bury them in **boxes and milk cans**.' },
-          { label: 'Dawid Graber, 19', key: true, text: '"What we were unable to cry and shriek out to the world we **buried in the ground**."' }
+          { label: 'Dawid Graber, age 19', key: true, text: '"What we were unable to cry and shriek out to the world we **buried in the ground**."' }
         ]
       },
       notes: {
@@ -666,7 +669,7 @@ window.BEHISTORICAL_TEACHING = {
     {
       phase: 'thread', kind: 'diffusion-path', eyebrow: 'IV · A Word and a Law · The Thread', kc: LO,
       title: 'From a question to a law, in 27 years.',
-      footer: '**Genocide**: from Greek *genos*, a people, and Latin *-cide*, killing.',
+      footer: '**Genocide**: from Greek "genos," a people, and Latin "-cide," killing.',
       template: {
         stops: [
           { place: 'The question', date: '1921', text: 'Why is a million a **lesser crime**?' },
@@ -789,16 +792,16 @@ window.BEHISTORICAL_TEACHING = {
       template: {
         beats: [
           { label: 'Before 1975', text: 'A **high school** in Phnom Penh, Cambodia\'s capital.' },
-          { label: '1975 to 1979', text: 'A secret prison called **S-21**. At least 12,000 prisoners were killed.' },
+          { label: '1975 to 1979', text: 'A secret prison called **S-21**. A court counted **11,742** prisoners killed, at the least.' },
           { label: 'A saying survivors remember', key: true, text: '"To keep you is no gain; to lose you is **no loss**."' }
         ]
       },
       notes: {
         minutes: 1,
-        keys: ['A modern photograph, 2009', 'Now a museum: a consequence', 'At least 12,000, perhaps 18,000', 'A remembered saying, not a written order'],
+        keys: ['A modern photograph, 2009', 'Now a museum: a consequence', '11,742 at the least; perhaps 18,000', 'A remembered saying, not a written order'],
         land: [
           'The photograph is from 2009. The buildings are now the Tuol Sleng Genocide Museum.',
-          'A court in Cambodia found that at least 11,742 prisoners were killed there or nearby; other counts are as high as 18,000. The Khmer Rouge\'s own members were among them.',
+          'The Holocaust museum in Washington says between 14,000 and 17,000 people were held there and only 12 are believed to have survived. A court in Cambodia counted 11,742 killed, at the very least; its prosecutors listed more than 18,000 prisoners. The Khmer Rouge\'s own members were among them.',
           'The saying was remembered by many survivors. The wording varies from one to another.'
         ],
         ask: 'What does the saying tell you about how the leaders saw people?',
@@ -835,7 +838,7 @@ window.BEHISTORICAL_TEACHING = {
       title: 'A warning, and what the world did.',
       template: {
         messages: [
-          { date: '11 January 1994', from: 'General Dallaire, UN force', to: 'New York', quoted: true, key: true, text: '... he has been ordered to register all Tutsi in Kigali. He suspects it is for their extermination.', effect: '**"He"** is an informer inside the militia. Dallaire asks to seize hidden weapons.' },
+          { date: '11 January 1994', from: 'General Dallaire, UN force', to: 'New York', quoted: true, key: true, text: '... he has been ordered to register all Tutsi in Kigali. He suspects it is for their extermination.', effect: 'Dallaire asks to seize **hidden weapons**. ("He" is an informer in the militia.)' },
           { date: 'The answer', from: 'UN headquarters', to: 'Dallaire', text: 'His orders **do not allow** it.', effect: 'The weapons stay where they are.' },
           { date: '6 April', from: 'Kigali', to: 'the world', text: 'The president\'s plane is **shot down**. Extremists take over.', effect: 'The killing of Tutsi begins within hours.' },
           { date: '21 April', from: 'UN Security Council', to: 'Rwanda', text: 'Votes to cut the force to about **270**.', effect: 'The promise to **prevent** is not kept.' }
