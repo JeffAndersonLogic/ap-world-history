@@ -111,3 +111,4 @@ marked "7.45" were also checked in `docs/TOPIC-7-45-CLAIM-LEDGER.md`. FRUS is th
 
 **The loop stopped here at its safety valve.** Supported findings fell 24, 11, 6, then 4. The last round's were single phrases, three of the four in the optional deep reading.
 
+**After the loop, one layout fix (2026-12-28).** The browser suite found the retelling slide's eight rows too tall. Two rows were shortened, with no new claim: "Koreans demand independence. Japan stays." and "The winners share out German colonies." No reviewer has read these two lines.

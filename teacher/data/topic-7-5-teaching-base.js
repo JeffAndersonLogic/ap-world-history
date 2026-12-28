@@ -927,8 +927,8 @@ window.BEHISTORICAL_TEACHING = {
         reveal: 'click',
         codes: CODES,
         rows: [
-          { date: 'March 1919', text: '==Koreans== march for independence. Japan keeps Korea.', codes: ['P', 'H'], why: 'They asked; force held the colony.' },
-          { date: 'May 1919', text: 'The winners share out most of ==Germany\'s colonies==.', codes: ['T'], why: 'Mandates: land by agreement.' },
+          { date: 'March 1919', text: '==Koreans== demand independence. Japan stays.', codes: ['P', 'H'], why: 'They asked; force held the colony.' },
+          { date: 'May 1919', text: 'The winners share out ==German colonies==.', codes: ['T'], why: 'Mandates: land by agreement.' },
           { date: 'July 1920', text: 'A French army takes ==Damascus==.', codes: ['T'], why: 'A mandate, made real by an army.' },
           { date: 'April 1930', text: 'Gandhi makes ==salt== at Dandi.', codes: ['P'], why: 'He broke the law in public.' },
           { date: '1931 to 1932', text: 'Japan takes ==Manchuria==.', codes: ['C'], why: 'Land by force.' },

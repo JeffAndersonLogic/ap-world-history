@@ -940,7 +940,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "rows": [
           {
             "date": "March 1919",
-            "text": "==Koreans== march for independence. Japan keeps Korea.",
+            "text": "==Koreans== demand independence. Japan stays.",
             "codes": [
               "P",
               "H"
@@ -949,7 +949,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "date": "May 1919",
-            "text": "The winners share out most of ==Germany's colonies==.",
+            "text": "The winners share out ==German colonies==.",
             "codes": [
               "T"
             ],
