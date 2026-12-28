@@ -1464,13 +1464,18 @@ window.BEHISTORICAL_SCHEDULE = {
     // minutes and run the same activities and the same Checkpoint 2; the timed
     // plan is teacher-only, in scripts/lib/day-plans.js. Students see
     // "5.8 + 5.9 + 5.10", never the id.
+    // `homeworkDue` is typed on these two days only because the class days that
+    // follow them are not on the schedule yet. The next dated days are Topic
+    // 7.8's in February, and without the override this homework would print as
+    // due then. Delete both lines when the next January days are added.
     {
       date: '2027-01-11',
       cohort: 'green',
       topic: '5.89',
       topicTitle: 'Industrial Society and Calls for Change',
       modules: ['02', '05', '06', '08', '10'],
-      homework: 'Finish Checkpoint 2, and any other required module you did not complete in class, then submit once with Gather All My Work.'
+      homework: 'Finish Checkpoint 2, and any other required module you did not complete in class, then submit once with Gather All My Work.',
+      homeworkDue: 'the next class meeting'
     },
     {
       date: '2027-01-12',
@@ -1478,7 +1483,33 @@ window.BEHISTORICAL_SCHEDULE = {
       topic: '5.89',
       topicTitle: 'Industrial Society and Calls for Change',
       modules: ['02', '05', '06', '08', '10'],
-      homework: 'Finish Checkpoint 2, and any other required module you did not complete in class, then submit once with Gather All My Work.'
+      homework: 'Finish Checkpoint 2, and any other required module you did not complete in class, then submit once with Gather All My Work.',
+      homeworkDue: 'the next class meeting'
+    },
+
+    /* ==== FEBRUARY 2027 =========================================== */
+
+    /* ---- Topic 7.8 ------ */
+    // Jeff, 2026-12-28: "use Feb 11 and 12 for 7.8". Its own day, never paired:
+    // mass atrocities do not share a block. The days between January 12 and
+    // here are not on the schedule yet. Module 07 is required in place of 08:
+    // the CED's suggested skill is 5.B, and the Evidence Lab holds the law,
+    // the orders and the warnings themselves.
+    {
+      date: '2027-02-11',
+      cohort: 'green',
+      topic: '7.8',
+      topicTitle: 'Mass Atrocities After 1900',
+      modules: ['02', '05', '06', '07', '10'],
+      homework: 'Finish Checkpoint 2, and any other required 7.8 module you did not complete in class.'
+    },
+    {
+      date: '2027-02-12',
+      cohort: 'silver',
+      topic: '7.8',
+      topicTitle: 'Mass Atrocities After 1900',
+      modules: ['02', '05', '06', '07', '10'],
+      homework: 'Finish Checkpoint 2, and any other required 7.8 module you did not complete in class.'
     }
   ],
 

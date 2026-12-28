@@ -7,7 +7,7 @@ start 7.8 now". The Phase 9 reviewers check this story against the CED source fi
 they find is in `docs/TOPIC-7-8-CLAIM-LEDGER.md`, under "Review findings". Nothing ships until Jeff says
 "ship it".
 
-**Taught:** no dates yet. The build adds no schedule entries; the dates are an open item in the report.
+**Taught:** Green Thursday, February 11, 2027; Silver Friday, February 12, 2027 (Jeff, 2026-12-28).
 
 **Branch baseline:** `claude/adoring-albattani-ozcb1r`, from `main` at `11fdc741`, which carries the finished
 Topic 7.5. Topics 7.6 and 7.7 are taught as one combined lesson and have not had their own rebuilds.
@@ -253,4 +253,4 @@ type.
 3. **Ukraine is taught as a famine the government caused, with the question of genocide open.** Armenia is taught
    as a genocide, with Turkey's denial named as a government's position.
 4. **No role-play and no pictures of victims' suffering.** The matrix keeps the BeInTheRoom place.
-5. **Required modules:** proposed in the final report, because there are no dates yet.
+5. **Required modules:** 02, 05, 06, 07 and 10, on the schedule since the dates were set on 2026-12-28.

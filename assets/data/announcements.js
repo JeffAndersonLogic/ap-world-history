@@ -2762,8 +2762,10 @@ window.BEHISTORICAL_ANNOUNCEMENTS = {
         { number: '10', title: 'Checkpoint 2' }
       ],
       homework: [
-        { text: 'Finish Checkpoint 2, and any other required module you did not complete in class, then submit once with Gather All My Work.' }
-      ]
+        { text: 'Finish Checkpoint 2, and any other required module you did not complete in class, then submit once with Gather All My Work.', due: 'the next class meeting' }
+      ],
+      homeworkDue: 'the next class meeting',
+      dueDate: '2027-02-11'
     },
     /* 2027-01-12  <-  lesson-5-89-industrial-society-and-calls-for-change.js */
     {
@@ -2789,7 +2791,63 @@ window.BEHISTORICAL_ANNOUNCEMENTS = {
         { number: '10', title: 'Checkpoint 2' }
       ],
       homework: [
-        { text: 'Finish Checkpoint 2, and any other required module you did not complete in class, then submit once with Gather All My Work.' }
+        { text: 'Finish Checkpoint 2, and any other required module you did not complete in class, then submit once with Gather All My Work.', due: 'the next class meeting' }
+      ],
+      homeworkDue: 'the next class meeting',
+      dueDate: '2027-02-12'
+    },
+    /* 2027-02-11  <-  lesson-7-8-mass-atrocities.js */
+    {
+      date: '2027-02-11',
+      cohort: 'green',
+      unit: 'Unit 7: Global Conflict',
+      topic: 'Mass Atrocities After 1900',
+      learningTargets: [
+        { text: 'I can explain how the Nazis, an extremist group in power, set out to destroy the Jews of Europe in the Holocaust.', label: 'Social Interactions and Organization' },
+        { text: 'I can explain the causes of another mass atrocity after 1900: why it happened to that group, and why it happened then.', label: 'Social Interactions and Organization' },
+        { text: 'I can explain what followed from mass atrocities after 1900, and how one event is connected to another.', label: 'Social Interactions and Organization' }
+      ],
+      successCriteria: [
+        { text: 'I can explain how the Nazis moved from lies and laws to mass murder, and what the war made possible.', label: 'Social Interactions and Organization' },
+        { text: 'I can explain why one other group (the Armenians, the people of Ukraine, a group in Cambodia, or the Tutsi of Rwanda) was attacked at that time, and say one way the causes were different from the causes of the Holocaust.', label: 'Social Interactions and Organization' },
+        { text: 'I can explain one consequence for people and one consequence for law, and connect two events with a reason after the word "because."', label: 'Social Interactions and Organization' }
+      ],
+      modules: [
+        { number: '02', title: 'First & 10 Reading' },
+        { number: '05', title: 'AP Skill Builder' },
+        { number: '06', title: 'Checkpoint 1' },
+        { number: '07', title: 'Evidence Lab' },
+        { number: '10', title: 'Checkpoint 2' }
+      ],
+      homework: [
+        { text: 'Finish Checkpoint 2, and any other required 7.8 module you did not complete in class.' }
+      ]
+    },
+    /* 2027-02-12  <-  lesson-7-8-mass-atrocities.js */
+    {
+      date: '2027-02-12',
+      cohort: 'silver',
+      unit: 'Unit 7: Global Conflict',
+      topic: 'Mass Atrocities After 1900',
+      learningTargets: [
+        { text: 'I can explain how the Nazis, an extremist group in power, set out to destroy the Jews of Europe in the Holocaust.', label: 'Social Interactions and Organization' },
+        { text: 'I can explain the causes of another mass atrocity after 1900: why it happened to that group, and why it happened then.', label: 'Social Interactions and Organization' },
+        { text: 'I can explain what followed from mass atrocities after 1900, and how one event is connected to another.', label: 'Social Interactions and Organization' }
+      ],
+      successCriteria: [
+        { text: 'I can explain how the Nazis moved from lies and laws to mass murder, and what the war made possible.', label: 'Social Interactions and Organization' },
+        { text: 'I can explain why one other group (the Armenians, the people of Ukraine, a group in Cambodia, or the Tutsi of Rwanda) was attacked at that time, and say one way the causes were different from the causes of the Holocaust.', label: 'Social Interactions and Organization' },
+        { text: 'I can explain one consequence for people and one consequence for law, and connect two events with a reason after the word "because."', label: 'Social Interactions and Organization' }
+      ],
+      modules: [
+        { number: '02', title: 'First & 10 Reading' },
+        { number: '05', title: 'AP Skill Builder' },
+        { number: '06', title: 'Checkpoint 1' },
+        { number: '07', title: 'Evidence Lab' },
+        { number: '10', title: 'Checkpoint 2' }
+      ],
+      homework: [
+        { text: 'Finish Checkpoint 2, and any other required 7.8 module you did not complete in class.' }
       ]
     }
   ],

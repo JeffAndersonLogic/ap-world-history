@@ -435,12 +435,20 @@ function deriveModuleDescs(data) {
 
   /* Checkpoint 2 is module 09 on a topic with no BeInTheRoom field at all, so
      the number comes from the module list rather than from the position, the
-     same rule module-list.js follows. */
+     same rule module-list.js follows. A topic that declares its own module
+     list (7.8, 7.9, 8.9) says there which number each card carries: without
+     reading it, 7.8's Checkpoint 2 description printed under its Module 09
+     matrix and Module 10 printed bare (2026-12-28). */
+  const declared = (Array.isArray(data.modules) ? data.modules : [])
+    .map((m) => ({ id: m.id, desc: m.desc, number: (String(m.label || '').match(/(\d+)/) || [])[1] }));
+  const own = declared.find((m) => m.id === 'checkpoint2' && m.number);
+  const matrix = declared.find((m) => m.id === 'matrix' && m.number);
+  if (matrix) put(matrix.number, matrix.desc);
   const checks = Array.isArray(data.checkpoints) ? data.checkpoints : [];
   if (checks.length) {
     put('06', checks[0].cardDesc);
     const last = checks[checks.length - 1];
-    if (last !== checks[0]) put(data.beInTheRoom ? '10' : '09', last.cardDesc);
+    if (last !== checks[0]) put(own ? own.number : (data.beInTheRoom ? '10' : '09'), last.cardDesc);
   }
   return out;
 }
