@@ -598,7 +598,7 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'Manchuria is the northeast of China. Japan\'s army already guarded a railway there.',
           'Watch the cause. The officers wanted Manchuria before the Depression began. Hard times gave them a public more ready to support them.',
-          'The officers had no orders from Tokyo. The cabinet decided at once to keep the fighting from spreading, and the army ignored it. Later in 1932 the government recognized Manchukuo.',
+          'The officers had no orders from Tokyo. The cabinet decided at once to keep the fighting from spreading, and the army ignored it. Within days the cabinet also agreed to pay for troops that had crossed from Korea without permission. Later in 1932 the government recognized Manchukuo.',
           'The explosion was so small that a train passed soon after and reached Mukden on time. BeSurreal tells that story.'
         ],
         ask: 'If they already wanted Manchuria, why bother with an explosion?',
@@ -633,7 +633,7 @@ window.BEHISTORICAL_TEACHING = {
     {
       phase: 'answers', kind: 'split-mirror', eyebrow: 'IV · Japan Takes Manchuria · Check the Claims', kc: KC,
       title: 'What was said, and what the League found.',
-      footer: '**1933**: the League votes 42 to 1 against Japan. Japan walks out, gives notice and **keeps Manchuria**.',
+      footer: '**1933**: the League votes 42 to 1 against Japan. Japan walks out, says it will leave and **keeps Manchuria**.',
       template: {
         left: { name: 'What was said' }, right: { name: 'What the League\'s commission found' },
         rows: [
@@ -703,7 +703,7 @@ window.BEHISTORICAL_TEACHING = {
     {
       phase: 'amritsar', kind: 'story-steps', eyebrow: 'V · India Finds the Weak Point · 1919', kc: KC,
       title: 'India hoped for self-rule. First came a harsh law.',
-      footer: 'In 1920 the **Indian National Congress** backed a nationwide campaign of refusing.',
+      footer: 'In 1920 the **Indian National Congress** backed a nationwide campaign: refuse to work with British rule.',
       template: {
         steps: [
           { label: 'The war', text: 'More than a **million** Indians serve overseas. Many hope for self-rule.' },
@@ -839,7 +839,7 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'The picture is an AI reconstruction. It sets the scene; it is not evidence.',
           'Togo was a mandate, so this is resistance to French rule in land gained by treaty.',
-          'In the first days of February a soldier shot people dead in the city. A labor newspaper of 1934 counted 9 dead; later accounts say 12. The governor called it a fit of madness.'
+          'In the first days of February people were shot dead in the city. The governor said that one soldier had gone mad. A labor newspaper of 1934 called that a lie, blamed the troops and counted 9 dead. A later account says 12.'
         ],
         ask: 'What did they want that day, and did they get it?',
         listenFor: 'Two men out of jail and no new tax. The men were freed and the tax was put on hold, and then the city was punished.'

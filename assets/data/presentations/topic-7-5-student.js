@@ -521,7 +521,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "split-mirror",
       "eyebrow": "IV · Japan Takes Manchuria · Check the Claims",
       "title": "What was said, and what the League found.",
-      "footer": "**1933**: the League votes 42 to 1 against Japan. Japan walks out, gives notice and **keeps Manchuria**.",
+      "footer": "**1933**: the League votes 42 to 1 against Japan. Japan walks out, says it will leave and **keeps Manchuria**.",
       "kc": "KC-6.2.I.B",
       "template": {
         "left": {
@@ -606,7 +606,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "story-steps",
       "eyebrow": "V · India Finds the Weak Point · 1919",
       "title": "India hoped for self-rule. First came a harsh law.",
-      "footer": "In 1920 the **Indian National Congress** backed a nationwide campaign of refusing.",
+      "footer": "In 1920 the **Indian National Congress** backed a nationwide campaign: refuse to work with British rule.",
       "kc": "KC-6.2.I.B",
       "template": {
         "steps": [

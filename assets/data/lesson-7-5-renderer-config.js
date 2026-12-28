@@ -137,7 +137,7 @@
         '"The ryot of to-day still believes that the white district officer is his one protection from oppression and injustice ..."'
       ],
       caption: 'Two passages from a speech in the British House of Commons, 2 December 1931. The dots mark where the second one is cut: the speaker goes on to praise British justice. The speaker was a member of Parliament who had worked in the Indian Civil Service, the top officials of British India, for more than 30 years. A "ryot" was an Indian peasant farmer. India had about 350 million people in 1931. About three in four of them lived in the provinces these officials ran, and the rest lived in the states of Indian princes.',
-      prompt: 'NOTICE the number in the first sentence. In the second sentence, who does the speaker say believes something, and what do they believe? INFER how so few officials could run so large a country: who else must have been doing the work? The Salt March had been the year before. Would a salt marcher agree with the second sentence? Why might this speaker want Parliament to believe it?'
+      prompt: 'NOTICE the number in the first sentence. In the second sentence, who does the speaker say believes something, and what do they believe? INFER how so few officials could run provinces with so many people: who else must have been doing the work? The Salt March had been the year before. Would a salt marcher agree with the second sentence? Why might this speaker want Parliament to believe it?'
     },
     {
       title: 'Syria: A Crowd in Damascus, 1920',

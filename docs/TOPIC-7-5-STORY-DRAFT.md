@@ -141,7 +141,7 @@ announced there, **Manchukuo**, and later that year Tokyo recognized it. Its
 ruler was Puyi, the last emperor of China (7.1), and Japanese officers made the decisions. The new state said it had been
 created "by the will of the thirty million people." A League commission, already sent to find
 out what had happened in Manchuria, reported that there had been no "genuine and spontaneous independence movement." The League voted 42 to 1
-against Japan. Japan walked out, gave notice that it was leaving the League, and kept Manchuria. In 1940 Japan announced a plan for a region
+against Japan. Japan walked out and gave notice that it was leaving the League, and Japan kept Manchuria. In 1940 Japan announced a plan for a region
 under its leadership, much of it not yet in its hands, with a friendly name, the **Greater East Asia Co-Prosperity Sphere**: Asian peoples doing well together, with Japan at the
 center. Put it beside "a sacred trust." The winners of 1919 and Japan both said that they were ruling for the good of the ruled.
 
