@@ -49,9 +49,9 @@
     ...lesson.map,
     key: [
       { label: 'Held', detail: 'Land an empire already ruled before the war and still ruled after it. The examples shaded here are India (Britain), French West Africa (France) and Korea (Japan).' },
-      { label: 'Gained by treaty settlement', detail: 'Mandates: land taken from Germany and the Ottoman Empire and shared out between 1919 and 1922. The examples shaded here are Syria and Iraq, Cameroon and Tanganyika.' },
+      { label: 'Gained by treaty settlement', detail: 'Mandates: land taken from Germany and the Ottoman Empire and shared out between 1919 and 1922. The examples shaded here are Syria (France), Iraq (Britain), Cameroon (most of it France) and Tanganyika (Britain).' },
       { label: 'Gained by conquest', detail: 'Manchuria, in the northeast of China, taken by Japan in 1931 and 1932.' },
-      { label: 'Places in the story', detail: 'Damascus, 1919 and 1920. Amritsar, April 1919. Dandi, April 1930. Lomé, 1933. Thiès, 1938. Mukden, September 1931.' }
+      { label: 'Places in the story', detail: 'Damascus, 1919: a congress asked for independence. 1920: a French army came. Amritsar, 1919: soldiers fired on a crowd at a banned meeting. Dandi, 1930: Gandhi broke the salt law. Lomé, 1933: a protest against new taxes. Thiès, 1938: a railway strike. Mukden, 1931: Japanese officers blew up a piece of their own railway.' }
     ]
   };
 

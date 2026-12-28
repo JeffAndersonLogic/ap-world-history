@@ -151,7 +151,7 @@ window.BEHISTORICAL_LESSON = {
         ],
         image: {
           title: "Whose land?",
-          caption: "A BeHistorical instructional map: some places that empires held, and some they gained by treaty and by conquest. The dots mark five places in this topic's story. Shaded regions are approximate, and not every colony or mandate is shown.",
+          caption: "A BeHistorical instructional map: some places that empires held, and some they gained by treaty and by conquest. The dots mark six places in this topic's story. Shaded regions are approximate, and not every colony or mandate is shown.",
           url: "../assets/images/instructional-maps/topic-7-5.svg",
           sourceUrl: "../assets/images/instructional-maps/topic-7-5.svg"
         }
@@ -223,8 +223,8 @@ window.BEHISTORICAL_LESSON = {
     title: "Map: Whose Land? Empires Between the World Wars",
     url: "../assets/images/instructional-maps/topic-7-5.svg",
     sourceUrl: "../assets/images/instructional-maps/topic-7-5.svg",
-    caption: "A BeHistorical instructional map: examples of land that empires held, gained by treaty settlement and gained by conquest. The dots mark five places in this topic's story. Shaded regions are approximate, and not every colony or mandate is shown.",
-    intro: "Three colors show three ways an empire could have land between the wars: it already held it, it gained it by treaty, or it gained it by conquest. The dots mark places in the story.",
+    caption: "A BeHistorical instructional map: examples of land that empires held, gained by treaty settlement and gained by conquest. The dots mark six places in this topic's story. Shaded regions are approximate, and not every colony or mandate is shown.",
+    intro: "Three colors show three ways an empire could have land between the wars: it already held it, it gained it by treaty, or it gained it by conquest. The dots mark places in the story, and the map key says what happened at each one.",
     prompt: "Choose one place from each color. For each one, say which empire ruled it between the wars, and whether that empire already held it, gained it by treaty or gained it by conquest. Then look at the dots: what do Damascus, Amritsar, Dandi, Lomé and Thiès have in common?",
     notes: [
       "Three colors mark land that was **held**, gained by **treaty settlement** and gained by **conquest**. The map shows examples, not every colony or mandate.",

@@ -498,7 +498,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "footer": "A country with a local face and a foreign master is called a **puppet state**.",
       "kc": "KC-6.2.I.B",
       "template": {
-        "caption": "Puyi as emperor of Manchukuo, about 1934",
+        "caption": "Puyi as emperor of Manchukuo, about 1934 or 1935",
         "steps": [
           {
             "label": "1912",
@@ -581,7 +581,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
     {
       "kind": "notebook-page",
       "eyebrow": "Halfway · Your Notes",
-      "title": "Three letters so far.",
+      "title": "H, T and C so far.",
       "kc": "KC-6.2.I.B",
       "template": {
         "reveal": "click",

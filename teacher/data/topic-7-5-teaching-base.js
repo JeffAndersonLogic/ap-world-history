@@ -192,7 +192,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         ask: 'What is the one sentence I want every student to leave with?',
         listenFor: 'People asked for a say. The empires held on to most of their colonies and some gained more, by treaty or by conquest. People pushed back, and in 1939 most colonies were still colonies.',
-        avoid: 'Avoid "World War I ended empire" and avoid "nothing changed."'
+        avoid: 'Avoid "World War I ended empire," "nothing changed" and "the League handed out the mandates."'
       }
     },
     {
@@ -230,7 +230,7 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'The photograph is real, sold to newspapers by the French agency Rol in 1920. The exact day is not certain. Its title in French calls this the independence movement in Syria.',
           'Let students look before you talk. Point out the flags in the crowd, and the women in dark veils in the front rows.',
-          'Take guesses about what the crowd wants and keep them. The next section gives the crowd\'s own words.'
+          'Take guesses about what the crowd wants and keep them. The next section gives the words of a congress that met in Damascus the year before this photograph.'
         ],
         ask: 'What do you think this crowd wants, and what makes you say so?',
         listenFor: 'A detail from the picture: the flags, the size of the crowd, who came.'
@@ -608,7 +608,7 @@ window.BEHISTORICAL_TEACHING = {
       title: 'An emperor who did not rule.',
       footer: 'A country with a local face and a foreign master is called a **puppet state**.',
       template: {
-        caption: 'Puyi as emperor of Manchukuo, about 1934',
+        caption: 'Puyi as emperor of Manchukuo, about 1934 or 1935',
         steps: [
           { label: '1912', text: 'Puyi, aged six, loses the throne of **China**.' },
           { label: 'March 1932', text: 'A new country is announced: **Manchukuo**. He is its head.' },
@@ -676,7 +676,7 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       phase: 'halfway', kind: 'notebook-page', eyebrow: 'Halfway · Your Notes', kc: KC,
-      title: 'Three letters so far.',
+      title: 'H, T and C so far.',
       template: {
         reveal: 'click',
         rows: [
@@ -965,7 +965,7 @@ window.BEHISTORICAL_TEACHING = {
         keys: ['All four required today, in order', 'Skill Builder: 2.C on Clemenceau, 1919', 'Checkpoint 1: held and gained, no coach', 'Evidence Lab: real objects only', 'Checkpoint 2: resistance, then the judgment', 'Unfinished Checkpoint 2 = homework'],
         land: [
           'Modules 05, 06, 07 and 10 are required today, with the First & 10. Each button opens the lesson page.',
-          'The Skill Builder (Module 05) asks students to do 2.C on Clemenceau\'s letter of 16 June 1919, with the sentence they saw filled in for Article 22.',
+          'The Skill Builder (Module 05) asks students to do 2.C on Clemenceau\'s letter of 16 June 1919, with the sentence they saw filled in for the Damascus program.',
           'Checkpoint 1 (Module 06), with no coach, checks how empires held on and how some gained land by treaty and by conquest. Give feedback in the room.',
           'The Evidence Lab (Module 07) holds no AI pictures.',
           'Checkpoint 2 (Module 10) asks how people in India and West Africa resisted, then for a judgment about change and continuity. Socrates is told the skill is Continuity and Change. The revised answer in the box is what goes to Canvas.',
