@@ -145,11 +145,19 @@ the economic answer, 7.5 the empires that survived and changed hands, 7.6 and 7.
 
 ### 7.5 Unresolved Tensions After World War I
 
-- **Story spine (proposal):** most empires survived the war and some grew: territory changed hands
-  through mandates and conquest, and anti-imperial movements pushed back.
-- **Reasoning move:** Continuity and Change (pp. 127 and 128), answering LO E. Suggested skill 2.C.
+- **Story spine (drafted 2026-12-28, `docs/TOPIC-7-5-STORY-DRAFT.md`):** After the war, people across Asia
+  and Africa asked for a say in who ruled them. The empires that won held on to most of their colonies, and
+  some gained more land, by treaty settlement (the mandates) or by conquest (Manchuria). People pushed
+  back, and empires gave ground in a few places, but in 1939 most colonies were still colonies. (Wall
+  version: They asked for a say. Empires held on, and some grew. People pushed back.)
+- **Reasoning move:** Continuity and Change (pp. 127 and 128), answering LO E. Suggested skill 2.C, modeled
+  on Article 22 of the League Covenant and practiced on Clemenceau's letter of 16 June 1919.
 - **This topic owns:** KC-6.2.I.B, with the mandates (including the Ottoman Arab provinces, which
   7.1 names only as a bridge).
+- **Bridge only:** how the empires fell (7.1, 7.2); the Depression (7.4); Germany's anger, Italy, Ethiopia
+  and appeasement (7.6); mass atrocities (7.8); how colonies became independent (Unit 8).
+- **Hands to 7.6:** "The peace left Germany angry, and Japan had shown that a country could take land by
+  force and keep it. Who tried it next?"
 
 ### 7.6 Causes of World War II
 

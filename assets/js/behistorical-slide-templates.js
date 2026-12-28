@@ -1893,7 +1893,7 @@ function marginCodes(s){
     const cs=arr(x.codes).filter(c=>idx(c)>=0);
     return `<div class="bht-mg-row${r.on(i)}"><div class="box"><span class="ans">${cs.map(c=>`<em class="c${idx(c)+1}">${esc(c)}</em>`).join('')}</span></div><span class="dt">${esc(x.date)}</span><p>${note(x.text)}</p><p class="why ans">${rich(x.why)}</p></div>`;
   }).join('');
-  return board('margin-codes','dark',pad(noteHead(s,t.penKey?note(t.penKey):'Write the <mark>letter</mark> in your margin')+`<div class="bht-mg-key">${key}</div>`+grow(`<div class="bht-mg${r.cls}"${r.data}>${rows}</div>`)+foot(s.footer),'tight'));
+  return board('margin-codes','dark',pad(noteHead(s,t.penKey?note(t.penKey):'Write the <mark>letter</mark> in your margin')+`<div class="bht-mg-key">${key}</div>`+grow(`<div class="bht-mg${R.length>6?' many':''}${r.cls}"${r.data}>${rows}</div>`)+foot(s.footer),'tight'));
 }
 
 const KINDS={
@@ -2125,6 +2125,8 @@ const CSS=`
 .bht-tag{position:absolute;z-index:4;border-radius:3u;padding:3u 7u;font:600 10u/1.3 'Montserrat',Helvetica,sans-serif;letter-spacing:.03em;white-space:nowrap}
 .bht-tag.tr{right:14u;top:14u}.bht-tag.tl{left:14u;top:14u}.bht-tag.bl{left:14u;bottom:14u}.bht-tag.br{right:14u;bottom:14u}
 .bht-ai{background:rgba(16,18,19,.62);color:rgba(245,240,231,.88)}
+/* On these two picture slides the reconstruction label is big enough to read from the back row (7.5, 2026-12-28). */
+.bht-cine-lower .bht-full>.bht-ai,.bht-story-scene .bht-sn-pic .bht-ai{font-size:16u;padding:5u 10u;background:rgba(16,18,19,.8);color:#f5f0e7;letter-spacing:.01em}
 .bht-src{background:rgba(255,253,247,.86);color:#1a1c1d;white-space:normal;max-width:calc(100% - 28u)}
 .bht-frame{position:relative;overflow:hidden;background:#0b0d0e}
 .bht-img{position:absolute;left:0;top:0;width:100%;height:100%;display:block;max-width:none}
@@ -4066,6 +4068,9 @@ a.bht-lp-mod:hover,a.bht-lp-mod:focus-visible{background:rgba(201,164,106,.16);o
 .bht-mg-key .c5 em,.bht-mg-row em.c5{background:#d3b6ea}
 .bht-mg{display:flex;flex-direction:column;gap:6u}
 .bht-mg-row{display:grid;grid-template-columns:84u 104u minmax(0,1.25fr) minmax(0,1fr);gap:16u;align-items:center;background:#1a1d1f;border-radius:8u;padding:6u 18u 6u 7u;min-height:56u}
+/* Seven or eight rows: tighter, or the first row runs into the key above it. */
+.bht-mg.many{gap:5u}
+.bht-mg.many .bht-mg-row{min-height:50u;padding-top:4u;padding-bottom:4u}
 .bht-mg-row .box{align-self:stretch;min-height:40u;border:2.5u solid #ffe066;border-radius:6u;display:grid;place-items:center;background:#101213}
 .bht-mg-row .box .ans{display:flex;gap:5u}
 .bht-mg-row .dt{font:800 15u/1.2 'Montserrat',Helvetica,sans-serif;color:var(--acc)}

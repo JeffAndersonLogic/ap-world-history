@@ -34,79 +34,87 @@
 
   lesson.first10 = {
     ...lesson.first10,
-    title: 'First & 10: The Empire That Would Not End',
+    title: 'First & 10: They Asked for a Say',
     embedUrl: 'first-and-10-topic-7-5-unresolved-tensions-capture.html?v=response-id-fix-v1',
-    note: 'Read the First & 10 narrative, answer the three questions, build your AI Coach prompt, then return to the 7.5 lesson path.'
+    note: 'Read the First & 10, answer the three questions and rate your confidence, then return to the 7.5 lesson path.'
+  };
+
+  lesson.classPresentation = {
+    title: 'Class Slides: They Asked for a Say',
+    desc: 'In July 1919 a congress in Damascus asked for complete independence. One year later a French army marched in. Sort what happened around the world with four letters: land an empire held, land it gained by treaty, land it gained by conquest, and the places where people pushed back.',
+    url: 'presentation-topic-7-5-student.html'
   };
 
   lesson.map = {
     ...lesson.map,
     key: [
-      { label: 'Empires reorganized, not ended', detail: 'The empires that collapsed in Topic 7.1 left territory on the table. Rather than independence, their colonies were redistributed to the victors. Between the wars, Western and Japanese imperial states predominantly MAINTAINED control over colonial holdings, the continuity at the heart of the Learning Objective.' },
-      { label: 'Mandates: gains by treaty', detail: 'Former German colonies were transferred to Great Britain and France under the system of League of Nations mandates, German East Africa to Britain, German South West Africa to South African control. The post-Ottoman Middle East was carved by Sykes-Picot and mandates: France over Syria and Lebanon, Britain over Iraq. Borders drawn without regard to ethnic and sectarian lines sowed future conflict.' },
-      { label: 'Japan: gains by conquest', detail: 'Japan did not merely hold its empire, it expanded it. Manchukuo (1932) was a puppet state carved from Manchuria; the Greater East Asia Co-Prosperity Sphere framed Japanese expansion as Asian unity against Western imperialism. Conquest and treaty settlement are exactly the "additional territories" the Key Concept names.' },
-      { label: 'Resistance: the change building beneath', detail: 'Even where control held, it faced anti-imperial resistance. The Indian National Congress (founded 1885) moved from petitions to mass protest, galvanized by the 1919 Jallianwala Bagh massacre; West African strikes, protests, and congresses challenged French rule. Maintained control (continuity) ran alongside rising resistance (change), the unresolved tensions that fuel Topic 7.6.' }
+      { label: 'Held', detail: 'Land an empire already ruled before the war and still ruled after it. The examples shaded here are India (Britain), French West Africa (France) and Korea (Japan).' },
+      { label: 'Gained by treaty settlement', detail: 'Mandates: land taken from Germany and the Ottoman Empire and shared out between 1919 and 1922. The examples shaded here are Syria (France), Iraq (Britain), Cameroon (most of it France) and Tanganyika (Britain).' },
+      { label: 'Gained by conquest', detail: 'Manchuria, in the northeast of China, taken by Japan in 1931 and 1932.' },
+      { label: 'Places in the story', detail: 'Damascus, 1919: a congress asked for independence. 1920: a French army came. Amritsar, 1919: soldiers fired on a crowd at a banned meeting. Dandi, 1930: Gandhi broke the salt law. Lomé, 1933: a protest against new taxes. Thiès, 1938: a railway strike. Mukden, 1931: Japanese officers blew up a piece of their own railway.' }
     ]
   };
 
   lesson.stableImages = {
-    map: '../assets/images/commons/world-1936-empires-colonies-territory-6d7758.png',
-    first10: '../assets/images/commons/big-four-f2dee7.jpg',
-    contentDelivery: '../assets/images/commons/world-1936-empires-colonies-territory-6d7758.png',
-    beSurreal: '../assets/images/commons/flag-of-manchukuo-808278.svg',
-    skill: '../assets/images/commons/mpk1-426-sykes-picot-agreement-map-signed-8-may-1916-530830.jpg',
-    checkpoint1: '../assets/images/commons/world-1936-empires-colonies-territory-6d7758.png',
-    evidence: '../assets/images/commons/big-four-f2dee7.jpg',
-    source: '../assets/images/commons/mpk1-426-sykes-picot-agreement-map-signed-8-may-1916-530830.jpg',
-    beInTheRoom: '../assets/images/commons/big-four-f2dee7.jpg',
-    checkpoint2: '../assets/images/commons/mahatma-gandhi-studio-1931-84dac4.jpg'
+    map: '../assets/images/instructional-maps/topic-7-5.svg',
+    first10: '../assets/images/commons/le-mouvement-d-independance-en-syrie-a-damas-la-foule-manifeste-dans-l-913c41.jpg',
+    contentDelivery: '../assets/images/commons/gandhi-during-the-salt-march-30-c2-12-105-n-d0655a.jpg',
+    beSurreal: '../assets/images/module-art/unit-7/topic-7-5/besurreal.svg',
+    skill: '../assets/images/commons/big-four-f2dee7.jpg',
+    checkpoint1: '../assets/images/commons/image-0257bc.jpg',
+    evidence: '../assets/images/commons/lamine-senghor-a5855c.jpg',
+    source: '../assets/images/commons/treaty-of-versailles-english-version-21ea91.jpg',
+    beInTheRoom: '../assets/images/commons/le-mouvement-d-independance-en-syrie-a-damas-la-foule-manifeste-dans-l-913c41.jpg',
+    checkpoint2: '../assets/images/commons/gandhi-during-the-salt-march-30-c2-12-105-n-d0655a.jpg'
   };
 
   lesson.beInTheRoom = {
     url: '../beintheroom/unit-7/the-mandate-map.html',
-    desc: 'Enter the 1919 mandate negotiations and decide whether self-determination can be credible when imperial powers retain control over borders, defense, finance, and the timetable for independence.'
+    desc: 'Paris, 28 August 1919. An American commission has come back from Syria with a report on what the people there want. Sit down with French, British, Syrian and American voices and decide who should rule Syria, and whether anyone will hear what the Syrians said.'
   };
 
   lesson.beSurreal = {
-    title: 'BeSurreal: The Emperor Who Ruled Nothing',
-    text: 'When Japan carved Manchukuo out of Manchuria in 1932, it needed a face for the new state, so it reinstalled Puyi, the last emperor of China, who had been deposed as a child in 1912. He was crowned again, this time as ruler of Manchukuo, in robes and ceremony fit for a sovereign. But the throne was pure theater. Every law was written by Japanese advisers; the Kwantung Army guarded his palace and controlled who entered and left; he could not appoint his own ministers or even leave the grounds without permission. An emperor in name presiding over a conquest run entirely by someone else, sovereignty as stage scenery for empire.',
-    prompt: 'Manchukuo had an emperor, a flag, a capital, and a name, everything a state is supposed to have except actual independence. What does this elaborate performance of sovereignty reveal about how imperial states "gained additional territories through conquest" while disguising the gain as something else?'
+    title: 'BeSurreal: The Explosion That Did Not Stop the Train',
+    text: 'On the night of 18 September 1931 a bomb went off on a Japanese railway near the city of Mukden. Japanese officers said that Chinese soldiers had blown up the track, and before morning their army was taking the city. But a train was due. A League of Nations commission later wrote down the Japanese side of the story. The train came along the same track minutes after the blast. It "was seen to sway and heel over to one side, but it recovered and passed on without stopping." It pulled into Mukden on time. The commission added that the damage, "if any," had not made the train late. Historians have since shown that Japanese officers set the bomb themselves. The army used that small hole in the track as its reason to take a land about as big as France and Germany together.',
+    prompt: 'Why would the officers want an explosion at all, if they already wanted Manchuria? And if the damage was so small, why did the story still work well enough for the army to keep going? Write two or three sentences.'
   };
 
   lesson.skillBuilder = {
-    label: 'Continuity & change practice',
-    title: 'Maintained, Gained, Challenged: Building a Continuity-and-Change Argument',
-    intro: 'Topic 7.5 is built for the AP\'s continuity-and-change skill: the Learning Objective asks you to explain the continuities AND changes in territorial holdings. A weak answer lists what happened; a strong one sorts each development into continuity (control maintained) or change (territory gained, borders redrawn, resistance rising) and explains the relationship between them. Build the frame below.',
+    label: 'Sourcing practice: how a point of view limits a source',
+    title: 'Did Anyone Ask Them? Clemenceau, June 1919',
+    intro: 'In class you read Article 22 by asking who wrote it and what they wanted. Now do the same with a letter. In May 1919 the winners of the war told Germany that it would lose all of its colonies, and on 7 May they decided among themselves which of the winners would run most of them. Germany objected. On 16 June 1919 Georges Clemenceau, the leader of France, sent the winners\' answer to the German delegation, and it was made public. This is what it says about the colonies. A few lines earlier the same letter says that in some border areas of Europe land would change hands only after "a decision of the inhabitants themselves," with "complete freedom to vote."',
     steps: [
-      { label: 'Name the continuity (with evidence)', text: 'The overarching continuity is the Key Concept itself: between the wars, Western and Japanese imperial states PREDOMINANTLY MAINTAINED control over colonial holdings. Evidence: Britain and France kept their pre-war empires intact, and the mandate system handed them MORE rather than freeing anyone, the rhetoric of "preparing territories for self-governance" masking continued colonial control.' },
-      { label: 'Name the changes (with evidence)', text: 'Two kinds of change. (1) Territorial GAINS: former German colonies transferred to Britain and France under League of Nations mandates; the post-Ottoman Middle East divided by Sykes-Picot; Japan\'s conquest of Manchuria and creation of Manchukuo and the Greater East Asia Co-Prosperity Sphere. (2) Rising RESISTANCE: the Indian National Congress (galvanized by the 1919 Jallianwala Bagh massacre) and West African strikes, protests, and congresses against French rule.' },
-      { label: 'Say what the relationship reveals', text: 'Finish with the analytical payoff: continuity and change were happening at once. Imperial control was maintained AND expanded (gains) even as it was increasingly challenged (resistance). The tensions this left unresolved, borders drawn without regard to ethnic and sectarian lines, conquered peoples under puppet states, colonized peoples demanding self-determination, became the fuse for the next war in Topic 7.6.' }
+      { label: 'The source', text: '"Finally, the Allied and Associated Powers [the winners of the war] are satisfied that the native inhabitants of the German colonies are strongly opposed to being again brought under Germany\'s sway [rule], and the record of German rule, the traditions of the German Government and the use to which these colonies were put as bases from which to prey upon the commerce of the world [attack the world\'s trade], make it impossible for the Allied and Associated Powers to return them to Germany, or to entrust to her the responsibility for the training and education of their inhabitants." (Georges Clemenceau, letter to the German delegation, 16 June 1919)' },
+      { label: 'Point of view', text: 'Whose leader wrote this letter? What had his side already decided about the colonies on 7 May?' },
+      { label: 'Purpose and audience', text: 'Who was the letter answering, and who else could read it? What did the winners want these readers to believe?' },
+      { label: 'Use and limit', text: 'The letter says what the people of the colonies want. Does it say how the winners found out? Compare that with what it says about the border areas of Europe.' }
     ],
-    prompt: 'In three to four sentences, explain ONE continuity and ONE change in territorial holdings between the world wars. Use specific evidence (e.g., the League of Nations mandate system, Manchukuo, the Indian National Congress, or West African resistance), and explain what the relationship between the continuity and the change reveals about imperial power after World War I.'
+    prompt: 'What is the weakest point in Clemenceau\'s argument about the colonies? Explain it using his point of view or his purpose, and quote words from the letter. Then finish this sentence: "Because the writer wanted ..., this letter is useful for showing ..., but it cannot show ..."'
   };
 
   lesson.checkpoints = [
     {
-      title: 'Checkpoint 1: Maintained and Gained — Empire Reorganized',
-      subtitle: 'Checks Learning Targets 1–2 and Success Criteria 1–2.',
-      cardDesc: 'Imperial control maintained; mandates and Japanese conquest redraw the map.',
-      learningTargets: [lesson.learningTargets[0].target, lesson.learningTargets[1].target],
-      successCriteria: [lesson.successCriteria[0].criteria, lesson.successCriteria[1].criteria],
-      prompt: 'Explain how Western and Japanese imperial states maintained and in some cases expanded control over territories between the two world wars. Use the League of Nations mandate system AND one example of territorial gain by conquest or treaty (the post-Ottoman Middle East mandates or Japanese Manchukuo) as your evidence, and explain the gap between the mandate system\'s rhetoric and its reality.',
+      title: 'Checkpoint 1: Held and Gained',
+      subtitle: 'Checks Success Criteria 1, part of Learning Target 1: one way an empire held a colony, one gain by treaty and one by conquest.',
+      cardDesc: 'How empires held on to most of their colonies, and how some gained more land.',
+      learningTargets: [lesson.learningTargets[0].target],
+      successCriteria: [lesson.successCriteria[0].criteria],
+      prompt: 'Between the two world wars most colonies stayed colonies, and some empires grew. First, explain ONE way an empire held on to a colony. Then explain ONE place where an empire gained land by treaty settlement and ONE place where an empire gained land by conquest. For each place, say which empire gained it and how.',
       responseType: 'Checkpoint 1',
-      terms: ['League of Nations mandates', 'German East Africa', 'German South West Africa', 'Sykes-Picot Agreement', 'Syria', 'Lebanon', 'Iraq', 'Manchukuo', 'Greater East Asia Co-Prosperity Sphere', 'self-governance'],
-      focus: ['State the continuity first: imperial control was predominantly maintained between the wars.', 'Use the mandate system to show gains by treaty settlement, and the rhetoric-versus-reality gap.', 'Add one gain by conquest (Japanese Manchukuo) to show expansion, not just maintenance.']
+      terms: ['mandate', 'League of Nations', 'treaty settlement', 'Article 22', 'Syria', 'Iraq', 'Tanganyika', 'princely states', 'forced labor', 'Korea', 'conquest', 'Manchuria', 'Manchukuo', 'puppet state'],
+      focus: ['Explain how the empire held on, not only that it did.', 'For the treaty settlement, say who chose the new ruler.', 'For the conquest, say what the army did.']
     },
     {
-      title: 'Checkpoint 2: Continuity, Change, and Resistance',
-      subtitle: 'Checks Learning Target 3 and Success Criteria 3.',
-      cardDesc: 'The Indian National Congress and West African resistance, the change beneath maintained control.',
-      learningTargets: [lesson.learningTargets[2].target],
-      successCriteria: [lesson.successCriteria[2].criteria],
-      prompt: 'Explain how anti-imperial resistance challenged imperial control between the wars. Use the Indian National Congress AND West African resistance (strikes/congresses) to French rule as your evidence, then explain why this resistance is the "change" set against the "continuity" of predominantly maintained imperial control.',
+      title: 'Checkpoint 2: What Changed, What Kept Going',
+      subtitle: 'Checks Learning Targets 2 and 3 and Success Criteria 2 and 3.',
+      cardDesc: 'How people in India and West Africa pushed back, and whether change or continuity was the bigger story by 1939.',
+      learningTargets: [lesson.learningTargets[1].target, lesson.learningTargets[2].target],
+      successCriteria: [lesson.successCriteria[1].criteria, lesson.successCriteria[2].criteria],
+      prompt: 'First, explain how people in India and people in West Africa resisted imperial rule. Use one example from each place, and say one thing resistance won and one thing it did not win. Then make a judgment: between 1919 and 1939, was change or continuity the bigger story in who ruled whose land? Use one change and one continuity as evidence, and give a reason for your judgment.',
       responseType: 'Checkpoint 2',
-      terms: ['Indian National Congress', 'Jallianwala Bagh massacre', 'mass protest', 'self-determination', 'West African resistance', 'strikes', 'congresses', 'French colonial rule', 'nationalism', 'anti-imperial resistance'],
-      focus: ['Use both required examples: the Indian National Congress and West African strikes/congresses against French rule.', 'Tie the resistance to the Learning Objective: it is the CHANGE running beneath maintained control.', 'Close by naming these as the unresolved tensions that fuel Topic 7.6.']
+      skill: 'Continuity and Change',
+      terms: ['Indian National Congress', 'Amritsar', 'Gandhi', 'non-cooperation', 'Salt March', 'civil disobedience', 'Lamine Senghor', 'Lomé', 'Thiès', 'strike', 'mandate', 'Manchukuo', 'self-rule', 'Iraq'],
+      focus: ['Use one example from India and one from West Africa.', 'Say what the resistance won and what it did not win.', 'Name one change and one continuity, each with evidence.', 'Give a reason for your judgment. Using the word "although" can help.']
     }
   ];
 
@@ -114,64 +122,68 @@
   // ── Module 07, Evidence Lab ───────────────────────────────────────────────
   lesson.evidenceLab = {
     title: 'Evidence Lab: Build and Test a Claim',
-    task: "Work this as an evidence pool, not a worksheet. Choose at least two cards that genuinely fit the claim you want to make, name a specific detail in each, explain the inference you draw from that detail, and say whether your cards corroborate or complicate one another. Reject a card that does not fit rather than forcing it in, and state one limitation of the evidence you kept. Captions identify the object and its provenance. The conclusion is yours.",
-    prompt: 'Build a claim about why the settlement after World War I failed to resolve political tensions. Use at least two cards and explain a specific contradiction between a stated principle and an actual outcome.'
+    task: "Work this as an evidence pool, not a worksheet. Choose at least two cards that fit the claim you want to make: one that shows an empire holding or gaining land, and one that shows people pushing back. Name a specific detail in each, explain what you infer from it, and say whether the cards corroborate (support) or complicate one another. You do not have to use every card. End with one limitation of the evidence you used. Captions identify the object and where it came from. The conclusion is yours.",
+    prompt: 'Make a claim about empires between the world wars: how they held or gained land, and how people answered. Use at least one card about an empire and one card about people pushing back, and quote or describe a detail from each. Say whether your cards corroborate or complicate one another. Then say what your cards cannot show. Remember who made each one, and what they wanted.'
   };
 
   lesson.images = [
     {
-      title: 'The Council of Four, Paris Peace Conference, 1919',
-      url: '../assets/images/commons/big-four-f2dee7.jpg',
-      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Big_four.jpg',
-      caption: 'Photograph of Lloyd George, Orlando, Clemenceau and Wilson at Versailles, the four leaders who settled the terms.',
-      prompt: 'NOTICE who is present in this photograph. Now INFER, from who is absent, whose interests the settlement was most likely to serve. What claim about self-determination does the composition of this room complicate?'
-    },
-    {
-      title: 'Sykes-Picot Agreement map, signed 8 May 1916',
-      url: '../assets/images/commons/mpk1-426-sykes-picot-agreement-map-signed-8-may-1916-530830.jpg',
-      sourceUrl: 'https://commons.wikimedia.org/wiki/File:MPK1-426_Sykes_Picot_Agreement_Map_signed_8_May_1916.jpg',
-      caption: 'The signed Anglo-French map dividing Ottoman territory into zones of influence, agreed secretly in 1916, two years before the war ended.',
-      prompt: 'NOTICE how the lines are drawn and what they ignore. INFER what the signatories assumed about the people living there. Given the 1916 date, what does this prove about the sincerity of the self-determination language used in 1919?'
-    },
-    {
-      title: 'League of Nations mandates',
-      url: '../assets/images/commons/map-of-league-of-nations-mandate-002e87.png',
-      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Map_of_league_of_nations_mandate.png',
-      caption: 'Reference map of the mandate territories assigned after 1919, drawn from the League\'s own assignments.',
-      prompt: 'NOTICE which powers administer the mandates. INFER how far the mandate system differed in practice from the empire it replaced. What would you need beyond a map to decide whether it was administration or annexation?'
-    },
-    {
-      title: 'Covenant of the League of Nations, Article 22',
-      label: 'Primary-source excerpt · League Covenant, 1919',
+      title: 'India: One Thousand Men, 1931',
+      label: 'Speech in Parliament · London, 2 December 1931 · quoted',
+      // Curly quotation marks on purpose: the renderer does not escape alt text, so a straight one ends it.
+      alt: 'Two passages from one speech. First: “The Indian Civil Service numbers at the present time not more than 1,000 men, partly Indian and partly Englishmen.” Second: “The ryot of to-day still believes that the white district officer is his one protection from oppression and injustice ...”',
       sourceText: [
-        'Mandated territories are described as inhabited by peoples',
-        '"not yet able to stand by themselves under the strenuous',
-        'conditions of the modern world."'
+        '"The Indian Civil Service numbers at the present time not more than 1,000 men, partly Indian and partly Englishmen."',
+        '"The ryot of to-day still believes that the white district officer is his one protection from oppression and injustice ..."'
       ],
-      caption: 'The wording by which the League justified placing former Ottoman and German territories under European administration.',
-      prompt: 'What exact contradiction sits between this wording and the principle of self-determination announced at the same conference? Whose perspective is absent from the sentence itself?'
+      caption: 'Two passages from a speech in the British House of Commons, 2 December 1931. The dots mark where the second one is cut: the speaker goes on to praise British justice. The speaker was a member of Parliament who had worked in the Indian Civil Service, the top officials of British India, for more than 30 years. A "ryot" was an Indian peasant farmer. India had about 350 million people in 1931. About three in four of them lived in the provinces these officials ran, and the rest lived in the states of Indian princes.',
+      prompt: 'NOTICE the number in the first sentence. In the second sentence, who does the speaker say believes something, and what do they believe? INFER how so few officials could run provinces with so many people: who else must have been doing the work? The Salt March had been the year before. Would a salt marcher agree with the second sentence? Why might this speaker want Parliament to believe it?'
     },
     {
-      title: 'Treaty of Versailles, Article 231',
-      label: 'Treaty record · signed 28 June 1919',
-      sourceText: [
-        'Germany accepts responsibility for the loss and damage caused',
-        'by "the aggression of Germany and her allies."',
-        'The article became the legal basis for reparations.'
-      ],
-      caption: 'The war-guilt clause, the article on which the financial settlement rested.',
-      prompt: 'How does this card support a claim about German resentment? What additional evidence would you need before claiming that resentment caused the next war?'
+      title: 'Syria: A Crowd in Damascus, 1920',
+      alt: 'A black-and-white photograph of a very large crowd in a park or street in Damascus. Many flags fly above the people in the middle distance. Women in dark veils stand and sit in the front rows. Trees and hills are behind them',
+      url: '../assets/images/commons/le-mouvement-d-independance-en-syrie-a-damas-la-foule-manifeste-dans-l-913c41.jpg',
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Le_mouvement_d'ind%C3%A9pendance_en_Syrie%2C_%C3%A0_Damas_la_foule_manifeste_dans_les_rues_-_btv1b530514603.jpg",
+      caption: 'Photograph sold to newspapers by the French press agency Rol, 1920. The agency\'s title, translated: "The independence movement in Syria: in Damascus the crowd demonstrates in the streets." The exact day is not certain. National Library of France. Public domain.',
+      prompt: 'NOTICE the flags, and who is standing and sitting in the front rows. INFER what this crowd wanted, using the title and what happened in Damascus in July 1919. The agency was French, and it sold pictures to newspapers. Why does it matter that its title calls this an independence movement?'
     },
     {
-      title: 'Japan\'s racial equality proposal',
-      label: 'Diplomatic record · Paris Peace Conference, 1919',
+      title: 'Manchukuo: The Emperor\'s Portrait',
+      alt: 'A formal black-and-white portrait of a young man with round glasses, standing in a dark military uniform with large shoulder pieces, a sash, many medals and a sword. A tall feathered hat sits on a table beside him',
+      url: '../assets/images/commons/image-0257bc.jpg',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:%E6%BA%A5%E4%BB%AA.jpg',
+      caption: 'Portrait of Puyi in the uniform of the emperor of Manchukuo, about 1934 or 1935. He had been China\'s last emperor as a small boy. He became head of Manchukuo in 1932 and its emperor in 1934. The photographer is not recorded. Public domain.',
+      prompt: 'NOTICE the uniform, the medals and the sword. INFER what this portrait was meant to make people believe about who ruled Manchukuo. What did you learn in the lesson about who made the decisions there? What can a portrait like this one not tell you?'
+    },
+    {
+      title: 'Manchukuo: Two Answers to One Question, 1932',
+      label: 'Proclamation, 1 March 1932, and League of Nations report, 1932 · quoted',
+      alt: 'Two quotations. From the proclamation that announced Manchukuo: “by the will of the thirty million people.” From the report of the League of Nations commission: “the present regime cannot be considered to have been called into existence by a genuine and spontaneous independence movement.”',
       sourceText: [
-        'Japan proposed a racial-equality clause for the League Covenant.',
-        'A majority of delegates voted in favor.',
-        'The chair ruled that the amendment required unanimity, and it was not adopted.'
+        'The proclamation that announced Manchukuo said it was created "by the will of the thirty million people."',
+        'The League\'s commission reported: "the present regime cannot be considered to have been called into existence by a genuine and spontaneous independence movement."'
       ],
-      caption: 'A proposal by one of the victorious allies, defeated on a procedural ruling at the conference.',
-      prompt: 'How could this rejection contribute to grievances against an order that called itself universal? What should you avoid claiming about Japanese motives from this record alone?'
+      caption: 'Words from two documents. The proclamation, translated from Chinese, was issued on 1 March 1932. The commission led by Lord Lytton visited China, Japan and Manchuria in 1932, and the League published its report in October. A "regime" is a government. "Genuine and spontaneous" means real, and started by the people themselves.',
+      prompt: 'NOTICE that both documents talk about what the people of Manchuria wanted. INFER why each writer needed an answer to that question. Which document gives you more reason to trust it, and why? What other evidence would you want from the people who lived there?'
+    },
+    {
+      title: 'India: Gandhi Explains Why Salt, 1930',
+      label: 'Letter to the Viceroy of India · 2 March 1930 · quoted',
+      alt: 'A quotation: “I regard this tax to be the most iniquitous of all from the poor man\'s standpoint. As the independence movement is essentially for the poorest in the land, the beginning will be made with this evil.”',
+      sourceText: [
+        '"I regard this tax to be the most iniquitous of all from the poor man\'s standpoint."',
+        '"As the independence movement is essentially for the poorest in the land, the beginning will be made with this evil."'
+      ],
+      caption: 'Mohandas Gandhi, letter to Lord Irwin, the Viceroy (the top British official in India), 2 March 1930, ten days before the Salt March began. "Iniquitous" means very unfair. "This evil" is the tax on salt.',
+      prompt: 'NOTICE who Gandhi says the independence movement is for. INFER why a tax on salt was a good choice for a protest that needed millions of people. He sent this letter to the man he was about to disobey. Why would he warn the viceroy first?'
+    },
+    {
+      title: 'West Africa: Lamine Senghor Speaks, 1927',
+      alt: 'A black-and-white photograph of a man in a dark suit and tie, seen from the side, leaning forward as if speaking. One hand is a raised fist',
+      url: '../assets/images/commons/lamine-senghor-a5855c.jpg',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Lamine_Senghor.jpg',
+      caption: 'Lamine Senghor, a veteran from Senegal, at the congress against colonial rule in Brussels, Belgium, February 1927. The photograph was printed in the congress\'s own book in Berlin in 1927. He told the congress: "It is a lie that slavery has been abolished. It has only been modernized." The photographer is not recorded. Public domain.',
+      prompt: 'NOTICE his hand and the way he leans. INFER why the people who ran the congress chose this picture for their book. Then read his words. Use what you know about forced labor in French West Africa: what do you think he meant by "modernized"?'
     }
   ];
 

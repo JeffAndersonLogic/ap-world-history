@@ -435,6 +435,15 @@ const DECKS = [
     backUrl: 'lesson-7-4-interwar-economy.html#lecture'
   },
   {
+    key: '7.5',
+    sources: [
+      'teacher/data/topic-7-5-teaching-base.js',
+      'teacher/data/topic-7-5-presentation-assets.js'
+    ],
+    student: 'assets/data/presentations/topic-7-5-student.js',
+    backUrl: 'lesson-7-5-unresolved-tensions.html#lecture'
+  },
+  {
     // Combined lesson: Topics 7.1 and 7.2 (docs/claude/combined-lessons.md).
     key: '7.12',
     sources: [
@@ -690,7 +699,8 @@ function buildDeck(deck) {
     '7.1': topic31Slides,
     '7.2': topic31Slides,
     '7.3': topic31Slides,
-    '7.4': topic31Slides
+    '7.4': topic31Slides,
+    '7.5': topic31Slides
   };
   return {
     meta: {
