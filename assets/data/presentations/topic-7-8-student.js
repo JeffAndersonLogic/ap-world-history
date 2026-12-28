@@ -663,7 +663,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "place": "The law",
             "date": "December 1948",
-            "text": "The UN passes the **Genocide Convention**, 56 to 0."
+            "text": "The UN passes the Genocide Convention, 56 to 0."
           }
         ]
       }

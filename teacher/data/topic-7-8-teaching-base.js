@@ -677,7 +677,7 @@ window.BEHISTORICAL_TEACHING = {
           { place: 'The question', date: '1921', text: 'Why is a million a **lesser crime**?' },
           { place: 'No name', date: 'August 1941', text: 'Churchill on the radio: "a crime without a name."' },
           { place: 'The word', date: '1944', text: 'Lemkin, now in America, makes the word **genocide**.' },
-          { place: 'The law', date: 'December 1948', text: 'The UN passes the **Genocide Convention**, 56 to 0.' }
+          { place: 'The law', date: 'December 1948', text: 'The UN passes the Genocide Convention, 56 to 0.' }
         ]
       },
       notes: {
