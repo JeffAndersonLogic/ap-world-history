@@ -209,18 +209,18 @@ window.BEHISTORICAL_STUDENT_DECK = {
     {
       "kind": "cause-chain",
       "eyebrow": "II · How the World Economy Broke · The Crash",
-      "title": "How a crash became a depression.",
+      "title": "How a downturn became a depression.",
       "footer": "People wanted someone to **act**. The government was the one thing big enough to try.",
       "kc": "KC-6.3.I.B",
       "template": {
         "steps": [
           {
-            "label": "October 1929",
-            "text": "Prices crash on the New York **stock market**"
+            "label": "1929",
+            "text": "The US economy starts to shrink in **August**. In October the **stock market** crashes"
           },
           {
-            "label": "Banks fail",
-            "text": "About **9,000** American banks, 1930 to 1933. Savings are gone"
+            "label": "Banks close",
+            "text": "About **9,000** American banks, 1930 to 1933. Many families lose **savings**"
           },
           {
             "label": "Trade shrinks",
@@ -283,7 +283,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "split-mirror",
       "eyebrow": "III · The New Deal · Who Gained, Who Paid",
       "title": "Help for millions, but not for everyone.",
-      "footer": "**Who could say no?** The Supreme Court struck down two of its biggest laws.",
+      "footer": "**Who could say no?** The Supreme Court blocked two of its biggest programs.",
       "kc": "KC-6.3.I.B",
       "template": {
         "left": {
@@ -328,10 +328,10 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "name": "United States",
             "cells": [
-              "The ==crash==, failed banks, no jobs",
-              "==Jobs==, farm prices, ==pensions==",
-              "Millions got work; farm and household workers ==left out of pensions==",
-              "==Courts== and ==voters==: two big laws struck down"
+              "==The crash, closed banks, no jobs==",
+              "==Jobs, farm prices, pensions==",
+              "==Millions got work; farm and household workers left out of pensions==",
+              "==Courts and voters==: two big programs blocked in court"
             ],
             "state": "now"
           },
@@ -362,7 +362,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kc": "KC-6.3.I.B",
       "template": {
         "side": "left",
-        "caption": "Italian propaganda poster, 1930s",
+        "caption": "Italian poster, 1930s · The Wolfsonian · Public domain",
         "steps": [
           {
             "label": "Since 1922",
@@ -385,8 +385,9 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "visual": {
           "url": "../assets/images/commons/ordinamento-corporativo-dello-stato-fascista-order-of-the-corporate-st-d072ee.jpg",
           "alt": "A black-and-white Italian poster titled Ordinamento Corporativo dello Stato Fascista: a huge dark eagle whose chest and wings are filled with boxes of small print joined by lines",
-          "credit": "Italy, 1930s · The Wolfsonian · Public domain",
-          "position": "50% 50%"
+          "credit": "",
+          "position": "50% 50%",
+          "fit": "contain"
         }
       }
     },
@@ -416,7 +417,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "item": "The state is in charge",
             "result": "partly",
-            "text": "From **1933** a state company, **IRI**, takes over what failed banks had owned. By the late 1930s the state controls about **four-fifths** of shipbuilding."
+            "text": "From **1933** a state company, **IRI**, rescues the big banks and takes over the companies they owned. By the late 1930s the state controls about **four-fifths** of shipbuilding."
           }
         ],
         "verdict": {
@@ -442,20 +443,20 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "name": "United States",
             "cells": [
-              "The ==crash==, failed banks, no jobs",
-              "==Jobs==, farm prices, ==pensions==",
-              "Millions got work; farm and household workers ==left out of pensions==",
-              "==Courts== and ==voters==: two big laws struck down"
+              "==The crash, closed banks, no jobs==",
+              "==Jobs, farm prices, pensions==",
+              "==Millions got work; farm and household workers left out of pensions==",
+              "==Courts and voters==: two big programs blocked in court"
             ],
             "state": "done"
           },
           {
             "name": "Italy",
             "cells": [
-              "==Strikes== after the war; then ==failed banks==",
-              "22 ==corporations==; the banks' companies",
-              "Owners stayed in control; workers' ==pay cut==",
-              "==No strikes==, no other parties; only the king"
+              "==Strikes after the war==; then ==big banks nearly failed==",
+              "22 ==corporations==; ==the banks' companies==",
+              "==Owners kept many firms; workers' pay cut==",
+              "==No strikes, no other parties==; only the king"
             ],
             "state": "now"
           },
@@ -529,7 +530,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "label": "Voters",
             "left": "The vote for **women**, 1932",
-            "right": "After **1937**, no elections, no congress, no parties"
+            "right": "**1937 to 1945**: no elections, no congress, no parties"
           }
         ],
         "visual": {
@@ -620,40 +621,40 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "name": "United States",
             "cells": [
-              "The ==crash==, failed banks, no jobs",
-              "==Jobs==, farm prices, ==pensions==",
-              "Millions got work; farm and household workers ==left out of pensions==",
-              "==Courts== and ==voters==: two big laws struck down"
+              "==The crash, closed banks, no jobs==",
+              "==Jobs, farm prices, pensions==",
+              "==Millions got work; farm and household workers left out of pensions==",
+              "==Courts and voters==: two big programs blocked in court"
             ],
             "state": "done"
           },
           {
             "name": "Italy",
             "cells": [
-              "==Strikes== after the war; then ==failed banks==",
-              "22 ==corporations==; the banks' companies",
-              "Owners stayed in control; workers' ==pay cut==",
-              "==No strikes==, no other parties; only the king"
+              "==Strikes after the war==; then ==big banks nearly failed==",
+              "22 ==corporations==; ==the banks' companies==",
+              "==Owners kept many firms; workers' pay cut==",
+              "==No strikes, no other parties==; only the king"
             ],
             "state": "done"
           },
           {
             "name": "Brazil",
             "cells": [
-              "The price of ==coffee== collapsed",
-              "Coffee, burned; a ==minimum wage==",
-              "City workers gained; ==farm workers== got little",
-              "After ==1937==, no congress, no parties, no strikes"
+              "==The price of coffee collapsed==",
+              "==Coffee==, bought and burned; a ==minimum wage==",
+              "==City workers gained; farm workers got little==",
+              "==1937 to 1945: no congress, no parties==, no strikes"
             ],
             "state": "now"
           },
           {
             "name": "Mexico",
             "cells": [
-              "Old trouble: ==land== and ==oil== in few hands",
-              "44 million acres; ==foreign oil==, 1938",
-              "Villages got ==land==; foreign companies lost their oil",
-              "One ruling party, but he ==left== after ==one term=="
+              "Old trouble: ==land and oil in few hands==",
+              "==44 million acres; foreign oil==, 1938",
+              "==Villages got land; foreign companies lost their oil==",
+              "One ruling party, but ==he left after one term=="
             ],
             "state": "now"
           },
@@ -679,7 +680,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "spans": [
           {
             "name": "Soviet plans",
-            "note": "From October 1928",
+            "note": "The first three plans",
             "start": 1928,
             "end": 1941
           },
@@ -718,7 +719,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kc": "KC-6.3.I.A.i",
       "template": {
         "side": "left",
-        "caption": "Soviet poster, 1930",
+        "caption": "Soviet poster, 1930 · Public domain",
         "steps": [
           {
             "label": "Poor",
@@ -741,8 +742,9 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "visual": {
           "url": "../assets/images/commons/1930-db4587.jpg",
           "alt": "A Soviet poster from 1930: on the left a red factory and tower under a flag, and on the right a green crocodile made of tanks and marked with swastikas, a walking cannon and a frog in glasses, over large Russian words",
-          "credit": "Soviet Union, 1930 · Public domain",
-          "position": "50% 50%"
+          "credit": "",
+          "position": "50% 50%",
+          "fit": "contain"
         }
       }
     },
@@ -750,7 +752,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "state-levers",
       "eyebrow": "VI · The Five-Year Plans · A Command Economy",
       "title": "The government pulled every lever.",
-      "footer": "The other four governments **steered** an economy mostly in private hands. This one **ran** it.",
+      "footer": "The other four governments **steered** an economy mostly in private hands. This one **ran nearly all of it**.",
       "kc": "KC-6.3.I.A.i",
       "template": {
         "plate": "Soviet Union, from 1928",
@@ -904,7 +906,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
               {
                 "level": 4,
                 "top": true,
-                "text": "Struck down **two big laws**"
+                "text": "Blocked **two big programs**"
               },
               {
                 "level": 3,
@@ -936,7 +938,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             ]
           },
           {
-            "name": "Brazil after 1937",
+            "name": "Brazil, 1937 to 1945",
             "cells": [
               {
                 "level": 0,
@@ -1006,50 +1008,50 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "name": "United States",
             "cells": [
-              "The ==crash==, failed banks, no jobs",
-              "==Jobs==, farm prices, ==pensions==",
-              "Millions got work; farm and household workers ==left out of pensions==",
-              "==Courts== and ==voters==: two big laws struck down"
+              "==The crash, closed banks, no jobs==",
+              "==Jobs, farm prices, pensions==",
+              "==Millions got work; farm and household workers left out of pensions==",
+              "==Courts and voters==: two big programs blocked in court"
             ],
             "state": "done"
           },
           {
             "name": "Italy",
             "cells": [
-              "==Strikes== after the war; then ==failed banks==",
-              "22 ==corporations==; the banks' companies",
-              "Owners stayed in control; workers' ==pay cut==",
-              "==No strikes==, no other parties; only the king"
+              "==Strikes after the war==; then ==big banks nearly failed==",
+              "22 ==corporations==; ==the banks' companies==",
+              "==Owners kept many firms; workers' pay cut==",
+              "==No strikes, no other parties==; only the king"
             ],
             "state": "done"
           },
           {
             "name": "Brazil",
             "cells": [
-              "The price of ==coffee== collapsed",
-              "Coffee, burned; a ==minimum wage==",
-              "City workers gained; ==farm workers== got little",
-              "After ==1937==, no congress, no parties, no strikes"
+              "==The price of coffee collapsed==",
+              "==Coffee==, bought and burned; a ==minimum wage==",
+              "==City workers gained; farm workers got little==",
+              "==1937 to 1945: no congress, no parties==, no strikes"
             ],
             "state": "done"
           },
           {
             "name": "Mexico",
             "cells": [
-              "Old trouble: ==land== and ==oil== in few hands",
-              "44 million acres; ==foreign oil==, 1938",
-              "Villages got ==land==; foreign companies lost their oil",
-              "One ruling party, but he ==left== after ==one term=="
+              "Old trouble: ==land and oil in few hands==",
+              "==44 million acres; foreign oil==, 1938",
+              "==Villages got land; foreign companies lost their oil==",
+              "One ruling party, but ==he left after one term=="
             ],
             "state": "done"
           },
           {
             "name": "Soviet Union",
             "cells": [
-              "==1928==, before the crash: poor, short of grain, afraid",
+              "==1928, before the crash==: ==poor, short of grain, afraid==",
               "==Nearly everything==: factories, farms, prices",
-              "Industry grew; ==at least 5 million== starved",
-              "==No one==, safely"
+              "==Some workers trained as engineers; at least 5 million died in the famine==",
+              "==No one, safely=="
             ],
             "state": "now"
           }

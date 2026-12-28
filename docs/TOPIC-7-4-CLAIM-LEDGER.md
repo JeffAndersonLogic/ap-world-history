@@ -30,7 +30,7 @@ Portuguese, Spanish, Italian and Russian are the build's own.
 | Most wartime controls were taken off within a few years | SD, F10, DR, Deck | Britannica 1922, "Rationing" (British food rationing ended November 1920); Univ. of Hertfordshire (some German controls until 1922) | NARROWED |
 | New Deal agencies were copied from wartime ones | SD, F10, DR, Deck | Leuchtenburg, "The New Deal and the Analogue of War" (1964): "There was scarcely a New Deal act or agency that did not owe something to the experience of World War I"; "the NRA rested squarely on the War Industries Board example". Printed as "some" | NARROWED |
 | The loan circle: US loans to Germany, reparations to Britain and France, war debts to the United States; loans slowing in 1928 | SD, F10, LD, DR, Deck | US State Department, "The Dawes Plan": "These countries, in turn, used their reparation payments from Germany to service their war debts to the United States"; loans "propped up the German economy until 1928" (7.45) | VERIFIED |
-| About 9,000 US banks failed, 1930 to 1933 | SD, F10, LD, DR, Deck | Wheelock, St. Louis Fed: "some 9,000 banks failed"; Pew, 2023: "more than 9,000". A National Archives lesson gives a higher count to early 1933; the Federal Reserve figure is used | VERIFIED |
+| About 9,000 US banks closed their doors, 1930 to 1933, some only for a time | SD, F10, LD, DR, Deck | Wheelock, St. Louis Fed: "some 9,000 banks failed"; Pew, 2023: "more than 9,000". A National Archives lesson gives a higher count to early 1933; the Federal Reserve figure is used. Federal Reserve Bulletin, 1937: 9,096 suspensions, "temporarily or permanently" closed, so "closed", not "failed" | NARROWED |
 | The United States raised tariffs in 1930; other countries raised theirs; it made the Depression worse and did not cause it | SD, F10, DR, Deck | Mitchener, Wandschneider and O'Rourke (NBER 28616): "many eventually choosing to retaliate by increasing their tariffs"; US State Department, "Protectionism": scholars disagree on how much. The downturn began in August 1929 (Federal Reserve History) | NARROWED |
 | World trade fell by about two-thirds in value, 1929 to 1933 | SD, F10, LD, DR, Deck | FRUS 1933, vol. I, doc. 342: "less than one-third of that in 1929, and the physical volume has fallen by at least 25 percent". "In value" is always printed | NARROWED |
 | About 1 in 4 US workers without a job, 1933; about 6 million Germans registered as unemployed, early 1932 | SD, F10, LD, DR, Deck | Margo (St. Louis Fed), Table 1: 24.9% (Lebergott); weimarer-republik.net, February 1932: 6.128 million registered | VERIFIED |
@@ -41,12 +41,12 @@ Portuguese, Spanish, Italian and Russian are the build's own.
 | Landowners who took the payments pushed many Black and white sharecroppers off the land | SD, F10, LD, DR, Deck | Depew, Fishback and Rhode (2013): "a significant role in the displacement of black and white sharecroppers ... even though it was a violation of AAA contracts" | VERIFIED |
 | Wagner Act, 1935, protected many workers' right to join a union and strike; farm and household workers left out | SD, F10, LD, DR, Deck | National Archives, "National Labor Relations Act" | VERIFIED |
 | Social Security, 14 August 1935, at first left out farm and household workers, which shut out about two-thirds of Black workers | SD, F10, LD, DR, Deck | National Archives, "Social Security Act"; DeWitt, *Social Security Bulletin* 70:4: about 65 percent (and 27 percent of white workers). No motive is stated | VERIFIED |
-| The Supreme Court struck down two of the New Deal's biggest laws, 27 May 1935 and 6 January 1936; Roosevelt reelected in 1936, 523 electoral votes to 8 | SD, F10, LD, DR, Deck, MA | *Schechter*, 295 U.S. 495; *Butler*, 297 U.S. 1; National Archives, 1936 Electoral College | VERIFIED |
+| The Supreme Court blocked two of the New Deal's biggest programs (the industry codes and the farm payments), 27 May 1935 and 6 January 1936; Roosevelt reelected in 1936, 523 electoral votes to 8 | SD, F10, LD, DR, Deck, MA | *Schechter*, 295 U.S. 495; *Butler*, 297 U.S. 1; National Archives, 1936 Electoral College | VERIFIED |
 | The New Deal did not end the Depression; about 19 percent out of work in 1938 | SD, F10, LD, DR, Deck | Margo, Table 1: 19.0 (Lebergott). Darby's series, which counts relief workers as employed, gives 12.5; the notes say so | VERIFIED |
 | Italy: Fascists in power since 1922; every other party banned by the end of 1926; strikes and independent unions banned in 1926 | SD, F10, LD, DR, Deck, MA | Treccani, "Fascismo"; Gagliardi (2016): the law of 3 April 1926 "banned strikes and lockouts" | VERIFIED |
 | 22 corporations set up in 1934; owners kept control; big business came out ahead | SD, F10, LD, DR, Deck, MA | Gagliardi: control "remained firmly in the hands of proprietors, shareholders and managers"; the balance "ultimately weighed in favour of the major industrial and financial groups". He also calls it "simplistic" to dismiss corporatism entirely, so "had little real power", not "a fake" | NARROWED |
 | Pay cuts in 1927, 1930 and 1934 | SD, F10, LD, DR, Deck, MA | Univ. of Verona WP 2021 n. 9 (1927, 10 to 20 percent); Mattesini and Quintieri, Banca d'Italia (November 1930, 8 percent; 1934, 7 percent). Prices were falling too, so "pay was cut", never "buying power collapsed" | NARROWED |
-| IRI, January 1933, took over what Italy's failed banks had owned; by the late 1930s the state controlled about four-fifths of shipbuilding and nearly half of steel | SD, F10, LD, DR, Deck, MA | Treccani, "IRI" (r.d.l. 23 January 1933, n. 5); Holland, quoted in FundingUniverse; 7.45. "Second only to the Soviet Union" is not printed | VERIFIED |
+| IRI, January 1933, took over what Italy's rescued banks had owned (the three big banks were bailed out and stayed open); by the late 1930s the state controlled about four-fifths of shipbuilding and nearly half of steel | SD, F10, LD, DR, Deck, MA | Treccani, "IRI" (r.d.l. 23 January 1933, n. 5); Holland, quoted in FundingUniverse; 7.45. "Second only to the Soviet Union" is not printed | VERIFIED |
 | No court or election could stop Mussolini; the king could dismiss him and did not until July 1943 | SD, F10, LD, DR, Deck, MA | USHMM, "Italy": the king dismissed and arrested him on 25 July 1943 | VERIFIED |
 | Vargas took power in an armed revolt in 1930; in 1937 closed congress, banned parties, made himself dictator; strikes illegal; state-run unions | SD, F10, LD, DR, Deck, MA | Library of Congress country study, Brazil; Constitution of 1937, art. 139. He was elected president by an assembly in 1934; the notes and the deep reading say so | VERIFIED |
 | Minimum wage for city workers, 1940; farm workers got little | SD, F10, LD, DR, Deck, MA | Decree-Law 2.162, 1 May 1940; country study: "minimum wage levels were never satisfactory"; the labor code of 1943, art. 7, excludes rural workers | VERIFIED |
@@ -97,9 +97,16 @@ Portuguese, Spanish, Italian and Russian are the build's own.
 | Cárdenas photograph, 1937, announcing the taking over of the railways, not the oil | RC, Deck | Commons file page, INAH/Fototeca Nacional. The card says it is a year before the oil speech | VERIFIED |
 | Soviet five-day work week with staggered days off, from 1929; *Pravda* letter "It is no holiday if you have to have it alone" | DR | Wood, *Cabinet* 61, after Zerubavel, *The Seven Day Circle* | VERIFIED |
 | Some party leaders thought Stalin was moving too fast; they lost their positions within about two years | RC, DR, Deck | Bukharin left the Politburo in November 1929, Rykov in December 1930 | VERIFIED |
-| Soviet 1930 plan poster: crocodile, cannon and frog stand for the plan's enemies | RC, Deck | Read from the full-size file and its verse (7.45) | VERIFIED |
+| Soviet 1930 plan poster: crocodile, cannon and frog stand for the plan's enemies | RC, Deck | Read from the full-size file (7.45): the frog is marked "С-Д" (Social Democrat), the cannon "Крестовый поход" (crusade), the crocodile carries swastikas. No source names it German, so the page says "fascists" | NARROWED |
 | Kharkiv photographs, 1933, by Alexander Wienerberger; the caption is from a 1935 book, not his own | RC, LD, Deck | Commons file pages, "Abb." numbers of Ammende, *Muss Russland hungern?* (Vienna, 1935) | VERIFIED |
 | The third Five-Year Plan was cut short by the German invasion of 1941 | Deck, LD | Standard chronology; invasion on 22 June 1941 | VERIFIED |
+| Coffee prices in New York were plunging before the Wall Street crash; Brazil already held large stocks | F10, LD, DR, Deck, Map | *Time*, "Coffee Crisis", 21 October 1929: futures "down 200 points for two days", blamed on "disquieting rumors regarding the situation in Brazil" | VERIFIED |
+| Governments in Brazil had bought up coffee to hold its price, off and on, since 1906 | F10, LD, DR, Deck | The Taubaté agreement of February 1906 (São Paulo, Minas Gerais, Rio de Janeiro) and the valorization purchases that followed | VERIFIED |
+| The US economy began to shrink in August 1929, before the crash | F10, LD, DR, Deck | Federal Reserve History, "The Great Depression": "began in August 1929" | VERIFIED |
+| Kazakhstan: herding families forced to settle, about nine in ten animals lost, about 1.5 million dead | F10, LD, DR, Deck, MA | Sarah Cameron, *The Hungry Steppe* (2018), and her Davis Center talk (2020): "Animal numbers plummet rapidly as the regime struggles to come up with a system to take the place of pastoral nomadism"; Kazakhstan lost some 90 percent of its herds. She also names a severe drought; the pages say policy caused the famine, not that weather played no part | VERIFIED |
+| Tens of thousands of Soviet workers and Party members were sent to college in the first plan, and many became engineers | F10, LD, DR, Deck | Fitzpatrick, *Education and Social Mobility in the Soviet Union*, ch. 9: "sent en masse to study engineering" in 1928 to 1932. No exact number is printed | NARROWED |
+| Collective farm families kept a small plot and a few animals | F10, DR | Collective Farm Model Charter, 1935; Constitution of 1936, art. 7 | VERIFIED |
+| The union's leaders turned down the companies' conditional offer of 11 March 1938 | BR | FRUS 1938 vol. V, doc. 682: the executive committee "rejected" it "without discussion". This is the companies' own account to the US ambassador, so the room says "they say" | NARROWED |
 
 ## Review findings
 
@@ -186,3 +193,46 @@ The browser suite also found a dead link on the deck page (`lesson-7-4-conductin
 **The loop stopped here, at its safety valve** (three full passes, then one targeted pass). Supported findings fell
 25, 19, 7, then 3. None changed the topic's argument, a Key Concept or a checkpoint. The corrections to pass 4 were made by the
 builder from the reviewer's quoted sources and have not themselves been read by another reviewer.
+
+### Outside review by ChatGPT, 2026-12-28 (pasted into the build by Jeff; each finding checked independently)
+
+It read the packet of the build at `e1072b95` and reported 22 defects and four claims it could not confirm.
+
+| # | Finding | Disposition |
+|---|---|---|
+| 1 | The Depression is taught as a condition for policies already under way | ACCEPTED. The two causes stay (they are the Key Concept); every statement of the spine now says some governments began before the crash, and the First & 10 callout tells students to check the date |
+| 2 | Coffee: the price was falling before Wall Street crashed | ACCEPTED (*Time*, 21 October 1929). First & 10, deep reading, lecture card, map text, slides 10 and 17 |
+| 3 | The US downturn began in August 1929 | ACCEPTED (Federal Reserve History) |
+| 4 | Deep reading says Mussolini banned courts | ACCEPTED. The courts still worked but could not stop him |
+| 5 | Italy's banks were rescued, not closed | ACCEPTED. "Close to failure", rescued, IRI took the companies they owned; "owners kept many firms" |
+| 6 | The Court did not strike down the whole 1933 industry law | ACCEPTED. "Blocked two of the New Deal's biggest programs" |
+| 7 | Kazakhstan's famine had its own mechanism | ACCEPTED. On every student surface; Checkpoint 1's teacher notes accept it as an answer |
+| 8 | 9,000 is a count of closures, some temporary | ACCEPTED |
+| 9 | Answers printed near the questions | ACCEPTED in part. The deep reading box that gave Checkpoint 1's link now asks for it. The First & 10 takeaway stays: the three questions are open-book retrieval, and all 77 readings have the takeaway above them |
+| 10 | The highlighted words alone do not make usable notes | ACCEPTED. Whole short statements are highlighted in all five rows |
+| 11 | Soviet row names no one who gained | ACCEPTED. "Some workers trained as engineers", taught in the First & 10 |
+| 12 | "At least 5 million starved" | ACCEPTED. "Died in the famine". The figure stays "at least 5 million" (Davies and Wheatcroft, 5.5 to 6.5 million) |
+| 13 | "Ran the whole thing" | ACCEPTED. "Nearly all of it", with the small family plots named |
+| 14 | Checkpoint 2 could skip part of its target | ACCEPTED. The prompt now asks for all three; the model answer was rewritten to match |
+| 15 | BeInTheRoom: accepting the offer could not settle the dispute; decision 3 assumed the nation runs the oil | ACCEPTED (FRUS 1938 V, 682) |
+| 16 | Cárdenas is given a stronger claim than his words | ACCEPTED. He wanted listeners to ask how much of the oil money reached the villages |
+| 17 | Evidence Lab: two sets of directions | ACCEPTED. One set: a card from each of two governments |
+| 18 | The gold standard "had to" cut spending | ACCEPTED. "Often raised interest rates" |
+| 19 | Brazil after 1937 has no end date | ACCEPTED. "1937 to 1945" |
+| 20 | The coffee question implies a shortage in Chicago | ACCEPTED, reworded |
+| 21 | The timeline looks like Soviet planning ended in 1941 | ACCEPTED. The bar is labeled "The first three plans"; the note says the third was cut short in 1941 |
+| 22 | Posters cropped; AI labels small | Posters ACCEPTED, shown whole, with the credit in the caption. The label's size belongs to the shared slide design used by every deck, so it is reported to Jeff, not changed here |
+| Could not confirm | 15,000 sacks, three weeks | STANDS. Peláez (1971), p. 94: "até três semanas" |
+| Could not confirm | The eagle poster's printing date | ACCEPTED. Slide 14's note says "probably" |
+| Could not confirm | The crocodile as German fascists | ACCEPTED. "Fascists" |
+| Could not confirm | The map's drawing was not in the packet | Noted for the next packet; the builder looked at the map in pass 1 |
+
+### Fresh check of the corrected passages, 2026-12-28 (one new reviewer, default model)
+
+No high, 2 medium and 5 low defects, all supported and all fixed: "most families" in Kazakhstan (it was most Kazakhs,
+about 57 to 65 percent of the people there); two older lines that still said one country's crash became the
+Depression; "banks close to failure" in the chart, which reads as "banks close"; household plots that left out the
+animals; Checkpoint 2's prompt and criterion asking for less than its checklist; the oil ruling described as pay
+alone; and an IRI glossary line that still said "failing banks". Three things it could not confirm were narrowed:
+the union's refusal is now given as the companies' account, "what was new was destroying the coffee" was removed,
+and the US downturn now begins "in August 1929", the Federal Reserve's words.

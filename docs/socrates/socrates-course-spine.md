@@ -1199,8 +1199,8 @@ Strong answer checklist: Define total war and give evidence that the government 
 **Checkpoint 1 prompt.** Explain how the Soviet government controlled the national economy through the Five-Year Plans, and how its policies harmed the population. Include one thing the plans built, one repressive policy, and the link between them: how did building factories lead to hunger in the villages?
 Strong answer checklist: Say how the government controlled the economy: who decided what was made. Name one repressive policy and what it did to people. Explain the link between the factories and the famine.
 
-**Checkpoint 2 prompt.** First, explain why governments took a more active role in economic life after World War I and the start of the Great Depression. Then compare how two of these governments responded: the United States, Italy, Brazil, Mexico or the Soviet Union. Give one similarity and one difference, support each with a specific detail, and explain a reason for the difference.
-Strong answer checklist: Use both causes, the war and the Depression. Name one similarity and one difference, each with a detail from both countries. Give a reason for the difference. The fourth column of your chart, who could say no, can help.
+**Checkpoint 2 prompt.** First, explain why governments took a more active role in economic life after World War I and the start of the Great Depression. Then compare how two of these governments responded: the United States, Italy, Brazil, Mexico or the Soviet Union. Use your chart to say what each one took charge of, who gained or paid, and who could say no. Give one similarity and one difference, support each with a detail from both countries, and explain a reason for the difference.
+Strong answer checklist: Use both causes, the war and the Depression. For each government, say what it took charge of, who gained or paid, and who could say no. Name one similarity and one difference, each with a detail from both countries. Give a reason for the difference. What went wrong first in each country can help.
 
 ## 7.5 Unresolved Tensions After World War I
 

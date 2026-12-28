@@ -65,7 +65,7 @@ window.BEHISTORICAL_LESSON = {
       theme: "Economic Systems"
     },
     {
-      criteria: "I can compare two governments with one similarity and one difference, support each with a specific detail, and give a reason for the difference.",
+      criteria: "I can compare two governments with one similarity and one difference, support each with a detail from both countries, and give a reason for the difference.",
       kc: "KC-6.3.I.B",
       theme: "Economic Systems"
     }
@@ -134,7 +134,7 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "**The war came first.** From 1914 to 1918 governments ran railways, set prices and told factories what to make. Most of those controls came off within a few years, but people had seen what a government could do.",
           "**Then the money stopped.** American banks lent to Germany, Germany paid **reparations** to Britain and France, and they paid their war debts to the United States. The circle ran on American loans, and those were slowing by 1928.",
-          "In **October 1929** prices on the New York **stock market** crashed. About **9,000** American banks failed from 1930 to 1933. Countries raised **tariffs**, and world trade fell by about two-thirds in value.",
+          "The United States economy began to shrink in August 1929. In **October 1929** prices on the New York **stock market** crashed. About **9,000** American banks closed from 1930 to 1933, some of them only for a time. Countries raised **tariffs**, and world trade fell by about two-thirds in value.",
           "In 1933 about **1 in 4** American workers had no job. This was the **Great Depression**, and people wanted someone to act."
         ],
         image: {
@@ -150,7 +150,7 @@ window.BEHISTORICAL_LESSON = {
           "**Franklin Roosevelt** became president in March 1933 and began the **New Deal**. The government hired millions of people without jobs. The Civilian Conservation Corps alone planted about three billion trees.",
           "It paid farmers to grow less, so that prices would rise. In 1933 cotton farmers were paid to **plow up** about 10 million acres.",
           "In 1935 **Social Security** set up pensions for old age. At first it left out farm and household workers, which shut out most Black workers. Many landowners took the cotton money and pushed Black and white **sharecroppers** off the land.",
-          "**Who could say no?** The Supreme Court struck down two of the New Deal's biggest laws, and voters could remove the president. In 1936 they kept him. The New Deal did not end the Depression: about 19 percent of workers were still without a regular job in 1938."
+          "**Who could say no?** The Supreme Court blocked two of the New Deal's biggest programs, and voters could remove the president. In 1936 they kept him. The New Deal did not end the Depression: about 19 percent of workers were still without a regular job in 1938."
         ],
         image: {
           title: "Dorothea Lange's photograph of a mother in California, 1936",
@@ -164,7 +164,7 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "**Benito Mussolini** and his Fascist Party had ruled Italy since 1922. **Fascism** put the nation and its leader above the rights of any person.",
           "**Corporatism**, on paper: owners and workers of each industry sit together in one body, a **corporation**, with the state in charge. The government banned strikes and independent unions in **1926** and set up 22 corporations in **1934**.",
-          "In practice, owners stayed in control of their companies. The government cut workers' pay in 1927, 1930 and 1934, and workers had no way to refuse. When big banks failed, the government created a state company, **IRI**, in 1933 to take over the businesses they had owned.",
+          "In practice, many owners stayed in control of their companies. The government cut workers' pay in 1927, 1930 and 1934, and workers had no way to refuse. When the biggest banks came close to failure, the government rescued them and created a state company, **IRI**, in 1933 to take over the businesses they had owned.",
           "**Who could say no?** No court or election could stop Mussolini. The king could dismiss him, and did not until 1943."
         ],
         image: {
@@ -177,10 +177,10 @@ window.BEHISTORICAL_LESSON = {
       {
         title: "V. Brazil and Mexico: Governments the Crowds Cheered",
         bullets: [
-          "**Brazil.** Coffee earned about 70 percent of the money Brazil made from selling abroad, and its price fell from about 22 cents a pound (1929) to under 9 (1931). **Getúlio Vargas** took power in 1930. His government bought the extra coffee and burned it, so that less was for sale. Growers in Colombia sold more instead.",
+          "**Brazil.** Governments had bought up extra coffee to hold its price, off and on, since 1906. By 1929 there was too much. Coffee earned about 70 percent of the money Brazil made from selling abroad, and its price fell from about 22 cents a pound (1929) to under 9 (1931). **Getúlio Vargas** took power in 1930. His government bought the extra coffee and burned it, so that less was for sale. Growers in Colombia sold more instead.",
           "Vargas gave city workers labor laws and a **minimum wage** (1940), and many cheered him. The state ran the unions, and in **1937** he closed congress and ruled as a dictator. Farm workers got little.",
           "**Mexico.** Here the trouble was older than the crash. **Lázaro Cárdenas** (president, 1934 to 1940) used the Constitution of 1917 to give out about **44 million acres**, most of it as **ejidos**, land held by a village. On **18 March 1938** he took over the property of foreign oil companies: **nationalization**.",
-          "**Who could say no?** After 1937, no one could vote Vargas out. In Mexico one party won every presidential election until 2000, but Cárdenas left when his term ended."
+          "**Who could say no?** From 1937 to 1945 no one could vote Vargas out. In Mexico one party won every presidential election until 2000, but Cárdenas left when his term ended."
         ],
         image: {
           title: "Lázaro Cárdenas, 1937",
@@ -193,9 +193,9 @@ window.BEHISTORICAL_LESSON = {
         title: "VI. The Soviet Union: The Five-Year Plans",
         bullets: [
           "The first **Five-Year Plan** began on **1 October 1928**, a year **before** the crash. The Soviet Union was a poor country of farmers, its cities were short of grain, and its leaders feared richer enemies.",
-          "In a **command economy** the government decides what is made, how much and at what price. Planners in Moscow set the targets. By official figures, steel went from about 4 million tons (1928) to nearly 18 million (1937), though many targets were missed.",
+          "In a **command economy** the government decides what is made, how much and at what price. Planners in Moscow set the targets. By official figures, steel went from about 4 million tons (1928) to nearly 18 million (1937), though many targets were missed. Some workers gained: tens of thousands were sent to college, and many became engineers.",
           "**Collectivization** forced peasants onto **collective farms**, so the state could take their grain to feed cities and to sell abroad for machines. About **1.8 million** people called \"rich peasants\" (**kulaks**) were deported in 1930 and 1931.",
-          "The state kept taking grain while people starved. In the early 1930s at least **5 million** people died of hunger and the diseases that came with it, worst of all in **Ukraine** and **Kazakhstan**. No one could safely say no."
+          "The state kept taking grain while people starved. In the early 1930s at least **5 million** people died of hunger and the diseases that came with it, worst of all in **Ukraine** and **Kazakhstan**. In Kazakhstan the state also forced herding families to settle, and the loss of their animals left them without food. No one could safely say no."
         ],
         image: {
           title: "On the road, 1933",
@@ -230,7 +230,7 @@ window.BEHISTORICAL_LESSON = {
     intro: "Use the map to find the five governments you will compare and the places where the story happens. Look for the one country that is shaded differently, and use the key to see why.",
     prompt: "Find the five countries. The Soviet Union has its own color. Use the date in the key and the date beside New York to explain why the Soviet plan could not have been a response to the crash. Then choose Italy, Brazil or Mexico and name one place on the map that shows its government taking charge.",
     notes: [
-      "A **crash in New York** in October 1929 reached places that lived by selling one crop abroad, such as Brazil's coffee ports.",
+      "The Depression spread to places that lived by selling one crop abroad. In Brazil the price of coffee was already falling, and the Depression made it much harder to sell.",
       "**Four governments** are shaded alike: the United States, Italy, Brazil and Mexico. Each one steered an economy that was mostly in private hands.",
       "The **Soviet Union** is shaded differently: its government ran nearly the whole economy through its Five-Year Plans.",
       "The famine of the early 1930s was worst in **Ukraine** and **Kazakhstan**, both inside the Soviet Union."
@@ -239,7 +239,7 @@ window.BEHISTORICAL_LESSON = {
 
   deepReading: {
     title: "Who Runs the Economy Now",
-    desc: "A longer companion to the First & 10: how a crash in one country became a depression in most of the world, what the New Deal, fascist Italy, Vargas and Cárdenas really did, and how the Soviet plans built steel mills and starved villages. Optional, for students who want more depth.",
+    desc: "A longer companion to the First & 10: how a downturn became a depression in most of the world, what the New Deal, fascist Italy, Vargas and Cárdenas really did, and how the Soviet plans built steel mills and starved villages. Optional, for students who want more depth.",
     url: "deep-reading-topic-7-4-interwar-economy.html"
   },
 

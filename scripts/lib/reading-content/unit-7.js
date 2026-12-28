@@ -798,7 +798,7 @@ module.exports = {
       "Sourcing"
     ],
     "supportCards": {
-      "beforeYouRead": "<strong>The war showed that governments could run an economy → the Depression made people demand that they try → five governments took charge, but they differed in what they controlled, who gained and who paid, and whether anyone could say no.</strong> The Soviet Union took control of nearly everything, starting a year before the crash, and millions of people died.",
+      "beforeYouRead": "<strong>The war showed that governments could run an economy → the Depression made many people demand that they do more → five governments took charge, some of them before the crash, and they differed in what they controlled, who gained and who paid, and whether anyone could say no.</strong> The Soviet Union took control of nearly everything, starting a year before the crash, and millions of people died.",
       "readingTarget": "How did different governments respond to economic crisis after World War I? What did each one take charge of, who gained and who paid, and who could say no?"
     },
     "vocabulary": [
@@ -859,16 +859,16 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "In October 1929 came the <span class=\"kt\">stock market crash</span>: prices on the New York stock market fell suddenly and very far. People and businesses stopped spending. About 9,000 American banks failed between 1930 and 1933, and many families lost their savings. Loans to other countries dried up. In 1930 the United States raised its <span class=\"kt\">tariffs</span>, taxes on goods from abroad, and other countries raised theirs. By 1933 the value of world trade had fallen by about two-thirds. Economists still argue about how much each of these mattered. Together they made the <span class=\"kt\">Great Depression</span>, the worst economic collapse of the 20th century."
+            "html": "In August 1929 the United States economy began to shrink. In October came the <span class=\"kt\">stock market crash</span>: prices on the New York stock market fell suddenly and very far. People and businesses spent less. About 9,000 American banks closed their doors between 1930 and 1933. Some opened again, but many families lost savings. Loans to other countries dried up. In 1930 the United States raised its <span class=\"kt\">tariffs</span>, taxes on goods from abroad, and other countries raised theirs. By 1933 the value of world trade had fallen by about two-thirds. Economists still argue about how much each of these mattered. Together they made the <span class=\"kt\">Great Depression</span>, the worst economic collapse of the 20th century."
           },
           {
             "type": "p",
-            "html": "In 1933 about one American worker in four had no job. In early 1932 about six million Germans were registered as unemployed. Countries that lived by selling one crop were hit another way: the price of the crop collapsed. In 1929 a pound of Brazilian coffee sold in New York for about 22 cents. In 1931 it sold for less than 9. People who had lost jobs, farms and savings wanted someone to act, and they turned to the government."
+            "html": "In 1933 about one American worker in four had no job. In early 1932 about six million Germans were registered as unemployed. Countries that lived by selling one crop were hit another way: the price of the crop collapsed. Brazil already had far more coffee than it could sell, and the price was falling even before the crash. In 1929 a pound of Brazilian coffee sold in New York for about 22 cents. In 1931 it sold for less than 9. People who had lost jobs, farms and savings wanted someone to act, and they turned to the government."
           }
         ],
         "callout": {
           "label": "AP Thinking, Cause and Effect",
-          "raw": "<p><strong>Two causes, in order.</strong> Governments took a bigger part in the economy because of the war <em>and</em> the Depression. The war showed that a government could run an economy. The Depression made people demand that it try. A strong answer uses both.</p>"
+          "raw": "<p><strong>Two causes, and a date to check.</strong> Governments took a bigger part in the economy because of the war <em>and</em> the Depression. The war showed that a government could run an economy. The Depression made many people demand that it do more. A strong answer uses both. But check the date of each policy: Italy's ban on strikes (1926) and the Soviet plan (1928) came before the crash.</p>"
         }
       },
       {
@@ -890,7 +890,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "But people could say no. The Supreme Court struck down two of the New Deal's biggest laws, in 1935 and 1936. Voters could remove Roosevelt; in 1936 they reelected him by a huge margin. The New Deal helped millions of people, but it did not end the Depression. In 1938 about 19 percent of workers were still without a regular job."
+            "html": "But people could say no. The Supreme Court blocked two of the New Deal's biggest programs, in 1935 and 1936. Voters could remove Roosevelt; in 1936 they reelected him by a huge margin. The New Deal helped millions of people, but it did not end the Depression. In 1938 about 19 percent of workers were still without a regular job."
           }
         ],
         "callout": {
@@ -913,7 +913,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "In practice, the corporations had little real power over big companies, and owners stayed in control of them. The government cut workers' pay in 1927, 1930 and 1934. Prices were falling too, but workers had no union of their own and no right to strike, so they had no way to refuse. When the Depression broke Italy's biggest banks, the government went further. In 1933 it created a state company called IRI to take over the businesses those banks had owned. By the late 1930s the state controlled about four-fifths of Italy's shipbuilding and nearly half of its steel."
+            "html": "In practice, the corporations had little real power over big companies, and owners stayed in control of them. The government cut workers' pay in 1927, 1930 and 1934. Prices were falling too, but workers had no union of their own and no right to strike, so they had no way to refuse. When the Depression pushed Italy's biggest banks close to failure, the government went further. It rescued the banks, and in 1933 it created a state company called IRI to take over the businesses they had owned. By the late 1930s the state controlled about four-fifths of Italy's shipbuilding and nearly half of its steel."
           },
           {
             "type": "p",
@@ -932,7 +932,7 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "Now back to the coffee. In 1930, as coffee prices fell, Getúlio Vargas took power in Brazil in an armed revolt. His government bought coffee that no one else would buy and burned it. With less coffee for sale, the price should stop falling. At first, most of the money came from a new tax on coffee sold abroad. The burning may have slowed the fall, but it did not bring the old price back, and Colombia and other growers sold more."
+            "html": "Now back to the coffee. Governments in Brazil had bought up extra coffee to hold its price, off and on, since 1906. By 1929 there was too much to hold back. In 1930, as coffee prices fell, Getúlio Vargas took power in Brazil in an armed revolt. His government bought coffee that no one else would buy and burned it. With less coffee for sale, the price should stop falling. At first, most of the money came from a new tax on coffee sold abroad. The burning may have slowed the fall, but it did not bring the old price back, and Colombia and other growers sold more."
           },
           {
             "type": "p",
@@ -944,7 +944,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "In 1938 the foreign oil companies refused to obey a ruling by Mexico's Supreme Court about workers' pay. On 18 March Cárdenas went on the radio and told the country that the nation was taking over their property. This is <span class=\"kt\">nationalization</span>. \"I ask the entire Nation,\" he said, \"for moral and material support.\" Huge crowds came out for him, and women lined up to give jewelry, and even chickens, to help pay the companies. Mexico later did pay them."
+            "html": "In 1938 the foreign oil companies refused to obey a ruling by Mexico's Supreme Court about workers' pay and how the work was run. On 18 March Cárdenas went on the radio and told the country that the nation was taking over their property. This is <span class=\"kt\">nationalization</span>. \"I ask the entire Nation,\" he said, \"for moral and material support.\" Huge crowds came out for him, and women lined up to give jewelry, and even chickens, to help pay the companies. Mexico later did pay them."
           },
           {
             "type": "p",
@@ -967,15 +967,15 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "The other governments in this topic steered an economy that was mostly in private hands. The Soviet government ran the whole thing. In a <span class=\"kt\">command economy</span>, the government decides what is made, how much, and at what price. Planners in Moscow set targets for steel, coal and electric power. New cities rose around new steel mills. At Magnitogorsk the first workers lived in tents. By official figures, steel output grew from about 4 million tons in 1928 to nearly 18 million in 1937, though many targets were missed. The government claimed that it had ended unemployment."
+            "html": "The other governments in this topic steered an economy that was mostly in private hands. The Soviet government ran nearly all of it. In a <span class=\"kt\">command economy</span>, the government decides what is made, how much, and at what price. Planners in Moscow set targets for steel, coal and electric power. New cities rose around new steel mills. At Magnitogorsk the first workers lived in tents. By official figures, steel output grew from about 4 million tons in 1928 to nearly 18 million in 1937, though many targets were missed. The government claimed that it had ended unemployment. Some people did gain. Tens of thousands of workers were sent to college, and many became engineers."
           },
           {
             "type": "p",
-            "html": "The people paid for it. The state needed grain to feed the new cities and to sell abroad for foreign machines. So it forced peasants to give up their land and animals and join large farms controlled by the state. This was <span class=\"kt\">collectivization</span>. In 1929 about 4 percent of peasant households were in collective farms. By 1936 it was more than 90 percent. Peasants who fought back, or who were simply called <span class=\"kt\">kulaks</span> (rich peasants), were arrested, and about 1.8 million people were sent away to distant, empty regions in 1930 and 1931."
+            "html": "The people paid for it. The state needed grain to feed the new cities and to sell abroad for foreign machines. So it forced peasants to give up their land and animals and join large farms controlled by the state. This was <span class=\"kt\">collectivization</span>. In 1929 about 4 percent of peasant households were in collective farms. By 1936 it was more than 90 percent. Most were left only a small plot and a few animals of their own. Peasants who fought back, or who were simply called <span class=\"kt\">kulaks</span> (rich peasants), were arrested, and about 1.8 million people were sent away to distant, empty regions in 1930 and 1931."
           },
           {
             "type": "p",
-            "html": "Groups of activists searched homes and poked the ground with metal rods to find hidden grain. A law of August 1932 said that a person who took grain from a collective farm could be shot. The state kept taking grain, and kept selling some of it abroad, while people starved. In the <span class=\"kt\">famine</span> of the early 1930s at least 5 million people died of hunger and the diseases that came with it. Ukraine and Kazakhstan suffered worst. The government's own policies caused it. Topic 7.8 returns to this famine and to the question of what the government intended."
+            "html": "Groups of activists searched homes and poked the ground with metal rods to find hidden grain. A law of August 1932 said that a person who took grain from a collective farm could be shot. The state kept taking grain, and kept selling some of it abroad, while people starved. In the <span class=\"kt\">famine</span> of the early 1930s at least 5 million people died of hunger and the diseases that came with it. Ukraine and Kazakhstan suffered worst. Most Kazakhs, the largest group in Kazakhstan, had lived by moving with their herds. The state took animals and grain and forced herders to settle, most of the animals were lost, and people starved. The government's own policies caused this famine. Topic 7.8 returns to this famine and to the question of what the government intended."
           },
           {
             "type": "p",
@@ -994,11 +994,11 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "So why would a government burn its own country's coffee? Because the world economy had broken, people wanted someone to act, and the war had shown that a government could. That part of the story is the same in many countries."
+            "html": "So why would a government burn its own country's coffee? Because it had far more coffee than it could sell, the world economy had broken, and people wanted someone to act. The war had shown that a government could. But not every government was answering the crash. Italy and the Soviet Union had started earlier, for reasons of their own, and Mexico's trouble was older."
           },
           {
             "type": "p",
-            "html": "The differences are what this topic asks you to explain. Roosevelt's government paid people to work and to grow less. Mussolini's put owners and workers under the state and left the owners in charge. Vargas and Cárdenas won cheering crowds with wages and land, but Vargas ruled as a dictator, and Cárdenas went home when his term was over. Stalin's government took control of nearly everything."
+            "html": "The differences are what this topic asks you to explain. Roosevelt's government paid people to work and to grow less. Mussolini's put owners and workers under the state and left many owners in charge of their companies. Vargas and Cárdenas won cheering crowds with wages and land, but Vargas ruled as a dictator, and Cárdenas went home when his term was over. Stalin's government took control of nearly everything."
           },
           {
             "type": "p",
@@ -1015,7 +1015,7 @@ module.exports = {
         }
       }
     ],
-    "takeaway": "World War I showed that <strong>governments could run an economy</strong>, and the <strong>Great Depression</strong> made people demand that they try. In the United States, the <strong>New Deal</strong> paid for jobs, farm prices and pensions, and courts and voters could say no. Italy's <strong>fascist corporatist economy</strong> put owners and workers under the state, banned strikes and left owners in control. In Brazil, Vargas burned coffee, made himself dictator in 1937, and gave city workers a minimum wage in 1940. In Mexico, Cárdenas gave out land and <strong>nationalized</strong> foreign oil, then left when his term ended. The Soviet Union's <strong>Five-Year Plans</strong>, begun in 1928, before the crash, put nearly the whole economy under the state, and <strong>collectivization</strong> and grain seizures led to a famine that killed at least 5 million people. Compare them by asking who gained, who paid, and who could say no.",
+    "takeaway": "World War I showed that <strong>governments could run an economy</strong>, and the <strong>Great Depression</strong> made many people demand that they do more. In the United States, the <strong>New Deal</strong> paid for jobs, farm prices and pensions, and courts and voters could say no. Italy's <strong>fascist corporatist economy</strong> put owners and workers under the state, banned strikes and left many owners in control. In Brazil, Vargas burned coffee, made himself dictator in 1937, and gave city workers a minimum wage in 1940. In Mexico, Cárdenas gave out land and <strong>nationalized</strong> foreign oil, then left when his term ended. The Soviet Union's <strong>Five-Year Plans</strong>, begun in 1928, before the crash, put nearly the whole economy under the state, and <strong>collectivization</strong> and grain seizures led to a famine that killed at least 5 million people. Compare them by asking who gained, who paid, and who could say no.",
     "checkBadge": "Check Your Thinking",
     "checkTitle": "Three Questions, Five Governments",
     "questions": [

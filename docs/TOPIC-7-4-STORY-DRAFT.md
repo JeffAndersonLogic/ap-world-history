@@ -110,17 +110,22 @@ seen what a government could do.
 **Then the world economy broke.** After the war the world's money moved in a circle: American banks lent to
 Germany, Germany paid **reparations** (payments for war damage) to Britain and France, and Britain and
 France paid back what they had borrowed from the United States in the war. The circle ran on American
-loans, which were already slowing in 1928. In **October 1929** prices on the New York stock market
-crashed. People and businesses stopped spending. About 9,000 American banks failed between 1930 and 1933,
-and people's savings went with them. Loans to other countries dried up. In 1930 the United States raised
+loans, which were already slowing in 1928. The United States economy was already
+shrinking by August 1929. In **October 1929** prices on the New York stock market crashed. People and
+businesses spent less. About 9,000 American banks closed between 1930 and 1933 (some only for a time), and
+many families lost savings. Loans to other countries dried up. In 1930 the United States raised
 its **tariffs** (taxes on imports), other countries raised theirs, and by 1933 the value of world trade had
 fallen by about two-thirds. This was the **Great Depression**: the tariff did not cause it, but it helped to shrink trade. About one American worker in four had no job in 1933; about six million Germans were registered as
 unemployed in early 1932. In countries that lived by selling one crop, the price of that crop collapsed.
-Coffee earned Brazil about 70 percent of its export money, and between 1929 and 1931 the price of its
+Coffee earned Brazil about 70 percent of its export money. Governments there had bought up extra coffee to
+hold its price, off and on, since 1906; by 1929 there was too much, and the price was falling before the Wall
+Street crash. Between 1929 and 1931 the price of its
 coffee in New York fell from about 22 cents a pound to under 9.
 
 People who had lost their jobs, farms and savings wanted someone to act, and the only thing big enough to
-act was the government. So governments took charge again. **But not in the same way.** To compare them, ask
+act was the government. So governments took charge again. **But not in
+the same way, and not all in answer to the crash:** Italy banned strikes in 1926, and the Soviet plan began in
+1928. To compare them, ask
 each one the same four questions: **What went wrong? What did the government take charge of? Who gained,
 and who paid? And who could say no?**
 
@@ -135,7 +140,7 @@ was not the only country destroying food and crops to raise a price. In 1935 the
 workers' right to join a union and strike, and **Social Security** set up old-age pensions. Not everyone
 gained: farm workers and household workers were left out of Social Security at first, which shut out most
 Black workers, and landowners who took the cotton money pushed many Black and white sharecroppers off the
-land. But people could say no. The **Supreme Court** struck down two of the New Deal's biggest laws, in
+land. But people could say no. The **Supreme Court** blocked two of the New Deal's biggest programs, in
 1935 and 1936, and voters could throw Roosevelt out; in 1936 they reelected him in a landslide. The New
 Deal did not end the Depression: about 19 percent of workers were still without a regular job in 1938.
 
@@ -147,8 +152,8 @@ fight over pay. In 1926 it banned strikes and independent unions, and in 1934 it
 On paper, both sides had a voice. In practice, owners kept control of their companies, and workers, with no
 union of their own and no right to strike, could not refuse the government's pay cuts of 1927, 1930 and
 1934. (Prices were falling too, so the story never says that everyone got poorer.) When the Depression
-broke Italy's big banks, the government created a state company, **IRI**, in 1933 to take over the
-businesses the banks had owned; by the late 1930s the state controlled about four-fifths of Italy's
+pushed Italy's big banks close to failure, the government rescued them and created a state company, **IRI**, in
+1933 to take over the businesses they had owned; by the late 1930s the state controlled about four-fifths of Italy's
 shipbuilding and nearly half its steel. No court or election could stop Mussolini. The king could dismiss
 him, and did not until 1943.
 
@@ -178,7 +183,7 @@ when his term ended in 1940, he left.
 Union was the only communist state among richer capitalist countries, most of its people were farmers, and
 its cities were short of grain. "Either we do this, or we shall be forced to the wall," **Joseph Stalin**
 told Communist Party leaders that November: catch up with the richest countries, fast. Now the government
-did not guide the economy. It **ran** it. Planners in Moscow set targets for steel, coal and electricity
+did not only guide the economy. It **ran** nearly all of it. Planners in Moscow set targets for steel, coal and electricity
 for the whole country (a **command economy**). Whole cities rose around steel mills, as at
 Magnitogorsk, where the first workers lived in tents. By official figures, steel output rose from about 4
 million tons in 1928 to nearly 18 million in 1937. The government claimed it had ended unemployment, and in
@@ -193,7 +198,9 @@ regions in 1930 and 1931. Brigades of activists searched homes and poked the gro
 hidden grain. A law of August 1932 made taking grain from a collective farm's field a crime that could be
 punished by death. The state kept taking grain, and kept selling some abroad, while people starved. In the
 early 1930s at least 5 million people died of hunger and the disease that came with it, worst of all in
-Ukraine and Kazakhstan. The famine was caused by government policy. (Whether it was meant to destroy the
+Ukraine and Kazakhstan. In Kazakhstan the path was different: herding families were forced to settle, about
+nine in ten of their animals were lost, and the herds had been their food. The famine was caused by government
+policy. (Whether it was meant to destroy the
 Ukrainians as a people is a question for 7.8.) More than 100,000 prisoners were made to dig a canal to the
 White Sea, and thousands died. In the cities, bread was rationed until 1935 and workers' pay bought less.
 Who could say no? No one, safely: there was one party, no free election, no independent union, no free press
@@ -208,9 +215,9 @@ one could safely object, the plan went on while millions starved.
 
 ## 4. The spine
 
-**The war showed that governments could run an economy, and the Depression made people demand that they try.
-Five governments took charge. They differed in what they controlled, who gained and who paid, and whether
-anyone could say no. The Soviet government took control of everything, starting a year before the crash, and
+**The war showed that governments could run an economy, and the Depression made many people demand that they do
+more. Five governments took charge, some of them before the crash. They differed in what they controlled, who gained and who paid, and whether
+anyone could say no. The Soviet government took control of nearly everything, starting a year before the crash, and
 millions paid with their lives.**
 
 Wall version: **The market broke. Governments took charge. Ask who gained, who paid, and who could say no.**
@@ -229,9 +236,9 @@ who could say no), and at the close.
 | About 9,000 US banks failed; trade value down two-thirds; 1 in 4 and 6 million out of work | The onset of the Great Depression | Savings, loans, spending and jobs fell together | People demanded action |
 | 10 million acres of cotton plowed up; CCC; WPA | The New Deal took charge of prices and jobs | Pay farmers to grow less; hire the unemployed | Help for many; the Depression went on |
 | Social Security and who was left out; sharecroppers | Who gained, and who paid | Farm and household workers excluded; owners kept payments | Most Black workers left out at first |
-| Supreme Court rulings, 1935 and 1936; the 1936 election | Someone could say no | Courts and voters | Laws struck down; the president kept |
+| Supreme Court rulings, 1935 and 1936; the 1936 election | Someone could say no | Courts and voters | Two programs blocked; the president kept |
 | Strikes banned 1926; 22 corporations 1934; pay cuts | The fascist corporatist economy | Owners and workers in one body under the state | Owners gained; workers paid |
-| IRI, 1933 | The Depression pushed Italy's state in deeper | It took over what failed banks had owned | Four-fifths of shipbuilding by the late 1930s |
+| IRI, 1933 | The Depression pushed Italy's state in deeper | It took over what the rescued banks had owned | Four-fifths of shipbuilding by the late 1930s |
 | Vargas's minimum wage and state-run unions | Popular support and control together | Gifts to city workers in exchange for loyalty | Cheers, and no legal strikes |
 | 44 million acres; oil, 18 March 1938 | Popular support in Mexico | The Constitution of 1917 used at last | Village land; a national oil company |
 | Cárdenas, 1938; Stalin, 1928; Roosevelt, 1933 | 2.C: audience and purpose matter | Nation; Party leaders; citizens and Congress | Who a leader must persuade shows who could say no |

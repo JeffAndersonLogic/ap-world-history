@@ -44,14 +44,14 @@
 
   lesson.classPresentation = {
     title: 'Class Slides: Governments Take Charge',
-    desc: 'Why would a government burn its own country\'s coffee? A world war showed that governments could run an economy, and a world depression made people demand that they try. Compare five governments, one row of your chart at a time: what went wrong, what they took charge of, who gained and who paid, and who could say no.',
+    desc: 'Why would a government burn its own country\'s coffee? A world war showed that governments could run an economy, and a world depression made many people demand that they do more. Compare five governments, one row of your chart at a time: what went wrong, what they took charge of, who gained and who paid, and who could say no.',
     url: 'presentation-topic-7-4-student.html'
   };
 
   lesson.map = {
     ...lesson.map,
     key: [
-      { label: 'Governments that steered', detail: 'The United States, Italy, Brazil and Mexico. Their governments took charge of some things (jobs, crop prices, failed banks\' companies, land, oil), while most farms and businesses stayed in private hands.' },
+      { label: 'Governments that steered', detail: 'The United States, Italy, Brazil and Mexico. Their governments took charge of some things (jobs, crop prices, land, oil, companies that banks had owned), while most farms and businesses stayed in private hands.' },
       { label: 'The government that ran nearly everything', detail: 'The Soviet Union. The government set targets for the whole economy. Its first Five-Year Plan is counted from 1 October 1928.' },
       { label: 'Places in the story', detail: 'New York, where stock prices crashed in October 1929. Santos, the port where Brazil began to burn coffee in June 1931. Mexico City, where Cárdenas announced on 18 March 1938 that the nation was taking over foreign oil companies\' property. Rome, where Mussolini ruled. Magnitogorsk, a steel city begun in 1929. Kharkiv, in Ukraine, where people starved in 1933.' },
       { label: 'Geographic takeaway', detail: 'The Depression spread along loans and trade, so countries far from New York felt it. But each government answered inside its own borders, with its own rules about who could say no.' }
@@ -79,7 +79,7 @@
   lesson.beSurreal = {
     title: 'BeSurreal: The Coffee You Could Smell from an Airplane',
     text: 'In the early 1930s a German writer named Heinrich Jacob was flying low over Brazil when the smell of coffee filled his airplane. "An aromatic yet pungent odour was rising from beneath and permeated the cabin," he wrote. Soon it was too strong to bear, and his ears were ringing. Below him the government was burning the country\'s own coffee. It was slow work: a heap of 15,000 sacks could smolder for up to three weeks. The government also tried dumping coffee into the sea, turning it into fertilizer and, in one test, burning it in a train engine. In March 1933 Time magazine reported that more than 14 million sacks were already gone: the "greatest wilful, peacetime destruction of property on record."',
-    prompt: 'In the same years, people without jobs stood in line for free coffee in Chicago. How could there be too much coffee and not enough coffee at the same time? What does that tell you about what had broken in the world economy?'
+    prompt: 'In the same years, people without jobs stood in line for free coffee in Chicago. How could Brazil have so much coffee that it burned it, while people in Chicago needed a kitchen to give them a cup for free? What does that tell you about what had broken in the world economy?'
   };
 
   lesson.skillBuilder = {
@@ -113,11 +113,11 @@
       cardDesc: 'Why governments took charge after the war and the crash, and how two of them did it differently.',
       learningTargets: [lesson.learningTargets[0].target, lesson.learningTargets[2].target],
       successCriteria: [lesson.successCriteria[0].criteria, lesson.successCriteria[2].criteria],
-      prompt: 'First, explain why governments took a more active role in economic life after World War I and the start of the Great Depression. Then compare how two of these governments responded: the United States, Italy, Brazil, Mexico or the Soviet Union. Give one similarity and one difference, support each with a specific detail, and explain a reason for the difference.',
+      prompt: 'First, explain why governments took a more active role in economic life after World War I and the start of the Great Depression. Then compare how two of these governments responded: the United States, Italy, Brazil, Mexico or the Soviet Union. Use your chart to say what each one took charge of, who gained or paid, and who could say no. Give one similarity and one difference, support each with a detail from both countries, and explain a reason for the difference.',
       responseType: 'Checkpoint 2',
       skill: 'Comparison',
       terms: ['World War I', 'Great Depression', 'New Deal', 'Social Security', 'Supreme Court', 'fascism', 'corporation', 'Mussolini', 'Vargas', 'coffee', 'minimum wage', 'Cárdenas', 'land reform', 'nationalization', 'Five-Year Plan'],
-      focus: ['Use both causes, the war and the Depression.', 'Name one similarity and one difference, each with a detail from both countries.', 'Give a reason for the difference. The fourth column of your chart, who could say no, can help.']
+      focus: ['Use both causes, the war and the Depression.', 'For each government, say what it took charge of, who gained or paid, and who could say no.', 'Name one similarity and one difference, each with a detail from both countries.', 'Give a reason for the difference. What went wrong first in each country can help.']
     }
   ];
 
@@ -125,8 +125,8 @@
   // ── Module 07, Evidence Lab ───────────────────────────────────────────────
   lesson.evidenceLab = {
     title: 'Evidence Lab: Build and Test a Claim',
-    task: "Work this as an evidence pool, not a worksheet. Choose at least two cards that genuinely fit the claim you want to make, name a specific detail in each, explain the inference you draw from that detail, and say whether your cards corroborate or complicate one another. Reject a card that does not fit rather than forcing it in, and state one limitation of the evidence you kept. Captions identify the object and its provenance. The conclusion is yours.",
-    prompt: 'Make a claim that compares how two governments took charge of their economies. Use at least one card about each government, and explain what the cards show about who gained or who paid. Then say what your cards cannot show. Remember who made each one: several were made by the government itself.'
+    task: "Work this as an evidence pool, not a worksheet. Choose at least two cards, one from each of two governments, that fit the claim you want to make. Name a specific detail in each, explain what you infer from it, and say whether the cards corroborate (support) or complicate one another. You do not have to use every card. The two Soviet cards work well together, but you still need a card from another government. End with one limitation of the evidence you used. Captions identify the object and its provenance. The conclusion is yours.",
+    prompt: 'Make a claim that compares how two governments took charge of their economies. Use at least one card about each government, and explain what the cards show about who gained or who paid. Say whether your cards corroborate or complicate one another. Then say what your cards cannot show. Remember who made each one: several were made by the government itself.'
   };
 
   lesson.images = [
@@ -171,7 +171,7 @@
       alt: 'A yellow poster. On the left are a red factory and a pointed red shape pushing to the right. On the right are green monsters: a crocodile whose body is a line of tanks, with swastikas on its helmet and eyes; a figure in church robes with a cannon for a head; and a frog with glasses',
       url: '../assets/images/commons/1930-db4587.jpg',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:1930._%D0%9F%D1%8F%D1%82%D0%B8%D0%BB%D0%B5%D1%82%D0%BA%D0%B0_%D0%B2_%D1%87%D0%B5%D1%82%D1%8B%D1%80%D0%B5_%D0%B3%D0%BE%D0%B4%D0%B0._%D0%9A%D1%80%D0%B5%D0%BF%D0%B8_%D0%9E%D0%91%D0%9E%D0%A0%D0%9E%D0%9D%D0%A3_%D0%A1%D0%A1%D0%A1%D0%A0!.jpg',
-      caption: 'Soviet poster by Grigory Roze, 1930. The red flag at the top left reads "The Five-Year Plan in four years." The large words at the bottom read "Strengthen the defense of the USSR!" The green monsters stand for enemies the government warned about: German fascists (the crocodile made of tanks, marked with swastikas), the Church (the cannon in priest\'s robes, lettered "Crusade") and the Social Democrats, socialist parties in other countries that opposed the Communists (the frog, with "slander" on its tongue). Public domain.',
+      caption: 'Soviet poster by Grigory Roze, 1930. The red flag at the top left reads "The Five-Year Plan in four years." The large words at the bottom read "Strengthen the defense of the USSR!" The green monsters stand for enemies the government warned about: fascists (the crocodile made of tanks, marked with swastikas), the Church (the cannon in priest\'s robes, lettered "Crusade") and the Social Democrats, socialist parties in other countries that opposed the Communists (the frog, with "slander" on its tongue). Public domain.',
       prompt: 'NOTICE what is painted red on the left and what is painted green on the right. INFER what reason this poster gives people for working faster. What would a farmer on a collective farm want to add to this picture?'
     },
     {

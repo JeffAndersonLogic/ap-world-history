@@ -445,7 +445,9 @@ const approvedUnit6Rewrite = !fromDisk && fs.existsSync(unit6SourcePath)
 // passes and one targeted fourth history pass (docs/TOPIC-7-4-CLAIM-LEDGER.md, "Review
 // findings"); approved under Jeff's standing rule of 2026-10-12, the loop stopping at its safety
 // valve. Against 4b27e335 (which carries 7.1 to 7.3) only the 7.4 entry changed.
-const APPROVED_UNIT7_REWRITE_BLOB = 'ac135118a1d736867a989547c993e572fd6daf37';
+// 2026-12-28: Topic 7.4 corrected again after ChatGPT's outside review and one fresh check of the
+// corrected passages (same ledger, last two sections). Against 4b27e335 still only 7.4 changed.
+const APPROVED_UNIT7_REWRITE_BLOB = '93f2c2ad2d6990dff4b02f196a9e7fd0d2e3b5ae';
 const unit7SourcePath = path.join(ROOT, 'scripts', 'lib', 'reading-content', 'unit-7.js');
 const approvedUnit7Rewrite = !fromDisk && fs.existsSync(unit7SourcePath)
   && gitBlobSha(fs.readFileSync(unit7SourcePath, 'utf8')) === APPROVED_UNIT7_REWRITE_BLOB;
