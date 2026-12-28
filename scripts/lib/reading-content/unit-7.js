@@ -1676,7 +1676,7 @@ module.exports = {
     "showFooterNote": false,
     "headerSubtitle": "Topic 7.8, Mass Atrocities After 1900 &nbsp;|&nbsp; AP World History: Modern",
     "titleHtml": "A Crime Without a <em>Name</em>",
-    "deck": "In 1921 a law student asked why killing one person was a crime, when the leaders who had a million people killed went free. This is the story of his question. It is also the story of people who were killed because of the group they belonged to, and of what the survivors and the world did next. It is hard to read. Take your time with it.",
+    "deck": "In 1921 a young student asked why killing one person was a crime, when the leaders who had a million people killed went free. This is the story of his question. It is also the story of people who were killed because of the group they belonged to, and of what the survivors and the world did next. It is hard to read. Take your time with it.",
     "skillTags": [
       "Causation",
       "Making Connections"
@@ -1708,7 +1708,7 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "In March 1921 a young Armenian man named Soghomon Tehlirian shot Talaat Pasha dead on a street in Berlin. Talaat had been one of the most powerful leaders of the Ottoman Empire. During World War I his government had killed huge numbers of its own Armenian people. A court in his own country had sentenced him to death for it, but he had already escaped to Germany, and no government had carried out the sentence. The jury in Berlin let Tehlirian go."
+            "html": "In March 1921 a young Armenian man named Soghomon Tehlirian shot Talaat Pasha dead on a street in Berlin. Talaat had been one of the most powerful leaders of the Ottoman Empire. During World War I his government had killed huge numbers of its own Armenian people. A court in his own country had sentenced him to death for crimes that included massacres of Armenians, but he had already escaped to Germany, and no government had carried out the sentence. The jury in Berlin let Tehlirian go."
           },
           {
             "type": "p",

@@ -42,7 +42,7 @@
 
   lesson.classPresentation = {
     title: 'Class Slides: A Crime Without a Name',
-    desc: 'In 1921 a law student asked why the killing of a million people was a lesser crime than the killing of one. Follow his question through five mass atrocities, a word, a law and a courtroom. For each case ask two things: why this group, and why then?',
+    desc: 'In 1921 a young student asked why the killing of a million people was a lesser crime than the killing of one. Follow his question through five mass atrocities, a word, a law and a courtroom. For each case ask two things: why this group, and why then?',
     url: 'presentation-topic-7-8-student.html'
   };
 
@@ -109,7 +109,7 @@
       prompt: 'First, explain TWO things that followed from mass atrocities after 1900: ONE for the people who lived through them, and ONE for law or courts. Use a specific example for each. Then make a connection. Choose two events from this topic that were not joined for you in class or in the Skill Builder, and explain how the first one led to the second or made it possible. Give a reason after the word "because."',
       responseType: 'Checkpoint 2',
       skill: 'Causation',
-      terms: ['survivors', 'orphans', 'memorial', 'Oneg Shabbat archive', 'Nuremberg', 'genocide', 'Raphael Lemkin', 'Genocide Convention', 'Akayesu', 'gacaca', 'International Criminal Court', 'prevent', 'punish'],
+      terms: ['survivors', 'orphans', 'memorial', 'buried archive', 'Nuremberg', 'genocide', 'Raphael Lemkin', 'Genocide Convention', 'Akayesu', 'gacaca', 'International Criminal Court', 'prevent', 'punish'],
       focus: ['Name one consequence for people, with an example.', 'Name one consequence for law or courts, with an example.', 'Join two events. After "because," give a link, not only a date.']
     }
   ];
@@ -206,7 +206,7 @@
         '"A Reich citizen is a subject of the state who is of German or related blood ..."',
         '"The Reich citizen is the sole bearer of full political rights in accordance with the law."'
       ],
-      caption: 'From Article 2 of the Reich Citizenship Law. "Reich" was the name for the German state. "Sole bearer" means the only one who has them. Translation: United States Holocaust Memorial Museum. Jews had been citizens of Germany until this law.',
+      caption: 'From Article 2 of the Reich Citizenship Law. "Reich" was the name for the German state. "Sole bearer" means the only one who has them. Translation: United States Holocaust Memorial Museum. Most Jews in Germany had been citizens until this law.',
       prompt: 'NOTICE what a person now needs in order to be a citizen. INFER what a family could no longer do after this law. Mass murder began six years later. What does this law help you explain about how it became possible, and what can it not prove by itself?'
     },
     {
@@ -214,7 +214,7 @@
       alt: 'A large rusted metal milk can with a lid and a handle, standing on a white base in a museum in front of a brick wall',
       url: '../assets/images/commons/ringelblum-archive-milk-churn-ushmm-1d437f.jpg',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:Ringelblum_archive_milk_churn_(USHMM).jpg',
-      caption: 'One of the milk cans in which Jews in the Warsaw ghetto hid their secret archive. It was dug up in December 1950. Dawid Graber, 19 years old, helped bury the first part of the archive in August 1942. He left a note with it: "What we were unable to cry and shriek out to the world we buried in the ground." Photographed at the United States Holocaust Memorial Museum in 2023 by Brigade Piron. CC BY 3.0.',
+      caption: 'One of the milk cans in which Jews in the Warsaw ghetto hid their secret archive. It was dug up in December 1950. Another part of the archive had been buried earlier, in metal boxes, in August 1942. Dawid Graber, 19 years old, helped bury those boxes and left a note with them: "What we were unable to cry and shriek out to the world we buried in the ground." Photographed at the United States Holocaust Memorial Museum in 2023 by Brigade Piron. CC BY 3.0.',
       prompt: 'NOTICE what kind of object this is and what has happened to its metal. INFER why people who had very little food or time spent both on collecting papers. Who did they hope would read them? Would you call this resistance? Why?'
     },
     {

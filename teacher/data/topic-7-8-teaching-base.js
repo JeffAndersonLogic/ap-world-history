@@ -307,7 +307,7 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       phase: 'lemkin', kind: 'source-quote', eyebrow: 'I · A Crime With No Name · The Question', kc: LO,
-      title: 'A law student asks a question.',
+      title: 'A student asks a question.',
       footer: 'He wrote this down **many years later**, remembering his student days.',
       template: {
         quote: 'Why is a man punished when he kills another man, yet the killing of a million is a lesser crime than the killing of an individual?',
@@ -316,9 +316,9 @@ window.BEHISTORICAL_TEACHING = {
       },
       notes: {
         minutes: 2,
-        keys: ['Polish Jewish law student, 1920s', 'Remember this question all day', 'Two causal questions for each case', 'Why this group? Why then?'],
+        keys: ['Polish Jewish student, later a lawyer', 'Remember this question all day', 'Two causal questions for each case', 'Why this group? Why then?'],
         land: [
-          'Raphael Lemkin was a Polish Jew studying law in the 1920s. He wrote his life story near the end of his life, and it was published long after his death. So this is a memory, and the footer says so.',
+          'Raphael Lemkin was a Polish Jew who was a student in the early 1920s and took his law degree a few years later. He wrote his life story near the end of his life, and it was published long after his death. So this is a memory, and the footer says so.',
           'In the book the question comes when he reads that Britain has freed the Ottoman suspects it was holding on the island of Malta. Then he tells the story of the Berlin trial, which made the question sharper.',
           'The answer Lemkin remembers getting was that a government could do as it liked with people under its own rule. No law between countries said otherwise.',
           'Now give students the two questions for every case. Why this group: what did the people in power say was wrong with them? Why then: what was happening that gave the leaders their chance?'
@@ -436,13 +436,14 @@ window.BEHISTORICAL_TEACHING = {
           { n: '', text: '... organized by enemies of Soviet rule ...', note: 'Hunger is called a **plot**.' },
           { n: '', text: '... to prevent the mass flight of peasants from Ukraine to other regions ...', note: 'The way out is **closed**.', key: true }
         ],
-        missing: { text: 'The parts we have never say that people are starving.', note: 'A document can hide something by **not saying it**.' },
+        missing: { text: 'The order\'s own words never say that people are starving.', note: 'A document can hide something by **not saying it**.' },
         source: 'Holodomor of 1932-33 in Ukraine (2008), excerpts, in the document reader of HREC, University of Alberta.'
       },
       notes: {
         minutes: 1,
         keys: ['Real words, translated from Russian', '"For bread": they knew', 'Hungry people called enemies', 'Not a word about starvation'],
         land: [
+          'If you open the printed collection, its heading for this order says "starving villagers." That appears to be the modern editors\' heading. The order\'s own words say people leave "for bread."',
           'These are the order\'s own words in translation, shortened. The printed excerpt is not the whole order, so say "the parts we have."',
           'The leaders write "for bread" in quotation marks, as if it were an excuse. They blame "enemies of Soviet rule."',
           'A historian reads what a source says and also what it avoids.'
@@ -552,7 +553,7 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'Do not teach this as one plan written in 1933. Historians see policy growing harsher step by step, with each step making the next one possible.',
           'Hitler took power in January 1933 (Topic 7.6). In April a law removed Jews from government jobs. At Evian, in France, 32 countries talked about refugees; the Dominican Republic offered to take more, and no other country agreed to.',
-          'On 9 and 10 November 1938 Nazis attacked Jews across Germany and Austria: Kristallnacht, the night of broken glass. Police sent about 26,000 Jewish men to concentration camps because they were Jewish.'
+          'On 9 and 10 November 1938 Nazis attacked Jews across Germany, Austria and the part of Czechoslovakia that Germany had taken: Kristallnacht, the night of broken glass. Police sent about 26,000 Jewish men to concentration camps because they were Jewish.'
         ],
         ask: 'Who, outside Germany, had a chance to act before the war?',
         listenFor: 'The countries at Evian. They could have taken in more people.'
@@ -576,7 +577,7 @@ window.BEHISTORICAL_TEACHING = {
         keys: ['Conquest put millions under Nazi rule', 'Shooting came first: about 2 million', 'Kyiv: the killers\' own count', 'Killing centers: about 2.7 million', 'Wannsee planned it; did not decide it'],
         land: [
           'Why then: the war. Germany\'s conquests put millions of Jews under Nazi rule, and war hid what was done to them.',
-          'The killing began with shootings, beside people\'s own towns, by German units with local helpers. About two million Jews were shot. The number for Babyn Yar, the ravine outside Kyiv, comes from the killers\' own report.',
+          'The killing began with shootings, beside people\'s own towns, by German units with local helpers. About two million Jews were murdered in mass shootings and related massacres. The number for Babyn Yar, the ravine outside Kyiv, comes from the killers\' own report.',
           'Then came killing centers, camps whose purpose was murder. About 2.7 million Jews were killed in them. On 20 January 1942 fifteen officials met at Wannsee, near Berlin, to plan how offices would work together. The decision had already been made.',
           'Read the footer slowly, and stop for a moment.'
         ],
@@ -674,7 +675,7 @@ window.BEHISTORICAL_TEACHING = {
       template: {
         stops: [
           { place: 'The question', date: '1921', text: 'Why is a million a **lesser crime**?' },
-          { place: 'No name', date: 'August 1941', text: 'Churchill on the radio: "a **crime without a name**."' },
+          { place: 'No name', date: 'August 1941', text: 'Churchill on the radio: "a crime without a name."' },
           { place: 'The word', date: '1944', text: 'Lemkin, now in America, makes the word **genocide**.' },
           { place: 'The law', date: 'December 1948', text: 'The UN passes the **Genocide Convention**, 56 to 0.' }
         ]
@@ -799,10 +800,10 @@ window.BEHISTORICAL_TEACHING = {
       },
       notes: {
         minutes: 1,
-        keys: ['A modern photograph, 2009', 'Now a museum: a consequence', '11,742 at the least; perhaps 18,000', 'A remembered saying, not a written order'],
+        keys: ['A modern photograph, 2009', 'Now a museum: a consequence', '11,742 at the least; perhaps 17,000', 'A remembered saying, not a written order'],
         land: [
           'The photograph is from 2009. The buildings are now the Tuol Sleng Genocide Museum.',
-          'The Holocaust museum in Washington says between 14,000 and 17,000 people were held there and only 12 are believed to have survived. A court in Cambodia counted 11,742 killed, at the very least; its prosecutors listed more than 18,000 prisoners. The Khmer Rouge\'s own members were among them.',
+          'The Holocaust museum in Washington says between 14,000 and 17,000 people were held there and only 12 are believed to have survived. A court in Cambodia counted 11,742 killed, at the very least. The Khmer Rouge\'s own members were among them.',
           'The saying was remembered by many survivors. The wording varies from one to another.'
         ],
         ask: 'What does the saying tell you about how the leaders saw people?',
@@ -891,7 +892,7 @@ window.BEHISTORICAL_TEACHING = {
           { item: 'Prevent', result: 'broken', text: 'Cambodia, 1975 to 1979. Rwanda, 1994, **after a warning**.' },
           { item: 'Punish', result: 'partly', text: '**1998**: a UN court convicts Jean-Paul Akayesu, a Rwandan mayor. **2018**: two old Khmer Rouge leaders are convicted.' }
         ],
-        verdict: { label: 'Verdict', text: 'The law did not stop the crime. It did make it possible to **put the guilty on trial**.' }
+        verdict: { label: 'Your verdict', text: 'Did the law keep **both** promises, **one**, or **neither**? Say why.' }
       },
       notes: {
         minutes: 2,
@@ -901,8 +902,8 @@ window.BEHISTORICAL_TEACHING = {
           'In November 2018 a court in Cambodia found Nuon Chea and Khieu Samphan guilty of genocide, the first against the Vietnamese and the Cham, the second against the Vietnamese. The killing of Khmer people was judged as crimes against humanity.',
           'Since 2002 there is a permanent International Criminal Court. About 125 countries belong. The United States, Russia and China do not. It cannot try crimes from before 2002.'
         ],
-        ask: 'Is "punish" kept, partly kept or broken? Defend your answer.',
-        listenFor: 'Partly: some leaders were tried, late, and many never were.'
+        ask: 'Did the law keep both promises, one, or neither? Defend your answer.',
+        listenFor: 'Prevent was not kept. Punish was partly kept: some leaders were tried, late, and many never were. Do not finish the 1948 and 1998 connection here; it is the Skill Builder.'
       }
     },
     {

@@ -74,8 +74,8 @@ examples. No role-play for this topic: the Causes and Consequences Matrix takes 
 
 **A question.** In March 1921 a young Armenian named Soghomon Tehlirian shot a man dead on a street in Berlin.
 The man was Talaat Pasha, who had been one of the most powerful leaders of the Ottoman Empire. A court in
-Constantinople had already sentenced Talaat to death, while he was hiding abroad, for his part in the killing
-of the empire's Armenians. No government had carried the sentence out. The jury in Berlin let Tehlirian go.
+Constantinople had already sentenced Talaat to death, while he was hiding abroad, for crimes that included
+massacres of Armenians. No government had carried the sentence out. The jury in Berlin let Tehlirian go.
 
 Britain had held more than 100 Ottoman officials and officers on Malta, and it let them go. A Polish Jewish
 student named Raphael Lemkin read that news and was shocked. He later remembered what he asked:

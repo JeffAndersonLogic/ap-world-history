@@ -67,7 +67,7 @@ Relations of the United States*; HREC is the Holodomor Research and Education Co
 | Vietnam's army drove the Khmer Rouge from the capital by 7 January 1979 | SD, F10, LD, DR, Deck | ECCC timeline | VERIFIED |
 | For more than ten years after 1979 Cambodia's UN seat stayed with the Khmer Rouge, from 1982 in a coalition | DR, Deck notes | UN Peacekeeping, UNAMIC background; Berkeley law article | VERIFIED |
 | 2018: Nuon Chea guilty of genocide against the Vietnamese and the Cham, Khieu Samphan against the Vietnamese; the killing of Khmer was judged as crimes against humanity | SD, F10, LD, DR, Deck, MA | ECCC summary; appeal judgment, 22 September 2022, affirmed Khieu Samphan's conviction | VERIFIED |
-| S-21: at least 12,000 prisoners, perhaps 18,000 | DR, Deck notes | ECCC: "at the very least, 11,742 prisoners were executed"; co-prosecutors, 18,063 prisoners | NARROWED |
+| S-21: 14,000 to 17,000 people held, 12 believed to have survived; at least 11,742 killed | DR, Deck | USHMM (held, survived); ECCC: "at the very least, 11,742 prisoners were executed". The earlier "perhaps 18,000" was dropped: the prosecutors' 2016 filing gives 16,707 | NARROWED |
 | Rwanda: Belgian rule favored Tutsi and put everyone's group on an identity card in the 1930s | SD, F10, LD, DR, Deck, MA | HRW, *Leave None to Tell the Story*: "The system was put into effect in the 1930s"; "they decreed that Tutsi alone should be officials". "Ancient tribal hatreds" is rejected by the same source and never printed | VERIFIED |
 | War from October 1990; a peace deal to share power, August 1993; extremists would not accept it | SD, F10, LD, DR, Deck, MA | UN outreach page; HRW: the President's circle "was preparing the organization and logistics to attack the minority" during 1993 | VERIFIED |
 | RTLM, a private radio station, called Tutsi the enemy, from the summer of 1993 | SD, F10, LD, DR, Deck, MA | ICTR media judgment summary (July 1993); HRW says August. The old page said "state radio" | NARROWED |
@@ -125,3 +125,21 @@ Historical Society.
 
 **Found by the browser tests in the same round:** a link on the teacher page still pointed at Topic 7.5's
 file name; one label on the timeline slide ran 8 pixels past its box.
+
+### Pass 2 (28 December 2026), two fresh reviewers
+
+**Page truth, readability, CED: 5 findings, 5 supported and fixed.** The milk-can caption tied Dawid Graber's
+note to the wrong container (his note was with the metal boxes of August 1942); four deep-reading "strongest
+tool" boxes printed near-finished Checkpoint 1 answers and are now prompts; "Oneg Shabbat archive" was a focus
+term no page used; the verdict line on slide 32 finished the Skill Builder and is now a question; "law student"
+against "student" for Lemkin in 1921 (sources differ on when he began law, so every surface says student).
+
+**History: 7 findings, 7 supported and fixed.** About one in five Jews in Germany in 1933 was not a citizen
+(USHMM); the refugees, not the militia, came from the capital in Akayesu's testimony (judgment, paragraph 184);
+"law student" (the same finding as above); the printed collection's own heading says "starving villagers," so
+the slide now speaks of the order's own words; Talaat's sentence covered more than the massacres; "about two
+million" covers shootings and related massacres (USHMM); the synagogues burned included the Sudetenland.
+Two unsettled items were narrowed as well: "more than 18,000" at S-21 was removed (the prosecutors' 2016
+filing says 16,707; USHMM says 14,000 to 17,000), and "most Jews lost their jobs in government" is now "many".
+
+Trend: 17 findings in pass 1, 12 in pass 2, and nothing in pass 2 changed the story.

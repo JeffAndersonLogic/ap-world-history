@@ -1265,7 +1265,7 @@ Strong answer checklist: Name specific new technology and tactics: the atomic bo
 - Unit 7: Learning Objective H (Learning Objective): Explain the various causes and consequences of mass atrocities in the period from 1900 to the present.
 - KC-6.2.III.C (Social Interactions and Organization): The rise of extremist groups in power led to the attempted destruction of specific populations, notably the Nazi killing of the Jews in the Holocaust during World War II, and to other atrocities, acts of genocide, or ethnic violence. Illustrative examples: Armenians in the Ottoman Empire during and after World War I, Cambodia during the late 1970s, Tutsi in Rwanda in the 1990s, Ukraine in the Soviet Union in the 1920s and 1930s.
 
-**Expected evidence terms.** extremist, antisemitism, Reich Citizenship Law, Holocaust, ghetto, World War II, Young Turks, deportation, blacklist, intent, Khmer Rouge, Tutsi, Hutu extremists, identity card, survivors, orphans, memorial, Oneg Shabbat archive, Nuremberg, genocide, Raphael Lemkin, Genocide Convention, Akayesu, gacaca, International Criminal Court, prevent, punish.
+**Expected evidence terms.** extremist, antisemitism, Reich Citizenship Law, Holocaust, ghetto, World War II, Young Turks, deportation, blacklist, intent, Khmer Rouge, Tutsi, Hutu extremists, identity card, survivors, orphans, memorial, buried archive, Nuremberg, genocide, Raphael Lemkin, Genocide Convention, Akayesu, gacaca, International Criminal Court, prevent, punish.
 
 **AP skill focus.** Making Connections practice: how one development is related to another.
 

@@ -14304,7 +14304,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
             "survivors",
             "orphans",
             "memorial",
-            "Oneg Shabbat archive",
+            "buried archive",
             "Nuremberg",
             "genocide",
             "Raphael Lemkin",

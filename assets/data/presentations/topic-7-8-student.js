@@ -119,7 +119,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
     {
       "kind": "source-quote",
       "eyebrow": "I · A Crime With No Name · The Question",
-      "title": "A law student asks a question.",
+      "title": "A student asks a question.",
       "footer": "He wrote this down **many years later**, remembering his student days.",
       "kc": "Unit 7: Learning Objective H",
       "template": {
@@ -295,7 +295,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           }
         ],
         "missing": {
-          "text": "The parts we have never say that people are starving.",
+          "text": "The order's own words never say that people are starving.",
           "note": "A document can hide something by **not saying it**."
         },
         "source": "Holodomor of 1932-33 in Ukraine (2008), excerpts, in the document reader of HREC, University of Alberta."
@@ -653,7 +653,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "place": "No name",
             "date": "August 1941",
-            "text": "Churchill on the radio: \"a **crime without a name**.\""
+            "text": "Churchill on the radio: \"a crime without a name.\""
           },
           {
             "place": "The word",
@@ -930,8 +930,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
           }
         ],
         "verdict": {
-          "label": "Verdict",
-          "text": "The law did not stop the crime. It did make it possible to **put the guilty on trial**."
+          "label": "Your verdict",
+          "text": "Did the law keep **both** promises, **one**, or **neither**? Say why."
         }
       }
     },
