@@ -210,7 +210,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "story-scene",
       "eyebrow": "II · Before the Law · What Followed",
       "title": "The children who lived.",
-      "footer": "Turkey's position is a **government's** position. It is not half of the historians.",
+      "footer": "That is what Turkey's **government** says. It does **not** mean historians are split in half.",
       "kc": "KC-6.2.III.C",
       "template": {
         "side": "left",
@@ -320,7 +320,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "text": "The border was closed around **Ukraine**, and its writers and teachers were arrested."
         },
         "claimLabel": "Why it matters",
-        "claim": "To call something genocide, you must show that leaders **meant** to destroy a group."
+        "claim": "Genocide means leaders **meant** to destroy a group. Ukraine's parliament said yes in 2006. Historians still argue."
       }
     },
     {
@@ -784,7 +784,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "1975 to 1979",
-            "text": "A secret prison called **S-21**. A court counted **11,742** prisoners killed, at the least."
+            "text": "A secret prison called **S-21**. A court found that at least **12,272** prisoners died."
           },
           {
             "label": "A saying survivors remember",
@@ -823,7 +823,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "label": "The extremists",
             "key": true,
-            "text": "Hutu extremists reject it. A radio station calls Tutsi **the enemy**."
+            "text": "They reject it. They say **every Tutsi** secretly helps the invading army."
           }
         ],
         "links": [
@@ -847,7 +847,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "quoted": true,
             "key": true,
             "text": "... he has been ordered to register all Tutsi in Kigali. He suspects it is for their extermination.",
-            "effect": "Dallaire asks to seize **hidden weapons**. (\"He\" is an informer in the militia.)"
+            "effect": "Dallaire says he will seize **hidden weapons**. (\"He\" is an informer in the militia.)"
           },
           {
             "date": "The answer",
@@ -1013,7 +1013,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "note": "1975 to 1979",
             "cells": [
               "The ==Khmer Rouge==",
-              "City people, teachers, monks; ==Vietnamese and Cham==",
+              "Did not fit a ==nation of farmers==: city people, monks, Vietnamese, Cham",
               "They had just ==won a civil war==, and wanted a new society at once"
             ],
             "state": "now"
@@ -1023,7 +1023,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "note": "1994",
             "cells": [
               "==Hutu extremists== in the government",
-              "Tutsi, called ==the enemy== on the radio",
+              "Blamed as ==helpers of the invading army==",
               "War since 1990; a ==peace deal== they would not accept"
             ],
             "state": "now"
@@ -1068,7 +1068,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
     {
       "kind": "frame-subtitle",
       "eyebrow": "",
-      "title": "Extremists used power to destroy peoples. The world named the crime. Naming it did not stop it.",
+      "title": "Extremists used power against whole peoples. The world named the crime. Naming it did not stop it.",
       "subtitle": "Next: you have seen what caused the wars, and what caused the atrocities. Which causes of global conflict mattered most?",
       "kc": "Unit 7: Learning Objective H",
       "template": {

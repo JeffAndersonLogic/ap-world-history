@@ -12,7 +12,7 @@
  * Story: docs/TOPIC-7-8-STORY-DRAFT.md, approval delegated to the independent
  * reviewer loop (Jeff's standing rule of 2026-10-12). First & 10 "A Crime
  * Without a Name" is written from the same story, and this deck retells it.
- * Wall version: Extremists used power to destroy peoples. The world named the
+ * Wall version: Extremists used power against whole peoples. The world named the
  * crime. Naming it did not stop it.
  * Retelling slide: the case chart, five rows (phase 'retell').
  *
@@ -43,8 +43,8 @@ const ROWS = {
   armenians: { name: 'Armenians', note: '1915', cells: ['==Young Turks==, Ottoman Empire', 'Christians, in the way of a ==Turkish nation==', 'World war; ==blamed for a defeat==, January 1915'] },
   ukraine: { name: 'Ukraine', note: '1932 to 1933', cells: ['==Stalin== and the Soviet Communists', 'Peasants who fought back; ==fear of a separate Ukraine==. Still argued', '==Grain== wanted for cities and factories'] },
   holocaust: { name: 'Holocaust', note: '1933 to 1945', cells: ['==Hitler== and the Nazis', 'A ==false idea of race==: Jews as the enemy inside', '==War==: conquest puts millions of Jews under Nazi rule'] },
-  cambodia: { name: 'Cambodia', note: '1975 to 1979', cells: ['The ==Khmer Rouge==', 'City people, teachers, monks; ==Vietnamese and Cham==', 'They had just ==won a civil war==, and wanted a new society at once'] },
-  rwanda: { name: 'Rwanda', note: '1994', cells: ['==Hutu extremists== in the government', 'Tutsi, called ==the enemy== on the radio', 'War since 1990; a ==peace deal== they would not accept'] }
+  cambodia: { name: 'Cambodia', note: '1975 to 1979', cells: ['The ==Khmer Rouge==', 'Did not fit a ==nation of farmers==: city people, monks, Vietnamese, Cham', 'They had just ==won a civil war==, and wanted a new society at once'] },
+  rwanda: { name: 'Rwanda', note: '1994', cells: ['==Hutu extremists== in the government', 'Blamed as ==helpers of the invading army==', 'War since 1990; a ==peace deal== they would not accept'] }
 };
 const ORDER = ['armenians', 'ukraine', 'holocaust', 'cambodia', 'rwanda'];
 const chart = (done, now) => ({
@@ -57,10 +57,10 @@ window.BEHISTORICAL_TEACHING = {
     topic: '7.8',
     minutes: 90,
     title: 'Mass Atrocities After 1900',
-    subtitle: 'Extremists used power to destroy peoples. The world named the crime. Naming it did not stop it.',
+    subtitle: 'Extremists used power against whole peoples. The world named the crime. Naming it did not stop it.',
     essentialQuestion: 'Why did mass atrocities happen after 1900, and what followed from them?',
     apFocus: 'Causation, with Making Connections 5.B',
-    endTarget: 'Students can explain why extremist groups in power set out to destroy particular groups of people, with a different reason and a different moment for each case (the Armenians, Ukraine, the Holocaust, Cambodia, Rwanda). They can explain the consequences: the dead and the survivors, the word genocide, the Convention of 1948 and the courts. They can explain how one development is connected to another.'
+    endTarget: 'Students can explain why extremist groups in power attacked particular groups of people, with a different reason and a different moment for each case (the Armenians, Ukraine, the Holocaust, Cambodia, Rwanda). They can explain the consequences: the dead and the survivors, the word genocide, the Convention of 1948 and the courts. They can explain how one development is connected to another.'
   },
 
   priorities: {
@@ -183,7 +183,7 @@ window.BEHISTORICAL_TEACHING = {
   slides: [
     {
       phase: 'preflight', kind: 'question', eyebrow: 'Teacher Preflight',
-      title: 'Extremists used power to destroy peoples. The world named the crime. Naming it did not stop it.',
+      title: 'Extremists used power against whole peoples. The world named the crime. Naming it did not stop it.',
       subtitle: 'Causation, with Making Connections 5.B. One learning objective, one Key Concept, five cases.',
       notes: {
         minutes: 2,
@@ -216,7 +216,7 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'No notes. Take fast answers and do not reteach.',
           'Accept: bombing of cities, hunger, forced labor or occupation (7.7); land, animals and grain, then a famine that killed at least 5 million people (7.4); many peoples and religions (7.1).',
-          'All three return in section II. Then tell students plainly that today is about people who were killed because of the group they belonged to, and that they may step out if they need to.'
+          '7.1 and 7.4 return in section II, and 7.7 returns in section III. Then tell students plainly that today is about people who were killed because of the group they belonged to, and that they may step out if they need to.'
         ],
         ask: 'Why might a government with many peoples decide that one of them is a problem?',
         listenFor: 'An idea that the nation should be only one people. Keep it for section II.',
@@ -379,7 +379,7 @@ window.BEHISTORICAL_TEACHING = {
     {
       phase: 'orphans', kind: 'story-scene', eyebrow: 'II · Before the Law · What Followed', kc: KC,
       title: 'The children who lived.',
-      footer: 'Turkey\'s position is a **government\'s** position. It is not half of the historians.',
+      footer: 'That is what Turkey\'s **government** says. It does **not** mean historians are split in half.',
       template: {
         side: 'left',
         caption: 'They stand so that they spell "America we thank you." Alexandropol, now Gyumri, Armenia',
@@ -460,7 +460,7 @@ window.BEHISTORICAL_TEACHING = {
         left: { tag: 'Some historians', name: 'Break the peasants', text: 'Famine struck **other regions** too. Stalin wanted grain and an end to resistance.' },
         right: { tag: 'Other historians', name: 'Destroy a people', text: 'The border was closed around **Ukraine**, and its writers and teachers were arrested.' },
         claimLabel: 'Why it matters',
-        claim: 'To call something genocide, you must show that leaders **meant** to destroy a group.'
+        claim: 'Genocide means leaders **meant** to destroy a group. Ukraine\'s parliament said yes in 2006. Historians still argue.'
       },
       notes: {
         minutes: 2,
@@ -794,16 +794,16 @@ window.BEHISTORICAL_TEACHING = {
       template: {
         beats: [
           { label: 'Before 1975', text: 'A **high school** in Phnom Penh, Cambodia\'s capital.' },
-          { label: '1975 to 1979', text: 'A secret prison called **S-21**. A court counted **11,742** prisoners killed, at the least.' },
+          { label: '1975 to 1979', text: 'A secret prison called **S-21**. A court found that at least **12,272** prisoners died.' },
           { label: 'A saying survivors remember', key: true, text: '"To keep you is no gain; to lose you is **no loss**."' }
         ]
       },
       notes: {
         minutes: 1,
-        keys: ['A modern photograph, 2009', 'Now a museum: a consequence', '11,742 at the least; perhaps 17,000', 'A remembered saying, not a written order'],
+        keys: ['A modern photograph, 2009', 'Now a museum: a consequence', 'At least 12,272 deaths; two verdicts', 'A remembered saying, not a written order'],
         land: [
           'The photograph is from 2009. The buildings are now the Tuol Sleng Genocide Museum.',
-          'The Holocaust museum in Washington says between 14,000 and 17,000 people were held there and only 12 are believed to have survived. A court in Cambodia counted 11,742 killed, at the very least. The Khmer Rouge\'s own members were among them.',
+          'The Holocaust museum in Washington says between 14,000 and 17,000 people were held there and only 12 are believed to have survived. The court in Cambodia found at least 12,272 dead in 2010, when it tried the prison\'s commander, and at least 11,742 in 2018, in a different case. Both are minimums. The Khmer Rouge\'s own members were among them.',
           'The saying was remembered by many survivors. The wording varies from one to another.'
         ],
         ask: 'What does the saying tell you about how the leaders saw people?',
@@ -819,7 +819,7 @@ window.BEHISTORICAL_TEACHING = {
           { label: '1930s', text: 'Belgium puts each person\'s group on an **identity card**.' },
           { label: '1990', text: 'An army of **Tutsi exiles** attacks. War begins.' },
           { label: '1993', text: 'A **peace deal** says power will be shared.' },
-          { label: 'The extremists', key: true, text: 'Hutu extremists reject it. A radio station calls Tutsi **the enemy**.' }
+          { label: 'The extremists', key: true, text: 'They reject it. They say **every Tutsi** secretly helps the invading army.' }
         ],
         links: ['later', 'then', 'but']
       },
@@ -829,7 +829,8 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'Under Belgian rule only Tutsi could be officials. Around independence Belgium switched its support to Hutu leaders. From 1959 thousands of Tutsi were killed and hundreds of thousands left the country.',
           'In October 1990 the Rwandan Patriotic Front, led by Tutsi exiles, attacked from Uganda. The peace deal was signed in August 1993.',
-          'Extremists near the president were already preparing. A private radio station, RTLM, went on the air that summer.'
+          'Extremists near the president were already preparing. A private radio station, RTLM, went on the air that summer.',
+          'Why this group? From the first weeks of the war leaders called Tutsi "accomplices" of the invaders. The minister of justice used the word, ibyitso, in 1990. It was a lie about ordinary neighbors.'
         ],
         ask: 'Which box is the oldest cause, and which is the newest?',
         listenFor: 'The identity card; the peace deal that extremists would not accept.'
@@ -840,7 +841,7 @@ window.BEHISTORICAL_TEACHING = {
       title: 'A warning, and what the world did.',
       template: {
         messages: [
-          { date: '11 January 1994', from: 'General Dallaire, UN force', to: 'New York', quoted: true, key: true, text: '... he has been ordered to register all Tutsi in Kigali. He suspects it is for their extermination.', effect: 'Dallaire asks to seize **hidden weapons**. ("He" is an informer in the militia.)' },
+          { date: '11 January 1994', from: 'General Dallaire, UN force', to: 'New York', quoted: true, key: true, text: '... he has been ordered to register all Tutsi in Kigali. He suspects it is for their extermination.', effect: 'Dallaire says he will seize **hidden weapons**. ("He" is an informer in the militia.)' },
           { date: 'The answer', from: 'UN headquarters', to: 'Dallaire', text: 'His orders **do not allow** it.', effect: 'The weapons stay where they are.' },
           { date: '6 April', from: 'Kigali', to: 'the world', text: 'The president\'s plane is **shot down**. Extremists take over.', effect: 'The killing of Tutsi begins within hours.' },
           { date: '21 April', from: 'UN Security Council', to: 'Rwanda', text: 'Votes to cut the force to about **270**.', effect: 'The promise to **prevent** is not kept.' }
@@ -851,7 +852,7 @@ window.BEHISTORICAL_TEACHING = {
         minutes: 2,
         keys: ['Dallaire: Canadian, led the UN force', '"He" is the informer', 'Who shot the plane: not settled', 'About 540 soldiers stayed anyway'],
         land: [
-          'Roméo Dallaire, a Canadian general, led a small United Nations force that was there to watch over the peace deal. An informer told him about hidden weapons and lists of Tutsi. He asked to act. New York said no: it was outside his orders.',
+          'Roméo Dallaire, a Canadian general, led a small United Nations force that was there to watch over the peace deal. An informer told him about hidden weapons and lists of Tutsi. He told New York that he meant to act within 36 hours. New York told him not to: it was outside his orders. He also wrote that he had some doubts about the informer and could not rule out a trap.',
           'It is still not settled who shot down the plane. What is known is that extremists used it. They murdered the prime minister and other leaders who wanted peace, and took over the government.',
           'The vote on 21 April cut the force to 270. About 540 soldiers stayed.'
         ],
@@ -940,7 +941,7 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'This is the slide the lesson drives toward. Check rows 4 and 5, then hide it and have pairs rebuild the chart from memory.',
           'One partner says a causation sentence from one row: "... attacked ... because ..., and it happened then because ..." The other says a connection sentence from two rows: "... is connected to ... because ..."',
-          'Correct the myths here. Same causes every time? Read down the columns. Only the first column repeats an idea: extremists held power.'
+          'Correct the myths here. Same causes every time? Read down the columns. Extremists held power in every row. War comes back in three rows, but it does a different job in each.'
         ],
         ask: 'What is the one thing true of every row?',
         listenFor: 'An extremist group held power and chose a group to destroy or break.'
@@ -974,7 +975,7 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       phase: 'close', kind: 'frame-subtitle', kc: LO,
-      title: 'Extremists used power to destroy peoples. The world named the crime. Naming it did not stop it.',
+      title: 'Extremists used power against whole peoples. The world named the crime. Naming it did not stop it.',
       subtitle: 'Next: you have seen what caused the wars, and what caused the atrocities. Which causes of global conflict mattered most?',
       notes: {
         minutes: 2,
@@ -985,7 +986,7 @@ window.BEHISTORICAL_TEACHING = {
           'Leave the 7.9 question open.'
         ],
         ask: 'What is the one-sentence answer to Topic 7.8?',
-        listenFor: 'Extremist groups in power tried to destroy groups they called enemies, for different reasons, and the world answered with a word, a law and, much later, courts.'
+        listenFor: 'Extremist groups in power attacked whole groups they called enemies, for different reasons, and the world answered with a word, a law and, much later, courts.'
       }
     }
   ]

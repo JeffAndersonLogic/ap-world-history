@@ -1682,7 +1682,7 @@ module.exports = {
       "Making Connections"
     ],
     "supportCards": {
-      "beforeYouRead": "<strong>Extremist groups took power &rarr; they set out to destroy groups of people they called enemies, each for its own reasons &rarr; the world gave the crime a name and a law &rarr; it happened again, but now the guilty could be put on trial.</strong>",
+      "beforeYouRead": "<strong>Extremist groups took power &rarr; they attacked groups of people they called enemies, each for its own reasons &rarr; the world gave the crime a name and a law &rarr; it happened again, but now the guilty could be put on trial.</strong>",
       "readingTarget": "Why did mass atrocities happen after 1900, and what followed from them?"
     },
     "vocabulary": [
@@ -1766,7 +1766,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "Why then? Stalin wanted grain to feed the cities and pay for factories. He also feared peasants who fought back, and a Ukraine that might want to be its own nation. Historians agree that the government's own policies caused the famine. They disagree about what it meant to do: break the peasants, or destroy Ukrainians as a people."
+            "html": "Why then? Stalin wanted grain to feed the cities and pay for factories. He also feared peasants who fought back, and a Ukraine that might want to be its own nation. Historians agree that the government's own policies caused the famine. They disagree about what it meant to do: break the peasants, or destroy Ukrainians as a people. The Soviet government said that there was no famine, and for more than fifty years families spoke of it only in private. Nobody who gave the orders ever stood trial for it."
           }
         ],
         "callout": {
@@ -1850,7 +1850,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "In Rwanda, Hutu and <span class=\"kt\">Tutsi</span> spoke one language and lived as neighbors. In colonial times Belgium had favored the Tutsi, and had put each person's group on an identity card. After independence, Hutu politicians ruled. In 1990 an army of Tutsi who had lived in exile attacked, and a war began. In 1993 a peace deal said that power would be shared. Hutu extremists near the president would not accept it. A radio station told its listeners that the Tutsi were the enemy."
+            "html": "In Rwanda, Hutu and <span class=\"kt\">Tutsi</span> spoke one language and lived as neighbors. In colonial times Belgium had favored the Tutsi, and had put each person's group on an identity card. After independence, Hutu politicians ruled. In 1990 an army of Tutsi who had lived in exile attacked, and a war began. In 1993 a peace deal said that power would be shared. Hutu extremists near the president would not accept it. They needed an enemy, so they told a lie: that every Tutsi, even a neighbor, was secretly helping the invading army. A radio station repeated it day after day."
           },
           {
             "type": "p",
@@ -1886,7 +1886,7 @@ module.exports = {
         }
       }
     ],
-    "takeaway": "After 1900 <strong>extremist groups in power</strong> tried to destroy groups of people they called enemies. The reasons were different. <strong>Armenians</strong> were blamed for a defeat by leaders who wanted a Turkish nation. In <strong>Ukraine</strong> Stalin's government took the grain and closed the way out, and historians still argue about what it intended. In the <strong>Holocaust</strong> the Nazis murdered six million Jews, beginning with lies and laws and ending in mass murder during the war. Raphael Lemkin gave the crime a name, <strong>genocide</strong>, and in 1948 the <strong>Genocide Convention</strong> promised to prevent it and punish it. It was not prevented in <strong>Cambodia</strong> or <strong>Rwanda</strong>. But in 1998 an international court found a man guilty of it for the first time, and other verdicts followed.",
+    "takeaway": "After 1900 <strong>extremist groups in power</strong> attacked whole groups of people they called enemies, and in several cases set out to destroy them. The reasons were different. <strong>Armenians</strong> were blamed for a defeat by leaders who wanted a Turkish nation. In <strong>Ukraine</strong> Stalin's government took the grain and closed the way out, and historians still argue about what it intended. In the <strong>Holocaust</strong> the Nazis murdered six million Jews, beginning with lies and laws and ending in mass murder during the war. Raphael Lemkin gave the crime a name, <strong>genocide</strong>, and in 1948 the <strong>Genocide Convention</strong> promised to prevent it and punish it. It was not prevented in <strong>Cambodia</strong> or <strong>Rwanda</strong>. But in 1998 an international court found a man guilty of it for the first time, and other verdicts followed.",
     "checkBadge": "Check Your Thinking",
     "checkTitle": "Three Questions, One Thread",
     "questions": [

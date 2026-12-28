@@ -29,7 +29,7 @@ window.BEHISTORICAL_LESSON = {
     unit: "Unit 7: Global Conflict",
     topic: "Topic 7.8",
     title: "Mass Atrocities After 1900",
-    subtitle: "Extremist groups took power and set out to destroy groups of people they called enemies: why it happened to these people, why it happened then, and what survivors and the world did next",
+    subtitle: "Extremist groups took power and attacked whole groups of people they called enemies: why it happened to these people, why it happened then, and what survivors and the world did next",
     feedbackToolUrl: "https://student.magicschool.ai/s/login?joinCode=czwb9Q",
     canvasSubmissionNote: "Organize your thinking here, submit your final work in Canvas."
   },
@@ -134,7 +134,8 @@ window.BEHISTORICAL_LESSON = {
           "In Topic 7.4 Stalin's government took over the farms, and a famine killed at least 5 million people across the Soviet Union. About **3.5 to 3.9 million** of them died in **Ukraine**. Kazakhstan lost an even larger share of its people.",
           "Villages were told to hand over more grain than they could spare. A village that fell short could go on a **blacklist**, and no goods could reach it. In **January 1933** an order signed by Stalin stopped peasants from leaving Ukraine to look for food.",
           "**Why then?** Stalin wanted grain for the cities and the factories. He also feared peasants who fought back, and a Ukraine that might want to be its own nation. Police arrested thousands of Ukrainian writers, teachers and church leaders.",
-          "Historians agree that the government's own policies caused the famine. They disagree about its **intent**: to break the peasants, or to destroy Ukrainians as a people. Ukraine calls the famine the **Holodomor**, which means death by hunger."
+          "Historians agree that the government's own policies caused the famine. They disagree about its **intent**: to break the peasants, or to destroy Ukrainians as a people. Ukraine calls the famine the **Holodomor**, which means death by hunger.",
+          "**What followed?** The Soviet government said that there was no famine, and for more than fifty years families spoke of it only in private. Nobody who gave the orders ever stood trial for it."
         ],
         image: {
           title: "A memorial in Kyiv",
@@ -192,7 +193,8 @@ window.BEHISTORICAL_LESSON = {
         title: "V. After the Law: Rwanda, 1994",
         bullets: [
           "Hutu and **Tutsi** spoke one language and lived as neighbors. It was not an ancient hatred. When Belgium ruled Rwanda it favored the Tutsi, and in the 1930s it put each person's group on an **identity card**.",
-          "**Why then?** In 1990 an army of Tutsi exiles attacked, and a war began. In 1993 a peace deal said that power would be shared. **Hutu extremists** would not accept it. A private radio station called the Tutsi the enemy.",
+          "**Why then?** In 1990 an army of Tutsi exiles attacked, and a war began. In 1993 a peace deal said that power would be shared. **Hutu extremists** would not accept it.",
+          "**Why this group?** The extremists said that every Tutsi, even a neighbor, was secretly helping the invading army. It was a lie. A private radio station repeated it.",
           "In **January 1994** the general of a small UN force warned that a mass killing was being planned. He was told that his orders did not let him act. In April the president's plane was shot down, and extremists took over the government.",
           "In about a hundred days soldiers, militias and many ordinary people murdered Tutsi, and Hutu who stood against the killing: at least **500,000** people, and many estimates are 800,000 or more. The UN voted to make its force smaller. The killing ended when the army led by Tutsi won the war. That army killed civilians too."
         ],
@@ -226,7 +228,7 @@ window.BEHISTORICAL_LESSON = {
     sourceUrl: "../assets/images/instructional-maps/topic-7-8.svg",
     caption: "A BeHistorical instructional map: the five cases in this lesson, before and after the Genocide Convention of December 1948, and four courts. Shaded regions are approximate, not borders. The Nazis murdered Jews from nearly all of occupied Europe.",
     intro: "Two colors divide the map at one date: December 1948, when the United Nations passed a law against genocide. The dots are courts where leaders were tried.",
-    prompt: "First, look at the two colors. What does the second color tell you about what the law of 1948 did not do? Then look at the four dots, and use the map key to match courts to cases. Which two cases have no court on this map? What might it mean for survivors when almost nobody is punished?",
+    prompt: "First, look at the two colors. What does the second color tell you about what the law of 1948 did not do? Then look at the four dots, and use the map key to match three of the courts to a case. Which two cases have no court on this map? What might it mean for survivors when almost nobody is punished?",
     notes: [
       "**Green** marks cases before the Genocide Convention. **Purple** marks cases after it.",
       "**Nuremberg**: Nazi leaders on trial, 1945 to 1946. **Arusha**, in Tanzania: the UN court for Rwanda, which gave its first verdict in 1998. **Phnom Penh**: two old Khmer Rouge leaders found guilty of genocide in 2018. **The Hague**: the International Criminal Court, from 2002.",

@@ -1843,7 +1843,7 @@ module.exports = [
     highlights: [
       { zone: [40.5, 38.6, 5.5, 2.8], label: 'ARMENIANS, 1915', labelSide: 'right', tone: 'sage', legend: 'Before the Genocide Convention of December 1948' },
       { zone: [33, 49.4, 6, 3], label: 'UKRAINE, 1932-33', labelSide: 'right', tone: 'sage', legend: 'Before the Genocide Convention of December 1948' },
-      { zone: [16.5, 52.4, 9, 4.6], label: 'THE HOLOCAUST, 1941 TO 1945', labelSide: 'above', tone: 'sage', legend: 'Before the Genocide Convention of December 1948' },
+      { zone: [16.5, 52.4, 9, 4.6], label: 'THE HOLOCAUST, 1933 TO 1945', labelSide: 'above', tone: 'sage', legend: 'Before the Genocide Convention of December 1948' },
       { zone: [105, 12.6, 3.4, 3], label: 'CAMBODIA, 1975-79', labelSide: 'above', tone: 'plum', legend: 'After the Convention' },
       { zone: [29.9, -1.9, 2.6, 2.6], label: 'RWANDA, 1994', labelSide: 'above', tone: 'plum', legend: 'After the Convention' }
     ],

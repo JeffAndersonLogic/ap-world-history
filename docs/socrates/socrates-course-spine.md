@@ -1259,7 +1259,7 @@ Strong answer checklist: Name specific new technology and tactics: the atomic bo
 
 ## 7.8 Mass Atrocities After 1900
 
-**Where this sits.** Unit 7: Global Conflict, c. 1900 to the present. Extremist groups took power and set out to destroy groups of people they called enemies: why it happened to these people, why it happened then, and what survivors and the world did next
+**Where this sits.** Unit 7: Global Conflict, c. 1900 to the present. Extremist groups took power and attacked whole groups of people they called enemies: why it happened to these people, why it happened then, and what survivors and the world did next
 
 **College Board key concepts.**
 - Unit 7: Learning Objective H (Learning Objective): Explain the various causes and consequences of mass atrocities in the period from 1900 to the present.

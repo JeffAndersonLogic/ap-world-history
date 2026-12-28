@@ -67,7 +67,7 @@ Relations of the United States*; HREC is the Holodomor Research and Education Co
 | Vietnam's army drove the Khmer Rouge from the capital by 7 January 1979 | SD, F10, LD, DR, Deck | ECCC timeline | VERIFIED |
 | For more than ten years after 1979 Cambodia's UN seat stayed with the Khmer Rouge, from 1982 in a coalition | DR, Deck notes | UN Peacekeeping, UNAMIC background; Berkeley law article | VERIFIED |
 | 2018: Nuon Chea guilty of genocide against the Vietnamese and the Cham, Khieu Samphan against the Vietnamese; the killing of Khmer was judged as crimes against humanity | SD, F10, LD, DR, Deck, MA | ECCC summary; appeal judgment, 22 September 2022, affirmed Khieu Samphan's conviction | VERIFIED |
-| S-21: 14,000 to 17,000 people held, 12 believed to have survived; at least 11,742 killed | DR, Deck | USHMM (held, survived); ECCC: "at the very least, 11,742 prisoners were executed". The earlier "perhaps 18,000" was dropped: the prosecutors' 2016 filing gives 16,707 | NARROWED |
+| S-21: 14,000 to 17,000 people held, 12 believed to have survived; at least 12,272 killed (Case 001, 2010), at least 11,742 (Case 002/02, 2018) | DR, Deck | USHMM (held, survived); ECCC Case 001 Judgement, 26 July 2010: "no fewer than 12,272 victims"; Case 002/02: "at the very least, 11,742 prisoners were executed". The earlier "perhaps 18,000" was dropped: the prosecutors' 2016 filing gives 16,707 | NARROWED |
 | Rwanda: Belgian rule favored Tutsi and put everyone's group on an identity card in the 1930s | SD, F10, LD, DR, Deck, MA | HRW, *Leave None to Tell the Story*: "The system was put into effect in the 1930s"; "they decreed that Tutsi alone should be officials". "Ancient tribal hatreds" is rejected by the same source and never printed | VERIFIED |
 | War from October 1990; a peace deal to share power, August 1993; extremists would not accept it | SD, F10, LD, DR, Deck, MA | UN outreach page; HRW: the President's circle "was preparing the organization and logistics to attack the minority" during 1993 | VERIFIED |
 | RTLM, a private radio station, called Tutsi the enemy, from the summer of 1993 | SD, F10, LD, DR, Deck, MA | ICTR media judgment summary (July 1993); HRW says August. The old page said "state radio" | NARROWED |
@@ -87,7 +87,7 @@ Relations of the United States*; HREC is the Holodomor Research and Education Co
 | More than 250,000 Jewish survivors in displaced persons camps and cities, 1945 to 1952 | LD, DR, Deck | USHMM, "Displaced Persons" | VERIFIED |
 | Oneg Shabbat archive: collected in the Warsaw ghetto, buried in metal boxes and milk cans; one can dug up in December 1950 | SD, F10, RC, DR, Deck | USHMM, "The Oneg Shabbat Archive" | VERIFIED |
 | S-21 had been a high school (Tuol Svay Prey) in Phnom Penh | LD, Deck | Tuol Sleng Genocide Museum: "Tuol Sleng Primary School and Tuol Svay Prey High School"; USHMM: "housed in a former school" | VERIFIED |
-| S-21: "a court counted 11,742 prisoners killed, at the least" | Deck | ECCC: "at the very least, 11,742 prisoners were executed". Replaces "at least 12,000", which rounded a minimum upward | NARROWED |
+| S-21, earlier wording: "a court counted 11,742 prisoners killed, at the least" (now "at least 12,272", see pass 3) | Deck | ECCC: "at the very least, 11,742 prisoners were executed". Replaces "at least 12,000", which rounded a minimum upward | NARROWED |
 | Warsaw before the war: more than 350,000 Jews, about 30 percent of the city; the Great Synagogue blown up 16 May 1943 | LD, Deck | USHMM, "Warsaw" | VERIFIED |
 | Proxmire: 11 January 1967; more than 3,000 speeches; "national shame"; Senate vote 19 February 1986; US joined 1988 | RC (BeSurreal) | US Senate, "William Proxmire and the Genocide Treaty"; USHMM gives 3,211 speeches, so "more than 3,000" is printed | VERIFIED |
 | Akayesu judgment: "the systematic checking of identity cards ..."; "with the specific intent to destroy the Tutsi group, as such" | RC, DR | ICTR-96-4-T, 2 September 1998, text at the University of Minnesota Human Rights Library | VERIFIED |
@@ -102,6 +102,11 @@ Relations of the United States*; HREC is the Holodomor Research and Education Co
 | Heimler's History video for 7.8 is the video linked | LD | YouTube oEmbed: "Mass Atrocities in the 20th Century [AP World History Review, Unit 7 Topic 8]" | VERIFIED |
 | Lemkin's question came when he read that the prisoners held on Malta were being freed; then he tells of the Berlin trial | F10, LD, DR, Deck notes, SD | Lemkin, *Totally Unofficial* (ed. Frieze), pp. 18 to 19: "one day I read in the newspapers that all Turkish war criminals were to be released. I was shocked. A nation was killed and the guilty persons were set free. Why is a man punished ..." | NARROWED (it had been tied only to the Berlin trial) |
 | Britain held more than 100 Ottoman officials and officers on Malta, tried none, and freed the last in 1921 in exchange for British prisoners | F10, DR, SD | Lemkin: "some 150"; the list of Malta exiles names more than 130 people and the exchange for British prisoners | VERIFIED |
+| Rwanda, why this group: leaders called every Tutsi a helper of the invading army | F10, LD, DR, Deck, SD | HRW, *Leave None to Tell the Story*: the minister of justice "declared that the Tutsi were ibyitso, 'accomplices' of the invaders" | VERIFIED |
+| Ukraine, what followed: the Soviet government denied the famine; families spoke of it in private for more than fifty years; nobody who gave the orders stood trial | F10, LD, DR | Denial and the late opening of records are standard in the sources above; a Kyiv court ruled in 2010 on leaders who were already dead, so "no court" is not said | VERIFIED |
+| Cambodia, August 1979: Pol Pot and Ieng Sary convicted of genocide while absent | DR | International Crimes Database: "convicted Pol Pot and Ieng Sary of genocide ... the trials were held without the presence of the accused" | VERIFIED |
+| Dallaire planned to seize weapons "within the next 36 hours" and had some doubts about the informer | RC, DR, Deck | Cable, paragraphs 9 and 11, both pages, National Security Archive | VERIFIED |
+| The radio director's genocide conviction was reversed in 2007; the conviction for public incitement stood | DR | ICTR Appeals Chamber summary, 28 November 2007 | VERIFIED |
 
 ## Review findings
 
@@ -143,3 +148,20 @@ Two unsettled items were narrowed as well: "more than 18,000" at S-21 was remove
 filing says 16,707; USHMM says 14,000 to 17,000), and "most Jews lost their jobs in government" is now "many".
 
 Trend: 17 findings in pass 1, 12 in pass 2, and nothing in pass 2 changed the story.
+
+### Pass 3 (28 December 2026), two fresh reviewers
+
+**Page truth, readability, CED: 8 findings, 8 supported and fixed.** Rwanda never answered "why this group?"
+(the largest finding of the pass: leaders said that every Tutsi helped the invading army); the Cambodia chart
+cell said who and not why; nothing on the required pages said what followed in Ukraine; the topic's summary
+lines stated intent as settled for all five cases; a note said war does not repeat in the chart; the Turkey
+footer was hard to read; a note sent 7.7 to the wrong section; the map prompt asked for a match that The Hague
+cannot give.
+
+**History: 6 findings, 6 supported and fixed.** The summary lines on intent (the same finding as above);
+the Phnom Penh trial of August 1979 was left out; Dallaire announced a raid and did not ask for one; the radio
+director's genocide conviction was reversed on appeal; the map dated the Holocaust from 1941; the court had
+already found a higher minimum for S-21.
+
+Trend: 17, 12, then 14 findings. Three full passes found defects, so the safety valve applies: one targeted
+fourth pass by a fresh history reviewer on the surfaces pass 3 changed, then the loop stops.

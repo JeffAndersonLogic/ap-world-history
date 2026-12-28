@@ -225,7 +225,7 @@
         '"... HAS TRAINED 1700 MEN IN RGF MILITARY CAMPS OUTSIDE THE CAPITAL."',
         '"SINCE UNAMIR MANDATE HE HAS BEEN ORDERED TO REGISTER ALL TUTSI IN KIGALI. HE SUSPECTS IT IS FOR THEIR EXTERMINATION."'
       ],
-      caption: 'From a cable by General Roméo Dallaire of Canada, who led the UN force in Rwanda, to UN headquarters in New York. The first passage is about a militia called the Interahamwe. "RGF" is the Rwandan government\'s army. "He" is an informer who trained the militia. "UNAMIR" was the UN force. Dallaire asked to seize hidden weapons. He was told that his orders did not allow it. National Security Archive, Washington.',
+      caption: 'From a cable by General Roméo Dallaire of Canada, who led the UN force in Rwanda, to UN headquarters in New York. The first passage is about a militia called the Interahamwe. "RGF" is the Rwandan government\'s army. "He" is an informer who trained the militia. "UNAMIR" was the UN force. Dallaire told New York that he planned to seize hidden weapons within 36 hours. He was told that his orders did not allow it. National Security Archive, Washington.',
       prompt: 'NOTICE where the men were trained, and the word "register." Rwandans already carried identity cards that named their group. INFER why someone would also want a list. If you had read this cable in New York in January 1994, what would you have wanted to check? What does the cable make harder for anyone to say afterward?'
     },
     {

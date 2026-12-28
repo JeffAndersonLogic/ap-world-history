@@ -14391,7 +14391,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "01",
           "module": "Map & Geography Check",
           "label": "Module 01, Map & Geography Check",
-          "prompt": "First, look at the two colors. What does the second color tell you about what the law of 1948 did not do? Then look at the four dots, and use the map key to match courts to cases. Which two cases have no court on this map? What might it mean for survivors when almost nobody is punished?",
+          "prompt": "First, look at the two colors. What does the second color tell you about what the law of 1948 did not do? Then look at the four dots, and use the map key to match three of the courts to a case. Which two cases have no court on this map? What might it mean for survivors when almost nobody is punished?",
           "skill": "",
           "skills": [],
           "skillRaw": "",

@@ -144,8 +144,8 @@ ended it in January 1979.
 **Rwanda, 1994.** Hutu and Tutsi in Rwanda spoke one language and lived as neighbors. Belgian rulers had favored
 the Tutsi and in the 1930s put everyone's group on an identity card. After 1959 Hutu politicians ruled and many
 Tutsi fled. In 1990 an army of Tutsi exiles attacked, and a war began. In 1993 a peace deal said that power would
-be shared. Hutu extremists around the president did not want to share it. A radio station told listeners that
-Tutsi were the enemy. In January 1994 the general who led a small UN force warned that the killing was being
+be shared. Hutu extremists around the president did not want to share it. They told a lie: that every Tutsi, even
+a neighbor, was secretly helping the invading army. A radio station repeated it. In January 1994 the general who led a small UN force warned that the killing was being
 planned. The UN told him that his orders did not allow him to act. In April the president's plane was shot down,
 and the extremists took over the government. For about a hundred days soldiers, militias and many ordinary
 people killed Tutsi, and Hutu who stood against it. The dead numbered at least 500,000, and many estimates are
@@ -167,11 +167,11 @@ a law, and courts that came late.
 
 ## 4. The spine
 
-**Extremist groups took power and set out to destroy groups of people they called enemies, each for its own
+**Extremist groups took power and attacked groups of people they called enemies, in several cases to destroy them, each for its own
 reasons. The world answered with a word and a law. The law did not stop it from happening again, but it made it
 possible to put the guilty on trial.**
 
-Wall version: **Extremists used power to destroy peoples. The world named the crime. Naming it did not stop it.**
+Wall version: **Extremists used power against whole peoples. The world named the crime. Naming it did not stop it.**
 
 Two questions carry the causes: **Why this group? Why then?** One thread carries the consequences and the skill:
 the Armenians, Lemkin's question, the word, the Convention, the courts.
