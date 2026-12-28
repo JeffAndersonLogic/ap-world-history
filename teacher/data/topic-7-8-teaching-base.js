@@ -267,7 +267,7 @@ window.BEHISTORICAL_TEACHING = {
     {
       phase: 'first10', kind: 'action', eyebrow: 'Module 02 · First & 10',
       title: 'Read for two questions: why this group, and why then?',
-      subtitle: 'Fill in your chart as you read. Take your time with this one.',
+      subtitle: 'Draw a chart: five cases down the side. Across the top: Who held power? Why this group? Why then?',
       action: { label: 'Open First & 10', url: '../unit-7/first-and-10-topic-7-8-mass-atrocities-capture.html' },
       notes: {
         minutes: 13,
@@ -299,7 +299,7 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'Talaat was one of the three most powerful men in the Ottoman government during World War I. After the defeat he escaped to Germany. In July 1919 a court in Constantinople sentenced him to death in his absence.',
           'Tehlirian shot him in Berlin on 15 March 1921 and was tried in June. The jury found him not guilty.',
-          'The point is not that the shooting was right. It is that no court anywhere had been able to hold a leader responsible for what his government did to its own people.'
+          'The point is not that the shooting was right. It is that an Ottoman court had sentenced Talaat, but could not carry out the sentence, and no law between countries named what his government did.'
         ],
         ask: 'What was missing in 1921?',
         listenFor: 'A law, or a court, that could reach a leader for killing his own people.'
@@ -319,7 +319,8 @@ window.BEHISTORICAL_TEACHING = {
         keys: ['Polish Jewish law student, 1920s', 'Remember this question all day', 'Two causal questions for each case', 'Why this group? Why then?'],
         land: [
           'Raphael Lemkin was a Polish Jew studying law in the 1920s. He wrote his life story near the end of his life, and it was published long after his death. So this is a memory, and the footer says so.',
-          'The answer the law gave in 1921 was that a government could do as it liked with people under its own rule.',
+          'In the book the question comes when he reads that Britain has freed the Ottoman suspects it was holding on the island of Malta. Then he tells the story of the Berlin trial, which made the question sharper.',
+          'The answer Lemkin remembers getting was that a government could do as it liked with people under its own rule. No law between countries said otherwise.',
           'Now give students the two questions for every case. Why this group: what did the people in power say was wrong with them? Why then: what was happening that gave the leaders their chance?'
         ],
         ask: 'Why did the law have no answer?',
@@ -433,7 +434,7 @@ window.BEHISTORICAL_TEACHING = {
         clauses: [
           { n: '', text: '... the mass flight of peasants "for bread" ...', note: 'They know people are leaving **to find food**.' },
           { n: '', text: '... organized by enemies of Soviet rule ...', note: 'Hunger is called a **plot**.' },
-          { n: 'Second.', text: '... to prevent the mass flight of peasants from Ukraine to other regions ...', note: 'The way out is **closed**.', key: true }
+          { n: '', text: '... to prevent the mass flight of peasants from Ukraine to other regions ...', note: 'The way out is **closed**.', key: true }
         ],
         missing: { text: 'The parts we have never say that people are starving.', note: 'A document can hide something by **not saying it**.' },
         source: 'Holodomor of 1932-33 in Ukraine (2008), excerpts, in the document reader of HREC, University of Alberta.'
@@ -673,7 +674,7 @@ window.BEHISTORICAL_TEACHING = {
       template: {
         stops: [
           { place: 'The question', date: '1921', text: 'Why is a million a **lesser crime**?' },
-          { place: 'No name', date: 'August 1941', text: 'Churchill: "We are in the presence of a **crime without a name**."' },
+          { place: 'No name', date: 'August 1941', text: 'Churchill on the radio: "a **crime without a name**."' },
           { place: 'The word', date: '1944', text: 'Lemkin, now in America, makes the word **genocide**.' },
           { place: 'The law', date: 'December 1948', text: 'The UN passes the **Genocide Convention**, 56 to 0.' }
         ]

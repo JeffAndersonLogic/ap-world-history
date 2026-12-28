@@ -82,7 +82,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "action",
       "eyebrow": "Module 02 · First & 10",
       "title": "Read for two questions: why this group, and why then?",
-      "subtitle": "Fill in your chart as you read. Take your time with this one.",
+      "subtitle": "Draw a chart: five cases down the side. Across the top: Who held power? Why this group? Why then?",
       "action": {
         "label": "Open First & 10",
         "url": "first-and-10-topic-7-8-mass-atrocities-capture.html"
@@ -133,7 +133,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "visual": {
           "url": "../assets/images/commons/raphael-lemkin-photograph-6-ff1aaa.jpg",
           "alt": "An old black-and-white portrait photograph of Raphael Lemkin, a man in a suit and patterned tie, looking at the camera",
-          "credit": "Undated · Center for Jewish History · No known copyright restrictions",
+          "credit": "Undated · American Jewish Historical Society · No known copyright restrictions",
           "position": "50% 30%"
         }
       }
@@ -288,7 +288,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "note": "Hunger is called a **plot**."
           },
           {
-            "n": "Second.",
+            "n": "",
             "text": "... to prevent the mass flight of peasants from Ukraine to other regions ...",
             "note": "The way out is **closed**.",
             "key": true
@@ -653,7 +653,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "place": "No name",
             "date": "August 1941",
-            "text": "Churchill: \"We are in the presence of a **crime without a name**.\""
+            "text": "Churchill on the radio: \"a **crime without a name**.\""
           },
           {
             "place": "The word",

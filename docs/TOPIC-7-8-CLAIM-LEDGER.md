@@ -100,7 +100,28 @@ Relations of the United States*; HREC is the Holodomor Research and Education Co
 | More than half of Germany's Jews left before the war stopped most travel | DR | USHMM: about 282,000 had left Germany by September 1939, of about 523,000 (including the Saar) | VERIFIED |
 | Rwanda's prisons: more than 120,000 people, in space for about 12,000 | DR, Deck | UN outreach page ("more than 120,000"); HRW ("130,000 ... prison space designed to accommodate 12,000") | VERIFIED |
 | Heimler's History video for 7.8 is the video linked | LD | YouTube oEmbed: "Mass Atrocities in the 20th Century [AP World History Review, Unit 7 Topic 8]" | VERIFIED |
+| Lemkin's question came when he read that the prisoners held on Malta were being freed; then he tells of the Berlin trial | F10, LD, DR, Deck notes, SD | Lemkin, *Totally Unofficial* (ed. Frieze), pp. 18 to 19: "one day I read in the newspapers that all Turkish war criminals were to be released. I was shocked. A nation was killed and the guilty persons were set free. Why is a man punished ..." | NARROWED (it had been tied only to the Berlin trial) |
+| Britain held more than 100 Ottoman officials and officers on Malta, tried none, and freed the last in 1921 in exchange for British prisoners | F10, DR, SD | Lemkin: "some 150"; the list of Malta exiles names more than 130 people and the exchange for British prisoners | VERIFIED |
 
 ## Review findings
 
 (Filled in during Phase 9.)
+
+### Pass 1 (28 December 2026), two fresh reviewers
+
+**Page truth, readability, CED: 9 findings, 9 supported and fixed.** The Module 09 chart drew one empty
+cell and stray characters in each row; the Checkpoint 2 pair was finished on a slide and in the deep reading;
+the Skill Builder pair was answered in the deep reading; the Checkpoint 1 difference was answered in the deep
+reading's last card; "no court" contradicted the Ottoman verdicts of 1919 (deep reading, slide note, Skill
+Builder); a double period; a stray "Second." on the order slide; "competent organs" not explained; the chart
+not described on the reading slide.
+
+**History: 8 findings, 8 supported and fixed.** Russia had left the war before the Ottomans lost it; Lemkin's
+question answered the Malta releases, not first the Berlin trial; "no court" (the same finding as above);
+"the last in 2018" for Phnom Penh (the last appeal ended in 2022); the April 1933 law spared men who had
+fought at the front at first; "since 1998 courts" left out Rwanda's own courts, which began in 1996; three
+militia deaths rest on Akayesu's own testimony; the Lemkin photograph belongs to the American Jewish
+Historical Society.
+
+**Found by the browser tests in the same round:** a link on the teacher page still pointed at Topic 7.5's
+file name; one label on the timeline slide ran 8 pixels past its box.

@@ -82,7 +82,7 @@
     steps: [
       { label: 'The first event', text: 'December 1948. The United Nations passes the Genocide Convention. Article 4 says: "Persons committing genocide ... shall be punished, whether they are constitutionally responsible rulers [the leaders of a government], public officials or private individuals."' },
       { label: 'The second event', text: 'September 1998. A United Nations court finds Jean-Paul Akayesu guilty of genocide. He had been the mayor of a town in Rwanda in 1994. The judges say that he acted "with the specific intent to destroy the Tutsi group, as such."' },
-      { label: 'Find the link', text: 'Read the two quotations side by side. Which words in the first one describe a man like Akayesu? What could this court do that no court could do to Talaat Pasha\'s government in 1915, when there was no such law?' },
+      { label: 'Find the link', text: 'Read the two quotations side by side. Which words in the first one describe a man like Akayesu? An Ottoman court sentenced Talaat Pasha in 1919, but he had fled, and no law between countries named his crime. What was different by 1998?' },
       { label: 'Test your link', text: 'Read your sentence without the part after "because." If nothing is lost, the link is too weak. "Because it happened later" is a date, not a link.' }
     ],
     prompt: 'Finish this sentence, and then add one more sentence that explains it: "The Genocide Convention of 1948 is connected to the verdict against Akayesu in 1998 because ..." Then write one sentence about a limit. What did the Convention not do for the people of Rwanda in 1994?'
@@ -106,7 +106,7 @@
       cardDesc: 'What mass atrocities did to people and to the law, and how one event is connected to another.',
       learningTargets: [lesson.learningTargets[2].target],
       successCriteria: [lesson.successCriteria[2].criteria],
-      prompt: 'First, explain TWO things that followed from mass atrocities after 1900: ONE for the people who lived through them, and ONE for law or courts. Use a specific example for each. Then make a connection. Choose two events from this topic that you have not already joined in the Skill Builder, and explain how the first one led to the second or made it possible. Give a reason after the word "because."',
+      prompt: 'First, explain TWO things that followed from mass atrocities after 1900: ONE for the people who lived through them, and ONE for law or courts. Use a specific example for each. Then make a connection. Choose two events from this topic that were not joined for you in class or in the Skill Builder, and explain how the first one led to the second or made it possible. Give a reason after the word "because."',
       responseType: 'Checkpoint 2',
       skill: 'Causation',
       terms: ['survivors', 'orphans', 'memorial', 'Oneg Shabbat archive', 'Nuremberg', 'genocide', 'Raphael Lemkin', 'Genocide Convention', 'Akayesu', 'gacaca', 'International Criminal Court', 'prevent', 'punish'],
@@ -131,7 +131,7 @@
       '<thead><tr style="background:var(--charcoal-steel,#2B2F31);color:var(--antique-gold,#C9A46A);">' +
       heads.map(function(h) { return '<th scope="col" style="' + th + '">' + h + '</th>'; }).join('') +
       '</tr></thead><tbody>' +
-      cases.map(function(c) { return '<tr><th scope="row" style="' + cs + 'text-align:left;font-weight:700;">' + c + '</th>' + '<td style="' + cs + '"></td>'.repeat(4) + '</tr>'; }).join('') +
+      cases.map(function(c) { return '<tr><th scope="row" style="' + cs + 'text-align:left;font-weight:700;">' + c + '</th>' + ('<td style="' + cs + '"></td>').repeat(4) + '</tr>'; }).join('') +
       '</tbody></table></div>' +
       '<div class="prompt-box" style="margin-top:1.25rem;">' +
       '<h3>Read Down, Then Across</h3>' +
@@ -195,7 +195,7 @@
         '"... do not doubt that this flight of villagers, like the exodus from Ukraine last year, have been organized by enemies of Soviet rule ..."',
         '"... to prevent the mass flight of peasants from Ukraine to other regions ..."'
       ],
-      caption: 'Two passages from an order signed by Vyacheslav Molotov and Joseph Stalin, translated from Russian.. "Exodus" means many people leaving at once. The second passage tells officials what to do. Printed in Holodomor of 1932-33 in Ukraine (2008).',
+      caption: 'Two passages from an order signed by Vyacheslav Molotov and Joseph Stalin, translated from Russian. "Exodus" means many people leaving at once. The second passage tells officials what to do. Printed in Holodomor of 1932-33 in Ukraine (2008).',
       prompt: 'NOTICE who the order blames for people leaving their villages. INFER what the leaders knew, and what this order would mean for a hungry family. Historians argue about whether the government meant to destroy Ukrainians as a people. What in these lines could each side use? What do they leave out?'
     },
     {

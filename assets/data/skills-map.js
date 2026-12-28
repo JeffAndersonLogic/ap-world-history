@@ -14295,7 +14295,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "10",
           "module": "Checkpoint 2",
           "label": "Module 10, Checkpoint 2",
-          "prompt": "First, explain TWO things that followed from mass atrocities after 1900: ONE for the people who lived through them, and ONE for law or courts. Use a specific example for each. Then make a connection. Choose two events from this topic that you have not already joined in the Skill Builder, and explain how the first one led to the second or made it possible. Give a reason after the word \"because.\"",
+          "prompt": "First, explain TWO things that followed from mass atrocities after 1900: ONE for the people who lived through them, and ONE for law or courts. Use a specific example for each. Then make a connection. Choose two events from this topic that were not joined for you in class or in the Skill Builder, and explain how the first one led to the second or made it possible. Give a reason after the word \"because.\"",
           "skill": "",
           "skills": [],
           "skillRaw": "",

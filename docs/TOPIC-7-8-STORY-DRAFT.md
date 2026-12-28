@@ -77,9 +77,10 @@ The man was Talaat Pasha, who had been one of the most powerful leaders of the O
 Constantinople had already sentenced Talaat to death, while he was hiding abroad, for his part in the killing
 of the empire's Armenians. No government had carried the sentence out. The jury in Berlin let Tehlirian go.
 
-A Polish Jewish law student named Raphael Lemkin was troubled by all of it. He later remembered what he asked:
+Britain had held more than 100 Ottoman officials and officers on Malta, and it let them go. A Polish Jewish
+student named Raphael Lemkin read that news and was shocked. He later remembered what he asked:
 "Why is a man punished when he kills another man, yet the killing of a million is a lesser crime than the
-killing of an individual?" There was no law for it. There was not even a word. This topic follows his question
+killing of an individual?" No law between countries answered it. There was not even a word. This topic follows his question
 through the century. In each case, ask two things: **why this group, and why then?**
 
 **The Armenians, 1915.** About 1.5 million Armenians, most of them Christians, lived in the Ottoman Empire. A

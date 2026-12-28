@@ -65,14 +65,14 @@ module.exports = {
           blocks: [
             { p: `Henry Morgenthau was the American ambassador in Constantinople. The United States was not yet in the war, so his people could still travel and send reports. On <span class="num">16</span> July <span class="num">1915</span> he sent this to Washington: "Deportation of and excesses against peaceful Armenians is increasing and from harrowing reports of eye witnesses it appears that a campaign of race extermination is in progress under a pretext of reprisal against rebellion." A <span class="kt">pretext</span> is a false reason that hides the real one.` },
             { p: `The next lines are easy to skip, but they matter. Morgenthau wrote that "protests as well as threats are unavailing," which means that they did not work. He believed that "nothing short of actual force" would stop it, and that the United States was "not in a position" to use force.` },
-            { p: `Britain, France and Russia were already at war with the Ottomans. In May they had said that they would "hold personally responsible" the members of the government. They won the war three years later.` }
+            { p: `Britain, France and Russia were already at war with the Ottomans. In May they had said that they would "hold personally responsible" the members of the government. Britain and France won the war three years later. Russia had left it after its revolutions.` }
           ]
         },
         {
           heading: 'Justice, almost',
           blocks: [
-            { p: `After the defeat, Ottoman courts did put some officials on trial. In July <span class="num">1919</span> a court sentenced Talaat Pasha and other leaders to death. They were not in the room. They had left the country. The Allies had their own plans for a trial, and then dropped them as a new Turkish state grew strong and politics changed.` },
-            { p: `So when Soghomon Tehlirian shot Talaat in Berlin in March <span class="num">1921</span>, a law student named Raphael Lemkin saw something strange. The courts had a clear law about one man with a gun. They had no law at all about a government that had destroyed most of a people. This is where the thread of the topic begins.` },
+            { p: `After the defeat, Ottoman courts did put some officials on trial. In July <span class="num">1919</span> a court sentenced Talaat Pasha and other leaders to death. They were not in the room. They had left the country. Britain held more than <span class="num">100</span> Ottoman officials and officers on the island of Malta, but it never put them on trial. In <span class="num">1921</span> it let the last of them go, in exchange for British prisoners.` },
+            { p: `A young Polish Jew named Raphael Lemkin read in the newspapers that the prisoners of Malta were being freed. "I was shocked," he wrote years later. "A nation was killed and the guilty persons were set free." Then he asked the question that begins this chapter. The other news from <span class="num">1921</span> made it sharper. In Berlin Soghomon Tehlirian had shot Talaat, and a court had a clear law about one man with a gun. No law between countries named what Talaat's government had done, or said who must punish it. This is where the thread of the topic begins.` },
             { note: { kind: 'misconception', label: 'Common mistake to avoid', html: `Do not write that historians are evenly split about whether this was genocide. Most scholars who study it say that it was. The government of Turkey says that it was not, and calls that name "legally unfounded." A government's position and a disagreement among historians are two different things. Name whose view it is.` } }
           ]
         }
@@ -150,7 +150,7 @@ module.exports = {
           heading: 'Making neighbors into strangers',
           blocks: [
             { p: `About <span class="num">505,000</span> Jews lived in Germany in <span class="num">1933</span>, less than one person in a hundred. About <span class="num">100,000</span> German Jews had served in the army in World War I. The Nazis said that none of this counted. They claimed that Jews were a race and that belonging was a matter of blood. No science supports this.` },
-            { p: `Laws turned the lie into daily life. In April <span class="num">1933</span> Jews lost their jobs in government. In September <span class="num">1935</span> the <span class="kt">Reich Citizenship Law</span> said that a citizen had to be "of German or related blood" and that only a citizen had "full political rights." Another law of the same day banned marriage between Jews and other Germans. When officials had to decide who was a Jew, they looked mostly at the religion of a person's grandparents. There was no blood test for a race, because there was no race to test for.` }
+            { p: `Laws turned the lie into daily life. In April <span class="num">1933</span> most Jews lost their jobs in government. Men who had fought at the front could stay at first, but not for long. In September <span class="num">1935</span> the <span class="kt">Reich Citizenship Law</span> said that a citizen had to be "of German or related blood" and that only a citizen had "full political rights." Another law of the same day banned marriage between Jews and other Germans. When officials had to decide who was a Jew, they looked mostly at the religion of a person's grandparents. There was no blood test for a race, because there was no race to test for.` }
           ]
         },
         {
@@ -226,7 +226,7 @@ module.exports = {
         }
       ],
       useThis: {
-        tool: `A connection with a link in it. <em>The killing of the Armenians is connected to the Genocide Convention because it showed Lemkin that no law could reach a government that destroyed its own people, and he worked to make one.</em>`,
+        tool: `A connection with a link in it. Take two events and join them with the word "because." If the words after "because" only give a date, there is no link yet. Say what the first event did that made the second one possible.`,
         limit: `One man did not make the law alone. The Holocaust had shocked the world, and many countries, women's groups and religious groups pushed for the Convention.`,
         comparison: `Compare the movement to <em>end slavery</em> (Topic <span class="num">5.1</span>). There too, people who had no army changed what governments were allowed to do, and changing the law was not the same as ending the crime.`
       },
@@ -265,7 +265,7 @@ module.exports = {
         {
           heading: 'Taba, April 1994',
           blocks: [
-            { p: `Jean-Paul Akayesu was the mayor of a town called Taba. For the first days he tried to keep the killers out. His police fought militia fighters who had come from the capital, and killed three of them. For almost two weeks Taba was mostly quiet.` },
+            { p: `Jean-Paul Akayesu was the mayor of a town called Taba. For the first days, witnesses agreed, he tried to keep the killers out. He told the court that his police fought militia fighters who had come from the capital and killed three of them. For almost two weeks Taba was mostly quiet.` },
             { p: `On <span class="num">18</span> April the new government called the mayors to a meeting. After that day, the judges later found, Akayesu changed. Witnesses said that he now wore a military jacket. He told a crowd to unite against the enemy, and people understood that he meant the Tutsi. At least <span class="num">2,000</span> Tutsi were killed in Taba.` },
             { p: `Why does one town matter? It shows how the plan worked. Orders came down through officials, and officials who held back were threatened, replaced or won over. Many ordinary people took part, out of fear, out of greed, or because they believed the radio. Human Rights Watch found that others "refused to come, even at the risk of their lives."` },
             { p: `At least half a million people were murdered in about a hundred days, and many estimates are <span class="num">800,000</span> or more. On <span class="num">21</span> April the UN Security Council had voted to cut its force to <span class="num">270</span>. The killing ended in July, when the RPF won the war. RPF soldiers also killed thousands of civilians. Those crimes were not a genocide, but they were crimes, and few people were ever tried for them.` },
@@ -327,7 +327,7 @@ module.exports = {
         }
       ],
       useThis: {
-        tool: `A consequence with a limit. <em>The Genocide Convention gave judges in 1998 a crime they could name and prove. It did not give anyone the will to stop that crime in 1994.</em>`,
+        tool: `A consequence with a limit. Say what a law, a court or a memorial changed. Then say what it could not change. Can you name one of each from this section?`,
         limit: `Court records are rich evidence, but a trial looks at one person and at what can be proved. It leaves out much of what survivors remember.`,
         comparison: `Compare <em>Nuremberg</em>. There the winners of a war judged the losers. In Arusha and Phnom Penh judges from several countries sat together, in courts that the United Nations set up or supported. Does that change how fair a trial seems? Why?`
       },
@@ -358,7 +358,7 @@ module.exports = {
       {
         category: 'Comparison',
         title: 'What is different?',
-        body: `War helps explain both <span class="num">1915</span> and <span class="num">1941</span>. Did it do the same job? In one case leaders had just lost a battle. In the other they were winning. Finish the thought in your own words, and you will have something better than "both happened during a war."`
+        body: `War helps explain both <span class="num">1915</span> and <span class="num">1941</span>. Did it do the same job? Look at how each war was going for the leaders at that moment. Finish the thought in your own words, and you will have something better than "both happened during a war."`
       },
       {
         category: 'Connection',

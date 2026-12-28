@@ -1712,7 +1712,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "A Polish Jewish law student named Raphael Lemkin was troubled by all of it. Years later he remembered what he had asked: \"Why is a man punished when he kills another man, yet the killing of a million is a lesser crime than the killing of an individual?\" No law answered him. There was not even a word for what had been done."
+            "html": "Britain had held more than 100 Ottoman officials and officers as prisoners on the island of Malta. Then it let them go. A Polish Jewish student named Raphael Lemkin read that news and was shocked. Years later he remembered what he had asked: \"Why is a man punished when he kills another man, yet the killing of a million is a lesser crime than the killing of an individual?\" The trial in Berlin made the question sharper. No law between countries answered it. There was not even a word for what had been done."
           },
           {
             "type": "p",
@@ -1886,7 +1886,7 @@ module.exports = {
         }
       }
     ],
-    "takeaway": "After 1900 <strong>extremist groups in power</strong> tried to destroy groups of people they called enemies. The reasons were different. <strong>Armenians</strong> were blamed for a defeat by leaders who wanted a Turkish nation. In <strong>Ukraine</strong> Stalin's government took the grain and closed the way out, and historians still argue about what it intended. In the <strong>Holocaust</strong> the Nazis murdered six million Jews, beginning with lies and laws and ending in mass murder during the war. Raphael Lemkin gave the crime a name, <strong>genocide</strong>, and in 1948 the <strong>Genocide Convention</strong> promised to prevent it and punish it. It was not prevented in <strong>Cambodia</strong> or <strong>Rwanda</strong>. But since 1998 courts have found people guilty of it.",
+    "takeaway": "After 1900 <strong>extremist groups in power</strong> tried to destroy groups of people they called enemies. The reasons were different. <strong>Armenians</strong> were blamed for a defeat by leaders who wanted a Turkish nation. In <strong>Ukraine</strong> Stalin's government took the grain and closed the way out, and historians still argue about what it intended. In the <strong>Holocaust</strong> the Nazis murdered six million Jews, beginning with lies and laws and ending in mass murder during the war. Raphael Lemkin gave the crime a name, <strong>genocide</strong>, and in 1948 the <strong>Genocide Convention</strong> promised to prevent it and punish it. It was not prevented in <strong>Cambodia</strong> or <strong>Rwanda</strong>. But in 1998 an international court found a man guilty of it for the first time, and other verdicts followed.",
     "checkBadge": "Check Your Thinking",
     "checkTitle": "Three Questions, One Thread",
     "questions": [

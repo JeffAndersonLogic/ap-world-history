@@ -103,12 +103,12 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "During World War I the government of the Ottoman Empire deported and killed huge numbers of its own Armenian people. After the war **Talaat Pasha**, one of its top leaders, was sentenced to death by a court in his own country. He had already escaped to Germany.",
           "In **March 1921** an Armenian named Soghomon Tehlirian shot Talaat dead in Berlin. A jury let Tehlirian go.",
-          "**Raphael Lemkin**, a Polish Jewish law student, later remembered his question: \"Why is a man punished when he kills another man, yet the killing of a million is a lesser crime than the killing of an individual?\" The law had no answer.",
+          "Britain also freed the Ottoman suspects it had been holding on the island of Malta. **Raphael Lemkin**, a Polish Jewish student who soon studied law, later remembered what he asked when he read that news: \"Why is a man punished when he kills another man, yet the killing of a million is a lesser crime than the killing of an individual?\" No law between countries had an answer.",
           "A **mass atrocity** is terrible violence, on purpose, against a very large number of people. In each case here, **extremists** held power: people who will use any means, violence included, to force their idea of how a country should be."
         ],
         image: {
           title: "Raphael Lemkin",
-          caption: "Raphael Lemkin, who later made the word \"genocide.\" The photograph has no date. Center for Jewish History, New York. No known copyright restrictions.",
+          caption: "Raphael Lemkin, who later made the word \"genocide.\" The photograph has no date. American Jewish Historical Society, at the Center for Jewish History, New York. No known copyright restrictions.",
           url: "../assets/images/commons/raphael-lemkin-photograph-6-ff1aaa.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:Raphael_Lemkin,_Photograph_6.jpg"
         }
@@ -229,7 +229,7 @@ window.BEHISTORICAL_LESSON = {
     prompt: "First, look at the two colors. What does the second color tell you about what the law of 1948 did not do? Then look at the four dots, and use the map key to match courts to cases. Which two cases have no court on this map? What might it mean for survivors when almost nobody is punished?",
     notes: [
       "**Green** marks cases before the Genocide Convention. **Purple** marks cases after it.",
-      "**Nuremberg**: Nazi leaders on trial, 1945 to 1946. **Arusha**, in Tanzania: the UN court for Rwanda, which gave its first verdict in 1998. **Phnom Penh**: verdicts against Khmer Rouge leaders, the last in 2018. **The Hague**: the International Criminal Court, from 2002.",
+      "**Nuremberg**: Nazi leaders on trial, 1945 to 1946. **Arusha**, in Tanzania: the UN court for Rwanda, which gave its first verdict in 1998. **Phnom Penh**: two old Khmer Rouge leaders found guilty of genocide in 2018. **The Hague**: the International Criminal Court, from 2002.",
       "The shaded part of Europe is where the largest number of Jews lived before the war. People were deported to their deaths from much farther away.",
       "After World War I courts in Constantinople, the Ottoman capital, did sentence several leaders for the killing of the Armenians. Most of them had already left the country."
     ]
@@ -251,7 +251,7 @@ window.BEHISTORICAL_LESSON = {
   },
   primarySource: {
     title: "Primary Source: The Genocide Convention, 1948",
-    intro: "The United Nations passed this agreement on 9 December 1948, three years after the end of World War II. The countries that join it are called the \"Contracting Parties.\" Raphael Lemkin had worked for years to get it. These are four of its nineteen articles. \"Undertake\" means promise. \"Intent\" is what someone means to do. \"Ethnical\" means ethnic. \"Constitutionally responsible rulers\" are the leaders of a government.",
+    intro: "The United Nations passed this agreement on 9 December 1948, three years after the end of World War II. The countries that join it are called the \"Contracting Parties.\" Raphael Lemkin had worked for years to get it. These are four of its nineteen articles. \"Undertake\" means promise. \"Intent\" is what someone means to do. \"Ethnical\" means ethnic. \"Competent organs\" are the parts of the UN that have the power to act. \"Constitutionally responsible rulers\" are the leaders of a government.",
     text: "Article 1. The Contracting Parties confirm that genocide, whether committed in time of peace or in time of war, is a crime under international law which they undertake to prevent and to punish.<br><br>Article 2. In the present Convention, genocide means any of the following acts committed with intent to destroy, in whole or in part, a national, ethnical, racial or religious group, as such: (a) Killing members of the group; (b) Causing serious bodily or mental harm to members of the group; (c) Deliberately inflicting on the group conditions of life calculated to bring about its physical destruction in whole or in part; (d) Imposing measures intended to prevent births within the group; (e) Forcibly transferring children of the group to another group.<br><br>Article 4. Persons committing genocide or any of the other acts enumerated in Article 3 shall be punished, whether they are constitutionally responsible rulers, public officials or private individuals.<br><br>Article 8. Any Contracting Party may call upon the competent organs of the United Nations to take such action under the Charter of the United Nations as they consider appropriate for the prevention and suppression of acts of genocide ...",
     questions: [
       "Article 2 says that the acts must be done \"with intent to destroy\" a group. Why would the writers put intent in the law? How does that one word help explain why historians still argue about Ukraine?",
