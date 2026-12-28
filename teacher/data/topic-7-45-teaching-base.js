@@ -887,7 +887,7 @@ window.BEHISTORICAL_TEACHING = {
           {
             "label": "Brazil",
             "change": "Coffee crashes",
-            "connection": "From about **22 cents** a pound to **8**, 1929 to 1931."
+            "connection": "From about **22 cents** a pound to under **9**, 1929 to 1931."
           },
           {
             "label": "Burma, a British colony",
@@ -900,7 +900,7 @@ window.BEHISTORICAL_TEACHING = {
         "minutes": 1,
         "keys": [
           "Unemployment in rich countries",
-          "Coffee, Brazil: 22 cents to 8",
+          "Coffee, Brazil: 22 cents to under 9",
           "Rice, Burma: half in a year",
           "The world economy of Unit 6 breaks"
         ],
