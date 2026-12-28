@@ -30,24 +30,24 @@ window.BEHISTORICAL_LESSON = {
     unit: "Unit 7: Global Conflict",
     topic: "Topic 7.5",
     title: "Unresolved Tensions After World War I",
-    subtitle: "Empires did not end in 1918 — they reorganized: how Western and Japanese imperial states maintained and expanded territorial control between the wars while anti-imperial resistance built the pressure that would reshape the map",
+    subtitle: "After the war, people across Asia and Africa asked for a say in who ruled them: how empires held on, how some gained more land by treaty or by conquest, and how people pushed back",
     feedbackToolUrl: "https://student.magicschool.ai/s/login?joinCode=czwb9Q",
     canvasSubmissionNote: "Organize your thinking here, submit your final work in Canvas."
   },
 
   learningTargets: [
     {
-      target: "I can explain how Western and Japanese imperial states maintained or expanded control over territories between the two world wars.",
+      target: "I can explain how Western and Japanese empires kept control of most of their colonies between the world wars, and how some gained more land by treaty settlement or by conquest.",
       kc: "KC-6.2.I.B",
       theme: "Governance"
     },
     {
-      target: "I can explain how the League of Nations mandate system transferred former German and Ottoman territories to imperial powers.",
+      target: "I can explain how people in India and West Africa resisted imperial rule, and what their resistance changed and did not change.",
       kc: "KC-6.2.I.B",
       theme: "Governance"
     },
     {
-      target: "I can explain how anti-imperial resistance, including the Indian National Congress and West African movements, challenged imperial control between the wars.",
+      target: "I can explain what changed and what kept going in who ruled whose land after World War I, and judge which was the bigger story by 1939.",
       kc: "KC-6.2.I.B",
       theme: "Governance"
     }
@@ -55,17 +55,17 @@ window.BEHISTORICAL_LESSON = {
 
   successCriteria: [
     {
-      criteria: "I can use specific evidence, League of Nations mandates over former German colonies, the post-Ottoman mandates in the Middle East, and Japan's creation of Manchukuo, to show that imperial states predominantly maintained and in some cases expanded territorial control after World War I.",
+      criteria: "I can explain one way an empire held on to a colony (local people doing the work of ruling, laws and taxes, or force), one gain by treaty settlement (a mandate) and one gain by conquest (Manchuria).",
       kc: "KC-6.2.I.B",
       theme: "Governance"
     },
     {
-      criteria: "I can explain the mandate system's rhetoric of 'preparing territories for self-governance' against the reality of continued colonial control, and explain how borders drawn without regard to ethnic and sectarian boundaries sowed future conflict.",
+      criteria: "I can use one example from India and one from West Africa to explain how people resisted, and say one thing resistance won and one thing it did not win.",
       kc: "KC-6.2.I.B",
       theme: "Governance"
     },
     {
-      criteria: "I can use the Indian National Congress and West African strikes and congresses as evidence of anti-imperial resistance, and explain why that resistance is the 'change' set against the 'continuity' of maintained imperial control.",
+      criteria: "I can name one change and one continuity between 1919 and 1939, support each with evidence, and give a reason for my judgment about which was bigger.",
       kc: "KC-6.2.I.B",
       theme: "Governance"
     }
@@ -100,196 +100,195 @@ window.BEHISTORICAL_LESSON = {
   ],
 
   lecture: {
-    title: "Unresolved Tensions After World War I: A Map Redrawn, an Empire Reorganized",
-    intro: "Use these cards to follow the Learning Objective question directly: between the wars, what CHANGED in territorial holdings, and what stayed the same? Empires did not end in 1918. They reorganized, and the tensions they left unresolved became the fuse for the next war.",
+    title: "Unresolved Tensions After World War I: They Asked for a Say",
+    intro: "Use these cards to sort what happened with four letters. H: an empire held on to a colony. T: an empire gained land by treaty. C: an empire gained land by conquest. P: people pushed back.",
     videos: [
       {
-        title: "Heimler's History — AP World Topic 7.5",
-        url: "https://www.youtube.com/results?search_query=Heimler+AP+World+7.5+Unresolved+Tensions+After+World+War+I",
+        title: "Heimler's History, AP World Topic 7.5",
+        url: "https://www.youtube.com/watch?v=vh-0VnSFb-0",
         previewImage: "../assets/images/commons/big-four-f2dee7.jpg",
-        prompt: "Watch for how the League of Nations mandate system transferred former German and Ottoman territories to Britain and France, how Japan expanded through Manchukuo and the Greater East Asia Co-Prosperity Sphere, and how the Indian National Congress and West African resistance challenged imperial rule."
+        prompt: "Watch for one place an empire gained by treaty and one place an empire gained by conquest. Then listen for who pushed back."
       }
     ],
     segments: [
       {
-        title: "A Peace That Settled Nothing",
+        title: "I. They Asked for a Say",
         bullets: [
-          "The empires you watched collapse in Topic 7.1, Ottoman, German, Austro-Hungarian, Russian, left **territory on the table**, and the total war of Topics 7.2–7.3 ended with a **redrawn map**.",
-          "Frame the Learning Objective directly: between the wars, what **changed** in territorial holdings, and what stayed the **same**?",
-          "Core claim: **empires did not end in 1918, they reorganized.** Victorious imperial states absorbed the losers' colonies, and imperial control was **predominantly maintained** even as the map was redrawn.",
-          "Hold that tension for the whole topic: **continuity** (control maintained) running alongside **change** (mandates redraw borders; resistance builds)."
+          "On **2 July 1919** delegates from across Syria met in Damascus. Their first point: \"We ask absolutely complete political independence for Syria.\" The Ottomans, who had ruled them for about four hundred years, had lost the war.",
+          "They had a reason to hope. In 1918 President Wilson said that \"peoples may now be dominated and governed only by their own consent.\" This idea is **self-determination**.",
+          "In the spring of 1919 there were crowds in the streets of **Korea**, **Egypt** and **India** too.",
+          "One year later a French army marched into Damascus. The question of the topic: **what happened when people asked for a say in who ruled them?**"
         ],
         image: {
-          title: "The Council of Four at the Paris Peace Conference, 1919",
-          caption: "The victors redraw the map, Lloyd George, Orlando, Clemenceau, and Wilson at the Paris Peace Conference that distributed the defeated empires' territories.",
+          title: "Damascus, 1920",
+          caption: "A crowd with flags in Damascus, Syria, in a photograph sold by the French press agency Rol in 1920. The agency's title calls it \"the independence movement in Syria.\" National Library of France. Public domain.",
+          url: "../assets/images/commons/le-mouvement-d-independance-en-syrie-a-damas-la-foule-manifeste-dans-l-913c41.jpg",
+          sourceUrl: "https://commons.wikimedia.org/wiki/File:Le_mouvement_d'ind%C3%A9pendance_en_Syrie%2C_%C3%A0_Damas_la_foule_manifeste_dans_les_rues_-_btv1b530514603.jpg"
+        }
+      },
+      {
+        title: "II. The Winners Divide the Map (T)",
+        bullets: [
+          "In **May 1919** the leaders of Britain, France, the United States and Italy decided who would run Germany's colonies. In **April 1920** Britain and France shared out most of the Ottomans' Arab lands. Gaining land by an agreement at the end of a war is called **treaty settlement**.",
+          "Each piece was a **mandate**: land ruled by one of the winners in the name of the **League of Nations**. **France** took most of Cameroon and Togo, and Syria and Lebanon. **Britain** took most of German East Africa (now called Tanganyika), Palestine and Iraq. **Japan** took Germany's islands in the North Pacific.",
+          "**Article 22** of the League's Covenant said mandates were for \"peoples not yet able to stand by themselves\" and called their care \"a sacred trust of civilisation.\" The winners wrote those words.",
+          "The Syrians had refused French rule in writing. In **July 1920** a French army beat a small Syrian force and took Damascus. In Iraq thousands died in a revolt against Britain in 1920. Iraq became independent in **1932**, with British air bases still there."
+        ],
+        image: {
+          title: "Four leaders in Paris, 1919",
+          caption: "David Lloyd George of Britain, Vittorio Orlando of Italy, Georges Clemenceau of France and Woodrow Wilson of the United States at the peace conference in Paris, 27 May 1919. Photograph by Edward N. Jackson, U.S. Army Signal Corps. Public domain.",
           url: "../assets/images/commons/big-four-f2dee7.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:Big_four.jpg"
         }
       },
       {
-        title: "The Mandate System",
+        title: "III. Most Colonies Stayed Colonies (H)",
         bullets: [
-          "Former German colonies were transferred to **Great Britain and France** under the system of **League of Nations mandates**, a victory dividend dressed as international trusteeship.",
-          "**German East Africa** (Tanzania) went to **Britain**; **German South West Africa** (Namibia) passed to **South African control**.",
-          "The rhetoric promised **\"preparing territories for self-governance.\"** The reality was **continued colonial exploitation**, the same control under a new, legitimizing name.",
-          "This is the Key Concept in action: imperial states **gained additional territories through treaty settlement** while predominantly **maintaining** the holdings they already had."
+          "This is the biggest part of the story. Britain still ruled India, France still ruled most of West Africa, and Japan still ruled Korea and Taiwan. With its mandates, the **British Empire** was the largest in history, about a quarter of the world's land.",
+          "**Local people did the work.** In India about **1,000** top officials, some of them Indian, sat above about **350 million** people. Indian clerks, police and soldiers did most of the daily work of ruling, and more than 500 Indian princes ruled their own states under British control.",
+          "**Laws and taxes.** In French West Africa an official could fine or jail most Africans without any court. People owed a tax in cash, and in most places each man also had to work about 8 to 13 days a year for no pay.",
+          "**Force.** In **March 1919** more than a million Koreans joined marches for independence. Japanese police and soldiers crushed the movement. Japan counted about 550 dead; a Korean count was about 7,500."
         ],
         image: {
-          title: "Imperial holdings of the interwar world, c. 1936",
-          caption: "After 1919 the defeated empires' colonies did not become independent, they were redistributed among the victors as League of Nations mandates.",
-          url: "../assets/images/commons/world-1936-empires-colonies-territory-6d7758.png",
-          sourceUrl: "https://commons.wikimedia.org/wiki/File:World_1936_empires_colonies_territory.png"
+          title: "Whose land?",
+          caption: "A BeHistorical instructional map: some places that empires held, some they gained by treaty and by conquest, and places where people pushed back. Shaded regions are approximate, and not every colony or mandate is shown.",
+          url: "../assets/images/instructional-maps/topic-7-5.svg",
+          sourceUrl: "../assets/images/instructional-maps/topic-7-5.svg"
         }
       },
       {
-        title: "Redrawing the Middle East",
+        title: "IV. Japan Takes Manchuria (C)",
         bullets: [
-          "The **Ottoman collapse** (a Topic 7.1 callback) created the vacuum, and the victors moved in to fill it.",
-          "The **Sykes-Picot Agreement (1916)** and the subsequent **mandates** gave **France** control of **Syria and Lebanon** and **Britain** control of **Iraq**.",
-          "Borders were drawn **without regard to ethnic and sectarian boundaries**, lines on a map serving imperial convenience rather than the peoples beneath them.",
-          "Those borders **sowed future conflict**: an unresolved tension that outlived the interwar period itself."
+          "Army officers wanted all of **Manchuria**, in the northeast of China: its coal, iron and soybeans, and a barrier against the Soviet Union. When the Depression hurt Japan, more people were ready to listen to them.",
+          "On **18 September 1931** Japanese officers set off a small explosion on their own railway near **Mukden** and blamed the Chinese. They had no orders from Tokyo, but the government went along. This was gaining land **by conquest**.",
+          "In 1932 a new country was announced: **Manchukuo**. Its ruler was **Puyi**, who had been China's last emperor as a child. Japanese officers made the decisions, so it was a **puppet state**.",
+          "The new state said it was made \"by the will of the thirty million people.\" A League commission found no \"genuine and spontaneous independence movement.\" The League voted 42 to 1 against Japan. Japan left the League and kept Manchuria. In 1940 it named its growing empire the **Greater East Asia Co-Prosperity Sphere**."
         ],
         image: {
-          title: "Sykes-Picot Agreement map, signed 8 May 1916",
-          caption: "The secret Anglo-French map that carved up the Ottoman Middle East into spheres of control, borders drawn without regard to the peoples who lived inside them.",
-          url: "../assets/images/commons/mpk1-426-sykes-picot-agreement-map-signed-8-may-1916-530830.jpg",
-          sourceUrl: "https://commons.wikimedia.org/wiki/File:MPK1-426_Sykes_Picot_Agreement_Map_signed_8_May_1916.jpg"
+          title: "The League's commission in Shanghai, 1932",
+          caption: "The arrival in Shanghai, China, in 1932 of the commission the League of Nations sent to find out what had happened in Manchuria. Police and a crowd with signs stand around them. The commission was led by Lord Lytton of Britain. The photographer is not recorded. Public domain.",
+          url: "../assets/images/commons/lytton-commission-in-shanghai-2a4202.jpg",
+          sourceUrl: "https://commons.wikimedia.org/wiki/File:Lytton_Commission_in_Shanghai.jpg"
         }
       },
       {
-        title: "Japan's Expansion",
+        title: "V. India Finds the Weak Point (P)",
         bullets: [
-          "Japan was an imperial state that did not just maintain its holdings, it **expanded by conquest**. In 1932 it established **Manchukuo**, a **puppet state** carved out of Manchuria.",
-          "The **Greater East Asia Co-Prosperity Sphere** was framed as **Asian unity against Western imperialism**, but in practice it served **Japanese interests**, a new empire wearing an anti-imperial mask.",
-          "Expansion drove **rising tensions with China and the Western powers**, tensions the interwar order could not contain.",
-          "Keep the thread: Japan's conquest is exactly the Key Concept's 'additional territories through conquest', and it **foreshadows Topic 7.6.**"
+          "The **Indian National Congress**, begun in **1885**, asked for Indians to have a say in their own government. More than a million Indians served overseas in the war, and many hoped for self-rule. Instead, a law of March 1919 let the government jail people without a trial.",
+          "On **13 April 1919** in **Amritsar** a British officer ordered Indian Army soldiers to fire on a crowd in a walled garden. The official count was 379 dead; the Congress said about 1,000.",
+          "**Gandhi** saw the weak point: the empire ran on Indian work. In 1920 he asked Indians to leave British schools, courts and jobs and stop buying British cloth. On **6 April 1930**, after a walk of about 240 miles, he broke the law by making salt. More than 60,000 people were jailed in that campaign.",
+          "**Changed:** in 1937 about 30 million Indians voted, and the Congress governed most provinces. **Not changed:** most adults could not vote, and Britain kept the army and foreign affairs."
         ],
         image: {
-          title: "Flag of Manchukuo",
-          caption: "The flag of Manchukuo, the puppet state Japan carved from Manchuria in 1932, expanding empire by conquest under the banner of a 'Co-Prosperity Sphere.'",
-          url: "../assets/images/commons/flag-of-manchukuo-808278.svg",
-          sourceUrl: "https://commons.wikimedia.org/wiki/File:Flag_of_Manchukuo.svg"
+          title: "Gandhi on the Salt March, 1930",
+          caption: "Mohandas Gandhi, with the walking stick, and other marchers on the way to the sea at Dandi, March 1930. The photographer is not recorded. Public domain.",
+          url: "../assets/images/commons/gandhi-during-the-salt-march-30-c2-12-105-n-d0655a.jpg",
+          sourceUrl: "https://commons.wikimedia.org/wiki/File:Gandhi_during_the_Salt_March_30_C2-12-105_n.jpg"
         }
       },
       {
-        title: "The Indian National Congress",
+        title: "VI. West Africa Speaks, Marches and Strikes (P)",
         bullets: [
-          "Against the continuity of maintained empire ran the **change**: anti-imperial resistance. The **Indian National Congress**, founded in **1885**, was its leading edge.",
-          "Its methods ranged from **petitions** to **mass protests**, a movement learning to mobilize an entire subcontinent against British rule.",
-          "Post-WWI discontent boiled over after the **Jallianwala Bagh massacre (1919)**, when British troops fired on an unarmed crowd at Amritsar.",
-          "The massacre **galvanized the broader independence movement**, turning moderate grievance into mass demand for self-rule."
+          "**A congress.** In **February 1927**, in Brussels, **Lamine Senghor** of Senegal, a veteran hurt by poison gas, told a congress against colonial rule: \"When we are needed to be slaughtered or to perform heavy labor, we are Frenchmen. But when it comes to giving us our rights, we are no longer Frenchmen.\"",
+          "**A tax protest.** In **January 1933**, in **Lomé** in French-ruled Togo, thousands of people protested against new taxes. About four in five were women. The new taxes were put on hold; then soldiers came, with fines and forced labor.",
+          "**A strike.** In **September 1938**, at **Thiès** in Senegal, railway workers went on strike when their leader was sent away. Soldiers shot at least six dead. The government promised not to punish the strikers.",
+          "The protests won some things. **No French colony in West Africa won self-rule before 1939.**"
         ],
         image: {
-          title: "Mohandas K. Gandhi, 1931",
-          caption: "Gandhi, whose mass campaigns turned the Indian National Congress into a movement capable of challenging British imperial control across a subcontinent.",
-          url: "../assets/images/commons/mahatma-gandhi-studio-1931-84dac4.jpg",
-          sourceUrl: "https://commons.wikimedia.org/wiki/File:Mahatma-Gandhi,_studio,_1931.jpg"
+          title: "Lamine Senghor, 1927",
+          caption: "Lamine Senghor at the congress against colonial rule in Brussels, Belgium, February 1927. Printed in the congress's own book. The photographer is not recorded. Public domain.",
+          url: "../assets/images/commons/lamine-senghor-a5855c.jpg",
+          sourceUrl: "https://commons.wikimedia.org/wiki/File:Lamine_Senghor.jpg"
         }
       },
       {
-        title: "West African Resistance",
+        title: "VII. 1939: What Changed, What Kept Going?",
         bullets: [
-          "In French West Africa, resistance took the form of **strikes, protests, and congresses** challenging **French colonial rule**.",
-          "These were not scattered riots but **organized political action**, workers and educated elites building institutions to press their case.",
-          "Behind them grew a **nationalist sentiment** and a **demand for self-determination** among colonized peoples, the same demand sounding from India to Africa.",
-          "This is the Key Concept's second face: even where imperial control held, it **faced anti-imperial resistance** that would not go away."
+          "**Changed by 1939:** German colonies and Ottoman Arab lands had new rulers. Japan held Manchuria. Iraq was independent, though British air bases stayed. Indians ran provincial governments. The movements against empire were larger and better organized.",
+          "**Kept going:** most of the colonies of 1919 were still colonies, ruled by people they had not chosen.",
+          "**After 1945:** most colonies became independent. The United Nations began with 51 member countries and has 193 today. Namibia, one of the mandates of 1919, became independent only in 1990. Unit 8 tells that story.",
+          "The peace had left Germany angry, and Japan had shown that a country could take land by force and keep it. **Who tried it next?** That is Topic 7.6."
         ],
         image: {
-          title: "Blaise Diagne",
-          caption: "Blaise Diagne of Senegal, emblem of the educated West African elite whose strikes, congresses, and political organizing challenged French colonial rule between the wars.",
-          url: "../assets/images/commons/blaise-diagne-1921-776e22.jpg",
-          sourceUrl: "https://commons.wikimedia.org/wiki/File:Blaise_Diagne-1921.jpg"
-        }
-      },
-      {
-        title: "Continuity and Change",
-        bullets: [
-          "Now answer the Learning Objective as a synthesis: imperial control was **predominantly maintained**, that is the **continuity**.",
-          "But the map **changed**: mandates redistributed former German and Ottoman territories, and Japan expanded by conquest.",
-          "And the **pressure changed**: the Indian National Congress and West African resistance built a momentum that maintained control could no longer ignore.",
-          "These **unresolved tensions are the fuse for Topic 7.6**, and the maintained-versus-challenged thread seeds the **7.9 causation capstone.**"
-        ],
-        image: {
-          title: "Imperial holdings of the interwar world, c. 1936",
-          caption: "One map, two truths: imperial control predominantly maintained (continuity) even as mandates redrew borders and resistance movements built pressure (change).",
-          url: "../assets/images/commons/world-1936-empires-colonies-territory-6d7758.png",
-          sourceUrl: "https://commons.wikimedia.org/wiki/File:World_1936_empires_colonies_territory.png"
+          title: "India becomes independent, 15 August 1947",
+          caption: "Lord Mountbatten swears in Jawaharlal Nehru, a leader of the Congress, as the first prime minister of independent India, 15 August 1947. This is after the years in this topic. Public domain.",
+          url: "../assets/images/commons/lord-mountbatten-swears-in-jawaharlal-nehru-as-the-first-prime-ministe-2938fb.jpg",
+          sourceUrl: "https://commons.wikimedia.org/wiki/File:Lord_Mountbatten_swears_in_Jawaharlal_Nehru_as_the_first_Prime_Minister_of_free_India_on_Aug_15%2C_1947.jpg"
         }
       }
     ]
   },
 
   map: {
-    title: "Map: Empires and Mandates, c. 1936",
-    url: "../assets/images/commons/world-1936-empires-colonies-territory-6d7758.png",
-    sourceUrl: "https://commons.wikimedia.org/wiki/File:World_1936_empires_colonies_territory.png",
-    caption: "The interwar world, defeated empires' colonies redistributed to the victors as mandates, Japanese expansion in East Asia, and colonized peoples organizing for self-determination.",
-    intro: "Use the map to test the Learning Objective: where did territorial holdings change between the wars, and where did imperial control simply continue under a new name? Trace the former German and Ottoman territories to their new mandate holders, and watch Japan expand in the northeast.",
-    prompt: "Locate the British and French empires, the former German colonies now held as mandates, the post-Ottoman Middle East, and Japanese-controlled Manchukuo. Which changes on this map represent new territorial GAINS, and which represent old control simply MAINTAINED? Where on the map would you mark the anti-imperial resistance that challenged these holdings?",
+    title: "Map: Whose Land? Empires Between the World Wars",
+    url: "../assets/images/instructional-maps/topic-7-5.svg",
+    sourceUrl: "../assets/images/instructional-maps/topic-7-5.svg",
+    caption: "A BeHistorical instructional map: examples of land that empires held, gained by treaty settlement and gained by conquest, and places where people pushed back. Shaded regions are approximate, and not every colony or mandate is shown.",
+    intro: "Three colors show three ways an empire could have land between the wars: it already held it, it gained it by treaty, or it gained it by conquest. The dots mark places in the story.",
+    prompt: "Choose one place from each color. For each one, say which empire ruled it and how it came to rule it. Then look at the dots: what do Damascus, Amritsar, Dandi, Lomé and Thiès have in common?",
     notes: [
-      "**Former German colonies** were transferred to **Britain and France** under League of Nations mandates, German East Africa to Britain, German South West Africa to South African control.",
-      "The **post-Ottoman Middle East** was divided by the **Sykes-Picot Agreement** and mandates: France over Syria and Lebanon, Britain over Iraq.",
-      "**Japan expanded by conquest**, establishing **Manchukuo** in Manchuria (1932) and proclaiming a **Greater East Asia Co-Prosperity Sphere**.",
-      "Across the map, **imperial control was predominantly maintained**, but the **Indian National Congress** and **West African resistance** marked the change building beneath the surface."
+      "Three colors mark land that was **held**, gained by **treaty settlement** and gained by **conquest**. The map shows examples, not every colony or mandate.",
+      "**Lomé** was in Togo, a mandate that France ruled. **Thiès** was in Senegal, a colony France had held since before the war.",
+      "**Mukden** is where Japanese officers blew up a piece of their own railway in September 1931."
     ]
   },
 
   deepReading: {
-    title: "Empire Changes Its Vocabulary",
-    desc: "A textbook-depth companion that adds up the territory and finds the war destroyed four empires and enlarged two, reads the mandate system's own categories as an argument about hierarchy, and shows what colonized petitioners said at Paris in <span class=\"num\">1919</span> before they went home and built mass movements. Optional, and useful when a checkpoint asks about the gap between mandate rhetoric and reality.",
+    title: "Who Asked, and Who Answered",
+    desc: "A longer companion to the First & 10: what a commission heard when it asked Syrians what they wanted, how a League committee questioned the empires, what Japan's soldiers and diplomats said about Manchuria, and how clerks, market women and railway workers pushed back. Optional, for students who want more depth.",
     url: "deep-reading-topic-7-5-unresolved-tensions.html"
   },
 
   first10: {
-    title: "First & 10: The Empire That Would Not End",
-    note: "Read the First & 10 narrative, answer the three questions, build your AI Coach prompt, then return to the 7.5 lesson path."
+    title: "First & 10: They Asked for a Say",
+    note: "Read the First & 10, answer the three questions and rate your confidence, then return to the 7.5 lesson path."
   },
 
   images: [
     {
-      title: "The Council of Four at the Paris Peace Conference, 1919",
-      url: "../assets/images/commons/big-four-f2dee7.jpg",
-      sourceUrl: "https://commons.wikimedia.org/wiki/File:Big_four.jpg",
-      caption: "Lloyd George, Orlando, Clemenceau, and Wilson, the victors who redistributed the defeated empires' territories.",
-      prompt: "These four men redrew the world's map. What does it reveal that the future of colonized peoples in Africa, the Middle East, and Asia was decided in this room, and not by those peoples themselves?"
+      title: "A Crowd in Damascus, 1920",
+      url: "../assets/images/commons/le-mouvement-d-independance-en-syrie-a-damas-la-foule-manifeste-dans-l-913c41.jpg",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Le_mouvement_d'ind%C3%A9pendance_en_Syrie%2C_%C3%A0_Damas_la_foule_manifeste_dans_les_rues_-_btv1b530514603.jpg",
+      caption: "Photograph sold by the French press agency Rol, 1920.",
+      prompt: "What does this photograph show about what people in Syria wanted?"
     },
     {
-      title: "Imperial holdings of the interwar world, c. 1936",
-      url: "../assets/images/commons/world-1936-empires-colonies-territory-6d7758.png",
-      sourceUrl: "https://commons.wikimedia.org/wiki/File:World_1936_empires_colonies_territory.png",
-      caption: "The interwar world, empires maintained, mandates redistributed, and Japanese expansion in East Asia.",
-      prompt: "Compare this map to the empires that collapsed in Topic 7.1. What CHANGED in territorial holdings by 1936, and what was simply MAINTAINED under a new name?"
+      title: "The Emperor of Manchukuo",
+      url: "../assets/images/commons/image-0257bc.jpg",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:%E6%BA%A5%E4%BB%AA.jpg",
+      caption: "Official portrait of Puyi, about 1934 or 1935.",
+      prompt: "What was this portrait meant to make people believe about who ruled Manchukuo?"
     },
     {
-      title: "Sykes-Picot Agreement map, signed 8 May 1916",
-      url: "../assets/images/commons/mpk1-426-sykes-picot-agreement-map-signed-8-may-1916-530830.jpg",
-      sourceUrl: "https://commons.wikimedia.org/wiki/File:MPK1-426_Sykes_Picot_Agreement_Map_signed_8_May_1916.jpg",
-      caption: "The secret Anglo-French agreement carving the Ottoman Middle East into British and French spheres of control.",
-      prompt: "Borders here were drawn without regard to ethnic and sectarian boundaries. How does this map help explain why mandate-era decisions 'sowed future conflict'?"
+      title: "Gandhi on the Salt March, 1930",
+      url: "../assets/images/commons/gandhi-during-the-salt-march-30-c2-12-105-n-d0655a.jpg",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Gandhi_during_the_Salt_March_30_C2-12-105_n.jpg",
+      caption: "Mohandas Gandhi walking with his followers, 1930.",
+      prompt: "Why would walking to the sea be a way to push back against an empire?"
     },
     {
-      title: "Mohandas K. Gandhi, 1931",
-      url: "../assets/images/commons/mahatma-gandhi-studio-1931-84dac4.jpg",
-      sourceUrl: "https://commons.wikimedia.org/wiki/File:Mahatma-Gandhi,_studio,_1931.jpg",
-      caption: "Gandhi, the Indian National Congress turned mass anti-imperial resistance into a force the British Empire could not ignore.",
-      prompt: "If imperial control was 'predominantly maintained' between the wars, what does the rise of the Indian National Congress reveal about the change building beneath that continuity?"
+      title: "Lamine Senghor, Brussels, 1927",
+      url: "../assets/images/commons/lamine-senghor-a5855c.jpg",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Lamine_Senghor.jpg",
+      caption: "Lamine Senghor at a congress against colonial rule, February 1927.",
+      prompt: "What does this photograph show about how West Africans pushed back?"
     }
   ],
 
   evidenceLab: {
-    title: "Evidence Lab: Maintained, Gained, or Challenged",
-    task: "Choose one image and explain what it reveals about territorial holdings between the wars, whether imperial control was MAINTAINED, GAINED through conquest or treaty, or CHALLENGED by anti-imperial resistance.",
-    prompt: "This image shows... It is evidence that imperial control was [maintained / gained / challenged] because... It helps explain the continuities and changes in territorial holdings after World War I because..."
+    title: "Evidence Lab: Held, Gained or Pushed Back",
+    task: "Choose one card and explain what it shows about an empire that held land, an empire that gained land, or people who pushed back.",
+    prompt: "This card shows... It is evidence that... because... What it cannot show is..."
   },
 
   primarySource: {
-    title: "Primary Source: The Covenant of the League of Nations, Article 22 (1919)",
-    intro: "Article 22 of the League Covenant created the mandate system, the legal machinery that transferred former German and Ottoman territories to Britain and France. Read it for the gap between what it promises and what it delivers: the language of trusteeship and 'tutelage' wrapped around the reality of continued colonial control.",
-    text: "To those colonies and territories which as a consequence of the late war have ceased to be under the sovereignty of the States which formerly governed them and which are inhabited by peoples not yet able to stand by themselves under the strenuous conditions of the modern world, there should be applied the principle that the well-being and development of such peoples form a sacred trust of civilisation... The best method of giving practical effect to this principle is that the tutelage of such peoples should be entrusted to advanced nations who by reason of their resources, their experience or their geographical position can best undertake this responsibility, and who are willing to accept it, and that this tutelage should be exercised by them as Mandatories on behalf of the League.",
+    title: "Primary Source: Two Voices on One Land, 1919",
+    intro: "Two documents about the same land, written a few months apart in 1919. SOURCE A is from Article 22 of the Covenant, the founding document of the League of Nations. The winners of the war wrote it at the peace conference in Paris. SOURCE B is from the paper that the delegates of the General Syrian Congress wrote in Damascus on 2 July 1919 and handed to an American commission. Three dots (...) mark words left out. Some words to know: \"tutelage\" means teaching and guiding someone as if they were a child; a \"Mandatory\" is the country put in charge; \"provisionally\" means for now; the \"Turkish Empire\" is the Ottoman Empire. Bulgarians, Serbians, Greeks and Romanians had all won their independence from the Ottoman Empire in the hundred years or so before 1919.",
+    text: "SOURCE A: To those colonies and territories ... which are inhabited by peoples not yet able to stand by themselves under the strenuous conditions of the modern world, there should be applied the principle that the well-being and development of such peoples form a sacred trust of civilisation ... The best method of giving practical effect to this principle is that the tutelage of such peoples should be entrusted to advanced nations ... Certain communities formerly belonging to the Turkish Empire have reached a stage of development where their existence as independent nations can be provisionally recognized subject to the rendering of administrative advice and assistance by a Mandatory until such time as they are able to stand alone. The wishes of these communities must be a principal consideration in the selection of the Mandatory. / SOURCE B: 1. We ask absolutely complete political independence for Syria within these boundaries. ... 3. Considering the fact that the Arabs inhabiting the Syrian area are not naturally less gifted than other more advanced races and that they are by no means less developed than the Bulgarians, Serbians, Greeks, and Roumanians at the beginning of their independence, we protest against Article 22 of the Covenant of the League of Nations ... 6. We do not acknowledge any right claimed by the French Government in any part whatever of our Syrian country ...",
     questions: [
-      "According to Article 22, why are the former German and Ottoman territories not granted independence, and who decides which nations are 'advanced' enough to govern them?",
-      "The text calls colonial control a 'sacred trust of civilisation.' How does this rhetoric of 'tutelage' and 'preparing territories for self-governance' compare with the reality of continued imperial exploitation?",
-      "The Key Concept says imperial states 'predominantly maintained control over colonial holdings... in some cases [gaining] additional territories through... treaty settlement.' How is Article 22 itself the legal instrument of that maintained and gained control?"
+      "Source A: Find the words that describe the people who will be ruled, and the words that describe the countries that will rule them. What do these words tell you about how the writers saw the world?",
+      "Source B: In point 3 the delegates compare themselves with four other peoples. Why would they choose those four?",
+      "Who wrote each document, and what did each group want? Then use the lesson: which sentence in Source A was not kept in July 1920?"
     ]
   }
 };

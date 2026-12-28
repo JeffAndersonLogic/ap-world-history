@@ -1204,21 +1204,21 @@ Strong answer checklist: Use both causes, the war and the Depression. For each g
 
 ## 7.5 Unresolved Tensions After World War I
 
-**Where this sits.** Unit 7: Global Conflict, c. 1900 to the present. Empires did not end in 1918 — they reorganized: how Western and Japanese imperial states maintained and expanded territorial control between the wars while anti-imperial resistance built the pressure that would reshape the map
+**Where this sits.** Unit 7: Global Conflict, c. 1900 to the present. After the war, people across Asia and Africa asked for a say in who ruled them: how empires held on, how some gained more land by treaty or by conquest, and how people pushed back
 
 **College Board key concepts.**
 - Unit 7: Learning Objective E (Learning Objective): Explain the continuities and changes in territorial holdings from 1900 to the present.
 - KC-6.2.I.B (Governance): Between the two world wars, Western and Japanese imperial states predominantly maintained control over colonial holdings; in some cases, they gained additional territories through conquest or treaty settlement and in other cases faced anti-imperial resistance. Illustrative examples: Transfer of former German colonies to Great Britain and France under the system of League of Nations mandates, Manchukuo/Greater East Asia Co-Prosperity Sphere, Indian National Congress, West African resistance (strikes/congresses) to French rule.
 
-**Expected evidence terms.** League of Nations mandates, German East Africa, German South West Africa, Sykes-Picot Agreement, Syria, Lebanon, Iraq, Manchukuo, Greater East Asia Co-Prosperity Sphere, self-governance, Indian National Congress, Jallianwala Bagh massacre, mass protest, self-determination, West African resistance, strikes, congresses, French colonial rule, nationalism, anti-imperial resistance.
+**Expected evidence terms.** mandate, League of Nations, treaty settlement, Article 22, Syria, Iraq, Tanganyika, princely states, forced labor, Korea, conquest, Manchuria, Manchukuo, puppet state, Indian National Congress, Amritsar, Gandhi, non-cooperation, Salt March, civil disobedience, Lamine Senghor, Lomé, Thiès, strike, self-rule.
 
-**AP skill focus.** Continuity & change practice.
+**AP skill focus.** Sourcing practice: how a point of view limits a source.
 
-**Checkpoint 1 prompt.** Explain how Western and Japanese imperial states maintained and in some cases expanded control over territories between the two world wars. Use the League of Nations mandate system AND one example of territorial gain by conquest or treaty (the post-Ottoman Middle East mandates or Japanese Manchukuo) as your evidence, and explain the gap between the mandate system's rhetoric and its reality.
-Strong answer checklist: State the continuity first: imperial control was predominantly maintained between the wars. Use the mandate system to show gains by treaty settlement, and the rhetoric-versus-reality gap. Add one gain by conquest (Japanese Manchukuo) to show expansion, not just maintenance.
+**Checkpoint 1 prompt.** Between the two world wars most colonies stayed colonies, and some empires grew. First, explain ONE way an empire held on to a colony. Then explain ONE place where an empire gained land by treaty settlement and ONE place where an empire gained land by conquest. For each place, say which empire gained it and how.
+Strong answer checklist: Explain how the empire held on, not only that it did. For the treaty settlement, say who chose the new ruler. For the conquest, say what the army did.
 
-**Checkpoint 2 prompt.** Explain how anti-imperial resistance challenged imperial control between the wars. Use the Indian National Congress AND West African resistance (strikes/congresses) to French rule as your evidence, then explain why this resistance is the "change" set against the "continuity" of predominantly maintained imperial control.
-Strong answer checklist: Use both required examples: the Indian National Congress and West African strikes/congresses against French rule. Tie the resistance to the Learning Objective: it is the CHANGE running beneath maintained control. Close by naming these as the unresolved tensions that fuel Topic 7.6.
+**Checkpoint 2 prompt.** First, explain how people in India and people in West Africa resisted imperial rule. Use one example from each place, and say one thing resistance won and one thing it did not win. Then make a judgment: between 1919 and 1939, was change or continuity the bigger story in who ruled whose land? Use one change and one continuity as evidence, and give a reason for your judgment.
+Strong answer checklist: Use one example from India and one from West Africa. Say what the resistance won and what it did not win. Name one change and one continuity, each with evidence. Give a reason for your judgment. Using the word "although" can help.
 
 ## 7.6 Causes of World War II
 

@@ -13658,75 +13658,84 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "06",
           "module": "Checkpoint 1",
           "label": "Module 06, Checkpoint 1",
-          "prompt": "Explain how Western and Japanese imperial states maintained and in some cases expanded control over territories between the two world wars. Use the League of Nations mandate system AND one example of territorial gain by conquest or treaty (the post-Ottoman Middle East mandates or Japanese Manchukuo) as your evidence, and explain the gap between the mandate system's rhetoric and its reality.",
+          "prompt": "Between the two world wars most colonies stayed colonies, and some empires grew. First, explain ONE way an empire held on to a colony. Then explain ONE place where an empire gained land by treaty settlement and ONE place where an empire gained land by conquest. For each place, say which empire gained it and how.",
           "skill": "",
           "skills": [],
           "skillRaw": "",
           "skillFrom": "",
           "terms": [
-            "League of Nations mandates",
-            "German East Africa",
-            "German South West Africa",
-            "Sykes-Picot Agreement",
+            "mandate",
+            "League of Nations",
+            "treaty settlement",
+            "Article 22",
             "Syria",
-            "Lebanon",
             "Iraq",
+            "Tanganyika",
+            "princely states",
+            "forced labor",
+            "Korea",
+            "conquest",
+            "Manchuria",
             "Manchukuo",
-            "Greater East Asia Co-Prosperity Sphere",
-            "self-governance"
+            "puppet state"
           ],
           "criteria": [
-            "State the continuity first: imperial control was predominantly maintained between the wars.",
-            "Use the mandate system to show gains by treaty settlement, and the rhetoric-versus-reality gap.",
-            "Add one gain by conquest (Japanese Manchukuo) to show expansion, not just maintenance."
+            "Explain how the empire held on, not only that it did.",
+            "For the treaty settlement, say who chose the new ruler.",
+            "For the conquest, say what the army did."
           ],
           "learningTargets": [
-            "I can explain how Western and Japanese imperial states maintained or expanded control over territories between the two world wars.",
-            "I can explain how the League of Nations mandate system transferred former German and Ottoman territories to imperial powers."
+            "I can explain how Western and Japanese empires kept control of most of their colonies between the world wars, and how some gained more land by treaty settlement or by conquest."
           ],
           "successCriteria": [
-            "I can use specific evidence, League of Nations mandates over former German colonies, the post-Ottoman mandates in the Middle East, and Japan's creation of Manchukuo, to show that imperial states predominantly maintained and in some cases expanded territorial control after World War I.",
-            "I can explain the mandate system's rhetoric of 'preparing territories for self-governance' against the reality of continued colonial control, and explain how borders drawn without regard to ethnic and sectarian boundaries sowed future conflict."
+            "I can explain one way an empire held on to a colony (local people doing the work of ruling, laws and taxes, or force), one gain by treaty settlement (a mandate) and one gain by conquest (Manchuria)."
           ]
         },
         "checkpoint-two-response": {
           "ord": "10",
           "module": "Checkpoint 2",
           "label": "Module 10, Checkpoint 2",
-          "prompt": "Explain how anti-imperial resistance challenged imperial control between the wars. Use the Indian National Congress AND West African resistance (strikes/congresses) to French rule as your evidence, then explain why this resistance is the \"change\" set against the \"continuity\" of predominantly maintained imperial control.",
+          "prompt": "First, explain how people in India and people in West Africa resisted imperial rule. Use one example from each place, and say one thing resistance won and one thing it did not win. Then make a judgment: between 1919 and 1939, was change or continuity the bigger story in who ruled whose land? Use one change and one continuity as evidence, and give a reason for your judgment.",
           "skill": "",
           "skills": [],
           "skillRaw": "",
           "skillFrom": "",
           "terms": [
             "Indian National Congress",
-            "Jallianwala Bagh massacre",
-            "mass protest",
-            "self-determination",
-            "West African resistance",
-            "strikes",
-            "congresses",
-            "French colonial rule",
-            "nationalism",
-            "anti-imperial resistance"
+            "Amritsar",
+            "Gandhi",
+            "non-cooperation",
+            "Salt March",
+            "civil disobedience",
+            "Lamine Senghor",
+            "Lomé",
+            "Thiès",
+            "strike",
+            "mandate",
+            "Manchukuo",
+            "self-rule",
+            "Iraq"
           ],
           "criteria": [
-            "Use both required examples: the Indian National Congress and West African strikes/congresses against French rule.",
-            "Tie the resistance to the Learning Objective: it is the CHANGE running beneath maintained control.",
-            "Close by naming these as the unresolved tensions that fuel Topic 7.6."
+            "Use one example from India and one from West Africa.",
+            "Say what the resistance won and what it did not win.",
+            "Name one change and one continuity, each with evidence.",
+            "Give a reason for your judgment. Using the word \"although\" can help."
           ],
           "learningTargets": [
-            "I can explain how anti-imperial resistance, including the Indian National Congress and West African movements, challenged imperial control between the wars."
+            "I can explain how people in India and West Africa resisted imperial rule, and what their resistance changed and did not change.",
+            "I can explain what changed and what kept going in who ruled whose land after World War I, and judge which was the bigger story by 1939."
           ],
           "successCriteria": [
-            "I can use the Indian National Congress and West African strikes and congresses as evidence of anti-imperial resistance, and explain why that resistance is the 'change' set against the 'continuity' of maintained imperial control."
+            "I can use one example from India and one from West Africa to explain how people resisted, and say one thing resistance won and one thing it did not win.",
+            "I can name one change and one continuity between 1919 and 1939, support each with evidence, and give a reason for my judgment about which was bigger."
           ]
         },
         "evidence-response": {
           "ord": "07",
           "module": "Evidence Lab",
           "label": "Module 07, Evidence Lab",
-          "prompt": "Build a claim about why the settlement after World War I failed to resolve political tensions. Use at least two cards and explain a specific contradiction between a stated principle and an actual outcome.",
+          "prompt": "Make a claim about empires between the world wars: how they held or gained land, and how people answered. Use at least one card about an empire and one card about people pushing back, and quote or describe a detail from each. Say whether your cards corroborate or complicate one another. Then say what your cards cannot show. Remember who made each one, and what they wanted.",
           "skill": "",
           "skills": [],
           "skillRaw": "",
@@ -13740,12 +13749,12 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "02",
           "module": "First & 10, Question 1",
           "label": "Module 02, First & 10, Question 1",
-          "prompt": "Explain ONE continuity and ONE change in territorial holdings between the two world wars. Use specific evidence for each, for the continuity, how imperial states maintained control; for the change, how they gained new territory or how borders were redrawn.",
+          "prompt": "Between 1919 and 1939, name ONE place an empire gained by treaty settlement and ONE place an empire gained by conquest. For each, say who gained it and explain how.",
           "skill": "Continuity and Change",
           "skills": [
             "Continuity and Change"
           ],
-          "skillRaw": "Continuity & Change",
+          "skillRaw": "Continuity and Change",
           "skillFrom": "reading q-skill badge",
           "terms": [],
           "criteria": [],
@@ -13756,12 +13765,12 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "02",
           "module": "First & 10, Question 2",
           "label": "Module 02, First & 10, Question 2",
-          "prompt": "Compare the League of Nations mandate system and Japan's creation of Manchukuo as ways imperial states gained territory after WWI. Identify one meaningful similarity and one meaningful difference, and address how each was justified to the world.",
-          "skill": "Comparison",
+          "prompt": "Most colonies stayed colonies. Explain ONE way an empire held on to a colony between the wars. Then explain how people in India OR West Africa pushed back, and ONE thing their protest changed or did not change.",
+          "skill": "Continuity and Change",
           "skills": [
-            "Comparison"
+            "Continuity and Change"
           ],
-          "skillRaw": "Comparison",
+          "skillRaw": "Continuity and Change",
           "skillFrom": "reading q-skill badge",
           "terms": [],
           "criteria": [],
@@ -13772,12 +13781,12 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "02",
           "module": "First & 10, Question 3",
           "label": "Module 02, First & 10, Question 3",
-          "prompt": "Write a one-sentence claim answering this question: Did imperial control after World War I represent more continuity or more change? Then support your claim with one specific piece of evidence, from the mandate system, Manchukuo, the Indian National Congress, or West African resistance.",
-          "skill": "Argumentation",
+          "prompt": "Article 22 called the mandates \"a sacred trust of civilisation.\" Who wrote Article 22, and what did they want? Explain how knowing this changes the way you read those words.",
+          "skill": "Sourcing",
           "skills": [
-            "Argumentation"
+            "Sourcing"
           ],
-          "skillRaw": "Argumentation",
+          "skillRaw": "Sourcing",
           "skillFrom": "reading q-skill badge",
           "terms": [],
           "criteria": [],
@@ -13788,7 +13797,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "01",
           "module": "Map & Geography Check",
           "label": "Module 01, Map & Geography Check",
-          "prompt": "Locate the British and French empires, the former German colonies now held as mandates, the post-Ottoman Middle East, and Japanese-controlled Manchukuo. Which changes on this map represent new territorial GAINS, and which represent old control simply MAINTAINED? Where on the map would you mark the anti-imperial resistance that challenged these holdings?",
+          "prompt": "Choose one place from each color. For each one, say which empire ruled it and how it came to rule it. Then look at the dots: what do Damascus, Amritsar, Dandi, Lomé and Thiès have in common?",
           "skill": "",
           "skills": [],
           "skillRaw": "",
@@ -13802,7 +13811,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "08",
           "module": "Primary Source",
           "label": "Module 08, Primary Source",
-          "prompt": "According to Article 22, why are the former German and Ottoman territories not granted independence, and who decides which nations are 'advanced' enough to govern them? The text calls colonial control a 'sacred trust of civilisation.' How does this rhetoric of 'tutelage' and 'preparing territories for self-governance' compare with the reality of continued imperial exploitation? The Key Concept says imperial states 'predominantly maintained control over colonial holdings... in some cases [gaining] additional territories through... treaty settlement.' How is Article 22 itself the legal instrument of that maintained and gained control?",
+          "prompt": "Source A: Find the words that describe the people who will be ruled, and the words that describe the countries that will rule them. What do these words tell you about how the writers saw the world? Source B: In point 3 the delegates compare themselves with four other peoples. Why would they choose those four? Who wrote each document, and what did each group want? Then use the lesson: which sentence in Source A was not kept in July 1920?",
           "skill": "",
           "skills": [],
           "skillRaw": "",
@@ -13816,12 +13825,12 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "05",
           "module": "AP Skill Builder",
           "label": "Module 05, AP Skill Builder",
-          "prompt": "In three to four sentences, explain ONE continuity and ONE change in territorial holdings between the world wars. Use specific evidence (e.g., the League of Nations mandate system, Manchukuo, the Indian National Congress, or West African resistance), and explain what the relationship between the continuity and the change reveals about imperial power after World War I.",
-          "skill": "Continuity and Change",
+          "prompt": "What is the weakest point in Clemenceau's argument about the colonies? Explain it using his point of view or his purpose, and quote words from the letter. Then finish this sentence: \"Because the writer wanted ..., this letter is useful for showing ..., but it cannot show ...\"",
+          "skill": "Sourcing",
           "skills": [
-            "Continuity and Change"
+            "Sourcing"
           ],
-          "skillRaw": "Continuity & change practice",
+          "skillRaw": "Sourcing practice: how a point of view limits a source",
           "skillFrom": "skillBuilder.label",
           "terms": [],
           "criteria": [],
