@@ -1674,6 +1674,38 @@ module.exports = [
     note: 'BeHistorical instructional map. The dots mark places in the story. Shaded regions are approximate, not borders.'
   },
   {
+    // Topic 7.5. The Key Concept's three verbs on one map: held, gained by
+    // treaty settlement, gained by conquest, with the places in the story as
+    // dots. Not every colony or mandate is shaded, and the note says so.
+    id: 'topic-7-5',
+    code: 'Topic 7.5',
+    title: 'Whose Land? Empires Between the World Wars',
+    subtitle: 'Topic 7.5 \u00b7 Unresolved Tensions After World War I',
+    highlights: [
+      { zone: [77.5, 22, 8.5, 11], label: 'INDIA', labelSide: 'below', tone: 'sage', legend: 'Held: some of the colonies empires already ruled in 1914' },
+      { zone: [-6, 15, 11, 5], label: 'FRENCH WEST AFRICA', labelSide: 'above', tone: 'sage', legend: 'Held: some of the colonies empires already ruled in 1914' },
+      { zone: [127.6, 37.4, 2.6, 3.2], label: 'KOREA', labelSide: 'below', tone: 'sage', legend: 'Held: some of the colonies empires already ruled in 1914' },
+      { zone: [41, 33.5, 7, 4], label: 'SYRIA, IRAQ', labelSide: 'above', tone: 'plum', legend: 'Gained by treaty settlement, 1919 to 1922: some of the mandates' },
+      { zone: [12, 5.5, 4, 5], label: 'CAMEROON', labelSide: 'below', tone: 'plum', legend: 'Gained by treaty settlement, 1919 to 1922: some of the mandates' },
+      { zone: [35, -6, 5, 5], label: 'TANGANYIKA', labelSide: 'right', tone: 'plum', legend: 'Gained by treaty settlement, 1919 to 1922: some of the mandates' },
+      { zone: [126, 46.5, 8, 5], label: 'MANCHURIA', labelSide: 'above', tone: 'gold', legend: 'Gained by conquest: Manchuria, 1931 to 1932' }
+    ],
+    points: [
+      { at: [36.3, 33.5], label: 'Damascus', note: '1919 and 1920', side: 'left' },
+      { at: [74.9, 31.6], label: 'Amritsar', note: 'April 1919', side: 'right' },
+      { at: [72.8, 20.9], label: 'Dandi', note: 'April 1930', side: 'left' },
+      { at: [1.2, 6.1], label: 'Lom\u00e9', note: '1933', side: 'left' },
+      { at: [-16.9, 14.8], label: 'Thi\u00e8s', note: '1938', side: 'left' },
+      { at: [123.4, 41.8], label: 'Mukden', note: 'September 1931', side: 'left' }
+    ],
+    legend: [
+      { kind: 'area', tone: 'sage', text: 'Held: some of the colonies empires already ruled in 1914' },
+      { kind: 'area', tone: 'plum', text: 'Gained by treaty settlement, 1919 to 1922: some of the mandates' },
+      { kind: 'area', tone: 'gold', text: 'Gained by conquest: Manchuria, 1931 to 1932' }
+    ],
+    note: 'The dots mark places in the story. Shaded regions are approximate, not borders. Not every colony or mandate is shown.'
+  },
+  {
     // Combined lesson 7.45 (Topics 7.4 and 7.5). Two stories: governments that
     // took charge, and land that changed hands. Not every mandate is shaded.
     id: 'topic-7-45',
