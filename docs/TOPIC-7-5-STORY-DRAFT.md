@@ -94,7 +94,7 @@ later, a French army marched into Damascus. **They asked for a say. What happene
 **The winners divided the map.** The war had broken four empires (7.2). Two of them, the German and the
 Ottoman, had ruled land in Africa, the Pacific and the Middle East, and that land did not go free. On
 7 May 1919 the leaders of Britain, France, the United States and Italy decided who would run Germany's
-colonies. In April 1920, Britain and France shared out the Ottomans' Arab lands. Each piece was called a
+colonies. In April 1920, Britain and France shared out most of the Ottomans' Arab lands. Each piece was called a
 **mandate**: land ruled by one of the winners in the name of the **League of Nations**, the new body meant to
 keep the peace. The winners chose who got what. The League approved the terms and read a report once a year.
 Britain took most of German East Africa (now called Tanganyika), Palestine and Iraq. France took most of

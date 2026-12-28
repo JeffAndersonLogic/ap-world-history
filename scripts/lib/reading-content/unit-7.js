@@ -1061,169 +1061,260 @@ module.exports = {
     "moduleName": "First &amp; 10 Reading",
     "readingEyebrow": "First &amp; 10 Reading",
     "supportHeadings": {
-      "before": "Before You Read",
-      "target": "Reading Target"
+      "before": "The Story to Hold Onto",
+      "target": "Question for Today"
     },
     "showFooter": true,
-    "showFooterNote": true,
+    "showFooterNote": false,
     "headerSubtitle": "Topic 7.5, Unresolved Tensions After World War I &nbsp;|&nbsp; AP World History: Modern",
-    "titleHtml": "The Empire That Would Not <em>End</em>",
-    "deck": "The empires you watched collapse after 1900 left their colonies on the table, and the victors of World War I did not hand them back, they redistributed them. Between the wars, Western and Japanese imperial states predominantly maintained the control they had, gained more through mandates and conquest, and faced a rising tide of anti-imperial resistance. The Learning Objective asks the question directly: what changed in territorial holdings, and what stayed exactly the same?",
+    "titleHtml": "They Asked for a <em>Say</em>",
+    "deck": "In July 1919 a congress in Damascus asked for complete independence. One year later a French army marched into the city. After World War I, people across Asia and Africa asked for a say in who ruled them. This is the story of what the empires did next, and of the people who kept asking.",
     "skillTags": [
       "Continuity & Change",
-      "Comparison",
-      "Argumentation"
+      "Sourcing"
     ],
     "supportCards": {
-      "beforeYouRead": "Hold two ideas at once: <strong>continuity</strong> (imperial control was predominantly maintained) and <strong>change</strong> (territory was gained through mandates and conquest, and resistance was rising). For every development, ask: is this control MAINTAINED, territory GAINED, or empire CHALLENGED? Sort everything into those three buckets and the topic snaps into focus.",
-      "readingTarget": "By the end, you should be able to explain how Western and Japanese imperial states maintained and expanded control between the wars, how the League of Nations mandate system transferred former German and Ottoman territories to Britain and France, and how the Indian National Congress and West African resistance challenged imperial rule."
+      "beforeYouRead": "<strong>After the war, people across Asia and Africa asked for a say in who ruled them → the winning empires held on to most of their colonies → some gained more land, by treaty or by conquest → people pushed back, but in 1939 most colonies were still colonies.</strong> As you read, mark each event with a letter: <strong>H</strong> (an empire <em>held</em> what it had), <strong>T</strong> (gained land by <em>treaty</em>), <strong>C</strong> (gained land by <em>conquest</em>) or <strong>P</strong> (people <em>pushed back</em>).",
+      "readingTarget": "Between the two world wars, what changed in who ruled whose land, and what kept going?"
     },
     "vocabulary": [
-      "League of Nations Mandates",
-      "German East Africa",
-      "German South West Africa",
-      "Sykes-Picot Agreement",
-      "Syria",
-      "Lebanon",
-      "Iraq",
-      "Manchukuo",
-      "Co-Prosperity Sphere",
-      "Indian National Congress",
-      "Jallianwala Bagh",
-      "West African Resistance",
       "Self-Determination",
-      "Continuity & Change"
+      "Mandate",
+      "League of Nations",
+      "Treaty Settlement",
+      "Article 22",
+      "Princely States",
+      "Forced Labor",
+      "Conquest",
+      "Manchukuo",
+      "Puppet State",
+      "Greater East Asia Co-Prosperity Sphere",
+      "Indian National Congress",
+      "Amritsar",
+      "Civil Disobedience"
     ],
     "sections": [
       {
         "number": "1",
-        "label": "Contextualization",
-        "heading": "A Peace That Settled Nothing",
+        "label": "The Question",
+        "heading": "They Asked for a Say",
         "blocks": [
           {
             "type": "p",
-            "html": "In Topic 7.1 you watched empires crack, the <span class=\"kt\">Ottoman</span>, <span class=\"kt\">German</span>, Austro-Hungarian, and Russian empires all collapsed in the war's aftermath, leaving vast stretches of <span class=\"kt\">territory on the table</span>. In Topics 7.2 and 7.3 you saw the total war that brought them down. When the guns finally stopped in 1918, the map of the world was waiting to be redrawn, and the victors held the pen."
+            "html": "On 2 July 1919, delegates from across Syria met in the city of Damascus and wrote down what they wanted. For about four hundred years the Ottoman sultan had ruled their land. Now the Ottomans had lost the war. The delegates' first point was short: \"We ask absolutely complete political independence for Syria.\" They gave the paper to an American commission that had come to ask people what they wanted."
           },
           {
             "type": "p",
-            "html": "Here is the move that catches students off guard: those colonies did not become free. The empires of the losers were <span class=\"kt\">absorbed by the winners</span>. Between the two world wars, Western and Japanese imperial states <span class=\"kt\">predominantly maintained control</span> over the colonial holdings they already had, and several of them <span class=\"kt\">gained more</span>. The Learning Objective frames the whole topic as a question of <span class=\"kt\">continuities and changes in territorial holdings</span>: what changed, and what stayed the same?"
+            "html": "They had a reason to hope. In 1918 the American president, Woodrow Wilson, had said that \"peoples may now be dominated and governed only by their own consent.\" The idea is called <span class=\"kt\">self-determination</span>: a people chooses who governs it. The Syrians were not the only ones asking. In the spring of 1919 crowds also filled the streets in Korea, in Egypt and in India."
           },
           {
             "type": "p",
-            "html": "The core claim is the one to carry through every section: <span class=\"kt\">empires did not end in 1918, they reorganized.</span> The war redrew borders and changed which flag flew where, but the underlying fact of imperial control held. What changed sat on top of a deep continuity; what stayed the same generated tensions that the peace left unresolved."
+            "html": "One year later, a French army marched into Damascus. People had asked for a say. What happened?"
           }
         ],
         "callout": {
-          "label": "AP Thinking, Continuity &amp; Change",
-          "raw": "<p>Train yourself to sort every development into one of three buckets. <strong>MAINTAINED (continuity): Britain and France keep their pre-war empires. GAINED (change): mandates and Japanese conquest add new territory. CHALLENGED (change): the Indian National Congress and West African resistance push back. A continuity-and-change essay is really just naming what persisted, naming what shifted, and explaining how they relate.</strong></p>"
+          "label": "AP Thinking, Continuity and Change",
+          "raw": "<p><strong>Four letters.</strong> To see what changed and what kept going, sort the events. <strong>H</strong>: an empire held on to a colony. <strong>T</strong>: an empire gained land by treaty. <strong>C</strong>: an empire gained land by conquest. <strong>P</strong>: people pushed back. Which letter is continuity? Which ones are change?</p>"
         }
       },
       {
         "number": "2",
-        "label": "Key Concept",
-        "heading": "The Mandate System: Empire by Another Name",
+        "label": "By Treaty",
+        "heading": "The Winners Divide the Map",
         "blocks": [
           {
             "type": "p",
-            "html": "The first illustrative example of territorial gain is the <span class=\"kt\">League of Nations mandate system</span>. Former <span class=\"kt\">German colonies</span> were transferred to <span class=\"kt\">Great Britain and France</span>, <span class=\"kt\">German East Africa</span> (Tanzania) to Britain, <span class=\"kt\">German South West Africa</span> (Namibia) to South African control. On paper this was not conquest; it was international trusteeship, blessed by the new League of Nations."
+            "html": "The war had broken four empires (Topic 7.2). Two of them, the German and the Ottoman, had ruled land in Africa, the Pacific and the Middle East. Most of that land did not go free. In May 1919 the leaders of Britain, France, the United States and Italy decided who would run Germany's colonies. In April 1920 Britain and France shared out most of the Ottomans' Arab lands."
           },
           {
             "type": "p",
-            "html": "Listen to the rhetoric: the mandates existed, the Covenant said, to <span class=\"kt\">prepare territories for self-governance</span>, to hold them in trust until their peoples were \"able to stand by themselves.\" The reality was <span class=\"kt\">continued colonial exploitation</span>. The same resources were extracted, the same populations governed without consent, the same flag of empire flew, only the legal label had changed. The mandate system is the Key Concept's \"additional territories through treaty settlement\" wearing the costume of humanitarian progress."
+            "html": "Each piece was called a <span class=\"kt\">mandate</span>: land ruled by one of the winners in the name of the <span class=\"kt\">League of Nations</span>, a new organization meant to keep the peace. The winners chose who got what. The League approved the terms and read a report once a year. Gaining land by an agreement at the end of a war is called <span class=\"kt\">treaty settlement</span>. France took most of Cameroon and Togo, and Syria and Lebanon. Britain took most of German East Africa, now called Tanganyika, and Palestine and Iraq. Japan, which had fought on the winning side, took Germany's islands in the North Pacific."
           },
           {
             "type": "p",
-            "html": "The pattern repeated in the former Ottoman lands. The wartime <span class=\"kt\">Sykes-Picot Agreement (1916)</span> had already secretly divided the Middle East into British and French spheres; postwar mandates made it official, handing <span class=\"kt\">Syria and Lebanon</span> to France and <span class=\"kt\">Iraq</span> to Britain. Borders were drawn <span class=\"kt\">without regard to ethnic and sectarian boundaries</span>, straight lines serving imperial convenience, <span class=\"kt\">sowing future conflict</span> that would outlast the century."
+            "html": "The rules were in <span class=\"kt\">Article 22</span> of the League's Covenant, its founding document. It said that mandates were for \"peoples not yet able to stand by themselves under the strenuous conditions of the modern world,\" and that looking after these peoples was \"a sacred trust of civilisation.\" It made one promise: some lands that had been Ottoman would stand alone one day, and their people's wishes \"must be a principal consideration\" in choosing who ruled them. It promised no such thing to the people of the African and Pacific mandates."
+          },
+          {
+            "type": "p",
+            "html": "The Syrians had already said what they wished. If they had to accept help, they wanted it from the United States or Britain, for no more than twenty years. They wanted nothing from France. The American commission advised against giving all of Syria to France. Its report was put away and not printed until 1922. France got Syria. In July 1920 a French army beat a small Syrian force outside Damascus and took the city the next day. In Iraq, thousands of people died in a revolt against Britain in 1920. Britain then gave Iraq a king. In 1932 Iraq became independent, with British air bases still inside it."
           }
         ],
         "callout": {
-          "label": "AP Thinking, Argumentation",
-          "raw": "<p>Watch the gap between word and deed. <strong>The mandate system claimed to be a step TOWARD independence; in practice it was a tool of continued control. A strong argument names that contradiction explicitly: the rhetoric of \"tutelage\" and \"sacred trust\" legitimized empire precisely when colonized peoples were demanding the opposite. Quote the gap, don't just describe the policy.</strong></p>"
+          "label": "AP Thinking, Sourcing",
+          "raw": "<p><strong>Who wrote the rule?</strong> Article 22 was written by countries that had won the war and were about to receive the land. That is their <em>point of view</em>, and it helps explain the words \"not yet able.\" It is also a limit. Article 22 is good evidence of how the winners explained their rule. It cannot tell you what Syrians or Africans thought of it.</p>"
         }
       },
       {
         "number": "3",
-        "label": "Key Concept",
-        "heading": "Japan's Expansion — Gains by Conquest",
+        "label": "Holding On",
+        "heading": "Most Colonies Stayed Colonies",
         "blocks": [
           {
             "type": "p",
-            "html": "Not every gain came dressed as a mandate. <span class=\"kt\">Japan</span> was an imperial state that expanded the old-fashioned way, by <span class=\"kt\">conquest</span>. In 1931 its army seized Manchuria, and in 1932 it installed <span class=\"kt\">Manchukuo</span>, a <span class=\"kt\">puppet state</span> with a borrowed emperor and a flag of its own, but with every real decision made in Tokyo."
+            "html": "The new land is the exciting part. The bigger part is easy to miss: most colonies simply stayed colonies. Britain still ruled India. France still ruled most of West Africa. Japan still ruled Korea and Taiwan. With its new mandates, the British Empire was the largest in history. It covered about a quarter of the world's land."
           },
           {
             "type": "p",
-            "html": "Japan wrapped its expansion in anti-imperial language. The <span class=\"kt\">Greater East Asia Co-Prosperity Sphere</span> was advertised as <span class=\"kt\">Asian unity against Western imperialism</span>, Asia for the Asians, free of European masters. In practice it served <span class=\"kt\">Japanese interests</span>: a new empire built on the rhetoric of ending empires. The conquest drove <span class=\"kt\">rising tensions with China and the Western powers</span> that the fragile interwar order could not contain."
+            "html": "How could so few people hold so many? First, they used the people they ruled. In India about a thousand top officials, some of them Indian, sat above a population of about 350 million. Indian clerks, police and soldiers did most of the daily work of ruling. The <span class=\"kt\">princely states</span>, more than 500 lands ruled by Indian princes under British control, covered about two-fifths of the country."
           },
           {
             "type": "p",
-            "html": "This is the Key Concept's other route to \"additional territories\": where mandates were gains by <span class=\"kt\">treaty settlement</span>, Manchukuo was a gain by <span class=\"kt\">conquest</span>. And it points forward, Japanese expansion in East Asia is one of the lit fuses that <span class=\"kt\">foreshadows the next war in Topic 7.6.</span>"
+            "html": "Second, they made the laws and the taxes. In French West Africa an official could fine or jail most Africans without any court. Africans there owed a tax in cash, and the government also used <span class=\"kt\">forced labor</span>: in most places each man had to work about 8 to 13 days a year on roads and other public works for no pay. The people who were ruled paid for being ruled."
+          },
+          {
+            "type": "p",
+            "html": "Third, they used force. In March 1919 more than a million Koreans joined marches for independence from Japan. Japanese police and soldiers crushed the movement. Japan counted about 550 dead; a Korean count was about 7,500. Korea stayed Japanese."
           }
         ],
         "callout": {
-          "label": "AP Thinking, Comparison",
-          "raw": "<p>Compare the two paths to gain. <strong>Similarity: both the mandate system and Manchukuo expanded imperial control after WWI. Difference: mandates gained territory by treaty and called it trusteeship; Japan gained territory by conquest and called it liberation. Both used high-minded language to disguise the same fact, empire growing, not shrinking. Naming that shared disguise is a sophisticated comparison.</strong></p>"
+          "label": "AP Thinking, Continuity and Change",
+          "raw": "<p><strong>Continuity needs an explanation too.</strong> It is easy to write \"Britain kept India\" and stop. A strong answer says <em>how</em>. Choose one: local people who did the work of ruling, laws and taxes that no one voted for, or force. Then ask what would happen to an empire if the people it ruled stopped working for it.</p>"
         }
       },
       {
         "number": "4",
-        "label": "Key Concept",
-        "heading": "The Resistance: India, West Africa, and the Change Beneath",
+        "label": "By Conquest",
+        "heading": "Japan Takes Manchuria",
         "blocks": [
           {
             "type": "p",
-            "html": "Against the continuity of maintained empire ran the change the Key Concept names last: <span class=\"kt\">anti-imperial resistance</span>. In India, the <span class=\"kt\">Indian National Congress</span>, founded back in <span class=\"kt\">1885</span>, moved from polite <span class=\"kt\">petitions</span> toward <span class=\"kt\">mass protest</span>, learning to mobilize an entire subcontinent. Postwar discontent exploded after the <span class=\"kt\">Jallianwala Bagh massacre (1919)</span>, when British troops fired on an unarmed crowd at Amritsar, killing hundreds. The massacre <span class=\"kt\">galvanized the broader independence movement</span>, turning moderate grievance into a mass demand for self-rule."
+            "html": "Japan wanted more than it had been given. Its army guarded a railway in Manchuria, in the northeast of China. Army officers wanted all of Manchuria: its coal, its iron, its soybeans, and its place as a barrier against the Soviet Union. When the Great Depression hurt Japan (Topic 7.4), more Japanese were ready to listen to them."
           },
           {
             "type": "p",
-            "html": "In French West Africa, resistance took the shape of <span class=\"kt\">strikes, protests, and congresses</span> challenging <span class=\"kt\">French colonial rule</span>. These were organized political acts, workers and educated elites building institutions to press their claims, and beneath them grew a <span class=\"kt\">nationalist sentiment</span> and a <span class=\"kt\">demand for self-determination</span> that echoed from Amritsar to Dakar."
+            "html": "On the night of 18 September 1931 Japanese officers set off a small explosion on their own railway, near the city of Mukden, and blamed the Chinese. They had no orders from the government in Tokyo, but the government went along. Within months the army held a land about as big as France and Germany together. This was <span class=\"kt\">conquest</span>: taking land by force."
           },
           {
             "type": "p",
-            "html": "Now assemble the synthesis the Learning Objective wants: imperial control was <span class=\"kt\">predominantly maintained</span> (continuity) even as mandates and conquest <span class=\"kt\">redrew the map</span> (change) and resistance <span class=\"kt\">built pressure</span> (change). The tensions this left unresolved, arbitrary borders, conquered peoples, colonized populations demanding freedom, are the <span class=\"kt\">fuse for Topic 7.6</span>, and a thread to carry into the <span class=\"kt\">7.9 causation capstone.</span>"
+            "html": "In March 1932 a new country was announced there, called <span class=\"kt\">Manchukuo</span>. Its first ruler was Puyi, who as a child had been the last emperor of China (Topic 7.1). It looked like a country, but Japanese officers made the decisions. A state like that, with a local face and a foreign master, is called a <span class=\"kt\">puppet state</span>. The new state said it had been created \"by the will of the thirty million people.\" The League of Nations sent a commission to look. It reported that there had been no \"genuine and spontaneous independence movement.\" In 1933 the League voted against Japan, 42 to 1. Japan left the League and kept Manchuria."
+          },
+          {
+            "type": "p",
+            "html": "In 1940 Japan gave its growing empire a friendly name, the <span class=\"kt\">Greater East Asia Co-Prosperity Sphere</span>. It promised that Asian peoples would do well together, with Japan at the center. Put that beside \"a sacred trust.\" Both empires said that they ruled for the good of the people they ruled."
           }
         ],
         "callout": {
-          "label": "AP Thinking, Continuity &amp; Change",
-          "raw": "<p>The resistance IS the change, use it by name. <strong>The Indian National Congress and West African strikes and congresses are the CED's required evidence that maintained control was being challenged. Pair them against the continuity of empire and you have a complete continuity-and-change paragraph: what persisted (imperial control), what shifted (gains plus rising resistance), and why it mattered (unresolved tensions feeding the next war).</strong></p>"
+          "label": "AP Thinking, Sourcing",
+          "raw": "<p><strong>What does each speaker need?</strong> Manchukuo's leaders needed the world to believe that the people had chosen the new state. The League's commission had been sent to find out if that was true. When two sources disagree, ask what each one was <em>for</em>. Then ask which one had a reason to check.</p>"
+        }
+      },
+      {
+        "number": "5",
+        "label": "Pushing Back",
+        "heading": "India Finds the Weak Point",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "People pushed back. In India the largest movement was the <span class=\"kt\">Indian National Congress</span>, begun in 1885 to win Indians a say in their own government. More than a million Indians served overseas for Britain in World War I (Topic 7.3), and many hoped for self-rule in return. Instead, in March 1919, a new law let the government jail people without a trial. On 13 April 1919, in the city of <span class=\"kt\">Amritsar</span>, a British officer ordered Indian Army soldiers to fire on a crowd in a walled garden. The official count was 379 dead. The Congress said about 1,000."
+          },
+          {
+            "type": "p",
+            "html": "Mohandas Gandhi, who soon led the Congress, saw the empire's weak point: it ran on Indian work. If Indians stopped working for it, buying from it and obeying it, it could not run. In 1920 he asked people to leave British schools, courts and government jobs and to stop buying British cloth. Breaking a law in public, without violence, because you believe it is unjust is called <span class=\"kt\">civil disobedience</span>. Gandhi called the first campaign off in 1922, after a crowd killed 22 policemen."
+          },
+          {
+            "type": "p",
+            "html": "In December 1929 the Congress demanded complete independence, and Gandhi chose salt. It was a crime to make salt without the government's permission, and everyone, rich or poor, paid a tax on it. On 6 April 1930, after a walk of about 240 miles, he picked up a lump of salty mud on the beach at Dandi and broke the law. All along the coast, men, women and children made salt. More than 60,000 people were jailed during the campaign."
+          },
+          {
+            "type": "p",
+            "html": "What did it change? In 1937 about 30 million Indians voted, and the Congress governed most of India's provinces. What did it not change? Most adults still could not vote, and Britain kept control of the army and of dealings with other countries."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Continuity and Change",
+          "raw": "<p><strong>Look for both in one event.</strong> After the elections of 1937 Indians ran most of the provinces. That is a change. Britain still held the army. That is continuity. An answer that finds only one of the two has told half of the story.</p>"
+        }
+      },
+      {
+        "number": "6",
+        "label": "Pushing Back",
+        "heading": "West Africa Speaks, Marches and Strikes",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "In February 1927 a congress against colonial rule met in Brussels, in Belgium. One of the speakers was Lamine Senghor, from Senegal. Poison gas had ruined his health while he was fighting for France. A badly wounded French soldier got a pension of 15,390 francs a year, he said, and a wounded African soldier got 1,800. \"When we are needed to be slaughtered or to perform heavy labor, we are Frenchmen,\" he told the congress. \"But when it comes to giving us our rights, we are no longer Frenchmen.\""
+          },
+          {
+            "type": "p",
+            "html": "In January 1933, in Lomé, the main city of French-ruled Togo, thousands of people protested against new taxes. About four in five of them were women, and many of them traded in the city's markets. The new taxes were put on hold. Then soldiers came, and people were punished with fines and forced labor."
+          },
+          {
+            "type": "p",
+            "html": "In September 1938, at Thiès in Senegal, railway workers went on strike when their leader was sent away. Soldiers shot at least six of them dead. The strike ended when the government promised not to punish the strikers."
+          },
+          {
+            "type": "p",
+            "html": "These protests won some things: a tax put on hold, a promise of no punishment. But no French colony in West Africa won self-rule before 1939."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Continuity and Change",
+          "raw": "<p><strong>Weigh what resistance did.</strong> Avoid \"the protests failed\" and avoid \"the protests worked.\" Name what people did, what they won, and what stayed the same. Then compare: how was a strike in Senegal like salt in India?</p>"
+        }
+      },
+      {
+        "number": "7",
+        "label": "The Balance",
+        "heading": "1939: What Changed, What Kept Going?",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "By 1939 some things had changed. Germany's colonies and the Ottomans' Arab lands had new rulers. Japan held Manchuria. Iraq was independent, though British air bases stayed. Indians ran provincial governments. The movements against empire were larger and better organized."
+          },
+          {
+            "type": "p",
+            "html": "But most of the colonies of 1919 were still colonies in 1939, ruled by people they had not chosen. The bigger change in who ruled whose land came after 1945. In that year the United Nations, which replaced the League, began with 51 member countries. Today it has 193, and many of the newer ones were once colonies. Namibia, one of the mandates handed out in 1919, became independent only in 1990. Unit 8 tells that story."
+          },
+          {
+            "type": "p",
+            "html": "So they asked for a say. What happened? The winning empires held on, and some of them grew. The people who were asking did not stop."
+          },
+          {
+            "type": "p",
+            "html": "One question is left. The peace had left Germany angry, and Japan had shown that a country could take land by force and keep it. Who tried it next? That is Topic 7.6."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Continuity and Change",
+          "raw": "<p><strong>Make a judgment.</strong> By 1939, was the bigger story change or continuity? There is no single right answer, but a good one uses both. Try this shape: \"Although ... changed, ... kept going, because ...\"</p>"
         }
       }
     ],
-    "takeaway": "After World War I, the defeated empires' colonies did not become free, between the wars, Western and Japanese imperial states <strong>predominantly maintained control</strong> and in some cases <strong>gained more</strong>. The <strong>League of Nations mandate system</strong> transferred former <strong>German colonies</strong> to Britain and France (German East Africa to Britain, German South West Africa to South African control) and divided the post-Ottoman Middle East via <strong>Sykes-Picot</strong>, France over Syria and Lebanon, Britain over Iraq, drawing borders that ignored ethnic and sectarian lines. <strong>Japan</strong> gained by conquest, creating the puppet state of <strong>Manchukuo</strong> and the <strong>Greater East Asia Co-Prosperity Sphere</strong>. But empire was challenged: the <strong>Indian National Congress</strong> (galvanized by the 1919 Jallianwala Bagh massacre) and <strong>West African strikes and congresses</strong> against French rule pushed for self-determination. Continuity (control maintained) and change (territory gained, resistance rising) at once, the unresolved tensions that fuel Topic 7.6.",
+    "takeaway": "After World War I, people across Asia and Africa asked for a say in who ruled them. The winning empires mostly <strong>held on</strong> to their colonies, with local people doing much of the work of ruling, with laws and taxes, and with force. Some gained more land: by <strong>treaty settlement</strong>, when Britain, France, Japan and others took German and Ottoman lands as <strong>mandates</strong>, and by <strong>conquest</strong>, when Japan took Manchuria and set up <strong>Manchukuo</strong>. People <strong>pushed back</strong>: the <strong>Indian National Congress</strong> in India, and congresses, a tax protest and strikes in West Africa. They won some things. In 1939 most colonies were still colonies.",
     "checkBadge": "Check Your Thinking",
-    "checkTitle": "Three Questions, Three AP Skills",
+    "checkTitle": "Three Questions, Four Letters",
     "questions": [
       {
-        "num": "1",
-        "skill": "Continuity & Change",
-        "text": "Explain ONE continuity and ONE change in territorial holdings between the two world wars. Use specific evidence for each, for the continuity, how imperial states maintained control; for the change, how they gained new territory or how borders were redrawn.",
-        "placeholder": "One continuity was... shown by... One change was... shown by..."
+        "num": "01",
+        "skill": "Continuity and Change",
+        "text": "Between 1919 and 1939, name ONE place an empire gained by treaty settlement and ONE place an empire gained by conquest. For each, say who gained it and explain how.",
+        "placeholder": "By treaty settlement, ... gained ... when... By conquest, ... gained ... when..."
       },
       {
-        "num": "2",
-        "skill": "Comparison",
-        "text": "Compare the League of Nations mandate system and Japan's creation of Manchukuo as ways imperial states gained territory after WWI. Identify one meaningful similarity and one meaningful difference, and address how each was justified to the world.",
-        "placeholder": "Both gained territory by... However, the mandate system... while Manchukuo... Each was justified as..."
+        "num": "02",
+        "skill": "Continuity and Change",
+        "text": "Most colonies stayed colonies. Explain ONE way an empire held on to a colony between the wars. Then explain how people in India OR West Africa pushed back, and ONE thing their protest changed or did not change.",
+        "placeholder": "One way an empire held on was... In ..., people pushed back by... This changed... It did not change..."
       },
       {
-        "num": "3",
-        "skill": "Argumentation",
-        "text": "Write a one-sentence claim answering this question: Did imperial control after World War I represent more continuity or more change? Then support your claim with one specific piece of evidence, from the mandate system, Manchukuo, the Indian National Congress, or West African resistance.",
-        "placeholder": "State your one-sentence claim, then provide one specific piece of evidence..."
+        "num": "03",
+        "skill": "Sourcing",
+        "text": "Article 22 called the mandates \"a sacred trust of civilisation.\" Who wrote Article 22, and what did they want? Explain how knowing this changes the way you read those words.",
+        "placeholder": "Article 22 was written by... They wanted... Knowing this, I read \"sacred trust\" as..."
       }
     ],
-    "builderBody": "Build a prompt to share your thinking with your AI Coach. The coach will give you feedback on your historical reasoning, suggest stronger evidence, and push your analysis deeper.",
     "submitNote": "Organize your thinking here, submit your final work in Canvas.",
-    "footerNote": "Topic 7.5, Unresolved Tensions After World War I",
+    "footerNote": "",
     "navPrev": {
       "href": "#",
-      "label": "← Map &amp; Geography"
+      "label": "&#8592; Map &amp; Geography"
     },
     "navNext": {
       "href": "#",
-      "label": "Content Delivery →"
+      "label": "Content Delivery &#8594;"
     },
     "lessonFile": "",
-    "padQuestionNumbers": false,
+    "padQuestionNumbers": true
   },
   "7.6": {
     "topicKey": "7.6",
