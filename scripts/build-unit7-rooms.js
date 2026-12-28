@@ -244,7 +244,7 @@ const scenarios = [
       E('promise', 'A British and French Promise, November 1918', 'Britain and France told people in Syria that they wanted governments based on the “free choice of the native population.”', 'Shows what the two empires said in public.'),
       E('agreement', 'A Secret Agreement, 1916', 'During the war Britain and France secretly agreed how to divide the Ottomans’ Arab lands. Syria was to be France’s part. The agreement became public in 1917.', 'Shows what the two empires had planned in private.'),
       E('soldiers', 'Who Holds the Ground', 'A British general commands all of the soldiers in Syria. French officers run the coast. Arab officers run Damascus and the land to the east.', 'Shows who has power now, whatever the papers say.'),
-      E('colonies', 'What Has Been Done Already', 'On 7 May four leaders chose who would rule Germany’s colonies. They did not ask the people who live there.', 'Shows what the winners can do when no one stops them.')
+      E('colonies', 'What Has Been Done Already', 'On 7 May four leaders chose who would rule most of Germany’s colonies. They did not ask the people who live there.', 'Shows what the winners can do when no one stops them.')
     ],
     decisions: [
       D('rule', 'Decide who rules Syria', 'Who should rule Syria now?', [
@@ -260,7 +260,7 @@ const scenarios = [
       D('limits', 'Decide the limits', 'Whoever has power in Syria, now or later, what should limit it?', [
         O('date', 'Set an end date', 'Write down the year when any outside country must leave.', 'Everyone will know if the promise is broken.', 'No one knows what Syria will need in twenty years.', 'Outside rule would have an end that the ruler cannot move alone.'),
         O('assembly', 'Give an elected assembly the vote', 'Let Syrians elect an assembly that must agree to laws and taxes.', 'The people who are ruled can say no every year, not just once.', 'An outside power, or a king, may try to close it.', 'Power would begin to move to the people who live there.'),
-        O('league', 'Let the League watch', 'Ask for a report to the League of Nations each year, and let Syrians write to it.', 'Someone outside will be asking questions.', 'The League has no army, and its strongest members are empires.', 'Rule would be watched, but not stopped.')
+        O('league', 'Let the League watch', 'Article 22 already asks for a report each year. Go further: let Syrians write to the League of Nations themselves.', 'Someone outside will be asking questions.', 'The League has not started work yet. It will have no army, and its strongest members will be empires.', 'Rule would be watched, but not stopped.')
       ])
     ],
     reflectionPrompt: 'Look at your three decisions. Name one thing that would change for the people of Syria and one thing that would stay the same as under the Ottomans. Then compare Syria with India or West Africa: how was the way people there pushed back similar or different?',

@@ -1124,7 +1124,7 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "The war had broken four empires (Topic 7.2). Two of them, the German and the Ottoman, had ruled land in Africa, the Pacific and the Middle East. Most of that land did not go free. In May 1919 the leaders of Britain, France, the United States and Italy decided who would run Germany's colonies. In April 1920 Britain and France shared out most of the Ottomans' Arab lands."
+            "html": "The war had broken four empires (Topic 7.2). Two of them, the German and the Ottoman, had ruled land in Africa, the Pacific and the Middle East. Most of that land did not go free. In May 1919 the leaders of Britain, France, the United States and Italy decided who would run most of Germany's colonies. In April 1920 Britain and France shared out most of the Ottomans' Arab lands."
           },
           {
             "type": "p",
@@ -1132,7 +1132,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "The rules were in <span class=\"kt\">Article 22</span> of the League's Covenant, its founding document. It said that mandates were for \"peoples not yet able to stand by themselves under the strenuous conditions of the modern world,\" and that looking after these peoples was \"a sacred trust of civilisation.\" It made one promise: some lands that had been Ottoman would stand alone one day, and their people's wishes \"must be a principal consideration\" in choosing who ruled them. It promised no such thing to the people of the African and Pacific mandates."
+            "html": "The rules were in <span class=\"kt\">Article 22</span> of the League's Covenant, its founding document. It said that mandates were for \"peoples not yet able to stand by themselves under the strenuous conditions of the modern world,\" and that looking after these peoples was \"a sacred trust of civilisation.\" Did the people there get a say in who ruled them? Only some did, on paper. For some lands that had been Ottoman, the people's wishes \"must be a principal consideration.\" The rule said nothing like that about the African and Pacific mandates."
           },
           {
             "type": "p",
@@ -1141,7 +1141,7 @@ module.exports = {
         ],
         "callout": {
           "label": "AP Thinking, Sourcing",
-          "raw": "<p><strong>Who wrote the rule?</strong> Article 22 was written by countries that had won the war and were about to receive the land. That is their <em>point of view</em>, and it helps explain the words \"not yet able.\" It is also a limit. Article 22 is good evidence of how the winners explained their rule. It cannot tell you what Syrians or Africans thought of it.</p>"
+          "raw": "<p><strong>Who is speaking?</strong> A source always has a <em>point of view</em>. Before you trust the words \"not yet able,\" stop and ask: who wrote this rule, and what were they about to get? Then ask whose voice is missing. You will need your answers for Question 3.</p>"
         }
       },
       {
@@ -1151,7 +1151,7 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "The new land is the exciting part. The bigger part is easy to miss: most colonies simply stayed colonies. Britain still ruled India. France still ruled most of West Africa. Japan still ruled Korea and Taiwan. With its new mandates, the British Empire was the largest in history. It covered about a quarter of the world's land."
+            "html": "The new land is the exciting part. The other part is easy to miss: most colonies simply stayed colonies. Britain still ruled India. France still ruled most of West Africa. Japan still ruled Korea and Taiwan. With its new mandates, the British Empire was the largest in history. It covered about a quarter of the world's land."
           },
           {
             "type": "p",
@@ -1190,7 +1190,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "In 1940 Japan gave its growing empire a friendly name, the <span class=\"kt\">Greater East Asia Co-Prosperity Sphere</span>. It promised that Asian peoples would do well together, with Japan at the center. Put that beside \"a sacred trust.\" Both empires said that they ruled for the good of the people they ruled."
+            "html": "In 1940 Japan announced a plan for a large region of Asia under its leadership, including lands it did not hold yet. The plan had a friendly name, the <span class=\"kt\">Greater East Asia Co-Prosperity Sphere</span>. It promised that Asian peoples would do well together, with Japan at the center. Put that beside \"a sacred trust.\" Both empires said that they ruled for the good of the people they ruled."
           }
         ],
         "callout": {
@@ -1205,7 +1205,7 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "People pushed back. In India the largest movement was the <span class=\"kt\">Indian National Congress</span>, begun in 1885 to win Indians a say in their own government. More than a million Indians served overseas for Britain in World War I (Topic 7.3), and many hoped for self-rule in return. Instead, in March 1919, a new law let the government jail people without a trial. On 13 April 1919, in the city of <span class=\"kt\">Amritsar</span>, a British officer ordered Indian Army soldiers to fire on a crowd in a walled garden. The official count was 379 dead. The Congress said about 1,000."
+            "html": "People pushed back. In India the largest movement was the <span class=\"kt\">Indian National Congress</span>, begun in 1885 to win Indians a say in their own government. More than a million Indians served overseas for Britain in World War I (Topic 7.3), and many hoped for self-rule in return. A law of December 1919 gave Indians a small share in governing the provinces. But first, in March 1919, came a law that let the government jail people without a trial. On 13 April 1919, in the city of <span class=\"kt\">Amritsar</span>, a British officer ordered Indian Army soldiers to fire on a crowd in a walled garden. The official count was 379 dead. The Congress said about 1,000."
           },
           {
             "type": "p",
@@ -1217,7 +1217,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "What did it change? In 1937 about 30 million Indians voted, and the Congress governed most of India's provinces. What did it not change? Most adults still could not vote, and Britain kept control of the army and of dealings with other countries."
+            "html": "What did it change? By 1937 about 30 million Indians had the right to vote, about half of them used it, and the Congress governed most of India's provinces. What did it not change? Most adults still could not vote, and Britain kept control of the army and of dealings with other countries."
           }
         ],
         "callout": {
@@ -1232,11 +1232,11 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "In February 1927 a congress against colonial rule met in Brussels, in Belgium. One of the speakers was Lamine Senghor, from Senegal. Poison gas had ruined his health while he was fighting for France. A badly wounded French soldier got a pension of 15,390 francs a year, he said, and a wounded African soldier got 1,800. \"When we are needed to be slaughtered or to perform heavy labor, we are Frenchmen,\" he told the congress. \"But when it comes to giving us our rights, we are no longer Frenchmen.\""
+            "html": "In February 1927 a congress against colonial rule met in Brussels, in Belgium. One of the speakers was Lamine Senghor, from Senegal. Poison gas had ruined his health while he was fighting for France. A French soldier who was wounded so badly that he could not move by himself got a pension of 15,390 francs a year, he said. An African soldier with the same wounds got 1,800. \"When we are needed to be slaughtered or to perform heavy labor, we are Frenchmen,\" he told the congress. \"But when it comes to giving us our rights, we are no longer Frenchmen ...\""
           },
           {
             "type": "p",
-            "html": "In January 1933, in Lomé, the main city of French-ruled Togo, thousands of people protested against new taxes. About four in five of them were women, and many of them traded in the city's markets. The new taxes were put on hold. Then soldiers came, and people were punished with fines and forced labor."
+            "html": "In January 1933, in Lomé, the main city of French-ruled Togo, thousands of people protested against new taxes. About four in five of them were women, and many of them traded in the city's markets. The new taxes were put on hold. Then soldiers came. In February people were shot dead, and the city was punished with fines and forced labor."
           },
           {
             "type": "p",
@@ -1259,7 +1259,7 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "By 1939 some things had changed. Germany's colonies and the Ottomans' Arab lands had new rulers. Japan held Manchuria. Iraq was independent, though British air bases stayed. Indians ran provincial governments. The movements against empire were larger and better organized."
+            "html": "By 1939 some things had changed. Germany's colonies and the Ottomans' Arab lands had new rulers. Japan held Manchuria. Iraq was independent, though British air bases stayed. From 1937 Indians ran provincial governments, and in India the movement against empire was larger and better organized."
           },
           {
             "type": "p",
@@ -1280,7 +1280,7 @@ module.exports = {
         }
       }
     ],
-    "takeaway": "After World War I, people across Asia and Africa asked for a say in who ruled them. The winning empires mostly <strong>held on</strong> to their colonies, with local people doing much of the work of ruling, with laws and taxes, and with force. Some gained more land: by <strong>treaty settlement</strong>, when Britain, France, Japan and others took German and Ottoman lands as <strong>mandates</strong>, and by <strong>conquest</strong>, when Japan took Manchuria and set up <strong>Manchukuo</strong>. People <strong>pushed back</strong>: the <strong>Indian National Congress</strong> in India, and congresses, a tax protest and strikes in West Africa. They won some things. In 1939 most colonies were still colonies.",
+    "takeaway": "After World War I, people across Asia and Africa asked for a say in who ruled them. The winning empires mostly <strong>held on</strong> to their colonies, with local people doing much of the work of ruling, with laws and taxes, and with force. Some gained more land: by <strong>treaty settlement</strong>, when Britain, France, Japan and others took German and Ottoman lands as <strong>mandates</strong>, and by <strong>conquest</strong>, when Japan took Manchuria and set up <strong>Manchukuo</strong>. People <strong>pushed back</strong>: the <strong>Indian National Congress</strong> in India, and West Africans, who spoke out at a congress in Brussels, protested a tax in Lomé and went on strike at Thiès. They won some things. In 1939 most colonies were still colonies.",
     "checkBadge": "Check Your Thinking",
     "checkTitle": "Three Questions, Four Letters",
     "questions": [

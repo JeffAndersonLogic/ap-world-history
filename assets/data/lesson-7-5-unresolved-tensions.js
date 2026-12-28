@@ -129,7 +129,7 @@ window.BEHISTORICAL_LESSON = {
       {
         title: "II. The Winners Divide the Map (T)",
         bullets: [
-          "In **May 1919** the leaders of Britain, France, the United States and Italy decided who would run Germany's colonies. In **April 1920** Britain and France shared out most of the Ottomans' Arab lands. Gaining land by an agreement at the end of a war is called **treaty settlement**.",
+          "In **May 1919** the leaders of Britain, France, the United States and Italy decided who would run most of Germany's colonies. In **April 1920** Britain and France shared out most of the Ottomans' Arab lands. Gaining land by an agreement at the end of a war is called **treaty settlement**.",
           "Each piece was a **mandate**: land ruled by one of the winners in the name of the **League of Nations**. **France** took most of Cameroon and Togo, and Syria and Lebanon. **Britain** took most of German East Africa (now called Tanganyika), Palestine and Iraq. **Japan** took Germany's islands in the North Pacific.",
           "**Article 22** of the League's Covenant said mandates were for \"peoples not yet able to stand by themselves\" and called their care \"a sacred trust of civilisation.\" The winners wrote those words.",
           "The Syrians had refused French rule in writing. In **July 1920** a French army beat a small Syrian force and took Damascus. In Iraq thousands died in a revolt against Britain in 1920. Iraq became independent in **1932**, with British air bases still there."
@@ -144,14 +144,14 @@ window.BEHISTORICAL_LESSON = {
       {
         title: "III. Most Colonies Stayed Colonies (H)",
         bullets: [
-          "This is the biggest part of the story. Britain still ruled India, France still ruled most of West Africa, and Japan still ruled Korea and Taiwan. With its mandates, the **British Empire** was the largest in history, about a quarter of the world's land.",
+          "This part is easy to miss. Britain still ruled India, France still ruled most of West Africa, and Japan still ruled Korea and Taiwan. With its mandates, the **British Empire** was the largest in history, about a quarter of the world's land.",
           "**Local people did the work.** In India about **1,000** top officials, some of them Indian, sat above about **350 million** people. Indian clerks, police and soldiers did most of the daily work of ruling, and more than 500 Indian princes ruled their own states under British control.",
           "**Laws and taxes.** In French West Africa an official could fine or jail most Africans without any court. People owed a tax in cash, and in most places each man also had to work about 8 to 13 days a year for no pay.",
           "**Force.** In **March 1919** more than a million Koreans joined marches for independence. Japanese police and soldiers crushed the movement. Japan counted about 550 dead; a Korean count was about 7,500."
         ],
         image: {
           title: "Whose land?",
-          caption: "A BeHistorical instructional map: some places that empires held, some they gained by treaty and by conquest, and places where people pushed back. Shaded regions are approximate, and not every colony or mandate is shown.",
+          caption: "A BeHistorical instructional map: some places that empires held, and some they gained by treaty and by conquest. The dots mark five places in this topic's story. Shaded regions are approximate, and not every colony or mandate is shown.",
           url: "../assets/images/instructional-maps/topic-7-5.svg",
           sourceUrl: "../assets/images/instructional-maps/topic-7-5.svg"
         }
@@ -162,7 +162,7 @@ window.BEHISTORICAL_LESSON = {
           "Army officers wanted all of **Manchuria**, in the northeast of China: its coal, iron and soybeans, and a barrier against the Soviet Union. When the Depression hurt Japan, more people were ready to listen to them.",
           "On **18 September 1931** Japanese officers set off a small explosion on their own railway near **Mukden** and blamed the Chinese. They had no orders from Tokyo, but the government went along. This was gaining land **by conquest**.",
           "In 1932 a new country was announced: **Manchukuo**. Its ruler was **Puyi**, who had been China's last emperor as a child. Japanese officers made the decisions, so it was a **puppet state**.",
-          "The new state said it was made \"by the will of the thirty million people.\" A League commission found no \"genuine and spontaneous independence movement.\" The League voted 42 to 1 against Japan. Japan left the League and kept Manchuria. In 1940 it named its growing empire the **Greater East Asia Co-Prosperity Sphere**."
+          "The new state said it was made \"by the will of the thirty million people.\" A League commission found no \"genuine and spontaneous independence movement.\" The League voted 42 to 1 against Japan. Japan left the League and kept Manchuria. In 1940 it announced a plan for a region under its leadership, the **Greater East Asia Co-Prosperity Sphere**."
         ],
         image: {
           title: "The League's commission in Shanghai, 1932",
@@ -174,10 +174,10 @@ window.BEHISTORICAL_LESSON = {
       {
         title: "V. India Finds the Weak Point (P)",
         bullets: [
-          "The **Indian National Congress**, begun in **1885**, asked for Indians to have a say in their own government. More than a million Indians served overseas in the war, and many hoped for self-rule. Instead, a law of March 1919 let the government jail people without a trial.",
+          "The **Indian National Congress**, begun in **1885**, asked for Indians to have a say in their own government. More than a million Indians served overseas in the war, and many hoped for self-rule. A law of December 1919 gave a small share of provincial government. But first, in March, came a law that let the government jail people without a trial.",
           "On **13 April 1919** in **Amritsar** a British officer ordered Indian Army soldiers to fire on a crowd in a walled garden. The official count was 379 dead; the Congress said about 1,000.",
           "**Gandhi** saw the weak point: the empire ran on Indian work. In 1920 he asked Indians to leave British schools, courts and jobs and stop buying British cloth. On **6 April 1930**, after a walk of about 240 miles, he broke the law by making salt. More than 60,000 people were jailed in that campaign.",
-          "**Changed:** in 1937 about 30 million Indians voted, and the Congress governed most provinces. **Not changed:** most adults could not vote, and Britain kept the army and foreign affairs."
+          "**Changed:** by 1937 about 30 million Indians had the right to vote, about half of them used it, and the Congress governed most provinces. **Not changed:** most adults could not vote, and Britain kept the army and foreign affairs."
         ],
         image: {
           title: "Gandhi on the Salt March, 1930",
@@ -189,8 +189,8 @@ window.BEHISTORICAL_LESSON = {
       {
         title: "VI. West Africa Speaks, Marches and Strikes (P)",
         bullets: [
-          "**A congress.** In **February 1927**, in Brussels, **Lamine Senghor** of Senegal, a veteran hurt by poison gas, told a congress against colonial rule: \"When we are needed to be slaughtered or to perform heavy labor, we are Frenchmen. But when it comes to giving us our rights, we are no longer Frenchmen.\"",
-          "**A tax protest.** In **January 1933**, in **Lomé** in French-ruled Togo, thousands of people protested against new taxes. About four in five were women. The new taxes were put on hold; then soldiers came, with fines and forced labor.",
+          "**A congress.** In **February 1927**, in Brussels, **Lamine Senghor** of Senegal, a veteran hurt by poison gas, told a congress against colonial rule: \"When we are needed to be slaughtered or to perform heavy labor, we are Frenchmen. But when it comes to giving us our rights, we are no longer Frenchmen ...\"",
+          "**A tax protest.** In **January 1933**, in **Lomé** in French-ruled Togo, thousands of people protested against new taxes. About four in five were women. The new taxes were put on hold; then soldiers came, people were shot dead, and the city was punished with fines and forced labor.",
           "**A strike.** In **September 1938**, at **Thiès** in Senegal, railway workers went on strike when their leader was sent away. Soldiers shot at least six dead. The government promised not to punish the strikers.",
           "The protests won some things. **No French colony in West Africa won self-rule before 1939.**"
         ],
@@ -204,7 +204,7 @@ window.BEHISTORICAL_LESSON = {
       {
         title: "VII. 1939: What Changed, What Kept Going?",
         bullets: [
-          "**Changed by 1939:** German colonies and Ottoman Arab lands had new rulers. Japan held Manchuria. Iraq was independent, though British air bases stayed. Indians ran provincial governments. The movements against empire were larger and better organized.",
+          "**Changed by 1939:** German colonies and Ottoman Arab lands had new rulers. Japan held Manchuria. Iraq was independent, though British air bases stayed. From 1937 Indians ran provincial governments, and the movement in India was larger and better organized.",
           "**Kept going:** most of the colonies of 1919 were still colonies, ruled by people they had not chosen.",
           "**After 1945:** most colonies became independent. The United Nations began with 51 member countries and has 193 today. Namibia, one of the mandates of 1919, became independent only in 1990. Unit 8 tells that story.",
           "The peace had left Germany angry, and Japan had shown that a country could take land by force and keep it. **Who tried it next?** That is Topic 7.6."
@@ -223,9 +223,9 @@ window.BEHISTORICAL_LESSON = {
     title: "Map: Whose Land? Empires Between the World Wars",
     url: "../assets/images/instructional-maps/topic-7-5.svg",
     sourceUrl: "../assets/images/instructional-maps/topic-7-5.svg",
-    caption: "A BeHistorical instructional map: examples of land that empires held, gained by treaty settlement and gained by conquest, and places where people pushed back. Shaded regions are approximate, and not every colony or mandate is shown.",
+    caption: "A BeHistorical instructional map: examples of land that empires held, gained by treaty settlement and gained by conquest. The dots mark five places in this topic's story. Shaded regions are approximate, and not every colony or mandate is shown.",
     intro: "Three colors show three ways an empire could have land between the wars: it already held it, it gained it by treaty, or it gained it by conquest. The dots mark places in the story.",
-    prompt: "Choose one place from each color. For each one, say which empire ruled it and how it came to rule it. Then look at the dots: what do Damascus, Amritsar, Dandi, Lomé and Thiès have in common?",
+    prompt: "Choose one place from each color. For each one, say which empire ruled it between the wars, and whether that empire already held it, gained it by treaty or gained it by conquest. Then look at the dots: what do Damascus, Amritsar, Dandi, Lomé and Thiès have in common?",
     notes: [
       "Three colors mark land that was **held**, gained by **treaty settlement** and gained by **conquest**. The map shows examples, not every colony or mandate.",
       "**Lomé** was in Togo, a mandate that France ruled. **Thiès** was in Senegal, a colony France had held since before the war.",

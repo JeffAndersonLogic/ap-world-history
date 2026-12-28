@@ -93,7 +93,7 @@ later, a French army marched into Damascus. **They asked for a say. What happene
 
 **The winners divided the map.** The war had broken four empires (7.2). Two of them, the German and the
 Ottoman, had ruled land in Africa, the Pacific and the Middle East, and that land did not go free. On
-7 May 1919 the leaders of Britain, France, the United States and Italy decided who would run Germany's
+7 May 1919 the leaders of Britain, France, the United States and Italy decided who would run most of Germany's
 colonies. In April 1920, Britain and France shared out most of the Ottomans' Arab lands. Each piece was called a
 **mandate**: land ruled by one of the winners in the name of the **League of Nations**, the new body meant to
 keep the peace. The winners chose who got what. The League approved the terms and read a report once a year.
@@ -104,8 +104,8 @@ an agreement at the end of a war is called **treaty settlement**.
 The rules were written in Article 22 of the League's Covenant. It said the mandates were for "peoples not yet
 able to stand by themselves under the strenuous conditions of the modern world," and that looking after them
 was "a sacred trust of civilisation." Read who is speaking. The winners wrote it, for the world to read, and
-it explained why they should keep the land. It did make one promise. Some former Ottoman lands would stand
-alone one day, and their people's wishes "must be a principal consideration" in choosing who ruled them. The
+it explained why they should keep the land. About who would rule, it made a promise to only
+some people: for some former Ottoman lands, the people's wishes "must be a principal consideration." The
 African and Pacific lands were promised nothing like it.
 
 The Syrians had already said what they wished. They would accept help from the United States or Britain for
@@ -115,7 +115,7 @@ Syria. In July 1920 its army beat a small Syrian force outside Damascus and took
 Iraq, thousands of people died in a revolt against Britain in 1920. Britain then gave Iraq a king, and in
 1932 it became independent, with British air bases still inside it.
 
-**Most colonies simply stayed colonies.** This is the biggest part of the story and the easiest to miss.
+**Most colonies simply stayed colonies.** This part is the easiest to miss.
 Britain still ruled India. France still ruled most of West Africa. Japan still ruled Korea and Taiwan. With
 its mandates, the British Empire was the largest in history, about a quarter of the world's land. How could so
 few hold so many?
@@ -137,14 +137,14 @@ bigger than France and Germany together. In March 1932 Japan announced a new cou
 ruler was Puyi, the last emperor of China (7.1), and Japanese officers made the decisions. The new state said it had been
 created "by the will of the thirty million people." A League commission went to look. It
 reported that there had been no "genuine and spontaneous independence movement." The League voted 42 to 1
-against Japan. Japan left the League and kept Manchuria. In 1940 Japan gave its growing empire a friendly
-name, the **Greater East Asia Co-Prosperity Sphere**: Asian peoples doing well together, with Japan at the
+against Japan. Japan left the League and kept Manchuria. In 1940 Japan announced a plan for a region
+under its leadership, much of it not yet in its hands, with a friendly name, the **Greater East Asia Co-Prosperity Sphere**: Asian peoples doing well together, with Japan at the
 center. Put it beside "a sacred trust." Both empires said that they were ruling for the good of the ruled.
 
 **India pushed back.** The **Indian National Congress**, begun in 1885, asked for Indians to have a say in
 their own government. More than a million Indians served overseas for Britain in the war (7.3), and many hoped
-for self-rule in return. Instead, in March 1919 a new law let the government jail people without a
-trial. On 13 April 1919, in the city of **Amritsar**, a British officer ordered Indian Army soldiers to fire
+for self-rule in return. A law of December 1919 gave a small share of provincial
+government. But first, in March, came a law that let the government jail people without a trial. On 13 April 1919, in the city of **Amritsar**, a British officer ordered Indian Army soldiers to fire
 on a crowd in a walled garden. The official count was 379 dead; the Congress said about 1,000. **Mohandas
 Gandhi**, now the leader of the Congress, saw the empire's weak point: it ran on Indian work. He asked Indians to stop
 working for it, buying from it and paying it. In 1920 people left British
@@ -152,22 +152,22 @@ schools, courts and jobs and stopped buying British cloth. In December 1929 the 
 independence. Then he picked salt. It was a crime to make salt without the government's permission, and
 everyone, rich or poor, paid a tax on it. On **6 April 1930**, after a walk of about 240 miles, Gandhi picked up a lump of salty mud on the
 beach at Dandi and broke the law. All along the coast people made salt. More than 60,000 were jailed. What did it change?
-In 1937 about 30 million Indians voted, and the Congress governed most of the provinces. What
+By 1937 about 30 million Indians could vote, about half of them did, and the Congress governed most of the provinces. What
 did it not change? Most adults could not vote, and Britain kept the army and foreign affairs.
 
 **West Africa pushed back too.** In February 1927, at a congress against colonial rule in Brussels, Lamine
 Senghor spoke. He came from Senegal, and poison gas had ruined his lungs while he fought for France. A badly
 wounded French soldier got a pension of 15,390 francs a year, he said; an African soldier got 1,800. "When we
 are needed to be slaughtered or to perform heavy labor, we are Frenchmen. But when it comes to giving us our
-rights, we are no longer Frenchmen." In January 1933 in Lomé, in the French mandate of Togo, thousands of people, about
+rights, we are no longer Frenchmen ..." In January 1933 in Lomé, in the French mandate of Togo, thousands of people, about
 four in five of them women who traded in the markets, protested against new taxes. The new taxes were put
-on hold, but troops came, and the city was fined. In September 1938 railway workers at Thiès, in Senegal, went on
+on hold, but troops came, people were shot dead, and the city was fined. In September 1938 railway workers at Thiès, in Senegal, went on
 strike when their leader was sent away. Soldiers shot at least six of them dead. The strikers won a promise that they would not be punished. **Protests won some things: a tax put on hold, a strike without
 punishment. No French colony in West Africa won self-rule before 1939.**
 
 **1939: what changed, and what kept going?** Changed: German and Ottoman lands had new rulers. Japan held
-Manchuria. Iraq was independent on paper, with British bases. Indians ran provincial governments. The
-movements against empire were bigger and better organized. Kept going: most of the colonies of 1919 were
+Manchuria. Iraq was independent on paper, with British bases. Indians ran provincial governments. In
+India the movement against empire was bigger and better organized. Kept going: most of the colonies of 1919 were
 still colonies, still ruled by people they had not chosen. That changed after 1945. Then the League's
 replacement, the United Nations, began with 51 members. It has 193 today, and many of the new ones are former
 colonies. Namibia, one of the mandates of 1919, became independent only in 1990. Unit 8 tells how.

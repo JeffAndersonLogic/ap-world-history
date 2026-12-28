@@ -307,7 +307,7 @@ window.BEHISTORICAL_TEACHING = {
     {
       phase: 'spring', kind: 'story-steps', eyebrow: 'I · They Asked for a Say · The Same Year', kc: KC,
       title: 'In 1919 they were not the only ones asking.',
-      footer: 'Four places, **three different empires**, one demand.',
+      footer: 'Koreans, Egyptians and Syrians asked for **independence**. Indians protested a **law** made without their consent.',
       template: {
         steps: [
           { label: 'Korea, March', text: 'More than a **million** people join marches. Japan rules Korea.' },
@@ -318,10 +318,10 @@ window.BEHISTORICAL_TEACHING = {
       },
       notes: {
         minutes: 1,
-        keys: ['Same year, same demand', 'Korea: against Japan', 'Egypt and India: against Britain', 'Syria: no ruler decided yet'],
+        keys: ['Same year, different demands', 'Korea: against Japan', 'Egypt and India: against Britain', 'Syria: no ruler decided yet'],
         land: [
-          'Move fast. The point is the pattern: people in very different places asked for the same thing in the same year.',
-          'Three empires: Japan (Korea), Britain (Egypt and India) and the Ottoman Empire, which had just lost Syria.',
+          'Move fast. The point is the pattern: in one year, people in very different places said that they wanted a say. Three asked for independence. India\'s Congress did not demand complete independence until December 1929.',
+          'Japan ruled Korea. Britain ruled Egypt and India. The Ottoman Empire had just lost Syria.',
           'Egypt, if asked: more than 800 Egyptians were killed by the summer. In 1922 Britain declared Egypt independent but kept control of its defense, among other things. Egypt was never a mandate.'
         ],
         ask: 'What is different about Syria?',
@@ -359,7 +359,7 @@ window.BEHISTORICAL_TEACHING = {
       footer: 'This is gaining land by **treaty settlement**. Write **T**.',
       template: {
         beats: [
-          { label: '7 May 1919', text: 'These four leaders choose who will run **Germany\'s colonies**.' },
+          { label: '7 May 1919', text: 'These four leaders choose who will run most of **Germany\'s colonies**.' },
           { label: 'April 1920', text: 'Britain and France share out most of the **Ottomans\' Arab lands**.' },
           { label: 'The name', key: true, text: 'A **mandate**: land ruled by a winner in the name of the **League of Nations**.' },
           { label: 'The League', text: 'It approves the terms and reads **one report a year**.' }
@@ -370,7 +370,7 @@ window.BEHISTORICAL_TEACHING = {
         keys: ['Lloyd George, Orlando, Clemenceau, Wilson', 'The winners chose; the League approved', 'Mandate: ruled in the League\'s name', 'Treaty settlement = T'],
         land: [
           'The photograph is real: Lloyd George of Britain, Orlando of Italy, Clemenceau of France and Wilson of the United States in Paris, 27 May 1919.',
-          'Say who decided. The winning powers chose who got what. The League of Nations did not hand out the mandates; it approved the terms and read a report each year.',
+          'Say who decided. The winning powers chose who got what. On 7 May they left Togo and Cameroon for France and Britain to divide, which they did that summer. The League of Nations did not hand out the mandates; it approved the terms and read a report each year.',
           'The agreement on the Ottoman Arab lands came at a meeting in San Remo, Italy, in April 1920.',
           'Treaty settlement means gaining land by an agreement at the end of a war.'
         ],
@@ -459,18 +459,19 @@ window.BEHISTORICAL_TEACHING = {
       footer: 'You will write this sentence about a different document in the **Skill Builder**.',
       template: {
         frame: 'Because {{who wrote it}} wanted {{purpose}}, this source is useful for showing {{what it shows well}}, but it cannot show {{what it leaves out}}.',
-        exampleLabel: 'Filled in',
-        example: 'Because **the winners** wanted **to explain why they should rule**, this source is useful for showing **how they described their rule**, but it cannot show **what Syrians or Africans thought of it**.'
+        exampleLabel: 'Filled in for the Damascus program, 2 July 1919',
+        example: 'Because **the Syrian delegates** wanted **independence**, this source is useful for showing **what the congress in Damascus asked for**, but it cannot show **that every Syrian agreed**.'
       },
       notes: {
         minutes: 1,
         keys: ['Same frame as the Skill Builder', 'Useful for one question, not for another', 'Never "biased, so useless"'],
         land: [
-          'Read the filled-in sentence. A source is not good or bad; it is useful for some questions and not for others.',
+          'The sentence is filled in for the Damascus program, the first source of the day, and not for Article 22. That shows that every source has limits, including one the class may agree with. A source is not good or bad; it is useful for some questions and not for others.',
+          'Then have pairs say the sentence aloud for Article 22. Do not write their version on the board: the Skill Builder asks for a similar one.',
           'Students use the same frame in the Skill Builder on Clemenceau\'s letter of June 1919. Do not name that letter\'s weak point here.'
         ],
-        ask: 'What source would you need to find out what Syrians thought?',
-        listenFor: 'The Damascus program, the petitions, the photograph of the crowd.'
+        ask: 'What source would you need to find out what other Syrians thought?',
+        listenFor: 'The petitions, letters, the photograph of the crowd.'
       }
     },
     {
@@ -513,7 +514,7 @@ window.BEHISTORICAL_TEACHING = {
       },
       notes: {
         minutes: 2,
-        keys: ['H: the biggest part of the story', '1,000 officials, 350 million people', 'Local people did most of the ruling', 'British Empire: a quarter of the world\'s land', 'Plant the question for section V'],
+        keys: ['H: easy to miss, so slow down', '1,000 officials, 350 million people', 'Local people did most of the ruling', 'British Empire: a quarter of the world\'s land', 'Plant the question for section V'],
         land: [
           'Write H. Say it plainly: most of the land empires ruled in 1919 was the same land they had ruled before the war. With its mandates the British Empire was the largest in history, about a quarter of the world\'s land.',
           'The first number comes from a speech in the British Parliament in December 1931: the Indian Civil Service had "not more than 1,000 men, partly Indian and partly Englishmen." The Evidence Lab has the quotation.',
@@ -642,7 +643,7 @@ window.BEHISTORICAL_TEACHING = {
         minutes: 2,
         keys: ['Two claims, two findings', 'The Lytton report, October 1932', '42 to 1, 24 February 1933', 'No army came', 'Japan kept the land'],
         land: [
-          'The commission was led by Lord Lytton of Britain. It visited China, Japan and Manchuria in 1932. The words in quotation marks are from the proclamation that announced Manchukuo and from the report.',
+          'The commission was led by Lord Lytton of Britain. It visited China, Japan and Manchuria in 1932. The words in quotation marks are from the proclamation that announced Manchukuo and from the report. The report added that the officers on the spot may have believed they were acting in self-defense, and it did not say who set the explosion.',
           'More than 1,500 people in Manchuria wrote to the commission. All of the letters but two were against the new government.',
           'The one vote against the report was Japan\'s. Siam did not vote yes or no. Japan gave notice that it was leaving in March 1933.',
           'Do not go further into why the League could not act. That is 7.6.'
@@ -665,7 +666,7 @@ window.BEHISTORICAL_TEACHING = {
         minutes: 1,
         keys: ['Both say: for the good of the ruled', 'Co-Prosperity Sphere: named in 1940', 'Not a cause of 1931', 'Continuity under new words'],
         land: [
-          'The name was announced in 1940, nine years after Mukden. It is the label for an empire that had already grown, not a reason for the invasion.',
+          'The name was announced in 1940, nine years after Mukden. It was a plan for a region under Japan\'s leadership, much of it not yet in Japan\'s hands, and not a reason for the invasion.',
           'Some people in Western colonies hoped that the promise was real. It did not free Korea or Taiwan.',
           'The pairing is the point: both empires described their rule as a gift.'
         ],
@@ -699,7 +700,7 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       phase: 'amritsar', kind: 'story-steps', eyebrow: 'V · India Finds the Weak Point · 1919', kc: KC,
-      title: 'India expected a reward. It got a harsh law.',
+      title: 'India hoped for self-rule. First came a harsh law.',
       footer: 'The **Indian National Congress** (1885) turned from asking to refusing.',
       template: {
         steps: [
@@ -713,7 +714,8 @@ window.BEHISTORICAL_TEACHING = {
         minutes: 2,
         keys: ['P: pushing back begins', 'War service, then a harsh law', 'Indian Army soldiers, a British officer', '379 or about 1,000: say both', 'Congress goes from asking to refusing'],
         land: [
-          'The law is called the Rowlatt Act. The officer was General Reginald Dyer. The soldiers were Indian Army soldiers, not British troops.',
+          'Be fair to the order of events: a second law, in December 1919, gave Indians a small share in governing the provinces. The harsh law came first.',
+          'The harsh law is called the Rowlatt Act. The officer was General Reginald Dyer. The soldiers were Indian Army soldiers, not British troops.',
           'Many people in the crowd had come for a spring festival or to hear speeches. The garden, Jallianwala Bagh, had few ways out.',
           'Give both counts and who made them.',
           'Keep it calm and factual. Let the numbers do the work.'
@@ -723,7 +725,7 @@ window.BEHISTORICAL_TEACHING = {
       }
     },
     {
-      phase: 'weakpoint', kind: 'equation-remove', eyebrow: 'V · India Finds the Weak Point · Non-Cooperation, 1920', kc: KC,
+      phase: 'weakpoint', kind: 'equation-remove', eyebrow: 'V · India Finds the Weak Point · Gandhi\'s Idea', kc: KC,
       title: 'Gandhi\'s idea: take away the help.',
       footer: 'Breaking an unjust law in public, without violence, is **civil disobedience**.',
       template: {
@@ -775,17 +777,17 @@ window.BEHISTORICAL_TEACHING = {
       title: 'What did it change?',
       template: {
         jobLabel: 'India in', job: '1937',
-        left: { tag: 'Changed', name: 'Indians run provinces', text: 'About 30 million Indians vote. The Congress governs most of the provinces.' },
+        left: { tag: 'Changed', name: 'Indians run provinces', text: 'About 30 million Indians can vote. The Congress governs most of the provinces.' },
         right: { tag: 'Did not change', name: 'Britain rules India', text: 'Most adults cannot vote. Britain keeps the army and foreign affairs.' },
-        claimLabel: 'Write',
-        claim: 'Although Indians won **a share of government**, Britain still held **the final power**.'
+        claimLabel: 'Finish it',
+        claim: 'Although Indians won ______, Britain still ______.'
       },
       notes: {
         minutes: 2,
-        keys: ['Change AND continuity in one event', 'About 30 million voted', 'Most adults could not', 'The "although" sentence', 'Independence: 1947, Unit 8'],
+        keys: ['Change AND continuity in one event', '30 million could vote; about half did', 'Most adults could not vote', 'The "although" sentence', 'Independence: 1947, Unit 8'],
         land: [
-          'A British law of 1935 widened the vote from about 5 million to about 35 million people. About 30 million voted in the elections of 1937.',
-          'Teach the "although" sentence. Checkpoint 2 asks for this kind of judgment.',
+          'A British law of 1935 widened the vote from about 5 million people to about 30 million. About 15 million voted in the elections of 1937.',
+          'Students finish the "although" sentence themselves; do not fill it in on the board. Checkpoint 2 asks for this kind of judgment.',
           'Do not say the Salt March won independence. India became independent in August 1947.'
         ],
         ask: 'P, H or both?',
@@ -806,7 +808,7 @@ window.BEHISTORICAL_TEACHING = {
         keys: ['A real photograph from the congress\'s book', 'Gassed while fighting for France', 'Pensions: 15,390 francs or 1,800, he said', 'Not Léopold Senghor'],
         land: [
           'The portrait is real and was printed in the congress\'s own book. The quotation is from an English translation printed in 1927. It ends "we are Negroes," the word of the time; the slide stops before it.',
-          'He told the congress that a badly wounded French soldier got 15,390 francs a year and an African soldier with the same wounds got 1,800. Those are his figures.',
+          'He told the congress that a badly wounded French soldier got 15,390 francs a year and an African soldier with the same wounds got 1,800. Those are his figures, for a man who could not move by himself.',
           'He died in November 1927. He is not Léopold Senghor, the poet who became Senegal\'s first president.'
         ],
         ask: 'How is this like what Indians expected after the war?',
@@ -824,7 +826,7 @@ window.BEHISTORICAL_TEACHING = {
           { label: 'The cause', text: 'Trade is down in the Depression, and the government wants **new taxes**.' },
           { label: 'The spark', text: 'Police arrest **two leaders** who spoke against them.' },
           { label: '24 January', key: true, text: 'Thousands fill the streets, about **four in five of them women**. The two men are freed.' },
-          { label: 'After', text: 'The new taxes are **put on hold**. Then come soldiers, fines and forced labor.' }
+          { label: 'After', text: 'The new taxes are **put on hold**. Then come soldiers, **killings**, fines and forced labor.' }
         ]
       },
       notes: {
@@ -833,10 +835,10 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'The picture is an AI reconstruction. It sets the scene; it is not evidence.',
           'Togo was a mandate, so this is resistance to French rule in land gained by treaty.',
-          'People were killed in February, when soldiers came. The number is disputed, so do not give one.'
+          'On 3 February a soldier shot people dead in the city. One count is 12, another is 9. The governor called it a fit of madness.'
         ],
         ask: 'What did they want that day, and did they get it?',
-        listenFor: 'Two men out of jail and no new tax. They got both, and then the city was punished.'
+        listenFor: 'Two men out of jail and no new tax. The men were freed and the tax was put on hold, and then the city was punished.'
       }
     },
     {
@@ -871,14 +873,15 @@ window.BEHISTORICAL_TEACHING = {
       template: {
         date: '20 years',
         before: { tag: '1919', items: ['German and Ottoman lands have lost their rulers', 'Manchuria is part of China', 'People ask for a say'] },
-        after: { tag: '1939', items: ['Britain, France and others rule the mandates', 'Japan rules Manchuria', 'The movements are bigger and better organized'] },
+        after: { tag: '1939', items: ['Britain, France and others rule the mandates', 'Japan rules Manchuria', 'In India the movement is bigger and better organized'] },
         continued: { tag: 'Kept going', items: ['Most colonies are still colonies', 'Local people do most of the work of ruling', 'Laws and taxes are made by the ruler'] }
       },
       notes: {
         minutes: 2,
-        keys: ['Changes: T and C, and bigger movements', 'Continuity: H', 'Iraq is independent, with British bases', 'Do not give the judgment away'],
+        keys: ['Changes: T and C, and India\'s bigger movement', 'Continuity: H', 'Iraq is independent, with British bases', 'Do not give the judgment away'],
         land: [
           'Put the letters on it: the right-hand column is T, C and P. "Kept going" is H.',
+          'Indians ran the provinces from 1937. Late in 1939 the Congress ministers resigned, because Britain had taken India into the new war without asking them.',
           'Iraq is the exception to add aloud: a mandate that became independent in 1932, with British air bases still there.',
           'Take one argument for change and one for continuity. Do not settle it; Checkpoint 2 asks for the judgment.'
         ],
@@ -924,7 +927,7 @@ window.BEHISTORICAL_TEACHING = {
         codes: CODES,
         rows: [
           { date: 'March 1919', text: 'More than a million ==Koreans== march. Japan keeps Korea.', codes: ['P', 'H'], why: 'They asked; force held the colony.' },
-          { date: 'May 1919', text: 'The winners share out ==Germany\'s colonies==.', codes: ['T'], why: 'Mandates: land by agreement.' },
+          { date: 'May 1919', text: 'The winners share out most of ==Germany\'s colonies==.', codes: ['T'], why: 'Mandates: land by agreement.' },
           { date: 'July 1920', text: 'A French army takes ==Damascus==.', codes: ['T'], why: 'A mandate, made real by an army.' },
           { date: 'April 1930', text: 'Gandhi makes ==salt== at Dandi.', codes: ['P'], why: 'He broke the law in public.' },
           { date: '1931 to 1932', text: 'Japan takes ==Manchuria==.', codes: ['C'], why: 'Land by force.' },

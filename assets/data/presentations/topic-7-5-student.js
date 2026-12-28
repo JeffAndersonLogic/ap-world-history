@@ -112,7 +112,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "story-steps",
       "eyebrow": "I · They Asked for a Say · The Same Year",
       "title": "In 1919 they were not the only ones asking.",
-      "footer": "Four places, **three different empires**, one demand.",
+      "footer": "Koreans, Egyptians and Syrians asked for **independence**. Indians protested a **law** made without their consent.",
       "kc": "KC-6.2.I.B",
       "template": {
         "steps": [
@@ -179,7 +179,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "beats": [
           {
             "label": "7 May 1919",
-            "text": "These four leaders choose who will run **Germany's colonies**."
+            "text": "These four leaders choose who will run most of **Germany's colonies**."
           },
           {
             "label": "April 1920",
@@ -300,8 +300,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kc": "KC-6.2.I.B",
       "template": {
         "frame": "Because {{who wrote it}} wanted {{purpose}}, this source is useful for showing {{what it shows well}}, but it cannot show {{what it leaves out}}.",
-        "exampleLabel": "Filled in",
-        "example": "Because **the winners** wanted **to explain why they should rule**, this source is useful for showing **how they described their rule**, but it cannot show **what Syrians or Africans thought of it**."
+        "exampleLabel": "Filled in for the Damascus program, 2 July 1919",
+        "example": "Because **the Syrian delegates** wanted **independence**, this source is useful for showing **what the congress in Damascus asked for**, but it cannot show **that every Syrian agreed**."
       }
     },
     {
@@ -614,7 +614,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
     {
       "kind": "story-steps",
       "eyebrow": "V · India Finds the Weak Point · 1919",
-      "title": "India expected a reward. It got a harsh law.",
+      "title": "India hoped for self-rule. First came a harsh law.",
       "footer": "The **Indian National Congress** (1885) turned from asking to refusing.",
       "kc": "KC-6.2.I.B",
       "template": {
@@ -641,7 +641,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
     },
     {
       "kind": "equation-remove",
-      "eyebrow": "V · India Finds the Weak Point · Non-Cooperation, 1920",
+      "eyebrow": "V · India Finds the Weak Point · Gandhi's Idea",
       "title": "Gandhi's idea: take away the help.",
       "footer": "Breaking an unjust law in public, without violence, is **civil disobedience**.",
       "kc": "KC-6.2.I.B",
@@ -720,15 +720,15 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "left": {
           "tag": "Changed",
           "name": "Indians run provinces",
-          "text": "About 30 million Indians vote. The Congress governs most of the provinces."
+          "text": "About 30 million Indians can vote. The Congress governs most of the provinces."
         },
         "right": {
           "tag": "Did not change",
           "name": "Britain rules India",
           "text": "Most adults cannot vote. Britain keeps the army and foreign affairs."
         },
-        "claimLabel": "Write",
-        "claim": "Although Indians won **a share of government**, Britain still held **the final power**."
+        "claimLabel": "Finish it",
+        "claim": "Although Indians won ______, Britain still ______."
       }
     },
     {
@@ -778,7 +778,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "After",
-            "text": "The new taxes are **put on hold**. Then come soldiers, fines and forced labor."
+            "text": "The new taxes are **put on hold**. Then come soldiers, **killings**, fines and forced labor."
           }
         ],
         "visual": {
@@ -845,7 +845,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "items": [
             "Britain, France and others rule the mandates",
             "Japan rules Manchuria",
-            "The movements are bigger and better organized"
+            "In India the movement is bigger and better organized"
           ]
         },
         "continued": {
@@ -949,7 +949,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "date": "May 1919",
-            "text": "The winners share out ==Germany's colonies==.",
+            "text": "The winners share out most of ==Germany's colonies==.",
             "codes": [
               "T"
             ],

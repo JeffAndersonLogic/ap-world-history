@@ -13797,7 +13797,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "01",
           "module": "Map & Geography Check",
           "label": "Module 01, Map & Geography Check",
-          "prompt": "Choose one place from each color. For each one, say which empire ruled it and how it came to rule it. Then look at the dots: what do Damascus, Amritsar, Dandi, Lomé and Thiès have in common?",
+          "prompt": "Choose one place from each color. For each one, say which empire ruled it between the wars, and whether that empire already held it, gained it by treaty or gained it by conquest. Then look at the dots: what do Damascus, Amritsar, Dandi, Lomé and Thiès have in common?",
           "skill": "",
           "skills": [],
           "skillRaw": "",
