@@ -105,3 +105,9 @@ marked "7.45" were also checked in `docs/TOPIC-7-45-CLAIM-LEDGER.md`. FRUS is th
 
 **History: 2 findings, both accepted.** 1, the one that mattered: the First & 10 said the League sent its commission after Manchukuo was announced, to test its claim. The Lytton Report's introduction says the Council approved it on 10 December 1931 and its European members sailed on 3 February 1932; Manchukuo was announced on 1 March. Corrected in the reading, its callout and the story. 2: "more than a million" Koreans is the count for the whole movement, not for March alone (reworded on every surface). One further note was taken as a precaution: the deep reading no longer says the Lomé protesters had both of their demands "that evening."
 
+### Pass 4 (2026-12-28), one targeted history reviewer: the readings, the lecture cards and slides 7, 12, 17 and 32
+
+**4 findings, all accepted; none on the slides, none about a Key Concept.** 1: the deep reading gave one cause for the three kinds of mandate; Article 22 also names geography, economy, small population and distance. 2: "stayed mostly in one place" removed, since the Thiès strike spread along the railway. 3: the vote of February 1933 was on the Committee of Nineteen's report, which used Lytton's findings (Matsuoka's speech, read again, says so). 4: "now called Tanganyika" read as today's name.
+
+**The loop stopped here at its safety valve.** Supported findings fell 24, 11, 6, then 4. The last round's were single phrases, three of the four in the optional deep reading.
+

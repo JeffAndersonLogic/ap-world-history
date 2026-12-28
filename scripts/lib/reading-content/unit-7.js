@@ -1128,7 +1128,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "Each piece was called a <span class=\"kt\">mandate</span>: land ruled by one of the winners in the name of the <span class=\"kt\">League of Nations</span>, a new organization meant to keep the peace. The winners chose who got what. The League approved the terms and read a report once a year. Gaining land by an agreement at the end of a war is called <span class=\"kt\">treaty settlement</span>. France took most of Cameroon and Togo, and Syria and Lebanon. Britain took most of German East Africa, now called Tanganyika, and Palestine and Iraq. Japan, which had fought on the winning side, took Germany's islands in the North Pacific."
+            "html": "Each piece was called a <span class=\"kt\">mandate</span>: land ruled by one of the winners in the name of the <span class=\"kt\">League of Nations</span>, a new organization meant to keep the peace. The winners chose who got what. The League approved the terms and read a report once a year. Gaining land by an agreement at the end of a war is called <span class=\"kt\">treaty settlement</span>. France took most of Cameroon and Togo, and Syria and Lebanon. Britain took most of German East Africa, which it renamed Tanganyika (most of today's Tanzania), and Palestine and Iraq. Japan, which had fought on the winning side, took Germany's islands in the North Pacific."
           },
           {
             "type": "p",

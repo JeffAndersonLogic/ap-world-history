@@ -130,7 +130,7 @@ window.BEHISTORICAL_LESSON = {
         title: "II. The Winners Divide the Map (T)",
         bullets: [
           "In **May 1919** the leaders of Britain, France, the United States and Italy decided who would run most of Germany's colonies. In **April 1920** Britain and France shared out most of the Ottomans' Arab lands. Gaining land by an agreement at the end of a war is called **treaty settlement**.",
-          "Each piece was a **mandate**: land ruled by one of the winners in the name of the **League of Nations**. **France** took most of Cameroon and Togo, and Syria and Lebanon. **Britain** took most of German East Africa (now called Tanganyika), Palestine and Iraq. **Japan** took Germany's islands in the North Pacific.",
+          "Each piece was a **mandate**: land ruled by one of the winners in the name of the **League of Nations**. **France** took most of Cameroon and Togo, and Syria and Lebanon. **Britain** took most of German East Africa (renamed Tanganyika, most of today's Tanzania), Palestine and Iraq. **Japan** took Germany's islands in the North Pacific.",
           "**Article 22** of the League's Covenant said mandates were for \"peoples not yet able to stand by themselves\" and called their care \"a sacred trust of civilisation.\" The winners wrote those words.",
           "The Syrians had refused French rule in writing. In **July 1920** a French army beat a small Syrian force and took Damascus. In Iraq thousands died in a revolt against Britain in 1920. Iraq became independent in **1932**, with British air bases still there."
         ],

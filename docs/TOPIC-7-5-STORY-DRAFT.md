@@ -97,7 +97,7 @@ Ottoman, had ruled land in Africa, the Pacific and the Middle East, and that lan
 colonies. In April 1920, Britain and France shared out most of the Ottomans' Arab lands. Each piece was called a
 **mandate**: land ruled by one of the winners in the name of the **League of Nations**, the new body meant to
 keep the peace. The winners chose who got what. The League approved the terms and read a report once a year.
-Britain took most of German East Africa (now called Tanganyika), Palestine and Iraq. France took most of
+Britain took most of German East Africa (renamed Tanganyika, most of today's Tanzania), Palestine and Iraq. France took most of
 Cameroon and Togo, and Syria and Lebanon. Japan took Germany's islands in the North Pacific. Gaining land by
 an agreement at the end of a war is called **treaty settlement**.
 

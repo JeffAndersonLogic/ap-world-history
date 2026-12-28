@@ -109,7 +109,7 @@ module.exports = {
           heading: 'Three kinds of mandate',
           blocks: [
             { p: `Article <span class="num">22</span> did not treat all of the mandates alike. For lands that had been Ottoman, it said that independence could be "provisionally recognized," meaning for now, with a ruler to give "advice and assistance." For most of Germany's African colonies it said that the ruling country "must be responsible for the administration." For South-West Africa and the Pacific islands it went further. They could be ruled under the laws of the country in charge, as part "of its territory."` },
-            { p: `Notice what decided the difference. It was what the writers in Paris thought of the people who lived there. No one in any of the three groups had helped to write the rule.` }
+            { p: `Notice what helped decide the difference. Article <span class="num">22</span> talked about how "developed" the writers in Paris thought the people were. For the third group it also pointed to small populations, distance, and being next door to the ruling country. No one in any of the three groups had helped to write the rule.` }
           ]
         },
         {
@@ -171,7 +171,7 @@ module.exports = {
           blocks: [
             { p: `On <span class="num">1</span> March <span class="num">1932</span> a proclamation announced a new country, <span class="kt">Manchukuo</span>, created "by the will of the thirty million people." Puyi, who had lost the throne of China in <span class="num">1912</span> when he was six, became its head and in <span class="num">1934</span> its emperor. Japanese officers and advisers ran it.` },
             { p: `The commission visited Manchuria that spring. More than <span class="num">1,500</span> people there wrote to it. All of the letters but two were against the new government. In October <span class="num">1932</span> the League published the report. It found that without Japanese troops and officials the new state "could not have been formed."` },
-            { p: `In February <span class="num">1933</span> the League's members voted to accept the report, <span class="num">42</span> to <span class="num">1</span>. The report had asked for some international control over Manchuria. Before the vote Japan's delegate, Matsuoka Yosuke, attacked that idea. "Would the American people agree to such control over the Panama Canal Zone?" he asked. "Would the British people permit it over Egypt?" Then Japan left the League. No country sent soldiers to make it give Manchuria back.` }
+            { p: `In February <span class="num">1933</span> the League's members voted, <span class="num">42</span> to <span class="num">1</span>, to accept a new report that used Lord Lytton's findings. The new report asked for some international control over Manchuria. Before the vote Japan's delegate, Matsuoka Yosuke, attacked that idea. "Would the American people agree to such control over the Panama Canal Zone?" he asked. "Would the British people permit it over Egypt?" Then Japan left the League. No country sent soldiers to make it give Manchuria back.` }
           ]
         },
         {
@@ -231,7 +231,7 @@ module.exports = {
       ],
       useThis: {
         tool: `Two places, one idea. <em>A salt tax and a market tax, a cloth boycott and a railway strike all hit the same weak point: the empire needed the work and the money of the people it ruled.</em>`,
-        limit: `The protests were different in size and in aim. India's was led by a national party with millions of supporters. The protests in Lomé and Thiès were about a tax and about pay and a leader, and they stayed mostly in one place.`,
+        limit: `The protests were different in size and in aim. India's was led by a national party with millions of supporters. The protests in Lomé and Thiès were about a tax and about pay and a leader. Neither one asked for independence.`,
         comparison: `Compare the <em>Haitian Revolution</em> (Topic <span class="num">5.2</span>), where people broke colonial rule by war. Gandhi's campaigns tried to make colonial rule impossible without one.`
       },
       terms: [
