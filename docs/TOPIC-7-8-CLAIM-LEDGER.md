@@ -58,3 +58,35 @@ Relations of the United States*; HREC is the Holodomor Research and Education Co
 | Lemkin died in August 1959, poor; few people came to his funeral | DR, Deck notes | *Democracy Journal*: "Only a handful of mourners"; *New Republic*: "forgot to pay his rent, was evicted, went without food". "Seven people" is disputed | NARROWED |
 | Lemkin slept on park benches | removed from RC (BeSurreal) | Not in any source found | REMOVED |
 | Hitler: "Who, after all, speaks today of the annihilation of the Armenians?" | nowhere | Found in one of three versions of the speech, from an unnamed source | REMOVED |
+| Cambodia: about two million people ordered out of Phnom Penh, starting on 17 April 1975 | SD, F10, LD, DR, Deck, MA | USHMM, "Day One": "By the afternoon of that very first day, soldiers using bullhorns began ordering the city's two million residents into the countryside" | VERIFIED |
+| Khmer Rouge aims: no classes, money, religion or foreign ways | SD, F10, LD, DR, Deck, MA | Documentation Center of Cambodia, *A History of Democratic Kampuchea*: "They wanted to transform Cambodia into a rural, classless society"; "they abolished money, free markets, normal schooling, private property, foreign clothing styles, religious practices" | VERIFIED |
+| US bombing helped the Khmer Rouge find recruits; historians disagree about how much it mattered | DR, Deck notes | Kiernan: used "as recruitment propaganda and as an excuse for its brutal, radical policies". Never "caused" | NARROWED |
+| "To keep you is no gain; to lose you is no loss" | F10, RC, DR, Deck | Same book: "Another slogan, recalled by many survivors". Called a saying survivors remember, never a written order | NARROWED |
+| Deaths in Cambodia: 1.5 to 2 million, about one in five or more; many killed, many from hunger, overwork and disease | SD, F10, LD, DR, Deck, MA | ECCC timeline: "between 1.5 and two million people"; Heuveline (UCLA) gives a wider range; about 7.8 million people in 1975 | NARROWED |
+| Vietnamese and Cham were targets; monks, former officials and educated people were persecuted | SD, F10, LD, DR, Deck, MA | ECCC judgment summary, 16 November 2018. The source's "nearly everyone ... educated" is not repeated | NARROWED |
+| Vietnam's army drove the Khmer Rouge from the capital by 7 January 1979 | SD, F10, LD, DR, Deck | ECCC timeline | VERIFIED |
+| For more than ten years after 1979 Cambodia's UN seat stayed with the Khmer Rouge, from 1982 in a coalition | DR, Deck notes | UN Peacekeeping, UNAMIC background; Berkeley law article | VERIFIED |
+| 2018: Nuon Chea guilty of genocide against the Vietnamese and the Cham, Khieu Samphan against the Vietnamese; the killing of Khmer was judged as crimes against humanity | SD, F10, LD, DR, Deck, MA | ECCC summary; appeal judgment, 22 September 2022, affirmed Khieu Samphan's conviction | VERIFIED |
+| S-21: at least 12,000 prisoners, perhaps 18,000 | DR, Deck notes | ECCC: "at the very least, 11,742 prisoners were executed"; co-prosecutors, 18,063 prisoners | NARROWED |
+| Rwanda: Belgian rule favored Tutsi and put everyone's group on an identity card in the 1930s | SD, F10, LD, DR, Deck, MA | HRW, *Leave None to Tell the Story*: "The system was put into effect in the 1930s"; "they decreed that Tutsi alone should be officials". "Ancient tribal hatreds" is rejected by the same source and never printed | VERIFIED |
+| War from October 1990; a peace deal to share power, August 1993; extremists would not accept it | SD, F10, LD, DR, Deck, MA | UN outreach page; HRW: the President's circle "was preparing the organization and logistics to attack the minority" during 1993 | VERIFIED |
+| RTLM, a private radio station, called Tutsi the enemy, from the summer of 1993 | SD, F10, LD, DR, Deck, MA | ICTR media judgment summary (July 1993); HRW says August. The old page said "state radio" | NARROWED |
+| 11 January 1994: Dallaire's cable; the UN refused the plan to seize weapons | SD, F10, LD, RC, DR, Deck | Scan read, National Security Archive: "HE HAS BEEN ORDERED TO REGISTER ALL TUTSI IN KIGALI. HE SUSPECTS IT IS FOR THEIR EXTERMINATION." "He" is the informant, and the page says so | VERIFIED |
+| President's plane shot down, 6 April 1994; it is not settled who did it | SD, F10, LD, DR, Deck | HRW: "We know little about who assassinated Habyarimana" | VERIFIED |
+| Deaths in Rwanda: at least 500,000; many estimates 800,000 or more | SD, F10, LD, DR, Deck, MA | HRW: "at least half a million people"; a UN expert, 800,000; UN outreach page, more than one million | NARROWED |
+| The UN voted to cut its force to 270 (21 April 1994) | F10, LD, DR, Deck | UN Peacekeeping: "reduced UNAMIR's strength from 2,548 to 270". About 540 stayed in fact, so the page says "voted" | NARROWED |
+| The RPF ended the genocide and also killed civilians | SD, F10, DR, Deck | HRW: "In defeating the interim government and its army, the RPF ended the genocide. At the same time, its troops committed grave violations ... killing unarmed civilians" | VERIFIED |
+| Nuremberg: 22 tried, 19 convicted, 3 acquitted; "Crimes against international law are committed by men, not by abstract entities" | SD, F10, LD, PS, DR, Deck | USHMM; judgment, Avalon Project, Yale | VERIFIED |
+| Genocide was named in the Nuremberg charges but not in the verdict; not yet a crime in law | SD, F10, DR, Deck | USHMM: "'genocide' was not yet a legal crime" | VERIFIED |
+| Convention articles 1, 2 and 8 as quoted | F10, LD, PS, RC, DR, Deck | Avalon Project, Yale | VERIFIED |
+| Political groups were left out of the Convention because some states might not have joined | DR, Deck notes | FRUS 1948, vol. I, part 1, doc. 186 (vote of 22 to 6, 12 abstaining). Not blamed on the Soviet Union alone | VERIFIED |
+| Akayesu, 2 September 1998: the first judgment for genocide by an international court | SD, F10, LD, RC, DR, Deck, MA | ICTR: "the first-ever judgement by an international court for the crime of genocide" | VERIFIED |
+| Gacaca courts heard more than a million cases, many about property | SD, F10, LD, DR, Deck, MA | UN: "more than 1.2 million"; later count 1,958,634, of which 67 percent property. HRW reports praise and unfair trials both | NARROWED |
+| ICC open from 1 July 2002; about 125 members; the United States, Russia and China have not joined; it cannot try earlier crimes | SD, F10, LD, DR, Deck, MA | ICC Assembly of States Parties; Rome Statute, article 11. **Recheck the member count in mid-2027:** several states have given notice that they will leave | NARROWED |
+| Srebrenica, July 1995: about 8,000 Bosnian Muslim men and boys; two courts called it genocide | DR | ICTY; ICJ, 2007 | VERIFIED |
+| More than 250,000 Jewish survivors in displaced persons camps and cities, 1945 to 1952 | LD, DR, Deck | USHMM, "Displaced Persons" | VERIFIED |
+| Oneg Shabbat archive: collected in the Warsaw ghetto, buried in metal boxes and milk cans; one can dug up in December 1950 | SD, F10, RC, DR, Deck | USHMM, "The Oneg Shabbat Archive" | VERIFIED |
+
+## Review findings
+
+(Filled in during Phase 9.)

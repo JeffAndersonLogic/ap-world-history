@@ -175,11 +175,20 @@ the economic answer, 7.5 the empires that survived and changed hands, 7.6 and 7.
 
 ### 7.8 Mass Atrocities After 1900
 
-- **Story spine (proposal):** the causes and consequences of mass atrocities, case by case, without
-  forcing one mechanism on every case (the deep audit's repair stands).
-- **Reasoning move:** Causation (pp. 127 and 128), answering LO H. Suggested skill 5.B.
+- **Story spine (built 2026-12-28, `docs/TOPIC-7-8-STORY-DRAFT.md`):** extremist groups took power and set
+  out to destroy groups of people they called enemies, each for its own reasons. The world answered with a
+  word and a law. The law did not stop it from happening again, but it made it possible to put the guilty on
+  trial. Two questions carry the causes, case by case: why this group, and why then? (The deep audit's
+  repair stands: no single mechanism is forced on every case.)
+- **Reasoning move:** Causation (pp. 127 and 128), answering LO H. Suggested skill 5.B, taught with the
+  thread that joins the cases: the Armenians, Lemkin's question, the word genocide, the Convention, the courts.
 - **This topic owns:** KC-6.2.III.C, including the Armenians in the Ottoman Empire during and after
-  the First World War (an illustrative example), which 7.1 does not teach.
+  the First World War (an illustrative example), which 7.1 does not teach, and the question 7.4 leaves
+  open: what the Soviet government intended in Ukraine.
+- **Bridge only:** Hitler's rise (7.6), how the war was fought (7.7), collectivization (7.4), the Cold War
+  and independence (Unit 8), human rights as a wider movement (9.5).
+- **Hands to 7.9:** "You have now seen what caused the wars, and what caused the atrocities. Which causes
+  of global conflict mattered most?"
 
 ### 7.9 Causation in Global Conflict
 
