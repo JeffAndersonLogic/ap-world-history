@@ -144,27 +144,27 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kc": "Unit 7: Learning Objective E",
       "template": {
         "claimLabel": "The question",
-        "claim": "Between the wars, **who ruled whose land**, and how did that happen?",
+        "claim": "Between the wars, who ruled whose land, and how did that happen?",
         "branches": [
           {
             "tag": "H",
             "label": "Held",
-            "note": "An empire **kept** a colony it already had"
+            "note": "An empire kept a colony it already had"
           },
           {
             "tag": "T",
             "label": "Gained by treaty",
-            "note": "An empire got land by an **agreement** after the war"
+            "note": "An empire got land by an agreement after the war"
           },
           {
             "tag": "C",
             "label": "Gained by conquest",
-            "note": "An empire took land by **force**"
+            "note": "An empire took land by force"
           },
           {
             "tag": "P",
             "label": "Pushed back",
-            "note": "People **resisted** being ruled"
+            "note": "People resisted being ruled"
           }
         ]
       }
@@ -311,39 +311,50 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kc": "KC-6.2.I.B",
       "template": {
         "promise": {
-          "label": "The promise",
+          "label": "The rule",
           "quoted": true,
           "text": "The wishes of these communities must be a principal consideration ...",
           "who": "Article 22",
           "when": "1919"
         },
+        "itemLabel": "When",
+        "stampLabel": "Their wishes",
         "rows": [
           {
-            "item": "Ask the people",
+            "item": "Summer 1919",
             "result": "partly",
-            "text": "Two **Americans** went, summer 1919. France refused to send anyone, and Britain dropped out."
+            "resultText": "Asked",
+            "text": "Two **Americans** go to ask. France refuses to send anyone, and Britain drops out."
           },
           {
-            "item": "Share the answer",
-            "result": "broken",
-            "text": "More than **60 percent** of petitions protested against French rule. The report was not printed until **1922**."
+            "item": "August 1919",
+            "result": "partly",
+            "resultText": "Written down",
+            "text": "More than **60 percent** of petitions protest against French rule. The report is not printed until **1922**."
           },
           {
-            "item": "Follow their wishes",
+            "item": "April 1920",
             "result": "broken",
-            "text": "France got Syria in **April 1920**. In July its army beat a small Syrian force and took **Damascus**."
+            "resultText": "Not followed",
+            "text": "The winners give Syria to **France**."
+          },
+          {
+            "item": "July 1920",
+            "result": "broken",
+            "resultText": "Not followed",
+            "text": "A French army beats a small Syrian force and takes **Damascus**."
           }
         ],
         "verdict": {
           "label": "Verdict",
-          "text": "A treaty gave France the land. An **army** made it real."
+          "text": "An agreement gave France the land. An **army** made it real."
         }
       }
     },
     {
       "kind": "scale-ladder",
       "eyebrow": "III · Most Colonies Stayed Colonies · India",
-      "title": "How could so few rule so many?",
+      "title": "How could about 1,000 officials rule 350 million people?",
       "footer": "If the empire runs on **Indian work**, what happens if Indians stop?",
       "kc": "KC-6.2.I.B",
       "template": {
@@ -359,14 +370,9 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "connection": "They rule two-fifths of the land, under British control."
           },
           {
-            "label": "Far more",
+            "label": "Many more",
             "change": "Indian clerks, police and **soldiers**",
-            "connection": "They do most of the daily work."
-          },
-          {
-            "label": "About 350 million",
-            "change": "The people of India",
-            "connection": "They pay the taxes and follow the laws."
+            "connection": "They do most of the daily work of ruling."
           }
         ]
       }
@@ -375,7 +381,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "state-levers",
       "eyebrow": "III · Most Colonies Stayed Colonies · French West Africa",
       "title": "The people who were ruled paid for it.",
-      "footer": "No one in this column **voted** for any of it.",
+      "footer": "Few of the people who paid had **a vote** on any of it.",
       "kc": "KC-6.2.I.B",
       "template": {
         "plate": "French West Africa, 1919 to 1939",
@@ -412,42 +418,39 @@ window.BEHISTORICAL_STUDENT_DECK = {
       }
     },
     {
-      "kind": "split-contrast",
+      "kind": "face-off",
       "eyebrow": "III · Most Colonies Stayed Colonies · Korea",
-      "title": "",
-      "footer": "Two counts, because **each side did its own counting**. Korea stayed Japanese. Write **P** and **H**.",
+      "title": "Korea marched. Japan stayed.",
+      "footer": "Two counts, because **each side did its own counting**. Write **P** and **H**.",
       "kc": "KC-6.2.I.B",
       "template": {
         "left": {
-          "tag": "March 1919",
-          "title": "Korea marches.",
-          "text": [
-            "More than a million people join.",
-            "They ask for independence from Japan."
-          ]
+          "name": "Koreans",
+          "note": "March 1919: more than a million people march for independence."
         },
         "right": {
-          "tag": "Japan answers",
-          "title": "Force holds the colony.",
-          "items": [
-            {
-              "label": "Crush",
-              "text": "police and soldiers end the marches"
-            },
-            {
-              "label": "Japan's count",
-              "text": "about 550 dead"
-            },
-            {
-              "label": "A Korean count",
-              "text": "about 7,500 dead"
-            },
-            {
-              "label": "After",
-              "text": "a softer style, the same ruler"
-            }
-          ]
-        }
+          "name": "Japan",
+          "note": "It has ruled Korea since 1910. Police and soldiers crush the marches."
+        },
+        "between": {
+          "label": "The question",
+          "name": "Korea",
+          "note": "Who rules it?"
+        },
+        "disputes": [
+          {
+            "tag": "Japan's count",
+            "text": "About **550** Koreans dead."
+          },
+          {
+            "tag": "A Korean count",
+            "text": "About **7,500** dead."
+          },
+          {
+            "tag": "Afterward",
+            "text": "A softer style, **the same ruler**."
+          }
+        ]
       }
     },
     {
@@ -460,24 +463,24 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "steps": [
           {
             "label": "Before",
-            "text": "Army officers want **Manchuria**: coal, iron, soybeans, a barrier against the Soviets"
+            "text": "Army officers want Manchuria: coal, iron, soybeans, a barrier against the Soviets"
           },
           {
             "label": "Hard times",
-            "text": "The Depression hurts Japan. More people are **ready to listen**"
+            "text": "The Depression hurts Japan. More people are ready to listen"
           },
           {
             "label": "18 Sept. 1931",
-            "text": "Officers blow up a bit of **their own railway** and blame the Chinese"
+            "text": "Officers blow up a bit of their own railway and blame the Chinese"
           },
           {
             "label": "Tokyo",
-            "text": "No orders were given, but the government **goes along**"
+            "text": "No orders were given, but the government goes along"
           },
           {
             "label": "1932",
             "key": true,
-            "text": "The army holds a land about as big as **France and Germany** together"
+            "text": "The army holds a land about as big as France and Germany together"
           }
         ],
         "links": [
@@ -551,38 +554,28 @@ window.BEHISTORICAL_STUDENT_DECK = {
       }
     },
     {
-      "kind": "split-contrast",
+      "kind": "perspective-bands",
       "eyebrow": "IV · Japan Takes Manchuria · Two Friendly Names",
-      "title": "",
-      "footer": "New words for ruling other people. **Who was asked?**",
+      "title": "Two friendly names for ruling other people.",
+      "footer": "Put the two names side by side. **What do they have in common?**",
       "kc": "KC-6.2.I.B",
       "template": {
-        "left": {
-          "tag": "The winners, 1919",
-          "title": "\"A sacred trust of civilisation.\"",
-          "text": [
-            "Britain, France and others rule the mandates.",
-            "They say it is for the good of the people there."
-          ]
-        },
-        "right": {
-          "tag": "Japan, 1940",
-          "title": "The Greater East Asia Co-Prosperity Sphere.",
-          "items": [
-            {
-              "label": "Promise",
-              "text": "Asian peoples will do well together, free of the West"
-            },
-            {
-              "label": "Center",
-              "text": "Japan plans the region around its own needs"
-            },
-            {
-              "label": "Korea",
-              "text": "still a Japanese colony"
-            }
-          ]
-        }
+        "voices": [
+          {
+            "name": "The winners, 1919",
+            "label": "What they called it",
+            "priority": "\"A sacred trust of civilisation\"",
+            "responseLabel": "What they did",
+            "response": "Ruled lands where people had asked to rule themselves"
+          },
+          {
+            "name": "Japan, 1940",
+            "label": "What it called it",
+            "priority": "The **Greater East Asia Co-Prosperity Sphere**: Asian peoples doing well together, free of the West",
+            "responseLabel": "What it did",
+            "response": "Planned the region around Japan's own needs. Korea stayed a colony"
+          }
+        ]
       }
     },
     {
@@ -722,17 +715,16 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "title": "What did it change?",
       "kc": "KC-6.2.I.B",
       "template": {
-        "job": "India, 1937",
+        "jobLabel": "India in",
+        "job": "1937",
         "left": {
           "tag": "Changed",
           "name": "Indians run provinces",
-          "when": "1937",
           "text": "About 30 million Indians vote. The Congress governs most of the provinces."
         },
         "right": {
           "tag": "Did not change",
           "name": "Britain rules India",
-          "when": "1937",
           "text": "Most adults cannot vote. Britain keeps the army and foreign affairs."
         },
         "claimLabel": "Write",
@@ -740,16 +732,19 @@ window.BEHISTORICAL_STUDENT_DECK = {
       }
     },
     {
-      "kind": "cine-quote",
+      "kind": "source-quote",
       "eyebrow": "VI · West Africa · A Congress, 1927",
       "title": "A veteran speaks.",
+      "footer": "What had France **taken** from him, and what had it **not given**?",
       "kc": "KC-6.2.I.B",
       "template": {
-        "side": "right",
         "quote": "... when we are needed to be slaughtered or to perform heavy labor, we are Frenchmen. But when it comes to giving us our rights, we are no longer Frenchmen ...",
-        "who": "Lamine Senghor of Senegal",
-        "when": "Congress against colonial rule, Brussels, February 1927",
-        "question": "What had France **taken** from him, and what had it **not given**?",
+        "attribution": {
+          "author": "Lamine Senghor of Senegal",
+          "work": "congress against colonial rule, Brussels",
+          "year": "February 1927"
+        },
+        "notice": "He fought for France in the war and was **gassed**.",
         "visual": {
           "url": "../assets/images/commons/lamine-senghor-a5855c.jpg",
           "alt": "A black-and-white photograph of Lamine Senghor in a dark suit, seen from the side, leaning forward as he speaks, one hand a raised fist",
@@ -836,7 +831,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "footer": "Which is **the bigger story**? You will argue it in Checkpoint 2.",
       "kc": "Unit 7: Learning Objective E",
       "template": {
-        "date": "1919 to 1939",
+        "date": "20 years",
         "before": {
           "tag": "1919",
           "items": [

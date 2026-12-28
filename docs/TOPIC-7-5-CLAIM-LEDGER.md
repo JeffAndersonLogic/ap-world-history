@@ -67,3 +67,20 @@ marked "7.45" were also checked in `docs/TOPIC-7-45-CLAIM-LEDGER.md`. FRUS is th
 | Clemenceau to the German delegation, 16 June 1919: the colonial paragraph, quoted | RC (Skill Builder), DR, Deck notes, MA | FRUS 1919, PPC VI, doc. 93, p. 932. The CED heads it May 1919, after Horne (1923); the letter is dated 16 June | VERIFIED |
 | The letter names no vote in the colonies; a paragraph earlier it promises votes in some border areas of Europe | RC (Skill Builder), DR, MA | Same letter: "a decision of the inhabitants themselves taken under conditions which will ensure complete freedom to vote" | VERIFIED |
 | 4 January 1918: London asked its dominions for "evidence of anxiety of natives" to live under British rule, because it wanted to keep the colonies | DR, Deck notes | Silvester and Gewald, *Words Cannot Be Found* (Brill, 2003), introduction | VERIFIED |
+| The Indian Civil Service speech, 2 December 1931, two sentences quoted, "The ryot of to-day still believes ..."; the speaker had more than 30 years in that service | RC (Evidence Lab) | Hansard, House of Commons, 2 December 1931 (Mr. C. Hotzner), read in full. Printed as his opinion, with a prompt that questions it | VERIFIED |
+| King-Crane: 1,863 petitions, many of them exact copies of programs; France first choice in about 15 percent, most of those from Lebanon; pressure on some petitioners | DR, BR, Deck notes | FRUS PPC XII, doc. 380: 1,863 petitions; France first choice 274, 14.68 percent, "all but 59" from the Lebanon district | VERIFIED |
+| Anglo-French declaration, 7 November 1918, promising governments chosen by the local people; the wartime agreement of 1916 to divide the area, made public 1917 | DR, BR | Text of the declaration in FRUS and in the King-Crane report: "free choice of the native population(s)"; Library of Congress country study (Syria) | VERIFIED |
+| France lost well over a million soldiers in the war | BR | 7.3 ledger | VERIFIED |
+| March 1920: the Syrian Congress declared independence with Faisal as king; 1926: the League's Mandates Commission met in Rome about Syria | DR | Library of Congress country study (Syria); Leibniz Institute of European History, mandates project: extraordinary session, Rome, February to March 1926 | VERIFIED |
+| More than 1,500 letters from people in Manchuria, all but two against the new government; without Japanese troops and officials the new state "could not have been formed" | DR, Deck notes | Lytton Report, ch. 6: 1,550 letters, all but two "bitterly hostile" to the new government and the Japanese | VERIFIED |
+| Japan's statement of August 1940 naming the Co-Prosperity Sphere; softer "cultural rule" in Korea after 1919, with some Korean newspapers allowed | DR, Deck notes | Statement of 1 August 1940; Library of Congress country study (Korea) | VERIFIED |
+| August 1917: Britain promised India gradual self-government | DR | 7.3 ledger, the Montagu declaration: "gradual development of self-governing institutions" | VERIFIED |
+| Law of 1935: voters in India went from about 5 million to about 35 million | DR, Deck notes | 7.45; standard figures for the Government of India Act 1935 | VERIFIED |
+| Lamine Senghor died in November 1927; gassed in the war | DR, Deck | 7.45; Tricontinental's note to the speech | VERIFIED |
+| Article 22 has three groups of mandates, and only the former Ottoman lands get a clause on wishes | DR, Deck | Avalon Project, Article 22, paragraphs 4 to 6 | VERIFIED |
+| Thiès: the leader was Cheikh Diack; the day workers were paid less than permanent staff | DR, Deck notes | Bangali 2021; 7.45 | VERIFIED |
+| Photograph, Paris, 27 May 1919: Lloyd George, Orlando, Clemenceau, Wilson | LD, Deck | Commons file page, U.S. Army Signal Corps, Edward N. Jackson | VERIFIED |
+| Portrait of Puyi, about 1934 or 1935; photograph of Lamine Senghor printed in the congress's book, 1927; photograph of Damascus, Agence Rol, 1920 | RC, Deck | Commons file pages, read with `--describe`; the exact day of the Damascus picture is not recorded | VERIFIED |
+
+## Review findings
+
