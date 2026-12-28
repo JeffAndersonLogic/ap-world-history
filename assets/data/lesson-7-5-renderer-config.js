@@ -75,7 +75,7 @@
 
   lesson.beSurreal = {
     title: 'BeSurreal: The Explosion That Did Not Stop the Train',
-    text: 'On the night of 18 September 1931 a bomb went off on a Japanese railway near the city of Mukden. Japanese officers said that Chinese soldiers had blown up the track, and before morning their army was taking the city. But a train was due. A Japanese officer who was there said that the train came along the same track minutes after the blast. It "was seen to sway and heel over to one side, but it recovered and passed on without stopping." It pulled into Mukden on time. A League of Nations commission later wrote that the damage, "if any," had not made the train late. Historians have since shown that Japanese officers set the bomb themselves. The army used that small hole in the track as its reason to take a land about as big as France and Germany together.',
+    text: 'On the night of 18 September 1931 a bomb went off on a Japanese railway near the city of Mukden. Japanese officers said that Chinese soldiers had blown up the track, and before morning their army was taking the city. But a train was due. A League of Nations commission later wrote down the Japanese side of the story. The train came along the same track minutes after the blast. It "was seen to sway and heel over to one side, but it recovered and passed on without stopping." It pulled into Mukden on time. The commission added that the damage, "if any," had not made the train late. Historians have since shown that Japanese officers set the bomb themselves. The army used that small hole in the track as its reason to take a land about as big as France and Germany together.',
     prompt: 'Why would the officers want an explosion at all, if they already wanted Manchuria? And if the damage was so small, why did the story still work well enough for the army to keep going? Write two or three sentences.'
   };
 
@@ -95,7 +95,7 @@
   lesson.checkpoints = [
     {
       title: 'Checkpoint 1: Held and Gained',
-      subtitle: 'Checks Learning Target 1 and Success Criteria 1.',
+      subtitle: 'Checks Success Criteria 1, part of Learning Target 1: one way an empire held a colony, one gain by treaty and one by conquest.',
       cardDesc: 'How empires held on to most of their colonies, and how some gained more land.',
       learningTargets: [lesson.learningTargets[0].target],
       successCriteria: [lesson.successCriteria[0].criteria],
@@ -131,12 +131,12 @@
       title: 'India: One Thousand Men, 1931',
       label: 'Speech in Parliament · London, 2 December 1931 · quoted',
       // Curly quotation marks on purpose: the renderer does not escape alt text, so a straight one ends it.
-      alt: 'Two quotations from one speech. First: “The Indian Civil Service numbers at the present time not more than 1,000 men, partly Indian and partly Englishmen.” Second: “The ryot of to-day still believes that the white district officer is his one protection from oppression and injustice.”',
+      alt: 'Two passages from one speech. First: “The Indian Civil Service numbers at the present time not more than 1,000 men, partly Indian and partly Englishmen.” Second: “The ryot of to-day still believes that the white district officer is his one protection from oppression and injustice ...”',
       sourceText: [
         '"The Indian Civil Service numbers at the present time not more than 1,000 men, partly Indian and partly Englishmen."',
-        '"The ryot of to-day still believes that the white district officer is his one protection from oppression and injustice."'
+        '"The ryot of to-day still believes that the white district officer is his one protection from oppression and injustice ..."'
       ],
-      caption: 'Two sentences from a speech in the British House of Commons, 2 December 1931. The speaker was a member of Parliament who had worked in the Indian Civil Service, the top officials of British India, for more than 30 years. A "ryot" was an Indian peasant farmer. India had about 350 million people in 1931.',
+      caption: 'Two passages from a speech in the British House of Commons, 2 December 1931. The dots mark where the second one is cut: the speaker goes on to praise British justice. The speaker was a member of Parliament who had worked in the Indian Civil Service, the top officials of British India, for more than 30 years. A "ryot" was an Indian peasant farmer. India had about 350 million people in 1931. About three in four of them lived in the provinces these officials ran, and the rest lived in the states of Indian princes.',
       prompt: 'NOTICE the number in the first sentence. In the second sentence, who does the speaker say believes something, and what do they believe? INFER how so few officials could run so large a country: who else must have been doing the work? The Salt March had been the year before. Would a salt marcher agree with the second sentence? Why might this speaker want Parliament to believe it?'
     },
     {
@@ -152,7 +152,7 @@
       alt: 'A formal black-and-white portrait of a young man with round glasses, standing in a dark military uniform with large shoulder pieces, a sash, many medals and a sword. A tall feathered hat sits on a table beside him',
       url: '../assets/images/commons/image-0257bc.jpg',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:%E6%BA%A5%E4%BB%AA.jpg',
-      caption: 'Official portrait of Puyi in the uniform of the emperor of Manchukuo, about 1934 or 1935. He had been China\'s last emperor as a small boy. He became head of Manchukuo in 1932 and its emperor in 1934. The photographer is not recorded. Public domain.',
+      caption: 'Portrait of Puyi in the uniform of the emperor of Manchukuo, about 1934 or 1935. He had been China\'s last emperor as a small boy. He became head of Manchukuo in 1932 and its emperor in 1934. The photographer is not recorded. Public domain.',
       prompt: 'NOTICE the uniform, the medals and the sword. INFER what this portrait was meant to make people believe about who ruled Manchukuo. What did you learn in the lesson about who made the decisions there? What can a portrait like this one not tell you?'
     },
     {

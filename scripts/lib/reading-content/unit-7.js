@@ -1101,7 +1101,7 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "On 2 July 1919, delegates from across Syria met in the city of Damascus and wrote down what they wanted. For about four hundred years the Ottoman sultan had ruled their land. Now the Ottomans had lost the war. The delegates' first point was short: \"We ask absolutely complete political independence for Syria.\" They gave the paper to an American commission that had come to ask people what they wanted."
+            "html": "On 2 July 1919, delegates from across Syria met in the city of Damascus and wrote down what they wanted. For about four hundred years the Ottoman sultan had ruled their land. Now the Ottomans had lost the war. The delegates' first point was short: \"We ask absolutely complete political independence for Syria ...\" The Syria they meant took in Lebanon and Palestine too. They gave the paper to an American commission that had come to ask people what they wanted."
           },
           {
             "type": "p",
@@ -1155,15 +1155,15 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "How could so few people hold so many? First, they used the people they ruled. In India about a thousand top officials, some of them Indian, sat above a population of about 350 million. Indian clerks, police and soldiers did most of the daily work of ruling. The <span class=\"kt\">princely states</span>, more than 500 lands ruled by Indian princes under British control, covered about two-fifths of the country."
+            "html": "How could so few people hold so many? First, they used the people they ruled. India had about 350 million people. About three in four of them lived in provinces that Britain ruled directly, with only about a thousand top officials, some of them Indian. Indian clerks, police and soldiers did most of the daily work of ruling. The rest lived in the <span class=\"kt\">princely states</span>, more than 500 lands ruled by Indian princes under British control, which covered about two-fifths of the country."
           },
           {
             "type": "p",
-            "html": "Second, they made the laws and the taxes. In French West Africa an official could fine or jail most Africans without any court. Africans there owed a tax in cash, and the government also used <span class=\"kt\">forced labor</span>: in most places each man had to work about 8 to 13 days a year on roads and other public works for no pay. The people who were ruled paid for being ruled."
+            "html": "Second, they made the laws and the taxes. In French West Africa an official could fine or jail most Africans without any court. Africans there owed a tax in cash, and the government also used <span class=\"kt\">forced labor</span>: in most places healthy men had to work about 8 to 13 days a year on roads and other public works for no pay. The people who were ruled paid for being ruled."
           },
           {
             "type": "p",
-            "html": "Third, they used force. In March 1919 Koreans began to march for independence from Japan. More than a million joined in the weeks that followed. Japanese police and soldiers crushed the movement. Japan counted about 550 dead; a Korean count was about 7,500. Korea stayed Japanese."
+            "html": "Third, they used force. In March 1919 Koreans began to march for independence from Japan. Hundreds of thousands of people joined in the weeks that followed, perhaps as many as two million. Japanese police and soldiers crushed the movement. Japan counted about 550 dead; a Korean count was about 7,500. Korea stayed Japanese."
           }
         ],
         "callout": {
@@ -1182,15 +1182,15 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "On the night of 18 September 1931 Japanese officers set off a small explosion on their own railway, near the city of Mukden, and blamed the Chinese. They had no orders from the government in Tokyo, but the government went along. Within months the army held a land about as big as France and Germany together. This was <span class=\"kt\">conquest</span>: taking land by force."
+            "html": "On the night of 18 September 1931 Japanese officers set off a small explosion on their own railway, near the city of Mukden, and blamed the Chinese. They had no orders from the government in Tokyo. The government said that the fighting must not spread, but the army kept going. Within months it held a land about as big as France and Germany together. This was <span class=\"kt\">conquest</span>: taking land by force."
           },
           {
             "type": "p",
-            "html": "In March 1932 a new country was announced there, called <span class=\"kt\">Manchukuo</span>. Its first ruler was Puyi, who as a child had been the last emperor of China (Topic 7.1). It looked like a country, but Japanese officers made the decisions. A state like that, with a local face and a foreign master, is called a <span class=\"kt\">puppet state</span>. The new state said it had been created \"by the will of the thirty million people.\" The League of Nations had already sent a commission to find out what had happened in Manchuria. It reported that there had been no \"genuine and spontaneous independence movement.\" In 1933 the League voted against Japan, 42 to 1. Japan left the League and kept Manchuria."
+            "html": "In March 1932 a new country was announced there, called <span class=\"kt\">Manchukuo</span>. Its first ruler was Puyi, who as a child had been the last emperor of China (Topic 7.1). Later that year the government in Tokyo accepted what the army had done and recognized the new country. It looked like a country, but Japanese officers made the decisions. A state like that, with a local face and a foreign master, is called a <span class=\"kt\">puppet state</span>. The new state said it had been created \"by the will of the thirty million people.\" The League of Nations had already sent a commission to find out what had happened in Manchuria. It reported that there had been no \"genuine and spontaneous independence movement.\" In 1933 the League voted against Japan, 42 to 1. Japan's delegates walked out, Japan gave notice that it was leaving the League, and it kept Manchuria."
           },
           {
             "type": "p",
-            "html": "In 1940 Japan announced a plan for a large region of Asia under its leadership, including lands it did not hold yet. The plan had a friendly name, the <span class=\"kt\">Greater East Asia Co-Prosperity Sphere</span>. It promised that Asian peoples would do well together, with Japan at the center. Put that beside \"a sacred trust.\" Both empires said that they ruled for the good of the people they ruled."
+            "html": "In 1940 Japan announced a plan for a large region of Asia under its leadership, including lands it did not hold yet. The plan had a friendly name, the <span class=\"kt\">Greater East Asia Co-Prosperity Sphere</span>. It promised that Asian peoples would do well together, with Japan at the center. Put that beside \"a sacred trust.\" In 1919 the winners, and in 1940 Japan, said that they were acting for the good of the people they ruled."
           }
         ],
         "callout": {
@@ -1217,7 +1217,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "What did it change? By 1937 about 30 million Indians had the right to vote, about half of them used it, and the Congress governed most of India's provinces. What did it not change? Most adults still could not vote, and Britain kept control of the army and of dealings with other countries."
+            "html": "What did the salt campaign win? In 1931 the government freed most of the prisoners and let people near the sea make salt. The salt tax stayed. The bigger change came later, after more protests and long talks. A British law of 1935 gave about 30 million Indians the right to vote. In 1937 about half of them used it, and the Congress won control of most of India's provinces. What did not change? Most adults still could not vote, and Britain kept control of the army and of dealings with other countries."
           }
         ],
         "callout": {

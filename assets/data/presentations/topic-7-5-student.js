@@ -118,7 +118,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "steps": [
           {
             "label": "Korea, March",
-            "text": "Marches begin. More than a **million** people join. Japan rules Korea."
+            "text": "Marches begin. **Hundreds of thousands** of people join. Japan rules Korea."
           },
           {
             "label": "Egypt, March",
@@ -131,7 +131,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "label": "Syria, July",
             "key": true,
-            "text": "A congress asks for **independence**. The Ottomans are gone. Who comes next?"
+            "text": "A congress asks for **independence**. Ottoman rule there is over. Who comes next?"
           }
         ]
       }
@@ -172,7 +172,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
     {
       "kind": "cine-lower",
       "eyebrow": "II · The Winners Divide the Map · Who Decided",
-      "title": "Two empires were gone. Their land was not set free.",
+      "title": "Germany and the Ottomans lost land. It was not set free.",
       "footer": "This is gaining land by **treaty settlement**. Write **T**.",
       "kc": "KC-6.2.I.B",
       "template": {
@@ -268,8 +268,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
           }
         ],
         "missing": {
-          "text": "It says nothing about the wishes of people in the African and Pacific mandates.",
-          "note": "Only the former **Ottoman** lands get that promise."
+          "text": "(no clause)",
+          "note": "Nothing about the **wishes** of people in the African and Pacific mandates."
         },
         "source": "Avalon Project, Yale Law School. \"Mandatory\" means the country put in charge."
       }
@@ -324,7 +324,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "item": "Summer 1919",
             "result": "partly",
             "resultText": "Asked",
-            "text": "Two **Americans** go to ask. France refuses to send anyone, and Britain drops out."
+            "text": "An **American** commission goes to ask. France refuses to send anyone, and Britain drops out."
           },
           {
             "item": "August 1919",
@@ -354,7 +354,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
     {
       "kind": "scale-ladder",
       "eyebrow": "III · Most Colonies Stayed Colonies · India",
-      "title": "How could about 1,000 officials rule 350 million people?",
+      "title": "How did Britain hold an India of 350 million people?",
       "footer": "If the empire runs on **Indian work**, what happens if Indians stop?",
       "kc": "KC-6.2.I.B",
       "template": {
@@ -362,12 +362,12 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "label": "About 1,000",
             "change": "Top officials, British and **Indian**",
-            "connection": "They give the orders."
+            "connection": "They run the provinces Britain rules directly."
           },
           {
             "label": "More than 500",
             "change": "Indian **princes**",
-            "connection": "They rule two-fifths of the land, under British control."
+            "connection": "They rule their own states, two-fifths of the land, under British control."
           },
           {
             "label": "Many more",
@@ -378,41 +378,32 @@ window.BEHISTORICAL_STUDENT_DECK = {
       }
     },
     {
-      "kind": "state-levers",
+      "kind": "ledger",
       "eyebrow": "III · Most Colonies Stayed Colonies · French West Africa",
       "title": "The people who were ruled paid for it.",
       "footer": "Few of the people who paid had **a vote** on any of it.",
       "kc": "KC-6.2.I.B",
       "template": {
-        "plate": "French West Africa, 1919 to 1939",
-        "tookLabel": "What the government did",
-        "fromLabel": "Who felt it",
-        "levers": [
+        "rows": [
           {
             "name": "Punishment",
-            "took": "An official could fine or jail a person with no court",
-            "from": "Most Africans",
-            "pull": 1,
-            "key": true
+            "tool": "An official could fine or jail",
+            "result": "most Africans, with no court."
           },
           {
             "name": "Tax",
-            "took": "A tax to be paid in cash",
-            "from": "Families",
-            "pull": 0.9
+            "tool": "A tax to be paid in cash",
+            "result": "families had to earn coins."
           },
           {
             "name": "Work",
-            "took": "About 8 to 13 days a year on roads and public works, unpaid",
-            "from": "Men, in most colonies",
-            "pull": 0.9,
-            "key": true
+            "tool": "About 8 to 13 unpaid days a year",
+            "result": "healthy men, in most colonies."
           },
           {
             "name": "Soldiers",
-            "took": "Young men called up for the French army",
-            "from": "Villages",
-            "pull": 0.8
+            "tool": "A call-up for the French army",
+            "result": "young men from the villages."
           }
         ]
       }
@@ -426,7 +417,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "template": {
         "left": {
           "name": "Koreans",
-          "note": "From March 1919, more than a million people march for independence."
+          "note": "From March 1919, hundreds of thousands of people march for independence."
         },
         "right": {
           "name": "Japan",
@@ -475,7 +466,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "Tokyo",
-            "text": "No orders were given, but the government goes along"
+            "text": "The cabinet says the fighting must not spread. The army keeps going"
           },
           {
             "label": "1932",
@@ -486,7 +477,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "links": [
           "then",
           "so",
-          "and",
+          "but",
           "so"
         ]
       }
@@ -530,7 +521,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "split-mirror",
       "eyebrow": "IV · Japan Takes Manchuria · Check the Claims",
       "title": "What was said, and what the League found.",
-      "footer": "**1933**: the League votes 42 to 1 against Japan. Japan leaves the League and **keeps Manchuria**.",
+      "footer": "**1933**: the League votes 42 to 1 against Japan. Japan walks out, gives notice and **keeps Manchuria**.",
       "kc": "KC-6.2.I.B",
       "template": {
         "left": {
@@ -615,7 +606,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "story-steps",
       "eyebrow": "V · India Finds the Weak Point · 1919",
       "title": "India hoped for self-rule. First came a harsh law.",
-      "footer": "The **Indian National Congress** (1885) turned from asking to refusing.",
+      "footer": "In 1920 the **Indian National Congress** backed a nationwide campaign of refusing.",
       "kc": "KC-6.2.I.B",
       "template": {
         "steps": [
@@ -705,14 +696,14 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "credit": "The Salt March, March 1930 · Public domain",
             "position": "50% 30%"
           },
-          "caption": "Gandhi and marchers, March 1930"
+          "caption": "Real photograph: Gandhi and marchers, March 1930"
         }
       }
     },
     {
       "kind": "balance",
       "eyebrow": "V · India Finds the Weak Point · Weigh It",
-      "title": "What did it change?",
+      "title": "By 1937, what had changed?",
       "kc": "KC-6.2.I.B",
       "template": {
         "jobLabel": "India in",
@@ -720,7 +711,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "left": {
           "tag": "Changed",
           "name": "Indians run provinces",
-          "text": "About 30 million Indians can vote. The Congress governs most of the provinces."
+          "text": "A law of 1935 lets about 30 million vote. The Congress governs most of the provinces."
         },
         "right": {
           "tag": "Did not change",
@@ -761,7 +752,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kc": "KC-6.2.I.B",
       "template": {
         "side": "left",
-        "caption": "Market women in Lomé, French-ruled Togo, January 1933",
+        "caption": "Reconstructed scene: Lomé, French-ruled Togo, January 1933",
         "steps": [
           {
             "label": "The cause",
@@ -796,7 +787,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "footer": "No French colony in West Africa won **self-rule** before 1939.",
       "kc": "KC-6.2.I.B",
       "template": {
-        "caption": "Railway workers at Thiès, Senegal, September 1938",
+        "caption": "Reconstructed scene: Thiès, Senegal, September 1938",
         "steps": [
           {
             "label": "The workers",
@@ -807,7 +798,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "text": "Their leader is **sent away** to another town."
           },
           {
-            "label": "27 September",
+            "label": "Late September",
             "key": true,
             "text": "Soldiers fire on the strikers and kill **at least six**."
           },

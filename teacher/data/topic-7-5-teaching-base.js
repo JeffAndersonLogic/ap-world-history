@@ -63,7 +63,7 @@ window.BEHISTORICAL_TEACHING = {
     should: [
       'Say "Western and Japanese": Japan already ruled Taiwan and Korea.',
       'Give both counts when a number is disputed (Amritsar, Korea).',
-      'Put "a sacred trust" beside the Co-Prosperity Sphere: both empires said they ruled for the good of the ruled.'
+      'Put "a sacred trust" beside the Co-Prosperity Sphere: the winners of 1919 and Japan both said they ruled for the good of the ruled.'
     ],
     could: [
       'Point students who want more depth to the deep reading.',
@@ -86,7 +86,7 @@ window.BEHISTORICAL_TEACHING = {
         'Syria asked; France took Damascus in July 1920'
       ] },
       { label: 'III', title: 'Most colonies stayed colonies', kc: KC, points: [
-        'India: about 1,000 top officials, about 350 million people',
+        'India, 350 million people: about 1,000 top officials, and the princes',
         'French West Africa: punishment without a court, tax, unpaid work',
         'Korea, March 1919: force'
       ] },
@@ -142,7 +142,7 @@ window.BEHISTORICAL_TEACHING = {
       { myth: '"The League of Nations handed out the mandates."', fix: 'The winning powers chose who got what. The League approved the terms and read yearly reports.' },
       { myth: '"British troops did the shooting at Amritsar."', fix: 'They were Indian Army soldiers, ordered to fire by a British officer.' },
       { myth: '"The Great Depression made Japan invade Manchuria."', fix: 'Army officers wanted it before the Depression. Hard times made more people ready to support them.' },
-      { myth: '"The Salt March won independence."', fix: 'It pulled millions into the movement and helped win wider voting. Independence came in 1947.' },
+      { myth: '"The Salt March won independence."', fix: 'It drew huge numbers into the movement and won a small change in the salt rules in 1931. A wider vote came with a law of 1935, and independence in 1947.' },
       { myth: '"The protests in West Africa failed."', fix: 'They won some things (a tax put on hold, a promise of no punishment), not self-rule.' }
     ]
   },
@@ -310,10 +310,10 @@ window.BEHISTORICAL_TEACHING = {
       footer: 'Koreans, Egyptians and Syrians asked for **independence**. Indians protested a **law** made without their consent.',
       template: {
         steps: [
-          { label: 'Korea, March', text: 'Marches begin. More than a **million** people join. Japan rules Korea.' },
+          { label: 'Korea, March', text: 'Marches begin. **Hundreds of thousands** of people join. Japan rules Korea.' },
           { label: 'Egypt, March', text: 'Crowds, strikes, a **revolt**. Britain rules Egypt.' },
           { label: 'India, April', text: 'Protests against a harsh new **law**. Britain rules India.' },
-          { label: 'Syria, July', key: true, text: 'A congress asks for **independence**. The Ottomans are gone. Who comes next?' }
+          { label: 'Syria, July', key: true, text: 'A congress asks for **independence**. Ottoman rule there is over. Who comes next?' }
         ]
       },
       notes: {
@@ -355,7 +355,7 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       phase: 'paris', kind: 'cine-lower', eyebrow: 'II · The Winners Divide the Map · Who Decided', kc: KC,
-      title: 'Two empires were gone. Their land was not set free.',
+      title: 'Germany and the Ottomans lost land. It was not set free.',
       footer: 'This is gaining land by **treaty settlement**. Write **T**.',
       template: {
         beats: [
@@ -370,6 +370,7 @@ window.BEHISTORICAL_TEACHING = {
         keys: ['Lloyd George, Orlando, Clemenceau, Wilson', 'The winners chose; the League approved', 'Mandate: ruled in the League\'s name', 'Treaty settlement = T'],
         land: [
           'The photograph is real: Lloyd George of Britain, Orlando of Italy, Clemenceau of France and Wilson of the United States in Paris, 27 May 1919.',
+          'Be exact about the losers. Germany lost its colonies. The Ottomans had lost their Arab lands, but a sultan still sat in Istanbul until 1922.',
           'Say who decided. The winning powers chose who got what. On 7 May they left Togo and Cameroon for France and Britain to divide, which they did that summer. The League of Nations did not hand out the mandates; it approved the terms and read a report each year.',
           'The agreement on the Ottoman Arab lands came at a meeting in San Remo, Italy, in April 1920.',
           'Treaty settlement means gaining land by an agreement at the end of a war.'
@@ -415,7 +416,7 @@ window.BEHISTORICAL_TEACHING = {
           { n: 'Ottoman lands', text: 'The wishes of these communities must be a principal consideration in the selection of the Mandatory.', note: 'The people\'s **wishes** must count when a ruler is chosen.', key: true },
           { n: 'Central Africa', text: '... the Mandatory must be responsible for the administration of the territory ...', note: 'The ruling country **runs** it.' }
         ],
-        missing: { text: 'It says nothing about the wishes of people in the African and Pacific mandates.', note: 'Only the former **Ottoman** lands get that promise.' },
+        missing: { text: '(no clause)', note: 'Nothing about the **wishes** of people in the African and Pacific mandates.' },
         source: 'Avalon Project, Yale Law School. "Mandatory" means the country put in charge.'
       },
       notes: {
@@ -424,7 +425,7 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'Read the four clauses aloud. They are word for word; the dots mark cuts. "Civilisation" keeps its British spelling.',
           'Slow down on the lit clause. The wishes of the people must be a principal consideration, but only for some of the former Ottoman lands. The next slides test that promise in Syria.',
-          'The empty clause matters: nothing like it is said for the African and Pacific mandates.'
+          'The empty box is our observation, not a quotation: nothing like the wishes clause is said for the African and Pacific mandates.'
         ],
         ask: 'Which clause could the Syrians hold up and say, "Keep this one"?',
         listenFor: 'The wishes clause. They had already written their wishes down.'
@@ -482,7 +483,7 @@ window.BEHISTORICAL_TEACHING = {
         promise: { label: 'The rule', quoted: true, text: 'The wishes of these communities must be a principal consideration ...', who: 'Article 22', when: '1919' },
         itemLabel: 'When', stampLabel: 'Their wishes',
         rows: [
-          { item: 'Summer 1919', result: 'partly', resultText: 'Asked', text: 'Two **Americans** go to ask. France refuses to send anyone, and Britain drops out.' },
+          { item: 'Summer 1919', result: 'partly', resultText: 'Asked', text: 'An **American** commission goes to ask. France refuses to send anyone, and Britain drops out.' },
           { item: 'August 1919', result: 'partly', resultText: 'Written down', text: 'More than **60 percent** of petitions protest against French rule. The report is not printed until **1922**.' },
           { item: 'April 1920', result: 'broken', resultText: 'Not followed', text: 'The winners give Syria to **France**.' },
           { item: 'July 1920', result: 'broken', resultText: 'Not followed', text: 'A French army beats a small Syrian force and takes **Damascus**.' }
@@ -504,22 +505,22 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       phase: 'few', kind: 'scale-ladder', eyebrow: 'III · Most Colonies Stayed Colonies · India', kc: KC,
-      title: 'How could about 1,000 officials rule 350 million people?',
+      title: 'How did Britain hold an India of 350 million people?',
       footer: 'If the empire runs on **Indian work**, what happens if Indians stop?',
       template: {
         levels: [
-          { label: 'About 1,000', change: 'Top officials, British and **Indian**', connection: 'They give the orders.' },
-          { label: 'More than 500', change: 'Indian **princes**', connection: 'They rule two-fifths of the land, under British control.' },
+          { label: 'About 1,000', change: 'Top officials, British and **Indian**', connection: 'They run the provinces Britain rules directly.' },
+          { label: 'More than 500', change: 'Indian **princes**', connection: 'They rule their own states, two-fifths of the land, under British control.' },
           { label: 'Many more', change: 'Indian clerks, police and **soldiers**', connection: 'They do most of the daily work of ruling.' }
         ]
       },
       notes: {
         minutes: 2,
-        keys: ['H: easy to miss, so slow down', '1,000 officials, 350 million people', 'Local people did most of the ruling', 'British Empire: a quarter of the world\'s land', 'Plant the question for section V'],
+        keys: ['H: easy to miss, so slow down', 'Two ways to rule: provinces and princes', 'Local people did most of the ruling', 'British Empire: a quarter of the world\'s land', 'Plant the question for section V'],
         land: [
           'Write H. Say it plainly: most of the land empires ruled in 1919 was the same land they had ruled before the war. With its mandates the British Empire was the largest in history, about a quarter of the world\'s land.',
-          'The first number comes from a speech in the British Parliament in December 1931: the Indian Civil Service had "not more than 1,000 men, partly Indian and partly Englishmen." The Evidence Lab has the quotation.',
-          'The census of 1931 counted about 353 million people.',
+          'The number 1,000 comes from a speech in the British Parliament in December 1931: the Indian Civil Service had "not more than 1,000 men, partly Indian and partly Englishmen." The Evidence Lab has the quotation.',
+          'The census of 1931 counted about 353 million people. About three in four lived in the provinces that these officials ran. The rest lived in the princes\' states, so do not say that 1,000 men ruled all 350 million.',
           'The footer plants section V. Leave it open.'
         ],
         ask: 'Who really kept British India running every day?',
@@ -527,26 +528,24 @@ window.BEHISTORICAL_TEACHING = {
       }
     },
     {
-      phase: 'tools', kind: 'state-levers', eyebrow: 'III · Most Colonies Stayed Colonies · French West Africa', kc: KC,
+      phase: 'tools', kind: 'ledger', eyebrow: 'III · Most Colonies Stayed Colonies · French West Africa', kc: KC,
       title: 'The people who were ruled paid for it.',
       footer: 'Few of the people who paid had **a vote** on any of it.',
       template: {
-        plate: 'French West Africa, 1919 to 1939',
-        tookLabel: 'What the government did', fromLabel: 'Who felt it',
-        levers: [
-          { name: 'Punishment', took: 'An official could fine or jail a person with no court', from: 'Most Africans', pull: 1, key: true },
-          { name: 'Tax', took: 'A tax to be paid in cash', from: 'Families', pull: 0.9 },
-          { name: 'Work', took: 'About 8 to 13 days a year on roads and public works, unpaid', from: 'Men, in most colonies', pull: 0.9, key: true },
-          { name: 'Soldiers', took: 'Young men called up for the French army', from: 'Villages', pull: 0.8 }
+        rows: [
+          { name: 'Punishment', tool: 'An official could fine or jail', result: 'most Africans, with no court.' },
+          { name: 'Tax', tool: 'A tax to be paid in cash', result: 'families had to earn coins.' },
+          { name: 'Work', tool: 'About 8 to 13 unpaid days a year', result: 'healthy men, in most colonies.' },
+          { name: 'Soldiers', tool: 'A call-up for the French army', result: 'young men from the villages.' }
         ]
       },
       notes: {
         minutes: 1,
-        keys: ['Punishment without a court', 'Tax in cash, plus unpaid work', 'Written by the ruler, not voted on', 'Forced labor ended in 1946'],
+        keys: ['Punishment without a court', 'Tax in cash, plus unpaid work', 'Written by the ruler, not voted on', 'Forced labor made illegal in 1946'],
         land: [
           'The rules that let an official punish people without a court were called the indigenat. Students do not need the word.',
           'Say "most Africans." People born in four towns in Senegal were French citizens and were not under these rules.',
-          'The days of unpaid work varied by colony. Both the rules and forced labor ended in 1946.'
+          'The days of unpaid work varied by colony; in Senegal they were cut to four in 1922. France ended the punishment rules and made forced labor illegal in 1946, though prisoners were made to work for a salt company in Senegal until 1956.'
         ],
         ask: 'Why would a tax in cash make a farmer work for someone else?',
         listenFor: 'To get coins you had to sell a crop or take a paid job.'
@@ -557,7 +556,7 @@ window.BEHISTORICAL_TEACHING = {
       title: 'Korea marched. Japan stayed.',
       footer: 'Two counts, because **each side did its own counting**. Write **P** and **H**.',
       template: {
-        left: { name: 'Koreans', note: 'From March 1919, more than a million people march for independence.' },
+        left: { name: 'Koreans', note: 'From March 1919, hundreds of thousands of people march for independence.' },
         right: { name: 'Japan', note: 'It has ruled Korea since 1910. Police and soldiers crush the marches.' },
         between: { label: 'The question', name: 'Korea', note: 'Who rules it?' },
         disputes: [
@@ -568,14 +567,15 @@ window.BEHISTORICAL_TEACHING = {
       },
       notes: {
         minutes: 2,
-        keys: ['"Western AND Japanese"', 'More than a million marched', '550 or 7,500: say both', 'Japan ruled Korea from 1910', 'Softer style after, same ruler'],
+        keys: ['"Western AND Japanese"', 'From about 800,000 to 2 million marched', '550 or 7,500: say both', 'Japan ruled Korea from 1910', 'Softer style after, same ruler'],
         land: [
           'This is the Japanese half of "Western and Japanese imperial states." Japan had ruled Taiwan since 1895 and Korea since 1910.',
-          'Give both counts and say who made each one. That is a small sourcing lesson on its own.',
+          'Counts of the marchers also differ, from about 800,000 to about 2 million.',
+          'Give both counts of the dead and say who made each one. That is a small sourcing lesson on its own.',
           'Afterward Japan allowed some Korean newspapers again and changed its style. It did not let Koreans choose their government.'
         ],
         ask: 'Why are the two counts so far apart?',
-        listenFor: 'Each side had a reason to count high or low, and neither could count everyone.'
+        listenFor: 'The Japanese count came from the government that had crushed the marches. No one could count everyone.'
       }
     },
     {
@@ -587,17 +587,18 @@ window.BEHISTORICAL_TEACHING = {
           { label: 'Before', text: 'Army officers want Manchuria: coal, iron, soybeans, a barrier against the Soviets' },
           { label: 'Hard times', text: 'The Depression hurts Japan. More people are ready to listen' },
           { label: '18 Sept. 1931', text: 'Officers blow up a bit of their own railway and blame the Chinese' },
-          { label: 'Tokyo', text: 'No orders were given, but the government goes along' },
+          { label: 'Tokyo', text: 'The cabinet says the fighting must not spread. The army keeps going' },
           { label: '1932', key: true, text: 'The army holds a land about as big as France and Germany together' }
         ],
-        links: ['then', 'so', 'and', 'so']
+        links: ['then', 'so', 'but', 'so']
       },
       notes: {
         minutes: 2,
-        keys: ['Officers wanted it BEFORE the Depression', 'They blew up their own railway', 'No orders from Tokyo', 'As big as France and Germany', 'C: gained by conquest'],
+        keys: ['Officers wanted it BEFORE the Depression', 'They blew up their own railway', 'Tokyo said stop; the army did not', 'As big as France and Germany', 'C: gained by conquest'],
         land: [
           'Manchuria is the northeast of China. Japan\'s army already guarded a railway there.',
           'Watch the cause. The officers wanted Manchuria before the Depression began. Hard times gave them a public more ready to support them.',
+          'The officers had no orders from Tokyo. The cabinet decided at once to keep the fighting from spreading, and the army ignored it. Later in 1932 the government recognized Manchukuo.',
           'The explosion was so small that a train passed soon after and reached Mukden on time. BeSurreal tells that story.'
         ],
         ask: 'If they already wanted Manchuria, why bother with an explosion?',
@@ -632,7 +633,7 @@ window.BEHISTORICAL_TEACHING = {
     {
       phase: 'answers', kind: 'split-mirror', eyebrow: 'IV · Japan Takes Manchuria · Check the Claims', kc: KC,
       title: 'What was said, and what the League found.',
-      footer: '**1933**: the League votes 42 to 1 against Japan. Japan leaves the League and **keeps Manchuria**.',
+      footer: '**1933**: the League votes 42 to 1 against Japan. Japan walks out, gives notice and **keeps Manchuria**.',
       template: {
         left: { name: 'What was said' }, right: { name: 'What the League\'s commission found' },
         rows: [
@@ -645,8 +646,8 @@ window.BEHISTORICAL_TEACHING = {
         keys: ['Two claims, two findings', 'The Lytton report, October 1932', '42 to 1, 24 February 1933', 'No army came', 'Japan kept the land'],
         land: [
           'The commission was led by Lord Lytton of Britain. It visited China, Japan and Manchuria in 1932. The words in quotation marks are from the proclamation that announced Manchukuo and from the report. The report added that the officers on the spot may have believed they were acting in self-defense, and it did not say who set the explosion.',
-          'More than 1,500 people in Manchuria wrote to the commission. All of the letters but two were against the new government.',
-          'The one vote against the report was Japan\'s. Siam did not vote yes or no. Japan gave notice that it was leaving in March 1933.',
+          'The commission studied 1,550 letters from farmers, small traders, workers and students in Manchuria. All but two were strongly against the new government.',
+          'The one vote against the report was Japan\'s. Siam did not vote yes or no. Japan\'s delegates walked out that day. Japan gave notice in March 1933, and its exit took effect in March 1935.',
           'Do not go further into why the League could not act. That is 7.6.'
         ],
         ask: 'Why did Japan want to say that the people had chosen it?',
@@ -669,7 +670,7 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'The name was announced in 1940, nine years after Mukden. It was a plan for a region under Japan\'s leadership, much of it not yet in Japan\'s hands, and not a reason for the invasion.',
           'Some people in Western colonies hoped that the promise was real. It did not free Korea or Taiwan.',
-          'The pairing is the point: both empires described their rule as a gift.'
+          'The pairing is the point: the winners of 1919 and Japan both described rule by outsiders as a gift. Japan was one of those winners too, and held a mandate.'
         ],
         ask: 'How are these two names alike?',
         listenFor: 'Both say that being ruled is good for the people who are ruled, and neither says those people were asked.'
@@ -702,7 +703,7 @@ window.BEHISTORICAL_TEACHING = {
     {
       phase: 'amritsar', kind: 'story-steps', eyebrow: 'V · India Finds the Weak Point · 1919', kc: KC,
       title: 'India hoped for self-rule. First came a harsh law.',
-      footer: 'The **Indian National Congress** (1885) turned from asking to refusing.',
+      footer: 'In 1920 the **Indian National Congress** backed a nationwide campaign of refusing.',
       template: {
         steps: [
           { label: 'The war', text: 'More than a **million** Indians serve overseas. Many hope for self-rule.' },
@@ -713,16 +714,17 @@ window.BEHISTORICAL_TEACHING = {
       },
       notes: {
         minutes: 2,
-        keys: ['P: pushing back begins', 'War service, then a harsh law', 'Indian Army soldiers, a British officer', '379 or about 1,000: say both', 'Congress goes from asking to refusing'],
+        keys: ['P: pushing back begins', 'War service, then a harsh law', 'Indian Army soldiers, a British officer', '379 or about 1,000: say both', '1920: a nationwide campaign'],
         land: [
           'Be fair to the order of events: a second law, in December 1919, gave Indians a small share in governing the provinces. The harsh law came first.',
           'The harsh law is called the Rowlatt Act. The officer was General Reginald Dyer. The soldiers were Indian Army soldiers, not British troops.',
           'Many people in the crowd had come for a spring festival or to hear speeches. The garden, Jallianwala Bagh, had few ways out.',
           'Give both counts and who made them.',
+          'Refusing was not a new idea: people in Bengal had boycotted British cloth from 1905. After Amritsar, much larger numbers backed it.',
           'Keep it calm and factual. Let the numbers do the work.'
         ],
         ask: 'Why would this turn people who had been asking into people who refused?',
-        listenFor: 'They had helped, asked politely, and been shot at. Asking had stopped making sense.'
+        listenFor: 'They had helped in the war and hoped for self-rule. They got a harsh law, and soldiers fired on a crowd.'
       }
     },
     {
@@ -741,7 +743,7 @@ window.BEHISTORICAL_TEACHING = {
         minutes: 1,
         keys: ['Answers section III\'s question', 'The empire ran on Indian work', '1920: leave schools, courts, jobs, cloth', 'Called off in 1922 after 22 police killed'],
         land: [
-          'Go back to the ladder in section III: a thousand officials and 350 million people. Gandhi saw that rule like that needs cooperation.',
+          'Go back to the ladder in section III: a thousand top officials, the princes, and all the Indians who did the daily work. Gandhi saw that rule like that needs cooperation.',
           'The campaign of 1920 asked people to leave British schools, courts and government jobs and to stop buying British cloth.',
           'He called it off in February 1922, after a crowd burned a police station at Chauri Chaura and killed 22 policemen.'
         ],
@@ -775,10 +777,10 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       phase: 'india37', kind: 'balance', eyebrow: 'V · India Finds the Weak Point · Weigh It', kc: KC,
-      title: 'What did it change?',
+      title: 'By 1937, what had changed?',
       template: {
         jobLabel: 'India in', job: '1937',
-        left: { tag: 'Changed', name: 'Indians run provinces', text: 'About 30 million Indians can vote. The Congress governs most of the provinces.' },
+        left: { tag: 'Changed', name: 'Indians run provinces', text: 'A law of 1935 lets about 30 million vote. The Congress governs most of the provinces.' },
         right: { tag: 'Did not change', name: 'Britain rules India', text: 'Most adults cannot vote. Britain keeps the army and foreign affairs.' },
         claimLabel: 'Finish it',
         claim: 'Although Indians won ______, Britain still ______.'
@@ -787,7 +789,8 @@ window.BEHISTORICAL_TEACHING = {
         minutes: 2,
         keys: ['Change AND continuity in one event', '30 million could vote; about half did', 'Most adults could not vote', 'The "although" sentence', 'Independence: 1947, Unit 8'],
         land: [
-          'A British law of 1935 widened the vote from about 5 million people to about 30 million. About 15 million voted in the elections of 1937.',
+          'Do not jump from salt to votes. What the salt campaign itself won was small: in 1931 the government freed most of the prisoners and let people near the sea make salt, but it kept the tax.',
+          'The wider vote came after years of protests and talks. A British law of 1935 widened the vote from about 5 million people to about 30 million. About 15 million voted in the elections of 1937.',
           'Students finish the "although" sentence themselves; do not fill it in on the board. Checkpoint 2 asks for this kind of judgment.',
           'Do not say the Salt March won independence. India became independent in August 1947.'
         ],
@@ -822,7 +825,7 @@ window.BEHISTORICAL_TEACHING = {
       footer: 'They won **a tax put on hold**. The city paid for it.',
       template: {
         side: 'left',
-        caption: 'Market women in Lomé, French-ruled Togo, January 1933',
+        caption: 'Reconstructed scene: Lomé, French-ruled Togo, January 1933',
         steps: [
           { label: 'The cause', text: 'Trade is down in the Depression, and the government wants **new taxes**.' },
           { label: 'The spark', text: 'Police arrest **two leaders** who spoke against them.' },
@@ -836,7 +839,7 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'The picture is an AI reconstruction. It sets the scene; it is not evidence.',
           'Togo was a mandate, so this is resistance to French rule in land gained by treaty.',
-          'On 3 February a soldier shot people dead in the city. One count is 12, another is 9. The governor called it a fit of madness.'
+          'In the first days of February a soldier shot people dead in the city. A labor newspaper of 1934 counted 9 dead; later accounts say 12. The governor called it a fit of madness.'
         ],
         ask: 'What did they want that day, and did they get it?',
         listenFor: 'Two men out of jail and no new tax. The men were freed and the tax was put on hold, and then the city was punished.'
@@ -847,11 +850,11 @@ window.BEHISTORICAL_TEACHING = {
       title: 'The trains stop at Thiès.',
       footer: 'No French colony in West Africa won **self-rule** before 1939.',
       template: {
-        caption: 'Railway workers at Thiès, Senegal, September 1938',
+        caption: 'Reconstructed scene: Thiès, Senegal, September 1938',
         steps: [
           { label: 'The workers', text: 'Day workers on the railway are paid **less** than permanent staff.' },
           { label: 'The spark', text: 'Their leader is **sent away** to another town.' },
-          { label: '27 September', key: true, text: 'Soldiers fire on the strikers and kill **at least six**.' },
+          { label: 'Late September', key: true, text: 'Soldiers fire on the strikers and kill **at least six**.' },
           { label: 'The end', text: 'The government promises **not to punish** the strikers.' }
         ]
       },
@@ -860,7 +863,7 @@ window.BEHISTORICAL_TEACHING = {
         keys: ['Also a reconstruction', 'At least six killed', 'Won: no punishment', 'Not won: self-rule', 'Compare with salt: stop the work'],
         land: [
           'The picture is an AI reconstruction.',
-          'The leader was Cheikh Diack. Sources differ on the number killed (six or seven) and on whether pay went up, so say "at least six" and leave pay out.',
+          'The leader was Cheikh Diack. Sources disagree about whether the shooting was on 27 or 28 September. They also differ on the number killed (six or seven) and on whether pay went up, so say "at least six" and leave pay out.',
           'Close the section with the footer. The protests won some things. None of them won self-rule.'
         ],
         ask: 'How is a railway strike like refusing to buy salt?',

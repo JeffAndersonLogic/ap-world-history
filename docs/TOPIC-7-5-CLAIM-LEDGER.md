@@ -35,14 +35,14 @@ marked "7.45" were also checked in `docs/TOPIC-7-45-CLAIM-LEDGER.md`. FRUS is th
 | Iraq: revolt of 1920, thousands dead; Faisal made king 1921; independent 3 October 1932, British air bases stayed | SD, F10, LD, DR, Deck, MA | FRUS PPC XIII ("at which date the mandated status of Iraq terminated"); Library of Congress country study (1930 treaty, bases). Death counts vary, so "thousands of people" | NARROWED |
 | Egypt: a British protectorate, never a mandate; declared independent in 1922 with defense, communications, foreign interests and the Sudan kept by Britain | DR, Deck notes, MA | Hansard, 28 February 1922: "absolutely reserved to the discretion of His Majesty's Government" | VERIFIED |
 | With its mandates the British Empire was the largest in history, about a quarter of the world's land | SD, F10, LD, DR, Deck | Taagepera 1978 (peak about 1920, about 34 million sq km); Guinness, 1922: "approximately a quarter" | VERIFIED |
-| India: about a thousand top officials, some of them Indian; about 350 million people (1931) | SD, F10, LD, DR, Deck, MA | House of Commons, 2 December 1931: "not more than 1,000 men, partly Indian and partly Englishmen"; Census of India 1931: 352,837,778. The total includes the princely states, so the officials "sat above" the whole | NARROWED |
+| India: about a thousand top officials, some of them Indian; about 350 million people (1931) | SD, F10, LD, DR, Deck, MA | House of Commons, 2 December 1931: "not more than 1,000 men, partly Indian and partly Englishmen"; Census of India 1931: 352,837,778. The total includes the princely states (about 81 million), so the officials are now tied to the provinces Britain ruled directly, about three in four of the people (outside review) | NARROWED |
 | More than 500 princes ruled about two-fifths of the land under British control | SD, F10, LD, DR, Deck | Indian States Committee figures in Scroll.in: "two-fifths of the British Empire in India". Counts of states run from 562 to 565 | VERIFIED |
 | Indian clerks, police and soldiers did most of the daily work of ruling | SD, F10, LD, DR, Deck, MA | Standard account; follows from the size of the service above | VERIFIED |
 | French West Africa: officials could fine or jail Africans without a court (the indigenat); ended 1946 | SD, F10, LD, DR, Deck, MA | Encyclopedia.com, "France in Tropical Africa": "without recourse to the courts"; "In 1946, forced labor and the indigenat were abolished". African citizens of the Four Communes in Senegal and other exempt groups were not under it, so "most Africans" | NARROWED |
-| French West Africa: a cash tax, and about 8 to 13 days a year of unpaid work, by territory | SD, F10, LD, DR, Deck, MA | Babacar Fall, SEPHIS lecture: "between 8 to 13 days every year according to the territory"; "in addition to taxes generally paid in cash"; "not remunerated" | VERIFIED |
-| Korea, from March 1919: more than a million joined over the weeks that followed; about 550 dead by Japan's count, about 7,500 by a Korean count | SD, F10, LD, DR, Deck, MA | Stanford FSI: "more than one million people"; Wikipedia: Korean estimate of 7,509 in 1920; Japanese count 553. Always printed as two counts | NARROWED |
+| French West Africa: a cash tax, and about 8 to 13 days a year of unpaid work, by territory | SD, F10, LD, DR, Deck, MA | Babacar Fall, SEPHIS lecture: "between 8 to 13 days every year according to the territory"; "in addition to taxes generally paid in cash"; "not remunerated"; Fall and Roberts: owed by able-bodied men, with cash payment instead open to some, cut to four days in Senegal in 1922. Now "healthy men", "in most places" (outside review) | NARROWED |
+| Korea, from March 1919: hundreds of thousands joined, perhaps as many as two million; about 550 dead by Japan's count, about 7,500 by a Korean count | SD, F10, LD, DR, Deck, MA | Estimates run from about 0.8 to 2 million (Kwon 2018, as reported in reference works); Stanford FSI: "more than one million people"; Wikipedia: Korean estimate of 7,509 in 1920; Japanese count 553. Always printed as two counts | NARROWED |
 | Japan ruled Taiwan from 1895 and Korea from 1910 | F10, LD, DR, Deck | 7.45 | VERIFIED |
-| 18 September 1931: Japanese officers set off a small explosion on the railway near Mukden and blamed the Chinese; no orders from Tokyo; the government went along | SD, F10, LD, RC, DR, Deck, MA | US Office of the Historian, "The Mukden Incident of 1931" (7.45) | VERIFIED |
+| 18 September 1931: Japanese officers set off a small explosion on the railway near Mukden and blamed the Chinese; no orders from Tokyo; the government said the fighting must not spread, the army kept going, and Japan recognized Manchukuo later in 1932 | SD, F10, LD, RC, DR, Deck, MA | US Office of the Historian, "The Mukden Incident of 1931"; National Diet Library: "The Cabinet immediately laid down a nonexpansion policy, but the Kwangtung Army continued carrying out its expansion into Manchuria" (outside review) | NARROWED |
 | The explosion did so little harm that a train passed and reached Mukden on time | RC (BeSurreal), DR, Deck notes | Lytton Report, ch. 4: the train "was seen to sway and heel over to one side, but it recovered and passed on without stopping"; the damage "did not in fact prevent the punctual arrival of the south-bound train from Changchun" (ibiblio copy, p. 69). The first sentence is the Japanese officer's account, and the report could not say who set the charge; historians hold that Japanese officers did | VERIFIED |
 | Officers wanted coal, iron, soybeans and a barrier against the Soviet Union, before the Depression; hard times made more people ready to listen | SD, F10, LD, DR, Deck | 7.45. Never "the Depression caused it" | NARROWED |
 | Manchuria is bigger than France and Germany together | SD, F10, DR, Deck | Lytton Report, ch. 2: "as large as that of France and Germany taken together, estimated at about 380,000 square miles". Printed as "as big as" | NARROWED |
@@ -72,7 +72,7 @@ marked "7.45" were also checked in `docs/TOPIC-7-45-CLAIM-LEDGER.md`. FRUS is th
 | Anglo-French declaration, 7 November 1918, promising governments chosen by the local people; the wartime agreement of 1916 to divide the area, made public 1917 | DR, BR | Text of the declaration in FRUS and in the King-Crane report: "free choice of the native population(s)"; Library of Congress country study (Syria) | VERIFIED |
 | France lost well over a million soldiers in the war | BR | 7.3 ledger | VERIFIED |
 | March 1920: the Syrian Congress declared independence with Faisal as king; 1926: the League's Mandates Commission met in Rome about Syria | DR | Library of Congress country study (Syria); Leibniz Institute of European History, mandates project: extraordinary session, Rome, February to March 1926 | VERIFIED |
-| More than 1,500 letters from people in Manchuria, all but two against the new government; without Japanese troops and officials the new state "could not have been formed" | DR, Deck notes | Lytton Report, ch. 6: 1,550 letters, all but two "bitterly hostile" to the new government and the Japanese | VERIFIED |
+| 1,550 letters from farmers, small traders, workers and students in Manchuria, all but two against the new government; without Japanese troops and officials the new state "could not have been formed" | DR, Deck notes | Lytton Report, ch. 6: 1,550 letters, all but two "bitterly hostile" to the new government and the Japanese | VERIFIED |
 | Japan's statement of August 1940 naming the Co-Prosperity Sphere; softer "cultural rule" in Korea after 1919, with some Korean newspapers allowed | DR, Deck notes | Statement of 1 August 1940; Library of Congress country study (Korea) | VERIFIED |
 | August 1917: Britain promised India gradual self-government | DR | 7.3 ledger, the Montagu declaration: "gradual development of self-governing institutions" | VERIFIED |
 | Law of 1935: people with the right to vote in India went from about 5 million to about 30 million | DR, Deck notes | 7.45; counts of the electorate run from about 30 to 35 million; the lower is printed | VERIFIED |
@@ -112,3 +112,37 @@ marked "7.45" were also checked in `docs/TOPIC-7-45-CLAIM-LEDGER.md`. FRUS is th
 **The loop stopped here at its safety valve.** Supported findings fell 24, 11, 6, then 4. The last round's were single phrases, three of the four in the optional deep reading.
 
 **After the loop, one layout fix (2026-12-28).** The browser suite found the retelling slide's eight rows too tall. Two rows were shortened, with no new claim: "Koreans demand independence. Japan stays." and "The winners share out German colonies." No reviewer has read these two lines.
+
+### Outside review by ChatGPT (2026-12-28), 27 findings and four items it could not confirm
+
+Each finding was treated as a claim and checked against the page and a source. **26 accepted, one rejected.**
+
+1. "The government went along" with the army at Mukden. **Accepted**, every surface: Tokyo said the fighting must not spread, the army kept going, and Japan recognized Manchukuo later in 1932 (National Diet Library).
+2. BeInTheRoom called foreign rule close to what the congress would accept. **Accepted:** it offered to take only technical and economic help (FRUS 1919, Paris Peace Conference, vol. XII, points 4 and 5).
+3. The salt campaign ran straight into the vote of 1937. **Accepted:** the direct result of 1931 now comes first, then the separate law of 1935.
+4. "Two empires were gone." **Accepted:** each lost land; a sultan still sat in Istanbul.
+5. "No court and no appeal." **Accepted:** higher officials could cancel or cut a punishment (decree of 15 November 1924).
+6. "Before France arrived." **Accepted:** French troops already held the coast. Now "a year before a French army took Damascus."
+7. Primary Source question 3 dated the broken promise to July 1920. **Accepted:** the choice was April, the army July.
+8. A thousand officials over 350 million people. **Accepted:** see the India row.
+9. The Lytton letters. **Accepted:** the count and the writers are now the report's own.
+10. The size of the Korean marches, and a claim about why the two counts of the dead differ. **Accepted:** a range; the motive claim is removed.
+11. Two counts of the dead at Lomé without their sources. **Accepted in part:** the 1934 newspaper is named and the date is "the first days of February". ChatGPT's other figures (4 and 8) could not be traced, so they are not printed.
+12. "Japan left the League" in 1933. **Accepted:** it walked out and gave notice; the exit took effect in 1935.
+13. "Each man" owed labor. **Accepted:** see the French West Africa row.
+14. "Forced labor ended in 1946." **Accepted:** made illegal in 1946; prison labor for a salt company in Senegal went on until 1956 (Fall and Roberts).
+15. Congress "turned from asking to refusing". **Accepted:** Bengal's boycott of 1905 is named, and 1920 is a nationwide campaign.
+16. Checkpoint 1's label promised a whole learning target. **Accepted:** it now names what it checks.
+17. The map prompt asked what the key answers. **Accepted:** the thinking is in the second half.
+18. Slide 11 set our own sentence inside a "quoted word for word" box. **Accepted.**
+19. The train at Mukden, given as one officer's words. **Accepted:** it is the League's summary of the Japanese account.
+20. "Both empires said." **Accepted:** the winners of 1919, and Japan in 1940.
+21. The AI label was too small. **Accepted:** larger on the two picture layouts 7.5 uses (a shared template change), and the captions say "Reconstructed scene".
+22. Slide 16's text was too small. **Accepted:** rebuilt on the ledger template.
+23. The Damascus quotation was cut without a mark. **Accepted:** the cut is marked, and the size of the Syria they meant is given.
+24. The date the program was handed over. **Accepted:** it is "dated 2 July".
+25. The Commons quotation was cut without a mark. **Accepted:** the cut is marked and described.
+26. King and Crane "went alone". **Accepted:** only the American members went.
+27. The label "Topic 7.2" for the four fallen empires. **Rejected:** this course teaches them in 7.2 (its reading and its deck). ChatGPT had only 7.5's packet.
+
+**Items it could not confirm.** The day of the Thiès shooting: sources give 27 and 28 September, so the slide now says "Late September". "Official portrait" of Puyi: now "Portrait". The Lomé dead: item 11. Whether the lesson fits 90 minutes: a question for Jeff.

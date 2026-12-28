@@ -28,7 +28,7 @@ const set=(phase,add)=>{const s=T.slides.find(x=>x.phase===phase);if(s)s.templat
 set('question',{visual:CROWD});
 set('paris',{visual:FOUR});
 set('puyi',{visual:PUYI});
-set('salt',{visual:SALT,inset:{visual:MARCH,caption:'Gandhi and marchers, March 1930'}});
+set('salt',{visual:SALT,inset:{visual:MARCH,caption:'Real photograph: Gandhi and marchers, March 1930'}});
 set('senghor',{visual:SENGHOR});
 set('lome',{visual:LOME});
 set('thies',{visual:THIES});

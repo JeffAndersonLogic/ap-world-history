@@ -84,7 +84,8 @@ the BeInTheRoom entry in `scripts/build-unit7-rooms.js` (*The Mandate Map*), the
 
 **On 2 July 1919, delegates from across Syria met in Damascus and wrote down what they wanted.** For four
 hundred years the Ottoman sultan had ruled their land. Now the Ottomans had lost the war. The delegates'
-first point was short: "We ask absolutely complete political independence for Syria." They gave the paper to
+first point was short: "We ask absolutely complete political independence for Syria ..." The Syria they meant took in
+Lebanon and Palestine too. They gave the paper to
 an American commission that had come to ask people what they wanted. They had a reason to hope. In 1918 the
 American president, Woodrow Wilson, had said that "peoples may now be dominated and governed only by their
 own consent." That idea is called **self-determination**: a people chooses who governs it. Syrians were not
@@ -119,27 +120,30 @@ Iraq, thousands of people died in a revolt against Britain in 1920. Britain then
 Britain still ruled India. France still ruled most of West Africa. Japan still ruled Korea and Taiwan. With
 its mandates, the British Empire was the largest in history, about a quarter of the world's land. How could so
 few hold so many?
-- **People.** In India about a thousand top officials, some of them Indian, sat above about 350 million people.
+- **People.** India had about 350 million people. About a thousand top officials, some of them Indian, ran the
+  provinces that Britain ruled directly, where about three in four of them lived.
   Indian clerks, police and soldiers did most of the work of ruling. More than 500 princes ruled their own
   states, about two-fifths of the land, under British control.
 - **Law.** In French West Africa an official could fine or jail an African without any court.
 - **Taxes and work.** The people who were ruled paid for it. West Africans under France owed a tax in cash, and in
-  most colonies each man also had to work about 8 to 13 days a year on roads and public works for no pay.
-- **Force.** When Koreans began to march for independence in March 1919, more than a million joined within weeks. Japan's police
+  most colonies healthy men also had to work about 8 to 13 days a year on roads and public works for no pay.
+- **Force.** When Koreans began to march for independence in March 1919, hundreds of thousands joined, perhaps as many as
+  two million. Japan's police
   and soldiers crushed the movement. Japan counted about 550 dead; a Korean count was about 7,500.
 
 **Japan took more land by conquest.** Japan's army guarded a railway in Manchuria, in the northeast of China.
 Its officers wanted all of Manchuria: its coal, iron and soybeans, and a wall of land against the Soviet
 Union. When the Depression hurt Japan, more people were ready to listen. On the night of **18 September
 1931** Japanese officers set off a small explosion on their own railway near the city of Mukden and blamed
-the Chinese. They had no orders from Tokyo, but the government went along. In a few months they held a land
-bigger than France and Germany together. In March 1932 Japan announced a new country there, **Manchukuo**. Its
+the Chinese. They had no orders from Tokyo. The government said that the fighting must not spread, but the army
+kept going. In a few months it held a land about as big as France and Germany together. In March 1932 a new country was
+announced there, **Manchukuo**, and later that year Tokyo recognized it. Its
 ruler was Puyi, the last emperor of China (7.1), and Japanese officers made the decisions. The new state said it had been
 created "by the will of the thirty million people." A League commission, already sent to find
 out what had happened in Manchuria, reported that there had been no "genuine and spontaneous independence movement." The League voted 42 to 1
-against Japan. Japan left the League and kept Manchuria. In 1940 Japan announced a plan for a region
+against Japan. Japan walked out, gave notice that it was leaving the League, and kept Manchuria. In 1940 Japan announced a plan for a region
 under its leadership, much of it not yet in its hands, with a friendly name, the **Greater East Asia Co-Prosperity Sphere**: Asian peoples doing well together, with Japan at the
-center. Put it beside "a sacred trust." Both empires said that they were ruling for the good of the ruled.
+center. Put it beside "a sacred trust." The winners of 1919 and Japan both said that they were ruling for the good of the ruled.
 
 **India pushed back.** The **Indian National Congress**, begun in 1885, asked for Indians to have a say in
 their own government. More than a million Indians served overseas for Britain in the war (7.3), and many hoped
@@ -151,8 +155,10 @@ working for it, buying from it and paying it. In 1920 people left British
 schools, courts and jobs and stopped buying British cloth. In December 1929 the Congress demanded complete
 independence. Then he picked salt. It was a crime to make salt without the government's permission, and
 everyone, rich or poor, paid a tax on it. On **6 April 1930**, after a walk of about 240 miles, Gandhi picked up a lump of salty mud on the
-beach at Dandi and broke the law. All along the coast people made salt. More than 60,000 were jailed. What did it change?
-By 1937 about 30 million Indians could vote, about half of them did, and the Congress governed most of the provinces. What
+beach at Dandi and broke the law. All along the coast people made salt. More than 60,000 were jailed. What did it win?
+In 1931 the government freed most of the prisoners and let people near the sea make salt, but the tax stayed. The bigger change came
+later, after more protests and long talks: a British law of 1935 gave about 30 million Indians the right to vote. In 1937
+about half of them did, and the Congress won control of most of the provinces. What
 did it not change? Most adults could not vote, and Britain kept the army and foreign affairs.
 
 **West Africa pushed back too.** In February 1927, at a congress against colonial rule in Brussels, Lamine
@@ -198,7 +204,7 @@ gained by conquest, **P** people pushed back. H is the continuity; T and C are t
 | A thousand officials, 500 princes, 350 million people | How empires held on (the main clause) | Local people did most of the ruling | Rule was cheap, and could be refused |
 | Fines without a court; tax and unpaid work | How empires held on | Law and taxes made by the ruler | The ruled paid for it |
 | Korea, March 1919 | Japan held on as Western empires did | Police and soldiers | Thousands of casualties; Korea stayed Japanese |
-| Mukden, 1931, and Manchukuo, 1932 | Land gained by conquest | Officers acted; Tokyo went along | A puppet state; Japan left the League |
+| Mukden, 1931, and Manchukuo, 1932 | Land gained by conquest | Officers acted; Tokyo said stop, then accepted it | A puppet state; Japan left the League |
 | Amritsar, 1919 | Britain held on by force too | An officer's order | Many Indians gave up on British promises |
 | Non-cooperation and salt, 1920 and 1930 | Resistance hit the weak point | The empire ran on Indian work and taxes | 60,000 jailed; elections in 1937 |
 | Senghor, 1927; Lomé, 1933; Thiès, 1938 | West Africans resisted French rule | A congress, a tax protest, a strike | Small wins; no self-rule |

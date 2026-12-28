@@ -2125,6 +2125,8 @@ const CSS=`
 .bht-tag{position:absolute;z-index:4;border-radius:3u;padding:3u 7u;font:600 10u/1.3 'Montserrat',Helvetica,sans-serif;letter-spacing:.03em;white-space:nowrap}
 .bht-tag.tr{right:14u;top:14u}.bht-tag.tl{left:14u;top:14u}.bht-tag.bl{left:14u;bottom:14u}.bht-tag.br{right:14u;bottom:14u}
 .bht-ai{background:rgba(16,18,19,.62);color:rgba(245,240,231,.88)}
+/* On these two picture slides the reconstruction label is big enough to read from the back row (7.5, 2026-12-28). */
+.bht-cine-lower .bht-full>.bht-ai,.bht-story-scene .bht-sn-pic .bht-ai{font-size:16u;padding:5u 10u;background:rgba(16,18,19,.8);color:#f5f0e7;letter-spacing:.01em}
 .bht-src{background:rgba(255,253,247,.86);color:#1a1c1d;white-space:normal;max-width:calc(100% - 28u)}
 .bht-frame{position:relative;overflow:hidden;background:#0b0d0e}
 .bht-img{position:absolute;left:0;top:0;width:100%;height:100%;display:block;max-width:none}

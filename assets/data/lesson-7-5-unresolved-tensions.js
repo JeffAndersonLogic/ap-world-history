@@ -114,7 +114,7 @@ window.BEHISTORICAL_LESSON = {
       {
         title: "I. They Asked for a Say",
         bullets: [
-          "On **2 July 1919** delegates from across Syria met in Damascus. Their first point: \"We ask absolutely complete political independence for Syria.\" The Ottomans, who had ruled them for about four hundred years, had lost the war.",
+          "On **2 July 1919** delegates from across Syria met in Damascus. Their first point: \"We ask absolutely complete political independence for Syria ...\" The Ottomans, who had ruled them for about four hundred years, had lost the war.",
           "They had a reason to hope. In 1918 President Wilson said that \"peoples may now be dominated and governed only by their own consent.\" This idea is **self-determination**.",
           "In the spring of 1919 there were crowds in the streets of **Korea**, **Egypt** and **India** too.",
           "One year later a French army marched into Damascus. The question of the topic: **what happened when people asked for a say in who ruled them?**"
@@ -145,9 +145,9 @@ window.BEHISTORICAL_LESSON = {
         title: "III. Most Colonies Stayed Colonies (H)",
         bullets: [
           "This part is easy to miss. Britain still ruled India, France still ruled most of West Africa, and Japan still ruled Korea and Taiwan. With its mandates, the **British Empire** was the largest in history, about a quarter of the world's land.",
-          "**Local people did the work.** In India about **1,000** top officials, some of them Indian, sat above about **350 million** people. Indian clerks, police and soldiers did most of the daily work of ruling, and more than 500 Indian princes ruled their own states under British control.",
-          "**Laws and taxes.** In French West Africa an official could fine or jail most Africans without any court. People owed a tax in cash, and in most places each man also had to work about 8 to 13 days a year for no pay.",
-          "**Force.** In **March 1919** Koreans began to march for independence, and more than a million joined in the weeks that followed. Japanese police and soldiers crushed the movement. Japan counted about 550 dead; a Korean count was about 7,500."
+          "**Local people did the work.** India had about **350 million** people. Only about **1,000** top officials, some of them Indian, ran the provinces that Britain ruled directly. Indian clerks, police and soldiers did most of the daily work, and more than 500 Indian princes ruled their own states under British control.",
+          "**Laws and taxes.** In French West Africa an official could fine or jail most Africans without any court. People owed a tax in cash, and in most places healthy men also had to work about 8 to 13 days a year for no pay.",
+          "**Force.** In **March 1919** Koreans began to march for independence, and hundreds of thousands of people joined, perhaps as many as two million. Japanese police and soldiers crushed the movement. Japan counted about 550 dead; a Korean count was about 7,500."
         ],
         image: {
           title: "Whose land?",
@@ -160,9 +160,9 @@ window.BEHISTORICAL_LESSON = {
         title: "IV. Japan Takes Manchuria (C)",
         bullets: [
           "Army officers wanted all of **Manchuria**, in the northeast of China: its coal, iron and soybeans, and a barrier against the Soviet Union. When the Depression hurt Japan, more people were ready to listen to them.",
-          "On **18 September 1931** Japanese officers set off a small explosion on their own railway near **Mukden** and blamed the Chinese. They had no orders from Tokyo, but the government went along. Within months the army held Manchuria, a land about as big as France and Germany together. This was gaining land **by conquest**.",
-          "In 1932 a new country was announced: **Manchukuo**. Its ruler was **Puyi**, who had been China's last emperor as a child. Japanese officers made the decisions, so it was a **puppet state**.",
-          "The new state said it was made \"by the will of the thirty million people.\" A League commission found no \"genuine and spontaneous independence movement.\" The League voted 42 to 1 against Japan. Japan left the League and kept Manchuria. In 1940 it announced a plan for a region under its leadership, the **Greater East Asia Co-Prosperity Sphere**."
+          "On **18 September 1931** Japanese officers set off a small explosion on their own railway near **Mukden** and blamed the Chinese. They had no orders from Tokyo. The government said that the fighting must not spread, but the army kept going. Within months it held Manchuria, a land about as big as France and Germany together. This was gaining land **by conquest**.",
+          "In 1932 a new country was announced: **Manchukuo**. Its ruler was **Puyi**, who had been China's last emperor as a child. Japanese officers made the decisions, so it was a **puppet state**. Later that year the government in Tokyo recognized it.",
+          "The new state said it was made \"by the will of the thirty million people.\" A League commission found no \"genuine and spontaneous independence movement.\" The League voted 42 to 1 against Japan. Japan walked out, gave notice that it was leaving the League, and kept Manchuria. In 1940 it announced a plan for a region under its leadership, the **Greater East Asia Co-Prosperity Sphere**."
         ],
         image: {
           title: "The League's commission in Shanghai, 1932",
@@ -177,7 +177,7 @@ window.BEHISTORICAL_LESSON = {
           "The **Indian National Congress**, begun in **1885**, asked for Indians to have a say in their own government. More than a million Indians served overseas in the war, and many hoped for self-rule. A law of December 1919 gave Indians a small share in governing the provinces. But first, in March, came a law that let the government jail people without a trial.",
           "On **13 April 1919** in **Amritsar** a British officer ordered Indian Army soldiers to fire on a crowd in a walled garden. The official count was 379 dead; the Congress said about 1,000.",
           "**Gandhi** saw the weak point: the empire ran on Indian work. In 1920 he asked Indians to leave British schools, courts and jobs and stop buying British cloth. On **6 April 1930**, after a walk of about 240 miles, he broke the law by making salt. More than 60,000 people were jailed in that campaign.",
-          "**Changed:** by 1937 about 30 million Indians had the right to vote, about half of them used it, and the Congress governed most provinces. **Not changed:** most adults could not vote, and Britain kept the army and foreign affairs."
+          "**Changed:** in 1931 the government let people near the sea make salt, but it kept the tax. After a British law of 1935, about 30 million Indians had the right to vote. In 1937 about half of them used it, and the Congress won control of most provinces. **Not changed:** most adults could not vote, and Britain kept the army and foreign affairs."
         ],
         image: {
           title: "Gandhi on the Salt March, 1930",
@@ -225,7 +225,7 @@ window.BEHISTORICAL_LESSON = {
     sourceUrl: "../assets/images/instructional-maps/topic-7-5.svg",
     caption: "A BeHistorical instructional map: examples of land that empires held, gained by treaty settlement and gained by conquest. The dots mark six places in this topic's story. Shaded regions are approximate, and not every colony or mandate is shown.",
     intro: "Three colors show three ways an empire could have land between the wars: it already held it, it gained it by treaty, or it gained it by conquest. The dots mark places in the story, and the map key says what happened at each one.",
-    prompt: "Choose one place from each color. For each one, say which empire ruled it between the wars, and whether that empire already held it, gained it by treaty or gained it by conquest. Then look at the dots: what do Damascus, Amritsar, Dandi, Lomé and Thiès have in common?",
+    prompt: "Use the key to find one place of each color. Then answer two questions. What do Damascus, Amritsar, Dandi, Lomé and Thiès have in common? And which empires on this map gained land in more than one part of the world?",
     notes: [
       "Three colors mark land that was **held**, gained by **treaty settlement** and gained by **conquest**. The map shows examples, not every colony or mandate.",
       "**Lomé** was in Togo, a mandate that France ruled. **Thiès** was in Senegal, a colony France had held since before the war.",
@@ -256,7 +256,7 @@ window.BEHISTORICAL_LESSON = {
       title: "The Emperor of Manchukuo",
       url: "../assets/images/commons/image-0257bc.jpg",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:%E6%BA%A5%E4%BB%AA.jpg",
-      caption: "Official portrait of Puyi, about 1934 or 1935.",
+      caption: "Portrait of Puyi, about 1934 or 1935.",
       prompt: "What was this portrait meant to make people believe about who ruled Manchukuo?"
     },
     {
@@ -288,7 +288,7 @@ window.BEHISTORICAL_LESSON = {
     questions: [
       "Source A: Find the words that describe the people who will be ruled, and the words that describe the countries that will rule them. What do these words tell you about how the writers saw the world?",
       "Source B: In point 3 the delegates compare themselves with four other peoples. Why would they choose those four?",
-      "Who wrote each document, and what did each group want? Then use the lesson: which sentence in Source A was not kept in July 1920?"
+      "Who wrote each document, and what did each group want? Then use the lesson: which sentence in Source A should have counted when the winners gave Syria to France in April 1920? What happened in July?"
     ]
   }
 };
