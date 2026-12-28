@@ -44,7 +44,7 @@ const ROWS = {
   ukraine: { name: 'Ukraine', note: '1932 to 1933', cells: ['==Stalin== and the Soviet Communists', 'Peasants who fought back; ==fear of a separate Ukraine==. Still argued', '==Grain== wanted for cities and factories'] },
   holocaust: { name: 'Holocaust', note: '1933 to 1945', cells: ['==Hitler== and the Nazis', 'A ==false idea of race==: Jews as the enemy inside', '==War==: conquest puts millions of Jews under Nazi rule'] },
   cambodia: { name: 'Cambodia', note: '1975 to 1979', cells: ['The ==Khmer Rouge==', 'Did not fit a ==nation of farmers==: city people, monks, Vietnamese, Cham', 'They had just ==won a civil war==, and wanted a new society at once'] },
-  rwanda: { name: 'Rwanda', note: '1994', cells: ['==Hutu extremists== in the government', 'Blamed as ==helpers of the invading army==', 'War since 1990; a ==peace deal== they would not accept'] }
+  rwanda: { name: 'Rwanda', note: '1994', cells: ['==Hutu extremists== in the government', 'Falsely blamed as ==helpers of the invading army==', 'War since 1990; a ==peace deal== they would not accept'] }
 };
 const ORDER = ['armenians', 'ukraine', 'holocaust', 'cambodia', 'rwanda'];
 const chart = (done, now) => ({
@@ -819,7 +819,7 @@ window.BEHISTORICAL_TEACHING = {
           { label: '1930s', text: 'Belgium puts each person\'s group on an **identity card**.' },
           { label: '1990', text: 'An army of **Tutsi exiles** attacks. War begins.' },
           { label: '1993', text: 'A **peace deal** says power will be shared.' },
-          { label: 'The extremists', key: true, text: 'They reject it. They say **every Tutsi** secretly helps the invading army.' }
+          { label: 'The extremists', key: true, text: 'They reject it. They spread a **lie**: every Tutsi helps the invading army.' }
         ],
         links: ['later', 'then', 'but']
       },

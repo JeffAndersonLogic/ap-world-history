@@ -823,7 +823,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "label": "The extremists",
             "key": true,
-            "text": "They reject it. They say **every Tutsi** secretly helps the invading army."
+            "text": "They reject it. They spread a **lie**: every Tutsi helps the invading army."
           }
         ],
         "links": [
@@ -1023,7 +1023,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "note": "1994",
             "cells": [
               "==Hutu extremists== in the government",
-              "Blamed as ==helpers of the invading army==",
+              "Falsely blamed as ==helpers of the invading army==",
               "War since 1990; a ==peace deal== they would not accept"
             ],
             "state": "now"
