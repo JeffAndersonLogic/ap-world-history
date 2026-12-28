@@ -1,18 +1,17 @@
 # Topic 7.5 Image Prompts: AI Historical Reconstructions for the Deck
 
-**Written 2026-12-28.** Jeff pastes each prompt into the Gemini or ChatGPT app and uploads the result: no API key and
-no Canva (his decision, 2026-12-28; Canva "kills my usage"). None of these has been generated yet.
+**Written 2026-12-28.** Jeff pasted each prompt into an image app and uploaded the five results the same day: no API
+key and no Canva (his decision, 2026-12-28; Canva "kills my usage"). All five are in the 7.5 deck.
 
-**Checked against the finished 7.5 deck** (branch `claude/charming-clarke-mnlsbk`, `fe5cce24`, built in another session
-the same day and not shipped). That build was told to make no new pictures, so these are an optional upgrade:
+**Checked at full size and retouched** (each arrived at 1344 by 756; no generator mark on any). Files: `assets/images/topics/7-5/`.
 
-| Scene | Slide in that deck | Worth making? |
+| Scene | Slide | What was changed, and what is not exact |
 |---|---|---|
-| 5. Damascus, 1919 | `syria`, "Damascus, 2 July 1919": no picture, and its template takes one | Yes, first |
-| 1. Mukden station, 1931 | `mukden`, "A small explosion, a large conquest.": no picture; needs a new layout or its own slide | Yes |
-| 2. Geneva, 1933 | `answers`, "What was said, and what the League found.": no picture; needs a new layout or its own slide | Yes |
-| 3. Lahore, 1929 | None: December 1929 is only in the slide notes | Only if Jeff wants it |
-| 4. Cameroon classroom, 1922 | None: the deck does not teach the change of school language | Skip unless the story adds it |
+| 5. Damascus, 1919 | 6 | Nothing changed. The courtyard and the men are invented |
+| 4. Cameroon classroom, about 1921 | 11, new | Cropped to leave out a barefoot teacher in a suit. Renamed from 1922 when the decree was found to be from 1921. All the pupils are boys; the building is an impression |
+| 1. Mukden station, 1931 | 20, new | A yellow platform safety line, a later thing, turned to gray stone |
+| 2. Geneva, 1933 | 23, new | Three modern-looking wall fixtures painted out; cropped so the delegates are larger. The hall is an impression |
+| 3. Lahore, 1929 | 28, new | Nothing changed. Nobody in it is a real person |
 
 **Already made, and reused from the combined lesson** (`assets/images/topics/7-45/`): the salt makers in Gujarat, the
 Brussels congress, the market women of Lomé, the rail yard at Thiès. No new India salt or West Africa scene is needed.
@@ -56,15 +55,15 @@ bank of the Ravi at midnight. The shawls and lanterns are an impression, fitting
 
 ## 4. Same classroom, new language, Cameroon, about 1922 (land gained by treaty)
 
-File: `cameroon-classroom-1922.jpg`. **CED:** former German colonies moved to Britain and France as mandates.
+File: `cameroon-classroom-1921.jpg`. **CED:** former German colonies moved to Britain and France as mandates.
 
 **Prompt.** Photorealistic cinematic historical reconstruction, wide 16:9 film still, 35mm film grain. A simple one-room school in southern Cameroon, West-Central Africa, about 1922, warm late-morning light through open wooden shutters. Eight Cameroonian pupils between about ten and fifteen, each with a different face, sit close together on rough wooden benches with small slates in their laps, wearing plain light cotton shirts and wrapped cloth. A Cameroonian teacher in his thirties, in a worn white cotton suit, stands beside a blank blackboard and holds up a thin book, its cover not readable. In the front, one older boy looks down at an old closed book on his knees while the others repeat a new word aloud. Whitewashed mud walls, a packed earth floor, palm trees outside. Calm and dignified. No European people. No text, no letters on the board or slates, no maps, no flags, no watermark.
 
 **Check before use.** Board and slates blank; no electric light; pupils and teacher drawn with dignity; clothing plain
 and not costume.
-**Source.** From 1917 French officials paid subsidies only to schools that taught in French, and schools in African
-languages were closed from 1920. **Still to do before a slide says anything about it:** a second source for the date and
-for what replaced German, since the best date found so far rests on one encyclopedia entry.
+**Source.** A French decree of 25 July 1921, article 46: "French is the only language used in schools" (G. Nana, *Journal
+of Education and Training Studies* 4.4, 2016, note 92). The Observatoire des Langues Camerounaises prints the same words
+under 26 December 1920. Under German rule, German had been the main language of teaching (Nana).
 
 ## 5. Writing down what they wanted, Damascus, early July 1919 (a promise not kept)
 

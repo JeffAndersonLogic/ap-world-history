@@ -195,7 +195,7 @@ window.BEHISTORICAL_LESSON = {
         title: "Japan Takes Manchuria, 1931",
         bullets: [
           "Japan already ruled Korea and Taiwan. When sales of silk to America collapsed, more people in Japan were willing to follow officers who had long wanted **Manchuria** for its soybeans, coal and iron.",
-          "On 18 September 1931 officers blew up a small piece of their own railway near **Mukden**, blamed China and took the region. Tokyo had not ordered it, but it soon went along.",
+          "On 18 September 1931 officers blew up a small piece of their own railway near **Mukden**, blamed China and began to take the region. Tokyo had not ordered it and said that the fighting must not spread, but the army kept going.",
           "In 1932 they declared a new country, **Manchukuo**, with China's last emperor, Puyi, as its head. Japanese officers made the decisions. This is land gained **by conquest**.",
           "The League of Nations voted 42 to 1 against Japan. Japan left the League and kept the land. In 1940 it announced a **Greater East Asia Co-Prosperity Sphere**: an Asia run by Japan."
         ],

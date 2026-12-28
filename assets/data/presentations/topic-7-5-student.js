@@ -93,19 +93,33 @@ window.BEHISTORICAL_STUDENT_DECK = {
       }
     },
     {
-      "kind": "source-quote",
+      "kind": "cine-lower",
       "eyebrow": "I · They Asked for a Say",
       "title": "Damascus, 2 July 1919",
-      "footer": "They handed it to **an American commission** that had come to ask people what they wanted.",
+      "footer": "How does their sentence use **his idea**?",
       "kc": "Unit 7: Learning Objective E",
       "template": {
-        "quote": "We ask absolutely complete political independence for Syria ...",
-        "attribution": {
-          "author": "The General Syrian Congress",
-          "work": "Damascus",
-          "year": "2 July 1919"
-        },
-        "notice": "In 1918 President Wilson said peoples may be governed \"**only by their own consent**.\" How does this sentence use his idea?"
+        "beats": [
+          {
+            "label": "The General Syrian Congress",
+            "key": true,
+            "text": "\"We ask **absolutely complete political independence** for Syria ...\""
+          },
+          {
+            "label": "Who they gave it to",
+            "text": "An **American commission** that had come to ask people what they wanted."
+          },
+          {
+            "label": "President Wilson, 1918",
+            "text": "He had said peoples may be governed \"**only by their own consent**.\""
+          }
+        ],
+        "visual": {
+          "ai": true,
+          "url": "../assets/images/topics/7-5/damascus-petition-1919.jpg",
+          "alt": "A historical reconstruction, AI-generated: five men around a wooden table in the courtyard of a stone house in Damascus in July 1919: a young man in a cream suit and red fez writes with a pen, an older man in a white turban points at the page, and a man in a headcloth and brown cloak, a stout man in a red fez and a gray-bearded priest in black look on",
+          "position": "50% 50%"
+        }
       }
     },
     {
@@ -233,6 +247,36 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "right": "Nothing"
           }
         ]
+      }
+    },
+    {
+      "kind": "cine-handover",
+      "eyebrow": "II · The Winners Divide the Map · Cameroon",
+      "title": "A new ruler, a new school language.",
+      "kc": "KC-6.2.I.B",
+      "template": {
+        "from": {
+          "tag": "Until the war",
+          "name": "Germany rules",
+          "text": "**German** becomes the main language of teaching."
+        },
+        "act": {
+          "date": "1919",
+          "text": "France is given most of Cameroon"
+        },
+        "to": {
+          "tag": "By 1921",
+          "name": "France rules",
+          "text": "A decree: \"French is the **only language used in schools**.\""
+        },
+        "provesLabel": "What it shows",
+        "proves": "Cameroon changed hands. Its people were **still ruled by someone else**.",
+        "visual": {
+          "ai": true,
+          "url": "../assets/images/topics/7-5/cameroon-classroom-1921.jpg",
+          "alt": "A historical reconstruction, AI-generated: a village classroom in Cameroon about 1921: eight boys sit on wooden benches, most with slates, repeating after a teacher in a white suit who holds up a book, while the oldest boy looks down at a book on his knees",
+          "position": "50% 34%"
+        }
       }
     },
     {
@@ -483,6 +527,21 @@ window.BEHISTORICAL_STUDENT_DECK = {
       }
     },
     {
+      "kind": "frame-subtitle",
+      "eyebrow": "IV · Japan Takes Manchuria · The People There",
+      "title": "More than 100,000 Chinese residents left Mukden by train.",
+      "subtitle": "In the days after 19 September 1931, says the League of Nations report. Many who could not get away went into hiding.",
+      "kc": "KC-6.2.I.B",
+      "template": {
+        "visual": {
+          "ai": true,
+          "url": "../assets/images/topics/7-5/mukden-station-1931.jpg",
+          "alt": "A historical reconstruction, AI-generated: a crowded railway platform in Mukden in September 1931: an older woman sits on a rolled quilt, a man in a long blue gown lifts a wicker trunk, a woman holds a sleeping child and a boy hugs a cloth bundle, with a steam train full of people behind them",
+          "position": "50% 40%"
+        }
+      }
+    },
+    {
       "kind": "story-scene",
       "eyebrow": "IV · Japan Takes Manchuria · A Puppet State",
       "title": "An emperor who did not rule.",
@@ -521,7 +580,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "split-mirror",
       "eyebrow": "IV · Japan Takes Manchuria · Check the Claims",
       "title": "What was said, and what the League found.",
-      "footer": "**1933**: the League votes 42 to 1 against Japan. Japan walks out, says it will leave and **keeps Manchuria**.",
+      "footer": "The commission has answered. **What will the League do about it?**",
       "kc": "KC-6.2.I.B",
       "template": {
         "left": {
@@ -542,6 +601,35 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "right": "No \"genuine and spontaneous **independence movement**\""
           }
         ]
+      }
+    },
+    {
+      "kind": "cine-lower",
+      "eyebrow": "IV · Japan Takes Manchuria · Geneva, 24 February 1933",
+      "title": "42 to 1. Then Japan walked out.",
+      "kc": "KC-6.2.I.B",
+      "template": {
+        "beats": [
+          {
+            "label": "The vote",
+            "text": "**42 to 1** for a new League report against Japan. The one vote against is Japan's."
+          },
+          {
+            "label": "The walkout",
+            "text": "Japan's delegates leave the hall. In March, Japan gives notice that it will **leave the League**."
+          },
+          {
+            "label": "The result",
+            "key": true,
+            "text": "No army comes. Japan **keeps Manchuria**."
+          }
+        ],
+        "visual": {
+          "ai": true,
+          "url": "../assets/images/topics/7-5/geneva-walkout-1933.jpg",
+          "alt": "A historical reconstruction, AI-generated: a large plain hall in Geneva in February 1933: five men in dark overcoats, seen from behind, walk up the center aisle toward the doors while rows of seated men in suits turn to watch and people look down from the balcony",
+          "position": "50% 50%"
+        }
       }
     },
     {
@@ -655,6 +743,21 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "without": "Without it: jail stops working as a threat."
           }
         ]
+      }
+    },
+    {
+      "kind": "frame-subtitle",
+      "eyebrow": "V · India Finds the Weak Point · Lahore",
+      "title": "Self-rule inside the empire is no longer enough. The Congress demands complete independence.",
+      "subtitle": "Lahore, midnight, 31 December 1929. A year earlier it had given Britain one year to agree to self-rule inside the empire.",
+      "kc": "KC-6.2.I.B",
+      "template": {
+        "visual": {
+          "ai": true,
+          "url": "../assets/images/topics/7-5/lahore-congress-1929.jpg",
+          "alt": "A historical reconstruction, AI-generated: a huge crowd beside a river at Lahore on a winter night in December 1929, lit by lanterns and electric bulbs: in front, an old Sikh man with a white beard, a young woman in a brown shawl, a student in round glasses and a white cap, and a man with a child on his shoulders all look up at something out of view",
+          "position": "50% 35%"
+        }
       }
     },
     {

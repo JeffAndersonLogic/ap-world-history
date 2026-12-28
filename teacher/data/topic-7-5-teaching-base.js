@@ -23,10 +23,11 @@
  *
  * 2.C is modeled on Article 22 of the League Covenant (phases 'source22' and
  * 'limit'). The Skill Builder asks students to do it on Clemenceau's letter of
- * 16 June 1919, the source the CED's own sample activity names, so the deck
- * never works through that letter.
+ * 16 June 1919, the source the CED's own sample activity names
+ * (the CED dates it May 1919), so the deck never works through that letter.
  *
- * Pictures (Jeff, 2026-12-28): no new pictures were made. Credits:
+ * Pictures (Jeff, 2026-12-28): five AI reconstructions Jeff made for this topic,
+ * three reused from the combined lesson, and photographs. Credits:
  * topic-7-5-presentation-assets.js.
  *
  * Class dates: none on the schedule yet. Required modules: 02 First & 10, 05
@@ -82,6 +83,7 @@ window.BEHISTORICAL_TEACHING = {
       ] },
       { label: 'II', title: 'The winners divide the map', kc: KC, points: [
         'Mandates: Germany\'s colonies (May 1919), Ottoman Arab lands (April 1920)',
+        'Cameroon: German rule, then French; the school language changes too',
         'Article 22: "a sacred trust of civilisation" (2.C)',
         'Syria asked; France took Damascus in July 1920'
       ] },
@@ -91,13 +93,14 @@ window.BEHISTORICAL_TEACHING = {
         'Korea, March 1919: force'
       ] },
       { label: 'IV', title: 'Japan takes Manchuria', kc: KC, points: [
-        'Mukden, 18 September 1931: a small explosion, a large conquest',
+        'Mukden, 18 September 1931: a small explosion, a large conquest; 100,000 leave the city',
         'Manchukuo and Puyi: a puppet state',
         'The League votes 42 to 1; Japan leaves and keeps the land'
       ] },
       { label: 'V', title: 'India finds the weak point', kc: KC, points: [
         'War service, the law of 1919, Amritsar',
         'The empire runs on Indian work, buying and taxes',
+        'Lahore, 31 December 1929: the Congress demands complete independence',
         'Salt, 1930; elections, 1937: what changed, what did not'
       ] },
       { label: 'VI', title: 'West Africa speaks, marches and strikes', kc: KC, points: [
@@ -154,14 +157,14 @@ window.BEHISTORICAL_TEACHING = {
     { id: 'roadmap', label: 'Road Map', range: '5-6', minutes: 1, teacher: 'Read the seven headers.', students: 'Write H, T, C, P down the margin.', slide: 4 },
     { id: 'first10', label: 'First & 10', range: '6-18', minutes: 12, teacher: 'Read "They Asked for a Say" in class.', students: 'Read, answer three questions, rate confidence.', slide: 5 },
     { id: 'syria', label: 'I: They Asked', range: '18-22', minutes: 4, teacher: 'Damascus, then the same spring elsewhere.', students: 'Learn the four letters.', slide: 6 },
-    { id: 'paris', label: 'II: By Treaty', range: '22-32', minutes: 10, teacher: 'Who chose, who got what; model 2.C on Article 22.', students: 'Source a rule; test its promise.', slide: 9 },
-    { id: 'few', label: 'III: Holding On', range: '32-37', minutes: 5, teacher: 'How a few held so many.', students: 'Explain a continuity.', slide: 15 },
-    { id: 'mukden', label: 'IV: By Conquest', range: '37-45', minutes: 8, teacher: 'Mukden, Manchukuo, two answers.', students: 'Check two claims; halfway notes.', slide: 18 },
-    { id: 'amritsar', label: 'V: India', range: '45-52', minutes: 7, teacher: 'Amritsar, the weak point, salt, 1937.', students: 'Weigh what changed.', slide: 23 },
-    { id: 'senghor', label: 'VI: West Africa', range: '52-56', minutes: 4, teacher: 'A congress, a tax protest, a strike.', students: 'Say what each won.', slide: 27 },
-    { id: 'balance', label: 'VII: The Balance', range: '56-62', minutes: 6, teacher: 'Change and continuity, then the letters.', students: 'Code eight events; retell.', slide: 30 },
-    { id: 'worktime', label: 'Work Time', range: '62-88', minutes: 26, teacher: 'Launch four modules, then circulate.', students: 'Skill Builder, Checkpoint 1, Evidence Lab, Checkpoint 2.', slide: 33 },
-    { id: 'close', label: 'Landing', range: '88-90', minutes: 2, teacher: 'One sentence, and the hand-off to 7.6.', students: 'Say the topic in one sentence.', slide: 34 }
+    { id: 'paris', label: 'II: By Treaty', range: '22-33', minutes: 11, teacher: 'Who chose, who got what; model 2.C on Article 22.', students: 'Source a rule; test its promise.', slide: 9 },
+    { id: 'few', label: 'III: Holding On', range: '33-38', minutes: 5, teacher: 'How a few held so many.', students: 'Explain a continuity.', slide: 16 },
+    { id: 'mukden', label: 'IV: By Conquest', range: '38-47', minutes: 9, teacher: 'Mukden, Manchukuo, two answers.', students: 'Check two claims; halfway notes.', slide: 19 },
+    { id: 'amritsar', label: 'V: India', range: '47-55', minutes: 8, teacher: 'Amritsar, the weak point, Lahore, salt, 1937.', students: 'Weigh what changed.', slide: 26 },
+    { id: 'senghor', label: 'VI: West Africa', range: '55-59', minutes: 4, teacher: 'A congress, a tax protest, a strike.', students: 'Say what each won.', slide: 31 },
+    { id: 'balance', label: 'VII: The Balance', range: '59-65', minutes: 6, teacher: 'Change and continuity, then the letters.', students: 'Code eight events; retell.', slide: 34 },
+    { id: 'worktime', label: 'Work Time', range: '65-88', minutes: 23, teacher: 'Launch four modules, then circulate.', students: 'Skill Builder, Checkpoint 1, Evidence Lab, Checkpoint 2.', slide: 37 },
+    { id: 'close', label: 'Landing', range: '88-90', minutes: 2, teacher: 'One sentence, and the hand-off to 7.6.', students: 'Say the topic in one sentence.', slide: 38 }
   ],
 
   quickLaunch: [
@@ -282,26 +285,29 @@ window.BEHISTORICAL_TEACHING = {
       }
     },
     {
-      phase: 'syria', kind: 'source-quote', eyebrow: 'I · They Asked for a Say', kc: LO,
+      phase: 'syria', kind: 'cine-lower', eyebrow: 'I · They Asked for a Say', kc: LO,
       title: 'Damascus, 2 July 1919',
-      footer: 'They handed it to **an American commission** that had come to ask people what they wanted.',
+      footer: 'How does their sentence use **his idea**?',
       template: {
-        quote: 'We ask absolutely complete political independence for Syria ...',
-        attribution: { author: 'The General Syrian Congress', work: 'Damascus', year: '2 July 1919' },
-        notice: 'In 1918 President Wilson said peoples may be governed "**only by their own consent**." How does this sentence use his idea?'
+        beats: [
+          { label: 'The General Syrian Congress', key: true, text: '"We ask **absolutely complete political independence** for Syria ..."' },
+          { label: 'Who they gave it to', text: 'An **American commission** that had come to ask people what they wanted.' },
+          { label: 'President Wilson, 1918', text: 'He had said peoples may be governed "**only by their own consent**."' }
+        ]
       },
       notes: {
         minutes: 2,
-        keys: ['The congress\'s own first point', 'About 400 years of Ottoman rule, now over', 'Wilson, February 1918: "their own consent"', 'Self-determination: a people chooses', 'Help from US or Britain, 20 years at most'],
+        keys: ['The picture is a reconstruction', 'The congress\'s own first point', 'About 400 years of Ottoman rule, now over', 'Wilson, February 1918: "their own consent"', 'Self-determination: a people chooses', 'Help from US or Britain, 20 years at most'],
         land: [
+          'The picture is an AI reconstruction; the five men are invented. The words are real.',
           'Read it aloud. This is the first point of a program that delegates from across Syria wrote in Damascus and handed to an American commission led by Henry King and Charles Crane.',
-          'Say why they hoped. The Ottomans, who had ruled Syria for about four hundred years, had lost the war. Wilson had said in February 1918 that "peoples may now be dominated and governed only by their own consent." The program names his words as a reason for confidence.',
+          'Say why they hoped. The Ottomans, who had ruled Syria for about four hundred years, had lost the war. Wilson had said in February 1918 that "peoples may now be dominated and governed only by their own consent." The program names his principles as a reason for confidence.',
           'Name the idea: self-determination, a people choosing who governs it.',
           'The program also said they would accept help from the United States, or if not from Britain, for no more than twenty years, and nothing from France.',
           'Fair limit: the delegates were chosen by a small group of electors, not by the whole people. The commission\'s report says so.'
         ],
-        ask: 'Whose words are the Syrians borrowing, and why is that clever?',
-        listenFor: 'The American president\'s. It is hard to refuse someone who quotes you.'
+        ask: 'Whose idea are the Syrians using, and why is that clever?',
+        listenFor: 'The American president\'s. It is hard to refuse someone who asks for what you promised.'
       }
     },
     {
@@ -401,6 +407,29 @@ window.BEHISTORICAL_TEACHING = {
         ],
         ask: 'Why is it fair to call these gains, even though they were called mandates?',
         listenFor: 'The winners now ruled land that they had not ruled before the war.'
+      }
+    },
+    {
+      phase: 'classroom', kind: 'cine-handover', eyebrow: 'II · The Winners Divide the Map · Cameroon', kc: KC,
+      title: 'A new ruler, a new school language.',
+      template: {
+        from: { tag: 'Until the war', name: 'Germany rules', text: '**German** becomes the main language of teaching.' },
+        act: { date: '1919', text: 'France is given most of Cameroon' },
+        to: { tag: 'By 1921', name: 'France rules', text: 'A decree: "French is the **only language used in schools**."' },
+        provesLabel: 'What it shows',
+        proves: 'Cameroon changed hands. Its people were **still ruled by someone else**.'
+      },
+      notes: {
+        minutes: 1,
+        keys: ['The picture is a reconstruction', 'German first, then French', 'The same decree barred local languages', 'What a mandate meant in daily life'],
+        land: [
+          'The picture is an AI reconstruction of a classroom; the people are invented. Point to the oldest boy, at the left, who looks down while the class repeats after the teacher.',
+          'Under German rule, German became the main language of teaching, though some mission schools also taught in African languages such as Duala.',
+          'The decree of 25 July 1921 was written in French; this is a translation. It also said that teachers must not use the languages of the country with their pupils. An order of October 1920 had already allowed private schools to exist only if they taught in French.',
+          'This is one example of what a change of ruler meant. It is not a claim about every mandate.'
+        ],
+        ask: 'If you were the older student, what has just happened to what you already learned?',
+        listenFor: 'It counts for less. The language that opened doors yesterday is not the one that opens them today.'
       }
     },
     {
@@ -606,6 +635,22 @@ window.BEHISTORICAL_TEACHING = {
       }
     },
     {
+      phase: 'leaving', kind: 'frame-subtitle', eyebrow: 'IV · Japan Takes Manchuria · The People There', kc: KC,
+      title: 'More than 100,000 Chinese residents left Mukden by train.',
+      subtitle: 'In the days after 19 September 1931, says the League of Nations report. Many who could not get away went into hiding.',
+      notes: {
+        minutes: 1,
+        keys: ['The picture is a reconstruction', 'The number is from the League\'s report', 'Many others hid', 'Conquest happens to people'],
+        land: [
+          'The picture is an AI reconstruction; the family is invented. The number and the words about hiding come from the report of the League\'s commission, published in 1932.',
+          'The report says the sudden attack caused a panic. Officials and wealthier families left first. Banks and shops closed, and the city government broke down.',
+          'The report gives no number for those who came back. It says that a Japanese colonel was made mayor and that city services were running again within days, and that some of the poorer business owners were returning by 1932.'
+        ],
+        ask: 'What does this picture add that the chain of causes left out?',
+        listenFor: 'The people who lived there. Conquest is not only a change on a map.'
+      }
+    },
+    {
       phase: 'puyi', kind: 'story-scene', eyebrow: 'IV · Japan Takes Manchuria · A Puppet State', kc: KC,
       title: 'An emperor who did not rule.',
       footer: 'A country with a local face and a foreign master is called a **puppet state**.',
@@ -633,7 +678,7 @@ window.BEHISTORICAL_TEACHING = {
     {
       phase: 'answers', kind: 'split-mirror', eyebrow: 'IV · Japan Takes Manchuria · Check the Claims', kc: KC,
       title: 'What was said, and what the League found.',
-      footer: '**1933**: the League votes 42 to 1 against Japan. Japan walks out, says it will leave and **keeps Manchuria**.',
+      footer: 'The commission has answered. **What will the League do about it?**',
       template: {
         left: { name: 'What was said' }, right: { name: 'What the League\'s commission found' },
         rows: [
@@ -642,16 +687,38 @@ window.BEHISTORICAL_TEACHING = {
         ]
       },
       notes: {
-        minutes: 2,
-        keys: ['Two claims, two findings', 'The Lytton report, October 1932', '42 to 1, 24 February 1933', 'No army came', 'Japan kept the land'],
+        minutes: 1,
+        keys: ['Two claims, two findings', 'The Lytton report, October 1932', '1,550 letters, all but two against'],
         land: [
           'The commission was led by Lord Lytton of Britain. It visited China, Japan and Manchuria in 1932. The words in quotation marks are from the proclamation that announced Manchukuo and from the report. The report added that the officers on the spot may have believed they were acting in self-defense, and it did not say who set the explosion.',
           'The commission studied 1,550 letters from farmers, small traders, workers and students in Manchuria. All but two were strongly against the new government.',
-          'The one vote against the report was Japan\'s. Siam did not vote yes or no. Japan\'s delegates walked out that day. Japan gave notice in March 1933, and its exit took effect in March 1935.',
-          'Do not go further into why the League could not act. That is 7.6.'
+          'Do not give away the vote. The next slide shows it.'
         ],
         ask: 'Why did Japan want to say that the people had chosen it?',
         listenFor: 'Because self-determination was now the idea that everyone had to answer to, even an army that ignored it.'
+      }
+    },
+    {
+      phase: 'geneva', kind: 'cine-lower', eyebrow: 'IV · Japan Takes Manchuria · Geneva, 24 February 1933', kc: KC,
+      title: '42 to 1. Then Japan walked out.',
+      template: {
+        beats: [
+          { label: 'The vote', text: '**42 to 1** for a new League report against Japan. The one vote against is Japan\'s.' },
+          { label: 'The walkout', text: 'Japan\'s delegates leave the hall. In March, Japan gives notice that it will **leave the League**.' },
+          { label: 'The result', key: true, text: 'No army comes. Japan **keeps Manchuria**.' }
+        ]
+      },
+      notes: {
+        minutes: 1,
+        keys: ['The picture is a reconstruction', '42 to 1, 24 February 1933', 'Siam did not vote yes or no', 'Notice given March 1933', 'No army came'],
+        land: [
+          'The picture is an AI reconstruction. The hall is imagined, and the Japanese delegates are seen only from behind.',
+          'This was the Assembly\'s own report. It used the findings of the Lytton commission, from the last slide, and said Japan should withdraw its troops.',
+          'The one vote against the report was Japan\'s. Siam did not vote yes or no. Japan\'s delegates walked out that day. Japan gave notice in March 1933, and its exit took effect in March 1935.',
+          'Do not go further into why the League could not act. That is 7.6.'
+        ],
+        ask: 'What did the League\'s vote change, and what did it not change?',
+        listenFor: 'It said openly that Japan was in the wrong. It did not move the army out of Manchuria.'
       }
     },
     {
@@ -752,6 +819,23 @@ window.BEHISTORICAL_TEACHING = {
       }
     },
     {
+      phase: 'lahore', kind: 'frame-subtitle', eyebrow: 'V · India Finds the Weak Point · Lahore', kc: KC,
+      title: 'Self-rule inside the empire is no longer enough. The Congress demands complete independence.',
+      subtitle: 'Lahore, midnight, 31 December 1929. A year earlier it had given Britain one year to agree to self-rule inside the empire.',
+      notes: {
+        minutes: 1,
+        keys: ['The picture is a reconstruction', 'One year\'s notice, December 1928', 'Complete independence, 31 December 1929', 'Next: which law to break first?'],
+        land: [
+          'The picture is an AI reconstruction; nobody in it is a real person. The Congress did meet at Lahore, and its flag was raised beside the river Ravi at midnight, on a bitterly cold night.',
+          'The Congress had already named complete independence as its goal in December 1927. In December 1928 it agreed to accept self-rule inside the empire, like Canada\'s, if Britain agreed within a year. Britain did not, and at Lahore the waiting ended.',
+          'The Congress also agreed that it could begin breaking laws in public. In February 1930 its leaders left Gandhi to choose when and how. The next slide is what he chose.',
+          'The members were not all of one mind.'
+        ],
+        ask: 'What is the difference between self-rule inside an empire and complete independence?',
+        listenFor: 'Inside the empire, Britain still stands above you. Independence means nobody does.'
+      }
+    },
+    {
       phase: 'salt', kind: 'cine-lower', eyebrow: 'V · India Finds the Weak Point · Salt', kc: KC,
       title: 'He broke the law with a handful of salt.',
       footer: 'Everyone needs salt. So **everyone could join**.',
@@ -765,10 +849,10 @@ window.BEHISTORICAL_TEACHING = {
       },
       notes: {
         minutes: 2,
-        keys: ['The large picture is a reconstruction', 'The small photograph is real', 'Complete independence demanded, December 1929', '60,000 jailed in the campaign, not the march'],
+        keys: ['The large picture is a reconstruction', 'The small photograph is real', '60,000 jailed in the campaign, not the march'],
         land: [
           'The large picture is an AI reconstruction of villagers gathering salt on the coast; none of them is Gandhi. The small photograph is real: Gandhi and marchers on the road, March 1930.',
-          'In December 1929 the Congress demanded complete independence. Salt was the first law Gandhi chose to break. He even wrote to the viceroy, the top British official, to warn him.',
+          'Salt was the first law Gandhi chose to break after the demand at Lahore. He even wrote to the viceroy, the top British official, to warn him.',
           'The number jailed is for the whole campaign, not for the march.'
         ],
         ask: 'Why salt, and not something bigger?',
@@ -965,7 +1049,7 @@ window.BEHISTORICAL_TEACHING = {
         ]
       },
       notes: {
-        minutes: 26,
+        minutes: 23,
         keys: ['All four required today, in order', 'Skill Builder: 2.C on Clemenceau, 1919', 'Checkpoint 1: held and gained, no coach', 'Evidence Lab: real objects only', 'Checkpoint 2: resistance, then the judgment', 'Unfinished Checkpoint 2 = homework'],
         land: [
           'Modules 05, 06, 07 and 10 are required today, with the First & 10. Each button opens the lesson page.',

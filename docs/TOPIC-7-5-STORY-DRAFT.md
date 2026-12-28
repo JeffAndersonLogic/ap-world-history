@@ -249,7 +249,11 @@ has the continuity.
 
 ## 9. Visuals each beat needs
 
-No new pictures are made (Jeff, 2026-12-28).
+The build made no new pictures. Later the same day Jeff made five from prompts and asked for them to be added
+("add these images and publish"). They carry slide 6 (Damascus) and four new slides: the school language in
+Cameroon, the people who left Mukden, the walkout at Geneva, and the Congress at Lahore. Each new slide holds one
+fact that sits under the same spine; the story and the First & 10 are unchanged. Prompts, checks and retouching:
+`docs/TOPIC-7-5-IMAGE-PROMPTS.md`.
 
 | Beat | What it must carry | Kind |
 |---|---|---|

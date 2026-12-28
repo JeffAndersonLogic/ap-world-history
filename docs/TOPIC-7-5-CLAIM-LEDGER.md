@@ -152,3 +152,27 @@ Each finding was treated as a claim and checked against the page and a source. *
 **6 findings, all low and all accepted; no new date, number or quotation was found false.** 1: at Lomé, the newspaper cited for nine dead also rejected the governor's story, so the two accounts are now set against each other. 2: the India card's prompt still said that so few officials ran the whole country. 3: slide 20's "gives notice" did not say of what. 4: an unclear "it" in the First & 10. 5: slide 23 did not say what was refused. 6: the notes to slide 18 now say that the cabinet agreed on 22 September 1931 to pay for troops that had crossed from Korea without permission (Tokyo tribunal judgment, ch. 5). The same reviewer noted that the paired lesson 7.45 still says Tokyo "soon went along": an adjacent finding, not changed here. No reviewer has read these six corrections.
 
 **What rests on weaker evidence.** That the salt tax stayed after the pact of 1931 rests on secondary sources; the pact's own text was not read.
+
+## Added with the five new pictures (2026-12-28, after the review above)
+
+| Claim | Where it appears | Source and what it actually says | Status |
+|---|---|---|---|
+| Under German rule, German became the main language of teaching in Cameroon; some mission schools also taught in Duala | Deck (slide 11, notes) | G. Nana, *Journal of Education and Training Studies* 4.4 (2016): German "became the predominant language of instruction"; "In German Baptist schools, German and Duala were used" | VERIFIED |
+| A French decree of 25 July 1921: "French is the only language used in schools"; teachers must not use local languages; an order of 1 October 1920 let private schools exist only if they taught in French | Deck (slide 11, notes) | Nana 2016, quoting article 46 and giving the translation used on the slide (note 92). The Observatoire des Langues Camerounaises prints the same words but dates them 26 December 1920, so the slide says "By 1921" and only the notes give the day | NARROWED |
+| Over 100,000 Chinese residents left Mukden by train in the days after 19 September 1931; many others hid; panic; banks and shops closed | Deck (slide 20, notes) | Lytton Report, ch. 6 (Wikisource): "During the days following September 19th, over 100,000 Chinese residents left Mukden by the Peiping-Mukden Railway, and many who could not get away went into hiding" | VERIFIED |
+| Japan's delegates walked out of the hall on the day of the vote, 24 February 1933 | Deck (slide 23) | UP, 24 February 1933: the delegation "walked from the hall". The vote and dates are the existing row, moved from slide 22 | VERIFIED |
+| The Congress at Lahore demanded complete independence at the end of December 1929; its flag was raised by the Ravi at midnight on 31 December; a bitterly cold night; in December 1928 it had given Britain one year to grant self-rule inside the empire | Deck (slide 28, notes) | Wikipedia, *Purna Swaraj*; *Friday Times*, 28 January 2026; Gandhi & Peace Studies: all give midnight, 31 December, on the Ravi, and the cold. One gives 19 December for the resolution, before the session opened; the other date fits the session | VERIFIED |
+
+### Review of the added slides and the Tokyo correction (2026-12-28), one fresh history reviewer
+
+**9 findings (three medium, six low), all accepted. No wrong date, number or on-slide quotation.** 1: "stops asking for
+a share" misstated what the Congress had asked for; the title now says self-rule inside the empire. 2: the notes now say
+that the Congress had named complete independence as its goal in December 1927. 3: the vote of 24 February 1933 was on the
+Assembly's own report, not Lytton's; the slide says "a new League report". 4: in the 7.45 notes, Tokyo's recognition
+came before Manchukuo was introduced; moved. 5: the notes to slide 20 now give what the Lytton Report says about the
+city's recovery. 6: the leaders authorized Gandhi in February 1930, not at Lahore. 7: the Syrians used Wilson's idea,
+they did not quote him. 8: slide 23 dates Japan's notice to March. 9: the Work Time minutes, the section V flow line and
+a stale comment. **No reviewer has read these corrections.**
+
+**What rests on weaker evidence.** The Congress resolutions of 1927 to 1929 were read in secondary quotations, not in a
+primary edition.

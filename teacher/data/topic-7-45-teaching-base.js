@@ -1457,8 +1457,8 @@ window.BEHISTORICAL_TEACHING = {
         "land": [
           "Four moves. Students copy the drawing and add the new part each time.",
           "One: Japan had ruled Taiwan since 1895 and Korea since 1910. Two: raw silk was its biggest export, and much of it went to the United States. After 1929 those sales collapsed, and farm families who raised silkworms lost the money they lived on.",
-          "Three: some army officers had wanted Manchuria for years, for its soybeans, coal and iron and as a guard against the Soviet Union. Hard times made more Japanese willing to follow them. On 18 September 1931 officers blew up a small piece of their own railway near Mukden, blamed China, and began to take the whole region. They acted without orders from Tokyo, and the government soon went along.",
-          "Four: in 1932 they declared a new country, Manchukuo. In February 1933 the League voted 42 to 1 that Japan was in the wrong. The one vote was Japan's, and Japan left the League."
+          "Three: some army officers had wanted Manchuria for years, for its soybeans, coal and iron and as a guard against the Soviet Union. Hard times made more Japanese willing to follow them. On 18 September 1931 officers blew up a small piece of their own railway near Mukden, blamed China, and began to take the whole region. They had no orders from Tokyo. The government said that the fighting must not spread, but the army kept going.",
+          "Four: in March 1932 they declared a new country, Manchukuo, and in September the government in Tokyo recognized it. In February 1933 the League voted 42 to 1 that Japan was in the wrong. The one vote was Japan's, and Japan left the League."
         ],
         "ask": "Did the Depression cause Japan to take Manchuria?",
         "listenFor": "Not by itself. Officers had wanted it before 1929. The Depression made more people ready to back them.",

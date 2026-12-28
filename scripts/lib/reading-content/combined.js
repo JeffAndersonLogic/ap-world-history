@@ -1686,7 +1686,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "On 18 September 1931 Japanese officers blew up a small piece of their own railway near the city of Mukden and blamed China. Then their army began to take the whole region. They acted without orders from Tokyo, and the government soon went along. In 1932 they declared a new country called <span class=\"kt\">Manchukuo</span> and put a famous face in front of it: Puyi, who had been the last emperor of China when he was a small boy. Japanese officers made the real decisions. This was land gained <strong>by conquest</strong>."
+            "html": "On 18 September 1931 Japanese officers blew up a small piece of their own railway near the city of Mukden and blamed China. Then their army began to take the whole region. They had no orders from the government in Tokyo, which said that the fighting must not spread. The army kept going. In 1932 its officers set up a new country called <span class=\"kt\">Manchukuo</span> and put a famous face in front of it: Puyi, who had been the last emperor of China when he was a small boy. Japanese officers made the real decisions, and later that year Tokyo recognized the new country. This was land gained <strong>by conquest</strong>."
           },
           {
             "type": "p",

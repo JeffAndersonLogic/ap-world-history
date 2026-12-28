@@ -139,10 +139,10 @@ the worst suffering in Ukraine and Kazakhstan. (Topic 7.8 returns to this famine
 silk to America collapsed, and farm families lost the money they lived on. Some army officers had long wanted
 Manchuria, in China's northeast, for its soybeans, coal and iron, and hard times made more Japanese
 willing to follow them. On 18 September 1931 officers blew up a small piece of their own railway near
-Mukden, blamed China, and began to take the whole region. They acted without orders from Tokyo, and
-the government soon went along. In 1932 they declared a new country, **Manchukuo**, and put a familiar
-face in front of it: Puyi, who had been China's last emperor at the age of six. Japanese officers made
-the decisions. The League of Nations voted 42 to 1 that Japan was in the wrong. The one vote was
+Mukden, blamed China, and began to take the whole region. They had no orders from Tokyo, which said
+that the fighting must not spread. The army kept going. In 1932 its officers set up a new country, **Manchukuo**,
+and put a familiar face in front of it: Puyi, who had been China's last emperor at the age of six. Japanese
+officers made the decisions, and later that year Tokyo recognized the new country. The League of Nations voted 42 to 1 that Japan was in the wrong. The one vote was
 Japan's, and Japan left. In 1940 Tokyo announced a **Greater East Asia Co-Prosperity Sphere**. The name
 promised Asians a share in getting rich together. It meant an Asia run by Japan. This is land gained
 **by conquest**.
