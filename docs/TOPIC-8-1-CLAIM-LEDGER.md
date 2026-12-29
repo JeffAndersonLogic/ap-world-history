@@ -115,3 +115,12 @@ NARROWED, REMOVED or NEEDS JEFF; OPEN means not yet checked, and no OPEN row may
 | Q16 | Target 3 and criterion 4 carry one Key Concept code (raised again) | FIXED: both now carry "Unit 8: Learning Objective A", as Units 5 and 7 do. This changes the P13 decision |
 | Q17 | Checkpoint 2's card says two parts; the prompt asks for one | FIXED |
 | Q18 | Slide 25: "France had refused"; elsewhere the list simply goes unanswered | FIXED |
+
+### Pass 2, 2026-12-29: history, sources and pictures (4 findings)
+
+| # | Finding | Disposition |
+|---|---|---|
+| R1 | First & 10 section 4 callout says Britain "had fallen further" than the Soviet Union; Harrison's figures show Britain's economy growing and the Soviet one shrinking | PENDING |
+| R2 | Deep reading 04: many atomic scientists were refugees from Germany, Italy and Hungary, not from occupied countries | PENDING |
+| R3 | "More than 1,500 large factories": a more detailed count is 1,523 in all, more than 1,360 of them large | PENDING |
+| R4 | The Soviet figure for 1945 comes from Harrison's online correction, not the printed book | PENDING |
