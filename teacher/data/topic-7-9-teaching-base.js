@@ -103,7 +103,7 @@ window.BEHISTORICAL_TEACHING = {
         { label: 'Nationalism and alliances', cells: ['Built the pressure; made it bigger', 'Yes: Serbia, Germany\'s promise', 'Nationalism yes, more extreme', '1914 might stay a Balkan war'] },
         { label: 'Weak peace, hard times', cells: ['Opened the door', 'No: they came after', 'Yes: Versailles, six million out of work', 'Hard to see how Hitler wins 37 percent'] },
         { label: 'Governments choosing war', cells: ['Chose war', 'Yes: risks in several capitals', 'Yes: conquest by force', 'Pressure, but maybe no war'] },
-        { label: 'Science and technology', cells: ['Made it bigger', 'Yes: ammonia for shells', 'Yes: the atomic bomb', 'War still comes, probably smaller'] }
+        { label: 'Science and technology', cells: ['Made it bigger', 'Yes: ammonia, made from 1913', 'Yes: fission, 1938; then the bomb', 'War probably still comes, but smaller'] }
       ]
     },
     vocabulary: [
@@ -179,7 +179,7 @@ window.BEHISTORICAL_TEACHING = {
       notes: { minutes: 2,
         keys: ['Spine: jobs, tests, then argue back', '"Relative": which mattered more, and why', 'Class argues empire; students argue another cause', 'Every "take it away" is a maybe', 'Six rows, four columns: the cause board', 'Mexico is the limit case'],
         land: ['CED p. 138. Learning objective I: explain the relative significance of the causes of global conflict in the period 1900 to the present. The five Key Concepts printed as review are KC-6.1, KC-6.2, KC-6.2.I, KC-6.2.I.A and KC-6.2.II.D. The CED gives no examples, so all the evidence comes from 7.1 to 7.7.',
-          'The story: the same railway car ended two wars. Why did the world end up back in it? Students give each cause a job, test it, and argue.',
+          'The story: the same railway car was used in two wars. Why did the world end up back in it? Students give each cause a job, test it, and argue.',
           'The class tests one claim in the open: competition for empire mattered most. The Skill Builder tests another, about dictators. In Checkpoint 2 students must choose a cause other than competition for empire.',
           'Myths to listen for: one murder caused World War I; the Treaty of Versailles made World War II certain; science causes wars; a list is an argument. Correct them on the cause board.'],
         ask: 'Which cause would you pick, and what is the best evidence against you?',
@@ -236,7 +236,7 @@ window.BEHISTORICAL_TEACHING = {
     {
       phase: 'first10', kind: 'action', eyebrow: 'Module 02 · First & 10',
       title: 'Read for two things: each cause\'s job, and which war it helped cause.',
-      subtitle: 'Fill in your cause board as you read: Its job? First war? Second war? Take it away?',
+      subtitle: 'Your board has six rows: old orders breaking · competition for empire · nationalism, alliances · weak peace, hard times · governments choosing war · science. For each: Its job? First war? Second war? Take it away?',
       action: { label: 'Open First & 10', url: '../unit-7/first-and-10-topic-7-9-causation-global-conflict-capture.html' },
       notes: { minutes: 14,
         keys: ['Read "The Same Railway Car, Twice" in class', 'Board: a few words in each box', 'Q1 and Q2 Causation; Q3 Argumentation', 'Q3: not competition for empire', 'Answers reach Canvas via Gather'],
@@ -252,7 +252,7 @@ window.BEHISTORICAL_TEACHING = {
       template: { left: { name: '11 November 1918' }, right: { name: 'June 1940' }, rows: [
         { label: 'Who signs', left: '**Germany**, to stop World War I', right: '**France**, on 22 June, after six weeks of fighting' },
         { label: 'Who is in charge', left: 'Marshal **Foch** of France', right: '**Hitler**, who had the car moved here' },
-        { label: 'The message', left: 'A stone: the "criminal pride of the German Empire" beaten', right: 'We remember 1918' }
+        { label: 'The message', left: 'A stone put up later: the "criminal pride of the German Empire" beaten', right: 'We remember 1918' }
       ] },
       notes: { minutes: 2,
         keys: ['Two real photographs of one car', 'Left: Foch, front row, with a cane', 'Right: moved out of its museum', '1918: signed before dawn', 'Hitler came on 21 June; signed the 22nd'],
@@ -317,7 +317,7 @@ window.BEHISTORICAL_TEACHING = {
       footer: 'Same job, two wars, two parts of the world.',
       template: { left: { name: 'The Balkans, 1912 to 1914', items: ['The Ottomans lose **almost all** their land in Europe', '**Serbia** nearly doubles; Austria-Hungary sees a danger'] },
         right: { name: 'Manchuria, 1931', items: ['China has **no strong government** to defend it', 'Japan\'s army **takes Manchuria**'] },
-        both: ['An empire retreats or falls', 'A neighbor moves in', 'The pressure grows'] },
+        both: ['An empire retreats or falls', 'No strong order is left', 'A neighbor moves in'] },
       notes: { minutes: 2,
         keys: ['Job: opened the door', 'Balkans: Serbia nearly doubles', 'Manchuria: Japan\'s army, 1931', 'Passes the first two tests', 'New states: Turkey, Poland, and others'],
         land: ['KC-6.2.I says that empires gave way to new states by the century\'s end. In the short run, a falling empire leaves a space, and a neighbor or a new state moves into it.',
@@ -334,13 +334,13 @@ window.BEHISTORICAL_TEACHING = {
       template: { caption: 'Morelos, Mexico, about 1912', steps: [
         { label: '1910', text: 'President **Díaz** jails his opponent and declares himself the winner.' },
         { label: 'Revolution', text: 'A political crisis becomes ten years of fighting that cost **hundreds of thousands** of lives.' },
-        { label: 'Outside', text: 'United States troops go in **twice**.' },
+        { label: 'Outside', text: 'The United States sends in troops **more than once**.' },
         { label: 'But', key: true, text: 'It never becomes a **world war**.' }
       ] },
       notes: { minutes: 1,
-        keys: ['KC-6.2.II.D: arose from political crisis', 'Díaz, Madero, the election of 1910', 'US troops: 1914 and 1916 to 1917', 'No rival great powers on each side', 'This qualifies the "old orders" claim'],
+        keys: ['KC-6.2.II.D: arose from political crisis', 'Díaz, Madero, the election of 1910', 'US troops: 1914, 1916, briefly 1919', 'No rival great powers on each side', 'This qualifies the "old orders" claim'],
         land: ['KC-6.2.II.D names the Mexican Revolution, which arose as a result of political crisis. Díaz had ruled for most of the years since 1876. In 1910 he jailed Francisco Madero and declared himself the winner.',
-          'United States forces took the port of Veracruz in 1914 and chased Pancho Villa in northern Mexico in 1916 and 1917. Neither became a war between great powers.',
+          'United States forces took the port of Veracruz in 1914 and chased Pancho Villa in northern Mexico in 1916 and 1917. In June 1919 they crossed once more, for two days, at Ciudad Juárez. None of these became a war between great powers.',
           'Historians\' counts of the dead vary widely, so say hundreds of thousands and no more.',
           'What was missing? A good answer: no two rival great powers were pulled in on opposite sides. It is an argument, not a fact to look up.'],
         ask: 'What did the Balkans have that Mexico did not?',
@@ -365,14 +365,14 @@ window.BEHISTORICAL_TEACHING = {
         { label: 'Empire', text: 'Germany and France nearly fight over **Morocco**, 1905 and 1911.' },
         { label: 'Nationalism', text: 'Many **Serbs** want all South Slavs in one country.' },
         { label: 'Alliances', text: 'Promises and partnerships sort the powers into **two groups**.' },
-        { label: 'But', key: true, text: 'Every crisis between great powers before 1914 was **settled**.' }
+        { label: 'But', key: true, text: 'Until 1914, Europe\'s great powers **settled** every crisis with each other.' }
       ] },
       notes: { minutes: 2,
         keys: ['Scene: Agadir, Morocco, July 1911', 'The far ship is the German gunboat', 'Three pressures, one job', 'Pressure alone did not start a war', 'Britain, France, Russia: partners by 1907'],
         land: ['The scene is a reconstruction of Agadir in July 1911, when Germany sent a gunboat to challenge France. It ended with a deal: Germany took land in central Africa, and France took control of most of Morocco.',
           'Austria-Hungary ruled millions of South Slavs. It feared that Serb nationalism would pull its empire apart.',
           'Germany and Austria-Hungary had an alliance. France and Russia had one. Britain had settled its colonial quarrels with France in 1904 and with Russia in 1907, but had not promised to fight.',
-          '"Between great powers" matters: smaller wars did happen, in the Balkans in 1912 and 1913.'],
+          '"With each other" matters. There were wars in the Balkans in 1912 and 1913. And Russia and Japan fought over Manchuria and Korea in 1904 and 1905, which is good evidence for the empire claim.'],
         ask: 'If the pressure was there in 1911, why no war in 1911?',
         listenFor: 'Leaders chose to make a deal. That sets up the next slide.' }
     },
@@ -398,17 +398,17 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       phase: 'blame', kind: 'split-mirror', eyebrow: 'III · The First War · Historians Argue', kc: 'Unit 7: Learning Objective I',
-      title: 'Whose choice was it? Two historians, two answers.',
-      footer: 'Both are arguing about **choices**. They weigh the same evidence differently.',
+      title: 'Whose choice was it? Two historians.',
+      footer: 'Both write about **choices**. They do not even agree on the question.',
       template: { left: { name: 'Fritz Fischer, 1961' }, right: { name: 'Christopher Clark, 2012' }, rows: [
-        { label: 'Argues', left: '**Germany\'s** leaders carry most of the blame', right: 'Leaders in **several** capitals share it' },
+        { label: 'Argues', left: '**Germany\'s** leaders carry most of the blame', right: 'Leaders in **several** capitals took the risks; asking who was guilty is the wrong question' },
         { label: 'Points to', left: 'Germany\'s promise in July, and its aims for more power', right: 'Risks taken in Vienna, Berlin, St. Petersburg, Paris and London' },
         { label: 'Watch for', left: 'Does it leave out the others?', right: 'Does it make Germany\'s part too small?' }
       ] },
       notes: { minutes: 2,
         keys: ['Fischer: a German historian, 1961', 'Clark: The Sleepwalkers, 2012', 'Both study the same July', 'Weighing causes is what historians do', 'Summaries, not quotations'],
         land: ['Fritz Fischer, a German historian, argued in a book of 1961 that Germany\'s leaders were willing to risk a big war to gain power. It caused a furious argument in Germany.',
-          'Christopher Clark, in The Sleepwalkers (2012), looked at every capital and said that the leaders walked into the war together, without seeing what it would be. Other historians answered that he lets Germany off too lightly.',
+          'Christopher Clark, in The Sleepwalkers (2012), looked at every capital and said that the leaders walked into the war without seeing what it would be. He does not want to name one guilty country, or to rank them. Other historians answered that this lets Germany off too lightly.',
           'These are our summaries of long books. The point for students is that relative significance is a real question that real historians still fight over.'],
         ask: 'What evidence would help you choose between them?',
         listenFor: 'What each government knew, and when it could have stopped.' }
@@ -452,7 +452,7 @@ window.BEHISTORICAL_TEACHING = {
       ] },
       notes: { minutes: 2,
         keys: ['A real photograph, 4 May 1932', 'Treaty anger alone: under 3 percent', 'Add hard times: 37 percent', '37 percent is not a majority', 'The winners did not enforce the peace', 'Job: opened the door'],
-        land: ['The photograph is from the German Federal Archives, which calls it "unrest" at the employment office.',
+        land: ['The photograph is from the German Federal Archives. It says the crowd gathered because payments to people out of work were delayed, and it calls the scene "unrest." It is not a line for jobs.',
           'This is the best evidence in the unit for how causes work together. The treaty was nine years old in 1928, and the Nazis won 2.6 percent. Then came the Depression. In July 1932 they won about 37 percent, more than any other party but not a majority. In January 1933 the president made Hitler chancellor.',
           'The peace was also weak from the other side: the winners did not act together to enforce it.',
           'So "Versailles caused World War II" is too simple. The treaty, then hard times, then choices.'],
@@ -498,7 +498,7 @@ window.BEHISTORICAL_TEACHING = {
       ] },
       notes: { minutes: 1,
         keys: ['KC-6.1 names no weapon', 'Flight 1903; Atlantic nonstop 1919', 'Penicillin: 1928, soldiers by 1944', 'Fission to bomb: under seven years', 'New understanding, new power'],
-        land: ['KC-6.1 says that science altered the understanding of the universe and the natural world, and led to advances in communication, transportation, industry, agriculture and medicine. It does not name a weapon.',
+        land: ['KC-6.1 says that science altered the understanding of the universe and the natural world (fission is the example here: a little matter can release enormous energy), and led to advances in communication, transportation, industry, agriculture and medicine. It does not name a weapon.',
           'Alexander Fleming noticed the mold in London in 1928. By 1944 penicillin was saving wounded soldiers.',
           'From splitting the atom in December 1938 to Hiroshima on 6 August 1945 was less than seven years.'],
         ask: 'Which of these would you keep, and could you keep it without the others?',
@@ -512,7 +512,7 @@ window.BEHISTORICAL_TEACHING = {
         { label: 'The idea', text: 'Fritz **Haber** and Carl **Bosch** use nitrogen from the air to make **ammonia**.' },
         { label: 'Bread', text: 'Ammonia becomes **fertilizer**. Today it helps feed about half the people on Earth.' },
         { label: 'Bombs', text: 'When Britain\'s navy cuts off supplies, ammonia helps Germany **keep making shells**.' },
-        { label: 'Its job', key: true, text: 'Without it, the first war still starts. It **might** have ended sooner.' }
+        { label: 'Its job', key: true, text: 'Without it, the first war **probably** still starts. It **might** have ended sooner.' }
       ] },
       notes: { minutes: 2,
         keys: ['A real photograph; find the worker', 'Factory production from 1913', 'Chile\'s nitrates cut off', '"Helped", never "saved" Germany', 'Some say battleships built pressure too'],
@@ -552,7 +552,7 @@ window.BEHISTORICAL_TEACHING = {
         { word: 'Empire', without: 'Without competition for empire: less to fight over, probably. But most quarrels over empire were settled.' },
         { word: 'Weak peace, hard times', without: 'Without them: hard to see how Hitler wins so many votes.' },
         { word: 'Leaders who chose war', without: 'Without them: the pressure is still there, but maybe no war.' },
-        { word: 'Science', without: 'Without it: the wars still come. They are probably smaller.' }
+        { word: 'Science', without: 'Without it: the wars probably still come, but smaller.' }
       ] },
       notes: { minutes: 2,
         keys: ['Each card is an argument, not a fact', 'Students disagree with one, with evidence', 'Listen for might and probably', 'Which removal changes most?'],
@@ -657,7 +657,7 @@ window.BEHISTORICAL_TEACHING = {
     { name: 'Nationalism, alliances', cells: ['Built the pressure; ==made it bigger==', 'Yes: ==Serbia==; Germany\'s promise', 'Nationalism: yes, ==more extreme==', '1914 ==might== stay a Balkan war'] },
     { name: 'Weak peace, hard times', cells: ['==Opened the door==', '==No==: they came after', 'Yes: Versailles; ==six million== out of work', '==Hard to see how== Hitler wins 37 percent'] },
     { name: 'Governments choosing war', cells: ['==Chose war==', 'Yes: risks in ==several capitals==', 'Yes: ==conquest== by force', 'Pressure, but ==maybe== no war'] },
-    { name: 'Science and technology', cells: ['==Made it bigger==', 'Yes: ==ammonia== for shells', 'Yes: the ==atomic bomb==', 'War still comes, ==probably== smaller'] }
+    { name: 'Science and technology', cells: ['==Made it bigger==', 'Yes: ==ammonia==, made from 1913', 'Yes: ==fission==, 1938; then the bomb', 'War ==probably== still comes, but smaller'] }
   ];
   const row = (i, state, cells) => ({ name: full[i].name, state: state, cells: cells || full[i].cells });
   const next = i => ({ name: full[i].name, state: 'next' });

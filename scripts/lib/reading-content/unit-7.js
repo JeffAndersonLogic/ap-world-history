@@ -1994,7 +1994,7 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "In 1900 a few Western powers dominated the world's politics, and the older empires were struggling. Pressure from inside and outside broke them. The Qing dynasty fell in 1912, and within a few years China had split among warlords. Russia lost its tsar in 1917, and communists took power that same year. The Ottoman Empire lost almost all its land in Europe in 1912 and 1913, and ten years later it was gone."
+            "html": "In 1900 a few Western powers dominated the world's politics, and the older empires were struggling. Pressure from inside and outside broke them. The Qing dynasty fell in 1912, and within a few years China had split among warlords. Russia lost its tsar in 1917, and communists took power that same year. The Ottoman Empire lost almost all its land in Europe in 1912 and 1913, and ten years later it was gone. The empires that Western powers ruled overseas lasted longer, but after 1945 most of them gave way to new states too."
           },
           {
             "type": "p",
@@ -2002,7 +2002,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "But a broken order does not always bring a world war. In 1910 Mexico's president, Porfirio Díaz, jailed the man running against him and declared himself the winner. That political crisis became a revolution. It cost hundreds of thousands of lives, and United States troops went in twice. It never became a world war."
+            "html": "But a broken order does not always bring a world war. In 1910 Mexico's president, Porfirio Díaz, jailed the man running against him and declared himself the winner. That political crisis became a revolution. It cost hundreds of thousands of lives, and the United States sent in troops more than once. It never became a world war."
           }
         ],
         "callout": {
@@ -2063,7 +2063,7 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "The same years were full of discoveries. Radio signals crossed oceans. Airplanes went from one short flight in 1903 to crossing the Atlantic in 1919. In 1928 a scientist in London noticed a mold that killed bacteria. By 1944 the medicine made from it, penicillin, was saving wounded soldiers."
+            "html": "The same years were full of discoveries. Radio signals crossed oceans. Airplanes went from a few short flights in 1903 to crossing the Atlantic in 1919. In 1928 a scientist in London noticed a mold that killed bacteria. By 1944 the medicine made from it, penicillin, was saving wounded soldiers."
           },
           {
             "type": "p",
@@ -2071,13 +2071,17 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "In December 1938 scientists in Berlin split the uranium atom. This is called <span class=\"kt\">fission</span>. Less than seven years later, one bomb destroyed most of the city of Hiroshima."
+            "html": "In December 1938 scientists in Berlin split the uranium atom. This is called <span class=\"kt\">fission</span>. It changed how people understood the natural world: a tiny amount of matter could release enormous energy. Less than seven years later, one bomb destroyed most of the city of Hiroshima."
           },
           {
             "type": "p",
             "html": "So what job did science do? It did not choose the enemies. It made both wars bigger and deadlier. Some people would say it did more than that, because the race to build battleships before 1914 also built the pressure."
           }
-        ]
+        ],
+        "callout": {
+          "label": "AP Thinking, Causation",
+          "raw": "<p><strong>Ask what a cause could not do.</strong> Ammonia could not choose an enemy. It could help a country keep fighting. When you know the limit of a cause, you can give it the right job.</p>"
+        }
       },
       {
         "number": "6",
@@ -2090,7 +2094,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "Competition for empire passes the first two. So does nationalism. The weak peace and the hard times fail the first test, because they came after 1918. They could not have caused a war that was already over. But take them away, and it is hard to see how Hitler wins so many votes."
+            "html": "Competition for empire passes the first two. So does nationalism. Now check the dates of the weak peace and the hard times. The Treaty of Versailles was signed in 1919, and the Great Depression began in 1929. What does that do to the first test? The third test is where they are strong. Take them away, and it is hard to see how Hitler wins so many votes."
           },
           {
             "type": "p",

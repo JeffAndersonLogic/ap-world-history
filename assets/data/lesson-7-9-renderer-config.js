@@ -67,7 +67,7 @@
     ...lesson.map,
     key: [
       { label: 'Green: before the first war', detail: 'Morocco, where Germany challenged France in 1905 and 1911. The Balkans, where the Ottomans lost nearly all their land in Europe in 1912 and 1913.' },
-      { label: 'Purple: before the second war', detail: 'Manchuria, invaded by Japan in 1931. Ethiopia, invaded by Italy in 1935. Poland, invaded by Germany in 1939.' },
+      { label: 'Purple: invasions of the 1930s', detail: 'Manchuria, by Japan in 1931. Ethiopia, by Italy in 1935. Poland, by Germany in 1939, which began the war in Europe.' },
       { label: 'Tan: never a world war', detail: 'Mexico, where a political crisis in 1910 became a revolution.' },
       { label: 'The dot: both wars', detail: 'Compiègne, France: the railway car, 1918 and 1940.' }
     ]
@@ -198,7 +198,7 @@
         '"... a strong Government finds it may with impunity destroy a weak people ..."',
         '"God and history will remember your judgment."'
       ],
-      caption: 'Haile Selassie, emperor of Ethiopia, spoke eight months after Italy invaded his country to build an empire. He is explaining what he thinks is at stake. Translated from Amharic. "Integrity" here means keeping all of your land. "With impunity" means without being punished.',
+      caption: 'Haile Selassie, emperor of Ethiopia, spoke almost nine months after Italy invaded his country to build an empire. He is explaining what he thinks is at stake. He spoke in Amharic; this is an English translation. "Integrity" here means keeping all of your land. "With impunity" means without being punished.',
       prompt: 'NOTICE who is speaking, and what he says promises are worth. INFER what this speech shows about competition for empire in the 1930s. Now compare it with Morocco in 1911, when a quarrel over empire was settled without a great war. What was different this time? Who else might have been listening to how the League answered?'
     },
     {
@@ -217,8 +217,8 @@
       alt: 'A black-and-white photograph from above: a crowd of several hundred people, most of them in hats and coats, pressed against the doors of a large brick building, with others standing in the street with bicycles and children',
       url: '../assets/images/commons/bundesarchiv-bild-146-1976-033-23-unruhen-vor-dem-arbeitsamt-nordost-i-a7c577.jpg',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1976-033-23%2C_Unruhen_vor_dem_Arbeitsamt_Nordost_in_Berlin.jpg',
-      caption: 'Berlin, 4 May 1932. Photographer: Seiler. German Federal Archives (Bundesarchiv, Bild 146-1976-033-23), CC BY-SA 3.0 de. The archive\'s title calls it "unrest" at the employment office. About six million Germans were registered as out of work that year. Twelve weeks later the Nazi Party won 37 percent of the vote, more than any other party.',
-      prompt: 'NOTICE how many people are waiting, and who they are. INFER how hard times could open a door for a party that promised work and revenge. Be careful: nothing in this photograph tells you how anyone in it voted. What other evidence would you need? Why could this cause not explain World War I?'
+      caption: 'Berlin, 4 May 1932. Photographer: Seiler. German Federal Archives (Bundesarchiv, Bild 146-1976-033-23), CC BY-SA 3.0 de. The archive says the crowd gathered because payments to people out of work were delayed, and its title calls the scene "unrest." About six million Germans were registered as out of work that year. Twelve weeks later the Nazi Party won 37 percent of the vote, more than any other party.',
+      prompt: 'NOTICE how many people have come, and read in the caption why they came. INFER how hard times could open a door for a party that promised work and revenge. Be careful: nothing in this photograph tells you how anyone in it voted. What other evidence would you need? Why could this cause not explain World War I?'
     },
     {
       title: 'What Hitler said in private, 1937',
@@ -236,7 +236,7 @@
       alt: 'A black-and-white photograph inside a tall factory hall: a long steel tube, closed at the top with a ring of heavy bolts, hangs from a crane between brick walls. A worker standing on the floor beside it looks very small.',
       url: '../assets/images/commons/ammoniak-reaktor-1913-oppau-retuschiert-060be9.jpg',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:Ammoniak-Reaktor_1913_Oppau_(retuschiert).jpg',
-      caption: 'A reactor for making ammonia from the air, being put together at the BASF company\'s works at Oppau. The file\'s title gives the year 1913, when factory production began there. Ammonia can become fertilizer or explosives. BASF Corporate History, CC BY-SA 3.0. The picture has been retouched (cleaned up).',
+      caption: 'A reactor for making ammonia from the air, being put together at the BASF company\'s works at Oppau. Factory production began there in 1913. The year of the photograph is uncertain: the file\'s title says 1913, but its record says 1920. Ammonia can become fertilizer or explosives. BASF Corporate History, CC BY-SA 3.0. The picture has been retouched (cleaned up).',
       prompt: 'NOTICE the size of the tube beside the worker, and the bolts that close it. INFER how much money and skill it took to build this. Nothing in the picture says whether it was for bread or for bombs. What would you need to know to decide which job it did? If you take it away, does World War I still start? Does it last as long?'
     }
   ];

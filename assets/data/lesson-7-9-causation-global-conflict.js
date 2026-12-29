@@ -178,7 +178,7 @@ window.BEHISTORICAL_LESSON = {
         ],
         image: {
           title: "Berlin, 4 May 1932",
-          caption: "A crowd outside an employment office in Berlin during the Great Depression. The German archive that keeps this photograph calls it \"unrest\" at the office. Photographer: Seiler. German Federal Archives.",
+          caption: "A crowd outside an employment office in Berlin during the Great Depression. The German archive that keeps this photograph says the crowd gathered because payments to people out of work were delayed. Photographer: Seiler. German Federal Archives.",
           url: "../assets/images/commons/bundesarchiv-bild-146-1976-033-23-unruhen-vor-dem-arbeitsamt-nordost-i-a7c577.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1976-033-23%2C_Unruhen_vor_dem_Arbeitsamt_Nordost_in_Berlin.jpg"
         }
@@ -220,12 +220,12 @@ window.BEHISTORICAL_LESSON = {
     url: "../assets/images/instructional-maps/topic-7-9.svg",
     sourceUrl: "../assets/images/instructional-maps/topic-7-9.svg",
     caption: "A BeHistorical instructional map: places where the causes of the two world wars can be seen, and one revolution that never became a world war. Shaded regions are approximate, not borders.",
-    intro: "Green marks trouble before the first war. Purple marks trouble before the second. Tan marks Mexico, where a revolution stayed at home. One dot marks the railway car, which belongs to both wars.",
+    intro: "Green marks trouble before the first war. Purple marks invasions of the 1930s; the last of them, in Poland, is where the war in Europe began. Tan marks Mexico, where a revolution stayed at home. One dot marks the railway car, which belongs to both wars.",
     prompt: "Choose one green place and one purple place. For each one, say which cause you can see there. Then look at the whole map. How many of the colored places are outside Europe? What does that tell you about the word \"global\" in this topic's title?",
     notes: [
       "**Green, before the first war**: Morocco, where Germany challenged France in 1905 and 1911, and the Balkans, where the Ottomans lost nearly all their land in Europe in 1912 and 1913.",
-      "**Purple, before the second war**: Manchuria (1931), Ethiopia (1935) and Poland (1939). Each one was invaded.",
-      "**Tan**: Mexico, 1910 to 1920. United States troops went in twice, but it never became a world war.",
+      "**Purple, invasions of the 1930s**: Manchuria (1931), Ethiopia (1935) and Poland (1939). The invasion of Poland began the war in Europe.",
+      "**Tan**: Mexico, 1910 to 1920. The United States sent in troops more than once, but it never became a world war.",
       "**The dot**: Compiègne, in France, where the same railway car was used in 1918 and in 1940."
     ]
   },
@@ -246,11 +246,11 @@ window.BEHISTORICAL_LESSON = {
   },
   primarySource: {
     title: "Primary Source: A Cause Hidden in Plain Sight, 1915",
-    intro: "W. E. B. Du Bois was an American historian and a leader in the fight for the rights of Black Americans. In May 1915, nine months into World War I, he published an article called \"The African Roots of War\" in a magazine, the Atlantic Monthly. Most Americans thought the war was about Europe. These lines are quoted word for word; an ellipsis marks words left out. Some words to know: a \"prime cause\" is a main cause; \"Dark Continent\" was a name many writers then used for Africa; a \"magazine\" here is a room full of gunpowder; a \"conflagration\" is a huge fire; \"averted\" means stopped just in time; \"mere habit\" means only habit. Fashoda, in Sudan, and Agadir, in Morocco, were places where European powers nearly fought over African land, in 1898 and 1911.",
+    intro: "W. E. B. Du Bois was an American historian and a leader in the fight for the rights of Black Americans. In May 1915, nine months into World War I, he published an article called \"The African Roots of War\" in a magazine, the Atlantic Monthly. Many writers explained the war by looking only at Europe, and above all at the Balkans. These lines are quoted word for word; an ellipsis marks words left out. Some words to know: a \"prime cause\" is a main cause; \"Dark Continent\" was a name many writers then used for Africa; a \"magazine\" here is a room full of gunpowder; a \"conflagration\" is a huge fire; \"averted\" means stopped just in time; \"mere habit\" means only habit. Fashoda, in what is now South Sudan, and Agadir, in Morocco, were places where European powers nearly fought over African land, in 1898 and 1911.",
     text: "Yet in a very real sense Africa is a prime cause of this terrible overturning of civilization which we have lived to see; and these words seek to show how in the Dark Continent are hidden the roots, not simply of war to-day but of the menace of wars to-morrow. ...<br><br>From Fashoda to Agadir, repeatedly the spark has been applied to the European magazine and a general conflagration narrowly averted. We speak of the Balkans as the storm-centre of Europe and the cause of war, but this is mere habit. The Balkans are convenient for occasions, but the ownership of materials and men in the darker world is the real prize that is setting the nations of Europe at each other's throats to-day.",
     questions: [
       "Which cause does Du Bois say mattered most? Which place does he say people talk about only out of \"habit\"? Copy one phrase that shows him ranking one above the other.",
-      "He uses the idea of a fire, as this lesson does: a spark, a room full of gunpowder, a huge fire. What is the gunpowder in his argument? Which job would you give it: built the pressure, opened the door, chose war, or made the war bigger?",
+      "He uses the idea of a fire, as this lesson does: a spark, a room full of gunpowder, a huge fire. Where is the room full of gunpowder, and what were the sparks? Then look at \"the real prize.\" Which job does he give the fight over land and workers: built the pressure, opened the door, chose war, or made the war bigger?",
       "Now test him. Give one piece of evidence from this unit that corroborates (agrees with) his claim, and one that argues back. Why might a Black American writer in 1915 notice a cause that other writers missed?"
     ]
   },
@@ -258,7 +258,7 @@ window.BEHISTORICAL_LESSON = {
     title: "BeSurreal: The Day War Was Given Up",
     desc: "Paris, 27 August 1928.",
     intro: "Imagine you are in the room. Men in dark suits come forward one at a time and sign the same page with a gold pen. They speak for fifteen governments. The page says that they \"condemn recourse to war for the solution of international controversies, and renounce it, as an instrument of national policy.\" In plain words, they promise to give up war as a way to get what they want. Germany's foreign minister signs. So do the men who speak for Italy and Japan.",
-    detail: "The scene is imagined, but the pact is real. In time, most of the independent countries in the world joined it. It said nothing about what would happen to a country that broke its promise. Three years later Japan's army took Manchuria. In 1935 Italy invaded Ethiopia. In 1939 Germany invaded Poland. The pact was never canceled.",
-    prompt: "Was the pact of 1928 worth signing? Answer with the word \"because.\" Then use it to test one cause from today: if governments that chose war had already promised not to, what does that tell you about how much their choice mattered?"
+    detail: "The scene is imagined, but the pact is real. In time, most of the independent countries in the world joined it. It said that a country that went to war would lose the pact's protection. It did not say who would stop that country, or how. Three years later Japan's army took Manchuria. In 1935 Italy invaded Ethiopia. In 1939 Germany invaded Poland. The pact was never canceled.",
+    prompt: "Was the pact of 1928 worth signing? Answer with the word \"because.\" Then use it to test one cause from today: Germany, Italy and Japan all promised to give up war, and all three started wars anyway. Does that make their leaders' choice a bigger cause, or a smaller one? Why?"
   }
 };

@@ -101,7 +101,7 @@ political crisis became a revolution.
 What job did this do? **It opened doors.** When the Ottomans were pushed out of the Balkans, Serbia nearly doubled in size, and
 Austria-Hungary saw a danger next door. When China had no strong government, Japan's army could take
 Manchuria in 1931. But a broken order does not always bring a world war. Mexico's revolution cost
-hundreds of thousands of lives, and United States troops went in twice, yet it never became a world war. And the
+hundreds of thousands of lives, and the United States sent in troops more than once, yet it never became a world war. And the
 arrow runs both ways: the First World War itself finished off the Russian and Ottoman empires. A cause can be an effect too.
 
 **III. The first war.** Three causes had been building for years. **Competition for empire:** Germany and France
@@ -125,7 +125,7 @@ says "especially" when it gets to these governments: that is a claim about relat
 people died, most of them civilians.
 
 **V. Science: bread and bombs (KC-6.1).** The same years were full of discovery. Radio carried voices across oceans. Airplanes went from
-a first short flight in 1903 to crossing the Atlantic. In 1928 a scientist in London noticed a mold that killed
+a few short flights in 1903 to crossing the Atlantic. In 1928 a scientist in London noticed a mold that killed
 bacteria; by 1944 penicillin was saving wounded soldiers. In Germany, before the first war, Fritz Haber and
 Carl Bosch worked out how to make ammonia using nitrogen from the air. Ammonia makes fertilizer, and today fertilizer made this way helps
 feed about half the people alive. Ammonia also makes explosives, and when Britain's navy cut Germany off from the

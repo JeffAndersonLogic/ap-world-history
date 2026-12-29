@@ -30,7 +30,7 @@ module.exports = {
   docTitle: 'BeHistorical | Deep Reading | Topic 7.9: The Car in the Clearing',
   eyebrow: 'Topic 7.9 &nbsp;·&nbsp; Deep Reading &nbsp;·&nbsp; AP World History: Modern',
   titleHtml: 'The Car in the <em>Clearing</em>',
-  deck: `One railway car ended two wars. This chapter goes back to it and asks the question again, more slowly: which causes brought the world back there, and how would you prove it? You will meet a revolution that stayed at home, a promise made in secret, two elections, an invention that feeds and kills, and historians who do not agree with each other.`,
+  deck: `One railway car, two wars. In 1918 it was where the first one stopped. In 1940 it was where France gave up in the second. This chapter goes back to it and asks the question again, more slowly: which causes brought the world back there, and how would you prove it? You will meet a revolution that stayed at home, a promise made in secret, two elections, an invention that feeds and kills, and historians who do not agree with each other.`,
   meta: ['Six sections', 'The railway car, broken empires, 1914, the 1930s, science, and weighing causes', 'Read alongside the First & 10'],
   footerNote: 'Topic 7.9 &nbsp;·&nbsp; The Car in the Clearing &nbsp;·&nbsp; Companion to the First &amp; 10',
 
@@ -57,7 +57,7 @@ module.exports = {
       name: 'The Car in the Clearing',
       navLabel: 'The car',
       dates: '1918 to 1940 &nbsp;·&nbsp; Compi&egrave;gne, France',
-      thesis: `The same railway car was used to end one war and to celebrate winning the next battle in the quarrel. That makes it a good place to begin, because it shows that the two wars were connected in the minds of the people who fought them.`,
+      thesis: `Germany signed in this railway car to stop fighting in <span class="num">1918</span>, and France signed in it after losing in <span class="num">1940</span>. That makes it a good place to begin. Whoever chose the car the second time wanted people to connect the two wars.`,
       parts: [
         {
           heading: 'A signature before dawn',
@@ -137,7 +137,7 @@ module.exports = {
       terms: [
         ['Warlords', 'Generals who ruled their own regions of China after 1916.'],
         ['Mexican Revolution', 'About ten years of fighting that began with a political crisis in 1910.'],
-        ['Porfirio D&iacute;az', 'The president who held power in Mexico for most of the years from 1876 to 1911.'],
+        ['Porfirio Díaz', 'The president who held power in Mexico for most of the years from 1876 to 1911.'],
         ['Manchuria', 'The northeast of China, taken by Japan\'s army in 1931.']
       ]
     },
@@ -170,12 +170,12 @@ module.exports = {
         {
           heading: 'Who gets the blame?',
           blocks: [
-            { p: `Historians have argued about this for more than a hundred years. In <span class="num">1961</span> a German historian, Fritz Fischer, argued that Germany's leaders were ready to risk a great war because they wanted more power. Many Germans were furious. In <span class="num">2012</span> Christopher Clark published <em>The Sleepwalkers</em>, which spreads the blame across several capitals. Other historians, Annika Mombauer among them, answered that the leaders of Germany and Austria-Hungary still carry the largest share, because they chose to risk a war.` },
+            { p: `Historians have argued about this for more than a hundred years. In <span class="num">1961</span> a German historian, Fritz Fischer, argued that Germany's leaders were ready to risk a great war because they wanted more power. Many Germans were furious. In <span class="num">2012</span> Christopher Clark published <em>The Sleepwalkers</em>, which follows risky choices in several capitals and says that hunting for one guilty country is the wrong question. Other historians, Annika Mombauer among them, answered that the leaders of Germany and Austria-Hungary still carry the largest share, because they chose to risk a war.` },
             { p: `Some people looked somewhere else entirely. In May <span class="num">1915</span> the Black American historian W. E. B. Du Bois wrote that "Africa is a prime cause of this terrible overturning of civilization." The Balkans, he said, were "convenient for occasions," but the "real prize" was the wealth and the workers of colonized lands. He was ranking causes, in the middle of the war, and he put competition for empire on top. (His words are the Primary Source for this topic.)` },
             { note: {
               kind: 'context',
-              label: 'How we know: one question, several answers',
-              html: `Fischer, Clark, Mombauer and Du Bois disagree about the answer. They agree about the question. None of them says that a single gunshot explains the war. Each of them weighs one cause against others, and each has to deal with the evidence that does not fit.`
+              label: 'How we know: even the question is argued over',
+              html: `Fischer, Clark, Mombauer and Du Bois disagree about more than the answer. Clark does not even want to rank the countries by guilt, and Mombauer says the differences between them matter. What they share is this: none of them says that a single gunshot explains the war, and each has to deal with the evidence that does not fit.`
             } }
           ]
         }
@@ -191,7 +191,7 @@ module.exports = {
         ['Blank check', 'A nickname for Germany\'s promise of July 1914 to stand by Austria-Hungary.'],
         ['W. E. B. Du Bois', 'A Black American historian who wrote about the war and empire in 1915.'],
         ['Fritz Fischer', 'A German historian who put most of the blame for 1914 on Germany\'s leaders.'],
-        ['Christopher Clark', 'A historian who spreads the blame for 1914 across several capitals.']
+        ['Christopher Clark', 'A historian who follows risky choices in several capitals in 1914 and will not name one guilty country.']
       ]
     },
 

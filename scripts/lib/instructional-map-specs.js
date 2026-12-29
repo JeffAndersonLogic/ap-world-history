@@ -1881,7 +1881,7 @@ module.exports = [
     ],
     legend: [
       { kind: 'area', tone: 'sage', text: 'Trouble before the first war' },
-      { kind: 'area', tone: 'plum', text: 'Invaded in the 1930s: trouble that led to the second war' },
+      { kind: 'area', tone: 'plum', text: 'Invasions of the 1930s; Poland began the war in Europe' },
       { kind: 'area', tone: 'sand', text: 'A revolution that never became a world war' }
     ],
     note: 'The dot marks the railway car used in 1918 and 1940. Shaded regions are approximate, not borders.'

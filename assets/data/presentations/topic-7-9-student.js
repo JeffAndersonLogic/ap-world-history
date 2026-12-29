@@ -86,7 +86,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "action",
       "eyebrow": "Module 02 · First & 10",
       "title": "Read for two things: each cause's job, and which war it helped cause.",
-      "subtitle": "Fill in your cause board as you read: Its job? First war? Second war? Take it away?",
+      "subtitle": "Your board has six rows: old orders breaking · competition for empire · nationalism, alliances · weak peace, hard times · governments choosing war · science. For each: Its job? First war? Second war? Take it away?",
       "action": {
         "label": "Open First & 10",
         "url": "first-and-10-topic-7-9-causation-global-conflict-capture.html"
@@ -129,7 +129,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "The message",
-            "left": "A stone: the \"criminal pride of the German Empire\" beaten",
+            "left": "A stone put up later: the \"criminal pride of the German Empire\" beaten",
             "right": "We remember 1918"
           }
         ]
@@ -302,8 +302,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
         },
         "both": [
           "An empire retreats or falls",
-          "A neighbor moves in",
-          "The pressure grows"
+          "No strong order is left",
+          "A neighbor moves in"
         ]
       }
     },
@@ -326,7 +326,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "Outside",
-            "text": "United States troops go in **twice**."
+            "text": "The United States sends in troops **more than once**."
           },
           {
             "label": "But",
@@ -412,7 +412,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "label": "But",
             "key": true,
-            "text": "Every crisis between great powers before 1914 was **settled**."
+            "text": "Until 1914, Europe's great powers **settled** every crisis with each other."
           }
         ],
         "visual": {
@@ -470,8 +470,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
     {
       "kind": "split-mirror",
       "eyebrow": "III · The First War · Historians Argue",
-      "title": "Whose choice was it? Two historians, two answers.",
-      "footer": "Both are arguing about **choices**. They weigh the same evidence differently.",
+      "title": "Whose choice was it? Two historians.",
+      "footer": "Both write about **choices**. They do not even agree on the question.",
       "kc": "Unit 7: Learning Objective I",
       "template": {
         "left": {
@@ -484,7 +484,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "label": "Argues",
             "left": "**Germany's** leaders carry most of the blame",
-            "right": "Leaders in **several** capitals share it"
+            "right": "Leaders in **several** capitals took the risks; asking who was guilty is the wrong question"
           },
           {
             "label": "Points to",
@@ -784,7 +784,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "label": "Its job",
             "key": true,
-            "text": "Without it, the first war still starts. It **might** have ended sooner."
+            "text": "Without it, the first war **probably** still starts. It **might** have ended sooner."
           }
         ],
         "visual": {
@@ -857,7 +857,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "word": "Science",
-            "without": "Without it: the wars still come. They are probably smaller."
+            "without": "Without it: the wars probably still come, but smaller."
           }
         ]
       }
@@ -991,9 +991,9 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "state": "now",
             "cells": [
               "==Made it bigger==",
-              "Yes: ==ammonia== for shells",
-              "Yes: the ==atomic bomb==",
-              "War still comes, ==probably== smaller"
+              "Yes: ==ammonia==, made from 1913",
+              "Yes: ==fission==, 1938; then the bomb",
+              "War ==probably== still comes, but smaller"
             ]
           }
         ]
