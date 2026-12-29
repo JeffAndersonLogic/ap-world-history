@@ -3,29 +3,22 @@
 /**
  * Topic 7.9, Causation in Global Conflict: the deep reading.
  *
- * Why this exists. This is the unit's capstone and the criteria are a skill
- * rather than a content list: name at least three major causes of global
- * conflict with evidence, compare the causal chains of the two wars, and write
- * a defensible claim that RANKS causes by significance using weighing language.
- * That is a writing problem, and a survey cannot teach a writing problem.
+ * Rewritten 2026-12-29 in the 7.9 build, from the story in
+ * docs/TOPIC-7-9-STORY-DRAFT.md, which was built from the CED
+ * (scripts/lib/ced-source/unit-7.js, p. 138). The chapter it replaces credited
+ * Topic 7.4 with material 7.4 does not teach and called 1914 "a war nobody quite
+ * chose", which is one side of an argument stated as fact.
  *
- * The organizing argument: ranking is the skill, and ranking requires a
- * criterion. Most students rank by how much a cause is talked about. This
- * chapter supplies three tests, the counterfactual test, the timing test and
- * the scope test, that produce defensible rankings and, crucially, produce
- * DIFFERENT rankings depending on which question is being asked, which is why
- * the thesis must name its criterion.
+ *   1. The car in the clearing: 1918, the museum and its stone, 1940.
+ *   2. KC-6.2.I, KC-6.2.I.A and KC-6.2.II.D: broken orders as open doors, and
+ *      Mexico as the limit case.
+ *   3. 1914: promises, choices and the historians who disagree; Du Bois in 1915.
+ *   4. The 1930s: two elections, Hitler in private, and the CED's "especially".
+ *   5. KC-6.1: ammonia, penicillin and fission, one invention with two uses.
+ *   6. KC-6.2: weighing, and why "take it away" is always an argument.
  *
- * Three things carried deliberately:
- *
- *   1. The comparison between the two wars is the unit's payoff, and the
- *      cleanest finding is structural: 1914 is a war nobody quite chose, 1939
- *      is a war one state prepared for in public over six years.
- *   2. The chapter gives the weighing vocabulary explicitly, because the
- *      criteria name it and because a student who lacks the words writes a
- *      list and calls it an argument.
- *   3. It closes the unit's spine: industrial and bureaucratic capacity is the
- *      thread, and the strongest ranking argument available runs through it.
+ * The chapter awards no winner. Every date, number, name and quotation is a row
+ * in docs/TOPIC-7-9-CLAIM-LEDGER.md.
  */
 
 module.exports = {
@@ -34,237 +27,336 @@ module.exports = {
   sourceFile: 'deep-reading-topic-7-9-causation-global-conflict.html',
   lessonFile: 'lesson-7-9-causation-global-conflict.html',
 
-  docTitle: 'BeHistorical | Deep Reading | Topic 7.9: Ranking Causes Without Guessing',
+  docTitle: 'BeHistorical | Deep Reading | Topic 7.9: The Car in the Clearing',
   eyebrow: 'Topic 7.9 &nbsp;·&nbsp; Deep Reading &nbsp;·&nbsp; AP World History: Modern',
-  titleHtml: 'Ranking Causes Without <em>Guessing</em>',
-  deck: `Every prompt in this unit ends up asking which cause mattered most, and most answers rank by how often a cause gets mentioned. This chapter gives you three tests that produce a defensible ranking, shows that they can disagree, and explains why that is a feature: a ranking is only meaningful once you have said what you are ranking for.`,
-  meta: ['Four sections', 'The causes, the tests, the comparison, the writing', 'Read alongside the First & 10'],
-  footerNote: 'Topic 7.9 &nbsp;·&nbsp; Ranking Causes Without Guessing &nbsp;·&nbsp; Companion to the First &amp; 10',
+  titleHtml: 'The Car in the <em>Clearing</em>',
+  deck: `One railway car ended two wars. This chapter goes back to it and asks the question again, more slowly: which causes brought the world back there, and how would you prove it? You will meet a revolution that stayed at home, a promise made in secret, two elections, an invention that feeds and kills, and historians who do not agree with each other.`,
+  meta: ['Six sections', 'The railway car, broken empires, 1914, the 1930s, science, and weighing causes', 'Read alongside the First & 10'],
+  footerNote: 'Topic 7.9 &nbsp;·&nbsp; The Car in the Clearing &nbsp;·&nbsp; Companion to the First &amp; 10',
 
   howTo: {
     heading: 'How to Use This',
-    intro: `Section 01 collects the unit's causes into four categories with the evidence attached. Section 02 is the three tests, which is the method the whole chapter exists for. Section 03 runs the comparison between the two wars, and section 04 is the sentence-level writing, including the weighing language the criteria name.`,
+    intro: `The First &amp; 10 gave every cause a job: it built the pressure, opened the door, chose war, or made the war bigger. Each section here looks harder at one part of that story. You do not have to read all six. Pick the cause you want to argue for, read its section, and then read the section for the cause you think is its strongest rival.`,
     steps: [
-      `<b>01 The causes, sorted:</b> technological, political, economic and social, with evidence from across Unit 7.`,
-      `<b>02 Three tests for significance:</b> counterfactual, timing and scope, and why they disagree.`,
-      `<b>03 The two wars compared:</b> what the chains share and what is distinct about each.`,
-      `<b>04 Writing the claim:</b> the weighing vocabulary, and a worked thesis.`,
-      `<b>Then the closing section</b>, which turns all of it into comparison sentences you can write.`
+      `<b>01 The car in the clearing:</b> what the second war had to do with the first.`,
+      `<b>02 Broken orders:</b> two open doors, and one revolution that stayed at home.`,
+      `<b>03 The summer of 1914:</b> promises, choices and blame.`,
+      `<b>04 Two elections:</b> how a door opened in Germany, and who came through it.`,
+      `<b>05 Bread and bombs:</b> what science did, and what it did not do.`,
+      `<b>06 Weighing:</b> how to use the three tests without fooling yourself.`,
+      `<b>Then the closing section</b>: the case for and against four causes, for you to build your own claim.`
     ]
   },
 
   empires: [
     // ── 01 ────────────────────────────────────────────────────────────────────
     {
-      id: 'causes',
+      id: 'car',
       num: '01',
       accent: 'gold',
-      name: 'The Causes, Sorted and Evidenced',
-      navLabel: 'The causes',
-      dates: '1900 to 1945 &nbsp;·&nbsp; Four categories',
-      thesis: `The criteria ask for at least three major causes across technological, political, economic and social categories, each connected to specific evidence from the unit. Here are all four, and the discipline to apply is that a category is not a cause until a named event is attached to it.`,
+      name: 'The Car in the Clearing',
+      navLabel: 'The car',
+      dates: '1918 to 1940 &nbsp;·&nbsp; Compi&egrave;gne, France',
+      thesis: `The same railway car was used to end one war and to celebrate winning the next battle in the quarrel. That makes it a good place to begin, because it shows that the two wars were connected in the minds of the people who fought them.`,
       parts: [
         {
-          heading: 'Technological and economic',
+          heading: 'A signature before dawn',
           blocks: [
-            { p: `<b>Technological.</b> Industrial production converted into military capacity, which is this unit's spine. Evidence: the Anglo-German naval race and the Dreadnought of <span class="num">1906</span> from Topic 7.2; the machine gun, quick-firing artillery and rail mobilization that produced the deadlock of Topic 7.3; the tanks, aircraft and radio that broke it in Topic 7.7; and the production gap that decided the second war. The mechanism is the one Topic 7.3 states: a factory system replaces losses faster than battles inflict them, so wars stop ending when an army is beaten.` },
-            { p: `<b>Economic.</b> Two distinct strands, and they should not be merged. The first is competition for resources and markets, evidenced by the Scramble for Africa and the Berlin Conference of <span class="num">1884</span> to <span class="num">1885</span>, and later by the resource logic of Japanese expansion into Manchuria in <span class="num">1931</span> and of German and Italian autarky in Topic 7.4. The second is economic crisis, evidenced by the Depression's transmission through bank failure, the gold standard, tariffs and commodity collapse, and by its political effect in discrediting parliamentary governments.` }
+            { p: `In the autumn of <span class="num">1918</span> Marshal Ferdinand Foch, who commanded the Allied armies in the west, used a railway dining car as his office. That November it stood on a side track in a forest near Compi&egrave;gne, in northern France. A German group had come to ask for an <span class="kt">armistice</span>, an agreement to stop fighting. They signed before dawn on <span class="num">11</span> November. At eleven o'clock that morning the guns stopped on the Western Front.` },
+            { p: `The French wanted the place remembered. In <span class="num">1927</span> the car was put in a small museum in the same clearing, built with money from an American named Arthur Henry Fleming. Close by lay a large stone. Its words, in French, said that here on <span class="num">11</span> November <span class="num">1918</span> the "criminal pride of the German Empire" had been beaten by the free peoples it had tried to enslave.` }
           ]
         },
         {
-          heading: 'Political and social',
+          heading: 'A second signature',
           blocks: [
-            { p: `<b>Political.</b> Also two strands. Alliance and commitment structures, evidenced by the blank cheque, the ultimatum and the mobilization timetables of July <span class="num">1914</span>, and by the Nazi-Soviet Pact of August <span class="num">1939</span>. And the failure of collective institutions, evidenced by the League's response to Manchuria in <span class="num">1931</span> to <span class="num">1933</span> and to Ethiopia in <span class="num">1935</span> to <span class="num">1936</span>, and by the mechanism behind those failures: no armed force, a unanimity rule, and absent great powers.` },
-            { p: `<b>Social.</b> Nationalism and ideology, evidenced across the unit: Balkan nationalism dismembering the Ottoman empire in Topic 7.1, the nationalism mobilized by propaganda ministries in Topics 7.3 and 7.7, the racial ideology of Topic 7.8, and the anticolonial nationalism that Paris refused in Topic 7.5 and Unit 8 collects.` },
-            { p: `One test before you use any of these. If you cannot name an event, a date or a document alongside the category, you have written a heading rather than a cause, and a grader can tell the difference immediately.` },
+            { p: `In May and June of <span class="num">1940</span> Germany defeated France in six weeks. Hitler could have chosen any room in the country for the surrender talks. He chose the car. German soldiers took it out of the museum and set it where it had stood in <span class="num">1918</span>. On <span class="num">21</span> June Hitler came to the clearing, sat in the car, listened to the opening statement, and left. The French signed the next day.` },
+            { p: `It was theater, and theater has an audience. Many Germans had hated the way the first war ended, and the peace treaty that followed. Hitler had built his career on that anger. Now he could show them the same car with the parts switched.` },
             { note: {
               kind: 'misconception',
               label: 'Common mistake to avoid',
-              html: `Do not treat the four categories as separate causes that can be ranked against each other as they stand. They interlock, and the interlocking is usually where the good answer is. The Depression is economic and its decisive effect was political, because it discredited democratic governments. The naval race is technological and its decisive effect was diplomatic, because it aligned Britain with France and Russia. Rail mobilization is technological and it operated as a political constraint by removing decision time. When you rank, rank specific <b>causal claims</b> such as "the Depression made extremist government more likely in Germany," not categories such as "economics," because a category cannot be true or false and therefore cannot be weighed.`
+              html: `Do not write that World War II was only "part two" of World War I. Some leaders did see it that way. Charles de Gaulle of France spoke in <span class="num">1946</span> of a thirty years' war, and Winston Churchill of Britain used the same idea in <span class="num">1948</span>. But that picture leaves out a great deal. It is a story about Germany and its neighbors, and it says little about Japan's war in China or Italy's war in Ethiopia. It also makes the second war sound as if it had to happen. Many historians think that is too simple.`
             } }
           ]
         }
       ],
       useThis: {
-        tool: `Attaching evidence to a category before using it. <em>The mechanism is that a category such as nationalism or economics can be asserted of any period and therefore explains nothing on its own, so naming the event, date or document that instantiates it in this case converts a label into a claim that can be tested, weighed against others and, crucially, be wrong.</em>`,
-        limit: `Evidence makes a claim assessable and does not make it significant, which is what section 02 is for. Plenty of well-evidenced causes turn out to matter little.`,
-        comparison: `Against the <em>Topic 4.8</em> method chapter: there the task was to separate continuity from change by naming the level of the claim. Here it is to rank causes by naming a criterion. Both work by making explicit the thing most answers leave implicit, which is the standard being applied.`
+        tool: `Connection is not the same as cause. The car shows that people in <span class="num">1940</span> were thinking about <span class="num">1918</span>. To claim that the end of the first war <em>caused</em> the second, you still have to show how: who was angry, what they did about it, and what else had to happen first.`,
+        limit: `The car is a symbol, chosen by a winner. It tells you what Hitler wanted Germans to feel. It does not tell you what most Germans felt, or why France lost.`,
+        comparison: `Compare the Balkan Wars of <span class="num">1912</span> and <span class="num">1913</span> in Topic <span class="num">7.2</span>, another conflict whose ending helped to prepare the next one.`
       },
       terms: [
-        ['Causal claim', 'A specific statement that one thing contributed to another, which can be tested and weighed, as distinct from a category, which cannot.'],
-        ['Category error', 'Ranking "economics" against "politics" rather than ranking the specific claims each contains, the most common failure in this topic.'],
-        ['Interlocking causes', 'Causes whose effects run through each other, such as an economic slump whose decisive consequence is political.'],
-        ['Evidence anchor', 'The named event, date or document that turns a category into a usable claim.'],
-        ['Necessary condition', 'Something without which the outcome could not have occurred, which is a different question from whether it was decisive.']
+        ['Armistice', 'An agreement to stop fighting.'],
+        ['Ferdinand Foch', 'The French marshal who commanded the Allied armies in the west in 1918.'],
+        ['Symbol', 'An object that stands for an idea.']
       ]
     },
 
     // ── 02 ────────────────────────────────────────────────────────────────────
     {
-      id: 'tests',
+      id: 'orders',
       num: '02',
-      accent: 'rust',
-      name: 'Three Tests for Significance',
-      navLabel: 'The tests',
-      dates: 'A method &nbsp;·&nbsp; For any causation prompt',
-      thesis: `Ranking requires a criterion, and here are three. Learn all three, because they are quick to apply and because they sometimes produce different rankings, which is the most useful thing this chapter has to say.`,
+      accent: 'bronze',
+      name: 'Broken Orders',
+      navLabel: 'Broken orders',
+      dates: '1910 to 1931 &nbsp;·&nbsp; the Balkans, China, Mexico',
+      thesis: `The College Board says that the old Ottoman, Russian and Qing empires collapsed because of internal and external factors. When an old order breaks, it leaves a space. What happens next depends on who is standing nearby.`,
       parts: [
         {
-          heading: 'The counterfactual test',
+          heading: 'Two open doors',
           blocks: [
-            { p: `<b>Ask: remove this cause and hold everything else constant. Does the outcome still happen?</b> If it clearly does, the cause is not decisive. If it clearly does not, you have a strong candidate for a necessary condition.` },
-            { p: `Worked example. Remove the Sarajevo assassination. Does a European war still happen? Most historians would say something very like it probably does, because the underlying alignments, plans and rivalries were unchanged and the Balkans supplied crises regularly. That is why the assassination is a trigger rather than a major cause, and the counterfactual is how you demonstrate it rather than assert it.` },
-            { p: `Second example. Remove the Great Depression and leave Versailles in place. Does Hitler come to power? Topic 7.6 gives you the evidence to answer: in <span class="num">1928</span>, with the treaty fully in force and the grievance fully developed, the Nazi Party was marginal. So the Depression looks necessary in a way the treaty alone does not.` },
-            { p: `Use it carefully. Counterfactuals get less reliable the further you run them, because everything else does not in fact hold constant, so keep the removal small and the timeframe short and say that you are doing so.` }
+            { p: `<b>The first door was in the Balkans.</b> In <span class="num">1912</span> and <span class="num">1913</span> the Ottoman Empire lost almost all the land it still had in Europe. Serbia nearly doubled in size. For Serbia this was a triumph. For Austria-Hungary, an empire of many peoples with millions of South Slavs inside it, it was a warning. If Serbia could gather South Slavs from one old empire, it might try to gather them from another.` },
+            { p: `<b>The second door was in China.</b> The last Qing emperor gave up his throne in <span class="num">1912</span>. After <span class="num">1916</span> China was split among <span class="kt">warlords</span>, generals who ruled their own regions. A new government brought much of the country together at the end of the <span class="num">1920s</span>, but it was weak in the northeast. In September <span class="num">1931</span> officers of a Japanese army that guarded a railway there used an explosion on the track, which they had set off themselves, as an excuse to take all of Manchuria.` },
+            { p: `Two places, nineteen years apart, and the same job: a broken order <b>opened the door</b>. That is why this cause passes both of the first two tests.` }
           ]
         },
         {
-          heading: 'The timing test and the scope test',
+          heading: 'A revolution that stayed at home',
           blocks: [
-            { p: `<b>The timing test: does this cause explain why the event happened WHEN it did?</b> A condition present for thirty years cannot explain a date. Imperial rivalry was in place from the <span class="num">1880</span>s and cannot explain August <span class="num">1914</span>; the mobilization timetables and the blank cheque can. This test is what separates underlying causes from immediate ones, and applying it stops the standard error of treating a long-run condition as the answer to a short-run question.` },
-            { p: `<b>The scope test: does this cause explain the SIZE of the outcome?</b> A cause can explain why a war began and not why it consumed the world. Balkan nationalism explains a war between Austria-Hungary and Serbia. It does not explain why Britain fought, and the Schlieffen Plan and Belgian neutrality do. Industrial capacity does not explain why the war started and it explains why it lasted four years and killed on that scale.` },
-            { p: `Now the part worth remembering. <b>The three tests can rank the same causes differently, and that is correct rather than a problem.</b> For "why did war break out in <span class="num">1914</span>," timing dominates and the July decisions rank first. For "why was the war so destructive," scope dominates and industrial capacity ranks first. For "was war avoidable," counterfactual dominates and the alliance structure and plans rank first.` },
-            { p: `So the ranking depends on the question, which means <b>a thesis must name its criterion</b>. "The most significant cause of the outbreak was X" and "the most significant cause of the war's scale was Y" are both defensible and are answers to different prompts. Read the prompt for which one it wants, and if it is ambiguous, say which you are answering. That single move is worth more marks than any additional fact in this unit.` },
+            { p: `Now for the evidence that argues back. The College Board gives Mexico a sentence of its own: its revolution "arose as a result of political crisis." In <span class="num">1910</span> President Porfirio D&iacute;az, who had held power for most of the years since <span class="num">1876</span>, jailed the man running against him, Francisco Madero, and declared himself the winner. Madero escaped and called for a revolt. D&iacute;az was gone by May <span class="num">1911</span>, but the fighting among the men who wanted to replace him went on for most of ten years.` },
+            { p: `It was a terrible war. Historians' estimates of the lives lost run from about half a million to about two million, and they include people who died of hunger and disease. It had foreign powers in it too. The United States sent forces to the port of Veracruz in <span class="num">1914</span>, and an army into the north to chase Pancho Villa in <span class="num">1916</span>. It never became a world war.` },
+            { p: `Why not? One good answer is that no two rival great powers were tied by promises to opposite sides. In the Balkans, Russia stood behind Serbia, and Germany stood behind Austria-Hungary. In Mexico there was one great power next door and no rival ready to fight it there.` },
             { note: {
-              kind: 'howknow',
-              label: 'How we know: historians argue by counterfactual whether they admit it or not',
-              html: `Counterfactual reasoning has a slightly disreputable reputation, as though it were speculation rather than history. In fact any claim that something was a cause contains one: to say the Depression contributed to the Nazi rise is to say that without it the rise would have been less likely, and there is no way to mean anything by "cause" that does not carry that implication. The methodological argument among historians is therefore not about whether to reason counterfactually but about how disciplined to be: how small the alteration, how short the chain, how carefully everything else is held. The rule that keeps it honest is to change one thing, keep the timeframe short, and prefer alternatives that were actually available to the people involved rather than ones we can imagine now.`
+              kind: 'misconception',
+              label: 'Common mistake to avoid',
+              html: `Do not treat a cause as a switch that is either on or off. "Old empires fell, so there was a world war" is too fast. Mexico's old order fell and there was none. A better sentence says what else had to be there: "Broken orders became world wars <em>only when</em> rival powers stepped into the space."`
             } }
+          ]
+        },
+        {
+          heading: 'The arrow that turns around',
+          blocks: [
+            { p: `World War I did not only grow out of broken empires. It broke more of them. Russia's tsar fell in <span class="num">1917</span>, with his army losing and his cities hungry, and communists took power before the year was over. Austria-Hungary broke into pieces in <span class="num">1918</span>. The Ottoman sultan's rule ended in <span class="num">1922</span>. A thing that was a cause in <span class="num">1913</span> was an effect by <span class="num">1922</span>. When you use this cause, say which side of the war you are standing on.` }
           ]
         }
       ],
       useThis: {
-        tool: `Naming the criterion before ranking. <em>The mechanism is that significance is not a property a cause has on its own but a relation to a question, so the counterfactual, timing and scope tests measure different things and can order the same causes differently, which means a ranking is only defensible once the thesis states which question it answers.</em>`,
-        limit: `The tests discipline a judgment rather than replacing it. Two historians applying the same test to the same evidence can still disagree, which is why the historiography of Topic 7.2 remains open.`,
-        comparison: `Against the <em>continuity and change</em> method in Topic 4.8: both chapters solve an apparent contradiction the same way, by specifying the level or the criterion. "Did the period transform the world economy" resolves once you separate connections from centers, and "which cause mattered most" resolves once you separate outbreak from scale.`
+        tool: `Use "only when." It lets you keep a cause and limit it in the same breath. <em>Broken orders helped cause global conflict only when a rival power was ready to use the opening.</em>`,
+        limit: `This section picks three cases that fit the question well. There were other revolutions and other falling dynasties. Two open doors and one that led nowhere cannot prove a rule.`,
+        comparison: `Compare Topic <span class="num">7.1</span>, which asks why these orders broke. Here the question is what their breaking did to everyone else.`
       },
       terms: [
-        ['Counterfactual test', 'Removing a cause and asking whether the outcome still follows, the test for whether something was necessary.'],
-        ['Timing test', 'Asking whether a cause explains when the event happened, which separates underlying causes from immediate ones.'],
-        ['Scope test', 'Asking whether a cause explains the size of the outcome, which is a different question from why it began.'],
-        ['Proximate and distal', 'Causes near to the event in time and causes far from it, which the timing test distinguishes.'],
-        ['Criterion of significance', 'The standard by which causes are ranked, which changes the ranking and which a thesis must state.']
+        ['Warlords', 'Generals who ruled their own regions of China after 1916.'],
+        ['Mexican Revolution', 'About ten years of fighting that began with a political crisis in 1910.'],
+        ['Porfirio D&iacute;az', 'The president who held power in Mexico for most of the years from 1876 to 1911.'],
+        ['Manchuria', 'The northeast of China, taken by Japan\'s army in 1931.']
       ]
     },
 
     // ── 03 ────────────────────────────────────────────────────────────────────
     {
-      id: 'comparison',
+      id: 'summer',
       num: '03',
-      accent: 'iron',
-      name: 'The Two Wars Compared',
-      navLabel: 'The comparison',
-      dates: '1914 and 1939 &nbsp;·&nbsp; Shared and distinct',
-      thesis: `The criteria ask what the two causal chains shared and what was distinct about each. The sharpest finding is structural rather than factual, and it is that these two wars are different KINDS of event, which is why the same explanatory framework fits them so unevenly.`,
+      accent: 'sage',
+      name: 'The Summer of 1914',
+      navLabel: 'Summer of 1914',
+      dates: '1905 to 1914 &nbsp;·&nbsp; Morocco, Sarajevo and the capitals of Europe',
+      thesis: `Pressure had been building in Europe for years, and for years it had been handled. What was different in <span class="num">1914</span> was not only the pressure. It was what leaders decided to do.`,
       parts: [
         {
-          heading: 'What they shared',
+          heading: 'Pressure that did not explode',
           blocks: [
-            { p: `<b>Industrial capacity convertible into military power</b>, which made both wars long and enormously destructive once they began, and which is the unit's spine.` },
-            { p: `<b>Great-power competition for resources, markets and prestige</b>, running through the Scramble for Africa before the first war and through Japanese, Italian and German expansion before the second.` },
-            { p: `<b>Nationalism as a mobilizing force</b>, in both cases used deliberately by governments to sustain populations through costs they would not otherwise have borne.` },
-            { p: `<b>A failure of the mechanisms meant to contain crises</b>, though the failures differ: in <span class="num">1914</span> great-power diplomacy that had worked four times ran out of time, and in the <span class="num">1930</span>s an institution built to replace that diplomacy had no means of enforcement.` },
-            { p: `<b>And each war caused a substantial part of the next.</b> The settlement of the first supplied the grievance for the second, the collapse of four empires created the disputed borders and stateless minorities of the interwar years, and the war debt structure produced the fragility the Depression exploited.` }
+            { p: `In <span class="num">1905</span>, and again in <span class="num">1911</span>, Germany challenged France over Morocco. The second time it sent a gunboat to the port of Agadir. Newspapers talked of war. Both times the powers made a deal instead. In <span class="num">1911</span> Germany took a piece of French land in central Africa and let France have its way in most of Morocco.` },
+            { p: `That is useful evidence, because it cuts both ways. It shows that <span class="kt">competition for empire</span> really did push great powers toward a fight. It also shows that they could step back. Britain had even turned two old rivals into partners by settling colonial quarrels, with France in <span class="num">1904</span> and with Russia in <span class="num">1907</span>.` }
           ]
         },
         {
-          heading: 'What was distinct, and it is the important half',
+          heading: 'Five weeks of choices',
           blocks: [
-            { p: `<b>Intention.</b> This is the cleanest difference in the unit. <span class="num">1914</span> is a crisis that escalated: every capital made choices that raised the risk, several expected a short war, and historians still argue about the distribution of responsibility, which is exactly what you would expect of an event nobody fully controlled. <span class="num">1939</span> in Europe is a war one state prepared for over six years, in public, having published its intentions, and the historiographical argument is not about who wanted a war but about why the others did not stop it earlier.` },
-            { p: `<b>Speed.</b> Five weeks from Sarajevo to the invasion of Belgium, under a mobilization clock. Three and a half years from the Rhineland to Poland, and six from Hitler&rsquo;s appointment, with each step visible and answerable. That difference is why "could it have been prevented" is a hard question for the first war and a much easier one for the second.` },
-            { p: `<b>Ideology.</b> The first war was fought between states with broadly comparable political systems over position, security and territory. The second was fought against regimes with an explicit ideological program that included territorial conquest for living space and the destruction of populations, which is why the second war produced Topic 7.8 at the scale it did and the first did not, though the Armenian case shows the capacity was already present.` },
-            { p: `<b>Global scope from the start.</b> The first war was European-centered with global participation through empires and a Middle Eastern and African theater. The second had two origins, an Asian war from <span class="num">1931</span> and <span class="num">1937</span> and a European war from <span class="num">1939</span>, which merged in <span class="num">1941</span>. Getting that right changes how you date the war and is a detail that reliably distinguishes a strong answer.` },
-            { p: `<b>What the loser's experience taught.</b> One difference with enormous consequences: the first war ended in an armistice with German armies still abroad, which made the stab-in-the-back myth possible, and the second ended in total defeat, occupation and the dismantling of the regime, which made an equivalent myth much harder to sustain. The settlements after <span class="num">1945</span>, reconstruction aid, integration of the defeated states into alliances, and permanent occupation forces, look the way they do partly because the makers had read Topic 7.6.` }
-          ]
-        }
-      ],
-      useThis: {
-        tool: `Distinguishing escalation from intention. <em>The mechanism is that some wars are produced by commitments, plans and timetables interacting faster than decision-makers can control, and others by a state deciding on war and preparing for it, and the two require different explanations, so a framework that fits one will misdescribe the other and the ranking of causes changes accordingly.</em>`,
-        limit: `The distinction is a spectrum rather than a binary. Austria-Hungary did intend a war with Serbia in <span class="num">1914</span>, and Britain and France did make choices in the <span class="num">1930</span>s, so state which actor you mean.`,
-        comparison: `Against <em>Unit 8</em>: the Cold War is the case where the mechanisms of both wars were present, hostile blocs, an arms race, ideology and proxy conflicts, and a general war did not occur. That is the ultimate control case for this unit's causes, and asking why it did not happen is the best possible bridge into the next unit.`
-      },
-      terms: [
-        ['Escalation war', 'A conflict produced by interacting commitments and plans outrunning control, the standard reading of 1914.'],
-        ['War of intention', 'A conflict one state decides on and prepares for over years, the standard reading of Germany in 1939.'],
-        ['Twenty-year truce', 'The description of 1919 to 1939 as an interval rather than a peace, defensible as an argument and not as an assumption.'],
-        ['Merged origins', 'The fact that the Second World War began in Asia in 1931 and 1937 and in Europe in 1939 and combined in 1941.'],
-        ['Total defeat', 'The 1945 outcome of occupation and regime dismantling, which foreclosed the betrayal myth that 1918 had made available.']
-      ]
-    },
-
-    // ── 04 ────────────────────────────────────────────────────────────────────
-    {
-      id: 'writing',
-      num: '04',
-      accent: 'oxide',
-      name: 'Writing the Claim',
-      navLabel: 'The writing',
-      dates: 'The skill &nbsp;·&nbsp; Sentence level',
-      thesis: `The criteria ask for a defensible claim that ranks causes using weighing language and evidence from at least three topics. This section is that sentence, built in front of you, because the difference between a strong and an average answer in this unit is almost entirely at the level of the sentence.`,
-      parts: [
-        {
-          heading: 'The vocabulary the criteria name',
-          blocks: [
-            { p: `Weighing language does the work a list cannot, and these are the phrases to have ready. <b>"The most significant cause was X, because..."</b> commits and then justifies. <b>"X was the underlying cause and Y the immediate trigger"</b> sorts by the timing test. <b>"X was a necessary condition, though not a sufficient one"</b> is the single most useful construction in this unit and is exactly the Versailles finding. <b>"X mattered more than Y because..."</b> is a direct comparison and must be followed by the criterion. <b>"While X is usually emphasized, Y better explains..."</b> signals that you know the standard answer and are departing from it deliberately.` },
-            { p: `And the phrases to avoid, because each one abandons the task. "There were many causes" concedes the question. "It was a combination of factors" is true of everything and therefore says nothing. "Equally important" is almost never defensible and usually means the ranking has not been done.` }
+            { p: `On <span class="num">28</span> June <span class="num">1914</span> a young Bosnian Serb, Gavrilo Princip, shot Archduke Franz Ferdinand, the heir to Austria-Hungary's throne, and his wife Sophie in Sarajevo. Austria-Hungary's leaders wanted to punish Serbia, but they feared Russia. So they asked Germany. On <span class="num">5</span> and <span class="num">6</span> July Germany answered in secret that its emperor would "faithfully stand by Austria-Hungary."` },
+            { p: `Each step after that was a decision. Austria-Hungary sent Serbia a list of demands. Serbia accepted most of them. Austria-Hungary declared war anyway, on <span class="num">28</span> July. Russia began to get its huge army ready. Germany declared war on Russia, then on France, and marched through Belgium to reach France quickly. Britain declared war on Germany on <span class="num">4</span> August.` },
+            { p: `Now look at what the <span class="kt">alliance</span> did. It had helped build the pressure for years. In five weeks it did a second job: it made a small war big. A cause can do both.` }
           ]
         },
         {
-          heading: 'A worked thesis',
+          heading: 'Who gets the blame?',
           blocks: [
-            { p: `Take the prompt: <em>Evaluate the relative significance of the causes of the Second World War in Europe.</em>` },
-            { p: `<b>Weak.</b> "There were many causes of World War II, including the Treaty of Versailles, the Great Depression, appeasement, and Hitler's aggression." That is a list, it ranks nothing, and it could have been written before reading the unit.` },
-            { p: `<b>Strong.</b> "The Treaty of Versailles was a necessary condition for the Second World War in Europe but not a sufficient one, since the Nazi Party remained marginal in <span class="num">1928</span> when the treaty was fully in force; the Great Depression was the decisive cause, because it supplied the mass constituency and the elite panic without which a party polling in single figures could not have been handed power in <span class="num">1933</span>; and appeasement is better understood as a cause of the war's timing and shape than of its occurrence, since it determined that the war began in <span class="num">1939</span> over Poland rather than in <span class="num">1936</span> over the Rhineland."` },
-            { p: `Look at what that sentence does. It ranks three causes. It uses necessary and sufficient correctly. It supplies evidence from Topics 7.6 and 7.4. It applies the timing test explicitly to appeasement. It names a criterion for each judgment. And it is arguable, which is the point: a grader can disagree with it, and that is what makes it a thesis rather than a summary.` },
-            { p: `Now note what a different question does to it. Asked instead why the war was so destructive, the ranking inverts entirely and industrial capacity from Topics 7.3 and 7.7 goes first, with the political causes explaining only why the fighting started. Same unit, same evidence, different criterion, different answer, and both defensible.` },
+            { p: `Historians have argued about this for more than a hundred years. In <span class="num">1961</span> a German historian, Fritz Fischer, argued that Germany's leaders were ready to risk a great war because they wanted more power. Many Germans were furious. In <span class="num">2012</span> Christopher Clark published <em>The Sleepwalkers</em>, which spreads the blame across several capitals. Other historians, Annika Mombauer among them, answered that the leaders of Germany and Austria-Hungary still carry the largest share, because they chose to risk a war.` },
+            { p: `Some people looked somewhere else entirely. In May <span class="num">1915</span> the Black American historian W. E. B. Du Bois wrote that "Africa is a prime cause of this terrible overturning of civilization." The Balkans, he said, were "convenient for occasions," but the "real prize" was the wealth and the workers of colonized lands. He was ranking causes, in the middle of the war, and he put competition for empire on top. (His words are the Primary Source for this topic.)` },
             { note: {
-              kind: 'misconception',
-              label: 'Common mistake to avoid',
-              html: `Do not hedge a ranking in order to seem balanced. "All of these causes were important in their own way" reads as fairness and functions as a refusal to answer, and it scores as one. The exam is asking you to make a judgment and defend it, which means the strong move is to commit, give the criterion, and then acknowledge the best counterargument specifically: "the strongest objection to ranking the Depression first is that it does not explain why Germany rather than the equally affected United States turned to dictatorship, which is why the Versailles grievance and the weakness of Weimar's institutions have to remain in the account." That is balance with a spine, and it is what the highest marks are for.`
+              kind: 'context',
+              label: 'How we know: one question, several answers',
+              html: `Fischer, Clark, Mombauer and Du Bois disagree about the answer. They agree about the question. None of them says that a single gunshot explains the war. Each of them weighs one cause against others, and each has to deal with the evidence that does not fit.`
             } }
           ]
         }
       ],
       useThis: {
-        tool: `Commit, criterion, counterargument. <em>The mechanism is that a ranking asserted without a standard cannot be assessed and a ranking hedged into balance has not been made, so the structure that scores is to state the ranking, name the test that produced it, and then meet the strongest objection specifically, which demonstrates that the judgment survived contact with the alternative rather than avoiding it.</em>`,
-        limit: `Structure does not substitute for knowing things. Every step needs an evidence anchor from a named topic, and a well-shaped sentence with nothing in it is transparent.`,
-        comparison: `Against <em>Topic 4.8's</em> worked line, "connections transformed and centers unchanged": the same move at the same point in a different unit. Both compress an entire unit into one arguable sentence, and both do it by naming the distinction that makes the apparent contradiction disappear.`
+        tool: `Separate the occasion from the cause. The murder in Sarajevo is the <em>occasion</em>: it explains why the war came in the summer of <span class="num">1914</span>. It does not explain why a crisis in the Balkans pulled in Britain, or why soldiers from India were fighting in France by the autumn.`,
+        limit: `The sentences about Fischer, Clark and Mombauer squeeze long books into a line each. If you use a historian in an answer, use the argument, not the name alone.`,
+        comparison: `Compare Topic <span class="num">7.2</span>, which follows the same five weeks step by step.`
       },
       terms: [
-        ['Weighing language', 'The vocabulary of relative significance, most significant, underlying, immediate, necessary, more than, which ranking requires.'],
-        ['Defensible claim', 'A judgment a reader could disagree with, supported by criterion and evidence, as distinct from a summary nobody would contest.'],
-        ['Necessary but not sufficient', 'The construction that fits Versailles exactly and is the most useful phrase in this unit.'],
-        ['Counterargument', 'The strongest specific objection to your ranking, named and answered, which is what separates the top band from the one below.'],
-        ['False balance', 'Declining to rank in order to appear fair, which reads as judgment avoided and scores accordingly.']
+        ['Competition for empire', 'Rivalry between countries that all want land and power in other parts of the world.'],
+        ['Alliance', 'A promise between countries to help each other in a war.'],
+        ['Blank check', 'A nickname for Germany\'s promise of July 1914 to stand by Austria-Hungary.'],
+        ['W. E. B. Du Bois', 'A Black American historian who wrote about the war and empire in 1915.'],
+        ['Fritz Fischer', 'A German historian who put most of the blame for 1914 on Germany\'s leaders.'],
+        ['Christopher Clark', 'A historian who spreads the blame for 1914 across several capitals.']
+      ]
+    },
+
+    // ── 04 ────────────────────────────────────────────────────────────────────
+    {
+      id: 'elections',
+      num: '04',
+      accent: 'slate',
+      name: 'Two Elections',
+      navLabel: 'Two elections',
+      dates: '1919 to 1939 &nbsp;·&nbsp; Germany, Italy, Japan',
+      thesis: `Two election results, four years apart, are the best evidence in this unit for how causes work together. One cause made people angry. Another made them desperate. Then a government chose war.`,
+      parts: [
+        {
+          heading: 'What the treaty said, and what it did not',
+          blocks: [
+            { p: `The <span class="kt">Treaty of Versailles</span> of <span class="num">1919</span> took about <span class="num">13</span> percent of Germany's land in Europe, all its colonies and most of its army. Article <span class="num">231</span> said that Germany accepted "the responsibility of Germany and her allies" for the damage of the war. It does not use the word "guilt," and it does not say Germany alone. Many Germans heard both.` },
+            { p: `The peace was weak from the other side too. The winners did not act together to enforce it. When Hitler broke the treaty in <span class="num">1935</span> by building a large army, and again in <span class="num">1936</span> by sending troops into the Rhineland, near the French border, nobody used force to stop him.` }
+          ]
+        },
+        {
+          heading: '1928 and 1932',
+          blocks: [
+            { p: `If anger at the treaty had been enough, the Nazis should have been winning elections in the <span class="num">1920s</span>. They were not. In May <span class="num">1928</span>, nine years after the treaty, they won <span class="num">2.6</span> percent of the vote.` },
+            { p: `Then came the <span class="kt">Great Depression</span>. By <span class="num">1932</span> about six million Germans were registered as out of work. In July of that year the Nazis won about <span class="num">37</span> percent, more than any other party but not a majority. In January <span class="num">1933</span> Germany's president made Hitler chancellor, the head of the government, on the advice of politicians who thought they could control him.` },
+            { p: `Follow the jobs. The treaty left dry wood. The Depression opened the door. Even then, no election put Hitler in power by itself. A few men made a choice.` }
+          ]
+        },
+        {
+          heading: 'Governments that wanted a war',
+          blocks: [
+            { p: `On <span class="num">5</span> November <span class="num">1937</span> Hitler met the heads of his armed forces in private. A record of the meeting has him say: "Germany's problem can be solved only by the use of force." The problem, as he saw it, was that Germany needed more land. Two years later he invaded Poland.` },
+            { p: `He was not alone. Japan's army had taken Manchuria in <span class="num">1931</span>, and in July <span class="num">1937</span> Japan began a full war against China. Italy had invaded Ethiopia in <span class="num">1935</span>. None of these was a reply to an attack. This is why the College Board lists the causes of World War II and then adds "especially" the rise to power of <span class="kt">fascist</span> and totalitarian governments.` },
+            { note: {
+              kind: 'context',
+              label: 'How we know: a plan, or chances taken?',
+              html: `Historians have argued about Hitler as well. In <span class="num">1961</span> A. J. P. Taylor said that Hitler had no firm plan and mostly grabbed chances that others gave him. Hugh Trevor-Roper answered that Hitler had said what he wanted for years and meant it. The record of <span class="num">5</span> November was written up five days later by an officer, Friedrich Hossbach, from his notes, so both sides have used it. Notice that Taylor's side puts more weight on the open door, and Trevor-Roper's puts more on the choice.`
+            } }
+          ]
+        }
+      ],
+      useThis: {
+        tool: `Look for the "before" number. "The Nazis won <span class="num">37</span> percent" is a fact. "The Nazis went from <span class="num">2.6</span> to <span class="num">37</span> percent, and in between came the Depression" is an argument about cause.`,
+        limit: `Two numbers show that the vote changed after the Depression began. They do not tell you why any one person voted. And they are about Germany: they cannot explain what Japan did in <span class="num">1931</span>.`,
+        comparison: `Compare the leaders of <span class="num">1914</span> in Section <span class="num">03</span>. They took risks that led to a great war. In the <span class="num">1930s</span> some governments set out to take land by force. Is that a difference in the size of the cause, or in the kind?`
+      },
+      terms: [
+        ['Treaty of Versailles', 'The 1919 peace treaty between Germany and the countries that had fought it.'],
+        ['Article 231', 'The part of the treaty that spoke of the responsibility of Germany and her allies.'],
+        ['Great Depression', 'The worldwide economic collapse that began in 1929.'],
+        ['Fascist', 'Belonging to a movement that puts the nation and its leader above all rights, and uses violence.'],
+        ['Extremist government', 'A government that will use any means, violence included, to force its idea of how a country should be.']
+      ]
+    },
+
+    // ── 05 ────────────────────────────────────────────────────────────────────
+    {
+      id: 'science',
+      num: '05',
+      accent: 'plum',
+      name: 'Bread and Bombs',
+      navLabel: 'Science',
+      dates: '1903 to 1945 &nbsp;·&nbsp; Germany, Britain, the United States',
+      thesis: `The College Board's sentence about science lists communication, transportation, industry, agriculture and medicine. It names no weapon. The honest thing to do is to look at one invention and follow it both ways.`,
+      parts: [
+        {
+          heading: 'Out of the air',
+          blocks: [
+            { p: `Plants need nitrogen. The air is mostly nitrogen, but plants cannot use it in that form. Before World War I farmers in Europe added nitrogen to their fields with minerals shipped from the deserts of Chile. In the early <span class="num">1900s</span> a German chemist, Fritz Haber, found a way to join nitrogen from the air with hydrogen to make <span class="kt">ammonia</span>. An engineer, Carl Bosch, worked out how to do it in a factory, in steel tubes that could stand enormous pressure. Production began at Oppau, in Germany, in <span class="num">1913</span>.` },
+            { p: `Ammonia makes fertilizer. Scientists estimate that fertilizer made this way now helps feed about half the people alive. By that measure it is one of the most important inventions of the century.` },
+            { p: `Ammonia can also be turned into the chemicals that go into explosives. When the war began, Britain's navy cut Germany off from Chile. Germany's factories turned to nitrogen from the air. At first another method mattered more, but ammonia from Oppau, and later from a second great works, helped to keep the shells coming.` },
+            { p: `Haber's own life shows both sides. He led Germany's work on poison gas, and he was given the Nobel Prize in Chemistry for <span class="num">1918</span> for making ammonia. In <span class="num">1933</span> the Nazi government ordered the Jewish scientists at his institute dismissed. Haber, who had been born Jewish, resigned and left the country. He died the next year.` }
+          ]
+        },
+        {
+          heading: 'A mold and an atom',
+          blocks: [
+            { p: `In <span class="num">1928</span> Alexander Fleming, a scientist in London, noticed that a mold had killed the bacteria on one of his plates. He could not turn it into a medicine. A team at Oxford did that during World War II, American factories learned to make it in huge amounts, and by <span class="num">1944</span> <span class="kt">penicillin</span> was saving wounded soldiers. War had not made the discovery, but it hurried the medicine along.` },
+            { p: `In December <span class="num">1938</span> two chemists in Berlin, Otto Hahn and Fritz Strassmann, split the uranium atom. Lise Meitner, a physicist from a Jewish family who had worked with Hahn and had fled the Nazis that summer, explained with her nephew Otto Frisch what had happened. They called it <span class="kt">fission</span>. In August <span class="num">1939</span> Albert Einstein signed a letter warning the American president that it could lead to a new kind of bomb. On <span class="num">6</span> August <span class="num">1945</span> one such bomb destroyed most of the city of Hiroshima.` }
+          ]
+        },
+        {
+          heading: 'So what job did it do?',
+          blocks: [
+            { p: `Not one of these discoveries picked an enemy. Take away ammonia, and it is hard to see why the war of <span class="num">1914</span> would not have started. It might not have lasted as long. The strongest claim for science is that it <b>made the wars bigger</b> and deadlier.` },
+            { p: `There is evidence that argues back. Before <span class="num">1914</span> Britain and Germany raced to build a new kind of battleship, the dreadnought. Each new ship made the other side more afraid. In that case technology helped to build the pressure as well.` },
+            { note: {
+              kind: 'misconception',
+              label: 'Common mistake to avoid',
+              html: `Do not write that "technology caused" a war unless you can finish the sentence: caused it <em>how</em>? Say what people did with it. Tools have uses. People have reasons.`
+            } }
+          ]
+        }
+      ],
+      useThis: {
+        tool: `Ask what a cause <em>could not</em> do. Science could not choose an enemy. Knowing the limit of a cause helps you give it the right job.`,
+        limit: `Historians do not agree on how much longer Germany could fight because of ammonia. "Helped" is safe. "Kept Germany in the war" says more than the evidence can carry.`,
+        comparison: `Compare the total war factories of Topics <span class="num">7.3</span> and <span class="num">7.7</span>. There, too, the machines did not decide to fight. They decided how much fighting was possible.`
+      },
+      terms: [
+        ['Ammonia', 'A chemical that can be made into fertilizer or into explosives.'],
+        ['Fertilizer', 'Plant food added to soil so that crops grow better.'],
+        ['Penicillin', 'A medicine made from a mold that kills many kinds of bacteria.'],
+        ['Fission', 'Splitting the center of an atom, which releases huge energy.'],
+        ['Dreadnought', 'A fast, heavily armed kind of battleship first launched in 1906.']
+      ]
+    },
+
+    // ── 06 ────────────────────────────────────────────────────────────────────
+    {
+      id: 'weighing',
+      num: '06',
+      accent: 'gold',
+      name: 'Weighing Without Fooling Yourself',
+      navLabel: 'Weighing',
+      dates: '1900 to the present',
+      thesis: `The learning objective asks for the <em>relative</em> significance of causes. That one word turns a list into an argument. Three tests help, and each one can trick you.`,
+      parts: [
+        {
+          heading: 'The first two tests: was it there?',
+          blocks: [
+            { p: `Checking whether a cause was there before each war is the easy part, because evidence can settle it. The Depression began in <span class="num">1929</span>, so it cannot have caused a war that began in <span class="num">1914</span>.` },
+            { p: `Here is the trick. "It was there both times" sounds like a winning argument, and it is only a good start. Something can be there both times and matter little. Something can be there only once and matter enormously. If you argue that the Depression was the most significant cause of World War II, you have not failed the test. You have made a smaller claim, and you should say so.` }
+          ]
+        },
+        {
+          heading: 'The third test: take it away',
+          blocks: [
+            { p: `Historians call this a <span class="kt">counterfactual</span>: a question about what might have happened if one thing had been different. Nobody can check the answer. It is still worth asking, because it makes you say what a cause was actually doing.` },
+            { p: `The rule is to change one thing and keep everything else. If you take away competition for empire, you still have Serbs who want one country for South Slavs, and an Austria-Hungary that fears them. If you take away the leaders who chose war, you still have the pressure. Which world looks more peaceful to you? Whatever you answer, write <em>might</em> or <em>probably</em>, and say what evidence your answer rests on.` }
+          ]
+        },
+        {
+          heading: 'Causes that lean on each other',
+          blocks: [
+            { p: `Go back to the clearing. The first war broke old empires and left a peace that many Germans hated. The Depression gave that hatred votes. A government that wanted war used the votes, and later the army. Pull out any one of those and the car might have stayed in its museum.` },
+            { p: `So why rank them at all? Because "everything mattered" is not an answer. The College Board's own sentence on this unit says that peoples and states "challenged the existing political and social order in varying ways, leading to unprecedented worldwide conflicts." In <em>varying</em> ways: some of those challenges stayed at home, and some set the world on fire. Your job is to say which causes made the difference, and to give the other side its best evidence before you answer it.` },
+            { p: `The second war weakened Britain, France and the Netherlands so badly that they could not hold most of their overseas empires for long. The College Board says that by the end of the century "both land-based and maritime empires gave way to new states." It also left two allies, the United States and the Soviet Union, stronger than anyone else. Unit <span class="num">8</span> begins there. Take your list of causes with you.` }
+          ]
+        }
+      ],
+      useThis: {
+        tool: `Three verbs. <b>Corroborate</b>: bring more evidence that agrees, from another place or another war. <b>Qualify</b>: admit what argues back, and limit the claim. <b>Modify</b>: rewrite the claim so that it fits both. Do them in that order.`,
+        limit: `The four jobs and the three tests are tools made for this class. They help you think. Historians use many other ways to sort causes, and you may find a better one.`,
+        comparison: `Compare Topic <span class="num">6.8</span>, where you measured effects by how many people they reached, how long they lasted and how deep they went. Why would those yardsticks not work as well for causes?`
+      },
+      terms: [
+        ['Relative significance', 'How much one cause mattered compared with the others.'],
+        ['Counterfactual', 'A question about what might have happened if one thing had been different.'],
+        ['Corroborate', 'Find more evidence that agrees with a claim.'],
+        ['Qualify', 'Admit the evidence that argues back, and limit the claim.'],
+        ['Modify', 'Rewrite a claim so that it fits all the evidence.']
       ]
     }
   ],
 
   closing: {
-    heading: 'Building an Answer That Scores',
-    navLabel: 'Building a comparison',
-    intro: `Each card is a full argument: the claim, the specific evidence, and the reason. The last one closes the unit, and it is the sentence to walk into an exam with.`,
+    heading: 'The Case for Four Causes',
+    navLabel: 'The case for each',
+    intro: `Each card is a case file, not an answer: the best evidence for one cause, and the best evidence against it. Class argued for competition for empire, so it is not here. Pick a card, build a claim in your own words, and answer the other side.`,
     pairs: [
-      {
-        category: 'Method',
-        title: 'Three tests, and they are supposed to disagree',
-        body: `The counterfactual test removes a cause and asks whether the outcome still follows: remove Sarajevo and something like a European war probably still happens, which is why the assassination is a trigger; remove the Depression and leave Versailles, and the 1928 election says the Nazis stay marginal, which is why the Depression looks necessary. The timing test asks whether a cause explains when: imperial rivalry from the 1880s cannot explain August 1914, and the blank cheque and mobilization timetables can. The scope test asks whether it explains the size: Balkan nationalism explains a war with Serbia, and industrial capacity explains four years and the casualty figures. Different tests rank the same causes differently, so a thesis must name its criterion.`
-      },
-      {
-        category: 'Comparison',
-        title: 'One war escalated and the other was prepared for in public',
-        body: `They shared industrial capacity convertible into military power, great-power competition for resources and prestige, nationalism used deliberately to sustain populations, and a failure of crisis-containment machinery. What is distinct matters more. 1914 took five weeks from an assassination to the invasion of Belgium under a mobilization clock, with several capitals expecting a short war and historians still arguing about responsibility, which is what an event nobody fully controlled looks like. 1939 in Europe followed six years of visible preparation by a state that had published its intentions, so the open question is not who wanted war but why the others did not act earlier. Add that the Asian war began in 1931 and 1937 and merged with the European one in 1941.`
-      },
-      {
-        category: 'Sentence craft',
-        title: 'Necessary but not sufficient is the phrase this unit was built for',
-        body: `Versailles was a necessary condition for the war in Europe and not a sufficient one, and the evidence is the control case: in the May 1928 Reichstag election, with the treaty fully in force and the grievance developed and rehearsed since 1920, the Nazi Party won a very small share of the vote. The Depression supplied what was missing, a mass constituency and the elite panic that produced the January 1933 appointment. Appeasement then belongs to timing rather than occurrence, determining that the war came in 1939 over Poland rather than in 1936 over the Rhineland. That is three causes ranked, with a criterion for each and evidence from Topics 7.4 and 7.6, and it is arguable, which is what makes it a thesis.`
-      },
-      {
-        category: 'The unit',
-        title: 'Capacity is the thread, and it runs from the mine to the camp',
-        body: `Industrial and bureaucratic capacity connects every topic in Unit 7. It broke three empires that could not fund industrial armies from agrarian revenue in 7.1. It made war unendable by battle, so whole societies were mobilized and became targets, in 7.3. It let states run economies, which they kept doing after 1918 and had to in the 1930s, in 7.4. It decided the second war through production rather than generalship in 7.7, and it revealed that regimes claiming total control mobilized less fully than democracies that could ask consent. And in 7.8 the same censuses, railways and chains of command were turned inward on populations already within reach. Naming capacity as the thread is the strongest ranking argument this unit offers.`
-      }
+      { category: 'Argumentation (6.D)', title: 'Governments that chose war', body: `<b>For:</b> pressure does not sign orders. In <span class="num">1914</span> and in the <span class="num">1930s</span> people with power decided to fight, and Hitler said in private that only force would do. <b>Against:</b> why did those governments have the power, and the support, to choose? In Germany, look at <span class="num">1928</span> and <span class="num">1932</span>.` },
+      { category: 'Argumentation (6.D)', title: 'Nationalism', body: `<b>For:</b> it was there both times. Serb nationalism alarmed Austria-Hungary before <span class="num">1914</span>, and extreme nationalism drove Germany, Italy and Japan in the <span class="num">1930s</span>. <b>Against:</b> nationalism was strong in many countries that did not start a war. What else had to be there?` },
+      { category: 'Argumentation (6.D)', title: 'The weak peace and hard times', body: `<b>For:</b> it is hard to see how Hitler reaches power without them. The Nazi vote went from <span class="num">2.6</span> to <span class="num">37</span> percent after the Depression began. <b>Against:</b> they came after <span class="num">1918</span>, so they cannot explain the first war, and they do not explain Japan's army in Manchuria very well.` },
+      { category: 'Argumentation (6.D)', title: 'Old orders breaking', body: `<b>For:</b> a falling empire opened a door before both wars, in the Balkans and in China. <b>Against:</b> Mexico's old order fell too, and no world war followed. And some of the empires fell because of the war, not before it.` }
     ]
   }
 };

@@ -168,7 +168,7 @@
     { id: 'checkpoint1', label: 'Module 06', title: 'Checkpoint 1', desc: lesson.checkpoints[0].cardDesc, img: lesson.stableImages.checkpoint1, render: function() { return renderCheckpoint(lesson.checkpoints[0], 'checkpoint-one-response'); } },
     { id: 'evidence', label: 'Module 07', title: 'Evidence Lab', desc: 'Six causes, six real sources. Build a claim and test it.', img: lesson.stableImages.evidence, render: function() { return renderEvidence(); } },
     { id: 'source', label: 'Module 08', title: 'Primary Source', desc: 'W. E. B. Du Bois ranks the causes of World War I in 1915.', img: lesson.stableImages.source, render: function() { return renderPrimarySource(); } },
-    { id: 'causationmatrix', label: 'Module 09', title: 'Causation Matrix', desc: 'Rank six causes in one chart, then change the question.', img: lesson.stableImages.causationMatrix, render: function() { return window.renderCausationMatrix(); } },
+    { id: 'matrix', label: 'Module 09', title: 'Causation Matrix', desc: 'Rank six causes in one chart, then change the question.', img: lesson.stableImages.causationMatrix, render: function() { return window.renderCausationMatrix(); } },
     { id: 'checkpoint2', label: 'Module 10', title: 'Checkpoint 2', desc: lesson.checkpoints[1].cardDesc, img: lesson.stableImages.checkpoint2, render: function() { return renderCheckpoint(lesson.checkpoints[1], 'checkpoint-two-response'); } }
   ];
 
@@ -223,11 +223,12 @@
     {
       title: 'What Hitler said in private, 1937',
       label: 'Record of a secret meeting · Berlin, 5 November 1937 · quoted',
-      alt: 'One passage from the record of a meeting: “Germany\'s problem can be solved only by the use of force, and this is never without attendant risk.”',
+      alt: 'Two passages from the record of a meeting. First: “... expansion can only be carried out by breaking down resistance and taking risks ...” Second: “Germany\'s problem can be solved only by the use of force, and this is never without attendant risk.”',
       sourceText: [
+        '"... expansion can only be carried out by breaking down resistance and taking risks ..."',
         '"Germany\'s problem can be solved only by the use of force, and this is never without attendant risk."'
       ],
-      caption: 'Hitler was speaking to the heads of his army, navy and air force, his war minister and his foreign minister. The "problem" was his wish for more land. "Attendant risk" means the danger that comes with it. An officer, Colonel Friedrich Hossbach, wrote the record from his notes five days later. German History in Documents and Images.',
+      caption: 'Hitler was speaking to the heads of his army, navy and air force, his war minister and his foreign minister. "Expansion" means taking more land, and that was the "problem" he wanted to solve. "Attendant risk" means the danger that comes with it. An officer, Colonel Friedrich Hossbach, wrote the record from his notes five days later. German History in Documents and Images.',
       prompt: 'NOTICE the word "only." NOTICE also who wrote this down, and when. INFER what this shows about the job this government did in bringing on World War II. Historians argue about whether this was a real plan or big talk. Which later events would help you decide?'
     },
     {
