@@ -19,151 +19,217 @@ module.exports = {
     "topicLabel": "8.1 - Setting the Stage for the Cold War and Decolonization",
     "sourceFile": "first-and-10-topic-8-1-cold-war-stage.html",
     "unitDir": "unit-8",
-    "docTitle": "BeHistorical — Module 02 | First &amp; 10 | Topic 8.1 Setting the Stage",
+    "docTitle": "BeHistorical — Module 02 | First &amp; 10 | Topic 8.1 Setting the Stage for the Cold War and Decolonization",
     "moduleBadge": "Module 02",
     "moduleName": "First &amp; 10 Reading",
     "readingEyebrow": "First &amp; 10 Reading",
     "supportHeadings": {
-      "before": "Before You Read",
-      "target": "Reading Target"
+      "before": "The Story to Hold Onto",
+      "target": "Question for Today"
     },
     "showFooter": true,
-    "showFooterNote": true,
+    "showFooterNote": false,
     "headerSubtitle": "Topic 8.1, Setting the Stage for the Cold War and Decolonization &nbsp;|&nbsp; AP World History: Modern",
-    "titleHtml": "Setting the <em>Stage</em>",
-    "deck": "How unfulfilled promises after World War I, the economic ruin of European empires after World War II, and the rise of two rival superpowers created the conditions for both decolonization and the Cold War after 1945.",
+    "titleHtml": "One Day, Two <em>Ceremonies</em>",
+    "deck": "On 2 September 1945 the Second World War ended on the deck of a ship. The same day, in a city more than 2,000 miles away, a new country announced that it was free. This is the story of the world those two ceremonies came from, and of the struggle that began in it.",
     "skillTags": [
-      "Causation",
-      "Contextualization",
       "Continuity & Change",
-      "Argumentation"
+      "Contextualization"
     ],
     "supportCards": {
-      "beforeYouRead": "Track two things as you read: (1) a promise that was made but not kept after WWI, and (2) one way that WWII changed who held power in the world. Strong historians notice both the gap between rhetoric and reality and the material conditions that shift power.",
-      "readingTarget": "By the end, you should be able to explain how unfulfilled post-WWI promises, WWII's economic cost for European empires, and the rise of the U.S. and Soviet Union together created the conditions for decolonization and Cold War rivalry after 1945."
+      "beforeYouRead": "<strong>The war moved the power &rarr; the old empires came out weaker &rarr; two allies came out stronger than anyone else &rarr; people in the colonies, let down once before, would not wait again.</strong>",
+      "readingTarget": "What kind of world did the Cold War begin in?"
     },
     "vocabulary": [
-      "Fourteen Points",
-      "Self-Determination",
-      "Mandate System",
-      "Indian National Congress",
-      "Gandhi",
-      "Nehru",
-      "Kwame Nkrumah",
-      "Pan-Africanism",
-      "Lend-Lease",
-      "Marshall Plan",
-      "NATO",
-      "Warsaw Pact",
-      "Superpower",
+      "Context",
       "Cold War",
-      "Decolonization"
+      "Self-Government",
+      "Atlantic Charter",
+      "Lend-Lease",
+      "Balance of Power",
+      "Superpower",
+      "Pan-African",
+      "Anti-Imperialist",
+      "Decolonization",
+      "Yalta Conference"
     ],
     "sections": [
       {
         "number": "1",
-        "label": "Contextualization",
-        "heading": "The Promise That Wasn't Kept: Self-Determination After WWI",
+        "label": "The Question",
+        "heading": "Two Ceremonies",
         "blocks": [
           {
             "type": "p",
-            "html": "When World War I ended in 1918, U.S. President Woodrow Wilson announced his <span class=\"kt\">Fourteen Points</span>, a framework for a just peace. Point Fourteen created the League of Nations. But scattered through Wilson's plan was an idea that electrified people from Egypt to India to West Africa: <span class=\"kt\">self-determination</span>. Peoples, Wilson suggested, should have the right to choose their own form of government. For colonized peoples who had supplied armies, labor, and resources to European powers throughout the war, this was more than an abstract principle. It felt like a promise."
+            "html": "On the morning of 2 September 1945, on the deck of the American battleship <em>Missouri</em> in Tokyo Bay, Japan signed its surrender. The Second World War was over."
           },
           {
             "type": "p",
-            "html": "The Paris Peace Conference of 1919 delivered something different. The Allied powers, Britain, France, Italy, Japan, and the United States, divided Germany's former colonies and the territories of the collapsed Ottoman Empire among themselves through the <span class=\"kt\">League of Nations Mandate System</span>. Britain gained control over Palestine, Iraq, and Tanganyika. France took Syria, Lebanon, and parts of West Africa. The Mandate System gave European powers formal authority over millions of people in Asia, Africa, and the Middle East, using the language of \"trusteeship\" and \"civilizing mission\" to dress up what was, in practice, an expansion of colonial control."
+            "html": "The same day, in Hanoi, in the French colony of Vietnam, a thin man stood in front of a huge crowd and read a declaration. It began, \"All men are created equal.\" Those words come from the American Declaration of Independence. The man, Ho Chi Minh, was using them to tell France that Vietnam was free."
           },
           {
             "type": "p",
-            "html": "Between the wars, nationalist movements organized across the colonized world. The <span class=\"kt\">Indian National Congress</span>, led by figures including Mohandas <span class=\"kt\">Gandhi</span> and Jawaharlal <span class=\"kt\">Nehru</span>, built a mass independence movement rooted in civil disobedience and noncooperation with British rule. Pan-African activists organized congresses demanding recognition of African peoples' political rights. Vietnamese nationalists agitated against French rule. In each case, European colonial governments responded with a combination of token concessions and repression. The movements were weakened, co-opted, or suppressed, but not destroyed."
+            "html": "One ceremony showed who was now strong. The other showed who was done waiting. Soon afterward the <span class=\"kt\">Cold War</span> began, the long struggle between the United States and the Soviet Union. To understand it, you need its <span class=\"kt\">context</span>: the bigger picture around an event."
           }
         ],
         "callout": {
           "label": "AP Thinking, Contextualization",
-          "raw": "<p>Before you can explain the Cold War or decolonization, you need to understand why 1945 felt so charged to people living in colonized countries. <strong>The gap between Wilson's self-determination rhetoric and the Mandate System's reality left a reservoir of grievance that World War II would turn into action.</strong> Contextualization for Topic 8.1 means tracing that connection: the interwar period is part of the context that made the post-1945 world.</p>"
+          "raw": "<p><strong>Zoom out.</strong> To give the context of an event, ask three questions. <em>What was already going on? What changed? What did that make possible?</em> Keep these three beside you as you read.</p>"
         }
       },
       {
         "number": "2",
-        "label": "Key Concept, KC-6.2.II",
-        "heading": "Empires Come Home to Collect: WWII and the Cost of Empire",
+        "label": "What Was Already Going On",
+        "heading": "A Promise With Small Print",
         "blocks": [
           {
             "type": "p",
-            "html": "World War II did not just kill soldiers. It exhausted economies. Britain entered the war as the center of the world's largest empire. It emerged in 1945 with debts it could not repay, a treasury that was nearly empty, and a military stretched across dozens of territories it could no longer afford to police. The United States had terminated <span class=\"kt\">Lend-Lease</span> aid to Britain in September 1945, weeks after the war ended, forcing Britain to negotiate a painful American loan whose terms required dismantling imperial trade preferences. The empire's fiscal foundation was gone."
+            "html": "People in the colonies had asked before. In 1919 a young Vietnamese man in Paris sent the peace conference a list of eight requests. A free press was one of them. The conference did nothing about it. He was the same man, under an earlier name. After the First World War most hopes for <span class=\"kt\">self-government</span>, people running their own affairs, were let down. The winners kept their colonies and took over new lands as mandates."
           },
           {
             "type": "p",
-            "html": "In this context, independence movements that had been suppressed for decades suddenly faced a weakened adversary. <strong>India</strong> was the first and most dramatic case. The <span class=\"kt\">Indian National Congress</span>, strengthened by decades of organizing, combined mass civil disobedience with political negotiations that the exhausted British government could not resist. In 1947, Britain announced it would transfer power, and Nehru became the first Prime Minister of an independent India. The partition of British India into India and Pakistan accompanied independence, producing one of the largest and most devastating mass migrations in human history."
+            "html": "Then came a second war, and a new promise. In August 1941 the American president, Franklin Roosevelt, and the British leader, Winston Churchill, agreed on the <span class=\"kt\">Atlantic Charter</span>. It said that they respected \"the right of all peoples to choose the form of government under which they will live.\""
           },
           {
             "type": "p",
-            "html": "<strong>Ghana</strong> followed a decade later, in 1957. Kwame <span class=\"kt\">Nkrumah</span>, a pan-Africanist who had studied in the United States and Britain, organized a mass independence movement in the Gold Coast that Britain could not suppress without the resources it no longer had. Ghana's independence under Nkrumah was the first moment of decolonization in sub-Saharan Africa, and it sent a signal across the continent. By the early 1960s, dozens of African nations would follow."
+            "html": "<em>All</em> peoples? A few weeks later Churchill told Parliament that they had been thinking mainly of the countries of Europe \"now under the Nazi yoke.\" The British Empire was \"quite a separate problem.\" In 1942 he was blunter: \"I have not become the King's First Minister in order to preside over the liquidation of the British Empire.\" To liquidate a business is to close it down."
           },
           {
             "type": "p",
-            "html": "The pattern was consistent: WWII had weakened European colonial powers, and independence movements that had been building for decades were now strong enough to succeed. The dissolution of empires and the restructuring of states across Asia and Africa, which the CED calls the result of increasing anti-imperialist sentiment, was the direct consequence of two intersecting forces: grievances that predated 1939, and a colonial system too exhausted after 1945 to hold on."
+            "html": "But people in the colonies had read the sentence too. In 1943 a Nigerian newspaper editor, Nnamdi Azikiwe, took a paper to London called \"The Atlantic Charter and British West Africa.\" The same year the African National Congress in South Africa went through the Charter point by point and wrote down what each one should mean for Africans."
           }
         ],
         "callout": {
-          "label": "AP Thinking, Causation",
-          "raw": "<p>Strong causation analysis identifies both immediate and underlying causes. <strong>The immediate cause of Indian independence in 1947 was British exhaustion after WWII. The underlying cause was decades of organizing by the Indian National Congress against a colonial system that had broken its own promise of self-determination.</strong> Both matter. AP questions on decolonization reward analysis that connects the short-term trigger (imperial exhaustion) to the long-term cause (anti-imperialist sentiment built since WWI).</p>"
+          "label": "AP Thinking, Continuity and Change",
+          "raw": "<p><strong>Same hope, two wars.</strong> The wish for self-government did not begin in 1945. It kept going from the first war to the second. Watch for what changes: how many people insist on it, and how strong the empires are when they do.</p>"
         }
       },
       {
         "number": "3",
-        "label": "Key Concept, KC-6.2.IV.C.i",
-        "heading": "Two Powers Standing: The Superpower Rivalry Emerges",
+        "label": "What the War Changed",
+        "heading": "The Old Empires Come Out Weaker",
         "blocks": [
           {
             "type": "p",
-            "html": "While European empires were exhausting themselves, the United States and the Soviet Union were growing stronger. The United States entered WWII as a powerful industrial economy and emerged from it transformed. American GDP nearly doubled during the war years as factories shifted from consumer goods to weapons, aircraft, and ships. By 1945, the United States held roughly half of the world's industrial output, controlled significant nuclear technology, and had military forces positioned across Europe, the Pacific, and beyond. The war had done to the U.S. economy what it had done to Britain's and France's economies in reverse: it made it stronger."
+            "html": "Three things had held the empires up: the idea that they could not be beaten, soldiers, and money. The war damaged all three."
           },
           {
             "type": "p",
-            "html": "The <span class=\"kt\">Soviet Union</span> paid a catastrophic human cost, an estimated 27 million deaths, but it also emerged transformed. Wartime industrialization had dramatically expanded Soviet industrial capacity, particularly in the Ural mountains and Siberia, far from German advance. The Red Army that defeated Nazi Germany was the largest land force in the world, and Soviet scientists would develop nuclear weapons by 1949. The Soviet Union emerged as the world's other superpower, holding an ideology, <span class=\"kt\">Marxism-Leninism</span>, that promised liberation to colonized and exploited peoples everywhere, making it an attractive alternative to the Western capitalist order for nationalist movements in Asia and Africa."
+            "html": "<strong>The idea.</strong> In February 1942 Japan captured Singapore, Britain's great base in Southeast Asia, and took tens of thousands of prisoners. Japan pushed the Dutch out of Indonesia too. Its own rule was harsh. But millions of people had now seen European rulers beaten by an Asian army."
           },
           {
             "type": "p",
-            "html": "The two powers had fundamentally different visions for the post-war world, and those visions immediately collided. The United States launched the <span class=\"kt\">Marshall Plan</span> in 1948, committing $13 billion in economic aid to rebuild Western Europe, and to anchor it within the American sphere of influence. The Soviet Union extended its control over Eastern Europe through communist governments installed in Poland, Czechoslovakia, Hungary, Romania, Bulgaria, and East Germany. These two blocs, one centered on Washington, one on Moscow, formalized into <span class=\"kt\">NATO</span> (1949) and the <span class=\"kt\">Warsaw Pact</span> (1955), military alliances that divided Europe and much of the world into rival camps."
+            "html": "<strong>The soldiers.</strong> About 2.5 million men served in the Indian Army. It was the largest volunteer army of the war. Many Indians asked why they should fight for the freedom of others and not have it themselves."
           },
           {
             "type": "p",
-            "html": "The <span class=\"kt\">Cold War</span> that resulted was not a single event. It was a structural condition, a state of continuous competition, ideological rivalry, proxy conflict, and arms buildup, that shaped global politics for the next four decades. Understanding it requires understanding where it came from: the technological and economic gains of the victorious nations after WWII had fundamentally shifted the global balance of power, creating two superpowers with rival ideologies and the capacity to act on them globally."
+            "html": "<strong>The money.</strong> Britain won the war and came out of it in debt. In August 1945 the United States stopped <span class=\"kt\">Lend-Lease</span>, the supplies it had been sending its allies. Britain had to borrow $3.75 billion from the Americans. It owed India more than a billion pounds as well, for goods and services India had supplied during the war. In July 1946 Britain began to ration bread, which it had never done while the fighting lasted. France, occupied for four years, had an economy about half its prewar size."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Continuity and Change",
+          "raw": "<p><strong>Winning is not the same as gaining.</strong> Britain was on the winning side, and it still had less power in 1945 than in 1939. When you write about change, say what changed <em>for whom</em>.</p>"
+        }
+      },
+      {
+        "number": "4",
+        "label": "What the War Changed",
+        "heading": "Two Allies Come Out on Top",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "The war wrecked much of Europe and Asia. It did not wreck the United States. No city on its mainland was bombed, and its factories worked day and night. By one historian's estimate the American economy grew by about 70 percent from 1939 to 1945. The war also paid for a rush of new technology: better radar, penicillin in huge amounts, early computers and the atomic bomb. In August 1945 no other country had that bomb."
+          },
+          {
+            "type": "p",
+            "html": "The Soviet Union's victory looked different. About 27 million of its people were dead, and thousands of its towns and villages were in ruins. Its economy as a whole was no bigger than before the war. But in 1941 it had moved more than 1,500 large factories east, out of Germany's reach, and built a giant arms industry there. In 1945 it had more than 11 million people in uniform, and its army held Berlin, Warsaw and Budapest. In 1949 it tested an atomic bomb of its own."
+          },
+          {
+            "type": "p",
+            "html": "Before the war several countries had counted as great powers. Now two stood far above the rest. This was a shift in the <span class=\"kt\">balance of power</span>, the way strength is shared out among countries. People began to call the two of them <span class=\"kt\">superpowers</span>."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Continuity and Change",
+          "raw": "<p><strong>Power is always compared.</strong> The Soviet Union was badly hurt, and it still rose, because Germany, Japan, France and Britain had fallen further. A balance can shift because one side gets heavier, or because the other side gets lighter. Here both happened.</p>"
+        }
+      },
+      {
+        "number": "5",
+        "label": "What Changed, What Kept Going",
+        "heading": "The Empires Try to Come Back",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "In 1945 about 750 million people, almost a third of everyone alive, lived in lands ruled by a colonial power. The empires did not plan to let them all go. The Dutch sent soldiers back to Indonesia, which had declared its independence in August 1945. The French went back to Vietnam, and by the end of 1946 they were at war there."
+          },
+          {
+            "type": "p",
+            "html": "This time the answer was different. In October 1945 delegates from Africa and the Caribbean met in Manchester, England, at a <span class=\"kt\">Pan-African</span> Congress. Pan-Africans believed that people of African descent everywhere shared one struggle. \"We are determined to be free,\" they wrote. <span class=\"kt\">Anti-imperialist</span> feeling, the refusal to live under someone else's empire, was growing across Asia and Africa."
+          },
+          {
+            "type": "p",
+            "html": "Between 1946 and 1949 the Philippines, India, Pakistan, Burma, Ceylon and Indonesia all became independent. Empires had begun to dissolve, and new states were taking their place. This is called <span class=\"kt\">decolonization</span>. It had only begun. In 1950 almost all of Africa was still ruled from Europe."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Continuity and Change",
+          "raw": "<p><strong>Both at once.</strong> Six new states is change. A continent of colonies in 1950 is continuity. A strong answer holds both, with a date for each.</p>"
+        }
+      },
+      {
+        "number": "6",
+        "label": "What That Made Possible",
+        "heading": "Two Days in February",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "Now watch the two stories meet. On 20 February 1947 the British government told Parliament that it would hand over power in India no later than June 1948. The next day a British diplomat in Washington brought the American government two notes. Britain had been paying to support the governments of Greece and Turkey, partly to keep out Soviet influence. Now it found it \"impossible to grant further financial assistance to Greece.\" Would the United States take over?"
+          },
+          {
+            "type": "p",
+            "html": "It would. On 12 March President Harry Truman asked Congress for the money. Britain, he said, had to begin \"reducing or liquidating its commitments in several parts of the world.\" That was Churchill's word, less than five years later. One power was stepping back, and another was stepping in."
+          },
+          {
+            "type": "p",
+            "html": "The only other country strong enough to object was the Soviet Union. The two allies had been partners because they shared an enemy, not because they trusted each other. The United States had refused even to recognize the Soviet government until 1933. At the <span class=\"kt\">Yalta Conference</span> in February 1945 their leaders and Churchill had promised the freed countries of Europe \"the right of all people to choose the form of government under which they will live.\" It was the Atlantic Charter's sentence again. In Eastern Europe, where the Soviet army stood, that promise was not kept either."
+          },
+          {
+            "type": "p",
+            "html": "So this was the world in which the Cold War began. The old empires were weaker. Two allies who did not trust each other were stronger than anyone else. And hundreds of millions of people were about to choose new governments, while both superpowers cared what they would choose. What did the two of them disagree about? That is Topic 8.2."
           }
         ],
         "callout": {
           "label": "AP Thinking, Contextualization",
-          "raw": "<p>The Cold War did not begin in 1947 or 1949. It had roots that reached back through WWII, the interwar period, and beyond. <strong>Explaining the historical context of the Cold War after 1945 means connecting at least two broader developments: the shift in the balance of power that WWII produced, and the unresolved tensions from the failure of post-WWI self-determination.</strong> Both sets of conditions mattered. The Cold War emerged in a world shaped by both.</p>"
+          "raw": "<p><strong>From list to context.</strong> A list says what else was happening. Context says how it <em>shaped</em> the event. Try this frame: \"The Cold War began in a world where ... This mattered because ...\"</p>"
         }
       }
     ],
-    "takeaway": "Three forces set the stage for the post-1945 world: (1) unfulfilled promises of self-determination after WWI created lasting anti-imperialist sentiment; (2) WWII exhausted Britain and France, weakening their ability to maintain colonial empires and accelerating decolonization; (3) WWII's technological and economic gains produced two rival superpowers, the U.S. and the Soviet Union, whose competition for global influence defined the Cold War. Decolonization and the Cold War were not separate stories. They happened simultaneously, shaped each other, and both grew from the same post-WWII moment.",
+    "takeaway": "The <strong>context</strong> of the Cold War is a world in which the Second World War had moved the power. The <strong>old empires</strong> came out weaker in money, soldiers and reputation. <strong>Two allies</strong> came out on top: the United States with a huge economy and new technology, and the Soviet Union with a huge army and terrible losses. People in the <strong>colonies</strong>, let down after the First World War, now insisted on governing themselves, and between 1946 and 1949 the first new states appeared. Some things kept going: empires tried to come back, almost all of Africa was still ruled from Europe in 1950, and the two allies had never fully trusted each other.",
     "checkBadge": "Check Your Thinking",
-    "checkTitle": "Three Questions, Supported Answers Only",
+    "checkTitle": "Three Questions, One Bigger Picture",
     "questions": [
       {
         "num": "01",
-        "skill": "Causation",
-        "text": "Explain how unfulfilled promises of self-determination after World War I contributed to anti-imperialist sentiment in the years following World War II. Use at least two specific examples from the reading.",
-        "placeholder": "The promises made after WWI were unfulfilled because..."
+        "skill": "Continuity & Change",
+        "text": "People in the colonies hoped for self-government after BOTH world wars. Explain ONE thing that stayed the same from 1919 to 1945, and ONE thing that was different the second time.",
+        "placeholder": "One thing that stayed the same was... One thing that was different was..."
       },
       {
         "num": "02",
-        "skill": "Causation",
-        "text": "Explain how World War II weakened European colonial powers and contributed to the dissolution of empires after 1945. Use at least two specific pieces of evidence (people, events, dates, or developments) from the reading.",
-        "placeholder": "World War II weakened European colonial powers because..."
+        "skill": "Continuity & Change",
+        "text": "Choose the United States, the Soviet Union or Britain. Explain how the Second World War changed that country's power. Use at least TWO details from the reading.",
+        "placeholder": "The war changed the power of ... One detail is... Another detail is..."
       },
       {
         "num": "03",
         "skill": "Contextualization",
-        "text": "How do the developments described in this reading help explain the historical context that made the Cold War possible after 1945? Connect at least two developments, one from decolonization and one from the shift in the global balance of power.",
-        "placeholder": "The historical context that made the Cold War possible includes..."
+        "text": "Zoom out from the Cold War. Describe ONE development from the reading that was part of the bigger picture, and explain why it mattered when the Cold War began.",
+        "placeholder": "The Cold War began in a world where... This mattered because..."
       }
     ],
-    "builderBody": "After answering the three questions, build one prompt for the BeHistorical AI Coach. The prompt will include your responses and ask the coach to question, challenge, and improve your thinking without writing the final answer for you.",
     "submitNote": "Organize your thinking here, submit your final work in Canvas.",
-    "footerNote": "Topic 8.1, Setting the Stage for the Cold War and Decolonization",
+    "footerNote": "",
     "navPrev": {
       "href": "../unit-8/index.html",
       "label": "&#8592; Map &amp; Geography"
@@ -173,8 +239,7 @@ module.exports = {
       "label": "Content Delivery &#8594;"
     },
     "lessonFile": "../unit-8/index.html",
-    "coachUrl": "https://student.magicschool.ai/s/login?joinCode=czwb9Q",
-    "padQuestionNumbers": true,
+    "padQuestionNumbers": true
   },
   "8.2": {
     "topicKey": "8.2",

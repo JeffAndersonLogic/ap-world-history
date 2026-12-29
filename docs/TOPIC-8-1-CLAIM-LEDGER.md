@@ -8,7 +8,7 @@ NARROWED, REMOVED or NEEDS JEFF; OPEN means not yet checked, and no OPEN row may
 |---|---|---|---|---|
 | 1 | Japan signed its surrender on the USS *Missouri* in Tokyo Bay on 2 September 1945 | All | Instrument of Surrender, Avalon Project, Yale: dated 2 September 1945, Tokyo Bay | VERIFIED |
 | 2 | The same day Ho Chi Minh read Vietnam's declaration in Hanoi, opening with the American Declaration's words | All | Text of the declaration (Wikisource; the 1960s Hanoi English edition): "All men are created equal ..."; names 1776. Two Hanoi accounts and Zinn quoting Tran Duy Hung give the same day | VERIFIED |
-| 3 | In 1919 the same man, under an earlier name, petitioned the Paris conference | All | OPEN: contents of the list (free press, equal laws) | OPEN |
+| 3 | In 1919 the same man, under an earlier name, petitioned the Paris conference | All | Text dated 18 June 1919, signed Nguyen Ai Quoc (marxists.org; National Archives, DocsTeach, cover letter to Lansing): eight claims, the third "Freedom of press and speech"; it asks for rights, not independence. Written with Phan Van Truong and others, so pages say he "sent" it. Never officially acknowledged | NARROWED |
 | 4 | Atlantic Charter: "the right of all peoples to choose the form of government under which they will live" | All | Avalon Project text, third point | VERIFIED |
 | 5 | Churchill, 9 September 1941: they had in mind "primarily" the nations of Europe "now under the Nazi yoke"; the Empire "quite a separate problem" | All | Hansard, HC Deb 9 September 1941, vol. 374, cols. 68 and 69 | VERIFIED |
 | 6 | Churchill, 10 November 1942: "I have not become the King's First Minister in order to preside over the liquidation of the British Empire" | All | New York Times text of 11 November 1942 (ibiblio) | VERIFIED |
@@ -28,13 +28,13 @@ NARROWED, REMOVED or NEEDS JEFF; OPEN means not yet checked, and no OPEN row may
 | 20 | The Soviet Union tested an atomic bomb in 1949 | All | Four years after 1945; 29 August 1949, standard | VERIFIED |
 | 21 | 750 million people, almost a third of the world, under colonial rule in 1945 | All | United Nations, Decolonization: "750 million people - almost a third of the world's population" | VERIFIED |
 | 22 | Fifth Pan-African Congress, Manchester, October 1945; the two quotations | All | G. Padmore (ed.), 1947, "The Challenge to the Colonial Powers" | VERIFIED |
-| 23 | About ninety delegates | All | OPEN | OPEN |
+| 23 | About ninety delegates | None now | Padmore (1947) says about two hundred; other accounts say about ninety. The number is cut | REMOVED |
 | 24 | Philippines 1946, India and Pakistan 1947, Burma and Ceylon 1948, Indonesia 1949 independent | All | US Office of the Historian (Philippines 4 July 1946; Indonesia December 1949); standard dates | VERIFIED |
 | 25 | In 1950 almost all of Africa was ruled from Europe | All | Library of Congress map blog and standard lists: Ethiopia, Liberia, Egypt and South Africa were the independent states | VERIFIED |
 | 26 | 20 February 1947: power in India handed over "by a date not later than June, 1948" | All | Hansard, Lords, 20 February 1947, Indian Policy, paragraph 7 | VERIFIED |
 | 27 | 21 February 1947: two British notes; "impossible to grant further financial assistance to Greece" | All | *Foreign Relations of the United States*, 1947, vol. V, docs. 24 and 25, and the note that both were handed over on 21 February by the embassy's first secretary | VERIFIED |
 | 28 | Truman, 12 March 1947: "reducing or liquidating its commitments in several parts of the world" | All | Avalon Project text | VERIFIED |
-| 29 | The United States did not recognize the Soviet government until 1933 | All | OPEN (standard; cite the Office of the Historian) | OPEN |
+| 29 | The United States did not recognize the Soviet government until 1933 | All | US Office of the Historian: on 16 November 1933 Roosevelt "ended almost 16 years of American non-recognition" | VERIFIED |
 | 30 | Yalta repeated the Charter's sentence, "the right of all people ..." | All | Avalon Project, Declaration on Liberated Europe: "This is a principle of the Atlantic Charter" | VERIFIED |
 | 31 | Soldiers met at the Elbe on 25 April 1945; the famous handshake photograph was posed a day or two later | Deck, Evidence Lab | Accounts give 26 or 27 April for the photograph, so the caption says "soon after" | NARROWED |
 

@@ -77,8 +77,8 @@ the Soviet Union that began soon after 1945. To explain its context, zoom out an
 already going on? What did the war change? What did that make possible?
 
 **II. A promise with small print (KC-6.2.II).** What was already going on: people in the colonies had asked
-before. In 1919 a young Vietnamese man in Paris sent the peace conference a list of requests, a free press
-and equal laws among them. No one gave him an answer that mattered. He was the same man, under an earlier name. After
+before. In 1919 a young Vietnamese man in Paris sent the peace conference a list of eight requests. A free press
+was one of them. The conference did nothing about it. He was the same man, under an earlier name. After
 the First World War the hope for **self-government**, people running their own affairs, was mostly let down. The
 winners kept their colonies and took over new lands as mandates (7.5).
 
@@ -129,7 +129,7 @@ lands ruled by a colonial power. Nobody in London, Paris or The Hague planned to
 soldiers back to Indonesia, which had declared independence on 17 August 1945. The French went back
 to Vietnam, and by the end of 1946 they were at war there.
 
-But this time the answer was different. In October 1945, in Manchester, England, about ninety delegates met at the
+But this time the answer was different. In October 1945, in Manchester, England, delegates from Africa and the Caribbean met at the
 Fifth **Pan-African** Congress, for people of African descent around the world. "We are determined to be free," they wrote. If the Western world was still
 "determined to rule mankind by force," they said, Africans might have to use force too, "as a last resort." This growing
 refusal to live under someone else's empire is called **anti-imperialist sentiment**. Between 1946 and 1949 the
