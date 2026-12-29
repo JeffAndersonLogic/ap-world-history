@@ -85,7 +85,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
     {
       "kind": "action",
       "eyebrow": "Module 02 · First & 10",
-      "title": "Read for two things: each cause's job, and which war it helped cause.",
+      "title": "Read for two things: what job each cause did, and in which war.",
       "subtitle": "Your board has six rows: old orders breaking · competition for empire · nationalism, alliances · weak peace, hard times · governments choosing war · science. For each: Its job? First war? Second war? Take it away?",
       "action": {
         "label": "Open First & 10",
@@ -118,7 +118,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         },
         "rows": [
           {
-            "label": "Who signs",
+            "label": "Who has to sign",
             "left": "**Germany**, to stop World War I",
             "right": "**France**, on 22 June, after six weeks of fighting"
           },
@@ -192,16 +192,16 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "name": "First war?",
             "label": "Ask",
-            "priority": "Was it there before 1914?",
+            "priority": "Did it help **start** the war, or make it **bigger**?",
             "responseLabel": "You need",
-            "response": "Evidence from **before August 1914**"
+            "response": "Evidence with a **date**. If it helped start the war, the date is before the fighting began in **1914**"
           },
           {
             "name": "Second war?",
             "label": "Ask",
-            "priority": "Was it there before 1939?",
+            "priority": "Did it help **start** the war, or make it **bigger**?",
             "responseLabel": "You need",
-            "response": "Evidence from the **1920s and 1930s**"
+            "response": "Evidence with a **date**. Fighting began in **1937** in China and **1939** in Europe"
           },
           {
             "name": "Take it away?",
@@ -290,8 +290,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "right": {
           "name": "Manchuria, 1931",
           "items": [
-            "China has **no strong government** to defend it",
-            "Japan's army **takes Manchuria**"
+            "China's government is **weak** in the northeast",
+            "Officers of Japan's army **invade**, and soon hold it all"
           ],
           "visual": {
             "ai": true,
@@ -445,7 +445,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "Russia",
-            "text": "Gets its army **ready**."
+            "text": "Orders its **whole army** to get ready, 30 July."
           },
           {
             "label": "August",
@@ -583,9 +583,9 @@ window.BEHISTORICAL_STUDENT_DECK = {
         },
         "both": [
           "Competition for empire",
-          "Nationalism",
+          "Nationalism, alliances",
           "Old orders breaking",
-          "Leaders choosing war"
+          "Leaders' choices, science"
         ]
       }
     },
@@ -596,7 +596,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "footer": "What changed between **1928** and **1932**?",
       "kc": "Unit 7: Learning Objective I",
       "template": {
-        "caption": "Outside an employment office, Berlin, 4 May 1932",
+        "caption": "Employment office, Berlin, 4 May 1932",
         "steps": [
           {
             "label": "1919",
@@ -633,7 +633,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "quote": "Germany's problem can be solved only by the use of force, and this is never without attendant risk.",
         "who": "Hitler to his commanders, in private",
         "when": "From the record of a meeting, 5 November 1937",
-        "question": "Which of the four jobs is this?",
+        "question": "Which words show that Hitler thought force was needed?",
+        "caption": "Picture: a road in Poland, September 1939",
         "visual": {
           "ai": true,
           "url": "../assets/images/topics/7-67/recreation-poland-road-1939.jpg",
@@ -683,7 +684,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "cells": [
               "Built the pressure; ==made it bigger==",
               "Yes: ==Serbia==; Germany's promise",
-              "Nationalism: yes, ==more extreme==",
+              "Yes: ==more extreme==; a promise to defend ==Poland==",
               "1914 ==might== stay a Balkan war"
             ]
           },
@@ -694,7 +695,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
               "==Opened the door==",
               "==No==: they came after",
               "Yes: Versailles; ==six million== out of work",
-              "==Hard to see how== Hitler wins 37 percent"
+              "No Depression: the Nazis ==might== have stayed small"
             ]
           },
           {
@@ -730,7 +731,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "year": 1903,
             "label": "1903",
-            "text": "First airplane flight. Radio already crosses oceans."
+            "text": "First controlled, powered airplane flight. Radio signals already cross the Atlantic."
           },
           {
             "year": 1913,
@@ -745,7 +746,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "year": 1928,
             "label": "1928",
-            "text": "A mold that kills bacteria: penicillin."
+            "text": "A mold is seen making something that kills bacteria: penicillin."
           },
           {
             "year": 1938,
@@ -796,42 +797,45 @@ window.BEHISTORICAL_STUDENT_DECK = {
       }
     },
     {
-      "kind": "feedback-loop",
+      "kind": "cause-chain",
       "eyebrow": "VI · Weigh It · Causes on Causes",
       "title": "The causes worked on each other.",
-      "footer": "A cause of one war can be an **effect** of the last one.",
+      "footer": "The first war made causes of the second. After 1945, **overseas empires** cracked next.",
       "kc": "KC-6.2",
       "template": {
-        "centerLabel": "Two wars, one ring",
-        "center": "The first war made causes of the second.",
-        "nodes": [
+        "steps": [
           {
-            "tag": "Before 1914, and after 1945",
-            "name": "Old orders crack",
-            "text": "China and the Balkans first; overseas empires later"
+            "tag": "Before 1914",
+            "label": "Old orders crack",
+            "text": "China and the Balkans"
           },
           {
             "tag": "1914 to 1918",
-            "name": "The first war",
-            "text": "Breaks the Russian, Ottoman and other empires",
-            "key": true
+            "label": "The first war",
+            "text": "Breaks the Russian, Ottoman and other empires"
           },
           {
             "tag": "1919 to 1932",
-            "name": "An angry peace",
-            "text": "A hated treaty, then the Depression"
+            "label": "An angry peace",
+            "text": "A hated treaty, then the Depression",
+            "key": true
           },
           {
             "tag": "1931 to 1939",
-            "name": "Governments choose war",
+            "label": "Leaders choose war",
             "text": "Manchuria, Ethiopia, China, Poland"
           },
           {
             "tag": "1939 to 1945",
-            "name": "The second war",
-            "text": "Leaves Britain, France and others too weak to hold their empires",
-            "key": true
+            "label": "The second war",
+            "text": "Leaves Britain and France too weak to hold their empires"
           }
+        ],
+        "links": [
+          "so",
+          "then",
+          "so",
+          "then"
         ]
       }
     },
@@ -845,11 +849,11 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "terms": [
           {
             "word": "Empire",
-            "without": "Without competition for empire: less to fight over, probably. But most quarrels over empire were settled."
+            "without": "Without competition for empire: probably less to fight over. But the quarrels over Morocco were settled."
           },
           {
-            "word": "Weak peace, hard times",
-            "without": "Without them: hard to see how Hitler wins so many votes."
+            "word": "Hard times",
+            "without": "Without the Depression: the Nazis might have stayed a small party. In 1928 they won under 3 percent."
           },
           {
             "word": "Leaders who chose war",
@@ -871,7 +875,17 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "claimLabel": "One claim, revised",
         "parts": [
           {
-            "text": "Competition for empire was the most significant cause of global conflict because it"
+            "text": "Competition for empire"
+          },
+          {
+            "del": "was the most significant cause of global conflict"
+          },
+          {
+            "ins": "mattered more than the weak peace",
+            "mark": "3"
+          },
+          {
+            "text": "because it"
           },
           {
             "del": "was there both times."
@@ -885,8 +899,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "mark": "2"
           },
           {
-            "ins": "governments chose to fight for what they wanted.",
-            "mark": "3"
+            "ins": "governments chose to fight for what they wanted."
           }
         ],
         "notes": [
@@ -898,15 +911,15 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "mark": "2",
             "move": "qualify",
-            "text": "Evidence that **argues back**: most quarrels over empire were **settled**."
+            "text": "Evidence that **argues back**: the quarrels over Morocco were **settled**."
           },
           {
             "mark": "3",
             "move": "modify",
-            "text": "Rewrite the claim to fit **both**."
+            "text": "Rewrite it to fit **both**: from \"most\" to \"more than.\""
           }
         ],
-        "result": "Longer, and **stronger**: it has already answered the other side."
+        "result": "Smaller, and **stronger**: it claims only what this evidence can show."
       }
     },
     {
@@ -918,7 +931,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "template": {
         "frame": "{{My cause}} mattered more than {{another cause}} because {{the test it passed}}, although {{the evidence that argues back}}.",
         "exampleLabel": "Filled in",
-        "example": "**Competition for empire** mattered more than **the weak peace** because **it was there before both wars**, although **most quarrels over empire were settled without a great war**."
+        "example": "**Competition for empire** mattered more than **the weak peace** because **it built pressure before both wars**, although **the quarrels over Morocco were settled without a great war**."
       }
     },
     {
@@ -962,7 +975,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "cells": [
               "Built the pressure; ==made it bigger==",
               "Yes: ==Serbia==; Germany's promise",
-              "Nationalism: yes, ==more extreme==",
+              "Yes: ==more extreme==; a promise to defend ==Poland==",
               "1914 ==might== stay a Balkan war"
             ]
           },
@@ -973,7 +986,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
               "==Opened the door==",
               "==No==: they came after",
               "Yes: Versailles; ==six million== out of work",
-              "==Hard to see how== Hitler wins 37 percent"
+              "No Depression: the Nazis ==might== have stayed small"
             ]
           },
           {

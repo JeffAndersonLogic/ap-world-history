@@ -107,18 +107,18 @@
       cardDesc: 'One cause of each world war, the job it did, and what was new the second time.',
       learningTargets: [lesson.learningTargets[0].target, lesson.learningTargets[1].target],
       successCriteria: [lesson.successCriteria[0].criteria, lesson.successCriteria[1].criteria],
-      prompt: 'First, choose ONE cause of World War I and ONE cause of World War II. For each, say which job it did (built the pressure, opened the door, chose war, or made the war bigger) and give specific evidence. Then compare the two wars. Name ONE cause that was there before both, and ONE cause that was new before the second. Explain why the new one could not have caused the first war.',
+      prompt: 'First, choose ONE cause of World War I and ONE cause of World War II. For each, say which job it did (built the pressure, opened the door, chose war, or made the war bigger). Then use specific evidence to explain HOW it did that job. Your board has the evidence; the explanation is yours. Next, compare the two wars. Name ONE cause that was there before both, and ONE cause that was new before the second. Explain why the new one could not have caused the first war.',
       responseType: 'Checkpoint 1',
       terms: ['competition for empire', 'nationalism', 'alliance', 'Morocco', 'Balkans', 'Sarajevo', 'Manchuria', 'Ethiopia', 'Treaty of Versailles', 'Great Depression', 'extremist government', 'ammonia'],
-      focus: ['Name the job, then prove it with a person, a place, a date or a number.', 'For the cause that was there both times, give evidence from both wars.', 'For the new cause, think about when it began.']
+      focus: ['Name the job, then prove it with a person, a place, a date or a number. Then say how: "This helped bring on the war because ..."', 'For the cause that was there both times, give evidence from both wars.', 'For the new cause, think about when it began.']
     },
     {
-      title: 'Checkpoint 2: Which Cause Mattered Most?',
+      title: 'Checkpoint 2: Your Cause, Your Claim',
       subtitle: 'Checks Learning Target 3 and Success Criteria 3, and Unit 7 Learning Objective I.',
-      cardDesc: 'Your own claim about the most significant cause, tested against evidence that argues back.',
+      cardDesc: 'Your own claim that one cause mattered more than another, tested against evidence that argues back.',
       learningTargets: [lesson.learningTargets[2].target],
       successCriteria: [lesson.successCriteria[2].criteria],
-      prompt: 'Which cause of global conflict since 1900 mattered most? Choose any cause except competition for empire, which we argued in class. Make a claim that says your cause mattered MORE than one other cause, and why. Give two pieces of specific evidence that agree. Then give one piece of evidence that argues back, and answer it. End by rewriting your claim so that it fits all of your evidence.',
+      prompt: 'In class we argued for competition for empire. Now build a claim of your own. Choose a DIFFERENT cause of global conflict since 1900. Claim that it mattered MORE than one other cause, and say why. Give two pieces of specific evidence that agree. Then give one piece of evidence that argues back, and answer it. End by rewriting your claim so that it fits all of your evidence.',
       responseType: 'Checkpoint 2',
       skill: 'Causation',
       terms: ['relative significance', 'nationalism', 'alliance', 'old orders', 'Treaty of Versailles', 'Great Depression', 'extremist government', 'science and technology', 'corroborate', 'qualify', 'modify'],
@@ -167,7 +167,7 @@
     { id: 'skill', label: 'Module 05', title: 'AP Skill Builder', desc: lesson.skillBuilder.label, img: lesson.stableImages.skill, render: function() { return renderSkill(); } },
     { id: 'checkpoint1', label: 'Module 06', title: 'Checkpoint 1', desc: lesson.checkpoints[0].cardDesc, img: lesson.stableImages.checkpoint1, render: function() { return renderCheckpoint(lesson.checkpoints[0], 'checkpoint-one-response'); } },
     { id: 'evidence', label: 'Module 07', title: 'Evidence Lab', desc: 'Six causes, six real sources. Build a claim and test it.', img: lesson.stableImages.evidence, render: function() { return renderEvidence(); } },
-    { id: 'source', label: 'Module 08', title: 'Primary Source', desc: 'W. E. B. Du Bois ranks the causes of World War I in 1915.', img: lesson.stableImages.source, render: function() { return renderPrimarySource(); } },
+    { id: 'source', label: 'Module 08', title: 'Primary Source', desc: 'In 1915 W. E. B. Du Bois looks past the Balkans for a deeper cause of World War I.', img: lesson.stableImages.source, render: function() { return renderPrimarySource(); } },
     { id: 'matrix', label: 'Module 09', title: 'Causation Matrix', desc: 'Rank six causes in one chart, then change the question.', img: lesson.stableImages.causationMatrix, render: function() { return window.renderCausationMatrix(); } },
     { id: 'checkpoint2', label: 'Module 10', title: 'Checkpoint 2', desc: lesson.checkpoints[1].cardDesc, img: lesson.stableImages.checkpoint2, render: function() { return renderCheckpoint(lesson.checkpoints[1], 'checkpoint-two-response'); } }
   ];
@@ -192,24 +192,24 @@
     {
       title: 'An emperor speaks to the League of Nations, 1936',
       label: 'Speech · Geneva, 30 June 1936 · quoted',
-      alt: 'Three passages from a speech. First: “It is the value of promises made to small States that their integrity and their independence shall be respected and ensured.” Second: “... a strong Government finds it may with impunity destroy a weak people ...” Third: “God and history will remember your judgment.”',
+      alt: 'Three passages from a speech. First: “It is the value of promises made to small States that their integrity and their independence shall be respected and ensured.” Second: “Should it happen that a strong Government finds it may with impunity destroy a weak people, then the hour strikes for that weak people to appeal to the League of Nations to give its judgment in all freedom.” Third: “God and history will remember your judgment.”',
       sourceText: [
         '"It is the value of promises made to small States that their integrity and their independence shall be respected and ensured."',
-        '"... a strong Government finds it may with impunity destroy a weak people ..."',
+        '"Should it happen that a strong Government finds it may with impunity destroy a weak people, then the hour strikes for that weak people to appeal to the League of Nations to give its judgment in all freedom."',
         '"God and history will remember your judgment."'
       ],
-      caption: 'Haile Selassie, emperor of Ethiopia, spoke almost nine months after Italy invaded his country to build an empire. He is explaining what he thinks is at stake. He spoke in Amharic; this is an English translation. "Integrity" here means keeping all of your land. "With impunity" means without being punished.',
+      caption: 'Haile Selassie, emperor of Ethiopia, spoke almost nine months after Italy invaded his country to build an empire. He is explaining what he thinks is at stake. He spoke in Amharic; this is an English translation. "Integrity" here means keeping all of your land. "With impunity" means without being punished. "The hour strikes" means the time has come.',
       prompt: 'NOTICE who is speaking, and what he says promises are worth. INFER what this speech shows about competition for empire in the 1930s. Now compare it with Morocco in 1911, when a quarrel over empire was settled without a great war. What was different this time? Who else might have been listening to how the League answered?'
     },
     {
       title: 'Germany promises to stand by Austria-Hungary, 1914',
       label: 'Secret telegram · Berlin to Vienna, 6 July 1914 · quoted',
-      alt: 'Two passages from a telegram. First: “... he is not blind to the danger which threatens Austria-Hungary ... as a result of the Russian and Serbian Panslavic agitation.” Second: “The Emperor Franz Joseph may, however, rest assured that His Majesty will faithfully stand by Austria-Hungary, as is required by the obligations of his alliance and of his ancient friendship.”',
+      alt: 'Two passages from a telegram. First: “... he is not blind to the danger which threatens Austria-Hungary ... as a result of the Russian and Serbian Pan-Slavic agitation.” Second: “The Emperor Francis Joseph may, however, rest assured that His Majesty will faithfully stand by Austria-Hungary, as is required by the obligations of his alliance and of his ancient friendship.”',
       sourceText: [
-        '"... he is not blind to the danger which threatens Austria-Hungary ... as a result of the Russian and Serbian Panslavic agitation."',
-        '"The Emperor Franz Joseph may, however, rest assured that His Majesty will faithfully stand by Austria-Hungary, as is required by the obligations of his alliance and of his ancient friendship."'
+        '"... he is not blind to the danger which threatens Austria-Hungary ... as a result of the Russian and Serbian Pan-Slavic agitation."',
+        '"The Emperor Francis Joseph may, however, rest assured that His Majesty will faithfully stand by Austria-Hungary, as is required by the obligations of his alliance and of his ancient friendship."'
       ],
-      caption: 'From a telegram by Germany\'s chancellor, Theobald von Bethmann Hollweg, to his ambassador in Vienna, eight days after the murder in Sarajevo. "He" and "His Majesty" mean Germany\'s emperor, Wilhelm II. "Panslavic agitation" means campaigns to unite the Slavic peoples, such as Serbs and Russians. English translation, 1924.',
+      caption: 'From a telegram by Germany\'s chancellor, Theobald von Bethmann Hollweg, to his ambassador in Vienna, eight days after the murder in Sarajevo. "He" and "His Majesty" mean Germany\'s emperor, Wilhelm II. Francis Joseph is the emperor of Austria-Hungary. "Pan-Slavic agitation" means campaigns to unite the Slavic peoples, such as Serbs and Russians. English translation, 1924.',
       prompt: 'NOTICE the words that show an alliance, and the words that show fear of another people\'s nationalism. INFER how this promise changed what Austria-Hungary dared to do next. Is this card evidence of pressure that had built up, or of a leader making a choice? Could it be both?'
     },
     {
@@ -228,7 +228,7 @@
         '"... expansion can only be carried out by breaking down resistance and taking risks ..."',
         '"Germany\'s problem can be solved only by the use of force, and this is never without attendant risk."'
       ],
-      caption: 'Hitler was speaking to the heads of his army, navy and air force, his war minister and his foreign minister. "Expansion" means taking more land, and that was the "problem" he wanted to solve. "Attendant risk" means the danger that comes with it. An officer, Colonel Friedrich Hossbach, wrote the record from his notes five days later. German History in Documents and Images.',
+      caption: 'Hitler was speaking to the heads of his army, navy and air force, his war minister and his foreign minister. "Expansion" means taking more land, and that was the "problem" he wanted to solve. "Attendant risk" means the danger that comes with it. An officer, Colonel Friedrich Hossbach, wrote the record five days later. German History in Documents and Images.',
       prompt: 'NOTICE the word "only." NOTICE also who wrote this down, and when. INFER what this shows about the job this government did in bringing on World War II. Historians argue about whether this was a real plan or big talk. Which later events would help you decide?'
     },
     {

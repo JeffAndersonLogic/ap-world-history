@@ -14455,7 +14455,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "06",
           "module": "Checkpoint 1",
           "label": "Module 06, Checkpoint 1",
-          "prompt": "First, choose ONE cause of World War I and ONE cause of World War II. For each, say which job it did (built the pressure, opened the door, chose war, or made the war bigger) and give specific evidence. Then compare the two wars. Name ONE cause that was there before both, and ONE cause that was new before the second. Explain why the new one could not have caused the first war.",
+          "prompt": "First, choose ONE cause of World War I and ONE cause of World War II. For each, say which job it did (built the pressure, opened the door, chose war, or made the war bigger). Then use specific evidence to explain HOW it did that job. Your board has the evidence; the explanation is yours. Next, compare the two wars. Name ONE cause that was there before both, and ONE cause that was new before the second. Explain why the new one could not have caused the first war.",
           "skill": "",
           "skills": [],
           "skillRaw": "",
@@ -14475,7 +14475,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
             "ammonia"
           ],
           "criteria": [
-            "Name the job, then prove it with a person, a place, a date or a number.",
+            "Name the job, then prove it with a person, a place, a date or a number. Then say how: \"This helped bring on the war because ...\"",
             "For the cause that was there both times, give evidence from both wars.",
             "For the new cause, think about when it began."
           ],
@@ -14484,7 +14484,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
             "I can compare the causes of the two world wars and say which causes were there both times and which were new."
           ],
           "successCriteria": [
-            "I can choose one cause of World War I and one cause of World War II, name the job each one did, and support each with specific evidence.",
+            "I can choose one cause of World War I and one cause of World War II, name the job each one did, and use specific evidence to explain how it did that job.",
             "I can name one cause that was there before both wars and one that was new before the second, and explain why the new one could not have caused the first."
           ]
         },
@@ -14492,7 +14492,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "10",
           "module": "Checkpoint 2",
           "label": "Module 10, Checkpoint 2",
-          "prompt": "Which cause of global conflict since 1900 mattered most? Choose any cause except competition for empire, which we argued in class. Make a claim that says your cause mattered MORE than one other cause, and why. Give two pieces of specific evidence that agree. Then give one piece of evidence that argues back, and answer it. End by rewriting your claim so that it fits all of your evidence.",
+          "prompt": "In class we argued for competition for empire. Now build a claim of your own. Choose a DIFFERENT cause of global conflict since 1900. Claim that it mattered MORE than one other cause, and say why. Give two pieces of specific evidence that agree. Then give one piece of evidence that argues back, and answer it. End by rewriting your claim so that it fits all of your evidence.",
           "skill": "",
           "skills": [],
           "skillRaw": "",
@@ -14603,7 +14603,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "08",
           "module": "Primary Source",
           "label": "Module 08, Primary Source",
-          "prompt": "Which cause does Du Bois say mattered most? Which place does he say people talk about only out of \"habit\"? Copy one phrase that shows him ranking one above the other. He uses the idea of a fire, as this lesson does: a spark, a room full of gunpowder, a huge fire. Where is the room full of gunpowder, and what were the sparks? Then look at \"the real prize.\" Which job does he give the fight over land and workers: built the pressure, opened the door, chose war, or made the war bigger? Now test him. Give one piece of evidence from this unit that corroborates (agrees with) his claim, and one that argues back. Why might a Black American writer in 1915 notice a cause that other writers missed?",
+          "prompt": "Which place does Du Bois say people blame for the war only out of \"habit\"? What does he say is a deeper cause than the trouble there? Copy one phrase that shows him ranking one above the other. He uses the idea of a fire, as this lesson does: a spark, a room full of gunpowder, a huge fire. Where is the room full of gunpowder, and what were the sparks? Then look at \"the real prize.\" Which job does he give the fight over land and workers: built the pressure, opened the door, chose war, or made the war bigger? Now test him. Give one piece of evidence from this unit that corroborates (agrees with) his claim, and one that argues back. Why might a Black American writer in 1915 notice a cause that other writers missed?",
           "skill": "",
           "skills": [],
           "skillRaw": "",

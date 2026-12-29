@@ -33,7 +33,7 @@ window.BEHISTORICAL_TEACHING = {
     subtitle: 'Give every cause a job. Then test it: First war? Second war? Take it away?',
     essentialQuestion: 'Which causes of global conflict after 1900 mattered most, and how do you prove it?',
     apFocus: 'Causation, with Argumentation 6.D',
-    endTarget: 'Students can say what job each cause did in bringing on the two world wars (built the pressure, opened the door, chose war, made the war bigger), test each cause (was it there before the first war, was it there before the second, what might change without it), and argue which cause mattered most, then corroborate, qualify or modify that claim with evidence that agrees and evidence that argues back.'
+    endTarget: 'Students can say what job each cause did in bringing on the two world wars (built the pressure, opened the door, chose war, made the war bigger), test each cause (did it help start the first war or make it bigger, did it do that in the second, what might change without it), and argue which cause mattered most, then corroborate, qualify or modify that claim with evidence that agrees and evidence that argues back.'
   },
 
   priorities: {
@@ -45,7 +45,7 @@ window.BEHISTORICAL_TEACHING = {
       'Land the spine on the cause board: six causes, four columns, rebuilt from memory.'
     ],
     should: [
-      'Keep "take it away" honest: might, probably, hard to see how. Nobody can run history again.',
+      'Keep "take it away" honest: might, probably, maybe. Nobody can run history again.',
       'Keep the wars global: Morocco, Manchuria and Ethiopia carry as much weight as Sarajevo and Poland.',
       'Correct the myths on the cause board: one murder caused World War I; Versailles made World War II certain; science starts wars; a list is an argument.'
     ],
@@ -100,8 +100,8 @@ window.BEHISTORICAL_TEACHING = {
       rows: [
         { label: 'Old orders breaking', cells: ['Opened the door', 'Yes: the Balkans', 'Yes: China, Manchuria', 'Fewer openings, perhaps'] },
         { label: 'Competition for empire', cells: ['Built the pressure', 'Yes: Morocco', 'Yes: Manchuria, Ethiopia, land in the east', 'Less to fight over, probably'] },
-        { label: 'Nationalism and alliances', cells: ['Built the pressure; made it bigger', 'Yes: Serbia, Germany\'s promise', 'Nationalism yes, more extreme', '1914 might stay a Balkan war'] },
-        { label: 'Weak peace, hard times', cells: ['Opened the door', 'No: they came after', 'Yes: Versailles, six million out of work', 'Hard to see how Hitler wins 37 percent'] },
+        { label: 'Nationalism and alliances', cells: ['Built the pressure; made it bigger', 'Yes: Serbia, Germany\'s promise', 'Yes: nationalism, more extreme; a promise to defend Poland', '1914 might stay a Balkan war'] },
+        { label: 'Weak peace, hard times', cells: ['Opened the door', 'No: they came after', 'Yes: Versailles, six million out of work', 'No Depression: the Nazis might have stayed a small party'] },
         { label: 'Governments choosing war', cells: ['Chose war', 'Yes: risks in several capitals', 'Yes: conquest by force', 'Pressure, but maybe no war'] },
         { label: 'Science and technology', cells: ['Made it bigger', 'Yes: ammonia, made from 1913', 'Yes: fission, 1938; then the bomb', 'War probably still comes, but smaller'] }
       ]
@@ -127,7 +127,7 @@ window.BEHISTORICAL_TEACHING = {
       { myth: '"The treaty said Germany alone was guilty."', fix: 'Article 231 says "the responsibility of Germany and her allies." It uses neither "alone" nor "guilt."' },
       { myth: '"Science causes wars."', fix: 'Science made the wars bigger and deadlier. The same ammonia also helps feed about half the people alive.' },
       { myth: '"A list of causes is an argument."', fix: 'The objective says "relative." An answer that names four causes and ranks none has not answered it.' },
-      { myth: '"Without X the war would not have happened."', fix: 'Nobody can run history again. Write might, probably, or hard to see how, and say what your answer rests on.' }
+      { myth: '"Without X the war would not have happened."', fix: 'Nobody can run history again. Write might or probably, and say what your answer rests on.' }
     ]
   },
 
@@ -209,7 +209,7 @@ window.BEHISTORICAL_TEACHING = {
       subtitle: 'German soldiers with a French railway car in a forest near Compiègne, France, June 1940.',
       notes: { minutes: 1,
         keys: ['A real photograph, June 1940', 'The car had been in a museum', 'Used in 1918 to end World War I', 'Take guesses; do not answer yet'],
-        land: ['The photograph is real, taken when German forces moved the car out of its museum in June 1940. This copy is a photograph of a printed page.',
+        land: ['The photograph is real, taken in June 1940, when German forces had the car moved out of its museum. The day and hour are not recorded. This copy is a photograph of a printed page.',
           'Let students guess why soldiers would take a railway car out of a museum. Do not give the whole story: the reading does it in its first two paragraphs.'],
         ask: 'Why would an army bother with an old railway car?',
         listenFor: 'It must mean something. Someone wants to make a point.' }
@@ -235,7 +235,7 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       phase: 'first10', kind: 'action', eyebrow: 'Module 02 · First & 10',
-      title: 'Read for two things: each cause\'s job, and which war it helped cause.',
+      title: 'Read for two things: what job each cause did, and in which war.',
       subtitle: 'Your board has six rows: old orders breaking · competition for empire · nationalism, alliances · weak peace, hard times · governments choosing war · science. For each: Its job? First war? Second war? Take it away?',
       action: { label: 'Open First & 10', url: '../unit-7/first-and-10-topic-7-9-causation-global-conflict-capture.html' },
       notes: { minutes: 14,
@@ -250,15 +250,15 @@ window.BEHISTORICAL_TEACHING = {
       phase: 'car', kind: 'cine-mirror', eyebrow: 'I · One Car, Two Wars', kc: 'Unit 7: Learning Objective I',
       title: 'The same car, not quite 22 years apart.',
       template: { left: { name: '11 November 1918' }, right: { name: 'June 1940' }, rows: [
-        { label: 'Who signs', left: '**Germany**, to stop World War I', right: '**France**, on 22 June, after six weeks of fighting' },
+        { label: 'Who has to sign', left: '**Germany**, to stop World War I', right: '**France**, on 22 June, after six weeks of fighting' },
         { label: 'Who is in charge', left: 'Marshal **Foch** of France', right: '**Hitler**, who had the car moved here' },
         { label: 'The message', left: 'A stone put up later: the "criminal pride of the German Empire" beaten', right: 'We remember 1918' }
       ] },
       notes: { minutes: 2,
-        keys: ['Two real photographs of one car', 'Left: Foch, front row, with a cane', 'Right: moved out of its museum', '1918: signed before dawn', 'Hitler came on 21 June; signed the 22nd'],
+        keys: ['Two real photographs of one car', 'Left: Foch, front row, with a cane', 'Right: moved out of its museum', '1918: signed before dawn', '21 June 1940: Hitler comes, then leaves', '22 June: Keitel and Huntziger sign'],
         land: ['Left: the photograph shows Marshal Ferdinand Foch (front row, with a cane) and other Allied officers after the signing. The car\'s number, 2419 D, is on its side.',
           'The French kept the car in a small museum in the same clearing. A granite stone there said, in French, that the "criminal pride of the German Empire" had been beaten there by the free peoples it tried to enslave.',
-          'Right: the Germans moved the car out of the museum and set it where it had stood in 1918. Hitler came on 21 June and left before the terms were discussed. France signed the next day, so do not say that Hitler signed. "We remember 1918" is our summary, not his words.',
+          'Right: the Germans moved the car out of the museum and set it where it had stood in 1918. Hitler came on 21 June and left before the terms were discussed. The next day General Huntziger signed for France and General Keitel for Germany, so do not say that Hitler signed. In 1918 Foch and the British admiral Wemyss signed for the Allies, and Matthias Erzberger led the Germans who signed. "We remember 1918" is our summary, not his words.',
           'If students ask what happened to the car: it did not survive the war, and accounts differ on how.'],
         ask: 'Why did it have to be this car?',
         listenFor: 'To turn 1918 around: the second war was fought partly over how the first one ended.' }
@@ -283,13 +283,13 @@ window.BEHISTORICAL_TEACHING = {
       title: 'Three tests for every cause.',
       footer: '**Relative significance**: how much one cause mattered compared with the others.',
       template: { voices: [
-        { name: 'First war?', label: 'Ask', priority: 'Was it there before 1914?', responseLabel: 'You need', response: 'Evidence from **before August 1914**' },
-        { name: 'Second war?', label: 'Ask', priority: 'Was it there before 1939?', responseLabel: 'You need', response: 'Evidence from the **1920s and 1930s**' },
+        { name: 'First war?', label: 'Ask', priority: 'Did it help **start** the war, or make it **bigger**?', responseLabel: 'You need', response: 'Evidence with a **date**. If it helped start the war, the date is before the fighting began in **1914**' },
+        { name: 'Second war?', label: 'Ask', priority: 'Did it help **start** the war, or make it **bigger**?', responseLabel: 'You need', response: 'Evidence with a **date**. Fighting began in **1937** in China and **1939** in Europe' },
         { name: 'Take it away?', label: 'Ask', priority: 'What might have changed without it?', responseLabel: 'You need', response: 'A reason, and the word **might** or **probably**' }
       ] },
       notes: { minutes: 1,
         keys: ['Two tests you can check with evidence', 'One test you can only argue', 'Never "would definitely"', 'There both times is strong, not a win'],
-        land: ['The first two tests can be checked: the evidence is there or it is not. The third cannot. Nobody can run history again, so the best anyone can do is a better argument.',
+        land: ['The first two tests can be checked with dates: Austria-Hungary attacked Serbia at the end of July 1914, Japan began full-scale war in China in July 1937, and Germany invaded Poland on 1 September 1939. A cause that made a war bigger, such as the atomic bomb, can come later than the start. The third cannot. Nobody can run history again, so the best anyone can do is a better argument.',
           'Being there both times makes a cause a strong candidate. It does not settle it: something can always be there and never matter much.'],
         ask: 'Which test can never have a certain answer?',
         listenFor: 'Take it away.' }
@@ -316,13 +316,13 @@ window.BEHISTORICAL_TEACHING = {
       title: 'When an old order breaks, a door opens.',
       footer: 'Same job, two wars, two parts of the world.',
       template: { left: { name: 'The Balkans, 1912 to 1914', items: ['The Ottomans lose **almost all** their land in Europe', '**Serbia** nearly doubles; Austria-Hungary sees a danger'] },
-        right: { name: 'Manchuria, 1931', items: ['China has **no strong government** to defend it', 'Japan\'s army **takes Manchuria**'] },
+        right: { name: 'Manchuria, 1931', items: ['China\'s government is **weak** in the northeast', 'Officers of Japan\'s army **invade**, and soon hold it all'] },
         both: ['An empire retreats or falls', 'No strong order is left', 'A neighbor moves in'] },
       notes: { minutes: 2,
         keys: ['Job: opened the door', 'Balkans: Serbia nearly doubles', 'Manchuria: Japan\'s army, 1931', 'Passes the first two tests', 'New states: Turkey, Poland, and others'],
         land: ['KC-6.2.I says that empires gave way to new states by the century\'s end. In the short run, a falling empire leaves a space, and a neighbor or a new state moves into it.',
           'Balkans: after the wars of 1912 and 1913 the Ottomans kept only a corner of Europe. Serbia nearly doubled in size, and Austria-Hungary, with millions of South Slavs of its own, saw a danger next door.',
-          'Manchuria: the Qing fell in 1912, warlords fought over China from 1916, and by 1931 the national government still could not defend the northeast. Japan\'s army acted on its own there.',
+          'Manchuria: the Qing fell in 1912, warlords fought over China from 1916, and by 1931 the national government still could not defend the northeast. Officers of Japan\'s army there invaded in September 1931 without orders from the government in Tokyo, and by early 1932 they held the region.',
           'Both pictures are reconstructions: a new Balkan border post in 1913, and people leaving Mukden in September 1931.'],
         ask: 'Who walked through each door?',
         listenFor: 'Serbia, with Austria-Hungary alarmed; Japan\'s army.' }
@@ -384,12 +384,12 @@ window.BEHISTORICAL_TEACHING = {
         { label: '28 June', text: 'The heir to Austria-Hungary\'s throne is shot in **Sarajevo**.' },
         { label: 'Germany', text: 'Promises to **stand by** Austria-Hungary.' },
         { label: 'Vienna', text: 'Austria-Hungary declares war on **Serbia**.' },
-        { label: 'Russia', text: 'Gets its army **ready**.' },
+        { label: 'Russia', text: 'Orders its **whole army** to get ready, 30 July.' },
         { label: 'August', key: true, text: 'Germany attacks through **Belgium**; Britain joins.' }
       ], links: ['then', 'so', 'so', 'then'] },
       notes: { minutes: 2,
         keys: ['28 June to 4 August 1914', 'Each link is a decision', 'Germany\'s promise: 5 and 6 July', 'Empires bring in India and Africa', 'About nine million soldiers died'],
-        land: ['Read each card as a choice made by people. Germany could have said no in early July. Austria-Hungary could have accepted Serbia\'s answer, which agreed to many of its demands and offered to let other countries settle the rest. Russia could have waited.',
+        land: ['Read each card as a choice made by people. Germany could have said no in early July. Austria-Hungary could have accepted Serbia\'s answer, which agreed to many of its demands and offered to let other countries settle the rest. Russia had begun secret preparations on 25 and 26 July; it could have waited before calling up its whole army on 30 July.',
           'Germany declared war on Russia on 1 August and on France on 3 August, and marched into Belgium on 4 August. Britain declared war that night.',
           'Because these powers ruled empires, soldiers from India and Africa were soon fighting. That is alliances and empire making the war bigger.',
           'The scene is a reconstruction of Paris in early August 1914: people read the order calling up the army.'],
@@ -430,12 +430,13 @@ window.BEHISTORICAL_TEACHING = {
       title: 'Which causes came back?',
       footer: 'A cause that came **after** 1918 cannot have caused a war that began in **1914**.',
       template: { left: { name: 'First war', items: ['A murder in Sarajevo', 'The Ottomans lose the Balkans'] }, right: { name: 'Second war', items: ['A weak peace', 'The Great Depression', 'Extremist governments'] },
-        both: ['Competition for empire', 'Nationalism', 'Old orders breaking', 'Leaders choosing war'] },
+        both: ['Competition for empire', 'Nationalism, alliances', 'Old orders breaking', 'Leaders\' choices, science'] },
       notes: { minutes: 2,
-        keys: ['Cover it; let students sort first', 'Both: empire, nationalism, old orders, choice', 'New: weak peace, Depression, extremists', 'After 1918 cannot cause 1914', 'Nationalism grew more extreme'],
+        keys: ['Cover it; let students sort first', 'Both: empire, nationalism, alliances, old orders, choice, science', 'New: weak peace, Depression, extremists', 'After 1918 cannot cause 1914', 'Nationalism grew more extreme'],
         land: ['Cover the slide and let students sort their own list into three groups first.',
           'Competition for empire: Morocco before the first war; Manchuria 1931, Ethiopia 1935 and Hitler\'s aim of land in the east before the second.',
-          'Leaders chose war both times, but not in the same way. In 1914 leaders in several capitals took risks. In the 1930s a few governments wanted conquest.',
+          'Leaders chose war both times, but not in the same way. In 1914 leaders in several capitals took risks. In the 1930s a few governments wanted conquest. In Manchuria the choice was made by army officers, and Tokyo accepted it afterward.',
+          'Alliances: in 1939 Britain and France had promised to defend Poland, and they declared war on Germany two days after it was invaded. Science made both wars bigger.',
           'The rule in the footer is the quickest test in causation: check the dates.'],
         ask: 'Is a cause that was there both times always more important than one that was new?',
         listenFor: 'No. The new causes may be why the second war came when it did.' }
@@ -444,17 +445,18 @@ window.BEHISTORICAL_TEACHING = {
       phase: 'door', kind: 'story-scene', eyebrow: 'IV · The Second War · Opened the Door', kc: 'Unit 7: Learning Objective I',
       title: 'Anger was there in 1928. The votes were not.',
       footer: 'What changed between **1928** and **1932**?',
-      template: { caption: 'Outside an employment office, Berlin, 4 May 1932', steps: [
+      template: { caption: 'Employment office, Berlin, 4 May 1932', steps: [
         { label: '1919', text: 'The **Treaty of Versailles** takes land, colonies and most of the army.' },
         { label: '1928', text: 'Many Germans hate the treaty. The Nazis win **under 3 percent**.' },
         { label: '1932', text: 'The Depression: about **six million** out of work.' },
         { label: 'July 1932', key: true, text: 'The Nazis win **37 percent**.' }
       ] },
       notes: { minutes: 2,
-        keys: ['A real photograph, 4 May 1932', 'Treaty anger alone: under 3 percent', 'Add hard times: 37 percent', '37 percent is not a majority', 'The winners did not enforce the peace', 'Job: opened the door'],
+        keys: ['A real photograph, 4 May 1932', 'Treaty anger alone: under 3 percent', 'Add hard times: 37 percent', '37 percent is not a majority', 'Votes for a party, not for Hitler\'s job', '1936: no force used over the Rhineland', 'Job: opened the door'],
         land: ['The photograph is from the German Federal Archives. It says the crowd gathered because payments to people out of work were delayed, and it calls the scene "unrest." It is not a line for jobs.',
           'This is the best evidence in the unit for how causes work together. The treaty was nine years old in 1928, and the Nazis won 2.6 percent. Then came the Depression. In July 1932 they won about 37 percent, more than any other party but not a majority. In January 1933 the president made Hitler chancellor.',
-          'The peace was also weak from the other side: the winners did not act together to enforce it.',
+          'This was an election for the Reichstag, Germany\'s parliament. Germans voted for parties, and no vote made Hitler chancellor.',
+          'The peace was also weak from the other side. France and Belgium had used force in 1923, when they occupied the Ruhr over unpaid reparations. But when Hitler sent troops into the Rhineland in 1936, Britain and France did not use force to stop him.',
           'So "Versailles caused World War II" is too simple. The treaty, then hard times, then choices.'],
         ask: 'Which mattered more here, the treaty or the Depression?',
         listenFor: 'Either, with the 1928 number as the test.' }
@@ -462,12 +464,12 @@ window.BEHISTORICAL_TEACHING = {
     {
       phase: 'force', kind: 'cine-quote', eyebrow: 'IV · The Second War · Chose War', kc: 'Unit 7: Learning Objective I',
       title: 'An extremist government chose war.',
-      template: { quote: 'Germany\'s problem can be solved only by the use of force, and this is never without attendant risk.', who: 'Hitler to his commanders, in private', when: 'From the record of a meeting, 5 November 1937', question: 'Which of the four jobs is this?' },
+      template: { quote: 'Germany\'s problem can be solved only by the use of force, and this is never without attendant risk.', who: 'Hitler to his commanders, in private', when: 'From the record of a meeting, 5 November 1937', question: 'Which words show that Hitler thought force was needed?', caption: 'Picture: a road in Poland, September 1939' },
       notes: { minutes: 2,
-        keys: ['Said in private, November 1937', 'Written up by Colonel Hossbach', 'Plan or big talk? Historians argue', 'Poland invaded: 1 September 1939', 'The CED says "especially"', 'Japan widened its war in 1937'],
-        land: ['The "problem" was his wish for more land. "Attendant risk" means the danger that comes with it. Colonel Friedrich Hossbach wrote the record from notes five days later. Historians argue about whether it shows a real plan, but it shows the aim.',
+        keys: ['Said in private, November 1937', 'Written up by Colonel Hossbach', 'Plan or big talk? Historians argue', 'Poland invaded: 1 September 1939', '"Especially" is about World War II only', 'Japan widened its war in 1937'],
+        land: ['The "problem" was his wish for more land. "Attendant risk" means the danger that comes with it. Colonel Friedrich Hossbach wrote the record five days later. Historians argue about whether it shows a real plan, but it shows the aim.',
           'He was not the only one choosing. Japan\'s leaders widened their war in China in 1937. Italy had invaded Ethiopia in 1935.',
-          'The College Board\'s sentence about the causes of World War II lists several and then says "especially the rise to power of fascist and totalitarian regimes." That one word is a claim about relative significance. Students may disagree with it, with evidence.',
+          'The College Board\'s sentence about the causes of World War II lists several and then says "especially the rise to power of fascist and totalitarian regimes." That one word gives these governments extra weight among the causes of World War II. It does not rank the causes of both wars, which is today\'s question. Students may disagree with it, with evidence.',
           'The scene is a reconstruction of a road in Poland in September 1939. At least 60 million people died in this war, most of them civilians.'],
         ask: 'The College Board says "especially." Do you agree?',
         listenFor: 'A yes or a no with evidence, and someone who asks how Hitler got the power to choose.' }
@@ -489,10 +491,10 @@ window.BEHISTORICAL_TEACHING = {
       title: 'The same years were full of discovery.',
       footer: 'Communication, transportation, industry, agriculture, medicine: which of these **saved** lives?',
       template: { range: [1900, 1946], tick: 10, events: [
-        { year: 1903, label: '1903', text: 'First airplane flight. Radio already crosses oceans.' },
+        { year: 1903, label: '1903', text: 'First controlled, powered airplane flight. Radio signals already cross the Atlantic.' },
         { year: 1913, label: '1913', text: 'Factory-made ammonia, using nitrogen from the air.' },
         { year: 1919, label: '1919', text: 'Two men fly the Atlantic nonstop.' },
-        { year: 1928, label: '1928', text: 'A mold that kills bacteria: penicillin.' },
+        { year: 1928, label: '1928', text: 'A mold is seen making something that kills bacteria: penicillin.' },
         { year: 1938, label: '1938', text: 'Scientists in Berlin split the uranium atom.' },
         { year: 1945, label: '1945', text: 'One bomb destroys most of Hiroshima.' }
       ] },
@@ -525,22 +527,23 @@ window.BEHISTORICAL_TEACHING = {
         listenFor: 'It is both. The people using it decided which.' }
     },
     {
-      phase: 'loop', kind: 'feedback-loop', eyebrow: 'VI · Weigh It · Causes on Causes', kc: 'KC-6.2',
+      phase: 'loop', kind: 'cause-chain', eyebrow: 'VI · Weigh It · Causes on Causes', kc: 'KC-6.2',
       title: 'The causes worked on each other.',
-      footer: 'A cause of one war can be an **effect** of the last one.',
-      template: { centerLabel: 'Two wars, one ring', center: 'The first war made causes of the second.', nodes: [
-        { tag: 'Before 1914, and after 1945', name: 'Old orders crack', text: 'China and the Balkans first; overseas empires later' },
-        { tag: '1914 to 1918', name: 'The first war', text: 'Breaks the Russian, Ottoman and other empires', key: true },
-        { tag: '1919 to 1932', name: 'An angry peace', text: 'A hated treaty, then the Depression' },
-        { tag: '1931 to 1939', name: 'Governments choose war', text: 'Manchuria, Ethiopia, China, Poland' },
-        { tag: '1939 to 1945', name: 'The second war', text: 'Leaves Britain, France and others too weak to hold their empires', key: true }
-      ] },
+      footer: 'The first war made causes of the second. After 1945, **overseas empires** cracked next.',
+      template: { steps: [
+        { tag: 'Before 1914', label: 'Old orders crack', text: 'China and the Balkans' },
+        { tag: '1914 to 1918', label: 'The first war', text: 'Breaks the Russian, Ottoman and other empires' },
+        { tag: '1919 to 1932', label: 'An angry peace', text: 'A hated treaty, then the Depression', key: true },
+        { tag: '1931 to 1939', label: 'Leaders choose war', text: 'Manchuria, Ethiopia, China, Poland' },
+        { tag: '1939 to 1945', label: 'The second war', text: 'Leaves Britain and France too weak to hold their empires' }
+      ], links: ['so', 'then', 'so', 'then'] },
       notes: { minutes: 2,
-        keys: ['KC-6.2: unprecedented worldwide conflicts', 'Go around the ring once', 'First war makes causes of the second', 'Last arrow: a new round, after 1945', 'That is why the car came back'],
-        land: ['KC-6.2 says that peoples and states challenged the existing order in varying ways, leading to unprecedented worldwide conflicts. The ring shows that the challenges fed one another.',
-          'Go around once. Say each arrow with "because." The first war broke the empires of Russia, Austria-Hungary, Germany and the Ottomans, and left the peace that Hitler used.',
-          'The last arrow brings a new round, not the old one: after 1945 different empires crack. Britain, France and the Netherlands came out of the second war too weak to hold most of their overseas empires for long. That is Unit 8, and it is the end of KC-6.2.I: maritime empires gave way to new states by the century\'s end.',
-          'The ring does not mean it had to happen. At every step someone chose.'],
+        keys: ['KC-6.2: unprecedented worldwide conflicts', 'Go along the chain once', 'First war makes causes of the second', 'Manchuria: army officers chose', 'After 1945: overseas empires', 'That is why the car came back'],
+        land: ['KC-6.2 says that peoples and states challenged the existing order in varying ways, leading to unprecedented worldwide conflicts. The chain shows that the challenges fed one another.',
+          'Go along it once. Say each arrow with "because." The first war broke the empires of Russia, Austria-Hungary, Germany and the Ottomans, and left the peace that Hitler used.',
+          'The last leaders on the chain did not all sit in a government. In Manchuria in 1931 army officers chose, without orders from Tokyo; Mussolini, Japan\'s leaders in 1937 and Hitler chose the rest.',
+          'The footer looks ahead: after 1945 different empires crack. Britain, France and the Netherlands came out of the second war too weak to hold most of their overseas empires for long. That is Unit 8, and it is the end of KC-6.2.I: maritime empires gave way to new states by the century\'s end.',
+          'The chain does not mean it had to happen. At every step someone chose.'],
         ask: 'Pick one arrow. Say it with "because."',
         listenFor: 'How one led to the other, not only that it came first.' }
     },
@@ -549,14 +552,15 @@ window.BEHISTORICAL_TEACHING = {
       title: 'Take one cause away. What might change?',
       footer: 'Nobody can run history again. The better **argument** wins.',
       template: { terms: [
-        { word: 'Empire', without: 'Without competition for empire: less to fight over, probably. But most quarrels over empire were settled.' },
-        { word: 'Weak peace, hard times', without: 'Without them: hard to see how Hitler wins so many votes.' },
+        { word: 'Empire', without: 'Without competition for empire: probably less to fight over. But the quarrels over Morocco were settled.' },
+        { word: 'Hard times', without: 'Without the Depression: the Nazis might have stayed a small party. In 1928 they won under 3 percent.' },
         { word: 'Leaders who chose war', without: 'Without them: the pressure is still there, but maybe no war.' },
         { word: 'Science', without: 'Without it: the wars probably still come, but smaller.' }
       ] },
       notes: { minutes: 2,
-        keys: ['Each card is an argument, not a fact', 'Students disagree with one, with evidence', 'Listen for might and probably', 'Which removal changes most?'],
+        keys: ['Each card is an argument, not a fact', 'Students disagree with one, with evidence', 'Listen for might and probably', 'Which removal changes most?', 'Take away one thing at a time'],
         land: ['Every line on this slide can be argued with, and should be. Ask pairs to choose one card and disagree with it, using evidence.',
+          'Change one thing and keep the rest. The hard times card takes away the Depression and leaves the Treaty of Versailles in place, because 1928 shows what the treaty did without it.',
           'The cause whose removal changes the most is a strong candidate for "most significant." That is what the third test is for.',
           'Students usually split between competition for empire and the leaders who chose war. Good: the redline puts those two together.'],
         ask: 'Which card do you disagree with, and what is your evidence?',
@@ -566,32 +570,36 @@ window.BEHISTORICAL_TEACHING = {
       phase: 'redline', kind: 'redline', eyebrow: 'VII · Make the Argument · Corroborate, Qualify, Modify', kc: 'Unit 7: Learning Objective I',
       title: 'Let the evidence argue back.',
       template: { claimLabel: 'One claim, revised', parts: [
-        { text: 'Competition for empire was the most significant cause of global conflict because it' },
+        { text: 'Competition for empire' },
+        { del: 'was the most significant cause of global conflict' },
+        { ins: 'mattered more than the weak peace', mark: '3' },
+        { text: 'because it' },
         { del: 'was there both times.' },
         { ins: 'built pressure before both wars,', mark: '1' },
         { ins: 'but it became world war only when', mark: '2' },
-        { ins: 'governments chose to fight for what they wanted.', mark: '3' }
+        { ins: 'governments chose to fight for what they wanted.' }
       ], notes: [
         { mark: '1', move: 'corroborate', text: 'Evidence that **agrees**: Morocco 1911, Manchuria 1931, Ethiopia 1935.' },
-        { mark: '2', move: 'qualify', text: 'Evidence that **argues back**: most quarrels over empire were **settled**.' },
-        { mark: '3', move: 'modify', text: 'Rewrite the claim to fit **both**.' }
-      ], result: 'Longer, and **stronger**: it has already answered the other side.' },
+        { mark: '2', move: 'qualify', text: 'Evidence that **argues back**: the quarrels over Morocco were **settled**.' },
+        { mark: '3', move: 'modify', text: 'Rewrite it to fit **both**: from "most" to "more than."' }
+      ], result: 'Smaller, and **stronger**: it claims only what this evidence can show.' },
       notes: { minutes: 3,
         keys: ['6.D: corroborate, qualify, or modify', 'A claim being tested, not a fact', 'Agrees: Morocco, Manchuria, Ethiopia', 'Argues back: rivals became partners', 'Modify: fit both', 'Students must pick another cause'],
         land: ['Read the first claim without the red: "Competition for empire was the most significant cause of global conflict because it was there both times."',
           'Corroborate: more evidence that agrees. Morocco in 1911, Manchuria in 1931, Ethiopia in 1935, Hitler\'s aim of land in the east.',
           'Qualify: evidence that argues back. Morocco itself was settled. France and Russia, Britain\'s old rivals for colonies, became its partners. The second war came after governments that wanted war took power.',
-          'Modify: rewrite it to fit both. The new claim is longer. It is also harder to knock down.',
+          'Modify: rewrite it to fit both. The first claim said "most," but this evidence never tested empire against nationalism or against the leaders who chose war. So the new claim names the one rival it can beat: the weak peace, which came only before the second war.',
+          'If a student says that the choice to fight mattered more than empire, that is a good claim. It is theirs to make in Checkpoint 2.',
           'The class has now used this cause. In Checkpoint 2 students must choose another one.'],
-        ask: 'Why is the longer claim stronger?',
-        listenFor: 'It has already answered the best evidence against it.',
+        ask: 'Why is the smaller claim stronger?',
+        listenFor: 'It says only what the evidence shows, and it has already answered the other side.',
         ap: 'This is the complexity move on the essay rubrics: a claim that takes in evidence against itself.' }
     },
     {
       phase: 'frame', kind: 'sentence-frame', eyebrow: 'VII · Make the Argument · Sentence Frame', kc: 'Unit 7: Learning Objective I',
       title: 'Say it in one sentence.',
       footer: '**More than** makes it a ranking. **Although** lets the evidence argue back.',
-      template: { frame: '{{My cause}} mattered more than {{another cause}} because {{the test it passed}}, although {{the evidence that argues back}}.', exampleLabel: 'Filled in', example: '**Competition for empire** mattered more than **the weak peace** because **it was there before both wars**, although **most quarrels over empire were settled without a great war**.' },
+      template: { frame: '{{My cause}} mattered more than {{another cause}} because {{the test it passed}}, although {{the evidence that argues back}}.', exampleLabel: 'Filled in', example: '**Competition for empire** mattered more than **the weak peace** because **it built pressure before both wars**, although **the quarrels over Morocco were settled without a great war**.' },
       notes: { minutes: 1,
         keys: ['"More than" answers "relative"', '"Because" names a test', '"Although" is the qualify move', 'The example uses the class claim'],
         land: ['The frame does the objective\'s work: a ranking, a reason and a limit.',
@@ -626,7 +634,7 @@ window.BEHISTORICAL_TEACHING = {
         keys: ['All four, in this order', 'Skill Builder: corroborate, qualify, modify', 'Checkpoint 1: two wars, two jobs', 'Evidence Lab: one card per cause', 'Checkpoint 2: not competition for empire', 'Unfinished Checkpoint 2 = homework'],
         land: ['These four modules, with the First & 10, are the lesson\'s required work. Each button opens the lesson page.',
           'The Skill Builder (Module 05) repeats the redline moves on a different claim: that dictators mattered most because they chose war. The evidence that argues back is 1914.',
-          'Checkpoint 1 (Module 06), with no coach, asks for one cause of each war and its job, then what was new the second time. Checkpoint 2 (Module 10) is the learning objective: a ranking, tested. Socrates is told the skill is Causation.',
+          'Checkpoint 1 (Module 06), with no coach, asks for one cause of each war, its job, and how it did that job (the board does not say how), then what was new the second time. Checkpoint 2 (Module 10) is the learning objective: a ranking, tested. Socrates is told that the reasoning process is Causation; the AP skill students practice is 6.D, Argumentation.',
           'Early finishers, optional: the Primary Source (Module 08), Du Bois in 1915, or the Causation Matrix (Module 09).'],
         ask: 'Does your claim say "more than"?',
         listenFor: 'Checkpoint 1: a job and evidence for each cause. Checkpoint 2: an ending that is different from the beginning.' }
@@ -654,8 +662,8 @@ window.BEHISTORICAL_TEACHING = {
   const full = [
     { name: 'Old orders breaking', cells: ['==Opened the door==', 'Yes: the ==Balkans==', 'Yes: China, ==Manchuria==', 'Fewer openings, ==maybe==. Mexico: not enough alone'] },
     { name: 'Competition for empire', cells: ['==Built the pressure==', 'Yes: ==Morocco==', 'Yes: ==Manchuria, Ethiopia==, land in the east', 'Less to fight over, ==probably=='] },
-    { name: 'Nationalism, alliances', cells: ['Built the pressure; ==made it bigger==', 'Yes: ==Serbia==; Germany\'s promise', 'Nationalism: yes, ==more extreme==', '1914 ==might== stay a Balkan war'] },
-    { name: 'Weak peace, hard times', cells: ['==Opened the door==', '==No==: they came after', 'Yes: Versailles; ==six million== out of work', '==Hard to see how== Hitler wins 37 percent'] },
+    { name: 'Nationalism, alliances', cells: ['Built the pressure; ==made it bigger==', 'Yes: ==Serbia==; Germany\'s promise', 'Yes: ==more extreme==; a promise to defend ==Poland==', '1914 ==might== stay a Balkan war'] },
+    { name: 'Weak peace, hard times', cells: ['==Opened the door==', '==No==: they came after', 'Yes: Versailles; ==six million== out of work', 'No Depression: the Nazis ==might== have stayed small'] },
     { name: 'Governments choosing war', cells: ['==Chose war==', 'Yes: risks in ==several capitals==', 'Yes: ==conquest== by force', 'Pressure, but ==maybe== no war'] },
     { name: 'Science and technology', cells: ['==Made it bigger==', 'Yes: ==ammonia==, made from 1913', 'Yes: ==fission==, 1938; then the bomb', 'War ==probably== still comes, but smaller'] }
   ];

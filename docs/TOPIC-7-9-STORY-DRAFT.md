@@ -87,8 +87,8 @@ kind of thing. Think of a fire. Dry wood is not a match, and a match is not the 
 - Someone **chose war** (the match).
 - It **made the war bigger** (the wind).
 
-Then put it through three tests. **Was it there before the first war? Was it there before the second?
-And if you take it away, does the war still come?** Nobody can rerun history, so the last test never has a
+Then put it through three tests. **Did it help start the first war, or make it bigger? Did it do that in the
+second? And if you take it away, what might have changed?** Nobody can rerun history, so the last test never has a
 certain answer. It has a better or worse argument.
 
 **II. The old orders break (KC-6.2.I, KC-6.2.I.A, KC-6.2.II.D).** In 1900 Western powers dominated the world's
@@ -99,8 +99,8 @@ Mexico's president, Porfirio Díaz, jailed his opponent and declared himself the
 political crisis became a revolution.
 
 What job did this do? **It opened doors.** When the Ottomans were pushed out of the Balkans, Serbia nearly doubled in size, and
-Austria-Hungary saw a danger next door. When China had no strong government, Japan's army could take
-Manchuria in 1931. But a broken order does not always bring a world war. Mexico's revolution cost
+Austria-Hungary saw a danger next door. China's new government was weak in the northeast, and in 1931
+officers of Japan's army invaded Manchuria there; within months they held it. But a broken order does not always bring a world war. Mexico's revolution cost
 hundreds of thousands of lives, and the United States sent in troops more than once, yet it never became a world war. And the
 arrow runs both ways: the First World War itself finished off the Russian and Ottoman empires. A cause can be an effect too.
 
@@ -109,19 +109,20 @@ nearly came to blows over Morocco in 1905 and 1911. **Nationalism:** many Serbs 
 one country, and Austria-Hungary feared that would pull its empire apart. **Alliances:** promises tied the great powers
 into two groups. On 28 June 1914 a Bosnian Serb student shot the heir to Austria-Hungary's throne in Sarajevo.
 Then leaders chose. Germany promised Austria-Hungary its support. Austria-Hungary attacked Serbia. Russia
-mobilized. Germany declared war on Russia and France and marched through Belgium, and Britain came in. In
+ordered its whole army to get ready (30 July; secret preparations had begun days earlier). Germany declared war on Russia and France and marched through Belgium, and Britain came in. In
 under six weeks a murder in the Balkans had become a war of great powers, and because those powers had
 empires, soldiers from India and Africa were soon fighting in it. About 9 million soldiers died.
 
-**IV. The second war.** Some causes were still there in the 1930s. **Competition for empire** was: Japan took
+**IV. The second war.** Some causes were still there in the 1930s. **Competition for empire** was: Japan's army invaded
 Manchuria in 1931, Italy invaded Ethiopia in 1935, and Hitler wanted land in the east of Europe. Two causes were new.
-**A weak peace:** the Treaty of Versailles took land, colonies and most of Germany's army, and many Germans hated it, but the
-winners did not act together to enforce it. **Hard times:** the Depression left about six million Germans without work by 1932, and the Nazi
+**A weak peace:** the Treaty of Versailles took land, colonies and most of Germany's army, and many Germans hated it, and when
+Hitler broke it in the Rhineland in 1936, Britain and France did not use force to stop him. **Hard times:** the Depression left about six million Germans without work by 1932, and the Nazi
 vote went from under 3 percent in 1928 to 37 percent in July 1932. Anger and hard times opened the door. **An
 extremist government walked through it and chose war.** In November 1937 Hitler told his commanders in private that
 Germany's problem could be solved "only by the use of force." In 1937 Japan's leaders widened their war in
-China. On 1 September 1939 Germany invaded Poland. The College Board's own sentence about this war
-says "especially" when it gets to these governments: that is a claim about relative significance. At least 60 million
+China. On 1 September 1939 Germany invaded Poland; Britain and France had promised to defend it, and declared war
+two days later. The College Board's own sentence about this war
+says "especially" when it gets to these governments: that gives them extra weight for World War II, not for both wars. At least 60 million
 people died, most of them civilians.
 
 **V. Science: bread and bombs (KC-6.1).** The same years were full of discovery. Radio carried voices across oceans. Airplanes went from
@@ -147,13 +148,14 @@ used. That is why the railway car came back.
 - **Claim:** "Competition for empire was the most significant cause of global conflict because it was there both times."
 - **Corroborate** (more evidence that agrees): Morocco in 1911; Manchuria in 1931; Ethiopia in 1935;
   Hitler's aim of land in the east.
-- **Qualify** (evidence that argues back): most quarrels over empire were settled without a great war. Britain's old
+- **Qualify** (evidence that argues back): both quarrels over Morocco were settled without a great war. Britain's old
   rivals for colonies, France and Russia, became its partners. And the Second World War came when governments that wanted war took power.
-- **Modify** (rewrite the claim to fit all of it): "Competition for empire was the most significant cause of global
-  conflict because it built pressure before both wars, but it became world war only when governments chose to fight for
+- **Modify** (rewrite the claim to fit all of it): "Competition for empire mattered more than the weak peace
+  because it built pressure before both wars, but it became world war only when governments chose to fight for
   what they wanted."
 
-The new claim is longer and stronger, because it already answers the evidence against it. Other claims can win. A student can argue for
+The new claim is smaller and stronger. It no longer says "most": this evidence shows only that empire beats one rival, the weak
+peace, which came too late to cause the first war. Other claims can win. A student can argue for
 governments that chose war, for nationalism, or for the broken old orders. What makes an answer good is the test it passed.
 
 **Landing.** In 1945 the fighting stopped, and the old empires were running out of time. Two countries that had fought on the same side, the
@@ -191,11 +193,11 @@ second war certain; Germany alone was blamed by name in 1919; technology starts 
 1. **Teacher Preflight.** 2. **BeReady** (7.8, 7.6, 7.4, 7.1). 3. **The question** (cinematic): the railway car in the forest.
 4. **Road map**, seven sections. 5. **First & 10.**
 6. **I** The car, twice; the four jobs; the three tests.
-7. **II** The old orders break: three empires; doors opened in the Balkans and China; Mexico, the war that stayed home.
+7. **II** The old orders break: three empires; doors opened in the Balkans and China; Mexico, the revolution that never became a world war.
 8. **III** The first war: what built the pressure; how a murder became a world war; who chose.
 9. **IV** The second war: what was still there, what was new; the door and the choice.
 10. **V** Science: one discovery, two uses; which job?
-11. **VI** Weigh it: the board (it grows by rows from section II on, and comes back full as the retelling slide); how the causes set each other off.
+11. **VI** Weigh it: the board (it grows by rows from section II on, and comes back full as the retelling slide); how the causes set each other off, as a chain.
 12. **VII** Make the argument: the claim tested in the open; the sentence frame.
 13. **Work Time.** 14. **Landing**: to Unit 8.
 

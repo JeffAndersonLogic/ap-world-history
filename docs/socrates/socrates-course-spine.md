@@ -1291,10 +1291,10 @@ Strong answer checklist: Name one consequence for people, with an example. Name 
 
 **AP skill focus.** Argumentation practice: corroborate, qualify and modify a claim.
 
-**Checkpoint 1 prompt.** First, choose ONE cause of World War I and ONE cause of World War II. For each, say which job it did (built the pressure, opened the door, chose war, or made the war bigger) and give specific evidence. Then compare the two wars. Name ONE cause that was there before both, and ONE cause that was new before the second. Explain why the new one could not have caused the first war.
-Strong answer checklist: Name the job, then prove it with a person, a place, a date or a number. For the cause that was there both times, give evidence from both wars. For the new cause, think about when it began.
+**Checkpoint 1 prompt.** First, choose ONE cause of World War I and ONE cause of World War II. For each, say which job it did (built the pressure, opened the door, chose war, or made the war bigger). Then use specific evidence to explain HOW it did that job. Your board has the evidence; the explanation is yours. Next, compare the two wars. Name ONE cause that was there before both, and ONE cause that was new before the second. Explain why the new one could not have caused the first war.
+Strong answer checklist: Name the job, then prove it with a person, a place, a date or a number. Then say how: "This helped bring on the war because ..." For the cause that was there both times, give evidence from both wars. For the new cause, think about when it began.
 
-**Checkpoint 2 prompt.** Which cause of global conflict since 1900 mattered most? Choose any cause except competition for empire, which we argued in class. Make a claim that says your cause mattered MORE than one other cause, and why. Give two pieces of specific evidence that agree. Then give one piece of evidence that argues back, and answer it. End by rewriting your claim so that it fits all of your evidence.
+**Checkpoint 2 prompt.** In class we argued for competition for empire. Now build a claim of your own. Choose a DIFFERENT cause of global conflict since 1900. Claim that it mattered MORE than one other cause, and say why. Give two pieces of specific evidence that agree. Then give one piece of evidence that argues back, and answer it. End by rewriting your claim so that it fits all of your evidence.
 Strong answer checklist: Say more than what: your cause, and the cause it beats. Use evidence from both wars if your cause was there both times. If it was not, say so before someone else does. If you take your cause away, what might have changed? Write "might" or "probably." Your last sentence should be different from your first one.
 
 ## 7.12 Old Orders and Rival Powers

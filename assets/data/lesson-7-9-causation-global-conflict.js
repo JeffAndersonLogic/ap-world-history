@@ -52,7 +52,7 @@ window.BEHISTORICAL_LESSON = {
   ],
   successCriteria: [
     {
-      criteria: "I can choose one cause of World War I and one cause of World War II, name the job each one did, and support each with specific evidence.",
+      criteria: "I can choose one cause of World War I and one cause of World War II, name the job each one did, and use specific evidence to explain how it did that job.",
       kc: "Unit 7: Learning Objective I",
       theme: "Causation"
     },
@@ -107,7 +107,7 @@ window.BEHISTORICAL_LESSON = {
   ],
   lecture: {
     title: "Causation in Global Conflict: The Same Railway Car, Twice",
-    intro: "You already know the causes from Topics 7.1 to 7.7. Today you weigh them. For each cause ask what job it did. Then test it: was it there before the first war? Was it there before the second? If you take it away, does the war still come?",
+    intro: "You already know the causes from Topics 7.1 to 7.7. Today you weigh them. For each cause ask what job it did. Then test it: did it help start the first war, or make it bigger? Did it do that in the second? If you take it away, what might have changed?",
     videos: [
       {
         title: "Heimler's History, AP World Topic 7.2: Causes of World War I",
@@ -142,7 +142,7 @@ window.BEHISTORICAL_LESSON = {
         title: "II. The Old Orders Break",
         bullets: [
           "The Qing fell in **1912**. The Russian tsar fell in **1917**, and communists took power that year. The Ottoman Empire was gone by **1922**.",
-          "Broken orders **opened doors**. The Ottomans were pushed out of most of the Balkans, and Serbia nearly doubled in size. China had no strong government, and Japan's army took Manchuria in **1931**.",
+          "Broken orders **opened doors**. The Ottomans were pushed out of most of the Balkans, and Serbia nearly doubled in size. China's government was weak in the northeast, and officers of Japan's army invaded Manchuria there in **1931**.",
           "They did not always bring a world war. **Mexico's revolution**, from a political crisis in 1910, cost hundreds of thousands of lives and never became one.",
           "The arrow runs both ways: World War I finished off the Russian and Ottoman empires."
         ],
@@ -172,9 +172,9 @@ window.BEHISTORICAL_LESSON = {
         title: "IV. The Second War",
         bullets: [
           "**Still there**: competition for empire (Manchuria 1931, Ethiopia 1935, Hitler's aim of land in the east) and nationalism, now more extreme.",
-          "**New, and it opened the door**: a weak peace that many Germans hated and the winners did not act together to enforce, and the Great Depression, with about six million Germans out of work by 1932.",
-          "**Chose war**: extremist governments planned to take land by force. Germany invaded Poland on 1 September 1939.",
-          "The College Board says **\"especially\"** when it gets to these governments. That one word is a ranking."
+          "**New, and it opened the door**: a weak peace that many Germans hated and that Britain and France did not use force to defend in 1936, and the Great Depression, with about six million Germans out of work by 1932.",
+          "**Chose war**: extremist governments planned to take land by force. Germany invaded Poland on 1 September 1939. **Made it bigger**: Britain and France had promised to defend Poland.",
+          "The College Board says **\"especially\"** when it gets to these governments. That one word gives them extra weight, for World War II."
         ],
         image: {
           title: "Berlin, 4 May 1932",
@@ -220,7 +220,7 @@ window.BEHISTORICAL_LESSON = {
     url: "../assets/images/instructional-maps/topic-7-9.svg",
     sourceUrl: "../assets/images/instructional-maps/topic-7-9.svg",
     caption: "A BeHistorical instructional map: places where the causes of the two world wars can be seen, and one revolution that never became a world war. Shaded regions are approximate, not borders.",
-    intro: "Green marks trouble before the first war. Purple marks invasions of the 1930s; the last of them, in Poland, is where the war in Europe began. Tan marks Mexico, where a revolution stayed at home. One dot marks the railway car, which belongs to both wars.",
+    intro: "Green marks trouble before the first war. Purple marks invasions of the 1930s; the last of them, in Poland, is where the war in Europe began. Tan marks Mexico, where a revolution never became a world war. One dot marks the railway car, which belongs to both wars.",
     prompt: "Choose one green place and one purple place. For each one, say which cause you can see there. Then look at the whole map. How many of the colored places are outside Europe? What does that tell you about the word \"global\" in this topic's title?",
     notes: [
       "**Green, before the first war**: Morocco, where Germany challenged France in 1905 and 1911, and the Balkans, where the Ottomans lost nearly all their land in Europe in 1912 and 1913.",
@@ -231,7 +231,7 @@ window.BEHISTORICAL_LESSON = {
   },
   deepReading: {
     title: "The Car in the Clearing",
-    desc: "A longer companion to the First & 10. Watch a revolution stay at home, see what the promises of 1914 did, look at the vote that let Hitler in, follow one invention from the bakery to the shell factory, and listen to historians disagree about who and what to blame. Optional, for students who want to know more.",
+    desc: "A longer companion to the First & 10. Meet a revolution that never became a world war, see what the promises of 1914 did, look at the election that made the Nazis the largest party, follow one invention from the bakery to the shell factory, and listen to historians disagree about who and what to blame. Optional, for students who want to know more.",
     url: "deep-reading-topic-7-9-causation-global-conflict.html"
   },
   first10: {
@@ -249,7 +249,7 @@ window.BEHISTORICAL_LESSON = {
     intro: "W. E. B. Du Bois was an American historian and a leader in the fight for the rights of Black Americans. In May 1915, nine months into World War I, he published an article called \"The African Roots of War\" in a magazine, the Atlantic Monthly. Many writers explained the war by looking only at Europe, and above all at the Balkans. These lines are quoted word for word; an ellipsis marks words left out. Some words to know: a \"prime cause\" is a main cause; \"Dark Continent\" was a name many writers then used for Africa; a \"magazine\" here is a room full of gunpowder; a \"conflagration\" is a huge fire; \"averted\" means stopped just in time; \"mere habit\" means only habit. Fashoda, in what is now South Sudan, and Agadir, in Morocco, were places where European powers nearly fought over African land, in 1898 and 1911.",
     text: "Yet in a very real sense Africa is a prime cause of this terrible overturning of civilization which we have lived to see; and these words seek to show how in the Dark Continent are hidden the roots, not simply of war to-day but of the menace of wars to-morrow. ...<br><br>From Fashoda to Agadir, repeatedly the spark has been applied to the European magazine and a general conflagration narrowly averted. We speak of the Balkans as the storm-centre of Europe and the cause of war, but this is mere habit. The Balkans are convenient for occasions, but the ownership of materials and men in the darker world is the real prize that is setting the nations of Europe at each other's throats to-day.",
     questions: [
-      "Which cause does Du Bois say mattered most? Which place does he say people talk about only out of \"habit\"? Copy one phrase that shows him ranking one above the other.",
+      "Which place does Du Bois say people blame for the war only out of \"habit\"? What does he say is a deeper cause than the trouble there? Copy one phrase that shows him ranking one above the other.",
       "He uses the idea of a fire, as this lesson does: a spark, a room full of gunpowder, a huge fire. Where is the room full of gunpowder, and what were the sparks? Then look at \"the real prize.\" Which job does he give the fight over land and workers: built the pressure, opened the door, chose war, or made the war bigger?",
       "Now test him. Give one piece of evidence from this unit that corroborates (agrees with) his claim, and one that argues back. Why might a Black American writer in 1915 notice a cause that other writers missed?"
     ]
@@ -257,8 +257,8 @@ window.BEHISTORICAL_LESSON = {
   beSurreal: {
     title: "BeSurreal: The Day War Was Given Up",
     desc: "Paris, 27 August 1928.",
-    intro: "Imagine you are in the room. Men in dark suits come forward one at a time and sign the same page with a gold pen. They speak for fifteen governments. The page says that they \"condemn recourse to war for the solution of international controversies, and renounce it, as an instrument of national policy.\" In plain words, they promise to give up war as a way to get what they want. Germany's foreign minister signs. So do the men who speak for Italy and Japan.",
-    detail: "The scene is imagined, but the pact is real. In time, most of the independent countries in the world joined it. It said that a country that went to war would lose the pact's protection. It did not say who would stop that country, or how. Three years later Japan's army took Manchuria. In 1935 Italy invaded Ethiopia. In 1939 Germany invaded Poland. The pact was never canceled.",
+    intro: "Imagine you are in the room. Men in dark suits come forward one at a time and sign the same page with a gold pen. They speak for fifteen governments. The page says that they \"condemn recourse to war for the solution of international controversies, and renounce it, as an instrument of national policy in their relations with one another.\" In plain words, they promise each other to give up war as a way to get what they want. Germany's foreign minister signs. So do the men who speak for Italy and Japan.",
+    detail: "The scene is imagined, but the pact is real. In time, most of the independent countries in the world joined it. Its opening lines said that a country that used war to get what it wanted should lose the benefits of the pact. It did not say who would stop that country, or how. Three years later Japan's army invaded Manchuria. In 1935 Italy invaded Ethiopia. In 1939 Germany invaded Poland. The pact was never canceled.",
     prompt: "Was the pact of 1928 worth signing? Answer with the word \"because.\" Then use it to test one cause from today: Germany, Italy and Japan all promised to give up war, and all three started wars anyway. Does that make their leaders' choice a bigger cause, or a smaller one? Why?"
   }
 };

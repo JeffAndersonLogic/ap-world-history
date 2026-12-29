@@ -21,12 +21,12 @@ decides truth. "Excerpt" means the source was read in search results, not in ful
 | 11 November 1918: the armistice was signed before dawn in Foch's railway car in the forest near Compiègne | SD, F10, LD, RC, DR, Deck, MAP | Musée de l'Armistice (musee-armistice-14-18.fr): signed at 5:15 a.m.; Wagons-Lits car 2419D. Some accounts give 5:10 or 5:12, so surfaces say "before dawn". | VERIFIED |
 | The car was put in a museum building in the clearing, a few meters from where it had stood | SD, F10, DR, Deck | Wikipedia, "Compiègne Wagon": "a few meters from the exact site of the signing ceremony"; opened 11 November 1927; paid for with the help of the American Arthur Henry Fleming (the museum's site agrees on Fleming). | VERIFIED |
 | A stone there said the "criminal pride of the German Empire" had been beaten | SD, F10, DR, Deck | French text, several sources (Wikipedia, "Glade of the Armistice"; Traces of War; Shirer's diary, excerpts): "Ici, le 11 novembre 1918, succomba le criminel orgueil de l'Empire allemand, vaincu par les peuples libres qu'il prétendait asservir." Translations differ; the quoted phrase is common to them. | VERIFIED |
-| 1940: Hitler had the car pulled out of the museum and set where it had stood in 1918, came on 21 June, and France signed on 22 June | SD, F10, LD, RC, DR, Deck, MAP | Museum site and Wikipedia agree: "On 21 June 1940, the car was removed from its museum building and placed on the exact spot it had been in 1918. On 22 June 1940 the signing took place." Hitler left before the terms were discussed, so no surface says he signed. | VERIFIED |
+| 1940: Hitler had the car pulled out of the museum and set where it had stood in 1918, came on 21 June, and France signed on 22 June (Huntziger for France, Keitel for Germany) | SD, F10, LD, RC, DR, Deck, MAP | Museum site and Wikipedia agree: "On 21 June 1940, the car was removed from its museum building and placed on the exact spot it had been in 1918. On 22 June 1940 the signing took place." Hitler left before the terms were discussed, so no surface says he signed. | VERIFIED |
 | How the car was destroyed | none | Sources disagree (burned by SS men, or in a fire set by bombing; 1945, or earlier). At most "it did not survive the war". | REMOVED |
 | Germany defeated France in six weeks | SD, F10, Deck | 10 May to 22 June 1940: six weeks and one day. | VERIFIED |
 | "One car, two wars, not quite twenty-two years apart" | SD, F10, Deck | 11 November 1918 to 22 June 1940: 21 years, 7 months. | VERIFIED |
 | The four jobs of a cause and the three tests | all | The course's own teaching device, not a historian's scheme; surfaces present it as a tool. "Take it away" answers are always worded as arguments. | VERIFIED |
-| Mexico's revolution cost hundreds of thousands of lives | SD, F10, DR, Deck | R. McCaa, "Missing Millions" (2003): about 1.4 million excess deaths; other estimates run from about half a million to two million. "Hundreds of thousands" holds at the low end. | NARROWED |
+| Mexico's revolution cost hundreds of thousands of lives | SD, F10, DR, Deck | R. McCaa, "Missing Millions" (2003): about 1.4 million excess deaths; his table of earlier estimates lists deaths from 0.2 to 2.1 million (users.pop.umn.edu/~rmccaa/missmill/mxrevtbl.htm). "Hundreds of thousands" holds at the low end; the deep reading gives the range and his figure. | NARROWED |
 | United States troops went into Mexico more than once during its revolution (1914; 1916 to 1917; briefly in June and August 1919) | SD, F10, Deck | Naval History and Heritage Command, "Veracruz 1914"; US Army Center of Military History, *The Mexican Expedition, 1916-1917*; FRUS 1919 vol. II, "Crossing into Mexico by American troops ... June 15-16, 1919". Was "twice". | NARROWED |
 | Fritz Haber and Carl Bosch worked out how to make ammonia using nitrogen from the air, before the first war; factory production from 1913 | SD, F10, LD, RC, DR, Deck | Science History Institute, "Fritz Haber"; A. S. Travis, "The Synthetic Nitrogen Industry in World War I": "In 1913, the monthly output of the Haber-Bosch process at Oppau was ... 600 tons of ammonia". | VERIFIED |
 | Britain's navy cut Germany off from Chile's nitrates, and German factories turned to nitrogen from the air for explosives | SD, F10, LD, RC, DR, Deck | Travis: after December 1914 "the direct supply of Chilean saltpetre was cut off from Germany by the Royal Navy's blockade"; the cyanamide process "and, increasingly, Haber-Bosch processes were of critical importance". Cyanamide mattered more at first, so surfaces say ammonia "helped", never that it alone kept Germany fighting. | NARROWED |
@@ -67,12 +67,12 @@ decides truth. "Excerpt" means the source was read in search results, not in ful
 | Díaz jailed his opponent, Madero, in 1910 and declared himself the winner | SD, F10, DR, Deck | 7.1 ledger. | VERIFIED |
 | The Ottomans lost almost all their land in Europe in 1912 and 1913; Serbia nearly doubled in size; Austria-Hungary saw a danger | SD, F10, LD, RC, DR, Deck, MAP | 7.1 and 7.2 ledgers (Serbia: about 48,300 to 87,300 sq km). | VERIFIED |
 | Morocco, 1905 and 1911: Germany challenged France; both times it was settled | SD, F10, LD, RC, DR, Deck, MAP | 7.2 ledger. "Nearly came to blows" is the surfaces' summary of two war scares. | VERIFIED |
-| 28 June 1914, Sarajevo; the July promises and declarations; great powers at war in under six weeks | SD, F10, LD, DR, Deck, MAP | 7.2 ledger (28 June to 4 August: five weeks and two days). | VERIFIED |
+| 28 June 1914, Sarajevo; the July promises and declarations; Russia's secret preparations (25 and 26 July) and general mobilization (30 July); great powers at war in under six weeks | SD, F10, LD, DR, Deck, MAP | 7.2 ledger (28 June to 4 August: five weeks and two days). | VERIFIED |
 | Soldiers from India and Africa were soon fighting | SD, F10, Deck | 7.2 and 7.3 ledgers (Marseille, September 1914; Togoland, August 1914). | VERIFIED |
 | About 9 million soldiers died in the first war; at least 60 million people in the second, most of them civilians | SD, F10, LD, DR, Deck | 7.2 and 7.67 ledgers. Never compared with each other directly: one counts soldiers only. | NARROWED |
 | Versailles took about 13 percent of Germany's land in Europe, all its colonies and most of its army; Article 231 says "responsibility", never "sole" and never "guilt" | SD, F10, RC, DR, Deck | 7.67 ledger; Avalon text read again for this build. | VERIFIED |
 | About six million Germans registered without work in 1932; the Nazi vote rose from 2.6 percent (1928) to 37 percent (July 1932) | SD, F10, LD, RC, DR, Deck | 7.67 ledger. | VERIFIED |
-| Japan took Manchuria in 1931 and widened the war in July 1937; Italy invaded Ethiopia in October 1935; Germany invaded Poland on 1 September 1939 | SD, F10, LD, RC, DR, Deck, MAP | 7.5 and 7.67 ledgers. | VERIFIED |
+| Officers of Japan's army invaded Manchuria in September 1931 without orders from Tokyo and held the region by early 1932; Japan widened the war in July 1937; Italy invaded Ethiopia in October 1935; Germany invaded Poland on 1 September 1939 | SD, F10, LD, RC, DR, Deck, MAP | 7.5 and 7.67 ledgers. | VERIFIED |
 | November 1937: Hitler told his commanders in private that Germany's problem could be solved "only by the use of force" | SD, F10, RC, DR, Deck | 7.67 ledger (Hossbach record, written up five days later). It shows aims; historians dispute whether it was a plan. | VERIFIED |
 
 ## Review findings
@@ -100,3 +100,39 @@ History: **no supported defect.** Page truth, 2 findings, **both fixed**: the Sk
 Skill Builder: no supported defect. Model answer and notes, 4 findings, **all four fixed**: the last sentence was untrue of Germany's leaders in 1914 and now names Hitler; the teacher notes left out "answer the evidence that argues back"; half of the what-if was stated as certain; and "Serbia accepted most of its demands" is disputed (Clark calls the reply "a highly perfumed rejection"), so all three places now say that Serbia agreed to many demands and offered to let other countries settle the rest. The other two places were the deep reading and a note on slide 14.
 
 **The loop stops here, at its safety valve.** Supported findings by pass: 24, 4, 2, 4. The trend is down to small items: pass 3's history reviewer found nothing, and three of pass 4's four were in teacher-only text. No reviewer has read these last corrections.
+
+### Outside review by ChatGPT, 2026-12-29 (Phase 9E)
+
+27 findings (8 high, 14 medium, 5 low) and 6 claims it could not confirm. Each was checked against the page and a source. **24 fixed as reported or nearly so; 3 fixed in part (10, 11, 14); none rejected whole.**
+
+| # | Finding | What was done |
+|---|---|---|
+| 1 | "Hitler wins 37 percent" for a party's vote in a Reichstag election | Fixed on the board, slide 24, First & 10, deep reading and card. Slide 18's note says that no vote made him chancellor. |
+| 2 | "Was it there before 1914 / 1939?" shut out evidence students are told to use | Fixed. The tests now ask whether a cause helped start each war or made it bigger, with 1937 (China) and 1939 (Europe) as starts. **Kept:** Checkpoint 1's "there before both" and "new before the second", which can be answered and which the date test settles. |
+| 3 | The 1928 pact was cut before "in their relations with one another", and "would lose the pact's protection" was too strong | Fixed. Avalon Project: Article I; preamble, "should be denied the benefits furnished by this Treaty". |
+| 4 | Manchuria: who chose, and when | Fixed on every surface: army officers, invaded in 1931, held by early 1932. |
+| 5 | Slide 6 cue could be read as Hitler signing | Fixed, with the signers in the notes. The First & 10 no longer dates the car's move to 22 June. |
+| 6 | Russia's preparations placed too late | Fixed: 30 July is the order to the whole army; secret preparations began on 25 and 26 July. |
+| 7 | Penicillin called a mold; Oxford credited with the first cure | Fixed. Cecil Paine, Sheffield, 1930: Wainwright and Swan, *Medical History* 30 (1986). |
+| 8 | "Stayed at home": the Mexican Revolution crossed the border | Fixed: "never became a world war". |
+| 9 | The model claim did not show why empire outranks a rival | Fixed. The revised claim now says that empire mattered more than the weak peace, and why. |
+| 10 | Checkpoint 2 asked "which mattered most?" and then barred an answer | Fixed in the wording. **Kept:** students still choose a different cause, because the class has argued that one. |
+| 11 | The finished board answers Checkpoint 1 | Fixed in part: the checkpoint and its criterion now ask how the cause did its job, which the board does not say. **Not used:** banning details that are on the board. |
+| 12 | Alliances missing from the second war; science missing from slide 17 | Fixed: the promise to defend Poland; science added. |
+| 13 | A what-if that removed two causes at once, and wording students were told not to use | Fixed: only the Depression is removed, with "might". |
+| 14 | "Especially" given as the College Board's ranking for both wars; Causation called the skill | Fixed. **Kept:** the Socrates paste still says "Reasoning skill: Causation", the site's standard label for the CED's reasoning process. |
+| 15 | "The winners did not enforce the peace" | Fixed: Britain and France used no force in 1936; France and Belgium did in 1923. |
+| 16 | Haile Selassie's sentence lost its condition | Fixed: the whole sentence, checked against the published English text. |
+| 17 | Two quotations in the deep reading ended early | Fixed: both now run to the end. |
+| 18 | The Du Bois question asked for a ranking he does not make | Fixed: a deeper cause than the Balkans. |
+| 19 | Mombauer: a chosen local war and a risked wider one were merged | Fixed. |
+| 20 | Mexico's estimates start lower | Fixed: 200,000 to about two million; McCaa, about 1.4 million. |
+| 21 | 1903: flight and radio overstated | Fixed: controlled, powered flight; the Atlantic. |
+| 22 | Slide 19: the full-screen button covered the AI label | Fixed in the shared cine-quote template: the label moved to the top. The picture's own date and place now show. |
+| 23 | The 1914 telegram's spelling did not match the 1924 translation | Fixed: "Francis Joseph", "Pan-Slavic" (World War I Document Archive). |
+| 24 | Slide 19's question was answered by its title | Fixed. |
+| 25 | The ring sent 1945 back to 1914 | Fixed: slide 23 is now a chain. |
+| 26 | Triple negative about ammonia | Fixed. |
+| 27 | "Only when" turned three cases into a rule | Fixed: the Balkans and Manchuria are named. |
+
+**Could not confirm.** "Most quarrels over empire were settled" now names Morocco, and "from his notes" is gone from the Hossbach record. The slide 3 note no longer says when in June the photograph was taken. The Oppau year was already marked uncertain, and "might have ended sooner" was already a maybe.
