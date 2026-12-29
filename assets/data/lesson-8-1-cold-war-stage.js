@@ -46,7 +46,7 @@ window.BEHISTORICAL_LESSON = {
     },
     {
       target: "I can explain the historical context of the Cold War: what was already going on, what the war changed, and why it mattered.",
-      kc: "KC-6.2.IV.C.i",
+      kc: "Unit 8: Learning Objective A",
       theme: "Governance"
     }
   ],
@@ -68,7 +68,7 @@ window.BEHISTORICAL_LESSON = {
     },
     {
       criteria: "I can connect a development from the bigger picture to the beginning of the Cold War, and say why it mattered.",
-      kc: "KC-6.2.IV.C.i",
+      kc: "Unit 8: Learning Objective A",
       theme: "Governance"
     }
   ],
@@ -144,7 +144,7 @@ window.BEHISTORICAL_LESSON = {
         title: "III. The Old Empires Come Out Weaker",
         bullets: [
           "Three things had held the empires up, and the war shook each one. The first was **the idea that they could not be beaten**. In **February 1942** Japan captured Singapore, Britain's great base in Southeast Asia, and tens of thousands of prisoners. Japan pushed the Dutch out of Indonesia too. Its own rule was harsh, but millions had now seen European rulers beaten.",
-          "The second was **soldiers**. About **2.5 million** men served in the Indian Army, the largest volunteer army of the war. Many Indians asked why they should fight for the freedom of others and not have it themselves.",
+          "The second was **soldiers**. About **2.5 million** men served in the Indian Army, the largest volunteer army of the war. Many Indians asked why they should fight for the freedom of others and not have it themselves. Britain could no longer be sure of them.",
           "The third was **money**. In August 1945 the United States stopped **Lend-Lease**, the supplies it had been sending its allies. Britain borrowed **$3.75 billion** from the Americans and owed India more than a billion pounds. In 1946 it began to ration bread.",
           "Britain was on the winning side. Winning was not the same as gaining."
         ],
@@ -175,7 +175,7 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "In 1945 about **750 million** people, almost a third of the world, lived under colonial rule. The empires did not plan to let them all go. The Dutch sent soldiers back to Indonesia. The French went back to Vietnam and were at war there by the end of 1946.",
           "In **October 1945** delegates from Africa and the Caribbean met in Manchester, England, at the Fifth **Pan-African** Congress. \"We are determined to be free,\" they wrote.",
-          "This **anti-imperialist** feeling helped to break up empires. Between **1946 and 1949** the Philippines, India, Pakistan, Burma, Ceylon and Indonesia became independent. This is **decolonization**.",
+          "This **anti-imperialist** feeling helped to break up empires. When people organized, went on strike and refused orders, ruling them cost more than a weakened country could pay. Between **1946 and 1949** the Philippines, India, Pakistan, Burma, Ceylon and Indonesia became independent. This is **decolonization**.",
           "It had only begun. In 1950 almost all of Africa was still ruled from Europe."
         ],
         image: {
@@ -206,7 +206,7 @@ window.BEHISTORICAL_LESSON = {
           "**What kept going:** the hope for self-government, the empires' wish to stay, and the distrust between the two allies.",
           "**What changed:** who had the power, and who was willing to wait.",
           "**From list to context:** a list says what else was happening. Context says how it shaped the event.",
-          "Two strong allies were left, and nobody between them was strong enough to keep the peace. **What did they disagree about?** That is Topic 8.2."
+          "Two strong allies were left, and they did not trust each other. **What did they disagree about?** That is Topic 8.2."
         ],
         image: {
           title: "Yalta, February 1945",

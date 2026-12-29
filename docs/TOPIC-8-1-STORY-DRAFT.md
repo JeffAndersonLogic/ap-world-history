@@ -160,7 +160,7 @@ empires wanted to stay, and the two allies did not trust each other. **What chan
 that made possible:** a contest between two superpowers, in a world where hundreds of millions of people were about to choose new governments,
 and both superpowers cared what they would choose.
 
-**Landing.** Two strong allies, and nobody between them strong enough to keep the peace. What did they
+**Landing.** Two strong allies, and they do not trust each other. What did they
 disagree about? That is Topic 8.2.
 
 ## 4. The spine
@@ -218,7 +218,7 @@ student who can refill it from memory can explain the context. Marked `retelling
 - **Owns:** KC-6.2.II, KC-6.2.IV.C.i and learning objective A.
 - **Bridge only:** rival beliefs, the Truman Doctrine as a policy, the Marshall Plan (8.2); alliances, the arms race, proxy wars (8.3);
   how each colony won independence (8.5); partition, Palestine and Israel (8.6). Truman's speech appears for one sentence about Britain.
-- **Hands to 8.2:** "Two strong allies, and nobody between them strong enough to keep the peace. What did they disagree about?"
+- **Hands to 8.2:** "Two strong allies, and they do not trust each other. What did they disagree about?"
 
 ## 9. Visuals each beat needs
 

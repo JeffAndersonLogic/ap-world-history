@@ -105,12 +105,12 @@
       responseType: 'Checkpoint 1',
       skill: 'Continuity and Change',
       terms: ['balance of power', 'superpower', 'economy', 'technology', 'atomic bomb', 'penicillin', 'radar', 'arms industry', 'factories', 'Lend-Lease', 'loan', 'debt', 'rationing', 'Britain', 'France', 'Germany', 'Japan'],
-      focus: ['Name one economic gain and one technological gain, and say what each one let the country do.', 'Name an older power and give one specific detail about what it lost.', 'Say why power is always compared with somebody else\'s.']
+      focus: ['Name one economic gain and one technological gain, and say what each one let the country do.', 'Name an older power and give one specific detail about what it lost.', 'Finish by saying why one half, by itself, is not enough.']
     },
     {
       title: 'Checkpoint 2: The Context of the Cold War',
       subtitle: 'Checks Learning Targets 1 and 3 and Success Criteria 1 and 4.',
-      cardDesc: 'Two parts of the bigger picture, and how they shaped the beginning of the Cold War.',
+      cardDesc: 'The push for self-government, and how one part of the bigger picture shaped the beginning of the Cold War.',
       learningTargets: [lesson.learningTargets[0].target, lesson.learningTargets[2].target],
       successCriteria: [lesson.successCriteria[0].criteria, lesson.successCriteria[3].criteria],
       prompt: 'Explain the historical context of the Cold War. First, explain how people in the colonies pushed for self-government between 1919 and 1950. Name ONE thing that stayed the same and ONE thing that changed, with an example of each. Say how that push helped to break up an empire, and name one new state. Then zoom out. Begin a sentence with "The Cold War began in a world where ..." and use it to connect that push for self-government, or the shift in the balance of power, to the beginning of the Cold War. Finish with "This mattered because ..."',

@@ -1876,7 +1876,9 @@ module.exports = [
       { zone: [80.7, 7.6, 2.6, 3], label: '', tone: 'sage' },
       { zone: [122.5, 12, 4, 7], label: 'PHILIPPINES, 1946', labelSide: 'right', tone: 'sage' },
       { zone: [113, -4.9, 19, 4.3], label: 'INDONESIA, 1949', labelSide: 'bottom', tone: 'sage' },
-      { zone: [15, -1, 19, 19], label: 'AFRICA: MOSTLY COLONIES', tone: 'plum' }
+      { zone: [10, 0, 16, 16], label: 'AFRICA: MOSTLY COLONIES', tone: 'plum' },
+      { zone: [34.5, -9, 6.5, 12], label: '', tone: 'plum' },
+      { zone: [0, 31, 9, 4.5], label: '', tone: 'plum' }
     ],
     points: [
       { at: [139.8, 35.4], label: 'Tokyo Bay', note: '2 September 1945', side: 'right' },

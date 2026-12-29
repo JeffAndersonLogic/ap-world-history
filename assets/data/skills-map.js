@@ -15361,7 +15361,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "criteria": [
             "Name one economic gain and one technological gain, and say what each one let the country do.",
             "Name an older power and give one specific detail about what it lost.",
-            "Say why power is always compared with somebody else's."
+            "Finish by saying why one half, by itself, is not enough."
           ],
           "learningTargets": [
             "I can explain how economic and technological gains during World War II shifted the global balance of power."
@@ -15429,7 +15429,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "02",
           "module": "First & 10, Question 1",
           "label": "Module 02, First & 10, Question 1",
-          "prompt": "People in the colonies hoped for self-government after BOTH world wars. Explain ONE thing that stayed the same from 1919 to 1945, and ONE thing that was different the second time.",
+          "prompt": "Compare the people in the colonies who spoke up in 1919 with those who spoke up in 1945. Explain ONE thing that stayed the same, and ONE thing that was different the second time.",
           "skill": "Continuity and Change",
           "skills": [
             "Continuity and Change"

@@ -338,7 +338,7 @@ window.BEHISTORICAL_TEACHING = {
       title: 'One man spoke up after both wars.',
       template: {
         job: 'Self-rule', jobLabel: 'Same hope',
-        left: { tag: 'After the first war', name: 'Paris', when: '1919', text: 'A list of eight requests goes to the peace conference. A free press is one. It does nothing.' },
+        left: { tag: 'After the first war', name: 'Paris', when: '1919', text: 'A list of eight requests goes to the peace conference. A free press is one. The conference does nothing.' },
         right: { tag: 'After the second war', name: 'Hanoi', when: '1945', text: 'Under a new name, Ho Chi Minh does not ask. He declares independence.' },
         claimLabel: 'So what?',
         claim: 'The **hope** was the same. After 1919 most hopes for self-government were **let down**: the winners kept their colonies and took over new lands as mandates.'
@@ -386,7 +386,7 @@ window.BEHISTORICAL_TEACHING = {
         clauses: [
           { n: '9 Sept. 1941', text: '... we had in mind, primarily, ... the States and nations of Europe now under the Nazi yoke ...', note: 'Mostly the countries **Hitler** had taken.' },
           { n: 'Same day', text: '... quite a separate problem from the progressive evolution of self-governing institutions in the regions and peoples which owe allegiance to the British Crown.', note: 'Self-government in the **British Empire** is a different matter, and a slow one.' },
-          { n: '10 Nov. 1942', text: 'I have not become the King\'s First Minister in order to preside over the liquidation of the British Empire.', note: 'To liquidate a business is to **close it down**.', key: true }
+          { n: '10 Nov. 1942', text: 'I have not become the King\'s First Minister in order to preside over the liquidation of the British Empire.', note: 'He will not be the one to **close down** the empire. To liquidate a business is to close it.', key: true }
         ],
         source: 'House of Commons, 9 September 1941 (Hansard); speech in London, 10 November 1942 (New York Times text).'
       },
@@ -483,7 +483,7 @@ window.BEHISTORICAL_TEACHING = {
         minutes: 3,
         keys: ['A victor, and in debt', 'Lend-Lease stops, August 1945', 'The ruler owes the ruled', 'Bread rationed after the war', 'France: economy about half', 'Fill in row 1 of the chart'],
         land: [
-          'The photograph is a British ration book and clothing book from the war years. Rationing went on after the war, and bread was added in July 1946.',
+          'Rationing went on after the war, and bread was added in July 1946. A ration book is in the Evidence Lab.',
           'Stop on India. The colony had supplied so much for the war that Britain, the ruler, now owed it money.',
           'France had been occupied for four years, and its economy in 1945 was about half its size of 1939.',
           'Money is one reason empires shrank. It is not the only one. Section V has the other.'
@@ -494,7 +494,7 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       phase: 'america', kind: 'cine-lower', eyebrow: 'IV · Two Allies Come Out on Top · Economic Gains', kc: SHIFT,
-      title: 'The war made one economy grow.',
+      title: 'The American economy booms.',
       footer: 'By **one historian\'s estimate**, the American economy in 1945 was bigger than those of **Britain, France, the Soviet Union, Germany, Italy and Japan** put together.',
       template: {
         beats: [
@@ -571,7 +571,7 @@ window.BEHISTORICAL_TEACHING = {
       footer: '**Balance of power**: the way strength is shared out among countries.',
       template: {
         date: '1945',
-        before: { tag: 'Before', items: ['Several great powers, none far above the rest', 'Four of them in Western and Central Europe'] },
+        before: { tag: 'Before', items: ['Several great powers, no two in a class of their own', 'Four of them in Western and Central Europe'] },
         after: { tag: 'After', items: ['Two powers far above the rest', 'Germany and Japan beaten; France and Britain weaker'] },
         continued: { tag: 'Continued', items: ['Britain and France still have empires', 'The two strongest do not trust each other'] }
       },
@@ -666,6 +666,7 @@ window.BEHISTORICAL_TEACHING = {
         minutes: 2,
         keys: ['Six of the new states, 1946 to 1949', 'Three empires\' lands, one direction', 'Ceylon is now Sri Lanka', 'Africa 1950: the continuity', 'Fill in row 3 of the chart'],
         land: [
+          'When people organized, went on strike and refused orders, ruling them cost more than a weakened country could pay. That is how the feeling helped to break up empires.',
           'This is the "dissolution of empires and the restructuring of states" in the Key Concept. It is not a full list: Transjordan, for example, left British control in 1946.',
           'Burma became independent in January 1948 and Ceylon in February. Burma is now Myanmar, and Ceylon is Sri Lanka. Indonesia had declared its independence in 1945 and fought for four years before the Netherlands accepted it.',
           'In 1950 the independent states of Africa were Ethiopia, Liberia, Egypt and South Africa, where a white minority ruled. Libya followed in 1951.',
@@ -679,6 +680,7 @@ window.BEHISTORICAL_TEACHING = {
       phase: 'twodays', kind: 'telegram-stack', eyebrow: 'VI · Two Days in February', kc: LO,
       title: 'February 1947: the two stories meet.',
       template: {
+        effectLabel: 'What it tells us',
         messages: [
           { date: '20 February 1947', from: 'British government', to: 'Parliament', quoted: true, text: '... transference of power into responsible Indian hands by a date not later than June, 1948.', effect: 'Britain sets a date to leave **India**.' },
           { date: '21 February', from: 'British embassy', to: 'US State Department', quoted: true, key: true, text: '... impossible to grant further financial assistance to Greece.', effect: 'Britain had been paying for governments that would keep out **Soviet influence**. Will the United States take over?' },
@@ -727,7 +729,7 @@ window.BEHISTORICAL_TEACHING = {
       title: 'Put one event inside the bigger picture.',
       template: {
         event: { text: 'On 2 September 1945 **Ho Chi Minh** declares Vietnam independent.' },
-        bigger: { text: 'Since 1919 France had refused requests like Ho Chi Minh\'s. In the war **Japan** pushed the French aside, and then Japan lost.' },
+        bigger: { text: 'Since 1919 requests like Ho Chi Minh\'s had gone unanswered. In the war **Japan** pushed the French aside, and then Japan lost.' },
         connect: { text: 'For a few weeks **no strong ruler** was in control in Hanoi.' },
         so: { text: 'A hope that was already old finally had its **chance**.' }
       },
@@ -735,7 +737,7 @@ window.BEHISTORICAL_TEACHING = {
         minutes: 3,
         keys: ['Already going on: the hope', 'Changed: France out, Japan beaten', 'Made possible: a declaration', 'Cover the last box; let pairs finish', 'Same three questions in the Skill Builder'],
         land: [
-          'Point to the three questions as you read. Already going on: requests refused since 1919. Changed: Japan took over from the French in March 1945 and surrendered in August. Made possible: a declaration with nobody strong enough to stop it.',
+          'Point to the three questions as you read. Already going on: requests unanswered since 1919. Changed: Japan took over from the French in March 1945 and surrendered in August. Made possible: a declaration with nobody strong enough to stop it.',
           'Say the full sentence aloud: "Ho Chi Minh declared independence in a world where the French had been pushed aside and Japan had just lost. This mattered because no strong ruler was in control in Hanoi."',
           'The Skill Builder uses the same moves on a different event. Do not work through that one here.'
         ],
@@ -788,7 +790,7 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       phase: 'close', kind: 'frame-subtitle', kc: LO,
-      title: 'Two strong allies, and nobody between them strong enough to keep the peace.',
+      title: 'Two strong allies, and they do not trust each other.',
       subtitle: 'Next, Topic 8.2: what did they disagree about?',
       notes: {
         minutes: 2,

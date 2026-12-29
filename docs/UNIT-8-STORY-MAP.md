@@ -77,7 +77,7 @@ origins to have profound effects on economic, political, social, and cultural as
   China (8.4); how each colony won independence, and Nkrumah and Ghana (8.5); the Partition of India,
   Palestine and Israel (8.6). India, Indonesia, Vietnam and the Philippines appear as evidence that the
   change had begun, never as case studies (the deep audit's rule).
-- **Hands to 8.2:** "Two strong allies, and nobody between them strong enough to keep the peace. What did
+- **Hands to 8.2:** "Two strong allies, and they do not trust each other. What did
   they disagree about?"
 
 ### 8.2 The Cold War

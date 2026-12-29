@@ -18,7 +18,6 @@ const HANOI2=photo('president-ho-chi-minh-lit-la-proclamation-d-independance-sur
 const PRINCE=photo('president-roosevelt-and-winston-churchill-seated-on-the-quarterdeck-of-1789e5.jpg','A black-and-white photograph of Franklin Roosevelt in a suit and Winston Churchill in a naval cap, seated side by side on a ship’s deck and talking, with officers standing behind them','HMS Prince of Wales, 10 August 1941 · Lt L. C. Priest, Royal Navy · Public domain','50% 45%');
 const SINGAPORE=photo('surrender-singapore-c860ab.jpg','A black-and-white photograph of British officers in helmets and shorts walking along a road beside a Japanese officer, one carrying a white flag and one the Union flag','Singapore, 15 February 1942 · Photographer not recorded · Public domain','45% 50%');
 const INDIANS=photo('indian-troops-in-burma-1944-160f31.jpg','A black-and-white photograph of smiling Indian soldiers in helmets sitting on the ground with their rifles and a light machine gun','Burma, 1944 · British official photograph · Public domain','55% 45%');
-const RATION=photo('a-ration-book-and-clothing-coupon-book-as-issued-to-british-civilians-e8929c.jpg','A black-and-white photograph of a British ration book standing open on a table, with a clothing coupon book marked 1942-43 lying in front of it','Britain, 1942 to 1943 · Ministry of Information · Public domain','50% 40%');
 const RIVET=photo('a-girl-riveting-machine-operator-at-the-douglas-aircraft-company-plant-b84843.jpg','A color photograph of a woman with a patterned headscarf and yellow sweater working at a riveting machine on long metal aircraft parts','Long Beach, California, 1942 · Library of Congress · Public domain','55% 45%');
 const TRINITY=photo('trinity-test-fireball-16ms-c3ad1e.jpg','A black-and-white photograph of a smooth glowing dome of fire rising from flat dark ground','New Mexico, 16 July 1945 · Berlyn Brixner, Los Alamos · Public domain','50% 55%');
 const BERLIN=photo('berlin-the-capture-and-aftermath-of-war-1945-1947-bu8922-618a05.jpg','A black-and-white photograph of a wide empty road with a row of tanks and lines of soldiers in front of the damaged, burned-out Reichstag building','Berlin, 12 July 1945 · Capt. E. G. Malindine, British Army · Public domain','50% 45%');
@@ -32,7 +31,6 @@ if(two){two.template.panels[0].visual=Object.assign({},MISSOURI,{ratio:1.276});t
 set('charter',{visual:PRINCE});
 set('singapore',{visual:SINGAPORE});
 set('soldiers',{visual:INDIANS});
-set('money',{visual:RATION});
 set('america',{visual:RIVET});
 set('technology',{visual:TRINITY});
 set('soviet',{visual:BERLIN});

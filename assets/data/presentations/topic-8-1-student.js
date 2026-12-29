@@ -173,7 +173,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "tag": "After the first war",
           "name": "Paris",
           "when": "1919",
-          "text": "A list of eight requests goes to the peace conference. A free press is one. It does nothing."
+          "text": "A list of eight requests goes to the peace conference. A free press is one. The conference does nothing."
         },
         "right": {
           "tag": "After the second war",
@@ -226,7 +226,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "n": "10 Nov. 1942",
             "text": "I have not become the King's First Minister in order to preside over the liquidation of the British Empire.",
-            "note": "To liquidate a business is to **close it down**.",
+            "note": "He will not be the one to **close down** the empire. To liquidate a business is to close it.",
             "key": true
           }
         ],
@@ -328,19 +328,13 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "text": "**Bread**, from July 1946. It was never rationed during the war"
           }
         ],
-        "proves": "Winning is not the same as gaining. An empire has to be **paid for every year**.",
-        "visual": {
-          "url": "../assets/images/commons/a-ration-book-and-clothing-coupon-book-as-issued-to-british-civilians-e8929c.jpg",
-          "alt": "A black-and-white photograph of a British ration book standing open on a table, with a clothing coupon book marked 1942-43 lying in front of it",
-          "credit": "Britain, 1942 to 1943 · Ministry of Information · Public domain",
-          "position": "50% 40%"
-        }
+        "proves": "Winning is not the same as gaining. An empire has to be **paid for every year**."
       }
     },
     {
       "kind": "cine-lower",
       "eyebrow": "IV · Two Allies Come Out on Top · Economic Gains",
-      "title": "The war made one economy grow.",
+      "title": "The American economy booms.",
       "footer": "By **one historian's estimate**, the American economy in 1945 was bigger than those of **Britain, France, the Soviet Union, Germany, Italy and Japan** put together.",
       "kc": "KC-6.2.IV.C.i",
       "template": {
@@ -446,7 +440,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "before": {
           "tag": "Before",
           "items": [
-            "Several great powers, none far above the rest",
+            "Several great powers, no two in a class of their own",
             "Four of them in Western and Central Europe"
           ]
         },
@@ -594,6 +588,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "title": "February 1947: the two stories meet.",
       "kc": "Unit 8: Learning Objective A",
       "template": {
+        "effectLabel": "What it tells us",
         "messages": [
           {
             "date": "20 February 1947",
@@ -668,7 +663,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "text": "On 2 September 1945 **Ho Chi Minh** declares Vietnam independent."
         },
         "bigger": {
-          "text": "Since 1919 France had refused requests like Ho Chi Minh's. In the war **Japan** pushed the French aside, and then Japan lost."
+          "text": "Since 1919 requests like Ho Chi Minh's had gone unanswered. In the war **Japan** pushed the French aside, and then Japan lost."
         },
         "connect": {
           "text": "For a few weeks **no strong ruler** was in control in Hanoi."
@@ -762,7 +757,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
     {
       "kind": "frame-subtitle",
       "eyebrow": "",
-      "title": "Two strong allies, and nobody between them strong enough to keep the peace.",
+      "title": "Two strong allies, and they do not trust each other.",
       "subtitle": "Next, Topic 8.2: what did they disagree about?",
       "kc": "Unit 8: Learning Objective A",
       "template": {

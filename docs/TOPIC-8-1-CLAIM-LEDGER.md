@@ -79,7 +79,7 @@ NARROWED, REMOVED or NEEDS JEFF; OPEN means not yet checked, and no OPEN row may
 | P10 | Skill Builder: "What had that already begun to cost it" is hard to decode and points at the wrong step | FIXED |
 | P11 | Evidence Lab ration books: the date to notice is a wartime date, and the question is about after the war | FIXED |
 | P12 | Unclear references: "the same man" (First & 10), "like his" (slide 25), "The idea that" (lecture III), "six major powers and Austria" (slide 15) | FIXED, all four |
-| P13 | Learning Target 3 and Success Criterion 4 carry only one of the two Key Concept codes | REJECTED: the lesson data carries one code per target course-wide, and the learning objective is shown beside it |
+| P13 | Learning Target 3 and Success Criterion 4 carry only one of the two Key Concept codes | REJECTED at first; FIXED in pass 2 (Q16) |
 
 ### Pass 1, 2026-12-29: history, sources and pictures (7 findings)
 
@@ -97,21 +97,21 @@ NARROWED, REMOVED or NEEDS JEFF; OPEN means not yet checked, and no OPEN row may
 
 | # | Finding | Disposition |
 |---|---|---|
-| Q1 | Checkpoint 2 asks how the push helped break up an empire, but no required page explains how | PENDING |
-| Q2 | Checkpoint 1's checklist prints the answer to its last sentence | PENDING |
-| Q3 | Deep reading 04 still models a sentence Checkpoint 1 asks for | PENDING |
-| Q4 | Lecture VII, slide 28 and deep reading 06 print Checkpoint 2's link sentence | PENDING |
-| Q5 | Slide 15: "The war made one economy grow"; Britain's grew too | PENDING |
-| Q6 | Slide 18: "none far above the rest" clashes with the 1939 figures | PENDING |
-| Q7 | BeInTheRoom decision 2 is still an India case study | PENDING |
-| Q8 | Slide 8: unclear "It does nothing" | PENDING |
-| Q9 | Slide 10: third note defines a word but does not say what the sentence means | PENDING |
-| Q10 | Slide 23: "What it set off" is the wrong heading for the column | PENDING |
-| Q11 | "Soldiers" is said to be damaged, but the page never says how | PENDING |
-| Q12 | "Mandates" is not explained in the First & 10 | PENDING |
-| Q13 | First & 10 question 1 gives half its answer away | PENDING |
-| Q14 | Slide 14: the credit covers the small picture | PENDING |
-| Q15 | Map: only part of colonial Africa is shaded | PENDING |
-| Q16 | Target 3 and criterion 4 carry one Key Concept code (raised again) | PENDING |
-| Q17 | Checkpoint 2's card says two parts; the prompt asks for one | PENDING |
-| Q18 | Slide 25: "France had refused"; elsewhere the list simply goes unanswered | PENDING |
+| Q1 | Checkpoint 2 asks how the push helped break up an empire, but no required page explains how | FIXED: the reading, lecture V and slide 22 notes now say how (organizing, strikes and refused orders made ruling cost too much); model answer matches |
+| Q2 | Checkpoint 1's checklist prints the answer to its last sentence | FIXED |
+| Q3 | Deep reading 04 still models a sentence Checkpoint 1 asks for | FIXED: the second half is left to the student |
+| Q4 | Lecture VII, slide 28 and deep reading 06 print Checkpoint 2's link sentence | FIXED: the hand-off is now "Two strong allies, and they do not trust each other"; section 06 ends in a question |
+| Q5 | Slide 15: "The war made one economy grow"; Britain's grew too | FIXED |
+| Q6 | Slide 18: "none far above the rest" clashes with the 1939 figures | FIXED |
+| Q7 | BeInTheRoom decision 2 is still an India case study | FIXED: the decision is now how much of the empire Britain can afford to hold; India is one option |
+| Q8 | Slide 8: unclear "It does nothing" | FIXED |
+| Q9 | Slide 10: third note defines a word but does not say what the sentence means | FIXED |
+| Q10 | Slide 23: "What it set off" is the wrong heading for the column | FIXED: "What it tells us" |
+| Q11 | "Soldiers" is said to be damaged, but the page never says how | FIXED: Britain could no longer be sure of these soldiers |
+| Q12 | "Mandates" is not explained in the First & 10 | FIXED |
+| Q13 | First & 10 question 1 gives half its answer away | FIXED |
+| Q14 | Slide 14: the credit covers the small picture | FIXED: picture removed from the slide; it is large in the Evidence Lab |
+| Q15 | Map: only part of colonial Africa is shaded | FIXED: West, Central, East and North Africa shaded |
+| Q16 | Target 3 and criterion 4 carry one Key Concept code (raised again) | FIXED: both now carry "Unit 8: Learning Objective A", as Units 5 and 7 do. This changes the P13 decision |
+| Q17 | Checkpoint 2's card says two parts; the prompt asks for one | FIXED |
+| Q18 | Slide 25: "France had refused"; elsewhere the list simply goes unanswered | FIXED |

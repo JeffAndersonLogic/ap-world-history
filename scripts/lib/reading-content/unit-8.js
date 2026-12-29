@@ -84,7 +84,7 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "People in the colonies had asked before. In 1919 a young Vietnamese man in Paris sent the peace conference a list of eight requests. A free press was one of them. The conference did nothing about it. That man was Ho Chi Minh, using an earlier name. After the First World War most hopes for <span class=\"kt\">self-government</span>, people running their own affairs, were let down. The winners kept their colonies and took over new lands as mandates."
+            "html": "People in the colonies had asked before. In 1919 a young Vietnamese man in Paris sent the peace conference a list of eight requests. A free press was one of them. The conference did nothing about it. That man was Ho Chi Minh, using an earlier name. After the First World War most hopes for <span class=\"kt\">self-government</span>, people running their own affairs, were let down. The winners kept their colonies. They also took over lands from the losers and ruled them as <span class=\"kt\">mandates</span>."
           },
           {
             "type": "p",
@@ -101,7 +101,7 @@ module.exports = {
         ],
         "callout": {
           "label": "AP Thinking, Continuity and Change",
-          "raw": "<p><strong>Same hope, two wars.</strong> Continuity is what lasts. Change is what is different. As you read on, keep asking two questions. What stayed the same between 1919 and 1945? What was different the second time?</p>"
+          "raw": "<p><strong>Two wars, two questions.</strong> Continuity is what lasts. Change is what is different. As you read on, keep asking two questions. What stayed the same between 1919 and 1945? What was different the second time?</p>"
         }
       },
       {
@@ -119,7 +119,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "<strong>The soldiers.</strong> About 2.5 million men served in the Indian Army. It was the largest volunteer army of the war. Many Indians asked why they should fight for the freedom of others and not have it themselves."
+            "html": "<strong>The soldiers.</strong> About 2.5 million men served in the Indian Army. It was the largest volunteer army of the war. Many Indians asked why they should fight for the freedom of others and not have it themselves. Britain could no longer be sure that they would go on holding the empire for it."
           },
           {
             "type": "p",
@@ -151,7 +151,7 @@ module.exports = {
         ],
         "callout": {
           "label": "AP Thinking, Continuity and Change",
-          "raw": "<p><strong>Power is always compared.</strong> The Soviet Union was badly hurt, and it still rose, because Germany, Japan, France and Britain had fallen further. A balance can shift because one side gets heavier, or because the other side gets lighter. Here both happened.</p>"
+          "raw": "<p><strong>Power is always compared.</strong> The Soviet Union was badly hurt, and it still rose, because Germany, Japan, France and Britain had fallen further. A balance can shift because one side gets heavier, or because the other side gets lighter. Which happened here?</p>"
         }
       },
       {
@@ -169,7 +169,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "Between 1946 and 1949 the Philippines, India, Pakistan, Burma, Ceylon and Indonesia all became independent. Empires had begun to dissolve, and new states were taking their place. This is called <span class=\"kt\">decolonization</span>. It had only begun. In 1950 almost all of Africa was still ruled from Europe."
+            "html": "Between 1946 and 1949 the Philippines, India, Pakistan, Burma, Ceylon and Indonesia all became independent. When people organized, went on strike and refused orders, ruling them cost more than a weakened country could pay. Empires had begun to dissolve, and new states were taking their place. This is called <span class=\"kt\">decolonization</span>. It had only begun. In 1950 almost all of Africa was still ruled from Europe."
           }
         ],
         "callout": {
@@ -212,7 +212,7 @@ module.exports = {
       {
         "num": "01",
         "skill": "Continuity & Change",
-        "text": "People in the colonies hoped for self-government after BOTH world wars. Explain ONE thing that stayed the same from 1919 to 1945, and ONE thing that was different the second time.",
+        "text": "Compare the people in the colonies who spoke up in 1919 with those who spoke up in 1945. Explain ONE thing that stayed the same, and ONE thing that was different the second time.",
         "placeholder": "One thing that stayed the same was... One thing that was different was..."
       },
       {

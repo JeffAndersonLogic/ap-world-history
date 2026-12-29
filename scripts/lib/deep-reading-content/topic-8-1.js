@@ -214,7 +214,7 @@ module.exports = {
         }
       ],
       useThis: {
-        tool: `Pair one gain with what it let a country do. "The Soviet Union moved factories east" is a fact. "It could go on building tanks after it lost its western cities" is an explanation. Do the same with the gain you choose.`,
+        tool: `Pair one gain with what it let a country do. "The Soviet Union moved factories east" is a fact. It becomes an explanation when you add what the move let the country do next. Try to finish that sentence, and then do the same with another gain.`,
         limit: `Size of the economy does not explain the Soviet Union. If you use only Harrison's totals you will not be able to say why it was a superpower. Add the army, the arms industry and where its soldiers stood in <span class="num">1945</span>.`,
         comparison: `Compare Japan and Germany, which were great powers in <span class="num">1939</span>. In <span class="num">1945</span> both were occupied, and neither had an army of its own.`
       },
@@ -299,7 +299,7 @@ module.exports = {
           heading: 'Three weeks later',
           blocks: [
             { p: `On <span class="num">12</span> March President Truman asked Congress for the money. He explained that Britain was "reducing or liquidating its commitments in several parts of the world, including Greece." There is Churchill's word again. What else Truman said that day, and what the Soviet Union answered, belongs to Topics <span class="num">8.2</span> and <span class="num">8.3</span>.` },
-            { p: `The two superpowers had not been close friends before the war. The United States did not even recognize the Soviet government until <span class="num">1933</span>. They became partners because they had the same enemy. By <span class="num">1947</span> the enemy was gone, the old great powers were weak, and in many parts of the world it was not clear who would be in charge. A disagreement between two such countries was no longer a quarrel between two capitals. It could reach almost anywhere.` },
+            { p: `The two superpowers had not been close friends before the war. The United States did not even recognize the Soviet government until <span class="num">1933</span>. They became partners because they had the same enemy. By <span class="num">1947</span> the enemy was gone, the old great powers were weak, and in many parts of the world it was not clear who would be in charge. If the two of them disagreed, how far could the quarrel spread?` },
             { note: { kind: 'howknow', label: 'How we know: a note written to get something', html: `The British wanted the Americans to say yes. So the note puts the Soviet Union in its first sentence and Britain's own troubles near the end. The State Department's own historians now write that Stalin had deliberately kept from helping the Greek Communists. The note is strong evidence of what Britain wanted Washington to believe, and weaker evidence of what the Soviet Union was really doing in Greece.` } }
           ]
         }
