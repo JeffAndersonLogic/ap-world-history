@@ -103,10 +103,10 @@ window.BEHISTORICAL_LESSON = {
     intro: "Zoom out. Ask three questions about the world of 1945. What was already going on? What did the war change? What did that make possible? Follow one sentence as you go: \"the right of all peoples to choose the form of government under which they will live.\" Each time you meet it, ask who it is for.",
     videos: [
       {
-        title: "Heimler's History, AP World Topic 8.1",
-        url: "https://youtu.be/XfEK_BsTf0E",
+        title: "Context for the Cold War and Decolonization (Heimler's History, Topic 8.1)",
+        url: "https://youtu.be/4UjI9r_l6tc",
         previewImage: "../assets/images/commons/yalta-conference-churchill-roosevelt-stalin-b-w-ac0276.jpg",
-        prompt: "Listen for one reason that the old empires were weaker after the war and one reason that the United States or the Soviet Union was stronger. Write each one as a full sentence with the word \"because.\""
+        prompt: "Write down two things that the video says about the world after 1945. After each one, write where you met it in today's lesson, or write \"new to me.\""
       }
     ],
     segments: [

@@ -163,3 +163,9 @@ NARROWED, REMOVED or NEEDS JEFF; OPEN means not yet checked, and no OPEN row may
 | U1 | "They had not chosen a side" covers every new state; the Philippines gave the United States military bases in March 1947 | FIXED: "most of them" |
 | U2 | Checkpoint 1 counts the Soviet bomb of 1949 without saying that the program began during the war | FIXED: the reading, lecture IV, the slide, the deep reading, the prompt and the model answer now give the wartime start |
 | U3 | "Almost all of Africa" ruled from Europe in 1950 is too strong by population: about a quarter of Africans lived in independent states | FIXED: "most of Africa" on every surface |
+
+### Builder's own last check, 2026-12-29
+
+| # | Finding | Disposition |
+|---|---|---|
+| B1 | The lesson's video link (from before this build) opened a video that does not exist | FIXED: YouTube confirms the new link is Heimler's History, "Context for the COLD WAR & DECOLONIZATION", Unit 8 Topic 1. Its words could not be read from here, so the prompt no longer assumes what it says. Jeff to watch it once |
