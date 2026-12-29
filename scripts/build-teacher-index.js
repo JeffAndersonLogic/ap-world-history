@@ -91,7 +91,7 @@ const TOOLS = [
   { kind: 'lesson', unit: '7', key: '7.5', title: 'Unresolved Tensions After World War I', href: 'topic-7-5-os.html', undated: true },
   { kind: 'lesson', unit: '7', key: '7.67', title: 'Topics 7.6 and 7.7: A Broken Peace and a Total War', href: 'topic-7-67-os.html', undated: true },
   { kind: 'lesson', unit: '7', key: '7.8', title: 'Mass Atrocities After 1900', href: 'topic-7-8-os.html' },
-  { kind: 'lesson', unit: '8', key: '8.1', title: 'Setting the Stage for the Cold War and Decolonization', href: 'topic-8-1-os.html' },
+  { kind: 'lesson', unit: '8', key: '8.1', title: 'Setting the Stage for the Cold War and Decolonization', href: 'topic-8-1-os.html', undated: true },
   // The AP Exam Guide's teacher decks, one per question type, read off the
   // guide's own page list so a new page reaches the command center by itself.
   ...require('./build-ap-guide.js').PAGES.map(page => ({

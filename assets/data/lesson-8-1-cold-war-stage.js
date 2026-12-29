@@ -225,7 +225,7 @@ window.BEHISTORICAL_LESSON = {
     intro: "Three colors: the two countries that came out of the war far stronger than the rest, the places that became independent between 1946 and 1949, and the continent that was still mostly ruled from Europe in 1950.",
     prompt: "Find the new states of 1946 to 1949. Which part of the world are they in? Then look at Africa. What does the map show changing, and what does it show staying the same? Finish with a prediction: why might both superpowers pay attention to the new states?",
     notes: [
-      "**Gold** marks the two superpowers. **Green** marks places that became independent from 1946 to 1949. **Purple** marks Africa, where almost every country was still a colony or under European control in 1950.",
+      "**Tan** marks the two superpowers. **Green** marks places that became independent from 1946 to 1949. **Purple** marks Africa, where almost every country was still a colony or under European control in 1950.",
       "In 1950 the independent states of Africa were Ethiopia, Liberia, Egypt and South Africa. In South Africa a white minority ruled.",
       "Hanoi is marked because Vietnam declared its independence in 1945, but in 1950 France was still fighting to keep it.",
       "Not every colony or new state is shaded. Britain, France, the Netherlands, Belgium, Portugal and Spain all still held colonies in 1950."

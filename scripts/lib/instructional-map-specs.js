@@ -1861,6 +1861,40 @@ module.exports = [
   },
 
   // ── Unit 8 ──────────────────────────────────────────────────────────────────
+  // Rebuilt 2026-12-29 for the Topic 8.1 rebuild: two superpowers, the new states of
+  // 1946 to 1949, and Africa still mostly ruled from Europe in 1950.
+  {
+    id: 'topic-8-1',
+    code: 'Topic 8.1',
+    title: 'Who Had Left an Empire by 1950?',
+    subtitle: 'Two superpowers, new states, and colonies that waited',
+    highlights: [
+      { zone: [-98, 39, 23, 10], label: 'UNITED STATES', tone: 'gold' },
+      { zone: [70, 58, 40, 9], label: 'SOVIET UNION', tone: 'gold' },
+      { zone: [77, 22, 9, 10], label: 'INDIA AND PAKISTAN, 1947', labelSide: 'left', tone: 'sage' },
+      { zone: [96, 20, 4, 7], label: '', tone: 'sage' },
+      { zone: [80.7, 7.6, 2.6, 3], label: '', tone: 'sage' },
+      { zone: [122.5, 12, 4, 7], label: 'PHILIPPINES, 1946', labelSide: 'right', tone: 'sage' },
+      { zone: [114, -3, 18, 6], label: 'INDONESIA, 1949', labelSide: 'bottom', tone: 'sage' },
+      { zone: [19, 3, 25, 27], label: 'AFRICA: MOSTLY COLONIES', tone: 'plum' }
+    ],
+    points: [
+      { at: [139.8, 35.4], label: 'Tokyo Bay', note: '2 September 1945', side: 'right' },
+      { at: [105.8, 21.0], label: 'Hanoi', note: '2 September 1945', side: 'right' },
+      { at: [80.7, 7.6], label: 'Ceylon', note: '1948', side: 'left' },
+      { at: [96, 21], label: 'Burma', note: '1948', side: 'top' },
+      { at: [103.8, 1.3], label: 'Singapore', note: 'February 1942', side: 'left' },
+      { at: [-2.2, 53.5], label: 'Manchester', note: 'October 1945', side: 'left' },
+      { at: [34.2, 44.5], label: 'Yalta', note: 'February 1945', side: 'right' },
+      { at: [23.7, 38.0], label: 'Athens', note: 'British aid ends, 1947', side: 'left' }
+    ],
+    legend: [
+      { kind: 'area', tone: 'gold', text: 'The two superpowers' },
+      { kind: 'area', tone: 'sage', text: 'Independent, 1946 to 1949' },
+      { kind: 'area', tone: 'plum', text: 'Still mostly under European rule in 1950' }
+    ],
+    note: 'BeHistorical instructional map. Shading is approximate, not borders. Independent states in Africa in 1950: Ethiopia, Liberia, Egypt and South Africa, where a white minority ruled. Not every colony is shaded.'
+  },
   {
     id: 'topic-8-5',
     code: 'Topic 8.5',

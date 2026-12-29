@@ -1369,22 +1369,22 @@ Strong answer checklist: Explain one method that both governments used, with a f
 
 ## 8.1 Setting the Stage for the Cold War and Decolonization
 
-**Where this sits.** Unit 8: Cold War and Decolonization, c. 1900 to the present. How unfulfilled promises, exhausted empires, and two rising superpowers set the terms for the world after 1945
+**Where this sits.** Unit 8: Cold War and Decolonization, c. 1900 to the present. The Second World War moved the power: old empires came out weaker, two allies came out stronger than anyone else, and people in the colonies would not wait again
 
 **College Board key concepts.**
 - Unit 8: Learning Objective A (Learning Objective): Explain the historical context of the Cold War after 1945.
 - KC-6.2.II (Governance): Hopes for greater self-government were largely unfulfilled following World War I; however, in the years following World War II, increasing anti-imperialist sentiment contributed to the dissolution of empires and the restructuring of states.
 - KC-6.2.IV.C.i (Governance): Technological and economic gains experienced during World War II by the victorious nations shifted the global balance of power.
 
-**Expected evidence terms.** self-determination, Mandate System, Indian National Congress, Gandhi, Nehru, Kwame Nkrumah, pan-Africanism, anti-imperialist, dissolution of empires, restructuring of states, war debt, Lend-Lease, Cold War, superpower, Marshall Plan, NATO, Warsaw Pact, Soviet sphere, Truman Doctrine, balance of power, rival ideologies, Marxism-Leninism, contextualization, historical context.
+**Expected evidence terms.** balance of power, superpower, economy, technology, atomic bomb, penicillin, radar, arms industry, factories, Lend-Lease, loan, debt, rationing, Britain, France, Germany, Japan, context, Cold War, self-government, Atlantic Charter, mandates, Pan-African, anti-imperialist, decolonization, Yalta Conference, Ho Chi Minh, Nnamdi Azikiwe, new states.
 
 **AP skill focus.** Contextualization practice.
 
-**Checkpoint 1 prompt.** Explain how unfulfilled promises of self-determination after World War I contributed to anti-imperialist sentiment in the years following World War II. In your response, use at least two specific examples and explain how World War II's economic consequences made it more difficult for European colonial powers to resist independence movements.
-Strong answer checklist: Name at least one specific example of an unfulfilled post-WWI self-determination promise. Explain how WWII weakened at least one European colonial power (use evidence: debt, military exhaustion, dependency on the US). Connect both points: how did unfulfilled promises + imperial exhaustion together accelerate decolonization?
+**Checkpoint 1 prompt.** Explain how the Second World War shifted the global balance of power. First, choose a victorious nation that came out more powerful. Explain how ONE economic gain and ONE technological gain made it stronger. A gain in what a country can build, such as weapons and factories, counts. Then choose ONE country that had been a great power before the war, and explain how it lost ground. Finish with one sentence that says why you need both halves to explain a shift in the balance of power.
+Strong answer checklist: Name one economic gain and one technological gain, and say what each one let the country do. Name an older power and give one specific detail about what it lost. Say why power is always compared with somebody else's.
 
-**Checkpoint 2 prompt.** Write a contextualization statement explaining the historical context in which the Cold War emerged after 1945. In your response, explain how at least TWO of the following helped create the conditions for the Cold War: (1) unfulfilled post-WWI promises of self-government, (2) WWII's impact on the global balance of power, (3) the technological and economic gains of the United States and Soviet Union. Use specific historical evidence.
-Strong answer checklist: Open with a sentence that explains what broader historical developments preceded the Cold War. Connect at least two specific developments (decolonization context + balance of power shift) to the emergence of Cold War rivalry. Use the word "context" or "conditions" to signal this is a contextualization argument.
+**Checkpoint 2 prompt.** Explain the historical context of the Cold War. First, explain how people in the colonies pushed for self-government between 1919 and 1950. Name ONE thing that stayed the same and ONE thing that changed, with an example of each. Then zoom out. Begin a sentence with "The Cold War began in a world where ..." and use it to connect that push for self-government, or the shift in the balance of power, to the beginning of the Cold War. Finish with "This mattered because ..."
+Strong answer checklist: Give a date and an example for what stayed the same, and another for what changed. Choose one part of the bigger picture and connect it to the Cold War. After "This mattered because," say how it shaped the beginning of the Cold War. Do not only list what else was happening.
 
 ## 8.2 The Cold War
 

@@ -77,7 +77,7 @@
     desc: 'A country wins a world war, and then has to ration bread.',
     intro: 'Britain never rationed bread during the Second World War.',
     detail: 'It began on 21 July 1946, more than a year after the war in Europe was over.',
-    text: 'Britain rationed many things during the Second World War: meat, butter, sugar, clothes. It never rationed bread. Then it won. On 21 July 1946, more than a year after the war in Europe had ended, the government told people that they could not buy bread without handing over a coupon. A man who did heavy work could have 15 ounces a day. Wheat was short all over the world. Britain was also in charge of a part of Germany, the country it had just beaten, and people there were close to starving. In Parliament angry members asked whether bread was being kept from British families in order to feed Germans. The government\'s side answered that letting millions of people starve would be a disaster. Bread rationing lasted for two years.',
+    text: 'Britain rationed many things during the Second World War: meat, butter, sugar, clothes. It never rationed bread. Then it won. On 21 July 1946, more than a year after the war in Europe had ended, the government told people that they could not buy bread without handing over a coupon. A man who did heavy work could have 15 ounces a day. Wheat was short all over the world. Britain was also in charge of a part of Germany, the country it had just beaten, and people there were close to starving. In Parliament angry members asked whether bread was being kept from British families in order to feed Germans. Another member answered that letting millions of people starve would have been a disaster. Bread rationing lasted for two years.',
     prompt: 'You live in Britain in the summer of 1946. Your country has won a world war, rules a huge empire, and has just given you a coupon for bread. In two or three sentences, say what you might think about spending money to keep that empire, and why.'
   };
 
@@ -135,7 +135,7 @@
       title: 'Singapore: Two Generals at a Table, 1942',
       label: 'Photograph · Singapore, 15 February 1942',
       alt: 'A black-and-white photograph of a crowded table. Japanese officers sit and stand on the far side, facing the camera. British officers sit on the near side, with their backs to it.',
-      url: COMMONS + 'yamashita-and-percival-discuss-surrender-terms-88d0c2.jpg',
+      url: '../assets/images/commons/yamashita-and-percival-discuss-surrender-terms-88d0c2.jpg',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:Yamashita_and_Percival_discuss_surrender_terms.jpg',
       caption: 'General Yamashita of Japan and General Percival of Britain discuss the surrender of Singapore in a car factory. Taken by a Japanese official photographer. Public domain.',
       prompt: 'NOTICE where the photographer stood. Whose faces can you see, and whose backs? INFER why Japan would want people across Asia to see this picture. How could it weaken an empire that was hundreds of miles from the table? What does it not show about life under Japanese rule?'
@@ -144,7 +144,7 @@
       title: 'Britain: A Family\'s Ration Books',
       label: 'Object · Britain, 1942 to 1943',
       alt: 'A black-and-white photograph of a British ration book standing open on a table, with a clothing coupon book marked 1942-43 lying in front of it.',
-      url: COMMONS + 'a-ration-book-and-clothing-coupon-book-as-issued-to-british-civilians-e8929c.jpg',
+      url: '../assets/images/commons/a-ration-book-and-clothing-coupon-book-as-issued-to-british-civilians-e8929c.jpg',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:A_ration_book_and_clothing_coupon_book_as_issued_to_British_civilians_during_the_Second_World_War._D11310.jpg',
       caption: 'A ration book and a clothing coupon book, photographed by the British government during the war. Rationing did not end with the war. In July 1946 bread was added to the list. Ministry of Information photograph. Public domain.',
       prompt: 'NOTICE the dates on the clothing book, and then read the caption. INFER what it says about Britain that people still needed books like these after it had won. What does this object help you show about power? What would you need to see to know how people felt about it?'
@@ -186,7 +186,7 @@
       title: 'Berlin: Medals in Front of a Ruin, 1945',
       label: 'Photograph · Berlin, 12 July 1945',
       alt: 'A black-and-white photograph of a wide empty road with a row of tanks and lines of soldiers in front of the damaged, burned-out Reichstag building.',
-      url: COMMONS + 'berlin-the-capture-and-aftermath-of-war-1945-1947-bu8922-618a05.jpg',
+      url: '../assets/images/commons/berlin-the-capture-and-aftermath-of-war-1945-1947-bu8922-618a05.jpg',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:Berlin-_the_Capture_and_Aftermath_of_War_1945-1947_BU8922.jpg',
       caption: 'British troops and tanks at a ceremony where a British field marshal, Montgomery, gave medals to Soviet officers. The burned-out building is the Reichstag, the German parliament. Photograph by the British Army. Public domain.',
       prompt: 'NOTICE the building, the tanks and the empty space. INFER what has happened to Germany as a great power. Whose armies are now in its capital city? A British photographer took this picture of a British ceremony. What might it leave out about how the allies felt about each other?'
