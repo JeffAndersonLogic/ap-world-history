@@ -80,3 +80,15 @@ NARROWED, REMOVED or NEEDS JEFF; OPEN means not yet checked, and no OPEN row may
 | P11 | Evidence Lab ration books: the date to notice is a wartime date, and the question is about after the war | PENDING |
 | P12 | Unclear references: "the same man" (First & 10), "like his" (slide 25), "The idea that" (lecture III), "six major powers and Austria" (slide 15) | PENDING |
 | P13 | Learning Target 3 and Success Criterion 4 carry only one of the two Key Concept codes | PENDING |
+
+### Pass 1, 2026-12-29: history, sources and pictures (7 findings)
+
+| # | Finding | Disposition |
+|---|---|---|
+| H1 | Deep reading 01: the eighth request of 1919 was an elected delegation to keep the French parliament informed, not one representative in it (National Archives translation, docsteach.org) | PENDING |
+| H2 | Deep reading 01 and 05: "waiting for the sacred right of nations" is cut short from a loose translation; the list waits for the right to be recognized | PENDING |
+| H3 | Slide 22 notes: "Four empires' lands"; the slide shows three | PENDING |
+| H4 | Map, First & 10, slide 22 notes: six new states read as a complete list; Transjordan (1946) and others are left out | PENDING |
+| H5 | "Quite a separate problem" was said of self-government in the Empire, not of the Empire; slide 10 drops those words | PENDING |
+| H6 | Vietnamese declaration: most printed translations have "Fatherland" and "to be happy and free" | PENDING |
+| H7 | BeSurreal: the two speakers in Parliament are not shown to be answering each other | PENDING |
