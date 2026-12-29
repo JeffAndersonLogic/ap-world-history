@@ -112,4 +112,365 @@
 // 1914) and a Belgian map of the Balkans after the Treaty of Bucharest (about
 // 1914). All three verified and applied through this workflow.
 
-module.exports = [];
+module.exports = [
+ {
+  "topic": "8.1",
+  "replaces": null,
+  "file": "Topic 8.1 search 0.jpg",
+  "search": "surrender of Japan USS Missouri September 1945 MacArthur signing",
+  "title": "surrender of Japan USS Missouri September 1945 MacArthur signing",
+  "caption": "x",
+  "prompt": "x"
+ },
+ {
+  "topic": "8.1",
+  "replaces": null,
+  "file": "Topic 8.1 search 1.jpg",
+  "search": "Japanese representatives USS Missouri surrender ceremony",
+  "title": "Japanese representatives USS Missouri surrender ceremony",
+  "caption": "x",
+  "prompt": "x"
+ },
+ {
+  "topic": "8.1",
+  "replaces": null,
+  "file": "Topic 8.1 search 2.jpg",
+  "search": "Ho Chi Minh Ba Dinh Square 2 September 1945",
+  "title": "Ho Chi Minh Ba Dinh Square 2 September 1945",
+  "caption": "x",
+  "prompt": "x"
+ },
+ {
+  "topic": "8.1",
+  "replaces": null,
+  "file": "Topic 8.1 search 3.jpg",
+  "search": "Hanoi independence day 1945 crowd",
+  "title": "Hanoi independence day 1945 crowd",
+  "caption": "x",
+  "prompt": "x"
+ },
+ {
+  "topic": "8.1",
+  "replaces": null,
+  "file": "Topic 8.1 search 4.jpg",
+  "search": "Atlantic Charter conference Churchill Roosevelt HMS Prince of Wales 1941",
+  "title": "Atlantic Charter conference Churchill Roosevelt HMS Prince of Wales 1941",
+  "caption": "x",
+  "prompt": "x"
+ },
+ {
+  "topic": "8.1",
+  "replaces": null,
+  "file": "Topic 8.1 search 5.jpg",
+  "search": "Churchill edited draft Atlantic Charter",
+  "title": "Churchill edited draft Atlantic Charter",
+  "caption": "x",
+  "prompt": "x"
+ },
+ {
+  "topic": "8.1",
+  "replaces": null,
+  "file": "Topic 8.1 search 6.jpg",
+  "search": "surrender of Singapore 1942 Percival white flag",
+  "title": "surrender of Singapore 1942 Percival white flag",
+  "caption": "x",
+  "prompt": "x"
+ },
+ {
+  "topic": "8.1",
+  "replaces": null,
+  "file": "Topic 8.1 search 7.jpg",
+  "search": "Singapore capitulation 1942 British prisoners",
+  "title": "Singapore capitulation 1942 British prisoners",
+  "caption": "x",
+  "prompt": "x"
+ },
+ {
+  "topic": "8.1",
+  "replaces": null,
+  "file": "Topic 8.1 search 8.jpg",
+  "search": "British ration book 1946 OR 1947 bread units",
+  "title": "British ration book 1946 OR 1947 bread units",
+  "caption": "x",
+  "prompt": "x"
+ },
+ {
+  "topic": "8.1",
+  "replaces": null,
+  "file": "Topic 8.1 search 9.jpg",
+  "search": "bread rationing Britain 1946 queue",
+  "title": "bread rationing Britain 1946 queue",
+  "caption": "x",
+  "prompt": "x"
+ },
+ {
+  "topic": "8.1",
+  "replaces": null,
+  "file": "Topic 8.1 search 10.jpg",
+  "search": "Willow Run B-24 assembly line",
+  "title": "Willow Run B-24 assembly line",
+  "caption": "x",
+  "prompt": "x"
+ },
+ {
+  "topic": "8.1",
+  "replaces": null,
+  "file": "Topic 8.1 search 11.jpg",
+  "search": "Liberty ship construction 1942 women shipyard",
+  "title": "Liberty ship construction 1942 women shipyard",
+  "caption": "x",
+  "prompt": "x"
+ },
+ {
+  "topic": "8.1",
+  "replaces": null,
+  "file": "Topic 8.1 search 12.jpg",
+  "search": "Trinity test fireball 1945",
+  "title": "Trinity test fireball 1945",
+  "caption": "x",
+  "prompt": "x"
+ },
+ {
+  "topic": "8.1",
+  "replaces": null,
+  "file": "Topic 8.1 search 13.jpg",
+  "search": "ENIAC computer 1946",
+  "title": "ENIAC computer 1946",
+  "caption": "x",
+  "prompt": "x"
+ },
+ {
+  "topic": "8.1",
+  "replaces": null,
+  "file": "Topic 8.1 search 14.jpg",
+  "search": "penicillin production 1944 poster",
+  "title": "penicillin production 1944 poster",
+  "caption": "x",
+  "prompt": "x"
+ },
+ {
+  "topic": "8.1",
+  "replaces": null,
+  "file": "Topic 8.1 search 15.jpg",
+  "search": "Stalingrad ruins 1943",
+  "title": "Stalingrad ruins 1943",
+  "caption": "x",
+  "prompt": "x"
+ },
+ {
+  "topic": "8.1",
+  "replaces": null,
+  "file": "Topic 8.1 search 16.jpg",
+  "search": "Soviet tank factory Chelyabinsk 1942 T-34",
+  "title": "Soviet tank factory Chelyabinsk 1942 T-34",
+  "caption": "x",
+  "prompt": "x"
+ },
+ {
+  "topic": "8.1",
+  "replaces": null,
+  "file": "Topic 8.1 search 17.jpg",
+  "search": "evacuated factory Urals 1941",
+  "title": "evacuated factory Urals 1941",
+  "caption": "x",
+  "prompt": "x"
+ },
+ {
+  "topic": "8.1",
+  "replaces": null,
+  "file": "Topic 8.1 search 18.jpg",
+  "search": "Raising a flag over the Reichstag",
+  "title": "Raising a flag over the Reichstag",
+  "caption": "x",
+  "prompt": "x"
+ },
+ {
+  "topic": "8.1",
+  "replaces": null,
+  "file": "Topic 8.1 search 19.jpg",
+  "search": "Red Army Budapest 1945 OR Warsaw 1945 street",
+  "title": "Red Army Budapest 1945 OR Warsaw 1945 street",
+  "caption": "x",
+  "prompt": "x"
+ },
+ {
+  "topic": "8.1",
+  "replaces": null,
+  "file": "Topic 8.1 search 20.jpg",
+  "search": "Elbe Day 1945 Torgau handshake",
+  "title": "Elbe Day 1945 Torgau handshake",
+  "caption": "x",
+  "prompt": "x"
+ },
+ {
+  "topic": "8.1",
+  "replaces": null,
+  "file": "Topic 8.1 search 21.jpg",
+  "search": "Robertson Silvashko 1945",
+  "title": "Robertson Silvashko 1945",
+  "caption": "x",
+  "prompt": "x"
+ },
+ {
+  "topic": "8.1",
+  "replaces": null,
+  "file": "Topic 8.1 search 22.jpg",
+  "search": "Fifth Pan-African Congress Manchester 1945",
+  "title": "Fifth Pan-African Congress Manchester 1945",
+  "caption": "x",
+  "prompt": "x"
+ },
+ {
+  "topic": "8.1",
+  "replaces": null,
+  "file": "Topic 8.1 search 23.jpg",
+  "search": "Pan-African Congress Chorlton Town Hall plaque",
+  "title": "Pan-African Congress Chorlton Town Hall plaque",
+  "caption": "x",
+  "prompt": "x"
+ },
+ {
+  "topic": "8.1",
+  "replaces": null,
+  "file": "Topic 8.1 search 24.jpg",
+  "search": "Indian Army soldiers Italy 1944",
+  "title": "Indian Army soldiers Italy 1944",
+  "caption": "x",
+  "prompt": "x"
+ },
+ {
+  "topic": "8.1",
+  "replaces": null,
+  "file": "Topic 8.1 search 25.jpg",
+  "search": "Indian Army recruiting poster 1943 OR 1944",
+  "title": "Indian Army recruiting poster 1943 OR 1944",
+  "caption": "x",
+  "prompt": "x"
+ },
+ {
+  "topic": "8.1",
+  "replaces": null,
+  "file": "Topic 8.1 search 26.jpg",
+  "search": "Nnamdi Azikiwe 1940s OR 1950s portrait",
+  "title": "Nnamdi Azikiwe 1940s OR 1950s portrait",
+  "caption": "x",
+  "prompt": "x"
+ },
+ {
+  "topic": "8.1",
+  "replaces": null,
+  "file": "Topic 8.1 search 27.jpg",
+  "search": "Sukarno Hatta proclamation 17 August 1945",
+  "title": "Sukarno Hatta proclamation 17 August 1945",
+  "caption": "x",
+  "prompt": "x"
+ },
+ {
+  "topic": "8.1",
+  "replaces": null,
+  "file": "Topic 8.1 search 28.jpg",
+  "search": "Indonesian independence 1945 slogan train",
+  "title": "Indonesian independence 1945 slogan train",
+  "caption": "x",
+  "prompt": "x"
+ },
+ {
+  "topic": "8.1",
+  "replaces": null,
+  "file": "Topic 8.1 search 29.jpg",
+  "search": "Philippine independence 4 July 1946 flag",
+  "title": "Philippine independence 4 July 1946 flag",
+  "caption": "x",
+  "prompt": "x"
+ },
+ {
+  "topic": "8.1",
+  "replaces": null,
+  "file": "Topic 8.1 search 30.jpg",
+  "search": "Greek aid Truman Doctrine 12 March 1947 Congress",
+  "title": "Greek aid Truman Doctrine 12 March 1947 Congress",
+  "caption": "x",
+  "prompt": "x"
+ },
+ {
+  "topic": "8.1",
+  "replaces": null,
+  "file": "Topic 8.1 search 31.jpg",
+  "search": "Truman addressing Congress March 1947",
+  "title": "Truman addressing Congress March 1947",
+  "caption": "x",
+  "prompt": "x"
+ },
+ {
+  "topic": "8.1",
+  "replaces": null,
+  "file": "Topic 8.1 search 32.jpg",
+  "search": "Plaschke Yalta cartoon",
+  "title": "Plaschke Yalta cartoon",
+  "caption": "x",
+  "prompt": "x"
+ },
+ {
+  "topic": "8.1",
+  "replaces": null,
+  "file": "Topic 8.1 search 33.jpg",
+  "search": "League of Nations petition Nguyen Ai Quoc 1919",
+  "title": "League of Nations petition Nguyen Ai Quoc 1919",
+  "caption": "x",
+  "prompt": "x"
+ },
+ {
+  "topic": "8.1",
+  "replaces": null,
+  "file": "Topic 8.1 search 34.jpg",
+  "search": "Revendications du peuple annamite",
+  "title": "Revendications du peuple annamite",
+  "caption": "x",
+  "prompt": "x"
+ },
+ {
+  "topic": "8.1",
+  "replaces": null,
+  "file": "Topic 8.1 search 35.jpg",
+  "search": "Lend-Lease ship loading 1941 Britain",
+  "title": "Lend-Lease ship loading 1941 Britain",
+  "caption": "x",
+  "prompt": "x"
+ },
+ {
+  "topic": "8.1",
+  "replaces": null,
+  "file": "Topic 8.1 search 36.jpg",
+  "search": "Anglo-American loan 1945 Keynes Halifax",
+  "title": "Anglo-American loan 1945 Keynes Halifax",
+  "caption": "x",
+  "prompt": "x"
+ },
+ {
+  "topic": "8.1",
+  "replaces": null,
+  "file": "Topic 8.1 search 37.jpg",
+  "search": "British Empire United States war poster 1941 allies",
+  "title": "British Empire United States war poster 1941 allies",
+  "caption": "x",
+  "prompt": "x"
+ },
+ {
+  "topic": "8.1",
+  "replaces": null,
+  "file": "Topic 8.1 search 38.jpg",
+  "search": "Attlee cabinet 1945 garden photograph",
+  "title": "Attlee cabinet 1945 garden photograph",
+  "caption": "x",
+  "prompt": "x"
+ },
+ {
+  "topic": "8.1",
+  "replaces": null,
+  "file": "Topic 8.1 search 39.jpg",
+  "search": "Burma independence 4 January 1948",
+  "title": "Burma independence 4 January 1948",
+  "caption": "x",
+  "prompt": "x"
+ }
+];
