@@ -117,58 +117,18 @@
   };
 
   lesson.images = [
-    {
-      title: 'League of Nations Mandate Map',
-      url: '../assets/images/commons/map-of-league-of-nations-mandate-002e87.png',
-      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Map_of_league_of_nations_mandate.png',
-      caption: 'The League of Nations Mandate System divided Germany\'s former colonies among the victorious Allied powers, principally Britain and France.',
-      prompt: 'How does this map challenge Wilson\'s promise of self-determination? What does it reveal about the difference between the rhetoric of 1918 and the reality of 1919?'
-    },
-    {
-      title: 'Clement Attlee\'s Cabinet, 1945',
-      url: '../assets/images/commons/clement-attlee-e0746f.jpg',
-      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Clement_Attlee.jpg',
-      caption: 'Britain\'s Labour government under Clement Attlee inherited a bankrupted empire in 1945 and faced simultaneous independence crises across Asia and the Middle East.',
-      prompt: 'What does a government\'s financial situation reveal about its ability to maintain imperial commitments? How does treasury exhaustion act as an internal factor in imperial decline?'
-    },
-    {
-      title: 'The Marshall Plan, 1948',
-      url: '../assets/images/commons/marshall-plan-d5371c.png',
-      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Marshall_Plan.png',
-      caption: 'The Marshall Plan (1948) committed $13 billion in U.S. aid to rebuild Western Europe, and to anchor it within the American sphere of influence.',
-      prompt: 'Is the Marshall Plan better evidence of American generosity or American strategic interest? Can it be both?'
-    },
-    {
-      title: 'Atlantic Charter and self-government',
-      label: 'Primary-source excerpt · Atlantic Charter, 1941',
-      sourceText: [
-        'The signatories "respect the right of all peoples to choose',
-        'the form of government under which they will live."',
-        'Colonial nationalists quoted the clause back at them.'
-      ],
-      caption: 'The third clause of the Anglo-American war-aims declaration of August 1941, issued while both signatories held colonies.',
-      prompt: 'What claim about rising anti-imperialist expectations can this language support? What additional evidence would you need to show how colonial peoples interpreted it?'
-    },
-    {
-      title: 'Britain needs a postwar loan',
-      label: 'Financial-policy record · Anglo-American Loan Agreement, 1946',
-      sourceText: [
-        'The United States approved a $3.75 billion loan to Britain after wartime Lend-Lease ended.',
-        'Britain entered the postwar era with severe balance-of-payments and imperial financing problems.'
-      ],
-      caption: 'The terms on which Britain financed itself once wartime Lend-Lease stopped.',
-      prompt: 'How could this evidence support a claim that World War II weakened Britain\'s capacity to sustain empire? What does one loan not prove about every decolonization case?'
-    },
-    {
-      title: 'India becomes independent',
-      label: 'Legal record · Indian Independence Act, 1947',
-      sourceText: [
-        'British law created the independent dominions of India and Pakistan in August 1947.',
-        'The act ended direct British rule while also formalizing partition.'
-      ],
-      caption: 'The statute that ended British rule in South Asia, passed by the parliament that had governed it.',
-      prompt: 'How does this record connect imperial withdrawal to the restructuring of states? What evidence would you need to explain why Britain accepted withdrawal at this moment?'
-    }
+    { title: 'Candidate 0', url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Surrender%20of%20Japan%20-%20USS%20Missouri%20%28restored%29.jpg?width=1200', sourceUrl: 'https://commons.wikimedia.org/wiki/File:Surrender_of_Japan_-_USS_Missouri_%28restored%29.jpg', caption: 'x', prompt: 'x' },
+    { title: 'Candidate 1', url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Ba%20Dinh%20Square%20September%202nd%2C%201945.jpg?width=1200', sourceUrl: 'https://commons.wikimedia.org/wiki/File:Ba_Dinh_Square_September_2nd%2C_1945.jpg', caption: 'x', prompt: 'x' },
+    { title: 'Candidate 2', url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Pr%C3%A9sident%20Ho-chi-Minh%20lit%20la%20Proclamation-d%27ind%C3%A9pendance%20sur%20la%20place%20Ba-dinh%20le%202nd%20Sep%201945.jpg?width=1200', sourceUrl: 'https://commons.wikimedia.org/wiki/File:Pr%C3%A9sident_Ho-chi-Minh_lit_la_Proclamation-d%27ind%C3%A9pendance_sur_la_place_Ba-dinh_le_2nd_Sep_1945.jpg', caption: 'x', prompt: 'x' },
+    { title: 'Candidate 3', url: 'https://commons.wikimedia.org/wiki/Special:FilePath/President%20Roosevelt%20and%20Winston%20Churchill%20seated%20on%20the%20quarterdeck%20of%20HMS%20PRINCE%20OF%20WALES%20for%20a%20Sunday%20service%20during%20the%20Atlantic%20Conference%2C%2010%20August%201941.%20A4811.jpg?width=1200', sourceUrl: 'https://commons.wikimedia.org/wiki/File:President_Roosevelt_and_Winston_Churchill_seated_on_the_quarterdeck_of_HMS_PRINCE_OF_WALES_for_a_Sunday_service_during_the_Atlantic_Conference%2C_10_August_1941._A4811.jpg', caption: 'x', prompt: 'x' },
+    { title: 'Candidate 4', url: 'https://commons.wikimedia.org/wiki/Special:FilePath/President%20Roosevelt%20and%20Winston%20Churchill%20seated%20on%20the%20quarterdeck%20of%20HMS%20PRINCE%20OF%20WALES%20for%20a%20Sunday%20service%20during%20the%20Atlantic%20Conference%2C%2010%20August%201941.%20A4815.jpg?width=1200', sourceUrl: 'https://commons.wikimedia.org/wiki/File:President_Roosevelt_and_Winston_Churchill_seated_on_the_quarterdeck_of_HMS_PRINCE_OF_WALES_for_a_Sunday_service_during_the_Atlantic_Conference%2C_10_August_1941._A4815.jpg', caption: 'x', prompt: 'x' },
+    { title: 'Candidate 5', url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Surrender%20Singapore.jpg?width=1200', sourceUrl: 'https://commons.wikimedia.org/wiki/File:Surrender_Singapore.jpg', caption: 'x', prompt: 'x' },
+    { title: 'Candidate 6', url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Yamashita%20and%20Percival%20discuss%20surrender%20terms.jpg?width=1200', sourceUrl: 'https://commons.wikimedia.org/wiki/File:Yamashita_and_Percival_discuss_surrender_terms.jpg', caption: 'x', prompt: 'x' },
+    { title: 'Candidate 7', url: 'https://commons.wikimedia.org/wiki/Special:FilePath/A%20Portrait%20of%20Dr.%20Nnamdi%20Azikiwe.jpg?width=1200', sourceUrl: 'https://commons.wikimedia.org/wiki/File:A_Portrait_of_Dr._Nnamdi_Azikiwe.jpg', caption: 'x', prompt: 'x' },
+    { title: 'Candidate 8', url: 'https://commons.wikimedia.org/wiki/Special:FilePath/A%20ration%20book%20and%20clothing%20coupon%20book%20as%20issued%20to%20British%20civilians%20during%20the%20Second%20World%20War.%20D11310.jpg?width=1200', sourceUrl: 'https://commons.wikimedia.org/wiki/File:A_ration_book_and_clothing_coupon_book_as_issued_to_British_civilians_during_the_Second_World_War._D11310.jpg', caption: 'x', prompt: 'x' },
+    { title: 'Candidate 9', url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Trinity%20Test%20Fireball%2016ms.jpg?width=1200', sourceUrl: 'https://commons.wikimedia.org/wiki/File:Trinity_Test_Fireball_16ms.jpg', caption: 'x', prompt: 'x' },
+    { title: 'Candidate 10', url: 'https://commons.wikimedia.org/wiki/Special:FilePath/ElbeDay1945%20%28NARA%20ww2-121%29.jpg?width=1200', sourceUrl: 'https://commons.wikimedia.org/wiki/File:ElbeDay1945_%28NARA_ww2-121%29.jpg', caption: 'x', prompt: 'x' },
+    { title: 'Candidate 11', url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Chorlton-upon-Medlock%20Town%20Hall%20plaque%20-%20geograph.org.uk%20-%207311601.jpg?width=1200', sourceUrl: 'https://commons.wikimedia.org/wiki/File:Chorlton-upon-Medlock_Town_Hall_plaque_-_geograph.org.uk_-_7311601.jpg', caption: 'x', prompt: 'x' },
+    { title: 'Candidate 12', url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Berlin-%20the%20Capture%20and%20Aftermath%20of%20War%201945-1947%20BU8922.jpg?width=1200', sourceUrl: 'https://commons.wikimedia.org/wiki/File:Berlin-_the_Capture_and_Aftermath_of_War_1945-1947_BU8922.jpg', caption: 'x', prompt: 'x' }
   ];
-
 })();
