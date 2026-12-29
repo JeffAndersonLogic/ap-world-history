@@ -186,15 +186,26 @@ window.BEHISTORICAL_STUDENT_DECK = {
       }
     },
     {
-      "kind": "cine-quote",
+      "kind": "scene-case",
       "eyebrow": "II · A Promise With Small Print · The Atlantic Charter",
       "title": "August 1941: a new promise.",
       "kc": "KC-6.2.II",
       "template": {
-        "quote": "... the right of all peoples to choose the form of government under which they will live ...",
-        "who": "The Atlantic Charter, agreed by Roosevelt and Churchill",
-        "when": "14 August 1941",
-        "question": "Who are \"**all peoples**\"? Who might read this and think it meant them?",
+        "steps": [
+          {
+            "label": "Who",
+            "text": "Franklin **Roosevelt** and Winston **Churchill** agree on the Atlantic Charter, 14 August 1941."
+          },
+          {
+            "label": "The words",
+            "key": true,
+            "text": "\"... the right of all peoples to choose the form of government under which they will live ...\""
+          },
+          {
+            "label": "Ask",
+            "text": "Who are \"**all peoples**\"? Who might read this and think it meant them?"
+          }
+        ],
         "visual": {
           "url": "../assets/images/commons/president-roosevelt-and-winston-churchill-seated-on-the-quarterdeck-of-1789e5.jpg",
           "alt": "A black-and-white photograph of Franklin Roosevelt in a suit and Winston Churchill in a naval cap, seated side by side on a ship’s deck and talking, with officers standing behind them",
@@ -250,12 +261,12 @@ window.BEHISTORICAL_STUDENT_DECK = {
       }
     },
     {
-      "kind": "story-scene",
+      "kind": "scene-case",
       "eyebrow": "III · The Old Empires Come Out Weaker · The Idea",
       "title": "The empires could be beaten.",
+      "footer": "British officers on their way to surrender, Singapore, 15 February 1942.",
       "kc": "KC-6.2.II",
       "template": {
-        "caption": "British officers on their way to surrender, Singapore, 15 February 1942",
         "steps": [
           {
             "label": "Before",
@@ -441,7 +452,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "tag": "Before",
           "items": [
             "Several great powers, no two in a class of their own",
-            "Four of them in Western and Central Europe"
+            "Four were Britain, France, Germany and Italy"
           ]
         },
         "after": {

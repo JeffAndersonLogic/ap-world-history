@@ -192,11 +192,11 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "The only other country strong enough to object was the Soviet Union. The two allies had been partners because they shared an enemy, not because they trusted each other. The United States had refused even to recognize the Soviet government until 1933. At the <span class=\"kt\">Yalta Conference</span> in February 1945 their leaders and Churchill had promised the freed countries of Europe \"the right of all people to choose the form of government under which they will live.\" It was the Atlantic Charter's sentence again. In Eastern Europe, where the Soviet army stood, that promise was not kept either."
+            "html": "The one country strong enough to challenge the United States was the Soviet Union. The two allies had been partners because they shared an enemy, not because they trusted each other. The United States had refused even to recognize the Soviet government until 1933. At the <span class=\"kt\">Yalta Conference</span> in February 1945 their leaders and Churchill had promised the freed countries of Europe \"the right of all people to choose the form of government under which they will live.\" It was the Atlantic Charter's sentence again. In Eastern Europe, where the Soviet army stood, that promise was not kept either."
           },
           {
             "type": "p",
-            "html": "So this was the world in which the Cold War began. The old empires were weaker, two allies were stronger than anyone else, and people in the colonies were done waiting. What did the two allies disagree about? That is Topic 8.2."
+            "html": "So this was the world in which the Cold War began. The old empires were weaker, two allies were stronger than anyone else, and people in the colonies were done waiting. New states were appearing, and they had not chosen a side. What did the two allies disagree about? That is Topic 8.2."
           }
         ],
         "callout": {

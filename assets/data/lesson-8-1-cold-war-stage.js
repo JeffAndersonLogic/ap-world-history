@@ -206,7 +206,7 @@ window.BEHISTORICAL_LESSON = {
           "**What kept going:** the hope for self-government, the empires' wish to stay, and the distrust between the two allies.",
           "**What changed:** who had the power, and who was willing to wait.",
           "**From list to context:** a list says what else was happening. Context says how it shaped the event.",
-          "Two strong allies were left, and they did not trust each other. **What did they disagree about?** That is Topic 8.2."
+          "Two strong allies were left, and they did not trust each other. New states were appearing that had not chosen a side. **What did they disagree about?** That is Topic 8.2."
         ],
         image: {
           title: "Yalta, February 1945",

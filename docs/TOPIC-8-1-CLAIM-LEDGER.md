@@ -129,13 +129,13 @@ NARROWED, REMOVED or NEEDS JEFF; OPEN means not yet checked, and no OPEN row may
 
 | # | Finding | Disposition |
 |---|---|---|
-| S1 | No required page says how the push for self-government connects to the start of the Cold War | PENDING |
-| S2 | Slide 8 projects an answer to the first half of Checkpoint 2 | PENDING |
-| S3 | Checkpoint 1 allows the Soviet Union, but no page tells students which Soviet technological gain counts | PENDING |
-| S4 | Slide 12: the notes point at a white flag and an officer the crop cuts off | PENDING |
-| S5 | Model answer notes accept three changes that are not ways of pushing for self-government | PENDING |
-| S6 | First & 10 section 6: "strong enough to object" to what? | PENDING |
-| S7 | Slide 9: the text covers Roosevelt | PENDING |
-| S8 | Slide 18: "Four of them" never named | PENDING |
-| S9 | Evidence Lab: the Singapore picture description says all British officers have their backs to the camera | PENDING |
-| S10 | Slide 2 notes say 7.1 returns in section VI; deep reading 01, "It asks" is unclear | PENDING |
+| S1 | No required page says how the push for self-government connects to the start of the Cold War | FIXED: the reading, lecture VII and slide 23 say that new states had not chosen a side. The "so" is left to the student |
+| S2 | Slide 8 projects an answer to the first half of Checkpoint 2 | FIXED: one example must be about someone other than Ho Chi Minh |
+| S3 | Checkpoint 1 allows the Soviet Union, but no page tells students which Soviet technological gain counts | FIXED in the prompt |
+| S4 | Slide 12: the notes point at a white flag and an officer the crop cuts off | FIXED: the slide shows the whole photograph |
+| S5 | Model answer notes accept three changes that are not ways of pushing for self-government | FIXED: removed |
+| S6 | First & 10 section 6: "strong enough to object" to what? | FIXED |
+| S7 | Slide 9: the text covers Roosevelt | FIXED: the slide shows the whole photograph beside the words |
+| S8 | Slide 18: "Four of them" never named | FIXED |
+| S9 | Evidence Lab: the Singapore picture description says all British officers have their backs to the camera | FIXED |
+| S10 | Slide 2 notes say 7.1 returns in section VI; deep reading 01, "It asks" is unclear | FIXED, both |

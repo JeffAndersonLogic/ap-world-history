@@ -216,7 +216,7 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'No notes. Take fast answers and do not reteach.',
           'Accept: they stayed colonies, and lands taken from the losers became mandates (7.5); weapons, work, food, money and lives (7.7); an end to private ownership of land and factories (7.1).',
-          '7.5 returns in section II, 7.7 in sections III and IV, and 7.1 in section VI.'
+          '7.5 returns in section II, 7.7 in sections III and IV. 7.1 is why the two allies did not trust each other (section VI), and Topic 8.2 builds on it.'
         ],
         ask: 'If a war takes everything a country has, can that country still win and be weaker?',
         listenFor: 'Yes. Britain is the example. Keep it for section III.',
@@ -357,13 +357,14 @@ window.BEHISTORICAL_TEACHING = {
       }
     },
     {
-      phase: 'charter', kind: 'cine-quote', eyebrow: 'II · A Promise With Small Print · The Atlantic Charter', kc: HOPE,
+      phase: 'charter', kind: 'scene-case', eyebrow: 'II · A Promise With Small Print · The Atlantic Charter', kc: HOPE,
       title: 'August 1941: a new promise.',
       template: {
-        quote: '... the right of all peoples to choose the form of government under which they will live ...',
-        who: 'The Atlantic Charter, agreed by Roosevelt and Churchill',
-        when: '14 August 1941',
-        question: 'Who are "**all peoples**"? Who might read this and think it meant them?'
+        steps: [
+          { label: 'Who', text: 'Franklin **Roosevelt** and Winston **Churchill** agree on the Atlantic Charter, 14 August 1941.' },
+          { label: 'The words', key: true, text: '"... the right of all peoples to choose the form of government under which they will live ..."' },
+          { label: 'Ask', text: 'Who are "**all peoples**"? Who might read this and think it meant them?' }
+        ]
       },
       notes: {
         minutes: 2,
@@ -424,10 +425,10 @@ window.BEHISTORICAL_TEACHING = {
       }
     },
     {
-      phase: 'singapore', kind: 'story-scene', eyebrow: 'III · The Old Empires Come Out Weaker · The Idea', kc: HOPE,
+      phase: 'singapore', kind: 'scene-case', eyebrow: 'III · The Old Empires Come Out Weaker · The Idea', kc: HOPE,
       title: 'The empires could be beaten.',
+      footer: 'British officers on their way to surrender, Singapore, 15 February 1942.',
       template: {
-        caption: 'British officers on their way to surrender, Singapore, 15 February 1942',
         steps: [
           { label: 'Before', text: 'Singapore is Britain\'s great base in Southeast Asia.' },
           { label: 'Feb. 1942', text: 'Japan takes it, with **tens of thousands** of prisoners.' },
@@ -571,7 +572,7 @@ window.BEHISTORICAL_TEACHING = {
       footer: '**Balance of power**: the way strength is shared out among countries.',
       template: {
         date: '1945',
-        before: { tag: 'Before', items: ['Several great powers, no two in a class of their own', 'Four of them in Western and Central Europe'] },
+        before: { tag: 'Before', items: ['Several great powers, no two in a class of their own', 'Four were Britain, France, Germany and Italy'] },
         after: { tag: 'After', items: ['Two powers far above the rest', 'Germany and Japan beaten; France and Britain weaker'] },
         continued: { tag: 'Continued', items: ['Britain and France still have empires', 'The two strongest do not trust each other'] }
       },
@@ -697,7 +698,7 @@ window.BEHISTORICAL_TEACHING = {
           'Truman\'s speech also set out a policy. That is Topic 8.2. Use it here only for what it says about Britain.'
         ],
         ask: 'What does one power stepping back make possible for another?',
-        listenFor: 'It leaves a gap, and someone will fill it. Do not write the full context sentence for them: the Skill Builder asks for it.'
+        listenFor: 'It leaves a gap, and someone will fill it. Then add: new states are appearing, and they have not chosen a side. Why would that matter to two strong allies who do not trust each other? Do not write the full context sentence for them: the Skill Builder asks for it.'
       }
     },
     {
