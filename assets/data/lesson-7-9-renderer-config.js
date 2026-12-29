@@ -134,7 +134,7 @@
     var cs = 'padding:.6rem .8rem;border:1px solid var(--gunmetal-gray,#3E4447);color:var(--warm-paper,#F5F0E7);line-height:1.55;vertical-align:top;';
     var th = 'padding:.65rem .8rem;text-align:left;border:1px solid var(--gunmetal-gray,#3E4447);font-weight:700;letter-spacing:.08em;text-transform:uppercase;';
     var heads = ['Cause', 'Its job', 'First war?', 'Second war?', 'Take it away?', 'My rank'];
-    var causes = ['Old orders breaking', 'Competition for empire', 'Nationalism and alliances', 'Weak peace and hard times', 'Governments that chose war', 'Science and technology'];
+    var causes = ['Old orders breaking', 'Competition for empire', 'Nationalism and alliances', 'Weak peace and hard times', 'Governments choosing war', 'Science and technology'];
     return '<div class="component-note"><strong>Causation Matrix</strong><br>Use the board you made in class, or copy this one onto paper. A few words in each box are enough. The last column is new: rank the causes from 1 (mattered most) to 6.</div>' +
       '<div style="overflow-x:auto;margin:1rem 0;" tabindex="0" role="region" aria-label="Blank causation chart">' +
       '<table style="width:100%;min-width:680px;border-collapse:collapse;font-family:var(--font-ui,Montserrat,sans-serif);font-size:.85rem;">' +

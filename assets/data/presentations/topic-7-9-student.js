@@ -372,7 +372,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "state": "next"
           },
           {
-            "name": "Nationalism and alliances",
+            "name": "Nationalism, alliances",
             "state": "next"
           },
           {
@@ -380,7 +380,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "state": "next"
           },
           {
-            "name": "Governments that chose war",
+            "name": "Governments choosing war",
             "state": "next"
           },
           {
@@ -535,7 +535,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             ]
           },
           {
-            "name": "Nationalism and alliances",
+            "name": "Nationalism, alliances",
             "state": "now",
             "cells": [
               "Built the pressure; ==made it bigger==",
@@ -549,7 +549,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "state": "next"
           },
           {
-            "name": "Governments that chose war",
+            "name": "Governments choosing war",
             "state": "next"
           },
           {
@@ -562,7 +562,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
     {
       "kind": "split-venn",
       "eyebrow": "IV · The Second War · What Was New?",
-      "title": "Which causes were there both times?",
+      "title": "Which causes came back?",
       "footer": "A cause that came **after** 1918 cannot have caused a war that began in **1914**.",
       "kc": "Unit 7: Learning Objective I",
       "template": {
@@ -678,7 +678,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             ]
           },
           {
-            "name": "Nationalism and alliances",
+            "name": "Nationalism, alliances",
             "state": "done",
             "cells": [
               "Built the pressure; ==made it bigger==",
@@ -698,7 +698,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             ]
           },
           {
-            "name": "Governments that chose war",
+            "name": "Governments choosing war",
             "state": "now",
             "cells": [
               "==Chose war==",
@@ -957,7 +957,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             ]
           },
           {
-            "name": "Nationalism and alliances",
+            "name": "Nationalism, alliances",
             "state": "done",
             "cells": [
               "Built the pressure; ==made it bigger==",
@@ -977,7 +977,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             ]
           },
           {
-            "name": "Governments that chose war",
+            "name": "Governments choosing war",
             "state": "done",
             "cells": [
               "==Chose war==",

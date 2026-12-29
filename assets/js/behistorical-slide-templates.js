@@ -4013,7 +4013,7 @@ a.bht-lp-mod:hover,a.bht-lp-mod:focus-visible{background:rgba(201,164,106,.16);o
 .bht-gc-row .c.nm{flex-direction:column;align-items:flex-start;justify-content:center;gap:2u;border-left:5u solid #c9a46a}
 .bht-gc-row .c.nm b{font:800 19u/1.15 'Cinzel',Georgia,serif;color:var(--head)}
 .bht-gc-row .c.nm span{font:600 12.5u/1.3 'Montserrat',Helvetica,sans-serif;color:#d2c6b2}
-.bht-gc-row.now .c{background:#26230f;padding:13u 14u;min-height:92u;box-shadow:inset 0 0 0 1.5u #857839}
+.bht-gc-row.now .c{background:#26230f;padding:13u 14u;min-height:84u;box-shadow:inset 0 0 0 1.5u #857839}
 .bht-gc-row.now .c p{font-size:18.5u;line-height:1.4;color:#fffdf7}
 .bht-gc-row.now .c.nm{border-left-color:#ffe066;padding-left:12u;padding-right:6u}
 .bht-gc-row.next .c{background:transparent;box-shadow:inset 0 0 0 1.5u #3a4042}

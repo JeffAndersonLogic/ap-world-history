@@ -102,7 +102,7 @@ window.BEHISTORICAL_TEACHING = {
         { label: 'Competition for empire', cells: ['Built the pressure', 'Yes: Morocco', 'Yes: Manchuria, Ethiopia, land in the east', 'Less to fight over, probably'] },
         { label: 'Nationalism and alliances', cells: ['Built the pressure; made it bigger', 'Yes: Serbia, Germany\'s promise', 'Nationalism yes, more extreme', '1914 might stay a Balkan war'] },
         { label: 'Weak peace, hard times', cells: ['Opened the door', 'No: they came after', 'Yes: Versailles, six million out of work', 'Hard to see how Hitler wins 37 percent'] },
-        { label: 'Governments that chose war', cells: ['Chose war', 'Yes: risks in several capitals', 'Yes: conquest by force', 'Pressure, but maybe no war'] },
+        { label: 'Governments choosing war', cells: ['Chose war', 'Yes: risks in several capitals', 'Yes: conquest by force', 'Pressure, but maybe no war'] },
         { label: 'Science and technology', cells: ['Made it bigger', 'Yes: ammonia for shells', 'Yes: the atomic bomb', 'War still comes, probably smaller'] }
       ]
     },
@@ -427,7 +427,7 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       phase: 'both', kind: 'split-venn', eyebrow: 'IV · The Second War · What Was New?', kc: 'Unit 7: Learning Objective I',
-      title: 'Which causes were there both times?',
+      title: 'Which causes came back?',
       footer: 'A cause that came **after** 1918 cannot have caused a war that began in **1914**.',
       template: { left: { name: 'First war', items: ['A murder in Sarajevo', 'The Ottomans lose the Balkans'] }, right: { name: 'Second war', items: ['A weak peace', 'The Great Depression', 'Extremist governments'] },
         both: ['Competition for empire', 'Nationalism', 'Old orders breaking', 'Leaders choosing war'] },
@@ -654,9 +654,9 @@ window.BEHISTORICAL_TEACHING = {
   const full = [
     { name: 'Old orders breaking', cells: ['==Opened the door==', 'Yes: the ==Balkans==', 'Yes: China, ==Manchuria==', 'Fewer openings, ==maybe==. Mexico: not enough alone'] },
     { name: 'Competition for empire', cells: ['==Built the pressure==', 'Yes: ==Morocco==', 'Yes: ==Manchuria, Ethiopia==, land in the east', 'Less to fight over, ==probably=='] },
-    { name: 'Nationalism and alliances', cells: ['Built the pressure; ==made it bigger==', 'Yes: ==Serbia==; Germany\'s promise', 'Nationalism: yes, ==more extreme==', '1914 ==might== stay a Balkan war'] },
+    { name: 'Nationalism, alliances', cells: ['Built the pressure; ==made it bigger==', 'Yes: ==Serbia==; Germany\'s promise', 'Nationalism: yes, ==more extreme==', '1914 ==might== stay a Balkan war'] },
     { name: 'Weak peace, hard times', cells: ['==Opened the door==', '==No==: they came after', 'Yes: Versailles; ==six million== out of work', '==Hard to see how== Hitler wins 37 percent'] },
-    { name: 'Governments that chose war', cells: ['==Chose war==', 'Yes: risks in ==several capitals==', 'Yes: ==conquest== by force', 'Pressure, but ==maybe== no war'] },
+    { name: 'Governments choosing war', cells: ['==Chose war==', 'Yes: risks in ==several capitals==', 'Yes: ==conquest== by force', 'Pressure, but ==maybe== no war'] },
     { name: 'Science and technology', cells: ['==Made it bigger==', 'Yes: ==ammonia== for shells', 'Yes: the ==atomic bomb==', 'War still comes, ==probably== smaller'] }
   ];
   const row = (i, state, cells) => ({ name: full[i].name, state: state, cells: cells || full[i].cells });
