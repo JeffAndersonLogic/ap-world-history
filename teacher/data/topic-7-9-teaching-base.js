@@ -365,14 +365,14 @@ window.BEHISTORICAL_TEACHING = {
         { label: 'Empire', text: 'Germany and France nearly fight over **Morocco**, 1905 and 1911.' },
         { label: 'Nationalism', text: 'Many **Serbs** want all South Slavs in one country.' },
         { label: 'Alliances', text: 'Promises and partnerships sort the powers into **two groups**.' },
-        { label: 'But', key: true, text: 'Every crisis before 1914 was **settled**.' }
+        { label: 'But', key: true, text: 'Every crisis between great powers before 1914 was **settled**.' }
       ] },
       notes: { minutes: 2,
         keys: ['Scene: Agadir, Morocco, July 1911', 'The far ship is the German gunboat', 'Three pressures, one job', 'Pressure alone did not start a war', 'Britain, France, Russia: partners by 1907'],
         land: ['The scene is a reconstruction of Agadir in July 1911, when Germany sent a gunboat to challenge France. It ended with a deal: Germany took land in central Africa, and France took control of most of Morocco.',
           'Austria-Hungary ruled millions of South Slavs. It feared that Serb nationalism would pull its empire apart.',
           'Germany and Austria-Hungary had an alliance. France and Russia had one. Britain had settled its colonial quarrels with France in 1904 and with Russia in 1907, but had not promised to fight.',
-          '"Every crisis" means the crises between great powers that students met in 7.2. Small wars did happen, in the Balkans in 1912 and 1913.'],
+          '"Between great powers" matters: smaller wars did happen, in the Balkans in 1912 and 1913.'],
         ask: 'If the pressure was there in 1911, why no war in 1911?',
         listenFor: 'Leaders chose to make a deal. That sets up the next slide.' }
     },
@@ -462,7 +462,7 @@ window.BEHISTORICAL_TEACHING = {
     {
       phase: 'force', kind: 'cine-quote', eyebrow: 'IV · The Second War · Chose War', kc: 'Unit 7: Learning Objective I',
       title: 'An extremist government chose war.',
-      template: { quote: 'Germany\'s problem can be solved only by the use of force, and this is never without attendant risk.', who: 'Hitler to his commanders, in private', when: 'From the record of a meeting, 5 November 1937', question: 'Which job is this: pressure, door, **choice**, or wind?' },
+      template: { quote: 'Germany\'s problem can be solved only by the use of force, and this is never without attendant risk.', who: 'Hitler to his commanders, in private', when: 'From the record of a meeting, 5 November 1937', question: 'Which of the four jobs is this?' },
       notes: { minutes: 2,
         keys: ['Said in private, November 1937', 'Written up by Colonel Hossbach', 'Plan or big talk? Historians argue', 'Poland invaded: 1 September 1939', 'The CED says "especially"', 'Japan widened its war in 1937'],
         land: ['The "problem" was his wish for more land. "Attendant risk" means the danger that comes with it. Colonel Friedrich Hossbach wrote the record from notes five days later. Historians argue about whether it shows a real plan, but it shows the aim.',
@@ -474,7 +474,7 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       phase: 'board3', kind: 'growing-chart', eyebrow: 'IV · The Second War · Your Board', kc: 'Unit 7: Learning Objective I',
-      title: 'Check rows 2 to 5.',
+      title: 'Rows 2 and 3 are full. Check rows 4 and 5.',
       footer: 'Read down **First war?** Only one answer is **no**.',
       template: null,
       notes: { minutes: 1,
@@ -509,9 +509,9 @@ window.BEHISTORICAL_TEACHING = {
       title: 'One discovery. Bread, and bombs.',
       footer: 'Its job: it **made the wars bigger**. It did not pick the enemies.',
       template: { caption: 'Making ammonia: a reactor at Oppau, Germany', steps: [
-        { label: 'The idea', text: 'Fritz **Haber** and Carl **Bosch** make ammonia using nitrogen from the air.' },
+        { label: 'The idea', text: 'Fritz **Haber** and Carl **Bosch** use nitrogen from the air to make **ammonia**.' },
         { label: 'Bread', text: 'Ammonia becomes **fertilizer**. Today it helps feed about half the people on Earth.' },
-        { label: 'Bombs', text: 'Britain\'s navy cuts Germany off from supplies in South America. Ammonia helps Germany **keep making shells**.' },
+        { label: 'Bombs', text: 'When Britain\'s navy cuts off supplies, ammonia helps Germany **keep making shells**.' },
         { label: 'Its job', key: true, text: 'Without it, the first war still starts. It **might** have ended sooner.' }
       ] },
       notes: { minutes: 2,
@@ -529,17 +529,17 @@ window.BEHISTORICAL_TEACHING = {
       title: 'The causes worked on each other.',
       footer: 'A cause of one war can be an **effect** of the last one.',
       template: { centerLabel: 'Two wars, one ring', center: 'The first war made causes of the second.', nodes: [
-        { tag: '1911 to 1913', name: 'Old orders crack', text: 'China\'s empire falls; the Ottomans lose the Balkans' },
+        { tag: 'Before 1914, and after 1945', name: 'Old orders crack', text: 'China and the Balkans first; overseas empires later' },
         { tag: '1914 to 1918', name: 'The first war', text: 'Breaks the Russian, Ottoman and other empires', key: true },
         { tag: '1919 to 1932', name: 'An angry peace', text: 'A hated treaty, then the Depression' },
         { tag: '1931 to 1939', name: 'Governments choose war', text: 'Manchuria, Ethiopia, China, Poland' },
-        { tag: '1939 to 1945', name: 'The second war', text: 'Weakens the overseas empires that were left', key: true }
+        { tag: '1939 to 1945', name: 'The second war', text: 'Leaves Britain, France and others too weak to hold their empires', key: true }
       ] },
       notes: { minutes: 2,
-        keys: ['KC-6.2: unprecedented worldwide conflicts', 'Go around the ring once', 'First war makes causes of the second', 'Last arrow: empires overseas weaken', 'That is why the car came back'],
+        keys: ['KC-6.2: unprecedented worldwide conflicts', 'Go around the ring once', 'First war makes causes of the second', 'Last arrow: a new round, after 1945', 'That is why the car came back'],
         land: ['KC-6.2 says that peoples and states challenged the existing order in varying ways, leading to unprecedented worldwide conflicts. The ring shows that the challenges fed one another.',
           'Go around once. Say each arrow with "because." The first war broke the empires of Russia, Austria-Hungary, Germany and the Ottomans, and left the peace that Hitler used.',
-          'The last arrow points forward. Britain, France and the Netherlands came out of the second war too weak to hold most of their overseas empires for long. That is Unit 8, and it is the end of KC-6.2.I: maritime empires gave way to new states by the century\'s end.',
+          'The last arrow brings a new round, not the old one: after 1945 different empires crack. Britain, France and the Netherlands came out of the second war too weak to hold most of their overseas empires for long. That is Unit 8, and it is the end of KC-6.2.I: maritime empires gave way to new states by the century\'s end.',
           'The ring does not mean it had to happen. At every step someone chose.'],
         ask: 'Pick one arrow. Say it with "because."',
         listenFor: 'How one led to the other, not only that it came first.' }
@@ -549,7 +549,7 @@ window.BEHISTORICAL_TEACHING = {
       title: 'Take one cause away. What might change?',
       footer: 'Nobody can run history again. The better **argument** wins.',
       template: { terms: [
-        { word: 'Competition for empire', without: 'Without it: less to fight over, probably. But most quarrels over empire were settled.' },
+        { word: 'Empire', without: 'Without competition for empire: less to fight over, probably. But most quarrels over empire were settled.' },
         { word: 'Weak peace, hard times', without: 'Without them: hard to see how Hitler wins so many votes.' },
         { word: 'Leaders who chose war', without: 'Without them: the pressure is still there, but maybe no war.' },
         { word: 'Science', without: 'Without it: the wars still come. They are probably smaller.' }
@@ -665,7 +665,7 @@ window.BEHISTORICAL_TEACHING = {
   const board = {
     board1: [row(0, 'now'), next(1), next(2), next(3), next(4), next(5)],
     board2: [row(0, 'done'), row(1, 'now', firstWarOnly(1)), row(2, 'now', firstWarOnly(2)), next(3), next(4), next(5)],
-    board3: [row(0, 'done'), row(1, 'now'), row(2, 'now'), row(3, 'now'), row(4, 'now'), next(5)],
+    board3: [row(0, 'done'), row(1, 'done'), row(2, 'done'), row(3, 'now'), row(4, 'now'), next(5)],
     retell: [row(0, 'done'), row(1, 'done'), row(2, 'done'), row(3, 'done'), row(4, 'done'), row(5, 'now')]
   };
   T.slides.forEach(s => { if (board[s.phase]) s.template = { rowLabel: 'Cause', columns: columns, rows: board[s.phase] }; });

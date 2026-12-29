@@ -412,7 +412,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "label": "But",
             "key": true,
-            "text": "Every crisis before 1914 was **settled**."
+            "text": "Every crisis between great powers before 1914 was **settled**."
           }
         ],
         "visual": {
@@ -633,7 +633,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "quote": "Germany's problem can be solved only by the use of force, and this is never without attendant risk.",
         "who": "Hitler to his commanders, in private",
         "when": "From the record of a meeting, 5 November 1937",
-        "question": "Which job is this: pressure, door, **choice**, or wind?",
+        "question": "Which of the four jobs is this?",
         "visual": {
           "ai": true,
           "url": "../assets/images/topics/7-67/recreation-poland-road-1939.jpg",
@@ -645,7 +645,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
     {
       "kind": "growing-chart",
       "eyebrow": "IV · The Second War · Your Board",
-      "title": "Check rows 2 to 5.",
+      "title": "Rows 2 and 3 are full. Check rows 4 and 5.",
       "footer": "Read down **First war?** Only one answer is **no**.",
       "kc": "Unit 7: Learning Objective I",
       "template": {
@@ -669,7 +669,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "name": "Competition for empire",
-            "state": "now",
+            "state": "done",
             "cells": [
               "==Built the pressure==",
               "Yes: ==Morocco==",
@@ -679,7 +679,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "name": "Nationalism and alliances",
-            "state": "now",
+            "state": "done",
             "cells": [
               "Built the pressure; ==made it bigger==",
               "Yes: ==Serbia==; Germany's promise",
@@ -771,7 +771,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "steps": [
           {
             "label": "The idea",
-            "text": "Fritz **Haber** and Carl **Bosch** make ammonia using nitrogen from the air."
+            "text": "Fritz **Haber** and Carl **Bosch** use nitrogen from the air to make **ammonia**."
           },
           {
             "label": "Bread",
@@ -779,7 +779,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "Bombs",
-            "text": "Britain's navy cuts Germany off from supplies in South America. Ammonia helps Germany **keep making shells**."
+            "text": "When Britain's navy cuts off supplies, ammonia helps Germany **keep making shells**."
           },
           {
             "label": "Its job",
@@ -806,9 +806,9 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "center": "The first war made causes of the second.",
         "nodes": [
           {
-            "tag": "1911 to 1913",
+            "tag": "Before 1914, and after 1945",
             "name": "Old orders crack",
-            "text": "China's empire falls; the Ottomans lose the Balkans"
+            "text": "China and the Balkans first; overseas empires later"
           },
           {
             "tag": "1914 to 1918",
@@ -829,7 +829,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "tag": "1939 to 1945",
             "name": "The second war",
-            "text": "Weakens the overseas empires that were left",
+            "text": "Leaves Britain, France and others too weak to hold their empires",
             "key": true
           }
         ]
@@ -844,8 +844,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "template": {
         "terms": [
           {
-            "word": "Competition for empire",
-            "without": "Without it: less to fight over, probably. But most quarrels over empire were settled."
+            "word": "Empire",
+            "without": "Without competition for empire: less to fight over, probably. But most quarrels over empire were settled."
           },
           {
             "word": "Weak peace, hard times",

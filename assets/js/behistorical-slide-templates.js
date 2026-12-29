@@ -4015,8 +4015,7 @@ a.bht-lp-mod:hover,a.bht-lp-mod:focus-visible{background:rgba(201,164,106,.16);o
 .bht-gc-row .c.nm span{font:600 12.5u/1.3 'Montserrat',Helvetica,sans-serif;color:#d2c6b2}
 .bht-gc-row.now .c{background:#26230f;padding:13u 14u;min-height:92u;box-shadow:inset 0 0 0 1.5u #857839}
 .bht-gc-row.now .c p{font-size:18.5u;line-height:1.4;color:#fffdf7}
-.bht-gc-row.now .c.nm{border-left-color:#ffe066}
-.bht-gc-row.now .c.nm b{font-size:22u}
+.bht-gc-row.now .c.nm{border-left-color:#ffe066;padding-left:12u;padding-right:6u}
 .bht-gc-row.next .c{background:transparent;box-shadow:inset 0 0 0 1.5u #3a4042}
 .bht-gc-row.next .c.nm{border-left-color:#59605f}
 .bht-gc-row.next .c.nm b,.bht-gc-row.next .c.nm span{color:#b4bbbd}
