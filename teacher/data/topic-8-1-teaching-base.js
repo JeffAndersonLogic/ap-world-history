@@ -283,14 +283,20 @@ window.BEHISTORICAL_TEACHING = {
       }
     },
     {
-      phase: 'ceremonies', kind: 'frame-compare', eyebrow: 'I · One Day, Two Ceremonies', kc: LO,
+      phase: 'ceremonies', kind: 'frame-pair', eyebrow: 'I · One Day, Two Ceremonies', kc: LO,
       title: 'The same day, in two places.',
       template: {
+        pictureHeight: 320,
         panels: [
-          { tag: 'Tokyo Bay, 2 September 1945', text: 'Japan surrenders on an American battleship. The Second World War is over.' },
-          { tag: 'Hanoi, 2 September 1945', text: 'In a French colony, Ho Chi Minh reads a declaration: Vietnam is free.' }
+          { tag: 'Tokyo Bay', text: 'Japan signs its surrender.' },
+          { tag: 'Hanoi', text: 'Vietnam declares independence.' }
         ],
-        question: 'One ceremony shows who is now **strong**. What does the other one show?'
+        rows: [
+          { label: 'The ship', text: 'American. The war is **over**.' },
+          { label: 'The square', text: 'In a French colony. **Ho Chi Minh** says it is free.' }
+        ],
+        provesLabel: 'Ask',
+        proves: 'One shows who is **strong**. What does the other show?'
       },
       notes: {
         minutes: 2,
@@ -329,9 +335,9 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       phase: 'petition', kind: 'balance', eyebrow: 'II · A Promise With Small Print', kc: HOPE,
-      title: 'The same man asked after both wars.',
+      title: 'One man spoke up after both wars.',
       template: {
-        job: 'Self-government',
+        job: 'Self-rule', jobLabel: 'Same hope',
         left: { tag: 'After the first war', name: 'Paris', when: '1919', text: 'A list of eight requests goes to the peace conference. A free press is one. It does nothing.' },
         right: { tag: 'After the second war', name: 'Hanoi', when: '1945', text: 'Under a new name, Ho Chi Minh does not ask. He declares independence.' },
         claimLabel: 'So what?',
@@ -464,7 +470,7 @@ window.BEHISTORICAL_TEACHING = {
       phase: 'money', kind: 'case-file', eyebrow: 'III · The Old Empires Come Out Weaker · The Money', kc: HOPE,
       title: 'Britain wins the war and runs out of money.',
       template: {
-        tag: 'The bill', place: 'Britain', date: '1945 to 1946',
+        tag: 'The bill', place: 'Britain', date: '1945-46',
         rows: [
           { label: 'Cut off', text: 'August 1945: the United States stops **Lend-Lease**, its supplies to allies' },
           { label: 'Borrows', text: '**$3.75 billion** from the Americans, December 1945' },
@@ -700,7 +706,7 @@ window.BEHISTORICAL_TEACHING = {
         steps: [
           { label: 'Until 1933', text: 'The United States refuses to **recognize** the Soviet government.' },
           { label: '1941 to 45', text: 'They are partners because they have the same **enemy**.' },
-          { label: 'Feb. 1945', text: 'At **Yalta** they promise freed Europe "the right of all people to choose the form of government under which they will live."' },
+          { label: 'Feb. 1945', text: 'At **Yalta** they repeat the Charter\'s sentence. Freed Europe will choose its own governments.' },
           { label: 'After', key: true, text: 'In Eastern Europe, where the Soviet army stands, the promise is **not kept**.' }
         ]
       },

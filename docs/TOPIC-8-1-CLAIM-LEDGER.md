@@ -37,6 +37,29 @@ NARROWED, REMOVED or NEEDS JEFF; OPEN means not yet checked, and no OPEN row may
 | 29 | The United States did not recognize the Soviet government until 1933 | All | US Office of the Historian: on 16 November 1933 Roosevelt "ended almost 16 years of American non-recognition" | VERIFIED |
 | 30 | Yalta repeated the Charter's sentence, "the right of all people ..." | All | Avalon Project, Declaration on Liberated Europe: "This is a principle of the Atlantic Charter" | VERIFIED |
 | 31 | Soldiers met at the Elbe on 25 April 1945; the famous handshake photograph was posed a day or two later | Deck, Evidence Lab | Accounts give 26 or 27 April for the photograph, so the caption says "soon after" | NARROWED |
+| 32 | Hanoi is "more than 2,000 miles" from Tokyo Bay | First & 10, deck | Great-circle distance about 2,280 miles | VERIFIED |
+| 33 | ANC: "We believe that the acid test of this third article of the charter is its application to the African continent" | Deck, lecture, deep reading | *Africans' Claims in South Africa*, 1943 (marxists.org text) | VERIFIED |
+| 34 | Azikiwe's paper asked for self-government within about fifteen years and got no immediate answer | Deck notes, deep reading | B. Ibhawoh; O. Coates (2025): independence by 1958 after two stages; "no immediate response" | VERIFIED |
+| 35 | Eight requests in 1919: amnesty, equal justice, press and opinion, association, travel, schools, laws not decrees, one elected representative; "waiting for the sacred right of nations to self-determination" | Deck, deep reading | marxists.org text of the *List of Claims*, 18 June 1919. The Commons and marxists.org translations differ slightly | VERIFIED |
+| 36 | Declaration of 1945: the quoted sentences, 1776 and 1791 | All | Wikisource text of the declaration | VERIFIED |
+| 37 | Japan removed the French in March 1945; Viet Minh took Hanoi in August | Deck, deep reading | French Ministry of Defense (9 March 1945); Cambridge chapters on Indochina | VERIFIED |
+| 38 | American penicillin output in 1945 was more than 300 times that of 1943 | Deck, deep reading | 21 billion units (1943) to about 6.8 trillion (1945): MIT Technology Review, HistoryNet | VERIFIED |
+| 39 | Britain gave the United States the radar magnetron in 1940; ENIAC was built for the US Army, finished 1945 | Deck, deep reading | Standard accounts of the Tizard Mission; Computer History Museum | VERIFIED |
+| 40 | "Superpower": W. T. R. Fox, 1944, counted three, Britain included | Deep reading | *American Political Science Review* (1944) review; Taylor & Francis chapter. Spykman may have used it in 1943, so pages do not say Fox coined it | NARROWED |
+| 41 | Kharkov tank factory ordered to Nizhny Tagil in September 1941, making tanks by the end of December | Deep reading | historyofwar.org (13 September; 25 T-34s in December); a second account gives the first tank on 18 December | VERIFIED |
+| 42 | Bread ration began 21 July 1946; male manual workers 15 oz a day; about two years | BeSurreal, deep reading | Hansard, 10 and 18 July 1946; still rationed on 14 July 1948 (Hansard) | VERIFIED |
+| 43 | Speakers in Parliament argued over feeding Germany | BeSurreal | Hansard, 18 July 1946 | VERIFIED |
+| 44 | Harrison's figures for six economies | Evidence Lab, Skill Builder | *The Economics of World War II* (1998), Table 1-3 | VERIFIED |
+| 45 | Picture: Singapore surrender table, printed in a Japanese wartime picture magazine | Evidence Lab | Commons ("Japanese official photographer"); National Archives of Singapore (from *Shashin Shuho*) | VERIFIED |
+| 46 | Picture: medals ceremony, Berlin, 12 July 1945 | Deck, Evidence Lab | Commons, Imperial War Museums BU 8922, Capt. E. G. Malindine | VERIFIED |
+| 47 | Factories in London, the south-east, the Midlands and the north-west lost electricity from 10 February 1947 | BeInTheRoom, deep reading | Hansard, 10 February 1947 | VERIFIED |
+| 48 | Royal Indian Navy rising, February 1946, thousands of sailors, Bombay and other ports | BeInTheRoom | Several accounts, from 10,000 to over 20,000, so pages say "thousands" | NARROWED |
+| 49 | Labour's 1945 program: "the advancement of India to responsible self-government" | BeInTheRoom, deep reading | Text of the 1945 Labour manifesto | VERIFIED |
+| 50 | Two notes, 21 February 1947: Herbert Sichel; £40 million; "in view of their own situation"; "should not be allowed to fall under Soviet influence" | Deep reading, Skill Builder | *Foreign Relations of the United States*, 1947, vol. V, doc. 24 and its notes | VERIFIED |
+| 51 | Stalin kept from helping the Greek Communists | Deep reading | US Office of the Historian, The Truman Doctrine: "deliberately refrained" | VERIFIED |
+| 52 | Loan repaid over fifty years with interest, last payment December 2006 | Deep reading | FCDO Historians; HM Treasury statements of 2006 | VERIFIED |
+| 53 | The United States lost more than 400,000 people in the war | Deep reading | National WWII Museum: about 418,500 including civilians; 405,399 military (Congressional Research Service) | VERIFIED |
+| 54 | Manchester: Du Bois, 77; Nkrumah and Kenyatta present; trade union delegates | Deep reading | Padmore (1947); two accounts give the age as 77 | VERIFIED |
 
 ## Review findings
 

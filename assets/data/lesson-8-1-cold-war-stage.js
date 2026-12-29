@@ -260,7 +260,7 @@ window.BEHISTORICAL_LESSON = {
     questions: [
       "Read the third point. Find the word \"restored.\" You can only restore something that was there before. How could a British leader use that word to say the promise was for Europe? How could someone in India or Nigeria answer him?",
       "The Charter was written in the middle of a war. Why might two leaders make a promise about freedom at that moment? Who did they want to hear it?",
-      "Zoom out. How did the First World War and the peace of 1919 shape the way people in the colonies read this document?"
+      "How did the First World War and the peace of 1919 shape the way people in the colonies read this document?"
     ]
   }
 };

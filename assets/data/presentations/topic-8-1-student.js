@@ -93,34 +93,48 @@ window.BEHISTORICAL_STUDENT_DECK = {
       }
     },
     {
-      "kind": "frame-compare",
+      "kind": "frame-pair",
       "eyebrow": "I · One Day, Two Ceremonies",
       "title": "The same day, in two places.",
       "kc": "Unit 8: Learning Objective A",
       "template": {
+        "pictureHeight": 320,
         "panels": [
           {
-            "tag": "Tokyo Bay, 2 September 1945",
-            "text": "Japan surrenders on an American battleship. The Second World War is over.",
+            "tag": "Tokyo Bay",
+            "text": "Japan signs its surrender.",
             "visual": {
               "url": "../assets/images/commons/surrender-of-japan-uss-missouri-restored-dacbdf.jpg",
               "alt": "A color photograph of a battleship deck: Japanese officials in top hats and black coats and officers in green uniforms stand in rows, with American officers in khaki lined up behind them",
               "credit": "Tokyo Bay, 2 September 1945 · US Army Signal Corps · Public domain",
-              "position": "50% 55%"
+              "position": "50% 55%",
+              "ratio": 1.276
             }
           },
           {
-            "tag": "Hanoi, 2 September 1945",
-            "text": "In a French colony, Ho Chi Minh reads a declaration: Vietnam is free.",
+            "tag": "Hanoi",
+            "text": "Vietnam declares independence.",
             "visual": {
               "url": "../assets/images/commons/ba-dinh-square-september-2nd-1945-b9b523.jpg",
               "alt": "An old photograph of a high platform draped in cloth, with a row of people standing on top, a tall flagpole rising behind them, and people and guards at its foot",
               "credit": "Hanoi, 2 September 1945 · Photographer not recorded · Public domain",
-              "position": "50% 62%"
+              "position": "50% 62%",
+              "ratio": 0.893
             }
           }
         ],
-        "question": "One ceremony shows who is now **strong**. What does the other one show?"
+        "rows": [
+          {
+            "label": "The ship",
+            "text": "American. The war is **over**."
+          },
+          {
+            "label": "The square",
+            "text": "In a French colony. **Ho Chi Minh** says it is free."
+          }
+        ],
+        "provesLabel": "Ask",
+        "proves": "One shows who is **strong**. What does the other show?"
       }
     },
     {
@@ -150,10 +164,11 @@ window.BEHISTORICAL_STUDENT_DECK = {
     {
       "kind": "balance",
       "eyebrow": "II · A Promise With Small Print",
-      "title": "The same man asked after both wars.",
+      "title": "One man spoke up after both wars.",
       "kc": "KC-6.2.II",
       "template": {
-        "job": "Self-government",
+        "job": "Self-rule",
+        "jobLabel": "Same hope",
         "left": {
           "tag": "After the first war",
           "name": "Paris",
@@ -294,7 +309,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "template": {
         "tag": "The bill",
         "place": "Britain",
-        "date": "1945 to 1946",
+        "date": "1945-46",
         "rows": [
           {
             "label": "Cut off",
@@ -627,7 +642,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "Feb. 1945",
-            "text": "At **Yalta** they promise freed Europe \"the right of all people to choose the form of government under which they will live.\""
+            "text": "At **Yalta** they repeat the Charter's sentence. Freed Europe will choose its own governments."
           },
           {
             "label": "After",

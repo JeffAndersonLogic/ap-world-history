@@ -137,11 +137,11 @@
       alt: 'A black-and-white photograph of a crowded table. Japanese officers sit and stand on the far side, facing the camera. British officers sit on the near side, with their backs to it.',
       url: '../assets/images/commons/yamashita-and-percival-discuss-surrender-terms-88d0c2.jpg',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:Yamashita_and_Percival_discuss_surrender_terms.jpg',
-      caption: 'General Yamashita of Japan and General Percival of Britain discuss the surrender of Singapore in a car factory. Taken by a Japanese official photographer. Public domain.',
-      prompt: 'NOTICE where the photographer stood. Whose faces can you see, and whose backs? INFER why Japan would want people across Asia to see this picture. How could it weaken an empire that was hundreds of miles from the table? What does it not show about life under Japanese rule?'
+      caption: 'General Yamashita of Japan and General Percival of Britain discuss the surrender of Singapore in a car factory. Taken by a Japanese official photographer and printed in a Japanese wartime picture magazine. Public domain.',
+      prompt: 'NOTICE where the photographer stood. Whose faces can you see, and whose backs? INFER why Japan would want people to see this picture. How could a photograph weaken an empire? What does it not show about life under Japanese rule?'
     },
     {
-      title: 'Britain: A Family\'s Ration Books',
+      title: 'Britain: Ration Books',
       label: 'Object · Britain, 1942 to 1943',
       alt: 'A black-and-white photograph of a British ration book standing open on a table, with a clothing coupon book marked 1942-43 lying in front of it.',
       url: '../assets/images/commons/a-ration-book-and-clothing-coupon-book-as-issued-to-british-civilians-e8929c.jpg',
@@ -175,9 +175,10 @@
     {
       title: 'Manchester: A Challenge, 1945',
       label: 'Statement · Manchester, England, October 1945 · quoted',
-      alt: 'One passage from a statement: “Yet if the Western world is still determined to rule mankind by force, then Africans, as a last resort, may have to appeal to force in the effort to achieve Freedom ...”',
+      alt: 'Two passages from a statement. First: “Yet if the Western world is still determined to rule mankind by force, then Africans, as a last resort, may have to appeal to force in the effort to achieve Freedom ...” Second: “We will make the world listen to the facts of our condition.”',
       sourceText: [
-        '"Yet if the Western world is still determined to rule mankind by force, then Africans, as a last resort, may have to appeal to force in the effort to achieve Freedom ..."'
+        '"Yet if the Western world is still determined to rule mankind by force, then Africans, as a last resort, may have to appeal to force in the effort to achieve Freedom ..."',
+        '"We will make the world listen to the facts of our condition."'
       ],
       caption: 'From "The Challenge to the Colonial Powers," by the Fifth Pan-African Congress. The statement begins by saying that the delegates "believe in peace." "A last resort" is what you do when everything else has failed. Printed in a book edited by George Padmore in 1947.',
       prompt: 'NOTICE the words "if," "still" and "as a last resort." INFER whether this is a threat, a warning or something else. What does it tell you about how patient the writers feel? The delegates were activists. What can this statement not tell you about other people in the colonies?'

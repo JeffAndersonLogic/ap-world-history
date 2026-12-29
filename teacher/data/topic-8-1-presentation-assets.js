@@ -28,7 +28,7 @@ const slide=phase=>T.slides.find(x=>x.phase===phase);
 const set=(phase,add)=>{const s=slide(phase);if(s)s.template=Object.assign({},s.template||{},add);};
 set('question',{visual:MISSOURI});
 const two=slide('ceremonies');
-if(two){two.template.panels[0].visual=MISSOURI;two.template.panels[1].visual=HANOI;}
+if(two){two.template.panels[0].visual=Object.assign({},MISSOURI,{ratio:1.276});two.template.panels[1].visual=Object.assign({},HANOI,{ratio:.893});}
 set('charter',{visual:PRINCE});
 set('singapore',{visual:SINGAPORE});
 set('soldiers',{visual:INDIANS});
