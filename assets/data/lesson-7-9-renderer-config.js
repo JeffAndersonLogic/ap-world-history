@@ -350,3 +350,11 @@ window.renderCausationMatrix = function () {
   ];
 
 })();
+
+/* WIP links for the mirror workflow; removed when the pictures are placed.
+https://commons.wikimedia.org/wiki/Special:FilePath/Armisticetrain.jpg?width=1200
+https://commons.wikimedia.org/wiki/Special:FilePath/Fochs_Railway_Car_Second_Time_Around_1940.jpg?width=1200
+https://commons.wikimedia.org/wiki/Special:FilePath/Kellogg-Briand-Pen.jpg?width=1200
+https://commons.wikimedia.org/wiki/Special:FilePath/Ammoniak-Reaktor_1913_Oppau_(retuschiert).jpg?width=1200
+https://commons.wikimedia.org/wiki/Special:FilePath/W.E.B._(William_Edward_Burghardt)_Du_Bois,_1868-1963_LCCN2003681451.jpg?width=1200
+*/
