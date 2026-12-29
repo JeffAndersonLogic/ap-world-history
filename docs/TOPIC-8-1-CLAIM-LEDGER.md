@@ -92,3 +92,26 @@ NARROWED, REMOVED or NEEDS JEFF; OPEN means not yet checked, and no OPEN row may
 | H5 | "Quite a separate problem" was said of self-government in the Empire, not of the Empire; slide 10 drops those words | FIXED on all four surfaces; slide 10 has the full words |
 | H6 | Vietnamese declaration: most printed translations have "Fatherland" and "to be happy and free" | FIXED |
 | H7 | BeSurreal: the two speakers in Parliament are not shown to be answering each other | FIXED: reworded so nobody is answering anybody |
+
+### Pass 2, 2026-12-29: page truth, readability, CED, ownership (18 findings)
+
+| # | Finding | Disposition |
+|---|---|---|
+| Q1 | Checkpoint 2 asks how the push helped break up an empire, but no required page explains how | PENDING |
+| Q2 | Checkpoint 1's checklist prints the answer to its last sentence | PENDING |
+| Q3 | Deep reading 04 still models a sentence Checkpoint 1 asks for | PENDING |
+| Q4 | Lecture VII, slide 28 and deep reading 06 print Checkpoint 2's link sentence | PENDING |
+| Q5 | Slide 15: "The war made one economy grow"; Britain's grew too | PENDING |
+| Q6 | Slide 18: "none far above the rest" clashes with the 1939 figures | PENDING |
+| Q7 | BeInTheRoom decision 2 is still an India case study | PENDING |
+| Q8 | Slide 8: unclear "It does nothing" | PENDING |
+| Q9 | Slide 10: third note defines a word but does not say what the sentence means | PENDING |
+| Q10 | Slide 23: "What it set off" is the wrong heading for the column | PENDING |
+| Q11 | "Soldiers" is said to be damaged, but the page never says how | PENDING |
+| Q12 | "Mandates" is not explained in the First & 10 | PENDING |
+| Q13 | First & 10 question 1 gives half its answer away | PENDING |
+| Q14 | Slide 14: the credit covers the small picture | PENDING |
+| Q15 | Map: only part of colonial Africa is shaded | PENDING |
+| Q16 | Target 3 and criterion 4 carry one Key Concept code (raised again) | PENDING |
+| Q17 | Checkpoint 2's card says two parts; the prompt asks for one | PENDING |
+| Q18 | Slide 25: "France had refused"; elsewhere the list simply goes unanswered | PENDING |
