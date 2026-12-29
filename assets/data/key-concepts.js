@@ -1205,7 +1205,7 @@ window.BEHISTORICAL_KEY_CONCEPTS = {
     },
     {
       "code": "KC-6.2.I",
-      "text": "The West dominated the global political order at the beginning of the 20th century, but both land-based and maritime empires gave way to new states by the century’s end."
+      "text": "The West dominated the global political order at the beginning of the 20th century, but both land-based and maritime empires gave way to new states by the century's end."
     },
     {
       "code": "KC-6.2.I.A",

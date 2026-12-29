@@ -429,7 +429,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "label": "1949",
             "key": true,
-            "text": "It tests an **atomic bomb** of its own."
+            "text": "It tests an **atomic bomb** of its own, begun during the war."
           }
         ],
         "visual": {
@@ -561,7 +561,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "timeline",
       "eyebrow": "V · The Empires Try to Come Back · New States",
       "title": "Empires begin to dissolve. New states take their place.",
-      "footer": "**Decolonization** had only begun. In 1950 almost all of **Africa** was still ruled from Europe.",
+      "footer": "**Decolonization** had only begun. In 1950 most of **Africa** was still ruled from Europe.",
       "kc": "KC-6.2.II",
       "template": {
         "range": [

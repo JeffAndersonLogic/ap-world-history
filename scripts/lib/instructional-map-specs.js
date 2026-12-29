@@ -1860,6 +1860,33 @@ module.exports = [
     note: 'The dots mark courts named in this lesson. Shaded regions are approximate, not borders. The Nazis murdered Jews from nearly all of occupied Europe.'
   },
 
+  {
+    // Topic 7.9. Where the causes the class weighs can be seen on the ground:
+    // green before the first war, plum before the second, sand for the
+    // revolution that never became a world war, one dot for the car in both.
+    id: 'topic-7-9',
+    code: 'Topic 7.9',
+    title: 'Where the Causes Were: Two World Wars and One Revolution',
+    subtitle: 'Topic 7.9 \u00b7 Causation in Global Conflict',
+    highlights: [
+      { zone: [-7, 32, 4.6, 3], label: 'MOROCCO, 1905 & 1911', labelSide: 'left', tone: 'sage', legend: 'Trouble before the first war' },
+      { zone: [21.8, 42.6, 5, 3.2], label: 'BALKANS, 1912-14', labelSide: 'right', tone: 'sage', legend: 'Trouble before the first war' },
+      { zone: [20, 52.4, 4.4, 2.6], label: 'POLAND, 1939', labelSide: 'right', tone: 'plum', legend: 'Invaded in the 1930s' },
+      { zone: [39.5, 9, 5, 4], label: 'ETHIOPIA, 1935', labelSide: 'right', tone: 'plum', legend: 'Invaded in the 1930s' },
+      { zone: [125, 45.5, 7, 5], label: 'MANCHURIA, 1931', labelSide: 'above', tone: 'plum', legend: 'Invaded in the 1930s' },
+      { zone: [-102, 24, 9, 6], label: 'MEXICO, 1910-20', labelSide: 'below', tone: 'sand', legend: 'A revolution that never became a world war' }
+    ],
+    points: [
+      { at: [2.9, 49.4], label: 'Compiègne', note: 'the car, 1918 and 1940', side: 'left' }
+    ],
+    legend: [
+      { kind: 'area', tone: 'sage', text: 'Trouble before the first war' },
+      { kind: 'area', tone: 'plum', text: 'Invasions of the 1930s; Poland began the war in Europe' },
+      { kind: 'area', tone: 'sand', text: 'A revolution that never became a world war' }
+    ],
+    note: 'The dot marks the railway car used in 1918 and 1940. Shaded regions are approximate, not borders.'
+  },
+
   // ── Unit 8 ──────────────────────────────────────────────────────────────────
   // Rebuilt 2026-12-29 for the Topic 8.1 rebuild: two superpowers, the new states of
   // 1946 to 1949, and Africa still mostly ruled from Europe in 1950.

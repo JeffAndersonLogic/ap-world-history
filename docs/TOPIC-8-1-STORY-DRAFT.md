@@ -9,7 +9,8 @@ Phase 9 reviewers check this story against the CED source file and the scholarsh
 **Taught:** no approved dates. The build adds no schedule entries.
 
 **Branch:** `claude/determined-newton-846v6j` in both repositories, from `main` at `b1d4a4d3`. Topic 7.9
-was being built at the same time on `claude/funny-ramanujan-04367w`; the two share no topic file.
+was being built at the same time on `claude/funny-ramanujan-04367w`; the two share no topic file. 7.9 has since
+reached `main`, and `main` at `d4f5be0e` was merged into this branch on 2026-12-29.
 
 **CED source:** `scripts/lib/ced-source/unit-8.js`, topic 8.1, p. 144; reasoning processes pp. 141 and 142.
 

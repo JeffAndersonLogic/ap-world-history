@@ -453,6 +453,15 @@ const DECKS = [
     backUrl: 'lesson-7-8-mass-atrocities.html#lecture'
   },
   {
+    key: '7.9',
+    sources: [
+      'teacher/data/topic-7-9-teaching-base.js',
+      'teacher/data/topic-7-9-presentation-assets.js'
+    ],
+    student: 'assets/data/presentations/topic-7-9-student.js',
+    backUrl: 'lesson-7-9-causation-global-conflict.html#lecture'
+    },
+    {
     key: '8.1',
     sources: [
       'teacher/data/topic-8-1-teaching-base.js',
@@ -720,6 +729,7 @@ function buildDeck(deck) {
     '7.4': topic31Slides,
     '7.5': topic31Slides,
     '7.8': topic31Slides,
+    '7.9': topic31Slides,
     '8.1': topic31Slides
   };
   return {

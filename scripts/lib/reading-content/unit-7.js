@@ -1932,165 +1932,246 @@ module.exports = {
     "moduleName": "First &amp; 10 Reading",
     "readingEyebrow": "First &amp; 10 Reading",
     "supportHeadings": {
-      "before": "Before You Read",
-      "target": "Reading Target"
+      "before": "The Story to Hold Onto",
+      "target": "Question for Today"
     },
     "showFooter": true,
-    "showFooterNote": true,
+    "showFooterNote": false,
     "headerSubtitle": "Topic 7.9, Causation in Global Conflict &nbsp;|&nbsp; AP World History: Modern",
-    "titleHtml": "Weighing What <em>Mattered</em> Most",
-    "deck": "Historians don't just list causes, they rank them. Topic 7.9 is the Unit 7 causation capstone, which means everything you studied in Topics 7.1 through 7.7 becomes evidence for a single analytical task: argue which causes of global conflict were most significant, and why. The skill is relative significance. The evidence is the whole unit. The argument is yours to build.",
+    "titleHtml": "The Same Railway Car, <em>Twice</em>",
+    "deck": "In 1918 Germany signed the paper that stopped World War I in a railway car in a French forest. In 1940 Hitler made France sign its own defeat in the very same car. This is the story of why the world ended up back there. You already know the causes. Today you decide which ones mattered most.",
     "skillTags": [
       "Causation",
-      "Argumentation",
-      "Evaluation"
+      "Argumentation"
     ],
     "supportCards": {
-      "beforeYouRead": "Keep two vocabulary terms in view: <strong>underlying causes</strong>, long-term structural factors that created conditions for conflict (imperial competition, nationalist movements, economic crisis), versus <strong>immediate triggers</strong>, specific events that set conflict in motion (the Sarajevo assassination, the German invasion of Poland). Both matter, but most historians argue underlying causes carry more analytical weight in a long-arc argument.",
-      "readingTarget": "By the end, you should be able to explain the distinction between underlying causes and immediate triggers, identify at least three major causal categories from Unit 7, explain how causes braid together rather than operate independently, and build a defensible claim that ranks causes by relative significance using weighing language."
+      "beforeYouRead": "<strong>Causes did different jobs: some built the pressure, some opened the door, someone chose war, and some made the war bigger. Give every cause a job. Then test it: the first war? The second war? Take it away?</strong>",
+      "readingTarget": "Which causes of global conflict after 1900 mattered most, and how do you prove it?"
     },
     "vocabulary": [
+      "Armistice",
       "Relative Significance",
-      "Underlying Cause",
-      "Immediate Trigger",
-      "Braided Causes",
-      "Imperialist Competition",
-      "Intense Nationalism",
-      "Alliance System",
+      "Competition for Empire",
+      "Nationalism",
+      "Alliance",
+      "Treaty of Versailles",
       "Great Depression",
-      "Fascist Regimes",
-      "Weighing Language",
-      "Defensible Claim"
+      "Extremist Government",
+      "Ammonia",
+      "Fission",
+      "Corroborate",
+      "Qualify",
+      "Modify"
     ],
     "sections": [
       {
         "number": "1",
-        "label": "Contextualization",
-        "heading": "The Capstone Question: Not What, But Which",
+        "label": "The Question",
+        "heading": "One Car, Two Wars",
         "blocks": [
           {
             "type": "p",
-            "html": "You have spent the last seven topics answering the question <em>what caused global conflict?</em> The CED gave you the answer across thirteen Key Concepts: imperial competition, intense nationalism, a flawed alliance system, empire collapse, the Great Depression, fascist and totalitarian regimes, and new military technology. You can list them. Now comes the harder question: <span class=\"kt\">which causes mattered most?</span>"
+            "html": "Before dawn on 11 November 1918, a small group of Germans sat in a railway car in a forest near the French town of Compi&egrave;gne. They had come to sign an <span class=\"kt\">armistice</span>, an agreement to stop fighting. By noon that day the guns on the Western Front were silent. The French later put the car in a small museum in the same clearing. A stone nearby said that the \"criminal pride of the German Empire\" had been beaten there."
           },
           {
             "type": "p",
-            "html": "This is the AP skill called <span class=\"kt\">relative significance</span>, and it is what separates a descriptive list from a historical argument. Relative significance does not ask you to ignore some causes; it asks you to <span class=\"kt\">rank them and explain the ranking</span>. Why did one cause do more work than another? What would have had to change for the conflict not to happen? What made some conditions necessary versus merely contributing?"
+            "html": "On 22 June 1940 the car was in use again. Germany had just defeated France in six weeks. Hitler had the car pulled out of its museum and set where it had stood in 1918. Then he made France sign its own defeat inside it. One car, two wars, not quite twenty-two years apart."
           },
           {
             "type": "p",
-            "html": "The CED modeled this skill once, quietly, inside the WWII Key Concept. In Topic 7.6 you read: \"the causes of World War II included the unsustainable peace settlement after World War I, the global economic crisis engendered by the Great Depression, continued imperialist aspirations, and <span class=\"kt\">especially</span> the rise to power of fascist and totalitarian regimes.\" That word, <em>especially</em>, is a <span class=\"kt\">significance claim</span>. It ranks one cause above the others. Your capstone task is to build your own, defend it with evidence, and use weighing language that makes the argument clear."
+            "html": "Why did the world end up back in that railway car? You have spent this unit learning the causes. Now you have to weigh them. Historians call this <span class=\"kt\">relative significance</span>: how much one cause mattered compared with the others."
           }
         ],
         "callout": {
           "label": "AP Thinking, Causation",
-          "raw": "<p><strong>The CED's \"especially\" is a model you can borrow, argue with, or beat. Notice what it does: it names the other causes, acknowledges them, and then ranks one above them. A weak answer lists all causes equally. A strong argument says \"X was more significant than Y because...\" and names a criterion, necessary condition, proximate cause, most explanatory power, widest impact. Name your criterion and defend it.</strong></p>"
+          "raw": "<p><strong>Give every cause a job.</strong> Think of a fire. Dry wood is not a match, and a match is not the wind. Some causes <em>built the pressure</em> (the wood). Some <em>opened the door</em> and gave trouble a way in. Someone <em>chose war</em> (the match). Some things <em>made the war bigger</em> (the wind).</p>"
         }
       },
       {
         "number": "2",
-        "label": "Key Concept",
-        "heading": "Underlying Causes vs. Immediate Triggers",
+        "label": "Old Orders",
+        "heading": "The Old Orders Break",
         "blocks": [
           {
             "type": "p",
-            "html": "The most important analytical move in a causation argument is sorting causes by type. <span class=\"kt\">Underlying causes</span> are long-term structural factors that built pressure over years or decades, they created conditions in which conflict became possible, even likely. <span class=\"kt\">Immediate triggers</span> are specific events that set conflict in motion, they lit the fuse, but they did not make the powder keg."
+            "html": "In 1900 a few Western powers dominated the world's politics, and the older empires were struggling. Pressure from inside and outside broke them. The Qing dynasty fell in 1912, and within a few years China had split among warlords. Russia lost its tsar in 1917, and communists took power that same year. The Ottoman Empire lost almost all its land in Europe in 1912 and 1913, and ten years later it was gone. The empires that Western powers ruled overseas lasted longer, but after 1945 most of them gave way to new states too."
           },
           {
             "type": "p",
-            "html": "For World War I: the <span class=\"kt\">underlying causes</span> were imperial competition and rivalry, intense nationalism across Europe, the hair-trigger alliance system (Triple Alliance vs. Triple Entente), and the territorial decline of older empires. These were all in place by 1914. The <span class=\"kt\">immediate trigger</span> was the assassination of Archduke Franz Ferdinand on June 28, 1914, one gunshot, fired by a nineteen-year-old who had already failed once that morning and thought he had failed again."
+            "html": "What job did this do? It opened doors. When the Ottomans were pushed out of southeastern Europe, Serbia nearly doubled in size, and its big neighbor Austria-Hungary saw a danger. When China had no strong government, Japan's army was able to take Manchuria in 1931."
           },
           {
             "type": "p",
-            "html": "For World War II: the <span class=\"kt\">underlying causes</span> were the unsustainable peace settlement at Versailles, the Great Depression, and continued imperialist competition. The <span class=\"kt\">more proximate cause</span>, the one the CED marks with \"especially\", was the rise of fascist and totalitarian regimes: Nazi Germany under Hitler, which actively converted those underlying conditions into aggressive militarism, rearmament, and territorial expansion. Germany's invasion of Poland on September 1, 1939 was the trigger, but the regime was the mechanism that made invasion possible."
-          }
-        ],
-        "callout": {
-          "label": "AP Thinking, Argumentation",
-          "raw": "<p><strong>Ask yourself: if you removed this cause, would the conflict still have happened? The alliance system in 1914 was so rigid that a local Austro-Serbian conflict dragged in six great powers in five weeks, remove the alliance system and the assassination stays local. Remove the assassination and the war probably still happens, just from a different spark. That test, \"would the conflict happen without this cause?\", is one way to rank relative significance.</strong></p>"
-        }
-      },
-      {
-        "number": "3",
-        "label": "Key Concept",
-        "heading": "Braided Causes: When Factors Work Together",
-        "blocks": [
-          {
-            "type": "p",
-            "html": "The most common mistake in a causation argument is treating causes as if they operated independently, one after another. In history, causes <span class=\"kt\">braid</span>, they reinforce each other, enable each other, and interact in ways that make the whole more explosive than any single strand."
-          },
-          {
-            "type": "p",
-            "html": "Consider the WWII causal chain. The <span class=\"kt\">unsustainable peace at Versailles</span> (Topic 7.5) imposed reparations and humiliation on Germany, creating economic crisis and political resentment. The <span class=\"kt\">Great Depression</span> (Topic 7.4) then deepened that economic crisis, discrediting democratic governments and making radical political movements suddenly credible to millions of desperate, angry voters. Into that environment rose the <span class=\"kt\">Nazi regime</span> (Topic 7.6), which transformed economic desperation and nationalist resentment into organized, militarized aggression. The regime then pursued <span class=\"kt\">imperialist expansion</span> in the name of German destiny, seizing the Rhineland, Austria, the Sudetenland, and finally Poland."
-          },
-          {
-            "type": "p",
-            "html": "This is not four separate causes, it is one <span class=\"kt\">braid</span>: Versailles → Depression → fascist regime → aggressive militarism → war. A strong significance argument doesn't just identify the braid; it argues which strand carried the most weight. Was it the conditions (Versailles, the Depression) that made everything else possible? Or the regime that converted conditions into action? That question, which strand mattered most, is exactly what relative significance asks."
+            "html": "But a broken order does not always bring a world war. In 1910 Mexico's president, Porfirio Díaz, jailed the man running against him and declared himself the winner. That political crisis became a revolution. It cost hundreds of thousands of lives, and the United States sent in troops more than once. It never became a world war."
           }
         ],
         "callout": {
           "label": "AP Thinking, Causation",
-          "raw": "<p><strong>Distinguish contributing factors from necessary conditions. A contributing factor made conflict more likely but was not indispensable. A necessary condition was one without which the conflict would not have occurred, or would have been fundamentally different. Necessary conditions carry more argumentative weight than contributing factors. If you can identify a necessary condition in the causal chain, argue for it, that is your significance claim.</strong></p>"
+          "raw": "<p><strong>The arrow can point both ways.</strong> Broken empires helped cause World War I. World War I also finished off the Russian and Ottoman empires. A cause of one thing can be an effect of another.</p>"
+        }
+      },
+      {
+        "number": "3",
+        "label": "The First War",
+        "heading": "1914: How a Murder Became a World War",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "Pressure had been building for years. One cause was <span class=\"kt\">competition for empire</span>. Germany and France came close to war over Morocco in 1905 and again in 1911. Another was <span class=\"kt\">nationalism</span>, the belief that a people should have its own strong nation. Many Serbs wanted all the South Slavs in one country, and Austria-Hungary feared that would tear its empire apart. A third was the <span class=\"kt\">alliance</span>, a promise between countries to help each other in a war. By 1914 promises and partnerships had sorted the great powers of Europe into two groups."
+          },
+          {
+            "type": "p",
+            "html": "On 28 June 1914 a young Bosnian Serb shot the heir to Austria-Hungary's throne in Sarajevo. Then leaders made choices. Germany promised to stand by Austria-Hungary. Austria-Hungary declared war on Serbia. Russia got its army ready. Germany declared war on Russia and France, and marched through Belgium. Britain joined in."
+          },
+          {
+            "type": "p",
+            "html": "In less than six weeks, a murder had become a war of great powers. Those powers ruled empires, so soldiers from India and Africa were soon fighting in it too. About nine million soldiers died."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Causation",
+          "raw": "<p><strong>Whose choice was it?</strong> Historians still argue about 1914. Some put most of the blame on Germany's leaders. Others say leaders in several capitals took dangerous risks. Notice that both sides are talking about <em>choices</em>, and not only about pressure.</p>"
         }
       },
       {
         "number": "4",
-        "label": "Key Concept",
-        "heading": "Building the Argument: Weighing Language",
+        "label": "The Second War",
+        "heading": "1939: What Was Still There, and What Was New",
         "blocks": [
           {
             "type": "p",
-            "html": "A significance argument requires <span class=\"kt\">precision language</span>, terms that signal you are ranking, not just listing. The AP exam rewards students who use weighing language explicitly, because it shows the reader that you understand you are making a judgment, not just describing events."
+            "html": "Some causes had not gone away. Competition for empire was still there: Japan took Manchuria in 1931, Italy invaded Ethiopia in 1935, and Hitler wanted land in the east of Europe. Nationalism was still there, and it had grown more extreme."
           },
           {
             "type": "p",
-            "html": "Here are the moves available to you. <span class=\"kt\">\"Most significant because\"</span>, names your top-ranked cause and your criterion for ranking it. <span class=\"kt\">\"More significant than\"</span>, makes an explicit comparison between two causes, which is stronger than ranking in isolation. <span class=\"kt\">\"Necessary condition\"</span>, identifies a cause without which the conflict could not have occurred in the form it took. <span class=\"kt\">\"Underlying cause\"</span> versus <span class=\"kt\">\"immediate trigger\"</span>, sorts causes by proximity to the event. <span class=\"kt\">\"Enabled by\"</span>, traces how one cause made another cause possible."
+            "html": "Two causes were new, and they opened the door. The first was a weak peace. The <span class=\"kt\">Treaty of Versailles</span> took land, colonies and most of its army from Germany. Many Germans hated it, and the winners did not act together to enforce it. The second was hard times. In the <span class=\"kt\">Great Depression</span>, about six million Germans were out of work by 1932. The Nazi Party won under 3 percent of the vote in 1928. In July 1932 it won 37 percent."
           },
           {
             "type": "p",
-            "html": "What to avoid: <span class=\"kt\">\"equally important\"</span>, that is not a ranking. <span class=\"kt\">\"All the causes combined\"</span>, that is not a significance claim. <span class=\"kt\">\"There are many causes\"</span>, that is a description, not an argument. You are allowed to disagree with the CED's \"especially\", but you have to disagree with specific evidence, not just a different list. A historian who argues against the consensus has to argue harder, not differently."
+            "html": "Then an <span class=\"kt\">extremist government</span> came through that door and chose war. In November 1937 Hitler told his commanders in private that Germany's problem could be solved \"only by the use of force.\" That same year Japan's leaders widened their war in China. On 1 September 1939 Germany invaded Poland. Before it was over, at least 60 million people were dead, and most of them were civilians."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Causation",
+          "raw": "<p><strong>One word that makes a ranking.</strong> The College Board lists the causes of World War II and then says \"especially\" the rise of fascist and totalitarian governments. That one word says which cause mattered most. You may agree or disagree, but you need evidence.</p>"
+        }
+      },
+      {
+        "number": "5",
+        "label": "Science",
+        "heading": "Bread and Bombs",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "The same years were full of discoveries. Radio signals crossed oceans. Airplanes went from a few short flights in 1903 to crossing the Atlantic in 1919. In 1928 a scientist in London noticed a mold that killed bacteria. By 1944 the medicine made from it, penicillin, was saving wounded soldiers."
+          },
+          {
+            "type": "p",
+            "html": "Before World War I two Germans, Fritz Haber and Carl Bosch, worked out how to make <span class=\"kt\">ammonia</span> using nitrogen from the air. Ammonia makes fertilizer. Today, fertilizer made this way helps feed about half the people on Earth. But ammonia can also be turned into explosives. When Britain's navy cut Germany off from supplies in South America, ammonia made from the air helped German factories keep making shells."
+          },
+          {
+            "type": "p",
+            "html": "In December 1938 scientists in Berlin split the uranium atom. This is called <span class=\"kt\">fission</span>. It changed how people understood the natural world: a tiny amount of matter could release enormous energy. Less than seven years later, one bomb destroyed most of the city of Hiroshima."
+          },
+          {
+            "type": "p",
+            "html": "So what job did science do? It did not choose the enemies. It made both wars bigger and deadlier. Some people would say it did more than that, because the race to build battleships before 1914 also built the pressure."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Causation",
+          "raw": "<p><strong>Ask what a cause could not do.</strong> Ammonia could not choose an enemy. It could help a country keep fighting. When you know the limit of a cause, you can give it the right job.</p>"
+        }
+      },
+      {
+        "number": "6",
+        "label": "Weigh It",
+        "heading": "Three Tests",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "Now put each cause through three tests. Was it there before the first war? Was it there before the second? And if you take it away, does the war still come?"
+          },
+          {
+            "type": "p",
+            "html": "Competition for empire passes the first two. So does nationalism. Now check the dates of the weak peace and the hard times. The Treaty of Versailles was signed in 1919, and the Great Depression began in 1929. What does that do to the first test? The third test is where they are strong. Take them away, and it is hard to see how Hitler wins so many votes."
+          },
+          {
+            "type": "p",
+            "html": "The last test never has a certain answer. Nobody can run history again. What you can do is make a better argument than the next person, with better evidence."
+          },
+          {
+            "type": "p",
+            "html": "The causes also worked on each other. The first war broke old empires and left behind an angry peace. Hitler used that anger. That is why he wanted that railway car."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Causation",
+          "raw": "<p><strong>Careful with \"take it away.\"</strong> Write <em>might</em>, <em>probably</em> or <em>it is hard to see how</em>. Never write that a war <em>would definitely</em> have come, or would not have. Then say what your answer rests on.</p>"
+        }
+      },
+      {
+        "number": "7",
+        "label": "Make the Argument",
+        "heading": "Let the Evidence Argue Back",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "Here is a claim: <em>Competition for empire was the most significant cause of global conflict because it was there both times.</em> Test it in three moves."
+          },
+          {
+            "type": "p",
+            "html": "First, <span class=\"kt\">corroborate</span> it. That means finding more evidence that agrees: Morocco in 1911, Manchuria in 1931, Ethiopia in 1935. Second, <span class=\"kt\">qualify</span> it. That means admitting what argues back. Most fights over empire were settled without a great war. France and Russia, Britain's old rivals for colonies, became its partners. And World War II came after governments that wanted war took power."
+          },
+          {
+            "type": "p",
+            "html": "Third, <span class=\"kt\">modify</span> it. Rewrite the claim to fit all the evidence: <em>Competition for empire was the most significant cause of global conflict because it built pressure before both wars, but it became world war only when governments chose to fight for what they wanted.</em> The new claim is longer. It is also stronger, because it has already answered the other side."
+          },
+          {
+            "type": "p",
+            "html": "Other causes can win. In 1945 the United States and the Soviet Union, partners in the war, came out of it as the two strongest countries in the world. Which of these causes would still be there? That is where Unit 8 begins."
           }
         ],
         "callout": {
           "label": "AP Thinking, Argumentation",
-          "raw": "<p><strong>Write the claim before you write the evidence. Try this template: \"[Cause X] was the most significant cause of global conflict in the period 1900–1945 because [criterion, it was a necessary condition / it enabled all other causes / it was the proximate mechanism that converted conditions into action]. Without [Cause X], [Cause Y] and [Cause Z] would not have produced the same outcome.\" Then fill in the evidence. A claim that strong is worth defending with three topics of specific evidence from Unit 7.</strong></p>"
+          "raw": "<p><strong>A good claim has been in a fight.</strong> If nothing in your paragraph argues against you, you have not tested it yet. Go and find the best evidence for the other side, and then answer it.</p>"
         }
       }
     ],
-    "takeaway": "Topic 7.9 asks you to move from <strong>listing causes</strong> to <strong>ranking them</strong>, the skill of relative significance. Causes come in two types: <strong>underlying causes</strong> (long-term structural factors like imperial competition, nationalism, economic crisis, and empire collapse) and <strong>immediate triggers</strong> (the events that lit the fuse). Causes <strong>braid together</strong>, Versailles → Depression → fascist regimes → aggressive militarism is a chain, not a list of independent factors. A strong argument picks the most significant strand and defends the ranking using <strong>weighing language</strong>: \"most significant because,\" \"necessary condition,\" \"more significant than,\" \"enabled by.\" The CED modeled this once with the word <strong>\"especially\"</strong> in the WWII Key Concept. Your capstone task is to build your own defensible claim, support it with evidence from at least three Unit 7 topics, and explain why your ranked cause carried more weight than the others.",
+    "takeaway": "Causes of global conflict did <strong>different jobs</strong>. <strong>Competition for empire</strong> and <strong>nationalism</strong> built the pressure before both wars. <strong>Broken old empires</strong>, and later a <strong>weak peace</strong> and the <strong>Great Depression</strong>, opened doors. <strong>Governments chose war</strong>: several of them took risks in 1914, and a few planned for conquest in the 1930s. <strong>Science</strong> fed and healed millions, and made both wars deadlier. To say which cause mattered most, test it: the first war? The second war? Take it away? Then <strong>corroborate, qualify and modify</strong> your claim until it fits the evidence on both sides.",
     "checkBadge": "Check Your Thinking",
-    "checkTitle": "Three Questions, Three AP Skills",
+    "checkTitle": "Three Questions, One Argument",
     "questions": [
       {
-        "num": "1",
+        "num": "01",
         "skill": "Causation",
-        "text": "Explain the distinction between underlying causes and immediate triggers using one example from World War I and one from World War II. For each example, name the cause, classify it (underlying or trigger), and explain what work it did in the causal chain, what did it make possible or what did it set in motion?",
-        "placeholder": "For World War I, an underlying cause was... because it created the conditions for... The immediate trigger was... which set in motion..."
+        "text": "Choose TWO causes from this reading. For each one, say which job it did: built the pressure, opened the door, chose war, or made the war bigger. Give ONE piece of evidence for each.",
+        "placeholder": "The first cause is... Its job was to... because... The second cause is..."
       },
       {
-        "num": "2",
+        "num": "02",
+        "skill": "Causation",
+        "text": "Name ONE cause that helped bring on both wars and ONE cause that helped bring on only the second. Explain how you know.",
+        "placeholder": "One cause of both wars was... I know because... A cause of only the second war was... It could not have caused the first war because..."
+      },
+      {
+        "num": "03",
         "skill": "Argumentation",
-        "text": "Build a defensible claim about the most significant cause of global conflict in the period 1900–1945. Name the cause, state your criterion for ranking it above the others (necessary condition, proximate mechanism, enabling factor), and support the claim with specific evidence from at least two Unit 7 topics. Use at least one piece of weighing language.",
-        "placeholder": "[Cause X] was the most significant cause of global conflict because... Evidence from Topics [7.X] and [7.X] supports this because... This cause was more significant than [Cause Y] because..."
-      },
-      {
-        "num": "3",
-        "skill": "Evaluation",
-        "text": "Evaluate the CED's claim that World War II was caused \"especially\" by the rise of fascist and totalitarian regimes. Do you agree that this cause was the most significant, more than the unsustainable peace at Versailles, the Great Depression, or continued imperialist aspirations? Defend your position with specific evidence from Topics 7.4, 7.5, or 7.6.",
-        "placeholder": "I [agree / disagree] with the CED's 'especially' because... Evidence from Topic [7.X] shows... The [alternative cause] [was / was not] more significant because..."
+        "text": "The reading tested the claim that competition for empire mattered most. Choose a DIFFERENT cause. Argue that it mattered more, and give ONE piece of evidence. Then name ONE piece of evidence that argues against you.",
+        "placeholder": "... mattered more than competition for empire because... My evidence is... Someone could argue back that..."
       }
     ],
-    "builderBody": "Build a prompt to share your thinking with your AI Coach. The coach will give you feedback on your historical reasoning, push your significance argument deeper, and help you sharpen your weighing language.",
     "submitNote": "Organize your thinking here, submit your final work in Canvas.",
-    "footerNote": "Topic 7.9, Causation in Global Conflict",
+    "footerNote": "",
     "navPrev": {
       "href": "#",
-      "label": "← Map &amp; Geography"
+      "label": "&#8592; Map &amp; Geography"
     },
     "navNext": {
       "href": "#",
-      "label": "Content Delivery →"
+      "label": "Content Delivery &#8594;"
     },
     "lessonFile": "",
-    "padQuestionNumbers": false,
+    "padQuestionNumbers": true
   }
 };

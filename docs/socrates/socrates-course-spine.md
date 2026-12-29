@@ -1277,25 +1277,25 @@ Strong answer checklist: Name one consequence for people, with an example. Name 
 
 ## 7.9 Causation in Global Conflict
 
-**Where this sits.** Unit 7: Global Conflict, c. 1900 to the present. The unit's synthesis and skill capstone: historians don't just list causes of global conflict, they weigh them — and 'relative significance' means arguing that some causes mattered more than others. Build, rank, and defend your own causal argument across all of Unit 7.
+**Where this sits.** Unit 7: Global Conflict, c. 1900 to the present. Two world wars, one railway car: give every cause a job, put it through three tests, and argue which one mattered most
 
 **College Board key concepts.**
 - Unit 7: Learning Objective I (Learning Objective): Explain the relative significance of the causes of global conflict in the period 1900 to the present.
-- KC-6.1 (Technology and Innovation): Rapid advances in science and technology altered the understanding of the universe and the natural world and led to advances in communication, transportation, industry, agriculture, and medicine.
-- KC-6.2 (Governance): Peoples and states around the world challenged the existing political and social order in varying ways, leading to unprecedented worldwide conflicts.
-- KC-6.2.I (Governance): The West dominated the global political order at the beginning of the 20th century, but both land-based and maritime empires gave way to new states by the century’s end.
-- KC-6.2.I.A (Governance): The older, land-based Ottoman, Russian, and Qing empires collapsed due to a combination of internal and external factors. These changes in Russia eventually led to communist revolution.
-- KC-6.2.II.D (Governance): States around the world challenged the existing political and social order, including the Mexican Revolution that arose as a result of political crisis.
+- KC-6.1 (Unit 7 Review): Rapid advances in science and technology altered the understanding of the universe and the natural world and led to advances in communication, transportation, industry, agriculture, and medicine.
+- KC-6.2 (Unit 7 Review): Peoples and states around the world challenged the existing political and social order in varying ways, leading to unprecedented worldwide conflicts.
+- KC-6.2.I (Unit 7 Review): The West dominated the global political order at the beginning of the 20th century, but both land-based and maritime empires gave way to new states by the century's end.
+- KC-6.2.I.A (Unit 7 Review): The older, land-based Ottoman, Russian, and Qing empires collapsed due to a combination of internal and external factors. These changes in Russia eventually led to communist revolution.
+- KC-6.2.II.D (Unit 7 Review): States around the world challenged the existing political and social order, including the Mexican Revolution that arose as a result of political crisis.
 
-**Expected evidence terms.** imperialist expansion, nationalism, alliance system, empire collapse, Great Depression, Versailles settlement, fascist regimes, totalitarian, new military technology, relative significance, underlying cause, immediate trigger, necessary condition, enabling condition, most significant because, more significant than, without which, defensible claim, specific evidence.
+**Expected evidence terms.** competition for empire, nationalism, alliance, Morocco, Balkans, Sarajevo, Manchuria, Ethiopia, Treaty of Versailles, Great Depression, extremist government, ammonia, relative significance, old orders, science and technology, corroborate, qualify, modify.
 
-**AP skill focus.** Causation practice.
+**AP skill focus.** Argumentation practice: corroborate, qualify and modify a claim.
 
-**Checkpoint 1 prompt.** Explain two causes of global conflict in the period 1900 to the present, one that was significant for World War I and one that was significant for World War II. For each cause, use at least one specific piece of evidence and explain how the cause contributed to the conflict. Then evaluate: which of the two causes you described was more significant in producing global conflict overall, and why?
-Strong answer checklist: Name a distinct cause for WWI and a distinct cause for WWII with specific evidence for each. Use at least one piece of evidence, a specific event, policy, or actor, not just the cause category. Take a position on relative significance and explain the criterion behind your ranking.
+**Checkpoint 1 prompt.** First, choose ONE cause of World War I and ONE cause of World War II. For each, say which job it did (built the pressure, opened the door, chose war, or made the war bigger) and give specific evidence. Then compare the two wars. Name ONE cause that was there before both, and ONE cause that was new before the second. Explain why the new one could not have caused the first war.
+Strong answer checklist: Name the job, then prove it with a person, a place, a date or a number. For the cause that was there both times, give evidence from both wars. For the new cause, think about when it began.
 
-**Checkpoint 2 prompt.** Develop a defensible claim that evaluates the relative significance of the causes of global conflict in the period 1900 to the present. Rank at least two causes from most to least significant and support your ranking with specific evidence from at least two different topics in Unit 7. Use at least one piece of weighing language: most significant because, more significant than, underlying cause, immediate trigger, necessary condition, enabling condition, or without which.
-Strong answer checklist: Open with a defensible claim naming the most significant cause. Support the claim with specific evidence from at least two Unit 7 topics. Use at least one piece of weighing language to explain why one cause outranks another.
+**Checkpoint 2 prompt.** Which cause of global conflict since 1900 mattered most? Choose any cause except competition for empire, which we argued in class. Make a claim that says your cause mattered MORE than one other cause, and why. Give two pieces of specific evidence that agree. Then give one piece of evidence that argues back, and answer it. End by rewriting your claim so that it fits all of your evidence.
+Strong answer checklist: Say more than what: your cause, and the cause it beats. Use evidence from both wars if your cause was there both times. If it was not, say so before someone else does. If you take your cause away, what might have changed? Write "might" or "probably." Your last sentence should be different from your first one.
 
 ## 7.12 Old Orders and Rival Powers
 
@@ -1380,7 +1380,7 @@ Strong answer checklist: Explain one method that both governments used, with a f
 
 **AP skill focus.** Contextualization practice.
 
-**Checkpoint 1 prompt.** Explain how the Second World War shifted the global balance of power. First, choose a victorious nation that came out more powerful. Explain how ONE economic gain and ONE technological gain made it stronger. For the economic gain, new factories or more weapons being built will count. For the Soviet Union, its atomic bomb of 1949 counts as the technological gain. Then choose ONE country that had been a great power before the war, and explain how it lost ground. Finish with one sentence that says why you need both halves to explain a shift in the balance of power.
+**Checkpoint 1 prompt.** Explain how the Second World War shifted the global balance of power. First, choose a victorious nation that came out more powerful. Explain how ONE economic gain and ONE technological gain made it stronger. For the economic gain, new factories or more weapons being built will count. For the Soviet Union, the atomic bomb program it began during the war, and tested in 1949, counts as the technological gain. Then choose ONE country that had been a great power before the war, and explain how it lost ground. Finish with one sentence that says why you need both halves to explain a shift in the balance of power.
 Strong answer checklist: Name one economic gain and one technological gain, and say what each one let the country do. Name an older power and give one specific detail about what it lost. Finish by saying why one half, by itself, is not enough.
 
 **Checkpoint 2 prompt.** Explain the historical context of the Cold War. First, explain how people in the colonies pushed for self-government between 1919 and 1950. Name ONE thing that stayed the same and ONE thing that changed, with an example of each. At least one example must be about someone other than Ho Chi Minh. Say how that push helped to break up an empire, and name one new state. Then zoom out. Begin a sentence with "The Cold War began in a world where ..." and use it to connect that push for self-government, or the shift in the balance of power, to the beginning of the Cold War. Finish with "This mattered because ..."

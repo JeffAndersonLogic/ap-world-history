@@ -112,4 +112,9 @@
 // 1914) and a Belgian map of the Balkans after the Treaty of Bucharest (about
 // 1914). All three verified and applied through this workflow.
 
+// **2026-12-29, Topic 7.9** staged five pictures nobody had used: the armistice
+// railway car in 1918 and again in June 1940, BASF's ammonia reactor at Oppau, the
+// pen of the 1928 pact, and the Library of Congress portrait of W. E. B. Du Bois.
+// All verified through the Source images workflow, then placed by hand.
+
 module.exports = [];

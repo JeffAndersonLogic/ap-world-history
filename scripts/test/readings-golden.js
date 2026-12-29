@@ -462,10 +462,24 @@ const approvedUnit6Rewrite = !fromDisk && fs.existsSync(unit6SourcePath)
 // CLAIM-LEDGER.md, "Review findings"); approved under Jeff's standing rule of 2026-10-12, the
 // loop stopping at its safety valve. Against 785b9f4b (which carries 7.1 to 7.5) only the 7.8
 // entry changed.
-const APPROVED_UNIT7_REWRITE_BLOB = '64a438f2893e8872579ce9d8be26dd8f8823442f';
+// 2026-12-29: Topic 7.9's story-first rewrite, "The Same Railway Car, Twice", written from the CED
+// (scripts/lib/ced-source/unit-7.js, p. 138) and docs/TOPIC-7-9-STORY-DRAFT.md, then corrected
+// through three independent review passes and one targeted fourth history pass (docs/TOPIC-7-9-
+// CLAIM-LEDGER.md, "Review findings"); approved under Jeff's standing rule of 2026-10-12.
+// Against 64a438f2 (which carries 7.1 to 7.5 and 7.8) only the 7.9 entry changed.
+const APPROVED_UNIT7_REWRITE_BLOB = 'd3229571436df9c3d6e8b1e96e84b3b9621c1b76';
 const unit7SourcePath = path.join(ROOT, 'scripts', 'lib', 'reading-content', 'unit-7.js');
 const approvedUnit7Rewrite = !fromDisk && fs.existsSync(unit7SourcePath)
   && gitBlobSha(fs.readFileSync(unit7SourcePath, 'utf8')) === APPROVED_UNIT7_REWRITE_BLOB;
+// 2026-12-29: Topic 8.1's story-first rewrite, "One Day, Two Ceremonies", written from the CED
+// (scripts/lib/ced-source/unit-8.js, p. 144) and docs/TOPIC-8-1-STORY-DRAFT.md, then corrected
+// through three independent review passes and one targeted fourth history pass (docs/TOPIC-8-1-
+// CLAIM-LEDGER.md, "Review findings"); approved under Jeff's standing rule of 2026-10-12, the
+// loop stopping at its safety valve. Against d4f5be0e only the 8.1 entry changed.
+const APPROVED_UNIT8_REWRITE_BLOB = '4ee41f6132c7c2164d2bb3f9bfb17f59e9c791d9';
+const unit8SourcePath = path.join(ROOT, 'scripts', 'lib', 'reading-content', 'unit-8.js');
+const approvedUnit8Rewrite = !fromDisk && fs.existsSync(unit8SourcePath)
+  && gitBlobSha(fs.readFileSync(unit8SourcePath, 'utf8')) === APPROVED_UNIT8_REWRITE_BLOB;
 const R = '\x1b[31m', G = '\x1b[32m', Y = '\x1b[33m', W = '\x1b[1m', D = '\x1b[2m', X = '\x1b[0m';
 
 let baseline = null;
@@ -718,6 +732,14 @@ for (const topic of allTopics()) {
   }
   if (approvedUnit7Rewrite && topic.topicKey === '7.8') {
     if (all.length) accepted.add('Topic 7.8 (2026-12-28, after three review passes and a targeted fourth) First & 10 story-first rewrite approved under the standing rule; guarded by the exact authored Unit 7 source Git blob hash.');
+    continue;
+  }
+  if (approvedUnit7Rewrite && topic.topicKey === '7.9') {
+    if (all.length) accepted.add('Topic 7.9 (2026-12-29, after three review passes and a targeted fourth) First & 10 story-first rewrite approved under the standing rule; guarded by the exact authored Unit 7 source Git blob hash.');
+    continue;
+  }
+  if (approvedUnit8Rewrite && topic.topicKey === '8.1') {
+    if (all.length) accepted.add('Topic 8.1 (2026-12-29, after three review passes and a targeted fourth) First & 10 story-first rewrite approved under the standing rule; guarded by the exact authored Unit 8 source Git blob hash.');
     continue;
   }
   const diffs = [];

@@ -216,7 +216,8 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'No notes. Take fast answers and do not reteach.',
           'Accept: they stayed colonies, and lands taken from the losers became mandates (7.5); weapons, work, food, money and lives (7.7); an end to private ownership of land and factories (7.1).',
-          '7.5 returns in section II, 7.7 in sections III and IV. 7.1 is why the two allies did not trust each other (section VI), and Topic 8.2 builds on it.'
+          '7.5 returns in section II, 7.7 in sections III and IV. 7.1 is why the two allies did not trust each other (section VI), and Topic 8.2 builds on it.',
+          'Topic 7.9 closed by asking which causes of war would still be there in 1945. This lesson starts from that question.'
         ],
         ask: 'If a war takes everything a country has, can that country still win and be weaker?',
         listenFor: 'Yes. Britain is the example. Keep it for section III.',
