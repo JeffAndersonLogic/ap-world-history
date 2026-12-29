@@ -1,5 +1,8 @@
 // lesson-8-1-renderer-config.js
 // Topic 8.1, Setting the Stage for the Cold War and Decolonization
+// Rebuilt 2026-12-29 from docs/TOPIC-8-1-STORY-DRAFT.md. Pictures: real photographs
+// only. The Skill Builder asks for the context of Britain's note of 21 February 1947
+// and Checkpoint 2 for the context of the Cold War, so no slide or card writes either.
 // RUNTIME-AUTHORITATIVE: all College Board CED text below is verbatim from the
 // AP World History: Modern CED and must not be paraphrased or truncated.
 (() => {
@@ -29,106 +32,165 @@
 
   lesson.first10 = {
     ...lesson.first10,
-    title: 'First & 10: Setting the Stage',
+    title: 'First & 10: One Day, Two Ceremonies',
     embedUrl: 'first-and-10-topic-8-1-cold-war-stage-capture.html?v=response-id-fix-v1',
-    note: 'Read the First & 10 narrative, answer the three questions, build your AI Coach prompt, then return to the 8.1 lesson path.'
+    note: 'Read the First & 10, answer the three questions and rate your confidence, then return to the 8.1 lesson path.'
+  };
+
+  lesson.classPresentation = {
+    title: 'Class Slides: One Day, Two Ceremonies',
+    desc: 'On 2 September 1945 Japan surrendered on an American ship, and in Hanoi a French colony declared that it was free. Follow both stories, watch the war move power from the old empires to two allies, and learn to zoom out from an event to its context.',
+    url: 'presentation-topic-8-1-student.html'
   };
 
   lesson.map = {
     ...lesson.map,
     key: [
-      { label: 'Colonial empires still intact in 1945', detail: 'Britain and France still held vast territories across Africa, Asia, and the Pacific, but WWII had exhausted their ability to maintain them.' },
-      { label: 'The two superpowers', detail: 'The United States and Soviet Union emerged from WWII with the industrial capacity, military strength, and ideological ambition to reshape the global order.' },
-      { label: 'Where nationalist movements were organized', detail: 'India, Southeast Asia, and parts of West Africa already had organized independence movements by 1945. The question was not if, but when.' },
-      { label: 'Geographic takeaway', detail: 'The map shows a world whose political structure was about to change fundamentally, and understanding why requires connecting unfulfilled WWI promises, WWII exhaustion, and superpower rivalry.' }
+      { label: 'Superpowers', detail: 'The United States and the Soviet Union, the two countries that came out of the war far stronger than the rest.' },
+      { label: 'Independent, 1946 to 1949', detail: 'The Philippines, 1946. India and Pakistan, 1947. Burma and Ceylon, 1948. Indonesia, 1949.' },
+      { label: 'Still mostly ruled from Europe in 1950', detail: 'Africa. The independent states were Ethiopia, Liberia, Egypt and South Africa, where a white minority ruled.' },
+      { label: 'Places in the story', detail: 'Tokyo Bay and Hanoi, 2 September 1945. Singapore, February 1942. Manchester, October 1945. Yalta, February 1945. Athens, the capital of Greece, which Britain could no longer afford to support in 1947.' }
     ]
   };
 
+  const COMMONS = '../assets/images/commons/';
   lesson.stableImages = {
-    map: '../assets/images/commons/yalta-conference-churchill-roosevelt-stalin-b-w-ac0276.jpg',
-    first10: '../assets/images/commons/yalta-conference-churchill-roosevelt-stalin-b-w-ac0276.jpg',
-    contentDelivery: '../assets/images/commons/berlinermauer-159a22.jpg',
-    beSurreal: '../assets/images/commons/mahatma-gandhi-studio-1931-84dac4.jpg',
-    skill: '../assets/images/commons/atlantic-charter-fceaef.jpg',
-    checkpoint1: '../assets/images/commons/kwame-nkrumah-abea09.jpg',
-    evidence: '../assets/images/commons/map-of-league-of-nations-mandate-002e87.png',
-    source: '../assets/images/commons/atlantic-charter-fceaef.jpg',
-    beInTheRoom: '../assets/images/commons/clement-attlee-e0746f.jpg',
-    checkpoint2: '../assets/images/commons/berlinermauer-159a22.jpg'
+    map: lesson.map.url,
+    first10: COMMONS + 'surrender-of-japan-uss-missouri-restored-dacbdf.jpg',
+    contentDelivery: COMMONS + 'yalta-conference-churchill-roosevelt-stalin-b-w-ac0276.jpg',
+    beSurreal: COMMONS + 'a-ration-book-and-clothing-coupon-book-as-issued-to-british-civilians-e8929c.jpg',
+    skill: COMMONS + 'elbeday1945-nara-ww2-121-531bc7.jpg',
+    checkpoint1: COMMONS + 'a-girl-riveting-machine-operator-at-the-douglas-aircraft-company-plant-b84843.jpg',
+    evidence: COMMONS + 'yamashita-and-percival-discuss-surrender-terms-88d0c2.jpg',
+    source: COMMONS + 'president-roosevelt-and-winston-churchill-seated-on-the-quarterdeck-of-1789e5.jpg',
+    beInTheRoom: COMMONS + 'clement-attlee-e0746f.jpg',
+    checkpoint2: COMMONS + 'president-ho-chi-minh-lit-la-proclamation-d-independance-sur-la-place-714a1a.jpg'
   };
 
   lesson.beInTheRoom = {
     url: '../beintheroom/unit-8/empire-accounts.html',
-    desc: 'London, February 1947. You are a senior advisor to Prime Minister Attlee\'s cabinet. Three simultaneous crises, an empty treasury, and two superpowers watching. What do you recommend?'
+    desc: 'London, February 1947. Britain won the war, and there is not enough money, coal or bread. What should it give up, and who should decide?'
   };
 
   lesson.beSurreal = {
-    title: 'BeSurreal: Five Weeks to Draw a Border',
-    desc: 'Five weeks to partition a subcontinent, by someone who had never visited India.',
-    intro: 'When Britain announced Indian independence in June 1947, the boundary commission was given just five weeks to divide the subcontinent.',
-    detail: 'Cyril Radcliffe, an English barrister who had never visited India, drew the line separating India and Pakistan. He delivered his maps two days after independence was declared.',
-    text: 'When Britain announced Indian independence in June 1947, the boundary commission that would divide the subcontinent into India and Pakistan was given just five weeks to draw a new national border through territories that had never been divided. Cyril Radcliffe, an English barrister who had never visited India, drew the line. He delivered his maps on August 17, 1947, two days after independence. Within months, an estimated 10–14 million people had crossed the boundary, making the Partition of India one of the largest forced migrations in human history.',
-    prompt: 'What does it reveal about the nature of British power in 1947 that the empire which had governed India for nearly two centuries entrusted its partition to a lawyer who had never visited the country, with five weeks to finish the job?'
+    title: 'BeSurreal: The Winners Run Short of Bread',
+    desc: 'A country wins a world war, and then has to ration bread.',
+    intro: 'Britain never rationed bread during the Second World War.',
+    detail: 'It began on 21 July 1946, more than a year after the war in Europe was over.',
+    text: 'Britain rationed many things during the Second World War: meat, butter, sugar, clothes. It never rationed bread. Then it won. On 21 July 1946, more than a year after the war in Europe had ended, the government told people that they could not buy bread without handing over a coupon. A man who did heavy work could have 15 ounces a day. Wheat was short all over the world. Britain was also in charge of a part of Germany, the country it had just beaten, and people there were close to starving. In Parliament angry members asked whether bread was being kept from British families in order to feed Germans. The government\'s side answered that letting millions of people starve would be a disaster. Bread rationing lasted for two years.',
+    prompt: 'You live in Britain in the summer of 1946. Your country has won a world war, rules a huge empire, and has just given you a coupon for bread. In two or three sentences, say what you might think about spending money to keep that empire, and why.'
   };
 
   lesson.skillBuilder = {
     label: 'Contextualization practice',
-    title: 'Place the Cold War in Its Historical Context',
-    intro: 'Contextualization means explaining the broader historical setting that made an event or development possible. For the Cold War, that means connecting the rivalry to what came before: the unfulfilled promises of WWI self-determination, the exhaustion of European empires after WWII, and the technological and economic gains that made the U.S. and Soviet Union into superpowers.',
+    title: 'Zoom Out From One Note: February 1947',
+    intro: 'Contextualization means putting an event inside the bigger picture and saying how that picture shaped it. In class you used three questions. Now use them on one note that a British diplomat handed over in Washington.',
     steps: [
-      { label: 'Before', text: 'Wilson\'s Fourteen Points (1918) promised self-determination; the Mandate System (1919) instead extended British and French colonial control. Interwar nationalist movements were suppressed but not destroyed.' },
-      { label: 'During WWII', text: 'Britain and France were economically devastated. The U.S. expanded its industrial and technological capacity. The Soviet Union industrialized rapidly and built the world\'s largest land army.' },
-      { label: 'After 1945', text: 'The old colonial powers were too exhausted to maintain their empires. The U.S. and USSR emerged with rival ideologies and global ambitions. The structural conditions for both decolonization and Cold War rivalry were in place simultaneously.' }
+      { label: 'The event', text: '21 February 1947. Britain tells the United States that it finds it "impossible to grant further financial assistance to Greece." It hopes that the United States will take over.' },
+      { label: 'What was already going on?', text: 'Britain had ruled the largest empire in the world and was used to paying for power far from home. What had that already begun to cost it before 1947? Look back at your First & 10 or your chart.' },
+      { label: 'What changed?', text: 'Read these figures. By one historian\'s estimate the American economy was about three times the size of Britain\'s in 1939. In 1945 it was more than four times the size. What happened in between?' },
+      { label: 'What did that make possible?', text: 'Do not stop at a list. Say how the bigger picture made this note necessary, or made it likely that the United States would say yes.' }
     ],
-    prompt: 'Write two contextualization sentences that explain the broader historical setting that made the Cold War possible after 1945. Your sentences should connect at least one development from before WWII and at least one change that WWII produced.'
+    prompt: 'Write two or three sentences that put the note of 21 February 1947 in its context. You can begin: "Britain asked the United States to take over in a world where ..." Then write: "This mattered because ..." Use at least ONE specific fact from before 1947.'
   };
 
   lesson.checkpoints = [
     {
-      title: 'Checkpoint 1: Anti-Imperialism and Decolonization',
-      subtitle: 'Checks Learning Targets 1–2 and Success Criteria 1–2.',
-      cardDesc: 'Unfulfilled self-determination, imperial exhaustion, and the roots of decolonization.',
-      learningTargets: [lesson.learningTargets[0].target, lesson.learningTargets[1].target],
-      successCriteria: [lesson.successCriteria[0].criteria, lesson.successCriteria[1].criteria],
-      prompt: 'Explain how unfulfilled promises of self-determination after World War I contributed to anti-imperialist sentiment in the years following World War II. In your response, use at least two specific examples and explain how World War II\'s economic consequences made it more difficult for European colonial powers to resist independence movements.',
+      title: 'Checkpoint 1: How the War Moved the Power',
+      subtitle: 'Checks Learning Target 2 and Success Criteria 2 and 3.',
+      cardDesc: 'Economic and technological gains, one older power that lost ground, and the balance between them.',
+      learningTargets: [lesson.learningTargets[1].target],
+      successCriteria: [lesson.successCriteria[1].criteria, lesson.successCriteria[2].criteria],
+      prompt: 'Explain how the Second World War shifted the global balance of power. First, choose a victorious nation that came out more powerful. Explain how ONE economic gain and ONE technological gain made it stronger. A gain in what a country can build, such as weapons and factories, counts. Then choose ONE country that had been a great power before the war, and explain how it lost ground. Finish with one sentence that says why you need both halves to explain a shift in the balance of power.',
       responseType: 'Checkpoint 1',
-      terms: ['self-determination', 'Mandate System', 'Indian National Congress', 'Gandhi', 'Nehru', 'Kwame Nkrumah', 'pan-Africanism', 'anti-imperialist', 'dissolution of empires', 'restructuring of states', 'war debt', 'Lend-Lease'],
-      focus: ['Name at least one specific example of an unfulfilled post-WWI self-determination promise.', 'Explain how WWII weakened at least one European colonial power (use evidence: debt, military exhaustion, dependency on the US).', 'Connect both points: how did unfulfilled promises + imperial exhaustion together accelerate decolonization?']
+      skill: 'Continuity and Change',
+      terms: ['balance of power', 'superpower', 'economy', 'technology', 'atomic bomb', 'penicillin', 'radar', 'arms industry', 'factories', 'Lend-Lease', 'loan', 'debt', 'rationing', 'Britain', 'France', 'Germany', 'Japan'],
+      focus: ['Name one economic gain and one technological gain, and say what each one let the country do.', 'Name an older power and give one specific detail about what it lost.', 'Say why power is always compared with somebody else\'s.']
     },
     {
-      title: 'Checkpoint 2: Contextualization and the Cold War',
-      subtitle: 'Checks Learning Target 3 and all three Success Criteria.',
-      cardDesc: 'Superpower rivalry, balance of power, and Cold War contextualization.',
-      learningTargets: [lesson.learningTargets[2].target],
-      successCriteria: [lesson.successCriteria[2].criteria],
-      prompt: 'Write a contextualization statement explaining the historical context in which the Cold War emerged after 1945. In your response, explain how at least TWO of the following helped create the conditions for the Cold War: (1) unfulfilled post-WWI promises of self-government, (2) WWII\'s impact on the global balance of power, (3) the technological and economic gains of the United States and Soviet Union. Use specific historical evidence.',
+      title: 'Checkpoint 2: The Context of the Cold War',
+      subtitle: 'Checks Learning Targets 1 and 3 and Success Criteria 1 and 4.',
+      cardDesc: 'Two parts of the bigger picture, and how they shaped the beginning of the Cold War.',
+      learningTargets: [lesson.learningTargets[0].target, lesson.learningTargets[2].target],
+      successCriteria: [lesson.successCriteria[0].criteria, lesson.successCriteria[3].criteria],
+      prompt: 'Explain the historical context of the Cold War. First, explain how people in the colonies pushed for self-government between 1919 and 1950. Name ONE thing that stayed the same and ONE thing that changed, with an example of each. Then zoom out. Begin a sentence with "The Cold War began in a world where ..." and use it to connect that push for self-government, or the shift in the balance of power, to the beginning of the Cold War. Finish with "This mattered because ..."',
       responseType: 'Checkpoint 2',
-      terms: ['Cold War', 'superpower', 'Marshall Plan', 'NATO', 'Warsaw Pact', 'Soviet sphere', 'Truman Doctrine', 'balance of power', 'rival ideologies', 'Marxism-Leninism', 'contextualization', 'historical context'],
-      focus: ['Open with a sentence that explains what broader historical developments preceded the Cold War.', 'Connect at least two specific developments (decolonization context + balance of power shift) to the emergence of Cold War rivalry.', 'Use the word "context" or "conditions" to signal this is a contextualization argument.']
+      skill: 'Contextualization',
+      terms: ['context', 'Cold War', 'self-government', 'Atlantic Charter', 'mandates', 'Pan-African', 'anti-imperialist', 'decolonization', 'balance of power', 'superpower', 'Yalta Conference', 'Ho Chi Minh', 'Nnamdi Azikiwe', 'new states'],
+      focus: ['Give a date and an example for what stayed the same, and another for what changed.', 'Choose one part of the bigger picture and connect it to the Cold War.', 'After "This mattered because," say how it shaped the beginning of the Cold War. Do not only list what else was happening.']
     }
   ];
 
-
   // ── Module 07, Evidence Lab ───────────────────────────────────────────────
+  // Every card is a real photograph or object, a document in its own words, or a
+  // run of figures with its source. No AI picture.
   lesson.evidenceLab = {
     title: 'Evidence Lab: Build and Test a Claim',
-    task: 'Work this as an evidence pool, not a worksheet. Choose at least two cards that genuinely fit the claim you want to make, name a specific detail in each, explain the inference you draw from that detail, and say whether your cards corroborate or complicate one another. Reject a card that does not fit rather than forcing it in, and state one limitation of the evidence you kept. Captions identify the object and its provenance. The conclusion is yours.',
-    prompt: 'Build a contextualization claim explaining how World War II and earlier demands for self-government created the conditions for both decolonization and the Cold War after 1945. Use at least two cards from different categories and explain what each can and cannot prove.'
+    task: 'Work this as an evidence pool, not a worksheet. Choose at least two cards that fit the claim you want to make: one that shows power being lost, and one that shows power being gained or demanded. Name a specific detail in each, explain what you infer from it, and say whether the cards corroborate (support) or complicate one another. You do not have to use every card. End with one limitation of the evidence you used. Captions identify the source and where it came from. The conclusion is yours.',
+    prompt: 'Make a claim about how the Second World War moved power in the world. Use at least one card about power being lost and one about power being gained or demanded, and describe or quote a detail from each. Say whether your cards corroborate or complicate one another. Then say what your cards cannot show. Remember who made each one, and why.'
   };
 
   lesson.images = [
-    { title: 'Candidate 0', url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Surrender%20of%20Japan%20-%20USS%20Missouri%20%28restored%29.jpg?width=1200', sourceUrl: 'https://commons.wikimedia.org/wiki/File:Surrender_of_Japan_-_USS_Missouri_%28restored%29.jpg', caption: 'x', prompt: 'x' },
-    { title: 'Candidate 1', url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Ba%20Dinh%20Square%20September%202nd%2C%201945.jpg?width=1200', sourceUrl: 'https://commons.wikimedia.org/wiki/File:Ba_Dinh_Square_September_2nd%2C_1945.jpg', caption: 'x', prompt: 'x' },
-    { title: 'Candidate 2', url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Pr%C3%A9sident%20Ho-chi-Minh%20lit%20la%20Proclamation-d%27ind%C3%A9pendance%20sur%20la%20place%20Ba-dinh%20le%202nd%20Sep%201945.jpg?width=1200', sourceUrl: 'https://commons.wikimedia.org/wiki/File:Pr%C3%A9sident_Ho-chi-Minh_lit_la_Proclamation-d%27ind%C3%A9pendance_sur_la_place_Ba-dinh_le_2nd_Sep_1945.jpg', caption: 'x', prompt: 'x' },
-    { title: 'Candidate 3', url: 'https://commons.wikimedia.org/wiki/Special:FilePath/President%20Roosevelt%20and%20Winston%20Churchill%20seated%20on%20the%20quarterdeck%20of%20HMS%20PRINCE%20OF%20WALES%20for%20a%20Sunday%20service%20during%20the%20Atlantic%20Conference%2C%2010%20August%201941.%20A4811.jpg?width=1200', sourceUrl: 'https://commons.wikimedia.org/wiki/File:President_Roosevelt_and_Winston_Churchill_seated_on_the_quarterdeck_of_HMS_PRINCE_OF_WALES_for_a_Sunday_service_during_the_Atlantic_Conference%2C_10_August_1941._A4811.jpg', caption: 'x', prompt: 'x' },
-    { title: 'Candidate 4', url: 'https://commons.wikimedia.org/wiki/Special:FilePath/President%20Roosevelt%20and%20Winston%20Churchill%20seated%20on%20the%20quarterdeck%20of%20HMS%20PRINCE%20OF%20WALES%20for%20a%20Sunday%20service%20during%20the%20Atlantic%20Conference%2C%2010%20August%201941.%20A4815.jpg?width=1200', sourceUrl: 'https://commons.wikimedia.org/wiki/File:President_Roosevelt_and_Winston_Churchill_seated_on_the_quarterdeck_of_HMS_PRINCE_OF_WALES_for_a_Sunday_service_during_the_Atlantic_Conference%2C_10_August_1941._A4815.jpg', caption: 'x', prompt: 'x' },
-    { title: 'Candidate 5', url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Surrender%20Singapore.jpg?width=1200', sourceUrl: 'https://commons.wikimedia.org/wiki/File:Surrender_Singapore.jpg', caption: 'x', prompt: 'x' },
-    { title: 'Candidate 6', url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Yamashita%20and%20Percival%20discuss%20surrender%20terms.jpg?width=1200', sourceUrl: 'https://commons.wikimedia.org/wiki/File:Yamashita_and_Percival_discuss_surrender_terms.jpg', caption: 'x', prompt: 'x' },
-    { title: 'Candidate 7', url: 'https://commons.wikimedia.org/wiki/Special:FilePath/A%20Portrait%20of%20Dr.%20Nnamdi%20Azikiwe.jpg?width=1200', sourceUrl: 'https://commons.wikimedia.org/wiki/File:A_Portrait_of_Dr._Nnamdi_Azikiwe.jpg', caption: 'x', prompt: 'x' },
-    { title: 'Candidate 8', url: 'https://commons.wikimedia.org/wiki/Special:FilePath/A%20ration%20book%20and%20clothing%20coupon%20book%20as%20issued%20to%20British%20civilians%20during%20the%20Second%20World%20War.%20D11310.jpg?width=1200', sourceUrl: 'https://commons.wikimedia.org/wiki/File:A_ration_book_and_clothing_coupon_book_as_issued_to_British_civilians_during_the_Second_World_War._D11310.jpg', caption: 'x', prompt: 'x' },
-    { title: 'Candidate 9', url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Trinity%20Test%20Fireball%2016ms.jpg?width=1200', sourceUrl: 'https://commons.wikimedia.org/wiki/File:Trinity_Test_Fireball_16ms.jpg', caption: 'x', prompt: 'x' },
-    { title: 'Candidate 10', url: 'https://commons.wikimedia.org/wiki/Special:FilePath/ElbeDay1945%20%28NARA%20ww2-121%29.jpg?width=1200', sourceUrl: 'https://commons.wikimedia.org/wiki/File:ElbeDay1945_%28NARA_ww2-121%29.jpg', caption: 'x', prompt: 'x' },
-    { title: 'Candidate 11', url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Chorlton-upon-Medlock%20Town%20Hall%20plaque%20-%20geograph.org.uk%20-%207311601.jpg?width=1200', sourceUrl: 'https://commons.wikimedia.org/wiki/File:Chorlton-upon-Medlock_Town_Hall_plaque_-_geograph.org.uk_-_7311601.jpg', caption: 'x', prompt: 'x' },
-    { title: 'Candidate 12', url: 'https://commons.wikimedia.org/wiki/Special:FilePath/Berlin-%20the%20Capture%20and%20Aftermath%20of%20War%201945-1947%20BU8922.jpg?width=1200', sourceUrl: 'https://commons.wikimedia.org/wiki/File:Berlin-_the_Capture_and_Aftermath_of_War_1945-1947_BU8922.jpg', caption: 'x', prompt: 'x' }
+    {
+      title: 'Singapore: Two Generals at a Table, 1942',
+      label: 'Photograph · Singapore, 15 February 1942',
+      alt: 'A black-and-white photograph of a crowded table. Japanese officers sit and stand on the far side, facing the camera. British officers sit on the near side, with their backs to it.',
+      url: COMMONS + 'yamashita-and-percival-discuss-surrender-terms-88d0c2.jpg',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Yamashita_and_Percival_discuss_surrender_terms.jpg',
+      caption: 'General Yamashita of Japan and General Percival of Britain discuss the surrender of Singapore in a car factory. Taken by a Japanese official photographer. Public domain.',
+      prompt: 'NOTICE where the photographer stood. Whose faces can you see, and whose backs? INFER why Japan would want people across Asia to see this picture. How could it weaken an empire that was hundreds of miles from the table? What does it not show about life under Japanese rule?'
+    },
+    {
+      title: 'Britain: A Family\'s Ration Books',
+      label: 'Object · Britain, 1942 to 1943',
+      alt: 'A black-and-white photograph of a British ration book standing open on a table, with a clothing coupon book marked 1942-43 lying in front of it.',
+      url: COMMONS + 'a-ration-book-and-clothing-coupon-book-as-issued-to-british-civilians-e8929c.jpg',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:A_ration_book_and_clothing_coupon_book_as_issued_to_British_civilians_during_the_Second_World_War._D11310.jpg',
+      caption: 'A ration book and a clothing coupon book, photographed by the British government during the war. Rationing did not end with the war. In July 1946 bread was added to the list. Ministry of Information photograph. Public domain.',
+      prompt: 'NOTICE the dates on the clothing book, and then read the caption. INFER what it says about Britain that people still needed books like these after it had won. What does this object help you show about power? What would you need to see to know how people felt about it?'
+    },
+    {
+      title: 'Six Economies, 1939 and 1945',
+      label: 'Figures · a historian\'s estimates',
+      alt: 'Three lines of figures. United States: 869 in 1939, 1,474 in 1945. Soviet Union: 366 in 1939, 343 in 1945. Britain 287, then 331. France 199, then 101. Germany 384, then 310. Japan 184, then 144.',
+      sourceText: [
+        'United States: 869 in 1939, 1,474 in 1945. Soviet Union: 366 in 1939, 343 in 1945.',
+        'Britain: 287, then 331. France: 199, then 101.',
+        'Germany: 384, then 310. Japan: 184, then 144.'
+      ],
+      caption: 'The size of each country\'s whole economy, in billions of dollars at 1990 prices. From Mark Harrison, The Economics of World War II (1998). These are estimates made fifty years later, not numbers that leaders had in 1945.',
+      prompt: 'NOTICE which economies grew and which shrank. INFER what these numbers can explain about power in 1945. Now look at the Soviet Union. If its economy did not grow, what else would you need to know to explain why it was called a superpower?'
+    },
+    {
+      title: 'Hanoi: A Declaration, 1945',
+      label: 'Declaration · Vietnam, 2 September 1945 · quoted',
+      alt: 'Two passages from a declaration. First: “All the peoples on the Earth are equal from birth, all the peoples have a right to live, to be happy and to be free.” Second: “The French have fled, the Japanese have capitulated, Emperor Bao Dai has abdicated.”',
+      sourceText: [
+        '"All the peoples on the Earth are equal from birth, all the peoples have a right to live, to be happy and to be free."',
+        '"The French have fled, the Japanese have capitulated, Emperor Bao Dai has abdicated."'
+      ],
+      caption: 'Two passages from the Declaration of Independence that Ho Chi Minh read in Hanoi, translated from Vietnamese. "Capitulated" means surrendered. "Abdicated" means gave up the throne. The first line follows a quotation from the American declaration of 1776.',
+      prompt: 'NOTICE the three things that the second passage says have happened. INFER why the authors list them. What does the first passage add that the second does not? Who, outside Vietnam, might these words be written for? What would a French official say is missing?'
+    },
+    {
+      title: 'Manchester: A Challenge, 1945',
+      label: 'Statement · Manchester, England, October 1945 · quoted',
+      alt: 'One passage from a statement: “Yet if the Western world is still determined to rule mankind by force, then Africans, as a last resort, may have to appeal to force in the effort to achieve Freedom ...”',
+      sourceText: [
+        '"Yet if the Western world is still determined to rule mankind by force, then Africans, as a last resort, may have to appeal to force in the effort to achieve Freedom ..."'
+      ],
+      caption: 'From "The Challenge to the Colonial Powers," by the Fifth Pan-African Congress. The statement begins by saying that the delegates "believe in peace." "A last resort" is what you do when everything else has failed. Printed in a book edited by George Padmore in 1947.',
+      prompt: 'NOTICE the words "if," "still" and "as a last resort." INFER whether this is a threat, a warning or something else. What does it tell you about how patient the writers feel? The delegates were activists. What can this statement not tell you about other people in the colonies?'
+    },
+    {
+      title: 'Berlin: Medals in Front of a Ruin, 1945',
+      label: 'Photograph · Berlin, 12 July 1945',
+      alt: 'A black-and-white photograph of a wide empty road with a row of tanks and lines of soldiers in front of the damaged, burned-out Reichstag building.',
+      url: COMMONS + 'berlin-the-capture-and-aftermath-of-war-1945-1947-bu8922-618a05.jpg',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Berlin-_the_Capture_and_Aftermath_of_War_1945-1947_BU8922.jpg',
+      caption: 'British troops and tanks at a ceremony where a British field marshal, Montgomery, gave medals to Soviet officers. The burned-out building is the Reichstag, the German parliament. Photograph by the British Army. Public domain.',
+      prompt: 'NOTICE the building, the tanks and the empty space. INFER what has happened to Germany as a great power. Whose armies are now in its capital city? A British photographer took this picture of a British ceremony. What might it leave out about how the allies felt about each other?'
+    }
   ];
+
 })();

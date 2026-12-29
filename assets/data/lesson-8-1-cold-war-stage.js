@@ -24,53 +24,54 @@
 })();
 
 window.BEHISTORICAL_LESSON = {
-
   meta: {
     course: "AP WORLD HISTORY",
     unit: "Unit 8: Cold War and Decolonization",
     topic: "Topic 8.1",
     title: "Setting the Stage for the Cold War and Decolonization",
-    subtitle: "How unfulfilled promises, exhausted empires, and two rising superpowers set the terms for the world after 1945",
+    subtitle: "The Second World War moved the power: old empires came out weaker, two allies came out stronger than anyone else, and people in the colonies would not wait again",
     feedbackToolUrl: "https://student.magicschool.ai/s/login?joinCode=czwb9Q",
     canvasSubmissionNote: "Organize your thinking here, submit your final work in Canvas."
   },
-
   learningTargets: [
     {
-      target: "I can explain how unfulfilled hopes for self-government after World War I fueled anti-imperialist sentiment in the years following World War II.",
+      target: "I can explain how hopes for self-government, mostly let down after World War I, grew stronger after World War II and helped break up empires.",
       kc: "KC-6.2.II",
       theme: "Governance"
     },
     {
-      target: "I can explain how World War II weakened European colonial powers, contributing to the dissolution of empires and the restructuring of states.",
-      kc: "KC-6.2.II",
+      target: "I can explain how economic and technological gains during World War II shifted the global balance of power.",
+      kc: "KC-6.2.IV.C.i",
       theme: "Governance"
     },
     {
-      target: "I can explain how technological and economic gains by the victorious nations of World War II shifted the global balance of power and set the conditions for the Cold War.",
+      target: "I can explain the historical context of the Cold War: what was already going on, what the war changed, and why it mattered.",
       kc: "KC-6.2.IV.C.i",
       theme: "Governance"
     }
   ],
-
   successCriteria: [
     {
-      criteria: "I can use the post-WWI mandate system and suppressed interwar nationalist movements to explain why anti-imperialist sentiment intensified after 1945.",
+      criteria: "I can name one thing that stayed the same and one thing that changed in the way colonized people pushed for self-government between 1919 and 1950, with an example of each.",
       kc: "KC-6.2.II",
       theme: "Governance"
     },
     {
-      criteria: "I can use evidence such as British war debt, Indian independence (1947), and Ghana's independence (1957) to explain how WWII weakened European colonial powers and contributed to decolonization.",
-      kc: "KC-6.2.II",
+      criteria: "I can explain how one economic gain and one technological gain made a victorious nation more powerful.",
+      kc: "KC-6.2.IV.C.i",
       theme: "Governance"
     },
     {
-      criteria: "I can explain how the U.S. and Soviet Union emerged from WWII as rival superpowers, and how developments such as the Marshall Plan (1948) and the formation of NATO set the conditions for the Cold War.",
+      criteria: "I can explain how one older power lost ground, and why that matters to a balance of power.",
+      kc: "KC-6.2.IV.C.i",
+      theme: "Governance"
+    },
+    {
+      criteria: "I can connect a development from the bigger picture to the beginning of the Cold War, and say why it mattered.",
       kc: "KC-6.2.IV.C.i",
       theme: "Governance"
     }
   ],
-
   collegeBoardKeyConcepts: [
     {
       code: "Thematic Focus, Governance (GOV)",
@@ -97,154 +98,169 @@ window.BEHISTORICAL_LESSON = {
       illustrativeExamples: []
     }
   ],
-
   lecture: {
-    title: "Setting the Stage: Promises, Exhaustion, and Two Powers Standing",
-    intro: "Use these cards to trace how unfulfilled post-WWI promises, WWII's devastating cost for European empires, and the rise of the United States and Soviet Union created the conditions for both decolonization and Cold War rivalry after 1945.",
+    title: "Setting the Stage: The War Moved the Power",
+    intro: "Zoom out. Ask three questions about the world of 1945. What was already going on? What did the war change? What did that make possible? Follow one sentence as you go: \"the right of all peoples to choose the form of government under which they will live.\" Each time you meet it, ask who it is for.",
     videos: [
       {
-        title: "Heimler's History — Topic 8.1: Setting the Stage",
+        title: "Heimler's History, AP World Topic 8.1",
         url: "https://youtu.be/XfEK_BsTf0E",
-        youtubeId: "XfEK_BsTf0E",
-        prompt: "Use this clip to review how WWII set the stage for both the Cold War and decolonization, listen for what changed in the global balance of power."
+        previewImage: "../assets/images/commons/yalta-conference-churchill-roosevelt-stalin-b-w-ac0276.jpg",
+        prompt: "Listen for one reason that the old empires were weaker after the war and one reason that the United States or the Soviet Union was stronger. Write each one as a full sentence with the word \"because.\""
       }
     ],
     segments: [
       {
-        title: "Promises Deferred: Self-Determination After WWI",
+        title: "I. One Day, Two Ceremonies",
         bullets: [
-          "Wilson's **Fourteen Points** (1918) raised hopes for national self-determination, the idea that peoples should govern themselves.",
-          "The **Paris Peace Conference (1919)** instead created the League of Nations **Mandate System**, placing Germany's former colonies under British and French administration.",
-          "Interwar nationalist movements, the **Indian National Congress**, pan-African congresses, Vietnamese independence movements, were suppressed or co-opted.",
-          "By 1945 the grievances had not disappeared. They had intensified: colonial subjects who had fought for the Allies expected their sacrifices to be rewarded with self-government."
+          "On **2 September 1945** Japan signed its surrender on an American battleship in Tokyo Bay. The Second World War was over.",
+          "The same day, in Hanoi, **Ho Chi Minh** declared that Vietnam, a French colony, was independent. He began with \"All men are created equal,\" from the American Declaration of Independence.",
+          "One ceremony showed who was now strong. The other showed who was done waiting.",
+          "The **Cold War** was the long struggle between the United States and the Soviet Union that began soon afterward. Its **context** is the bigger picture around it: what was going on, and how that shaped it."
         ],
         image: {
-          title: "Indian National Congress session, 1920s",
-          caption: "The Indian National Congress became the largest organized anti-colonial movement of the interwar period.",
-          url: "../assets/images/commons/mahatma-gandhi-studio-1931-84dac4.jpg",
-          sourceUrl: "https://commons.wikimedia.org/wiki/File:Mahatma-Gandhi%2C_studio%2C_1931.jpg"
+          title: "Hanoi, 2 September 1945",
+          caption: "The platform in Ba Dinh Square, Hanoi, on the day Vietnam's independence was declared, 2 September 1945. The photographer is not recorded. Public domain.",
+          url: "../assets/images/commons/ba-dinh-square-september-2nd-1945-b9b523.jpg",
+          sourceUrl: "https://commons.wikimedia.org/wiki/File:Ba_Dinh_Square_September_2nd%2C_1945.jpg"
         }
       },
       {
-        title: "Empires Exhausted: WWII and the Cost of Empire",
+        title: "II. A Promise With Small Print",
         bullets: [
-          "World War II left Britain and France economically devastated. Britain ended the war with **massive debt to the United States** and a treasury that could not sustain global imperial commitments.",
-          "The United States **terminated Lend-Lease** aid in September 1945, forcing Britain to negotiate a painful loan that came with conditions undermining imperial trade preferences.",
-          "**India (1947)**: The Indian National Congress, led by Gandhi and Nehru, combined mass civil disobedience with political pressure that the exhausted British state could no longer resist.",
-          "**Ghana (1957)**: Kwame Nkrumah's pan-Africanist movement achieved independence for the Gold Coast, the first sub-Saharan African colony to win independence, inspiring liberation movements across the continent.",
-          "The dissolution of European empires and the restructuring of states across Asia and Africa accelerated through the 1950s and 1960s."
+          "After the First World War most hopes for **self-government**, people running their own affairs, were let down. In **1919** the same Ho Chi Minh, under an earlier name, sent the peace conference a list of eight requests. The conference did nothing about it.",
+          "In **August 1941** Franklin Roosevelt and Winston Churchill agreed on the **Atlantic Charter**. It spoke of \"the right of all peoples to choose the form of government under which they will live.\"",
+          "Churchill told Parliament that they had been thinking mainly of Europe \"now under the Nazi yoke.\" The British Empire was \"quite a separate problem.\"",
+          "People in the colonies read it as written. In **1943** the Nigerian editor **Nnamdi Azikiwe** took a paper to London called \"The Atlantic Charter and British West Africa.\" The African National Congress in South Africa said that the \"acid test\" of the promise was whether it applied to Africa."
         ],
         image: {
-          title: "Kwame Nkrumah, Ghana independence, 1957",
-          caption: "Kwame Nkrumah led Ghana to independence in 1957, making it the first sub-Saharan African colony to achieve self-government.",
-          url: "../assets/images/commons/kwame-nkrumah-abea09.jpg",
-          sourceUrl: "https://commons.wikimedia.org/wiki/File:Kwame_Nkrumah.jpg"
+          title: "Roosevelt and Churchill, August 1941",
+          caption: "Franklin Roosevelt and Winston Churchill on the deck of the British battleship Prince of Wales, off Newfoundland, 10 August 1941. Photograph by Lt L. C. Priest, Royal Navy. Public domain.",
+          url: "../assets/images/commons/president-roosevelt-and-winston-churchill-seated-on-the-quarterdeck-of-1789e5.jpg",
+          sourceUrl: "https://commons.wikimedia.org/wiki/File:President_Roosevelt_and_Winston_Churchill_seated_on_the_quarterdeck_of_HMS_PRINCE_OF_WALES_for_a_Sunday_service_during_the_Atlantic_Conference%2C_10_August_1941._A4815.jpg"
         }
       },
       {
-        title: "Two Powers Standing: The Superpower Rivalry Emerges",
+        title: "III. The Old Empires Come Out Weaker",
         bullets: [
-          "The United States emerged from WWII with its industrial capacity intact and dramatically expanded: U.S. GDP **nearly doubled** during the war, and the country held roughly half the world's industrial output by 1945.",
-          "The **Soviet Union**, despite suffering 27 million deaths, had industrialized rapidly and emerged with the largest land army in the world and nuclear capability by 1949.",
-          "The two powers held **rival ideologies**: American liberal capitalism and democracy versus Soviet Marxism-Leninism and one-party communist rule.",
-          "The **Marshall Plan (1948)** committed $13 billion in U.S. economic aid to rebuild Western Europe, and to keep it within the American sphere of influence.",
-          "Soviet **sphere-building in Eastern Europe** and the formation of **NATO (1949)** and the **Warsaw Pact (1955)** formalized the division of the world into rival blocs, setting the structural conditions for the Cold War."
+          "**The idea that they could not be beaten.** In **February 1942** Japan captured Singapore, Britain's great base in Southeast Asia, and tens of thousands of prisoners. Japan pushed the Dutch out of Indonesia too. Its own rule was harsh, but millions had now seen European rulers beaten.",
+          "**Soldiers.** About **2.5 million** men served in the Indian Army, the largest volunteer army of the war. Many Indians asked why they should fight for the freedom of others and not have it themselves.",
+          "**Money.** In August 1945 the United States stopped **Lend-Lease**, the supplies it had been sending its allies. Britain borrowed **$3.75 billion** from the Americans and owed India more than a billion pounds. In 1946 it began to ration bread.",
+          "Britain was on the winning side. Winning was not the same as gaining."
         ],
         image: {
-          title: "The Yalta Conference, February 1945",
-          caption: "Churchill, Roosevelt, and Stalin at Yalta, the moment when the post-war division of Europe began to take shape.",
+          title: "The surrender of Singapore, 1942",
+          caption: "British officers walk to the surrender of Singapore, 15 February 1942. One carries a white flag and one the Union flag. A Japanese officer walks with them. The photographer is not recorded. Public domain.",
+          url: "../assets/images/commons/surrender-singapore-c860ab.jpg",
+          sourceUrl: "https://commons.wikimedia.org/wiki/File:Surrender_Singapore.jpg"
+        }
+      },
+      {
+        title: "IV. Two Allies Come Out on Top",
+        bullets: [
+          "**Economic gains.** No city on the American mainland was bombed. By one historian's estimate the American economy grew by about **70 percent** from 1939 to 1945.",
+          "**Technological gains.** The war paid for better radar, huge amounts of penicillin, early computers and the **atomic bomb**. In August 1945 only the United States had it.",
+          "**The Soviet Union** paid more than anyone: about **27 million** dead, and thousands of towns and villages in ruins. But it had moved more than **1,500 large factories** east and built a giant arms industry. It had more than 11 million people in uniform. In 1949 it tested its own atomic bomb.",
+          "Before the war there were several great powers. Now two **superpowers** stood far above the rest. That is a shift in the **balance of power**, the way strength is shared out among countries."
+        ],
+        image: {
+          title: "Building bombers in California",
+          caption: "A worker rivets parts for a B-17 bomber at the Douglas Aircraft plant in Long Beach, California, 1942. Photograph from the Library of Congress. Public domain.",
+          url: "../assets/images/commons/a-girl-riveting-machine-operator-at-the-douglas-aircraft-company-plant-b84843.jpg",
+          sourceUrl: "https://commons.wikimedia.org/wiki/File:A_girl_riveting_machine_operator_at_the_Douglas_Aircraft_Company_plant_joins_sections_of_wing_ribs_to_reinforce_the_inner_wing_assemblies_of_B-17F_heavy_bombers%2C_Long_Beach%2C_Calif._Better_LCCN2017878904.jpg"
+        }
+      },
+      {
+        title: "V. The Empires Try to Come Back",
+        bullets: [
+          "In 1945 about **750 million** people, almost a third of the world, lived under colonial rule. The empires did not plan to let them all go. The Dutch sent soldiers back to Indonesia. The French went back to Vietnam and were at war there by the end of 1946.",
+          "In **October 1945** delegates from Africa and the Caribbean met in Manchester, England, at the Fifth **Pan-African** Congress. \"We are determined to be free,\" they wrote.",
+          "This **anti-imperialist** feeling helped to break up empires. Between **1946 and 1949** the Philippines, India, Pakistan, Burma, Ceylon and Indonesia became independent. This is **decolonization**.",
+          "It had only begun. In 1950 almost all of Africa was still ruled from Europe."
+        ],
+        image: {
+          title: "Indian soldiers in Burma, 1944",
+          caption: "Soldiers of the Indian Army in Burma, 1944. Men like these went home to a country that was still a colony. British official photograph. Public domain.",
+          url: "../assets/images/commons/indian-troops-in-burma-1944-160f31.jpg",
+          sourceUrl: "https://commons.wikimedia.org/wiki/File:INDIAN_TROOPS_IN_BURMA%2C_1944.jpg"
+        }
+      },
+      {
+        title: "VI. Two Days in February",
+        bullets: [
+          "On **20 February 1947** the British government told Parliament that it would hand over power in India by June 1948 at the latest.",
+          "The **next day** a British diplomat in Washington handed over two notes. Britain had been paying to support Greece and Turkey, partly to keep out Soviet influence. It could not go on. Would the United States take over?",
+          "On **12 March** President Harry Truman asked Congress for the money. One power was stepping back, and another was stepping in.",
+          "The two superpowers had been partners because they shared an enemy. The United States had not even recognized the Soviet government until **1933**. At **Yalta** in February 1945 they promised freed Europe the right to choose its own governments. In Eastern Europe, where the Soviet army stood, the promise was not kept."
+        ],
+        image: {
+          title: "East meets West, April 1945",
+          caption: "An American officer, William Robertson, and a Soviet officer, Alexander Silvashko, near Torgau, Germany. The photograph was posed soon after their armies met on 25 April 1945. Photograph by William E. Poulson, US Army. Public domain.",
+          url: "../assets/images/commons/elbeday1945-nara-ww2-121-531bc7.jpg",
+          sourceUrl: "https://commons.wikimedia.org/wiki/File:ElbeDay1945_(NARA_ww2-121).jpg"
+        }
+      },
+      {
+        title: "VII. Zoom Out",
+        bullets: [
+          "**What kept going:** the hope for self-government, the empires' wish to stay, and the distrust between the two allies.",
+          "**What changed:** who had the power, and who was willing to wait.",
+          "**From list to context:** a list says what else was happening. Context says how it shaped the event.",
+          "Two strong allies were left, and nobody between them was strong enough to keep the peace. **What did they disagree about?** That is Topic 8.2."
+        ],
+        image: {
+          title: "Yalta, February 1945",
+          caption: "Winston Churchill, Franklin Roosevelt and Joseph Stalin at Yalta, February 1945. US government photograph. Public domain.",
           url: "../assets/images/commons/yalta-conference-churchill-roosevelt-stalin-b-w-ac0276.jpg",
-          sourceUrl: "https://commons.wikimedia.org/wiki/File:Yalta_Conference_%28Churchill%2C_Roosevelt%2C_Stalin%29_%28B%26W%29.jpg"
+          sourceUrl: "https://commons.wikimedia.org/wiki/File:Yalta_Conference_(Churchill%2C_Roosevelt%2C_Stalin)_(B%26W).jpg"
         }
       }
     ]
   },
-
   map: {
-    title: "The World in 1945: Colonial Empires and Rising Superpowers",
-    url: "",
-    sourceUrl: "",
-    caption: "The global political order in 1945, colonial empires at their peak extent, with two new superpowers emerging.",
-    intro: "Use the map to identify where colonial empires still extended, and where the U.S. and Soviet Union held power. The map shows the world at a turning point: the old imperial order intact on the map, but already under pressure from exhaustion, nationalist movements, and superpower rivalry.",
-    prompt: "What does the map suggest about the tension between the old colonial order and the new superpower world? Identify two areas where you would predict major change in the next two decades.",
+    title: "Map: Who Had Left an Empire by 1950?",
+    url: "../assets/images/instructional-maps/topic-8-1.svg",
+    sourceUrl: "../assets/images/instructional-maps/topic-8-1.svg",
+    caption: "A BeHistorical instructional map: the two superpowers, the new states of 1946 to 1949, and the part of the world where colonial rule went on. Shaded regions are approximate, not borders.",
+    intro: "Three colors: the two countries that came out of the war far stronger than the rest, the places that became independent between 1946 and 1949, and the continent that was still mostly ruled from Europe in 1950.",
+    prompt: "Find the new states of 1946 to 1949. Which part of the world are they in? Then look at Africa. What does the map show changing, and what does it show staying the same? Finish with a prediction: why might both superpowers pay attention to the new states?",
     notes: [
-      "Britain and France still controlled vast colonial territories across Africa, Asia, and the Pacific in 1945.",
-      "The United States and Soviet Union controlled or influenced large parts of Europe, Asia, and the Pacific after WWII.",
-      "Nationalist independence movements were already organized in India, Southeast Asia, and parts of Africa.",
-      "The map reveals a world whose political structure was about to be fundamentally restructured."
+      "**Gold** marks the two superpowers. **Green** marks places that became independent from 1946 to 1949. **Purple** marks Africa, where almost every country was still a colony or under European control in 1950.",
+      "In 1950 the independent states of Africa were Ethiopia, Liberia, Egypt and South Africa. In South Africa a white minority ruled.",
+      "Hanoi is marked because Vietnam declared its independence in 1945, but in 1950 France was still fighting to keep it.",
+      "Not every colony or new state is shaded. Britain, France, the Netherlands, Belgium, Portugal and Spain all still held colonies in 1950."
     ]
   },
-
   deepReading: {
-    title: "The World the War Left",
-    desc: "A textbook-depth companion that puts the two halves of this unit together, since European empires ran out of money and will at the same moment two powers with incompatible systems were left facing each other. Optional, and useful when a checkpoint asks how the Cold War and decolonization are connected.",
+    title: "Who Was the Sentence For?",
+    desc: "A longer companion to the First & 10. Read the list that was ignored in 1919 and the declaration of 1945, follow one sentence from a warship to Africa, open Britain's account book, see what two winners gained and lost, sit in on a meeting in Manchester, and read the notes that arrived in Washington on a Friday. Optional, for students who want to know more.",
     url: "deep-reading-topic-8-1-cold-war-stage.html"
   },
-
   first10: {
-    title: "First & 10: Setting the Stage",
-    embedUrl: "first-and-10-topic-8-1-cold-war-stage-capture.html?v=response-id-fix-v1"
+    title: "First & 10: One Day, Two Ceremonies",
+    note: "Read the First & 10, answer the three questions and rate your confidence, then return to the 8.1 lesson path."
   },
-
-  images: [
-    {
-      title: "League of Nations Mandate Map",
-      url: "../assets/images/commons/map-of-league-of-nations-mandate-002e87.png",
-      sourceUrl: "https://commons.wikimedia.org/wiki/File:Map_of_league_of_nations_mandate.png",
-      caption: "The League of Nations Mandate System divided Germany's former colonies among the victorious Allied powers, principally Britain and France.",
-      prompt: "How does this map challenge Wilson's promise of self-determination? What does it reveal about the difference between the rhetoric of 1918 and the reality of 1919?"
-    },
-    {
-      title: "Clement Attlee's Cabinet, 1945",
-      url: "../assets/images/commons/clement-attlee-e0746f.jpg",
-      sourceUrl: "https://commons.wikimedia.org/wiki/File:Clement_Attlee.jpg",
-      caption: "Britain's Labour government under Clement Attlee inherited a bankrupted empire in 1945 and faced simultaneous independence crises across Asia and the Middle East.",
-      prompt: "What does a government's financial situation reveal about its ability to maintain imperial commitments? How does treasury exhaustion act as an internal factor in imperial decline?"
-    },
-    {
-      title: "The Marshall Plan, 1948",
-      url: "../assets/images/commons/marshall-plan-d5371c.png",
-      sourceUrl: "https://commons.wikimedia.org/wiki/File:Marshall_Plan.png",
-      caption: "The Marshall Plan (1948) committed $13 billion in U.S. aid to rebuild Western Europe, and to anchor it within the American sphere of influence.",
-      prompt: "Is the Marshall Plan better evidence of American generosity or American strategic interest? Can it be both?"
-    }
-  ],
-
+  images: [],
   evidenceLab: {
-    title: "Evidence Lab: Reading the Post-War World Through Evidence",
-    task: "Choose one image and explain what it reveals about the conditions that produced the Cold War, decolonization, or both after 1945.",
-    prompt: "This image shows... It is evidence of [choose: unfulfilled self-determination / imperial exhaustion / superpower rivalry] because... It supports a claim about setting the stage for the Cold War or decolonization because..."
+    title: "Evidence Lab: Build and Test a Claim",
+    task: "Choose one card that shows a country or group getting stronger and one that shows an empire getting weaker. Name a detail in each.",
+    prompt: "My claim is... One card shows... The other card shows... What these cards cannot show is..."
   },
-
   primarySource: {
-    title: "Primary Source: The Atlantic Charter (1941)",
-    intro: "In August 1941, Franklin Roosevelt and Winston Churchill signed a joint declaration of Allied war aims, before the United States had officially entered the war. Point Three declared that 'all peoples' had the right to choose their own form of government. Colonial subjects across Asia and Africa read this statement carefully. Churchill later insisted it applied only to European nations under Nazi occupation, not to British colonies. The gap between the text and that interpretation became a weapon in the hands of independence movements.",
-    text: "Their countries seek no aggrandizement, territorial or other; They desire to see no territorial changes that do not accord with the freely expressed wishes of the peoples concerned; They respect the right of all peoples to choose the form of government under which they will live; and they wish to see sovereign rights and self-government restored to those who have been forcibly deprived of them.",
-    questions: [
-      "Which phrase in this document would colonial subjects in India, West Africa, or Southeast Asia find most relevant to their own situation, and why?",
-      "Churchill later argued this applied only to people under Nazi occupation. What does that contradiction reveal about how Allied leaders understood the term 'all peoples'?",
-      "How does this source help explain why anti-imperialist sentiment intensified after WWII rather than subsiding with Allied victory?"
-    ]
-  },
-
-  beSurreal: {
-    title: "BeSurreal: Five Weeks to Draw a Border",
-    desc: "Five weeks to partition a subcontinent, by someone who had never visited India.",
-    intro: "When Britain announced Indian independence in June 1947, the boundary commission was given just five weeks to divide the subcontinent.",
-    detail: "Cyril Radcliffe, an English barrister who had never visited India, drew the line separating India and Pakistan. He delivered his maps on August 17, 1947, two days after independence was declared. The new border cut through farms, villages, and railway lines. Within months, roughly 14 million people had crossed the boundary as refugees.",
-    text: "When Britain announced Indian independence in June 1947, the boundary commission that would divide the subcontinent into India and Pakistan was given just five weeks to draw a new national border through territories that had never been divided. Cyril Radcliffe, an English barrister who had never visited India, drew the line. He delivered his maps on August 17, 1947, two days after independence. Within months, an estimated 10–14 million people had crossed the boundary, making the Partition of India one of the largest forced migrations in human history.",
-    prompt: "What does it reveal about the nature of British power in 1947 that the empire which had governed India for nearly two centuries entrusted its partition to a lawyer who had never visited the country, with five weeks to finish the job?"
-  },
-
-  skillBuilder: {
-    label: "Contextualization practice",
-    title: "Place the Cold War in Its Historical Context",
-    intro: "Contextualization means explaining the broader historical setting that made an event or development possible. For the Cold War, that means connecting the rivalry to what came before: the unfulfilled promises of WWI self-determination, the exhaustion of European empires after WWII, and the technological and economic gains that made the U.S. and Soviet Union into superpowers. The Cold War did not emerge from nothing, it emerged from a specific historical context.",
-    steps: [
-      { label: "Before", text: "Wilson's Fourteen Points (1918) promised self-determination; the Mandate System (1919) instead extended British and French colonial control. Interwar nationalist movements were suppressed but not destroyed." },
-      { label: "During WWII", text: "Britain and France were economically devastated. The U.S. expanded its industrial and technological capacity. The Soviet Union industrialized rapidly and built the world's largest land army. Colonial subjects who fought for the Allies expected self-government as a reward." },
-      { label: "After 1945", text: "The old colonial powers were too exhausted to maintain their empires. The U.S. and USSR emerged with rival ideologies and global ambitions. The structural conditions for both decolonization and Cold War rivalry were in place simultaneously." }
+    title: "Primary Source: The Atlantic Charter, 1941",
+    intro: "Franklin Roosevelt and Winston Churchill met on warships off Newfoundland in August 1941. The United States was not yet in the war. They agreed on eight points about the world they wanted afterward. These are the first four. \"Aggrandizement\" means getting bigger or more powerful. \"Sovereign rights\" are a country's rights to rule itself. \"Endeavor\" means try. \"Vanquished\" means beaten.",
+    text: "The President of the United States of America and the Prime Minister, Mr. Churchill, representing His Majesty's Government in the United Kingdom, being met together, deem it right to make known certain common principles in the national policies of their respective countries on which they base their hopes for a better future for the world.<br><br>First, their countries seek no aggrandizement, territorial or other;<br><br>Second, they desire to see no territorial changes that do not accord with the freely expressed wishes of the peoples concerned;<br><br>Third, they respect the right of all peoples to choose the form of government under which they will live; and they wish to see sovereign rights and self government restored to those who have been forcibly deprived of them;<br><br>Fourth, they will endeavor, with due respect for their existing obligations, to further the enjoyment by all States, great or small, victor or vanquished, of access, on equal terms, to the trade and to the raw materials of the world which are needed for their economic prosperity;",
+    attribution: "The Atlantic Charter, 14 August 1941",
+    sourceLinks: [
+      {
+        label: "The full text at the Avalon Project, Yale Law School",
+        url: "https://avalon.law.yale.edu/wwii/atlantic.asp"
+      }
     ],
-    prompt: "Write two contextualization sentences that explain the broader historical setting that made the Cold War possible after 1945. Your sentences should connect at least one development from before WWII and at least one change that WWII produced."
+    questions: [
+      "Read the third point. Find the word \"restored.\" You can only restore something that was there before. How could a British leader use that word to say the promise was for Europe? How could someone in India or Nigeria answer him?",
+      "The Charter was written in the middle of a war. Why might two leaders make a promise about freedom at that moment? Who did they want to hear it?",
+      "Zoom out. How did the First World War and the peace of 1919 shape the way people in the colonies read this document?"
+    ]
   }
 };
