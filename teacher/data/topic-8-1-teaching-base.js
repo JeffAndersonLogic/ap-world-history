@@ -74,7 +74,7 @@ window.BEHISTORICAL_TEACHING = {
     ],
     should: [
       'Follow one sentence through the lesson: "the right of all peoples to choose the form of government under which they will live."',
-      'Keep continuity in view: the empires tried to come back, and almost all of Africa was still ruled from Europe in 1950.',
+      'Keep continuity in view: the empires tried to come back, and most of Africa was still ruled from Europe in 1950.',
       'Leave the disagreement between the two allies for 8.2.'
     ],
     could: [
@@ -151,7 +151,7 @@ window.BEHISTORICAL_TEACHING = {
       { myth: '"The winners all got stronger."', fix: 'Britain and France were on the winning side and came out weaker. The Soviet Union won at a terrible cost.' },
       { myth: '"Wilson promised the colonies freedom."', fix: 'He did not. People in the colonies hoped his words would reach them, and they were let down.' },
       { myth: '"Britain gave up its empire out of kindness," or "only because it was broke."', fix: 'Money mattered, and so did people in India and elsewhere who would not accept British rule.' },
-      { myth: '"The empires ended in 1945."', fix: 'The Dutch and the French sent soldiers back. In 1950 almost all of Africa was still ruled from Europe.' }
+      { myth: '"The empires ended in 1945."', fix: 'The Dutch and the French sent soldiers back. In 1950 most of Africa was still ruled from Europe.' }
     ]
   },
 
@@ -550,7 +550,7 @@ window.BEHISTORICAL_TEACHING = {
           { label: 'The cost', text: 'About **27 million** people dead. Thousands of towns and villages in ruins.' },
           { label: '1941', text: 'More than **1,500 factories** move east, away from the Germans.' },
           { label: '1945', text: 'More than **11 million** in uniform. The army holds Berlin, Warsaw and Budapest.' },
-          { label: '1949', key: true, text: 'It tests an **atomic bomb** of its own.' }
+          { label: '1949', key: true, text: 'It tests an **atomic bomb** of its own, begun during the war.' }
         ]
       },
       notes: {
@@ -653,7 +653,7 @@ window.BEHISTORICAL_TEACHING = {
     {
       phase: 'newstates', kind: 'timeline', eyebrow: 'V · The Empires Try to Come Back · New States', kc: HOPE,
       title: 'Empires begin to dissolve. New states take their place.',
-      footer: '**Decolonization** had only begun. In 1950 almost all of **Africa** was still ruled from Europe.',
+      footer: '**Decolonization** had only begun. In 1950 most of **Africa** was still ruled from Europe.',
       template: {
         range: [1945, 1950], tick: 1,
         events: [
@@ -698,7 +698,7 @@ window.BEHISTORICAL_TEACHING = {
           'Truman\'s speech also set out a policy. That is Topic 8.2. Use it here only for what it says about Britain.'
         ],
         ask: 'What does one power stepping back make possible for another?',
-        listenFor: 'It leaves a gap, and someone will fill it. Then add: new states are appearing, and they have not chosen a side. Why would that matter to two strong allies who do not trust each other? Do not write the full context sentence for them: the Skill Builder asks for it.'
+        listenFor: 'It leaves a gap, and someone will fill it. Then add: new states are appearing, and most have not chosen a side. Why would that matter to two strong allies who do not trust each other? Do not write the full context sentence for them: the Skill Builder asks for it.'
       }
     },
     {

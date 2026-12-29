@@ -160,7 +160,7 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "**Economic gains.** No city on the American mainland was bombed. By one historian's estimate the American economy grew by about **70 percent** from 1939 to 1945.",
           "**Technological gains.** The war paid for better radar, huge amounts of penicillin, early computers and the **atomic bomb**. In August 1945 only the United States had it.",
-          "**The Soviet Union** paid more than anyone: about **27 million** dead, and thousands of towns and villages in ruins. But it had moved more than **1,500 factories**, most of them large, to the east and built a giant arms industry. It had more than 11 million people in uniform. In 1949 it tested its own atomic bomb.",
+          "**The Soviet Union** paid more than anyone: about **27 million** dead, and thousands of towns and villages in ruins. But it had moved more than **1,500 factories**, most of them large, to the east and built a giant arms industry. It had more than 11 million people in uniform. In 1949 it tested its own atomic bomb, from a program it had begun during the war.",
           "Before the war there were several great powers. Now two **superpowers** stood far above the rest. That is a shift in the **balance of power**, the way strength is shared out among countries."
         ],
         image: {
@@ -176,7 +176,7 @@ window.BEHISTORICAL_LESSON = {
           "In 1945 about **750 million** people, almost a third of the world, lived under colonial rule. The empires did not plan to let them all go. The Dutch sent soldiers back to Indonesia. The French went back to Vietnam and were at war there by the end of 1946.",
           "In **October 1945** delegates from Africa and the Caribbean met in Manchester, England, at the Fifth **Pan-African** Congress. \"We are determined to be free,\" they wrote.",
           "This **anti-imperialist** feeling helped to break up empires. In India people organized, went on strike and refused orders until ruling them cost more than a weakened Britain could pay. Indonesians fought for four years. Between **1946 and 1949** the Philippines, India, Pakistan, Burma, Ceylon and Indonesia became independent. This is **decolonization**.",
-          "It had only begun. In 1950 almost all of Africa was still ruled from Europe."
+          "It had only begun. In 1950 most of Africa was still ruled from Europe."
         ],
         image: {
           title: "Indian soldiers in Burma, 1944",
@@ -206,7 +206,7 @@ window.BEHISTORICAL_LESSON = {
           "**What kept going:** the hope for self-government, the empires' wish to stay, and the distrust between the two allies.",
           "**What changed:** who had the power, and who was willing to wait.",
           "**From list to context:** a list says what else was happening. Context says how it shaped the event.",
-          "Two strong allies were left, and they did not trust each other. New states were appearing that had not chosen a side. **What did they disagree about?** That is Topic 8.2."
+          "Two strong allies were left, and they did not trust each other. New states were appearing, and most had not chosen a side. **What did they disagree about?** That is Topic 8.2."
         ],
         image: {
           title: "Yalta, February 1945",

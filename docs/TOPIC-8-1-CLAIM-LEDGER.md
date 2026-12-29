@@ -52,6 +52,7 @@ NARROWED, REMOVED or NEEDS JEFF; OPEN means not yet checked, and no OPEN row may
 | 44 | Harrison's figures for six economies | Evidence Lab, Skill Builder | *The Economics of World War II* (1998), Table 1-3, in the author's corrected online version | VERIFIED |
 | 45 | Picture: Singapore surrender table, by a Japanese official photographer | Evidence Lab | Commons (Imperial War Museums HU 2770) | NARROWED |
 | 55 | The date for Philippine independence was set by a US law of 1934 | First & 10, deck, model answers | Tydings-McDuffie Act, 24 March 1934: ten-year transition | VERIFIED |
+| 56 | The Soviet atomic bomb program began during the war, in 1943 | First & 10, lecture IV, deck, deep reading, Checkpoint 1 | Atomic Heritage Foundation: "In February 1943, the Soviets began their own program"; first test 29 August 1949 | VERIFIED |
 | 46 | Picture: medals ceremony, Berlin, 12 July 1945 | Deck, Evidence Lab | Commons, Imperial War Museums BU 8922, Capt. E. G. Malindine | VERIFIED |
 | 47 | Factories in London, the south-east, the Midlands and the north-west lost electricity from 10 February 1947 | BeInTheRoom, deep reading | Hansard, 10 February 1947 | VERIFIED |
 | 48 | Royal Indian Navy rising, February 1946, thousands of sailors, Bombay and other ports | BeInTheRoom | Several accounts, from 10,000 to over 20,000, so pages say "thousands" | NARROWED |
@@ -159,6 +160,6 @@ NARROWED, REMOVED or NEEDS JEFF; OPEN means not yet checked, and no OPEN row may
 
 | # | Finding | Disposition |
 |---|---|---|
-| U1 | "They had not chosen a side" covers every new state; the Philippines gave the United States military bases in March 1947 | PENDING |
-| U2 | Checkpoint 1 counts the Soviet bomb of 1949 without saying that the program began during the war | PENDING |
-| U3 | "Almost all of Africa" ruled from Europe in 1950 is too strong by population: about a quarter of Africans lived in independent states | PENDING |
+| U1 | "They had not chosen a side" covers every new state; the Philippines gave the United States military bases in March 1947 | FIXED: "most of them" |
+| U2 | Checkpoint 1 counts the Soviet bomb of 1949 without saying that the program began during the war | FIXED: the reading, lecture IV, the slide, the deep reading, the prompt and the model answer now give the wartime start |
+| U3 | "Almost all of Africa" ruled from Europe in 1950 is too strong by population: about a quarter of Africans lived in independent states | FIXED: "most of Africa" on every surface |

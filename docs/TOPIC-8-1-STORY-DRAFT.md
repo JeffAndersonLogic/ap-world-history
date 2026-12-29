@@ -136,7 +136,7 @@ refusal to live under someone else's empire is called **anti-imperialist sentime
 Philippines, India, Pakistan, Burma, Ceylon and Indonesia all became independent. The empires were starting to
 dissolve, and new states were taking their place. The ending of colonial rule is called **decolonization**.
 
-It was a start, not an ending. In 1950 almost all of Africa was still ruled from Europe. (Topic 8.5 tells how
+It was a start, not an ending. In 1950 most of Africa was still ruled from Europe. (Topic 8.5 tells how
 that changed.)
 
 **VI. Two days in February 1947.** Now watch the two stories meet. On Thursday 20 February 1947, the British

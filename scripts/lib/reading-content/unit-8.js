@@ -142,7 +142,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "The Soviet Union's victory looked different. About 27 million of its people were dead, and thousands of its towns and villages were in ruins. Its economy as a whole was no bigger than before the war. But in 1941 it had moved more than 1,500 factories, most of them large, to the east, out of Germany's reach, and built a giant arms industry there. In 1945 it had more than 11 million people in uniform, and its army held Berlin, Warsaw and Budapest. In 1949 it tested an atomic bomb of its own."
+            "html": "The Soviet Union's victory looked different. About 27 million of its people were dead, and thousands of its towns and villages were in ruins. Its economy as a whole was no bigger than before the war. But in 1941 it had moved more than 1,500 factories, most of them large, to the east, out of Germany's reach, and built a giant arms industry there. In 1945 it had more than 11 million people in uniform, and its army held Berlin, Warsaw and Budapest. In 1949 it tested an atomic bomb of its own, from a program it had begun during the war."
           },
           {
             "type": "p",
@@ -169,7 +169,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "Between 1946 and 1949 the Philippines, India, Pakistan, Burma, Ceylon and Indonesia all became independent. The United States had set the date for the Philippines back in 1934. In India people organized, went on strike and refused orders until ruling them cost more than a weakened Britain could pay. Indonesians fought for four years before the Dutch gave way. Empires had begun to dissolve, and new states were taking their place. This is called <span class=\"kt\">decolonization</span>. It had only begun. In 1950 almost all of Africa was still ruled from Europe."
+            "html": "Between 1946 and 1949 the Philippines, India, Pakistan, Burma, Ceylon and Indonesia all became independent. The United States had set the date for the Philippines back in 1934. In India people organized, went on strike and refused orders until ruling them cost more than a weakened Britain could pay. Indonesians fought for four years before the Dutch gave way. Empires had begun to dissolve, and new states were taking their place. This is called <span class=\"kt\">decolonization</span>. It had only begun. In 1950 most of Africa was still ruled from Europe."
           }
         ],
         "callout": {
@@ -196,7 +196,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "So this was the world in which the Cold War began. The old empires were weaker, two allies were stronger than anyone else, and people in the colonies were done waiting. New states were appearing, and they had not chosen a side. What did the two allies disagree about? That is Topic 8.2."
+            "html": "So this was the world in which the Cold War began. The old empires were weaker, two allies were stronger than anyone else, and people in the colonies were done waiting. New states were appearing, and most of them had not chosen a side. What did the two allies disagree about? That is Topic 8.2."
           }
         ],
         "callout": {
@@ -205,7 +205,7 @@ module.exports = {
         }
       }
     ],
-    "takeaway": "The <strong>context</strong> of the Cold War is a world in which the Second World War had moved the power. The <strong>old empires</strong> came out weaker in money, soldiers and reputation. <strong>Two allies</strong> came out on top: the United States with a huge economy and new technology, and the Soviet Union with a huge army and terrible losses. People in the <strong>colonies</strong>, let down after the First World War, now insisted on governing themselves, and between 1946 and 1949 new states appeared. Some things kept going: empires tried to come back, almost all of Africa was still ruled from Europe in 1950, and the two allies had never fully trusted each other.",
+    "takeaway": "The <strong>context</strong> of the Cold War is a world in which the Second World War had moved the power. The <strong>old empires</strong> came out weaker in money, soldiers and reputation. <strong>Two allies</strong> came out on top: the United States with a huge economy and new technology, and the Soviet Union with a huge army and terrible losses. People in the <strong>colonies</strong>, let down after the First World War, now insisted on governing themselves, and between 1946 and 1949 new states appeared. Some things kept going: empires tried to come back, most of Africa was still ruled from Europe in 1950, and the two allies had never fully trusted each other.",
     "checkBadge": "Check Your Thinking",
     "checkTitle": "Three Questions, One Bigger Picture",
     "questions": [
