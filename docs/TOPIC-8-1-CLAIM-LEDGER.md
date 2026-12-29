@@ -139,3 +139,17 @@ NARROWED, REMOVED or NEEDS JEFF; OPEN means not yet checked, and no OPEN row may
 | S8 | Slide 18: "Four of them" never named | FIXED |
 | S9 | Evidence Lab: the Singapore picture description says all British officers have their backs to the camera | FIXED |
 | S10 | Slide 2 notes say 7.1 returns in section VI; deep reading 01, "It asks" is unclear | FIXED, both |
+
+### Pass 3, 2026-12-29: history, sources and pictures (9 findings)
+
+| # | Finding | Disposition |
+|---|---|---|
+| T1 | Slide 12: notes point at people outside the crop (same as S4); slide 24 description names a sign the crop cuts off | PENDING |
+| T2 | The strikes-and-money sentence is applied to all six new states; the Philippines left on a date set by a 1934 US law, and Ceylon by negotiation | PENDING |
+| T3 | Model answer: "their rulers' own words" is supported with the American declaration; France ruled Vietnam | PENDING |
+| T4 | Evidence Lab: "printed in a Japanese wartime picture magazine" is not on the Commons page | PENDING |
+| T5 | Deep reading 01: the French declaration was written in 1789; the 1945 text dates it 1791 | PENDING |
+| T6 | Yalta: "in Eastern Europe" the promise was not kept; Hungary held a largely free election in November 1945. The deep reading already says "much of" | PENDING |
+| T7 | BeSurreal: rationing began on 21 July, was announced earlier, and 15 ounces was for manual workers in general | PENDING |
+| T8 | Credits: the second Hanoi photograph has unclear rights; the aircraft worker's photographer, Alfred T. Palmer, is not named | PENDING |
+| T9 | Slide 9: Roosevelt covered (same as S7) | PENDING |
