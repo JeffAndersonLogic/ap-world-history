@@ -1,0 +1,161 @@
+# Unit 8 Story Map: Cold War and Decolonization
+
+**CED source: `scripts/lib/ced-source/unit-8.js`**, the College Board's own wording for Unit 8,
+transcribed 2026-12-08 from the Fall 2026 CED, Course Framework V.1, pp. 139 to 153. Where this map
+and that file disagree, the file is right and this map is corrected. The named examples are the CED's
+*illustrative* examples, which the CED says are optional; the required content is each topic's Key
+Concept sentences.
+
+**Status: Drafted 2026-12-29, before the first Unit 8 topic build (8.1), because the build-topic skill
+requires a unit map before a unit's first story and Unit 8 had none.** Under Jeff's standing rule of
+2026-10-12, the parts the 8.1 build depends on (the unit spine, the 8.1 section, the splits between 8.1
+and 8.2, 8.3, 8.5 and 8.6, and the hand-off) go through the 8.1 independent reviewer loop. **The 8.2 to
+8.9 sections are proposals for Jeff.** Each topic build starts from this page; if Jeff changes a topic
+section, that build follows his change.
+
+Drafted from the CED source file, `docs/UNIT-8-DEEP-AUDIT.md` (kept where it agrees with the CED), the
+existing Unit 8 lesson data, and the Unit 7 map's hand-off. Unit 8 has no class days yet. The dates in
+the Spring 2027 calendar in AndersonLogic-OS are a draft.
+
+## The unit at a glance (CED pp. 141 and 142)
+
+| Topic | Reasoning process | Suggested skill |
+|---|---|---|
+| 8.1 Setting the Stage for the Cold War and Decolonization | Continuity and Change | 4.B Contextualization (explain the broader context) |
+| 8.2 The Cold War | Causation | 2.B Sourcing and Situation (explain point of view, purpose, situation, audience) |
+| 8.3 Effects of the Cold War | Comparison | 5.B Making Connections (relate two developments) |
+| 8.4 Spread of Communism After 1900 | Causation | 2.C Sourcing and Situation (significance of point of view, purpose, situation, audience) |
+| 8.5 Decolonization After 1900 | Comparison | 5.B Making Connections |
+| 8.6 Newly Independent States | Continuity and Change | 3.D Claims and Evidence in Sources (support, modify or refute an argument) |
+| 8.7 Global Resistance to Established Power Structures After 1900 | Causation | 2.B Sourcing and Situation |
+| 8.8 End of the Cold War | Causation | 1.B Developments and Processes (explain a process) |
+| 8.9 Causation in the Age of the Cold War and Decolonization | Causation | 6.D Argumentation (corroborate, qualify or modify an argument) |
+
+Three topics are easy to get wrong by habit. **8.1 is Continuity and Change**, not a list of causes of the
+Cold War. **8.3 and 8.5 are Comparison.** 8.9 is Causation, but its objective asks for an *extent*: how
+similar the effects were in two hemispheres.
+
+## The unit in one sentence
+
+**After 1945 two things happened at once: two superpowers fought a worldwide struggle without fighting each
+other directly, and hundreds of millions of people in colonies won states of their own. Each story kept
+changing the other, until one superpower collapsed.**
+
+The wall version: **Two powers faced off. Empires fell. Each story changed the other.**
+
+Why this spine: the CED's unit title joins the two, and its review Key Concepts on p. 153 carry both.
+KC-6.2.II is the end of empires. KC-6.2.IV.C is the Cold War, which "extended beyond its basic ideological
+origins to have profound effects on economic, political, social, and cultural aspects of global events."
+
+## How it connects to what comes before and after
+
+- **From Unit 7 (bridge in, for 8.1's BeReady):** 7.5 ends in 1939 with most colonies still colonies. 7.9
+  closes by asking which causes of conflict would still be there after 1945, with the two strongest allies
+  left standing.
+- **From 7.1:** KC-6.2.I says that "both land-based and maritime empires gave way to new states by the
+  century's end." 7.1 taught the land-based half. Unit 8 teaches the maritime half.
+- **Inside the unit:** 8.1 sets the stage for both strands. 8.2 to 8.4 follow the Cold War, 8.5 and 8.6 the
+  end of empires, 8.7 the people who challenged power, 8.8 the end of the Cold War, 8.9 the argument.
+- **Into Unit 9:** new states, new institutions and one remaining superpower are where globalization starts.
+
+## Topic by topic
+
+### 8.1 Setting the Stage for the Cold War and Decolonization
+
+- **Story spine (drafted 2026-12-29, `docs/TOPIC-8-1-STORY-DRAFT.md`):** The Second World War moved the
+  power. The old empires came out weaker, two allies came out stronger than anyone else, and people in the
+  colonies, let down after the first war, were not willing to wait again. That is the world in which the
+  Cold War began. (Wall version: The war moved the power. Old empires: weaker. Two allies: stronger.
+  Colonized people: done waiting.)
+- **Reasoning move:** Continuity and Change (pp. 141 and 142), answering LO A. Suggested skill 4.B, taught
+  as zooming out: what was already going on, what the war changed, and what that made possible.
+- **This topic owns:** KC-6.2.II (hopes unmet after the first war, anti-imperialist feeling after the
+  second, empires dissolving and states restructured) and KC-6.2.IV.C.i (the victors' technological and
+  economic gains shift the balance of power).
+- **Bridge only:** what the two superpowers believed, the Truman Doctrine, the Marshall Plan and the
+  Non-Aligned Movement (8.2); NATO, the Warsaw Pact, nuclear weapons after 1945 and proxy wars (8.3);
+  China (8.4); how each colony won independence, and Nkrumah and Ghana (8.5); the Partition of India,
+  Palestine and Israel (8.6). India, Indonesia, Vietnam and the Philippines appear as evidence that the
+  change had begun, never as case studies (the deep audit's rule).
+- **Hands to 8.2:** "Two strong allies, and nobody between them strong enough to keep the peace. What did
+  they disagree about?"
+
+### 8.2 The Cold War
+
+- **Story spine (proposal):** two victors with rival ideas about how people should live turned a shift in
+  power into a worldwide struggle, and many new states looked for a way to join neither.
+- **Reasoning move:** Causation (pp. 141 and 142), answering LO B. Suggested skill 2.B.
+- **This topic owns:** KC-6.2.IV.C.ii and KC-6.2.V.B, with the Non-Aligned Movement.
+- **Bridge only:** alliances, the arms race and proxy wars (8.3). The deep audit asks for less of them here.
+
+### 8.3 Effects of the Cold War
+
+- **Story spine (proposal):** the superpowers used the same tools to keep influence (alliances, nuclear
+  weapons, other people's wars) and used them differently.
+- **Reasoning move:** Comparison (pp. 141 and 142), answering LO C. Suggested skill 5.B.
+- **This topic owns:** KC-6.2.IV.D.
+
+### 8.4 Spread of Communism After 1900
+
+- **Story spine (proposal):** in China, invasion and civil war brought communists to power, and the state's
+  control of the economy cost millions of lives; elsewhere, movements to share out land took several forms.
+- **Reasoning move:** Causation (pp. 141 and 142), answering LOs D and E. Suggested skill 2.C.
+- **This topic owns:** KC-6.2.I.i, KC-6.3.I.A.ii and KC-6.2.II.D.i.
+
+### 8.5 Decolonization After 1900
+
+- **Story spine (proposal):** colonies left empires by two main roads, talks and war, and some groups wanted
+  borders the new states did not give them.
+- **Reasoning move:** Comparison (pp. 141 and 142), answering LO F. Suggested skill 5.B.
+- **This topic owns:** KC-6.2.II.A, KC-6.2.I.C and KC-6.2.II.B, with the leaders and parties.
+
+### 8.6 Newly Independent States
+
+- **Story spine (proposal):** new borders made new states, and some moved or divided millions of people;
+  governments took charge of development, and ties to the old rulers did not simply end.
+- **Reasoning move:** Continuity and Change (pp. 141 and 142), answering LOs G and H. Suggested skill 3.D.
+- **This topic owns:** KC-6.2.III.A.i, KC-6.2.III.A.ii, KC-6.3.I.C and KC-6.2.III.B, with the Partition of
+  India and the creation of Israel.
+
+### 8.7 Global Resistance to Established Power Structures After 1900
+
+- **Story spine (proposal):** some people answered a violent century with nonviolence, some governments with
+  more force, and some movements by attacking civilians.
+- **Reasoning move:** Causation (pp. 141 and 142), answering LO I. Suggested skill 2.B.
+- **This topic owns:** KC-6.2.V, KC-6.2.V.A, KC-6.2.V.C and KC-6.2.V.D.
+
+### 8.8 End of the Cold War
+
+- **Story spine (proposal):** pressure from outside, a failed war in Afghanistan, and weakness and anger at
+  home came together, and the Soviet Union ended.
+- **Reasoning move:** Causation (pp. 141 and 142), answering LO J. Suggested skill 1.B.
+- **This topic owns:** KC-6.2.IV.E. The deep audit's repair stands: American spending is one cause under
+  debate, never the settled reason.
+
+### 8.9 Causation in the Age of the Cold War and Decolonization
+
+- **Story spine (proposal):** how similar were the effects of the Cold War in the Eastern and Western
+  Hemispheres, argued with Unit 8's evidence.
+- **Reasoning move:** Causation (pp. 141 and 142), answering LO K. Suggested skill 6.D.
+- **This topic owns:** the review Key Concepts (KC-6.2, KC-6.2.II, KC-6.2.IV.C, KC-6.3, KC-6.3.I). A capstone
+  has no BeInTheRoom (Jeff, 2026-11-11).
+
+## Where the truth lives for each module
+
+The same as Units 5 to 7: targets, criteria, map, lecture cards and the deep-reading card in
+`assets/data/lesson-8-N-<slug>.js`; checkpoints, Skill Builder, Evidence Lab, BeSurreal, the BeInTheRoom
+link and `classPresentation` in `assets/data/lesson-8-N-renderer-config.js`; the First & 10 in
+`scripts/lib/reading-content/unit-8.js` (one file for all nine topics); deep readings in
+`scripts/lib/deep-reading-content/topic-8-N.js`. Unit 8's BeInTheRoom pages are separate files in
+`beintheroom/unit-8/`, with no generator.
+
+## Conflicts found while drafting (the constraint check)
+
+1. **8.1 teaches three other topics' material**: the Marshall Plan, NATO and the Warsaw Pact (8.2, 8.3),
+   Ghana in 1957 (8.5) and the Partition of India (8.6). **Fixed in the 8.1 build.**
+2. **8.1 is taught as causation** in its First & 10, where the CED gives Continuity and Change.
+   **Fixed in the 8.1 build.**
+3. **8.2's second target names alliances, the arms race and proxy wars**, which the CED gives to 8.3. Left
+   for the 8.2 build.
+4. **Seven Commons filenames in Unit 8 lessons and templates do not exist** (found in the 7.8 audit). Each
+   topic's build replaces its own.
