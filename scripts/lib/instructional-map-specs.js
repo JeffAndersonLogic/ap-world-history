@@ -1893,7 +1893,7 @@ module.exports = [
       { kind: 'area', tone: 'sage', text: 'Independent, 1946 to 1949' },
       { kind: 'area', tone: 'plum', text: 'Still mostly under European rule in 1950' }
     ],
-    note: 'BeHistorical instructional map. Shading is approximate, not borders. Independent states in Africa in 1950: Ethiopia, Liberia, Egypt and South Africa, where a white minority ruled. Not every colony or new state is shaded: Transjordan (1946), for example, is not.'
+    note: 'BeHistorical instructional map. Shading is approximate. Independent in Africa in 1950: Ethiopia, Liberia, Egypt, and South Africa (under white minority rule). Not every colony or new state is shaded (one example: Transjordan, 1946).'
   },
   {
     id: 'topic-8-5',
