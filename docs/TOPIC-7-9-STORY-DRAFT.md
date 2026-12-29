@@ -154,7 +154,7 @@ used. That is why the railway car came back.
   because it built pressure before both wars, but it became world war only when governments chose to fight for
   what they wanted."
 
-The new claim is smaller and stronger. It no longer says "most": this evidence shows only that empire beats one rival, the weak
+The new claim is smaller and stronger. It no longer says "most": this evidence supports only a smaller claim, that empire mattered more than the weak
 peace, which came too late to cause the first war. Other claims can win. A student can argue for
 governments that chose war, for nationalism, or for the broken old orders. What makes an answer good is the test it passed.
 

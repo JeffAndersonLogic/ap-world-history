@@ -33,7 +33,7 @@ window.BEHISTORICAL_TEACHING = {
     subtitle: 'Give every cause a job. Then test it: First war? Second war? Take it away?',
     essentialQuestion: 'Which causes of global conflict after 1900 mattered most, and how do you prove it?',
     apFocus: 'Causation, with Argumentation 6.D',
-    endTarget: 'Students can say what job each cause did in bringing on the two world wars (built the pressure, opened the door, chose war, made the war bigger), test each cause (did it help start the first war or make it bigger, did it do that in the second, what might change without it), and argue which cause mattered most, then corroborate, qualify or modify that claim with evidence that agrees and evidence that argues back.'
+    endTarget: 'Students can say what job each cause did in bringing on the two world wars (built the pressure, opened the door, chose war, made the war bigger), test each cause (did it help start the first war or make it bigger, did it do that in the second, what might change without it), and argue that one cause mattered more than another, then corroborate, qualify or modify that claim with evidence that agrees and evidence that argues back.'
   },
 
   priorities: {
@@ -150,13 +150,13 @@ window.BEHISTORICAL_TEACHING = {
     { id: 'board2', label: 'Board: Rows 2, 3', range: '37-38', minutes: 1, teacher: 'Check rows 2 and 3, first war only.', students: 'Leave the second war column open.', slide: 16 },
     { id: 'both', label: 'Which Were There Twice?', range: '38-40', minutes: 2, teacher: 'Sort the causes.', students: 'Say which circle first.', slide: 17 },
     { id: 'door', label: 'The Door in Germany', range: '40-42', minutes: 2, teacher: 'Treaty, crash, votes. A real photograph.', students: 'What did 1928 look like?', slide: 18 },
-    { id: 'force', label: 'Only by Force', range: '42-44', minutes: 2, teacher: 'Hitler in private, 1937, and "especially".', students: 'Name the job.', slide: 19 },
+    { id: 'force', label: 'Only by Force', range: '42-44', minutes: 2, teacher: 'Hitler in private, 1937, and "especially".', students: 'Find the words that show force was needed.', slide: 19 },
     { id: 'board3', label: 'Board: Rows 4, 5', range: '44-45', minutes: 1, teacher: 'Check rows 4 and 5.', students: 'Fix their own rows.', slide: 20 },
     { id: 'advances', label: 'The Same Years', range: '45-46', minutes: 1, teacher: 'Discoveries to scale.', students: 'Which ones saved lives?', slide: 21 },
     { id: 'ammonia', label: 'Bread and Bombs', range: '46-48', minutes: 2, teacher: 'One discovery, two uses.', students: 'What job did it do?', slide: 22 },
-    { id: 'loop', label: 'Causes on Causes', range: '48-50', minutes: 2, teacher: 'Go around the ring.', students: 'Say one arrow with "because".', slide: 23 },
+    { id: 'loop', label: 'Causes on Causes', range: '48-50', minutes: 2, teacher: 'Go along the chain.', students: 'Say one arrow with "because".', slide: 23 },
     { id: 'remove', label: 'Take One Away', range: '50-52', minutes: 2, teacher: 'Four causes, four maybes.', students: 'Disagree with one card.', slide: 24 },
-    { id: 'redline', label: 'The Redline', range: '52-55', minutes: 3, teacher: 'Model 6.D: corroborate, qualify, modify.', students: 'Why is the longer claim stronger?', slide: 25 },
+    { id: 'redline', label: 'The Redline', range: '52-55', minutes: 3, teacher: 'Model 6.D: corroborate, qualify, modify.', students: 'Why is the smaller claim stronger?', slide: 25 },
     { id: 'frame', label: 'Sentence Frame', range: '55-56', minutes: 1, teacher: 'More than, because, although.', students: 'Start their own sentence.', slide: 26 },
     { id: 'retell', label: 'The Cause Board', range: '56-60', minutes: 4, teacher: 'Hide it; rebuild it. Correct the myths here.', students: 'Rebuild six rows from memory.', slide: 27 },
     { id: 'worktime', label: 'Work Time', range: '60-88', minutes: 28, teacher: 'Modules 05, 06, 07 and 10, in that order.', students: 'Skill Builder, Checkpoint 1, Evidence Lab, Checkpoint 2.', slide: 28 },
@@ -284,7 +284,7 @@ window.BEHISTORICAL_TEACHING = {
       footer: '**Relative significance**: how much one cause mattered compared with the others.',
       template: { voices: [
         { name: 'First war?', label: 'Ask', priority: 'Did it help **start** the war, or make it **bigger**?', responseLabel: 'You need', response: 'Evidence with a **date**. If it helped start the war, the date is before the fighting began in **1914**' },
-        { name: 'Second war?', label: 'Ask', priority: 'Did it help **start** the war, or make it **bigger**?', responseLabel: 'You need', response: 'Evidence with a **date**. Fighting began in **1937** in China and **1939** in Europe' },
+        { name: 'Second war?', label: 'Ask', priority: 'Did it help **start** the war, or make it **bigger**?', responseLabel: 'You need', response: 'Evidence with a **date**. Full-scale war began in **1937** in China and **1939** in Europe' },
         { name: 'Take it away?', label: 'Ask', priority: 'What might have changed without it?', responseLabel: 'You need', response: 'A reason, and the word **might** or **probably**' }
       ] },
       notes: { minutes: 1,
@@ -531,12 +531,12 @@ window.BEHISTORICAL_TEACHING = {
       title: 'The causes worked on each other.',
       footer: 'The first war made causes of the second. After 1945, **overseas empires** cracked next.',
       template: { steps: [
-        { tag: 'Before 1914', label: 'Old orders crack', text: 'China and the Balkans' },
+        { tag: 'Before 1914', label: 'Old orders crack', text: 'The Ottomans lose the Balkans' },
         { tag: '1914 to 1918', label: 'The first war', text: 'Breaks the Russian, Ottoman and other empires' },
         { tag: '1919 to 1932', label: 'An angry peace', text: 'A hated treaty, then the Depression', key: true },
         { tag: '1931 to 1939', label: 'Leaders choose war', text: 'Manchuria, Ethiopia, China, Poland' },
         { tag: '1939 to 1945', label: 'The second war', text: 'Leaves Britain and France too weak to hold their empires' }
-      ], links: ['so', 'then', 'so', 'then'] },
+      ], links: ['so', 'then', 'then', 'so'] },
       notes: { minutes: 2,
         keys: ['KC-6.2: unprecedented worldwide conflicts', 'Go along the chain once', 'First war makes causes of the second', 'Manchuria: army officers chose', 'After 1945: overseas empires', 'That is why the car came back'],
         land: ['KC-6.2 says that peoples and states challenged the existing order in varying ways, leading to unprecedented worldwide conflicts. The chain shows that the challenges fed one another.',
@@ -662,8 +662,8 @@ window.BEHISTORICAL_TEACHING = {
   const full = [
     { name: 'Old orders breaking', cells: ['==Opened the door==', 'Yes: the ==Balkans==', 'Yes: China, ==Manchuria==', 'Fewer openings, ==maybe==. Mexico: not enough alone'] },
     { name: 'Competition for empire', cells: ['==Built the pressure==', 'Yes: ==Morocco==', 'Yes: ==Manchuria, Ethiopia==, land in the east', 'Less to fight over, ==probably=='] },
-    { name: 'Nationalism, alliances', cells: ['Built the pressure; ==made it bigger==', 'Yes: ==Serbia==; Germany\'s promise', 'Yes: ==more extreme==; a promise to defend ==Poland==', '1914 ==might== stay a Balkan war'] },
-    { name: 'Weak peace, hard times', cells: ['==Opened the door==', '==No==: they came after', 'Yes: Versailles; ==six million== out of work', 'No Depression: the Nazis ==might== have stayed small'] },
+    { name: 'Nationalism, alliances', cells: ['Built the pressure; ==made it bigger==', 'Yes: ==Serbia==; Germany\'s promise', 'Yes: ==more extreme==; pact with ==Poland==', '1914 ==might== stay a Balkan war'] },
+    { name: 'Weak peace, hard times', cells: ['==Opened the door==', '==No==: they came after', 'Yes: Versailles; ==six million== out of work', 'No Depression: Nazis ==might== stay small'] },
     { name: 'Governments choosing war', cells: ['==Chose war==', 'Yes: risks in ==several capitals==', 'Yes: ==conquest== by force', 'Pressure, but ==maybe== no war'] },
     { name: 'Science and technology', cells: ['==Made it bigger==', 'Yes: ==ammonia==, made from 1913', 'Yes: ==fission==, 1938; then the bomb', 'War ==probably== still comes, but smaller'] }
   ];

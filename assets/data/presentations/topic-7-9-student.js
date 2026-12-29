@@ -201,7 +201,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "label": "Ask",
             "priority": "Did it help **start** the war, or make it **bigger**?",
             "responseLabel": "You need",
-            "response": "Evidence with a **date**. Fighting began in **1937** in China and **1939** in Europe"
+            "response": "Evidence with a **date**. Full-scale war began in **1937** in China and **1939** in Europe"
           },
           {
             "name": "Take it away?",
@@ -684,7 +684,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "cells": [
               "Built the pressure; ==made it bigger==",
               "Yes: ==Serbia==; Germany's promise",
-              "Yes: ==more extreme==; a promise to defend ==Poland==",
+              "Yes: ==more extreme==; pact with ==Poland==",
               "1914 ==might== stay a Balkan war"
             ]
           },
@@ -695,7 +695,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
               "==Opened the door==",
               "==No==: they came after",
               "Yes: Versailles; ==six million== out of work",
-              "No Depression: the Nazis ==might== have stayed small"
+              "No Depression: Nazis ==might== stay small"
             ]
           },
           {
@@ -807,7 +807,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "tag": "Before 1914",
             "label": "Old orders crack",
-            "text": "China and the Balkans"
+            "text": "The Ottomans lose the Balkans"
           },
           {
             "tag": "1914 to 1918",
@@ -834,8 +834,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "links": [
           "so",
           "then",
-          "so",
-          "then"
+          "then",
+          "so"
         ]
       }
     },
@@ -975,7 +975,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "cells": [
               "Built the pressure; ==made it bigger==",
               "Yes: ==Serbia==; Germany's promise",
-              "Yes: ==more extreme==; a promise to defend ==Poland==",
+              "Yes: ==more extreme==; pact with ==Poland==",
               "1914 ==might== stay a Balkan war"
             ]
           },
@@ -986,7 +986,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
               "==Opened the door==",
               "==No==: they came after",
               "Yes: Versailles; ==six million== out of work",
-              "No Depression: the Nazis ==might== have stayed small"
+              "No Depression: Nazis ==might== stay small"
             ]
           },
           {

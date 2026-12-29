@@ -45,7 +45,7 @@ window.BEHISTORICAL_LESSON = {
       theme: "Causation"
     },
     {
-      target: "I can argue which cause of global conflict mattered most, and corroborate, qualify or modify my claim with evidence.",
+      target: "I can argue that one cause of global conflict mattered more than another, and corroborate, qualify or modify my claim with evidence.",
       kc: "Unit 7: Learning Objective I",
       theme: "Causation"
     }
@@ -258,7 +258,7 @@ window.BEHISTORICAL_LESSON = {
     title: "BeSurreal: The Day War Was Given Up",
     desc: "Paris, 27 August 1928.",
     intro: "Imagine you are in the room. Men in dark suits come forward one at a time and sign the same page with a gold pen. They speak for fifteen governments. The page says that they \"condemn recourse to war for the solution of international controversies, and renounce it, as an instrument of national policy in their relations with one another.\" In plain words, they promise each other to give up war as a way to get what they want. Germany's foreign minister signs. So do the men who speak for Italy and Japan.",
-    detail: "The scene is imagined, but the pact is real. In time, most of the independent countries in the world joined it. Its opening lines said that a country that used war to get what it wanted should lose the benefits of the pact. It did not say who would stop that country, or how. Three years later Japan's army invaded Manchuria. In 1935 Italy invaded Ethiopia. In 1939 Germany invaded Poland. The pact was never canceled.",
+    detail: "The scene is imagined, but the pact is real. In time, most of the independent countries in the world joined it. Its opening lines said that a country that used war to get what it wanted should lose the benefits of the pact. It did not say who would stop that country, or how. Three years later Japan's army invaded Manchuria. In 1935 Italy invaded Ethiopia. In 1937 Japan's leaders began a full war against China. In 1939 Germany invaded Poland. The pact was never canceled.",
     prompt: "Was the pact of 1928 worth signing? Answer with the word \"because.\" Then use it to test one cause from today: Germany, Italy and Japan all promised to give up war, and all three started wars anyway. Does that make their leaders' choice a bigger cause, or a smaller one? Why?"
   }
 };

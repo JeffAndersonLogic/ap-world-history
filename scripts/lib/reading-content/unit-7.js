@@ -2125,7 +2125,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "Third, <span class=\"kt\">modify</span> it. Rewrite the claim to fit all the evidence: <em>Competition for empire mattered more than the weak peace because it built pressure before both wars, but it became world war only when governments chose to fight for what they wanted.</em> The new claim does not say \"most\" any longer. This evidence shows only that empire beats one rival, the weak peace, which came too late to cause the first war. The claim is smaller, and it is stronger, because it says only what the evidence can show."
+            "html": "Third, <span class=\"kt\">modify</span> it. Rewrite the claim to fit all the evidence: <em>Competition for empire mattered more than the weak peace because it built pressure before both wars, but it became world war only when governments chose to fight for what they wanted.</em> The new claim does not say \"most\" any longer. This evidence supports only a smaller claim: that empire mattered more than one rival, the weak peace, which came too late to cause the first war. A smaller claim that fits the evidence is stronger than a big one that does not."
           },
           {
             "type": "p",
