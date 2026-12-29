@@ -50,10 +50,10 @@ The shorter version for the wall: **The old order broke. Total war followed, twi
 stronger, and some turned on their own people.**
 
 Why this spine: the CED's unit title is "Global Conflict," and its two review Key Concepts (KC-6.1
-and KC-6.2, which 7.9 carries) are its strands: KC-6.2 says "the 20th century witnessed great
-changes in governance, as many states, both empires and new states, sought to adjust their own
-societies and territorial claims to fit with changing ideas about rights, sovereignty, and
-nationhood"; KC-6.2.IV names the global conflicts; KC-6.3.I.B the economic crisis; KC-6.2.III.C
+and KC-6.2, which 7.9 carries) are its strands: KC-6.2 says "Peoples and states around the world
+challenged the existing political and social order in varying ways, leading to unprecedented worldwide
+conflicts" (corrected 2026-12-29 in the 7.9 build: this page had quoted a sentence that is not in
+`scripts/lib/ced-source/unit-7.js`); KC-6.2.IV names the global conflicts; KC-6.3.I.B the economic crisis; KC-6.2.III.C
 the mass atrocities. The spine gives 7.1 the old order breaking, 7.2 and 7.3 the first war, 7.4
 the economic answer, 7.5 the empires that survived and changed hands, 7.6 and 7.7 the second war,
 7.8 the atrocities, and 7.9 the argument about which causes mattered most.
@@ -192,11 +192,16 @@ the economic answer, 7.5 the empires that survived and changed hands, 7.6 and 7.
 
 ### 7.9 Causation in Global Conflict
 
-- **Story spine (proposal):** which causes of global conflict mattered most, argued with Unit 7's
-  evidence.
+- **Story spine (drafted 2026-12-29, `docs/TOPIC-7-9-STORY-DRAFT.md`):** causes did different jobs: some
+  built the pressure, some opened the door, someone chose war, and some made it bigger. Give every cause a
+  job, then test it (the first war? the second war? take it away?), and let the evidence argue back.
 - **Reasoning move:** Causation (pp. 127 and 128), answering LO I. Suggested skill 6.D.
 - **This topic owns:** the review Key Concepts, KC-6.1 and KC-6.2, and 7.1's three Key Concepts
   again as review (KC-6.2.I, KC-6.2.I.A and KC-6.2.II.D are printed on both pages).
+- **Bridge only:** every case from 7.1 to 7.8 is retrieved, never re-taught; the causes of the atrocities
+  stay 7.8's; the Cold War and independence are Unit 8's.
+- **Hands to 8.1:** "Two allies came out of the war stronger than everyone else. Which of these causes would
+  still be there?"
 
 ## Where the truth lives for each module
 
