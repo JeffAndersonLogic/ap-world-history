@@ -63,4 +63,20 @@ NARROWED, REMOVED or NEEDS JEFF; OPEN means not yet checked, and no OPEN row may
 
 ## Review findings
 
-(Filled in during Phase 9.)
+### Pass 1, 2026-12-29: page truth, readability, CED, ownership (13 findings)
+
+| # | Finding | Disposition |
+|---|---|---|
+| P1 | Map: the green shape for Indonesia covers Singapore and Malaya, still British; the purple shape covers independent Egypt and Ethiopia | PENDING |
+| P2 | First & 10: the section 2 callout answers question 1, and the end of section 6 is close to a Checkpoint 2 answer | PENDING |
+| P3 | Deep reading: the "use this" boxes in 01, 04 and 05 hand over checkpoint answers | PENDING |
+| P4 | Slide 2: "What did it want to end?" can fairly be answered "the war" | PENDING |
+| P5 | Checkpoint 2 shows Learning Target 1 but never asks how the push helped break up empires | PENDING |
+| P6 | BeInTheRoom decision 2 and the "Two Parties" card make India a case study, which 8.5 and 8.6 own | PENDING |
+| P7 | Lesson intro says to follow the Charter's sentence, but the Yalta card never says it is the same sentence | PENDING |
+| P8 | Checkpoint 1's hint does not say which gain a factory counts as | PENDING |
+| P9 | Slide 21: "Who is being asked?" is confusing, and its note disagrees with the deep reading | PENDING |
+| P10 | Skill Builder: "What had that already begun to cost it" is hard to decode and points at the wrong step | PENDING |
+| P11 | Evidence Lab ration books: the date to notice is a wartime date, and the question is about after the war | PENDING |
+| P12 | Unclear references: "the same man" (First & 10), "like his" (slide 25), "The idea that" (lecture III), "six major powers and Austria" (slide 15) | PENDING |
+| P13 | Learning Target 3 and Success Criterion 4 carry only one of the two Key Concept codes | PENDING |
