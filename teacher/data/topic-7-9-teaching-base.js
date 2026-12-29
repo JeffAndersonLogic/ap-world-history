@@ -340,7 +340,7 @@ window.BEHISTORICAL_TEACHING = {
       notes: { minutes: 1,
         keys: ['KC-6.2.II.D: arose from political crisis', 'Díaz, Madero, the election of 1910', 'US troops: 1914, 1916, briefly 1919', 'No rival great powers on each side', 'This qualifies the "old orders" claim'],
         land: ['KC-6.2.II.D names the Mexican Revolution, which arose as a result of political crisis. Díaz had ruled for most of the years since 1876. In 1910 he jailed Francisco Madero and declared himself the winner.',
-          'United States forces took the port of Veracruz in 1914 and chased Pancho Villa in northern Mexico in 1916 and 1917. In June 1919 they crossed once more, for two days, at Ciudad Juárez. None of these became a war between great powers.',
+          'United States forces took the port of Veracruz in 1914 and chased Pancho Villa in northern Mexico in 1916 and 1917. They crossed again, briefly, in 1919, at Ciudad Juárez in June and near Candelaria, Texas, in August. None of these became a war between great powers.',
           'Historians\' counts of the dead vary widely, so say hundreds of thousands and no more.',
           'What was missing? A good answer: no two rival great powers were pulled in on opposite sides. It is an argument, not a fact to look up.'],
         ask: 'What did the Balkans have that Mexico did not?',
@@ -365,14 +365,14 @@ window.BEHISTORICAL_TEACHING = {
         { label: 'Empire', text: 'Germany and France nearly fight over **Morocco**, 1905 and 1911.' },
         { label: 'Nationalism', text: 'Many **Serbs** want all South Slavs in one country.' },
         { label: 'Alliances', text: 'Promises and partnerships sort the powers into **two groups**.' },
-        { label: 'But', key: true, text: 'Until 1914, Europe\'s great powers **settled** every crisis with each other.' }
+        { label: 'But', key: true, text: 'From 1905 to 1913, Europe\'s great powers **settled** every crisis with each other.' }
       ] },
       notes: { minutes: 2,
         keys: ['Scene: Agadir, Morocco, July 1911', 'The far ship is the German gunboat', 'Three pressures, one job', 'Pressure alone did not start a war', 'Britain, France, Russia: partners by 1907'],
         land: ['The scene is a reconstruction of Agadir in July 1911, when Germany sent a gunboat to challenge France. It ended with a deal: Germany took land in central Africa, and France took control of most of Morocco.',
           'Austria-Hungary ruled millions of South Slavs. It feared that Serb nationalism would pull its empire apart.',
           'Germany and Austria-Hungary had an alliance. France and Russia had one. Britain had settled its colonial quarrels with France in 1904 and with Russia in 1907, but had not promised to fight.',
-          '"With each other" matters. There were wars in the Balkans in 1912 and 1913. And Russia and Japan fought over Manchuria and Korea in 1904 and 1905, which is good evidence for the empire claim.'],
+          'The dates and "with each other" matter. European great powers had fought each other before, as late as 1870 and 1871. There were wars in the Balkans in 1912 and 1913. And Russia and Japan fought over Manchuria and Korea in 1904 and 1905, which is good evidence for the empire claim.'],
         ask: 'If the pressure was there in 1911, why no war in 1911?',
         listenFor: 'Leaders chose to make a deal. That sets up the next slide.' }
     },
@@ -401,7 +401,7 @@ window.BEHISTORICAL_TEACHING = {
       title: 'Whose choice was it? Two historians.',
       footer: 'Both write about **choices**. They do not even agree on the question.',
       template: { left: { name: 'Fritz Fischer, 1961' }, right: { name: 'Christopher Clark, 2012' }, rows: [
-        { label: 'Argues', left: '**Germany\'s** leaders carry most of the blame', right: 'Leaders in **several** capitals took the risks; asking who was guilty is the wrong question' },
+        { label: 'Argues', left: '**Germany\'s** leaders carry a large share of the blame: they were ready to risk a great war', right: 'Leaders in **several** capitals took the risks; asking who was guilty is the wrong question' },
         { label: 'Points to', left: 'Germany\'s promise in July, and its aims for more power', right: 'Risks taken in Vienna, Berlin, St. Petersburg, Paris and London' },
         { label: 'Watch for', left: 'Does it leave out the others?', right: 'Does it make Germany\'s part too small?' }
       ] },

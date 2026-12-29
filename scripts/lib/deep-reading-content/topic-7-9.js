@@ -112,7 +112,7 @@ module.exports = {
         {
           heading: 'A revolution that stayed at home',
           blocks: [
-            { p: `Now for the evidence that argues back. The College Board gives Mexico a sentence of its own: its revolution "arose as a result of political crisis." In <span class="num">1910</span> President Porfirio D&iacute;az, who had held power for most of the years since <span class="num">1876</span>, jailed the man running against him, Francisco Madero, and declared himself the winner. Madero escaped and called for a revolt. D&iacute;az was gone by May <span class="num">1911</span>, but the fighting among the men who wanted to replace him went on for most of ten years.` },
+            { p: `Now for the evidence that argues back. The College Board names Mexico in one of its sentences: its revolution "arose as a result of political crisis." In <span class="num">1910</span> President Porfirio D&iacute;az, who had held power for most of the years since <span class="num">1876</span>, jailed the man running against him, Francisco Madero, and declared himself the winner. Madero escaped and called for a revolt. D&iacute;az was gone by May <span class="num">1911</span>, but the fighting among the men who wanted to replace him went on for most of ten years.` },
             { p: `It was a terrible war. Historians' estimates of the lives lost run from about half a million to about two million, and they include people who died of hunger and disease. It had foreign powers in it too. The United States sent forces to the port of Veracruz in <span class="num">1914</span>, and an army into the north to chase Pancho Villa in <span class="num">1916</span>. It never became a world war.` },
             { p: `Why not? One good answer is that no two rival great powers were tied by promises to opposite sides. In the Balkans, Russia stood behind Serbia, and Germany stood behind Austria-Hungary. In Mexico there was one great power next door and no rival ready to fight it there.` },
             { note: {
@@ -190,7 +190,7 @@ module.exports = {
         ['Alliance', 'A promise between countries to help each other in a war.'],
         ['Blank check', 'A nickname for Germany\'s promise of July 1914 to stand by Austria-Hungary.'],
         ['W. E. B. Du Bois', 'A Black American historian who wrote about the war and empire in 1915.'],
-        ['Fritz Fischer', 'A German historian who put most of the blame for 1914 on Germany\'s leaders.'],
+        ['Fritz Fischer', 'A German historian who argued in 1961 that Germany\'s leaders carried a large share of the blame for 1914.'],
         ['Christopher Clark', 'A historian who follows risky choices in several capitals in 1914 and will not name one guilty country.']
       ]
     },
@@ -217,7 +217,7 @@ module.exports = {
           blocks: [
             { p: `If anger at the treaty had been enough, the Nazis should have been winning elections in the <span class="num">1920s</span>. They were not. In May <span class="num">1928</span>, nine years after the treaty, they won <span class="num">2.6</span> percent of the vote.` },
             { p: `Then came the <span class="kt">Great Depression</span>. By <span class="num">1932</span> about six million Germans were registered as out of work. In July of that year the Nazis won about <span class="num">37</span> percent, more than any other party but not a majority. In January <span class="num">1933</span> Germany's president made Hitler chancellor, the head of the government, on the advice of politicians who thought they could control him.` },
-            { p: `Follow the jobs. The treaty left dry wood. The Depression opened the door. Even then, no election put Hitler in power by itself. A few men made a choice.` }
+            { p: `Follow the jobs. The treaty opened the door a little, because it left an anger that Hitler could use. The Depression pushed the door wide. Even then, no election put Hitler in power by itself. A few men made a choice.` }
           ]
         },
         {

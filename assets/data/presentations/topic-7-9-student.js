@@ -412,7 +412,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "label": "But",
             "key": true,
-            "text": "Until 1914, Europe's great powers **settled** every crisis with each other."
+            "text": "From 1905 to 1913, Europe's great powers **settled** every crisis with each other."
           }
         ],
         "visual": {
@@ -483,7 +483,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "rows": [
           {
             "label": "Argues",
-            "left": "**Germany's** leaders carry most of the blame",
+            "left": "**Germany's** leaders carry a large share of the blame: they were ready to risk a great war",
             "right": "Leaders in **several** capitals took the risks; asking who was guilty is the wrong question"
           },
           {
