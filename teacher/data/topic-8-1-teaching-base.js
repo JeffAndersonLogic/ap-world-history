@@ -667,7 +667,7 @@ window.BEHISTORICAL_TEACHING = {
         minutes: 2,
         keys: ['Six of the new states, 1946 to 1949', 'Three empires\' lands, one direction', 'Ceylon is now Sri Lanka', 'Africa 1950: the continuity', 'Fill in row 3 of the chart'],
         land: [
-          'When people organized, went on strike and refused orders, ruling them cost more than a weakened country could pay. That is how the feeling helped to break up empires.',
+          'In India people organized, went on strike and refused orders until ruling them cost more than a weakened Britain could pay. Indonesians fought. That is how the feeling helped to break up empires. The Philippines are different: a United States law of 1934, after a long Filipino campaign, had already set the date.',
           'This is the "dissolution of empires and the restructuring of states" in the Key Concept. It is not a full list: Transjordan, for example, left British control in 1946.',
           'Burma became independent in January 1948 and Ceylon in February. Burma is now Myanmar, and Ceylon is Sri Lanka. Indonesia had declared its independence in 1945 and fought for four years before the Netherlands accepted it.',
           'In 1950 the independent states of Africa were Ethiopia, Liberia, Egypt and South Africa, where a white minority ruled. Libya followed in 1951.',
@@ -710,7 +710,7 @@ window.BEHISTORICAL_TEACHING = {
           { label: 'Until 1933', text: 'The United States refuses to **recognize** the Soviet government.' },
           { label: '1941 to 45', text: 'They are partners because they have the same **enemy**.' },
           { label: 'Feb. 1945', text: 'At **Yalta** they repeat the Charter\'s sentence. Freed Europe will choose its own governments.' },
-          { label: 'After', key: true, text: 'In Eastern Europe, where the Soviet army stands, the promise is **not kept**.' }
+          { label: 'After', key: true, text: 'In much of Eastern Europe, where the Soviet army stands, the promise is **not kept**.' }
         ]
       },
       notes: {

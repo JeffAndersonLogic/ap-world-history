@@ -367,7 +367,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "visual": {
           "url": "../assets/images/commons/a-girl-riveting-machine-operator-at-the-douglas-aircraft-company-plant-b84843.jpg",
           "alt": "A color photograph of a woman with a patterned headscarf and yellow sweater working at a riveting machine on long metal aircraft parts",
-          "credit": "Long Beach, California, 1942 · Library of Congress · Public domain",
+          "credit": "Long Beach, California, 1942 · Alfred T. Palmer, Library of Congress · Public domain",
           "position": "55% 45%"
         }
       }
@@ -653,12 +653,12 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "label": "After",
             "key": true,
-            "text": "In Eastern Europe, where the Soviet army stands, the promise is **not kept**."
+            "text": "In much of Eastern Europe, where the Soviet army stands, the promise is **not kept**."
           }
         ],
         "visual": {
           "url": "../assets/images/commons/elbeday1945-nara-ww2-121-531bc7.jpg",
-          "alt": "A black-and-white photograph of two smiling young officers, one American in a helmet and one Soviet, with an arm around each other in front of flags and a sign that reads East Meets West",
+          "alt": "A black-and-white photograph of two smiling young officers, one American in a helmet and one Soviet, with an arm around each other",
           "credit": "Near Torgau, Germany, April 1945 · Pfc. William E. Poulson, US Army · Public domain",
           "position": "50% 35%"
         }
@@ -683,10 +683,10 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "text": "A hope that was already old finally had its **chance**."
         },
         "visual": {
-          "url": "../assets/images/commons/president-ho-chi-minh-lit-la-proclamation-d-independance-sur-la-place-714a1a.jpg",
-          "alt": "A black-and-white photograph of a tall platform draped in dark cloth with a large star, a few men on top under a sunshade, and young guards in shorts standing in front",
-          "credit": "Hanoi, 2 September 1945 · Vietnamese independence front · Public domain",
-          "position": "50% 45%"
+          "url": "../assets/images/commons/ba-dinh-square-september-2nd-1945-b9b523.jpg",
+          "alt": "An old photograph of a high platform draped in cloth, with a row of people standing on top, a tall flagpole rising behind them, and people and guards at its foot",
+          "credit": "Hanoi, 2 September 1945 · Photographer not recorded · Public domain",
+          "position": "50% 62%"
         }
       }
     },

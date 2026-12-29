@@ -50,7 +50,8 @@ NARROWED, REMOVED or NEEDS JEFF; OPEN means not yet checked, and no OPEN row may
 | 42 | Bread ration began 21 July 1946; male manual workers 15 oz a day; about two years | BeSurreal, deep reading | Hansard, 10 and 18 July 1946; still rationed on 14 July 1948 (Hansard) | VERIFIED |
 | 43 | People complained about feeding Germany; one member said mass starvation there would have been a disaster | BeSurreal | Hansard, 18 July 1946 (also refers to the earlier charge) | NARROWED |
 | 44 | Harrison's figures for six economies | Evidence Lab, Skill Builder | *The Economics of World War II* (1998), Table 1-3, in the author's corrected online version | VERIFIED |
-| 45 | Picture: Singapore surrender table, printed in a Japanese wartime picture magazine | Evidence Lab | Commons ("Japanese official photographer"); National Archives of Singapore (from *Shashin Shuho*) | VERIFIED |
+| 45 | Picture: Singapore surrender table, by a Japanese official photographer | Evidence Lab | Commons (Imperial War Museums HU 2770) | NARROWED |
+| 55 | The date for Philippine independence was set by a US law of 1934 | First & 10, deck, model answers | Tydings-McDuffie Act, 24 March 1934: ten-year transition | VERIFIED |
 | 46 | Picture: medals ceremony, Berlin, 12 July 1945 | Deck, Evidence Lab | Commons, Imperial War Museums BU 8922, Capt. E. G. Malindine | VERIFIED |
 | 47 | Factories in London, the south-east, the Midlands and the north-west lost electricity from 10 February 1947 | BeInTheRoom, deep reading | Hansard, 10 February 1947 | VERIFIED |
 | 48 | Royal Indian Navy rising, February 1946, thousands of sailors, Bombay and other ports | BeInTheRoom | Several accounts, from 10,000 to over 20,000, so pages say "thousands" | NARROWED |
@@ -144,12 +145,12 @@ NARROWED, REMOVED or NEEDS JEFF; OPEN means not yet checked, and no OPEN row may
 
 | # | Finding | Disposition |
 |---|---|---|
-| T1 | Slide 12: notes point at people outside the crop (same as S4); slide 24 description names a sign the crop cuts off | PENDING |
-| T2 | The strikes-and-money sentence is applied to all six new states; the Philippines left on a date set by a 1934 US law, and Ceylon by negotiation | PENDING |
-| T3 | Model answer: "their rulers' own words" is supported with the American declaration; France ruled Vietnam | PENDING |
-| T4 | Evidence Lab: "printed in a Japanese wartime picture magazine" is not on the Commons page | PENDING |
-| T5 | Deep reading 01: the French declaration was written in 1789; the 1945 text dates it 1791 | PENDING |
-| T6 | Yalta: "in Eastern Europe" the promise was not kept; Hungary held a largely free election in November 1945. The deep reading already says "much of" | PENDING |
-| T7 | BeSurreal: rationing began on 21 July, was announced earlier, and 15 ounces was for manual workers in general | PENDING |
-| T8 | Credits: the second Hanoi photograph has unclear rights; the aircraft worker's photographer, Alfred T. Palmer, is not named | PENDING |
-| T9 | Slide 9: Roosevelt covered (same as S7) | PENDING |
+| T1 | Slide 12: notes point at people outside the crop (same as S4); slide 24 description names a sign the crop cuts off | FIXED: whole photograph shown (S4); slide 24 description corrected |
+| T2 | The strikes-and-money sentence is applied to all six new states; the Philippines left on a date set by a 1934 US law, and Ceylon by negotiation | FIXED: India, Indonesia and the Philippines now each have their own reason |
+| T3 | Model answer: "their rulers' own words" is supported with the American declaration; France ruled Vietnam | FIXED |
+| T4 | Evidence Lab: "printed in a Japanese wartime picture magazine" is not on the Commons page | REMOVED: a search result pointed to the National Archives of Singapore, but the record could not be opened to confirm it |
+| T5 | Deep reading 01: the French declaration was written in 1789; the 1945 text dates it 1791 | FIXED: 1789 |
+| T6 | Yalta: "in Eastern Europe" the promise was not kept; Hungary held a largely free election in November 1945. The deep reading already says "much of" | FIXED: "in much of" everywhere |
+| T7 | BeSurreal: rationing began on 21 July, was announced earlier, and 15 ounces was for manual workers in general | FIXED |
+| T8 | Credits: the second Hanoi photograph has unclear rights; the aircraft worker's photographer, Alfred T. Palmer, is not named | FIXED: the doubtful picture is removed from the site; Palmer is named |
+| T9 | Slide 9: Roosevelt covered (same as S7) | FIXED (S7) |

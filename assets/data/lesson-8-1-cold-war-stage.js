@@ -165,7 +165,7 @@ window.BEHISTORICAL_LESSON = {
         ],
         image: {
           title: "Building bombers in California",
-          caption: "A worker rivets parts for a B-17 bomber at the Douglas Aircraft plant in Long Beach, California, 1942. Photograph from the Library of Congress. Public domain.",
+          caption: "A worker rivets parts for a B-17 bomber at the Douglas Aircraft plant in Long Beach, California, October 1942. Photograph by Alfred T. Palmer, Library of Congress. Public domain.",
           url: "../assets/images/commons/a-girl-riveting-machine-operator-at-the-douglas-aircraft-company-plant-b84843.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:A_girl_riveting_machine_operator_at_the_Douglas_Aircraft_Company_plant_joins_sections_of_wing_ribs_to_reinforce_the_inner_wing_assemblies_of_B-17F_heavy_bombers%2C_Long_Beach%2C_Calif._Better_LCCN2017878904.jpg"
         }
@@ -175,7 +175,7 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "In 1945 about **750 million** people, almost a third of the world, lived under colonial rule. The empires did not plan to let them all go. The Dutch sent soldiers back to Indonesia. The French went back to Vietnam and were at war there by the end of 1946.",
           "In **October 1945** delegates from Africa and the Caribbean met in Manchester, England, at the Fifth **Pan-African** Congress. \"We are determined to be free,\" they wrote.",
-          "This **anti-imperialist** feeling helped to break up empires. When people organized, went on strike and refused orders, ruling them cost more than a weakened country could pay. Between **1946 and 1949** the Philippines, India, Pakistan, Burma, Ceylon and Indonesia became independent. This is **decolonization**.",
+          "This **anti-imperialist** feeling helped to break up empires. In India people organized, went on strike and refused orders until ruling them cost more than a weakened Britain could pay. Indonesians fought for four years. Between **1946 and 1949** the Philippines, India, Pakistan, Burma, Ceylon and Indonesia became independent. This is **decolonization**.",
           "It had only begun. In 1950 almost all of Africa was still ruled from Europe."
         ],
         image: {
@@ -191,7 +191,7 @@ window.BEHISTORICAL_LESSON = {
           "On **20 February 1947** the British government told Parliament that it would hand over power in India by June 1948 at the latest.",
           "The **next day** a British diplomat in Washington handed over two notes. Britain had been paying to support Greece and Turkey, partly to keep out Soviet influence. It could not go on. Would the United States take over?",
           "On **12 March** President Harry Truman asked Congress for the money. One power was stepping back, and another was stepping in.",
-          "The two superpowers had been partners because they shared an enemy. The United States had not even recognized the Soviet government until **1933**. At **Yalta** in February 1945 they promised freed Europe \"the right of all people to choose the form of government under which they will live.\" It was the Charter's sentence again. In Eastern Europe, where the Soviet army stood, the promise was not kept."
+          "The two superpowers had been partners because they shared an enemy. The United States had not even recognized the Soviet government until **1933**. At **Yalta** in February 1945 they promised freed Europe \"the right of all people to choose the form of government under which they will live.\" It was the Charter's sentence again. In much of Eastern Europe, where the Soviet army stood, the promise was not kept."
         ],
         image: {
           title: "East meets West, April 1945",

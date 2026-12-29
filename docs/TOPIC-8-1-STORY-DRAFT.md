@@ -153,7 +153,7 @@ The two allies had never trusted each other for long. The Americans had refused 
 1933. The war made them partners because they had the same enemy. In April 1945 their soldiers met at the River Elbe in Germany and shook
 hands. In February 1945, at **Yalta**, their leaders had promised the freed countries of Europe "the right of
 all people to choose the form of government under which they will live." It was the Atlantic Charter's sentence again. In
-Eastern Europe, where the Soviet army stood, that promise would not be kept either.
+much of Eastern Europe, where the Soviet army stood, that promise would not be kept either.
 
 **VII. Zoom out.** So what was the context of the Cold War? **What kept going:** people wanted to govern themselves,
 empires wanted to stay, and the two allies did not trust each other. **What changed:** who had the power, and who was willing to wait. **What

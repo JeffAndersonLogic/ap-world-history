@@ -64,7 +64,7 @@
     evidence: COMMONS + 'yamashita-and-percival-discuss-surrender-terms-88d0c2.jpg',
     source: COMMONS + 'president-roosevelt-and-winston-churchill-seated-on-the-quarterdeck-of-1789e5.jpg',
     beInTheRoom: COMMONS + 'clement-attlee-e0746f.jpg',
-    checkpoint2: COMMONS + 'president-ho-chi-minh-lit-la-proclamation-d-independance-sur-la-place-714a1a.jpg'
+    checkpoint2: COMMONS + 'ba-dinh-square-september-2nd-1945-b9b523.jpg'
   };
 
   lesson.beInTheRoom = {
@@ -77,7 +77,7 @@
     desc: 'A country wins a world war, and then has to ration bread.',
     intro: 'Britain never rationed bread during the Second World War.',
     detail: 'It began on 21 July 1946, more than a year after the war in Europe was over.',
-    text: 'Britain rationed many things during the Second World War: meat, butter, sugar, clothes. It never rationed bread. Then it won. On 21 July 1946, more than a year after the war in Europe had ended, the government told people that they could not buy bread without handing over a coupon. A man who did heavy work could have 15 ounces a day. Wheat was short all over the world. Britain was also in charge of a part of Germany, the country it had just beaten, and people there were close to starving. Some people complained that Britain was feeding Germans while its own families went short. In Parliament one member said that letting millions of Germans starve would have been a disaster. Bread rationing lasted for two years.',
+    text: 'Britain rationed many things during the Second World War: meat, butter, sugar, clothes. It never rationed bread. Then it won. From 21 July 1946, more than a year after the war in Europe had ended, people could not buy bread without handing over a coupon. A man who did manual work, work with his hands, could have 15 ounces a day. Wheat was short all over the world. Britain was also in charge of a part of Germany, the country it had just beaten, and people there were close to starving. Some people complained that Britain was feeding Germans while its own families went short. In Parliament one member said that letting millions of Germans starve would have been a disaster. Bread rationing lasted for two years.',
     prompt: 'You live in Britain in the summer of 1946. Your country has won a world war, rules a huge empire, and has just given you a coupon for bread. In two or three sentences, say what you might think about spending money to keep that empire, and why.'
   };
 
@@ -137,7 +137,7 @@
       alt: 'A black-and-white photograph of a crowded table. Japanese officers sit and stand on the far side, facing the camera. British officers sit on the near side and at the right, seen from behind or from the side.',
       url: '../assets/images/commons/yamashita-and-percival-discuss-surrender-terms-88d0c2.jpg',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:Yamashita_and_Percival_discuss_surrender_terms.jpg',
-      caption: 'General Yamashita of Japan and General Percival of Britain discuss the surrender of Singapore in a car factory. Taken by a Japanese official photographer and printed in a Japanese wartime picture magazine. Public domain.',
+      caption: 'General Yamashita of Japan and General Percival of Britain discuss the surrender of Singapore in a car factory. Taken by a Japanese official photographer. Public domain.',
       prompt: 'NOTICE where the photographer stood. Whose faces can you see, and whose backs? INFER why Japan would want people to see this picture. How could a photograph weaken an empire? What does it not show about life under Japanese rule?'
     },
     {

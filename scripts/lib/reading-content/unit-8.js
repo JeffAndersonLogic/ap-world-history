@@ -169,7 +169,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "Between 1946 and 1949 the Philippines, India, Pakistan, Burma, Ceylon and Indonesia all became independent. When people organized, went on strike and refused orders, ruling them cost more than a weakened country could pay. Empires had begun to dissolve, and new states were taking their place. This is called <span class=\"kt\">decolonization</span>. It had only begun. In 1950 almost all of Africa was still ruled from Europe."
+            "html": "Between 1946 and 1949 the Philippines, India, Pakistan, Burma, Ceylon and Indonesia all became independent. The United States had set the date for the Philippines back in 1934. In India people organized, went on strike and refused orders until ruling them cost more than a weakened Britain could pay. Indonesians fought for four years before the Dutch gave way. Empires had begun to dissolve, and new states were taking their place. This is called <span class=\"kt\">decolonization</span>. It had only begun. In 1950 almost all of Africa was still ruled from Europe."
           }
         ],
         "callout": {
@@ -192,7 +192,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "The one country strong enough to challenge the United States was the Soviet Union. The two allies had been partners because they shared an enemy, not because they trusted each other. The United States had refused even to recognize the Soviet government until 1933. At the <span class=\"kt\">Yalta Conference</span> in February 1945 their leaders and Churchill had promised the freed countries of Europe \"the right of all people to choose the form of government under which they will live.\" It was the Atlantic Charter's sentence again. In Eastern Europe, where the Soviet army stood, that promise was not kept either."
+            "html": "The one country strong enough to challenge the United States was the Soviet Union. The two allies had been partners because they shared an enemy, not because they trusted each other. The United States had refused even to recognize the Soviet government until 1933. At the <span class=\"kt\">Yalta Conference</span> in February 1945 their leaders and Churchill had promised the freed countries of Europe \"the right of all people to choose the form of government under which they will live.\" It was the Atlantic Charter's sentence again. In much of Eastern Europe, where the Soviet army stood, that promise was not kept either."
           },
           {
             "type": "p",
