@@ -23,7 +23,7 @@ NARROWED, REMOVED or NEEDS JEFF; OPEN means not yet checked, and no OPEN row may
 | 15 | The American economy grew about 70 percent, 1939 to 1945, and was bigger than seven others together | All | Same table: 869 to 1,474; UK 331, France 101, Italy 92, USSR 343, Germany 310, Austria 12, Japan 144 add to 1,333. The sum is ours, so pages say "by one economic historian's estimate" | VERIFIED |
 | 16 | The Soviet economy as a whole was no bigger than before the war | All | Same table: 366 (1939), 343 (1945) | VERIFIED |
 | 17 | About 27 million Soviet dead | All | Harrison: expert commission, "26-27 million" | VERIFIED |
-| 18 | More than 1,500 large factories moved east from 1941 | All | Michigan State, *Seventeen Moments in Soviet History*: "over 1,500 large factories" by the end of 1941 | VERIFIED |
+| 18 | More than 1,500 factories, most of them large, moved east from 1941 | All | Michigan State, *Seventeen Moments in Soviet History* (1,523); a Belarusian State University study: 1,523 enterprises, more than 1,360 of them large | NARROWED |
 | 19 | More than 11 million in Soviet uniform in 1945 | All | Harrison, tables 7-10 to 7-12 (armed forces 11.3 to 12.2 million, 1942 to 1944); 11.3 million in 1945 in the standard accounts | VERIFIED |
 | 20 | The Soviet Union tested an atomic bomb in 1949 | All | Four years after 1945; 29 August 1949, standard | VERIFIED |
 | 21 | 750 million people, almost a third of the world, under colonial rule in 1945 | All | United Nations, Decolonization: "750 million people - almost a third of the world's population" | VERIFIED |
@@ -49,7 +49,7 @@ NARROWED, REMOVED or NEEDS JEFF; OPEN means not yet checked, and no OPEN row may
 | 41 | Kharkov tank factory ordered to Nizhny Tagil in September 1941, making tanks by the end of December | Deep reading | historyofwar.org (13 September; 25 T-34s in December); a second account gives the first tank on 18 December | VERIFIED |
 | 42 | Bread ration began 21 July 1946; male manual workers 15 oz a day; about two years | BeSurreal, deep reading | Hansard, 10 and 18 July 1946; still rationed on 14 July 1948 (Hansard) | VERIFIED |
 | 43 | People complained about feeding Germany; one member said mass starvation there would have been a disaster | BeSurreal | Hansard, 18 July 1946 (also refers to the earlier charge) | NARROWED |
-| 44 | Harrison's figures for six economies | Evidence Lab, Skill Builder | *The Economics of World War II* (1998), Table 1-3 | VERIFIED |
+| 44 | Harrison's figures for six economies | Evidence Lab, Skill Builder | *The Economics of World War II* (1998), Table 1-3, in the author's corrected online version | VERIFIED |
 | 45 | Picture: Singapore surrender table, printed in a Japanese wartime picture magazine | Evidence Lab | Commons ("Japanese official photographer"); National Archives of Singapore (from *Shashin Shuho*) | VERIFIED |
 | 46 | Picture: medals ceremony, Berlin, 12 July 1945 | Deck, Evidence Lab | Commons, Imperial War Museums BU 8922, Capt. E. G. Malindine | VERIFIED |
 | 47 | Factories in London, the south-east, the Midlands and the north-west lost electricity from 10 February 1947 | BeInTheRoom, deep reading | Hansard, 10 February 1947 | VERIFIED |
@@ -120,7 +120,7 @@ NARROWED, REMOVED or NEEDS JEFF; OPEN means not yet checked, and no OPEN row may
 
 | # | Finding | Disposition |
 |---|---|---|
-| R1 | First & 10 section 4 callout says Britain "had fallen further" than the Soviet Union; Harrison's figures show Britain's economy growing and the Soviet one shrinking | PENDING |
-| R2 | Deep reading 04: many atomic scientists were refugees from Germany, Italy and Hungary, not from occupied countries | PENDING |
-| R3 | "More than 1,500 large factories": a more detailed count is 1,523 in all, more than 1,360 of them large | PENDING |
-| R4 | The Soviet figure for 1945 comes from Harrison's online correction, not the printed book | PENDING |
+| R1 | First & 10 section 4 callout says Britain "had fallen further" than the Soviet Union; Harrison's figures show Britain's economy growing and the Soviet one shrinking | FIXED (the slide 15 title was changed as Q5) |
+| R2 | Deep reading 04: many atomic scientists were refugees from Germany, Italy and Hungary, not from occupied countries | FIXED |
+| R3 | "More than 1,500 large factories": a more detailed count is 1,523 in all, more than 1,360 of them large | FIXED: "more than 1,500 factories, most of them large" on every surface |
+| R4 | The Soviet figure for 1945 comes from Harrison's online correction, not the printed book | FIXED: the later correction is named |

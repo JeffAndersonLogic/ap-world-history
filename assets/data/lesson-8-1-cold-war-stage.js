@@ -160,7 +160,7 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "**Economic gains.** No city on the American mainland was bombed. By one historian's estimate the American economy grew by about **70 percent** from 1939 to 1945.",
           "**Technological gains.** The war paid for better radar, huge amounts of penicillin, early computers and the **atomic bomb**. In August 1945 only the United States had it.",
-          "**The Soviet Union** paid more than anyone: about **27 million** dead, and thousands of towns and villages in ruins. But it had moved more than **1,500 large factories** east and built a giant arms industry. It had more than 11 million people in uniform. In 1949 it tested its own atomic bomb.",
+          "**The Soviet Union** paid more than anyone: about **27 million** dead, and thousands of towns and villages in ruins. But it had moved more than **1,500 factories**, most of them large, to the east and built a giant arms industry. It had more than 11 million people in uniform. In 1949 it tested its own atomic bomb.",
           "Before the war there were several great powers. Now two **superpowers** stood far above the rest. That is a shift in the **balance of power**, the way strength is shared out among countries."
         ],
         image: {

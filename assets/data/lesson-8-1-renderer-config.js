@@ -158,7 +158,7 @@
         'Britain: 287, then 331. France: 199, then 101.',
         'Germany: 384, then 310. Japan: 184, then 144.'
       ],
-      caption: 'The size of each country\'s whole economy, in billions of dollars at 1990 prices. From Mark Harrison, The Economics of World War II (1998). These are estimates made fifty years later, not numbers that leaders had in 1945.',
+      caption: 'The size of each country\'s whole economy, in billions of dollars at 1990 prices. From Mark Harrison, The Economics of World War II (1998), with his later correction to the Soviet figures. These are estimates made fifty years later, not numbers that leaders had in 1945.',
       prompt: 'NOTICE which economies grew and which shrank. INFER what these numbers can explain about power in 1945. Now look at the Soviet Union. If its economy did not grow, what else would you need to know to explain why it was called a superpower?'
     },
     {

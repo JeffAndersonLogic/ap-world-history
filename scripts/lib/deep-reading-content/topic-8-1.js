@@ -193,14 +193,14 @@ module.exports = {
           heading: 'The war that built an economy',
           blocks: [
             { p: `The United States lost more than <span class="num">400,000</span> people in the war. Its cities on the mainland were not bombed, and its factories ran day and night. By the estimate of the economic historian Mark Harrison, its economy was about <span class="num">70</span> percent larger in <span class="num">1945</span> than in <span class="num">1939</span>. In <span class="num">1945</span> it was bigger than those of Britain, France, Italy, Austria, Germany, Japan and the Soviet Union added together.` },
-            { p: `War money also bought science. In <span class="num">1940</span> Britain, short of factories, gave the Americans the secret of a new part that made <span class="kt">radar</span> smaller and sharper. American companies could make it in huge numbers. Penicillin, which British scientists had turned into a medicine, went the same way. American production in <span class="num">1945</span> was more than <span class="num">300</span> times what it had been in <span class="num">1943</span>. The American army paid for an early electronic computer, ENIAC, which was finished at the end of <span class="num">1945</span>. And scientists from the United States, Britain, Canada and several countries that Germany had occupied built the atomic bomb.` },
+            { p: `War money also bought science. In <span class="num">1940</span> Britain, short of factories, gave the Americans the secret of a new part that made <span class="kt">radar</span> smaller and sharper. American companies could make it in huge numbers. Penicillin, which British scientists had turned into a medicine, went the same way. American production in <span class="num">1945</span> was more than <span class="num">300</span> times what it had been in <span class="num">1943</span>. The American army paid for an early electronic computer, ENIAC, which was finished at the end of <span class="num">1945</span>. And scientists from the United States, Britain and Canada, with refugees from Germany, Italy, Hungary and other parts of Europe, built the atomic bomb.` },
             { p: `Notice how often an idea began in one place and was turned into power in another. That is part of what an economic lead means.` }
           ]
         },
         {
           heading: 'The factory that moved',
           blocks: [
-            { p: `The Soviet war was different in every way. Germany invaded in June <span class="num">1941</span>. About <span class="num">27</span> million Soviet people died, soldiers and civilians. As the German army came closer, the government had whole factories taken apart, put on trains and sent east. By the end of <span class="num">1941</span> more than <span class="num">1,500</span> large factories had been moved.` },
+            { p: `The Soviet war was different in every way. Germany invaded in June <span class="num">1941</span>. About <span class="num">27</span> million Soviet people died, soldiers and civilians. As the German army came closer, the government had whole factories taken apart, put on trains and sent east. By the end of <span class="num">1941</span> more than <span class="num">1,500</span> factories, most of them large, had been moved.` },
             { p: `One of them made tanks in Kharkov, in Ukraine. In September <span class="num">1941</span> it was ordered to move to Nizhny Tagil, in the Ural Mountains. By the end of December it was turning out tanks again. After the war many of the new factories stayed in the east. Harrison's figures say that the Soviet economy as a whole was no bigger in <span class="num">1945</span> than in <span class="num">1939</span>. What had grown was the part that made weapons.` },
             { p: `In <span class="num">1949</span>, four years after the American bombs fell on Hiroshima and Nagasaki, the Soviet Union tested an atomic bomb of its own.` }
           ]
@@ -208,7 +208,7 @@ module.exports = {
         {
           heading: 'A new word',
           blocks: [
-            { p: `In <span class="num">1944</span> an American professor, William T. R. Fox, published a book called <em>The Super-Powers</em>. He needed a word for countries that were a step above the old great powers, and he counted three: the United States, the Soviet Union and Britain. The word <span class="kt">superpower</span> stayed. Within a few years Britain had dropped off the list.` },
+            { p: `In <span class="num">1944</span> an American scholar, William T. R. Fox, published a book called <em>The Super-Powers</em>. He needed a word for countries that were a step above the old great powers, and he counted three: the United States, the Soviet Union and Britain. The word <span class="kt">superpower</span> stayed. Within a few years Britain had dropped off the list.` },
             { p: `That is a good way to see a shift in the <span class="kt">balance of power</span>. A country does not have to lose a war to fall behind. It is enough for others to rise a great deal faster.` }
           ]
         }

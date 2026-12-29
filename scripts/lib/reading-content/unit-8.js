@@ -142,7 +142,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "The Soviet Union's victory looked different. About 27 million of its people were dead, and thousands of its towns and villages were in ruins. Its economy as a whole was no bigger than before the war. But in 1941 it had moved more than 1,500 large factories east, out of Germany's reach, and built a giant arms industry there. In 1945 it had more than 11 million people in uniform, and its army held Berlin, Warsaw and Budapest. In 1949 it tested an atomic bomb of its own."
+            "html": "The Soviet Union's victory looked different. About 27 million of its people were dead, and thousands of its towns and villages were in ruins. Its economy as a whole was no bigger than before the war. But in 1941 it had moved more than 1,500 factories, most of them large, to the east, out of Germany's reach, and built a giant arms industry there. In 1945 it had more than 11 million people in uniform, and its army held Berlin, Warsaw and Budapest. In 1949 it tested an atomic bomb of its own."
           },
           {
             "type": "p",
@@ -151,7 +151,7 @@ module.exports = {
         ],
         "callout": {
           "label": "AP Thinking, Continuity and Change",
-          "raw": "<p><strong>Power is always compared.</strong> The Soviet Union was badly hurt, and it still rose, because Germany, Japan, France and Britain had fallen further. A balance can shift because one side gets heavier, or because the other side gets lighter. Which happened here?</p>"
+          "raw": "<p><strong>Power is always compared.</strong> The Soviet Union was badly hurt, and it still rose. It had built a huge army and arms industry, Germany and Japan were beaten, France had been occupied, and Britain was in debt. A balance can shift because one side gets heavier, or because the other side gets lighter. Which happened here?</p>"
         }
       },
       {

@@ -508,7 +508,7 @@ window.BEHISTORICAL_TEACHING = {
         keys: ['Economic half of KC-6.2.IV.C.i', 'Photograph: bomber factory, California', 'Up about 70 percent', 'Bigger than the rest together', 'Say whose estimate it is'],
         land: [
           'The photograph shows a worker riveting parts for a B-17 bomber in Long Beach, California, during the war.',
-          'The figures are Mark Harrison\'s, from The Economics of World War II (1998). He compares the United States with Britain, France, Italy, the Soviet Union, Germany, Austria and Japan. The adding up is ours.',
+          'The figures are Mark Harrison\'s, from The Economics of World War II (1998), with his later correction to the Soviet figures. He compares the United States with Britain, France, Italy, the Soviet Union, Germany, Austria and Japan. The adding up is ours.',
           'Hawaii was bombed, at Pearl Harbor, which is why the slide says the mainland.'
         ],
         ask: 'Why would a war shrink one country\'s economy and grow another\'s?',
@@ -547,7 +547,7 @@ window.BEHISTORICAL_TEACHING = {
         caption: 'Berlin, July 1945: British troops at a ceremony to give medals to Soviet officers, with the burned-out German parliament behind',
         steps: [
           { label: 'The cost', text: 'About **27 million** people dead. Thousands of towns and villages in ruins.' },
-          { label: '1941', text: 'More than **1,500 large factories** move east, away from the Germans.' },
+          { label: '1941', text: 'More than **1,500 factories** move east, away from the Germans.' },
           { label: '1945', text: 'More than **11 million** in uniform. The army holds Berlin, Warsaw and Budapest.' },
           { label: '1949', key: true, text: 'It tests an **atomic bomb** of its own.' }
         ]

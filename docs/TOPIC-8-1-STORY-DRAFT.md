@@ -116,7 +116,7 @@ amounts, early computers, and the atomic bomb. In August 1945 only one country i
 
 The Soviet Union's victory looked different. About 27 million of its people were dead, and thousands of its towns
 and villages were ruins. Its economy as a whole was no bigger than before the war. But in 1941 it had moved more
-than 1,500 large factories east, out of Germany's reach, and built a giant arms industry there. In
+than 1,500 factories, most of them large, east, out of Germany's reach, and built a giant arms industry there. In
 1945 it had more than 11 million people in uniform, and its army stood in Berlin, Warsaw, Budapest and Bucharest. Four years later it tested
 an atomic bomb of its own.
 

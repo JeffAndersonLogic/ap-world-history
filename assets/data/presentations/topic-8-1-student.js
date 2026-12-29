@@ -409,7 +409,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "1941",
-            "text": "More than **1,500 large factories** move east, away from the Germans."
+            "text": "More than **1,500 factories** move east, away from the Germans."
           },
           {
             "label": "1945",
