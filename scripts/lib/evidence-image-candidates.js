@@ -112,4 +112,77 @@
 // 1914) and a Belgian map of the Balkans after the Treaty of Bucharest (about
 // 1914). All three verified and applied through this workflow.
 
-module.exports = [];
+module.exports = [
+  {
+    "topic": "7.9",
+    "replaces": "Migrant Mother, 1936",
+    "file": "Armisticetrain.jpg",
+    "search": "armistice 1918 Foch railway carriage Compiègne",
+    "title": "After the signing, 11 November 1918",
+    "caption": "After the signing, 11 November 1918",
+    "prompt": "NOTICE. INFER."
+  },
+  {
+    "topic": "7.9",
+    "replaces": "Migrant Mother, 1936",
+    "file": "Fochs_Railway_Car_Second_Time_Around_1940.jpg",
+    "search": "Compiègne railway carriage museum June 1940",
+    "title": "The car pulled out of its museum, June 1940",
+    "caption": "The car pulled out of its museum, June 1940",
+    "prompt": "NOTICE. INFER."
+  },
+  {
+    "topic": "7.9",
+    "replaces": "Migrant Mother, 1936",
+    "file": "Rethondes_Wagon_de_l'Armistice.jpg",
+    "search": "wagon armistice Rethondes musée 1927",
+    "title": "The car in its museum",
+    "caption": "The car in its museum",
+    "prompt": "NOTICE. INFER."
+  },
+  {
+    "topic": "7.9",
+    "replaces": "Migrant Mother, 1936",
+    "file": "Kellogg-Briand-Pen.jpg",
+    "search": "Kellogg-Briand Pact signing Paris 1928",
+    "title": "The pen of the 1928 pact",
+    "caption": "The pen of the 1928 pact",
+    "prompt": "NOTICE. INFER."
+  },
+  {
+    "topic": "7.9",
+    "replaces": "Migrant Mother, 1936",
+    "file": "Ammoniak-Reaktor_1913_Oppau_(retuschiert).jpg",
+    "search": "Haber Bosch ammonia reactor Oppau 1913",
+    "title": "An ammonia reactor from Oppau, 1913",
+    "caption": "An ammonia reactor from Oppau, 1913",
+    "prompt": "NOTICE. INFER."
+  },
+  {
+    "topic": "7.9",
+    "replaces": "Migrant Mother, 1936",
+    "file": "Ammoniak_Reaktor_BASF.jpg",
+    "search": "BASF ammonia reactor Karlsruhe",
+    "title": "A BASF ammonia reactor",
+    "caption": "A BASF ammonia reactor",
+    "prompt": "NOTICE. INFER."
+  },
+  {
+    "topic": "7.9",
+    "replaces": "Migrant Mother, 1936",
+    "file": "WEB_Du_Bois.jpg",
+    "search": "W. E. B. Du Bois portrait photograph",
+    "title": "W. E. B. Du Bois",
+    "caption": "W. E. B. Du Bois",
+    "prompt": "NOTICE. INFER."
+  },
+  {
+    "topic": "7.9",
+    "replaces": "Migrant Mother, 1936",
+    "file": "W.E.B._(William_Edward_Burghardt)_Du_Bois,_1868-1963_LCCN2003681451.jpg",
+    "search": "Du Bois Library of Congress 1919 portrait",
+    "title": "W. E. B. Du Bois, Library of Congress",
+    "caption": "W. E. B. Du Bois, Library of Congress",
+    "prompt": "NOTICE. INFER."
+  }
+];
