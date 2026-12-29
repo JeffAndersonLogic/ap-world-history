@@ -1875,8 +1875,8 @@ module.exports = [
       { zone: [96, 20, 4, 7], label: '', tone: 'sage' },
       { zone: [80.7, 7.6, 2.6, 3], label: '', tone: 'sage' },
       { zone: [122.5, 12, 4, 7], label: 'PHILIPPINES, 1946', labelSide: 'right', tone: 'sage' },
-      { zone: [114, -3, 18, 6], label: 'INDONESIA, 1949', labelSide: 'bottom', tone: 'sage' },
-      { zone: [19, 3, 25, 27], label: 'AFRICA: MOSTLY COLONIES', tone: 'plum' }
+      { zone: [113, -4.9, 19, 4.3], label: 'INDONESIA, 1949', labelSide: 'bottom', tone: 'sage' },
+      { zone: [15, -1, 19, 19], label: 'AFRICA: MOSTLY COLONIES', tone: 'plum' }
     ],
     points: [
       { at: [139.8, 35.4], label: 'Tokyo Bay', note: '2 September 1945', side: 'right' },
@@ -1893,7 +1893,7 @@ module.exports = [
       { kind: 'area', tone: 'sage', text: 'Independent, 1946 to 1949' },
       { kind: 'area', tone: 'plum', text: 'Still mostly under European rule in 1950' }
     ],
-    note: 'BeHistorical instructional map. Shading is approximate, not borders. Independent states in Africa in 1950: Ethiopia, Liberia, Egypt and South Africa, where a white minority ruled. Not every colony is shaded.'
+    note: 'BeHistorical instructional map. Shading is approximate, not borders. Independent states in Africa in 1950: Ethiopia, Liberia, Egypt and South Africa, where a white minority ruled. Not every colony or new state is shaded: Transjordan (1946), for example, is not.'
   },
   {
     id: 'topic-8-5',

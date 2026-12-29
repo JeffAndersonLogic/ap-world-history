@@ -22,7 +22,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "Topic 7.1",
-            "text": "In 1917 a new kind of government took power in Russia. What did it want to end?"
+            "text": "In 1917 a new kind of government took power in Russia. What did it want to change about who owned land and factories?"
           }
         ],
         "turn": "Two world wars are over. Who was **stronger** when the second one ended, and who was **done waiting**?"
@@ -220,8 +220,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "n": "Same day",
-            "text": "... that is quite a separate problem from ... the regions and peoples which owe allegiance to the British Crown.",
-            "note": "The **British Empire** is a different matter."
+            "text": "... quite a separate problem from the progressive evolution of self-governing institutions in the regions and peoples which owe allegiance to the British Crown.",
+            "note": "Self-government in the **British Empire** is a different matter, and a slow one."
           },
           {
             "n": "10 Nov. 1942",
@@ -341,7 +341,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "cine-lower",
       "eyebrow": "IV · Two Allies Come Out on Top · Economic Gains",
       "title": "The war made one economy grow.",
-      "footer": "By **one historian's estimate**, the American economy in 1945 was bigger than those of the other six major powers and Austria put together.",
+      "footer": "By **one historian's estimate**, the American economy in 1945 was bigger than those of **Britain, France, the Soviet Union, Germany, Italy and Japan** put together.",
       "kc": "KC-6.2.IV.C.i",
       "template": {
         "beats": [
@@ -549,7 +549,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "work": "The Challenge to the Colonial Powers",
           "year": "October 1945"
         },
-        "notice": "Compare this with the list of **1919**. Who is being asked?"
+        "notice": "Compare this with **1919**. Is this asking, or telling? Which word shows it?"
       }
     },
     {
@@ -668,7 +668,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "text": "On 2 September 1945 **Ho Chi Minh** declares Vietnam independent."
         },
         "bigger": {
-          "text": "Since 1919 France had refused requests like his. In the war **Japan** pushed the French aside, and then Japan lost."
+          "text": "Since 1919 France had refused requests like Ho Chi Minh's. In the war **Japan** pushed the French aside, and then Japan lost."
         },
         "connect": {
           "text": "For a few weeks **no strong ruler** was in control in Hanoi."

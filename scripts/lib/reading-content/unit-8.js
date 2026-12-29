@@ -84,7 +84,7 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "People in the colonies had asked before. In 1919 a young Vietnamese man in Paris sent the peace conference a list of eight requests. A free press was one of them. The conference did nothing about it. He was the same man, under an earlier name. After the First World War most hopes for <span class=\"kt\">self-government</span>, people running their own affairs, were let down. The winners kept their colonies and took over new lands as mandates."
+            "html": "People in the colonies had asked before. In 1919 a young Vietnamese man in Paris sent the peace conference a list of eight requests. A free press was one of them. The conference did nothing about it. That man was Ho Chi Minh, using an earlier name. After the First World War most hopes for <span class=\"kt\">self-government</span>, people running their own affairs, were let down. The winners kept their colonies and took over new lands as mandates."
           },
           {
             "type": "p",
@@ -92,7 +92,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "<em>All</em> peoples? A few weeks later Churchill told Parliament that they had been thinking mainly of the countries of Europe \"now under the Nazi yoke.\" The British Empire was \"quite a separate problem.\" In 1942 he was blunter: \"I have not become the King's First Minister in order to preside over the liquidation of the British Empire.\" To liquidate a business is to close it down."
+            "html": "<em>All</em> peoples? A few weeks later Churchill told Parliament that they had been thinking mainly of the countries of Europe \"now under the Nazi yoke.\" Self-government in the British Empire was \"quite a separate problem.\" In 1942 he was blunter: \"I have not become the King's First Minister in order to preside over the liquidation of the British Empire.\" To liquidate a business is to close it down."
           },
           {
             "type": "p",
@@ -101,7 +101,7 @@ module.exports = {
         ],
         "callout": {
           "label": "AP Thinking, Continuity and Change",
-          "raw": "<p><strong>Same hope, two wars.</strong> The wish for self-government did not begin in 1945. It kept going from the first war to the second. Watch for what changes: how many people insist on it, and how strong the empires are when they do.</p>"
+          "raw": "<p><strong>Same hope, two wars.</strong> Continuity is what lasts. Change is what is different. As you read on, keep asking two questions. What stayed the same between 1919 and 1945? What was different the second time?</p>"
         }
       },
       {
@@ -174,7 +174,7 @@ module.exports = {
         ],
         "callout": {
           "label": "AP Thinking, Continuity and Change",
-          "raw": "<p><strong>Both at once.</strong> Six new states is change. A continent of colonies in 1950 is continuity. A strong answer holds both, with a date for each.</p>"
+          "raw": "<p><strong>Both at once.</strong> Six new states in Asia is change. A continent of colonies in 1950 is continuity. A strong answer holds both, with a date for each.</p>"
         }
       },
       {
@@ -196,7 +196,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "So this was the world in which the Cold War began. The old empires were weaker. Two allies who did not trust each other were stronger than anyone else. And hundreds of millions of people were about to choose new governments, while both superpowers cared what they would choose. What did the two of them disagree about? That is Topic 8.2."
+            "html": "So this was the world in which the Cold War began. The old empires were weaker, two allies were stronger than anyone else, and people in the colonies were done waiting. What did the two allies disagree about? That is Topic 8.2."
           }
         ],
         "callout": {
@@ -205,7 +205,7 @@ module.exports = {
         }
       }
     ],
-    "takeaway": "The <strong>context</strong> of the Cold War is a world in which the Second World War had moved the power. The <strong>old empires</strong> came out weaker in money, soldiers and reputation. <strong>Two allies</strong> came out on top: the United States with a huge economy and new technology, and the Soviet Union with a huge army and terrible losses. People in the <strong>colonies</strong>, let down after the First World War, now insisted on governing themselves, and between 1946 and 1949 the first new states appeared. Some things kept going: empires tried to come back, almost all of Africa was still ruled from Europe in 1950, and the two allies had never fully trusted each other.",
+    "takeaway": "The <strong>context</strong> of the Cold War is a world in which the Second World War had moved the power. The <strong>old empires</strong> came out weaker in money, soldiers and reputation. <strong>Two allies</strong> came out on top: the United States with a huge economy and new technology, and the Soviet Union with a huge army and terrible losses. People in the <strong>colonies</strong>, let down after the First World War, now insisted on governing themselves, and between 1946 and 1949 new states appeared. Some things kept going: empires tried to come back, almost all of Africa was still ruled from Europe in 1950, and the two allies had never fully trusted each other.",
     "checkBadge": "Check Your Thinking",
     "checkTitle": "Three Questions, One Bigger Picture",
     "questions": [

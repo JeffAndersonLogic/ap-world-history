@@ -112,7 +112,7 @@ window.BEHISTORICAL_TEACHING = {
       { label: 'V', title: 'The empires try to come back', kc: HOPE, points: [
         'Dutch and French soldiers return',
         'Manchester, October 1945: "determined to be free"',
-        'Six new states by 1949; Africa in 1950'
+        'New states by 1949; Africa in 1950'
       ] },
       { label: 'VI', title: 'Two days in February', kc: LO, points: [
         '20 and 21 February 1947: India, then Greece',
@@ -206,7 +206,7 @@ window.BEHISTORICAL_TEACHING = {
         questions: [
           { label: 'Topic 7.5', text: 'After the First World War, what happened to most colonies that hoped to rule themselves?' },
           { label: 'Topic 7.7', text: 'What did a total war demand from factories and from ordinary people?' },
-          { label: 'Topic 7.1', text: 'In 1917 a new kind of government took power in Russia. What did it want to end?' }
+          { label: 'Topic 7.1', text: 'In 1917 a new kind of government took power in Russia. What did it want to change about who owned land and factories?' }
         ],
         turn: 'Two world wars are over. Who was **stronger** when the second one ended, and who was **done waiting**?'
       },
@@ -215,7 +215,7 @@ window.BEHISTORICAL_TEACHING = {
         keys: ['Fast answers, no reteaching', '7.5: colonies stayed; mandates added', '7.7: everything, for years', '7.1: Communists; private ownership', 'Then ask who gained'],
         land: [
           'No notes. Take fast answers and do not reteach.',
-          'Accept: they stayed colonies, and lands taken from the losers became mandates (7.5); weapons, work, food, money and lives (7.7); private ownership of land and factories, or rule by the rich (7.1).',
+          'Accept: they stayed colonies, and lands taken from the losers became mandates (7.5); weapons, work, food, money and lives (7.7); an end to private ownership of land and factories (7.1).',
           '7.5 returns in section II, 7.7 in sections III and IV, and 7.1 in section VI.'
         ],
         ask: 'If a war takes everything a country has, can that country still win and be weaker?',
@@ -385,7 +385,7 @@ window.BEHISTORICAL_TEACHING = {
         quoted: true, notesLabel: 'What it means',
         clauses: [
           { n: '9 Sept. 1941', text: '... we had in mind, primarily, ... the States and nations of Europe now under the Nazi yoke ...', note: 'Mostly the countries **Hitler** had taken.' },
-          { n: 'Same day', text: '... that is quite a separate problem from ... the regions and peoples which owe allegiance to the British Crown.', note: 'The **British Empire** is a different matter.' },
+          { n: 'Same day', text: '... quite a separate problem from the progressive evolution of self-governing institutions in the regions and peoples which owe allegiance to the British Crown.', note: 'Self-government in the **British Empire** is a different matter, and a slow one.' },
           { n: '10 Nov. 1942', text: 'I have not become the King\'s First Minister in order to preside over the liquidation of the British Empire.', note: 'To liquidate a business is to **close it down**.', key: true }
         ],
         source: 'House of Commons, 9 September 1941 (Hansard); speech in London, 10 November 1942 (New York Times text).'
@@ -495,7 +495,7 @@ window.BEHISTORICAL_TEACHING = {
     {
       phase: 'america', kind: 'cine-lower', eyebrow: 'IV · Two Allies Come Out on Top · Economic Gains', kc: SHIFT,
       title: 'The war made one economy grow.',
-      footer: 'By **one historian\'s estimate**, the American economy in 1945 was bigger than those of the other six major powers and Austria put together.',
+      footer: 'By **one historian\'s estimate**, the American economy in 1945 was bigger than those of **Britain, France, the Soviet Union, Germany, Italy and Japan** put together.',
       template: {
         beats: [
           { label: 'At home', text: 'No city on the American mainland is **bombed**.' },
@@ -634,7 +634,7 @@ window.BEHISTORICAL_TEACHING = {
       template: {
         quote: 'We are determined to be free. We want education. We want the right to earn a decent living ...',
         attribution: { author: 'Fifth Pan-African Congress, Manchester, England', work: 'The Challenge to the Colonial Powers', year: 'October 1945' },
-        notice: 'Compare this with the list of **1919**. Who is being asked?'
+        notice: 'Compare this with **1919**. Is this asking, or telling? Which word shows it?'
       },
       notes: {
         minutes: 2,
@@ -642,10 +642,10 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'Delegates from Africa and the Caribbean met in a town hall in Manchester. Among them were Kwame Nkrumah and Jomo Kenyatta, who would later lead Ghana and Kenya. They return in 8.5.',
           'The same statement says that if the Western world is still "determined to rule mankind by force," then Africans, "as a last resort," may have to use force to win freedom.',
-          'In 1919 a list went to the winners. In 1945 the colonized speak to each other and tell the powers what they will do.'
+          'In 1919 a list went to the winners. In 1945 the delegates tell the colonial powers what they are going to do. A second statement from the same meeting speaks to workers and farmers in the colonies.'
         ],
-        ask: 'Which word shows that this is not a request?',
-        listenFor: 'Determined.',
+        ask: 'Is this asking, or telling? Which word shows it?',
+        listenFor: 'Telling. "Determined."',
         ap: 'KC-6.2.II: "increasing anti-imperialist sentiment."'
       }
     },
@@ -664,9 +664,9 @@ window.BEHISTORICAL_TEACHING = {
       },
       notes: {
         minutes: 2,
-        keys: ['Six new states in four years', 'Four empires\' lands, one direction', 'Ceylon is now Sri Lanka', 'Africa 1950: the continuity', 'Fill in row 3 of the chart'],
+        keys: ['Six of the new states, 1946 to 1949', 'Three empires\' lands, one direction', 'Ceylon is now Sri Lanka', 'Africa 1950: the continuity', 'Fill in row 3 of the chart'],
         land: [
-          'This is the "dissolution of empires and the restructuring of states" in the Key Concept.',
+          'This is the "dissolution of empires and the restructuring of states" in the Key Concept. It is not a full list: Transjordan, for example, left British control in 1946.',
           'Burma became independent in January 1948 and Ceylon in February. Burma is now Myanmar, and Ceylon is Sri Lanka. Indonesia had declared its independence in 1945 and fought for four years before the Netherlands accepted it.',
           'In 1950 the independent states of Africa were Ethiopia, Liberia, Egypt and South Africa, where a white minority ruled. Libya followed in 1951.',
           'How these countries won independence is Topic 8.5. India\'s partition is 8.6.'
@@ -727,7 +727,7 @@ window.BEHISTORICAL_TEACHING = {
       title: 'Put one event inside the bigger picture.',
       template: {
         event: { text: 'On 2 September 1945 **Ho Chi Minh** declares Vietnam independent.' },
-        bigger: { text: 'Since 1919 France had refused requests like his. In the war **Japan** pushed the French aside, and then Japan lost.' },
+        bigger: { text: 'Since 1919 France had refused requests like Ho Chi Minh\'s. In the war **Japan** pushed the French aside, and then Japan lost.' },
         connect: { text: 'For a few weeks **no strong ruler** was in control in Hanoi.' },
         so: { text: 'A hope that was already old finally had its **chance**.' }
       },

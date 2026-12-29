@@ -73,8 +73,8 @@
     <ellipse cx="1226.7" cy="388.9" rx="17.8" ry="38.9" fill="#B6C2A2" fill-opacity="0.5" stroke="#5E6B4C" stroke-width="4"/>
     <ellipse cx="1158.7" cy="457.8" rx="11.6" ry="16.7" fill="#B6C2A2" fill-opacity="0.5" stroke="#5E6B4C" stroke-width="4"/>
     <ellipse cx="1344.4" cy="433.3" rx="17.8" ry="38.9" fill="#B6C2A2" fill-opacity="0.5" stroke="#5E6B4C" stroke-width="4"/>
-    <ellipse cx="1306.7" cy="516.7" rx="80.0" ry="33.3" fill="#B6C2A2" fill-opacity="0.5" stroke="#5E6B4C" stroke-width="4"/>
-    <ellipse cx="884.4" cy="483.3" rx="111.1" ry="150.0" fill="#B49AA8" fill-opacity="0.5" stroke="#6B4A5A" stroke-width="4"/>
+    <ellipse cx="1302.2" cy="527.2" rx="84.4" ry="23.9" fill="#B6C2A2" fill-opacity="0.5" stroke="#5E6B4C" stroke-width="4"/>
+    <ellipse cx="866.7" cy="505.6" rx="84.4" ry="105.6" fill="#B49AA8" fill-opacity="0.5" stroke="#6B4A5A" stroke-width="4"/>
   </g>
   <g id="flows">
     
@@ -84,8 +84,8 @@
     <text class="region halo" x="1111.1" y="205.8" text-anchor="middle" fill="#1A1C1D"><tspan x="1111.1" dy="0">SOVIET UNION</tspan></text>
     <text class="region halo" x="1084.2" y="384.8" text-anchor="end" fill="#1A1C1D"><tspan x="1084.2" dy="0">INDIA AND</tspan><tspan x="1084.2" dy="25">PAKISTAN, 1947</tspan></text>
     <text class="region halo" x="1380.2" y="440.3" text-anchor="start" fill="#1A1C1D"><tspan x="1380.2" dy="0">PHILIPPINES,</tspan><tspan x="1380.2" dy="25">1946</tspan></text>
-    <text class="region halo" x="1306.7" y="576.0" text-anchor="middle" fill="#1A1C1D"><tspan x="1306.7" dy="0">INDONESIA, 1949</tspan></text>
-    <text class="region halo" x="884.4" y="659.3" text-anchor="middle" fill="#1A1C1D"><tspan x="884.4" dy="0">AFRICA: MOSTLY</tspan><tspan x="884.4" dy="25">COLONIES</tspan></text>
+    <text class="region halo" x="1302.2" y="577.1" text-anchor="middle" fill="#1A1C1D"><tspan x="1302.2" dy="0">INDONESIA, 1949</tspan></text>
+    <text class="region halo" x="866.7" y="637.1" text-anchor="middle" fill="#1A1C1D"><tspan x="866.7" dy="0">AFRICA: MOSTLY</tspan><tspan x="866.7" dy="25">COLONIES</tspan></text>
   </g>
   <g id="places">
     <line class="leader" x1="1421.3" y1="303.3" x2="1421.3" y2="277.3"/>
@@ -132,5 +132,5 @@
   </g>
 
   <rect x="0" y="948" width="1600" height="52" fill="url(#paper)" opacity=".93"/>
-  <text class="tiny" x="46" y="980">BeHistorical instructional map. Shading is approximate, not borders. Independent states in Africa in 1950: Ethiopia, Liberia, Egypt and South Africa, where a white minority ruled. Not every colony is shaded.</text>
+  <text class="tiny" x="46" y="980">BeHistorical instructional map. Shading is approximate, not borders. Independent states in Africa in 1950: Ethiopia, Liberia, Egypt and South Africa, where a white minority ruled. Not every colony or new state is shaded: Transjordan (1946), for example, is not.</text>
 </svg>

@@ -86,7 +86,7 @@ Then a second war came, and the winners wrote another promise. In August 1941 Fr
 Churchill met on warships off Newfoundland and signed the **Atlantic Charter**. It said that they respected "the right of
 all peoples to choose the form of government under which they will live." All peoples? Three weeks later
 Churchill told Parliament that they had been thinking mainly of "the States and nations of Europe now under the Nazi
-yoke." The British Empire was "quite a separate problem." In November 1942 he put it more bluntly: "I have not become the
+yoke." Self-government in the British Empire was "quite a separate problem." In November 1942 he put it more bluntly: "I have not become the
 King's First Minister in order to preside over the liquidation of the British Empire." To liquidate a
 business is to close it down and sell what is left.
 

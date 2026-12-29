@@ -58,7 +58,7 @@ module.exports = {
           heading: 'Eight requests',
           blocks: [
             { p: `In June <span class="num">1919</span> the winners of the First World War were in Paris, deciding what the peace would look like. A list arrived, dated <span class="num">18</span> June. It was signed Nguyen Ai Quoc, a name that means something like "Nguyen who loves his country." The man who sent it came from Vietnam, which was a French colony. He had worked on it with other Vietnamese living in Paris. Later he would be known as Ho Chi Minh.` },
-            { p: `The list is surprisingly polite. It says that it is "waiting for the sacred right of nations to <span class="kt">self-determination</span>." While it waits, it makes eight requests. It asks for freedom for political prisoners. It asks for the same protection in court that Europeans had. It asks for freedom of the press and of opinion, for schools, and for government by laws and not by orders. It asks for one elected Vietnamese representative in the French parliament.` },
+            { p: `The list is surprisingly polite. The writers say that they are waiting for the world to recognize "the sacred right of all peoples to decide their own destiny." That idea is called <span class="kt">self-determination</span>. While they wait, they offer eight "humble claims." It asks for freedom for political prisoners. It asks for the same protection in court that Europeans had. It asks for freedom of the press and of speech, for schools, and for government by laws and not by orders. It asks for an elected Vietnamese delegation that could tell the French parliament what people there needed.` },
             { p: `Look at what is not there. The list does not ask for independence. It asks France to live up to its own ideas. The conference never officially answered it.` }
           ]
         },
@@ -72,14 +72,14 @@ module.exports = {
         {
           heading: 'A declaration that quotes',
           blocks: [
-            { p: `On <span class="num">2</span> September he read a <span class="kt">declaration of independence</span> to a huge crowd. It opens with words from the American declaration of <span class="num">1776</span> and then from the French declaration of <span class="num">1791</span>. "Those are undeniable truths," it says. "Nevertheless, for more than eighty years, the French imperialists, abusing the standard of Liberty, Equality, and Fraternity, have violated our Motherland and oppressed our fellow-citizens."` },
+            { p: `On <span class="num">2</span> September he read a <span class="kt">declaration of independence</span> to a huge crowd. It opens with words from the American declaration of <span class="num">1776</span> and then from the French declaration of <span class="num">1791</span>. "Those are undeniable truths," it says. "Nevertheless, for more than eighty years, the French imperialists, abusing the standard of Liberty, Equality, and Fraternity, have violated our Fatherland and oppressed our fellow-citizens."` },
             { p: `The move is the same as in <span class="num">1919</span>: he takes his rulers' own words and holds them up. The ending is different. "We break off all relations of a colonial character with France." There is nothing in that sentence for a conference to answer.` },
             { note: { kind: 'misconception', label: 'Common mistake to avoid', html: `Do not write that the Second World War gave people in the colonies the idea of freedom. The list of <span class="num">1919</span> shows that the idea was already there. The war changed how strong the empires were and how long people were ready to wait.` } }
           ]
         }
       ],
       useThis: {
-        tool: `One person, two documents. The list of <span class="num">1919</span> and the declaration of <span class="num">1945</span> let you show continuity (the hope, and the use of the ruler's own ideals) and change (from asking to announcing) with a single example.`,
+        tool: `One person, two documents. The list of <span class="num">1919</span> and the declaration of <span class="num">1945</span> come from the same man, <span class="num">26</span> years apart. Lay them side by side. What is in both? What is only in the second? One pair can give you a continuity and a change.`,
         limit: `One man's path does not stand for everyone. Many people in the colonies never became Communists, and many wanted equal rights inside an empire before they wanted to leave it.`,
         comparison: `Compare the Indian National Congress, which also moved from asking for a larger share in government to demanding full independence (Topic <span class="num">7.5</span>), by a different road.`
       },
@@ -110,7 +110,7 @@ module.exports = {
         {
           heading: 'Churchill explains',
           blocks: [
-            { p: `People asked at once whether "all peoples" meant the British Empire. On <span class="num">9</span> September Churchill answered in Parliament. "At the Atlantic meeting, we had in mind, primarily, the restoration of the sovereignty, self-government and national life of the States and nations of Europe now under the Nazi yoke." The peoples of the Empire, he said, were "quite a separate problem."` },
+            { p: `People asked at once whether "all peoples" meant the British Empire. On <span class="num">9</span> September Churchill answered in Parliament. "At the Atlantic meeting, we had in mind, primarily, the restoration of the sovereignty, self-government and national life of the States and nations of Europe now under the Nazi yoke." Self-government in the British Empire, he said, was "quite a separate problem."` },
             { p: `The next year he was even plainer: "I have not become the King's First Minister in order to preside over the liquidation of the British Empire." <span class="kt">Liquidation</span> is a word from business. It means closing something down and selling what is left.` }
           ]
         },
@@ -214,7 +214,7 @@ module.exports = {
         }
       ],
       useThis: {
-        tool: `Pair one gain with what it let a country do. "It had more factories" is a fact. "It could supply its own army and its allies at the same time" is an explanation.`,
+        tool: `Pair one gain with what it let a country do. "The Soviet Union moved factories east" is a fact. "It could go on building tanks after it lost its western cities" is an explanation. Do the same with the gain you choose.`,
         limit: `Size of the economy does not explain the Soviet Union. If you use only Harrison's totals you will not be able to say why it was a superpower. Add the army, the arms industry and where its soldiers stood in <span class="num">1945</span>.`,
         comparison: `Compare Japan and Germany, which were great powers in <span class="num">1939</span>. In <span class="num">1945</span> both were occupied, and neither had an army of its own.`
       },
@@ -259,7 +259,7 @@ module.exports = {
         }
       ],
       useThis: {
-        tool: `Change in tone. Put "waiting for the sacred right of nations" (<span class="num">1919</span>) beside "We are determined to be free" (<span class="num">1945</span>). Two short quotations can carry a whole paragraph on change over time.`,
+        tool: `Change in tone. Put "the following humble claims" (<span class="num">1919</span>) beside "We are determined to be free" (<span class="num">1945</span>). What does each one tell you about who has the power to decide? Two short quotations can carry a paragraph on change over time.`,
         limit: `A statement shows what people demanded, not what they had the power to get. Use it with something that happened, such as a new state or a strike.`,
         comparison: `Compare the Indian National Congress of <span class="num">1885</span> to <span class="num">1945</span>: another organization that began with educated leaders and grew stronger when workers and farmers joined it.`
       },

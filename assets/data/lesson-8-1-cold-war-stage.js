@@ -130,7 +130,7 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "After the First World War most hopes for **self-government**, people running their own affairs, were let down. In **1919** the same Ho Chi Minh, under an earlier name, sent the peace conference a list of eight requests. The conference did nothing about it.",
           "In **August 1941** Franklin Roosevelt and Winston Churchill agreed on the **Atlantic Charter**. It spoke of \"the right of all peoples to choose the form of government under which they will live.\"",
-          "Churchill told Parliament that they had been thinking mainly of Europe \"now under the Nazi yoke.\" The British Empire was \"quite a separate problem.\"",
+          "Churchill told Parliament that they had been thinking mainly of Europe \"now under the Nazi yoke.\" Self-government in the British Empire was \"quite a separate problem.\"",
           "People in the colonies read it as written. In **1943** the Nigerian editor **Nnamdi Azikiwe** took a paper to London called \"The Atlantic Charter and British West Africa.\" The African National Congress in South Africa said that the \"acid test\" of the promise was whether it applied to Africa."
         ],
         image: {
@@ -143,9 +143,9 @@ window.BEHISTORICAL_LESSON = {
       {
         title: "III. The Old Empires Come Out Weaker",
         bullets: [
-          "**The idea that they could not be beaten.** In **February 1942** Japan captured Singapore, Britain's great base in Southeast Asia, and tens of thousands of prisoners. Japan pushed the Dutch out of Indonesia too. Its own rule was harsh, but millions had now seen European rulers beaten.",
-          "**Soldiers.** About **2.5 million** men served in the Indian Army, the largest volunteer army of the war. Many Indians asked why they should fight for the freedom of others and not have it themselves.",
-          "**Money.** In August 1945 the United States stopped **Lend-Lease**, the supplies it had been sending its allies. Britain borrowed **$3.75 billion** from the Americans and owed India more than a billion pounds. In 1946 it began to ration bread.",
+          "Three things had held the empires up, and the war shook each one. The first was **the idea that they could not be beaten**. In **February 1942** Japan captured Singapore, Britain's great base in Southeast Asia, and tens of thousands of prisoners. Japan pushed the Dutch out of Indonesia too. Its own rule was harsh, but millions had now seen European rulers beaten.",
+          "The second was **soldiers**. About **2.5 million** men served in the Indian Army, the largest volunteer army of the war. Many Indians asked why they should fight for the freedom of others and not have it themselves.",
+          "The third was **money**. In August 1945 the United States stopped **Lend-Lease**, the supplies it had been sending its allies. Britain borrowed **$3.75 billion** from the Americans and owed India more than a billion pounds. In 1946 it began to ration bread.",
           "Britain was on the winning side. Winning was not the same as gaining."
         ],
         image: {
@@ -191,7 +191,7 @@ window.BEHISTORICAL_LESSON = {
           "On **20 February 1947** the British government told Parliament that it would hand over power in India by June 1948 at the latest.",
           "The **next day** a British diplomat in Washington handed over two notes. Britain had been paying to support Greece and Turkey, partly to keep out Soviet influence. It could not go on. Would the United States take over?",
           "On **12 March** President Harry Truman asked Congress for the money. One power was stepping back, and another was stepping in.",
-          "The two superpowers had been partners because they shared an enemy. The United States had not even recognized the Soviet government until **1933**. At **Yalta** in February 1945 they promised freed Europe the right to choose its own governments. In Eastern Europe, where the Soviet army stood, the promise was not kept."
+          "The two superpowers had been partners because they shared an enemy. The United States had not even recognized the Soviet government until **1933**. At **Yalta** in February 1945 they promised freed Europe \"the right of all people to choose the form of government under which they will live.\" It was the Charter's sentence again. In Eastern Europe, where the Soviet army stood, the promise was not kept."
         ],
         image: {
           title: "East meets West, April 1945",

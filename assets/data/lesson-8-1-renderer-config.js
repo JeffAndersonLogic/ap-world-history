@@ -77,7 +77,7 @@
     desc: 'A country wins a world war, and then has to ration bread.',
     intro: 'Britain never rationed bread during the Second World War.',
     detail: 'It began on 21 July 1946, more than a year after the war in Europe was over.',
-    text: 'Britain rationed many things during the Second World War: meat, butter, sugar, clothes. It never rationed bread. Then it won. On 21 July 1946, more than a year after the war in Europe had ended, the government told people that they could not buy bread without handing over a coupon. A man who did heavy work could have 15 ounces a day. Wheat was short all over the world. Britain was also in charge of a part of Germany, the country it had just beaten, and people there were close to starving. In Parliament angry members asked whether bread was being kept from British families in order to feed Germans. Another member answered that letting millions of people starve would have been a disaster. Bread rationing lasted for two years.',
+    text: 'Britain rationed many things during the Second World War: meat, butter, sugar, clothes. It never rationed bread. Then it won. On 21 July 1946, more than a year after the war in Europe had ended, the government told people that they could not buy bread without handing over a coupon. A man who did heavy work could have 15 ounces a day. Wheat was short all over the world. Britain was also in charge of a part of Germany, the country it had just beaten, and people there were close to starving. Some people complained that Britain was feeding Germans while its own families went short. In Parliament one member said that letting millions of Germans starve would have been a disaster. Bread rationing lasted for two years.',
     prompt: 'You live in Britain in the summer of 1946. Your country has won a world war, rules a huge empire, and has just given you a coupon for bread. In two or three sentences, say what you might think about spending money to keep that empire, and why.'
   };
 
@@ -87,7 +87,7 @@
     intro: 'Contextualization means putting an event inside the bigger picture and saying how that picture shaped it. In class you used three questions. Now use them on one note that a British diplomat handed over in Washington.',
     steps: [
       { label: 'The event', text: '21 February 1947. Britain tells the United States that it finds it "impossible to grant further financial assistance to Greece." It hopes that the United States will take over.' },
-      { label: 'What was already going on?', text: 'Britain had ruled the largest empire in the world and was used to paying for power far from home. What had that already begun to cost it before 1947? Look back at your First & 10 or your chart.' },
+      { label: 'What was already going on?', text: 'Britain had ruled the largest empire in the world and was used to paying for power far from home. Before this note, what was Britain already having trouble paying for, or paying back? Give one example. Look back at your First & 10 or your chart.' },
       { label: 'What changed?', text: 'Read these figures. By one historian\'s estimate the American economy was about three times the size of Britain\'s in 1939. In 1945 it was more than four times the size. What happened in between?' },
       { label: 'What did that make possible?', text: 'Do not stop at a list. Say how the bigger picture made this note necessary, or made it likely that the United States would say yes.' }
     ],
@@ -101,7 +101,7 @@
       cardDesc: 'Economic and technological gains, one older power that lost ground, and the balance between them.',
       learningTargets: [lesson.learningTargets[1].target],
       successCriteria: [lesson.successCriteria[1].criteria, lesson.successCriteria[2].criteria],
-      prompt: 'Explain how the Second World War shifted the global balance of power. First, choose a victorious nation that came out more powerful. Explain how ONE economic gain and ONE technological gain made it stronger. A gain in what a country can build, such as weapons and factories, counts. Then choose ONE country that had been a great power before the war, and explain how it lost ground. Finish with one sentence that says why you need both halves to explain a shift in the balance of power.',
+      prompt: 'Explain how the Second World War shifted the global balance of power. First, choose a victorious nation that came out more powerful. Explain how ONE economic gain and ONE technological gain made it stronger. For the economic gain, new factories or more weapons being built will count. Then choose ONE country that had been a great power before the war, and explain how it lost ground. Finish with one sentence that says why you need both halves to explain a shift in the balance of power.',
       responseType: 'Checkpoint 1',
       skill: 'Continuity and Change',
       terms: ['balance of power', 'superpower', 'economy', 'technology', 'atomic bomb', 'penicillin', 'radar', 'arms industry', 'factories', 'Lend-Lease', 'loan', 'debt', 'rationing', 'Britain', 'France', 'Germany', 'Japan'],
@@ -113,11 +113,11 @@
       cardDesc: 'Two parts of the bigger picture, and how they shaped the beginning of the Cold War.',
       learningTargets: [lesson.learningTargets[0].target, lesson.learningTargets[2].target],
       successCriteria: [lesson.successCriteria[0].criteria, lesson.successCriteria[3].criteria],
-      prompt: 'Explain the historical context of the Cold War. First, explain how people in the colonies pushed for self-government between 1919 and 1950. Name ONE thing that stayed the same and ONE thing that changed, with an example of each. Then zoom out. Begin a sentence with "The Cold War began in a world where ..." and use it to connect that push for self-government, or the shift in the balance of power, to the beginning of the Cold War. Finish with "This mattered because ..."',
+      prompt: 'Explain the historical context of the Cold War. First, explain how people in the colonies pushed for self-government between 1919 and 1950. Name ONE thing that stayed the same and ONE thing that changed, with an example of each. Say how that push helped to break up an empire, and name one new state. Then zoom out. Begin a sentence with "The Cold War began in a world where ..." and use it to connect that push for self-government, or the shift in the balance of power, to the beginning of the Cold War. Finish with "This mattered because ..."',
       responseType: 'Checkpoint 2',
       skill: 'Contextualization',
       terms: ['context', 'Cold War', 'self-government', 'Atlantic Charter', 'mandates', 'Pan-African', 'anti-imperialist', 'decolonization', 'balance of power', 'superpower', 'Yalta Conference', 'Ho Chi Minh', 'Nnamdi Azikiwe', 'new states'],
-      focus: ['Give a date and an example for what stayed the same, and another for what changed.', 'Choose one part of the bigger picture and connect it to the Cold War.', 'After "This mattered because," say how it shaped the beginning of the Cold War. Do not only list what else was happening.']
+      focus: ['Give a date and an example for what stayed the same, and another for what changed.', 'Name one new state, and say how the push for self-government helped it to leave an empire.', 'Choose one part of the bigger picture and connect it to the Cold War.', 'After "This mattered because," say how it shaped the beginning of the Cold War. Do not only list what else was happening.']
     }
   ];
 
@@ -147,7 +147,7 @@
       url: '../assets/images/commons/a-ration-book-and-clothing-coupon-book-as-issued-to-british-civilians-e8929c.jpg',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:A_ration_book_and_clothing_coupon_book_as_issued_to_British_civilians_during_the_Second_World_War._D11310.jpg',
       caption: 'A ration book and a clothing coupon book, photographed by the British government during the war. Rationing did not end with the war. In July 1946 bread was added to the list. Ministry of Information photograph. Public domain.',
-      prompt: 'NOTICE the dates on the clothing book, and then read the caption. INFER what it says about Britain that people still needed books like these after it had won. What does this object help you show about power? What would you need to see to know how people felt about it?'
+      prompt: 'NOTICE the date on the clothing book. It is from the middle of the war. The caption says that rationing went on after the war. INFER what that tells you about a country that had just won. What does this object help you show about power? What would you need to see to know how people felt about it?'
     },
     {
       title: 'Six Economies, 1939 and 1945',
@@ -164,9 +164,9 @@
     {
       title: 'Hanoi: A Declaration, 1945',
       label: 'Declaration · Vietnam, 2 September 1945 · quoted',
-      alt: 'Two passages from a declaration. First: “All the peoples on the Earth are equal from birth, all the peoples have a right to live, to be happy and to be free.” Second: “The French have fled, the Japanese have capitulated, Emperor Bao Dai has abdicated.”',
+      alt: 'Two passages from a declaration. First: “All the peoples on the Earth are equal from birth, all the peoples have a right to live, to be happy and free.” Second: “The French have fled, the Japanese have capitulated, Emperor Bao Dai has abdicated.”',
       sourceText: [
-        '"All the peoples on the Earth are equal from birth, all the peoples have a right to live, to be happy and to be free."',
+        '"All the peoples on the Earth are equal from birth, all the peoples have a right to live, to be happy and free."',
         '"The French have fled, the Japanese have capitulated, Emperor Bao Dai has abdicated."'
       ],
       caption: 'Two passages from the Declaration of Independence that Ho Chi Minh read in Hanoi, translated from Vietnamese. "Capitulated" means surrendered. "Abdicated" means gave up the throne. The first line follows a quotation from the American declaration of 1776.',
