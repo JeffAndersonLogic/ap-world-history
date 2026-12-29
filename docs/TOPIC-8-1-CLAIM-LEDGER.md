@@ -124,3 +124,18 @@ NARROWED, REMOVED or NEEDS JEFF; OPEN means not yet checked, and no OPEN row may
 | R2 | Deep reading 04: many atomic scientists were refugees from Germany, Italy and Hungary, not from occupied countries | FIXED |
 | R3 | "More than 1,500 large factories": a more detailed count is 1,523 in all, more than 1,360 of them large | FIXED: "more than 1,500 factories, most of them large" on every surface |
 | R4 | The Soviet figure for 1945 comes from Harrison's online correction, not the printed book | FIXED: the later correction is named |
+
+### Pass 3, 2026-12-29: page truth, readability, CED, ownership (10 findings)
+
+| # | Finding | Disposition |
+|---|---|---|
+| S1 | No required page says how the push for self-government connects to the start of the Cold War | PENDING |
+| S2 | Slide 8 projects an answer to the first half of Checkpoint 2 | PENDING |
+| S3 | Checkpoint 1 allows the Soviet Union, but no page tells students which Soviet technological gain counts | PENDING |
+| S4 | Slide 12: the notes point at a white flag and an officer the crop cuts off | PENDING |
+| S5 | Model answer notes accept three changes that are not ways of pushing for self-government | PENDING |
+| S6 | First & 10 section 6: "strong enough to object" to what? | PENDING |
+| S7 | Slide 9: the text covers Roosevelt | PENDING |
+| S8 | Slide 18: "Four of them" never named | PENDING |
+| S9 | Evidence Lab: the Singapore picture description says all British officers have their backs to the camera | PENDING |
+| S10 | Slide 2 notes say 7.1 returns in section VI; deep reading 01, "It asks" is unclear | PENDING |
