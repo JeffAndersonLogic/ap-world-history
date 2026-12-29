@@ -163,7 +163,7 @@ module.exports = {
           heading: 'Five weeks of choices',
           blocks: [
             { p: `On <span class="num">28</span> June <span class="num">1914</span> a young Bosnian Serb, Gavrilo Princip, shot Archduke Franz Ferdinand, the heir to Austria-Hungary's throne, and his wife Sophie in Sarajevo. Austria-Hungary's leaders wanted to punish Serbia, but they feared Russia. So they asked Germany. On <span class="num">5</span> and <span class="num">6</span> July Germany answered in secret that its emperor would "faithfully stand by Austria-Hungary."` },
-            { p: `Each step after that was a decision. Austria-Hungary sent Serbia a list of demands. Serbia accepted most of them. Austria-Hungary declared war anyway, on <span class="num">28</span> July. Russia began to get its huge army ready. Germany declared war on Russia, then on France, and marched through Belgium to reach France quickly. Britain declared war on Germany on <span class="num">4</span> August.` },
+            { p: `Each step after that was a decision. Austria-Hungary sent Serbia a list of demands. Serbia agreed to many of them and offered to let other countries settle the rest. Austria-Hungary declared war anyway, on <span class="num">28</span> July. Russia began to get its huge army ready. Germany declared war on Russia, then on France, and marched through Belgium to reach France quickly. Britain declared war on Germany on <span class="num">4</span> August.` },
             { p: `Now look at what the <span class="kt">alliance</span> did. It had helped build the pressure for years. In five weeks it did a second job: it made a small war big. A cause can do both.` }
           ]
         },

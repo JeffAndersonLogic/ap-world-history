@@ -389,7 +389,7 @@ window.BEHISTORICAL_TEACHING = {
       ], links: ['then', 'so', 'so', 'then'] },
       notes: { minutes: 2,
         keys: ['28 June to 4 August 1914', 'Each link is a decision', 'Germany\'s promise: 5 and 6 July', 'Empires bring in India and Africa', 'About nine million soldiers died'],
-        land: ['Read each card as a choice made by people. Germany could have said no in early July. Austria-Hungary could have accepted Serbia\'s answer, which gave way on most points. Russia could have waited.',
+        land: ['Read each card as a choice made by people. Germany could have said no in early July. Austria-Hungary could have accepted Serbia\'s answer, which agreed to many of its demands and offered to let other countries settle the rest. Russia could have waited.',
           'Germany declared war on Russia on 1 August and on France on 3 August, and marched into Belgium on 4 August. Britain declared war that night.',
           'Because these powers ruled empires, soldiers from India and Africa were soon fighting. That is alliances and empire making the war bigger.',
           'The scene is a reconstruction of Paris in early August 1914: people read the order calling up the army.'],

@@ -93,7 +93,7 @@
     intro: 'In class you watched one claim get tested: "Competition for empire mattered most." Now test a different one yourself. First, an everyday example. Someone says, "Our team lost because of the referee." You could find more evidence that agrees: two bad calls. You could find evidence that argues back: we missed nine free throws. Then you rewrite it: "Two bad calls hurt us, but we lost because we missed nine free throws." The last sentence is the strongest, because it has already answered the other side.',
     steps: [
       { label: 'The claim to test', text: '"The most significant cause of global conflict was the rise of dictators, because they chose war."' },
-      { label: 'Corroborate', text: 'Find evidence that agrees. Look at the 1930s. What did Hitler tell his commanders in November 1937? What did Mussolini do in 1935?' },
+      { label: 'Corroborate', text: 'Find evidence that agrees. Look at the 1930s. What did Hitler tell his commanders in November 1937? What did Mussolini, the dictator of Italy, order in 1935?' },
       { label: 'Qualify', text: 'Find evidence that argues back. The claim says "global conflict," and there were two world wars. Who made the choices in July 1914? Were the leaders of those countries dictators like Hitler?' },
       { label: 'Modify', text: 'Rewrite the claim so that it fits both. Words that help: "in the 1930s," "in both wars," "but," "especially," "only when."' }
     ],

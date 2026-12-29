@@ -90,3 +90,13 @@ Page truth and readability, 12 findings; history, 15 (two of them the same as pa
 ### Pass 2, 2026-12-29 (two fresh reviewers)
 
 Page truth, 1 finding; history, 4 (one the same). **All four fixed:** the great-power crisis line, corrected in pass 1, still had no starting date (Austria and Prussia fought in 1866, France and Prussia in 1870 and 1871), and now says 1905 to 1913; Fischer's 1961 book says "a substantial share", not most; the deep reading gave the Treaty of Versailles a different job from every other surface; the note on Mexico implied that June 1919 was the last crossing (there was another in August 1919). One looseness the reviewer did not count was tightened too: the College Board "names Mexico in one of its sentences".
+
+### Pass 3, 2026-12-29 (two fresh reviewers)
+
+History: **no supported defect.** Page truth, 2 findings, **both fixed**: the Skill Builder named Mussolini without saying who he was (now "Mussolini, the dictator of Italy"), and the Checkpoint 2 model answer (teacher only) skipped the checklist's "if you take your cause away" step and stated a certainty in its place.
+
+### Pass 4, targeted, 2026-12-29 (one fresh history reviewer: the Skill Builder, and the Checkpoint 2 model answer with its notes)
+
+Skill Builder: no supported defect. Model answer and notes, 4 findings, **all four fixed**: the last sentence was untrue of Germany's leaders in 1914 and now names Hitler; the teacher notes left out "answer the evidence that argues back"; half of the what-if was stated as certain; and "Serbia accepted most of its demands" is disputed (Clark calls the reply "a highly perfumed rejection"), so all three places now say that Serbia agreed to many demands and offered to let other countries settle the rest. The other two places were the deep reading and a note on slide 14.
+
+**The loop stops here, at its safety valve.** Supported findings by pass: 24, 4, 2, 4. The trend is down to small items: pass 3's history reviewer found nothing, and three of pass 4's four were in teacher-only text. No reviewer has read these last corrections.
