@@ -154,3 +154,11 @@ NARROWED, REMOVED or NEEDS JEFF; OPEN means not yet checked, and no OPEN row may
 | T7 | BeSurreal: rationing began on 21 July, was announced earlier, and 15 ounces was for manual workers in general | FIXED |
 | T8 | Credits: the second Hanoi photograph has unclear rights; the aircraft worker's photographer, Alfred T. Palmer, is not named | FIXED: the doubtful picture is removed from the site; Palmer is named |
 | T9 | Slide 9: Roosevelt covered (same as S7) | FIXED (S7) |
+
+### Pass 4, targeted history pass, 2026-12-29 (3 findings)
+
+| # | Finding | Disposition |
+|---|---|---|
+| U1 | "They had not chosen a side" covers every new state; the Philippines gave the United States military bases in March 1947 | PENDING |
+| U2 | Checkpoint 1 counts the Soviet bomb of 1949 without saying that the program began during the war | PENDING |
+| U3 | "Almost all of Africa" ruled from Europe in 1950 is too strong by population: about a quarter of Africans lived in independent states | PENDING |
