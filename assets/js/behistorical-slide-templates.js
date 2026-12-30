@@ -1181,7 +1181,9 @@ function cineQuote(s){
   const t=s.template||{};
   const who=t.who?`<div class="bht-cq-who"><b>${esc(t.who)}</b>${t.when?`<span>${esc(t.when)}</span>`:''}</div>`:'';
   const right=t.side==='right';
-  return board('cine-quote','dark',`${frame(t.visual,'bht-full',{tagPos:right?'bl':'br',placeholder:'Add the scene'})}<div class="bht-cq-veil${right?' r':''}"></div><div class="bht-cq${right?' r':''}">${eyebrow(s)}${title(s)}<div class="bht-cq-mk" aria-hidden="true">&ldquo;</div><blockquote><p>${rich(t.quote)}</p></blockquote>${who}${t.question?`<p class="bht-cq-q">${rich(t.question)}</p>`:''}</div>`);
+  // A picture may move its own label: the full-screen button sits bottom right.
+  const tagPos=(t.visual&&t.visual.tagPos)||(right?'bl':'br');
+  return board('cine-quote','dark',`${frame(t.visual,'bht-full',{tagPos,placeholder:'Add the scene'})}<div class="bht-cq-veil${right?' r':''}"></div><div class="bht-cq${right?' r':''}">${eyebrow(s)}${title(s)}<div class="bht-cq-mk" aria-hidden="true">&ldquo;</div><blockquote><p>${rich(t.quote)}</p></blockquote>${who}${t.question?`<p class="bht-cq-q">${rich(t.question)}</p>`:''}</div>`);
 }
 
 /* A wide scene as a banner across the top, carrying the title, over a ledger
