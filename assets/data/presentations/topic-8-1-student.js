@@ -130,7 +130,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "The square",
-            "text": "France has ruled here for decades. **Ho Chi Minh** says Vietnam is free."
+            "text": "France had ruled here for decades. **Ho Chi Minh** says Vietnam is free."
           }
         ],
         "provesLabel": "Ask",

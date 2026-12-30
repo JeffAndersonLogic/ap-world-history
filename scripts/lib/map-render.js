@@ -332,7 +332,9 @@ function renderMap(spec) {
     const offset = p.side === 'left' ? -20 : 20;
     const width = Math.max(String(p.label).length, String(p.note || '').length) * 11 + 12;
     // The note hangs 22px below the name, so the box has to reach down to it.
-    const spot = placer.place(x + offset, y - 4, width, 22, anchor, { below: p.note ? 30 : 6 });
+    // `labelAt` starts the name somewhere else, for a dot in a crowded corner (8.1).
+    const [startX, startY] = p.labelAt ? project(p.labelAt[0], p.labelAt[1]) : [x + offset, y - 4];
+    const spot = placer.place(startX, startY, width, 22, anchor, { below: p.note ? 30 : 6 });
     const baseline = spot.y;
     // A name the placer had to move well away from its dot gets a leader line,
     // so it is still plain which dot it belongs to.

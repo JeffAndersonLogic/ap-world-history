@@ -66,8 +66,8 @@
     
   </g>
   <g id="region-labels">
-    <text class="region halo" x="364.4" y="251.1" text-anchor="middle" fill="#1A1C1D"><tspan x="364.4" dy="0">UNITED STATES</tspan></text>
-    <text class="region halo" x="1200.0" y="179.8" text-anchor="middle" fill="#1A1C1D"><tspan x="1200.0" dy="0">SOVIET UNION</tspan></text>
+    <text class="region halo" x="364.4" y="287.1" text-anchor="middle" fill="#1A1C1D"><tspan x="364.4" dy="0">UNITED STATES</tspan></text>
+    <text class="region halo" x="1200.0" y="203.8" text-anchor="middle" fill="#1A1C1D"><tspan x="1200.0" dy="0">SOVIET UNION</tspan></text>
     <text class="region halo" x="1380.2" y="440.3" text-anchor="start" fill="#1A1C1D"><tspan x="1380.2" dy="0">PHILIPPINES,</tspan><tspan x="1380.2" dy="25">1946</tspan></text>
     <text class="region halo" x="1311.1" y="586.6" text-anchor="middle" fill="#1A1C1D"><tspan x="1311.1" dy="0">INDONESIA</tspan></text>
     <text class="region halo" x="875.6" y="481.6" text-anchor="middle" fill="#1A1C1D"><tspan x="875.6" dy="0">AFRICA: MOSTLY</tspan><tspan x="875.6" dy="25">COLONIES</tspan></text>
@@ -83,10 +83,10 @@
     <circle class="city" cx="1158.7" cy="457.8" r="10"/>
     <text class="place halo" x="1138.7" y="453.8" text-anchor="end">Ceylon</text>
     <text class="placenote halo" x="1138.7" y="475.8" text-anchor="end">1948</text>
-    <line class="leader" x1="1226.7" y1="383.3" x2="1246.7" y2="345.3"/>
+    <line class="leader" x1="1226.7" y1="383.3" x2="1248.9" y2="338.1"/>
     <circle class="city" cx="1226.7" cy="383.3" r="10"/>
-    <text class="place halo" x="1246.7" y="319.3" text-anchor="start">Burma</text>
-    <text class="placenote halo" x="1246.7" y="341.3" text-anchor="start">1948</text>
+    <text class="place halo" x="1248.9" y="312.1" text-anchor="start">Burma</text>
+    <text class="placenote halo" x="1248.9" y="334.1" text-anchor="start">1948</text>
     <circle class="city" cx="1102.2" cy="347.2" r="10"/>
     <text class="place halo" x="1082.2" y="343.2" text-anchor="end">Pakistan (west)</text>
     <text class="placenote halo" x="1082.2" y="365.2" text-anchor="end">1947</text>
@@ -94,10 +94,10 @@
     <circle class="city" cx="1137.8" cy="411.1" r="10"/>
     <text class="place halo" x="1045.8" y="407.1" text-anchor="end">India</text>
     <text class="placenote halo" x="1045.8" y="429.1" text-anchor="end">1947</text>
-    <line class="leader" x1="1200.9" y1="366.7" x2="1180.9" y2="304.7"/>
+    <line class="leader" x1="1200.9" y1="366.7" x2="1200.9" y2="276.1"/>
     <circle class="city" cx="1200.9" cy="366.7" r="10"/>
-    <text class="place halo" x="1180.9" y="278.7" text-anchor="end">Pakistan (east)</text>
-    <text class="placenote halo" x="1180.9" y="300.7" text-anchor="end">1947</text>
+    <text class="place halo" x="1164.4" y="250.1" text-anchor="start">Pakistan (east)</text>
+    <text class="placenote halo" x="1164.4" y="272.1" text-anchor="start">1947</text>
     <circle class="city" cx="1261.3" cy="492.8" r="10"/>
     <text class="place halo" x="1241.3" y="512.8" text-anchor="end">Singapore</text>
     <text class="placenote halo" x="1241.3" y="534.8" text-anchor="end">February 1942</text>
@@ -105,11 +105,11 @@
     <text class="place halo" x="770.2" y="198.8" text-anchor="end">Manchester</text>
     <text class="placenote halo" x="770.2" y="220.8" text-anchor="end">October 1945</text>
     <circle class="city" cx="952.0" cy="252.8" r="10"/>
-    <text class="place halo" x="972.0" y="212.8" text-anchor="start">Yalta</text>
-    <text class="placenote halo" x="972.0" y="234.8" text-anchor="start">February 1945</text>
+    <text class="place halo" x="972.0" y="248.8" text-anchor="start">Yalta</text>
+    <text class="placenote halo" x="972.0" y="270.8" text-anchor="start">February 1945</text>
     <circle class="city" cx="905.3" cy="288.9" r="10"/>
     <text class="place halo" x="885.3" y="284.9" text-anchor="end">Athens</text>
-    <text class="placenote halo" x="885.3" y="306.9" text-anchor="end">Britain asks the US to take over, 1947</text>
+    <text class="placenote halo" x="885.3" y="306.9" text-anchor="end">Britain can no longer pay, 1947</text>
   </g>
 
   <g id="titleband">
@@ -119,15 +119,14 @@
     <text class="subtitle" x="48" y="97">Two superpowers, new states, and colonies that waited</text>
   </g>
 
-  <g id="legend" transform="translate(46,754)">
-    <rect x="0" y="0" width="640" height="178" rx="14" fill="url(#paper)" stroke="#3E4447" stroke-width="2" opacity=".97"/>
+  <g id="legend" transform="translate(46,787)">
+    <rect x="0" y="0" width="640" height="145" rx="14" fill="url(#paper)" stroke="#3E4447" stroke-width="2" opacity=".97"/>
     <text class="small" x="18" y="28" font-weight="700">Map Key</text>
       <rect x="18" y="38" width="40" height="23" rx="4" fill="#C9A46A" fill-opacity=".6" stroke="#6B3E1F" stroke-width="3"/><text class="small" x="74" y="56">The two superpowers</text>
-      <rect x="18" y="71" width="40" height="23" rx="4" fill="#B6C2A2" fill-opacity=".6" stroke="#5E6B4C" stroke-width="3"/><text class="small" x="74" y="89">New states, 1946 to 1949</text>
-      <rect x="18" y="104" width="40" height="23" rx="4" fill="#B6C2A2" fill-opacity=".6" stroke="#5E6B4C" stroke-width="3"/><text class="small" x="74" y="122">Indonesia: declared 1945; the Dutch gave way in 1949</text>
-      <rect x="18" y="137" width="40" height="23" rx="4" fill="#B49AA8" fill-opacity=".6" stroke="#6B4A5A" stroke-width="3"/><text class="small" x="74" y="155">Still mostly under European rule in 1950</text>
+      <rect x="18" y="71" width="40" height="23" rx="4" fill="#B6C2A2" fill-opacity=".6" stroke="#5E6B4C" stroke-width="3"/><text class="small" x="74" y="89">Six new states, 1946 to 1949 (Indonesia declared in 1945)</text>
+      <rect x="18" y="104" width="40" height="23" rx="4" fill="#B49AA8" fill-opacity=".6" stroke="#6B4A5A" stroke-width="3"/><text class="small" x="74" y="122">Still mostly under European rule in 1950</text>
   </g>
 
   <rect x="0" y="948" width="1600" height="52" fill="url(#paper)" opacity=".93"/>
-  <text class="tiny" x="46" y="980">BeHistorical instructional map, drawn from modern outlines, not the exact borders of the time. Independent in Africa in 1950: Ethiopia, Liberia, Egypt, and South Africa (under white minority rule).</text>
+  <text class="tiny" x="46" y="980">BeHistorical instructional map, drawn from modern outlines, not the borders of the time. Not every colony or new state is shaded. Independent in Africa in 1950: Ethiopia, Liberia, Egypt, and South Africa (under white minority rule).</text>
 </svg>

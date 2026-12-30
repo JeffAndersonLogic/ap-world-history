@@ -47,7 +47,7 @@
     ...lesson.map,
     key: [
       { label: 'Superpowers', detail: 'The United States and the Soviet Union, the two countries that came out of the war far stronger than the rest.' },
-      { label: 'New states, 1946 to 1949', detail: 'The Philippines, 1946. India and Pakistan, 1947. Burma and Ceylon, 1948. Indonesia declared its independence in 1945, and the Dutch accepted it in 1949.' },
+      { label: 'Six new states, 1946 to 1949', detail: 'The Philippines, 1946. India and Pakistan, 1947. Burma and Ceylon, 1948. Indonesia declared its independence in 1945, and the Dutch accepted it in 1949.' },
       { label: 'Still mostly ruled from Europe in 1950', detail: 'Africa. The independent states were Ethiopia, Liberia, Egypt and South Africa, where a white minority ruled.' },
       { label: 'Places in the story', detail: 'Tokyo Bay and Hanoi, 2 September 1945. Singapore, February 1942. Manchester, October 1945. Yalta, February 1945. Athens, the capital of Greece: in 1947 Britain asked the United States to take over paying to support the Greek government.' }
     ]

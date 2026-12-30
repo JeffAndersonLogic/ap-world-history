@@ -1310,7 +1310,8 @@ function finePrint(s){
   if(M)rows+=`<div class="bht-fp-row miss"><div class="doc"><em>?</em><p>${rich(M.text||'Nothing here.')}</p></div><i></i><div class="nt"><span>${esc(M.label||'What it leaves out')}</span><p>${rich(M.note)}</p></div></div>`;
   if(t.source)rows+=`<div class="bht-fp-row src"><div class="doc"><p>${esc(t.source)}</p></div><i></i><div></div></div>`;
   const wideN=C.some(c=>String(c.n||'').length>4); /* a word label ("Preamble", "Sec. 14") needs a wider column than "4." (6.7, 2026-12-15) */
-  return board('fine-print','dark',pad(head(s)+grow(`<div class="bht-fp${wideN?' wide-n':''}">${rows}</div>`)+foot(s.footer),'tight'));
+  const roomy=C.length+(M?1:0)<=3; /* three rows or fewer leave room for a source line the back of the room can read (8.1, 2026-12-30); 6.7's five do not */
+  return board('fine-print','dark',pad(head(s)+grow(`<div class="bht-fp${wideN?' wide-n':''}${roomy?' roomy':''}">${rows}</div>`)+foot(s.footer),'tight'));
 }
 
 /* A station departure board for retelling a topic: one row per group of
@@ -3348,7 +3349,8 @@ a.bht-lp-mod:hover,a.bht-lp-mod:focus-visible{background:rgba(201,164,106,.16);o
 .bht-fp-row.miss .nt p{font-weight:700;color:#101213}
 .bht-fp-row.miss .nt p b{color:#101213}
 .bht-fp-row.src .doc{display:block;border-radius:0 0 8u 8u;padding:6u 20u 11u;border-top:1u solid #cdbf9f}
-.bht-fp-row.src .doc p{font:600 14u/1.35 'Montserrat',Helvetica,sans-serif;color:#5a5049}
+.bht-fp-row.src .doc p{font:600 11u/1.35 'Montserrat',Helvetica,sans-serif;color:#5a5049}
+.bht-fp.roomy .bht-fp-row.src .doc p{font-size:14u}
 .bht-fp-row:not(.src):nth-last-child(1) .doc{border-radius:0 0 8u 8u}
 
 .bht-db{background:#0b0c0d;border:2u solid #2b2e30;border-radius:12u;padding:12u 14u 14u;box-shadow:inset 0 0 40u rgba(0,0,0,.6)}

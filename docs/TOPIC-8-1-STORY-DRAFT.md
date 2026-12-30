@@ -79,7 +79,7 @@ already going on? What did the war change? What did that make possible?
 
 **II. A promise with small print (KC-6.2.II).** What was already going on: people in the colonies had spoken up
 before. In March 1919 Koreans declared independence from Japan, and Japan crushed the protests. That June a young Vietnamese man in Paris sent the peace conference a list of eight requests. A free press
-was one of them. The conference did nothing about it. He was the same man, under an earlier name. After
+was one of them. The list asked for rights, not for independence. The conference did nothing about it. He was the same man, under an earlier name. After
 the First World War the hope for **self-government**, people running their own affairs, was mostly let down. The
 winners kept their colonies and took over new lands as mandates (7.5).
 

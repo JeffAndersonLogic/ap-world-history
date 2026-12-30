@@ -65,7 +65,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "The same day, in Hanoi, a thin man stood in front of a huge crowd and read a declaration. France had ruled Vietnam for decades, as part of French Indochina. It began, \"All men are created equal.\" Those words come from the American Declaration of Independence. The man, Ho Chi Minh, was using them to tell France that Vietnam was free."
+            "html": "The same day, in Hanoi, a thin man stood in front of a huge crowd and read a declaration. France had ruled Vietnam for decades, as part of French Indochina. The declaration began, \"All men are created equal.\" Those words come from the American Declaration of Independence. The man, Ho Chi Minh, was using them to tell France that Vietnam was free."
           },
           {
             "type": "p",
@@ -84,7 +84,7 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "People in the colonies had spoken up before. In March 1919 Koreans declared their independence from Japan, and Japan crushed the protests. That June a young Vietnamese man in Paris sent the peace conference a list of eight requests. A free press was one of them. The conference did nothing about it. That man was Ho Chi Minh, using an earlier name. After the First World War most hopes for <span class=\"kt\">self-government</span>, people running their own affairs, were let down. The winners kept their colonies. They also took over lands from the losers and ruled them as <span class=\"kt\">mandates</span>."
+            "html": "People in the colonies had spoken up before. In March 1919 Koreans declared their independence from Japan, and Japan crushed the protests. That June a young Vietnamese man in Paris sent the peace conference a list of eight requests. A free press was one of them. The list asked for rights, not for independence. The conference did nothing about it. That man was Ho Chi Minh, using an earlier name. After the First World War most hopes for <span class=\"kt\">self-government</span>, people running their own affairs, were let down. The winners kept their colonies. They also took over lands from the losers and ruled them as <span class=\"kt\">mandates</span>."
           },
           {
             "type": "p",
@@ -151,7 +151,7 @@ module.exports = {
         ],
         "callout": {
           "label": "AP Thinking, Continuity and Change",
-          "raw": "<p><strong>Power is always compared.</strong> A balance can shift because one side gets heavier, or because the other side gets lighter. Look back at Section 3, and then at this one. Which happened here? What is your evidence?</p>"
+          "raw": "<p><strong>Power is always compared.</strong> A balance can shift because one side gets heavier, or because the other side gets lighter. Look back at Section 3, and then at this one. Did one of these happen here, or both? What is your evidence?</p>"
         }
       },
       {
@@ -169,7 +169,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "The Philippines became independent in 1946, India and Pakistan in 1947, and Burma and Ceylon in 1948. The United States had set a timetable for the Philippines back in 1934. In India people organized, went on strike and refused orders. That made British rule harder to keep up, and Britain's debts added to the pressure to leave. Indonesia declared its independence in 1945 and fought for four years before the Dutch gave way in 1949. Empires had begun to dissolve, and new states were taking their place. This is called <span class=\"kt\">decolonization</span>. It had only begun. In 1950 most of Africa was still ruled from Europe."
+            "html": "The Philippines became independent in 1946, India and Pakistan in 1947, and Burma and Ceylon in 1948. The United States had set a timetable for Philippine independence back in 1934. In India people organized, went on strike and refused orders. That made British rule harder to keep up, and Britain's debts added to the pressure to leave. Indonesia fought for four years before the Dutch gave way in 1949. Empires had begun to dissolve, and new states were taking their place. This is called <span class=\"kt\">decolonization</span>. It had only begun. In 1950 most of Africa was still ruled from Europe."
           }
         ],
         "callout": {

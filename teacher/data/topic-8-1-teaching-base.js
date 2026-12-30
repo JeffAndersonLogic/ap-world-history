@@ -294,7 +294,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         rows: [
           { label: 'The ship', text: 'American. The war is **over**.' },
-          { label: 'The square', text: 'France has ruled here for decades. **Ho Chi Minh** says Vietnam is free.' }
+          { label: 'The square', text: 'France had ruled here for decades. **Ho Chi Minh** says Vietnam is free.' }
         ],
         provesLabel: 'Ask',
         proves: 'One shows who is **strong**. What does the other show?'
@@ -561,7 +561,7 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'Give the number of dead a moment before you go on.',
           'The whole Soviet economy in 1945 was no bigger than in 1939. What grew was the arms industry in the east and the army.',
-          'By then Soviet soldiers stood across most of Eastern Europe. They had captured Berlin, and from July 1945 four Allies shared the occupation of the city. That matters in section VI and in Topic 8.2.',
+          'By then Soviet soldiers stood across most of Eastern Europe. They had captured Berlin, and from the summer of 1945 four Allies shared the occupation of the city. That matters in section VI and in Topic 8.2.',
           'The picture is a reconstruction made with AI, not a photograph. It imagines the winter of 1941, when factories were taken apart, put on trains and rebuilt in the east, many of them by women, older men and teenagers.'
         ],
         ask: 'How can a country that lost so much be a superpower?',

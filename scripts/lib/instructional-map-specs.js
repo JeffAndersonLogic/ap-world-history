@@ -1911,22 +1911,21 @@ module.exports = [
       { at: [139.8, 35.4], label: 'Tokyo Bay', note: '2 September 1945', side: 'right' },
       { at: [105.8, 21.0], label: 'Hanoi', note: '2 September 1945', side: 'right' },
       { at: [80.7, 7.6], label: 'Ceylon', note: '1948', side: 'left' },
-      { at: [96, 21], label: 'Burma', note: '1948', side: 'top' },
+      { at: [96, 21], label: 'Burma', note: '1948', side: 'right', labelAt: [101, 29.5] },
       { at: [68, 27.5], label: 'Pakistan (west)', note: '1947', side: 'left' },
       { at: [76, 16], label: 'India', note: '1947', side: 'left' },
-      { at: [90.2, 24], label: 'Pakistan (east)', note: '1947', side: 'left' },
+      { at: [90.2, 24], label: 'Pakistan (east)', note: '1947', side: 'right', labelAt: [82, 38.5] },
       { at: [103.8, 1.3], label: 'Singapore', note: 'February 1942', side: 'left' },
       { at: [-2.2, 53.5], label: 'Manchester', note: 'October 1945', side: 'left' },
       { at: [34.2, 44.5], label: 'Yalta', note: 'February 1945', side: 'right' },
-      { at: [23.7, 38.0], label: 'Athens', note: 'Britain asks the US to take over, 1947', side: 'left' }
+      { at: [23.7, 38.0], label: 'Athens', note: 'Britain can no longer pay, 1947', side: 'left' }
     ],
     legend: [
       { kind: 'area', tone: 'gold', text: 'The two superpowers' },
-      { kind: 'area', tone: 'sage', text: 'New states, 1946 to 1949' },
-      { kind: 'area', tone: 'sage', text: 'Indonesia: declared 1945; the Dutch gave way in 1949' },
+      { kind: 'area', tone: 'sage', text: 'Six new states, 1946 to 1949 (Indonesia declared in 1945)' },
       { kind: 'area', tone: 'plum', text: 'Still mostly under European rule in 1950' }
     ],
-    note: 'BeHistorical instructional map, drawn from modern outlines, not the exact borders of the time. Independent in Africa in 1950: Ethiopia, Liberia, Egypt, and South Africa (under white minority rule).'
+    note: 'BeHistorical instructional map, drawn from modern outlines, not the borders of the time. Not every colony or new state is shaded. Independent in Africa in 1950: Ethiopia, Liberia, Egypt, and South Africa (under white minority rule).'
   },
   {
     id: 'topic-8-5',

@@ -205,7 +205,7 @@ These are claims to check against the page and a source, not instructions.
 | G19 | Low | Yalta "again" the Charter's sentence; the wording differs slightly | FIXED. "The Charter's promise again, in nearly the same words"; the slide 24 note gives "all people" against "all peoples" |
 | G20 | Low | Slide 23 puts the US request and the step in on one date | FIXED. Congress agreed in May 1947 (signed 22 May) |
 | G21 | Low | Evidence Lab: GDP unit should say international dollars | FIXED. "1990 international dollars," explained in one sentence |
-| G22 | Low | Slides 10 and 23: source lines too small to project | FIXED in the shared templates fine-print and telegram-stack (source line 11 and 12 to 14 units). Shared change: also touches 6.6, 6.7, 7.2, 7.5 and 7.8 |
+| G22 | Low | Slides 10 and 23: source lines too small to project | FIXED in the shared templates fine-print and telegram-stack (source line 11 and 12 to 14 units). Shared change: fine-print slides with three rows or fewer (8.1, 7.8) and telegram-stack (7.2, 7.8, 8.1); see R12 |
 | Q1 | Could not confirm | "Most" new states "had not chosen a side" | NARROWED. The claim about "most" new states is gone; see G10 |
 | Q2 | Could not confirm | The Soviet bomb program began "in 1943" | NARROWED. "During the war," with no year, in the deep reading and model answers |
 | Q3 | Could not confirm | "The Soviet Union paid more than anyone" | REMOVED. "Paid a terrible price"; the 27 million stands without a ranking |
@@ -215,15 +215,17 @@ These are claims to check against the page and a source, not instructions.
 
 | # | Level | Finding | Disposition |
 |---|---|---|---|
-| R1 | Medium | First & 10 section 1: after the inserted France sentence, "It began" no longer points to the declaration | PENDING |
-| R2 | Medium | First & 10 Question 1 needs the fact that the 1919 list asked for rights, not independence; only the deep reading says so | PENDING |
-| R3 | Medium | Map: the caveat that not every colony or new state is shaded was lost, so the key overclaims | PENDING |
-| R4 | Medium | Slide 6: "France has ruled here for decades" says French rule was unbroken; Japan removed the French in March 1945 | PENDING |
-| R5 | Low | Map key: two rows with the same green | PENDING |
-| R6 | Low | Map: the Athens label does not say what the US is asked to take over | PENDING |
-| R7 | Low | Map: "Pakistan (east)" sits over Central Asia | PENDING |
-| R8 | Low | First & 10 section 4 box: an either/or question whose answer is both | PENDING |
-| R9 | Low | Deep reading: "put their names to one sentence"; nobody signed the Charter (Roosevelt, 19 December 1944) | PENDING |
-| R10 | Low | Deep reading s6 "that day" follows May; First & 10 s5 tells Indonesia's declaration twice; "a timetable" for what | PENDING |
-| R11 | Low | Lecture VII prints the clause the Checkpoint 2 model answer uses | PENDING |
-| R12 | Low | Shared template: the larger source line pushed a 6.7 slide 11 units over (found by slide-templates.browser.test.js, not the reviewer) | PENDING |
+| R1 | Medium | First & 10 section 1: after the inserted France sentence, "It began" no longer points to the declaration | FIXED: "The declaration began" |
+| R2 | Medium | First & 10 Question 1 needs the fact that the 1919 list asked for rights, not independence; only the deep reading says so | FIXED: added to the First & 10 and lecture II |
+| R3 | Medium | Map: the caveat that not every colony or new state is shaded was lost, so the key overclaims | FIXED: "Six new states"; caveat back in the note; the page names Transjordan |
+| R4 | Medium | Slide 6: "France has ruled here for decades" says French rule was unbroken; Japan removed the French in March 1945 | FIXED: "had ruled" |
+| R5 | Low | Map key: two rows with the same green | FIXED: one green row |
+| R6 | Low | Map: the Athens label does not say what the US is asked to take over | FIXED: "Britain can no longer pay, 1947" |
+| R7 | Low | Map: "Pakistan (east)" sits over Central Asia | FIXED: label moved above its dot, with a line to it |
+| R8 | Low | First & 10 section 4 box: an either/or question whose answer is both | FIXED: "Did one of these happen here, or both?" |
+| R9 | Low | Deep reading: "put their names to one sentence"; nobody signed the Charter (Roosevelt, 19 December 1944) | FIXED: "had announced one sentence" |
+| R10 | Low | Deep reading s6 "that day" follows May; First & 10 s5 tells Indonesia's declaration twice; "a timetable" for what | FIXED: all three reworded |
+| R11 | Low | Lecture VII prints the clause the Checkpoint 2 model answer uses | FIXED: lecture VII now says "with their own decisions to make" |
+| R12 | Low | Shared template: the larger source line pushed a 6.7 slide 11 units over (found by slide-templates.browser.test.js, not the reviewer) | FIXED: larger only on a fine-print slide with three rows or fewer; 6.7 is as it was. Test rerun: 101 of 101 |
+
+No reviewer has read these last twelve fixes.

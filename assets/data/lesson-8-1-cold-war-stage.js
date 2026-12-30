@@ -128,7 +128,7 @@ window.BEHISTORICAL_LESSON = {
       {
         title: "II. A Promise With Small Print",
         bullets: [
-          "After the First World War most hopes for **self-government**, people running their own affairs, were let down. In **1919** the same Ho Chi Minh, under an earlier name, sent the peace conference a list of eight requests. The conference did nothing about it. That March Koreans had declared independence from Japan, and Japan crushed the protests.",
+          "After the First World War most hopes for **self-government**, people running their own affairs, were let down. In **1919** the same Ho Chi Minh, under an earlier name, sent the peace conference a list of eight requests. The list asked for rights, not for independence. The conference did nothing about it. That March Koreans had declared independence from Japan, and Japan crushed the protests.",
           "In **August 1941** Franklin Roosevelt and Winston Churchill agreed on the **Atlantic Charter**. It spoke of \"the right of all peoples to choose the form of government under which they will live.\"",
           "Churchill told Parliament that the leaders had been thinking mainly of Europe \"now under the Nazi yoke.\" Self-government in the British Empire was \"quite a separate problem.\" Roosevelt said in 1942 that the Charter applied \"to the whole world.\"",
           "People in the colonies read it as written. In **1943** the Nigerian editor **Nnamdi Azikiwe** took a paper to London called \"The Atlantic Charter and British West Africa.\" The African National Congress in South Africa said that the \"acid test\" of the promise was whether it applied to Africa."
@@ -206,7 +206,7 @@ window.BEHISTORICAL_LESSON = {
           "**What kept going:** the hope for self-government, the empires' wish to stay, and the distrust between the two allies.",
           "**What changed:** who had the power, and what people in the colonies were now able to win.",
           "**From list to context:** a list says what else was happening. Context says how it shaped the event.",
-          "Two strong allies were left, and they did not trust each other. New states were appearing, and their own governments would now decide whom to trade with, whose soldiers to let in, and whose side to take, if any. **What did they disagree about?** That is Topic 8.2."
+          "Two strong allies were left, and they did not trust each other. New states were appearing, with their own decisions to make. **What did they disagree about?** That is Topic 8.2."
         ],
         image: {
           title: "Yalta, February 1945",
@@ -221,14 +221,14 @@ window.BEHISTORICAL_LESSON = {
     title: "Map: Who Had Left an Empire by 1950?",
     url: "../assets/images/instructional-maps/topic-8-1.svg",
     sourceUrl: "../assets/images/instructional-maps/topic-8-1.svg",
-    caption: "A BeHistorical instructional map: the two superpowers, the new states of 1946 to 1949, and the part of the world where colonial rule went on. It is drawn with modern outlines, so its borders are not exactly those of 1950.",
-    intro: "Three colors: the two countries that came out of the war far stronger than the rest, the new states of 1946 to 1949, and the continent that was still mostly ruled from Europe in 1950.",
-    prompt: "Find the new states of 1946 to 1949. Which part of the world are they in? Then look at Africa. What does the map show changing, and what does it show staying the same? Finish with a prediction: why might both superpowers pay attention to the new states?",
+    caption: "A BeHistorical instructional map: the two superpowers, six new states of 1946 to 1949, and the part of the world where colonial rule went on. It is drawn with modern outlines, so its borders are not exactly those of 1950.",
+    intro: "Three colors: the two countries that came out of the war far stronger than the rest, six new states of 1946 to 1949, and the continent that was still mostly ruled from Europe in 1950.",
+    prompt: "Find the six new states of 1946 to 1949. Which part of the world are they in? Then look at Africa. What does the map show changing, and what does it show staying the same? Finish with a prediction: why might both superpowers pay attention to the new states?",
     notes: [
-      "**Tan** marks the two superpowers. **Green** marks the new states of 1946 to 1949. Pakistan was in two parts, with India between them. Indonesia declared its independence in 1945, and the Dutch accepted it in 1949. **Purple** marks the parts of Africa that were still colonies or under outside control in 1950.",
+      "**Tan** marks the two superpowers. **Green** marks six new states of 1946 to 1949. Pakistan was in two parts, with India between them. Indonesia declared its independence in 1945, and the Dutch accepted it in 1949. **Purple** marks the parts of Africa that were still colonies or under outside control in 1950.",
       "The independent states of Africa in 1950 are left unshaded: Ethiopia, Liberia, Egypt and South Africa. In South Africa a white minority ruled.",
       "Hanoi is marked because Vietnam declared its independence in 1945, but in 1950 France was still fighting to keep it.",
-      "Not every colony or new state is shaded. Britain, France, the Netherlands, Belgium, Portugal and Spain all still held colonies in 1950."
+      "Not every colony or new state is shaded: Transjordan, for example, left British control in 1946. Britain, France, the Netherlands, Belgium, Portugal and Spain all still held colonies in 1950."
     ]
   },
   deepReading: {
