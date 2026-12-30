@@ -468,9 +468,13 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "year": 1964,
             "name": "China"
+          },
+          {
+            "year": 1974,
+            "name": "India"
           }
         ],
-        "note": "In green: the countries that **first tested** a bomb after the United States did in 1945. The bomb spreading to more countries is **nuclear proliferation**.",
+        "note": "In green: countries that **first tested** a nuclear device after the United States did in 1945. The bomb spreading to more countries is **nuclear proliferation**.",
         "source": "Federation of American Scientists, through Our World in Data. Soviet figures are estimates."
       }
     },

@@ -136,4 +136,10 @@ NARROWED, REMOVED or NEEDS JEFF.
 | 3.3 | "Put the missiles in order" was hard to decode | Fixed. "Which came first, and why might that matter to Moscow?" |
 | 3.4 | The chart's alt text left out what the prompt asks about | Fixed |
 
+### Pass 3, history (1 finding, supported)
+
+| # | Finding | Disposition |
+|---|---|---|
+| 3.5 | Slide 11's green markers read as a full list and left out India's test of 18 May 1974, which the deep reading tells | Fixed. India is marked, and the notes say that India called its test peaceful |
+
 The pass 1 history reviewer could not open Nagy's full letter. Its words "new Soviet military units entered Hungary" were read by the builder in the published text.

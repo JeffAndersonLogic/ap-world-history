@@ -386,18 +386,19 @@ window.BEHISTORICAL_TEACHING = {
         left: { name: 'United States', dy: 26, points: [[1945, 2], [1949, 170], [1950, 299], [1955, 2422], [1960, 18638], [1962, 25540], [1965, 31139], [1967, 31255], [1970, 26008], [1975, 27519], [1980, 24104], [1985, 23368], [1986, 23317], [1990, 21392]] },
         right: { name: 'Soviet Union', dy: 0, points: [[1945, 0], [1949, 1], [1950, 5], [1955, 200], [1960, 1627], [1962, 3346], [1965, 6144], [1967, 8400], [1970, 11736], [1975, 19235], [1980, 30665], [1985, 38582], [1986, 40159], [1990, 32980]] },
         marks: [{ side: 'left', year: 1962, value: 25540, label: '1962: 25,540', dx: -12, dy: -8, anchor: 'end' }, { side: 'right', year: 1962, value: 3346, label: '1962: 3,346', dx: 38, dy: 7, anchor: 'start' }, { side: 'right', year: 1986, value: 40159, label: '1986: 40,159', dx: -12, dy: -6, anchor: 'end' }],
-        joined: [{ year: 1949, name: 'Soviet Union', anchor: 'end' }, { year: 1952, name: 'Britain', anchor: 'start' }, { year: 1960, name: 'France' }, { year: 1964, name: 'China' }],
-        note: 'In green: the countries that **first tested** a bomb after the United States did in 1945. The bomb spreading to more countries is **nuclear proliferation**.',
+        joined: [{ year: 1949, name: 'Soviet Union', anchor: 'end' }, { year: 1952, name: 'Britain', anchor: 'start' }, { year: 1960, name: 'France' }, { year: 1964, name: 'China' }, { year: 1974, name: 'India' }],
+        note: 'In green: countries that **first tested** a nuclear device after the United States did in 1945. The bomb spreading to more countries is **nuclear proliferation**.',
         source: 'Federation of American Scientists, through Our World in Data. Soviet figures are estimates.'
       },
       notes: {
         minutes: 3,
-        keys: ['Tool two: nuclear weapons', 'American line climbs first', 'Soviet line passes in the late 1970s', 'Britain 1952, France 1960, China 1964', '1968: a treaty to close the club'],
+        keys: ['Tool two: nuclear weapons', 'American line climbs first', 'Soviet line passes in the late 1970s', 'Then Britain, France, China and India', '1968: a treaty to close the club'],
         land: [
           'Read it aloud: up is more bombs, right is later. The solid line is American and the dashed line is Soviet.',
           'An arms race: each side builds more because the other side is building more.',
           'Britain, France and China had far fewer, a few hundred each by the 1980s. France and China did not want to depend on somebody else\'s bomb.',
-          'In 1968 the two superpowers signed the same treaty. It asked countries without the bomb not to build one.'
+          'In 1968 the two superpowers signed the same treaty. It asked countries without the bomb not to build one.',
+          'India tested a device in 1974 and called it peaceful. Do not count it as a sixth stockpile yet.'
         ],
         ask: 'Put a finger on 1962. Who is ahead? If you led the other side, what might you try?',
         listenFor: 'The United States, by a long way. Put missiles closer. That is Cuba, and it is two slides away.'
