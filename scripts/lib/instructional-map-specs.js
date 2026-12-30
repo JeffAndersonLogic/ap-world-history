@@ -1963,6 +1963,35 @@ module.exports = [
     note: 'BeHistorical instructional map, drawn from modern outlines, not the borders of 1955. Vietnam sent two governments, North and South. Only North Yemen is shaded; the south was under British rule. The Gold Coast was still a British colony.'
   },
   {
+    id: 'topic-8-3',
+    code: 'Topic 8.3',
+    title: 'Two Alliances, and Three Wars Somewhere Else',
+    subtitle: 'NATO and the Warsaw Pact in 1960, and the wars in Korea, Angola and Nicaragua',
+    outlines: 'countries',
+    highlights: [
+      { zone: [-98, 42, 23, 4], countries: ['United States of America', 'Canada', 'Iceland', 'Norway', 'Denmark', 'United Kingdom', 'Belgium', 'Netherlands', 'Luxembourg', 'Portugal', 'Italy', 'Greece', 'Turkey'], label: 'UNITED STATES', tone: 'gold' },
+      { zone: [9, 51, 1, 1], countries: ['Germany'], within: [[5,47],[5,55.2],[9.5,55.2],[10.95,54.4],[10.9,53.95],[10.6,53.35],[11.6,53.05],[11.2,52.85],[10.95,52.5],[11.0,52.1],[10.6,51.75],[10.6,51.55],[10.0,51.4],[10.2,51.0],[10.0,50.7],[10.2,50.5],[10.7,50.35],[11.2,50.45],[11.5,50.4],[12.1,50.3],[13.9,48.9],[13.9,47]], label: '', tone: 'gold' },
+      { zone: [2, 47, 1, 1], countries: ['France'], within: [[-6, 41], [10, 41], [10, 52], [-6, 52]], label: '', tone: 'gold' },
+      { zone: [92, 58, 40, 4.3], labelSide: 'above', countries: ['Russia', 'Estonia', 'Latvia', 'Lithuania', 'Belarus', 'Ukraine', 'Moldova', 'Georgia', 'Armenia', 'Azerbaijan', 'Kazakhstan', 'Uzbekistan', 'Turkmenistan', 'Kyrgyzstan', 'Tajikistan', 'Poland', 'Czechia', 'Slovakia', 'Hungary', 'Romania', 'Bulgaria', 'Albania'], label: 'SOVIET UNION', tone: 'bronze' },
+      { zone: [12.5, 52, 1, 1], countries: ['Germany'], within: [[10.95,54.4],[10.9,53.95],[10.6,53.35],[11.6,53.05],[11.2,52.85],[10.95,52.5],[11.0,52.1],[10.6,51.75],[10.6,51.55],[10.0,51.4],[10.2,51.0],[10.0,50.7],[10.2,50.5],[10.7,50.35],[11.2,50.45],[11.5,50.4],[12.1,50.3],[15.3,50.6],[15.3,54.8],[12,54.9]], label: '', tone: 'bronze' },
+      { zone: [127.5, 38, 4, 5], countries: ['North Korea', 'South Korea', 'Angola', 'Nicaragua'], label: '', tone: 'sage' }
+    ],
+    points: [
+      { at: [13.4, 52.5], label: 'Berlin', note: 'tanks face off, 1961', side: 'left', labelAt: [-12, 55.5] },
+      { at: [29, 39.2], label: 'Turkey', note: 'American missiles, 1961-63', side: 'left', labelAt: [18.5, 33.6] },
+      { at: [-79, 22], label: 'Cuba', note: 'Soviet missiles, 1962', side: 'right' },
+      { at: [127, 37.6], label: 'Korea', note: 'war, 1950-53', side: 'right' },
+      { at: [13.2, -8.8], label: 'Angola', note: 'war, 1975-2002', side: 'left' },
+      { at: [-86, 12.6], label: 'Nicaragua', note: 'war, 1980s', side: 'left' }
+    ],
+    legend: [
+      { kind: 'area', tone: 'gold', text: 'NATO in 1960' },
+      { kind: 'area', tone: 'bronze', text: 'The Warsaw Pact in 1960' },
+      { kind: 'area', tone: 'sage', text: 'A proxy war was fought here' }
+    ],
+    note: 'BeHistorical instructional map, drawn from modern outlines, not the borders of 1960. The line between the two German states is simplified. Overseas lands ruled by NATO members are not shaded.'
+  },
+  {
     id: 'topic-8-5',
     code: 'Topic 8.5',
     title: 'Decolonization, 1945-1975',
