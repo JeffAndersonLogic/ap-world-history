@@ -697,7 +697,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "The sharpest difference is in the answer to \"no.\" You have seen it in Budapest and in Paris. You have also seen the American Congress vote to cut off money, in 1975 and in 1984. Who inside the Soviet Union could have held a vote like that?"
+            "html": "The sharpest difference is in the answer to \"no.\" You have seen it in Budapest and in Paris. You have also seen American lawmakers vote to cut off money: the Senate in 1975, and Congress in 1984. Who inside the Soviet Union could have held a vote like that?"
           },
           {
             "type": "p",

@@ -142,4 +142,16 @@ NARROWED, REMOVED or NEEDS JEFF.
 |---|---|---|
 | 3.5 | Slide 11's green markers read as a full list and left out India's test of 18 May 1974, which the deep reading tells | Fixed. India is marked, and the notes say that India called its test peaceful |
 
+### Pass 4, targeted history: deck and notes, First & 10, Evidence Lab (4 findings, all supported)
+
+| # | Finding | Disposition |
+|---|---|---|
+| 4.1 | Slide 10: the American letters to de Gaulle were courteous, not "angry" (Johnson, 22 March 1966, *FRUS*) | Fixed. "Letters that argued" |
+| 4.2 | First & 10 section 7: only the Senate voted in 1975; the House agreed in January 1976 | Fixed in the reading and the story |
+| 4.3 | Slide 21 notes counted four who said no, and left out Congress | Fixed. Five are listed |
+| 4.4 | Slide 13 and the Evidence Lab credited the Army Missile Command, which began in 1962, for a chart of about 1960 | Fixed. "US Army" |
+
+**The loop stopped here, at its safety valve.** Supported findings by pass: 27, then 12, then 5, then 4. (One rejected in pass 1
+was accepted in pass 3.) No pass found a defect in the story's argument, and none after pass 1 changed what the lesson claims about cause.
+
 The pass 1 history reviewer could not open Nagy's full letter. Its words "new Soviet military units entered Hungary" were read by the builder in the published text.

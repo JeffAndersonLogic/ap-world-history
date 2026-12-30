@@ -267,7 +267,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "door": "open",
           "stamp": "Open",
           "said": "Our forces leave NATO's command. Foreign troops leave our land.",
-          "answer": "Angry letters, and then **moving trucks**. The bases closed."
+          "answer": "Letters that argued, and then **moving trucks**. The bases closed."
         },
         "carefulLabel": "Not exact twins",
         "careful": "Hungary tried to leave its alliance **completely**. France **stayed in the treaty** and left only the shared command."
@@ -519,7 +519,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "visual": {
             "url": "../assets/images/commons/jupiter-missile-deployment-in-turkey-1ed783.jpg",
             "alt": "A hand-lettered chart headed Deployment, Turkey, with a map of Turkey that marks Cigli and Izmir on the west coast",
-            "credit": "US Army Missile Command chart, about 1960 · Public domain",
+            "credit": "US Army chart, about 1960 · Public domain",
             "position": "50% 0%"
           }
         },

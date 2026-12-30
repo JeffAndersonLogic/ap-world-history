@@ -164,7 +164,7 @@
     },
     {
       title: 'Missiles for a Friend, about 1960',
-      label: 'Chart · US Army Missile Command',
+      label: 'Chart · US Army',
       alt: 'A hand-lettered chart headed DEPLOYMENT (TURKEY), with a map of Turkey marking Cigli and Izmir on the west coast. Below it: GOVERNMENT-GOVERNMENT AGREEMENT, 28 OCT 59; TECHNICAL ARRANGEMENTS, 1 JUN 60; DEPLOYMENT SITE, CIGLI (1 SQUADRON, 15 MISSILES); INSTALLATION AND CHECKOUT, USAF. The word SECRET is blacked out at the top and at the bottom. Near each one is the stamp UNCLASSIFIED beside a crossed-out CONFIDENTIAL.',
       url: '../assets/images/commons/jupiter-missile-deployment-in-turkey-1ed783.jpg',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:Jupiter_missile_deployment_in_Turkey.jpg',

@@ -359,7 +359,7 @@ window.BEHISTORICAL_TEACHING = {
       title: 'Try the door.',
       template: {
         left: { tag: 'Warsaw Pact', name: 'Hungary, 1956', door: 'shut', stamp: 'Blocked', said: 'We are leaving the alliance. We will be neutral.', answer: '**Tanks**, three days later. A new government that Moscow trusted.' },
-        right: { tag: 'NATO', name: 'France, 1966', door: 'open', stamp: 'Open', said: 'Our forces leave NATO\'s command. Foreign troops leave our land.', answer: 'Angry letters, and then **moving trucks**. The bases closed.' },
+        right: { tag: 'NATO', name: 'France, 1966', door: 'open', stamp: 'Open', said: 'Our forces leave NATO\'s command. Foreign troops leave our land.', answer: 'Letters that argued, and then **moving trucks**. The bases closed.' },
         carefulLabel: 'Not exact twins',
         careful: 'Hungary tried to leave its alliance **completely**. France **stayed in the treaty** and left only the shared command.'
       },
@@ -639,7 +639,7 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'The International Court of Justice is the main court of the United Nations. Dots show where words are left out.',
           'The United States said that the court had no right to hear the case, and it did not take part in the final stage.',
-          'Four people have now said no in this lesson: a prime minister, a president, a senate and a court.'
+          'Count the times somebody has said no in this lesson: a prime minister, a president, a senate, a congress and a court.'
         ],
         ask: 'What can a court do if the country it rules against does not listen?',
         listenFor: 'Not much by itself. But it leaves a public record, and other countries read it.'

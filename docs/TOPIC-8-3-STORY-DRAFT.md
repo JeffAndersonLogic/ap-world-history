@@ -136,7 +136,7 @@ The war killed about 30,000 people in a country of about three and a half millio
 *What was the same?* Both built an alliance. Both built bombs by the thousand and put missiles on a friend's land. Both sent weapons into other people's wars. Both hid some of what they did. Both called it defense.
 
 *What was different?* Look at what happened when somebody said no. In Europe, when Hungary said no, the Soviet Union sent tanks. When France said no, the United States moved out.
-At home, the American Congress could vote to cut off the money, for Angola in 1975 and for the Contras in 1984. The Soviet Union had no free elections and no
+At home, American lawmakers could vote to cut off the money: the Senate for Angola in 1975, and Congress for the Contras in 1984. The Soviet Union had no free elections and no
 parliament that could stop its leaders.
 
 *Why?* Most NATO governments had been chosen by voters and had asked for American protection. Most Warsaw Pact governments had been put in power, or kept there, with the help of Soviet troops, and Moscow feared that if one left, the rest would follow.
