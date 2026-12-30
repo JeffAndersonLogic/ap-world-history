@@ -347,7 +347,7 @@ function renderMap(spec) {
       leader = `<line class="leader" x1="${x.toFixed(1)}" y1="${y.toFixed(1)}" x2="${nearX.toFixed(1)}" y2="${nearY.toFixed(1)}"/>
     `;
     }
-    return `${leader}<circle class="city" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="10"/>
+    return `${leader}<circle class="city" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${p.dot || 10}"/>
     <text class="place halo" x="${spot.x.toFixed(1)}" y="${baseline.toFixed(1)}" text-anchor="${anchor}">${esc(p.label)}</text>
     ${p.note ? `<text class="placenote halo" x="${spot.x.toFixed(1)}" y="${(baseline + 22).toFixed(1)}" text-anchor="${anchor}">${esc(p.note)}</text>` : ''}`;
   }).join('\n    ');

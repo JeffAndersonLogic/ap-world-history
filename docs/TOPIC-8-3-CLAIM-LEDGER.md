@@ -62,3 +62,47 @@ NARROWED, REMOVED or NEEDS JEFF.
 | 54 | The second World Court passage: "under a duty immediately to cease and to refrain" | Evidence Lab | Judgment, operative paragraph 12 | VERIFIED |
 | 55 | Portugal, a founder of NATO, was a dictatorship; Romania refused to join the 1968 invasion | DR §02 | Standard | VERIFIED |
 | 56 | Moscow knew about the missiles in Turkey | Deck 13 | Khrushchev complained of them in public. "Announced to the world" was not supported and was removed | NARROWED |
+| 57 | Moscow declined to back sending Cuban soldiers in August 1975; Castro sent them in November and told Moscow afterward | F10, Lecture V, Deck 17, DR | National Security Archive, briefing book 67 ("without informing the Soviet Union"); Gleijeses as reported in a UCT thesis. The page says only "without telling Moscow first" | NARROWED |
+| 58 | France and China joined the Non-Proliferation Treaty in 1992 | DR §03 | Report of France's accession, August 1992 | VERIFIED |
+
+## Review findings
+
+### Pass 1, page truth and readability (14 findings: 13 supported, 1 rejected)
+
+| # | Finding | Disposition |
+|---|---|---|
+| 1.1 | The BeSurreal pop-out opened with "the guard", with no date and no crisis | Fixed. The date, Cuba and the fence now open the story; "Duluth was reached" removed |
+| 1.2 | Slide 8: "1941 invasion, so West Germany joins NATO" was a false cause | Fixed. West Germany joins, that wakes a memory, which feeds a fear, so the Pact |
+| 1.3 | First & 10 section 7 printed the reason that question 3 and Checkpoint 2 ask for | Fixed. It is now a question |
+| 1.4 | The two alliances were nearly the same color on the map | Fixed. The Warsaw Pact is purple |
+| 1.5 | The war boxes read as facts, not goals | Fixed. Each begins "Wants" or "Want" |
+| 1.6 | Slide 11: "More countries, more bombs" contradicted the deep reading | Fixed. Axis named "Nuclear weapons" as well |
+| 1.7 | "Three more countries with a bomb" leaves out India's 1974 test | Fixed. "More countries" |
+| 1.8 | Guatemala did not show what the "no" was | Fixed. The row says what the president kept when Washington objected |
+| 1.9 | First & 10 question 1 offers a pair that slide 8 later finishes | Rejected. The reading is answered before slide 8, so the slide is feedback on it |
+| 1.10 | "Put a finger on Turkey" with no map in the reading | Fixed. "Picture Turkey" |
+| 1.11 | The Nagy prompt asked for a reason that is not on the page | Fixed. "Why Nagy turns to the United Nations for help" |
+| 1.12 | Checkpoint 1 could be passed without the alliance its target names | Fixed. Part 2 is NATO or the Warsaw Pact; criterion, card, deck and model answer changed |
+| 1.13 | Alt texts described things cropped off or left a line out | Fixed. Budapest crop shows the boy; Turkey alts match |
+| 1.14 | Small wording on slides 23, 24 and 25 | Fixed |
+
+### Pass 1, history (14 findings: 13 supported, 1 supported in part)
+
+| # | Finding | Disposition |
+|---|---|---|
+| 1.15 | Slide 11, same as 1.6 | Fixed |
+| 1.16 | "The two places" with missiles on a friend's land; Italy and Britain had them too | Fixed. "Two of the places"; slide 13 notes name the others |
+| 1.17 | "Without asking Moscow first" hides that Moscow had already declined | Fixed on every surface. "Without telling Moscow first" |
+| 1.18 | Only the nuclear powers that signed in 1968 made the promise | Fixed |
+| 1.19 | BeSurreal, same as 1.1 | Fixed |
+| 1.20 | Room: "hired fighters" and "ten days ago" had no source | Fixed. Removed; the MPLA's public accusation of about two weeks before is used |
+| 1.21 | Room: "Moscow has said" was a policy, not a statement to Luanda | Fixed. "Moscow has not sent soldiers of its own" |
+| 1.22 | Stalin's telegram was in code, not marked secret | Fixed |
+| 1.23 | American tanks were at the crossing before 27 October | Fixed |
+| 1.24 | "Nobody died in that street": a border guard was shot there in 1974 | Fixed. "When the tanks met" |
+| 1.25 | Angola picture: one crewman, not "soldiers", and Commons gives 1976 | Fixed. The date is given as the Commons page's |
+| 1.26 | 36,000 Cubans "by early 1976" | Fixed. "At its height in 1976" |
+| 1.27 | The Berlin dot covered East Germany | Fixed. A smaller dot |
+| 1.28 | The stamp's alt text misquoted it | Fixed |
+
+The reviewer could not open Nagy's full letter. Its words "new Soviet military units entered Hungary" were read by the builder in the published text.

@@ -184,15 +184,15 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "template": {
         "steps": [
           {
-            "tag": "1941",
-            "label": "Memory",
-            "text": "Germany invades the Soviet Union. Tens of millions of Soviet people die in the war."
-          },
-          {
             "tag": "May 1955",
             "label": "A move",
             "text": "West Germany joins NATO and may build an army again.",
             "key": true
+          },
+          {
+            "tag": "Since 1941",
+            "label": "A memory",
+            "text": "Germany had invaded the Soviet Union. Tens of millions of Soviet people died in the war."
           },
           {
             "tag": "In Moscow",
@@ -206,7 +206,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           }
         ],
         "links": [
-          "so",
+          "wakes",
           "which feeds",
           "so"
         ]
@@ -242,7 +242,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "url": "../assets/images/commons/soviet-tank-in-budapest-1956-5e2e12.jpg",
           "alt": "A black-and-white photograph of a city square: in the distance a tank stands behind a broken barricade; nearer to the camera a man in a long coat and a boy in short trousers stand and watch",
           "credit": "Budapest, 1956 · Published by the CIA · Public domain",
-          "position": "62% 45%"
+          "position": "30% 45%"
         },
         "caption": "A Soviet tank at a barricade"
       }
@@ -290,6 +290,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           40000
         ],
         "years": [],
+        "unit": "Nuclear weapons",
         "alt": "A line graph of nuclear weapons from 1945 to 1990. The American line rises fast to about 31,000 in 1967 and then falls slowly. The Soviet line starts later, passes the American line in the late 1970s and reaches about 40,000 in 1986.",
         "left": {
           "name": "United States",
@@ -464,7 +465,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "name": "China"
           }
         ],
-        "note": "Along the bottom: the year each country **first tested** a bomb. More countries, more bombs: **nuclear proliferation**.",
+        "note": "Along the bottom: the year each country **first tested** a bomb. The bomb spreading to more countries is **nuclear proliferation**.",
         "source": "Federation of American Scientists, through Our World in Data. Soviet figures are estimates."
       }
     },
@@ -508,7 +509,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "name": "Turkey",
           "visual": {
             "url": "../assets/images/commons/jupiter-missile-deployment-in-turkey-1ed783.jpg",
-            "alt": "A hand-lettered chart headed Deployment, Turkey, with a map of Turkey and the words Government-Government agreement 28 Oct 59 and 1 squadron, 15 missiles",
+            "alt": "A hand-lettered chart headed Deployment, Turkey, with a map of Turkey that marks Cigli and Izmir on the west coast",
             "credit": "US Army Missile Command chart, about 1960 · Public domain",
             "position": "50% 0%"
           }
@@ -612,11 +613,11 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "dates": "1950 to 1953",
           "a": {
             "name": "South Korea",
-            "wants": "One Korea, not communist"
+            "wants": "Wants one Korea, not communist"
           },
           "b": {
             "name": "North Korea",
-            "wants": "One Korea, under Kim Il Sung"
+            "wants": "Wants one Korea, under Kim Il Sung"
           },
           "cost": "About **3 million** dead. Most were Korean, and more than half were civilians."
         }
@@ -650,7 +651,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "credit": "Angola, printed in 1982 · US government booklet · Public domain",
           "position": "50% 45%"
         },
-        "caption": "Cuban soldiers in Angola"
+        "caption": "A Cuban tank in Angola"
       }
     },
     {
@@ -677,7 +678,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
               "label": "No secret for long"
             }
           ],
-          "others": "**Cuba** sent soldiers. Fidel Castro did not ask Moscow first."
+          "others": "**Cuba** sent soldiers. Fidel Castro did not tell Moscow first."
         },
         "war": {
           "kind": "A war within one state",
@@ -788,11 +789,11 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "dates": "1981 to 1990",
           "a": {
             "name": "Contras",
-            "wants": "The Sandinistas out of power"
+            "wants": "Want the Sandinistas out of power"
           },
           "b": {
             "name": "Sandinistas",
-            "wants": "To keep their revolution"
+            "wants": "Want to keep their revolution"
           },
           "cost": "About **30,000** dead in a country of about three and a half million"
         }
@@ -845,7 +846,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "item": "Guatemala, 1954",
             "result": "broken",
             "resultText": "Does not fit",
-            "text": "The CIA helped to **overthrow** an elected president whose land reform and communist friends worried Washington."
+            "text": "The elected president kept his land reform and his communist friends when Washington objected. The CIA helped to **overthrow** him."
           },
           {
             "item": "The Contras, 1984",
@@ -863,7 +864,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
     {
       "kind": "cine-trio",
       "eyebrow": "VII · Who Could Say No? · Who Paid",
-      "title": "Nobody died in that street in Berlin.",
+      "title": "Nobody died when the tanks met in Berlin.",
       "footer": "Local people had reasons of their own to fight. Weapons from far away helped to make the wars **longer and deadlier**.",
       "kc": "Unit 8: Learning Objective C",
       "template": {
@@ -898,7 +899,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "Nicaragua",
-            "note": "1980s",
+            "note": "1981 to 1990",
             "items": [
               "About **30,000** dead"
             ],
@@ -934,7 +935,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "name": "Nuclear weapons",
-            "text": "An arms race, and three more countries with a bomb",
+            "text": "An arms race, and more countries with a bomb",
             "left": "Missiles in **Turkey**",
             "right": "Missiles in **Cuba**"
           },
@@ -947,7 +948,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         ],
         "no": {
           "label": "When somebody said no",
-          "left": "**France**, 1966: the bases close. But **Guatemala**, 1954, and the **Contras** ...",
+          "left": "**France**, 1966: the bases close. **Guatemala**, 1954: a president falls.",
           "right": "**Hungary**, 1956: tanks."
         },
         "cost": "The two never openly fought each other. People in Korea, Angola and Nicaragua paid the price."
@@ -962,7 +963,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "template": {
         "frame": "{{One side}} and {{the other side}} both {{did the same thing}}. But {{one difference}}, because {{a reason}}.",
         "exampleLabel": "Filled in, from Topic 8.2",
-        "example": "**Truman** and **Zhdanov** both **told the world in 1947 that there were two sides**. But **Truman blamed rule by force and terror, and Zhdanov blamed empire**, because **each was describing the other side**."
+        "example": "**Truman** and **Zhdanov** both **told the world in 1947 that there were two sides**. But **Truman blamed rule by force and terror, and Zhdanov blamed empire**, because **each wanted the world to fear the other side**."
       }
     },
     {
@@ -981,7 +982,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "code": "Module 06",
             "name": "Checkpoint 1",
-            "note": "One move and its answer; one tool and what it did. On your own, no coach.",
+            "note": "One move and its answer; one alliance and what it did. On your own, no coach.",
             "url": "../unit-8/lesson-8-3-effects-cold-war.html#modules"
           },
           {

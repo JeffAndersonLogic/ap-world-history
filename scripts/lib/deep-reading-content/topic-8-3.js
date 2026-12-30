@@ -65,7 +65,7 @@ module.exports = {
         {
           heading: 'Sixteen hours',
           blocks: [
-            { p: `Over the next days American soldiers in jeeps escorted officials across the line and back. On ${n(27)} October American tanks rolled up to the crossing. Then ten Soviet tanks came to face them. Their crews sat with live shells, about a hundred yards apart, through a cold night.` },
+            { p: `Over the next days American soldiers in jeeps escorted officials across the line and back. American tanks were brought to the crossing. Late on ${n(27)} October ten Soviet tanks came to face them. Their crews sat with live shells, about a hundred yards apart, through a cold night.` },
             { p: `Behind the scenes the two governments were talking. President John Kennedy used a private channel to Nikita Khrushchev, the Soviet leader, through a Soviet spy in Washington. The message was simple: if you go first, we will follow. In the morning one Soviet tank backed up a few yards. Then an American tank did the same. One by one they left.` },
             { p: `The wall stayed. Kennedy had already told an aide that a wall was a lot better than a war. For people in East Berlin who wanted to leave, it was not better at all. The superpowers had kept the peace with each other, and somebody else was on the wrong side of it.` },
             { note: { kind: 'misconception', label: 'Common mistake to avoid', html: `Do not write that the Cold War was "cold" everywhere. It was cold in that street. In Korea, Angola and Nicaragua, and in many other places, it was a shooting war.` } }
@@ -156,7 +156,7 @@ module.exports = {
         {
           heading: 'A club with a closed door',
           blocks: [
-            { p: `The fright of ${n(1962)} helped to push the superpowers toward rules. The Non-Proliferation Treaty, opened for signing in ${n(1968)}, divided the world into two groups. Five countries that already had the bomb could keep it for now. Everyone else who signed promised never to build one. In return, the five promised to work toward getting rid of theirs.` },
+            { p: `The fright of ${n(1962)} helped to push the superpowers toward rules. The Non-Proliferation Treaty, opened for signing in ${n(1968)}, divided the world into two groups. Five countries that already had the bomb could keep it for now. Everyone else who signed promised never to build one. In return, the nuclear powers that signed promised to work toward getting rid of theirs. France and China did not join until ${n(1992)}.` },
             { p: `India would not sign. Its leaders said that the treaty was unfair: it asked poorer countries to give up something that richer ones were keeping. India also had China next door, and China had tested a bomb in ${n(1964)}, two years after the two had fought a war. In May ${n(1974)} India set off a nuclear device under the desert. The government called it a peaceful explosion. Years later one of the scientists in charge said plainly that it was a bomb.` },
             { note: { kind: 'misconception', label: 'Common mistake to avoid', html: `Do not write that <span class="kt">nuclear proliferation</span> means "building more bombs." An arms race is about how many. Proliferation is about how many countries.` } }
           ]
@@ -209,7 +209,7 @@ module.exports = {
         }
       ],
       useThis: {
-        tool: `Private messages against public ones. In public the Soviet Union said that it had no part in the war. The telegram was marked secret. When two sources disagree, ask which one was written for an audience.`,
+        tool: `Private messages against public ones. In public the Soviet Union said that it had no part in the war. The telegram was sent in code. When two sources disagree, ask which one was written for an audience.`,
         limit: `The telegram shows what Stalin told Kim. It does not show everything he was thinking, and historians still argue about why he changed his mind.`,
         comparison: `Compare the wars of decolonization in Topic ${n('8.5')}, where local leaders also looked for powerful friends.`
       },

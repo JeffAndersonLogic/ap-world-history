@@ -610,7 +610,7 @@ module.exports = {
         ],
         "callout": {
           "label": "AP Thinking, Making Connections",
-          "raw": "<p><strong>Same tool, seen from two ends.</strong> Americans were afraid of missiles in Cuba. Put a finger on Turkey and ask what a Soviet family might have felt. Seeing one fear from both ends helps you compare fairly.</p>"
+          "raw": "<p><strong>Same tool, seen from two ends.</strong> Americans were afraid of missiles in Cuba. Now picture Turkey, right next door to the Soviet Union, and ask what a Soviet family might have felt. Seeing one fear from both ends helps you compare fairly.</p>"
         }
       },
       {
@@ -651,7 +651,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "The MPLA held the capital, Luanda. It had Soviet weapons and Cuban soldiers. The FNLA and UNITA had secret American money and weapons. South Africa, which was ruled by its white minority, sent troops into Angola on their side. The helpers had minds of their own. Cuba's leader, Fidel Castro, decided to send his soldiers without asking Moscow first."
+            "html": "The MPLA held the capital, Luanda. It had Soviet weapons and Cuban soldiers. The FNLA and UNITA had secret American money and weapons. South Africa, which was ruled by its white minority, sent troops into Angola on their side. The helpers had minds of their own. Cuba's leader, Fidel Castro, sent his soldiers without telling Moscow first."
           },
           {
             "type": "p",
@@ -697,7 +697,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "The sharpest difference is in the answer to \"no.\" You have seen it in Budapest and in Paris. You have also seen the American Congress vote to cut off money, in 1975 and in 1984. The Soviet Union had no free elections and no parliament that could stop its leaders."
+            "html": "The sharpest difference is in the answer to \"no.\" You have seen it in Budapest and in Paris. You have also seen the American Congress vote to cut off money, in 1975 and in 1984. Who inside the Soviet Union could have held a vote like that?"
           },
           {
             "type": "p",
@@ -705,7 +705,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "And who paid? Think back to the two rows of tanks. In that street, nobody died. In Korea, Angola and Nicaragua, millions did. The people there had reasons of their own to fight, and they made choices of their own. But weapons from far away helped to make their wars longer and deadlier."
+            "html": "And who paid? Think back to the two rows of tanks. When they met, nobody died. In Korea, Angola and Nicaragua, millions did. The people there had reasons of their own to fight, and they made choices of their own. But weapons from far away helped to make their wars longer and deadlier."
           },
           {
             "type": "p",

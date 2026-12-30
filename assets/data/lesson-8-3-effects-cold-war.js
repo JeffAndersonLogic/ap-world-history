@@ -57,7 +57,7 @@ window.BEHISTORICAL_LESSON = {
       theme: "Governance"
     },
     {
-      criteria: "I can explain how an alliance or nuclear weapons helped a superpower to keep its influence.",
+      criteria: "I can explain how an alliance helped a superpower to keep its influence.",
       kc: "KC-6.2.IV.D",
       theme: "Governance"
     },
@@ -175,12 +175,12 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "Angola was a colony of Portugal. In 1974 a new government in Portugal decided to let its colonies go. Three Angolan movements had fought the Portuguese. Now they fought one another, because each wanted to rule. Independence day was **11 November 1975**.",
           "The **MPLA** held the capital, Luanda. It had Soviet weapons and Cuban soldiers. The **FNLA** and **UNITA** had secret American money and weapons, and South Africa sent troops on their side.",
-          "The helpers had minds of their own. Fidel Castro sent Cuba's soldiers without asking Moscow first.",
+          "The helpers had minds of their own. Fidel Castro sent Cuba's soldiers without telling Moscow first.",
           "In December 1975 the American Senate voted to stop the secret money. The MPLA formed the government. American help to UNITA began again in the 1980s, and the fighting went on, with breaks, until 2002. At least half a million people died."
         ],
         image: {
           title: "A Cuban tank in Angola",
-          caption: "A Cuban tank on a city street in Angola. The photographer and the date are not recorded. The United States government printed it in 1982 in a booklet about Cuba's armed forces and the Soviet Union. Public domain.",
+          caption: "A Cuban tank on a city street in Angola. The photographer is not recorded. Its page at Wikimedia Commons gives the date 1976. The United States government printed it in 1982 in a booklet about Cuba's armed forces and the Soviet Union. Public domain.",
           url: "../assets/images/commons/cuban-pt-76-angola-eeacfc.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:Cuban_PT-76_Angola.JPG"
         }
@@ -223,11 +223,11 @@ window.BEHISTORICAL_LESSON = {
     title: "Map: Two Alliances, and Three Wars Somewhere Else",
     url: "../assets/images/instructional-maps/topic-8-3.svg",
     sourceUrl: "../assets/images/instructional-maps/topic-8-3.svg",
-    caption: "A BeHistorical instructional map: the members of NATO and the Warsaw Pact in 1960, the three proxy wars in today's story, and the two places where a superpower put missiles on a friend's land. It is drawn with modern outlines, so its borders are not exactly those of 1960.",
+    caption: "A BeHistorical instructional map: the members of NATO and the Warsaw Pact in 1960, the three proxy wars in today's story, and two of the places where a superpower put missiles on a friend's land. It is drawn with modern outlines, so its borders are not exactly those of 1960.",
     intro: "Three colors: NATO in 1960, the Warsaw Pact in 1960, and three countries where a proxy war was fought.",
     prompt: "Find the two alliances. Where do they touch? Now find the three proxy wars. How far is each one from the line where the alliances meet? Use the map to suggest why the superpowers' rivalry turned into shooting in those places and not in Berlin. Then find Turkey and Cuba. What do you notice about where each one is?",
     notes: [
-      "**Gold** marks the members of NATO in 1960 and **bronze** marks the members of the Warsaw Pact in 1960. **Green** marks Korea, Angola and Nicaragua.",
+      "**Gold** marks the members of NATO in 1960 and **purple** marks the members of the Warsaw Pact in 1960. **Green** marks Korea, Angola and Nicaragua.",
       "Germany was two countries from 1949 to 1990. West Germany was in NATO and East Germany was in the Warsaw Pact. Berlin was inside East Germany.",
       "The three wars did not happen at the same time: Korea from 1950 to 1953, Angola from 1975 to 2002, and Nicaragua in the 1980s.",
       "These were not the only proxy wars of the Cold War. They are the three in today's story."

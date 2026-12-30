@@ -78,7 +78,7 @@ window.BEHISTORICAL_TEACHING = {
         'Two members say no: Hungary, 1956, and France, 1966'
       ] },
       { label: 'III', title: 'Weapons nobody wants to use', kc: KC, points: [
-        'The arms race, and three more countries with the bomb',
+        'The arms race, and more countries with the bomb',
         'Deterrence: if you attack me, I can still destroy you',
         'Turkey and Cuba, 1962'
       ] },
@@ -124,7 +124,7 @@ window.BEHISTORICAL_TEACHING = {
       { myth: '"It was a cold war, so nobody died."', fix: 'The two superpowers never openly fought each other. Millions died in Korea, Angola and other wars.' },
       { myth: '"NATO and the Warsaw Pact were the same thing with different flags."', fix: 'The promises look alike. Compare what happened when a member said no.' },
       { myth: '"The Americans always listened. The Soviets never did."', fix: 'Guatemala in 1954 and the Contras do not fit. Change the claim until it fits.' },
-      { myth: '"Koreans, Angolans and Nicaraguans were puppets."', fix: 'They had quarrels and plans of their own. Kim Il Sung asked for his war, and Cuba did not ask Moscow first.' },
+      { myth: '"Koreans, Angolans and Nicaraguans were puppets."', fix: 'They had quarrels and plans of their own. Kim Il Sung asked for his war, and Cuba sent soldiers without telling Moscow first.' },
       { myth: '"Only two countries had the bomb."', fix: 'Britain in 1952, France in 1960 and China in 1964.' }
     ]
   },
@@ -311,12 +311,12 @@ window.BEHISTORICAL_TEACHING = {
       footer: 'A connection says how one event **shaped** the next. In the **Skill Builder** you make one yourself.',
       template: {
         steps: [
-          { tag: '1941', label: 'Memory', text: 'Germany invades the Soviet Union. Tens of millions of Soviet people die in the war.' },
           { tag: 'May 1955', label: 'A move', text: 'West Germany joins NATO and may build an army again.', key: true },
+          { tag: 'Since 1941', label: 'A memory', text: 'Germany had invaded the Soviet Union. Tens of millions of Soviet people died in the war.' },
           { tag: 'In Moscow', label: 'A fear', text: 'A German army is coming back, this time with American friends.' },
           { tag: '14 May 1955', label: 'An answer', text: 'The Soviet Union and seven others sign the Warsaw Pact.' }
         ],
-        links: ['so', 'which feeds', 'so']
+        links: ['wakes', 'which feeds', 'so']
       },
       notes: {
         minutes: 3,
@@ -381,13 +381,13 @@ window.BEHISTORICAL_TEACHING = {
       phase: 'stockpiles', kind: 'stockpiles', eyebrow: 'III · Weapons Nobody Wants to Use · The Arms Race', kc: KC,
       title: 'Each side builds because the other side is building.',
       template: {
-        from: 1945, to: 1990, max: 44000, ticks: [0, 10000, 20000, 30000, 40000], years: [],
+        from: 1945, to: 1990, max: 44000, ticks: [0, 10000, 20000, 30000, 40000], years: [], unit: 'Nuclear weapons',
         alt: 'A line graph of nuclear weapons from 1945 to 1990. The American line rises fast to about 31,000 in 1967 and then falls slowly. The Soviet line starts later, passes the American line in the late 1970s and reaches about 40,000 in 1986.',
         left: { name: 'United States', dy: 26, points: [[1945, 2], [1949, 170], [1950, 299], [1955, 2422], [1960, 18638], [1962, 25540], [1965, 31139], [1967, 31255], [1970, 26008], [1975, 27519], [1980, 24104], [1985, 23368], [1986, 23317], [1990, 21392]] },
         right: { name: 'Soviet Union', dy: 0, points: [[1945, 0], [1949, 1], [1950, 5], [1955, 200], [1960, 1627], [1962, 3346], [1965, 6144], [1967, 8400], [1970, 11736], [1975, 19235], [1980, 30665], [1985, 38582], [1986, 40159], [1990, 32980]] },
         marks: [{ side: 'left', year: 1962, value: 25540, label: '1962: 25,540', dx: -12, dy: -8, anchor: 'end' }, { side: 'right', year: 1962, value: 3346, label: '1962: 3,346', dx: 38, dy: 7, anchor: 'start' }, { side: 'right', year: 1986, value: 40159, label: '1986: 40,159', dx: -12, dy: -6, anchor: 'end' }],
         joined: [{ year: 1949, name: 'Soviet Union', anchor: 'end' }, { year: 1952, name: 'Britain', anchor: 'start' }, { year: 1960, name: 'France' }, { year: 1964, name: 'China' }],
-        note: 'Along the bottom: the year each country **first tested** a bomb. More countries, more bombs: **nuclear proliferation**.',
+        note: 'Along the bottom: the year each country **first tested** a bomb. The bomb spreading to more countries is **nuclear proliferation**.',
         source: 'Federation of American Scientists, through Our World in Data. Soviet figures are estimates.'
       },
       notes: {
@@ -445,6 +445,7 @@ window.BEHISTORICAL_TEACHING = {
           'Left: an American army briefing chart about the missiles in Turkey. Right: a picture of a missile site in Cuba, taken from an American spy plane, October 1962.',
           'Khrushchev to Kennedy, 27 October 1962: "You are disturbed over Cuba. You say that this disturbs you because it is 90 miles by sea from the coast of the United States of America. But Turkey adjoins us." To adjoin is to be right next door.',
           'That was one year to the day after the tanks met in Berlin.',
+          'These were not the only ones: Italy and Britain had American missiles too, and Khrushchev says so in the same letter.',
           'The missiles left Turkey in April 1963. The private promise stayed secret for years.',
           'Joining these two moves is one of the choices in Checkpoint 1, so take links aloud and do not write the paragraph.'
         ],
@@ -485,8 +486,8 @@ window.BEHISTORICAL_TEACHING = {
         left: { name: 'United States', sent: [{ text: 'An **army**, in the name of the United Nations' }], others: 'Fifteen other countries sent soldiers too.' },
         right: { name: 'Soviet Union', sent: [{ text: 'Soviet-made **tanks and guns**', label: 'Easy to spot' }, { text: '**Pilots** and their planes', secret: true }], others: '**China** sent hundreds of thousands of soldiers.' },
         war: { kind: 'A war between two states', place: 'Korea', dates: '1950 to 1953',
-          a: { name: 'South Korea', wants: 'One Korea, not communist' },
-          b: { name: 'North Korea', wants: 'One Korea, under Kim Il Sung' },
+          a: { name: 'South Korea', wants: 'Wants one Korea, not communist' },
+          b: { name: 'North Korea', wants: 'Wants one Korea, under Kim Il Sung' },
           cost: 'About **3 million** dead. Most were Korean, and more than half were civilians.' }
       },
       notes: {
@@ -517,7 +518,7 @@ window.BEHISTORICAL_TEACHING = {
         minutes: 2,
         keys: ['Africa: a war within one state', 'All three had fought Portugal', 'The quarrel came before the helpers', 'MPLA held Luanda'],
         land: [
-          'A real photograph, printed by the American government in 1982 in a booklet about the Cuban armed forces: Cuban soldiers on a tank in Angola. Cubans had been there since 1975.',
+          'A real photograph, printed by the American government in 1982 in a booklet about the Cuban armed forces: a Cuban tank and its crew in Angola. Cubans had been there since 1975.',
           'This is the Key Concept\'s "within": one postcolonial state, fighting over who will rule it.',
           'The movements drew support from different parts of the country and had quarreled for years before 1975.'
         ],
@@ -530,7 +531,7 @@ window.BEHISTORICAL_TEACHING = {
       title: 'The helpers have minds of their own.',
       template: {
         left: { name: 'United States', sent: [{ text: '**Money and weapons**, through the CIA', secret: true }], others: '**South Africa** sent troops. Its white minority ruled the Black majority.' },
-        right: { name: 'Soviet Union', sent: [{ text: '**Weapons** by ship and plane', label: 'No secret for long' }], others: '**Cuba** sent soldiers. Fidel Castro did not ask Moscow first.' },
+        right: { name: 'Soviet Union', sent: [{ text: '**Weapons** by ship and plane', label: 'No secret for long' }], others: '**Cuba** sent soldiers. Fidel Castro did not tell Moscow first.' },
         war: { kind: 'A war within one state', place: 'Angola', dates: '1975 to 2002, with breaks',
           a: { name: 'FNLA and UNITA', wants: 'Each wants to rule Angola' },
           b: { name: 'MPLA', wants: 'Holds Luanda, and wants to rule Angola' },
@@ -541,7 +542,7 @@ window.BEHISTORICAL_TEACHING = {
         keys: ['Same shape, new war', 'CIA: the American spy agency', 'South Africa on one side', 'Castro decided for himself', 'The war outlived the Cold War'],
         land: [
           'Middle first again. Have students read the two sides before the edges.',
-          'Castro decided on 4 November 1975 to send soldiers, and he told Moscow afterward. By early 1976 about 36,000 Cubans were in Angola.',
+          'Castro decided on 4 November 1975 to send soldiers, and he told Moscow afterward. At its height in 1976 the Cuban force was about 36,000.',
           'Many African governments were shocked that South Africa was fighting there, and that helped the MPLA win friends.',
           'American help stopped after 1975 and began again in the 1980s. The war ended in 2002, long after the Cold War.'
         ],
@@ -604,8 +605,8 @@ window.BEHISTORICAL_TEACHING = {
         left: { name: 'United States', sent: [{ text: '**Money, weapons and training** for the Contras', secret: true }, { text: '**Mines** in the harbors, 1984', secret: true }], others: 'October 1984: **Congress** cuts off the money. The White House keeps supplies going.' },
         right: { name: 'Soviet Union', sent: [{ text: '**Weapons** and loans' }], others: '**Cuba** sent military advisers and teachers.' },
         war: { kind: 'A war within one state', place: 'Nicaragua', dates: '1981 to 1990',
-          a: { name: 'Contras', wants: 'The Sandinistas out of power' },
-          b: { name: 'Sandinistas', wants: 'To keep their revolution' },
+          a: { name: 'Contras', wants: 'Want the Sandinistas out of power' },
+          b: { name: 'Sandinistas', wants: 'Want to keep their revolution' },
           cost: 'About **30,000** dead in a country of about three and a half million' }
       },
       notes: {
@@ -651,7 +652,7 @@ window.BEHISTORICAL_TEACHING = {
         rows: [
           { item: 'Hungary, 1956', result: 'kept', resultText: 'Fits', text: 'Soviet tanks.' },
           { item: 'France, 1966', result: 'kept', resultText: 'Fits', text: 'The Americans argued, and then they left.' },
-          { item: 'Guatemala, 1954', result: 'broken', resultText: 'Does not fit', text: 'The CIA helped to **overthrow** an elected president whose land reform and communist friends worried Washington.' },
+          { item: 'Guatemala, 1954', result: 'broken', resultText: 'Does not fit', text: 'The elected president kept his land reform and his communist friends when Washington objected. The CIA helped to **overthrow** him.' },
           { item: 'The Contras, 1984', result: 'broken', resultText: 'Does not fit', text: 'Congress said no. The White House went **around** it.' }
         ],
         verdict: { label: 'Your turn', text: 'Do not throw the claim away. **Change it** until it fits all four.' }
@@ -671,7 +672,7 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       phase: 'paid', kind: 'cine-trio', eyebrow: 'VII · Who Could Say No? · Who Paid', kc: LO,
-      title: 'Nobody died in that street in Berlin.',
+      title: 'Nobody died when the tanks met in Berlin.',
       footer: 'Local people had reasons of their own to fight. Weapons from far away helped to make the wars **longer and deadlier**.',
       template: {
         claimLabel: 'Somebody else\'s war',
@@ -679,7 +680,7 @@ window.BEHISTORICAL_TEACHING = {
         panels: [
           { label: 'Korea', note: '1950 to 1953', items: ['About **3 million** dead'] },
           { label: 'Angola', note: '1975 to 2002', items: ['At least **500,000** dead'] },
-          { label: 'Nicaragua', note: '1980s', items: ['About **30,000** dead'] }
+          { label: 'Nicaragua', note: '1981 to 1990', items: ['About **30,000** dead'] }
         ]
       },
       notes: {
@@ -703,10 +704,10 @@ window.BEHISTORICAL_TEACHING = {
         left: { name: 'United States' }, right: { name: 'Soviet Union' },
         tools: [
           { name: 'Alliances', text: 'An attack on one brings in the others', left: '**NATO**, 1949', right: '**Warsaw Pact**, 1955' },
-          { name: 'Nuclear weapons', text: 'An arms race, and three more countries with a bomb', left: 'Missiles in **Turkey**', right: 'Missiles in **Cuba**' },
+          { name: 'Nuclear weapons', text: 'An arms race, and more countries with a bomb', left: 'Missiles in **Turkey**', right: 'Missiles in **Cuba**' },
           { name: 'Other people\'s wars', text: 'Korea, Angola, Nicaragua', left: 'An army in **Korea**; secret money in **Angola** and **Nicaragua**', right: 'Weapons in all three; secret pilots in **Korea**' }
         ],
-        no: { label: 'When somebody said no', left: '**France**, 1966: the bases close. But **Guatemala**, 1954, and the **Contras** ...', right: '**Hungary**, 1956: tanks.' },
+        no: { label: 'When somebody said no', left: '**France**, 1966: the bases close. **Guatemala**, 1954: a president falls.', right: '**Hungary**, 1956: tanks.' },
         cost: 'The two never openly fought each other. People in Korea, Angola and Nicaragua paid the price.'
       },
       notes: {
@@ -715,7 +716,7 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'This is the slide the lesson drives toward. Give students a minute to study it, then hide it and have pairs draw it from memory.',
           'One partner tells the three tools: "Both of them ..." The other tells the last row: "But when somebody said no ..."',
-          'Correct the myths here. Did nobody die? Read the bottom line. Did the Americans always listen? Finish the sentence with the three dots.',
+          'Correct the myths here. Did nobody die? Read the bottom line. Did the Americans always listen? Read Guatemala, and add the Contras.',
           'The board has no reason on it. That is on purpose: the reason is the part students write in Checkpoint 2.'
         ],
         ask: 'The board shows a likeness and a difference. What is missing from a strong comparison?',
@@ -729,7 +730,7 @@ window.BEHISTORICAL_TEACHING = {
       template: {
         frame: '{{One side}} and {{the other side}} both {{did the same thing}}. But {{one difference}}, because {{a reason}}.',
         exampleLabel: 'Filled in, from Topic 8.2',
-        example: '**Truman** and **Zhdanov** both **told the world in 1947 that there were two sides**. But **Truman blamed rule by force and terror, and Zhdanov blamed empire**, because **each was describing the other side**.'
+        example: '**Truman** and **Zhdanov** both **told the world in 1947 that there were two sides**. But **Truman blamed rule by force and terror, and Zhdanov blamed empire**, because **each wanted the world to fear the other side**.'
       },
       notes: {
         minutes: 1,
@@ -749,17 +750,17 @@ window.BEHISTORICAL_TEACHING = {
       template: {
         modules: [
           { code: 'Module 05', name: 'Skill Builder', note: 'Connect a war in Asia to an alliance in Europe.', url: LESSON },
-          { code: 'Module 06', name: 'Checkpoint 1', note: 'One move and its answer; one tool and what it did. On your own, no coach.', url: LESSON },
+          { code: 'Module 06', name: 'Checkpoint 1', note: 'One move and its answer; one alliance and what it did. On your own, no coach.', url: LESSON },
           { code: 'Module 10', name: 'Checkpoint 2', note: 'One war, and then the comparison. Draft, work with Socrates, revise.', url: LESSON }
         ]
       },
       notes: {
         minutes: 27,
-        keys: ['All three required today, in order', 'Skill Builder: 5.B, Korea and NATO', 'Checkpoint 1: a link, then a tool', 'Checkpoint 2: a war, then a comparison', 'Unfinished Checkpoint 2 = homework'],
+        keys: ['All three required today, in order', 'Skill Builder: 5.B, Korea and NATO', 'Checkpoint 1: a link, then an alliance', 'Checkpoint 2: a war, then a comparison', 'Unfinished Checkpoint 2 = homework'],
         land: [
           'Modules 05, 06 and 10 are required today, with the First & 10. Each button opens the lesson page.',
           'The Skill Builder (Module 05) asks how the war in Korea changed NATO. No slide has answered it.',
-          'Checkpoint 1 (Module 06), with no coach, asks how two moves were connected, and how an alliance or nuclear weapons helped a superpower to keep its influence. Checkpoint 2 (Module 10) asks for one war, with what local people wanted and what a superpower added, and then for a comparison with a likeness, a difference and a reason. Socrates is told that the skill is Comparison.',
+          'Checkpoint 1 (Module 06), with no coach, asks how two moves were connected, and how an alliance helped a superpower to keep its influence. Checkpoint 2 (Module 10) asks for one war, with what local people wanted and what a superpower added, and then for a comparison with a likeness, a difference and a reason. Socrates is told that the skill is Comparison.',
           'Early finishers, optional: the Evidence Lab (07), the Primary Source (08), which is Khrushchev\'s letter of 27 October 1962, or BeInTheRoom (09), in Luanda before independence day.'
         ],
         ask: 'Is there a "because" in your comparison?',

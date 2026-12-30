@@ -15758,7 +15758,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "06",
           "module": "Checkpoint 1",
           "label": "Module 06, Checkpoint 1",
-          "prompt": "Write two short paragraphs. (1) Explain how a move by one superpower was connected to a move by the other. Use EITHER the first American atomic bombs in 1945 and the first Soviet test in 1949, OR the American missiles in Turkey and the Soviet missiles in Cuba. Give a specific detail for each side. (2) Choose ONE superpower and ONE tool: an alliance, or nuclear weapons. Explain how that tool helped the superpower to keep its influence over other countries.",
+          "prompt": "Write two short paragraphs. (1) Explain how a move by one superpower was connected to a move by the other. Use EITHER the first American atomic bombs in 1945 and the first Soviet test in 1949, OR the American missiles in Turkey and the Soviet missiles in Cuba. Give a specific detail for each side. (2) Choose NATO or the Warsaw Pact. Explain how that alliance helped a superpower to keep its influence over other countries.",
           "skill": "",
           "skills": [],
           "skillRaw": "",
@@ -15791,7 +15791,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           ],
           "successCriteria": [
             "I can explain how a move by one superpower was connected to a move by the other, with a specific detail for each.",
-            "I can explain how an alliance or nuclear weapons helped a superpower to keep its influence."
+            "I can explain how an alliance helped a superpower to keep its influence."
           ]
         },
         "checkpoint-two-response": {

@@ -46,7 +46,7 @@
     ...lesson.map,
     key: [
       { label: 'NATO in 1960', detail: 'Gold. The United States, Canada and thirteen countries in Europe and next to it, Turkey included.' },
-      { label: 'The Warsaw Pact in 1960', detail: 'Bronze. The Soviet Union and seven countries of Eastern Europe.' },
+      { label: 'The Warsaw Pact in 1960', detail: 'Purple. The Soviet Union and seven countries of Eastern Europe.' },
       { label: 'A proxy war was fought here', detail: 'Green. Korea, 1950 to 1953. Angola, 1975 to 2002. Nicaragua, in the 1980s.' },
       { label: 'Places in the story', detail: 'Berlin, where the tanks met in 1961. Turkey, which had American missiles from 1961 to 1963. Cuba, where Soviet missiles were found in 1962.' }
     ]
@@ -76,7 +76,7 @@
     desc: 'A bear climbs a fence in Minnesota, and pilots in Wisconsin run to planes armed with nuclear weapons.',
     intro: 'October 1962. The two superpowers are close to war over missiles in Cuba. Everybody is jumpy.',
     detail: 'Around midnight a guard sees something climbing the fence.',
-    text: 'It happened at an air base in Duluth, Minnesota. The guard shot at the shape and set off the alarm that means somebody is trying to break in. The alarm rang at other bases too. At Volk Field, in Wisconsin, it had been wired wrongly. Instead of the alarm for a break-in, pilots heard the one that means take off now. Their planes carried nuclear weapons. The pilots believed that a war had started. Before they could take off, Duluth was reached and the mistake was found. In the best-known account an officer drove a car out to the planes, flashing its lights to stop them. And the enemy at the fence? It was a bear. The story comes from Scott Sagan, who studied military records of accidents with nuclear weapons. The accounts do not agree on every detail.',
+    text: 'It was around midnight, late in October 1962. The two superpowers were close to war over missiles in Cuba, and everybody was jumpy. At an air base in Duluth, Minnesota, a guard saw something climbing the fence. The guard shot at the shape and set off the alarm that means somebody is trying to break in. The alarm rang at other bases too. At Volk Field, in Wisconsin, it had been wired wrongly. Instead of the alarm for a break-in, pilots heard the one that means take off now. Their planes carried nuclear weapons. The pilots believed that a war had started. Before they could take off, the mistake was found. In the best-known account an officer drove a car out to the planes, flashing its lights to stop them. And the enemy at the fence? It was a bear. The story comes from Scott Sagan, who studied military records of accidents with nuclear weapons. The accounts do not agree on every detail.',
     prompt: 'Deterrence says that nobody will start a nuclear war on purpose. In two or three sentences, say what the bear adds to that idea. Then say which would worry you more in October 1962, an enemy or an accident, and why.'
   };
 
@@ -98,10 +98,10 @@
     {
       title: 'Checkpoint 1: A Move and Its Answer',
       subtitle: 'Checks Learning Target 1 and Success Criteria 1 and 2.',
-      cardDesc: 'How a move by one superpower was connected to a move by the other, and how one tool kept a superpower\'s influence.',
+      cardDesc: 'How a move by one superpower was connected to a move by the other, and how an alliance kept a superpower\'s influence.',
       learningTargets: [lesson.learningTargets[0].target],
       successCriteria: [lesson.successCriteria[0].criteria, lesson.successCriteria[1].criteria],
-      prompt: 'Write two short paragraphs. (1) Explain how a move by one superpower was connected to a move by the other. Use EITHER the first American atomic bombs in 1945 and the first Soviet test in 1949, OR the American missiles in Turkey and the Soviet missiles in Cuba. Give a specific detail for each side. (2) Choose ONE superpower and ONE tool: an alliance, or nuclear weapons. Explain how that tool helped the superpower to keep its influence over other countries.',
+      prompt: 'Write two short paragraphs. (1) Explain how a move by one superpower was connected to a move by the other. Use EITHER the first American atomic bombs in 1945 and the first Soviet test in 1949, OR the American missiles in Turkey and the Soviet missiles in Cuba. Give a specific detail for each side. (2) Choose NATO or the Warsaw Pact. Explain how that alliance helped a superpower to keep its influence over other countries.',
       responseType: 'Checkpoint 1',
       skill: 'Making Connections',
       terms: ['influence', 'military alliance', 'NATO', 'Warsaw Pact', 'arms race', 'deterrence', 'nuclear proliferation', 'atomic bomb', 'missiles', 'Turkey', 'Cuba', 'Hungary', 'France', 'West Germany', 'superpower', 'ally'],
@@ -145,7 +145,7 @@
     {
       title: 'An Alliance on a Stamp, 1952',
       label: 'Object · postage stamp, United States, 1952',
-      alt: 'A purple three-cent stamp. Two hands hold up a burning torch in front of a globe. The words are NATO, Peace, Strength, Freedom, and United States Postage.',
+      alt: 'A purple three-cent stamp. Two hands hold up a burning torch in front of a globe. The words are North Atlantic Treaty Organization, NATO, Peace, Strength, Freedom, and U.S. Postage.',
       url: '../assets/images/commons/nato-3c-1952-issue-u-s-stamp-e7c38f.jpg',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:NATO_3c_1952_issue_U.S._stamp.jpg',
       caption: 'A three-cent stamp printed by the American government for the third birthday of NATO. Designed by Charles R. Chickering. Public domain.',
@@ -160,12 +160,12 @@
         'France, 7 March 1966: "France proposes to recover the entire exercise of her sovereignty over her territory, presently impaired by the permanent presence of allied military elements ..."'
       ],
       caption: 'Prime Minister Imre Nagy to the head of the United Nations, and President Charles de Gaulle to the American president (translated from French). "Terminated" means ended. "Neutrality" means taking no side. "Sovereignty" is a country\'s right to rule itself. "Impaired" means weakened.',
-      prompt: 'NOTICE who each leader is writing to. NOTICE also what each one says is in his country. INFER why Nagy writes to the United Nations and not to the leader of the Soviet Union. Use what you know from the lesson: what happened next in each country? Are the two cases exact twins?'
+      prompt: 'NOTICE who each leader is writing to. NOTICE also what each one says is in his country. INFER why Nagy turns to the United Nations for help. Use what you know from the lesson: what happened next in each country? Are the two cases exact twins?'
     },
     {
       title: 'Missiles for a Friend, about 1960',
       label: 'Chart · US Army Missile Command',
-      alt: 'A hand-lettered chart headed DEPLOYMENT (TURKEY), with a map of Turkey marking Cigli and Izmir on the west coast. Below it: GOVERNMENT-GOVERNMENT AGREEMENT, 28 OCT 59; TECHNICAL ARRANGEMENTS, 1 JUN 60; DEPLOYMENT SITE, CIGLI (1 SQUADRON, 15 MISSILES). The word SECRET is crossed out.',
+      alt: 'A hand-lettered chart headed DEPLOYMENT (TURKEY), with a map of Turkey marking Cigli and Izmir on the west coast. Below it: GOVERNMENT-GOVERNMENT AGREEMENT, 28 OCT 59; TECHNICAL ARRANGEMENTS, 1 JUN 60; DEPLOYMENT SITE, CIGLI (1 SQUADRON, 15 MISSILES); INSTALLATION AND CHECKOUT, USAF. The word SECRET is crossed out.',
       url: '../assets/images/commons/jupiter-missile-deployment-in-turkey-1ed783.jpg',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:Jupiter_missile_deployment_in_Turkey.jpg',
       caption: 'An American army chart about putting nuclear missiles in Turkey, a member of NATO. "Deployment" means putting soldiers or weapons in place. A "squadron" is a military unit. The chart was secret when it was made, and the secret label was crossed out later. Public domain.',
@@ -177,7 +177,7 @@
       alt: 'A black-and-white photograph of a tank on a city street. Behind it are palm trees and tall buildings.',
       url: '../assets/images/commons/cuban-pt-76-angola-eeacfc.jpg',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:Cuban_PT-76_Angola.JPG',
-      caption: 'A Soviet-made tank used by Cuban soldiers in Angola. It was printed in an American government booklet of 1982 about Cuba\'s armed forces and the Soviet Union. The photographer and the date are not recorded. Public domain.',
+      caption: 'A Soviet-made tank used by Cuban soldiers in Angola. It was printed in an American government booklet of 1982 about Cuba\'s armed forces and the Soviet Union. The photographer is not recorded. Its page at Wikimedia Commons gives the date 1976. Public domain.',
       prompt: 'NOTICE what the picture shows and what it leaves out. The tank is Soviet-made, the soldiers are Cuban and the street is Angolan. INFER why the American government chose to print it. What does it not tell you about who else had sent weapons or soldiers to Angola?'
     },
     {

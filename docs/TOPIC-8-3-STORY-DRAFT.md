@@ -117,7 +117,7 @@ The fighting stopped on 27 July 1953, close to where it had started. About three
 had foreign friends. The **MPLA**, which held the capital, Luanda, had Soviet weapons and Cuban soldiers. The **FNLA** and **UNITA** had secret American money and weapons, and South
 Africa sent troops into the country on their side. South Africa was ruled by its white minority under apartheid, and many African governments were shocked.
 
-The helpers had minds of their own. Cuba's leader, Fidel Castro, decided to send his soldiers without asking Moscow first.
+The helpers had minds of their own. Cuba's leader, Fidel Castro, sent his soldiers without telling Moscow first.
 
 Then somebody said no again. In December 1975 the American Senate voted to stop the secret money. Many senators did not want another war like Vietnam, where the United States had just lost. South Africa pulled back, and the MPLA
 formed the government. But the war was not over. American help to UNITA began again in the 1980s. The fighting went on, with breaks, until 2002, long after the Cold War. At least half a million Angolans had died.

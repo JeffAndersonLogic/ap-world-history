@@ -1417,7 +1417,7 @@ Strong answer checklist: Your effect needs a place and people in it. "Tension gr
 
 **AP skill focus.** Making connections practice.
 
-**Checkpoint 1 prompt.** Write two short paragraphs. (1) Explain how a move by one superpower was connected to a move by the other. Use EITHER the first American atomic bombs in 1945 and the first Soviet test in 1949, OR the American missiles in Turkey and the Soviet missiles in Cuba. Give a specific detail for each side. (2) Choose ONE superpower and ONE tool: an alliance, or nuclear weapons. Explain how that tool helped the superpower to keep its influence over other countries.
+**Checkpoint 1 prompt.** Write two short paragraphs. (1) Explain how a move by one superpower was connected to a move by the other. Use EITHER the first American atomic bombs in 1945 and the first Soviet test in 1949, OR the American missiles in Turkey and the Soviet missiles in Cuba. Give a specific detail for each side. (2) Choose NATO or the Warsaw Pact. Explain how that alliance helped a superpower to keep its influence over other countries.
 Strong answer checklist: In part 1, do not stop at "and then." Say how one side's move shaped the other's. In part 1, give a detail for each side: a year, a place or a number. In part 2, "influence" is about other countries. Who is being kept close, and how?
 
 **Checkpoint 2 prompt.** Write two paragraphs. (1) Choose ONE war: Korea, Angola or Nicaragua. Explain what local people were fighting about. Then explain what ONE superpower added to that war. (2) Compare how the United States and the Soviet Union tried to keep their influence during the Cold War. Give one likeness and one difference, with evidence for each. Then give a reason for the difference.
