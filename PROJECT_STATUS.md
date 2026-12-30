@@ -80,9 +80,9 @@ Full report: [`docs/beintheroom-theme-audit.md`](docs/beintheroom-theme-audit.md
 | BeInTheRoom scenario | `beintheroom/unit-8/luanda-decision.html` | DONE |
 | Unit 8 index link | `unit-8/index.html` (Topic 8.3 card href updated) | DONE |
 
-**BeInTheRoom scenario frame:** "The Luanda Decision", Luanda, Angola, November 1975, as a senior advisor within the MPLA leadership circle with independence day approaching and South African forces advancing from the south, FNLA from the north. Three decisions: accept Cuban troops and Soviet arms; pursue quiet U.S. recognition talks; appeal to the OAU and Bandung-era principles. Four roles: MPLA Political Commissar, Angolan Nationalist Intellectual, Cuban Liaison Officer, OAU Secretary-General Liaison.
+**BeInTheRoom scenario frame (rebuilt 2026-12-30):** "The Luanda Decision", Luanda, Angola, 3 November 1975, inside a small MPLA meeting eight days before independence. Decision points: what help to ask for and from whom, what to say to Washington, and what to do about the other two movements. Four invented roles: a commander from the northern front, a teacher from a poor neighborhood, an envoy to foreign governments, and an organizer from the central highlands.
 
-**Step 0 gate:** PASS, premise directly enacts KC-6.2.IV.D (proxy wars between and within postcolonial states in Africa) and LO C (compare how U.S. and Soviet Union sought to maintain influence). The Angolan Independence Day setting is the moment where both superpowers' methods are simultaneously visible and the student must reason through the comparison from the inside. Continuity hook to Bandung 1955 (Topic 8.2): the reflection prompt explicitly asks whether the non-alignment promise survives contact with a real war.
+**Step 0 gate:** PASS, premise directly enacts KC-6.2.IV.D (proxy wars within postcolonial states in Africa) and LO C (compare how the United States and the Soviet Union sought to maintain influence). The reflection asks for one likeness and one difference between the two superpowers in Angola, and why the people in the room were not puppets.
 
 ### Topic 8.4, Spread of Communism After 1900 (built 2026-06-25)
 

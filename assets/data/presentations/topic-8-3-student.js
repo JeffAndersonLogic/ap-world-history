@@ -191,7 +191,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "tag": "May 1955",
             "label": "A move",
-            "text": "**West Germany** joins NATO and may build an army again.",
+            "text": "West Germany joins NATO and may build an army again.",
             "key": true
           },
           {
@@ -202,7 +202,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "tag": "14 May 1955",
             "label": "An answer",
-            "text": "The Soviet Union and seven others sign the **Warsaw Pact**."
+            "text": "The Soviet Union and seven others sign the Warsaw Pact."
           }
         ],
         "links": [
@@ -429,10 +429,10 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "side": "right",
             "year": 1962,
             "value": 3346,
-            "label": "3,346",
-            "dx": 14,
-            "dy": 24,
-            "anchor": "start"
+            "label": "1962: 3,346",
+            "dx": -10,
+            "dy": -16,
+            "anchor": "end"
           },
           {
             "side": "right",
@@ -447,11 +447,13 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "joined": [
           {
             "year": 1949,
-            "name": "Soviet Union"
+            "name": "Soviet Union",
+            "anchor": "end"
           },
           {
             "year": 1952,
-            "name": ""
+            "name": "Britain",
+            "anchor": "start"
           },
           {
             "year": 1960,
@@ -467,17 +469,31 @@ window.BEHISTORICAL_STUDENT_DECK = {
       }
     },
     {
-      "kind": "frame-subtitle",
-      "eyebrow": "",
+      "kind": "cine-lower",
+      "eyebrow": "III · Weapons Nobody Wants to Use · Deterrence",
       "title": "Why build a bomb you hope never to use?",
-      "subtitle": "III · Weapons Nobody Wants to Use. Deterrence: if you attack me, I can still destroy you, so you will not attack.",
       "kc": "KC-6.2.IV.D",
       "template": {
+        "beats": [
+          {
+            "label": "Deterrence",
+            "key": true,
+            "text": "If you attack me, I can still **destroy you**. So you will not attack."
+          },
+          {
+            "label": "For friends",
+            "text": "Stay close to me, and nobody will dare to attack **you**."
+          },
+          {
+            "label": "The hole in it",
+            "text": "It works only if nobody makes a **mistake**."
+          }
+        ],
         "visual": {
           "url": "../assets/images/commons/castle-romeo-056b41.jpg",
           "alt": "A color photograph of a nuclear explosion: a glowing mushroom cloud in a dark red sky over the sea",
           "credit": "Castle Romeo test, Bikini Atoll, March 1954 · US Department of Energy · Public domain",
-          "position": "50% 42%"
+          "position": "50% 30%"
         }
       }
     },
@@ -494,7 +510,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "url": "../assets/images/commons/jupiter-missile-deployment-in-turkey-1ed783.jpg",
             "alt": "A hand-lettered chart headed Deployment, Turkey, with a map of Turkey and the words Government-Government agreement 28 Oct 59 and 1 squadron, 15 missiles",
             "credit": "US Army Missile Command chart, about 1960 · Public domain",
-            "position": "50% 40%"
+            "position": "50% 0%"
           }
         },
         "right": {
@@ -619,7 +635,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "Three",
-            "text": "The **MPLA**, the **FNLA** and **UNITA** have all fought the Portuguese. Now they fight one another."
+            "text": "The **MPLA**, **FNLA** and **UNITA** fought the Portuguese. Now they fight one another."
           },
           {
             "label": "11 Nov. 1975",
@@ -719,7 +735,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "Then",
-            "text": "Land for poor farmers, lessons in reading, pressure on newspapers, weapons from Cuba and the Soviet Union."
+            "text": "Land for poor farmers. Reading lessons. Newspapers shut down. Soviet and Cuban weapons."
           },
           {
             "label": "1981",
@@ -793,7 +809,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "work": "Nicaragua v. United States of America",
           "year": "27 June 1986"
         },
-        "notice": "**Mines** are bombs left in the water. **In breach of** means breaking. Who is being told off, and for what?"
+        "notice": "**Mines** are bombs left in the water. **In breach of** means breaking. Who broke the law, and how?"
       }
     },
     {

@@ -54,21 +54,21 @@ Strong answer checklist: Your effect needs a place and people in it. "Tension gr
 
 ## 8.3 Effects of the Cold War
 
-**Where this sits.** Unit 8: Cold War and Decolonization, c. 1900 to the present. How military alliances, nuclear proliferation, and proxy wars in Latin America, Africa, and Asia became the dominant instruments of superpower competition
+**Where this sits.** Unit 8: Cold War and Decolonization, c. 1900 to the present. The two superpowers reached for the same three tools: alliances, nuclear weapons and other people's wars. What happened when somebody said no?
 
 **College Board key concepts.**
 - Unit 8: Learning Objective C (Learning Objective): Compare the ways in which the United States and the Soviet Union sought to maintain influence over the course of the Cold War.
 - KC-6.2.IV.D (Governance): The Cold War produced new military alliances, including NATO and the Warsaw Pact, and led to nuclear proliferation and proxy wars between and within postcolonial states in Latin America, Africa, and Asia. Illustrative examples: Korean War, Angolan Civil War, Sandinista-Contras conflict in Nicaragua.
 
-**Expected evidence terms.** NATO, Warsaw Pact, collective defense, Brezhnev Doctrine, nuclear proliferation, Mutually Assured Destruction, MAD, deterrence, nuclear umbrella, military-industrial complex, arms race, thermonuclear, Cold War, superpower, influence, proxy war, Korean War, Angolan Civil War, Sandinista, Contras, Nicaragua, MPLA, UNITA, Cuba, arms transfer, military advisor, client state, comparison, similarity, difference, postcolonial.
+**Expected evidence terms.** influence, military alliance, NATO, Warsaw Pact, arms race, deterrence, nuclear proliferation, atomic bomb, missiles, Turkey, Cuba, Hungary, France, West Germany, superpower, ally, proxy war, Korean War, Angolan Civil War, Nicaragua, MPLA, UNITA, FNLA, Sandinistas, Contras, Guatemala, both, whereas.
 
-**AP skill focus.** Comparison practice.
+**AP skill focus.** Making connections practice.
 
-**Checkpoint 1 prompt.** Explain how the United States and the Soviet Union used new military alliances to maintain influence during the Cold War. In your response, explain the function of NATO and the Warsaw Pact as instruments of influence, not just defense, and explain how nuclear proliferation and the doctrine of Mutually Assured Destruction shaped superpower behavior.
-Strong answer checklist: Explain NATO as a U.S. instrument of influence, not just a defensive alliance. Explain the Warsaw Pact as a Soviet instrument of control over Eastern Europe. Explain how MAD shaped superpower behavior: deterring direct conflict while redirecting competition into proxy wars.
+**Checkpoint 1 prompt.** Write two short paragraphs. (1) Choose ONE pair: (a) the first American atomic bombs, 1945, and the first Soviet test, 1949; or (b) American missiles in Turkey and Soviet missiles in Cuba. Explain how the two moves were connected. Give a specific detail for each side. (2) Choose ONE superpower and ONE tool: an alliance, or nuclear weapons. Explain how that tool helped the superpower to keep its influence over other countries.
+Strong answer checklist: In part 1, do not stop at "and then." Say how one side's move shaped the other's. In part 1, give a detail for each side: a year, a place or a number. In part 2, "influence" is about other countries. Who is being kept close, and how?
 
-**Checkpoint 2 prompt.** Compare the ways in which the United States and the Soviet Union sought to maintain influence over the course of the Cold War. In your response: (1) identify at least one similarity in their methods; (2) explain at least one difference in their methods; and (3) use specific historical evidence from at least two of the three CED proxy-war examples, the Korean War, the Angolan Civil War, and the Sandinista–Contras conflict in Nicaragua.
-Strong answer checklist: Open with a similarity: both superpowers used arms, advisors, and local clients, explain this with evidence from at least two proxy wars. Explain at least one difference: framing (anti-communist vs. anti-imperialist) or structural method (multilateral alliance vs. direct coercion). Use the names of specific proxy conflicts from the CED, including the en dash in Sandinista–Contras, as evidence.
+**Checkpoint 2 prompt.** Write two paragraphs. (1) Choose ONE war: Korea, Angola or Nicaragua. Explain what local people were fighting about. Then explain what ONE superpower added to that war. (2) Compare how the United States and the Soviet Union tried to keep their influence during the Cold War. Give one likeness and one difference, with evidence for each. Then give a reason for the difference.
+Strong answer checklist: In paragraph 1, start with the local people. What did they want before any superpower arrived? A comparison asks the same question about both sides. Look for one piece of evidence that does not fit your difference. Can you change the sentence until it fits?
 
 ## 8.4 Spread of Communism After 1900
 

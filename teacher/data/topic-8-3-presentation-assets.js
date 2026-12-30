@@ -2,7 +2,7 @@
  * Safe to evaluate in Node: no DOM. Read by the teacher surface and by
  * scripts/build-teaching-os-student-decks.js.
  *
- * Every picture in this deck is a real photograph, chart or document, served
+ * Every picture in this deck is a real photograph, chart or paper, served
  * from this site with its own credit. No slide needs an AI scene. Prompts for
  * two optional ones are in docs/TOPIC-8-3-IMAGE-PROMPTS.md.
  */
