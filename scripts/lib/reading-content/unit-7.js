@@ -1975,7 +1975,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "On 22 June 1940 the car was in use again. Germany had just defeated France in six weeks. Hitler had the car pulled out of its museum and set where it had stood in 1918. Then he made France sign its own defeat inside it. One car, two wars, not quite twenty-two years apart."
+            "html": "In June 1940 the car was in use again. Germany had just defeated France in six weeks. Hitler had the car pulled out of its museum and set where it had stood in 1918. On 22 June France had to sign its own defeat inside it. One car, two wars, not quite twenty-two years apart."
           },
           {
             "type": "p",
@@ -1998,7 +1998,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "What job did this do? It opened doors. When the Ottomans were pushed out of southeastern Europe, Serbia nearly doubled in size, and its big neighbor Austria-Hungary saw a danger. When China had no strong government, Japan's army was able to take Manchuria in 1931."
+            "html": "What job did this do? It opened doors. When the Ottomans were pushed out of southeastern Europe, Serbia nearly doubled in size, and its big neighbor Austria-Hungary saw a danger. China's new government was weak in the northeast. In 1931 officers of Japan's army invaded that region, Manchuria, and within months they held it."
           },
           {
             "type": "p",
@@ -2021,7 +2021,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "On 28 June 1914 a young Bosnian Serb shot the heir to Austria-Hungary's throne in Sarajevo. Then leaders made choices. Germany promised to stand by Austria-Hungary. Austria-Hungary declared war on Serbia. Russia got its army ready. Germany declared war on Russia and France, and marched through Belgium. Britain joined in."
+            "html": "On 28 June 1914 a young Bosnian Serb shot the heir to Austria-Hungary's throne in Sarajevo. Then leaders made choices. Germany promised to stand by Austria-Hungary. Austria-Hungary declared war on Serbia. Russia ordered its whole army to get ready. Germany declared war on Russia and France, and marched through Belgium. Britain joined in."
           },
           {
             "type": "p",
@@ -2040,20 +2040,20 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "Some causes had not gone away. Competition for empire was still there: Japan took Manchuria in 1931, Italy invaded Ethiopia in 1935, and Hitler wanted land in the east of Europe. Nationalism was still there, and it had grown more extreme."
+            "html": "Some causes had not gone away. Competition for empire was still there: Japan's army invaded Manchuria in 1931, Italy invaded Ethiopia in 1935, and Hitler wanted land in the east of Europe. Nationalism was still there, and it had grown more extreme."
           },
           {
             "type": "p",
-            "html": "Two causes were new, and they opened the door. The first was a weak peace. The <span class=\"kt\">Treaty of Versailles</span> took land, colonies and most of its army from Germany. Many Germans hated it, and the winners did not act together to enforce it. The second was hard times. In the <span class=\"kt\">Great Depression</span>, about six million Germans were out of work by 1932. The Nazi Party won under 3 percent of the vote in 1928. In July 1932 it won 37 percent."
+            "html": "Two causes were new, and they opened the door. The first was a weak peace. The <span class=\"kt\">Treaty of Versailles</span> took land, colonies and most of its army from Germany. Many Germans hated it. When Hitler broke it in 1936 by sending troops to the French border, Britain and France did not use force to stop him. The second was hard times. In the <span class=\"kt\">Great Depression</span>, about six million Germans were out of work by 1932. The Nazi Party won under 3 percent of the vote in 1928. In July 1932 it won 37 percent."
           },
           {
             "type": "p",
-            "html": "Then an <span class=\"kt\">extremist government</span> came through that door and chose war. In November 1937 Hitler told his commanders in private that Germany's problem could be solved \"only by the use of force.\" That same year Japan's leaders widened their war in China. On 1 September 1939 Germany invaded Poland. Before it was over, at least 60 million people were dead, and most of them were civilians."
+            "html": "Then an <span class=\"kt\">extremist government</span> came through that door and chose war. In November 1937 Hitler told his commanders in private that Germany's problem could be solved \"only by the use of force.\" That same year Japan's leaders widened their war in China. On 1 September 1939 Germany invaded Poland. Britain and France had promised to defend Poland, so two days later they declared war. Before it was over, at least 60 million people were dead, and most of them were civilians."
           }
         ],
         "callout": {
           "label": "AP Thinking, Causation",
-          "raw": "<p><strong>One word that makes a ranking.</strong> The College Board lists the causes of World War II and then says \"especially\" the rise of fascist and totalitarian governments. That one word says which cause mattered most. You may agree or disagree, but you need evidence.</p>"
+          "raw": "<p><strong>One word that adds weight.</strong> The College Board lists the causes of World War II and then says \"especially\" the rise of fascist and totalitarian governments. That one word gives those governments extra weight, but only for World War II. Your question today is bigger: which causes mattered most in both wars?</p>"
         }
       },
       {
@@ -2090,11 +2090,11 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "Now put each cause through three tests. Was it there before the first war? Was it there before the second? And if you take it away, does the war still come?"
+            "html": "Now put each cause through three tests. Did it help start the first war, or make it bigger? Did it do that in the second? And if you take it away, what might have changed?"
           },
           {
             "type": "p",
-            "html": "Competition for empire passes the first two. So does nationalism. Now check the dates of the weak peace and the hard times. The Treaty of Versailles was signed in 1919, and the Great Depression began in 1929. What does that do to the first test? The third test is where they are strong. Take them away, and it is hard to see how Hitler wins so many votes."
+            "html": "Competition for empire passes the first two. So does nationalism. Now check the dates of the weak peace and the hard times. The Treaty of Versailles was signed in 1919, and the Great Depression began in 1929. What does that do to the first test? The third test is where they are strong. Take away the Depression and change nothing else, and the Nazis might have stayed a small party. In 1928, nine years after the treaty, they had won under 3 percent of the vote."
           },
           {
             "type": "p",
@@ -2107,7 +2107,7 @@ module.exports = {
         ],
         "callout": {
           "label": "AP Thinking, Causation",
-          "raw": "<p><strong>Careful with \"take it away.\"</strong> Write <em>might</em>, <em>probably</em> or <em>it is hard to see how</em>. Never write that a war <em>would definitely</em> have come, or would not have. Then say what your answer rests on.</p>"
+          "raw": "<p><strong>Careful with \"take it away.\"</strong> Change one thing at a time, and write <em>might</em> or <em>probably</em>. Never write that a war <em>would definitely</em> have come, or would not have. Then say what your answer rests on.</p>"
         }
       },
       {
@@ -2121,11 +2121,11 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "First, <span class=\"kt\">corroborate</span> it. That means finding more evidence that agrees: Morocco in 1911, Manchuria in 1931, Ethiopia in 1935. Second, <span class=\"kt\">qualify</span> it. That means admitting what argues back. Most fights over empire were settled without a great war. France and Russia, Britain's old rivals for colonies, became its partners. And World War II came after governments that wanted war took power."
+            "html": "First, <span class=\"kt\">corroborate</span> it. That means finding more evidence that agrees: Morocco in 1911, Manchuria in 1931, Ethiopia in 1935. Second, <span class=\"kt\">qualify</span> it. That means admitting what argues back. Both quarrels over Morocco were settled without a great war. France and Russia, Britain's old rivals for colonies, became its partners. And World War II came after governments that wanted war took power."
           },
           {
             "type": "p",
-            "html": "Third, <span class=\"kt\">modify</span> it. Rewrite the claim to fit all the evidence: <em>Competition for empire was the most significant cause of global conflict because it built pressure before both wars, but it became world war only when governments chose to fight for what they wanted.</em> The new claim is longer. It is also stronger, because it has already answered the other side."
+            "html": "Third, <span class=\"kt\">modify</span> it. Rewrite the claim to fit all the evidence: <em>Competition for empire mattered more than the weak peace because it built pressure before both wars, but it became world war only when governments chose to fight for what they wanted.</em> The new claim does not say \"most\" any longer. This evidence supports only a smaller claim: that empire mattered more than one rival, the weak peace, which came too late to cause the first war. A smaller claim that fits the evidence is stronger than a big one that does not."
           },
           {
             "type": "p",

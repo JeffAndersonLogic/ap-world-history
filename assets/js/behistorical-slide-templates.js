@@ -1176,14 +1176,17 @@ function cineMatrix(s){
 /* A voice over the scene: a primary source's own words, large, on the dark
    side of the picture, with who said it, when, and one question to read it
    with. Quote only what a source says, word for word. `side: 'right'` sets the
-   words on the right, for a scene whose subject stands on the left. */
+   words on the right, for a scene whose subject stands on the left. The
+   picture's label sits at the top: the full-screen button covers the bottom
+   right corner. `caption` names the scene when its date or place differs from
+   the quotation's. */
 function cineQuote(s){
   const t=s.template||{};
   const who=t.who?`<div class="bht-cq-who"><b>${esc(t.who)}</b>${t.when?`<span>${esc(t.when)}</span>`:''}</div>`:'';
   const right=t.side==='right';
-  // A picture may move its own label: the full-screen button sits bottom right.
-  const tagPos=(t.visual&&t.visual.tagPos)||(right?'bl':'br');
-  return board('cine-quote','dark',`${frame(t.visual,'bht-full',{tagPos,placeholder:'Add the scene'})}<div class="bht-cq-veil${right?' r':''}"></div><div class="bht-cq${right?' r':''}">${eyebrow(s)}${title(s)}<div class="bht-cq-mk" aria-hidden="true">&ldquo;</div><blockquote><p>${rich(t.quote)}</p></blockquote>${who}${t.question?`<p class="bht-cq-q">${rich(t.question)}</p>`:''}</div>`);
+  // A picture may move its own label: the full-screen button sits bottom right, so the default is top right.
+  const tagPos=(t.visual&&t.visual.tagPos)||(right?'bl':'tr');
+  return board('cine-quote','dark',`${frame(t.visual,'bht-full',{tagPos,placeholder:'Add the scene'})}<div class="bht-cq-veil${right?' r':''}"></div><div class="bht-cq${right?' r':''}">${eyebrow(s)}${title(s)}<div class="bht-cq-mk" aria-hidden="true">&ldquo;</div><blockquote><p>${rich(t.quote)}</p></blockquote>${who}${t.question?`<p class="bht-cq-q">${rich(t.question)}</p>`:''}</div>${t.caption?`<span class="bht-tag bht-src ${right?'tl':'bl'}">${esc(t.caption)}</span>`:''}`);
 }
 
 /* A wide scene as a banner across the top, carrying the title, over a ledger
