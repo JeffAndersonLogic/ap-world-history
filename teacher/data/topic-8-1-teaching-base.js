@@ -469,15 +469,14 @@ window.BEHISTORICAL_TEACHING = {
       }
     },
     {
-      phase: 'money', kind: 'case-file', eyebrow: 'III · The Old Empires Come Out Weaker · The Money', kc: HOPE,
+      phase: 'money', kind: 'scene-case', eyebrow: 'III · The Old Empires Come Out Weaker · The Money', kc: HOPE,
       title: 'Britain wins the war and runs out of money.',
       template: {
-        tag: 'The bill', place: 'Britain', date: '1945-46',
-        rows: [
+        steps: [
           { label: 'Cut off', text: 'August 1945: the United States stops **Lend-Lease**, its supplies to allies' },
           { label: 'Borrows', text: '**$3.75 billion** from the Americans, December 1945' },
           { label: 'Owes', text: 'More than **a billion pounds** to India, for wartime goods and services' },
-          { label: 'Rations', text: '**Bread**, from July 1946. It was never rationed during the war' }
+          { label: 'Rations', key: true, text: '**Bread**, from July 1946. It was never rationed during the war' }
         ],
         proves: 'Winning is not the same as gaining. An empire has to be **paid for every year**.'
       },
@@ -486,6 +485,7 @@ window.BEHISTORICAL_TEACHING = {
         keys: ['A victor, and in debt', 'Lend-Lease stops, August 1945', 'The ruler owes the ruled', 'Bread rationed after the war', 'France: economy about half', 'Fill in row 1 of the chart'],
         land: [
           'Rationing went on after the war, and bread was added in July 1946. A ration book is in the Evidence Lab.',
+          'The picture is a reconstruction made with AI, not a photograph. It imagines a bread line in an English industrial town in the summer of 1946. Hansard, the record of Parliament, is the source for the rationing.',
           'Stop on India. The colony had supplied so much for the war that Britain, the ruler, now owed it money.',
           'France had been occupied for four years, and its economy in 1945 was about half its size of 1939.',
           'Money is one reason empires shrank. It is not the only one. Section V has the other.'
@@ -546,7 +546,7 @@ window.BEHISTORICAL_TEACHING = {
       phase: 'soviet', kind: 'story-scene', eyebrow: 'IV · Two Allies Come Out on Top · The Soviet Union', kc: SHIFT,
       title: 'The Soviet Union pays more, and still rises.',
       template: {
-        caption: 'Berlin, July 1945: British troops at a ceremony to give medals to Soviet officers, with the burned-out German parliament behind',
+        caption: 'The Ural Mountains, winter 1941: workers unload machines for a moved factory',
         steps: [
           { label: 'The cost', text: 'About **27 million** people dead. Thousands of towns and villages in ruins.' },
           { label: '1941', text: 'More than **1,500 factories** move east, away from the Germans.' },
@@ -561,7 +561,7 @@ window.BEHISTORICAL_TEACHING = {
           'Give the number of dead a moment. It is more than any other country lost.',
           'The whole Soviet economy in 1945 was no bigger than in 1939. What grew was the arms industry in the east and the army.',
           'By then Soviet soldiers held most of Eastern Europe. That matters in section VI and in Topic 8.2.',
-          'The photograph is from 12 July 1945. The building is the Reichstag. Field Marshal Montgomery was giving British medals to Soviet officers.'
+          'The picture is a reconstruction made with AI, not a photograph. It imagines the winter of 1941, when factories were taken apart, put on trains and rebuilt in the east, many of them by women, older men and teenagers.'
         ],
         ask: 'How can a country that lost so much be a superpower?',
         listenFor: 'Because its rivals, Germany and Japan, were beaten, and because of its army and its arms industry.'
@@ -630,18 +630,19 @@ window.BEHISTORICAL_TEACHING = {
       }
     },
     {
-      phase: 'manchester', kind: 'source-quote', eyebrow: 'V · The Empires Try to Come Back · Manchester, October 1945', kc: HOPE,
+      phase: 'manchester', kind: 'cine-quote', eyebrow: 'V · The Empires Try to Come Back · Manchester', kc: HOPE,
       title: 'This time the answer is different.',
-      footer: '**Pan-African**: people of African descent everywhere share one struggle.',
       template: {
         quote: 'We are determined to be free. We want education. We want the right to earn a decent living ...',
-        attribution: { author: 'Fifth Pan-African Congress, Manchester, England', work: 'The Challenge to the Colonial Powers', year: 'October 1945' },
-        notice: 'Compare this with **1919**. Is this asking, or telling? Which word shows it?'
+        who: 'Fifth Pan-African Congress, “The Challenge to the Colonial Powers”',
+        when: 'October 1945. Pan-African: people of African descent everywhere share one struggle.',
+        question: 'Compare this with **1919**. Is this asking, or telling? Which word shows it?'
       },
       notes: {
         minutes: 2,
         keys: ['Africa and the Caribbean, in England', 'Determined: not a request', 'Force "as a last resort"', 'Anti-imperialist sentiment, in words', 'Nkrumah and Kenyatta were there'],
         land: [
+          'The picture is a reconstruction made with AI, not a photograph, and nobody in it is a real person.',
           'Delegates from Africa and the Caribbean met in a town hall in Manchester. Among them were Kwame Nkrumah and Jomo Kenyatta, who would later lead Ghana and Kenya. They return in 8.5.',
           'The same statement says that if the Western world is still "determined to rule mankind by force," then Africans, "as a last resort," may have to use force to win freedom.',
           'In 1919 a list went to the winners. In 1945 the delegates tell the colonial powers what they are going to do. A second statement from the same meeting speaks to workers and farmers in the colonies.'

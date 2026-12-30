@@ -2,9 +2,12 @@
  * Safe to evaluate in Node: no DOM. Read by the teacher surface and by
  * scripts/build-teaching-os-student-decks.js.
  *
- * Every picture is a real photograph, served from this site with its own
- * credit. There are no AI pictures in this topic yet: scenes Jeff can add are
- * in docs/TOPIC-8-1-IMAGE-PROMPTS.md, and each slide works without them.
+ * Real photographs, served from this site with their own credits, except three
+ * scenes Jeff made on 2026-12-29 (prompts, checks and retouching in
+ * docs/TOPIC-8-1-IMAGE-PROMPTS.md). Each of those carries ai:true, so the
+ * renderer prints "Historical Reconstruction - AI Generated". They are never in
+ * the Evidence Lab. The July 1945 Berlin photograph gave up its slide to the
+ * factory scene, because it shows British troops; it is still on the lesson page.
  */
 (function(){
 'use strict';
@@ -19,9 +22,13 @@ const SINGAPORE=photo('surrender-singapore-c860ab.jpg','A black-and-white photog
 const INDIANS=photo('indian-troops-in-burma-1944-160f31.jpg','A black-and-white photograph of smiling Indian soldiers in helmets sitting on the ground with their rifles and a light machine gun','Burma, 1944 · British official photograph · Public domain','55% 45%');
 const RIVET=photo('a-girl-riveting-machine-operator-at-the-douglas-aircraft-company-plant-b84843.jpg','A color photograph of a woman with a patterned headscarf and yellow sweater working at a riveting machine on long metal aircraft parts','Long Beach, California, 1942 · Alfred T. Palmer, Library of Congress · Public domain','55% 45%');
 const TRINITY=photo('trinity-test-fireball-16ms-c3ad1e.jpg','A black-and-white photograph of a smooth glowing dome of fire rising from flat dark ground','New Mexico, 16 July 1945 · Berlyn Brixner, Los Alamos · Public domain','50% 55%');
-const BERLIN=photo('berlin-the-capture-and-aftermath-of-war-1945-1947-bu8922-618a05.jpg','A black-and-white photograph of a wide empty road with a row of tanks and lines of soldiers in front of the damaged, burned-out Reichstag building','Berlin, 12 July 1945 · Capt. E. G. Malindine, British Army · Public domain','50% 45%');
 const ELBE=photo('elbeday1945-nara-ww2-121-531bc7.jpg','A black-and-white photograph of two smiling young officers, one American in a helmet and one Soviet, with an arm around each other','Near Torgau, Germany, April 1945 · Pfc. William E. Poulson, US Army · Public domain','50% 35%');
 const YALTA=photo('yalta-conference-churchill-roosevelt-stalin-b-w-ac0276.jpg','A black-and-white photograph of Churchill, Roosevelt and Stalin seated side by side outdoors at Yalta, with officers standing behind them','Yalta, February 1945 · US government photographer · Public domain','50% 45%');
+const M='../assets/images/topics/8-1/';
+const own=(file,alt,position)=>({ai:true,url:M+file,alt:'A historical reconstruction, AI-generated: '+alt,position:position||'50% 50%'});
+const QUEUE=own('british-bread-queue-1946.jpg','a line of women, two small children and an older man waits outside a small bakery on a street of brick houses; the baker hands a loaf to a woman with a ration book, and a house beside the shop is missing where a bomb fell');
+const FACTORY=own('soviet-factory-moved-1941.jpg','women and older men in padded jackets and headscarves drag a heavy machine wrapped in canvas on a wooden sled over the snow, from a freight train toward an unfinished brick factory','68% 60%');
+const CONGRESS=own('manchester-congress-1945.jpg','a full meeting hall, seen from the back: rows of men and women, most of them Black, in 1940s suits, coats and hats, listen to a speaker standing at a long table with three other delegates','60% 40%');
 const slide=phase=>T.slides.find(x=>x.phase===phase);
 const set=(phase,add)=>{const s=slide(phase);if(s)s.template=Object.assign({},s.template||{},add);};
 set('question',{visual:MISSOURI});
@@ -32,7 +39,9 @@ set('singapore',{visual:SINGAPORE});
 set('soldiers',{visual:INDIANS});
 set('america',{visual:RIVET});
 set('technology',{visual:TRINITY});
-set('soviet',{visual:BERLIN});
+set('money',{visual:QUEUE});
+set('soviet',{visual:FACTORY});
+set('manchester',{visual:Object.assign({},CONGRESS,{tagPos:'tr'})}); // top right: the full-screen button covers the bottom corner
 set('partners',{visual:ELBE});
 set('model',{visual:HANOI});
 set('close',{visual:YALTA});

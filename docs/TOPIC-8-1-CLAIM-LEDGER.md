@@ -53,7 +53,7 @@ NARROWED, REMOVED or NEEDS JEFF; OPEN means not yet checked, and no OPEN row may
 | 45 | Picture: Singapore surrender table, by a Japanese official photographer | Evidence Lab | Commons (Imperial War Museums HU 2770) | NARROWED |
 | 55 | The date for Philippine independence was set by a US law of 1934 | First & 10, deck, model answers | Tydings-McDuffie Act, 24 March 1934: ten-year transition | VERIFIED |
 | 56 | The Soviet atomic bomb program began during the war, in 1943 | First & 10, lecture IV, deck, deep reading, Checkpoint 1 | Atomic Heritage Foundation: "In February 1943, the Soviets began their own program"; first test 29 August 1949 | VERIFIED |
-| 46 | Picture: medals ceremony, Berlin, 12 July 1945 | Deck, Evidence Lab | Commons, Imperial War Museums BU 8922, Capt. E. G. Malindine | VERIFIED |
+| 46 | Picture: medals ceremony, Berlin, 12 July 1945 | Lesson page (off the deck since the factory scene went in) | Commons, Imperial War Museums BU 8922, Capt. E. G. Malindine | VERIFIED |
 | 47 | Factories in London, the south-east, the Midlands and the north-west lost electricity from 10 February 1947 | BeInTheRoom, deep reading | Hansard, 10 February 1947 | VERIFIED |
 | 48 | Royal Indian Navy rising, February 1946, thousands of sailors, Bombay and other ports | BeInTheRoom | Several accounts, from 10,000 to over 20,000, so pages say "thousands" | NARROWED |
 | 49 | Labour's 1945 program: "the advancement of India to responsible self-government" | BeInTheRoom, deep reading | Text of the 1945 Labour manifesto | VERIFIED |
@@ -169,3 +169,11 @@ NARROWED, REMOVED or NEEDS JEFF; OPEN means not yet checked, and no OPEN row may
 | # | Finding | Disposition |
 |---|---|---|
 | B1 | The lesson's video link (from before this build) opened a video that does not exist | FIXED: YouTube confirms the new link is Heimler's History, "Context for the COLD WAR & DECOLONIZATION", Unit 8 Topic 1. Its words could not be read from here, so the prompt no longer assumes what it says. Jeff to watch it once |
+
+### Jeff's three AI scenes, 2026-12-29
+
+| # | Checked | Disposition |
+|---|---|---|
+| I1 | Bread queue, July 1946 (slide 14): three television aerials on the roofs. British television reached only the London area until the Sutton Coldfield transmitter opened in December 1949 | FIXED: painted out |
+| I2 | The moved factory, winter 1941 (slide 17): women, older men and teenagers doing the work. Women and teenagers in the evacuated plants, and plants restarted in unfinished, unheated buildings, are documented; the sled and rollers are the artist's idea | KEPT: the note calls it a reconstruction and does not claim the sled |
+| I3 | Manchester, October 1945 (slide 21): the number present and the hall itself | KEPT: the note says it is not a photograph and nobody in it is a real person |

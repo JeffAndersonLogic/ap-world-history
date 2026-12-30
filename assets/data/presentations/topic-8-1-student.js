@@ -313,15 +313,12 @@ window.BEHISTORICAL_STUDENT_DECK = {
       }
     },
     {
-      "kind": "case-file",
+      "kind": "scene-case",
       "eyebrow": "III · The Old Empires Come Out Weaker · The Money",
       "title": "Britain wins the war and runs out of money.",
       "kc": "KC-6.2.II",
       "template": {
-        "tag": "The bill",
-        "place": "Britain",
-        "date": "1945-46",
-        "rows": [
+        "steps": [
           {
             "label": "Cut off",
             "text": "August 1945: the United States stops **Lend-Lease**, its supplies to allies"
@@ -336,10 +333,17 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "Rations",
+            "key": true,
             "text": "**Bread**, from July 1946. It was never rationed during the war"
           }
         ],
-        "proves": "Winning is not the same as gaining. An empire has to be **paid for every year**."
+        "proves": "Winning is not the same as gaining. An empire has to be **paid for every year**.",
+        "visual": {
+          "ai": true,
+          "url": "../assets/images/topics/8-1/british-bread-queue-1946.jpg",
+          "alt": "A historical reconstruction, AI-generated: a line of women, two small children and an older man waits outside a small bakery on a street of brick houses; the baker hands a loaf to a woman with a ration book, and a house beside the shop is missing where a bomb fell",
+          "position": "50% 50%"
+        }
       }
     },
     {
@@ -412,7 +416,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "title": "The Soviet Union pays more, and still rises.",
       "kc": "KC-6.2.IV.C.i",
       "template": {
-        "caption": "Berlin, July 1945: British troops at a ceremony to give medals to Soviet officers, with the burned-out German parliament behind",
+        "caption": "The Ural Mountains, winter 1941: workers unload machines for a moved factory",
         "steps": [
           {
             "label": "The cost",
@@ -433,10 +437,10 @@ window.BEHISTORICAL_STUDENT_DECK = {
           }
         ],
         "visual": {
-          "url": "../assets/images/commons/berlin-the-capture-and-aftermath-of-war-1945-1947-bu8922-618a05.jpg",
-          "alt": "A black-and-white photograph of a wide empty road with a row of tanks and lines of soldiers in front of the damaged, burned-out Reichstag building",
-          "credit": "Berlin, 12 July 1945 · Capt. E. G. Malindine, British Army · Public domain",
-          "position": "50% 45%"
+          "ai": true,
+          "url": "../assets/images/topics/8-1/soviet-factory-moved-1941.jpg",
+          "alt": "A historical reconstruction, AI-generated: women and older men in padded jackets and headscarves drag a heavy machine wrapped in canvas on a wooden sled over the snow, from a freight train toward an unfinished brick factory",
+          "position": "68% 60%"
         }
       }
     },
@@ -542,19 +546,22 @@ window.BEHISTORICAL_STUDENT_DECK = {
       }
     },
     {
-      "kind": "source-quote",
-      "eyebrow": "V · The Empires Try to Come Back · Manchester, October 1945",
+      "kind": "cine-quote",
+      "eyebrow": "V · The Empires Try to Come Back · Manchester",
       "title": "This time the answer is different.",
-      "footer": "**Pan-African**: people of African descent everywhere share one struggle.",
       "kc": "KC-6.2.II",
       "template": {
         "quote": "We are determined to be free. We want education. We want the right to earn a decent living ...",
-        "attribution": {
-          "author": "Fifth Pan-African Congress, Manchester, England",
-          "work": "The Challenge to the Colonial Powers",
-          "year": "October 1945"
-        },
-        "notice": "Compare this with **1919**. Is this asking, or telling? Which word shows it?"
+        "who": "Fifth Pan-African Congress, “The Challenge to the Colonial Powers”",
+        "when": "October 1945. Pan-African: people of African descent everywhere share one struggle.",
+        "question": "Compare this with **1919**. Is this asking, or telling? Which word shows it?",
+        "visual": {
+          "ai": true,
+          "url": "../assets/images/topics/8-1/manchester-congress-1945.jpg",
+          "alt": "A historical reconstruction, AI-generated: a full meeting hall, seen from the back: rows of men and women, most of them Black, in 1940s suits, coats and hats, listen to a speaker standing at a long table with three other delegates",
+          "position": "60% 40%",
+          "tagPos": "tr"
+        }
       }
     },
     {
