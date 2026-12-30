@@ -347,7 +347,7 @@ window.BEHISTORICAL_TEACHING = {
         minutes: 1,
         keys: ['Say it "Nodj"', 'Budapest is the capital of Hungary', 'The first "no," and it wants out', 'About 2,500 killed, 200,000 fled'],
         land: [
-          'A real photograph: a Soviet tank at a barricade in Budapest, 1956. A man and a boy watch from the near side of the street.',
+          'A real photograph: a Soviet tank at a barricade in Budapest, 1956. A boy watches from the near side of the street.',
           'Nagy asked the United Nations and the great powers to protect Hungary. No army came.'
         ],
         ask: 'Look at the boy. What do you think he understands about what he is seeing?',

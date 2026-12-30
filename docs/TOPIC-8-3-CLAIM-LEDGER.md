@@ -83,7 +83,7 @@ NARROWED, REMOVED or NEEDS JEFF.
 | 1.10 | "Put a finger on Turkey" with no map in the reading | Fixed. "Picture Turkey" |
 | 1.11 | The Nagy prompt asked for a reason that is not on the page | Fixed. "Why Nagy turns to the United Nations for help" |
 | 1.12 | Checkpoint 1 could be passed without the alliance its target names | Fixed. Part 2 is NATO or the Warsaw Pact; criterion, card, deck and model answer changed |
-| 1.13 | Alt texts described things cropped off or left a line out | Fixed. Budapest crop shows the boy; Turkey alts match |
+| 1.13 | Alt texts described things cropped off or left a line out | Fixed. Budapest crop shows the boy and the tank; Turkey alts match |
 | 1.14 | Small wording on slides 23, 24 and 25 | Fixed |
 
 ### Pass 1, history (14 findings: 13 supported, 1 supported in part)

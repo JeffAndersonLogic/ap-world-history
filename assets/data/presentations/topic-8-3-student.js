@@ -240,9 +240,9 @@ window.BEHISTORICAL_STUDENT_DECK = {
         ],
         "visual": {
           "url": "../assets/images/commons/soviet-tank-in-budapest-1956-5e2e12.jpg",
-          "alt": "A black-and-white photograph of a city square: in the distance a tank stands behind a broken barricade; nearer to the camera a man in a long coat and a boy in short trousers stand and watch",
+          "alt": "A black-and-white photograph of a city square: in the distance a tank stands behind a broken barricade; nearer to the camera a boy in short trousers stands and watches",
           "credit": "Budapest, 1956 · Published by the CIA · Public domain",
-          "position": "30% 45%"
+          "position": "46% 45%"
         },
         "caption": "A Soviet tank at a barricade"
       }
