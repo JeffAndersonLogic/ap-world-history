@@ -184,29 +184,29 @@ These are claims to check against the page and a source, not instructions.
 
 | # | ChatGPT's level | Finding | Disposition |
 |---|---|---|---|
-| G1 | High | Slide 26 and a First & 10 question set "asked in 1919" against "determined" in 1945 for all colonized peoples; Koreans declared independence in March 1919 | PENDING |
-| G2 | High | Deep reading: the Charter's "people it was not meant for" gives Roosevelt and Churchill one intention; they disagreed | PENDING |
-| G3 | High | Slide 25: "no strong ruler" leaves out the Viet Minh taking Hanoi on 19 August 1945 | PENDING |
-| G4 | High | Map: Pakistan, the Philippines and Indonesia cannot be located reliably; coastlines are wrong | PENDING |
-| G5 | High | "No city on the American mainland was bombed": a Japanese balloon bomb exploded over Omaha, 18 April 1945 | PENDING |
-| G6 | High | Map: "British aid ends, 1947" at Athens; Britain ended financing, not all supplies | PENDING |
-| G7 | Medium | India: strikes and refusals "until" ruling cost more than Britain could pay states a tipping point as fact | PENDING |
-| G8 | Medium | Indonesia dated only 1949; it declared independence in 1945 | PENDING |
-| G9 | Medium | Slide 20 "The empires did not plan to leave" against the Philippines; the 1934 law set a timetable, not a date | PENDING |
-| G10 | Medium | The link from new states to the Cold War is left unfinished | PENDING |
-| G11 | Medium | "Its army held Berlin": Berlin was shared after the war | PENDING |
-| G12 | Medium | Role-play treats Greek and Turkish aid as the same payment | PENDING |
-| G13 | Medium | "Runs out of money" describes an empty treasury | PENDING |
-| G14 | Medium | First & 10 Question 2 is answered by the section 4 AP Thinking box | PENDING |
-| G15 | Medium | Deep reading: quotations cut without a mark | PENDING |
-| G16 | Medium | Slide 16: radar as a whole called a British breakthrough | PENDING |
-| G17 | Medium | "The French colony of Vietnam" | PENDING |
-| G18 | Low | Slide 9 dates agreement on the Charter to its publication day | PENDING |
-| G19 | Low | Yalta "again" the Charter's sentence; the wording differs slightly | PENDING |
-| G20 | Low | Slide 23 puts the US request and the step in on one date | PENDING |
-| G21 | Low | Evidence Lab: GDP unit should say international dollars | PENDING |
-| G22 | Low | Slides 10 and 23: source lines too small to project | PENDING |
-| Q1 | Could not confirm | "Most" new states "had not chosen a side" | PENDING |
-| Q2 | Could not confirm | The Soviet bomb program began "in 1943" | PENDING |
-| Q3 | Could not confirm | "The Soviet Union paid more than anyone" | PENDING |
-| Q4 | Could not confirm | The Kharkov tank factory was ordered to move in September 1941 | PENDING |
+| G1 | High | Slide 26 and a First & 10 question set "asked in 1919" against "determined" in 1945 for all colonized peoples; Koreans declared independence in March 1919 | FIXED. The chart row now reads "Hopes after 1919, mostly let down"; Question 1 and slide 21 compare the 1919 list with one named document of 1945; Korea, March 1919, is in the First & 10, lecture II and slide 21 notes; model answer corrected |
+| G2 | High | Deep reading: the Charter's "people it was not meant for" gives Roosevelt and Churchill one intention; they disagreed | FIXED. Roosevelt, 23 February 1942: the Charter applied "not only to the parts of the world that border the Atlantic but to the whole world" (American Presidency Project). Added to the First & 10, lecture II, slide 10 and 24 notes and the deep reading, whose task now compares readings |
+| G3 | High | Slide 25: "no strong ruler" leaves out the Viet Minh taking Hanoi on 19 August 1945 | FIXED. Slide 25, its notes and the deep reading now say that the Viet Minh took control in Hanoi on 19 August before Allied troops arrived in force |
+| G4 | High | Map: Pakistan, the Philippines and Indonesia cannot be located reliably; coastlines are wrong | FIXED. The 8.1 map is drawn from Natural Earth country outlines (scripts/lib/map-countries.js), with Pakistan in two parts, the Philippine islands and Indonesia. Only a map that opts in changes; the other 69 are byte for byte the same |
+| G5 | High | "No city on the American mainland was bombed": a Japanese balloon bomb exploded over Omaha, 18 April 1945 | FIXED. "Escaped the heavy bombing" on every surface; Omaha, 18 April 1945, is in the slide 15 note |
+| G6 | High | Map: "British aid ends, 1947" at Athens; Britain ended financing, not all supplies | FIXED. Map label and key: Britain asks the US to take over. FRUS 1947 vol. V doc. 24: Britain still offered equipment worth £2 million free of charge |
+| G7 | Medium | India: strikes and refusals "until" ruling cost more than Britain could pay states a tipping point as fact | FIXED. Unrest made British rule harder to keep up, and debts added to the pressure to leave; model answer corrected |
+| G8 | Medium | Indonesia dated only 1949; it declared independence in 1945 | FIXED. Declared 1945, accepted by the Dutch in 1949, on every surface that dates it |
+| G9 | Medium | Slide 20 "The empires did not plan to leave" against the Philippines; the 1934 law set a timetable, not a date | FIXED. Slide 20: "France and the Netherlands try to come back"; the 1934 law "set a timetable" |
+| G10 | Medium | The link from new states to the Cold War is left unfinished | FIXED. New governments would decide whom to trade with, whose soldiers to let in, and whose side to take; why it mattered is still left to the student |
+| G11 | Medium | "Its army held Berlin": Berlin was shared after the war | FIXED. Soviet soldiers "had taken Berlin and stood across much of Eastern Europe"; the shared occupation is in the slide 17 note |
+| G12 | Medium | Role-play treats Greek and Turkish aid as the same payment | FIXED. FRUS 1947 vol. V doc. 25 asks how Turkey's forces might be financed and offers no further credits. Greece (money ends) and Turkey (no new loans) are separate in the role-play, readings, lecture and notes; doc. 25 added to the role-play's sources |
+| G13 | Medium | "Runs out of money" describes an empty treasury | FIXED. Slide 14: "Britain wins the war and cannot pay its way"; role-play: "cannot pay for everything it has been doing" |
+| G14 | Medium | First & 10 Question 2 is answered by the section 4 AP Thinking box | FIXED. The box asks for evidence and no longer lists it |
+| G15 | Medium | Deep reading: quotations cut without a mark | FIXED. Cuts marked in the Churchill, Hanoi and first Manchester quotations; the force sentence now runs to its end, "even if force destroys them and the world" (Padmore, 1947, marxists.org) |
+| G16 | Medium | Slide 16: radar as a whole called a British breakthrough | FIXED. "Britain shares a key part; America mass-produces it"; the cavity magnetron is named in the notes |
+| G17 | Medium | "The French colony of Vietnam" | FIXED. "France had ruled Vietnam for decades, as part of French Indochina," and matching wording elsewhere |
+| G18 | Low | Slide 9 dates agreement on the Charter to its publication day | FIXED. "Announce" |
+| G19 | Low | Yalta "again" the Charter's sentence; the wording differs slightly | FIXED. "The Charter's promise again, in nearly the same words"; the slide 24 note gives "all people" against "all peoples" |
+| G20 | Low | Slide 23 puts the US request and the step in on one date | FIXED. Congress agreed in May 1947 (signed 22 May) |
+| G21 | Low | Evidence Lab: GDP unit should say international dollars | FIXED. "1990 international dollars," explained in one sentence |
+| G22 | Low | Slides 10 and 23: source lines too small to project | FIXED in the shared templates fine-print and telegram-stack (source line 11 and 12 to 14 units). Shared change: also touches 6.6, 6.7, 7.2, 7.5 and 7.8 |
+| Q1 | Could not confirm | "Most" new states "had not chosen a side" | NARROWED. The claim about "most" new states is gone; see G10 |
+| Q2 | Could not confirm | The Soviet bomb program began "in 1943" | NARROWED. "During the war," with no year, in the deep reading and model answers |
+| Q3 | Could not confirm | "The Soviet Union paid more than anyone" | REMOVED. "Paid a terrible price"; the 27 million stands without a ranking |
+| Q4 | Could not confirm | The Kharkov tank factory was ordered to move in September 1941 | VERIFIED, no change. Ordered to evacuate 13 September 1941 (historyofwar.org); tanks again by the end of December |
