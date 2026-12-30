@@ -35,7 +35,7 @@ NARROWED, REMOVED or NEEDS JEFF.
 | 27 | Many Soviet families shared an apartment and kitchen in 1959; many Black American families were refused new houses because of race | Deep reading | Communal apartments: Colgate University, *Communal Living in Russia*; no share is given, so the page says "many". US housing: University of Southern California, *Housing Inequality in America* (Levittown refused Black buyers; federal mortgage insurance went mainly to white buyers) | NARROWED |
 | 28 | Vyshinsky, United Nations, 18 September 1947: "the implementation of the Marshall Plan will mean placing European countries under the economic and political control of the United States"; "this plan is an attempt to split Europe into two camps" | Deck, Evidence, deep reading, room | Text at UC San Diego and at Fordham Sourcebooks, matched word for word | VERIFIED |
 | 29 | Marshall, Harvard, 5 June 1947: "directed not against any country or doctrine but against hunger, poverty, desperation, and chaos" and the next sentence | Deck, Evidence, deep reading | George C. Marshall Foundation text, matched word for word | VERIFIED |
-| 30 | Czechoslovakia's cabinet accepted the Paris invitation without a vote against on 4 July 1947; ministers met Stalin on 9 July; the cabinet reversed on 10 July | Deep reading | Record of the talk of 9 July (Wilson Center Digital Archive); UK government history blog (accepted, "did not attend because of Soviet pressure"); Bohemia-Online document study. Acceptance is dated 4 or 7 July in different accounts; the unanimous cabinet vote is 4 July | VERIFIED |
+| 30 | Czechoslovakia's cabinet accepted the Paris invitation without a vote against on 4 July 1947; ministers met Stalin on 9 July; the cabinet gave way after a long debate on 10 July, with no vote taken (*FRUS*, 1947, vol. III, doc. 193; another account says 11 July) | Deep reading | Record of the talk of 9 July (Wilson Center Digital Archive); UK government history blog (accepted, "did not attend because of Soviet pressure"); Bohemia-Online document study. Acceptance is dated 4 or 7 July in different accounts; the unanimous cabinet vote is 4 July | VERIFIED |
 | 31 | Poland, 19 January 1947: official result about 80 percent; falsified; people struck off the voters' list; Polish People's Party stood apart | Deep reading | Institute of National Remembrance (Poland), "Rigged elections, 19 January 1947" | VERIFIED |
 | 32 | Yalta: "to create democratic institutions of their own choice"; "free and unfettered elections as soon as possible" | Deep reading | Avalon Project, Yalta; the second phrase also quoted by the Polish institute | VERIFIED |
 | 33 | West Berlin building site, 5 February 1952: the board names Marshall Plan help; the East German agency's caption; our translation | Deck, lecture, deep reading | Bundesarchiv Bild 183-13498-0010, original Zentralbild caption in German, read against the picture | VERIFIED |
@@ -99,3 +99,13 @@ NARROWED, REMOVED or NEEDS JEFF.
 | 2.6 | Dam figures: the description for screen readers left out $84 million | Fixed |
 | 2.7 | Slide 25's clue pointed to something on no slide | Fixed: it names the First & 10 |
 | 2.8 | BeReady: "most people in the colonies" | Fixed: "many" |
+
+### Pass 2, history (5 findings, all supported)
+
+| # | Finding | Disposition |
+|---|---|---|
+| 2.9 | BeInTheRoom called Zhou's speech of 19 April an "answer" to Kotelawala's question of 21 April (*FRUS*, 1955-1957, vol. XXI, doc. 51) | Fixed. The cards are dated and in order |
+| 2.10 | Deep reading: the Prague cabinet did not vote a second time ("no vote was taken", *FRUS*, 1947, vol. III, doc. 193) | Fixed in both places |
+| 2.11 | Deep reading: some closed-session speeches were printed later (Nehru's, in Kahin, 1956) | Fixed |
+| 2.12 | Slide 10 note: "control" is Churchill's own word | Fixed |
+| 2.13 | Deep reading: Sukarno did not call the five principles a mixture (UN record, paragraph 126) | Fixed with his own words |

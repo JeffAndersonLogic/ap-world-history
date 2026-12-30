@@ -381,7 +381,7 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'Churchill was no longer prime minister. He spoke in Fulton, Missouri, on 5 March 1946, with President Truman in the audience. Stalin answered in the newspaper Pravda, printed on 14 March.',
           'Stalin\'s sentence, as the New York Times printed it: "... what can be surprising in the fact that the Soviet Union, in a desire to ensure its security for the future, tries to achieve that these countries should have governments whose relations to the Soviet Union are loyal?"',
-          '"Control" is our one-word summary of Churchill. "Security" is Stalin\'s own word.',
+          'Both words are their own. Two sentences later Churchill spoke of an "increasing measure of control from Moscow." Stalin spoke of security.',
           'About 27 million Soviet people had died. Stalin gave a much lower number at the time. Between 1945 and 1948 communists took control of one Eastern European country after another.',
           'The portraits are older than the argument: Churchill in 1941, Stalin in about 1942.'
         ],

@@ -150,7 +150,7 @@ module.exports = {
           heading: 'Yes, and then no, in one week',
           blocks: [
             { p: `When the United States offered Europe money to rebuild, in June <span class="num">1947</span>, the offer was not closed to the East. Czechoslovakia wanted it. Its government included communists, but it had been elected, and most of its trade was with the West. On <span class="num">4</span> July the cabinet voted to send people to the planning meeting in Paris. Not one minister voted against it.` },
-            { p: `Then a group of Czechoslovak ministers was called to Moscow. On <span class="num">9</span> July they met Stalin. He told them that the plan was a way to isolate the Soviet Union, and that Czechoslovakia must stay away from it. The next day the cabinet in Prague voted again, and this time it said no.` },
+            { p: `Then a group of Czechoslovak ministers was called to Moscow. On <span class="num">9</span> July they met Stalin. He told them that the plan was a way to isolate the Soviet Union, and that Czechoslovakia must stay away from it. Within two days the cabinet in Prague met again. After a long debate it gave way and said no.` },
             { p: `So the line in your First & <span class="num">10</span>, that the Soviet Union "kept the governments of Eastern Europe out," has a week of history inside it. Seven months later, in February <span class="num">1948</span>, communists took full control of Czechoslovakia.` }
           ]
         },
@@ -267,7 +267,7 @@ module.exports = {
       ],
       useThis: {
         tool: `Read a joint statement for its seams. When many people sign one text, look for the phrase that is wide enough for all of them, such as "in all its manifestations." Ask what argument it is covering.`,
-        limit: `The closed meetings were not recorded for the public. What we know of them comes from reporters and delegates who talked afterward, and each of them had a side.`,
+        limit: `The closed meetings were not open to the public. A few of the speeches, such as Nehru's, were printed later. Much of the rest comes from reporters and delegates who talked afterward, and each of them had a side.`,
         comparison: `Compare the Paris peace conference of <span class="num">1919</span>. There too, people from many colonies wanted to be heard, but a few powerful countries made the decisions.`
       },
       terms: [
@@ -292,7 +292,7 @@ module.exports = {
           heading: 'Lincoln and Lenin',
           blocks: [
             { p: `When Sukarno spoke at the United Nations on <span class="num">30</span> September <span class="num">1960</span>, he did not say that America and the Soviet Union had nothing to teach. "We have been inspired by Lincoln and by Lenin," he told them. He quoted the Declaration of Independence. He spoke warmly of Karl Marx. Then he said, "We follow neither the liberal conception nor the communist conception. Why should we? Out of our own experience and out of our own history there has evolved something else ..."` },
-            { p: `He called the something else <span class="kt">Pancasila</span>, the five principles. (The record spells it "Pancha Shila.") He had first set them out in June <span class="num">1945</span>, before Indonesia was independent. They were belief in God, nationalism, internationalism, democracy and social justice. Indonesia had thousands of islands and hundreds of languages, and its people were Muslims, Christians, Hindus, Buddhists and more. He wanted five ideas that all of them could stand on. Some you could find in Washington and some in Moscow. The mixture, he said, was Indonesia's own.` }
+            { p: `He called the something else <span class="kt">Pancasila</span>, the five principles. (The record spells it "Pancha Shila.") He had first set them out in June <span class="num">1945</span>, before Indonesia was independent. They were belief in God, nationalism, internationalism, democracy and social justice. Indonesia had thousands of islands and hundreds of languages, and its people were Muslims, Christians, Hindus, Buddhists and more. He wanted five ideas that all of them could stand on. Some of them sound like Washington and some like Moscow. But he said that they did not come straight from either one. They had been part of Indonesian life, he said, "perhaps for centuries."` }
           ]
         },
         {
@@ -343,7 +343,7 @@ module.exports = {
       {
         category: 'Effect',
         title: 'Who was changed?',
-        body: `An effect happens to somebody, somewhere. "The world became tense" could be written about almost any year. A cabinet in Prague that votes twice in one week belongs to this one.`
+        body: `An effect happens to somebody, somewhere. "The world became tense" could be written about almost any year. A cabinet in Prague that says yes and then no in one week belongs to this one.`
       },
       {
         category: 'Limit',
