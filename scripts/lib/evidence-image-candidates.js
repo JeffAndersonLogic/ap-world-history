@@ -117,4 +117,221 @@
 // pen of the 1928 pact, and the Library of Congress portrait of W. E. B. Du Bois.
 // All verified through the Source images workflow, then placed by hand.
 
-module.exports = [];
+module.exports = [
+ {
+  "topic": "8.2",
+  "replaces": "The Marshall Plan, 1948",
+  "file": "Kitchen_debate.jpg",
+  "search": "Nixon Khrushchev kitchen debate 1959 O'Halloran",
+  "title": "Kitchen debate",
+  "caption": "Kitchen debate.",
+  "prompt": "Staged only."
+ },
+ {
+  "topic": "8.2",
+  "replaces": "The Marshall Plan, 1948",
+  "file": "Nixon_and_Khrushchev_kitchen_debate.jpg",
+  "search": "Vice President Nixon Khrushchev American National Exhibition Moscow 1959",
+  "title": "NARA kitchen",
+  "caption": "NARA kitchen.",
+  "prompt": "Staged only."
+ },
+ {
+  "topic": "8.2",
+  "replaces": "The Marshall Plan, 1948",
+  "file": "American_National_Exhibition_Moscow_1959.jpg",
+  "search": "American National Exhibition Sokolniki 1959",
+  "title": "Exhibition crowd",
+  "caption": "Exhibition crowd.",
+  "prompt": "Staged only."
+ },
+ {
+  "topic": "8.2",
+  "replaces": "The Marshall Plan, 1948",
+  "file": "Truman_Doctrine_speech.jpg",
+  "search": "Truman address joint session of Congress March 12 1947",
+  "title": "Truman Congress",
+  "caption": "Truman Congress.",
+  "prompt": "Staged only."
+ },
+ {
+  "topic": "8.2",
+  "replaces": "The Marshall Plan, 1948",
+  "file": "Andrei_Zhdanov.jpg",
+  "search": "Andrei Zhdanov 1940s",
+  "title": "Zhdanov",
+  "caption": "Zhdanov.",
+  "prompt": "Staged only."
+ },
+ {
+  "topic": "8.2",
+  "replaces": "The Marshall Plan, 1948",
+  "file": "Marshall_Plan_poster.JPG",
+  "search": "Marshall Plan poster 1950 Whatever the weather",
+  "title": "Marshall poster",
+  "caption": "Marshall poster.",
+  "prompt": "Staged only."
+ },
+ {
+  "topic": "8.2",
+  "replaces": "The Marshall Plan, 1948",
+  "file": "Marshall_Plan_Berlin.jpg",
+  "search": "Berlin Emergency Program with Marshall Plan help",
+  "title": "Marshall Berlin",
+  "caption": "Marshall Berlin.",
+  "prompt": "Staged only."
+ },
+ {
+  "topic": "8.2",
+  "replaces": "The Marshall Plan, 1948",
+  "file": "Asian-African_Conference_1955.jpg",
+  "search": "Bandung Conference 1955 delegates",
+  "title": "Bandung delegates",
+  "caption": "Bandung delegates.",
+  "prompt": "Staged only."
+ },
+ {
+  "topic": "8.2",
+  "replaces": "The Marshall Plan, 1948",
+  "file": "Sukarno_Bandung_1955.jpg",
+  "search": "Sukarno opening Asian-African Conference 1955",
+  "title": "Sukarno Bandung",
+  "caption": "Sukarno Bandung.",
+  "prompt": "Staged only."
+ },
+ {
+  "topic": "8.2",
+  "replaces": "The Marshall Plan, 1948",
+  "file": "Konferensi_Asia_Afrika.jpg",
+  "search": "Konferensi Asia-Afrika 1955 Gedung Merdeka",
+  "title": "Bandung plenary",
+  "caption": "Bandung plenary.",
+  "prompt": "Staged only."
+ },
+ {
+  "topic": "8.2",
+  "replaces": "The Marshall Plan, 1948",
+  "file": "Sukarno_UN_1960.jpg",
+  "search": "Sukarno United Nations General Assembly 1960",
+  "title": "Sukarno UN",
+  "caption": "Sukarno UN.",
+  "prompt": "Staged only."
+ },
+ {
+  "topic": "8.2",
+  "replaces": "The Marshall Plan, 1948",
+  "file": "Non-aligned_leaders_1960.jpg",
+  "search": "Nehru Nkrumah Nasser Sukarno Tito 1960 New York",
+  "title": "Five leaders",
+  "caption": "Five leaders.",
+  "prompt": "Staged only."
+ },
+ {
+  "topic": "8.2",
+  "replaces": "The Marshall Plan, 1948",
+  "file": "Belgrade_Conference_1961.jpg",
+  "search": "Belgrade Conference 1961 Non-Aligned Movement heads of state",
+  "title": "Belgrade",
+  "caption": "Belgrade.",
+  "prompt": "Staged only."
+ },
+ {
+  "topic": "8.2",
+  "replaces": "The Marshall Plan, 1948",
+  "file": "Radio_Free_Europe_balloon.jpg",
+  "search": "Radio Free Europe balloons leaflets 1950s",
+  "title": "RFE balloon",
+  "caption": "RFE balloon.",
+  "prompt": "Staged only."
+ },
+ {
+  "topic": "8.2",
+  "replaces": "The Marshall Plan, 1948",
+  "file": "Kennedy_Nkrumah_1961.jpg",
+  "search": "President Kennedy Kwame Nkrumah March 1961",
+  "title": "Kennedy Nkrumah",
+  "caption": "Kennedy Nkrumah.",
+  "prompt": "Staged only."
+ },
+ {
+  "topic": "8.2",
+  "replaces": "The Marshall Plan, 1948",
+  "file": "Akosombo_Dam.jpg",
+  "search": "Akosombo Dam construction 1960s",
+  "title": "Akosombo",
+  "caption": "Akosombo.",
+  "prompt": "Staged only."
+ },
+ {
+  "topic": "8.2",
+  "replaces": "The Marshall Plan, 1948",
+  "file": "Kennedy_Sukarno_Keita_1961.jpg",
+  "search": "Kennedy Sukarno Modibo Keita September 1961",
+  "title": "Kennedy Sukarno Keita",
+  "caption": "Kennedy Sukarno Keita.",
+  "prompt": "Staged only."
+ },
+ {
+  "topic": "8.2",
+  "replaces": "The Marshall Plan, 1948",
+  "file": "Churchill_Fulton_1946.jpg",
+  "search": "Churchill Westminster College Fulton 1946",
+  "title": "Churchill Fulton",
+  "caption": "Churchill Fulton.",
+  "prompt": "Staged only."
+ },
+ {
+  "topic": "8.2",
+  "replaces": "The Marshall Plan, 1948",
+  "file": "Khrushchev_Sukarno.jpg",
+  "search": "Sukarno Moscow 1956 Voroshilov Khrushchev",
+  "title": "Khrushchev Sukarno",
+  "caption": "Khrushchev Sukarno.",
+  "prompt": "Staged only."
+ },
+ {
+  "topic": "8.2",
+  "replaces": "The Marshall Plan, 1948",
+  "file": "Sukarno_Eisenhower_1956.jpg",
+  "search": "Sukarno Washington 1956 Eisenhower Nixon",
+  "title": "Sukarno US",
+  "caption": "Sukarno US.",
+  "prompt": "Staged only."
+ },
+ {
+  "topic": "8.2",
+  "replaces": "The Marshall Plan, 1948",
+  "file": "Segregated_drinking_fountain.jpg",
+  "search": "colored drinking fountain segregation 1938 Lee Library of Congress",
+  "title": "Segregation",
+  "caption": "Segregation.",
+  "prompt": "Staged only."
+ },
+ {
+  "topic": "8.2",
+  "replaces": "The Marshall Plan, 1948",
+  "file": "Soviet_election_poster.jpg",
+  "search": "Soviet poster 1950 election communists non-party",
+  "title": "Soviet election",
+  "caption": "Soviet election.",
+  "prompt": "Staged only."
+ },
+ {
+  "topic": "8.2",
+  "replaces": "The Marshall Plan, 1948",
+  "file": "Khrushchev_Nkrumah.jpg",
+  "search": "Nkrumah Khrushchev 1960 1961",
+  "title": "Khrushchev Nkrumah",
+  "caption": "Khrushchev Nkrumah.",
+  "prompt": "Staged only."
+ },
+ {
+  "topic": "8.2",
+  "replaces": "The Marshall Plan, 1948",
+  "file": "Bandung_1955_stamp.jpg",
+  "search": "Asian-African Conference stamp 1955",
+  "title": "Bandung stamps",
+  "caption": "Bandung stamps.",
+  "prompt": "Staged only."
+ }
+];
