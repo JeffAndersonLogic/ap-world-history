@@ -244,7 +244,7 @@ window.BEHISTORICAL_TEACHING = {
     {
       phase: 'first10', kind: 'action', eyebrow: 'Module 02 · First & 10',
       title: 'Read for three tools and one difference.',
-      subtitle: 'Two columns, four rows. What did each side build or send? What happened when somebody said no?',
+      subtitle: 'Two columns: United States and Soviet Union. Four rows: alliances, nuclear weapons, other people\'s wars, and what happened when somebody said no.',
       action: { label: 'Open First & 10', url: '../unit-8/first-and-10-topic-8-3-effects-cold-war-capture.html' },
       notes: {
         minutes: 13,
@@ -381,13 +381,13 @@ window.BEHISTORICAL_TEACHING = {
       phase: 'stockpiles', kind: 'stockpiles', eyebrow: 'III · Weapons Nobody Wants to Use · The Arms Race', kc: KC,
       title: 'Each side builds because the other side is building.',
       template: {
-        from: 1945, to: 1990, max: 44000, ticks: [0, 10000, 20000, 30000, 40000], years: [], unit: 'Nuclear weapons',
+        from: 1945, to: 1990, max: 44000, ticks: [0, 10000, 20000, 30000, 40000], years: [1945, 1970, 1980, 1990], unit: 'Nuclear weapons',
         alt: 'A line graph of nuclear weapons from 1945 to 1990. The American line rises fast to about 31,000 in 1967 and then falls slowly. The Soviet line starts later, passes the American line in the late 1970s and reaches about 40,000 in 1986.',
         left: { name: 'United States', dy: 26, points: [[1945, 2], [1949, 170], [1950, 299], [1955, 2422], [1960, 18638], [1962, 25540], [1965, 31139], [1967, 31255], [1970, 26008], [1975, 27519], [1980, 24104], [1985, 23368], [1986, 23317], [1990, 21392]] },
         right: { name: 'Soviet Union', dy: 0, points: [[1945, 0], [1949, 1], [1950, 5], [1955, 200], [1960, 1627], [1962, 3346], [1965, 6144], [1967, 8400], [1970, 11736], [1975, 19235], [1980, 30665], [1985, 38582], [1986, 40159], [1990, 32980]] },
         marks: [{ side: 'left', year: 1962, value: 25540, label: '1962: 25,540', dx: -12, dy: -8, anchor: 'end' }, { side: 'right', year: 1962, value: 3346, label: '1962: 3,346', dx: 38, dy: 7, anchor: 'start' }, { side: 'right', year: 1986, value: 40159, label: '1986: 40,159', dx: -12, dy: -6, anchor: 'end' }],
         joined: [{ year: 1949, name: 'Soviet Union', anchor: 'end' }, { year: 1952, name: 'Britain', anchor: 'start' }, { year: 1960, name: 'France' }, { year: 1964, name: 'China' }],
-        note: 'Along the bottom: the year each country **first tested** a bomb. The bomb spreading to more countries is **nuclear proliferation**.',
+        note: 'In green: the countries that **first tested** a bomb after the United States did in 1945. The bomb spreading to more countries is **nuclear proliferation**.',
         source: 'Federation of American Scientists, through Our World in Data. Soviet figures are estimates.'
       },
       notes: {
@@ -602,7 +602,7 @@ window.BEHISTORICAL_TEACHING = {
       phase: 'nicaraguaLines', kind: 'supply-lines', eyebrow: 'VI · Nicaragua · Who Sent What', kc: KC,
       title: 'Congress says no. The White House finds a way around.',
       template: {
-        left: { name: 'United States', sent: [{ text: '**Money, weapons and training** for the Contras', secret: true }, { text: '**Mines** in the harbors, 1984', secret: true }], others: 'October 1984: **Congress** cuts off the money. The White House keeps supplies going.' },
+        left: { name: 'United States', sent: [{ text: '**Money, weapons and training** for the Contras', secret: true, label: 'Secret at first' }, { text: '**Mines** in the harbors, 1984', secret: true }], others: 'October 1984: **Congress** cuts off the money. The White House keeps supplies going.' },
         right: { name: 'Soviet Union', sent: [{ text: '**Weapons** and loans' }], others: '**Cuba** sent military advisers and teachers.' },
         war: { kind: 'A war within one state', place: 'Nicaragua', dates: '1981 to 1990',
           a: { name: 'Contras', wants: 'Want the Sandinistas out of power' },
@@ -730,7 +730,7 @@ window.BEHISTORICAL_TEACHING = {
       template: {
         frame: '{{One side}} and {{the other side}} both {{did the same thing}}. But {{one difference}}, because {{a reason}}.',
         exampleLabel: 'Filled in, from Topic 8.2',
-        example: '**Truman** and **Zhdanov** both **told the world in 1947 that there were two sides**. But **Truman blamed rule by force and terror, and Zhdanov blamed empire**, because **each wanted the world to fear the other side**.'
+        example: '**Truman** and **Zhdanov** both **told the world in 1947 that there were two sides**. But **Truman blamed rule by force and terror, and Zhdanov blamed empire**, because **Truman was looking at Soviet power in Eastern Europe, and Zhdanov at the empires of America\'s allies**.'
       },
       notes: {
         minutes: 1,

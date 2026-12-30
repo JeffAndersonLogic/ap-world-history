@@ -400,6 +400,12 @@ function renderMap(spec) {
       .join('');
     return `<text class="region halo" x="${spot.x.toFixed(1)}" y="${baseline.toFixed(1)}" text-anchor="${anchor}" fill="${palette.text}">${label}</text>`;
   }).filter(Boolean).join('\n    ');
+  // A border that modern outlines no longer have, as a list of [lon, lat] corners
+  // (8.3: the line between the two German states).
+  (spec.borders || []).forEach((line) => {
+    const corners = line.map(([bLon, bLat]) => project(bLon, bLat).map((n) => n.toFixed(1)).join(',')).join(' ');
+    highlightShapes.push(`<polyline points="${corners}" fill="none" stroke="${INK}" stroke-width="2" stroke-linejoin="round"/>`);
+  });
   const highlightLayer = highlightShapes.join('\n    ');
 
   const flowLayer = flows.map((f, index) => {

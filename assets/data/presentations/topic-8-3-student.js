@@ -86,7 +86,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "action",
       "eyebrow": "Module 02 · First & 10",
       "title": "Read for three tools and one difference.",
-      "subtitle": "Two columns, four rows. What did each side build or send? What happened when somebody said no?",
+      "subtitle": "Two columns: United States and Soviet Union. Four rows: alliances, nuclear weapons, other people's wars, and what happened when somebody said no.",
       "action": {
         "label": "Open First & 10",
         "url": "first-and-10-topic-8-3-effects-cold-war-capture.html"
@@ -289,7 +289,12 @@ window.BEHISTORICAL_STUDENT_DECK = {
           30000,
           40000
         ],
-        "years": [],
+        "years": [
+          1945,
+          1970,
+          1980,
+          1990
+        ],
         "unit": "Nuclear weapons",
         "alt": "A line graph of nuclear weapons from 1945 to 1990. The American line rises fast to about 31,000 in 1967 and then falls slowly. The Soviet line starts later, passes the American line in the late 1970s and reaches about 40,000 in 1986.",
         "left": {
@@ -465,7 +470,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "name": "China"
           }
         ],
-        "note": "Along the bottom: the year each country **first tested** a bomb. The bomb spreading to more countries is **nuclear proliferation**.",
+        "note": "In green: the countries that **first tested** a bomb after the United States did in 1945. The bomb spreading to more countries is **nuclear proliferation**.",
         "source": "Federation of American Scientists, through Our World in Data. Soviet figures are estimates."
       }
     },
@@ -765,7 +770,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "sent": [
             {
               "text": "**Money, weapons and training** for the Contras",
-              "secret": true
+              "secret": true,
+              "label": "Secret at first"
             },
             {
               "text": "**Mines** in the harbors, 1984",
@@ -963,7 +969,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "template": {
         "frame": "{{One side}} and {{the other side}} both {{did the same thing}}. But {{one difference}}, because {{a reason}}.",
         "exampleLabel": "Filled in, from Topic 8.2",
-        "example": "**Truman** and **Zhdanov** both **told the world in 1947 that there were two sides**. But **Truman blamed rule by force and terror, and Zhdanov blamed empire**, because **each wanted the world to fear the other side**."
+        "example": "**Truman** and **Zhdanov** both **told the world in 1947 that there were two sides**. But **Truman blamed rule by force and terror, and Zhdanov blamed empire**, because **Truman was looking at Soviet power in Eastern Europe, and Zhdanov at the empires of America's allies**."
       }
     },
     {

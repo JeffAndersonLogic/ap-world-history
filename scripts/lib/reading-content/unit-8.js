@@ -714,7 +714,7 @@ module.exports = {
         ],
         "callout": {
           "label": "AP Thinking, Comparison",
-          "raw": "<p><strong>Three parts, not two.</strong> A strong comparison names a likeness, names a difference, and then gives a <em>reason</em> for one of them. Look back at how the governments in each alliance came to power. Could that help explain why \"no\" was answered so differently?</p>"
+          "raw": "<p><strong>Three parts, not two.</strong> A strong comparison names a likeness, names a difference, and then gives a <em>reason</em> for the difference. Look back at how the governments in each alliance came to power. Could that help explain why \"no\" was answered so differently?</p>"
         }
       }
     ],

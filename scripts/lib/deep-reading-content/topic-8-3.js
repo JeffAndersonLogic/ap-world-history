@@ -165,7 +165,7 @@ module.exports = {
       useThis: {
         tool: `Ask what was public and what was private. In October ${n(1962)} the public story and the private story were different, and allies on both sides heard the public one.`,
         limit: `We know about the secret promise because people wrote it down and the papers were opened later. Other promises may still be closed.`,
-        comparison: `Compare the secret agreements that European powers made about other people's land during the First World War, in Unit ${n(7)}.`
+        comparison: `Compare the secret plan that Britain and France made for Ottoman land in ${n(1916)}. You can read about it in the Topic ${n('7.5')} deep reading.`
       },
       terms: [
         ['Exile', 'A person who has had to leave their own country.'],
@@ -211,7 +211,7 @@ module.exports = {
       useThis: {
         tool: `Private messages against public ones. In public the Soviet Union said that it had no part in the war. The telegram was sent in code. When two sources disagree, ask which one was written for an audience.`,
         limit: `The telegram shows what Stalin told Kim. It does not show everything he was thinking, and historians still argue about why he changed his mind.`,
-        comparison: `Compare the wars of decolonization in Topic ${n('8.5')}, where local leaders also looked for powerful friends.`
+        comparison: `Watch for this in Topic ${n('8.5')}, where other colonies fight for independence and their leaders also look for powerful friends.`
       },
       terms: [
         ['Guerrilla', 'A fighter in a small group that makes surprise attacks instead of facing an army in open battle.'],
@@ -256,7 +256,7 @@ module.exports = {
       useThis: {
         tool: `Three questions for any proxy war: What did local people want? Who helped them, and why? What would the war have looked like without the help? The last one cannot be proved, but it makes you say what the help changed.`,
         limit: `Leaders left speeches, letters and files. Farmers who stepped on land mines mostly did not. Remember them when you count the cost.`,
-        comparison: `Compare Topic ${n('8.6')}, where new borders and old rivalries also met at independence.`
+        comparison: `Watch for this in Topic ${n('8.6')}, where new borders and old rivalries also meet at independence.`
       },
       terms: [
         ['MPLA', 'The movement that held Luanda in 1975 and formed the government of Angola.'],
@@ -285,7 +285,7 @@ module.exports = {
         {
           heading: 'The people who fought them',
           blocks: [
-            { p: `The first <span class="kt">Contras</span> were mostly men from Somoza's old National Guard, and that is how the Sandinistas always described them. Later many of the fighters were farmers from the mountains and the north, and some were Miskito. President Ronald Reagan called them freedom fighters. Human rights groups wrote report after report about Contras who attacked farms and clinics and killed civilians. The same groups reported on killings by the government's side. One study in ${n(1985)} put the point in its title: "Violations of the Laws of War by Both Sides in Nicaragua."` }
+            { p: `The first <span class="kt">Contras</span> were mostly men from Somoza's old National Guard, and that is how the Sandinistas described them. Later many of the fighters were farmers from the mountains and the north, and some were Miskito. President Ronald Reagan called them freedom fighters. Human rights groups wrote report after report about Contras who attacked farms and clinics and killed civilians. The same groups reported on killings by the government's side. One study in ${n(1985)} put the point in its title: "Violations of the Laws of War by Both Sides in Nicaragua."` }
           ]
         },
         {

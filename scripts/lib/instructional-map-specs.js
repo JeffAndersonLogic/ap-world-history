@@ -1966,6 +1966,7 @@ module.exports = [
     id: 'topic-8-3',
     code: 'Topic 8.3',
     title: 'Two Alliances, and Three Wars Somewhere Else',
+    borders: [[[10.95, 54.0], [10.9, 53.95], [10.6, 53.35], [11.6, 53.05], [11.2, 52.85], [10.95, 52.5], [11.0, 52.1], [10.6, 51.75], [10.6, 51.55], [10.0, 51.4], [10.2, 51.0], [10.0, 50.7], [10.2, 50.5], [10.7, 50.35], [11.2, 50.45], [11.5, 50.4], [12.1, 50.3]]],
     subtitle: 'NATO and the Warsaw Pact in 1960, and the wars in Korea, Angola and Nicaragua',
     outlines: 'countries',
     highlights: [
@@ -1977,7 +1978,7 @@ module.exports = [
       { zone: [127.5, 38, 4, 5], countries: ['North Korea', 'South Korea', 'Angola', 'Nicaragua'], label: '', tone: 'sage' }
     ],
     points: [
-      { at: [13.4, 52.5], dot: 4, label: 'Berlin', note: 'tanks face off, 1961', side: 'left', labelAt: [-12, 55.5] },
+      { at: [13.4, 52.5], dot: 4, label: 'Berlin', note: 'tanks face off, 1961', side: 'right' },
       { at: [29, 39.2], label: 'Turkey', note: 'American missiles, 1961-63', side: 'left', labelAt: [18.5, 33.6] },
       { at: [-79, 22], label: 'Cuba', note: 'Soviet missiles, 1962', side: 'right' },
       { at: [127, 37.6], label: 'Korea', note: 'war, 1950-53', side: 'right' },

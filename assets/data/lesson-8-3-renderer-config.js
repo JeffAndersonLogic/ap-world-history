@@ -89,7 +89,7 @@
       { label: 'NATO before', text: 'The treaty of April 1949 is a promise on paper. It has twelve members. There is no shared headquarters and no shared commander.' },
       { label: 'NATO after', text: 'In December 1950 an American general, Dwight Eisenhower, is named commander of NATO\'s forces in Europe. More American troops are sent across the Atlantic. In 1952 Greece and Turkey join.' },
       { label: 'A clue', text: 'The historians of the US State Department write that the attack "was widely viewed at the time to be an example of communist aggression directed by Moscow." "Aggression" means attacking first.' },
-      { label: 'Ask: what is the link?', text: 'A date before another date is not a link. Why would people in Paris or London look at a map of Korea and think about their own border?' }
+      { label: 'Ask: what is the link?', text: 'A date before another date is not a link. Why would people in Western Europe look at Korea, split by a line, and think about the line that split Germany?' }
     ],
     prompt: 'In two or three sentences, explain how the war in Korea was connected to the changes in NATO. Name one detail from Korea and one from NATO, and use the clue. Finish with: "The link between them is ..."'
   };

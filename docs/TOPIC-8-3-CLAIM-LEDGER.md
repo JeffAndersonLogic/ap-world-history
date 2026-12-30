@@ -105,4 +105,17 @@ NARROWED, REMOVED or NEEDS JEFF.
 | 1.27 | The Berlin dot covered East Germany | Fixed. A smaller dot |
 | 1.28 | The stamp's alt text misquoted it | Fixed |
 
-The reviewer could not open Nagy's full letter. Its words "new Soviet military units entered Hungary" were read by the builder in the published text.
+### Pass 2, page truth and readability (8 findings, all supported)
+
+| # | Finding | Disposition |
+|---|---|---|
+| 2.1 | Slide 25's worked example gave a reason for the likeness, not for the difference | Fixed. It now says what each man was looking at |
+| 2.2 | The First & 10 callout allowed a reason for either; Checkpoint 2 wants the reason for the difference | Fixed |
+| 2.3 | Skill Builder: people in Paris or London had no border with the Soviet bloc | Fixed. The two dividing lines, in Korea and Germany, are named |
+| 2.4 | Slide 5 asked for four rows and did not name them | Fixed. They are on the slide |
+| 2.5 | Slide 11 had no years along the bottom and left out the first American test | Fixed. Year labels added; the note names 1945 |
+| 2.6 | Slide 20 called the Contra money secret for the whole war | Fixed. "Secret at first" |
+| 2.7 | Three deep-reading hooks pointed at lessons not yet taught, or at an optional page as if everyone had read it | Fixed |
+| 2.8 | East Germany was hard to find on the map | Fixed. The line between the two German states is drawn, and Berlin's label moved off it |
+
+The pass 1 history reviewer could not open Nagy's full letter. Its words "new Soviet military units entered Hungary" were read by the builder in the published text.
