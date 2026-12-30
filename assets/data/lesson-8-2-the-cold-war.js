@@ -206,7 +206,7 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "At the United Nations in **1960** Sukarno answered a philosopher who had divided the world into two groups: \"I think you have forgotten something.\" Forgotten were \"more than 1,000 million people\" who followed neither side.",
           "In September **1961** leaders of 25 countries met at Belgrade and began what became the **Non-Aligned Movement**. Aligned means lined up with one side. Non-aligned did not mean silent: they wrote to both superpowers and asked them to talk.",
-          "**Kwame Nkrumah** of Ghana took help from both. The United States, Britain and the World Bank lent money for a dam, and Soviet engineers planned a cotton mill. \"We face neither East nor West: we face forward.\"",
+          "**Kwame Nkrumah** of Ghana spoke in Accra in April **1960**, soon after France tested a nuclear bomb in the Sahara. \"We face neither East nor West: we face forward,\" he said. In the years after that Ghana took help from both sides: American, British and World Bank loans for a dam, and Soviet engineers to plan a cotton mill.",
           "It was not simple. Some of these governments leaned toward one side, and saying no to both superpowers did not make a leader a democrat. In 1960 Sukarno shut down Indonesia's elected parliament.",
           "Each superpower wanted friends, and each wanted to be safe. **What did they build to get both?** That is Topic 8.3."
         ],
@@ -229,7 +229,7 @@ window.BEHISTORICAL_LESSON = {
     notes: [
       "**Tan** marks the United States and **orange** marks the Soviet Union. **Green** marks the countries that sent a government to Bandung in April 1955.",
       "Twenty-nine governments came. Vietnam sent two, one from the North and one from the South. The Gold Coast was still a British colony, with its own elected government. It became Ghana in 1957.",
-      "Most of Africa is not green because most of it was still ruled from Europe in 1955. A country that is not green was not always a colony: Bandung did not invite everyone.",
+      "A country that is not green was not always a colony. Bandung did not invite everyone.",
       "Green does not mean neutral. Turkey, Iraq, Pakistan, Thailand, the Philippines and Japan had security treaties with Western powers, and China and North Vietnam had communist governments."
     ]
   },

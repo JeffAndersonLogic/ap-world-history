@@ -14,7 +14,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "questions": [
           {
             "label": "Topic 7.1",
-            "text": "In 1917 a new government took power in Russia. What did it want to change about who owned land and factories?"
+            "text": "In October 1917 the Bolsheviks took power in Russia. What did they want to change about who owned land and factories?"
           },
           {
             "label": "Topic 8.1",
@@ -22,7 +22,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "Topic 7.5",
-            "text": "What did most people in the colonies hope for after the First World War, and did they get it?"
+            "text": "What did many people in the colonies hope for after the First World War, and did they get it?"
           }
         ],
         "turn": "Two strong allies are left, and they **do not trust each other**. What do you think they **disagreed** about?"
@@ -415,7 +415,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "note": "Translated. Nissen huts were metal shelters. The agency worked for the East German state."
           }
         ],
-        "question": "Same hotel. What does **each** writer want you to think that American money is for?",
+        "question": "Same hotel. According to **each** writer, who is the American money helping?",
         "visual": {
           "url": "../assets/images/commons/bundesarchiv-bild-183-13498-0010-berlin-marshallplan-bau-hotel-kempins-506201.jpg",
           "alt": "A black-and-white photograph of a large building going up behind a fence, with two big German signs in front of it",
@@ -522,7 +522,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "id": "w",
             "tone": "blue",
             "mark": "W",
-            "label": "were in **NATO, SEATO or the Baghdad Pact**, or had a security treaty with the United States"
+            "label": "were in a big **Western alliance**, or had a security treaty with the United States"
           },
           {
             "id": "c",
@@ -814,7 +814,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "label": "Pushed against",
             "priority": "Economies run for someone else",
             "responseLabel": "Wanted instead",
-            "response": "Clue: what they promised one another"
+            "response": "Clue: First & 10, what they promised one another"
           },
           {
             "name": "Social",
@@ -835,17 +835,17 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "template": {
         "beats": [
           {
-            "label": "A dam",
+            "label": "April 1960",
+            "key": true,
+            "text": "\"... we face neither **East** nor **West**: we face **forward**.\" Accra, soon after a **French** nuclear test in the Sahara."
+          },
+          {
+            "label": "Then, a dam",
             "text": "Loans from the **United States**, **Britain** and the **World Bank**. Ghana pays half."
           },
           {
-            "label": "A cotton mill",
+            "label": "And a cotton mill",
             "text": "**Soviet** engineers come to plan it."
-          },
-          {
-            "label": "April 1960",
-            "key": true,
-            "text": "\"... we face neither **East** nor **West**: we face **forward**.\""
           }
         ],
         "visual": {

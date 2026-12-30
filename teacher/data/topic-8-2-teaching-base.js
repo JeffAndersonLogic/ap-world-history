@@ -190,9 +190,9 @@ window.BEHISTORICAL_TEACHING = {
       title: 'Pull the story back from memory.',
       template: {
         questions: [
-          { label: 'Topic 7.1', text: 'In 1917 a new government took power in Russia. What did it want to change about who owned land and factories?' },
+          { label: 'Topic 7.1', text: 'In October 1917 the Bolsheviks took power in Russia. What did they want to change about who owned land and factories?' },
           { label: 'Topic 8.1', text: 'Which two countries came out of the Second World War far stronger than the rest?' },
-          { label: 'Topic 7.5', text: 'What did most people in the colonies hope for after the First World War, and did they get it?' }
+          { label: 'Topic 7.5', text: 'What did many people in the colonies hope for after the First World War, and did they get it?' }
         ],
         turn: 'Two strong allies are left, and they **do not trust each other**. What do you think they **disagreed** about?'
       },
@@ -520,7 +520,7 @@ window.BEHISTORICAL_TEACHING = {
           { who: 'The sign says · West Berlin', text: 'Work is being done here ... with Marshall Plan help.', quoted: true, note: 'Translated from the German on the left-hand board.' },
           { who: 'The caption says · East German news agency, 1952', text: 'Hotels like this one, banks and business buildings are going up with American capital. The people in the Nissen huts are left with nothing.', quoted: true, note: 'Translated. Nissen huts were metal shelters. The agency worked for the East German state.' }
         ],
-        question: 'Same hotel. What does **each** writer want you to think that American money is for?'
+        question: 'Same hotel. According to **each** writer, who is the American money helping?'
       },
       notes: {
         minutes: 2,
@@ -612,7 +612,7 @@ window.BEHISTORICAL_TEACHING = {
       footer: 'Bandung was **not** a meeting of neutral countries. That is what makes the next slide surprising.',
       template: {
         groups: [
-          { id: 'w', tone: 'blue', mark: 'W', label: 'were in **NATO, SEATO or the Baghdad Pact**, or had a security treaty with the United States' },
+          { id: 'w', tone: 'blue', mark: 'W', label: 'were in a big **Western alliance**, or had a security treaty with the United States' },
           { id: 'c', tone: 'red', mark: 'C', label: 'had a **communist** government' },
           { id: 'r', tone: 'green', label: 'the rest: some had ties to one side too, some wanted **no part** of either' }
         ],
@@ -742,7 +742,7 @@ window.BEHISTORICAL_TEACHING = {
       template: {
         voices: [
           { name: 'Political', label: 'Pushed against', priority: 'Rule from outside, and a world cut into two camps', responseLabel: 'Wanted instead', response: 'Clue: the letter from Belgrade' },
-          { name: 'Economic', label: 'Pushed against', priority: 'Economies run for someone else', responseLabel: 'Wanted instead', response: 'Clue: what they promised one another' },
+          { name: 'Economic', label: 'Pushed against', priority: 'Economies run for someone else', responseLabel: 'Wanted instead', response: 'Clue: First & 10, what they promised one another' },
           { name: 'Social', label: 'Pushed against', priority: 'A world ranked by race', responseLabel: 'Wanted instead', response: 'Clue: the Social line at Bandung' }
         ]
       },
@@ -765,9 +765,9 @@ window.BEHISTORICAL_TEACHING = {
       footer: 'It was not simple. Some non-aligned governments **leaned** to one side when they needed money or weapons.',
       template: {
         beats: [
-          { label: 'A dam', text: 'Loans from the **United States**, **Britain** and the **World Bank**. Ghana pays half.' },
-          { label: 'A cotton mill', text: '**Soviet** engineers come to plan it.' },
-          { label: 'April 1960', key: true, text: '"... we face neither **East** nor **West**: we face **forward**."' }
+          { label: 'April 1960', key: true, text: '"... we face neither **East** nor **West**: we face **forward**." Accra, soon after a **French** nuclear test in the Sahara.' },
+          { label: 'Then, a dam', text: 'Loans from the **United States**, **Britain** and the **World Bank**. Ghana pays half.' },
+          { label: 'And a cotton mill', text: '**Soviet** engineers come to plan it.' }
         ]
       },
       notes: {
@@ -775,6 +775,7 @@ window.BEHISTORICAL_TEACHING = {
         keys: ['Kennedy and Nkrumah, 8 March 1961', 'The dam is on the Volta River', 'Soviet engineers, 1962', 'Not a democrat just for saying no', 'Remember the class vote'],
         land: [
           'A real photograph: Nkrumah in Washington with President Kennedy on 8 March 1961.',
+          'The order matters: he spoke in April 1960. The loans and the Soviet engineers came after that.',
           'Look back at the vote on the two strangers. Nkrumah\'s answer was to deal with both.',
           'Be honest about the limits. Saying no to both superpowers did not make a leader a democrat. In 1960 Sukarno shut down Indonesia\'s elected parliament, and Nkrumah\'s government jailed opponents without trial.'
         ],

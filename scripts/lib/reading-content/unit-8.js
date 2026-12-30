@@ -445,7 +445,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "Non-aligned countries still needed help, and they looked for it on both sides. Nkrumah's Ghana borrowed from the United States, Britain and the World Bank to build a great dam. It also brought in Soviet engineers to plan a cotton mill. \"We face neither East nor West,\" Nkrumah said. \"We face forward.\""
+            "html": "In April 1960, soon after France tested a nuclear bomb in the Sahara, Nkrumah spoke to a meeting in Accra, Ghana. \"We face neither East nor West: we face forward,\" he said. But non-aligned countries still needed help, and they looked for it on both sides. In the years that followed, Ghana borrowed from the United States, Britain and the World Bank to build a great dam. It also brought in Soviet engineers to plan a cotton mill."
           },
           {
             "type": "p",

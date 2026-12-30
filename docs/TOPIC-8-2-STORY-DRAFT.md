@@ -142,7 +142,8 @@ Jawaharlal Nehru and **Kwame Nkrumah**, carried it to Moscow.
 What did they want instead? Not one thing, but look at the three orders they pushed against.
 - **Political:** a world where new states decide for themselves, not two camps.
 - **Economic:** help without a master. Nkrumah's Ghana borrowed from the United States, Britain and the World Bank for a great dam on the Volta River,
-  and brought in Soviet engineers to plan a cotton mill. "We face neither East nor West," he said. "We face forward."
+  and brought in Soviet engineers to plan a cotton mill. Before that, in Accra in April 1960, soon after France tested a nuclear bomb in the Sahara, he had said:
+  "We face neither East nor West: we face forward."
 - **Social:** an end to rule by race.
 
 It was not easy, and it was not always pure. Many non-aligned governments leaned to one side when they needed money or weapons. Saying no to both superpowers did not make a leader a democrat, either: by 1960 Sukarno had

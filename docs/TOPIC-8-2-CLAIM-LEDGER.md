@@ -86,3 +86,16 @@ NARROWED, REMOVED or NEEDS JEFF.
 | 1.12 | Zhdanov's report: the meeting opened on 22 September; the minutes put the report on 25 September | Fixed: "September 1947" |
 | 1.13 | "It also has a consequence" made July 1947 the cause of February 1948 | Fixed: "Seven months later" |
 | 1.14 | Suggestions: Bandaranaike "first woman prime minister"; the mill "never got past the plans" | Taken; both are narrower |
+
+### Pass 2, page truth and readability (8 findings, all supported)
+
+| # | Finding | Disposition |
+|---|---|---|
+| 2.1 | The map notes answered both map questions | Fixed. The notes no longer say why most of Africa is not green or name the continents |
+| 2.2 | BeReady: two new governments took power in Russia in 1917 | Fixed: "In October 1917 the Bolsheviks took power" |
+| 2.3 | Nkrumah's sentence of April 1960 stood beside later loans, with no situation given | Fixed in the story, reading, lecture card, slide 26 and model answers: Accra, soon after a French nuclear test in the Sahara; the loans and engineers came after |
+| 2.4 | Slide 16's question was hard to parse | Fixed: "who is the American money helping?" |
+| 2.5 | Slide 20 named alliances students have not met | Fixed: "a big Western alliance"; the names stay in the notes |
+| 2.6 | Dam figures: the description for screen readers left out $84 million | Fixed |
+| 2.7 | Slide 25's clue pointed to something on no slide | Fixed: it names the First & 10 |
+| 2.8 | BeReady: "most people in the colonies" | Fixed: "many" |

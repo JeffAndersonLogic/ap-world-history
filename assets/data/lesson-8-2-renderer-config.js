@@ -51,7 +51,7 @@
     key: [
       { label: 'The United States', detail: 'Tan. One of the two superpowers. It stood for capitalism and democracy.' },
       { label: 'The Soviet Union', detail: 'Orange. The other superpower. It stood for communism.' },
-      { label: 'Governments at Bandung, 1955', detail: 'Green. Twenty-nine governments of Asia and Africa. Vietnam sent two. The Gold Coast, still a British colony, became Ghana in 1957.' },
+      { label: 'Governments at Bandung, 1955', detail: 'Green. Twenty-nine governments came. Vietnam sent two. The Gold Coast, still a British colony, became Ghana in 1957.' },
       { label: 'Places in the story', detail: 'Berlin, in divided Germany, 1949. Bandung, April 1955. Moscow, where Nixon and Khrushchev argued in July 1959. New York, where Sukarno spoke at the United Nations in 1960. Belgrade, September 1961. Accra, the capital of Ghana.' }
     ]
   };
@@ -180,7 +180,7 @@
     {
       title: 'Who Would Pay for Ghana\'s Dam?',
       label: 'Figures · a plan, February 1961',
-      alt: 'Figures for a dam costing 168 million dollars. Ghana: 50 percent. World Bank: 40 million dollars. United States: 30 million dollars. Britain: 14 million dollars.',
+      alt: 'Figures for a dam costing 168 million dollars. Ghana: 50 percent, or 84 million dollars. World Bank: 40 million dollars. United States: 30 million dollars. Britain: 14 million dollars.',
       sourceText: [
         'Total cost: $168 million.',
         'Ghana: 50 percent, or $84 million.',
