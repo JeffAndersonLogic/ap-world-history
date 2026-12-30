@@ -161,7 +161,7 @@ window.BEHISTORICAL_TEACHING = {
   quickLaunch: [
     { label: 'Student Lesson 8.2', url: '../unit-8/lesson-8-2-the-cold-war.html' },
     { label: 'First & 10', url: '../unit-8/first-and-10-topic-8-2-cold-war-capture.html' },
-    { label: 'Deep Reading', url: '../unit-8/deep-reading-topic-8-2-cold-war.html' }
+    { label: 'Deep Reading', url: '../unit-8/deep-reading-topic-8-2-the-cold-war.html' }
   ],
   projection: { storageKey: 'behistorical-topic-8-2-slide', title: 'Topic 8.2 Presentation', file: 'present-topic-8-2.html' },
 

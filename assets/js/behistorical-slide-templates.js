@@ -4236,7 +4236,7 @@ a.bht-lp-mod:hover,a.bht-lp-mod:focus-visible{background:rgba(201,164,106,.16);o
 .bht-ta-mid span{font:800 17u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#cfe4c8}
 .bht-ta-mid>p:last-child:not(.q){font-size:19u;line-height:1.4;color:#f0e7d8}
 .bht-ta-mid p b{font:inherit;font-weight:700;color:#fffdf7}
-.bht-ta-src{font:600 13.5u/1.35 'Montserrat',Helvetica,sans-serif;color:#aeb6b8;text-align:center;margin-top:38u}
+.bht-ta-src{font:600 13.5u/1.35 'Montserrat',Helvetica,sans-serif;color:#aeb6b8;text-align:center;padding-top:18u}
 
 .bht-fl2{display:grid;grid-template-columns:262u 26u minmax(0,1fr) 26u 330u;gap:10u;align-items:center}
 .bht-fl2 .h{display:block;font:800 13.5u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#c9a46a}

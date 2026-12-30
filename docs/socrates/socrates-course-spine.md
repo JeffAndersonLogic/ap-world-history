@@ -1388,22 +1388,22 @@ Strong answer checklist: Give a date and an example for what stayed the same, an
 
 ## 8.2 The Cold War
 
-**Where this sits.** Unit 8: Cold War and Decolonization, c. 1900 to the present. How rival ideologies, military alliances, and superpower competition divided the world — and why some nations refused to choose a side
+**Where this sits.** Unit 8: Cold War and Decolonization, c. 1900 to the present. Two powers had rival answers to one question: how should people live? Each told the world to choose, and many new states answered that they would decide for themselves
 
 **College Board key concepts.**
 - Unit 8: Learning Objective B (Learning Objective): Explain the causes and effects of the ideological struggle of the Cold War.
 - KC-6.2.IV.C.ii (Cultural Developments and Interactions): The global balance of economic and political power shifted during and after World War II and rapidly evolved into the Cold War. The democracy of the United States and the authoritarian communist Soviet Union emerged as superpowers, which led to ideological conflict and a power struggle between capitalism and communism across the globe.
 - KC-6.2.V.B (Cultural Developments and Interactions): Groups and individuals, including the Non-Aligned Movement, opposed and promoted alternatives to the existing economic, political, and social orders. Illustrative examples: Sukarno in Indonesia, Kwame Nkrumah in Ghana.
 
-**Expected evidence terms.** Cold War, superpower, liberal capitalism, Marxism-Leninism, Truman Doctrine, Marshall Plan, containment, NATO, Warsaw Pact, Iron Curtain, nuclear arms race, Korean War, Vietnam War, proxy conflict, ideological conflict, Non-Aligned Movement, Bandung Conference, Sukarno, Kwame Nkrumah, Nehru, anti-colonialism, self-determination, sovereignty, causation, ideological struggle, capitalism, communism.
+**Expected evidence terms.** ideology, Cold War, capitalism, communism, democracy, authoritarian, superpower, balance of power, Iron Curtain, Eastern Europe, containment, Marshall Plan, Truman, Stalin, Zhdanov, security, effect, Germany, propaganda, colonialism, Bandung Conference, Non-Aligned Movement, Sukarno, Kwame Nkrumah, Indonesia, Ghana, racial discrimination, alternative, audience, purpose, point of view.
 
-**AP skill focus.** Causation practice.
+**AP skill focus.** Sourcing and situation practice.
 
-**Checkpoint 1 prompt.** Explain how the shift in the global balance of power during and after World War II produced ideological conflict between the United States and Soviet Union. In your response, explain at least two effects of this ideological struggle on international relations, including at least one specific military alliance and at least one proxy conflict.
-Strong answer checklist: Identify how WWII's shift in global power produced two rival superpowers with incompatible ideologies. Name at least one specific military alliance (NATO or Warsaw Pact) as an effect. Name at least one proxy conflict (Korea or Vietnam) as an effect, explain the connection to the ideological struggle.
+**Checkpoint 1 prompt.** Explain what caused the ideological struggle of the Cold War. First, explain ONE cause that comes from power: what had the Second World War changed? Then explain ONE cause that comes from ideas: what did the United States and the Soviet Union each believe about how people should live? Give a specific detail for each cause. Finish by explaining how the two causes worked together. You can begin that part with "Neither cause was enough by itself because ..."
+Strong answer checklist: For the power cause, say what was different after 1945. For the ideas cause, say what each side believed. One side is not enough. In the last part, use the word "because" to join the two causes.
 
-**Checkpoint 2 prompt.** Explain the causes and effects of the ideological struggle of the Cold War. In your response: (1) identify at least one cause of the Cold War rooted in the post-WWII balance of power; (2) explain at least two effects of the ideological struggle, one from the alliance or arms race dimension, one from the Non-Aligned Movement or proxy conflict dimension; and (3) use specific historical evidence throughout, including at least one reference to Sukarno or Kwame Nkrumah.
-Strong answer checklist: Open with the cause: how did WWII produce rival superpowers with incompatible ideologies? Explain one alliance or arms race effect with specific evidence (NATO, Warsaw Pact, nuclear weapons, Korean War). Explain the Non-Aligned Movement as a response or effect, use Sukarno or Nkrumah as evidence with explanation.
+**Checkpoint 2 prompt.** Write three short paragraphs. (1) Explain ONE effect of the struggle between capitalism and communism on a particular country, region or group of people. Say how the struggle caused it. (2) Choose Sukarno, Kwame Nkrumah or the Non-Aligned Movement. Explain what they opposed AND what they wanted instead. (3) Choose one of these quotations. Sukarno, opening the Bandung Conference in 1955: "our peoples have been the voiceless ones in the world." Or Nkrumah, speaking in Ghana in 1960: "we face neither East nor West: we face forward." Explain how the speaker's situation, audience, purpose or point of view shaped those words.
+Strong answer checklist: Your effect needs a place and people in it. "Tension grew" is too thin. Write both halves of paragraph 2: against, and instead. In paragraph 3, name one of the four and say how it shaped the words.
 
 ## 8.3 Effects of the Cold War
 

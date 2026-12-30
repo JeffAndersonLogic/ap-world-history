@@ -64,7 +64,7 @@ Full report: [`docs/beintheroom-theme-audit.md`](docs/beintheroom-theme-audit.md
 | BeInTheRoom scenario | `beintheroom/unit-8/bandung-table.html` | DONE |
 | Unit 8 index link | `unit-8/index.html` (Topic 8.2 card href updated) | DONE |
 
-**BeInTheRoom scenario frame:** "The Bandung Table", Bandung, Indonesia, April 1955, as a senior advisor in Sukarno's foreign ministry during the first Afro-Asian Conference (29 nations). Decision points: formal non-aligned bloc vs. loose principles forum; acceptance of superpower aid with conditions; how hard to condemn all colonialism (including Soviet). Four roles: Indonesian Foreign Ministry advisor, Indian Panchsheel delegate (Nehru), West African Pan-African observer (Nkrumah continuity hook), Pakistani military diplomat (SEATO-aligned, creates tension).
+**BeInTheRoom scenario frame (rebuilt 2026-12-30):** "The Bandung Table", Bandung, Indonesia, 22 April 1955, inside a closed session where nothing passes unless all 29 governments agree. Decision points: what "colonialism" covers, what to say about treaties with a superpower, and what to propose instead. Four invented roles: the host country, a country with a Western treaty, a communist government, and the Gold Coast, still a colony.
 
 **Step 0 gate:** PASS, premise directly enacts KC-6.2.V.B (groups and individuals, including the Non-Aligned Movement, opposing and promoting alternatives to existing orders). The Bandung setting cannot be transplanted without changing the CDI theme it exercises.
 

@@ -9,8 +9,8 @@ Concept sentences.
 **Status: Drafted 2026-12-29, before the first Unit 8 topic build (8.1), because the build-topic skill
 requires a unit map before a unit's first story and Unit 8 had none.** Under Jeff's standing rule of
 2026-10-12, the parts the 8.1 build depends on (the unit spine, the 8.1 section, the splits between 8.1
-and 8.2, 8.3, 8.5 and 8.6, and the hand-off) go through the 8.1 independent reviewer loop. **The 8.2 to
-8.9 sections are proposals for Jeff.** Each topic build starts from this page; if Jeff changes a topic
+and 8.2, 8.3, 8.5 and 8.6, and the hand-off) go through the 8.1 independent reviewer loop. The 8.2 section goes through
+the 8.2 loop. **The 8.3 to 8.9 sections are proposals for Jeff.** Each topic build starts from this page; if Jeff changes a topic
 section, that build follows his change.
 
 Drafted from the CED source file, `docs/UNIT-8-DEEP-AUDIT.md` (kept where it agrees with the CED), the
@@ -82,8 +82,9 @@ origins to have profound effects on economic, political, social, and cultural as
 
 ### 8.2 The Cold War
 
-- **Story spine (proposal):** two victors with rival ideas about how people should live turned a shift in
-  power into a worldwide struggle, and many new states looked for a way to join neither.
+- **Story spine (drafted 2026-12-30, `docs/TOPIC-8-2-STORY-DRAFT.md`):** Two powers had two answers to one
+  question: how should people live? Power and fear turned the argument into a worldwide struggle. Each side
+  told the world to choose, and many new states gave a third answer: we will decide for ourselves.
 - **Reasoning move:** Causation (pp. 141 and 142), answering LO B. Suggested skill 2.B.
 - **This topic owns:** KC-6.2.IV.C.ii and KC-6.2.V.B, with the Non-Aligned Movement.
 - **Bridge only:** alliances, the arms race and proxy wars (8.3). The deep audit asks for less of them here.
@@ -155,7 +156,7 @@ link and `classPresentation` in `assets/data/lesson-8-N-renderer-config.js`; the
    Ghana in 1957 (8.5) and the Partition of India (8.6). **Fixed in the 8.1 build.**
 2. **8.1 is taught as causation** in its First & 10, where the CED gives Continuity and Change.
    **Fixed in the 8.1 build.**
-3. **8.2's second target names alliances, the arms race and proxy wars**, which the CED gives to 8.3. Left
-   for the 8.2 build.
+3. **8.2's second target names alliances, the arms race and proxy wars**, which the CED gives to 8.3.
+   **Fixed in the 8.2 build.**
 4. **Seven Commons filenames in Unit 8 lessons and templates do not exist** (found in the 7.8 audit). Each
    topic's build replaces its own.
