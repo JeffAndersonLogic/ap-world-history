@@ -210,3 +210,20 @@ These are claims to check against the page and a source, not instructions.
 | Q2 | Could not confirm | The Soviet bomb program began "in 1943" | NARROWED. "During the war," with no year, in the deep reading and model answers |
 | Q3 | Could not confirm | "The Soviet Union paid more than anyone" | REMOVED. "Paid a terrible price"; the 27 million stands without a ranking |
 | Q4 | Could not confirm | The Kharkov tank factory was ordered to move in September 1941 | VERIFIED, no change. Ordered to evacuate 13 September 1941 (historyofwar.org); tanks again by the end of December |
+
+## Fresh review of the corrected passages, 2026-12-30 (11 findings, and one from a test)
+
+| # | Level | Finding | Disposition |
+|---|---|---|---|
+| R1 | Medium | First & 10 section 1: after the inserted France sentence, "It began" no longer points to the declaration | PENDING |
+| R2 | Medium | First & 10 Question 1 needs the fact that the 1919 list asked for rights, not independence; only the deep reading says so | PENDING |
+| R3 | Medium | Map: the caveat that not every colony or new state is shaded was lost, so the key overclaims | PENDING |
+| R4 | Medium | Slide 6: "France has ruled here for decades" says French rule was unbroken; Japan removed the French in March 1945 | PENDING |
+| R5 | Low | Map key: two rows with the same green | PENDING |
+| R6 | Low | Map: the Athens label does not say what the US is asked to take over | PENDING |
+| R7 | Low | Map: "Pakistan (east)" sits over Central Asia | PENDING |
+| R8 | Low | First & 10 section 4 box: an either/or question whose answer is both | PENDING |
+| R9 | Low | Deep reading: "put their names to one sentence"; nobody signed the Charter (Roosevelt, 19 December 1944) | PENDING |
+| R10 | Low | Deep reading s6 "that day" follows May; First & 10 s5 tells Indonesia's declaration twice; "a timetable" for what | PENDING |
+| R11 | Low | Lecture VII prints the clause the Checkpoint 2 model answer uses | PENDING |
+| R12 | Low | Shared template: the larger source line pushed a 6.7 slide 11 units over (found by slide-templates.browser.test.js, not the reviewer) | PENDING |
