@@ -500,7 +500,7 @@ module.exports = {
   },
   "8.3": {
     "topicKey": "8.3",
-    "topicLabel": "Effects of the Cold War",
+    "topicLabel": "8.3 - Effects of the Cold War",
     "sourceFile": "first-and-10-topic-8-3-effects-cold-war.html",
     "unitDir": "unit-8",
     "docTitle": "BeHistorical — Module 02 | First &amp; 10 | Topic 8.3 Effects of the Cold War",
@@ -508,142 +508,241 @@ module.exports = {
     "moduleName": "First &amp; 10 Reading",
     "readingEyebrow": "First &amp; 10 Reading",
     "supportHeadings": {
-      "before": "Before You Read",
-      "target": "Reading Target"
+      "before": "The Story to Hold Onto",
+      "target": "Question for Today"
     },
     "showFooter": true,
-    "showFooterNote": true,
+    "showFooterNote": false,
     "headerSubtitle": "Topic 8.3, Effects of the Cold War &nbsp;|&nbsp; AP World History: Modern",
-    "titleHtml": "Effects of the <em>Cold War</em>",
-    "deck": "How military alliances, nuclear proliferation, and proxy wars in postcolonial states became the instruments through which each superpower fought to maintain global influence without fighting each other directly.",
+    "titleHtml": "Two Rows of <em>Tanks</em>",
+    "deck": "In 1961 American and Soviet tanks faced each other on a street in Berlin, and nobody fired. This is the story of how each superpower kept its influence without open war against the other, and of the places where the shooting did happen.",
     "skillTags": [
       "Comparison",
-      "Causation",
-      "Argumentation"
+      "Making Connections"
     ],
     "supportCards": {
-      "beforeYouRead": "Track two things as you read: (1) how each superpower used alliances, arms, and proxy forces to maintain influence, and (2) where their methods were similar and where they differed. The learning objective asks you to compare, not just describe, so focus on the structural patterns that appear across Korea, Angola, and Nicaragua.",
-      "readingTarget": "By the end, you should be able to compare the ways the United States and the Soviet Union sought to maintain influence, identifying at least one similarity and one difference in their methods, with evidence from at least two of the three CED proxy-war examples."
+      "beforeYouRead": "<strong>The two superpowers reached for the same three tools: alliances, nuclear weapons and other people's wars &rarr; what differed most was what happened when somebody said no &rarr; the two never openly fought each other, and people in Korea, Angola and Nicaragua paid the price.</strong>",
+      "readingTarget": "How did each superpower try to keep its influence, and what happened when somebody said no?"
     },
     "vocabulary": [
+      "Influence",
+      "Military Alliance",
       "NATO",
       "Warsaw Pact",
-      "Collective Defense",
-      "Brezhnev Doctrine",
-      "Nuclear Proliferation",
-      "MAD",
+      "Arms Race",
       "Deterrence",
+      "Nuclear Proliferation",
       "Proxy War",
-      "Korean War",
-      "Angolan Civil War",
-      "MPLA",
-      "UNITA",
-      "Sandinistas",
-      "Contras",
-      "Client State",
-      "Postcolonial"
+      "Contras"
     ],
     "sections": [
       {
         "number": "1",
-        "label": "Comparison, KC-6.2.IV.D",
-        "heading": "Blocs and Treaties: Alliances as Instruments of Influence",
+        "label": "The Question",
+        "heading": "Two Rows of Tanks",
         "blocks": [
           {
             "type": "p",
-            "html": "The most visible early effects of the Cold War were institutional: two new military alliances that divided Europe and extended superpower reach across the globe. The <span class=\"kt\">North Atlantic Treaty Organization (NATO)</span>, formed in 1949, committed twelve Western democracies to collective defense under American leadership. An attack on any member would be treated as an attack on all. U.S. nuclear weapons, military bases, and forces stationed across Western Europe made NATO the primary instrument through which the United States projected power and maintained influence over its allies."
+            "html": "Berlin, the evening of 27 October 1961. A street runs through a border crossing that the Americans call Checkpoint Charlie. On one side stand American tanks. On the other, about a hundred yards away, stand ten Soviet tanks. The guns point at each other. Reporters and crowds are watching. Nobody knows what will happen if one of them fires."
           },
           {
             "type": "p",
-            "html": "NATO was not purely defensive. Joining meant accepting U.S. military presence on your soil, aligning your foreign policy with Washington, and hosting American nuclear weapons. Smaller member states gained security guarantees, but surrendered a degree of sovereignty. The alliance extended U.S. influence through multilateral commitment, binding Western Europe to American leadership through treaty obligation rather than direct occupation."
+            "html": "They stay there for about sixteen hours. The next morning the Soviet tanks back away. A little later the American tanks do too. Nobody has fired a shot."
           },
           {
             "type": "p",
-            "html": "The <span class=\"kt\">Warsaw Pact (1955)</span> formalized the Soviet bloc's military arrangement. Eight Eastern European states committed to mutual defense under Soviet command, but the Warsaw Pact served a different function than NATO. Soviet troops were already stationed throughout Eastern Europe, installing and sustaining communist governments. The Pact gave legal form to what was already military reality. The <span class=\"kt\">Brezhnev Doctrine</span>, articulated in 1968 after the Soviet invasion of Czechoslovakia, made the difference explicit: the USSR claimed the right to intervene militarily in any socialist state where socialism was threatened, regardless of that state's preferences. The Warsaw Pact was not a multilateral alliance, it was an instrument of Soviet hegemonic control."
+            "html": "Why not? Both countries had nuclear bombs, and behind each row of tanks stood a whole team of allies. One shell could have started a war that nobody could win. The two superpowers never openly went to war with each other, not that night and not in the whole Cold War. But they did not stop competing for <span class=\"kt\">influence</span>: the power to shape what other countries do without ruling them. So how did each one keep it? And if they did not shoot at each other, who did the fighting?"
           }
         ],
         "callout": {
           "label": "AP Thinking, Comparison",
-          "raw": "<p>NATO and the Warsaw Pact look symmetrical, two rival military alliances. But comparison reveals an important difference in how each served its superpower. <strong>NATO extended U.S. influence through multilateral treaty commitments with nominal equality among members. The Warsaw Pact enforced Soviet hegemony through direct military presence and the explicit right of intervention, a fundamentally different relationship between the dominant power and its partners.</strong></p>"
+          "raw": "<p><strong>Compare the same thing on both sides.</strong> A good comparison picks one question and asks it twice. As you read, ask this of each superpower: <em>what tool is it using, and what happens when somebody says no?</em></p>"
         }
       },
       {
         "number": "2",
-        "label": "Causation, KC-6.2.IV.D",
-        "heading": "The Balance of Terror: Nuclear Proliferation and Deterrence",
+        "label": "Tool One: Alliances",
+        "heading": "Friends Who Promise to Fight",
         "blocks": [
           {
             "type": "p",
-            "html": "The most consequential effect of the Cold War ideological struggle was the <span class=\"kt\">nuclear arms race</span>. The United States had held a monopoly on atomic weapons from 1945 to 1949. When the Soviet Union tested its first nuclear device in August 1949, years ahead of American predictions, it instantly transformed the strategic situation. Neither superpower could now destroy the other without risking its own annihilation."
+            "html": "In April 1949 the United States, Canada and ten countries of Western Europe signed a treaty and formed <span class=\"kt\">NATO</span>, the North Atlantic Treaty Organization. Its heart is one sentence: \"an armed attack against one or more of them in Europe or North America shall be considered an attack against them all.\" That is a <span class=\"kt\">military alliance</span>, a group of countries that promise to help defend one another. Most of these governments had been chosen by voters, and they had asked for American protection."
           },
           {
             "type": "p",
-            "html": "Both sides then developed <span class=\"kt\">thermonuclear weapons</span>, hydrogen bombs hundreds of times more powerful than the atomic bombs used in 1945. By the late 1950s, both possessed enough warheads to destroy civilization many times over. <span class=\"kt\">Nuclear proliferation</span> spread beyond the two superpowers: Britain tested a nuclear weapon in 1952, France in 1960, and China in 1964. Each new nuclear power extended the arms race and complicated the strategic picture."
+            "html": "In May 1955 West Germany joined NATO. To the Soviet Union, invaded by Germany only fourteen years before, that was alarming. Days later the Soviet Union and seven Eastern European countries signed a treaty of their own in Warsaw, the capital of Poland. If one was attacked in Europe, the others would \"come to the assistance\" of that state. It is called the <span class=\"kt\">Warsaw Pact</span>. Most of its governments had been put in power, or kept there, with the help of Soviet troops."
           },
           {
             "type": "p",
-            "html": "The doctrine of <span class=\"kt\">Mutually Assured Destruction (MAD)</span> defined the Cold War's peculiar logic: if either superpower launched a first strike, the other would retain enough surviving weapons to retaliate and annihilate the attacker. Both sides knew that nuclear war meant the destruction of both. This paradox deterred direct military confrontation between the superpowers, but it did not end competition. It redirected it. Nuclear deterrence made a third world war between the great powers virtually unthinkable, but it simultaneously made proxy wars, fought by other people, in other countries, the dominant method of superpower competition."
+            "html": "On paper the two promises look like twins. So watch what happened when a member said no. In October 1956 Hungarians rose up against their communist government and the Soviet troops in their country. On 1 November the prime minister, Imre Nagy (say it \"Nodj\"), announced that Hungary was leaving the Warsaw Pact. On 4 November Soviet tanks attacked the capital, Budapest. About 2,500 Hungarians were killed, and around 200,000 fled the country. Nagy was later tried in secret and hanged."
+          },
+          {
+            "type": "p",
+            "html": "In March 1966 the president of France, Charles de Gaulle, wrote to the American president. France would take its forces out from under NATO's command, and foreign troops would have to leave French land. The Americans were angry, and they argued. Then they packed. By the next year their bases in France were closing. The two cases are not exact twins: Hungary tried to leave its alliance completely, while France stayed in the treaty and left only the shared command. Even so, one \"no\" was met with tanks and the other with moving trucks."
           }
         ],
         "callout": {
-          "label": "AP Thinking, Causation",
-          "raw": "<p>The nuclear arms race produced a paradox: weapons so destructive that using them was irrational, which meant competition had to flow through other channels. <strong>MAD caused proxy wars. Nuclear deterrence constrained direct superpower conflict so effectively that the Korean Peninsula, Angola, and Nicaragua became the actual battlefields of Cold War competition.</strong> Understanding this causal chain is essential for AP comparison arguments about why both superpowers chose proxy methods.</p>"
+          "label": "AP Thinking, Making Connections",
+          "raw": "<p><strong>Look for the link.</strong> Two events side by side are only a list. To connect them, say how one shaped the other. West Germany joined NATO, and days later the Warsaw Pact was signed. What did the first have to do with the second?</p>"
         }
       },
       {
         "number": "3",
-        "label": "Comparison, KC-6.2.IV.D",
-        "heading": "Wars by Other Hands: Proxy Conflicts in Three Regions",
+        "label": "Tool Two: The Bomb",
+        "heading": "Weapons Nobody Wants to Use",
         "blocks": [
           {
             "type": "p",
-            "html": "<span class=\"kt\">Proxy wars</span> became the Cold War's dominant form of violence: conflicts where the United States and Soviet Union backed opposing sides without directly fighting each other, extending their competition into postcolonial states in Latin America, Africa, and Asia. Each proxy war followed a similar structural pattern, local forces, superpower arms and funding, ideological framing, while revealing important differences in how each superpower operated."
+            "html": "The United States built the first atomic bombs and used two on Japan in 1945. The Soviet Union tested its own in 1949. Then each side built more because the other side was building more. That is an <span class=\"kt\">arms race</span>. By 1962 the United States had about 25,000 nuclear weapons and the Soviet Union about 3,000. By 1986 the Soviet Union had about 40,000 and the United States about 23,000."
           },
           {
             "type": "p",
-            "html": "The <span class=\"kt\">Korean War (1950–1953)</span> was the first major test. Soviet-backed North Korea invaded U.S.-backed South Korea in June 1950. The United States led a UN coalition to defend the South; China entered when American forces approached its border. Three years of grinding combat killed over 3 million people, most of them Korean civilians. The armistice in 1953 restored the pre-war division at the 38th parallel. Korea established the proxy-war pattern: superpower clients doing the fighting, superpower interests defining the stakes, the local population absorbing the cost."
+            "html": "Why build bombs you hope never to use? The answer is <span class=\"kt\">deterrence</span>: if you attack me, I can still destroy you, so you will not attack. It was also a promise to friends. Stay close to me, and nobody will dare to attack you."
           },
           {
             "type": "p",
-            "html": "The <span class=\"kt\">Angolan Civil War (1975–2002)</span> demonstrated how proxy competition moved to Africa as decolonization created new states and new openings. When Portugal withdrew from Angola in 1975, three liberation movements contested power. The USSR and Cuba backed the <span class=\"kt\">MPLA</span> (Movimento Popular de Libertação de Angola), a Marxist movement that controlled the capital Luanda. The United States and apartheid South Africa backed <span class=\"kt\">UNITA</span> and the FNLA, anti-communist factions fighting from the interior and south. Cuban combat troops, not just advisors, deployed alongside MPLA forces. The war lasted 27 years and killed hundreds of thousands of Angolans. Both superpowers framed their involvement in ideological terms: the USSR as socialist solidarity and anti-imperialist support; the United States as containment of communist expansion in Africa."
+            "html": "But the bomb did not stay in two countries. Britain tested one in 1952, France in 1960 and China in 1964. This spread is called <span class=\"kt\">nuclear proliferation</span>. France and China did not want to depend on anyone else's bomb. In 1968 the two superpowers signed the same treaty, which asked countries without the bomb not to build one. Both of them wanted to keep the club small."
           },
           {
             "type": "p",
-            "html": "The <span class=\"kt\">Sandinista–Contras conflict in Nicaragua</span> brought proxy war to Latin America. In 1979, the Sandinista movement overthrew the U.S.-backed Somoza dictatorship. The Reagan administration, alarmed by a Soviet-aligned government in Central America, funded and organized the Contras, a counterrevolutionary insurgency, to destabilize the Sandinista government. The Soviet Union and Cuba supplied the Sandinistas with arms and advisors. The U.S. Congress eventually restricted Contra funding, leading to the Iran-Contra scandal (1986–1987) when the Reagan administration secretly diverted funds from arms sales to Iran to continue financing the Contras, revealing the depth of U.S. commitment to proxy methods even when legally prohibited."
+            "html": "Bombs also need somewhere to stand. In 1961 and 1962 the United States put missiles in Turkey, a NATO ally next door to the Soviet Union. In 1962 the Soviet Union secretly put missiles in Cuba, ninety miles from the United States. American spy planes found them, and for thirteen days in October the world was close to nuclear war. On 27 October, one year to the day after the tanks met in Berlin, the Soviet leader, Nikita Khrushchev, wrote to President John Kennedy. \"You are disturbed over Cuba,\" he said. \"But Turkey adjoins us.\" To adjoin is to be right next door. The next day he agreed to take the missiles out. Kennedy promised in public not to invade Cuba. In private he promised that the missiles in Turkey would go too."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Making Connections",
+          "raw": "<p><strong>Same tool, seen from two ends.</strong> Americans were afraid of missiles in Cuba. Put a finger on Turkey and ask what a Soviet family might have felt. Seeing one fear from both ends helps you compare fairly.</p>"
+        }
+      },
+      {
+        "number": "4",
+        "label": "Tool Three: Other People's Wars",
+        "heading": "Korea: Two States, One War",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "A proxy is a stand-in. In a <span class=\"kt\">proxy war</span>, big powers back different sides in somebody else's war instead of fighting each other openly."
+          },
+          {
+            "type": "p",
+            "html": "Japan had ruled Korea as a colony since 1910. When Japan lost the Second World War in 1945, two American officers with a map picked a line, the 38th parallel. Soviet troops would take over north of it, and Americans south of it. By 1948 there were two governments, one communist and one not. Each said that all of Korea was its own."
+          },
+          {
+            "type": "p",
+            "html": "Kim Il Sung, the leader of the North, wanted to unite the country by force. He asked the Soviet leader, Joseph Stalin, more than once. In 1950 Stalin said yes. He sent weapons and advisers, but not his army. On 25 June 1950 the North invaded. The United States led an army for the United Nations to defend the South. When that army came near China's border, communist China sent hundreds of thousands of soldiers. Soviet pilots flew too, in secret. American officials found out and kept quiet, because neither side wanted a bigger war."
+          },
+          {
+            "type": "p",
+            "html": "The fighting stopped in July 1953, close to where it had started. About three million people had died. More than half of them were civilians, and most were Korean. Korea is still divided today."
           }
         ],
         "callout": {
           "label": "AP Thinking, Comparison",
-          "raw": "<p>Across Korea, Angola, and Nicaragua, the structural method was identical: both superpowers used arms transfers, financial support, military advisors, and local client forces to wage competition without direct confrontation. <strong>The similarity is the proxy method itself. The difference is in framing and structural relationship: the U.S. justified its interventions in anti-communist terms; the USSR in anti-imperialist and socialist solidarity terms. In Angola and Nicaragua, the USSR also committed actual combat troops (through Cuba), a level of direct involvement the U.S. generally avoided.</strong></p>"
+          "raw": "<p><strong>A likeness can hide a difference.</strong> Both superpowers took part in Korea. But one sent its army in the open, and the other hid its pilots. When you find a likeness, ask next: <em>did they do it in the same way?</em></p>"
+        }
+      },
+      {
+        "number": "5",
+        "label": "Tool Three: Other People's Wars",
+        "heading": "Angola: Three Movements, Many Helpers",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "Angola was a Portuguese colony. When a new government in Portugal decided to let its colonies go, three Angolan movements that had fought the Portuguese turned on one another. Each wanted to rule. Independence day was 11 November 1975, and by then all three had foreign friends."
+          },
+          {
+            "type": "p",
+            "html": "The MPLA held the capital, Luanda. It had Soviet weapons and Cuban soldiers. The FNLA and UNITA had secret American money and weapons. South Africa, which was ruled by its white minority, sent troops into Angola on their side. The helpers had minds of their own. Cuba's leader, Fidel Castro, decided to send his soldiers without asking Moscow first."
+          },
+          {
+            "type": "p",
+            "html": "Then somebody said no again. In December 1975 the American Senate voted to stop the secret money. The United States had just lost a long war in Vietnam, and many senators did not want another one. The MPLA formed the government. But the war was not over. American help to UNITA began again in the 1980s, and the fighting went on, with breaks, until 2002. At least half a million people had died."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Making Connections",
+          "raw": "<p><strong>Between and within.</strong> Korea was a war <em>between</em> two states. Angola was a war <em>within</em> one. In both, a colony had just ended and the question was who would rule next. How did that question give the superpowers a way in?</p>"
+        }
+      },
+      {
+        "number": "6",
+        "label": "Tool Three: Other People's Wars",
+        "heading": "Nicaragua: A Revolution and Its Enemies",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "For more than forty years one family, the Somozas, had ruled Nicaragua, mostly with American support. In July 1979 a revolution led by the Sandinistas threw them out. The new government gave land to poor farmers and taught people to read. It also shut down newspapers that opposed it at times, and it took weapons from Cuba and the Soviet Union."
+          },
+          {
+            "type": "p",
+            "html": "President Ronald Reagan feared a second Cuba. From 1981 the CIA, the American spy agency, paid, armed and trained rebels called the <span class=\"kt\">Contras</span>. In early 1984 the CIA had mines laid in Nicaragua's harbors. When Congress found out, it was furious, and that October it cut off the money. People in the White House kept the Contras supplied in secret anyway, until the news came out in 1986. That same year the World Court ruled that the United States had broken international law. The United States did not accept the ruling."
+          },
+          {
+            "type": "p",
+            "html": "The war killed about 30,000 people in a small country. In 1990 the Sandinistas lost an election and gave up power, and the Contras put down their guns."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Comparison",
+          "raw": "<p><strong>Evidence that does not fit is useful.</strong> Congress said no, and the White House went around it. If your comparison says \"the Americans always listened,\" this detail will break it. Change the claim until it fits all of the evidence.</p>"
+        }
+      },
+      {
+        "number": "7",
+        "label": "Put It Together",
+        "heading": "Who Could Say No?",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "Now put the two superpowers side by side. Both built an alliance. Both built bombs by the thousand, and both put missiles on a friend's land. Both sent weapons into other people's wars, and both kept some of it secret. Both called it defense."
+          },
+          {
+            "type": "p",
+            "html": "The sharpest difference is in the answer to \"no.\" You have seen it in Budapest and in Paris. You have also seen the American Congress vote to cut off money, in 1975 and in 1984. The Soviet Union had no free elections and no parliament that could stop its leaders."
+          },
+          {
+            "type": "p",
+            "html": "Be careful with that difference. It was clearest in Europe. In Latin America the United States did not always take no for an answer. In 1954 the CIA helped to overthrow the elected president of Guatemala, whose land reform and communist friends worried Washington."
+          },
+          {
+            "type": "p",
+            "html": "And who paid? Think back to the two rows of tanks. In that street, nobody died. In Korea, Angola and Nicaragua, millions did. The people there had reasons of their own to fight, and they made choices of their own. But weapons from far away helped to make their wars longer and deadlier."
+          },
+          {
+            "type": "p",
+            "html": "China sent an army into Korea, and later it built its own bomb. How did communists come to rule the country with the most people on Earth? That is Topic 8.4."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Comparison",
+          "raw": "<p><strong>Three parts, not two.</strong> A strong comparison names a likeness, names a difference, and then gives a <em>reason</em> for one of them. Look back at how the governments in each alliance came to power. Could that help explain why \"no\" was answered so differently?</p>"
         }
       }
     ],
-    "takeaway": "The Cold War produced three interconnected effects: new military alliances (NATO and the Warsaw Pact) that extended superpower influence across the globe; nuclear proliferation and MAD that deterred direct conflict while redirecting competition into proxy methods; and proxy wars in Korea, Angola, and Nicaragua where local forces fought Cold War battles with superpower arms, funding, and backing. Both the United States and Soviet Union used the same structural tools, alliances, arms, advisors, local clients, but differed in how they framed their involvement and how directly they intervened. Comparing these methods, not just cataloguing them, is what the learning objective requires.",
+    "takeaway": "The <strong>effects of the Cold War</strong> reached far beyond the two superpowers. To keep their influence, both built <strong>military alliances</strong>, NATO and the Warsaw Pact. Both ran an <strong>arms race</strong>, and the bomb spread to other countries. Both backed sides in <strong>proxy wars</strong> in Asia, Africa and Latin America. They used the same tools, but they did not always answer \"no\" in the same way. And while the superpowers never openly fought each other, Koreans, Angolans and Nicaraguans did fight, and died.",
     "checkBadge": "Check Your Thinking",
-    "checkTitle": "Three Questions, Supported Answers Only",
+    "checkTitle": "Three Questions, One Comparison",
     "questions": [
       {
         "num": "01",
-        "skill": "Comparison",
-        "text": "How did NATO and the Warsaw Pact each function as instruments of superpower influence, and what was the most important difference between how the United States and Soviet Union used their respective alliances?",
-        "placeholder": "NATO and the Warsaw Pact both...  However, they differed in..."
+        "skill": "Making Connections",
+        "text": "Choose ONE pair: West Germany joining NATO and the Warsaw Pact, or missiles in Turkey and missiles in Cuba. Explain how the two events in your pair were connected.",
+        "placeholder": "The first event was... The second was... They were connected because..."
       },
       {
         "num": "02",
-        "skill": "Causation",
-        "text": "Explain the relationship between nuclear proliferation, Mutually Assured Destruction, and proxy wars. How did MAD cause, or contribute to causing, the proxy-war pattern in Korea, Angola, and Nicaragua?",
-        "placeholder": "Nuclear proliferation led to MAD, which...  This caused both superpowers to..."
+        "skill": "Making Connections",
+        "text": "Choose ONE war: Korea, Angola or Nicaragua. What were local people fighting about, and what did a superpower add to the war?",
+        "placeholder": "Local people were fighting about... A superpower added... This changed the war because..."
       },
       {
         "num": "03",
         "skill": "Comparison",
-        "text": "Compare the ways the United States and Soviet Union sought to maintain influence through proxy wars. Identify at least one similarity and one difference in their methods, using specific evidence from at least two of the three examples, Korea, Angola, or Nicaragua.",
-        "placeholder": "Both the U.S. and Soviet Union...  However, they differed in...  For example, in Korea..."
+        "text": "Hungary said no in 1956, and France said no in 1966. Describe how each superpower answered. What do you think explains the difference?",
+        "placeholder": "In Hungary... In France... One reason for the difference may be..."
       }
     ],
-    "builderBody": "After answering the three questions, build one prompt for the BeHistorical AI Coach. The prompt will include your responses and ask the coach to question, challenge, and improve your thinking without writing the final answer for you.",
     "submitNote": "Organize your thinking here, submit your final work in Canvas.",
-    "footerNote": "Topic 8.3, Effects of the Cold War",
+    "footerNote": "",
     "navPrev": {
       "href": "../unit-8/index.html",
       "label": "&#8592; Map &amp; Geography"
@@ -653,8 +752,7 @@ module.exports = {
       "label": "Content Delivery &#8594;"
     },
     "lessonFile": "../unit-8/index.html",
-    "coachUrl": "https://student.magicschool.ai/s/login?joinCode=czwb9Q",
-    "padQuestionNumbers": true,
+    "padQuestionNumbers": true
   },
   "8.4": {
     "topicKey": "8.4",
