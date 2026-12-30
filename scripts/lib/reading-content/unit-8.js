@@ -243,7 +243,7 @@ module.exports = {
   },
   "8.2": {
     "topicKey": "8.2",
-    "topicLabel": "The Cold War",
+    "topicLabel": "8.2 - The Cold War",
     "sourceFile": "first-and-10-topic-8-2-cold-war.html",
     "unitDir": "unit-8",
     "docTitle": "BeHistorical — Module 02 | First &amp; 10 | Topic 8.2 The Cold War",
@@ -251,151 +251,242 @@ module.exports = {
     "moduleName": "First &amp; 10 Reading",
     "readingEyebrow": "First &amp; 10 Reading",
     "supportHeadings": {
-      "before": "Before You Read",
-      "target": "Reading Target"
+      "before": "The Story to Hold Onto",
+      "target": "Question for Today"
     },
     "showFooter": true,
-    "showFooterNote": true,
+    "showFooterNote": false,
     "headerSubtitle": "Topic 8.2, The Cold War &nbsp;|&nbsp; AP World History: Modern",
-    "titleHtml": "The <em>Cold</em> War",
-    "deck": "How rival ideologies, military alliances, and superpower competition divided the world after 1945, and why some nations refused to choose a side.",
+    "titleHtml": "An Argument in a <em>Kitchen</em>",
+    "deck": "In 1959 two of the most powerful men in the world stood in a model kitchen in Moscow and argued about how people should live. This is the story of how that argument spread across the world, and of the people who were never asked.",
     "skillTags": [
       "Causation",
-      "Argumentation",
-      "Comparison"
+      "Sourcing & Situation"
     ],
     "supportCards": {
-      "beforeYouRead": "Track two things as you read: (1) a cause of the Cold War rooted in WWII's shift of global power, and (2) one effect of the ideological conflict, whether a military alliance, proxy war, or the Non-Aligned Movement's response. Strong causation analysis connects the starting conditions to their outcomes.",
-      "readingTarget": "By the end, you should be able to explain the causes and effects of the ideological struggle of the Cold War, including what drove the superpower rivalry, how it reshaped international relations through alliances and proxy wars, and how the Non-Aligned Movement offered an alternative."
+      "beforeYouRead": "<strong>Two powers had two answers to one question: how should people live? &rarr; Power and fear turned the argument into a worldwide struggle &rarr; each side told the world to choose &rarr; many new states gave a third answer: we will decide for ourselves.</strong>",
+      "readingTarget": "Why did an argument about how to live spread across the whole world, and who refused to take a side?"
     },
     "vocabulary": [
-      "Liberal Capitalism",
-      "Marxism-Leninism",
-      "Containment",
-      "Truman Doctrine",
-      "Marshall Plan",
+      "Ideology",
+      "Cold War",
+      "Capitalism",
+      "Communism",
+      "Authoritarian",
       "Iron Curtain",
-      "NATO",
-      "Warsaw Pact",
-      "Arms Race",
-      "MAD",
-      "Proxy Conflict",
-      "Korean War",
-      "Vietnam War",
-      "Non-Aligned Movement",
+      "Containment",
+      "Marshall Plan",
       "Bandung Conference",
-      "Sukarno",
-      "Nkrumah"
+      "Non-Aligned Movement"
     ],
     "sections": [
       {
         "number": "1",
-        "label": "Causation, KC-6.2.IV.C.ii",
-        "heading": "Two Worldviews Collide: The Ideological Roots of the Cold War",
+        "label": "The Question",
+        "heading": "An Argument in a Kitchen",
         "blocks": [
           {
             "type": "p",
-            "html": "World War II ended with two powers standing where five had stood before. The United States and the Soviet Union had both been strengthened by the war, and both had watched Europe's old empires exhaust themselves. But the two surviving superpowers held fundamentally incompatible visions for the world they now dominated."
+            "html": "Moscow, 24 July 1959. Two of the most powerful men in the world are standing in a kitchen, arguing. Nobody lives there. It is part of a model house, built for an American exhibition in a Moscow park. Richard Nixon, the vice president of the United States, wants to show it off. \"It is like those of our houses in California,\" he says. Nikita Khrushchev, the leader of the Soviet Union, is not impressed. \"We have such things.\""
           },
           {
             "type": "p",
-            "html": "The United States promoted <span class=\"kt\">liberal capitalism</span>: open markets, multiparty democracy, free elections, and individual rights. American leaders believed that economic freedom and political freedom were inseparable, and that both were best protected by a U.S.-led international order. By 1945, the United States held roughly half the world's industrial output, controlled nuclear technology, and had military forces positioned across Europe, the Pacific, and beyond. It had the power to build the world it wanted."
+            "html": "They are not really arguing about kitchens. Earlier that day, in front of a television camera, Khrushchev had said what the fight was about: \"You are an advocate of capitalism, I am an advocate of communism! So let's compete!\" An advocate is someone who speaks up for an idea."
           },
           {
             "type": "p",
-            "html": "The Soviet Union promoted <span class=\"kt\">Marxism-Leninism</span>: state control of the economy, collective ownership, one-party communist rule, and the historical argument that capitalism was a system of exploitation that would inevitably be replaced by communism. Soviet leaders believed they were leading the vanguard of global liberation, and that every country that turned communist was a victory for human progress. The USSR had suffered 27 million deaths in WWII but had industrialized rapidly and emerged with the world's largest land army. By 1949, it had nuclear weapons too."
-          },
-          {
-            "type": "p",
-            "html": "The two powers moved immediately to expand their spheres of influence. The United States announced the <span class=\"kt\">Truman Doctrine</span> in 1947, committing to support any government resisting communist takeover, and backed it with $400 million for Greece and Turkey. The <span class=\"kt\">Marshall Plan</span> (1948) committed $13 billion to rebuild Western Europe, explicitly to prevent communist parties from winning power in economically devastated democracies. The Soviet Union, meanwhile, consolidated control over Eastern Europe, Poland, Czechoslovakia, Hungary, Romania, Bulgaria, and East Germany, installing communist governments backed by the Red Army behind what Winston Churchill called the <span class=\"kt\">Iron Curtain</span>."
+            "html": "Two countries had two answers to one question: how should people live? A set of ideas about how a society should work is called an <span class=\"kt\">ideology</span>. The long struggle between the United States and the Soviet Union, from soon after 1945 until about 1990, is the <span class=\"kt\">Cold War</span>. It began as two allies fell out. It ended up reaching almost every part of the world."
           }
         ],
         "callout": {
           "label": "AP Thinking, Causation",
-          "raw": "<p>The Cold War did not happen because the U.S. and USSR disliked each other. It happened because WWII fundamentally shifted the global balance of power, leaving two rival superpowers with incompatible ideologies and the capacity to act on them globally. <strong>The cause of the Cold War was structural: the same war that destroyed European empires elevated two powers that could not coexist peacefully because they held fundamentally different beliefs about how societies should be organized.</strong></p>"
+          "raw": "<p><strong>Two directions.</strong> Causation runs both ways from an event. Look back and ask, <em>what brought this on?</em> Look forward and ask, <em>what did it do?</em> Sections 2 to 4 look back. Sections 5 to 7 look forward.</p>"
         }
       },
       {
         "number": "2",
-        "label": "Causation, Effects on International Relations",
-        "heading": "A Divided World: Alliances, Arms Race, and Proxy Wars",
+        "label": "Looking Back: The Ideas",
+        "heading": "Two Big Ideas",
         "blocks": [
           {
             "type": "p",
-            "html": "The ideological struggle between capitalism and communism did not stay in the realm of rhetoric. It reshaped the physical and military architecture of the post-war world. In 1949, the United States and eleven Western democracies formed the <span class=\"kt\">North Atlantic Treaty Organization (NATO)</span>, a formal military alliance committing each member to treat an attack on one as an attack on all. When West Germany joined in 1955, the Soviet Union responded with the <span class=\"kt\">Warsaw Pact</span>, a Soviet-led military alliance that brought the Eastern European satellite states under unified military command. The Cold War divide was now institutionalized."
+            "html": "The United States stood for <span class=\"kt\">capitalism</span> and democracy. In capitalism, private people and companies own the farms, factories and shops, and they compete to sell. In a democracy, voters choose between parties. The promise was freedom, and with it a better life."
           },
           {
             "type": "p",
-            "html": "The ideological struggle also became existential with the <span class=\"kt\">nuclear arms race</span>. The United States had used atomic bombs in 1945. The Soviet Union tested its first atomic bomb in 1949, years earlier than U.S. intelligence had predicted. Within a decade, both sides had developed hydrogen bombs hundreds of times more powerful. By the late 1950s, both possessed enough warheads to destroy civilization. This produced the doctrine of <span class=\"kt\">Mutually Assured Destruction (MAD)</span>: both sides understood that a nuclear first strike would trigger a response that would annihilate both. The Cold War stayed cold, but only barely."
+            "html": "The Soviet Union stood for <span class=\"kt\">communism</span>. The state owned the factories, controlled the farms and planned what to make. No one was supposed to get rich from someone else's work. The promise was equality: a job, a home, a school and a doctor for everybody."
           },
           {
             "type": "p",
-            "html": "The conflict turned violent through <span class=\"kt\">proxy conflicts</span>, wars where the United States and Soviet Union backed opposing sides without directly fighting each other. The <span class=\"kt\">Korean War (1950–1953)</span> began when Soviet-backed North Korea invaded U.S.-backed South Korea. Three years of brutal fighting killed over 3 million people, most of them Korean civilians. When the armistice was signed in 1953, the Korean peninsula was divided at almost exactly the same line where it had started, the 38th parallel. Nothing had changed on the map. Everything had changed in human cost."
+            "html": "Each promise left something out. In many American states, laws kept Black Americans in separate schools and kept many of them from voting. In the Soviet Union there was only one legal party. The state controlled the newspapers, and people who spoke against it could be sent to prison camps. A government like that is called <span class=\"kt\">authoritarian</span>. Power is held at the top, and people cannot vote it out or safely oppose it."
           },
           {
             "type": "p",
-            "html": "The <span class=\"kt\">Vietnam War (1955–1975)</span> followed a similar logic. Communist North Vietnam, supported by the Soviet Union and China, fought to unite the country under communist rule. South Vietnam, supported by the United States, resisted. Over two decades of escalating conflict killed over 2 million Vietnamese civilians and left the country devastated. The United States withdrew its forces in 1973. North Vietnam reunified the country under communist rule in 1975. The world's most powerful military could not win a proxy war fought in a poor country by a determined opponent who was willing to accept far greater losses."
+            "html": "Both sides said that their way was right for everybody, in every country. That is why this argument could not stay between two neighbors."
           }
         ],
         "callout": {
-          "label": "AP Thinking, Causation (Effects)",
-          "raw": "<p>NATO, the Warsaw Pact, the nuclear arms race, and proxy conflicts in Korea and Vietnam are all effects of the same underlying cause: the ideological power struggle between the capitalist United States and the communist Soviet Union. <strong>Strong AP causation analysis explains the connection, not just the events: each alliance, each proxy war, and each nuclear test was a consequence of two superpowers with incompatible ideologies competing for global influence.</strong></p>"
+          "label": "AP Thinking, Causation",
+          "raw": "<p><strong>An idea can be a cause.</strong> Students often list only wars and money. Ask of each side: what did it promise, and to whom? A promise made to the whole world gives a country a reason to act far from home.</p>"
         }
       },
       {
         "number": "3",
-        "label": "Argumentation, KC-6.2.V.B",
-        "heading": "A Third Way: The Non-Aligned Movement",
+        "label": "Looking Back: Power and Fear",
+        "heading": "Why Allies Became Rivals",
         "blocks": [
           {
             "type": "p",
-            "html": "Not everyone accepted the Cold War's binary. In April 1955, representatives of 29 Asian and African nations gathered in Bandung, Indonesia, for a conference that had no superpower host and no superpower agenda. They came from countries that had recently won independence from European empires, or were still fighting for it. Their shared experience was not of capitalism versus communism. It was of colonialism: the experience of being governed, exploited, and dismissed by foreign powers for generations."
+            "html": "The two countries had disagreed since the Russian Revolution of 1917. So why did the Cold War begin only after 1945? The Second World War had changed the balance of power. Two countries were now far stronger than the rest. Between them lay a broken Europe, and neither would let the other decide its future."
           },
           {
             "type": "p",
-            "html": "<span class=\"kt\">Sukarno</span> of Indonesia, who convened the conference, argued that the Cold War was a problem created by the old world order, and that newly independent nations had no obligation to inherit it. His opening address at Bandung invoked the idea that the nations gathered there represented the majority of humanity, and that they had the right to define their own future. Non-alignment was not neutrality, it was an assertion of sovereignty. The Bandung Conference produced a statement of ten principles including respect for national sovereignty, non-aggression, and non-interference in other nations' internal affairs."
+            "html": "Then came fear. Germany had invaded Russia twice in thirty years, and about 27 million Soviet people had died in the second war. The Soviet leader, Joseph Stalin, wanted friendly governments next door. Between 1945 and 1948 communists took control of one Eastern European country after another, using unfair elections, arrests and pressure."
           },
           {
             "type": "p",
-            "html": "<span class=\"kt\">Kwame Nkrumah</span> of Ghana, who had argued for African independence for decades and would lead the Gold Coast to become the first sub-Saharan African state to gain independence in 1957, framed the issue in terms of economic dependency. Accepting U.S. or Soviet development aid meant accepting political conditions that would reproduce the dependency of colonial rule. True independence required economic independence from both superpowers, not merely the replacement of one foreign master with another."
+            "html": "In March 1946 Winston Churchill, who was no longer Britain's prime minister, told an American audience that \"an <span class=\"kt\">iron curtain</span> has descended across the Continent.\" Nine days later Stalin answered in his country's main newspaper. After such losses, he asked, what could be \"surprising\" about wanting loyal governments nearby? He called it security. Churchill called it control."
           },
           {
             "type": "p",
-            "html": "India's <span class=\"kt\">Jawaharlal Nehru</span>, one of the architects of what became the Non-Aligned Movement, argued that the Cold War bloc system reproduced the imperial pattern: great powers treating smaller nations as pieces in their own game. Non-alignment was an active ideology, a belief about how the world should work, rooted in the conviction that newly independent nations had both the right and the responsibility to chart their own course. The Non-Aligned Movement was, in the terms of the AP CED, groups and individuals promoting alternatives to the existing economic, political, and social orders."
+            "html": "Each side saw its own moves as defense and the other side's moves as attack. Historians still argue about which side did more to turn allies into enemies."
           }
         ],
         "callout": {
-          "label": "AP Thinking, Argumentation",
-          "raw": "<p>An AP argumentation claim about the Non-Aligned Movement needs to do more than describe it. It needs to explain what the Non-Aligned Movement reveals about the Cold War era, and connect it to broader patterns. <strong>The strongest argument treats the Non-Aligned Movement as evidence that the Cold War's binary framing was always contested: newly independent nations did not simply choose between capitalism and communism; many explicitly rejected both as forms of foreign domination.</strong> Sukarno and Nkrumah are not just names to drop, they are evidence of a broader historical pattern.</p>"
+          "label": "AP Thinking, Causation",
+          "raw": "<p><strong>Causes work together.</strong> Match each word to a detail in this reading: <em>power, ideas, fear</em>. Then try taking one away. Would the other two have been enough?</p>"
+        }
+      },
+      {
+        "number": "4",
+        "label": "The Turning Point",
+        "heading": "1947: Choose a Side",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "On 12 March 1947 President Harry Truman asked Congress for $400 million. The money was for Greece, whose government was fighting communist rebels, and for Turkey, which was under Soviet pressure. But Truman talked about the whole world. He said that \"nearly every nation must choose between alternative ways of life.\" The United States must \"support free peoples.\" The plan to keep communism from spreading came to be called <span class=\"kt\">containment</span>."
+          },
+          {
+            "type": "p",
+            "html": "In June the United States offered Europe money to rebuild. Over four years the <span class=\"kt\">Marshall Plan</span> gave about $13 billion. It fed people and rebuilt factories. It was also meant to keep hungry countries from turning to communism. The Soviet Union refused to join, and it kept the governments of Eastern Europe out as well."
+          },
+          {
+            "type": "p",
+            "html": "In September communist parties from nine countries met in Poland. Andrei Zhdanov, one of Stalin's closest helpers, told them that the world had split into \"two major camps.\" One was \"imperialist and anti-democratic,\" led by the United States. The other was \"anti-imperialist and democratic,\" led by the Soviet Union."
+          },
+          {
+            "type": "p",
+            "html": "Each man kept the good word for his own side. Truman's word was \"free,\" and Zhdanov's was \"democratic.\" They disagreed about who was good. But they agreed about one thing: there were two sides, and everyone had to choose."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Sourcing & Situation",
+          "raw": "<p><strong>Before you believe a speech, place it.</strong> Ask four questions. <em>What was going on? Who was listening? What did the speaker want? Where did the speaker stand?</em> Truman was asking Congress for money. Zhdanov was speaking to other communist parties. How might that shape what each one said?</p>"
+        }
+      },
+      {
+        "number": "5",
+        "label": "Looking Forward: Effects",
+        "heading": "The Struggle Spreads",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "What did the struggle do? It split countries. Germany, beaten and divided among the winners, became two states in 1949: a capitalist West and a communist East."
+          },
+          {
+            "type": "p",
+            "html": "It turned help into a contest. Loans, dams, factories and food were ways to win friends. Dozens of colonies in Asia and Africa were becoming independent, and each superpower wanted them on its side. A new government might have two rich strangers at its door, and both of them wanted something."
+          },
+          {
+            "type": "p",
+            "html": "It turned culture into a weapon. Radio stations sent news and music across the iron curtain. In the 1950s an American-backed group floated millions of leaflets, and even copies of George Orwell's novel <em>Animal Farm</em>, into Eastern Europe under balloons. The kitchen in Moscow was part of the same contest."
+          },
+          {
+            "type": "p",
+            "html": "It also filled the world with alliances and weapons, and it fed wars far from Washington and Moscow. That is the next lesson, Topic 8.3."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Causation",
+          "raw": "<p><strong>An effect happens to someone.</strong> \"Tension grew\" is too thin to earn credit. Name <em>who</em> was changed, <em>where</em>, and <em>how</em>.</p>"
+        }
+      },
+      {
+        "number": "6",
+        "label": "Looking Forward: The Voiceless Ones",
+        "heading": "The People Nobody Asked",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "Now go back to the kitchen. Who is missing from it? On 18 April 1955, in the city of Bandung, President <span class=\"kt\">Sukarno</span> of Indonesia looked out at leaders from 29 governments of Asia and Africa. For generations, he told them, \"our peoples have been the voiceless ones in the world,\" the \"peoples for whom decisions were made by others.\""
+          },
+          {
+            "type": "p",
+            "html": "The <span class=\"kt\">Bandung Conference</span> was not a meeting of people who all thought alike. Turkey was in a military alliance with the United States. China was communist and allied with the Soviet Union. Others wanted no part of either. But together they declared that \"colonialism in all its manifestations is an evil,\" which means in every form it takes. They called for an end to racial discrimination. They promised to share experts and to trade more with one another."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Sourcing & Situation",
+          "raw": "<p><strong>Point of view.</strong> Sukarno led a country that had fought the Dutch for its independence only a few years before. Read his words again with that in mind. What can he see from where he stands that Truman and Zhdanov might miss?</p>"
+        }
+      },
+      {
+        "number": "7",
+        "label": "Looking Forward: A Third Answer",
+        "heading": "\"I Think You Have Forgotten Something\"",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "In 1960 Sukarno spoke at the United Nations in New York. A famous British philosopher, Bertrand Russell, had said that people were now divided into two groups. One followed the American Declaration of Independence. The other followed the <em>Communist Manifesto</em>. \"But pardon me, Lord Russell,\" said Sukarno. \"I think you have forgotten something.\" Russell had forgotten \"more than 1,000 million people\" who followed neither."
+          },
+          {
+            "type": "p",
+            "html": "In September 1961 leaders of 25 countries met in Belgrade, Yugoslavia, and began what became the <span class=\"kt\">Non-Aligned Movement</span>. To be aligned is to be lined up with one side. Non-aligned did not mean silent. The leaders wrote to both superpowers and asked them to talk. Sukarno and the president of Mali took the letter to Washington. The leaders of India and Ghana, Jawaharlal Nehru and <span class=\"kt\">Kwame Nkrumah</span>, took it to Moscow."
+          },
+          {
+            "type": "p",
+            "html": "Non-aligned countries still needed help, and they looked for it on both sides. Nkrumah's Ghana borrowed from the United States, Britain and the World Bank to build a great dam. It also brought in Soviet engineers to plan a cotton mill. \"We face neither East nor West,\" Nkrumah said. \"We face forward.\""
+          },
+          {
+            "type": "p",
+            "html": "It was not simple. Some of these governments leaned toward one side when they needed money or weapons. And saying no to both superpowers did not make a leader a democrat. In 1960 Sukarno shut down Indonesia's elected parliament. But there was now a third answer to the question in the kitchen: <em>we will decide that for ourselves.</em>"
+          },
+          {
+            "type": "p",
+            "html": "Each superpower wanted friends, and each wanted to be safe. What did they build to get both? That is Topic 8.3."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Causation",
+          "raw": "<p><strong>Not just \"no.\"</strong> The course asks what people <em>opposed</em> and what <em>alternatives</em> they promoted. Pick one leader from this reading and find both halves: the thing the leader pushed against, and the thing the leader wanted instead.</p>"
         }
       }
     ],
-    "takeaway": "The Cold War emerged from WWII's fundamental shift in the global balance of power: two rival superpowers, with incompatible ideologies, competed for global influence. The effects reshaped international relations, NATO and the Warsaw Pact institutionalized the divide, the nuclear arms race made the conflict existential, and proxy wars in Korea and Vietnam made it violent. But the Cold War's binary was always contested: the Non-Aligned Movement, launched at the 1955 Bandung Conference by leaders including Sukarno and Nkrumah, asserted that newly independent nations had the right to define their own beliefs about the world order, not simply choose between two versions of superpower control.",
+    "takeaway": "The <strong>Cold War</strong> was a struggle over how people should live. It grew from three things at once: the <strong>power</strong> the war had left in two countries, their rival <strong>ideologies</strong>, and the <strong>fear</strong> each felt of the other. In 1947 each side told the world that there were two camps. The struggle split countries, turned aid and culture into contests, and pressed new states to pick a side. Many of those states pushed back. At <strong>Bandung</strong> and in the <strong>Non-Aligned Movement</strong> they opposed being ruled or lined up by anyone, and offered answers of their own.",
     "checkBadge": "Check Your Thinking",
-    "checkTitle": "Three Questions, Supported Answers Only",
+    "checkTitle": "Three Questions, One Argument",
     "questions": [
       {
         "num": "01",
         "skill": "Causation",
-        "text": "How did WWII's economic and military outcomes produce ideological conflict between the United States and Soviet Union? Use at least two specific pieces of evidence from the reading.",
-        "placeholder": "WWII produced ideological conflict between the U.S. and Soviet Union because..."
+        "text": "Choose TWO of these causes: power, ideas, fear. For each one, give a detail from the reading, and explain how the two worked together to turn allies into rivals.",
+        "placeholder": "One cause was... For example... This worked together with... because..."
       },
       {
         "num": "02",
         "skill": "Causation",
-        "text": "Explain the effects of the power struggle between capitalism and communism on international relations. Use at least two specific examples from the reading, one from the alliance or arms race dimension, and one from proxy conflicts.",
-        "placeholder": "The power struggle between capitalism and communism produced effects including..."
+        "text": "Describe ONE effect of the struggle between capitalism and communism on a place or a group of people. Explain how the struggle caused it.",
+        "placeholder": "One effect was... on... The struggle caused this because..."
       },
       {
         "num": "03",
-        "skill": "Argumentation",
-        "text": "What does the Non-Aligned Movement reveal about how newly independent nations understood their own identities and interests in the Cold War world? Use at least two specific examples from the reading.",
-        "placeholder": "The Non-Aligned Movement reveals that newly independent nations..."
+        "skill": "Sourcing & Situation",
+        "text": "Sukarno called the peoples of Asia and Africa \"the voiceless ones in the world.\" Who was he speaking to, and what had just happened to many of their countries? Explain how that helps you understand his words.",
+        "placeholder": "He was speaking to... Many of their countries had just... This helps explain his words because..."
       }
     ],
-    "builderBody": "After answering the three questions, build one prompt for the BeHistorical AI Coach. The prompt will include your responses and ask the coach to question, challenge, and improve your thinking without writing the final answer for you.",
     "submitNote": "Organize your thinking here, submit your final work in Canvas.",
-    "footerNote": "Topic 8.2, The Cold War",
+    "footerNote": "",
     "navPrev": {
       "href": "../unit-8/index.html",
       "label": "&#8592; Map &amp; Geography"
@@ -405,8 +496,7 @@ module.exports = {
       "label": "Content Delivery &#8594;"
     },
     "lessonFile": "../unit-8/index.html",
-    "coachUrl": "https://student.magicschool.ai/s/login?joinCode=czwb9Q",
-    "padQuestionNumbers": true,
+    "padQuestionNumbers": true
   },
   "8.3": {
     "topicKey": "8.3",

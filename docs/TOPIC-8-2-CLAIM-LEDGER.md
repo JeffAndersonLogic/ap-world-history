@@ -28,5 +28,5 @@ NARROWED, REMOVED or NEEDS JEFF; OPEN means not yet checked, and no OPEN row may
 | 20 | Ghana's Volta dam was financed by Ghana with loans from the World Bank, the United States and Britain | All | *FRUS*, 1961-1963, vol. XXI, doc. 223: Ghana 50 percent, then the World Bank, the US and the UK | VERIFIED |
 | 21 | Soviet engineers came to Ghana in 1962 to plan a cotton textile mill; Soviet geologists in 1960 | All | N. Osei-Opare (Cambridge University Press), chapter "Ghost Projects" | VERIFIED |
 | 22 | Nkrumah, April 1960: "we face neither East nor West: we face forward" | All | Speech of April 1960 in Accra, reprinted from *Liberation* | VERIFIED |
-| 23 | By 1960 Sukarno had closed Indonesia's elected parliament | All | Standard: dissolved March 1960 and replaced with an appointed one | OPEN |
+| 23 | In March 1960 Sukarno shut down Indonesia's elected parliament and set up one whose members he appointed | All | *FRUS*, 1958-1960, vol. XVII, docs. 243 and 246 ("suspended" on 5 March); Library of Congress country study (new house, March 1960); Cornell ("nominated parliament"). Sources differ on "suspended" or "dissolved", so pages say "shut down" | NARROWED |
 | 24 | A Soviet exhibition was held in New York in 1959 | All | Nixon in the kitchen transcript: "You had a very nice house in your exhibition in New York" | VERIFIED |
