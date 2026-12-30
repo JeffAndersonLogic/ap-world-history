@@ -177,3 +177,36 @@ NARROWED, REMOVED or NEEDS JEFF; OPEN means not yet checked, and no OPEN row may
 | I1 | Bread queue, July 1946 (slide 14): three television aerials on the roofs. British television reached only the London area until the Sutton Coldfield transmitter opened in December 1949 | FIXED: painted out |
 | I2 | The moved factory, winter 1941 (slide 17): women, older men and teenagers doing the work. Women and teenagers in the evacuated plants, and plants restarted in unfinished, unheated buildings, are documented; the sled and rollers are the artist's idea | KEPT: the note calls it a reconstruction and does not claim the sled |
 | I3 | Manchester, October 1945 (slide 21): the number present and the hall itself | KEPT: the note says it is not a photograph and nobody in it is a real person |
+
+## Outside review by ChatGPT, 2026-12-29 (22 findings, 4 it could not confirm)
+
+These are claims to check against the page and a source, not instructions.
+
+| # | ChatGPT's level | Finding | Disposition |
+|---|---|---|---|
+| G1 | High | Slide 26 and a First & 10 question set "asked in 1919" against "determined" in 1945 for all colonized peoples; Koreans declared independence in March 1919 | PENDING |
+| G2 | High | Deep reading: the Charter's "people it was not meant for" gives Roosevelt and Churchill one intention; they disagreed | PENDING |
+| G3 | High | Slide 25: "no strong ruler" leaves out the Viet Minh taking Hanoi on 19 August 1945 | PENDING |
+| G4 | High | Map: Pakistan, the Philippines and Indonesia cannot be located reliably; coastlines are wrong | PENDING |
+| G5 | High | "No city on the American mainland was bombed": a Japanese balloon bomb exploded over Omaha, 18 April 1945 | PENDING |
+| G6 | High | Map: "British aid ends, 1947" at Athens; Britain ended financing, not all supplies | PENDING |
+| G7 | Medium | India: strikes and refusals "until" ruling cost more than Britain could pay states a tipping point as fact | PENDING |
+| G8 | Medium | Indonesia dated only 1949; it declared independence in 1945 | PENDING |
+| G9 | Medium | Slide 20 "The empires did not plan to leave" against the Philippines; the 1934 law set a timetable, not a date | PENDING |
+| G10 | Medium | The link from new states to the Cold War is left unfinished | PENDING |
+| G11 | Medium | "Its army held Berlin": Berlin was shared after the war | PENDING |
+| G12 | Medium | Role-play treats Greek and Turkish aid as the same payment | PENDING |
+| G13 | Medium | "Runs out of money" describes an empty treasury | PENDING |
+| G14 | Medium | First & 10 Question 2 is answered by the section 4 AP Thinking box | PENDING |
+| G15 | Medium | Deep reading: quotations cut without a mark | PENDING |
+| G16 | Medium | Slide 16: radar as a whole called a British breakthrough | PENDING |
+| G17 | Medium | "The French colony of Vietnam" | PENDING |
+| G18 | Low | Slide 9 dates agreement on the Charter to its publication day | PENDING |
+| G19 | Low | Yalta "again" the Charter's sentence; the wording differs slightly | PENDING |
+| G20 | Low | Slide 23 puts the US request and the step in on one date | PENDING |
+| G21 | Low | Evidence Lab: GDP unit should say international dollars | PENDING |
+| G22 | Low | Slides 10 and 23: source lines too small to project | PENDING |
+| Q1 | Could not confirm | "Most" new states "had not chosen a side" | PENDING |
+| Q2 | Could not confirm | The Soviet bomb program began "in 1943" | PENDING |
+| Q3 | Could not confirm | "The Soviet Union paid more than anyone" | PENDING |
+| Q4 | Could not confirm | The Kharkov tank factory was ordered to move in September 1941 | PENDING |
