@@ -158,7 +158,7 @@ pressure, and a movement of states that would not line up.
 **Two victors had rival answers to one question: how should people live? Power and fear turned the argument into a worldwide struggle, and each side
 told the world to choose. Many new states gave a third answer: we will decide for ourselves.**
 
-Wall version: **Two powers. Two answers. "Choose a side." A third answer: "We choose for ourselves."**
+Wall version: **Two powers. Two answers. Choose a side. A third answer: we will decide for ourselves.**
 
 Why this spine: it carries both Key Concepts as one story, and it is cause and effect from end to end. It guards against the topic's myths: the Cold War was
 only about weapons; one side simply started it; "democracy" meant the same thing in Truman's mouth and Zhdanov's; Bandung was a meeting of neutral

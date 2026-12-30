@@ -66,8 +66,8 @@ for _ in range(46):
     a(f'<g transform="translate({x:.0f} {y:.0f}) rotate({random.uniform(-70,70):.0f}) scale({s:.2f})"><rect x="-17" y="-11" width="34" height="22" fill="#f4ead2" opacity="{random.uniform(.7,.98):.2f}"/><path d="M-11 -4 H11 M-11 1 H11 M-11 6 H4" stroke="#7a6d55" stroke-width="1.8"/></g>')
 a('<g transform="translate(735 930) rotate(-16)"><path d="M0 0 C-26 -16 -54 -16 -78 -4 L-78 50 C-54 38 -26 38 0 54 Z" fill="#fbf3df"/><path d="M0 0 C26 -16 54 -16 78 -4 L78 50 C54 38 26 38 0 54 Z" fill="#eadcbd"/><path d="M0 0 V54" stroke="#6f634a" stroke-width="3"/><path d="M-66 8 C-46 2 -26 4 -10 12 M-66 22 C-46 16 -26 18 -10 26 M10 12 C26 4 46 2 66 8 M10 26 C26 18 46 16 66 22" fill="none" stroke="#8b7d62" stroke-width="2.6"/></g>')
 # two jets, far off
-for x, y, s in ((1250, 150, 1), (1130, 118, .72)):
-    a(f'<g transform="translate({x} {y}) scale({s}) rotate(-6)" fill="#0a1218"><path d="M-70 0 L52 -7 L78 0 L52 7 Z"/><path d="M10 -2 L-34 -44 L-48 -44 L-18 0 L-48 40 L-34 40 L10 2 Z"/><path d="M-56 0 L-78 -22 L-86 -22 L-72 0 Z"/></g><path d="M{x-80*s:.0f} {y+8*s:.0f} L{x-320*s:.0f} {y+34*s:.0f}" stroke="#d7dfe0" stroke-opacity=".28" stroke-width="{5*s:.1f}"/>')
+for x, y, s in ((1010, 128, .8), (905, 84, .58)):
+    a(f'<g transform="translate({x} {y}) scale({s}) rotate(-6)" fill="#93a4b1"><path d="M-70 0 L52 -7 L78 0 L52 7 Z"/><path d="M10 -2 L-34 -44 L-48 -44 L-18 0 L-48 40 L-34 40 L10 2 Z"/><path d="M-56 0 L-78 -22 L-86 -22 L-72 0 Z"/></g><path d="M{x-80*s:.0f} {y+8*s:.0f} L{x-320*s:.0f} {y+34*s:.0f}" stroke="#d7dfe0" stroke-opacity=".28" stroke-width="{5*s:.1f}"/>')
 a('</svg>')
 out = os.path.join(os.path.dirname(__file__), '..', 'assets/images/topics/8-2/balloons-over-the-border.svg')
 open(out, 'w', encoding='utf8').write('\n'.join(o) + '\n')

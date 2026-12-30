@@ -160,11 +160,11 @@
     {
       title: 'A Stamp for a Meeting, 1955',
       label: 'Object · postage stamp, Indonesia, April 1955',
-      alt: 'A stamp showing a globe turned to Africa and Asia, with doves flying over it and raised hands below. The words are KONPERENSI ASIA-AFRIKA, APRIL 1955 and REPUBLIK INDONESIA.',
+      alt: 'A stamp showing a globe turned to Africa and Asia, with a crowd raising their hands toward it and doves flying between the hands and the globe. The words are KONPERENSI ASIA-AFRIKA, APRIL 1955 and REPUBLIK INDONESIA.',
       url: '../assets/images/commons/stamp-of-indonesia-1955-colnect-260829-asian-african-conference-1b1ede.jpg',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:Stamp_of_Indonesia_-_1955_-_Colnect_260829_-_Asian_African_Conference.jpeg',
       caption: 'A stamp of 35 sen, printed by the Indonesian post office for the Bandung Conference. The words mean "Asia-Africa Conference." Public domain.',
-      prompt: 'NOTICE what is on the globe, what is flying over it and what is reaching up. Which parts of the world are left out? INFER the message that Indonesia\'s government wanted people to carry around on their letters. What does a stamp like this not tell you about the disagreements in the hall?'
+      prompt: 'NOTICE what is on the globe, what is flying beside it and who is reaching up. Which parts of the world are left out? INFER the message that Indonesia\'s government wanted people to carry around on their letters. What does a stamp like this not tell you about the disagreements in the hall?'
     },
     {
       title: 'Nkrumah on the Cold War in Africa, 1960',

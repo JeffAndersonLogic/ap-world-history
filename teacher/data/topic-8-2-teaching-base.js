@@ -43,7 +43,7 @@ window.BEHISTORICAL_TEACHING = {
     topic: '8.2',
     minutes: 90,
     title: 'The Cold War',
-    subtitle: 'Two powers. Two answers. "Choose a side." A third answer: "We choose for ourselves."',
+    subtitle: 'Two powers. Two answers. Choose a side. A third answer: we will decide for ourselves.',
     essentialQuestion: 'Why did an argument about how to live spread across the whole world, and who refused to take a side?',
     apFocus: 'Causation, with Sourcing and Situation 2.B',
     endTarget: 'Students can explain what caused the ideological struggle of the Cold War (power, ideas and fear working together), what it did to particular places and people, and how groups and individuals such as the Non-Aligned Movement, Sukarno and Nkrumah opposed being ruled or lined up and offered something else.'
@@ -135,7 +135,7 @@ window.BEHISTORICAL_TEACHING = {
       { myth: '"The Cold War was only about weapons."', fix: 'It was an argument about how people should live. Weapons come in Topic 8.3.' },
       { myth: '"One side started it."', fix: 'Historians still argue about who did more. Each side saw its own moves as defense.' },
       { myth: '"One side was for democracy and the other said it was not."', fix: 'Zhdanov called his own side "democratic." Ask what each speaker meant by the word.' },
-      { myth: '"Everyone at Bandung was neutral."', fix: 'Six of the 29 had security treaties with Western powers, and two had communist governments.' },
+      { myth: '"Everyone at Bandung was neutral."', fix: 'Several of the 29 had security treaties with Western powers, and two had communist governments.' },
       { myth: '"Non-aligned means silent, or not involved."', fix: 'The leaders wrote to both superpowers and carried the letters themselves.' }
     ]
   },
@@ -168,7 +168,7 @@ window.BEHISTORICAL_TEACHING = {
   slides: [
     {
       phase: 'preflight', kind: 'question', eyebrow: 'Teacher Preflight',
-      title: 'Two powers. Two answers. "Choose a side." A third answer: "We choose for ourselves."',
+      title: 'Two powers. Two answers. Choose a side. A third answer: we will decide for ourselves.',
       subtitle: 'Causation, with Sourcing and Situation 2.B. One learning objective, two Key Concepts.',
       notes: {
         minutes: 2,
@@ -468,7 +468,7 @@ window.BEHISTORICAL_TEACHING = {
       title: 'Each side calls its own move defense.',
       footer: 'They disagree about who is **good**. They agree that there are **two sides**, and everyone must choose.',
       template: {
-        left: { name: 'Washington calls it' }, right: { name: 'Moscow calls it' }, middle: 'The move',
+        left: { name: 'How Washington saw it' }, right: { name: 'How Moscow saw it' }, middle: 'The move',
         moves: [
           { date: '1945 to 1948', move: 'Communists take power across Eastern Europe', leftWord: 'Conquest', left: 'Unfair elections, arrests, pressure.', rightWord: 'Security', right: 'Loyal neighbors, after two German invasions.' },
           { date: 'March 1947', move: 'American money for Greece and Turkey', leftWord: 'Support', left: '"... support free peoples ..."', rightWord: 'Pressure', right: 'Relief used "as an instrument of political pressure."' },
@@ -612,9 +612,9 @@ window.BEHISTORICAL_TEACHING = {
       footer: 'Bandung was **not** a meeting of neutral countries. That is what makes the next slide surprising.',
       template: {
         groups: [
-          { id: 'w', tone: 'blue', mark: 'W', label: 'had a **security treaty** with Western powers' },
+          { id: 'w', tone: 'blue', mark: 'W', label: 'were in **NATO, SEATO or the Baghdad Pact**, or had a security treaty with the United States' },
           { id: 'c', tone: 'red', mark: 'C', label: 'had a **communist** government' },
-          { id: 'r', tone: 'green', label: 'the rest: some leaned one way, some wanted **no part** of either side' }
+          { id: 'r', tone: 'green', label: 'the rest: some had ties to one side too, some wanted **no part** of either' }
         ],
         names: [
           { name: 'Afghanistan', group: 'r' }, { name: 'Burma', group: 'r' }, { name: 'Cambodia', group: 'r' }, { name: 'Ceylon', group: 'r' }, { name: 'China', group: 'c' }, { name: 'Egypt', group: 'r' },
@@ -626,7 +626,7 @@ window.BEHISTORICAL_TEACHING = {
       },
       notes: {
         minutes: 1,
-        keys: ['29 governments', 'Six tied to the West by treaty', 'Two communist: China, North Vietnam', 'Gold Coast: still a colony, soon Ghana', 'Never call the rest neutral'],
+        keys: ['29 governments', 'Six in the best-known Western pacts', 'Two communist: China, North Vietnam', 'Gold Coast: still a colony, soon Ghana', 'Never call the rest neutral'],
         land: [
           'Treaties by April 1955: Turkey in NATO; Iraq and Turkey in the Baghdad Pact; Pakistan, Thailand and the Philippines in SEATO; Japan with the United States. China had a treaty with the Soviet Union.',
           'The green group had ties too. Several had bases, bilateral defense agreements or aid from one side, and Libya and Jordan each had a treaty with Britain. The blue group is only the best-known Western pacts.',
@@ -741,17 +741,17 @@ window.BEHISTORICAL_TEACHING = {
       title: 'What did they push against, and what did they want instead?',
       template: {
         voices: [
-          { name: 'Political', label: 'Pushed against', priority: 'Rule from outside, and a world cut into two camps', responseLabel: 'Wanted instead', response: 'New states that decide for themselves' },
-          { name: 'Economic', label: 'Pushed against', priority: 'Economies run for someone else', responseLabel: 'Wanted instead', response: 'Trade with one another, and help from both sides' },
-          { name: 'Social', label: 'Pushed against', priority: 'A world ranked by race', responseLabel: 'Wanted instead', response: '"... the equality of all races ..."' }
+          { name: 'Political', label: 'Pushed against', priority: 'Rule from outside, and a world cut into two camps', responseLabel: 'Wanted instead', response: 'Clue: the letter from Belgrade' },
+          { name: 'Economic', label: 'Pushed against', priority: 'Economies run for someone else', responseLabel: 'Wanted instead', response: 'Clue: what they promised one another' },
+          { name: 'Social', label: 'Pushed against', priority: 'A world ranked by race', responseLabel: 'Wanted instead', response: 'Clue: the Social line at Bandung' }
         ]
       },
       notes: {
         minutes: 2,
-        keys: ['KC-6.2.V.B, word by word', 'Economic, political, social orders', 'Opposed AND promoted', 'Checkpoint 2 needs both halves', 'Cover the right side; let pairs fill it'],
+        keys: ['KC-6.2.V.B, word by word', 'Economic, political, social orders', 'Opposed AND promoted', 'Checkpoint 2 needs both halves', 'Pairs fill the right side from the clues'],
         land: [
           'The Key Concept has two verbs: opposed, and promoted alternatives. Students usually give the first half and stop.',
-          'Cover the right-hand column. Pairs say what goes there, with something from Bandung, New York or Belgrade.',
+          'The right-hand column holds clues, not answers, because Checkpoint 2 asks for this. Pairs say what goes there. Listen for: new states that decide for themselves; trade with one another, and help from both sides; the equality of all races.',
           'Sukarno at Bandung named "economic control" as one form of colonialism in "modern dress."',
           'How new governments ran their economies at home is Topic 8.6.'
         ],
@@ -802,7 +802,7 @@ window.BEHISTORICAL_TEACHING = {
           { name: 'Culture is a weapon', text: 'Radio, balloons, a kitchen' },
           { name: 'New states are pressed', text: 'Two strangers at the door' }
         ],
-        path: { label: 'A third answer', text: '"We choose for ourselves." **Bandung, 1955. Belgrade, 1961.** Sukarno, Nkrumah.' }
+        path: { label: 'A third answer', text: 'We will decide for ourselves. **Bandung, 1955. Belgrade, 1961.** Sukarno, Nkrumah.' }
       },
       notes: {
         minutes: 4,
@@ -811,7 +811,7 @@ window.BEHISTORICAL_TEACHING = {
           'This is the slide the lesson drives toward. Give students a minute to study it, then hide it and have pairs draw it from memory.',
           'One partner tells it from left to right: "Three things brought it on ..." The other partner follows the green path: who would not choose, and what did they want instead?',
           'Correct the myths here. Was it only about weapons? There are none on the board. Was everyone at Bandung neutral? No.',
-          'The words "We choose for ourselves" are our summary, not a quotation.'
+          'The words "We will decide for ourselves" are our summary, so they carry no quotation marks on the slide.'
         ],
         ask: 'Start at any effect on the right. Which cause on the left would you trace it back to?',
         listenFor: 'A link with a because in it. Take it aloud, not as a finished paragraph.'
@@ -843,7 +843,7 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       phase: 'close', kind: 'frame-subtitle', kc: LO,
-      title: '"We will decide that for ourselves."',
+      title: 'Their answer: we will decide for ourselves.',
       subtitle: 'Next, Topic 8.3: each superpower wanted friends, and each wanted to be safe. What did they build to get both?',
       notes: {
         minutes: 2,

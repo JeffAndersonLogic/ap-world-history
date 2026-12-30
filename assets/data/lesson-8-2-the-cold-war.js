@@ -191,7 +191,7 @@ window.BEHISTORICAL_LESSON = {
         title: "VI. The People Nobody Asked",
         bullets: [
           "In **April 1955** leaders from **29 governments** of Asia and Africa met at **Bandung**, Indonesia. Neither superpower was invited. President **Sukarno** told them that \"our peoples have been the voiceless ones in the world.\"",
-          "They did not all think alike. Six of the 29, such as Turkey and Pakistan, had security treaties with Western powers. China and North Vietnam had communist governments. Others wanted no part of either side.",
+          "They did not all think alike. Several of the 29, such as Turkey and Pakistan, had security treaties with Western powers. China and North Vietnam had communist governments. Others wanted no part of either side.",
           "But together they declared that \"**colonialism** in all its manifestations is an evil,\" which means in every form it takes. They called for an end to racial discrimination. They promised to share experts and to trade more with one another."
         ],
         image: {

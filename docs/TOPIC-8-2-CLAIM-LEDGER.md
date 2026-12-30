@@ -32,7 +32,7 @@ NARROWED, REMOVED or NEEDS JEFF.
 | 24 | A Soviet exhibition was held in New York in 1959 | All | Nixon in the kitchen transcript: "You had a very nice house in your exhibition in New York" | VERIFIED |
 | 25 | The two photographs of 24 July 1959 show the leaders at a microphone and in front of the television equipment, not in the kitchen | Reading, deck, lecture, Evidence | Library of Congress and National Archives pictures, read by eye: a curtain, a microphone, a camera. Every caption says so | VERIFIED |
 | 26 | Khrushchev: "in another 7 years we will be on the same level as America"; "Who can produce the most goods for the people, that system is better and it will win"; "unequal ground"; Nixon: "any steel worker could buy this house"; Khrushchev: "We build firmly. We build for our children and grandchildren." | Deep reading | Teaching American History transcript. The kitchen lines are from the *New York Times* part | VERIFIED |
-| 27 | Many Soviet families shared an apartment and kitchen in 1959; many Black American families were refused new houses because of race | Deep reading | Communal apartments: Colgate University, *Communal Living in Russia*; no share is given, so the page says "many". US housing: standard history (Levittown, redlining) | NARROWED |
+| 27 | Many Soviet families shared an apartment and kitchen in 1959; many Black American families were refused new houses because of race | Deep reading | Communal apartments: Colgate University, *Communal Living in Russia*; no share is given, so the page says "many". US housing: University of Southern California, *Housing Inequality in America* (Levittown refused Black buyers; federal mortgage insurance went mainly to white buyers) | NARROWED |
 | 28 | Vyshinsky, United Nations, 18 September 1947: "the implementation of the Marshall Plan will mean placing European countries under the economic and political control of the United States"; "this plan is an attempt to split Europe into two camps" | Deck, Evidence, deep reading, room | Text at UC San Diego and at Fordham Sourcebooks, matched word for word | VERIFIED |
 | 29 | Marshall, Harvard, 5 June 1947: "directed not against any country or doctrine but against hunger, poverty, desperation, and chaos" and the next sentence | Deck, Evidence, deep reading | George C. Marshall Foundation text, matched word for word | VERIFIED |
 | 30 | Czechoslovakia's cabinet accepted the Paris invitation without a vote against on 4 July 1947; ministers met Stalin on 9 July; the cabinet reversed on 10 July | Deep reading | Record of the talk of 9 July (Wilson Center Digital Archive); UK government history blog (accepted, "did not attend because of Soviet pressure"); Bohemia-Online document study. Acceptance is dated 4 or 7 July in different accounts; the unanimous cabinet vote is 4 July | VERIFIED |
@@ -55,7 +55,22 @@ NARROWED, REMOVED or NEEDS JEFF.
 | 47 | "Cockpit" speech, Accra, April 1960, after the French test of 13 February 1960 in the Sahara | Evidence, Checkpoint 2 | *Liberation* (May 1960) text, reprinted | VERIFIED |
 | 48 | Belgrade photograph: leaders of the conference, September 1961 | Deck, Evidence | Museum of Yugoslavia record on Commons. Sirimavo Bandaranaike is the woman in it; elected prime minister of Ceylon in July 1960 | VERIFIED |
 | 49 | Kennedy met Nkrumah on 8 March 1961, and Sukarno and Keita on 12 September 1961 | Deck, lecture | Kennedy Library record numbers and dates on Commons | VERIFIED |
-| 50 | Tito's Yugoslavia, communist, was thrown out of Moscow's group in 1948 | Deck | US Office of the Historian; standard chronology | VERIFIED |
-| 51 | Nkrumah's government jailed opponents without trial (law of 1958) | Deck, deep reading | Preventive Detention Act, 1958; standard history | VERIFIED |
+| 50 | Tito's Yugoslavia, communist, was thrown out of Moscow's group in 1948 | Deck | Cominform resolution of 28 June 1948, at Fordham Sourcebooks; *Seventeen Moments in Soviet History* | VERIFIED |
+| 51 | Nkrumah's government jailed opponents without trial (law of 1958) | Deck, deep reading | Preventive Detention Act, July 1958: up to five years without trial, later extended (African Union museum blog; GlobalSecurity, from the Library of Congress study) | VERIFIED |
 | 52 | Portraits: Churchill by Karsh, Ottawa, December 1941; Stalin, 1942 | Deck, lecture | Commons and holder records; captions give the dates and say that they were allies then | VERIFIED |
 | 53 | Map: the 29 governments, shaded on modern outlines | Map | List of participants in the final communiqué; notes explain two Vietnams, North Yemen and the Gold Coast | VERIFIED |
+| 54 | The World Bank was an international bank in which the United States had the largest say | Evidence | Congressional Research Service, IF11361: the United States "has always had" the largest share of the bank's money, and votes follow shares | VERIFIED |
+
+## Review findings
+
+### Pass 1, page truth and readability (7 findings, all supported)
+
+| # | Finding | Disposition |
+|---|---|---|
+| 1.1 | Slide 20 counted six governments with Western treaties, but Libya and Jordan also had one with Britain | Fixed. The label names the pacts (NATO, SEATO, the Baghdad Pact, or a treaty with the United States); the rest "had ties to one side too"; lecture card VI and the myth fix say "several" |
+| 1.2 | "We will decide that for ourselves" and "We choose for ourselves" were our words inside quotation marks, in two wordings | Fixed. One wording, "we will decide for ourselves", with no quotation marks |
+| 1.3 | Slide 25 projected a finished answer to Checkpoint 2, paragraph 2 | Fixed. The right-hand column now holds clues; the answers are in the teacher notes |
+| 1.4 | Slide 14 headed our summary words "Washington calls it" and "Moscow calls it" | Fixed: "How Washington saw it", "How Moscow saw it" |
+| 1.5 | Two picture descriptions named things that are not there (Truman, Nkrumah) | Fixed after looking at both pictures |
+| 1.6 | Slide 17 cut the jets out of the drawing | Fixed. The jets moved into view and are lighter |
+| 1.7 | The stamp prompt put the doves over the globe | Fixed in the prompt and the description |

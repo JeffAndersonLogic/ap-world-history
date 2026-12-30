@@ -262,7 +262,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         ],
         "visual": {
           "url": "../assets/images/commons/special-message-to-congress-on-greece-and-turkey-the-truman-doctrine-8c41d7.jpg",
-          "alt": "A black-and-white photograph of Harry Truman reading a speech behind a row of microphones, with two men seated behind him",
+          "alt": "A black-and-white photograph of Harry Truman reading a speech behind a row of microphones",
           "credit": "Washington, 12 March 1947 · Harry S. Truman Library · Public domain",
           "position": "50% 50%"
         }
@@ -337,10 +337,10 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kc": "KC-6.2.IV.C.ii",
       "template": {
         "left": {
-          "name": "Washington calls it"
+          "name": "How Washington saw it"
         },
         "right": {
-          "name": "Moscow calls it"
+          "name": "How Moscow saw it"
         },
         "middle": "The move",
         "moves": [
@@ -522,7 +522,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "id": "w",
             "tone": "blue",
             "mark": "W",
-            "label": "had a **security treaty** with Western powers"
+            "label": "were in **NATO, SEATO or the Baghdad Pact**, or had a security treaty with the United States"
           },
           {
             "id": "c",
@@ -533,7 +533,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "id": "r",
             "tone": "green",
-            "label": "the rest: some leaned one way, some wanted **no part** of either side"
+            "label": "the rest: some had ties to one side too, some wanted **no part** of either"
           }
         ],
         "names": [
@@ -807,21 +807,21 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "label": "Pushed against",
             "priority": "Rule from outside, and a world cut into two camps",
             "responseLabel": "Wanted instead",
-            "response": "New states that decide for themselves"
+            "response": "Clue: the letter from Belgrade"
           },
           {
             "name": "Economic",
             "label": "Pushed against",
             "priority": "Economies run for someone else",
             "responseLabel": "Wanted instead",
-            "response": "Trade with one another, and help from both sides"
+            "response": "Clue: what they promised one another"
           },
           {
             "name": "Social",
             "label": "Pushed against",
             "priority": "A world ranked by race",
             "responseLabel": "Wanted instead",
-            "response": "\"... the equality of all races ...\""
+            "response": "Clue: the Social line at Bandung"
           }
         ]
       }
@@ -850,7 +850,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         ],
         "visual": {
           "url": "../assets/images/commons/president-john-f-kennedy-meets-with-the-president-of-the-republic-of-g-2bbd33.jpg",
-          "alt": "A black-and-white photograph of John F. Kennedy and Kwame Nkrumah standing together at microphones outdoors",
+          "alt": "A black-and-white photograph of John F. Kennedy and Kwame Nkrumah standing side by side indoors, under the seal of the President of the United States, with microphones in front of Kennedy",
           "credit": "Washington, 8 March 1961 · Abbie Rowe, White House · Public domain",
           "position": "50% 28%"
         }
@@ -906,7 +906,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         ],
         "path": {
           "label": "A third answer",
-          "text": "\"We choose for ourselves.\" **Bandung, 1955. Belgrade, 1961.** Sukarno, Nkrumah."
+          "text": "We will decide for ourselves. **Bandung, 1955. Belgrade, 1961.** Sukarno, Nkrumah."
         }
       }
     },
@@ -941,7 +941,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
     {
       "kind": "frame-subtitle",
       "eyebrow": "",
-      "title": "\"We will decide that for ourselves.\"",
+      "title": "Their answer: we will decide for ourselves.",
       "subtitle": "Next, Topic 8.3: each superpower wanted friends, and each wanted to be safe. What did they build to get both?",
       "kc": "Unit 8: Learning Objective B",
       "template": {
