@@ -471,6 +471,15 @@ const DECKS = [
     backUrl: 'lesson-8-1-cold-war-stage.html#lecture'
   },
   {
+    key: '8.2',
+    sources: [
+      'teacher/data/topic-8-2-teaching-base.js',
+      'teacher/data/topic-8-2-presentation-assets.js'
+    ],
+    student: 'assets/data/presentations/topic-8-2-student.js',
+    backUrl: 'lesson-8-2-the-cold-war.html#lecture'
+  },
+  {
     // Combined lesson: Topics 7.1 and 7.2 (docs/claude/combined-lessons.md).
     key: '7.12',
     sources: [
@@ -730,7 +739,8 @@ function buildDeck(deck) {
     '7.5': topic31Slides,
     '7.8': topic31Slides,
     '7.9': topic31Slides,
-    '8.1': topic31Slides
+    '8.1': topic31Slides,
+    '8.2': topic31Slides
   };
   return {
     meta: {

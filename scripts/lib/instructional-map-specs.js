@@ -1928,6 +1928,39 @@ module.exports = [
     note: 'BeHistorical instructional map, drawn from modern outlines, not the borders of the time. Not every colony or new state is shaded. Independent in Africa in 1950: Ethiopia, Liberia, Egypt, and South Africa (under white minority rule).'
   },
   {
+    // Topic 8.2 (2026-12-30): the two superpowers, the 29 governments at
+    // Bandung (Final Communique, 24 April 1955) and the places in the story.
+    id: 'topic-8-2',
+    code: 'Topic 8.2',
+    title: 'Who Was in the Room at Bandung?',
+    subtitle: 'Two superpowers, and 29 governments that met without them, April 1955',
+    outlines: 'countries',
+    highlights: [
+      { zone: [-98, 47, 23, 4], countries: ['United States of America'], label: 'UNITED STATES', tone: 'gold' },
+      { zone: [90, 62, 40, 4], countries: ['Russia', 'Estonia', 'Latvia', 'Lithuania', 'Belarus', 'Ukraine', 'Moldova', 'Georgia', 'Armenia', 'Azerbaijan', 'Kazakhstan', 'Uzbekistan', 'Turkmenistan', 'Kyrgyzstan', 'Tajikistan'], label: 'SOVIET UNION', tone: 'bronze' },
+      { zone: [104, 35, 12, 8], countries: ['China'], label: 'CHINA', tone: 'sage' },
+      { zone: [79, 22, 9, 14], countries: ['India'], label: 'INDIA', tone: 'sage' },
+      { zone: [115, -4.9, 19, 6], countries: ['Indonesia'], eastLimit: 130, label: 'INDONESIA', labelSide: 'bottom', tone: 'sage' },
+      { zone: [138, 37, 5, 5], countries: ['Japan'], label: 'JAPAN', labelSide: 'right', tone: 'sage' },
+      { zone: [122.5, 12, 4, 7], countries: ['Philippines'], label: 'PHILIPPINES', labelSide: 'right', tone: 'sage' },
+      { zone: [30, 27, 5, 4], countries: ['Egypt', 'Sudan', 'S. Sudan', 'Libya', 'Ethiopia', 'Eritrea', 'Liberia', 'Ghana', 'Turkey', 'Syria', 'Lebanon', 'Jordan', 'Iraq', 'Iran', 'Saudi Arabia', 'Yemen', 'Afghanistan', 'Pakistan', 'Bangladesh', 'Nepal', 'Sri Lanka', 'Myanmar', 'Thailand', 'Laos', 'Cambodia', 'Vietnam'], label: '', tone: 'sage' }
+    ],
+    points: [
+      { at: [107.6, -6.9], label: 'Bandung', note: 'April 1955', side: 'left' },
+      { at: [20.5, 44.8], label: 'Belgrade', note: 'September 1961', side: 'left' },
+      { at: [37.6, 55.8], label: 'Moscow', note: 'the kitchen, July 1959', side: 'right' },
+      { at: [13.4, 52.5], label: 'Berlin', note: 'two German states, 1949', side: 'left' },
+      { at: [-74, 40.7], label: 'New York', note: 'United Nations, 1960', side: 'right' },
+      { at: [-0.2, 5.6], label: 'Accra', note: 'Gold Coast, later Ghana', side: 'left' }
+    ],
+    legend: [
+      { kind: 'area', tone: 'gold', text: 'The United States' },
+      { kind: 'area', tone: 'bronze', text: 'The Soviet Union' },
+      { kind: 'area', tone: 'sage', text: 'Sent a government to Bandung in 1955' }
+    ],
+    note: 'BeHistorical instructional map, drawn from modern outlines, not the borders of 1955. Vietnam sent two governments, North and South. Yemen means North Yemen; the south was under British rule. The Gold Coast was still a British colony.'
+  },
+  {
     id: 'topic-8-5',
     code: 'Topic 8.5',
     title: 'Decolonization, 1945-1975',

@@ -1902,6 +1902,73 @@ function marginCodes(s){
   return board('margin-codes','dark',pad(noteHead(s,t.penKey?note(t.penKey):'Write the <mark>letter</mark> in your margin')+`<div class="bht-mg-key">${key}</div>`+grow(`<div class="bht-mg${R.length>6?' many':''}${r.cls}"${r.data}>${rows}</div>`)+foot(s.footer),'tight'));
 }
 
+/* ── round 22: an argument with a third side (Topic 8.2, 2026-12-30) ─────────
+   Six shapes for a contest of ideas and the people who would not line up.
+   Color carries the same meaning in all six: blue for one side, red for the
+   other, green for the answer that is neither. A word always says it too. */
+
+/* Rival offers: two sides answer the same question, each as an offer with its
+   promise, how it works, and the small print the offer leaves out. */
+function rivalOffers(s){
+  const t=s.template||{};
+  const card=(x,c)=>{const o=x||{};
+    return `<div class="bht-ro-card ${c}"><div class="top"><span>${esc(o.tag||'')}</span><b>${esc(o.name)}</b></div><div class="pr"><em>${esc(t.promiseLabel||'The promise')}</em><p>${rich(o.promise)}</p></div><ul>${arr(o.how).slice(0,4).map(h=>`<li>${rich(h)}</li>`).join('')}</ul><div class="fine"><em>${esc(t.fineLabel||'The small print')}</em><p>${rich(o.fine)}</p></div></div>`;};
+  const q=t.question?`<div class="bht-ro-q"><p>${rich(t.question)}</p></div>`:'';
+  return board('rival-offers','dark',pad(head(s)+q+grow(`<div class="bht-ro">${card(t.left,'l')}${card(t.right,'r')}</div>`)+foot(s.footer),'tight'));
+}
+
+/* Mirror moves: the same event in the middle, what one side called it on the
+   left and what the other side called it on the right. Up to three moves. */
+function mirrorMoves(s){
+  const t=s.template||{},R=arr(t.moves).slice(0,3);
+  const hd=`<div class="bht-mm-row hd"><b class="l">${esc((t.left||{}).name)}</b><b class="m">${esc(t.middle||'The move')}</b><b class="r">${esc((t.right||{}).name)}</b></div>`;
+  const rows=R.map(x=>`<div class="bht-mm-row"><div class="see l">${x.leftWord?`<span>${esc(x.leftWord)}</span>`:''}<p>${rich(x.left)}</p></div><div class="mv"><em>${esc(x.date)}</em><p>${rich(x.move)}</p></div><div class="see r">${x.rightWord?`<span>${esc(x.rightWord)}</span>`:''}<p>${rich(x.right)}</p></div></div>`).join('');
+  return board('mirror-moves','dark',pad(head(s)+grow(`<div class="bht-mm">${hd}${rows}</div>`)+foot(s.footer),'tight'));
+}
+
+/* Two captions: one real picture, shown whole, and two writers' words about
+   it. A caption prints in quotation marks only when quoted is true; otherwise
+   it says Summarized. For teaching that a caption is a source too. */
+function twoCaptions(s){
+  const t=s.template||{},C=arr(t.captions).slice(0,2);
+  const card=(c,i)=>`<div class="bht-tc-card ${i?'r':'l'}"><span>${esc(c.who)}</span><p>${c.quoted?'&#8220;':''}${rich(c.text)}${c.quoted?'&#8221;':''}</p>${c.quoted?'':'<em>Summarized</em>'}${c.note?`<small>${rich(c.note)}</small>`:''}</div>`;
+  return board('two-captions','dark',pad(head(s)+grow(`<div class="bht-tc"><div class="bht-tc-pic" style="aspect-ratio:${Math.max(.4,num(t.ratio,1.5))}">${pic(t.visual,{fit:'contain',placeholder:'Add the real picture'})}${tag(t.visual,(t.visual||{}).tagPos||'tl')}</div><div class="bht-tc-cards">${C.map(card).join('')}${t.question?`<p class="ask">${rich(t.question)}</p>`:''}</div></div>`)+foot(s.footer),'tight'));
+}
+
+/* Roll call: everyone who was in the room, as desk cards in alphabetical
+   order, colored by group, so the class sees how mixed the room was. Up to
+   thirty names; groups carry a tone (blue, red, green, gold, plain) and a
+   mark, so color is never the only cue. */
+function rollCall(s){
+  const t=s.template||{},G=arr(t.groups).slice(0,4),N=arr(t.names).slice(0,30),by={};
+  G.forEach(g=>{by[String(g.id)]=g;});
+  const mark=g=>g&&g.mark?`<i>${esc(g.mark)}</i>`:'';
+  const cells=N.map(n=>{const g=by[String(n.group)]||{};return `<div class="c ${esc(g.tone||'plain')}">${mark(g)}<b>${esc(n.name)}</b></div>`;}).join('');
+  const key=G.map(g=>`<div class="k ${esc(g.tone||'plain')}"><em>${N.filter(n=>String(n.group)===String(g.id)).length}</em><p>${mark(g)}${rich(g.label)}</p></div>`).join('');
+  return board('roll-call','dark',pad(head(s)+grow(`<div class="bht-rcl"><div class="bht-rcl-g">${cells}</div><div class="bht-rcl-k">${key}</div></div>`)+foot(s.footer),'tight'));
+}
+
+/* A third answer: someone divides the world in two, and the people left out
+   stand in the middle, larger than either side. */
+function thirdAnswer(s){
+  const t=s.template||{},C=t.center||{};
+  const side=(x,c)=>{const o=x||{};return `<div class="bht-ta-side ${c}"><span>${esc(o.tag)}</span><b>${esc(o.name)}</b>${o.text?`<p>${rich(o.text)}</p>`:''}</div>`;};
+  return board('third-answer','dark',pad(head(s)+grow(`<div class="bht-ta">${side(t.left,'l')}<div class="bht-ta-mid">${C.quote?`<p class="q">&#8220;${rich(C.quote)}&#8221;</p>`:''}<b>${esc(C.number)}</b>${C.unit?`<span>${esc(C.unit)}</span>`:''}${C.text?`<p>${rich(C.text)}</p>`:''}</div>${side(t.right,'r')}</div>${t.source?`<p class="bht-ta-src">${rich(t.source)}</p>`:''}`)+foot(s.footer),'tight'));
+}
+
+/* The fault line: up to three causes on the left, two sides split by a crack in
+   the middle, up to four effects on the right, and a path that goes round the
+   crack for those who refused both sides. For the retelling slide of a
+   conflict that split a world and met a third answer. */
+function faultLine(s){
+  const t=s.template||{},A=arr(t.causes).slice(0,3),E=arr(t.effects).slice(0,4),L=t.left||{},R=t.right||{},P=t.path||{};
+  const col=(h,X,c)=>`<div class="bht-fl2-col ${c}"><span class="h">${esc(h)}</span>${X.map(x=>`<div class="it"><b>${esc(x.name)}</b>${x.text?`<p>${rich(x.text)}</p>`:''}</div>`).join('')}</div>`;
+  const crack=`<svg viewBox="0 0 60 300" preserveAspectRatio="none" aria-hidden="true"><polyline points="34,0 20,42 40,84 16,130 42,172 18,216 38,258 26,300"></polyline></svg>`;
+  const camp=(x,c)=>`<div class="camp ${c}"><b>${esc(x.name)}</b><p>${rich(x.text)}</p></div>`;
+  return board('fault-line','dark',pad(head(s)+grow(`<div class="bht-fl2">${col(t.causesLabel||'Causes',A,'cs')}<i class="ar"></i><div class="bht-fl2-mid"><span class="h">${esc(t.middleLabel||'The struggle')}</span><div class="bd">${camp(L,'l')}${crack}${camp(R,'r')}</div>${t.both?`<p class="both">${rich(t.both)}</p>`:''}</div><i class="ar"></i>${col(t.effectsLabel||'Effects',E,'ef')}</div><div class="bht-fl2-path"><b>${esc(P.label)}</b><p>${rich(P.text)}</p><i></i></div>`)+foot(s.footer),'tight'));
+}
+
+
 const KINDS={
   'focus-lens':focusLens,'causal-fork':causalFork,'convergence':convergence,
   'perspective-bands':perspectiveBands,'scale-ladder':scaleLadder,
@@ -1966,7 +2033,9 @@ const KINDS={
   /* round 20 */
   'no-mans-land':noMansLand,'state-levers':stateLevers,'evidence-xray':evidenceXray,
   'asked-promised':askedPromised,'rewired':rewired,
-  /* round 21 */
+  /* round 22, then round 21 */
+  'rival-offers':rivalOffers,'mirror-moves':mirrorMoves,'two-captions':twoCaptions,
+  'roll-call':rollCall,'third-answer':thirdAnswer,'fault-line':faultLine,
   'boil-down':boilDown,'notebook-page':notebookPage,'growing-chart':growingChart,
   'sketch-steps':sketchSteps,'margin-codes':marginCodes
 };
@@ -4084,6 +4153,115 @@ a.bht-lp-mod:hover,a.bht-lp-mod:focus-visible{background:rgba(201,164,106,.16);o
 .bht-mg-row p.why{font-size:16u;color:#d8ccb8;font-style:italic}
 .bht-mg-row p.why b{font-style:normal}
 .bht-mg.steps .st:not(.on) .ans{visibility:hidden}
+/* round 22: an argument with a third side */
+.bht-rival-offers .bht-h,.bht-mirror-moves .bht-h,.bht-two-captions .bht-h,.bht-roll-call .bht-h,.bht-third-answer .bht-h,.bht-fault-line .bht-h{font-size:34u;max-width:none}
+.bht-ro-q{align-self:center;border-top:1.5u solid #c9a46a;border-bottom:1.5u solid #c9a46a;padding:7u 26u}
+.bht-ro-q p{font:700 22u/1.3 'Libre Baskerville',Georgia,serif;color:#fffdf7;text-align:center}
+.bht-ro{display:grid;grid-template-columns:1fr 1fr;gap:26u;align-items:stretch}
+.bht-ro-card{display:flex;flex-direction:column;gap:10u;background:#1a1d1f;border-radius:10u;border-top:7u solid #8fc0e6;padding:14u 22u 0;overflow:hidden}
+.bht-ro-card.r{border-top-color:#f29c86}
+.bht-ro-card .top{display:flex;flex-direction:column;gap:2u}
+.bht-ro-card .top span{font:800 13u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#8fc0e6}
+.bht-ro-card.r .top span{color:#f4ab98}
+.bht-ro-card .top b{font:800 29u/1.12 'Cinzel',Georgia,serif;color:#fffdf7}
+.bht-ro-card em{font:800 12.5u/1.2 'Montserrat',Helvetica,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#c9a46a}
+.bht-ro-card .pr p{font:700 21u/1.34 'Libre Baskerville',Georgia,serif;color:#fffdf7;margin-top:3u}
+.bht-ro-card ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6u;flex:1 1 auto}
+.bht-ro-card li{position:relative;padding-left:18u;font-size:17.5u;line-height:1.36;color:#e6dccb}
+.bht-ro-card li:before{content:'';position:absolute;left:0;top:9u;width:8u;height:8u;border-radius:50%;background:#8fc0e6}
+.bht-ro-card.r li:before{background:#f29c86}
+.bht-ro-card .fine{margin:4u -22u 0;padding:11u 22u 13u;background:#f3ead8;border-top:3u dashed #101213}
+.bht-ro-card .fine em{color:#6b3e1f}
+.bht-ro-card .fine p{font:400 16.5u/1.38 'Libre Baskerville',Georgia,serif;color:#1f1a14;margin-top:3u}
+.bht-ro-card .fine p b{color:#1f1a14}
+
+.bht-mm{display:flex;flex-direction:column;gap:12u}
+.bht-mm-row{display:grid;grid-template-columns:1fr 1.02fr 1fr;gap:12u;align-items:stretch}
+.bht-mm-row.hd b{font:800 21u/1.2 'Cinzel',Georgia,serif;text-align:center;padding-bottom:4u;border-bottom:4u solid #c9a46a;color:#fffdf7}
+.bht-mm-row.hd b.l{border-color:#8fc0e6}
+.bht-mm-row.hd b.r{border-color:#f29c86}
+.bht-mm .mv{position:relative;background:#f3ead8;border-radius:8u;padding:12u 18u;display:flex;flex-direction:column;justify-content:center;gap:3u;text-align:center}
+.bht-mm .mv:before,.bht-mm .mv:after{content:'';position:absolute;top:50%;margin-top:-10u;border:10u solid transparent}
+.bht-mm .mv:before{left:-19u;border-right-color:#f3ead8}
+.bht-mm .mv:after{right:-19u;border-left-color:#f3ead8}
+.bht-mm .mv em{font:800 13u/1.2 'Montserrat',Helvetica,sans-serif;font-style:normal;letter-spacing:.1em;text-transform:uppercase;color:#6b3e1f}
+.bht-mm .mv p{font:700 18.5u/1.34 'Libre Baskerville',Georgia,serif;color:#1f1a14}
+.bht-mm .mv p b{color:#1f1a14}
+.bht-mm .see{background:#17222b;border-radius:8u;padding:12u 26u 13u 20u;display:flex;flex-direction:column;justify-content:center;gap:5u;min-height:112u}
+.bht-mm .see.r{background:#2b1a17;padding:12u 18u 13u 28u}
+.bht-mm .see span{font:800 20u/1.15 'Montserrat',Helvetica,sans-serif;letter-spacing:.03em;color:#8fc0e6}
+.bht-mm .see.r span{color:#f4ab98}
+.bht-mm .see p{font-size:17u;line-height:1.38;color:#f0e7d8}
+
+.bht-tc{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:26u;align-items:center}
+.bht-tc-pic{position:relative;overflow:hidden;background:#030404;border:1.5u solid #59605f;border-radius:6u;width:100%}
+.bht-tc-cards{display:flex;flex-direction:column;gap:13u}
+.bht-tc-card{background:#17222b;border-left:6u solid #8fc0e6;border-radius:0 8u 8u 0;padding:12u 18u 13u}
+.bht-tc-card.r{background:#2b1a17;border-left-color:#f29c86}
+.bht-tc-card span{font:800 13.5u/1.25 'Montserrat',Helvetica,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#8fc0e6}
+.bht-tc-card.r span{color:#f4ab98}
+.bht-tc-card p{font:400 18.5u/1.4 'Libre Baskerville',Georgia,serif;color:#fffdf7;margin-top:5u}
+.bht-tc-card em{font:700 12u/1 'Montserrat',Helvetica,sans-serif;font-style:normal;color:#aeb6b8}
+.bht-tc-card small{display:block;margin-top:6u;font:600 14u/1.35 'Montserrat',Helvetica,sans-serif;color:#d2c6b2}
+.bht-tc .ask{font:italic 19u/1.38 'Libre Baskerville',Georgia,serif;color:#fffdf7;border-top:1.5u solid #c9a46a;padding-top:10u}
+.bht-tc .ask b{color:#c9a46a}
+
+.bht-rcl{display:flex;flex-direction:column;gap:14u}
+.bht-rcl-g{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:9u}
+.bht-rcl-g .c{position:relative;display:flex;align-items:center;justify-content:center;gap:7u;min-height:56u;background:#23282a;border-radius:6u 6u 2u 2u;border-bottom:6u solid #aeb6b8;padding:6u 8u;text-align:center}
+.bht-rcl-g .c b{font:700 16.5u/1.18 'Montserrat',Helvetica,sans-serif;color:#fffdf7}
+.bht-rcl i{flex:none;font:900 13u/1 'Montserrat',Helvetica,sans-serif;font-style:normal;color:#101213;background:#aeb6b8;border-radius:3u;padding:3u 5u}
+.bht-rcl-g .c.blue{background:#1b3345;border-bottom-color:#8fc0e6}
+.bht-rcl-g .c.red{background:#45201a;border-bottom-color:#f29c86}
+.bht-rcl-g .c.green{background:#22331f;border-bottom-color:#b4ceac}
+.bht-rcl-g .c.gold{background:#33291a;border-bottom-color:#c9a46a}
+.bht-rcl .blue i{background:#8fc0e6}.bht-rcl .red i{background:#f29c86}.bht-rcl .green i{background:#b4ceac}.bht-rcl .gold i{background:#c9a46a}
+.bht-rcl-k{display:flex;gap:16u;align-items:stretch}
+.bht-rcl-k .k{flex:1 1 0;display:flex;align-items:center;gap:13u;border-left:5u solid #aeb6b8;padding:4u 0 4u 13u}
+.bht-rcl-k .k.blue{border-color:#8fc0e6}.bht-rcl-k .k.red{border-color:#f29c86}.bht-rcl-k .k.green{border-color:#b4ceac}.bht-rcl-k .k.gold{border-color:#c9a46a}
+.bht-rcl-k em{font:800 34u/1 'Cinzel',Georgia,serif;font-style:normal;color:#fffdf7}
+.bht-rcl-k p{font-size:16.5u;line-height:1.36;color:#e6dccb}
+.bht-rcl-k p i{margin-right:7u}
+
+.bht-ta{display:grid;grid-template-columns:250u minmax(0,1fr) 250u;gap:24u;align-items:center}
+.bht-ta-side{display:flex;flex-direction:column;justify-content:center;gap:8u;min-height:250u;background:#17222b;border:2u solid #8fc0e6;border-radius:120u 120u 6u 6u;padding:44u 22u 22u;text-align:center}
+.bht-ta-side.r{background:#2b1a17;border-color:#f29c86}
+.bht-ta-side span{font:800 13u/1.25 'Montserrat',Helvetica,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#8fc0e6}
+.bht-ta-side.r span{color:#f4ab98}
+.bht-ta-side b{font:800 22u/1.2 'Cinzel',Georgia,serif;color:#fffdf7}
+.bht-ta-side p{font-size:15.5u;line-height:1.38;color:#d8ccb8}
+.bht-ta-mid{display:flex;flex-direction:column;justify-content:center;gap:10u;min-height:370u;background:#22331f;border:3u solid #b4ceac;border-radius:200u 200u 8u 8u;padding:54u 40u 26u;text-align:center}
+.bht-ta-mid .q{font:italic 24u/1.36 'Libre Baskerville',Georgia,serif;color:#fffdf7}
+.bht-ta-mid b{font:800 54u/1.02 'Cinzel',Georgia,serif;color:#cfe4c8}
+.bht-ta-mid span{font:800 17u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#cfe4c8}
+.bht-ta-mid>p:last-child:not(.q){font-size:19u;line-height:1.4;color:#f0e7d8}
+.bht-ta-mid p b{font:inherit;font-weight:700;color:#fffdf7}
+.bht-ta-src{font:600 13.5u/1.35 'Montserrat',Helvetica,sans-serif;color:#aeb6b8;text-align:center;margin-top:38u}
+
+.bht-fl2{display:grid;grid-template-columns:262u 26u minmax(0,1fr) 26u 330u;gap:10u;align-items:center}
+.bht-fl2 .h{display:block;font:800 13.5u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#c9a46a}
+.bht-fl2-col{display:flex;flex-direction:column;gap:9u}
+.bht-fl2-col .it{background:#1a1d1f;border-left:5u solid #c9a46a;border-radius:0 7u 7u 0;padding:9u 14u 10u}
+.bht-fl2-col.ef .it{padding:7u 14u 8u}
+.bht-fl2-col .it b{font:800 19u/1.15 'Cinzel',Georgia,serif;color:#fffdf7}
+.bht-fl2-col.ef .it b{font-size:17u}
+.bht-fl2-col .it p{font-size:15.5u;line-height:1.33;color:#e6dccb;margin-top:2u}
+.bht-fl2>.ar{position:relative;height:4u;background:#c9a46a}
+.bht-fl2>.ar:after{content:'';position:absolute;right:-8u;top:-8u;border-top:10u solid transparent;border-bottom:10u solid transparent;border-left:14u solid #c9a46a}
+.bht-fl2-mid{display:flex;flex-direction:column;gap:9u;text-align:center;padding:0 4u 0 8u}
+.bht-fl2-mid .bd{position:relative;display:grid;grid-template-columns:1fr 1fr;min-height:226u}
+.bht-fl2-mid .camp{display:flex;flex-direction:column;justify-content:center;gap:7u;padding:14u 30u 14u 14u;background:#1b3345;border-radius:8u 0 0 8u}
+.bht-fl2-mid .camp.r{background:#45201a;border-radius:0 8u 8u 0;padding:14u 14u 14u 30u}
+.bht-fl2-mid .camp b{font:800 19u/1.15 'Cinzel',Georgia,serif;color:#fffdf7}
+.bht-fl2-mid .camp p{font-size:15.5u;line-height:1.36;color:#f0e7d8}
+.bht-fl2-mid svg{position:absolute;left:50%;top:0;width:44u;height:100%;margin-left:-22u;z-index:1}
+.bht-fl2-mid polyline{fill:none;stroke:#101213;stroke-width:13;stroke-linejoin:miter}
+.bht-fl2-mid .both{font:700 16.5u/1.35 'Libre Baskerville',Georgia,serif;color:#fffdf7}
+.bht-fl2-path{position:relative;margin:16u 40u 0 100u;border:3u dashed #b4ceac;border-top:0;border-radius:0 0 46u 46u;padding:9u 54u 13u;display:flex;align-items:center;gap:20u;background:#22331f}
+.bht-fl2-path b{flex:none;max-width:250u;font:800 20u/1.15 'Cinzel',Georgia,serif;color:#cfe4c8}
+.bht-fl2-path p{font-size:17u;line-height:1.36;color:#f0e7d8}
+.bht-fl2-path p b{font:inherit;font-weight:700;color:#fffdf7}
+.bht-fl2-path i{position:absolute;right:-11u;top:-13u;border-left:10u solid transparent;border-right:10u solid transparent;border-bottom:15u solid #b4ceac}
 `.replace(/(-?)(\d+(?:\.\d+)?)u\b/g,'calc($1$2*var(--u))')
  /* The sign goes inside calc(): -7u used to become -calc(7*var(--u)), which
     is invalid CSS, so the browser dropped the whole declaration. That is how
