@@ -216,7 +216,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "visual": {
             "url": "../assets/images/commons/jstalin-secretary-general-cccp-1942-4a754d.jpg",
             "alt": "A black-and-white portrait of Joseph Stalin in profile, facing right, with a thick mustache and a plain buttoned coat",
-            "credit": "1942 · Photographer not recorded · Public domain",
+            "credit": "About 1942 · Library of Congress · Public domain",
             "position": "50% 42%"
           }
         },
@@ -321,7 +321,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "attribution": {
           "author": "Andrei Zhdanov",
           "work": "Report to communist parties",
-          "year": "22 September 1947"
+          "year": "September 1947"
         },
         "situation": "Truman has asked Congress for money against communism. The **Marshall Plan** is on offer in Europe.",
         "audience": "**Communist parties** from nine countries, meeting in Poland.",
@@ -443,7 +443,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "Below",
-            "text": "Governments in Eastern Europe send up **jets** to shoot them down."
+            "text": "**Czechoslovakia** sends up **jets** to shoot them down."
           },
           {
             "label": "Also",
@@ -731,7 +731,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "x": 0.29,
             "y": 0.34,
             "label": "Bandaranaike, Ceylon",
-            "text": "The world's first elected woman prime minister."
+            "text": "The world's first woman prime minister."
           },
           {
             "x": 0.28,

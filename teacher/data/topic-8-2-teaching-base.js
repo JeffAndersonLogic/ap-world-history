@@ -383,7 +383,7 @@ window.BEHISTORICAL_TEACHING = {
           'Stalin\'s sentence, as the New York Times printed it: "... what can be surprising in the fact that the Soviet Union, in a desire to ensure its security for the future, tries to achieve that these countries should have governments whose relations to the Soviet Union are loyal?"',
           '"Control" is our one-word summary of Churchill. "Security" is Stalin\'s own word.',
           'About 27 million Soviet people had died. Stalin gave a much lower number at the time. Between 1945 and 1948 communists took control of one Eastern European country after another.',
-          'The portraits are older than the argument: Churchill in 1941, Stalin in 1942.'
+          'The portraits are older than the argument: Churchill in 1941, Stalin in about 1942.'
         ],
         ask: 'Can both men be telling the truth about what they see?',
         listenFor: 'Yes, in part. The fear was real, and so was the loss of freedom. That is why this is hard.'
@@ -443,7 +443,7 @@ window.BEHISTORICAL_TEACHING = {
       footer: 'Now you try it. In the **Skill Builder** the source is Truman.',
       template: {
         quote: '... two major camps: the imperialist and anti-democratic camp, on the one hand, and the anti-imperialist and democratic camp, on the other.',
-        attribution: { author: 'Andrei Zhdanov', work: 'Report to communist parties', year: '22 September 1947' },
+        attribution: { author: 'Andrei Zhdanov', work: 'Report to communist parties', year: 'September 1947' },
         situation: 'Truman has asked Congress for money against communism. The **Marshall Plan** is on offer in Europe.',
         audience: '**Communist parties** from nine countries, meeting in Poland.',
         purpose: 'To line those parties up behind Moscow and **against** American aid.',
@@ -543,7 +543,7 @@ window.BEHISTORICAL_TEACHING = {
         steps: [
           { label: '1951 to 56', text: 'An American-backed group sends up **hundreds of thousands** of balloons from West Germany.' },
           { label: 'Cargo', key: true, text: 'Millions of leaflets, and copies of **Animal Farm**.' },
-          { label: 'Below', text: 'Governments in Eastern Europe send up **jets** to shoot them down.' },
+          { label: 'Below', text: '**Czechoslovakia** sends up **jets** to shoot them down.' },
           { label: 'Also', text: 'Radio, music, exhibitions. The **kitchen** in Moscow was part of this too.' }
         ]
       },
@@ -692,7 +692,7 @@ window.BEHISTORICAL_TEACHING = {
         imageWidth: .5, ratio: 1.343,
         pins: [
           { x: .568, y: .1, label: 'Tito, Yugoslavia', text: 'The host. A communist, but not Moscow\'s.' },
-          { x: .29, y: .34, label: 'Bandaranaike, Ceylon', text: 'The world\'s first elected woman prime minister.' },
+          { x: .29, y: .34, label: 'Bandaranaike, Ceylon', text: 'The world\'s first woman prime minister.' },
           { x: .28, y: .585, label: 'Nkrumah, Ghana', text: 'His country has been free for four years.' },
           { x: .845, y: .6, label: 'Nehru, India', text: 'He leads the largest country here.' },
           { x: .138, y: .82, label: 'Sukarno, Indonesia', text: 'The host at Bandung.' }

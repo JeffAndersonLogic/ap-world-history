@@ -151,8 +151,8 @@ window.BEHISTORICAL_LESSON = {
           "Each side saw its own moves as defense and the other side's as attack. Historians still argue about which side did more to turn allies into enemies."
         ],
         image: {
-          title: "Joseph Stalin, 1942",
-          caption: "Joseph Stalin, leader of the Soviet Union until he died in 1953. A portrait from 1942, when he and Churchill were allies. The photographer is not recorded. Public domain.",
+          title: "Joseph Stalin, about 1942",
+          caption: "Joseph Stalin, leader of the Soviet Union until he died in 1953. A portrait from about 1942. The Library of Congress, which keeps it, is not sure of the year. The photographer is not recorded. Public domain.",
           url: "../assets/images/commons/jstalin-secretary-general-cccp-1942-4a754d.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:JStalin_Secretary_general_CCCP_1942.jpg"
         }

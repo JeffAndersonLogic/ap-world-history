@@ -15,7 +15,7 @@ NARROWED, REMOVED or NEEDS JEFF.
 | 7 | Stalin's reply, *Pravda*, 14 March 1946 (nine days later): "what can be surprising in the fact that the Soviet Union, in a desire to ensure its security for the future, tries to achieve that these countries should have governments whose relations to the Soviet Union are loyal?" | All | *New York Times*, 14 March 1946, p. 4, at Fordham Sourcebooks. He gave 7 million dead, far below the number accepted now, so pages use the modern figure in their own voice | VERIFIED |
 | 8 | Truman, 12 March 1947: the quotations; $400 million; Greece fought communist rebels, Turkey was under Soviet pressure | All | Avalon Project text; National Archives, Milestone Documents. The old page said both countries faced communist insurgencies; only Greece did | VERIFIED |
 | 9 | Marshall Plan: offered June 1947, about $13 billion over four years; the Soviet Union refused and kept Eastern European governments out | All | National Archives: "Over the next four years, Congress appropriated $13.3 billion"; US Office of the Historian, Marshall Plan | VERIFIED |
-| 10 | Zhdanov, 22 September 1947: "two major camps: the imperialist and anti-democratic camp, on the one hand, and the anti-imperialist and democratic camp, on the other" | All | *Seventeen Moments in Soviet History* (Michigan State) text; Cominform meeting of nine parties in Poland | VERIFIED |
+| 10 | Zhdanov, September 1947: "two major camps: the imperialist and anti-democratic camp, on the one hand, and the anti-imperialist and democratic camp, on the other" | All | *Seventeen Moments in Soviet History* (Michigan State) text; Cominform meeting of nine parties in Poland | VERIFIED |
 | 11 | Germany became two states in 1949 | All | US Office of the Historian, Berlin Airlift; standard dates (May and October 1949) | VERIFIED |
 | 12 | 1951 to 1956: hundreds of thousands of balloons carried about 300 million leaflets, posters and books, *Animal Farm* among them, from West Germany to Czechoslovakia, Hungary and Poland; the governments tried to shoot them down | All | Radio Free Europe/Radio Liberty (590,415 balloons; 301,636,883 items; reprints of *Animal Farm*; guns and MiG jets); Hoover Institution (jets hit three). A second count gives 350,000 balloons, so pages say "hundreds of thousands" | NARROWED |
 | 13 | US government brief, December 1952: discrimination "furnishes grist for the Communist propaganda mills" | All | Text of the brief for the United States as amicus curiae, *Brown* (San Diego State University copy); dated 3 December 1952 by the Civil Rights Litigation Clearinghouse | VERIFIED |
@@ -57,7 +57,7 @@ NARROWED, REMOVED or NEEDS JEFF.
 | 49 | Kennedy met Nkrumah on 8 March 1961, and Sukarno and Keita on 12 September 1961 | Deck, lecture | Kennedy Library record numbers and dates on Commons | VERIFIED |
 | 50 | Tito's Yugoslavia, communist, was thrown out of Moscow's group in 1948 | Deck | Cominform resolution of 28 June 1948, at Fordham Sourcebooks; *Seventeen Moments in Soviet History* | VERIFIED |
 | 51 | Nkrumah's government jailed opponents without trial (law of 1958) | Deck, deep reading | Preventive Detention Act, July 1958: up to five years without trial, later extended (African Union museum blog; GlobalSecurity, from the Library of Congress study) | VERIFIED |
-| 52 | Portraits: Churchill by Karsh, Ottawa, December 1941; Stalin, 1942 | Deck, lecture | Commons and holder records; captions give the dates and say that they were allies then | VERIFIED |
+| 52 | Portraits: Churchill by Karsh, Ottawa, December 1941; Stalin, about 1942 (Library of Congress: "1942?") | Deck, lecture | Commons and holder records; captions give the dates | VERIFIED |
 | 53 | Map: the 29 governments, shaded on modern outlines | Map | List of participants in the final communiqué; notes explain two Vietnams, North Yemen and the Gold Coast | VERIFIED |
 | 54 | The World Bank was an international bank in which the United States had the largest say | Evidence | Congressional Research Service, IF11361: the United States "has always had" the largest share of the bank's money, and votes follow shares | VERIFIED |
 
@@ -74,3 +74,15 @@ NARROWED, REMOVED or NEEDS JEFF.
 | 1.5 | Two picture descriptions named things that are not there (Truman, Nkrumah) | Fixed after looking at both pictures |
 | 1.6 | Slide 17 cut the jets out of the drawing | Fixed. The jets moved into view and are lighter |
 | 1.7 | The stamp prompt put the doves over the globe | Fixed in the prompt and the description |
+
+### Pass 1, history (6 findings, all supported; two suggestions also taken)
+
+| # | Finding | Disposition |
+|---|---|---|
+| 1.8 | Count of Western treaties (same as 1.1); UK treaty series opened for Libya (1953) and Jordan (1948, ended 1957) | Fixed with 1.1 |
+| 1.9 | Deep reading: the open speeches were "easy to agree with". Jack, pp. 12 to 14, shows the Cold War quarrel in the open speeches | Fixed after rereading Jack |
+| 1.10 | "The jets hit only three" is about one four-day launch in 1953 (Hoover); only Czechoslovakia is named as sending jets | Fixed in BeSurreal and on slide 17 |
+| 1.11 | Stalin portrait: the Library of Congress writes "1942?" | Fixed: "about 1942", holder named, "allies" line dropped |
+| 1.12 | Zhdanov's report: the meeting opened on 22 September; the minutes put the report on 25 September | Fixed: "September 1947" |
+| 1.13 | "It also has a consequence" made July 1947 the cause of February 1948 | Fixed: "Seven months later" |
+| 1.14 | Suggestions: Bandaranaike "first woman prime minister"; the mill "never got past the plans" | Taken; both are narrower |
