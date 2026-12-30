@@ -482,7 +482,12 @@ const approvedUnit7Rewrite = !fromDisk && fs.existsSync(unit7SourcePath)
 // 2026-12-30: moved after ChatGPT's outside review (22 findings, all fixed) and one fresh
 // reviewer's pass over the corrected passages (docs/TOPIC-8-1-CLAIM-LEDGER.md), under the same
 // standing rule. Against 4ee41f61 only the 8.1 entry changed.
-const APPROVED_UNIT8_REWRITE_BLOB = '65ff2aeb314653f76d832729f354143a5d905d2f';
+// 2026-12-30, later: Topic 8.2's story-first rewrite, written from the CED
+// (scripts/lib/ced-source/unit-8.js, p. 145) and docs/TOPIC-8-2-STORY-DRAFT.md, then corrected
+// through three independent review passes and one targeted fourth history pass (docs/TOPIC-8-2-
+// CLAIM-LEDGER.md, "Review findings"); approved under Jeff's standing rule of 2026-10-12, the
+// loop stopping at its safety valve. Against 8b2c03c6 only the 8.2 entry changed.
+const APPROVED_UNIT8_REWRITE_BLOB = 'dad94b0426807eb66ed3b2bcb89d0d55c3e36a08';
 const unit8SourcePath = path.join(ROOT, 'scripts', 'lib', 'reading-content', 'unit-8.js');
 const approvedUnit8Rewrite = !fromDisk && fs.existsSync(unit8SourcePath)
   && gitBlobSha(fs.readFileSync(unit8SourcePath, 'utf8')) === APPROVED_UNIT8_REWRITE_BLOB;
@@ -746,6 +751,10 @@ for (const topic of allTopics()) {
   }
   if (approvedUnit8Rewrite && topic.topicKey === '8.1') {
     if (all.length) accepted.add('Topic 8.1 (2026-12-29, after three review passes and a targeted fourth) First & 10 story-first rewrite approved under the standing rule; guarded by the exact authored Unit 8 source Git blob hash.');
+    continue;
+  }
+  if (approvedUnit8Rewrite && topic.topicKey === '8.2') {
+    if (all.length) accepted.add('Topic 8.2 (2026-12-30, after three review passes and a targeted fourth) First & 10 story-first rewrite approved under the standing rule; guarded by the exact authored Unit 8 source Git blob hash.');
     continue;
   }
   const diffs = [];

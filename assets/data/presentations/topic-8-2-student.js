@@ -789,7 +789,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         ],
         "visual": {
           "url": "../assets/images/commons/jfkwhp-kn-c18768-82ffb5.jpg",
-          "alt": "A color photograph of Dean Rusk, Sukarno in uniform and black cap, and John F. Kennedy walking side by side on a lawn, with another man mostly hidden behind Kennedy",
+          "alt": "A color photograph of five men walking across a lawn: Dean Rusk, a few steps behind; a man in a cap, partly hidden by Sukarno; Sukarno in uniform and black cap; John F. Kennedy; and Modibo Keita, mostly hidden behind Kennedy",
           "credit": "Washington, 12 September 1961 · Cecil Stoughton, White House · Public domain",
           "position": "8% 40%"
         }

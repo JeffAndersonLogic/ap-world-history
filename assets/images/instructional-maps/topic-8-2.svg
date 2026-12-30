@@ -89,9 +89,10 @@
     <circle class="city" cx="471.1" cy="273.9" r="10"/>
     <text class="place halo" x="491.1" y="305.9" text-anchor="start">New York</text>
     <text class="placenote halo" x="491.1" y="327.9" text-anchor="start">United Nations, 1960</text>
+    <line class="leader" x1="799.1" y1="468.9" x2="799.1" y2="517.3"/>
     <circle class="city" cx="799.1" cy="468.9" r="10"/>
-    <text class="place halo" x="779.1" y="464.9" text-anchor="end">Accra</text>
-    <text class="placenote halo" x="779.1" y="486.9" text-anchor="end">Gold Coast, later Ghana</text>
+    <text class="place halo" x="804.4" y="533.3" text-anchor="end">Accra</text>
+    <text class="placenote halo" x="804.4" y="555.3" text-anchor="end">Gold Coast, later Ghana</text>
   </g>
 
   <g id="titleband">

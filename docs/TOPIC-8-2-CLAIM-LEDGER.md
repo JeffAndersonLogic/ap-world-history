@@ -129,3 +129,13 @@ NARROWED, REMOVED or NEEDS JEFF.
 
 Passes 1 to 3 found 13, 13 and 7 supported defects. The fourth, targeted pass is a fresh history reviewer on the
 surfaces where pass 3 found defects: the Evidence Lab and the rest of the lesson page, the deck, the map and BeInTheRoom.
+
+### Pass 4, targeted history (2 findings, both supported)
+
+| # | Finding | Disposition |
+|---|---|---|
+| 4.1 | Map: the Accra label covered Liberia, one of the governments at Bandung | Fixed. The label sits in the sea with a line to its dot |
+| 4.2 | Slide 24 description left out a man and put Rusk beside the others | Fixed from the Kennedy Library's list |
+
+The pass found nothing wrong in dates, quotations, captions, credits or historical claims. The loop stops here, at its
+safety valve. Supported findings by pass: 13, 13, 7, 2.

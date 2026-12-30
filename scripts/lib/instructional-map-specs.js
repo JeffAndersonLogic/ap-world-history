@@ -1951,7 +1951,7 @@ module.exports = [
       { at: [37.6, 55.8], label: 'Moscow', note: 'the kitchen, July 1959', side: 'right' },
       { at: [13.4, 52.5], label: 'Berlin', note: 'two German states, 1949', side: 'left' },
       { at: [-74, 40.7], label: 'New York', note: 'United Nations, 1960', side: 'right' },
-      { at: [-0.2, 5.6], label: 'Accra', note: 'Gold Coast, later Ghana', side: 'left' }
+      { at: [-0.2, 5.6], label: 'Accra', note: 'Gold Coast, later Ghana', side: 'left', labelAt: [1, -6] }
     ],
     legend: [
       { kind: 'area', tone: 'gold', text: 'The United States' },
