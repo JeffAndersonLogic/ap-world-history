@@ -784,7 +784,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "name": "Soviet Union",
           "sent": [
             {
-              "text": "**Weapons** and loans"
+              "text": "**Weapons** and loans",
+              "label": "Often through others"
             }
           ],
           "others": "**Cuba** sent military advisers and teachers."

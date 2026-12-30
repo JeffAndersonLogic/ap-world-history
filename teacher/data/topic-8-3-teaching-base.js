@@ -365,7 +365,7 @@ window.BEHISTORICAL_TEACHING = {
       },
       notes: {
         minutes: 4,
-        keys: ['Same request, two different powers', 'Hungary: 1 November; tanks 4 November', 'France: letter, March 1966', 'Not exact twins: say why', 'Leave the reason to students'],
+        keys: ['Two members say no, two answers', 'Hungary: 1 November; tanks 4 November', 'France: letter, March 1966', 'Not exact twins: say why', 'Leave the reason to students'],
         land: [
           'The words beside "It said" are our summary, so they carry no quotation marks.',
           'De Gaulle to President Johnson, 7 March 1966: "France proposes to recover the entire exercise of her sovereignty over her territory, presently impaired by the permanent presence of allied military elements ..." Sovereignty means the power to rule your own country.',
@@ -542,7 +542,7 @@ window.BEHISTORICAL_TEACHING = {
         keys: ['Same shape, new war', 'CIA: the American spy agency', 'South Africa on one side', 'Castro decided for himself', 'The war outlived the Cold War'],
         land: [
           'Middle first again. Have students read the two sides before the edges.',
-          'Castro decided on 4 November 1975 to send soldiers, and he told Moscow afterward. At its height in 1976 the Cuban force was about 36,000.',
+          'Castro decided on 4 November 1975 to send soldiers, and he told Moscow afterward. By the spring of 1976 there were about 36,000 Cubans in Angola, and by 1988 about 50,000.',
           'Many African governments were shocked that South Africa was fighting there, and that helped the MPLA win friends.',
           'American help stopped after 1975 and began again in the 1980s. The war ended in 2002, long after the Cold War.'
         ],
@@ -603,7 +603,7 @@ window.BEHISTORICAL_TEACHING = {
       title: 'Congress says no. The White House finds a way around.',
       template: {
         left: { name: 'United States', sent: [{ text: '**Money, weapons and training** for the Contras', secret: true, label: 'Secret at first' }, { text: '**Mines** in the harbors, 1984', secret: true }], others: 'October 1984: **Congress** cuts off the money. The White House keeps supplies going.' },
-        right: { name: 'Soviet Union', sent: [{ text: '**Weapons** and loans' }], others: '**Cuba** sent military advisers and teachers.' },
+        right: { name: 'Soviet Union', sent: [{ text: '**Weapons** and loans', label: 'Often through others' }], others: '**Cuba** sent military advisers and teachers.' },
         war: { kind: 'A war within one state', place: 'Nicaragua', dates: '1981 to 1990',
           a: { name: 'Contras', wants: 'Want the Sandinistas out of power' },
           b: { name: 'Sandinistas', wants: 'Want to keep their revolution' },
@@ -614,6 +614,7 @@ window.BEHISTORICAL_TEACHING = {
         keys: ['Check the predictions', 'Mines: early 1984', 'Congress: no, October 1984', 'Secret supplies: known in 1986', '1990: the Sandinistas lose an election'],
         land: [
           'The help to the Contras began as a secret. It was in the newspapers before long, but the government did not say all that it was doing.',
+          'The Soviet Union signed a military aid treaty with Nicaragua in 1981 and kept the details secret. Most of the early weapons came through Cuba, Bulgaria and other allies. The Americans watched them arrive.',
           'After Congress cut off the money, people in the White House kept the Contras supplied, partly with money from secretly selling weapons to Iran. The news came out in November 1986.',
           'In October 1986 Congress voted for $100 million in new help, so the "no" did not last.',
           'In 1990 the Sandinistas lost an election and gave up power, and the Contras put down their guns.'

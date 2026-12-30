@@ -95,13 +95,13 @@ NARROWED, REMOVED or NEEDS JEFF.
 | 1.17 | "Without asking Moscow first" hides that Moscow had already declined | Fixed on every surface. "Without telling Moscow first" |
 | 1.18 | Only the nuclear powers that signed in 1968 made the promise | Fixed |
 | 1.19 | BeSurreal, same as 1.1 | Fixed |
-| 1.20 | Room: "hired fighters" and "ten days ago" had no source | Fixed. Removed; the MPLA's public accusation of about two weeks before is used |
+| 1.20 | Room: "hired fighters" and "ten days ago" had no source | Fixed. Removed. The card now says only that the MPLA says so |
 | 1.21 | Room: "Moscow has said" was a policy, not a statement to Luanda | Fixed. "Moscow has not sent soldiers of its own" |
 | 1.22 | Stalin's telegram was in code, not marked secret | Fixed |
 | 1.23 | American tanks were at the crossing before 27 October | Fixed |
 | 1.24 | "Nobody died in that street": a border guard was shot there in 1974 | Fixed. "When the tanks met" |
 | 1.25 | Angola picture: one crewman, not "soldiers", and Commons gives 1976 | Fixed. The date is given as the Commons page's |
-| 1.26 | 36,000 Cubans "by early 1976" | Fixed. "At its height in 1976" |
+| 1.26 | 36,000 Cubans "by early 1976" | Fixed; see also 2.10 |
 | 1.27 | The Berlin dot covered East Germany | Fixed. A smaller dot |
 | 1.28 | The stamp's alt text misquoted it | Fixed |
 
@@ -117,5 +117,14 @@ NARROWED, REMOVED or NEEDS JEFF.
 | 2.6 | Slide 20 called the Contra money secret for the whole war | Fixed. "Secret at first" |
 | 2.7 | Three deep-reading hooks pointed at lessons not yet taught, or at an optional page as if everyone had read it | Fixed |
 | 2.8 | East Germany was hard to find on the map | Fixed. The line between the two German states is drawn, and Berlin's label moved off it |
+
+### Pass 2, history (3 findings, all supported; one unsourced line softened)
+
+| # | Finding | Disposition |
+|---|---|---|
+| 2.9 | Slide 20 showed Soviet arms to Nicaragua as "in the open" beside American secrecy | Fixed. "Often through others"; the notes give the 1981 treaty with secret details (Vickers, CIA *Studies in Intelligence*) |
+| 2.10 | Slide 17 notes read as if 36,000 was the peak of the whole war | Fixed. About 36,000 in spring 1976, about 50,000 by 1988 |
+| 2.11 | Slide 10 key line "Same request" contradicted "Not exact twins" | Fixed. "Two members say no, two answers" |
+| 2.12 | Room: "for about two weeks" had no source the reviewer could find | Softened to "The MPLA says that the South African army is leading it" |
 
 The pass 1 history reviewer could not open Nagy's full letter. Its words "new Soviet military units entered Hungary" were read by the builder in the published text.
