@@ -430,8 +430,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "year": 1962,
             "value": 3346,
             "label": "1962: 3,346",
-            "dx": 12,
-            "dy": 22,
+            "dx": 38,
+            "dy": 7,
             "anchor": "start"
           },
           {
