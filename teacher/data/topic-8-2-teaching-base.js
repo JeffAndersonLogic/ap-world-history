@@ -53,7 +53,7 @@ window.BEHISTORICAL_TEACHING = {
     must: [
       'Teach both answers fairly: what each side promised, and what each promise left out.',
       'Three causes work together: power, ideas, fear. The ideas were older than 1945. The power was new.',
-      'In 1947 both sides drew the same map: two camps, and everybody has to be in one.',
+      'In 1947 both sides cut the world in two. Truman said nearly every nation must choose; Zhdanov said that countries far from Europe already leaned his way.',
       'Effects happen to someone. Every effect on a slide has a place and people in it.',
       'The Non-Aligned Movement is half of this topic. Say what people opposed and what they wanted instead.'
     ],
@@ -277,7 +277,7 @@ window.BEHISTORICAL_TEACHING = {
         steps: [
           { label: 'Khrushchev, at the camera', key: true, text: '"You are an advocate of capitalism, I am an advocate of communism! So let\'s compete!"' },
           { label: 'Nixon, in the kitchen', text: '"It is like those of our houses in California."' },
-          { label: 'Khrushchev', text: '"We have such things."' }
+          { label: 'Khrushchev, shown a washing machine', text: '"We have such things."' }
         ]
       },
       notes: {
@@ -354,7 +354,7 @@ window.BEHISTORICAL_TEACHING = {
         minutes: 2,
         keys: ['1917: the ideas already clash', '1945: the balance of power shifts', 'Fear turns moves into threats', 'Causes work together', 'Do not write the paragraph for them'],
         land: [
-          'The two countries had disagreed since the Russian Revolution of 1917. What was new after 1945 was the power. That is the shift from Topic 8.1.',
+          'The United States had been at odds with Russia\'s communists since they took power in the revolution of 1917. What was new after 1945 was the power. That is the shift from Topic 8.1.',
           'Let pairs remove one cause and argue about what is left. There is no single right answer.',
           'Checkpoint 1 asks students to join a power cause and an ideas cause. Discuss it here, but do not write the finished paragraph on the board.'
         ],
@@ -377,7 +377,7 @@ window.BEHISTORICAL_TEACHING = {
       },
       notes: {
         minutes: 3,
-        keys: ['5 March, Missouri; 14 March, Pravda', 'Communists take power, 1945 to 1948', 'Unfair elections, arrests, pressure', 'Germany invaded twice in thirty years', 'Both men are pointing at facts'],
+        keys: ['5 March, Missouri; 14 March, Pravda', 'Communists take power, 1945 to 1948', 'Unfair elections, arrests, pressure', 'German invasions in both world wars', 'Both men are pointing at facts'],
         land: [
           'Churchill was no longer prime minister. He spoke in Fulton, Missouri, on 5 March 1946, with President Truman in the audience. Stalin answered in the newspaper Pravda, printed on 14 March.',
           'Stalin\'s sentence, as the New York Times printed it: "... what can be surprising in the fact that the Soviet Union, in a desire to ensure its security for the future, tries to achieve that these countries should have governments whose relations to the Soviet Union are loyal?"',
@@ -391,12 +391,12 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       phase: 'truman', kind: 'scene-case', eyebrow: 'IV · 1947: Choose a Side · Washington', kc: RIVALS,
-      title: 'March 1947: Truman tells the world to choose.',
+      title: 'March 1947: "... nearly every nation must choose ..."',
       template: {
         steps: [
           { label: 'He asks for', text: '**$400 million** for Greece, fighting communist rebels, and Turkey, under Soviet pressure.' },
           { label: 'He says', key: true, text: '"At the present moment in world history nearly every nation must choose between alternative ways of life."' },
-          { label: 'It becomes', text: '**Containment**: keep communism from spreading.' }
+          { label: 'The plan', text: '**Containment**: keep communism from spreading.' }
         ]
       },
       notes: {
@@ -428,7 +428,7 @@ window.BEHISTORICAL_TEACHING = {
         minutes: 2,
         keys: ['About $13 billion over four years', 'Food, machines, rebuilt factories', 'Also: keep hungry countries from communism', 'The Soviets were invited, and refused', 'Who steers this windmill?'],
         land: [
-          'Offered by Secretary of State George Marshall in June 1947. Congress gave about $13 billion over the next four years.',
+          'Offered by Secretary of State George Marshall in June 1947. Beginning in 1948, Congress gave about $13 billion over four years.',
           'The poster is from 1950. E. Spreckmeester made it for the American office that ran the plan.',
           'The plan did real good and it had a purpose. Truman had said, "The seeds of totalitarian regimes are nurtured by misery and want." Students should be able to say both.',
           'That sentence is from his March speech.'
@@ -466,7 +466,7 @@ window.BEHISTORICAL_TEACHING = {
     {
       phase: 'names', kind: 'mirror-moves', eyebrow: 'IV · 1947: Choose a Side · One Move, Two Names', kc: RIVALS,
       title: 'Each side calls its own move defense.',
-      footer: 'They disagree about who is **good**. They agree that there are **two sides**, and everyone must choose.',
+      footer: 'They disagree about who is **good**. But both of them cut the world into **two sides**.',
       template: {
         left: { name: 'How Washington saw it' }, right: { name: 'How Moscow saw it' }, middle: 'The move',
         moves: [
@@ -484,7 +484,7 @@ window.BEHISTORICAL_TEACHING = {
           'The footer is the hinge of the lesson. The next sections ask what happens to people who are told that there are only two sides.'
         ],
         ask: 'What do Truman and Zhdanov agree about?',
-        listenFor: 'That the world is divided in two, and that everybody belongs to one side or the other.'
+        listenFor: 'That the world is divided in two.'
       }
     },
     {
@@ -524,10 +524,10 @@ window.BEHISTORICAL_TEACHING = {
       },
       notes: {
         minutes: 2,
-        keys: ['A real picture, West Berlin, February 1952', 'The Hotel Kempinski going up', 'Sign: thank the Marshall Plan', 'Caption: hotels, not homes', 'A caption is a source too'],
+        keys: ['A real picture, sent out February 1952', 'The Hotel Kempinski going up', 'Sign: thank the Marshall Plan', 'Caption: hotels, not homes', 'A caption is a source too'],
         land: [
           'The left-hand board reads, in German, that work in the Berlin emergency program is being carried out with Marshall Plan help. Part of it is cut off by the edge of the picture.',
-          'The caption was written by Zentralbild, the picture agency of East Germany, and dated 5 February 1952. It also says that for West Berlin\'s government "preparations for the American war" come first. The huts are Nissen huts, metal shelters where people who had lost their homes were living.',
+          'The caption was written by Zentralbild, the picture agency of East Germany. The date on it, 5 February 1952, is the day the picture was issued. The photographer is not recorded. It also says that for West Berlin\'s government "preparations for the American war" come first. The huts are Nissen huts, metal shelters where people who had lost their homes were living.',
           'The German Federal Archives, which keep the picture, warn that old captions like this one may be wrong or biased.',
           'This is the same skill as on Zhdanov\'s slide, with a picture.'
         ],
@@ -552,7 +552,7 @@ window.BEHISTORICAL_TEACHING = {
         keys: ['Free Europe Committee and its radio', 'Czechoslovakia, Hungary, Poland', 'Animal Farm: a story against Stalin\'s rule', 'Both sides did this', 'A Soviet exhibition went to New York'],
         land: [
           'The picture is a drawing made for this course, not a photograph.',
-          'The group was the Free Europe Committee, which also ran Radio Free Europe. It was presented as a private group, but the CIA was paying for it. Its own later count is about 590,000 balloons carrying about 300 million items. Another count is lower, so the slide says hundreds of thousands.',
+          'The group was the Free Europe Committee, which also ran Radio Free Europe. It was presented as a private group, but the CIA was paying for it. One detailed later study counts about 590,000 balloons carrying about 300 million items. Another count is lower, so the slide says hundreds of thousands.',
           'Animal Farm, by the British writer George Orwell, is about farm animals whose revolution ends with new masters. Readers in Eastern Europe knew what it meant.',
           'Soviet culture traveled too: ballet, books, films, and an exhibition in New York in 1959.'
         ],
@@ -626,7 +626,7 @@ window.BEHISTORICAL_TEACHING = {
       },
       notes: {
         minutes: 1,
-        keys: ['29 governments', 'Six in the best-known Western pacts', 'Two communist: China, North Vietnam', 'Gold Coast: still a colony, soon Ghana', 'Never call the rest neutral'],
+        keys: ['29 governments', 'Six in the best-known Western pacts', 'Two communist: China, North Vietnam', 'Gold Coast: still a colony, soon Ghana', 'Do not call the whole group neutral'],
         land: [
           'Treaties by April 1955: Turkey in NATO; Iraq and Turkey in the Baghdad Pact; Pakistan, Thailand and the Philippines in SEATO; Japan with the United States. China had a treaty with the Soviet Union.',
           'The green group had ties too. Several had bases, bilateral defense agreements or aid from one side, and Libya and Jordan each had a treaty with Britain. The blue group is only the best-known Western pacts.',
@@ -700,11 +700,11 @@ window.BEHISTORICAL_TEACHING = {
       },
       notes: {
         minutes: 2,
-        keys: ['September 1961, 25 countries', '24 portraits; Congo is missing', 'Cuba is here, close to Moscow', 'A movement, with leaders and a job', 'Non-aligned is not neutral or silent'],
+        keys: ['September 1961, 25 countries', '24 portraits; Congo is missing', 'Cuba is here, close to Moscow', 'A movement, with leaders and a job', 'Non-aligned is not silent'],
         land: [
-          'A printed card from the conference. The names are in Serbo-Croatian: Gana is Ghana, Cejlon is Ceylon, Indija is India.',
+          'A printed sheet. The seal in the middle says Belgrade Conference, September 1961. Who made it is not recorded. The names are in Serbo-Croatian: Gana is Ghana, Cejlon is Ceylon, Indija is India.',
           'It has 24 portraits. Twenty-five countries took part; the Congo is the one without a picture.',
-          'Yugoslavia was communist, but in 1948 Stalin\'s group of parties had expelled it. Cuba was there too, although it was already moving close to the Soviet Union. Members leaned different ways.',
+          'Yugoslavia was communist, but in 1948 Stalin\'s group of parties had expelled it. Cuba was there too, although it was already moving close to the Soviet Union. Members leaned different ways. If a student says "neutral": Nkrumah\'s own phrase was "positive neutrality," which meant acting for peace, not staying out of everything.',
           'Sirimavo Bandaranaike became prime minister of Ceylon in July 1960.'
         ],
         ask: 'Why would a communist leader like Tito want to join?',
@@ -712,25 +712,25 @@ window.BEHISTORICAL_TEACHING = {
       }
     },
     {
-      phase: 'envoys', kind: 'story-scene', eyebrow: 'VII · A Third Answer · A Letter to Both Sides', kc: THIRD,
+      phase: 'envoys', kind: 'story-scene', eyebrow: 'VII · A Third Answer · A Letter to Each Side', kc: THIRD,
       title: 'Non-aligned did not mean silent.',
       template: {
         side: 'left',
         caption: 'Washington, 12 September 1961: Sukarno walks with President Kennedy. Modibo Keita of Mali is hidden behind Kennedy.',
         steps: [
-          { label: 'The letter', text: 'The leaders at Belgrade write to **both** superpowers.' },
-          { label: 'It asks', key: true, text: 'Please **talk** to each other.' },
+          { label: 'Two letters', text: 'The leaders at Belgrade write to **both** superpowers.' },
+          { label: 'They ask', key: true, text: 'Please **talk** to each other.' },
           { label: 'To Washington', text: 'Sukarno, and President **Keita** of Mali.' },
           { label: 'To Moscow', text: 'Nehru of India, and **Nkrumah** of Ghana.' }
         ]
       },
       notes: {
         minutes: 1,
-        keys: ['One letter, two capitals', 'They ask for talks, not favors', 'Fear of war, September 1961', 'Small states speak to giants'],
+        keys: ['Two letters, one appeal', 'They ask for talks, not favors', 'Fear of war, September 1961', 'Small states speak to giants'],
         land: [
           'A real photograph by Cecil Stoughton, on the lawn of the White House. Left to right: Secretary of State Dean Rusk, a man who is not named, Sukarno, Kennedy, and Keita, mostly hidden.',
           'The summer of 1961 was tense: a wall had just gone up in Berlin. The wars and the weapons are Topic 8.3.',
-          'The superpowers did not do what the letter asked right away. The point is who was now asking.'
+          'The superpowers did not do what the letters asked right away. The point is who was now asking.'
         ],
         ask: 'Six years earlier Sukarno called his people voiceless. What has changed?',
         listenFor: 'They speak to both superpowers, and are let in at the front door.'
@@ -796,7 +796,7 @@ window.BEHISTORICAL_TEACHING = {
         middleLabel: '1947: choose a side',
         left: { name: 'United States', text: '"free peoples"' },
         right: { name: 'Soviet Union', text: 'the "democratic camp"' },
-        both: 'Two camps. Everyone must choose.',
+        both: 'Both cut the world in two.',
         effects: [
           { name: 'Countries split', text: 'Germany, 1949' },
           { name: 'Help is a contest', text: 'The Marshall Plan; loans and dams' },
@@ -835,7 +835,7 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'Modules 05, 06 and 10 are required today, with the First & 10. Each button opens the lesson page.',
           'The Skill Builder (Module 05) uses the four sourcing questions from Zhdanov\'s slide on Truman\'s speech.',
-          'Checkpoint 1 (Module 06), with no coach, asks how a power cause and an ideas cause worked together. Checkpoint 2 (Module 10) asks for one effect on a place or group, and for what Sukarno or Nkrumah opposed and wanted instead, with one of them sourced. Socrates is told that the skill is Causation.',
+          'Checkpoint 1 (Module 06), with no coach, asks how a power cause and an ideas cause worked together. Checkpoint 2 (Module 10) asks for one effect on a place or group, for what Sukarno, Nkrumah or the Non-Aligned Movement opposed and wanted instead, and for one of two quotations, from Sukarno or Nkrumah, to be sourced. Socrates is told that the skill is Causation.',
           'Early finishers, optional: the Evidence Lab (07), the Primary Source (08), which is Sukarno\'s speech at Bandung, or BeInTheRoom (09), inside the conference.'
         ],
         ask: 'Is there a person or a place in your effect?',
@@ -855,7 +855,7 @@ window.BEHISTORICAL_TEACHING = {
           'Ask for the topic in one sentence. Leave the 8.3 question open.'
         ],
         ask: 'Why did an argument about how to live spread across the world, and who refused to take a side?',
-        listenFor: 'Two powers with rival ideas, each afraid of the other, told everyone to choose; and many new states said that they would decide for themselves.'
+        listenFor: 'Two powers with rival ideas, each afraid of the other, cut the world into two sides; and many new states said that they would decide for themselves.'
       }
     }
   ]

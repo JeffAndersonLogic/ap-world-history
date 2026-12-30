@@ -8,8 +8,8 @@ NARROWED, REMOVED or NEEDS JEFF.
 |---|---|---|---|---|
 | 1 | 24 July 1959: Nixon and Khrushchev argued in a model kitchen at the American National Exhibition in Sokolniki Park, Moscow | All | Teaching American History transcript (C-SPAN video, and *New York Times*, 25 July 1959); *Foreign Relations of the United States*, 1958-1960, vol. X, doc. 92. The exhibition opened to the public the next day | VERIFIED |
 | 2 | "You are an advocate of capitalism, I am an advocate of communism! So let's compete!" | All | Same transcript, from the television studio part of the visit, before the kitchen. The source warns that "there is no complete record" and versions vary, so pages say "earlier that day, in front of a television camera" | VERIFIED |
-| 3 | "It is like those of our houses in California." / "We have such things." | All | Same transcript (*New York Times* part). Khrushchev's words follow Nixon's remark about a washing machine | VERIFIED |
-| 4 | About 27 million Soviet dead; Germany invaded Russia twice in thirty years | All | 8.1 ledger row 17; 1914 and 1941 are 27 years apart | VERIFIED |
+| 3 | "It is like those of our houses in California." / "We have such things." | All | Same transcript (*New York Times* part). Khrushchev's words follow Nixon's remark about a washing machine, and pages now say so | NARROWED |
+| 4 | About 27 million Soviet dead; Germany invaded Russia in the First World War and the Soviet Union in the Second | All | 8.1 ledger row 17; 1914 and 1941 are 27 years apart | VERIFIED |
 | 5 | Between 1945 and 1948 communists took control of one Eastern European country after another, with unfair elections, arrests and pressure | All | EBSCO and Cambridge IGCSE accounts: Poland's January 1947 election rigged; Hungary 1947; Czechoslovakia February 1948. Yugoslavia and Albania had their own communist movements, so pages say "one country after another", not "the Red Army put them in" | NARROWED |
 | 6 | Churchill, 5 March 1946: "an iron curtain has descended across the Continent" | All | Text at Fordham Sourcebooks: "From Stettin in the Baltic to Trieste in the Adriatic an iron curtain has descended across the Continent" | VERIFIED |
 | 7 | Stalin's reply, *Pravda*, 14 March 1946 (nine days later): "what can be surprising in the fact that the Soviet Union, in a desire to ensure its security for the future, tries to achieve that these countries should have governments whose relations to the Soviet Union are loyal?" | All | *New York Times*, 14 March 1946, p. 4, at Fordham Sourcebooks. He gave 7 million dead, far below the number accepted now, so pages use the modern figure in their own voice | VERIFIED |
@@ -43,7 +43,7 @@ NARROWED, REMOVED or NEEDS JEFF.
 | 35 | The Free Europe group said that it was private; the CIA paid | Deck, BeSurreal, deep reading | Hoover Institution: "Funded primarily by Congress through the CIA until 1972 ... maintained a public identity as a private corporation" | VERIFIED |
 | 36 | A Czech reader's memory of the leaflets in a restaurant | Deep reading | Quoted by Radio Free Europe/Radio Liberty from Arch Puddington, *Broadcasting Freedom* | VERIFIED |
 | 37 | Hungary 1956: many hoped for Western help, and some blamed the radio | Deep reading | Hoover Institution account of the Hungarian desk in 1956; standard history | VERIFIED |
-| 38 | Bandung's closed sessions: unanimity rule; Kotelawala's question; nine governments backing a stronger text; "in all its manifestations" as the way out; Iraq and the Philippines defending treaties; Nehru against them | Deck, deep reading, room | Homer Jack, *Bandung: An On-the-Spot Description* (1955), an eyewitness pamphlet, pp. 14 to 16; Kotelawala's words are as Jack reports them | VERIFIED |
+| 38 | Bandung's closed sessions: unanimity rule; Kotelawala's question; nine governments backing a stronger text; "in all its manifestations" as the way out; Iraq and the Philippines defending treaties; Nehru against them | Deck, deep reading, room | Homer Jack, *Bandung: An On-the-Spot Description* (1955), an eyewitness pamphlet, pp. 14 to 16; Kotelawala's words are now from his own book, *An Asian Prime Minister's Story*, as quoted by Bhardwaj, *Journal of Global History* 19 (2024): "our duty openly to declare". Jack's report drops "openly" | VERIFIED |
 | 39 | Zhou Enlai, 19 April 1955: "The Chinese Delegation has come here to seek common ground, and not to create divergence." | Deep reading, room | World and Japan Database text of the supplementary speech | VERIFIED |
 | 40 | Preparations at Bandung: 17 hotels, over 200 vehicles, 3,500 blankets, 15,000 dinner sets, 100,000 cigarettes; the Gold Coast delegate's yellow cloth; observers from South Africa | Deep reading | Jack, pp. 4, 8 and 9 | VERIFIED |
 | 41 | Zhdanov said that Indonesia was "associated" with the Soviet camp | Room | Zhdanov text: "Indonesia and Vietnam are associated with it" | VERIFIED |
@@ -58,7 +58,7 @@ NARROWED, REMOVED or NEEDS JEFF.
 | 50 | Tito's Yugoslavia, communist, was thrown out of Moscow's group in 1948 | Deck | Cominform resolution of 28 June 1948, at Fordham Sourcebooks; *Seventeen Moments in Soviet History* | VERIFIED |
 | 51 | Nkrumah's government jailed opponents without trial (law of 1958) | Deck, deep reading | Preventive Detention Act, July 1958: up to five years without trial, later extended (African Union museum blog; GlobalSecurity, from the Library of Congress study) | VERIFIED |
 | 52 | Portraits: Churchill by Karsh, Ottawa, December 1941; Stalin, about 1942 (Library of Congress: "1942?") | Deck, lecture | Commons and holder records; captions give the dates | VERIFIED |
-| 53 | Map: the 29 governments, shaded on modern outlines | Map | List of participants in the final communiqué; notes explain two Vietnams, North Yemen and the Gold Coast | VERIFIED |
+| 53 | Map: the 29 governments, shaded on modern outlines | Map | List of participants in the final communiqué; only North Yemen is shaded (the inner line is simplified); notes explain two Vietnams, Yemen and the Gold Coast | NARROWED |
 | 54 | The World Bank was an international bank in which the United States had the largest say | Evidence | Congressional Research Service, IF11361: the United States "has always had" the largest share of the bank's money, and votes follow shares | VERIFIED |
 
 ## Review findings
@@ -139,3 +139,55 @@ surfaces where pass 3 found defects: the Evidence Lab and the rest of the lesson
 
 The pass found nothing wrong in dates, quotations, captions, credits or historical claims. The loop stops here, at its
 safety valve. Supported findings by pass: 13, 13, 7, 2.
+
+### Outside review by ChatGPT (2026-12-30), 26 findings and four items it could not confirm
+
+Pasted into the build by Jeff. Each finding was treated as a claim and checked on the page and against a source.
+Accepted in full: 25. Accepted in part: 1 (finding 9). Rejected: 0.
+
+| # | Finding | Check | Disposition |
+|---|---|---|---|
+| C1 | "Everyone had to choose" overstates both speeches | Truman: "nearly every nation", and "The choice is too often not a free one." Zhdanov counts Indonesia and Vietnam as "associated" and claims the sympathy of India, Egypt and Syria | Fixed everywhere, the spine and the unit story map included: each side told the world that there were two sides |
+| C2 | BeInTheRoom: a student could pick two cards with no speaker and then not be able to do the reflection | True on the page | Fixed. The reflection allows any card, picked or not |
+| C3 | Map shaded southern Yemen | True. The south was under British rule | Fixed. The map renderer can now shade part of a country, and only 8.2's map changed |
+| C4 | Map question read colonial rule from who attended | True. The notes on the same page say that not every unshaded country was a colony | Fixed. Colonial rule is given as a fact, and the question asks how it helps to explain the map |
+| C5 | "India's Warning" quoted a reply that may be later than the room's date | Jack gives no date for that reply. Nehru's closed speech of 22 April has the same argument | Fixed with his words of 22 April. Iraq's card now quotes the treaty of February 1955, because its delegate's reply came on 23 April (see F1) |
+| C6 | "A treaty with Moscow" is vague beside "treaties with Western powers" | China and the Soviet Union signed a treaty of alliance in 1950 | Fixed: "a military alliance with the Soviet Union", in the room and the deep reading |
+| C7 | "Do not write neutral" contradicts Nkrumah | Nkrumah, 7 April 1960: "Our slogan is 'positive neutrality.'" | Fixed in the deep reading, the deck notes, the story and the model answers |
+| C8 | Kotelawala quotation lacks "openly" | See row 38 | Fixed in the room and the deep reading |
+| C9 | "Called to Moscow" | In part. The Soviet record has Gottwald arrive with three questions and raise Paris himself. Some histories say "summoned". The reason for the trip is not settled by what was read | Neutral wording: ministers "went to Moscow for talks" and "asked Stalin about the meeting in Paris" |
+| C10 | The Soviet Union did not exist in 1917 or 1914 | True | Fixed: Russia's communists took power in 1917; Germany invaded Russia, and later the Soviet Union |
+| C11 | "No help came" to Hungary in 1956 | Relief did come from several countries | Fixed: "Some governments sent food and medicine, but no Western army came" |
+| C12 | "The listeners did not know who was paying" | We cannot know what every listener knew | Fixed: the station did not tell them |
+| C13 | The room asks for a cost and an opposing view that its cards already print | True on the page | Fixed. The two boxes now ask why the cost matters to the student's own government, and for an answer to a delegate who objects |
+| C14 | Hotel photograph: 5 February 1952 is the date of issue, and the photographer is unknown | German Federal Archives record: "5.2.1952 [Herausgabedatum]"; photographer unknown | Fixed in the caption, credit, slide notes and deep reading |
+| C15 | Slides 21 and 27 are small for the back of a room | True. Both had empty space | Fixed. The words are up to a fifth bigger. Slide 21's template is shared: Topic 8.1, slide 10, grows too |
+| C16 | "We have such things" was about a washing machine | See row 3 | Fixed in the reading, slide 6 and the story |
+| C17 | Two cuts in Sukarno's 1960 words were not marked | Paragraph 117 repeats "pardon me"; paragraph 112 goes on to Cromwell and Garibaldi | Fixed with marks |
+| C18 | "Which two continents": part of Turkey is in Europe | True | Fixed: "most of the green areas" |
+| C19 | There were two letters, not one | *FRUS* 1961-1963, vol. V, doc. 117: "the appeal addressed to President Kennedy". Nehru and Nkrumah took one to Khrushchev | Fixed: a letter to each side |
+| C20 | A sourcing criterion was tagged with the learning objective, and the room put the skill first | True. The CED's reasoning process is Causation, and 2.B is its suggested skill | Fixed in both |
+| C21 | Marshall Plan money began in 1948 | True | Fixed in slide 12's notes |
+| C22 | Slide 28's notes left the Non-Aligned Movement out of Checkpoint 2 | True | Fixed |
+| C23 | The deep reading card promised a novel that the reading does not mention | True | Fixed: a leaflet in a restaurant |
+| C24 | "Cars" and "dinner plates" | Jack: "vehicles", "dinner sets" | Fixed |
+| C25 | Slide 11: "It becomes / Containment" does not read as a sentence | True | Fixed: "The plan" |
+| C26 | "Nobody in 1947" is too wide | True. Two speakers were checked | Fixed: Truman and Zhdanov |
+
+| Could not confirm | Check | Disposition |
+|---|---|---|
+| Jets hit only three balloons | Hoover Institution: "(they hit only three)" | Kept |
+| Yellow cloth at Bandung | Jack: "A striking figure in his yellow woven toga" | Kept, as a robe; how he came in is no longer described |
+| "A printed card from the conference" | The maker is not recorded | Narrowed: "a printed sheet" |
+| "Its own later count" of balloons | The radio's site credits a later study | Narrowed: "One detailed later study" |
+
+### Fresh reviewer on the changed passages (after ChatGPT's review), 4 findings, all supported
+
+| # | Finding | Check | Disposition |
+|---|---|---|---|
+| F1 | The room is on 22 April, but Iraq's "small country" reply came on 23 April | Jack puts it after Nehru's speech; the reviewer read A. Doak Barnett's eyewitness letter ADB-78, which puts Jamali's answer on Saturday 23 April. The treaty text (Avalon Project, Yale), article 1: "will co-operate for their security and defence" | Fixed. The card quotes the treaty |
+| F2 | "Lists a cost": the option cards call that line "Tradeoff" | True on the page | Fixed |
+| F3 | Slide 14's notes still said that everybody belongs to a side | True | Fixed |
+| F4 | The Belgrade sheet has no heading. The words are on the seal | True in the picture | Fixed in the notes and the description |
+
+The reviewer found no misquotation and no layout fault on the slides viewed. It could not find the full text of the Belgrade letters.

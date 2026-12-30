@@ -264,7 +264,7 @@ module.exports = {
       "Sourcing & Situation"
     ],
     "supportCards": {
-      "beforeYouRead": "<strong>Two powers had two answers to one question: how should people live? &rarr; Power and fear turned the argument into a worldwide struggle &rarr; each side told the world to choose &rarr; many new states gave a third answer: we will decide for ourselves.</strong>",
+      "beforeYouRead": "<strong>Two powers had two answers to one question: how should people live? &rarr; Power and fear turned the argument into a worldwide struggle &rarr; each side told the world that there were two sides &rarr; many new states gave a third answer: we will decide for ourselves.</strong>",
       "readingTarget": "Why did an argument about how to live spread across the whole world, and who refused to take a side?"
     },
     "vocabulary": [
@@ -287,7 +287,7 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "Moscow, 24 July 1959. Two of the most powerful men in the world are standing in a kitchen, arguing. Nobody lives there. It is part of a model house, built for an American exhibition in a Moscow park. Richard Nixon, the vice president of the United States, wants to show it off. \"It is like those of our houses in California,\" he says. Nikita Khrushchev, the leader of the Soviet Union, is not impressed. \"We have such things.\""
+            "html": "Moscow, 24 July 1959. Two of the most powerful men in the world are standing in a kitchen, arguing. Nobody lives there. It is part of a model house, built for an American exhibition in a Moscow park. Richard Nixon, the vice president of the United States, wants to show it off. \"It is like those of our houses in California,\" he says. Then he points out a built-in washing machine. Nikita Khrushchev, the leader of the Soviet Union, is not impressed. \"We have such things.\""
           },
           {
             "type": "p",
@@ -337,11 +337,11 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "The two countries had disagreed since the Russian Revolution of 1917. So why did the Cold War begin only after 1945? The Second World War had changed the balance of power. Two countries were now far stronger than the rest. Between them lay a broken Europe, and neither would let the other decide its future."
+            "html": "The United States had been at odds with Russia's communists since they took power in the revolution of 1917. So why did the Cold War begin only after 1945? The Second World War had changed the balance of power. Two countries were now far stronger than the rest. Between them lay a broken Europe, and neither would let the other decide its future."
           },
           {
             "type": "p",
-            "html": "Then came fear. Germany had invaded Russia twice in thirty years, and about 27 million Soviet people had died in the second war. The Soviet leader, Joseph Stalin, wanted friendly governments next door. Between 1945 and 1948 communists took control of one Eastern European country after another, using unfair elections, arrests and pressure."
+            "html": "Then came fear. Germany had invaded Russia in the First World War and the Soviet Union in the Second. About 27 million Soviet people had died in that second war. The Soviet leader, Joseph Stalin, wanted friendly governments next door. Between 1945 and 1948 communists took control of one Eastern European country after another, using unfair elections, arrests and pressure."
           },
           {
             "type": "p",
@@ -376,7 +376,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "Each man kept the good word for his own side. Truman's word was \"free,\" and Zhdanov's was \"democratic.\" They disagreed about who was good. But they agreed about one thing: there were two sides, and everyone had to choose."
+            "html": "Each man kept the good word for his own side. Truman's word was \"free,\" and Zhdanov's was \"democratic.\" They disagreed about who was good. But both of them cut the world into two sides. Truman said that nearly every nation had to choose. Zhdanov said that countries as far away as Indonesia and India already leaned his way."
           }
         ],
         "callout": {
@@ -437,11 +437,11 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "In 1960 Sukarno spoke at the United Nations in New York. A famous British philosopher, Bertrand Russell, had said that people were now divided into two groups. One followed the American Declaration of Independence. The other followed the <em>Communist Manifesto</em>. \"But pardon me, Lord Russell,\" said Sukarno. \"I think you have forgotten something.\" Russell had forgotten \"more than 1,000 million people\" who followed neither."
+            "html": "In 1960 Sukarno spoke at the United Nations in New York. A famous British philosopher, Bertrand Russell, had said that people were now divided into two groups. One followed the American Declaration of Independence. The other followed the <em>Communist Manifesto</em>. \"But pardon me, Lord Russell ... I think you have forgotten something,\" said Sukarno. Russell had forgotten \"more than 1,000 million people\" who followed neither."
           },
           {
             "type": "p",
-            "html": "In September 1961 leaders of 25 countries met in Belgrade, Yugoslavia, and began what became the <span class=\"kt\">Non-Aligned Movement</span>. To be aligned is to be lined up with one side. Non-aligned did not mean silent. The leaders wrote to both superpowers and asked them to talk. Sukarno and the president of Mali took the letter to Washington. The leaders of India and Ghana, Jawaharlal Nehru and <span class=\"kt\">Kwame Nkrumah</span>, took it to Moscow."
+            "html": "In September 1961 leaders of 25 countries met in Belgrade, Yugoslavia, and began what became the <span class=\"kt\">Non-Aligned Movement</span>. To be aligned is to be lined up with one side. Non-aligned did not mean silent. The leaders wrote a letter to each superpower and asked them to talk. Sukarno and the president of Mali took one to Washington. The leaders of India and Ghana, Jawaharlal Nehru and <span class=\"kt\">Kwame Nkrumah</span>, took the other to Moscow."
           },
           {
             "type": "p",
@@ -462,7 +462,7 @@ module.exports = {
         }
       }
     ],
-    "takeaway": "The <strong>Cold War</strong> was a struggle over how people should live. It grew from three things at once: the <strong>power</strong> the war had left in two countries, their rival <strong>ideologies</strong>, and the <strong>fear</strong> each felt of the other. In 1947 each side told the world that there were two camps. The struggle split countries, turned aid and culture into contests, and pressed new states to pick a side. Many of those states pushed back. At <strong>Bandung</strong> and in the <strong>Non-Aligned Movement</strong> they opposed being ruled or lined up by anyone, and offered answers of their own.",
+    "takeaway": "The <strong>Cold War</strong> was a struggle over how people should live. It grew from three things at once: the <strong>power</strong> the war had left in two countries, their rival <strong>ideologies</strong>, and the <strong>fear</strong> each felt of the other. In 1947 each side told the world that there were two sides. The struggle split countries, turned aid and culture into contests, and pressed new states to pick a side. Many of those states pushed back. At <strong>Bandung</strong> and in the <strong>Non-Aligned Movement</strong> they opposed being ruled or lined up by anyone, and offered answers of their own.",
     "checkBadge": "Check Your Thinking",
     "checkTitle": "Three Questions, One Argument",
     "questions": [

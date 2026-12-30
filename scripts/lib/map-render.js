@@ -358,8 +358,17 @@ function renderMap(spec) {
     const [cx, cy] = project(lon, lat);
     const [, edge] = project(lon, lat - rLat);
     const palette = tone(h.tone);
+    // `within` keeps the color inside a list of [lon, lat] corners, for a country
+    // that was two in the year shown (8.2: only North Yemen was at Bandung).
+    let clip = '';
+    if (realOutlines && h.countries && h.within) {
+      const clipId = `within-${highlightShapes.length}`;
+      const corners = h.within.map(([wLon, wLat]) => project(wLon, wLat).map((n) => n.toFixed(1)).join(',')).join(' ');
+      highlightShapes.push(`<clipPath id="${clipId}"><polygon points="${corners}"/></clipPath>`);
+      clip = ` clip-path="url(#${clipId})"`;
+    }
     highlightShapes.push(realOutlines && h.countries
-      ? `<path d="${countriesPath(h.countries, h.eastLimit)}" fill="${palette.fill}" fill-opacity="${h.opacity == null ? 0.85 : h.opacity}" stroke="${palette.stroke}" stroke-width="2" stroke-linejoin="round"/>`
+      ? `<path${clip} d="${countriesPath(h.countries, h.eastLimit)}" fill="${palette.fill}" fill-opacity="${h.opacity == null ? 0.85 : h.opacity}" stroke="${palette.stroke}" stroke-width="2" stroke-linejoin="round"/>`
       : ellipse(h.zone, h.tone, h.opacity == null ? 0.5 : h.opacity));
     if (!h.label) return '';
     const labelLines = wrap(h.label, 16);

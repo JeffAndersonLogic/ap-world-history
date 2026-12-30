@@ -29,7 +29,7 @@ window.BEHISTORICAL_LESSON = {
     unit: "Unit 8: Cold War and Decolonization",
     topic: "Topic 8.2",
     title: "The Cold War",
-    subtitle: "Two powers had rival answers to one question: how should people live? Each told the world to choose, and many new states answered that they would decide for themselves",
+    subtitle: "Two powers had rival answers to one question: how should people live? Each told the world that there were two sides, and many new states answered that they would decide for themselves",
     feedbackToolUrl: "https://student.magicschool.ai/s/login?joinCode=czwb9Q",
     canvasSubmissionNote: "Organize your thinking here, submit your final work in Canvas."
   },
@@ -68,7 +68,7 @@ window.BEHISTORICAL_LESSON = {
     },
     {
       criteria: "I can explain how a speaker's situation, audience, purpose or point of view shaped the words they chose.",
-      kc: "Unit 8: Learning Objective B",
+      kc: "Skill 2.B: Sourcing and Situation",
       theme: "Cultural Developments and Interactions"
     }
   ],
@@ -145,8 +145,8 @@ window.BEHISTORICAL_LESSON = {
       {
         title: "III. Why Allies Became Rivals",
         bullets: [
-          "The two countries had disagreed since the Russian Revolution of **1917**. What was new after **1945** was the power. Two countries were now far stronger than the rest, with a broken Europe between them.",
-          "Then came fear. Germany had invaded Russia twice in thirty years. Stalin wanted friendly governments next door, and between 1945 and 1948 communists took control of one Eastern European country after another, using unfair elections, arrests and pressure.",
+          "The United States had been at odds with Russia's communists since they took power in the revolution of **1917**. What was new after **1945** was the power. Two countries were now far stronger than the rest, with a broken Europe between them.",
+          "Then came fear. Germany had invaded Russia in the First World War and the Soviet Union in the Second. Stalin wanted friendly governments next door, and between 1945 and 1948 communists took control of one Eastern European country after another, using unfair elections, arrests and pressure.",
           "In March **1946** Winston Churchill said that \"an **iron curtain** has descended across the Continent.\" Nine days later Stalin asked in a newspaper what was \"surprising\" about wanting loyal governments nearby. One man saw control. The other called it security.",
           "Each side saw its own moves as defense and the other side's as attack. Historians still argue about which side did more to turn allies into enemies."
         ],
@@ -163,7 +163,7 @@ window.BEHISTORICAL_LESSON = {
           "**12 March 1947.** President Harry Truman asked Congress for $400 million for Greece, whose government was fighting communist rebels, and Turkey, which was under Soviet pressure. He told Congress that \"nearly every nation must choose between alternative ways of life.\" The plan to keep communism from spreading came to be called **containment**.",
           "In June the United States offered Europe money to rebuild. The **Marshall Plan** gave about $13 billion over four years. It fed people and rebuilt factories, and it was meant to keep hungry countries from turning to communism. The Soviet Union refused to join and kept Eastern Europe out.",
           "In September Andrei Zhdanov, one of Stalin's closest helpers, told communist parties that the world had split into \"two major camps.\" He called his own side \"democratic.\"",
-          "They disagreed about who was good. They agreed about one thing: there were two sides, and everyone had to choose."
+          "They disagreed about who was good. But both of them cut the world into two sides. Truman said that nearly every nation had to choose. Zhdanov said that countries as far away as Indonesia and India already leaned his way."
         ],
         image: {
           title: "A Marshall Plan poster, 1950",
@@ -181,8 +181,8 @@ window.BEHISTORICAL_LESSON = {
           "It also filled the world with alliances and weapons, and it fed wars far from Washington and Moscow. That is **Topic 8.3**."
         ],
         image: {
-          title: "A hotel going up in West Berlin, 1952",
-          caption: "A building site in West Berlin, February 1952. The board on the left says, in German, that Marshall Plan help is paying for work here. Photograph from an East German news agency. Bundesarchiv, Bild 183-13498-0010, CC BY-SA 3.0 de.",
+          title: "A hotel going up in West Berlin",
+          caption: "A building site in West Berlin. The board on the left says, in German, that Marshall Plan help is paying for work here. An East German news agency sent out this picture in February 1952. The photographer is not recorded. Bundesarchiv, Bild 183-13498-0010, CC BY-SA 3.0 de.",
           url: "../assets/images/commons/bundesarchiv-bild-183-13498-0010-berlin-marshallplan-bau-hotel-kempins-506201.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-13498-0010%2C_Berlin%2C_Marshallplan%2C_Bau_Hotel_Kempinski.jpg"
         }
@@ -225,17 +225,17 @@ window.BEHISTORICAL_LESSON = {
     sourceUrl: "../assets/images/instructional-maps/topic-8-2.svg",
     caption: "A BeHistorical instructional map: the two superpowers, the lands of the 29 governments that met at Bandung in April 1955, and the places in today's story. It is drawn with modern outlines, so its borders are not exactly those of 1955.",
     intro: "Three colors: the United States, the Soviet Union, and the countries whose governments met at Bandung in 1955 without either of them.",
-    prompt: "Find the two superpowers, and then the green countries. Which two continents are the green countries on? Now look at Africa. Most of it is not green. What does that tell you about who still ruled there in 1955? Finish with a prediction: why might each superpower want the green countries on its side?",
+    prompt: "Find the two superpowers, and then the green countries. On which two continents are most of the green areas? Now look at Africa. In 1955 most of it was still ruled from Europe. How does that help to explain why so little of Africa is green? Finish with a prediction: why might each superpower want the green countries on its side?",
     notes: [
       "**Tan** marks the United States and **orange** marks the Soviet Union. **Green** marks the countries that sent a government to Bandung in April 1955.",
-      "Twenty-nine governments came. Vietnam sent two, one from the North and one from the South. The Gold Coast was still a British colony, with its own elected government. It became Ghana in 1957.",
+      "Twenty-nine governments came. Vietnam sent two, one from the North and one from the South. Only the north of Yemen is green, because the south was under British rule. The Gold Coast was still a British colony, with its own elected government. It became Ghana in 1957.",
       "A country that is not green was not always a colony. Bandung did not invite everyone.",
       "Green does not mean neutral. Turkey, Iraq, Pakistan, Thailand, the Philippines and Japan had security treaties with Western powers, and China and North Vietnam had communist governments."
     ]
   },
   deepReading: {
     title: "Whose Democracy?",
-    desc: "A longer companion to the First & 10. Listen in on the kitchen argument, follow the word \"democratic\" as each side claims it, look at one building site through two captions, find a novel under a balloon, sit in the hall at Bandung, and hear what Sukarno told the United Nations. Optional, for students who want to know more.",
+    desc: "A longer companion to the First & 10. Listen in on the kitchen argument, follow the word \"democratic\" as each side claims it, look at one building site through two captions, follow a leaflet into a restaurant in Czechoslovakia, sit in the hall at Bandung, and hear what Sukarno told the United Nations. Optional, for students who want to know more.",
     url: "deep-reading-topic-8-2-the-cold-war.html"
   },
   first10: {

@@ -21,7 +21,7 @@
   "alignment": {
     "theme": "Cultural Developments and Interactions (CDI)",
     "objective": "Explain the causes and effects of the ideological struggle of the Cold War.",
-    "skill": "Sourcing and Situation (2.B), with Causation",
+    "skill": "Causation, with Sourcing and Situation (2.B)",
     "keyConcepts": [
       "KC-6.2.IV.C.ii",
       "KC-6.2.V.B"
@@ -59,7 +59,7 @@
     {
       "id": "communist",
       "name": "Delegate of a Communist Government",
-      "position": "You speak for a new communist government. It has a treaty with Moscow, and many countries will not recognize it.",
+      "position": "You speak for a new communist government. It has a military alliance with the Soviet Union, and many countries will not recognize it.",
       "power": "Your country has more people than any other at this meeting.",
       "goals": "Win friends and show that your government is reasonable.",
       "fears": "The others will leave Bandung more afraid of you than of the old empires.",
@@ -101,7 +101,7 @@
     {
       "id": "ceylon",
       "label": "Ceylon's Question, 21 April",
-      "text": "Sir John Kotelawala, Ceylon's prime minister, has asked the closed meeting: “If we are united in our opposition to colonialism, should it not be our duty to declare our opposition to Soviet colonialism as much as to Western imperialism?”",
+      "text": "Sir John Kotelawala, Ceylon's prime minister, has asked the closed meeting: “... if we are united in our opposition to colonialism, should it not be our duty openly to declare our opposition to Soviet colonialism as much as to Western imperialism?”",
       "why": "Forces the room to say what counts as colonialism."
     },
     {
@@ -119,13 +119,13 @@
     {
       "id": "small",
       "label": "Why a Small Country Signs a Treaty",
-      "text": "The delegate from Iraq has explained that his is a small country, and that it joined with Turkey in a treaty to make itself stronger.",
+      "text": "In February 1955 Iraq, a small country, signed a treaty with Turkey. The two governments promised to “co-operate for their security and defence.”",
       "why": "Gives a reason for taking a side that is not about ideas at all."
     },
     {
       "id": "nehru",
       "label": "India's Warning",
-      "text": "Jawaharlal Nehru, India's prime minister, answered Iraq that joining a pact to feel stronger leads countries into a race to build up weapons.",
+      "text": "Jawaharlal Nehru, India's prime minister, has told the closed meeting: “One side says, ‘Let us arm, and arm and arm because the other party is arming’ and the other party says, ‘Let us arm, and arm and arm because the other party is arming.’ So, both sides go on making arms.”",
       "why": "Says that a treaty that makes one country feel safe can make the whole world less safe."
     },
     {
@@ -176,7 +176,7 @@
     {
       "id": "treaties",
       "title": "Decide what to say about taking sides",
-      "prompt": "Some governments here have treaties with Western powers, and one has a treaty with Moscow. What should the statement say about that?",
+      "prompt": "Some governments here have treaties with Western powers, and one has a military alliance with the Soviet Union. What should the statement say about that?",
       "options": [
         {
           "id": "none",
@@ -236,7 +236,17 @@
       ]
     }
   ],
-  "reflectionPrompt": "Step out of the room. Look at one of your decisions. How did the struggle between the United States and the Soviet Union shape the choices you had? Then choose one speaker from your evidence, and explain how that person's situation or point of view shaped the words. Use at least two pieces of evidence.",
+  "builder": {
+    "tradeoff": {
+      "label": "Why the cost matters to your government",
+      "placeholder": "Each option you chose has a line marked “Tradeoff.” Pick the one that would hurt YOUR government most. Explain why, and use one evidence card."
+    },
+    "opposition": {
+      "label": "Your answer to a delegate who disagrees",
+      "placeholder": "Name one role that would object. Which evidence card helps that delegate? What would you say back?"
+    }
+  },
+  "reflectionPrompt": "Step out of the room. Look at one of your decisions. How did the struggle between the United States and the Soviet Union shape the choices you had? Then choose any person whose words or argument are on an evidence card, even a card you did not pick, and explain how that person's situation or point of view shaped the words. Use at least two pieces of evidence.",
   "sources": [
     {
       "label": "Sukarno, speech at the opening of the Bandung Conference, 18 April 1955",
@@ -253,6 +263,18 @@
     {
       "label": "Homer Jack, Bandung: An On-the-Spot Description (1955)",
       "url": "https://archive.org/details/bandungonthespot00jack"
+    },
+    {
+      "label": "Jawaharlal Nehru, speech in the closed session at Bandung, 22 April 1955",
+      "url": "https://pdcrodas.webs.ull.es/anglo/NehruWorldPeaceAndCooperation.pdf"
+    },
+    {
+      "label": "Pact of Mutual Cooperation Between Iraq and Turkey, 24 February 1955",
+      "url": "https://avalon.law.yale.edu/20th_century/baghdad.asp"
+    },
+    {
+      "label": "Sandeep Bhardwaj, “Three meanings of colonialism,” Journal of Global History (2024), for Kotelawala’s words",
+      "url": "https://doi.org/10.1017/S1740022823000190"
     },
     {
       "label": "U.S. Office of the Historian, Bandung Conference, 1955",

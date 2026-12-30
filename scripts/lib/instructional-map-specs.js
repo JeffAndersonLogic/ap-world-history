@@ -1943,7 +1943,9 @@ module.exports = [
       { zone: [115, -4.9, 19, 6], countries: ['Indonesia'], eastLimit: 130, label: 'INDONESIA', labelSide: 'bottom', tone: 'sage' },
       { zone: [138, 37, 5, 5], countries: ['Japan'], label: 'JAPAN', labelSide: 'right', tone: 'sage' },
       { zone: [122.5, 12, 4, 7], countries: ['Philippines'], label: 'PHILIPPINES', labelSide: 'right', tone: 'sage' },
-      { zone: [30, 27, 5, 4], countries: ['Egypt', 'Sudan', 'S. Sudan', 'Libya', 'Ethiopia', 'Eritrea', 'Liberia', 'Ghana', 'Turkey', 'Syria', 'Lebanon', 'Jordan', 'Iraq', 'Iran', 'Saudi Arabia', 'Yemen', 'Afghanistan', 'Pakistan', 'Bangladesh', 'Nepal', 'Sri Lanka', 'Myanmar', 'Thailand', 'Laos', 'Cambodia', 'Vietnam'], label: '', tone: 'sage' }
+      { zone: [30, 27, 5, 4], countries: ['Egypt', 'Sudan', 'S. Sudan', 'Libya', 'Ethiopia', 'Eritrea', 'Liberia', 'Ghana', 'Turkey', 'Syria', 'Lebanon', 'Jordan', 'Iraq', 'Iran', 'Saudi Arabia', 'Afghanistan', 'Pakistan', 'Bangladesh', 'Nepal', 'Sri Lanka', 'Myanmar', 'Thailand', 'Laos', 'Cambodia', 'Vietnam'], label: '', tone: 'sage' },
+      // North Yemen only. The line follows the border with the British south, simplified.
+      { zone: [44.5, 15.3, 1, 1], countries: ['Yemen'], within: [[41, 12.4], [43.45, 12.6], [44.1, 13.1], [44.7, 13.6], [45.2, 13.95], [45.6, 14.4], [46.1, 15.1], [46.7, 15.8], [47.1, 16.95], [47.1, 18.5], [41, 18.5]], label: '', tone: 'sage' }
     ],
     points: [
       { at: [107.6, -6.9], label: 'Bandung', note: 'April 1955', side: 'left' },
@@ -1958,7 +1960,7 @@ module.exports = [
       { kind: 'area', tone: 'bronze', text: 'The Soviet Union' },
       { kind: 'area', tone: 'sage', text: 'Sent a government to Bandung in 1955' }
     ],
-    note: 'BeHistorical instructional map, drawn from modern outlines, not the borders of 1955. Vietnam sent two governments, North and South. Yemen means North Yemen; the south was under British rule. The Gold Coast was still a British colony.'
+    note: 'BeHistorical instructional map, drawn from modern outlines, not the borders of 1955. Vietnam sent two governments, North and South. Only North Yemen is shaded; the south was under British rule. The Gold Coast was still a British colony.'
   },
   {
     id: 'topic-8-5',

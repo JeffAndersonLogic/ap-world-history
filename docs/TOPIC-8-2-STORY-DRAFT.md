@@ -62,7 +62,7 @@ Key Concepts, on the page:
 **I. An argument in a kitchen.** Moscow, 24 July 1959. Two of the most powerful men in the world are standing in a
 kitchen, arguing. Nobody lives there. It is part of a model house, built for an American exhibition in a Moscow park.
 Richard Nixon, the vice president of the United States, wants to show it off. "It is like those of our houses in
-California," he says. Nikita Khrushchev, who leads the Soviet Union, is not impressed. "We have such things."
+California," he says. Then he points out a built-in washing machine. Nikita Khrushchev, who leads the Soviet Union, is not impressed. "We have such things."
 
 They are not really arguing about kitchens. Earlier that day, in front of a television camera, Khrushchev had said what the
 fight was about: "You are an advocate of capitalism, I am an advocate of communism! So let's compete!" Two countries had two answers
@@ -85,20 +85,20 @@ spoke against it could be sent to prison camps. That is why the course calls it 
 
 Both sides said that their way was right for *everybody*, in every country. That is what made this argument different from a quarrel between neighbors.
 
-**III. Why allies became rivals.** The ideas were not new. The two countries had disagreed since the Russian Revolution of 1917. So why did
+**III. Why allies became rivals.** The ideas were not new. The United States had been at odds with Russia's communists since they took power in the revolution of 1917. So why did
 the struggle begin after 1945? Three causes worked together.
 - **Power.** The war had left two countries far stronger than the rest (8.1). Between them lay a broken Europe, and neither would let the other decide its future.
 - **Ideas.** Each believed that the other's system was a danger to people everywhere.
 - **Fear.** Each side saw its own moves as defense and the other side's as attack.
 
-Watch the fear work. Germany had invaded Russia twice in thirty years, and about 27 million Soviet people had died in the second war. Stalin, the Soviet
+Watch the fear work. Germany had invaded Russia in the First World War and the Soviet Union in the Second. About 27 million Soviet people had died in that second war. Stalin, the Soviet
 leader, wanted friendly governments next door, and in 1945 his army was already there. Between 1945 and 1948 communists took control of one Eastern European
 country after another, with unfair elections, arrests and pressure. In March 1946 Winston Churchill, no longer prime minister, told an American
 audience that "an **iron curtain** has descended across the Continent." Nine days later Stalin answered in his country's main
 newspaper. After losing so many people, he asked, what could be "surprising" about wanting loyal governments nearby? He called it security. Churchill
 called it control. Historians still argue about which side did more to turn allies into enemies.
 
-**IV. 1947: the world is told to choose.** On 12 March 1947 President Harry Truman asked Congress for $400 million to help Greece, where the government
+**IV. 1947: choose a side.** On 12 March 1947 President Harry Truman asked Congress for $400 million to help Greece, where the government
 was fighting communist rebels, and Turkey, which was under Soviet pressure. But he talked about the whole world: "At the present moment in world history nearly every nation must choose between alternative ways of
 life." One way was built on free elections and "freedom from political oppression." The other relied on "terror and oppression." The United States, he said, must "support free peoples."
 Keeping communism from spreading came to be called **containment**.
@@ -111,7 +111,8 @@ In September 1947 communist parties from nine countries met in Poland. Andrei Zh
 camps": "the imperialist and anti-democratic camp" led by the United States, and "the anti-imperialist and democratic camp" led by the Soviet
 Union.
 
-Put the two speeches side by side. They disagree about who is good. They agree about something else: there are two sides, and everybody has to be on one of them.
+Put the two speeches side by side. They disagree about who is good. But both cut the world into two sides. Truman said that nearly every
+nation had to choose. Zhdanov said that countries as far away as Indonesia and India already leaned his way.
 
 **V. The struggle spreads (effects).** What did the struggle do?
 - **It split countries.** Germany, beaten and divided among the winners, became two states in 1949: a capitalist West and a communist East.
@@ -132,12 +133,12 @@ part of either. But they agreed on this: "colonialism in all its manifestations 
 agreements should not "serve the particular interests of any of the big powers."
 
 **VII. A third answer (KC-6.2.V.B).** In September 1960 Sukarno spoke to the United Nations in New York. A famous British philosopher, he said, had divided mankind in two: one group followed the American
-Declaration of Independence, the other the *Communist Manifesto*. "But pardon me, Lord Russell," Sukarno said. "I think you have forgotten something." He had forgotten "more than 1,000 million people" who followed
+Declaration of Independence, the other the *Communist Manifesto*. "But pardon me, Lord Russell ... I think you have forgotten something," Sukarno said. He had forgotten "more than 1,000 million people" who followed
 neither. Indonesia had learned from both, and had its own five principles: belief in God, nationalism, internationalism, democracy and social justice.
 
 A year later, in September 1961, leaders of 25 countries met in Belgrade, in Yugoslavia, and founded what became the **Non-Aligned Movement**. To be **aligned** is to be lined up with one side. Non-aligned did not mean silent.
-The leaders wrote to both superpowers and asked them to talk. Sukarno and the president of Mali carried the letter to Washington. The leaders of India and Ghana,
-Jawaharlal Nehru and **Kwame Nkrumah**, carried it to Moscow.
+The leaders wrote a letter to each superpower and asked them to talk. Sukarno and the president of Mali carried one to Washington. The leaders of India and Ghana,
+Jawaharlal Nehru and **Kwame Nkrumah**, carried the other to Moscow.
 
 What did they want instead? Not one thing, but look at the three orders they pushed against.
 - **Political:** a world where new states decide for themselves, not two camps.
@@ -149,7 +150,7 @@ What did they want instead? Not one thing, but look at the three orders they pus
 It was not easy, and it was not always pure. Many non-aligned governments leaned to one side when they needed money or weapons. Saying no to both superpowers did not make a leader a democrat, either: by 1960 Sukarno had
 closed Indonesia's elected parliament. But millions of people now had a third answer to the question in the kitchen: *we will decide that for ourselves.*
 
-**Put it together.** Causes: power, ideas, fear. The struggle: two camps, each telling the world to choose. Effects: countries split, help and culture turned into contests, new states under
+**Put it together.** Causes: power, ideas, fear. The struggle: two camps, each telling the world that there are two sides. Effects: countries split, help and culture turned into contests, new states under
 pressure, and a movement of states that would not line up.
 
 **Landing.** Each superpower wanted friends, and each wanted to be safe. What did they build to get both? That is Topic 8.3.
@@ -157,15 +158,15 @@ pressure, and a movement of states that would not line up.
 ## 4. The spine
 
 **Two victors had rival answers to one question: how should people live? Power and fear turned the argument into a worldwide struggle, and each side
-told the world to choose. Many new states gave a third answer: we will decide for ourselves.**
+told the world that there were two sides. Many new states gave a third answer: we will decide for ourselves.**
 
 Wall version: **Two powers. Two answers. Choose a side. A third answer: we will decide for ourselves.**
 
 Why this spine: it carries both Key Concepts as one story, and it is cause and effect from end to end. It guards against the topic's myths: the Cold War was
 only about weapons; one side simply started it; "democracy" meant the same thing in Truman's mouth and Zhdanov's; Bandung was a meeting of neutral
-countries; non-aligned meant neutral, silent or uninvolved.
+countries; non-aligned meant silent or uninvolved.
 
-**The thread:** the kitchen. Two men argue in it, the world is told to choose between their kitchens, and the lesson comes back to the people who were not in the room.
+**The thread:** the kitchen. Two men argue in it, the world is told that there are only two kitchens, and the lesson comes back to the people who were not in the room.
 
 ## 5. Must-have evidence, each with a "so what"
 
@@ -200,7 +201,7 @@ countries; non-aligned meant neutral, silent or uninvolved.
 
 ## 7. The retelling slide
 
-**The fault line board:** three causes on the left (power, ideas, fear), the two camps telling the world to choose in the middle, four effects on the right, and the third answer as the
+**The fault line board:** three causes on the left (power, ideas, fear), the two camps that cut the world in two in the middle, four effects on the right, and the third answer as the
 path that goes round the middle. A student who can refill it from memory has answered the learning objective. Marked `retelling: true`.
 
 ## 8. Owns / bridge-only (from the unit story map)

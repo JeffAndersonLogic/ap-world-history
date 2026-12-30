@@ -84,7 +84,7 @@ origins to have profound effects on economic, political, social, and cultural as
 
 - **Story spine (drafted 2026-12-30, `docs/TOPIC-8-2-STORY-DRAFT.md`):** Two powers had two answers to one
   question: how should people live? Power and fear turned the argument into a worldwide struggle. Each side
-  told the world to choose, and many new states gave a third answer: we will decide for ourselves.
+  told the world that there were two sides, and many new states gave a third answer: we will decide for ourselves.
 - **Reasoning move:** Causation (pp. 141 and 142), answering LO B. Suggested skill 2.B.
 - **This topic owns:** KC-6.2.IV.C.ii and KC-6.2.V.B, with the Non-Aligned Movement.
 - **Bridge only:** alliances, the arms race and proxy wars (8.3). The deep audit asks for less of them here.

@@ -94,6 +94,15 @@
     }
   }
 
+  // Step 4's two short boxes ask for a cost and an opposing view. A scenario whose
+  // option cards already print those can ask students to do something with them
+  // instead, through an optional "builder" entry (Topic 8.2, 2026-12-30, from
+  // ChatGPT's outside review). A scenario without one keeps the standard wording.
+  function builderText(field, part, standard) {
+    const entry = scenario.builder && scenario.builder[field];
+    return (entry && entry[part]) || standard;
+  }
+
   function esc(value) {
     return String(value ?? '').replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char]);
   }
@@ -186,8 +195,8 @@
           <div class="room-step"><span class="room-step-num">4</span><span class="room-step-label">Build your position</span></div>
           <div class="room-builder">
             <div class="room-field full"><label for="room-argument">Your historically defensible recommendation</label><textarea id="room-argument" placeholder="State what your role recommends, explain why, and use specific selected evidence.">${esc(state.argument)}</textarea></div>
-            <div class="room-field"><label for="room-tradeoff">The most serious cost or limitation</label><textarea id="room-tradeoff" placeholder="What is risky, costly, or incomplete about your recommendation?">${esc(state.tradeoff)}</textarea></div>
-            <div class="room-field"><label for="room-opposition">The strongest opposing perspective</label><textarea id="room-opposition" placeholder="Which role would disagree, and what evidence supports that disagreement?">${esc(state.opposition)}</textarea></div>
+            <div class="room-field"><label for="room-tradeoff">${esc(builderText('tradeoff', 'label', 'The most serious cost or limitation'))}</label><textarea id="room-tradeoff" placeholder="${esc(builderText('tradeoff', 'placeholder', 'What is risky, costly, or incomplete about your recommendation?'))}">${esc(state.tradeoff)}</textarea></div>
+            <div class="room-field"><label for="room-opposition">${esc(builderText('opposition', 'label', 'The strongest opposing perspective'))}</label><textarea id="room-opposition" placeholder="${esc(builderText('opposition', 'placeholder', 'Which role would disagree, and what evidence supports that disagreement?'))}">${esc(state.opposition)}</textarea></div>
           </div>
         </section>
 

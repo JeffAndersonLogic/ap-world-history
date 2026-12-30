@@ -110,7 +110,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "text": "\"It is like those of our houses in California.\""
           },
           {
-            "label": "Khrushchev",
+            "label": "Khrushchev, shown a washing machine",
             "text": "\"We have such things.\""
           }
         ],
@@ -242,7 +242,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
     {
       "kind": "scene-case",
       "eyebrow": "IV · 1947: Choose a Side · Washington",
-      "title": "March 1947: Truman tells the world to choose.",
+      "title": "March 1947: \"... nearly every nation must choose ...\"",
       "kc": "KC-6.2.IV.C.ii",
       "template": {
         "steps": [
@@ -256,7 +256,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "text": "\"At the present moment in world history nearly every nation must choose between alternative ways of life.\""
           },
           {
-            "label": "It becomes",
+            "label": "The plan",
             "text": "**Containment**: keep communism from spreading."
           }
         ],
@@ -333,7 +333,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "mirror-moves",
       "eyebrow": "IV · 1947: Choose a Side · One Move, Two Names",
       "title": "Each side calls its own move defense.",
-      "footer": "They disagree about who is **good**. They agree that there are **two sides**, and everyone must choose.",
+      "footer": "They disagree about who is **good**. But both of them cut the world into **two sides**.",
       "kc": "KC-6.2.IV.C.ii",
       "template": {
         "left": {
@@ -419,7 +419,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "visual": {
           "url": "../assets/images/commons/bundesarchiv-bild-183-13498-0010-berlin-marshallplan-bau-hotel-kempins-506201.jpg",
           "alt": "A black-and-white photograph of a large building going up behind a fence, with two big German signs in front of it",
-          "credit": "West Berlin, February 1952 · Bundesarchiv, Bild 183-13498-0010 · CC BY-SA 3.0 de",
+          "credit": "West Berlin, issued February 1952 · Photographer not recorded · Bundesarchiv, Bild 183-13498-0010 · CC BY-SA 3.0 de",
           "position": "50% 50%"
         }
       }
@@ -754,7 +754,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         ],
         "visual": {
           "url": "../assets/images/commons/belgrade-conference-1961-2e21f4.jpg",
-          "alt": "A printed souvenir card headed Beogradska Konferencija, Septembar 1961, with 24 small portraits of leaders, each labeled with a country",
+          "alt": "A printed sheet with 24 small portraits of leaders, each labeled with a country, around a seal that says Beogradska Konferencija, Septembar 1961",
           "credit": "Belgrade, 1961 · Maker not recorded · Public domain",
           "position": "50% 50%"
         }
@@ -762,7 +762,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
     },
     {
       "kind": "story-scene",
-      "eyebrow": "VII · A Third Answer · A Letter to Both Sides",
+      "eyebrow": "VII · A Third Answer · A Letter to Each Side",
       "title": "Non-aligned did not mean silent.",
       "kc": "KC-6.2.V.B",
       "template": {
@@ -770,11 +770,11 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "caption": "Washington, 12 September 1961: Sukarno walks with President Kennedy. Modibo Keita of Mali is hidden behind Kennedy.",
         "steps": [
           {
-            "label": "The letter",
+            "label": "Two letters",
             "text": "The leaders at Belgrade write to **both** superpowers."
           },
           {
-            "label": "It asks",
+            "label": "They ask",
             "key": true,
             "text": "Please **talk** to each other."
           },
@@ -885,7 +885,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "name": "Soviet Union",
           "text": "the \"democratic camp\""
         },
-        "both": "Two camps. Everyone must choose.",
+        "both": "Both cut the world in two.",
         "effects": [
           {
             "name": "Countries split",

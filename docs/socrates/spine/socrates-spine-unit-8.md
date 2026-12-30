@@ -35,7 +35,7 @@ Strong answer checklist: Give a date and an example for what stayed the same, an
 
 ## 8.2 The Cold War
 
-**Where this sits.** Unit 8: Cold War and Decolonization, c. 1900 to the present. Two powers had rival answers to one question: how should people live? Each told the world to choose, and many new states answered that they would decide for themselves
+**Where this sits.** Unit 8: Cold War and Decolonization, c. 1900 to the present. Two powers had rival answers to one question: how should people live? Each told the world that there were two sides, and many new states answered that they would decide for themselves
 
 **College Board key concepts.**
 - Unit 8: Learning Objective B (Learning Objective): Explain the causes and effects of the ideological struggle of the Cold War.

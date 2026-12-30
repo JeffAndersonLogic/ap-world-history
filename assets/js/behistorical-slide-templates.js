@@ -1314,7 +1314,8 @@ function finePrint(s){
   if(t.source)rows+=`<div class="bht-fp-row src"><div class="doc"><p>${esc(t.source)}</p></div><i></i><div></div></div>`;
   const wideN=C.some(c=>String(c.n||'').length>4); /* a word label ("Preamble", "Sec. 14") needs a wider column than "4." (6.7, 2026-12-15) */
   const roomy=C.length+(M?1:0)<=3; /* three rows or fewer leave room for a source line the back of the room can read (8.1, 2026-12-30); 6.7's five do not */
-  return board('fine-print','dark',pad(head(s)+grow(`<div class="bht-fp${wideN?' wide-n':''}${roomy?' roomy':''}">${rows}</div>`)+foot(s.footer),'tight'));
+  const large=C.length<=3&&!M; /* three clauses and nothing left out: the board has height to spare, so the words can be bigger (8.2, 2026-12-30) */
+  return board('fine-print','dark',pad(head(s)+grow(`<div class="bht-fp${wideN?' wide-n':''}${roomy?' roomy':''}${large?' large':''}">${rows}</div>`)+foot(s.footer),'tight'));
 }
 
 /* A station departure board for retelling a topic: one row per group of
@@ -3423,6 +3424,11 @@ a.bht-lp-mod:hover,a.bht-lp-mod:focus-visible{background:rgba(201,164,106,.16);o
 .bht-fp-row.src .doc{display:block;border-radius:0 0 8u 8u;padding:6u 20u 11u;border-top:1u solid #cdbf9f}
 .bht-fp-row.src .doc p{font:600 11u/1.35 'Montserrat',Helvetica,sans-serif;color:#5a5049}
 .bht-fp.roomy .bht-fp-row.src .doc p{font-size:14u}
+.bht-fp.large .bht-fp-row .doc p{font-size:20u}
+.bht-fp.large .bht-fp-row .nt p{font-size:20u}
+.bht-fp.large .bht-fp-row .doc{padding-top:11u;padding-bottom:11u}
+.bht-fp.large .bht-fp-row.src .doc p{font-size:15u}
+.bht-fp.large .bht-fp-row.hd .doc span{font-size:13u}
 .bht-fp-row:not(.src):nth-last-child(1) .doc{border-radius:0 0 8u 8u}
 
 .bht-db{background:#0b0c0d;border:2u solid #2b2e30;border-radius:12u;padding:12u 14u 14u;box-shadow:inset 0 0 40u rgba(0,0,0,.6)}
@@ -4238,28 +4244,28 @@ a.bht-lp-mod:hover,a.bht-lp-mod:focus-visible{background:rgba(201,164,106,.16);o
 .bht-ta-mid p b{font:inherit;font-weight:700;color:#fffdf7}
 .bht-ta-src{font:600 13.5u/1.35 'Montserrat',Helvetica,sans-serif;color:#aeb6b8;text-align:center;padding-top:18u}
 
-.bht-fl2{display:grid;grid-template-columns:262u 26u minmax(0,1fr) 26u 330u;gap:10u;align-items:center}
-.bht-fl2 .h{display:block;font:800 13.5u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#c9a46a}
+.bht-fl2{display:grid;grid-template-columns:282u 24u minmax(0,1fr) 24u 342u;gap:9u;align-items:center}
+.bht-fl2 .h{display:block;font:800 15u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#c9a46a}
 .bht-fl2-col{display:flex;flex-direction:column;gap:9u}
 .bht-fl2-col .it{background:#1a1d1f;border-left:5u solid #c9a46a;border-radius:0 7u 7u 0;padding:9u 14u 10u}
 .bht-fl2-col.ef .it{padding:7u 14u 8u}
-.bht-fl2-col .it b{font:800 19u/1.15 'Cinzel',Georgia,serif;color:#fffdf7}
-.bht-fl2-col.ef .it b{font-size:17u}
-.bht-fl2-col .it p{font-size:15.5u;line-height:1.33;color:#e6dccb;margin-top:2u}
+.bht-fl2-col .it b{font:800 21u/1.15 'Cinzel',Georgia,serif;color:#fffdf7}
+.bht-fl2-col.ef .it b{font-size:19u}
+.bht-fl2-col .it p{font-size:18.5u;line-height:1.3;color:#e6dccb;margin-top:2u}
 .bht-fl2>.ar{position:relative;height:4u;background:#c9a46a}
 .bht-fl2>.ar:after{content:'';position:absolute;right:-8u;top:-8u;border-top:10u solid transparent;border-bottom:10u solid transparent;border-left:14u solid #c9a46a}
 .bht-fl2-mid{display:flex;flex-direction:column;gap:9u;text-align:center;padding:0 4u 0 8u}
 .bht-fl2-mid .bd{position:relative;display:grid;grid-template-columns:1fr 1fr;min-height:226u}
 .bht-fl2-mid .camp{display:flex;flex-direction:column;justify-content:center;gap:7u;padding:14u 30u 14u 14u;background:#1b3345;border-radius:8u 0 0 8u}
 .bht-fl2-mid .camp.r{background:#45201a;border-radius:0 8u 8u 0;padding:14u 14u 14u 30u}
-.bht-fl2-mid .camp b{font:800 19u/1.15 'Cinzel',Georgia,serif;color:#fffdf7}
-.bht-fl2-mid .camp p{font-size:15.5u;line-height:1.36;color:#f0e7d8}
+.bht-fl2-mid .camp b{font:800 20u/1.15 'Cinzel',Georgia,serif;color:#fffdf7}
+.bht-fl2-mid .camp p{font-size:18.5u;line-height:1.36;color:#f0e7d8}
 .bht-fl2-mid svg{position:absolute;left:50%;top:0;width:44u;height:100%;margin-left:-22u;z-index:1}
 .bht-fl2-mid polyline{fill:none;stroke:#101213;stroke-width:13;stroke-linejoin:miter}
-.bht-fl2-mid .both{font:700 16.5u/1.35 'Libre Baskerville',Georgia,serif;color:#fffdf7}
+.bht-fl2-mid .both{font:700 20u/1.3 'Libre Baskerville',Georgia,serif;color:#fffdf7}
 .bht-fl2-path{position:relative;margin:16u 40u 0 100u;border:3u dashed #b4ceac;border-top:0;border-radius:0 0 46u 46u;padding:9u 54u 13u;display:flex;align-items:center;gap:20u;background:#22331f}
 .bht-fl2-path b{flex:none;max-width:250u;font:800 20u/1.15 'Cinzel',Georgia,serif;color:#cfe4c8}
-.bht-fl2-path p{font-size:17u;line-height:1.36;color:#f0e7d8}
+.bht-fl2-path p{font-size:19.5u;line-height:1.36;color:#f0e7d8}
 .bht-fl2-path p b{font:inherit;font-weight:700;color:#fffdf7}
 .bht-fl2-path i{position:absolute;right:-11u;top:-13u;border-left:10u solid transparent;border-right:10u solid transparent;border-bottom:15u solid #b4ceac}
 `.replace(/(-?)(\d+(?:\.\d+)?)u\b/g,'calc($1$2*var(--u))')
