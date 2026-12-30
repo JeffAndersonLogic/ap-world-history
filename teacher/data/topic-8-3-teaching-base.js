@@ -603,7 +603,7 @@ window.BEHISTORICAL_TEACHING = {
       title: 'Congress says no. The White House finds a way around.',
       template: {
         left: { name: 'United States', sent: [{ text: '**Money, weapons and training** for the Contras', secret: true, label: 'Secret at first' }, { text: '**Mines** in the harbors, 1984', secret: true }], others: 'October 1984: **Congress** cuts off the money. The White House keeps supplies going.' },
-        right: { name: 'Soviet Union', sent: [{ text: '**Weapons** and loans', label: 'Often through others' }], others: '**Cuba** sent military advisers and teachers.' },
+        right: { name: 'Soviet Union', sent: [{ text: '**Weapons** and loans', label: 'Often through allies' }], others: '**Cuba** sent military advisers and teachers.' },
         war: { kind: 'A war within one state', place: 'Nicaragua', dates: '1981 to 1990',
           a: { name: 'Contras', wants: 'Want the Sandinistas out of power' },
           b: { name: 'Sandinistas', wants: 'Want to keep their revolution' },

@@ -122,7 +122,7 @@ NARROWED, REMOVED or NEEDS JEFF.
 
 | # | Finding | Disposition |
 |---|---|---|
-| 2.9 | Slide 20 showed Soviet arms to Nicaragua as "in the open" beside American secrecy | Fixed. "Often through others"; the notes give the 1981 treaty with secret details (Vickers, CIA *Studies in Intelligence*) |
+| 2.9 | Slide 20 showed Soviet arms to Nicaragua as "in the open" beside American secrecy | Fixed. "Often through allies"; the notes give the 1981 treaty with secret details (Vickers, CIA *Studies in Intelligence*) |
 | 2.10 | Slide 17 notes read as if 36,000 was the peak of the whole war | Fixed. About 36,000 in spring 1976, about 50,000 by 1988 |
 | 2.11 | Slide 10 key line "Same request" contradicted "Not exact twins" | Fixed. "Two members say no, two answers" |
 | 2.12 | Room: "for about two weeks" had no source the reviewer could find | Softened to "The MPLA says that the South African army is leading it" |

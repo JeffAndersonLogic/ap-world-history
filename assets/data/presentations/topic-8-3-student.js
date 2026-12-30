@@ -785,7 +785,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "sent": [
             {
               "text": "**Weapons** and loans",
-              "label": "Often through others"
+              "label": "Often through allies"
             }
           ],
           "others": "**Cuba** sent military advisers and teachers."
