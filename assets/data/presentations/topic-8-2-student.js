@@ -93,10 +93,10 @@ window.BEHISTORICAL_STUDENT_DECK = {
       }
     },
     {
-      "kind": "scene-case",
+      "kind": "story-scene",
       "eyebrow": "I · An Argument in a Kitchen",
-      "title": "They are not arguing about kitchens.",
-      "footer": "An **advocate** speaks up for an idea. What question do **both** ideas try to answer?",
+      "title": "Not really about kitchens.",
+      "footer": "An **advocate** speaks up for an idea.",
       "kc": "Unit 8: Learning Objective B",
       "template": {
         "steps": [
@@ -114,12 +114,26 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "text": "\"We have such things.\""
           }
         ],
-        "visual": {
-          "url": "../assets/images/commons/screenshot-of-richard-nixon-and-nikita-khrushchev-debating-on-soviet-t-7e2219.jpg",
-          "alt": "A grainy black-and-white television picture: Nikita Khrushchev, bareheaded and holding his hat, gestures on the left; Richard Nixon stands behind a microphone; a man in a white hat listens on the right",
-          "credit": "Soviet television, July 1959 · US National Archives · Public domain",
-          "position": "50% 50%"
-        }
+        "pictures": [
+          {
+            "visual": {
+              "url": "../assets/images/commons/screenshot-of-richard-nixon-and-nikita-khrushchev-debating-on-soviet-t-7e2219.jpg",
+              "alt": "A grainy black-and-white television picture: Nikita Khrushchev, bareheaded and holding his hat, gestures on the left; Richard Nixon stands behind a microphone; a man in a white hat listens on the right",
+              "credit": "Soviet television, July 1959 · US National Archives · Public domain",
+              "position": "50% 0%"
+            },
+            "caption": "At the camera"
+          },
+          {
+            "visual": {
+              "ai": true,
+              "url": "../assets/images/topics/8-2/model-kitchen-moscow-1959.jpg",
+              "alt": "A historical reconstruction, AI-generated: visitors, seen from behind, stand at a railing and look into a pale yellow model kitchen with a stove, a washing machine and a refrigerator; a boy leans on the rail",
+              "position": "50% 45%"
+            },
+            "caption": "Visitors at a model kitchen"
+          }
+        ]
       }
     },
     {
@@ -430,7 +444,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "title": "Books cross the iron curtain by balloon.",
       "kc": "Unit 8: Learning Objective B",
       "template": {
-        "caption": "Drawing: balloons drift east",
+        "caption": "A crew launches a balloon",
         "steps": [
           {
             "label": "1951 to 56",
@@ -451,10 +465,10 @@ window.BEHISTORICAL_STUDENT_DECK = {
           }
         ],
         "visual": {
-          "url": "../assets/images/topics/8-2/balloons-over-the-border.svg",
-          "alt": "A drawing of pale balloons carrying boxes over dark hills at night; leaflets and a book fall beneath them, and two jets fly past",
-          "credit": "A drawing made for BeHistorical, not a photograph",
-          "position": "30% 50%"
+          "ai": true,
+          "url": "../assets/images/topics/8-2/balloon-launch-west-germany.jpg",
+          "alt": "A historical reconstruction, AI-generated: at night, at the edge of a pine forest, three people in heavy coats steady a tall pale balloon with a box of leaflets hanging under it; others work at a truck and at open boxes of leaflets",
+          "position": "33% 50%"
         }
       }
     },

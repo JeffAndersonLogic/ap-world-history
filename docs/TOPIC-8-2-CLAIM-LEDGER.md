@@ -191,3 +191,10 @@ Accepted in full: 25. Accepted in part: 1 (finding 9). Rejected: 0.
 | F4 | The Belgrade sheet has no heading. The words are on the seal | True in the picture | Fixed in the notes and the description |
 
 The reviewer found no misquotation and no layout fault on the slides viewed. It could not find the full text of the Belgrade letters.
+
+### Jeff's two AI reconstructions, added 2026-12-30
+
+| Picture | Check | Disposition |
+|---|---|---|
+| Balloon launch (slide 17) | Radio Free Europe/Radio Liberty: "Plastic pillow-shaped balloons" and "Round rubber balloons"; Hoover Institution: "Balloons being filled with hydrogen" | Used, labeled. The notes say that real balloons came in more than one shape |
+| Model kitchen (slide 6) | The kitchen of the argument was in "a suburban model house that was cut in half for easy viewing" | Used, labeled, and cropped to remove two details too new for 1959. The caption says "a model kitchen", not the kitchen of the argument, and the notes say where that one was |

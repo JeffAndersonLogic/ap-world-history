@@ -270,9 +270,9 @@ window.BEHISTORICAL_TEACHING = {
       }
     },
     {
-      phase: 'kitchen', kind: 'scene-case', eyebrow: 'I · An Argument in a Kitchen', kc: LO,
-      title: 'They are not arguing about kitchens.',
-      footer: 'An **advocate** speaks up for an idea. What question do **both** ideas try to answer?',
+      phase: 'kitchen', kind: 'story-scene', eyebrow: 'I · An Argument in a Kitchen', kc: LO,
+      title: 'Not really about kitchens.',
+      footer: 'An **advocate** speaks up for an idea.',
       template: {
         steps: [
           { label: 'Khrushchev, at the camera', key: true, text: '"You are an advocate of capitalism, I am an advocate of communism! So let\'s compete!"' },
@@ -284,13 +284,13 @@ window.BEHISTORICAL_TEACHING = {
         minutes: 1,
         keys: ['Camera first, kitchen after', 'Nixon: look what our workers can buy', 'Khrushchev: we have that too', 'Ideology: how a society should work', 'The question: how should people live?'],
         land: [
-          'A picture taken from a television recording, July 1959: Khrushchev on the left, Nixon behind the microphone.',
-          'They spoke at the camera first and walked on to the model kitchen after. The picture shows the first place, and the last two lines come from the second.',
+          'Top: a real picture, taken from a television recording, July 1959. Khrushchev is on the left, Nixon behind the microphone. Bottom: an AI reconstruction of visitors at a model kitchen. It shows no real person, and it is not evidence.',
+          'They spoke at the camera first and walked on to the model kitchen after. The first line comes from the camera, and the last two from the kitchen. The real kitchen was in a model house, cut in half so that visitors could see in.',
           'No complete record of the visit exists, and printed versions differ a little.',
           'Ideology: a set of ideas about how a society should work.'
         ],
-        ask: 'What is Nixon trying to prove with a kitchen?',
-        listenFor: 'That capitalism gives ordinary people a better life.'
+        ask: 'What is Nixon trying to prove with a kitchen? Then: what question do both ideas try to answer?',
+        listenFor: 'That capitalism gives ordinary people a better life. The question is how people should live.'
       }
     },
     {
@@ -539,7 +539,7 @@ window.BEHISTORICAL_TEACHING = {
       phase: 'balloons', kind: 'story-scene', eyebrow: 'V · The Struggle Spreads · Culture Becomes a Weapon', kc: LO,
       title: 'Books cross the iron curtain by balloon.',
       template: {
-        caption: 'Drawing: balloons drift east',
+        caption: 'A crew launches a balloon',
         steps: [
           { label: '1951 to 56', text: 'An American-backed group sends up **hundreds of thousands** of balloons from West Germany.' },
           { label: 'Cargo', key: true, text: 'Millions of leaflets, and copies of **Animal Farm**.' },
@@ -551,7 +551,7 @@ window.BEHISTORICAL_TEACHING = {
         minutes: 2,
         keys: ['Free Europe Committee and its radio', 'Czechoslovakia, Hungary, Poland', 'Animal Farm: a story against Stalin\'s rule', 'Both sides did this', 'A Soviet exhibition went to New York'],
         land: [
-          'The picture is a drawing made for this course, not a photograph.',
+          'The picture is an AI reconstruction, not a photograph, so do not use it as evidence. Real launches used gas balloons like these, and also plastic ones shaped like pillows.',
           'The group was the Free Europe Committee, which also ran Radio Free Europe. It was presented as a private group, but the CIA was paying for it. One detailed later study counts about 590,000 balloons carrying about 300 million items. Another count is lower, so the slide says hundreds of thousands.',
           'Animal Farm, by the British writer George Orwell, is about farm animals whose revolution ends with new masters. Readers in Eastern Europe knew what it meant.',
           'Soviet culture traveled too: ballet, books, films, and an exhibition in New York in 1959.'
