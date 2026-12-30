@@ -725,7 +725,7 @@ module.exports = {
       {
         "num": "01",
         "skill": "Making Connections",
-        "text": "Choose ONE pair: West Germany joining NATO and the Warsaw Pact, or missiles in Turkey and missiles in Cuba. Explain how the two events in your pair were connected.",
+        "text": "Choose ONE pair: the Soviet missiles found in Cuba and Kennedy's two promises, or the revolution in Nicaragua and American help for the Contras. Explain how the two events in your pair were connected.",
         "placeholder": "The first event was... The second was... They were connected because..."
       },
       {

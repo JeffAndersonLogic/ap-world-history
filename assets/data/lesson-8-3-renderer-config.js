@@ -165,11 +165,11 @@
     {
       title: 'Missiles for a Friend, about 1960',
       label: 'Chart · US Army Missile Command',
-      alt: 'A hand-lettered chart headed DEPLOYMENT (TURKEY), with a map of Turkey marking Cigli and Izmir on the west coast. Below it: GOVERNMENT-GOVERNMENT AGREEMENT, 28 OCT 59; TECHNICAL ARRANGEMENTS, 1 JUN 60; DEPLOYMENT SITE, CIGLI (1 SQUADRON, 15 MISSILES); INSTALLATION AND CHECKOUT, USAF. The word SECRET is crossed out.',
+      alt: 'A hand-lettered chart headed DEPLOYMENT (TURKEY), with a map of Turkey marking Cigli and Izmir on the west coast. Below it: GOVERNMENT-GOVERNMENT AGREEMENT, 28 OCT 59; TECHNICAL ARRANGEMENTS, 1 JUN 60; DEPLOYMENT SITE, CIGLI (1 SQUADRON, 15 MISSILES); INSTALLATION AND CHECKOUT, USAF. The word SECRET is blacked out at the top and at the bottom. Near each one is the stamp UNCLASSIFIED beside a crossed-out CONFIDENTIAL.',
       url: '../assets/images/commons/jupiter-missile-deployment-in-turkey-1ed783.jpg',
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:Jupiter_missile_deployment_in_Turkey.jpg',
       caption: 'An American army chart about putting nuclear missiles in Turkey, a member of NATO. "Deployment" means putting soldiers or weapons in place. A "squadron" is a military unit. The chart was secret when it was made, and the secret label was crossed out later. Public domain.',
-      prompt: 'NOTICE the date of the agreement and the number of missiles. NOTICE what is written at the very top and bottom of the chart. INFER what Turkey\'s government might gain, and what it might risk. How does the date help you to put the missiles in Cuba, in 1962, in order?'
+      prompt: 'NOTICE the date of the agreement and the number of missiles. NOTICE what is written at the very top and bottom of the chart. INFER what Turkey\'s government might gain, and what it might risk. The Soviet Union sent missiles to Cuba in 1962. Which came first, and why might that matter to Moscow?'
     },
     {
       title: 'A Tank in Angola',

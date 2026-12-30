@@ -67,7 +67,7 @@ NARROWED, REMOVED or NEEDS JEFF.
 
 ## Review findings
 
-### Pass 1, page truth and readability (14 findings: 13 supported, 1 rejected)
+### Pass 1, page truth and readability (14 findings: 13 supported, 1 rejected and later accepted)
 
 | # | Finding | Disposition |
 |---|---|---|
@@ -79,7 +79,7 @@ NARROWED, REMOVED or NEEDS JEFF.
 | 1.6 | Slide 11: "More countries, more bombs" contradicted the deep reading | Fixed. Axis named "Nuclear weapons" as well |
 | 1.7 | "Three more countries with a bomb" leaves out India's 1974 test | Fixed. "More countries" |
 | 1.8 | Guatemala did not show what the "no" was | Fixed. The row says what the president kept when Washington objected |
-| 1.9 | First & 10 question 1 offers a pair that slide 8 later finishes | Rejected. The reading is answered before slide 8, so the slide is feedback on it |
+| 1.9 | First & 10 question 1 offers a pair that slide 8 later finishes | Rejected at first, because the reading is answered before slide 8. Accepted in pass 3, see 3.2 |
 | 1.10 | "Put a finger on Turkey" with no map in the reading | Fixed. "Picture Turkey" |
 | 1.11 | The Nagy prompt asked for a reason that is not on the page | Fixed. "Why Nagy turns to the United Nations for help" |
 | 1.12 | Checkpoint 1 could be passed without the alliance its target names | Fixed. Part 2 is NATO or the Warsaw Pact; criterion, card, deck and model answer changed |
@@ -126,5 +126,14 @@ NARROWED, REMOVED or NEEDS JEFF.
 | 2.10 | Slide 17 notes read as if 36,000 was the peak of the whole war | Fixed. About 36,000 in spring 1976, about 50,000 by 1988 |
 | 2.11 | Slide 10 key line "Same request" contradicted "Not exact twins" | Fixed. "Two members say no, two answers" |
 | 2.12 | Room: "for about two weeks" had no source the reviewer could find | Softened to "The MPLA says that the South African army is leading it" |
+
+### Pass 3, page truth and readability (4 findings, all supported)
+
+| # | Finding | Disposition |
+|---|---|---|
+| 3.1 | Slide 25's example is labeled "from Topic 8.2" but used words that 8.2 did not teach | Fixed. It uses the 8.2 reading's own two words, "free" and "democratic" |
+| 3.2 | First & 10 question 1: slide 8 finishes one pair, and Checkpoint 1 reuses the other | Fixed. Two new pairs, both told in the reading and used in no checkpoint |
+| 3.3 | "Put the missiles in order" was hard to decode | Fixed. "Which came first, and why might that matter to Moscow?" |
+| 3.4 | The chart's alt text left out what the prompt asks about | Fixed |
 
 The pass 1 history reviewer could not open Nagy's full letter. Its words "new Soviet military units entered Hungary" were read by the builder in the published text.

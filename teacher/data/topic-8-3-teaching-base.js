@@ -731,7 +731,7 @@ window.BEHISTORICAL_TEACHING = {
       template: {
         frame: '{{One side}} and {{the other side}} both {{did the same thing}}. But {{one difference}}, because {{a reason}}.',
         exampleLabel: 'Filled in, from Topic 8.2',
-        example: '**Truman** and **Zhdanov** both **told the world in 1947 that there were two sides**. But **Truman blamed rule by force and terror, and Zhdanov blamed empire**, because **Truman was looking at Soviet power in Eastern Europe, and Zhdanov at the empires of America\'s allies**.'
+        example: '**Truman** and **Zhdanov** both **told the world in 1947 that there were two sides**. But **Truman called the American side free, and Zhdanov called the Soviet side democratic**, because **each one wanted his listeners to stand behind his own country**.'
       },
       notes: {
         minutes: 1,
