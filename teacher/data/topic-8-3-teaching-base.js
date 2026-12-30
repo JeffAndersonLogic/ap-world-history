@@ -629,15 +629,15 @@ window.BEHISTORICAL_TEACHING = {
       title: 'A small country takes a superpower to court.',
       footer: 'The United States did not accept the ruling.',
       template: {
-        quote: '... by laying mines in the internal or territorial waters of the Republic of Nicaragua during the first months of 1984, the United States of America has acted ... in breach of its obligations under customary international law ...',
-        attribution: { author: 'International Court of Justice', work: 'Nicaragua v. United States of America', year: '27 June 1986' },
+        quote: '... by laying mines in the internal or territorial waters of the Republic of Nicaragua ... the United States of America has acted ... in breach of its obligations under customary international law ...',
+        attribution: { author: 'International Court of Justice', work: 'Nicaragua v. United States', year: '1986' },
         notice: '**Mines** are bombs left in the water. **In breach of** means breaking. Who broke the law, and how?'
       },
       notes: {
         minutes: 1,
         keys: ['The World Court, 1986', 'Nicaragua brought the case', 'Mines in its harbors', 'A ruling with no army behind it'],
         land: [
-          'The International Court of Justice is the main court of the United Nations. Dots show where words are left out.',
+          'The judgment is dated 27 June 1986. The International Court of Justice is the main court of the United Nations. Dots show where words are left out.',
           'The United States said that the court had no right to hear the case, and it did not take part in the final stage.',
           'Count the times somebody has said no in this lesson: a prime minister, a president, a senate, a congress and a court.'
         ],

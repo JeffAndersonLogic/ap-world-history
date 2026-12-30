@@ -817,11 +817,11 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "footer": "The United States did not accept the ruling.",
       "kc": "KC-6.2.IV.D",
       "template": {
-        "quote": "... by laying mines in the internal or territorial waters of the Republic of Nicaragua during the first months of 1984, the United States of America has acted ... in breach of its obligations under customary international law ...",
+        "quote": "... by laying mines in the internal or territorial waters of the Republic of Nicaragua ... the United States of America has acted ... in breach of its obligations under customary international law ...",
         "attribution": {
           "author": "International Court of Justice",
-          "work": "Nicaragua v. United States of America",
-          "year": "27 June 1986"
+          "work": "Nicaragua v. United States",
+          "year": "1986"
         },
         "notice": "**Mines** are bombs left in the water. **In breach of** means breaking. Who broke the law, and how?"
       }
