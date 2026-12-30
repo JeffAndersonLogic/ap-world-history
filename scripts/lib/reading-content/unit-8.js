@@ -65,7 +65,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "The same day, in Hanoi, in the French colony of Vietnam, a thin man stood in front of a huge crowd and read a declaration. It began, \"All men are created equal.\" Those words come from the American Declaration of Independence. The man, Ho Chi Minh, was using them to tell France that Vietnam was free."
+            "html": "The same day, in Hanoi, a thin man stood in front of a huge crowd and read a declaration. France had ruled Vietnam for decades, as part of French Indochina. It began, \"All men are created equal.\" Those words come from the American Declaration of Independence. The man, Ho Chi Minh, was using them to tell France that Vietnam was free."
           },
           {
             "type": "p",
@@ -84,7 +84,7 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "People in the colonies had asked before. In 1919 a young Vietnamese man in Paris sent the peace conference a list of eight requests. A free press was one of them. The conference did nothing about it. That man was Ho Chi Minh, using an earlier name. After the First World War most hopes for <span class=\"kt\">self-government</span>, people running their own affairs, were let down. The winners kept their colonies. They also took over lands from the losers and ruled them as <span class=\"kt\">mandates</span>."
+            "html": "People in the colonies had spoken up before. In March 1919 Koreans declared their independence from Japan, and Japan crushed the protests. That June a young Vietnamese man in Paris sent the peace conference a list of eight requests. A free press was one of them. The conference did nothing about it. That man was Ho Chi Minh, using an earlier name. After the First World War most hopes for <span class=\"kt\">self-government</span>, people running their own affairs, were let down. The winners kept their colonies. They also took over lands from the losers and ruled them as <span class=\"kt\">mandates</span>."
           },
           {
             "type": "p",
@@ -92,7 +92,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "<em>All</em> peoples? A few weeks later Churchill told Parliament that they had been thinking mainly of the countries of Europe \"now under the Nazi yoke.\" Self-government in the British Empire was \"quite a separate problem.\" In 1942 he was blunter: \"I have not become the King's First Minister in order to preside over the liquidation of the British Empire.\" To liquidate a business is to close it down."
+            "html": "<em>All</em> peoples? A few weeks later Churchill told Parliament that the leaders had been thinking mainly of the countries of Europe \"now under the Nazi yoke.\" Self-government in the British Empire was \"quite a separate problem.\" In 1942 he was blunter: \"I have not become the King's First Minister in order to preside over the liquidation of the British Empire.\" To liquidate a business is to close it down. Roosevelt read the promise more widely. In February 1942 he said that the Charter applied \"to the whole world.\""
           },
           {
             "type": "p",
@@ -138,11 +138,11 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "The war wrecked much of Europe and Asia. It did not wreck the United States. No city on its mainland was bombed, and its factories worked day and night. By one historian's estimate the American economy grew by about 70 percent from 1939 to 1945. The war also paid for a rush of new technology: better radar, penicillin in huge amounts, early computers and the atomic bomb. In August 1945 no other country had that bomb."
+            "html": "The war wrecked much of Europe and Asia. It did not wreck the United States. Its mainland cities escaped the heavy bombing that ruined cities across Europe and Asia, and its factories worked day and night. By one historian's estimate the American economy grew by about 70 percent from 1939 to 1945. The war also paid for a rush of new technology: better radar, penicillin in huge amounts, early computers and the atomic bomb. In August 1945 no other country had that bomb."
           },
           {
             "type": "p",
-            "html": "The Soviet Union's victory looked different. About 27 million of its people were dead, and thousands of its towns and villages were in ruins. Its economy as a whole was no bigger than before the war. But in 1941 it had moved more than 1,500 factories, most of them large, to the east, out of Germany's reach, and built a giant arms industry there. In 1945 it had more than 11 million people in uniform, and its army held Berlin, Warsaw and Budapest. In 1949 it tested an atomic bomb of its own, from a program it had begun during the war."
+            "html": "The Soviet Union's victory looked different. About 27 million of its people were dead, and thousands of its towns and villages were in ruins. Its economy as a whole was no bigger than before the war. But in 1941 it had moved more than 1,500 factories, most of them large, to the east, out of Germany's reach, and built a giant arms industry there. In 1945 it had more than 11 million people in uniform, and its soldiers had taken Berlin and stood across much of Eastern Europe. In 1949 it tested an atomic bomb of its own, from a program it had begun during the war."
           },
           {
             "type": "p",
@@ -151,7 +151,7 @@ module.exports = {
         ],
         "callout": {
           "label": "AP Thinking, Continuity and Change",
-          "raw": "<p><strong>Power is always compared.</strong> The Soviet Union was badly hurt, and it still rose. It had built a huge army and arms industry, Germany and Japan were beaten, France had been occupied, and Britain was in debt. A balance can shift because one side gets heavier, or because the other side gets lighter. Which happened here?</p>"
+          "raw": "<p><strong>Power is always compared.</strong> A balance can shift because one side gets heavier, or because the other side gets lighter. Look back at Section 3, and then at this one. Which happened here? What is your evidence?</p>"
         }
       },
       {
@@ -165,11 +165,11 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "This time the answer was different. In October 1945 delegates from Africa and the Caribbean met in Manchester, England, at a <span class=\"kt\">Pan-African</span> Congress. Pan-Africans believed that people of African descent everywhere shared one struggle. \"We are determined to be free,\" they wrote. <span class=\"kt\">Anti-imperialist</span> feeling, the refusal to live under someone else's empire, was growing across Asia and Africa."
+            "html": "But the empires were weaker now, and more people were pushing against them. In October 1945 delegates from Africa and the Caribbean met in Manchester, England, at a <span class=\"kt\">Pan-African</span> Congress. Pan-Africans believed that people of African descent everywhere shared one struggle. \"We are determined to be free,\" they wrote. <span class=\"kt\">Anti-imperialist</span> feeling, the refusal to live under someone else's empire, was growing across Asia and Africa."
           },
           {
             "type": "p",
-            "html": "Between 1946 and 1949 the Philippines, India, Pakistan, Burma, Ceylon and Indonesia all became independent. The United States had set the date for the Philippines back in 1934. In India people organized, went on strike and refused orders until ruling them cost more than a weakened Britain could pay. Indonesians fought for four years before the Dutch gave way. Empires had begun to dissolve, and new states were taking their place. This is called <span class=\"kt\">decolonization</span>. It had only begun. In 1950 most of Africa was still ruled from Europe."
+            "html": "The Philippines became independent in 1946, India and Pakistan in 1947, and Burma and Ceylon in 1948. The United States had set a timetable for the Philippines back in 1934. In India people organized, went on strike and refused orders. That made British rule harder to keep up, and Britain's debts added to the pressure to leave. Indonesia declared its independence in 1945 and fought for four years before the Dutch gave way in 1949. Empires had begun to dissolve, and new states were taking their place. This is called <span class=\"kt\">decolonization</span>. It had only begun. In 1950 most of Africa was still ruled from Europe."
           }
         ],
         "callout": {
@@ -184,19 +184,19 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "Now watch the two stories meet. On 20 February 1947 the British government told Parliament that it would hand over power in India no later than June 1948. The next day a British diplomat in Washington brought the American government two notes. Britain had been paying to support the governments of Greece and Turkey, partly to keep out Soviet influence. Now it found it \"impossible to grant further financial assistance to Greece.\" Would the United States take over?"
+            "html": "Now watch the two stories meet. On 20 February 1947 the British government told Parliament that it would hand over power in India no later than June 1948. The next day a British diplomat in Washington brought the American government two notes. Britain had been paying to support the government of Greece and helping to arm Turkey, partly to keep out Soviet influence. Now it found it \"impossible to grant further financial assistance to Greece,\" and it could offer Turkey no new loans. Would the United States take over?"
           },
           {
             "type": "p",
-            "html": "It would. On 12 March President Harry Truman asked Congress for the money. Britain, he said, had to begin \"reducing or liquidating its commitments in several parts of the world.\" That was Churchill's word, less than five years later. One power was stepping back, and another was stepping in."
+            "html": "On 12 March President Harry Truman asked Congress for the money, and in May Congress agreed. Britain, he said, had to begin \"reducing or liquidating its commitments in several parts of the world.\" That was Churchill's word, less than five years later. One power was stepping back, and another was stepping in."
           },
           {
             "type": "p",
-            "html": "The one country strong enough to challenge the United States was the Soviet Union. The two allies had been partners because they shared an enemy, not because they trusted each other. The United States had refused even to recognize the Soviet government until 1933. At the <span class=\"kt\">Yalta Conference</span> in February 1945 their leaders and Churchill had promised the freed countries of Europe \"the right of all people to choose the form of government under which they will live.\" It was the Atlantic Charter's sentence again. In much of Eastern Europe, where the Soviet army stood, that promise was not kept either."
+            "html": "The one country strong enough to challenge the United States was the Soviet Union. The two allies had been partners because they shared an enemy, not because they trusted each other. The United States had refused even to recognize the Soviet government until 1933. At the <span class=\"kt\">Yalta Conference</span> in February 1945 their leaders and Churchill had promised the freed countries of Europe \"the right of all people to choose the form of government under which they will live.\" It was the Atlantic Charter's promise again, in nearly the same words. In much of Eastern Europe, where the Soviet army stood, that promise was not kept either."
           },
           {
             "type": "p",
-            "html": "So this was the world in which the Cold War began. The old empires were weaker, two allies were stronger than anyone else, and people in the colonies were done waiting. New states were appearing, and most of them had not chosen a side. What did the two allies disagree about? That is Topic 8.2."
+            "html": "So this was the world in which the Cold War began. The old empires were weaker, two allies were stronger than anyone else, and many people in the colonies were done waiting. New states were appearing. Their governments, not a ruler far away, would now decide whom to trade with, whose soldiers to let in, and whose side to take, if any. What did the two allies disagree about? That is Topic 8.2."
           }
         ],
         "callout": {
@@ -205,15 +205,15 @@ module.exports = {
         }
       }
     ],
-    "takeaway": "The <strong>context</strong> of the Cold War is a world in which the Second World War had moved the power. The <strong>old empires</strong> came out weaker in money, soldiers and reputation. <strong>Two allies</strong> came out on top: the United States with a huge economy and new technology, and the Soviet Union with a huge army and terrible losses. People in the <strong>colonies</strong>, let down after the First World War, now insisted on governing themselves, and between 1946 and 1949 new states appeared. Some things kept going: empires tried to come back, most of Africa was still ruled from Europe in 1950, and the two allies had never fully trusted each other.",
+    "takeaway": "The <strong>context</strong> of the Cold War is a world in which the Second World War had moved the power. The <strong>old empires</strong> came out weaker in money, soldiers and reputation. <strong>Two allies</strong> came out on top: the United States with a huge economy and new technology, and the Soviet Union with a huge army and terrible losses. Many people in the <strong>colonies</strong>, let down after the First World War, insisted on governing themselves, and this time some of them succeeded: new states appeared, with their own decisions to make. Some things kept going: empires tried to come back, most of Africa was still ruled from Europe in 1950, and the two allies had never fully trusted each other.",
     "checkBadge": "Check Your Thinking",
     "checkTitle": "Three Questions, One Bigger Picture",
     "questions": [
       {
         "num": "01",
         "skill": "Continuity & Change",
-        "text": "Compare the people in the colonies who spoke up in 1919 with those who spoke up in 1945. Explain ONE thing that stayed the same, and ONE thing that was different the second time.",
-        "placeholder": "One thing that stayed the same was... One thing that was different was..."
+        "text": "Compare the list Ho Chi Minh sent in 1919 with ONE statement from 1945: his declaration in Hanoi, or the words of the delegates in Manchester. Explain ONE thing that is the same, and ONE thing that is different.",
+        "placeholder": "One thing that is the same is... One thing that is different is..."
       },
       {
         "num": "02",

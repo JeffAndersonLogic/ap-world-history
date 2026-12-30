@@ -10,6 +10,7 @@
  */
 
 const { WIDTH, HEIGHT, project, pathFor, LAND, zone } = require('./map-frame');
+const { landPath, countriesPath } = require('./map-countries');
 
 const INK = '#1A1C1D';
 const SLATE = '#3E4447';
@@ -290,9 +291,12 @@ function renderMap(spec) {
   }
   const [, equator] = project(0, 0);
 
-  const landLayer = Object.entries(LAND)
-    .map(([key, pts]) => `<path id="land-${key}" d="${pathFor(pts)}"/>`)
-    .join('\n    ');
+  const realOutlines = spec.outlines === 'countries';
+  const landLayer = realOutlines
+    ? `<path id="land-world" d="${landPath()}" style="stroke-width:1.5"/>`
+    : Object.entries(LAND)
+      .map(([key, pts]) => `<path id="land-${key}" d="${pathFor(pts)}"/>`)
+      .join('\n    ');
 
   // Reserve the fixed furniture first, then place labels around it: city markers,
   // then region names, then route badges. Labels get a paper halo so they read
@@ -352,7 +356,9 @@ function renderMap(spec) {
     const [cx, cy] = project(lon, lat);
     const [, edge] = project(lon, lat - rLat);
     const palette = tone(h.tone);
-    highlightShapes.push(ellipse(h.zone, h.tone, h.opacity == null ? 0.5 : h.opacity));
+    highlightShapes.push(realOutlines && h.countries
+      ? `<path d="${countriesPath(h.countries, h.eastLimit)}" fill="${palette.fill}" fill-opacity="${h.opacity == null ? 0.85 : h.opacity}" stroke="${palette.stroke}" stroke-width="2" stroke-linejoin="round"/>`
+      : ellipse(h.zone, h.tone, h.opacity == null ? 0.5 : h.opacity));
     if (!h.label) return '';
     const labelLines = wrap(h.label, 16);
     // Georgia bold capitals measure 11 to 17px a character at this size; 16 is

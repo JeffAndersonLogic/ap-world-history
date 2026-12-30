@@ -114,7 +114,7 @@ window.BEHISTORICAL_LESSON = {
         title: "I. One Day, Two Ceremonies",
         bullets: [
           "On **2 September 1945** Japan signed its surrender on an American battleship in Tokyo Bay. The Second World War was over.",
-          "The same day, in Hanoi, **Ho Chi Minh** declared that Vietnam, a French colony, was independent. He began with \"All men are created equal,\" from the American Declaration of Independence.",
+          "The same day, in Hanoi, **Ho Chi Minh** declared that Vietnam, which France had ruled for decades, was independent. He began with \"All men are created equal,\" from the American Declaration of Independence.",
           "One ceremony showed who was now strong. The other showed who was done waiting.",
           "The **Cold War** was the long struggle between the United States and the Soviet Union that began soon afterward. Its **context** is the bigger picture around it: what was going on, and how that shaped it."
         ],
@@ -128,9 +128,9 @@ window.BEHISTORICAL_LESSON = {
       {
         title: "II. A Promise With Small Print",
         bullets: [
-          "After the First World War most hopes for **self-government**, people running their own affairs, were let down. In **1919** the same Ho Chi Minh, under an earlier name, sent the peace conference a list of eight requests. The conference did nothing about it.",
+          "After the First World War most hopes for **self-government**, people running their own affairs, were let down. In **1919** the same Ho Chi Minh, under an earlier name, sent the peace conference a list of eight requests. The conference did nothing about it. That March Koreans had declared independence from Japan, and Japan crushed the protests.",
           "In **August 1941** Franklin Roosevelt and Winston Churchill agreed on the **Atlantic Charter**. It spoke of \"the right of all peoples to choose the form of government under which they will live.\"",
-          "Churchill told Parliament that they had been thinking mainly of Europe \"now under the Nazi yoke.\" Self-government in the British Empire was \"quite a separate problem.\"",
+          "Churchill told Parliament that the leaders had been thinking mainly of Europe \"now under the Nazi yoke.\" Self-government in the British Empire was \"quite a separate problem.\" Roosevelt said in 1942 that the Charter applied \"to the whole world.\"",
           "People in the colonies read it as written. In **1943** the Nigerian editor **Nnamdi Azikiwe** took a paper to London called \"The Atlantic Charter and British West Africa.\" The African National Congress in South Africa said that the \"acid test\" of the promise was whether it applied to Africa."
         ],
         image: {
@@ -158,9 +158,9 @@ window.BEHISTORICAL_LESSON = {
       {
         title: "IV. Two Allies Come Out on Top",
         bullets: [
-          "**Economic gains.** No city on the American mainland was bombed. By one historian's estimate the American economy grew by about **70 percent** from 1939 to 1945.",
+          "**Economic gains.** American cities on the mainland escaped the heavy bombing that ruined cities across Europe and Asia. By one historian's estimate the American economy grew by about **70 percent** from 1939 to 1945.",
           "**Technological gains.** The war paid for better radar, huge amounts of penicillin, early computers and the **atomic bomb**. In August 1945 only the United States had it.",
-          "**The Soviet Union** paid more than anyone: about **27 million** dead, and thousands of towns and villages in ruins. But it had moved more than **1,500 factories**, most of them large, to the east and built a giant arms industry. It had more than 11 million people in uniform. In 1949 it tested its own atomic bomb, from a program it had begun during the war.",
+          "**The Soviet Union** paid a terrible price: about **27 million** dead, and thousands of towns and villages in ruins. But it had moved more than **1,500 factories**, most of them large, to the east and built a giant arms industry. It had more than 11 million people in uniform. In 1949 it tested its own atomic bomb, from a program it had begun during the war.",
           "Before the war there were several great powers. Now two **superpowers** stood far above the rest. That is a shift in the **balance of power**, the way strength is shared out among countries."
         ],
         image: {
@@ -175,7 +175,7 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "In 1945 about **750 million** people, almost a third of the world, lived under colonial rule. The empires did not plan to let them all go. The Dutch sent soldiers back to Indonesia. The French went back to Vietnam and were at war there by the end of 1946.",
           "In **October 1945** delegates from Africa and the Caribbean met in Manchester, England, at the Fifth **Pan-African** Congress. \"We are determined to be free,\" they wrote.",
-          "This **anti-imperialist** feeling helped to break up empires. In India people organized, went on strike and refused orders until ruling them cost more than a weakened Britain could pay. Indonesians fought for four years. Between **1946 and 1949** the Philippines, India, Pakistan, Burma, Ceylon and Indonesia became independent. This is **decolonization**.",
+          "This **anti-imperialist** feeling helped to break up empires. In India people organized, went on strike and refused orders. That made British rule harder to keep up, and Britain's debts added to the pressure to leave. Between **1946 and 1948** the Philippines, India, Pakistan, Burma and Ceylon became independent. Indonesia declared independence in **1945** and fought for four years before the Dutch gave way in **1949**. This is **decolonization**.",
           "It had only begun. In 1950 most of Africa was still ruled from Europe."
         ],
         image: {
@@ -189,9 +189,9 @@ window.BEHISTORICAL_LESSON = {
         title: "VI. Two Days in February",
         bullets: [
           "On **20 February 1947** the British government told Parliament that it would hand over power in India by June 1948 at the latest.",
-          "The **next day** a British diplomat in Washington handed over two notes. Britain had been paying to support Greece and Turkey, partly to keep out Soviet influence. It could not go on. Would the United States take over?",
-          "On **12 March** President Harry Truman asked Congress for the money. One power was stepping back, and another was stepping in.",
-          "The two superpowers had been partners because they shared an enemy. The United States had not even recognized the Soviet government until **1933**. At **Yalta** in February 1945 they promised freed Europe \"the right of all people to choose the form of government under which they will live.\" It was the Charter's sentence again. In much of Eastern Europe, where the Soviet army stood, the promise was not kept."
+          "The **next day** a British diplomat in Washington handed over two notes. Britain had been paying to support the government of Greece and helping to arm Turkey, partly to keep out Soviet influence. It could give Greece no more money and Turkey no new loans. Would the United States take over?",
+          "On **12 March** President Harry Truman asked Congress for the money, and in May Congress agreed. One power was stepping back, and another was stepping in.",
+          "The two superpowers had been partners because they shared an enemy. The United States had not even recognized the Soviet government until **1933**. At **Yalta** in February 1945 they promised freed Europe \"the right of all people to choose the form of government under which they will live.\" It was the Charter's promise again, in nearly the same words. In much of Eastern Europe, where the Soviet army stood, the promise was not kept."
         ],
         image: {
           title: "East meets West, April 1945",
@@ -204,9 +204,9 @@ window.BEHISTORICAL_LESSON = {
         title: "VII. Zoom Out",
         bullets: [
           "**What kept going:** the hope for self-government, the empires' wish to stay, and the distrust between the two allies.",
-          "**What changed:** who had the power, and who was willing to wait.",
+          "**What changed:** who had the power, and what people in the colonies were now able to win.",
           "**From list to context:** a list says what else was happening. Context says how it shaped the event.",
-          "Two strong allies were left, and they did not trust each other. New states were appearing, and most had not chosen a side. **What did they disagree about?** That is Topic 8.2."
+          "Two strong allies were left, and they did not trust each other. New states were appearing, and their own governments would now decide whom to trade with, whose soldiers to let in, and whose side to take, if any. **What did they disagree about?** That is Topic 8.2."
         ],
         image: {
           title: "Yalta, February 1945",
@@ -221,12 +221,12 @@ window.BEHISTORICAL_LESSON = {
     title: "Map: Who Had Left an Empire by 1950?",
     url: "../assets/images/instructional-maps/topic-8-1.svg",
     sourceUrl: "../assets/images/instructional-maps/topic-8-1.svg",
-    caption: "A BeHistorical instructional map: the two superpowers, the new states of 1946 to 1949, and the part of the world where colonial rule went on. Shaded regions are approximate, not borders.",
-    intro: "Three colors: the two countries that came out of the war far stronger than the rest, the places that became independent between 1946 and 1949, and the continent that was still mostly ruled from Europe in 1950.",
+    caption: "A BeHistorical instructional map: the two superpowers, the new states of 1946 to 1949, and the part of the world where colonial rule went on. It is drawn with modern outlines, so its borders are not exactly those of 1950.",
+    intro: "Three colors: the two countries that came out of the war far stronger than the rest, the new states of 1946 to 1949, and the continent that was still mostly ruled from Europe in 1950.",
     prompt: "Find the new states of 1946 to 1949. Which part of the world are they in? Then look at Africa. What does the map show changing, and what does it show staying the same? Finish with a prediction: why might both superpowers pay attention to the new states?",
     notes: [
-      "**Tan** marks the two superpowers. **Green** marks places that became independent from 1946 to 1949. **Purple** marks Africa, where almost every country was still a colony or under European control in 1950.",
-      "In 1950 the independent states of Africa were Ethiopia, Liberia, Egypt and South Africa. In South Africa a white minority ruled.",
+      "**Tan** marks the two superpowers. **Green** marks the new states of 1946 to 1949. Pakistan was in two parts, with India between them. Indonesia declared its independence in 1945, and the Dutch accepted it in 1949. **Purple** marks the parts of Africa that were still colonies or under outside control in 1950.",
+      "The independent states of Africa in 1950 are left unshaded: Ethiopia, Liberia, Egypt and South Africa. In South Africa a white minority ruled.",
       "Hanoi is marked because Vietnam declared its independence in 1945, but in 1950 France was still fighting to keep it.",
       "Not every colony or new state is shaded. Britain, France, the Netherlands, Belgium, Portugal and Spain all still held colonies in 1950."
     ]

@@ -45,7 +45,7 @@ const LESSON = '../unit-8/lesson-8-1-cold-war-stage.html#modules';
 const ROWS = {
   empires: { name: 'Old empires', note: 'Britain, France, the Netherlands', cells: ['Ruled most of ==Africa== and much of ==Asia==', '==Beaten in Asia==; short of ==money==', 'Fighting to come back; Britain sets a date to ==leave India=='] },
   allies: { name: 'Two allies', note: 'United States, Soviet Union', cells: ['Two of ==several== great powers', 'US: a bigger ==economy==, new ==technology==. USSR: a huge ==army==, huge losses', '==Two superpowers==, far above the rest'] },
-  colonized: { name: 'Colonized people', note: 'Asia, Africa, the Caribbean', cells: ['Asked in ==1919==; let down', 'Fought in the war; read the ==Atlantic Charter==', '"Determined to be ==free=="; the first new states'] }
+  colonized: { name: 'Colonized people', note: 'Asia, Africa, the Caribbean', cells: ['Hopes after ==1919==, mostly ==let down==', 'Fought in the war; read the ==Atlantic Charter==', 'Manchester: "determined to be ==free=="; the first new states'] }
 };
 const ORDER = ['empires', 'allies', 'colonized'];
 const chart = (done, now) => ({
@@ -69,7 +69,7 @@ window.BEHISTORICAL_TEACHING = {
       'The objective says context, not causes. Today asks what kind of world the Cold War began in, not who started it.',
       'Teach both Key Concepts as one story: the war moved power away from the old empires and toward two allies.',
       'Technological and economic gains. Teach both halves.',
-      'The victors did not all gain. Britain won and came out poor. The Soviet Union won and lost about 27 million people.',
+      'The victors did not all gain. Britain won and came out in debt. The Soviet Union won and lost about 27 million people.',
       'Zoom out with three questions: What was already going on? What changed? What did that make possible?'
     ],
     should: [
@@ -294,7 +294,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         rows: [
           { label: 'The ship', text: 'American. The war is **over**.' },
-          { label: 'The square', text: 'In a French colony. **Ho Chi Minh** says it is free.' }
+          { label: 'The square', text: 'France has ruled here for decades. **Ho Chi Minh** says Vietnam is free.' }
         ],
         provesLabel: 'Ask',
         proves: 'One shows who is **strong**. What does the other show?'
@@ -362,7 +362,7 @@ window.BEHISTORICAL_TEACHING = {
       title: 'August 1941: a new promise.',
       template: {
         steps: [
-          { label: 'Who', text: 'Franklin **Roosevelt** and Winston **Churchill** agree on the Atlantic Charter, 14 August 1941.' },
+          { label: 'Who', text: 'Franklin **Roosevelt** and Winston **Churchill** announce the Atlantic Charter, 14 August 1941.' },
           { label: 'The words', key: true, text: '"... the right of all peoples to choose the form of government under which they will live ..."' },
           { label: 'Ask', text: 'Who are "**all peoples**"? Who might read this and think it meant them?' }
         ]
@@ -381,7 +381,7 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       phase: 'smallprint', kind: 'fine-print', eyebrow: 'II · A Promise With Small Print · Read It Closely', kc: HOPE,
-      title: 'Churchill explains who it was for.',
+      title: 'Churchill says whom he had in mind.',
       template: {
         docTitle: 'Winston Churchill, 1941 and 1942',
         quoted: true, notesLabel: 'What it means',
@@ -398,10 +398,11 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'Three quotations from two speeches. The first two are from one speech to Parliament, less than a month after the Charter.',
           'He did speak of colonies moving slowly toward self-government. He did not think the Charter was a promise to them.',
+          'Roosevelt read it more widely. On 23 February 1942 he said on the radio that the Charter applied "not only to the parts of the world that border the Atlantic but to the whole world." The two men who announced it did not agree about whom it covered.',
           'Have students write down "liquidation." It comes back in section VI, from an American president.'
         ],
         ask: 'Does Churchill think he is breaking the promise?',
-        listenFor: 'No. He thinks it was never made to the colonies. The people in the colonies disagreed.'
+        listenFor: 'No. He thinks it was never made to the colonies. Many people in the colonies disagreed, and Roosevelt said it applied to the whole world.'
       }
     },
     {
@@ -470,7 +471,7 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       phase: 'money', kind: 'scene-case', eyebrow: 'III · The Old Empires Come Out Weaker · The Money', kc: HOPE,
-      title: 'Britain wins the war and runs out of money.',
+      title: 'Britain wins the war and cannot pay its way.',
       template: {
         steps: [
           { label: 'Cut off', text: 'August 1945: the United States stops **Lend-Lease**, its supplies to allies' },
@@ -500,7 +501,7 @@ window.BEHISTORICAL_TEACHING = {
       footer: 'By **one historian\'s estimate**, the American economy in 1945 was bigger than those of **Britain, France, the Soviet Union, Germany, Italy and Japan** put together.',
       template: {
         beats: [
-          { label: 'At home', text: 'No city on the American mainland is **bombed**.' },
+          { label: 'At home', text: 'Mainland cities escape the **heavy bombing** of the war.' },
           { label: '1939 to 1945', key: true, text: 'The economy grows by about **70 percent**.' },
           { label: 'Elsewhere', text: 'Much of Europe and Asia is **in ruins**.' }
         ]
@@ -511,7 +512,7 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'The photograph shows a worker riveting parts for a B-17 bomber in Long Beach, California, during the war.',
           'The figures are Mark Harrison\'s, from The Economics of World War II (1998), with his later correction to the Soviet figures. He compares the United States with Britain, France, Italy, the Soviet Union, Germany, Austria and Japan. The adding up is ours.',
-          'Hawaii was bombed, at Pearl Harbor, which is why the slide says the mainland.'
+          'Say "heavy bombing." Pearl Harbor, in Hawaii, was bombed in 1941, and Japan floated balloon bombs across the Pacific. One exploded over Omaha, Nebraska, in April 1945 and did no damage.'
         ],
         ask: 'Why would a war shrink one country\'s economy and grow another\'s?',
         listenFor: 'Where the fighting happened, and who was selling to everyone else.'
@@ -523,7 +524,7 @@ window.BEHISTORICAL_TEACHING = {
       template: {
         caption: 'The first atomic explosion, New Mexico, 16 July 1945, a fraction of a second after it began',
         steps: [
-          { label: 'Radar', text: 'Finds ships and planes in the dark. A British breakthrough, **mass-produced** in America.' },
+          { label: 'Radar', text: 'Finds ships and planes in the dark. Britain shares a key part; America **mass-produces** it.' },
           { label: 'Penicillin', text: 'The United States makes **300 times** more in 1945 than in 1943.' },
           { label: 'Computers', text: 'An early electronic one is built for the **US Army**.' },
           { label: 'The bomb', key: true, text: 'In August 1945 only **one country** has it.' }
@@ -534,7 +535,7 @@ window.BEHISTORICAL_TEACHING = {
         keys: ['Technological half of the KC', 'Governments paid; scientists shared', 'Penicillin: a gain for everyone later', 'One country with the bomb, until 1949', 'The arms race is 8.3'],
         land: [
           'The picture is a real photograph from 16 July 1945, taken 0.016 seconds after the explosion began. The dome is about 200 meters high.',
-          'Britain gave the United States its key radar invention in 1940. British and Canadian scientists worked on the bomb too, but only the United States came out of the war able to build one.',
+          'In 1940 Britain gave the United States a new part, the cavity magnetron, that made powerful radar small enough to fit in a plane. Several countries had already built radar sets of their own. British and Canadian scientists worked on the bomb too, but only the United States came out of the war able to build one.',
           'American penicillin output went from about 21 billion units in 1943 to about 7 trillion in 1945. The computer is ENIAC, finished at the end of 1945 to calculate the paths of shells.',
           'Leave the arms race for Topic 8.3.'
         ],
@@ -544,13 +545,13 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       phase: 'soviet', kind: 'story-scene', eyebrow: 'IV · Two Allies Come Out on Top · The Soviet Union', kc: SHIFT,
-      title: 'The Soviet Union pays more, and still rises.',
+      title: 'The Soviet Union pays a terrible price, and still rises.',
       template: {
         caption: 'The Ural Mountains, winter 1941: workers unload machines for a moved factory',
         steps: [
           { label: 'The cost', text: 'About **27 million** people dead. Thousands of towns and villages in ruins.' },
           { label: '1941', text: 'More than **1,500 factories** move east, away from the Germans.' },
-          { label: '1945', text: 'More than **11 million** in uniform. The army holds Berlin, Warsaw and Budapest.' },
+          { label: '1945', text: 'More than **11 million** in uniform. The army has taken Berlin and stands across Eastern Europe.' },
           { label: '1949', key: true, text: 'It tests an **atomic bomb** of its own, begun during the war.' }
         ]
       },
@@ -558,9 +559,9 @@ window.BEHISTORICAL_TEACHING = {
         minutes: 3,
         keys: ['About 27 million dead', 'Economy no bigger than 1939', 'The gain is military and industrial', 'The army stands in Eastern Europe', 'Gained AND lost: say both'],
         land: [
-          'Give the number of dead a moment. It is more than any other country lost.',
+          'Give the number of dead a moment before you go on.',
           'The whole Soviet economy in 1945 was no bigger than in 1939. What grew was the arms industry in the east and the army.',
-          'By then Soviet soldiers held most of Eastern Europe. That matters in section VI and in Topic 8.2.',
+          'By then Soviet soldiers stood across most of Eastern Europe. They had captured Berlin, and from July 1945 four Allies shared the occupation of the city. That matters in section VI and in Topic 8.2.',
           'The picture is a reconstruction made with AI, not a photograph. It imagines the winter of 1941, when factories were taken apart, put on trains and rebuilt in the east, many of them by women, older men and teenagers.'
         ],
         ask: 'How can a country that lost so much be a superpower?',
@@ -607,8 +608,8 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       phase: 'comeback', kind: 'story-steps', eyebrow: 'V · The Empires Try to Come Back', kc: HOPE,
-      title: 'The empires did not plan to leave.',
-      footer: 'This is **continuity**: the old rulers still wanted to rule.',
+      title: 'France and the Netherlands try to come back.',
+      footer: 'This is **continuity**: old rulers still wanted to rule.',
       template: {
         steps: [
           { label: '1945', text: 'About **750 million** people, almost a third of the world, live under colonial rule.' },
@@ -619,7 +620,7 @@ window.BEHISTORICAL_TEACHING = {
       },
       notes: {
         minutes: 2,
-        keys: ['750 million, almost a third', 'Indonesia: 17 August 1945', 'The Dutch and French return', 'War in Vietnam by December 1946', 'Weaker, not finished'],
+        keys: ['750 million, almost a third', 'Not every empire: the US had a timetable to leave', 'Indonesia: 17 August 1945', 'The Dutch and French return', 'War in Vietnam by December 1946', 'Weaker, not finished'],
         land: [
           'The figure of 750 million is the United Nations\' own.',
           'British troops arrived first in both Indonesia and southern Vietnam, to take the Japanese surrender. The Dutch and the French came back behind them.',
@@ -631,12 +632,12 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       phase: 'manchester', kind: 'cine-quote', eyebrow: 'V · The Empires Try to Come Back · Manchester', kc: HOPE,
-      title: 'This time the answer is different.',
+      title: 'Delegates in Manchester answer the empires.',
       template: {
         quote: 'We are determined to be free. We want education. We want the right to earn a decent living ...',
         who: 'Fifth Pan-African Congress, “The Challenge to the Colonial Powers”',
         when: 'October 1945. Pan-African: people of African descent everywhere share one struggle.',
-        question: 'Compare this with **1919**. Is this asking, or telling? Which word shows it?'
+        question: 'Compare this with the **list of 1919**. Is this asking, or telling? Which word shows it?'
       },
       notes: {
         minutes: 2,
@@ -645,7 +646,7 @@ window.BEHISTORICAL_TEACHING = {
           'The picture is a reconstruction made with AI, not a photograph, and nobody in it is a real person.',
           'Delegates from Africa and the Caribbean met in a town hall in Manchester. Among them were Kwame Nkrumah and Jomo Kenyatta, who would later lead Ghana and Kenya. They return in 8.5.',
           'The same statement says that if the Western world is still "determined to rule mankind by force," then Africans, "as a last resort," may have to use force to win freedom.',
-          'In 1919 a list went to the winners. In 1945 the delegates tell the colonial powers what they are going to do. A second statement from the same meeting speaks to workers and farmers in the colonies.'
+          'Compare two documents, not two generations. The list from Paris in 1919 made requests. This statement tells the colonial powers what the delegates are going to do. Not everyone was polite in 1919: that March Koreans declared independence from Japan, and Japan crushed the protests. A second statement from the same meeting speaks to workers and farmers in the colonies.'
         ],
         ask: 'Is this asking, or telling? Which word shows it?',
         listenFor: 'Telling. "Determined."',
@@ -662,14 +663,14 @@ window.BEHISTORICAL_TEACHING = {
           { year: 1946.5, label: 'July 1946', text: 'The Philippines, from the United States' },
           { year: 1947.6, label: 'Aug. 1947', text: 'India and Pakistan, from Britain' },
           { year: 1948.05, label: '1948', text: 'Burma and Ceylon, from Britain' },
-          { year: 1949.95, label: 'Dec. 1949', text: 'Indonesia, from the Netherlands' }
+          { year: 1949.95, label: 'Dec. 1949', text: 'Indonesia, declared in 1945: the Dutch accept it' }
         ]
       },
       notes: {
         minutes: 2,
         keys: ['Six of the new states, 1946 to 1949', 'Three empires\' lands, one direction', 'Ceylon is now Sri Lanka', 'Africa 1950: the continuity', 'Fill in row 3 of the chart'],
         land: [
-          'In India people organized, went on strike and refused orders until ruling them cost more than a weakened Britain could pay. Indonesians fought. That is how the feeling helped to break up empires. The Philippines are different: a United States law of 1934, after a long Filipino campaign, had already set the date.',
+          'In India people organized, went on strike and refused orders, which made British rule harder to keep up. Britain\'s debts and the deadlock in talks between Indian leaders added to the pressure to leave. Indonesians fought. That is how the feeling helped to break up empires. The Philippines are different: a United States law of 1934, after a long Filipino campaign, had already set a timetable.',
           'This is the "dissolution of empires and the restructuring of states" in the Key Concept. It is not a full list: Transjordan, for example, left British control in 1946.',
           'Burma became independent in January 1948 and Ceylon in February. Burma is now Myanmar, and Ceylon is Sri Lanka. Indonesia had declared its independence in 1945 and fought for four years before the Netherlands accepted it.',
           'In 1950 the independent states of Africa were Ethiopia, Liberia, Egypt and South Africa, where a white minority ruled. Libya followed in 1951.',
@@ -686,21 +687,21 @@ window.BEHISTORICAL_TEACHING = {
         effectLabel: 'What it tells us',
         messages: [
           { date: '20 February 1947', from: 'British government', to: 'Parliament', quoted: true, text: '... transference of power into responsible Indian hands by a date not later than June, 1948.', effect: 'Britain sets a date to leave **India**.' },
-          { date: '21 February', from: 'British embassy', to: 'US State Department', quoted: true, key: true, text: '... impossible to grant further financial assistance to Greece.', effect: 'Britain had been paying for governments that would keep out **Soviet influence**. Will the United States take over?' },
-          { date: '12 March', from: 'President Truman', to: 'Congress', quoted: true, text: '... reducing or liquidating its commitments in several parts of the world ...', effect: 'He says this of **Britain**, and asks for the money. The United States steps in.' }
+          { date: '21 February', from: 'British embassy', to: 'US State Department', quoted: true, key: true, text: '... impossible to grant further financial assistance to Greece.', effect: 'Britain had been paying to help keep out **Soviet influence**. Will the United States take over?' },
+          { date: '12 March', from: 'President Truman', to: 'Congress', quoted: true, text: '... reducing or liquidating its commitments in several parts of the world ...', effect: 'He says this of **Britain**, and asks for the money. Congress agrees in **May**.' }
         ],
         source: 'Hansard; Foreign Relations of the United States, 1947, vol. V; Avalon Project, Yale Law School.'
       },
       notes: {
         minutes: 3,
-        keys: ['One day apart', 'India: a date to leave', 'Greece and Turkey: no more money', 'Truman uses Churchill\'s word', 'One steps back, one steps in'],
+        keys: ['One day apart', 'India: a date to leave', 'Greece: no more money. Turkey: no new loans', 'Truman uses Churchill\'s word', 'One steps back, one steps in'],
         land: [
-          'Slip one: Prime Minister Attlee\'s government to Parliament. Slip two: a note handed over in Washington the next day. There was a second note, about Turkey.',
+          'Slip one: Prime Minister Attlee\'s government to Parliament. Slip two: a note handed over in Washington the next day. There was a second note, which said that Britain could offer Turkey no further credits. Britain still offered some equipment and advisers. What it could no longer do was pay.',
           'Slip three: "liquidating" is Churchill\'s word of November 1942, less than five years later.',
           'Truman\'s speech also set out a policy. That is Topic 8.2. Use it here only for what it says about Britain.'
         ],
         ask: 'What does one power stepping back make possible for another?',
-        listenFor: 'It leaves a gap, and someone will fill it. Then add: new states are appearing, and most have not chosen a side. Why would that matter to two strong allies who do not trust each other? Do not write the full context sentence for them: the Skill Builder asks for it.'
+        listenFor: 'It leaves a gap, and someone will fill it. Then add: new states are appearing, and their own governments now decide whom to trade with, whose soldiers to let in, and whose side to take, if any. Why would that matter to two strong allies who do not trust each other? Do not write the full context sentence for them: the Skill Builder asks for it.'
       }
     },
     {
@@ -711,20 +712,20 @@ window.BEHISTORICAL_TEACHING = {
         steps: [
           { label: 'Until 1933', text: 'The United States refuses to **recognize** the Soviet government.' },
           { label: '1941 to 45', text: 'They are partners because they have the same **enemy**.' },
-          { label: 'Feb. 1945', text: 'At **Yalta** they repeat the Charter\'s sentence. Freed Europe will choose its own governments.' },
+          { label: 'Feb. 1945', text: 'At **Yalta** they repeat the Charter\'s promise. Freed Europe will choose its own governments.' },
           { label: 'After', key: true, text: 'In much of Eastern Europe, where the Soviet army stands, the promise is **not kept**.' }
         ]
       },
       notes: {
         minutes: 2,
-        keys: ['A posed photograph: say so', 'Distrust is older than the war', 'Yalta repeats the Charter\'s sentence', 'Broken in the colonies and in Europe', 'What they disagreed about: 8.2'],
+        keys: ['A posed photograph: say so', 'Distrust is older than the war', 'Yalta repeats the Charter\'s promise', 'Broken in the colonies and in Europe', 'What they disagreed about: 8.2'],
         land: [
           'The officers are William Robertson and Alexander Silvashko. The armies met on 25 April 1945. This picture was taken a day or two later for the newspapers.',
-          'At Yalta Roosevelt, Churchill and Stalin signed a statement that quoted the Atlantic Charter. This is the third time students meet the sentence: written in 1941, claimed in Africa in 1943, repeated for Europe in 1945.',
+          'At Yalta Roosevelt, Churchill and Stalin signed a statement that named the Atlantic Charter and repeated its promise in nearly the same words ("all people," not "all peoples"). This is the third time students meet the promise: announced in 1941, claimed in Africa in 1943, repeated for Europe in 1945.',
           'Ask who it was for each time.'
         ],
-        ask: 'Three times we have read this sentence. Each time, who was it for?',
-        listenFor: 'Europe under Hitler, according to Churchill. Everyone, according to Azikiwe and the ANC. Freed Europe, at Yalta.'
+        ask: 'Three times we have met this promise. Each time, whom was it for, and who says so?',
+        listenFor: 'Mainly Europe under Hitler, according to Churchill. The whole world, according to Roosevelt in 1942. Africans too, according to Azikiwe and the ANC. Freed Europe, at Yalta.'
       }
     },
     {
@@ -733,15 +734,15 @@ window.BEHISTORICAL_TEACHING = {
       template: {
         event: { text: 'On 2 September 1945 **Ho Chi Minh** declares Vietnam independent.' },
         bigger: { text: 'Since 1919 requests like Ho Chi Minh\'s had gone unanswered. In the war **Japan** pushed the French aside, and then Japan lost.' },
-        connect: { text: 'For a few weeks **no strong ruler** was in control in Hanoi.' },
+        connect: { text: 'In August the **Viet Minh**, his movement, took control in Hanoi before Allied troops arrived in force.' },
         so: { text: 'A hope that was already old finally had its **chance**.' }
       },
       notes: {
         minutes: 3,
         keys: ['Already going on: the hope', 'Changed: France out, Japan beaten', 'Made possible: a declaration', 'Cover the last box; let pairs finish', 'Same three questions in the Skill Builder'],
         land: [
-          'Point to the three questions as you read. Already going on: requests unanswered since 1919. Changed: Japan took over from the French in March 1945 and surrendered in August. Made possible: a declaration with nobody strong enough to stop it.',
-          'Say the full sentence aloud: "Ho Chi Minh declared independence in a world where the French had been pushed aside and Japan had just lost. This mattered because no strong ruler was in control in Hanoi."',
+          'Point to the three questions as you read. Already going on: requests unanswered since 1919. Changed: Japan took over from the French in March 1945 and surrendered in August. Made possible: his movement, the Viet Minh, took Hanoi on 19 August, and nobody there stopped the declaration. Japanese soldiers were still in the city and did not step in. Chinese and French forces came later.',
+          'Say the full sentence aloud: "Ho Chi Minh declared independence in a world where the French had been pushed aside and Japan had just lost. This mattered because his movement could take control in Hanoi before anyone arrived to stop it."',
           'The Skill Builder uses the same moves on a different event. Do not work through that one here.'
         ],
         ask: 'Which box would a weak answer leave out?',
@@ -764,7 +765,7 @@ window.BEHISTORICAL_TEACHING = {
           'Correct the myths here. Did every winner gain? Look at row 1. Did the empires end in 1945? Look at the last box of row 1.'
         ],
         ask: 'What does the last column make possible?',
-        listenFor: 'A contest between two superpowers in a world full of new states. Take it as an idea, not as a finished paragraph: Checkpoint 2 asks for that.'
+        listenFor: 'A contest between two superpowers in a world where new governments now make their own choices. Take it as an idea, not as a finished paragraph: Checkpoint 2 asks for that.'
       }
     },
     {

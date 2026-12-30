@@ -3348,7 +3348,7 @@ a.bht-lp-mod:hover,a.bht-lp-mod:focus-visible{background:rgba(201,164,106,.16);o
 .bht-fp-row.miss .nt p{font-weight:700;color:#101213}
 .bht-fp-row.miss .nt p b{color:#101213}
 .bht-fp-row.src .doc{display:block;border-radius:0 0 8u 8u;padding:6u 20u 11u;border-top:1u solid #cdbf9f}
-.bht-fp-row.src .doc p{font:600 11u/1.35 'Montserrat',Helvetica,sans-serif;color:#5a5049}
+.bht-fp-row.src .doc p{font:600 14u/1.35 'Montserrat',Helvetica,sans-serif;color:#5a5049}
 .bht-fp-row:not(.src):nth-last-child(1) .doc{border-radius:0 0 8u 8u}
 
 .bht-db{background:#0b0c0d;border:2u solid #2b2e30;border-radius:12u;padding:12u 14u 14u;box-shadow:inset 0 0 40u rgba(0,0,0,.6)}
@@ -3807,7 +3807,7 @@ a.bht-lp-mod:hover,a.bht-lp-mod:focus-visible{background:rgba(201,164,106,.16);o
 .bht-tg-fx span{display:block;font:800 11.5u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--acc);margin-bottom:3u}
 .bht-tg-fx p{font-size:16.5u;line-height:1.35;color:var(--fg)}
 .bht-tg-row.key .bht-tg-fx{border-left-color:#e06a4f}
-.bht-tg-src{flex:none;font:600 12u/1.35 'Montserrat',Helvetica,sans-serif;color:var(--soft)}
+.bht-tg-src{flex:none;font:600 14u/1.35 'Montserrat',Helvetica,sans-serif;color:var(--soft)}
 
 .bht-fuse-and-powder .bht-grow{justify-content:center;gap:10u}
 .bht-pf-lab{font:800 13u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--acc)}

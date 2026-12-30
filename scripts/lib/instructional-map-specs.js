@@ -1895,34 +1895,38 @@ module.exports = [
     code: 'Topic 8.1',
     title: 'Who Had Left an Empire by 1950?',
     subtitle: 'Two superpowers, new states, and colonies that waited',
+    outlines: 'countries',
     highlights: [
-      { zone: [-98, 39, 23, 10], label: 'UNITED STATES', tone: 'gold' },
-      { zone: [70, 58, 40, 9], label: 'SOVIET UNION', tone: 'gold' },
-      { zone: [77, 22, 9, 10], label: 'INDIA AND PAKISTAN, 1947', labelSide: 'left', tone: 'sage' },
-      { zone: [96, 20, 4, 7], label: '', tone: 'sage' },
-      { zone: [80.7, 7.6, 2.6, 3], label: '', tone: 'sage' },
-      { zone: [122.5, 12, 4, 7], label: 'PHILIPPINES, 1946', labelSide: 'right', tone: 'sage' },
-      { zone: [113, -4.9, 19, 4.3], label: 'INDONESIA, 1949', labelSide: 'bottom', tone: 'sage' },
-      { zone: [10, 0, 16, 16], label: 'AFRICA: MOSTLY COLONIES', tone: 'plum' },
-      { zone: [34.5, -9, 6.5, 12], label: '', tone: 'plum' },
-      { zone: [0, 31, 9, 4.5], label: '', tone: 'plum' }
+      { zone: [-98, 47, 23, 4], countries: ['United States of America'], label: 'UNITED STATES', tone: 'gold' },
+      { zone: [90, 62, 40, 4], countries: ['Russia', 'Estonia', 'Latvia', 'Lithuania', 'Belarus', 'Ukraine', 'Moldova', 'Georgia', 'Armenia', 'Azerbaijan', 'Kazakhstan', 'Uzbekistan', 'Turkmenistan', 'Kyrgyzstan', 'Tajikistan'], label: 'SOVIET UNION', tone: 'gold' },
+      { zone: [79, 22, 9, 14], countries: ['India'], label: '', tone: 'sage' },
+      { zone: [67, 29, 6, 5], countries: ['Pakistan', 'Bangladesh'], label: '', tone: 'sage' },
+      { zone: [96, 20, 4, 7], countries: ['Myanmar'], label: '', tone: 'sage' },
+      { zone: [80.7, 7.6, 2.6, 3], countries: ['Sri Lanka'], label: '', tone: 'sage' },
+      { zone: [122.5, 12, 4, 7], countries: ['Philippines'], label: 'PHILIPPINES, 1946', labelSide: 'right', tone: 'sage' },
+      { zone: [115, -4.9, 19, 6], countries: ['Indonesia'], eastLimit: 130, label: 'INDONESIA', labelSide: 'bottom', tone: 'sage' },
+      { zone: [17, 12, 16, 4], countries: ['Morocco', 'W. Sahara', 'Algeria', 'Tunisia', 'Libya', 'Mauritania', 'Senegal', 'Gambia', 'Guinea-Bissau', 'Guinea', 'Sierra Leone', "C\u00f4te d'Ivoire", 'Mali', 'Burkina Faso', 'Ghana', 'Togo', 'Benin', 'Niger', 'Nigeria', 'Chad', 'Cameroon', 'Central African Rep.', 'Eq. Guinea', 'Gabon', 'Congo', 'Dem. Rep. Congo', 'Sudan', 'S. Sudan', 'Eritrea', 'Djibouti', 'Somalia', 'Somaliland', 'Uganda', 'Kenya', 'Rwanda', 'Burundi', 'Tanzania', 'Angola', 'Zambia', 'Malawi', 'Mozambique', 'Zimbabwe', 'Botswana', 'Namibia', 'Madagascar', 'Lesotho', 'eSwatini'], label: 'AFRICA: MOSTLY COLONIES', tone: 'plum', opacity: 0.7 }
     ],
     points: [
       { at: [139.8, 35.4], label: 'Tokyo Bay', note: '2 September 1945', side: 'right' },
       { at: [105.8, 21.0], label: 'Hanoi', note: '2 September 1945', side: 'right' },
       { at: [80.7, 7.6], label: 'Ceylon', note: '1948', side: 'left' },
       { at: [96, 21], label: 'Burma', note: '1948', side: 'top' },
+      { at: [68, 27.5], label: 'Pakistan (west)', note: '1947', side: 'left' },
+      { at: [76, 16], label: 'India', note: '1947', side: 'left' },
+      { at: [90.2, 24], label: 'Pakistan (east)', note: '1947', side: 'left' },
       { at: [103.8, 1.3], label: 'Singapore', note: 'February 1942', side: 'left' },
       { at: [-2.2, 53.5], label: 'Manchester', note: 'October 1945', side: 'left' },
       { at: [34.2, 44.5], label: 'Yalta', note: 'February 1945', side: 'right' },
-      { at: [23.7, 38.0], label: 'Athens', note: 'British aid ends, 1947', side: 'left' }
+      { at: [23.7, 38.0], label: 'Athens', note: 'Britain asks the US to take over, 1947', side: 'left' }
     ],
     legend: [
       { kind: 'area', tone: 'gold', text: 'The two superpowers' },
-      { kind: 'area', tone: 'sage', text: 'Independent, 1946 to 1949' },
+      { kind: 'area', tone: 'sage', text: 'New states, 1946 to 1949' },
+      { kind: 'area', tone: 'sage', text: 'Indonesia: declared 1945; the Dutch gave way in 1949' },
       { kind: 'area', tone: 'plum', text: 'Still mostly under European rule in 1950' }
     ],
-    note: 'BeHistorical instructional map. Shading is approximate. Independent in Africa in 1950: Ethiopia, Liberia, Egypt, and South Africa (under white minority rule). Not every colony or new state is shaded (one example: Transjordan, 1946).'
+    note: 'BeHistorical instructional map, drawn from modern outlines, not the exact borders of the time. Independent in Africa in 1950: Ethiopia, Liberia, Egypt, and South Africa (under white minority rule).'
   },
   {
     id: 'topic-8-5',

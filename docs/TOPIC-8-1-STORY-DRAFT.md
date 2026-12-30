@@ -67,7 +67,7 @@ the three-part shape (promises, tired empires, two powers).
 
 **I. One day, two ceremonies.** On the morning of 2 September 1945, on the deck of the American battleship
 *Missouri* in Tokyo Bay, Japan signed its surrender. The Second World War was over. The same day, in Hanoi,
-in the French colony of Vietnam, a thin man stood up in front of a huge crowd and read a declaration. It
+in Vietnam, which France had ruled for decades, a thin man stood up in front of a huge crowd and read a declaration. It
 began, "All men are created equal." Those are the words of the American Declaration of Independence. **Ho Chi Minh** was using
 them to tell France that Vietnam was free.
 
@@ -77,8 +77,8 @@ picture around an event. The event is the **Cold War**, the long struggle betwee
 the Soviet Union that began soon after 1945. To explain its context, zoom out and ask three things: What was
 already going on? What did the war change? What did that make possible?
 
-**II. A promise with small print (KC-6.2.II).** What was already going on: people in the colonies had asked
-before. In 1919 a young Vietnamese man in Paris sent the peace conference a list of eight requests. A free press
+**II. A promise with small print (KC-6.2.II).** What was already going on: people in the colonies had spoken up
+before. In March 1919 Koreans declared independence from Japan, and Japan crushed the protests. That June a young Vietnamese man in Paris sent the peace conference a list of eight requests. A free press
 was one of them. The conference did nothing about it. He was the same man, under an earlier name. After
 the First World War the hope for **self-government**, people running their own affairs, was mostly let down. The
 winners kept their colonies and took over new lands as mandates (7.5).
@@ -86,10 +86,12 @@ winners kept their colonies and took over new lands as mandates (7.5).
 Then a second war came, and the winners wrote another promise. In August 1941 Franklin Roosevelt and Winston
 Churchill met on warships off Newfoundland and signed the **Atlantic Charter**. It said that they respected "the right of
 all peoples to choose the form of government under which they will live." All peoples? Three weeks later
-Churchill told Parliament that they had been thinking mainly of "the States and nations of Europe now under the Nazi
+Churchill told Parliament that the leaders had been thinking mainly of "the States and nations of Europe now under the Nazi
 yoke." Self-government in the British Empire was "quite a separate problem." In November 1942 he put it more bluntly: "I have not become the
 King's First Minister in order to preside over the liquidation of the British Empire." To liquidate a
 business is to close it down and sell what is left.
+
+Roosevelt read it more widely: in February 1942 he said on the radio that the Charter applied "to the whole world."
 
 People in the colonies had read the sentence too, and they read it as written. In 1943 Nnamdi Azikiwe, a newspaper editor
 from Nigeria, took a paper to London called "The Atlantic Charter and British West Africa." That same year the African National
@@ -110,7 +112,7 @@ not be beaten. The war hurt all three.
   was about half its prewar size.
 
 **IV. Two allies come out on top (KC-6.2.IV.C.i).** War wrecked most of the rich countries. It did not wreck the United States, where no
-city on the mainland was bombed. Its factories ran day and night. By one economic historian's estimate, the American economy grew by about
+mainland city suffered the heavy bombing that ruined cities across Europe and Asia. Its factories ran day and night. By one economic historian's estimate, the American economy grew by about
 70 percent between 1939 and 1945. By then it was bigger than the economies of Britain, France, Italy, the Soviet
 Union, Germany, Austria and Japan put together. The war also paid for a rush of new technology: better radar, penicillin in huge
 amounts, early computers, and the atomic bomb. In August 1945 only one country in the world had that bomb.
@@ -118,7 +120,7 @@ amounts, early computers, and the atomic bomb. In August 1945 only one country i
 The Soviet Union's victory looked different. About 27 million of its people were dead, and thousands of its towns
 and villages were ruins. Its economy as a whole was no bigger than before the war. But in 1941 it had moved more
 than 1,500 factories, most of them large, east, out of Germany's reach, and built a giant arms industry there. In
-1945 it had more than 11 million people in uniform, and its army stood in Berlin, Warsaw, Budapest and Bucharest. Four years later it tested
+1945 it had more than 11 million people in uniform, and its soldiers had taken Berlin and stood across much of Eastern Europe. Four years later it tested
 an atomic bomb of its own.
 
 Power is always compared with somebody else's. Before the war, several countries counted as great
@@ -130,11 +132,12 @@ lands ruled by a colonial power. Nobody in London, Paris or The Hague planned to
 soldiers back to Indonesia, which had declared independence on 17 August 1945. The French went back
 to Vietnam, and by the end of 1946 they were at war there.
 
-But this time the answer was different. In October 1945, in Manchester, England, delegates from Africa and the Caribbean met at the
+But the empires were weaker now, and more people were pushing against them. In October 1945, in Manchester, England, delegates from Africa and the Caribbean met at the
 Fifth **Pan-African** Congress, for people of African descent around the world. "We are determined to be free," they wrote. If the Western world was still
 "determined to rule mankind by force," they said, Africans might have to use force too, "as a last resort." This growing
-refusal to live under someone else's empire is called **anti-imperialist sentiment**. Between 1946 and 1949 the
-Philippines, India, Pakistan, Burma, Ceylon and Indonesia all became independent. The empires were starting to
+refusal to live under someone else's empire is called **anti-imperialist sentiment**. The
+Philippines (1946), India and Pakistan (1947), and Burma and Ceylon (1948) became independent. Indonesia declared its
+independence in 1945 and fought until the Dutch accepted it in 1949. The empires were starting to
 dissolve, and new states were taking their place. The ending of colonial rule is called **decolonization**.
 
 It was a start, not an ending. In 1950 most of Africa was still ruled from Europe. (Topic 8.5 tells how
@@ -142,24 +145,24 @@ that changed.)
 
 **VI. Two days in February 1947.** Now watch the two stories meet. On Thursday 20 February 1947, the British
 government told Parliament that it would hand over power in India "by a date not later than June, 1948." The very next day, in Washington, a British
-diplomat brought two notes to the State Department. Britain had been paying to help the governments of Greece and
-Turkey, partly to keep Soviet influence out. It could not go on. Britain, the note said, found it "impossible to grant further
+diplomat brought two notes to the State Department. Britain had been paying to support the government of Greece and helping to arm
+Turkey, partly to keep Soviet influence out. It could give Greece no more money and Turkey no new loans. Britain, the note said, found it "impossible to grant further
 financial assistance to Greece." Would the United States take over?
 
-It did. On 12 March President Harry Truman asked Congress for the money. Great Britain, he said, had to begin
+On 12 March President Harry Truman asked Congress for the money, and in May Congress agreed. Great Britain, he said, had to begin
 "reducing or liquidating its commitments in several parts of the world." That was Churchill's word, five years later. One country was
 stepping back. Another was stepping into its place. And across the line from Greece stood the only other country strong enough to object.
 
 The two allies had never trusted each other for long. The Americans had refused even to recognize the Soviet government until
 1933. The war made them partners because they had the same enemy. In April 1945 their soldiers met at the River Elbe in Germany and shook
 hands. In February 1945, at **Yalta**, their leaders had promised the freed countries of Europe "the right of
-all people to choose the form of government under which they will live." It was the Atlantic Charter's sentence again. In
+all people to choose the form of government under which they will live." It was the Atlantic Charter's promise again, in nearly the same words. In
 much of Eastern Europe, where the Soviet army stood, that promise would not be kept either.
 
 **VII. Zoom out.** So what was the context of the Cold War? **What kept going:** people wanted to govern themselves,
-empires wanted to stay, and the two allies did not trust each other. **What changed:** who had the power, and who was willing to wait. **What
-that made possible:** a contest between two superpowers, in a world where hundreds of millions of people were about to choose new governments,
-and both superpowers cared what they would choose.
+empires wanted to stay, and the two allies did not trust each other. **What changed:** who had the power, and what people in the colonies were now able to win. **What
+that made possible:** a contest between two superpowers, in a world where new governments would decide for themselves whom to trade with,
+whose soldiers to let in, and whose side to take, if any.
 
 **Landing.** Two strong allies, and they do not trust each other. What did they
 disagree about? That is Topic 8.2.

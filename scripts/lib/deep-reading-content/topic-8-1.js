@@ -34,7 +34,7 @@ module.exports = {
     intro: `Each section takes one part of the story further than the First & <span class="num">10</span> could. You do not have to read all six. Keep asking two questions as you go: Who is getting stronger here? Who thinks the promise is for them?`,
     steps: [
       `<b>01 The list and the declaration:</b> the same man writes twice, in <span class="num">1919</span> and in <span class="num">1945</span>.`,
-      `<b>02 One sentence, many readers:</b> the Atlantic Charter, and the people it was not meant for.`,
+      `<b>02 One sentence, many readers:</b> the Atlantic Charter, and the argument over whom it covered.`,
       `<b>03 Britain's account book:</b> what it cost to win.`,
       `<b>04 Two winners, two wars:</b> the United States and the Soviet Union.`,
       `<b>05 A hall in Manchester:</b> what people in the colonies asked for in October <span class="num">1945</span>.`,
@@ -57,7 +57,7 @@ module.exports = {
         {
           heading: 'Eight requests',
           blocks: [
-            { p: `In June <span class="num">1919</span> the winners of the First World War were in Paris, deciding what the peace would look like. A list arrived, dated <span class="num">18</span> June. It was signed Nguyen Ai Quoc, a name that means something like "Nguyen who loves his country." The man who sent it came from Vietnam, which was a French colony. He had worked on it with other Vietnamese living in Paris. Later he would be known as Ho Chi Minh.` },
+            { p: `In June <span class="num">1919</span> the winners of the First World War were in Paris, deciding what the peace would look like. A list arrived, dated <span class="num">18</span> June. It was signed Nguyen Ai Quoc, a name that means something like "Nguyen who loves his country." The man who sent it came from Vietnam, which France ruled as part of French Indochina. He had worked on it with other Vietnamese living in Paris. Later he would be known as Ho Chi Minh.` },
             { p: `The list is surprisingly polite. The writers say that they are waiting for the world to recognize "the sacred right of all peoples to decide their own destiny." That idea is called <span class="kt">self-determination</span>. While they wait, they offer eight "humble claims." The list asks for freedom for political prisoners. It asks for the same protection in court that Europeans had. It asks for freedom of the press and of speech, for schools, and for government by laws and not by orders. It asks for an elected Vietnamese delegation that could tell the French parliament what people there needed.` },
             { p: `Look at what is not there. The list does not ask for independence. It asks France to live up to its own ideas. The conference never officially answered it.` }
           ]
@@ -66,14 +66,14 @@ module.exports = {
           heading: 'What the years between did',
           blocks: [
             { p: `He was not alone in being let down. After the war Britain and France took over lands that had belonged to the defeated empires, and called them <span class="kt">mandates</span> (Topic <span class="num">7.5</span>). In India, in Egypt, in China and in Korea people protested in <span class="num">1919</span>. The hope for self-government did not end when the conference did. It had to find new ways to work: strikes, boycotts, parties, newspapers and, for some people, revolution. Nguyen Ai Quoc became a Communist in <span class="num">1920</span>.` },
-            { p: `In March <span class="num">1945</span> Japan, which had kept soldiers in Vietnam for years but left the French officials in place, pushed the French out. In August Japan itself surrendered. For a few weeks nobody was firmly in charge. Ho Chi Minh's movement, the Viet Minh, took control in Hanoi.` }
+            { p: `In March <span class="num">1945</span> Japan, which had kept soldiers in Vietnam for years but left the French officials in place, pushed the French out. In August Japan itself surrendered. On <span class="num">19</span> August Ho Chi Minh's movement, the Viet Minh, took control in Hanoi. The Japanese soldiers still there did not stop it, and Allied soldiers had not yet arrived in force.` }
           ]
         },
         {
           heading: 'A declaration that quotes',
           blocks: [
             { p: `On <span class="num">2</span> September he read a <span class="kt">declaration of independence</span> to a huge crowd. It opens with words from the American declaration of <span class="num">1776</span> and then from the French Declaration of the Rights of Man, first written in <span class="num">1789</span>. "Those are undeniable truths," it says. "Nevertheless, for more than eighty years, the French imperialists, abusing the standard of Liberty, Equality, and Fraternity, have violated our Fatherland and oppressed our fellow-citizens."` },
-            { p: `The move is the same as in <span class="num">1919</span>: he takes his rulers' own words and holds them up. The ending is different. "We break off all relations of a colonial character with France." There is nothing in that sentence for a conference to answer.` },
+            { p: `The move is the same as in <span class="num">1919</span>: he takes his rulers' own words and holds them up. The ending is different. "... we break off all relations of a colonial character with France ..." There is nothing in that sentence for a conference to answer.` },
             { note: { kind: 'misconception', label: 'Common mistake to avoid', html: `Do not write that the Second World War gave people in the colonies the idea of freedom. The list of <span class="num">1919</span> shows that the idea was already there. The war changed how strong the empires were and how long people were ready to wait.` } }
           ]
         }
@@ -108,10 +108,11 @@ module.exports = {
           ]
         },
         {
-          heading: 'Churchill explains',
+          heading: 'Two leaders, two readings',
           blocks: [
-            { p: `People asked at once whether "all peoples" meant the British Empire. On <span class="num">9</span> September Churchill answered in Parliament. "At the Atlantic meeting, we had in mind, primarily, the restoration of the sovereignty, self-government and national life of the States and nations of Europe now under the Nazi yoke." Self-government in the British Empire, he said, was "quite a separate problem."` },
-            { p: `The next year he was even plainer: "I have not become the King's First Minister in order to preside over the liquidation of the British Empire." <span class="kt">Liquidation</span> is a word from business. It means closing something down and selling what is left.` }
+            { p: `People asked at once whether "all peoples" meant the British Empire. On <span class="num">9</span> September Churchill answered in Parliament. "At the Atlantic meeting, we had in mind, primarily, the restoration of the sovereignty, self-government and national life of the States and nations of Europe now under the Nazi yoke ..." Self-government in the British Empire, he said, was "quite a separate problem."` },
+            { p: `The next year he was even plainer: "I have not become the King's First Minister in order to preside over the liquidation of the British Empire." <span class="kt">Liquidation</span> is a word from business. It means closing something down and selling what is left.` },
+            { p: `The other leader who had agreed on the Charter did not read it that way. On <span class="num">23</span> February <span class="num">1942</span> Roosevelt told Americans on the radio that it applied "not only to the parts of the world that border the Atlantic but to the whole world." Two men had put their names to one sentence, and they did not agree about whom it covered.` }
           ]
         },
         {
@@ -119,12 +120,12 @@ module.exports = {
           blocks: [
             { p: `In <span class="num">1943</span> the Nigerian newspaper editor Nnamdi Azikiwe went to London with a group of West African journalists. He brought a paper with a pointed title: "The Atlantic Charter and British West Africa." It treated the promise as real and worked out a timetable. British West Africa should be governing itself within about fifteen years. The government gave no immediate answer.` },
             { p: `In December of the same year the African National Congress in South Africa adopted a longer document, <em>Africans' Claims</em>. It took the Charter point by point. "We believe that the acid test of this third article of the charter is its application to the African continent," it says. An <span class="kt">acid test</span> is a test that shows whether something is real, as acid was once used to tell gold from cheaper metal.` },
-            { p: `Then the sentence came back in a new place. In February <span class="num">1945</span> Churchill, Roosevelt and Joseph Stalin met at Yalta. They promised that the peoples of freed Europe would choose their own governments, and they quoted it: "This is a principle of the Atlantic Charter." You will meet that promise again. In much of Eastern Europe it was not kept.` }
+            { p: `Then the sentence came back in a new place. In February <span class="num">1945</span> Churchill, Roosevelt and Joseph Stalin met at Yalta. They promised that the peoples of freed Europe would choose their own governments, and they said where the idea came from: "This is a principle of the Atlantic Charter." You will meet that promise again. In much of Eastern Europe it was not kept.` }
           ]
         }
       ],
       useThis: {
-        tool: `Audience. Name who wrote the sentence, whom they say they meant, and who claimed it. The gap between the second and the third is your evidence.`,
+        tool: `Audience. Compare how Churchill read the sentence with how Roosevelt read it, and then with how the ANC did. Say whom each one thought it covered. The gap between those answers is your evidence.`,
         limit: `Azikiwe and the ANC were educated leaders who wrote in English. Their documents show what organized groups were saying in <span class="num">1943</span>. They do not show what most farmers or workers thought about the Charter, or whether they had heard of it.`,
         comparison: `Compare the Fourteen Points of <span class="num">1918</span>. Woodrow Wilson also spoke of the rights of peoples, and people far outside Europe also decided that he must mean them.`
       },
@@ -192,7 +193,7 @@ module.exports = {
         {
           heading: 'The war that built an economy',
           blocks: [
-            { p: `The United States lost more than <span class="num">400,000</span> people in the war. Its cities on the mainland were not bombed, and its factories ran day and night. By the estimate of the economic historian Mark Harrison, its economy was about <span class="num">70</span> percent larger in <span class="num">1945</span> than in <span class="num">1939</span>. In <span class="num">1945</span> it was bigger than those of Britain, France, Italy, Austria, Germany, Japan and the Soviet Union added together.` },
+            { p: `The United States lost more than <span class="num">400,000</span> people in the war. Its mainland cities escaped the heavy bombing that ruined cities across Europe and Asia, and its factories ran day and night. By the estimate of the economic historian Mark Harrison, its economy was about <span class="num">70</span> percent larger in <span class="num">1945</span> than in <span class="num">1939</span>. In <span class="num">1945</span> it was bigger than those of Britain, France, Italy, Austria, Germany, Japan and the Soviet Union added together.` },
             { p: `War money also bought science. In <span class="num">1940</span> Britain, short of factories, gave the Americans the secret of a new part that made <span class="kt">radar</span> smaller and sharper. American companies could make it in huge numbers. Penicillin, which British scientists had turned into a medicine, went the same way. American production in <span class="num">1945</span> was more than <span class="num">300</span> times what it had been in <span class="num">1943</span>. The American army paid for an early electronic computer, ENIAC, which was finished at the end of <span class="num">1945</span>. And scientists from the United States, Britain and Canada, with refugees from Germany, Italy, Hungary and other parts of Europe, built the atomic bomb.` },
             { p: `Notice how often an idea began in one place and was turned into power in another. That is part of what an economic lead means.` }
           ]
@@ -202,7 +203,7 @@ module.exports = {
           blocks: [
             { p: `The Soviet war was different in every way. Germany invaded in June <span class="num">1941</span>. About <span class="num">27</span> million Soviet people died, soldiers and civilians. As the German army came closer, the government had whole factories taken apart, put on trains and sent east. By the end of <span class="num">1941</span> more than <span class="num">1,500</span> factories, most of them large, had been moved.` },
             { p: `One of them made tanks in Kharkov, in Ukraine. In September <span class="num">1941</span> it was ordered to move to Nizhny Tagil, in the Ural Mountains. By the end of December it was turning out tanks again. After the war many of the new factories stayed in the east. Harrison's figures say that the Soviet economy as a whole was no bigger in <span class="num">1945</span> than in <span class="num">1939</span>. What had grown was the part that made weapons.` },
-            { p: `In <span class="num">1949</span>, four years after the American bombs fell on Hiroshima and Nagasaki, the Soviet Union tested an atomic bomb of its own. Its program had begun during the war, in <span class="num">1943</span>.` }
+            { p: `In <span class="num">1949</span>, four years after the American bombs fell on Hiroshima and Nagasaki, the Soviet Union tested an atomic bomb of its own. Its program had begun during the war.` }
           ]
         },
         {
@@ -245,7 +246,7 @@ module.exports = {
         {
           heading: 'What they said',
           blocks: [
-            { p: `Two short statements came out of the meeting. One speaks to the rulers. "We are determined to be free," it says. "We want education. We want the right to earn a decent living." It says that the delegates believe in peace. It also says that if the Western world still means to rule by force, Africans "as a last resort, may have to appeal to force in the effort to achieve Freedom."` },
+            { p: `Two short statements came out of the meeting. One speaks to the rulers. "We are determined to be free," it says. "We want education. We want the right to earn a decent living ..." It says that the delegates believe in peace. It also says that if the Western world still means to rule by force, Africans "as a last resort, may have to appeal to force in the effort to achieve Freedom, even if force destroys them and the world."` },
             { p: `The other speaks to people in the colonies. "We affirm the right of all Colonial peoples to control their own destiny," it says. It tells workers that their weapons are "the Strike and the Boycott." A <span class="kt">boycott</span> is refusing to buy from someone or work with them until they change. This is <span class="kt">anti-imperialist</span> writing: it does not ask for a kinder empire. It asks for none.` }
           ]
         },
@@ -253,7 +254,7 @@ module.exports = {
           heading: 'What came next, and what did not',
           blocks: [
             { p: `No colony became free because of a meeting. In Africa, change came slowly: in <span class="num">1950</span> only Ethiopia, Liberia, Egypt and South Africa were independent, and in South Africa a white minority ruled.` },
-            { p: `Asia moved first. The Philippines became independent of the United States in <span class="num">1946</span>. India and Pakistan followed in <span class="num">1947</span>, and Burma and Ceylon in <span class="num">1948</span>. In Indonesia the Dutch fought for four years to come back, and gave up in <span class="num">1949</span>. In Vietnam the French were still fighting. The breaking up of empires into independent states is called <span class="kt">decolonization</span>, and Topics <span class="num">8.5</span> and <span class="num">8.6</span> tell how it happened.` },
+            { p: `Asia moved first. The Philippines became independent of the United States in <span class="num">1946</span>. India and Pakistan followed in <span class="num">1947</span>, and Burma and Ceylon in <span class="num">1948</span>. Indonesia had declared its independence in <span class="num">1945</span>. The Dutch fought for four years to come back, and gave up in <span class="num">1949</span>. In Vietnam the French were still fighting. The breaking up of empires into independent states is called <span class="kt">decolonization</span>, and Topics <span class="num">8.5</span> and <span class="num">8.6</span> tell how it happened.` },
             { note: { kind: 'howknow', label: 'How we know: a record made by the organizers', html: `Most of what we have from Manchester was collected by George Padmore, one of its organizers, who published it in <span class="num">1947</span>. That makes it an excellent source for what the organizers wanted the world to hear. It is a weaker source for how many people came, or for who disagreed. Other accounts give much smaller numbers than Padmore does.` } }
           ]
         }
@@ -279,7 +280,7 @@ module.exports = {
       name: 'Two Notes on a Friday',
       navLabel: 'Two notes',
       dates: '20 February to 12 March 1947 &nbsp;·&nbsp; London and Washington',
-      thesis: `In about three weeks Britain named a date for leaving India, told Washington that it could not go on paying for Greece and Turkey, and saw the United States step in.`,
+      thesis: `In about three weeks Britain named a date for leaving India, told Washington that it could no longer pay for Greece or lend more to Turkey, and heard an American president ask Congress to take on the job.`,
       parts: [
         {
           heading: 'Thursday: India',
@@ -291,21 +292,21 @@ module.exports = {
           heading: 'Friday: Greece and Turkey',
           blocks: [
             { p: `On Friday <span class="num">21</span> February a British diplomat in Washington, Herbert Sichel, brought two typed notes to the State Department. The formal copies would go to the Secretary of State on Monday. One was about Greece and one was about Turkey.` },
-            { p: `The first sentence of the Greek note says that Greece and Turkey "should not be allowed to fall under Soviet influence." Then come the numbers. Britain had given or promised <span class="num">£40</span> million up to <span class="num">31</span> March <span class="num">1947</span>. After that, "in view of their own situation," the British found it "impossible to grant further financial assistance to Greece." The note trusts that the United States "may find it possible" to help.` },
-            { p: `Read it again as a historian. It is a note about Greece. It is also a note about Britain, which had been the leading power in the eastern Mediterranean for generations and was now asking someone else to do the job.` }
+            { p: `The first sentence of the Greek note says that Greece and Turkey "should not be allowed to fall under Soviet influence." Then come the numbers. Britain had given or promised <span class="num">£40</span> million up to <span class="num">31</span> March <span class="num">1947</span>. After that, "in view of their own situation," the British found it "impossible to grant further financial assistance to Greece." The note trusts that the United States "may find it possible" to help. The second note says that Britain could offer Turkey no further credits, and asks how Turkey's army might be paid for. Britain still offered Greece some equipment and Turkey some advisers. What it could no longer do was pay.` },
+            { p: `Read the first note again as a historian. It is a note about Greece. It is also a note about Britain, which had been the leading power in the eastern Mediterranean for generations and was now asking someone else to do the job.` }
           ]
         },
         {
           heading: 'Three weeks later',
           blocks: [
-            { p: `On <span class="num">12</span> March President Truman asked Congress for the money. He explained that Britain was "reducing or liquidating its commitments in several parts of the world, including Greece." There is Churchill's word again. What else Truman said that day, and what the Soviet Union answered, belongs to Topics <span class="num">8.2</span> and <span class="num">8.3</span>.` },
+            { p: `On <span class="num">12</span> March President Truman asked Congress for the money. The aid became law in May. He explained that Britain was "reducing or liquidating its commitments in several parts of the world, including Greece." There is Churchill's word again. What else Truman said that day, and what the Soviet Union answered, belongs to Topics <span class="num">8.2</span> and <span class="num">8.3</span>.` },
             { p: `The two superpowers had not been close friends before the war. The United States did not even recognize the Soviet government until <span class="num">1933</span>. They became partners because they had the same enemy. By <span class="num">1947</span> the enemy was gone, the old great powers were weak, and in many parts of the world it was not clear who would be in charge. If the two of them disagreed, how far could the quarrel spread?` },
             { note: { kind: 'howknow', label: 'How we know: a note written to get something', html: `The British wanted the Americans to say yes. So the note puts the Soviet Union in its first sentence and Britain's own troubles near the end. The State Department's own historians now write that Stalin had deliberately kept from helping the Greek Communists. The note is strong evidence of what Britain wanted Washington to believe, and weaker evidence of what the Soviet Union was really doing in Greece.` } }
           ]
         }
       ],
       useThis: {
-        tool: `One week as a hinge. Two decisions, a day apart, show one power stepping back in two places. Then a third shows another power stepping in.`,
+        tool: `One week as a hinge. Two decisions, a day apart, show one power stepping back in two places. Then a speech shows another power offering to step in.`,
         limit: `A neat date can hide a slow change. Britain had been losing ground for years before that Friday, and it kept a large empire for years after it.`,
         comparison: `Compare <span class="num">1898</span>, when the United States took the Philippines and Puerto Rico from Spain. That was also a moment when a rising power moved into the space an older one was leaving, though in <span class="num">1898</span> it did so by war.`
       },

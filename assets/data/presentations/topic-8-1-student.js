@@ -130,7 +130,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "The square",
-            "text": "In a French colony. **Ho Chi Minh** says it is free."
+            "text": "France has ruled here for decades. **Ho Chi Minh** says Vietnam is free."
           }
         ],
         "provesLabel": "Ask",
@@ -194,7 +194,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "steps": [
           {
             "label": "Who",
-            "text": "Franklin **Roosevelt** and Winston **Churchill** agree on the Atlantic Charter, 14 August 1941."
+            "text": "Franklin **Roosevelt** and Winston **Churchill** announce the Atlantic Charter, 14 August 1941."
           },
           {
             "label": "The words",
@@ -217,7 +217,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
     {
       "kind": "fine-print",
       "eyebrow": "II · A Promise With Small Print · Read It Closely",
-      "title": "Churchill explains who it was for.",
+      "title": "Churchill says whom he had in mind.",
       "kc": "KC-6.2.II",
       "template": {
         "docTitle": "Winston Churchill, 1941 and 1942",
@@ -315,7 +315,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
     {
       "kind": "scene-case",
       "eyebrow": "III · The Old Empires Come Out Weaker · The Money",
-      "title": "Britain wins the war and runs out of money.",
+      "title": "Britain wins the war and cannot pay its way.",
       "kc": "KC-6.2.II",
       "template": {
         "steps": [
@@ -356,7 +356,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "beats": [
           {
             "label": "At home",
-            "text": "No city on the American mainland is **bombed**."
+            "text": "Mainland cities escape the **heavy bombing** of the war."
           },
           {
             "label": "1939 to 1945",
@@ -386,7 +386,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "steps": [
           {
             "label": "Radar",
-            "text": "Finds ships and planes in the dark. A British breakthrough, **mass-produced** in America."
+            "text": "Finds ships and planes in the dark. Britain shares a key part; America **mass-produces** it."
           },
           {
             "label": "Penicillin",
@@ -413,7 +413,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
     {
       "kind": "story-scene",
       "eyebrow": "IV · Two Allies Come Out on Top · The Soviet Union",
-      "title": "The Soviet Union pays more, and still rises.",
+      "title": "The Soviet Union pays a terrible price, and still rises.",
       "kc": "KC-6.2.IV.C.i",
       "template": {
         "caption": "The Ural Mountains, winter 1941: workers unload machines for a moved factory",
@@ -428,7 +428,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "1945",
-            "text": "More than **11 million** in uniform. The army holds Berlin, Warsaw and Budapest."
+            "text": "More than **11 million** in uniform. The army has taken Berlin and stands across Eastern Europe."
           },
           {
             "label": "1949",
@@ -520,8 +520,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
     {
       "kind": "story-steps",
       "eyebrow": "V · The Empires Try to Come Back",
-      "title": "The empires did not plan to leave.",
-      "footer": "This is **continuity**: the old rulers still wanted to rule.",
+      "title": "France and the Netherlands try to come back.",
+      "footer": "This is **continuity**: old rulers still wanted to rule.",
       "kc": "KC-6.2.II",
       "template": {
         "steps": [
@@ -548,13 +548,13 @@ window.BEHISTORICAL_STUDENT_DECK = {
     {
       "kind": "cine-quote",
       "eyebrow": "V · The Empires Try to Come Back · Manchester",
-      "title": "This time the answer is different.",
+      "title": "Delegates in Manchester answer the empires.",
       "kc": "KC-6.2.II",
       "template": {
         "quote": "We are determined to be free. We want education. We want the right to earn a decent living ...",
         "who": "Fifth Pan-African Congress, “The Challenge to the Colonial Powers”",
         "when": "October 1945. Pan-African: people of African descent everywhere share one struggle.",
-        "question": "Compare this with **1919**. Is this asking, or telling? Which word shows it?",
+        "question": "Compare this with the **list of 1919**. Is this asking, or telling? Which word shows it?",
         "visual": {
           "ai": true,
           "url": "../assets/images/topics/8-1/manchester-congress-1945.jpg",
@@ -595,7 +595,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "year": 1949.95,
             "label": "Dec. 1949",
-            "text": "Indonesia, from the Netherlands"
+            "text": "Indonesia, declared in 1945: the Dutch accept it"
           }
         ]
       }
@@ -623,7 +623,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "quoted": true,
             "key": true,
             "text": "... impossible to grant further financial assistance to Greece.",
-            "effect": "Britain had been paying for governments that would keep out **Soviet influence**. Will the United States take over?"
+            "effect": "Britain had been paying to help keep out **Soviet influence**. Will the United States take over?"
           },
           {
             "date": "12 March",
@@ -631,7 +631,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "to": "Congress",
             "quoted": true,
             "text": "... reducing or liquidating its commitments in several parts of the world ...",
-            "effect": "He says this of **Britain**, and asks for the money. The United States steps in."
+            "effect": "He says this of **Britain**, and asks for the money. Congress agrees in **May**."
           }
         ],
         "source": "Hansard; Foreign Relations of the United States, 1947, vol. V; Avalon Project, Yale Law School."
@@ -655,7 +655,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "Feb. 1945",
-            "text": "At **Yalta** they repeat the Charter's sentence. Freed Europe will choose its own governments."
+            "text": "At **Yalta** they repeat the Charter's promise. Freed Europe will choose its own governments."
           },
           {
             "label": "After",
@@ -684,7 +684,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "text": "Since 1919 requests like Ho Chi Minh's had gone unanswered. In the war **Japan** pushed the French aside, and then Japan lost."
         },
         "connect": {
-          "text": "For a few weeks **no strong ruler** was in control in Hanoi."
+          "text": "In August the **Viet Minh**, his movement, took control in Hanoi before Allied troops arrived in force."
         },
         "so": {
           "text": "A hope that was already old finally had its **chance**."
@@ -735,9 +735,9 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "name": "Colonized people",
             "note": "Asia, Africa, the Caribbean",
             "cells": [
-              "Asked in ==1919==; let down",
+              "Hopes after ==1919==, mostly ==let down==",
               "Fought in the war; read the ==Atlantic Charter==",
-              "\"Determined to be ==free==\"; the first new states"
+              "Manchester: \"determined to be ==free==\"; the first new states"
             ],
             "state": "now"
           }

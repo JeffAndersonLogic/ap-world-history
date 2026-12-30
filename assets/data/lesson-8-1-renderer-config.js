@@ -39,7 +39,7 @@
 
   lesson.classPresentation = {
     title: 'Class Slides: One Day, Two Ceremonies',
-    desc: 'On 2 September 1945 Japan surrendered on an American ship, and in Hanoi a French colony declared that it was free. Follow both stories, watch the war move power from the old empires to two allies, and learn to zoom out from an event to its context.',
+    desc: 'On 2 September 1945 Japan surrendered on an American ship, and in Hanoi Vietnam declared that it was free of France. Follow both stories, watch the war move power from the old empires to two allies, and learn to zoom out from an event to its context.',
     url: 'presentation-topic-8-1-student.html'
   };
 
@@ -47,9 +47,9 @@
     ...lesson.map,
     key: [
       { label: 'Superpowers', detail: 'The United States and the Soviet Union, the two countries that came out of the war far stronger than the rest.' },
-      { label: 'Independent, 1946 to 1949', detail: 'The Philippines, 1946. India and Pakistan, 1947. Burma and Ceylon, 1948. Indonesia, 1949.' },
+      { label: 'New states, 1946 to 1949', detail: 'The Philippines, 1946. India and Pakistan, 1947. Burma and Ceylon, 1948. Indonesia declared its independence in 1945, and the Dutch accepted it in 1949.' },
       { label: 'Still mostly ruled from Europe in 1950', detail: 'Africa. The independent states were Ethiopia, Liberia, Egypt and South Africa, where a white minority ruled.' },
-      { label: 'Places in the story', detail: 'Tokyo Bay and Hanoi, 2 September 1945. Singapore, February 1942. Manchester, October 1945. Yalta, February 1945. Athens, the capital of Greece, which Britain could no longer afford to support in 1947.' }
+      { label: 'Places in the story', detail: 'Tokyo Bay and Hanoi, 2 September 1945. Singapore, February 1942. Manchester, October 1945. Yalta, February 1945. Athens, the capital of Greece: in 1947 Britain asked the United States to take over paying to support the Greek government.' }
     ]
   };
 
@@ -158,7 +158,7 @@
         'Britain: 287, then 331. France: 199, then 101.',
         'Germany: 384, then 310. Japan: 184, then 144.'
       ],
-      caption: 'The size of each country\'s whole economy, in billions of dollars at 1990 prices. From Mark Harrison, The Economics of World War II (1998), with his later correction to the Soviet figures. These are estimates made fifty years later, not numbers that leaders had in 1945.',
+      caption: 'The size of each country\'s whole economy, in billions of 1990 international dollars. That unit is adjusted, so that it compares what money could buy in different countries. From Mark Harrison, The Economics of World War II (1998), with his later correction to the Soviet figures. These are estimates made fifty years later, not numbers that leaders had in 1945.',
       prompt: 'NOTICE which economies grew and which shrank. INFER what these numbers can explain about power in 1945. Now look at the Soviet Union. If its economy did not grow, what else would you need to know to explain why it was called a superpower?'
     },
     {
