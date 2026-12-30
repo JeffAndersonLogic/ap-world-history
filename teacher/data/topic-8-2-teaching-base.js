@@ -646,7 +646,7 @@ window.BEHISTORICAL_TEACHING = {
         clauses: [
           { n: 'Political', text: '... colonialism in all its manifestations is an evil which should speedily be brought to an end ...', note: '**No** to rule from outside, in every form it takes.', key: true },
           { n: 'Social', text: 'Recognition of the equality of all races and of the equality of all nations large and small.', note: '**Yes** to a world not ranked by race or size.' },
-          { n: 'Cold War', text: 'Abstention from the use of arrangements of collective defence to serve the particular interests of any of the big powers.', note: '**No** to alliances that only serve the strongest. To abstain is to hold back.' }
+          { n: 'Cold War', text: 'Abstention from the use of arrangements of collective defence to serve the particular interests of any of the big powers.', note: '**No** to using alliances to serve a big power\'s interests. To abstain is to hold back.' }
         ],
         source: 'Final Communiqué of the Asian-African Conference, Bandung, 24 April 1955.'
       },
@@ -741,7 +741,7 @@ window.BEHISTORICAL_TEACHING = {
       title: 'What did they push against, and what did they want instead?',
       template: {
         voices: [
-          { name: 'Political', label: 'Pushed against', priority: 'Rule from outside, and a world cut into two camps', responseLabel: 'Wanted instead', response: 'Clue: the letter from Belgrade' },
+          { name: 'Political', label: 'Pushed against', priority: 'Rule from outside, and a world cut into two camps', responseLabel: 'Wanted instead', response: 'Clue: "... decisions were made by others ..."' },
           { name: 'Economic', label: 'Pushed against', priority: 'Economies run for someone else', responseLabel: 'Wanted instead', response: 'Clue: First & 10, what they promised one another' },
           { name: 'Social', label: 'Pushed against', priority: 'A world ranked by race', responseLabel: 'Wanted instead', response: 'Clue: the Social line at Bandung' }
         ]
@@ -826,7 +826,7 @@ window.BEHISTORICAL_TEACHING = {
         modules: [
           { code: 'Module 05', name: 'Skill Builder', note: 'Source one speech: Truman, March 1947.', url: LESSON },
           { code: 'Module 06', name: 'Checkpoint 1', note: 'The causes. On your own, no coach.', url: LESSON },
-          { code: 'Module 10', name: 'Checkpoint 2', note: 'An effect and a third answer. Draft, work with Socrates, revise.', url: LESSON }
+          { code: 'Module 10', name: 'Checkpoint 2', note: 'An effect, a third answer, and one speaker\'s words. Draft, work with Socrates, revise.', url: LESSON }
         ]
       },
       notes: {

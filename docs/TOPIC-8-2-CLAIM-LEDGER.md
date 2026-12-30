@@ -109,3 +109,23 @@ NARROWED, REMOVED or NEEDS JEFF.
 | 2.11 | Deep reading: some closed-session speeches were printed later (Nehru's, in Kahin, 1956) | Fixed |
 | 2.12 | Slide 10 note: "control" is Churchill's own word | Fixed |
 | 2.13 | Deep reading: Sukarno did not call the five principles a mixture (UN record, paragraph 126) | Fixed with his own words |
+
+### Pass 3, page truth and readability (4 findings, all supported)
+
+| # | Finding | Disposition |
+|---|---|---|
+| 3.1 | Slide 21's plain-words note changed what the Bandung clause on alliances says | Fixed: "No to using alliances to serve a big power's interests" |
+| 3.2 | Slide 25's political clue led to a different answer from the one in the notes | Fixed. The clue is Sukarno's own words from slide 19 |
+| 3.3 | BeInTheRoom: "this way of thinking" pointed to another card | Fixed. The card names Iraq and the pact |
+| 3.4 | Slide 28 left out the third paragraph of Checkpoint 2 | Fixed |
+
+### Pass 3, history (3 findings, all supported)
+
+| # | Finding | Disposition |
+|---|---|---|
+| 3.5 | Marshall card dropped a word: "the revival of a working economy" (*FRUS*, 1947, vol. III, doc. 140) | Fixed in the card and its description. The copy used earlier had the slip |
+| 3.6 | Slide 3 description gave Nixon's pointing finger to Khrushchev | Fixed after looking at the picture |
+| 3.7 | Map: the "SOVIET UNION" label lay across China and Mongolia | Fixed. The label now sits on Siberia |
+
+Passes 1 to 3 found 13, 13 and 7 supported defects. The fourth, targeted pass is a fresh history reviewer on the
+surfaces where pass 3 found defects: the Evidence Lab and the rest of the lesson page, the deck, the map and BeInTheRoom.

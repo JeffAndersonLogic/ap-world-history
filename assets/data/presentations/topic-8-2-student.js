@@ -36,7 +36,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "template": {
         "visual": {
           "url": "../assets/images/commons/kitchen-debate-5c4bba.jpg",
-          "alt": "A black-and-white photograph: Nikita Khrushchev, in a light suit and white hat, points as he speaks beside Richard Nixon, who stands at a microphone in front of a curtain with other men crowded behind them",
+          "alt": "A black-and-white photograph: Nikita Khrushchev, in a light suit and white hat, holds out an open hand while Richard Nixon, at a microphone, points a finger at his chest; other men crowd behind them in front of a curtain",
           "credit": "Moscow, 24 July 1959 · Thomas J. O’Halloran, Library of Congress · Public domain",
           "position": "50% 35%"
         }
@@ -680,7 +680,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "n": "Cold War",
             "text": "Abstention from the use of arrangements of collective defence to serve the particular interests of any of the big powers.",
-            "note": "**No** to alliances that only serve the strongest. To abstain is to hold back."
+            "note": "**No** to using alliances to serve a big power's interests. To abstain is to hold back."
           }
         ],
         "source": "Final Communiqué of the Asian-African Conference, Bandung, 24 April 1955."
@@ -807,7 +807,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "label": "Pushed against",
             "priority": "Rule from outside, and a world cut into two camps",
             "responseLabel": "Wanted instead",
-            "response": "Clue: the letter from Belgrade"
+            "response": "Clue: \"... decisions were made by others ...\""
           },
           {
             "name": "Economic",
@@ -932,7 +932,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "code": "Module 10",
             "name": "Checkpoint 2",
-            "note": "An effect and a third answer. Draft, work with Socrates, revise.",
+            "note": "An effect, a third answer, and one speaker's words. Draft, work with Socrates, revise.",
             "url": "../unit-8/lesson-8-2-the-cold-war.html#modules"
           }
         ]

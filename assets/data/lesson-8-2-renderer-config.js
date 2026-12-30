@@ -138,10 +138,10 @@
     {
       title: 'What America Said the Money Was For, 1947',
       label: 'Speech · Harvard University, 5 June 1947 · quoted',
-      alt: 'A quotation: “Our policy is directed not against any country or doctrine but against hunger, poverty, desperation, and chaos. Its purpose should be the revival of working economy in the world so as to permit the emergence of political and social conditions in which free institutions can exist.”',
+      alt: 'A quotation: “Our policy is directed not against any country or doctrine but against hunger, poverty, desperation, and chaos. Its purpose should be the revival of a working economy in the world so as to permit the emergence of political and social conditions in which free institutions can exist.”',
       sourceText: [
         '"Our policy is directed not against any country or doctrine but against hunger, poverty, desperation, and chaos."',
-        '"Its purpose should be the revival of working economy in the world so as to permit the emergence of political and social conditions in which free institutions can exist."'
+        '"Its purpose should be the revival of a working economy in the world so as to permit the emergence of political and social conditions in which free institutions can exist."'
       ],
       caption: 'George Marshall, the American secretary of state, in the speech that offered help to rebuild Europe. "Doctrine" means a set of beliefs. "Revival" means bringing back to life. "Free institutions" are things such as elections, courts and newspapers that a government does not control.',
       prompt: 'NOTICE what Marshall says the plan is against. Then read the second sentence, about "free institutions." INFER whether the plan really had nothing to do with communism. Who was he trying to reassure? What does he not say?'

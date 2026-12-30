@@ -1937,8 +1937,8 @@ module.exports = [
     outlines: 'countries',
     highlights: [
       { zone: [-98, 47, 23, 4], countries: ['United States of America'], label: 'UNITED STATES', tone: 'gold' },
-      { zone: [90, 62, 40, 4], countries: ['Russia', 'Estonia', 'Latvia', 'Lithuania', 'Belarus', 'Ukraine', 'Moldova', 'Georgia', 'Armenia', 'Azerbaijan', 'Kazakhstan', 'Uzbekistan', 'Turkmenistan', 'Kyrgyzstan', 'Tajikistan'], label: 'SOVIET UNION', tone: 'bronze' },
-      { zone: [104, 35, 12, 8], countries: ['China'], label: 'CHINA', tone: 'sage' },
+      { zone: [92, 52, 40, 4.3], labelSide: 'above', countries: ['Russia', 'Estonia', 'Latvia', 'Lithuania', 'Belarus', 'Ukraine', 'Moldova', 'Georgia', 'Armenia', 'Azerbaijan', 'Kazakhstan', 'Uzbekistan', 'Turkmenistan', 'Kyrgyzstan', 'Tajikistan'], label: 'SOVIET UNION', tone: 'bronze' },
+      { zone: [103, 29, 12, 5], labelSide: 'above', countries: ['China'], label: 'CHINA', tone: 'sage' },
       { zone: [79, 22, 9, 14], countries: ['India'], label: 'INDIA', tone: 'sage' },
       { zone: [115, -4.9, 19, 6], countries: ['Indonesia'], eastLimit: 130, label: 'INDONESIA', labelSide: 'bottom', tone: 'sage' },
       { zone: [138, 37, 5, 5], countries: ['Japan'], label: 'JAPAN', labelSide: 'right', tone: 'sage' },
