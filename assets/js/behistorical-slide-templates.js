@@ -2022,7 +2022,7 @@ function stockpiles(s){
    so that the shape stays and only the war changes. */
 function supplyLines(s){
   const t=s.template||{},M=t.war||{};
-  const line=(x,c)=>`<div class="ln ${x.secret?'sec':'opn'}"><p>${rich(x.text)}</p><i></i><em>${esc(x.secret?(t.secretLabel||'In secret'):(t.openLabel||'In the open'))}</em></div>`;
+  const line=(x,c)=>`<div class="ln ${x.secret?'sec':'opn'}"><p>${rich(x.text)}</p><i></i><em>${esc(x.label||(x.secret?(t.secretLabel||'In secret'):(t.openLabel||'In the open')))}</em></div>`;
   const power=(x,c)=>{const o=x||{};return `<div class="bht-sup-p ${c}"><b>${esc(o.name)}</b>${arr(o.sent).slice(0,3).map(l=>line(l,c)).join('')}${o.others?`<p class="ot">${rich(o.others)}</p>`:''}</div>`;};
   const local=(x,c)=>{const o=x||{};return `<div class="sd ${c}"><b>${esc(o.name)}</b><p>${rich(o.wants)}</p></div>`;};
   return board('supply-lines','dark',pad(head(s)+grow(`<div class="bht-sup">${power(t.left,'l')}<div class="bht-sup-w"><div class="tp"><span>${esc(M.kind)}</span><b>${esc(M.place)}</b><em>${esc(M.dates)}</em></div><div class="lc">${local(M.a,'l')}<u>against</u>${local(M.b,'r')}</div><p class="ct">${rich(M.cost)}</p></div>${power(t.right,'r')}</div>`)+foot(s.footer),'tight'));

@@ -101,7 +101,7 @@
       cardDesc: 'How a move by one superpower was connected to a move by the other, and how one tool kept a superpower\'s influence.',
       learningTargets: [lesson.learningTargets[0].target],
       successCriteria: [lesson.successCriteria[0].criteria, lesson.successCriteria[1].criteria],
-      prompt: 'Write two short paragraphs. (1) Choose ONE pair: (a) the first American atomic bombs, 1945, and the first Soviet test, 1949; or (b) American missiles in Turkey and Soviet missiles in Cuba. Explain how the two moves were connected. Give a specific detail for each side. (2) Choose ONE superpower and ONE tool: an alliance, or nuclear weapons. Explain how that tool helped the superpower to keep its influence over other countries.',
+      prompt: 'Write two short paragraphs. (1) Explain how a move by one superpower was connected to a move by the other. Use EITHER the first American atomic bombs in 1945 and the first Soviet test in 1949, OR the American missiles in Turkey and the Soviet missiles in Cuba. Give a specific detail for each side. (2) Choose ONE superpower and ONE tool: an alliance, or nuclear weapons. Explain how that tool helped the superpower to keep its influence over other countries.',
       responseType: 'Checkpoint 1',
       skill: 'Making Connections',
       terms: ['influence', 'military alliance', 'NATO', 'Warsaw Pact', 'arms race', 'deterrence', 'nuclear proliferation', 'atomic bomb', 'missiles', 'Turkey', 'Cuba', 'Hungary', 'France', 'West Germany', 'superpower', 'ally'],

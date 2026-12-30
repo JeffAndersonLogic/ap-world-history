@@ -430,9 +430,9 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "year": 1962,
             "value": 3346,
             "label": "1962: 3,346",
-            "dx": -10,
-            "dy": -16,
-            "anchor": "end"
+            "dx": 12,
+            "dy": 22,
+            "anchor": "start"
           },
           {
             "side": "right",
@@ -596,7 +596,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "name": "Soviet Union",
           "sent": [
             {
-              "text": "Soviet-made **tanks and guns**"
+              "text": "Soviet-made **tanks and guns**",
+              "label": "Easy to spot"
             },
             {
               "text": "**Pilots** and their planes",
@@ -672,7 +673,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "name": "Soviet Union",
           "sent": [
             {
-              "text": "**Weapons** by ship and plane"
+              "text": "**Weapons** by ship and plane",
+              "label": "No secret for long"
             }
           ],
           "others": "**Cuba** sent soldiers. Fidel Castro did not ask Moscow first."
@@ -960,7 +962,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "template": {
         "frame": "{{One side}} and {{the other side}} both {{did the same thing}}. But {{one difference}}, because {{a reason}}.",
         "exampleLabel": "Filled in, from Topic 8.2",
-        "example": "**Truman** and **Zhdanov** both **told the world in 1947 that there were two sides**. But **each called his own side the free or democratic one**, because **each was asking other countries to join him**."
+        "example": "**Truman** and **Zhdanov** both **told the world in 1947 that there were two sides**. But **Truman blamed rule by force and terror, and Zhdanov blamed empire**, because **each was describing the other side**."
       }
     },
     {

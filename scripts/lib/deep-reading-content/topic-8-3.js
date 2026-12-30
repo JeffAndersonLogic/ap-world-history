@@ -65,7 +65,7 @@ module.exports = {
         {
           heading: 'Sixteen hours',
           blocks: [
-            { p: `Over the next days American soldiers with jeeps walked officials across the line and back. On ${n(27)} October American tanks rolled up to the crossing. Then ten Soviet tanks came to face them. Their crews sat with live shells, about a hundred yards apart, through a cold night.` },
+            { p: `Over the next days American soldiers in jeeps escorted officials across the line and back. On ${n(27)} October American tanks rolled up to the crossing. Then ten Soviet tanks came to face them. Their crews sat with live shells, about a hundred yards apart, through a cold night.` },
             { p: `Behind the scenes the two governments were talking. President John Kennedy used a private channel to Nikita Khrushchev, the Soviet leader, through a Soviet spy in Washington. The message was simple: if you go first, we will follow. In the morning one Soviet tank backed up a few yards. Then an American tank did the same. One by one they left.` },
             { p: `The wall stayed. Kennedy had already told an aide that a wall was a lot better than a war. For people in East Berlin who wanted to leave, it was not better at all. The superpowers had kept the peace with each other, and somebody else was on the wrong side of it.` },
             { note: { kind: 'misconception', label: 'Common mistake to avoid', html: `Do not write that the Cold War was "cold" everywhere. It was cold in that street. In Korea, Angola and Nicaragua, and in many other places, it was a shooting war.` } }
@@ -248,7 +248,7 @@ module.exports = {
           heading: 'The oil company and its guards',
           blocks: [
             { p: `Here is one of the strangest facts of the Cold War. Most of the MPLA government's income came from oil in Cabinda, and an American company pumped it. Cuban soldiers helped to guard the area. In the ${n('1980')}s, when the United States was arming UNITA again, a communist country's troops were protecting an American company from rebels whom the American government supported.` },
-            { p: `In ${n(1988)} Angola, Cuba and South Africa signed an agreement, and the foreign armies went home. The Cold War was ending. The war in Angola was not. It went on, with breaks, until Savimbi was killed in ${n(2002)}. By then it was plain that this had never been only somebody else's quarrel.` },
+            { p: `In ${n(1988)} Angola, Cuba and South Africa signed an agreement. Within a few years the foreign armies had gone home. The Cold War was ending. The war in Angola was not. It went on, with breaks, until Savimbi was killed in ${n(2002)}. By then it was plain that this had never been only somebody else's quarrel.` },
             { note: { kind: 'misconception', label: 'Common mistake to avoid', html: `Do not describe Angolans as pawns. Weapons and soldiers from outside made the war bigger and longer. The choice to fight for power was made by Angolans.` } }
           ]
         }
@@ -292,7 +292,7 @@ module.exports = {
           heading: 'A small country goes to court',
           blocks: [
             { p: `In April ${n(1984)} Nicaragua took the United States to the World Court over the mines in its harbors and the help to the Contras. The United States said that the court had no right to hear the case, and it stopped taking part. In June ${n(1986)} the judges decided that the United States had broken international law. They told it to stop, and to pay for the damage. It did not pay.` },
-            { p: `The secret supply line came apart that autumn. Officials at the White House had sold weapons to Iran and used some of the money for the Contras, after Congress had said no. It was on television for months, and officials had to answer questions in public. Nothing like that hearing happened in Moscow about the war in Afghanistan, which Soviet troops had invaded in ${n(1979)}.` },
+            { p: `The secret supply line came apart that autumn. Officials at the White House had sold weapons to Iran and used some of the money for the Contras, after Congress had said no. It was on television for months, and officials had to answer questions in public. In the Soviet Union, which had sent its army into Afghanistan in ${n(1979)}, people could not argue openly about that war until the late ${n('1980')}s.` },
             { p: `In February ${n(1990)} Nicaraguans voted. The winner was Violeta Chamorro, whose husband, a newspaper editor, had been murdered in ${n(1978)} after years of criticizing the Somozas. Many voters wanted the war to stop, and they believed that it would not stop while the Sandinistas were in power. The Sandinistas lost, and they left office.` },
             { note: { kind: 'misconception', label: 'Common mistake to avoid', html: `Do not write that Congress controlled what happened to the Contras. It voted to cut off the money, and some officials went around the vote. The vote mattered, and so did the way around it.` } }
           ]
