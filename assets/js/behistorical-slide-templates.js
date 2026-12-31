@@ -4383,6 +4383,12 @@ a.bht-lp-mod:hover,a.bht-lp-mod:focus-visible{background:rgba(201,164,106,.16);o
 .bht-lf.k1{grid-template-columns:minmax(0,1fr);max-width:900u;margin:0 auto;width:100%}
 .bht-lf-f{display:flex;flex-direction:column;background:#1b2024;border-radius:10u;overflow:hidden}
 .bht-lf-f .hd{display:grid;grid-template-columns:56% minmax(0,1fr);height:178u}
+.bht-lf.k1{max-width:1060u}
+.bht-lf.k1 .bht-lf-f{display:grid;grid-template-columns:262u minmax(0,1fr)}
+.bht-lf.k1 .bht-lf-f .hd{display:contents}
+.bht-lf.k1 .bht-lf-f .pc{grid-column:1;grid-row:1/span 4}
+.bht-lf.k1 .bht-lf-f .nm{padding:18u}
+.bht-lf.k1 .bht-lf-f .nm,.bht-lf.k1 .bht-lf-f .rw{grid-column:2}
 .bht-lf-f .pc{position:relative;overflow:hidden;background:#101213}
 .bht-lf-f .nm{display:flex;flex-direction:column;justify-content:center;gap:7u;padding:0 18u}
 .bht-lf-f .nm span{font:800 15u/1.25 'Montserrat',Helvetica,sans-serif;color:#c9a46a}

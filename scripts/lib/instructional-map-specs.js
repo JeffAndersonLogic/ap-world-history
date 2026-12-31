@@ -2008,11 +2008,11 @@ module.exports = [
     points: [
       { at: [116.4, 39.9], label: 'Beijing', note: "People's Republic, 1949", side: 'right' },
       { at: [115, 31.2], label: 'Macheng', note: 'the false harvest, 1958', side: 'right' },
-      { at: [105.8, 21], label: 'Vietnam', note: 'the north, from 1953', side: 'right', labelAt: [111.5, 15] },
+      { at: [108, 19.4], label: 'Vietnam', note: 'the north, from 1953', side: 'right', labelAt: [111.5, 15], dot: 3 },
       { at: [38.7, 9], label: 'Ethiopia', note: 'land law, 1975', side: 'left' },
-      { at: [76.5, 10], label: 'Kerala, India', note: 'elected 1957, law 1970', side: 'left', labelAt: [72, 4] },
+      { at: [74.1, 9.2], label: 'Kerala, India', note: 'elected 1957, law 1970', side: 'left', labelAt: [72, 4], dot: 3 },
       { at: [51.4, 35.7], label: 'Iran', note: 'from 1962', side: 'left' },
-      { at: [-90.5, 14.6], label: 'Guatemala', note: '1952 to 1954', side: 'left' }
+      { at: [-92.4, 12.9], label: 'Guatemala', note: '1952 to 1954', side: 'left', labelAt: [-97, 10], dot: 3 }
     ],
     legend: [
       { kind: 'area', tone: 'plum', text: 'Shared out by communists, or by soldiers who became communists' },

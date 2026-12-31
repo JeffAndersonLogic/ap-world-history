@@ -95,7 +95,7 @@
     intro: 'China, 1958. The government names four pests: rats, flies, mosquitoes and sparrows.',
     detail: 'Sparrows eat grain. So the order goes out to get rid of them.',
     text: 'In 1958 the Chinese government named four pests that everybody had to help destroy: rats, flies, mosquitoes and sparrows. Sparrows were on the list because they eat grain. People tore down nests. They banged pots, pans and drums so that the birds could not land, until many dropped from the sky, worn out. Some sparrows found a safe place on the grounds of the Polish embassy in Beijing, and the Poles would not let the sparrow hunters in. So people stood outside and drummed. By one account it went on for two days, and the embassy staff had to clear away the dead birds with shovels. But sparrows also eat insects. Scientists had warned about this. With so many of the birds gone, the insects that eat crops had one enemy fewer. In 1960 the government took sparrows off the list and put bedbugs in their place. Later, China brought in sparrows from the Soviet Union.',
-    prompt: 'The people who gave the order wanted more grain. In two or three sentences, explain how the war on sparrows could have done the opposite. Then say who could have warned the government, and why a warning might not have worked in 1958.'
+    prompt: 'The people who gave the order wanted more grain. In two or three sentences, explain how the war on sparrows could have done the opposite. Scientists did warn the government. Why might a warning not have worked in 1958?'
   };
 
   lesson.skillBuilder = {
@@ -131,7 +131,7 @@
       cardDesc: 'Why people outside China fought over land, what came of it, and what one source can and cannot tell you.',
       learningTargets: [lesson.learningTargets[2].target],
       successCriteria: [lesson.successCriteria[2].criteria, lesson.successCriteria[3].criteria],
-      prompt: 'Write two paragraphs. (1) Choose TWO places: Vietnam, Ethiopia, Kerala, Iran or Guatemala. For each one, explain a cause of the movement to share out land and an effect it had on people. At least one of your two must be Kerala, Iran or Guatemala. (2) Choose ONE source from today\'s lesson, but not the Peking Review page, because the class did that one together. Say who made it and for whom. Then explain how that limits what we can use it for.',
+      prompt: 'Write two paragraphs. (1) Choose TWO places: Vietnam, Ethiopia, Kerala, Iran or Guatemala. For each one, explain a cause of the movement to share out land and an effect it had on people. At least one of your two must be Kerala, Iran or Guatemala. (2) Choose ONE source from today\'s lesson, but not a report about the Macheng field (Peking Review or People\'s Daily), because the class judged that one together. Say who made it and for whom. Then explain how that limits what we can use it for.',
       responseType: 'Checkpoint 2',
       skill: 'Causation',
       terms: ['land redistribution', 'tenant', 'landlord', 'Vietnam', 'Ho Chi Minh', 'Ethiopia', 'Mengistu Haile Mariam', 'Kerala', 'Iran', 'the shah', 'White Revolution', 'Guatemala', 'Jacobo Árbenz', 'purpose', 'audience', 'limit', 'because'],
@@ -179,7 +179,7 @@
     {
       title: "A Land Reform Meeting, about 1954",
       label: "Photograph · northern Vietnam",
-      alt: "A black-and-white photograph of an outdoor meeting under trees. Officials sit behind a table covered with a banner. Above them are a portrait and more banners in Vietnamese. Two people stand in front of the table with their backs to the camera, and a crowd watches from the sides.",
+      alt: "A black-and-white photograph of an outdoor meeting under trees. Officials sit behind a table covered with a banner. Above them are a portrait and more banners in Vietnamese. Two people stand in front of the table. One has their back to the camera. The other, who looks young, faces that person and stands in a shallow hole in the ground. A crowd watches from the sides.",
       url: "../assets/images/commons/denunciation-session-north-vietnam-5f325a.jpg",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:Denunciation_session,_North_Vietnam.jpg",
       caption: "At meetings like this one, farmers accused landlords in public. The top banner says \"Long live the Vietnam Workers' Party,\" the name of the communist party then. The line under the portrait says \"Long live President Ho,\" meaning Ho Chi Minh. The photographer is not recorded. Public domain.",

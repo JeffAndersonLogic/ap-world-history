@@ -221,8 +221,8 @@ window.BEHISTORICAL_LESSON = {
           "**Guatemala.** In 1952 the elected president, Jacobo Árbenz, gave unused land from big estates to about 100,000 families. In 1954 rebels backed by the CIA overthrew him, and most of it was taken back."
         ],
         image: {
-          title: "A king hands out land",
-          caption: "The shah of Iran, in uniform, gives land titles to a farmer during the White Revolution. The photographer is not recorded. Public domain.",
+          title: "The shah and a villager",
+          caption: "The shah of Iran, in uniform, and a villager in a turban hold a white bundle between them. The picture's online record says that he was handing out land deeds. It gives no date and no photographer, and no deed can be seen. Public domain.",
           url: "../assets/images/commons/whiterevolution-32667b.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:WhiteRevolution.jpg"
         }

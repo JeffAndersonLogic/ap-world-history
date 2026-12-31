@@ -581,8 +581,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "result": "Nearly **2 million** tenants gain land. Many plots are tiny. Villagers who never rented get nothing, and many leave for the cities.",
             "visual": {
               "url": "../assets/images/commons/whiterevolution-32667b.jpg",
-              "alt": "A black-and-white photograph of the shah of Iran, in uniform, handing papers to a man in a turban while officers watch",
-              "credit": "The shah hands out land titles · Public domain",
+              "alt": "A black-and-white photograph of the shah of Iran, in uniform, and a man in a turban holding a white bundle between them while officers watch",
+              "credit": "The shah and a villager, undated · Public domain",
               "position": "60% 45%"
             }
           }
@@ -608,7 +608,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
               "url": "../assets/images/commons/reforma-agraria-1952-f59eda.jpg",
               "alt": "A poster of a farmer walking over a hill with a hoe on his shoulder; the words are Tierra y Libertad con la Reforma Agraria",
               "credit": "\"Land and Freedom,\" government poster, 1952 · Public domain",
-              "position": "50% 3%"
+              "position": "50% 0%",
+              "fit": "contain"
             }
           }
         ]

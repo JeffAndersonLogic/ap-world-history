@@ -24,7 +24,7 @@ module.exports = {
   docTitle: 'BeHistorical | Deep Reading | Topic 8.4: Land, and Who Holds It',
   eyebrow: 'Topic 8.4 &nbsp;·&nbsp; Deep Reading &nbsp;·&nbsp; AP World History: Modern',
   titleHtml: 'Land, and Who <em>Holds</em> It',
-  deck: `A promise of land can bring down a government. Keeping the promise is harder. This chapter goes to six places where somebody shared out land: a night train in China, a village meeting, a mountain resort where a general wrote a letter, the farms of Ethiopia, a state in India where communists won an election, and two countries whose leaders were not communists at all.`,
+  deck: `A promise of land can bring down a government. Keeping the promise is harder. This chapter follows the fight over land through six scenes: a night train in China, a village meeting, a mountain resort where a general wrote a letter, the farms of Ethiopia, a state in India where communists won an election, and two countries whose leaders were not communists at all.`,
   meta: ['Six sections', 'China, Ethiopia, Kerala, Iran, Guatemala', 'Read alongside the First & 10'],
   footerNote: 'Topic 8.4 &nbsp;·&nbsp; Land, and Who Holds It &nbsp;·&nbsp; Companion to the First &amp; 10',
 
@@ -66,7 +66,7 @@ module.exports = {
             { p: `Then Snow asked whether people feared the Reds. "The rich men fear them," the young man answered, "and the landlords, and the officials and tax-collectors, yes. But the peasants do not fear them. Sometimes they welcome them."` },
             { p: `Snow noticed what happened next. The young man looked in a worried way at the old man, who was listening hard and pretending not to. And he changed his tune. The farmers, he said, were "too ignorant to understand that the Reds only want to use them."` },
             { p: `But the young man also knew some facts. His father had written to him that in one part of Sichuan the Reds had ended the very high interest charged on loans, stopped the opium trade and shared out the land. "They have principles, all right," he said. "But they are wicked men. They kill too many people." Then the old man spoke for the first time. "They don't kill enough!" he said. The train was coming to Snow's stop, and he never found out what the old man meant.` },
-            { note: { kind: 'misconception', label: 'Common mistake to avoid', html: `Do not write that all of China's farmers supported the Communists, or that none did. One young man's guess about "the peasants" is a clue. It is not a count.` } }
+            { note: { kind: 'misconception', label: 'Common mistake to avoid', html: `Do not write that all of China's farmers supported the Communists, or that none did. Ask how one young man on a train could know.` } }
           ]
         },
         {
@@ -78,8 +78,8 @@ module.exports = {
         }
       ],
       useThis: {
-        tool: `Audience. Look for the person who is listening. The young man on the train had two audiences at once, a foreign reporter and an old man he did not know, and he spoke differently to each.`,
-        limit: `Snow wrote the conversation down. We have the young man's words only through a reporter, in English, in a book that was written to be read by thousands.`,
+        tool: `Audience. Look for the person who is listening. Put your finger on the place where the young man changes his tune. Who had just moved, or looked up, or gone quiet?`,
+        limit: `Ask how the young man's words reached you. How many people did they pass through first, and what did each of them want?`,
         comparison: `Compare the page from <i>Peking Review</i> in ${n(1958)}, which was also written in English for readers far away.`
       },
       terms: [
@@ -338,7 +338,7 @@ module.exports = {
       {
         category: 'Control',
         title: 'Who had the last word afterward?',
-        body: `Getting land is one step. Being able to keep it, and to decide what to plant, is another. Go back through the six places and ask who could take the land away again.`
+        body: `Getting land is one step. Being able to keep it, and to decide what to plant, is another. Go back through China, Ethiopia, Kerala, Iran and Guatemala and ask who could take the land away again.`
       }
     ]
   }
