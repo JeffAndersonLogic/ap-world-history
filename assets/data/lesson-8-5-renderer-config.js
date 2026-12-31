@@ -139,7 +139,7 @@
       cardDesc: 'What two leaders or parties asked for, and what one movement wanted instead.',
       learningTargets: [lesson.learningTargets[0].target, lesson.learningTargets[2].target],
       successCriteria: [lesson.successCriteria[0].criteria, lesson.successCriteria[1].criteria],
-      prompt: 'Write two short paragraphs. (1) Choose TWO: the Indian National Congress, Ho Chi Minh, Kwame Nkrumah or Gamal Abdel Nasser. For each one, explain what they asked for and how far they wanted to go: a share in government, autonomy, or full independence. Give a specific detail for each. (2) Choose ONE movement: the Muslim League, Biafra or the Québécois. Explain what it wanted and why, and connect it to a border or a union that an empire had made.',
+      prompt: 'Write two short paragraphs. (1) Choose TWO: the Indian National Congress, Ho Chi Minh, Kwame Nkrumah or Gamal Abdel Nasser. For each one, explain what they asked for and how far they wanted to go: a share in government, autonomy, independence, or, for a country that was already independent on paper, independence that is real. Give a specific detail for each. (2) Choose ONE movement: the Muslim League, Biafra or the Québécois. Explain what it wanted and why, and connect it to a border or a union that an empire had made.',
       responseType: 'Checkpoint 1',
       skill: 'Comparison',
       terms: ['nationalist', 'autonomy', 'independence', 'Indian National Congress', 'Ho Chi Minh', 'free state', 'Kwame Nkrumah', 'Self-Government Now', 'Gamal Abdel Nasser', 'Suez Canal', 'Muslim League', 'Pakistan', 'Biafra', 'Igbo', 'Québécois', 'border'],
@@ -181,7 +181,7 @@
     {
       "title": "A Telegram to the President, 1946",
       "label": "Telegram · Hanoi to Washington",
-      "alt": "A typed page with a Vietnamese government heading. It is dated Hanoi, February 28, 1946, addressed to the President of the United States, and signed Ho Chi Minh in blue ink. A stamp says it was received on March 11.",
+      "alt": "A typed page with a Vietnamese government heading. It is dated Hanoi, February 28, 1946, addressed to the President of the United States, and signed Ho Chi Minh in blue ink. A stamp says it was received on March 11. The typed message says: On behalf of Vietnam government and people I beg to inform you that in course of conversations between Vietnam government and French representatives the latter require the secession of Cochinchina and the return of French troops in Hanoi. Stop. Meanwhile French population and troops are making active preparations for a coup de main in Hanoi and for military aggression. Stop. I therefore most earnestly appeal to you personally and to the American people to interfere urgently in support of our independence and help making the negotiations more in keeping with the principles of the Atlantic and San Francisco charters.",
       "url": "../assets/images/topics/8-5/ho-chi-minh-telegram-truman-1946.jpg",
       "sourceUrl": "https://www.archives.gov/files/historical-docs/doc-content/images/ho-chi-minh-telegram-truman.pdf",
       "caption": "Ho Chi Minh to President Harry Truman. In a telegram \"stop\" marks the end of a sentence. \"Cochinchina\" is the south of Vietnam, and \"secession\" means breaking away. A \"coup de main\" is a surprise attack. \"Interfere\" here means \"step in.\" The Atlantic Charter and the San Francisco Charter (the charter of the United Nations) spoke of the right of peoples to govern themselves. United States National Archives, public domain. The archives say that Truman did not reply.",

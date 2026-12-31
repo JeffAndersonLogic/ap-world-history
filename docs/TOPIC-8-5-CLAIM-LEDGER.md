@@ -132,3 +132,11 @@ NARROWED, REMOVED or NEEDS JEFF.
 | The canal company's owners: the British share belonged to the government | "French investors and the British government" |
 | Teacher notes: the CED names thirteen examples, not ten | Corrected |
 | The bird on the Ghana stamp is disputed | The caption gives both answers |
+
+### Pass 3, 2026-12-31: the page reviewer (3 findings). All supported, all fixed.
+
+| Finding | What was done |
+|---|---|
+| Checkpoint 1 gave three steps to choose from, and Nasser stands on the fourth | "Independence that is real" added to the prompt and the model answer |
+| A student using a screen reader could not learn what the telegram says | The picture's description now carries the typed message |
+| The story map said ten CED examples; there are thirteen | Corrected |

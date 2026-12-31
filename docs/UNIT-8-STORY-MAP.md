@@ -127,7 +127,7 @@ origins to have profound effects on economic, political, social, and cultural as
   the road. Some groups, before and after independence, wanted something else: more say inside the country, or a
   border of their own.
 - **Reasoning move:** Comparison (pp. 141 and 142), answering LO F. Suggested skill 5.B, Making Connections (p. 148).
-- **This topic owns:** KC-6.2.II.A, KC-6.2.I.C and KC-6.2.II.B, with the leaders and parties. All ten of the CED's
+- **This topic owns:** KC-6.2.II.A, KC-6.2.I.C and KC-6.2.II.B, with the leaders and parties. All thirteen of the CED's
   optional examples appear; Algeria, the Gold Coast, French West Africa and Vietnam carry the comparison.
 - **Bridge only:** Hanoi in 1945 and why the war weakened the empires (8.1); the Non-Aligned Movement (8.2); the
   war inside Angola after 1975 (8.3); land in Vietnam (8.4); the Partition of India's border and refugees, and

@@ -16172,7 +16172,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "06",
           "module": "Checkpoint 1",
           "label": "Module 06, Checkpoint 1",
-          "prompt": "Write two short paragraphs. (1) Choose TWO: the Indian National Congress, Ho Chi Minh, Kwame Nkrumah or Gamal Abdel Nasser. For each one, explain what they asked for and how far they wanted to go: a share in government, autonomy, or full independence. Give a specific detail for each. (2) Choose ONE movement: the Muslim League, Biafra or the Québécois. Explain what it wanted and why, and connect it to a border or a union that an empire had made.",
+          "prompt": "Write two short paragraphs. (1) Choose TWO: the Indian National Congress, Ho Chi Minh, Kwame Nkrumah or Gamal Abdel Nasser. For each one, explain what they asked for and how far they wanted to go: a share in government, autonomy, independence, or, for a country that was already independent on paper, independence that is real. Give a specific detail for each. (2) Choose ONE movement: the Muslim League, Biafra or the Québécois. Explain what it wanted and why, and connect it to a border or a union that an empire had made.",
           "skill": "",
           "skills": [],
           "skillRaw": "",
