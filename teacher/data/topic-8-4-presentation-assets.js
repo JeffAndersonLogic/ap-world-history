@@ -1,1 +1,24 @@
-(function(){})();
+(function(){
+/* mirror requests, replaced by the real assignments once the copies arrive
+https://commons.wikimedia.org/wiki/Special:FilePath/WhiteRevolution.jpg
+https://commons.wikimedia.org/wiki/Special:FilePath/C%E1%BA%A3i_c%C3%A1ch_ru%E1%BB%99ng_%C4%91%E1%BA%A5t_th%E1%BA%AFng_l%E1%BB%A3i%2C_n%C3%B4ng_d%C3%A2n_vui_s%C6%B0%E1%BB%9Bng_%C4%91%E1%BB%91t_v%C4%83n_t%E1%BB%B1_c%C5%A9.jpg
+https://commons.wikimedia.org/wiki/Special:FilePath/E._M._S._Namboodiripad.jpg
+https://commons.wikimedia.org/wiki/Special:FilePath/Long-march.jpg
+https://commons.wikimedia.org/wiki/Special:FilePath/Backyard_furnace4.jpg
+https://commons.wikimedia.org/wiki/Special:FilePath/Backyard_furnace2.jpg
+https://commons.wikimedia.org/wiki/Special:FilePath/People%27s_commune_canteen.jpg
+https://commons.wikimedia.org/wiki/Special:FilePath/People%27s_commone_canteen3.jpg
+https://commons.wikimedia.org/wiki/Special:FilePath/Xinyang_working_at_night.jpg
+https://commons.wikimedia.org/wiki/Special:FilePath/People%27s_daily_13_Aug_1958_.jpg
+https://commons.wikimedia.org/wiki/Special:FilePath/Reforma_agraria_1952.jpg
+https://commons.wikimedia.org/wiki/Special:FilePath/Denunciation_session%2C_North_Vietnam.jpg
+https://commons.wikimedia.org/wiki/Special:FilePath/Ethiopian_soldiers_at_a_pro-government_rally.jpg
+https://commons.wikimedia.org/wiki/Special:FilePath/Mukden_1931_japan_shenyang.jpg
+https://commons.wikimedia.org/wiki/Special:FilePath/Chinese_Communist_troops_marched_north%281945%29_03.jpg
+https://commons.wikimedia.org/wiki/Special:FilePath/Eradicate_pests_and_diseases_and_build_happiness_for_ten_thousand_generations.jpg
+https://commons.wikimedia.org/wiki/Special:FilePath/%E9%87%8D%E6%85%B6%E6%9C%83%E8%AB%87_%E8%94%A3%E4%BB%8B%E7%9F%B3%E8%88%87%E6%AF%9B%E6%BE%A4%E6%9D%B1.jpg
+https://commons.wikimedia.org/wiki/Special:FilePath/Kerala_Government_Secretariat.jpg
+https://commons.wikimedia.org/wiki/Special:FilePath/PLA_Enters_Peking.jpg
+https://commons.wikimedia.org/wiki/Special:FilePath/HoChiMinhApology1956.png
+*/
+})();
