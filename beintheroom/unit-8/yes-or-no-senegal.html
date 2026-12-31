@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>BeInTheRoom | Yes or No | BeHistorical</title>
+  <link rel="stylesheet" href="../../assets/css/behistorical-brand-lock.css">
+  <link rel="stylesheet" href="../../assets/css/behistorical-room-v2.css">
+</head>
+<body>
+  <div id="room-app"></div>
+  <script>window.BH_ROOM_SCENARIO = {
+  "id": "8.5",
+  "unit": "8",
+  "topicTitle": "Decolonization After 1900",
+  "file": "yes-or-no-senegal.html",
+  "title": "*Yes* or No",
+  "location": "A party meeting in Rufisque, near Dakar, in Senegal",
+  "date": "20 September 1958",
+  "lessonUrl": "../../unit-8/lesson-8-5-decolonization.html",
+  "mode": "story",
+  "alignment": {
+    "theme": "Governance (GOV)",
+    "objective": "Compare the processes by which various peoples pursued independence after 1900.",
+    "skill": "Comparison, with Making Connections (5.B)",
+    "keyConcepts": [
+      "KC-6.2.II.A",
+      "KC-6.2.I.C"
+    ]
+  },
+  "premise": [
+    "Senegal is a French colony in West Africa. In eight days every voter here will get two slips of paper. Yes means that Senegal runs many of its own affairs and stays tied to France. No means independence at once, with no more help from France.",
+    "Your party is the largest in Senegal, and people are waiting to hear what it will tell them to do. Everyone in this room says that they want independence. They do not agree about when.",
+    "The people in this room and what they say tonight are invented, and so is what happens after each choice. The party, the meeting place, the date and the facts on the cards are real. You do not know how this story ends."
+  ],
+  "centralQuestion": "If you want to be free, and freedom is being offered tonight with a price on it, do you take it now or say \"not yet\"?",
+  "roles": [
+    {
+      "id": "leader",
+      "name": "Party Leader",
+      "position": "You have sat in the French parliament for years. You write poetry in French, and you know the ministers in Paris by name.",
+      "power": "The party has always followed you. If you leave the room, it may split.",
+      "goals": "Keep the party in one piece, and keep the eight colonies of French West Africa together.",
+      "fears": "Eight small, poor countries, each one alone.",
+      "lens": "Freedom is not one day. It takes schools, money and trained people.",
+      "preference": "Vote Yes. Take self-rule now and prepare for independence over many years.",
+      "blindSpot": "You may be so sure that people need time that you do not hear them say they have waited long enough."
+    },
+    {
+      "id": "minister",
+      "name": "Head of the Local Government",
+      "position": "You run the ministries that Senegal already has. You see every bill that has to be paid.",
+      "power": "The officials work for you. You know what Senegal can do by itself, and what it cannot do yet.",
+      "goals": "Independence soon, on a date that everybody has heard.",
+      "fears": "Saying \"not yet\" and finding out that it meant \"never.\"",
+      "lens": "We are readier than Paris says we are.",
+      "preference": "You lean to No. You could accept a Yes if it came with a promise and a date.",
+      "blindSpot": "You may trust a promise because it was made by a friend."
+    },
+    {
+      "id": "union",
+      "name": "Union Organizer",
+      "position": "You speak for railway workers and dock workers. Last month you carried a sign in front of General de Gaulle.",
+      "power": "The port and the trains stop when your members stop.",
+      "goals": "Independence now, and with it fair pay.",
+      "fears": "That your own members will call you a coward by the weekend.",
+      "lens": "Nobody ever handed workers anything because they waited politely.",
+      "preference": "Vote No, like the party in Guinea.",
+      "blindSpot": "Most voters are farmers. You have not been in a village this month."
+    },
+    {
+      "id": "farmers",
+      "name": "Spokesperson for the Peanut Farmers",
+      "position": "You come from the center of the country, where almost everyone grows peanuts and almost everyone follows a religious leader.",
+      "power": "The farmers are most of the voters.",
+      "goals": "A buyer for the next harvest, at a price that people can live on.",
+      "fears": "A harvest that nobody will buy.",
+      "lens": "A flag does not pay for rice.",
+      "preference": "Vote Yes. The religious leaders are for it, and France buys the crop.",
+      "blindSpot": "You may forget to ask why the farmers have only one buyer."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "question",
+      "label": "The Two Slips",
+      "text": "The question on 28 September is about a new constitution for France and its colonies. De Gaulle has said it again and again on his trip through Africa: a colony that votes No will be independent, and France will not stop it.",
+      "why": "The offer is real. Ask what each word on the paper would really change."
+    },
+    {
+      "id": "signs",
+      "label": "The Square in Dakar, 26 August",
+      "text": "When de Gaulle spoke in Dakar, a crowd held up signs for independence. He answered \"the people carrying the signs\": \"If they want independence, let them take it on 28 September.\"",
+      "why": "Shows that some people in the capital are ready. It does not show what the villages want."
+    },
+    {
+      "id": "guinea",
+      "label": "News From Guinea",
+      "text": "Six days ago the main party in Guinea, the colony to the south, met in Conakry and decided to vote No.",
+      "why": "You would not be the only ones. But only one of the eight big parties has done it."
+    },
+    {
+      "id": "door",
+      "label": "Article 86",
+      "text": "The new constitution says that a colony that joins the French Community can become independent later. It would then stop being a member.",
+      "why": "Seems to say that a Yes does not lock the door. Who would have to agree?"
+    },
+    {
+      "id": "peanuts",
+      "label": "One Crop, One Buyer",
+      "text": "Peanuts are Senegal's main crop and its main export. France buys them, and it pays more than the world price.",
+      "why": "Shows what the farmers could lose. It also shows how a colony was built to depend on one buyer."
+    },
+    {
+      "id": "marabouts",
+      "label": "The Religious Leaders",
+      "text": "Most people in Senegal are Muslims who follow the head of a religious brotherhood. The heads of the great brotherhoods are calling for a Yes.",
+      "why": "A great many voters listen to them more than to any party."
+    },
+    {
+      "id": "no",
+      "label": "Who Is Calling for No",
+      "text": "Student groups, many union leaders and a small Marxist party want a No. So do some of the ministers in your own government.",
+      "why": "If the party says Yes, some of its best people may walk out."
+    },
+    {
+      "id": "ghana",
+      "label": "Next Door, Under Another Flag",
+      "text": "The British colony of the Gold Coast became independent as Ghana in March 1957. It took ten years of protest, elections and talks.",
+      "why": "Shows that independence by agreement can happen. It was a different empire."
+    },
+    {
+      "id": "algeria",
+      "label": "The War in Algeria",
+      "text": "France has been fighting in Algeria since 1954 to stop it from leaving. Soldiers from Senegal are serving there in the French army.",
+      "why": "Shows what France can do when it says no. Would it do that here, after offering a vote?"
+    },
+    {
+      "id": "together",
+      "label": "Eight Colonies",
+      "text": "France has ruled eight West African colonies together, with Dakar as the capital. Each of the eight will vote by itself.",
+      "why": "If the answers differ, what happens to the idea of one large West African country?"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "vote",
+      "title": "Decide what the party will tell people",
+      "prompt": "The newspapers want your answer tonight. What should the party say?",
+      "options": [
+        {
+          "id": "yes",
+          "title": "Vote Yes",
+          "action": "Tell people to vote Yes: self-rule now, with France.",
+          "benefits": "The farmers. The crop has a buyer, and the officials and teachers stay.",
+          "worries": "The union and the students. They will say that you had the door open and closed it.",
+          "tradeoff": "A calm start, and no date.",
+          "consequence": "By midnight several ministers and many young members have left the hall. They say that they will start a party of their own."
+        },
+        {
+          "id": "no",
+          "title": "Vote No",
+          "action": "Tell people to vote No: independence in eight days.",
+          "benefits": "The union and the students, and anyone who fears that \"later\" means \"never.\"",
+          "worries": "The farmers. Nobody can say who will buy the next harvest.",
+          "tradeoff": "Freedom at once, and bills that start the next day.",
+          "consequence": "There is singing in the street outside. In the center of the country the religious leaders repeat their advice to vote Yes. Your party and your voters may be about to part."
+        },
+        {
+          "id": "free",
+          "title": "Let every member choose",
+          "action": "Say that the party is divided and that people should follow their conscience.",
+          "benefits": "The party leader. Nobody has to leave the room tonight.",
+          "worries": "Everybody who came to be told where the party stands.",
+          "tradeoff": "Peace inside the party, and silence on the largest question it has ever been asked.",
+          "consequence": "The newspapers print that the biggest party in Senegal has no answer. Other people offer answers instead."
+        }
+      ]
+    },
+    {
+      "id": "when",
+      "title": "Decide what to say about independence",
+      "prompt": "Whatever you chose, voters will ask, \"And when will we be independent?\" What do you tell them?",
+      "options": [
+        {
+          "id": "date",
+          "title": "Name a date",
+          "action": "Say in public that Senegal will be independent within a few years, and say how many.",
+          "benefits": "The head of the local government. A date is a promise that people can hold you to.",
+          "worries": "The party leader. Paris may ask why it should pay for a partner who is already packing.",
+          "tradeoff": "Trust at home, and a colder welcome in Paris.",
+          "consequence": "People remember the number. From now on every speech is measured against it."
+        },
+        {
+          "id": "ready",
+          "title": "Say \"when we are ready\"",
+          "action": "Talk about schools, roads and trained people first, and give no date.",
+          "benefits": "The party leader. It keeps every road open.",
+          "worries": "The union. Who decides when a people is ready?",
+          "tradeoff": "Room to move, and a question that will not go away.",
+          "consequence": "A student stands up at your next meeting and asks who will hold the examination."
+        },
+        {
+          "id": "others",
+          "title": "Say \"together with our neighbors\"",
+          "action": "Say that Senegal should become independent as part of one large West African country.",
+          "benefits": "Anyone who fears eight weak countries. One large country would be harder to push around.",
+          "worries": "The farmers and the head of government. It depends on seven other votes that you do not control.",
+          "tradeoff": "A bigger dream, and more people who can say no to it.",
+          "consequence": "Letters go to the other colonies that night. Some answer warmly. One rich colony lets you know that it would rather not share its money."
+        }
+      ]
+    },
+    {
+      "id": "others2",
+      "title": "Decide what to do about the people who disagree",
+      "prompt": "There will be people in Senegal, and in this room, who vote against your advice. What do you do?",
+      "options": [
+        {
+          "id": "debate",
+          "title": "Debate them in public",
+          "action": "Invite the other side to speak at the same meetings.",
+          "benefits": "The voters. They hear both answers before they get the slips.",
+          "worries": "Whoever is less sure of winning an argument.",
+          "tradeoff": "A vote that people can respect, and eight days of hard questions.",
+          "consequence": "The hall is too small. People stand outside and listen through the windows."
+        },
+        {
+          "id": "leave",
+          "title": "Let them go their own way",
+          "action": "Tell them that they may leave the party and campaign for themselves.",
+          "benefits": "The people who disagree. They keep their voice.",
+          "worries": "The party leader. A party that splits tonight may not grow back together.",
+          "tradeoff": "An honest split.",
+          "consequence": "By morning there are two sets of posters on the same walls."
+        },
+        {
+          "id": "quiet",
+          "title": "Tell them to keep quiet",
+          "action": "Order members to support the party's answer or lose their posts.",
+          "benefits": "The party. It speaks with one voice this week.",
+          "worries": "The union, the students, and anybody who may disagree with you next time.",
+          "tradeoff": "Order now, and a habit that may be hard to break after independence.",
+          "consequence": "The room goes silent. Nobody says what they think, and you can no longer tell who is with you."
+        }
+      ]
+    }
+  ],
+  "reflectionPrompt": "Step out of the room. Using at least two evidence cards and one fact from the historical record, compare how Senegal and Guinea went about becoming independent. Name one thing that was alike and one that was different. Then finish this thought: a person who saw only the results of the vote on 28 September 1958 would believe ..., but ...",
+  "sources": [
+    {
+      "label": "De Gaulle's speech in Dakar, 26 August 1958, filmed (in French), National Audiovisual Institute of France",
+      "url": "https://fresques.ina.fr/independances/fiche-media/Indepe00200/discours-du-general-de-gaulle-a-dakar.html"
+    },
+    {
+      "label": "Elizabeth Schmidt, Cold War in Guinea (2007), on the decision of 14 September 1958",
+      "url": "https://doi.org/10.1017/S0021853707002551"
+    },
+    {
+      "label": "The French constitution of 4 October 1958, first version, with Article 86 (in French)",
+      "url": "https://mjp.univ-perp.fr/france/co1958-0.htm"
+    },
+    {
+      "label": "The referendum in Senegal, fifty years later (in French)",
+      "url": "https://www.au-senegal.com/histoire-cinquantenaire-du-referendum-sur-la-communaute-franco-africaine,1958.html?lang=fr"
+    },
+    {
+      "label": "Trade and Freedom: Algeria and Senegal after France, on the price of peanuts",
+      "url": "https://blogs.lse.ac.uk/economichistory/2025/02/14/trade-and-freedom-algeria-and-senegal-after-france/"
+    }
+  ],
+  "record": {
+    "intro": "Your room was invented. These are the real events behind it.",
+    "items": [
+      {
+        "label": "What the party decided",
+        "text": "The leaders of Senegal's largest party, the Senegalese Progressive Union, did meet in Rufisque on 20 September 1958. They decided for Yes. Some ministers and members left and founded a new party to campaign for No. On 28 September about 97 in 100 voters in Senegal chose Yes."
+      },
+      {
+        "label": "Two friends who disagreed",
+        "text": "The party was led by Léopold Sédar Senghor, a poet, and Mamadou Dia, who ran the local government. Dia wrote in his memoirs that he had wanted independence at once, while Senghor thought that it might take fifteen or twenty years. By Dia's account they argued for five hours that summer and settled on this: vote Yes, and be independent within a few years. We have only Dia's side of that talk."
+      },
+      {
+        "label": "How long it took",
+        "text": "Less than two years. In 1960 Senegal became independent by agreement with France. It began in one country with its neighbor, now called Mali. That union broke apart within months, and Senegal went on alone with Senghor as president."
+      },
+      {
+        "label": "And Guinea?",
+        "text": "Guinea voted No and was independent four days later. France stopped its aid and called its officials home. Guinea looked for other friends, among them Ghana and the Soviet Union. By the end of 1960 the two neighbors had arrived at the same place by different roads."
+      },
+      {
+        "label": "After independence",
+        "text": "In 1962 Senghor and Dia fell out over power. Dia was arrested and spent about twelve years in prison. In Guinea, Sékou Touré allowed no other party and jailed and killed people who opposed him."
+      }
+    ]
+  }
+};</script>
+  <script src="../../assets/js/behistorical-beintheroom-capture.js"></script>
+  <script src="../../assets/js/behistorical-room-v2.js"></script>
+</body>
+</html>
