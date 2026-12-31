@@ -32,7 +32,7 @@ module.exports = {
     heading: 'How to Use This',
     intro: `Each section takes one part of the story further than the First & ${n(10)} could. You do not have to read all six. For each vote, ask three questions: Who wrote the question? Who could answer it? Who was left out?`,
     steps: [
-      `<b>01 Two weeks in September:</b> how Guinea's party members pushed their leader to say No.`,
+      `<b>01 Two weeks in September:</b> who decided on Guinea's No, the leader or the party members?`,
       `<b>02 The vote that never came:</b> what France promised Vietnam in ${n(1946)}.`,
       `<b>03 The prisoner who won:</b> the Gold Coast, and people there who wanted something else.`,
       `<b>04 The stuffed box:</b> an election in Algeria, six years before the war.`,
@@ -151,7 +151,7 @@ module.exports = {
           blocks: [
             { p: `After the shootings and riots of ${n(1948)}, Britain decided to offer the Gold Coast a larger share in its own government. A committee of well-known African lawyers and chiefs helped to write a new constitution. There would be an election. A British governor would keep the last word.` },
             { p: `Kwame Nkrumah called the plan a fraud. He had broken with the older leaders in ${n(1949)}, because they said "self-government within the shortest possible time" and he said "<i>now</i>." His party drew market women, young clerks, drivers and farmers. In January ${n(1950)} it called people to stop work and stop buying British goods. The governor, Charles Arden-Clarke, had Nkrumah arrested. He was sentenced to three years.` },
-            { p: `The election went ahead in February ${n(1951)}. Nkrumah's party ran it from outside the prison walls while he ran for a seat from inside. It won ${n(34)} of the ${n(38)} seats that were open to election by the people. (In the towns voters chose their member. In the countryside they chose electors, and the electors chose the member.) In his own district in Accra he won ${n('22,780')} votes out of ${n('23,122')}.` }
+            { p: `The election went ahead in February ${n(1951)}. Nkrumah's party ran it from outside the prison walls while he ran for a seat from inside. It won ${n(34)} of the ${n(38)} seats that were open to election by the people. (In the towns voters chose their member. In the countryside they chose electors, and the electors chose the member.) In Accra, where ${n('23,122')} people voted and two members were chosen, he came first of six with ${n('20,780')} votes. That is about nine voters in ten.` }
           ]
         },
         {
@@ -172,7 +172,7 @@ module.exports = {
       ],
       useThis: {
         tool: `Two demands at once. Put Nkrumah's demand and the Asante demand side by side. Which one is about Britain, and which one is about the inside of the new country?`,
-        limit: `A result such as ${n('22,780')} votes of ${n('23,122')} shows how strong a party was in one city district. It does not show what cocoa farmers inland were thinking.`,
+        limit: `A result such as ${n('20,780')} votes from ${n('23,122')} voters shows how strong a party was in one city. It does not show what cocoa farmers inland were thinking.`,
         comparison: `Compare Biafra, in the First & ${n(10)}. Both the Asante movement and the leaders of eastern Nigeria asked for stronger regions. Only one of them came to a war. Ask what was different.`
       },
       terms: [
@@ -257,13 +257,13 @@ module.exports = {
           heading: 'The plan that nearly held it together',
           blocks: [
             { p: `In May ${n(1946)} three British ministers offered a plan. India would be one country with a small central government, which would look after defense, foreign affairs and communications. The regions would form three groups, two of them with a Muslim majority. Each group could run most of its own life.` },
-            { p: `In June the League said yes. That surprises many people. The party that wanted Pakistan was ready to accept autonomy inside one India. The Congress wanted a stronger center and would not be tied to the groups. In July its new president, Jawaharlal Nehru, said so in public. The League took back its yes. In August there were terrible killings in Calcutta, and after that it became harder for anyone to step back.` },
+            { p: `In June the League said yes. That surprises many people. The party that wanted Pakistan was ready to accept autonomy inside one India, at least for a time. The same decision said that a fully independent Pakistan was still its goal. Historians disagree about which one Jinnah really expected. The Congress wanted a stronger center and would not be tied to the groups. In July its new president, Jawaharlal Nehru, said so in public. The League took back its yes. In August there were terrible killings in Calcutta, and after that it became harder for anyone to step back.` },
             { p: `A year later there were two countries. Topic ${n('8.6')} follows the border that was drawn between them.` }
           ]
         }
       ],
       useThis: {
-        tool: `Find the turn. Between June and August ${n(1946)} a movement went from accepting autonomy to demanding a separate country. List what happened in between.`,
+        tool: `Find the turn. In June ${n(1946)} the League accepted a plan for one India. By August it had taken back its yes. List what happened in between.`,
         limit: `The election shows whom Muslim voters trusted to speak for them. It cannot tell us how many of them pictured a border.`,
         comparison: `Compare Québec in the next section. There too voters argued over what a Yes would really mean.`
       },

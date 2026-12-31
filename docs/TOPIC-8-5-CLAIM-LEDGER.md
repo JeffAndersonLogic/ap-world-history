@@ -21,7 +21,7 @@ NARROWED, REMOVED or NEEDS JEFF.
 | 13 | Egypt: independent on paper from 1922, British troops in the Canal Zone; officers threw out the king in July 1952; agreement of October 1954; last troops left June 1956; canal company nationalized 26 July 1956 | All | Anglo-Egyptian Agreement 1954; Suez Crisis accounts | VERIFIED |
 | 14 | Quit India, 1942; mass arrests; talks of 1946 and 1947; British rule ended at midnight, 14 to 15 August 1947 | All | Indian Independence Act 1947, s. 1; standard accounts | VERIFIED |
 | 15 | 28 February 1948: ex-soldiers marching with a petition in Accra were fired on, three died, riots followed | All | Watson Commission report; Ghanaian accounts | VERIFIED |
-| 16 | Nkrumah jailed in January 1950, elected February 1951 while in prison, released and asked to form a government; Ghana independent 6 March 1957 | All | CPP won 34 of 38 elected seats; 22,780 of 23,122 votes in Accra Central | VERIFIED |
+| 16 | Nkrumah jailed in January 1950, elected February 1951 while in prison, released and asked to form a government; Ghana independent 6 March 1957 | All | CPP won 34 of 38 elected seats; 20,780 votes in Accra, where 23,122 people voted (University of Ghana course text, citing Austin, *Politics in Ghana*, p. 102) | VERIFIED |
 | 17 | Nkrumah at midnight: "At long last, the battle has ended!" | All | Recording and printed text of the speech | VERIFIED |
 | 18 | Ghana was not the first colony south of the Sahara to become independent | Ledger | Sudan, January 1956. The old reading's "first" is removed | REMOVED |
 | 19 | French West Africa was eight colonies; seven voted Yes; all were independent by the end of 1960, by agreement | All | Results of 28 September 1958; transfer agreements of 1960, Mauritania last on 28 November | VERIFIED |
@@ -151,3 +151,13 @@ NARROWED, REMOVED or NEEDS JEFF.
 | Deep reading: one election "divided a country" | "Whose winners could not agree on what it meant" |
 | Dia's visit to Conakry: 6 or 9 September | Both dates given |
 | "By the 1900s there were nationalist parties across Asia and Africa" is too early | "During the 1900s ... grew up" |
+
+### Targeted fourth pass, 2026-12-31: one fresh history reviewer (3 findings). All supported, all fixed. The loop stops here.
+
+| Finding | What was done |
+|---|---|
+| Nkrumah's 22,780 votes, printed in many books, do not fit the full count: Accra had two members and 23,122 voters | 20,780, with all six candidates' totals checked in a University of Ghana course text |
+| Deep reading: the Muslim League did not start asking for a separate country in the summer of 1946 | The tool and the paragraph now say that it accepted one India for a time and kept Pakistan as its goal, and that historians disagree about Jinnah |
+| Deep reading: the contents line for Guinea stated the disputed answer | Now a question |
+
+**Supported findings by pass:** 21, 12, 9, then 3. The last three were in the optional deep reading and the teacher's notes, plus one contents line.

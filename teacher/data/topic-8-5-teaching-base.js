@@ -406,7 +406,7 @@ window.BEHISTORICAL_TEACHING = {
         keys: ['28 February 1948, Accra', 'Ex-soldiers, unpaid promises', 'Elected in prison, February 1951', 'Independent 6 March 1957', 'Britain chose to talk'],
         land: [
           'The three men were Sergeant Adjetey, Corporal Attipoe and Private Odartey Lamptey. They had fought for Britain in the Second World War.',
-          'In 1951 Nkrumah won 22,780 of 23,122 votes in his district. The British governor, Charles Arden-Clarke, then had a choice, and he sent for him.',
+          'In 1951 Nkrumah won 20,780 votes in Accra, where 23,122 people voted. (Many books print 22,780, but that does not fit the full count.) The British governor, Charles Arden-Clarke, then had a choice, and he sent for him.',
           'Ghana was not the first country in Africa south of the Sahara to become independent. Sudan had done so in 1956.'
         ],
         ask: 'What else could the governor have done in 1951?',
