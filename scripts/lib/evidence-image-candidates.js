@@ -120,7 +120,7 @@
 module.exports = [
  {
   "topic": "8.4",
-  "replaces": null,
+  "replaces": "Ethiopia nationalizes rural land",
   "file": "People's daily 13 Aug 1958 .jpg",
   "search": "People's Daily 1958 Macheng",
   "title": "Staged 0",
@@ -129,7 +129,7 @@ module.exports = [
  },
  {
   "topic": "8.4",
-  "replaces": null,
+  "replaces": "Ethiopia nationalizes rural land",
   "file": "Backyard furnace4.jpg",
   "search": "backyard furnace 1958 China",
   "title": "Staged 1",
@@ -138,7 +138,7 @@ module.exports = [
  },
  {
   "topic": "8.4",
-  "replaces": null,
+  "replaces": "Ethiopia nationalizes rural land",
   "file": "People's commune canteen.jpg",
   "search": "people's commune canteen 1958",
   "title": "Staged 2",
@@ -147,7 +147,7 @@ module.exports = [
  },
  {
   "topic": "8.4",
-  "replaces": null,
+  "replaces": "Ethiopia nationalizes rural land",
   "file": "People's commone canteen3.jpg",
   "search": "people's commune canteen",
   "title": "Staged 3",
@@ -156,7 +156,7 @@ module.exports = [
  },
  {
   "topic": "8.4",
-  "replaces": null,
+  "replaces": "Ethiopia nationalizes rural land",
   "file": "Xinyang working at night.jpg",
   "search": "people's commune 1958 fields",
   "title": "Staged 4",
@@ -165,7 +165,7 @@ module.exports = [
  },
  {
   "topic": "8.4",
-  "replaces": null,
+  "replaces": "Ethiopia nationalizes rural land",
   "file": "Cải cách ruộng đất thắng lợi, nông dân vui sướng đốt văn tự cũ.jpg",
   "search": "Vietnam land reform 1955 peasants",
   "title": "Staged 5",
@@ -174,7 +174,7 @@ module.exports = [
  },
  {
   "topic": "8.4",
-  "replaces": null,
+  "replaces": "Ethiopia nationalizes rural land",
   "file": "Denunciation session, North Vietnam.jpg",
   "search": "Vietnam land reform 1954",
   "title": "Staged 6",
@@ -183,7 +183,7 @@ module.exports = [
  },
  {
   "topic": "8.4",
-  "replaces": null,
+  "replaces": "Ethiopia nationalizes rural land",
   "file": "WhiteRevolution.jpg",
   "search": "White Revolution Iran Shah land titles",
   "title": "Staged 7",
@@ -192,7 +192,7 @@ module.exports = [
  },
  {
   "topic": "8.4",
-  "replaces": null,
+  "replaces": "Ethiopia nationalizes rural land",
   "file": "Reforma agraria 1952.jpg",
   "search": "Guatemala reforma agraria 1952",
   "title": "Staged 8",
@@ -201,7 +201,7 @@ module.exports = [
  },
  {
   "topic": "8.4",
-  "replaces": null,
+  "replaces": "Ethiopia nationalizes rural land",
   "file": "Ethiopian soldiers at a pro-government rally.jpg",
   "search": "Ethiopia Derg rally",
   "title": "Staged 9",
@@ -210,7 +210,7 @@ module.exports = [
  },
  {
   "topic": "8.4",
-  "replaces": null,
+  "replaces": "Ethiopia nationalizes rural land",
   "file": "Ethiopia IMG 4846 Addis Abeba (38824861344).jpg",
   "search": "Ethiopia Derg land reform poster 1975",
   "title": "Staged 10",
@@ -219,7 +219,7 @@ module.exports = [
  },
  {
   "topic": "8.4",
-  "replaces": null,
+  "replaces": "Ethiopia nationalizes rural land",
   "file": "Eradicate pests and diseases and build happiness for ten thousand generations.jpg",
   "search": "four pests campaign poster sparrow",
   "title": "Staged 11",
@@ -228,7 +228,7 @@ module.exports = [
  },
  {
   "topic": "8.4",
-  "replaces": null,
+  "replaces": "Ethiopia nationalizes rural land",
   "file": "Mukden 1931 japan shenyang.jpg",
   "search": "Mukden incident 1931 Japanese troops",
   "title": "Staged 12",
@@ -237,7 +237,7 @@ module.exports = [
  },
  {
   "topic": "8.4",
-  "replaces": null,
+  "replaces": "Ethiopia nationalizes rural land",
   "file": "重慶會談 蔣介石與毛澤東.jpg",
   "search": "Chiang Kai-shek Mao Zedong Chongqing 1945",
   "title": "Staged 13",
@@ -246,7 +246,7 @@ module.exports = [
  },
  {
   "topic": "8.4",
-  "replaces": null,
+  "replaces": "Ethiopia nationalizes rural land",
   "file": "Chinese Communist troops marched north(1945) 03.jpg",
   "search": "Chinese land reform 1950 peasants",
   "title": "Staged 14",
@@ -255,7 +255,7 @@ module.exports = [
  },
  {
   "topic": "8.4",
-  "replaces": null,
+  "replaces": "Ethiopia nationalizes rural land",
   "file": "Namboodiripad 1957 Kerala ministry.jpg",
   "search": "Namboodiripad Kerala ministry 1957",
   "title": "Staged 15",
@@ -264,7 +264,7 @@ module.exports = [
  },
  {
   "topic": "8.4",
-  "replaces": null,
+  "replaces": "Ethiopia nationalizes rural land",
   "file": "Kerala land reform.jpg",
   "search": "Kerala paddy field workers",
   "title": "Staged 16",
@@ -273,7 +273,7 @@ module.exports = [
  },
  {
   "topic": "8.4",
-  "replaces": null,
+  "replaces": "Ethiopia nationalizes rural land",
   "file": "Land reform China 1950 landlord.jpg",
   "search": "土地改革 1950 地主",
   "title": "Staged 17",
@@ -282,7 +282,7 @@ module.exports = [
  },
  {
   "topic": "8.4",
-  "replaces": null,
+  "replaces": "Ethiopia nationalizes rural land",
   "file": "Peng Dehuai 1959.jpg",
   "search": "Peng Dehuai 1959 Lushan",
   "title": "Staged 18",
@@ -291,7 +291,7 @@ module.exports = [
  },
  {
   "topic": "8.4",
-  "replaces": null,
+  "replaces": "Ethiopia nationalizes rural land",
   "file": "Long March 1935 photograph.jpg",
   "search": "Red Star Over China Mao 1936 Baoan",
   "title": "Staged 19",
