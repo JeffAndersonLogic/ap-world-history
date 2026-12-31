@@ -188,7 +188,7 @@ window.BEHISTORICAL_TEACHING = {
           { label: 'Topic 8.4', text: 'Who led the communists in Vietnam?' },
           { label: 'Topic 8.4', text: 'Which European country were they fighting?' }
         ],
-        turn: 'In Vietnam the fight over land was also a fight to be free of **France**. How did colonies leave their empires?'
+        turn: 'In Vietnam the fight over land was also a fight to leave **an empire**. How did colonies leave their empires?'
       },
       notes: {
         minutes: 4,
@@ -475,11 +475,11 @@ window.BEHISTORICAL_TEACHING = {
       title: 'One leaflet, two messages.',
       template: {
         source: { kind: 'Leaflet', date: '1 November 1954', title: 'To the Algerian People', by: 'The National Liberation Front (FLN), on the first day of its war' },
-        claimQuoted: true, claim: '[Colonialism] has always refused to grant the least freedom by peaceful means.', pullsLabel: 'What else it says',
+        claimQuoted: true, claim: '[Colonialism] has always refused to grant the least freedom by peaceful means.', pullsLabel: 'What else it says', fromLabel: 'Said to',
         pulls: [
-          { kind: 'Its goal', quoted: true, text: 'NATIONAL INDEPENDENCE ...', from: 'Printed in capital letters' },
-          { kind: 'How', quoted: true, text: '... the struggle by all possible means until the realization of our goal.', from: 'To Algerians' },
-          { kind: 'An offer', quoted: true, text: '... an honorable platform of discussion ...', from: 'To the French government' }
+          { kind: 'Its goal', quoted: true, text: 'NATIONAL INDEPENDENCE ...', from: 'Algerians, in capital letters' },
+          { kind: 'How', quoted: true, text: '... the struggle by all possible means until the realization of our goal.', from: 'Algerians' },
+          { kind: 'An offer', quoted: true, text: '... an honorable platform of discussion ...', from: 'the French government' }
         ],
         limit: 'It tells us what the FLN said it wanted. It cannot tell us what most Algerians thought that morning.'
       },

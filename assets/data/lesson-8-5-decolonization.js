@@ -247,7 +247,7 @@ window.BEHISTORICAL_LESSON = {
     sourceUrl: "../assets/images/instructional-maps/topic-8-5.svg",
     caption: "A BeHistorical instructional map: six places that became independent between 1947 and 1975, and three places where a movement wanted something else. It is drawn with modern outlines, so its borders are not exactly those of the time.",
     intro: "Two colors for two roads. Three dots for three movements.",
-    prompt: "Find French West Africa (Guinea was one of its eight colonies) and then Algeria. They are neighbors, and France ruled both. Which road did each one take? Next, find the three dots. Which dot lies inside a shaded place, and what color is it? Then name one thing about these roads that a map cannot show you.",
+    prompt: "Find French West Africa (Guinea was one of its eight colonies) and then Algeria. They are neighbors, and France ruled both. Which road did each one take? Next, find the three dots. Which dot lies inside a shaded place? What does the color of that place tell you? Then name one thing about these roads that a map cannot show you.",
     notes: [
       "**Gold** marks places that left their empire by talks. **Purple** marks places that left after a war for independence.",
       "French West Africa was eight colonies. Guinea became independent in 1958 and the other seven in 1960.",

@@ -25,7 +25,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "text": "Which European country were they fighting?"
           }
         ],
-        "turn": "In Vietnam the fight over land was also a fight to be free of **France**. How did colonies leave their empires?"
+        "turn": "In Vietnam the fight over land was also a fight to leave **an empire**. How did colonies leave their empires?"
       }
     },
     {
@@ -442,24 +442,25 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "claimQuoted": true,
         "claim": "[Colonialism] has always refused to grant the least freedom by peaceful means.",
         "pullsLabel": "What else it says",
+        "fromLabel": "Said to",
         "pulls": [
           {
             "kind": "Its goal",
             "quoted": true,
             "text": "NATIONAL INDEPENDENCE ...",
-            "from": "Printed in capital letters"
+            "from": "Algerians, in capital letters"
           },
           {
             "kind": "How",
             "quoted": true,
             "text": "... the struggle by all possible means until the realization of our goal.",
-            "from": "To Algerians"
+            "from": "Algerians"
           },
           {
             "kind": "An offer",
             "quoted": true,
             "text": "... an honorable platform of discussion ...",
-            "from": "To the French government"
+            "from": "the French government"
           }
         ],
         "limit": "It tells us what the FLN said it wanted. It cannot tell us what most Algerians thought that morning."
@@ -924,7 +925,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "template": {
         "visual": {
           "url": "../assets/images/commons/ahmed-sekou-toure-na-obisku-v-ljubljani-1961-3-56315a.jpg",
-          "alt": "A brown-toned photograph of two men in long dark coats, hats in hand, walking past a long line of soldiers in helmets",
+          "alt": "A brown-toned photograph of several men, two in long coats with hats in hand and others in uniform, walking past a long line of soldiers in caps",
           "credit": "Ahmed Sékou Touré, president of Guinea, on a visit to Yugoslavia, 1961 · Danilo Škofič · Public domain",
           "position": "50% 30%"
         }

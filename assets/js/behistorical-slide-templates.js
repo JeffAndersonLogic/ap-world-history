@@ -2114,8 +2114,8 @@ function landQuestion(s){
 function ballot(s){
   const t=s.template||{},S=arr(t.slips).slice(0,2);
   const slip=(x,i)=>{const r=x.share==null?'':`<div class="rs"><i style="width:${Math.max(0,Math.min(100,num(x.share,0)))}%"></i><b>${esc(x.result||x.share)}</b></div>`;
-    return `<div class="bht-bl-c n${i}"><div class="pp"><b>${esc(x.word)}</b><span>${esc(x.gloss)}</span></div><p>${rich(x.means)}</p>${r}</div>`;};
-  return board('ballot','dark',pad(head(s)+grow(`<div class="bht-bl"><div class="bht-bl-q"><span>${esc(t.place)}</span><q>${rich(t.question)}</q>${t.note?`<p>${rich(t.note)}</p>`:''}</div><div class="bht-bl-s">${S.map(slip).join('')}</div></div>`)+foot(s.footer),'tight'));
+    return `<div class="bht-bv-c n${i}"><div class="pp"><b>${esc(x.word)}</b><span>${esc(x.gloss)}</span></div><p>${rich(x.means)}</p>${r}</div>`;};
+  return board('ballot','dark',pad(head(s)+grow(`<div class="bht-bv"><div class="bht-bv-q"><span>${esc(t.place)}</span><q>${rich(t.question)}</q>${t.note?`<p>${rich(t.note)}</p>`:''}</div><div class="bht-bv-s">${S.map(slip).join('')}</div></div>`)+foot(s.footer),'tight'));
 }
 
 /* Asking ladder: up to four steps, lowest first, each a larger demand, with
@@ -2141,7 +2141,7 @@ function fitTest(s){
   const cols=`style="grid-template-columns:330u repeat(${Math.max(1,C.length)},minmax(0,1fr))"`.replace('330u','calc(330*var(--u))');
   const mark=v=>v===true?'<i class="y">&#10003;</i><span>Yes</span>':v===false?'<i class="n">&#10007;</i><span>No</span>':`<i class="p">~</i><span>${esc(v)}</span>`;
   const od=c=>c.odd?' od':'';
-  return board('fit-test','dark',pad(head(s)+grow(`<div class="bht-ft"><div class="rw hd" ${cols}><div class="rl">${esc(t.corner||'')}</div>${C.map(c=>`<div class="cs${od(c)}"><b>${esc(c.name)}</b></div>`).join('')}</div>${R.map((r,i)=>`<div class="rw" ${cols}><div class="rl"><b>${esc(r.label)}</b><span>${esc(r.text)}</span></div>${C.map(c=>`<div class="mk${od(c)}">${mark(arr(c.marks)[i])}</div>`).join('')}</div>`).join('')}<div class="rw ed" ${cols}><div class="rl"><b>${esc(t.endLabel||'How it ended')}</b></div>${C.map(c=>`<div class="rd ${c.war?'w':'t'}${od(c)}">${esc(c.end)}</div>`).join('')}</div></div>`)+foot(s.footer),'tight'));
+  return board('fit-test','dark',pad(head(s)+grow(`<div class="bht-fv"><div class="rw hd" ${cols}><div class="rl">${esc(t.corner||'')}</div>${C.map(c=>`<div class="cs${od(c)}"><b>${esc(c.name)}</b></div>`).join('')}</div>${R.map((r,i)=>`<div class="rw" ${cols}><div class="rl"><b>${esc(r.label)}</b><span>${esc(r.text)}</span></div>${C.map(c=>`<div class="mk${od(c)}">${mark(arr(c.marks)[i])}</div>`).join('')}</div>`).join('')}<div class="rw ed" ${cols}><div class="rl"><b>${esc(t.endLabel||'How it ended')}</b></div>${C.map(c=>`<div class="rd ${c.war?'w':'t'}${od(c)}">${esc(c.end)}</div>`).join('')}</div></div>`)+foot(s.footer),'tight'));
 }
 
 /* Whose border: up to three groups that wanted a different line on the map,
@@ -4368,20 +4368,20 @@ a.bht-lp-mod:hover,a.bht-lp-mod:focus-visible{background:rgba(201,164,106,.16);o
 .bht-mg.steps .st:not(.on) .ans{visibility:hidden}
 /* round 25: a question put to a people */
 .bht-ballot .bht-h,.bht-asking-ladder .bht-h,.bht-eight-answers .bht-h,.bht-fit-test .bht-h,.bht-whose-border .bht-h,.bht-two-roads .bht-h{font-size:34u;max-width:none}
-.bht-bl{display:grid;grid-template-columns:380u minmax(0,1fr);gap:38u;align-items:center}
-.bht-bl-q{border-left:6u solid #c9a46a;padding:6u 0 6u 24u}
-.bht-bl-q span{font:800 16u/1.3 'Montserrat',Helvetica,sans-serif;letter-spacing:.06em;color:#c9a46a}
-.bht-bl-q q{display:block;quotes:none;margin-top:14u;font:700 27u/1.42 'Libre Baskerville',Georgia,serif;color:#fffdf7}
-.bht-bl-q p{margin-top:16u;font-size:19u;line-height:1.42;color:#e6dccb}
-.bht-bl-s{display:grid;grid-template-columns:1fr 1fr;gap:30u;align-items:start}
-.bht-bl-c .pp{background:#fbf8f0;border-radius:4u;padding:34u 20u 30u;text-align:center;box-shadow:0 12u 30u rgba(0,0,0,.5);transform:rotate(-1.6deg);border:1.5u solid #cfc4ae}
-.bht-bl-c.n1 .pp{background:#d9b9ae;border-color:#a8786a;transform:rotate(1.4deg)}
-.bht-bl-c .pp b{display:block;font:800 74u/1 'Cinzel',Georgia,serif;letter-spacing:.04em;color:#1f1a14}
-.bht-bl-c .pp span{display:block;margin-top:12u;font:700 19u/1.3 'Montserrat',Helvetica,sans-serif;color:#3a2f22}
-.bht-bl-c>p{margin-top:24u;font-size:20.5u;line-height:1.42;color:#f0e7d8;text-align:center}
-.bht-bl-c .rs{margin-top:16u;height:40u;border:2u solid #c9a46a;border-radius:4u;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center}
-.bht-bl-c .rs i{position:absolute;left:0;top:0;bottom:0;background:#6b4d1f}
-.bht-bl-c .rs b{position:relative;font:800 20u/1 'Montserrat',Helvetica,sans-serif;color:#fffdf7}
+.bht-bv{display:grid;grid-template-columns:380u minmax(0,1fr);gap:38u;align-items:center}
+.bht-bv-q{border-left:6u solid #c9a46a;padding:6u 0 6u 24u}
+.bht-bv-q span{font:800 16u/1.3 'Montserrat',Helvetica,sans-serif;letter-spacing:.06em;color:#c9a46a}
+.bht-bv-q q{display:block;quotes:none;margin-top:14u;font:700 27u/1.42 'Libre Baskerville',Georgia,serif;color:#fffdf7}
+.bht-bv-q p{margin-top:16u;font-size:19u;line-height:1.42;color:#e6dccb}
+.bht-bv-s{display:grid;grid-template-columns:1fr 1fr;gap:30u;align-items:start}
+.bht-bv-c .pp{background:#fbf8f0;border-radius:4u;padding:34u 20u 30u;text-align:center;box-shadow:0 12u 30u rgba(0,0,0,.5);transform:rotate(-1.6deg);border:1.5u solid #cfc4ae}
+.bht-bv-c.n1 .pp{background:#d9b9ae;border-color:#a8786a;transform:rotate(1.4deg)}
+.bht-bv-c .pp b{display:block;font:800 74u/1 'Cinzel',Georgia,serif;letter-spacing:.04em;color:#1f1a14}
+.bht-bv-c .pp span{display:block;margin-top:12u;font:700 19u/1.3 'Montserrat',Helvetica,sans-serif;color:#3a2f22}
+.bht-bv-c>p{margin-top:24u;font-size:20.5u;line-height:1.42;color:#f0e7d8;text-align:center}
+.bht-bv-c .rs{margin-top:16u;height:40u;border:2u solid #c9a46a;border-radius:4u;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.bht-bv-c .rs i{position:absolute;left:0;top:0;bottom:0;background:#6b4d1f}
+.bht-bv-c .rs b{position:relative;font:800 20u/1 'Montserrat',Helvetica,sans-serif;color:#fffdf7}
 
 .bht-al{flex:none;display:grid;gap:12u;align-items:end}
 .bht-al-c{display:flex;flex-direction:column;justify-content:flex-end}
@@ -4408,21 +4408,21 @@ a.bht-lp-mod:hover,a.bht-lp-mod:focus-visible{background:rgba(201,164,106,.16);o
 .bht-ea-n{display:grid;grid-template-columns:1fr 1fr;gap:32u;margin-top:24u}
 .bht-ea-n p{border-left:5u solid #c9a46a;padding-left:17u;font-size:20u;line-height:1.42;color:#f0e7d8}
 
-.bht-ft{display:flex;flex-direction:column}
-.bht-ft .rw{display:grid;gap:0 12u;align-items:stretch}
-.bht-ft .rl{padding:13u 16u 13u 0;border-top:1.5u solid #4a4335;display:flex;flex-direction:column;justify-content:center}
-.bht-ft .hd .rl{border-top:0;font:800 14.5u/1.3 'Montserrat',Helvetica,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#c9a46a}
-.bht-ft .rl b{font:800 20u/1.25 'Montserrat',Helvetica,sans-serif;color:#fffdf7}
-.bht-ft .rl span{margin-top:3u;font-size:16.5u;line-height:1.34;color:#d8ccb8}
-.bht-ft .cs{padding:10u 4u;text-align:center}
-.bht-ft .cs b{font:800 21u/1.15 'Cinzel',Georgia,serif;color:#fffdf7}
-.bht-ft .mk{border-top:1.5u solid #4a4335;display:flex;align-items:center;justify-content:center;gap:9u;font:800 18u/1.2 'Montserrat',Helvetica,sans-serif;color:#f0e7d8}
-.bht-ft .mk i{font-style:normal;font-size:27u;line-height:1}
-.bht-ft .mk .y{color:#f29c86}.bht-ft .mk .n{color:#b4ceac}.bht-ft .mk .p{color:#e6c78f}
-.bht-ft .od{border-left:3u dashed #e6c78f;border-right:3u dashed #e6c78f}
-.bht-ft .cs.od{border-top:3u dashed #e6c78f}.bht-ft .rd.od{border-bottom:3u dashed #e6c78f}
-.bht-ft .rd{margin-top:0;padding:13u 6u;text-align:center;font:800 18u/1.25 'Montserrat',Helvetica,sans-serif}
-.bht-ft .rd.t{background:#22331f;color:#dcebd6}.bht-ft .rd.w{background:#5a1c10;color:#fff}
+.bht-fv{display:flex;flex-direction:column}
+.bht-fv .rw{display:grid;gap:0 12u;align-items:stretch}
+.bht-fv .rl{padding:13u 16u 13u 0;border-top:1.5u solid #4a4335;display:flex;flex-direction:column;justify-content:center}
+.bht-fv .hd .rl{border-top:0;font:800 14.5u/1.3 'Montserrat',Helvetica,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#c9a46a}
+.bht-fv .rl b{font:800 20u/1.25 'Montserrat',Helvetica,sans-serif;color:#fffdf7}
+.bht-fv .rl span{margin-top:3u;font-size:16.5u;line-height:1.34;color:#d8ccb8}
+.bht-fv .cs{padding:10u 4u;text-align:center}
+.bht-fv .cs b{font:800 21u/1.15 'Cinzel',Georgia,serif;color:#fffdf7}
+.bht-fv .mk{border-top:1.5u solid #4a4335;display:flex;align-items:center;justify-content:center;gap:9u;font:800 18u/1.2 'Montserrat',Helvetica,sans-serif;color:#f0e7d8}
+.bht-fv .mk i{font-style:normal;font-size:27u;line-height:1}
+.bht-fv .mk .y{color:#f29c86}.bht-fv .mk .n{color:#b4ceac}.bht-fv .mk .p{color:#e6c78f}
+.bht-fv .od{border-left:3u dashed #e6c78f;border-right:3u dashed #e6c78f}
+.bht-fv .cs.od{border-top:3u dashed #e6c78f}.bht-fv .rd.od{border-bottom:3u dashed #e6c78f}
+.bht-fv .rd{margin-top:0;padding:13u 6u;text-align:center;font:800 18u/1.25 'Montserrat',Helvetica,sans-serif}
+.bht-fv .rd.t{background:#22331f;color:#dcebd6}.bht-fv .rd.w{background:#5a1c10;color:#fff}
 
 .bht-wb{display:grid;gap:20u}
 .bht-wb-c{background:#1b2024;border-radius:9u;overflow:hidden;display:flex;flex-direction:column}

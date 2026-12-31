@@ -193,7 +193,7 @@
       "alt": "A blue postage stamp. On the left is a map of Africa with one small dark country marked Ghana. A large bird flies across it. On the right is a portrait of a man in an oval. The words say Ghana Independence Commemoration 6th March 1957.",
       "url": "../assets/images/commons/kwamenkrumahonghanianindependenceday6march1957postagestamp-4271b8.jpg",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:KwameNkrumahOnGhanianIndependenceDay6March1957PostageStamp.JPG",
-      "caption": "One of the stamps that Ghana put out for its independence. The portrait is Kwame Nkrumah. The bird is a palm-nut vulture. The price, 1/3, is one shilling and three pence. Photograph by Paasikivi, CC BY-SA 4.0.",
+      "caption": "One of the stamps that Ghana put out for its independence. The portrait is Kwame Nkrumah. The bird is a palm-nut vulture. The price, 1/3, is one shilling and three pence. Not everyone in the Gold Coast wanted one strong government. In 1954 a movement in the Asante region, in the center of the country, asked for strong powers for each region. Photograph by Paasikivi, CC BY-SA 4.0.",
       "prompt": "NOTICE what is on the map and what has been left off it. Whose face is on the stamp? INFER what the new government wanted people to feel about their country, and about the rest of Africa. A stamp is made by a government. Who inside the Gold Coast might have chosen a different picture?"
     },
     {

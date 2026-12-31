@@ -108,3 +108,15 @@ NARROWED, REMOVED or NEEDS JEFF.
 | The Gold Coast is not next door to Senegal | Same finding as the page reviewer's |
 | Lahore: "shall be autonomous and sovereign" | Corrected in the Evidence Lab |
 | Two right answers to the map question | Same finding as the page reviewer's |
+
+### Pass 2, 2026-12-31: the page reviewer (5 findings). All supported, all fixed.
+
+| Finding | What was done |
+|---|---|
+| Leaflet slide: "From: To the French government" | The rows now say "Said to:" |
+| BeReady printed the answer "France" under its own question | "To leave an empire" |
+| The stamp card asked who might have chosen another picture, and nothing required named anyone | The caption now names the Asante movement of 1954 |
+| Alt text of the 1961 photograph: caps, not helmets, and more than two men | Rewritten |
+| Map question: the color of the dot or of the place? | Reworded |
+
+**Found by the browser tests, not by a reviewer:** two of the six new slide shapes reused class names (`bht-bl`, `bht-ft`) that older shapes already had, which moved text on the balance slides of Topics 3.4, 4.6, 4.7 and 5.2. The new shapes have their own names now, and the older ones are unchanged from before the build.
