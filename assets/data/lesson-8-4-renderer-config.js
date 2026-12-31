@@ -145,7 +145,7 @@
   lesson.evidenceLab = {
     title: 'Evidence Lab: Build and Test a Claim',
     task: 'Work this as an evidence pool, not a worksheet. Choose at least two cards that fit the claim you want to make: one about China, and one about another place. Name a specific detail in each, explain what you infer from it, and say whether the cards corroborate (support) or complicate one another. You do not have to use every card. End with one limitation of the evidence you used. Captions identify the source and where it came from. The conclusion is yours.',
-    prompt: 'Make a claim about what governments promised when they changed who controlled the land, or about what a source like these can and cannot prove. Use at least one card about China and one about another place, and describe or quote a detail from each. Say whether your cards corroborate or complicate one another. Then say what your cards cannot show. Remember who made each one, and why.'
+    prompt: 'Make a claim about what governments promised when they changed who controlled the land, or about what sources like these can and cannot prove. Use at least one card about China and one about another place, and describe or quote a detail from each. Say whether your cards corroborate or complicate one another. Then say what your cards cannot show. Remember who made each one, and why.'
   };
 
   lesson.images = [

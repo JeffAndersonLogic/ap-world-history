@@ -16043,7 +16043,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "07",
           "module": "Evidence Lab",
           "label": "Module 07, Evidence Lab",
-          "prompt": "Make a claim about what governments promised when they changed who controlled the land, or about what a source like these can and cannot prove. Use at least one card about China and one about another place, and describe or quote a detail from each. Say whether your cards corroborate or complicate one another. Then say what your cards cannot show. Remember who made each one, and why.",
+          "prompt": "Make a claim about what governments promised when they changed who controlled the land, or about what sources like these can and cannot prove. Use at least one card about China and one about another place, and describe or quote a detail from each. Say whether your cards corroborate or complicate one another. Then say what your cards cannot show. Remember who made each one, and why.",
           "skill": "",
           "skills": [],
           "skillRaw": "",

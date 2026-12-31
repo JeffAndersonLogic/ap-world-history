@@ -104,3 +104,11 @@ Pass 2, the history reviewer (6 findings). All fixed. None was in the First & 10
 | "Teased" is "criticized me politely" in Peng's memoir | Corrected |
 
 This reviewer could not open Li and Yang (2005). The pass 1 history reviewer read it in full and confirmed the grain figures on slide 15, the Guangshan figures and "about an eighth" for weather.
+
+### Pass 3, 2026-12-31: the page reviewer (3 findings). All fixed.
+
+| Finding | What was done |
+|---|---|
+| Kerala: no required surface said that a communist-led government passed the law that gave out the land | The 1967 election is now in the First & 10, the lecture card, slide 19 and the story draft |
+| Primary Source word help explained "Comrades", which the extract does not use | Cut |
+| Evidence Lab prompt: "a source like these" | "sources like these" |

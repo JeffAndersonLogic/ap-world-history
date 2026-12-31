@@ -610,7 +610,7 @@ window.BEHISTORICAL_TEACHING = {
         files: [
           { when: '1957 to 1970', place: 'Kerala, India', communist: true, mark: 'Elected communists',
             problem: 'Tenants could be thrown off land their families had farmed for years.',
-            decided: '**Voters** elect communists in 1957. India\'s national government removes them in 1959. A later law takes full effect in **1970**.',
+            decided: '**Voters** elect communists in 1957. India\'s national government removes them in 1959. They win again in **1967** and pass the law.',
             result: 'About **1.3 million tenants** gain land. Many farm workers get only the plot under their hut.' },
           { when: 'From 1962', place: 'Iran', communist: false, mark: 'Not communists: a king',
             problem: 'A few landowners held whole villages. The shah wanted farmers **on his side**.',
