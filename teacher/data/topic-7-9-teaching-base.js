@@ -633,7 +633,7 @@ window.BEHISTORICAL_TEACHING = {
       notes: { minutes: 28,
         keys: ['All four, in this order', 'Skill Builder: corroborate, qualify, modify', 'Checkpoint 1: two wars, two jobs', 'Evidence Lab: one card per cause', 'Checkpoint 2: not competition for empire', 'Unfinished Checkpoint 2 = homework'],
         land: ['These four modules, with the First & 10, are the lesson\'s required work. Each button opens the lesson page.',
-          'The Skill Builder (Module 05) repeats the redline moves on a different claim: that dictators mattered most because they chose war. The evidence that argues back is 1914.',
+          'The Skill Builder (Module 05) repeats the redline moves on a different claim: that dictators mattered most because they chose war. The evidence that argues back is in AndersonLogic-OS (private), Assessments/Units-4-6-7-Teacher-Answer-Notes.md.',
           'Checkpoint 1 (Module 06), with no coach, asks for one cause of each war, its job, and how it did that job (the board does not say how), then what was new the second time. Checkpoint 2 (Module 10) is the learning objective: a ranking, tested. Socrates is told that the reasoning process is Causation; the AP skill students practice is 6.D, Argumentation.',
           'Early finishers, optional: the Primary Source (Module 08), Du Bois in 1915, or the Causation Matrix (Module 09).'],
         ask: 'Does your claim say "more than"?',

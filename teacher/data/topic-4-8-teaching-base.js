@@ -828,11 +828,11 @@ window.BEHISTORICAL_TEACHING = {
         ],
         land: [
           'The picture: Potosí, the silver mountain, in a woodcut from Pedro Cieza de León\'s Crónica del Perú (Seville, 1553), with tiny figures climbing to the mine entrances (verified for 4.4). One mountain, a world economy, and the people sent to dig it.',
-          'The slide projects only the hand-off, on purpose: the answer to the learning objective is each student\'s own thesis (Checkpoint 2), so no finished thesis is projected. Ask for answers aloud; the listen-for line below is one defensible thesis for the teacher only.',
+          'The slide projects only the hand-off, on purpose: the answer to the learning objective is each student\'s own thesis (Checkpoint 2), so no finished thesis is projected. Ask for answers aloud.',
           'Hand off to Unit 5 in the words of the unit story map, and no further: Unit 5 is not taught here.'
         ],
         ask: 'Before the hand-off: say your thesis for Topic 4.8 in one sentence.',
-        listenFor: 'Economic change reached into everyday social life: who worked, who ruled, and how families lived. It changed the most where it needed workers by force, while most people still farmed and kings and nobles stayed on top.'
+        listenFor: 'A change, a continuity and a reason, in one sentence. One defensible thesis is in AndersonLogic-OS (private), Assessments/Units-4-6-7-Teacher-Answer-Notes.md.'
       }
     }
   ]

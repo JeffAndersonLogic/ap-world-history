@@ -873,7 +873,7 @@ window.BEHISTORICAL_TEACHING = {
           'If a student needs the claim shape, give it aloud (it was the Sharpen slide): "Change: In ___, ___ changed when ___. Continuity: But ___ kept going, because ___." It is a frame, not a model answer; do not write a finished claim on the board.'
         ],
         ask: 'Does your answer have a continuity, a change, a named example for each, and why the change happened?',
-        listenFor: 'Checkpoint 1: religion, Elmina or Asante, and Japan\'s rules. Checkpoint 2: the mit’a and encomienda; older African slavery and plantation slavery; the plantations as the reason.'
+        listenFor: 'Checkpoint 1: a cause, a change in who held power and a continuity, each named. Checkpoint 2: a continuity and a change for labor and for slavery, with the reason. Specific answers: AndersonLogic-OS (private), Assessments/Units-4-6-7-Teacher-Answer-Notes.md.'
       }
     },
     {
