@@ -16002,7 +16002,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "10",
           "module": "Checkpoint 2",
           "label": "Module 10, Checkpoint 2",
-          "prompt": "Write two paragraphs. (1) Choose TWO places: Vietnam, Ethiopia, Kerala, Iran or Guatemala. For each one, explain a cause of the movement to share out land and an effect it had on people. At least one of your two must be Kerala, Iran or Guatemala. (2) Choose ONE source from today's lesson. Say who made it and for whom. Then explain how that limits what we can use it for.",
+          "prompt": "Write two paragraphs. (1) Choose TWO places: Vietnam, Ethiopia, Kerala, Iran or Guatemala. For each one, explain a cause of the movement to share out land and an effect it had on people. At least one of your two must be Kerala, Iran or Guatemala. (2) Choose ONE source from today's lesson, but not the Peking Review page, because the class did that one together. Say who made it and for whom. Then explain how that limits what we can use it for.",
           "skill": "",
           "skills": [],
           "skillRaw": "",
