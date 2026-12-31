@@ -119,4 +119,293 @@
 
 // 2026-12-31, Topic 8.4: twenty candidates were checked on a GitHub runner (run 52904986274).
 // Thirteen were verified; they are used in the lesson and the deck from copies kept on this site.
-module.exports = [];
+module.exports = [
+ {
+  "topic": "8.5",
+  "replaces": null,
+  "file": "Bulletin de vote oui referendum 1958.jpg",
+  "search": "bulletin référendum 28 septembre 1958",
+  "title": "Staged 0",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ },
+ {
+  "topic": "8.5",
+  "replaces": null,
+  "file": "Referendum Guinea 1958.jpg",
+  "search": "Guinée 1958 référendum indépendance",
+  "title": "Staged 1",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ },
+ {
+  "topic": "8.5",
+  "replaces": null,
+  "file": "Sekou Toure 1958.jpg",
+  "search": "Sékou Touré 1958 de Gaulle Conakry",
+  "title": "Staged 2",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ },
+ {
+  "topic": "8.5",
+  "replaces": null,
+  "file": "De Gaulle Dakar 1958.jpg",
+  "search": "de Gaulle Dakar 1958",
+  "title": "Staged 3",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ },
+ {
+  "topic": "8.5",
+  "replaces": null,
+  "file": "Ghana independence 1957.jpg",
+  "search": "Ghana independence 1957 Nkrumah",
+  "title": "Staged 4",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ },
+ {
+  "topic": "8.5",
+  "replaces": null,
+  "file": "Nkrumah released from prison 1951.jpg",
+  "search": "Gold Coast 1951 election Nkrumah",
+  "title": "Staged 5",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ },
+ {
+  "topic": "8.5",
+  "replaces": null,
+  "file": "Stamp Ghana independence 1957.jpg",
+  "search": "Ghana 1957 stamp independence",
+  "title": "Staged 6",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ },
+ {
+  "topic": "8.5",
+  "replaces": null,
+  "file": "Gold Coast ballot box 1951.jpg",
+  "search": "Gold Coast election ballot",
+  "title": "Staged 7",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ },
+ {
+  "topic": "8.5",
+  "replaces": null,
+  "file": "Algeria independence 1962.jpg",
+  "search": "Algérie indépendance juillet 1962",
+  "title": "Staged 8",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ },
+ {
+  "topic": "8.5",
+  "replaces": null,
+  "file": "Referendum Algerie 1962.jpg",
+  "search": "référendum Algérie 1 juillet 1962",
+  "title": "Staged 9",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ },
+ {
+  "topic": "8.5",
+  "replaces": null,
+  "file": "Barricades Alger 1960.jpg",
+  "search": "semaine des barricades Alger 1960",
+  "title": "Staged 10",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ },
+ {
+  "topic": "8.5",
+  "replaces": null,
+  "file": "FLN leaders 1954.jpg",
+  "search": "Six chefs FLN 1954",
+  "title": "Staged 11",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ },
+ {
+  "topic": "8.5",
+  "replaces": null,
+  "file": "Front de liberation nationale proclamation 1 novembre 1954.jpg",
+  "search": "proclamation 1er novembre 1954 FLN",
+  "title": "Staged 12",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ },
+ {
+  "topic": "8.5",
+  "replaces": null,
+  "file": "Regroupement camp Algeria.jpg",
+  "search": "camp de regroupement Algérie guerre",
+  "title": "Staged 13",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ },
+ {
+  "topic": "8.5",
+  "replaces": null,
+  "file": "Dien Bien Phu prisoners 1954.jpg",
+  "search": "Dien Bien Phu 1954",
+  "title": "Staged 14",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ },
+ {
+  "topic": "8.5",
+  "replaces": null,
+  "file": "Geneva Conference 1954.jpg",
+  "search": "Geneva Conference 1954 Indochina",
+  "title": "Staged 15",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ },
+ {
+  "topic": "8.5",
+  "replaces": null,
+  "file": "Angola war of independence soldiers.jpg",
+  "search": "Angola colonial war Portuguese soldiers 1960s",
+  "title": "Staged 16",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ },
+ {
+  "topic": "8.5",
+  "replaces": null,
+  "file": "Carnation Revolution 1974.jpg",
+  "search": "25 de Abril 1974 Lisboa soldados cravos",
+  "title": "Staged 17",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ },
+ {
+  "topic": "8.5",
+  "replaces": null,
+  "file": "Purna Swaraj resolution 1929.jpg",
+  "search": "Congress Lahore 1929 Nehru session",
+  "title": "Staged 18",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ },
+ {
+  "topic": "8.5",
+  "replaces": null,
+  "file": "Muslim League Lahore 1940.jpg",
+  "search": "Muslim League Lahore session March 1940",
+  "title": "Staged 19",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ },
+ {
+  "topic": "8.5",
+  "replaces": null,
+  "file": "Quit India movement.jpg",
+  "search": "Quit India 1942",
+  "title": "Staged 20",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ },
+ {
+  "topic": "8.5",
+  "replaces": null,
+  "file": "Nehru Tryst with destiny.jpg",
+  "search": "Nehru midnight 14 August 1947 Constituent Assembly",
+  "title": "Staged 21",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ },
+ {
+  "topic": "8.5",
+  "replaces": null,
+  "file": "Biafra pound.jpg",
+  "search": "Biafra one pound note",
+  "title": "Staged 22",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ },
+ {
+  "topic": "8.5",
+  "replaces": null,
+  "file": "Ojukwu 1967.jpg",
+  "search": "Ojukwu Biafra 1967",
+  "title": "Staged 23",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ },
+ {
+  "topic": "8.5",
+  "replaces": null,
+  "file": "Biafra map.png",
+  "search": "Republic of Biafra 1967 map",
+  "title": "Staged 24",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ },
+ {
+  "topic": "8.5",
+  "replaces": null,
+  "file": "Referendum Quebec 1980.jpg",
+  "search": "référendum Québec 1980 Oui Non",
+  "title": "Staged 25",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ },
+ {
+  "topic": "8.5",
+  "replaces": null,
+  "file": "Rene Levesque 1980.jpg",
+  "search": "René Lévesque référendum 1980",
+  "title": "Staged 26",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ },
+ {
+  "topic": "8.5",
+  "replaces": null,
+  "file": "Bulletin vote referendum Quebec 1995.jpg",
+  "search": "Quebec referendum ballot 1995",
+  "title": "Staged 27",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ },
+ {
+  "topic": "8.5",
+  "replaces": null,
+  "file": "Nasser Suez 1956.jpg",
+  "search": "Nasser Suez canal nationalization 1956",
+  "title": "Staged 28",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ },
+ {
+  "topic": "8.5",
+  "replaces": null,
+  "file": "British troops leave Suez 1956.jpg",
+  "search": "evacuation British troops Port Said 1956",
+  "title": "Staged 29",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ },
+ {
+  "topic": "8.5",
+  "replaces": null,
+  "file": "Affiche referendum 1958 oui.jpg",
+  "search": "affiche référendum 1958 oui",
+  "title": "Staged 30",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ },
+ {
+  "topic": "8.5",
+  "replaces": null,
+  "file": "Tirailleurs senegalais 1950s.jpg",
+  "search": "tirailleurs sénégalais Dakar 1950s",
+  "title": "Staged 31",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ }
+];
