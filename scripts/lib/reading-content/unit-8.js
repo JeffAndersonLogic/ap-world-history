@@ -886,7 +886,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "<strong>First it belonged to a landlord.</strong> In 1950 a new law took land from landlords and gave it to families who farmed it. Sharing out land in this way is called <span class=\"kt\">land redistribution</span>. By 1953, the government said, some 300 million people had received land. It was not done quietly. Villages held angry public meetings, and landlords were shouted at, beaten and in many places killed. Historians' estimates of the dead run from hundreds of thousands to two million."
+            "html": "<strong>First it belonged to a landlord.</strong> In 1950 a new law took land from landlords and gave it to families who farmed it. Sharing out land in this way is called <span class=\"kt\">land redistribution</span>. By 1953, the government said, some 300 million people had received land. It was not done quietly. Villages held angry public meetings, and landlords were shouted at, beaten and in many places killed. Many historians' estimates of the dead run from hundreds of thousands to two million, and a few run higher."
           },
           {
             "type": "p",

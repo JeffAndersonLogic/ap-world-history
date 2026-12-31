@@ -111,7 +111,7 @@ module.exports = {
           blocks: [
             { p: `Then came the meeting. Farmers were asked to stand up in front of the village and tell what the landlord had done to them: the rent in a bad year, the debt that never ended, a beating, a daughter taken away as a servant. The Party called this <b>speaking bitterness</b>. Some people were telling the truth in public for the first time in their lives.` },
             { p: `There was a reason for doing it this way. A farmer who quietly received a plot might give it back if the landlord returned. A farmer who had stood up and accused him could not. The meeting tied people to the new government.` },
-            { p: `It also turned violent. Accused people were beaten, and many were killed. Some were cruel men whom the village hated. Some were people who owned only a little more than their neighbors, or who had made an enemy. Nobody kept an exact count. Historians' estimates run from hundreds of thousands to two million.` },
+            { p: `It also turned violent. Accused people were beaten, and many were killed. Some were cruel men whom the village hated. Some were people who owned only a little more than their neighbors, or who had made an enemy. Nobody kept an exact count. Many historians' estimates run from hundreds of thousands to two million, and a few run higher.` },
             { note: { kind: 'misconception', label: 'Common mistake to avoid', html: `Land reform was not the Great Leap Forward. In ${n(1950)} families <i>received</i> land. The communes came in ${n(1958)}, when the state took control of it. If you mix them up, you lose the turn in the story.` } }
           ]
         },

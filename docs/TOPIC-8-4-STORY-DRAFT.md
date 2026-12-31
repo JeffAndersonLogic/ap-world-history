@@ -89,7 +89,7 @@ So why did the Communists win? Japan alone did not do it. Weak, unpopular govern
 
 **IV. One field, three owners.** Follow one field.
 
-*First it belonged to a landlord.* In 1950 a new law took land from landlords and gave it to the families who farmed it. By about 1953, the government said, some 300 million people had received land. It was not done quietly. Villages held angry public meetings, and landlords were shouted at, beaten and sometimes killed. Historians' estimates of the dead run from hundreds of thousands to two million.
+*First it belonged to a landlord.* In 1950 a new law took land from landlords and gave it to the families who farmed it. By about 1953, the government said, some 300 million people had received land. It was not done quietly. Villages held angry public meetings, and landlords were shouted at, beaten and sometimes killed. Many historians' estimates of the dead run from hundreds of thousands to two million, and a few run higher.
 
 *Then it belonged to a family.* They had a paper that said so. For a few years they could decide what to plant and keep what was left after the tax.
 

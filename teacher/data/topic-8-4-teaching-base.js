@@ -440,7 +440,7 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'Cover the second and third fields and uncover them one at a time.',
           'The figure of 300 million people is the government\'s own.',
-          'Historians\' estimates of the landlords and others killed run from hundreds of thousands to two million. Say it plainly and move on.',
+          'Many historians\' estimates of the landlords and others killed run from hundreds of thousands to two million, and a few run higher. Say it plainly and move on.',
           'From 1953 the state was the only legal buyer of grain, so even in the middle picture the family was not free of the state.',
           'By the end of 1956 fewer than four families in a hundred still farmed on their own.'
         ],
@@ -526,7 +526,7 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'The state needed grain for the cities, for its stores and for sale to other countries. China sold about 4 million tons abroad in 1959.',
           'The state had sent some grain back to villages in normal years, so the hatched part is not all lost to them. In 1959 much less was left.',
-          'The economists who built these figures tested the causes. Weather explained about an eighth of the fall in the harvest. Moving workers out of farming and taking too much grain explained much more.'
+          'The economists who built these figures tested the causes. Weather explained about an eighth of the fall in the harvest. Moving workers and other resources out of farming, and taking too much grain, explained much more.'
         ],
         ask: 'How can a government take more from a smaller harvest?',
         listenFor: 'It believed the reports, or acted as if it did.',
