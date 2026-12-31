@@ -505,7 +505,11 @@ const approvedUnit7Rewrite = !fromDisk && fs.existsSync(unit7SourcePath)
 // 2026-12-31: moved for 8.4, "Who Gets the Land?", after three independent review passes and one
 // targeted fourth, which was clean (docs/TOPIC-8-4-CLAIM-LEDGER.md, "Review findings"); approved
 // under Jeff's standing rule of 2026-10-12. Against 5411c372 only the 8.4 entry changed.
-const APPROVED_UNIT8_REWRITE_BLOB = '4ea8301cc10f5118071277be245ed07d6b8a5e66';
+// 2026-12-31, later: moved after ChatGPT's outside review of 8.4 (27 findings: 24 confirmed, three
+// met with safer wording) and one fresh reviewer's pass over the changed passages (8 small findings,
+// all fixed; docs/TOPIC-8-4-CLAIM-LEDGER.md); approved under Jeff's standing rule of 2026-10-12.
+// Against 97b92029 only the 8.4 entry changed.
+const APPROVED_UNIT8_REWRITE_BLOB = 'f3307fdbea67793fc858131a207aae40fe5485f2';
 const unit8SourcePath = path.join(ROOT, 'scripts', 'lib', 'reading-content', 'unit-8.js');
 const approvedUnit8Rewrite = !fromDisk && fs.existsSync(unit8SourcePath)
   && gitBlobSha(fs.readFileSync(unit8SourcePath, 'utf8')) === APPROVED_UNIT8_REWRITE_BLOB;

@@ -929,7 +929,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "The famine lasted from 1959 to 1961. Historians' estimates of the dead run from 16.5 million to 45 million. The records are poor, and historians do not all count the same years or the same deaths. The highest figure covers 1958 to 1962, and it includes people who were beaten or worked to death. Most of the dead were in the countryside, where the food was grown. Bad weather played a part. But the main causes were decisions: where people were sent to work, how much grain was taken, and what happened to people who told the truth. By 1961 the government was backing down. It bought grain from abroad and took less from farmers."
+            "html": "The famine lasted from 1959 to 1961. Many historians' estimates of the dead run from 16.5 million to 45 million, and a few are lower or higher. The records are poor, and historians do not all count the same years or the same deaths. The figure of 45 million covers 1958 to 1962, and it includes people who were beaten or worked to death. Most of the dead were in the countryside, where the food was grown. Bad weather played a part. But the main causes were decisions: where people were sent to work, how much grain was taken, and what happened to people who told the truth. By 1961 the government was backing down. It bought grain from abroad and took less from farmers."
           }
         ],
         "callout": {

@@ -202,7 +202,7 @@ window.BEHISTORICAL_LESSON = {
           "Local officials were pushed to report record harvests. One party leader said that when the first figures came in, the offices above called them \"not final.\"",
           "In 1957 China grew about 195 million tons of grain and the state took 46 million. In **1959** it grew about 170 million, and the state took **64 million**.",
           "In July 1959 the defense minister, **Peng Dehuai**, wrote Mao a careful letter about the exaggeration. He lost his post.",
-          "The famine lasted from 1959 to 1961. Estimates of the dead run from **16.5 to 45 million**, because historians count different years and different kinds of death. Bad weather played a part. The main causes were decisions."
+          "The famine lasted from 1959 to 1961. Many estimates of the dead run from **16.5 to 45 million**. They differ because the records are poor and historians count different years and different kinds of death. Bad weather played a part. The main causes were decisions."
         ],
         image: {
           title: "Furnaces in the fields",

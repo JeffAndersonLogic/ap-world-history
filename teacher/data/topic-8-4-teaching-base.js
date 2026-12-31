@@ -324,7 +324,7 @@ window.BEHISTORICAL_TEACHING = {
       template: {
         quote: '... several hundred million peasants will rise like a mighty storm, like a hurricane ...',
         attribution: { author: 'Mao Zedong', work: 'Report on the peasant movement in Hunan', year: 'March 1927' },
-        notice: '**Peasants** farm the land. Mao split them into rich, middle and poor. Many communists expected **factory workers** to make the revolution. Whom does Mao see?'
+        notice: '**Peasants** farm the land. Mao split them into rich, middle and poor. Many communists expected **factory workers** to make the revolution. Why might Mao choose differently in China?'
       },
       notes: {
         minutes: 2,
@@ -517,7 +517,7 @@ window.BEHISTORICAL_TEACHING = {
           { year: '1960', grown: 143, taken: 47 },
           { year: '1961', grown: 148, taken: 37 }
         ],
-        note: 'Compare **1957** and **1959**. What happened to the whole harvest? What happened to the part the state took?',
+        note: 'Compare **1957** and **1959**. Why would the state take **more** when the harvest was **smaller**?',
         source: 'Li and Yang, Journal of Political Economy, 2005. Grown and taken: official figures as later corrected.'
       },
       notes: {
@@ -556,7 +556,7 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       phase: 'famine', kind: 'cine-lower', eyebrow: 'V · The Number Goes Up · 1959 to 1961', kc: D2,
-      title: 'Estimates of the dead: 16.5 to 45 million.',
+      title: 'Many estimates: 16.5 to 45 million dead.',
       template: {
         beats: [
           { label: 'Where', text: 'Mostly in the **countryside**, where the food was grown.' },
@@ -569,7 +569,7 @@ window.BEHISTORICAL_TEACHING = {
         keys: ['Give the room a quiet moment', 'A range: different years, different deaths', 'Hungry people grew the food', 'Decisions: labor, grain, silence', 'Not called a planned killing'],
         land: [
           'Pause. This is one of the largest famines ever recorded.',
-          'Historians give a range because the records are poor, and because they do not all count the same thing. The figure of 45 million is Frank Dikötter\'s. It covers 1958 to 1962 and includes people who were beaten or worked to death. The low figure, 16.5 million, is Ansley Coale\'s.',
+          'Historians give a range because the records are poor, and because they do not all count the same thing. The figure of 45 million is Frank Dikötter\'s. It covers 1958 to 1962 and includes people who were beaten or worked to death. The figure of 16.5 million is Ansley Coale\'s. A few estimates are lower or higher, up to 55 million.',
           'Then build the chain aloud with the class, with the word "so" between each link. Do not write the finished chain on the board: it is part of Checkpoint 1.'
         ],
         ask: 'Which decision would you change first?',
@@ -661,7 +661,7 @@ window.BEHISTORICAL_TEACHING = {
         itemLabel: 'Case', stampLabel: 'Does it fit?', textLabel: 'What happened',
         promise: { label: 'A first draft', text: 'When land is shared out, poor farmers win.', who: 'Our words, to be tested' },
         rows: [
-          { item: 'Kerala, 1970', result: 'kept', resultText: 'Fits, for tenants', text: 'About 1.3 million got the land they rented.' },
+          { item: 'Kerala, 1970', result: 'partly', resultText: 'Fits for some', text: 'Tenants got the land they rented. Many farm workers got only a hut plot.' },
           { item: 'China, 1950', result: 'partly', resultText: 'For a few years', text: 'Families got land. By 1958 officials ran it.' },
           { item: 'Iran, 1960s', result: 'partly', resultText: 'Fits for some', text: 'Tenants gained. Villagers who never rented got none.' },
           { item: 'Guatemala, 1954', result: 'broken', resultText: 'Did not last', text: 'Most of the land was taken back.' }

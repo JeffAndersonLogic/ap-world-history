@@ -158,3 +158,20 @@ Each finding was treated as a claim and checked against the page and a source. *
 | 27 | Some rights statements hold for one country | Wikimedia Commons refused repeat requests, so the narrower credit was used | "Public domain in China" or "in Vietnam" |
 
 Its "could not confirm" list: the line about China selling more abroad this year was cut from the room; the 3,000 to 15,000 range for Vietnam was cut to "in the thousands"; Iran's families "gained land"; the date was dropped from the photograph of burning papers.
+
+## Fresh review of the changed passages, 2026-12-31 (8 findings: 2 medium, 2 medium-low, 4 low)
+
+A new history reviewer read every passage changed after the outside review, and the whole role-play. No wrong date and no altered quotation. **8 supported, 0 rejected.**
+
+| # | Finding | What was done |
+|---|---|---|
+| 1 | 45 million is not the highest estimate, and Topic 8.9 says 15 to 55 million | "Many estimates run from 16.5 to 45 million, and a few are lower or higher"; the model answer accepts up to 55 |
+| 2 | Slide 15's title answered its question | The question now asks why the state would take more from a smaller harvest |
+| 3 | Slide 21 judged Kerala and Iran by different rules | Both now read "Fits for some" |
+| 4 | Role-play: "the target is met" broke the next decision | The villages cannot fill the trucks; the trade-off line matches |
+| 5 | "In this city" for a county office | "In this room", in the shared engine, so Topic 2.6's room says it too |
+| 6 | "Who benefits" and "Who worries" named nobody | Each line now names a person or group |
+| 7 | Slide 8's heading answered its question | The question now asks why Mao might choose differently |
+| 8 | The Kerala label touched Africa | Moved into the ocean |
+
+It could not confirm the hut-plot count for Kerala, the land shares for Guatemala, or the date of the Vietnam meeting photograph. It noted that English Wikipedia gives 1,200 held-back letters where the Chinese source cited in row 39 gives 12,000.

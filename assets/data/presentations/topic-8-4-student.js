@@ -176,7 +176,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "work": "Report on the peasant movement in Hunan",
           "year": "March 1927"
         },
-        "notice": "**Peasants** farm the land. Mao split them into rich, middle and poor. Many communists expected **factory workers** to make the revolution. Whom does Mao see?"
+        "notice": "**Peasants** farm the land. Mao split them into rich, middle and poor. Many communists expected **factory workers** to make the revolution. Why might Mao choose differently in China?"
       }
     },
     {
@@ -454,7 +454,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "taken": 37
           }
         ],
-        "note": "Compare **1957** and **1959**. What happened to the whole harvest? What happened to the part the state took?",
+        "note": "Compare **1957** and **1959**. Why would the state take **more** when the harvest was **smaller**?",
         "source": "Li and Yang, Journal of Political Economy, 2005. Grown and taken: official figures as later corrected."
       }
     },
@@ -477,7 +477,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
     {
       "kind": "cine-lower",
       "eyebrow": "V · The Number Goes Up · 1959 to 1961",
-      "title": "Estimates of the dead: 16.5 to 45 million.",
+      "title": "Many estimates: 16.5 to 45 million dead.",
       "kc": "KC-6.3.I.A.ii",
       "template": {
         "beats": [
@@ -626,9 +626,9 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "rows": [
           {
             "item": "Kerala, 1970",
-            "result": "kept",
-            "resultText": "Fits, for tenants",
-            "text": "About 1.3 million got the land they rented."
+            "result": "partly",
+            "resultText": "Fits for some",
+            "text": "Tenants got the land they rented. Many farm workers got only a hut plot."
           },
           {
             "item": "China, 1950",

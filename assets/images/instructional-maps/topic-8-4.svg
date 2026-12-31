@@ -82,10 +82,10 @@
     <circle class="city" cx="972.0" cy="450.0" r="10"/>
     <text class="place halo" x="952.0" y="446.0" text-anchor="end">Ethiopia</text>
     <text class="placenote halo" x="952.0" y="468.0" text-anchor="end">land law, 1975</text>
-    <line class="leader" x1="1138.7" y1="445.0" x2="1120.0" y2="497.8"/>
+    <line class="leader" x1="1138.7" y1="445.0" x2="1138.7" y2="496.0"/>
     
-    <text class="place halo" x="1120.0" y="513.8" text-anchor="end">Kerala, India</text>
-    <text class="placenote halo" x="1120.0" y="535.8" text-anchor="end">elected 1957, reform 1970</text>
+    <text class="place halo" x="1173.3" y="512.0" text-anchor="end">Kerala, India</text>
+    <text class="placenote halo" x="1173.3" y="534.0" text-anchor="end">elected 1957, reform 1970</text>
     <circle class="city" cx="1028.4" cy="301.7" r="10"/>
     <text class="place halo" x="1008.4" y="297.7" text-anchor="end">Iran</text>
     <text class="placenote halo" x="1008.4" y="319.7" text-anchor="end">from 1962</text>

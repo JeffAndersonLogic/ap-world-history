@@ -2010,7 +2010,7 @@ module.exports = [
       { at: [115, 31.2], label: 'Macheng', note: 'the false harvest, 1958', side: 'right' },
       { at: [105.6, 18.6], label: 'Vietnam', note: 'the north, from 1953', side: 'right', labelAt: [111.5, 15], dot: 0 },
       { at: [38.7, 9], label: 'Ethiopia', note: 'land law, 1975', side: 'left' },
-      { at: [76.2, 9.9], label: 'Kerala, India', note: 'elected 1957, reform 1970', side: 'left', labelAt: [72, 4], dot: 0 },
+      { at: [76.2, 9.9], label: 'Kerala, India', note: 'elected 1957, reform 1970', side: 'left', labelAt: [84, 0], dot: 0 },
       { at: [51.4, 35.7], label: 'Iran', note: 'from 1962', side: 'left' },
       { at: [-91.2, 14.4], label: 'Guatemala', note: '1952 to 1954', side: 'left', labelAt: [-100, 5], dot: 0 }
     ],
