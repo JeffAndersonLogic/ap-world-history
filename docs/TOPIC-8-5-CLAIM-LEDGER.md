@@ -30,7 +30,7 @@ NARROWED, REMOVED or NEEDS JEFF.
 | 22 | FLN proclamation, 1 November 1954: colonialism "has always refused to grant the least freedom by peaceful means"; it offers France "an honorable platform of discussion" | All | Text at marxists.org, trans. Mitch Abidor | VERIFIED |
 | 23 | The French prime minister answered that Algeria was part of France | All | Pierre Mendès France, National Assembly, 12 November 1954: the Algerian departments are part of the French Republic | VERIFIED |
 | 24 | The FLN killed civilians, Algerians among them; the French army tortured prisoners; about two million villagers were moved to camps | All | Standard accounts; the French president acknowledged systematic torture in September 2018 | VERIFIED |
-| 25 | Algerian dead: from about 400,000 to 1.5 million | All | Lower figures from historians and French records; 1.5 million is Algeria's official figure | NARROWED |
+| 25 | Algerian dead: from about 250,000 to 1.5 million | All | Guy Pervillé (2000), on Yacono and Ageron's comparison of the 1954 and 1966 censuses: "vraisemblablement inférieur à 300.000, voire à 250.000"; 1.5 million is Algeria's official figure | NARROWED |
 | 26 | Évian agreement 18 March 1962; vote 1 July 1962, 5,975,581 Yes to 16,534 No | All | Official results | VERIFIED |
 | 27 | Angola: a demand for independence sent to Portugal in June 1960 got no answer | All | MPLA chronology, 13 June 1960, the movement's own account. Pages say "a nationalist movement" | NARROWED |
 | 28 | Angola: cotton workers' strike and an army attack in January 1961; war from February and March 1961; Lisbon coup 25 April 1974; independence 11 November 1975 | All | Standard accounts of the Baixa de Cassanje revolt and the colonial war. Number killed is disputed, so none is given | VERIFIED |
@@ -68,7 +68,7 @@ NARROWED, REMOVED or NEEDS JEFF.
 | 60 | The Yes slip of 28 September 1958 was "probably" printed for Algeria | Question slide, lecture card, Evidence Lab | The slip is real and dated. Its holder does not say where it was used. It is printed in French, Arabic and a Berber language, so the pages say "suggests" and "probably" | NARROWED |
 | 61 | The leaflet "FRELIMO lied! You suffer" was dropped from the air by the Portuguese army in Mozambique | Evidence Lab | The keeper's own description. The card says Mozambique, not Angola, and that the date is not recorded | NARROWED |
 | 62 | *New Nigerian*, 12 January 1970: "Owerri is now captured," "Ojukwu flees his enclave," "the rebel regime"; the paper was started in 1966 by the government of northern Nigeria | Evidence Lab | Read from the page itself. The Commons title gives 7 January, but the masthead reads "Monday, 12 January, 1970," so the card uses the masthead's date | VERIFIED |
-| 63 | Ghana's independence stamp: Nkrumah, a palm-nut vulture and a map of Africa | Evidence Lab | Stamp catalogs; the stamp itself | VERIFIED |
+| 63 | Ghana's independence stamp: Nkrumah, a bird and a map of Africa | Evidence Lab | Stamp catalogs say palm-nut vulture; Adedze (2009), cited by Wilburn (2012), says an eagle. The caption gives both | NARROWED |
 | 64 | Angola's agreement with Portugal, January 1975, was signed with three movements | Deck notes | Alvor Agreement, 15 January 1975 | VERIFIED |
 | 65 | The United States paid a large part of France's costs in the war in Vietnam | Deck | Standard accounts: most of the cost by 1954 | VERIFIED |
 | 66 | Four African states recognized Biafra | Deck notes | Tanzania, Gabon, Ivory Coast and Zambia, 1968 | VERIFIED |
@@ -120,3 +120,15 @@ NARROWED, REMOVED or NEEDS JEFF.
 | Map question: the color of the dot or of the place? | Reworded |
 
 **Found by the browser tests, not by a reviewer:** two of the six new slide shapes reused class names (`bht-bl`, `bht-ft`) that older shapes already had, which moved text on the balance slides of Topics 3.4, 4.6, 4.7 and 5.2. The new shapes have their own names now, and the older ones are unchanged from before the build.
+
+### Pass 2, 2026-12-31: the history reviewer (7 findings). All supported, all fixed.
+
+| Finding | What was done |
+|---|---|
+| Algerian dead: historians who compared the censuses put the loss below 300,000, not at 400,000 | Now "from about 250,000 to 1.5 million" on every surface, and the page says who counted what |
+| Deep reading: Schmidt's argument about Guinea was told as settled, and Dia's memoir complicates the order | Named as her argument; Dia's account added; the tool asks students to order the dates |
+| Slide 12 notes stated the Senegal deal as fact; the role-play says that only Dia told it | Notes now say so too |
+| Deep reading: Ho Chi Minh "had heard nothing" about a telegram that arrived on 11 March, after he signed | He "had written several times", as the National Archives say |
+| The canal company's owners: the British share belonged to the government | "French investors and the British government" |
+| Teacher notes: the CED names thirteen examples, not ten | Corrected |
+| The bird on the Ghana stamp is disputed | The caption gives both answers |

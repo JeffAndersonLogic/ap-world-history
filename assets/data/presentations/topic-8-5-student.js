@@ -484,7 +484,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "label": "The dead",
             "key": true,
-            "text": "Estimates run from about **400,000 to 1.5 million** Algerians."
+            "text": "Estimates run from about **250,000 to 1.5 million** Algerians."
           }
         ],
         "visual": {

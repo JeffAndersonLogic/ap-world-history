@@ -183,7 +183,7 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "**Vietnam.** The agreement of 1946 broke down over what \"free\" meant and over the south. French ships shelled the port of Haiphong. In May **1954** Vietnamese forces captured the French base at **Dien Bien Phu**, and France agreed to leave.",
           "**Algeria.** On 1 November 1954 the **National Liberation Front (FLN)** attacked police and army posts. Its leaflet offered France talks as well. The French prime minister answered that Algeria was part of France.",
-          "The war in Algeria lasted more than seven years. The FLN bombed cafés and killed civilians. The French army used torture and moved about two million villagers into camps. Estimates of the Algerian dead run from about 400,000 to 1.5 million. Algerians voted for independence in July **1962**.",
+          "The war in Algeria lasted more than seven years. The FLN bombed cafés and killed civilians. The French army used torture and moved about two million villagers into camps. Estimates of the Algerian dead run from about 250,000 to 1.5 million. Algerians voted for independence in July **1962**.",
           "**Angola.** Nationalists sent Portugal a demand in 1960 and got no answer. War began in 1961. In April **1974** officers in Lisbon, tired of the wars in Africa, overthrew their own dictatorship. Angola became independent in November 1975."
         ],
         image: {

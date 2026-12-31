@@ -1137,7 +1137,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "<strong>The top: independence that is real.</strong> Egypt had been independent on paper since 1922, but British soldiers still guarded the Suez Canal. In 1952 a group of army officers threw out the king. One of them, <span class=\"kt\">Gamal Abdel Nasser</span>, soon led the country. Britain agreed to go, and its last soldiers left the canal in June 1956. A month later Nasser took over the company that ran it, which was owned mostly by British and French investors."
+            "html": "<strong>The top: independence that is real.</strong> Egypt had been independent on paper since 1922, but British soldiers still guarded the Suez Canal. In 1952 a group of army officers threw out the king. One of them, <span class=\"kt\">Gamal Abdel Nasser</span>, soon led the country. Britain agreed to go, and its last soldiers left the canal in June 1956. A month later Nasser took over the company that ran it, which was owned mostly by French investors and the British government."
           },
           {
             "type": "p",
@@ -1191,7 +1191,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "<strong>Algeria.</strong> On 1 November 1954 a new group, the <span class=\"kt\">National Liberation Front</span> or FLN, attacked police stations and army posts across Algeria. Its leaflet said that colonial rule \"has always refused to grant the least freedom by peaceful means.\" The same leaflet offered France talks. The French prime minister answered that Algeria was part of France. The war lasted more than seven years. The FLN set off bombs in cafés and killed civilians, many of them Algerians. The French army tortured prisoners and moved about two million villagers into camps. Estimates of the Algerian dead run from about 400,000 to 1.5 million. The lower figures come mostly from historians who studied population records, and the highest is the Algerian government's own. In March 1962 France and the FLN signed an agreement. On 1 July Algerians were at last asked about independence itself, and almost everyone who voted chose it."
+            "html": "<strong>Algeria.</strong> On 1 November 1954 a new group, the <span class=\"kt\">National Liberation Front</span> or FLN, attacked police stations and army posts across Algeria. Its leaflet said that colonial rule \"has always refused to grant the least freedom by peaceful means.\" The same leaflet offered France talks. The French prime minister answered that Algeria was part of France. The war lasted more than seven years. The FLN set off bombs in cafés and killed civilians, many of them Algerians. The French army tortured prisoners and moved about two million villagers into camps. Estimates of the Algerian dead run from about 250,000 to 1.5 million. The lowest come from historians who compared a count of the population from before the war with one from after it. The highest is the Algerian government's own. In March 1962 France and the FLN signed an agreement. On 1 July Algerians were at last asked about independence itself, and almost everyone who voted chose it."
           },
           {
             "type": "p",

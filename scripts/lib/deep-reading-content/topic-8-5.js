@@ -51,12 +51,12 @@ module.exports = {
       name: 'Two Weeks in September',
       navLabel: 'Guinea',
       dates: 'September 1958 &nbsp;·&nbsp; Conakry, Guinea',
-      thesis: `Leaders are remembered for the choice. In Guinea, the people behind the leader made the choice first.`,
+      thesis: `Leaders are remembered for the choice. One historian argues that in Guinea the people behind the leader pushed him to it.`,
       parts: [
         {
           heading: 'A leader who had not decided',
           blocks: [
-            { p: `The best-known scene of Guinea's vote has one man in it: Ahmed Sékou Touré, giving away his unused Yes. It is a good scene. It can also mislead you, because it makes the No look like his idea.` },
+            { p: `The best-known scene of Guinea's vote has one man in it: Ahmed Sékou Touré, giving away his unused Yes. It is a good scene. It can also mislead you, because it makes the No look like one man's idea.` },
             { p: `Touré had been a union leader before he led Guinea's largest party. In the summer of ${n(1958)} he did not call for a No. He asked France to change its new constitution, so that a colony that said Yes could still become independent later. For weeks he kept everybody guessing.` }
           ]
         },
@@ -66,6 +66,7 @@ module.exports = {
             { p: `Others in Guinea had already decided. Students, teachers, railway workers and union members had been asking for independence, and not only for more self-rule, for about two years. Officials wrote it down in their reports. In early September ${n(1958)} students went to see Touré and pressed him to choose.` },
             { p: `On ${n(10)} and ${n(11)} September the women's wing and the youth wing of his own party came out for No. On ${n(14)} September about ${n(680)} party members from towns, neighborhoods and villages met in Conakry. Leaders from the other French colonies had sent important people to talk them out of it. The members voted No anyway. The vote of the whole country was two weeks away.` },
             { p: `The historian Elizabeth Schmidt, who studied the French police files and talked with people who had been there, says that Guinea's leaders were pushed from below. That gives us a different picture from the one with a single man at a voting booth.` },
+            { p: `Not every source agrees about the order. Mamadou Dia, a leader from Senegal, went to see Touré on ${n(6)} September. He remembered Touré saying that it was too late, and that he had already taken his position in public. If Dia remembered it correctly, Touré had chosen before the women's and youth wings spoke.` },
             { note: { kind: 'misconception', label: 'Common mistake to avoid', html: `Do not write that Sékou Touré gave Guinea its independence. He led the party, and he spoke for the No with great skill. The members had voted for it before the country did.` } }
           ]
         },
@@ -78,7 +79,7 @@ module.exports = {
         }
       ],
       useThis: {
-        tool: `Whose decision? When a source names one leader, look for the date on which other people had already chosen. Here it is the difference between ${n(14)} September and ${n(28)} September.`,
+        tool: `Whose decision? When a source names one leader, put everyone's choice in order by date. Here you have ${n(6)}, ${n(10)} and ${n(11)}, ${n(14)} and ${n(28)} September. Then ask how we know each date.`,
         limit: `Much of what we know about the students and unions comes from French police reports. Ask what a police officer would notice, and what he would miss.`,
         comparison: `Compare the Gold Coast in section ${n('03')}. There, too, a party had many members who wanted to move faster than older leaders did.`
       },
@@ -104,7 +105,7 @@ module.exports = {
           blocks: [
             { p: `On ${n(6)} March ${n(1946)}, in Hanoi, Ho Chi Minh signed a short agreement with a French official, Jean Sainteny. You have met its first promise: France recognized Vietnam as "a free state, having its own government, parliament, army and treasury," inside the French Union.` },
             { p: `The second promise gets less attention. France had split Vietnam into three parts. Ho Chi Minh wanted one country. So the paper said that the people themselves would settle it, "through a referendum," and that France would accept what they decided. In return French soldiers could come back to the north, for a limited time.` },
-            { p: `Many Vietnamese were angry. Why let French soldiers in at all? Ho Chi Minh had a large Chinese army in the north of his country and a French army on its way. He had no strong friend. One week earlier he had asked the president of the United States for help, and he had heard nothing.` }
+            { p: `Many Vietnamese were angry. Why let French soldiers in at all? Ho Chi Minh had a large Chinese army in the north of his country and a French army on its way. He had no strong friend. He had written to the president of the United States for help several times since the fall, and he had heard nothing.` }
           ]
         },
         {

@@ -171,7 +171,7 @@ window.BEHISTORICAL_TEACHING = {
           'KC-6.2.II.A: nationalist leaders and parties in Asia and Africa sought varying degrees of autonomy within or independence from imperial rule.',
           'KC-6.2.I.C: after World War II some colonies negotiated their independence, while others achieved it through armed struggle.',
           'KC-6.2.II.B: regional, religious and ethnic movements challenged colonial rule and inherited imperial boundaries, and some of them advocated for autonomy.',
-          'The CED\'s ten named examples are optional. All ten are here, at different lengths. Guinea opens the lesson because it was part of French West Africa, which the CED names.',
+          'The CED\'s thirteen named examples are optional. All thirteen are here, at different lengths. Guinea opens the lesson because it was part of French West Africa, which the CED names.',
           'Two cautions. Sékou Touré, who opens the lesson, went on to rule Guinea as a dictator who jailed and killed opponents. And this topic includes killing of civilians, torture and famine: name them plainly, without detail.'
         ],
         ask: 'Can you say the wall version from memory before the bell?',
@@ -437,7 +437,7 @@ window.BEHISTORICAL_TEACHING = {
         keys: ['Seven Yes, one No', 'Yes was not the end', 'Guinea pays: aid stopped', 'Niger: French pressure for Yes', 'All eight free by end of 1960'],
         land: [
           'Oui is Yes and Non is No. The boxed card is Guinea.',
-          'Some leaders who voted Yes meant "not yet." In Senegal, party leaders agreed to support a Yes on the understanding that independence would come soon.',
+          'Some leaders who voted Yes meant "not yet." In Senegal, Mamadou Dia later wrote that he agreed to a Yes only after Léopold Senghor accepted independence within about five years. We have only Dia\'s side of that talk.',
           'Not every vote was fair. In Niger, French officials worked against the local leader who wanted a No.',
           'After Guinea\'s vote France sent word that Guinea could "no longer" count on its officials or its money for building.'
         ],
@@ -502,14 +502,14 @@ window.BEHISTORICAL_TEACHING = {
         beats: [
           { label: 'The FLN', text: 'Bombs in **cafés**. It kills soldiers, settlers and many Algerians who will not support it.' },
           { label: 'France', text: 'Hundreds of thousands of soldiers. **Torture.** Two million villagers moved into **camps**.' },
-          { label: 'The dead', key: true, text: 'Estimates run from about **400,000 to 1.5 million** Algerians.' }
+          { label: 'The dead', key: true, text: 'Estimates run from about **250,000 to 1.5 million** Algerians.' }
         ]
       },
       notes: {
         minutes: 2,
         keys: ['Civilians killed by both sides', 'Torture: admitted by France, 2018', 'Why the count differs', 'Give the slide a quiet moment'],
         land: [
-          'The low estimates come mostly from historians who worked from population records. 1.5 million is the Algerian government\'s figure. About 25,000 French soldiers died.',
+          'The lowest estimates come from historians who compared the censuses of 1954 and 1966. 1.5 million is the Algerian government\'s figure. About 25,000 French soldiers died.',
           'In 1960 settlers in Algiers built barricades against their own government, because de Gaulle had begun to talk about letting Algerians choose. That is the picture.',
           'About 800,000 Europeans left in 1962. Many Algerians who had served with the French army were killed after the war.'
         ],
