@@ -18,7 +18,7 @@ module works without them, with a real photograph or object in the place. Upload
 > Exclude: readable writing, posters, flags, banners, portraits, soldiers, police, weapons, cheering crowds, any recognizable politician, modern cars, power lines, plastic, smartphones, modern clothing.
 
 **Check before use:** nothing is written on the slips; no leader anybody could name; clothes fit 1958; no two people with the same face;
-the lower third is dark enough for the slide's words. **Source:** Schmidt (2007 and 2009) on the vote and the part women played in it;
+the lower third is dark enough for the slide's words. **Source:** Schmidt, "Cold War in Guinea" (2007), on the vote and the part women played in it;
 the ledger's rows on Guinea.
 
 ## 2. The song at five minutes to eleven, Lisbon, 24 April 1974
