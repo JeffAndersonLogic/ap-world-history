@@ -1,7 +1,7 @@
 # Topic 8.3 Image Prompts: Two Optional AI Historical Reconstructions
 
-**Written 2026-12-30**, from the story (`docs/TOPIC-8-3-STORY-DRAFT.md`) and the claim ledger. **Both are optional.** The deck is
-complete without them: every picture in it is a real photograph, chart or document. Upload folder: `assets/images/topics/8-3/`.
+**Written 2026-12-30**, from the story (`docs/TOPIC-8-3-STORY-DRAFT.md`) and the claim ledger. **Both were made by
+Jeff the same day, checked against the lists below, and are in use.** Every other picture in the deck is a real photograph, chart or document. Upload folder: `assets/images/topics/8-3/`.
 
 - On a slide each one carries exactly `Historical Reconstruction - AI Generated`.
 - **Never in the Evidence Lab**, and never called evidence anywhere, slide notes included.
@@ -10,7 +10,7 @@ complete without them: every picture in it is a real photograph, chart or docume
 
 ## 1. The Americans pack up, France, early 1967
 
-**Slide:** 10, Try the Door, or a picture slide just after it. **File name:** `american-base-packing-up-france-1967.jpg`
+**Slide:** 10, France, 1966, a new slide between Budapest and Try the Door. **File name:** `american-base-packing-up-france-1967.jpg`
 **What it teaches:** an alliance member said no, and the answer was moving trucks. The story's sharpest contrast has a real
 photograph for Budapest and none we can use for France.
 
@@ -21,10 +21,12 @@ photograph for Budapest and none we can use for France.
 **Check before use:** trucks and uniforms fit the 1960s; no weapon is aimed at anyone; no readable lettering; nobody recognizable;
 the mood is a move, not a retreat under fire. **Source:** US European Command's account of the move out of France, 1966 and 1967
 (deadline 1 April 1967); *FRUS* 1964-1968, vol. XIII.
+**Checked 2026-12-31:** passed after a crop. The full picture showed two French workers with the same face, clothes and pose (the "no
+repeated people" rule), and a sergeant in brown boots, although the Army had changed to black about ten years before.
 
 ## 2. The bear at the fence, Duluth, Minnesota, October 1962
 
-**Where:** the BeSurreal card (Module 04). **File name:** `bear-at-the-fence-duluth-1962.jpg`
+**Where:** inside the BeSurreal module (Module 04), above the story. The module's front card keeps its drawing, because a front card has no place for the AI label. **File name:** `bear-at-the-fence-duluth-1962.jpg`
 **What it teaches:** deterrence can stop a war that somebody wants. It cannot stop a mistake.
 
 > Photorealistic cinematic historical reconstruction, 16:9 landscape. Around midnight in late October 1962, the edge of an American air base in northern Minnesota. A tall chain-link fence topped with barbed wire runs across the picture. A black bear has its front paws up on the outside of the fence, a dark shape half lit by a single floodlight. In the distance, inside the fence, a lone guard in a 1960s US Air Force winter parka and cap has just turned, flashlight raised, too far away to see what it is. Behind the guard is a large, plain, windowless concrete building. Cold mist, dark pine trees, frost on the grass. Mood: tense and slightly absurd. Documentary realism, no text, no watermark.
@@ -33,7 +35,8 @@ the mood is a move, not a retreat under fire. **Source:** US European Command's 
 
 **Check before use:** a black bear, not a grizzly, and not hurt; the guard's clothing fits 1962; no lettering; no plane (the planes were
 at another base, in Wisconsin). **Source:** Scott D. Sagan, *The Limits of Safety* (1993). Accounts differ on some details, so the
-caption should say "imagined."
+caption should say "imagined." The house label, `Historical Reconstruction - AI Generated`, does that job.
+**Checked 2026-12-31:** passed, not cropped. A black bear, not hurt; a winter parka; no lettering; no plane.
 
 ## Shopping list
 

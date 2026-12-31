@@ -73,6 +73,10 @@
 
   lesson.beSurreal = {
     title: 'BeSurreal: The Bear at the Fence',
+    image: {
+      url: '../assets/images/topics/8-3/bear-at-the-fence-duluth-1962.jpg',
+      alt: 'A historical reconstruction, AI-generated: at night, a black bear stands with its front paws up at a tall wire fence, while far away on the other side a guard points a flashlight'
+    },
     desc: 'A bear climbs a fence in Minnesota, and pilots in Wisconsin run to planes armed with nuclear weapons.',
     intro: 'October 1962. The two superpowers are close to war over missiles in Cuba. Everybody is jumpy.',
     detail: 'Around midnight a guard sees something climbing the fence.',

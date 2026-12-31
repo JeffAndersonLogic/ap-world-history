@@ -2,9 +2,11 @@
  * Safe to evaluate in Node: no DOM. Read by the teacher surface and by
  * scripts/build-teaching-os-student-decks.js.
  *
- * Every picture in this deck is a real photograph, chart or paper, served
- * from this site with its own credit. No slide needs an AI scene. Prompts for
- * two optional ones are in docs/TOPIC-8-3-IMAGE-PROMPTS.md.
+ * Every picture in this deck but one is a real photograph, chart or paper,
+ * served from this site with its own credit. The one AI scene is the American
+ * depot on the France slide, which Jeff made from docs/TOPIC-8-3-IMAGE-PROMPTS.md.
+ * It is cropped: the full picture showed two near-identical French workers, and
+ * a sergeant in brown boots about ten years after the Army changed to black.
  */
 (function(){
 'use strict';
@@ -23,12 +25,14 @@ const U2=photo('u2-image-of-cuban-missile-crisis-3fae9b.jpg','A black-and-white 
 const KOREA=photo('koreanwarrefugeewithbaby-cropped-5b9bca.jpg','A black-and-white photograph of a Korean girl carrying a small boy on her back, looking at the camera, in front of a tank','Haengju, Korea, June 1951 · R. V. Spencer, US military · Public domain','62% 42%');
 const ANGOLA=photo('cuban-pt-76-angola-eeacfc.jpg','A black-and-white photograph of a tank on a city street, with palm trees and tall buildings behind it','Angola, printed in 1982 · US government booklet · Public domain','50% 45%');
 const CONTRAS=photo('contra-commandas-1987-316cc9.jpg','A color photograph of a group of women and men in green uniforms and T-shirts, raising rifles in front of a forest','Nicaragua, 1987 · Tiomono, Wikimedia Commons · CC BY-SA 3.0','62% 60%');
+const DEPOT={ai:true,url:'../assets/images/topics/8-3/american-base-packing-up-france-1967.jpg',alt:'A historical reconstruction, AI-generated: American soldiers load wooden crates into a canvas-covered army truck outside a brick warehouse, a sergeant checks a clipboard, and a line of trucks waits on a wet road',position:'45% 50%'};
 const slide=phase=>T.slides.find(x=>x.phase===phase);
 const set=(phase,add)=>{const s=slide(phase);if(s)s.template=Object.assign({},s.template||{},add);};
 const pair=(phase,l,r)=>{const s=slide(phase);if(s){s.template.left.visual=l;s.template.right.visual=r;}};
 set('question',{visual:STANDOFF});
 pair('pact',TRUMAN,WARSAW);
 set('budapest',{visual:BUDAPEST,caption:'A Soviet tank at a barricade'});
+set('france',{visual:DEPOT});
 set('deterrence',{visual:Object.assign({},BOMB,{position:'50% 30%'})});
 pair('missiles',JUPITER,U2);
 set('korea',{visual:KOREA,caption:'June 1951'});

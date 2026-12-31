@@ -155,3 +155,12 @@ NARROWED, REMOVED or NEEDS JEFF.
 was accepted in pass 3.) No pass found a defect in the story's argument, and none after pass 1 changed what the lesson claims about cause.
 
 The pass 1 history reviewer could not open Nagy's full letter. Its words "new Soviet military units entered Hungary" were read by the builder in the published text.
+
+### Jeff's two AI reconstructions, added 2026-12-31
+
+The France slide is new, so every slide after 9 is numbered one higher than in the findings above.
+
+| Picture | Check | Disposition |
+|---|---|---|
+| American depot, France (slide 10) | Row 8 and row 9. SHAPE's own history: its headquarters near Paris closed on 30 March 1967 and the one at Casteau, Belgium, opened the next day. Some American moves ran past the April deadline | Used, labeled and cropped (two look-alike workers; brown boots). The slide says "1967" and "military headquarters", because the political headquarters moved later. The notes contrast it with the real Budapest photograph |
+| Bear at the fence, Duluth (BeSurreal module) | Row 49 | Used, labeled, not cropped |

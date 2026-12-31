@@ -248,6 +248,40 @@ window.BEHISTORICAL_STUDENT_DECK = {
       }
     },
     {
+      "kind": "story-scene",
+      "eyebrow": "II · Friends Who Promise to Fight · France",
+      "title": "France, 1966.",
+      "footer": "A member of NATO said no. The answer was moving trucks.",
+      "kc": "KC-6.2.IV.D",
+      "template": {
+        "steps": [
+          {
+            "label": "March",
+            "key": true,
+            "text": "President **Charles de Gaulle** says that French forces will leave NATO's command."
+          },
+          {
+            "label": "His terms",
+            "text": "Foreign troops must leave France too."
+          },
+          {
+            "label": "Spring",
+            "text": "The Americans argue against it, in letters."
+          },
+          {
+            "label": "1967",
+            "text": "American soldiers pack up. NATO's military headquarters moves to Belgium."
+          }
+        ],
+        "visual": {
+          "ai": true,
+          "url": "../assets/images/topics/8-3/american-base-packing-up-france-1967.jpg",
+          "alt": "A historical reconstruction, AI-generated: American soldiers load wooden crates into a canvas-covered army truck outside a brick warehouse, a sergeant checks a clipboard, and a line of trucks waits on a wet road",
+          "position": "45% 50%"
+        }
+      }
+    },
+    {
       "kind": "two-exits",
       "eyebrow": "II · Friends Who Promise to Fight · Two Members Say No",
       "title": "Try the door.",

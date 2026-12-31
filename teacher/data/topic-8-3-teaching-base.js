@@ -137,14 +137,14 @@ window.BEHISTORICAL_TEACHING = {
     { id: 'first10', label: 'First & 10', range: '6-19', minutes: 13, teacher: 'Read "Two Rows of Tanks" in class.', students: 'Read, answer three questions, rate confidence.', slide: 5 },
     { id: 'standoff', label: 'I: The Tanks', range: '19-20', minutes: 1, teacher: 'Why did nobody fire?', students: 'Name what stood behind each row.', slide: 6 },
     { id: 'pact', label: 'II: Alliances', range: '20-30', minutes: 10, teacher: 'Two promises, one link, two exits. Model 5.B.', students: 'Compare what happened when a member said no.', slide: 7 },
-    { id: 'stockpiles', label: 'III: The Bomb', range: '30-38', minutes: 8, teacher: 'Read the lines; then Turkey and Cuba.', students: 'See one fear from both ends.', slide: 11 },
-    { id: 'korea', label: 'IV: Korea', range: '38-43', minutes: 5, teacher: 'The war first, then the two edges.', students: 'Say what was open and what was secret.', slide: 14 },
-    { id: 'angola', label: 'V: Angola', range: '43-48', minutes: 5, teacher: 'Same shape, a new war. Then vote.', students: 'Vote as a senator, December 1975.', slide: 16 },
-    { id: 'nicaragua', label: 'VI: Nicaragua', range: '48-52', minutes: 4, teacher: 'Same shape, a third time.', students: 'Predict the edges before they show.', slide: 19 },
-    { id: 'claim', label: 'VII: Who Could Say No?', range: '52-56', minutes: 4, teacher: 'Test an easy claim until it breaks.', students: 'Fix the claim. Then count the cost.', slide: 22 },
-    { id: 'retell', label: 'Retell It', range: '56-61', minutes: 5, teacher: 'Hide the toolbox; rebuild it.', students: 'Retell in pairs.', slide: 24 },
-    { id: 'worktime', label: 'Work Time', range: '61-88', minutes: 27, teacher: 'Launch three modules, then circulate.', students: 'Skill Builder, Checkpoint 1, Checkpoint 2.', slide: 26 },
-    { id: 'close', label: 'Landing', range: '88-90', minutes: 2, teacher: 'One sentence, and the hand-off to 8.4.', students: 'Say the topic in one sentence.', slide: 27 }
+    { id: 'stockpiles', label: 'III: The Bomb', range: '30-38', minutes: 8, teacher: 'Read the lines; then Turkey and Cuba.', students: 'See one fear from both ends.', slide: 12 },
+    { id: 'korea', label: 'IV: Korea', range: '38-43', minutes: 5, teacher: 'The war first, then the two edges.', students: 'Say what was open and what was secret.', slide: 15 },
+    { id: 'angola', label: 'V: Angola', range: '43-48', minutes: 5, teacher: 'Same shape, a new war. Then vote.', students: 'Vote as a senator, December 1975.', slide: 17 },
+    { id: 'nicaragua', label: 'VI: Nicaragua', range: '48-52', minutes: 4, teacher: 'Same shape, a third time.', students: 'Predict the edges before they show.', slide: 20 },
+    { id: 'claim', label: 'VII: Who Could Say No?', range: '52-56', minutes: 4, teacher: 'Test an easy claim until it breaks.', students: 'Fix the claim. Then count the cost.', slide: 23 },
+    { id: 'retell', label: 'Retell It', range: '56-61', minutes: 5, teacher: 'Hide the toolbox; rebuild it.', students: 'Retell in pairs.', slide: 25 },
+    { id: 'worktime', label: 'Work Time', range: '61-88', minutes: 27, teacher: 'Launch three modules, then circulate.', students: 'Skill Builder, Checkpoint 1, Checkpoint 2.', slide: 27 },
+    { id: 'close', label: 'Landing', range: '88-90', minutes: 2, teacher: 'One sentence, and the hand-off to 8.4.', students: 'Say the topic in one sentence.', slide: 28 }
   ],
 
   quickLaunch: [
@@ -355,6 +355,29 @@ window.BEHISTORICAL_TEACHING = {
       }
     },
     {
+      phase: 'france', kind: 'story-scene', eyebrow: 'II · Friends Who Promise to Fight · France', kc: KC,
+      title: 'France, 1966.',
+      footer: 'A member of NATO said no. The answer was moving trucks.',
+      template: {
+        steps: [
+          { label: 'March', key: true, text: 'President **Charles de Gaulle** says that French forces will leave NATO\'s command.' },
+          { label: 'His terms', text: 'Foreign troops must leave France too.' },
+          { label: 'Spring', text: 'The Americans argue against it, in letters.' },
+          { label: '1967', text: 'American soldiers pack up. NATO\'s military headquarters moves to Belgium.' }
+        ]
+      },
+      notes: {
+        minutes: 1,
+        keys: ['Say it "duh GOHL"', 'The second "no," ten years after Hungary', 'Letters, then trucks', 'This picture is AI-made; the last one was a photograph'],
+        land: [
+          'The picture is an AI reconstruction of an American depot. It sets the scene and proves nothing. The Budapest picture before it is a real photograph.',
+          'France stayed in the treaty. The next slide says so, and asks why the two answers were so different.'
+        ],
+        ask: 'One of these two pictures was made by a computer. What can the photograph from Budapest tell a historian that this one cannot?',
+        listenFor: 'The photograph records something that was really there. This picture shows only what somebody imagined.'
+      }
+    },
+    {
       phase: 'exits', kind: 'two-exits', eyebrow: 'II · Friends Who Promise to Fight · Two Members Say No', kc: KC,
       title: 'Try the door.',
       template: {
@@ -364,7 +387,7 @@ window.BEHISTORICAL_TEACHING = {
         careful: 'Hungary tried to leave its alliance **completely**. France **stayed in the treaty** and left only the shared command.'
       },
       notes: {
-        minutes: 4,
+        minutes: 3,
         keys: ['Two members say no, two answers', 'Hungary: 1 November; tanks 4 November', 'France: letter, March 1966', 'Not exact twins: say why', 'Leave the reason to students'],
         land: [
           'The words beside "It said" are our summary, so they carry no quotation marks.',
