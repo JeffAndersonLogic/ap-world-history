@@ -24,53 +24,54 @@
 })();
 
 window.BEHISTORICAL_LESSON = {
-
   meta: {
     course: "AP WORLD HISTORY",
     unit: "Unit 8: Cold War and Decolonization",
     topic: "Topic 8.4",
     title: "Spread of Communism After 1900",
-    subtitle: "How internal crisis, foreign aggression, and the drive to redistribute land and resources fueled communist and socialist movements across China, Africa, Asia, and Latin America",
+    subtitle: "A promise of land helped communists win China. What happened when the state took control of that land, and who else was fighting over the same question?",
     feedbackToolUrl: "https://student.magicschool.ai/s/login?joinCode=czwb9Q",
     canvasSubmissionNote: "Organize your thinking here, submit your final work in Canvas."
   },
-
   learningTargets: [
     {
-      target: "I can explain how internal tension and Japanese aggression contributed to the Chinese communists' seizure of power and communist revolution in 1949.",
+      target: "I can explain how trouble inside China and Japan's invasion helped the Chinese Communists take power.",
       kc: "KC-6.2.I.i",
       theme: "Economic Systems"
     },
     {
-      target: "I can explain the consequences of communist government control of China's national economy through the Great Leap Forward, including repressive policies and negative repercussions for the population.",
+      target: "I can explain how China's communist government took control of the economy in the Great Leap Forward, and what that did to people.",
       kc: "KC-6.3.I.A.ii",
       theme: "Economic Systems"
     },
     {
-      target: "I can explain the causes and effects of movements to redistribute land and resources within states in Africa, Asia, and Latin America, including those advocating communism or socialism.",
+      target: "I can explain the causes and effects of movements to share out land and resources in Africa, Asia and Latin America.",
       kc: "KC-6.2.II.D.i",
       theme: "Social Interactions and Organization"
     }
   ],
-
   successCriteria: [
     {
-      criteria: "I can explain how the collapse of the Qing dynasty, warlordism, nationalist struggle, and Japanese aggression created the conditions in which the Chinese Communist Party (CCP) defeated the Kuomintang (KMT) and established the People's Republic of China in 1949.",
+      criteria: "I can explain how trouble inside China and Japan's invasion each helped the Communists take power by 1949.",
       kc: "KC-6.2.I.i",
       theme: "Economic Systems"
     },
     {
-      criteria: "I can explain how the Great Leap Forward (1958–1962), including collectivization, backyard steel furnaces, and inflated production reporting, represented communist government control of the national economy, and I can explain the resulting famine and social disruption as negative repercussions for the population.",
+      criteria: "I can explain, step by step, how government decisions in the Great Leap Forward helped to cause a famine.",
       kc: "KC-6.3.I.A.ii",
       theme: "Economic Systems"
     },
     {
-      criteria: "I can explain the causes and effects of at least two of the four CED land/resource redistribution examples, Communist Revolution for Vietnamese independence, Mengistu Haile Mariam in Ethiopia, land reform in Kerala and other states within India, and the White Revolution in Iran, identifying both the path to redistribution and its effects on political and social order.",
+      criteria: "I can explain a cause and an effect of two movements outside China to share out land.",
       kc: "KC-6.2.II.D.i",
       theme: "Social Interactions and Organization"
+    },
+    {
+      criteria: "I can explain how the purpose or audience of a source limits what we can use it for.",
+      kc: "Skill 2.C: Sourcing and Situation",
+      theme: "Economic Systems"
     }
   ],
-
   collegeBoardKeyConcepts: [
     {
       code: "Thematic Focus, Economic Systems (ECN)",
@@ -120,157 +121,174 @@ window.BEHISTORICAL_LESSON = {
       ]
     }
   ],
-
   lecture: {
-    title: "Spread of Communism After 1900: China, the Great Leap Forward, and Redistribution Beyond",
-    intro: "Use these cards to trace why China turned communist, what consequences followed from the state's control of its national economy, and how redistribution movements in Vietnam, Ethiopia, India, and Iran show the range of paths through which communism and socialism reshaped the post-1900 world.",
+    title: "Spread of Communism After 1900: Who Gets the Land?",
+    intro: "In 1958 China told the world about a rice harvest that could not be real. Follow the story behind that number. Draw a line across the top of a page for China, with four stops: promised, shared, taken over, famine. Draw five boxes underneath for five other places. In each box, write who decided and what came of it.",
     videos: [
       {
-        title: "Heimler's History — Topic 8.4: Spread of Communism After 1900",
-        url: "https://youtu.be/FmI-Zfsk7ok",
-        youtubeId: "FmI-Zfsk7ok",
-        prompt: "Use this clip to review the causes of China's communist revolution and the consequences of the Great Leap Forward. Listen especially for how ideology-driven economic control produced repressive policies and negative repercussions for the Chinese population."
+        title: "The Spread of Communism After 1900 (Heimler's History, Topic 8.4)",
+        url: "https://youtu.be/0lXT0v0uv6c",
+        previewImage: "../assets/images/commons/mao-proclaiming-establishment-of-prc-ef8422.jpg",
+        prompt: "Write down one cause and one consequence that the video gives for communism in China. Beside each, write where you met it in today's lesson, or write \"new to me.\""
       }
     ],
     segments: [
       {
-        title: "Why China Turned Communist",
+        title: "I. The Field That Could Not Be",
         bullets: [
-          "The fall of the Qing dynasty (1912) left China without a stable government and began decades of internal crisis. Warlords divided the country; the **Kuomintang (KMT)** under Sun Yat-sen and later Chiang Kai-shek struggled to unify it. The **Chinese Communist Party (CCP)** was founded in 1921, beginning a decades-long struggle between two competing visions for China's future.",
-          "**Japanese aggression**, the invasion of Manchuria (1931), the Marco Polo Bridge Incident (1937), and the full-scale Second Sino-Japanese War (1937–1945), created the conditions that made communist revolution possible. The KMT government bore primary responsibility for fighting Japan and suffered catastrophic losses. The CCP, operating from the countryside and Yan'an, built popular support through land redistribution promises and resistance organizing.",
-          "The **Long March (1934–1935)**, the CCP's 6,000-mile retreat from KMT encirclement, became the founding myth of Chinese communism. **Mao Zedong** consolidated leadership during the Long March and emerged as the dominant figure within the party.",
-          "After Japan's defeat in 1945, civil war resumed immediately. The KMT, weakened by years of fighting Japan and corrupt governance, lost ground rapidly. In **1949, Mao Zedong proclaimed the People's Republic of China** from Tiananmen Square. The KMT retreated to Taiwan. China, the world's most populous country, had become communist.",
-          "The causes of the communist seizure of power were structural: **internal tension** (political fragmentation, warlordism, failed KMT governance, peasant land hunger) combined with **Japanese aggression** (which devastated the government while the CCP built rural networks) to produce the conditions for revolution. The CED captures this causation exactly: 'As a result of internal tension and Japanese aggression, Chinese communists seized power.'"
+          "August **1958**. Peking Review, a magazine that the Chinese government prints in English for readers abroad, reports that a farm in Macheng County \"reaped 36,956 jin of early rice per mu.\"",
+          "A **jin** is about a pound. A **mu** is about a sixth of an acre. The year before, the magazine says, the county got about 400 jin from a field that size.",
+          "No field can give that much. The number was false, and the government's own newspaper in China had put it on the front page.",
+          "Within three years tens of millions of people in China had starved to death. Keep the page. It is a poor source for one thing and a good source for another."
         ],
         image: {
-          title: "Mao Zedong proclaims the People's Republic of China, 1949",
-          caption: "On October 1, 1949, Mao Zedong proclaimed the founding of the People's Republic of China from Tiananmen Gate, the culmination of decades of internal tension and anti-Japanese struggle.",
+          title: "The headline in China",
+          caption: "The front page of People's Daily, 13 August 1958. The red headline claims more than 36,900 jin of early rice from one mu. Public domain.",
+          url: "../assets/images/commons/people-s-daily-13-aug-1958-b450d2.jpg",
+          sourceUrl: "https://commons.wikimedia.org/wiki/File:People%27s_daily_13_Aug_1958_.jpg"
+        }
+      },
+      {
+        title: "II. A Country Pulled Apart",
+        bullets: [
+          "Most people in China were farmers. Many were **tenants**, who paid a large share of the crop to a **landlord**.",
+          "The last emperor lost his throne in **1912**, and generals called **warlords** fought over the pieces.",
+          "The **Nationalists**, led by Chiang Kai-shek, and the **Communists**, whose party was founded in 1921, first worked together. In **1927** Chiang turned on the Communists, and thousands were killed.",
+          "**Mao Zedong** looked at China and saw farmers, not factory workers. The Communists promised them land.",
+          "In 1934, nearly surrounded, the Communists walked for about a year to the northwest: the **Long March**. Most of those who set out did not arrive."
+        ],
+        image: {
+          title: "After the Long March",
+          caption: "Survivors of the Long March listen to a Communist leader. The photographer is not recorded. Public domain.",
+          url: "../assets/images/commons/long-march-ca4391.jpg",
+          sourceUrl: "https://commons.wikimedia.org/wiki/File:Long-march.jpg"
+        }
+      },
+      {
+        title: "III. Japan Comes, and a Civil War Follows",
+        bullets: [
+          "Japan took Manchuria in **1931** and set out to take the rest of China in **1937**.",
+          "The Nationalist armies fought most of the big battles and took most of the losses. The Communists fought in small groups behind Japanese lines, organized villages and lowered rents. Their party grew.",
+          "Japan surrendered in 1945. By 1946 the two Chinese sides were at war again. The Nationalists had the bigger army and American help, but they were worn out, some officials stole, and money lost its value.",
+          "In the north, the Communists gave landlords' land to poor farmers, and many of those farmers helped their army.",
+          "On **1 October 1949** Mao announced the **People's Republic of China**. The Nationalists went to Taiwan."
+        ],
+        image: {
+          title: "Beijing, 1 October 1949",
+          caption: "Mao Zedong announces the People's Republic of China in Beijing. Public domain.",
           url: "../assets/images/commons/mao-proclaiming-establishment-of-prc-ef8422.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:Mao_proclaiming_establishment_of_PRC.jpg"
         }
       },
       {
-        title: "The Great Leap Forward",
+        title: "IV. One Field, Three Owners",
         bullets: [
-          "The **Great Leap Forward (1958–1962)** was Mao's attempt to rapidly transform China from an agrarian economy into a socialist industrial powerhouse, within a single generation. It represents the CED's key concept directly: communist government control of the national economy, with repressive policies and negative repercussions for the population.",
-          "**Agricultural collectivization** reorganized Chinese villages into massive **people's communes**, collective units that replaced family farming with state-directed agricultural production. Communes were expected to meet centrally-set grain quotas and simultaneously produce industrial goods.",
-          "The signature policy was the **backyard steel furnace campaign**: every commune was to produce steel, with families melting down metal implements, including farm tools, cooking pots, and door hinges, to meet production targets. The resulting steel was generally unusable brittle pig iron. Meanwhile, the loss of agricultural tools contributed directly to the crop failures that followed.",
-          "**Production reporting became catastrophically distorted**. Local and provincial officials competed to report record harvests, often falsifying figures by factors of two, three, or more, to demonstrate ideological commitment and avoid being labeled rightists after the **Lushan Conference (1959)**, when Defense Minister **Peng Dehuai** was purged for criticizing the Leap. Officials who reported honest figures faced the same fate.",
-          "Inflated reporting drove inflated **grain procurement quotas**: the state extracted grain based on reported harvests, not actual ones. Villages that had surrendered their real surplus, and their seed grain, starved. The resulting **Great Chinese Famine (1959–1961)** killed an estimated 15–55 million people in what remains the deadliest famine in recorded history. The Great Leap Forward is the CED's 'negative repercussions for the population' operating at catastrophic scale."
+          "**A landlord's field.** Tenants worked it and paid rent.",
+          "**A family's field.** A law of **1950** took land from landlords and gave it to families. The government said that some 300 million people received land. Many landlords were beaten or killed.",
+          "**Everybody's field, run by officials.** In 1955 and 1956 families were pushed into shared farms. In **1958** these were joined into about 26,500 **people's communes**. Officials decided what to plant and when.",
+          "Sharing out the land and taking control of it were two different steps, a few years apart."
         ],
         image: {
-          title: "Great Leap Forward — backyard steel furnace, 1958",
-          caption: "During the Great Leap Forward, Chinese communes operated thousands of backyard steel furnaces, melting down household implements to meet centrally mandated production targets. The resulting steel was largely unusable while agricultural production collapsed.",
-          url: "../assets/images/commons/backyard-furnace-a7921f.jpg",
-          sourceUrl: "https://commons.wikimedia.org/wiki/File:Backyard_furnace.jpg"
+          title: "Working for the commune",
+          caption: "Commune members work the fields at night by lamplight in Xinyang, Henan Province, 1959. The photographer is not recorded. Public domain.",
+          url: "../assets/images/commons/xinyang-working-at-night-84defd.jpg",
+          sourceUrl: "https://commons.wikimedia.org/wiki/File:Xinyang_working_at_night.jpg"
         }
       },
       {
-        title: "Redistribution Beyond China",
+        title: "V. The Number Goes Up",
         bullets: [
-          "**Communist Revolution for Vietnamese independence**: Ho Chi Minh's **Viet Minh** combined anti-colonial nationalism with communist ideology, fighting French colonialism while promising land redistribution to Vietnamese peasants. The **First Indochina War (1946–1954)** ended with the defeat of France at Dien Bien Phu and the division of Vietnam at the 17th parallel. Land redistribution was central to the revolution's appeal: the Viet Minh mobilized rural support by promising to break up landlord-held estates.",
-          "**Mengistu Haile Mariam in Ethiopia**: the **Derg**, a Marxist military junta, overthrew Emperor Haile Selassie in 1974 and nationalized land and industry under Mengistu. Land redistribution broke up large estates, abolished the traditional tenancy system, and eliminated the power of the landed aristocracy. The government's collectivization drive and its brutal suppression of opponents (the **Red Terror**, 1977–1978) produced civil war and famine that killed hundreds of thousands.",
-          "**Land reform in Kerala and other states within India**: the **Communist Party of India** won state elections in Kerala in 1957, the first democratically elected communist government in the world, and implemented sweeping **land reform legislation** redistributing holdings from large landlords to tenant farmers. Unlike China or Ethiopia, Kerala's redistribution operated through democratic institutions, producing significant improvements in landless laborers' conditions without civil war. Other Indian states pursued similar reforms in the 1950s–1970s.",
-          "**White Revolution in Iran**: Shah Mohammad Reza Pahlavi launched the **White Revolution** in 1963, a top-down modernization and land redistribution program partly designed to preempt communist rural organizing and demonstrate to the Kennedy administration that Iran was reforming. Land reform broke up large religious and aristocratic landholdings. But the disruption of traditional agricultural structures and the social displacement caused by rapid urbanization contributed to the tensions that produced the **Iranian Revolution of 1979**.",
-          "**The range matters**: these four CED examples show that redistribution movements took revolutionary (Vietnam), military-junta (Ethiopia), democratic-electoral (Kerala/India), and monarchical top-down (Iran) forms. The causes varied; so did the effects. What they share is that land and resource redistribution, whether communist, socialist, or nationalist, became one of the defining political struggles of the post-1900 world across Africa, Asia, and Latin America."
+          "In **1958** Mao started the **Great Leap Forward**, a plan to make China an industrial power in a few years. Millions of farmers were sent to dig canals and make iron.",
+          "Every farm was expected to report a record. When a figure was too low, the officials above said it was \"not final.\"",
+          "In 1957 China grew about 195 million tons of grain and the state took 46 million. In **1959** it grew about 170 million, and the state took **64 million**.",
+          "In July 1959 the defense minister, **Peng Dehuai**, wrote Mao a careful letter about the exaggeration. He lost his post.",
+          "Between **16.5 and 45 million** people died in the famine of 1959 to 1961. Bad weather played a part. The main causes were decisions."
         ],
         image: {
-          title: "Ho Chi Minh, Vietnamese independence leader",
-          caption: "Ho Chi Minh combined Vietnamese nationalism with communist ideology, mobilizing peasant support through promises of land redistribution while fighting French colonialism in the First Indochina War (1946–1954).",
-          url: "../assets/images/commons/ho-chi-minh-1946-28121c.jpg",
-          sourceUrl: "https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_1946.jpg"
+          title: "Furnaces in the fields",
+          caption: "Small home-made furnaces stand in rows on farmland during the Great Leap Forward, 1958. The photographer is not recorded. Public domain.",
+          url: "../assets/images/commons/backyard-furnace4-caf300.jpg",
+          sourceUrl: "https://commons.wikimedia.org/wiki/File:Backyard_furnace4.jpg"
+        }
+      },
+      {
+        title: "VI. Not Only in China",
+        bullets: [
+          "**Vietnam.** From 1953 communists in the north gave landlords' land to poor farmers. Thousands of people were executed, many wrongly accused, and in 1956 the party admitted serious mistakes. By 1960 most farm families were in shared farms.",
+          "**Ethiopia.** Soldiers removed the emperor in 1974. A 1975 law made farmland \"the collective property of the Ethiopian people,\" and rent ended. Under Mengistu Haile Mariam the state bought grain cheaply and moved people by force. In a famine during a war, at least 400,000 people died from 1983 to 1985.",
+          "**Kerala, India.** Voters elected a communist government in 1957. A land law that took full effect in 1970 gave about 1.3 million tenants the land they farmed. Many farm workers got only the plot under their hut.",
+          "**Iran.** The shah, a king and no communist, began the **White Revolution** in the early 1960s. Nearly two million tenants gained land. Villagers who had never rented got none.",
+          "**Guatemala.** In 1952 the elected president, Jacobo Árbenz, gave unused land from big estates to about 100,000 families. In 1954 rebels backed by the CIA overthrew him, and most of it was taken back."
+        ],
+        image: {
+          title: "A king hands out land",
+          caption: "The shah of Iran, in uniform, gives land titles to a farmer during the White Revolution. The photographer is not recorded. Public domain.",
+          url: "../assets/images/commons/whiterevolution-32667b.jpg",
+          sourceUrl: "https://commons.wikimedia.org/wiki/File:WhiteRevolution.jpg"
+        }
+      },
+      {
+        title: "VII. Who Decided?",
+        bullets: [
+          "Look at your five boxes. In which places did communists share out the land? In which places was it somebody else?",
+          "Now look for a pattern in the results. Who usually gained? Who was often left out? Where did the state end up in control?",
+          "Go back to the page from August 1958. What is it good evidence for? What would you never use it to prove?",
+          "In Vietnam the fight over land was also a fight to be free of France. **How did colonies leave their empires?** That is Topic 8.5."
+        ],
+        image: {
+          title: "Spades in the air",
+          caption: "Young people hold up spades and a sickle at a rally for the new government in Ethiopia, between 1974 and 1980. The photographer is not recorded. Public domain.",
+          url: "../assets/images/commons/ethiopian-soldiers-at-a-pro-government-rally-6b28bd.jpg",
+          sourceUrl: "https://commons.wikimedia.org/wiki/File:Ethiopian_soldiers_at_a_pro-government_rally.jpg"
         }
       }
     ]
   },
-
   map: {
-    title: "Communist and Redistribution Movements, 1900–1979",
-    url: "../assets/images/commons/communist-countries-1979-1983-fbc3f6.png",
-    sourceUrl: "https://commons.wikimedia.org/wiki/File:Communist_countries_1979-1983.png",
-    caption: "Communist and socialist states at peak Cold War spread, showing the geographic range of movements to redistribute land and resources across Africa, Asia, and Latin America.",
-    intro: "Use the map to trace the geographic spread of communist and socialist movements after 1900. China, Vietnam, Ethiopia, and the wider pattern of redistribution movements show how the ideological conflict of the Cold War era intersected with the drive for economic transformation across the postcolonial world.",
-    prompt: "What geographic pattern do you notice in the spread of communist and redistribution movements? What does the distribution of these movements across Asia, Africa, and Latin America suggest about the relationship between communism and decolonization?",
+    title: "Map: Who Gets the Land?",
+    url: "../assets/images/instructional-maps/topic-8-4.svg",
+    sourceUrl: "../assets/images/instructional-maps/topic-8-4.svg",
+    caption: "A BeHistorical instructional map: China and the five other places in today's story where a government shared out land. It is drawn with modern outlines, so its borders are not exactly those of the time.",
+    intro: "Two colors: places where communists shared out the land, and places where somebody else did.",
+    prompt: "Find China and the five other places. Which continents are they on? Now use the two colors. In how many places did a government that was not communist share out land? Find Kerala. Why might it matter that it is one state inside a larger country? Then name one thing about these places that a map cannot show you.",
     notes: [
-      "China (1949): the world's most populous country turned communist, a result of internal tension and Japanese aggression, per KC-6.2.I.i.",
-      "Vietnam (1954/1975): communist revolution combined independence and land redistribution; division at the 17th parallel became a Cold War proxy battleground.",
-      "Ethiopia (1974): Mengistu's Derg land reform and nationalization represented a military-junta path to redistribution in sub-Saharan Africa.",
-      "India/Kerala (1957): the Communist Party of India won state elections, demonstrating a democratic electoral path to land redistribution within a non-communist state.",
-      "Iran (1963): the White Revolution represented a top-down, monarchical path to land redistribution, driven partly by fear of communist organizing and American pressure."
+      "**Purple** marks places where the land was shared out by communists, or by soldiers who then took up communism. **Green** marks places where it was a king or an elected president.",
+      "China: land law of 1950, communes in 1958. Beijing, where the People's Republic was announced, and Macheng, the county in the false report, are both marked.",
+      "Vietnam was two states from 1954 to 1976. The land reform in today's story happened in the north.",
+      "Kerala is a state in the south of India. Its government shared out land. The government of India as a whole was not communist.",
+      "These were not the only land reforms of the century. They are the ones in today's story."
     ]
   },
-
   deepReading: {
     title: "Land, and Who Holds It",
-    desc: "A textbook-depth companion that reads the spread of communism as a series of arguments about land rather than as the travel of an idea, which is what makes its appeal in agrarian societies explicable. Optional, and useful when a checkpoint asks why communist movements succeeded where they did.",
+    desc: "A longer companion to the First & 10. Follow a stranger on a train, a village meeting, a general with a letter, a law that was read out on the radio, a government that voters chose and Delhi removed, and a king who gave away villages. Optional, for students who want to know more.",
     url: "deep-reading-topic-8-4-spread-of-communism.html"
   },
-
   first10: {
-    title: "First & 10: Spread of Communism After 1900",
-    embedUrl: "first-and-10-topic-8-4-spread-of-communism-capture.html?v=response-id-fix-v1"
+    title: "First & 10: Who Gets the Land?",
+    note: "Read the First & 10, answer the three questions and rate your confidence, then return to the 8.4 lesson path."
   },
-
-  images: [
-    {
-      title: "Great Leap Forward propaganda poster, 1958",
-      url: "../assets/images/commons/brave-the-wind-and-the-waves-e1cc19.jpg",
-      sourceUrl: "https://commons.wikimedia.org/wiki/File:Brave_the_wind_and_the_waves.jpg",
-      caption: "A Great Leap Forward propaganda poster (1958) celebrates the simultaneous drive for agricultural and industrial production, imagery that contrasted sharply with the famine unfolding in Chinese villages.",
-      prompt: "What does this propaganda poster reveal about how the CCP government exercised control of the national economy during the Great Leap Forward? How does the imagery relate to the CED's description of 'repressive policies with negative repercussions for the population'?"
-    },
-    {
-      title: "Ho Chi Minh and Viet Minh forces, 1950s",
-      url: "../assets/images/commons/ho-chi-minh-1946-28121c.jpg",
-      sourceUrl: "https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_1946.jpg",
-      caption: "Ho Chi Minh led the Viet Minh in combining anti-colonial nationalism with communist land redistribution promises, mobilizing Vietnamese peasants against French colonial rule.",
-      prompt: "How does the Vietnamese case illustrate the relationship between communist revolution and land redistribution? What made redistribution promises an effective tool for building rural support for the Viet Minh?"
-    },
-    {
-      title: "Shah Mohammad Reza Pahlavi announces White Revolution, 1963",
-      url: "../assets/images/commons/iranian-women-voting-during-white-revolution-6aad46.jpg",
-      sourceUrl: "https://commons.wikimedia.org/wiki/File:Iranian_women_voting_during_White_Revolution.jpg",
-      caption: "Shah Mohammad Reza Pahlavi launched the White Revolution in 1963, a top-down land reform program that redistributed holdings from large landlords, partly to preempt communist organizing and satisfy American pressure for modernization.",
-      prompt: "How does the White Revolution in Iran differ from redistribution in Vietnam or Kerala? What does a monarchical, top-down path to land reform reveal about the range of motivations and methods behind resource redistribution movements?"
-    }
-  ],
-
+  images: [],
   evidenceLab: {
-    title: "Evidence Lab: Redistribution and Its Consequences",
-    task: "Choose one image and explain what it reveals about the causes or effects of communist and socialist redistribution movements. Your response should connect the image to at least one of the four CED illustrative examples and explain what the case reveals about the range of paths through which land and resource redistribution occurred.",
-    prompt: "This image shows... It is evidence of [choose: communist revolution / state economic control / land redistribution / repressive policies] because... Compared to other redistribution cases, this reveals..."
+    title: "Evidence Lab: Build and Test a Claim",
+    task: "Choose one card about China and one about another place. Name a detail in each.",
+    prompt: "My claim is... One card shows... The other card shows... What these cards cannot show is..."
   },
-
   primarySource: {
-    title: "Primary Source: Mao Zedong, 'On the People's Democratic Dictatorship' (June 30, 1949)",
-    intro: "On June 30, 1949, three months before proclaiming the People's Republic of China, Mao Zedong published 'On the People's Democratic Dictatorship.' The essay explained why China needed communist government and what that government would do with state power. It was both a statement of ideology and a governing blueprint. For AP analysis, the text reveals the causes of China's communist revolution (the ideological argument that made communism necessary) and the logic that would drive the consequences (including the economic policies of the Great Leap Forward, which followed the same logic of state control applied at maximum intensity). Mao's framing is important for the AP skill of sourcing: who wrote this, for what purpose, and what does the perspective reveal?",
-    text: "The Chinese people have had considerable experience of the democratic system of the West and know that it is nothing but another name for the dictatorship of the bourgeoisie. So-called 'democracy' serves only the capitalists; it does not serve the working people. The Communist Party of China agrees with the political stand, principles, and policies put forward by Marx, Engels, Lenin, and Stalin and uses the Marxist-Leninist view of world affairs as the telescopic sight with which to observe the destiny of mankind and to judge our own destiny. The people's democratic dictatorship needs the leadership of the working class. For it is only the working class that is most far-sighted, most selfless, and most thoroughly revolutionary. The entire history of revolution proves that without the leadership of the working class, revolution fails; with the leadership of the working class, revolution triumphs.",
-    questions: [
-      "How does Mao frame the relationship between communism and Western democracy? What causes, rooted in China's historical experience, does he offer to justify communist revolution?",
-      "Mao describes 'the working class' as 'most far-sighted, most selfless, and most thoroughly revolutionary.' How does this framing explain the logic behind the Great Leap Forward's economic policies, including the authority the party claimed over agricultural and industrial production?",
-      "How might a peasant in Henan Province in 1959, during the famine caused by the Great Leap Forward's requisition policies, read this 1949 text differently from how Mao intended it to be read? What does the gap between the text's promises and the famine's reality reveal about KC-6.3.I.A.ii?"
-    ]
-  },
-
-  beSurreal: {
-    title: "BeSurreal: Melting the Future",
-    desc: "During the Great Leap Forward, Chinese communes were ordered to produce steel, so families melted down their farming tools and cooking pots.",
-    intro: "In 1958, China's county party secretaries received production targets they had never seen before: steel, grain, and industrial output all to be multiplied within months.",
-    detail: "The Great Leap Forward's steel campaign asked Chinese communes to meet industrial production quotas with no industrial equipment. The solution was the 'backyard furnace', clay and brick kilns built in village courtyards, fired by wood from local forests. Families contributed metal: door hinges, plowshares, woks, and cookware were melted down to meet the quota. What emerged was brittle pig iron, largely useless for construction or manufacturing. The forests were stripped. The farming tools were gone. The harvest rotted in fields that could not be plowed. The reported steel output reached record levels. The actual steel was piled in fields and rusted. The famine that followed was not caused by a drought, it was caused by arithmetic: quotas extracted from villages based on reported harvests that existed only on paper.",
-    prompt: "What does the backyard steel campaign reveal about how the CCP government exercised 'control of the national economy through the Great Leap Forward'? Why would a government pursue a policy whose outcomes, melting farm tools to make useless steel, were visibly counterproductive?"
-  },
-
-  skillBuilder: {
-    label: "Causation/Comparison practice",
-    title: "Classify the Redistribution Cases: Causes and Effects",
-    intro: "AP Learning Objective E asks you to 'explain the causes and effects of movements to redistribute economic resources.' This topic shows four different paths to redistribution. AP Skill Builder for 8.4 combines causation (what drove each movement?) and comparison (how did the causes and effects differ across cases?). Fill in the chart logic below for each of the four CED examples.",
-    steps: [
-      { label: "Vietnam (Communist Revolution)", text: "Cause: colonial occupation by France + rural land hunger. Path: armed communist revolution (Viet Minh). Effect: independence, land redistribution to peasants, partition at 17th parallel, sets up Cold War proxy conflict. Classification: revolutionary redistribution driven by anti-colonialism." },
-      { label: "Ethiopia (Mengistu and the Derg)", text: "Cause: imperial inequality under Haile Selassie + military coup (1974). Path: Marxist military junta nationalization. Effect: land redistribution AND Red Terror, civil war, famine. Classification: military-junta redistribution driven by Marxist ideology and military seizure of power." },
-      { label: "India/Kerala (Communist Party electoral victory)", text: "Cause: extreme landlord-tenant inequality, communist electoral mobilization. Path: democratic election → land reform legislation (1957). Effect: redistribution without revolution, significant gains for tenant farmers. Classification: democratic-electoral redistribution within a capitalist state." },
-      { label: "Iran (White Revolution)", text: "Cause: U.S. pressure for modernization + fear of communist rural organizing. Path: top-down royal decree by the Shah (1963). Effect: redistribution that disrupted traditional land structures, contributing to tensions that produced the 1979 revolution. Classification: monarchical top-down redistribution to prevent communist revolution." }
+    title: "Primary Source: Peng Dehuai Writes to Mao, 1959",
+    intro: "In July 1959 the leaders of the Communist Party met at Lushan, a mountain resort. Peng Dehuai, the minister of defense, had fought beside Mao for thirty years. He had visited villages and was worried. On 14 July he wrote Mao a private letter. \"Indisputable\" means nobody can argue with it. \"Prestige\" is respect. \"Comrades\" are fellow party members. The \"Beidaihe Meeting\" was a meeting of party leaders in August 1958. Dots show where words are left out.",
+    text: "The achievements of the Great Leap Forward in 1958 are indisputable. ... The people's communes which emerged in rural China in 1958 have great significance. They will free the peasants in our country from poverty ...<br><br>At the Beidaihe Meeting last year, the grain output was overestimated. This created a false impression and everyone thought that the food problem had been solved and that we could therefore go all out in industry. ... The exaggeration trend has become so common in various areas and departments that reports of unbelievable miracles have appeared in newspapers and magazines to bring a great loss of prestige to the Party. ... Though we were poor, we lived as if we were rich.<br><br>What is particularly serious in all this is that it was very hard for us to get to know the real situation for a fairly long period.",
+    attribution: "Peng Dehuai to Mao Zedong, 14 July 1959. Translated from Chinese, in Memoirs of a Chinese Marshal (Beijing: Foreign Languages Press, 1984), appendix",
+    sourceLinks: [
+      {
+        label: "The full memoirs at the Internet Archive",
+        url: "https://archive.org/details/memoirspengdehuai"
+      }
     ],
-    prompt: "Using the four cases above, write a causation argument in two or three sentences: explain at least one similarity and one difference in the causes of redistribution movements across these examples, and explain at least one effect that redistribution produced, drawing on at least two specific cases."
+    questions: [
+      "Peng starts with praise and only then comes to the problem. Find one sentence of each kind. Why might he write in that order to this reader?",
+      "Peng says that \"everyone thought that the food problem had been solved.\" According to the letter, what did people do because they believed that? Why would that be dangerous?",
+      "Mao had this private letter copied for the other leaders, attacked it, and Peng lost his post. Peng himself wrote that it was \"very hard for us to get to know the real situation.\" Explain why it would become even harder after July 1959."
+    ]
   }
-
 };
