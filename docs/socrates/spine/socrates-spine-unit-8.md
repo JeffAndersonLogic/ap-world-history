@@ -72,7 +72,7 @@ Strong answer checklist: In paragraph 1, start with the local people. What did t
 
 ## 8.4 Spread of Communism After 1900
 
-**Where this sits.** Unit 8: Cold War and Decolonization, c. 1900 to the present. How internal crisis, foreign aggression, and the drive to redistribute land and resources fueled communist and socialist movements across China, Africa, Asia, and Latin America
+**Where this sits.** Unit 8: Cold War and Decolonization, c. 1900 to the present. A promise of land helped communists win China. What happened when the state took control of that land, and who else was fighting over the same question?
 
 **College Board key concepts.**
 - Unit 8: Learning Objective D (Learning Objective): Explain the causes and consequences of China's adoption of communism.
@@ -81,15 +81,15 @@ Strong answer checklist: In paragraph 1, start with the local people. What did t
 - Unit 8: Learning Objective E (Learning Objective): Explain the causes and effects of movements to redistribute economic resources.
 - KC-6.2.II.D.i (Social Interactions and Organization): Movements to redistribute land and resources developed within states in Africa, Asia, and Latin America, sometimes advocating communism or socialism. Illustrative examples: Communist Revolution for Vietnamese independence, Mengistu Haile Mariam in Ethiopia, Land reform in Kerala and other states within India, White Revolution in Iran.
 
-**Expected evidence terms.** redistribution, land reform, communism, socialism, Viet Minh, Ho Chi Minh, Vietnam, Mengistu, Derg, Ethiopia, Kerala, India, White Revolution, Iran, Shah, peasant, nationalization, colonial, tenant farmer, revolution, Chinese Communist Party, CCP, Kuomintang, KMT, Mao Zedong, People's Republic of China, Long March, Japanese aggression, warlordism, internal tension, Great Leap Forward, collectivization, people's commune, backyard steel furnace, production quota, Great Chinese Famine, Peng Dehuai, repressive policies, communist revolution, causation.
+**Expected evidence terms.** tenant, landlord, Nationalists, Communists, Mao Zedong, Japan, Manchuria, civil war, land redistribution, People's Republic of China, people's commune, Great Leap Forward, harvest, famine, Peng Dehuai, Vietnam, Ho Chi Minh, Ethiopia, Mengistu Haile Mariam, Kerala, Iran, the shah, White Revolution, Guatemala, Jacobo Árbenz, purpose, audience, limit, because.
 
-**AP skill focus.** Causation/Comparison practice.
+**AP skill focus.** Sourcing practice.
 
-**Checkpoint 1 prompt.** Explain the causes and effects of movements to redistribute land and resources in the post-1900 world. In your response, use at least two of the four CED examples, Communist Revolution for Vietnamese independence, Mengistu Haile Mariam in Ethiopia, land reform in Kerala and other states within India, or the White Revolution in Iran, to explain both the causes that drove each redistribution movement and at least one effect it produced on political or social order.
-Strong answer checklist: Identify the specific cause(s) for each redistribution movement you discuss, colonial occupation, military coup, electoral mobilization, or fear of communist organizing. Explain at least one concrete effect each movement produced, independence, famine, political stability, or social disruption. Compare: note whether the movements you chose were similar or different in their causes or effects.
+**Checkpoint 1 prompt.** Write two short paragraphs. (1) Explain how trouble inside China AND Japan's invasion helped the Communists take power by 1949. Give a specific detail for each cause, and say what each one did. (2) Explain how the government's decisions during the Great Leap Forward helped to cause a famine. Give at least two links in the chain, and show how the first led to the second.
+Strong answer checklist: In part 1, do not stop at a list of causes. Say what each cause did to the Nationalists or to the Communists. In part 2, "because of the Great Leap" is not yet an explanation. What was decided? What happened next? A chain needs links that touch. Check that each step leads to the one after it.
 
-**Checkpoint 2 prompt.** Explain the causes and consequences of China's adoption of communism. In your response: (1) explain how internal tension AND Japanese aggression each contributed to the Chinese communists' seizure of power in 1949; and (2) explain how the Great Leap Forward represented the communist government's control of the national economy, and explain at least two specific repressive policies and their negative repercussions for the population, including the Great Chinese Famine.
-Strong answer checklist: Name both causes explicitly, internal tension (warlordism, KMT failure, land hunger) AND Japanese aggression, and explain how each contributed to communist victory. Explain the Great Leap Forward as state control of the national economy: collectivization, backyard steel campaign, inflated reporting. Explain the famine as the consequence of repressive policies: extracted grain quotas based on falsified harvest figures left villages without food.
+**Checkpoint 2 prompt.** Write two paragraphs. (1) Choose TWO places: Vietnam, Ethiopia, Kerala, Iran or Guatemala. For each one, explain a cause of the movement to share out land and an effect it had on people. At least one of your two must be Kerala, Iran or Guatemala. (2) Choose ONE source from today's lesson, but not a report about the Macheng field (Peking Review or People's Daily), because the class judged that one together. Say who made it and for whom. If the page does not tell you, say so. Then explain how that limits what we can use it for.
+Strong answer checklist: In paragraph 1, a cause answers "why did this happen here?" An effect answers "what changed, and for whom?" Effects can point in two directions. Did somebody gain? Was somebody left out? In paragraph 2, a source with limits is not useless. What is it still good for?
 
 ## 8.5 Decolonization After 1900
 

@@ -489,6 +489,15 @@ const DECKS = [
     backUrl: 'lesson-8-3-effects-cold-war.html#lecture'
   },
   {
+    key: '8.4',
+    sources: [
+      'teacher/data/topic-8-4-teaching-base.js',
+      'teacher/data/topic-8-4-presentation-assets.js'
+    ],
+    student: 'assets/data/presentations/topic-8-4-student.js',
+    backUrl: 'lesson-8-4-spread-of-communism.html#lecture'
+  },
+  {
     // Combined lesson: Topics 7.1 and 7.2 (docs/claude/combined-lessons.md).
     key: '7.12',
     sources: [
@@ -750,7 +759,8 @@ function buildDeck(deck) {
     '7.9': topic31Slides,
     '8.1': topic31Slides,
     '8.2': topic31Slides,
-    '8.3': topic31Slides
+    '8.3': topic31Slides,
+    '8.4': topic31Slides
   };
   return {
     meta: {

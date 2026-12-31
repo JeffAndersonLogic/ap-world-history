@@ -540,7 +540,7 @@
 
         <section class="room-section" id="role-section">
           <div class="room-step"><span class="room-step-num">1</span><span class="room-step-label">Choose who you are</span></div>
-          <p class="room-intro">Each role has real influence, real limits, and a blind spot. Choose the person you will be in this city.</p>
+          <p class="room-intro">Each role has real influence, real limits, and a blind spot. Choose the person you will be in this room.</p>
           <div class="room-grid" id="room-roles">${scenario.roles.map(roleCard).join('')}</div>
           <div id="room-role-detail"></div>
         </section>

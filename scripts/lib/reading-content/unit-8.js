@@ -756,7 +756,7 @@ module.exports = {
   },
   "8.4": {
     "topicKey": "8.4",
-    "topicLabel": "Spread of Communism After 1900",
+    "topicLabel": "8.4 - Spread of Communism After 1900",
     "sourceFile": "first-and-10-topic-8-4-spread-of-communism.html",
     "unitDir": "unit-8",
     "docTitle": "BeHistorical — Module 02 | First &amp; 10 | Topic 8.4 Spread of Communism After 1900",
@@ -764,153 +764,271 @@ module.exports = {
     "moduleName": "First &amp; 10 Reading",
     "readingEyebrow": "First &amp; 10 Reading",
     "supportHeadings": {
-      "before": "Before You Read",
-      "target": "Reading Target"
+      "before": "The Story to Hold Onto",
+      "target": "Question for Today"
     },
     "showFooter": true,
-    "showFooterNote": true,
+    "showFooterNote": false,
     "headerSubtitle": "Topic 8.4, Spread of Communism After 1900 &nbsp;|&nbsp; AP World History: Modern",
-    "titleHtml": "Spread of <em>Communism</em> After 1900",
-    "deck": "How internal tension and Japanese aggression produced communist revolution in China, how the Great Leap Forward turned state economic control into catastrophe, and how redistribution movements in Vietnam, Ethiopia, India, and Iran took strikingly different paths to the same goal.",
+    "titleHtml": "Who Gets the <em>Land?</em>",
+    "deck": "In 1958 China told the world about a rice harvest that could not be real. This is the story of how a promise of land helped communists win China, what happened when the state took control of that land, and who else was fighting over the same question.",
     "skillTags": [
       "Causation",
-      "Comparison",
-      "Continuity and Change Over Time"
+      "Sourcing & Situation"
     ],
     "supportCards": {
-      "beforeYouRead": "This topic has two distinct learning objectives: one covers China, the causes and consequences of the communist seizure of power, and the other covers movements to redistribute economic resources across Africa, Asia, and Latin America. Track both as you read. For China, trace the two causes the CED specifies: internal tension AND Japanese aggression. For the redistribution cases, note what drove each movement and what effect it produced.",
-      "readingTarget": "By the end, you should be able to: (1) explain the two causes of China's communist revolution and the consequences of the Great Leap Forward; and (2) explain the causes and effects of at least two of the four CED redistribution examples, Vietnam, Ethiopia, Kerala/India, and Iran."
+      "beforeYouRead": "<strong>In China, trouble at home and Japan's invasion opened the door, and a promise of land helped communists win &rarr; the government that shared out the land then took control of it, and millions starved &rarr; people in Africa, other parts of Asia and Latin America also fought over who should have the land, and only some of those who shared it out were communists.</strong>",
+      "readingTarget": "How did a promise of land help communists win China, what happened when the state took control of the land, and who else tried to share it out?"
     },
     "vocabulary": [
-      "CCP",
-      "KMT / Kuomintang",
+      "Tenant",
+      "Landlord",
+      "Communism",
+      "Nationalists",
+      "Mao Zedong",
       "Long March",
       "People's Republic of China",
-      "Great Leap Forward",
+      "Land Redistribution",
       "People's Commune",
-      "Backyard Furnace",
-      "Great Chinese Famine",
-      "Viet Minh",
-      "Ho Chi Minh",
-      "Mengistu / Derg",
-      "Kerala Land Reform",
-      "White Revolution",
-      "Redistribution",
-      "Nationalization"
+      "Great Leap Forward",
+      "White Revolution"
     ],
     "sections": [
       {
         "number": "1",
-        "label": "Causation, KC-6.2.I.i, communism in China",
-        "heading": "How China Turned Communist: Two Causes",
+        "label": "The Question",
+        "heading": "The Field That Could Not Be",
         "blocks": [
           {
             "type": "p",
-            "html": "The Chinese Communist Party (CCP) was founded in 1921, in a country still reeling from the collapse of the Qing dynasty (1912). Without a stable imperial government, <span class=\"kt\">warlords</span> controlled regional territories; the <span class=\"kt\">Kuomintang (KMT)</span>, China's Nationalist Party, struggled to unify the country under Chiang Kai-shek. Peasants made up the vast majority of the Chinese population, and most lived as tenant farmers under landlords who controlled the land. The promise of land redistribution made the CCP's message compelling in the countryside."
+            "html": "August 1958. A magazine called <em>Peking Review</em> arrives on desks around the world. The Chinese government publishes it in English, so that people in other countries will read it. This week it has amazing news. A farm in Macheng County, in the middle of China, \"reaped 36,956 jin of early rice per mu.\""
           },
           {
             "type": "p",
-            "html": "The first cause of communist revolution was <span class=\"kt\">internal tension</span>: political fragmentation, warlordism, the KMT's failure to build stable governance, and the deep inequality between landlords and a landless peasantry created the conditions for revolutionary organizing. But internal tension alone had not produced a communist victory in the 1920s or 1930s, the KMT still held the major cities and most of the military strength."
+            "html": "A <em>jin</em> is about a pound. A <em>mu</em> is a small field, about a sixth of an acre. The same page says that the year before, farms in that county got about 400 jin from a field that size. So this one field was supposed to have given more than ninety times as much."
           },
           {
             "type": "p",
-            "html": "The second cause was <span class=\"kt\">Japanese aggression</span>. Japan seized Manchuria in 1931 and launched a full-scale invasion of China in 1937. The KMT bore primary responsibility for resisting Japan in direct military confrontation, and suffered catastrophic losses in men, equipment, and political legitimacy. Meanwhile, the CCP operated from the rural countryside and the communist stronghold at Yan'an, building popular networks, promising land reform to peasants, and framing itself as the authentic resistance movement. The <span class=\"kt\">Long March (1934–1935)</span>, the CCP's grueling 6,000-mile retreat from KMT encirclement, became the founding myth of Chinese communism, and <span class=\"kt\">Mao Zedong</span> consolidated leadership during it."
+            "html": "No field on Earth can do that. The number was false. But it was printed on the front page of the Communist Party's own newspaper in China, and then it was sent around the world. Within three years, millions of people in China had starved to death."
           },
           {
             "type": "p",
-            "html": "After Japan's defeat in 1945, civil war between the KMT and CCP resumed immediately. The KMT, exhausted, corrupt, and having lost mass popular support, collapsed rapidly. <span class=\"kt\">On October 1, 1949, Mao Zedong proclaimed the People's Republic of China</span> from Tiananmen Gate. The KMT retreated to Taiwan. The world's most populous country had become communist."
+            "html": "How can a country report the biggest harvests ever seen, and then starve? To answer that, start with an older question. <strong>Who gets the land?</strong>"
           }
         ],
         "callout": {
-          "label": "AP Thinking, Causation",
-          "raw": "<p>The CED identifies two causes of China's communist revolution: <strong>internal tension</strong> (political fragmentation, warlordism, KMT failure, peasant land hunger) and <strong>Japanese aggression</strong> (which devastated the KMT while the CCP built rural support networks). AP causation requires naming both causes and explaining how each contributed, not just listing one. Both were necessary; neither alone was sufficient.</p>"
+          "label": "AP Thinking, Sourcing &amp; Situation",
+          "raw": "<p><strong>A false source can still teach you something.</strong> Before you throw a source away, ask who made it, for whom, and why. What might a page that is wrong about rice still help you find out?</p>"
         }
       },
       {
         "number": "2",
-        "label": "Causation, KC-6.3.I.A.ii, communism in China",
-        "heading": "The Great Leap Forward: State Control and Its Consequences",
+        "label": "Trouble at Home",
+        "heading": "A Country Pulled Apart",
         "blocks": [
           {
             "type": "p",
-            "html": "The <span class=\"kt\">Great Leap Forward (1958–1962)</span> was Mao's attempt to transform China from an agrarian society into a socialist industrial power within a single generation, through the state's total control of the national economy. It represents the CED key concept directly: communist government control of the national economy, repressive policies, and negative repercussions for the population."
+            "html": "In the early 1900s most people in China were farmers, and many of them farmed land that was not theirs. They were <span class=\"kt\">tenants</span>: they rented fields from a <span class=\"kt\">landlord</span> and paid with a large share of the crop. In a bad year they borrowed money and fell into debt."
           },
           {
             "type": "p",
-            "html": "<span class=\"kt\">Collectivization</span> reorganized China's villages into massive <span class=\"kt\">people's communes</span>, state-directed collective units that replaced family farming. Communes were assigned production quotas for both grain and steel. The signature policy was the <span class=\"kt\">backyard steel furnace campaign</span>: every commune was required to produce steel using small clay kilns. Families melted down metal tools, cooking pots, and door hinges to meet the quota. The steel produced was brittle and largely unusable. Meanwhile, the loss of farm tools contributed directly to the agricultural collapse that followed."
+            "html": "China had no strong government to fix this. The last emperor lost his throne in 1912. The new republic was weak. After its president died in 1916, generals called warlords fought over the pieces. Two parties wanted to put the country back together. The <span class=\"kt\">Nationalists</span>, led by Sun Yat-sen, wanted one strong government. The Communists, whose party was founded in 1921, wanted a revolution. In this course, <span class=\"kt\">communism</span> means a system in which the state, in the name of the workers and farmers, takes over land and factories. From 1924 the two parties worked together. Sun died in 1925, and a general named Chiang Kai-shek (say it \"jee-ahng kye-shek\") became the strongest Nationalist leader. In 1927 Chiang turned on the Communists, and thousands were killed."
           },
           {
             "type": "p",
-            "html": "The mechanism of catastrophe was <span class=\"kt\">production reporting</span>. Local officials competed to report record harvests, inflating figures by factors of two, three, or more, to demonstrate loyalty and avoid being labeled \"rightists.\" After Defense Minister <span class=\"kt\">Peng Dehuai</span> was purged in 1959 for privately criticizing the Leap, no official dared report honest numbers. The state then extracted grain based on the inflated reports, leaving villages without food, without even seed grain for the next planting."
+            "html": "The Communists who survived in the countryside needed new friends. One of them, <span class=\"kt\">Mao Zedong</span> (\"mow dzuh-dong\"), had just written a report about angry farmers. Soon, he said, \"several hundred million peasants will rise like a mighty storm ...\" Many communists expected factory workers to make the revolution. Mao looked at China and saw farmers. The Communists offered them something simple: land."
           },
           {
             "type": "p",
-            "html": "The result was the <span class=\"kt\">Great Chinese Famine (1959–1961)</span>, an estimated 15–55 million deaths, the deadliest famine in recorded history. The famine was not caused by drought. It was caused by state economic control: production quotas, collectivization, inflated reporting, and forced grain procurement all operating simultaneously. This is the CED's \"negative repercussions for the population\" operating at catastrophic scale."
+            "html": "By 1934 the Nationalists had almost surrounded them. The Communists broke out and walked for about a year, thousands of miles, to a poor region in the northwest. It is called the <span class=\"kt\">Long March</span>. Most of those who set out did not arrive."
           }
         ],
         "callout": {
           "label": "AP Thinking, Causation",
-          "raw": "<p>The Great Leap Forward is a causation argument inside a causation argument: <strong>state control of the economy caused repressive policies (forced collectivization, quota pressure, purges for honest reporting) which caused the famine.</strong> The causal chain matters for AP, don't just say the famine happened; explain the mechanism by which state economic control produced it.</p>"
+          "raw": "<p><strong>Trouble is not yet a revolution.</strong> By 1935 China had angry farmers, a weak government and a party promising land. The Communists were still losing. When a cause is not enough on its own, ask what else had to happen.</p>"
         }
       },
       {
         "number": "3",
-        "label": "Causation / Comparison, KC-6.2.II.D.i, redistribution movements",
-        "heading": "Four Paths to Redistribution: Vietnam, Ethiopia, India, and Iran",
+        "label": "Japan, and a Civil War",
+        "heading": "The Invasion That Changed the Odds",
         "blocks": [
           {
             "type": "p",
-            "html": "While China was the most dramatic case, the drive to redistribute land and resources shaped politics across Africa, Asia, and Latin America. The CED identifies four illustrative examples, and what makes them valuable for AP work is the range of paths they represent."
+            "html": "In 1931 Japan took Manchuria, in northeast China. In 1937 fighting near Beijing grew into a full invasion of China. The Nationalists were the government, so their armies fought most of the big battles and took most of the losses. They lost the largest cities and moved the capital far inland."
           },
           {
             "type": "p",
-            "html": "<strong>Communist Revolution for Vietnamese independence:</strong> <span class=\"kt\">Ho Chi Minh</span>'s <span class=\"kt\">Viet Minh</span> combined anti-colonial nationalism with communist ideology, mobilizing Vietnamese peasants with promises of land redistribution from landlords to the rural poor. The <span class=\"kt\">First Indochina War (1946–1954)</span> against France ended with the defeat of French forces at Dien Bien Phu and the division of Vietnam at the 17th parallel. Cause: colonial occupation + rural land inequality. Effect: independence, partition, land redistribution to peasants, and a divided Vietnam that became a Cold War battleground."
+            "html": "The Communists fought a different war. In small groups, behind the Japanese lines, they raided, hid and organized villages. In many places they made landlords lower the rent. They became known as people who fought Japan. In 1937 they were a small party. By 1945 they claimed more than a million members."
           },
           {
             "type": "p",
-            "html": "<strong>Mengistu Haile Mariam in Ethiopia:</strong> The <span class=\"kt\">Derg</span>, a Marxist military junta, overthrew Emperor Haile Selassie in 1974, then nationalized land, industries, and businesses under Mengistu. Land reform broke up large aristocratic and religious estates. But the government's Red Terror (1977–1978), a brutal suppression of political opponents, killed tens of thousands, and civil war combined with collectivization produced famine. Cause: imperial inequality + military coup. Effect: redistribution alongside brutal political repression and civil war."
+            "html": "Japan surrendered in August 1945. The next year the two Chinese sides were at war with each other again. The Nationalists started with the bigger army, and with American money and weapons. But they were worn out. Some officials stole. The government printed so much money that prices ran wild and pay was worth less every week."
           },
           {
             "type": "p",
-            "html": "<strong>Land reform in Kerala and other states within India:</strong> The <span class=\"kt\">Communist Party of India</span> won state elections in Kerala in 1957, the first democratically elected communist government in the world, and passed sweeping land reform legislation, redistributing holdings from landlords to tenant farmers. Other Indian states followed with similar reforms in the 1950s–1970s. Cause: extreme landlord-tenant inequality + communist electoral organizing. Effect: significant redistribution without revolution or civil war, improving conditions for tenant farmers and landless laborers through democratic legislative means."
-          },
-          {
-            "type": "p",
-            "html": "<strong>White Revolution in Iran:</strong> Shah Mohammad Reza Pahlavi launched the <span class=\"kt\">White Revolution</span> in 1963, a top-down modernization and land redistribution program designed partly to preempt communist rural organizing and satisfy American pressure for reform. The Shah redistributed land from large religious and aristocratic landholdings to rural peasants, disrupting traditional power structures. Cause: fear of communist organizing + U.S. pressure for modernization. Effect: redistribution that displaced traditional elites and accelerated urbanization, contributing to the social tensions that produced the <span class=\"kt\">Iranian Revolution of 1979</span>."
+            "html": "In the north, the Communists took land from landlords and gave it to poor farmers, and many of those farmers helped the army that had given it to them. Soviet troops had taken Manchuria from Japan, and captured Japanese weapons reached the Communists there. On 1 October 1949, in Beijing, Mao announced a new country, the <span class=\"kt\">People's Republic of China</span>. The Nationalists fled to the island of Taiwan."
           }
         ],
         "callout": {
-          "label": "AP Thinking, Comparison",
-          "raw": "<p>These four cases cover revolutionary (Vietnam), military-junta (Ethiopia), democratic-electoral (Kerala/India), and monarchical top-down (Iran) paths to redistribution. <strong>The causes differ; so do the effects. The learning objective asks you to explain causes AND effects. Use the cases comparatively: identify where causes overlapped (colonial inequality, rural land hunger) and where effects diverged (independence vs. civil war vs. democratic reform vs. revolution against the reformer).</strong></p>"
+          "label": "AP Thinking, Causation",
+          "raw": "<p><strong>Show how the causes worked together.</strong> Do not stop at a list. Say what each cause <em>did</em>. What did Japan's invasion do to the Nationalists? What did it let the Communists do?</p>"
+        }
+      },
+      {
+        "number": "4",
+        "label": "One Field, Three Owners",
+        "heading": "Land Shared, Then Taken Over",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "Follow one field for ten years."
+          },
+          {
+            "type": "p",
+            "html": "<strong>First it belonged to a landlord.</strong> In 1950 a new law took land from landlords and gave it to families who farmed it. Sharing out land in this way is called <span class=\"kt\">land redistribution</span>. By 1953, the government said, some 300 million people had received land. It was not done quietly. Villages held angry public meetings, and landlords were shouted at, beaten and in many places killed. Many historians' estimates of the dead run from hundreds of thousands to two million, and a few run higher."
+          },
+          {
+            "type": "p",
+            "html": "<strong>Then it belonged to a family.</strong> For a few years they could decide what to plant, and what was left after they had paid the state was theirs."
+          },
+          {
+            "type": "p",
+            "html": "<strong>Then it belonged to the commune, and officials decided.</strong> In 1955 and 1956 families were pushed to put their land into large farms that they worked together. By the end of 1956, fewer than four farm families in a hundred still farmed on their own. In 1958 the farms were joined into about 26,500 <span class=\"kt\">people's communes</span>, each with thousands of families. Officials told people what to plant and when. Many people ate in shared kitchens."
+          },
+          {
+            "type": "p",
+            "html": "The government that had given farmers the land now controlled it."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Causation",
+          "raw": "<p><strong>A turn in the story.</strong> Giving land to families and taking control of it are different policies, a few years apart. If you say only that \"the Communists took the land,\" you lose the part that explains why many farmers had supported them.</p>"
+        }
+      },
+      {
+        "number": "5",
+        "label": "The Number Goes Up",
+        "heading": "The Great Leap Forward",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "In 1958 Mao started the <span class=\"kt\">Great Leap Forward</span>. China would become an industrial power in a few years, not a few generations. It would catch up with Britain in steel. Millions of farmers were moved out of the fields to dig canals and to make iron in small home-made furnaces. Much of the iron was no good for industry. In some places grain was left to rot in the fields."
+          },
+          {
+            "type": "p",
+            "html": "And local officials were pushed to report record crops. Those who gave a true, low number were called backward. One party leader told how it worked. When the first figures came in, the people above said they were \"not final.\" So higher figures were sent. \"Not final,\" they said again. After a few rounds, the officials below understood what was wanted."
+          },
+          {
+            "type": "p",
+            "html": "Now watch what the false number did. For 1958 the government at first expected 525 million tons of grain. The real harvest was about 200 million. The state took its share as if the big numbers were true. It needed grain to feed the cities, to store and to sell to other countries. In 1959 the real harvest fell to about 170 million tons. That year the state took <em>more</em>: about 64 million tons, up from about 46 million two years before. In many villages there was too little left to live on."
+          },
+          {
+            "type": "p",
+            "html": "Some people tried to say so. In July 1959 the defense minister, Peng Dehuai (\"pung duh-hwhy\"), wrote Mao a careful letter. \"The exaggeration trend has become so common,\" he said, that \"reports of unbelievable miracles have appeared in newspapers ...\" Mao had the letter copied for the other leaders, and then he attacked it. Peng lost his post. Across the country, officials learned to stay quiet."
+          },
+          {
+            "type": "p",
+            "html": "The famine lasted from 1959 to 1961. Many historians' estimates of the dead run from 16.5 million to 45 million, and a few are lower or higher. The records are poor, and historians do not all count the same years or the same deaths. The figure of 45 million covers 1958 to 1962, and it includes people who were beaten or worked to death. Most of the dead were in the countryside, where the food was grown. Bad weather played a part. But the main causes were decisions: where people were sent to work, how much grain was taken, and what happened to people who told the truth. By 1961 the government was backing down. It bought grain from abroad and took less from farmers."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Causation",
+          "raw": "<p><strong>Build the chain one link at a time.</strong> \"The Great Leap caused a famine\" is a claim, not an explanation. Try it with links: this happened, <em>so</em> this happened, <em>so</em> this happened.</p>"
+        }
+      },
+      {
+        "number": "6",
+        "label": "Not Only in China",
+        "heading": "Who Gets the Land? Five More Answers",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "In much of Africa, Asia and Latin America a few people owned a lot of the land, and many people worked it. So the same question came up. People gave different answers."
+          },
+          {
+            "type": "p",
+            "html": "<strong>Vietnam.</strong> Communists led by Ho Chi Minh were fighting France for independence. From 1953 they took land from landlords in the north and gave it to poor farmers, partly to win the farmers' support. Thousands of people were executed, many of them wrongly accused. In 1956 the party admitted serious mistakes. By 1960 most farm families in the north had been brought into shared farms."
+          },
+          {
+            "type": "p",
+            "html": "<strong>Ethiopia.</strong> In 1973 a famine killed tens of thousands, and the emperor's government tried to keep it quiet. In 1974 soldiers threw him out. In 1975 their new law made all farmland \"the collective property of the Ethiopian people.\" Tenants stopped paying landlords. A family could farm a plot, but not own or sell it. Mengistu Haile Mariam, a soldier who took up communist ideas, led the government from 1977. It was fighting a civil war in the north, and it made farmers sell it grain at low prices. Then drought came. At least 400,000 people died, from 1983 to 1985. During the famine the government also began to move hundreds of thousands of people far from their homes, many of them by force."
+          },
+          {
+            "type": "p",
+            "html": "<strong>Kerala, in India.</strong> In 1957 voters elected a communist government for their state. It stopped landlords from throwing tenants out, and it wrote a law to help tenants own the land they rented. Landowners and others protested, and in 1959 India's national government removed it from office. But the idea did not go away. In 1967 a group of parties led by communists won the state again. A stronger law followed, and it took full effect in 1970. About 1.3 million tenants became owners of land they had rented. Some of them had not worked it themselves. They had hired laborers. Many of those laborers, who had never rented land, got only the small plot under their hut."
+          },
+          {
+            "type": "p",
+            "html": "<strong>Iran.</strong> Here it was a king. The shah, Mohammad Reza Pahlavi, was an American ally and no communist. In 1962 and 1963 he began the <span class=\"kt\">White Revolution</span>. The government bought land from big landowners and sold it to the tenants who farmed it. He wanted farmers on his side, and less power in the landowners' hands. Nearly two million tenants gained land. But many plots were tiny, and villagers who had never rented land got none. Many moved to the cities. Some landowners and religious leaders were furious."
+          },
+          {
+            "type": "p",
+            "html": "<strong>Guatemala.</strong> In 1952 the elected president, Jacobo Árbenz, signed a law to share out land, mainly unused land on big estates. The owners were paid with bonds, a promise to pay later. By 1954 about 100,000 families had received plots. One big landowner was an American company, United Fruit. That June rebels backed by the CIA, the American spy agency, overthrew him, and most of the land was taken back."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Causation",
+          "raw": "<p><strong>Ask three questions of each place.</strong> What was the problem? Who decided? What came of it? The first answer is much the same in all of them. The second and third are not.</p>"
+        }
+      },
+      {
+        "number": "7",
+        "label": "Put It Together",
+        "heading": "Who Decided?",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "What caused these movements? In every place, many people farmed land that belonged to somebody else. Often a crisis opened the door: a war, a famine, an election."
+          },
+          {
+            "type": "p",
+            "html": "Who shared out the land? Communists did in China, Vietnam and Kerala. In Ethiopia it was soldiers, who then took up communism. In Iran it was a king. In Guatemala it was an elected president. Movements to share out land were <em>sometimes</em> communist. Not always."
+          },
+          {
+            "type": "p",
+            "html": "What happened next? In every place, many farmers gained something. After that, it mattered who had the last word. In China, Vietnam and Ethiopia the state soon controlled the land. In China and Ethiopia, what the state did helped to turn hard times into famine. In Kerala and Iran many tenants kept their farms, and people below the tenants were mostly left out. In Guatemala the land was lost again."
+          },
+          {
+            "type": "p",
+            "html": "And the field in Macheng? Think about that page again, now that you know what was happening around it. What is it good evidence for? What would you never use it to prove? You will settle that in class."
+          },
+          {
+            "type": "p",
+            "html": "In Vietnam, the fight over land was also a fight to be free of France. In the same years, people all over Asia and Africa were leaving empires. Some talked their way out, and some had to fight. How did they do it? That is Topic 8.5."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Sourcing &amp; Situation",
+          "raw": "<p><strong>Say what a source can do, and what it cannot.</strong> Try this frame: <em>Because this source was made by ... for ..., it is useful for learning ... but not for learning ...</em></p>"
         }
       }
     ],
-    "takeaway": "Two learning objectives, one topic. China: it turned communist because of internal tension (warlordism, KMT failure, land inequality) AND Japanese aggression, both causes are required. The Great Leap Forward shows what communist state control of the economy looks like at catastrophic scale: collectivization, backyard steel furnaces, inflated production reporting, grain extraction based on fake numbers, and a famine that killed tens of millions. Redistribution: movements in Vietnam (revolutionary), Ethiopia (military junta), Kerala/India (democratic election), and Iran (monarchical decree) show four different causes and four different effects, use the comparison to show the range, not just to list the cases.",
+    "takeaway": "In China, <strong>trouble at home</strong> and <strong>Japan's invasion</strong> together opened the way for the Communists, who offered farmers land. After 1949 the new government shared out the land and then took control of it. In the <strong>Great Leap Forward</strong>, false numbers, heavy grain collection and the punishment of people who spoke up helped to cause a famine that killed millions. In Vietnam, Ethiopia, Kerala, Iran and Guatemala, people also fought over <strong>who gets the land</strong>. Communists led some of those movements. Soldiers, a king and an elected president led others.",
     "checkBadge": "Check Your Thinking",
-    "checkTitle": "Three Questions, Supported Answers Only",
+    "checkTitle": "Three Questions, One Story About Land",
     "questions": [
       {
         "num": "01",
         "skill": "Causation",
-        "text": "Explain the two causes of China's communist revolution. How did internal tension AND Japanese aggression each contribute to the CCP's seizure of power in 1949? Your answer must address both causes, not just one.",
-        "placeholder": "Internal tension contributed by... Japanese aggression contributed by... Together they produced communist victory because..."
+        "text": "Choose ONE: trouble inside China, or Japan's invasion. Explain how it helped the Communists take power by 1949.",
+        "placeholder": "I chose... It weakened or helped... This mattered because..."
       },
       {
         "num": "02",
         "skill": "Causation",
-        "text": "Explain how the Great Leap Forward represented communist government control of China's national economy. What specific repressive policies did the government implement, and what negative repercussions did those policies produce for the population?",
-        "placeholder": "The Great Leap Forward represented state economic control through... The repressive policies included... The negative repercussions for the population were..."
+        "text": "How could a false number on a page help to cause a famine? Use at least two steps from the reading.",
+        "placeholder": "First, officials reported... So the state... In the villages..."
       },
       {
         "num": "03",
-        "skill": "Causation / Comparison",
-        "text": "Choose two of the four CED redistribution examples, Vietnam, Ethiopia, Kerala/India, or Iran. For each, explain what caused the redistribution movement and what effect it produced. Then identify one similarity and one difference between the two cases.",
-        "placeholder": "In [Case 1], the cause was... and the effect was...  In [Case 2], the cause was... and the effect was...  A similarity: both...  A difference: while [Case 1]..., [Case 2]..."
+        "skill": "Causation",
+        "text": "Choose ONE place outside China: Vietnam, Ethiopia, Kerala, Iran or Guatemala. Who decided to share out the land, why, and what was one result?",
+        "placeholder": "In... the decision was made by... They wanted... One result was..."
       }
     ],
-    "builderBody": "After answering the three questions, build one prompt for the BeHistorical AI Coach. The prompt will include your responses and ask the coach to question, challenge, and improve your thinking without writing the final answer for you.",
     "submitNote": "Organize your thinking here, submit your final work in Canvas.",
-    "footerNote": "Topic 8.4, Spread of Communism After 1900",
+    "footerNote": "",
     "navPrev": {
       "href": "../unit-8/index.html",
       "label": "&#8592; Map &amp; Geography"
@@ -920,8 +1038,7 @@ module.exports = {
       "label": "Content Delivery &#8594;"
     },
     "lessonFile": "../unit-8/index.html",
-    "coachUrl": "https://student.magicschool.ai/s/login?joinCode=czwb9Q",
-    "padQuestionNumbers": true,
+    "padQuestionNumbers": true
   },
   "8.5": {
     "topicKey": "8.5",

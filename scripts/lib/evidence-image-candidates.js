@@ -117,4 +117,6 @@
 // pen of the 1928 pact, and the Library of Congress portrait of W. E. B. Du Bois.
 // All verified through the Source images workflow, then placed by hand.
 
+// 2026-12-31, Topic 8.4: twenty candidates were checked on a GitHub runner (run 52904986274).
+// Thirteen were verified; they are used in the lesson and the deck from copies kept on this site.
 module.exports = [];

@@ -15963,95 +15963,88 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "06",
           "module": "Checkpoint 1",
           "label": "Module 06, Checkpoint 1",
-          "prompt": "Explain the causes and effects of movements to redistribute land and resources in the post-1900 world. In your response, use at least two of the four CED examples, Communist Revolution for Vietnamese independence, Mengistu Haile Mariam in Ethiopia, land reform in Kerala and other states within India, or the White Revolution in Iran, to explain both the causes that drove each redistribution movement and at least one effect it produced on political or social order.",
+          "prompt": "Write two short paragraphs. (1) Explain how trouble inside China AND Japan's invasion helped the Communists take power by 1949. Give a specific detail for each cause, and say what each one did. (2) Explain how the government's decisions during the Great Leap Forward helped to cause a famine. Give at least two links in the chain, and show how the first led to the second.",
           "skill": "",
           "skills": [],
           "skillRaw": "",
           "skillFrom": "",
           "terms": [
-            "redistribution",
-            "land reform",
-            "communism",
-            "socialism",
-            "Viet Minh",
-            "Ho Chi Minh",
-            "Vietnam",
-            "Mengistu",
-            "Derg",
-            "Ethiopia",
-            "Kerala",
-            "India",
-            "White Revolution",
-            "Iran",
-            "Shah",
-            "peasant",
-            "nationalization",
-            "colonial",
-            "tenant farmer",
-            "revolution"
+            "tenant",
+            "landlord",
+            "Nationalists",
+            "Communists",
+            "Mao Zedong",
+            "Japan",
+            "Manchuria",
+            "civil war",
+            "land redistribution",
+            "People's Republic of China",
+            "people's commune",
+            "Great Leap Forward",
+            "harvest",
+            "famine",
+            "Peng Dehuai"
           ],
           "criteria": [
-            "Identify the specific cause(s) for each redistribution movement you discuss, colonial occupation, military coup, electoral mobilization, or fear of communist organizing.",
-            "Explain at least one concrete effect each movement produced, independence, famine, political stability, or social disruption.",
-            "Compare: note whether the movements you chose were similar or different in their causes or effects."
+            "In part 1, do not stop at a list of causes. Say what each cause did to the Nationalists or to the Communists.",
+            "In part 2, \"because of the Great Leap\" is not yet an explanation. What was decided? What happened next?",
+            "A chain needs links that touch. Check that each step leads to the one after it."
           ],
           "learningTargets": [
-            "I can explain the causes and effects of movements to redistribute land and resources within states in Africa, Asia, and Latin America, including those advocating communism or socialism."
+            "I can explain how trouble inside China and Japan's invasion helped the Chinese Communists take power.",
+            "I can explain how China's communist government took control of the economy in the Great Leap Forward, and what that did to people."
           ],
           "successCriteria": [
-            "I can explain the causes and effects of at least two of the four CED land/resource redistribution examples, Communist Revolution for Vietnamese independence, Mengistu Haile Mariam in Ethiopia, land reform in Kerala and other states within India, and the White Revolution in Iran, identifying both the path to redistribution and its effects on political and social order."
+            "I can explain how trouble inside China and Japan's invasion each helped the Communists take power by 1949.",
+            "I can explain, step by step, how government decisions in the Great Leap Forward helped to cause a famine."
           ]
         },
         "checkpoint-two-response": {
           "ord": "10",
           "module": "Checkpoint 2",
           "label": "Module 10, Checkpoint 2",
-          "prompt": "Explain the causes and consequences of China's adoption of communism. In your response: (1) explain how internal tension AND Japanese aggression each contributed to the Chinese communists' seizure of power in 1949; and (2) explain how the Great Leap Forward represented the communist government's control of the national economy, and explain at least two specific repressive policies and their negative repercussions for the population, including the Great Chinese Famine.",
+          "prompt": "Write two paragraphs. (1) Choose TWO places: Vietnam, Ethiopia, Kerala, Iran or Guatemala. For each one, explain a cause of the movement to share out land and an effect it had on people. At least one of your two must be Kerala, Iran or Guatemala. (2) Choose ONE source from today's lesson, but not a report about the Macheng field (Peking Review or People's Daily), because the class judged that one together. Say who made it and for whom. If the page does not tell you, say so. Then explain how that limits what we can use it for.",
           "skill": "",
           "skills": [],
           "skillRaw": "",
           "skillFrom": "",
           "terms": [
-            "Chinese Communist Party",
-            "CCP",
-            "Kuomintang",
-            "KMT",
-            "Mao Zedong",
-            "People's Republic of China",
-            "Long March",
-            "Japanese aggression",
-            "warlordism",
-            "internal tension",
-            "Great Leap Forward",
-            "collectivization",
-            "people's commune",
-            "backyard steel furnace",
-            "production quota",
-            "Great Chinese Famine",
-            "Peng Dehuai",
-            "repressive policies",
-            "communist revolution",
-            "causation"
+            "land redistribution",
+            "tenant",
+            "landlord",
+            "Vietnam",
+            "Ho Chi Minh",
+            "Ethiopia",
+            "Mengistu Haile Mariam",
+            "Kerala",
+            "Iran",
+            "the shah",
+            "White Revolution",
+            "Guatemala",
+            "Jacobo Árbenz",
+            "purpose",
+            "audience",
+            "limit",
+            "because"
           ],
           "criteria": [
-            "Name both causes explicitly, internal tension (warlordism, KMT failure, land hunger) AND Japanese aggression, and explain how each contributed to communist victory.",
-            "Explain the Great Leap Forward as state control of the national economy: collectivization, backyard steel campaign, inflated reporting.",
-            "Explain the famine as the consequence of repressive policies: extracted grain quotas based on falsified harvest figures left villages without food."
+            "In paragraph 1, a cause answers \"why did this happen here?\" An effect answers \"what changed, and for whom?\"",
+            "Effects can point in two directions. Did somebody gain? Was somebody left out?",
+            "In paragraph 2, a source with limits is not useless. What is it still good for?"
           ],
           "learningTargets": [
-            "I can explain how internal tension and Japanese aggression contributed to the Chinese communists' seizure of power and communist revolution in 1949.",
-            "I can explain the consequences of communist government control of China's national economy through the Great Leap Forward, including repressive policies and negative repercussions for the population."
+            "I can explain the causes and effects of movements to share out land and resources in Africa, Asia and Latin America."
           ],
           "successCriteria": [
-            "I can explain how the collapse of the Qing dynasty, warlordism, nationalist struggle, and Japanese aggression created the conditions in which the Chinese Communist Party (CCP) defeated the Kuomintang (KMT) and established the People's Republic of China in 1949.",
-            "I can explain how the Great Leap Forward (1958–1962), including collectivization, backyard steel furnaces, and inflated production reporting, represented communist government control of the national economy, and I can explain the resulting famine and social disruption as negative repercussions for the population."
+            "I can explain a cause and an effect of two movements outside China to share out land.",
+            "I can explain how the purpose or audience of a source limits what we can use it for."
           ]
         },
         "evidence-response": {
           "ord": "07",
           "module": "Evidence Lab",
           "label": "Module 07, Evidence Lab",
-          "prompt": "Explain either the causes and consequences of China's adoption of communism or the causes and effects of post-1900 resource redistribution movements. Use at least two cards, and test whether the same causal explanation works across cases.",
+          "prompt": "Make a claim about what governments promised when they changed who controlled the land, or about what sources like these can and cannot prove. Use at least one card about China and one about another place, and describe or quote a detail from each. Say whether your cards corroborate or complicate one another. Then say what your cards cannot show. Remember who made each one, and why.",
           "skill": "",
           "skills": [],
           "skillRaw": "",
@@ -16065,7 +16058,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "02",
           "module": "First & 10, Question 1",
           "label": "Module 02, First & 10, Question 1",
-          "prompt": "Explain the two causes of China's communist revolution. How did internal tension AND Japanese aggression each contribute to the CCP's seizure of power in 1949? Your answer must address both causes, not just one.",
+          "prompt": "Choose ONE: trouble inside China, or Japan's invasion. Explain how it helped the Communists take power by 1949.",
           "skill": "Causation",
           "skills": [
             "Causation"
@@ -16081,7 +16074,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "02",
           "module": "First & 10, Question 2",
           "label": "Module 02, First & 10, Question 2",
-          "prompt": "Explain how the Great Leap Forward represented communist government control of China's national economy. What specific repressive policies did the government implement, and what negative repercussions did those policies produce for the population?",
+          "prompt": "How could a false number on a page help to cause a famine? Use at least two steps from the reading.",
           "skill": "Causation",
           "skills": [
             "Causation"
@@ -16097,13 +16090,12 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "02",
           "module": "First & 10, Question 3",
           "label": "Module 02, First & 10, Question 3",
-          "prompt": "Choose two of the four CED redistribution examples, Vietnam, Ethiopia, Kerala/India, or Iran. For each, explain what caused the redistribution movement and what effect it produced. Then identify one similarity and one difference between the two cases.",
+          "prompt": "Choose ONE place outside China: Vietnam, Ethiopia, Kerala, Iran or Guatemala. Who decided to share out the land, why, and what was one result?",
           "skill": "Causation",
           "skills": [
-            "Causation",
-            "Comparison"
+            "Causation"
           ],
-          "skillRaw": "Causation / Comparison",
+          "skillRaw": "Causation",
           "skillFrom": "reading q-skill badge",
           "terms": [],
           "criteria": [],
@@ -16114,7 +16106,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "01",
           "module": "Map & Geography Check",
           "label": "Module 01, Map & Geography Check",
-          "prompt": "What geographic pattern do you notice in the spread of communist and redistribution movements? What does the distribution of these movements across Asia, Africa, and Latin America suggest about the relationship between communism and decolonization?",
+          "prompt": "Find China and the five other places. Which continents are they on? Now use the two colors. In how many places did a government that was not communist share out land? Find Kerala. Why might it matter that it is one state inside a larger country? Then name one thing about these places that a map cannot show you.",
           "skill": "",
           "skills": [],
           "skillRaw": "",
@@ -16128,7 +16120,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "08",
           "module": "Primary Source",
           "label": "Module 08, Primary Source",
-          "prompt": "How does Mao frame the relationship between communism and Western democracy? What causes, rooted in China's historical experience, does he offer to justify communist revolution? Mao describes 'the working class' as 'most far-sighted, most selfless, and most thoroughly revolutionary.' How does this framing explain the logic behind the Great Leap Forward's economic policies, including the authority the party claimed over agricultural and industrial production? How might a peasant in Henan Province in 1959, during the famine caused by the Great Leap Forward's requisition policies, read this 1949 text differently from how Mao intended it to be read? What does the gap between the text's promises and the famine's reality reveal about KC-6.3.I.A.ii?",
+          "prompt": "Peng starts with praise and only then comes to the problem. Find one sentence of each kind. Why might he write in that order to this reader? Peng says that \"everyone thought that the food problem had been solved.\" According to the letter, what did people do because they believed that? Why would that be dangerous? Mao had this private letter copied for the other leaders, attacked it, and Peng lost his post. Peng himself wrote that it was \"very hard for us to get to know the real situation.\" Explain why it would become even harder after July 1959.",
           "skill": "",
           "skills": [],
           "skillRaw": "",
@@ -16142,13 +16134,12 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "05",
           "module": "AP Skill Builder",
           "label": "Module 05, AP Skill Builder",
-          "prompt": "Using the four cases above, write a causation argument in two or three sentences: explain at least one similarity and one difference in the causes of redistribution movements across these examples, and explain at least one effect that redistribution produced, drawing on at least two specific cases.",
-          "skill": "Causation",
+          "prompt": "In three or four sentences, say one thing this source is good evidence for, and one thing it cannot prove. For each, give a reason that comes from the speaker, the listeners or the situation. Finish with: \"To be sure, I would also want to see ...\"",
+          "skill": "Sourcing",
           "skills": [
-            "Causation",
-            "Comparison"
+            "Sourcing"
           ],
-          "skillRaw": "Causation/Comparison practice",
+          "skillRaw": "Sourcing practice",
           "skillFrom": "skillBuilder.label",
           "terms": [],
           "criteria": [],

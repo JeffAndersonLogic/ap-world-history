@@ -2037,6 +2037,73 @@ function toolbox(s){
   return board('toolbox','dark',pad(head(s)+grow(`<div class="bht-tbx"><div class="bht-tbx-r hd"><b class="l">${esc((t.left||{}).name)}</b><b class="t">${esc(t.middle||'Same tools')}</b><b class="r">${esc((t.right||{}).name)}</b></div>${R.map(row).join('')}<div class="bht-tbx-n"><p class="l">${rich(N.left)}</p><div class="t"><b>${esc(N.label)}</b></div><p class="r">${rich(N.right)}</p></div>${t.cost?`<p class="bht-tbx-c">${rich(t.cost)}</p>`:''}</div>`)+foot(s.footer),'tight'));
 }
 
+/* ── round 24: a promise and what became of it (Topic 8.4, 2026-12-31) ───────
+   Six shapes for a story about land, grain and numbers. Gold is what was said
+   or promised, green is what was really there, and red is what was taken away.
+   A word or a pattern always says it too, so color is never the only cue. */
+
+/* Good for, bad for: one source on paper, who made it and for whom, and then
+   what it can and cannot prove. For teaching that a false source is still
+   evidence of something. Leave either list empty and the slide asks for it. */
+function goodFor(s){
+  const t=s.template||{},A=arr(t.about).slice(0,3);
+  const list=(x,c)=>{const o=x||{},it=arr(o.items).slice(0,3);return `<div class="bht-gf-c ${c}"><b><i>${c==='y'?'&#10003;':'&#10007;'}</i>${esc(o.label)}</b>${it.length?`<ul>${it.map(q=>`<li>${rich(q)}</li>`).join('')}</ul>`:`<p class="ask">${rich(o.prompt||'What do you think?')}</p>`}</div>`;};
+  return board('good-for','dark',pad(head(s)+grow(`<div class="bht-gf"><div class="bht-gf-s"><q>${rich(t.quote)}</q><cite>${esc(t.source)}</cite>${t.gloss?`<p>${rich(t.gloss)}</p>`:''}</div><div class="bht-gf-r"><div class="bht-gf-a">${A.map(x=>`<div><span>${esc(x.label)}</span><p>${rich(x.text)}</p></div>`).join('')}</div><div class="bht-gf-v">${list(t.good,'y')}${list(t.poor,'n')}</div></div></div>`)+foot(s.footer),'tight'));
+}
+
+/* One field: the same piece of land drawn up to three times. Only the owner
+   changes, so the drawing stays still while the words under it move. */
+function oneField(s){
+  const t=s.template||{},O=arr(t.owners).slice(0,3),L=arr(t.links);
+  const furrow=k=>{let r='';for(let i=0;i<9;i++)r+=`<path d="M${20+i*30} 116L${84+i*14} 62"></path>`;
+    const mark=k==='many'?'<g class="hs"><path d="M96 58h108v-22l-54-18-54 18z"></path><rect x="140" y="38" width="20" height="20"></rect></g>'
+      :k==='house'?'<g class="hs"><path d="M126 58h48v-20l-24-16-24 16z"></path><rect x="143" y="44" width="13" height="14"></rect></g>'
+      :'<g class="hs"><path d="M102 58h96V30h-96zM92 30h116l-22-15h-72z"></path><rect x="140" y="38" width="20" height="20"></rect></g>';
+    return `<svg viewBox="0 0 300 122" aria-hidden="true"><path class="gd" d="M4 118L76 58h148l72 60z"></path><g class="fw">${r}</g>${mark}</svg>`;};
+  const col=(o,i)=>`<div class="bht-of-c n${i}"><span class="yr">${esc(o.when)}</span>${furrow(o.art)}<b>${esc(o.owner)}</b><dl>${arr(o.rows).slice(0,3).map(r=>`<dt>${esc(r.label)}</dt><dd>${rich(r.text)}</dd>`).join('')}</dl></div>`;
+  let out='';O.forEach((o,i)=>{if(i)out+=`<div class="bht-of-l"><i></i><p>${rich(L[i-1])}</p></div>`;out+=col(o,i);});
+  return board('one-field','dark',pad(head(s)+grow(`<div class="bht-of k${O.length}">${out}</div>`)+foot(s.footer),'tight'));
+}
+
+/* Number ladder: a figure climbs one office at a time and gets bigger at each
+   desk, and an order based on it comes back down to people who never had it.
+   Say on the slide when the figures are invented to show the pattern. */
+function numberLadder(s){
+  const t=s.template||{},R=arr(t.rungs).slice(0,4),D=t.down||{};
+  const n=R.length,mx=Math.max(1,...R.map(r=>num(r.size,1)));
+  const rows=R.map((r,i)=>`<div class="bht-nl-r" style="margin-left:calc(${i*34}*var(--u))"><span class="of">${esc(r.office)}</span><div class="br"><i style="width:calc(${Math.max(16,num(r.size,1)/mx*300).toFixed(0)}*var(--u))"></i><b>${esc(r.figure)}</b></div>${r.said?`<em>${rich(r.said)}</em>`:''}</div>`).reverse().join('');
+  return board('number-ladder','dark',pad(head(s)+grow(`<div class="bht-nl"><div class="bht-nl-u"><span class="hd">${esc(t.upLabel||'The number goes up')}</span>${rows}${t.note?`<small>${esc(t.note)}</small>`:''}</div><div class="bht-nl-d"><span class="hd">${esc(t.downLabel||'The order comes down')}</span><div class="ar" aria-hidden="true"></div><p class="od">${rich(D.order)}</p><p class="rs">${rich(D.result)}</p></div></div>`)+foot(s.footer),'tight'));
+}
+
+/* Claimed and grown: one row a year. The dashed outline is what was claimed or
+   expected, the solid bar is what was really there, and the hatched part is
+   what was taken from it. All on one scale that starts at zero. */
+function claimedGrown(s){
+  const t=s.template||{},Y=arr(t.years).slice(0,5),mx=Math.max(1,num(t.max,550));
+  const w=v=>(Math.max(0,num(v,0))/mx*100).toFixed(2)+'%';
+  const row=y=>`<div class="bht-cg-r"><b>${esc(y.year)}</b><div class="tk">${y.claimed?`<i class="cl" style="width:${w(y.claimed)}"><span>${esc(y.claimedLabel||y.claimed)}</span></i>`:''}<i class="gr" style="width:${w(y.grown)}"></i><i class="tn" style="width:${w(y.taken)}"><span>${esc(y.taken)}</span></i><em style="left:${w(y.grown)}">${esc(y.grown)}</em></div></div>`;
+  const K=t.key||{};
+  return board('claimed-grown','dark',pad(head(s)+grow(`<div class="bht-cg"><div class="bht-cg-k"><span class="cl">${esc(K.claimed||'Expected')}</span><span class="gr">${esc(K.grown||'Really grown')}</span><span class="tn">${esc(K.taken||'Taken by the state')}</span><u>${esc(t.unit)}</u></div>${Y.map(row).join('')}<div class="bht-cg-n"><p>${rich(t.note)}</p>${t.source?`<small>${esc(t.source)}</small>`:''}</div></div>`)+foot(s.footer),'tight'));
+}
+
+/* Land file: one or two places on one slide, each asked the same three
+   questions. Use it again for each place, so only the answers change. */
+function landFile(s){
+  const t=s.template||{},F=arr(t.files).slice(0,2),q=arr(t.questions);
+  const Q=[q[0]||'What was the problem?',q[1]||'Who decided?',q[2]||'What came of it?'];
+  const file=f=>`<div class="bht-lf-f"><div class="hd"><div class="pc">${pic(f.visual,{})}${tag(f.visual,'br')}</div><div class="nm"><span>${esc(f.when)}</span><b>${esc(f.place)}</b><em class="${f.communist?'c':'n'}">${esc(f.mark)}</em></div></div>${[f.problem,f.decided,f.result].map((x,i)=>`<div class="rw r${i}"><span>${esc(Q[i])}</span><p>${rich(x)}</p></div>`).join('')}</div>`;
+  return board('land-file','dark',pad(head(s)+grow(`<div class="bht-lf k${F.length}">${F.map(file).join('')}</div>`)+foot(s.footer),'tight'));
+}
+
+/* Land question: a retelling slide. One question on top, one place's whole
+   chain under it, and then up to five other places with who decided and what
+   came of it. Color is backed by a word in each card. */
+function landQuestion(s){
+  const t=s.template||{},M=t.main||{},P=arr(t.places).slice(0,5);
+  const steps=arr(M.steps).slice(0,5).map((x,i)=>`${i?'<i class="ar" aria-hidden="true"></i>':''}<div class="st t${esc(x.tone||'g')}"><b>${esc(x.name)}</b><p>${rich(x.text)}</p></div>`).join('');
+  return board('land-question','dark',pad(head(s)+grow(`<div class="bht-lq"><div class="bht-lq-m"><span class="wh">${esc(M.name)}</span><div class="ch">${steps}</div></div><div class="bht-lq-b">${esc(t.otherLabel||'And not only there')}</div><div class="bht-lq-p">${P.map(p=>`<div class="${p.communist?'c':'n'}"><b>${esc(p.name)}</b><span>${rich(p.who)}</span><p>${rich(p.result)}</p></div>`).join('')}</div></div>`)+foot(s.footer),'tight'));
+}
+
 const KINDS={
   'focus-lens':focusLens,'causal-fork':causalFork,'convergence':convergence,
   'perspective-bands':perspectiveBands,'scale-ladder':scaleLadder,
@@ -2101,7 +2168,9 @@ const KINDS={
   /* round 20 */
   'no-mans-land':noMansLand,'state-levers':stateLevers,'evidence-xray':evidenceXray,
   'asked-promised':askedPromised,'rewired':rewired,
-  /* round 23, round 22, then round 21 */
+  /* round 24, round 23, round 22, then round 21 */
+  'good-for':goodFor,'one-field':oneField,'number-ladder':numberLadder,
+  'claimed-grown':claimedGrown,'land-file':landFile,'land-question':landQuestion,
   'standoff':standoff,'two-exits':twoExits,'stockpiles':stockpiles,
   'supply-lines':supplyLines,'toolbox':toolbox,
   'rival-offers':rivalOffers,'mirror-moves':mirrorMoves,'two-captions':twoCaptions,
@@ -4233,6 +4302,128 @@ a.bht-lp-mod:hover,a.bht-lp-mod:focus-visible{background:rgba(201,164,106,.16);o
 .bht-mg-row p.why{font-size:16u;color:#d8ccb8;font-style:italic}
 .bht-mg-row p.why b{font-style:normal}
 .bht-mg.steps .st:not(.on) .ans{visibility:hidden}
+/* round 24: a promise and what became of it */
+.bht-good-for .bht-h,.bht-one-field .bht-h,.bht-number-ladder .bht-h,.bht-claimed-grown .bht-h,.bht-land-file .bht-h,.bht-land-question .bht-h{font-size:34u;max-width:none}
+.bht-gf{display:grid;grid-template-columns:430u minmax(0,1fr);gap:30u;align-items:stretch}
+.bht-gf-s{background:#f3ead8;border-radius:6u;padding:26u 28u 22u;transform:rotate(-.8deg);box-shadow:0 10u 30u rgba(0,0,0,.45);display:flex;flex-direction:column;gap:14u}
+.bht-gf-s q{quotes:none;font:700 28u/1.42 'Libre Baskerville',Georgia,serif;color:#1f1a14}
+.bht-gf-s q b{color:#8d2412}
+.bht-gf-s cite{font:700 15u/1.35 'Montserrat',Helvetica,sans-serif;font-style:normal;color:#6b3e1f;border-top:2u solid #6b3e1f;padding-top:9u}
+.bht-gf-s p{margin-top:auto;font-size:18.5u;line-height:1.4;color:#3a2f22}
+.bht-gf-s p b{color:#1f1a14}
+.bht-gf-r{display:flex;flex-direction:column;gap:16u}
+.bht-gf-a{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14u}
+.bht-gf-a div{border-top:4u solid #c9a46a;padding-top:9u}
+.bht-gf-a span{font:800 13.5u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#c9a46a}
+.bht-gf-a p{margin-top:4u;font-size:19u;line-height:1.36;color:#fffdf7}
+.bht-gf-v{display:grid;grid-template-columns:1fr 1fr;gap:16u;flex:1 1 auto}
+.bht-gf-c{background:#22331f;border-radius:8u;padding:16u 20u 18u;border-top:6u solid #b4ceac}
+.bht-gf-c.n{background:#2b1a17;border-top-color:#f29c86}
+.bht-gf-c>b{display:flex;align-items:center;gap:10u;font:800 19u/1.25 'Montserrat',Helvetica,sans-serif;color:#fffdf7}
+.bht-gf-c>b i{font-style:normal;font-size:26u;line-height:1;color:#b4ceac}.bht-gf-c.n>b i{color:#f29c86}
+.bht-gf-c ul{list-style:none;margin:11u 0 0;padding:0;display:flex;flex-direction:column;gap:11u}
+.bht-gf-c li{font-size:21u;line-height:1.4;color:#f0e7d8}
+.bht-gf-c .ask{margin-top:12u;font:italic 22u/1.4 'Libre Baskerville',Georgia,serif;color:#fffdf7}
+
+.bht-of{display:grid;grid-template-columns:minmax(0,1fr) 136u minmax(0,1fr) 136u minmax(0,1fr);align-items:start}
+.bht-of.k2{grid-template-columns:minmax(0,1fr) 150u minmax(0,1fr)}
+.bht-of-c{display:flex;flex-direction:column}
+.bht-of-c .yr{font:800 15u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.08em;color:#c9a46a;text-align:center}
+.bht-of-c svg{display:block;width:100%;height:auto;margin-top:6u}
+.bht-of-c .gd{fill:#6d5a2e}.bht-of-c .fw path{fill:none;stroke:#d9c179;stroke-width:4}
+.bht-of-c .hs{fill:#f3ead8}.bht-of-c .hs rect{fill:#3a2f22}
+.bht-of-c.n2 .hs{fill:#f29c86}.bht-of-c.n1 .hs{fill:#b4ceac}
+.bht-of-c>b{margin-top:10u;text-align:center;font:800 26u/1.15 'Cinzel',Georgia,serif;color:#fffdf7}
+.bht-of-c dl{margin:12u 0 0;background:#1b2024;border-radius:8u;border-top:5u solid #f3ead8;padding:13u 18u 15u}
+.bht-of-c.n1 dl{border-top-color:#b4ceac}.bht-of-c.n2 dl{border-top-color:#f29c86}
+.bht-of-c dt{font:800 13u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#c9a46a}
+.bht-of-c dd{margin:3u 0 11u;font-size:18u;line-height:1.36;color:#f0e7d8}.bht-of-c dd:last-child{margin-bottom:0}
+.bht-of-l{padding:74u 12u 0;text-align:center}
+.bht-of-l i{display:block;position:relative;border-top:5u solid #c9a46a;margin-right:14u}
+.bht-of-l i:after{content:'';position:absolute;right:-15u;top:-12.5u;border:10u solid transparent;border-left:15u solid #c9a46a;border-right:0}
+.bht-of-l p{margin-top:16u;font:700 15.5u/1.34 'Montserrat',Helvetica,sans-serif;color:#fffdf7}
+
+.bht-nl{display:grid;grid-template-columns:minmax(0,1fr) 360u;gap:34u;align-items:stretch}
+.bht-nl .hd{display:block;font:800 15u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#c9a46a}
+.bht-nl-u{display:flex;flex-direction:column;gap:12u}
+.bht-nl-r{display:grid;grid-template-columns:128u minmax(0,1fr);gap:4u 14u;align-items:center}
+.bht-nl-r .of{font:800 19u/1.2 'Montserrat',Helvetica,sans-serif;color:#fffdf7;text-align:right}
+.bht-nl-r .br{display:flex;align-items:center;gap:14u}
+.bht-nl-r .br i{flex:none;height:36u;background:repeating-linear-gradient(90deg,#c9a46a 0 12u,#b38c50 12u 24u);border-radius:3u}
+.bht-nl-r .br b{flex:none;font:800 28u/1 'Cinzel',Georgia,serif;color:#fffdf7}
+.bht-nl-r em{grid-column:2;font:italic 18u/1.34 'Libre Baskerville',Georgia,serif;color:#e6c78f}
+.bht-nl small{margin-top:auto;font:600 14u/1.35 'Montserrat',Helvetica,sans-serif;color:#c9c1b2}
+.bht-nl-d{display:flex;flex-direction:column;gap:12u;position:relative}
+.bht-nl-d .ar{height:44u;width:44u;margin:0 auto;background:#f29c86;clip-path:polygon(32% 0,68% 0,68% 52%,100% 52%,50% 100%,0 52%,32% 52%)}
+.bht-nl-d .od{background:#2b1a17;border-left:7u solid #f29c86;padding:16u 20u;font-size:20u;line-height:1.4;color:#fffdf7}
+.bht-nl-d .rs{background:#f3ead8;border-radius:6u;padding:18u 20u;font:700 20u/1.42 'Libre Baskerville',Georgia,serif;color:#1f1a14}
+.bht-nl-d .rs b{color:#8d2412}
+
+.bht-cg{display:flex;flex-direction:column;gap:13u}
+.bht-cg-k{display:flex;gap:28u;align-items:center;font:700 16u/1.25 'Montserrat',Helvetica,sans-serif;color:#fffdf7}
+.bht-cg-k span:before{content:'';display:inline-block;width:30u;height:18u;margin-right:9u;vertical-align:-3u;box-sizing:border-box}
+.bht-cg-k .cl:before{border:3u dashed #e6c78f}.bht-cg-k .gr:before{background:#7fa676}
+.bht-cg-k .tn:before{background:repeating-linear-gradient(45deg,#f29c86 0 5u,#8d2412 5u 10u)}
+.bht-cg-k u{margin-left:auto;text-decoration:none;color:#c9c1b2}
+.bht-cg-r{display:grid;grid-template-columns:78u minmax(0,1fr);gap:14u;align-items:center}
+.bht-cg-r>b{font:800 25u/1 'Cinzel',Georgia,serif;color:#fffdf7;text-align:right}
+.bht-cg-r .tk{position:relative;height:56u;border-left:3u solid #c9c1b2}
+.bht-cg-r .tk i{position:absolute;left:0;top:7u;height:42u;font-style:normal;box-sizing:border-box}
+.bht-cg-r .cl{border:3u dashed #e6c78f;border-left:0;display:flex;align-items:center;justify-content:flex-end}
+.bht-cg-r .cl span{padding-right:16u;font:800 19u/1.2 'Montserrat',Helvetica,sans-serif;color:#e6c78f}
+.bht-cg-r .gr{background:#7fa676}
+.bht-cg-r .tn{background:repeating-linear-gradient(45deg,#f29c86 0 5u,#8d2412 5u 10u);display:grid;place-items:center}
+.bht-cg-r .tn span{background:#1f1a14;color:#fffdf7;font:800 18u/1 'Montserrat',Helvetica,sans-serif;padding:4u 7u;border-radius:3u}
+.bht-cg-r em{position:absolute;top:0;height:56u;display:flex;align-items:center;padding-left:11u;font:800 21u/1 'Montserrat',Helvetica,sans-serif;font-style:normal;color:#cfe3c8}
+.bht-cg-n{display:flex;justify-content:space-between;align-items:baseline;gap:28u;margin-top:3u}
+.bht-cg-n p{font-size:20u;line-height:1.4;color:#f0e7d8}
+.bht-cg-n small{flex:none;max-width:330u;text-align:right;font:600 13u/1.35 'Montserrat',Helvetica,sans-serif;color:#b9b0a0}
+
+.bht-lf{display:grid;grid-template-columns:1fr 1fr;gap:26u}
+.bht-lf.k1{grid-template-columns:minmax(0,1fr);max-width:900u;margin:0 auto;width:100%}
+.bht-lf-f{display:flex;flex-direction:column;background:#1b2024;border-radius:10u;overflow:hidden}
+.bht-lf-f .hd{display:grid;grid-template-columns:56% minmax(0,1fr);height:178u}
+.bht-lf.k1{max-width:1060u}
+.bht-lf.k1 .bht-lf-f{display:grid;grid-template-columns:262u minmax(0,1fr)}
+.bht-lf.k1 .bht-lf-f .hd{display:contents}
+.bht-lf.k1 .bht-lf-f .pc{grid-column:1;grid-row:1/span 4}
+.bht-lf.k1 .bht-lf-f .nm{padding:18u}
+.bht-lf.k1 .bht-lf-f .nm,.bht-lf.k1 .bht-lf-f .rw{grid-column:2}
+.bht-lf-f .pc{position:relative;overflow:hidden;background:#101213}
+.bht-lf-f .nm{display:flex;flex-direction:column;justify-content:center;gap:7u;padding:0 18u}
+.bht-lf-f .nm span{font:800 15u/1.25 'Montserrat',Helvetica,sans-serif;color:#c9a46a}
+.bht-lf-f .nm b{font:800 29u/1.1 'Cinzel',Georgia,serif;color:#fffdf7}
+.bht-lf-f .nm em{align-self:flex-start;font:800 14u/1.25 'Montserrat',Helvetica,sans-serif;font-style:normal;padding:5u 10u;border-radius:4u}
+.bht-lf-f .nm em.c{background:#f29c86;color:#1f1a14}
+.bht-lf-f .nm em.n{border:2u dashed #b4ceac;color:#cfe3c8}
+.bht-lf-f .rw{padding:11u 20u 12u;border-top:1.5u solid #3d4447}
+.bht-lf-f .rw span{font:800 13u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.09em;text-transform:uppercase;color:#c9a46a}
+.bht-lf-f .rw p{margin-top:3u;font-size:18.5u;line-height:1.37;color:#f0e7d8}
+.bht-lf-f .rw.r2{background:#262019}
+
+.bht-lq{display:flex;flex-direction:column;gap:18u}
+.bht-lq-m .wh{display:block;font:800 22u/1.2 'Cinzel',Georgia,serif;color:#fffdf7;margin-bottom:8u}
+.bht-lq-m .ch{display:flex;align-items:stretch}
+.bht-lq-m .st{flex:1 1 0;min-width:0;background:#3a2f1c;border-top:7u solid #c9a46a;border-radius:6u;padding:12u 15u 14u}
+.bht-lq-m .st.tgreen{background:#22331f;border-top-color:#b4ceac}
+.bht-lq-m .st.tred{background:#2b1a17;border-top-color:#f29c86}
+.bht-lq-m .st.tblack{background:#f3ead8;border-top-color:#8d2412}
+.bht-lq-m .st b{font:800 22u/1.2 'Montserrat',Helvetica,sans-serif;color:#fffdf7}
+.bht-lq-m .st p{margin-top:6u;font-size:19u;line-height:1.38;color:#f0e7d8}
+.bht-lq-m .st p b{font:inherit;font-weight:700}
+.bht-lq-m .st.tblack b,.bht-lq-m .st.tblack p{color:#1f1a14}
+.bht-lq-m .ar{flex:none;align-self:center;border:11u solid transparent;border-left:16u solid #c9a46a;border-right:0;margin:0 7u}
+.bht-lq-b{display:flex;align-items:center;gap:16u;font:800 16u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#c9a46a}
+.bht-lq-b:after{content:'';flex:1 1 auto;border-top:2u solid #6b5632}
+.bht-lq-p{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12u}
+.bht-lq-p>div{background:#1b2024;border-radius:6u;border-top:6u solid #f29c86;padding:11u 14u 13u}
+.bht-lq-p>div.n{border-top-style:dashed;border-top-color:#b4ceac}
+.bht-lq-p b{display:block;font:800 20u/1.2 'Cinzel',Georgia,serif;color:#fffdf7}
+.bht-lq-p span{display:block;margin-top:4u;font:800 15u/1.28 'Montserrat',Helvetica,sans-serif;color:#f4ab98}
+.bht-lq-p .n span{color:#cfe3c8}
+.bht-lq-p span b,.bht-lq-p p b{display:inline;font:inherit;font-weight:700;color:inherit}
+.bht-lq-p p{margin-top:6u;font-size:18u;line-height:1.36;color:#f0e7d8}
+
 /* round 23: a comparison of two powers */
 .bht-standoff .bht-h,.bht-two-exits .bht-h,.bht-stockpiles .bht-h,.bht-supply-lines .bht-h,.bht-toolbox .bht-h{font-size:34u;max-width:none}
 .bht-sdf{display:grid;grid-template-columns:minmax(0,1fr) 330u minmax(0,1fr);gap:0;align-items:start}

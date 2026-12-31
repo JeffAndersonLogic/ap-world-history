@@ -1993,6 +1993,34 @@ module.exports = [
     note: 'BeHistorical instructional map, drawn from modern outlines, not the borders of 1960. The line between the two German states is simplified. Overseas lands ruled by NATO members are not shaded.'
   },
   {
+    id: 'topic-8-4',
+    code: 'Topic 8.4',
+    title: 'Who Gets the Land?',
+    subtitle: 'China, and five other places where a government shared out land, 1950 to 1975',
+    outlines: 'countries',
+    highlights: [
+      { zone: [93, 36.5, 14, 4], countries: ['China'], label: 'CHINA', tone: 'plum' },
+      { zone: [105, 20, 3, 3], countries: ['Vietnam'], within: [[101, 17], [109, 17], [109, 24], [101, 24]], label: '', tone: 'plum' },
+      { zone: [40, 9, 4, 4], countries: ['Ethiopia'], label: '', tone: 'plum' },
+      { zone: [76.5, 10, 1, 2], countries: ['India'], within: [[74.8, 12.9], [75.9, 12.0], [77.0, 10.9], [77.4, 9.6], [77.2, 8.2], [75.5, 8.2], [74.4, 12.5]], label: '', tone: 'plum' },
+      { zone: [53, 32, 5, 5], countries: ['Iran', 'Guatemala'], label: '', tone: 'sage' }
+    ],
+    points: [
+      { at: [116.4, 39.9], label: 'Beijing', note: "People's Republic, 1949", side: 'right' },
+      { at: [115, 31.2], label: 'Macheng', note: 'the false harvest, 1958', side: 'right' },
+      { at: [105.6, 18.6], label: 'Vietnam', note: 'the north, from 1953', side: 'right', labelAt: [111.5, 15], dot: 0 },
+      { at: [38.7, 9], label: 'Ethiopia', note: 'land law, 1975', side: 'left' },
+      { at: [76.2, 9.9], label: 'Kerala, India', note: 'elected 1957, reform 1970', side: 'left', labelAt: [84, 0], dot: 0 },
+      { at: [51.4, 35.7], label: 'Iran', note: 'from 1962', side: 'left' },
+      { at: [-91.2, 14.4], label: 'Guatemala', note: '1952 to 1954', side: 'left', labelAt: [-100, 5], dot: 0 }
+    ],
+    legend: [
+      { kind: 'area', tone: 'plum', text: 'Shared out by communists, or by soldiers who became communists' },
+      { kind: 'area', tone: 'sage', text: 'Shared out by a king or an elected president' }
+    ],
+    note: 'BeHistorical instructional map, drawn from modern outlines, not the borders of the time. Ethiopia then included Eritrea, which is not shaded. Kerala is one state of India, and its shape here is simplified. Other countries shared out land too.'
+  },
+  {
     id: 'topic-8-5',
     code: 'Topic 8.5',
     title: 'Decolonization, 1945-1975',
