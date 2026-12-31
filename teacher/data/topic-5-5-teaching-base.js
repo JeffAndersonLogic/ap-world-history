@@ -104,7 +104,7 @@ window.BEHISTORICAL_TEACHING = {
         { name: 'Steam and coal', points: [
           'First useful steam engines were pumps: Newcomen, 1712, a coal mine',
           'Watt, 1765: a separate chamber; less than a third of the coal',
-          '1780s, Boulton and Watt: engines turn wheels; mills move into towns',
+          '1780s, Boulton and Watt: engines turn wheels; mills can move into towns',
           'Engines drained deeper mines; more coal fed more engines',
           'Britain\'s coal: about 65 million tons (1854), about 225 million (1900)',
           'By about 1900, coal about half the world\'s energy, about equal to biomass',
@@ -382,7 +382,7 @@ window.BEHISTORICAL_TEACHING = {
           { label: '1712', text: 'Newcomen\'s engine **pumps water** out of a coal mine. It burns a lot of coal.' },
           { label: '1765', text: 'Watt cools the steam in a **separate chamber**, so the cylinder stays hot.' },
           { label: 'Result', text: 'Watt\'s engines use **less than a third** of the coal.' },
-          { label: '1780s', key: true, text: 'Boulton and Watt engines **turn wheels**: mills move into towns.' }
+          { label: '1780s', key: true, text: 'Boulton and Watt engines **turn wheels**: mills can move into towns.' }
         ]
       },
       notes: {
@@ -626,7 +626,7 @@ window.BEHISTORICAL_TEACHING = {
           '1830: the Liverpool and Manchester Railway, opened 15 September 1830, "the world\'s first inter-city railway" (Science and Industry Museum, Manchester), with steam locomotives. Not the first railway with steam locomotives: the Stockton and Darlington had used them since 1825, and Trevithick\'s ran in 1804. Do not call Stephenson\'s Rocket "the first locomotive."',
           '1853: Bori Bunder (Bombay) to Thane, 16 April 1853, 34 km, with three locomotives. India had railways built under British rule; who paid and who gained is Unit 6\'s question.',
           '1869: the Central Pacific and Union Pacific met at Promontory Summit, Utah, on 10 May 1869, "completing the nation\'s first transcontinental railroad" (National Park Service). Thousands of Chinese workers built much of the Central Pacific; their story is Unit 6 (migration and labor).',
-          '1891 to 1904: the Trans-Siberian, begun in 1891; its through route was finished on 21 July 1904, running across Manchuria; the all-Russian Amur line came in 1916 (History Today). How the Russian state paid for industry is Topic 5.6.',
+          '1891 to 1904: the Trans-Siberian, begun in 1891; its through route was finished on 21 July 1904, running across Manchuria; the all-Russian Amur line came in 1916 (History Today). Topic 5.6 follows Egypt and Japan, not Russia.',
           'The footer: Mitchell\'s figures, as reprinted in the Fordham Modern History Sourcebook (from The Spread of the Industrial Revolution, Table 6): Russia 27 km (1840) to 53,234 km (1900); Germany 469 to 51,678.'
         ],
         ask: 'What could a wheat farmer in the middle of a continent do after the railroad came that he could not do before?',
@@ -828,7 +828,7 @@ window.BEHISTORICAL_TEACHING = {
           'Early finishers, optional: the Skill Builder (Module 05) practices the CED\'s suggested skill, 1.B Developments and Processes. It models the frame on an everyday example and asks students to explain two technologies step by step: one that unlocked energy or was a new method, and one that reached the interior. Circulate for the "which made it possible to": a real effect, not a second name or date. Ask "Read me your which made it possible to step," and listen for a change in what people could make or where they could reach, not another invention. If a student needs the frame, give it aloud (slide 11): "Before, ___. Then ___ ___, which made it possible to ___. As a result, ___." (the problem, the new technology and what it did, what it made possible, what followed). It is a frame, not a model answer; do not write a finished history answer on the board.',
           'Checkpoint 1 (Module 06), with no coach, is the diagnostic. It assesses Target 1: how a machine unlocked fossil-fuel energy, and how one method of the second industrial revolution changed what could be made. Give feedback in the room. Ask which machine they explained and what it made possible; listen for a machine, a fuel, a new method, and what each made possible.',
           'Checkpoint 2 (Module 10) asks students to choose one of railroads, steamships or the telegraph: explain what it did that older ways could not, how it reached an interior region, and how that led to more trade or more migration, with a number; then name the other effect, and connect railroads or steamships back to coal, steam or steel. It assesses Target 2 (KC-5.1.IV) and the learning objective, as a chain of causes, and declares Causation: draft, Socrates, revise. If it is not finished in class, it is homework. Ask where in the answer the cause is and where the effect is; listen for the technology and its power as the cause, trade or migration as the effect, with the link between them explained.',
-          'A strong Checkpoint 2 answer: before steam, heavy goods moved cheaply only by water, and news moved as fast as a ship; railroads, built of iron and later steel and pulled by coal-burning steam engines, reached the interiors of continents, like the line across the United States finished in 1869; steamships crossed the Atlantic in under two weeks, where emigrants from Norway had taken about 53 days under sail; the telegraph sent news in minutes; so farmers in the middle of North America could sell wheat in Britain, and the price gap between Chicago and Liverpool fell from 57.6 percent in 1870 to 15.6 percent in 1913; cheaper, faster journeys also helped about 55 million Europeans move to the Americas and Australia between 1850 and 1914.',
+          'A strong Checkpoint 2 answer is kept in the private AndersonLogic-OS repository, 04_PRODUCTS/BeHistorical/Assessments/Unit-5-Checkpoint-2-Teacher-Answers.md, because everything in this repository is public.',
           'Early finishers: the Evidence Lab (Module 07, optional when the deck was built, now the early-finisher option), or the Primary Source (Jevons on coal, 1865) as an extension. The Evidence Lab cards pair real objects (an engraving of a Newcomen engine, a diagram of a Bessemer converter, an oil rig, the Great Eastern with the Atlantic cable, the 1868 Across the Continent print) with scholars\' figures on energy and migration. Students choose at least two cards and say what kind of source each is (an engraving for a book, a print made to sell, a photograph, a newspaper picture), which link in the chain it shows, and one thing it cannot tell them: how common the thing was, since one engine, one rig or one ship is a case, not a measure of how much changed.'
         ],
         ask: 'Where in your answer is the cause, and where is the effect?',

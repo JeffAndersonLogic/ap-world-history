@@ -196,15 +196,13 @@ on Day 3.
 ## 4. The spine
 
 **New machines and new money built each other. Coal, steam and steel let factories make far more and
-carried goods, people and news into the interiors of continents; those costly machines and that
-global trade needed new rules and new money, so free trade, limited liability, stock markets and
-banks let big businesses cross borders; and goods became cheaper and more varied, for some.**
+carried goods, people and news into the interiors of continents. Railways sold shares to pay their costs; limited liability, stock markets and banks helped big businesses cross borders. Britain moved to free trade, for its own reasons. Goods became cheaper and more varied, for some.**
 
 Shorter for the wall: **More power. Longer reach. New rules, new money. Cheaper goods, for some.**
 
 Each phrase is a Key Concept: "coal, steam ... make far more" is KC-5.1.I.B and KC-5.1.I.E; "carried
 ... into the interiors of continents" is KC-5.1.IV; "free trade" is KC-5.1.III.A; "limited liability,
-stock markets and banks let big businesses cross borders" is KC-5.1.III.B; "cheaper and more varied,
+stock markets and banks helped big businesses cross borders" is KC-5.1.III.B; "cheaper and more varied,
 for some" is KC-5.1. "Built each other" is the causal claim the lesson defends: the technology made
 global trade and costly firms; the finance paid for the technology.
 
@@ -219,7 +217,7 @@ Evidence inherited from the 5.5 and 5.7 stories keeps their wording and their le
 | Britain's coal, 65 million tons (1854) to 225 million (1900); half the world's energy by about 1900 | KC-5.1.I.B | The amount: the fossil fuels revolution. |
 | Drake 1859; Otto 1876; Benz 1886; 8,000 US cars in 1900 | KC-5.1.I.B | Oil and the second engine, and when. |
 | Bessemer 1856; Perkin 1856 and BASF 1865; Pearl Street 1882; interchangeable parts | KC-5.1.I.E | Four new methods. |
-| Russia's railways; 1869; steamship two weeks against 53 days; Atlantic cable 1866; Bombay 1870; Hong Kong 1871 | KC-5.1.IV | Reach into interiors; news across oceans. |
+| Russia's railways; 1869; steamship two weeks against 53 days; telegraph across the US 1861; Atlantic cable 1866; Bombay 1870; Hong Kong 1871 | KC-5.1.IV | Reach into interiors; news across oceans. |
 | Wheat gap 57.6 to 15.6 percent; 55 million Europeans | KC-5.1.IV | More trade, more migration. |
 | Mercantilism (4.5); Smith 1776 in his own words | KC-5.1.III.A | The before, and the idea. |
 | Corn Laws repealed 1846; tariffs on factory goods ended by 1860; 1860s treaties | KC-5.1.III.A | The change, "partly" from Smith. |

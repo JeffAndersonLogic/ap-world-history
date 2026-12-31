@@ -146,7 +146,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "label": "1780s",
             "key": true,
-            "text": "Boulton and Watt engines **turn wheels**: mills move into towns."
+            "text": "Boulton and Watt engines **turn wheels**: mills can move into towns."
           }
         ],
         "visual": {

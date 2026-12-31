@@ -84,7 +84,7 @@ module.exports = {
         }
       ],
       useThis: {
-        tool: `Start with the cause. <em>Before you describe what a government built, say what it was afraid of.</em>`,
+        tool: `Start with the cause. <em>Before you describe what a government built, say what stronger power or rival it faced.</em>`,
         limit: `"A small number" is the College Board's phrase: state-built industry was the exception, not how industry usually began.`,
         comparison: `Against Topics 5.3 and 5.4: there, private owners built the first factories; here, governments did.`
       },
@@ -214,7 +214,7 @@ module.exports = {
       useThis: {
         tool: `Link outside pressure to inside reform. <em>Name the pressure (Perry, the unequal treaties), then one reform, then how that reform helped Japan build industry.</em>`,
         limit: `Japan did not "just copy the West": its leaders chose what to learn, and their stated aim was to strengthen imperial rule.`,
-        comparison: `Against Egypt (section 02): Egypt's strategy was one governor's project; Japan changed its whole society first.`
+        comparison: `Against Egypt (section 02): Egypt's strategy was one governor's project; Japan changed its whole society in the same years it built industry.`
       },
       terms: [
         ['Unequal treaty', 'A treaty forced on a weaker country that gives the stronger side rights it does not give back.'],
@@ -236,8 +236,8 @@ module.exports = {
         {
           heading: 'The state builds',
           blocks: [
-            { p: `The government built Japan's first railway, from Tokyo to Yokohama, which opened in <span class="num">1872</span> with British engineers. In the same year it opened the Tomioka Silk Mill, with French machines and a French engineer, Paul Brunat, to teach Japanese workers, mostly young women, to reel silk by machine, so the method could spread to other mills. It built telegraph lines, shipyards, mines, and factories for weapons and for goods such as cement, glass and cloth.` },
-            { p: `Farmers paid for much of this through the land tax. Some samurai rebelled against losing their place, and in <span class="num">1877</span> the new army of drafted commoners crushed the last great revolt.` }
+            { p: `The government built Japan's first railway, from Tokyo to Yokohama, which opened in <span class="num">1872</span>, with British engineers and money borrowed in London. In the same year it opened the Tomioka Silk Mill, with French machines and a French engineer, Paul Brunat, to teach Japanese workers, mostly young women, to reel silk by machine, so the method could spread to other mills. It built telegraph lines, shipyards, mines, and factories for weapons and for goods such as cement, glass and cloth.` },
+            { p: `Farmers paid for much of this through their taxes, and from 1873 through the new land tax. Some samurai rebelled against losing their place, and in <span class="num">1877</span> the new army of drafted commoners crushed the last great revolt.` }
           ]
         },
         {

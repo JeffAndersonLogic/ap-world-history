@@ -15,7 +15,7 @@
  * Story: docs/TOPIC-5-6-STORY-DRAFT.md, approval delegated to the independent
  * reviewer loop (Jeff's standing rule of 2026-10-12). First & 10 "Industry on
  * Purpose" is written from the same story, and this deck retells it.
- * Spine: afraid of stronger industrial powers, a few governments decided not
+ * Spine: wanting armies to match stronger powers, a few governments decided not
  * to wait for industry and built it themselves, to make their states strong.
  * Muhammad Ali's Egypt built factories for an army, and most of them closed
  * by the mid-1840s; Meiji Japan reformed itself, built railways and
@@ -60,7 +60,7 @@ window.BEHISTORICAL_TEACHING = {
     topic: '5.6',
     minutes: 90,
     title: 'Industrialization: Government’s Role from 1750 to 1900',
-    subtitle: 'Afraid of stronger industrial powers, a few governments decided not to wait for industry and built it themselves, to make their states strong. Muhammad Ali’s Egypt built factories for an army, and most of them had closed by the mid-1840s; Meiji Japan reformed itself, built railways and mills, sold them to private companies, and became a regional power.',
+    subtitle: 'Wanting armies to match stronger powers, a few governments decided not to wait for industry and built it themselves, to make their states strong. Muhammad Ali’s Egypt built factories for an army, and most of them had closed by the mid-1840s; Meiji Japan reformed itself, built railways and mills, sold them to private companies, and became a regional power.',
     essentialQuestion: 'Why did a few governments build industry themselves, and what happened when they did?',
     apFocus: 'Causation, with Making Connections 5.A (patterns)',
     endTarget: 'Students can explain the causes and effects of two states\' economic strategies from 1750 to 1900: the wish for armies to match stronger powers led Muhammad Ali\'s Egypt and Meiji Japan to build industry with state money, foreign machines and experts, paid for by farmers; Egypt\'s factories supplied an army that won wars until European pressure, missing coal and forced labor closed most of them; U.S. and European pressure led Japan to reform itself, build industry, sell it to private companies and become a regional power. They can name the pattern the two cases share and the difference in their results.'
@@ -151,7 +151,7 @@ window.BEHISTORICAL_TEACHING = {
     wrap: { title: 'Put it together', columns: ['The threat', 'The strategy', 'The result'], rows: [
       { label: 'Egypt, Muhammad Ali', cells: ['Armies like Napoleon\'s, and the sultan', 'A cotton monopoly pays for state mills that supply an army', 'Wins wars; then Europe cuts the army, coal is missing, and most mills close by the mid-1840s'] },
       { label: 'Japan, the Meiji era', cells: ['Perry\'s warships, 1853, and the unequal treaties', 'Reforms, with state railways and mills in the same years; most sold to private companies from 1880', 'Industry lasts; Japan beats China and takes Taiwan: a regional power'] },
-      { label: 'The pattern', cells: ['Fear of stronger powers', 'State money, foreign machines and experts, farmers paying', 'Japan\'s lasted, Egypt\'s mostly closed: the difference'] }
+      { label: 'The pattern', cells: ['Armies to match stronger powers', 'State money, foreign machines and experts, farmers paying', 'Japan\'s lasted, Egypt\'s mostly closed: the difference'] }
     ] },
     vocabulary: [
       { term: 'State-Sponsored Industry', def: 'Industry that a government plans, pays for and protects.' },
@@ -231,7 +231,7 @@ window.BEHISTORICAL_TEACHING = {
           'Three myths, in the outline\'s Watch for list and corrected on the retelling slide (19) if they come up: "Japan just copied the West"; "Muhammad Ali was building an Egyptian nation"; "one cause explains Egypt\'s result."'
         ],
         ask: 'What is the one sentence I want every student to leave with?',
-        listenFor: 'Afraid of stronger industrial powers, a few governments built industry themselves; Egypt\'s factories supplied an army and mostly closed; Japan reformed, built and sold its industries, and became a regional power.',
+        listenFor: 'Wanting armies to match stronger powers, a few governments built industry themselves; Egypt\'s factories supplied an army and mostly closed; Japan reformed, built and sold its industries, and became a regional power.',
         avoid: 'Avoid two lists of facts, one per country. The CED asks for causes and effects, and the skill asks for a pattern: every fact on a slide is a link in a chain, and the two chains are compared. And avoid "Britain destroyed Egypt\'s industry" as the whole answer: the evidence points to several causes.'
       }
     },
@@ -333,7 +333,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         land: [
           'Students read "Industry on Purpose" in class. The slides that follow retell it with evidence, so they are retrieval, not a first telling.',
-          'Circulate for students who write links, not lists: "Muhammad Ali feared stronger armies, so he built factories to supply his own," not "Muhammad Ali, 1805."',
+          'Circulate for students who write links, not lists: "Muhammad Ali wanted an army like Napoleon\'s, so he built factories to supply one," not "Muhammad Ali, 1805."',
           'Question 01 asks for one cause and one effect of Muhammad Ali\'s factories; question 02 traces U.S. and European pressure to a Meiji reform and on to industry or strength; question 03 names the pattern and the difference. The three answers reach Canvas through Gather All My Work.'
         ],
         ask: 'Which link in either chain surprised you most?',
@@ -357,12 +357,12 @@ window.BEHISTORICAL_TEACHING = {
         keys: [
           'Stress "a small number" of states',
           'The rule: private owners built the first factories',
-          'The cause: fear of stronger industrial powers'
+          'The cause: wanting an army to match stronger powers'
         ],
         land: [
           'KC-5.1.V.C: "a small number of states and governments promoted their own state-sponsored visions of industrialization." The words to stress are "small number." Most early industry was private; this topic is the exception.',
           'The rule comes from 5.3 and 5.4: Arkwright and his partners at Cromford; the Boston merchants who paid for the Lowell mills. Governments elsewhere helped in other ways (patents, tariffs, canals), but they did not usually own the factories.',
-          'The fear is the cause in the learning objective: "the causes and effects of economic strategies." Both of today\'s states acted because they feared stronger industrial powers.'
+          'The wish to be strong is the cause in the learning objective: "the causes and effects of economic strategies." Do not say both states acted out of the same fear: Japan answered Western warships, while Muhammad Ali wanted an army like Napoleon\'s to hold Egypt against the sultan. What they share is the wish for an army to match stronger powers.'
         ],
         ask: 'Why would a ruler rather build factories than wait for merchants to do it?',
         listenFor: 'Speed; control; the factories serve the state\'s goals (an army); no private owner had the money or the will.',
@@ -706,7 +706,7 @@ window.BEHISTORICAL_TEACHING = {
         keys: [
           'Same links, two cases: the pattern',
           'Sort before revealing',
-          'The cause: fear of stronger powers',
+          'The cause: armies to match stronger powers',
           'The goal: a strong army, a strong state'
         ],
         land: [
@@ -715,7 +715,7 @@ window.BEHISTORICAL_TEACHING = {
           'Both sides are from the reading: Egypt\'s students to Europe in the 1820s and Japan\'s Iwakura Mission are the "learn abroad" link; the cotton monopoly and the land tax are the "farmers paid" link.'
         ],
         ask: 'Which item in the middle is the cause? Which is the goal?',
-        listenFor: 'Fear of stronger powers is the cause; a strong army (a strong state) is the goal.',
+        listenFor: 'Wanting an army to match stronger powers is the cause; a strong state is the goal.',
         ap: 'Making Connections 5.A; KC-5.1.V.C.'
       }
     },
@@ -728,7 +728,7 @@ window.BEHISTORICAL_TEACHING = {
         right: { name: 'Japan' },
         rows: [
           { label: 'Status', left: 'A province of the Ottoman Empire; Europe cut its army', right: 'Never conquered or colonized, though forced into unequal treaties' },
-          { label: 'Reform', left: 'One ruler\'s project, run with drafted workers', right: 'Reform of the whole society first' },
+          { label: 'Reform', left: 'One ruler\'s project, run with drafted workers', right: 'Reform of the whole society as it built industry' },
           { label: 'Coal', left: 'Almost none: many machines turned by animals', right: 'Coal of its own' },
           { label: 'After the state', left: 'Most mills failed by the mid-1840s', right: 'Sold to private companies that kept them running' }
         ]
@@ -781,7 +781,7 @@ window.BEHISTORICAL_TEACHING = {
           '"One cause explains Egypt\'s result": historians weigh European pressure, missing coal, drafted workers and new managers, and still disagree (slide 10). Do not swing to the opposite mistake, that any answer will do: a ranking still needs a reason and evidence. Grade the reason, not the rank.'
         ],
         ask: 'Redraw it from memory. What is the pattern, and what is the difference?',
-        listenFor: 'Both states feared stronger powers and built industry to be strong; Japan\'s lasted and made it a regional power, Egypt\'s mostly closed.'
+        listenFor: 'Both states wanted armies to match stronger powers and built industry to be strong; Japan\'s lasted and made it a regional power, Egypt\'s mostly closed.'
       }
     },
     {
@@ -832,11 +832,11 @@ window.BEHISTORICAL_TEACHING = {
         ],
         land: [
           'This one slide replaces five (Checkpoint 1, the Skill Builder, Myth and Evidence, the Evidence Lab and Checkpoint 2, 2026-11-08). Modules 05, 06, 08 and 10 are all required today, from the schedule (Jeff\'s exam-writing spine of 2026-11-22: 02, 05, 06, 08 and 10 on every topic from 5.1 on; the deck predates that rule, and the Primary Source joined this launch pad on 2026-12-19, when 5.6 was first scheduled). Each button opens its module. Four modules is a full Work Time: Checkpoint 2 finishes at home if it must.',
-          'The Skill Builder (Module 05) practises the CED\'s suggested skill for 5.6, 5.A, on the topic\'s two cases. The module models the frame on the race case, then asks for the pattern across Egypt and Japan, then the difference. Circulate for students who name a shared link that is really in both cases (fear of stronger powers; state money; foreign machines and experts; farmers paying; the army as the goal), not a fact true of only one. If a student needs the frame, give it aloud (slide 16): "Both ___ and ___ ___. That is the pattern. But ___ ___, while ___ ___, because ___." Ask "What is one link that shows up in both chains?" and listen for: both bought foreign machines and hired foreign experts; both were paid for by farmers; both were driven by fear of stronger powers.',
+          'The Skill Builder (Module 05) practises the CED\'s suggested skill for 5.6, 5.A, on the topic\'s two cases. The module models the frame on the race case, then asks for the pattern across Egypt and Japan, then the difference. Circulate for students who name a shared link that is really in both cases (armies to match stronger powers; state money; foreign machines and experts; farmers paying; the army as the goal), not a fact true of only one. If a student needs the frame, give it aloud (slide 16): "Both ___ and ___ ___. That is the pattern. But ___ ___, while ___ ___, because ___." Ask "What is one link that shows up in both chains?" and listen for: both bought foreign machines and hired foreign experts; both were paid for by farmers; both wanted armies to match stronger powers.',
           'Checkpoint 1 (Module 06), with no coach, is the diagnostic. It assesses Target 1 (KC-5.1.V.C): why a government built industry itself (for example Muhammad Ali\'s Egypt), what it did, and two causes of the result, one from outside the country and one from inside. Give feedback in the room. Ask which cause from outside Egypt they used, and which from inside; listen for the 1840 and 1841 settlement or the 1838 treaty, and missing coal, drafted workers or new managers.',
           'The Primary Source (Module 08) is the Charter Oath of April 1868, the same Article 5 students read together on slide 12. Its three short answers ask for one example of Japan seeking knowledge abroad and what the Oath says that knowledge was for; one old custom or rule the Meiji government ended in the 1870s and how ending it helped build industry or a stronger state; and why the young samurai who had just taken power would make these promises in public in 1868. Listen for an answer that uses a detail from the lesson, not a restatement of the article.',
           'Checkpoint 2 (Module 10): how did outside pressure lead to Japan\'s industry and power, and what pattern does Japan share with Egypt? Students trace Japan\'s chain from Perry to regional power, with evidence for each link, including what happened to the state\'s businesses after 1880, then name one link Japan shares with Egypt and one difference in the results. It assesses Target 2 (KC-5.2.II.A) and the learning objective, and declares Causation: draft, Socrates, revise. If it is not finished in class, it is homework.',
-          'A strong Checkpoint 2 answer: Perry\'s warships of 1853 led to a treaty in 1854 that let American ships stop for supplies, and the treaties of 1858 opened ports to trade, let foreigners be tried in their own courts and took away Japan\'s control of its trade; in 1868 the Meiji leaders took power, and they reformed Japan and built industry in the same years: they abolished the domains in 1871, opened the railway from Tokyo to Yokohama and the Tomioka Silk Mill in 1872, and from 1873 brought in a land tax paid in money that helped pay for more; from 1880 the government sold most of its industries to companies such as Mitsui and Mitsubishi; in 1894 Britain agreed to end its foreign courts in Japan, and in 1895 Japan defeated China and took Taiwan. Like Egypt, Japan\'s government built industry with foreign machines and experts because it feared stronger powers; unlike Egypt, whose mills mostly closed after Europe cut its army in 1841, Japan\'s industry lasted, because it was independent, reformed its whole society, had coal and handed its industries to private companies.',
+          'A strong Checkpoint 2 answer is kept in the private AndersonLogic-OS repository, 04_PRODUCTS/BeHistorical/Assessments/Unit-5-Checkpoint-2-Teacher-Answers.md, because everything in this repository is public.',
           'Early finishers: the Evidence Lab (Module 07, optional when the deck was built, now the early-finisher option). The cards pair real objects (Couder\'s portrait of Muhammad Ali, the Japanese broadsheet of Perry\'s ship, the Iwakura Mission photograph, the 1872 Takanawa railway print, Kiyochika\'s 1895 war cartoon) with the 1841 decree\'s army clause as a text card. Students choose at least two cards and say what kind of source each is (a commissioned portrait, a broadsheet sold to the public, a posed photograph, a print made to sell, wartime propaganda), which link in which chain it shows, and one thing it cannot tell them: whether the strategy worked, because a portrait, a print or a photograph shows a moment or a message, not the result.'
         ],
         ask: 'Where in your answer is the cause, and where is the effect?',

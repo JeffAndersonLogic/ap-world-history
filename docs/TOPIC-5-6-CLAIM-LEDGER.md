@@ -465,3 +465,13 @@ factories. The "long-staple cotton from 1820" row above stands.
 An outside accuracy review supplied by Jeff was evaluated and applied. The findings that touch this topic, their
 sources and the decisions are in `docs/UNIT-5-ACCURACY-REVIEW-2026-12-26.md` (findings 1 to 3). Where an earlier row here
 disagrees, that file is the later decision.
+
+## Corrections, 2026-12-30 (topic audit)
+
+- Slide 18 still said "Reform of the whole society first" for Japan, and the deep reading said Japan "changed its whole
+  society first": the order that finding 2 of `docs/UNIT-5-ACCURACY-REVIEW-2026-12-26.md` removed. **Fixed:** "in the same years."
+- The deep reading had farmers paying "through the land tax" and named no railway loan. **Fixed** to match the First & 10.
+- "Fear of stronger powers" as the link Egypt and Japan share, rejected in pass 2 (page truth 4), survived in the deck's
+  briefing and notes, the deep reading's "Use this" line and the Skill Builder prompt. **Fixed:** "armies to match stronger
+  powers"; the Skill Builder asks for the threat each government "faced", the First & 10's own word.
+- The Charter Oath text was read again at worldjpn.net and matches word for word; only its closing paragraph is left out.

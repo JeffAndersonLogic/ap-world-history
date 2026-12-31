@@ -77,7 +77,7 @@
       { label: "Write the pattern in one sentence", text: "Use the word both. Example: \"Both friends prepared for the race the same way.\"" },
       { label: "Name the difference", text: "Say what happened next, and why it differed. Example: \"But one finished the race, while the other was hurt in the second week, because she skipped stretching.\" Use this frame: \"Both [case A] and [case B] [the shared links]. That is the pattern. But [case A] [one result], while [case B] [another], because [a reason].\"" }
     ],
-    prompt: "Now do it with Egypt under Muhammad Ali and Japan in the Meiji era. First, line up the two cases with four links each: the threat each government feared, the decision it made, its strategy, and the result. Second, write the pattern in one sentence using the word both, with two links that are really in both cases. Third, name one difference in the results and give one reason for it, with a detail from the lesson.",
+    prompt: "Now do it with Egypt under Muhammad Ali and Japan in the Meiji era. First, line up the two cases with four links each: the threat each government faced, the decision it made, its strategy, and the result. Second, write the pattern in one sentence using the word both, with two links that are really in both cases. Third, name one difference in the results and give one reason for it, with a detail from the lesson.",
     criteria: [
       "I lined up both cases with four links: threat, decision, strategy, and result.",
       "My pattern sentence uses the word both and names two links that are true of both Egypt and Japan.",

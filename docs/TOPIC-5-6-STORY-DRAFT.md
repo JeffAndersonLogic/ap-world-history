@@ -162,7 +162,8 @@ army meant guns, uniforms and ships.
 
 **What Muhammad Ali built.** His government took control of Egypt's farming: it told peasants what to
 grow, made them sell their crops to it at low prices it set, and, as the only seller (a monopoly), sold them abroad at higher ones. A new crop, long-staple
-cotton, first grown for sale in 1820, began to earn a great deal. With that money, from the late 1810s his government built
+cotton, first grown for sale in 1821, soon earned a great deal. With the money from its crop monopolies, first on grain and
+other crops and from the 1820s above all on cotton, his government from the late 1810s built
 factories: cotton mills, and works for weapons, sugar and other goods, with machines bought in Europe
 and European experts to run them. By the early 1830s about 30 cotton mills employed about 30,000
 workers, many making cloth and uniforms for the army. The workers did not choose these jobs: they
@@ -245,13 +246,13 @@ governor from an Albanian family whose court spoke Turkish, and he built for his
 power. "One cause explains Egypt's result": historians weigh European pressure, missing coal, drafted
 workers and inexperienced managers, and still disagree about how much each mattered.
 
-**So, what caused these economic strategies, and what were their effects?** Fear of stronger industrial
-powers made a small number of governments decide to build industry themselves. Muhammad Ali's Egypt
+**So, what caused these economic strategies, and what were their effects?** The wish for armies to match
+stronger powers made a small number of governments decide to build industry themselves. Muhammad Ali's Egypt
 built cotton mills and arms works to supply an army; it won wars for a while, but European pressure,
 missing coal and forced labor closed most of the factories. In Japan, Perry's warships and the unequal
 treaties led to the Meiji reforms; the state built railways and mills and then sold them to private
-companies, and the industry it started made Japan strong enough to defeat China, take Taiwan, and end
-the unequal treaties.
+companies, and the industry it started helped make Japan strong enough to defeat China and take Taiwan,
+while its legal reforms began ending the unequal treaties.
 
 **And it hands on a turn.** All this industry made goods, and goods had to be paid for, traded and
 financed. Who owned the factories, and how did money move around the industrial world? That is Topic
@@ -265,8 +266,8 @@ of them had closed by the mid-1840s; Meiji Japan reformed itself, built railways
 them to private companies, and became a regional power.**
 
 The story map's spine ("A few governments decided not to wait for industry and built it themselves:
-Muhammad Ali's Egypt and Meiji Japan") is kept in substance; the build adds the cause (fear of stronger
-industrial powers) and the different effects, because the reasoning move is Causation and the
+Muhammad Ali's Egypt and Meiji Japan") is kept in substance; the build adds the cause (wanting armies to
+match stronger powers) and the different effects, because the reasoning move is Causation and the
 objective asks for causes and effects.
 
 "A few governments ... built it themselves" is KC-5.1.V.C; "Meiji Japan reformed itself ... became a
@@ -280,7 +281,7 @@ Shorter for the wall: **Two states built industry. Japan's grew. Egypt's mostly 
 | Evidence | CED anchor | What it proves |
 |---|---|---|
 | Private owners built Britain's and America's first factories (5.3, 5.4) | KC-5.1.V.C ("a small number") | State-built industry was the **exception**. |
-| Napoleon's invasion, 1798; Muhammad Ali governor, 1805; his aim to hold Egypt for his family | KC-5.1.V.C; LO G (cause) | The **cause**: a ruler who feared stronger armies and wanted power. |
+| Napoleon's invasion, 1798; Muhammad Ali governor, 1805; his aim to hold Egypt for his family | KC-5.1.V.C; LO G (cause) | The **cause**: a ruler who wanted an army like Napoleon's and power of his own. |
 | State control of crops; long-staple cotton; profits paid for factories | KC-5.1.V.C; LO G (strategy) | **How** a state paid for industry: farmers. |
 | About 30 cotton mills and about 30,000 drafted workers by the early 1830s; foreign machines and experts; students to Europe; British cloth kept out | KC-5.1.V.C (the CED's example) | The **strategy**: the state as investor, owner and protector. |
 | Syria taken, 1831; the sultan's armies beaten twice | LO G (effect) | The strategy **worked for a while**: an army that won. |

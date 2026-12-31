@@ -34,7 +34,7 @@ window.BEHISTORICAL_LESSON = {
     unit: "Unit 5: Revolutions",
     topic: "Topic 5.57",
     title: "Power, Money, and Markets",
-    subtitle: "New machines and new money built each other. Coal, steam, and steel let factories make far more and carried goods, people, and news into the interiors of continents. Those costly machines and that global trade needed new rules and new money, so free trade, limited liability, stock markets, and banks let big businesses cross borders, and goods became cheaper and more varied, for some.",
+    subtitle: "New machines and new money built each other. Coal, steam, and steel let factories make far more and carried goods, people, and news into the interiors of continents. Railways sold shares to pay their costs; limited liability, stock markets, and banks helped big businesses cross borders. Britain moved to free trade, for its own reasons. Goods became cheaper and more varied, for some.",
     feedbackToolUrl: "https://student.magicschool.ai/s/login?joinCode=czwb9Q",
     canvasSubmissionNote: "Organize your thinking here, submit your final work in Canvas."
   },
@@ -165,7 +165,7 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "**Railroads:** Russia had 27 kilometers of railway in 1840 and more than 53,000 in 1900. India's first passenger train ran from Bombay to Thane in 1853, and the first railroad across the United States was finished at Promontory Summit, Utah, in 1869.",
           "**Steamships:** under sail, emigrants from Norway took about 53 days on average for the whole trip to America; by steamship, the ocean crossing alone, from England, took about two weeks in the 1860s (a shorter measure than the whole trip, so not an exact comparison). The Suez Canal, opened in 1869, mostly served steamships. In 1854 the steamer Pleiad explored far up the Niger and Benue rivers in West Africa, and none of its crew died, because they took quinine against malaria.",
-          "**The telegraph:** Samuel Morse's line from Washington to Baltimore opened in 1844. From 1866, cables under the Atlantic carried messages without a lasting break; in 1870 a cable reached Bombay, and in 1871 cables reached Hong Kong.",
+          "**The telegraph:** Samuel Morse's line from Washington to Baltimore opened in 1844. In 1861 a line across the middle of North America joined the two coasts of the United States. From 1866, cables under the Atlantic carried messages without a lasting break; in 1870 a cable reached Bombay, and in 1871 cables reached Hong Kong.",
           "**More trade:** in 1870 wheat cost 57.6 percent more in Liverpool, England, than in Chicago; by 1913 the gap was 15.6 percent, partly because trains and steamships carried the wheat more cheaply.",
           "**More migration:** about 55 million Europeans moved to the Americas and Australia between 1850 and 1914. Why people moved is Unit 6."
         ],

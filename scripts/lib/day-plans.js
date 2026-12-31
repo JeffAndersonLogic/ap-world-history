@@ -63,7 +63,7 @@ const DAY_PLANS = [
     // Shared by both rooms, said once.
     notes: [
       'Skip the 5.6 deck\'s BeReady slide (slide 2) on this day. Its questions retrieve 5.3, 5.4 and 5.5, and this class meets 5.5 on Day 2; the opener and its bridge stand in for it.',
-      'The 5.6 First & 10 says "Topic 5.5 showed how steam, steel, railroads, and the telegraph let industry make far more and reach far farther." This class meets 5.5 next class. If a student asks, say so; the reading does not need it to make sense.',
+      'The 5.6 First & 10 says "Topic 5.5 tells how steam, steel, railroads, and the telegraph let industry make far more and reach far farther." This class meets 5.5 next class. If a student asks, say so; the reading does not need it to make sense.',
       'Work Time runs the four modules on the 5.6 deck\'s Work Time slide, in order. The minutes below replace the deck\'s own run of show for this day. Homework, as the board and Canvas say: finish Checkpoint 2, and any other required 5.6 module you did not complete in class.',
       'The deck\'s last slide says "Next, Topic 5.7." The next class is Topics 5.5 and 5.7 together, so say both.'
     ],
@@ -106,8 +106,7 @@ const DAY_PLANS = [
       'This is the first day students meet 5.5. Day 1\'s 5.6 reading mentioned it; if a student says so, today is that story.',
       'The deck has two halves, technology (sections II to IV) and the economy (V to VII). Say the two hinges aloud, because Checkpoint 2 needs them: cheap wheat from far away needed free trade to reach British families (end of IV), and railways cost more than any family could pay (start of VI).',
       'Do not let the technology half eat the free-trade section: if time runs short, shorten slides 8 to 10, never slides 14 to 16.',
-      'Work Time runs the four modules on the deck\'s Work Time slide, in order: Skill Builder, Checkpoint 1 with no coach, the Primary Source (Adam Smith), then Checkpoint 2. Students submit once, with Gather All My Work. Homework, as the board and Canvas say: finish Checkpoint 2 and any other required module, then submit once.',
-      'The deck\'s last slide says "Next, Topic 5.8." The next class is Topics 5.8 and 5.9 together, closing with 5.10, so say so.'
+      'Work Time runs the four modules on the deck\'s Work Time slide, in order: Skill Builder, Checkpoint 1 with no coach, the Primary Source (Adam Smith), then Checkpoint 2. Students submit once, with Gather All My Work. Homework, as the board and Canvas say: finish Checkpoint 2 and any other required module, then submit once.'
     ],
 
     plans: {
