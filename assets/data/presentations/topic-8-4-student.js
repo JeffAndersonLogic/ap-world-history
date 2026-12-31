@@ -556,7 +556,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "communist": true,
             "mark": "Elected communists",
             "problem": "Tenants could be thrown off land their families had farmed for years.",
-            "decided": "**Voters** elect communists in 1957. India's national government removes them in 1959. They win again in **1967** and pass the law.",
+            "decided": "**Voters** elect communists in 1957. India's national government removes them in 1959. They win again in **1967**, and a stronger law follows.",
             "result": "About **1.3 million tenants** gain land. Many farm workers get only the plot under their hut.",
             "visual": {
               "url": "../assets/images/commons/kerala-government-secretariat-7aa1ff.jpg",

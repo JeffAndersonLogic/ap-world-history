@@ -956,7 +956,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "<strong>Kerala, in India.</strong> In 1957 voters elected a communist government for their state. It stopped landlords from throwing tenants out, and it wrote a law to help tenants own the land they farmed. Landowners and others protested, and in 1959 India's national government removed it from office. But the idea did not go away. In 1967 a group of parties led by communists won the state again and passed a stronger law. It took full effect in 1970. About 1.3 million tenants gained the land they farmed. Many farm workers, who had never rented land, got only the small plot under their hut."
+            "html": "<strong>Kerala, in India.</strong> In 1957 voters elected a communist government for their state. It stopped landlords from throwing tenants out, and it wrote a law to help tenants own the land they farmed. Landowners and others protested, and in 1959 India's national government removed it from office. But the idea did not go away. In 1967 a group of parties led by communists won the state again. A stronger law followed, and it took full effect in 1970. About 1.3 million tenants gained the land they farmed. Many farm workers, who had never rented land, got only the small plot under their hut."
           },
           {
             "type": "p",

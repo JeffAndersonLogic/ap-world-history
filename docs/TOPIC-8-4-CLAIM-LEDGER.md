@@ -116,3 +116,7 @@ This reviewer could not open Li and Yang (2005). The pass 1 history reviewer rea
 The pass 3 history reviewer was cut off by a usage limit on 2026-12-31 and resumed the same day, not relaunched.
 
 Pass 3, the history reviewer: **no supported defect.** Every number on slide 15 matches Li and Yang's Table 1, and the quotations match the originals. Two optional wordings were taken: "Many historians' estimates ... and a few run higher" for deaths in China's land reform (Feigon and Fairbank go up to 5 million), and "workers and other resources" in the slide 15 notes. This reviewer also confirmed "more than 12,000" letters.
+
+### Pass 4, targeted, 2026-12-31: one fresh history reviewer on the surfaces where pass 3 found defects. **No supported defect.**
+
+One point it could not settle was narrowed anyway: sources differ on whether the 1967 government or its communist-led successor finally passed Kerala's 1969 act, so every surface now says that "a stronger law followed". Supported findings by pass: 17, 11, 3, none. The loop ended clean.

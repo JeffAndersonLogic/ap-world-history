@@ -216,7 +216,7 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "**Vietnam.** From 1953 communists in the north gave landlords' land to poor farmers. Thousands of people were executed, many wrongly accused, and in 1956 the party admitted serious mistakes. By 1960 most farm families were in shared farms.",
           "**Ethiopia.** Soldiers removed the emperor in 1974. A 1975 law made farmland \"the collective property of the Ethiopian people,\" and rent ended. Under Mengistu Haile Mariam the state bought grain cheaply and moved people by force. In a famine during a war, at least 400,000 people died from 1983 to 1985.",
-          "**Kerala, India.** Voters elected a communist government in 1957, and India's national government removed it in 1959. Parties led by communists won again in 1967 and passed a stronger law. It gave about 1.3 million tenants the land they farmed. Many farm workers got only the plot under their hut.",
+          "**Kerala, India.** Voters elected a communist government in 1957, and India's national government removed it in 1959. Parties led by communists won again in 1967, and a stronger law followed. It gave about 1.3 million tenants the land they farmed. Many farm workers got only the plot under their hut.",
           "**Iran.** The shah, a king and no communist, began the **White Revolution** in the early 1960s. Nearly two million tenants gained land. Villagers who had never rented got none.",
           "**Guatemala.** In 1952 the elected president, Jacobo Árbenz, gave unused land from big estates to about 100,000 families. In 1954 rebels backed by the CIA overthrew him, and most of it was taken back."
         ],
