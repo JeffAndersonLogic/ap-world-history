@@ -139,7 +139,7 @@
       cardDesc: 'What two leaders or parties asked for, and what one movement wanted instead.',
       learningTargets: [lesson.learningTargets[0].target, lesson.learningTargets[2].target],
       successCriteria: [lesson.successCriteria[0].criteria, lesson.successCriteria[1].criteria],
-      prompt: 'Write two short paragraphs. (1) Choose TWO: the Indian National Congress, Ho Chi Minh, Kwame Nkrumah or Gamal Abdel Nasser. For each one, explain what they asked for and how far they wanted to go: a share in government, autonomy, independence, or, for a country that was already independent on paper, independence that is real. Give a specific detail for each. (2) Choose ONE movement: the Muslim League, Biafra or the Québécois. Explain what it wanted and why, and connect it to a border or a union that an empire had made.',
+      prompt: 'Write two short paragraphs. (1) Choose TWO: the Indian National Congress, Ho Chi Minh, Kwame Nkrumah or Gamal Abdel Nasser. For each one, explain what they asked for and how far they wanted to go. Use the ladder from the reading: a share, autonomy, independence, or independence that is real. Give a specific detail for each. (2) Choose ONE movement: the Muslim League, Biafra or the Québécois. Explain what it wanted and why, and connect it to a border or a union that an empire had made.',
       responseType: 'Checkpoint 1',
       skill: 'Comparison',
       terms: ['nationalist', 'autonomy', 'independence', 'Indian National Congress', 'Ho Chi Minh', 'free state', 'Kwame Nkrumah', 'Self-Government Now', 'Gamal Abdel Nasser', 'Suez Canal', 'Muslim League', 'Pakistan', 'Biafra', 'Igbo', 'Québécois', 'border'],
