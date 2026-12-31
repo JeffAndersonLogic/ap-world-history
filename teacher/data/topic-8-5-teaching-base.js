@@ -204,7 +204,7 @@ window.BEHISTORICAL_TEACHING = {
       }
     },
     {
-      phase: 'question', kind: 'frame-subtitle',
+      phase: 'question', kind: 'frame-question', eyebrow: 'Today\'s Question',
       title: 'Who gets asked?',
       subtitle: 'How did colonies leave their empires, and why did some have to fight?',
       notes: {
@@ -229,7 +229,7 @@ window.BEHISTORICAL_TEACHING = {
           { label: 'IV', text: 'The road of war' },
           { label: 'V', text: 'Why two roads?' },
           { label: 'VI', text: 'Whose country is it?' },
-          { label: 'VII', text: 'Put it together', key: true }
+          { label: 'VII', text: 'Put it together' }
         ],
         thenLabel: 'Then',
         then: 'Skill Builder · Checkpoint 1 · Checkpoint 2'
@@ -350,7 +350,7 @@ window.BEHISTORICAL_TEACHING = {
           { n: '2', text: 'I therefore most earnestly appeal to you personally and to the American people to interfere urgently in support of our independence ...', note: 'He asks the United States for **help**.', key: true },
           { n: '3', text: '... and help making the negotiations more in keeping with the principles of the Atlantic and San Francisco charters', note: 'He is still **negotiating**. He reminds Truman of what the Allies had promised.' }
         ],
-        missing: { text: 'There is no answer in the file.', note: 'The US National Archives says Truman did not reply.' },
+        missing: { text: 'There is no answer in the file.', label: 'And the answer?', note: 'The US National Archives says Truman did not reply.' },
         source: 'Ho Chi Minh to President Harry Truman. US National Archives, Record Group 226. "Interfere" here means step in.'
       },
       notes: {
@@ -394,10 +394,10 @@ window.BEHISTORICAL_TEACHING = {
       footer: '"At long last, the battle has ended!" Nkrumah tells the crowd, midnight, 6 March 1957.',
       template: {
         steps: [
-          { label: '1948', text: 'Ex-soldiers bring the governor a letter. Police **shoot three dead**. Riots follow.' },
-          { label: '1950', text: 'Nkrumah\'s party calls strikes and boycotts. He is **jailed**.', key: true },
-          { label: '1951', text: 'An election. He **wins from his cell**. The governor lets him out to help govern.' },
-          { label: '1957', text: 'Two more elections and years of talks. The Gold Coast becomes **Ghana**.' }
+          { label: '1948', text: 'Ex-soldiers bring the governor a letter. Police shoot three dead. Riots follow.' },
+          { label: '1950', text: 'Nkrumah\'s party calls strikes and boycotts. He is jailed.', key: true },
+          { label: '1951', text: 'An election. He wins from his cell. The governor lets him out to help govern.' },
+          { label: '1957', text: 'Two more elections and years of talks. The Gold Coast becomes Ghana.' }
         ],
         links: ['so', 'but', 'then']
       },
@@ -475,7 +475,7 @@ window.BEHISTORICAL_TEACHING = {
       title: 'One leaflet, two messages.',
       template: {
         source: { kind: 'Leaflet', date: '1 November 1954', title: 'To the Algerian People', by: 'The National Liberation Front (FLN), on the first day of its war' },
-        claimQuoted: true, claim: 'Colonialism "has always refused to grant the least freedom by peaceful means."',
+        claimQuoted: true, claim: '[Colonialism] has always refused to grant the least freedom by peaceful means.', pullsLabel: 'What else it says',
         pulls: [
           { kind: 'Its goal', quoted: true, text: 'NATIONAL INDEPENDENCE ...', from: 'Printed in capital letters' },
           { kind: 'How', quoted: true, text: '... the struggle by all possible means until the realization of our goal.', from: 'To Algerians' },
@@ -543,17 +543,16 @@ window.BEHISTORICAL_TEACHING = {
       }
     },
     {
-      phase: 'angola', kind: 'case-file', eyebrow: 'IV · The Road of War · Angola', kc: C,
-      title: 'Angola: the war is ended by the army that was fighting it.',
+      phase: 'angola', kind: 'story-scene', eyebrow: 'IV · The Road of War · Angola', kc: C,
+      title: 'Angola: officers in Lisbon end a war in Africa.',
       template: {
-        tag: 'Portugal', place: 'Angola', date: '1961 to 1975',
-        rows: [
-          { label: 'They ask', text: 'June 1960: a nationalist movement sends Portugal a demand for independence. It gets **no answer**, and more arrests.' },
-          { label: 'The answer', text: 'Early 1961: farmers refuse to grow cotton. The army attacks them. Uprisings and **war** follow.' },
-          { label: 'The turn', text: 'April 1974, Lisbon: officers tired of the wars in Africa **overthrow their own dictatorship**.' },
-          { label: 'The end', text: 'The new government makes an agreement. Angola is independent in **November 1975**.' }
-        ],
-        proves: 'A war for a colony can be decided in the empire\'s own capital.'
+        side: 'left', theme: 'paper',
+        steps: [
+          { label: '1960', text: 'Nationalists send Portugal a demand for independence. They get **no answer**.' },
+          { label: '1961', text: 'The army attacks farmers on strike. Uprisings and **war** follow.' },
+          { label: 'April 1974', key: true, text: 'Officers in Lisbon, tired of these wars, **overthrow the dictatorship**.' },
+          { label: '1975', text: 'The new government agrees to go. Angola is independent in **November**.' }
+        ]
       },
       notes: {
         minutes: 2,

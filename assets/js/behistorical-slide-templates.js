@@ -2122,7 +2122,7 @@ function ballot(s){
    the people who stood on it and when. The same name can stand on two steps. */
 function askingLadder(s){
   const t=s.template||{},R=arr(t.steps).slice(0,4);
-  const step=(r,i)=>`<div class="bht-al-c"><div class="up">${arr(r.who).slice(0,2).map(w=>`<div class="wh${w.mover?' mv':''}"><span>${esc(w.when)}</span><b>${esc(w.name)}</b><p>${rich(w.text)}</p></div>`).join('')}</div><div class="st" style="height:calc(${74+i*44}*var(--u))"><b>${esc(r.label)}</b><p>${rich(r.text)}</p></div></div>`;
+  const step=(r,i)=>`<div class="bht-al-c"><div class="up">${arr(r.who).slice(0,2).map(w=>`<div class="wh${w.mover?' mv':''}"><span>${esc(w.when)}</span><b>${esc(w.name)}</b><p>${rich(w.text)}</p></div>`).join('')}</div><div class="st" style="height:calc(${84+i*50}*var(--u))"><b>${esc(r.label)}</b><p>${rich(r.text)}</p></div></div>`;
   return board('asking-ladder','dark',pad(head(s)+grow(`<div class="bht-al" style="grid-template-columns:repeat(${Math.max(1,R.length)},minmax(0,1fr))">${R.map(step).join('')}</div>${t.key?`<p class="bht-al-k"><i></i>${esc(t.key)}</p>`:''}`)+foot(s.footer),'tight'));
 }
 
@@ -4383,7 +4383,7 @@ a.bht-lp-mod:hover,a.bht-lp-mod:focus-visible{background:rgba(201,164,106,.16);o
 .bht-bl-c .rs i{position:absolute;left:0;top:0;bottom:0;background:#6b4d1f}
 .bht-bl-c .rs b{position:relative;font:800 20u/1 'Montserrat',Helvetica,sans-serif;color:#fffdf7}
 
-.bht-al{display:grid;gap:12u;align-items:end}
+.bht-al{flex:none;display:grid;gap:12u;align-items:end}
 .bht-al-c{display:flex;flex-direction:column;justify-content:flex-end}
 .bht-al-c .up{display:flex;flex-direction:column;gap:9u;padding-bottom:12u}
 .bht-al-c .wh{background:#1b2024;border-radius:6u;border-left:5u solid #c9c1b2;padding:9u 13u 10u}
@@ -4395,7 +4395,7 @@ a.bht-lp-mod:hover,a.bht-lp-mod:focus-visible{background:rgba(201,164,106,.16);o
 .bht-al-c .st{box-sizing:border-box;background:#f3ead8;border-top:7u solid #c9a46a;padding:9u 13u;overflow:hidden}
 .bht-al-c .st b{font:800 18u/1.2 'Montserrat',Helvetica,sans-serif;color:#1f1a14}
 .bht-al-c .st p{margin-top:3u;font-size:16u;line-height:1.3;color:#3a2f22}
-.bht-al-k{margin-top:12u;font:700 16u/1.3 'Montserrat',Helvetica,sans-serif;color:#e6dccb}
+.bht-slide .bht-al-k{padding-top:14u;font:700 16u/1.3 'Montserrat',Helvetica,sans-serif;color:#e6dccb}
 .bht-al-k i{display:inline-block;width:0;height:18u;border-left:9u double #c9a46a;margin-right:10u;vertical-align:-4u}
 
 .bht-ea{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15u}
@@ -4403,7 +4403,7 @@ a.bht-lp-mod:hover,a.bht-lp-mod:focus-visible{background:rgba(201,164,106,.16);o
 .bht-ea>div.ap{background:#d9b9ae;outline:5u solid #f29c86;outline-offset:4u}
 .bht-ea em{display:block;font:800 31u/1 'Cinzel',Georgia,serif;font-style:normal;color:#6b4d1f}
 .bht-ea .ap em{color:#8d2412}
-.bht-ea b{display:block;margin-top:10u;font:800 19u/1.2 'Montserrat',Helvetica,sans-serif}
+.bht-slide .bht-ea b{display:block;margin-top:10u;font:800 19u/1.2 'Montserrat',Helvetica,sans-serif;color:#1f1a14}
 .bht-ea span{display:block;margin-top:4u;font-size:16.5u;line-height:1.3;color:#3a2f22}
 .bht-ea-n{display:grid;grid-template-columns:1fr 1fr;gap:32u;margin-top:24u}
 .bht-ea-n p{border-left:5u solid #c9a46a;padding-left:17u;font-size:20u;line-height:1.42;color:#f0e7d8}

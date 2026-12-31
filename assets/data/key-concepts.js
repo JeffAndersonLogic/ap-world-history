@@ -1356,12 +1356,12 @@ window.BEHISTORICAL_KEY_CONCEPTS = {
       "text": "Nationalist leaders and parties in Asia and Africa sought varying degrees of autonomy within or independence from imperial rule."
     },
     {
-      "code": "KC-6.2.II.B",
-      "text": "Regional, religious, and ethnic movements challenged colonial rule and inherited imperial boundaries. Some of these movements advocated for autonomy."
-    },
-    {
       "code": "KC-6.2.I.C",
       "text": "After the end of World War II, some colonies negotiated their independence, while others achieved independence through armed struggle."
+    },
+    {
+      "code": "KC-6.2.II.B",
+      "text": "Regional, religious, and ethnic movements challenged colonial rule and inherited imperial boundaries. Some of these movements advocated for autonomy."
     }
   ],
   "8.6": [
