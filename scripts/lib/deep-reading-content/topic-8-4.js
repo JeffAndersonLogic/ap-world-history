@@ -73,7 +73,7 @@ module.exports = {
           heading: 'A book with a purpose',
           blocks: [
             { p: `Snow reached the Communist area and talked with Mao Zedong for many hours. His book, <i>Red Star Over China</i>, came out in ${n('1937')} in Britain. It gave readers in the West their first long look at Mao, and it was a friendly one. The Communists had wanted a foreign reporter to come. They chose what to show him, and they knew that their words would travel.` },
-            { p: `That does not make the book useless. It is very good evidence for how the Communists wished to be seen in ${n(1936)}. It is weaker evidence for how they treated people when no reporter was in the room.` }
+            { p: `That does not make the book useless. Snow's later chapters, about his visit to the Communists' own territory, show very well how they wished to be seen in ${n(1936)}. They cannot show how people were treated when no reporter was in the room.` }
           ]
         }
       ],

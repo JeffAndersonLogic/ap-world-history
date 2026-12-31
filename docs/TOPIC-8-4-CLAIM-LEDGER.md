@@ -81,3 +81,13 @@ NARROWED, REMOVED or NEEDS JEFF.
 | *People's Daily* was the Party's paper, not the government's | Changed in the reading and the lecture card |
 | Communists worried Washington "more than the bananas" is debated | Says that historians still argue |
 | Not counted: the Harvest Report needed a source for the share of deaths; slide 9 had a picture its shape cannot show | Source added; picture removed |
+
+### Pass 2, 2026-12-31: the page reviewer (5 findings). All fixed.
+
+| Finding | What was done |
+|---|---|
+| Checkpoint 2 asked who made a source when several pages do not say | "If the page does not tell you, say so" |
+| The three small map dots sat in the sea (the fix from pass 1) | No dot for those three; each label's line touches the shaded place |
+| BeInTheRoom named "last year's" figure, which the room never gives | The choices now use only the two figures on the cards |
+| The Guatemalan poster's description left out the bird, and its three words were called two | Both corrected |
+| Deep reading, section 01, came close to the Skill Builder's answer | The sentence is now plainly about Snow's later chapters |

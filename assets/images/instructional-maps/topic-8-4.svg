@@ -75,23 +75,24 @@
     <circle class="city" cx="1311.1" cy="326.7" r="10"/>
     <text class="place halo" x="1319.1" y="370.7" text-anchor="start">Macheng</text>
     <text class="placenote halo" x="1319.1" y="392.7" text-anchor="start">the false harvest, 1958</text>
-    <line class="leader" x1="1280.0" y1="392.2" x2="1307.6" y2="412.7"/>
-    <circle class="city" cx="1280.0" cy="392.2" r="3"/>
-    <text class="place halo" x="1307.6" y="428.7" text-anchor="start">Vietnam</text>
-    <text class="placenote halo" x="1307.6" y="450.7" text-anchor="start">the north, from 1953</text>
+    <line class="leader" x1="1269.3" y1="396.7" x2="1295.6" y2="412.7"/>
+    
+    <text class="place halo" x="1295.6" y="428.7" text-anchor="start">Vietnam</text>
+    <text class="placenote halo" x="1295.6" y="450.7" text-anchor="start">the north, from 1953</text>
     <circle class="city" cx="972.0" cy="450.0" r="10"/>
     <text class="place halo" x="952.0" y="446.0" text-anchor="end">Ethiopia</text>
     <text class="placenote halo" x="952.0" y="468.0" text-anchor="end">land law, 1975</text>
-    <line class="leader" x1="1129.3" y1="448.9" x2="1120.0" y2="497.8"/>
-    <circle class="city" cx="1129.3" cy="448.9" r="3"/>
+    <line class="leader" x1="1138.7" y1="445.0" x2="1120.0" y2="497.8"/>
+    
     <text class="place halo" x="1120.0" y="513.8" text-anchor="end">Kerala, India</text>
     <text class="placenote halo" x="1120.0" y="535.8" text-anchor="end">elected 1957, law 1970</text>
     <circle class="city" cx="1028.4" cy="301.7" r="10"/>
     <text class="place halo" x="1008.4" y="297.7" text-anchor="end">Iran</text>
     <text class="placenote halo" x="1008.4" y="319.7" text-anchor="end">from 1962</text>
-    <circle class="city" cx="389.3" cy="428.3" r="3"/>
-    <text class="place halo" x="368.9" y="444.4" text-anchor="end">Guatemala</text>
-    <text class="placenote halo" x="368.9" y="466.4" text-anchor="end">1952 to 1954</text>
+    <line class="leader" x1="394.7" y1="420.0" x2="355.6" y2="456.2"/>
+    
+    <text class="place halo" x="355.6" y="472.2" text-anchor="end">Guatemala</text>
+    <text class="placenote halo" x="355.6" y="494.2" text-anchor="end">1952 to 1954</text>
   </g>
 
   <g id="titleband">

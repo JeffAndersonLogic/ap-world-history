@@ -131,7 +131,7 @@
       cardDesc: 'Why people outside China fought over land, what came of it, and what one source can and cannot tell you.',
       learningTargets: [lesson.learningTargets[2].target],
       successCriteria: [lesson.successCriteria[2].criteria, lesson.successCriteria[3].criteria],
-      prompt: 'Write two paragraphs. (1) Choose TWO places: Vietnam, Ethiopia, Kerala, Iran or Guatemala. For each one, explain a cause of the movement to share out land and an effect it had on people. At least one of your two must be Kerala, Iran or Guatemala. (2) Choose ONE source from today\'s lesson, but not a report about the Macheng field (Peking Review or People\'s Daily), because the class judged that one together. Say who made it and for whom. Then explain how that limits what we can use it for.',
+      prompt: 'Write two paragraphs. (1) Choose TWO places: Vietnam, Ethiopia, Kerala, Iran or Guatemala. For each one, explain a cause of the movement to share out land and an effect it had on people. At least one of your two must be Kerala, Iran or Guatemala. (2) Choose ONE source from today\'s lesson, but not a report about the Macheng field (Peking Review or People\'s Daily), because the class judged that one together. Say who made it and for whom. If the page does not tell you, say so. Then explain how that limits what we can use it for.',
       responseType: 'Checkpoint 2',
       skill: 'Causation',
       terms: ['land redistribution', 'tenant', 'landlord', 'Vietnam', 'Ho Chi Minh', 'Ethiopia', 'Mengistu Haile Mariam', 'Kerala', 'Iran', 'the shah', 'White Revolution', 'Guatemala', 'Jacobo Árbenz', 'purpose', 'audience', 'limit', 'because'],
@@ -188,11 +188,11 @@
     {
       title: "Land and Freedom, 1952",
       label: "Poster · Government of Guatemala",
-      alt: "A poster in dark blue and white. A farmer seen from the side walks up a bare hill with a hoe on his shoulder, under white clouds. The words are TIERRA Y LIBERTAD at the top and CON LA REFORMA AGRARIA at the bottom.",
+      alt: "A poster in dark blue and white. A farmer seen from the side walks up a bare hill with a hoe on his shoulder, under white clouds. A large bird flies above him. The words are TIERRA Y LIBERTAD at the top and CON LA REFORMA AGRARIA at the bottom.",
       url: "../assets/images/commons/reforma-agraria-1952-f59eda.jpg",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:Reforma_agraria_1952.jpg",
       caption: "A poster made by the government of President Jacobo Árbenz. The Spanish words mean \"Land and freedom with the agrarian reform.\" \"Agrarian reform\" is another name for changing who owns farmland. Public domain.",
-      prompt: "NOTICE what the farmer carries, how he stands, and the two words at the top. NOTICE also how many people are in the picture. INFER why the government joined \"land\" to \"freedom.\" Which card from China would you put beside this one, and what is different?"
+      prompt: "NOTICE what the farmer carries, how he stands, and the words at the top. NOTICE also how many people are in the picture. INFER why the government joined \"land\" to \"freedom.\" Which card from China would you put beside this one, and what is different?"
     },
     {
       title: "Two Land Laws, 1952 and 1975",
