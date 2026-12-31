@@ -13,7 +13,7 @@ const T=window.BEHISTORICAL_TEACHING;
 if(!T||!Array.isArray(T.slides))return;
 const C='../assets/images/commons/';
 const photo=(file,alt,credit,position,more)=>Object.assign({url:C+file,alt,credit,position:position||'50% 50%'},more||{});
-const SPADES=photo('ethiopian-soldiers-at-a-pro-government-rally-6b28bd.jpg','A photograph, tinted green, of young people in uniform shirts and caps at a rally; they hold up spades, and a man in front raises a sickle','Ethiopia, between 1974 and 1980 · Photographer not recorded · Public domain','50% 40%');
+const SPADES=photo('ethiopian-soldiers-at-a-pro-government-rally-6b28bd.jpg','A photograph, tinted green, of people in uniform shirts and caps at a rally; they hold up spades, and a man in front raises a sickle','Ethiopia, between 1974 and 1980 · Photographer not recorded · Public domain','50% 40%');
 const SURVIVORS=photo('long-march-ca4391.jpg','A black-and-white photograph of a huge crowd sitting on the ground in front of village walls, listening to a speaker who stands at a small table','Survivors of the Long March listen to a Communist leader · Photographer not recorded · Public domain','50% 45%');
 const MUKDEN=photo('mukden-1931-japan-shenyang-63f17f.jpg','A grainy black-and-white photograph of soldiers on horseback riding down a narrow street of shops','Japanese cavalry enter Mukden (Shenyang), Manchuria, September 1931 · Photographer not recorded · Public domain','50% 55%');
 const PRC=photo('mao-proclaiming-establishment-of-prc-ef8422.jpg','A color photograph of Mao Zedong in a dark jacket reading from a paper into a microphone, with another man behind him','Beijing, 1 October 1949 · Photographer not recorded · Public domain','50% 22%');

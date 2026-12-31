@@ -108,7 +108,7 @@ origins to have profound effects on economic, political, social, and cultural as
 
 - **Story spine (built 2026-12-31, `docs/TOPIC-8-4-STORY-DRAFT.md`):** in China, trouble at home and Japan's
   invasion opened the door, and a promise of land helped communists win. Then the government that had shared out
-  the land took control of it, and tens of millions starved. In Africa, other parts of Asia and Latin America,
+  the land took control of it, and millions starved. In Africa, other parts of Asia and Latin America,
   people also fought over who should have the land. Some who shared it out were communists, and some were not.
 - **Reasoning move:** Causation (pp. 141 and 142), answering LOs D and E. Suggested skill 2.C, Sourcing and
   Situation (p. 147).

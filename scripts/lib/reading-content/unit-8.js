@@ -777,7 +777,7 @@ module.exports = {
       "Sourcing & Situation"
     ],
     "supportCards": {
-      "beforeYouRead": "<strong>In China, trouble at home and Japan's invasion opened the door, and a promise of land helped communists win &rarr; the government that shared out the land then took control of it, and tens of millions starved &rarr; people in Africa, other parts of Asia and Latin America also fought over who should have the land, and only some of those who shared it out were communists.</strong>",
+      "beforeYouRead": "<strong>In China, trouble at home and Japan's invasion opened the door, and a promise of land helped communists win &rarr; the government that shared out the land then took control of it, and millions starved &rarr; people in Africa, other parts of Asia and Latin America also fought over who should have the land, and only some of those who shared it out were communists.</strong>",
       "readingTarget": "How did a promise of land help communists win China, what happened when the state took control of the land, and who else tried to share it out?"
     },
     "vocabulary": [
@@ -809,7 +809,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "No field on Earth can do that. The number was false. But it was printed on the front page of the government's own newspaper in China, and then it was sent around the world. Within three years, tens of millions of people in China had starved to death."
+            "html": "No field on Earth can do that. The number was false. But it was printed on the front page of the government's own newspaper in China, and then it was sent around the world. Within three years, millions of people in China had starved to death."
           },
           {
             "type": "p",
@@ -1004,7 +1004,7 @@ module.exports = {
         }
       }
     ],
-    "takeaway": "In China, <strong>trouble at home</strong> and <strong>Japan's invasion</strong> together opened the way for the Communists, who offered farmers land. After 1949 the new government shared out the land and then took control of it. In the <strong>Great Leap Forward</strong>, false numbers, heavy grain collection and the punishment of people who spoke up helped to cause a famine that killed tens of millions. In Vietnam, Ethiopia, Kerala, Iran and Guatemala, people also fought over <strong>who gets the land</strong>. Communists led some of those movements. Soldiers, a king and an elected president led others.",
+    "takeaway": "In China, <strong>trouble at home</strong> and <strong>Japan's invasion</strong> together opened the way for the Communists, who offered farmers land. After 1949 the new government shared out the land and then took control of it. In the <strong>Great Leap Forward</strong>, false numbers, heavy grain collection and the punishment of people who spoke up helped to cause a famine that killed millions. In Vietnam, Ethiopia, Kerala, Iran and Guatemala, people also fought over <strong>who gets the land</strong>. Communists led some of those movements. Soldiers, a king and an elected president led others.",
     "checkBadge": "Check Your Thinking",
     "checkTitle": "Three Questions, One Story About Land",
     "questions": [

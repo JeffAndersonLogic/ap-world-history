@@ -63,7 +63,7 @@ that people in other countries will read it. This week it has amazing news. A fa
 
 A *jin* is about a pound. A *mu* is a small field, about a sixth of an acre. The same page says that in the year before, farms in that county got 400 jin from a field that size. So this one field gave more than ninety times as much.
 
-No field on Earth can do that. The number was false. But it was printed on the front page of China's biggest newspaper, and then sent around the world. Within three years, tens of millions of people in China had starved to death.
+No field on Earth can do that. The number was false. But it was printed on the front page of China's biggest newspaper, and then sent around the world. Within three years, millions of people in China had starved to death.
 
 How can a country report the biggest harvests ever seen and then starve? To answer that, start with an older question. **Who gets the land?**
 
@@ -134,7 +134,7 @@ The famine lasted from 1959 to 1961. Historians estimate that between 16.5 and 4
 
 ## 4. The spine
 
-**In China, trouble at home and Japan's invasion opened the door, and a promise of land helped communists win. Then the government that had shared out the land took control of it, and tens of millions starved. In Africa, other parts of Asia and Latin America, people also fought over who should have the land. Some who shared it out were communists, and some were not.**
+**In China, trouble at home and Japan's invasion opened the door, and a promise of land helped communists win. Then the government that had shared out the land took control of it, and millions starved. In Africa, other parts of Asia and Latin America, people also fought over who should have the land. Some who shared it out were communists, and some were not.**
 
 Wall version: **Land promised. Land shared. Land taken over. And not only in China.**
 

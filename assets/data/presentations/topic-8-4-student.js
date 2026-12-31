@@ -36,7 +36,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "template": {
         "visual": {
           "url": "../assets/images/commons/ethiopian-soldiers-at-a-pro-government-rally-6b28bd.jpg",
-          "alt": "A photograph, tinted green, of young people in uniform shirts and caps at a rally; they hold up spades, and a man in front raises a sickle",
+          "alt": "A photograph, tinted green, of people in uniform shirts and caps at a rally; they hold up spades, and a man in front raises a sickle",
           "credit": "Ethiopia, between 1974 and 1980 · Photographer not recorded · Public domain",
           "position": "50% 40%"
         }
@@ -541,7 +541,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "result": "Tenants stop paying rent. Then the state takes cheap grain and moves people by force. Drought and war come: at least **400,000** die.",
             "visual": {
               "url": "../assets/images/commons/ethiopian-soldiers-at-a-pro-government-rally-6b28bd.jpg",
-              "alt": "A photograph, tinted green, of young people in uniform shirts and caps at a rally; they hold up spades, and a man in front raises a sickle",
+              "alt": "A photograph, tinted green, of people in uniform shirts and caps at a rally; they hold up spades, and a man in front raises a sickle",
               "credit": "Ethiopia, 1974 to 1980 · Public domain",
               "position": "50% 40%"
             }

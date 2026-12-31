@@ -131,7 +131,7 @@
       cardDesc: 'Why people outside China fought over land, what came of it, and what one source can and cannot tell you.',
       learningTargets: [lesson.learningTargets[2].target],
       successCriteria: [lesson.successCriteria[2].criteria, lesson.successCriteria[3].criteria],
-      prompt: 'Write two paragraphs. (1) Choose TWO places: Vietnam, Ethiopia, Kerala, Iran or Guatemala. For each one, explain a cause of the movement to share out land and an effect it had on people. At least one of your two must be a place where the leader was NOT a communist, or where communists were voted in. (2) Choose ONE source from today\'s lesson. Say who made it and for whom. Then explain how that limits what we can use it for.',
+      prompt: 'Write two paragraphs. (1) Choose TWO places: Vietnam, Ethiopia, Kerala, Iran or Guatemala. For each one, explain a cause of the movement to share out land and an effect it had on people. At least one of your two must be Kerala, Iran or Guatemala. (2) Choose ONE source from today\'s lesson. Say who made it and for whom. Then explain how that limits what we can use it for.',
       responseType: 'Checkpoint 2',
       skill: 'Causation',
       terms: ['land redistribution', 'tenant', 'landlord', 'Vietnam', 'Ho Chi Minh', 'Ethiopia', 'Mengistu Haile Mariam', 'Kerala', 'Iran', 'the shah', 'White Revolution', 'Guatemala', 'Jacobo Árbenz', 'purpose', 'audience', 'limit', 'because'],
