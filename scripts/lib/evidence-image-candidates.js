@@ -123,8 +123,8 @@ module.exports = [
  {
   "topic": "8.5",
   "replaces": "Mahatma Gandhi, Salt March, 1930",
-  "file": "Bulletin de vote oui referendum 1958.jpg",
-  "search": "bulletin référendum 28 septembre 1958",
+  "file": "1958-09-28-Bulletin Referendum.jpg",
+  "search": "1958 09 28 Bulletin Referendum jpg",
   "title": "Staged 0",
   "caption": "Staged for verification only.",
   "prompt": "NOTICE what the picture shows. INFER why it was made."
@@ -132,8 +132,8 @@ module.exports = [
  {
   "topic": "8.5",
   "replaces": "Mahatma Gandhi, Salt March, 1930",
-  "file": "Referendum Guinea 1958.jpg",
-  "search": "Guinée 1958 référendum indépendance",
+  "file": "HoChiMinhTelegramToTruman1946.png",
+  "search": "HoChiMinhTelegramToTruman1946 png",
   "title": "Staged 1",
   "caption": "Staged for verification only.",
   "prompt": "NOTICE what the picture shows. INFER why it was made."
@@ -141,8 +141,8 @@ module.exports = [
  {
   "topic": "8.5",
   "replaces": "Mahatma Gandhi, Salt March, 1930",
-  "file": "Sekou Toure 1958.jpg",
-  "search": "Sékou Touré 1958 de Gaulle Conakry",
+  "file": "Vietnam France modus vivendi.JPG",
+  "search": "Vietnam France modus vivendi JPG",
   "title": "Staged 2",
   "caption": "Staged for verification only.",
   "prompt": "NOTICE what the picture shows. INFER why it was made."
@@ -150,8 +150,8 @@ module.exports = [
  {
   "topic": "8.5",
   "replaces": "Mahatma Gandhi, Salt March, 1930",
-  "file": "De Gaulle Dakar 1958.jpg",
-  "search": "de Gaulle Dakar 1958",
+  "file": "Dien Bien Phu 1954 French prisoners.jpg",
+  "search": "Dien Bien Phu 1954 French prisoners jpg",
   "title": "Staged 3",
   "caption": "Staged for verification only.",
   "prompt": "NOTICE what the picture shows. INFER why it was made."
@@ -159,8 +159,8 @@ module.exports = [
  {
   "topic": "8.5",
   "replaces": "Mahatma Gandhi, Salt March, 1930",
-  "file": "Ghana independence 1957.jpg",
-  "search": "Ghana independence 1957 Nkrumah",
+  "file": "Dien Bien Phu002.jpg",
+  "search": "Dien Bien Phu002 jpg",
   "title": "Staged 4",
   "caption": "Staged for verification only.",
   "prompt": "NOTICE what the picture shows. INFER why it was made."
@@ -168,8 +168,8 @@ module.exports = [
  {
   "topic": "8.5",
   "replaces": "Mahatma Gandhi, Salt March, 1930",
-  "file": "Nkrumah released from prison 1951.jpg",
-  "search": "Gold Coast 1951 election Nkrumah",
+  "file": "1954 Geneva Conference.jpg",
+  "search": "1954 Geneva Conference jpg",
   "title": "Staged 5",
   "caption": "Staged for verification only.",
   "prompt": "NOTICE what the picture shows. INFER why it was made."
@@ -177,8 +177,8 @@ module.exports = [
  {
   "topic": "8.5",
   "replaces": "Mahatma Gandhi, Salt March, 1930",
-  "file": "Stamp Ghana independence 1957.jpg",
-  "search": "Ghana 1957 stamp independence",
+  "file": "HA 54-59 R2 Manifestation contre le partage du Vietnam.jpg",
+  "search": "HA 54 59 R2 Manifestation contre le part",
   "title": "Staged 6",
   "caption": "Staged for verification only.",
   "prompt": "NOTICE what the picture shows. INFER why it was made."
@@ -186,8 +186,8 @@ module.exports = [
  {
   "topic": "8.5",
   "replaces": "Mahatma Gandhi, Salt March, 1930",
-  "file": "Gold Coast ballot box 1951.jpg",
-  "search": "Gold Coast election ballot",
+  "file": "Six chefs FLN - 1954.jpg",
+  "search": "Six chefs FLN   1954 jpg",
   "title": "Staged 7",
   "caption": "Staged for verification only.",
   "prompt": "NOTICE what the picture shows. INFER why it was made."
@@ -195,8 +195,8 @@ module.exports = [
  {
   "topic": "8.5",
   "replaces": "Mahatma Gandhi, Salt March, 1930",
-  "file": "Algeria independence 1962.jpg",
-  "search": "Algérie indépendance juillet 1962",
+  "file": "Semaine des barricades Alger 1960 Haute Qualité.jpg",
+  "search": "Semaine des barricades Alger 1960 Haute ",
   "title": "Staged 8",
   "caption": "Staged for verification only.",
   "prompt": "NOTICE what the picture shows. INFER why it was made."
@@ -204,8 +204,8 @@ module.exports = [
  {
   "topic": "8.5",
   "replaces": "Mahatma Gandhi, Salt March, 1930",
-  "file": "Referendum Algerie 1962.jpg",
-  "search": "référendum Algérie 1 juillet 1962",
+  "file": "Le barrage électrifié sur les frontières Est de l'Algérie.jpg",
+  "search": "Le barrage électrifié sur les frontières",
   "title": "Staged 9",
   "caption": "Staged for verification only.",
   "prompt": "NOTICE what the picture shows. INFER why it was made."
@@ -213,8 +213,8 @@ module.exports = [
  {
   "topic": "8.5",
   "replaces": "Mahatma Gandhi, Salt March, 1930",
-  "file": "Barricades Alger 1960.jpg",
-  "search": "semaine des barricades Alger 1960",
+  "file": "Moudjahiddines algériens à la montagne.jpg",
+  "search": "Moudjahiddines algériens à la montagne j",
   "title": "Staged 10",
   "caption": "Staged for verification only.",
   "prompt": "NOTICE what the picture shows. INFER why it was made."
@@ -222,8 +222,8 @@ module.exports = [
  {
   "topic": "8.5",
   "replaces": "Mahatma Gandhi, Salt March, 1930",
-  "file": "FLN leaders 1954.jpg",
-  "search": "Six chefs FLN 1954",
+  "file": "Les poseuses de bombes.jpg",
+  "search": "Les poseuses de bombes jpg",
   "title": "Staged 11",
   "caption": "Staged for verification only.",
   "prompt": "NOTICE what the picture shows. INFER why it was made."
@@ -231,8 +231,8 @@ module.exports = [
  {
   "topic": "8.5",
   "replaces": "Mahatma Gandhi, Salt March, 1930",
-  "file": "Front de liberation nationale proclamation 1 novembre 1954.jpg",
-  "search": "proclamation 1er novembre 1954 FLN",
+  "file": "Accra Riots 1.jpg",
+  "search": "Accra Riots 1 jpg",
   "title": "Staged 12",
   "caption": "Staged for verification only.",
   "prompt": "NOTICE what the picture shows. INFER why it was made."
@@ -240,8 +240,8 @@ module.exports = [
  {
   "topic": "8.5",
   "replaces": "Mahatma Gandhi, Salt March, 1930",
-  "file": "Regroupement camp Algeria.jpg",
-  "search": "camp de regroupement Algérie guerre",
+  "file": "KwameNkrumahOnGhanianIndependenceDay6March1957PostageStamp.JPG",
+  "search": "KwameNkrumahOnGhanianIndependenceDay6Mar",
   "title": "Staged 13",
   "caption": "Staged for verification only.",
   "prompt": "NOTICE what the picture shows. INFER why it was made."
@@ -249,8 +249,8 @@ module.exports = [
  {
   "topic": "8.5",
   "replaces": "Mahatma Gandhi, Salt March, 1930",
-  "file": "Dien Bien Phu prisoners 1954.jpg",
-  "search": "Dien Bien Phu 1954",
+  "file": "25 pesewas (1958).jpg",
+  "search": "25 pesewas  1958  jpg",
   "title": "Staged 14",
   "caption": "Staged for verification only.",
   "prompt": "NOTICE what the picture shows. INFER why it was made."
@@ -258,8 +258,8 @@ module.exports = [
  {
   "topic": "8.5",
   "replaces": "Mahatma Gandhi, Salt March, 1930",
-  "file": "Geneva Conference 1954.jpg",
-  "search": "Geneva Conference 1954 Indochina",
+  "file": "The National Archives UK - CO 1069-124-8.jpg",
+  "search": "The National Archives UK   CO 1069 124 8",
   "title": "Staged 15",
   "caption": "Staged for verification only.",
   "prompt": "NOTICE what the picture shows. INFER why it was made."
@@ -267,8 +267,8 @@ module.exports = [
  {
   "topic": "8.5",
   "replaces": "Mahatma Gandhi, Salt March, 1930",
-  "file": "Angola war of independence soldiers.jpg",
-  "search": "Angola colonial war Portuguese soldiers 1960s",
+  "file": "Independence Arch - Accra, Ghana1.jpg",
+  "search": "Independence Arch   Accra, Ghana1 jpg",
   "title": "Staged 16",
   "caption": "Staged for verification only.",
   "prompt": "NOTICE what the picture shows. INFER why it was made."
@@ -276,8 +276,8 @@ module.exports = [
  {
   "topic": "8.5",
   "replaces": "Mahatma Gandhi, Salt March, 1930",
-  "file": "Carnation Revolution 1974.jpg",
-  "search": "25 de Abril 1974 Lisboa soldados cravos",
+  "file": "All India Muslim League Working Committee Lahore 1940.jpg",
+  "search": "All India Muslim League Working Committe",
   "title": "Staged 17",
   "caption": "Staged for verification only.",
   "prompt": "NOTICE what the picture shows. INFER why it was made."
@@ -285,8 +285,8 @@ module.exports = [
  {
   "topic": "8.5",
   "replaces": "Mahatma Gandhi, Salt March, 1930",
-  "file": "Purna Swaraj resolution 1929.jpg",
-  "search": "Congress Lahore 1929 Nehru session",
+  "file": "All India Muslim league conference 1906 attendees in Dhaka.jpg",
+  "search": "All India Muslim league conference 1906 ",
   "title": "Staged 18",
   "caption": "Staged for verification only.",
   "prompt": "NOTICE what the picture shows. INFER why it was made."
@@ -294,8 +294,8 @@ module.exports = [
  {
   "topic": "8.5",
   "replaces": "Mahatma Gandhi, Salt March, 1930",
-  "file": "Muslim League Lahore 1940.jpg",
-  "search": "Muslim League Lahore session March 1940",
+  "file": "Lahore Resolution News BurhanAhmed.png",
+  "search": "Lahore Resolution News BurhanAhmed png",
   "title": "Staged 19",
   "caption": "Staged for verification only.",
   "prompt": "NOTICE what the picture shows. INFER why it was made."
@@ -303,8 +303,8 @@ module.exports = [
  {
   "topic": "8.5",
   "replaces": "Mahatma Gandhi, Salt March, 1930",
-  "file": "Quit India movement.jpg",
-  "search": "Quit India 1942",
+  "file": "First meeting session of the Indian National Congress in Bombay, 1885.jpg",
+  "search": "First meeting session of the Indian Nati",
   "title": "Staged 20",
   "caption": "Staged for verification only.",
   "prompt": "NOTICE what the picture shows. INFER why it was made."
@@ -312,8 +312,8 @@ module.exports = [
  {
   "topic": "8.5",
   "replaces": "Mahatma Gandhi, Salt March, 1930",
-  "file": "Nehru Tryst with destiny.jpg",
-  "search": "Nehru midnight 14 August 1947 Constituent Assembly",
+  "file": "The Indian National Congress moves toward independence.cropped.jpg",
+  "search": "The Indian National Congress moves towar",
   "title": "Staged 21",
   "caption": "Staged for verification only.",
   "prompt": "NOTICE what the picture shows. INFER why it was made."
@@ -321,8 +321,8 @@ module.exports = [
  {
   "topic": "8.5",
   "replaces": "Mahatma Gandhi, Salt March, 1930",
-  "file": "Biafra pound.jpg",
-  "search": "Biafra one pound note",
+  "file": "Lord Mountbatten meets Nehru, Jinnah and other Leaders to plan Partition of India.jpg",
+  "search": "Lord Mountbatten meets Nehru, Jinnah and",
   "title": "Staged 22",
   "caption": "Staged for verification only.",
   "prompt": "NOTICE what the picture shows. INFER why it was made."
@@ -330,8 +330,8 @@ module.exports = [
  {
   "topic": "8.5",
   "replaces": "Mahatma Gandhi, Salt March, 1930",
-  "file": "Ojukwu 1967.jpg",
-  "search": "Ojukwu Biafra 1967",
+  "file": "Cabinet mission to india1946.jpg",
+  "search": "Cabinet mission to india1946 jpg",
   "title": "Staged 23",
   "caption": "Staged for verification only.",
   "prompt": "NOTICE what the picture shows. INFER why it was made."
@@ -339,8 +339,8 @@ module.exports = [
  {
   "topic": "8.5",
   "replaces": "Mahatma Gandhi, Salt March, 1930",
-  "file": "Biafra map.png",
-  "search": "Republic of Biafra 1967 map",
+  "file": "Embarque.jpg",
+  "search": "Embarque jpg",
   "title": "Staged 24",
   "caption": "Staged for verification only.",
   "prompt": "NOTICE what the picture shows. INFER why it was made."
@@ -348,8 +348,8 @@ module.exports = [
  {
   "topic": "8.5",
   "replaces": "Mahatma Gandhi, Salt March, 1930",
-  "file": "Referendum Quebec 1980.jpg",
-  "search": "référendum Québec 1980 Oui Non",
+  "file": "Sempreatentos...aoperigo!.jpg",
+  "search": "Sempreatentos   aoperigo! jpg",
   "title": "Staged 25",
   "caption": "Staged for verification only.",
   "prompt": "NOTICE what the picture shows. INFER why it was made."
@@ -357,8 +357,8 @@ module.exports = [
  {
   "topic": "8.5",
   "replaces": "Mahatma Gandhi, Salt March, 1930",
-  "file": "Rene Levesque 1980.jpg",
-  "search": "René Lévesque référendum 1980",
+  "file": "Propagandalançadadeavião....jpg",
+  "search": "Propagandalançadadeavião    jpg",
   "title": "Staged 26",
   "caption": "Staged for verification only.",
   "prompt": "NOTICE what the picture shows. INFER why it was made."
@@ -366,8 +366,8 @@ module.exports = [
  {
   "topic": "8.5",
   "replaces": "Mahatma Gandhi, Salt March, 1930",
-  "file": "Bulletin vote referendum Quebec 1995.jpg",
-  "search": "Quebec referendum ballot 1995",
+  "file": "Luanda,desfilemilitar.jpg",
+  "search": "Luanda,desfilemilitar jpg",
   "title": "Staged 27",
   "caption": "Staged for verification only.",
   "prompt": "NOTICE what the picture shows. INFER why it was made."
@@ -375,8 +375,8 @@ module.exports = [
  {
   "topic": "8.5",
   "replaces": "Mahatma Gandhi, Salt March, 1930",
-  "file": "Nasser Suez 1956.jpg",
-  "search": "Nasser Suez canal nationalization 1956",
+  "file": "Revolução dos Cravos.jpg",
+  "search": "Revolução dos Cravos jpg",
   "title": "Staged 28",
   "caption": "Staged for verification only.",
   "prompt": "NOTICE what the picture shows. INFER why it was made."
@@ -384,8 +384,8 @@ module.exports = [
  {
   "topic": "8.5",
   "replaces": "Mahatma Gandhi, Salt March, 1930",
-  "file": "British troops leave Suez 1956.jpg",
-  "search": "evacuation British troops Port Said 1956",
+  "file": "AssaltonaMatadaSanga.jpg",
+  "search": "AssaltonaMatadaSanga jpg",
   "title": "Staged 29",
   "caption": "Staged for verification only.",
   "prompt": "NOTICE what the picture shows. INFER why it was made."
@@ -393,8 +393,8 @@ module.exports = [
  {
   "topic": "8.5",
   "replaces": "Mahatma Gandhi, Salt March, 1930",
-  "file": "Affiche referendum 1958 oui.jpg",
-  "search": "affiche référendum 1958 oui",
+  "file": "ASC Leiden - Rietveld Collection - Nigeria 1970 - 1973 - 01 - 093 New Nigerian newspaper page 7 January 1970. End of the Nigerian civil war with Biafra.jpg",
+  "search": "ASC Leiden   Rietveld Collection   Niger",
   "title": "Staged 30",
   "caption": "Staged for verification only.",
   "prompt": "NOTICE what the picture shows. INFER why it was made."
@@ -402,9 +402,99 @@ module.exports = [
  {
   "topic": "8.5",
   "replaces": "Mahatma Gandhi, Salt March, 1930",
-  "file": "Tirailleurs senegalais 1950s.jpg",
-  "search": "tirailleurs sénégalais Dakar 1950s",
+  "file": "Disabled Biafran war veterans.jpg",
+  "search": "Disabled Biafran war veterans jpg",
   "title": "Staged 31",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ },
+ {
+  "topic": "8.5",
+  "replaces": "Mahatma Gandhi, Salt March, 1930",
+  "file": "Nigeria states-1967-1976.png",
+  "search": "Nigeria states 1967 1976 png",
+  "title": "Staged 32",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ },
+ {
+  "topic": "8.5",
+  "replaces": "Mahatma Gandhi, Salt March, 1930",
+  "file": "Oui1995referendum.jpg",
+  "search": "Oui1995referendum jpg",
+  "title": "Staged 33",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ },
+ {
+  "topic": "8.5",
+  "replaces": "Mahatma Gandhi, Salt March, 1930",
+  "file": "Non au référendum 1995.png",
+  "search": "Non au référendum 1995 png",
+  "title": "Staged 34",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ },
+ {
+  "topic": "8.5",
+  "replaces": "Mahatma Gandhi, Salt March, 1930",
+  "file": "René Lévesque BAnQ (restored).jpg",
+  "search": "René Lévesque BAnQ  restored  jpg",
+  "title": "Staged 35",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ },
+ {
+  "topic": "8.5",
+  "replaces": "Mahatma Gandhi, Salt March, 1930",
+  "file": "Maitres chez nous 1962.jpg",
+  "search": "Maitres chez nous 1962 jpg",
+  "title": "Staged 36",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ },
+ {
+  "topic": "8.5",
+  "replaces": "Mahatma Gandhi, Salt March, 1930",
+  "file": "Ahmed Sékou Touré na obisku v Ljubljani 1961 (3).jpg",
+  "search": "Ahmed Sékou Touré na obisku v Ljubljani ",
+  "title": "Staged 37",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ },
+ {
+  "topic": "8.5",
+  "replaces": "Mahatma Gandhi, Salt March, 1930",
+  "file": "President John F. Kennedy with President of Guinea, Ahmed Sékou Touré (02).jpg",
+  "search": "President John F  Kennedy with President",
+  "title": "Staged 38",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ },
+ {
+  "topic": "8.5",
+  "replaces": "Mahatma Gandhi, Salt March, 1930",
+  "file": "Nasser and Quwatli clasp hands.jpg",
+  "search": "Nasser and Quwatli clasp hands jpg",
+  "title": "Staged 39",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ },
+ {
+  "topic": "8.5",
+  "replaces": "Mahatma Gandhi, Salt March, 1930",
+  "file": "British tanks in Port Said.jpg",
+  "search": "British tanks in Port Said jpg",
+  "title": "Staged 40",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ },
+ {
+  "topic": "8.5",
+  "replaces": "Mahatma Gandhi, Salt March, 1930",
+  "file": "AfrOcFr 1947 SW48.JPG",
+  "search": "AfrOcFr 1947 SW48 JPG",
+  "title": "Staged 41",
   "caption": "Staged for verification only.",
   "prompt": "NOTICE what the picture shows. INFER why it was made."
  }
