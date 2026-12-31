@@ -152,7 +152,7 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "A **nationalist** believes that their people should govern themselves. Nationalists did not all ask for the same thing.",
           "**A share.** The **Indian National Congress**, founded in 1885, first asked for more Indians in the government of India.",
-          "**Autonomy.** By the 1920s many in the Congress wanted what Canada had. In March 1946 **Ho Chi Minh** signed a paper that called Vietnam \"a free state\" inside the French Union.",
+          "**Autonomy.** By the 1920s many in the Congress wanted what Canada had. **Ho Chi Minh** declared Vietnam independent in 1945. In March 1946, with French troops arriving, he accepted less: \"a free state\" inside the French Union.",
           "**Independence.** The Congress called for complete independence in December 1929. In 1949 **Kwame Nkrumah** started a party in the Gold Coast with the slogan \"Self-Government Now.\"",
           "**Independence that is real.** Egypt was free on paper from 1922, but British soldiers stayed. **Gamal Abdel Nasser** and other officers removed the king in 1952. The last British soldiers left in June 1956, and a month later Nasser took over the company that ran the Suez Canal."
         ],
@@ -188,18 +188,18 @@ window.BEHISTORICAL_LESSON = {
         ],
         image: {
           title: "Dien Bien Phu, 1954",
-          caption: "French soldiers in a trench at Dien Bien Phu. The base fell on 7 May 1954 after a siege of eight weeks. Public domain, United States government.",
-          url: "../assets/images/commons/dien-bien-phu002-2b9d61.jpg",
-          sourceUrl: "https://commons.wikimedia.org/wiki/File:Dien_Bien_Phu002.jpg"
+          caption: "Soldiers of the French side walk as prisoners after Dien Bien Phu fell on 7 May 1954. The siege had lasted eight weeks. AFP. Public domain (Wikimedia Commons).",
+          url: "../assets/images/commons/dien-bien-phu-1954-french-prisoners-c52799.jpg",
+          sourceUrl: "https://commons.wikimedia.org/wiki/File:Dien_Bien_Phu_1954_French_prisoners.jpg"
         }
       },
       {
         title: "V. Why Two Roads?",
         bullets: [
           "Start with what was alike. Look back at your page. On both roads, who asked? Who was arrested? How did it end?",
-          "Now the answers that the empires gave. **Settlers:** about a million Europeans lived in Algeria, one person in ten.",
-          "**The law:** France said that Algeria was part of France. Portugal called Angola a province.",
-          "**Politics at home:** Portugal was a dictatorship, so nobody could vote the war away.",
+          "Now three things that help to explain why an empire said no. **Who lived there:** about a million Europeans lived in Algeria, one person in ten.",
+          "**What the empire called the place:** France said that Algeria was part of France. Portugal called Angola a province.",
+          "**What was happening at home:** Portugal was a dictatorship, so nobody could vote the war away.",
           "Then test those reasons on Vietnam, which had few French settlers. What was going on in France in 1946?"
         ],
         image: {
@@ -215,7 +215,7 @@ window.BEHISTORICAL_LESSON = {
           "Empires had drawn borders around many different peoples. Some of those peoples wanted another border, or more say inside it.",
           "**A religious movement.** The **Muslim League** spoke for Muslims in British India, about a quarter of the people. In 1940 it called for \"independent states\" where most people were Muslim. In 1946 it accepted, for a few weeks, a plan for self-rule inside one India.",
           "**An ethnic and regional movement.** Britain had joined many peoples into one colony, Nigeria. After thousands of **Igbo** people were killed in 1966, the southeast declared itself a country, **Biafra**, in 1967. Nigeria fought to stop it. Between 500,000 and 3 million people died, most of them from hunger, by most estimates.",
-          "**A movement with a ballot.** Many **Québécois** in Canada wanted a Québec that made its own laws and still shared a currency. They voted in **1980** (about 60 in 100 said No) and in **1995** (No won by about one vote in a hundred)."
+          "**A movement with a ballot.** Britain took Québec from France in 1763 and later joined it with other colonies to make Canada. Many **Québécois** wanted a Québec that made its own laws and still shared a currency. They voted in **1980** (about 60 in 100 said No) and in **1995** (No won by about one vote in a hundred)."
         ],
         image: {
           title: "Lahore, March 1940",
@@ -247,7 +247,7 @@ window.BEHISTORICAL_LESSON = {
     sourceUrl: "../assets/images/instructional-maps/topic-8-5.svg",
     caption: "A BeHistorical instructional map: six places that became independent between 1947 and 1975, and three places where a movement wanted something else. It is drawn with modern outlines, so its borders are not exactly those of the time.",
     intro: "Two colors for two roads. Three dots for three movements.",
-    prompt: "Find Guinea's part of the map, French West Africa, and then Algeria. They are neighbors, and France ruled both. Which road did each one take? Next, find the three dots. Which dot lies inside a place that left its empire by talks? Then name one thing about these roads that a map cannot show you.",
+    prompt: "Find French West Africa (Guinea was one of its eight colonies) and then Algeria. They are neighbors, and France ruled both. Which road did each one take? Next, find the three dots. Which dot lies inside a shaded place, and what color is it? Then name one thing about these roads that a map cannot show you.",
     notes: [
       "**Gold** marks places that left their empire by talks. **Purple** marks places that left after a war for independence.",
       "French West Africa was eight colonies. Guinea became independent in 1958 and the other seven in 1960.",

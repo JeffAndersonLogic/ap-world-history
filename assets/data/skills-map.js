@@ -16315,7 +16315,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "01",
           "module": "Map & Geography Check",
           "label": "Module 01, Map & Geography Check",
-          "prompt": "Find Guinea's part of the map, French West Africa, and then Algeria. They are neighbors, and France ruled both. Which road did each one take? Next, find the three dots. Which dot lies inside a place that left its empire by talks? Then name one thing about these roads that a map cannot show you.",
+          "prompt": "Find French West Africa (Guinea was one of its eight colonies) and then Algeria. They are neighbors, and France ruled both. Which road did each one take? Next, find the three dots. Which dot lies inside a shaded place, and what color is it? Then name one thing about these roads that a map cannot show you.",
           "skill": "",
           "skills": [],
           "skillRaw": "",

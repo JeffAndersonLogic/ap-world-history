@@ -178,7 +178,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
               {
                 "when": "1946",
                 "name": "Ho Chi Minh",
-                "text": "A \"free state\" inside the **French Union**"
+                "text": "Declares independence in **1945**, then accepts a \"free state\""
               }
             ]
           },
@@ -417,12 +417,12 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "visual": {
-              "url": "../assets/images/commons/dien-bien-phu002-2b9d61.jpg",
-              "alt": "A black-and-white photograph of a soldier in a helmet looking up from a trench in churned-up ground, with another soldier behind him",
-              "credit": "French troops at Dien Bien Phu, 1954 · Public domain",
+              "url": "../assets/images/commons/dien-bien-phu-1954-french-prisoners-c52799.jpg",
+              "alt": "A black-and-white photograph of a very long column of soldiers walking across open ground, some with bandages or walking sticks, with armed guards beside them",
+              "credit": "Prisoners after Dien Bien Phu, 1954 · AFP · Public domain (Wikimedia Commons)",
               "position": "50% 50%"
             },
-            "caption": "1954: French soldiers at Dien Bien Phu."
+            "caption": "1954: soldiers of the French side, prisoners after Dien Bien Phu."
           }
         ]
       }
@@ -577,8 +577,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "name": "War",
           "items": [
             "The empire refused, or the talks broke down",
-            "Years of fighting",
-            "Civilians killed"
+            "Years of war",
+            "Many thousands dead"
           ]
         },
         "both": [
@@ -777,7 +777,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "template": {
         "place": "Québec, Canada · 20 May 1980",
         "question": "May the government of Québec bargain with Canada for a new agreement?",
-        "note": "Our short version. The real question ran to more than **100 words**. It proposed that Québec make its own laws and still share a **currency** with Canada.",
+        "note": "Britain took Québec from France in **1763** and made it part of Canada in **1867**. The question is our short version. The real one proposed that Québec make its own laws and still share a **currency** with Canada.",
         "slips": [
           {
             "word": "Oui",
@@ -836,7 +836,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "rows": [
               {
                 "name": "Vietnam",
-                "asked": "A \"free state\"",
+                "asked": "Independence, then a \"free state\"",
                 "answer": "An agreement, then shells",
                 "end": "Dien Bien Phu, 1954"
               },
@@ -884,7 +884,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "largeLabels": true,
         "frame": "{{one event}} is connected to {{another event}} because {{what the first did to the second}}. I can tell because {{a date or a detail}}.",
         "exampleLabel": "Filled in, for two events from today",
-        "example": "**The shooting of three ex-soldiers in Accra** is connected to **Nkrumah's election from prison** because **it made many people angry enough to join a party that wanted self-government now**. I can tell because **the shooting was in 1948 and his new party won the vote three years later**."
+        "example": "**The shooting of three ex-soldiers in Accra** is connected to **Nkrumah's election from prison** because **it helped to build support for a party that wanted self-government now**. I can tell because **riots followed the shooting, and then Britain agreed to an election, which his party won**."
       }
     },
     {

@@ -73,3 +73,21 @@ NARROWED, REMOVED or NEEDS JEFF.
 | 65 | The United States paid a large part of France's costs in the war in Vietnam | Deck | Standard accounts: most of the cost by 1954 | VERIFIED |
 | 66 | Four African states recognized Biafra | Deck notes | Tanzania, Gabon, Ivory Coast and Zambia, 1968 | VERIFIED |
 | 67 | Relief flights landed at night on a widened road at Uli, with lights on only for moments | Picture prompt only | Several accounts of the church airlift. They differ on the length of the strip and on the lights | NARROWED |
+
+## Review findings
+
+### Pass 1, 2026-12-31: the page reviewer (11 findings). All supported, all fixed.
+
+| Finding | What was done |
+|---|---|
+| Checkpoint 1 asks for a border or union an empire made, and no required page said so for Québec | The First & 10, lecture card and ballot slide now say that Britain took Québec from France in 1763 and joined it to Canada in 1867 |
+| Ho Chi Minh was taught as wanting only autonomy | Every surface now says that he declared independence in 1945 and accepted less in March 1946 |
+| The map question had two right answers, and sent students to find an unlabeled Guinea | Question rewritten |
+| The First & 10 finished the Skill Builder's task | That sentence now speaks of what France had learned about the cost of war, without the three linked events |
+| A callout answered First & 10 question 3 | Now a question |
+| The worked example on the sentence-frame slide proved a link by dates alone | It now names what came between the two events, and says "helped to" |
+| "Civilians killed" shown as true of war only | Now "many thousands dead"; people were killed on the road of talks too |
+| The Gold Coast is not "next door" to Senegal | "Down the Coast" |
+| Lecture card V called settlers an "answer that the empires gave" | List relabeled to match the First & 10 |
+| The Dien Bien Phu trench photograph showed an undressed soldier | Replaced with the photograph of the prisoners |
+| The same photograph's maker was credited without a source | Gone with the photograph |
