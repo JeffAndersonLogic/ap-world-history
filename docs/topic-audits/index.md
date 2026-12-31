@@ -54,7 +54,7 @@ in this folder, the schedule, and git history.
 | 5.1 | 2026-11-30 | 2026-12-01 | Fresh | 2026-12-01 | `topic-5-1-2026-12-01.md` |
 | 5.2 | 2026-12-02 | 2026-12-03 | Stale | 2026-10-21 | `topic-5-2-2026-10-21.md` |
 | 5.3 | 2026-12-08 | 2026-12-09 | Stale | 2026-12-03 | `topic-5-3-2026-12-03.md` |
-| 5.6 | 2027-01-05 | 2027-01-06 | Stale | 2026-10-24 | `topic-5-6-2026-10-24.md` |
+| 5.6 | 2027-01-05 | 2027-01-06 | Fresh | 2026-12-30 | `topic-5-6-2026-12-30.md` |
 | 5.57 | 2027-01-07 | 2027-01-08 | Never | - | - |
 | 5.89 | 2027-01-11 | 2027-01-12 | Never | - | - |
 | 7.8 | 2027-02-11 | 2027-02-12 | Fresh | 2026-12-28 | `topic-7-8-2026-12-28.md` |
@@ -63,8 +63,8 @@ in this folder, the schedule, and git history.
 
 | State | Topics | Meaning |
 |---|---|---|
-| Fresh | 2 | audited, and nothing has changed since |
-| Stale | 15 | the topic changed after its audit |
+| Fresh | 3 | audited, and nothing has changed since |
+| Stale | 14 | the topic changed after its audit |
 | Review | 0 | a file shared across the unit changed after its audit |
 | Never | 22 | no audit record exists |
 

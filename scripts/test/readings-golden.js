@@ -400,7 +400,11 @@ const approvedUnit4Rewrite = !fromDisk && fs.existsSync(unit4SourcePath)
 // (docs/UNITS-5-AND-6-ACCURACY-REVIEW-2026-12-27.md). In 5.3 and 5.9 urbanization is a growing
 // share of people living in towns, not city growth alone. In 5.5 the closing summary no longer has
 // coal driving the telegraph. Against the blob 0167a05c only those sentences changed.
-const APPROVED_UNIT5_REWRITE_BLOB = 'acf26332c082a8efaa0778a43d6523d6e6b16789';
+// 2026-12-30: Topic 5.6 audit (docs/topic-audits/topic-5-6-2026-12-30.md). Two wordings in 5.6:
+// "Topic 5.5 tells how" for "showed how", because the January class reads 5.6 before 5.5; and
+// "Muhammad Ali also sent" for "he also sent", whose "he" had no name in its paragraph. Approved
+// under Jeff's standing rule of 2026-10-12. Against the blob acf26332 only those sentences changed.
+const APPROVED_UNIT5_REWRITE_BLOB = '9067a784a67d942560ba5590fe373aa694822435';
 const unit5SourcePath = path.join(ROOT, 'scripts', 'lib', 'reading-content', 'unit-5.js');
 const approvedUnit5Rewrite = !fromDisk && fs.existsSync(unit5SourcePath)
   && gitBlobSha(fs.readFileSync(unit5SourcePath, 'utf8')) === APPROVED_UNIT5_REWRITE_BLOB;

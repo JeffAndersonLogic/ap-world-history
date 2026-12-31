@@ -1540,7 +1540,7 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "Topic 5.4 followed the factory as it spread from Britain to other parts of Europe, the United States, Russia, and Japan. Topic 5.5 showed how steam, steel, railroads, and the telegraph let industry make far more and reach far farther. In Britain and the United States, most of the first factories were built by private owners and investors, people such as Richard Arkwright or the Boston merchants who paid for the mills at Lowell."
+            "html": "Topic 5.4 followed the factory as it spread from Britain to other parts of Europe, the United States, Russia, and Japan. Topic 5.5 tells how steam, steel, railroads, and the telegraph let industry make far more and reach far farther. In Britain and the United States, most of the first factories were built by private owners and investors, people such as Richard Arkwright or the Boston merchants who paid for the mills at Lowell."
           },
           {
             "type": "p",
@@ -1575,7 +1575,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "With the money from its crop monopolies, first on grain and other crops and from the 1820s above all on cotton, the government built factories from the late 1810s: cotton mills, and works for weapons, sugar, and other goods, with machines bought in Europe and European experts to run them. By the early 1830s about 30 cotton mills employed about 30,000 workers, many of them making cloth and uniforms for the army. The workers did not choose these jobs. They were drafted, the way Egyptian peasants had long been made to dig canals. From 1822 peasants were drafted into the army, too. Forcing people to serve is called <span class=\"kt\">conscription</span>, and by the early 1830s the army had about 130,000 soldiers. In the 1820s he also sent Egyptian students to Europe to learn its sciences. He controlled Egypt's trade, so he could limit how much cheap British cloth came in, to protect the new mills."
+            "html": "With the money from its crop monopolies, first on grain and other crops and from the 1820s above all on cotton, the government built factories from the late 1810s: cotton mills, and works for weapons, sugar, and other goods, with machines bought in Europe and European experts to run them. By the early 1830s about 30 cotton mills employed about 30,000 workers, many of them making cloth and uniforms for the army. The workers did not choose these jobs. They were drafted, the way Egyptian peasants had long been made to dig canals. From 1822 peasants were drafted into the army, too. Forcing people to serve is called <span class=\"kt\">conscription</span>, and by the early 1830s the army had about 130,000 soldiers. In the 1820s Muhammad Ali also sent Egyptian students to Europe to learn its sciences. He controlled Egypt's trade, so he could limit how much cheap British cloth came in, to protect the new mills."
           }
         ],
         "callout": {

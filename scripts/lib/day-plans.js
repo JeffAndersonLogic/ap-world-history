@@ -63,7 +63,7 @@ const DAY_PLANS = [
     // Shared by both rooms, said once.
     notes: [
       'Skip the 5.6 deck\'s BeReady slide (slide 2) on this day. Its questions retrieve 5.3, 5.4 and 5.5, and this class meets 5.5 on Day 2; the opener and its bridge stand in for it.',
-      'The 5.6 First & 10 says "Topic 5.5 showed how steam, steel, railroads, and the telegraph let industry make far more and reach far farther." This class meets 5.5 next class. If a student asks, say so; the reading does not need it to make sense.',
+      'The 5.6 First & 10 says "Topic 5.5 tells how steam, steel, railroads, and the telegraph let industry make far more and reach far farther." This class meets 5.5 next class. If a student asks, say so; the reading does not need it to make sense.',
       'Work Time runs the four modules on the 5.6 deck\'s Work Time slide, in order. The minutes below replace the deck\'s own run of show for this day. Homework, as the board and Canvas say: finish Checkpoint 2, and any other required 5.6 module you did not complete in class.',
       'The deck\'s last slide says "Next, Topic 5.7." The next class is Topics 5.5 and 5.7 together, so say both.'
     ],

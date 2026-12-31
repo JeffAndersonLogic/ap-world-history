@@ -468,7 +468,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "label": "Reform",
             "left": "One ruler's project, run with drafted workers",
-            "right": "Reform of the whole society first"
+            "right": "Reform of the whole society as it built industry"
           },
           {
             "label": "Coal",
