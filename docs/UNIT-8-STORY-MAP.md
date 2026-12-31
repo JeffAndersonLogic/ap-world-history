@@ -10,7 +10,8 @@ Concept sentences.
 requires a unit map before a unit's first story and Unit 8 had none.** Under Jeff's standing rule of
 2026-10-12, the parts the 8.1 build depends on (the unit spine, the 8.1 section, the splits between 8.1
 and 8.2, 8.3, 8.5 and 8.6, and the hand-off) go through the 8.1 independent reviewer loop. The 8.2 section goes through
-the 8.2 loop, and the 8.3 section through the 8.3 loop. **The 8.4 to 8.9 sections are proposals for Jeff.** Each topic build starts from this page; if Jeff changes a topic
+the 8.2 loop, the 8.3 section through the 8.3 loop, and the 8.4 section through the 8.4 loop. **The 8.5 to 8.9
+sections are proposals for Jeff.** Each topic build starts from this page; if Jeff changes a topic
 section, that build follows his change.
 
 Drafted from the CED source file, `docs/UNIT-8-DEEP-AUDIT.md` (kept where it agrees with the CED), the
@@ -105,10 +106,19 @@ origins to have profound effects on economic, political, social, and cultural as
 
 ### 8.4 Spread of Communism After 1900
 
-- **Story spine (proposal):** in China, invasion and civil war brought communists to power, and the state's
-  control of the economy cost millions of lives; elsewhere, movements to share out land took several forms.
-- **Reasoning move:** Causation (pp. 141 and 142), answering LOs D and E. Suggested skill 2.C.
-- **This topic owns:** KC-6.2.I.i, KC-6.3.I.A.ii and KC-6.2.II.D.i.
+- **Story spine (built 2026-12-31, `docs/TOPIC-8-4-STORY-DRAFT.md`):** in China, trouble at home and Japan's
+  invasion opened the door, and a promise of land helped communists win. Then the government that had shared out
+  the land took control of it, and tens of millions starved. In Africa, other parts of Asia and Latin America,
+  people also fought over who should have the land. Some who shared it out were communists, and some were not.
+- **Reasoning move:** Causation (pp. 141 and 142), answering LOs D and E. Suggested skill 2.C, Sourcing and
+  Situation (p. 147).
+- **This topic owns:** KC-6.2.I.i, KC-6.3.I.A.ii and KC-6.2.II.D.i: the Chinese revolution, the Great Leap
+  Forward, and land redistribution in Vietnam, Ethiopia, Kerala and Iran (the CED's four optional examples) and
+  in Guatemala (added because the Key Concept names Latin America).
+- **Bridge only:** Hanoi in 1945 (8.1); the 1954 coup in Guatemala and China in Korea (8.3); how Vietnam and
+  other colonies won independence (8.5); how new governments ran their economies (8.6).
+- **Hands to 8.5:** "In Vietnam the fight over land was also a fight to be free of France. How did colonies
+  leave their empires?"
 
 ### 8.5 Decolonization After 1900
 
