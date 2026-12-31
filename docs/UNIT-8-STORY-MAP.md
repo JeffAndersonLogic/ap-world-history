@@ -93,7 +93,7 @@ origins to have profound effects on economic, political, social, and cultural as
 
 - **Story spine (built 2026-12-30, `docs/TOPIC-8-3-STORY-DRAFT.md`):** to keep their influence, the two
   superpowers reached for the same three tools: alliances, nuclear weapons and other people's wars. What
-  differed most was what happened when somebody said no. The two never openly fought each other, and
+  differed most was what happened when somebody said no. The two never fought a full war against each other, and
   people in Korea, Angola and Nicaragua paid the price.
 - **Reasoning move:** Comparison (pp. 141 and 142), answering LO C. Suggested skill 5.B, Making Connections (p. 146).
 - **This topic owns:** KC-6.2.IV.D: NATO and the Warsaw Pact, nuclear proliferation, and the proxy wars in

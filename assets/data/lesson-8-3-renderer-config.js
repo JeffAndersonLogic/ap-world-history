@@ -81,7 +81,7 @@
     intro: 'October 1962. The two superpowers are close to war over missiles in Cuba. Everybody is jumpy.',
     detail: 'Around midnight a guard sees something climbing the fence.',
     text: 'It was around midnight, late in October 1962. The two superpowers were close to war over missiles in Cuba, and everybody was jumpy. At an air base in Duluth, Minnesota, a guard saw something climbing the fence. The guard shot at the shape and set off the alarm that means somebody is trying to break in. The alarm rang at other bases too. At Volk Field, in Wisconsin, it had been wired wrongly. Instead of the alarm for a break-in, pilots heard the one that means take off now. Their planes carried nuclear weapons. The pilots believed that a war had started. Before they could take off, the mistake was found. In the best-known account an officer drove a car out to the planes, flashing its lights to stop them. And the enemy at the fence? It was a bear. The story comes from Scott Sagan, who studied military records of accidents with nuclear weapons. The accounts do not agree on every detail.',
-    prompt: 'Deterrence says that nobody will start a nuclear war on purpose. In two or three sentences, say what the bear adds to that idea. Then say which would worry you more in October 1962, an enemy or an accident, and why.'
+    prompt: 'Deterrence is meant to make both sides too afraid to start a nuclear war on purpose. In two or three sentences, say what the bear adds to that idea. Then say which would worry you more in October 1962, an enemy or an accident, and why.'
   };
 
   lesson.skillBuilder = {
@@ -90,7 +90,7 @@
     intro: 'To connect two events you have to say how one of them shaped the other. In class you watched it done with West Germany and the Warsaw Pact. Now do it with two events on opposite sides of the world.',
     steps: [
       { label: 'Event one: Korea, June 1950', text: 'North Korea, with Stalin\'s approval and Soviet weapons, invades South Korea. The fighting is more than 4,000 miles from Berlin.' },
-      { label: 'NATO before', text: 'The treaty of April 1949 is a promise on paper. It has twelve members. There is no shared headquarters and no shared commander.' },
+      { label: 'NATO before', text: 'The treaty of April 1949 has twelve members. Their officers meet to plan how to defend Europe. But no single commander is in charge of NATO\'s forces there, and there is no headquarters to run them.' },
       { label: 'NATO after', text: 'In December 1950 an American general, Dwight Eisenhower, is named commander of NATO\'s forces in Europe. More American troops are sent across the Atlantic. In 1952 Greece and Turkey join.' },
       { label: 'A clue', text: 'The historians of the US State Department write that the attack "was widely viewed at the time to be an example of communist aggression directed by Moscow." "Aggression" means attacking first.' },
       { label: 'Ask: what is the link?', text: 'A date before another date is not a link. Why would people in Western Europe look at Korea, split by a line, and think about the line that split Germany?' }
@@ -101,7 +101,7 @@
   lesson.checkpoints = [
     {
       title: 'Checkpoint 1: A Move and Its Answer',
-      subtitle: 'Checks Learning Target 1 and Success Criteria 1 and 2.',
+      subtitle: 'Checks part of Learning Target 1 (you choose one pair of moves and one alliance) and Success Criteria 1 and 2.',
       cardDesc: 'How a move by one superpower was connected to a move by the other, and how an alliance kept a superpower\'s influence.',
       learningTargets: [lesson.learningTargets[0].target],
       successCriteria: [lesson.successCriteria[0].criteria, lesson.successCriteria[1].criteria],
@@ -113,7 +113,7 @@
     },
     {
       title: 'Checkpoint 2: Other People\'s Wars, and Who Could Say No',
-      subtitle: 'Checks Learning Targets 2 and 3 and Success Criteria 3 and 4.',
+      subtitle: 'Checks Learning Target 2 (you choose one of the three wars), Learning Target 3, and Success Criteria 3 and 4.',
       cardDesc: 'One proxy war from the inside, and then a comparison of the two superpowers.',
       learningTargets: [lesson.learningTargets[1].target, lesson.learningTargets[2].target],
       successCriteria: [lesson.successCriteria[2].criteria, lesson.successCriteria[3].criteria],
@@ -158,12 +158,12 @@
     {
       title: 'Two Leaders Say No, 1956 and 1966',
       label: 'Letters · quoted',
-      alt: 'Two quotations. Hungary, 1956: “... new Soviet military units entered Hungary ...” and the government “terminated the Warsaw Pact, declared the neutrality of Hungary and requested the United Nations to guarantee the neutrality of the country.” France, 1966: “France proposes to recover the entire exercise of her sovereignty over her territory, presently impaired by the permanent presence of allied military elements ...”',
+      alt: 'Two quotations. Hungary, 1956: “... new Soviet military units entered Hungary ...” and the government “terminated the Treaty of Warsaw, declared the neutrality of Hungary and requested the United Nations to guarantee the neutrality of the country.” France, 1966: “France proposes to recover the entire exercise of her sovereignty over her territory, presently impaired by the permanent presence of allied military elements ...”',
       sourceText: [
-        'Hungary, 2 November 1956: "... new Soviet military units entered Hungary ..." The government "terminated the Warsaw Pact, declared the neutrality of Hungary and requested the United Nations to guarantee the neutrality of the country."',
+        'Hungary, 2 November 1956: "... new Soviet military units entered Hungary ..." The government "terminated the Treaty of Warsaw, declared the neutrality of Hungary and requested the United Nations to guarantee the neutrality of the country."',
         'France, 7 March 1966: "France proposes to recover the entire exercise of her sovereignty over her territory, presently impaired by the permanent presence of allied military elements ..."'
       ],
-      caption: 'Prime Minister Imre Nagy to the head of the United Nations, and President Charles de Gaulle to the American president (translated from French). "Terminated" means ended. "Neutrality" means taking no side. "Sovereignty" is a country\'s right to rule itself. "Impaired" means weakened.',
+      caption: 'Prime Minister Imre Nagy to the head of the United Nations, and President Charles de Gaulle to the American president (translated from French). "Terminated" means ended. "The Treaty of Warsaw" is the Warsaw Pact. "Neutrality" means taking no side. "Sovereignty" is a country\'s right to rule itself. "Impaired" means weakened.',
       prompt: 'NOTICE who each leader is writing to. NOTICE also what each one says is in his country. INFER why Nagy turns to the United Nations for help. Use what you know from the lesson: what happened next in each country? Are the two cases exact twins?'
     },
     {

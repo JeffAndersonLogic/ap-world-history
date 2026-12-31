@@ -58,7 +58,7 @@ module.exports = {
           heading: 'An evening out',
           blocks: [
             { p: `In ${n(1961)} Berlin was still divided among the countries that had won the Second World War. The American, British and French parts made up West Berlin. The Soviet part was East Berlin, the capital of communist East Germany. In August East Germany had begun to build a wall between them, because so many of its people were leaving.` },
-            { p: `On the evening of ${n(22)} October an American official, Allan Lightner, and his wife were driving into East Berlin for a show. East German guards at the crossing asked to see his identification. He refused. By an agreement among the winners of the war, Americans had the right to move through the whole city, and only the Soviets could question that. To show his papers to an East German would be to admit that East Germany was in charge.` },
+            { p: `On the evening of ${n(22)} October an American official, Allan Lightner, and his wife were driving into East Berlin for a show. East German guards at the crossing asked to see his identification. He refused. By an agreement among the winners of the war, Americans who served in Berlin, officials as well as soldiers, had the right to move through the whole city, and only the Soviets could question that. To show his papers to an East German would be to admit that East Germany was in charge.` },
             { p: `It sounds like a small thing. It was not small to either side. If the Americans gave way, their friends in West Berlin might wonder what else they would give up.` }
           ]
         },
@@ -97,15 +97,15 @@ module.exports = {
         {
           heading: 'Four days in Budapest',
           blocks: [
-            { p: `Imre Nagy was a communist. He was also the man whom crowds in Budapest called for in October ${n(1956)}, when they rose up against their government and the Soviet troops in their country. As prime minister he promised free elections. When he learned that more Soviet soldiers were crossing the border, he went further. He told the Soviet ambassador that Hungary was leaving the <span class="kt">Warsaw Pact</span>, and he wrote to the head of the United Nations. His government, he said, had "declared the neutrality of Hungary." It asked the United Nations to protect that neutrality.` },
+            { p: `Imre Nagy was a communist. He was also the man whom crowds in Budapest called for in October ${n(1956)}, when they rose up against their government and the Soviet troops in their country. As prime minister he promised free elections. On ${n(31)} October leaders in Moscow decided to use force. Nagy was not told. He did learn that more Soviet soldiers were crossing the border, and on ${n(1)} November he went further. He told the Soviet ambassador that Hungary was leaving the <span class="kt">Warsaw Pact</span>, and he wrote to the head of the United Nations. In a second letter the next day he repeated that his government had "declared the neutrality of Hungary." It asked the United Nations to protect that neutrality.` },
             { p: `Early on ${n(4)} November Soviet tanks attacked the city. In a last message to the world, Nagy said: "This fight is the fight for freedom by the Hungarian people against the Russian intervention, and it is possible that I shall only be able to stay at my post for one or two hours."` },
-            { p: `Western radio stations had encouraged people in Eastern Europe to resist. Western armies did not come. Hungary was on the Soviet side of the line, and a war over it could have become a nuclear war. <span class="kt">Deterrence</span> protected people inside an alliance. It also left people on the other side alone.` }
+            { p: `Western radio stations had encouraged people in Eastern Europe to resist. Western armies did not come. Hungary was on the Soviet side of the line, and a war over it could have become a nuclear war. <span class="kt">Deterrence</span> was meant to protect people inside an alliance. It also left people on the other side alone.` }
           ]
         },
         {
           heading: 'A letter from Paris',
           blocks: [
-            { p: `Ten years later Charles de Gaulle wrote to President Lyndon Johnson. France, he said, "proposes to recover the entire exercise of her sovereignty over her territory, presently impaired by the permanent presence of allied military elements." <span class="kt">Sovereignty</span> is a country's right to rule itself. In plain words: please take your soldiers off our land.` },
+            { p: `Ten years later Charles de Gaulle wrote to President Lyndon Johnson. France, he said, "proposes to recover the entire exercise of her sovereignty over her territory, presently impaired by the permanent presence of allied military elements ..." <span class="kt">Sovereignty</span> is a country's right to rule itself. In plain words: please take your soldiers off our land.` },
             { p: `American leaders were hurt as well as angry. Thousands of Americans who had died freeing France were buried there. Dean Rusk, the secretary of state, remembered years later that the president had told him to ask de Gaulle whether the dead should leave too. But nobody sent tanks. Trucks and ships carried the equipment away, and NATO's headquarters moved to Belgium. France kept its seat in the alliance and went on building its own bombs.` }
           ]
         },
@@ -189,7 +189,7 @@ module.exports = {
           blocks: [
             { p: `Kim Il Sung had fought the Japanese as a guerrilla. By ${n(1949)} he led the communist government in the north of Korea. Syngman Rhee led the government in the south. Both wanted one Korea, and both talked about using force to get it. Soldiers shot at each other along the line long before the war.` },
             { p: `Kim needed tanks, planes and permission. In March ${n(1949)} Joseph Stalin, the Soviet leader, told him no. American soldiers were still in the south, and Stalin did not want to fight them. By January ${n(1950)} things looked different. Most of the American troops had gone home. Communists had won in China. The Soviet Union had tested its own bomb. Kim asked again.` },
-            { p: `Stalin's answer, on ${n(30)} January, was careful. "I understand the dissatisfaction of Comrade Kim Il Sung, but he must understand that such a large matter in regard to South Korea such as he wants to undertake needs large preparation. The matter must be organized so that there would not be too great a risk." Then: "I am ready to help him in this matter."` }
+            { p: `Stalin's answer, on ${n(30)} January, was careful. "I understand the dissatisfaction of Comrade Kim Il Sung, but he must understand that such a large matter in regard to South Korea such as he wants to undertake needs large preparation. The matter must be organized so that there would not be too great a risk." If Kim wanted to talk about it, Stalin would see him. He told his ambassador to pass this on, and to add: "I am ready to help him in this matter."` }
           ]
         },
         {
@@ -285,14 +285,14 @@ module.exports = {
         {
           heading: 'The people who fought them',
           blocks: [
-            { p: `The first <span class="kt">Contras</span> were mostly men from Somoza's old National Guard, and that is how the Sandinistas described them. Later many of the fighters were farmers from the mountains and the north, and some were Miskito. President Ronald Reagan called them freedom fighters. Human rights groups wrote report after report about Contras who attacked farms and clinics and killed civilians. The same groups reported on killings by the government's side. One study in ${n(1985)} put the point in its title: "Violations of the Laws of War by Both Sides in Nicaragua."` }
+            { p: `The first <span class="kt">Contras</span> were mostly men from Somoza's old National Guard, and that is how the Sandinistas described them. Later many of the fighters were farmers from the mountains and the north, and some were Miskito. President Ronald Reagan called them freedom fighters. Human rights groups wrote report after report about Contras who attacked farms and clinics and killed civilians. The same groups reported on killings by the government's side. In ${n(1985)} a group called Americas Watch put the point in the title of its report: "Violations of the Laws of War by Both Sides in Nicaragua, ${n('1981-1985')}."` }
           ]
         },
         {
           heading: 'A small country goes to court',
           blocks: [
             { p: `In April ${n(1984)} Nicaragua took the United States to the World Court over the mines in its harbors and the help to the Contras. The United States said that the court had no right to hear the case, and it stopped taking part. In June ${n(1986)} the judges decided that the United States had broken international law. They told it to stop, and to pay for the damage. It did not pay.` },
-            { p: `The secret supply line came apart that autumn. Officials at the White House had sold weapons to Iran and used some of the money for the Contras, after Congress had said no. It was on television for months, and officials had to answer questions in public. In the Soviet Union, which had sent its army into Afghanistan in ${n(1979)}, people could not argue openly about that war until the late ${n('1980')}s.` },
+            { p: `The secret supply line came apart that autumn. Officials at the White House had sold weapons to Iran and used some of the money for the Contras, after Congress had said no. It was on television for months, and officials had to answer questions in public. In the Soviet Union, which had sent its army into Afghanistan in ${n(1979)}, it was dangerous to argue about that war in public. The scientist Andrei Sakharov did, and in January ${n(1980)} he was arrested and sent away to a city closed to foreigners.` },
             { p: `In February ${n(1990)} Nicaraguans voted. The winner was Violeta Chamorro, whose husband, a newspaper editor, had been murdered in ${n(1978)} after years of criticizing the Somozas. Many voters wanted the war to stop, and they believed that it would not stop while the Sandinistas were in power. The Sandinistas lost, and they left office.` },
             { note: { kind: 'misconception', label: 'Common mistake to avoid', html: `Do not write that Congress controlled what happened to the Contras. It voted to cut off the money, and some officials went around the vote. The vote mattered, and so did the way around it.` } }
           ]

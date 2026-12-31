@@ -70,7 +70,7 @@ window.BEHISTORICAL_TEACHING = {
       { label: 'I', title: 'Two rows of tanks', kc: LO, points: [
         'Berlin, 27 October 1961: about sixteen hours, no shots',
         'Influence: the power to shape what other countries do without ruling them',
-        'The question: if they did not fight each other, who did?'
+        'The question: if they held back from war with each other, who did the fighting?'
       ] },
       { label: 'II', title: 'Friends who promise to fight', kc: KC, points: [
         'NATO, 1949, and the Warsaw Pact, 1955',
@@ -79,7 +79,7 @@ window.BEHISTORICAL_TEACHING = {
       ] },
       { label: 'III', title: 'Weapons nobody wants to use', kc: KC, points: [
         'The arms race, and more countries with the bomb',
-        'Deterrence: if you attack me, I can still destroy you',
+        'Deterrence: attack me, and I can still destroy you',
         'Turkey and Cuba, 1962'
       ] },
       { label: 'IV', title: 'Korea', kc: KC, points: [
@@ -121,7 +121,7 @@ window.BEHISTORICAL_TEACHING = {
       { term: 'Contras', def: 'Rebels who fought the Sandinista government of Nicaragua, with American money and weapons.' }
     ],
     watch: [
-      { myth: '"It was a cold war, so nobody died."', fix: 'The two superpowers never openly fought each other. Millions died in Korea, Angola and other wars.' },
+      { myth: '"It was a cold war, so nobody died."', fix: 'The two superpowers never fought a full war against each other. Millions died in Korea, Angola and other wars.' },
       { myth: '"NATO and the Warsaw Pact were the same thing with different flags."', fix: 'The promises look alike. Compare what happened when a member said no.' },
       { myth: '"The Americans always listened. The Soviets never did."', fix: 'Guatemala in 1954 and the Contras do not fit. Change the claim until it fits.' },
       { myth: '"Koreans, Angolans and Nicaraguans were puppets."', fix: 'They had quarrels and plans of their own. Kim Il Sung asked for his war, and Cuba sent soldiers without telling Moscow first.' },
@@ -265,7 +265,7 @@ window.BEHISTORICAL_TEACHING = {
         behindLabel: 'Behind this row',
         left: { name: 'American tanks', count: 4, behind: ['Thousands of **nuclear weapons**', 'A team of allies called **NATO**'] },
         right: { name: 'Soviet tanks', count: 4, behind: ['Thousands of **nuclear weapons**', 'A team of allies called the **Warsaw Pact**'] },
-        gap: { distance: 'about 100 yards', facts: [{ number: '16', label: 'hours, or about that' }, { number: '0', label: 'shots' }], question: 'If they did not shoot at **each other**, who did the fighting?' }
+        gap: { distance: 'about 100 yards', facts: [{ number: '16', label: 'hours, or about that' }, { number: '0', label: 'shots' }], question: 'If they held back from war with **each other**, who did the fighting?' }
       },
       notes: {
         minutes: 1,
@@ -273,7 +273,7 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'Ten Soviet tanks rolled up on 27 October, and they stood face to face with the Americans from that evening until the next morning. The drawing does not show the real number of tanks.',
           'The Soviet tanks pulled back first, and the American tanks followed.',
-          'The two superpowers never openly went to war with each other. "Openly" matters: Soviet pilots fought Americans in secret in Korea.'
+          'The two superpowers never fought a full-scale war against each other. Their forces did clash. Soviet pilots fought Americans in secret in Korea, and in July 1960 the Soviet Union shot down an American spy plane and said so.'
         ],
         ask: 'What did each driver have to be afraid of, besides the tank in front?',
         listenFor: 'Everything behind it: the allies, and the bombs.'
@@ -297,7 +297,7 @@ window.BEHISTORICAL_TEACHING = {
         keys: ['Tool one: alliances', 'NATO: April 1949, twelve countries', 'Warsaw Pact: May 1955, eight countries', 'Same promise on paper', 'Look at the third row'],
         land: [
           'Left: President Truman signs the paper that put the North Atlantic Treaty into effect, August 1949. Right: the hall in Warsaw where the Pact was signed, May 1955.',
-          'NATO, Article 5: "an armed attack against one or more of them in Europe or North America shall be considered an attack against them all."',
+          'NATO, Article 5: "an armed attack against one or more of them in Europe or North America shall be considered an attack against them all ..."',
           'Warsaw Pact, Article 4: each member shall "come to the assistance of the state or states attacked with all such means as it deems necessary, including armed force."',
           'The third row says "most" on purpose. Portugal, a founding member of NATO, was a dictatorship.'
         ],
@@ -334,13 +334,13 @@ window.BEHISTORICAL_TEACHING = {
     {
       phase: 'budapest', kind: 'story-scene', eyebrow: 'II · Friends Who Promise to Fight · Hungary', kc: KC,
       title: 'Budapest, 1956.',
-      footer: 'About 2,500 Hungarians were killed. Around 200,000 fled the country.',
+      footer: 'About 2,500 Hungarians were killed. Around 200,000 fled. In 1958 Nagy was tried in secret and hanged.',
       template: {
         steps: [
           { label: 'October', text: 'Hungarians rise up against their communist government and the Soviet troops in their country.' },
+          { label: '31 Oct.', text: 'Leaders in Moscow decide to crush the uprising.' },
           { label: '1 Nov.', key: true, text: 'The prime minister, **Imre Nagy**, says that Hungary is leaving the Warsaw Pact.' },
-          { label: '4 Nov.', text: 'Soviet tanks attack Budapest.' },
-          { label: '1958', text: 'Nagy has been tried in secret. He is hanged.' }
+          { label: '4 Nov.', text: 'Soviet tanks attack Budapest.' }
         ]
       },
       notes: {
@@ -348,6 +348,7 @@ window.BEHISTORICAL_TEACHING = {
         keys: ['Say it "Nodj"', 'Budapest is the capital of Hungary', 'The first "no," and it wants out', 'About 2,500 killed, 200,000 fled'],
         land: [
           'A real photograph: a Soviet tank at a barricade in Budapest, 1956. A boy watches from the near side of the street.',
+          'Mind the order. Moscow decided on 31 October to use force, and new Soviet troops were already coming in when Nagy made his announcement on 1 November. He did not know about the decision. The tanks answered the whole uprising, not only the words about the Pact.',
           'Nagy asked the United Nations and the great powers to protect Hungary. No army came.'
         ],
         ask: 'Look at the boy. What do you think he understands about what he is seeing?',
@@ -363,7 +364,7 @@ window.BEHISTORICAL_TEACHING = {
           { label: 'March', key: true, text: 'President **Charles de Gaulle** says that French forces will leave NATO\'s command.' },
           { label: 'His terms', text: 'Foreign troops must leave France too.' },
           { label: 'Spring', text: 'The Americans argue against it, in letters.' },
-          { label: '1967', text: 'American soldiers pack up. NATO\'s military headquarters moves to Belgium.' }
+          { label: '1967', text: 'By spring, most American soldiers have gone. NATO\'s headquarters moves to Belgium.' }
         ]
       },
       notes: {
@@ -381,14 +382,14 @@ window.BEHISTORICAL_TEACHING = {
       phase: 'exits', kind: 'two-exits', eyebrow: 'II · Friends Who Promise to Fight · Two Members Say No', kc: KC,
       title: 'Try the door.',
       template: {
-        left: { tag: 'Warsaw Pact', name: 'Hungary, 1956', door: 'shut', stamp: 'Blocked', said: 'We are leaving the alliance. We will be neutral.', answer: '**Tanks**, three days later. A new government that Moscow trusted.' },
+        left: { tag: 'Warsaw Pact', name: 'Hungary, 1956', door: 'shut', stamp: 'Blocked', said: 'We are leaving the alliance. We will be neutral.', answer: '**Tanks.** Moscow had already decided to crush the uprising. A new government that it trusted.' },
         right: { tag: 'NATO', name: 'France, 1966', door: 'open', stamp: 'Open', said: 'Our forces leave NATO\'s command. Foreign troops leave our land.', answer: 'Letters that argued, and then **moving trucks**. The bases closed.' },
         carefulLabel: 'Not exact twins',
         careful: 'Hungary tried to leave its alliance **completely**. France **stayed in the treaty** and left only the shared command.'
       },
       notes: {
         minutes: 3,
-        keys: ['Two members say no, two answers', 'Hungary: 1 November; tanks 4 November', 'France: letter, March 1966', 'Not exact twins: say why', 'Leave the reason to students'],
+        keys: ['Two members say no, two answers', 'Hungary: Moscow decides 31 October; tanks 4 November', 'France: letter, March 1966', 'Not exact twins: say why', 'Leave the reason to students'],
         land: [
           'The words beside "It said" are our summary, so they carry no quotation marks.',
           'De Gaulle to President Johnson, 7 March 1966: "France proposes to recover the entire exercise of her sovereignty over her territory, presently impaired by the permanent presence of allied military elements ..." Sovereignty means the power to rule your own country.',
@@ -420,11 +421,12 @@ window.BEHISTORICAL_TEACHING = {
           'Read it aloud: up is more bombs, right is later. The solid line is American and the dashed line is Soviet.',
           'An arms race: each side builds more because the other side is building more.',
           'Britain, France and China had far fewer, a few hundred each by the 1980s. France and China did not want to depend on somebody else\'s bomb.',
-          'In 1968 the two superpowers signed the same treaty. It asked countries without the bomb not to build one.',
+          'In 1968 the two superpowers signed the same treaty. Countries without the bomb that joined it agreed not to build one.',
+          'Soviet scientists had begun work on a bomb during the war. In August 1945, two weeks after Hiroshima, Stalin put a special committee in charge of it. Students may use that pair in Checkpoint 1, so give the facts and leave the reason to them.',
           'India tested a device in 1974 and called it peaceful. Do not count it as a sixth stockpile yet.'
         ],
         ask: 'Put a finger on 1962. Who is ahead? If you led the other side, what might you try?',
-        listenFor: 'The United States, by a long way. Put missiles closer. That is Cuba, and it is two slides away.'
+        listenFor: 'The United States, by a long way. Take any idea that starts from the gap. Cuba is two slides away, and it had more than one reason behind it.'
       }
     },
     {
@@ -432,17 +434,17 @@ window.BEHISTORICAL_TEACHING = {
       title: 'Why build a bomb you hope never to use?',
       template: {
         beats: [
-          { label: 'Deterrence', key: true, text: 'If you attack me, I can still **destroy you**. So you will not attack.' },
-          { label: 'For friends', text: 'Stay close to me, and nobody will dare to attack **you**.' },
+          { label: 'Deterrence', key: true, text: 'If you attack me, I can still **destroy you**. That is meant to stop you.' },
+          { label: 'For friends', text: 'Stay close to me, and an enemy will think twice before attacking **you**.' },
           { label: 'The hole in it', text: 'It works only if nobody makes a **mistake**.' }
         ]
       },
       notes: {
         minutes: 2,
-        keys: ['Deterrence: fear stops the attack', 'It works only if they believe you', 'Also a promise to friends', 'Picture: American test, 1954'],
+        keys: ['Deterrence: fear stops the attack', 'It works only if they believe you', 'Also meant to protect friends', 'Picture: American test, 1954'],
         land: [
           'A real photograph: the American test called Castle Romeo at Bikini Atoll in the Pacific, March 1954. People of the islands had been moved from their homes for the tests.',
-          'Deterrence is also a promise to friends: stay close to me, and nobody will dare to attack you. That ties tool two to tool one.',
+          'Deterrence is also meant to protect friends: stay close to me, and an enemy will think twice before attacking you. That ties tool two to tool one.',
           'It has a hole in it. It works only if nobody makes a mistake. The BeSurreal card is about a mistake, a bear and a fence.'
         ],
         ask: 'If the plan works, what do you see?',
@@ -452,7 +454,7 @@ window.BEHISTORICAL_TEACHING = {
     {
       phase: 'missiles', kind: 'cine-mirror', eyebrow: 'III · Weapons Nobody Wants to Use · October 1962', kc: KC,
       title: 'Missiles on a friend\'s land, twice.',
-      footer: '28 October 1962: the missiles in Cuba will go. **In public**, Kennedy promises not to invade Cuba. **In private**, he promises that the missiles in Turkey will go too.',
+      footer: '27 October 1962: Kennedy offers **in public** not to invade Cuba if the missiles go. **In private**, he promises that the ones in Turkey will go too. The next day, Khrushchev agrees.',
       template: {
         left: { name: 'Turkey' },
         right: { name: 'Cuba' },
@@ -470,7 +472,8 @@ window.BEHISTORICAL_TEACHING = {
           'Khrushchev to Kennedy, 27 October 1962: "You are disturbed over Cuba. You say that this disturbs you because it is 90 miles by sea from the coast of the United States of America. But Turkey adjoins us." To adjoin is to be right next door.',
           'That was one year to the day after the tanks met in Berlin.',
           'These were not the only ones: Italy and Britain had American missiles too, and Khrushchev says so in the same letter.',
-          'The missiles left Turkey in April 1963. The private promise stayed secret for years.',
+          'Kennedy\'s public offer had conditions: the missiles had to go, with the United Nations checking. His brother Robert gave the private promise to the Soviet ambassador the same day. The missiles left Turkey in April 1963, and the promise stayed secret for years.',
+          'Turkey was not the only reason for the missiles in Cuba. Khrushchev also wanted to protect Cuba from an invasion and to catch up in long-range weapons.',
           'Joining these two moves is one of the choices in Checkpoint 1, so take links aloud and do not write the paragraph.'
         ],
         ask: 'What did an American family fear in October 1962? What might a Soviet family have feared, looking at Turkey?',
@@ -535,7 +538,7 @@ window.BEHISTORICAL_TEACHING = {
         steps: [
           { label: '1974', text: 'A new government in **Portugal** decides to let its colonies go.' },
           { label: 'Three', text: 'The **MPLA**, **FNLA** and **UNITA** fought the Portuguese. Now they fight one another.' },
-          { label: '11 Nov. 1975', key: true, text: 'Independence day. The MPLA holds the capital, **Luanda**. All three have foreign friends.' }
+          { label: '11 Nov. 1975', key: true, text: 'Independence day. The MPLA, in the capital, **Luanda**, declares a government.' }
         ]
       },
       notes: {
@@ -544,7 +547,8 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'A real photograph, printed by the American government in 1982 in a booklet about the Cuban armed forces: a Cuban tank and its crew in Angola. Cubans had been there since 1975.',
           'This is the Key Concept\'s "within": one postcolonial state, fighting over who will rule it.',
-          'The movements drew support from different parts of the country and had quarreled for years before 1975.'
+          'The movements drew support from different parts of the country and had quarreled for years before 1975.',
+          'On the same day the FNLA and UNITA each declared independence too, in other cities. The MPLA\'s government came before the American Senate voted, not because of the vote.'
         ],
         ask: 'The tank in this picture is Soviet-made and its crew is Cuban. Where is it? What does that tell you?',
         listenFor: 'Angola. The war was local, and help came from far away.'
@@ -559,7 +563,7 @@ window.BEHISTORICAL_TEACHING = {
         war: { kind: 'A war within one state', place: 'Angola', dates: '1975 to 2002, with breaks',
           a: { name: 'FNLA and UNITA', wants: 'Each wants to rule Angola' },
           b: { name: 'MPLA', wants: 'Holds Luanda, and wants to rule Angola' },
-          cost: 'At least **half a million** people dead' }
+          cost: 'At least **half a million** dead by 2002, many after the Cold War' }
       },
       notes: {
         minutes: 2,
@@ -568,7 +572,7 @@ window.BEHISTORICAL_TEACHING = {
           'Middle first again. Have students read the two sides before the edges.',
           'Castro decided on 4 November 1975 to send soldiers, and he told Moscow afterward. By the spring of 1976 there were about 36,000 Cubans in Angola, and by 1988 about 50,000.',
           'Many African governments were shocked that South Africa was fighting there, and that helped the MPLA win friends.',
-          'American help stopped after 1975 and began again in the 1980s. The war ended in 2002, long after the Cold War.'
+          'American help stopped in 1976 and began again in the 1980s. The war ended in 2002. Human Rights Watch gives an estimate of 300,000 deaths from late 1992 to 1994 alone, after the Cold War, so do not count every death as the superpowers\' doing.'
         ],
         ask: 'What is the same as Korea? What is new?',
         listenFor: 'Same: outside weapons on both sides. New: a war inside one country, the Americans are the ones hiding, and the helpers act for themselves.'
@@ -582,15 +586,15 @@ window.BEHISTORICAL_TEACHING = {
         context: 'Secret American money is going to Angola. The news is out. Eight months ago the United States lost a long war in **Vietnam**.',
         options: [
           { label: 'Vote A', action: 'Keep sending the money', tradeoff: 'If we stop, the Soviet Union\'s side may win, and other friends may stop trusting us.' },
-          { label: 'Vote B', action: 'Stop the money', tradeoff: 'If we stay, we may slide into another long war far from home.' }
+          { label: 'Vote B', action: 'No more money', tradeoff: 'If we stay, we may slide into another long war far from home.' }
         ],
         question: 'Stand by your vote with one reason. Then ask: could anyone in the **Soviet Union** have held this vote?'
       },
       notes: {
         minutes: 1,
-        keys: ['Hands up: A or B', 'Real vote: 54 to 22 to stop', 'Vietnam was on their minds', 'A "no" from inside'],
+        keys: ['Hands up: A or B', 'Real vote: 54 to 22 for no more money', 'Vietnam was on their minds', 'A "no" from inside'],
         land: [
-          'Take a quick show of hands, then tell them: the Senate voted 54 to 22 to stop the money.',
+          'Take a quick show of hands, then tell them: the Senate voted 54 to 22 against any more money for the war. The House agreed in January, and it became law in February 1976.',
           'The arguments in the two boxes are our summary of what senators and the government said.',
           'The Soviet Union had one legal party and no free elections. No parliament there could stop its leaders in this way.'
         ],
@@ -626,7 +630,7 @@ window.BEHISTORICAL_TEACHING = {
       phase: 'nicaraguaLines', kind: 'supply-lines', eyebrow: 'VI · Nicaragua · Who Sent What', kc: KC,
       title: 'Congress says no. The White House finds a way around.',
       template: {
-        left: { name: 'United States', sent: [{ text: '**Money, weapons and training** for the Contras', secret: true, label: 'Secret at first' }, { text: '**Mines** in the harbors, 1984', secret: true }], others: 'October 1984: **Congress** cuts off the money. The White House keeps supplies going.' },
+        left: { name: 'United States', sent: [{ text: '**Money, weapons and training** for the Contras', secret: true, label: 'Secret at first' }, { text: '**Mines** in the harbors, 1984', secret: true }], others: 'October 1984: **Congress** cuts off the money. The White House secretly keeps weapons going.' },
         right: { name: 'Soviet Union', sent: [{ text: '**Weapons** and loans', label: 'Often through allies' }], others: '**Cuba** sent military advisers and teachers.' },
         war: { kind: 'A war within one state', place: 'Nicaragua', dates: '1981 to 1990',
           a: { name: 'Contras', wants: 'Want the Sandinistas out of power' },
@@ -639,8 +643,8 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'The help to the Contras began as a secret. It was in the newspapers before long, but the government did not say all that it was doing.',
           'The Soviet Union signed a military aid treaty with Nicaragua in 1981 and kept the details secret. Most of the early weapons came through Cuba, Bulgaria and other allies. The Americans watched them arrive.',
-          'After Congress cut off the money, people in the White House kept the Contras supplied, partly with money from secretly selling weapons to Iran. The news came out in November 1986.',
-          'In October 1986 Congress voted for $100 million in new help, so the "no" did not last.',
+          'After Congress cut off the money, people in the White House secretly kept weapons going to the Contras, partly with money from selling weapons to Iran. The news came out in the autumn of 1986.',
+          'The "no" was not complete, and it did not last. In 1985 Congress allowed $27 million for humanitarian help, which means supplies but not weapons. In October 1986 it voted for $100 million, weapons included.',
           'In 1990 the Sandinistas lost an election and gave up power, and the Contras put down their guns.'
         ],
         ask: 'Congress said no. Was that the end of it?',
@@ -701,10 +705,10 @@ window.BEHISTORICAL_TEACHING = {
       footer: 'Local people had reasons of their own to fight. Weapons from far away helped to make the wars **longer and deadlier**.',
       template: {
         claimLabel: 'Somebody else\'s war',
-        claim: 'The superpowers never **openly** fought each other. The dying was done **here**.',
+        claim: 'The superpowers held back from a full war with each other. The dying was done **here**.',
         panels: [
           { label: 'Korea', note: '1950 to 1953', items: ['About **3 million** dead'] },
-          { label: 'Angola', note: '1975 to 2002', items: ['At least **500,000** dead'] },
+          { label: 'Angola', note: '1975 to 2002', items: ['At least **500,000** dead, many after the Cold War'] },
           { label: 'Nicaragua', note: '1981 to 1990', items: ['About **30,000** dead'] }
         ]
       },
@@ -713,7 +717,7 @@ window.BEHISTORICAL_TEACHING = {
         keys: ['Back to the empty street', 'Three wars, millions of people', 'Numbers are estimates', 'Not puppets: they chose too'],
         land: [
           'All three are real photographs seen earlier: Korea in 1951, Cuban soldiers in Angola, printed in 1982, and Contras in 1987.',
-          'Counts for these wars are estimates, and historians give a range. For Nicaragua the range runs from about 10,000 to more than 40,000.',
+          'Counts for these wars are estimates, and historians give a range. For Nicaragua the range runs from about 10,000 to more than 40,000. Angola\'s count covers the whole civil war, to 2002.',
           'Let it be quiet for a moment before the retelling.'
         ],
         ask: 'Was the Cold War cold?',
@@ -733,7 +737,7 @@ window.BEHISTORICAL_TEACHING = {
           { name: 'Other people\'s wars', text: 'Korea, Angola, Nicaragua', left: 'An army in **Korea**; secret money in **Angola** and **Nicaragua**', right: 'Weapons in all three; secret pilots in **Korea**' }
         ],
         no: { label: 'When somebody said no', left: '**France**, 1966: the bases close. **Guatemala**, 1954: a president falls.', right: '**Hungary**, 1956: tanks.' },
-        cost: 'The two never openly fought each other. People in Korea, Angola and Nicaragua paid the price.'
+        cost: 'The two never fought a full war against each other. People in Korea, Angola and Nicaragua paid the price.'
       },
       notes: {
         minutes: 4,
@@ -753,9 +757,10 @@ window.BEHISTORICAL_TEACHING = {
       title: 'Likeness, difference, reason.',
       footer: 'The same question on both sides, and then **because**. Use this shape in Checkpoint 2.',
       template: {
+        largeLabels: true,
         frame: '{{One side}} and {{the other side}} both {{did the same thing}}. But {{one difference}}, because {{a reason}}.',
         exampleLabel: 'Filled in, from Topic 8.2',
-        example: '**Truman** and **Zhdanov** both **told the world in 1947 that there were two sides**. But **Truman called the American side free, and Zhdanov called the Soviet side democratic**, because **each one wanted his listeners to stand behind his own country**.'
+        example: '**Truman** and **Zhdanov** both **said in 1947 that the world had two sides**. But **Truman asked for money, and Zhdanov asked for unity**, because **Truman needed Congress to pay for aid, and Zhdanov needed Communist parties in many countries to follow one plan**.'
       },
       notes: {
         minutes: 1,

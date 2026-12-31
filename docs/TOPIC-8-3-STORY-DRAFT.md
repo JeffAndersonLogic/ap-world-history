@@ -60,10 +60,10 @@ other. Reporters and crowds are watching. Nobody knows what will happen if one o
 They stay there for sixteen hours. The next morning the Soviet tanks back away. A little later the American tanks do too. Nobody has fired a shot.
 
 Why not? Both countries had nuclear bombs, and each row of tanks stood for a whole team of allies. One shell could have started a war that nobody
-could win. So the two superpowers never openly went to war with each other, not that night and not in more than forty years. But they did not
+could win. So the two superpowers never fought a full-scale war against each other, not that night and not in more than forty years, even though their forces sometimes clashed. But they did not
 stop competing for **influence**: the power to shape what other countries do without ruling them.
 
-So how did each one keep its influence? And if they did not shoot at each other, who did the fighting?
+So how did each one keep its influence? And if they held back from war with each other, who did the fighting?
 
 **II. The first tool: friends who promise to fight (KC-6.2.IV.D).** In April 1949 the United States, Canada and ten countries of Western Europe signed a treaty and
 formed **NATO**, the North Atlantic Treaty Organization. Its heart is one sentence: "an armed attack against one or more of them in Europe or North America
@@ -75,7 +75,7 @@ Eastern European countries signed a treaty of their own in Warsaw, the capital o
 
 So compare what happened when a member said no.
 
-*Hungary, 1956.* In October, Hungarians rose up against their communist government and the Soviet troops in their country. On 1 November the prime minister, **Imre Nagy**, announced that Hungary was leaving the Warsaw Pact
+*Hungary, 1956.* In October, Hungarians rose up against their communist government and the Soviet troops in their country. On 31 October leaders in Moscow decided to crush the uprising. By 1 November more Soviet troops were crossing the border, and the prime minister, **Imre Nagy**, announced that Hungary was leaving the Warsaw Pact
 and would be neutral. On 4 November Soviet tanks attacked Budapest. About 2,500 Hungarians were killed. Around 200,000 fled the country. Nagy was arrested, tried in secret and hanged.
 
 *France, 1966.* The president, **Charles de Gaulle**, wrote to the American president. France would take its forces out from under NATO's
@@ -83,23 +83,22 @@ command, and the foreign troops on French land would have to go. The Americans w
 bases were closing and NATO's headquarters had moved to Belgium.
 
 The two cases are not exact twins. Hungary tried to leave its alliance completely. France stayed in the treaty and left only the shared command. But put the two answers side by side:
-one "no" was met with tanks, the other with moving trucks.
+Hungary's "no" was met with tanks, and France's with moving trucks.
 
-**III. The second tool: the bomb (KC-6.2.IV.D).** The United States built the first atomic bomb and used two on Japan in 1945. The Soviet Union tested its own in 1949. Then
+**III. The second tool: the bomb (KC-6.2.IV.D).** The United States built the first atomic bomb and used two on Japan in 1945. Soviet scientists had started work on a bomb during the war; within weeks of the attacks on Japan Stalin made it an urgent project, and the Soviet Union tested its first in 1949. Then
 each side built more because the other side was building more. That is an **arms race**. By 1962 the United States had about 25,000 nuclear weapons and
 the Soviet Union about 3,000. By 1986 the Soviet Union had about 40,000 and the United States about 23,000.
 
-Why build bombs you hope never to use? Because of **deterrence**: if you attack me, I can still destroy you, so you will not attack. It is also a promise to friends: stay close to
-me, and nobody will dare attack you.
+Why build bombs you hope never to use? Because of **deterrence**: trying to stop an attack by making the other side afraid of what you would do back. If you attack me, I can still destroy you. It is also meant to protect friends: stay close to me, and an enemy will think twice before attacking you.
 
 But the bomb did not stay in two countries. Britain tested one in 1952, France in 1960, China in 1964. This spread is called **nuclear proliferation**. France and China did not
-want to depend on anyone else's bomb. In 1968 the two superpowers did something they rarely did: they signed the same treaty, asking other countries not to build bombs. Both
+want to depend on anyone else's bomb. In 1968 the two superpowers did something they rarely did: they signed the same treaty. Countries without the bomb that joined it agreed not to build one. Both
 wanted to keep the club small.
 
 Bombs also need somewhere to stand. In 1961 and 1962 the United States put missiles in **Turkey**, a NATO ally next door to the Soviet Union. In 1962 the Soviet Union
-secretly put missiles in **Cuba**, ninety miles from the United States. American spy planes found them, and for thirteen days in October the world was close to nuclear war. On 27 October,
+secretly put missiles in **Cuba**, ninety miles from the United States. One reason was to protect Cuba's communist government, which the CIA had tried to overthrow the year before. American spy planes found them, and for thirteen days in October the world was close to nuclear war. On 27 October,
 one year to the day after the tanks met in Berlin, the Soviet leader, Nikita Khrushchev, wrote to President John Kennedy: "You are disturbed over Cuba. You say that this disturbs you because it is 90 miles by sea from the coast of the United
-States of America. But Turkey adjoins us." The next day he agreed to take the missiles out of Cuba. Kennedy promised in public not to invade Cuba. In private he promised that the missiles in Turkey would go too. The same tool,
+States of America. But Turkey adjoins us." That same day Kennedy offered in public not to invade Cuba if the missiles went, and sent word in private that the missiles in Turkey would go too. The next day Khrushchev agreed to take his missiles out. The same tool,
 the same fear, and in the end the same step back.
 
 **IV. The third tool: other people's wars. Korea.** A **proxy** is a stand-in. In a **proxy war**, big powers back different sides in somebody else's war, instead of fighting each other openly.
@@ -119,14 +118,13 @@ Africa sent troops into the country on their side. South Africa was ruled by its
 
 The helpers had minds of their own. Cuba's leader, Fidel Castro, sent his soldiers without telling Moscow first.
 
-Then somebody said no again. In December 1975 the American Senate voted to stop the secret money. Many senators did not want another war like Vietnam, where the United States had just lost. South Africa pulled back, and the MPLA
-formed the government. But the war was not over. American help to UNITA began again in the 1980s. The fighting went on, with breaks, until 2002, long after the Cold War. At least half a million Angolans had died.
+On independence day the MPLA declared its own government in Luanda. Then somebody said no again. In December 1975 the American Senate voted against any more secret money. Many senators did not want another war like Vietnam, where the United States had just lost. South Africa pulled back, and the MPLA stayed in power. But the war was not over. American help to UNITA began again in the 1980s. The fighting went on, with breaks, until 2002, long after the Cold War. At least half a million Angolans died in all, many of them after the Cold War had ended.
 
 **VI. Nicaragua.** For more than forty years one family, the Somozas, had ruled Nicaragua, mostly with American support. In July 1979 a revolution led by the **Sandinistas** threw
 them out. The new government gave land to poor farmers and taught people to read. It also limited newspapers that opposed it, and it took weapons from Cuba and the Soviet Union. President Ronald
 Reagan feared a second Cuba. From 1981 the CIA, the American spy agency, paid, armed and trained rebels called the **Contras**, short for the Spanish word for counterrevolutionaries.
 
-In early 1984 the CIA had mines laid in Nicaragua's harbors. Congress was furious, and in October it cut off the money. People in the White House kept the Contras supplied in secret anyway, partly with money from selling weapons to
+In early 1984 the CIA had mines laid in Nicaragua's harbors. Congress was furious, and in October it cut off the money. People in the White House secretly kept weapons going to the Contras anyway, partly with money from selling weapons to
 Iran, until the news came out in 1986. That same year the World Court ruled that the United States had broken international law. The United States did not accept the ruling.
 
 The war killed about 30,000 people in a country of about three and a half million. In 1990 the Sandinistas lost an election and gave up power, and the Contras put down their guns.
@@ -144,15 +142,14 @@ parliament that could stop its leaders.
 Be careful with that difference. It was sharpest in Europe. In Latin America the United States did not always take no for an answer. In 1954 the CIA helped to overthrow
 the elected president of Guatemala. And when Congress said no about the Contras, the White House went around it.
 
-*And who paid?* Think back to the two rows of tanks. The superpowers never openly fought each other. Koreans, Angolans and Nicaraguans did the dying. They had reasons of their own to fight, and they made choices of their own. But
+*And who paid?* Think back to the two rows of tanks. The superpowers never fought a full war against each other. Koreans, Angolans and Nicaraguans did the dying. They had reasons of their own to fight, and they made choices of their own. But
 the superpowers' weapons made their wars longer and deadlier.
 
 **Landing.** China sent an army into Korea and later built its own bomb. How did communists come to rule the country with the most people on Earth? That is Topic 8.4.
 
 ## 4. The spine
 
-**To keep their influence, the two superpowers reached for the same three tools: alliances, nuclear weapons and other people's wars. What differed most was what happened when somebody said no. The two never openly fought
-each other, and people in Korea, Angola and Nicaragua paid the price.**
+**To keep their influence, the two superpowers reached for the same three tools: alliances, nuclear weapons and other people's wars. What differed most was what happened when somebody said no. The two never fought a full war against each other, and people in Korea, Angola and Nicaragua paid the price.**
 
 Wall version: **Same three tools. Different answers to "no." Somebody else's war.**
 
@@ -165,7 +162,7 @@ Cold War was "cold" for everyone; the two alliances were the same thing with dif
 
 | Evidence | Claim it proves | So what |
 |---|---|---|
-| Checkpoint Charlie, 27 and 28 October 1961 | The superpowers would not openly fight | Sets up the question: then who did? |
+| Checkpoint Charlie, 27 and 28 October 1961 | The superpowers held back from a full war | Sets up the question: then who did? |
 | NATO Article 5 (1949) and Warsaw Pact Article 4 (1955) | The same tool, almost the same words | The likeness, in the sources' own words |
 | West Germany joins NATO, May 1955; the Pact days later | One alliance answers the other | Making connections (5.B) |
 | Hungary, 1956 | A "no" met with tanks | Half of the main difference |

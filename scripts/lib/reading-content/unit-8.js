@@ -515,13 +515,13 @@ module.exports = {
     "showFooterNote": false,
     "headerSubtitle": "Topic 8.3, Effects of the Cold War &nbsp;|&nbsp; AP World History: Modern",
     "titleHtml": "Two Rows of <em>Tanks</em>",
-    "deck": "In 1961 American and Soviet tanks faced each other on a street in Berlin, and nobody fired. This is the story of how each superpower kept its influence without open war against the other, and of the places where the shooting did happen.",
+    "deck": "In 1961 American and Soviet tanks faced each other on a street in Berlin, and nobody fired. This is the story of how each superpower kept its influence without a full war against the other, and of the places where the shooting did happen.",
     "skillTags": [
       "Comparison",
       "Making Connections"
     ],
     "supportCards": {
-      "beforeYouRead": "<strong>The two superpowers reached for the same three tools: alliances, nuclear weapons and other people's wars &rarr; what differed most was what happened when somebody said no &rarr; the two never openly fought each other, and people in Korea, Angola and Nicaragua paid the price.</strong>",
+      "beforeYouRead": "<strong>The two superpowers reached for the same three tools: alliances, nuclear weapons and other people's wars &rarr; what differed most was what happened when somebody said no &rarr; the two never fought a full war against each other, and people in Korea, Angola and Nicaragua paid the price.</strong>",
       "readingTarget": "How did each superpower try to keep its influence, and what happened when somebody said no?"
     },
     "vocabulary": [
@@ -551,7 +551,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "Why not? Both countries had nuclear bombs, and behind each row of tanks stood a whole team of allies. One shell could have started a war that nobody could win. The two superpowers never openly went to war with each other, not that night and not in the whole Cold War. But they did not stop competing for <span class=\"kt\">influence</span>: the power to shape what other countries do without ruling them. So how did each one keep it? And if they did not shoot at each other, who did the fighting?"
+            "html": "Why not? Both countries had nuclear bombs, and behind each row of tanks stood a whole team of allies. One shell could have started a war that nobody could win. The two superpowers never fought a full-scale war against each other, not that night and not in the whole Cold War, even though their forces sometimes clashed. But they did not stop competing for <span class=\"kt\">influence</span>: the power to shape what other countries do without ruling them. So how did each one keep it? And if they held back from war with each other, who did the fighting?"
           }
         ],
         "callout": {
@@ -566,7 +566,7 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "In April 1949 the United States, Canada and ten countries of Western Europe signed a treaty and formed <span class=\"kt\">NATO</span>, the North Atlantic Treaty Organization. Its heart is one sentence: \"an armed attack against one or more of them in Europe or North America shall be considered an attack against them all.\" That is a <span class=\"kt\">military alliance</span>, a group of countries that promise to help defend one another. Most of these governments had been chosen by voters, and they had asked for American protection."
+            "html": "In April 1949 the United States, Canada and ten countries of Western Europe signed a treaty and formed <span class=\"kt\">NATO</span>, the North Atlantic Treaty Organization. Its heart is one sentence: \"an armed attack against one or more of them in Europe or North America shall be considered an attack against them all ...\" That is a <span class=\"kt\">military alliance</span>, a group of countries that promise to help defend one another. Most of these governments had been chosen by voters, and they had asked for American protection."
           },
           {
             "type": "p",
@@ -574,11 +574,11 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "On paper the two promises look like twins. So watch what happened when a member said no. In October 1956 Hungarians rose up against their communist government and the Soviet troops in their country. On 1 November the prime minister, Imre Nagy (say it \"Nodj\"), announced that Hungary was leaving the Warsaw Pact. On 4 November Soviet tanks attacked the capital, Budapest. About 2,500 Hungarians were killed, and around 200,000 fled the country. Nagy was later tried in secret and hanged."
+            "html": "On paper the two promises look like twins. So watch what happened when a member said no. In October 1956 Hungarians rose up against their communist government and the Soviet troops in their country. On 31 October leaders in Moscow decided to crush the uprising. By the next day more Soviet troops were crossing the border, and the prime minister, Imre Nagy (say it \"Nodj\"), announced that Hungary was leaving the Warsaw Pact. On 4 November Soviet tanks attacked the capital, Budapest. About 2,500 Hungarians were killed, and around 200,000 fled the country. Nagy was later tried in secret and hanged."
           },
           {
             "type": "p",
-            "html": "In March 1966 the president of France, Charles de Gaulle, wrote to the American president. France would take its forces out from under NATO's command, and foreign troops would have to leave French land. The Americans were angry, and they argued. Then they packed. By the next year their bases in France were closing. The two cases are not exact twins: Hungary tried to leave its alliance completely, while France stayed in the treaty and left only the shared command. Even so, one \"no\" was met with tanks and the other with moving trucks."
+            "html": "In March 1966 the president of France, Charles de Gaulle, wrote to the American president. France would take its forces out from under NATO's command, and foreign troops would have to leave French land. The Americans were angry, and they argued. Then they packed. By the next year their bases in France were closing. The two cases are not exact twins: Hungary tried to leave its alliance completely, while France stayed in the treaty and left only the shared command. Even so, Hungary's \"no\" was met with tanks, and France's with moving trucks."
           }
         ],
         "callout": {
@@ -593,19 +593,19 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "The United States built the first atomic bombs and used two on Japan in 1945. The Soviet Union tested its own in 1949. Then each side built more because the other side was building more. That is an <span class=\"kt\">arms race</span>. By 1962 the United States had about 25,000 nuclear weapons and the Soviet Union about 3,000. By 1986 the Soviet Union had about 40,000 and the United States about 23,000."
+            "html": "The United States built the first atomic bombs and used two on Japan in 1945. Soviet scientists had started work on a bomb during the war. Within weeks of the attacks on Japan, Stalin made it an urgent project, and the Soviet Union tested its first bomb in 1949. Then each side built more because the other side was building more. That is an <span class=\"kt\">arms race</span>. By 1962 the United States had about 25,000 nuclear weapons and the Soviet Union about 3,000. By 1986 the Soviet Union had about 40,000 and the United States about 23,000."
           },
           {
             "type": "p",
-            "html": "Why build bombs you hope never to use? The answer is <span class=\"kt\">deterrence</span>: if you attack me, I can still destroy you, so you will not attack. It was also a promise to friends. Stay close to me, and nobody will dare to attack you."
+            "html": "Why build bombs you hope never to use? The answer is <span class=\"kt\">deterrence</span>: trying to stop an attack by making the other side afraid of what you would do back. If you attack me, I can still destroy you. It was also meant to protect friends. Stay close to me, and an enemy will think twice before attacking you."
           },
           {
             "type": "p",
-            "html": "But the bomb did not stay in two countries. Britain tested one in 1952, France in 1960 and China in 1964. This spread is called <span class=\"kt\">nuclear proliferation</span>. France and China did not want to depend on anyone else's bomb. In 1968 the two superpowers signed the same treaty, which asked countries without the bomb not to build one. Both of them wanted to keep the club small."
+            "html": "But the bomb did not stay in two countries. Britain tested one in 1952, France in 1960 and China in 1964. This spread is called <span class=\"kt\">nuclear proliferation</span>. France and China did not want to depend on anyone else's bomb. In 1968 the two superpowers signed the same treaty. Countries without the bomb that joined it agreed not to build one. Both of them wanted to keep the club small."
           },
           {
             "type": "p",
-            "html": "Bombs also need somewhere to stand. In 1961 and 1962 the United States put missiles in Turkey, a NATO ally next door to the Soviet Union. In 1962 the Soviet Union secretly put missiles in Cuba, ninety miles from the United States. American spy planes found them, and for thirteen days in October the world was close to nuclear war. On 27 October, one year to the day after the tanks met in Berlin, the Soviet leader, Nikita Khrushchev, wrote to President John Kennedy. \"You are disturbed over Cuba,\" he said. \"But Turkey adjoins us.\" To adjoin is to be right next door. The next day he agreed to take the missiles out. Kennedy promised in public not to invade Cuba. In private he promised that the missiles in Turkey would go too."
+            "html": "Bombs also need somewhere to stand. In 1961 and 1962 the United States put missiles in Turkey, a NATO ally next door to the Soviet Union. In 1962 the Soviet Union secretly put missiles in Cuba, ninety miles from the United States. One reason was to protect Cuba's communist government, which the CIA had tried to overthrow the year before. American spy planes found them, and for thirteen days in October the world was close to nuclear war. On 27 October, one year to the day after the tanks met in Berlin, the Soviet leader, Nikita Khrushchev, wrote to President John Kennedy. \"You are disturbed over Cuba,\" he said, because it was so close to the American coast. \"But Turkey adjoins us.\" To adjoin is to be right next door. That same day Kennedy made two promises. In public he offered not to invade Cuba if the missiles went. In private he sent word that the missiles in Turkey would go too. The next day Khrushchev agreed to take his missiles out."
           }
         ],
         "callout": {
@@ -655,7 +655,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "Then somebody said no again. In December 1975 the American Senate voted to stop the secret money. The United States had just lost a long war in Vietnam, and many senators did not want another one. The MPLA formed the government. But the war was not over. American help to UNITA began again in the 1980s, and the fighting went on, with breaks, until 2002. At least half a million people had died."
+            "html": "On independence day the MPLA declared its own government in Luanda. Then somebody said no again. In December 1975 the American Senate voted against any more secret money. The United States had just lost a long war in Vietnam, and many senators did not want another one. The MPLA stayed in power, but the war was not over. American help to UNITA began again in the 1980s, and the fighting went on, with breaks, until 2002, years after the Cold War ended. At least half a million people died in all, many of them in those last years."
           }
         ],
         "callout": {
@@ -674,7 +674,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "President Ronald Reagan feared a second Cuba. From 1981 the CIA, the American spy agency, paid, armed and trained rebels called the <span class=\"kt\">Contras</span>. In early 1984 the CIA had mines laid in Nicaragua's harbors. When Congress found out, it was furious, and that October it cut off the money. People in the White House kept the Contras supplied in secret anyway, until the news came out in 1986. That same year the World Court ruled that the United States had broken international law. The United States did not accept the ruling."
+            "html": "President Ronald Reagan feared a second Cuba. From 1981 the CIA, the American spy agency, paid, armed and trained rebels called the <span class=\"kt\">Contras</span>. In early 1984 the CIA had mines laid in Nicaragua's harbors. When Congress found out, it was furious, and that October it cut off the money. People in the White House secretly kept weapons going to the Contras anyway, until the news came out in 1986. That same year the World Court ruled that the United States had broken international law. The United States did not accept the ruling."
           },
           {
             "type": "p",
@@ -718,7 +718,7 @@ module.exports = {
         }
       }
     ],
-    "takeaway": "The <strong>effects of the Cold War</strong> reached far beyond the two superpowers. To keep their influence, both built <strong>military alliances</strong>, NATO and the Warsaw Pact. Both ran an <strong>arms race</strong>, and the bomb spread to other countries. Both backed sides in <strong>proxy wars</strong> in Asia, Africa and Latin America. They used the same tools, but they did not always answer \"no\" in the same way. And while the superpowers never openly fought each other, Koreans, Angolans and Nicaraguans did fight, and died.",
+    "takeaway": "The <strong>effects of the Cold War</strong> reached far beyond the two superpowers. To keep their influence, both built <strong>military alliances</strong>, NATO and the Warsaw Pact. Both ran an <strong>arms race</strong>, and the bomb spread to other countries. Both backed sides in <strong>proxy wars</strong> in Asia, Africa and Latin America. They used the same tools, but they did not always answer \"no\" in the same way. And while the superpowers never fought a full war against each other, Koreans, Angolans and Nicaraguans did fight, and died.",
     "checkBadge": "Check Your Thinking",
     "checkTitle": "Three Questions, One Comparison",
     "questions": [

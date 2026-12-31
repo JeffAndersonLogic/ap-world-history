@@ -127,7 +127,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
               "label": "shots"
             }
           ],
-          "question": "If they did not shoot at **each other**, who did the fighting?"
+          "question": "If they held back from war with **each other**, who did the fighting?"
         }
       }
     },
@@ -216,13 +216,17 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "story-scene",
       "eyebrow": "II · Friends Who Promise to Fight · Hungary",
       "title": "Budapest, 1956.",
-      "footer": "About 2,500 Hungarians were killed. Around 200,000 fled the country.",
+      "footer": "About 2,500 Hungarians were killed. Around 200,000 fled. In 1958 Nagy was tried in secret and hanged.",
       "kc": "KC-6.2.IV.D",
       "template": {
         "steps": [
           {
             "label": "October",
             "text": "Hungarians rise up against their communist government and the Soviet troops in their country."
+          },
+          {
+            "label": "31 Oct.",
+            "text": "Leaders in Moscow decide to crush the uprising."
           },
           {
             "label": "1 Nov.",
@@ -232,10 +236,6 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "label": "4 Nov.",
             "text": "Soviet tanks attack Budapest."
-          },
-          {
-            "label": "1958",
-            "text": "Nagy has been tried in secret. He is hanged."
           }
         ],
         "visual": {
@@ -270,7 +270,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "1967",
-            "text": "American soldiers pack up. NATO's military headquarters moves to Belgium."
+            "text": "By spring, most American soldiers have gone. NATO's headquarters moves to Belgium."
           }
         ],
         "visual": {
@@ -293,7 +293,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "door": "shut",
           "stamp": "Blocked",
           "said": "We are leaving the alliance. We will be neutral.",
-          "answer": "**Tanks**, three days later. A new government that Moscow trusted."
+          "answer": "**Tanks.** Moscow had already decided to crush the uprising. A new government that it trusted."
         },
         "right": {
           "tag": "NATO",
@@ -522,11 +522,11 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "label": "Deterrence",
             "key": true,
-            "text": "If you attack me, I can still **destroy you**. So you will not attack."
+            "text": "If you attack me, I can still **destroy you**. That is meant to stop you."
           },
           {
             "label": "For friends",
-            "text": "Stay close to me, and nobody will dare to attack **you**."
+            "text": "Stay close to me, and an enemy will think twice before attacking **you**."
           },
           {
             "label": "The hole in it",
@@ -545,7 +545,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "cine-mirror",
       "eyebrow": "III · Weapons Nobody Wants to Use · October 1962",
       "title": "Missiles on a friend's land, twice.",
-      "footer": "28 October 1962: the missiles in Cuba will go. **In public**, Kennedy promises not to invade Cuba. **In private**, he promises that the missiles in Turkey will go too.",
+      "footer": "27 October 1962: Kennedy offers **in public** not to invade Cuba if the missiles go. **In private**, he promises that the ones in Turkey will go too. The next day, Khrushchev agrees.",
       "kc": "KC-6.2.IV.D",
       "template": {
         "left": {
@@ -685,7 +685,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "label": "11 Nov. 1975",
             "key": true,
-            "text": "Independence day. The MPLA holds the capital, **Luanda**. All three have foreign friends."
+            "text": "Independence day. The MPLA, in the capital, **Luanda**, declares a government."
           }
         ],
         "visual": {
@@ -735,7 +735,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "name": "MPLA",
             "wants": "Holds Luanda, and wants to rule Angola"
           },
-          "cost": "At least **half a million** people dead"
+          "cost": "At least **half a million** dead by 2002, many after the Cold War"
         }
       }
     },
@@ -755,7 +755,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "Vote B",
-            "action": "Stop the money",
+            "action": "No more money",
             "tradeoff": "If we stay, we may slide into another long war far from home."
           }
         ],
@@ -816,7 +816,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
               "secret": true
             }
           ],
-          "others": "October 1984: **Congress** cuts off the money. The White House keeps supplies going."
+          "others": "October 1984: **Congress** cuts off the money. The White House secretly keeps weapons going."
         },
         "right": {
           "name": "Soviet Union",
@@ -914,7 +914,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kc": "Unit 8: Learning Objective C",
       "template": {
         "claimLabel": "Somebody else's war",
-        "claim": "The superpowers never **openly** fought each other. The dying was done **here**.",
+        "claim": "The superpowers held back from a full war with each other. The dying was done **here**.",
         "panels": [
           {
             "label": "Korea",
@@ -933,7 +933,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "label": "Angola",
             "note": "1975 to 2002",
             "items": [
-              "At least **500,000** dead"
+              "At least **500,000** dead, many after the Cold War"
             ],
             "visual": {
               "url": "../assets/images/commons/cuban-pt-76-angola-eeacfc.jpg",
@@ -996,7 +996,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "left": "**France**, 1966: the bases close. **Guatemala**, 1954: a president falls.",
           "right": "**Hungary**, 1956: tanks."
         },
-        "cost": "The two never openly fought each other. People in Korea, Angola and Nicaragua paid the price."
+        "cost": "The two never fought a full war against each other. People in Korea, Angola and Nicaragua paid the price."
       }
     },
     {
@@ -1006,9 +1006,10 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "footer": "The same question on both sides, and then **because**. Use this shape in Checkpoint 2.",
       "kc": "Unit 8: Learning Objective C",
       "template": {
+        "largeLabels": true,
         "frame": "{{One side}} and {{the other side}} both {{did the same thing}}. But {{one difference}}, because {{a reason}}.",
         "exampleLabel": "Filled in, from Topic 8.2",
-        "example": "**Truman** and **Zhdanov** both **told the world in 1947 that there were two sides**. But **Truman called the American side free, and Zhdanov called the Soviet side democratic**, because **each one wanted his listeners to stand behind his own country**."
+        "example": "**Truman** and **Zhdanov** both **said in 1947 that the world had two sides**. But **Truman asked for money, and Zhdanov asked for unity**, because **Truman needed Congress to pay for aid, and Zhdanov needed Communist parties in many countries to follow one plan**."
       }
     },
     {

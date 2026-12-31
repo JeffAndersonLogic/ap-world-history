@@ -114,7 +114,7 @@ window.BEHISTORICAL_LESSON = {
           "Berlin, **27 October 1961**. At the crossing that Americans call Checkpoint Charlie, American tanks and ten Soviet tanks face each other, about a hundred yards apart.",
           "They stay for about sixteen hours. Then the Soviet tanks leave, and a little later the American tanks do too. Nobody has fired a shot.",
           "Behind each row stand a team of allies and thousands of nuclear weapons. One shot could start a war that nobody could win.",
-          "The two superpowers never openly went to war with each other. They went on competing for **influence**: the power to shape what other countries do without ruling them."
+          "The two superpowers never fought a full-scale war against each other, even though their forces sometimes clashed. They went on competing for **influence**: the power to shape what other countries do without ruling them."
         ],
         image: {
           title: "Checkpoint Charlie, October 1961",
@@ -128,7 +128,7 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "A **military alliance** is a group of countries that promise to help defend one another. **NATO** (1949) joined the United States, Canada and ten countries of Western Europe. The **Warsaw Pact** (1955) joined the Soviet Union and seven countries of Eastern Europe.",
           "In May 1955 West Germany joined NATO. Days later the Warsaw Pact was signed. The Soviet Union had been invaded by Germany fourteen years before, and it feared a new German army.",
-          "**Hungary, 1956.** On 1 November its government said that it was leaving the Warsaw Pact. On 4 November Soviet tanks attacked Budapest. About 2,500 Hungarians were killed.",
+          "**Hungary, 1956.** Hungarians rose up in October. On 31 October leaders in Moscow decided to crush the uprising. On 1 November Hungary's government said that it was leaving the Warsaw Pact. On 4 November Soviet tanks attacked Budapest. About 2,500 Hungarians were killed.",
           "**France, 1966.** President Charles de Gaulle took French forces out from under NATO's command and told foreign troops to leave. The Americans argued, and then they moved out. France stayed in the treaty."
         ],
         image: {
@@ -143,9 +143,9 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "The United States built the first atomic bombs in **1945**. The Soviet Union tested its own in **1949**. In an **arms race**, each side builds more because the other side is building more.",
           "In 1962 the United States had about 25,000 nuclear weapons and the Soviet Union about 3,000. In 1986 the Soviet Union had about 40,000 and the United States about 23,000.",
-          "**Deterrence** means this: if you attack me, I can still destroy you, so you will not attack.",
+          "**Deterrence** means trying to stop an attack by making the other side afraid of what you would do back: if you attack me, I can still destroy you.",
           "**Nuclear proliferation** is the spread of the bomb to more countries: Britain tested one in 1952, France in 1960 and China in 1964.",
-          "**October 1962.** The United States had missiles in Turkey, next door to the Soviet Union. The Soviet Union secretly put missiles in Cuba, ninety miles from the United States. After thirteen days the Soviet leader agreed to take his out. President Kennedy promised in public not to invade Cuba, and in private that the missiles in Turkey would go too."
+          "**October 1962.** The United States had missiles in Turkey, next door to the Soviet Union. The Soviet Union secretly put missiles in Cuba, ninety miles from the United States. On 27 October President Kennedy offered in public not to invade Cuba if the missiles went, and promised in private that the ones in Turkey would go too. The next day the Soviet leader agreed to take his out."
         ],
         image: {
           title: "Cuba from above, October 1962",
@@ -176,7 +176,7 @@ window.BEHISTORICAL_LESSON = {
           "Angola was a colony of Portugal. In 1974 a new government in Portugal decided to let its colonies go. Three Angolan movements had fought the Portuguese. Now they fought one another, because each wanted to rule. Independence day was **11 November 1975**.",
           "The **MPLA** held the capital, Luanda. It had Soviet weapons and Cuban soldiers. The **FNLA** and **UNITA** had secret American money and weapons, and South Africa sent troops on their side.",
           "The helpers had minds of their own. Fidel Castro sent Cuba's soldiers without telling Moscow first.",
-          "In December 1975 the American Senate voted to stop the secret money. The MPLA formed the government. American help to UNITA began again in the 1980s, and the fighting went on, with breaks, until 2002. At least half a million people died."
+          "On independence day the MPLA declared its own government in Luanda. In December 1975 the American Senate voted against any more secret money. American help to UNITA began again in the 1980s, and the fighting went on, with breaks, until 2002, years after the Cold War ended. At least half a million people died in all."
         ],
         image: {
           title: "A Cuban tank in Angola",
@@ -191,7 +191,7 @@ window.BEHISTORICAL_LESSON = {
           "The Somoza family had ruled Nicaragua for more than forty years, mostly with American support. In July **1979** a revolution led by the **Sandinistas** threw them out.",
           "The new government gave land to poor farmers and taught people to read. At times it shut down newspapers that opposed it, and it took weapons from Cuba and the Soviet Union.",
           "President Ronald Reagan feared a second Cuba. From 1981 the CIA paid, armed and trained rebels called the **Contras**, and in early 1984 it had mines laid in Nicaragua's harbors.",
-          "In October 1984 Congress cut off the money. People in the White House kept the Contras supplied in secret anyway. In 1986 the World Court ruled that the United States had broken international law. The United States did not accept the ruling.",
+          "In October 1984 Congress cut off the money. People in the White House secretly kept weapons going to the Contras anyway. In 1986 the World Court ruled that the United States had broken international law. The United States did not accept the ruling.",
           "The war killed about 30,000 people. In 1990 the Sandinistas lost an election and gave up power, and the Contras put down their guns."
         ],
         image: {
@@ -207,7 +207,7 @@ window.BEHISTORICAL_LESSON = {
           "Go back over your two columns. Which tools did both superpowers use? Did they use them in the same way?",
           "Now look only at the times when somebody said no: Hungary in 1956, France in 1966, the American Senate in 1975, Congress in 1984.",
           "Be careful. In **1954** the CIA helped to overthrow the elected president of **Guatemala**. A good comparison has to fit that too.",
-          "And ask who paid. The two superpowers never openly fought each other. Koreans, Angolans and Nicaraguans had reasons of their own to fight, and weapons from far away helped to make their wars longer and deadlier.",
+          "And ask who paid. The two superpowers never fought a full war against each other. Koreans, Angolans and Nicaraguans had reasons of their own to fight, and weapons from far away helped to make their wars longer and deadlier.",
           "China sent an army into Korea and later built its own bomb. **How did communists come to rule the country with the most people on Earth?** That is Topic 8.4."
         ],
         image: {
@@ -224,8 +224,8 @@ window.BEHISTORICAL_LESSON = {
     url: "../assets/images/instructional-maps/topic-8-3.svg",
     sourceUrl: "../assets/images/instructional-maps/topic-8-3.svg",
     caption: "A BeHistorical instructional map: the members of NATO and the Warsaw Pact in 1960, the three proxy wars in today's story, and two of the places where a superpower put missiles on a friend's land. It is drawn with modern outlines, so its borders are not exactly those of 1960.",
-    intro: "Three colors: NATO in 1960, the Warsaw Pact in 1960, and three countries where a proxy war was fought.",
-    prompt: "Find the two alliances. Where do they touch? Now find the three proxy wars. How far is each one from the line where the alliances meet? Use the map to suggest why the superpowers' rivalry turned into shooting in those places and not in Berlin. Then find Turkey and Cuba. What do you notice about where each one is?",
+    intro: "Three colors: NATO in 1960, the Warsaw Pact in 1960, and three places where a proxy war was fought.",
+    prompt: "Find the two alliances, and one place where their colors touch. Now find the three proxy wars. Is any of them inside an alliance? Use the map to suggest why the superpowers' rivalry turned into shooting in those places and not in Berlin. Then find Turkey and Cuba. What do you notice about where each one is?",
     notes: [
       "**Gold** marks the members of NATO in 1960 and **purple** marks the members of the Warsaw Pact in 1960. **Green** marks Korea, Angola and Nicaragua.",
       "Germany was two countries from 1949 to 1990. West Germany was in NATO and East Germany was in the Warsaw Pact. Berlin was inside East Germany.",

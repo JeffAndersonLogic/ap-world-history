@@ -741,7 +741,7 @@ function sentenceFrame(s){
   const parts=String(t.frame==null?'':t.frame).split(/\{\{(.+?)\}\}/);
   const html=parts.map((x,i)=>i%2?`<span class="bht-sf-slot"><i>${esc(x)}</i></span>`:rich(x)).join('');
   const ex=t.example?`<div class="bht-sf-ex"><div class="tg">${esc(t.exampleLabel||'Filled in')}</div><p>${rich(t.example)}</p></div>`:'';
-  return board('sentence-frame',themeOf(t,'paper'),pad(head(s)+grow(`<div class="bht-sf"><p class="bht-sf-line">${html}</p>${ex}</div>`)+foot(s.footer)));
+  return board('sentence-frame',themeOf(t,'paper'),pad(head(s)+grow(`<div class="bht-sf${t.largeLabels?' lg':''}"><p class="bht-sf-line">${html}</p>${ex}</div>`)+foot(s.footer)));
 }
 
 /* ── round 5 (2026-10-13): pictures inside the story ─────────────────────
@@ -2913,6 +2913,9 @@ ol.bht-rm{gap:0}
 .bht-sf-line b{color:var(--acc)}
 .bht-sf-slot{display:inline-block;vertical-align:baseline;min-width:150u;margin:0 4u;border-bottom:4u solid var(--acc);text-align:center;line-height:1.1;padding:0 8u 3u}
 .bht-sf-slot i{font:800 13u/1 'Montserrat',Helvetica,sans-serif;font-style:normal;letter-spacing:.16em;text-transform:uppercase;color:var(--sub)}
+/* largeLabels: true, for a frame short enough to carry blank labels the back row can read. */
+.bht-sf.lg .bht-sf-slot i{font-size:18u;letter-spacing:.06em}
+.bht-sf.lg .bht-sf-ex .tg{font-size:16u}
 .bht-sf-ex{background:#1a1c1d;color:#f5f0e7;border-radius:10u;padding:20u 28u;display:flex;flex-direction:column;gap:8u}
 .dark .bht-sf-ex{background:#f5f0e7;color:#151718}
 .bht-sf-ex .tg{font:800 13u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#c9a46a}
