@@ -150,7 +150,7 @@ module.exports = {
           blocks: [
             { p: `After the shootings and riots of ${n(1948)}, Britain decided to offer the Gold Coast a larger share in its own government. A committee of well-known African lawyers and chiefs helped to write a new constitution. There would be an election. A British governor would keep the last word.` },
             { p: `Kwame Nkrumah called the plan a fraud. He had broken with the older leaders in ${n(1949)}, because they said "self-government within the shortest possible time" and he said "<i>now</i>." His party drew market women, young clerks, drivers and farmers. In January ${n(1950)} it called people to stop work and stop buying British goods. The governor, Charles Arden-Clarke, had Nkrumah arrested. He was sentenced to three years.` },
-            { p: `The election went ahead in February ${n(1951)}. Nkrumah's party ran it from outside the prison walls while he ran for a seat from inside. It won ${n(34)} of the ${n(38)} seats that voters filled directly. In his own district in Accra he won ${n('22,780')} votes out of ${n('23,122')}.` }
+            { p: `The election went ahead in February ${n(1951)}. Nkrumah's party ran it from outside the prison walls while he ran for a seat from inside. It won ${n(34)} of the ${n(38)} seats that were open to election by the people. (In the towns voters chose their member. In the countryside they chose electors, and the electors chose the member.) In his own district in Accra he won ${n('22,780')} votes out of ${n('23,122')}.` }
           ]
         },
         {
@@ -195,22 +195,22 @@ module.exports = {
           heading: 'Two boxes',
           blocks: [
             { p: `In ${n(1947)} France gave Algeria a new assembly with ${n(120)} seats. It had some say over money and local laws. That sounds like the second step of the ladder. Look at how the seats were filled.` },
-            { p: `There were two groups of voters. The first was nearly all European. It chose ${n(60)} members. The second was Muslim, and it stood for a population about eight times as large. It also chose ${n(60)}. So one European's vote counted for about as much as the votes of eight Muslim Algerians. A change to the law needed two votes in three if enough members asked for that, so the Europeans could block almost anything.` }
+            { p: `There were two groups of voters. The first was nearly all European. It chose ${n(60)} members. The second was Muslim, and it stood for a population about eight times as large. It also chose ${n(60)}. So about one million people had as many seats as about eight million. In the second group only men could vote. A change to the law needed two votes in three if enough members asked for that, so the Europeans could block almost anything.` }
           ]
         },
         {
           heading: 'April 1948',
           blocks: [
             { p: `Even with these rules, French officials were worried. A few months earlier nationalists had done very well in town elections. They might win most of the Muslim seats.` },
-            { p: `So officials made sure that they did not. Before the vote in April ${n(1948)}, dozens of nationalist candidates were arrested. In many villages there was no private place to mark a ballot, and soldiers stood by. Some boxes were full before the voting began. When it was over, people chosen by the government held ${n(43)} of the ${n(60)} Muslim seats. The two nationalist parties had ${n(17)}. In France, "an Algerian election" became a joke that meant a fixed one.` },
+            { p: `So officials made sure that they did not. Before the vote in April ${n(1948)}, dozens of nationalist candidates were arrested. In many villages there was no private place to mark a ballot, and soldiers stood by. Some boxes were full before the voting began. When it was over, candidates backed by the government had won ${n(41)} of the ${n(60)} Muslim seats. The two nationalist parties had ${n(17)}. In France, "an Algerian election" became a joke that meant a fixed one.` },
             { note: { kind: 'context', label: 'How we know', html: `The FLN's leaflet of November ${n(1954)} said that colonial rule "has always refused to grant the least freedom by peaceful means." Historians count this election among the reasons that many Algerians stopped believing in ballots.` } }
           ]
         },
         {
           heading: 'What the war put on the paper',
           blocks: [
-            { p: `The war began on ${n(1)} November ${n(1954)}. By ${n(1958)} it had brought down the French government, and Charles de Gaulle came to power. In September ${n(1959)} he said in public that Algerians should decide their own future. Settlers in Algiers built barricades in the streets. In ${n(1961)} four retired generals tried to take over Algeria by force to stop him. They failed.` },
-            { p: `Talks ended in March ${n(1962)} with an agreement signed at Évian, a French town on a lake. First French voters were asked, in April, and nine in ten of them said Yes to it. Then Algerians were asked, on ${n(1)} July. This time everyone's vote counted the same.` },
+            { p: `The war began on ${n(1)} November ${n(1954)}. By ${n(1958)} it had brought down the French government, and Charles de Gaulle came to power. In September ${n(1959)} he said in public that Algerians should decide their own future. Settlers in Algiers built barricades in the streets. In January ${n(1961)}, with the war still going on, voters in France and Algeria were asked if Algerians should be allowed to decide. Most said Yes. In April four retired generals tried to take over Algeria by force to stop him. They failed.` },
+            { p: `Talks ended in March ${n(1962)} with an agreement signed at Évian, a French town on a lake. First French voters were asked, in April, and nine in ten of them said Yes to it. Then Algerians were asked, on ${n(1)} July. This time the question was independence itself, and unlike in ${n(1948)}, everyone's vote counted the same.` },
             { p: `The end was not clean. A group of settlers and soldiers set off bombs to wreck the agreement. About ${n('800,000')} Europeans left in one year. Algerians who had served with the French army, called <i>harkis</i>, were left behind in large numbers, and many thousands of them were killed.` }
           ]
         }

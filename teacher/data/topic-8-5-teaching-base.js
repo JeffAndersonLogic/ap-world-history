@@ -258,7 +258,7 @@ window.BEHISTORICAL_TEACHING = {
           'Circulate for lists. If a student has written two facts side by side, ask: what is the same about these two, and what is different?',
           'Question 01 is two demands from the ladder. Question 02 compares one colony from each road. Question 03 is one movement that wanted something else.'
         ],
-        ask: 'Who in the reading got a ballot? Who never did?',
+        ask: 'Who in the reading was asked about independence? Who never was?',
         listenFor: 'Guinea, Algeria after a war, and Québec twice. Biafra never did.'
       }
     },
@@ -518,8 +518,8 @@ window.BEHISTORICAL_TEACHING = {
       }
     },
     {
-      phase: 'ballotAlgeria', kind: 'ballot', eyebrow: 'IV · The Road of War · A Ballot at Last', kc: C,
-      title: 'Algeria gets its ballot, after the war.',
+      phase: 'ballotAlgeria', kind: 'ballot', eyebrow: 'IV · The Road of War · The Question at Last', kc: C,
+      title: 'Algeria gets its question, after the war.',
       footer: 'Guinea was asked **instead of** a war. Algeria was asked **after** one.',
       template: {
         place: 'Algeria · 1 July 1962',
@@ -535,6 +535,7 @@ window.BEHISTORICAL_TEACHING = {
         keys: ['Évian, March 1962', 'Same two words, new meaning', 'In 1958 No meant independence', 'Most settlers were already leaving'],
         land: [
           'Point at the words. In Guinea a No meant independence. Here a Yes does. Always ask what the question was.',
+          'Algerians had voted before, in September 1958 and in January 1961, while the war went on. Those questions were about France\'s constitution and about whether Algerians should be allowed to decide. This is the vote on independence.',
           'The question is shortened. It ended "under the conditions defined by the declarations of 19 March 1962."',
           'The figures are votes cast. A result this lopsided also tells you that people who were against it mostly did not vote, or had left.'
         ],

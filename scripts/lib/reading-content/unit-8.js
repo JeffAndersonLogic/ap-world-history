@@ -1106,7 +1106,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "On that same Sunday, France had hundreds of thousands of soldiers in another place it ruled, Algeria. They were fighting a war to stop it from leaving. One empire, one day. One people got a ballot that could set them free, and another got a war. When a colony becomes an independent country, it is called <span class=\"kt\">decolonization</span>. <strong>How did colonies leave their empires, and why did some have to fight?</strong>"
+            "html": "On that same Sunday, France had hundreds of thousands of soldiers in another place it ruled, Algeria. They were fighting a war to stop it from leaving. Algerians voted that Sunday too, but for them a No did not mean independence. One empire, one day. One people got a ballot that could set them free, and another got a war. When a colony becomes an independent country, it is called <span class=\"kt\">decolonization</span>. <strong>How did colonies leave their empires, and why did some have to fight?</strong>"
           }
         ],
         "callout": {
@@ -1191,7 +1191,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "<strong>Algeria.</strong> On 1 November 1954 a new group, the <span class=\"kt\">National Liberation Front</span> or FLN, attacked police stations and army posts across Algeria. Its leaflet said that colonial rule \"has always refused to grant the least freedom by peaceful means.\" The same leaflet offered France talks. The French prime minister answered that Algeria was part of France. The war lasted more than seven years. The FLN set off bombs in cafés and killed civilians, many of them Algerians. The French army tortured prisoners and moved about two million villagers into camps. Estimates of the Algerian dead run from about 400,000 to 1.5 million. The lower figures come mostly from historians who studied population records, and the highest is the Algerian government's own. In March 1962 France and the FLN signed an agreement. On 1 July Algerians were handed a ballot at last, and almost everyone who voted chose independence."
+            "html": "<strong>Algeria.</strong> On 1 November 1954 a new group, the <span class=\"kt\">National Liberation Front</span> or FLN, attacked police stations and army posts across Algeria. Its leaflet said that colonial rule \"has always refused to grant the least freedom by peaceful means.\" The same leaflet offered France talks. The French prime minister answered that Algeria was part of France. The war lasted more than seven years. The FLN set off bombs in cafés and killed civilians, many of them Algerians. The French army tortured prisoners and moved about two million villagers into camps. Estimates of the Algerian dead run from about 400,000 to 1.5 million. The lower figures come mostly from historians who studied population records, and the highest is the Algerian government's own. In March 1962 France and the FLN signed an agreement. On 1 July Algerians were at last asked about independence itself, and almost everyone who voted chose it."
           },
           {
             "type": "p",
@@ -1261,7 +1261,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "So who gets asked, and when? Guinea got a ballot in 1958. Algeria got one after a war. Québec got two. Biafra never got one. By the end, most of the flags had changed, and most of the borders had not."
+            "html": "So who gets asked, and when? Guinea was asked about independence in 1958. Algeria was asked too, but only after a war. Québec was asked twice about ruling itself. Biafra was never asked. By the end, most of the flags had changed, and most of the borders had not."
           }
         ],
         "callout": {

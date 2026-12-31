@@ -187,10 +187,10 @@ window.BEHISTORICAL_LESSON = {
           "**Angola.** Nationalists sent Portugal a demand in 1960 and got no answer. War began in 1961. In April **1974** officers in Lisbon, tired of the wars in Africa, overthrew their own dictatorship. Angola became independent in November 1975."
         ],
         image: {
-          title: "Dien Bien Phu, 1954",
-          caption: "Soldiers of the French side walk as prisoners after Dien Bien Phu fell on 7 May 1954. The siege had lasted eight weeks. AFP. Public domain (Wikimedia Commons).",
-          url: "../assets/images/commons/dien-bien-phu-1954-french-prisoners-c52799.jpg",
-          sourceUrl: "https://commons.wikimedia.org/wiki/File:Dien_Bien_Phu_1954_French_prisoners.jpg"
+          title: "The Geneva Conference, 1954",
+          caption: "Delegates meet in Geneva, Switzerland, to talk about Vietnam, Laos and Cambodia. France agreed to leave. The war had started when talks broke down, and it ended with talks. US Army photograph. Public domain.",
+          url: "../assets/images/commons/https://commons.wikimedia.org/wiki/Special:FilePath/1954%20Geneva%20Conference.jpg",
+          sourceUrl: "https://commons.wikimedia.org/wiki/File:1954_Geneva_Conference.jpg"
         }
       },
       {
