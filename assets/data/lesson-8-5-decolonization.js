@@ -189,7 +189,7 @@ window.BEHISTORICAL_LESSON = {
         image: {
           title: "The Geneva Conference, 1954",
           caption: "Delegates meet in Geneva, Switzerland, to talk about Vietnam, Laos and Cambodia. France agreed to leave. The war had started when talks broke down, and it ended with talks. US Army photograph. Public domain.",
-          url: "../assets/images/commons/https://commons.wikimedia.org/wiki/Special:FilePath/1954%20Geneva%20Conference.jpg",
+          url: "../assets/images/commons/1954-geneva-conference-b58d28.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:1954_Geneva_Conference.jpg"
         }
       },

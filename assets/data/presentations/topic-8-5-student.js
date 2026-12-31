@@ -417,12 +417,12 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "visual": {
-              "url": "../assets/images/commons/dien-bien-phu-1954-french-prisoners-c52799.jpg",
-              "alt": "A black-and-white photograph of a very long column of soldiers walking across open ground, some with bandages or walking sticks, with armed guards beside them",
-              "credit": "Prisoners after Dien Bien Phu, 1954 · AFP · Public domain (Wikimedia Commons)",
+              "url": "../assets/images/commons/1954-geneva-conference-b58d28.jpg",
+              "alt": "A black-and-white photograph taken from above of a large hall. Delegates sit at long tables set in a square, with rows of people watching behind them",
+              "credit": "Geneva Conference, 1954 · US Army · Public domain",
               "position": "50% 50%"
             },
-            "caption": "1954: soldiers of the French side, prisoners after Dien Bien Phu."
+            "caption": "1954: talking again. The conference at Geneva."
           }
         ]
       }
@@ -496,8 +496,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
     },
     {
       "kind": "ballot",
-      "eyebrow": "IV · The Road of War · A Ballot at Last",
-      "title": "Algeria gets its ballot, after the war.",
+      "eyebrow": "IV · The Road of War · The Question at Last",
+      "title": "Algeria gets its question, after the war.",
       "footer": "Guinea was asked **instead of** a war. Algeria was asked **after** one.",
       "kc": "KC-6.2.I.C",
       "template": {
@@ -838,7 +838,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
                 "name": "Vietnam",
                 "asked": "Independence, then a \"free state\"",
                 "answer": "An agreement, then shells",
-                "end": "Dien Bien Phu, 1954"
+                "end": "Dien Bien Phu and Geneva, 1954"
               },
               {
                 "name": "Algeria",

@@ -91,3 +91,20 @@ NARROWED, REMOVED or NEEDS JEFF.
 | Lecture card V called settlers an "answer that the empires gave" | List relabeled to match the First & 10 |
 | The Dien Bien Phu trench photograph showed an undressed soldier | Replaced with the photograph of the prisoners |
 | The same photograph's maker was credited without a source | Gone with the photograph |
+
+### Pass 1, 2026-12-31: the history reviewer (12 findings). Two were also found by the page reviewer. All supported, all fixed.
+
+| Finding | What was done |
+|---|---|
+| BeInTheRoom said only one governing party wanted a No; Niger's did too (Schmidt, p. 119) | The card now names Guinea's and Niger's, and says that France had just removed the one in Niger |
+| Algerians had voted before 1962 (September 1958, January 1961) | "Asked about independence itself" everywhere; the 1961 vote is in the deep reading and the slide notes |
+| The replacement photograph from Dien Bien Phu matches a march that the Soviet filmmaker Roman Karmen staged for his camera (National Audiovisual Institute of France) | Replaced with the US Army photograph of the Geneva Conference |
+| The party in Senegal had already leaned toward Yes on 11 September | Confirmed in Lewin, chapter 26; added to the room's record, with the source |
+| Gold Coast 1951: only the 5 town seats were filled directly | Deep reading rewritten |
+| "One European's vote counted for eight" is a ratio of populations, not of votes | Now "one million people had as many seats as about eight million", and only men voted in the second group |
+| Algeria 1948: 41 seats to candidates backed by the government, not 43 | Fixed from the institute's page on that election |
+| Portugal had not fought in Mozambique for ten years by April 1974 | "In Angola for thirteen years, and in two other African colonies as well" |
+| New Nigerian page: "surrendered within days" | The page is dated 12 January 1970, and Biafra's radio told its soldiers to stop fighting that afternoon |
+| The Gold Coast is not next door to Senegal | Same finding as the page reviewer's |
+| Lahore: "shall be autonomous and sovereign" | Corrected in the Evidence Lab |
+| Two right answers to the map question | Same finding as the page reviewer's |

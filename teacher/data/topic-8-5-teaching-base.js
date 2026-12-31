@@ -716,7 +716,7 @@ window.BEHISTORICAL_TEACHING = {
             { name: 'Gold Coast', asked: '"Self-Government Now"', answer: 'Jail. Then elections', end: 'Ghana, 1957' },
             { name: 'French West Africa', asked: 'Autonomy or independence', answer: 'A ballot, 1958', end: 'Guinea 1958, the rest 1960' } ] },
           { label: 'War', rows: [
-            { name: 'Vietnam', asked: 'Independence, then a "free state"', answer: 'An agreement, then shells', end: 'Dien Bien Phu, 1954' },
+            { name: 'Vietnam', asked: 'Independence, then a "free state"', answer: 'An agreement, then shells', end: 'Dien Bien Phu and Geneva, 1954' },
             { name: 'Algeria', asked: 'Independence, and talks', answer: '"Part of France"', end: 'Évian and a ballot, 1962' },
             { name: 'Angola', asked: 'Independence', answer: 'Silence and arrests', end: 'A coup in Lisbon, 1974; free 1975' } ] }
         ],

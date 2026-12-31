@@ -81,7 +81,7 @@
     first10: COMMONS + 'ahmed-sekou-toure-na-obisku-v-ljubljani-1961-3-56315a.jpg',
     contentDelivery: COMMONS + 'lord-mountbatten-swears-in-jawaharlal-nehru-as-the-first-prime-ministe-2938fb.jpg',
     beSurreal: COMMONS + 'revolucao-dos-cravos-89ca50.jpg',
-    skill: COMMONS + 'dien-bien-phu-1954-french-prisoners-c52799.jpg',
+    skill: COMMONS + '1954-geneva-conference-b58d28.jpg',
     checkpoint1: COMMONS + 'kwamenkrumahonghanianindependenceday6march1957postagestamp-4271b8.jpg',
     evidence: COMMONS + '1958-09-28-bulletin-referendum-fc13d9.jpg',
     source: '../assets/images/module-art/unit-8/topic-8-5/source.svg',
