@@ -91,6 +91,10 @@
 
   lesson.beSurreal = {
     title: 'BeSurreal: The War on Sparrows',
+    image: {
+      url: '../assets/images/topics/8-4/war-on-sparrows-beijing-1958.jpg',
+      alt: 'A historical reconstruction, AI-generated: in a lane of old brick houses in Beijing, people of all ages bang pots, pans and basins, an old woman on a ladder waves a long pole with a cloth on the end, and small brown birds fly overhead'
+    },
     desc: 'In 1958 a whole country picked up pots and pans and went to war with a small brown bird.',
     intro: 'China, 1958. The government names four pests: rats, flies, mosquitoes and sparrows.',
     detail: 'Sparrows eat grain. So the order goes out to get rid of them.',

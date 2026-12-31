@@ -58,6 +58,8 @@ NARROWED, REMOVED or NEEDS JEFF.
 | 50 | What each photograph and poster shows, its date and maker | All | The Wikimedia Commons page for each file, read through the repository's image workflow; every picture was then looked at against its caption | VERIFIED |
 | 51 | China: republic weak, warlords after 1916; the two parties cooperate from 1924 under Sun Yat-sen, who died in 1925; Chiang turns on the Communists in 1927; fighting near Beijing in July 1937 grows into full invasion | First & 10, lecture cards, deck | Standard chronology | VERIFIED |
 | 52 | Vietnam: the 1954 line was provisional; rival governments until 1976 | Map notes | Geneva Final Declaration, point 6 (Avalon Project) | VERIFIED |
+| 53 | The Macheng plot (1.016 mu) was filled with rice pulled up, roots and all, from another 8 mu by people from four work teams, and carried on doors and ladders | Deck notes; the scene on the question slide | Luo Pinghan, Party history department, Central Party School, in *Minzhu yu fazhi shibao*, on Sina, 14 August 2009: "将另外8亩稻田的禾苗连根带泥拔出，用门板或梯子抬着，运到这块试验田中". A *China Youth Daily* reporter who went to the village (16 December 2009) also calls the harvest faked | VERIFIED |
+| 54 | Shared kitchens in Xinyang Prefecture stopped serving when the grain was gone | Deck notes; the scene on the famine slide | Account of the Xinyang famine at aisixiang.com (24181): "粮食上交了，食堂停伙了". The village in the picture is imagined | VERIFIED |
 
 ## Review findings
 
@@ -175,3 +177,13 @@ A new history reviewer read every passage changed after the outside review, and 
 | 8 | The Kerala label touched Africa | Moved into the ocean |
 
 It could not confirm the hut-plot count for Kerala, the land shares for Guatemala, or the date of the Vietnam meeting photograph. It noted that English Wikipedia gives 1,200 held-back letters where the Chinese source cited in row 39 gives 12,000.
+
+## Jeff's three AI reconstructions, added 2026-12-31
+
+| Picture | Check | Disposition |
+|---|---|---|
+| The packed rice field (question slide) | Rows 1 and 53 | Used, labeled, not cropped. Shoulder poles differ from the source, and the notes say so |
+| The empty commune kitchen (famine slide) | Row 54 | Used, labeled. A faint wisp of steam was painted out |
+| The war on sparrows, Beijing (BeSurreal module) | Row 40 | Used, labeled, not cropped |
+
+None is in the Evidence Lab, and none is called evidence.

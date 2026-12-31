@@ -2,10 +2,13 @@
  * Safe to evaluate in Node: no DOM. Read by the teacher surface and by
  * scripts/build-teaching-os-student-decks.js.
  *
- * Every picture in this deck is a real photograph, poster or newspaper page,
- * served from this site with its own credit. Three AI scenes that could take
- * the question, famine and BeSurreal places are described in
- * docs/TOPIC-8-4-IMAGE-PROMPTS.md; nothing here waits for them.
+ * Two scenes are AI reconstructions Jeff made from docs/TOPIC-8-4-IMAGE-PROMPTS.md
+ * and are labeled by the template (ai:true): the packed rice field on the
+ * question slide and the empty kitchen on the famine slide. A third, the war on
+ * sparrows, is inside the BeSurreal module. Every other picture is a real
+ * photograph, poster or newspaper page, served from this site with its credit.
+ * The 1959 night photograph from Xinyang left the famine slide for the kitchen;
+ * it stays on the lesson page, in a lecture card and on the BeInTheRoom card.
  */
 (function(){
 'use strict';
@@ -19,7 +22,10 @@ const PRC=photo('mao-proclaiming-establishment-of-prc-ef8422.jpg','A color photo
 const FURNACE=photo('backyard-furnace4-caf300.jpg','A black-and-white photograph of a valley of farm fields filled with dozens of small, round furnaces, with people working among them','China, 1958 · Photographer not recorded · Public domain in China','50% 72%');
 const CANTEEN=photo('people-s-commune-canteen-506cae.jpg','A black-and-white photograph of people in caps eating around a crowded table under two lines of large Chinese writing on the wall','A commune kitchen, 1958 · Photographer not recorded · Public domain in China','50% 78%');
 const PAPER=photo('people-s-daily-13-aug-1958-b450d2.jpg','The front page of a Chinese newspaper with one large headline printed in red','People\'s Daily, 13 August 1958 · Public domain in China','35% 42%');
-const NIGHT=photo('xinyang-working-at-night-84defd.jpg','A black-and-white photograph of a dark field at night: two crowds of people work with tools in the light of lamps and flares, with flags standing among them','Xinyang, Henan Province, 1959: commune members work the fields at night · Photographer not recorded · Public domain in China','50% 50%');
+const AI='../assets/images/topics/8-4/';
+const ai=(file,alt,position)=>({ai:true,url:AI+file,alt:'A historical reconstruction, AI-generated: '+alt,position:position||'50% 50%'});
+const FIELD=ai('impossible-rice-field-hubei-1958.jpg','farmers carry bundles of uprooted rice on shoulder poles past one small plot packed tight with ripe rice; two people kneel in the mud, pushing in more plants; the fields all around are bare, and a man in a grey jacket writes in a notebook');
+const KITCHEN=ai('empty-commune-kitchen-henan-1960.jpg','the inside of a village kitchen in winter, with empty tables and benches, stacks of clean bowls, folded grain sacks and a large empty iron pot on a cold brick stove; through the open door, one person walks away along a snowy path');
 const BURN=photo('cai-cach-ruong-at-thang-loi-nong-dan-vui-suong-ot-van-tu-cu-479626.jpg','An old photograph of a smiling crowd around a fire of burning papers; a person in a cone-shaped straw hat bends over it','Farmers burn old land papers, northern Vietnam · Date and photographer not recorded · Public domain in Vietnam','50% 55%');
 const KERALA=photo('kerala-government-secretariat-7aa1ff.jpg','A modern color photograph of a long white government building with a clock tower, a statue in front of it and palm trees','Kerala\'s government building, modern photograph · Syed Shiyaz Mirza · CC BY-SA 4.0','50% 55%');
 const SHAH=photo('whiterevolution-32667b.jpg','A black-and-white photograph of the shah of Iran, in uniform, and a man in a turban holding a white bundle between them while officers watch','The shah and a villager, undated · Public domain','60% 45%');
@@ -28,11 +34,11 @@ const MEETING=photo('denunciation-session-north-vietnam-5f325a.jpg','A black-and
 const slide=phase=>T.slides.find(x=>x.phase===phase);
 const set=(phase,add)=>{const s=slide(phase);if(s)s.template=Object.assign({},s.template||{},add);};
 const many=(phase,key,list)=>{const s=slide(phase);if(s&&s.template&&s.template[key])list.forEach((v,i)=>{if(s.template[key][i])s.template[key][i].visual=v;});};
-set('question',{visual:SPADES});
+set('question',{visual:FIELD});
 set('apart',{visual:SURVIVORS});
 set('republic',{visual:PRC});
 many('leap','panels',[FURNACE,CANTEEN,PAPER]);
-set('famine',{visual:NIGHT});
+set('famine',{visual:KITCHEN});
 many('placesA','files',[MEETING,Object.assign({},SPADES,{credit:'Student campaign members at a rally, Ethiopia, 1974 to 1980 · Public domain'})]);
 many('placesB','files',[KERALA,SHAH]);
 many('placesC','files',[TIERRA]);

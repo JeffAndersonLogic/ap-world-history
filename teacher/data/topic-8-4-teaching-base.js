@@ -210,9 +210,10 @@ window.BEHISTORICAL_TEACHING = {
       subtitle: 'Who decides? And what happens next?',
       notes: {
         minutes: 1,
-        keys: ['One question for the whole day', 'Who owns, who works, who eats', 'Take one prediction'],
+        keys: ['One question for the whole day', 'Who owns, who works, who eats', 'Look twice: what is strange?', 'Take one prediction'],
         land: [
           'Read the three questions aloud. They organize the China story and all five other places.',
+          'The picture is a reconstruction, not a photograph. Ask what looks strange at the second look: one small plot is packed with rice, and the fields around it are bare. Do not explain it yet.',
           'Take one prediction and move on.'
         ],
         ask: 'If a few people own the land and many people work it, how could that change?',
@@ -569,6 +570,7 @@ window.BEHISTORICAL_TEACHING = {
         keys: ['Give the room a quiet moment', 'A range: different years, different deaths', 'Hungry people grew the food', 'Decisions: labor, grain, silence', 'Not called a planned killing'],
         land: [
           'Pause. This is one of the largest famines ever recorded.',
+          'The picture is a reconstruction. In Xinyang, the part of Henan with some of the worst hunger, the shared kitchens stopped serving when the grain was gone. A real photograph from Xinyang, taken in 1959, is on the lesson page.',
           'Historians give a range because the records are poor, and because they do not all count the same thing. The figure of 45 million is Frank Dikötter\'s. It covers 1958 to 1962 and includes people who were beaten or worked to death. The figure of 16.5 million is Ansley Coale\'s. A few estimates are lower or higher, up to 55 million.',
           'Then build the chain aloud with the class, with the word "so" between each link. Do not write the finished chain on the board: it is part of Checkpoint 1.'
         ],
@@ -702,6 +704,7 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'Put the class\'s guesses from section I beside this slide.',
           'The page also says that the high yield came from deep plowing, close planting and manure, "but more than this is clearly involved." It wants readers to credit socialist cooperation and the enthusiasm of collective farmers.',
+          'If students ask how it was done: the historian Luo Pinghan writes that people from four work teams pulled up the rice from about eight mu of other fields, roots and all, and packed it into this one plot of about one mu. That is what the picture on the question slide imagines. It gets one thing wrong: Luo says that the plants were carried on doors and ladders, not on shoulder poles.',
           'Read the footer frame aloud together. Students use it on a different source in the Skill Builder and again in Checkpoint 2.'
         ],
         ask: 'Is a lie ever useful to a historian?',

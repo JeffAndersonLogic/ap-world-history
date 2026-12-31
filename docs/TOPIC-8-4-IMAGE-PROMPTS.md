@@ -1,7 +1,7 @@
-# Topic 8.4 Image Prompts: Three Optional AI Historical Reconstructions
+# Topic 8.4 Image Prompts: Three AI Historical Reconstructions
 
-**Written 2026-12-31**, from the story (`docs/TOPIC-8-4-STORY-DRAFT.md`) and the claim ledger. The deck works without
-them: every slide already has a real photograph, poster or newspaper page. Upload folder: `assets/images/topics/8-4/`.
+**Written 2026-12-31**, from the story (`docs/TOPIC-8-4-STORY-DRAFT.md`) and the claim ledger. **All three were made by
+Jeff the same day, checked against the lists below, and are in use.** Every other picture in the topic is a real photograph, poster or newspaper page. Upload folder: `assets/images/topics/8-4/`.
 
 - On a slide each one carries exactly `Historical Reconstruction - AI Generated`.
 - **Never in the Evidence Lab**, and never called evidence anywhere, slide notes included.
@@ -20,7 +20,9 @@ from other fields carried in and packed together.
 
 **Check before use:** the fields around are bare, so the trick can be seen; nobody stands on top of the rice (that is a famous staged
 photograph and we do not repeat it); clothes fit 1958; no lettering; nobody recognizable; no two people with the same face.
-**Source:** *Peking Review* no. 25, 19 August 1958 (the claim); ledger rows on the Macheng field and on how such fields were made.
+**Source:** *Peking Review* no. 25, 19 August 1958 (the claim); ledger rows 1 and 53.
+**Checked 2026-12-31:** passed, not cropped. The ledger had no row on how the field was faked when this prompt was written; row 53 now has the source. It
+says the plants were carried on doors and ladders. The picture shows shoulder poles, and the teacher's notes say so.
 
 ## 2. The empty storeroom, a village in Henan Province, winter 1959 to 1960
 
@@ -33,7 +35,8 @@ photograph and we do not repeat it); clothes fit 1958; no lettering; nobody reco
 > Exclude: starving or dead people, bodies, animals, food, blood, crying faces, soldiers, readable signs or lettering, portraits, modern stoves, electric lights, plastic, smartphones.
 
 **Check before use:** nobody is shown suffering; no food anywhere; the pot is iron on a brick stove; no lettering; the lower third is
-dark enough for the slide's words. **Source:** Meng, Qian and Yared (2015) on the famine; ledger rows on Henan and on the shared kitchens.
+dark enough for the slide's words. **Source:** Meng, Qian and Yared (2015) on the famine; ledger row 54.
+**Checked 2026-12-31:** passed after one repair. A faint wisp of steam above the pot was painted out, because the stove is meant to be cold.
 
 ## 3. The war on sparrows, Beijing, spring 1958
 
@@ -47,6 +50,7 @@ a front card has no place for the AI label. **File name:** `war-on-sparrows-beij
 
 **Check before use:** the birds are small, brown and unhurt; the houses are old Beijing courtyard houses; no lettering; no two people with
 the same face. **Source:** Frank, Wang, Wang, Wang and You, "Campaigning for Extinction" (2024 conference paper).
+**Checked 2026-12-31:** passed, not cropped.
 
 ## Shopping list
 

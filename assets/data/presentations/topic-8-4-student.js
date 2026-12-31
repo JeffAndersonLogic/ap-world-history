@@ -35,10 +35,10 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "subtitle": "Who decides? And what happens next?",
       "template": {
         "visual": {
-          "url": "../assets/images/commons/ethiopian-soldiers-at-a-pro-government-rally-6b28bd.jpg",
-          "alt": "A photograph, tinted green, of people in uniform shirts and caps at a rally; they hold up spades, and a man in front raises a sickle",
-          "credit": "Student campaign members at a rally, Ethiopia, between 1974 and 1980 · Photographer not recorded · Public domain",
-          "position": "50% 40%"
+          "ai": true,
+          "url": "../assets/images/topics/8-4/impossible-rice-field-hubei-1958.jpg",
+          "alt": "A historical reconstruction, AI-generated: farmers carry bundles of uprooted rice on shoulder poles past one small plot packed tight with ripe rice; two people kneel in the mud, pushing in more plants; the fields all around are bare, and a man in a grey jacket writes in a notebook",
+          "position": "50% 50%"
         }
       }
     },
@@ -496,9 +496,9 @@ window.BEHISTORICAL_STUDENT_DECK = {
           }
         ],
         "visual": {
-          "url": "../assets/images/commons/xinyang-working-at-night-84defd.jpg",
-          "alt": "A black-and-white photograph of a dark field at night: two crowds of people work with tools in the light of lamps and flares, with flags standing among them",
-          "credit": "Xinyang, Henan Province, 1959: commune members work the fields at night · Photographer not recorded · Public domain in China",
+          "ai": true,
+          "url": "../assets/images/topics/8-4/empty-commune-kitchen-henan-1960.jpg",
+          "alt": "A historical reconstruction, AI-generated: the inside of a village kitchen in winter, with empty tables and benches, stacks of clean bowls, folded grain sacks and a large empty iron pot on a cold brick stove; through the open door, one person walks away along a snowy path",
           "position": "50% 50%"
         }
       }
