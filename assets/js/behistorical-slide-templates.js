@@ -2047,7 +2047,7 @@ function toolbox(s){
    evidence of something. Leave either list empty and the slide asks for it. */
 function goodFor(s){
   const t=s.template||{},A=arr(t.about).slice(0,3);
-  const list=(x,c)=>{const o=x||{},it=arr(o.items).slice(0,3);return `<div class="bht-gf-c ${c}"><b><i>${c==='y'?'&#10003;':'&#10007;'}</i>${esc(o.label)}</b>${it.length?`<ul>${it.map(q=>`<li>${rich(q)}</li>`).join('')}</ul>`:`<p class="ask">${rich(o.ask||'What do you think?')}</p>`}</div>`;};
+  const list=(x,c)=>{const o=x||{},it=arr(o.items).slice(0,3);return `<div class="bht-gf-c ${c}"><b><i>${c==='y'?'&#10003;':'&#10007;'}</i>${esc(o.label)}</b>${it.length?`<ul>${it.map(q=>`<li>${rich(q)}</li>`).join('')}</ul>`:`<p class="ask">${rich(o.prompt||'What do you think?')}</p>`}</div>`;};
   return board('good-for','dark',pad(head(s)+grow(`<div class="bht-gf"><div class="bht-gf-s"><q>${rich(t.quote)}</q><cite>${esc(t.source)}</cite>${t.gloss?`<p>${rich(t.gloss)}</p>`:''}</div><div class="bht-gf-r"><div class="bht-gf-a">${A.map(x=>`<div><span>${esc(x.label)}</span><p>${rich(x.text)}</p></div>`).join('')}</div><div class="bht-gf-v">${list(t.good,'y')}${list(t.poor,'n')}</div></div></div>`)+foot(s.footer),'tight'));
 }
 

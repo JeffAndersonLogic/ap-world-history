@@ -144,7 +144,7 @@ window.BEHISTORICAL_TEACHING = {
     { id: 'japan', label: 'III: Japan and Civil War', range: '27-33', minutes: 6, teacher: 'One invasion, two effects.', students: 'Say what each cause did.', slide: 9 },
     { id: 'field', label: 'IV: One Field', range: '33-36', minutes: 3, teacher: 'Uncover one owner at a time.', students: 'Name what changed for the family.', slide: 12 },
     { id: 'leap', label: 'V: The Number', range: '36-49', minutes: 13, teacher: 'The number climbs. The grain leaves.', students: 'Build the chain with "so."', slide: 13 },
-    { id: 'places', label: 'VI: Five Places', range: '49-55', minutes: 6, teacher: 'The same three questions each time.', students: 'Fill in who decided and what came of it.', slide: 18 },
+    { id: 'placesA', label: 'VI: Five Places', range: '49-55', minutes: 6, teacher: 'The same three questions each time.', students: 'Fill in who decided and what came of it.', slide: 18 },
     { id: 'claim', label: 'VII: Who Decided?', range: '55-59', minutes: 4, teacher: 'Test a claim. Go back to the page.', students: 'Fix the claim. Judge the source.', slide: 21 },
     { id: 'retell', label: 'Retell It', range: '59-63', minutes: 4, teacher: 'Hide the board; rebuild it.', students: 'Retell in pairs.', slide: 23 },
     { id: 'worktime', label: 'Work Time', range: '63-88', minutes: 25, teacher: 'Launch three modules, then circulate.', students: 'Skill Builder, Checkpoint 1, Checkpoint 2.', slide: 25 },
@@ -276,8 +276,8 @@ window.BEHISTORICAL_TEACHING = {
           { label: 'For whom?', text: 'Readers in other countries, in English' },
           { label: 'When?', text: 'In the first year of the Great Leap Forward' }
         ],
-        good: { label: 'Good evidence for', ask: 'What could you learn from this page?' },
-        poor: { label: 'Poor evidence for', ask: 'What would you not trust it to tell you?' }
+        good: { label: 'Good evidence for', prompt: 'What could you learn from this page?' },
+        poor: { label: 'Poor evidence for', prompt: 'What would you not trust it to tell you?' }
       },
       notes: {
         minutes: 3,
@@ -718,7 +718,7 @@ window.BEHISTORICAL_TEACHING = {
             { name: 'Promised', tone: 'gold', text: 'Trouble at home and Japan\'s invasion open the door. Communists offer **land**.' },
             { name: 'Shared', tone: 'green', text: 'After **1949**, families get landlords\' land.' },
             { name: 'Taken over', tone: 'red', text: 'By **1958**, officials run the communes.' },
-            { name: 'Famine', tone: 'black', text: 'False numbers, too much grain taken, truth punished. **Tens of millions** die.' }
+            { name: 'Famine', tone: 'black', text: 'False numbers, too much grain taken, truth punished. **Millions** die.' }
           ]
         },
         otherLabel: 'And not only in China',

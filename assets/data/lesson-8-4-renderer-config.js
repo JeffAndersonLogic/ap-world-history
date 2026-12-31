@@ -75,7 +75,7 @@
     map: lesson.map.url,
     first10: '../assets/images/commons/people-s-daily-13-aug-1958-b450d2.jpg',
     contentDelivery: COMMONS + 'mao-proclaiming-establishment-of-prc-ef8422.jpg',
-    beSurreal: '../assets/images/module-art/unit-8/topic-8-4/besurreal.svg',
+    beSurreal: '../assets/images/commons/eradicate-pests-and-diseases-and-build-happiness-for-ten-thousand-gene-ad345e.jpg',
     skill: '../assets/images/commons/long-march-ca4391.jpg',
     checkpoint1: '../assets/images/commons/backyard-furnace4-caf300.jpg',
     evidence: COMMONS + 'brave-the-wind-and-the-waves-e1cc19.jpg',
@@ -91,10 +91,6 @@
 
   lesson.beSurreal = {
     title: 'BeSurreal: The War on Sparrows',
-    image: {
-      url: '../assets/images/module-art/unit-8/topic-8-4/besurreal.svg',
-      alt: 'A BeHistorical drawing: a small bird above a field, with lines of sound rising toward it'
-    },
     desc: 'In 1958 a whole country picked up pots and pans and went to war with a small brown bird.',
     intro: 'China, 1958. The government names four pests: rats, flies, mosquitoes and sparrows.',
     detail: 'Sparrows eat grain. So the order goes out to get rid of them.',
