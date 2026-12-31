@@ -122,7 +122,7 @@
 module.exports = [
  {
   "topic": "8.5",
-  "replaces": null,
+  "replaces": "Mahatma Gandhi, Salt March, 1930",
   "file": "Bulletin de vote oui referendum 1958.jpg",
   "search": "bulletin référendum 28 septembre 1958",
   "title": "Staged 0",
@@ -131,7 +131,7 @@ module.exports = [
  },
  {
   "topic": "8.5",
-  "replaces": null,
+  "replaces": "Mahatma Gandhi, Salt March, 1930",
   "file": "Referendum Guinea 1958.jpg",
   "search": "Guinée 1958 référendum indépendance",
   "title": "Staged 1",
@@ -140,7 +140,7 @@ module.exports = [
  },
  {
   "topic": "8.5",
-  "replaces": null,
+  "replaces": "Mahatma Gandhi, Salt March, 1930",
   "file": "Sekou Toure 1958.jpg",
   "search": "Sékou Touré 1958 de Gaulle Conakry",
   "title": "Staged 2",
@@ -149,7 +149,7 @@ module.exports = [
  },
  {
   "topic": "8.5",
-  "replaces": null,
+  "replaces": "Mahatma Gandhi, Salt March, 1930",
   "file": "De Gaulle Dakar 1958.jpg",
   "search": "de Gaulle Dakar 1958",
   "title": "Staged 3",
@@ -158,7 +158,7 @@ module.exports = [
  },
  {
   "topic": "8.5",
-  "replaces": null,
+  "replaces": "Mahatma Gandhi, Salt March, 1930",
   "file": "Ghana independence 1957.jpg",
   "search": "Ghana independence 1957 Nkrumah",
   "title": "Staged 4",
@@ -167,7 +167,7 @@ module.exports = [
  },
  {
   "topic": "8.5",
-  "replaces": null,
+  "replaces": "Mahatma Gandhi, Salt March, 1930",
   "file": "Nkrumah released from prison 1951.jpg",
   "search": "Gold Coast 1951 election Nkrumah",
   "title": "Staged 5",
@@ -176,7 +176,7 @@ module.exports = [
  },
  {
   "topic": "8.5",
-  "replaces": null,
+  "replaces": "Mahatma Gandhi, Salt March, 1930",
   "file": "Stamp Ghana independence 1957.jpg",
   "search": "Ghana 1957 stamp independence",
   "title": "Staged 6",
@@ -185,7 +185,7 @@ module.exports = [
  },
  {
   "topic": "8.5",
-  "replaces": null,
+  "replaces": "Mahatma Gandhi, Salt March, 1930",
   "file": "Gold Coast ballot box 1951.jpg",
   "search": "Gold Coast election ballot",
   "title": "Staged 7",
@@ -194,7 +194,7 @@ module.exports = [
  },
  {
   "topic": "8.5",
-  "replaces": null,
+  "replaces": "Mahatma Gandhi, Salt March, 1930",
   "file": "Algeria independence 1962.jpg",
   "search": "Algérie indépendance juillet 1962",
   "title": "Staged 8",
@@ -203,7 +203,7 @@ module.exports = [
  },
  {
   "topic": "8.5",
-  "replaces": null,
+  "replaces": "Mahatma Gandhi, Salt March, 1930",
   "file": "Referendum Algerie 1962.jpg",
   "search": "référendum Algérie 1 juillet 1962",
   "title": "Staged 9",
@@ -212,7 +212,7 @@ module.exports = [
  },
  {
   "topic": "8.5",
-  "replaces": null,
+  "replaces": "Mahatma Gandhi, Salt March, 1930",
   "file": "Barricades Alger 1960.jpg",
   "search": "semaine des barricades Alger 1960",
   "title": "Staged 10",
@@ -221,7 +221,7 @@ module.exports = [
  },
  {
   "topic": "8.5",
-  "replaces": null,
+  "replaces": "Mahatma Gandhi, Salt March, 1930",
   "file": "FLN leaders 1954.jpg",
   "search": "Six chefs FLN 1954",
   "title": "Staged 11",
@@ -230,7 +230,7 @@ module.exports = [
  },
  {
   "topic": "8.5",
-  "replaces": null,
+  "replaces": "Mahatma Gandhi, Salt March, 1930",
   "file": "Front de liberation nationale proclamation 1 novembre 1954.jpg",
   "search": "proclamation 1er novembre 1954 FLN",
   "title": "Staged 12",
@@ -239,7 +239,7 @@ module.exports = [
  },
  {
   "topic": "8.5",
-  "replaces": null,
+  "replaces": "Mahatma Gandhi, Salt March, 1930",
   "file": "Regroupement camp Algeria.jpg",
   "search": "camp de regroupement Algérie guerre",
   "title": "Staged 13",
@@ -248,7 +248,7 @@ module.exports = [
  },
  {
   "topic": "8.5",
-  "replaces": null,
+  "replaces": "Mahatma Gandhi, Salt March, 1930",
   "file": "Dien Bien Phu prisoners 1954.jpg",
   "search": "Dien Bien Phu 1954",
   "title": "Staged 14",
@@ -257,7 +257,7 @@ module.exports = [
  },
  {
   "topic": "8.5",
-  "replaces": null,
+  "replaces": "Mahatma Gandhi, Salt March, 1930",
   "file": "Geneva Conference 1954.jpg",
   "search": "Geneva Conference 1954 Indochina",
   "title": "Staged 15",
@@ -266,7 +266,7 @@ module.exports = [
  },
  {
   "topic": "8.5",
-  "replaces": null,
+  "replaces": "Mahatma Gandhi, Salt March, 1930",
   "file": "Angola war of independence soldiers.jpg",
   "search": "Angola colonial war Portuguese soldiers 1960s",
   "title": "Staged 16",
@@ -275,7 +275,7 @@ module.exports = [
  },
  {
   "topic": "8.5",
-  "replaces": null,
+  "replaces": "Mahatma Gandhi, Salt March, 1930",
   "file": "Carnation Revolution 1974.jpg",
   "search": "25 de Abril 1974 Lisboa soldados cravos",
   "title": "Staged 17",
@@ -284,7 +284,7 @@ module.exports = [
  },
  {
   "topic": "8.5",
-  "replaces": null,
+  "replaces": "Mahatma Gandhi, Salt March, 1930",
   "file": "Purna Swaraj resolution 1929.jpg",
   "search": "Congress Lahore 1929 Nehru session",
   "title": "Staged 18",
@@ -293,7 +293,7 @@ module.exports = [
  },
  {
   "topic": "8.5",
-  "replaces": null,
+  "replaces": "Mahatma Gandhi, Salt March, 1930",
   "file": "Muslim League Lahore 1940.jpg",
   "search": "Muslim League Lahore session March 1940",
   "title": "Staged 19",
@@ -302,7 +302,7 @@ module.exports = [
  },
  {
   "topic": "8.5",
-  "replaces": null,
+  "replaces": "Mahatma Gandhi, Salt March, 1930",
   "file": "Quit India movement.jpg",
   "search": "Quit India 1942",
   "title": "Staged 20",
@@ -311,7 +311,7 @@ module.exports = [
  },
  {
   "topic": "8.5",
-  "replaces": null,
+  "replaces": "Mahatma Gandhi, Salt March, 1930",
   "file": "Nehru Tryst with destiny.jpg",
   "search": "Nehru midnight 14 August 1947 Constituent Assembly",
   "title": "Staged 21",
@@ -320,7 +320,7 @@ module.exports = [
  },
  {
   "topic": "8.5",
-  "replaces": null,
+  "replaces": "Mahatma Gandhi, Salt March, 1930",
   "file": "Biafra pound.jpg",
   "search": "Biafra one pound note",
   "title": "Staged 22",
@@ -329,7 +329,7 @@ module.exports = [
  },
  {
   "topic": "8.5",
-  "replaces": null,
+  "replaces": "Mahatma Gandhi, Salt March, 1930",
   "file": "Ojukwu 1967.jpg",
   "search": "Ojukwu Biafra 1967",
   "title": "Staged 23",
@@ -338,7 +338,7 @@ module.exports = [
  },
  {
   "topic": "8.5",
-  "replaces": null,
+  "replaces": "Mahatma Gandhi, Salt March, 1930",
   "file": "Biafra map.png",
   "search": "Republic of Biafra 1967 map",
   "title": "Staged 24",
@@ -347,7 +347,7 @@ module.exports = [
  },
  {
   "topic": "8.5",
-  "replaces": null,
+  "replaces": "Mahatma Gandhi, Salt March, 1930",
   "file": "Referendum Quebec 1980.jpg",
   "search": "référendum Québec 1980 Oui Non",
   "title": "Staged 25",
@@ -356,7 +356,7 @@ module.exports = [
  },
  {
   "topic": "8.5",
-  "replaces": null,
+  "replaces": "Mahatma Gandhi, Salt March, 1930",
   "file": "Rene Levesque 1980.jpg",
   "search": "René Lévesque référendum 1980",
   "title": "Staged 26",
@@ -365,7 +365,7 @@ module.exports = [
  },
  {
   "topic": "8.5",
-  "replaces": null,
+  "replaces": "Mahatma Gandhi, Salt March, 1930",
   "file": "Bulletin vote referendum Quebec 1995.jpg",
   "search": "Quebec referendum ballot 1995",
   "title": "Staged 27",
@@ -374,7 +374,7 @@ module.exports = [
  },
  {
   "topic": "8.5",
-  "replaces": null,
+  "replaces": "Mahatma Gandhi, Salt March, 1930",
   "file": "Nasser Suez 1956.jpg",
   "search": "Nasser Suez canal nationalization 1956",
   "title": "Staged 28",
@@ -383,7 +383,7 @@ module.exports = [
  },
  {
   "topic": "8.5",
-  "replaces": null,
+  "replaces": "Mahatma Gandhi, Salt March, 1930",
   "file": "British troops leave Suez 1956.jpg",
   "search": "evacuation British troops Port Said 1956",
   "title": "Staged 29",
@@ -392,7 +392,7 @@ module.exports = [
  },
  {
   "topic": "8.5",
-  "replaces": null,
+  "replaces": "Mahatma Gandhi, Salt March, 1930",
   "file": "Affiche referendum 1958 oui.jpg",
   "search": "affiche référendum 1958 oui",
   "title": "Staged 30",
@@ -401,7 +401,7 @@ module.exports = [
  },
  {
   "topic": "8.5",
-  "replaces": null,
+  "replaces": "Mahatma Gandhi, Salt March, 1930",
   "file": "Tirailleurs senegalais 1950s.jpg",
   "search": "tirailleurs sénégalais Dakar 1950s",
   "title": "Staged 31",
