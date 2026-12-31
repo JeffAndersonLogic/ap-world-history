@@ -597,7 +597,7 @@ window.BEHISTORICAL_TEACHING = {
         ],
         ask: 'Which of the three questions makes India and New Zealand look most different?',
         listenFor: 'Who moved in: officials who would leave against settlers who stayed and took the land.',
-        ap: 'A difference with a reason: settlers wanted land to live on, so the fight was over land and who had authority over it. Keep this reason in the room\'s talk rather than on the slide: it is half of a Checkpoint 2 answer.'
+        ap: 'A difference with a reason. Let the room say the reason; it is not on the slide because it is half of a Checkpoint 2 answer. It is in AndersonLogic-OS (private), Assessments/Units-4-6-7-Teacher-Answer-Notes.md.'
       }
     },
     {

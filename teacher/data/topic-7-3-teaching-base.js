@@ -887,7 +887,7 @@ window.BEHISTORICAL_TEACHING = {
           'Early finishers, optional: the Primary Source (Module 08), Wilfred Owen\'s "Dulce et Decorum Est", which argues against the propaganda, or the BeInTheRoom, The Ministry of Information.'
         ],
         ask: 'Does your answer name a change and a continuity, each with specific evidence?',
-        listenFor: 'Skill Builder: the evidence Gandhi gives for his money claim, quoted, with where it comes from (his own contact with the farmers). Checkpoint 1: a weapon, the mechanism and the casualties. Checkpoint 2: total war at home and in the colonies, a strategy named, and what kept going.'
+        listenFor: 'Skill Builder: the evidence Gandhi gives for his money claim, quoted, with where it comes from. Checkpoint 1: a weapon, the mechanism and the casualties. Checkpoint 2: total war at home and in the colonies, a strategy named, and what kept going.'
       }
     },
     {

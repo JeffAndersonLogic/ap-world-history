@@ -1060,7 +1060,7 @@ window.BEHISTORICAL_TEACHING = {
           'Early finishers, optional: the Primary Source (Module 08), Two Voices on One Land, or the BeInTheRoom, The Mandate Map.'
         ],
         ask: 'Does your judgment have a reason, or only an opinion?',
-        listenFor: 'Skill Builder: the winners had already chosen, and the letter never says how they learned what people wanted. Checkpoint 1: a "how" for holding on. Checkpoint 2: one thing won, one thing not won, then "although."'
+        listenFor: 'Skill Builder: a limit that comes from the letter\'s purpose or situation. Specific answer: AndersonLogic-OS (private), Assessments/Units-4-6-7-Teacher-Answer-Notes.md. Checkpoint 1: a "how" for holding on. Checkpoint 2: one thing won, one thing not won, then "although."'
       }
     },
     {

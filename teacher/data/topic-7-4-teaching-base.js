@@ -944,7 +944,7 @@ window.BEHISTORICAL_TEACHING = {
           'Early finishers, optional: the Primary Source (Module 08), Roosevelt\'s First Inaugural Address, or the BeInTheRoom, The Oil Expropriation Order.'
         ],
         ask: 'Does your comparison ask the same question of both governments?',
-        listenFor: 'Skill Builder: the audience is Party leaders, so he can be blunt about the hurry, and he says little about who will pay. Checkpoint 1: control, a repressive policy, and its harm, linked. Checkpoint 2: similarity, difference, reason.'
+        listenFor: 'Skill Builder: who the audience is, and how that shapes what he says and leaves out. Specific answer: AndersonLogic-OS (private), Assessments/Units-4-6-7-Teacher-Answer-Notes.md. Checkpoint 1: control, a repressive policy, and its harm, linked. Checkpoint 2: similarity, difference, reason.'
       }
     },
     {

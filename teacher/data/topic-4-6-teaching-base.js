@@ -861,7 +861,7 @@ window.BEHISTORICAL_TEACHING = {
           'If a student needs the claim shape, give it aloud (it was the Sharpen slide): "Because ___ pushed to ___, ___ lost ___, so they ___; as a result, ___." It is a frame, not a model answer; do not write a finished claim on the board.'
         ],
         ask: 'Does your answer name the state, the push, the group, how they pushed back, and what came next?',
-        listenFor: 'Skill Builder: Spanish Florida\'s offer explains the march south, the coming war the timing. Checkpoint 2: towns, leaders, a treaty, a march; destruction, a treaty, a harsher law; the colony could not beat the Maroons in the mountains, but could catch Stono\'s marchers in open country.'
+        listenFor: 'Skill Builder: context joined to the revolt with because. Checkpoint 2: how each was organized, the response to each, and a reason the responses differed. Specific answers: AndersonLogic-OS (private), Assessments/Units-4-6-7-Teacher-Answer-Notes.md.'
       }
     },
     {
