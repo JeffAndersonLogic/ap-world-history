@@ -184,7 +184,7 @@ window.BEHISTORICAL_LESSON = {
           "**Vietnam.** The agreement of 1946 broke down over what \"free\" meant and over the south. French ships shelled the port of Haiphong. In May **1954** Vietnamese forces captured the French base at **Dien Bien Phu**, and France agreed to leave.",
           "**Algeria.** On 1 November 1954 the **National Liberation Front (FLN)** attacked police and army posts. Its leaflet offered France talks as well. The French prime minister answered that Algeria was part of France.",
           "The war in Algeria lasted more than seven years. The FLN bombed cafés and killed civilians. The French army used torture and moved about two million villagers into camps. Estimates of the Algerian dead run from about 250,000 to 1.5 million. Algerians voted for independence in July **1962**.",
-          "**Angola.** Nationalists sent Portugal a demand in 1960 and got no answer. War began in 1961. In April **1974** officers in Lisbon, tired of the wars in Africa, overthrew their own dictatorship. Angola became independent in November 1975."
+          "**Angola.** In 1960 Angolan nationalists asked Portugal for talks. The ruling party's newspaper made fun of them: Angola was a province, so there was nothing to talk about. War began in 1961. In April **1974** officers in Lisbon, tired of the wars in Africa, overthrew their own dictatorship. Angola became independent in November 1975."
         ],
         image: {
           title: "The Geneva Conference, 1954",
@@ -213,9 +213,9 @@ window.BEHISTORICAL_LESSON = {
         title: "VI. Whose Country Is It?",
         bullets: [
           "Empires had drawn borders around many different peoples. Some of those peoples wanted another border, or more say inside it.",
-          "**A religious movement.** The **Muslim League** spoke for Muslims in British India, about a quarter of the people. In 1940 it called for \"independent states\" where most people were Muslim. In 1946 it accepted, for a few weeks, a plan for self-rule inside one India.",
+          "**A religious movement.** The **Muslim League** said that it spoke for the Muslims of British India, about a quarter of the people. In 1940 it called for \"independent states\" where most people were Muslim. In 1946 it accepted, for a few weeks, a plan for self-rule inside one India.",
           "**An ethnic and regional movement.** Britain had joined many peoples into one colony, Nigeria. After thousands of **Igbo** people were killed in 1966, the southeast declared itself a country, **Biafra**, in 1967. Nigeria fought to stop it. Between 500,000 and 3 million people died, most of them from hunger, by most estimates.",
-          "**A movement with a ballot.** Britain took Québec from France in 1763 and later joined it with other colonies to make Canada. Many **Québécois** wanted a Québec that made its own laws and still shared a currency. They voted in **1980** (about 60 in 100 said No) and in **1995** (No won by about one vote in a hundred)."
+          "**A movement with a ballot.** Britain took Québec from France in 1763 and later joined it with other colonies to make Canada. Many **Québécois** wanted a Québec that made its own laws and still shared a currency. They voted in **1980** (about 60 in 100 said No) and again in **1995**, when the question asked if Québec should \"become sovereign\" (No won by about one vote in a hundred)."
         ],
         image: {
           title: "Lahore, March 1940",
@@ -258,7 +258,7 @@ window.BEHISTORICAL_LESSON = {
   },
   deepReading: {
     title: "Six Ballots",
-    desc: "A longer companion to the First & 10. Follow six votes from the end of empire: one that a crowd pushed for, one that was promised and never held, one won from a prison cell, one that was rigged, one that divided a country, and one held by a people who had not been asked. Optional, for students who want to know more.",
+    desc: "A longer companion to the First & 10. Follow six votes from the end of empire: one that a crowd pushed for, one that was promised and never held, one won from a prison cell, one that was rigged, one whose winners could not agree on what it meant, and one held by a people who had not been asked. Optional, for students who want to know more.",
     url: "deep-reading-topic-8-5-decolonization.html"
   },
   first10: {

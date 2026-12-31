@@ -32,7 +32,7 @@ NARROWED, REMOVED or NEEDS JEFF.
 | 24 | The FLN killed civilians, Algerians among them; the French army tortured prisoners; about two million villagers were moved to camps | All | Standard accounts; the French president acknowledged systematic torture in September 2018 | VERIFIED |
 | 25 | Algerian dead: from about 250,000 to 1.5 million | All | Guy Pervillé (2000), on Yacono and Ageron's comparison of the 1954 and 1966 censuses: "vraisemblablement inférieur à 300.000, voire à 250.000"; 1.5 million is Algeria's official figure | NARROWED |
 | 26 | Évian agreement 18 March 1962; vote 1 July 1962, 5,975,581 Yes to 16,534 No | All | Official results | VERIFIED |
-| 27 | Angola: a demand for independence sent to Portugal in June 1960 got no answer | All | MPLA chronology, 13 June 1960, the movement's own account. Pages say "a nationalist movement" | NARROWED |
+| 27 | Angola: in June 1960 the movement asked for self-determination and talks, and the ruling party's newspaper refused in an editorial | All | Lúcio Lara, *Um amplo movimento*, vol. I: the declaration (Conakry, 13 June 1960) and the editorial of 19 June 1960 (annex 20), both read | VERIFIED |
 | 28 | Angola: cotton workers' strike and an army attack in January 1961; war from February and March 1961; Lisbon coup 25 April 1974; independence 11 November 1975 | All | Standard accounts of the Baixa de Cassanje revolt and the colonial war. Number killed is disputed, so none is given | VERIFIED |
 | 29 | About a million Europeans in Algeria, one person in ten; unequal votes | All | 1,050,000 non-Muslim civilians in 1960. Statute of 1947: 60 seats for about half a million mostly European voters, 60 for about 1.3 million Muslim voters | VERIFIED |
 | 30 | Portugal called Angola an overseas province and was a dictatorship | All | Constitutional revision of 1951 | VERIFIED |
@@ -140,3 +140,14 @@ NARROWED, REMOVED or NEEDS JEFF.
 | Checkpoint 1 gave three steps to choose from, and Nasser stands on the fourth | "Independence that is real" added to the prompt and the model answer |
 | A student using a screen reader could not learn what the telegram says | The picture's description now carries the typed message |
 | The story map said ten CED examples; there are thirteen | Corrected |
+
+### Pass 3, 2026-12-31: the history reviewer (6 findings). All supported, all fixed.
+
+| Finding | What was done |
+|---|---|
+| Angola: "no answer" is wrong. The ruling party's newspaper refused in public six days later | Confirmed in the reprinted editorial and corrected on every surface; it also strengthens the section on what empires called a colony |
+| Québec: the word "sovereignty" was missing from the 1980 question, and "asked again" hid that the 1995 question was different | Both questions now quoted, checked against Élections Québec |
+| "Spoke for Muslims in British India" was the League's own disputed claim | "Said that it spoke for" |
+| Deep reading: one election "divided a country" | "Whose winners could not agree on what it meant" |
+| Dia's visit to Conakry: 6 or 9 September | Both dates given |
+| "By the 1900s there were nationalist parties across Asia and Africa" is too early | "During the 1900s ... grew up" |

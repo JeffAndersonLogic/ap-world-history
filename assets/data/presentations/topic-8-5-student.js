@@ -534,7 +534,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "steps": [
           {
             "label": "1960",
-            "text": "Nationalists send Portugal a demand for independence. They get **no answer**."
+            "text": "Nationalists ask Portugal for talks. The answer: Angola is a **province**. Nothing to discuss."
           },
           {
             "label": "1961",
@@ -773,12 +773,12 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "ballot",
       "eyebrow": "VI · Whose Country Is It? · Québec",
       "title": "Same two words, a third question.",
-      "footer": "In **1995** Québec was asked again. No won by about one vote in every hundred.",
+      "footer": "In **1995** the question was more direct: should Québec \"become sovereign\"? No won by about one vote in every hundred.",
       "kc": "KC-6.2.II.B",
       "template": {
         "place": "Québec, Canada · 20 May 1980",
         "question": "May the government of Québec bargain with Canada for a new agreement?",
-        "note": "Britain took Québec from France in **1763** and made it part of Canada in **1867**. The question is our short version. The real one proposed that Québec make its own laws and still share a **currency** with Canada.",
+        "note": "Britain took Québec from France in **1763** and made it part of Canada in **1867**. The question is our short version. The real one proposed that Québec make its own laws, \"in other words, sovereignty,\" and still share a **currency** with Canada.",
         "slips": [
           {
             "word": "Oui",
@@ -849,8 +849,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
               },
               {
                 "name": "Angola",
-                "asked": "Independence",
-                "answer": "Silence and arrests",
+                "asked": "To choose its future, and talks",
+                "answer": "\"A province.\" Arrests",
                 "end": "A coup in Lisbon, 1974; free 1975"
               }
             ]

@@ -24,7 +24,7 @@ module.exports = {
   docTitle: 'BeHistorical | Deep Reading | Topic 8.5: Six Ballots',
   eyebrow: 'Topic 8.5 &nbsp;·&nbsp; Deep Reading &nbsp;·&nbsp; AP World History: Modern',
   titleHtml: 'Six <em>Ballots</em>',
-  deck: `A ballot looks fair. Everybody gets the same slip of paper. But somebody decides when there will be a vote, who may take part, and what the question says. This chapter follows six votes from the end of empire: one that a crowd pushed for, one that was promised and never held, one won from a prison cell, one that was rigged, one that divided a country, and one held by a people who had not been asked.`,
+  deck: `A ballot looks fair. Everybody gets the same slip of paper. But somebody decides when there will be a vote, who may take part, and what the question says. This chapter follows six votes from the end of empire: one that a crowd pushed for, one that was promised and never held, one won from a prison cell, one that was rigged, one whose winners could not agree on what it meant, and one held by a people who had not been asked.`,
   meta: ['Six sections', 'Guinea, Vietnam, the Gold Coast, Algeria, India, Québec', 'Read alongside the First & 10'],
   footerNote: 'Topic 8.5 &nbsp;·&nbsp; Six Ballots &nbsp;·&nbsp; Companion to the First &amp; 10',
 
@@ -66,7 +66,7 @@ module.exports = {
             { p: `Others in Guinea had already decided. Students, teachers, railway workers and union members had been asking for independence, and not only for more self-rule, for about two years. Officials wrote it down in their reports. In early September ${n(1958)} students went to see Touré and pressed him to choose.` },
             { p: `On ${n(10)} and ${n(11)} September the women's wing and the youth wing of his own party came out for No. On ${n(14)} September about ${n(680)} party members from towns, neighborhoods and villages met in Conakry. Leaders from the other French colonies had sent important people to talk them out of it. The members voted No anyway. The vote of the whole country was two weeks away.` },
             { p: `The historian Elizabeth Schmidt, who studied the French police files and talked with people who had been there, says that Guinea's leaders were pushed from below. That gives us a different picture from the one with a single man at a voting booth.` },
-            { p: `Not every source agrees about the order. Mamadou Dia, a leader from Senegal, went to see Touré on ${n(6)} September. He remembered Touré saying that it was too late, and that he had already taken his position in public. If Dia remembered it correctly, Touré had chosen before the women's and youth wings spoke.` },
+            { p: `Not every source agrees about the order. Mamadou Dia, a leader from Senegal, went to see Touré on ${n(6)} September (some papers say ${n(9)} September). He remembered Touré saying that it was too late, and that he had already taken his position in public. If Dia remembered it correctly, Touré had chosen before the women's and youth wings spoke.` },
             { note: { kind: 'misconception', label: 'Common mistake to avoid', html: `Do not write that Sékou Touré gave Guinea its independence. He led the party, and he spoke for the No with great skill. The members had voted for it before the country did.` } }
           ]
         },
@@ -268,7 +268,7 @@ module.exports = {
         comparison: `Compare Québec in the next section. There too voters argued over what a Yes would really mean.`
       },
       terms: [
-        ['Muslim League', 'The party, founded in 1906, that spoke for Muslims in British India.'],
+        ['Muslim League', 'A party, founded in 1906, that said it spoke for the Muslims of British India.'],
         ['Majority', 'The larger part of a group: more than half.'],
         ['Partition', 'Dividing one land into separate countries.']
       ]
@@ -294,8 +294,8 @@ module.exports = {
         {
           heading: 'What exactly is the question?',
           blocks: [
-            { p: `In ${n(1980)} it asked the voters. The question on the ballot ran to more than a hundred words. It asked for "the mandate to negotiate" an agreement with Canada in which Québec would make its own laws and collect its own taxes, and still keep "an economic association including a common currency." Was that independence, or not? People who wanted No said that the wording hid the answer. People who wanted Yes said that it was honest: Québec wanted to be a partner, not a stranger. About ${n(60)} in ${n(100)} voted No.` },
-            { p: `The second vote, on ${n(30)} October ${n(1995)}, was as close as a big vote can get. More than nine voters in ten took part. No won with ${n('50.58')} percent.` }
+            { p: `In ${n(1980)} it asked the voters. The question on the ballot ran to more than a hundred words. It asked for "the mandate to negotiate" an agreement with Canada in which Québec would make its own laws and collect its own taxes, "in other words, sovereignty," and still keep "an economic association including a common currency." It promised another vote before anything changed. Was that independence, or not? People who wanted No said that the wording hid the answer. People who wanted Yes said that it was honest: Québec wanted to be a partner, not a stranger. About ${n(60)} in ${n(100)} voted No.` },
+            { p: `The second vote came on ${n(30)} October ${n(1995)}, and its question was more direct. Should Québec "become sovereign," after making Canada an offer of partnership? The vote was as close as a big vote can get. More than nine voters in ten took part. No won with ${n('50.58')} percent.` }
           ]
         },
         {

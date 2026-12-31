@@ -121,7 +121,7 @@ window.BEHISTORICAL_TEACHING = {
       { term: 'Dien Bien Phu', def: 'The French base in Vietnam that fell in May 1954.' },
       { term: 'National Liberation Front (FLN)', def: 'The group that fought France for Algeria\'s independence.' },
       { term: 'Settlers', def: 'People who move to a colony to stay.' },
-      { term: 'Muslim League', def: 'The party that spoke for Muslims in British India and came to ask for separate states.' },
+      { term: 'Muslim League', def: 'A party that said it spoke for the Muslims of British India, and came to ask for separate states.' },
       { term: 'Biafra', def: 'The country that southeastern Nigeria declared from 1967 to 1970.' },
       { term: 'Québécois', def: 'People of Québec, most of whom speak French.' }
     ],
@@ -549,7 +549,7 @@ window.BEHISTORICAL_TEACHING = {
       template: {
         side: 'left', theme: 'paper',
         steps: [
-          { label: '1960', text: 'Nationalists send Portugal a demand for independence. They get **no answer**.' },
+          { label: '1960', text: 'Nationalists ask Portugal for talks. The answer: Angola is a **province**. Nothing to discuss.' },
           { label: '1961', text: 'The army attacks farmers on strike. Uprisings and **war** follow.' },
           { label: 'April 1974', key: true, text: 'Officers in Lisbon, tired of these wars, **overthrow the dictatorship**.' },
           { label: '1975', text: 'The new government agrees to go. Angola is independent in **November**.' }
@@ -559,7 +559,7 @@ window.BEHISTORICAL_TEACHING = {
         minutes: 2,
         keys: ['Portugal called it a province', 'Thirteen years of war', 'Lisbon, 25 April 1974', 'Then a war inside Angola (8.3)'],
         land: [
-          'The movement is the MPLA. The demand and the lack of an answer come from its own history.',
+          'The movement is the MPLA. Its leaders wrote from Conakry, in Guinea, on 13 June 1960. The reply came six days later in Diário da Manhã, the ruling party\'s newspaper: a round table might do for a game of bridge, but not for "problems that do not exist."',
           'Portugal was a dictatorship from 1926 to 1974. Nobody could vote the war away.',
           'Topic 8.3 told what came next: three movements fought each other, with outside help.'
         ],
@@ -684,11 +684,11 @@ window.BEHISTORICAL_TEACHING = {
     {
       phase: 'ballotQuebec', kind: 'ballot', eyebrow: 'VI · Whose Country Is It? · Québec', kc: B,
       title: 'Same two words, a third question.',
-      footer: 'In **1995** Québec was asked again. No won by about one vote in every hundred.',
+      footer: 'In **1995** the question was more direct: should Québec "become sovereign"? No won by about one vote in every hundred.',
       template: {
         place: 'Québec, Canada · 20 May 1980',
         question: 'May the government of Québec bargain with Canada for a new agreement?',
-        note: 'Britain took Québec from France in **1763** and made it part of Canada in **1867**. The question is our short version. The real one proposed that Québec make its own laws and still share a **currency** with Canada.',
+        note: 'Britain took Québec from France in **1763** and made it part of Canada in **1867**. The question is our short version. The real one proposed that Québec make its own laws, "in other words, sovereignty," and still share a **currency** with Canada.',
         slips: [
           { word: 'Oui', gloss: 'Yes', means: 'Start the talks', share: 40.4, result: 'about 40 in 100' },
           { word: 'Non', gloss: 'No', means: 'Leave things as they are', share: 59.6, result: 'about 60 in 100' }
@@ -718,7 +718,7 @@ window.BEHISTORICAL_TEACHING = {
           { label: 'War', rows: [
             { name: 'Vietnam', asked: 'Independence, then a "free state"', answer: 'An agreement, then shells', end: 'Dien Bien Phu and Geneva, 1954' },
             { name: 'Algeria', asked: 'Independence, and talks', answer: '"Part of France"', end: 'Évian and a ballot, 1962' },
-            { name: 'Angola', asked: 'Independence', answer: 'Silence and arrests', end: 'A coup in Lisbon, 1974; free 1975' } ] }
+            { name: 'Angola', asked: 'To choose its future, and talks', answer: '"A province." Arrests', end: 'A coup in Lisbon, 1974; free 1975' } ] }
         ],
         other: { label: 'And some asked: whose country is it?', items: [
           { name: 'Muslim League', text: 'Separate states. Pakistan, 1947' },

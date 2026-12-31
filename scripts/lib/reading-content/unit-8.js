@@ -1121,7 +1121,7 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "A <span class=\"kt\">nationalist</span> is a person who believes that their people should govern themselves. By the 1900s there were nationalist leaders and parties across Asia and Africa. But \"govern ourselves\" can mean different things. Think of a ladder."
+            "html": "A <span class=\"kt\">nationalist</span> is a person who believes that their people should govern themselves. During the 1900s nationalist leaders and parties grew up across Asia and Africa. But \"govern ourselves\" can mean different things. Think of a ladder."
           },
           {
             "type": "p",
@@ -1195,7 +1195,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "<strong>Angola.</strong> This was a colony of Portugal, in southern Africa. In June 1960 a nationalist movement there sent Portugal's government a demand for independence. It says that it got no answer except more arrests. Early in 1961 farmers who were forced to grow cotton refused to work, and the army attacked them. Uprisings followed, and a war began. It went on until April 1974, when officers in Portugal's own army, tired of fighting in Africa, overthrew their government. The new one agreed to let Angola go, in 1975."
+            "html": "<strong>Angola.</strong> This was a colony of Portugal, in southern Africa. In June 1960 the leaders of an Angolan nationalist movement, who were living outside the country, wrote to Portugal's government. They asked that Angola be allowed to choose its own future, and they asked for talks. The newspaper of Portugal's ruling party made fun of them. A province, it said, does not have a future of its own to choose. More arrests followed. Early in 1961 farmers who were forced to grow cotton refused to work, and the army attacked them. Uprisings followed, and a war began. It went on until April 1974, when officers in Portugal's own army, tired of fighting in Africa, overthrew their government. The new one agreed to let Angola go, in 1975."
           }
         ],
         "callout": {
@@ -1249,7 +1249,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "<strong>A religious movement.</strong> The <span class=\"kt\">Muslim League</span>, founded in 1906, spoke for Muslims in British India, about a quarter of the people. Its leaders feared that Hindus, the majority, would always outvote them. In 1940 the League called for \"independent states\" in the areas where most people were Muslim. In 1946 it accepted, for a few weeks, a plan for one India in which the regions would rule themselves in most things. The plan fell apart. In 1947 two countries were born instead of one, India and Pakistan. Topic 8.6 tells what the new border did."
+            "html": "<strong>A religious movement.</strong> The <span class=\"kt\">Muslim League</span>, founded in 1906, said that it spoke for the Muslims of British India, about a quarter of the people. Not all of them agreed. Its leaders feared that Hindus, the majority, would always outvote them. In 1940 the League called for \"independent states\" in the areas where most people were Muslim. In 1946 it accepted, for a few weeks, a plan for one India in which the regions would rule themselves in most things. The plan fell apart. In 1947 two countries were born instead of one, India and Pakistan. Topic 8.6 tells what the new border did."
           },
           {
             "type": "p",
@@ -1257,7 +1257,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "<strong>A movement with a ballot.</strong> In Canada most people speak English, but in the province of Québec most speak French. Québec was a French colony until Britain took it in 1763. In 1867 Britain joined it with other colonies to make Canada. From the 1960s many <span class=\"kt\">Québécois</span> (\"kay-beck-wah\") felt that their language was in danger and that English speakers held the best jobs. In 1968 a new party began to ask for a Québec that would govern itself but still share a currency with Canada. It put the question to the voters in 1980, and about 60 in every 100 said No. In 1995 they were asked again. This time No won by about one vote in every hundred."
+            "html": "<strong>A movement with a ballot.</strong> In Canada most people speak English, but in the province of Québec most speak French. Québec was a French colony until Britain took it in 1763. In 1867 Britain joined it with other colonies to make Canada. From the 1960s many <span class=\"kt\">Québécois</span> (\"kay-beck-wah\") felt that their language was in danger and that English speakers held the best jobs. In 1968 a new party began to ask for a Québec that would govern itself but still share a currency with Canada. It put the question to the voters in 1980, and about 60 in every 100 said No. In 1995 a second question was more direct: should Québec \"become sovereign,\" which means rule itself completely, after offering Canada a partnership? This time No won by about one vote in every hundred."
           },
           {
             "type": "p",
