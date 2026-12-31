@@ -168,7 +168,7 @@ window.BEHISTORICAL_TEACHING = {
         keys: ['Spine: promised, shared, taken over', 'Two causes that worked together', 'Shared first, taken over later', 'The famine came mostly from decisions', 'Not every land reformer was a communist', 'The page comes back in section VII'],
         land: [
           'CED p. 147. Learning objective D: "Explain the causes and consequences of China\'s adoption of communism." Learning objective E: "Explain the causes and effects of movements to redistribute economic resources."',
-          'KC-6.2.I.i: internal tension and Japanese aggression helped communists seize power, and they later formed communist China.',
+          'KC-6.2.I.i: internal tension and Japanese aggression helped Chinese communists seize power, and these changes eventually led to communist revolution.',
           'KC-6.3.I.A.ii: the communist government controlled the national economy through the Great Leap Forward, often with repressive policies and with negative repercussions for the population.',
           'KC-6.2.II.D.i: movements to redistribute land and resources developed within states in Africa, Asia and Latin America, sometimes advocating communism or socialism.',
           'The CED\'s optional examples are Vietnam, Ethiopia under Mengistu, Kerala and the White Revolution in Iran. All four are here in short form. Guatemala is added because the Key Concept names Latin America.',
@@ -643,7 +643,7 @@ window.BEHISTORICAL_TEACHING = {
       },
       notes: {
         minutes: 2,
-        keys: ['Law of June 1952: Decree 900', 'Unused land only, on big estates', 'Bonds: a promise to pay later', 'Students met the coup in 8.3', 'Communists helped; Árbenz was not in the party then'],
+        keys: ['Law of June 1952: Decree 900', 'Mainly unused land, on big estates', 'Bonds: a promise to pay later', 'Students met the coup in 8.3', 'Communists helped; Árbenz was not in the party then'],
         land: [
           'Topic 8.3 used this coup to test a claim about the United States. Here the question is the land.',
           'Be exact: Árbenz was elected as head of a reform government. Communists were among his advisers and helped with the land law. He joined the party only later, in 1957.',
@@ -700,7 +700,7 @@ window.BEHISTORICAL_TEACHING = {
         keys: ['Compare with the first guesses', 'Purpose explains the limit', 'Use the frame in the footer', 'The Skill Builder uses another source'],
         land: [
           'Put the class\'s guesses from section I beside this slide.',
-          'The page also says that the high yield came from deep plowing, close planting and manure, "but more than this is clearly involved." It wants readers to credit the commune.',
+          'The page also says that the high yield came from deep plowing, close planting and manure, "but more than this is clearly involved." It wants readers to credit socialist cooperation and the enthusiasm of collective farmers.',
           'Read the footer frame aloud together. Students use it on a different source in the Skill Builder and again in Checkpoint 2.'
         ],
         ask: 'Is a lie ever useful to a historian?',

@@ -175,7 +175,7 @@ window.BEHISTORICAL_LESSON = {
         ],
         image: {
           title: "Beijing, 1 October 1949",
-          caption: "Mao Zedong announces the People's Republic of China in Beijing. Public domain.",
+          caption: "Mao Zedong announces the People's Republic of China in Beijing. This is an official picture, and China's news agency retouched it before giving it out. Public domain.",
           url: "../assets/images/commons/mao-proclaiming-establishment-of-prc-ef8422.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:Mao_proclaiming_establishment_of_PRC.jpg"
         }

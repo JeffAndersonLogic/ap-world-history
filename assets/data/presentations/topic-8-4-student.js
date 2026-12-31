@@ -254,7 +254,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "visual": {
           "url": "../assets/images/commons/mao-proclaiming-establishment-of-prc-ef8422.jpg",
           "alt": "A color photograph of Mao Zedong in a dark jacket reading from a paper into a microphone, with another man behind him",
-          "credit": "Beijing, 1 October 1949 · Photographer not recorded · Public domain",
+          "credit": "Beijing, 1 October 1949 · Official picture, retouched by China’s news agency · Public domain",
           "position": "50% 22%"
         }
       }

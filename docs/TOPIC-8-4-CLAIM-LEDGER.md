@@ -91,3 +91,16 @@ NARROWED, REMOVED or NEEDS JEFF.
 | BeInTheRoom named "last year's" figure, which the room never gives | The choices now use only the two figures on the cards |
 | The Guatemalan poster's description left out the bird, and its three words were called two | Both corrected |
 | Deep reading, section 01, came close to the Skill Builder's answer | The sentence is now plainly about Snow's later chapters |
+
+Pass 2, the history reviewer (6 findings). All fixed. None was in the First & 10 or a checkpoint.
+
+| Finding | What was done |
+|---|---|
+| Guatemala's Decree 900 was not "only" about unused land (Article 9) | "mainly", and rented land and state farms are named |
+| The 1949 photograph of Mao is a retouched official picture | Said in the lecture caption and the slide credit |
+| Iran: "over one-third" of village families were left out (Ajami, p. 6) | "more than a third" |
+| Slide 22 notes: *Peking Review* credits cooperation, not a commune | Corrected |
+| Slide 1 notes misstated KC-6.2.I.i | Follows the CED sentence |
+| "Teased" is "criticized me politely" in Peng's memoir | Corrected |
+
+This reviewer could not open Li and Yang (2005). The pass 1 history reviewer read it in full and confirmed the grain figures on slide 15, the Guangshan figures and "about an eighth" for weather.
