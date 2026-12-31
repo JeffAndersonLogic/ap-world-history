@@ -104,7 +104,7 @@ window.BEHISTORICAL_TEACHING = {
         { name: 'Steam and coal', points: [
           'First useful steam engines were pumps: Newcomen, 1712, a coal mine',
           'Watt, 1765: a separate chamber; less than a third of the coal',
-          '1780s, Boulton and Watt: engines turn wheels; mills move into towns',
+          '1780s, Boulton and Watt: engines turn wheels; mills can move into towns',
           'Engines drained deeper mines; more coal fed more engines',
           'Britain\'s coal: about 65 million tons (1854), about 225 million (1900)',
           'By about 1900, coal about half the world\'s energy, about equal to biomass',
@@ -382,7 +382,7 @@ window.BEHISTORICAL_TEACHING = {
           { label: '1712', text: 'Newcomen\'s engine **pumps water** out of a coal mine. It burns a lot of coal.' },
           { label: '1765', text: 'Watt cools the steam in a **separate chamber**, so the cylinder stays hot.' },
           { label: 'Result', text: 'Watt\'s engines use **less than a third** of the coal.' },
-          { label: '1780s', key: true, text: 'Boulton and Watt engines **turn wheels**: mills move into towns.' }
+          { label: '1780s', key: true, text: 'Boulton and Watt engines **turn wheels**: mills can move into towns.' }
         ]
       },
       notes: {
@@ -626,7 +626,7 @@ window.BEHISTORICAL_TEACHING = {
           '1830: the Liverpool and Manchester Railway, opened 15 September 1830, "the world\'s first inter-city railway" (Science and Industry Museum, Manchester), with steam locomotives. Not the first railway with steam locomotives: the Stockton and Darlington had used them since 1825, and Trevithick\'s ran in 1804. Do not call Stephenson\'s Rocket "the first locomotive."',
           '1853: Bori Bunder (Bombay) to Thane, 16 April 1853, 34 km, with three locomotives. India had railways built under British rule; who paid and who gained is Unit 6\'s question.',
           '1869: the Central Pacific and Union Pacific met at Promontory Summit, Utah, on 10 May 1869, "completing the nation\'s first transcontinental railroad" (National Park Service). Thousands of Chinese workers built much of the Central Pacific; their story is Unit 6 (migration and labor).',
-          '1891 to 1904: the Trans-Siberian, begun in 1891; its through route was finished on 21 July 1904, running across Manchuria; the all-Russian Amur line came in 1916 (History Today). How the Russian state paid for industry is Topic 5.6.',
+          '1891 to 1904: the Trans-Siberian, begun in 1891; its through route was finished on 21 July 1904, running across Manchuria; the all-Russian Amur line came in 1916 (History Today). Topic 5.6 follows Egypt and Japan, not Russia.',
           'The footer: Mitchell\'s figures, as reprinted in the Fordham Modern History Sourcebook (from The Spread of the Industrial Revolution, Table 6): Russia 27 km (1840) to 53,234 km (1900); Germany 469 to 51,678.'
         ],
         ask: 'What could a wheat farmer in the middle of a continent do after the railroad came that he could not do before?',

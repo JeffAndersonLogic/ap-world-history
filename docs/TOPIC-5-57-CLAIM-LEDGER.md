@@ -188,3 +188,15 @@ disagrees, that file is the later decision.
 ## Corrections, 2026-12-27, second set
 
 See `docs/UNITS-5-AND-6-ACCURACY-REVIEW-2026-12-27.md`, finding 2b. Where a row above disagrees, that file is the later decision.
+
+## Corrections, 2026-12-30 (topic audit)
+
+- The lesson's one-paragraph summary (the data file, which the AI coach reads, the deck briefing and the story's spine)
+  said costly machines and global trade "needed new rules and new money, so free trade ...". The lesson itself says
+  Britain moved to free trade for its own reasons (pass 3, history 1). **Fixed** on all three.
+- Checkpoint 2 step 1 offers the telegraph and asks what it did "in the interior of a continent" (KC-5.1.IV), but every
+  telegraph example was a coast or an ocean. **Added:** in 1861 a line across North America joined the two coasts of the
+  United States (Library of Congress, Today in History, October 24: completed by Western Union on 24 October 1861;
+  the Pony Express ended two days later). On the First & 10, lecture card 2, slide 12 and its notes, and the checkpoint's terms.
+- Slide 7, "mills move into towns" in the 1780s, dated a slow change too early. **Fixed:** "can move". Also on 5.5's deck.
+- Slide 11's note sent the Russian state's role to Topic 5.6, which teaches Egypt and Japan. **Fixed.** Also on 5.5's deck.

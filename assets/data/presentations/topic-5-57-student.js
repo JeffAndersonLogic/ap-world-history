@@ -149,7 +149,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "label": "1780s",
             "key": true,
-            "text": "Boulton and Watt engines **turn wheels**: mills move into towns."
+            "text": "Boulton and Watt engines **turn wheels**: mills can move into towns."
           }
         ],
         "visual": {
@@ -341,7 +341,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "items": [
             "**Before:** a letter, as fast as the ship carrying it",
             "**After:** a message along a wire, minutes",
-            "**Reach:** Morse, 1844; across the Atlantic, 1866; to Bombay, 1870"
+            "**Reach:** Morse, 1844; across the US, 1861; the Atlantic, 1866; Bombay, 1870"
           ],
           "visual": {
             "url": "../assets/images/topics/5-5/great-eastern-atlantic-cable-1866.jpg",
@@ -794,7 +794,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "frame-subtitle",
       "eyebrow": "The Hand-off",
       "title": "More power. Longer reach. New rules, new money. Cheaper goods, for some.",
-      "subtitle": "Fruit stands on the dock, Liverpool, 1893. Next, Topic 5.8: the people who did not accept this new economy.",
+      "subtitle": "Fruit stands on the dock, Liverpool, 1893. Next, Topics 5.8 and 5.9: what industry did to society, and who called for change.",
       "template": {
         "visual": {
           "url": "../assets/images/topics/5-7/liverpool-dock-fruit-stands-1893.jpg",

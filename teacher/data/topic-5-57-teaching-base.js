@@ -35,7 +35,7 @@ window.BEHISTORICAL_TEACHING = {
     "label": "Topics 5.5 and 5.7",
     "minutes": 90,
     "title": "Power, Money, and Markets",
-    "subtitle": "New machines and new money built each other. Coal, steam and steel let factories make far more and carried goods, people and news into the interiors of continents; those costly machines and that global trade needed new rules and new money, so free trade, limited liability, stock markets and banks let big businesses cross borders; and goods became cheaper and more varied, for some.",
+    "subtitle": "New machines and new money built each other. Coal, steam and steel let factories make far more and carried goods, people and news into the interiors of continents. Railways sold shares to pay their costs; limited liability, stock markets and banks helped big businesses cross borders. Britain moved to free trade, for its own reasons. Goods became cheaper and more varied, for some.",
     "essentialQuestion": "How did new machines and new money change what the world could make, sell and buy between 1750 and 1900?",
     "apFocus": "Causation (Topic 5.5) with Continuity and Change (Topic 5.7), and Making Connections 5.B",
     "endTarget": "Students can explain, as one chain of causes, how machines unlocked coal and then oil and new methods made steel, chemicals, electricity and precise machines; how railroads, steamships and the telegraph reached the interiors of continents and led to more trade and migration; how Britain and, for a time, much of Western Europe moved from mercantilism to free trade, partly from Adam Smith's ideas, while Germany brought tariffs back from 1879; how limited liability, stock markets and banks let businesses such as HSBC and Lever Brothers grow across borders; and how goods became more available, affordable and varied, raising living standards for some. They can say how one technological development relates to one economic one, and name what carried on."
@@ -112,7 +112,7 @@ window.BEHISTORICAL_TEACHING = {
         "points": [
           "Railways: Russia 27 km (1840) to over 53,000 (1900); across the US, 1869",
           "Steamships: two weeks across the Atlantic in the 1860s, against about 53 days under sail",
-          "Telegraph: Atlantic 1866; Bombay 1870; Hong Kong 1871",
+          "Telegraph: across the US 1861; Atlantic 1866; Bombay 1870; Hong Kong 1871",
           "Wheat gap Liverpool to Chicago: 57.6 percent (1870), 15.6 (1913)",
           "About 55 million Europeans moved, 1850 to 1914",
           "Hinge: cheap wheat helps only if the law lets it in"
@@ -176,7 +176,7 @@ window.BEHISTORICAL_TEACHING = {
         {
           "label": "Reach",
           "cells": [
-            "Steel and coal build railroads and steamships; the telegraph",
+            "Coal, iron and later steel build railroads and steamships; the telegraph",
             "Interiors reached; more trade and migration",
             "Big effects of cars and electric motors still to come"
           ]
@@ -789,7 +789,7 @@ window.BEHISTORICAL_TEACHING = {
           {
             "label": "1780s",
             "key": true,
-            "text": "Boulton and Watt engines **turn wheels**: mills move into towns."
+            "text": "Boulton and Watt engines **turn wheels**: mills can move into towns."
           }
         ]
       },
@@ -1042,7 +1042,7 @@ window.BEHISTORICAL_TEACHING = {
           "1830: the Liverpool and Manchester Railway, opened 15 September 1830, \"the world's first inter-city railway\" (Science and Industry Museum, Manchester), with steam locomotives. Not the first railway with steam locomotives: the Stockton and Darlington had used them since 1825, and Trevithick's ran in 1804. Do not call Stephenson's Rocket \"the first locomotive.\"",
           "1853: Bori Bunder (Bombay) to Thane, 16 April 1853, 34 km, with three locomotives. India had railways built under British rule; who paid and who gained is Unit 6's question.",
           "1869: the Central Pacific and Union Pacific met at Promontory Summit, Utah, on 10 May 1869, \"completing the nation's first transcontinental railroad\" (National Park Service). Thousands of Chinese workers built much of the Central Pacific; their story is Unit 6 (migration and labor).",
-          "1891 to 1904: the Trans-Siberian, begun in 1891; its through route was finished on 21 July 1904, running across Manchuria; the all-Russian Amur line came in 1916 (History Today). How the Russian state paid for industry is Topic 5.6.",
+          "1891 to 1904: the Trans-Siberian, begun in 1891; its through route was finished on 21 July 1904, running across Manchuria; the all-Russian Amur line came in 1916 (History Today). Topic 5.6 follows Egypt and Japan, not Russia.",
           "The footer: Mitchell's figures, as reprinted in the Fordham Modern History Sourcebook (from The Spread of the Industrial Revolution, Table 6): Russia 27 km (1840) to 53,234 km (1900); Germany 469 to 51,678."
         ],
         "ask": "What could a wheat farmer in the middle of a continent do after the railroad came that he could not do before?",
@@ -1071,7 +1071,7 @@ window.BEHISTORICAL_TEACHING = {
           "items": [
             "**Before:** a letter, as fast as the ship carrying it",
             "**After:** a message along a wire, minutes",
-            "**Reach:** Morse, 1844; across the Atlantic, 1866; to Bombay, 1870"
+            "**Reach:** Morse, 1844; across the US, 1861; the Atlantic, 1866; Bombay, 1870"
           ]
         }
       },
@@ -1083,7 +1083,7 @@ window.BEHISTORICAL_TEACHING = {
           "Not an exact comparison: whole trip vs crossing",
           "Suez, 1869: mostly steamships",
           "Pleiad up the Niger, 1854: quinine against malaria",
-          "Morse 1844; Atlantic cable 1866; Bombay 1870",
+          "Morse 1844; across the US 1861; Atlantic 1866; Bombay 1870",
           "\"Minutes,\" not \"seconds\"",
           "1871: cables reach Hong Kong",
           "Same ship twice: AI picture left, 1866 print right"
@@ -1093,7 +1093,7 @@ window.BEHISTORICAL_TEACHING = {
           "Crossings: Norway Heritage, \"The average crossing time on a sailing ship from Norway to America was 53 days\"; on the Allan Line, Liverpool to Quebec took about 12 days in 1865, and steamships from Liverpool to New York averaged 14 to 16 days in the 1860s (Hatton, IZA DP 16274, 2023, Table 2); White Star Line steamships could cross \"in 7 to 8 days\" in the 1870s; by 1900 the record holder, the Deutschland, crossed in under six days. The comparison is not exact: the 53 days is the whole voyage from Norway, and Norwegians who went by steam first crossed to England. In 1867 a steamship ticket cost about three times a sailing passage, but by 1874 the last sailing ships carried Norwegian emigrants to Quebec.",
           "Suez: opened 17 November 1869. Sailing ships rarely used it, because the Red Sea's winds were hard to sail against, so it mostly served steamships and hastened the decline of sail (Max Fletcher, Journal of Economic History, 1958); Daudin, Morys and O'Rourke (2008) put it more absolutely, \"could only be used by steamships,\" which the slide narrows to \"mostly.\"",
           "Up rivers, into the interior: in 1854 the steamer Pleiad went up the Niger and far up the Benue, about 250 miles beyond earlier explorers, with no deaths among its crew, who took quinine every day against malaria (William Balfour Baikie's expedition; British Society for the History of Medicine). What European empires did with that reach is Unit 6.",
-          "Telegraph: Samuel Morse sent \"What hath God wrought?\" from the Capitol in Washington to Baltimore on 24 May 1844 (Library of Congress). The 1858 Atlantic cable worked only a few weeks; the Great Eastern landed a working cable at Heart's Content, Newfoundland, on 27 July 1866 (IET Archives). That cable failed in 1872, but from 1866 there was always at least one cable working, so say \"cables carried messages without a lasting break,\" not \"one cable lasted.\" The Red Sea cable reached Bombay in 1870. \"Minutes,\" not \"seconds\": early cables were slow (Queen Victoria's 1858 message took about 16 hours to send).",
+          "Telegraph: Samuel Morse sent \"What hath God wrought?\" from the Capitol in Washington to Baltimore on 24 May 1844 (Library of Congress). The interior: Western Union finished the first line across the United States on 24 October 1861, joining at Salt Lake City, and the Pony Express stopped two days later (Library of Congress, Today in History). It is the example to give a student who picks the telegraph in Checkpoint 2, which asks about the interior of a continent. The 1858 Atlantic cable worked only a few weeks; the Great Eastern landed a working cable at Heart's Content, Newfoundland, on 27 July 1866 (IET Archives). That cable failed in 1872, but from 1866 there was always at least one cable working, so say \"cables carried messages without a lasting break,\" not \"one cable lasted.\" The Red Sea cable reached Bombay in 1870. \"Minutes,\" not \"seconds\": early cables were slow (Queen Victoria's 1858 message took about 16 hours to send).",
           "Add one date the 5.5 deck did not need: in 1871 telegraph cables reached Hong Kong, joining it to Shanghai and, through Singapore and Bombay, to London (Gwulo; atlantic-cable.com). Section VI's bank in Hong Kong was founded in 1865, six years before the cables arrived; from 1871 it could use wires like these.",
           "The pictures show one ship, the Great Eastern. On the left is an AI-generated reconstruction of it paying out the cable over the stern; on the right is a real print from the Illustrated London News, 14 July 1866, as it left Sheerness with the Atlantic cable on board (Library of Congress). Count the funnels: the reconstruction has three, the print shows four. When they disagree, trust the print. It is a quick lesson in why a reconstruction is not evidence."
         ],
@@ -1789,7 +1789,7 @@ window.BEHISTORICAL_TEACHING = {
       "kind": "frame-subtitle",
       "eyebrow": "The Hand-off",
       "title": "More power. Longer reach. New rules, new money. Cheaper goods, for some.",
-      "subtitle": "Fruit stands on the dock, Liverpool, 1893. Next, Topic 5.8: the people who did not accept this new economy.",
+      "subtitle": "Fruit stands on the dock, Liverpool, 1893. Next, Topics 5.8 and 5.9: what industry did to society, and who called for change.",
       "notes": {
         "minutes": 2,
         "keys": [

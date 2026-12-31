@@ -106,8 +106,7 @@ const DAY_PLANS = [
       'This is the first day students meet 5.5. Day 1\'s 5.6 reading mentioned it; if a student says so, today is that story.',
       'The deck has two halves, technology (sections II to IV) and the economy (V to VII). Say the two hinges aloud, because Checkpoint 2 needs them: cheap wheat from far away needed free trade to reach British families (end of IV), and railways cost more than any family could pay (start of VI).',
       'Do not let the technology half eat the free-trade section: if time runs short, shorten slides 8 to 10, never slides 14 to 16.',
-      'Work Time runs the four modules on the deck\'s Work Time slide, in order: Skill Builder, Checkpoint 1 with no coach, the Primary Source (Adam Smith), then Checkpoint 2. Students submit once, with Gather All My Work. Homework, as the board and Canvas say: finish Checkpoint 2 and any other required module, then submit once.',
-      'The deck\'s last slide says "Next, Topic 5.8." The next class is Topics 5.8 and 5.9 together, closing with 5.10, so say so.'
+      'Work Time runs the four modules on the deck\'s Work Time slide, in order: Skill Builder, Checkpoint 1 with no coach, the Primary Source (Adam Smith), then Checkpoint 2. Students submit once, with Gather All My Work. Homework, as the board and Canvas say: finish Checkpoint 2 and any other required module, then submit once.'
     ],
 
     plans: {

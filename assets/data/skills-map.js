@@ -9353,6 +9353,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
             "steamship",
             "telegraph",
             "interior",
+            "1861",
             "1869",
             "Atlantic cable",
             "1866",
