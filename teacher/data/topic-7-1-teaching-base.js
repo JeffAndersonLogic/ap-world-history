@@ -435,7 +435,7 @@ window.BEHISTORICAL_TEACHING = {
           { label: '1911', text: 'The court takes over provincial **railways**, to be built with foreign loans. Protests follow.' },
           { label: '10 Oct.', text: '**New Army** soldiers rebel in Wuchang. Province after province breaks away.' },
           { label: '12 Feb. 1912', text: 'The court gives up the throne. China becomes a **republic**.', key: true },
-          { label: 'Changed', text: 'More than **two thousand years** of rule by emperors are over.' }
+          { label: 'Changed', text: 'More than **two thousand years** of emperors are over.' }
         ]
       },
       notes: {
@@ -464,7 +464,7 @@ window.BEHISTORICAL_TEACHING = {
       template: {
         steps: [
           { label: 'Díaz', text: 'In power since 1876. Railways and **foreign money**; village land swallowed by estates.' },
-          { label: '1910', text: 'Díaz, nearly eighty, has his challenger **Madero** arrested and declares himself the winner. Madero calls a revolt.', key: true },
+          { label: '1910', text: 'Díaz, nearly eighty, jails his rival **Madero** and says that he won. Madero calls a revolt.', key: true },
           { label: '1911', text: 'Rebels win in the north. In May **Díaz resigns** and leaves Mexico.' },
           { label: 'A decade', text: '**Zapata** fights for village land; **Villa** raises armies in the north. Leaders fight each other.' }
         ]

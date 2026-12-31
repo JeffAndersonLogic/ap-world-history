@@ -3001,14 +3001,22 @@ function renderBeInTheRoomPlaceholder() {
     </article>`;
 }
 
+// `image` is optional: { url, alt }. It is only for an AI scene, so the figure
+// always carries the exact label docs/PRESENTATION-AUTHORING.md requires, and a
+// picture that fails to load takes its label away with it.
 function renderBeSurreal() {
   const s = L.beSurreal || {};
+  const pic = s.image && s.image.url ? `
+      <figure style="margin:0 0 18px;max-width:640px">
+        <img src="${s.image.url}" alt="${s.image.alt}" width="1344" height="756" style="display:block;width:100%;height:auto;border-radius:14px" onerror="this.parentNode.remove()">
+        <figcaption style="margin-top:6px;font-size:.85rem">Historical Reconstruction - AI Generated</figcaption>
+      </figure>` : '';
   const body = s.text
     ? [s.text]
     : [s.desc, s.intro, s.detail].filter(Boolean);
   return `
     <article class="card">
-      <h3>${s.title}</h3>
+      <h3>${s.title}</h3>${pic}
       ${body.map(p => `<p>${p}</p>`).join('\n      ')}
       <div class="question"><strong>BeSurreal Question</strong><br>${s.prompt}</div>
     </article>`;

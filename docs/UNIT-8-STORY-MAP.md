@@ -10,7 +10,7 @@ Concept sentences.
 requires a unit map before a unit's first story and Unit 8 had none.** Under Jeff's standing rule of
 2026-10-12, the parts the 8.1 build depends on (the unit spine, the 8.1 section, the splits between 8.1
 and 8.2, 8.3, 8.5 and 8.6, and the hand-off) go through the 8.1 independent reviewer loop. The 8.2 section goes through
-the 8.2 loop. **The 8.3 to 8.9 sections are proposals for Jeff.** Each topic build starts from this page; if Jeff changes a topic
+the 8.2 loop, and the 8.3 section through the 8.3 loop. **The 8.4 to 8.9 sections are proposals for Jeff.** Each topic build starts from this page; if Jeff changes a topic
 section, that build follows his change.
 
 Drafted from the CED source file, `docs/UNIT-8-DEEP-AUDIT.md` (kept where it agrees with the CED), the
@@ -91,10 +91,17 @@ origins to have profound effects on economic, political, social, and cultural as
 
 ### 8.3 Effects of the Cold War
 
-- **Story spine (proposal):** the superpowers used the same tools to keep influence (alliances, nuclear
-  weapons, other people's wars) and used them differently.
-- **Reasoning move:** Comparison (pp. 141 and 142), answering LO C. Suggested skill 5.B.
-- **This topic owns:** KC-6.2.IV.D.
+- **Story spine (built 2026-12-30, `docs/TOPIC-8-3-STORY-DRAFT.md`):** to keep their influence, the two
+  superpowers reached for the same three tools: alliances, nuclear weapons and other people's wars. What
+  differed most was what happened when somebody said no. The two never fought a full war against each other, and
+  people in Korea, Angola and Nicaragua paid the price.
+- **Reasoning move:** Comparison (pp. 141 and 142), answering LO C. Suggested skill 5.B, Making Connections (p. 146).
+- **This topic owns:** KC-6.2.IV.D: NATO and the Warsaw Pact, nuclear proliferation, and the proxy wars in
+  Korea, Angola and Nicaragua (the CED's three optional examples).
+- **Bridge only:** the ideological struggle and the Non-Aligned Movement (8.2); China's revolution (8.4); how
+  Angola and other colonies won independence (8.5); the end of the Cold War (8.8).
+- **Hands to 8.4:** "China sent an army into Korea and later built its own bomb. How did communists come to
+  rule the country with the most people on Earth?"
 
 ### 8.4 Spread of Communism After 1900
 

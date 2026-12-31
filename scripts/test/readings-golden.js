@@ -494,7 +494,15 @@ const approvedUnit7Rewrite = !fromDisk && fs.existsSync(unit7SourcePath)
 // 2026-12-30, later still: moved after ChatGPT's outside review of 8.2 (26 findings: 25 fixed in
 // full, one in part) and one fresh reviewer's pass over the changed passages (docs/TOPIC-8-2-
 // CLAIM-LEDGER.md), under the same standing rule. Against 3a3bc09c only the 8.2 entry changed.
-const APPROVED_UNIT8_REWRITE_BLOB = '911b6f78fed9669aead17cb9a167bfd4e725d5ee';
+// 2026-12-30, last: Topic 8.3's story-first rewrite, written from the CED
+// (scripts/lib/ced-source/unit-8.js, p. 146) and docs/TOPIC-8-3-STORY-DRAFT.md, then corrected
+// through three independent review passes and one targeted fourth history pass (docs/TOPIC-8-3-
+// CLAIM-LEDGER.md, "Review findings"); approved under Jeff's standing rule of 2026-10-12, the
+// loop stopping at its safety valve. Against 27707206 only the 8.3 entry changed.
+// 2026-12-31: moved after ChatGPT's outside review of 8.3 (22 findings: 21 supported, one in part)
+// and one fresh reviewer's pass over the changed passages (docs/TOPIC-8-3-CLAIM-LEDGER.md), under
+// the same standing rule. Against a6134d21 only the 8.3 entry changed.
+const APPROVED_UNIT8_REWRITE_BLOB = 'c7015842958c586ffdbf8b9908a2abb89d3b5387';
 const unit8SourcePath = path.join(ROOT, 'scripts', 'lib', 'reading-content', 'unit-8.js');
 const approvedUnit8Rewrite = !fromDisk && fs.existsSync(unit8SourcePath)
   && gitBlobSha(fs.readFileSync(unit8SourcePath, 'utf8')) === APPROVED_UNIT8_REWRITE_BLOB;
@@ -762,6 +770,10 @@ for (const topic of allTopics()) {
   }
   if (approvedUnit8Rewrite && topic.topicKey === '8.2') {
     if (all.length) accepted.add('Topic 8.2 (2026-12-30, after three review passes and a targeted fourth) First & 10 story-first rewrite approved under the standing rule; guarded by the exact authored Unit 8 source Git blob hash.');
+    continue;
+  }
+  if (approvedUnit8Rewrite && topic.topicKey === '8.3') {
+    if (all.length) accepted.add('Topic 8.3 (2026-12-30, after three review passes and a targeted fourth) First & 10 story-first rewrite approved under the standing rule; guarded by the exact authored Unit 8 source Git blob hash.');
     continue;
   }
   const diffs = [];

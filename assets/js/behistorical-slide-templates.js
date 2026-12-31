@@ -741,7 +741,7 @@ function sentenceFrame(s){
   const parts=String(t.frame==null?'':t.frame).split(/\{\{(.+?)\}\}/);
   const html=parts.map((x,i)=>i%2?`<span class="bht-sf-slot"><i>${esc(x)}</i></span>`:rich(x)).join('');
   const ex=t.example?`<div class="bht-sf-ex"><div class="tg">${esc(t.exampleLabel||'Filled in')}</div><p>${rich(t.example)}</p></div>`:'';
-  return board('sentence-frame',themeOf(t,'paper'),pad(head(s)+grow(`<div class="bht-sf"><p class="bht-sf-line">${html}</p>${ex}</div>`)+foot(s.footer)));
+  return board('sentence-frame',themeOf(t,'paper'),pad(head(s)+grow(`<div class="bht-sf${t.largeLabels?' lg':''}"><p class="bht-sf-line">${html}</p>${ex}</div>`)+foot(s.footer)));
 }
 
 /* ── round 5 (2026-10-13): pictures inside the story ─────────────────────
@@ -1970,6 +1970,73 @@ function faultLine(s){
 }
 
 
+/* ── round 23: a comparison of two powers (Topic 8.3, 2026-12-30) ────────────
+   Five shapes for two rivals who reach for the same tools and use them
+   differently. Color means the same thing in all five, as in round 22: blue
+   for one side, red for the other, green for the people in between. A word or
+   a line pattern always says it too, so color is never the only cue. */
+
+const TANK='<svg class="tk" viewBox="0 0 120 60" aria-hidden="true"><path d="M8 38h84l10 8-8 10H14L4 46z"></path><path d="M26 36l6-14h34l10 14z"></path><rect x="66" y="25" width="50" height="5" rx="2"></rect></svg>';
+
+/* The standoff: two lines facing each other across a measured gap, with what
+   stands behind each line underneath. The empty middle is the point, so it
+   carries the numbers: how far, how long, how many shots. */
+function standoff(s){
+  const t=s.template||{},G=t.gap||{};
+  const side=(x,c)=>{const o=x||{},n=Math.max(1,Math.min(5,num(o.count,4)));return `<div class="bht-sdf-side ${c}"><div class="row">${Array.from({length:n},()=>TANK).join('')}</div><b>${esc(o.name)}</b><span>${esc(t.behindLabel||'Behind them')}</span><ul>${arr(o.behind).slice(0,3).map(b=>`<li>${rich(b)}</li>`).join('')}</ul></div>`;};
+  return board('standoff','dark',pad(head(s)+grow(`<div class="bht-sdf">${side(t.left,'l')}<div class="bht-sdf-gap"><div class="m"><i></i><em>${esc(G.distance)}</em><i></i></div><div class="ns">${arr(G.facts).slice(0,2).map(f=>`<div><b>${esc(f.number)}</b><span>${esc(f.label)}</span></div>`).join('')}</div>${G.question?`<p>${rich(G.question)}</p>`:''}</div>${side(t.right,'r')}</div>`)+foot(s.footer),'tight'));
+}
+
+/* Two exits: the same request, to leave, made to two different powers. One
+   door is blocked and one is open, and the last strip says how the two cases
+   are not the same, so the comparison stays honest. */
+function twoExits(s){
+  const t=s.template||{};
+  const door=(x,c)=>{const o=x||{},open=o.door==='open';
+    const art=open?'<svg viewBox="0 0 110 150" aria-hidden="true"><rect class="fr" x="5" y="5" width="100" height="140"></rect><rect class="lt" x="14" y="14" width="82" height="131"></rect><path class="lf" d="M14 14l34 16v124l-34-9z"></path><path class="aw" d="M54 84h30m-10-11l11 11-11 11"></path></svg>':'<svg viewBox="0 0 110 150" aria-hidden="true"><rect class="fr" x="5" y="5" width="100" height="140"></rect><rect class="dk" x="14" y="14" width="82" height="131"></rect><path class="br" d="M10 44l90 22M10 66l90-22M10 98l90 22M10 120l90-22"></path></svg>';
+    return `<div class="bht-txt2-d ${c} ${open?'open':'shut'}"><div class="hd"><span>${esc(o.tag)}</span><b>${esc(o.name)}</b></div><div class="mid"><div class="dr">${art}<em>${esc(o.stamp||(open?'Open':'Blocked'))}</em></div><div class="tx"><div><i>${esc(t.saidLabel||'It said')}</i><p>${rich(o.said)}</p></div><div><i>${esc(t.answerLabel||'The answer')}</i><p>${rich(o.answer)}</p></div></div></div></div>`;};
+  return board('two-exits','dark',pad(head(s)+grow(`<div class="bht-txt2">${door(t.left,'l')}${door(t.right,'r')}</div>${t.careful?`<div class="bht-txt2-c"><b>${esc(t.carefulLabel||'Be careful')}</b><p>${rich(t.careful)}</p></div>`:''}`)+foot(s.footer),'tight'));
+}
+
+/* Stockpiles: two real series climbing on one honest scale that starts at
+   zero, named at the end of each line, with the others who joined marked on
+   the same years. The right-hand series is dashed, so the lines can be told
+   apart without color. Give the source. */
+function stockpiles(s){
+  const t=s.template||{},x0=num(t.from,1945),x1=num(t.to,1990),mx=Math.max(1,num(t.max,45000)),W=1160,H=386,L=74,R=196,T=14,B=78;
+  const X=y=>L+(num(y,x0)-x0)/(x1-x0)*(W-L-R),Y=v=>H-B-num(v,0)/mx*(H-T-B);
+  const fmt=n=>String(Math.round(n)).replace(/\B(?=(\d{3})+$)/g,',');
+  const grid=arr(t.ticks).map(v=>`<line class="g" x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}"></line><text class="ax" x="${L-10}" y="${Y(v)+6}" text-anchor="end">${fmt(v)}</text>`).join('');
+  const yrs=arr(t.years).map(y=>`<text class="ax" x="${X(y)}" y="${H-B+24}" text-anchor="middle">${esc(y)}</text>`).join('');
+  const line=(o,c)=>{const p=arr((o||{}).points);if(!p.length)return '';const e=p[p.length-1];
+    return `<polyline class="ln ${c}" points="${p.map(q=>`${X(q[0]).toFixed(1)},${Y(q[1]).toFixed(1)}`).join(' ')}"></polyline><text class="nm ${c}" x="${X(e[0])+12}" y="${Y(e[1])+num(o.dy,6)}">${esc(o.name)}</text>`;};
+  const pts=arr(t.marks).slice(0,4).map(m=>`<circle class="pt ${m.side==='right'?'r':'l'}" cx="${X(m.year)}" cy="${Y(m.value)}" r="7"></circle><text class="pv" x="${X(m.year)+num(m.dx,0)}" y="${Y(m.value)+num(m.dy,-14)}" text-anchor="${m.anchor==='end'?'end':m.anchor==='start'?'start':'middle'}">${esc(m.label)}</text>`).join('');
+  const club=arr(t.joined).slice(0,5).map(j=>`<line class="jn" x1="${X(j.year)}" x2="${X(j.year)}" y1="${H-B}" y2="${H-B+34}"></line><circle class="jc" cx="${X(j.year)}" cy="${H-B}" r="6"></circle><text class="jt" x="${X(j.year)}" y="${H-B+50}" text-anchor="${j.anchor==='end'?'end':j.anchor==='start'?'start':'middle'}">${esc(j.name)}</text><text class="jy" x="${X(j.year)}" y="${H-B+69}" text-anchor="${j.anchor==='end'?'end':j.anchor==='start'?'start':'middle'}">${esc(j.year)}</text>`).join('');
+  return board('stockpiles','dark',pad(head(s)+grow(`<div class="bht-skp"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(t.alt||s.title)}">${t.unit?`<text class="ax" x="0" y="14">${esc(t.unit)}</text>`:''}${grid}${yrs}${line(t.left,'l')}${line(t.right,'r')}${pts}${club}</svg><div class="nt"><p>${rich(t.note)}</p>${t.source?`<small>${esc(t.source)}</small>`:''}</div></div>`)+foot(s.footer),'tight'));
+}
+
+/* Supply lines: one war with its own local sides in the middle, and what each
+   outside power sent from its edge of the board. An open line is solid and a
+   secret one is dashed, so the class can see who was hiding what. Other
+   helpers go underneath their side. Built to be used several times in a row,
+   so that the shape stays and only the war changes. */
+function supplyLines(s){
+  const t=s.template||{},M=t.war||{};
+  const line=(x,c)=>`<div class="ln ${x.secret?'sec':'opn'}"><p>${rich(x.text)}</p><i></i><em>${esc(x.label||(x.secret?(t.secretLabel||'In secret'):(t.openLabel||'In the open')))}</em></div>`;
+  const power=(x,c)=>{const o=x||{};return `<div class="bht-sup-p ${c}"><b>${esc(o.name)}</b>${arr(o.sent).slice(0,3).map(l=>line(l,c)).join('')}${o.others?`<p class="ot">${rich(o.others)}</p>`:''}</div>`;};
+  const local=(x,c)=>{const o=x||{};return `<div class="sd ${c}"><b>${esc(o.name)}</b><p>${rich(o.wants)}</p></div>`;};
+  return board('supply-lines','dark',pad(head(s)+grow(`<div class="bht-sup">${power(t.left,'l')}<div class="bht-sup-w"><div class="tp"><span>${esc(M.kind)}</span><b>${esc(M.place)}</b><em>${esc(M.dates)}</em></div><div class="lc">${local(M.a,'l')}<u>against</u>${local(M.b,'r')}</div><p class="ct">${rich(M.cost)}</p></div>${power(t.right,'r')}</div>`)+foot(s.footer),'tight'));
+}
+
+/* The toolbox: a retelling slide for two powers with the same tools. Each row
+   is one tool, named in the middle, with how each side used it; the band
+   underneath asks the question that separates them. */
+function toolbox(s){
+  const t=s.template||{},R=arr(t.tools).slice(0,3),N=t.no||{};
+  const row=x=>`<div class="bht-tbx-r"><p class="l">${rich(x.left)}</p><div class="t"><b>${esc(x.name)}</b><span>${rich(x.text)}</span></div><p class="r">${rich(x.right)}</p></div>`;
+  return board('toolbox','dark',pad(head(s)+grow(`<div class="bht-tbx"><div class="bht-tbx-r hd"><b class="l">${esc((t.left||{}).name)}</b><b class="t">${esc(t.middle||'Same tools')}</b><b class="r">${esc((t.right||{}).name)}</b></div>${R.map(row).join('')}<div class="bht-tbx-n"><p class="l">${rich(N.left)}</p><div class="t"><b>${esc(N.label)}</b></div><p class="r">${rich(N.right)}</p></div>${t.cost?`<p class="bht-tbx-c">${rich(t.cost)}</p>`:''}</div>`)+foot(s.footer),'tight'));
+}
+
 const KINDS={
   'focus-lens':focusLens,'causal-fork':causalFork,'convergence':convergence,
   'perspective-bands':perspectiveBands,'scale-ladder':scaleLadder,
@@ -2034,7 +2101,9 @@ const KINDS={
   /* round 20 */
   'no-mans-land':noMansLand,'state-levers':stateLevers,'evidence-xray':evidenceXray,
   'asked-promised':askedPromised,'rewired':rewired,
-  /* round 22, then round 21 */
+  /* round 23, round 22, then round 21 */
+  'standoff':standoff,'two-exits':twoExits,'stockpiles':stockpiles,
+  'supply-lines':supplyLines,'toolbox':toolbox,
   'rival-offers':rivalOffers,'mirror-moves':mirrorMoves,'two-captions':twoCaptions,
   'roll-call':rollCall,'third-answer':thirdAnswer,'fault-line':faultLine,
   'boil-down':boilDown,'notebook-page':notebookPage,'growing-chart':growingChart,
@@ -2759,7 +2828,9 @@ ol.bht-rm{gap:0}
 .dark .bht-cf-proves .tg{color:#6b3e1f}
 .bht-cf-proves p{font:700 20u/1.35 'Libre Baskerville',Georgia,serif}
 .bht-cf-proves b{color:inherit}
-.bht-ss{flex:1 1 auto;min-height:0;display:grid;grid-auto-rows:minmax(0,1fr);row-gap:20u;list-style:none;margin:0;padding:0}
+/* Equal rows, except that a row never gets shorter than its own text: with minmax(0,1fr)
+   a long step ran out of its box while its neighbors had room to spare (Topic 7.1). */
+.bht-ss{flex:1 1 auto;min-height:0;display:grid;grid-auto-rows:minmax(min-content,1fr);row-gap:20u;list-style:none;margin:0;padding:0}
 .bht-ss-row{position:relative;display:grid;grid-template-columns:250u minmax(0,1fr);column-gap:24u;align-items:center;border-radius:10u;background:#1a1d1f;border-left:6u solid #8c5a2b;padding:0 28u 0 0;min-height:0}
 .paper .bht-ss-row{background:#fffdf7;border:1u solid #ddd2be;border-left:6u solid #8c5a2b}
 .bht-ss-row .lb{font:800 28u/1.1 'Cinzel',Georgia,serif;color:var(--head);padding-left:22u;overflow-wrap:break-word}
@@ -2844,6 +2915,9 @@ ol.bht-rm{gap:0}
 .bht-sf-line b{color:var(--acc)}
 .bht-sf-slot{display:inline-block;vertical-align:baseline;min-width:150u;margin:0 4u;border-bottom:4u solid var(--acc);text-align:center;line-height:1.1;padding:0 8u 3u}
 .bht-sf-slot i{font:800 13u/1 'Montserrat',Helvetica,sans-serif;font-style:normal;letter-spacing:.16em;text-transform:uppercase;color:var(--sub)}
+/* largeLabels: true, for a frame short enough to carry blank labels the back row can read. */
+.bht-sf.lg .bht-sf-slot i{font-size:18u;letter-spacing:.06em}
+.bht-sf.lg .bht-sf-ex .tg{font-size:16u}
 .bht-sf-ex{background:#1a1c1d;color:#f5f0e7;border-radius:10u;padding:20u 28u;display:flex;flex-direction:column;gap:8u}
 .dark .bht-sf-ex{background:#f5f0e7;color:#151718}
 .bht-sf-ex .tg{font:800 13u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#c9a46a}
@@ -4159,6 +4233,114 @@ a.bht-lp-mod:hover,a.bht-lp-mod:focus-visible{background:rgba(201,164,106,.16);o
 .bht-mg-row p.why{font-size:16u;color:#d8ccb8;font-style:italic}
 .bht-mg-row p.why b{font-style:normal}
 .bht-mg.steps .st:not(.on) .ans{visibility:hidden}
+/* round 23: a comparison of two powers */
+.bht-standoff .bht-h,.bht-two-exits .bht-h,.bht-stockpiles .bht-h,.bht-supply-lines .bht-h,.bht-toolbox .bht-h{font-size:34u;max-width:none}
+.bht-sdf{display:grid;grid-template-columns:minmax(0,1fr) 330u minmax(0,1fr);gap:0;align-items:start}
+.bht-sdf-side{display:flex;flex-direction:column;gap:9u}
+.bht-sdf-side .row{display:flex;gap:6u;padding:26u 10u 14u;background:#17222b;border-bottom:8u solid #8fc0e6}
+.bht-sdf-side.r .row{background:#2b1a17;border-bottom-color:#f29c86;flex-direction:row-reverse}
+.bht-sdf-side .tk{width:0;flex:1 1 0;max-width:104u;fill:#8fc0e6}
+.bht-sdf-side.r .tk{fill:#f29c86;transform:scaleX(-1)}
+.bht-sdf-side>b{font:800 27u/1.15 'Cinzel',Georgia,serif;color:#fffdf7;margin-top:8u}
+.bht-sdf-side.r>b,.bht-sdf-side.r>span{text-align:right}
+.bht-sdf-side>span{font:800 13u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#c9a46a}
+.bht-sdf-side ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8u}
+.bht-sdf-side li{background:#17222b;border-left:6u solid #8fc0e6;padding:10u 16u;font-size:19u;line-height:1.36;color:#f0e7d8}
+.bht-sdf-side.r li{background:#2b1a17;border-left:0;border-right:6u solid #f29c86}
+.bht-sdf-gap{display:flex;flex-direction:column;align-items:center;gap:20u;padding:58u 16u 0;text-align:center}
+.bht-sdf-gap .m{display:flex;align-items:center;gap:10u;width:100%}
+.bht-sdf-gap .m i{flex:1 1 auto;border-top:3u dashed #c9a46a}
+.bht-sdf-gap .m em{font:800 18u/1.2 'Montserrat',Helvetica,sans-serif;font-style:normal;color:#c9a46a;max-width:180u}
+.bht-sdf-gap .ns{display:flex;gap:26u;justify-content:center}
+.bht-sdf-gap .ns b{display:block;font:800 58u/1 'Cinzel',Georgia,serif;color:#fffdf7}
+.bht-sdf-gap .ns span{display:block;margin-top:5u;font:700 16u/1.25 'Montserrat',Helvetica,sans-serif;color:#d2c6b2}
+.bht-sdf-gap p{font:italic 21u/1.4 'Libre Baskerville',Georgia,serif;color:#fffdf7}
+
+.bht-txt2{display:grid;grid-template-columns:1fr 1fr;gap:26u;align-items:stretch}
+.bht-txt2-d{display:flex;flex-direction:column;gap:14u;background:#2b1a17;border-top:7u solid #f29c86;border-radius:10u;padding:14u 20u 18u}
+.bht-txt2-d.r{background:#17222b;border-top-color:#8fc0e6}
+.bht-txt2-d .hd span{display:block;font:800 13.5u/1.25 'Montserrat',Helvetica,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#f4ab98}
+.bht-txt2-d.r .hd span{color:#8fc0e6}
+.bht-txt2-d .hd b{font:800 28u/1.15 'Cinzel',Georgia,serif;color:#fffdf7}
+.bht-txt2-d .mid{display:grid;grid-template-columns:138u minmax(0,1fr);gap:20u;align-items:start}
+.bht-txt2-d .dr{display:flex;flex-direction:column;align-items:center;gap:9u}
+.bht-txt2-d svg{width:138u;height:auto}
+.bht-txt2-d .fr{fill:#c9a46a}.bht-txt2-d .dk{fill:#101213}.bht-txt2-d .lt{fill:#f7ecd0}
+.bht-txt2-d .lf{fill:#6b4a26}.bht-txt2-d .aw{fill:none;stroke:#1f5a3a;stroke-width:6;stroke-linecap:round;stroke-linejoin:round}
+.bht-txt2-d .br{fill:none;stroke:#f29c86;stroke-width:9;stroke-linecap:round}
+.bht-txt2-d .dr em{font:800 16u/1.2 'Montserrat',Helvetica,sans-serif;font-style:normal;letter-spacing:.08em;text-transform:uppercase;color:#fffdf7}
+.bht-txt2-d .tx{display:flex;flex-direction:column;gap:13u}
+.bht-txt2-d .tx i{font:800 12.5u/1.2 'Montserrat',Helvetica,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#c9a46a}
+.bht-txt2-d .tx p{font-size:19u;line-height:1.38;color:#f0e7d8;margin-top:3u}
+.bht-txt2-c{display:flex;gap:18u;align-items:baseline;margin-top:16u;background:#f3ead8;border-radius:8u;padding:12u 20u}
+.bht-txt2-c b{flex:none;font:800 14u/1.3 'Montserrat',Helvetica,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#6b3e1f}
+.bht-txt2-c p{font:400 18u/1.4 'Libre Baskerville',Georgia,serif;color:#1f1a14}
+.bht-txt2-c p b{color:#1f1a14;font:inherit;font-weight:700;letter-spacing:0;text-transform:none}
+
+.bht-skp svg{display:block;width:100%;height:auto}
+.bht-skp .g{stroke:#3d4447;stroke-width:1.5}
+.bht-skp .ax{font:600 17px 'Montserrat',Helvetica,sans-serif;fill:#c9c1b2}
+.bht-skp .ln{fill:none;stroke-width:5.5;stroke-linejoin:round;stroke-linecap:round}
+.bht-skp .ln.l{stroke:#8fc0e6}.bht-skp .ln.r{stroke:#f29c86;stroke-dasharray:14 9}
+.bht-skp .nm{font:800 20px 'Montserrat',Helvetica,sans-serif}
+.bht-skp .nm.l{fill:#8fc0e6}.bht-skp .nm.r{fill:#f4ab98}
+.bht-skp .pt{stroke:#101213;stroke-width:3}.bht-skp .pt.l{fill:#8fc0e6}.bht-skp .pt.r{fill:#f29c86}
+.bht-skp .pv{font:800 19px 'Montserrat',Helvetica,sans-serif;fill:#fffdf7}
+.bht-skp .jn{stroke:#b4ceac;stroke-width:3}.bht-skp .jc{fill:#b4ceac}
+.bht-skp .jt{font:800 18px 'Montserrat',Helvetica,sans-serif;fill:#b4ceac}
+.bht-skp .jy{font:600 16px 'Montserrat',Helvetica,sans-serif;fill:#d5e3cf}
+.bht-skp .nt{display:flex;justify-content:space-between;align-items:baseline;gap:26u;margin-top:8u}
+.bht-skp .nt p{font-size:19u;line-height:1.38;color:#f0e7d8}
+.bht-skp .nt small{flex:none;max-width:360u;text-align:right;font:600 13u/1.35 'Montserrat',Helvetica,sans-serif;color:#b9b0a0}
+
+.bht-sup{display:grid;grid-template-columns:320u minmax(0,1fr) 320u;gap:0;align-items:stretch}
+.bht-sup-p{display:flex;flex-direction:column;gap:12u}
+.bht-sup-p>b{font:800 23u/1.15 'Cinzel',Georgia,serif;color:#fffdf7;border-bottom:5u solid #8fc0e6;padding-bottom:6u;margin-right:16u}
+.bht-sup-p.r>b{border-bottom-color:#f29c86;margin:0 0 0 16u;text-align:right}
+.bht-sup-p .ln{position:relative;padding:0 16u 0 0}
+.bht-sup-p.r .ln{padding:0 0 0 16u;text-align:right}
+.bht-sup-p .ln p{font-size:19u;line-height:1.32;color:#fffdf7}
+.bht-sup-p .ln i{display:block;position:relative;height:0;margin:9u -16u 5u 0;border-top:5u solid #8fc0e6}
+.bht-sup-p .ln i:after{content:'';position:absolute;right:-2u;top:-12.5u;border:10u solid transparent;border-left:15u solid #8fc0e6;border-right:0}
+.bht-sup-p.r .ln i{margin:9u 0 5u -16u;border-top-color:#f29c86}
+.bht-sup-p.r .ln i:after{right:auto;left:-2u;border:10u solid transparent;border-right:15u solid #f29c86;border-left:0}
+.bht-sup-p .ln.sec i{border-top-style:dashed}
+.bht-sup-p .ln em{font:800 13u/1.2 'Montserrat',Helvetica,sans-serif;font-style:normal;letter-spacing:.08em;text-transform:uppercase;color:#8fc0e6}
+.bht-sup-p.r .ln em{color:#f4ab98}
+.bht-sup-p .ot{margin:auto 16u 0 0;background:#22331f;border-left:5u solid #b4ceac;padding:9u 13u;font-size:17u;line-height:1.36;color:#eef4ea}
+.bht-sup-p.r .ot{margin:auto 0 0 16u}
+.bht-sup-w{display:flex;flex-direction:column;gap:12u;background:#f3ead8;border-radius:10u;padding:14u 20u 15u;margin:0 6u}
+.bht-sup-w .tp{text-align:center}
+.bht-sup-w .tp span{display:block;font:800 13.5u/1.25 'Montserrat',Helvetica,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#6b3e1f}
+.bht-sup-w .tp b{display:block;font:800 34u/1.1 'Cinzel',Georgia,serif;color:#1f1a14}
+.bht-sup-w .tp em{font:700 16u/1.25 'Montserrat',Helvetica,sans-serif;font-style:normal;color:#4a3a28}
+.bht-sup-w .lc{display:flex;flex-direction:column;gap:6u}
+.bht-sup-w .lc u{align-self:center;text-decoration:none;font:800 13u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#6b3e1f}
+.bht-sup-w .sd{background:#fffdf7;border-left:7u solid #2c6a9b;padding:9u 14u}
+.bht-sup-w .sd.r{border-left:0;border-right:7u solid #b23a22}
+.bht-sup-w .sd b{font:800 18u/1.25 'Montserrat',Helvetica,sans-serif;color:#1f1a14}
+.bht-sup-w .sd p{font-size:17.5u;line-height:1.36;color:#2b241b;margin-top:2u}
+.bht-sup-w .sd p b{font:inherit;font-weight:700}
+.bht-sup-w .ct{margin-top:auto;border-top:2u solid #6b3e1f;padding-top:9u;text-align:center;font:700 18u/1.36 'Libre Baskerville',Georgia,serif;color:#1f1a14}
+.bht-sup-w .ct b{color:#8d2412}
+
+.bht-tbx{display:flex;flex-direction:column;gap:10u}
+.bht-tbx-r,.bht-tbx-n{display:grid;grid-template-columns:minmax(0,1fr) 300u minmax(0,1fr);gap:12u;align-items:stretch}
+.bht-tbx-r.hd b{font:800 21u/1.2 'Cinzel',Georgia,serif;text-align:center;color:#fffdf7;border-bottom:5u solid #c9a46a;padding-bottom:4u}
+.bht-tbx-r.hd b.l{border-color:#8fc0e6}.bht-tbx-r.hd b.r{border-color:#f29c86}
+.bht-tbx-r>p{display:flex;align-items:center;font-size:18.5u;line-height:1.36;color:#f0e7d8;padding:11u 18u;border-radius:8u}
+.bht-tbx-r>p.l{background:#17222b}.bht-tbx-r>p.r{background:#2b1a17}
+.bht-tbx p.l,.bht-tbx p.r{display:block;align-content:center}
+.bht-tbx-r>div.t{background:#f3ead8;border-radius:8u;padding:11u 14u;text-align:center;display:flex;flex-direction:column;justify-content:center;gap:3u}
+.bht-tbx-r>div.t b{font:800 20u/1.2 'Montserrat',Helvetica,sans-serif;color:#1f1a14}
+.bht-tbx-r>div.t span{font-size:16u;line-height:1.32;color:#3a2f22}
+.bht-tbx-r>div.t span b{font:inherit;font-weight:700}
+.bht-tbx-n{margin-top:6u;border:3u solid #c9a46a;border-radius:10u;padding:12u 8u}
+.bht-tbx-n p{font-size:19u;line-height:1.38;color:#fffdf7;padding:0 12u}
+.bht-tbx-n .t{display:grid;place-items:center;text-align:center}
+.bht-tbx-n .t b{font:800 24u/1.2 'Cinzel',Georgia,serif;color:#e6c78f}
+.bht-tbx-c{margin-top:2u;text-align:center;font:italic 19u/1.4 'Libre Baskerville',Georgia,serif;color:#fffdf7}
+
 /* round 22: an argument with a third side */
 .bht-rival-offers .bht-h,.bht-mirror-moves .bht-h,.bht-two-captions .bht-h,.bht-roll-call .bht-h,.bht-third-answer .bht-h,.bht-fault-line .bht-h{font-size:34u;max-width:none}
 .bht-ro-q{align-self:center;border-top:1.5u solid #c9a46a;border-bottom:1.5u solid #c9a46a;padding:7u 26u}
