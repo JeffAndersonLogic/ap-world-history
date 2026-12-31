@@ -117,4 +117,185 @@
 // pen of the 1928 pact, and the Library of Congress portrait of W. E. B. Du Bois.
 // All verified through the Source images workflow, then placed by hand.
 
-module.exports = [];
+module.exports = [
+ {
+  "topic": "8.4",
+  "replaces": null,
+  "file": "People's daily 13 Aug 1958 .jpg",
+  "search": "People's Daily 1958 Macheng",
+  "title": "Staged 0",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ },
+ {
+  "topic": "8.4",
+  "replaces": null,
+  "file": "Backyard furnace4.jpg",
+  "search": "backyard furnace 1958 China",
+  "title": "Staged 1",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ },
+ {
+  "topic": "8.4",
+  "replaces": null,
+  "file": "People's commune canteen.jpg",
+  "search": "people's commune canteen 1958",
+  "title": "Staged 2",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ },
+ {
+  "topic": "8.4",
+  "replaces": null,
+  "file": "People's commone canteen3.jpg",
+  "search": "people's commune canteen",
+  "title": "Staged 3",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ },
+ {
+  "topic": "8.4",
+  "replaces": null,
+  "file": "Xinyang working at night.jpg",
+  "search": "people's commune 1958 fields",
+  "title": "Staged 4",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ },
+ {
+  "topic": "8.4",
+  "replaces": null,
+  "file": "Cải cách ruộng đất thắng lợi, nông dân vui sướng đốt văn tự cũ.jpg",
+  "search": "Vietnam land reform 1955 peasants",
+  "title": "Staged 5",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ },
+ {
+  "topic": "8.4",
+  "replaces": null,
+  "file": "Denunciation session, North Vietnam.jpg",
+  "search": "Vietnam land reform 1954",
+  "title": "Staged 6",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ },
+ {
+  "topic": "8.4",
+  "replaces": null,
+  "file": "WhiteRevolution.jpg",
+  "search": "White Revolution Iran Shah land titles",
+  "title": "Staged 7",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ },
+ {
+  "topic": "8.4",
+  "replaces": null,
+  "file": "Reforma agraria 1952.jpg",
+  "search": "Guatemala reforma agraria 1952",
+  "title": "Staged 8",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ },
+ {
+  "topic": "8.4",
+  "replaces": null,
+  "file": "Ethiopian soldiers at a pro-government rally.jpg",
+  "search": "Ethiopia Derg rally",
+  "title": "Staged 9",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ },
+ {
+  "topic": "8.4",
+  "replaces": null,
+  "file": "Ethiopia IMG 4846 Addis Abeba (38824861344).jpg",
+  "search": "Ethiopia Derg land reform poster 1975",
+  "title": "Staged 10",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ },
+ {
+  "topic": "8.4",
+  "replaces": null,
+  "file": "Eradicate pests and diseases and build happiness for ten thousand generations.jpg",
+  "search": "four pests campaign poster sparrow",
+  "title": "Staged 11",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ },
+ {
+  "topic": "8.4",
+  "replaces": null,
+  "file": "Mukden 1931 japan shenyang.jpg",
+  "search": "Mukden incident 1931 Japanese troops",
+  "title": "Staged 12",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ },
+ {
+  "topic": "8.4",
+  "replaces": null,
+  "file": "重慶會談 蔣介石與毛澤東.jpg",
+  "search": "Chiang Kai-shek Mao Zedong Chongqing 1945",
+  "title": "Staged 13",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ },
+ {
+  "topic": "8.4",
+  "replaces": null,
+  "file": "Chinese Communist troops marched north(1945) 03.jpg",
+  "search": "Chinese land reform 1950 peasants",
+  "title": "Staged 14",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ },
+ {
+  "topic": "8.4",
+  "replaces": null,
+  "file": "Namboodiripad 1957 Kerala ministry.jpg",
+  "search": "Namboodiripad Kerala ministry 1957",
+  "title": "Staged 15",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ },
+ {
+  "topic": "8.4",
+  "replaces": null,
+  "file": "Kerala land reform.jpg",
+  "search": "Kerala paddy field workers",
+  "title": "Staged 16",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ },
+ {
+  "topic": "8.4",
+  "replaces": null,
+  "file": "Land reform China 1950 landlord.jpg",
+  "search": "土地改革 1950 地主",
+  "title": "Staged 17",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ },
+ {
+  "topic": "8.4",
+  "replaces": null,
+  "file": "Peng Dehuai 1959.jpg",
+  "search": "Peng Dehuai 1959 Lushan",
+  "title": "Staged 18",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ },
+ {
+  "topic": "8.4",
+  "replaces": null,
+  "file": "Long March 1935 photograph.jpg",
+  "search": "Red Star Over China Mao 1936 Baoan",
+  "title": "Staged 19",
+  "caption": "Staged for verification only.",
+  "prompt": "NOTICE what the picture shows. INFER why it was made."
+ }
+];
