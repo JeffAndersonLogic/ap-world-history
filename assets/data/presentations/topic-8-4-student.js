@@ -37,7 +37,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "visual": {
           "url": "../assets/images/commons/ethiopian-soldiers-at-a-pro-government-rally-6b28bd.jpg",
           "alt": "A photograph, tinted green, of people in uniform shirts and caps at a rally; they hold up spades, and a man in front raises a sickle",
-          "credit": "Ethiopia, between 1974 and 1980 · Photographer not recorded · Public domain",
+          "credit": "Student campaign members at a rally, Ethiopia, between 1974 and 1980 · Photographer not recorded · Public domain",
           "position": "50% 40%"
         }
       }
@@ -199,13 +199,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "outcome": "Built up",
             "why": "They raid behind Japanese lines and organize villages. Rents come down. The party grows from tens of thousands to more than a million."
           }
-        ],
-        "visual": {
-          "url": "../assets/images/commons/mukden-1931-japan-shenyang-63f17f.jpg",
-          "alt": "A grainy black-and-white photograph of soldiers on horseback riding down a narrow street of shops",
-          "credit": "Japanese cavalry enter Mukden (Shenyang), Manchuria, September 1931 · Photographer not recorded · Public domain",
-          "position": "50% 55%"
-        }
+        ]
       }
     },
     {
@@ -542,7 +536,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "visual": {
               "url": "../assets/images/commons/ethiopian-soldiers-at-a-pro-government-rally-6b28bd.jpg",
               "alt": "A photograph, tinted green, of people in uniform shirts and caps at a rally; they hold up spades, and a man in front raises a sickle",
-              "credit": "Ethiopia, 1974 to 1980 · Public domain",
+              "credit": "Student campaign members at a rally, Ethiopia, 1974 to 1980 · Public domain",
               "position": "50% 40%"
             }
           }

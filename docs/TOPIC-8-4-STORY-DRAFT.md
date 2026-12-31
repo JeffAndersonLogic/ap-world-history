@@ -122,7 +122,7 @@ The famine lasted from 1959 to 1961. Historians estimate that between 16.5 and 4
 
 **VII. Who decided?** Put the six places side by side.
 
-*What caused these movements?* The same thing nearly everywhere: a few owned the land and many worked it. A crisis often opened the door: a war, a famine, an election.
+*What caused these movements?* Nearly the same thing everywhere: many people farmed land that belonged to somebody else. A crisis often opened the door: a war, a famine, an election.
 
 *Who shared out the land?* Communist parties in China, Vietnam and Kerala. Soldiers who chose Marxism in Ethiopia. A king in Iran. An elected president in Guatemala. "Sometimes advocating communism," the course says. Sometimes, not always.
 

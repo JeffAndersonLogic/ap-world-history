@@ -738,7 +738,7 @@ window.BEHISTORICAL_TEACHING = {
           'Correct these if you hear them: the Communists took land from farmers in 1949; weather caused the famine; only communists shared out land.'
         ],
         ask: 'What is the same in all six places? What is different?',
-        listenFor: 'The same: a few owned the land and many worked it. Different: who decided, and who had the last word afterward.'
+        listenFor: 'The same: many people farmed land that somebody else owned. (In northern Ethiopia most families were not tenants.) Different: who decided, and who had the last word afterward.'
       }
     },
     {

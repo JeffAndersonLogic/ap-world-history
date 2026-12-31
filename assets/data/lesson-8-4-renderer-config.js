@@ -107,7 +107,7 @@
       { label: 'The source', text: '"The rich men fear them, and the landlords, and the officials and tax-collectors, yes. But the peasants do not fear them. Sometimes they welcome them." Snow writes that the young man "glanced apprehensively at the old man, who sat listening intently, and yet seeming not to listen." Then the young man went on: "the peasants are too ignorant to understand that the Reds only want to use them. They think the Reds really mean what they say."' },
       { label: 'Word help', text: '"Peasants" are poor farmers. "Apprehensively" means in a worried way. "Intently" means with great attention. "Ignorant" means without knowledge.' },
       { label: 'Point of view and audience', text: 'Who is speaking, and to whom? Who else can hear? Look at what the young man says before he glances at the old man, and after.' },
-      { label: 'Limits', text: 'How does he know? He tells Snow that his father wrote to him about it. And who wrote the conversation down, in a book for readers in Britain and America?' }
+      { label: 'Limits', text: 'How does he know? He has been away for seven years. He says that his father wrote to him: in one area the Reds had ended very high interest on loans and shared out land. Did the letter say how the farmers felt? And who wrote the conversation down, in a book for readers in Britain and America?' }
     ],
     prompt: 'In three or four sentences, say one thing this source is good evidence for, and one thing it cannot prove. For each, give a reason that comes from the speaker, the listeners or the situation. Finish with: "To be sure, I would also want to see ..."'
   };

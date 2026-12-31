@@ -809,7 +809,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "No field on Earth can do that. The number was false. But it was printed on the front page of the government's own newspaper in China, and then it was sent around the world. Within three years, millions of people in China had starved to death."
+            "html": "No field on Earth can do that. The number was false. But it was printed on the front page of the Communist Party's own newspaper in China, and then it was sent around the world. Within three years, millions of people in China had starved to death."
           },
           {
             "type": "p",
@@ -979,7 +979,7 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "What caused these movements? In every place, a few owned the land and many worked it. Often a crisis opened the door: a war, a famine, an election."
+            "html": "What caused these movements? In every place, many people farmed land that belonged to somebody else. Often a crisis opened the door: a war, a famine, an election."
           },
           {
             "type": "p",

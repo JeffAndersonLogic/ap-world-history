@@ -138,7 +138,7 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "August **1958**. Peking Review, a magazine that the Chinese government prints in English for readers abroad, reports that a farm in Macheng County \"reaped 36,956 jin of early rice per mu.\"",
           "A **jin** is about a pound. A **mu** is about a sixth of an acre. The year before, the magazine says, the county got about 400 jin from a field that size.",
-          "No field can give that much. The number was false, and the government's own newspaper in China had put it on the front page.",
+          "No field can give that much. The number was false, and the Communist Party's own newspaper had put it on the front page in China.",
           "Within three years millions of people in China had died in a famine. Keep the page. It is a poor source for one thing and a good source for another."
         ],
         image: {
@@ -237,7 +237,7 @@ window.BEHISTORICAL_LESSON = {
         ],
         image: {
           title: "Spades in the air",
-          caption: "People in matching shirts hold up spades and a sickle at a rally for the new government in Ethiopia, between 1974 and 1980. The photographer is not recorded. Public domain.",
+          caption: "Members of a campaign that sent students to the villages hold up spades and a sickle at a rally for the new government in Ethiopia, between 1974 and 1980. The photographer is not recorded. Public domain.",
           url: "../assets/images/commons/ethiopian-soldiers-at-a-pro-government-rally-6b28bd.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:Ethiopian_soldiers_at_a_pro-government_rally.jpg"
         }

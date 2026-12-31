@@ -44,7 +44,7 @@ NARROWED, REMOVED or NEEDS JEFF.
 | 36 | Mao, 29 April 1959: "State exactly how much you have harvested and refrain from making false statements"; many "were the result of pressure from above" | BeInTheRoom, deep reading | Intra-Party Correspondence, *Selected Works* vol. VIII, marxists.org | VERIFIED |
 | 37 | Peng's visits, the switched figures for 1957 and 1958, his telegram (45 not 60 million tons), "you seem to have doubts on everything", "boasting and exaggeration", "Though we were poor, we lived as if we were rich" | Deep reading, BeInTheRoom, Primary Source | *Memoirs of a Chinese Marshal*, pp. 486 to 491 and 510 to 517, read in the Internet Archive's text | VERIFIED |
 | 38 | Guangshan County, Henan: reported 239,280 tons, real 88,392, share set at 75,500, then a search for hidden grain | BeInTheRoom, deep reading | Li and Yang (2005), note 13, citing Becker (1996), p. 113 | VERIFIED |
-| 39 | About a third of Guangshan's people are said to have died; 1,200 letters were held back by the post office in that district | BeInTheRoom, deep reading | Yang Jisheng, *Tombstone*, reporting a Xinhua journalist, by way of Wikipedia, "Great Chinese Famine". The page says "are said to have died" | NARROWED |
+| 39 | About a third of Guangshan's people are said to have died; more than 12,000 letters were held back by post offices in Xinyang Prefecture | BeInTheRoom, deep reading | Yang Jisheng, *Tombstone*, reporting a Xinhua journalist, by way of Wikipedia, "Great Chinese Famine". The page says "are said to have died". Letters: "12000多封" in accounts at aisixiang.com and secretchina.com and in the Chinese Wikipedia article on the Xinyang famine; an English report of 1,200 is ten times too small | NARROWED |
 | 40 | The war on sparrows: four pests of 1958, pots and pans, scientists' warnings, bedbugs instead from 1960, sparrows from the Soviet Union, the Polish embassy | BeSurreal | Frank, Wang, Wang, Wang and You, "Campaigning for Extinction" (NBER conference paper, 2024). The embassy story rests on one newspaper account, so the page says "By one account" | VERIFIED |
 | 41 | The 1960 health poster shows a rat, a mosquito, a fly and a bedbug, and no sparrow | BeSurreal card picture | The poster itself, printed September 1960 in Fujian; Wikimedia Commons | VERIFIED |
 | 42 | Edgar Snow's conversation on the train, 1936, word for word; the book came out in Britain in 1937 | Skill Builder, deep reading | *Red Star Over China*, part one | VERIFIED |
@@ -56,3 +56,28 @@ NARROWED, REMOVED or NEEDS JEFF.
 | 48 | Iran: law of January 1962 (one village each), vote of January 1963 with five other reforms, about four in ten new farms under two hectares, about a third of village families left out, Khomeini arrested June 1963 | Deep reading, deck notes | Ajami, *Iran Namag*; Wikipedia, "White Revolution" | VERIFIED |
 | 49 | The words of the two land laws | Evidence Lab | Decree 900, article 1, in translation; Proclamation 31 of 1975, article 3 | VERIFIED |
 | 50 | What each photograph and poster shows, its date and maker | All | The Wikimedia Commons page for each file, read through the repository's image workflow; every picture was then looked at against its caption | VERIFIED |
+
+## Review findings
+
+### Pass 1, 2026-12-31: a page reviewer (8 findings) and a history reviewer (11). Two were found by both, so 17 in all. All supported, all fixed.
+
+| Finding | What was done |
+|---|---|
+| Map dots covered the colors of Kerala, Guatemala and northern Vietnam | Dots made small and moved off the land |
+| The deep reading finished the Skill Builder's task for students | Those judgments are now questions |
+| Checkpoint 2 could be copied through the People's Daily page | Both reports about the Macheng field are now ruled out |
+| The Iran photograph shows no land titles (both reviewers) | Captions say what can be seen and what the online record claims |
+| The Vietnam photograph: only one person has their back turned, and the other stands in a hole (both reviewers) | Description rewritten |
+| "Six places" in the deep reading were not places where land was shared | Now "six scenes", and the five countries are named |
+| The Guatemalan poster was cropped past recognition on slide 20 | The one-place version of the slide shape now has a tall picture column |
+| BeSurreal asked who could have warned the government after saying scientists did | Question rewritten |
+| 1,200 letters held back | More than 12,000, checked in three accounts |
+| Mengistu and "a shootout" | "after he had the Derg's chairman and other rivals killed" (*Evil Days*) |
+| Skill Builder: the father's letter did not say how farmers felt | The box now says what the letter said, and asks |
+| "In every place, a few owned the land and many worked it" is not true of northern Ethiopia | "many people farmed land that belonged to somebody else" |
+| The Derg was not only officers | "soldiers and junior officers" |
+| Peng's telegram was about 1958, not 1959 | 52 million tons for 1958 added |
+| The Ethiopian photograph shows campaign members, not the ruling soldiers | Credit and caption changed |
+| *People's Daily* was the Party's paper, not the government's | Changed in the reading and the lecture card |
+| Communists worried Washington "more than the bananas" is debated | Says that historians still argue |
+| Not counted: the Harvest Report needed a source for the share of deaths; slide 9 had a picture its shape cannot show | Source added; picture removed |

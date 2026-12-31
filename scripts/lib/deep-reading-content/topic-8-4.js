@@ -151,7 +151,7 @@ module.exports = {
           blocks: [
             { p: `Peng Dehuai was born poor in Hunan Province. He had been on the Long March, and he had commanded China's army in Korea. By ${n(1958)} he was minister of defense. That winter, at a meeting of leaders, some people said that China had grown more than ${n(500)} million tons of grain. Peng said that he doubted it. One of the others teased him: "Commander, you seem to have doubts on everything."` },
             { p: `So he went to look. In his home county he found that the harvest was smaller than the reports said, because so many workers had been sent away that the crops had not been gathered properly. In another county he visited an exhibition that proudly compared the two years. Somebody had switched the numbers. The good harvest of ${n(1957)} was shown as ${n(1958)}, and the poor one of ${n(1958)} was shown as ${n(1957)}. "To make up figures like this," he wrote later, "was something horrifying."` },
-            { p: `He sent a telegram to the capital. The state, he said, should buy ${n(45)} million tons that year and not ${n(60)} million. In ${n(1959)} the state took about ${n(64)} million.` }
+            { p: `He sent a telegram to the capital. The state, he said, should buy ${n(45)} million tons that year and not ${n(60)} million. For ${n(1958)} the state took about ${n(52)} million, from a harvest far smaller than it believed. In ${n(1959)} it took about ${n(64)} million.` }
           ]
         },
         {
@@ -167,7 +167,7 @@ module.exports = {
           heading: 'What the silence cost',
           blocks: [
             { p: `After Lushan a new hunt began, for people who thought as Peng did. Officials who had started to report honest figures stopped. In one county of Henan Province, Guangshan, they reported a harvest of about ${n('239,000')} tons. The real one was about ${n('88,000')}. The state's share was set at ${n('75,500')}. When farmers could not deliver that much, officials said that they must be hiding grain, and searched for it by force.` },
-            { p: `People tried to send word. In the district around Guangshan the post office held back ${n('1,200')} letters that asked for help. So the capital heard late, and heard little. This is what historians mean when they say that the famine was mostly made by decisions. A dry summer is not a decision. Taking most of the harvest is one, and so is stopping the letters.` }
+            { p: `People tried to send word. In the prefecture around Guangshan the post offices held back more than ${n('12,000')} letters. So the capital heard late, and heard little. This is what historians mean when they say that the famine was mostly made by decisions. A dry summer is not a decision. Taking most of the harvest is one, and so is stopping the letters.` }
           ]
         }
       ],
@@ -197,13 +197,13 @@ module.exports = {
           heading: 'An emperor falls',
           blocks: [
             { p: `Haile Selassie had ruled Ethiopia, as regent and then as emperor, for more than half a century. In ${n(1973)} a famine killed tens of thousands of people in the northeast, while his government kept quiet about it. Students had been marching for years behind the slogan "Land to the tiller." A <b>tiller</b> is a person who works the soil.` },
-            { p: `In ${n(1974)} soldiers angry about their own pay and conditions rose up. A committee of officers, called the <b>Derg</b>, took power step by step, and in September it removed the emperor. Most of its members were not communists when they began. They were looking for an idea to rule by. By the end of the year they had announced that Ethiopia would be a socialist country.` }
+            { p: `In ${n(1974)} soldiers angry about their own pay and conditions rose up. A committee of soldiers and junior officers, called the <b>Derg</b>, took power step by step, and in September it removed the emperor. Most of its members were not communists when they began. They were looking for an idea to rule by. By the end of the year they had announced that Ethiopia would be a socialist country.` }
           ]
         },
         {
           heading: 'What the law said',
           blocks: [
-            { p: `The land law of March ${n(1975)} was one of the most sweeping in the world. It opened with reasons. A person's "right, honour, status and standard of living," it said, "is determined by his relation to the land." Then came the orders. All land in the countryside was now "the collective property of the Ethiopian people." Nobody could own it privately. No family could farm more than ten hectares, which is about ${n(25)} acres. Tenants would never pay a landowner again, and most people were not allowed to hire workers.` },
+            { p: `The land law of March ${n(1975)} went very far. It opened with reasons. A person's "right, honour, status and standard of living," it said, "is determined by his relation to the land." Then came the orders. All land in the countryside was now "the collective property of the Ethiopian people." Nobody could own it privately. No family could farm more than ten hectares, which is about ${n(25)} acres. Tenants would never pay a landowner again, and most people were not allowed to hire workers.` },
             { p: `The government sent tens of thousands of students out to the villages to help set up farmers' associations, which would share out the plots.` }
           ]
         },
@@ -211,7 +211,7 @@ module.exports = {
           heading: 'South and north',
           blocks: [
             { p: `In the south many farmers were tenants, and some handed over half of what they grew. For them the law was a great day. In much of the north it was not. There, families already had a right to a share of the land that their ancestors had farmed. They had no landlord to be freed from. They heard a government far away say that the land was no longer theirs.` },
-            { p: `Mengistu Haile Mariam became the only leader in February ${n(1977)}, after a shootout in which the Derg's chairman was killed. Thousands of his opponents were killed too, in a campaign that he called the Red Terror. In the countryside the state made farmers sell it grain at low prices. It was fighting wars against rebels in the north, and it burned crops and closed markets in areas that it did not control.` },
+            { p: `Mengistu Haile Mariam became the only leader in February ${n(1977)}, after he had the Derg's chairman and other rivals killed. Thousands of his opponents died too, in a campaign that he called the Red Terror. In the countryside the state made farmers sell it grain at low prices. It was fighting wars against rebels in the north, and it burned crops and closed markets in areas that it did not control.` },
             { p: `When the rains failed in the early ${n('1980')}s, people there had nothing to fall back on. At least ${n('400,000')} died between ${n(1983)} and ${n(1985)}. The government answered in part by moving some ${n('600,000')} people to the south and west, many of them by force. Investigators later judged that more than half of the deaths in the famine could be traced to what the government did.` },
             { note: { kind: 'misconception', label: 'Common mistake to avoid', html: `Do not write only that "drought caused the famine." Drought was one cause. So were the wars, the grain that farmers were made to sell, and the closed markets. Rain does not decide who may buy food.` } }
           ]
@@ -289,7 +289,7 @@ module.exports = {
           blocks: [
             { p: `In Guatemala about ${n(2)} percent of the people controlled more than ${n(70)} percent of the farmland. Much of it was not even being used. In June ${n(1952)} President Jacobo Árbenz signed a land law. Its first article says that it means to end the old, "feudal" way of owning land and to bring in "capitalist methods of production in agriculture." He wanted small farmers who would grow more, earn more and buy more.` },
             { p: `Only unused land on large estates could be taken. Owners were paid in bonds, which are promises to pay later. The price was the value that the owners had given for their own taxes. Árbenz lost some of his own land too. By ${n(1954)} about ${n('100,000')} families had received plots.` },
-            { p: `The largest private landowner was the United Fruit Company, an American firm that grew bananas. For years it had told the tax office that its land was worth very little. Now it was offered that same low price, and it said that this was unfair. Árbenz also had communists among his advisers and friends, and that worried Washington even more than the bananas did. In June ${n(1954)} rebels organized by the CIA overthrew him. The new rulers gave most of the land back to its old owners.` }
+            { p: `The largest private landowner was the United Fruit Company, an American firm that grew bananas. For years it had told the tax office that its land was worth very little. Now it was offered that same low price, and it said that this was unfair. Árbenz also had communists among his advisers and friends, and that worried Washington too. Historians still argue about which mattered more, the company or the communists. In June ${n(1954)} rebels organized by the CIA overthrew him. The new rulers gave most of the land back to its old owners.` }
           ]
         },
         {
