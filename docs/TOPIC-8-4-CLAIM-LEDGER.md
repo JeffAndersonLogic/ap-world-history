@@ -112,3 +112,5 @@ This reviewer could not open Li and Yang (2005). The pass 1 history reviewer rea
 | Kerala: no required surface said that a communist-led government passed the law that gave out the land | The 1967 election is now in the First & 10, the lecture card, slide 19 and the story draft |
 | Primary Source word help explained "Comrades", which the extract does not use | Cut |
 | Evidence Lab prompt: "a source like these" | "sources like these" |
+
+The pass 3 history reviewer was cut off by a usage limit on 2026-12-31 and resumed the same day, not relaunched.
