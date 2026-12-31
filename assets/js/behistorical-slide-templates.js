@@ -2828,7 +2828,9 @@ ol.bht-rm{gap:0}
 .dark .bht-cf-proves .tg{color:#6b3e1f}
 .bht-cf-proves p{font:700 20u/1.35 'Libre Baskerville',Georgia,serif}
 .bht-cf-proves b{color:inherit}
-.bht-ss{flex:1 1 auto;min-height:0;display:grid;grid-auto-rows:minmax(0,1fr);row-gap:20u;list-style:none;margin:0;padding:0}
+/* Equal rows, except that a row never gets shorter than its own text: with minmax(0,1fr)
+   a long step ran out of its box while its neighbors had room to spare (Topic 7.1). */
+.bht-ss{flex:1 1 auto;min-height:0;display:grid;grid-auto-rows:minmax(min-content,1fr);row-gap:20u;list-style:none;margin:0;padding:0}
 .bht-ss-row{position:relative;display:grid;grid-template-columns:250u minmax(0,1fr);column-gap:24u;align-items:center;border-radius:10u;background:#1a1d1f;border-left:6u solid #8c5a2b;padding:0 28u 0 0;min-height:0}
 .paper .bht-ss-row{background:#fffdf7;border:1u solid #ddd2be;border-left:6u solid #8c5a2b}
 .bht-ss-row .lb{font:800 28u/1.1 'Cinzel',Georgia,serif;color:var(--head);padding-left:22u;overflow-wrap:break-word}

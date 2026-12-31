@@ -26,8 +26,8 @@
  * run from a sandbox that cannot reach the font host.
  *
  *   5. Nothing collides inside a board: a template's middle region does not
- *      spill into its heading or footer, and no text is painted over other
- *      text. Both are invisible to the edge check in 1, since everything stays
+ *      spill into its heading or footer, no step in a story list runs out of
+ *      its own box, and no text is painted over other text. All are invisible to the edge check in 1, since everything stays
  *      on the board. Checked on the catalog, on every real deck, and again in
  *      the brand webfonts (see 5 in the body), where Topic 2.5's first draft
  *      broke and the fallbacks did not.
@@ -113,11 +113,21 @@ function withPreFixStairs(slide) { return slide.kind === 'compounding-stairs'; }
    hid two years. The fixed template ends the last bar above that row. This puts
    the last label back where the old layout drew it, (330 - 8) / 370. */
 const PRE_FIX_SPANS_CSS = '.bht-sp-lab:last-child{top:87.03%!important}';
+/* The story rows before the 2026-12-31 fix: every row the same height, however long its
+   text, so a long step ran out of its own box. It stayed inside the middle region and
+   touched no other text, so neither collision check saw it on 14 slides in 11 decks. */
+const PRE_FIX_ROWS_CSS = '.bht-ss{grid-auto-rows:minmax(0,1fr)!important}';
 function preFixCss(slide) {
+  if (slide.kind === 'story-steps' || slide.kind === 'story-scene') return PRE_FIX_ROWS_CSS;
   if (withPreFixStairs(slide)) return PRE_FIX_STAIRS_CSS;
   return slide.kind === 'timeline-spans' ? PRE_FIX_SPANS_CSS : null;
 }
 const BROKEN = [
+      { name: 'a story step out of its box', slide: { kind: 'story-steps', eyebrow: 'Resistance', title: "The Stono Rebellion, and the colony's answer.",
+        template: { steps: [{ label: '9 September 1739', text: 'About twenty enslaved people seize guns from a store near the Stono River.' },
+          { label: 'The march', text: 'They head south for Spanish Florida, which promised freedom; the group grows to as many as a hundred.' },
+          { label: 'That afternoon', text: 'Militia break the march and hunt survivors for months; 20 to 40 colonists and dozens of rebels die.' },
+          { label: '1740', key: true, text: 'The Negro Act tightens control over every enslaved person in the colony.' }] } } },
       { name: 'matrix headers under the title', slide: { kind: 'split-matrix', eyebrow: 'The Whole Topic', title: 'One chain, four kinds of change.', footer: 'Read each column top to bottom: that is the chain. Retell the whole topic from this slide.',
         template: { columns: [{ name: 'Beliefs' }, { name: 'Technologies' }, { name: 'Cities' }, { name: 'Travelers' }], rows: [
           { label: 'Contact', cells: ['Merchants, monks, and scholars', 'Traders and armies on Mongol roads', 'Traffic meets where routes cross', 'Merchants, pilgrims, and envoys'] },
@@ -200,6 +210,16 @@ function measureBoards(label) {
         // few pixels outside it by design; content that spills is far past that.
         const o = Math.max(box.top - r.top, r.bottom - box.bottom) / scale;
         if (o > 6 && o > collide) { collide = o; collideWhat = `spill: ${(el.textContent || el.className.baseVal || el.className || el.tagName).toString().trim().slice(0, 36)}`; }
+      }
+    }
+    /* A step in a story list, out of its own box: still inside the middle region, and
+       touching no other text, so neither check around this one sees it. */
+    for (const row of slide.querySelectorAll('.bht-ss-row')) {
+      const box = row.getBoundingClientRect();
+      for (const el of row.children) {
+        const r = el.getBoundingClientRect();
+        const o = Math.max(box.top - r.top, r.bottom - box.bottom) / scale;
+        if (o > 2 && o > collide) { collide = o; collideWhat = `out of its box: ${el.textContent.trim().slice(0, 36)}`; }
       }
     }
     const lines = [];
@@ -730,7 +750,7 @@ function measureAnnotatedFit({ label, ratio }) {
       check('webfonts: nothing collides inside a real deck slide', hit.length === 0, hit.map(b => `${b.id} ${b.collide}px [${b.collideWhat}]`).join(' | ') || `${boards.length} slides`);
       for (const b of BROKEN) {
         await draw(b.slide);
-        if (b.slide.kind === 'timeline-spans') {
+        if (b.slide.kind === 'timeline-spans' || b.slide.kind === 'story-steps') {
           const fixed = (await page.evaluate(measureBoards, 'control'))[0] || {};
           check(`webfonts: the fixed template draws the same slide cleanly (${b.name})`, fixed.collide <= 2 && fixed.worst <= 2, `${fixed.collide}px [${fixed.collideWhat}], edge +${fixed.worst}px`);
         }

@@ -223,7 +223,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "Changed",
-            "text": "More than **two thousand years** of rule by emperors are over."
+            "text": "More than **two thousand years** of emperors are over."
           }
         ]
       }
@@ -242,7 +242,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "1910",
-            "text": "Díaz, nearly eighty, has his challenger **Madero** arrested and declares himself the winner. Madero calls a revolt.",
+            "text": "Díaz, nearly eighty, jails his rival **Madero** and says that he won. Madero calls a revolt.",
             "key": true
           },
           {
