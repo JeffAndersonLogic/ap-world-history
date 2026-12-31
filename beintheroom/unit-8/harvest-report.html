@@ -18,6 +18,7 @@
   "location": "A county office in Henan Province, China",
   "date": "Autumn 1959",
   "lessonUrl": "../../unit-8/lesson-8-4-spread-of-communism.html",
+  "mode": "story",
   "alignment": {
     "theme": "Economic Systems (ECN)",
     "objective": "Explain the causes and consequences of China's adoption of communism.",
@@ -28,8 +29,8 @@
   },
   "premise": [
     "It is the second autumn of the Great Leap Forward. The land in your county belongs to people's communes now, and the state decides how much grain each county must hand over. This summer little rain fell. The harvest is small.",
-    "The office above yours wants a number tonight. Last year every county reported a record. If you send the true figure, you will be the county that failed. If you send the figure that is wanted, the state will take its share of grain that does not exist.",
-    "The county and the people in this room are invented. The harvest figures come from a real county in the same province, and the other evidence is real too. You do not know how this story ends."
+    "The office above yours wants your final report tonight. Last year your county reported a record. If you send the true figure, you will be the county that failed. If you let the big figure stand, the state will take its share of grain that does not exist.",
+    "The county, the people in this room and tonight's meeting are invented, and so is what happens after each choice. The three grain figures come from a real county in the same province. You do not know how this story ends."
   ],
   "centralQuestion": "When a true number is dangerous to you and a false number is dangerous to other people, what do you send?",
   "roles": [
@@ -82,13 +83,13 @@
     {
       "id": "two",
       "label": "Two Totals",
-      "text": "The county's harvest was reported as 239,280 tons. The bookkeeper's own count is 88,392 tons.",
+      "text": "The county's first report gave a harvest of 239,280 tons. The bookkeeper's own count is 88,392 tons.",
       "why": "Shows how far the number on paper is from the grain in the storerooms."
     },
     {
       "id": "quota",
       "label": "The State's Share",
-      "text": "The county has been told to deliver 75,500 tons. That was worked out from the big number.",
+      "text": "The county has been told to deliver 75,500 tons. That was worked out from the first report.",
       "why": "Compare it with the real harvest. What would be left?"
     },
     {
@@ -112,7 +113,7 @@
     {
       "id": "final",
       "label": "\"Not Final\"",
-      "text": "A party leader in Hunan, two provinces to the south, tells it this way. When the first figures arrived, the offices above said that they were \"not final.\" After a few rounds, people below understood that bigger figures were wanted.",
+      "text": "The bookkeeper remembers last autumn. The first figures went up, and the office above said that they were \"not final.\" Higher figures went up. \"Not final,\" said the office again. After a few rounds, everybody in this building knew what was wanted. (This memory is invented. The historical record will show you where it comes from.)",
       "why": "Shows that a false number can have many authors."
     },
     {
@@ -136,54 +137,58 @@
     {
       "id": "needs",
       "label": "Who Is Waiting for the Grain",
-      "text": "The state uses the grain to feed the growing cities, to keep in store, and to sell to other countries. This year it is selling more abroad than it used to.",
+      "text": "The state uses the grain to feed the growing cities, to keep in store, and to sell to other countries.",
       "why": "Shows that somebody at the other end is counting on your number."
     }
   ],
   "decisions": [
     {
       "id": "number",
-      "title": "Decide what number to send",
-      "prompt": "The office above yours is waiting. Which total goes on the form?",
+      "title": "Decide what to do about the report",
+      "prompt": "The first report said 239,280 tons. The office above wants the final one tonight, and only the secretary can sign it. What do you say the secretary should do?",
       "options": [
         {
           "id": "true",
-          "title": "Send the true number",
-          "action": "Report 88,392 tons and sign it.",
+          "title": "Correct the report",
+          "action": "Report 88,392 tons, and ask for the state's share to be worked out again.",
           "benefits": "The state's share could be worked out from grain that exists.",
           "worries": "You will be the county that failed, just when the Party is hunting for people who complain.",
-          "tradeoff": "An honest report, and leaders who may be gone within a week."
+          "tradeoff": "An honest report, and leaders who may be gone within a week.",
+          "consequence": "The report comes back the next morning. The office above calls it \"not final\" and asks who in this county has lost faith in the Great Leap. For now the share stays at 75,500 tons."
         },
         {
           "id": "wanted",
-          "title": "Send the number that is wanted",
-          "action": "Report 239,280 tons, the figure the office above wants.",
+          "title": "Let the first report stand",
+          "action": "Report 239,280 tons, the figure that the office above already has.",
           "benefits": "Nobody in this room will be accused of anything tonight.",
           "worries": "The state will expect its share of the grain that is not there.",
-          "tradeoff": "Safety in the office, paid for in the villages."
+          "tradeoff": "Safety in the office, paid for in the villages.",
+          "consequence": "The office above is pleased. The share of 75,500 tons stands, and somebody sets a date for the trucks."
         },
         {
           "id": "middle",
-          "title": "Send a number in between",
+          "title": "Report a number in between",
           "action": "Report a figure between the two: smaller than 239,280 tons, but still a success.",
           "benefits": "It may be believed, and it may bring the demand down a little.",
           "worries": "It is still false, and it may be sent back as \"not final.\"",
-          "tradeoff": "A smaller lie that solves only part of the problem."
+          "tradeoff": "A smaller lie that solves only part of the problem.",
+          "consequence": "A voice on the telephone says that the new figure is \"not final.\" The share does not change."
         }
       ]
     },
     {
       "id": "share",
       "title": "Decide what to do about the state's share",
-      "prompt": "You have been told to deliver 75,500 tons.",
+      "prompt": "The county has been told to deliver 75,500 tons. What do you recommend?",
       "options": [
         {
           "id": "deliver",
           "title": "Deliver all of it",
           "action": "Send every truck, and tell the villages that help will come.",
           "benefits": "The county meets its target.",
-          "worries": "Almost nothing would be left for the winter, or for seed.",
-          "tradeoff": "A target met, and storerooms empty."
+          "worries": "Very little would be left for the winter, or for seed.",
+          "tradeoff": "A target met, and storerooms empty.",
+          "consequence": "The target is met. Take 75,500 from 88,392. About 13,000 tons are left to feed the whole county and to plant the next crop."
         },
         {
           "id": "ask",
@@ -191,7 +196,8 @@
           "action": "Write to the province that the share is too high after a dry summer.",
           "benefits": "If anyone up there wants the truth, this is a way to say it.",
           "worries": "It admits that the first number was wrong.",
-          "tradeoff": "A chance of relief, and a letter with your name on it."
+          "tradeoff": "A chance of relief, and a letter with your name on it.",
+          "consequence": "The province does not answer the letter. It tells the young official to look harder for grain that farmers have hidden."
         },
         {
           "id": "slow",
@@ -199,7 +205,8 @@
           "action": "Deliver part now, and say that the rest is on its way.",
           "benefits": "It buys time and keeps some grain in the villages.",
           "worries": "Someone will come to find out why.",
-          "tradeoff": "A few weeks of food, and an inspection at the end of them."
+          "tradeoff": "A few weeks of food, and an inspection at the end of them.",
+          "consequence": "The first trucks satisfy nobody. The province wants to know where the rest is, and who decided to wait."
         }
       ]
     },
@@ -214,7 +221,8 @@
           "action": "Send teams from door to door to look for hidden grain.",
           "benefits": "It shows the province that you are trying.",
           "worries": "If there is no hidden grain, you will be taking the last food people have.",
-          "tradeoff": "Proof that you are loyal, and neighbors who will never forgive you."
+          "tradeoff": "Proof that you are loyal, and neighbors who will never forgive you.",
+          "consequence": "The teams find a few jars of grain and beans and carry them away. Families had put them aside for the worst weeks of winter."
         },
         {
           "id": "invite",
@@ -222,7 +230,8 @@
           "action": "Open a storeroom and let the visitor look.",
           "benefits": "A person who has seen an empty storeroom is harder to fool.",
           "worries": "Visitors write reports too. This one may blame you.",
-          "tradeoff": "A witness you cannot control."
+          "tradeoff": "A witness you cannot control.",
+          "consequence": "The visitor stands for a long time in an empty storeroom and writes something down. Nobody in the room knows what it says."
         },
         {
           "id": "kitchens",
@@ -230,22 +239,13 @@
           "action": "Quietly close the shared kitchens and let families look after themselves.",
           "benefits": "People could use wild plants and any small stores that they have.",
           "worries": "The kitchens are part of the commune. Closing them looks like going backward.",
-          "tradeoff": "More ways to survive, and one more thing to explain."
+          "tradeoff": "More ways to survive, and one more thing to explain.",
+          "consequence": "Smoke rises from a few chimneys again. Other families have no pot left to cook in, and not much to put in one."
         }
       ]
     }
   ],
-  "builder": {
-    "tradeoff": {
-      "label": "Why the cost matters to the person you are playing",
-      "placeholder": "Each option you chose has a line marked “Tradeoff.” Pick the one that would worry YOUR role most. Explain why, and use one evidence card."
-    },
-    "opposition": {
-      "label": "Your answer to someone who disagrees",
-      "placeholder": "Name one role that would object. Which evidence card helps that person? What would you say back?"
-    }
-  },
-  "reflectionPrompt": "Step out of the room. In the real county, officials reported the big number, and when the grain could not be found they searched the villages by force. About a third of the people there are said to have died. Using at least two evidence cards, explain how a false number could turn a poor harvest into a famine. Then finish this thought: a historian who found only the report would believe ..., so the historian would also need ...",
+  "reflectionPrompt": "Step out of the room. Using at least two evidence cards and one fact from the historical record, explain how a false number could turn a poor harvest into a famine. Then finish this thought: a historian who found only the report would believe ..., so the historian would also need ...",
   "sources": [
     {
       "label": "Great Chinese Famine, an encyclopedia article that quotes Yang Jisheng's book Tombstone on the deaths in Guangshan County",
@@ -262,8 +262,33 @@
     {
       "label": "Peng Dehuai, Memoirs of a Chinese Marshal",
       "url": "https://archive.org/details/memoirspengdehuai"
+    },
+    {
+      "label": "Accounts of the Xinyang famine, with the number of letters held back (in Chinese)",
+      "url": "https://www.aisixiang.com/data/24181.html"
     }
-  ]
+  ],
+  "record": {
+    "intro": "Your room was invented. These are the real events behind it.",
+    "items": [
+      {
+        "label": "The county behind the numbers",
+        "text": "In 1959 officials in Guangshan County, Henan Province, reported a harvest of 239,280 tons. The real harvest was 88,392 tons. The state's share was set at 75,500 tons. When officials could not find that much, they decided that farmers were hiding grain, and they searched the villages by force. About a third of the people in the county are said to have died."
+      },
+      {
+        "label": "Where \"not final\" comes from",
+        "text": "In July 1959 Zhou Xiaozhou, the party leader of Hunan Province, talked in private with the defense minister, Peng Dehuai. Zhou said that the grain figures had been made up because of pressure from above. Each time figures were sent up, they were called \"not final,\" until officials below understood that bigger ones were wanted. Peng wrote the talk down in his memoirs. Nobody in a county office could have known about it that autumn."
+      },
+      {
+        "label": "Letters that never arrived",
+        "text": "Guangshan was part of Xinyang Prefecture. People there wrote letters asking for help. Officials had the post offices hold back more than 12,000 of them."
+      },
+      {
+        "label": "What changed",
+        "text": "The famine went on until 1961. By then the government was taking less grain from farmers and buying some from other countries."
+      }
+    ]
+  }
 };</script>
   <script src="../../assets/js/behistorical-beintheroom-capture.js"></script>
   <script src="../../assets/js/behistorical-room-v2.js"></script>

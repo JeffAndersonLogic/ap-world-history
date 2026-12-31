@@ -115,7 +115,7 @@ window.BEHISTORICAL_TEACHING = {
       { term: 'Tenant', def: 'A farmer who rents land and pays the owner.' },
       { term: 'Landlord', def: 'A person who owns land and rents it to others.' },
       { term: 'Communism', def: 'A system in which the state, in the name of workers and farmers, takes over land and factories.' },
-      { term: 'Nationalists', def: 'The Chinese party led by Chiang Kai-shek, which governed China before 1949.' },
+      { term: 'Nationalists', def: 'The Chinese party, led by Sun Yat-sen and then Chiang Kai-shek, that governed China before 1949.' },
       { term: 'Mao Zedong', def: 'Leader of the Chinese Communists, and of China from 1949.' },
       { term: 'Long March', def: 'The Communists\' escape on foot, 1934 to 1935.' },
       { term: 'People\'s Republic of China', def: 'The communist state announced on 1 October 1949.' },
@@ -298,9 +298,9 @@ window.BEHISTORICAL_TEACHING = {
       template: {
         steps: [
           { label: 'The farm', text: 'Many farmers are **tenants**. They pay a large share of the crop to a **landlord**.' },
-          { label: '1912', text: 'The last emperor loses his throne. **Warlords** fight over the pieces.' },
-          { label: 'Two parties', text: '**Nationalists**, led by Chiang Kai-shek. **Communists**, founded in 1921. At first they work together.' },
-          { label: '1927', key: true, text: 'Chiang turns on the Communists. Thousands are killed.' },
+          { label: '1912', text: 'The last emperor loses his throne. After 1916 **warlords** fight over the pieces.' },
+          { label: 'Two parties', text: '**Nationalists**, led by Sun Yat-sen. **Communists**, founded in 1921. From 1924 they work together.' },
+          { label: '1927', key: true, text: 'Sun has died. **Chiang Kai-shek** leads the Nationalists and turns on the Communists. Thousands are killed.' },
           { label: '1934', text: 'Nearly surrounded, the Communists walk out: the **Long March**.' }
         ]
       },
@@ -324,7 +324,7 @@ window.BEHISTORICAL_TEACHING = {
       template: {
         quote: '... several hundred million peasants will rise like a mighty storm, like a hurricane ...',
         attribution: { author: 'Mao Zedong', work: 'Report on the peasant movement in Hunan', year: 'March 1927' },
-        notice: '**Peasants** are poor farmers. Many communists expected **factory workers** to make the revolution. Whom does Mao see?'
+        notice: '**Peasants** farm the land. Mao split them into rich, middle and poor. Many communists expected **factory workers** to make the revolution. Whom does Mao see?'
       },
       notes: {
         minutes: 2,
@@ -344,7 +344,7 @@ window.BEHISTORICAL_TEACHING = {
       footer: 'Both parties fought Japan. They came out of the war in very different shape.',
       template: {
         originLabel: 'Japan attacks',
-        origin: 'It takes Manchuria in 1931. In 1937 it sets out to take the rest of China.',
+        origin: 'It takes Manchuria in 1931. In 1937 fighting grows into a full invasion of China.',
         branches: [
           { label: 'The Nationalists', outcome: 'Worn down', why: 'They are the government, so they fight most of the big battles. They lose their best soldiers and the largest cities.' },
           { label: 'The Communists', outcome: 'Built up', why: 'They raid behind Japanese lines and organize villages. Rents come down. The party grows from tens of thousands to more than a million.' }
@@ -441,7 +441,7 @@ window.BEHISTORICAL_TEACHING = {
           'Cover the second and third fields and uncover them one at a time.',
           'The figure of 300 million people is the government\'s own.',
           'Many historians\' estimates of the landlords and others killed run from hundreds of thousands to two million, and a few run higher. Say it plainly and move on.',
-          'From 1953 the state was the only legal buyer of grain, so even in the middle picture the family was not free of the state.',
+          'From late 1953 farmers had to sell a set amount of grain to the state, at a price the state chose, so even in the middle picture the family was not free of the state.',
           'By the end of 1956 fewer than four families in a hundred still farmed on their own.'
         ],
         ask: 'Which change would the family have welcomed? Which one would it have feared?',
@@ -459,12 +459,12 @@ window.BEHISTORICAL_TEACHING = {
         panels: [
           { label: 'Make iron', note: 'in small furnaces', items: ['Millions leave the fields. Much of the metal is **no good for industry**.'] },
           { label: 'Live as one', note: 'in the commune', items: ['Shared work and, for many, **shared kitchens**.'] },
-          { label: 'Break records', note: 'on paper', items: ['Every farm must report **more** than the last one.'] }
+          { label: 'Break records', note: 'on paper', items: ['Local officials are pushed to report **record harvests**.'] }
         ]
       },
       notes: {
         minutes: 2,
-        keys: ['Mao, 1958', 'Goal: pass Britain in steel', 'Labor leaves the fields', 'Some of the 1958 crop rotted', 'Records become a duty'],
+        keys: ['Mao, 1958', 'Goal: pass Britain in steel', 'Labor leaves the fields', 'Some of the 1958 crop rotted', 'Pressure to report records'],
         land: [
           'The Great Leap was a national plan for steel, farming and everything else at the same time.',
           'Ask students to hold on to the footer question. It is the first link in the chain.'
@@ -509,7 +509,7 @@ window.BEHISTORICAL_TEACHING = {
       title: '1959: a smaller harvest, and the state takes more.',
       template: {
         max: 560, unit: 'Grain, in millions of tons',
-        key: { claimed: 'Expected', grown: 'Really grown', taken: 'Taken by the state' },
+        key: { claimed: 'Expected', grown: 'Whole bar: all the grain grown', taken: 'Striped part: taken by the state' },
         years: [
           { year: '1957', grown: 195, taken: 46 },
           { year: '1958', claimed: 525, claimedLabel: '525 expected', grown: 200, taken: 52 },
@@ -517,7 +517,7 @@ window.BEHISTORICAL_TEACHING = {
           { year: '1960', grown: 143, taken: 47 },
           { year: '1961', grown: 148, taken: 37 }
         ],
-        note: 'Look at **1957** and **1959**. Which bar shrank? Which one grew?',
+        note: 'Compare **1957** and **1959**. What happened to the whole harvest? What happened to the part the state took?',
         source: 'Li and Yang, Journal of Political Economy, 2005. Grown and taken: official figures as later corrected.'
       },
       notes: {
@@ -556,7 +556,7 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       phase: 'famine', kind: 'cine-lower', eyebrow: 'V · The Number Goes Up · 1959 to 1961', kc: D2,
-      title: 'Between 16.5 and 45 million people died.',
+      title: 'Estimates of the dead: 16.5 to 45 million.',
       template: {
         beats: [
           { label: 'Where', text: 'Mostly in the **countryside**, where the food was grown.' },
@@ -566,10 +566,10 @@ window.BEHISTORICAL_TEACHING = {
       },
       notes: {
         minutes: 2,
-        keys: ['Give the room a quiet moment', 'A range, because records are poor', 'Hungry people grew the food', 'Decisions: labor, grain, silence', 'Not called a planned killing'],
+        keys: ['Give the room a quiet moment', 'A range: different years, different deaths', 'Hungry people grew the food', 'Decisions: labor, grain, silence', 'Not called a planned killing'],
         land: [
           'Pause. This is one of the largest famines ever recorded.',
-          'Historians give a range because the records are poor and were hidden. We use the range the scholars use: 16.5 to 45 million.',
+          'Historians give a range because the records are poor, and because they do not all count the same thing. The figure of 45 million is Frank Dikötter\'s. It covers 1958 to 1962 and includes people who were beaten or worked to death. The low figure, 16.5 million, is Ansley Coale\'s.',
           'Then build the chain aloud with the class, with the word "so" between each link. Do not write the finished chain on the board: it is part of Checkpoint 1.'
         ],
         ask: 'Which decision would you change first?',
@@ -588,16 +588,16 @@ window.BEHISTORICAL_TEACHING = {
           { when: '1975 to 1985', place: 'Ethiopia', communist: true, mark: 'Soldiers who became communists',
             problem: 'Landlords, rent, and a **famine** the emperor\'s government hid.',
             decided: '**Soldiers** remove the emperor. A 1975 law makes all farmland the property of the people.',
-            result: 'Tenants stop paying rent. Then the state takes cheap grain and moves people by force. Drought and war come: at least **400,000** die.' }
+            result: 'Tenants stop paying rent. Then come civil war, grain taken cheaply, and drought: at least **400,000** die. In the famine, the state moves people by force.' }
         ]
       },
       notes: {
         minutes: 2,
-        keys: ['Same three questions every time', 'Vietnam: land won support for a war', 'Ethiopia: "collective property"', 'Mengistu ruled alone from 1977', 'Leave independence for 8.5'],
+        keys: ['Same three questions every time', 'Vietnam: land won support for a war', 'Ethiopia: "collective property"', 'Mengistu in charge from 1977', 'Leave independence for 8.5'],
         land: [
-          'Vietnam: the number executed is disputed. Careful estimates run from about 3,000 to 15,000. The party\'s correction campaign began in 1956.',
-          'Ethiopia: the law of 1975 called rural land "the collective property of the Ethiopian people." Families could farm up to ten hectares and could not sell it. Mengistu Haile Mariam ruled alone from 1977.',
-          'The Ethiopian dead are for 1983 to 1985. Human Rights Watch put more than half of them down to what the government did.'
+          'Vietnam: the number executed is disputed, but it was in the thousands. The party\'s correction campaign began in 1956.',
+          'Ethiopia: the law of 1975 called rural land "the collective property of the Ethiopian people." Where landlords had owned the land, a family could be given up to ten hectares, and nobody could sell it. Mengistu Haile Mariam became the strongest leader in February 1977. His last big rival, Atnafu Abate, was shot that November.',
+          'The Ethiopian dead are for 1983 to 1985. Human Rights Watch put more than half of them down to what the government did. The number leaves out people who died in the forced moves, which began in November 1984.'
         ],
         ask: 'What looks like China here? What does not?',
         listenFor: 'Shared, then controlled by the state. In Ethiopia, soldiers acted first and called themselves communists later.'
@@ -623,7 +623,8 @@ window.BEHISTORICAL_TEACHING = {
         keys: ['Kerala: a state, not a country', 'Elected, removed, and the idea survived', 'Iran: a king, not a communist', 'Tenants gained; laborers mostly did not'],
         land: [
           'Kerala is a state in the south of India. Its government was one of the first communist governments in the world to come to power by winning a free election.',
-          'Iran: the first land law was in January 1962, and voters approved the wider program in a referendum in January 1963. Some religious leaders, Ruhollah Khomeini among them, spoke against the shah\'s program. That story continues later in the unit.',
+          'Iran: a weak land law of 1960 was replaced by a strong one in January 1962, and voters approved the wider program in a referendum in January 1963. Some religious leaders, Ruhollah Khomeini among them, spoke against the shah\'s program. That story continues later in the unit.',
+          'Kerala: a tenant was not always the person in the field. Some tenants hired laborers, and the larger tenants received much of the land.',
           'The two results are alike in one way: people who had rented did better than people who had only worked for wages.'
         ],
         ask: 'Why would a king share out land?',
@@ -637,7 +638,7 @@ window.BEHISTORICAL_TEACHING = {
         files: [
           { when: '1952 to 1954', place: 'Guatemala', communist: false, mark: 'Not communists: an elected president',
             problem: 'Huge estates with **unused land**, and farmers with none. One big owner is an American company, **United Fruit**.',
-            decided: '**President Jacobo Árbenz** signs a law: unused land is taken, owners are paid with bonds, and farmers get plots.',
+            decided: '**President Jacobo Árbenz** signs a law: mainly unused land is taken, owners are paid with bonds, and farmers get plots.',
             result: 'About **100,000 families** gain land. In 1954 rebels backed by the CIA overthrow Árbenz, and most of the land is **taken back**.' }
         ]
       },
@@ -660,7 +661,7 @@ window.BEHISTORICAL_TEACHING = {
         itemLabel: 'Case', stampLabel: 'Does it fit?', textLabel: 'What happened',
         promise: { label: 'A first draft', text: 'When land is shared out, poor farmers win.', who: 'Our words, to be tested' },
         rows: [
-          { item: 'Kerala, 1970', result: 'kept', resultText: 'Fits, for tenants', text: 'About 1.3 million got the land they farmed.' },
+          { item: 'Kerala, 1970', result: 'kept', resultText: 'Fits, for tenants', text: 'About 1.3 million got the land they rented.' },
           { item: 'China, 1950', result: 'partly', resultText: 'For a few years', text: 'Families got land. By 1958 officials ran it.' },
           { item: 'Iran, 1960s', result: 'partly', resultText: 'Fits for some', text: 'Tenants gained. Villagers who never rented got none.' },
           { item: 'Guatemala, 1954', result: 'broken', resultText: 'Did not last', text: 'Most of the land was taken back.' }
@@ -692,7 +693,7 @@ window.BEHISTORICAL_TEACHING = {
           { label: 'For whom?', text: 'Readers in other countries, in English' },
           { label: 'When?', text: 'In the first year of the Great Leap Forward' }
         ],
-        good: { label: 'Good evidence for', items: ['What the government **wanted people to believe**', 'The pressure to report a record in **1958**'] },
+        good: { label: 'Good evidence for', items: ['What the government **wanted people to believe**', 'Which harvests the government **celebrated** in 1958'] },
         poor: { label: 'Poor evidence for', items: ['How much rice **really grew**', 'Whether people in Macheng had **enough to eat**'] }
       },
       notes: {

@@ -63,7 +63,7 @@ module.exports = {
         {
           heading: 'Before the glance, and after it',
           blocks: [
-            { p: `Then Snow asked whether people feared the Reds. "The rich men fear them," the young man answered, "and the landlords, and the officials and tax-collectors, yes. But the peasants do not fear them. Sometimes they welcome them."` },
+            { p: `Then Snow asked whether people feared the Reds. "Well, that depends," the young man answered. "The rich men fear them, and the landlords, and the officials and tax-collectors, yes. But the peasants do not fear them. Sometimes they welcome them."` },
             { p: `Snow noticed what happened next. The young man looked in a worried way at the old man, who was listening hard and pretending not to. And he changed his tune. The farmers, he said, were "too ignorant to understand that the Reds only want to use them."` },
             { p: `But the young man also knew some facts. His father had written to him that in one part of Sichuan the Reds had ended the very high interest charged on loans, stopped the opium trade and shared out the land. "They have principles, all right," he said. "But they are wicked men. They kill too many people." Then the old man spoke for the first time. "They don't kill enough!" he said. The train was coming to Snow's stop, and he never found out what the old man meant.` },
             { note: { kind: 'misconception', label: 'Common mistake to avoid', html: `Do not write that all of China's farmers supported the Communists, or that none did. Ask how one young man on a train could know.` } }
@@ -78,12 +78,12 @@ module.exports = {
         }
       ],
       useThis: {
-        tool: `Audience. Look for the person who is listening. Put your finger on the place where the young man changes his tune. Who had just moved, or looked up, or gone quiet?`,
+        tool: `Audience. Look for the person who is listening. Put your finger on the place where the young man changes his tune. What did he do just before that, and who could hear him?`,
         limit: `Ask how the young man's words reached you. How many people did they pass through first, and what did each of them want?`,
         comparison: `Compare the page from <i>Peking Review</i> in ${n(1958)}, which was also written in English for readers far away.`
       },
       terms: [
-        ['Peasant', 'A poor farmer. Historians use the word for farmers who own little land or none.'],
+        ['Peasant', 'A farmer in the countryside. Mao divided peasants into three groups: poor, middle and rich.'],
         ['Audience', 'The people a source was made for. They shape what it says and what it leaves out.'],
         ['Reds', 'A nickname for communists, from the color of their flag.']
       ]
@@ -149,7 +149,7 @@ module.exports = {
         {
           heading: 'A tour of the villages',
           blocks: [
-            { p: `Peng Dehuai was born poor in Hunan Province. He had been on the Long March, and he had commanded China's army in Korea. By ${n(1958)} he was minister of defense. That winter, at a meeting of leaders, some people said that China had grown more than ${n(500)} million tons of grain. Peng said that he doubted it. One of the others politely criticized him: "Commander, you seem to have doubts on everything."` },
+            { p: `Peng Dehuai was born poor in Hunan Province. He had been on the Long March, and he had commanded China's army in Korea. By ${n(1958)} he was minister of defense. That winter, at a meeting of leaders, some people said that China had grown more than ${n(500)} million tons of grain. Peng said that he doubted it. One of the others politely criticized him: "Commander, you seem to have doubts on everything ..."` },
             { p: `So he went to look. In his home county he found that the harvest was smaller than the reports said, because so many workers had been sent away that the crops had not been gathered properly. In another county he visited an exhibition that proudly compared the two years. Somebody had switched the numbers. The good harvest of ${n(1957)} was shown as ${n(1958)}, and the poor one of ${n(1958)} was shown as ${n(1957)}. "To make up figures like this," he wrote later, "was something horrifying."` },
             { p: `He sent a telegram to the capital. The state, he said, should buy ${n(45)} million tons that year and not ${n(60)} million. For ${n(1958)} the state took about ${n(52)} million, from a harvest far smaller than it believed. In ${n(1959)} it took about ${n(64)} million.` }
           ]
@@ -157,7 +157,7 @@ module.exports = {
         {
           heading: 'A letter on a mountain',
           blocks: [
-            { p: `In July ${n(1959)} China's leaders met at Lushan, a cool resort in the mountains. The meeting was supposed to correct mistakes. Even Mao had been saying so. In April he had written to officials all over the country: "State exactly how much you have harvested and refrain from making false statements."` },
+            { p: `In July ${n(1959)} China's leaders met at Lushan, a cool resort in the mountains. The meeting was supposed to correct mistakes. Even Mao had been saying so. In April he had written to officials all over the country: "State exactly how much you have harvested and refrain from making false statements ..."` },
             { p: `On ${n(14)} July Peng wrote Mao a private letter. It began with praise, and it blamed nobody by name. He even counted himself among the people who had been carried away. But it said plainly that leaders had believed in a harvest that did not exist. "Though we were poor," he wrote, "we lived as if we were rich."` },
             { p: `Two days later Mao had the letter printed and given to everyone at the meeting. A week after that he attacked it. Peng was called the head of a group working against the Party. He lost his post, and he never got it back.` },
             { note: { kind: 'misconception', label: 'Common mistake to avoid', html: `Do not write that Mao never knew the numbers were false. He warned about false reports in April. The harder question is what officials learned in July, when they saw what happened to the man who had said the same thing about the whole campaign.` } }
@@ -203,7 +203,7 @@ module.exports = {
         {
           heading: 'What the law said',
           blocks: [
-            { p: `The land law of March ${n(1975)} went very far. It opened with reasons. A person's "right, honour, status and standard of living," it said, "is determined by his relation to the land." Then came the orders. All land in the countryside was now "the collective property of the Ethiopian people." Nobody could own it privately. No family could farm more than ten hectares, which is about ${n(25)} acres. Tenants would never pay a landowner again, and most people were not allowed to hire workers.` },
+            { p: `The land law of March ${n(1975)} went very far. It opened with reasons. A person's "right, honour, status and standard of living," it said, "is determined by his relation to the land." Then came the orders. All land in the countryside was now "the collective property of the Ethiopian people." Nobody could own it privately. In the areas where landlords had owned the land, no family could be given more than ten hectares, which is about ${n(25)} acres. Tenants would never pay a landowner again, and most people were not allowed to hire workers.` },
             { p: `The government sent tens of thousands of students out to the villages to help set up farmers' associations, which would share out the plots.` }
           ]
         },
@@ -211,8 +211,8 @@ module.exports = {
           heading: 'South and north',
           blocks: [
             { p: `In the south many farmers were tenants, and some handed over half of what they grew. For them the law was a great day. In much of the north it was not. There, families already had a right to a share of the land that their ancestors had farmed. They had no landlord to be freed from. They heard a government far away say that the land was no longer theirs.` },
-            { p: `Mengistu Haile Mariam became the only leader in February ${n(1977)}, after he had the Derg's chairman and other rivals killed. Thousands of his opponents died too, in a campaign that he called the Red Terror. In the countryside the state made farmers sell it grain at low prices. It was fighting wars against rebels in the north, and it burned crops and closed markets in areas that it did not control.` },
-            { p: `When the rains failed in the early ${n('1980')}s, people there had nothing to fall back on. At least ${n('400,000')} died between ${n(1983)} and ${n(1985)}. The government answered in part by moving some ${n('600,000')} people to the south and west, many of them by force. Investigators later judged that more than half of the deaths in the famine could be traced to what the government did.` },
+            { p: `Mengistu Haile Mariam became the most powerful leader in February ${n(1977)}, after he had the Derg's chairman and other rivals killed. His last big rival was shot that November. Thousands of his opponents died too, in a campaign that he called the Red Terror. In the countryside the state made farmers sell it grain at low prices. It was fighting wars against rebels in the north, and it burned crops and closed markets in areas that it did not control.` },
+            { p: `When the rains failed in the early ${n('1980')}s, people there had nothing to fall back on. At least ${n('400,000')} died between ${n(1983)} and ${n(1985)}. That number does not count the people who died in what came next. Between late ${n(1984)} and early ${n(1988)} the government moved some ${n('600,000')} people to the south and west, many of them by force. It said that this was to help them. Investigators later judged that more than half of the deaths in the famine could be traced to what the government did.` },
             { note: { kind: 'misconception', label: 'Common mistake to avoid', html: `Do not write only that "drought caused the famine." Drought was one cause. So were the wars, the grain that farmers were made to sell, and the closed markets. Rain does not decide who may buy food.` } }
           ]
         }
@@ -243,7 +243,7 @@ module.exports = {
           heading: 'Six days',
           blocks: [
             { p: `Kerala is a green, crowded strip of land on India's southwest coast. It became a state in ${n(1956)}. In its first election, in ${n(1957)}, voters chose the Communist Party of India to form the government. It was one of the first times anywhere that communists had come to power by winning an election. The new leader, E. M. S. Namboodiripad, came from a family of landowners.` },
-            { p: `His government was sworn in on ${n(5)} April. Six days later it made an order that landlords could no longer throw tenants off the land. The bigger law took longer. It let tenants buy the fields they worked at a fair price, set a limit on how much land one family could hold, and left out some kinds of land, such as big tea and rubber estates.` }
+            { p: `His government was sworn in on ${n(5)} April. Six days later it made an order that landlords could no longer throw tenants off the land. The bigger law took longer. It let tenants buy the fields they rented at a fair price, set a limit on how much land one family could hold, and left out some kinds of land, such as big tea and rubber estates.` }
           ]
         },
         {
@@ -256,8 +256,8 @@ module.exports = {
         {
           heading: 'A long way to a small plot',
           blocks: [
-            { p: `The question came back. Later governments passed weaker laws, and a court threw one of them out. Landowners used the delay to sell or divide their land. In ${n(1967)} a group of parties led by communists won again, and a stronger law was passed. It took full effect on ${n(1)} January ${n(1970)}. In time about ${n('1.3')} million tenants became owners of the land they farmed.` },
-            { p: `Who was left out? Farm workers. Many came from the castes that had always been treated worst. They had never rented a field, so there was no field for them to claim. About ${n('300,000')} families did win the small plot around their hut, about a tenth of an acre. It was not a farm. But nobody could threaten to throw them out of their home for asking for better pay.` },
+            { p: `The question came back. Later governments passed weaker laws, and a court threw one of them out. Landowners used the delay to sell or divide their land. In ${n(1967)} a group of parties led by communists won again, and a stronger law was passed. It took full effect on ${n(1)} January ${n(1970)}. In time about ${n('1.3')} million tenants became owners of land they had rented. But not every tenant was poor, and not every tenant worked in the field. Some had hired laborers to do it, and a small group of larger tenants received much of the land.` },
+            { p: `Who was left out? Farm workers. Many came from the castes that had always been treated worst. They had never rented a field, so there was no field for them to claim. About ${n('300,000')} families did win the small plot around their hut, up to a tenth of an acre, and less in the towns. It was not a farm. But nobody could threaten to throw them out of their home for asking for better pay.` },
             { note: { kind: 'misconception', label: 'Common mistake to avoid', html: `Do not write that "India became communist." Kerala is one state. The national government was not communist, and in ${n(1959)} it was the one that sent Kerala's communists home.` } }
           ]
         }
@@ -295,9 +295,9 @@ module.exports = {
         {
           heading: 'A king who sold villages',
           blocks: [
-            { p: `In Iran a landowner's wealth was counted in villages. Families who farmed there gave up a large part of each harvest. In January ${n(1962)} a new law let a big landowner keep only one village. The government bought the rest and sold them to the people who already farmed them, who would pay a little every year.` },
+            { p: `In Iran a landowner's wealth was counted in villages. Families who farmed there gave up a large part of each harvest. A land law of ${n(1960)} had done little. In January ${n(1962)} a much stronger one said that, in most cases, a big landowner could keep only one village. The government bought the rest and sold them to the people who already farmed them, who would pay a little every year.` },
             { p: `The shah, Mohammad Reza Pahlavi, made the plan his own. In January ${n(1963)} he put it to a national vote, with five other reforms, the right of women to vote among them. He called it the <b>White Revolution</b>. The name was a message: a revolution without blood, made by a king so that there would never be a red one. He also hoped that thankful farmers would take the place of powerful landowners, who had often stood in his way.` },
-            { p: `Close to two million families of tenants and sharecroppers became owners. But about four in ten of the new farms were smaller than two hectares, too small to live on. And more than a third of village families got nothing at all, mostly because they had never held the right to farm a plot. Over the next years many of them moved to the edges of the cities to look for work. A religious leader, Ruhollah Khomeini, spoke out against the shah's program and his rule. In June ${n(1963)} he was arrested, and crowds filled the streets. Sixteen years later he would lead a different revolution.` },
+            { p: `Close to two million families of tenants and sharecroppers gained land. But about four in ten of the new farms were smaller than two hectares, too small to live on. And more than a third of village families got nothing at all, mostly because they had never held the right to farm a plot. Over the next years many of them moved to the edges of the cities to look for work. A religious leader, Ruhollah Khomeini, spoke out against the shah's program and his rule. In June ${n(1963)} he was arrested, and crowds filled the streets. Sixteen years later he would lead a different revolution.` },
             { note: { kind: 'misconception', label: 'Common mistake to avoid', html: `Do not write that sharing out land always means communism. The course says that these movements were "sometimes advocating communism or socialism." Iran and Guatemala are why the word "sometimes" is there.` } }
           ]
         }

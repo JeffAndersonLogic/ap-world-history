@@ -139,16 +139,16 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "1912",
-            "text": "The last emperor loses his throne. **Warlords** fight over the pieces."
+            "text": "The last emperor loses his throne. After 1916 **warlords** fight over the pieces."
           },
           {
             "label": "Two parties",
-            "text": "**Nationalists**, led by Chiang Kai-shek. **Communists**, founded in 1921. At first they work together."
+            "text": "**Nationalists**, led by Sun Yat-sen. **Communists**, founded in 1921. From 1924 they work together."
           },
           {
             "label": "1927",
             "key": true,
-            "text": "Chiang turns on the Communists. Thousands are killed."
+            "text": "Sun has died. **Chiang Kai-shek** leads the Nationalists and turns on the Communists. Thousands are killed."
           },
           {
             "label": "1934",
@@ -158,7 +158,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "visual": {
           "url": "../assets/images/commons/long-march-ca4391.jpg",
           "alt": "A black-and-white photograph of a huge crowd sitting on the ground in front of village walls, listening to a speaker who stands at a small table",
-          "credit": "Survivors of the Long March listen to a Communist leader · Photographer not recorded · Public domain",
+          "credit": "Survivors of the Long March listen to a Communist leader · Photographer not recorded · Public domain in China",
           "position": "50% 45%"
         }
       }
@@ -176,7 +176,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "work": "Report on the peasant movement in Hunan",
           "year": "March 1927"
         },
-        "notice": "**Peasants** are poor farmers. Many communists expected **factory workers** to make the revolution. Whom does Mao see?"
+        "notice": "**Peasants** farm the land. Mao split them into rich, middle and poor. Many communists expected **factory workers** to make the revolution. Whom does Mao see?"
       }
     },
     {
@@ -187,7 +187,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kc": "KC-6.2.I.i",
       "template": {
         "originLabel": "Japan attacks",
-        "origin": "It takes Manchuria in 1931. In 1937 it sets out to take the rest of China.",
+        "origin": "It takes Manchuria in 1931. In 1937 fighting grows into a full invasion of China.",
         "branches": [
           {
             "label": "The Nationalists",
@@ -254,7 +254,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "visual": {
           "url": "../assets/images/commons/mao-proclaiming-establishment-of-prc-ef8422.jpg",
           "alt": "A color photograph of Mao Zedong in a dark jacket reading from a paper into a microphone, with another man behind him",
-          "credit": "Beijing, 1 October 1949 · Official picture, retouched by China’s news agency · Public domain",
+          "credit": "Beijing, 1 October 1949 · Retouched picture, given out by China’s official news agency · Public domain in China",
           "position": "50% 22%"
         }
       }
@@ -338,7 +338,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "visual": {
               "url": "../assets/images/commons/backyard-furnace4-caf300.jpg",
               "alt": "A black-and-white photograph of a valley of farm fields filled with dozens of small, round furnaces, with people working among them",
-              "credit": "China, 1958 · Photographer not recorded · Public domain",
+              "credit": "China, 1958 · Photographer not recorded · Public domain in China",
               "position": "50% 72%"
             }
           },
@@ -351,7 +351,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "visual": {
               "url": "../assets/images/commons/people-s-commune-canteen-506cae.jpg",
               "alt": "A black-and-white photograph of people in caps eating around a crowded table under two lines of large Chinese writing on the wall",
-              "credit": "A commune kitchen, 1958 · Photographer not recorded · Public domain",
+              "credit": "A commune kitchen, 1958 · Photographer not recorded · Public domain in China",
               "position": "50% 78%"
             }
           },
@@ -359,12 +359,12 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "label": "Break records",
             "note": "on paper",
             "items": [
-              "Every farm must report **more** than the last one."
+              "Local officials are pushed to report **record harvests**."
             ],
             "visual": {
               "url": "../assets/images/commons/people-s-daily-13-aug-1958-b450d2.jpg",
               "alt": "The front page of a Chinese newspaper with one large headline printed in red",
-              "credit": "People's Daily, 13 August 1958 · Public domain",
+              "credit": "People's Daily, 13 August 1958 · Public domain in China",
               "position": "35% 42%"
             }
           }
@@ -422,8 +422,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "unit": "Grain, in millions of tons",
         "key": {
           "claimed": "Expected",
-          "grown": "Really grown",
-          "taken": "Taken by the state"
+          "grown": "Whole bar: all the grain grown",
+          "taken": "Striped part: taken by the state"
         },
         "years": [
           {
@@ -454,7 +454,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "taken": 37
           }
         ],
-        "note": "Look at **1957** and **1959**. Which bar shrank? Which one grew?",
+        "note": "Compare **1957** and **1959**. What happened to the whole harvest? What happened to the part the state took?",
         "source": "Li and Yang, Journal of Political Economy, 2005. Grown and taken: official figures as later corrected."
       }
     },
@@ -477,7 +477,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
     {
       "kind": "cine-lower",
       "eyebrow": "V · The Number Goes Up · 1959 to 1961",
-      "title": "Between 16.5 and 45 million people died.",
+      "title": "Estimates of the dead: 16.5 to 45 million.",
       "kc": "KC-6.3.I.A.ii",
       "template": {
         "beats": [
@@ -498,7 +498,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "visual": {
           "url": "../assets/images/commons/xinyang-working-at-night-84defd.jpg",
           "alt": "A black-and-white photograph of a dark field at night: two crowds of people work with tools in the light of lamps and flares, with flags standing among them",
-          "credit": "Xinyang, Henan Province, 1959: commune members work the fields at night · Photographer not recorded · Public domain",
+          "credit": "Xinyang, Henan Province, 1959: commune members work the fields at night · Photographer not recorded · Public domain in China",
           "position": "50% 50%"
         }
       }
@@ -521,7 +521,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "visual": {
               "url": "../assets/images/commons/denunciation-session-north-vietnam-5f325a.jpg",
               "alt": "A black-and-white photograph of an outdoor meeting under trees: officials sit at a covered table beneath banners in Vietnamese, and people stand in front of them",
-              "credit": "A land reform meeting, northern Vietnam, about 1954 · Public domain",
+              "credit": "A land reform meeting, northern Vietnam, about 1954 · Public domain in Vietnam",
               "position": "50% 40%"
             }
           },
@@ -532,7 +532,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "mark": "Soldiers who became communists",
             "problem": "Landlords, rent, and a **famine** the emperor's government hid.",
             "decided": "**Soldiers** remove the emperor. A 1975 law makes all farmland the property of the people.",
-            "result": "Tenants stop paying rent. Then the state takes cheap grain and moves people by force. Drought and war come: at least **400,000** die.",
+            "result": "Tenants stop paying rent. Then come civil war, grain taken cheaply, and drought: at least **400,000** die. In the famine, the state moves people by force.",
             "visual": {
               "url": "../assets/images/commons/ethiopian-soldiers-at-a-pro-government-rally-6b28bd.jpg",
               "alt": "A photograph, tinted green, of people in uniform shirts and caps at a rally; they hold up spades, and a man in front raises a sickle",
@@ -596,7 +596,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "communist": false,
             "mark": "Not communists: an elected president",
             "problem": "Huge estates with **unused land**, and farmers with none. One big owner is an American company, **United Fruit**.",
-            "decided": "**President Jacobo Árbenz** signs a law: unused land is taken, owners are paid with bonds, and farmers get plots.",
+            "decided": "**President Jacobo Árbenz** signs a law: mainly unused land is taken, owners are paid with bonds, and farmers get plots.",
             "result": "About **100,000 families** gain land. In 1954 rebels backed by the CIA overthrow Árbenz, and most of the land is **taken back**.",
             "visual": {
               "url": "../assets/images/commons/reforma-agraria-1952-f59eda.jpg",
@@ -628,7 +628,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "item": "Kerala, 1970",
             "result": "kept",
             "resultText": "Fits, for tenants",
-            "text": "About 1.3 million got the land they farmed."
+            "text": "About 1.3 million got the land they rented."
           },
           {
             "item": "China, 1950",
@@ -683,7 +683,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "label": "Good evidence for",
           "items": [
             "What the government **wanted people to believe**",
-            "The pressure to report a record in **1958**"
+            "Which harvests the government **celebrated** in 1958"
           ]
         },
         "poor": {
@@ -812,7 +812,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "visual": {
           "url": "../assets/images/commons/cai-cach-ruong-at-thang-loi-nong-dan-vui-suong-ot-van-tu-cu-479626.jpg",
           "alt": "An old photograph of a smiling crowd around a fire of burning papers; a person in a cone-shaped straw hat bends over it",
-          "credit": "Farmers burn old land papers, northern Vietnam, 1950s · Photographer not recorded · Public domain",
+          "credit": "Farmers burn old land papers, northern Vietnam · Date and photographer not recorded · Public domain in Vietnam",
           "position": "50% 55%"
         }
       }

@@ -818,7 +818,7 @@ module.exports = {
         ],
         "callout": {
           "label": "AP Thinking, Sourcing &amp; Situation",
-          "raw": "<p><strong>A false source can still teach you something.</strong> Before you throw a source away, ask who made it, for whom, and why. A page that is wrong about rice may still be a good clue to what a government wanted people to believe.</p>"
+          "raw": "<p><strong>A false source can still teach you something.</strong> Before you throw a source away, ask who made it, for whom, and why. What might a page that is wrong about rice still help you find out?</p>"
         }
       },
       {
@@ -832,11 +832,11 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "China had no strong government to fix this. The last emperor lost his throne in 1912, and generals called warlords fought over the pieces. Two parties wanted to put the country back together. The <span class=\"kt\">Nationalists</span>, led by Chiang Kai-shek (say it \"jee-ahng kye-shek\"), wanted one strong government. The Communists, whose party was founded in 1921, wanted a revolution. In this course, <span class=\"kt\">communism</span> means a system in which the state, in the name of the workers and farmers, takes over land and factories. For a few years the two parties worked together. Then, in 1927, Chiang turned on the Communists, and thousands were killed."
+            "html": "China had no strong government to fix this. The last emperor lost his throne in 1912. The new republic was weak. After its president died in 1916, generals called warlords fought over the pieces. Two parties wanted to put the country back together. The <span class=\"kt\">Nationalists</span>, led by Sun Yat-sen, wanted one strong government. The Communists, whose party was founded in 1921, wanted a revolution. In this course, <span class=\"kt\">communism</span> means a system in which the state, in the name of the workers and farmers, takes over land and factories. From 1924 the two parties worked together. Sun died in 1925, and a general named Chiang Kai-shek (say it \"jee-ahng kye-shek\") became the strongest Nationalist leader. In 1927 Chiang turned on the Communists, and thousands were killed."
           },
           {
             "type": "p",
-            "html": "The Communists who survived in the countryside needed new friends. One of them, <span class=\"kt\">Mao Zedong</span> (\"mow dzuh-dong\"), had just written a report about angry farmers. Soon, he said, \"several hundred million peasants will rise like a mighty storm.\" Many communists expected factory workers to make the revolution. Mao looked at China and saw farmers. The Communists offered them something simple: land."
+            "html": "The Communists who survived in the countryside needed new friends. One of them, <span class=\"kt\">Mao Zedong</span> (\"mow dzuh-dong\"), had just written a report about angry farmers. Soon, he said, \"several hundred million peasants will rise like a mighty storm ...\" Many communists expected factory workers to make the revolution. Mao looked at China and saw farmers. The Communists offered them something simple: land."
           },
           {
             "type": "p",
@@ -855,7 +855,7 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "In 1931 Japan took Manchuria, in northeast China. In 1937 it set out to take the rest. The Nationalists were the government, so their armies fought most of the big battles and took most of the losses. They lost the largest cities and moved the capital far inland."
+            "html": "In 1931 Japan took Manchuria, in northeast China. In 1937 fighting near Beijing grew into a full invasion of China. The Nationalists were the government, so their armies fought most of the big battles and took most of the losses. They lost the largest cities and moved the capital far inland."
           },
           {
             "type": "p",
@@ -894,7 +894,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "<strong>Then it belonged to everyone, which meant that officials decided.</strong> In 1955 and 1956 families were pushed to put their land into large farms that they worked together. By the end of 1956, fewer than four farm families in a hundred still farmed on their own. In 1958 the farms were joined into about 26,500 <span class=\"kt\">people's communes</span>, each with thousands of families. Officials told people what to plant and when. Many people ate in shared kitchens."
+            "html": "<strong>Then it belonged to the commune, and officials decided.</strong> In 1955 and 1956 families were pushed to put their land into large farms that they worked together. By the end of 1956, fewer than four farm families in a hundred still farmed on their own. In 1958 the farms were joined into about 26,500 <span class=\"kt\">people's communes</span>, each with thousands of families. Officials told people what to plant and when. Many people ate in shared kitchens."
           },
           {
             "type": "p",
@@ -917,7 +917,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "And everyone was expected to report record crops. Officials who gave a true, low number were called backward. One party leader told how it worked. When the first figures came in, the people above said they were \"not final.\" So higher figures were sent. \"Not final,\" they said again. After a few rounds, everybody understood what was wanted."
+            "html": "And local officials were pushed to report record crops. Those who gave a true, low number were called backward. One party leader told how it worked. When the first figures came in, the people above said they were \"not final.\" So higher figures were sent. \"Not final,\" they said again. After a few rounds, the officials below understood what was wanted."
           },
           {
             "type": "p",
@@ -925,11 +925,11 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "Some people tried to say so. In July 1959 the defense minister, Peng Dehuai (\"pung duh-hwhy\"), wrote Mao a careful letter. \"The exaggeration trend has become so common,\" he said, that \"reports of unbelievable miracles have appeared in newspapers.\" Mao had the letter copied for the other leaders, and then he attacked it. Peng lost his post. Across the country, officials learned to stay quiet."
+            "html": "Some people tried to say so. In July 1959 the defense minister, Peng Dehuai (\"pung duh-hwhy\"), wrote Mao a careful letter. \"The exaggeration trend has become so common,\" he said, that \"reports of unbelievable miracles have appeared in newspapers ...\" Mao had the letter copied for the other leaders, and then he attacked it. Peng lost his post. Across the country, officials learned to stay quiet."
           },
           {
             "type": "p",
-            "html": "The famine lasted from 1959 to 1961. Historians estimate that between 16.5 and 45 million people died, most of them in the countryside, where the food was grown. Bad weather played a part. But the main causes were decisions: where people were sent to work, how much grain was taken, and what happened to people who told the truth. By 1961 the government was backing down. It bought grain from abroad and took less from farmers."
+            "html": "The famine lasted from 1959 to 1961. Historians' estimates of the dead run from 16.5 million to 45 million. The records are poor, and historians do not all count the same years or the same deaths. The highest figure covers 1958 to 1962, and it includes people who were beaten or worked to death. Most of the dead were in the countryside, where the food was grown. Bad weather played a part. But the main causes were decisions: where people were sent to work, how much grain was taken, and what happened to people who told the truth. By 1961 the government was backing down. It bought grain from abroad and took less from farmers."
           }
         ],
         "callout": {
@@ -952,11 +952,11 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "<strong>Ethiopia.</strong> In 1973 a famine killed tens of thousands, and the emperor's government tried to keep it quiet. In 1974 soldiers threw him out. In 1975 their new law made all farmland \"the collective property of the Ethiopian people.\" Tenants stopped paying landlords. A family could farm a plot, but not own or sell it. Mengistu Haile Mariam, a soldier who took up communist ideas, ruled alone from 1977. His government made farmers sell it grain at low prices, and it moved hundreds of thousands of people by force. When drought came in the middle of a civil war, at least 400,000 people died, from 1983 to 1985."
+            "html": "<strong>Ethiopia.</strong> In 1973 a famine killed tens of thousands, and the emperor's government tried to keep it quiet. In 1974 soldiers threw him out. In 1975 their new law made all farmland \"the collective property of the Ethiopian people.\" Tenants stopped paying landlords. A family could farm a plot, but not own or sell it. Mengistu Haile Mariam, a soldier who took up communist ideas, led the government from 1977. It was fighting a civil war in the north, and it made farmers sell it grain at low prices. Then drought came. At least 400,000 people died, from 1983 to 1985. During the famine the government also began to move hundreds of thousands of people far from their homes, many of them by force."
           },
           {
             "type": "p",
-            "html": "<strong>Kerala, in India.</strong> In 1957 voters elected a communist government for their state. It stopped landlords from throwing tenants out, and it wrote a law to help tenants own the land they farmed. Landowners and others protested, and in 1959 India's national government removed it from office. But the idea did not go away. In 1967 a group of parties led by communists won the state again. A stronger law followed, and it took full effect in 1970. About 1.3 million tenants gained the land they farmed. Many farm workers, who had never rented land, got only the small plot under their hut."
+            "html": "<strong>Kerala, in India.</strong> In 1957 voters elected a communist government for their state. It stopped landlords from throwing tenants out, and it wrote a law to help tenants own the land they rented. Landowners and others protested, and in 1959 India's national government removed it from office. But the idea did not go away. In 1967 a group of parties led by communists won the state again. A stronger law followed, and it took full effect in 1970. About 1.3 million tenants became owners of land they had rented. Some of them had not worked it themselves. They had hired laborers. Many of those laborers, who had never rented land, got only the small plot under their hut."
           },
           {
             "type": "p",
@@ -964,7 +964,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "<strong>Guatemala.</strong> In 1952 the elected president, Jacobo Árbenz, signed a law that took unused land from big estates, paid the owners with bonds (a promise to pay later), and gave it to about 100,000 families. One big landowner was an American company, United Fruit. In 1954 rebels backed by the CIA, the American spy agency, overthrew him, and most of the land was taken back."
+            "html": "<strong>Guatemala.</strong> In 1952 the elected president, Jacobo Árbenz, signed a law to share out land, mainly unused land on big estates. The owners were paid with bonds, a promise to pay later. By 1954 about 100,000 families had received plots. One big landowner was an American company, United Fruit. That June rebels backed by the CIA, the American spy agency, overthrew him, and most of the land was taken back."
           }
         ],
         "callout": {
@@ -991,7 +991,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "And the field in Macheng? That page tells you almost nothing about how much rice grew. It tells you a great deal about what China's government wanted people to believe."
+            "html": "And the field in Macheng? Think about that page again, now that you know what was happening around it. What is it good evidence for? What would you never use it to prove? You will settle that in class."
           },
           {
             "type": "p",

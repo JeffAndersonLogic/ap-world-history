@@ -57,7 +57,7 @@
 
   lesson.classPresentation = {
     title: 'Class Slides: Who Gets the Land?',
-    desc: 'In 1958 a Chinese magazine told the world about a rice harvest that could not be real. Follow one field from a landlord to a family to the state, find out who needed the false number, and see five other places ask who should have the land.',
+    desc: 'In 1958 a Chinese magazine told the world about a rice harvest that could not be real. Follow one field from a landlord to a family to a commune, find out how false numbers could help to cause a famine, and see five other places ask who should have the land.',
     url: 'presentation-topic-8-4-student.html'
   };
 
@@ -104,10 +104,10 @@
     intro: 'Every source is good evidence for some things and weak evidence for others. In class you tried this with a page from a Chinese magazine. Now try it with a young man on a train.',
     steps: [
       { label: 'The situation', text: 'China, 1936. The Nationalist government is hunting the Communists, whom many people call "the Reds." Newspapers may not say anything good about them. Edgar Snow, an American reporter, is on a train, on his way to visit the Communists in secret. He talks with a young man who has been away from his home province for seven years. An old man sits nearby.' },
-      { label: 'The source', text: '"The rich men fear them, and the landlords, and the officials and tax-collectors, yes. But the peasants do not fear them. Sometimes they welcome them." Snow writes that the young man "glanced apprehensively at the old man, who sat listening intently, and yet seeming not to listen." Then the young man went on: "the peasants are too ignorant to understand that the Reds only want to use them. They think the Reds really mean what they say."' },
-      { label: 'Word help', text: '"Peasants" are poor farmers. "Apprehensively" means in a worried way. "Intently" means with great attention. "Ignorant" means without knowledge.' },
+      { label: 'The source', text: 'Snow asks if people fear the Reds. "Well, that depends," the young man says. "The rich men fear them, and the landlords, and the officials and tax-collectors, yes. But the peasants do not fear them. Sometimes they welcome them." Snow writes that the young man "glanced apprehensively at the old man, who sat listening intently, and yet seeming not to listen." Then the young man went on: "the peasants are too ignorant to understand that the Reds only want to use them. They think the Reds really mean what they say."' },
+      { label: 'Word help', text: '"Peasants" are farmers in the countryside. Some were poorer than others. "Apprehensively" means in a worried way. "Intently" means with great attention. "Ignorant" means without knowledge.' },
       { label: 'Point of view and audience', text: 'Who is speaking, and to whom? Who else can hear? Look at what the young man says before he glances at the old man, and after.' },
-      { label: 'Limits', text: 'How does he know? He has been away for seven years. He says that his father wrote to him: in one area the Reds had ended very high interest on loans and shared out land. Did the letter say how the farmers felt? And who wrote the conversation down, in a book for readers in Britain and America?' }
+      { label: 'Limits', text: 'How does he know? He has been away for seven years. He says that his father wrote to him: in one area the Reds had ended very high interest on loans and shared out land. Does Snow\'s account of the letter tell us how the farmers felt? And who wrote the conversation down, in a book for readers in Britain and America?' }
     ],
     prompt: 'In three or four sentences, say one thing this source is good evidence for, and one thing it cannot prove. For each, give a reason that comes from the speaker, the listeners or the situation. Finish with: "To be sure, I would also want to see ..."'
   };
@@ -155,7 +155,7 @@
       alt: "The front page of a Chinese newspaper. The largest headline is one line of red characters in the middle of the page. There are black headlines above and below it, columns of small print, and a small photograph of people on the right.",
       url: "../assets/images/commons/people-s-daily-13-aug-1958-b450d2.jpg",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:People%27s_daily_13_Aug_1958_.jpg",
-      caption: "People's Daily, the newspaper of the Communist Party of China. The red headline says that early rice gave more than 36,900 jin from one mu. The black line above it calls this, in Macheng County, the best field under heaven. A jin is about a pound. A mu is about a sixth of an acre. Public domain.",
+      caption: "People's Daily, the newspaper of the Communist Party of China. The red headline says that early rice gave more than 36,900 jin from one mu. The black line above it calls this, in Macheng County, the best field under heaven. A jin is about a pound. A mu is about a sixth of an acre. Public domain in China.",
       prompt: "NOTICE the size and the color of the number, and where it is on the page. Everything else is in black. INFER whom the newspaper wanted to impress, inside China. What is this page good evidence for? What would you never use it to prove?"
     },
     {
@@ -164,7 +164,7 @@
       alt: "A black-and-white photograph of about ten people in caps and work clothes eating around one table. The table is crowded with bowls of food and piles of buns. Two lines of large Chinese characters are on the wall above them.",
       url: "../assets/images/commons/people-s-commune-canteen-506cae.jpg",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:People%27s_commune_canteen.jpg",
-      caption: "The writing on the wall says that eating costs nothing, and tells people to work hard to produce. The photographer is not recorded. Public domain.",
+      caption: "The writing on the wall says that eating costs nothing, and tells people to work hard to produce. The photographer is not recorded. Public domain in China.",
       prompt: "NOTICE how much food is on the table and what the wall says. INFER what a farmer in another village might feel on seeing this picture. The photograph is from 1958. Use what you know from the lesson: what does it not tell you about 1959 and 1960?"
     },
     {
@@ -182,7 +182,7 @@
       alt: "A black-and-white photograph of an outdoor meeting under trees. Officials sit behind a table covered with a banner. Above them are a portrait and more banners in Vietnamese. Two people stand in front of the table. One has their back to the camera. The other, who looks young, faces that person and stands in a shallow hole in the ground. A crowd watches from the sides.",
       url: "../assets/images/commons/denunciation-session-north-vietnam-5f325a.jpg",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:Denunciation_session,_North_Vietnam.jpg",
-      caption: "At meetings like this one, farmers accused landlords in public. The top banner says \"Long live the Vietnam Workers' Party,\" the name of the communist party then. The line under the portrait says \"Long live President Ho,\" meaning Ho Chi Minh. The photographer is not recorded. Public domain.",
+      caption: "At meetings like this one, farmers accused landlords in public. The top banner says \"Long live the Vietnam Workers' Party,\" the name of the communist party then. The line under the portrait says \"Long live President Ho,\" meaning Ho Chi Minh. The photographer is not recorded. Public domain in Vietnam.",
       prompt: "NOTICE where the officials are, where the two people are standing, and what hangs above everyone. INFER why the party held the meeting outdoors, in front of the village, instead of deciding in an office. What can the picture not tell you about the two people in front of the table?"
     },
     {
@@ -202,7 +202,7 @@
         "Ethiopia, 1975: \"... all rural lands shall be the collective property of the Ethiopian people. No person or business organization or any other organization shall hold rural land in private ownership.\""
       ],
       caption: "From Article 1 of Decree 900 (translated from Spanish) and Article 3 of Proclamation No. 31. \"Feudal\" here means an old system in which a few lords own the land and other people must work it. \"Capitalist\" means run by private owners for profit. \"Industrialization\" means building up factories. \"Collective\" means belonging to everyone together. \"Rural\" means in the countryside.",
-      prompt: "NOTICE who will own the land under each law. Which word in the first law would surprise somebody who thinks that every land reform was communist? INFER what each government thought was wrong with the old system. What can a law not tell you about what happened next in the villages?",
+      prompt: "NOTICE the goal that Guatemala's law names, and who will own the land under Ethiopia's law. Which word in the first law would surprise somebody who thinks that every land reform was communist? INFER what each government thought was wrong with the old system. What can a law not tell you about what happened next in the villages?",
       alt: "Two quotations. Guatemala, 1952: the law “intends to eliminate the feudal property structure in the countryside” and to develop “capitalist methods of production in agriculture and to prepare the way for the industrialization of Guatemala.” Ethiopia, 1975: “... all rural lands shall be the collective property of the Ethiopian people. No person or business organization or any other organization shall hold rural land in private ownership.”"
     }
   ];

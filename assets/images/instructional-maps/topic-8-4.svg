@@ -85,7 +85,7 @@
     <line class="leader" x1="1138.7" y1="445.0" x2="1120.0" y2="497.8"/>
     
     <text class="place halo" x="1120.0" y="513.8" text-anchor="end">Kerala, India</text>
-    <text class="placenote halo" x="1120.0" y="535.8" text-anchor="end">elected 1957, law 1970</text>
+    <text class="placenote halo" x="1120.0" y="535.8" text-anchor="end">elected 1957, reform 1970</text>
     <circle class="city" cx="1028.4" cy="301.7" r="10"/>
     <text class="place halo" x="1008.4" y="297.7" text-anchor="end">Iran</text>
     <text class="placenote halo" x="1008.4" y="319.7" text-anchor="end">from 1962</text>

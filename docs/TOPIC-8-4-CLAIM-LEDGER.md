@@ -26,15 +26,15 @@ NARROWED, REMOVED or NEEDS JEFF.
 | 18 | Harvest and state take, in million tons: 1957, 195 and 46; 1958, 200 and 52; 1959, 170 and 64; 1960, 143 and 47 | All | Li and Yang (2005), table 1, from China's Ministry of Agriculture (1989). Other series give slightly different state figures | VERIFIED |
 | 19 | Grain exports rose as the harvest fell | All | Li and Yang (2005), p. 847: from an average of 2.11 million tons (1953 to 1957) to 3.95 million in 1959 | VERIFIED |
 | 20 | Peng Dehuai's letter to Mao, 14 July 1959, as quoted; Peng lost his post | All | *Memoirs of a Chinese Marshal*, appendix, pp. 510 to 520 | VERIFIED |
-| 21 | Famine deaths, 1959 to 1961: 16.5 to 45 million, mostly rural | All | Meng, Qian and Yared (2015), p. 1 | VERIFIED |
+| 21 | Famine deaths, 1959 to 1961: 16.5 to 45 million, mostly rural | All | Meng, Qian and Yared (2015), p. 1. After the outside review the pages say why the estimates differ: the 45 million is Dikötter's, for 1958 to 1962, violence and overwork included | NARROWED |
 | 22 | Weather played a part, and decisions mattered more | All | Li and Yang (2005): weather about 13 percent of the fall in output, policies 61 percent | VERIFIED |
 | 23 | Vietnam: land reform from 1953 to 1956; thousands executed; mistakes admitted in 1956 | All | *Journal of Southeast Asian Studies* article on the recapitulation reports; Moise's estimates run from 3,000 to 15,000. Estimates conflict widely, so pages say "thousands" | NARROWED |
 | 24 | Vietnam: by 1960 most farm families in the north were in cooperatives | All | CIA memorandum, 1970: the government claimed 86 percent | VERIFIED |
-| 25 | Ethiopia: Proclamation 31 of 1975: rural land is "the collective property of the Ethiopian people"; up to 10 hectares for a family; tenants freed from landlords | All | The proclamation, FAOLEX eth3096 | VERIFIED |
-| 26 | Ethiopia: emperor removed in 1974; Mengistu sole ruler from February 1977 | All | Standard chronology | VERIFIED |
+| 25 | Ethiopia: Proclamation 31 of 1975: rural land is "the collective property of the Ethiopian people"; up to 10 hectares for a family; tenants freed from landlords | All | The proclamation, FAOLEX eth3096. Ten hectares is stated only for areas with private landlords (Article 4) | NARROWED |
+| 26 | Ethiopia: emperor removed in 1974; Mengistu sole ruler from February 1977 | All | Standard chronology. Now "most powerful leader" from February 1977; Atnafu Abate was executed that November | NARROWED |
 | 27 | Ethiopia: at least 400,000 deaths in the famine of 1983 to 1985; war, forced sales of grain and forced moves were among the causes | All | Human Rights Watch / Africa Watch, *Evil Days* (1991), introduction: "a minimum of 400,000 people" | VERIFIED |
 | 28 | Ethiopia: the 1973 famine killed tens of thousands | All | *Evil Days*: "at least 40,000 in Wollo and 55,000 in the Ogaden", 1973 to 1975 | VERIFIED |
-| 29 | Kerala: communist government elected in 1957, removed in July 1959; law in force 1 January 1970; about 1.3 million tenants gained ownership; about 300,000 hut dwellers got a tenth of an acre | All | Thesis chapter on tenure history in Kerala, citing Herring (1983) and Oommen (1994) | VERIFIED |
+| 29 | Kerala: communist government elected in 1957, removed in July 1959; law in force 1 January 1970; about 1.3 million tenants gained ownership; about 300,000 hut dwellers got a tenth of an acre | All | Thesis chapter on tenure history in Kerala, citing Herring (1983) and Oommen (1994). Now "land they had rented", some with hired laborers (CDS Working Paper 378); hut plots "up to" a tenth of an acre | NARROWED |
 | 30 | Iran: about 1.8 to 1.9 million tenants gained land; more than a third of village families, mostly those who had no tenancy, got none; many plots were very small | All | Ajami, "Land Reform and Agrarian Transformation in Iran, 1962-78", *Iran Namag* | VERIFIED |
 | 31 | Guatemala: Decree 900, June 1952: mainly unused land on large estates (Article 9 adds rented land and state farms), paid for with bonds; about 100,000 families; undone after 1954 | All | US Office of the Historian, *FRUS* Guatemala volume introduction; Wikipedia, "Decree 900", citing Gleijeses and Handy | VERIFIED |
 | 32 | The Long March: about 86,000 left with the main army in October 1934 and about 8,000 arrived | Deck notes | Standard figures; the student pages say only that most did not arrive | VERIFIED |
@@ -51,11 +51,13 @@ NARROWED, REMOVED or NEEDS JEFF.
 | 43 | Some farmers killed their oxen rather than give them to the shared farm | Deep reading | Chen and Lan, "There Will Be Killing" (*American Economic Journal: Applied Economics*, 2017): 12 to 15 percent of draft animals | VERIFIED |
 | 44 | Kerala: ministry of 5 April 1957, order against evictions 11 April, bill passed 10 June 1959, protests, jailings and police firing, dismissal 31 July 1959, a later act struck down in court, a CPI(M)-led government in 1967 | Deep reading | The thesis in row 29; Wikipedia, "Liberation Struggle (Kerala)" and "Angamaly police firing" | VERIFIED |
 | 45 | Kerala's was one of the first communist governments to be elected; no page says "the first" | Deck notes, deep reading | San Marino elected one in 1945, so "the first" is false | NARROWED |
-| 46 | Ethiopia: socialism announced by the end of 1974; students sent to the countryside; the south's tenants gained and northern farmers had shared rights already; Mengistu alone from February 1977; about 600,000 people moved; more than half of the famine deaths put down to government acts | Deep reading, deck notes | Proclamation 31 of 1975; Human Rights Watch, *Evil Days* (1991); timeline of the Ethiopian Revolution (20 December 1974) | VERIFIED |
+| 46 | Ethiopia: socialism announced by the end of 1974; students sent to the countryside; the south's tenants gained and northern farmers had shared rights already; Mengistu alone from February 1977; about 600,000 people moved; more than half of the famine deaths put down to government acts | Deep reading, deck notes | Proclamation 31 of 1975; Human Rights Watch, *Evil Days* (1991); timeline of the Ethiopian Revolution (20 December 1974). Forced moves are now dated from November 1984, during the famine, and Mengistu is "most powerful" | NARROWED |
 | 47 | Guatemala: about 2 percent of the people controlled more than 70 percent of the farmland; bonds at the owners' own tax value; Árbenz lost land; Árbenz joined the communist party only in 1957 | Deep reading, deck notes | *FRUS* Guatemala introduction: "A mere 2 percent of the population controlled more than 72 percent"; Wikipedia, "Decree 900", citing Gleijeses | VERIFIED |
-| 48 | Iran: law of January 1962 (one village each), vote of January 1963 with five other reforms, about four in ten new farms under two hectares, more than a third of village families left out, Khomeini arrested June 1963 | Deep reading, deck notes | Ajami, *Iran Namag*; Wikipedia, "White Revolution" | VERIFIED |
+| 48 | Iran: law of January 1962 (one village each), vote of January 1963 with five other reforms, about four in ten new farms under two hectares, more than a third of village families left out, Khomeini arrested June 1963 | Deep reading, deck notes | Ajami, *Iran Namag*; Wikipedia, "White Revolution". Now "in most cases" one village, after a weak law of 1960 | NARROWED |
 | 49 | The words of the two land laws | Evidence Lab | Decree 900, article 1, in translation; Proclamation 31 of 1975, article 3 | VERIFIED |
 | 50 | What each photograph and poster shows, its date and maker | All | The Wikimedia Commons page for each file, read through the repository's image workflow; every picture was then looked at against its caption | VERIFIED |
+| 51 | China: republic weak, warlords after 1916; the two parties cooperate from 1924 under Sun Yat-sen, who died in 1925; Chiang turns on the Communists in 1927; fighting near Beijing in July 1937 grows into full invasion | First & 10, lecture cards, deck | Standard chronology | VERIFIED |
+| 52 | Vietnam: the 1954 line was provisional; rival governments until 1976 | Map notes | Geneva Final Declaration, point 6 (Avalon Project) | VERIFIED |
 
 ## Review findings
 
@@ -120,3 +122,39 @@ Pass 3, the history reviewer: **no supported defect.** Every number on slide 15 
 ### Pass 4, targeted, 2026-12-31: one fresh history reviewer on the surfaces where pass 3 found defects. **No supported defect.**
 
 One point it could not settle was narrowed anyway: sources differ on whether the 1967 government or its communist-led successor finally passed Kerala's 1969 act, so every surface now says that "a stronger law followed". Supported findings by pass: 17, 11, 3, none. The loop ended clean.
+
+## Outside review by ChatGPT, 2026-12-31 (27 findings: 7 High, 15 Medium, 5 Low)
+
+Each finding was treated as a claim and checked against the page and a source. **24 were confirmed. Three (16, 26 and 27) could not be confirmed independently, and the safer wording was used anyway. None was rejected.**
+
+| # | Finding | Checked against | What was done |
+|---|---|---|---|
+| 1 | Commune land was collective, not the state's or "everyone's" | *People's Communes in China* (Foreign Languages Press, 1958), an official booklet, which calls commune ownership "in the main, a collective one" | "The commune" on every surface |
+| 2 | The Guatemala excerpt does not say who will own the land | Decree 900, Articles 1 and 4 | The prompt asks for Guatemala's goal and Ethiopia's owner |
+| 3 | 16.5 to 45 million mixes years and kinds of death | Meng, Qian and Yared, note 1; Dikötter counts 1958 to 1962 | Now "estimates ... run from", with the reason |
+| 4 | Slide 15's key could be misread | The slide | "Whole bar" and "striped part"; new question |
+| 5 | Ethiopia: forced moves came during the famine, not before it | Human Rights Watch, *Evil Days*: from November 1984 | Reordered everywhere; the 400,000 leaves out resettlement deaths |
+| 6 | Kerala's new owners were not always the people in the field | CDS Working Paper 378, note 2 | "Land they had rented"; some hired laborers |
+| 7 | Zhou's private talk could not be known in a Henan office | Peng's memoirs, p. 490 | An invented memory in the room; Zhou is in the record afterward |
+| 8 | Four roles cannot sign a report already filed | The scenario | A recommendation to the secretary about the final report |
+| 9 | The ending was visible before students decided | The page | The scenario now uses the sealed-record format of Topic 2.6. Different from the suggestion, and stronger |
+| 10 | The reading answered slide 6's question | The reading | The reading now asks it; slide 22 settles it |
+| 11 | "Every farm must report more" is too broad | Peng's memoirs | Local officials were pushed to report record crops |
+| 12 | One page did not cause the hunger | The Canvas text, slide 22 | Reworded |
+| 13 | Not all peasants were poor | Mao's Hunan report: rich, middle and poor | Defined as farmers in the countryside |
+| 14 | 1912, the warlords, Sun and Chiang were run together | Standard chronology | 1916, 1924, Sun's death in 1925 and Chiang in 1927 are separate |
+| 15 | 1937 was not a settled plan to take the rest of China | Standard chronology | "Fighting near Beijing grew into a full invasion" |
+| 16 | State the "only legal buyer" of grain from 1953 | The text of Article 8 could not be opened, so the claim was narrowed | "Had to sell a set amount" |
+| 17 | Vietnam's 1954 line was temporary | Geneva Final Declaration, point 6 | Rewritten, with 1953 in communist-held areas |
+| 18 | Mengistu was not alone from February 1977 | Atnafu Abate was executed in November 1977 | "Most powerful leader" |
+| 19 | Ten hectares was not a nationwide farm limit | Proclamation 31, Article 4 | Limited to areas with private landlords |
+| 20 | Iran had a law in 1960, and the one-village rule had exceptions | FAOLEX lists the 1960 act; Ajami on exempt mechanized estates | "In most cases" |
+| 21 | Guatemala's 100,000 families is a total by 1954 | The deep reading already said so | Dated |
+| 22 | Two Snow questions asked for what Snow does not say | *Red Star Over China* | Reworded |
+| 23 | Kerala's map label | CDS Working Paper 378, note 3 | "Reform 1970" |
+| 24 | Hut plots varied in size | The same paper, note 1 | "Up to a tenth of an acre" |
+| 25 | Trimmed quotations were not marked | The originals | Dots added; "Well, that depends" restored |
+| 26 | The source does not say who retouched the 1949 picture | The catalog wording ChatGPT reported | "Retouched picture, given out by" the agency |
+| 27 | Some rights statements hold for one country | Wikimedia Commons refused repeat requests, so the narrower credit was used | "Public domain in China" or "in Vietnam" |
+
+Its "could not confirm" list: the line about China selling more abroad this year was cut from the room; the 3,000 to 15,000 range for Vietnam was cut to "in the thousands"; Iran's families "gained land"; the date was dropped from the photograph of burning papers.

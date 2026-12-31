@@ -143,7 +143,7 @@ window.BEHISTORICAL_LESSON = {
         ],
         image: {
           title: "The headline in China",
-          caption: "The front page of People's Daily, 13 August 1958. The red headline claims more than 36,900 jin of early rice from one mu. Public domain.",
+          caption: "The front page of People's Daily, 13 August 1958. The red headline claims more than 36,900 jin of early rice from one mu. Public domain in China.",
           url: "../assets/images/commons/people-s-daily-13-aug-1958-b450d2.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:People%27s_daily_13_Aug_1958_.jpg"
         }
@@ -152,14 +152,14 @@ window.BEHISTORICAL_LESSON = {
         title: "II. A Country Pulled Apart",
         bullets: [
           "Most people in China were farmers. Many were **tenants**, who paid a large share of the crop to a **landlord**.",
-          "The last emperor lost his throne in **1912**, and generals called **warlords** fought over the pieces.",
-          "The **Nationalists**, led by Chiang Kai-shek, and the **Communists**, whose party was founded in 1921, first worked together. In **1927** Chiang turned on the Communists, and thousands were killed.",
+          "The last emperor lost his throne in **1912**. The new republic was weak, and after 1916 generals called **warlords** fought over the pieces.",
+          "The **Nationalists**, led by Sun Yat-sen, and the **Communists**, whose party was founded in 1921, worked together from 1924. After Sun died, Chiang Kai-shek led the Nationalists. In **1927** Chiang turned on the Communists, and thousands were killed.",
           "**Mao Zedong** looked at China and saw farmers, not factory workers. The Communists promised them land.",
           "In 1934, nearly surrounded, the Communists walked for about a year to the northwest: the **Long March**. Most of those who set out did not arrive."
         ],
         image: {
           title: "After the Long March",
-          caption: "Survivors of the Long March listen to a Communist leader. The photographer is not recorded. Public domain.",
+          caption: "Survivors of the Long March listen to a Communist leader. The photographer is not recorded. Public domain in China.",
           url: "../assets/images/commons/long-march-ca4391.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:Long-march.jpg"
         }
@@ -167,7 +167,7 @@ window.BEHISTORICAL_LESSON = {
       {
         title: "III. Japan Comes, and a Civil War Follows",
         bullets: [
-          "Japan took Manchuria in **1931** and set out to take the rest of China in **1937**.",
+          "Japan took Manchuria in **1931**. In **1937** fighting near Beijing grew into a full invasion of China.",
           "The Nationalist armies fought most of the big battles and took most of the losses. The Communists fought in small groups behind Japanese lines, organized villages and lowered rents. Their party grew.",
           "Japan surrendered in 1945. By 1946 the two Chinese sides were at war again. The Nationalists had the bigger army and American help, but they were worn out, some officials stole, and money lost its value.",
           "In the north, the Communists gave landlords' land to poor farmers, and many of those farmers helped their army.",
@@ -175,7 +175,7 @@ window.BEHISTORICAL_LESSON = {
         ],
         image: {
           title: "Beijing, 1 October 1949",
-          caption: "Mao Zedong announces the People's Republic of China in Beijing. This is an official picture, and China's news agency retouched it before giving it out. Public domain.",
+          caption: "Mao Zedong announces the People's Republic of China in Beijing. This is a retouched picture, given out by China's official news agency. Public domain in China.",
           url: "../assets/images/commons/mao-proclaiming-establishment-of-prc-ef8422.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:Mao_proclaiming_establishment_of_PRC.jpg"
         }
@@ -185,12 +185,12 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "**A landlord's field.** Tenants worked it and paid rent.",
           "**A family's field.** A law of **1950** took land from landlords and gave it to families. The government said that some 300 million people received land. Many landlords were beaten or killed.",
-          "**Everybody's field, run by officials.** In 1955 and 1956 families were pushed into shared farms. In **1958** these were joined into about 26,500 **people's communes**. Officials decided what to plant and when.",
+          "**A commune's field, run by officials.** In 1955 and 1956 families were pushed into shared farms. In **1958** these were joined into about 26,500 **people's communes**. Officials decided what to plant and when.",
           "Sharing out the land and taking control of it were two different steps, a few years apart."
         ],
         image: {
           title: "Working for the commune",
-          caption: "Commune members work the fields at night by lamplight in Xinyang, Henan Province, 1959. The photographer is not recorded. Public domain.",
+          caption: "Commune members work the fields at night by lamplight in Xinyang, Henan Province, 1959. The photographer is not recorded. Public domain in China.",
           url: "../assets/images/commons/xinyang-working-at-night-84defd.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:Xinyang_working_at_night.jpg"
         }
@@ -199,14 +199,14 @@ window.BEHISTORICAL_LESSON = {
         title: "V. The Number Goes Up",
         bullets: [
           "In **1958** Mao started the **Great Leap Forward**, a plan to make China an industrial power in a few years. Millions of farmers were sent to dig canals and make iron.",
-          "Every farm was expected to report a record. When a figure was too low, the officials above said it was \"not final.\"",
+          "Local officials were pushed to report record harvests. One party leader said that when the first figures came in, the offices above called them \"not final.\"",
           "In 1957 China grew about 195 million tons of grain and the state took 46 million. In **1959** it grew about 170 million, and the state took **64 million**.",
           "In July 1959 the defense minister, **Peng Dehuai**, wrote Mao a careful letter about the exaggeration. He lost his post.",
-          "Between **16.5 and 45 million** people died in the famine of 1959 to 1961. Bad weather played a part. The main causes were decisions."
+          "The famine lasted from 1959 to 1961. Estimates of the dead run from **16.5 to 45 million**, because historians count different years and different kinds of death. Bad weather played a part. The main causes were decisions."
         ],
         image: {
           title: "Furnaces in the fields",
-          caption: "Small home-made furnaces stand in rows on farmland during the Great Leap Forward, 1958. The photographer is not recorded. Public domain.",
+          caption: "Small home-made furnaces stand in rows on farmland during the Great Leap Forward, 1958. The photographer is not recorded. Public domain in China.",
           url: "../assets/images/commons/backyard-furnace4-caf300.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:Backyard_furnace4.jpg"
         }
@@ -215,10 +215,10 @@ window.BEHISTORICAL_LESSON = {
         title: "VI. Not Only in China",
         bullets: [
           "**Vietnam.** From 1953 communists in the north gave landlords' land to poor farmers. Thousands of people were executed, many wrongly accused, and in 1956 the party admitted serious mistakes. By 1960 most farm families were in shared farms.",
-          "**Ethiopia.** Soldiers removed the emperor in 1974. A 1975 law made farmland \"the collective property of the Ethiopian people,\" and rent ended. Under Mengistu Haile Mariam the state bought grain cheaply and moved people by force. In a famine during a war, at least 400,000 people died from 1983 to 1985.",
-          "**Kerala, India.** Voters elected a communist government in 1957, and India's national government removed it in 1959. Parties led by communists won again in 1967, and a stronger law followed. It gave about 1.3 million tenants the land they farmed. Many farm workers got only the plot under their hut.",
+          "**Ethiopia.** Soldiers removed the emperor in 1974. A 1975 law made farmland \"the collective property of the Ethiopian people,\" and rent ended. Under Mengistu Haile Mariam the state fought a civil war and took grain at low prices. Then drought came, and at least 400,000 people died from 1983 to 1985. During the famine the state also moved people by force.",
+          "**Kerala, India.** Voters elected a communist government in 1957, and India's national government removed it in 1959. Parties led by communists won again in 1967, and a stronger law followed. About 1.3 million tenants became owners of land they had rented. Some of them had hired laborers to work it, and many of those laborers got only the plot under their hut.",
           "**Iran.** The shah, a king and no communist, began the **White Revolution** in the early 1960s. Nearly two million tenants gained land. Villagers who had never rented got none.",
-          "**Guatemala.** In 1952 the elected president, Jacobo Árbenz, gave unused land from big estates to about 100,000 families. In 1954 rebels backed by the CIA overthrew him, and most of it was taken back."
+          "**Guatemala.** In 1952 the elected president, Jacobo Árbenz, signed a law to share out land, mainly unused land on big estates. By 1954 about 100,000 families had received plots. That June rebels backed by the CIA overthrew him, and most of the land was taken back."
         ],
         image: {
           title: "The shah and a villager",
@@ -254,7 +254,7 @@ window.BEHISTORICAL_LESSON = {
     notes: [
       "**Purple** marks places where the land was shared out by communists, or by soldiers who then took up communism. **Green** marks places where it was a king or an elected president.",
       "China: land law of 1950, communes in 1958. Beijing, where the People's Republic was announced, and Macheng, the county in the false report, are both marked.",
-      "Vietnam was two states from 1954 to 1976. The land reform in today's story happened in the north.",
+      "The land reform in today's story began in 1953, in the parts of northern Vietnam that the communists held. In 1954 a line that was meant to be temporary divided the north from the south. Rival governments ran the two halves until 1976.",
       "Kerala is a state in the south of India. Its government shared out land. The government of India as a whole was not communist.",
       "These were not the only land reforms of the century. They are the ones in today's story."
     ]
