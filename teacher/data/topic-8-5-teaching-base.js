@@ -318,7 +318,7 @@ window.BEHISTORICAL_TEACHING = {
       template: {
         steps: [
           { label: 'A share', text: 'Let us help to govern.', who: [{ when: '1885', name: 'Indian National Congress', mover: true, text: 'More Indians in the government of India' }] },
-          { label: 'Autonomy', text: 'Self-rule, still inside the empire.', who: [{ when: '1920s', name: 'Congress', mover: true, text: 'What Canada has' }, { when: '1946', name: 'Ho Chi Minh', text: 'A "free state" inside the **French Union**' }] },
+          { label: 'Autonomy', text: 'Self-rule, still inside the empire.', who: [{ when: '1920s', name: 'Congress', mover: true, text: 'What Canada has' }, { when: '1946', name: 'Ho Chi Minh', text: 'Declares independence in **1945**, then accepts a "free state"' }] },
           { label: 'Independence', text: 'Our own country.', who: [{ when: '1929', name: 'Congress', mover: true, text: '**Complete** independence' }, { when: '1949', name: 'Kwame Nkrumah', text: '"Self-Government Now"' }] },
           { label: 'Real independence', text: 'No foreign troops, and our own canal.', who: [{ when: '1956', name: 'Gamal Abdel Nasser', text: 'Egypt was free on paper from **1922**. British soldiers stayed until 1956.' }] }
         ],
@@ -572,7 +572,7 @@ window.BEHISTORICAL_TEACHING = {
       footer: 'Which line in the middle surprises you?',
       template: {
         left: { name: 'Talks', items: ['The empire bargained', 'Elections on the way', 'No war against the empire'] },
-        right: { name: 'War', items: ['The empire refused, or the talks broke down', 'Years of fighting', 'Civilians killed'] },
+        right: { name: 'War', items: ['The empire refused, or the talks broke down', 'Years of war', 'Many thousands dead'] },
         both: ['People **asked first**', 'Ordinary people pushed', 'Leaders were jailed', 'It ended with an agreement']
       },
       notes: {
@@ -687,7 +687,7 @@ window.BEHISTORICAL_TEACHING = {
       template: {
         place: 'Québec, Canada · 20 May 1980',
         question: 'May the government of Québec bargain with Canada for a new agreement?',
-        note: 'Our short version. The real question ran to more than **100 words**. It proposed that Québec make its own laws and still share a **currency** with Canada.',
+        note: 'Britain took Québec from France in **1763** and made it part of Canada in **1867**. The question is our short version. The real one proposed that Québec make its own laws and still share a **currency** with Canada.',
         slips: [
           { word: 'Oui', gloss: 'Yes', means: 'Start the talks', share: 40.4, result: 'about 40 in 100' },
           { word: 'Non', gloss: 'No', means: 'Leave things as they are', share: 59.6, result: 'about 60 in 100' }
@@ -715,7 +715,7 @@ window.BEHISTORICAL_TEACHING = {
             { name: 'Gold Coast', asked: '"Self-Government Now"', answer: 'Jail. Then elections', end: 'Ghana, 1957' },
             { name: 'French West Africa', asked: 'Autonomy or independence', answer: 'A ballot, 1958', end: 'Guinea 1958, the rest 1960' } ] },
           { label: 'War', rows: [
-            { name: 'Vietnam', asked: 'A "free state"', answer: 'An agreement, then shells', end: 'Dien Bien Phu, 1954' },
+            { name: 'Vietnam', asked: 'Independence, then a "free state"', answer: 'An agreement, then shells', end: 'Dien Bien Phu, 1954' },
             { name: 'Algeria', asked: 'Independence, and talks', answer: '"Part of France"', end: 'Évian and a ballot, 1962' },
             { name: 'Angola', asked: 'Independence', answer: 'Silence and arrests', end: 'A coup in Lisbon, 1974; free 1975' } ] }
         ],
@@ -743,7 +743,7 @@ window.BEHISTORICAL_TEACHING = {
         largeLabels: true,
         frame: '{{one event}} is connected to {{another event}} because {{what the first did to the second}}. I can tell because {{a date or a detail}}.',
         exampleLabel: 'Filled in, for two events from today',
-        example: '**The shooting of three ex-soldiers in Accra** is connected to **Nkrumah\'s election from prison** because **it made many people angry enough to join a party that wanted self-government now**. I can tell because **the shooting was in 1948 and his new party won the vote three years later**.'
+        example: '**The shooting of three ex-soldiers in Accra** is connected to **Nkrumah\'s election from prison** because **it helped to build support for a party that wanted self-government now**. I can tell because **riots followed the shooting, and then Britain agreed to an election, which his party won**.'
       },
       notes: {
         minutes: 1,
@@ -753,7 +753,7 @@ window.BEHISTORICAL_TEACHING = {
           'Read the example once and go to work.'
         ],
         ask: 'What word in the example says how?',
-        listenFor: '"Made."',
+        listenFor: '"Helped to build support." Notice "helped": the shooting was one reason, not the only one.',
         ap: 'Skill 5.B: explain how a historical development or process relates to another.'
       }
     },

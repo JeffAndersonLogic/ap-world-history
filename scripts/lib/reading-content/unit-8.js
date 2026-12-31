@@ -1129,7 +1129,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "<strong>The next step: autonomy.</strong> <span class=\"kt\">Autonomy</span> means ruling yourself in most things while still belonging to something larger. By the 1920s many people in the Congress wanted what Canada and Australia had, their own government with a place in the empire. In March 1946 <span class=\"kt\">Ho Chi Minh</span> (\"hoh chee min\"), the leader of Vietnam's independence movement, signed a paper with France. It called Vietnam \"a free state\" with its own government, parliament and army, <em>inside</em> a union led by France."
+            "html": "<strong>The next step: autonomy.</strong> <span class=\"kt\">Autonomy</span> means ruling yourself in most things while still belonging to something larger. By the 1920s many people in the Congress wanted what Canada and Australia had, their own government with a place in the empire. People could step down the ladder, too. <span class=\"kt\">Ho Chi Minh</span> (\"hoh chee min\") had declared Vietnam independent in September 1945. In March 1946, with French troops on their way, he accepted less. He signed a paper with France that called Vietnam \"a free state\" with its own government, parliament and army, <em>inside</em> a union led by France."
           },
           {
             "type": "p",
@@ -1226,7 +1226,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "<strong>What was happening at home.</strong> Portugal was a dictatorship, so its people could not vote to end the war. Britain and France held real elections. Timing mattered as well. By 1958 France had already lost one war, in Vietnam, and was stuck in another, in Algeria. It had good reasons to offer West Africa a ballot instead of a third."
+            "html": "<strong>What was happening at home.</strong> Portugal was a dictatorship, so its people could not vote to end the war. Britain and France held real elections. Timing mattered as well. In 1946 France was sure that it could keep its empire. By 1958 it had learned what a colonial war costs."
           },
           {
             "type": "p",
@@ -1257,7 +1257,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "<strong>A movement with a ballot.</strong> In Canada most people speak English, but in the province of Québec most speak French. From the 1960s many <span class=\"kt\">Québécois</span> (\"kay-beck-wah\") felt that their language was in danger and that English speakers held the best jobs. In 1968 a new party began to ask for a Québec that would govern itself but still share a currency with Canada. It put the question to the voters in 1980, and about 60 in every 100 said No. In 1995 they were asked again. This time No won by about one vote in every hundred."
+            "html": "<strong>A movement with a ballot.</strong> In Canada most people speak English, but in the province of Québec most speak French. Québec was a French colony until Britain took it in 1763. In 1867 Britain joined it with other colonies to make Canada. From the 1960s many <span class=\"kt\">Québécois</span> (\"kay-beck-wah\") felt that their language was in danger and that English speakers held the best jobs. In 1968 a new party began to ask for a Québec that would govern itself but still share a currency with Canada. It put the question to the voters in 1980, and about 60 in every 100 said No. In 1995 they were asked again. This time No won by about one vote in every hundred."
           },
           {
             "type": "p",
@@ -1266,7 +1266,7 @@ module.exports = {
         ],
         "callout": {
           "label": "AP Thinking, Making Connections",
-          "raw": "<p><strong>Same border, second question.</strong> Independence movements asked, \"Who should rule this colony?\" Biafra and the Muslim League asked, \"Should these people be one country at all?\" How is the second question connected to what the empires had done?</p>"
+          "raw": "<p><strong>Same border, second question.</strong> Nkrumah asked, \"Who should rule the Gold Coast?\" What question were the people in this section asking? How is it connected to what an empire had done?</p>"
         }
       }
     ],
