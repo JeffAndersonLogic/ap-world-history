@@ -16730,12 +16730,12 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "02",
           "module": "First & 10, Question 1",
           "label": "Module 02, First & 10, Question 1",
-          "prompt": "Choose two of the three CED individuals, Gandhi, Martin Luther King Jr., or Nelson Mandela. For each, explain: (a) the specific campaign or method they used; and (b) why nonviolence was a deliberate strategic choice, not just a moral stance, and how that choice created political pressure for change.",
-          "skill": "Causation",
+          "prompt": "Choose ONE: Gandhi, King or Mandela. What did people do without violence, and how did it put pressure on the people in charge?",
+          "skill": "Claims and Evidence",
           "skills": [
-            "Causation"
+            "Claims and Evidence"
           ],
-          "skillRaw": "Causation",
+          "skillRaw": "Evidence",
           "skillFrom": "reading q-skill badge",
           "terms": [],
           "criteria": [],
@@ -16746,7 +16746,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "02",
           "module": "First & 10, Question 2",
           "label": "Module 02, First & 10, Question 2",
-          "prompt": "Choose two of the four CED examples of militarized-state responses, Chile under Pinochet, Spain under Franco, Uganda under Idi Amin, or the buildup of the military–industrial complex and weapons trading. For each, explain how the state's response to conflict or perceived threat intensified rather than resolved it, naming the specific method used and the specific way it made the underlying situation worse.",
+          "prompt": "Choose ONE: Chile, Spain or Uganda. How did the military ruler use force, and how did the conflict get bigger afterward?",
           "skill": "Causation",
           "skills": [
             "Causation"
@@ -16762,12 +16762,12 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "02",
           "module": "First & 10, Question 3",
           "label": "Module 02, First & 10, Question 3",
-          "prompt": "Compare the nonviolent resistance of KC-6.2.V.A with one example from KC-6.2.V.C or KC-6.2.V.D. Identify one similarity (both are reactions to existing power structures) and one fundamental difference (in method, in target, in relationship to civilian populations, or in theory of political change). What does the comparison reveal about the range of reactions the CED identifies in KC-6.2.V?",
-          "skill": "Comparison",
+          "prompt": "Go back to Chuschi in 1980 or to the embassies in 1998. Who was hurt, and who do you think was meant to be watching? Use one detail from the reading.",
+          "skill": "Sourcing",
           "skills": [
-            "Comparison"
+            "Sourcing"
           ],
-          "skillRaw": "Comparison",
+          "skillRaw": "Sourcing and Situation",
           "skillFrom": "reading q-skill badge",
           "terms": [],
           "criteria": [],

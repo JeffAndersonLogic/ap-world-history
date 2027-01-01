@@ -1481,155 +1481,266 @@ module.exports = {
   },
   "8.7": {
     "topicKey": "8.7",
-    "topicLabel": "Global Resistance to Established Power Structures After 1900",
+    "topicLabel": "8.7 - Global Resistance to Established Power Structures After 1900",
     "sourceFile": "first-and-10-topic-8-7-global-resistance.html",
     "unitDir": "unit-8",
-    "docTitle": "BeHistorical — Module 02 | First &amp; 10 | Topic 8.7 Global Resistance to Established Power Structures",
+    "docTitle": "BeHistorical — Module 02 | First &amp; 10 | Topic 8.7 Global Resistance to Established Power Structures After 1900",
     "moduleBadge": "Module 02",
     "moduleName": "First &amp; 10 Reading",
     "readingEyebrow": "First &amp; 10 Reading",
     "supportHeadings": {
-      "before": "Before You Read",
-      "target": "Reading Target"
+      "before": "The Story to Hold Onto",
+      "target": "Question for Today"
     },
     "showFooter": true,
-    "showFooterNote": true,
+    "showFooterNote": false,
     "headerSubtitle": "Topic 8.7, Global Resistance to Established Power Structures After 1900 &nbsp;|&nbsp; AP World History: Modern",
-    "titleHtml": "Global <em>Resistance</em> to Established Power Structures",
-    "deck": "How groups and individuals challenged the wars and power structures of the 20th century, from Gandhi's satyagraha and King's direct action to Pinochet's military terror and Al-Qaeda's transnational attacks, and what distinguishes the three CED categories of reaction.",
+    "titleHtml": "One Date, <em>Three Answers</em>",
+    "deck": "In 1906 a theater full of people raised their hands and swore to disobey a law. In 1973 an air force bombed its own president. In 2001 hijackers turned passenger planes into weapons. All three happened on 11 September. This is the story of three very different answers to power, and what each one caused.",
     "skillTags": [
       "Causation",
-      "Comparison"
+      "Sourcing and Situation"
     ],
     "supportCards": {
-      "beforeYouRead": "Track three categories as you read: (1) nonviolent challenges to power structures, what was the method and why did it work; (2) militarized-state responses that intensified conflict, how did state power make conflict worse rather than better; (3) movements that targeted civilians, what distinguished these from the other two categories and what political aims did they pursue. The AP skill is distinguishing these analytically, not just listing who belongs where.",
-      "readingTarget": "By the end, you should be able to: explain how at least two of the three named individuals (Gandhi, MLK, Mandela) promoted nonviolence as a strategy for political change; explain how at least two CED examples of militarized-state response intensified conflict; and explain what Shining Path and Al-Qaeda were trying to achieve and why civilian targeting was central to their method."
+      "beforeYouRead": "<strong>After 1900 people kept running into power they thought was wrong, and into war &rarr; some refused, without violence &rarr; some armies and governments crushed their opponents, and the conflict grew &rarr; some groups attacked civilians &rarr; each answer had causes, and each one caused something, often not what it wanted.</strong>",
+      "readingTarget": "When people and states answered power and conflict after 1900, what did they do, and what did it cause?"
     },
     "vocabulary": [
-      "Satyagraha",
-      "Nonviolent Direct Action",
-      "Salt March",
-      "Birmingham Campaign",
-      "Defiance Campaign",
-      "Sharpeville",
+      "Nonviolence",
+      "Mohandas Gandhi",
+      "Martin Luther King Jr.",
       "Apartheid",
-      "Military–Industrial Complex",
-      "Pinochet / Chile",
-      "Franco / Spain",
-      "Idi Amin / Uganda",
+      "Nelson Mandela",
+      "Coup",
+      "Augusto Pinochet",
+      "Francisco Franco",
+      "Idi Amin",
+      "Military-industrial complex",
       "Shining Path",
-      "Al-Qaeda",
-      "Power Structure"
+      "Terrorism",
+      "Al-Qaeda"
     ],
     "sections": [
       {
         "number": "1",
-        "label": "Causation, KC-6.2.V.A",
-        "heading": "The Nonviolent Challenge: Gandhi, King, and Mandela",
+        "label": "The Question",
+        "heading": "Three Septembers",
         "blocks": [
           {
             "type": "p",
-            "html": "KC-6.2.V frames the topic: 'Although conflict dominated much of the 20th century, many individuals and groups, including states, opposed this trend. Some individuals and groups, however, intensified the conflicts.' KC-6.2.V.A then names three individuals who chose the first path, <span class=\"kt\">Mohandas Gandhi</span>, <span class=\"kt\">Martin Luther King Jr.</span>, and <span class=\"kt\">Nelson Mandela</span>, and identifies what distinguished their approach: the promotion of <span class=\"kt\">nonviolence</span> as a method for bringing about political change."
+            "html": "Tuesday, 11 September 1906. Johannesburg, in the Transvaal (\"trahns-vahl\"), a British colony that is now part of South Africa. The Empire Theatre is packed from floor to ceiling, and nobody has come to see a show. The government wants a new law. Every Indian over the age of eight will have to register, give fingerprints, and carry a certificate that any police officer can ask to see."
           },
           {
             "type": "p",
-            "html": "<span class=\"kt\">Gandhi</span> developed <span class=\"kt\">satyagraha</span>, 'truth-force', not in India but in <span class=\"kt\">South Africa</span> between 1906 and 1915. Satyagraha was not passive acceptance of injustice; it was active noncooperation, disciplined and organized, designed to make authority ungovernable without using violence. Gandhi brought this method to India, most famously in the <span class=\"kt\">Salt March of 1930</span>, a 240-mile walk to the sea to make salt illegally, directly defying British colonial tax law. The strategy was built on a specific theory of political change: make the cost of maintaining colonial authority (arresting peaceful marchers, beating protesters in front of the world press) higher than the cost of political concession. The method depended on the opponent's sensitivity to both domestic and international opinion."
+            "html": "The crowd, mostly Indians, is angry. A merchant named Haji Habib says something that startles a young lawyer on the platform. Let us swear, he says, with God as our witness, that we will not obey. The lawyer warns people to think hard. They could go to jail. They could be beaten. They could lose everything they own. Then everyone in the theater stands, raises a hand, and swears. The lawyer's name is Mohandas Gandhi."
           },
           {
             "type": "p",
-            "html": "<span class=\"kt\">Martin Luther King Jr.</span> explicitly built his strategy on Gandhi's method, studying satyagraha, visiting India in 1959, and applying disciplined nonviolence to the American civil rights struggle. The <span class=\"kt\">Montgomery Bus Boycott (1955–1956)</span> demonstrated that organized economic pressure combined with nonviolent discipline could break segregation. The <span class=\"kt\">Birmingham Campaign (1963)</span>, where police turned fire hoses and dogs on peaceful demonstrators, produced images that forced the nation to confront what it was defending. In his <span class=\"kt\">Letter from Birmingham Jail</span>, King explained that nonviolent direct action was designed to 'create such a crisis and foster such a tension' that authorities could no longer refuse to negotiate. Nonviolence, for King, was not passivity, it was the deliberate creation of a political crisis through moral witness."
+            "html": "<strong>11 September 1973.</strong> Santiago, the capital of Chile. Chile's own air force is bombing the palace of Chile's own president."
           },
           {
             "type": "p",
-            "html": "<span class=\"kt\">Nelson Mandela</span> and the <span class=\"kt\">ANC</span> present a more complicated case. The ANC's <span class=\"kt\">Defiance Campaign of 1952</span> was explicitly Gandhian, noncooperation with apartheid's pass laws. But after the <span class=\"kt\">Sharpeville Massacre (March 21, 1960)</span>, where South African police killed 69 protesters, the apartheid state banned the ANC and detained its leadership. Mandela concluded that strict nonviolence could not be maintained as the only strategy, and co-founded <span class=\"kt\">Umkhonto we Sizwe (MK)</span> in 1961, committed to sabotage of infrastructure while explicitly trying to avoid killing people. Mandela was convicted at the <span class=\"kt\">Rivonia Trial (1964)</span> and served 27 years before his release in 1990. He negotiated the transition to democracy, won the Nobel Peace Prize in 1993, and became South Africa's first democratically elected President in 1994. The CED places Mandela in KC-6.2.V.A because his overall method and legacy center on political change through moral authority and negotiation, but the ANC's history shows that the line between nonviolent and armed resistance is sometimes contested within movements themselves."
+            "html": "<strong>11 September 2001.</strong> New York, the Pentagon near Washington, and a field in Pennsylvania. Hijackers have turned four passenger planes into weapons."
+          },
+          {
+            "type": "p",
+            "html": "The date is a coincidence. It did not cause anything. But put those three days next to one another and you can see this whole topic. In a century full of wars, people kept running into power that they thought was wrong: a law, a government, an enemy. Some answered by refusing. Some, with armies, answered by crushing. Some answered with terror. <strong>What did each answer cause?</strong>"
           }
         ],
         "callout": {
-          "label": "AP Thinking, Causation",
-          "raw": "<p>Nonviolence works through a specific causal mechanism: <strong>the deliberate acceptance of suffering in public forces the opponent to choose between conceding and escalating repression that becomes politically unsustainable. The conditions required are: (1) the opponent must have some sensitivity to public opinion; (2) the movement must maintain discipline; (3) the suffering must be visible to audiences the opponent cares about. Where these conditions were met, colonial India, the American South, the method produced political change. Where they were absent, the method faced severe limits.</strong></p>"
+          "label": "AP Thinking, Sourcing and Situation",
+          "raw": "<p><strong>Carry two questions with you.</strong> Each time somebody acts in this story, ask: Who was hurt? And who was meant to be watching? An action can have an audience, just as a speech or a letter can.</p>"
         }
       },
       {
         "number": "2",
-        "label": "Causation, KC-6.2.V.C",
-        "heading": "States That Answered with Force: Militarized Responses That Intensified Conflict",
+        "label": "1906: Refuse",
+        "heading": "The Choice With No Good Choice",
         "blocks": [
           {
             "type": "p",
-            "html": "KC-6.2.V.C identifies a different type of reaction: militaries and militarized states that responded to conflict in ways that <span class=\"kt\">further intensified</span> it. The four CED examples span continents and eras but share one dynamic, state power deployed in ways that deepened political divisions, killed civilians, and produced more conflict rather than less."
+            "html": "<strong>Gandhi.</strong> The law passed, and most Indians in the Transvaal would not register. In August 1908, outside a mosque in Johannesburg, people dropped more than 2,000 of their certificates into a big iron pot and burned them. In 1913 thousands of Indian coal miners and farm workers went on strike. In 1914 the government gave in on several points. It ended a tax that had weighed on poor workers, and it agreed that Hindu and Muslim marriages were legal. Other unfair laws stayed. This method is called <span class=\"kt\">nonviolence</span>, or nonviolent resistance: you break an unjust law in public, you accept the punishment, and you do not hit back. <span class=\"kt\">Mohandas Gandhi</span> took it home to India, where in 1930 he used it against a tax on salt (Topic 7.5)."
           },
           {
             "type": "p",
-            "html": "<span class=\"kt\">Chile under Augusto Pinochet</span> (1973–1990): On September 11, 1973, a military coup overthrew the democratically elected socialist government of Salvador Allende. General Pinochet's junta immediately detained, tortured, and executed thousands of political opponents. An estimated 3,000 people were killed; tens of thousands more were detained and tortured. Political parties and trade unions were banned. The military's response to Allende's democratic socialism intensified political conflict into systematic state terror, not resolving the underlying political debate about Chile's economic future but suppressing it through violence."
+            "html": "Why would that work? Look at it from the government's side. If you arrest everybody, the jails fill up, the work stops, and newspapers around the world write about it. If you leave them alone, your law is dead. There is no good choice. That is the idea."
           },
           {
             "type": "p",
-            "html": "<span class=\"kt\">Spain under Francisco Franco</span> (1939–1975): Franco's Nationalist forces won the Spanish Civil War with military support from Nazi Germany and Fascist Italy. The postwar period saw mass executions of Republican opponents, mass imprisonment, and the suppression of regional identities, Basque and Catalan languages and cultures were banned. Decades of political repression followed the military victory, preventing reconciliation and deepening social divisions that only emerged after Franco's death in 1975. Spain under Franco illustrates how military victory in civil conflict can entrench division rather than resolve it."
+            "html": "<strong>King.</strong> On 1 December 1955, in Montgomery, Alabama, Rosa Parks was arrested because she would not give up her bus seat to a white man. Black riders, who were most of the people on the buses, stopped riding. For more than a year they walked and shared cars. They chose a 26-year-old minister to lead them, <span class=\"kt\">Martin Luther King Jr.</span> Someone bombed his house. An angry crowd gathered, and King asked them to go home in peace. In December 1956, after the Supreme Court had ruled against separate seating on buses, they rode again and sat where they liked. \"Christ showed us the way,\" King said, \"and Gandhi in India showed it could work.\""
           },
           {
             "type": "p",
-            "html": "<span class=\"kt\">Uganda under Idi Amin</span> (1971–1979): Amin came to power in a military coup, overthrowing Uganda's elected government. His regime was defined by arbitrary violence against perceived enemies, ethnic purges, the mass expulsion of Uganda's South Asian community in 1972, and the systematic killing of political opponents and ethnic minorities. Estimated deaths range from 100,000 to 500,000. Amin's regime illustrates how military state power can generate and intensify conflict through unpredictable terror rather than containing or resolving it."
+            "html": "<strong>Mandela.</strong> In South Africa, laws called <span class=\"kt\">apartheid</span> (\"uh-par-tide\") separated people by race and kept almost all power for the white minority. In 1952 a young lawyer, <span class=\"kt\">Nelson Mandela</span>, led the volunteers of the Defiance Campaign. They walked through doors marked \"Europeans Only\" and waited to be arrested. More than 8,000 went to jail. The government answered with harsher laws. On 21 March 1960, in a town called Sharpeville, police fired on a crowd protesting against the passes that Black South Africans had to carry. They killed at least 69 people. Then the government banned Mandela's party, the African National Congress."
           },
           {
             "type": "p",
-            "html": "The <span class=\"kt\">buildup of the military–industrial complex and weapons trading</span> represents a structural, not individual, form of conflict intensification. President Eisenhower coined 'military–industrial complex' in his 1961 farewell address, warning that interlocking military and industrial interests created institutional incentives for continued arms development and conflict. The global weapons trade distributed the material capacity for lethal conflict across the world: Cold War superpowers supplied weapons to proxy states and movements; arms industries in major powers depended on conflict for their markets. The result was a structural dynamic in which more weapons in more hands made more conflicts more lethal, intensifying conflict not through individual state decisions but through the global economy of weapons."
+            "html": "In 1961 Mandela decided that nonviolence alone was not working. He helped to start an armed group that attacked power lines and government offices and, at first, tried not to kill anyone. He spent 27 years in prison. When he came out, in 1990, he led his side in the talks that ended apartheid (Topic 9.5)."
+          },
+          {
+            "type": "p",
+            "html": "So nonviolence is not a kind of person. It is a choice, made in a certain place against a certain power. It put the most pressure on leaders who had to care about who was watching. And notice what Sharpeville did. The state's violence helped to turn a peaceful movement into an armed one."
           }
         ],
         "callout": {
           "label": "AP Thinking, Causation",
-          "raw": "<p><strong>The connecting logic across all four KC-6.2.V.C examples: each represents a reaction to conflict or perceived threat that made the underlying situation worse rather than better. Pinochet's coup intensified political conflict into terror. Franco's victory institutionalized repression. Amin's regime turned ethnic and political tension into mass killing. The military–industrial complex gave conflicts the material means to become catastrophic. For AP, the key verb is \"intensified\", the state's reaction is not just force, but force that escalated rather than resolved.</strong></p>"
+          "raw": "<p><strong>Look for the pressure.</strong> \"They protested and then they won\" is not an explanation. Ask what the protest cost the people in charge. Empty buses? Full jails? Bad headlines?</p>"
         }
       },
       {
         "number": "3",
-        "label": "Causation, KC-6.2.V.D",
-        "heading": "Violence Against Civilians: Shining Path and Al-Qaeda",
+        "label": "No to War",
+        "heading": "A Preacher, a Fence and a Hammer",
         "blocks": [
           {
             "type": "p",
-            "html": "KC-6.2.V.D identifies a third category: movements that used <span class=\"kt\">violence against civilians</span> in pursuit of political aims. The CED examples are <span class=\"kt\">Shining Path</span> and <span class=\"kt\">Al-Qaeda</span>. The analytical task is to distinguish this category from state repression (KC-6.2.V.C) and from nonviolent resistance (KC-6.2.V.A): these were non-state movements that deliberately targeted civilian populations as an instrument of political strategy, not as an accidental by-product of conflict."
+            "html": "People did not only refuse unfair laws. All through the century, some people said no to war itself."
           },
           {
             "type": "p",
-            "html": "<span class=\"kt\">Shining Path</span> (Sendero Luminoso) was a Maoist insurgency in Peru founded by philosophy professor <span class=\"kt\">Abimael Guzmán</span>. It launched its armed campaign on <span class=\"kt\">May 17, 1980</span>, the same day Peru held its first democratic elections in seventeen years, deliberately framing its violence as opposition to liberal democracy. Shining Path committed massacres in rural indigenous communities it deemed insufficiently revolutionary, assassinated politicians and NGO workers, and bombed urban infrastructure. The Peruvian state's military response was itself brutal. The conflict killed an estimated 70,000 people; a Peruvian Truth and Reconciliation Commission found both sides responsible for grave human rights abuses. Guzmán was captured in 1992, after which the movement collapsed. Shining Path illustrates KC-6.2.V.D because civilian targeting, including killing peasants who were supposed to be the constituency for revolution, was central to its theory of how to create revolutionary conditions."
+            "html": "<strong>One person.</strong> On 4 April 1967 King stood up in a church in New York and spoke against his own country's war in Vietnam. Young Black men, he said, were being sent \"eight thousand miles away to guarantee liberties in Southeast Asia which they had not found in southwest Georgia and East Harlem.\" Major newspapers criticized him. So did some of his friends in the civil rights movement. Exactly one year later he was murdered."
           },
           {
             "type": "p",
-            "html": "<span class=\"kt\">Al-Qaeda</span> was a transnational Islamist network founded by <span class=\"kt\">Osama bin Laden</span> in the context of the anti-Soviet Afghan war. Its stated political aims were the withdrawal of U.S. military forces from Muslim-majority countries and the overthrow of what it characterized as apostate regimes in the Arab world. Its primary method was spectacular attacks on civilian targets to achieve these aims, the <span class=\"kt\">1998 U.S. Embassy bombings</span> in East Africa, the <span class=\"kt\">USS Cole bombing (2000)</span>, and most consequentially the <span class=\"kt\">September 11, 2001 attacks</span>, which killed approximately 3,000 people. Al-Qaeda's strategy was to provoke a disproportionate American military response that would generate Muslim opposition to U.S. presence in the region. For the AP, Al-Qaeda illustrates KC-6.2.V.D because civilian targeting in high-profile locations was the primary instrument of its political strategy, not state repression and not principled nonviolence."
+            "html": "<strong>One group.</strong> In 1981 a group of women walked from Wales to an air base in England called Greenham Common, where American nuclear missiles were going to be kept. They camped at the fence. On 12 December 1982 about 30,000 women held hands all the way around it, a distance of nine miles. The missiles came anyway, in 1983. In 1987 the United States and the Soviet Union signed a treaty to get rid of missiles like these, and by 1991 they were gone. How much did the women do to cause that? Historians disagree. But they kept the question in front of everybody."
+          },
+          {
+            "type": "p",
+            "html": "<strong>One state.</strong> On 1 December 1948, in Costa Rica, a small man swung a big hammer at the wall of a fort. He was José Figueres (\"fee-geh-res\"), and he was running the country. He had just won a short civil war, and now he was getting rid of the army. The constitution of 1949 made it law. He had more than one reason. A country with no army has no generals to overthrow its leader, and the leader was now him. It was also a risk. Nine days after the hammer, armed men crossed the border from Nicaragua. Costa Rica asked the other countries of the Americas for help, they stepped in, and the fighting ended. Costa Rica did not bring the army back. The fort is a museum now."
           }
         ],
         "callout": {
-          "label": "AP Thinking, Comparison",
-          "raw": "<p><strong>The three CED categories are analytically distinct. KC-6.2.V.A: non-state actors using noncooperation, moral witness, and disciplined suffering to produce political pressure. KC-6.2.V.C: states using institutional military and police power in ways that intensify conflict. KC-6.2.V.D: non-state actors using deliberate attacks on civilian populations as an instrument of political strategy. The AP exam rewards students who can explain the distinction, not just list examples but explain what the method is, who is targeted, and why that method connects to the actor's political goal.</strong></p>"
+          "label": "AP Thinking, Sourcing and Situation",
+          "raw": "<p><strong>A person can have more than one purpose.</strong> Figueres wanted peace, and he wanted to stay in power. Finding the second reason does not cancel the first one.</p>"
         }
+      },
+      {
+        "number": "4",
+        "label": "1973: Crush",
+        "heading": "When the Army Is the Answer",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "<strong>Chile.</strong> In 1970 Chileans elected Salvador Allende (\"ah-yen-day\"), a socialist, with a little over a third of the votes. His government took over the copper mines and gave land to farmers. By 1973 the country was deeply divided. Prices were climbing fast, truck owners were on strike, and the United States had secretly spent millions of dollars to weaken him. On 11 September the armed forces took over the government, which is called a <span class=\"kt\">coup</span> (\"koo\"). Allende died in the palace."
+          },
+          {
+            "type": "p",
+            "html": "General <span class=\"kt\">Augusto Pinochet</span> (\"pee-no-chet\") ruled for more than sixteen years. He closed Congress and banned political parties. Soldiers filled the national soccer stadium with prisoners. Chile has since counted more than 3,000 people who were killed or who disappeared, and tens of thousands who were tortured or jailed for their politics."
+          },
+          {
+            "type": "p",
+            "html": "Pinochet said that he was ending a conflict. But it spread. In 1975 Chile and its neighbors agreed to hunt one another's enemies across borders. In 1976 his secret police set off a car bomb in Washington, D.C. In the 1980s some Chileans took up guns, and in 1986 they nearly killed him. Others refused, without violence. Women whose sons and husbands had disappeared stood in the street with their photographs. In 1988 Pinochet asked voters for eight more years, and 56 in every 100 said No."
+          },
+          {
+            "type": "p",
+            "html": "<strong>Spain and Uganda.</strong> In Spain, General <span class=\"kt\">Francisco Franco</span> won a civil war in 1939 and had tens of thousands of his opponents executed. He kept the Basque language out of schools and public life. In 1959 young Basques started a secret group, ETA. It later took up arms and killed more than 800 people, most of them after Franco was dead. In Uganda, General <span class=\"kt\">Idi Amin</span> (\"ee-dee ah-meen\") took power in 1971. His soldiers killed Ugandans he did not trust. Estimates of the dead run from 80,000 to 500,000, because nobody was allowed to count. In 1972 he ordered out the country's Asians, at least 50,000 people, in 90 days. In 1978 his army invaded Tanzania. Tanzania's army pushed back, and drove him from power."
+          },
+          {
+            "type": "p",
+            "html": "Look at the pattern. First there is a dispute. Then a government uses force. Then there is a bigger dispute. Force can make people quiet. That is not the same as making them agree."
+          },
+          {
+            "type": "p",
+            "html": "<strong>The business behind it.</strong> Armies need weapons, and somebody has to make them. In January 1961 Dwight Eisenhower, an American president who had been a five-star general, used his last speech in office to give a warning. The United States now had a huge army <em>and</em> a huge industry that made weapons. He called the two together the <span class=\"kt\">military-industrial complex</span>, and he warned that it could gain \"unwarranted influence,\" more power than it should have. The Soviet Union had its own. By 1986 there were about 70,000 nuclear weapons in the world. The superpowers also gave and sold guns, tanks and planes to governments and rebels far away (Topic 8.3). When one side armed a friend, the other side often did the same."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Causation",
+          "raw": "<p><strong>Find the word \"further.\"</strong> There was already a conflict in Chile, Spain and Uganda. Your job is to explain how the army's answer made it <em>bigger</em>: longer, wider, or with more people in it.</p>"
+        }
+      },
+      {
+        "number": "5",
+        "label": "2001: Terror",
+        "heading": "When Civilians Are the Target",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "The groups in this section had no country and no regular army, and they chose to attack people who were not soldiers. Using violence against civilians, to frighten many others and win a political aim, is called <span class=\"kt\">terrorism</span>."
+          },
+          {
+            "type": "p",
+            "html": "<strong>Peru.</strong> In May 1980 Peru was about to hold its first election for president in seventeen years. The night before, in a mountain village called Chuschi (\"choos-chee\"), five masked men broke into the room where the ballot boxes were kept and burned eleven of them. They belonged to <span class=\"kt\">Shining Path</span>, a communist group led by a philosophy professor, Abimael Guzmán. They wanted to destroy the government and build a new state of poor farmers."
+          },
+          {
+            "type": "p",
+            "html": "Then why would they attack poor farmers? A village with its own mayor, its own market and its own ideas did not need Shining Path. So the group killed mayors and teachers and anyone who would not obey. The army came, and it killed villagers too. In 2003 a truth commission, a group set up to find out what had happened, estimated that about 69,000 people had died. It blamed Shining Path for more than half of the deaths reported to it. Three in every four of the dead had grown up speaking Quechua (\"ketch-wah\") or another Indigenous language. Many villages armed themselves against Shining Path, and in September 1992 the police caught Guzmán."
+          },
+          {
+            "type": "p",
+            "html": "<strong>Al-Qaeda.</strong> <span class=\"kt\">Al-Qaeda</span> (\"al-kye-duh\") was started around 1988 by men who had gone to Afghanistan to fight the Soviet army. Its leader was a rich Saudi, Osama bin Laden. He wanted American soldiers out of Saudi Arabia and the region around it, and he wanted to bring down governments there that worked with the United States. In 1998 he and four others announced that it was a duty to kill Americans, \"civilians and military.\" That August, Al-Qaeda's truck bombs went off at two American embassies, in Kenya and Tanzania. They killed more than 220 people. Twelve were Americans. Most of the others were Kenyans and Tanzanians having an ordinary morning."
+          },
+          {
+            "type": "p",
+            "html": "On 11 September 2001, Al-Qaeda's hijackers killed 2,977 people from about 90 countries. Dozens of them were Muslims. Bin Laden said that he was acting for Muslims. Muslim leaders around the world answered that he was not. Four days later the chief religious official of Saudi Arabia, bin Laden's own country, said that hijacking planes and \"terrorizing innocent people\" was \"a form of injustice that cannot be tolerated by Islam.\""
+          },
+          {
+            "type": "p",
+            "html": "What did it cause? A small group cannot defeat a large country in battle. It can try to make that country strike back, hard. In October 2001 the United States and its allies went to war in Afghanistan, where Al-Qaeda had its bases. The war lasted almost twenty years and killed tens of thousands of Afghan civilians. Al-Qaeda lost its bases and its leader, and it did not get the new governments it wanted."
+          }
+        ],
+        "callout": {
+          "label": "AP Thinking, Causation",
+          "raw": "<p><strong>Explaining is not excusing.</strong> Historians ask what a group wanted and why it chose to attack civilians. Knowing the reason helps us understand what happened. It does not make it right.</p>"
+        }
+      },
+      {
+        "number": "6",
+        "label": "Put It Together",
+        "heading": "Who Was Hurt? Who Was Watching?",
+        "blocks": [
+          {
+            "type": "p",
+            "html": "Set the three days side by side one last time."
+          },
+          {
+            "type": "p",
+            "html": "<strong>1906.</strong> Who was hurt? The protesters themselves, and they had agreed to it. Who was meant to be watching? The government, and everyone who might tell it to stop."
+          },
+          {
+            "type": "p",
+            "html": "<strong>1973.</strong> Who was hurt? A country's own people. Who was meant to be watching? Anyone else who might think of speaking up."
+          },
+          {
+            "type": "p",
+            "html": "<strong>2001.</strong> Who was hurt? People who had no part in the fight. Who was meant to be watching? Governments, and people who might join."
+          },
+          {
+            "type": "p",
+            "html": "All three were answers to power or to conflict, and all three were meant to be seen. They were not the same. The first asks you to change your mind. The second tells you to be quiet. The third tries to make you afraid."
+          },
+          {
+            "type": "p",
+            "html": "Every 11 September, in Santiago, people carry photographs of men and women who never came home. In New York, families read names out loud. And in a theater in Johannesburg, a long time ago, people raised their hands."
+          }
+        ]
       }
     ],
-    "takeaway": "The 20th century produced three broad categories of reaction to existing power structures: groups and individuals who promoted nonviolence as a path to political change (Gandhi, King, Mandela, KC-6.2.V.A); militarized states whose responses to conflict intensified it rather than resolved it (Pinochet, Franco, Amin, the military–industrial complex, KC-6.2.V.C); and non-state movements that targeted civilians as an instrument of political strategy (Shining Path, Al-Qaeda, KC-6.2.V.D). The AP skill is explaining what distinguishes these categories, not what they share, but how and why each represents a different theory of how political change happens, or doesn't.",
-    "checkBadge": "Check Your Understanding",
-    "checkTitle": "Three Questions, Answer Before Moving On",
+    "takeaway": "After 1900 people and states answered power and conflict in different ways. Gandhi, King and, for a time, Mandela used <strong>nonviolence</strong>, which put pressure on leaders who had to care about who was watching. Others said <strong>no to war</strong>: a preacher, thousands of women at a fence, and a country that gave up its army. Military rulers in Chile, Spain and Uganda used <strong>force against their opponents, and the conflict grew</strong>. Shining Path and Al-Qaeda <strong>attacked civilians for political aims</strong>, and did not get the new states they wanted.",
+    "checkBadge": "Check Your Thinking",
+    "checkTitle": "Three Questions, Three Answers",
     "questions": [
       {
         "num": "01",
-        "skill": "Causation",
-        "text": "Choose two of the three CED individuals, Gandhi, Martin Luther King Jr., or Nelson Mandela. For each, explain: (a) the specific campaign or method they used; and (b) why nonviolence was a deliberate strategic choice, not just a moral stance, and how that choice created political pressure for change.",
-        "placeholder": "[Individual 1]: The specific method they used was... This created political pressure because... [Individual 2]: The specific method they used was... This created political pressure because... The strategic logic connecting both cases is..."
+        "skill": "Evidence",
+        "text": "Choose ONE: Gandhi, King or Mandela. What did people do without violence, and how did it put pressure on the people in charge?",
+        "placeholder": "I chose... People... This put pressure on... because..."
       },
       {
         "num": "02",
         "skill": "Causation",
-        "text": "Choose two of the four CED examples of militarized-state responses, Chile under Pinochet, Spain under Franco, Uganda under Idi Amin, or the buildup of the military–industrial complex and weapons trading. For each, explain how the state's response to conflict or perceived threat intensified rather than resolved it, naming the specific method used and the specific way it made the underlying situation worse.",
-        "placeholder": "[Example 1]: The state responded to [conflict/threat] by... This intensified conflict because... [Example 2]: The state responded to [conflict/threat] by... This intensified conflict because... What the two cases share: both..."
+        "text": "Choose ONE: Chile, Spain or Uganda. How did the military ruler use force, and how did the conflict get bigger afterward?",
+        "placeholder": "In... the ruler used force by... After that, the conflict got bigger because..."
       },
       {
         "num": "03",
-        "skill": "Comparison",
-        "text": "Compare the nonviolent resistance of KC-6.2.V.A with one example from KC-6.2.V.C or KC-6.2.V.D. Identify one similarity (both are reactions to existing power structures) and one fundamental difference (in method, in target, in relationship to civilian populations, or in theory of political change). What does the comparison reveal about the range of reactions the CED identifies in KC-6.2.V?",
-        "placeholder": "Similarity: both [KC-6.2.V.A example] and [KC-6.2.V.C or V.D example] are reactions to existing power structures because... Difference: while [V.A example] used [method] that [relationship to civilians], [other example] used [method] that [relationship to civilians]. What this comparison reveals about the range of reactions is..."
+        "skill": "Sourcing and Situation",
+        "text": "Go back to Chuschi in 1980 or to the embassies in 1998. Who was hurt, and who do you think was meant to be watching? Use one detail from the reading.",
+        "placeholder": "The people who were hurt were... I think the attackers wanted... to see it, because..."
       }
     ],
-    "builderBody": "After answering the three questions, build one prompt for the BeHistorical AI Coach. The prompt will include your responses and ask the coach to question, challenge, and improve your thinking without writing the final answer for you.",
     "submitNote": "Organize your thinking here, submit your final work in Canvas.",
-    "footerNote": "Topic 8.7, Global Resistance to Established Power Structures After 1900",
+    "footerNote": "",
     "navPrev": {
       "href": "../unit-8/index.html",
       "label": "&#8592; Map &amp; Geography"
@@ -1639,8 +1750,7 @@ module.exports = {
       "label": "Content Delivery &#8594;"
     },
     "lessonFile": "../unit-8/index.html",
-    "coachUrl": "https://student.magicschool.ai/s/login?joinCode=czwb9Q",
-    "padQuestionNumbers": true,
+    "padQuestionNumbers": true
   },
   "8.8": {
     "topicKey": "8.8",
