@@ -53,6 +53,6 @@ dark. **Source:** Kalra, *From Textile Mills to Taxi Ranks* (2000), on night shi
 | What | Where it is held | Which slide | Watch for |
 |---|---|---|---|
 | South Asian workers in a British mill, foundry or bus garage, 1955 to 1970 | Bradford Museums; Getty Images; Mirrorpix | 21 | Most are under copyright. Check the city and the year |
-| Filipino nurses in a United States hospital, 1966 to 1985 | Newspaper archives; Filipino American historical societies | Lecture card VI | Copyright; check that they are nurses from the Philippines and not students on a visit |
+| Filipino nurses in a United States hospital, 1966 to 1985 | Newspaper archives; Filipino American historical societies | Lecture card V | Copyright; check that they are nurses from the Philippines and not students on a visit |
 | A Nubian wooden lock and key | The Nubia Museum, Aswan; the Petrie Museum, London | 17 | Many museum examples are Egyptian and not Nubian. Read the label |
 | Jawaharlal Nehru or a village family reading the news of the border, August 1947 | Photo Division, Government of India | 7 | Many famous pictures of Partition are from Delhi, or from months later |
