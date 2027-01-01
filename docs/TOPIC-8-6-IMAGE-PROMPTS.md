@@ -1,8 +1,7 @@
 # Topic 8.6 Image Prompts: Three AI Historical Reconstructions
 
-**Written 2027-01-01**, from the story (`docs/TOPIC-8-6-STORY-DRAFT.md`) and the claim ledger. **None has been
-made yet.** The lesson and the deck are complete without them: each slide below already has a real photograph
-or a drawn shape. Upload folder: `assets/images/topics/8-6/`.
+**Written 2027-01-01**, from the story (`docs/TOPIC-8-6-STORY-DRAFT.md`) and the claim ledger. **All three were
+made by Jeff on 2027-01-01, checked against the lists below, and are in use.** The first was repaired: see the claim ledger. Upload folder: `assets/images/topics/8-6/`.
 
 - On a slide each one carries exactly `Historical Reconstruction - AI Generated`.
 - **Never in the Evidence Lab**, and never called evidence anywhere, slide notes included.
@@ -37,7 +36,7 @@ hand. **Source:** "Recollections From the Nubian Exodus," *Sudanow* (ledger rows
 
 ## 3. The night shift, Bradford, 1964
 
-**Slide:** 21, "The empire ended. The traffic did not." It is a drawing now. With this one it becomes a story beside a scene.
+**Slide:** 21, "The empire ended. The traffic did not." It was a drawn round trip. With this one it is a story beside a scene.
 **File name:** `night-shift-bradford-1964.jpg`
 **What it teaches:** the tie that kept going was made of work and of money sent home.
 

@@ -2181,10 +2181,11 @@ function keyArt(kind){
 
 /* Key tag: one real key on a luggage tag, with whose it was, where and when;
    the story in up to three steps; the owner's or a witness's words; and what
-   the key opens now. Use it again each time a key comes back. */
+   the key opens now. Use it again each time a key comes back. An optional
+   `visual` puts a picture on the tag in place of the drawn key. */
 function keyTag(s){
   const t=s.template||{},S=arr(t.steps).slice(0,3);
-  return board('key-tag','dark',pad(head(s)+grow('<div class="bht-kx"><div class="bht-kx-t"><i class="ho"></i>'+keyArt(t.key)+'<b>'+esc(t.whose)+'</b><span>'+esc(t.place)+'</span><em>'+esc(t.when)+'</em></div><div class="bht-kx-s">'+(t.quote?'<blockquote>'+rich(t.quote)+(t.by?'<cite>'+esc(t.by)+'</cite>':'')+'</blockquote>':'')+'<ol>'+S.map(x=>'<li>'+rich(x)+'</li>').join('')+'</ol></div></div><div class="bht-kx-o"><span>'+esc(t.opensLabel||'What does it open now?')+'</span><p>'+rich(t.opens)+'</p></div>')+foot(s.footer),'tight'));
+  return board('key-tag','dark',pad(head(s)+grow('<div class="bht-kx'+(t.visual?' pic':'')+'"><div class="bht-kx-t"><i class="ho"></i>'+(t.visual?frame(t.visual,'bht-kx-img',{tagPos:'tl'}):keyArt(t.key))+'<b>'+esc(t.whose)+'</b><span>'+esc(t.place)+'</span><em>'+esc(t.when)+'</em></div><div class="bht-kx-s">'+(t.quote?'<blockquote>'+rich(t.quote)+(t.by?'<cite>'+esc(t.by)+'</cite>':'')+'</blockquote>':'')+'<ol>'+S.map(x=>'<li>'+rich(x)+'</li>').join('')+'</ol></div></div><div class="bht-kx-o"><span>'+esc(t.opensLabel||'What does it open now?')+'</span><p>'+rich(t.opens)+'</p></div>')+foot(s.footer),'tight'));
 }
 
 /* Line days: a strip of calendar pages. gap: true marks the days when people
@@ -4433,6 +4434,11 @@ a.bht-lp-mod:hover,a.bht-lp-mod:focus-visible{background:rgba(201,164,106,.16);o
 .bht-key-tag .bht-h,.bht-line-days .bht-h,.bht-share-bars .bht-h,.bht-both-ways .bht-h,.bht-argument-test .bht-h,.bht-key-ring .bht-h{font-size:34u;max-width:none}
 .bht-kx{display:grid;grid-template-columns:372u minmax(0,1fr);gap:44u;align-items:center}
 .bht-kx-t{position:relative;background:#f3ead8;border-radius:14u 14u 8u 8u;padding:56u 26u 22u;text-align:center;box-shadow:0 14u 34u rgba(0,0,0,.5);transform:rotate(-1.8deg)}
+.bht-kx.pic{grid-template-columns:500u minmax(0,1fr);gap:40u}
+.bht-kx.pic{margin-top:10u}
+.bht-kx.pic .bht-kx-t{padding:48u 16u 14u;transform:rotate(-1.2deg)}
+.bht-kx-img{height:280u;border-radius:4u}
+.bht-kx-t .bht-kx-img .bht-ai{margin:0;font-size:16u;padding:5u 10u;background:rgba(16,18,19,.85);color:#f5f0e7}
 .bht-kx-t .ho{position:absolute;left:50%;top:16u;width:24u;height:24u;margin-left:-12u;border-radius:50%;background:#101213;border:4u solid #8c5a2b}
 .bht-kx-t svg{display:block;width:100%;height:auto}
 .bht-kx-t .k{fill:#6b4d1f}

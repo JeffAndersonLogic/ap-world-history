@@ -35,10 +35,10 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "subtitle": "When an empire leaves, what changes, and what keeps going?",
       "template": {
         "visual": {
-          "url": "../assets/images/commons/columns-of-refugees-from-west-punjab-903c6a.jpg",
-          "alt": "A black-and-white photograph from the air: long lines of ox carts and walking people stretch across a flat plain",
-          "credit": "Refugees from West Punjab, September 1947 · Photo Division, Government of India · Public domain",
-          "position": "50% 45%"
+          "ai": true,
+          "url": "../assets/images/topics/8-6/locked-door-lahore-1947.jpg",
+          "alt": "A historical reconstruction, AI-generated: the carved wooden doors of an old brick house are shut with a padlock. An older woman in a white sari walks away down the empty lane with a cloth bundle and a basket, and a ring of keys hangs at her waist",
+          "position": "82% 50%"
         }
       }
     },
@@ -521,7 +521,13 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "Their governments moved them to new towns, some of them hundreds of miles away.",
           "On the last day some got off the train for **one more look** at home."
         ],
-        "opens": "Nothing. The doors are at the bottom of a lake."
+        "opens": "Nothing. The doors are at the bottom of a lake.",
+        "visual": {
+          "ai": true,
+          "url": "../assets/images/topics/8-6/nubian-wooden-key-1964.jpg",
+          "alt": "A historical reconstruction, AI-generated: close up, a man's two hands hold a long wooden key with rows of wooden pegs at one end. Behind it are an open gateway painted with white shapes and a line of people walking toward a train",
+          "position": "50% 85%"
+        }
       }
     },
     {
@@ -631,36 +637,35 @@ window.BEHISTORICAL_STUDENT_DECK = {
       }
     },
     {
-      "kind": "round-trip",
+      "kind": "story-scene",
       "eyebrow": "V · The Old Door · What Kept Going",
       "title": "The empire ended. The traffic did not.",
       "footer": "Find one **economic** tie and one **cultural** tie.",
       "kc": "KC-6.2.III.B",
       "template": {
-        "home": {
-          "tag": "Home",
-          "name": "The new country",
-          "note": "Parents, a village, a house to build"
+        "side": "left",
+        "steps": [
+          {
+            "label": "Out",
+            "text": "**Workers**, and with them their languages, foods, music and faiths."
+          },
+          {
+            "label": "Home",
+            "key": true,
+            "text": "**Remittances**: money sent home for food, school and a new house."
+          },
+          {
+            "label": "Who",
+            "text": "South Asians in Britain, Algerians in France, Filipinos in the United States."
+          }
+        ],
+        "visual": {
+          "ai": true,
+          "url": "../assets/images/topics/8-6/night-shift-bradford-1964.jpg",
+          "alt": "A historical reconstruction, AI-generated: at night in a textile mill, a man with a mustache and a knitted vest mends a thread on a long machine full of white bobbins. Two more men work farther down the row, and a street lamp shines through a wet window",
+          "position": "66% 50%"
         },
-        "away": {
-          "tag": "Work",
-          "name": "The old ruler's city",
-          "note": "London, Paris, Los Angeles"
-        },
-        "out": {
-          "label": "Out",
-          "text": "**Workers** for the night shift, the building site and the hospital. Languages, foods, music and faiths go with them."
-        },
-        "back": {
-          "label": "Home",
-          "text": "**Remittances**: money sent home for food, school and a new house. Letters, visits and new ideas go with it."
-        },
-        "chipsLabel": "Three examples",
-        "chips": [
-          "South Asians in Britain",
-          "Algerians in France",
-          "Filipinos in the United States"
-        ]
+        "caption": "Bradford, England, 1964. The night shift in a woolen mill."
       }
     },
     {

@@ -117,3 +117,13 @@ Supported findings by pass: 33, 22, 15 (one of them found by both reviewers). Th
 Read only the surfaces where pass 3 found defects. All seven fixed: the slide on Tanzania and a Skill Builder fact made later aid look like a broken promise, but the Declaration says that it would still accept money (the excerpt now carries that sentence, and the slide title is "Tanzania tried to depend on itself"); the word "private" was missing from India's banks on slide 15; India's poverty is now given for 1974 and for 1994 (row 67); the notes on slide 12 give both massacres of April 1948 a number and a description; the UN *estimated* 711,000, it did not count; men from Mirpur served in the army of British India; and the third decision in BeInTheRoom no longer assumes land, a town plot or a ticket.
 
 The loop stops here under the safety valve. The passes went 33, 22, 15 and 7, and the last one found nothing large.
+
+## Jeff's three AI reconstructions, added 2027-01-01
+
+| Picture | Check | Disposition |
+|---|---|---|
+| The locked door, Lahore (slide 3, Today's Question) | Row 1 | Used, labeled, after two repairs. The keys at her waist had come out as a dark smudge, so a ring of three keys was painted there. Loose wires across the lane, which the prompt excluded, were painted out |
+| The wooden key, Nubia (slide 17) | The rows on the wooden keys and the Nubians | Used, labeled, unchanged. It sits on the key tag in place of the drawn key |
+| The night shift, Bradford (slide 21, What Kept Going) | Row 40. Kalra, p. 91: many woollen firms in Yorkshire "would have never considered operating a night-shift if it had not been for the availability of South Asian labour." Bradford's National Museum and the Society for the Study of Labour History say the same of Bradford's mills | Used, labeled, unchanged. The slide was a drawn round trip and is now a story beside the scene, with the same claims in fewer words |
+
+None is in the Evidence Lab, and none is called evidence.

@@ -215,7 +215,8 @@ window.BEHISTORICAL_TEACHING = {
         keys: ['One question for the whole day', 'Some keys are real, some are a figure of speech', 'Take one prediction'],
         land: [
           'Read the two questions aloud. The first is the story. The second is the history.',
-          'Say that three of today\'s keys are real objects that real people carried or left behind.'
+          'Say that three of today\'s keys are real objects that real people carried or left behind.',
+          'The picture is a reconstruction, not a photograph. Ask what the class sees: a locked door, a woman walking away, and keys at her waist. Do not tell her story yet. It comes after the reading.'
         ],
         ask: 'You have to leave home today and you think you will be back in a week. What do you do with your key?',
         listenFor: 'Keep it. Give it to a neighbor. Hide it. All of these come up today.'
@@ -579,7 +580,7 @@ window.BEHISTORICAL_TEACHING = {
         keys: ['About 100,000, two countries', 'Development had a price, and some paid more', 'Third real key today', 'The temples were moved stone by stone: BeSurreal'],
         land: [
           'About 50,000 people were moved in Egypt, to Kom Ombo, north of Aswan. Estimates for Sudan run from 40,000 to 70,000. Many of those went to Khashm el-Girba, in the east of the country.',
-          'The wooden keys come from an article about the Sudanese side, in the magazine Sudanow. The drawing is ours.',
+          'The wooden keys come from an article about the Sudanese side, in the magazine Sudanow. The picture is a reconstruction, not a photograph: the article names the keys, and nobody photographed this moment.',
           'Nobody crossed a new border here. Their own governments moved them. So not all displacement in new states came from a border.'
         ],
         ask: 'The dam gave power to millions of people. Who decided that the Nubians should pay for it?',
@@ -661,22 +662,23 @@ window.BEHISTORICAL_TEACHING = {
       }
     },
     {
-      phase: 'ties', kind: 'round-trip', eyebrow: 'V · The Old Door · What Kept Going', kc: M,
+      phase: 'ties', kind: 'story-scene', eyebrow: 'V · The Old Door · What Kept Going', kc: M,
       title: 'The empire ended. The traffic did not.',
       footer: 'Find one **economic** tie and one **cultural** tie.',
       template: {
-        home: { tag: 'Home', name: 'The new country', note: 'Parents, a village, a house to build' },
-        away: { tag: 'Work', name: 'The old ruler\'s city', note: 'London, Paris, Los Angeles' },
-        out: { label: 'Out', text: '**Workers** for the night shift, the building site and the hospital. Languages, foods, music and faiths go with them.' },
-        back: { label: 'Home', text: '**Remittances**: money sent home for food, school and a new house. Letters, visits and new ideas go with it.' },
-        chipsLabel: 'Three examples',
-        chips: ['South Asians in Britain', 'Algerians in France', 'Filipinos in the United States']
+        side: 'left',
+        steps: [
+          { label: 'Out', text: '**Workers**, and with them their languages, foods, music and faiths.' },
+          { label: 'Home', key: true, text: '**Remittances**: money sent home for food, school and a new house.' },
+          { label: 'Who', text: 'South Asians in Britain, Algerians in France, Filipinos in the United States.' }
+        ]
       },
       notes: {
         minutes: 2,
         keys: ['Remittances: economic', 'Language, food, faith: cultural', 'The tie ran both ways', 'Continuity, with new rules'],
         land: [
           'This is the continuity that the Key Concept names. Formal rule had ended, and the connection went on.',
+          'The picture is a reconstruction of a night shift in a woolen mill in Bradford, in the north of England. Many men from Pakistan and India worked nights there and sent part of their pay home.',
           'It was not equal. Many migrants did the work that others did not want, lived in crowded or poor housing and met racism.'
         ],
         ask: 'Who gained from this road?',
