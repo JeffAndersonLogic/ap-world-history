@@ -23,7 +23,7 @@ NARROWED, REMOVED or NEEDS JEFF.
 | 15 | Partition deaths: from 200,000 to 2 million, often given as about one million | All | Range across published estimates. Nobody counted at the time | NARROWED |
 | 16 | Refugee families were often given houses that others had fled | All | *Journal of Migration Affairs* (2021), on evacuee property in Pakistan; G. D. Khosla on Delhi | VERIFIED |
 | 17 | Ghada Karmi, age eight, left Jerusalem by taxi in late April 1948; "Mind you look after the house until I come back," her father said to Fatima | All | Karmi, *In Search of Fatima*, excerpt read at jerusalemstory.com. Her family could not agree on the exact day, so no day is given | VERIFIED |
-| 18 | Her mother left the house key with Fatima | All | Karmi, "The 1948 Exodus: A Family Story," *Journal of Palestine Studies* (1994): "my mother giving her the key to the house and asking her to look after our affairs until we returned." Seen in a search extract only, because the journal's page would not open | VERIFIED |
+| 18 | Her mother left the house key with Fatima | All | Karmi, "The 1948 Exodus: A Family Story," *Journal of Palestine Studies* (1994): "my mother giving her the key to the house and asking her to look after our affairs until we returned." Seen in a search extract, because the journal's page would not open. Second source: a review of the memoir says that she "gave the key of her house to Fatima for 'safekeeping'" | VERIFIED |
 | 19 | About 700,000 Palestinian Arabs fled or were driven out in 1948 and 1949 | All | UN Conciliation Commission, 711,000; UN Economic Survey Mission, 726,000 | VERIFIED |
 | 20 | Fighting, fear and expulsion all played a part, and historians argue over how much was planned | All | Morris; Pappé; Khalidi | NARROWED |
 | 21 | Israel did not let most of them return | All | Israeli decisions from June 1948 on; UN Resolution 194 (December 1948) called for return | VERIFIED |
@@ -72,3 +72,20 @@ NARROWED, REMOVED or NEEDS JEFF.
 | 63 | India, 1974: more than half of the people were still poor by the government's count | First & 10, lecture card IV, slide notes | Planning Commission, in the Government of India's Economic Survey tables: 54.9 percent in 1973-74 | VERIFIED |
 
 ## Review findings
+
+### Pass 1, 2027-01-01: page reviewer (11) and history reviewer (22, two of them the same as the page reviewer's)
+
+All supported, all fixed.
+
+1. India could not be answered in First & 10 question 2 and Checkpoint 2: no surface gave a problem that was not solved. Added the government's 1974 poverty count (row 63).
+2. Map words and map colors disagreed after Pakistan was given its own color. Page, key and question rewritten.
+3. Evidence Lab, *Regards*: the prompt asked for a date that was not shown. The caption now opens with it.
+4. Retelling slide said that empires drew Israel's border. Now: old lines in Cambodia, war lines in Israel. The First & 10 sentence about votes and empires now says "sometimes a war did."
+5. Slide 21 label "Also both ways" replaced. 6. Slide 18 cited a promise that the slide did not show. 7. BeSurreal question reworded. 8. Lecture card VII told students to use a ring they could not see.
+9. BeInTheRoom: "not land close to home" contradicted the new-town choice. 10. Mirpur is in the part of Kashmir that Pakistan runs, on the card too. 11. The room no longer claims skill 3.D.
+12. Baghdad: the Sayig family left on one of the first flights, so the section is dated 1950, and the 1951 freeze is told as what happened to those still waiting. 13. The quotation "We barely had anything on us" is given in full, with the family's poverty.
+14. Slide 7: flight began before 17 August. 15. Gurney was the chief secretary, not the top official. 16. The Arusha meeting was in late January 1967; the text was published on 5 February.
+17. Kalra is a sociologist. 18. The man in Kalra recalled what the trip would cost, not what he paid. 19. One wording for independence, as 15 August began. 20. "A country named for someone else's religion" removed.
+21. Ghana's dam was inaugurated in January 1966. 22. Heisa card title said the opposite of its caption. 23. The Baghdad section now has its own note on its source. 24. "With land" removed from the Lahore section.
+25. The tea stamp was first issued in 1938. 26. The wooden keys are from the Sudanese side only. 27. Slide 8's last bar is drawn to 22 and 78. 28. "Not numbered" conflicted with the deep reading. 29. French Indochina was not one colony. 30. The 17.9 million figure is from the same study.
+31. Uncertain items: the Karmi house key is confirmed by two sources (row 18); "a taxi to Damascus" and "away from the windows" were narrowed to the excerpt; the order of events in the Sayig family's first years no longer claims more than the article.

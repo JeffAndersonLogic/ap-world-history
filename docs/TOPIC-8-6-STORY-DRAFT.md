@@ -74,7 +74,7 @@ Independence is usually told as a story about flags. This is a story about keys.
 
 *Israel.* Britain had ruled Palestine since the First World War. About two thirds of the people were Arab and about one third were Jewish. Many of the Jews had come to build a national home, and many had fled Europe, where Nazi Germany murdered six million Jews. Britain could not settle the two national claims and handed the question to the United Nations. On 29 November 1947 the UN voted, 33 to 13, to divide the land into a Jewish state and an Arab state. Jewish leaders accepted the plan. Arab leaders rejected it: the Arabs were the majority, and the plan gave the larger part of the land to the other side. Fighting began the next day. On 14 May 1948, Britain's last day, a reporter asked the senior British official in Jerusalem whom he would give his office keys to. The story goes that he answered: "I shall leave them under the mat." That afternoon Jewish leaders declared the **State of Israel**. Armies from five Arab states attacked. When the fighting stopped in 1949 Israel held about 78 percent of the land, more than the plan had given it. Jordan and Egypt held the rest. The Arab state in the plan was never set up.
 
-*Cambodia.* France had ruled Cambodia, Laos and Vietnam together as Indochina. When it let go, one colony became several states. In 1949 France gave the lands around the mouth of the Mekong River to Vietnam, though Cambodia claimed them and many Khmer, the largest people of Cambodia, lived there. Cambodia became independent in November 1953, inside lines that France had drawn. There was no great flight of people across the new border that year. A new line does not always make refugees.
+*Cambodia.* France had ruled Cambodia, Laos and Vietnam together as Indochina. When it let go, Indochina came apart into several states. In 1949 France gave the lands around the mouth of the Mekong River to Vietnam, though Cambodia claimed them and many Khmer, the largest people of Cambodia, lived there. Cambodia became independent in November 1953, inside lines that France had drawn. There was no great flight of people across the new border that year. A new line does not always make refugees.
 
 **III. The key to the house (KC-6.2.III.A.ii).** In two of these places it did.
 
@@ -145,7 +145,7 @@ that it changed nothing; that refugees moved one way only; that every new border
 1. **Teacher Preflight.** 2. **BeReady** (8.5). 3. **The question** (cinematic): a ring of keys.
 4. **Road map**, six sections. 5. **First & 10.**
 6. **I** The keys at her waist.
-7. **II** Two days without a map; Palestine on paper and on the ground; one colony, several states.
+7. **II** Two days without a map; Palestine on paper and on the ground; Indochina, then several states.
 8. **III** Both directions at once; a taxi in Jerusalem; into Israel.
 9. **IV** What the new governments found; Egypt's canal and dam; India's banks; Ceylon; Tanzania.
 10. **V** Three doors to the old ruler's cities; what traveled both ways.

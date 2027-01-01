@@ -177,7 +177,7 @@ window.BEHISTORICAL_LESSON = {
           "**Pakistan.** Cyril Radcliffe, a British lawyer who had never been to India, had about five weeks to cut two provinces, Punjab and Bengal, in two. Dividing one land into separate states is called **partition**. India and Pakistan became independent in the middle of August 1947. The **Radcliffe Line** was kept back until 17 August.",
           "**Israel.** Britain ruled Palestine, where about two thirds of the people were Arabs and one third were Jews. Both called it their homeland. In November 1947 the United Nations voted to divide it. Jewish leaders accepted the plan, and Arab leaders rejected it. War began.",
           "On **14 May 1948** Britain left and Jewish leaders declared the **State of Israel**. Armies of five Arab states joined the war. In 1949 Israel held about 78 percent of the land, and Jordan and Egypt held the rest. The Arab state in the plan was never set up.",
-          "**Cambodia.** France had ruled Cambodia, Laos and Vietnam as one colony, French Indochina. In November 1953 Cambodia became independent, inside lines that France had drawn."
+          "**Cambodia.** France had ruled Cambodia, Laos and Vietnam together, as French Indochina. In November 1953 Cambodia became independent, inside lines that France had drawn."
         ],
         image: {
           title: "Tel Aviv, 14 May 1948",
@@ -257,7 +257,7 @@ window.BEHISTORICAL_LESSON = {
           "Governments changed. But inside new countries and old ones, many people still had no say. **What do you do about a power that will not listen?** That is Topic 8.7."
         ],
         image: {
-          title: "What the lake covered",
+          title: "A village that survived",
           caption: "A Nubian village on Heisa, an island near Aswan, photographed in 2018. It is one of the few old Nubian villages in Egypt that were not flooded. Photograph by Sherief H. Hassan, CC BY-SA 4.0.",
           url: "../assets/images/commons/heisa-island-aswan-3-8074d0.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:Heisa_Island_Aswan_3.jpg"
@@ -284,7 +284,7 @@ window.BEHISTORICAL_LESSON = {
 
   deepReading: {
     title: "Three Keys and a One-Way Ticket",
-    desc: "A longer companion to the First & 10. Follow four families out of four front doors: Lahore in 1947, Jerusalem in 1948, Baghdad in 1951 and a Nubian village in 1964. What did they take, who had the house afterward, and what do people do with a key that no longer opens anything? Optional, for students who want to know more.",
+    desc: "A longer companion to the First & 10. Follow four families out of four front doors: Lahore in 1947, Jerusalem in 1948, Baghdad in 1950 and a Nubian village in 1964. What did they take, who had the house afterward, and what do people do with a key that no longer opens anything? Optional, for students who want to know more.",
     url: "deep-reading-topic-8-6-newly-independent-states.html"
   },
 
@@ -303,7 +303,7 @@ window.BEHISTORICAL_LESSON = {
 
   primarySource: {
     title: "Primary Source: The Arusha Declaration, 1967",
-    intro: "In February 1967 Julius Nyerere and his party, TANU, the only party allowed in mainland Tanzania, agreed on a plan for the country at a meeting in the town of Arusha, and then published it. Within days the government took over the banks. \"External\" means from outside. \"He who pays the piper calls the tune\" means that the person who pays gets to decide. \"Self-reliance\" means depending on yourself. Dots show where words are left out.",
+    intro: "In late January 1967 Julius Nyerere and his party, TANU, the only party allowed in mainland Tanzania, agreed on a plan for the country at a meeting in the town of Arusha. They published it on 5 February. Within days the government took over the banks. \"External\" means from outside. \"He who pays the piper calls the tune\" means that the person who pays gets to decide. \"Self-reliance\" means depending on yourself. Dots show where words are left out.",
     text: "... even if it were possible for us to get enough money for our needs from external sources, is this what we really want? Independence means self-reliance. Independence cannot be real if a nation depends upon gifts and loans from another for its development. ...<br><br>How can we depend upon gifts, loans, and investments from foreign countries and foreign companies without endangering our independence? The English people have a proverb which says, 'He who pays the piper calls the tune'. How can we depend upon foreign governments and companies for the major part of our development without giving to those governments and countries a great part of our freedom to act as we please? The truth is that we cannot. ...<br><br>Between money and people it is obvious that the people and their hard work are the foundation of development, and money is one of the fruits of that hard work. From now on we shall stand upright and walk forward on our feet rather than look at this problem upside down.",
     attribution: "The Arusha Declaration, TANU, 5 February 1967, in the English version at the Marxists Internet Archive",
     sourceLinks: [

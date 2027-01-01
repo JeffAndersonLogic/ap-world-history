@@ -1383,7 +1383,7 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "A new country needs an edge. Often it was the empire on its way out, or a vote held far away, that drew one."
+            "html": "A new country needs an edge. Sometimes the empire drew one on its way out. Sometimes a war did."
           },
           {
             "type": "p",
@@ -1395,11 +1395,11 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "Britain left on 14 May 1948. The story goes that a reporter asked the top British official in Jerusalem that day who would get the keys to his office. \"I shall leave them under the mat,\" he answered. That afternoon Jewish leaders declared the <span class=\"kt\">State of Israel</span>. Armies from five Arab states joined the war. When the fighting stopped in 1949, Israel held about 78 percent of the land, more than the plan had given it. Jordan and Egypt held the rest. The Arab state in the plan was never set up."
+            "html": "Britain left on 14 May 1948. The story goes that a reporter asked a senior British official in Jerusalem, Sir Henry Gurney, who would get the keys to his office. \"I shall leave them under the mat,\" he answered. That afternoon Jewish leaders declared the <span class=\"kt\">State of Israel</span>. Armies from five Arab states joined the war. When the fighting stopped in 1949, Israel held about 78 percent of the land, more than the plan had given it. Jordan and Egypt held the rest. The Arab state in the plan was never set up."
           },
           {
             "type": "p",
-            "html": "<strong>Cambodia.</strong> France had ruled Vietnam, Laos and Cambodia together as one colony, French Indochina. When France let go, it came apart into separate states. In 1949 France had given the land around the mouth of the Mekong River to Vietnam. Cambodia claimed that land too, and many Khmer (\"kuh-mair\"), Cambodia's largest people, lived there. In November 1953 Cambodia became independent, inside lines that France had drawn. People did not flee across the new border by the million that year, as they had in Punjab. A new line does not always make refugees."
+            "html": "<strong>Cambodia.</strong> France had ruled Vietnam, Laos and Cambodia together, as French Indochina. When France let go, it came apart into separate states. In 1949 France had given the land around the mouth of the Mekong River to Vietnam. Cambodia claimed that land too, and many Khmer (\"kuh-mair\"), Cambodia's largest people, lived there. In November 1953 Cambodia became independent, inside lines that France had drawn. People did not flee across the new border by the million that year, as they had in Punjab. A new line does not always make refugees."
           }
         ],
         "callout": {
@@ -1445,7 +1445,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "<strong>Egypt.</strong> Gamal Abdel Nasser wanted to build a giant dam on the Nile River at Aswan, to store water for farms and to make electricity. In July 1956 the United States and Britain took back their offer of money for it. A week later Nasser nationalized the company that ran the Suez Canal. The ships' fees, he said, would pay for the dam. The Soviet Union lent Egypt money and sent engineers. The <span class=\"kt\">Aswan High Dam</span> was finished in 1970, and it soon made about half of Egypt's electricity. But the lake behind it drowned the homeland of about 100,000 Nubian people, in Egypt and in Sudan. Before they left, some families took the wooden keys out of their front doors, to remember."
+            "html": "<strong>Egypt.</strong> Gamal Abdel Nasser wanted to build a giant dam on the Nile River at Aswan, to store water for farms and to make electricity. In July 1956 the United States and Britain took back their offer of money for it. A week later Nasser nationalized the company that ran the Suez Canal. The ships' fees, he said, would pay for the dam. The Soviet Union lent Egypt money and sent engineers. The <span class=\"kt\">Aswan High Dam</span> was finished in 1970, and it soon made about half of Egypt's electricity. But the lake behind it drowned the homeland of about 100,000 Nubian people, in Egypt and in Sudan. In Sudan, before the trains came, some families took the wooden keys out of their front doors, to remember."
           },
           {
             "type": "p",

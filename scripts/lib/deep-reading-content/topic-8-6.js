@@ -33,7 +33,7 @@ module.exports = {
     steps: [
       `<b>01 The key that was told twice:</b> Lahore, ${n(1947)}, and a house in Delhi.`,
       `<b>02 Two sets of keys:</b> Jerusalem, ${n(1948)}.`,
-      `<b>03 The one-way ticket:</b> Baghdad, ${n(1951)}.`,
+      `<b>03 The one-way ticket:</b> Baghdad, ${n(1950)}.`,
       `<b>04 The last look:</b> Nubia, ${n(1964)}.`,
       `<b>Then the closing section</b>, which shows how to put a change and a continuity in one argument.`
     ]
@@ -69,7 +69,7 @@ module.exports = {
       ],
       useThis: {
         tool: `Two houses, one line. For any family that moved in ${n(1947)}, ask about two houses: the one that they left, and the one that they came to. Who was in each of them a year later?`,
-        limit: `This was a family with land, schooling and relatives in Delhi. Millions of people had none of these, and lived for years in camps.`,
+        limit: `This was a family with a large house, servants and relatives in Delhi. Millions of people had none of these, and lived for years in camps.`,
         comparison: `Compare section ${n('02')}. There, too, somebody was asked to look after the keys.`
       },
       terms: [
@@ -93,7 +93,7 @@ module.exports = {
           blocks: [
             { p: `Qatamon was a neighborhood of stone houses and gardens in the west of Jerusalem. Most of the people there were Palestinian Arabs, many of them Christians. Ghada Karmi, who was eight, lived there with her parents, her sister, her brother and a dog called Rex.` },
             { p: `In the winter of ${n(1948)} the fighting between Jews and Arabs came into their streets. In early January Jewish fighters blew up a hotel close by. Families began to go. One of them belonged to Emily, a good friend of Ghada's mother. Before she left, she gave the Karmis the keys to her house, which was in a safer street, in case they needed it. "It will be over," Emily told her friend. "It must end soon, and we'll be back."` },
-            { p: `By the end of March the Karmis slept on the floor, away from the windows.` }
+            { p: `By the end of March the Karmis were sleeping on the floor most nights. Shells and bullets kept them awake.` }
           ]
         },
         {
@@ -123,7 +123,7 @@ module.exports = {
       accent: 'sage',
       name: 'The One-Way Ticket',
       navLabel: 'Baghdad',
-      dates: '1950 to 1951 &nbsp;·&nbsp; Baghdad and Or Yehuda',
+      dates: '1950 &nbsp;·&nbsp; Baghdad and Israel',
       thesis: `One government said, "You may go, but you may not come back." Another said, "Welcome," and had only a tent to offer.`,
       parts: [
         {
@@ -131,22 +131,23 @@ module.exports = {
           blocks: [
             { p: `Jews had lived in Iraq for more than ${n('2,000')} years. In the early ${n('1900s')} many did well there, as traders, doctors, musicians and officials. Then it got worse. In June ${n(1941)} a mob in Baghdad killed more than a hundred Jews in two days. One of those who lived through it was a baby, Farouk Sayig, whose parents hid with their neighbors.` },
             { p: `After ${n(1948)}, when Iraq's army fought in the war against Israel, many Iraqis treated their Jewish neighbors as enemies. Jews were arrested. Many lost their jobs. In March ${n(1950)} the government passed a law: a Jew could leave Iraq, if he or she gave up being an Iraqi citizen, and could never return.` },
-            { p: `At first only a few signed up. Within a year more than ${n('100,000')} had. Then, in March ${n(1951)}, a second law froze the property of everyone who had signed. People who had owned shops and houses found that they could not sell them.` }
+            { p: `At first only a few signed up. The first planes left that May. Within a year more than ${n('100,000')} people had signed.` }
           ]
         },
         {
           heading: 'The line at the airport',
           blocks: [
-            { p: `Farouk was ten when his family left. "We took a taxi to the airport and I remember that there was a very long line at the entrance," he said. "We barely had anything on us." The plane broke down on the way, and they waited in Cyprus for two days.` },
-            { p: `In Israel they were given new names. Farouk Sayig became Baruch Meiri. They were also given a tent, in a transit camp with too little clean water. His father had been a jeweler in Baghdad. Now he was sent to do farm work, which he had never done. Then came a winter of storms. "The tent, which was our house, drifted into the Ayalon River," Baruch said, "and we were left with nothing."` },
-            { p: `A few years later the family got a real house. The boy grew up, sold newspapers and became a journalist. He told this story when he was eighty.` },
+            { p: `Farouk was ten when his family left. "We took a taxi to the airport and I remember that there was a very long line at the entrance," he said. "We barely had anything on us, no money or gold, because we didn't have anything." The family was poor. The plane broke down on the way, and they waited in Cyprus for two days.` },
+            { p: `In Israel they were given new names. Farouk Sayig became Baruch Meiri. They were also given a tent, in a transit camp with too little clean water. His father, a jeweler in Baghdad, was sent to do farm work. Then came a winter of storms. "The tent, which was our house, drifted into the Ayalon River," Baruch said, "and we were left with nothing."` },
+            { p: `Families who were still waiting in Baghdad lost more. In March ${n(1951)} a second law froze the property of everyone who had signed up to leave. People with shops and houses found that they could not sell them.` },
+            { p: `The Sayigs got a real house a few years later. The boy grew up, sold newspapers and became a journalist. He told this story when he was eighty.` },
             { p: `Not everyone tells it in the same way. Some Iraqi Jews remember that they longed to go to Israel. Others remember a country that they had loved and that had turned on them. Some were angry for years about the camps. Historians still argue about how much was fear, how much was hope, and how much was the work of governments and of Zionist groups who wanted the Jews of Iraq to come.` }
           ]
         }
       ],
       useThis: {
         tool: `Push and pull. A push drives people out of a place, and a pull draws them to another. Sort what you have just read into the two. Then ask which ones a government made.`,
-        limit: `It is tempting to add up two groups of refugees and call it even. They were different people, and neither had chosen the other's loss. Explain each movement by its own causes.`,
+        limit: `He told this at eighty, to an Israeli news site, for an anniversary of the airlift. Use it for how leaving felt, and look elsewhere for numbers. Be careful with one more thing. It is tempting to add up two groups of refugees and call it even. They were different people, and neither had chosen the other's loss. Explain each movement by its own causes.`,
         comparison: `Compare section ${n('01')}. India and Pakistan also had to house people who arrived with very little. Where did they put them?`
       },
       terms: [

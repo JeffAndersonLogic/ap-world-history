@@ -146,7 +146,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "month": "August",
             "day": "17",
             "key": true,
-            "text": "The line is **announced**. People begin to run."
+            "text": "The line is **announced**. Many have already fled. Now millions do."
           }
         ],
         "notes": [
@@ -207,13 +207,13 @@ window.BEHISTORICAL_STUDENT_DECK = {
               {
                 "name": "Jordan, Egypt",
                 "text": "about 22 percent",
-                "share": 24,
+                "share": 22,
                 "tone": "c"
               },
               {
                 "name": "Israel",
                 "text": "about 78 percent of the land",
-                "share": 76,
+                "share": 78,
                 "tone": "a"
               }
             ]
@@ -245,12 +245,12 @@ window.BEHISTORICAL_STUDENT_DECK = {
     {
       "kind": "branch-tree",
       "eyebrow": "II · The Key to the Country · Cambodia",
-      "title": "One French colony becomes several states.",
+      "title": "French Indochina becomes several states.",
       "footer": "A new border does **not always** make refugees. Nobody fled by the million here in 1953.",
       "kc": "KC-6.2.III.A.i",
       "template": {
         "claimLabel": "Before",
-        "claim": "**French Indochina**: one colony, ruled as a group.",
+        "claim": "**French Indochina**: three countries, ruled together.",
         "branches": [
           {
             "label": "Cambodia",
@@ -333,7 +333,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "by": "Ghada Karmi's father to Fatima, who worked for the family",
         "steps": [
           "Ghada was **eight**. The family were Palestinian Arabs. Gunfire had almost emptied their street.",
-          "They took a few clothes and a taxi to Damascus, in Syria.",
+          "They took a few clothes and left in a taxi, bound for Damascus, in Syria.",
           "Israel won that part of the city. The family could not go back. Fatima became a **refugee** too."
         ],
         "opens": "The house was still there. Years later Ghada found it. Other people were living in it."
@@ -512,8 +512,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "template": {
         "key": "wood",
         "whose": "A wooden door key",
-        "place": "Nubia, in Egypt and Sudan",
-        "when": "1963 to 1965",
+        "place": "Near Wadi Halfa, Sudan",
+        "when": "1964",
         "quote": "They were keen to take the wooden keys \"as souvenirs and also **to remember the life they had left behind**.\"",
         "by": "Rogia al-Shafee, a Sudanese writer, 2018",
         "steps": [

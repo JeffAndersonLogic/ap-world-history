@@ -76,7 +76,7 @@ window.BEHISTORICAL_TEACHING = {
       { label: 'II', title: 'The key to the country', kc: N, points: [
         'India and Pakistan: five weeks, one line, two days late',
         'Palestine: a plan, a war, the State of Israel',
-        'Cambodia: one colony becomes several states'
+        'Cambodia: French Indochina becomes several states'
       ] },
       { label: 'III', title: 'The key to the house', kc: D, points: [
         'Partition: millions cross in both directions',
@@ -301,7 +301,7 @@ window.BEHISTORICAL_TEACHING = {
           { month: 'August', day: '12', text: 'After about **five weeks**, the line through Punjab is ready.' },
           { month: 'August', day: '15', gap: true, text: 'Independence Day. Flags, crowds, speeches.' },
           { month: 'August', day: '16', gap: true, text: 'British leaders are still holding the map.' },
-          { month: 'August', day: '17', key: true, text: 'The line is **announced**. People begin to run.' }
+          { month: 'August', day: '17', key: true, text: 'The line is **announced**. Many have already fled. Now millions do.' }
         ],
         notes: [
           '**Partition:** dividing one land into separate states. Two big provinces, Punjab and Bengal, were cut in two.',
@@ -310,7 +310,7 @@ window.BEHISTORICAL_TEACHING = {
       },
       notes: {
         minutes: 3,
-        keys: ['Five weeks, one lawyer', 'Ready 12 August, announced 17 August', 'Pakistan independent on the 14th, India at midnight', 'Many had already begun to flee', 'Who drew it? The empire, on its way out'],
+        keys: ['Five weeks, one lawyer', 'Ready 12 August, announced 17 August', 'Pakistan celebrates on the 14th, India on the 15th', 'Many had already begun to flee', 'Who drew it? The empire, on its way out'],
         land: [
           'Radcliffe had four Indian judges beside him for each province, two chosen by the Congress and two by the Muslim League. They could not agree, so he decided.',
           'Mountbatten, the last viceroy, wanted the celebrations to come before the bad news. Historians still argue about how much harm the delay did.',
@@ -333,7 +333,7 @@ window.BEHISTORICAL_TEACHING = {
           { label: 'The UN plan', when: '29 November 1947', note: 'The vote: **33 to 13**. Jewish leaders accept. Arab leaders refuse. War breaks out.', parts: [
             { name: 'Arab state', text: 'about 43 percent of the land', share: 43, tone: 'b' }, { name: 'Jewish state', text: 'about 56 percent of the land', share: 56, tone: 'a' } ] },
           { label: 'After the war', when: '1949', note: 'Israel was declared on **14 May 1948**. The Arab state in the plan was **never set up**.', parts: [
-            { name: 'Jordan, Egypt', text: 'about 22 percent', share: 24, tone: 'c' }, { name: 'Israel', text: 'about 78 percent of the land', share: 76, tone: 'a' } ] }
+            { name: 'Jordan, Egypt', text: 'about 22 percent', share: 22, tone: 'c' }, { name: 'Israel', text: 'about 78 percent of the land', share: 78, tone: 'a' } ] }
         ]
       },
       notes: {
@@ -378,10 +378,10 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       phase: 'cambodia', kind: 'branch-tree', eyebrow: 'II · The Key to the Country · Cambodia', kc: N,
-      title: 'One French colony becomes several states.',
+      title: 'French Indochina becomes several states.',
       footer: 'A new border does **not always** make refugees. Nobody fled by the million here in 1953.',
       template: {
-        claimLabel: 'Before', claim: '**French Indochina**: one colony, ruled as a group.',
+        claimLabel: 'Before', claim: '**French Indochina**: three countries, ruled together.',
         branches: [
           { label: 'Cambodia', note: 'King Sihanouk demands full independence and wins it in 1953', items: ['Inside French-drawn lines'] },
           { label: 'Laos', note: 'Independent by 1954', items: ['Inside French-drawn lines'] },
@@ -421,12 +421,12 @@ window.BEHISTORICAL_TEACHING = {
         keys: ['Both ways, all three faiths', 'Mobs on every side', 'A range, because nobody counted', 'Displacement and resettlement, one house', 'Bengal too, over years'],
         land: [
           'Displacement is being forced out. Resettlement is being settled somewhere new. In Lahore and Delhi the same house could be part of both.',
-          'The 14.5 million comes from comparing censuses (Bharadwaj, Khwaja and Mian). Other estimates run higher, to about 18 million.',
+          'The 14.5 million comes from comparing censuses (Bharadwaj, Khwaja and Mian). The same study estimates that about 17.9 million set out. The gap of more than three million is people who were never counted as arriving.',
           'Most people in Punjab fled within a few months. In Bengal the movement went on for years.',
           'Some people hid neighbors of another faith. Others attacked people they had lived beside all their lives. Both are well documented.'
         ],
         ask: 'Why would people who had lived side by side for generations run in opposite directions?',
-        listenFor: 'They were afraid of being a minority in a country named for someone else\'s religion, and the violence proved them right. The line turned neighbors into outsiders.',
+        listenFor: 'They were afraid of being a minority that nobody would protect, and the violence made the fear worse. The line turned neighbors into outsiders.',
         ap: 'KC-6.2.III.A.ii: "in some cases led to conflict as well as population displacement and/or resettlements." Partition and Israel are named in it.'
       }
     },
@@ -439,7 +439,7 @@ window.BEHISTORICAL_TEACHING = {
         by: 'Ghada Karmi\'s father to Fatima, who worked for the family',
         steps: [
           'Ghada was **eight**. The family were Palestinian Arabs. Gunfire had almost emptied their street.',
-          'They took a few clothes and a taxi to Damascus, in Syria.',
+          'They took a few clothes and left in a taxi, bound for Damascus, in Syria.',
           'Israel won that part of the city. The family could not go back. Fatima became a **refugee** too.'
         ],
         opens: 'The house was still there. Years later Ghada found it. Other people were living in it.'
@@ -564,7 +564,7 @@ window.BEHISTORICAL_TEACHING = {
       phase: 'keyNubia', kind: 'key-tag', eyebrow: 'IV · The Key to the Economy · What the Dam Cost', kc: E,
       title: 'Some took the key out of a door that would be under water.',
       template: {
-        key: 'wood', whose: 'A wooden door key', place: 'Nubia, in Egypt and Sudan', when: '1963 to 1965',
+        key: 'wood', whose: 'A wooden door key', place: 'Near Wadi Halfa, Sudan', when: '1964',
         quote: 'They were keen to take the wooden keys "as souvenirs and also **to remember the life they had left behind**."',
         by: 'Rogia al-Shafee, a Sudanese writer, 2018',
         steps: [
@@ -699,7 +699,7 @@ window.BEHISTORICAL_TEACHING = {
         minutes: 4,
         keys: ['Claim first, then hold up one fact', 'The "because" does the work', 'Modify: partly right, needs changing', 'One fact does not settle it', 'The Skill Builder uses other countries'],
         land: [
-          'Nkrumah was still president of Ghana when he wrote this. He had been trying to build Ghana\'s own dam, with American loans. He was removed by his own army a few months after the book came out. His situation gave him reasons to care about this argument.',
+          'Nkrumah was still president of Ghana when he wrote this. He was just finishing Ghana\'s own great dam, partly with loans from the World Bank, the United States and Britain. He was removed by his own army a few months after the book came out. His situation gave him reasons to care about this argument.',
           'Supports: gives us a reason to believe it. Refutes: shows that it, or a part of it, is wrong. Modifies: partly right, and has to change.',
           'Cover the "because" lines and have pairs supply them. A student can defend a different stamp with a good reason. For example, the loan could support him: the money still came from outside.'
         ],

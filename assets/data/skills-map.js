@@ -16522,7 +16522,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "01",
           "module": "Map & Geography Check",
           "label": "Module 01, Map & Geography Check",
-          "prompt": "Find Lahore and Jerusalem. What color is the land around Lahore, and what does that color mean? Next, follow arrow 1 from end to end. Who ruled the place where it starts, before 1947? Now do the same for arrows 2 and 3, and say what the three arrows have in common. Then name one thing about a new border that this map cannot show you.",
+          "prompt": "Find Lahore and Jerusalem. Lahore sits where two colors meet. What does each color mean, and what happened there in 1947? Next, follow arrow 1 from end to end. Who ruled the place where it starts, before 1947? Now do the same for arrows 2 and 3, and say what the three arrows have in common. Then name one thing about a new border that this map cannot show you.",
           "skill": "",
           "skills": [],
           "skillRaw": "",
