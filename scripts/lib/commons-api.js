@@ -38,14 +38,18 @@ function commonsTitle(url) {
   catch { return m[1].replace(/_/g, ' ').trim(); }
 }
 
-function getJson(url, timeoutMs) {
+function getJson(url, timeoutMs, onRefusal) {
   return new Promise((resolve) => {
     const agent = url.startsWith('http://') ? http : https;
     const request = agent.request(url, { method: 'GET', headers: {
       'User-Agent': USER_AGENT,
       Accept: 'application/json'
     } }, (response) => {
-      if (response.statusCode !== 200) { response.resume(); return resolve(null); }
+      if (response.statusCode !== 200) {
+        response.resume();
+        if (onRefusal) onRefusal(response.statusCode, Number(response.headers['retry-after']) || 0);
+        return resolve(null);
+      }
       let body = '';
       response.setEncoding('utf8');
       response.on('data', (c) => { body += c; });
@@ -95,13 +99,28 @@ async function askCommons(titles, endpoint, timeoutMs) {
  * picks one. A file that resolves is not the same thing as a file that shows
  * what the caption claims, and only a person can settle the second question.
  */
+// **A refusal is not "no results".** On 2027-01-01, Topic 8.7's first run searched
+// 63 subjects, was rate limited after the first few, and printed "no results" for
+// Greenham Common and the Montgomery bus boycott. So a 429 or 503 is waited out and
+// asked again, and a search Commons never answered comes back with `unanswered`
+// set, for the caller to say so.
+const SEARCH_TRIES = 5;
+const SEARCH_WAIT_MS = process.env.COMMONS_SEARCH_WAIT_MS === undefined ? 15000 : Number(process.env.COMMONS_SEARCH_WAIT_MS);
+const pause = ms => new Promise(resolve => setTimeout(resolve, ms));
+
 async function searchFiles(query, limit, endpoint, timeoutMs) {
   const url = `${endpoint || COMMONS_API}?action=query&format=json&formatversion=2`
     + `&list=search&srnamespace=6&srlimit=${Number(limit) || 8}`
     + `&srsearch=${encodeURIComponent(query)}`;
-  const data = await getJson(url, timeoutMs);
-  const hits = data && data.query && data.query.search;
-  if (!Array.isArray(hits)) return [];
+  let hits = null;
+  for (let attempt = 1; attempt <= SEARCH_TRIES; attempt += 1) {
+    let refused = 0, after = 0;
+    const data = await getJson(url, timeoutMs, (status, retryAfter) => { refused = status; after = retryAfter; });
+    hits = data && data.query && data.query.search;
+    if (Array.isArray(hits) || (refused !== 429 && refused !== 503) || attempt === SEARCH_TRIES) break;
+    await pause(SEARCH_WAIT_MS === 0 ? 0 : Math.min(Math.max(after * 1000, SEARCH_WAIT_MS), 60000));
+  }
+  if (!Array.isArray(hits)) return Object.assign([], { unanswered: true });
   return hits.map(hit => {
     const file = String(hit.title).replace(/^File:/, '');
     return { file, page: `https://commons.wikimedia.org/wiki/File:${encodeURIComponent(file.replace(/ /g, '_'))}` };
