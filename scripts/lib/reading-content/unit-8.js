@@ -1559,7 +1559,7 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "<strong>Gandhi.</strong> The law passed, and most Indians in the Transvaal would not register. In August 1908, outside a mosque in Johannesburg, people dropped more than 2,000 of their certificates into a big iron pot and burned them. In 1913 thousands of Indian coal miners and farm workers went on strike. In 1914 the government gave in on several points. It ended a tax that had weighed on poor workers, and it agreed that Hindu and Muslim marriages were legal. Other unfair laws stayed. This method is called <span class=\"kt\">nonviolence</span>, or nonviolent resistance: you break an unjust law in public, you accept the punishment, and you do not hit back. <span class=\"kt\">Mohandas Gandhi</span> took it home to India, where in 1930 he used it against a tax on salt (Topic 7.5)."
+            "html": "<strong>Gandhi.</strong> The law passed, and most Indians in the Transvaal would not register. In August 1908, outside a mosque in Johannesburg, people dropped more than 2,000 of their certificates into a big iron pot and burned them. In 1913 thousands of Indian coal miners and farm workers went on strike. In 1914 the government gave in on several points. It ended a tax that had weighed on poor workers, and it agreed that Hindu and Muslim marriages were legal. Other unfair laws stayed. This method is called <span class=\"kt\">nonviolence</span>, or nonviolent resistance: you refuse, in public, to go along with something unjust, you accept the punishment, and you do not hit back. <span class=\"kt\">Mohandas Gandhi</span> took it home to India, where in 1930 he used it against a tax on salt (Topic 7.5)."
           },
           {
             "type": "p",
@@ -1602,7 +1602,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "<strong>One group.</strong> In 1981 a group of women walked from Wales to an air base in England called Greenham Common, where American nuclear missiles were going to be kept. They camped at the fence. On 12 December 1982 about 30,000 women held hands all the way around it, a distance of nine miles. The missiles came anyway, in 1983. In 1987 the United States and the Soviet Union signed a treaty to get rid of missiles like these, and by 1991 they were gone. How much did the women do to cause that? Historians disagree. But they kept the question in front of everybody."
+            "html": "<strong>One group.</strong> In 1981 a group of women walked from Wales to an air base in England called Greenham Common, where American nuclear missiles were going to be kept. They camped at the fence, through winter cold and mud. Many were arrested, and some went to jail. On 12 December 1982 about 30,000 women held hands all the way around it, a distance of nine miles. The missiles came anyway, in 1983. In 1987 the United States and the Soviet Union signed a treaty to get rid of missiles like these, and by 1991 they were gone. How much did the women do to cause that? Historians disagree. But they kept the question in front of everybody."
           },
           {
             "type": "p",
@@ -1629,11 +1629,11 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "Pinochet said that he was ending a conflict. But it spread. In 1975 Chile and its neighbors agreed to hunt one another's enemies across borders. In 1976 his secret police set off a car bomb in Washington, D.C. In the 1980s some Chileans took up guns, and in 1986 they nearly killed him. Others refused, without violence. Women whose sons and husbands had disappeared stood in the street with their photographs. In 1988 Pinochet asked voters for eight more years, and 56 in every 100 said No."
+            "html": "Pinochet said that he was ending a conflict. But it spread. In 1975 Chile and four other South American governments agreed to hunt one another's enemies across borders. In 1976 his secret police set off a car bomb in Washington, D.C. In the 1980s some Chileans took up guns, and in 1986 they nearly killed him. Others refused, without violence. Women whose sons and husbands had disappeared stood in the street with their photographs. In 1988 Pinochet asked voters for eight more years, and 56 in every 100 said No."
           },
           {
             "type": "p",
-            "html": "<strong>Spain and Uganda.</strong> In Spain, General <span class=\"kt\">Francisco Franco</span> won a civil war in 1939 and had tens of thousands of his opponents executed. He kept the Basque language out of schools and public life. In 1959 young Basques started a secret group, ETA. It later took up arms and killed more than 800 people, most of them after Franco was dead. In Uganda, General <span class=\"kt\">Idi Amin</span> (\"ee-dee ah-meen\") took power in 1971. His soldiers killed Ugandans he did not trust. Estimates of the dead run from 80,000 to 500,000, because nobody was allowed to count. In 1972 he ordered out the country's Asians, at least 50,000 people, in 90 days. In 1978 his army invaded Tanzania. Tanzania's army pushed back, and drove him from power."
+            "html": "<strong>Spain and Uganda.</strong> In Spain, General <span class=\"kt\">Francisco Franco</span> won a civil war in 1939 and had tens of thousands of his opponents executed. He kept the Basque language out of schools and public life. In 1959 young Basques started a secret group, ETA. It later took up arms and killed more than 800 people, most of them after Franco was dead. In Uganda, General <span class=\"kt\">Idi Amin</span> (\"ee-dee ah-meen\") took power in 1971 by overthrowing the president, Milton Obote, while he was out of the country. Obote and thousands of other Ugandans fled to Tanzania, next door. Amin's soldiers killed Ugandans he did not trust. Estimates of the dead run from 80,000 to 500,000, because nobody was allowed to count. In 1972 he ordered out the country's Asians, at least 50,000 people, in 90 days. In 1978 his army invaded Tanzania. Tanzania's army pushed back. Ugandans who had fled fought beside it, and together they drove him from power."
           },
           {
             "type": "p",
@@ -1713,7 +1713,11 @@ module.exports = {
             "type": "p",
             "html": "Every 11 September, in Santiago, people carry photographs of men and women who never came home. In New York, families read names out loud. And in a theater in Johannesburg, a long time ago, people raised their hands."
           }
-        ]
+        ],
+        "callout": {
+          "label": "AP Thinking, Causation",
+          "raw": "<p><strong>Finish one sentence.</strong> Pick one of the three days. Say what people did, and then what it caused, with the word \"so\" in the middle. If you cannot explain the \"so,\" go back and reread that section.</p>"
+        }
       }
     ],
     "takeaway": "After 1900 people and states answered power and conflict in different ways. Gandhi, King and, for a time, Mandela used <strong>nonviolence</strong>, which put pressure on leaders who had to care about who was watching. Others said <strong>no to war</strong>: a preacher, thousands of women at a fence, and a country that gave up its army. Military rulers in Chile, Spain and Uganda used <strong>force against their opponents, and the conflict grew</strong>. Shining Path and Al-Qaeda <strong>attacked civilians for political aims</strong>, and did not get the new states they wanted.",
@@ -1735,7 +1739,7 @@ module.exports = {
       {
         "num": "03",
         "skill": "Sourcing and Situation",
-        "text": "Go back to Chuschi in 1980 or to the embassies in 1998. Who was hurt, and who do you think was meant to be watching? Use one detail from the reading.",
+        "text": "Go back to Shining Path in Peru or to the embassies in 1998. Who was hurt, and who do you think was meant to be watching? Use one detail from the reading.",
         "placeholder": "The people who were hurt were... I think the attackers wanted... to see it, because..."
       }
     ],

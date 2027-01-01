@@ -103,7 +103,7 @@ window.BEHISTORICAL_TEACHING = {
       ]
     },
     vocabulary: [
-      { term: 'Nonviolence', def: 'Breaking an unjust law in public, accepting the punishment, and not hitting back.' },
+      { term: 'Nonviolence', def: 'Refusing in public to go along with something unjust, accepting the punishment, and not hitting back.' },
       { term: 'Mohandas Gandhi', def: 'The lawyer who led Indians in South Africa, and later India, in nonviolent protest.' },
       { term: 'Martin Luther King Jr.', def: 'The minister who led the Montgomery bus boycott and spoke against the war in Vietnam.' },
       { term: 'Apartheid', def: 'South African laws that separated people by race and kept almost all power for the white minority.' },
@@ -357,7 +357,7 @@ window.BEHISTORICAL_TEACHING = {
     {
       phase: 'mandela', kind: 'cause-chain', eyebrow: 'II · 1906: Refuse · Mandela\'s Turns', kc: A,
       title: 'One man, and a choice he had to make again.',
-      footer: '"Fifty years of non-violence had brought the African people nothing but more and more repressive legislation." Mandela, in court, 1964',
+      footer: '"Fifty years of non-violence had brought the African people nothing but more and more repressive legislation, and fewer and fewer rights." Mandela, in court, 1964',
       template: {
         steps: [
           { label: '1952', text: 'The Defiance Campaign. More than 8,000 people break apartheid laws and go to jail.' },
@@ -470,7 +470,7 @@ window.BEHISTORICAL_TEACHING = {
         listLabel: 'From Santiago outward',
         rings: [
           { name: 'Inside Chile', text: 'Prisoners in the **national stadium**. In the 1980s some Chileans take up guns. In 1986 they nearly kill Pinochet.' },
-          { name: 'The countries around it', text: '1975: Chile and its neighbors agree to **hunt one another\'s enemies** across borders.' },
+          { name: 'South America', text: '1975: Chile and four other governments agree to **hunt one another\'s enemies** across borders.' },
           { name: 'Washington, D.C.', text: '1976: Chile\'s secret police set off a **car bomb**. Two people die.', key: true }
         ]
       },
@@ -493,19 +493,19 @@ window.BEHISTORICAL_TEACHING = {
       footer: 'Force can make people **quiet**. That is not the same as making them **agree**.',
       template: {
         rows: [
-          { place: 'Chile', who: 'Augusto Pinochet', dispute: 'A country split over its elected president', force: 'A coup, prisons, secret police', grew: 'Killings abroad, and armed groups at home' },
-          { place: 'Spain', who: 'Francisco Franco', dispute: 'A civil war, won in 1939', force: 'Tens of thousands executed. The **Basque** language kept out of schools', grew: 'In 1959 young Basques start **ETA**. It later kills more than 800 people' },
-          { place: 'Uganda', who: 'Idi Amin', dispute: 'Rivals in the army and the government', force: 'Ugandans killed. The country\'s **Asians** ordered out in 90 days', grew: 'In 1978 he invades **Tanzania**. Its army drives him out' }
+          { place: 'Chile', who: 'Augusto Pinochet', dispute: 'A country split over its elected president', force: 'A coup, prisons, secret police', grew: '?' },
+          { place: 'Spain', who: 'Francisco Franco', dispute: 'A civil war, won in 1939', force: 'Tens of thousands executed. The **Basque** language kept out of schools', grew: '?' },
+          { place: 'Uganda', who: 'Idi Amin', dispute: 'He overthrows the president, who flees to Tanzania', force: 'Ugandans killed. The country\'s **Asians** ordered out in 90 days', grew: '?' }
         ]
       },
       notes: {
         minutes: 3,
-        keys: ['Read one row across', 'The circle grows in every row', 'ETA outlived Franco', 'Amin: 80,000 to 500,000 dead', '"Further intensified"'],
+        keys: ['Students fill the last column', 'Chile: killings abroad, armed groups', 'Spain: ETA, from 1959', 'Uganda: war with Tanzania, 1978', 'They must explain the "so"'],
         land: [
-          'Read Chile across first. Then have pairs read one row aloud as a sentence with "so" in it.',
-          'Spain: most of the people ETA killed died after Franco was dead. A conflict can outlive the person who fed it.',
+          'The last column is blank on purpose. Students fill it from the First & 10. Do Chile together: Pinochet\'s police killed opponents in other countries, and armed groups formed at home. Then pairs take Spain or Uganda and say the row as one sentence with "so" in it.',
+          'Spain: in 1959 young Basques started ETA, which later killed more than 800 people. Most of them died after Franco was dead. A conflict can outlive the person who fed it.',
           'Uganda: estimates of the dead run from 80,000 to 500,000, because nobody was allowed to count. At least 50,000 Asians were ordered out in 1972. Many had been born in Uganda or had lived there for generations.',
-          'Say "ee-dee ah-meen." Tanzanian soldiers and Ugandan exiles took the capital in April 1979.'
+          'Uganda, last column: Obote and thousands of others had fled to Tanzania. In 1978 Amin\'s army invaded Tanzania, and in April 1979 Tanzanian soldiers and Ugandan exiles took his capital. Say "ee-dee ah-meen."'
         ],
         ask: 'Pick a row. What would you have to show to prove that force caused the bigger dispute?',
         listenFor: 'That the people who fought back gave the force as their reason, or that it happened because of what the ruler did. "It came after" is not enough.',
@@ -649,7 +649,7 @@ window.BEHISTORICAL_TEACHING = {
       },
       notes: {
         minutes: 3,
-        keys: ['They wanted a hard answer', 'Afghanistan: 2001 to 2021', 'Neither got the state it wanted', 'A mufti is a senior religious judge', 'He spoke as bin Laden\'s countryman'],
+        keys: ['They wanted a hard answer', 'Afghanistan: 2001 to 2021', 'Neither got the state it wanted', 'A mufti: a senior expert in Islamic law', 'He spoke as bin Laden\'s countryman'],
         land: [
           'Compare it with slide 8. Nonviolence also gives the state a hard choice. The difference is who pays for it.',
           'Peru\'s truth commission found that Shining Path meant to provoke the army.',
@@ -693,7 +693,7 @@ window.BEHISTORICAL_TEACHING = {
       template: {
         month: 'September', day: '11', labels: ['They faced', 'They did', 'Who was hurt', 'What it caused'],
         leaves: [
-          { year: '1906', word: 'Refuse', where: 'Gandhi, King, Mandela at first', rows: ['Unfair laws', 'Broke them in public and did not hit back', 'The protesters', 'Pressure, and some laws changed. In South Africa, killings, then an armed group'] },
+          { year: '1906', word: 'Refuse', where: 'Gandhi, King, Mandela at first', rows: ['Unfair laws', 'Broke them in public and did not hit back', 'The protesters', 'Pressure, and some laws changed. In South Africa, police killings, then an armed group'] },
           { year: '1973', word: 'Crush', where: 'Pinochet, Franco, Amin', rows: ['Opponents at home', 'Used soldiers, prisons and killing', 'A country\'s own people', 'A bigger conflict: Washington, ETA, a war with Tanzania'] },
           { year: '2001', word: 'Terrorize', where: 'Shining Path, Al-Qaeda', rows: ['Governments they wanted to bring down', 'Attacked people who were not soldiers', 'People outside the fight', 'States hit back, and more civilians died. No new government'] }
         ],

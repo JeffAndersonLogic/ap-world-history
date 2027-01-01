@@ -180,8 +180,8 @@
       "alt": "A typed police form headed Police Department, City of Montgomery. Complainant: J. F. Blake. Date and time: 12-1-55, 6:06 pm. Place: In front of Empire Theatre, on Montgomery Street. The lines for person attacked and how attacked are empty. The details say: We received a call upon arrival the bus operator said he had a colored female sitting in the white section of the bus, and would not move back. We (Day and Mixon) also saw her. The bus operator signed a warrant for her. Rosa Parks, (cf) 634 Cleveland Court. Rosa Parks (cf) was charged with chapter 6 section 11 of the Montgomery City Code.",
       "url": "../assets/images/topics/8-7/rosa-parks-police-report-1955.jpg",
       "sourceUrl": "https://www.archives.gov/education/lessons/rosa-parks",
-      "caption": "The report that two officers typed on the night Rosa Parks was arrested. The bus driver, J. F. Blake, made the complaint. \"Colored\" was a common word for Black people then, and it is offensive now. The letters \"wm\" and \"cf\" stand for \"white male\" and \"colored female.\" This Empire Theatre was in Montgomery. It is not the one in Johannesburg. US National Archives, public domain.",
-      "prompt": "NOTICE which lines on the form are filled in and which are empty. What kind of crime was this form made for? NOTICE also what the officers write about the driver, and what they do not write about Rosa Parks. INFER why such a dull piece of paper could help to start something large. What would you need besides this page to explain that?"
+      "caption": "Page 1 of the report on the arrest of Rosa Parks, made on the night it happened. A second page, filled in by hand, gives her age, her job and other details. The bus driver, J. F. Blake, made the complaint. \"Colored\" was a common word for Black people then, and it is offensive now. The letters \"wm\" and \"cf\" stand for \"white male\" and \"colored female.\" This Empire Theatre was in Montgomery. It is not the one in Johannesburg. US National Archives, public domain.",
+      "prompt": "NOTICE which lines on the form are filled in and which are empty. What kind of crime was this form made for? NOTICE also what the officers write about the driver, and what they do not write about Rosa Parks on this page. INFER why such a dull piece of paper could help to start something large. What would you need besides this page to explain that?"
     },
     {
       "title": "Mandela Explains, 1964",
@@ -193,16 +193,16 @@
       ],
       "caption": "Nelson Mandela spoke from the prisoner's dock in Pretoria, South Africa, on 20 April 1964. He was on trial for sabotage, which means damaging things such as power lines on purpose. He could have been sentenced to death. \"Guerrilla warfare\" is fighting by small groups that strike and hide. \"Exhaust\" means use up. Later attacks by the group that he helped to start did kill civilians. Text: United Nations.",
       "prompt": "NOTICE the list of four kinds of violence, and which one he says his side chose. INFER what he wanted the judge, and people outside the room, to think about his group. Does this source show that nonviolence failed, or that one government would not listen? Explain.",
-      "alt": "Three quotations from Nelson Mandela's statement in court on 20 April 1964, about why his side turned from nonviolence to sabotage."
+      "alt": "Three quotations. \"... it would be unrealistic and wrong for African leaders to continue preaching peace and non-violence at a time when the Government met our peaceful demands with force.\" \"There is sabotage, there is guerrilla warfare, there is terrorism, and there is open revolution. We chose to adopt the first method and to exhaust it before taking any other decision.\" \"Sabotage did not involve loss of life, and it offered the best hope for future race relations.\""
     },
     {
       "title": "Around the Base, 1982",
       "label": "Photograph · Greenham Common, England",
-      "alt": "Women in winter coats, hats and boots stand in a long line beside a high wire fence, holding hands. Bare trees stand behind them.",
+      "alt": "Women in winter coats, hats and boots stand in a line with their backs to a high wire fence. Other women walk or wait on a muddy track beside them.",
       "url": "../assets/images/commons/embracing-the-base-greenham-common-december-1982-geograph-org-uk-75909-25d291.jpg",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Embracing_the_base%2C_Greenham_Common_December_1982_-_geograph.org.uk_-_759090.jpg",
       "caption": "12 December 1982. About 30,000 women joined hands around an air base where American nuclear missiles were going to be kept. Someone who was there took this picture and later shared it online. Photograph by ceridwen, CC BY-SA 2.0.",
-      "prompt": "NOTICE what the women are doing with their hands, and what is right behind them. NOTICE also how small a part of the line you can see. INFER who was meant to see this. How might a person who supported the missiles describe the same picture?"
+      "prompt": "NOTICE where the women are standing, and what is right behind them. NOTICE also what the caption says happened that day that you cannot see in this picture. INFER who was meant to see the whole line. How might a person who supported the missiles describe the same picture?"
     },
     {
       "title": "Wanted by the Junta, September 1973",
@@ -216,11 +216,11 @@
     {
       "title": "The Eye That Cries, Lima",
       "label": "Memorial · photographed in 2017",
-      "alt": "Rounded stones of different colors stand in a low gray base. Words are written on them by hand. The nearest stone says Tarata, 30. Another says Barrios Altos. A white rose lies in front. Behind them, long curved rows of smaller stones cover the ground.",
+      "alt": "Rounded stones of different colors stand in a low gray base. Words are written on them by hand. A stone beside a white rose says Tarata, 30. The writing on the others is only partly in view. Behind them, long curved rows of smaller stones cover the ground.",
       "url": "../assets/images/commons/memorial-el-ojo-que-llora-detalle-3-1a2462.jpg",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Memorial_El_ojo_que_llora_(detalle_3).jpg",
-      "caption": "Part of a memorial in Lima, the capital of Peru, to the victims of the years of violence from 1980 to 2000. The artist is Lika Mutal. Many stones carry a person's name. These larger ones carry the names of places. On Tarata, a street in Lima, Shining Path set off a car bomb in 1992. In Barrios Altos, a part of Lima, a secret squad of soldiers killed people at a party in 1991. Photograph by Lapalabranecesaria, CC BY-SA 4.0.",
-      "prompt": "NOTICE the two place names that you can read on the large stones, and check the caption to see who did the killing at each one. INFER why the artist put both in one memorial. People have attacked and damaged this memorial more than once. Why might a place like this make some people angry?"
+      "caption": "Part of a memorial in Lima, the capital of Peru, to the victims of the years of violence from 1980 to 2000. The artist is Lika Mutal. Many stones carry a person's name. These larger ones carry the names of places. On Tarata, a street in Lima, Shining Path set off a car bomb in 1992. Other stones remember people who were killed by soldiers. Photograph by Lapalabranecesaria, CC BY-SA 4.0.",
+      "prompt": "NOTICE the stone beside the white rose. Find its name in the caption. Who did the killing there, and who else does the caption say did some of the killing? INFER why the artist put both in one memorial. People have attacked and damaged this memorial more than once. Why might a place like this make some people angry?"
     },
     {
       "title": "Who Speaks for Muslims?",
@@ -229,9 +229,9 @@
         "Osama bin Laden and four others, February 1998: \"The ruling to kill the Americans and their allies -- civilians and military -- is an individual duty for every Muslim who can do it ...\"",
         "The chief mufti of Saudi Arabia, 15 September 2001: \"... hijacking planes, terrorizing innocent people and shedding blood, constitute a form of injustice that cannot be tolerated by Islam ...\""
       ],
-      "caption": "Both are translated from Arabic. Bin Laden had no training as a religious judge. Saudi Arabia, the country he came from, had taken away his citizenship in 1994. A mufti is a senior expert in Islamic law, and this one was the highest in Saudi Arabia, appointed by its king. \"Constitute\" means \"are.\" Texts: Federation of American Scientists; Charles Kurzman, University of North Carolina.",
+      "caption": "Both are translated from Arabic. Bin Laden had no formal training in Islamic law. Saudi Arabia, the country he came from, had taken away his citizenship in 1994. A mufti is a senior expert in Islamic law, and this one was the highest in Saudi Arabia, appointed by its king. \"Constitute\" means \"are.\" Texts: Federation of American Scientists; Charles Kurzman, University of North Carolina.",
       "prompt": "NOTICE what position each speaker holds. NOTICE also that both of them say what Islam teaches. INFER whom each one wanted to reach, and what he wanted them to do or think. Why would it matter to people all over the world that the second statement came out only four days after the attacks?",
-      "alt": "Two quotations: Osama bin Laden and others in 1998 calling for Americans to be killed, and the chief mufti of Saudi Arabia in 2001 calling the attacks a form of injustice that Islam cannot tolerate."
+      "alt": "Two quotations. Osama bin Laden and four others, February 1998: \"The ruling to kill the Americans and their allies -- civilians and military -- is an individual duty for every Muslim who can do it ...\" The chief mufti of Saudi Arabia, 15 September 2001: \"... hijacking planes, terrorizing innocent people and shedding blood, constitute a form of injustice that cannot be tolerated by Islam ...\""
     }
   ];
 

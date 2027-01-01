@@ -125,7 +125,7 @@ module.exports = {
           "heading": "Nothing to see",
           "blocks": [
             {
-              "p": "So there was no good choice for the police to get wrong. The jails did not fill up. There were no pictures to shock anybody. Reporters wrote that the city was calm, and then many of them left."
+              "p": "So the police were never stuck between two bad choices. The jails did not fill up. His officers gave the cameras little to shock anybody. (The county sheriff was different. In July <span class=\"num\">1962</span> he beat a Black lawyer, C. B. King, with a cane, and a picture of the bandaged lawyer went around the world.) Reporters wrote that the city was calm, and then many of them left."
             },
             {
               "p": "King was arrested three times. In the summer of <span class=\"num\">1962</span> he went home without the changes he had come for. Newspapers called it a defeat. He said later that they had made a mistake by protesting against everything at once: \"Our protest was so vague that we got nothing.\""
@@ -234,7 +234,7 @@ module.exports = {
               "p": "Chile's military government had written a new constitution in <span class=\"num\">1980</span>. It said that in <span class=\"num\">1988</span> the voters would be asked about one man: should he rule for eight more years, Yes or No? The commanders chose the man. It was Pinochet."
             },
             {
-              "p": "He expected to win. He had the police, the newspapers and most of television. But a vote that nobody believed would be no use to him. People in other countries were watching, and so were Chileans. So for one month each side was given fifteen minutes of television a night. The time was late, when many people are asleep."
+              "p": "He expected to win. He had the police, most of the newspapers and most of television. But a vote that nobody believed would be no use to him. People in other countries were watching, and so were Chileans. So for one month each side was given fifteen minutes of television a day. On weekdays it came late at night, when many people are asleep."
             }
           ]
         },
@@ -263,7 +263,7 @@ module.exports = {
       "useThis": {
         "tool": "Make two columns, \"what the government controlled\" and \"what it could not control.\" Put the fifteen minutes in one of them, and say why.",
         "limit": "The No side has told this story often, and there is a famous film of it. Winners remember a campaign as cleverer than it was.",
-        "comparison": "Compare Peru in <span class=\"num\">1980</span>. In one country a dictatorship lost a vote. In the other a group burned the ballots on the day that a military government was giving way to an elected one."
+        "comparison": "Compare Peru in <span class=\"num\">1980</span>. In one country a dictatorship lost a vote. In the other a group burned ballots on the night before the vote that would end a military government."
       },
       "terms": [
         [
@@ -379,7 +379,7 @@ module.exports = {
       "useThis": {
         "tool": "Find the three groups of people in this section: the ones who were the target of the message, the ones who were hurt, and the ones who watched. How much do they overlap?",
         "limit": "Numbers of injured people are estimates. Hospitals were too full to keep good records.",
-        "comparison": "Compare the stone in your lesson's card VI. Whose names would you expect to find on a memorial in Washington, and whose on the one in Nairobi?"
+        "comparison": "The memorial stone in your lesson's card VI stands near Washington, and it remembers everyone who died. Why might people in Nairobi want a memorial of their own?"
       },
       "terms": [
         [

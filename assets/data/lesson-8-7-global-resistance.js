@@ -148,7 +148,7 @@ window.BEHISTORICAL_LESSON = {
       {
         title: "II. The Choice With No Good Choice",
         bullets: [
-          "**Nonviolence**, or nonviolent resistance: you break an unjust law in public, accept the punishment, and do not hit back.",
+          "**Nonviolence**, or nonviolent resistance: you refuse in public to go along with something unjust, accept the punishment, and do not hit back.",
           "**Gandhi** in South Africa: more than 2,000 certificates burned in public in 1908, and strikes by thousands of workers in 1913. In 1914 the government gave in on several points. Other unfair laws stayed.",
           "How it puts on pressure: arrest everybody, and the jails fill up and the work stops. Leave them alone, and the law is dead. The people in charge have no good choice.",
           "**Martin Luther King Jr.** in Montgomery, Alabama, 1955 and 1956: Black riders stayed off the buses for more than a year. After a Supreme Court ruling they rode again and sat where they liked. King said that \"Gandhi in India showed it could work.\""
@@ -180,12 +180,12 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "Some people said no to war itself.",
           "**One person.** On 4 April 1967 King spoke against his own country's war in Vietnam. Major newspapers and some of his friends turned on him. He was murdered one year later.",
-          "**One group.** On 12 December 1982 about 30,000 women held hands around Greenham Common, a base in England that was going to hold American nuclear missiles. The missiles came in 1983. After a treaty in 1987 they were removed. Historians disagree about how much the women did to cause that.",
+          "**One group.** On 12 December 1982 about 30,000 women held hands around Greenham Common, a base in England that was going to hold American nuclear missiles. Many of the women who camped there were arrested, and some went to jail. The missiles came in 1983. After a treaty in 1987 they were removed. Historians disagree about how much the women did to cause that.",
           "**One state.** In December 1948 Costa Rica began to get rid of its army. Its leader, José Figueres, wanted peace, and he also wanted no generals who could overthrow him."
         ],
         image: {
           title: "Around the fence",
-          caption: "Women join hands at Greenham Common, 12 December 1982. Photograph by ceridwen, CC BY-SA 2.0.",
+          caption: "Women along the fence at Greenham Common on 12 December 1982, the day that about 30,000 joined hands around it. Photograph by ceridwen, CC BY-SA 2.0.",
           url: "../assets/images/commons/embracing-the-base-greenham-common-december-1982-geograph-org-uk-75909-25d291.jpg",
           sourceUrl: "https://commons.wikimedia.org/wiki/File:Embracing_the_base%2C_Greenham_Common_December_1982_-_geograph.org.uk_-_759090.jpg"
         }
@@ -195,7 +195,7 @@ window.BEHISTORICAL_LESSON = {
         bullets: [
           "**Chile.** Voters elected Salvador Allende, a socialist, in 1970. By 1973 the country was deeply divided, and the United States had secretly spent millions of dollars to weaken him. In the **coup** of 1973 the army took over. General **Augusto Pinochet** ruled for more than sixteen years. More than 3,000 people were killed or disappeared.",
           "Did that end the conflict? It reached other countries, even Washington, D.C., where his secret police set off a car bomb in 1976. In the 1980s some Chileans took up guns.",
-          "**Spain and Uganda.** **Francisco Franco** won a civil war in 1939, had tens of thousands executed, and kept the Basque language out of schools. In 1959 young Basques started a group that later killed more than 800 people. **Idi Amin** ruled Uganda by killing, drove out its Asians in 1972, and invaded Tanzania in 1978. Tanzania's army drove him from power.",
+          "**Spain and Uganda.** **Francisco Franco** won a civil war in 1939, had tens of thousands executed, and kept the Basque language out of schools. In 1959 young Basques started a group that later killed more than 800 people. **Idi Amin** overthrew Uganda's president in 1971, ruled by killing, drove out the country's Asians in 1972, and invaded Tanzania in 1978. Tanzanian soldiers and Ugandans who had fled drove him from power.",
           "**The business behind it.** President Eisenhower called a huge army and a huge weapons industry together the **military-industrial complex**. Both superpowers gave and sold weapons for other people's wars."
         ],
         image: {
@@ -243,7 +243,7 @@ window.BEHISTORICAL_LESSON = {
     sourceUrl: "../assets/images/instructional-maps/topic-8-7.svg",
     caption: "A BeHistorical instructional map of places in today's story, 1906 to 2001. It is drawn with modern outlines.",
     intro: "Each color is one kind of answer. Dots mark single events.",
-    prompt: "Find the two places where Gandhi and King used nonviolence. How did an idea get from one to the other, with an ocean in between? Next, find Santiago and then Washington. What links those two dots? Then find Nairobi. The embassy there was American. Who lived and worked around it? Name one thing about these events that a map cannot show you.",
+    prompt: "Make predictions first. You will check them in the First & 10. Find the two places where Gandhi and King used nonviolence. How might an idea get from one to the other, with an ocean in between? Next, find Santiago and then Washington. What might link those two dots in the 1970s? Then find Nairobi. The embassy there was American. Who lived and worked around it? Name one thing about these events that a map cannot show you.",
     notes: [
       "**Green** marks South Africa and the United States, where Gandhi, King and Mandela led nonviolent protest.",
       "**Brown** marks three countries ruled by the military leaders in today's story: Chile, Spain and Uganda.",

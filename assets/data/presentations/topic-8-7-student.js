@@ -146,7 +146,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         ],
         "visual": {
           "url": "../assets/images/commons/transvaal-protest-march-1913-b08712.jpg",
-          "alt": "A faded photograph of a long line of Indian marchers in light clothes and turbans on a wide dirt street with low buildings. Words written on the picture read: On march through Volksrust",
+          "alt": "A faded photograph of a long line of Indian marchers, some in turbans and some in caps and jackets, on a wide dirt street with low buildings. Words written on the picture read: On march through Volksrust",
           "credit": "November 1913 · Photographer not recorded · Public domain",
           "position": "12% 50%"
         },
@@ -175,7 +175,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         ],
         "visual": {
           "url": "../assets/images/commons/gandhi-and-policeman-1913-d0fd76.jpg",
-          "alt": "A faded photograph of a uniformed policeman raising his arm in front of a small man in light clothes. A long line of marchers stands behind them",
+          "alt": "A faded photograph of a uniformed policeman pointing down the road as he faces a man in a dark jacket. A long line of marchers stands behind them",
           "credit": "6 November 1913 · Photographer not recorded · Public domain",
           "position": "50% 50%"
         },
@@ -219,7 +219,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "cause-chain",
       "eyebrow": "II · 1906: Refuse · Mandela's Turns",
       "title": "One man, and a choice he had to make again.",
-      "footer": "\"Fifty years of non-violence had brought the African people nothing but more and more repressive legislation.\" Mandela, in court, 1964",
+      "footer": "\"Fifty years of non-violence had brought the African people nothing but more and more repressive legislation, and fewer and fewer rights.\" Mandela, in court, 1964",
       "kc": "KC-6.2.V.A",
       "template": {
         "steps": [
@@ -316,7 +316,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             ],
             "visual": {
               "url": "../assets/images/commons/embracing-the-base-greenham-common-december-1982-geograph-org-uk-75909-25d291.jpg",
-              "alt": "Women in winter coats stand in a long line, holding hands beside a high wire fence",
+              "alt": "Women in winter coats stand in a line along a high wire fence, beside a muddy track",
               "credit": "12 December 1982 · ceridwen · CC BY-SA 2.0",
               "position": "50% 40%"
             }
@@ -391,8 +391,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "text": "Prisoners in the **national stadium**. In the 1980s some Chileans take up guns. In 1986 they nearly kill Pinochet."
           },
           {
-            "name": "The countries around it",
-            "text": "1975: Chile and its neighbors agree to **hunt one another's enemies** across borders."
+            "name": "South America",
+            "text": "1975: Chile and four other governments agree to **hunt one another's enemies** across borders."
           },
           {
             "name": "Washington, D.C.",
@@ -415,21 +415,21 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "who": "Augusto Pinochet",
             "dispute": "A country split over its elected president",
             "force": "A coup, prisons, secret police",
-            "grew": "Killings abroad, and armed groups at home"
+            "grew": "?"
           },
           {
             "place": "Spain",
             "who": "Francisco Franco",
             "dispute": "A civil war, won in 1939",
             "force": "Tens of thousands executed. The **Basque** language kept out of schools",
-            "grew": "In 1959 young Basques start **ETA**. It later kills more than 800 people"
+            "grew": "?"
           },
           {
             "place": "Uganda",
             "who": "Idi Amin",
-            "dispute": "Rivals in the army and the government",
+            "dispute": "He overthrows the president, who flees to Tanzania",
             "force": "Ugandans killed. The country's **Asians** ordered out in 90 days",
-            "grew": "In 1978 he invades **Tanzania**. Its army drives him out"
+            "grew": "?"
           }
         ]
       }
@@ -568,7 +568,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           ],
           "visual": {
             "url": "../assets/images/commons/25th-anniversary-memorial-ceremony-for-the-1998-embassy-bombings-in-na-0304f0.jpg",
-            "alt": "A gray memorial stone with a bronze plaque that gives the date August 7, 1998, and the names of the two cities, Nairobi and Dar es Salaam",
+            "alt": "A gray memorial stone with words and a map of Africa cut into it. It gives the date August 7, 1998, and the names of the two cities, Nairobi and Dar es Salaam",
             "credit": "Memorial stone, Arlington National Cemetery · US government · Public domain",
             "position": "50% 45%"
           }
@@ -698,7 +698,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
               "Unfair laws",
               "Broke them in public and did not hit back",
               "The protesters",
-              "Pressure, and some laws changed. In South Africa, killings, then an armed group"
+              "Pressure, and some laws changed. In South Africa, police killings, then an armed group"
             ]
           },
           {

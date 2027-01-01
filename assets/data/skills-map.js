@@ -16737,7 +16737,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "02",
           "module": "First & 10, Question 3",
           "label": "Module 02, First & 10, Question 3",
-          "prompt": "Go back to Chuschi in 1980 or to the embassies in 1998. Who was hurt, and who do you think was meant to be watching? Use one detail from the reading.",
+          "prompt": "Go back to Shining Path in Peru or to the embassies in 1998. Who was hurt, and who do you think was meant to be watching? Use one detail from the reading.",
           "skill": "Sourcing",
           "skills": [
             "Sourcing"
@@ -16753,7 +16753,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "01",
           "module": "Map & Geography Check",
           "label": "Module 01, Map & Geography Check",
-          "prompt": "Find the two places where Gandhi and King used nonviolence. How did an idea get from one to the other, with an ocean in between? Next, find Santiago and then Washington. What links those two dots? Then find Nairobi. The embassy there was American. Who lived and worked around it? Name one thing about these events that a map cannot show you.",
+          "prompt": "Make predictions first. You will check them in the First & 10. Find the two places where Gandhi and King used nonviolence. How might an idea get from one to the other, with an ocean in between? Next, find Santiago and then Washington. What might link those two dots in the 1970s? Then find Nairobi. The embassy there was American. Who lived and worked around it? Name one thing about these events that a map cannot show you.",
           "skill": "",
           "skills": [],
           "skillRaw": "",

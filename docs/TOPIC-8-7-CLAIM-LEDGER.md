@@ -57,7 +57,7 @@ NARROWED, REMOVED or NEEDS JEFF.
 | 49 | Eisenhower's reading copy, page 15: the words, and that words are underlined by hand | Skill Builder, deck | Read from the scan. Sources call the copy "annotated" and do not say who did the underlining, so no surface says that Eisenhower did | NARROWED |
 | 50 | Eisenhower: five-star general, led the Allied armies in Europe, last speech 17 January 1961, new president three days later; the same speech called for a strong military | Skill Builder | Eisenhower Presidential Library | VERIFIED |
 | 51 | El Mercurio notice, 26 September 1973: "Ubicar y detener a las siguientes personas" | Evidence Lab | Read from the scan. No name is in the picture | VERIFIED |
-| 52 | El Ojo que Llora, Lima, by Lika Mutal; large stones named for Tarata (Shining Path car bomb, 1992) and Barrios Altos (soldiers' secret squad, 1991); attacked and damaged more than once | Evidence Lab, deck | Wikipedia on the memorial and on both killings. The numbers on the stones are not explained by any source found, so no surface explains them | NARROWED |
+| 52 | El Ojo que Llora, Lima, by Lika Mutal; large stones named for Tarata (Shining Path car bomb, 1992) only; other stones remember people killed by soldiers; attacked and damaged more than once | Evidence Lab, deck | Wikipedia on the memorial and on both killings. The numbers on the stones are not explained by any source found, so no surface explains them | NARROWED |
 | 53 | Gandhi was to march "on the eleventh day of this month" | Deck | mkgandhi.org, letter of 2 March 1930 | VERIFIED |
 | 54 | Figueres struck a battlement that had been loosened first; a press photographer caught it; he gave golden keys to the minister of education; the fort became the National Museum | BeSurreal | Harvard *ReVista*, "From Barracks to Museum": "(which had previously been loosened)"; Teletica | VERIFIED |
 | 55 | The hammer in the National Museum is the one he used | BeSurreal, deck | The museum's label says so; the Don Pepe Museum at his farm also says that it has the hammer. Surfaces say that the museum shows "a hammer" | NARROWED |
@@ -80,3 +80,42 @@ NARROWED, REMOVED or NEEDS JEFF.
 | 72 | María Elena Moyano: women's federation, glass of milk, peace march of 14 February 1992, killed the next day | Deep reading | Encyclopedia.com; Human Rights Watch. The figure of 300,000 at the funeral has one source, so the chapter says "huge crowds" | NARROWED |
 | 73 | Nairobi: 213 dead, 12 of them Americans, about 4,000 injured; people went to their windows after the first grenade; 11 dead in Dar es Salaam | Deep reading, deck | Standard accounts of the bombings | VERIFIED |
 | 74 | Montgomery bus 2857 is the bus | Deck | The museum's claim; the caption says so | NARROWED |
+
+## Review findings
+
+### Pass 1, page reviewer (2027-01-01): 14 findings, 14 supported
+
+| # | Finding | What was done |
+|---|---|---|
+| P1-1 | The Lima memorial card said a stone in the picture reads "Barrios Altos". The stone reads "...ngos Altos y ...che (12)" | Fixed: caption, prompt and alt text name only Tarata, which can be read. Row 52 is narrowed the same way |
+| P1-2 | The First & 10's last section printed the page builder's default callout | Fixed: a real callout, "Finish one sentence" |
+| P1-3 | Checkpoint 1 asks what the Greenham women risked and no student surface said | Fixed in the reading and the lecture card: many were arrested and some went to jail (House of Commons written answers, 16 March 1983: women from Greenham Common received into Holloway prison) |
+| P1-4 | Uganda could not be answered for Checkpoint 2: no conflict before, and no link to the war of 1978 | Fixed: Amin overthrew Milton Obote, who fled to Tanzania with thousands of others; Ugandans who had fled fought beside Tanzania's army |
+| P1-5 | Reading question 3 asked who was hurt at Chuschi, where the reading has only burned ballot boxes | Fixed: asks about Shining Path in Peru |
+| P1-6 | Slide 15 was close to a finished Checkpoint 2 answer | Fixed: the last column is blank on the slide; the notes carry it |
+| P1-7 | The room's third decision spoke of schools, which the campaign's list does not mention | Fixed |
+| P1-8 | The definition of nonviolence left out boycotts and strikes | Fixed in the reading, lecture card, vocabulary and story: refusing in public to go along with something unjust |
+| P1-9 | Slide 23 made the protest the cause of the killings | Fixed: "police killings" |
+| P1-10 | A garbled sentence on Albany's police in the deep reading | Fixed |
+| P1-11 | A deep reading question pointed to names the picture does not show | Fixed |
+| P1-12 | The two quotation cards could not be read by a screen reader | Fixed here: the full quotations are in the alt text. Course-wide it is an adjacent finding |
+| P1-13 | "Mufti" was defined two ways | Fixed: a senior expert in Islamic law |
+| P1-14 | The map questions asked for links the student had not met yet | Fixed: they are now predictions |
+
+### Pass 1, history reviewer (2027-01-01): 11 findings, 11 supported
+
+| # | Finding | What was done |
+|---|---|---|
+| H1-1 | The Greenham photograph shows nobody holding hands, and a prompt asked about hands | Fixed: caption, prompt and both alt texts say what can be seen |
+| H1-2 | Deep reading, Albany: "There were no pictures to shock anybody." A picture of the lawyer C. B. King, beaten by the county sheriff, went around the world (New Georgia Encyclopedia) | Fixed: narrowed to the city police, and the sheriff's attack is told |
+| H1-3 | The Parks police report was presented as whole. It has a second, handwritten page (National Archives) | Fixed: caption and prompt say page 1 |
+| H1-4 | Deep reading: the Chuschi ballots were burned "on the day" power changed hands. It was the night before the vote | Fixed |
+| H1-5 | Deep reading: the Chilean television slot was not always late at night | Fixed: late on weekdays |
+| H1-6 | Deep reading: Pinochet did not have all the newspapers by 1988 (Memoria Chilena) | Fixed: most of them |
+| H1-7 | "Mufti" as a judge in the slide 21 notes | Already fixed (P1-13) |
+| H1-8 | Three alt texts misdescribed their pictures (slides 7, 8, 20) | Fixed |
+| H1-9 | The 1975 agreement was not only among Chile's neighbors: Paraguay and Uruguay do not touch Chile | Fixed in the reading, story and slide 14: four other South American governments |
+| H1-10 | Slide 10 cut Mandela's sentence short with a period | Fixed: the full sentence |
+| H1-11 | Model answer: Letelier had been released and sent away, and had not escaped | Fixed in AndersonLogic-OS |
+
+Not counted as defects but made safer: the invented Parent in the room no longer boycotts the bus (no source found describes a bus boycott in Birmingham in 1963).
