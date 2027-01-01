@@ -11,8 +11,9 @@ find is in `docs/TOPIC-8-7-CLAIM-LEDGER.md`, under "Review findings". Nothing sh
 
 **Branch:** `claude/pensive-curie-xrqj2p` in both repositories (the branch this session was given, instead of
 `claude/topic-8-7-build`). Topic 8.5 is finished and not shipped, so this branch starts from its branch,
-`claude/inspiring-pasteur-b1qgyh`, and holds all of 8.5. Shipping this branch ships both topics. **Topic 8.6 is not built
-yet**, so this topic's BeReady leans only on what 8.6's Key Concepts require, and 8.6's build should hand off to 8.7.
+`claude/inspiring-pasteur-b1qgyh`, and holds all of 8.5. Shipping this branch ships both topics. **Topic 8.6 was
+built the same day in another session** (`claude/stoic-fermat-xog8u8`) and is not on this branch; its landing hands off to 8.7.
+This topic's BeReady leans only on what 8.6's Key Concepts require.
 
 **CED source:** `scripts/lib/ced-source/unit-8.js`, topic 8.7, p. 151; reasoning processes pp. 141 and 142.
 
