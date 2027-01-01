@@ -36,7 +36,7 @@ look like a known person. **Source:** the ledger's row on the two songs.
 
 ## 3. The landing strip in the dark, Biafra, 1968
 
-**Slide:** 22, "An old border, and a war to keep it." The slide has no picture now. With this one it becomes a story beside a scene.
+**Slide:** 21, "An old border, and a war to keep it." It had no picture before. With this one it is a story beside a scene.
 **File name:** `night-airstrip-biafra-1968.jpg`
 **What it teaches:** a blockade closed the roads and the ports, so food had to come at night, by air, onto a road. It shows the
 blockade, not the hunger.
