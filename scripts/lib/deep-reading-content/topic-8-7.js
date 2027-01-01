@@ -379,7 +379,7 @@ module.exports = {
       "useThis": {
         "tool": "Find the three groups of people in this section: the ones who were the target of the message, the ones who were hurt, and the ones who watched. How much do they overlap?",
         "limit": "Numbers of injured people are estimates. Hospitals were too full to keep good records.",
-        "comparison": "The memorial stone in your lesson's card VI stands near Washington, and it remembers everyone who died. Why might people in Nairobi want a memorial of their own?"
+        "comparison": "A memorial stone near Washington remembers everyone who died in the two bombings. Why might people in Nairobi want a memorial of their own?"
       },
       "terms": [
         [

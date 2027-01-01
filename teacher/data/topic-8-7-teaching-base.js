@@ -357,7 +357,7 @@ window.BEHISTORICAL_TEACHING = {
     {
       phase: 'mandela', kind: 'cause-chain', eyebrow: 'II · 1906: Refuse · Mandela\'s Turns', kc: A,
       title: 'One man, and a choice he had to make again.',
-      footer: '"Fifty years of non-violence had brought the African people nothing but more and more repressive legislation, and fewer and fewer rights." Mandela, in court, 1964',
+      footer: '"Fifty years of non-violence had brought the African people nothing but more and more repressive legislation, and fewer and fewer rights." Mandela, in court, 1964. "Repressive" laws take freedom away.',
       template: {
         steps: [
           { label: '1952', text: 'The Defiance Campaign. More than 8,000 people break apartheid laws and go to jail.' },
@@ -382,7 +382,7 @@ window.BEHISTORICAL_TEACHING = {
     },
     {
       phase: 'letter', kind: 'fine-print', eyebrow: 'II · 1906: Refuse · Read a Letter Together', kc: A,
-      title: 'Who warns an enemy first?',
+      title: 'Who warns an opponent first?',
       footer: 'He had told his opponent the day, the law and the reason. **Why would anyone do that?**',
       template: {
         docTitle: 'Letter, Gandhi to the British ruler of India, 2 March 1930',
@@ -390,10 +390,10 @@ window.BEHISTORICAL_TEACHING = {
         clauses: [
           { n: '1', text: 'DEAR FRIEND,', note: '**Audience.** He is writing to Lord Irwin, who can put him in jail.' },
           { n: '2', text: '... my ambition is no less than to convert the British people through non-violence, and thus to make them see the wrong they have done to India.', note: '**Purpose.** To change minds, not to beat an army. Whose minds?', key: true },
-          { n: '3', text: '... on the eleventh day of this month, I shall proceed ... to disregard the provisions of the salt laws.', note: '**Situation.** A tax on salt that even the poorest had to pay.' }
+          { n: '3', text: 'But if you cannot see your way to deal with these evils ... on the eleventh day of this month, I shall proceed ... to disregard the provisions of the salt laws.', note: '**Situation.** A tax on salt that even the poorest had to pay.' }
         ],
         missing: { text: '(Not part of the letter.) Who else would read this, if it were printed in newspapers?', label: 'One more reader?', note: 'A letter can have an audience that is **not** on the envelope.' },
-        source: 'Gandhi to Lord Irwin, the viceroy of India. "Provisions" are the parts of a law.'
+        source: 'Gandhi to Lord Irwin, the viceroy of India, as printed in his Selected Letters. "Provisions" are the parts of a law.'
       },
       notes: {
         minutes: 2,
@@ -495,7 +495,7 @@ window.BEHISTORICAL_TEACHING = {
         rows: [
           { place: 'Chile', who: 'Augusto Pinochet', dispute: 'A country split over its elected president', force: 'A coup, prisons, secret police', grew: '?' },
           { place: 'Spain', who: 'Francisco Franco', dispute: 'A civil war, won in 1939', force: 'Tens of thousands executed. The **Basque** language kept out of schools', grew: '?' },
-          { place: 'Uganda', who: 'Idi Amin', dispute: 'He overthrows the president, who flees to Tanzania', force: 'Ugandans killed. The country\'s **Asians** ordered out in 90 days', grew: '?' }
+          { place: 'Uganda', who: 'Idi Amin', dispute: 'Leaders already fighting over who will rule', force: 'A coup. Ugandans killed. The country\'s **Asians** ordered out', grew: '?' }
         ]
       },
       notes: {
@@ -505,7 +505,7 @@ window.BEHISTORICAL_TEACHING = {
           'The last column is blank on purpose. Students fill it from the First & 10. Do Chile together: Pinochet\'s police killed opponents in other countries, and armed groups formed at home. Then pairs take Spain or Uganda and say the row as one sentence with "so" in it.',
           'Spain: in 1959 young Basques started ETA, which later killed more than 800 people. Most of them died after Franco was dead. A conflict can outlive the person who fed it.',
           'Uganda: estimates of the dead run from 80,000 to 500,000, because nobody was allowed to count. At least 50,000 Asians were ordered out in 1972. Many had been born in Uganda or had lived there for generations.',
-          'Uganda, last column: Obote and thousands of others had fled to Tanzania. In 1978 Amin\'s army invaded Tanzania, and in April 1979 Tanzanian soldiers and Ugandan exiles took his capital. Say "ee-dee ah-meen."'
+          'Uganda, first column: in 1966 the prime minister, Milton Obote, sent the army under Amin against the king of Buganda. Amin overthrew Obote in 1971. Last column: Obote and thousands of others had fled to Tanzania. In 1978 Amin\'s army invaded Tanzania, and in April 1979 Tanzanian soldiers and Ugandan exiles took his capital. Say "ee-dee ah-meen."'
         ],
         ask: 'Pick a row. What would you have to show to prove that force caused the bigger dispute?',
         listenFor: 'That the people who fought back gave the force as their reason, or that it happened because of what the ruler did. "It came after" is not enough.',
@@ -547,7 +547,7 @@ window.BEHISTORICAL_TEACHING = {
         date: '8 June 1976',
         rooms: [
           { time: 'Noon', place: 'A private meeting', audience: 'General Pinochet and a few officials. The notes are stamped **secret**.', quote: '"The speech is not aimed at Chile. I wanted to tell you about this."' },
-          { time: 'That afternoon', place: 'The speech', audience: 'The governments of the Americas, reporters, and a US Congress that had limited **aid to Chile**.', quote: '"The condition of human rights ... has impaired our relationship with Chile and will continue to do so."' }
+          { time: 'That afternoon', place: 'The speech', audience: 'The governments of the Americas, reporters, and a US Congress that had limited **aid to Chile**.', quote: '"The condition of human rights ... has impaired [damaged] our relationship with Chile and will continue to do so."' }
         ],
         question: 'Same man, same day. What did he want **each** audience to do? Which page would you trust to tell you what he planned?'
       },
@@ -582,7 +582,7 @@ window.BEHISTORICAL_TEACHING = {
         land: [
           'Say it aloud before this section: historians explain why people did terrible things. That does not make them right.',
           'The newspaper in Lima gave the burned ballot boxes a few lines. Nobody knew what had begun.',
-          'The picture: a memorial in Lima called The Eye That Cries. The stone in front says Tarata, a street in Lima where Shining Path set off a car bomb in July 1992.',
+          'The picture: a memorial in Lima called The Eye That Cries. The stone beside the white rose says Tarata, a street in Lima where Shining Path set off a car bomb in July 1992.',
           'Abimael Guzmán taught philosophy at a university in Ayacucho. Police caught him in September 1992.'
         ],
         ask: 'Who was meant to be watching when they burned the ballots?',
@@ -693,7 +693,7 @@ window.BEHISTORICAL_TEACHING = {
       template: {
         month: 'September', day: '11', labels: ['They faced', 'They did', 'Who was hurt', 'What it caused'],
         leaves: [
-          { year: '1906', word: 'Refuse', where: 'Gandhi, King, Mandela at first', rows: ['Unfair laws', 'Broke them in public and did not hit back', 'The protesters', 'Pressure, and some laws changed. In South Africa, police killings, then an armed group'] },
+          { year: '1906', word: 'Refuse', where: 'Gandhi, King, Mandela at first', rows: ['Unfair laws', 'Broke them in public and did not hit back', 'The protesters', 'Pressure, and some laws changed. In South Africa, harsher laws. Then police killed protesters, and Mandela turned to sabotage'] },
           { year: '1973', word: 'Crush', where: 'Pinochet, Franco, Amin', rows: ['Opponents at home', 'Used soldiers, prisons and killing', 'A country\'s own people', 'A bigger conflict: Washington, ETA, a war with Tanzania'] },
           { year: '2001', word: 'Terrorize', where: 'Shining Path, Al-Qaeda', rows: ['Governments they wanted to bring down', 'Attacked people who were not soldiers', 'People outside the fight', 'States hit back, and more civilians died. No new government'] }
         ],

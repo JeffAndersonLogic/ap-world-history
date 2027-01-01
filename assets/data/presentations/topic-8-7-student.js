@@ -219,7 +219,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kind": "cause-chain",
       "eyebrow": "II · 1906: Refuse · Mandela's Turns",
       "title": "One man, and a choice he had to make again.",
-      "footer": "\"Fifty years of non-violence had brought the African people nothing but more and more repressive legislation, and fewer and fewer rights.\" Mandela, in court, 1964",
+      "footer": "\"Fifty years of non-violence had brought the African people nothing but more and more repressive legislation, and fewer and fewer rights.\" Mandela, in court, 1964. \"Repressive\" laws take freedom away.",
       "kc": "KC-6.2.V.A",
       "template": {
         "steps": [
@@ -251,7 +251,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
     {
       "kind": "fine-print",
       "eyebrow": "II · 1906: Refuse · Read a Letter Together",
-      "title": "Who warns an enemy first?",
+      "title": "Who warns an opponent first?",
       "footer": "He had told his opponent the day, the law and the reason. **Why would anyone do that?**",
       "kc": "KC-6.2.V.A",
       "template": {
@@ -272,7 +272,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "n": "3",
-            "text": "... on the eleventh day of this month, I shall proceed ... to disregard the provisions of the salt laws.",
+            "text": "But if you cannot see your way to deal with these evils ... on the eleventh day of this month, I shall proceed ... to disregard the provisions of the salt laws.",
             "note": "**Situation.** A tax on salt that even the poorest had to pay."
           }
         ],
@@ -281,7 +281,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           "label": "One more reader?",
           "note": "A letter can have an audience that is **not** on the envelope."
         },
-        "source": "Gandhi to Lord Irwin, the viceroy of India. \"Provisions\" are the parts of a law."
+        "source": "Gandhi to Lord Irwin, the viceroy of India, as printed in his Selected Letters. \"Provisions\" are the parts of a law."
       }
     },
     {
@@ -427,8 +427,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "place": "Uganda",
             "who": "Idi Amin",
-            "dispute": "He overthrows the president, who flees to Tanzania",
-            "force": "Ugandans killed. The country's **Asians** ordered out in 90 days",
+            "dispute": "Leaders already fighting over who will rule",
+            "force": "A coup. Ugandans killed. The country's **Asians** ordered out",
             "grew": "?"
           }
         ]
@@ -490,7 +490,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "time": "That afternoon",
             "place": "The speech",
             "audience": "The governments of the Americas, reporters, and a US Congress that had limited **aid to Chile**.",
-            "quote": "\"The condition of human rights ... has impaired our relationship with Chile and will continue to do so.\""
+            "quote": "\"The condition of human rights ... has impaired [damaged] our relationship with Chile and will continue to do so.\""
           }
         ],
         "question": "Same man, same day. What did he want **each** audience to do? Which page would you trust to tell you what he planned?"
@@ -523,9 +523,9 @@ window.BEHISTORICAL_STUDENT_DECK = {
         ],
         "visual": {
           "url": "../assets/images/commons/memorial-el-ojo-que-llora-detalle-3-1a2462.jpg",
-          "alt": "Rounded gray stones with names written on them lie in rows on the ground. A white rose lies on one of them. The nearest stone reads Tarata",
+          "alt": "Rounded gray stones with names written on them lie in rows on the ground. A white rose lies on one of them. The stone beside the rose reads Tarata",
           "credit": "El Ojo que Llora, Lima · Photo 2017, Lapalabranecesaria · CC BY-SA 4.0",
-          "position": "50% 55%"
+          "position": "78% 55%"
         },
         "caption": "A memorial in Lima to the victims of this war. Stones carry the names of people and places."
       }
@@ -698,7 +698,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
               "Unfair laws",
               "Broke them in public and did not hit back",
               "The protesters",
-              "Pressure, and some laws changed. In South Africa, police killings, then an armed group"
+              "Pressure, and some laws changed. In South Africa, harsher laws. Then police killed protesters, and Mandela turned to sabotage"
             ]
           },
           {

@@ -80,6 +80,10 @@ NARROWED, REMOVED or NEEDS JEFF.
 | 72 | María Elena Moyano: women's federation, glass of milk, peace march of 14 February 1992, killed the next day | Deep reading | Encyclopedia.com; Human Rights Watch. The figure of 300,000 at the funeral has one source, so the chapter says "huge crowds" | NARROWED |
 | 73 | Nairobi: 213 dead, 12 of them Americans, about 4,000 injured; people went to their windows after the first grenade; 11 dead in Dar es Salaam | Deep reading, deck | Standard accounts of the bombings | VERIFIED |
 | 74 | Montgomery bus 2857 is the bus | Deck | The museum's claim; the caption says so | NARROWED |
+| 75 | In 1966 Obote sent the army, with Amin leading, against the palace of the king of Buganda; Obote made himself president; Amin overthrew him in January 1971 while he was abroad; Obote and about 20,000 refugees went to Tanzania | Reading, lecture card, slide 15, model answer | Wikipedia, *Mengo Crisis* and *Idi Amin*, citing Southall, Okoth and Peterson | VERIFIED |
+| 76 | Ugandans who had fled fought beside Tanzania's army in 1978 and 1979 | Reading, lecture card, slide 15 notes | Wikipedia, *Uganda-Tanzania War* (joint Tanzanian and UNLF force took Kampala) | VERIFIED |
+| 77 | Many Greenham women were arrested and some went to jail | Reading, lecture card | House of Commons written answers, 16 March 1983 (received into Holloway prison); 34 arrested in March 1982 | VERIFIED |
+| 78 | In July 1962 the county sheriff beat the lawyer C. B. King with a cane, and the picture went around the world | Deep reading | New Georgia Encyclopedia, *C. B. King* | VERIFIED |
 
 ## Review findings
 
@@ -119,3 +123,17 @@ NARROWED, REMOVED or NEEDS JEFF.
 | H1-11 | Model answer: Letelier had been released and sent away, and had not escaped | Fixed in AndersonLogic-OS |
 
 Not counted as defects but made safer: the invented Parent in the room no longer boycotts the bus (no source found describes a bus boycott in Birmingham in 1963).
+
+### Pass 2, page reviewer (2027-01-01): 9 findings, 8 supported, 1 rejected
+
+| # | Finding | What was done |
+|---|---|---|
+| P2-1 | No surface said what the conflict in Uganda was before the coup | Fixed in the reading, lecture card, slide 15, story and model answer (row 75) |
+| P2-2 | Slide 23 still read as if nonviolence caused the killings | Fixed: harsher laws, then police killed protesters, then sabotage |
+| P2-3 | Slide 11: "thus to make them see" has an added "to" | Rejected: that is the wording of Gandhi's *Selected Letters* (mkgandhi.org, no. 62). Another edition prints "thus make them see". The slide now names the edition |
+| P2-4 | Slide 11 cut the condition off Gandhi's warning | Fixed: "But if you cannot see your way to deal with these evils ..." |
+| P2-5 | Slide 18's notes and alt text pointed to the wrong stone | Fixed, and the picture is moved so that the Tarata stone shows whole |
+| P2-6 | Slide 11's title called Irwin an enemy | Fixed: an opponent |
+| P2-7 | "Impaired" and "repressive" were explained only in the notes | Fixed on the slides |
+| P2-8 | Checkpoint 2's "the government's answer" did not fit the weapons choice | Fixed: "the use of force, or of more weapons" |
+| P2-9 | The deep reading pointed to a lecture card that eBook readers do not have | Fixed |

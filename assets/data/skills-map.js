@@ -16648,7 +16648,7 @@ window.BEHISTORICAL_SKILLS_MAP = {
           "ord": "10",
           "module": "Checkpoint 2",
           "label": "Module 10, Checkpoint 2",
-          "prompt": "Write two paragraphs. (1) Choose ONE: Chile under Augusto Pinochet, Spain under Francisco Franco, Uganda under Idi Amin, or the buildup of weapons during the Cold War. Say what the conflict was before. Then explain how the government's answer made it bigger: longer, wider, or with more people in it. (2) Choose ONE movement: Shining Path or Al-Qaeda. Explain what it wanted, why it attacked people who were not soldiers, and what came of it. In both paragraphs, show how one thing led to another.",
+          "prompt": "Write two paragraphs. (1) Choose ONE: Chile under Augusto Pinochet, Spain under Francisco Franco, Uganda under Idi Amin, or the buildup of weapons during the Cold War. Say what the conflict was before. Then explain how the use of force, or of more weapons, made it bigger: longer, wider, or with more people in it. (2) Choose ONE movement: Shining Path or Al-Qaeda. Explain what it wanted, why it attacked people who were not soldiers, and what came of it. In both paragraphs, show how one thing led to another.",
           "skill": "",
           "skills": [],
           "skillRaw": "",

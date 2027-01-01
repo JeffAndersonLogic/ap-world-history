@@ -156,7 +156,7 @@
       cardDesc: "How one government made a conflict bigger, and why one movement attacked civilians.",
       learningTargets: [lesson.learningTargets[1].target, lesson.learningTargets[2].target],
       successCriteria: [lesson.successCriteria[2].criteria, lesson.successCriteria[3].criteria],
-      prompt: "Write two paragraphs. (1) Choose ONE: Chile under Augusto Pinochet, Spain under Francisco Franco, Uganda under Idi Amin, or the buildup of weapons during the Cold War. Say what the conflict was before. Then explain how the government's answer made it bigger: longer, wider, or with more people in it. (2) Choose ONE movement: Shining Path or Al-Qaeda. Explain what it wanted, why it attacked people who were not soldiers, and what came of it. In both paragraphs, show how one thing led to another.",
+      prompt: "Write two paragraphs. (1) Choose ONE: Chile under Augusto Pinochet, Spain under Francisco Franco, Uganda under Idi Amin, or the buildup of weapons during the Cold War. Say what the conflict was before. Then explain how the use of force, or of more weapons, made it bigger: longer, wider, or with more people in it. (2) Choose ONE movement: Shining Path or Al-Qaeda. Explain what it wanted, why it attacked people who were not soldiers, and what came of it. In both paragraphs, show how one thing led to another.",
       responseType: 'Checkpoint 2',
       skill: "Causation",
       terms: ["coup", "Augusto Pinochet", "Salvador Allende", "secret police", "Francisco Franco", "Basque", "ETA", "Idi Amin", "Tanzania", "military-industrial complex", "Shining Path", "Peru", "Al-Qaeda", "Osama bin Laden", "terrorism", "civilians", "led to", "because"],
