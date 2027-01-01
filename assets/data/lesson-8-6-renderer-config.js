@@ -212,7 +212,7 @@
     "url": "../assets/images/commons/ceylon-tea-stamp-1947-093419.jpg",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceylon_Tea_Stamp_1947.jpg",
     "caption": "Ceylon was a British colony until 1948 and is now called Sri Lanka. \"Plucking\" means picking. The man in the oval is George VI, the king of Britain. Most tea pickers on the big estates were Tamils, whose families had come from southern India to do this work. The stamp was first issued in 1938. Public domain.",
-    "prompt": "NOTICE the two people on the stamp. Where is each one placed, and which one does the caption name? INFER what the British government of Ceylon wanted people to know about the colony. In 1975 the tea estates got a new owner. Which parts of this picture would have to change, and which would stay the same?"
+    "prompt": "NOTICE the two people on the stamp. Where is each one placed? Who is a famous person, and who is shown only by the work she does? INFER what the British government of Ceylon wanted people to know about the colony. In 1975 the tea estates got a new owner. Which parts of this picture would have to change, and which would stay the same?"
   },
   {
     "title": "A Ujamaa Village, 1976",

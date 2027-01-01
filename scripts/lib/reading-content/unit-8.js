@@ -1472,7 +1472,7 @@ module.exports = {
         "blocks": [
           {
             "type": "p",
-            "html": "One door had been open before independence, and it stayed open after. Historians call the country that ruled an empire the <span class=\"kt\">metropole</span>. People from the old colonies kept moving there, mostly to its big cities. Of course this door had no real key. But it did have rules, and governments could open it or close it."
+            "html": "One road did not close when independence came. Historians call the country that ruled an empire the <span class=\"kt\">metropole</span>. People from the old colonies kept moving there, mostly to its big cities. Call it the old door. It had no real key. But it did have rules, and governments could open it wide or almost shut it."
           },
           {
             "type": "p",
@@ -1484,7 +1484,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "<strong>Filipinos to the United States.</strong> The United States ruled the Philippines until 1946. It had opened nursing schools there that taught in English, in the American way. In 1965 a new American law opened the door wider, and American hospitals were short of nurses. Between 1966 and 1985 more than 25,000 Filipino nurses came."
+            "html": "<strong>Filipinos to the United States.</strong> The United States ruled the Philippines until 1946. It had opened nursing schools there that taught in English, in the American way. From 1934 its laws let very few Filipinos settle in America. In 1965 a new American law opened the door again, and American hospitals were short of nurses. Between 1966 and 1985 more than 25,000 Filipino nurses came."
           },
           {
             "type": "p",
@@ -1511,7 +1511,7 @@ module.exports = {
           },
           {
             "type": "p",
-            "html": "Try one. In July 1956 the United States and Britain took back the money for Egypt's dam. Leaders in Washington and London could put a stop to a new country's biggest plan. That supports Nkrumah. But what about the week after, when Nasser took the canal? What about India's banks, or Sri Lanka's tea?"
+            "html": "Try one. In July 1956 the United States and Britain took back the money for Egypt's dam. Leaders in Washington and London could take away the money for a new country's biggest plan. That supports Nkrumah. But what about the week after, when Nasser took the canal? What about India's banks, or Sri Lanka's tea?"
           },
           {
             "type": "p",

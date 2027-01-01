@@ -314,7 +314,7 @@ window.BEHISTORICAL_LESSON = {
     ],
     questions: [
       "What is the claim in the first paragraph? Put it in your own words, in one sentence.",
-      "Why would an African leader choose an English proverb to make his point? Think about who ruled Tanzania before 1961, and who might read the English version.",
+      "Britain ruled the mainland of Tanzania until 1961. Why might an African leader choose an English proverb to make his point? Think about who might read the English version.",
       "Hold one fact from the lesson up against this argument. From 1973 the government ordered families to move into new villages. Does that support, modify or refute the idea that \"the people and their hard work are the foundation of development\"? Explain why."
     ]
   }

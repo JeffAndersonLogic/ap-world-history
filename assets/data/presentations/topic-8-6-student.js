@@ -427,7 +427,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "name": "Oil",
-            "year": "Ceylon, 1961",
+            "year": "Sri Lanka, 1961",
             "took": "Bandaranaike sets up a state oil company",
             "from": "US and British firms"
           },
@@ -669,14 +669,14 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "title": "Did new countries get all the keys? Test it with Egypt.",
       "kc": "Unit 8: Learning Objective H",
       "template": {
-        "claim": "A new state looks independent. \"In reality its economic system and thus its political policy is directed **from outside**.\"",
-        "by": "Kwame Nkrumah, leader of Ghana, Neo-Colonialism, 1965. The first sentence is our short version.",
+        "claim": "A new state may look independent. But \"in reality its economic system and thus its political policy is directed **from outside**.\"",
+        "by": "Kwame Nkrumah, leader of Ghana, Neo-Colonialism, 1965. The words before the quotation are our short version.",
         "cards": [
           {
             "verdict": "supports",
             "name": "The offer, July 1956",
             "fact": "The United States and Britain take back the money for the dam.",
-            "because": "leaders in other countries could stop Egypt's biggest plan."
+            "because": "leaders in other countries could take away the money for Egypt's biggest plan."
           },
           {
             "verdict": "refutes",
@@ -709,13 +709,13 @@ window.BEHISTORICAL_STUDENT_DECK = {
             "name": "The country",
             "note": "Pakistan, Israel, Cambodia",
             "before": "Britain and France ruled",
-            "after": "New governments",
-            "kept": "Some old lines (Cambodia). War made others (Israel)"
+            "after": "New governments. Some new lines (Punjab, Israel)",
+            "kept": "Some old lines (Cambodia)"
           },
           {
             "name": "The house",
             "note": "Punjab, Bengal, Palestine",
-            "before": "Families on both sides of a new line",
+            "before": "The families who had lived there",
             "after": "Strangers, often refugees too",
             "kept": "Memory and claims"
           },
@@ -729,8 +729,8 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "name": "The old door",
             "note": "Britain, France, United States",
-            "before": "Open to people from the empire",
-            "after": "Open, with new rules",
+            "before": "A road that the empire had built",
+            "after": "Still used, with rules that changed",
             "kept": "Workers out, money home"
           }
         ]
@@ -746,7 +746,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
         "largeLabels": true,
         "frame": "{{the fact}} {{supports, modifies or refutes}} the argument that {{the claim, in your own words}}, because {{what the fact shows about the claim}}.",
         "exampleLabel": "Filled in, for Egypt",
-        "example": "**The canal takeover of 1956** **refutes part of** the argument that **new states were run from outside**, because **Egypt made this choice itself, and Britain and France could not undo it**."
+        "example": "**The canal takeover of 1956** **refutes part of** the argument that **many new states were run from outside**, because **Egypt made this choice itself, and Britain and France could not undo it**."
       }
     },
     {

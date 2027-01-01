@@ -516,7 +516,7 @@ window.BEHISTORICAL_TEACHING = {
         plate: 'Four new states, 1956 to 1975',
         levers: [
           { name: 'Canal', year: 'Egypt, 1956', took: 'Nasser takes the Suez Canal company', from: 'French investors, British government' },
-          { name: 'Oil', year: 'Ceylon, 1961', took: 'Bandaranaike sets up a state oil company', from: 'US and British firms' },
+          { name: 'Oil', year: 'Sri Lanka, 1961', took: 'Bandaranaike sets up a state oil company', from: 'US and British firms' },
           { name: 'Banks', year: 'Tanzania, 1967', took: 'Nyerere\'s government takes the banks', from: 'Mostly foreign owners' },
           { name: 'Banks', year: 'India, 1969', took: 'Indira Gandhi takes the 14 largest private banks', from: 'Indian business owners', key: true },
           { name: 'Tea', year: 'Sri Lanka, 1975', took: 'The government takes the big estates', from: 'British and local companies' }
@@ -687,10 +687,10 @@ window.BEHISTORICAL_TEACHING = {
       phase: 'argument', kind: 'argument-test', eyebrow: 'VI · Whose Argument Holds?', kc: H,
       title: 'Did new countries get all the keys? Test it with Egypt.',
       template: {
-        claim: 'A new state looks independent. "In reality its economic system and thus its political policy is directed **from outside**."',
-        by: 'Kwame Nkrumah, leader of Ghana, Neo-Colonialism, 1965. The first sentence is our short version.',
+        claim: 'A new state may look independent. But "in reality its economic system and thus its political policy is directed **from outside**."',
+        by: 'Kwame Nkrumah, leader of Ghana, Neo-Colonialism, 1965. The words before the quotation are our short version.',
         cards: [
-          { verdict: 'supports', name: 'The offer, July 1956', fact: 'The United States and Britain take back the money for the dam.', because: 'leaders in other countries could stop Egypt\'s biggest plan.' },
+          { verdict: 'supports', name: 'The offer, July 1956', fact: 'The United States and Britain take back the money for the dam.', because: 'leaders in other countries could take away the money for Egypt\'s biggest plan.' },
           { verdict: 'refutes', name: 'The canal, a week later', fact: 'Nasser nationalizes the canal company, and Egypt keeps it.', because: 'Egypt chose this policy itself, against the wishes of Britain and France.' },
           { verdict: 'modifies', name: 'The Soviet loan, 1958', fact: 'Egypt builds the dam with Soviet money and engineers.', because: 'it still needed outside help, but it could choose between lenders.' }
         ]
@@ -714,10 +714,10 @@ window.BEHISTORICAL_TEACHING = {
       template: {
         heads: ['Before', 'After', 'Kept going'],
         keys: [
-          { name: 'The country', note: 'Pakistan, Israel, Cambodia', before: 'Britain and France ruled', after: 'New governments', kept: 'Some old lines (Cambodia). War made others (Israel)' },
-          { name: 'The house', note: 'Punjab, Bengal, Palestine', before: 'Families on both sides of a new line', after: 'Strangers, often refugees too', kept: 'Memory and claims' },
+          { name: 'The country', note: 'Pakistan, Israel, Cambodia', before: 'Britain and France ruled', after: 'New governments. Some new lines (Punjab, Israel)', kept: 'Some old lines (Cambodia)' },
+          { name: 'The house', note: 'Punjab, Bengal, Palestine', before: 'The families who had lived there', after: 'Strangers, often refugees too', kept: 'Memory and claims' },
           { name: 'The economy', note: 'Egypt, India, Tanzania, Sri Lanka', before: 'Foreign companies, and some local owners', after: 'The government', kept: 'The same crops; loans from outside' },
-          { name: 'The old door', note: 'Britain, France, United States', before: 'Open to people from the empire', after: 'Open, with new rules', kept: 'Workers out, money home' }
+          { name: 'The old door', note: 'Britain, France, United States', before: 'A road that the empire had built', after: 'Still used, with rules that changed', kept: 'Workers out, money home' }
         ]
       },
       notes: {
@@ -739,7 +739,7 @@ window.BEHISTORICAL_TEACHING = {
         largeLabels: true,
         frame: '{{the fact}} {{supports, modifies or refutes}} the argument that {{the claim, in your own words}}, because {{what the fact shows about the claim}}.',
         exampleLabel: 'Filled in, for Egypt',
-        example: '**The canal takeover of 1956** **refutes part of** the argument that **new states were run from outside**, because **Egypt made this choice itself, and Britain and France could not undo it**.'
+        example: '**The canal takeover of 1956** **refutes part of** the argument that **many new states were run from outside**, because **Egypt made this choice itself, and Britain and France could not undo it**.'
       },
       notes: {
         minutes: 1,

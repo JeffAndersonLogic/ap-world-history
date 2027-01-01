@@ -71,6 +71,8 @@ NARROWED, REMOVED or NEEDS JEFF.
 
 | 63 | India, 1974: more than half of the people were still poor by the government's count | First & 10, lecture card IV, slide notes | Planning Commission, in the Government of India's Economic Survey tables: 54.9 percent in 1973-74 | VERIFIED |
 
+| 64 | From 1934 United States law let very few Filipinos settle | First & 10 | Tydings-McDuffie Act, 1934: a quota of 50 a year; raised to 100 in 1946 (immigrationhistory.org) | VERIFIED |
+
 ## Review findings
 
 ### Pass 1, 2027-01-01: page reviewer (11) and history reviewer (22, two of them the same as the page reviewer's)
@@ -89,3 +91,7 @@ All supported, all fixed.
 21. Ghana's dam was inaugurated in January 1966. 22. Heisa card title said the opposite of its caption. 23. The Baghdad section now has its own note on its source. 24. "With land" removed from the Lahore section.
 25. The tea stamp was first issued in 1938. 26. The wooden keys are from the Sudanese side only. 27. Slide 8's last bar is drawn to 22 and 78. 28. "Not numbered" conflicted with the deep reading. 29. French Indochina was not one colony. 30. The 17.9 million figure is from the same study.
 31. Uncertain items: the Karmi house key is confirmed by two sources (row 18); "a taxi to Damascus" and "away from the windows" were narrowed to the excerpt; the order of events in the Sayig family's first years no longer claims more than the article.
+
+### Pass 2, 2027-01-01: page reviewer (9)
+
+All supported, all fixed: the Arusha question now says who ruled Tanzania; the retelling slide put a change in the "kept going" row and a new line in the "before" row; "the door stayed open" was false for Filipinos from 1934 to 1965 (row 64); Nkrumah said that a state under neo-colonialism *is, in theory*, independent, so the claim now says "may look"; leaders abroad could take away the money, not "stop" the dam; a card in the room gave a range that contradicted itself; the stamp prompt pointed at the wrong caption; "Ceylon" and "Sri Lanka" looked like two countries on slide 15; and the first money order in the room arrived too soon for one branch.
