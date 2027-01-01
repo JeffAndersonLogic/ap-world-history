@@ -330,7 +330,8 @@ async function describePool(filter) {
     for (const { candidate } of toSearch) {
       const hits = await searchFiles(candidate.search, 6, process.env.IMAGE_CHECK_API);
       console.log(`\n  ${W}${candidate.topic}${X} ${candidate.title}  ${D}(searched: ${candidate.search})${X}`);
-      if (!hits.length) console.log(`    ${Y}no results; try different search terms${X}`);
+      if (hits.unanswered) console.log(`    ${R}Commons did not answer this search. That is not "no results": run it again.${X}`);
+      else if (!hits.length) console.log(`    ${Y}no results; try different search terms${X}`);
       hits.forEach(hit => console.log(`    ${hit.file}\n      ${D}${hit.page}${X}`));
     }
   }

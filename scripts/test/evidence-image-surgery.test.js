@@ -185,5 +185,37 @@ ok('only a verified candidate is ever eligible to be applied', () => {
   assert(states.every(s => s.state !== 'verified'), 'a candidate nobody confirmed came back verified');
 });
 
-console.log(`\n${failed ? R : G}${passed} passed, ${failed} failed.${X}\n`);
-process.exit(failed ? 1 : 0);
+// A search that Commons refuses must not read as "no such picture" (Topic 8.7, 2027-01-01).
+(async () => {
+  process.env.COMMONS_SEARCH_WAIT_MS = '0';
+  delete require.cache[require.resolve('../lib/commons-api')];
+  const { searchFiles } = require('../lib/commons-api');
+  const http = require('http');
+  const serve = replies => new Promise(resolve => {
+    let n = 0;
+    const server = http.createServer((req, res) => {
+      const reply = replies[Math.min(n, replies.length - 1)];
+      n += 1;
+      res.writeHead(reply.status, { 'Content-Type': 'application/json' });
+      res.end(JSON.stringify({ query: { search: reply.hits || [] } }));
+    });
+    server.listen(0, '127.0.0.1', () => resolve({ url: `http://127.0.0.1:${server.address().port}/`, asked: () => n, stop: () => server.close() }));
+  });
+  const limited = await serve([{ status: 429 }, { status: 429 }, { status: 200, hits: [{ title: 'File:Real.jpg' }] }]);
+  const found = await searchFiles('x', 1, limited.url);
+  ok('a rate-limited search is asked again until Commons answers', () => {
+    assert.strictEqual(found.length, 1);
+    assert.strictEqual(limited.asked(), 3);
+  });
+  limited.stop();
+  const shut = await serve([{ status: 429 }]);
+  const refused = await searchFiles('x', 1, shut.url);
+  ok('a search Commons never answered says so', () => assert.strictEqual(refused.unanswered, true));
+  shut.stop();
+  const empty = await serve([{ status: 200 }]);
+  const none = await searchFiles('x', 1, empty.url);
+  ok('a true "no results" is not called unanswered', () => assert(!none.unanswered && none.length === 0));
+  empty.stop();
+  console.log(`\n${failed ? R : G}${passed} passed, ${failed} failed.${X}\n`);
+  process.exit(failed ? 1 : 0);
+})();
