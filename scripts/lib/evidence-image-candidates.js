@@ -126,60 +126,6 @@ module.exports = [
   "topic": "8.7",
   "replaces": "Gandhi leading the Salt March, 1930",
   "file": "zz-search-only-00.jpg",
-  "search": "Mohandas Gandhi 1906 South Africa",
-  "title": "x",
-  "caption": "x",
-  "prompt": "x"
- },
- {
-  "topic": "8.6",
-  "replaces": "Jawaharlal Nehru and Lord Mountbatten, August 1947",
-  "file": "zz-search-only-01.jpg",
-  "search": "Gandhi burning passes Johannesburg memorial",
-  "title": "x",
-  "caption": "x",
-  "prompt": "x"
- },
- {
-  "topic": "8.8",
-  "replaces": "Reagan and Gorbachev at the Geneva Summit, 1985",
-  "file": "zz-search-only-02.jpg",
-  "search": "José Figueres mazo Cuartel Bellavista",
-  "title": "x",
-  "caption": "x",
-  "prompt": "x"
- },
- {
-  "topic": "8.7",
-  "replaces": "Gandhi leading the Salt March, 1930",
-  "file": "zz-search-only-03.jpg",
-  "search": "Greenham Common women",
-  "title": "x",
-  "caption": "x",
-  "prompt": "x"
- },
- {
-  "topic": "8.6",
-  "replaces": "Jawaharlal Nehru and Lord Mountbatten, August 1947",
-  "file": "zz-search-only-04.jpg",
-  "search": "Greenham Common 1982",
-  "title": "x",
-  "caption": "x",
-  "prompt": "x"
- },
- {
-  "topic": "8.8",
-  "replaces": "Reagan and Gorbachev at the Geneva Summit, 1985",
-  "file": "zz-search-only-05.jpg",
-  "search": "Martin Luther King Vietnam 1967",
-  "title": "x",
-  "caption": "x",
-  "prompt": "x"
- },
- {
-  "topic": "8.7",
-  "replaces": "Gandhi leading the Salt March, 1930",
-  "file": "zz-search-only-06.jpg",
   "search": "Montgomery bus boycott",
   "title": "x",
   "caption": "x",
@@ -188,8 +134,62 @@ module.exports = [
  {
   "topic": "8.6",
   "replaces": "Jawaharlal Nehru and Lord Mountbatten, August 1947",
+  "file": "zz-search-only-01.jpg",
+  "search": "arpillera Chile",
+  "title": "x",
+  "caption": "x",
+  "prompt": "x"
+ },
+ {
+  "topic": "8.8",
+  "replaces": "Reagan and Gorbachev at the Geneva Summit, 1985",
+  "file": "zz-search-only-02.jpg",
+  "search": "Martin Luther King Vietnam",
+  "title": "x",
+  "caption": "x",
+  "prompt": "x"
+ },
+ {
+  "topic": "8.7",
+  "replaces": "Gandhi leading the Salt March, 1930",
+  "file": "zz-search-only-03.jpg",
+  "search": "Eisenhower farewell address",
+  "title": "x",
+  "caption": "x",
+  "prompt": "x"
+ },
+ {
+  "topic": "8.6",
+  "replaces": "Jawaharlal Nehru and Lord Mountbatten, August 1947",
+  "file": "zz-search-only-04.jpg",
+  "search": "Mandela 1952",
+  "title": "x",
+  "caption": "x",
+  "prompt": "x"
+ },
+ {
+  "topic": "8.8",
+  "replaces": "Reagan and Gorbachev at the Geneva Summit, 1985",
+  "file": "zz-search-only-05.jpg",
+  "search": "Kissinger Pinochet",
+  "title": "x",
+  "caption": "x",
+  "prompt": "x"
+ },
+ {
+  "topic": "8.7",
+  "replaces": "Gandhi leading the Salt March, 1930",
+  "file": "zz-search-only-06.jpg",
+  "search": "Ugandan Asians 1972",
+  "title": "x",
+  "caption": "x",
+  "prompt": "x"
+ },
+ {
+  "topic": "8.6",
+  "replaces": "Jawaharlal Nehru and Lord Mountbatten, August 1947",
   "file": "zz-search-only-07.jpg",
-  "search": "Rosa Parks fingerprint",
+  "search": "September 11 Memorial names",
   "title": "x",
   "caption": "x",
   "prompt": "x"
@@ -198,7 +198,7 @@ module.exports = [
   "topic": "8.8",
   "replaces": "Reagan and Gorbachev at the Geneva Summit, 1985",
   "file": "zz-search-only-08.jpg",
-  "search": "Rosa Parks bus 1956",
+  "search": "Birmingham campaign 1963",
   "title": "x",
   "caption": "x",
   "prompt": "x"
@@ -207,7 +207,7 @@ module.exports = [
   "topic": "8.7",
   "replaces": "Gandhi leading the Salt March, 1930",
   "file": "zz-search-only-09.jpg",
-  "search": "Nelson Mandela",
+  "search": "August 7 Memorial Nairobi",
   "title": "x",
   "caption": "x",
   "prompt": "x"
@@ -216,7 +216,7 @@ module.exports = [
   "topic": "8.6",
   "replaces": "Jawaharlal Nehru and Lord Mountbatten, August 1947",
   "file": "zz-search-only-10.jpg",
-  "search": "Nelson Mandela burning pass",
+  "search": "Rosa Parks arrest",
   "title": "x",
   "caption": "x",
   "prompt": "x"
@@ -225,250 +225,7 @@ module.exports = [
   "topic": "8.8",
   "replaces": "Reagan and Gorbachev at the Geneva Summit, 1985",
   "file": "zz-search-only-11.jpg",
-  "search": "apartheid sign Europeans only",
-  "title": "x",
-  "caption": "x",
-  "prompt": "x"
- },
- {
-  "topic": "8.7",
-  "replaces": "Gandhi leading the Salt March, 1930",
-  "file": "zz-search-only-12.jpg",
-  "search": "arpillera",
-  "title": "x",
-  "caption": "x",
-  "prompt": "x"
- },
- {
-  "topic": "8.6",
-  "replaces": "Jawaharlal Nehru and Lord Mountbatten, August 1947",
-  "file": "zz-search-only-13.jpg",
-  "search": "Estadio Nacional 1973",
-  "title": "x",
-  "caption": "x",
-  "prompt": "x"
- },
- {
-  "topic": "8.8",
-  "replaces": "Reagan and Gorbachev at the Geneva Summit, 1985",
-  "file": "zz-search-only-14.jpg",
-  "search": "Junta militar Chile 1973",
-  "title": "x",
-  "caption": "x",
-  "prompt": "x"
- },
- {
-  "topic": "8.7",
-  "replaces": "Gandhi leading the Salt March, 1930",
-  "file": "zz-search-only-15.jpg",
-  "search": "La Moneda 1973",
-  "title": "x",
-  "caption": "x",
-  "prompt": "x"
- },
- {
-  "topic": "8.6",
-  "replaces": "Jawaharlal Nehru and Lord Mountbatten, August 1947",
-  "file": "zz-search-only-16.jpg",
-  "search": "Agrupación Familiares Detenidos Desaparecidos",
-  "title": "x",
-  "caption": "x",
-  "prompt": "x"
- },
- {
-  "topic": "8.8",
-  "replaces": "Reagan and Gorbachev at the Geneva Summit, 1985",
-  "file": "zz-search-only-17.jpg",
-  "search": "plebiscito 1988 Chile",
-  "title": "x",
-  "caption": "x",
-  "prompt": "x"
- },
- {
-  "topic": "8.7",
-  "replaces": "Gandhi leading the Salt March, 1930",
-  "file": "zz-search-only-18.jpg",
-  "search": "Pinochet Kissinger 1976",
-  "title": "x",
-  "caption": "x",
-  "prompt": "x"
- },
- {
-  "topic": "8.6",
-  "replaces": "Jawaharlal Nehru and Lord Mountbatten, August 1947",
-  "file": "zz-search-only-19.jpg",
-  "search": "Eisenhower farewell address",
-  "title": "x",
-  "caption": "x",
-  "prompt": "x"
- },
- {
-  "topic": "8.8",
-  "replaces": "Reagan and Gorbachev at the Geneva Summit, 1985",
-  "file": "zz-search-only-20.jpg",
-  "search": "Idi Amin",
-  "title": "x",
-  "caption": "x",
-  "prompt": "x"
- },
- {
-  "topic": "8.7",
-  "replaces": "Gandhi leading the Salt March, 1930",
-  "file": "zz-search-only-21.jpg",
-  "search": "Ugandan Asians",
-  "title": "x",
-  "caption": "x",
-  "prompt": "x"
- },
- {
-  "topic": "8.6",
-  "replaces": "Jawaharlal Nehru and Lord Mountbatten, August 1947",
-  "file": "zz-search-only-22.jpg",
-  "search": "Francisco Franco 1939",
-  "title": "x",
-  "caption": "x",
-  "prompt": "x"
- },
- {
-  "topic": "8.8",
-  "replaces": "Reagan and Gorbachev at the Geneva Summit, 1985",
-  "file": "zz-search-only-23.jpg",
-  "search": "Euskara Franco",
-  "title": "x",
-  "caption": "x",
-  "prompt": "x"
- },
- {
-  "topic": "8.7",
-  "replaces": "Gandhi leading the Salt March, 1930",
-  "file": "zz-search-only-24.jpg",
-  "search": "nuclear stockpiles chart",
-  "title": "x",
-  "caption": "x",
-  "prompt": "x"
- },
- {
-  "topic": "8.6",
-  "replaces": "Jawaharlal Nehru and Lord Mountbatten, August 1947",
-  "file": "zz-search-only-25.jpg",
-  "search": "Titan missile assembly",
-  "title": "x",
-  "caption": "x",
-  "prompt": "x"
- },
- {
-  "topic": "8.8",
-  "replaces": "Reagan and Gorbachev at the Geneva Summit, 1985",
-  "file": "zz-search-only-26.jpg",
-  "search": "Sendero Luminoso",
-  "title": "x",
-  "caption": "x",
-  "prompt": "x"
- },
- {
-  "topic": "8.7",
-  "replaces": "Gandhi leading the Salt March, 1930",
-  "file": "zz-search-only-27.jpg",
-  "search": "El Ojo que Llora",
-  "title": "x",
-  "caption": "x",
-  "prompt": "x"
- },
- {
-  "topic": "8.6",
-  "replaces": "Jawaharlal Nehru and Lord Mountbatten, August 1947",
-  "file": "zz-search-only-28.jpg",
-  "search": "Yuyanapaq",
-  "title": "x",
-  "caption": "x",
-  "prompt": "x"
- },
- {
-  "topic": "8.8",
-  "replaces": "Reagan and Gorbachev at the Geneva Summit, 1985",
-  "file": "zz-search-only-29.jpg",
-  "search": "Nairobi August 7 Memorial",
-  "title": "x",
-  "caption": "x",
-  "prompt": "x"
- },
- {
-  "topic": "8.7",
-  "replaces": "Gandhi leading the Salt March, 1930",
-  "file": "zz-search-only-30.jpg",
-  "search": "Nairobi embassy bombing 1998",
-  "title": "x",
-  "caption": "x",
-  "prompt": "x"
- },
- {
-  "topic": "8.6",
-  "replaces": "Jawaharlal Nehru and Lord Mountbatten, August 1947",
-  "file": "zz-search-only-31.jpg",
-  "search": "National September 11 Memorial names",
-  "title": "x",
-  "caption": "x",
-  "prompt": "x"
- },
- {
-  "topic": "8.8",
-  "replaces": "Reagan and Gorbachev at the Geneva Summit, 1985",
-  "file": "zz-search-only-32.jpg",
-  "search": "Tribute in Light",
-  "title": "x",
-  "caption": "x",
-  "prompt": "x"
- },
- {
-  "topic": "8.7",
-  "replaces": "Gandhi leading the Salt March, 1930",
-  "file": "zz-search-only-33.jpg",
-  "search": "Birmingham campaign 1963",
-  "title": "x",
-  "caption": "x",
-  "prompt": "x"
- },
- {
-  "topic": "8.6",
-  "replaces": "Jawaharlal Nehru and Lord Mountbatten, August 1947",
-  "file": "zz-search-only-34.jpg",
-  "search": "Kelly Ingram Park sculpture",
-  "title": "x",
-  "caption": "x",
-  "prompt": "x"
- },
- {
-  "topic": "8.8",
-  "replaces": "Reagan and Gorbachev at the Geneva Summit, 1985",
-  "file": "zz-search-only-35.jpg",
-  "search": "Sixteenth Street Baptist Church",
-  "title": "x",
-  "caption": "x",
-  "prompt": "x"
- },
- {
-  "topic": "8.7",
-  "replaces": "Gandhi leading the Salt March, 1930",
-  "file": "zz-search-only-36.jpg",
-  "search": "Museo Memoria Santiago Chile",
-  "title": "x",
-  "caption": "x",
-  "prompt": "x"
- },
- {
-  "topic": "8.6",
-  "replaces": "Jawaharlal Nehru and Lord Mountbatten, August 1947",
-  "file": "zz-search-only-37.jpg",
-  "search": "Letelier memorial Sheridan Circle",
-  "title": "x",
-  "caption": "x",
-  "prompt": "x"
- },
- {
-  "topic": "8.8",
-  "replaces": "Reagan and Gorbachev at the Geneva Summit, 1985",
-  "file": "zz-search-only-38.jpg",
-  "search": "Uganda Tanzania war",
+  "search": "Sendero Luminoso pintada",
   "title": "x",
   "caption": "x",
   "prompt": "x"
