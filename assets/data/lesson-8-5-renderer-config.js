@@ -96,6 +96,10 @@
 
   lesson.beSurreal = {
     "title": "BeSurreal: The Losing Song That Started a Revolution",
+    "image": {
+      "url": "../assets/images/topics/8-5/radio-studio-lisbon-1974.jpg",
+      "alt": "A historical reconstruction, AI-generated: in a small radio studio at night, a young presenter in a brown jacket lowers the needle onto a record. The clock on the wall shows five minutes to eleven"
+    },
     "desc": "In April 1974 a pop song finished in last place in a TV contest. Eighteen days later it helped to end an empire.",
     "intro": "Europe, 6 April 1974. Seventeen countries send a singer to the Eurovision Song Contest.",
     "detail": "Portugal's song gets three points and ties for last place. Then somebody finds another use for it.",

@@ -738,7 +738,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
       }
     },
     {
-      "kind": "story-steps",
+      "kind": "story-scene",
       "eyebrow": "VI · Whose Country Is It? · Biafra",
       "title": "An old border, and a war to keep it.",
       "footer": "In 1964 African governments had promised to respect \"the borders existing on their achievement of national independence.\" Why might they?",
@@ -751,22 +751,29 @@ window.BEHISTORICAL_STUDENT_DECK = {
           },
           {
             "label": "1960",
-            "text": "Independence, by **talks**. The border stays."
+            "text": "Independence, by **talks**. Same border."
           },
           {
             "label": "1966",
-            "text": "Two army takeovers. Killings of Igbo people. More than **a million** flee to the southeast."
+            "text": "Killings of Igbo people. More than **a million** flee to the southeast."
           },
           {
             "label": "1967",
             "key": true,
-            "text": "The southeast declares itself **Biafra**. Nigeria fights to stop it, and a **blockade** keeps food out."
+            "text": "The southeast declares itself **Biafra**. War, and a **blockade** keeps food out."
           },
           {
             "label": "1970",
             "text": "Biafra gives up. Estimates: **500,000 to 3 million** dead, most from hunger."
           }
-        ]
+        ],
+        "visual": {
+          "ai": true,
+          "url": "../assets/images/topics/8-5/night-airstrip-biafra-1968.jpg",
+          "alt": "A historical reconstruction, AI-generated: at night, on a road in a forest lit by small lamps, men pass sacks from a silver cargo plane to an old truck while a priest in white writes on a clipboard",
+          "position": "78% 50%"
+        },
+        "caption": "1968. Food comes in at night, past the blockade."
       }
     },
     {
@@ -924,11 +931,12 @@ window.BEHISTORICAL_STUDENT_DECK = {
       "kc": "Unit 8: Learning Objective F",
       "template": {
         "visual": {
-          "url": "../assets/images/commons/ahmed-sekou-toure-na-obisku-v-ljubljani-1961-3-56315a.jpg",
-          "alt": "A brown-toned photograph of several men, two in long coats with hats in hand and others in uniform, walking past a long line of soldiers in caps",
-          "credit": "Ahmed Sékou Touré, president of Guinea, on a visit to Yugoslavia, 1961 · Danilo Škofič · Public domain",
-          "position": "50% 30%"
-        }
+          "ai": true,
+          "url": "../assets/images/topics/8-5/voting-day-conakry-1958.jpg",
+          "alt": "A historical reconstruction, AI-generated: a long, calm line of West African men and women waits outside a whitewashed schoolhouse. In front, a woman looks down at two blank slips of paper in her hands, one cream and one blue",
+          "position": "50% 50%"
+        },
+        "place": "top"
       }
     }
   ]

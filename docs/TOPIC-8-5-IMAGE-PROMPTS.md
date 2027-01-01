@@ -1,7 +1,7 @@
 # Topic 8.5 Image Prompts: Three AI Historical Reconstructions
 
-**Written 2026-12-31**, from the story (`docs/TOPIC-8-5-STORY-DRAFT.md`) and the claim ledger. **None is made yet.** Every slide and
-module works without them, with a real photograph or object in the place. Upload folder: `assets/images/topics/8-5/`.
+**Written 2026-12-31**, from the story (`docs/TOPIC-8-5-STORY-DRAFT.md`) and the claim ledger. **All three were
+made by Jeff on 2026-12-31, checked against the lists below, and are in use.** Every other picture in the topic is a real photograph or object. Upload folder: `assets/images/topics/8-5/`.
 
 - On a slide each one carries exactly `Historical Reconstruction - AI Generated`.
 - **Never in the Evidence Lab**, and never called evidence anywhere, slide notes included.

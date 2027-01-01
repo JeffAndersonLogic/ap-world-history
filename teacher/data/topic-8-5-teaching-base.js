@@ -656,15 +656,15 @@ window.BEHISTORICAL_TEACHING = {
       }
     },
     {
-      phase: 'biafra', kind: 'story-steps', eyebrow: 'VI · Whose Country Is It? · Biafra', kc: B,
+      phase: 'biafra', kind: 'story-scene', eyebrow: 'VI · Whose Country Is It? · Biafra', kc: B,
       title: 'An old border, and a war to keep it.',
       footer: 'In 1964 African governments had promised to respect "the borders existing on their achievement of national independence." Why might they?',
       template: {
         steps: [
           { label: '1914', text: 'Britain joins many peoples into **one colony**, Nigeria.' },
-          { label: '1960', text: 'Independence, by **talks**. The border stays.' },
-          { label: '1966', text: 'Two army takeovers. Killings of Igbo people. More than **a million** flee to the southeast.' },
-          { label: '1967', key: true, text: 'The southeast declares itself **Biafra**. Nigeria fights to stop it, and a **blockade** keeps food out.' },
+          { label: '1960', text: 'Independence, by **talks**. Same border.' },
+          { label: '1966', text: 'Killings of Igbo people. More than **a million** flee to the southeast.' },
+          { label: '1967', key: true, text: 'The southeast declares itself **Biafra**. War, and a **blockade** keeps food out.' },
           { label: '1970', text: 'Biafra gives up. Estimates: **500,000 to 3 million** dead, most from hunger.' }
         ]
       },
@@ -672,8 +672,10 @@ window.BEHISTORICAL_TEACHING = {
         minutes: 2,
         keys: ['1914 is the root', 'Aburi talks, January 1967', 'Most of the dead starved', 'Nobody could count', 'If one border moves, which is next?'],
         land: [
+          'Soldiers took over Nigeria\'s government twice in 1966, in January and in July.',
           'In January 1967 Nigeria\'s leaders met at Aburi, in Ghana, and agreed to give the regions more power. They then disagreed about what they had agreed.',
           'The promise is a resolution of the Organization of African Unity, Cairo, July 1964.',
+          'The picture is a reconstruction, not a photograph. Church groups and others flew food in at night, past the blockade, and landed on a stretch of widened road at Uli. It did not feed everyone.',
           'Oil had been found in the southeast, which raised the stakes.',
           'Most African governments backed Nigeria. Four recognized Biafra: Tanzania, Gabon, Ivory Coast and Zambia.'
         ],
@@ -788,7 +790,10 @@ window.BEHISTORICAL_TEACHING = {
       notes: {
         minutes: 2,
         keys: ['Say the topic in one sentence', 'Hand off to 8.6'],
-        land: ['Ask for the topic in one sentence. Leave the 8.6 question open.'],
+        land: [
+          'The picture is a reconstruction of the vote in Conakry, Guinea, on 28 September 1958. The slips are blank on purpose: ask what the woman is deciding.',
+          'Ask for the topic in one sentence. Leave the 8.6 question open.'
+        ],
         ask: 'How did colonies leave their empires, and why did some have to fight?',
         listenFor: 'By talks or by war. People asked on both roads, and what the empire answered did most to decide which one it was. Some groups wanted another border.'
       }

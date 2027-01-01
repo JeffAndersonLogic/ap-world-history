@@ -72,7 +72,7 @@ NARROWED, REMOVED or NEEDS JEFF.
 | 64 | Angola's agreement with Portugal, January 1975, was signed with three movements | Deck notes | Alvor Agreement, 15 January 1975 | VERIFIED |
 | 65 | The United States paid a large part of France's costs in the war in Vietnam | Deck | Standard accounts: most of the cost by 1954 | VERIFIED |
 | 66 | Four African states recognized Biafra | Deck notes | Tanzania, Gabon, Ivory Coast and Zambia, 1968 | VERIFIED |
-| 67 | Relief flights landed at night on a widened road at Uli, with lights on only for moments | Picture prompt only | Several accounts of the church airlift. They differ on the length of the strip and on the lights | NARROWED |
+| 67 | Relief flights landed at night on a widened road at Uli, with lights on only for moments | Biafra slide: picture, caption and notes. The lights are not mentioned | Several accounts of the church airlift. They differ on the length of the strip and on the lights | NARROWED |
 
 ## Review findings
 
@@ -161,3 +161,13 @@ NARROWED, REMOVED or NEEDS JEFF.
 | Deep reading: the contents line for Guinea stated the disputed answer | Now a question |
 
 **Supported findings by pass:** 21, 12, 9, then 3. The last three were in the optional deep reading and the teacher's notes, plus one contents line.
+
+## Jeff's three AI reconstructions, added 2026-12-31
+
+| Picture | Check | Disposition |
+|---|---|---|
+| The voters' line, Conakry (closing slide) | Rows on Guinea | Used, labeled, unchanged. Both slips are blank |
+| The radio studio, Lisbon (BeSurreal module) | Row on the two songs | Used, labeled. The clock showed 11:55, so the hour hand was redrawn to show 10:55 |
+| The night landing strip, Biafra (Biafra slide) | Row 67 | Used, labeled. The plane had come out with an organization's name, a cross and a registration number, which the prompt excluded. They were painted out |
+
+None is in the Evidence Lab, and none is called evidence.
