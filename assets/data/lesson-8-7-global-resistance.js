@@ -253,8 +253,8 @@ window.BEHISTORICAL_LESSON = {
     ]
   },
   deepReading: {
-    title: "Three Bets About Who Is Watching",
-    desc: "A longer companion to the First & 10. Every answer to power is a bet about an audience. Follow three of them, and find out what happened when the audience looked away, or looked back. Optional, for students who want to know more.",
+    title: "Six Audiences",
+    desc: "A longer companion to the First & 10. Somebody was always meant to be watching. Follow six audiences, from a bonfire in Johannesburg to an office window in Nairobi, and find out who looked and who looked away. Optional, for students who want to know more.",
     url: "deep-reading-topic-8-7-global-resistance.html"
   },
   first10: {
@@ -271,7 +271,7 @@ window.BEHISTORICAL_LESSON = {
     title: "Primary Source: A Letter From a Jail, 1963",
     intro: "In April 1963 Martin Luther King Jr. was in jail in Birmingham, Alabama, for leading a march against segregation. Eight white clergymen in the city had written in a newspaper that the protests were \"unwise and untimely.\" King answered them. A \"crisis\" is a moment when something has to be decided. To \"foster\" is to help something grow. To \"dramatize\" is to make people see and feel it. An \"oppressor\" holds others down by force. Dots show where words are left out.",
     text: "You may well ask: \"Why direct action? Why sit ins, marches and so forth? Isn't negotiation a better path?\" You are quite right in calling for negotiation. Indeed, this is the very purpose of direct action. Nonviolent direct action seeks to create such a crisis and foster such a tension that a community which has constantly refused to negotiate is forced to confront the issue. It seeks so to dramatize the issue that it can no longer be ignored. ...<br><br>We know through painful experience that freedom is never voluntarily given by the oppressor; it must be demanded by the oppressed. ... For years now I have heard the word \"Wait!\" It rings in the ear of every Negro with piercing familiarity. This \"Wait\" has almost always meant \"Never.\"",
-    attribution: "Martin Luther King Jr., Letter from Birmingham Jail, 16 April 1963. \"Negro\" was the usual polite word for a Black American at the time.",
+    attribution: "Martin Luther King Jr., Letter from Birmingham Jail, 16 April 1963. \"Negro\" was the usual polite word for a Black American at the time",
     sourceLinks: [
       {
         label: "The full letter",

@@ -514,7 +514,7 @@ window.BEHISTORICAL_STUDENT_DECK = {
           {
             "label": "Why here?",
             "key": true,
-            "text": "A village with its own mayor and market **does not need them**. So they kill mayors, teachers, anyone who refuses."
+            "text": "A village with its own mayor **does not need them**. So they kill people who refuse."
           },
           {
             "label": "Then",

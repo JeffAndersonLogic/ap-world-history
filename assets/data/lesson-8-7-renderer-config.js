@@ -98,7 +98,8 @@
     "title": "BeSurreal: The Leader Who Hit His Own Fort With a Hammer",
     "image": {
       "url": "../assets/images/commons/abolicion-ejercito-museo-nacional-cri-01-2020-4178-120485.jpg",
-      "alt": "A heavy sledgehammer with a wooden handle stands upright on a museum stand"
+      "alt": "A heavy sledgehammer with a wooden handle stands upright on a museum stand",
+      "credit": "The sledgehammer on display in the National Museum of Costa Rica, in the old fort. Photograph by Mariordo (Mario Roberto Durán Ortiz), 2020, CC BY-SA 4.0."
     },
     "desc": "In 1948 the leader of a country won a war. Then he picked up a sledgehammer and got rid of his own army.",
     "intro": "San José, Costa Rica, 1 December 1948. A crowd has come to the main army fort to watch.",

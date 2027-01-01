@@ -572,7 +572,7 @@ window.BEHISTORICAL_TEACHING = {
         steps: [
           { label: 'May 1980', text: 'The night before an election, masked men burn **ballot boxes** in the village of Chuschi.' },
           { label: 'Who', text: '**Shining Path**, communists who want to destroy the state and build a new one.' },
-          { label: 'Why here?', key: true, text: 'A village with its own mayor and market **does not need them**. So they kill mayors, teachers, anyone who refuses.' },
+          { label: 'Why here?', key: true, text: 'A village with its own mayor **does not need them**. So they kill people who refuse.' },
           { label: 'Then', text: 'The **army** comes, and it kills villagers too.' }
         ]
       },
