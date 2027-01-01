@@ -12,3 +12,7 @@ Nothing in the site links them and no generator writes them.
   January 1950, in the older room format, and its choices retold the reading. Replaced by
   Yes or No (`beintheroom/unit-8/yes-or-no-senegal.html`), a party meeting in Senegal eight
   days before the vote of 28 September 1958, written for the rebuilt topic.
+- `after-sharpeville.html` (Topic 8.7, retired 2027-01-01). Written in the older room format.
+  Its choices retold the turn from nonviolence to sabotage that the rebuilt lesson now teaches
+  directly. Replaced by Who Goes to Jail? (`beintheroom/unit-8/who-goes-to-jail.html`), a meeting
+  in Birmingham, Alabama, on 29 April 1963, written for the rebuilt topic.

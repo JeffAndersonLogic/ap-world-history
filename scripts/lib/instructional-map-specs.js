@@ -1015,19 +1015,37 @@ module.exports = [
   {
     id: 'topic-8-7',
     code: 'Topic 8.7',
-    title: 'Global Resistance to Power Structures After 1900',
-    subtitle: 'Topic 8.7 · Rights movements and challenged states',
+    title: 'Three Answers, Nine Countries',
+    subtitle: 'Nonviolence, military rule and attacks on civilians, 1906 to 2001',
+    outlines: 'countries',
     highlights: [
-      { zone: 'unitedStates', label: 'CIVIL RIGHTS', tone: 'gold', legend: 'US civil rights movement' },
-      { zone: 'southernAfrica', label: 'ANTI-APARTHEID', tone: 'sage', legend: 'Anti-apartheid struggle in South Africa' },
-      { zone: 'southAsia', label: 'NONVIOLENCE', tone: 'bronze', legend: 'Indian nonviolent resistance' },
-      { zone: 'andes', label: 'LATIN AMERICA', tone: 'plum', legend: 'Chile 1973, Peru\'s Shining Path' },
-      { zone: 'europe', label: 'PRAGUE & 1968', tone: 'slate', legend: 'Prague Spring and 1968 protest waves' }
+      { zone: [24.5, -29, 9, 7], countries: ['South Africa'], label: '', tone: 'sage' },
+      { zone: [-98, 39, 30, 14], countries: ['United States of America'], label: '', tone: 'sage' },
+      { zone: [-71, -35, 8, 22], countries: ['Chile'], label: '', tone: 'bronze' },
+      { zone: [-3.7, 40, 8, 6], countries: ['Spain'], label: '', tone: 'bronze' },
+      { zone: [32.4, 1.3, 4, 4], countries: ['Uganda'], label: '', tone: 'bronze' },
+      { zone: [-75, -9.5, 8, 10], countries: ['Peru'], label: '', tone: 'plum' }
     ],
-    flows: [
-      { from: 'southAsia', to: 'unitedStates', label: 'nonviolent tactics travel', bow: 0.24 },
-      { from: 'unitedStates', to: 'southernAfrica', label: 'solidarity and sanctions', bow: -0.2 }
-    ]
+    points: [
+      { at: [24.5, -30], label: 'South Africa', note: 'Gandhi 1906, Mandela 1952', side: 'right', labelAt: [42, -36], dot: 0 },
+      { at: [-98, 41], label: 'United States', note: 'Montgomery, 1955', side: 'left', labelAt: [-108, 42], dot: 0 },
+      { at: [-70.7, -33.4], label: 'Santiago, Chile', note: '11 September 1973', side: 'left', labelAt: [-84, -34] },
+      { at: [-4, 40], label: 'Spain', note: 'Franco, 1939 to 1975', side: 'left', labelAt: [-20, 36], dot: 0 },
+      { at: [32.4, 1.3], label: 'Uganda', note: 'Amin, 1971 to 1979', side: 'left', labelAt: [6, 3], dot: 0 },
+      { at: [-75, -10], label: 'Peru', note: 'Shining Path, from 1980', side: 'left', labelAt: [-92, -10], dot: 0 },
+      { at: [-84.1, 9.9], label: 'San José, Costa Rica', note: 'gives up its army, 1948', side: 'left', labelAt: [-96, 10] },
+      { at: [-1.3, 51.4], label: 'Greenham Common', note: 'England, 1982', side: 'left', labelAt: [-16, 55] },
+      { at: [36.8, -1.3], label: 'Nairobi, Kenya', note: '7 August 1998', side: 'right', labelAt: [50, -4] },
+      { at: [-74, 40.7], label: 'New York', note: '11 September 2001', side: 'right', labelAt: [-62, 42] },
+      { at: [-77, 38.9], label: 'Washington', note: '1976 and 2001', side: 'right', labelAt: [-62, 30] }
+    ],
+    legend: [
+      { kind: 'area', tone: 'sage', text: 'Nonviolent protest' },
+      { kind: 'area', tone: 'bronze', text: 'Military rule' },
+      { kind: 'area', tone: 'plum', text: 'A movement that attacked civilians' },
+      { kind: 'dot', text: 'One event' }
+    ],
+    note: 'BeHistorical instructional map, drawn from modern outlines. Each place stands for an event in the lesson, not for everything that happened there.'
   },
   {
     id: 'topic-8-8',

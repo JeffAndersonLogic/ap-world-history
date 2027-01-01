@@ -97,6 +97,7 @@ const TOOLS = [
   { kind: 'lesson', unit: '8', key: '8.3', title: 'Effects of the Cold War', href: 'topic-8-3-os.html', undated: true },
   { kind: 'lesson', unit: '8', key: '8.4', title: 'Spread of Communism After 1900', href: 'topic-8-4-os.html', undated: true },
   { kind: 'lesson', unit: '8', key: '8.5', title: 'Decolonization After 1900', href: 'topic-8-5-os.html', undated: true },
+  { kind: 'lesson', unit: '8', key: '8.7', title: 'Global Resistance After 1900', href: 'topic-8-7-os.html', undated: true },
   // The AP Exam Guide's teacher decks, one per question type, read off the
   // guide's own page list so a new page reaches the command center by itself.
   ...require('./build-ap-guide.js').PAGES.map(page => ({

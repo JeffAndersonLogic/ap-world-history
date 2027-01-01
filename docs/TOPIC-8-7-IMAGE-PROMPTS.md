@@ -12,7 +12,7 @@ picture in the topic is real. Upload folder: `assets/images/topics/8-7/`.
 
 ## 1. Every hand in the theater, Johannesburg, 11 September 1906
 
-**Slide:** 3, "Three Septembers," in place of the 1906 portrait of Gandhi, and again on the closing slide if you like it.
+**Slide:** 3, the question of the day, in place of the 1906 portrait of Gandhi (the speaker notes, which talk about the portrait, change with it).
 **File name:** `theater-oath-1906.jpg`
 **What it teaches:** nonviolence began with ordinary people making a promise together. It keeps the eye on the crowd, not the leader.
 
@@ -26,7 +26,7 @@ the ledger's row 1.
 
 ## 2. The iron pot, Johannesburg, August 1908
 
-**Slide:** 8, "The choice with no good choice," in place of the 1913 photograph of a policeman facing Gandhi, which then moves to the lecture card only.
+**Slide:** 7, "First an oath. Then a fire.", above the real photograph of the 1913 march. The slide holds two pictures.
 **File name:** `burning-certificates-1908.jpg`
 **What it teaches:** breaking an unjust law in public, in daylight, with everyone watching.
 
@@ -39,7 +39,7 @@ ground. **Source:** South African History Online, "Gandhi and burning passes"; t
 
 ## 3. The morning after, Chuschi, 18 May 1980
 
-**Slide:** 19, "Why attack a village?", in place of the picture of the memorial stones, which then stays on the lecture card.
+**Slide:** 18, "Why would rebels for the poor attack a poor village?", above the real photograph of the memorial stones. The slide holds two pictures.
 **File name:** `chuschi-ballots-1980.jpg`
 **What it teaches:** the first thing the group attacked was a vote. The picture shows what was burned, not who did it.
 
@@ -54,7 +54,7 @@ Truth and Reconciliation Commission, final report, volume II, chapter 1; the led
 
 | What | Where it is held | Which slide | Watch for |
 |---|---|---|---|
-| The burning of the certificates, 1908 | Museum Africa, Johannesburg; the Apartheid Museum | 8 | Pictures sold as "the burning of the passes" are often from other protests, in 1952 or 1960 |
+| The burning of the certificates, 1908 | Museum Africa, Johannesburg; the Apartheid Museum | 7 | Pictures sold as "the burning of the passes" are often from other protests, in 1952 or 1960 |
 | The Empire Theatre, Johannesburg, about 1906 | Museum Africa, Johannesburg | 3 | There was more than one Empire Theatre. The one in Montgomery, Alabama, is a different building and part of this lesson |
-| Nelson Mandela in the early 1950s | Nelson Mandela Foundation; Bailey's African History Archive | 10 | Under copyright. The deck uses a picture from October 1994 and says so |
-| José Figueres with the sledgehammer, 1 December 1948 | National Museum of Costa Rica | 13 | Under copyright in some places. The deck uses a photograph of the hammer itself |
+| Nelson Mandela in the early 1950s | Nelson Mandela Foundation; Bailey's African History Archive | 10 | Under copyright. The deck has no picture of him; the lecture card uses one from October 1994 and says so |
+| José Figueres with the sledgehammer, 1 December 1948 | National Museum of Costa Rica | 12 | Under copyright in some places. The deck uses a photograph of the hammer itself |

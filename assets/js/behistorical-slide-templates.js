@@ -2166,6 +2166,65 @@ function twoRoads(s){
   return board('two-roads','dark',pad(head(s)+grow(`<div class="bht-tr"><div class="bht-tr-h"><span></span><span>${esc(H[0]||'They asked')}</span><span>${esc(H[1]||'The empire answered')}</span><span>${esc(H[2]||'How it ended')}</span></div>${arr(t.roads).slice(0,2).map(road).join('')}<div class="bht-tr-o"><b>${rich(O.label)}</b>${arr(O.items).slice(0,3).map(x=>`<div><b>${esc(x.name)}</b><p>${rich(x.text)}</p></div>`).join('')}</div></div>`)+foot(s.footer),'tight'));
 }
 
+/* ── round 26: a day torn from the calendar (Topic 8.7, 2027-01-01) ──────────
+   One date that comes back in different years, and what people did with it. */
+
+/* Calendar leaves: up to three pages torn from a calendar, the same day in
+   different years. With no rows it is an opening: each leaf over its own short
+   story. With `labels` and each leaf's `rows` it is a table under the leaves,
+   and with a `strip` it is a retelling slide. A row's text of '?' prints an
+   empty box for the class to fill by talking. */
+function calendarLeaves(s){
+  const t=s.template||{},L=arr(t.leaves).slice(0,3),B=arr(t.labels).slice(0,4),S=t.strip;
+  const tone=i=>['a','b','c'][i%3];
+  const leaf=(x,i)=>`<div class="bht-cl-leaf ${tone(i)}"><div class="tp"><i></i><i></i><span>${esc(t.month)}</span></div><div class="dy"><b>${esc(t.day)}</b><em>${esc(x.year)}</em></div>${x.weekday?`<small>${esc(x.weekday)}</small>`:''}</div>`;
+  const word=(x,i)=>x.word?`<div class="bht-cl-w ${tone(i)}">${esc(x.word)}</div>`:'';
+  const cols=`style="grid-template-columns:${B.length?'calc(150*var(--u)) ':''}repeat(${Math.max(1,L.length)},minmax(0,1fr))"`;
+  let body='';
+  if(B.length){
+    const cell=(v,i)=>v==='?'?`<div class="cv q ${tone(i)}" aria-label="To be filled in by the class">?</div>`:`<div class="cv ${tone(i)}"><p>${rich(v)}</p></div>`;
+    body=`<div class="bht-cl rows${S?' full':''}"><div class="bht-cl-r top" ${cols}><div></div>${L.map((x,i)=>`<div class="hd">${leaf(x,i)}<div>${word(x,i)}<span>${esc(x.where)}</span></div></div>`).join('')}</div>${B.map((b,j)=>`<div class="bht-cl-r" ${cols}><div class="lb">${esc(b)}</div>${L.map((x,i)=>cell(arr(x.rows)[j],i)).join('')}</div>`).join('')}</div>`;
+  }else body=`<div class="bht-cl open" ${cols}>${L.map((x,i)=>`<div class="bht-cl-c">${leaf(x,i)}${word(x,i)}<span class="wr">${esc(x.where)}</span><p>${rich(x.text)}</p></div>`).join('')}</div>`;
+  const strip=S?`<div class="bht-cl-s"><b>${rich(S.label)}</b>${arr(S.items).slice(0,3).map(x=>`<div><b>${esc(x.name)}</b><p>${rich(x.text)}</p></div>`).join('')}</div>`:'';
+  return board('calendar-leaves','dark',pad(head(s)+grow(body+strip)+foot(s.footer),'tight'));
+}
+
+/* No good choice: what people do, the two answers open to the people in
+   charge, and what each answer costs them. Both arrows end badly for the one
+   who has to choose, which is how nonviolent pressure works. */
+function noGoodChoice(s){
+  const t=s.template||{},A=arr(t.arms).slice(0,2);
+  const arm=(a,i)=>`<div class="bht-ng-a"><div class="do"><span>${esc(i?'Or':'Either')}</span><b>${esc(a.does)}</b></div><i class="ar" aria-hidden="true"></i><div class="co"><span>${esc(t.costLabel||'What it costs')}</span><p>${rich(a.cost)}</p></div></div>`;
+  return board('no-good-choice','dark',pad(head(s)+grow(`<div class="bht-ng"><div class="bht-ng-l">${frame(t.visual,'bht-ng-img',{tagPos:'tl'})}${t.caption?`<p class="cap">${rich(t.caption)}</p>`:''}</div><div class="bht-ng-r"><div class="act"><span>${esc(t.actLabel||'People do this')}</span><p>${rich(t.act)}</p></div><div class="who">${esc(t.who)}</div>${A.map(arm).join('')}</div></div>`)+foot(s.footer),'tight'));
+}
+
+/* Conflict grew: up to three places read left to right, a dispute, then the
+   force used, then the larger dispute, with the circle growing in each row so
+   the claim can be seen before it is read. */
+function conflictGrew(s){
+  const t=s.template||{},H=arr(t.heads),R=arr(t.rows).slice(0,3);
+  const dot=r=>`<svg viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="${r}"></circle></svg>`;
+  return board('conflict-grew','dark',pad(head(s)+grow(`<div class="bht-cg"><div class="rw hd"><span></span><span>${esc(H[0]||'First, a dispute')}</span><span>${esc(H[1]||'Then, force')}</span><span>${esc(H[2]||'Then, a bigger dispute')}</span></div>${R.map(r=>`<div class="rw"><div class="nm"><b>${esc(r.place)}</b><span>${esc(r.who)}</span></div><div class="c1">${dot(9)}<p>${rich(r.dispute)}</p></div><div class="c2">${dot(17)}<p>${rich(r.force)}</p></div><div class="c3">${dot(28)}<p>${rich(r.grew)}</p></div></div>`).join('')}</div>`)+foot(s.footer),'tight'));
+}
+
+/* Out of every hundred: one or two shares drawn as a hundred small squares,
+   counted from the top left, with the number printed large. Say where the
+   figure comes from and what it is a share of. */
+function perHundred(s){
+  const t=s.template||{},P=arr(t.panels).slice(0,2);
+  const grid=n=>{let o='';for(let i=0;i<100;i++)o+=`<rect class="${i<n?'on':'of'}" x="${(i%10)*20+1}" y="${Math.floor(i/10)*20+1}" width="17" height="17" rx="2"></rect>`;return `<svg viewBox="0 0 200 200" role="img" aria-label="${n} of 100 squares filled">${o}</svg>`;};
+  return board('per-hundred','dark',pad(head(s)+grow(`<div class="bht-ph2${P.length<2?' one':''}">${P.map(x=>{const n=Math.max(0,Math.min(100,Math.round(num(x.n,0))));return `<div class="bht-ph2-p">${grid(n)}<div><b>${n}</b><span>${esc(x.of||'in every 100')}</span><p>${rich(x.text)}</p>${x.rest?`<small>${rich(x.rest)}</small>`:''}</div></div>`;}).join('')}</div>${t.source?`<p class="bht-ph2-s">${rich(t.source)}</p>`:''}`)+foot(s.footer),'tight'));
+}
+
+/* Two rooms: one speaker on one day, and what was said to two different
+   audiences. Each room names its hour, who was listening and the exact words.
+   An optional visual shows the page one of them comes from. For skill 2.B. */
+function twoRooms(s){
+  const t=s.template||{},R=arr(t.rooms).slice(0,2);
+  const room=(r,i)=>`<div class="bht-rm2-r ${i?'b':'a'}"><div class="hd"><span>${esc(r.time)}</span><b>${esc(r.place)}</b></div><div class="au"><span>Who is listening</span><p>${rich(r.audience)}</p></div><q>${rich(r.quote)}</q>${r.visual?`<div class="im">${pic(r.visual,{fit:'contain'})}</div>`:''}${r.note?`<small>${rich(r.note)}</small>`:''}</div>`;
+  return board('two-rooms','dark',pad(head(s)+grow(`<div class="bht-rm2"><div class="bht-rm2-s"><b>${esc((t.speaker||{}).name)}</b><span>${esc((t.speaker||{}).role)}</span><em>${esc(t.date)}</em></div><div class="bht-rm2-g">${R.map(room).join('')}</div>${t.question?`<p class="ask">${rich(t.question)}</p>`:''}</div>`)+foot(s.footer),'tight'));
+}
+
 const KINDS={
   'focus-lens':focusLens,'causal-fork':causalFork,'convergence':convergence,
   'perspective-bands':perspectiveBands,'scale-ladder':scaleLadder,
@@ -2230,7 +2289,9 @@ const KINDS={
   /* round 20 */
   'no-mans-land':noMansLand,'state-levers':stateLevers,'evidence-xray':evidenceXray,
   'asked-promised':askedPromised,'rewired':rewired,
-  /* round 25, round 24, round 23, round 22, then round 21 */
+  /* round 26, round 25, round 24, round 23, round 22, then round 21 */
+  'calendar-leaves':calendarLeaves,'no-good-choice':noGoodChoice,'conflict-grew':conflictGrew,
+  'per-hundred':perHundred,'two-rooms':twoRooms,
   'ballot':ballot,'asking-ladder':askingLadder,'eight-answers':eightAnswers,
   'fit-test':fitTest,'whose-border':whoseBorder,'two-roads':twoRoads,
   'good-for':goodFor,'one-field':oneField,'number-ladder':numberLadder,
@@ -4366,6 +4427,105 @@ a.bht-lp-mod:hover,a.bht-lp-mod:focus-visible{background:rgba(201,164,106,.16);o
 .bht-mg-row p.why{font-size:16u;color:#d8ccb8;font-style:italic}
 .bht-mg-row p.why b{font-style:normal}
 .bht-mg.steps .st:not(.on) .ans{visibility:hidden}
+/* round 26: a day torn from the calendar */
+.bht-calendar-leaves .bht-h,.bht-no-good-choice .bht-h,.bht-conflict-grew .bht-h,.bht-per-hundred .bht-h,.bht-two-rooms .bht-h{font-size:34u;max-width:none}
+.bht-cl.open{display:grid;gap:44u;align-items:start}
+.bht-cl-leaf{background:#fbf8f0;border-radius:5u 5u 3u 3u;box-shadow:0 12u 28u rgba(0,0,0,.5);overflow:hidden;text-align:center;border-bottom:5u dashed #cfc4ae}
+.bht-cl-leaf .tp{position:relative;background:#4d6b45;padding:12u 8u 9u;display:flex;justify-content:center}
+.bht-cl-leaf.b .tp{background:#8d2412}.bht-cl-leaf.c .tp{background:#3f4a63}
+.bht-cl-leaf .tp i{position:absolute;top:-7u;left:24%;width:9u;height:18u;border-radius:5u;background:#101213}
+.bht-cl-leaf .tp i+i{left:auto;right:24%}
+.bht-cl-leaf .tp span{font:800 19u/1.1 'Montserrat',Helvetica,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#fff}
+.bht-cl-leaf .dy{display:flex;align-items:center;justify-content:center;gap:20u;padding:12u 10u 6u}
+.bht-cl-leaf .dy b{font:800 92u/1 'Cinzel',Georgia,serif;color:#1f1a14}
+.bht-cl-leaf .dy em{font:800 42u/1 'Cinzel',Georgia,serif;font-style:normal;color:#6b3e1f}
+.bht-cl-leaf small{display:block;padding-bottom:10u;font:700 16u/1.2 'Montserrat',Helvetica,sans-serif;color:#3a2f22}
+.bht-cl-c .wr{display:block;margin-top:20u;font:800 16.5u/1.3 'Montserrat',Helvetica,sans-serif;letter-spacing:.06em;color:#e6c78f}
+.bht-cl-c p{margin-top:8u;font-size:22u;line-height:1.42;color:#f0e7d8}
+.bht-cl-w{display:inline-block;margin-top:14u;border-radius:4u;padding:5u 13u 6u;font:800 20u/1.2 'Cinzel',Georgia,serif;letter-spacing:.06em;color:#fff;background:#4d6b45}
+.bht-cl-w.b{background:#8d2412}.bht-cl-w.c{background:#3f4a63}
+.bht-cl.rows{display:flex;flex-direction:column;gap:12u}
+.bht-cl.rows.full{gap:8u}
+.bht-cl-r{display:grid;gap:16u;align-items:stretch}
+.bht-cl-r .hd{display:grid;grid-template-columns:150u minmax(0,1fr);gap:14u;align-items:center}
+.bht-cl-r .hd .bht-cl-leaf .tp{padding:7u 4u 5u}.bht-cl-r .hd .bht-cl-leaf .tp i{top:-9u;width:6u}
+.bht-cl-r .hd .bht-cl-leaf .tp span{font-size:12u}
+.bht-cl-r .hd .bht-cl-leaf .dy{gap:9u;padding:7u 4u 8u}
+.bht-cl-r .hd .bht-cl-leaf .dy b{font-size:40u}.bht-cl-r .hd .bht-cl-leaf .dy em{font-size:25u}
+.bht-cl-r .hd .bht-cl-w{margin-top:0;font-size:18u}
+.bht-cl-r .hd span{display:block;margin-top:5u;font:700 15u/1.3 'Montserrat',Helvetica,sans-serif;color:#e6dccb}
+.bht-cl-r .lb{display:flex;align-items:center;font:800 16u/1.28 'Montserrat',Helvetica,sans-serif;color:#e6c78f}
+.bht-cl-r .cv{background:#1d2b1b;border-left:5u solid #7fa36f;border-radius:4u;padding:11u 15u;display:flex;align-items:center}
+.bht-cl-r .cv.b{background:#2e1a16;border-left-color:#d8705a}.bht-cl-r .cv.c{background:#1c2230;border-left-color:#8fa3cc}
+.bht-cl-r .cv p{font-size:20u;line-height:1.38;color:#f5eee1}
+.bht-cl.full .cv{padding:7u 12u}.bht-cl.full .cv p{font-size:17u;line-height:1.32}
+.bht-cl-r .cv.q{min-height:84u;justify-content:center;border:2.5u dashed #7fa36f;background:none;font:800 36u/1 'Cinzel',Georgia,serif;color:#e6c78f}
+.bht-cl-r .cv.q.b{border-color:#d8705a}.bht-cl-r .cv.q.c{border-color:#8fa3cc}
+.bht-cl-s{display:grid;grid-template-columns:150u repeat(3,minmax(0,1fr));gap:16u;margin-top:12u;border-top:3u dashed #c9a46a;padding-top:10u}
+.bht-cl-s>b{align-self:center;font:800 16u/1.28 'Montserrat',Helvetica,sans-serif;color:#e6c78f}
+.bht-cl-s div b{font:800 16.5u/1.2 'Montserrat',Helvetica,sans-serif;color:#fffdf7}
+.bht-cl-s div p{margin-top:2u;font-size:16.5u;line-height:1.32;color:#f0e7d8}
+
+.bht-ng{display:grid;grid-template-columns:440u minmax(0,1fr);gap:34u;align-items:stretch}
+.bht-ng-l{display:flex;flex-direction:column;gap:10u}
+.bht-ng-img{position:relative;overflow:hidden;border-radius:6u;min-height:330u;flex:1 1 auto}
+.bht-ng-l .cap{font-size:17u;line-height:1.4;color:#e0d5c3}
+.bht-ng-r{display:flex;flex-direction:column;gap:14u;justify-content:center}
+.bht-ng-r .act{background:#f3ead8;border-radius:6u;padding:14u 20u}
+.bht-ng-r span{font:800 14u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#c9a46a}
+.bht-ng-r .act span{color:#6b3e1f}
+.bht-ng-r .act p{margin-top:4u;font-size:23u;line-height:1.38;color:#1f1a14}
+.bht-ng-r .act p b,.bht-ng-r .act p strong{color:#7a2d12}
+.bht-ng-r .who{text-align:center;font:800 21u/1.3 'Cinzel',Georgia,serif;color:#fffdf7}
+.bht-ng-a{display:grid;grid-template-columns:200u 38u minmax(0,1fr);gap:12u;align-items:center}
+.bht-ng-a .do{border:2.5u solid #c9a46a;border-radius:6u;padding:12u 15u}
+.bht-ng-a .do b{display:block;margin-top:3u;font:800 22u/1.2 'Montserrat',Helvetica,sans-serif;color:#fffdf7}
+.bht-ng-a .ar{justify-self:center;border:15u solid transparent;border-left:22u solid #d8705a;border-right:0}
+.bht-ng-a .co{background:#2e1a16;border-left:5u solid #d8705a;border-radius:4u;padding:12u 17u}
+.bht-ng-a .co span{color:#f0a795}
+.bht-ng-a .co p{margin-top:3u;font-size:21u;line-height:1.38;color:#f5eee1}
+
+.bht-cg{display:flex;flex-direction:column}
+.bht-cg .rw{display:grid;grid-template-columns:170u minmax(0,.9fr) minmax(0,1fr) minmax(0,1.3fr);gap:0 22u;align-items:center;padding:15u 0;border-top:1.5u solid #4a4335}
+.bht-cg .rw.hd{border-top:0;padding:0 0 10u;font:800 15u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#c9a46a}
+.bht-cg .nm b{display:block;font:800 25u/1.15 'Cinzel',Georgia,serif;color:#fffdf7}
+.bht-cg .nm span{display:block;margin-top:3u;font:700 15.5u/1.3 'Montserrat',Helvetica,sans-serif;color:#e6c78f}
+.bht-cg .rw>div[class^=c]{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12u;align-items:center}
+.bht-cg svg{display:block;width:64u;height:64u}
+.bht-cg .c1 svg{width:44u}.bht-cg .c3 svg{width:92u;height:92u}
+.bht-cg circle{fill:#d8705a}
+.bht-cg p{font-size:19.5u;line-height:1.38;color:#f5eee1}
+
+.bht-ph2{display:grid;grid-template-columns:1fr 1fr;gap:48u}
+.bht-ph2.one{grid-template-columns:minmax(0,760u);justify-content:center}
+.bht-ph2-p{display:grid;grid-template-columns:270u minmax(0,1fr);gap:24u;align-items:center}
+.bht-ph2-p svg{display:block;width:100%;height:auto}
+.bht-ph2-p .on{fill:#d8705a}.bht-ph2-p .of{fill:none;stroke:#8d8474;stroke-width:1.6}
+.bht-ph2-p b{display:block;font:800 84u/1 'Cinzel',Georgia,serif;color:#fffdf7}
+.bht-ph2-p span{font:800 16u/1.3 'Montserrat',Helvetica,sans-serif;color:#e6c78f}
+.bht-ph2-p p{margin-top:12u;font-size:21u;line-height:1.4;color:#f5eee1}
+.bht-ph2-p p b{display:inline;font:inherit;font-weight:700}
+.bht-ph2-p small{display:block;margin-top:10u;font-size:16.5u;line-height:1.4;color:#d8ccb8}
+.bht-slide .bht-ph2-s{margin-top:26u;font-size:17u;line-height:1.42;color:#d8ccb8}
+
+.bht-rm2{display:flex;flex-direction:column;gap:14u}
+.bht-rm2-s{display:flex;align-items:baseline;gap:18u}
+.bht-rm2-s b{font:800 25u/1.2 'Cinzel',Georgia,serif;color:#fffdf7}
+.bht-rm2-s span{font-size:18u;color:#e0d5c3}
+.bht-rm2-s em{margin-left:auto;font:800 17u/1.2 'Montserrat',Helvetica,sans-serif;font-style:normal;color:#e6c78f}
+.bht-rm2-g{display:grid;grid-template-columns:1fr 1fr;gap:26u}
+.bht-rm2-r{background:#1b2024;border-radius:8u;border-top:7u solid #c9a46a;padding:15u 22u 17u;display:flex;flex-direction:column;gap:11u}
+.bht-rm2-r.b{border-top-color:#8fa3cc}
+.bht-rm2-r .hd{display:flex;align-items:baseline;justify-content:space-between;gap:12u}
+.bht-rm2-r .hd b{font:800 20u/1.25 'Montserrat',Helvetica,sans-serif;color:#fffdf7;order:-1}
+.bht-rm2-r .hd span{font:800 16u/1.2 'Montserrat',Helvetica,sans-serif;color:#e6c78f;white-space:nowrap}
+.bht-rm2-r .au span{font:800 13.5u/1.2 'Montserrat',Helvetica,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#c9a46a}
+.bht-rm2-r .au p{margin-top:2u;font-size:18.5u;line-height:1.36;color:#e6dccb}
+.bht-rm2-r q{quotes:none;font:700 23u/1.42 'Libre Baskerville',Georgia,serif;color:#fffdf7}
+.bht-rm2-r .im{position:relative;height:150u;background:#fff;border-radius:3u;overflow:hidden}
+.bht-rm2-r small{font-size:15.5u;line-height:1.38;color:#d8ccb8}
+.bht-rm2 .ask{font-size:21u;line-height:1.4;color:#f5eee1;border-left:5u solid #c9a46a;padding-left:16u}
+
 /* round 25: a question put to a people */
 .bht-ballot .bht-h,.bht-asking-ladder .bht-h,.bht-eight-answers .bht-h,.bht-fit-test .bht-h,.bht-whose-border .bht-h,.bht-two-roads .bht-h{font-size:34u;max-width:none}
 .bht-bv{display:grid;grid-template-columns:380u minmax(0,1fr);gap:38u;align-items:center}

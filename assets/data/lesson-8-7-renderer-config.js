@@ -1,14 +1,12 @@
 // lesson-8-7-renderer-config.js
 // Topic 8.7, Global Resistance to Established Power Structures After 1900
+// Rebuilt 2027-01-01 from docs/TOPIC-8-7-STORY-DRAFT.md. Skill 2.B is taught on a letter (Gandhi,
+// 1930) and a pair of audiences (Kissinger, 1976) in the deck; the Skill Builder practices it alone.
+// No surface writes a finished checkpoint answer, and none says how the Birmingham decision in
+// the BeInTheRoom came out.
 // RUNTIME-AUTHORITATIVE: all College Board CED text below is verbatim from the
-// AP World History: Modern CED and must not be paraphrased or truncated.
-//
-// Single-LO topic: CDI/LO I (various reactions to existing power structures after 1900).
-// Four KCs: KC-6.2.V (umbrella framing) + KC-6.2.V.A + KC-6.2.V.C + KC-6.2.V.D.
-// Note: the en dash in "military–industrial complex" is verbatim CED, do not replace with hyphen.
-// The renderer's normalizedKeyConcepts() iterates the full collegeBoardKeyConcepts
-// array with no entry-count limit, all six entries render via standard cb-card elements.
-// No renderer modification required.
+// AP World History: Modern CED and must not be paraphrased or truncated. The dashes in it are
+// the College Board's own.
 (() => {
   const lesson = window.BEHISTORICAL_LESSON;
   if (!lesson) return;
@@ -56,125 +54,183 @@
 
   lesson.first10 = {
     ...lesson.first10,
-    title: 'First & 10: Global Resistance to Established Power Structures After 1900',
+    title: 'First & 10: One Date, Three Answers',
     embedUrl: 'first-and-10-topic-8-7-global-resistance-capture.html?v=response-id-fix-v1',
-    note: 'Read the First & 10 narrative, answer the three questions, build your AI Coach prompt, then return to the 8.7 lesson path.'
+    note: 'Read the First & 10, answer the three questions and rate your confidence, then return to the 8.7 lesson path.'
+  };
+
+  lesson.classPresentation = {
+    title: 'Class Slides: One Date, Three Answers',
+    desc: 'One page of the calendar, torn off in three different years. Follow an oath in a theater, a coup and an attack, and ask the same two questions each time: who was hurt, and who was meant to be watching?',
+    url: 'presentation-topic-8-7-student.html'
   };
 
   lesson.map = {
     ...lesson.map,
     key: [
-      { label: 'India, Gandhi and the Salt March (1930)', detail: 'Gandhi\'s satyagraha developed in South Africa (1906–1915) and brought to India, the Salt March (1930) demonstrated disciplined noncooperation designed to make colonial authority ungovernable. Gandhi\'s method required the colonial power to have some sensitivity to international and domestic opinion.' },
-      { label: 'United States, Martin Luther King Jr. and the Civil Rights Movement', detail: 'King explicitly built on Gandhi\'s method, visiting India in 1959 to study satyagraha. The Birmingham Campaign (1963) produced images of fire hoses and police dogs against peaceful protesters that accelerated passage of the Civil Rights Act of 1964.' },
-      { label: 'South Africa, Nelson Mandela and the ANC', detail: 'The ANC\'s Defiance Campaign (1952) was explicitly Gandhian. After the Sharpeville Massacre (1960) and the banning of the ANC, Mandela and others formed Umkhonto we Sizwe (MK), committing to infrastructure sabotage rather than civilian targets. Mandela served 27 years before the 1994 transition.' },
-      { label: 'Chile, Pinochet\'s Military Regime (1973–1990)', detail: 'September 11, 1973 coup overthrew elected socialist President Allende. Pinochet\'s junta detained, tortured, and executed thousands of political opponents, making Chile a case of militarized-state response that intensified political conflict into state terror.' },
-      { label: 'Peru, Shining Path (1980s–1990s)', detail: 'Maoist insurgency launched its armed campaign on the day Peru returned to democratic elections (1980). Both Shining Path and Peruvian security forces committed atrocities against civilian populations. Estimated 70,000 deaths. Guzmán captured 1992.' }
+      { label: 'Nonviolent protest', detail: 'Green. South Africa (Gandhi, then Mandela) and the United States (King).' },
+      { label: 'Military rule', detail: 'Brown. Chile under Pinochet, Spain under Franco, Uganda under Amin.' },
+      { label: 'A movement that attacked civilians', detail: 'Purple. Peru, where Shining Path fought.' },
+      { label: 'One event', detail: 'Dots. Santiago, San José, Greenham Common, Nairobi, New York and Washington.' }
     ]
   };
 
+  const COMMONS = '../assets/images/commons/';
   lesson.stableImages = {
-    map: 'https://commons.wikimedia.org/wiki/Special:FilePath/World_map_blank_without_borders.png',
-    first10: 'https://commons.wikimedia.org/wiki/Special:FilePath/World_map_blank_without_borders.png',
-    contentDelivery: 'https://commons.wikimedia.org/wiki/Special:FilePath/World_map_blank_without_borders.png',
-    beSurreal: '../assets/images/commons/niall-andrews-and-nelson-mandela-june-1990-cropped-b6915f.jpg',
-    skill: '../assets/images/commons/gandhi-salt-march-c406ad.jpg',
-    checkpoint1: '../assets/images/commons/firemen-spraying-protestors-in-downtown-birmingham-01-365b0c.jpg',
-    evidence: '../assets/images/commons/gandhi-salt-march-c406ad.jpg',
-    source: '../assets/images/commons/martin-luther-king-jr-nywts-f12c16.jpg',
-    beInTheRoom: '../assets/images/commons/sharpeville-massacre-0af599.jpg',
-    checkpoint2: '../assets/images/commons/golpe-de-estado-1973-65c37f.jpg'
+    map: lesson.map.url,
+    first10: COMMONS + 'mohandas-k-gandhi-in-south-africa-1906-01de49.jpg',
+    contentDelivery: COMMONS + 'transvaal-protest-march-1913-b08712.jpg',
+    beSurreal: COMMONS + 'abolicion-ejercito-museo-nacional-cri-01-2020-4178-120485.jpg',
+    skill: COMMONS + 'eisenhower-farewell-212421.jpg',
+    checkpoint1: COMMONS + 'bus-number-2857-rosa-parks-the-henry-ford-611beb.jpg',
+    evidence: '../assets/images/topics/8-7/rosa-parks-police-report-1955.jpg',
+    source: COMMONS + 'martin-luther-king-jr-nywts-f12c16.jpg',
+    beInTheRoom: '../assets/images/module-art/unit-8/topic-8-7/beintheroom.svg',
+    checkpoint2: COMMONS + 'la-moneda-en-llamas-11-09-1973-cde267.jpg'
   };
 
   lesson.beInTheRoom = {
-    url: '../beintheroom/unit-8/after-sharpeville.html',
-    desc: 'Johannesburg, South Africa, June 1961. Fifteen months after the Sharpeville Massacre, the apartheid state has banned the ANC and imprisoned its leadership. You are a strategist in the banned ANC\'s underground leadership circle as the movement debates its path, the real historical debate from which Umkhonto we Sizwe emerged.'
+    url: '../beintheroom/unit-8/who-goes-to-jail.html',
+    desc: 'Birmingham, Alabama, 29 April 1963. The protest against segregation is running out of people who are willing to go to jail. Someone says that the high school students are ready. Do you let them march?'
+  };
+
+  lesson.beSurreal = {
+    "title": "BeSurreal: The Leader Who Hit His Own Fort With a Hammer",
+    "image": {
+      "url": "../assets/images/commons/abolicion-ejercito-museo-nacional-cri-01-2020-4178-120485.jpg",
+      "alt": "A heavy sledgehammer with a wooden handle stands upright on a museum stand"
+    },
+    "desc": "In 1948 the leader of a country won a war. Then he picked up a sledgehammer and got rid of his own army.",
+    "intro": "San José, Costa Rica, 1 December 1948. A crowd has come to the main army fort to watch.",
+    "detail": "The man with the hammer is the leader of the country. He has on a plain dark suit, and he has an unusual plan for the building.",
+    "text": "José Figueres had won a short civil war in Costa Rica, a small country in Central America. Seven months later he stood at the army's main fort in the capital and swung a sledgehammer at the top of the wall. It fell at once, because it had been loosened first. A photographer caught the moment. Then Figueres gave a set of golden keys to the minister of education: the fort was going to be a museum. Most leaders who win a war keep the soldiers. Why would he send them home? He said that he wanted to end the country's old military spirit. Historians add another reason. An army can overthrow a leader, and now the leader was Figueres. Nine days later armed men crossed the border from Nicaragua. Some of them wanted to put the old leaders back. Costa Rica asked the other countries of the Americas for help, and the attack ended. The next year the new constitution said that there would be no army. There is still none. The fort is the National Museum, and the museum shows visitors a hammer on a stand.",
+    "prompt": "Figueres could have signed a paper in an office. Why do it in front of a crowd, with a hammer? Say who was meant to be watching, and what he wanted each audience to think. Then say what Costa Rica was risking."
+  };
+
+  lesson.skillBuilder = {
+    "label": "Sourcing and situation practice",
+    "title": "The Words Somebody Underlined",
+    "intro": "In class you asked who a letter and a speech were meant for. Now do it alone. On 17 January 1961 President Dwight Eisenhower gave his last speech in office, on television. This is page 15 of the copy that was made for him to read from. The words are underlined by hand.",
+    "steps": [
+      {
+        "label": "Read the page",
+        "text": "<img src=\"../assets/images/topics/8-7/eisenhower-reading-copy-page-15.jpg\" alt=\"A typed page, number 15, in large letters. Most of the lines are underlined in thick black pencil. The words are printed below.\" style=\"display:block;width:100%;max-width:640px;height:auto;margin:8px auto 12px;border-radius:4px\"><em>Page 15 of the reading copy. Dwight D. Eisenhower Presidential Library, US National Archives. Public domain.</em><br><br>\"In the councils of government, we must guard against the acquisition of unwarranted influence, whether sought or unsought, by the military-industrial complex. The potential for the disastrous rise of misplaced power exists and will persist. We must never let the weight of this combination endanger our liberties or democratic processes. We should take nothing for granted.\""
+      },
+      {
+        "label": "Help with the words",
+        "text": "\"Acquisition\" means getting. \"Unwarranted influence\" is more power than someone should have. \"Sought or unsought\" means whether they tried to get it or not. The \"military-industrial complex\" is a huge army and a huge weapons industry together. \"Persist\" means go on."
+      },
+      {
+        "label": "The speaker",
+        "text": "Eisenhower had been a five-star general. He led the Allied armies in Europe in the Second World War. He had been president for eight years, and he was about to leave. Three days later a new president would take over."
+      },
+      {
+        "label": "The situation",
+        "text": "The Cold War was going strong. The United States and the Soviet Union each had nuclear weapons. Before the Second World War, the United States did not have a large weapons industry that kept going in peacetime. Now it did. In the same speech Eisenhower said that a strong military was needed."
+      },
+      {
+        "label": "The audience",
+        "text": "Millions of Americans were watching at home. So were members of Congress, generals, and the owners of companies that made weapons. A page does not tell you which of them he had in mind. You have to make a case from the words."
+      }
+    ],
+    "prompt": "Use the sentence from class: \"Eisenhower was speaking to ... at a time when ... So the purpose was to ... I can tell because ...\" Quote some underlined words. Then add one more sentence: why does it matter that this warning came from a general, and not from someone who had always been against armies?"
   };
 
   lesson.checkpoints = [
     {
-      title: 'Checkpoint 1: The Nonviolent Challenge to Power Structures',
-      subtitle: 'Checks Learning Target 1: explaining various reactions to existing power structures after 1900 (KC-6.2.V.A).',
-      cardDesc: 'Explain how at least two of the three named individuals promoted nonviolence as a way to bring about political change, and why nonviolence was a deliberate strategic choice.',
+      title: "Checkpoint 1: The Pressure of Saying No",
+      subtitle: "Checks Learning Target 1, and Success Criteria 1 and 2.",
+      cardDesc: "How two leaders used nonviolence to put pressure on power, and who said no to war.",
       learningTargets: [lesson.learningTargets[0].target],
-      successCriteria: [lesson.successCriteria[0].criteria],
-      prompt: 'Explain how groups and individuals promoted the practice of nonviolence as a way to bring about political change after 1900. In your response: (1) explain how at least two of the three CED individuals, Mohandas Gandhi, Martin Luther King Jr., or Nelson Mandela, specifically promoted nonviolence, naming the campaigns, methods, or contexts involved; (2) explain nonviolence as a deliberate strategic choice, what was the theory of political change behind it, and why did it work in the contexts where it was applied; and (3) explain at least one way in which the nonviolent method was challenged or complicated, either by the state\'s response, by internal debates, or by the limits of the method itself.',
+      successCriteria: [lesson.successCriteria[0].criteria, lesson.successCriteria[1].criteria],
+      prompt: "Write two short paragraphs. (1) Choose TWO leaders: Mohandas Gandhi, Martin Luther King Jr. or Nelson Mandela. For each one, name an action that his side took, and explain how it put pressure on the people in power. If you choose Mandela, say when he stopped relying on nonviolence alone, and why. (2) Choose ONE: King in 1967, the women of Greenham Common, or Costa Rica. Explain how they said no to war, and what they risked.",
       responseType: 'Checkpoint 1',
-      terms: ['gandhi', 'satyagraha', 'salt march', 'nonviolence', 'martin luther king', 'mlk', 'birmingham', 'montgomery', 'boycott', 'civil rights', 'mandela', 'anc', 'defiance campaign', 'sharpeville', 'political change', 'noncooperation', 'protest', 'moral witness', 'tension', 'direct action', 'strategy', 'method', 'colonial', 'segregation', 'apartheid', 'challenge', 'power structure'],
-      focus: ['Name at least two individuals specifically and explain what they DID, not just that they were nonviolent, but what specific campaigns, marches, boycotts, or strategies they used and why those methods created political pressure.', 'Explain the theory: nonviolence works by making the cost of repression visible and unsustainable. What conditions were necessary for the method to produce political change? Why did it work in India and the American South?', 'Acknowledge complexity: Mandela\'s ANC eventually formed an armed wing; King faced criticism from those who thought nonviolence was too slow. How does acknowledging the limits of nonviolent strategy strengthen rather than undermine your explanation of KC-6.2.V.A?']
+      skill: "Causation",
+      terms: ["nonviolence", "unjust law", "pressure", "Mohandas Gandhi", "certificates", "strike", "Martin Luther King Jr.", "Montgomery", "boycott", "Nelson Mandela", "apartheid", "Defiance Campaign", "Sharpeville", "Vietnam", "Greenham Common", "Costa Rica", "because"],
+      focus: ["\"They protested and then they won\" does not explain anything. What did the protest cost the people in charge?", "The two leaders faced different governments. Put a place and a date with each one.", "In part 2, a risk is something that could be lost. What could this person, group or country have lost?"]
     },
     {
-      title: 'Checkpoint 2: Various Reactions to Existing Power Structures After 1900',
-      subtitle: 'Checks all three Learning Targets: various reactions to existing power structures after 1900, full synthesis.',
-      cardDesc: 'AP-style synthesis: explain the range of reactions to existing power structures after 1900, using evidence from at least two of the three CED categories.',
-      learningTargets: [lesson.learningTargets[0].target, lesson.learningTargets[1].target, lesson.learningTargets[2].target],
-      successCriteria: [lesson.successCriteria[0].criteria, lesson.successCriteria[1].criteria, lesson.successCriteria[2].criteria],
-      prompt: 'Explain various reactions to existing power structures in the period after 1900. In your response: (1) explain at least two distinct types of reactions from the three CED categories, nonviolent challenge (KC-6.2.V.A), militarized-state response that intensified conflict (KC-6.2.V.C), or movements using violence against civilians (KC-6.2.V.D), using specific CED examples to illustrate each type; (2) for each type, explain the method used, what the actors were trying to achieve, and why that method constituted a reaction to existing power structures; and (3) explain one way in which your two examples differ, in method, in target, in context, or in outcome, and what that difference reveals about the range of reactions the CED identifies.',
+      title: "Checkpoint 2: When Force Is the Answer",
+      subtitle: "Checks Learning Targets 2 and 3, and Success Criteria 3 and 4.",
+      cardDesc: "How one government made a conflict bigger, and why one movement attacked civilians.",
+      learningTargets: [lesson.learningTargets[1].target, lesson.learningTargets[2].target],
+      successCriteria: [lesson.successCriteria[2].criteria, lesson.successCriteria[3].criteria],
+      prompt: "Write two paragraphs. (1) Choose ONE: Chile under Augusto Pinochet, Spain under Francisco Franco, Uganda under Idi Amin, or the buildup of weapons during the Cold War. Say what the conflict was before. Then explain how the government's answer made it bigger: longer, wider, or with more people in it. (2) Choose ONE movement: Shining Path or Al-Qaeda. Explain what it wanted, why it attacked people who were not soldiers, and what came of it. In both paragraphs, show how one thing led to another.",
       responseType: 'Checkpoint 2',
-      skill: 'Comparison',
-      terms: ['gandhi', 'mlk', 'mandela', 'nonviolence', 'pinochet', 'chile', 'coup', 'franco', 'spain', 'amin', 'uganda', 'military-industrial', 'weapons', 'shining path', 'peru', 'al-qaeda', 'terrorism', 'civilians', 'intensify', 'conflict', 'state', 'repression', 'reaction', 'power structure', 'various', 'compare', 'contrast', 'method', 'target', 'political aim', 'distinguish', 'category'],
-      focus: ['Use at least two categories (not two examples from the same category). The learning objective asks for \'various\' reactions, the skill is showing the range.', 'For each example, explain the mechanism: not just "Gandhi was nonviolent" but HOW nonviolent resistance created political pressure and what conditions made it effective in that context.', 'The comparison at the end is the analytical payoff: how do the two reactions you chose differ, and what does the difference reveal about how power structures can be challenged (or reinforced)?']
+      skill: "Causation",
+      terms: ["coup", "Augusto Pinochet", "Salvador Allende", "secret police", "Francisco Franco", "Basque", "ETA", "Idi Amin", "Tanzania", "military-industrial complex", "Shining Path", "Peru", "Al-Qaeda", "Osama bin Laden", "terrorism", "civilians", "led to", "because"],
+      focus: ["Start paragraph 1 before the violence. What were people already fighting about?", "\"After\" is not the same as \"because of.\" What did the government do that gave people a reason to fight back, or carried the fight somewhere new?", "In paragraph 2, explaining a plan is not excusing it. Who did the group want to frighten, and what did it hope they would do?"]
     }
   ];
 
-
   // ── Module 07, Evidence Lab ───────────────────────────────────────────────
+  // Every card is a real document, photograph or object, or a source in its own words.
+  // No AI picture and no drawing.
   lesson.evidenceLab = {
     title: 'Evidence Lab: Build and Test a Claim',
-    task: 'Work this as an evidence pool, not a worksheet. Choose at least two cards that genuinely fit the claim you want to make, name a specific detail in each, explain the inference you draw from that detail, and say whether your cards corroborate or complicate one another. Reject a card that does not fit rather than forcing it in, and state one limitation of the evidence you kept. Captions identify the object and its provenance. The conclusion is yours.',
-    prompt: 'Explain the range of reactions to established power structures after 1900. Use cards from at least two different reaction categories, compare their methods or targets, and reject any evidence that does not fit your specific claim.'
+    task: 'Work this as an evidence pool, not a worksheet. Choose at least two cards from two different places that fit the claim you want to make. Name a specific detail in each, explain what you infer from it, and say whether the cards corroborate (support) or complicate one another. You do not have to use every card. End with one limitation of the evidence you used. Captions identify the source and where it came from. The conclusion is yours.',
+    prompt: 'Make a claim about how people answered power after 1900, or about who was meant to be watching. Use at least two cards from two different places, and describe or quote a detail from each. Say whether your cards corroborate or complicate one another. Then say what your cards cannot show. Remember who made each one, and why.'
   };
 
   lesson.images = [
     {
-      title: 'Gandhi leading the Salt March, 1930',
-      url: '../assets/images/commons/gandhi-salt-march-c406ad.jpg',
-      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Gandhi_Salt_March.jpg',
-      caption: 'Mohandas Gandhi leading the Salt March, March 1930, a 240-mile walk to the sea to make salt illegally in defiance of British colonial tax law. Gandhi\'s strategic nonviolence was designed to make the cost of colonial authority higher than the cost of political concessions.',
-      prompt: 'What does Gandhi\'s choice to march to make salt reveal about how nonviolence works as a political strategy? How does this image illustrate the difference between nonviolence as moral stance and nonviolence as deliberate method for producing political change?'
+      "title": "A Police Report, 1 December 1955",
+      "label": "Police form · Montgomery, Alabama",
+      "alt": "A typed police form headed Police Department, City of Montgomery. Complainant: J. F. Blake. Date and time: 12-1-55, 6:06 pm. Place: In front of Empire Theatre, on Montgomery Street. The lines for person attacked and how attacked are empty. The details say: We received a call upon arrival the bus operator said he had a colored female sitting in the white section of the bus, and would not move back. We (Day and Mixon) also saw her. The bus operator signed a warrant for her. Rosa Parks, (cf) 634 Cleveland Court. Rosa Parks (cf) was charged with chapter 6 section 11 of the Montgomery City Code.",
+      "url": "../assets/images/topics/8-7/rosa-parks-police-report-1955.jpg",
+      "sourceUrl": "https://www.archives.gov/education/lessons/rosa-parks",
+      "caption": "The report that two officers typed on the night Rosa Parks was arrested. The bus driver, J. F. Blake, made the complaint. \"Colored\" was a common word for Black people then, and it is offensive now. The letters \"wm\" and \"cf\" stand for \"white male\" and \"colored female.\" This Empire Theatre was in Montgomery. It is not the one in Johannesburg. US National Archives, public domain.",
+      "prompt": "NOTICE which lines on the form are filled in and which are empty. What kind of crime was this form made for? NOTICE also what the officers write about the driver, and what they do not write about Rosa Parks. INFER why such a dull piece of paper could help to start something large. What would you need besides this page to explain that?"
     },
     {
-      title: 'Nelson Mandela released from Victor Verster Prison, 1990',
-      url: '../assets/images/commons/niall-andrews-and-nelson-mandela-june-1990-cropped-b6915f.jpg',
-      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Niall_Andrews_and_Nelson_Mandela%2C_June_1990_%28cropped%29.jpg',
-      caption: 'Nelson Mandela leaving Victor Verster Prison on February 11, 1990, after 27 years of imprisonment. Mandela\'s release marked the beginning of negotiations that ended apartheid and led to South Africa\'s first democratic elections in 1994.',
-      prompt: 'How does Mandela\'s release after 27 years of imprisonment illustrate the long-term logic of resistance, that political change can be achieved through sustained pressure over decades rather than immediate victory? What does this suggest about nonviolence as a strategy for change against a deeply entrenched power structure?'
-    },
-    {
-      title: 'Eisenhower\'s farewell address, January 1961',
-      url: '../assets/images/commons/eisenhower-farewell-212421.jpg',
-      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Eisenhower_farewell.jpg',
-      caption: 'President Dwight D. Eisenhower delivering his farewell address on January 17, 1961, in which he coined the phrase \'military-industrial complex\' and warned of the dangers of an arms economy that gave institutional interests an incentive to perpetuate conflict.',
-      prompt: 'Why is it significant that the warning about the military-industrial complex came from a five-star general and former Supreme Allied Commander? What does Eisenhower\'s perspective reveal about how structural forces can intensify conflict even when individual leaders seek peace?'
-    },
-    {
-      title: 'Birmingham Campaign',
-      label: 'Movement record · U.S. civil rights movement, 1963',
-      sourceText: [
-        'Activists used marches, boycotts, sit-ins, and deliberate arrest to challenge segregation in Birmingham, Alabama.',
-        'Images of police repression spread nationally and internationally.'
+      "title": "Mandela Explains, 1964",
+      "label": "Speech in court · quoted",
+      "sourceText": [
+        "\"... it would be unrealistic and wrong for African leaders to continue preaching peace and non-violence at a time when the Government met our peaceful demands with force.\"",
+        "\"There is sabotage, there is guerrilla warfare, there is terrorism, and there is open revolution. We chose to adopt the first method and to exhaust it before taking any other decision.\"",
+        "\"Sabotage did not involve loss of life, and it offered the best hope for future race relations.\""
       ],
-      caption: 'Nonviolent mass protest met with force, in a country that was not a colony.',
-      prompt: 'How does this evidence corroborate or differ from the Salt March as a theory of nonviolent pressure? What would outcome evidence need to show?'
+      "caption": "Nelson Mandela spoke from the prisoner's dock in Pretoria, South Africa, on 20 April 1964. He was on trial for sabotage, which means damaging things such as power lines on purpose. He could have been sentenced to death. \"Guerrilla warfare\" is fighting by small groups that strike and hide. \"Exhaust\" means use up. Later attacks by the group that he helped to start did kill civilians. Text: United Nations.",
+      "prompt": "NOTICE the list of four kinds of violence, and which one he says his side chose. INFER what he wanted the judge, and people outside the room, to think about his group. Does this source show that nonviolence failed, or that one government would not listen? Explain.",
+      "alt": "Three quotations from Nelson Mandela's statement in court on 20 April 1964, about why his side turned from nonviolence to sabotage."
     },
     {
-      title: 'Chile under Pinochet',
-      label: 'State-power record · Chile, 1973 onward',
-      sourceText: [
-        'A military coup overthrew President Salvador Allende in 1973 and installed Augusto Pinochet\'s dictatorship.',
-        'The regime used detention, torture, disappearances, and military institutions to suppress opposition.'
-      ],
-      caption: 'The state as the source of the violence rather than its target.',
-      prompt: 'How does this evidence fit the CED category of militarized states intensifying conflict? What Cold War context would help explain outside support and opposition?'
+      "title": "Around the Base, 1982",
+      "label": "Photograph · Greenham Common, England",
+      "alt": "Women in winter coats, hats and boots stand in a long line beside a high wire fence, holding hands. Bare trees stand behind them.",
+      "url": "../assets/images/commons/embracing-the-base-greenham-common-december-1982-geograph-org-uk-75909-25d291.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Embracing_the_base%2C_Greenham_Common_December_1982_-_geograph.org.uk_-_759090.jpg",
+      "caption": "12 December 1982. About 30,000 women joined hands around an air base where American nuclear missiles were going to be kept. Someone who was there took this picture and later shared it online. Photograph by ceridwen, CC BY-SA 2.0.",
+      "prompt": "NOTICE what the women are doing with their hands, and what is right behind them. NOTICE also how small a part of the line you can see. INFER who was meant to see this. How might a person who supported the missiles describe the same picture?"
     },
     {
-      title: 'Shining Path targets civilians',
-      label: 'Secondary truth-commission record · Peru, 1980s-1990s',
-      sourceText: [
-        'The Maoist Shining Path insurgency attacked state targets and civilians in an effort to destroy the existing political order.',
-        'Peru\'s Truth and Reconciliation Commission attributed a large share of conflict deaths to the organization.'
+      "title": "Wanted by the Junta, September 1973",
+      "label": "Newspaper notice · Santiago, Chile",
+      "alt": "The top of a yellowed newspaper notice in Spanish. It says: República de Chile, Dirección General de Investigaciones. La Junta Militar de Gobierno Ordena: Ubicar y Detener a las siguientes personas.",
+      "url": "../assets/images/commons/la-junta-militar-ordena-ubicar-y-detener-ce1371.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:La_Junta_Militar_ordena_UBICAR_Y_DETENER.jpg",
+      "caption": "The top of a notice from the newspaper El Mercurio, 26 September 1973, two weeks after the coup. It means: \"Republic of Chile, Office of Investigations. The Military Junta of the Government orders: LOCATE AND DETAIN the following persons.\" To \"detain\" is to hold someone as a prisoner. A \"junta\" (\"hoon-tah\") is a small group of officers who rule together. A list followed, which is not in this picture. Public domain.",
+      "prompt": "NOTICE who gives the order, and where it was printed. INFER what it was meant to do to the people on the list. Then INFER what it was meant to do to everybody else who read the newspaper that morning. Which of those two audiences do you think was larger?"
+    },
+    {
+      "title": "The Eye That Cries, Lima",
+      "label": "Memorial · photographed in 2017",
+      "alt": "Rounded stones of different colors stand in a low gray base. Words are written on them by hand. The nearest stone says Tarata, 30. Another says Barrios Altos. A white rose lies in front. Behind them, long curved rows of smaller stones cover the ground.",
+      "url": "../assets/images/commons/memorial-el-ojo-que-llora-detalle-3-1a2462.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Memorial_El_ojo_que_llora_(detalle_3).jpg",
+      "caption": "Part of a memorial in Lima, the capital of Peru, to the victims of the years of violence from 1980 to 2000. The artist is Lika Mutal. Many stones carry a person's name. These larger ones carry the names of places. On Tarata, a street in Lima, Shining Path set off a car bomb in 1992. In Barrios Altos, a part of Lima, a secret squad of soldiers killed people at a party in 1991. Photograph by Lapalabranecesaria, CC BY-SA 4.0.",
+      "prompt": "NOTICE the two place names that you can read on the large stones, and check the caption to see who did the killing at each one. INFER why the artist put both in one memorial. People have attacked and damaged this memorial more than once. Why might a place like this make some people angry?"
+    },
+    {
+      "title": "Who Speaks for Muslims?",
+      "label": "Two statements · quoted",
+      "sourceText": [
+        "Osama bin Laden and four others, February 1998: \"The ruling to kill the Americans and their allies -- civilians and military -- is an individual duty for every Muslim who can do it ...\"",
+        "The chief mufti of Saudi Arabia, 15 September 2001: \"... hijacking planes, terrorizing innocent people and shedding blood, constitute a form of injustice that cannot be tolerated by Islam ...\""
       ],
-      caption: 'Findings of a national truth commission about a movement that claimed to act for the poor.',
-      prompt: 'What distinguishes this method from nonviolent resistance? What limitation should you note when using a later truth-commission reconstruction?'
+      "caption": "Both are translated from Arabic. Bin Laden had no training as a religious judge. Saudi Arabia, the country he came from, had taken away his citizenship in 1994. A mufti is a senior expert in Islamic law, and this one was the highest in Saudi Arabia, appointed by its king. \"Constitute\" means \"are.\" Texts: Federation of American Scientists; Charles Kurzman, University of North Carolina.",
+      "prompt": "NOTICE what position each speaker holds. NOTICE also that both of them say what Islam teaches. INFER whom each one wanted to reach, and what he wanted them to do or think. Why would it matter to people all over the world that the second statement came out only four days after the attacks?",
+      "alt": "Two quotations: Osama bin Laden and others in 1998 calling for Americans to be killed, and the chief mufti of Saudi Arabia in 2001 calling the attacks a form of injustice that Islam cannot tolerate."
     }
   ];
 
